@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207856/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.08.2021)
+vom 22.02.1995 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -71,7 +71,8 @@ der Gebühren.
 Art. 4
 Taxpunktsystem
 1
-Die Gebühren dieser Verordnung werden grundsätzlich nach Taxpunkten festgesetzt.
+Die Gebühren dieser Verordnung werden grundsätzlich nach Taxpunkten
+festgesetzt.
 2
 
 Der Wert des Taxpunktes beträgt einen Franken.
@@ -86,8 +87,7 @@ Die Gebühren des Strassenverkehrs- und Schiffahrtsamtes sind in Franken
 festgelegt.
 2
 
-Das Strassenverkehrs- und Schiffahrtsamt ist verpflichtet, die von ihm erhobenen Gebühren jährlich bezüglich der Kosten und der Teuerung zu überprüfen
-und anzupassen.
+Das Strassenverkehrs- und Schiffahrtsamt ist verpflichtet, die von ihm erhobenen Gebühren jährlich bezüglich der Kosten und der Teuerung zu überprüfen und anzupassen.
 Art. 6
 Arten von Tarifen
 1
@@ -276,8 +276,8 @@ Art. 20
 Besondere Fälle
 1 Gebührenerhöhung
 1
-Für eine Instruktionsverhandlung oder einen Augenschein wird zusätzlich eine
-Gebühr von 150 bis 600 Taxpunkten erhoben.
+Für eine Instruktionsverhandlung oder einen Augenschein wird zusätzlich
+eine Gebühr von 150 bis 600 Taxpunkten erhoben.
 2
 
 Die gesamte Pauschalgebühr kann angemessen erhöht werden, wenn mehrere Parteien gemeinsam Beschwerde führen.
@@ -309,20 +309,15 @@ Art. 23
 Kanzleigebühren
 1
 Für die Kanzleigebühren gelten folgende Ansätze:
-a*
-
-für Schwarz-Weiss-Fotokopien pro Seite: 0.4 bis 2 Taxpunkte;
+a * für Schwarz-Weiss-Fotokopien pro Seite: 0.4 bis 2 Taxpunkte;
 
 7
 
 154.21
 
-b*
-c*
+b * für Farbfotokopien pro Seite: 0.8 bis 3 Taxpunkte;
+c * für Beglaubigungen von Unterschriften: 25 Taxpunkte;
 d
-
-für Farbfotokopien pro Seite: 0.8 bis 3 Taxpunkte;
-für Beglaubigungen von Unterschriften: 25 Taxpunkte;
 für Bestätigungen von Sachverhalten und Rechtskraftbescheinigungen:
 30 Taxpunkte.
 2
@@ -671,7 +666,7 @@ Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
 12.
 13.
 14.
-15.
+
 2)
 
 2)
@@ -686,7 +681,6 @@ Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
 7)
 
 8)
-9)
 
 12
 
@@ -707,9 +701,9 @@ von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 6):
 Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen7):
 Verordnung vom 17. August 1988 über die ordentlichen Maturitätsprüfungen an den Gymnasien des Kantons Bern (BSG 433.351):
 Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen8):
-Verordnung vom 14. Dezember 1983 über die Berufslehre (BSG 435.211):
+Verordnung vom 14. Dezember 1983 über die Berufslehre (BSG
+435.211):
 Verordnung vom 17. August 1988 über die ausserordentlichen Maturitätsprüfungen des Kantons Bern (gültig bis 31. 12. 1998):
-Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 9):
 
 Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BSG 212.223.1
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule;
@@ -721,19 +715,19 @@ BSG 436.911
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
 BSG 436.911
 gültig bis 31. 12. 2003 BAG 00–52
-Aufgehoben; jetzt Verordnung vom 25. 6. 2003 über die Ausbildung und die Diplomierung in Er ziehungsberatung-Schulpsychologie, BSG 431.51
+Aufgehoben; jetzt Verordnung vom 25. 6. 2003 über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie, BSG 431.51
 Aufgehoben; jetzt Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
-Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BSG 725.1
 
 13
 
 154.21
 
+15. Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 1):
 16. Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
 17. Verordnung vom 24. Oktober 1990 über die Erhebung von Abgaben bei
 gesteigertem Gemeingebrauch oder Sondernutzung von öffentlichen
 Gewässern (BSG 767.25):
-18. Verordnung vom 18. Dezember 1985 über die Spezialarzttitel 1):
+18. Verordnung vom 18. Dezember 1985 über die Spezialarzttitel 2):
 19. Verordnung vom 10. August 1988 über die Zahntechnikerinnen und die
 Zahntechniker (BSG 811.132):
 20. Verordnung vom 5. September 1990 über die Chiropraktorinnen und die
@@ -742,9 +736,9 @@ Chiropraktoren (BSG 811.21):
 22. Verordnung vom 14. September 1988 über die Psychotherapeutinnen und
 die Psychotherapeuten (BSG 811.67):
 23. Verordnung vom 2. Oktober 1985 über die Bewilligung zur Führung eines
-Privatspitals oder einer anderen Krankenpflegeeinrichtung 2) :
-24. Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131)3):
-25. Einführungsverordnung vom 27. Oktober 1993 zum eidgenössischen Giftgesetz (EV GiftG) 4):
+Privatspitals oder einer anderen Krankenpflegeeinrichtung 3) :
+24. Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131)4):
+25. Einführungsverordnung vom 27. Oktober 1993 zum eidgenössischen Giftgesetz (EV GiftG) 5):
 26. Verordnung vom 21. März 1990 über die öffentlichen und die privaten
 Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
 813.41):
@@ -753,19 +747,19 @@ Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
 815.171):
 29. Einführungsverordnung vom 21. September 1994 zum eidgenössischen
 Lebensmittelgesetz (EV LMG) (BSG 817.0):
-30. Verordnung vom 19. Mai 1993 über den Betrieb von Waren- und Dienstleistungsautomaten (Automatenverordnung)5):
-31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV) 6):
-32. Verordnung vom 1. Dezember 1982 über den Handel mit Wein (BSG
-817.421):
+30. Verordnung vom 19. Mai 1993 über den Betrieb von Waren- und Dienstleistungsautomaten (Automatenverordnung)6):
+31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV) 7):
 1)
 2)
 3)
-
 4)
 
 5)
-6)
 
+6)
+7)
+
+Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BSG 725.1
 Aufgehoben per 1. 12. 2002 durch BAG 02–62
 Aufgehoben, jetzt Spitalversorgungsverordnung vom 23. 10. 2013; BSG 812.112
 Aufgehoben durch EinführungsV vom 20. 6. 2012 zur eidgenössischen Betäubungsmittelgesetzgebung, BSG 813.131
@@ -778,6 +772,8 @@ Aufgehoben durch Änderung vom 23. 10. 2002 der Organisationsverordnung GEF, BSG
 
 14
 
+32. Verordnung vom 1. Dezember 1982 über den Handel mit Wein (BSG
+817.421):
 33. Verordnung vom 16. Mai 1990 über die Umweltverträglichkeitsprüfung
 (KPUPV)1):
 34. Stoffverordnung vom 16. Mai 1990 2):
@@ -797,12 +793,11 @@ von Betagten und Behinderten in Heimen und Familien (BSG 862.51):
 45. Verordnung vom 4. Juni 1975 über die Eignungsprüfung für Jäger 6):
 46. Verordnung vom 14. Oktober 1992 über die Zusatzprüfung für Jäger 7):
 47. Berufsfischereiverordnung vom 17. Mai 1977 (BSG 923.21):
-48. Verordnung vom 23. Dezember 1981 über die Bergführer 8):
+48. Verordnung vom 23. Dezember 1981 über die Bergführer8):
 49. Skilehrerverordnung vom 25. Juni 1986 (BSG 935.222):
 50. Vollziehungsverordnung vom 7. März 1967 zum Gesetz vom 17. April
 1966 über die Vorführung von Filmen 9)
 51. Spielapparateverordnung vom 30. Mai 1990 (BSG 935.551):
-
 1)
 2)
 
@@ -828,7 +823,7 @@ Aufgehoben durch BAG 03–121
 
 154.21
 
-52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 10):
+52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 7):
 53. Verordnung vom 30. Juli 1968 über die Ausübung des KlauenpflegerGewerbes (BSG 935.991.1):
 54. Verordnung vom 19. Mai 1993 über das Wandergewerbe (BSG
 935.993.4):
@@ -836,7 +831,7 @@ Aufgehoben durch BAG 03–121
 56. Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen
 (BSG 941.11):
 57. Vollziehungsverordnung vom 28. Februar 1961 zum Konkordat über den
-Handel mit Waffen und Munition vom 20. Juli 19442):
+Handel mit Waffen und Munition vom 20. Juli 1944 8):
 Art. 38
 Aufhebung von Erlassen
 1
@@ -856,11 +851,11 @@ Verordnung vom 9. September 1992 über die Gebühren der Staatskanzlei
 der Baudirektion (BSG 154.219)
 10. Verordnung vom 13. März 1991 über die Gebühren der Direktion für Verkehr, Energie und Wasser (BSG 154.220)
 
-10)
+7)
 
-2)
+8)
 
-Aufgehoben durch Änderung vom 26. 10. 2005 der V über die beruflichen Tätigkeiten im Gesundheitswesen, BSG 811.111; BAG 05–124
+Aufgehoben durch Änderung vom 26. 10. 2005 der V über die beruflichen Tätigkeiten im Ge sundheitswesen, BSG 811.111; BAG 05–124
 Aufgehoben, jetzt V vom 15. 12. 2004 über den Vollzug des eidg. Waffenrechts; BSG 943.511.1
 
 154.21
@@ -909,8 +904,7 @@ für Teilnehmende des Wintersemesters 2001/2002 die bis zum 31. Dezember
 
 2
 
-Die Fachschulen 1 und 2 des mlz sind für Teilnehmende des Wintersemesters
-2001/2002 gebührenfrei.
+Die Fachschulen 1 und 2 des mlz sind für Teilnehmende des Wintersemesters 2001/2002 gebührenfrei.
 
 T4 Übergangsbestimmung der Änderung vom 24.08.2005 *
 Art. T4-1 *
@@ -1756,16 +1750,21 @@ Art. 23 Abs. 1, a
 Art. 23 Abs. 1, b
 Art. 23 Abs. 1, c
 Art. 23 Abs. 2
-Art. 24 Abs. 1, Tabelle, "1 bis 4" /
+Art. 24 Abs. 1,
+Tabelle, "1 bis 4" /
 "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "5 bis 8" /
+Art. 24 Abs. 1,
+Tabelle, "5 bis 8" /
 "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "9 bis 16" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "17 bis 24" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "25 bis 40" /
-"Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "9 bis 16"
+/ "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "17 bis
+24" / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "25 bis
+40" / "Taxpunkte"
 
 Änderung
 Inhalt geändert
@@ -1910,33 +1909,46 @@ Inkrafttreten
 01.08.2009
 
 Element
-Art. 24 Abs. 1, Tabelle, "41 bis 56" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "57 bis 92" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "93 bis 128"
-/ "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "129 bis
+Art. 24 Abs. 1,
+Tabelle, "41 bis
+56" / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "57 bis
+92" / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "93 bis
+128" / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "129 bis
 164" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "165 bis
+Art. 24 Abs. 1,
+Tabelle, "165 bis
 200" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "201 bis
+Art. 24 Abs. 1,
+Tabelle, "201 bis
 236" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "237 bis
+Art. 24 Abs. 1,
+Tabelle, "237 bis
 272" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "273 bis
+Art. 24 Abs. 1,
+Tabelle, "273 bis
 308" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "über 308" /
-"Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "über
+308" / "Taxpunkte"
 Art. 25 Abs. 1
-Art. 25 Abs. 1, Tabelle, "1 bis 4" /
+Art. 25 Abs. 1,
+Tabelle, "1 bis 4" /
 "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "5 bis 8" /
+Art. 25 Abs. 1,
+Tabelle, "5 bis 8" /
 "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "9 bis 16" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "17 bis 24" /
-"Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "9 bis 16"
+/ "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "17 bis
+24" / "Taxpunkte"
 
 Änderung
 geändert
@@ -2050,8 +2062,6 @@ Inkrafttreten
 14.10.2009
 21.10.2009
 21.10.2009
-23.12.2009
-30.06.2010
 
 01.08.2009
 01.09.2009
@@ -2063,30 +2073,38 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
-01.03.2010
-01.09.2010
 
 Element
-Art. 25 Abs. 1, Tabelle, "25 bis 40" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "41 bis 56" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "57 bis 92" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "93 bis 128"
-/ "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "129 bis
+Art. 25 Abs. 1,
+Tabelle, "25 bis
+40" / "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "41 bis
+56" / "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "57 bis
+92" / "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "93 bis
+128" / "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "129 bis
 164" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "165 bis
+Art. 25 Abs. 1,
+Tabelle, "165 bis
 200" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "201 bis
+Art. 25 Abs. 1,
+Tabelle, "201 bis
 236" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "237 bis
+Art. 25 Abs. 1,
+Tabelle, "237 bis
 272" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "273 bis
+Art. 25 Abs. 1,
+Tabelle, "273 bis
 308" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "über 308" /
-"Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "über
+308" / "Taxpunkte"
 Anhang 01
 Anhang 04A
 Anhang 05B
@@ -2097,8 +2115,6 @@ Anhang 04B
 Anhang 09
 Anhang 02B
 Anhang 04A
-Anhang 05C
-Anhang 06
 
 Änderung
 geändert
@@ -2152,8 +2168,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 09-57
 09-71
@@ -2165,11 +2179,11 @@ Inhalt geändert
 09-119
 09-125
 09-127
-10-10
-10-60
 
 154.21
 Beschluss
+23.12.2009
+30.06.2010
 25.08.2010
 20.09.2010
 22.09.2010
@@ -2213,11 +2227,11 @@ Beschluss
 04.09.2013
 04.09.2013
 18.09.2013
-18.09.2013
-16.10.2013
 
 24
 Inkrafttreten
+01.03.2010
+01.09.2010
 01.11.2010
 01.01.2011
 01.01.2011
@@ -2261,10 +2275,10 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
 
 Element
+Anhang 05C
+Anhang 06
 Anhang 04A
 Art. 25 Abs. 1
 Anhang 01
@@ -2308,11 +2322,11 @@ Anhang 09
 Anhang 04B
 Anhang 08
 Anhang 02B
-Anhang 08
-Anhang 02C
 
 Änderung
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 geändert
 Inhalt geändert
 geändert
@@ -2350,8 +2364,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2359,6 +2371,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-10
+10-60
 10-68
 10-71
 10-71
@@ -2402,11 +2416,11 @@ BAG-Fundstelle
 13-72
 13-72
 13-73
-13-80
-13-83
 
 25
 Beschluss
+18.09.2013
+16.10.2013
 16.10.2013
 11.12.2013
 11.12.2013
@@ -2450,11 +2464,11 @@ Beschluss
 22.08.2018
 24.10.2018
 14.11.2018
-14.11.2018
-14.11.2018
 
 154.21
 Inkrafttreten
+01.01.2014
+01.01.2014
 01.01.2014
 01.03.2014
 01.03.2014
@@ -2498,10 +2512,10 @@ Inkrafttreten
 01.10.2018
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
 
 Element
+Anhang 08
+Anhang 02C
 Anhang 02C
 Anhang 05A
 Anhang 05A
@@ -2545,8 +2559,6 @@ Anhang 05B
 Anhang 07
 Anhang 03
 Anhang 09
-Anhang 02B
-Anhang 04A
 
 Änderung
 Inhalt geändert
@@ -2596,6 +2608,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+13-80
+13-83
 13-83
 14-15
 14-15
@@ -2639,8 +2653,6 @@ BAG-Fundstelle
 18-059
 18-073
 18-078
-18-079
-18-081
 
 154.21
 
@@ -2648,15 +2660,21 @@ BAG-Fundstelle
 
 Beschluss
 14.11.2018
+14.11.2018
+14.11.2018
 20.03.2019
 20.03.2019
 
 Inkrafttreten
 01.01.2019
+01.01.2019
+01.01.2019
 01.05.2019
 01.05.2019
 
 Element
+Anhang 02B
+Anhang 04A
 Anhang 03
 Anhang 02B
 Anhang 02E
@@ -2743,18 +2761,44 @@ Anhang 04B
 Anhang 05A
 
 20.01.2021
+23.06.2021
 30.06.2021
 30.06.2021
+24.11.2021
+24.11.2021
+01.12.2021
 
 01.03.2021
+01.01.2022
 01.08.2021
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Anhang 06
+Anhang 04A
 Anhang 03
 Anhang 03A
+Anhang 07
+Anhang 03A
+Anhang 05A
+
+01.12.2021
+01.12.2021
+01.12.2021
+
+01.01.2022
+01.01.2022
+01.01.2022
+
+Anhang 05B
+Anhang 05C
+Anhang 06
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt
@@ -2787,10 +2831,20 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+18-079
+18-081
 18-086
 19-017
 19-017
@@ -2814,8 +2868,15 @@ BAG-Fundstelle
 20-066
 20-133
 21-006
+21-060
 21-057
 21-057
+21-116
+21-123
+21-127
+21-127
+21-127
+21-127
 
 27
 
@@ -2841,22 +2902,30 @@ Art. 23 Abs. 1, b
 Art. 23 Abs. 1, c
 Art. 23 Abs. 1, c
 Art. 23 Abs. 2
-Art. 24 Abs. 1, Tabelle, "1 bis 4" /
+Art. 24 Abs. 1,
+Tabelle, "1 bis 4" /
 "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "5 bis 8" /
+Art. 24 Abs. 1,
+Tabelle, "5 bis 8" /
 "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "9 bis 16" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "17 bis 24" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "25 bis 40" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "41 bis 56" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "57 bis 92" /
-"Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "93 bis 128"
+Art. 24 Abs. 1,
+Tabelle, "9 bis 16"
 / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "17 bis
+24" / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "25 bis
+40" / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "41 bis
+56" / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "57 bis
+92" / "Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "93 bis
+128" / "Taxpunkte"
 
 Beschluss
 22.02.1995
@@ -3000,34 +3069,46 @@ geändert
 
 154.21
 Element
-Art. 24 Abs. 1, Tabelle, "129 bis
+Art. 24 Abs. 1,
+Tabelle, "129 bis
 164" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "165 bis
+Art. 24 Abs. 1,
+Tabelle, "165 bis
 200" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "201 bis
+Art. 24 Abs. 1,
+Tabelle, "201 bis
 236" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "237 bis
+Art. 24 Abs. 1,
+Tabelle, "237 bis
 272" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "273 bis
+Art. 24 Abs. 1,
+Tabelle, "273 bis
 308" / "Taxpunkte"
-Art. 24 Abs. 1, Tabelle, "über 308" /
-"Taxpunkte"
+Art. 24 Abs. 1,
+Tabelle, "über
+308" / "Taxpunkte"
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
-Art. 25 Abs. 1, Tabelle, "1 bis 4" /
+Art. 25 Abs. 1,
+Tabelle, "1 bis 4" /
 "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "5 bis 8" /
+Art. 25 Abs. 1,
+Tabelle, "5 bis 8" /
 "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "9 bis 16" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "17 bis 24" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "25 bis 40" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "41 bis 56" /
-"Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "9 bis 16"
+/ "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "17 bis
+24" / "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "25 bis
+40" / "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "41 bis
+56" / "Taxpunkte"
 
 28
 Beschluss
@@ -3148,22 +3229,30 @@ geändert
 
 29
 Element
-Art. 25 Abs. 1, Tabelle, "57 bis 92" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "93 bis 128"
-/ "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "129 bis
+Art. 25 Abs. 1,
+Tabelle, "57 bis
+92" / "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "93 bis
+128" / "Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "129 bis
 164" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "165 bis
+Art. 25 Abs. 1,
+Tabelle, "165 bis
 200" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "201 bis
+Art. 25 Abs. 1,
+Tabelle, "201 bis
 236" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "237 bis
+Art. 25 Abs. 1,
+Tabelle, "237 bis
 272" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "273 bis
+Art. 25 Abs. 1,
+Tabelle, "273 bis
 308" / "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "über 308" /
-"Taxpunkte"
+Art. 25 Abs. 1,
+Tabelle, "über
+308" / "Taxpunkte"
 Art. 30 Abs. 3
 Art. 30 Abs. 3
 Art. 32
@@ -3180,8 +3269,6 @@ Titel T5
 Art. T5-1
 Titel T6
 Art. T6-1
-Anhang 01
-Anhang 01
 
 154.21
 Beschluss
@@ -3268,8 +3355,6 @@ geändert
 20.06.2007
 09.11.2011
 09.11.2011
-07.05.2003
-06.08.2003
 
 01.08.1996
 01.08.2006
@@ -3287,8 +3372,6 @@ geändert
 01.09.2007
 01.01.2012
 01.01.2012
-01.08.2003
-01.01.2004
 
 eingefügt
 geändert
@@ -3306,8 +3389,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
-Inhalt geändert
 
 96-49
 06-63
@@ -3325,8 +3406,6 @@ Inhalt geändert
 07-75
 11-134
 11-134
-03-40
-03-79
 
 154.21
 
@@ -3337,9 +3416,13 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
+Anhang 01
 Anhang 02A
 
 Beschluss
+07.05.2003
+06.08.2003
 02.07.2008
 27.05.2009
 22.09.2010
@@ -3347,6 +3430,8 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.08.2003
+01.01.2004
 01.08.2008
 01.08.2009
 01.01.2011
@@ -3390,8 +3475,6 @@ Anhang 02B
 Anhang 02C
 Anhang 02C
 Anhang 02C
-Anhang 02C
-Anhang 02C
 
 23.10.1996
 23.10.1996
@@ -3430,8 +3513,6 @@ Anhang 02C
 20.09.1995
 23.10.1996
 26.11.1997
-21.10.1998
-27.10.1999
 
 01.01.1997
 01.01.1997
@@ -3443,8 +3524,8 @@ Anhang 02C
 01.08.2000
 01.01.2001
 01.08.2001
-01.01.2002
 01.01.2001
+01.01.2002
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3461,8 +3542,8 @@ Anhang 02C
 01.01.2013
 01.01.2013
 01.01.2014
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2019
@@ -3470,10 +3551,10 @@ Anhang 02C
 01.01.1996
 01.01.1997
 01.02.1998
-01.01.1999
-01.01.2000
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3517,10 +3598,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+03-40
+03-79
 08-73
 09-57
 10-71
@@ -3563,8 +3644,6 @@ BAG-Fundstelle
 95-63
 96-97
 98-2
-98-75
-99-92
 
 31
 
@@ -3580,8 +3659,12 @@ Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
+Anhang 02C
+Anhang 02C
 
 Beschluss
+21.10.1998
+27.10.1999
 25.10.2000
 24.10.2001
 20.10.2004
@@ -3593,6 +3676,8 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.1999
+01.01.2000
 01.01.2001
 01.01.2002
 01.01.2005
@@ -3676,8 +3761,6 @@ Anhang 02H
 Anhang 03
 Anhang 03
 Anhang 03
-Anhang 03
-Anhang 03
 
 23.10.2019
 26.11.1997
@@ -3692,8 +3775,6 @@ Anhang 03
 29.10.1997
 26.11.1997
 17.06.1998
-18.11.1998
-24.01.2001
 
 01.01.2020
 01.02.1998
@@ -3708,10 +3789,10 @@ Anhang 03
 01.01.1998
 01.02.1998
 01.09.1998
-01.02.1999
-01.02.2001
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3723,6 +3804,7 @@ Inhalt geändert
 Name und Inhalt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 aufgehoben
 Inhalt geändert
@@ -3739,7 +3821,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -3755,10 +3836,10 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+98-75
+99-92
 00-114
 01-75
 04-77
@@ -3800,8 +3881,6 @@ BAG-Fundstelle
 97-103
 98-2
 98-44
-99-1
-01-16
 
 154.21
 
@@ -3825,8 +3904,12 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
+Anhang 03
+Anhang 03
 
 Beschluss
+18.11.1998
+24.01.2001
 24.10.2001
 19.06.2002
 11.12.2002
@@ -3846,6 +3929,8 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.02.1999
+01.02.2001
 01.01.2002
 01.09.2002
 01.01.2003
@@ -3866,6 +3951,7 @@ Inkrafttreten
 
 Anhang 03
 Anhang 03A
+Anhang 03A
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -3883,6 +3969,7 @@ Anhang 04A
 
 30.06.2021
 30.06.2021
+24.11.2021
 25.10.1995
 20.10.1999
 25.10.2000
@@ -3900,6 +3987,7 @@ Anhang 04A
 
 01.08.2021
 01.08.2021
+01.01.2022
 01.01.1996
 01.01.2000
 01.01.2001
@@ -3915,40 +4003,33 @@ Anhang 04A
 01.01.2019
 01.01.2020
 
+Anhang 04A
 Anhang 04B
 Anhang 04B
 Anhang 04B
 Anhang 04B
 Anhang 04B
 Anhang 04B
-Anhang 04B
-Anhang 05A
-Anhang 05A
-Anhang 05A
 
+23.06.2021
 29.08.2007
 14.10.2009
 09.11.2011
 04.09.2013
 03.09.2014
 03.09.2014
-24.06.2020
-20.12.1995
-29.05.1996
-28.04.1999
 
+01.01.2022
 01.11.2007
 01.01.2010
 01.01.2012
 01.01.2014
 01.01.2015
 01.01.2015
-01.08.2020
-01.03.1996
-01.08.1996
-01.07.1999
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3982,6 +4063,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -3991,11 +4073,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+99-1
+01-16
 01-79
 02-40
 03-9
@@ -4015,6 +4096,7 @@ BAG-Fundstelle
 19-062
 21-057
 21-057
+21-123
 95-102
 99-90
 00-110
@@ -4029,22 +4111,23 @@ BAG-Fundstelle
 17-006
 18-081
 19-062
+21-060
 07-93
 09-119
 11-134
 13-72
 14-77
 14-77
-20-066
-96-11
-96-41
-99-42
 
 33
 
 154.21
 
 Element
+Anhang 04B
+Anhang 05A
+Anhang 05A
+Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
@@ -4062,6 +4145,10 @@ Anhang 05A
 Anhang 05A
 
 Beschluss
+24.06.2020
+20.12.1995
+29.05.1996
+28.04.1999
 12.05.1999
 27.10.1999
 17.11.1999
@@ -4079,6 +4166,10 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.08.2020
+01.03.1996
+01.08.1996
+01.07.1999
 01.08.1999
 01.01.2000
 01.03.2000
@@ -4110,6 +4201,12 @@ Anhang 05A
 01.01.2020
 01.01.2021
 
+Anhang 05A
+
+01.12.2021
+
+01.01.2022
+
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -4128,12 +4225,6 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
 
 20.12.1995
 24.04.1996
@@ -4153,12 +4244,6 @@ Anhang 05C
 10.02.2016
 25.04.2018
 20.11.2019
-26.02.1997
-17.09.2003
-23.03.2005
-17.10.2007
-29.04.2009
-23.12.2009
 
 01.03.1996
 01.07.1996
@@ -4178,12 +4263,6 @@ Anhang 05C
 01.04.2016
 01.06.2018
 01.01.2020
-01.05.1997
-01.01.2004
-01.06.2005
-01.01.2008
-01.07.2009
-01.03.2010
 
 Änderung
 Inhalt geändert
@@ -4200,6 +4279,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 Name und Inhalt
@@ -4207,6 +4290,8 @@ geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Name und Inhalt
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4220,12 +4305,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Name geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4233,6 +4312,10 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+20-066
+96-11
+96-41
+99-42
 99-51
 99-94
 00-2
@@ -4251,6 +4334,7 @@ BAG-Fundstelle
 19-076
 19-084
 20-133
+21-127
 96-10
 96-35
 97-1
@@ -4269,23 +4353,26 @@ BAG-Fundstelle
 16-016
 18-036
 19-076
-97-28
-03-88
-05-25
-07-108
-09-49
-10-10
 
 154.21
 
 34
 
 Element
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
@@ -4317,11 +4404,19 @@ Anhang 07
 Anhang 07
 
 Beschluss
+01.12.2021
+26.02.1997
+17.09.2003
+23.03.2005
+17.10.2007
+29.04.2009
+23.12.2009
 27.10.2010
 03.12.2014
 23.10.2019
 20.11.2019
 20.11.2019
+01.12.2021
 18.10.1995
 27.11.2002
 20.10.2004
@@ -4332,6 +4427,7 @@ Beschluss
 05.11.2014
 16.09.2015
 20.01.2021
+01.12.2021
 09.08.1995
 09.10.1996
 18.12.1996
@@ -4353,11 +4449,19 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2022
+01.05.1997
+01.01.2004
+01.06.2005
+01.01.2008
+01.07.2009
+01.03.2010
 01.01.2011
 01.02.2015
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
 01.01.1996
 01.01.2003
 01.01.2005
@@ -4368,6 +4472,7 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.03.2021
+01.01.2022
 01.10.1995
 01.01.1997
 01.04.1997
@@ -4388,40 +4493,22 @@ Inkrafttreten
 01.10.2018
 01.01.2020
 
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
+Anhang 07
 
-17.09.1997
-21.01.1998
-24.06.1998
-14.10.1998
-17.03.2004
-20.10.2004
-26.01.2005
-24.08.2005
-26.10.2005
-16.08.2006
+24.11.2021
 
-01.01.1998
-01.04.1998
-01.10.1998
-28.12.1998
-01.07.2004
-01.01.2005
-01.04.2005
-01.11.2005
-01.01.2006
-01.11.2006
+01.01.2022
 
 Änderung
+Inhalt geändert
+Name geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4458,22 +4545,21 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+21-127
+97-28
+03-88
+05-25
+07-108
+09-49
+10-10
 10-108
 15-4
 19-062
 19-078
 19-084
+21-127
 95-86
 03-4
 04-86
@@ -4484,6 +4570,7 @@ BAG-Fundstelle
 14-109
 15-64
 21-006
+21-127
 95-48
 96-85
 97-16
@@ -4503,16 +4590,7 @@ BAG-Fundstelle
 17-044
 18-059
 19-062
-97-75
-98-7
-98-45
-98-74
-04-24
-04-86
-05-11
-05-104
-05-129
-06-91
+21-116
 
 35
 Element
@@ -4536,6 +4614,16 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
 Anhang 09
 Anhang 09
 Anhang 09
@@ -4553,6 +4641,16 @@ Anhang 10
 
 154.21
 Beschluss
+17.09.1997
+21.01.1998
+24.06.1998
+14.10.1998
+17.03.2004
+20.10.2004
+26.01.2005
+24.08.2005
+26.10.2005
+16.08.2006
 20.06.2007
 29.10.2008
 29.10.2008
@@ -4589,6 +4687,16 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.1998
+01.04.1998
+01.10.1998
+28.12.1998
+01.07.2004
+01.01.2005
+01.04.2005
+01.11.2005
+01.01.2006
+01.11.2006
 01.09.2007
 01.01.2009
 01.01.2009
@@ -4643,6 +4751,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -4661,6 +4779,16 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+97-75
+98-7
+98-45
+98-74
+04-24
+04-86
+05-11
+05-104
+05-129
+06-91
 07-75
 08-124
 08-125
@@ -6411,7 +6539,7 @@ nach Zeitaufwand
 
 Anhang 3A: Gebührentarif der Gesundheits-, Sozial- und
 Integrationsdirektion
-(Stand 01.08.2021)
+(Stand 01.01.2022)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6437,7 +6565,7 @@ Bewilligungen für Verschreibung, Abgabe und Verabreichung von Betäubungs1.3.2
 mitteln zur Behandlung Betäubungsmittelabhängiger
 1.3.3 Bewilligungen im Heilmittelbereich
 1.3.4 Bewilligungen im Betäubungsmittelbereich
-1.4. Aufsichtrechtliche Massnahmen und Inspektionen
+1.4. Aufsichtsrechtliche Massnahmen und Inspektionen
 1.4.1 Aufsichtsrechtliche Massnahmen betreffend bewilligungsfreie Tätigkeiten
 1.4.2 Ordentliche Inspektionen von öffentlichen Apotheken
 1.4.3 Ordentliche Inspektionen von Spitalapotheken und Blutlager
@@ -6503,6 +6631,8 @@ Zulassung von Besoldungskosten im Lastenausgleich
 Betriebsbewilligungen für Heime
 Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushal2.6
 ten im Suchtbereich
+2.7
+Bewilligungen für Kindertagesstätten
 3.
 Gemeinsame Bestimmungen
 3.1
@@ -6545,7 +6675,7 @@ gebührenfrei
 gebührenfrei
 200 bis 2000
 100 bis 300
-
+300 bis 700
 es gilt der für die Bewilligungserteilung festgesetzte Gebührenrahmen
 nach Zeitaufwand
 gebührenfrei
@@ -6560,7 +6690,7 @@ gebührenfrei
 
 Anhang 4A: Gebührentarif der Direktion für Inneres und Justiz
 (mit Ausnahme der Grundbuchämter)
-(Stand 01.01.2020)
+(Stand 01.01.2022)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6673,7 +6803,7 @@ Reproduktion von Luftbildern, Karten, EDV-Zonenplänen und dgl. (wenn Format > A
 …
 …
 Gebühren des Kantonalen Jugendamts
-Verfügungen im Pflegekinderwesen, soweit nicht Kostenfreiheit besteht
+Bewilligungen im Bereich der stationären Unterbringung
 Adoptionsentscheide
 Verfügungen betreffend Absehen von der Zustimmung des leiblichen Elternteils für
 Adoptionen (sofern nicht zur Hauptsache geschlagen)
@@ -6719,7 +6849,7 @@ mindestens 500
 nach Zeitaufwand,
 mindestens 100
 
-100 bis 600
+200 bis 2000
 350 bis 800
 350 bis 500
 300 bis 500
@@ -7320,7 +7450,7 @@ BSG 215.326.2
 
 Anhang 5A: Gebührentarif der Sicherheitsdirektion
 (ohne SVSA und Kapo)
-(Stand 01.01.2021)
+(Stand 01.01.2022)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -7336,7 +7466,7 @@ Generalsekretariat
 ...
 Prüfung eines Gesuchs um Bewilligung von Kleinspielen
 Kontrolle auf den Grundstücken und in den Räumlichkeiten, die für die Durchführung
-von Kleinspielen bestimmt sind oder damit im Zusammenhang stehen
+von Kleinspielen bestimmt sind oder damit im Zusammenhang stehen.
 ...
 Amt für Bevölkerungsdienste
 Abteilung Zivilstands- und Bürgerrechtsdienst
@@ -7421,8 +7551,27 @@ Taxpunkte
 3.2
 3.2.1
 3.2.2
+4.
+4.1
 5.
 5.1
+5.1.1
+5.1.2 bis
+5.1.4
+5.1.5
+5.1.6
+5.1.7
+5.2
+5.2.1
+5.2.2
+5.3
+5.3.1
+
+1
+2
+3
+4
+5
 
 Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von ausländischen Einzelpersonen mit oder ohne minderjährige Kinder
 Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens bei Gesuchen von ausländischen Personen, die miteinander verheiratet
@@ -7440,51 +7589,14 @@ Bearbeitung von Anträgen zum Bürgerrecht nach Gemeindezusammenschlüssen pro
 Antrag (Art. 3 Abs. 2 und Art. 31 Abs. 1 KBüG)
 Die übrigen Gebühren des Zivilstandsdienstes richten sich nach der Gebührenverordnung des Bundes
 Abteilung Pass- und Identitätskartendienst
-Anbringen einer Richtigkeitsbescheinigung auf einer Ausweiskopie (Art. 15 EV AwG 4)
-Erstellung einer Ausweiskopie (Art. 15 EV AwG)
+Anbringen einer Richtigkeitsbescheinigung auf einer durch die Abteilung Pass- und
+Identitätskartendienst erstellten Ausweiskopie (Art. 15 EV AwG4), inklusive Kopie
+…
+Amt für Justizvollzug
+Prüfung von Gesuchen um Erteilung von Vollzugs- oder Betriebsbewilligungen an private Einrichtungen (Art. 14 Abs. 1 und 2 JVG 5)
 Amt für Bevölkerungsschutz, Sport und Militär
 Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisungen für den privaten Schutzraumbau, TWP 1984»
-pro Schutzraum bis 100 SP
-
-5.1.1
-5.1.2 bis
-...
-5.1.4
-5.1.5
-pro Schutzraum über 101 SP
-5.1.6
-...
-Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisun5.2
-gen für spezielle Schutzräume, TWS 1982», pro Schutzraum
-5.2.1
-...
-5.2.2
-...
-Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
-5.3
-den privaten Schutzraumbau, TWP 1984»
-5.3.1
-pro Schutzraum bis 100 SP
-5.3.2 –
-...
-5.3.4
-5.3.5
-pro Schutzraum über 101 SP
-5.3.6
-...
-Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
-5.4
-spezielle Schutzräume, TWS 1982», pro Schutzraum
-
-1
-2
-3
-4
-
-SR 210
-SR 211.112.2
-BSG 212.121
-BSG 123.22
+pro Schutzraum bis 50 SP
 
 240 bis 1000
 
@@ -7499,25 +7611,45 @@ kostenfrei
 100
 75
 
-15
-2
+17
 
-300
+100 bis 1000
 
-600
+240
 
-1600
+...
+pro Schutzraum 51 bis 200 SP
+...
+pro Schutzraum ab 201 SP
+Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisungen für spezielle Schutzräume, TWS 1982», pro Schutzraum
+...
+...
+Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
+den privaten Schutzraumbau, TWP 1984»
+pro Schutzraum bis 50 SP
 
-120
+SR 210
+SR 211.112.2
+BSG 212.121
+BSG 123.22
+BSG 341.1
 
-250
+360
+480
+480
 
-800
+180
 
 3
 
 154.21-A5A
 Taxpunkte
+5.3.2 –
+5.3.4
+5.3.5
+5.3.6
+5.3.7
+5.4
 5.4.1
 5.4.2
 5.5
@@ -7528,7 +7660,32 @@ Taxpunkte
 5.10
 5.11
 5.12
+5.13
+5.13.1
+5.13.2
 
+5.13.3
+5.13.4
+5.14
+5.14.1
+5.14.2
+5.14.3
+5.15
+5.15.1
+
+5.15.2
+5.15.2.1
+
+5.15.2.2
+
+5.16
+
+...
+pro Schutzraum 51 bis 200 SP
+...
+Pro Schutzraum ab 201 SP
+Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
+spezielle Schutzräume, TWS 1982», pro Schutzraum
 ...
 ...
 Bei nachträglichen Projektänderungen und Änderungsgesuchen von bestehenden
@@ -7536,22 +7693,142 @@ Schutzräumen bzw. für ausserordentliche Abnahmen können die Tarife gemäss 5.
 bis 5.4 bis zum zweifachen erhöht werden.
 Prüfung von Schutzraum-Befreiungsgesuchen, pro Gesuch
 Prüfung von Schutzraum-Aufhebungsgesuchen, pro Gesuch
-Prüfung von Schutzraumanpassungsgesuchen, pro Gesuch
+Prüfung von Schutzraum-Anpassungsgesuchen, pro Gesuch
 Keine Gebühren werden erhoben für den baulichen Zivilschutz betreffend Gesuche
 von Bund, Kanton, Gemeinden, Landeskirchen, Stiftungen und privaten Heimen mit
 mehrheitlich öffentlicher Beteiligung sowie für freiwillige Massnahmen.
 Abnahme und Betriebsgenehmigung, Kontrolle, Sperrung, teilweise Sperrung und
 Aufhebung von stationären Sportschiessanlagen, pro Anlage
 Betriebsgenehmigung von temporären Sportschiessanlagen, pro Anlage
-Bearbeitung von Plausibilitätsprüfungen, ab dem dritten Fall pro Zivilschutzorganisation und Jahr, pro Stellungnahme
+…
+Ausbildungen und Fachkurse im Bereich Bevölkerungsschutz und Zivilschutz
+Einsatz von hauptamtlicher Instruktorin / hauptamtlichem Instruktor / Ausbildnerin /
+Ausbildner für Dritte, pro Tag
+Die Gebühren für Ausbildungen für Dritte auf der Basis der Leistungsvereinbarung
+zwischen den Kantonen Bern, Solothurn, Basel-Landschaft, Basel-Stadt und Aargau
+folgen den in der Leistungsvereinbarung festgelegten Tarifen.
+Eintägige Fachkurse der Fachstelle Schulung Führungsorgane, pro Teilnehmerin oder Teilnehmer
+Zwei- oder mehrtägige Fachkurse der Fachstelle Schulung Führungsorgane, pro Teilnehmerin oder Teilnehmer
+Ausbildungs- und Kursunterlagen und Ausbildungs- und Kursmaterial Bevölkerungsschutz und Zivilschutz
+Führungsplakate schwarz/weiss, ein Satz pro Kalenderjahr kostenlos, exkl. Porto
+Führungsplakate schwarz/weiss, jedes weitere Blatt, exkl. Porto
+Meldezettelblock, pro Stück, inkl. Porto
+Räumlichkeiten Kasernenareal
+Die Gebühren für die Miete von Räumlichkeiten auf dem Kasernenareal richten sich
+nach der Preisliste «Kurzvermietungen armasuisse Immobilien, Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS».
+Besondere Tarife
+Für Jugend-, Schul-, Pfadfinder- und J+S-Anlässe sowie für karitative und gemeinnützige Organisationen und Behindertenorganisationen können bis 50% Rabatt auf die
+Nettomietkosten gewährt werden.
+Reservationen für ausserdienstliche Anlässe sind gebührenfrei, sofern die Bewilligung des Bereichs Schiesswesen und ausserdienstliche Tätigkeiten des VBS bei der
+Übergabe der Infrastruktur vorliegt.
+Parkplätze
 
-180
-210
-210
+240
+300
+300
 
-200
-50
+90
+90
+90
+
+250
 100
+
+800
+
+100
+200
+
+10
+8
+
+4
+
+154.21-A5A
+Taxpunkte
+5.16.1
+
+5.16.2
+5.16.2.1
+5.16.2.2
+5.16.2.3
+5.16.2.4
+
+5.16.2.5
+5.17
+5.17.1
+5.17.2
+5.17.3
+5.18
+5.18.1
+5.18.2
+5.18.3
+5.19
+5.20
+5.20.1
+5.20.2
+5.21
+5.21.1
+5.21.2
+5.21.3
+5.21.4
+
+Die Gebühren für die Parkplätze auf dem Kasernenareal richten sich nach der Preisliste «Kurzvermietungen armasuisse Immobilien, Eidgenössisches Departement für
+Verteidigung, Bevölkerungsschutz und Sport VBS».
+Parkplätze Zeughausareal und Kasernenstrasse
+Gebühren Parkticket (1-11 Stunden), pro Stunde
+Gebühren Parkticket (12-15 Stunden), insgesamt
+Jahresgebühr Parkkarte Mitarbeiterinnen und Mitarbeiter mit Arbeitsplatz auf dem
+Areal, pro Jahr
+Jahresgebühr Parkkarte Mitarbeiterinnen und Mitarbeiter mit Arbeitsplatz auf dem
+Areal, die Pikettdienst leisten oder mit persönlich zugewiesenem Dienstfahrzeug, pro
+Jahr
+Jahresgebühr Parkkarte Dritte, pro Jahr
+Weitere Gebühren Kasernenareal
+Aufwandgebühren bei Badgeverlust, pro Badge
+Aufwandgebühren bei Verlust eines mechatronischen Schlüssels, pro Schlüssel
+Aufwandgebühren bei Verlust eines mechanischen Schlüssels, für 1 Zylinder und 3
+Schlüssel
+Kantonale Militäraufgaben: Gebühren für Duplikate
+Duplikat des Dienstbüchleins vor der Rekrutenschule
+Duplikat des Dienstbüchleins nach der Rekrutenschule
+Duplikat des militärischen Leistungsausweises
+Pumptrack Miet- und Transportkosten, pro Miete à 4 Wochen, exkl. MwSt.
+Sportanhänger
+Miete Sportanhänger, Grundpauschale, exkl. MwSt.
+Miete Sportanhänger, pro Halbtag, exkl. MwSt.; der Übergabehalbtag wird dabei nicht
+verrechnet.
+Referate und Vorträge von Mitarbeiterinnen und Mitarbeitern des BSM für Dritte
+Referat oder Vortrag, Einsatzdauer bis zu einer Stunde, Einsatzort Kanton Bern, inkl.
+Spesen, exkl. MwSt.
+Referat oder Vortrag, Einsatzdauer bis zu einer Stunde, Einsatzort übrige Schweiz,
+inkl. Spesen, exkl. MwSt.
+Referat oder Vortrag, Einsatzdauer ab einer Stunde bis zu vier Stunden, Einsatzort
+Kanton Bern, inkl. Spesen, exkl. MwSt.
+Referat oder Vortrag, Einsatzdauer ab einer Stunde bis zu vier Stunden, Einsatzort
+übrige Schweiz, inkl. Spesen, exkl. MwSt.
+
+2
+24
+600
+300
+
+960
+30
+100
+200
+
+100
+200
+20
+1‘000
+80
+10
+
+150-200
+250-300
+250-300
+300-350
 
 1
 
@@ -7559,7 +7836,7 @@ Bearbeitung von Plausibilitätsprüfungen, ab dem dritten Fall pro Zivilschutzor
 
 Anhang 5B: Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes
 (SVSA)
-(Stand01.01.2020)
+(Stand 01.01.2022)
 Die nachstehenden Gebühren sind in Franken angegeben.
 Franken
 1.
@@ -7571,12 +7848,9 @@ Franken
 
 Prüfungen
 Praktische Prüfungen für Fahrzeugführerinnen und -führer
-Hauptkategorien A, B, C, D, BE, CE und DE (ganze Prüfung, Teilprüfung,
-Kategorie A einzeln oder in Zweiergruppen)
-Unterkategorien A1, B1, C1, D1, C1E und D1E (ganze Prüfung, Teilprüfung,
-Kategorie A1 einzeln oder in Zweiergruppen)
-Spezialkategorien F, G, M, Trolleybus und Taxi (ganze Prüfung, Teilprüfung,
-Kategorie M einzeln)
+Hauptkategorien A, B, C, D, BE, CE und DE (ganze Prüfung, Teilprüfung, Kategorie A einzeln oder in Zweiergruppen)
+Unterkategorien A1, B1, C1, D1, C1E und D1E (ganze Prüfung, Teilprüfung, Kategorie A1 einzeln oder in Zweiergruppen)
+Spezialkategorien F, G, M, Trolleybus und Taxi (ganze Prüfung, Teilprüfung, Kategorie M einzeln)
 Praktische Prüfungen für Schiffsführerinnen und -führer
 Kategorien A, D und E
 Kategorien B und C
@@ -7606,18 +7880,15 @@ Kontrollprüfungen und Kontrollfahrten aller Kategorien
 
 Andere, in diesem Tarif nicht ausdrücklich erwähnte praktische Prüfungen für
 Fahrzeugführerinnen und -führer und Schiffsführerinnen und -führer
-Theoretische Prüfung für Führerinnen und Führer von Fahrzeugen oder
-Schiffen
+Theoretische Prüfung für Führerinnen und Führer von Fahrzeugen oder Schiffen
 a Prüfung in Gruppen
 b Einzelprüfung
 c…
 d Einzelprüfung gemäss Chauffeurzulassungsverordnung (CZV)1
 Eignungsabklärungen
-Prüfung der verkehrspsychologischen Eignung durch Mitarbeiterinnen und
-Mitarbeiter des Strassenverkehrs- und Schifffahrtsamtes
-Abklärung der körperlichen Fahreignung von behinderten Personen
-Beratungsgespräche vor der formellen Abklärung der Fahreignung und der
-Fahrkompetenz (namentlich in Form von Kontrollfahrten)
+Prüfung der verkehrspsychologischen Eignung durch Mitarbeiterinnen und Mitarbeiter des Strassenverkehrs- und Schifffahrtsamtes
+Abklärung der körperlichen Fahreignung von Menschen mit körperlicher Behinderung
+Beratungsgespräche vor der formellen Abklärung der Fahreignung und der Fahrkompetenz (namentlich in Form von Kontrollfahrten)
 ...
 Fahrzeugprüfungen
 Leichte Motorwagen (ganze Prüfung, Teilprüfung)
@@ -7634,7 +7905,8 @@ SR 741.521
 
 100.– bis 300.–
 400.– bis 800.–
-Ansatz gemäss Prüfungsgebühr der entsprechenden Kategorie
+Ansatz gemäss Prüfungsgebühr der
+entsprechenden Kategorie
 80.– bis 400.–
 
 20.– bis 100.–
@@ -7651,6 +7923,8 @@ gebührenfrei
 120.– bis 600.–
 
 2
+
+154.21-A5B
 1.8.4
 1.8.5
 1.8.6
@@ -7662,19 +7936,19 @@ gebührenfrei
 1.8.12
 1.8.13
 
-154.21-A5B
 Leichte Arbeitsmaschinen (ganze Prüfung, Teilprüfung)
 Schwere Arbeitsmaschinen (ganze Prüfung, Teilprüfung)
-Arbeitskarren (gewerbliche und landwirtschaftliche) bis 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
-Arbeitskarren (gewerbliche und landwirtschaftliche) über 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
-Anhänger bis 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze Prüfung, Teilprüfung)
-Anhänger über 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze
-Prüfung, Teilprüfung)
-Tiefganganhänger (ganze Prüfung, Teilprüfung)
-Motorräder, Kleinmotorräder, Dreiräder, Motorfahrräder (ganze Prüfung,
+Arbeitskarren (gewerbliche und landwirtschaftliche) bis 3'500 kg Gesamtgewicht
+(ganze Prüfung, Teilprüfung)
+Arbeitskarren (gewerbliche und landwirtschaftliche) über 3'500 kg Gesamtgewicht
+(ganze Prüfung, Teilprüfung)
+Anhänger bis 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze Prüfung,
 Teilprüfung)
-Periodische Nachprüfungen inkl. Nachprüfung nach Polizeirapport (alle
-Fahrzeugkategorien)
+Anhänger über 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze Prüfung,
+Teilprüfung)
+Tiefganganhänger (ganze Prüfung, Teilprüfung)
+Motorräder, Kleinmotorräder, Dreiräder, Motorfahrräder (ganze Prüfung, Teilprüfung)
+Periodische Nachprüfungen inkl. Nachprüfung nach Polizeirapport (alle Fahrzeugkategorien)
 Nachkontrollen nach Beanstandungen
 a ohne Voranmeldung
 b mit Voranmeldung (ganze Prüfung)
@@ -7682,35 +7956,32 @@ b mit Voranmeldung (ganze Prüfung)
 1.8.14 ...
 1.8.15 Andere Teilprüfung nach Beanstandung
 1.8.16 Rauch- und Geräuschmessungen
-Andere in diesem Tarif nicht ausdrücklich erwähnte Prüfungen von Fahrzeu1.8.17
-gen, Fahrzeugteilen oder technischen Änderungen
+Andere in diesem Tarif nicht ausdrücklich erwähnte Prüfungen von Fahrzeugen,
+1.8.17
+Fahrzeugteilen oder technischen Änderungen
 a mit geringerem Aufwand
 b mit grösserem Aufwand
 Datenkontrolle bei Zulassungsdokumenten (z.B. Teilgenehmigungen, Prüfbe1.8.18
 richte) und andere Vorabklärungen zur Durchführung von Prüfungen
-Bearbeiten von Prüfberichten (APS/Konformitätserklärung oder 1.8.19
-beglaubigung)
-Bearbeitungsaufwand/Teilprüfung aufgrund einer Rückrufaktion durch die
-1.8.20
-Bundesbehörde oder den Importeur
+1.8.19 Bearbeiten von Prüfberichten (APS/Konformitätserklärung oder -beglaubigung)
+Bearbeitungsaufwand/Teilprüfung aufgrund einer Rückrufaktion durch die Bun1.8.20
+desbehörde oder den Importeur
 a mit geringem Aufwand
 b mit grösserem Aufwand
-Bearbeitung von asa-Prüfberichten für Räder sowie von Prüfberichten der
+Bearbeitung von asa-Prüfberichten für Räder sowie von Prüfberichten der durch
 1.9
-durch das Gewerbe geprüften Fahrzeuge
+das Gewerbe geprüften Fahrzeuge
 1.10
 
-Prüfung von Fahrzeugabänderungen für körperlich Behinderte
+Prüfung von Fahrzeugabänderungen für Menschen mit körperlicher Behinderung
 
 Schiffsprüfungen
-Abnahmeprüfung, Sonderprüfung, periodische Prüfung, Prüfung von Amtes
-wegen oder aufgrund einer Rückrufaktion durch die Bundesbehörde, den
+Abnahmeprüfung, Sonderprüfung, periodische Prüfung, Prüfung von Amtes wegen oder aufgrund einer Rückrufaktion durch die Bundesbehörde, den Hersteller
 1.11.1
-Hersteller oder den Importeur, Daten- und Ausrüstungskontrolle, Ausmessungen, Nachprüfung, Teilprüfung
+oder den Importeur, Daten- und Ausrüstungskontrolle, Ausmessungen, Nachprüfung, Teilprüfung
 a Vergnügungsschiffe und Sportboote
 b Schiffe für gewerbsmässigen Personen- und Warentransport
 c Schiffe besonderer Bauart
-d Geräuschmessung
 
 Franken
 120.– bis 600.–
@@ -7724,7 +7995,8 @@ Franken
 60.– bis 300.–
 
 30.– bis 150.–
-Ansatz gemäss Prüfungsgebühr der entsprechenden Kategorie
+Ansatz gemäss Prüfungsgebühr der
+entsprechenden Kategorie
 60.– bis 300.–
 60.– bis 300.–
 
@@ -7744,105 +8016,98 @@ Fahrzeug pro Person
 50.– bis 300.–
 150.– bis 750.–
 150.– bis 750.–
-100.– bis 400.–
 
 3
 
 154.21-A5B
-
+d Geräuschmessung
 1.11.2 Administrative Kontrolle bei Beanstandungen
-Behandlung eines Gesuchs zum Ablegen einer Prüfung in einem anderen
 1.12
-Kanton
+Behandlung eines Gesuchs zum Ablegen einer Prüfung in einem anderen Kanton
 1.13
 Verspätetes Abmelden oder Fernbleiben von einer Prüfung
 1.13.1 Fernbleiben ohne Abmeldung
+
 1.13.2
 
-Eingang der Abmeldung später als auf der Prüfungseinladung ausdrücklich
-vermerkt
+Eingang der Abmeldung später als auf der Prüfungseinladung ausdrücklich vermerkt
 a Fahrzeugprüfung, praktische oder theoretische Prüfungen von Fahrzeugführerinnen und Fahrzeugführern
-b Schiffsprüfung, praktische oder theoretische Prüfungen von Schiffsführerinnen und Schiffsführern
-
-1.13.3
-
-Eingang der Meldung über die Ausserverkehrsetzung später als auf der
-Prüfungseinladung ausdrücklich vermerkt
-
-1.13.4 Nichteinhalten der Fristen für die Nachkontrolle ohne Abmeldung
-Nichtdurchführung oder Abbruch einer Führer-, Fahrzeug- oder Schiffsprüfung infolge von Umständen, welche die betroffene Person zu vertreten hat,
-1.14
-oder aufgrund von Schäden am Fahrzeug oder Schiff, welche eine Prüfung
-nicht zulassen.
-Aufwandentschädigung für die Vorbereitung/Disposition einer Kontrollprüfung
-1.14.1 oder Kontrollfahrt, wenn auf die Durchführung der Kontrollpüfung oder Kontrollfahrt durch die betroffene Person verzichtet wird.
-Terminverschiebungen oder Behandlung von Gesuchen im Zusammenhang
-1.15
-mit Prüfaufträgen für Führer-, Fahrzeug-, Schiffs- und Schiffsführerprüfungen
-Terminverschiebungen unter Einhaltung der Abmeldefristen über das Online1.16
-Dispositionsportal des SVSA für Motorfahrzeugprüfungen
-2.
-Aufsicht
-Autorisierte Betriebe zur Selbstabnahme von Neufahrzeugen und neuen
-2.1
-Schiffen
-2.1.1 Instruktionskurs (pro Tag/pro Person)
-2.1.2 Ermächtigung (Betrieb)
-2.1.3 Ermächtigung (Person)
-2.1.4 Periodische Überprüfung
-2.2
-Fahrschulen, Fahrlehrerinnen und Fahrlehrer
-Inspektion von Fahrschulen im Zusammenhang mit der Einhaltung von
-2.2.1
-Vorschriften zur Berufsausübung
-2.2.2 Inspektion von Verkehrskundeunterricht (VKU)
-2.2.3 Inspektion der praktischen Grundschulung für Motorradfahrschüler (PGS)
-2.2.4
-
-2.2.5
-
-Inspektion von Fahrunterricht
-Nichteinhalten der Melde- und Registrierungspflichten im Meldesystem VKU
-und PGS (Erfassen, Löschen, Ändern von Kursen, Terminen, Teilnehmerinnen und Teilnehmern, Kursleiterinnen und Kursleitern usw.)
-a verspätetes Ein- oder Austragen von Kursen oder Schulungen (vor Kursoder Schulungsdurchführung)
 
 Franken
+100.– bis 400.–
 30.– bis 120.–
 20.– bis 100.–
-
-Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
+Ansatz gemäss Prüfungsgebühr der
+entsprechenden
+Prüfung
 
 30.– bis 150.–
-Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
-Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
+
+Ansatz gemäss Prüfungsgebühr der
+entsprechenden
+Prüfung
+Ansatz gemäss PrüEingang der Meldung über die Ausserverkehrsetzung später als auf der Prüfungsfungsgebühr der
+1.13.3
+einladung ausdrücklich vermerkt
+entsprechenden
+Prüfung
+1.13.4 Nichteinhalten der Fristen für die Nachkontrolle ohne Abmeldung
 20.– bis 100.–
-Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
+Nichtdurchführung oder Abbruch einer Führer-, Fahrzeug- oder Schiffsprüfung in- Ansatz gemäss Prüfolge von Umständen, welche die betroffene Person zu vertreten hat, oder auffungsgebühr der
+1.14
+grund von Schäden am Fahrzeug oder Schiff, welche eine Prüfung nicht zulasentsprechenden
+sen.
+Prüfung
+Aufwandentschädigung für die Vorbereitung/Disposition einer Kontrollprüfung o1.14.1 der Kontrollfahrt, wenn auf die Durchführung der Kontrollpüfung oder Kontrollfahrt
 80.– bis 400.–
+durch die betroffene Person verzichtet wird.
+Terminverschiebungen oder Behandlung von Gesuchen im Zusammenhang mit
+1.15
 20.– bis 100.–
+Prüfaufträgen für Führer-, Fahrzeug-, Schiffs- und Schiffsführerprüfungen
+Terminverschiebungen unter Einhaltung der Abmeldefristen über das Online-Dis1.16
 gebührenfrei
-
-60.– bis 100.–
+positionsportal des SVSA für Motorfahrzeugprüfungen
+2.
+Aufsicht
+2.1
+Autorisierte Betriebe zur Selbstabnahme von Neufahrzeugen und neuen Schiffen
+2.1.1 Instruktionskurs (pro Tag/pro Person)
+60.– bis 300.–
+2.1.2 Ermächtigung (Betrieb)
 120.– bis 300.–
+2.1.3 Ermächtigung (Person)
 120.– bis 300.–
+2.1.4 Periodische Überprüfung
 120.– bis 300.–
-
+2.2
+Fahrschulen, Fahrlehrerinnen und Fahrlehrer
+Inspektion von Fahrschulen im Zusammenhang mit der Einhaltung von Vorschrif2.2.1
 120.– bis 600.–
+ten zur Berufsausübung
+2.2.2 Inspektion von Verkehrskundeunterricht (VKU)
 120.– bis 600.–
+2.2.3 Inspektion der praktischen Grundschulung für Motorradfahrschüler (PGS)
 120.– bis 600.–
 300.– bis 1500.– je
+2.2.4 Inspektion von Fahrunterricht
 Inspektorin oder Inspektor
-
-30.– bis 150.–
+Nichteinhalten der Melde- und Registrierungspflichten im Meldesystem VKU und
+2.2.5 PGS (Erfassen, Löschen, Ändern von Kursen, Terminen, Teilnehmerinnen und
+Teilnehmern, Kursleiterinnen und Kursleitern usw.)
+b Schiffsprüfung, praktische oder theoretische Prüfungen von Schiffsführerinnen
+und Schiffsführern
 
 4
 
 154.21-A5B
 Franken
-b verspätetes Ein- oder Austragen von Kurs- oder Schulungsteilnehmenden
-(vor Kurs- oder Schulungsdurchführung)
+a verspätetes Ein- oder Austragen von Kursen oder Schulungen (vor Kurs- oder
+Schulungsdurchführung)
+b verspätetes Ein- oder Austragen von Kurs- oder Schulungsteilnehmenden (vor
+Kurs- oder Schulungsdurchführung)
 c Meldung von Kursen oder Schulungen nach deren Durchführung
 d Meldung von Kurs- oder Schulungsteilnehmenden (nach Kurs- oder Schulungsdurchführung)
-
 2.2.6
 2.2.7
 2.3
@@ -7865,15 +8130,14 @@ d Meldung von Kurs- oder Schulungsteilnehmenden (nach Kurs- oder Schulungsdurchf
 3.2.1
 3.2.2
 
-Nichtdurchführung oder Abbruch einer Inspektion infolge von Umständen,
-welche die betroffene Person zu vertreten hat
-Andere Aufsichtstätigkeiten gegenüber Fahrschulen, Fahrlehrerinnen und
-Fahrlehrern
-Datenaufnahme und andere Erhebungen (z.B. Audits) zur Sicherstellung der
-Aufsicht über Fachbetriebe und deren Einrichtungen
-Datenaufnahme und andere Erhebungen zur Registrierung und Überprüfung
-von Fachbetrieben
-Datenaufnahme und andere Erhebungen zur Registrierung von Prüfeinrichtungen und deren Konformität (Wartungsnachweis usw.)
+Nichtdurchführung oder Abbruch einer Inspektion infolge von Umständen, welche
+die betroffene Person zu vertreten hat
+Andere Aufsichtstätigkeiten gegenüber Fahrschulen, Fahrlehrerinnen und Fahrlehrern
+Datenaufnahme und andere Erhebungen (z.B. Audits) zur Sicherstellung der Aufsicht über Fachbetriebe und deren Einrichtungen
+Datenaufnahme und andere Erhebungen zur Registrierung und Überprüfung von
+Fachbetrieben
+Datenaufnahme und andere Erhebungen zur Registrierung von Prüfeinrichtungen
+und deren Konformität (Wartungsnachweis usw.)
 Ausweise
 Ausweise für Führerinnen und Führer von Motorfahrzeugen, Motorfahrrädern,
 Schiffen sowie für Fahrlehrerinnen und Fahrlehrer
@@ -7883,30 +8147,24 @@ b zum Ablegen einer Führer- oder Teilführerprüfung für Motorfahrzeuge oder
 Schiffe im Kanton Bern durch ausserkantonale Bewerberinnen oder Bewerber
 c und d ...
 Ausstellen, Austauschen oder Verlängern der Gültigkeitsdauer eines Lernfahr- oder Führerausweises
-Eintragen, Umwandeln oder Löschen von Kategorien (inkl. Spezial- und
-Unterkategorien), Beschränkungen, Zusatzangaben (Codes) usw. (Freiwillige
-Löschungen von Kategorien erfolgen gebührenfrei, ausser bei gleichzeitigem
-Umtausch in einen Führerausweis im Kreditkartenformat.)
+Eintragen, Umwandeln oder Löschen von Kategorien (inkl. Spezial- und Unterkategorien), Beschränkungen, Zusatzangaben (Codes) usw. (Freiwillige Löschungen von Kategorien erfolgen gebührenfrei, ausser bei gleichzeitigem Umtausch in
+einen Führerausweis im Kreditkartenformat.)
 Ausbildungsbewilligung für Ausbildnerinnen und Ausbildner von Lastwagenführerlehrlingen
-Ausstellen oder Verlängern der Gültigkeitsdauer eines internationalen Führerausweises oder eines internationalen Zertifikats für Führerinnen und Führer
-von Sport- und Freizeitschiffen
+Ausstellen oder Verlängern der Gültigkeitsdauer eines internationalen Führerausweises oder eines internationalen Zertifikats für Führerinnen und Führer von
+Sport- und Freizeitschiffen
 Freiwilliger oder gesetzlich zwingender Umtausch des bisherigen Führerausweises in einen Führerausweis im Kreditkartenformat
 Anhang oder schriftliche Ergänzungen zum Führerausweis im Kreditkartenformat
-Andere, in diesem Tarif nicht ausdrücklich erwähnte Ausweise, Bewilligungen
-oder Bestätigungen an Inhaberinnen und Inhaber von Führerausweisen oder
-Fahrlehrerinnen und Fahrlehrer
-Ausweise für Halterinnen und Halter von Motorfahrzeugen, Schiffen sowie
-Motorfahrrädern
+Andere, in diesem Tarif nicht ausdrücklich erwähnte Ausweise, Bewilligungen oder Bestätigungen an Inhaberinnen und Inhaber von Führerausweisen oder Fahrlehrerinnen und Fahrlehrer
+Ausweise für Halterinnen und Halter von Motorfahrzeugen, Schiffen sowie Motorfahrrädern
 Ausstellen einer neuen Kombination Halterin/Halter, Fahrzeug/Schiff, Kontrollschild oder Kennzeichen/Kontrollmarke
-Ausstellen eines Kollektivfahrzeugausweises für Motorfahrzeuge, Anhänger
-oder Schiffe
+Ausstellen eines Kollektivfahrzeugausweises für Motorfahrzeuge, Anhänger oder
+Schiffe
 
 30.– bis 150.–
 30.– bis 150.–
 30.– bis 150.–
-Ansatz gemäss Gebühr
-der entsprechenden
-Inspektion
+30.– bis 150.–
+Ansatz gemäss Gebühr der entsprechenden Inspektion
 60.– bis 300.–
 
 120.– bis 600.–
@@ -7932,7 +8190,6 @@ Inspektion
 
 154.21-A5B
 Franken
-
 3.2.3
 3.2.4
 3.2.5
@@ -7957,13 +8214,12 @@ Franken
 3.3
 3.3.1
 
-Ändern der Haftpflichtversicherung, des Fahrzeugbeschriebes, Eintragen
-oder Löschen von Auflagen, Verfügungen oder Bewilligungen, Verlängern
-eines befristeten Ausweises
+Ändern der Haftpflichtversicherung, des Fahrzeugbeschriebes, Eintragen oder Löschen von Auflagen, Verfügungen oder Bewilligungen, Verlängern eines befristeten Ausweises
 Gültigmachen eines annullierten Ausweises
 Austausch eines gültigen Ausweises
 Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Ersatzfahrzeugausweises oder einer Ersatzfahrzeugbewilligung
-Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Tagesausweises für ein Motorfahrzeug oder einen Anhänger (inkl. allfällige Kontrollschilder)
+Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Tagesausweises
+für ein Motorfahrzeug oder einen Anhänger (inkl. allfällige Kontrollschilder)
 Kaution für die Abgabe von Tageskontrollschildern
 ...
 Behandlung eines Gesuches um Erteilung eines Kollektivfahrzeugausweises
@@ -7972,28 +8228,30 @@ b für Schiffe
 Periodische Überprüfung der Voraussetzungen zum Besitz von Kollektivfahrzeugausweisen
 a für Motorfahrzeuge und Anhänger
 b für Schiffe
-Andere, in diesem Tarif nicht ausdrücklich erwähnte Ausweise, Bewilligungen
-oder Bestätigungen
+Andere, in diesem Tarif nicht ausdrücklich erwähnte Ausweise, Bewilligungen oder Bestätigungen
 a an Halterinnen und Halter von Motorfahrzeugen oder Schiffen
 b an Halterinnen und Halter von Motorfahrrädern
 ...
-Ausstellen eines Mofaausweises an Halterinnen und Halter von Motorfahrrädern sowie Hersteller oder Importeure von Motorfahrrädern
+Ausstellen eines Mofaausweises an Halterinnen und Halter von Motorfahrrädern
+sowie Hersteller oder Importeure von Motorfahrrädern
 Eintrag und administrative Bearbeitung Code 178 „Halterwechsel verboten“
 ...
 Bewilligung, ein Fahrzeug befristet mit ausserkantonalen Kontrollschildern im
 Kanton Bern zu verwenden
 Erstmalige Aufnahme von Schiffsdaten im elektronischen Informationssystem
-Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer einer Tagesbewilligung für Schiffe
+Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer einer Tagesbewilligung
+für Schiffe
 Sonderbewilligungen:
-Rad-, motor-, marschsportliche oder nautische Veranstaltungen sowie nautische Bewilligungen
-a lokale und regionale radsportliche sowie marschsportliche und ähnliche
-Veranstaltungen
+Rad-, motor-, marschsportliche oder nautische Veranstaltungen sowie nautische
+Bewilligungen
+a lokale und regionale radsportliche sowie marschsportliche und ähnliche Veranstaltungen
 b überregionale radsportliche Veranstaltungen sowie Mehrkämpfe
 c motorsportliche Veranstaltungen ohne Renncharakter
 d übrige motorsportliche Veranstaltungen
 e nautische Veranstaltungen
 f nautische Bewilligungen
 g Zuschlag für aufwändige Korrespondenzen, Besichtigungen oder Besprechungen
+h Zuschlag für beschleunigte Bearbeitung von zu spät eingereichten Gesuchen
 
 20.– bis 60.–
 20.– bis 60.–
@@ -8019,13 +8277,14 @@ g Zuschlag für aufwändige Korrespondenzen, Besichtigungen oder Besprechungen
 20.– bis 100.–
 10.– bis 50.–
 
-70.– bis 350.–
 100.– bis 500.–
+140.– bis 700.–
 100.– bis 500.–
 200.– bis 1000.–
 150.– bis 750.–
 150.– bis 750.–
 100.– bis 500.–
+50.– bis 250.–
 
 6
 
@@ -8048,12 +8307,11 @@ Franken
 3.4.2
 3.4.3
 
-h Zuschlag für beschleunigte Bearbeitung von zu spät eingereichten Gesuchen
+i publikumswirksame Grossveranstaltungen und Veranstaltungen mit nationalem
+und internationalem Charakter
 Ausnahmefahrzeuge und Ausnahmetransporte
-a Bewilligungen mit Gesamtgewicht bis 40 Tonnen, Länge bis 25 m, Breite
-bis 3 m, Höhe bis 4 m, Überhang vorne bis 5 m, Überhang hinten bis 7 m,
-bis 3 Hin- und Rückfahrten zu einem gleichbleibenden Ablade-/Einsatzort,
-Gültigkeit höchstens ein Monat
+a Bewilligungen mit Gesamtgewicht bis 40 Tonnen, Länge bis 25 m, Breite bis 3
+m, Höhe bis 4 m, Überhang vorne bis 5 m, Überhang hinten bis 7 m, bis 3 Hinund Rückfahrten zu einem gleichbleibenden Ablade-/Einsatzort, Gültigkeit höchstens ein Monat
 b höchstens einjährige Bewilligungen entsprechend Buchstabe a
 c mehrjährige Bewilligungen entsprechend Buchstabe a
 d Zuschläge für Bewilligungen, bei denen der Rahmen gemäss Buchstabe a
@@ -8064,33 +8322,35 @@ d Zuschläge für Bewilligungen, bei denen der Rahmen gemäss Buchstabe a
 4. Überhang vorne und/oder hinten
 5. pro zusätzliche Strecke oder Fahrt
 6. pro weiteren Gültigkeitsmonat
-e Dauerbewilligungen für Motorschlitten, Pistenfahrzeuge, landwirtschaftliche Ausnahmefahrzeuge, Schaustellerfahrzeuge
+e Dauerbewilligungen für Motorschlitten, Pistenfahrzeuge, landwirtschaftliche
+Ausnahmefahrzeuge, Schaustellerfahrzeuge
 f Sonderverarbeitung zu spät eingereichter Gesuche
 Sonntags- und Nachtfahrbewilligungen
-a Bewilligungen mit einer Gültigkeit von höchstens einem Monat sowie
-Bewilligungen für Fahrten im Interesse der Öffentlichkeit
+a Bewilligungen mit einer Gültigkeit von höchstens einem Monat sowie Bewilligungen für Fahrten im Interesse der Öffentlichkeit
 b Bewilligungen mit mehrmonatiger Gültigkeit
-Verwendung von Fahrzeugen ohne Kontrollschilder und ohne Fahrzeugausweis im werkinternen Verkehr auf öffentlichen Strassen
+Verwendung von Fahrzeugen ohne Kontrollschilder und ohne Fahrzeugausweis
+im werkinternen Verkehr auf öffentlichen Strassen
 a Bewilligung für höchstens ein Jahr
 b Bewilligung mit mehrjähriger Gültigkeit
 c Zufügen weiterer Fahrzeuge zu einer laufenden mehrjährigen Bewilligung,
 auch über den Gebührenrahmen gemäss Buchstabe b hinaus
-Andere nicht ausdrücklich erwähnte Sonderbewilligungen nach eidgenössischem oder kantonalem Recht
+Andere nicht ausdrücklich erwähnte Sonderbewilligungen nach eidgenössischem
+oder kantonalem Recht
 a mit geringem Aufwand
 b mit mittlerem Aufwand
 c mit grossem Aufwand
 ...
 Versuchsfahrten
 Kontrollschilder und Kennzeichen
-Abgabe oder Ersatz von Kontrollschildern für ein Motorfahrzeug, Schiff,
-Motorfahrrad oder einen Anhänger
+Abgabe oder Ersatz von Kontrollschildern für ein Motorfahrzeug, Schiff, Motorfahrrad oder einen Anhänger
 a Einzelschild
 b Schilderpaar
-Ausgabe vorübergehend hinterlegter Kontrollschilder für ein Motorfahrzeug
-oder einen Anhänger
-Verlängerung der Hinterlegungsdauer von Kontrollschildern für ein Motorfahrzeug oder einen Anhänger um ein Jahr
+Ausgabe vorübergehend hinterlegter Kontrollschilder für ein Motorfahrzeug oder
+einen Anhänger
+Verlängerung der Hinterlegungsdauer von Kontrollschildern für ein Motorfahrzeug
+oder einen Anhänger um ein Jahr
 
-50.– bis 250.–
+1'000.- bis 5'000.-
 
 50.– bis 250.–
 80.– bis 400.–
@@ -8126,17 +8386,15 @@ Verlängerung der Hinterlegungsdauer von Kontrollschildern für ein Motorfahrzeu
 
 154.21-A5B
 Franken
-
 3.4.4
 
-Gebühr für die administrative Übertragung einer Kontrollschildnummer unter
-Motorfahrzeughalterinnen und Motorfahrzeughaltern oder die Übertragung
-auf ein anderes Schiff
+Gebühr für die administrative Übertragung einer Kontrollschildnummer unter Motorfahrzeughalterinnen und Motorfahrzeughaltern oder die Übertragung auf ein
+anderes Schiff
 a bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer
 b in allen übrigen Fällen
-c Die Gebühr wird nicht erhoben bei der Übertragung von Kontrollschildern
-für landwirtschaftliche Fahrzeuge, Arbeits- und Ausnahmefahrzeuge sowie
-bei der Übertragung von Kontrollschildern infolge Erbgangs bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer.
+c Die Gebühr wird nicht erhoben bei der Übertragung von Kontrollschildern für
+landwirtschaftliche Fahrzeuge, Arbeits- und Ausnahmefahrzeuge sowie bei der
+Übertragung von Kontrollschildern infolge Erbgangs bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer.
 
 3.4.5
 3.4.6
@@ -8148,8 +8406,7 @@ Zuschlag bei Expressbehandlung von Kontrollschilderbestellungen
 
 3.4.8
 
-Rücktritt nach einem Online-Kontrollschildererwerb (Art. 26a StrVV) bei
-einem Erwerbsbetrag ab CHF 100.–
+Rücktritt nach einem Online-Kontrollschildererwerb (Art. 26a StrVV) bei einem Erwerbsbetrag ab CHF 100.–
 
 3.4.9
 3.5
@@ -8168,42 +8425,37 @@ einem Erwerbsbetrag ab CHF 100.–
 
 4.1.6
 4.1.7
+4.2
 
 Bewilligung zur Weiterverwendung des bisherigen Schiffskontrollschildes
 ...
 Bewilligung von technischen Änderungen an Fahrzeugen und Schiffen
 Ausstellen von Duplikaten für Bewilligungen oder Ausweise
-Nachträgliches Ändern von Adressdaten und Personalien in bestehenden
-Bewilligungen oder Ausweisen oder in den elektronischen Datenbanken
-(Ausser bei gleichzeitigem Umtausch in einen Führerausweis im Kreditkartenformat)
+Nachträgliches Ändern von Adressdaten und Personalien in bestehenden Bewilligungen oder Ausweisen oder in den elektronischen Datenbanken (Ausser bei
+gleichzeitigem Umtausch in einen Führerausweis im Kreditkartenformat)
 Administrativmassnahmen
-Massnahmen gegenüber Führerinnen und Führern von Fahrzeugen und
-Schiffen
+Massnahmen gegenüber Führerinnen und Führern von Fahrzeugen und Schiffen
 Verweigerung
 a der Erteilung eines Lernfahrausweises
 b der Zulassung zur Führerprüfung
-c der prüfungsfreien Erteilung eines schweizerischen Führerausweises im
-Austausch gegen einen ausländischen Führerschein
+c der prüfungsfreien Erteilung eines schweizerischen Führerausweises im Austausch gegen einen ausländischen Führerschein
 Verwarnungen gemäss SVG, VZV und BSG
-Entzug oder Aberkennung des Lernfahr-, Motorfahrzeugführer- oder Schiffsführerausweises, ausser bei vorsorglichen Entzügen oder Aberkennungen
-wegen körperlicher oder geistiger Krankheit
-Fahrverbot für Fahrzeuge, für die ein Führerausweis nicht erforderlich ist, und
-für Fuhrleute, ausser bei vorsorglichen Fahrverboten wegen körperlicher oder
-geistiger Krankheit
+Entzug oder Aberkennung des Lernfahr-, Motorfahrzeugführer- oder Schiffsführerausweises, ausser bei vorsorglichen Entzügen oder Aberkennungen wegen körperlicher oder geistiger Krankheit
+Fahrverbot für Fahrzeuge, für die ein Führerausweis nicht erforderlich ist, und für
+Fuhrleute, ausser bei vorsorglichen Fahrverboten wegen körperlicher oder geistiger Krankheit
 Verkehrsunterricht
 a Anordnung nach Artikel 40 VZV oder Weiterbildungskurs für Fahrzeugführerinnen und -führer
 b Ausbleibegebühr
-Behandlung eines Gesuchs um Rückgabe eines entzogenen Lernfahr- oder
-Führerausweises oder um Aufhebung eines Fahrverbotes oder einer Verweigerungsverfügung.
-Alle übrigen, in Ziffer 4.1 nicht ausdrücklich erwähnten Verfügungen und
-Massnahmen nach SVG, VZV und BSG
+Behandlung eines Gesuchs um Rückgabe eines entzogenen Lernfahr- oder Führerausweises oder um Aufhebung eines Fahrverbotes oder einer Verweigerungsverfügung.
+Alle übrigen, in Ziffer 4.1 nicht ausdrücklich erwähnten Verfügungen und Massnahmen nach SVG, VZV und BSG
+Massnahmen gegenüber Fahrlehrerinnen und Fahrlehrern
 
 100.– bis 300.–
 50.– bis 250.–
 
 10.– bis 50.–
-5 bis 15 Prozent des
-Erwerbsbetrages,
+5 bis 15 Prozent
+des Erwerbsbetrages,
 mindestens 50.–
 60.– bis 200.–
 30.– bis 150.–
@@ -8227,8 +8479,6 @@ gebührenfrei
 
 154.21-A5B
 Franken
-
-4.2
 4.2.1
 4.2.2
 4.2.3
@@ -8246,26 +8496,25 @@ Franken
 5.
 5.1
 
-Massnahmen gegenüber Fahrlehrerinnen und Fahrlehrern
 Verwarnungen gemäss Artikel 26 Absatz 1 der eidgenössischen Fahrlehrerverordnung
 Entzug der Fahrlehrerbewilligung
 Anordnung einer Kontrollprüfung gegenüber Fahrlehrerinnen und Fahrlehrern
-Andere Verfügungen und Massnahmen gegenüber Fahrschulen, Fahrlehrerinnen und Fahrlehrern
+Andere Verfügungen und Massnahmen gegenüber Fahrschulen, Fahrlehrerinnen
+und Fahrlehrern
 Wiedererwägungsgesuche und Vollzug
 Behandlung eines Wiedererwägungsgesuches im Administrativverfahren
 Entscheide betreffend den Vollzug einer administrativen Massnahme
-Massnahmen gegenüber Halterinnen und Haltern von Fahrzeugen und
-Schiffen bzw. Inhaberinnen und Inhabern von Kontrollschildern, Kennzeichen
-und Ausweisen
-Entzug von Fahrzeug- oder Schiffsausweisen und/oder der Kontrollschilder
-bzw. Kennzeichen
+Massnahmen gegenüber Halterinnen und Haltern von Fahrzeugen und Schiffen
+bzw. Inhaberinnen und Inhabern von Kontrollschildern, Kennzeichen und Ausweisen
+Entzug von Fahrzeug- oder Schiffsausweisen und/oder der Kontrollschilder bzw.
+Kennzeichen
 a mit geringem Aufwand
 b in komplexen Fällen mit grossem Aufwand
 Auftrag an die Polizei oder andere Amtsstellen zum Einzug von Führer- oder
 Fahrzeugausweisen, Kontrollschildern, Schiffsausweisen und -kennzeichen
 und/oder Auftrag für Zustellung und Aushändigung nicht abgeholter, empfangsbedürftiger Postsendungen oder zur Vornahme besonderer Abklärungen
-Andere Massnahmen/Verfügungen gegenüber Halterinnen und Haltern von
-Fahrzeugen und Schiffen bzw. Inhaberinnen und Inhabern von Kontrollschildern, Kennzeichen und Ausweisen
+Andere Massnahmen/Verfügungen gegenüber Halterinnen und Haltern von Fahrzeugen und Schiffen bzw. Inhaberinnen und Inhabern von Kontrollschildern,
+Kennzeichen und Ausweisen
 Ausschluss vom Bezug von Tagesausweisen
 Verschiedenes
 Informatikleistungen
@@ -8274,8 +8523,8 @@ a Personal
 5.2
 
 b Material
-c Aufwand für Programmentwicklung und Produktionskosten bei einmaliger
-oder wiederkehrender Leistung
+c Aufwand für Programmentwicklung und Produktionskosten bei einmaliger oder
+wiederkehrender Leistung
 Auskünfte
 
 5.2.1
@@ -8298,7 +8547,9 @@ b grosse Anzahl einfacher Abfragen und komplexe Abfragen
 Erstellen von Datenauszügen aus Fahrzeugregistern (z.B. für eine Wiederinverkehrsetzung)
 Besonderer Bezugsaufwand bei Verkehrssteuern und Gebühren
 a Halbjährliche Steuerveranlagung je Halbjahr und je Kontrollschild
-b Behandlung von Teilzahlungs- und Stundungsgesuchen bei Fahrzeughaltern mit grossem Fahrzeugbestand
+b Behandlung von Teilzahlungs- und Stundungsgesuchen bei Fahrzeughaltern
+mit grossem Fahrzeugbestand
+c schriftliche Androhung einer Betreibung
 
 5.2.5
 5.3
@@ -8313,7 +8564,6 @@ b Behandlung von Teilzahlungs- und Stundungsgesuchen bei Fahrzeughaltern mit gro
 
 50.– bis 250.–
 250.– bis 1250.–
-
 100.– bis 500.–
 
 50.– bis 250.–
@@ -8334,11 +8584,11 @@ nach Aufwand
 
 10.– bis 50.–
 100.– bis 500.–
+30.– bis 150.–
 
 9
 
 154.21-A5B
-c schriftliche Androhung einer Betreibung
 
 5.4
 
@@ -8347,17 +8597,14 @@ Verkauf von Drucksachen und Material
 5.5
 
 Expressporti, Nachnahmegebühren, Frachtkosten
-Reisekosten (Führer-, Fahrzeugprüfungen, Inspektionen und Instruktionen
-ausserhalb der Verkehrsprüfzentren, Schiffs- und Schiffsführerprüfungen je
-nach Prüfungsort, Augenscheine, Ortsbesichtigungen usw.)
+Reisekosten (Führer-, Fahrzeugprüfungen, Inspektionen und Instruktionen ausserhalb der Verkehrsprüfzentren, Schiffs- und Schiffsführerprüfungen je nach Prüfungsort, Augenscheine, Ortsbesichtigungen usw.)
 
 5.6
 
 a Fahrt zu einem Kunden oder einer Kundin (inkl. Rückfahrt)
 
 b Fahrt zu mehreren Kundinnen oder Kunden
-c Fahrt zu mehreren Kundinnen und Kunden zu vorgegebenen Orten und
-Prüfplätzen
+c Fahrt zu mehreren Kundinnen und Kunden zu vorgegebenen Orten und Prüfplätzen
 5.7
 5.8
 5.9
@@ -8370,16 +8617,16 @@ Prüfplätzen
 Andere, in diesem Tarif nicht ausdrücklich genannte Bestätigungen, Bescheinigungen, Nachschlagungen oder Verrichtungen
 Andere, in diesem Tarif nicht ausdrücklich genannte Verfügungen
 Waagebenützung
-Kosten für Ersatzvornahmen, namentlich für das Auswassern, den Transport,
-das Lagern und Entsorgen von Schiffen oder das Entfernen von unzulässigen Installationen an Schiffsliegeplätzen
+Kosten für Ersatzvornahmen, namentlich für das Auswassern, den Transport, das
+Lagern und Entsorgen von Schiffen oder das Entfernen von unzulässigen Installationen an Schiffsliegeplätzen
 Gebührenreduktion und Gebührenerlass
 Die Gebühren dieses Anhangs können ganz oder teilweise erlassen werden,
 wenn die Amtshandlung für eine Organisation mit dauerndem oder vorübergehendem gemeinnützigem oder wohltätigem Zweck erfolgt.
-Veranlasst eine Leistungsempfängerin oder ein Leistungsempfänger eine
-grosse Anzahl gleichartiger Leistungen gleichzeitig, kann der untere Gebührenrahmen für die einzelne Leistung um bis zu 75 Prozent reduziert werden.
+Veranlasst eine Leistungsempfängerin oder ein Leistungsempfänger eine grosse
+Anzahl gleichartiger Leistungen gleichzeitig, kann der untere Gebührenrahmen für
+die einzelne Leistung um bis zu 75 Prozent reduziert werden.
 
 Franken
-30.– bis 150.–
 nach vertraglicher
 Vereinbarung
 nach Aufwand
@@ -8387,10 +8634,11 @@ nach Aufwand
 2.– bis 5.–
 pro km
 25.– bis 125.–
-je Kundin oder Kunde
-entsprechend Fahrdistanz
+je Kundin oder
+Kunde entsprechend Fahrdistanz
 10.– bis 50.–
-je Kundin oder Kunde
+je Kundin oder
+Kunde
 20.– bis 100.–
 50.– bis 250.–
 10.– bis 50.–
@@ -8401,10 +8649,10 @@ nach Aufwand
 154.21-A5C
 
 Anhang 5C: Gebührentarif Kantonspolizei (Kapo)
-(Stand 01.01.2020)
+(Stand 01.01.2022)
 
-Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 Absatz 2 vom allgemeinen Teil angegebenen Werts. Für Gebühren nach Zeitaufwand ist Artikel 8 des
-allgemeinen Teils anzuwenden.
+Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 Absatz 2 vom allgemeinen
+Teil angegebenen Werts. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
 1.1
@@ -8423,15 +8671,13 @@ Taxpunkte
 
 Arbeitsleistungen von Mitarbeitenden
 Instruktionen, Vor- und Nachbereitungsarbeiten, Arbeitsstunden vor Ort
-Tatbestandesaufnahmen, Auswertungen, Gutachten und Vorabklärungen in
-Ermittlungsverfahren (sofern verrechenbar), Spezialmessungen (Lärmakkustik)
+Tatbestandesaufnahmen, Auswertungen, Gutachten und Vorabklärungen in Ermittlungsverfahren (sofern verrechenbar), Spezialmessungen (Lärmakkustik)
 Zuführungen von Personen in jegliche Institutionen und Personentransporte für
 Institutionen
 Untersuchungen, Gutachten, Expertisen in Fachbereichen, Teilnahme an Plangenehmigungsverfahren
 Erstellen von Unfallplänen und anderen räumlichen Plänen
 Arbeiten für Dritte (im Auftragsverhältnis)
-Über den ordentlichen Polizeidienst (Grundversorgung) hinausgehender Sicherheitsdienst inkl. Pikettstellung bei Anlässen und Veranstaltungen, sofern nicht
-anderweitig durch ein anderes Gemeinwesen geregelt
+Über den ordentlichen Polizeidienst (Grundversorgung) hinausgehender Sicherheitsdienst inkl. Pikettstellung bei Anlässen und Veranstaltungen, sofern nicht anderweitig durch ein anderes Gemeinwesen geregelt
 Suchaktionen (einzelfallweise)
 Verfügungen gestützt auf das Polizeigesetz vom 8. Juni 1997 (PolG 1) und das
 Konkordat vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich
@@ -8488,15 +8734,13 @@ nach Aufwand
 nach Aufwand
 nach Aufwand
 20
-monatlich 25/m2
-oder 35/m3
+monatlich 25/m2 oder 35/m3
 nach Aufwand
 
 2
 
 154.21-A5C
 Taxpunkte
-
 2.3.1
 2.3.1.1
 2.3.1.2
@@ -8538,12 +8782,11 @@ Taxpunkte
 3.6
 3.6.1
 
-Pauschale Einsatzgebühr für Apparatebenutzung inkl. Unterhalt des Gerätes
-(zusätzlich zu Kostenverrechnung Ziffer 1 des Tarifs)
+Pauschale Einsatzgebühr für Apparatebenutzung inkl. Unterhalt des Gerätes (zusätzlich zu Kostenverrechnung Ziffer 1 des Tarifs)
 Gerätschaften im Wert bis CHF 5000.–
 Gerätschaften im Wert von CHF 5000.– bis 10’000.–
 Gerätschaften im Wert über CHF 10’000.–
-Bootskran «MarsUto»
+Bootskran
 pro Bewegung mit Kreuz und Gurten
 pro Bewegung ohne Kreuz und Gurten
 Schiff am Kran hängen lassen pro Tag
@@ -8557,15 +8800,13 @@ Grundgebühren
 Grundgebühren Motorräder
 Grundgebühren Personenwagen
 Grundgebühren Spezialfahrzeuge
-Grundgebühren Wasserwerferfahrzeug inkl. Begleitmannschaft (sofern nicht
-anders geregelt)
+Grundgebühren Wasserwerferfahrzeug inkl. Begleitmannschaft (sofern nicht anders geregelt)
 Gebrauchsentschädigungen
 Motorräder pro Kilometer
 Personenwagen pro Kilometer
 Spezialfahrzeuge pro Kilometer
 Betriebsstunden Spezialfahrzeuge, wenn keine Kilometerentschädigung geschuldet ist
-Wasserwerferfahrzeug inkl. Begleitmannschaft pro 24 Stunden (sofern nicht
-anders geregelt)
+Wasserwerferfahrzeug inkl. Begleitmannschaft pro 24 Stunden (sofern nicht anders geregelt)
 Boote
 ...
 Boote mit Aussenbordmotor pro Stunde
@@ -8621,7 +8862,6 @@ nach Aufwand
 
 154.21-A5C
 Taxpunkte
-
 3.6.2
 3.6.3
 4.
@@ -8632,7 +8872,9 @@ Taxpunkte
 4.1.4
 4.2
 4.3
+
 4.3.1
+
 4.3.2
 
 4.3.3
@@ -8656,12 +8898,11 @@ Taxpunkte
 5.3.3
 5.4
 5.5
-5.6
 
 Einstellgebühr für polizeilich sichergestellte Schiffe aller Art pro Tag (ab Zeitpunkt
 der Freigabe, der Beschlagnahmungsverfügung usw.)
-Einstellgebühr für alle nicht polizeilich sichergestellten Fahrzeuge aller Art pro Tag
-(ab 1. Tag)
+Einstellgebühr für alle nicht polizeilich sichergestellten Fahrzeuge aller Art pro
+Tag (ab 1. Tag)
 Alarmanlagen und Interventionen
 Jährliche Anschlussgebühr für Alarmanlagen gegen Überfall, Einbruch und Brand
 mit direktem Polizeianschluss
@@ -8671,14 +8912,10 @@ Brandalarmsysteme (Typ F)
 Die jährliche Anschlussgebühr entfällt bei Alarmanlagen aus Objekten, die rein
 ideellen Zwecken dienen (z.B.: Museen)
 Einmalige Behandlungs- und Aufschaltgebühr inkl. Erstellung des Einsatzdispositives, exkl. Brandalarmsysteme
-Gebühr für Fehlalarme (ohne Feueralarme) aus Alarmanlagen mit und ohne
-direkten Polizeianschluss, wenn dadurch ein Einsatz der Polizei ausgelöst worden
+Gebühr für Fehlalarme (ohne Feueralarme) aus Alarmanlagen mit und ohne direkten Polizeianschluss, wenn dadurch ein Einsatz der Polizei ausgelöst worden
 ist. Verrechnung ab dem 2. Fehlalarm pro Kalenderjahr
-bei Alarmanlagen mit Polizeianschluss oder Alarmanlagen, deren Alarme von einer
-privaten Alarmzentrale mittels Alarmlink der Kantonspolizei übermittelt werden
-bei Alarmanlagen, deren Alarme von einer privaten Alarmzentrale telefonisch oder
-auf andere Art und Weise (ohne Verwendung des Alarmlinks) der Kantonspolizei
-übermittelt werden
+bei Alarmanlagen mit Polizeianschluss oder Alarmanlagen, deren Alarme von einer privaten Alarmzentrale mittels Alarmlink der Kantonspolizei übermittelt werden
+bei Alarmanlagen, deren Alarme von einer privaten Alarmzentrale telefonisch oder auf andere Art und Weise (ohne Verwendung des Alarmlinks) der Kantonspolizei übermittelt werden
 bei Alarmanlagen, deren Alarme direkt telefonisch oder auf andere Art und Weise
 der Kantonspolizei übermittelt werden (weder Polizeianschluss, noch Alarmübermittlung durch eine private Alarmzentrale)
 Andere Gebühren
@@ -8702,7 +8939,6 @@ Verwarnung oder Entzug einer Betriebsbewilligung
 Kontrolltätigkeit
 Hafterstehungsfähigkeitsprüfung
 Instruktionskurs Verkehrsdienste
-Instruktionskurs Identitätsfeststellung
 
 40
 10
@@ -8714,6 +8950,7 @@ Instruktionskurs Identitätsfeststellung
 680
 
 400
+
 480
 
 530
@@ -8735,9 +8972,11 @@ nach Zeitaufwand
 nach Zeitaufwand
 nach Zeitaufwand
 200 bis 400
-200 bis 400
 
 4
+
+154.21-A5C
+5.6
 5.7
 6.
 6.1
@@ -8746,7 +8985,7 @@ nach Zeitaufwand
 6.1.3
 6.2
 
-154.21-A5C
+Instruktionskurs Identitätsfeststellung
 Instruktionskurs Ordnungsbussen
 Verschiedenes
 Die Gebühren dieses Anhangs können reduziert werden, wenn
@@ -8758,6 +8997,7 @@ gemeinnützigen oder wohltätigen Zweck erfolgt.
 ...
 
 Taxpunkte
+200 bis 400
 200 bis 400
 
 1
@@ -8887,7 +9127,7 @@ nach Zeitaufwand
 154.21-A7
 
 Anhang 7: Gebührentarif der Bildungs- und Kulturdirektion
-(Stand 01.01.2020)
+(Stand 01.01.2022)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -8916,6 +9156,7 @@ Taxpunkte
 3.4.1
 3.4.2
 3.5
+3.5a
 3.6
 3.7
 3.7.1
@@ -8947,6 +9188,7 @@ Berufsmaturitätsschulen für gelernte Berufsleute
 Einschreibung
 …
 Duplikate von Diplomen und Ausweisen
+Einschreibung Verfahren Berufsabschluss für Erwachsene
 Berufsfachschulen, schriftlicher Verweis
 Aufnahmeverfahren Schule für Gestaltung Bern und Biel
 Vorbereitungskurse Gestalten
@@ -8970,6 +9212,7 @@ Fachklassen Grafik
 50 bis 100
 150
 50 bis 100
+90
 50 bis 100
 150
 150
