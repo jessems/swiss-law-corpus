@@ -1,28 +1,29 @@
 ---
 jurisdiction: "TI"
 number: "876.100"
-title: "Decreto legislativo urgente concernente la prestazione ponte COVID"
+title: "Decreto legislativo concernente il rinnovo della prestazione ponte COVID"
 lang: "it"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206782/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/215444/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33386"
 format: "pdf"
 ---
 
 876.100
-Decreto legislativo urgente
-concernente la prestazione ponte COVID
-(del 26 gennaio 2021)
+Decreto legislativo
+concernente il rinnovo della prestazione ponte COVID
+(del 22 febbraio 2022)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 7 ottobre 2020 n. 7906 del Consiglio di Stato,
+visto il messaggio del Consiglio di Stato n. 8103 del 27 gennaio 2022;
+visto il rapporto della Commissione gestione e finanze n. 8103 R dell’8 febbraio 2022,
 decreta:
 Scopo e natura della prestazione
 1Il presente decreto legislativo disciplina il diritto alla prestazione ponte COVID.
 Art. 1
 2La prestazione intende sostenere i lavoratori dipendenti e indipendenti che a seguito delle
-conseguenze della pandemia di coronavirus si trovano in difficoltà finanziaria ed evitare il ricorso
-alle prestazioni assistenziali.
+conseguenze della pandemia di COVID-19 si trovano in difficoltà finanziaria ed evitare il ricorso alle
+prestazioni assistenziali.
 3La prestazione ha carattere straordinario e temporaneo.
 Unità di riferimento
 1L’unità di riferimento è costituita da tutte le persone che compongono l’economia
@@ -30,9 +31,9 @@ Art. 2
 domestica.
 2Dall’unità di riferimento del richiedente sono escluse tutte le persone che beneficiano di prestazioni
 sociali a copertura del fabbisogno nella misura in cui il richiedente è escluso da tale calcolo e se chi
-ne beneficia non ha un obbligo di mantenimento nei confronti del richiedente.1
+ne beneficia non ha un obbligo di mantenimento nei confronti del richiedente.
 Condizioni materiali
-Art. 32
+Art. 3
 Il diritto è dato se:
 a) il richiedente e i membri dell’unità di riferimento sono domiciliati nel Cantone al momento della
 richiesta;
@@ -52,33 +53,27 @@ h) il richiedente e i membri dell’unità di riferimento hanno un reddito dispo
 parametri di cui all’art. 4.
 Condizioni economiche
 1Il diritto è dato se il reddito disponibile del richiedente e dei membri dell’unità di
-Art. 43
+Art. 4
 riferimento è inferiore alle soglie stabilite dalla legge sull’armonizzazione e il coordinamento delle
-prestazioni sociali del 5 giugno 2000 (LAPS):
+prestazioni sociali del 5 giugno 2000 (Laps):
 a) 17’739 franchi se l’unità di riferimento è composta da 1 persona;
 b) 26’476 franchi se l’unità di riferimento è composta da 2 persone;
 c) 32’988 franchi se l’unità di riferimento è composta da 3 persone;
 d) 37’967 franchi se l’unità di riferimento è composta da 4 persone;
 e) 42’930 franchi se l’unità di riferimento è composta da 5 persone;
-f) 4’962 franchi per ogni persona supplementare dell’unità di riferimento.
+f)
+4’962 franchi per ogni persona supplementare dell’unità di riferimento.
 2Il reddito disponibile risulta dalla somma dei redditi del richiedente e dei membri dell’unità di
 riferimento (redditi computabili) dedotta la somma delle spese del richiedente e dei membri dell’unità
 di riferimento (spese riconosciute) al momento della richiesta.
-Cpv. introdotto dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
-Art. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
-3 Art. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
-1
-2
+3Quali redditi computabili si considerano:
+a) il reddito lordo da lavoro;
 
 1
 
 876.100
-3Quali redditi computabili si considerano:
-
-a)
 b)
 
-il reddito lordo da lavoro;
 ogni altra entrata compresi gli alimenti percepiti, o prestazione sostitutiva di reddito compresi i
 contributi o gli aiuti erogati da enti, associazioni o fondazioni;
 c) al reddito è aggiunta la sostanza netta nella misura di 1/15. Da questo importo viene dedotto,
@@ -90,20 +85,20 @@ cresciuta in giudicato.
 a) gli oneri sociali dovuti;
 b) la spesa per l’alloggio (per gli inquilini la pigione e le spese accessorie mensili; per i proprietari
 gli interessi ipotecari sull’abitazione primaria);
-c) i premi per l’assicurazione contro le malattie al netto della Riduzione individuale dei premi
+c) i premi per l’assicurazione contro le malattie al netto della riduzione individuale dei premi
 dell’assicurazione malattie (RIPAM);
 d) gli alimenti dovuti ed effettivamente pagati.
 Organo di esecuzione e procedura
 1La persona che richiede la prestazione presenta mensilmente una richiesta scritta al
 Art. 5
 suo Comune di domicilio, al più tardi entro il termine perentorio della fine del mese successivo. Il
-Comune si pronuncia sulla richiesta mediante decisione.4
+Comune si pronuncia sulla richiesta mediante decisione.
 2Il richiedente e i membri dell’unità di riferimento sono tenuti a collaborare all’accertamento della
 situazione e a fornire la documentazione richiesta.
 3La prestazione è versata al richiedente su conto postale o bancario.
 Importo massimo e durata massima
 1L’importo della prestazione corrisponde alla lacuna di reddito annua, convertita in
-Art. 65
+Art. 6
 mensilità, ma al massimo a 2’000 franchi al mese per il primo componente dell’unità di riferimento
 e 800 franchi al mese per ogni ulteriore componente.
 2La prestazione può essere concessa mensilmente.
@@ -114,8 +109,8 @@ Finanziamento
 1La prestazione è finanziata in ragione del 75% dal Cantone e del 25% dal Comune.
 Art. 8
 Eventuali prestazioni supplementari concesse dal Comune sono interamente a suo carico.
-2Il Comune anticipa le spese per la prestazione. Il Cantone rimborsa trimestralmente l’anticipo
-effettuato dal Comune.
+2Il Comune anticipa le spese per la prestazione. Il Cantone rimborsa al più tardi trimestralmente
+l’anticipo effettuato dal Comune.
 Vigilanza
 Art. 9
 I competenti organi comunali vigilano sulla corretta applicazione del presente decreto
@@ -135,35 +130,27 @@ Rimedi giuridici
 Art. 11
 resa dal Comune. Il reclamo è da inoltrare entro 30 giorni dall’intimazione al Comune che ha
 pronunciato la decisione.
-4
-5
-
-2
-
-Cpv. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
-Art. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
-
-876.100
 2Contro la decisione su reclamo pronunciata dal Comune è data facoltà di ricorso al Tribunale
 cantonale delle assicurazioni entro il termine di 30 giorni dall’intimazione.
 3È applicabile la legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni
 del 23 giugno 2008 (Lptca).
 
-Diritto suppletorio
-Art. 126 Per quanto non disposto nel presente decreto legislativo, sono applicabili le disposizioni
-della LAPS e del relativo regolamento.
-Entrata in vigore
-1Il presente decreto legislativo, giudicato di natura urgente, è pubblicato nel Bollettino
-Art. 13
-ufficiale delle leggi.
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.7
-3Il presente decreto legislativo decade il 31 dicembre 2021.8
-Pubblicato nel BU 2021, 66.
+2
 
-Art. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
-Entrata in vigore: 1 marzo 2021 - BU 2021, 66.
-8 Cpv. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
-6
-7
+876.100
+Diritto suppletorio
+Art. 12
+Per quanto non disposto nel presente decreto legislativo, sono applicabili le disposizioni
+della Laps e del relativo regolamento.
+Disposizione transitoria
+Art. 13
+Il presente decreto legislativo, dopo la sua scadenza, continua ad applicarsi alle
+prestazioni riferite al periodo di validità.
+Entrata in vigore e durata di validità
+1Il presente decreto legislativo sottostà a referendum facoltativo.
+Art. 14
+2Esso entra in vigore con effetto retroattivo il 1° gennaio 2022 e decade il 30 giugno 2022.
+3Il Consiglio di Stato può prorogarne la validità fino al 31 dicembre 2022.
+Pubblicato nel BU 2022, 107.
 
 3
