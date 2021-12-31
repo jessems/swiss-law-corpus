@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordonnance du DFF du 10 février 1993 sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante en matière d'impôt fédéral direct (Ordonnance sur les frais professionnels)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20160101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordonnance du DFF<br>sur la déduction des frais professionnels <br>des personnes exerçant une activité lucrative <br>dépendante en matière d’impôt fédéral direct
 
-(Ordonnance sur les frais professionnels)**[^1]**
+(Ordonnance sur les frais professionnels)[^1]
 
-du 10 février 1993 (Etat le 1<sup>er</sup> janvier 2016)
+du 10 février 1993 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral des finances,
 
@@ -29,7 +29,7 @@ arrête:
 
 <sup>2</sup> Les frais que l’employeur ou qu’un tiers a pris à sa charge, les dépenses privées résultant de la situation professionnelle du contribuable (dépenses privées dites de représentation) et les frais d’entretien du contribuable et de sa famille (art. 34, let. a, LIFD) ne sont pas déductibles.
 
-###### Art. 2 Epoux
+###### Art. 2 Époux
 
 Les déductions pour frais professionnels sont accordées à tout époux exerçant une activité lucrative dépendante. Si l’un des époux seconde l’autre dans sa profession, son commerce ou son entreprise, les déductions sont admissibles s’il existe un rapport de travail faisant l’objet d’un décompte avec les assurances sociales.
 
@@ -49,8 +49,14 @@ Si, au lieu de la déduction forfaitaire mentionnée aux art. 7, al. 1, et 10, l
 
 Sont déductibles:
 
-- a. les dépenses nécessaires liées à l’utilisation des transports publics; ou
+- a. les dépenses nécessaires liées à l’utilisation des transports publics, ou
 - b. les frais nécessaires par kilomètre parcouru au moyen d’un véhicule privé, pour autant qu’il n’existe pas de transports publics ou qu’il ne puisse être exigé du contribuable qu’il les utilise.
+
+###### Art. 5a[^7] Frais de déplacement en cas d’utilisation gratuite d’un véhicule <br>de fonction à des fins privées
+
+<sup>1</sup> S’il utilise gratuitement un véhicule de fonction pour des déplacements entre son lieu de domicile et son lieu de travail et à d’autres fins privées, le contribuable peut procéder à un calcul forfaitaire de ses frais de déplacement au lieu d’établir un décompte des frais effectifs de l’utilisation privée et de faire valoir la déduction des frais de déplacement visée à l’art. 5.
+
+<sup>2</sup> Aux fins du calcul forfaitaire des frais de déplacement, 0,9 % du prix d'achat du véhicule est considéré comme un revenu mensuel provenant de cette utilisation.
 
 ###### Art. 6 Surplus de dépenses pour repas
 
@@ -58,26 +64,26 @@ Sont déductibles:
 
 En cas de surplus de dépenses pour repas, seule la déduction forfaitaire visée à l’art. 3 est autorisée:
 
-- a. lorsque le contribuable ne peut prendre un repas principal à la maison parce que son domicile et son lieu de travail sont très éloignés l’un de l’autre ou parce que la pause-repas est trop courte; ou
-- b. en cas de travail par équipes ou de nuit à horaire continu.[^7]
+- a. lorsque le contribuable ne peut prendre un repas principal à la maison parce que son domicile et son lieu de travail sont très éloignés l’un de l’autre ou parce que la pause-repas est trop courte, ou
+- b. en cas de travail par équipes ou de nuit à horaire continu.[^8]
 
-<sup>2</sup> Seule la demi-déduction est autorisée lorsque l’employeur contribue à l’abaissement du prix des repas par un moyen autre qu’en espèces (remise de bons) ou lorsque les repas peuvent être pris dans une cantine, dans un restaurant pour le personnel ou un restaurant de l’employeur.[^8]
+<sup>2</sup> Seule la demi-déduction est autorisée lorsque l’employeur contribue à l’abaissement du prix des repas par un moyen autre qu’en espèces (remise de bons) ou lorsque les repas peuvent être pris dans une cantine, dans un restaurant pour le personnel ou un restaurant de l’employeur.[^9]
 
 <sup>3</sup> Aucune déduction n’est admise, faute de surplus de dépenses, lorsque l’estimation des prestations en nature faite par l’employeur est inférieure aux taux fixés par l’administration fiscale ou lorsque le contribuable peut se restaurer à un prix se situant au-dessous de ces taux.
 
 <sup>4</sup> Le travail à horaire irrégulier est assimilé au travail par équipes si les deux repas principaux ne peuvent être pris à domicile aux heures habituelles.
 
-<sup>5</sup> Sur demande, l’employeur doit attester le nombre de jours de travail par équipes ou de nuit ainsi que le lieu de travail.[^9]
+<sup>5</sup> Sur demande, l’employeur doit attester le nombre de jours de travail par équipes ou de nuit ainsi que le lieu de travail.[^10]
 
 <sup>6</sup> Les déductions forfaitaires mentionnées aux al. 1 ou 2 ne peuvent pas être revendiquées en même temps que celles qui figurent à l’art. 9, al. 2.
 
 ###### Art. 7 Autres frais professionnels
 
-<sup>1</sup> Sont réputés autres frais professionnels pouvant faire notamment l’objet d’une déduction forfaitaire au sens de l’art. 3, les dépenses indispensables à l’exercice de la profession, soit l’outillage professionnel (y compris le matériel informatique et les logiciels), les ouvrages professionnels, l’utilisation d’une chambre de travail privée, les vêtements professionnels, l’usure exceptionnelle des chaussures et des vêtements ainsi que l’exécution de travaux pénibles. La justification de frais plus élevés (art. 4) est réservée.[^10]
+<sup>1</sup> Sont réputés autres frais professionnels pouvant faire notamment l’objet d’une déduction forfaitaire au sens de l’art. 3, les dépenses indispensables à l’exercice de la profession, soit l’outillage professionnel (y compris le matériel informatique et les logiciels), les ouvrages professionnels, l’utilisation d’une chambre de travail privée, les vêtements professionnels, l’usure exceptionnelle des chaussures et des vêtements ainsi que l’exécution de travaux pénibles. La justification de frais plus élevés (art. 4) est réservée.[^11]
 
 <sup>2</sup> La déduction forfaitaire doit être réduite de manière appropriée si l’activité lucrative dépendante n’est exercée que pendant une partie de l’année ou à temps partiel.
 
-###### Art. 8[^11]
+###### Art. 8[^12]
 
 ###### Art. 9 Séjour hors du domicile
 
@@ -87,19 +93,19 @@ En cas de surplus de dépenses pour repas, seule la déduction forfaitaire visé
 
 <sup>3</sup> Au titre des frais supplémentaires et nécessaires de logement, le contribuable peut déduire le montant du loyer d’une chambre, conformément aux loyers usuels au lieu de séjour.
 
-<sup>4</sup> Au titre des frais de déplacement nécessaires, le contribuable peut déduire les dépenses résultant du retour régulier au domicile fiscal ainsi que les frais nécessités au lieu de séjour par le déplacement entre le logement et le lieu de travail. Ils peuvent être déduits jusqu’à concurrence du montant maximal défini à l’art. 5, al. 1.[^12]
+<sup>4</sup> Au titre des frais de déplacement nécessaires, le contribuable peut déduire les dépenses résultant du retour régulier au domicile fiscal ainsi que les frais nécessités au lieu de séjour par le déplacement entre le logement et le lieu de travail. Ils peuvent être déduits jusqu’à concurrence du montant maximal défini à l’art. 5, al. 1.[^13]
 
-###### Art. 10[^13] Activité accessoire
+###### Art. 10[^14] Activité accessoire
 
 Une déduction forfaitaire conformément à l’art. 3 est autorisée pour les frais professionnels du contribuable qui exerce une activité lucrative accessoire. La justification de frais plus élevés est réservée (art. 4).
 
 ###### Art. 11 Dispositions finales
 
-<sup>1</sup> L’ordonnance du Département fédéral des finances du 7 mai 1992 sur la déduction des dépenses professionnelles en matière d’impôt fédéral[^14] direct est abrogée.
+<sup>1</sup> L’ordonnance du Département fédéral des finances du 7 mai 1992 sur la déduction des dépenses professionnelles en matière d’impôt fédéral[^15] direct est abrogée.
 
 <sup>2</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1995.
 
-# Disposition transitoire relative à la modification du 3 novembre 2006[^15]
+# Disposition transitoire relative à la modification du 3 novembre 2006[^16]
 
 Dans les cas exceptionnels où l’ancien «certificat de salaire» est utilisé pour l’année fiscale 2007, le droit actuel est applicable jusqu’au 31 décembre 2007.
 
@@ -119,7 +125,7 @@ Appendice
 |  | par an | 1600.— |
 | b. *Lors du séjour hors du domicile*<br>(art. 9, al. 2) |  |  |
 | – déduction totale | par jour<br>par an | 30.—<br>6400.— |
-| – déduction partielle[^16] | par jour<br>par an | 22.50<br>4800.— |
+| – déduction partielle[^17] | par jour<br>par an | 22.50<br>4800.— |
 | **Autres frais professionnels** <br>(art. 7, al. 1) |  |  |
 |  | 3 % du salaire net,<br>au minimum, par an | <br>2000.— |
 |  | au maximum, par an | 4000.— |
@@ -144,13 +150,14 @@ Le montant maximal de la déduction s’élève à 3000 francs par année.
 [^4]: Nouvelle teneur selon le ch. I de l’O du DFF du 6 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 861).
 [^5]: Nouvelle teneur selon le ch. I de l’O du DFF du 6 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 861).
 [^6]: Nouvelle teneur selon le ch. I de l’O du DFF du 6 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 861).
-[^7]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4887).
+[^7]: Introduit par le ch. I de l’O du DFF du 15 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 165).
 [^8]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4887).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4887).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFF du 16 avr. 2014, en vigueur depuis le 1er janv. 2016 (RO 2014 1109).
-[^11]: Abrogé par le ch. I de l’O du DFF du 16 avr. 2014, avec effet au 1er janv. 2016 (RO 2014 1109).
-[^12]: Nouvelle teneur selon le ch. I de l’O du DFF du 6 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 861).
-[^13]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4887).
-[^14]: [RO 1992 1166]
-[^15]: RO 2006 4887
-[^16]: La déduction partielle doit être appliquée lorsque, d’après l’art. 6, al. 2, seule une demi-déduction est admise pour un des deux repas principaux quotidiens.
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4887).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFF du 16 avr. 2014, en vigueur depuis le 1er janv. 2016 (RO 2014 1109).
+[^12]: Abrogé par le ch. I de l’O du DFF du 16 avr. 2014, avec effet au 1er janv. 2016 (RO 2014 1109).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFF du 6 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 861).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4887).
+[^15]: [RO 1992 1166]
+[^16]: RO 2006 4887
+[^17]: La déduction partielle doit être appliquée lorsque, d’après l’art. 6, al. 2, seule une demi-déduction est admise pour un des deux repas principaux quotidiens.
