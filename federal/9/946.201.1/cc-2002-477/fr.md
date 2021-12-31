@@ -4,8 +4,8 @@ sr: "946.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/477"
 title: "Ordonnance du 11 septembre 2002 sur la surveillance de l'importation de certains biens industriels"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/477/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-477-20130101-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/477/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-477-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur la surveillance de l’importation de certains biens industriels
 
-du 11 septembre 2002 (Etat le 1<sup>er</sup> janvier 2013)
+du 11 septembre 2002 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -37,7 +37,7 @@ L’importation de certains biens industriels figurant aux chap. 72 et 73 du tar
 
 <sup>1</sup> Les permis d’importation sont délivrés sur demande aux personnes et aux entreprises qui ont respectivement leur domicile ou leur siège sur le territoire douanier suisse.
 
-<sup>2</sup> Les permis sont délivrés par le Secrétariat d’Etat à l’économie (SECO).
+<sup>2</sup> Les permis sont délivrés par le Secrétariat d’État à l’économie (SECO).
 
 <sup>3</sup> Le SECO délivre les permis pour les quantités demandées au plus tard dans les sept jours ouvrables suivant le dépôt de la demande d’importation dûment remplie. Il le fait gratuitement.
 
@@ -67,7 +67,7 @@ Si le prix unitaire auquel la transaction est effectuée diffère de moins de 5 
 
 ###### Art. 6 Exécution
 
-L’Administration fédérale des douanes est chargée de l’exécution à la frontière.
+L’Office fédéral de la douane et de la sécurité des frontières[^4] est chargée de l’exécution à la frontière.
 
 ###### Art. 7 Entrée en vigueur
 
@@ -76,3 +76,4 @@ La présente ordonnance entre en vigueur le 12 septembre 2002.
 [^1]: RS 946.201
 [^2]: RS 632.10 annexe
 [^3]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
