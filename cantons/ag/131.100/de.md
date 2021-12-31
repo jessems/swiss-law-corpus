@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2020-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/2813/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/3033/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (GPR)
 
-Vom 10.03.1992 (Stand 01.04.2020)
+Vom 10.03.1992 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -137,7 +137,7 @@ beschliesst:
   -  die Ersatzwahlen für Behörden der Bezirke und Kreise;
   -  …
 - 3. Vom Gemeinderat
-  -  die Ersatzwahlen für Gemeinderäte, die Schulpflege und die von der Gemeinde zu wählenden Kommissionen;
+  -  die Ersatzwahlen für Gemeinderäte und die von der Gemeinde zu wählenden Kommissionen;
   -  die Wahlen von Abgeordneten in die Gemeindeverbände gemäss Gemeindeordnung;
   -  die Abstimmungen in Gemeindeangelegenheiten.
 - 4. Vom zuständigen Verbandsorgan die im Verbandsgebiet eines Gemeindeverbandes durchzuführenden Wahlen und Abstimmungen.
@@ -294,7 +294,7 @@ beschliesst:
 - 3. \* im Wahlkreis des Kreises die Friedensrichterinnen und Friedensrichter;
 - 4. im Wahlkreis der Gemeinde
   -  die Gemeinderäte, der Gemeindeammann und der Vizeammann in gleichzeitiger Wahl, soweit die Gemeinde in ihrer Gemeindeordnung nicht die separate Wahl von Gemeindeammann und Vizeammann vorsieht;
-  -  die Schulpflege;
+  -  …
   -  die übrigen Mitglieder und Ersatzmitglieder des Wahlbüros (Stimmenzähler);
   -  die Kommissionen;
   -  die Abgeordneten der Gemeindeverbände gemäss Gemeindeordnung.
@@ -892,6 +892,8 @@ Bd. 14 S. 169
 | 17.09.2019 | 01.04.2020 | § 36 Abs. 1 | geändert | 2020/1-04 |
 | 17.09.2019 | 01.04.2020 | § 36 Abs. 2 | geändert | 2020/1-04 |
 | 17.09.2019 | 01.04.2020 | § 36 Abs. 3 | eingefügt | 2020/1-04 |
+| 10.12.2019 | 01.01.2022 | § 13 Abs. 1, lit. 3., a) | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 27 Abs. 1, lit. 4., b) | aufgehoben | 2021/12-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -920,6 +922,7 @@ Bd. 14 S. 169
 | § 13 Abs. 1, lit. 2., a) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-04 |
 | § 13 Abs. 1, lit. 2., b) | 17.09.2019 | 01.04.2020 | aufgehoben | 2020/1-04 |
 | § 13 Abs. 1, lit. 3., a) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-04 |
+| § 13 Abs. 1, lit. 3., a) | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 13 Abs. 2 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-05 |
 | § 15a | 01.07.2008 | 01.01.2009 | eingefügt | 2008 S. 477 |
 | § 16 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
@@ -943,6 +946,7 @@ Bd. 14 S. 169
 | § 27 Abs. 1, lit. 2., b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 27 Abs. 1, lit. 3. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 27 Abs. 1, lit. 4., a) | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
+| § 27 Abs. 1, lit. 4., b) | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 27a | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 27a Abs. 2 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 29a | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
