@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.112"
 title: "Verordnung über die erkennungsdienstliche Behandlung von Personen"
 lang: "de"
-version: "2006-01-01"
-source: "https://zh.odat.ch/cc/551.112-051.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/551.112-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22927"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,6 +22,8 @@ Der Regierungsrat beschliesst:
 
 <sup>2</sup> Sie bestimmt die anzuwendenden Massnahmen nach pflichtgemässem Ermessen und unter Berücksichtigung des Verhältnismässigkeitsprinzips, soweit ihr nicht ein Gericht, eine Verwaltungs- oder eine Untersuchungsbehörde Weisungen erteilt.
 
+<sup>3</sup> Es können andere Polizeibehörden zur Anordnung und Durchführung erkennungsdienstlicher Behandlungen ermächtigt werden.[^2]
+
 ###### § 2 Massnahmen
 
 <sup>1</sup> Es sind insbesondere folgende Massnahmen zulässig:
@@ -38,7 +40,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 3 DNA-Analyse
 
-Die Erstellung von DNA-Analysen und deren Verwendung im Rahmen von erkennungsdienstlichen Massnahmen richten sich nach dem DNA-Profil-Gesetz vom 20. Juni 2003[^2] und seinen Ausführungsbestimmungen des Bundes und des Kantons[^3].
+Die Erstellung von DNA-Analysen und deren Verwendung im Rahmen von erkennungsdienstlichen Massnahmen richten sich nach dem DNA-Profil-Gesetz vom 20. Juni 2003[^3] und seinen Ausführungsbestimmungen des Bundes und des Kantons[^4].
 
 ###### § 4 Erfasster Personenkreis
 
@@ -120,6 +122,7 @@ Vor Inkrafttreten dieser Verordnung erhobenes erkennungsdienstliches Material ve
 
 Diese Verordnung tritt auf den 1. Januar 2006 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über die erkennungsdienstliche Behandlung von Personen vom 22. Dezember 1960 aufgehoben.
 
-[^1]: OS 60, 353; ABl 2005, 1582.
-[^2]: SR 363.
-[^3]: LS 321.5.
+[^1]: OS 60, 353; Begründung ABl 2005, 1582.
+[^2]: Eingefügt durch RRB vom 7. Juli 2021 (OS 76, 396; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^3]: SR 363.
+[^4]: LS 321.5.
