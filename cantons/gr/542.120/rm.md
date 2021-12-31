@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "rm"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/44899/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/244995/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart l'assicuranza da malsauns e
 la reducziun da las premias (OEtLARP)
-dals 22-11-2011 (versiun dals 01-08-2018)
+dals 22-11-2011 (versiun dals 01-01-2022)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) *
 relaschada da la regenza ils 22 da november 2011
@@ -42,9 +42,9 @@ obligaziun da s'assicurar ch'èn annunziadas a basa d'ina activitad da gudogn en
 Svizra u a basa da la retratga da prestaziuns da l'assicuranza svizra da
 dischoccupads, las qualas vivan en in stadi commember da l'uniun europeica u da la
 AECL, periodicamain davart l'obligaziun da s'assicurar. En spezial dattan ellas
-attenziun che persunas che vegnan natiers da nov, che geniturs da novnaschids sco er
-che persunas pensiunadas che partan d'in stadi commember da la UE u da la AECL
-vegnian infurmads a temp davart l'obligaziun da s'assicurar.
+attenziun che persunas che vegnan natiers da nov, che geniturs da novnaschids sco
+er che persunas pensiunadas che partan d'in stadi commember da la UE u da la
+AECL vegnian infurmads a temp davart l'obligaziun da s'assicurar.
 4
 Las vischnancas ston trametter las datas da las persunas ch'èn liberadas da
 l'obligaziun da s'assicurar mintgamai per ils 30 da zercladur e per ils 31 da december
@@ -85,25 +85,15 @@ davart il pajament d'agid da sustegn, da prestaziuns supplementaras u da
 contribuziuns da maternitad.
 2
 Debituras e debiturs da premias e da participaziuns als custs valan en il senn da
-l'artitgel 2a da la lescha1) sco stumads, uschespert che la dumonda da cuntinuaziun è
+l'artitgel 2a da la lescha2) sco stumads, uschespert che la dumonda da cuntinuaziun è
 vegnida fatga u sche la procedura da scussiun na po betg vegnir cuntinuada, perquai
 ch'i n'è betg pussaivel da consegnar l'avis da pajament en il senn da
-l'artitgel 66 alinea 4 da la lescha federala davart la scussiun ed il concurs 2).
-
-1)
-2)
-
-2
-
-DG 542.100
-CS 281.1
-
-542.120
+l'artitgel 66 alinea 4 da la lescha federala davart la scussiun ed il concurs3).
 Art. 4 *
 2. annunzias davart attests da perdita
 1
 Supplementarmain a las indicaziuns ch'èn prescrittas en ils artitgels 105e e 105g
-OAMal1) ston vegnir fatgas en l'annunzia davart attests da perdita las suandantas
+OAMal4) ston vegnir fatgas en l'annunzia davart attests da perdita las suandantas
 indicaziuns per mintga debitura u debitur e per mintga persuna assicurada tar ella u
 el:
 a)
@@ -116,6 +106,18 @@ d)
 custs da scussiun;
 e)
 perioda pertutgada.
+
+2)
+3)
+4)
+
+2
+
+DG 542.100
+CS 281.1
+CS 832.102
+
+542.120
 Art. 5
 3. annunzias davart scussiuns
 1
@@ -123,7 +125,7 @@ Las assicuranzas ston annunziar debituras e debiturs stumads entaifer 30 dis
 suenter che la dumonda da cuntinuaziun è vegnida inoltrada u suenter che l'uffizi da
 scussiun da l'institut d'assicuranza sociala dal chantun Grischun (IAS) ha constatà
 ch'i n'è betg pussaivel da consegnar l'avis da pajament en il senn da
-l'artitgel 66 alinea 4 da la lescha federala davart la scussiun ed il concurs 2).
+l'artitgel 66 alinea 4 da la lescha federala davart la scussiun ed il concurs5).
 2
 Las annunzias ston cuntegnair las indicaziuns prescrittas en l'artitgel 4 literas a fin
 e.
@@ -152,17 +154,7 @@ Las assicuranzas ston communitgar al IAS sin dumonda, sche la persuna respectiva
 è assicurada tar ellas. Per armonisar l'effectiv da datas po il IAS pretender da las
 assicuranzas da communitgar ad el tut las persunas che vivan en il chantun Grischun
 e ch'èn assicuradas tar ellas.
-1)
-2)
-
-CS 832.102
-CS 281.1
-
 3
-
-542.120
-3
-
 Las assicuranzas ston inoltrar al IAS il quint annual fin il pli tard la fin da schaner
 da l'onn suandant.
 4
@@ -181,10 +173,17 @@ Art. 9 *
 
 …
 
+5)
+
+CS 281.1
+
+3
+
+542.120
 Art. 10
 6. post da revisiun
 1
-Sco posts da revisiun en il senn da l'artitgel 64a alinea 3 LAMal1) vegnan designads
+Sco posts da revisiun en il senn da l'artitgel 64a alinea 3 LAMal6) vegnan designads
 ils posts da revisiun da las assicuranzas.
 
 3. Recusaziun da furnituras e da furniturs da prestaziuns
@@ -192,7 +191,7 @@ Art. 11
 Post d'annunzia
 1
 Furnituras e furniturs da prestaziuns che refusan da furnir prestaziuns tenor la
-lescha federala davart l'assicuranza da malsauns 2) ston annunziar la recusaziun en
+lescha federala davart l'assicuranza da malsauns 7) ston annunziar la recusaziun en
 scrit a l'uffizi da sanadad.
 
 4. Reducziun da las premias
@@ -201,22 +200,10 @@ Art. 12
 Extensiun dal circul da persunas
 1
 Persunas en il senn da l'artitgel 1 alinea 2 litera c da l'ordinaziun davart
-l'assicuranza da malsauns 3) han il dretg d'ina reducziun da las premias per la durada
+l'assicuranza da malsauns8) han il dretg d'ina reducziun da las premias per la durada
 da lur dimora en il chantun, premess che la confederaziun na restitueschia betg al
 chantun la premia da l'assicuranza obligatorica per la tgira da malsauns da questas
 persunas.
-
-1)
-2)
-3)
-
-4
-
-CS 832.10
-CS 832.10
-CS 832.102
-
-542.120
 Art. 13
 Pretensiun da persunas en scolaziun
 1
@@ -232,6 +219,18 @@ chaussa.
 3
 Persunas giuvnas creschidas en scolaziun che han in dretg independent che las
 premias vegnian reducidas, ston inoltrar la cumprova da scolaziun.
+
+6)
+7)
+8)
+
+4
+
+CS 832.10
+CS 832.10
+CS 832.102
+
+542.120
 Art. 14
 
 Annunzia dal dretg
@@ -272,12 +271,7 @@ Per persunas che la cassa da cumpensaziun da la AVS aveva notà ils 31 da
 december da l'onn precedent sco persunas che han il dretg d'ina reducziun da las
 premias calculescha ella d'uffizi il pajament anticipà e las trametta la
 communicaziun davart il pajament anticipà fin la fin da mars da l'onn current.
-
-5
-
-542.120
 3
-
 Sche las relaziuns persunalas, famigliaras ed economicas n'èn betg sa midadas
 envers l'onn precedent importa il pajament anticipà almain 60 pertschient da la
 reducziun da las premias u dal pajament anticipà da l'onn precedent.
@@ -293,14 +287,19 @@ premias medias mensilas per l'assicuranza obligatorica per la tgira da persunas
 malsaunas, ch'èn vegnidas fixadas da la confederaziun per categoria da persunas e
 per regiun, reducidas per 10 pertschient. Quellas ston vegnir arrundadas sin il
 proxim franc. *
+
+5
+
+542.120
 2
+
 Tar l'eruida dal dretg cumplain resulta la premia decisiva sco summa da las
 singulas premias decisivas.
 Art. 18
 Persunas cun taglia a la funtauna
 1
 Las entradas imputablas da persunas cun taglia a la funtauna vegnan calculadas
-tenor l'artitgel 99 da la lescha da taglia dal chantun Grischun1).
+tenor l'artitgel 99 da la lescha da taglia dal chantun Grischun9).
 2
 Tar persunas senza domicil u senza permissiun da dimora en Svizra vegnan las
 entradas ultra da quai calculadas tenor l'alinea 1 en la capacitad d'acquist dal pajais
@@ -316,8 +315,9 @@ Reducziun cumpletta da las premias
 1. persunas cun sustegn dal maun public
 1
 La premia da persunas che basegnan sustegn vegn reducida cumplettamain da la
-vischnanca obligada da sustegnair, e quai a partir da l'emprim di dal mais che suonda
-il mais ch'il basegn da sustegn è vegnì constatà fin la fin da l'onn chalendar. *
+vischnanca obligada da sustegnair, e quai a partir da l'emprim di dal mais che
+suonda il mais ch'il basegn da sustegn è vegnì constatà fin la fin da l'onn
+chalendar. *
 2
 Sche la vischnanca obligada da sustegnair annunzia ch'il basegn da sustegn existia
 vinavant, vegn la premia mintgamai reducida cumplettamain per in ulteriur onn. *
@@ -328,15 +328,7 @@ La premia da persunas che retiran prestaziuns supplementaras vegn reducida
 cumplettamain fin a la fin da l'onn chalendar, e quai a partir da l'emprim di dal mais
 che suonda il di ch'il dretg da survegnir prestaziuns supplementaras è vegnì constatà
 dal post executiv.
-1)
-
-6
-
-DG 720.000
-
-542.120
 2
-
 Sch'il post executiv annunzia ch'il basegn da prestaziuns supplementaras che
 vegnan pajadas existia vinavant, vegn la premia mintgamai reducida cumplettamain
 per in ulteriur onn.
@@ -346,6 +338,14 @@ Art. 20 *
 Suenter l'annunzia da l'uffizi dal servetsch social vegn la premia da persunas cun
 contribuziuns da maternitad reducida cumplettamain a partir da l'emprim di dal mais
 suandant, e quai per la durada fixada da l'uffizi dal servetsch social.
+
+9)
+
+6
+
+DG 720.000
+
+542.120
 Art. 21 *
 Mument da la calculaziun
 1
@@ -384,21 +384,28 @@ Sche la cassa da cumpensaziun da la AVS ha enconuschientscha da midadas da las
 relaziuns famigliaras u economicas, po ella far d'uffizi ina nova calculaziun. *
 4
 …*
-
-7
-
-542.120
 Art. 24
 Restituziun
 1
 Contribuziuns e pajaments anticipads ch'èn vegnids pajads nungiustifitgadamain
 ston vegnir restituids a la cassa da cumpensaziun da la AVS tras l'assicuranza, tar la
 quala la persuna assicurada era assicurada il mument dal pajament. Las disposiziuns
-da la lescha federala davart l'assicuranza per vegls e survivents (LAVS) 1) e da la
-lescha federala davart la part principala dal dretg d'assicuranza sociala (LPGA) 2)
+da la lescha federala davart l'assicuranza per vegls e survivents (LAVS) 10) e da la
+lescha federala davart la part principala dal dretg d'assicuranza sociala (LPGA) 11)
 concernent la restituziun da prestaziuns ch'èn vegnidas retratgas illegalmain èn
 applitgablas confurm al senn. *
+
+10)
+11)
+
+CS 831.10
+CS 830.1
+
+7
+
+542.120
 2
+
 Sco retratgas nungiustifitgadamain valan contribuziuns e pajaments anticipads,
 sche las relaziuns economicas e famigliaras che furman la basa da la calculaziun
 n'existivan betg u existivan mo per part il mument da la calculaziun. *
@@ -430,41 +437,50 @@ Il rapport a la regenza cumpiglia almain quellas indicaziuns ch'èn necessarias 
 l'ordinaziun davart las contribuziuns federalas per reducir las premias en
 l'assicuranza da malsauns.
 
-5. Disposiziuns finalas
+4a. Admissiun a l'activitad a quint da l'assicuranza obligatorica
+per la tgira da malsauns *
+Art. 27a *
+Concessiun da l'admissiun e surveglianza
+1
+L'admissiun a l'activitad a quint da l'assicuranza obligatorica per la tgira da
+malsauns tenor l'artitgel 36 LAMal12) vegn concedida da l'uffizi.
+2
+L'uffizi è responsabel per la surveglianza tenor l'artitgel 38 LAMal e po ordinar las
+mesiras tenor l'artitgel 38 alinea 2 litera a fin litera d LAMal, en cas che las
+premissas d'admissiun na vegnan betg observadas.
 
-1)
-2)
+12)
 
 8
 
-CS 831.10
-CS 830.1
+CS 832.10
 
 542.120
+5. Disposiziuns finalas
 Art. 28
 Aboliziun da relaschs
 1
 L'ordinaziun dals 17 da december 2002 tar la lescha davart l'assicuranza da
-malsauns e la reducziun da las premias 1) vegn abolida.
+malsauns e la reducziun da las premias13) vegn abolida.
 Art. 29
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur ensemen cun la revisiun parziala da la lescha
 davart l'assicuranza da malsauns e la reducziun da las premias dals 26 da november
-19952).
+199514).
 2
-Ils artitgels 5, 7, 8 e 9 da questa ordinaziun entran en vigur 3) ensemen cun la messa
+Ils artitgels 5, 7, 8 e 9 da questa ordinaziun entran en vigur 15) ensemen cun la messa
 en vigur dals artitgels 2a ed 11a sco er da l'aboliziun da l'artitgel 11 da la revisiun
 parziala da la lescha davart l'assicuranza da malsauns e la reducziun da las premias
 dals 26 da november 1995.
 
-1)
-2)
-3)
+13)
 
 CUL 2002, 3954; CUL 2003, 2082; CUL 2006, 5104; CUL 2007, 4702
 1. da schaner 2012
+15)
 mess en vigur cun CR dals 17 da december 2013 per il 1. da schaner 2014
+14)
 
 9
 
@@ -504,6 +520,8 @@ Conclus
 19-06-2018
 19-06-2018
 19-06-2018
+21-12-2021
+21-12-2021
 
 10
 
@@ -540,6 +558,8 @@ Entrada en vigur
 01-08-2018
 01-08-2018
 01-08-2018
+01-01-2022
+01-01-2022
 
 Element
 relasch
@@ -574,6 +594,8 @@ ingress
 Art. 7
 Art. 8
 Art. 9
+Titel 4a.
+Art. 27a
 
 Modificaziun
 emprima versiun
@@ -608,6 +630,8 @@ midada
 aboliziun
 aboliziun
 aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2016-013
@@ -620,6 +644,8 @@ Publicaziun en la CUL
 2018-009
 2018-009
 2018-009
+2021-048
+2021-048
 
 542.120
 
@@ -657,6 +683,8 @@ Art. 23 al. 4
 Art. 24 al. 1
 Art. 24 al. 2
 Art. 24 al. 3
+Titel 4a.
+Art. 27a
 
 Conclus
 22-11-2011
@@ -691,6 +719,8 @@ Conclus
 17-12-2013
 17-12-2013
 17-12-2013
+21-12-2021
+21-12-2021
 
 Entrada en vigur
 01-01-2012
@@ -725,6 +755,8 @@ Entrada en vigur
 01-01-2014
 01-01-2014
 01-01-2014
+01-01-2022
+01-01-2022
 
 Modificaziun
 emprima versiun
@@ -759,6 +791,8 @@ aboliziun
 midada
 midada
 aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2018-009
@@ -771,6 +805,7 @@ Publicaziun en la CUL
 2016-013
 2016-013
 2018-009
--
+2021-048
+2021-048
 
 11

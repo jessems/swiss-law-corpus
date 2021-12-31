@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/44899/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/244995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über die Krankenversicherung
 und die Prämienverbilligung (VOzKPVG)
-Vom 22. November 2011 (Stand 1. August 2018)
+Vom 22. November 2011 (Stand 1. Januar 2022)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) *
 von der Regierung erlassen am 22. November 2011
@@ -37,7 +37,7 @@ Gemeinde, in der die versicherungspflichtige Person Wohnsitz oder, bei fehlendem
 Wohnsitz, Aufenthalt hat. Bei Personen ohne Aufenthalt ist die Gemeinde des
 Arbeitsortes zuständig.
 3
-Die Gemeinden informieren ihre Wohnbevölkerung und die ihr aufgrund einer Erwerbstätigkeit in der Schweiz oder eines Bezuges von Leistungen der schweizeri schen Arbeitslosenversicherung gemeldeten versicherungspflichtigen Personen, die
+Die Gemeinden informieren ihre Wohnbevölkerung und die ihr aufgrund einer Erwerbstätigkeit in der Schweiz oder eines Bezuges von Leistungen der schweizerischen Arbeitslosenversicherung gemeldeten versicherungspflichtigen Personen, die
 sich in einem Mitgliedstaat der Europäischen Gemeinschaft oder der EFTA aufhalten, periodisch über die Versicherungspflicht. Sie achten insbesondere darauf, dass
 neu zuziehende Personen, Eltern von Neugeborenen sowie in einen EG- oder EFTAMitgliedstaat wegziehende Rentnerinnen und Rentner rechtzeitig über die Versicherungspflicht informiert werden.
 4
@@ -59,7 +59,8 @@ a)
 die Auskunftserteilung bei komplexen Fragestellungen im Zusammenhang mit
 der Unterstellung unter die beziehungsweise mit der Befreiung von der Versicherungspflicht;
 b)
-die Koordination des Vollzuges der Versicherungspflicht mit Bund und Kantonen;
+die Koordination des Vollzuges der Versicherungspflicht mit Bund und
+Kantonen;
 c)
 die Abklärung von grundsätzlichen Fragen bei ausländischen Versicherern im
 Zusammenhang mit dem Vollzug der Versicherungspflicht.
@@ -73,23 +74,13 @@ Zahlungsverzug
 Einem Verlustschein gleichzusetzende Rechtstitel sind Verfügungen über die Ausrichtung von Unterstützungshilfe, Ergänzungsleistungen oder Mutterschaftsbeiträgen.
 2
 Schuldnerinnen und Schuldner von Prämien und Kostenbeteiligungen gelten im
-Sinne von Artikel 2a des Gesetzes1) als betrieben, sobald das Fortsetzungsbegehren
+Sinne von Artikel 2a des Gesetzes2) als betrieben, sobald das Fortsetzungsbegehren
 gestellt wurde oder wenn das Betreibungsverfahren wegen Unmöglichkeit der Zustellung des Zahlungsbefehls im Sinne von Artikel 66 Absatz 4 des Bundesgesetzes
-über Schuldbetreibung und Konkurs2) nicht fortgesetzt werden kann.
-
-1)
-2)
-
-2
-
-BR 542.100
-SR 281.1
-
-542.120
+über Schuldbetreibung und Konkurs3) nicht fortgesetzt werden kann.
 Art. 4 *
 2. Meldungen über Verlustscheine
 1
-Zusätzlich zu den in Artikel 105e und Artikel 105g KVV1) vorgegebenen Angaben
+Zusätzlich zu den in Artikel 105e und Artikel 105g KVV4) vorgegebenen Angaben
 müssen in der Meldung über Verlustscheine für jede Schuldnerin beziehungsweise
 für jeden Schuldner und für jede von ihr beziehungsweise von ihm versicherte Person folgende Angaben gemacht werden:
 a)
@@ -102,12 +93,24 @@ d)
 Betreibungskosten;
 e)
 betroffener Zeitraum.
+
+2)
+3)
+4)
+
+2
+
+BR 542.100
+SR 281.1
+SR 832.102
+
+542.120
 Art. 5
 3. Meldungen über Betreibungen
 1
 Die Versicherer haben betriebene Schuldnerinnen und Schuldner innert 30 Tagen
 nach Einreichung des Fortsetzungsbegehrens oder Feststellung der Unmöglichkeit
-der Zustellung des Zahlungsbefehls im Sinne von Artikel 66 Absatz 4 des Bundesgesetzes über Schuldbetreibung und Konkurs 2) durch das Betreibungsamt der Sozialversicherungsanstalt des Kantons Graubünden (SVA) zu melden.
+der Zustellung des Zahlungsbefehls im Sinne von Artikel 66 Absatz 4 des Bundesgesetzes über Schuldbetreibung und Konkurs5) durch das Betreibungsamt der Sozialversicherungsanstalt des Kantons Graubünden (SVA) zu melden.
 2
 Die Meldungen haben die in Artikel 4 Litera a bis e vorgegebenen Angaben zu enthalten.
 3
@@ -133,17 +136,7 @@ versicherten Personen verlangen.
 3
 Die Versicherer haben der SVA die Jahresrechnung bis spätestens Ende Januar des
 Folgejahres einzureichen.
-1)
-2)
-
-SR 832.102
-SR 281.1
-
-3
-
-542.120
 4
-
 Meldungen der Versicherer, die nicht den Vorgaben des Bundes oder der SVA entsprechen, werden zurückgewiesen. Die Bearbeitung wird wieder aufgenommen,
 wenn die Meldung entsprechend den Weisungen der SVA ergänzt wurde.
 Art. 7 *
@@ -158,37 +151,32 @@ Art. 9 *
 
 …
 
+5)
+
+SR 281.1
+
+3
+
+542.120
 Art. 10
 6. Revisionsstelle
 1
-Als Revisionsstelle im Sinne von Artikel 64a Absatz 3 KVG1) werden die Revisionsstellen der Krankenversicherer bezeichnet.
+Als Revisionsstelle im Sinne von Artikel 64a Absatz 3 KVG6) werden die Revisionsstellen der Krankenversicherer bezeichnet.
 
 3. Ausstand von Leistungserbringenden
 Art. 11
 Meldestelle
 1
 Leistungserbringende, die es ablehnen, Leistungen nach dem Bundesgesetz über
-die Krankenversicherung2) zu erbringen, haben den Ausstand schriftlich dem Gesundheitsamt zu melden.
+die Krankenversicherung7) zu erbringen, haben den Ausstand schriftlich dem Gesundheitsamt zu melden.
 
 4. Prämienverbilligung
 4.1. SYSTEM
 Art. 12
 Erweiterung des Personenkreises
 1
-Personen im Sinne von Artikel 1 Absatz 2 Litera c der Verordnung über die Krankenversicherung3) haben für die Dauer ihres Aufenthaltes im Kanton Anspruch auf
+Personen im Sinne von Artikel 1 Absatz 2 Litera c der Verordnung über die Krankenversicherung8) haben für die Dauer ihres Aufenthaltes im Kanton Anspruch auf
 Prämienverbilligung, sofern der Bund dem Kanton für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet.
-
-1)
-2)
-3)
-
-4
-
-SR 832.10
-SR 832.10
-SR 832.102
-
-542.120
 Art. 13
 Anspruch von Personen in Ausbildung
 1
@@ -199,13 +187,25 @@ Steuerveranlagung kein Kinder- oder Unterstützungsabzug nach kantonalem Steuerg
 Erhebt eine steuerpflichtige Person in Ausbildung, die dem Gesamtanspruch unterliegt, einen Anspruch auf Prämienverbilligung, wird nicht darauf eingetreten.
 3
 Junge Erwachsene in Ausbildung mit selbstständigem Anspruch auf Prämienverbilligung haben den Nachweis der Ausbildung einzureichen.
+
+6)
+7)
+8)
+
+4
+
+SR 832.10
+SR 832.10
+SR 832.102
+
+542.120
 Art. 14
 
 Anmeldung des Anspruchs
 1. Personen mit Wohnsitz im Kanton
 1
-Personen mit Wohnsitz im Kanton haben das Anmeldeformular bis spätestens Ende
-des anspruchsberechtigten Jahres bei der AHV-Zweigstelle ihrer Wohngemeinde einzureichen. Zur Anmeldung des Anspruchs sind auch Dritte befugt, die die anspruchsberechtigte Person unterstützen oder betreuen.
+Personen mit Wohnsitz im Kanton haben das Anmeldeformular bis spätestens Ende des anspruchsberechtigten Jahres bei der AHV-Zweigstelle ihrer Wohngemeinde
+einzureichen. Zur Anmeldung des Anspruchs sind auch Dritte befugt, die die anspruchsberechtigte Person unterstützen oder betreuen.
 2
 Personen, die von Amtes wegen eine Mitteilung über die Vorschusszahlung erhalten, gelten als angemeldet. *
 3
@@ -233,12 +233,7 @@ des Vorjahres als anspruchsberechtigt führte, von Amtes wegen die Vorschusszahl
 Vorschusszahlung zu.
 3
 Bei gegenüber dem Vorjahr unveränderten persönlichen, familiären und wirtschaftlichen Verhältnissen beträgt die Vorschusszahlung mindestens 60 Prozent der Prämienverbilligung oder der Vorschusszahlung des Vorjahres.
-
-5
-
-542.120
 4
-
 In denjenigen Fällen, in denen die Vorschusszahlungen nicht gemäss den Absätzen 1 bis 3 berechnet werden können, legt die SVA die Vorschusszahlung nach
 pflichtgemässem Ermessen fest.
 Art. 17
@@ -249,15 +244,18 @@ die vom Bund pro Personenkategorie und Region festgelegten monatlichen Durchschn
 2
 Bei der Ermittlung des Gesamtanspruchs ergibt sich die massgebende Prämie als
 Summe der einzelnen massgebenden Prämien.
+5
+
+542.120
 Art. 18
 Quellenbesteuerte Personen
 1
-Das anrechenbare Einkommen von quellenbesteuerten Personen wird gemäss Artikel 99 des Steuergesetzes für den Kanton Graubünden1) berechnet.
+Das anrechenbare Einkommen von quellenbesteuerten Personen wird gemäss Artikel 99 des Steuergesetzes für den Kanton Graubünden9) berechnet.
 2
 Bei Personen ohne Wohnsitz oder Aufenthaltsbewilligung in der Schweiz wird das
 Einkommen gemäss Absatz 1 zudem in die Kaufkraft des Wohnlandes umgerechnet.
 3
-Bei nicht erwerbstätigen Familienangehörigen sind die Steuerdaten oder das quel lensteuerpflichtige Einkommen der in der Schweiz erwerbstätigen Familienangehörigen und der Familienangehörigen mit einer Leistung der schweizerischen Arbeitslosenversicherung massgebend.
+Bei nicht erwerbstätigen Familienangehörigen sind die Steuerdaten oder das quellensteuerpflichtige Einkommen der in der Schweiz erwerbstätigen Familienangehörigen und der Familienangehörigen mit einer Leistung der schweizerischen Arbeitslosenversicherung massgebend.
 Art. 19
 
 Volle Prämienverbilligung
@@ -275,13 +273,6 @@ dem ersten Tag des Folgemonats nach Feststellung des Anspruchs auf Ergänzungsle
 2
 Bei Meldung des Weiterbestehens des Anspruchs auf Ergänzungsleistungen durch
 die Durchführungsstelle wird die Prämie jeweils für ein weiteres Jahr vollumfänglich verbilligt.
-1)
-
-6
-
-BR 720.000
-
-542.120
 Art. 20 *
 3. Personen mit Mutterschaftsbeiträgen
 1
@@ -291,8 +282,15 @@ Art. 21 *
 Zeitpunkt der Berechnung
 1
 Nach Eingang der vollständigen Unterlagen und der definitiven Steuerdaten des
-Vorjahres hat die AHV-Ausgleichskasse die Verfügung über die Prämienverbilligung
-innert drei Monaten zu erlassen.
+Vorjahres hat die AHV-Ausgleichskasse die Verfügung über die Prämienverbilligung innert drei Monaten zu erlassen.
+
+9)
+
+6
+
+BR 720.000
+
+542.120
 Art. 22 *
 Modalitäten der Auszahlung
 1
@@ -319,23 +317,28 @@ Sind der AHV-Ausgleichskasse Änderungen der familiären oder wirtschaftlichen
 Verhältnisse bekannt, kann diese eine Neuberechnung von Amtes wegen vornehmen. *
 4
 …*
-
-7
-
-542.120
 Art. 24
 Rückforderung
 1
 Zu Unrecht ausbezahlte Beiträge und Vorschusszahlungen sind der AHV-Ausgleichskasse vom Versicherer zurückzuerstatten, bei dem die versicherte Person zum
 Auszahlungszeitpunkt versichert war. Die Bestimmungen des Bundesgesetzes über
-die Alters- und Hinterlassenenversicherung (AHVG) 1) und des Allgemeinen Teils
-des Sozialversicherungsrechts (ATSG) 2) über die Rückerstattung unrechtmässig bezogener Leistungen sind sinngemäss anwendbar. *
+die Alters- und Hinterlassenenversicherung (AHVG) 10) und des Allgemeinen Teils
+des Sozialversicherungsrechts (ATSG)11) über die Rückerstattung unrechtmässig bezogener Leistungen sind sinngemäss anwendbar. *
 2
 Als zu Unrecht bezogen gelten Beiträge und Vorschusszahlungen, wenn zum Zeitpunkt der Berechnung die der Berechnung zu Grunde liegenden wirtschaftlichen und
 familiären Verhältnisse nicht oder nur teilweise vorgeherrscht haben. *
 3
 …*
 
+10)
+11)
+
+SR 831.10
+SR 830.1
+
+7
+
+542.120
 4.2. ORGANISATION UND VERFAHREN
 Art. 25
 Zuständigkeit
@@ -358,32 +361,42 @@ Die Berichterstattung an die Regierung umfasst mindestens diejenigen Angaben,
 die gemäss der Verordnung über den Bundesbeitrag zur Prämienverbilligung in der
 Krankenversicherung erforderlich sind.
 
+4a. Zulassung zur Tätigkeit zulasten der obligatorischen
+Krankenpflegeversicherung *
+Art. 27a *
+Erteilung der Zulassung und Aufsicht
+1
+Die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung gemäss Artikel 36 KVG12) wird vom Amt erteilt.
+2
+Das Amt ist für die Aufsicht gemäss Artikel 38 KVG zuständig und kann bei
+Nichteinhaltung der Zulassungsvoraussetzungen die Massnahmen gemäss Artikel 38 Absatz 2 Litera a bis Litera d KVG anordnen.
+
 5. Schlussbestimmungen
 Art. 28
 Aufhebung von Erlassen
 1
-Die Verordnung vom 17. Dezember 2002 zum Gesetz über die Krankenversicherung und die Prämienverbilligung3) wird aufgehoben.
-1)
-2)
-3)
+Die Verordnung vom 17. Dezember 2002 zum Gesetz über die Krankenversicherung und die Prämienverbilligung13) wird aufgehoben.
+
+12)
+13)
 
 8
 
-SR 831.10
-SR 830.1
+SR 832.10
 AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
 
 542.120
 Art. 29
 Inkrafttreten
 1
-Diese Verordnung tritt zusammen mit der Teilrevision des Gesetzes über die Krankenversicherung und die Prämienverbilligung vom 26. November 1995 in Kraft2).
+Diese Verordnung tritt zusammen mit der Teilrevision des Gesetzes über die Krankenversicherung und die Prämienverbilligung vom 26. November 1995 in Kraft14).
 2
-Die Artikel 5, 7, 8 und 9 dieser Verordnung treten zusammen mit der Inkraftset zung der Artikel 2a und 11a sowie der Aufhebung von Artikel 11 der Teilrevision des
-Gesetzes über die Krankenversicherung und die Prämienverbilligung vom 26. November 1995 in Kraft3).
+Die Artikel 5, 7, 8 und 9 dieser Verordnung treten zusammen mit der Inkraftsetzung der Artikel 2a und 11a sowie der Aufhebung von Artikel 11 der Teilrevision
+des Gesetzes über die Krankenversicherung und die Prämienverbilligung vom
+26. November 1995 in Kraft15).
 
-2)
-3)
+14)
+15)
 
 1. Januar 2012
 Mit RB vom 17. Dezember 2013 auf den 1. Januar 2014 in Kraft gesetzt.
@@ -426,6 +439,8 @@ Beschluss
 19.06.2018
 19.06.2018
 19.06.2018
+21.12.2021
+21.12.2021
 
 10
 
@@ -462,6 +477,8 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -496,6 +513,8 @@ Ingress
 Art. 7
 Art. 8
 Art. 9
+Titel 4a.
+Art. 27a
 
 Änderung
 Erstfassung
@@ -530,6 +549,8 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2016-013
@@ -542,6 +563,8 @@ AGS Fundstelle
 2018-009
 2018-009
 2018-009
+2021-048
+2021-048
 
 542.120
 
@@ -579,6 +602,8 @@ Art. 23 Abs. 4
 Art. 24 Abs. 1
 Art. 24 Abs. 2
 Art. 24 Abs. 3
+Titel 4a.
+Art. 27a
 
 Beschluss
 22.11.2011
@@ -613,6 +638,8 @@ Beschluss
 17.12.2013
 17.12.2013
 17.12.2013
+21.12.2021
+21.12.2021
 
 Inkrafttreten
 01.01.2012
@@ -647,6 +674,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
@@ -681,6 +710,8 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2018-009
@@ -693,6 +724,7 @@ AGS Fundstelle
 2016-013
 2016-013
 2018-009
--
+2021-048
+2021-048
 
 11
