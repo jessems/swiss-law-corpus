@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210013/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Sonderverordnung 2 zur Abfederung der wirtschaftlichen
 Auswirkungen der COVID-19-Pandemie (SonderV 20-2)
-Vom 15. April 2020 (Stand 1. November 2021)
+Vom 15. April 2020 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung, Art. 6 Abs. 1 der Verordnung über
@@ -53,7 +53,7 @@ SR 951.262
 961.212
 h) * Solidarbürgschaften gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über
 Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19Verordnung Mannschaftssport) vom 4. November 2020 1),
-i) * Beiträge an touristische Angebote mit einer Personenbeförderungskonzession,
+i) * …
 j) * Unterstützung von Veranstaltungsunternehmen (Schutzschirm) gemäss der Covid-19-Verordnung Publikumsanlässe.
 2 Es besteht kein Rechtsanspruch auf Leistungen gemäss dieser Verordnung. Die Ausrichtung von Leistungen erfolgt nur im Rahmen der vorhandenen Mittel und in der
 Reihenfolge der eingegangenen Gesuche.
@@ -117,7 +117,8 @@ Rahmen der Liquiditätsplanung angerechnet, wobei gesamthaft die Höchstgrenzen
 gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung nicht überschritten werden
 dürfen. *
 3 Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. *
-3bis Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können
+3bis
+Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können
 im vereinfachten Verfahren ohne Einzelfallprüfung nicht rückzahlbare Beiträge in der
 Höhe von 10 % des Umsatzes, maximal Fr. 20'000.–, ausgerichtet werden. Bereits
 gewährte nicht rückzahlbare Beiträge gemäss den §§ 7b–7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung nicht überschritten werden dürfen. *
@@ -264,11 +265,7 @@ zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung
 vorliegt oder das Verfahren durch Zahlung abgeschlossen ist,
 b)
 das Unternehmen darf zwischen dem Gründungszeitpunkt und dem 31. Dezember 2020 nicht überschuldet sein.
-§ 7h * Bedingte Gewinnbeteiligung für Unternehmen mit einem Jahresumsatz unter 5 Millionen Franken
-1 Unternehmen, die im Jahr 2021 einen steuerbaren Jahresgewinn gemäss den Artikeln 58–67 des Bundesgesetzes über die direkte Bundessteuer (DBG) vom 14. Dezember 1990 1) erzielen, haben diesen an den Kanton weiterzuleiten; dies aber höchstens im Umfang des erhaltenen Beitrags.
-2 Für die Berechnung der Gewinnbeteiligung massgeblich ist der steuerbare Jahresgewinn 2021 vor Verlustrechnung gemäss den Artikeln 58–67 DBG. Vom steuerbaren
-Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020 entstandener
-steuerlich massgeblicher Verlust.
+§ 7h * …
 § 7i * Verwendung der Zusatzbeiträge des Bundes (Bundesratsreserve)
 1 Die Bundesratsreserve gemäss Art. 15 Covid-19-Härtefallverordnung wird wie folgt
 verwendet:
@@ -280,12 +277,44 @@ Unternehmen mit einem Umsatzrückgang von mehr als 70 %: Hat ein Unternehmen im 
 2019 einen Umsatzrückgang von mehr als 70 % erlitten, wird der Differenzbetrag zwischen den ungedeckten Fixkosten aufgrund des Umsatzrückgangs und
 dem aufgrund der Obergrenze von Art. 8a Abs. 2 beziehungsweise 8c Abs. 2
 lit. a Covid-19-Härtefallverordnung tatsächlich ausbezahlten, tieferen Unterstützungsbeitrags ausbezahlt.
-
-1)
+c) * Unternehmen mit einem Jahresumsatz unter 5 Millionen Franken und Umsatzrückgängen in den Monaten Juli bis Dezember 2021 gemäss § 7j: Hat ein Unternehmen aufgrund des Umsatzrückgangs in den Monaten Juli bis Dezember
+2021 einen höheren Anspruch auf nicht rückzahlbare Beiträge gemäss § 7j als
+aufgrund der Obergrenzen gemäss den Art. 8, 8a und 8d Covid-19-Härtefallverordnung ausbezahlt werden könnte, wird ein anteilsmässiger Betrag ausbezahlt. Der ausbezahlte Anteil richtet sich nach den verfügbaren Mitteln der Bundesratsreserve und ist für alle Unternehmen gleich hoch.
 
 8
 
-SR 642.11
+961.212
+d) * Unternehmen mit einem Jahresumsatz über 5 Millionen Franken: Unternehmen
+mit einem Jahresumsatz über 5 Millionen Franken, die bereits Beiträge gemäss
+§ 7e erhalten haben, werden die Umsatzrückgänge in den Monaten Juli bis Dezember 2021 entschädigt. Die Beiträge bemessen sich am über 10 % hinausgehenden Umsatzrückgang in den Monaten Juli bis Dezember 2021, multipliziert
+mit einem branchenüblichen Anteil an den Fixkosten samt Abschreibungen.
+Die Höchstgrenzen gemäss Art. 8c Covid-19-Härtefallverordnung gelten nicht.
+Der ausbezahlte Anteil ist für alle Unternehmen gleich hoch und richtet sich
+nach den verfügbaren Mitteln der Bundesratsreserve. Gesuche sind bis 28. Februar 2022 über das elektronische Behördenportal einzureichen. Die Unternehmen müssen den Umsatzrückgang in den Monaten Juli bis Dezember 2021
+nachweisen.
+§ 7j *
+
+Umsatzrückgänge in den Monaten Juli bis Dezember 2021 für Unternehmen mit einem Jahresumsatz unter 5 Millionen Franken
+1 Unternehmen mit einem Jahresumsatz unter 5 Millionen Franken, die in den Monaten Juli bis Dezember 2021 einen Umsatzrückgang zu verzeichnen haben, werden
+nicht rückzahlbare Beiträge ausgerichtet.
+2 Die Beiträge bemessen sich am Umsatzrückgang in den Monaten Juli bis Dezember
+2021, multipliziert mit einem branchenüblichen Anteil an den Fixkosten samt Abschreibungen. Bei der Berechnung werden 90 % des Umsatzrückgangs berücksichtigt.
+Es werden Beiträge ab 500 Franken ausbezahlt.
+3 Es gelten die Höchstgrenzen gemäss den Art. 8a und 8d Covid-19-Härtefallverordnung. Bereits erhaltene Beiträge werden angerechnet.
+4
+Gesuche sind bis 28. Februar 2022 über das elektronische Behördenportal einzureichen. Die Unternehmen müssen den Umsatzrückgang in den Monaten Juli bis Dezember 2021 nachweisen.
+5 Unternehmen, die bereits Beiträge gemäss den §§ 7a bis 7d erhalten haben, müssen
+nur noch die zusätzlich notwendigen Nachweise zur Belegung des Umsatzrückgangs
+in den Monaten Juli bis Dezember 2021 einreichen.
+6 Unternehmen mit einem Umsatzrückgang im Jahr 2020 im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 von über 40 %, die bisher keine
+Härtefallmassnahme erhalten haben, können bis 28. Februar 2022 ein Gesuch um Härtefallmassnahmen gemäss § 7d einreichen. Bei Umsatzrückgängen in den Monaten
+Januar 2021 bis Juni 2021 kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz einer späteren Periode von
+12 Monaten verwenden. Ausgenommen sind Unternehmen, deren Gesuch gemäss
+§ 7d abgelehnt wurde. Bei einer Gutheissung werden dabei sowohl die Ansprüche für
+den nachgewiesenen Umsatzrückgang bis Juni 2021 als auch für die Monate Juli bis
+Dezember 2021 geprüft.
+
+9
 
 961.212
 2.5 Vollzug
@@ -323,7 +352,7 @@ gemäss § 7a. *
 Zinszahlungsrückstände der gemäss § 7a gewährten Kredite. *
 4 Die Rechte und Pflichten der kreditgebenden Geschäftsbanken der aargauischen Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen Kreditausfallgarantievertrag.
 
-9
+10
 
 961.212
 § 11
@@ -335,8 +364,7 @@ zur Zahlung zugunsten des unterstützten Unternehmens an. *
 Regierungsrat.
 3 Das DVI widerruft die Entscheide betreffend Sofortzahlungen und Leistungen für
 Härtefälle, wenn im Rahmen der Selbstdeklaration falsche Angaben gemacht wurden.
-4
-Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderlichen Zahlungen vor.
+4 Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderlichen Zahlungen vor.
 § 12
 Entbindung von Geheimhaltungsvorschriften und Datenschutz
 1 Damit die Angaben der Gesuche um finanzielle Unterstützung überprüft werden
@@ -361,9 +389,9 @@ Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10 der Ve
 § 13a * …
 1)
 
-10
-
 SR 442.15
+
+11
 
 961.212
 3ter. Entschädigungen im freiwilligen Schulsport *
@@ -384,27 +412,8 @@ vom 4. November 2020 1)) Sicherheiten in Form von Solidarbürgschaften leisten.
 
 3quinquies. Beiträge an touristische Angebote mit einer
 Personenbeförderungskonzession *
-§ 13d * Beiträge an touristische Angebote mit einer Personenbeförderungskonzession
-1 Der Kanton richtet touristischen Angeboten mit einer Personenbeförderungskonzession auf Gesuch hin finanzielle Beiträge aus.
-2 Finanzielle Beiträge des Kantons setzen voraus, dass
-a)
-die COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis
-30. September 2020 nach Abzug aller Reserven den in den Geschäftsjahren
-2017–2019 erzielten Reingewinn des Unternehmens übersteigen und
-b)
-das Unternehmen für die Geschäftsjahre 2020 und 2021 keine Dividenden ausschüttet.
-3 Der Kanton gewährt finanzielle Beiträge im Umfang der COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis 30. September 2020 unter Berücksichtigung der zumutbaren Kosteneinsparungen, der Kurzarbeitsentschädigungen, der
-anrechenbaren Reserven und eines angemessenen erwarteten Gewinns der nächsten
-Jahre.
-4 Das DVI entscheidet über die Gesuche.
+§ 13d * …
 
-1)
-
-SR 415.022
-
-11
-
-961.212
 3sexies. Unterstützung von Veranstaltungsunternehmen *
 § 13e * Schutzschirm
 1 Der Kanton unterstützt Veranstaltungsunternehmen, welche die Anforderungen gemäss der Covid-19-Verordnung Publikumsanlässe erfüllen, in den von der genannten
@@ -413,6 +422,13 @@ der Übernahme von ungedeckten Kosten im Rahmen des dort festgelegten Kostendach
 2 Gesuche für eine Defizitgarantie sind beim BKS einzureichen. Es entscheidet darüber im Anschluss an die epidemienrechtliche Bewilligung der Veranstaltung durch
 die Kantonsärztin oder den Kantonsarzt.
 
+1)
+
+12
+
+SR 415.022
+
+961.212
 4. Schlussbestimmungen
 § 14
 Inkrafttreten und Dauer
@@ -426,7 +442,7 @@ Dieth
 Staatsschreiberin
 Trivigno
 
-12
+13
 
 961.212
 Änderungstabelle - Nach Beschluss
@@ -496,6 +512,8 @@ Beschluss
 23.12.2020
 23.12.2020
 
+14
+
 Inkrafttreten
 11.05.2020
 11.05.2020
@@ -760,8 +778,6 @@ AGS Fundstelle
 2020/16-01
 2020/16-01
 
-13
-
 961.212
 Beschluss
 23.12.2020
@@ -831,8 +847,6 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
-
-14
 
 Inkrafttreten
 24.12.2020
@@ -1110,33 +1124,65 @@ AGS 2021/03-01
 2021/08-02
 2021/08-02
 
+15
+
 961.212
 Beschluss
 30.06.2021
 27.10.2021
 27.10.2021
+22.12.2021
+22.12.2021
+22.12.2021
+22.12.2021
+22.12.2021
+22.12.2021
+
+16
 
 Inkrafttreten
 01.07.2021
 01.11.2021
 01.11.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 § 7h
 § 7f Abs. 1
 § 7i
+§ 1 Abs. 1, lit. i)
+§ 7h
+§ 7i Abs. 1, lit. c)
+§ 7i Abs. 1, lit. d)
+§ 7j
+§ 13d
 
 Änderung
 eingefügt
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 2021/08-02
 2021/13-01
 2021/13-01
-
-15
+2021/19-02
+2021/19-02
+2021/19-02
+2021/19-02
+2021/19-02
+2021/19-02
 
 961.212
 Änderungstabelle - Nach Paragraph
@@ -1159,6 +1205,7 @@ Ingress
 § 1 Abs. 1, lit. h)
 § 1 Abs. 1, lit. i)
 § 1 Abs. 1, lit. i)
+§ 1 Abs. 1, lit. i)
 § 1 Abs. 1, lit. j)
 §2
 Titel 2.1
@@ -1204,9 +1251,6 @@ Titel 2.3
 § 7a Abs. 6
 § 7a Abs. 7
 § 7b
-§ 7b Abs. 1
-
-16
 
 Beschluss
 16.12.2020
@@ -1227,6 +1271,7 @@ Beschluss
 16.12.2020
 16.12.2020
 26.05.2021
+22.12.2021
 26.05.2021
 16.12.2020
 16.12.2020
@@ -1272,7 +1317,6 @@ Beschluss
 24.03.2021
 28.04.2021
 20.01.2021
-24.03.2021
 
 Inkrafttreten
 01.12.2020
@@ -1293,6 +1337,7 @@ Inkrafttreten
 01.12.2020
 01.12.2020
 01.06.2021
+01.01.2022
 01.06.2021
 01.12.2020
 01.12.2020
@@ -1338,7 +1383,6 @@ Inkrafttreten
 01.04.2021
 01.05.2021
 14.01.2021
-01.04.2021
 
 Änderung
 geändert
@@ -1359,6 +1403,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
@@ -1404,7 +1449,6 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-geändert
 
 AGS Fundstelle
 2020/15-26
@@ -1425,6 +1469,7 @@ AGS Fundstelle
 2020/15-26
 2020/15-26
 2021/06-01
+2021/19-02
 2021/06-01
 2020/15-26
 2020/15-26
@@ -1470,10 +1515,12 @@ AGS 2021/03-01
 AGS 2021/03-01
 2021/05-01
 AGS 2021/01-01
-AGS 2021/03-01
+
+17
 
 961.212
 Element
+§ 7b Abs. 1
 § 7b Abs. 3
 § 7b Abs. 4
 § 7b Abs. 5bis
@@ -1507,7 +1554,11 @@ Element
 § 7f Abs. 3
 § 7g
 § 7h
+§ 7h
 § 7i
+§ 7i Abs. 1, lit. c)
+§ 7i Abs. 1, lit. d)
+§ 7j
 § 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1
@@ -1536,14 +1587,12 @@ Titel 3bis.
 § 13a
 Titel 3ter.
 § 13b
-Titel 3quater.
-§ 13c
-Titel 3quinquies.
-§ 13d
-Titel 3sexies.
+
+18
 
 Beschluss
 24.03.2021
+24.03.2021
 30.06.2021
 28.04.2021
 24.03.2021
@@ -1576,7 +1625,11 @@ Beschluss
 30.06.2021
 28.04.2021
 30.06.2021
+22.12.2021
 27.10.2021
+22.12.2021
+22.12.2021
+22.12.2021
 16.12.2020
 20.01.2021
 24.03.2021
@@ -1605,14 +1658,10 @@ Beschluss
 16.12.2020
 17.06.2020
 17.06.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-26.05.2021
 
 Inkrafttreten
 01.04.2021
+01.04.2021
 01.07.2021
 01.05.2021
 01.04.2021
@@ -1645,7 +1694,11 @@ Inkrafttreten
 01.07.2021
 01.05.2021
 01.07.2021
+01.01.2022
 01.11.2021
+01.01.2022
+01.01.2022
+01.01.2022
 01.12.2020
 14.01.2021
 01.04.2021
@@ -1674,13 +1727,9 @@ Inkrafttreten
 01.12.2020
 22.06.2020
 22.06.2020
-01.12.2020
-01.12.2020
-01.12.2020
-01.12.2020
-01.06.2021
 
 Änderung
+geändert
 geändert
 geändert
 eingefügt
@@ -1711,6 +1760,10 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1743,14 +1796,10 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 AGS Fundstelle
 AGS 2021/03-01
+AGS 2021/03-01
 2021/08-02
 2021/05-01
 AGS 2021/03-01
@@ -1783,7 +1832,11 @@ AGS 2021/03-01
 2021/08-02
 2021/05-01
 2021/08-02
+2021/19-02
 2021/13-01
+2021/19-02
+2021/19-02
+2021/19-02
 2020/15-26
 AGS 2021/01-01
 AGS 2021/03-01
@@ -1812,28 +1865,37 @@ AGS 2021/03-01
 2020/15-26
 2020/9-14
 2020/9-14
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-2021/06-01
-
-17
 
 961.212
 Element
+Titel 3quater.
+§ 13c
+Titel 3quinquies.
+§ 13d
+§ 13d
+Titel 3sexies.
 § 13e
 Anhang 01
 Anhang 01
 
-18
-
 Beschluss
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+22.12.2021
+26.05.2021
 26.05.2021
 06.05.2020
 16.12.2020
 
 Inkrafttreten
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.01.2022
+01.06.2021
 01.06.2021
 11.05.2020
 01.12.2020
@@ -1841,9 +1903,23 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 
 AGS Fundstelle
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+2021/19-02
+2021/06-01
 2021/06-01
 2020/7-01
 2020/15-26
+
+19
