@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 1 50.18"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le transport de choses pour compte de tiers"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206600/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/218676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31942"
 format: "pdf"
 ---
 
 rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -58,91 +59,271 @@ Obligations de l’employeur
 
 Art. 2
 Salaires (art. 322 et 360a CO)
-1 Les salaires minimaux mensuels bruts pour le personnel d’exploitation, pour une durée de travail
-hebdomadaire de 45 h 00, sont les suivants :
-a) Conducteurs et personnel titulaires d’un
-fr./mois
-certificat de capacité de conducteur poids
-lourd
-(CFC ou titre jugé équivalent)
-4 512,30 fr.
-– à l’engagement
-4 512,30 fr.
-– après 1 an d’activité dans l’entreprise
-– après 4 ans d’expérience dans le domaine
-4 696,80 fr.(4)
-des transports
-b) Conducteurs « Camions poids lourds »
-4 512,30 fr.
-– à l’engagement
-4 512,30 fr.
-– après 1 an d’activité dans l’entreprise
-– après 4 ans d’expérience dans le domaine
-4 512,30 fr.(4)
-des transports
-silgeneve, 1
+1 Les salaires minimaux bruts du personnel d’exploitation, pour une durée de travail hebdomadaire de 45 h 00,
+sont les suivants :
+Employés porteurs d’un CFC de conducteur de véhicules lourds ou titre jugé équivalent
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+A l’engagement
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Après 1 an dans l’entreprise
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Après 4 ans d’expérience
+dans le domaine des
+transports
+
+4 724,85
+
+4 361,40
+
+24,23
+
+Conducteurs de véhicules lourds
+Catégories salariales
+fr. x 12
+fr. x 13
+
+fr./h.
+
+A l’engagement
+
+23,27
+
+4 537,65
+
+4 188,60
+
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le ...
-c) Conducteurs « Camions poids légers »,
-emballeurs et magasiniers
-4 512,30 fr.
-– à l’engagement
-– après 1 an d’activité dans l’entreprise ou
-4 512,30 fr.
-employé qualifié AFP
-– après 4 ans d’expérience dans le domaine
-4 512,30 fr.(4)
-des transports
-d) Déménageurs et manœuvres sans permis de
-conduire de véhicule léger
-4 512,30 fr.
-– à l’engagement
-4 512,30 fr.
-– après 1 an d’activité dans l’entreprise
-– après 4 ans d’expérience dans le domaine
-4 512,30 fr.(4)
-des transports
-e) Coursiers et autres livreurs, y compris à vélo
-et autre moyen de transport
-4 512,30 fr.
-– à l’engagement
-4 512,30 fr.(4)
-– après 1 an d’activité dans l’entreprise
-f) Apprentis CFC conducteurs poids lourd
-800 fr.
-– 1re année
-e
-1 200 fr.
-– 2 année
-1 800 fr.(4)
-– 3e année
-g) Apprentis AFP conducteurs poids léger
-800 fr.
-– 1re année
-1 200 fr.(4)
-– 2e année
-2 Les salaires minimaux mensuels bruts pour le personnel administratif, pour une durée de travail hebdomadaire
-de 42 h 30, sont les suivants :
-a) Employés de commerce titulaires d’un
-fr./mois
-certificat de capacité
-4 261,62 fr.
-– à l’engagement
-4 261,62 fr.
-– après 1 an d’activité dans l’entreprise
-– après 4 ans d’expérience dans le domaine
-4 954,30 fr.
-des transports
-b) Employés de bureau
-4 261,62 fr.
-– à l’engagement
-4 261,62 fr.
-– après 1 an d’activité dans l’entreprise
-– après 4 ans d’expérience dans le domaine
-4 583,50 fr.(4)
-des transports
+Après 1 an dans l’entreprise
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Après 4 ans d’expérience
+dans le domaine des
+transports
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Conducteurs de véhicules légers, emballeurs et magasiniers
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+A l’engagement
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Après 1 an dans l’entreprise
+ou employés porteurs d’un
+AFP
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Après 4 ans d’expérience
+dans le domaine des
+transports
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Déménageurs et manœuvres sans permis de conduire de véhicule léger
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+A l’engagement
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Après 1 an dans l’entreprise
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Après 4 ans d’expérience
+dans le domaine des
+transports
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Coursiers et autres livreurs, y compris à vélo et autre moyen de transport
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+A l'engagement
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Après 1 an dans l'entreprise
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Apprentis conducteurs de véhicules lourds CFC
+Catégories salariales
+fr. x 12
+fr. x 13
+1re année
+
+800
+
+738,46
+
+2e année
+
+1 200
+
+1 107,69
+
+3e année
+
+1 800
+
+1 661,54
+
+Apprentis conducteurs de véhicules légers AFP
+Catégories salariales
+fr. x 12
+fr. x 13
+1re année
+
+800
+
+738,46
+
+2e année
+
+1 200
+
+1 107,69(5)
+
+2 Les salaires minimaux bruts du personnel administratif, pour une durée de travail hebdomadaire de 42 h 30,
+
+sont les suivants :
+Employés porteurs d’un CFC d’employé de commerce
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+A l’engagement
+
+4 285,56
+
+3 955,90
+
+23,27
+
+Après 1 an dans l’entreprise
+
+4 285,56
+
+3 955,90
+
+23,27
+
+Après 4 ans d’expérience
+dans le domaine des
+transports
+
+4 983,55
+
+4 600,20
+
+27,06
+
+Employés de bureau
+Catégories salariales
+fr. x 12
+
+fr. x 13
+
+fr./h.
+
+A l’engagement
+
+4 285,56
+
+3 955,90
+
+23,27
+
+Après 1 an dans l’entreprise
+
+4 285,56
+
+3 955,90
+
+23,27
+
+Après 4 ans d’expérience
+dans le domaine des
+transports
+
+4 611,53
+
+4 256,80
+
+25,04(5)
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le ...
 3 Les salaires minimaux prévus aux alinéas 1 et 2 ont un caractère impératif au sens de l'article 360a CO.
 4 Le caractère impératif des salaires minimaux est prorogé pour une durée de 3 ans, soit jusqu’au 31 décembre
+
 2023.(4)
 Art. 2bis(2) Registre des heures
 1 L’employeur tient un registre des heures de travail et des jours de repos effectifs. Le travailleur peut s’informer
@@ -162,11 +343,7 @@ surveillance.
 2 Ils sont chargés notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes
 gens et des personnes en formation ainsi que la sécurité des installations.
 Art. 4
-
 Juridiction
-silgeneve, 2
-
-rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le ...
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent
 contrat-type.
 
@@ -182,15 +359,8 @@ Le président de la Chambre :
 Laurent MOUTINOT
 Annexe(1)
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse
-suivante :
-http://www.ge.ch/legislation/rsg/f/rsg_j1_50p18.html
-Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, s’obtient en divisant
-le salaire mensuel minimum brut par les 195 heures travaillées par mois correspondant à un horaire
-hebdomadaire de 45 heures (ex. : coursiers et autres livreurs, à l’engagement : 4 512,30 francs/mois :
-195 heures = 23,14 francs/heure), respectivement par les 184,16 heures travaillées par mois correspondant à
-un horaire hebdomadaire de 42,5 heures (ex. : employés de bureau à l'engagement : 4 261,62 francs/mois :
-184,16 heures = 23,14 francs/heure).(4)
+l'adresse suivante :
+https://silgeneve.ch/legis
 
 RSG
 
@@ -211,6 +381,7 @@ a. : annexe (paragraphe 3)
 4. n. : (d. : 2/1e-f >> 2/1f-g) 2/1e;
 n.t. : 1, 2/1a, 2/1b, 2/1c, 2/1d, 2/2, 2/4,
 2bis/2, 3, annexe (paragraphe 2)
+5. n.t. : 2/1, 2/2; a. : annexe (paragraphe 2)
 
 Date
 d'adoption
@@ -236,4 +407,8 @@ vigueur
 01.03.2020
 01.01.2021
 
-silgeneve, 3
+17.12.2021
+
+01.01.2022
+
+Source SILGENEVE PUBLIC, 3
