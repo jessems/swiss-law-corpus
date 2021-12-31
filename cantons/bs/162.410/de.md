@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207906/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Mitarbeiter des Kantons Basel-Stadt
 (Ferien- und Urlaubsverordnung, FUV)
 1)
 
-Vom 6. Juli 2004 (Stand 1. August 2021)
+Vom 6. Juli 2004 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
@@ -307,11 +307,9 @@ Arbeitstage
 2.
 Heirat oder Eintragung der Partnerschaft von nahen Angehörigen 1 Arbeitstag
 3. 9)
-Geburt des Kindes der Partnerin zehn Arbeitstage. Der Bezug dieser zehn Arbeitstage hat
-innert zwölf Monaten zu erfolgen. Der Anspruch besteht auch bei Totgeburt, sofern die
-Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
-10)
-4.
+Geburt des Kindes der Partnerin zwanzig Arbeitstage. Davon sind mindestens zehn Tage
+innert sechs Monaten sowie die restlichen Tage innert zwölf Monaten ab Geburt zu beziehen. Innert dieser Rahmenfristen kann der Urlaub unter Berücksichtigung der betrieblichen Verhältnisse auch tageweise bezogen werden. Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
+4. 10)
 Bei unvorhergesehenen Betreuungsengpässen von eigenen Kindern bzw. nahen Angehörigen können Mitarbeiterinnen und Mitarbeiter, sofern es an der notwendigen Betreuung
 fehlt, bezahlten Urlaub beanspruchen. Pro Jahr wird hierfür bezahlter Urlaub im Umfang
 von maximal zehn Arbeitstagen, davon maximal drei Tage pro Ereignis, gewährt.
@@ -337,7 +335,7 @@ Zeuge, Auskunftsperson oder Expertin, Experte
 
 § 18 Abs. 1 Ziff. 1 in der Fassung des RRB vom 11. 7. 2006 (wirksam sesit 10. 12. 2006).
 § 18 Abs. 1 Ziff. 2 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
-§ 18 Abs. 1 Ziff. 3 in der Fassung des RRB vom 14. 1. 2014 (wirksam seit 1. 1. 2014, publiziert am 18. 1. 2014).
+Fassung vom 28. September 2021, in Kraft seit 1. Januar 2022 (KB 02.10.2021)
 Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
 § 18 Abs. 1 Ziff. 5 aufgehoben durch RRB vom 5. 7. 2011 (wirksam seit 10. 7. 2011).
 
