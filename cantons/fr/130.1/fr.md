@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/29845/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
 
 130.1
 Loi sur la justice (LJ)
-du 31.05.2010 (version entrée en vigueur le 01.01.2018)
+du 31.05.2010 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004 (Cst. cant.), notamment ses articles 120 à 128;
@@ -172,8 +172,7 @@ Art. 10a Juge itinérant-e
 Le Grand Conseil peut élire des juges professionnels amenés à officier, selon les besoins, auprès des autorités de première instance.
 2
 Le Conseil de la magistrature décide de l'affectation des personnes ainsi
-élues, à la demande des autorités judiciaires concernées et sur le préavis du
-Tribunal cantonal.
+élues, à la demande des autorités judiciaires concernées.
 Art. 10b Taux d'activité
 1
 Le taux d'activité des juges professionnels est fixé lors de leur élection.
@@ -199,6 +198,7 @@ Conseil.
 Le Conseil de la magistrature examine les candidatures en tenant compte de
 la formation, de l'expérience professionnelle et des qualités personnelles des
 candidats et candidates.
+
 4
 
 130.1
@@ -506,7 +506,6 @@ d)
 
 l'arrondissement de la Gruyère, avec siège du tribunal à Bulle;
 l'arrondissement du Lac, avec siège du tribunal à Morat;
-
 10
 
 130.1
@@ -581,12 +580,12 @@ Si les circonstances le justifient, il peut tenir audience dans tout autre lieu.
 Art. 37
 Juges cantonaux
 1
-Le Tribunal cantonal est composé de douze à seize juges et au moins autant
-de suppléants ou suppléantes.
+Le Tribunal cantonal compte entre douze et seize postes de juges et au
+moins autant de suppléants ou suppléantes.
 2
-La fonction de juge cantonal-e peut être exercée à mi-temps; le nombre de
-postes à mi-temps est cependant limité à deux équivalents plein-temps au
-maximum.
+La fonction de juge cantonal-e peut être exercée à temps partiel, mais au
+moins à mi-temps; le nombre de postes à temps partiel est cependant limité à
+quatre équivalents plein-temps au maximum.
 Art. 38
 Présidence et vice-présidence
 1
@@ -669,9 +668,9 @@ Cours – Fonctionnement
 1
 Les cours siègent d'ordinaire à trois juges.
 2
-Elles siègent à cinq juges lorsqu'il s'agit de constater la non-conformité du
-droit cantonal au droit supérieur, notamment la Constitution fédérale ou la
-Convention européenne des droits de l'homme; le règlement du Tribunal cantonal peut prévoir d'autres cas.
+Elles siègent à cinq juges lorsqu'il s'agit de constater la non-conformité
+d'une loi cantonale au droit supérieur, notamment à la Constitution fédérale
+ou à la Convention européenne des droits de l'homme; le règlement du Tribunal cantonal peut prévoir d'autres cas.
 Art. 45
 Cours – Prononcé présidentiel
 1
@@ -877,8 +876,7 @@ Autorité de conciliation – Principe
 Un président ou une présidente du tribunal compétent pour juger de l'affaire
 au fond est l'autorité de conciliation au sens des articles 197 et suivants CPC.
 2
-A la demande d'une partie, un ou une autre juge est saisi-e de l'affaire au
-fond.
+…
 Art. 61
 
 Autorité de conciliation – Commissions de conciliation en matière de bail
@@ -906,25 +904,32 @@ d'égalité
 Les litiges relevant de la loi fédérale du 24 mars 1995 sur l'égalité entre
 femmes et hommes (LEg) sont portés devant une autorité de conciliation dont
 la compétence couvre l'ensemble du territoire cantonal.
-2
-L'autorité de conciliation se compose d'un président ou d'une présidente et
-de son suppléant ou sa suppléante, d'au moins quatre assesseur-e-s et d'au
-moins quatre assesseur-e-s suppléants.
-
+1a
+Cette autorité est en outre compétente pour:
+a) traiter l'entier du litige lorsqu'une prétention relevant de la compétence
+du tribunal des prud'hommes s'ajoute à une prétention fondée sur la loi
+sur l'égalité;
 18
 
 130.1
 
 Justice – L
 
+b)
+
+traiter les prétentions reconventionnelles fondées sur le droit du travail
+lorsque le litige initial a été porté devant elle.
+2
+L'autorité de conciliation se compose d'un président ou d'une présidente et
+de son suppléant ou sa suppléante, d'au moins quatre assesseur-e-s et d'au
+moins quatre assesseur-e-s suppléants.
+3
 Une moitié des assesseur-e-s et assesseur-e-s suppléants est choisie parmi
 les employeurs ou employeuses, un quart parmi les travailleurs ou travailleuses et un quart parmi les organisations féminines.
 4
 Sous la direction du président ou de la présidente, l'autorité de conciliation
 siège à quatre assesseur-e-s, soit deux hommes et deux femmes. Parmi les assesseur-e-s, deux représentent les employeurs, un ou une les travailleurs et un
 ou une les organisations féminines.
-3
-
 4.4
 4.4.1
 
@@ -943,19 +948,20 @@ Art. 64
 Tribunaux
 1
 Ont des attributions judiciaires dans le cadre de la procédure pénale:
-a)
-b)
+a) le Tribunal des mesures de contrainte;
+b) en première instance, le ou la juge de police, les tribunaux pénaux d'arrondissement, le Tribunal pénal économique et le Tribunal pénal des
+mineurs;
+c) la Chambre pénale du Tribunal cantonal en tant qu'autorité de recours;
+d) la Cour d'appel pénal du Tribunal cantonal en tant que juridiction d'appel.
 
-c)
-d)
+19
+
+130.1
+
+Justice – L
 
 4.4.2
 
-le Tribunal des mesures de contrainte;
-en première instance, le ou la juge de police, les tribunaux pénaux d'arrondissement, le Tribunal pénal économique et le Tribunal pénal des
-mineurs;
-la Chambre pénale du Tribunal cantonal en tant qu'autorité de recours;
-la Cour d'appel pénal du Tribunal cantonal en tant que juridiction d'appel.
 Police cantonale
 
 Art. 65
@@ -964,19 +970,11 @@ Les tâches de police sont exercées par la Police cantonale.
 2
 Le Conseil d'Etat désigne les officiers et officières de la Police cantonale
 qui sont chargés d'exercer les fonctions que la présente loi confie aux officiers et officières de police judiciaire.
-
-19
-
-130.1
-
-Justice – L
-
+3
 Les attributions de la Police cantonale sont déterminées par la législation
 spéciale et par le code de procédure pénale. Dans les cas relevant de la juridiction fédérale, elles sont définies par l'article 27 CPP.
 4
 L'organisation de la Police cantonale fait l'objet d'une loi spéciale.
-3
-
 4.4.3
 
 Ministère public
@@ -1006,20 +1004,26 @@ Il ou elle a notamment la compétence:
 a) de donner des instructions pour la bonne marche du Ministère public;
 b) d'édicter des directives pour les procureur-e-s, la police et les autres autorités de poursuite pénale afin d'assurer l'exercice uniforme de l'action
 publique sur le plan pénal;
-c) de déterminer la politique en matière de lutte contre la criminalité, en
+c)
+
+de déterminer la politique en matière de lutte contre la criminalité, en
 collaboration avec le Conseil d'Etat;
-d) de prendre position lors de procédures de consultation en matière pénale;
-e) de représenter le Ministère public envers l'extérieur;
-f)
-d'exercer également les compétences attribuées aux procureur-e-s.
-4
-Il ou elle peut former opposition contre les ordonnances pénales des procureur-e-s et des autres autorités pénales et approuve les ordonnances de nonentrée en matière, de suspension et de classement.
 20
 
 130.1
 
 Justice – L
 
+d)
+
+de prendre position lors de procédures de consultation en matière pénale;
+e) de représenter le Ministère public envers l'extérieur;
+f)
+d'exercer également les compétences attribuées aux procureur-e-s.
+4
+Il ou elle peut former opposition contre les ordonnances pénales des procureur-e-s et des autres autorités pénales et approuve les ordonnances de classement, à moins qu'elles ne soient consécutives à un retrait de plainte ou à une
+conciliation aboutie. En outre, il ou elle peut édicter une directive pour régler
+le contrôle des ordonnances de non-entrée en matière et de suspension.
 Art. 68
 Suppléance
 1
@@ -1050,6 +1054,13 @@ ce dernier conformément à la procédure pénale applicable aux mineurs. Ils
 peuvent notamment former opposition contre les ordonnances pénales et approuvent les ordonnances de non-entrée en matière, de suspension et de classement.
 2
 Ils peuvent également conduire des procédures contre des adultes.
+
+21
+
+130.1
+
+Justice – L
+
 4.4.4 Tribunal des mesures de contrainte
 Art. 72
 Statut
@@ -1064,17 +1075,11 @@ lui être notifiées à cette adresse.
 3
 Les décisions du Tribunal des mesures de contrainte sont rendues par un ou
 une juge unique.
-21
-
-130.1
-
-Justice – L
-
 Art. 73
 Composition
 1
-Le Tribunal des mesures de contrainte se compose de six juges professionnels, à savoir deux juges ordinaires et quatre suppléants ou suppléantes. Le
-Tribunal des mesures de contrainte juge sans greffier ou greffière.
+Le Tribunal des mesures de contrainte se compose de trois juges ordinaires
+et cinq juges suppléants ou suppléantes.
 2
 D'autres juges professionnels, de même que des greffiers ou greffières particulièrement qualifiés, peuvent également fonctionner en qualité de juges du
 Tribunal des mesures de contrainte.
@@ -1098,6 +1103,13 @@ b) tous crimes et délits, à l'exception de ceux pour lesquels le Ministère
 public requiert une peine privative de liberté supérieure à dix-huit mois,
 un internement au sens de l'article 64 CP, un traitement au sens de l'article 59 al. 3 CP ou une privation de liberté de plus de deux ans lors de
 la révocation d'un sursis.
+
+22
+
+130.1
+
+Justice – L
+
 Art. 76
 Juge de police – Peine déterminante
 1
@@ -1109,19 +1121,11 @@ jugement.
 2
 Lorsque la procédure est dirigée contre plusieurs prévenu-e-s, la peine déterminante est celle qui est envisagée pour le ou la prévenu-e exposé-e à la
 sanction la plus lourde.
-
-22
-
-130.1
-
-Justice – L
-
+3
 Lorsque le ou la juge de police arrive à la conclusion que l'affaire pendante
 devant lui peut déboucher sur une peine ou une mesure qui dépasse sa compétence, il ou elle transmet l'affaire au Tribunal pénal conformément à l'article 334 CPP.
 4
 La personne qui dirige la procédure au sein du Tribunal pénal peut transmettre l'affaire au ou à la juge de police lorsque le Tribunal pénal est manifestement incompétent, à la condition que les prévenu-e-s et le Ministère public aient donné leur accord.
-3
-
 Art. 77
 Tribunal pénal d'arrondissement
 1
@@ -1142,6 +1146,13 @@ spéciales nécessaires au traitement des causes attribuées à cette autorité.
 Le président ou la présidente a le même statut que les juges professionnels
 du tribunal pénal d'arrondissement. Il ou elle bénéficie d'une formation adéquate en matière économique et financière. Il ou elle peut également exercer
 la fonction de juge professionnel-le pour des affaires ne relevant pas du Tribunal pénal économique.
+
+23
+
+130.1
+
+Justice – L
+
 Art. 79
 Tribunal pénal économique – Attributions
 1
@@ -1153,20 +1164,12 @@ Tribunal pénal économique – Fonctionnement
 1
 Pour siéger, le Tribunal pénal économique est formé du président ou de la
 présidente et de quatre assesseur-e-s.
-
-23
-
-130.1
-
-Justice – L
-
+2
 Le Tribunal pénal économique tient audience en principe au for de la poursuite pénale. Il peut disposer des locaux attribués aux autres autorités judiciaires.
 3
 Le Tribunal pénal économique désigne son greffier ou sa greffière parmi
 ceux des autorités ordinaires ou engage une personne à cette fin pour la durée
 des procédures en cause.
-2
-
 Art. 81
 Tribunal pénal des mineurs – Statut
 1
@@ -1196,8 +1199,15 @@ Les présidents ou présidentes du Tribunal pénal des mineurs sont l'autorité
 d'instruction au sens de l'article 6 al. 2 PPMin.
 2
 Ils exercent toutes les tâches attribuées aux autorités d'instruction par la procédure pénale applicable aux mineurs.
+24
+
+130.1
+
+Justice – L
 3
+
 Ils peuvent recourir à la médiation.
+
 Art. 84
 Préfets
 1
@@ -1207,15 +1217,8 @@ Lorsque la procédure porte exclusivement sur des infractions poursuivies
 sur plainte, le Ministère public transmet le dossier au préfet pour qu'il tente la
 conciliation, sauf si cette démarche paraît d'emblée dépourvue de toute
 chance de succès.
-24
-
-130.1
-
-Justice – L
-
-Le préfet fait mention du résultat de la procédure de conciliation au procèsverbal et transmet celui-ci au Ministère public.
 3
-
+Le préfet fait mention du résultat de la procédure de conciliation au procèsverbal et transmet celui-ci au Ministère public.
 4.4.6 Chambre pénale et Cour d'appel pénal
 Art. 85
 1
@@ -1229,10 +1232,13 @@ des articles 21 CPP et 7 al. 1 let. d PPMin.
 Juridiction administrative
 
 Art. 86
+
 Première instance
-1
+
 La procédure administrative de première instance relève de la compétence
 des autorités désignées par la loi.
+1
+
 Art. 87
 Juridiction administrative – En général
 1
@@ -1246,6 +1252,13 @@ Juridiction administrative – Cour fiscale
 1
 La Cour fiscale du Tribunal cantonal connaît des contestations concernant
 les contributions publiques.
+
+25
+
+130.1
+
+Justice – L
+
 Art. 89
 Juridiction administrative – Cour des assurances sociales
 1
@@ -1254,13 +1267,6 @@ a) les assurances sociales;
 b) les allocations familiales et de maternité;
 c) l'aide financière en matière d'assurance-maladie;
 d) l'aide sociale et l'assistance en situation de détresse aux termes de l'article 12 de la Constitution fédérale du 18 avril 1999.
-
-25
-
-130.1
-
-Justice – L
-
 5
 
 Conseil de la magistrature
@@ -1290,6 +1296,12 @@ d ) de même, lorsqu'il est vraisemblable qu'un ou une juge sera empêché-e
 pour une période plus longue, il peut pourvoir à son remplacement pour
 douze mois au maximum; enfin, il peut nommer, en cas de besoin particulier, un ou une juge pour traiter d'une ou plusieurs affaires extraordinaires par leur volume, leur importance ou leur caractère particulièrement spécifique. Ces nominations doivent être approuvées par le Grand
 Conseil, sur le préavis de la Commission de justice;
+26
+
+130.1
+
+Justice – L
+
 e) il exerce en outre les attributions qui lui sont dévolues par la loi.
 2
 Il préavise, à l'intention du Grand Conseil, les candidatures aux postes de
@@ -1297,13 +1309,6 @@ juge.
 3
 L'indépendance des autorités judiciaires dans l'exercice de leurs fonctions
 juridictionnelles est garantie.
-
-26
-
-130.1
-
-Justice – L
-
 5.3
 
 Organisation et fonctionnement
@@ -1343,9 +1348,17 @@ Délégation de tâches
 1
 Le Conseil de la magistrature peut confier à l'un ou plusieurs de ses
 membres l'instruction de procédures et la préparation de ses décisions.
-2
+
+27
+
+130.1
+
+Justice – L
+
 Pour les inspections, il peut procéder par délégation, de deux de ses
 membres au minimum.
+2
+
 Art. 97
 Séances
 1
@@ -1353,12 +1366,6 @@ Le Conseil de la magistrature tient séance autant de fois que nécessaire.
 2
 En cas d'urgence ou pour des objets de moindre importance, il peut décider
 par voie de circulation, sauf si l'un de ses membres s'y oppose.
-27
-
-130.1
-
-Justice – L
-
 Art. 98
 Secret de fonction
 1
@@ -1586,6 +1593,9 @@ Devant les autorités dont la compétence n'est pas liée à un arrondissement,
 la langue est celle qu'utiliserait le tribunal d'arrondissement compétent.
 4
 En seconde instance, la procédure a lieu dans la langue de la décision attaquée.
+5
+Les parties peuvent s'adresser oralement et par écrit dans la langue officielle
+de leur choix aux autorités dont la compétence s'étend à l'ensemble du canton, quelle que soit la langue de la procédure.
 2
 
 32
@@ -1629,18 +1639,21 @@ saisit le Tribunal pénal ou le ou la juge de police d'un autre arrondissement
 que celui où les faits principaux se sont produits afin que la procédure se
 poursuive dans la langue de l'instruction. En cas de conflit, il est statué
 conformément à l'article 135 al. 1.
-Art. 119 Langue de la procédure – Traduction
-1
-La personne qui dirige la procédure renvoie, en principe, les écrits d'une
-partie qui ne sont pas rédigés dans la langue de la procédure, en invitant leur
-auteur-e à procéder dans cette langue et en l'avertissant que, s'il ou si elle ne
-le fait pas dans le délai fixé, l'autorité n'entrera pas en matière.
+
 33
 
 130.1
 
 Justice – L
 
+Art. 119 Langue de la procédure – Traduction
+1
+La personne qui dirige la procédure renvoie, en principe, les écrits d'une
+partie qui ne sont pas rédigés dans la langue de la procédure, en invitant leur
+auteur-e à procéder dans cette langue et en l'avertissant que, s'il ou si elle ne
+le fait pas dans le délai fixé, l'autorité n'entrera pas en matière. L'article 115
+al. 5 est réservé.
+2
 Elle peut aussi exiger de la partie qu'elle fournisse une traduction des pièces
 qui servent de moyens de preuve et qui ne sont pas rédigées dans la langue de
 la procédure.
@@ -1650,8 +1663,6 @@ tâche, l'autorité fait appel, lors d'auditions, à un ou une interprète.
 4
 La personne qui dirige la procédure peut autoriser l'usage d'une langue autre
 que celle de la procédure, à la condition que toutes les personnes qui parti cipent à la procédure la maîtrisent.
-2
-
 Art. 120 Langue de la procédure – Contestations
 1
 Les contestations sur la langue de la procédure sont tranchées par une décision incidente de la personne qui dirige la procédure.
@@ -1669,13 +1680,6 @@ Art. 122 Publications officielles
 1
 Les publications officielles cantonales requises ont lieu dans la Feuille officielle du canton de Fribourg et, en outre, si l'autorité l'estime nécessaire, dans
 d'autres journaux.
-Art. 123 Assistance judiciaire – En général
-1
-L'assistance judiciaire est régie par le code de procédure applicable. Elle
-peut être accordée lorsque la personne ne dispose pas des ressources suffisantes pour assumer les frais de son procès et que sa cause ne paraît pas dépourvue de toute chance de succès, pour un plaideur ou une plaideuse raisonnable.
-1bis
-L'octroi de l'assistance judiciaire peut être combiné avec l'obligation de
-verser une participation mensuelle valant remboursement anticipé des prestations de l'Etat.
 
 34
 
@@ -1683,6 +1687,14 @@ verser une participation mensuelle valant remboursement anticipé des prestation
 
 Justice – L
 
+Art. 123 Assistance judiciaire – En général
+1
+L'assistance judiciaire est régie par le code de procédure applicable. Elle
+peut être accordée lorsque la personne ne dispose pas des ressources suffisantes pour assumer les frais de son procès et que sa cause ne paraît pas dépourvue de toute chance de succès, pour un plaideur ou une plaideuse raisonnable.
+1bis
+L'octroi de l'assistance judiciaire peut être combiné avec l'obligation de
+verser une participation mensuelle valant remboursement anticipé des prestations de l'Etat.
+2
 La Direction chargée des relations avec le Pouvoir judiciaire 2), par le service chargé de ces relations, verse au conseil désigné l'indemnité fixée par
 l'autorité judiciaire compétente.
 3
@@ -1696,8 +1708,6 @@ Afin de pouvoir contrôler périodiquement si les conditions d'un tel remboursem
 des impôts directs 4) et aux données des offices de poursuite, sous réserve de
 l'observation des règles découlant de la protection des données. Le Conseil
 d'Etat en fixe les modalités par voie de règlement.
-2
-
 Art. 124
 
 Assistance judiciaire – Frais de procédure, dépens et indemnisation
@@ -1707,21 +1717,11 @@ et des émoluments, des dépens et des indemnisations en cas d'assistance judici
 2
 Lors de la fixation des frais de procédure, il convient de tenir compte notamment de la situation économique de la partie amenée à les payer, à la
 condition que cela soit connu de l'autorité qui les fixe.
-3
-Chaque autorité perçoit les frais de procédure qu'elle a fixés, une fois que
-leur fixation est entrée en force.
-4
-L'autorité qui a statué en dernière instance cantonale est compétente pour
-accorder un sursis pour le paiement ou une remise des frais de procédure.
-Art. 125 Médiation – Principes
-1
-Il peut être fait appel à une médiation en tout temps et dans toute procédure.
-La personne qui dirige la procédure peut limiter l'objet de la médiation.
 2)
 3)
 4)
 
-Actuellement: Direction de la sécurité et de la justice.
+Actuellement: Direction de la sécurité, de la justice et du sport.
 Actuellement: Service de la justice.
 Actuellement: Service cantonal des contributions.
 
@@ -1731,6 +1731,18 @@ Actuellement: Service cantonal des contributions.
 
 Justice – L
 
+Chaque autorité perçoit les frais de procédure qu'elle a fixés, une fois que
+leur fixation est entrée en force.
+4
+L'autorité qui a statué en dernière instance cantonale est compétente pour
+accorder un sursis pour le paiement ou une remise des frais de procédure.
+3
+
+Art. 125 Médiation – Principes
+1
+Il peut être fait appel à une médiation en tout temps et dans toute procédure.
+La personne qui dirige la procédure peut limiter l'objet de la médiation.
+2
 Pour les procédures familiales où les intérêts d'enfants sont touchés, notamment pour les questions de garde et de droit de visite, et que les deux parents
 sont d'accord, le ou la juge peut les renvoyer devant un médiateur ou une médiatrice familial-e chargé-e d'écouter et de conseiller les parties pour obtenir
 une solution conventionnelle.
@@ -1740,8 +1752,6 @@ L'instauration et la reconnaissance d'offices de consultation conjugale ou famil
 Le Conseil d'Etat fixe par voie réglementaire les conditions pour l'admission
 à la pratique des médiateurs et médiatrices. Des offices de médiation peuvent
 être créés.
-2
-
 Art. 126 Médiation – Statut des médiateurs et médiatrices
 1
 Les médiateurs et médiatrices sont indépendants et impartiaux. Ils sont soumis aux motifs de récusation de la procédure applicable.
@@ -1759,19 +1769,20 @@ Art. 127 Médiation – Frais
 1
 Les frais de la médiation sont répartis selon le droit de procédure applicable.
 Lorsque la médiation a abouti à un accord, cela peut être pris en considération dans la fixation des frais de procédure.
-2
-Dans les affaires non pécuniaires relevant du droit de l'enfant et de la famille, la médiation est gratuite si les parties ne disposent pas des moyens nécessaires et que le tribunal recommande le recours à la médiation. Dans les
-autres cas, la médiation est gratuite si, en outre, les conditions de l'assistance
-judiciaire sont remplies.
-3
-Le Conseil d'Etat fixe par voie réglementaire le tarif des frais de la médiation ainsi que les indemnités versées aux médiateurs et médiatrices en cas
-d'assistance judiciaire.
 
 36
 
 130.1
 
 Justice – L
+
+Dans les affaires non pécuniaires relevant du droit de l'enfant et de la famille, la médiation est gratuite si les parties ne disposent pas des moyens nécessaires et que le tribunal recommande le recours à la médiation. Dans les
+autres cas, la médiation est gratuite si, en outre, les conditions de l'assistance
+judiciaire sont remplies.
+3
+Le Conseil d'Etat fixe par voie réglementaire le tarif des frais de la médiation ainsi que les indemnités versées aux médiateurs et médiatrices en cas
+d'assistance judiciaire.
+2
 
 7.2
 
@@ -1805,6 +1816,13 @@ ou de la locataire et qu'il n'est pas luxueux.
 Si le tribunal doit faire face à des dépenses élevées, en particulier s'il a dû
 recourir à une expertise, les frais y relatifs peuvent être mis à la charge des
 parties, proportionnellement à l'issue du procès.
+
+37
+
+130.1
+
+Justice – L
+
 Art. 131 Conduite du procès (art. 124 CPC)
 1
 Dans les affaires relevant de la compétence d'une autorité collégiale, le président ou la présidente assume la conduite du procès si celle-ci n'est pas déléguée à l'un des membres du tribunal.
@@ -1815,13 +1833,6 @@ tribunal dans la juridiction duquel se trouve la personne ou l'objet de la deman
 2
 Le traitement de la demande d'entraide peut être confié à un greffier ou une
 greffière, sous la responsabilité du président ou de la présidente compétent-e.
-
-37
-
-130.1
-
-Justice – L
-
 Art. 132 Exécution (art. 343 CPC)
 1
 L'autorité compétente au sens de l'article 343 al. 3 CPC est la Police cantonale.
@@ -1845,6 +1856,17 @@ attester son caractère exécutoire au sens de l'article 356 al. 1 CPC.
 Dans tous les autres cas où la participation d'une juridiction publique se révèle indispensable dans une procédure d'arbitrage, notamment dans les cas
 prévus par l'article 356 al. 2 CPC, le président ou la présidente du tribunal
 d'arrondissement est compétent-e.
+
+5)
+
+Actuellement: Service de la justice.
+
+38
+
+130.1
+
+Justice – L
+
 Art. 134a Responsabilité civile de droit fédéral
 1
 Lorsque la responsabilité civile des collectivités publiques ou de leurs
@@ -1859,24 +1881,12 @@ c) auprès de l'organe exécutif, ses prétentions contre une autre corporation
 de droit public;
 d) auprès de l'organe supérieur, ses prétentions contre un établissement de
 droit public.
-
-5)
-
-Actuellement: Service de la justice.
-
-38
-
-130.1
-
-Justice – L
-
+2
 L'organe saisi se détermine par écrit dans le délai de six mois à compter du
 jour où la personne lésée a fait valoir sa prétention. Ce délai peut être prolongé par accord exprès des parties. Sans détermination de l'organe saisi dans le
 délai, les prétentions sont présumées refusées.
 3
 La procédure prévue à cet article n'interrompt ni la prescription, ni la péremption de l'action en responsabilité.
-2
-
 Art. 134b Projets pilotes (art. 401 CPC)
 1
 Le Conseil d'Etat peut, par voie d'ordonnance, édicter des dispositions
@@ -1896,6 +1906,13 @@ de statuer sur les problèmes de compétence intercantonale. Il ou elle peut dé
 3
 La compétence déterminée au niveau intercantonal ou supracantonal ne peut
 plus être remise en cause devant les autorités fribourgeoises.
+
+39
+
+130.1
+
+Justice – L
+
 Art. 136 Entraide judiciaire nationale (art. 43ss CPP)
 1
 L'entraide judiciaire intercantonale en matière pénale relève du droit fédéral.
@@ -1913,16 +1930,9 @@ communication directe.
 3
 Le président ou la présidente de la Chambre pénale est compétent-e pour
 désigner le ou la juge de l'exequatur.
-39
-
-130.1
-
-Justice – L
-
+4
 Pour le surplus, l'autorité saisie de l'affaire ou la personne qui dirige la procédure est compétente pour formuler des demandes d'entraide et traiter celles
 qui leur parviennent dans le domaine de leur activité.
-4
-
 Art. 138 Chronique judiciaire (art. 72 CPP)
 1
 La chronique judiciaire fait l'objet d'un règlement du Tribunal cantonal.
@@ -1943,6 +1953,13 @@ juge fait l'objet d'une instruction pénale.
 5
 L'autorité saisie informe la police ou la préfecture de la suite donnée à une
 dénonciation émanant d'un de ses membres.
+
+40
+
+130.1
+
+Justice – L
+
 Art. 140 Traitement des données personnelles (art. 99 CPP)
 1
 Après la clôture de la procédure pénale, le traitement et la conservation des
@@ -1963,13 +1980,6 @@ avocates (art. 127 CPP)
 1
 La représentation en justice est réservée aux avocats et avocates inscrits aux
 registres et tableaux cantonaux.
-
-40
-
-130.1
-
-Justice – L
-
 Art. 143 Conseil juridique – Défense d'office (art. 132 et 133 CPP)
 1
 La personne qui dirige la procédure désigne le ou la défenseur-e d'office
@@ -1994,6 +2004,13 @@ ses honoraires au tarif de l'assistance judiciaire pour sa première interventio
 lorsque la partie qu'il ou elle a assistée se révèle insolvable. Le Conseil d'Etat
 fixe par voie réglementaire un supplément tarifaire pour les interventions
 pendant les heures de service de permanence.
+
+41
+
+130.1
+
+Justice – L
+
 Art. 145 Auditions – par un greffier ou une greffière (art. 142 al. 1 CPP)
 1
 Avec l'accord des parties, le Ministère public peut déléguer les auditions à
@@ -2014,18 +2031,11 @@ La Direction chargée des relations avec le Pouvoir judiciaire peut prendre
 toute mesure qui lui paraît adéquate pour la protection des personnes, au sens
 de l'article 149 CPP, qui restent menacées au terme de la procédure. Il en va
 de même pour les personnes menacées en dehors d'une procédure.
-41
-
-130.1
-
-Justice – L
-
+2
 Elle peut en particulier les doter d'une identité d'emprunt au sens de l'article
 288 al. 1 CPP et leur établir les documents nécessaires à cet égard.
 3
 Le Conseil d'Etat règle les modalités.
-2
-
 Art. 147 Production de dossiers (art. 194 CPP)
 1
 Les autorités judiciaires peuvent accéder, par voie d'appel, aux données du
@@ -2041,8 +2051,21 @@ Toutefois, seul-e l'officier ou l'officière de police judiciaire est compétent
 pour:
 a) autoriser la prolongation de l'arrestation provisoire au-delà de trois
 heures (art. 217ss CPP);
-b) lancer l'avis de recherche en cas d'urgence (art. 210 al. 1 CPP);
-c) autoriser une visite domiciliaire par la police sans mandat de perquisition en cas de péril en la demeure (art. 213 al. 2 CPP);
+6)
+
+Actuellement: Service cantonal des contributions.
+
+42
+
+130.1
+
+Justice – L
+
+b)
+c)
+
+lancer l'avis de recherche en cas d'urgence (art. 210 al. 1 CPP);
+autoriser une visite domiciliaire par la police sans mandat de perquisition en cas de péril en la demeure (art. 213 al. 2 CPP);
 d) ordonner, en cas de péril en la demeure, l'examen des orifices et des cavités du corps qu'il est impossible d'examiner sans l'aide d'un instrument ainsi que des perquisitions sans mandat (art. 241 al. 3 CPP);
 e) ordonner une observation dans des lieux librement accessibles (art. 282
 CPP).
@@ -2056,16 +2079,6 @@ de manière décisive à l'issue de la procédure. Le montant de celle-là est f
 en accord avec le président ou la présidente de la Chambre pénale du Tribunal cantonal.
 2
 Le Conseil d'Etat fixe par voie réglementaire les détails ainsi que les montants qui peuvent être attribués comme récompense.
-6)
-
-Actuellement: Service cantonal des contributions.
-
-42
-
-130.1
-
-Justice – L
-
 Art. 150
 
 Mesures de contrainte – Etablissement de détention (art. 234
@@ -2094,6 +2107,12 @@ mesures (art. 236 CPP)
 1
 L'exécution anticipée des peines et des mesures est subordonnée à l'assentiment de l'autorité compétente en matière d'exécution conformément à la loi
 sur l'exécution des peines et des mesures.
+43
+
+130.1
+
+Justice – L
+
 Art. 154 Mesures de contrainte – Mort suspecte (art. 253 CPP)
 1
 Chaque médecin est tenu-e d'annoncer sans délai les cas de morts suspectes
@@ -2114,18 +2133,10 @@ avec le service chargé des ressources humaines, les droits et les obligations
 des personnes privées engagées en qualité d'agents ou agentes infiltrés.
 2
 Il ou elle négocie et conclut les contrats nécessaires.
-
-43
-
-130.1
-
-Justice – L
-
+3
 Les dispositions de la législation sur le personnel de l'Etat s'appliquent aux
 agents et agentes infiltrés ainsi qu'aux personnes de contact choisis parmi les
 agents et agentes de la Police cantonale.
-3
-
 Art. 156 Obligation de dénoncer (art. 302 CPP)
 1
 Lorsque, dans l'exercice de leur fonction, les membres des autorités judiciaires qui ne sont pas chargées de la justice pénale ont des motifs concrets de
@@ -2148,6 +2159,12 @@ décisions judiciaires indépendantes ultérieures.
 2
 Les décisions ultérieures au sens de l'article 363 al. 3 CPP sont prises par
 l'autorité chargée de l'exécution pénale.
+44
+
+130.1
+
+Justice – L
+
 Art. 158 Qualité pour recourir (art. 381 CPP)
 1
 Ont qualité pour interjeter recours le ou la procureur-e en charge d'une affaire ainsi que le ou la procureur-e général-e.
@@ -2159,13 +2176,6 @@ sous réserve d'une décision directe de l'autorité judiciaire.
 2
 L'action récursoire de l'Etat aux termes de la loi sur la responsabilité civile
 des collectivités publiques et de leurs agents demeure réservée.
-
-44
-
-130.1
-
-Justice – L
-
 Art. 160 Exécution des peines et des mesures (art. 439 CPP)
 1
 Les autorités judiciaires communiquent à l'autorité d'application des sanctions pénales:
@@ -2194,9 +2204,22 @@ Art. 163 Exécution des sanctions applicables aux mineurs (art. 42 PPMin)
 1
 Les présidents ou présidentes du Tribunal pénal des mineurs sont l'autorité
 d'exécution pour ce qui concerne la procédure pénale applicable aux mineurs.
-2
+
+45
+
+130.1
+
+Justice – L
+
 Pour l'exécution des peines et des mesures, ils peuvent notamment recourir
 au service chargé de la protection de la jeunesse 7).
+3
+Le président ou la présidente du Tribunal pénal des mineurs peut prononcer
+des arrêts disciplinaires jusqu'à dix jours à la personne mineure qui, dépendant de cette autorité relativement à l'exécution, fait preuve d'indiscipline
+grave, se soustrait à l'exécution de la sanction ou de ses conditions ou persiste
+à s'y opposer. L'arrêt disciplinaire doit être précédé d'un avertissement.
+2
+
 Art. 163a Frais d'exécution (art. 45 PPMin)
 1
 Le président ou la présidente du Tribunal pénal des mineurs peut remettre
@@ -2206,17 +2229,8 @@ les frais d'exécution ou les adapter au changement de circonstances.
 Dispositions finales
 
 Art. 164
-7)
 
 …
-
-Actuellement: Service de l'enfance et de la jeunesse.
-
-45
-
-130.1
-
-Justice – L
 
 Art. 165 Droit transitoire – Vice-présidents et vice-présidentes
 1
@@ -2246,23 +2260,9 @@ b) la loi du 6 octobre 2006 sur le Conseil de la magistrature (LCM) (RSF
 c) la loi du 22 novembre 1949 d'organisation judiciaire (RSF 131.0.1);
 d) la loi du 11 mai 2007 sur l'élection et la surveillance des juges (LESJ)
 (RSF 131.0.2);
-e) la loi du 14 novembre 2007 d'organisation du Tribunal cantonal
-(LOTC) (RSF 131.1.1);
-f)
-la loi du 22 novembre 1972 sur la juridiction des prud'hommes (RSF
-132.1);
-g) la loi du 18 mai 1989 instituant le tribunal des baux (LTB) (RSF 132.2);
-h) la loi du 27 novembre 1973 sur la juridiction pénale des mineurs (RSF
-132.6);
-i)
-la loi du 4 octobre 1999 sur l'assistance judiciaire (RSF 136.1);
-j)
-la loi du 26 juin 2006 inscrivant le partenariat enregistré dans la législation cantonale (RSF 211.2.5);
-k) la loi du 13 mai 1942 d'application de la loi fédérale du 10 décembre
-1941 révisant le titre vingtième du code des obligations (du cautionnement) (RSF 220.2);
-l)
-le code du 28 avril 1953 de procédure civile (RSF 270.1);
-m) la loi du 11 février 1965 relative à l'expiration des délais (RSF 270.3);
+7)
+
+Actuellement: Service de l'enfance et de la jeunesse.
 
 46
 
@@ -2270,15 +2270,36 @@ m) la loi du 11 février 1965 relative à l'expiration des délais (RSF 270.3);
 
 Justice – L
 
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
 n)
 o)
-
 p)
 q)
 r)
 s)
 t)
 
+la loi du 14 novembre 2007 d'organisation du Tribunal cantonal
+(LOTC) (RSF 131.1.1);
+la loi du 22 novembre 1972 sur la juridiction des prud'hommes (RSF
+132.1);
+la loi du 18 mai 1989 instituant le tribunal des baux (LTB) (RSF 132.2);
+la loi du 27 novembre 1973 sur la juridiction pénale des mineurs (RSF
+132.6);
+la loi du 4 octobre 1999 sur l'assistance judiciaire (RSF 136.1);
+la loi du 26 juin 2006 inscrivant le partenariat enregistré dans la législation cantonale (RSF 211.2.5);
+la loi du 13 mai 1942 d'application de la loi fédérale du 10 décembre
+1941 révisant le titre vingtième du code des obligations (du cautionnement) (RSF 220.2);
+le code du 28 avril 1953 de procédure civile (RSF 270.1);
+la loi du 11 février 1965 relative à l'expiration des délais (RSF 270.3);
 la loi du 19 mai 1971 modifiant le code du 28 avril 1953 de procédure
 civile (application du concordat sur l'arbitrage) (RSF 279.2);
 la loi du 25 février 1893 accordant aux décisions de l'autorité administrative la force exécutoire prévue à l'article 80 de la loi fédérale sur la
@@ -2297,7 +2318,16 @@ Art. 171 Dénonciation de conventions intercantonales
 1
 Le canton de Fribourg renonce à son adhésion aux conventions intercantonales suivantes:
 a) le concordat du 9 novembre 1974 sur l'entraide judiciaire en matière civile (RSF 274.1);
-b) le concordat du 10 mars 1977 sur l'exécution des jugements civils (RSF
+
+47
+
+130.1
+
+Justice – L
+
+b)
+
+le concordat du 10 mars 1977 sur l'exécution des jugements civils (RSF
 276.1);
 c) le concordat du 27 mars 1969 sur l'arbitrage (RSF 279.1);
 d) le concordat du 28 octobre 1971 sur l'entraide judiciaire pour l'exécution des prétentions de droit public (RSF 28.2);
@@ -2309,29 +2339,43 @@ Art. 172 Modifications
 Les lois suivantes sont modifiées selon les dispositions figurant dans l'annexe 8), qui fait partie intégrante de la présente loi:
 1.
 la loi du 7 février 2006 sur la statistique cantonale (LStat) (RSF 110.1);
+2.
+la loi du 13 novembre 2007 d'application de la loi fédérale sur les étrangers (LALEtr) (RSF 114.22.1);
+3.
+la loi du 6 avril 2001 sur l'exercice des droits politiques (LEDP) (RSF
+115.1);
+4.
+la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers) (RSF
+122.70.1);
+5.
+la loi du 12 décembre 2002 sur la profession d'avocat (LAv) (RSF
+137.1);
+6.
+la loi du 25 septembre 1980 sur les communes (RSF 140.1);
+7.
+le code du 23 mai 1991 de procédure et de juridiction administrative
+(CPJA) (RSF 150.1);
+8.
+la loi du 26 septembre 1990 concernant les rapports entre les Eglises et
+l'Etat (RSF 190.1);
+9.
+la loi du 22 novembre 1911 d'application du code civil suisse pour le
+canton de Fribourg (RSF 210.1);
+10. la loi du 14 septembre 2004 sur l'état civil (LEC) (RSF 211.2.1);
+11. la loi du 23 novembre 1949 d'organisation tutélaire (RSF 212.5.1);
+12. la loi du 24 septembre 1987 d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger (RSF 214.12.1);
+13. la loi du 28 février 1986 sur le registre foncier (RSF 214.5.1);
 
 8)
 
 Annexe modificatrice non reproduite dans le RSF.
 
-47
+48
 
 130.1
 
 Justice – L
 
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
 14.
 15.
 16.
@@ -2341,25 +2385,19 @@ Justice – L
 20.
 21.
 22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+32.
+33.
+34.
 
-la loi du 13 novembre 2007 d'application de la loi fédérale sur les étrangers (LALEtr) (RSF 114.22.1);
-la loi du 6 avril 2001 sur l'exercice des droits politiques (LEDP) (RSF
-115.1);
-la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers) (RSF
-122.70.1);
-la loi du 12 décembre 2002 sur la profession d'avocat (LAv) (RSF
-137.1);
-la loi du 25 septembre 1980 sur les communes (RSF 140.1);
-le code du 23 mai 1991 de procédure et de juridiction administrative
-(CPJA) (RSF 150.1);
-la loi du 26 septembre 1990 concernant les rapports entre les Eglises et
-l'Etat (RSF 190.1);
-la loi du 22 novembre 1911 d'application du code civil suisse pour le
-canton de Fribourg (RSF 210.1);
-la loi du 14 septembre 2004 sur l'état civil (LEC) (RSF 211.2.1);
-la loi du 23 novembre 1949 d'organisation tutélaire (RSF 212.5.1);
-la loi du 24 septembre 1987 d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger (RSF 214.12.1);
-la loi du 28 février 1986 sur le registre foncier (RSF 214.5.1);
 la loi du 7 novembre 2003 sur la mensuration officielle (LMO) (RSF
 214.6.1);
 la loi du 9 mai 1996 d'application relative au bail à loyer et au bail à
@@ -2376,35 +2414,6 @@ aux victimes d'infractions (RSF 32.4);
 la loi du 13 décembre 2007 sur la formation professionnelle (LFP) (RSF
 420.1);
 la loi du 23 mars 2004 sur la protection civile (LPCi) (RSF 52.1);
-48
-
-130.1
-
-Justice – L
-
-23.
-24.
-25.
-26.
-27.
-28.
-29.
-30.
-31.
-32.
-33.
-34.
-35.
-36.
-37.
-38.
-39.
-40.
-41.
-42.
-43.
-44.
-
 la loi du 15 novembre 1990 sur la Police cantonale (RSF 551.1);
 la loi du 17 novembre 1999 sur les subventions (LSub) (RSF 616.1);
 la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD) (RSF
@@ -2423,6 +2432,36 @@ la loi du 17 septembre 1986 d'application de la législation fédérale sur
 la protection des animaux (RSF 725.1);
 la loi du 2 novembre 2006 sur la détention des chiens (LDCh) (RSF
 725.3);
+49
+
+130.1
+
+Justice – L
+
+35.
+36.
+37.
+38.
+39.
+40.
+41.
+42.
+43.
+44.
+45.
+46.
+47.
+48.
+49.
+50.
+51.
+52.
+53.
+54.
+55.
+56.
+57.
+
 la loi du 12 novembre 1964 sur la police du feu et la protection contre
 les éléments naturels (RSF 731.0.1);
 la loi du 6 mai 1965 sur l'assurance des bâtiments contre l'incendie et
@@ -2438,36 +2477,33 @@ la loi du 7 février 1991 d'application de la législation fédérale sur la nav
 la loi du 13 novembre 1996 sur la gestion des déchets (LGD) (RSF
 810.2);
 la loi du 18 décembre 2009 sur les eaux (LCEaux) (RSF 812.1);
-49
-
-130.1
-
-Justice – L
-
-45.
-46.
-47.
-48.
-49.
-
 la loi du 16 novembre 1999 sur la santé (RSF 821.0.1);
 la loi du 13 juin 2007 sur la sécurité alimentaire (RSF 821.30.1);
 la loi du 14 novembre 1991 sur l'aide sociale (RSF 831.0.1);
 la loi du 26 septembre 1990 sur les allocations familiales (RSF 836.1);
 la loi du 8 février 1966 d'application de la loi fédérale du 13 mars 1964
 sur le travail dans l'industrie, l'artisanat et le commerce (RSF 864.1.1);
-50. la loi du 13 novembre 1996 sur l'emploi et l'aide aux chômeurs (LEAC)
+la loi du 13 novembre 1996 sur l'emploi et l'aide aux chômeurs (LEAC)
 (RSF 866.1.1);
-51. la loi du 13 février 2003 sur l'assurance des animaux de rente (LAAR)
+la loi du 13 février 2003 sur l'assurance des animaux de rente (LAAR)
 (RSF 914.20.1);
-52. la loi du 30 mai 1990 sur les améliorations foncières (LAF) (RSF
+la loi du 30 mai 1990 sur les améliorations foncières (LAF) (RSF
 917.1);
-53. la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles (LFCN) (RSF 921.1);
-54. la loi du 14 novembre 1996 sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes (LCha) (RSF 922.1);
-55. la loi du 15 mai 1979 sur la pêche (RSF 923.1);
-56. la loi du 25 septembre 1997 sur l'exercice du commerce (RSF 940.1);
-57. la loi du 6 novembre 1986 sur les réclames (RSF 941.2);
-58. la loi du 19 février 1992 sur les appareils de jeu et les salons de jeu
+la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles (LFCN) (RSF 921.1);
+la loi du 14 novembre 1996 sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes (LCha) (RSF 922.1);
+la loi du 15 mai 1979 sur la pêche (RSF 923.1);
+la loi du 25 septembre 1997 sur l'exercice du commerce (RSF 940.1);
+la loi du 6 novembre 1986 sur les réclames (RSF 941.2);
+
+50
+
+130.1
+
+Justice – L
+
+58.
+
+la loi du 19 février 1992 sur les appareils de jeu et les salons de jeu
 (RSF 946.1);
 59. la loi du 13 octobre 2005 sur le tourisme (LT) (RSF 951.1);
 60. la loi du 24 septembre 1991 sur les établissements publics et la danse
@@ -2486,11 +2522,6 @@ La présente loi est soumise au referendum législatif. Elle n'est pas soumise
 au referendum financier.
 2
 Elle entre en vigueur le 1er janvier 2011.
-50
-
-130.1
-
-Justice – L
 
 51
 
@@ -2790,6 +2821,17 @@ Elément touché
 10.10.2017
 10.10.2017
 10.10.2017
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
 
 Art. 134a
 Art. 134b
@@ -2815,6 +2857,17 @@ Art. 160
 Art. 10b
 Art. 11
 Art. 160
+Art. 10a al. 2
+Art. 37 al. 1
+Art. 37 al. 2
+Art. 44 al. 2
+Art. 60 al. 2
+Art. 62 al. 1a
+Art. 67 al. 4
+Art. 73 al. 1
+Art. 115 al. 5
+Art. 119 al. 1
+Art. 163 al. 3
 
 Type de
 modification
@@ -2842,6 +2895,17 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -2869,6 +2933,17 @@ vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -2879,20 +2954,9 @@ vigueur
 01.07.2015
 01.01.2013
 01.07.2015
+01.01.2022
 01.01.2018
 01.01.2018
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
 
 Source (ROF depuis 2002)
 
@@ -2920,6 +2984,17 @@ Source (ROF depuis 2002)
 2017_082
 2017_082
 2017_082
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
 
 Tableau des modifications – Par article
 Elément touché
@@ -2928,20 +3003,9 @@ Art. 3
 Art. 7
 Art. 10
 Art. 10a
+Art. 10a al. 2
 Art. 10b
 Art. 11
-Art. 16
-Art. 18
-Art. 21
-Art. 22
-Art. 35
-Art. 35a
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 47
 
 Type de
 modification
@@ -2950,19 +3014,8 @@ modifié
 modifié
 modifié
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
 modifié
 
 Adoption
@@ -2971,20 +3024,9 @@ Adoption
 19.12.2014
 15.06.2012
 19.12.2014
+09.09.2021
 10.10.2017
 10.10.2017
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
 
 53
 
@@ -2993,25 +3035,29 @@ Adoption
 2014_103
 2012_052
 2014_103
+2021_111
 2017_082
 2017_082
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
 
 130.1
 
 Justice – L
 Elément touché
+Art. 16
+Art. 18
+Art. 21
+Art. 22
+Art. 35
+Art. 35a
+Art. 37 al. 1
+Art. 37 al. 2
+Art. 41
+Art. 42
+Art. 43
+Art. 44
+Art. 44 al. 2
+Art. 45
+Art. 47
 Art. 51
 Art. 51
 Art. 53
@@ -3021,10 +3067,14 @@ Art. 55
 Art. 57
 Art. 58
 Art. 60
+Art. 60 al. 2
 Art. 61
 Art. 62
+Art. 62 al. 1a
 Art. 66
+Art. 67 al. 4
 Art. 71
+Art. 73 al. 1
 Art. 74
 Art. 75
 Art. 76
@@ -3033,8 +3083,10 @@ Art. 102
 Art. 110
 Art. 112
 Art. 113
+Art. 115 al. 5
 Art. 118
 Art. 119
+Art. 119 al. 1
 Art. 123
 Art. 123
 Art. 124
@@ -3042,6 +3094,227 @@ Art. 129
 Art. 131a
 Art. 133
 Art. 133
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+
+Adoption
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+09.09.2021
+09.09.2021
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+10.02.2012
+19.12.2014
+10.02.2012
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+15.06.2012
+19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+09.09.2021
+19.12.2014
+09.09.2021
+19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+15.06.2012
+19.12.2014
+19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+09.09.2021
+08.10.2013
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+16.07.2010
+10.02.2012
+
+54
+
+Entrée en
+vigueur
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2022
+01.01.2022
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
+01.01.2013
+01.07.2015
+01.01.2013
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2013
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2013
+01.07.2015
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
+01.01.2022
+01.01.2014
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2011
+01.01.2013
+
+Source (ROF depuis 2002)
+2014_103
+2014_103
+2014_103
+2014_103
+2014_103
+2014_103
+2021_111
+2021_111
+2014_103
+2014_103
+2014_103
+2014_103
+2021_111
+2014_103
+2014_103
+2012_016
+2014_103
+2012_016
+2014_103
+2014_103
+2014_103
+2014_103
+2012_052
+2014_103
+2021_111
+2014_103
+2014_103
+2021_111
+2014_103
+2021_111
+2014_103
+2021_111
+2014_103
+2014_103
+2014_103
+2014_103
+2014_103
+2012_052
+2014_103
+2014_103
+2021_111
+2014_103
+2014_103
+2021_111
+2013_080
+2014_103
+2014_103
+2014_103
+2014_103
+2010_066a
+2012_016
+
+130.1
+
+Justice – L
+Elément touché
 Art. 134a
 Art. 134b
 Section 7.3
@@ -3060,42 +3333,16 @@ Art. 159
 Art. 160
 Art. 160
 Art. 163
+Art. 163 al. 3
 Art. 163a
 Art. 164
 Art. 166
+Art. 167
+Art. 168
+Art. 169
 
 Type de
 modification
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
 introduit
 introduit
 modifié
@@ -3115,40 +3362,14 @@ modifié
 modifié
 modifié
 introduit
+introduit
+abrogé
+abrogé
+abrogé
 abrogé
 abrogé
 
 Adoption
-10.02.2012
-19.12.2014
-10.02.2012
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-15.06.2012
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-15.06.2012
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-08.10.2013
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-16.07.2010
-10.02.2012
 19.12.2014
 19.12.2014
 16.07.2010
@@ -3167,44 +3388,18 @@ Adoption
 07.10.2016
 10.10.2017
 19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+19.12.2014
 19.12.2014
 19.12.2014
 19.12.2014
 
-54
+55
 
 Entrée en
 vigueur
-01.01.2013
-01.07.2015
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2014
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2011
-01.01.2013
 01.07.2015
 01.07.2015
 01.01.2011
@@ -3222,42 +3417,16 @@ vigueur
 01.07.2015
 01.01.2018
 01.01.2018
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 
 Source (ROF depuis 2002)
-2012_016
-2014_103
-2012_016
-2014_103
-2014_103
-2014_103
-2014_103
-2012_052
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2012_052
-2014_103
-2014_103
-2014_103
-2014_103
-2013_080
-2014_103
-2014_103
-2014_103
-2014_103
-2010_066a
-2012_016
 2014_103
 2014_103
 2010_066a
@@ -3276,38 +3445,10 @@ Source (ROF depuis 2002)
 2016_127
 2017_082
 2014_103
+2021_111
 2014_103
 2014_103
 2014_103
-
-130.1
-
-Justice – L
-Elément touché
-Art. 167
-Art. 168
-Art. 169
-
-Type de
-modification
-abrogé
-abrogé
-abrogé
-
-Adoption
-19.12.2014
-19.12.2014
-19.12.2014
-
-55
-
-Entrée en
-vigueur
-01.07.2015
-01.07.2015
-01.07.2015
-
-Source (ROF depuis 2002)
 2014_103
 2014_103
 2014_103

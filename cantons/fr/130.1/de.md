@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/29845/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
 
 130.1
 Justizgesetz (JG)
-vom 31.05.2010 (Fassung in Kraft getreten am 01.01.2018)
+vom 31.05.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV),
@@ -173,8 +173,7 @@ Der Grosse Rat kann Berufsrichterinnen und Berufsrichter wählen, die je
 nach Bedarf bei den erstinstanzlichen Behörden eingesetzt werden.
 2
 Über den Einsatz dieser Richterinnen und Richter entscheidet der Justizrat
-auf Antrag der betroffenen Gerichtsbehörden und nach Stellungnahme des
-Kantonsgerichts.
+auf Antrag der betroffenen Gerichtsbehörden.
 Art. 10b Beschäftigungsgrad
 1
 Der Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter wird bei
@@ -197,15 +196,13 @@ Verfahren – Aufgaben des Justizrats
 Der Justizrat organisiert die Ausschreibung, überprüft die Wählbarkeitsvoraussetzungen und begutachtet die Bewerbungen zuhanden des Grossen Rats.
 2
 Bei der Begutachtung der Bewerbungen stützt sich der Justizrat auf die Ausbildung, die berufliche Erfahrung und die persönlichen Qualitäten der Kandidatinnen und Kandidaten.
-
+3
+Er leitet die Bewerbungsunterlagen an den Grossen Rat weiter; dieser unterbreitet sie seiner Justizkommission zur Stellungnahme.
 4
 
 130.1
 
 Justizgesetz
-
-Er leitet die Bewerbungsunterlagen an den Grossen Rat weiter; dieser unterbreitet sie seiner Justizkommission zur Stellungnahme.
-3
 
 Art. 13
 Verfahren – Verfahren vor dem Grossen Rat
@@ -248,6 +245,7 @@ h) Personen, deren Ehegatten oder eingetragene Partnerinnen oder Partner
 verschwistert sind.
 2
 Diese Unvereinbarkeitsgründe aufgrund von Verwandtschaft oder Schwägerschaft gelten ebenfalls für Personen in faktischer Lebensgemeinschaft.
+
 5
 
 130.1
@@ -549,11 +547,11 @@ Wenn die Umstände es rechtfertigen, kann es an jedem andern Ort tagen.
 Art. 37
 Kantonsrichterinnen und Kantonsrichter
 1
-Das Kantonsgericht besteht aus 12 bis 16 Richterinnen und Richtern und
-mindestens gleich vielen Ersatzrichterinnen und Ersatzrichtern.
+Das Kantonsgericht zählt 12 bis 16 Richterstellen und mindestens gleich
+viele Ersatzrichterstellen.
 2
-Das Amt des Kantonsrichters bzw. der Kantonsrichterin kann in einer 50 %Stelle ausgeübt werden; es dürfen aber höchstens zwei Vollzeitstellen auf
-50 %-Stellen aufgeteilt werden.
+Das Amt der Kantonsrichterin oder des Kantonsrichters kann in Teilzeit
+ausgeübt werden, mindestens jedoch in einer 50 %-Stelle; die Zahl der Teilzeitstellen ist aber auf 4 Vollzeitäquivalente begrenzt.
 Art. 38
 Präsidium und Vizepräsidium
 1
@@ -641,7 +639,8 @@ Gerichtshöfe – Tätigkeit
 Die Gerichtshöfe sind ordentlicherweise mit drei Richterinnen und Richtern
 besetzt.
 2
-Die Gerichtshöfe entscheiden in Fünferbesetzung, ob kantonales Recht höherrangigem Recht widerspricht, insbesondere der Bundesverfassung oder
+Die Gerichtshöfe entscheiden in Fünferbesetzung, ob ein kantonales Gesetz
+höherrangigem Recht widerspricht, insbesondere der Bundesverfassung oder
 der Europäischen Menschenrechtskonvention. Das Reglement des Kantonsgerichts kann weitere Fälle vorsehen.
 Art. 45
 Gerichtshöfe – Präsidialentscheid
@@ -718,7 +717,6 @@ a) in den Fällen des vereinfachten Verfahrens (Art. 243 ff. ZPO);
 b) in den Fällen des summarischen Verfahrens (Art. 248 ff. ZPO), auch
 wenn in der Hauptsache das Zivilgericht zuständig ist;
 c) in den übrigen Fällen, in denen das Gesetz die Zuständigkeit dieser Behörde vorsieht.
-
 15
 
 130.1
@@ -838,8 +836,7 @@ Schlichtungsbehörde – Grundsatz
 Schlichtungsbehörde im Sinne der Artikel 197 ff. ZPO ist eine Präsidentin
 oder ein Präsident des in der Hauptsache zuständigen Gerichts.
 2
-Eine Partei kann verlangen, dass in der Hauptsache eine andere Richterin
-oder ein anderer Richter amtet.
+…
 Art. 61
 
 Schlichtungsbehörde – Schlichtungskommissionen für Mietsachen
@@ -873,6 +870,12 @@ Schlichtungsbehörde – Schlichtungsstelle für Gleichstellungsfragen
 1
 Für Streitigkeiten im Bereich des Gleichstellungsgesetzes vom 24. März
 1995 (GlG) besteht eine für den ganzen Kanton zuständige Schlichtungsstelle.
+1a
+Diese Behörde ist ausserdem zuständig für:
+a) die Behandlung des gesamten Falles, wenn eine Forderung aus dem Zuständigkeitsbereich des Arbeitsgerichts mit einer Forderung auf der
+Grundlage des Gleichstellungsgesetzes einhergeht;
+b) die Behandlung von Widerklagen auf der Grundlage des Arbeitsrechts,
+wenn sie im ursprünglichen Streitfall entschieden hat.
 2
 Die Schlichtungsbehörde setzt sich aus einer vorsitzenden Person, einer
 stellvertretenden vorsitzenden Person, mindestens vier Beisitzenden und mindestens vier Ersatzbeisitzenden zusammen.
@@ -892,34 +895,33 @@ Art. 63
 Strafverfolgungsbehörden
 1
 Strafverfolgungsbehörden sind:
-a)
-b)
-c)
-d)
-
-die Kantonspolizei;
-die Staatsanwaltschaft sowie die Jugendrichterinnen und Jugendrichter;
-die Übertretungsstrafbehörden, insbesondere die Oberamtspersonen;
-weitere von der Gesetzgebung hierfür vorgesehene Behörden.
-
+a) die Kantonspolizei;
+b) die Staatsanwaltschaft sowie die Jugendrichterinnen und Jugendrichter;
+c) die Übertretungsstrafbehörden, insbesondere die Oberamtspersonen;
+d) weitere von der Gesetzgebung hierfür vorgesehene Behörden.
 Art. 64
+
 Gerichte
-1
+
 Gerichtliche Befugnisse im Strafverfahren haben:
 a) das Zwangsmassnahmengericht;
-b) die Polizeirichterin oder der Polizeirichter, die Bezirksstrafgerichte, das
-Wirtschaftsstrafgericht und das Jugendstrafgericht als erstinstanzliche
-Gerichte;
-c) die Strafkammer des Kantonsgerichts als Beschwerdeinstanz;
-d)
-
-der Strafappellationshof des Kantonsgerichts als Berufungsinstanz.
+1
 
 19
 
 130.1
 
 Justizgesetz
+
+b)
+c)
+d)
+
+die Polizeirichterin oder der Polizeirichter, die Bezirksstrafgerichte, das
+Wirtschaftsstrafgericht und das Jugendstrafgericht als erstinstanzliche
+Gerichte;
+die Strafkammer des Kantonsgerichts als Beschwerdeinstanz;
+der Strafappellationshof des Kantonsgerichts als Berufungsinstanz.
 
 4.4.2 Kantonspolizei
 Art. 65
@@ -955,13 +957,6 @@ Art. 67
 Generalstaatsanwältin bzw. Generalstaatsanwalt
 1
 Der Staatsanwaltschaft steht eine Generalstaatsanwältin oder ein Generalstaatsanwalt vor.
-2
-Die Generalstaatsanwältin oder der Generalstaatsanwalt teilt den Staatsanwältinnen und Staatsanwälten die Angelegenheiten unter Berücksichtigung
-der Sprache und der Art der Straftat zu und achtet dabei auf eine gleichmässige Verteilung der Arbeitslast.
-3
-Sie oder er ist insbesondere dafür zuständig:
-a) Anweisungen für den ordnungsgemässen Betrieb der Staatsanwaltschaft
-zu erteilen;
 
 20
 
@@ -969,9 +964,13 @@ zu erteilen;
 
 Justizgesetz
 
-b)
-
-zur einheitlichen Durchsetzung des staatlichen Strafanspruchs Weisungen an die Staatsanwältinnen und Staatsanwälte, die Polizei und die übrigen Strafverfolgungsbehörden zu erlassen;
+Die Generalstaatsanwältin oder der Generalstaatsanwalt teilt den Staatsanwältinnen und Staatsanwälten die Angelegenheiten unter Berücksichtigung
+der Sprache und der Art der Straftat zu und achtet dabei auf eine gleichmässige Verteilung der Arbeitslast.
+3
+Sie oder er ist insbesondere dafür zuständig:
+a) Anweisungen für den ordnungsgemässen Betrieb der Staatsanwaltschaft
+zu erteilen;
+b) zur einheitlichen Durchsetzung des staatlichen Strafanspruchs Weisungen an die Staatsanwältinnen und Staatsanwälte, die Polizei und die übrigen Strafverfolgungsbehörden zu erlassen;
 c) zusammen mit dem Staatsrat die Kriminalpolitik zu bestimmen;
 d) bei Vernehmlassungsverfahren zu strafrechtlichen Vorlagen Stellung zu
 nehmen;
@@ -980,7 +979,10 @@ f)
 die den Staatsanwältinnen und Staatsanwälten übertragenen Befugnisse
 wahrzunehmen.
 4
-Sie oder er kann gegen die Strafbefehle der Staatsanwältinnen und Staatsanwälte oder anderer Strafverfolgungsbehörden Einsprache erheben und genehmigt die Nichtanhandnahme-, die Sistierungs- und die Einstellungsverfügungen.
+Sie oder er kann gegen die Strafbefehle der Staatsanwältinnen und Staatsanwälte oder anderer Strafverfolgungsbehörden Einsprache erheben und genehmigt die Einstellungsverfügungen, sofern diese nicht nach dem Rückzug einer Klage oder nach einem erfolgreichen Schlichtungsverfahren ergehen. Sie
+oder er kann zudem eine Richtlinie erlassen, um die Kontrolle von Nichtanhandnahme- und Sistierungsverfügungen zu regeln.
+2
+
 Art. 68
 Stellvertretung
 1
@@ -996,12 +998,6 @@ Grundsätzlich wird die Anklage von derjenigen Person vertreten, die schon
 die Untersuchung geführt hat.
 3
 Die Staatsanwältinnen und Staatsanwälte erlassen die Verfügungen, für deren Erlass sie nach der Strafprozessordnung und der Sondergesetzgebung zuständig sind.
-Art. 70
-Staatsanwältinnen und Staatsanwälte – Stellung
-1
-Alle Staatsanwältinnen und Staatsanwälte sind einander gleichgestellt.
-2
-Das Reglement der Staatsanwaltschaft sieht Spezialisierungen vor, namentlich für die Bereiche Sexualdelikte, Wirtschaftsdelikte und Jugendkriminalität.
 
 21
 
@@ -1009,6 +1005,12 @@ Das Reglement der Staatsanwaltschaft sieht Spezialisierungen vor, namentlich fü
 
 Justizgesetz
 
+Art. 70
+Staatsanwältinnen und Staatsanwälte – Stellung
+1
+Alle Staatsanwältinnen und Staatsanwälte sind einander gleichgestellt.
+2
+Das Reglement der Staatsanwaltschaft sieht Spezialisierungen vor, namentlich für die Bereiche Sexualdelikte, Wirtschaftsdelikte und Jugendkriminalität.
 Art. 71
 
 Staatsanwältinnen und Staatsanwälte – Jugendstaatsanwältinnen
@@ -1034,19 +1036,10 @@ Das Zwangsmassnahmengericht trifft seine Entscheide durch eine Einzelrichterin o
 Art. 73
 Zusammensetzung
 1
-Das Zwangsmassnahmengericht wird von sechs Berufsrichtern gebildet;
-zwei von ihnen sind ordentliche Mitglieder und vier sind Ersatzmitglieder.
-Das Zwangsmassnahmengericht entscheidet ohne Gerichtsschreiberin oder
-Gerichtsschreiber.
+Das Zwangsmassnahmengericht wird von drei ordentlichen Richterinnen
+und Richtern und fünf Ersatzrichterinnen und -richtern gebildet.
 2
 Zwangsmassnahmenrichterinnen und -richter können auch andere Berufsrichterinnen und Berufsrichter sowie besonders befähigte Gerichtsschreiberinnen und Gerichtsschreiber sein.
-Art. 74
-Zuständigkeit
-1
-Unabhängig von seinen strafprozessualen Befugnissen entscheidet das
-Zwangsmassnahmengericht erstinstanzlich über Zwangsmassnahmen im
-Ausländerrecht, soweit hierfür die richterliche Beurteilung vorgeschrieben
-ist.
 
 22
 
@@ -1054,6 +1047,13 @@ ist.
 
 Justizgesetz
 
+Art. 74
+Zuständigkeit
+1
+Unabhängig von seinen strafprozessualen Befugnissen entscheidet das
+Zwangsmassnahmengericht erstinstanzlich über Zwangsmassnahmen im
+Ausländerrecht, soweit hierfür die richterliche Beurteilung vorgeschrieben
+ist.
 4.4.5
 
 Erstinstanzliche Gerichte
@@ -1086,12 +1086,6 @@ dass ihre oder seine Urteilskompetenz überschritten wird.
 Die Verfahrensleitung des Strafgerichts kann die Sache an die Polizeirichterin oder den Polizeirichter überweisen, wenn das Strafgericht offensichtlich
 unzuständig ist und die beschuldigten Personen und die Staatsanwaltschaft
 zustimmen.
-Art. 77
-Bezirksstrafgericht
-1
-Das Bezirksstrafgericht tagt unter dem Vorsitz einer Berufsrichterin oder eines Berufsrichters des Bezirksgerichts mit vier Beisitzenden.
-2
-Es befindet erstinstanzlich über alle Strafsachen, für die keine andere Behörde zuständig ist.
 
 23
 
@@ -1099,6 +1093,12 @@ Es befindet erstinstanzlich über alle Strafsachen, für die keine andere Behör
 
 Justizgesetz
 
+Art. 77
+Bezirksstrafgericht
+1
+Das Bezirksstrafgericht tagt unter dem Vorsitz einer Berufsrichterin oder eines Berufsrichters des Bezirksgerichts mit vier Beisitzenden.
+2
+Es befindet erstinstanzlich über alle Strafsachen, für die keine andere Behörde zuständig ist.
 Art. 78
 Wirtschaftsstrafgericht – Zusammensetzung
 1
@@ -1133,18 +1133,18 @@ Art. 81
 Jugendstrafgericht – Stellung
 1
 Das Jugendstrafgericht ist ein erstinstanzliches Gericht, dessen Gerichtsbarkeit sich auf das ganze Kantonsgebiet erstreckt.
-2
-Es ist das Jugendgericht im Sinne von Artikel 7 Abs. 1 Bst. b JStPO. Es
-nimmt die Befugnisse nach Artikel 34 JStPO wahr.
-3
-Der Sitz des Jugendstrafgerichts befindet sich in Freiburg. Das Gericht kann
-die Räumlichkeiten der anderen Gerichtsbehörden mitbenutzen.
-
 24
 
 130.1
 
 Justizgesetz
+
+Es ist das Jugendgericht im Sinne von Artikel 7 Abs. 1 Bst. b JStPO. Es
+nimmt die Befugnisse nach Artikel 34 JStPO wahr.
+3
+Der Sitz des Jugendstrafgerichts befindet sich in Freiburg. Das Gericht kann
+die Räumlichkeiten der anderen Gerichtsbehörden mitbenutzen.
+2
 
 Art. 82
 Jugendstrafgericht – Zusammensetzung und Arbeitsweise
@@ -1184,17 +1184,6 @@ Die Strafkammer des Kantonsgerichts ist Beschwerdeinstanz nach den Artikeln 20 S
 2
 Der Strafappellationshof des Kantonsgerichts ist Berufungsinstanz nach den
 Artikeln 21 StPO und 7 Abs. 1 Bst. d JStPO.
-4.5
-
-Verwaltungsrechtspflege
-
-Art. 86
-
-Erstinstanzliches Verwaltungsverfahren
-
-Das erstinstanzliche Verwaltungsverfahren wird von den dafür gesetzlich
-vorgesehenen Behörden geführt.
-1
 
 25
 
@@ -1202,6 +1191,15 @@ vorgesehenen Behörden geführt.
 
 Justizgesetz
 
+4.5
+
+Verwaltungsrechtspflege
+
+Art. 86
+Erstinstanzliches Verwaltungsverfahren
+1
+Das erstinstanzliche Verwaltungsverfahren wird von den dafür gesetzlich
+vorgesehenen Behörden geführt.
 Art. 87
 Verwaltungsgerichtsbarkeit – Im Allgemeinen
 1
@@ -1235,11 +1233,6 @@ Der Justizrat ist die Aufsichtsbehörde über die Justiz.
 Er ist gegenüber der gesetzgebenden, der vollziehenden und der richterlichen Gewalt unabhängig.
 3
 Die Oberaufsicht des Grossen Rates bleibt vorbehalten.
-5.2 Befugnisse
-Art. 91
-1
-Der Justizrat hat folgende Befugnisse:
-a) Er übt die administrative Aufsicht über die Gerichtsbehörden aus.
 
 26
 
@@ -1247,9 +1240,12 @@ a) Er übt die administrative Aufsicht über die Gerichtsbehörden aus.
 
 Justizgesetz
 
-b)
-
-Er übt die disziplinarische Aufsicht über die Richterinnen und Richter
+5.2 Befugnisse
+Art. 91
+1
+Der Justizrat hat folgende Befugnisse:
+a) Er übt die administrative Aufsicht über die Gerichtsbehörden aus.
+b) Er übt die disziplinarische Aufsicht über die Richterinnen und Richter
 aus.
 c) Er beantwortet die Fragen über die Gerichtsverwaltung, die an den
 Grossen Rat gerichtet werden.
@@ -1281,15 +1277,15 @@ Mitglieder
 1
 Die Mitglieder des Justizrates werden vom Grossen Rat für eine individuelle Dauer von fünf Jahren einzeln gewählt. Ihre Mitgliedschaft endet ausserdem von Rechts wegen, wenn sie aus der Behörde oder der Personengruppe,
 die sie vertreten, ausscheiden.
-2
-Die Bestimmungen des Verwaltungsrechtspflegegesetzes über den Ausstand
-gelten für den Justizrat sinngemäss.
-
 27
 
 130.1
 
 Justizgesetz
+
+Die Bestimmungen des Verwaltungsrechtspflegegesetzes über den Ausstand
+gelten für den Justizrat sinngemäss.
+2
 
 Art. 94
 Vorsitz
@@ -1549,6 +1545,10 @@ Vor Behörden, deren Zuständigkeit nicht an einen Bezirk gebunden ist, ist
 die Sprache massgebend, die das zuständige Bezirksgericht gebrauchen würde.
 4
 Das Rechtsmittelverfahren wird in der Sprache des angefochtenen Entscheids durchgeführt.
+5
+Die Parteien können sich unabhängig von der Verfahrenssprache mündlich
+und schriftlich in der Amtssprache ihrer Wahl an Behörden wenden, deren
+Gerichtsbarkeit sich auf das ganze Kantonsgebiet erstreckt.
 Art. 116 Verfahrenssprache – Sonderfälle im Zivilverfahren
 1
 Im Zivilverfahren im Saane- und im Seebezirk sowie vor Kantonsgericht als
@@ -1575,7 +1575,6 @@ Art. 118 Verfahrenssprache – Abweichungen
 Eine für den ganzen Kanton zuständige Behörde kann von den Regeln der
 Artikel 115 Abs. 2–4 und 117 abweichen, wenn den Verfahrensparteien daraus kein schwerwiegender Nachteil erwächst und die beschuldigte Person in
 einem Strafverfahren zustimmt.
-
 33
 
 130.1
@@ -1593,6 +1592,7 @@ Art. 119 Verfahrenssprache – Übersetzung
 1
 Die Verfahrensleitung weist Eingaben einer Partei, die nicht in der Verfahrenssprache abgefasst sind grundsätzlich zurück und fordert die Partei auf,
 sich dieser Sprache zu bedienen; sie droht ihr an, auf die Eingabe nicht einzutreten, falls sie der Aufforderung nicht innert der gesetzten Frist nachkommt.
+Artikel 115 Abs. 5 bleibt vorbehalten.
 2
 Sie kann von der Partei auch verlangen, von Beweisurkunden, die nicht in
 der Verfahrenssprache abgefasst sind, eine Übersetzung vorzulegen.
@@ -1620,7 +1620,6 @@ Art. 122 Öffentliche Bekanntmachung
 1
 Öffentliche Bekanntmachungen des Kantons erfolgen durch Publikation im
 Amtsblatt des Kantons Freiburg und, falls die Behörde es für notwendig erachtet, zusätzlich in anderen Zeitungen.
-
 34
 
 130.1
@@ -1660,7 +1659,7 @@ den Tarif für die von der Strafrechtspflege gewährten Entschädigungen gemäss
 3)
 4)
 
-Heute: Sicherheits- und Justizdirektion.
+Heute: Sicherheits-, Justiz- und Sportdirektion.
 Heute: Amt für Justiz.
 Heute: Kantonale Steuerverwaltung.
 
@@ -2145,6 +2144,11 @@ Vollzugsbehörde im Sinne der Jugendstrafprozessordnung.
 2
 Zum Vollzug der Strafen und Massnahmen verfügen sie insbesondere über
 das für den Jugendschutz zuständige Amt 7).
+3
+Die Präsidentin oder der Präsident des Jugendstrafgerichts kann Disziplinararreste von bis zu zehn Tagen verfügen, wenn Jugendliche, die beim
+Vollzug dieser Behörde unterstehen, schwere Disziplinlosigkeit zeigen, sich
+dem Vollzug der Sanktion oder deren Bedingungen entziehen oder sich diesem dauerhaft widersetzen. Dem Disziplinararrest muss eine Verwarnung
+vorangehen.
 Art. 163a Vollzugskosten (Art. 45 JStPO)
 1
 Die Präsidentin oder der Präsident des Jugendstrafgerichts kann die
@@ -2155,13 +2159,6 @@ Dispositions finales
 
 Art. 164
 
-…
-
-Art. 165 Übergangsrecht – Vizepräsidentinnen und Vizepräsidenten
-1
-Vizepräsidentinnen und Vizepräsidenten, die vor Inkrafttreten dieses Gesetzes gewählt wurden, müssen die Wählbarkeitsvoraussetzungen nach Artikel
-10 spätestens bis 1. Januar 2016 erfüllen.
-Art. 166
 7)
 
 …
@@ -2173,6 +2170,14 @@ Heute: Jugendamt.
 130.1
 
 Justizgesetz
+
+Art. 165 Übergangsrecht – Vizepräsidentinnen und Vizepräsidenten
+1
+Vizepräsidentinnen und Vizepräsidenten, die vor Inkrafttreten dieses Gesetzes gewählt wurden, müssen die Wählbarkeitsvoraussetzungen nach Artikel
+10 spätestens bis 1. Januar 2016 erfüllen.
+Art. 166
+
+…
 
 Art. 167
 
@@ -2213,17 +2218,14 @@ k) das Einführungsgesetz vom 13. Mai 1942 zum Bundesgesetz vom
 10. Dezember 1941 über die Revision des zwanzigsten Titels des Obligationenrechts (die Bürgschaft) (SGF 220.2);
 l)
 die Zivilprozessordnung vom 28. April 1953 (SGF 270.1);
-m) das Gesetz vom 11. Februar 1965 betreffend den Ablauf von Fristen
-(SGF 270.3);
-n) das Gesetz vom 19. Mai 1971 zur Änderung der Zivilprozessordnung
-vom 28. April 1953 (Anwendung des Konkordates über die Schiedsgerichtsbarkeit) (SGF 279.2);
-
 47
 
 130.1
 
 Justizgesetz
 
+m)
+n)
 o)
 
 p)
@@ -2232,6 +2234,10 @@ r)
 s)
 t)
 
+das Gesetz vom 11. Februar 1965 betreffend den Ablauf von Fristen
+(SGF 270.3);
+das Gesetz vom 19. Mai 1971 zur Änderung der Zivilprozessordnung
+vom 28. April 1953 (Anwendung des Konkordates über die Schiedsgerichtsbarkeit) (SGF 279.2);
 das Gesetz vom 25. Februar 1893, den Entscheidungen der Verwaltungsbehörde die in Artikel 80 des eidgenössischen Schuldbetreibungsund Konkursgesetzes vorgesehene exekutorische Kraft verleihend (SGF
 28.3);
 die Strafprozessordnung vom 14. November 1996 (StPO) (SGF 32.1);
@@ -2254,15 +2260,6 @@ e) das Konkordat vom 5. November 1992 über die Rechtshilfe und die interkantona
 2
 Der Staatsrat wird beauftragt, diesen Verzicht den zuständigen Behörden
 und Organisationen mitzuteilen.
-Art. 172 Änderung bisherigen Rechts
-1
-Die folgenden Gesetze werden gemäss dem Anhang 8), der Bestandteil dieses Gesetzes ist, geändert:
-1.
-das Gesetz vom 7. Februar 2006 über die kantonale Statistik (StatG)
-(SGF 110.1);
-8)
-
-Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 
 48
 
@@ -2270,68 +2267,62 @@ Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 
 Justizgesetz
 
+Art. 172 Änderung bisherigen Rechts
+1
+Die folgenden Gesetze werden gemäss dem Anhang 8), der Bestandteil dieses Gesetzes ist, geändert:
+1.
+das Gesetz vom 7. Februar 2006 über die kantonale Statistik (StatG)
+(SGF 110.1);
 2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-
 das Ausführungsgesetz vom 13. November 2007 zum Bundesgesetz
 über die Ausländerinnen und Ausländer (AGAuG) (SGF 114.22.1);
+3.
 das Gesetz vom 6. April 2001 über die Ausübung der politischen Rechte (PRG) (SGF 115.1);
+4.
 das Gesetz vom 17. Oktober 2001 über das Staatspersonal (StPG) (SGF
 122.70.1);
+5.
 das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf (AnwG)
 (SGF 137.1);
+6.
 das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1);
+7.
 das Gesetz vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG)
 (SGF 150.1);
+8.
 das Gesetz vom 26. September 1990 über die Beziehungen zwischen
 den Kirchen und dem Staat (SGF 190.1);
+9.
 das Einführungsgesetz vom 22. November 1911 zum Schweizerischen
 Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1);
-das Zivilstandsgesetz (ZStG) vom 14. September 2004 (SGF 211.2.1);
-das Gesetz vom 23. November 1949 über die Organisation des Vormundschaftswesens (SGF 212.5.1);
-das Ausführungsgesetz vom 24. September 1987 zum Bundesgesetz
+10. das Zivilstandsgesetz (ZStG) vom 14. September 2004 (SGF 211.2.1);
+11. das Gesetz vom 23. November 1949 über die Organisation des Vormundschaftswesens (SGF 212.5.1);
+12. das Ausführungsgesetz vom 24. September 1987 zum Bundesgesetz
 über den Erwerb von Grundstücken durch Personen im Ausland (SGF
 214.12.1);
-das Gesetz vom 28. Februar 1986 über das Grundbuch (SGF 214.5.1);
-das Gesetz vom 7. November 2003 über die amtliche Vermessung
+13. das Gesetz vom 28. Februar 1986 über das Grundbuch (SGF 214.5.1);
+14. das Gesetz vom 7. November 2003 über die amtliche Vermessung
 (AVG) (SGF 214.6.1);
-das Ausführungsgesetz vom 9. Mai 1996 über den Mietvertrag und den
+15. das Ausführungsgesetz vom 9. Mai 1996 über den Mietvertrag und den
 nichtlandwirtschaftlichen Pachtvertrag (MPVG) (SGF 222.3.1);
-das Ausführungsgesetz vom 24. Februar 1987 zum Bundesgesetz über
+16. das Ausführungsgesetz vom 24. Februar 1987 zum Bundesgesetz über
 die landwirtschaftliche Pacht (SGF 222.4.3);
-das Gesetz vom 20. September 1967 über das Notariat (SGF 261.1);
-das Gesetz vom 11. Mai 1891 betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (SGF 28.1);
-das Einführungsgesetz vom 6. Oktober 2006 zum Strafgesetzbuch
-(EGStGB) (SGF 31.1);
-das Ausführungsgesetz vom 8. Oktober 1992 zur Bundesgesetzgebung
-über die Hilfe an Opfer von Straftaten (SGF 32.4);
-das Gesetz vom 13. Dezember 2007 über die Berufsbildung (BBiG)
-(SGF 420.1);
+17. das Gesetz vom 20. September 1967 über das Notariat (SGF 261.1);
+
+8)
+
+Anhang mit den Änderungen in der SGF nicht wiedergegeben.
+
 49
 
 130.1
 
 Justizgesetz
 
+18.
+19.
+20.
+21.
 22.
 23.
 24.
@@ -2348,11 +2339,14 @@ Justizgesetz
 35.
 36.
 37.
-38.
-39.
-40.
-41.
 
+das Gesetz vom 11. Mai 1891 betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (SGF 28.1);
+das Einführungsgesetz vom 6. Oktober 2006 zum Strafgesetzbuch
+(EGStGB) (SGF 31.1);
+das Ausführungsgesetz vom 8. Oktober 1992 zur Bundesgesetzgebung
+über die Hilfe an Opfer von Straftaten (SGF 32.4);
+das Gesetz vom 13. Dezember 2007 über die Berufsbildung (BBiG)
+(SGF 420.1);
 das Gesetz vom 23. März 2004 über den Zivilschutz (ZSG) (SGF 52.1);
 das Gesetz vom 15. November 1990 über die Kantonspolizei (SGF
 551.1);
@@ -2379,18 +2373,16 @@ das Gesetz vom 6. Mai 1965 über die Versicherung der Gebäude gegen
 Brand und andere Schäden (SGF 732.1.1);
 das Gesetz vom 3. Februar 1966 über die obligatorische Versicherung
 der Fahrhabe gegen Feuerschäden (SGF 732.2.1);
-das Gesetz vom 4. Februar 1972 über die öffentlichen Sachen (SGF
-750.1);
-das Gesetz vom 23. Februar 1984 über die Enteignung (SGF 76.1);
-das Energiegesetz vom 9. Juni 2000 (SGF 770.1);
-das Gesetz vom 12. November 1981 zur Ausführung der Bundesgesetzgebung über den Strassenverkehr (AGSVG) (SGF 781.1);
-
 50
 
 130.1
 
 Justizgesetz
 
+38.
+39.
+40.
+41.
 42.
 43.
 44.
@@ -2399,21 +2391,20 @@ Justizgesetz
 47.
 48.
 49.
-
 50.
 51.
 52.
 53.
 54.
-
 55.
 56.
 57.
-58.
-59.
-60.
-61.
 
+das Gesetz vom 4. Februar 1972 über die öffentlichen Sachen (SGF
+750.1);
+das Gesetz vom 23. Februar 1984 über die Enteignung (SGF 76.1);
+das Energiegesetz vom 9. Juni 2000 (SGF 770.1);
+das Gesetz vom 12. November 1981 zur Ausführung der Bundesgesetzgebung über den Strassenverkehr (AGSVG) (SGF 781.1);
 das Ausführungsgesetz vom 7. Februar 1991 zur Bundesgesetzgebung
 über die Binnenschifffahrt (SGF 785.1);
 das Gesetz vom 13. November 1996 über die Abfallbewirtschaftung
@@ -2442,18 +2433,21 @@ das Gesetz vom 15. Mai 1979 über die Fischerei (SGF 923.1);
 das Gesetz vom 25. September 1997 über die Ausübung des Handels
 (SGF 940.1);
 das Gesetz vom 6. November 1986 über die Reklamen (SGF 941.2);
-das Gesetz vom 19. Februar 1992 über die Spielapparate und Spielsalons (SGF 946.1);
-das Gesetz vom 13. Oktober 2005 über den Tourismus (TG) (SGF
-951.1);
-das Gesetz vom 24. September 1991 über die öffentlichen Gaststätten
-und den Tanz (GTG) (SGF 952.1);
-das Gesetz vom 15. November 1977 über das Filmwesen und das Theater (SGF 953.1);
+
 51
 
 130.1
 
 Justizgesetz
 
+58.
+
+das Gesetz vom 19. Februar 1992 über die Spielapparate und Spielsalons (SGF 946.1);
+59. das Gesetz vom 13. Oktober 2005 über den Tourismus (TG) (SGF
+951.1);
+60. das Gesetz vom 24. September 1991 über die öffentlichen Gaststätten
+und den Tanz (GTG) (SGF 952.1);
+61. das Gesetz vom 15. November 1977 über das Filmwesen und das Theater (SGF 953.1);
 62. das Lotteriegesetz vom 14. Dezember 2000 (SGF 958.1).
 2
 Im Übrigen passen die Vollzugsorgane für die amtlichen Publikationen die
@@ -2762,6 +2756,17 @@ Beschluss
 10.10.2017
 10.10.2017
 10.10.2017
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
 
 Berührtes Element
 Art. 134b
@@ -2787,6 +2792,17 @@ Art. 160
 Art. 10b
 Art. 11
 Art. 160
+Art. 10a Abs. 2
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 44 Abs. 2
+Art. 60 Abs. 2
+Art. 62 Abs. 1a
+Art. 67 Abs. 4
+Art. 73 Abs. 1
+Art. 115 Abs. 5
+Art. 119 Abs. 1
+Art. 163 Abs. 3
 
 Änderungstyp
 eingefügt
@@ -2812,6 +2828,17 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 Inkrafttreten
 01.07.2015
@@ -2837,6 +2864,17 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2014_103
@@ -2862,6 +2900,17 @@ Quelle (ASF seit 2002)
 2017_082
 2017_082
 2017_082
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
 
 Inkrafttreten
 01.01.2011
@@ -2869,23 +2918,12 @@ Inkrafttreten
 01.07.2015
 01.01.2013
 01.07.2015
+01.01.2022
 01.01.2018
 01.01.2018
 01.07.2015
 01.07.2015
 01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2013
-01.07.2015
-01.01.2013
 
 Quelle (ASF seit 2002)
 2010_066
@@ -2893,23 +2931,12 @@ Quelle (ASF seit 2002)
 2014_103
 2012_052
 2014_103
+2021_111
 2017_082
 2017_082
 2014_103
 2014_103
 2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2012_016
-2014_103
-2012_016
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2918,23 +2945,12 @@ Art. 3
 Art. 7
 Art. 10
 Art. 10a
+Art. 10a Abs. 2
 Art. 10b
 Art. 11
 Art. 16
 Art. 18
 Art. 21
-Art. 22
-Art. 35
-Art. 35a
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 47
-Art. 51
-Art. 51
-Art. 53
 
 Änderungstyp
 Grunderlass
@@ -2942,19 +2958,8 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2966,23 +2971,12 @@ Beschluss
 19.12.2014
 15.06.2012
 19.12.2014
+09.09.2021
 10.10.2017
 10.10.2017
 19.12.2014
 19.12.2014
 19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-10.02.2012
-19.12.2014
-10.02.2012
 
 54
 
@@ -2990,16 +2984,35 @@ Beschluss
 
 Justizgesetz
 Berührtes Element
+Art. 22
+Art. 35
+Art. 35a
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 41
+Art. 42
+Art. 43
+Art. 44
+Art. 44 Abs. 2
+Art. 45
+Art. 47
+Art. 51
+Art. 51
+Art. 53
 Art. 53
 Art. 53a
 Art. 55
 Art. 57
 Art. 58
 Art. 60
+Art. 60 Abs. 2
 Art. 61
 Art. 62
+Art. 62 Abs. 1a
 Art. 66
+Art. 67 Abs. 4
 Art. 71
+Art. 73 Abs. 1
 Art. 74
 Art. 75
 Art. 76
@@ -3008,8 +3021,10 @@ Art. 102
 Art. 110
 Art. 112
 Art. 113
+Art. 115 Abs. 5
 Art. 118
 Art. 119
+Art. 119 Abs. 1
 Art. 123
 Art. 123
 Art. 124
@@ -3021,6 +3036,229 @@ Art. 134a
 Art. 134b
 Abschnitt 7.3
 Art. 135
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+Beschluss
+19.12.2014
+19.12.2014
+19.12.2014
+09.09.2021
+09.09.2021
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+10.02.2012
+19.12.2014
+10.02.2012
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+15.06.2012
+19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+09.09.2021
+19.12.2014
+09.09.2021
+19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+15.06.2012
+19.12.2014
+19.12.2014
+09.09.2021
+19.12.2014
+19.12.2014
+09.09.2021
+08.10.2013
+19.12.2014
+19.12.2014
+19.12.2014
+19.12.2014
+16.07.2010
+10.02.2012
+19.12.2014
+19.12.2014
+16.07.2010
+19.12.2014
+
+55
+
+Inkrafttreten
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2022
+01.01.2022
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
+01.01.2013
+01.07.2015
+01.01.2013
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2013
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2013
+01.07.2015
+01.07.2015
+01.01.2022
+01.07.2015
+01.07.2015
+01.01.2022
+01.01.2014
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2011
+01.01.2013
+01.07.2015
+01.07.2015
+01.01.2011
+01.07.2015
+
+Quelle (ASF seit 2002)
+2014_103
+2014_103
+2014_103
+2021_111
+2021_111
+2014_103
+2014_103
+2014_103
+2014_103
+2021_111
+2014_103
+2014_103
+2012_016
+2014_103
+2012_016
+2014_103
+2014_103
+2014_103
+2014_103
+2012_052
+2014_103
+2021_111
+2014_103
+2014_103
+2021_111
+2014_103
+2021_111
+2014_103
+2021_111
+2014_103
+2014_103
+2014_103
+2014_103
+2014_103
+2012_052
+2014_103
+2014_103
+2021_111
+2014_103
+2014_103
+2021_111
+2013_080
+2014_103
+2014_103
+2014_103
+2014_103
+2010_066a
+2012_016
+2014_103
+2014_103
+2010_066a
+2014_103
+
+130.1
+
+Justizgesetz
+Berührtes Element
 Art. 139
 Art. 144
 Art. 145
@@ -3035,6 +3273,7 @@ Art. 159
 Art. 160
 Art. 160
 Art. 163
+Art. 163 Abs. 3
 Art. 163a
 Art. 164
 Art. 166
@@ -3044,37 +3283,6 @@ Art. 169
 
 Änderungstyp
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -3088,6 +3296,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 aufgehoben
 aufgehoben
@@ -3096,37 +3305,6 @@ aufgehoben
 aufgehoben
 
 Beschluss
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-15.06.2012
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-15.06.2012
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-08.10.2013
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-16.07.2010
-10.02.2012
-19.12.2014
-19.12.2014
-16.07.2010
-19.12.2014
 19.12.2014
 16.07.2010
 19.12.2014
@@ -3141,6 +3319,7 @@ Beschluss
 07.10.2016
 10.10.2017
 19.12.2014
+09.09.2021
 19.12.2014
 19.12.2014
 19.12.2014
@@ -3148,41 +3327,10 @@ Beschluss
 19.12.2014
 19.12.2014
 
-55
+56
 
 Inkrafttreten
 01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2014
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2011
-01.01.2013
-01.07.2015
-01.07.2015
-01.01.2011
-01.07.2015
-01.07.2015
 01.01.2011
 01.07.2015
 01.07.2015
@@ -3196,6 +3344,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.07.2015
+01.01.2022
 01.07.2015
 01.07.2015
 01.07.2015
@@ -3204,37 +3353,6 @@ Inkrafttreten
 01.07.2015
 
 Quelle (ASF seit 2002)
-2014_103
-2014_103
-2014_103
-2014_103
-2012_052
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2012_052
-2014_103
-2014_103
-2014_103
-2014_103
-2013_080
-2014_103
-2014_103
-2014_103
-2014_103
-2010_066a
-2012_016
-2014_103
-2014_103
-2010_066a
-2014_103
 2014_103
 2010_066a
 2014_103
@@ -3249,6 +3367,7 @@ Quelle (ASF seit 2002)
 2016_127
 2017_082
 2014_103
+2021_111
 2014_103
 2014_103
 2014_103
