@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Legge federale del 23 giugno 2006 sulle professioni mediche universitarie (Legge sulle professioni mediche, LPMed)"
 short: "LPMed"
 lang: "it"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20200201/it/xml/fedlex-data-admin-ch-eli-cc-2007-537-20200201-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-537-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle professioni mediche universitarie
 
 (Legge sulle professioni mediche, LPMed)
 
-del 23 giugno 2006 (Stato 1° febbraio 2020)
+del 23 giugno 2006 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -619,7 +619,7 @@ La Commissione delle professioni mediche ha le seguenti attribuzioni e competenz
 
 <sup>4</sup> Il registro deve inoltre contenere in particolare le informazioni di cui i Cantoni e gli organi federali abbisognano per l’esecuzione della legge federale del 18 marzo 1994[^86] sull’assicurazione malattie.
 
-<sup>4bis</sup> Al fine di identificare in modo univoco le persone elencate e per aggiornare i dati personali, nel registro si utilizza sistematicamente il numero di assicurato conformemente all’articolo 50*e* capoverso 1 della legge federale del 20 dicembre 1946[^87] sull’assicurazione per la vecchiaia e per i superstiti.[^88]
+<sup>4bis</sup> ...[^87]
 
 <sup>5</sup> Il Consiglio federale emana disposizioni dettagliate sui dati personali contenuti nel registro e sulle relative modalità di trattamento.
 
@@ -630,17 +630,17 @@ La Commissione delle professioni mediche ha le seguenti attribuzioni e competenz
 Le autorità cantonali competenti notificano senza indugio al DFI:
 
 - a. ogni rilascio, rifiuto, revoca o modifica di un’autorizzazione all’esercizio della professione sotto la propria responsabilità professionale, in particolare qualsiasi restrizione all’esercizio della professione, come pure qualsiasi misura disciplinare che ordinano sulla base dell’articolo 43;
-- b. qualsiasi misura disciplinare fondata sul diritto cantonale che ordinano nei confronti di persone che esercitano una professione medica universitaria.[^89]
+- b. qualsiasi misura disciplinare fondata sul diritto cantonale che ordinano nei confronti di persone che esercitano una professione medica universitaria.[^88]
 
 <sup>2</sup> Le organizzazioni responsabili di un ciclo di perfezionamento notificano ogni rilascio di titoli federali di perfezionamento.
 
-###### Art. 53[^90] Comunicazione dei dati
+###### Art. 53[^89] Comunicazione dei dati
 
 <sup>1</sup> I dati relativi a misure disciplinari come pure i motivi di rifiuto o revoca di un’autorizzazione secondo l’articolo 38 capoverso 1 sono a disposizione esclusivamente delle autorità competenti per il rilascio dell’autorizzazione all’esercizio della professione e delle autorità di vigilanza.
 
 <sup>2</sup> Su richiesta, l’UFSP comunica alle autorità cui compete un procedimento disciplinare in corso i dati relativi alle restrizioni soppresse e ai divieti temporanei di esercitare la professione ai quali è apposta la menzione «cancellato».
 
-<sup>3</sup> Il numero di assicurato di cui all’articolo 51 capoverso 4<sup>bis</sup> non è accessibile al pubblico ed è a disposizione unicamente del servizio incaricato di tenere il registro, nonché delle autorità cantonali competenti per il rilascio dell’autorizzazione all’esercizio della professione.
+<sup>3</sup> Il numero AVS non è accessibile al pubblico; è a disposizione unicamente del servizio incaricato di tenere il registro, nonché delle autorità cantonali competenti per il rilascio dell’autorizzazione all’esercizio della professione.[^90]
 
 <sup>4</sup> Tutti gli altri dati sono liberamente consultabili in rete.
 
@@ -872,10 +872,10 @@ Data dell’entrata in vigore:[^103] 1° settembre 2007<br>Gli articoli 35 e 51�
 [^84]: Nuovo testo del per. giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^85]: RS 235.1
 [^86]: RS 832.10
-[^87]: RS 831.10
-[^88]: Introdotto dal n. I della L del 20 mar. 2015 (RU 2015 5081; FF 2013 5363). Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^89]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
-[^90]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^87]: Introdotto dal n. I della L del 20 mar. 2015 (RU 2015 5081; FF 2013 5363). Abrogato dall’all. n. 23 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^88]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
+[^89]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^90]: Nuovo testo giusta l’all. n. 23 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^91]: Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2013 5363).
 [^92]: RS 172.021
 [^93]: Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081; FF 2013 5363).

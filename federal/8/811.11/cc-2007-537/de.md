@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)"
 short: "MedBG"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20200201/de/xml/fedlex-data-admin-ch-eli-cc-2007-537-20200201-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-537-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die universitären Medizinalberufe
 
 (Medizinalberufegesetz, MedBG)
 
-vom 23. Juni 2006 (Stand am 1. Februar 2020)
+vom 23. Juni 2006 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -40,7 +40,7 @@ Zu diesem Zweck umschreibt es:
 - b. die Voraussetzungen für das Erlangen eines eidgenössischen Diploms und eines eidgenössischen Weiterbildungstitels in den universitären Medizinalberufen;
 - c. die periodische Akkreditierung der Studien- und Weiterbildungsgänge;
 - d. die Voraussetzungen für die Anerkennung ausländischer Diplome und Weiterbildungstitel;
-- e.[^4] die Regeln zur …[^5] Ausübung der universitären Medizinalberufe in eigener fachlicher Verantwortung;
+- e.[^4] die Regeln zur ...[^5] Ausübung der universitären Medizinalberufe in eigener fachlicher Verantwortung;
 - f. die Anforderungen an das Register der Inhaberinnen und Inhaber von Diplomen und Weiterbildungstiteln (Register).
 
 ###### Art. 2 Universitäre Medizinalberufe
@@ -294,7 +294,7 @@ Die für den akkreditierten Weiterbildungsgang verantwortliche Organisation erte
 
 <sup>3</sup> Für die Anerkennung der ausländischen Weiterbildungstitel zuständig ist die Medizinalberufekommission.
 
-<sup>4</sup> …[^32]
+<sup>4</sup> ...[^32]
 
 # 5. Kapitel: Akkreditierung von Aus- und Weiterbildungsgängen und Anerkennung ausländischer Studiengänge
 
@@ -405,7 +405,7 @@ Die für die Weiterbildung verantwortlichen Organisationen müssen der Akkrediti
 
 ## 3a. Abschnitt: Finanzierung der Akkreditierung[^47]
 
-###### Art. 32 …[^48]
+###### Art. 32 ...[^48]
 
 <sup>1</sup> Die Kosten für die Akkreditierung der Studiengänge werden nach Artikel 35 HFKG[^49] finanziert.[^50]
 
@@ -434,7 +434,7 @@ Wer einen universitären Medizinalberuf ausübt, muss:
 
 <sup>2</sup>
 
-Wer einen universitären Medizinalberuf …[^52] unter fachlicher Aufsicht ausüben möchte und weder ein eidgenössisches noch ein nach diesem Gesetz anerkanntes ausländisches Diplom besitzt, muss:
+Wer einen universitären Medizinalberuf ...[^52] unter fachlicher Aufsicht ausüben möchte und weder ein eidgenössisches noch ein nach diesem Gesetz anerkanntes ausländisches Diplom besitzt, muss:
 
 - a. ein Diplom haben, das im Ausstellungsstaat zur Ausübung des universitären Medizinalberufs im Sinne dieses Gesetzes unter fachlicher Aufsicht berechtigt;
 - b. bei der Medizinalberufekommission ein Gesuch um Eintragung ins Register stellen.
@@ -452,7 +452,7 @@ Der Arbeitgeber ist zuständig für die Prüfung, ob eine universitäre Medizina
 
 <sup>1</sup> Für die Ausübung eines universitären Medizinalberufes in eigener fachlicher Verantwortung bedarf es einer Bewilligung des Kantons, auf dessen Gebiet der Medizinalberuf ausgeübt wird.
 
-<sup>2</sup> …[^54]
+<sup>2</sup> ...[^54]
 
 ###### Art. 35 Meldepflicht
 
@@ -460,7 +460,7 @@ Der Arbeitgeber ist zuständig für die Prüfung, ob eine universitäre Medizina
 
 <sup>2</sup> Inhaberinnen und Inhaber einer kantonalen Bewilligung dürfen ihren Medizinalberuf während längstens 90 Tagen pro Kalenderjahr in einem anderen Kanton in eigener fachlicher Verantwortung ausüben, ohne eine Bewilligung dieses Kantons einzuholen.[^60] Einschränkungen und Auflagen ihrer Bewilligung gelten auch für diese Tätigkeit. Diese Personen müssen sich bei der zuständigen kantonalen Stelle melden. Diese trägt die Meldung ins Register ein.[^61]
 
-<sup>3</sup> …[^62]
+<sup>3</sup> ...[^62]
 
 ###### Art. 36 Bewilligungsvoraussetzungen
 
@@ -619,7 +619,7 @@ Die Medizinalberufekommission hat folgende Aufgaben und Kompetenzen:
 
 <sup>4</sup> Das Register muss insbesondere die Informationen enthalten, welche Kantone und Bundesorgane für den Vollzug des Bundesgesetzes vom 18. März 1994[^86] über die Krankenversicherung benötigen.
 
-<sup>4bis</sup> Im Register wird die Versichertennummer nach Artikel 50*e* Absatz 1 des Bundesgesetzes vom 20. Dezember 1946[^87] über die Alters- und Hinterlassenenversicherung zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie der Aktualisierung der Personendaten systematisch verwendet.[^88]
+<sup>4bis</sup> ...[^87]
 
 <sup>5</sup> Der Bundesrat erlässt nähere Bestimmungen über die im Register enthaltenen Personendaten sowie über deren Bearbeitungsmodalitäten.
 
@@ -630,17 +630,17 @@ Die Medizinalberufekommission hat folgende Aufgaben und Kompetenzen:
 Die zuständigen kantonalen Behörden melden dem EDI ohne Verzug:
 
 - a. die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung, namentlich jede Einschränkung der Berufsausübung sowie Disziplinarmassnahmen, die sie gestützt auf Artikel 43 anordnen;
-- b. Disziplinarmassnahmen, die sie gestützt auf kantonales Recht gegen die dem vorliegenden Gesetz unterstehenden universitären Medizinalpersonen anordnen.[^89]
+- b. Disziplinarmassnahmen, die sie gestützt auf kantonales Recht gegen die dem vorliegenden Gesetz unterstehenden universitären Medizinalpersonen anordnen.[^88]
 
 <sup>2</sup> Die für einen Weiterbildungsgang verantwortlichen Organisationen melden jede Erteilung eines eidgenössischen Weiterbildungstitels.
 
-###### Art. 53[^90] Datenbekanntgabe
+###### Art. 53[^89] Datenbekanntgabe
 
 <sup>1</sup> Die Daten zu Disziplinarmassnahmen sowie die Gründe für die Verweigerung der Bewilligung oder für deren Entzug nach Artikel 38 Absatz 1 stehen nur den Behörden zur Verfügung, die für die Erteilung der Berufsausübungsbewilligung und die Aufsicht zuständig sind.
 
 <sup>2</sup> Das BAG gibt den für ein hängiges Disziplinarverfahren zuständigen Behörden auf Antrag die Daten zu aufgehobenen Einschränkungen sowie zu befristeten Berufsausübungsverboten, die mit dem Vermerk «gelöscht» versehen sind, bekannt.
 
-<sup>3</sup> Die Versichertennummer nach Artikel 51 Absatz 4<sup>bis</sup> ist nicht öffentlich zugänglich und steht einzig der registerführenden Stelle sowie den für die Erteilung der Berufsausübungsbewilligung zuständigen kantonalen Behörden zur Verfügung.
+<sup>3</sup> Die AHV-Nummer ist nicht öffentlich zugänglich und steht einzig der registerführenden Stelle sowie den für die Erteilung der Berufsausübungsbewilligung zuständigen kantonalen Behörden zur Verfügung.[^90]
 
 <sup>4</sup> Alle anderen Daten sind über das Internet öffentlich zugänglich.
 
@@ -772,7 +772,7 @@ Das Bundesgesetz vom 19. Dezember 1877[^96] betreffend die Freizügigkeit des Me
 
 <sup>2</sup> Personen, die vor Inkrafttreten dieser Änderung ihren Beruf im öffentlichen Dienst von Kantonen und Gemeinden in eigener fachlicher Verantwortung ausübten und zu dieser Berufsausübung nach kantonalem Recht keine Bewilligung brauchten, müssen spätestens fünf Jahre nach dessen Inkrafttreten über eine Bewilligung nach diesem Gesetz verfügen.
 
-<sup>3</sup> …[^102]
+<sup>3</sup> ...[^102]
 
 ## 4. Abschnitt: Referendum und Inkrafttreten
 
@@ -870,10 +870,10 @@ Datum des Inkrafttretens:[^103] 1. September 2007 <br>Artikel 35, 51–54: 1. Se
 [^84]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
 [^85]: SR 235.1
 [^86]: SR 832.10
-[^87]: SR 831.10
-[^88]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (AS 2015 5081; BBl 2013 6205). Fassung gemäss Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
-[^89]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^90]: Fassung gemäss Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
+[^87]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (AS 2015 5081; BBl 2013 6205). Aufgehoben durch Anhang Ziff. 23 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^88]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^89]: Fassung gemäss Anhang Ziff. 4 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
+[^90]: Fassung gemäss Anhang Ziff. 23 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^91]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
 [^92]: SR 172.021
 [^93]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5081; BBl 2013 6205).
