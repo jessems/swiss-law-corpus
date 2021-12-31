@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "151.201"
-title: "Verordnung über die Beschlussfassung über Geschäfte der Bürgerversammlung während der Covid-19-Epidemie"
+title: "Verordnung über die Beschlussfassung über Geschäfte der Bürgerversammlung während der Covid-19-Epidemie im ersten Halbjahr 2022"
 lang: "de"
-version: "2021-01-20"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/151.201/versions/3097/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/151.201/versions/3305/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33294"
 format: "lexwork"
 ---
 
 151.201
 
-Verordnung<br>über die Beschlussfassung über Geschäfte der Bürgerversammlung während der Covid-19-Epidemie
+Verordnung<br>über die Beschlussfassung über Geschäfte der Bürgerversammlung während der Covid-19-Epidemie im ersten Halbjahr 2022
 
-vom 19.01.2021 (Stand 20.01.2021)
+vom 14.12.2021 (Stand 01.01.2022)
 
 Die Regierung des Kantons St.Gallen
 
@@ -25,31 +25,28 @@ als Verordnung:[^2]
 
 ###### Art. 1 Beschlussfassung über Geschäfte der Bürgerversammlung
 
-<sup>1</sup> Der Rat einer Gemeinde mit Bürgerversammlung kann für die Beschlussfassung über Geschäfte, für die das Gesetz oder die Gemeindeordnung die Beschlussfassung an der Bürgerversammlung vorsieht, anstelle einer Bürgerversammlung eine Urnenabstimmung durchführen.
+<sup>1</sup> Der Rat einer Gemeinde mit Bürgerversammlung kann für die Beschlussfassung über Geschäfte, für die Gesetz oder Gemeindeordnung die Beschlussfassung an der Bürgerversammlung vorsieht, anstelle einer Bürgerversammlung eine Urnenabstimmung durchführen.
 
 <sup>2</sup> Das Verfahren für die Urnenabstimmung richtet sich nach dem Gesetz über Wahlen und Abstimmungen vom 5. Dezember 2018[^3].
 
-###### Art. 2 Frist für die Beschlussfassung über Budget und Steuerfuss 2021 sowie über die Jahresrechnung 2020
+###### Art. 2 Frist für die Beschlussfassung über Budget und Steuerfuss 2022 sowie über die Jahresrechnung 2021
 
-<sup>1</sup> In Gemeinden mit Bürgerversammlung gelten für die Beschlussfassung über Budget und Steuerfuss des Jahres 2021 sowie die Jahresrechnung des Jahres 2020 folgende Fristen:
+<sup>1</sup> Die Bürgerversammlung oder die Urnenabstimmung für die Beschlussfassung über Budget und Steuerfuss des Jahres 2022 und die Jahresrechnung des Jahres 2021 wird bis am 19. Juni 2022 durchgeführt.
 
-- a) 30. Juni 2021 im Fall einer Bürgerversammlung;
-- b) 13. Juni 2021 im Fall einer Urnenabstimmung.
-
-nGS 2021-006
+nGS 2021-100
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2021-006 | 19.01.2021 | 20.01.2021 |
+| Erlass | Grunderlass | 2021-100 | 14.12.2021 | 01.01.2022 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 19.01.2021 | 20.01.2021 | Erlass | Grunderlass | 2021-006 |
+| 14.12.2021 | 01.01.2022 | Erlass | Grunderlass | 2021-100 |
 
 [^1]: sGS 111.1.
-[^2]: In Vollzug ab 20. Januar 2021 bis 30. Juni 2021.
+[^2]: In Vollzug ab 1. Januar 2022 bis 19. Juni 2022.
 [^3]: sGS 125.3.
