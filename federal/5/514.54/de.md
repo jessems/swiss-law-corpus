@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Bundesgesetz vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG)"
 short: "WG"
 lang: "de"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20200901/de/xml/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20200901-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Bundesgesetz<br>über Waffen, Waffenzubehör und Munition<br>(Waffengesetz, WG)
 
-vom 20. Juni 1997 (Stand am 1. September 2020)
+vom 20. Juni 1997 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -437,9 +437,9 @@ Die Aus- und die Durchfuhr, die Vermittlung an Empfänger und Empfängerinnen im
 
 <sup>5</sup> Die Zentralstelle übermittelt den zuständigen Behörden der von der Ausfuhr der Feuerwaffen, der wesentlichen Bestandteile oder der Munition betroffenen Staaten die ihr vorliegenden Informationen.
 
-###### Art. 22c[^70] Kontrolle durch die Eidgenössische Zollverwaltung
+###### Art. 22c[^70] Kontrolle durch das Bundesamt für Zoll und Grenzsicherheit
 
-Die Eidgenössische Zollverwaltung überprüft stichprobenweise, ob die Angaben im Begleitschein mit den auszuführenden Feuerwaffen, deren wesentlichen Bestandteilen oder der Munition übereinstimmen.
+Das Bundesamt für Zoll und Grenzsicherheit (BAZG) überprüft stichprobenweise, ob die Angaben im Begleitschein mit den auszuführenden Feuerwaffen, deren wesentlichen Bestandteilen oder der Munition übereinstimmen.
 
 ###### Art. 23 Anmeldepflicht[^71]
 
@@ -785,13 +785,9 @@ Die Zentralstelle führt folgende Datenbanken:
 
 <sup>6</sup> Der Bundesrat bestimmt die Voraussetzungen, die erfüllt sein müssen, damit der Bund Finanzhilfen nach Absatz 5 ausrichtet.
 
-###### Art. 32a<sup>bis</sup>[^130] Verwendung der AHV-Versichertennummer
+###### Art. 32a<sup>bis</sup>[^130] Meldung der AHV-Nummer
 
-<sup>1</sup> Die Behörden, die online Daten in den Informationssystemen nach Artikel 32*a* Absätze 1–3 bearbeiten, sind berechtigt, die Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^131] über die Alters- und Hinterlassenenversicherung systematisch zu verwenden.
-
-<sup>2</sup> Die Versichertennummer wird zum elektronischen Datenaustausch mit anderen Datenbanken verwendet, in denen die Versichertennummer ebenfalls systematisch verwendet wird, sofern für einen solchen Datenaustausch mittels Versichertennummer eine formell-gesetzliche Grundlage besteht, sowie zur Führung der Datenbanken nach Artikel 32*a*Absatz 1 Buchstaben c und d und Absätze 2 und 3.
-
-<sup>3</sup> Die zuständigen Behörden melden der Zentralstelle die Versichertennummern zur Verwendung in der DEBBWA und in der DAWA.
+Die Behörden, die Daten in den Informationssystemen nach Artikel 32*a* Absätze 2 und 3 online bearbeiten, melden der Zentralstelle die AHV-Nummern nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^131] über die Alters- und Hinterlassenenversicherung zur Verwendung in der DEBBWA und in der DAWA.
 
 ###### Art. 32b[^132] Inhalte der Datenbanken
 
@@ -807,8 +803,8 @@ Die DEWA und die DEWS enthalten folgende Daten:
 
 Die DEBBWA enthält folgende Daten:
 
-- a. Personalien und Versichertennummer von Personen, denen Bewilligungen entzogen oder verweigert oder bei denen Waffen beschlagnahmt wurden;
-- b.[^133] Umstände, die zum Entzug oder zur Verweigerung der Bewilligung geführt haben;
+- a. Personalien und AHV-Nummer[^133] von Personen, denen Bewilligungen entzogen oder verweigert oder bei denen Waffen beschlagnahmt wurden;
+- b.[^134] Umstände, die zum Entzug oder zur Verweigerung der Bewilligung geführt haben;
 - c. Waffenart, -typ und -nummer sowie Datum der Übertragung;
 - d. Umstände, die zur Beschlagnahme Anlass gegeben haben;
 - e. Verfügungen über beschlagnahmte Waffen;
@@ -818,9 +814,9 @@ Die DEBBWA enthält folgende Daten:
 
 Die DAWA enthält folgende Daten:
 
-- a. Personalien und Versichertennummer der Personen, denen beim Austritt aus der Armee eine Waffe zum Eigentum überlassen wurde;
-- b. Personalien und Versichertennummer der Personen, denen aufgrund der Militärgesetzgebung die persönliche Waffe oder die Leihwaffe abgenommen oder entzogen wurde;
-- c. Personalien und Versichertennummer der Personen, denen aufgrund von Hinderungsgründen betreffend die Abgabe der persönlichen Waffe nach Artikel 113 des Militärgesetzes vom 3. Februar 1995[^134] keine Waffe abgegeben wurde;
+- a. Personalien und AHV-Nummer der Personen, denen beim Austritt aus der Armee eine Waffe zum Eigentum überlassen wurde;
+- b. Personalien und AHV-Nummer der Personen, denen aufgrund der Militärgesetzgebung die persönliche Waffe oder die Leihwaffe abgenommen oder entzogen wurde;
+- c. Personalien und AHV-Nummer der Personen, denen aufgrund von Hinderungsgründen betreffend die Abgabe der persönlichen Waffe nach Artikel 113 des Militärgesetzes vom 3. Februar 1995[^135] keine Waffe abgegeben wurde;
 - d. Waffenart, -typ und -nummer sowie Datum der Übertragung oder des Entzugs;
 - e. Umstände, die zur Nichtabgabe , zur Abnahme und zum Entzug der Waffe Anlass gegeben haben;
 - f. Verfügungen über beschlagnahmte Waffen;
@@ -840,7 +836,7 @@ Die DARUE enthält folgende Daten:
 Das Informationssystem nach Artikel 32*a* Absatz 2 enthält die folgenden Daten:
 
 - a. Personalien und Registernummer des Erwerbers oder der Erwerberin und der übertragenden Person;
-- b.[^135] Art der Waffe oder des wesentlichen Waffenbestandteils, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer, Datum der Übertragung und Datum der Vernichtung;
+- b.[^136] Art der Waffe oder des wesentlichen Waffenbestandteils, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer, Datum der Übertragung und Datum der Vernichtung;
 - c. Personalien der Inhaber und Inhaberinnen eines Europäischen Feuerwaffenpasses nach Artikel 25*b* und Angaben daraus;
 - d. Personalien der Inhaber und Inhaberinnen einer Waffentragbewilligung nach Artikel 27 und Angaben daraus.
 
@@ -853,9 +849,9 @@ Das gemeinsame harmonisierte Informationssystem nach Artikel 32*a* Absatz 3 enth
 - c. Personalien der Inhaber und Inhaberinnen eines Europäischen Feuerwaffenpass nach Artikel 25*b*und Angaben daraus;
 - d. Personalien der Inhaber und Inhaberinnen einer Waffentragbewilligung nach Artikel 27 und Angaben daraus.
 
-<sup>7</sup> Die Informationssysteme nach Artikel 32*a* Absätze 2 und 3 dürfen auch die Versichertennummer enthalten.
+<sup>7</sup> Die Informationssysteme nach Artikel 32*a* Absätze 2 und 3 dürfen auch die AHV-Nummer enthalten.
 
-###### Art. 32c[^136] Bekanntgabe von Daten
+###### Art. 32c[^137] Bekanntgabe von Daten
 
 <sup>1</sup>
 
@@ -879,9 +875,9 @@ Sämtliche Daten der DEWA, der DEBBWA und der DARUE können folgenden Behörden 
 
 <sup>8</sup> Der Bundesrat regelt den Umfang der Bekanntgabe von Daten an die Behörden des Bundes und der Kantone sowie die Kontrolle, Aufbewahrung, Berichtigung und Löschung der Daten.
 
-## 2. Abschnitt: Datenbearbeitung und Datenschutz im Rahmen <br>der Schengen-Assoziierungsabkommen[^137]
+## 2. Abschnitt: Datenbearbeitung und Datenschutz im Rahmen <br>der Schengen-Assoziierungsabkommen[^138]
 
-###### Art. 32d[^138] Bekanntgabe von Personendaten an einen Schengen-Staat
+###### Art. 32d[^139] Bekanntgabe von Personendaten an einen Schengen-Staat
 
 Die Bekanntgabe von Personendaten an die zuständigen Behörden von Schengen-Staaten wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.
 
@@ -901,26 +897,26 @@ Gewährleistet ein Drittstaat kein angemessenes Datenschutzniveau, so können ih
 
 <sup>4</sup> Der Bundesrat bestimmt den Umfang der zu erbringenden Garantien und die Modalitäten der Garantieerbringung.
 
-###### Art. 32f[^139]
+###### Art. 32f[^140]
 
 ###### Art. 32g Auskunftsrecht
 
-Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes oder der Kantone.[^140] Der Inhaber oder die Inhaberin der Datensammlung erteilt auch Auskunft über die verfügbaren Angaben zur Herkunft der Daten.
+Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes oder der Kantone.[^141] Der Inhaber oder die Inhaberin der Datensammlung erteilt auch Auskunft über die verfügbaren Angaben zur Herkunft der Daten.
 
-###### Art. 32h und 32i [^141]
+###### Art. 32h und 32i [^142]
 
-## 3. Abschnitt:[^142] Meldepflichten
+## 3. Abschnitt:[^143] Meldepflichten
 
 ###### Art. 32j Meldungen im Bereich der Militärverwaltung
 
-<sup>1</sup> ...[^143]
+<sup>1</sup> ...[^144]
 
 <sup>2</sup>
 
 Die zuständigen Stellen der Militärverwaltung melden der Zentralstelle:
 
-- a. die Identität und die Versichertennummer von Personen, denen beim Austritt aus der Armee eine Waffe zum Eigentum überlassen wurde, sowie die Waffenart und die Waffennummer;
-- b. die Identität und die Versichertennummer von Personen, denen aufgrund der Militärgesetzgebung die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde.[^144]
+- a. die Identität und die AHV-Nummer von Personen, denen beim Austritt aus der Armee eine Waffe zum Eigentum überlassen wurde, sowie die Waffenart und die Waffennummer;
+- b. die Identität und die AHV-Nummer von Personen, denen aufgrund der Militärgesetzgebung die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde.[^145]
 
 ###### Art. 32k Meldepflicht der kantonalen Behörden und der Meldestellen
 
@@ -932,19 +928,19 @@ Die zuständigen kantonalen Behörden sowie die Meldestellen übermitteln der Ze
 
 # 8. Kapitel: Strafbestimmungen
 
-###### Art. 33[^145] Vergehen und Verbrechen[^146]
+###### Art. 33[^146] Vergehen und Verbrechen[^147]
 
 <sup>1</sup>
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-- a.[^147] ohne Berechtigung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile anbietet, überträgt, vermittelt, erwirbt, besitzt, herstellt, abändert, umbaut, trägt, in einen Schengen-Staat ausführt oder in das schweizerische Staatsgebiet verbringt;
-- [tab] a<sup>bis</sup>.[^148] ohne Berechtigung die nach Artikel 18*a* vorgeschriebene Markierung von Feuerwaffen, deren wesentliche Bestandteile oder deren Zubehör entfernt, unkenntlich macht, abändert oder ergänzt;
+- a.[^148] ohne Berechtigung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile anbietet, überträgt, vermittelt, erwirbt, besitzt, herstellt, abändert, umbaut, trägt, in einen Schengen-Staat ausführt oder in das schweizerische Staatsgebiet verbringt;
+- [tab] a<sup>bis</sup>.[^149] ohne Berechtigung die nach Artikel 18*a* vorgeschriebene Markierung von Feuerwaffen, deren wesentliche Bestandteile oder deren Zubehör entfernt, unkenntlich macht, abändert oder ergänzt;
 - b. als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile in das schweizerische Staatsgebiet verbringt, ohne diese Gegenstände anzumelden oder richtig zu deklarieren;
 - c. eine Waffenhandelsbewilligung mit falschen oder unvollständigen Angaben erschleicht;
 - d. die Verpflichtungen nach Artikel 21 verletzt;
 - e. als Inhaber oder Inhaberin einer Waffenhandelsbewilligung Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile nicht sicher aufbewahrt (Art. 17 Abs. 2 Bst. d);
-- f.[^149]
+- f.[^150]
   als Inhaber oder Inhaberin einer Waffenhandelsbewilligung:
   - 1. Feuerwaffen, deren wesentliche Bestandteile, Waffenzubehör oder Munition herstellt oder in das schweizerische Staatsgebiet verbringt, ohne diese Gegenstände mit einer Markierung nach Artikel 18*a* oder 18*b* zu versehen,
   - 2. Feuerwaffen, deren wesentliche Bestandteile, Waffenzubehör oder Munition anbietet, erwirbt, überträgt oder vermittelt, die nicht nach Artikel 18*a* oder 18*b* markiert worden sind,
@@ -957,11 +953,11 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und gewerbsmässig ohne Berechtigung:
 
-- a.[^150] Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile anbietet, überträgt, vermittelt, herstellt, repariert, abändert, umbaut, in einen Schengen-Staat ausführt oder in das schweizerische Staatsgebiet verbringt;
-- b.[^151] ...
-- c.[^152] nicht gemäss Artikel 18*a* oder 18*b* markierte oder unrechtmässig ins schweizerische Staatsgebiet verbrachte Feuerwaffen, deren wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör oder Munition anbietet, erwirbt, überträgt oder vermittelt.
+- a.[^151] Waffen, wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör, Munition oder Munitionsbestandteile anbietet, überträgt, vermittelt, herstellt, repariert, abändert, umbaut, in einen Schengen-Staat ausführt oder in das schweizerische Staatsgebiet verbringt;
+- b.[^152] ...
+- c.[^153] nicht gemäss Artikel 18*a* oder 18*b* markierte oder unrechtmässig ins schweizerische Staatsgebiet verbrachte Feuerwaffen, deren wesentliche oder besonders konstruierte Waffenbestandteile, Waffenzubehör oder Munition anbietet, erwirbt, überträgt oder vermittelt.
 
-###### Art. 34[^153] Übertretungen
+###### Art. 34[^154] Übertretungen
 
 <sup>1</sup>
 
@@ -978,8 +974,8 @@ Mit Busse wird bestraft, wer:
 - i. seinen Meldepflichten nach Artikel 7*a* Absatz 1, 9*c*, 11 Absätze 3 und 4, 11*a* Absatz 2, 17 Absatz 7 oder 42 Absatz 5 nicht nachkommt;
 - j. als Erbe seinen Pflichten nach Artikel 6*a,* 8 Absatz 2<sup>bis</sup> oder 11 Absatz 4 nicht nachkommt;
 - k. verbotene Formen des Anbietens anwendet (Art. 7*b*);
-- l.[^154] den Begleitschein mit falschen oder unvollständigen Angaben erschleicht;
-- l<sup>bis</sup>.[^155] Feuerwaffen, deren wesentliche Bestandteile oder Munition (Art. 22*b* Abs. 1) in einen Schengen-Staat ausführt, ohne dass der Begleitschein der Sendung beiliegt;
+- l.[^155] den Begleitschein mit falschen oder unvollständigen Angaben erschleicht;
+- l<sup>bis</sup>.[^156] Feuerwaffen, deren wesentliche Bestandteile oder Munition (Art. 22*b* Abs. 1) in einen Schengen-Staat ausführt, ohne dass der Begleitschein der Sendung beiliegt;
 - m. bei der Einreise aus einem Schengen-Staat, Feuerwaffen, wesentliche oder besonders konstruierte Waffenbestandteile oder Munition ohne Europäischen Feuerwaffenpass mit sich führt (Art. 25*a* Abs. 4);
 - n. eine Feuerwaffe transportiert, ohne Waffe und Munition zu trennen (Art. 28 Abs. 2);
 - o. auf andere Weise einer Bestimmung dieses Gesetzes vorsätzlich zuwider handelt, deren Übertretung der Bundesrat in den Ausführungsbestimmungen für strafbar erklärt.
@@ -988,17 +984,17 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 35 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^156].
+Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^157].
 
 ###### Art. 36 Strafverfolgung
 
 <sup>1</sup> Die Kantone verfolgen und beurteilen Widerhandlungen. Der Bund unterstützt die Koordination der Strafverfolgung zwischen den Kantonen.
 
-<sup>2</sup> Die Zollverwaltung untersucht und beurteilt Übertretungen dieses Gesetzes bei der Durchfuhr im Reiseverkehr und beim Verbringen von Waffen in das schweizerische Staatsgebiet.[^157]
+<sup>2</sup> Das BAZG untersucht und beurteilt Übertretungen dieses Gesetzes bei der Durchfuhr im Reiseverkehr und beim Verbringen von Waffen in das schweizerische Staatsgebiet.[^158]
 
 <sup>3</sup> Stellt eine Übertretung nach Absatz 2 gleichzeitig eine Widerhandlung gegen die Zollgesetzgebung oder die Mehrwertsteuergesetzgebung dar, so wird die für die schwerere Widerhandlung vorgesehene Strafe angewendet; diese kann angemessen erhöht werden.
 
-###### Art. 37[^158]
+###### Art. 37[^159]
 
 # 9. Kapitel: Schlussbestimmungen
 
@@ -1008,7 +1004,7 @@ Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwa
 
 <sup>2</sup> Sie erlassen die Bestimmungen für den kantonalen Vollzug und teilen sie den Bundesbehörden mit.
 
-###### Art. 39[^159]
+###### Art. 39[^160]
 
 ###### Art. 40 Vollzugsbestimmungen des Bundesrates
 
@@ -1016,11 +1012,11 @@ Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwa
 
 <sup>2</sup> Er regelt darin insbesondere Form und Inhalt der Bewilligungen.
 
-<sup>3</sup> Er bestimmt die Behörden, welche Daten direkt in die Datenbanken des Bundes eingeben.[^160]
+<sup>3</sup> Er bestimmt die Behörden, welche Daten direkt in die Datenbanken des Bundes eingeben.[^161]
 
-<sup>4</sup> Er kann Vollzugsaufgaben der Zollverwaltung übertragen.
+<sup>4</sup> Er kann Vollzugsaufgaben dem BAZG übertragen.[^162]
 
-###### Art. 41[^161]
+###### Art. 41[^163]
 
 ###### Art. 42 Übergangsbestimmung
 
@@ -1028,17 +1024,17 @@ Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Verwa
 
 <sup>2</sup> Das Recht bleibt bestehen, bis über das Gesuch entschieden ist.
 
-<sup>3</sup> Ein‑, Aus- und Durchfuhrbewilligungen nach dem Kriegsmaterialgesetz vom 30. Juni 1972[^162] und vom 13. Dezember 1996[^163] behalten ihre Gültigkeit.
+<sup>3</sup> Ein‑, Aus- und Durchfuhrbewilligungen nach dem Kriegsmaterialgesetz vom 30. Juni 1972[^164] und vom 13. Dezember 1996[^165] behalten ihre Gültigkeit.
 
-<sup>4</sup> Wer nach bisherigem Recht eine Bewilligung für die gewerbsmässige Ein-, Aus- und Durchfuhr von Waffen, wesentlichen Waffenbestandteilen, Munition und Munitionsbestandteilen hat, darf diese Gegenstände weiterhin aufgrund dieser Bewilligung in das schweizerische Staatsgebiet verbringen und ausführen.[^164]
+<sup>4</sup> Wer nach bisherigem Recht eine Bewilligung für die gewerbsmässige Ein-, Aus- und Durchfuhr von Waffen, wesentlichen Waffenbestandteilen, Munition und Munitionsbestandteilen hat, darf diese Gegenstände weiterhin aufgrund dieser Bewilligung in das schweizerische Staatsgebiet verbringen und ausführen.[^166]
 
-<sup>5</sup> Wer bereits im Besitz von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen nach Artikel 5[^165] Absatz 2 oder Waffenzubehör nach Artikel 5 Absatz 1 Buchstabe g ist, muss diese innerhalb von drei Monaten nach Inkrafttreten dieser Bestimmung den für die Erteilung von Ausnahmebewilligungen zuständigen kantonalen Behörden melden.[^166]
+<sup>5</sup> Wer bereits im Besitz von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen nach Artikel 5 Absatz 2 oder Waffenzubehör nach Artikel 5 Absatz 1 Buchstabe g ist, muss diese innerhalb von drei Monaten nach Inkrafttreten dieser Bestimmung den für die Erteilung von Ausnahmebewilligungen zuständigen kantonalen Behörden melden.[^167]
 
-<sup>6</sup> Innerhalb von sechs Monaten nach Inkrafttreten des Verbots nach Artikel 5 Absatz 2 kann ein Gesuch um eine Ausnahmebewilligung eingereicht werden. Ausgenommen von dieser Bestimmung ist, wer bereits eine gültige Ausnahmebewilligung zum Erwerb der Waffe hat. Wer kein Gesuch einreichen will, muss die Gegenstände innerhalb von sechs Monaten nach Inkrafttreten des Verbots einer berechtigten Person übertragen.[^167]
+<sup>6</sup> Innerhalb von sechs Monaten nach Inkrafttreten des Verbots nach Artikel 5 Absatz 2 kann ein Gesuch um eine Ausnahmebewilligung eingereicht werden. Ausgenommen von dieser Bestimmung ist, wer bereits eine gültige Ausnahmebewilligung zum Erwerb der Waffe hat. Wer kein Gesuch einreichen will, muss die Gegenstände innerhalb von sechs Monaten nach Inkrafttreten des Verbots einer berechtigten Person übertragen.[^168]
 
-<sup>7</sup> Wird das Gesuch um eine Ausnahmebewilligung abgewiesen, so sind die Gegenstände innerhalb von vier Monaten nach der Abweisung einer berechtigten Person zu übertragen.[^168]
+<sup>7</sup> Wird das Gesuch um eine Ausnahmebewilligung abgewiesen, so sind die Gegenstände innerhalb von vier Monaten nach der Abweisung einer berechtigten Person zu übertragen.[^169]
 
-###### Art. 42a[^169] Übergangsbestimmung zur Änderung vom 17. Dezember 2004
+###### Art. 42a[^170] Übergangsbestimmung zur Änderung vom 17. Dezember 2004
 
 <sup>1</sup> Wer bereits im Besitz einer Feuerwaffe oder eines wesentlichen Waffenbestandteils nach Artikel 10 ist, muss den Gegenstand innerhalb eines Jahres nach Inkrafttreten der Änderung vom 17. Dezember 2004 dieses Gesetzes der Meldestelle des Wohnsitzkantons anmelden.
 
@@ -1049,7 +1045,7 @@ Nach Absatz 1 nicht anzumelden sind:
 - a. Feuerwaffen oder wesentliche Waffenbestandteile, die von einem Inhaber oder einer Inhaberin einer Waffenhandelsbewilligung seinerzeit erworben wurden;
 - b. Ordonnanzfeuerwaffen, die von der Militärverwaltung seinerzeit zu Eigentum abgegeben wurden.
 
-###### Art. 42b[^170] Übergangsbestimmung zur Änderung vom 28. September 2018
+###### Art. 42b[^171] Übergangsbestimmung zur Änderung vom 28. September 2018
 
 <sup>1</sup> Wer beim Inkrafttreten der Änderung vom 28. September 2018 dieses Gesetzes im Besitz einer Feuerwaffe nach Artikel 5 Absatz 1 Buchstaben b–d ist, muss den rechtmässigen Besitz dieser Waffe innerhalb von drei Jahren den zuständigen Behörden des Wohnsitzkantons melden.
 
@@ -1061,7 +1057,7 @@ Nach Absatz 1 nicht anzumelden sind:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttreten: 1. Januar 1999[^171]
+Datum des Inkrafttreten: 1. Januar 1999[^172]
 
 Anhang
 
@@ -1071,11 +1067,11 @@ Anhang
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^172] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^173] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Übereinkommen vom 17. Dezember 2004[^174] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- d. Abkommen vom 28. April 2005[^175] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- e. Protokoll vom 28. Februar 2008[^176] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^173] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^174] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Übereinkommen vom 17. Dezember 2004[^175] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- d. Abkommen vom 28. April 2005[^176] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- e. Protokoll vom 28. Februar 2008[^177] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
@@ -1146,7 +1142,7 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^67]: Eingefügt durch Ziff. I 1 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
 [^68]: Fassung gemäss Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. e; BBl 2004 5965).
 [^69]: Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
-[^70]: Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+[^70]: Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie (AS 2010 2899; BBl 2009 3649). Fassung gemäss Ziff. I 13 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^71]: Fassung gemäss Anhang Ziff. 6 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 [^72]: SR 631.0
 [^73]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
@@ -1206,50 +1202,51 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^127]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 [^128]: Fassung gemäss Ziff. I 5 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
 [^129]: SR 510.10
-[^130]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011 (AS 2012 4551; BBl 2011 4555). Fassung gemäss Ziff. I 5 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
+[^130]: Eingefügt durch Ziff. I des BG vom 23. Dez. 2011 (AS 2012 4551; BBl 2011 4555). Fassung gemäss Anhang Ziff. 15 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^131]: SR 831.10
 [^132]: Fassung gemäss Ziff. I 5 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
-[^133]: Fassung gemäss Anhang des BB vom 28. Sept. 2018 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Richtlinie (EU) 2017/853 zur Änderung der EU-Waffenrichtlinie, in Kraft seit 15. Aug. 2019 (AS 2019 2415; BBl 2018 1881).
-[^134]: SR 510.10
-[^135]: Fassung gemäss Anhang des BB vom 28. Sept. 2018 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Richtlinie (EU) 2017/853 zur Änderung der EU-Waffenrichtlinie, in Kraft seit 14. Dez. 2019 (AS 2019 2415; BBl 2018 1881).
-[^136]: Fassung gemäss Ziff. I 5 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
-[^137]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^138]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
-[^139]: Aufgehoben durch Ziff. 6 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^140]: Fassung gemäss Ziff. 6 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^141]: Aufgehoben durch Ziff. 6 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^142]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^143]: Aufgehoben durch Ziff. I des BG vom 23. Dez. 2011, mit Wirkung seit 1. Jan. 2013 (AS 2012 4551 6775; BBl 2011 4555).
-[^144]: Fassung gemäss Ziff. I 5 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
-[^145]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^146]: Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+[^133]: Ausdruck gemäss Anhang Ziff. 15 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^134]: Fassung gemäss Anhang des BB vom 28. Sept. 2018 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Richtlinie (EU) 2017/853 zur Änderung der EU-Waffenrichtlinie, in Kraft seit 15. Aug. 2019 (AS 2019 2415; BBl 2018 1881).
+[^135]: SR 510.10
+[^136]: Fassung gemäss Anhang des BB vom 28. Sept. 2018 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Richtlinie (EU) 2017/853 zur Änderung der EU-Waffenrichtlinie, in Kraft seit 14. Dez. 2019 (AS 2019 2415; BBl 2018 1881).
+[^137]: Fassung gemäss Ziff. I 5 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
+[^138]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^139]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+[^140]: Aufgehoben durch Ziff. 6 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^141]: Fassung gemäss Ziff. 6 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^142]: Aufgehoben durch Ziff. 6 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^143]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^144]: Aufgehoben durch Ziff. I des BG vom 23. Dez. 2011, mit Wirkung seit 1. Jan. 2013 (AS 2012 4551 6775; BBl 2011 4555).
+[^145]: Fassung gemäss Ziff. I 5 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
+[^146]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 [^147]: Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
-[^148]: Eingefügt durch Art. 2 des BB vom 23. Dez. 2011 über die Genehmigung und die Umsetzung des UNO-Feuerwaffenprotokolls, in Kraft seit 1. Jan. 2013 (AS 2012 6777; BBl 2011 4555).
-[^149]: Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+[^148]: Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+[^149]: Eingefügt durch Art. 2 des BB vom 23. Dez. 2011 über die Genehmigung und die Umsetzung des UNO-Feuerwaffenprotokolls, in Kraft seit 1. Jan. 2013 (AS 2012 6777; BBl 2011 4555).
 [^150]: Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
-[^151]: Aufgehoben durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, mit Wirkung seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
-[^152]: Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
-[^153]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^154]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
-[^155]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
-[^156]: SR 313.0
-[^157]: Fassung gemäss Ziff. I 5 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
-[^158]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^151]: Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+[^152]: Aufgehoben durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, mit Wirkung seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+[^153]: Eingefügt durch Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+[^154]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^155]: Fassung gemäss Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+[^156]: Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Anpassung der Umsetzung des Schengen-Besitzstands), in Kraft seit 28. Juli 2010 (AS 2010 2823; BBl 2009 3649).
+[^157]: SR 313.0
+[^158]: Fassung gemäss Ziff. I 13 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^159]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^160]: Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
-[^161]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^162]: [AS 1973 108. AS 1998 794 Art. 44]
-[^163]: SR 514.51
-[^164]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^165]: Dieser Art. hat heute eine neue Fassung.
+[^160]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^161]: Fassung gemäss Art. 2 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die Übernahme der Richtlinie 2008/51/EG zur Änderung der Waffenrichtlinie, in Kraft seit 28. Juli 2010 (AS 2010 2899; BBl 2009 3649).
+[^162]: Fassung gemäss Ziff. I 13 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^163]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^164]: [AS 1973 108. AS 1998 794 Art. 44]
+[^165]: SR 514.51
 [^166]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 [^167]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
 [^168]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^169]: Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. e; BBl 2004 5965).
-[^170]: Eingefügt durch Anhang des BB vom 28. Sept. 2018 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Richtlinie (EU) 2017/853 zur Änderung der EU-Waffenrichtlinie, in Kraft seit 15. Aug. 2019 (AS 2019 2415; BBl 2018 1881).
-[^171]: BRB vom 21. Sept. 1998
-[^172]: SR 0.362.31
-[^173]: SR 0.362.1
-[^174]: SR 0.362.32
-[^175]: SR 0.362.33
-[^176]: SR 0.362.311
+[^169]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^170]: Eingefügt durch Art. 3 Ziff. 6 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. e; BBl 2004 5965).
+[^171]: Eingefügt durch Anhang des BB vom 28. Sept. 2018 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Richtlinie (EU) 2017/853 zur Änderung der EU-Waffenrichtlinie, in Kraft seit 15. Aug. 2019 (AS 2019 2415; BBl 2018 1881).
+[^172]: BRB vom 21. Sept. 1998
+[^173]: SR 0.362.31
+[^174]: SR 0.362.1
+[^175]: SR 0.362.32
+[^176]: SR 0.362.33
+[^177]: SR 0.362.311
