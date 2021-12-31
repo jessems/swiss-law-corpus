@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192509/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 individuelle Prämienverbilligung in der
 Krankenversicherung *
 (StKB IPV)
-vom 2. April 1996 (Stand 1. Januar 2021)
+vom 2. April 1996 (Stand 1. Januar 2022)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März
 1994 (KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung
@@ -138,7 +138,8 @@ b)
 c)
 d)
 e)
-f)
+f) *
+g) *
 
 das steuerpflichtige Gesamteinkommen;
 10% des steuerpflichtigen Gesamtvermögens;
@@ -148,7 +149,9 @@ Beiträge an anerkannte Formen der gebundenen Selbstvorsorge
 (Säule 3a);
 Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
 sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH)
-abgerechnet werden.
+abgerechnet werden;
+Einkünfte nach Art. 22ter und Art. 23 Abs. 1bis des Steuergesetzes
+vom 25. April 1999 (StG) werden auf 100% aufgerechnet.
 
 Für die Berechnung eines Gesamtanspruchs werden die massgebenden
 Gesamteinkommen zusammengezählt. *
@@ -221,8 +224,7 @@ umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen
 mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung.
 1
 
-Bezüger von Ergänzungsleistungen zu einer AHV- oder IV-Rente erhalten
-den tiefsten der folgenden Beträge: *
+Bezüger von Ergänzungsleistungen erhalten den tiefsten der folgenden Beträge: *
 2
 
 a*
@@ -233,7 +235,7 @@ Betrag der jährlichen Ergänzungsleistungen;
 Betrag der regionalen Durchschnittsprämie;
 Betrag der tatsächlichen Prämie für die obligatorische Krankenversicherung.
 
-Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienverbilligung
+Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienverbilligung.
 Bezüger von Sozialhilfe erhalten die volle Richtprämie, jedoch maximal
 die tatsächliche Prämie. Das Sozialamt meldet der zuständigen Amtsstelle
 jährlich die Bezüger von Sozialhilfeleistungen. *
@@ -442,19 +444,19 @@ A1. Anhang
 Art. A1-1 *
 1
 
-Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2021 gilt: *
+Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2022 gilt: *
 
 1. *
 
 2.
 
-Die Richtprämien betragen für das Jahr 2021:
+Die Richtprämien betragen für das Jahr 2022:
 a) *
-für Kinder (Jahrgang 2003 und jünger) Fr. 839.--;
+für Kinder (Jahrgang 2004 und jünger) Fr. 810.--;
 b) *
-für junge Erwachsene (Jahrgang 1996 bis 2002) Fr. 2'779.--;
+für junge Erwachsene (Jahrgang 1997 bis 2003) Fr. 2'688.--;
 c) *
-für Erwachsene (Jahrgang 1995 und älter) Fr. 3'487.--.
+für Erwachsene (Jahrgang 1996 und älter) Fr. 3'654.--.
 Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie
 folgt festgelegt:
 a) *
@@ -1739,7 +1741,104 @@ geändert
 
 2020-45
 
+23.11.2021
+
+01.01.2022
+
+Art. 5 Abs. 3, f)
+
+geändert
+
+2021-38
+
+23.11.2021
+
+01.01.2022
+
+Art. 5 Abs. 3, g)
+
+eingefügt
+
+2021-38
+
+23.11.2021
+
+01.01.2022
+
+Art. 6 Abs. 2
+
+geändert
+
+2021-38
+
 13
+
+832.501
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+23.11.2021
+
+01.01.2022
+
+Art. A1-1 Abs. 1
+
+geändert
+
+2021-38
+
+23.11.2021
+
+01.01.2022
+
+Art. A1-1 Abs. 1, 1. geändert
+
+2021-38
+
+23.11.2021
+
+01.01.2022
+
+Art. A1-1 Abs. 1,
+1., a)
+
+geändert
+
+2021-38
+
+23.11.2021
+
+01.01.2022
+
+Art. A1-1 Abs. 1,
+1., b)
+
+geändert
+
+2021-38
+
+23.11.2021
+
+01.01.2022
+
+Art. A1-1 Abs. 1,
+1., c)
+
+geändert
+
+2021-38
+
+14
 
 832.501
 
@@ -2006,6 +2105,26 @@ geändert
 
 -
 
+Art. 5 Abs. 3, f)
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
+
+Art. 5 Abs. 3, g)
+
+23.11.2021
+
+01.01.2022
+
+eingefügt
+
+2021-38
+
 Art. 5 Abs. 4
 
 03.11.2015
@@ -2046,6 +2165,22 @@ geändert
 
 --
 
+15
+
+832.501
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 5 Abs. 5
 
 16.04.2019
@@ -2065,21 +2200,6 @@ Art. 5 Abs. 5, a)
 aufgehoben
 
 2019-4
-
-14
-
-832.501
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 5 Abs. 5, b)
 
@@ -2241,6 +2361,16 @@ geändert
 
 2020-45
 
+Art. 6 Abs. 2
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
+
 Art. 6 Abs. 2, a
 
 17.11.2020
@@ -2391,6 +2521,21 @@ geändert
 
 -
 
+16
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 11a
 
 03.11.2015
@@ -2420,22 +2565,6 @@ Art. 12a
 aufgehoben
 
 -
-
-15
-
-832.501
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 13 Abs. 2
 
@@ -2747,6 +2876,22 @@ geändert
 
 -
 
+17
+
+832.501
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. A1-1
 
 03.11.2015
@@ -2777,21 +2922,6 @@ geändert
 
 -
 
-16
-
-832.501
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. A1-1 Abs. 1
 
 04.12.2018
@@ -2821,6 +2951,16 @@ Art. A1-1 Abs. 1
 geändert
 
 2020-45
+
+Art. A1-1 Abs. 1
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
 
 Art. A1-1 Abs. 1, 1. 04.12.2018
 
@@ -2846,6 +2986,14 @@ geändert
 
 2020-45
 
+Art. A1-1 Abs. 1, 1. 23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
+
 Art. A1-1 Abs. 1,
 1., a)
 
@@ -2878,6 +3026,17 @@ Art. A1-1 Abs. 1,
 geändert
 
 2020-45
+
+Art. A1-1 Abs. 1,
+1., a)
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
 
 Art. A1-1 Abs. 1,
 1., b)
@@ -2913,6 +3072,17 @@ geändert
 2020-45
 
 Art. A1-1 Abs. 1,
+1., b)
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
+
+Art. A1-1 Abs. 1,
 1., c)
 
 04.12.2018
@@ -2944,6 +3114,17 @@ Art. A1-1 Abs. 1,
 geändert
 
 2020-45
+
+Art. A1-1 Abs. 1,
+1., c)
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
 
 Art. A1-1 Abs. 1,
 2., a)
@@ -2966,6 +3147,21 @@ Art. A1-1 Abs. 1,
 geändert
 
 2020-45
+
+18
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. A1-1 Abs. 1,
 2., b)
@@ -3011,4 +3207,4 @@ geändert
 
 2020-45
 
-17
+19
