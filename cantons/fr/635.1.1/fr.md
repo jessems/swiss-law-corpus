@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/6667/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/7275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les droits de mutation et les droits sur les gages immobiliers
 
 (LDMG)
 
-du 01.05.1996 (version entrée en vigueur le 01.01.2021)
+du 01.05.1996 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -111,7 +111,7 @@ Décrète:
 - i) la transformation d'une forme de propriété collective immobilière en une autre forme, sans que les personnes ni les parts changent;
 - j) la conversion d'un droit d'usufruit en un droit d'habitation équivalent ou inversement;
 - k) les transferts juridiques d'immeubles d'une société immobilière, si et dans la mesure où, pour les personnes physiques qui en détiennent directement ou indirectement les droits de participation, un nouveau prélèvement constituerait économiquement une double imposition en raison d'un prélèvement déjà opéré en application de l'article 4 let. e; sont par ailleurs exonérés les transferts juridiques d'immeubles d'une société immobilière à un détenteur de droits de participation revêtant la qualité de personne physique, en proportion de ses droits et en cas de liquidation totale de la société;
-- l) les transferts immobiliers déterminés par des opérations d'améliorations foncières et visés par le service en charge des améliorations foncières[^1] ou le Service des forêts et de la nature ainsi que les transferts de propriétés réalisés en vue d'une régularisation peu importante de limites dictées par des raisons cadastrales;
+- l) les transferts immobiliers déterminés par des opérations d'améliorations foncières et visés par le service, qui selon la législation sur les améliorations foncières, est compétent en la matière[^1] ainsi que les transferts de propriétés réalisés en vue d'une régularisation peu importante de limites dictées par des raisons cadastrales;
 - m) les cas expressément prévus par d'autres dispositions légales.
 
 <sup>2</sup> Les partenaires enregistrés ont le même statut que les époux.
@@ -668,6 +668,7 @@ BL/AGS 1996 f 185 / d 187
 | 16.10.2020 | Art. 60 al. 3 | introduit | 01.01.2021 | 2020_141 |
 | 16.10.2020 | Art. 67 | titre modifié | 01.01.2021 | 2020_141 |
 | 16.10.2020 | Art. 67a | introduit | 01.01.2021 | 2020_141 |
+| 05.11.2021 | Art. 9 al. 1, l) | modifié | 01.01.2022 | 2021_144 |
 
 # Tableau des modifications – Par article
 
@@ -689,6 +690,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 9 al. 1, e) | modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 al. 1, f1) | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 al. 1, l) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 9 al. 1, l) | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 11 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 12 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 12 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
@@ -738,9 +740,9 @@ BL/AGS 1996 f 185 / d 187
 | Art. 67 | titre modifié | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 67a | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 
-[^1]: Actuellement: Service de l'agriculture.
+[^1]: Actuellement: Grangeneuve ou Service des forêts et de la nature.
 [^2]: Actuellement: Direction des finances.
 [^3]: Actuellement: Service financier cantonal.
 [^4]: Actuellement: Service cantonal des contributions.
-[^5]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+[^5]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 [^6]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1997 (ACE 10.09.1996).
