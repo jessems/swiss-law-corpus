@@ -4,8 +4,8 @@ sr: "832.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/841"
 title: "Ordinanza dell'UFSP del 25 novembre 2015 sulla presentazione dei conti e i rendiconti nell'assicurazione sociale contro le malattie"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/841/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2015-841-20170101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/841/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-841-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFSP <br>sulla presentazione dei conti e i rendiconti nell’assicurazione sociale contro le malattie
 
-del 25 novembre 2015 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+del 25 novembre 2015 (Stato 1° gennaio 2022)
 
 L’Ufficio federale della sanità pubblica (UFSP),
 
@@ -21,9 +21,9 @@ visti gli articoli 49 capoverso 2, 50 capoverso 2 e 51 capoversi 1 e 2 dell’or
 
 ordina:
 
-###### Art. 1 Contenuto del rapporto di gestione
+###### Art. 1[^2] Contenuto del rapporto di gestione
 
-Il rapporto di gestione deve contenere la chiusura contabile singola verificata secondo le disposizioni della Fondazione per le raccomandazioni relative alla presentazione dei conti (Swiss GAAP RPC), nella versione del 10 dicembre 2014[^2], e, se lo prescrive il Codice delle obbligazioni[^3], il conto di gruppo verificato.
+Il rapporto di gestione deve contenere la chiusura contabile singola verificata secondo le disposizioni della Fondazione per le raccomandazioni relative alla presentazione dei conti (Swiss GAAP RPC), nella versione del 1° gennaio 2020[^3], e, se lo prescrive il Codice delle obbligazioni[^4], il conto di gruppo verificato.
 
 ###### Art. 2 Conti annuali secondo il diritto in materia di vigilanza
 
@@ -31,7 +31,7 @@ Il rapporto di gestione deve contenere la chiusura contabile singola verificata 
 
 Per la chiusura contabile secondo il diritto in materia di vigilanza si applicano le seguenti specifiche:
 
-- a. gli assicuratori devono applicare tutte le disposizioni della Swiss GAAP RPC[^4];
+- a. gli assicuratori devono applicare tutte le disposizioni della Swiss GAAP RPC[^5];
 - b. per gli investimenti di capitale a interesse fisso la valutazione deve essere effettuata secondo il valore di mercato;
 - c. non sono consentiti accantonamenti per i rischi inerenti agli investimenti di capitale;
 - d. non sono consentiti accantonamenti attuariali di compensazione e di sicurezza;
@@ -52,10 +52,11 @@ Allegato
 
 (art. 3)
 
-# Piano contabile generale<sup>[^5]</sup>
+# Piano contabile generale[^6]
 
 [^1]: RS 832.121
-[^2]: Le raccomandazioni possono essere ottenute dietro pagamento presso Verlag SKV, Hans Huber-Strasse 4, 8002 Zurigo; (www.verlagskv.ch).
-[^3]: RS 220
-[^4]: Le raccomandazioni possono essere ottenute dietro pagamento presso Verlag SKV, Hans Huber-Strasse 4, 8002 Zurigo; (www.verlagskv.ch).
-[^5]: Non pubblicato nella RU (RU 2016 4649). È possibile ordinare il documento presso la Divisione vigilanza delle assicurazioni dell’UFSP, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.ufsp.admin.ch nella rubrica Temi > Assicurazioni > Assicurazione malattie > Assicuratori e vigilanza > Reporting > Presentazione dei conti e i rendiconti. Fa stato la versione del 1° gen. 2017.
+[^2]: Nuovo testo giusta il n. I dell’O dell’UFSP del 29 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 667).
+[^3]: Le raccomandazioni possono essere consultate gratuitamente e ottenute dietro pagamento presso: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zurigo; www.verlagskv.ch.
+[^4]: RS 220
+[^5]: Le raccomandazioni possono essere ottenute dietro pagamento presso Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zurigo; (www.verlagskv.ch).
+[^6]: Il piano contabile generale non è pubblicato nella RU. È possibile ordinare il documento presso l’UFSP, Divisione Vigilanza delle assicurazioni, 3003 Berna, oppure consultarlo al seguente indirizzo Internet: www.ufsp.admin.ch nella rubrica Assicurazioni > Assicurazione malattie > Assicuratori e vigilanza > Rendicontazione > Presentazione dei conti e rendiconti. Fa stato la versione del 1° gen. 2022.
