@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/613"
 title: "Loi du 21 juin 2013 sur la protection des armoiries de la Suisse et des autres signes publics (Loi sur la protection des armoiries, LPAP)"
 short: "LPAP"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-613-20170101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-613-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur la protection des armoiries de la Suisse<br>et des autres signes pub
 
 (Loi sur la protection des armoiries, LPAP)
 
-du 21 juin 2013 (Etat le 1<sup>er</sup> janvier 2017)
+du 21 juin 2013 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -139,9 +139,9 @@ Les signes visés aux art. 8, al. 1 et 2, 10 et 11 qui sont considérés par les
 
 ###### Art. 15 Emploi
 
-<sup>1</sup> Les armoiries, les drapeaux et les autres emblèmes des Etats étrangers, les signes susceptibles d’être confondus avec eux et les signes nationaux figuratifs ou verbaux des Etats étrangers ne peuvent être utilisés que par l’Etat concerné, sous réserve de l’art. 16.
+<sup>1</sup> Les armoiries, les drapeaux et les autres emblèmes des États étrangers, les signes susceptibles d’être confondus avec eux et les signes nationaux figuratifs ou verbaux des États étrangers ne peuvent être utilisés que par l’État concerné, sous réserve de l’art. 16.
 
-<sup>2</sup> L’Etat concerné peut utiliser les signes visés à l’al. 1pour autant qu’un tel emploi ne soit ni trompeur, ni contraire à l’ordre public, aux bonnes mœurs ou au droit.
+<sup>2</sup> L’État concerné peut utiliser les signes visés à l’al. 1pour autant qu’un tel emploi ne soit ni trompeur, ni contraire à l’ordre public, aux bonnes mœurs ou au droit.
 
 <sup>3</sup> Les armoiries, les drapeaux et les autres emblèmes d’autres collectivités étrangères, notamment de communes, peuvent être utilisés pour autant qu’un tel emploi ne soit ni trompeur, ni contraire à l’ordre public, aux bonnes mœurs ou au droit.
 
@@ -173,7 +173,7 @@ Les signes dont l’emploi est illicite en vertu de l’art. 15 ne peuvent être
 L’Institut fédéral de la propriété intellectuelle (IPI) tient une liste électronique:
 
 - a. des signes publics suisses;
-- b. des signes publics qui lui sont communiqués par des Etats étrangers.
+- b. des signes publics qui lui sont communiqués par des États étrangers.
 
 <sup>2</sup> Il rend cette liste accessible en ligne.
 
@@ -274,11 +274,11 @@ Même en cas d’acquittement, le juge peut ordonner la confiscation ou la destr
 
 <sup>2</sup> L’IPI peut dénoncer une infraction auprès des autorités de poursuite pénale compétentes et faire valoir les droits d’une partie plaignante dans la procédure.
 
-# Chapitre 5 Intervention de l’Administration des douanes
+# Chapitre 5 <br>Intervention de l’Office fédéral de la douane et de la sécurité <br>des frontières[^13]
 
 ###### Art. 32
 
-<sup>1</sup> Les art. 70 à 72*h* LPM[^13] s’appliquent par analogie à l’intervention de l’Administration des douanes.
+<sup>1</sup> Les art. 70 à 72*h* LPM[^14] s’appliquent par analogie à l’intervention de l’Office fédéral de la douane et de la sécurité des frontières (OFDF).[^15]
 
 <sup>2</sup> Quiconque a qualité pour intenter une action civile selon les art. 20, 21 ou 22, peut présenter une demande d’intervention.
 
@@ -314,7 +314,7 @@ Pour les marques de services, les circonstances sont réputées particulières l
 
 <sup>5</sup> Pour les armoiries des cantons, des communes et des autres collectivités publiques reconnues par le droit cantonal, l’autorité cantonale compétente peut autoriser la poursuite de l’usage sur demande. Le droit cantonal fixe les conditions.
 
-<sup>6</sup> La poursuite de l’usage ne doit pas créer un risque de tromperie sur la provenance géographique au sens des art. 47 à 50 LPM[^14], sur la nationalité de la personne qui utilise le signe, de l’entreprise, de la société, de l’association, de la fondation ou sur la situation commerciale de la personne qui utilise le signe, notamment sur de prétendus rapports officiels avec la Confédération ou un canton. Le droit de poursuivre l’usage ne peut être légué ou cédé qu’avec l’entreprise ou la partie de l’entreprise à laquelle le signe appartient.
+<sup>6</sup> La poursuite de l’usage ne doit pas créer un risque de tromperie sur la provenance géographique au sens des art. 47 à 50 LPM[^16], sur la nationalité de la personne qui utilise le signe, de l’entreprise, de la société, de l’association, de la fondation ou sur la situation commerciale de la personne qui utilise le signe, notamment sur de prétendus rapports officiels avec la Confédération ou un canton. Le droit de poursuivre l’usage ne peut être légué ou cédé qu’avec l’entreprise ou la partie de l’entreprise à laquelle le signe appartient.
 
 ###### Art. 36 Signes distinctifs déposés sans être enregistrés
 
@@ -324,9 +324,9 @@ Si des demandes d’enregistrement concernant des marques ou des designs exclus 
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Elle entre en vigueur en même temps que la modification du 21 juin 2013[^15] de la loi du 28 août 1992 sur la protection des marques (LPM)[^16].
+<sup>2</sup> Elle entre en vigueur en même temps que la modification du 21 juin 2013[^17] de la loi du 28 août 1992 sur la protection des marques (LPM)[^18].
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2017[^17]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2017[^19]
 
 Annexe 1
 
@@ -386,14 +386,14 @@ I
 
 Sont abrogés:
 
-- 1. la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^18];
-- 2. l’arrêté fédéral du 12 décembre 1889 concernant les armoiries de la Confédération suisse[^19].
+- 1. la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^20];
+- 2. l’arrêté fédéral du 12 décembre 1889 concernant les armoiries de la Confédération suisse[^21].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^20]
+...[^22]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -407,11 +407,13 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^10]: RS 220
 [^11]: RS 232.11
 [^12]: RS 313.0
-[^13]: RS 232.11
+[^13]: Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^14]: RS 232.11
-[^15]: RO 2015 3631
+[^15]: Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^16]: RS 232.11
-[^17]: ACF du 2 sept. 2015
-[^18]: [RS 2 928;RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13]
-[^19]: [RS 1 137]
-[^20]: RS 232.22
+[^17]: RO 2015 3631
+[^18]: RS 232.11
+[^19]: ACF du 2 sept. 2015
+[^20]: [RS 2 928;RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13]
+[^21]: [RS 1 137]
+[^22]: RS 232.22
