@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.200"
 title: "Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188166/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/219106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17051"
 format: "pdf-layout"
 ---
@@ -44,7 +44,7 @@ beschliesst:
 
 <sup>1</sup> Die nach den Steuersätzen dieses Gesetzes berechnete Steuer gilt als einfache Steuer.
 
-<sup>2</sup> Für die Einkommens-, Vermögens-,Gewinn- und Minimalsteuern setzen Kanton, Bezirke, Gemeinden und Kirchgemeinden alljährlich den Steuerfuss in Prozenten der einfachen Steuer fest.
+<sup>2</sup> Für die Einkommens-, Vermögens-, Gewinn- und Minimalsteuern setzen Kanton, Bezirke, Gemeinden und Kirchgemeinden alljährlich den Steuerfuss in Prozenten der einfachen Steuer fest.
 
 <sup>3</sup> Die Quellensteuer, die Grundstückgewinnsteuer, die Geldspielgewinnsteuer nach § 39 und die Steuer für kleine Arbeitsentgelte nach § 39a werden nur als einfache Steuern erhoben.
 
@@ -83,7 +83,7 @@ beschliesst:
 
 <sup>3</sup> Kommen die Vergütungen nicht den genannten Personen, sondern Dritten zu, sind diese hiefür steuerpflichtig.
 
-<sup>4</sup> Im internationalen Verhältnis ist Betriebsstätte, was auf Grund des jeweiligen Doppelbesteuerungsabkommens als Betriebsstätte erfasst werden kann. Fehlt ein Doppelbesteuerungsabkommen, ist der Betriebsstättenbegriff des OECD-Mus terab kommens massgebend.
+<sup>4</sup> Im internationalen Verhältnis ist Betriebsstätte, was auf Grund des jeweiligen Doppelbesteuerungsabkommens als Betriebsstätte erfasst werden kann. Fehlt ein Doppelbesteuerungsabkommen, ist der Betriebsstättenbegriff des OECD-Musterabkommens massgebend.
 
 ###### § 6 3. Umfang der Steuerpflicht
 
@@ -485,8 +485,8 @@ Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünfte
 - c) die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 61 Abs. 1 Bst. f), wenn diese Leistungen im Steuerjahr 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen gemäss §§ 27 bis 33 Abs. 3 Bst. b verminderten Einkünfte nicht übersteigen. Im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kantone, Bezirke, Gemeinden, Kirchgemeinden, Kantonalkirchen und deren Anstalten (§ 61 Abs. 1 Bst. a bis c).
 - d) die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 6000 Franken an politische Parteien, die:
   - 1. im Parteienregister nach Art. 76a des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976[^39] eingetragen sind,
-    - 2. in einem kantonalen Parlament vertreten sind, oder
-    - 3. in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben;
+  - 2. in einem kantonalen Parlament vertreten sind, oder
+  - 3. in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben;
 - e) die nachgewiesenen Kosten für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen, jedoch höchstens 6000 Franken;
 - f) die Einsatzkosten in der Höhe von 5 Prozent der einzelnen Gewinne aus Geldspielen, welche nicht nach § 25 Bst. i und j steuerfrei sind, jedoch höchstens 5000 Franken; die im Steuerjahr vom Online-Spielerkonto abgebuchten Spieleinsätze bei den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach § 25 Bst. i Ziff. 2, jedoch höchstens 25 000 Franken;
 - g) die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von 12 000 Franken, sofern:
@@ -511,7 +511,14 @@ Nicht abziehbar sind die übrigen Kosten und Aufwendungen, insbesondere:
 - c) 9000 Franken für jedes minderjährige Kind unter der elterlichen Sorge oder Obhut der Steuerpflichtigen;
 - d) 11 000 Franken für jedes volljährige Kind bis zur Vollendung des 28. Altersjahres, das in Aus- oder Weiterbildung steht und dessen Unterhalt die Steuerpflichtigen zur Hauptsache bestreiten;
 - e) 6300 Franken zusätzlich für eine allein erziehende Person, solange ein Kind noch nicht volljährig ist. Dieser Betrag wird bei Erwerbstätigkeit der allein erziehenden Person um den durch Lohnausweis bestätigten Nettolohn abzüglich Berufsauslagen bzw. bei selbstständiger Erwerbstätigkeit um den Gewinn gemäss ordnungsgemäss geführter Aufzeichnung oder Buchhaltung, maximal jedoch um 3200 Franken erhöht, solange ein Kind das 14. Altersjahr noch nicht vollendet hat. Kinderdrittbetreuungskosten gemäss § 33 Abs. 3 Bst. e werden an diese Erhöhung angerechnet;
-- f) 3200 Franken für jede steuerpflichtige Person, die über 65 Jahre alt ist oder eine ganze Rente der eidgenössischen Invalidenversicherung bezieht.
+- f) 20 Prozent der Differenz zwischen 60 000 Franken und dem Reineinkommen, jedoch höchstens 4000 Franken, für alleinstehende steuerpflichtige Personen, sofern sie über 65 Jahre alt sind oder eine ganze Rente der eidgenössischen Invalidenversicherung beziehen; derselbe Abzug steht jeder in ungetrennter Ehe lebenden steuerpflichtigen Person zu, die diese Voraussetzungen erfüllt, wobei für die Berechnung lediglich die Hälfte des ehelichen Reineinkommens massgebend ist.
+
+<sup>1a</sup> Alle Steuerpflichtigen haben Anspruch auf einen Entlastungsabzug vom Reineinkommen. Er beträgt 30 Prozent der massgebenden Bemessungsgrundlage, die sich wie folgt berechnet:
+
+- a) für in ungetrennter Ehe lebende Ehepaare aus der Differenz zwischen 70 000 Franken und dem Reineinkommen;
+- b) für die übrigen Steuerpflichtigen aus der Differenz zwischen 35 000 Franken und dem Reineinkommen;
+- c) für jedes Kind, für welches ein Abzug gemäss Abs. 1 Bst. c und d geltend gemacht werden kann, erhöht sie sich um 25 000 Franken;
+- d) für alle Steuerpflichtigen vermindert sie sich um 10 Prozent des Reinvermögens.
 
 <sup>2</sup> Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 
@@ -811,9 +818,9 @@ Gegenstand der Gewinnsteuer ist der Reingewinn.
 - b) allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen des Geschäftsergebnisses, die nicht zur Deckung von geschäftsmässig begründetem Aufwand verwendet werden, wie insbesondere:
   - – Kosten für die Anschaffung, Herstellung oder Wertvermehrung von Gegenständen des Anlagevermögens;
   - – geschäftsmässig nicht begründete Abschreibungen, Wertberichtigungen und Rückstellungen;
-    - – Einlagen in die Reserven;
-    - – Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person, soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen;
-    - – offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht begründete Zuwendungen an Dritte;
+  - – Einlagen in die Reserven;
+  - – Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person, soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen;
+  - – offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht begründete Zuwendungen an Dritte;
 - c) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne, vorbehältlich § 68. Der Liquidation ist die Verlegung des Sitzes, der Geschäftsleitung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland gleichgestellt;
 - d) den Zinsen auf verdecktem Eigenkapital (§ 80);
 - e) den nicht mehr begründeten Abschreibungen und Wertberichtigungen auf den Gestehungskosten von Beteiligungen von mindestens 10 Prozent.
@@ -886,7 +893,7 @@ Gegenstand der Gewinnsteuer ist der Reingewinn.
 - c) Pflanzensorten, die nach dem Bundesgesetz über den Schutz von Pflanzenzüchtungen vom 20. März 1975 (Sortenschutzgesetz)[^72] geschützt sind;
 - d) Unterlagen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (HMG)[^73] geschützt sind;
 - e) Berichte, für die gestützt auf Ausführungsbestimmungen zum Bundesgesetz über die Landwirtschaft vom 29. April 1998 (Landwirtschaftsgesetz)[^74] ein Berichtschutz besteht;
-- f) ausländische Rechte, die den Rechten nach den Bst. a–d entsprechen.
+- f) ausländische Rechte, die den Rechten nach den Bst. a bis d entsprechen.
 
 ###### § 65d[^75] ff) Entlastungsbegrenzung
 
@@ -931,7 +938,7 @@ Kein steuerbarer Gewinn entsteht durch:
 
 ###### § 68a[^79] jj) Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
 
-<sup>1</sup> Deckt die juristische Person bei Beginn der Steuerpflicht stille Reserven einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen diese nicht der Gewinnsteuer. Nicht aufgedeckt werden dürfen stille Reserven einer Kapitalgesellschaft oder Genossenschaft aus Beteiligungen von mindestens 10 Prozent am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft.
+<sup>1</sup> Deckt die juristische P≠erson bei Beginn der Steuerpflicht stille Reserven einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen diese nicht der Gewinnsteuer. Nicht aufgedeckt werden dürfen stille Reserven einer Kapitalgesellschaft oder Genossenschaft aus Beteiligungen von mindestens 10 Prozent am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft.
 
 <sup>2</sup> Als Beginn der Steuerpflicht gelten:
 
@@ -1016,7 +1023,7 @@ Zum Ertrag aus Beteiligungen gehören auch die Kapitalgewinne auf diesen Beteili
 
 ###### § 77[^89]
 
-## C. Minimalsteuer 90
+## C. Minimalsteuer[^90]
 
 ###### § 78[^91] 1. Voraussetzung und Bemessung
 
@@ -1059,7 +1066,7 @@ Das Eigenkapital von Kapitalgesellschaften und Genossenschaften wird um jenen Te
 
 ###### § 84 1. Steuerperiode
 
-<sup>1</sup> Die Steuern vom Reingewinn und vom Eigenkapital werden für jede Steuer perio de festgesetzt und erhoben.
+<sup>1</sup> Die Steuern vom Reingewinn und vom Eigenkapital werden für jede Steuerperiode festgesetzt und erhoben.
 
 <sup>2</sup> Als Steuerperiode gilt das Geschäftsjahr.
 
@@ -1109,7 +1116,9 @@ Das Eigenkapital von Kapitalgesellschaften und Genossenschaften wird um jenen Te
 
 ###### § 90[^101] b) Ausgestaltung
 
-<sup>1</sup> Bei der Berechnung des Quellensteuerabzugs werden Pauschalen für Berufskosten (§§ 27 und 28) und für Versicherungsprämien (§ 33 Abs. 1 Bst. d, f und g) sowie Abzüge für Familienlasten (§ 35) berücksichtigt. Die Pauschalen werden von der kantonalen Steuerverwaltung veröffentlicht.
+<sup>1</sup> Bei der Berechnung des Quellensteuerabzugs werden Pauschalen für Berufskosten (§§ 27 und 28) und für Versicherungsprämien (§ 33 Abs. 1 Bst. d, f und
+
+- g) sowie Abzüge für Familienlasten (§ 35) berücksichtigt. Die Pauschalen werden von der kantonalen Steuerverwaltung veröffentlicht.
 
 <sup>2</sup> Der Quellensteuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleute, die beide erwerbstätig sind, richtet sich nach den Tarifen, die ihr Gesamteinkommen (§ 9 Abs. 1), die Pauschalen und Abzüge nach Abs. 1 sowie den Abzug bei Erwerbstätigkeit beider Eheleute (§ 33 Abs. 2) berücksichtigen.
 
@@ -1295,7 +1304,7 @@ Die Besteuerung wird aufgeschoben bei:
 - a) Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung;
 - b) Eigentumswechsel unter verheirateten Personen im Zusammenhang mit dem Güterrecht, sowie zur Abgeltung ausserordentlicher Beiträge eines Eheteils an den Unterhalt der Familie (Art. 165 ZGB) und scheidungsrechtlicher Ansprüche, sofern beide Eheleute einverstanden sind;
 - c) Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder angesichts drohender Enteignung;
-- d) Eigentumswechsel infolge Umstrukturierung im Sinne der §§ 20 Abs. 1 und 67 Abs. 1 und 3. Die aufgeschobene Besteuerung wird bei einer Verletzung der Sperrfrist in analoger Anwendung von § 20 Abs. 2 und § 67 Abs. 2 und 4 nachgeholt, wobei sich die Steuerbemessung nach §§ 113 ff. und die Besitesdauer nach § 121 richtet.
+- d) Eigentumswechsel infolge Umstrukturierung im Sinne der §§ 20 Abs. 1 und 67 Abs. 1 und 3. Die aufgeschobene Besteuerung wird bei einer Verletzung der Sperrfrist in analoger Anwendung von § 20 Abs. 2 und § 67 Abs. 2 und 4 nachgeholt, wobei sich die Steuerbemessung nach §§ 113 ff. und die Besitzesdauer nach § 121 richtet.
 
 ###### § 108[^120] c) Ersatzbeschaffungen – aa) Geschäftsvermögen
 
@@ -1759,9 +1768,7 @@ Gegen eine Verfügung über die Quellensteuer können die Betroffenen Einsprache
 
 Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte ein vom Regierungsrat festzulegendes Minimum nicht erreichen.
 
-###### § 161 3. Erhebung der Grundstückgewinnsteuer
-
-- a) Verfahrenspflichten der Steuerpflichtigen
+###### § 161 3. Erhebung der Grundstückgewinnsteuer – a) Verfahrenspflichten der Steuerpflichtigen
 
 <sup>1</sup> Die Steuerpflichtigen haben der Veranlagungsbehörde innert 30 Tagen nach der Veräusserung eine Steuererklärung einzureichen. Diese Frist ist erstreckbar.
 
@@ -2020,9 +2027,7 @@ Gegen Haftungsverfügungen im Sinne von § 125 Abs. 2 können die Betroffenen Ei
 
 ###### § 191[^151]
 
-###### § 192 g) Steuerrückerstattungen
-
-- aa) An in ungetrennter Ehe lebende Personen
+###### § 192 g) Steuerrückerstattungen – aa) An in ungetrennter Ehe lebende Personen
 
 <sup>1</sup> Bei Steuerrückerstattungen an gemeinsam steuerpflichtige Personen, die in tatsächlich und rechtlich ungetrennter Ehe leben, gilt jeder Eheteil als berechtigt, Zahlungen entgegenzunehmen.
 
@@ -2061,7 +2066,7 @@ Der Steuererlass kann insbesondere abgelehnt werden, wenn die steuerpflichtige P
 
 <sup>2</sup> Das Erlassgesuch ist bei der kantonalen Steuerverwaltung (Erlassbehörde) einzureichen. Diese holt die Stellungnahme der Gemeinde ein und entscheidet über das Gesuch.
 
-<sup>3</sup> Die Erlassbehörde tritt nur auf Gesuche ein, die vor Zustellung des Zahlungsbefehls (Art. 38 Abs. 2 SchKG155) eingereicht werden. Die Einreichung eines Erlassgesuches hemmt den Bezug nicht.
+<sup>3</sup> Die Erlassbehörde tritt nur auf Gesuche ein, die vor Zustellung des Zahlungsbefehls (Art. 38 Abs. 2 SchKG[^155]) eingereicht werden. Die Einreichung eines Erlassgesuches hemmt den Bezug nicht.
 
 <sup>4</sup> In Quellensteuerfällen kann nur die steuerpflichtige Person oder deren Vertreter ein Erlassgesuch einreichen.
 
@@ -2204,7 +2209,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 <sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden:
 
 - a) nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-- b) nach einer Umwandlung nach den Artikeln 53-68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)166 durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
+- b) nach einer Umwandlung nach den Artikeln 53-68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^166] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
 - c) nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung (Art. 29 Bst. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
@@ -2225,7 +2230,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 
 <sup>2</sup> Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist eine Strafverfügung erlassen wurde (§ 213 Abs. 1).
 
-<sup>3</sup> Die im Steuerstrafverfahren auferlegten Bussen und Kosten verjähren nach § 140. Stillstand und Unterbrechung richten sich nach § 139 Abs. 2 Bst. b und c sowie Abs. 3 Bst. a–c.
+<sup>3</sup> Die im Steuerstrafverfahren auferlegten Bussen und Kosten verjähren nach § 140. Stillstand und Unterbrechung richten sich nach § 139 Abs. 2 Bst. b und c sowie Abs. 3 Bst. a bis c.
 
 ###### § 210[^168] 5. Strafverfahren – a) Untersuchung und Abschlussverfügung der Steuerbehörden – aa) Zuständigkeit
 
@@ -2445,7 +2450,7 @@ Die Einkommens- und Vermögenssteuern für die Steuerperiode 2001 werden nur nac
 
 <sup>2</sup> Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
 
-3Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grundkapital anderer Gesellschaften, die vor dem 1. Januar 1997 in ihrem Besitze war, auf eine ausländische Konzerngesellschaft, wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an eine konzernfremde Drittperson veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine solche unbesteuerte Reserve besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
+<sup>3</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grundkapital anderer Gesellschaften, die vor dem 1. Januar 1997 in ihrem Besitze war, auf eine ausländische Konzerngesellschaft, wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an eine konzernfremde Drittperson veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine solche unbesteuerte Reserve besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 
 <sup>4</sup> Als ausländische Konzerngesellschaften im Sinne von Abs. 3 gelten solche, die direkt oder indirekt von der steuerpflichtigen Kapitalgesellschaft oder Genossenschaft oder von der gemeinsamen schweizerischen Muttergesellschaft (Zwischen- oder Obergesellschaft) beherrscht werden. Eine Beherrschung wird angenommen, wenn die schweizerische Kapitalgesellschaft oder Genossenschaft über 50 Prozent oder mehr der Stimmrechte der ausländischen Kapitalgesellschaft verfügt.
 
@@ -2561,25 +2566,29 @@ Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2020 zu End
 
 <sup>6</sup> Das Finanzdepartement zahlt den in Abs. 1 aufgeführten Gemeinwesen die Ausgleichsbeträge jährlich in zwei Raten per 31. März und 30. September aus.
 
+###### § 250i[^192] 14. Teilrevision 2020 betreffend Entlastung untere und mittlere Einkommen
+
+Die geänderten Bestimmungen finden erstmals auf die Steuerperiode 2022 Anwendung.
+
 ## D. Änderung bisherigen Rechts
 
-###### § 251[^192] Steuergesetz
+###### § 251[^193] Steuergesetz
 
 § 36 Abs. 2a in der Fassung vom 23. November 2005 findet in der Steuerperiode 2010 zusätzlich Anwendung auf Dividenden aus Genossenschaften. Es gelten die gleichen Voraussetzungen wie für Dividenden aus Kapitalgesellschaften.
 
-###### § 252 – 258[^193]
+###### § 252 – 258[^194]
 
-## E. Referendum, Publikation, Inkrafttreten 194
+## E. Referendum, Publikation, Inkrafttreten[^195]
 
-###### § 259[^195]
+###### § 259[^196]
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2001 in Kraft.[^196] Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2001 in Kraft.[^197] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 19-492 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-43), vom 23. November 2005 (GS 21-40), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61d), vom 24. Oktober 2007 (VRP, GS 21-148b), vom 18. März 2009 (GS 22-61), vom 18. November 2009 (Justizverordnung, GS 22-82p) vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14c), vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (GS 24-8), vom 30. Juni 2016 (KRB über die Förderung und Finanzierung des öffentlichen Verkehrs, GS 24-77b), vom 25. Oktober 2017 (GOG, GS 25-10c), vom 14. März 2018 (PBG, GS 25-23a), vom 22. Mai 2019 (STAF, GS 25-51) und vom 22. Mai 2019 (Nachführung von Bundesrecht, GS 25-52).
+[^1]: GS 19-492 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-43), vom 23. November 2005 (GS 21-40), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61d), vom 24. Oktober 2007 (VRP, GS 21-148b), vom 18. März 2009 (GS 22-61), vom 18. November 2009 (Justizverordnung, GS 22-82p) vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14c), vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (GS 24-8), vom 30. Juni 2016 (KRB über die Förderung und Finanzierung des öffentlichen Verkehrs, GS 24-77b), vom 25. Oktober 2017 (GOG, GS 25-10c), vom 14. März 2018 (PBG, GS 25-23a), vom 22. Mai 2019 (STAF, GS 25-51), vom 22. Mai 2019 (Nachführung von Bundesrecht, GS 25-52) und vom 16. Dezember 2020 (Gegenvorschlag Mittelstandsinitiative, GS 26-39).
 [^2]: Angenommen in der Volksabstimmung vom 24. September 2000 mit 30 569 Ja gegen 6972 Nein (Abl 2000 1529). Die Änderung vom 23. November 2005 wurde in der Volksabstimmung vom 12. Februar 2006 mit 22 251 Ja gegen 10 783 Nein angenommen (Abl 2006 275). Die Änderung vom 18. März 2009 wurde in der Volksabstimmung vom 17. Mai 2009 mit 24 452 Ja gegen 11 595 Nein angenommen (Abl 2009 1140). Die Änderung vom 21. Mai 2014 wurde in der Volksabstimmung vom 28. September 2014 mit 26 921 Ja gegen 18 531 Nein angenommen (Abl 2014 2228).
 [^3]: Abs. 1 Bst. b in der Fassung vom 18. März 2009.
 [^4]: Abs. 2 in der Fassung vom 18. März 2009; Abs. 3 in der Fassung vom 22. Mai 2019.
@@ -2605,7 +2614,7 @@ Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2020 zu End
 [^24]: Neu eingefügt am 18. März 2009.
 [^25]: Neu eingefügt am 21. Mai 2014.
 [^26]: Überschrift und Abs. 1 Bst. e sowie Abs. 3 (neu) in der Fassung vom 18. März 2009; Abs. 1 Bst. c und Abs. 1a in der Fassung vom, Abs. 3 aufgehoben am 22. Mai 2019.
-[^27]: Neu eingefügt am 22. Mai 2019, bisheriger § 29a wird zu § 29b.
+[^27]: Neu eingefügt am 22. Mai 2019, bisheriger § 21a wird zu § 21b.
 [^28]: Neu eingefügt am 18. März 2009 (als § 21a); Überschrift und Abs. 1 Bst. b in der Fassung vom 22. Mai 2019.
 [^29]: Abs. 3 in der Fassung vom 25. September 2013.
 [^30]: Bst. e aufgehoben am 22. Mai 2019, bisheriger Bst. f wird zu Bst. e.
@@ -2619,7 +2628,7 @@ Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2020 zu End
 [^38]: Abs. 1 Bst. d sowie Abs. 3 Bst. a und b in der Fassung vom und Abs. 3 Bst. c neu eingefügt am 23. November 2005; Abs. 1 Bst. a und g sowie Abs. 2 in der Fassung vom 18. März 2009; Abs. 3 Bst. d bis g neu eingefügt am 21. Mai 2014 (Bst. g gültig ab 1. Januar 2016); Abs. 3 Bst. f in der Fassung vom 22. Mai 2019.
 [^39]: SR 161.1.
 [^40]: Bst. b aufgehoben am 21. Mai 2014, Bst. c bis e werden zu Bst. b bis d (gültig ab 1. Januar 2016).
-[^41]: Abs. 1 in der Fassung vom 18. März 2009; Abs. 1 Bst. d, e und f in der Fassung vom 21. Mai 2014 (Bst. d gültig ab 1. Januar 2016).
+[^41]: Abs. 1 in der Fassung vom 18. März 2009; Abs. 1 Bst. d und e in der Fassung vom 21. Mai 2014 (Bst. d gültig ab 1. Januar 2016); Abs. 1 Bst. f in der Fassung vom und Abs. 1a neu eingefügt am 16. Dezember 2020.
 [^42]: Abs. 2a aufgehoben am 18. März 2009; Überschrift und Abs. 1 in der Fassung vom, Abs. 3 aufgehoben am 21. Mai 2014.
 [^43]: Neu eingefügt am 21. Mai 2014.
 [^44]: Abs. 1 in der Fassung vom 22. Mai 2019.
@@ -2676,27 +2685,27 @@ Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2020 zu End
 [^95]: Abs. 1 bis 4 in der Fassung vom und Abs. 5 neu eingefügt am 22. Mai 2019, bisheriger Abs. 4 wird zu Abs. 5.
 [^96]: Aufgehoben am 22. Mai 2019.
 [^97]: Abs. 1 und 2 in der Fassung vom 18. März 2009.
-[^98]: Überschrift, Abs. 1 und 2 in der Fassung vom 22. März 2019.
-[^99]: Abs. 2 in der Fassung vom 22. Mai 2019.
-[^100]: Überschrift und Abs. 1 in der Fassung vom 22. Mai 2019.
-[^101]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 22. Mai 2019.
-[^102]: Ausgehoben am 22. Mai 2019.
-[^103]: Abs. 1 Bst. c in der Fassung vom 21. Mai 2014; Überschrift, Abs. 1 Einleitungssatz und Bst. d, Abs. 2 und 3 in der Fassung vom 22. Mai 2019.
-[^104]: Überschrift, Abs. 1 bis 3 in der Fassung vom 22. Mai 2019.
-[^105]: Neu eingefügt am 22. Mai 2019.
-[^106]: Neu eingefügt am 22. Mai 2019.
+[^98]: Überschrift, Abs. 1 und 2 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^99]: Abs. 2 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^100]: Überschrift und Abs. 1 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^101]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^102]: Aufgehoben am 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^103]: Abs. 1 Bst. c in der Fassung vom 21. Mai 2014; Überschrift, Abs. 1 Einleitungssatz und Bst. d, Abs. 2 und 3 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^104]: Überschrift, Abs. 1 bis 3 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^105]: Neu eingefügt am 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^106]: Neu eingefügt am 22. Mai 2019 (gültig ab 1. Januar 2021).
 [^107]: Gliederungstitel in der Fassung vom 22. Mai 2019.
-[^108]: Abs. 2 neu eingefügt am 22. Mai 2019.
-[^109]: Abs. 2 in der Fassung vom 18. März 2009; Abs. 3 in der Fassung vom 22. Mai 2019.
-[^110]: Abs. 2 in der Fassung vom 21. Mai 2014; Abs. 1 in der Fassung vom 22. Mai 2019.
+[^108]: Abs. 2 neu eingefügt am 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^109]: Abs. 2 in der Fassung vom 18. März 2009; Abs. 3 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^110]: Abs. 2 in der Fassung vom 21. Mai 2014; Abs. 1 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
 [^111]: Neu eingefügt am 21. Mai 2014.
-[^112]: Überschrift und Abs. 1 in der Fassung vom 22. Mai 2019.
-[^113]: Neu eingefügt am 22. Mai 2019.
-[^114]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 22. Mai 2019.
-[^115]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 22. Mai 2019.
+[^112]: Überschrift und Abs. 1 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^113]: Neu eingefügt am 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^114]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^115]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 22. Mai 2019 (gültig ab 1. Januar 2021).
 [^116]: Gliederungstitel in der Fassung vom 22. Mai 2019.
-[^117]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 22. Mai 2019.
-[^118]: Überschrift, Abs. 1 bis 3 in der Fassung vom 22. Mai 2019.
+[^117]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^118]: Überschrift, Abs. 1 bis 3 in der Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
 [^119]: Bst. d in der Fassung vom und Bst. e und f aufgehoben am 23. November 2005.
 [^120]: Abs. 1 Bst. c neu eingefügt am 23. November 2005.
 [^121]: Bst. d in der Fassung vom 18. März 2009.
@@ -2718,9 +2727,9 @@ Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2020 zu End
 [^137]: SR 642.11.
 [^138]: Aufgehoben am 22. Mai 2019.
 [^139]: Abs. 1 in der Fassung vom 18. März 2009.
-[^140]: Abs. 3 neu eingefügt am 22. Mai 2019.
-[^141]: Fassung vom 22. Mai 2019.
-[^142]: Fassung vom 22. Mai 2019.
+[^140]: Abs. 3 neu eingefügt am 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^141]: Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
+[^142]: Fassung vom 22. Mai 2019 (gültig ab 1. Januar 2021).
 [^143]: Fassung vom 21. Mai 2014.
 [^144]: Fassung vom 18. März 2009.
 [^145]: Überschrift in der Fassung vom 18. März 2009.
@@ -2770,8 +2779,9 @@ Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2020 zu End
 [^189]: Neu eingefügt am 22. Mai 2019.
 [^190]: Neu eingefügt am 22. Mai 2019.
 [^191]: Neu eingefügt am 22. Mai 2019.
-[^192]: Fassung vom 18. März 2009.
-[^193]: Aufgehoben am 23. November 2005.
-[^194]: Gliederungstitel in der Fassung vom 17. Dezember 2013.
-[^195]: Abs. 1, 2 und 3 Satz 2 in der Fassung vom 17. Dezember 2013.
-[^196]: Änderungen vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970); vom 23. November 2005, §§ 20, 67, 68 Abs. 1a, 107 Bst. d - f und 108 Abs. 1 Bst. c am 1. März 2006 und die übrigen Bestimmungen am 1. Januar 2007 (Abl 2005 1937 bzw. Abl 2006 275); vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. März 2009 teilweise am 1. Januar 2010 und die §§ 20a, 21 Abs. 3, 30 Abs. 1, 35 Abs. 1 Bst. e, 36 Abs. 3, 39b, 64 Abs. 1 Bst. e, 68 Abs. 1 und 1a, 74 Abs. 1 und 5 Bst. b sowie die Aufhebung von § 36 Abs. 2a am 1. Januar 2011 (Abl 2009 706 und Abl 2009 2934), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1266), vom 30. Juni 2016 am 1. Januar 2017 (Abl 2016 2674), vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498), vom 14. März 2018 am 1. Juli 2018 (Abl 2018 1491), vom 22. Mai 2019 am 1. Januar 2020 (STAF, Abl 2019 1256) und vom 22. Mai 2019 am 1. Januar 2020 (Nachführung von Bundesrecht, Abl 2019 1267) in Kraft getreten.
+[^192]: Neu eingefügt am 16. Dezember 2020.
+[^193]: Fassung vom 18. März 2009.
+[^194]: Aufgehoben am 23. November 2005.
+[^195]: Gliederungstitel in der Fassung vom 17. Dezember 2013.
+[^196]: Abs. 1, 2 und 3 Satz 2 in der Fassung vom 17. Dezember 2013.
+[^197]: Änderungen vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970); vom 23. November 2005, §§ 20, 67, 68 Abs. 1a, 107 Bst. d bis f und 108 Abs. 1 Bst. c am 1. März 2006 und die übrigen Bestimmungen am 1. Januar 2007 (Abl 2005 1937 bzw. Abl 2006 275); vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. März 2009 teilweise am 1. Januar 2010 und die §§ 20a, 21 Abs. 3, 30 Abs. 1, 35 Abs. 1 Bst. e, 36 Abs. 3, 39b, 64 Abs. 1 Bst. e, 68 Abs. 1 und 1a, 74 Abs. 1 und 5 Bst. b sowie die Aufhebung von § 36 Abs. 2a am 1. Januar 2011 (Abl 2009 706 und Abl 2009 2934), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1266), vom 30. Juni 2016 am 1. Januar 2017 (Abl 2016 2674), vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498), vom 14. März 2018 am 1. Juli 2018 (Abl 2018 1491), vom 22. Mai 2019 am 1. Januar 2020 (STAF, Abl 2019 1256), vom 22. Mai 2019 am 1. Januar 2020 (Nachführung von Bundesrecht, Abl 2019 1267) und vom 16. Dezember 2020 am 1. Januar 2022 (Abl 2021 1107) in Kraft getreten.
