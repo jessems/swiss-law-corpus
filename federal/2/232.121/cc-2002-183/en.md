@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinance of 8 March 2002 on the Protection of Designs (Designs Ordinance, DesO)"
 short: "DesO"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20170101/en/xml/fedlex-data-admin-ch-eli-cc-2002-183-20170101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2002-183-20220101-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Protection of Designs
 
 (Designs Ordinance, DesO)
 
-of 8 March 2002 (Status as of 1 January 2017)
+of 8 March 2002 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -34,7 +34,7 @@ ordains:
 
 <sup>1</sup> The Swiss Federal Institute of Intellectual Property (IPI)[^4] is responsible for carrying out the administrative duties stipulated in the DesA[^5] and this Ordinance.
 
-<sup>2</sup> The Federal Customs Administration is responsible for enforcing Articles 46–49 DesA and Articles 37–40 of this Ordinance.
+<sup>2</sup> The Federal Office for Customs and Border Security FOCBS[^6] is responsible for enforcing Articles 46–49 DesA and Articles 37–40 of this Ordinance.
 
 ###### Art. 2 Time limits
 
@@ -44,17 +44,17 @@ If a time limit is calculated in months or years, it shall end in the final mont
 
 <sup>1</sup> Submissions to the IPI must be written in an official Swiss language.
 
-<sup>1bis</sup> The official language chosen by the applicant at the time of filing is the language of the procedure.[^6]
+<sup>1bis</sup> The official language chosen by the applicant at the time of filing is the language of the procedure.[^7]
 
 <sup>2</sup> Where official documents of evidence are not written in an official language, the IPI may request a translation and a certificate confirming its accuracy. If the translation or certificate is not submitted despite being requested, the document of evidence will not be taken into account.
 
-###### Art. 4[^7] Several applicants or owners of a design
+###### Art. 4[^8] Several applicants or owners of a design
 
 <sup>1</sup> Where several persons apply to register a design or hold the right to a design (right holder), they must either designate one of them to whom the IPI may send all communications with effect for all of them, or they must appoint a joint representative.
 
 <sup>2</sup> If neither of these conditions have been met, the IPI shall designate a recipient in accordance with paragraph 1. If one of the other persons objects, the IPI shall request that all parties act in accordance with paragraph 1.
 
-###### Art. 5[^8] Power of attorney
+###### Art. 5[^9] Power of attorney
 
 <sup>1</sup> If an applicant or right holder is represented before the IPI, the IPI may request a written power of attorney.
 
@@ -68,13 +68,13 @@ If a time limit is calculated in months or years, it shall end in the final mont
 
 <sup>3</sup> The application for registration does not have to be signed. The IPI may designate other documents that do not require a signature.
 
-###### Art. 6a[^9] Proof
+###### Art. 6a[^10] Proof
 
 <sup>1</sup> The IPI may request proof where it has reasonable doubt concerning the accuracy of a submission.
 
 <sup>2</sup> The IPI shall disclose the reasons for its doubt, provide an opportunity to respond, and set a time limit for the submission of proof.
 
-###### Art. 7[^10] Electronic communication
+###### Art. 7[^11] Electronic communication
 
 <sup>1</sup> The IPI may authorise electronic communication.
 
@@ -84,7 +84,7 @@ If a time limit is calculated in months or years, it shall end in the final mont
 
 ## Section 1 Registration Procedure
 
-###### Art. 8[^11] Filing
+###### Art. 8[^12] Filing
 
 <sup>1</sup> The official form or a form approved by the IPI must be used for filing the application for registration.
 
@@ -102,15 +102,15 @@ The application for registration shall include:
 - d. a reference number for each filed design;
 - e. at least one representation of each filed design;
 - f. information about the products for which the designs are to be used;
-- g.[^12] the surname, first name and domicile of the persons who created the design.
+- g.[^13] the surname, first name and domicile of the persons who created the design.
 
 <sup>2</sup>
 
 The application for registration must be supplemented, where applicable, with the following:
 
-- a.[^13] the address for service of the applicant in Switzerland;
-- a<sup>bis</sup>.[^14] in the case of two or more applicants, the designation of the recipient in accordance with Article 4 paragraph 1 and their address for service where applicable;
-- a<sup>ter</sup>.[^15] the name and address of the representative, where applicable, and their address for service in Switzerland;
+- a.[^14] the address for service of the applicant in Switzerland;
+- a<sup>bis</sup>.[^15] in the case of two or more applicants, the designation of the recipient in accordance with Article 4 paragraph 1 and their address for service where applicable;
+- a<sup>ter</sup>.[^16] the name and address of the representative, where applicable, and their address for service in Switzerland;
 - b. the declaration of priority in accordance with Article 23 of the DesA;
 - c. the application for deferment of publication in accordance with Article 26 paragraph 1 of the DesA;
 - d. a description of the design in up to 100 words in accordance with Article 19 paragraph 4 of the DesA; the text must be machine-readable.
@@ -129,7 +129,7 @@ The application for registration must be supplemented, where applicable, with th
 
 <sup>1</sup>
 
-The declaration of priority within the meaning of the Paris Convention of 20 March 1883[^16] for the Protection of Industrial Property shall include the following information:
+The declaration of priority within the meaning of the Paris Convention of 20 March 1883[^17] for the Protection of Industrial Property shall include the following information:
 
 - a. the date of the first filing;
 - b. the country in which the first filing was made;
@@ -146,11 +146,11 @@ The right to priority shall lapse where:
 - a. the declaration of priority is not made at the time of filing the design;
 - b. the priority document is not submitted within the time limit set by the IPI.
 
-###### Art. 13[^17] Priority document for Swiss first filings
+###### Art. 13[^18] Priority document for Swiss first filings
 
 The IPI will prepare a priority document for a Swiss first filing on request.
 
-###### Art. 14[^18] Submission date for postal items
+###### Art. 14[^19] Submission date for postal items
 
 For postal items, the submission date is the date on which the item is delivered by Swiss Post to the IPI.
 
@@ -164,7 +164,7 @@ For postal items, the submission date is the date on which the item is delivered
 
 <sup>1</sup> If there are grounds for refusal as defined in Article 4 letters a, d or e of the DesA, the IPI shall set a time limit for the applicant to remedy the deficiency.
 
-<sup>2</sup> If the applicant does not remedy the deficiency within the time limit, the IPI shall refuse the application for registration in its entirety or in part. The IPI may set further time limits in exceptional cases.[^19]
+<sup>2</sup> If the applicant does not remedy the deficiency within the time limit, the IPI shall refuse the application for registration in its entirety or in part. The IPI may set further time limits in exceptional cases.[^20]
 
 ###### Art. 17 Registration fee
 
@@ -176,13 +176,13 @@ The registration fee consists of:
 
 - a. the basic fee;
 - b. the publication fee, where applicable;
-- [tab] c. and d.[^20] ...
+- [tab] c. and d.[^21] ...
 
-<sup>3</sup> ...[^21]
+<sup>3</sup> ...[^22]
 
-<sup>4</sup> If the registration is to be published after expiry of the deferment period, the publication fee must be paid prior to publication.[^22]
+<sup>4</sup> If the registration is to be published after expiry of the deferment period, the publication fee must be paid prior to publication.[^23]
 
-###### Art. 18[^23] Registration and publication
+###### Art. 18[^24] Registration and publication
 
 <sup>1</sup> If there are no grounds for dismissal or refusal and no deferment of publication has been requested, the IPI shall enter the design in the Register and publish the registration.
 
@@ -190,9 +190,9 @@ The registration fee consists of:
 
 ###### Art. 19 Publication after deferment
 
-<sup>1</sup> The IPI may remind the right holder entered in the Register, or their representative, to pay the publication fee prior to the expiry of the deferment period.[^24]
+<sup>1</sup> The IPI may remind the right holder entered in the Register, or their representative, to pay the publication fee prior to the expiry of the deferment period.[^25]
 
-<sup>2</sup> If the publication of a two-dimensional design has been deferred in accordance with Article 26 of the DesA, and a specimen of the design has been submitted in lieu of a representation, the IPI may issue a reminder to the right holder entered in the Register, or to their representative, to submit at least one representation of the design.[^25]
+<sup>2</sup> If the publication of a two-dimensional design has been deferred in accordance with Article 26 of the DesA, and a specimen of the design has been submitted in lieu of a representation, the IPI may issue a reminder to the right holder entered in the Register, or to their representative, to submit at least one representation of the design.[^26]
 
 <sup>3</sup> In the case of multiple applications (Art. 20 DesA), protection may, on request, be renewed for individual designs after expiry of the deferment period.
 
@@ -200,7 +200,7 @@ The registration fee consists of:
 
 ## Section 2 Renewal of Protection
 
-###### Art. 20[^26] Notification of expiry of the period of protection
+###### Art. 20[^27] Notification of expiry of the period of protection
 
 The IPI may remind the right holder entered in the Register, or their representative, about the date of expiry and the possibility of renewal before the expiry of the period of protection. The IPI may also send such notifications abroad.
 
@@ -210,13 +210,13 @@ The IPI may remind the right holder entered in the Register, or their representa
 
 <sup>2</sup> In the case of multiple applications (Art. 20 DesA), renewal of protection may be limited to individual designs. In this case, those designs for which renewal is requested must be clearly specified.
 
-<sup>3</sup> The renewal fee must be paid within the time limits under paragraph 1. If the fee is paid after the expiry of the period of protection, a surcharge must be paid.[^27]
+<sup>3</sup> The renewal fee must be paid within the time limits under paragraph 1. If the fee is paid after the expiry of the period of protection, a surcharge must be paid.[^28]
 
 <sup>4</sup> The renewal takes effect on expiry of the previous period of protection.
 
-<sup>5</sup> The IPI shall provide the right holder with confirmation of the renewal of protection.[^28]
+<sup>5</sup> The IPI shall provide the right holder with confirmation of the renewal of protection.[^29]
 
-###### Art. 21a[^29] Reimbursement of the renewal fee
+###### Art. 21a[^30] Reimbursement of the renewal fee
 
 If an application for renewal has been submitted and it does not result in the renewal of the term of protection, the renewal fee shall be reimbursed.
 
@@ -228,9 +228,9 @@ If an application for renewal has been submitted and it does not result in the r
 
 <sup>1</sup> The IPI shall maintain a dossier in which the stages of the registration procedure and all entries in the Register are recorded.
 
-<sup>2</sup> Official documents of evidence that disclose manufacturing or trade secrets or contain other information that the applicant has a legitimate interest in keeping confidential shall be filed separately on request. This will be noted in the dossier.[^30]
+<sup>2</sup> Official documents of evidence that disclose manufacturing or trade secrets or contain other information that the applicant has a legitimate interest in keeping confidential shall be filed separately on request. This will be noted in the dossier.[^31]
 
-<sup>3</sup> ...[^31]
+<sup>3</sup> ...[^32]
 
 ###### Art. 23 Inspection of the files
 
@@ -248,7 +248,7 @@ Prior to the entry of the design in the Register and during the period of deferm
 
 <sup>4</sup> The IPI shall make a decision regarding the inspection of separately filed official documents of evidence in accordance with Article 22 paragraph 2 following consultation with the right holder.
 
-<sup>5</sup> On request, the files to be inspected shall be issued in the form of copies.[^32]
+<sup>5</sup> On request, the files to be inspected shall be issued in the form of copies.[^33]
 
 ###### Art. 24 Retention of files
 
@@ -256,9 +256,9 @@ Prior to the entry of the design in the Register and during the period of deferm
 
 <sup>2</sup> The IPI shall retain the originals or copies of the files of applications for registration that have been withdrawn or rejected, or which have been dismissed by the IPI, for five years following the withdrawal, rejection or dismissal.
 
-<sup>3</sup> ...[^33]
+<sup>3</sup> ...[^34]
 
-<sup>4</sup> On request, the IPI shall return submitted design specimens to the right holder after expiry of the retention period. The request must be made prior to the expiry of the retention period.[^34]
+<sup>4</sup> On request, the IPI shall return submitted design specimens to the right holder after expiry of the retention period. The request must be made prior to the expiry of the retention period.[^35]
 
 ## Section 2 The Register
 
@@ -272,7 +272,7 @@ The entry of a design in the Register shall include:
 - b. the filing date;
 - c. the surname and first name or the company name as well as the address of the right holder;
 - d. the surname and address of the representative, where applicable;
-- e.[^35] the surname and domicile of the persons who created the design;
+- e.[^36] the surname and domicile of the persons who created the design;
 - f. information about the products for which the designs are to be used;
 - g. a reference number for each filed design;
 - h. the reproductions of the designs;
@@ -294,22 +294,22 @@ The following shall also be entered in the Register:
 - a. the renewal of the term of protection and the date on which the renewal comes into effect;
 - b. the complete or partial cancellation of the registration with the reason for the cancellation;
 - c. the complete or partial transfer of the design right;
-- d.[^36] the grant of a licence or sub-licence with the surname and first name or company name as well as the address of the person to whom the license is granted (licensee), and an indication as to whether it concerns an exclusive licence or a partial licence;
+- d.[^37] the grant of a licence or sub-licence with the surname and first name or company name as well as the address of the person to whom the license is granted (licensee), and an indication as to whether it concerns an exclusive licence or a partial licence;
 - e. the usufruct of the design right and pledging of the design right;
 - f. restrictions on powers of disposal ordered by the courts and compulsory enforcement authorities;
 - g. amendments concerning registered information.
 
 <sup>4</sup> The IPI may enter other information of public interest.
 
-<sup>5</sup> ...[^37]
+<sup>5</sup> ...[^38]
 
 ###### Art. 26 Inspection and extracts from the Register
 
 <sup>1</sup> The entries in the Register, with the exception of entries whose publication has been deferred, are open for anyone to inspect.
 
-<sup>2</sup> The IPI shall issue extracts from the Register.[^38]
+<sup>2</sup> The IPI shall issue extracts from the Register.[^39]
 
-<sup>3</sup> ...[^39]
+<sup>3</sup> ...[^40]
 
 ## Section 3 Amendments to the Design Registration
 
@@ -322,7 +322,7 @@ The following shall also be entered in the Register:
 It shall include:
 
 - a. an express declaration by the former right holder or another satisfactory document showing that the design right is entirely or partially transferred to the acquirer;
-- b*.*[^40] the surname and first name or company name, the address of the person acquiring the design right and, where applicable, their address for service in Switzerland;
+- b*.*[^41] the surname and first name or company name, the address of the person acquiring the design right and, where applicable, their address for service in Switzerland;
 
 ###### Art. 28 Licence
 
@@ -339,15 +339,15 @@ It shall include:
 
 <sup>3</sup> For the registration of a sub-licence, paragraphs 1 and 2 apply by analogy. In addition, it must be proven that the licensee is authorised to grant sub-licences.
 
-<sup>4</sup> If an exclusive licence is entered in the Register, no other licenses that are incompatible with the exclusive license will be entered in the Register for the same design.[^41]
+<sup>4</sup> If an exclusive licence is entered in the Register, no other licenses that are incompatible with the exclusive license will be entered in the Register for the same design.[^42]
 
 ###### Art. 29 Other Register amendments
 
 On the basis of an appropriate declaration by the right holder or another satisfactory document, the IPI shall register:
 
 - a. the usufruct of the design right and pledging of the design right;
-- b.[^42] restrictions on powers of disposal ordered by the courts and compulsory enforcement authorities;
-- g. amendments concerning registered information.
+- b.[^43] restrictions on powers of disposal ordered by the courts and compulsory enforcement authorities;
+- c. amendments concerning registered information.
 
 ###### Art. 30 Cancellation of third party rights
 
@@ -355,21 +355,21 @@ On request, the IPI shall cancel a right registered in favour of a third party i
 
 ###### Art. 31 Rectifications
 
-<sup>1</sup> Incorrect register entries shall be rectified without delay at the request of the right holder.[^43]
+<sup>1</sup> Incorrect register entries shall be rectified without delay at the request of the right holder.[^44]
 
 <sup>2</sup> If the error results from an oversight by the IPI, it shall be rectified *ex officio*.
 
 ###### Art. 32
 
-<sup>1</sup> ...[^44]
+<sup>1</sup> ...[^45]
 
-<sup>2</sup> <sup>−</sup><sup>3</sup> ...[^45]
+<sup>2<sup>−</sup><sup>3</sup></sup> ...[^46]
 
-###### Art. 33[^46]
+###### Art. 33[^47]
 
 ## Section 4 Cancellation of a Design
 
-###### Art. 34[^47]
+###### Art. 34[^48]
 
 <sup>1</sup> The IPI shall cancel a design on its own initiative if, in the event of the deferment of publication, no representations are submitted (Art. 19 para. 3 DesA).
 
@@ -386,61 +386,61 @@ Unless deferment of publication has been requested, the IPI shall publish:
 - a. the registration of the design including the information under Article 25 paragraphs 1 letters a–h and 2;
 - b. the information under Article 25 paragraph 3 and 4 where its publication appears appropriate.
 
-###### Art. 36[^48] Organ of publication
+###### Art. 36[^49] Organ of publication
 
 <sup>1</sup> The IPI shall determine the organ of publication.
 
 <sup>2</sup> On request and subject to a fee, it shall make paper copies of data that has only been published electronically.
 
-# Chapter 5 Assistance provided by the Customs Administration
+# Chapter 5 Assistance provided by the FOCBS
 
-###### Art. 37[^49] Scope
+###### Art. 37[^50] Scope
 
-The assistance provided by the Federal Customs Administration shall extend to the movement of unlawfully manufactured items into or out of the customs territory.
+The assistance provided by the FOCBS shall extend to the movement of unlawfully manufactured items into or out of the customs territory.
 
-###### Art. 38[^50] Application for assistance
+###### Art. 38[^51] Application for assistance
 
 <sup>1</sup> The right holder or the licensee entitled to initiate proceedings (applicant) must submit the application for assistance to the Directorate General of Customs.
 
-<sup>1bis</sup> The Directorate General of Customs shall make a decision on the application no later than 40 days after receipt of the complete documentation.[^51]
+<sup>1bis</sup> The Directorate General of Customs shall make a decision on the application no later than 40 days after receipt of the complete documentation.[^52]
 
 <sup>2</sup> The application is valid for a period of two years unless a shorter period of validity is requested. It may be renewed.
 
 ###### Art. 39 Withholding of items
 
-<sup>1</sup> If the customs office withholds items, it shall retain the items for a fee or shall place them in the custody of a third party at the cost of the applicant.[^52]
+<sup>1</sup> If the customs office withholds items, it shall retain the items for a fee or shall place them in the custody of a third party at the cost of the applicant.[^53]
 
-<sup>2</sup> It shall provide the applicant with the name and address of the declarant, holder or owner, a precise description and the quantity, as well as the sender of the withheld items in Switzerland or abroad.[^53]
+<sup>2</sup> It shall provide the applicant with the name and address of the declarant, holder or owner, a precise description and the quantity, as well as the sender of the withheld items in Switzerland or abroad.[^54]
 
 <sup>3</sup> If it is established prior to the expiry of the time limit under Article 48 paragraph 2 or 3 DesA that the applicant is unable to obtain preliminary measures, the items shall be released immediately.
 
-###### Art. 39a[^54] Samples
+###### Art. 39a[^55] Samples
 
-<sup>1</sup> The applicant may request that the samples are handed over or delivered to them for examination or that the items are inspected. Instead of samples, the Customs Administration may provide the applicant with photographs of the withheld items if this enables the applicant to assess the items.
+<sup>1</sup> The applicant may request that the samples are handed over or delivered to them for examination or that the items are inspected. Instead of samples, the FOCBS may provide the applicant with photographs of the withheld items if this enables the applicant to assess the items.
 
 <sup>2</sup> The request may be submitted together with the application for assistance to the Directorate General of Customs or, while the items are being withheld, directly to the customs office that is withholding the items.
 
-###### Art. 39b[^55] Safeguarding of manufacturing and trade secrets
+###### Art. 39b[^56] Safeguarding of manufacturing and trade secrets
 
-<sup>1</sup> The Customs Administration shall inform the declarant, holder or owner of the items of the possibility of refusing to take samples on presentation of a reasoned request. The Administration shall set a suitable time limit for him or her to submit the request.
+<sup>1</sup> The FOCBS shall inform the declarant, holder or owner of the items of the possibility of refusing to take samples on presentation of a reasoned request. The Administration shall set a suitable time limit for him or her to submit the request.
 
-<sup>2</sup> If the Customs Administration permits the applicant to inspect the withheld items, it shall take appropriate consideration of the interests of the applicant and the declarant, holder or owner when determining the date of inspection.
+<sup>2</sup> If the FOCBS permits the applicant to inspect the withheld items, it shall take appropriate consideration of the interests of the applicant and the declarant, holder or owner when determining the date of inspection.
 
-###### Art. 39c[^56] Safekeeping of evidence in the event of destruction of items
+###### Art. 39c[^57] Safekeeping of evidence in the event of destruction of items
 
-<sup>1</sup> The Customs Administration shall keep the samples collected for a period of one year starting from the date of notification of the declarant, holder or owner in accordance with Article 48 paragraph 1 DesA. After this time limit expires, the Customs Administration shall request the declarant, holder or owner to take possession of the samples or bear the costs of their continued safekeeping. If the declarant, holder or owner is not willing to do so or does not respond to this request within 30 days, the Customs Administration shall destroy the samples.
+<sup>1</sup> The FOCBS shall keep the samples collected for a period of one year starting from the date of notification of the declarant, holder or owner in accordance with Article 48 paragraph 1 DesA. After this time limit expires, the FOCBS shall request the declarant, holder or owner to take possession of the samples or bear the costs of their continued safekeeping. If the declarant, holder or owner is not willing to do so or does not respond to this request within 30 days, the FOCBS shall destroy the samples.
 
-<sup>2</sup> Instead of collecting samples, the Customs Administration may take photographs of the destroyed items, provided this serves the purpose of preserving evidence.
+<sup>2</sup> Instead of collecting samples, the FOCBS may take photographs of the destroyed items, provided this serves the purpose of preserving evidence.
 
-###### Art. 40[^57] Fees
+###### Art. 40[^58] Fees
 
-The fees for assistance provided by the Customs Administration are governed by the Ordinance of 4 April 2007[^58] on Federal Customs Administration Charges.
+The fees for assistance provided by the FOCBS are governed by the Ordinance of 4 April 2007[^59] on FOCBS Charges.
 
 # Chapter 6 Final Provisions
 
 ###### Art. 41 Repeal of current law
 
-The Ordinance of 27 July 1900[^59] on Industrial Designs and Models is repealed.
+The Ordinance of 27 July 1900[^60] on Industrial Designs and Models is repealed.
 
 ###### Art. 42 Amendment of current law
 
@@ -450,7 +450,7 @@ The amendment of the current law is regulated in the Annex.
 
 Time limits set by the IPI that are running on the day this Ordinance comes into force shall remain unchanged.
 
-###### Art. 43a[^60]
+###### Art. 43a[^61]
 
 ###### Art. 44 Commencement
 
@@ -464,66 +464,67 @@ Annex
 
 The legislation below is amended as follows:
 
-...[^61]
+...[^62]
 
 [^1]: SR 232.12
 [^2]: SR 172.010.31
 [^3]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^4]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). This amendment has been made throughout the text.
 [^5]: Expression in accordance with No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833). This amendment has been made throughout the text.
-[^6]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^7]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^6]: The name of this administrative unit was amended on 1 Jan. 2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This amendment has been made throughout the text.
+[^7]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^8]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^9]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^10]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5023).
-[^11]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^9]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^10]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^11]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5023).
 [^12]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^13]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011 (AS 2011 2245).
-[^14]: Inserted by No I of the O of 11 May 2011 (AS 2011 2245). Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^15]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^16]: SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
-[^17]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
-[^18]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^13]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^14]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011 (AS 2011 2245).
+[^15]: Inserted by No I of the O of 11 May 2011 (AS 2011 2245). Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^16]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^17]: SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
+[^18]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
 [^19]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^20]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
+[^20]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^21]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
-[^22]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
-[^23]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^24]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
+[^22]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
+[^23]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
+[^24]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^25]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
 [^26]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
-[^27]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^27]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
 [^28]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^29]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^30]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
-[^31]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
-[^32]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^33]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
-[^34]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^29]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^30]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^31]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
+[^32]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
+[^33]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^34]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
 [^35]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^36]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^37]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
-[^38]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^39]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
-[^40]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011(AS 2011 2245).
-[^41]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^42]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^37]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^38]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
+[^39]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^40]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
+[^41]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011(AS 2011 2245).
+[^42]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^43]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^44]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
-[^45]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
+[^44]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^45]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
 [^46]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
-[^47]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^48]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5023).
-[^49]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
+[^47]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
+[^48]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^49]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5023).
 [^50]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
-[^51]: Inserted by No I 4 of the O of 6 June 2014 on Official Processing Times for Matters within the Jurisdiction of the Federal Customs Administration, in force since 1 Sept. 2014 (AS 2014 2051).
-[^52]: Amended by Annex 4 No 4 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^53]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
-[^54]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
+[^51]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
+[^52]: Inserted by No I 4 of the O of 6 June 2014 on Official Processing Times for Matters within the Jurisdiction of the Federal Customs Administration, in force since 1 Sept. 2014 (AS 2014 2051).
+[^53]: Amended by Annex 4 No 4 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^54]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
 [^55]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
 [^56]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
-[^57]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
-[^58]: SR 631.035
-[^59]: [BS 2 881; AS 1956 806,1962 460, 1968 603, 1972 2447, 1977 1994, 1978 20, 1995 1789 5161]
-[^60]: Inserted by No I of the O of 18 Oct. 2006 (AS 2006 4481). Repealed by No I of the O of 14 March 2008, with effect from 1 July 2008 (AS 2008 1895).
-[^61]: The amendments can be consulted under AS 2002 1122.
+[^57]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
+[^58]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2549).
+[^59]: SR 631.035
+[^60]: [BS 2 881; AS 1956 806;1962 460; 1968 603; 1972 2447; 1977 1994; 1978 20; 1995 1789, 5161]
+[^61]: Inserted by No I of the O of 18 Oct. 2006 (AS 2006 4481). Repealed by No I of the O of 14 March 2008, with effect from 1 July 2008 (AS 2008 1895).
+[^62]: The amendments can be consulted under AS 2002 1122.
