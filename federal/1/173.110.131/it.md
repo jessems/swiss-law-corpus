@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Regolamento del 20 novembre 2006 del Tribunale federale (RTF)"
 short: "RTF"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2006-834-20210701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-834-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>del Tribunale federale
 
 (RTF)
 
-del 20 novembre 2006 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 20 novembre 2006 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Tribunale federale,
 
@@ -648,11 +648,12 @@ La Commissione di ricorso decide sulle controversie previste dalle seguenti norm
 - a.[^49] articolo 10 capoverso 2 secondo periodo del regolamento del 31 marzo 2006[^50] sulle tasse amministrative del Tribunale federale; essa decide anche sulle controversie concernenti altre decisioni del segretariato generale in materia di riscossione delle spese;
 - b. articolo 28 LTF e articolo 64 di questo regolamento concernenti il principio della trasparenza nell’amministrazione;
 - c. articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 1997[^51] relativa all’applicazione della legge sull’archiviazione;
-- d. articolo 15[^52] delle direttive del 6 novembre 2006[^53] concernenti la cronaca giudiziaria presso il Tribunale federale.
+- d. articolo 15[^52] delle direttive del 6 novembre 2006[^53] concernenti la cronaca giudiziaria presso il Tribunale federale;
+- e.[^54] articolo 52 capoverso 4 della legge federale del 21 giugno 2019[^55] sugli appalti pubblici.
 
 ###### Art. 56 Procedura (art. 13 LTF)
 
-La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 1968[^54] sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
+La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 1968[^56] sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
 
 # Titolo 4: Informazione
 
@@ -712,7 +713,7 @@ L’incaricato della comunicazione e dei contatti con i media consiglia e coadiu
 
 ###### Art. 64 Principio di trasparenza (art. 28 LTF)
 
-<sup>1</sup> Il servizio competente per l’emanazione di un documento ufficiale amministrativo può garantire l’accesso al medesimo conformemente alla legge del 17 dicembre 2004[^55] sulla trasparenza.
+<sup>1</sup> Il servizio competente per l’emanazione di un documento ufficiale amministrativo può garantire l’accesso al medesimo conformemente alla legge del 17 dicembre 2004[^57] sulla trasparenza.
 
 <sup>2</sup> Di regola viene risposto oralmente a domande orali e per iscritto a domande scritte.
 
@@ -720,13 +721,13 @@ L’incaricato della comunicazione e dei contatti con i media consiglia e coadiu
 
 <sup>4</sup> Non ha luogo alcuna procedura di conciliazione.
 
-<sup>5</sup> Il segretariato generale prende posizione sulle domande scritte tramite una decisione impugnabile ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^56] sulla procedura amministrativa.
+<sup>5</sup> Il segretariato generale prende posizione sulle domande scritte tramite una decisione impugnabile ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^58] sulla procedura amministrativa.
 
 <sup>6</sup> Autorità di ricorso è la Commissione di ricorso del Tribunale federale. La sua decisione è definitiva.
 
-<sup>7</sup> Consulente e responsabile per l’esecuzione della legge 17 dicembre 2004 sulla trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 2006[^57] sulla trasparenza è la persona incaricata della protezione dei dati del Tribunale federale. È pure di sua competenza la redazione del rapporto.
+<sup>7</sup> Consulente e responsabile per l’esecuzione della legge 17 dicembre 2004 sulla trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 2006[^59] sulla trasparenza è la persona incaricata della protezione dei dati del Tribunale federale. È pure di sua competenza la redazione del rapporto.
 
-<sup>8</sup> La riscossione degli emolumenti è retta dal regolamento del 31 marzo 2006[^58] sulle tasse amministrative del Tribunale federale. Nella misura in cui quest’ultima non preveda alcuna disposizione, gli emolumenti vengono fissati secondo la tariffa degli emolumenti nell’allegato 1 dell’ordinanza 24 maggio 2006 sulla trasparenza.
+<sup>8</sup> La riscossione degli emolumenti è retta dal regolamento del 31 marzo 2006[^60] sulle tasse amministrative del Tribunale federale. Nella misura in cui quest’ultima non preveda alcuna disposizione, gli emolumenti vengono fissati secondo la tariffa degli emolumenti nell’allegato 1 dell’ordinanza 24 maggio 2006 sulla trasparenza.
 
 <sup>9</sup> Per il resto si applica per analogia l’ordinanza 24 maggio 2006 sulla trasparenza.
 
@@ -736,10 +737,10 @@ L’incaricato della comunicazione e dei contatti con i media consiglia e coadiu
 
 I seguenti regolamenti sono abrogati:
 
-- 1. Regolamento del 14 dicembre 1978[^59] del Tribunale federale;
-- 2. Regolamento del 16 novembre 1999[^60] del Tribunale federale delle assicurazioni;
-- 3. Regolamento del 22 febbraio 1993[^61] delle attività accessorie dei membri del Tribunale federale;
-- 4. Regolamento del 16 marzo 1993[^62] delle attività accessorie dei membri del Tribunale federale delle assicurazioni.
+- 1. Regolamento del 14 dicembre 1978[^61] del Tribunale federale;
+- 2. Regolamento del 16 novembre 1999[^62] del Tribunale federale delle assicurazioni;
+- 3. Regolamento del 22 febbraio 1993[^63] delle attività accessorie dei membri del Tribunale federale;
+- 4. Regolamento del 16 marzo 1993[^64] delle attività accessorie dei membri del Tribunale federale delle assicurazioni.
 
 ###### Art. 66 Disposizioni transitorie
 
@@ -802,14 +803,16 @@ Questo regolamento entra in vigore il 1° gennaio 2007.
 [^49]: Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2461).
 [^50]: RS 173.110.210.2
 [^51]: RS 152.21
-[^52]: Il rimando è stata adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+[^52]: Il rimando è stata adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RO 2004 4937).
 [^53]: RS 173.110.133
-[^54]: RS 172.021
-[^55]: RS 152.3
+[^54]: Introdotta dal n. I del R del TF del 26 ago. 2021, in vigore dal 1° gen. 2022 (RU 2021 799).
+[^55]: RS 172.056.1
 [^56]: RS 172.021
-[^57]: RS 152.31
-[^58]: RS 173.110.210.2
-[^59]: [RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1, 2004 2343, 2005 483]
-[^60]: [RU 1999 3019, 2001 965 3287 art. 13]
-[^61]: [RU 1993 1352]
-[^62]: [RU 1993 1355]
+[^57]: RS 152.3
+[^58]: RS 172.021
+[^59]: RS 152.31
+[^60]: RS 173.110.210.2
+[^61]: [RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1, 2004 2343, 2005 483]
+[^62]: [RU 1999 3019, 2001 965 3287 art. 13]
+[^63]: [RU 1993 1352]
+[^64]: [RU 1993 1355]

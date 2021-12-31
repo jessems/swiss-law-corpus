@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Règlement du 20 novembre 2006 du Tribunal fédéral (RTF)"
 short: "RTF"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-834-20210701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-834-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>du Tribunal fédéral
 
 (RTF)
 
-du 20 novembre 2006 (Etat le 1<sup>er</sup> juillet 2021)
+du 20 novembre 2006 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Tribunal fédéral,
 
@@ -648,11 +648,12 @@ La Commission de recours statue sur les litiges prévus aux dispositions suivant
 - a.[^51] art. 10, al. 2, 2<sup>e</sup> phrase du règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral[^52] et contre les autres décisions du Secrétariat général en matière de recouvrement.
 - b. art. 28 LTF et art. 64 du présent règlement relatif à la transparence dans l’administration;
 - c. art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant application de la loi fédérale sur l’archivage[^53];
-- d. art. 15[^54] des directives du 6 novembre 2006 concernant la chronique de l’activité judiciaire du Tribunal fédéral[^55].
+- d. art. 15[^54] des directives du 6 novembre 2006 concernant la chronique de l’activité judiciaire du Tribunal fédéral[^55];
+- e.[^56] art. 52, al. 4, de la loi fédérale du 21 juin 2019 sur les marchés publics[^57].
 
 ###### Art. 56 Procédure (art. 13 LTF)
 
-La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^56] (art. 1, al. 2, let. b, et 44 ss).
+La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^58] (art. 1, al. 2, let. b, et 44 ss).
 
 # Titre 4 Information
 
@@ -712,7 +713,7 @@ La personne chargée de la communication et des relations avec les médias conse
 
 ###### Art. 64 Principe de la transparence (art. 28 LTF)
 
-<sup>1</sup> Le service compétent pour établir un document officiel administratif peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^57].
+<sup>1</sup> Le service compétent pour établir un document officiel administratif peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^59].
 
 <sup>2</sup> En règle générale, il est répondu oralement aux demandes orales et par écrit aux demandes écrites.
 
@@ -720,13 +721,13 @@ La personne chargée de la communication et des relations avec les médias conse
 
 <sup>4</sup> Il n’y a pas de procédure de conciliation.
 
-<sup>5</sup> Le secrétariat général se prononce sur une demande écrite par une décision soumise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^58].
+<sup>5</sup> Le secrétariat général se prononce sur une demande écrite par une décision soumise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^60].
 
 <sup>6</sup> L’autorité de recours est la Commission de recours du Tribunal fédéral. Sa décision est définitive.
 
-<sup>7</sup> Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^59] est la personne chargée de la protection des données du Tribunal fédéral. Elle est également compétente pour la rédaction du rapport.
+<sup>7</sup> Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^61] est la personne chargée de la protection des données du Tribunal fédéral. Elle est également compétente pour la rédaction du rapport.
 
-<sup>8</sup> Les émoluments sont fixés conformément au règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral [^60]. Lorsque celui-ci ne contient pas de dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de l’annexe 1 de l’ordonnance sur la transparence.
+<sup>8</sup> Les émoluments sont fixés conformément au règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral [^62]. Lorsque celui-ci ne contient pas de dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de l’annexe 1 de l’ordonnance sur la transparence.
 
 <sup>9</sup> Pour le surplus, l’ordonnance du 24 mai 2006 sur la transparence est applicable par analogie.
 
@@ -736,10 +737,10 @@ La personne chargée de la communication et des relations avec les médias conse
 
 Les règlements suivants sont abrogés:
 
-- 1. Règlement du 14 décembre 1978 du Tribunal fédéral[^61];
-- 2. Règlement du 16 novembre 1999 du Tribunal fédéral des assurances[^62];
-- 3. Règlement du 22 février 1993 sur les activités accessoires des membres du Tribunal fédéral[^63];
-- 4. Règlement du 16 mars 1993 sur les activités accessoires des membres du Tribunal fédéral des assurances[^64]<sup>.</sup>
+- 1. Règlement du 14 décembre 1978 du Tribunal fédéral[^63];
+- 2. Règlement du 16 novembre 1999 du Tribunal fédéral des assurances[^64];
+- 3. Règlement du 22 février 1993 sur les activités accessoires des membres du Tribunal fédéral[^65];
+- 4. Règlement du 16 mars 1993 sur les activités accessoires des membres du Tribunal fédéral des assurances[^66]<sup>.</sup>
 
 ###### Art. 66 Dispositions transitoires
 
@@ -806,12 +807,14 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2007.
 [^53]: RS 152.21
 [^54]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^55]: RS 173.110.133
-[^56]: RS 172.021
-[^57]: RS 152.3
+[^56]: Introduite par le ch. I de l’O du TF du 26 août 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 799).
+[^57]: RS 172.056.1
 [^58]: RS 172.021
-[^59]: RS 152.31
-[^60]: RS 173.110.210.2
-[^61]: [RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1, 2004 2343, 2005 483, 2006 2343]
-[^62]: [RO 1999 3019, 2001 965 3287 art. 13]
-[^63]: [RO 1993 1352]
-[^64]: [RO 1993 1355]
+[^59]: RS 152.3
+[^60]: RS 172.021
+[^61]: RS 152.31
+[^62]: RS 173.110.210.2
+[^63]: [RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1, 2004 2343, 2005 483, 2006 2343]
+[^64]: [RO 1999 3019, 2001 965 3287 art. 13]
+[^65]: [RO 1993 1352]
+[^66]: [RO 1993 1355]
