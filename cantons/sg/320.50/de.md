@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.50"
 title: "Statut der Psychiatrieverbunde"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.50/versions/2137/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.50/versions/2973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17052"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut<br>der Psychiatrieverbunde
 
 (SPV)
 
-vom 13.01.2012 (Stand 01.06.2016)
+vom 13.01.2012 (Stand 01.01.2022)
 
 Der Verwaltungsrat der Psychiatrieverbunde
 
@@ -32,7 +32,7 @@ als Statut:[^2]
 <sup>1</sup> Nach dem Gesetz über die Psychiatrieverbunde vom 1. Dezember 2010 bestehen zwei selbständige öffentlich-rechtliche Anstalten:
 
 - a) Die St.Gallischen Kantonalen Psychiatrischen Dienste – Sektor Nord mit Sitz in Wil mit den Betriebsstätten Klinik Wil, Psychiatrisches Zentrum St.Gallen, Psychiatrisches Zentrum Rorschach, Psychiatrisches Zentrum Wattwil, Pflegeheim Eggfeld;
-- b) Die St.Gallischen Psychiatrie-Dienste Süd mit Sitz in Pfäfers mit den Betriebsstätten Klinik St.Pirminsberg in Pfäfers, Psychiatrie-Zentrum Rheintal in Heerbrugg, Psychiatrie-Zentrum Werdenberg-Sarganserland in Trübbach, Psychiatrie-Zentrum Linthgebiet in Uznach und Rapperswil-Jona.
+- b)\* Die St.Gallischen Psychiatrie-Dienste Süd mit Sitz in Pfäfers mit den Betriebsstätten Klinik St.Pirminsberg in Pfäfers, Psychiatrie-Zentrum Rheintal in Heerbrugg, Psychiatrie-Zentrum Werdenberg-Sarganserland in Sargans, Psychiatrie-Zentrum Linthgebiet in Uznach und Rapperswil-Jona.
 
 ###### Art. 2 Geltungsbereich
 
@@ -356,6 +356,7 @@ nGS 47–46
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–46 | 13.01.2012 | 01.01.2012 |
+| Art. 1, Abs. 1, b) | geändert | 2020-035 | 08.05.2020 | 01.01.2022 |
 | Art. 2b | eingefügt | 2016-079 | 20.05.2016 | 01.06.2016 |
 | Gliederungstitel 2. 1. | geändert | 2016-079 | 20.05.2016 | 01.06.2016 |
 | Art. 3, Abs. 2, a<sup>bis</sup>) | eingefügt | 2016-079 | 20.05.2016 | 01.06.2016 |
@@ -466,6 +467,7 @@ nGS 47–46
 | 20.05.2016 | 01.06.2016 | Art. 30 | aufgehoben | 2016-079 |
 | 20.05.2016 | 01.06.2016 | Art. 30a | eingefügt | 2016-079 |
 | 20.05.2016 | 01.06.2016 | Art. 31 | aufgehoben | 2016-079 |
+| 08.05.2020 | 01.01.2022 | Art. 1, Abs. 1, b) | geändert | 2020-035 |
 
 [^1]: sGS 320.5.
 [^2]: Abgekürzt SPV. Von der Regierung genehmigt am 31. Januar 2012; in Vollzug ab 1. Januar 2012.
