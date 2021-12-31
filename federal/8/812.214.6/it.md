@@ -4,18 +4,18 @@ sr: "812.214.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/594"
 title: "Ordinanza del 21 settembre 2018 sulla tassa di sorveglianza all'Istituto svizzero per gli agenti terapeutici (Ordinanza sulla tassa di sorveglianza per gli agenti terapeutici)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/594/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-594-20190101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/594/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-594-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 812.214.6
 
-Ordinanza<br>sulla tassa di sorveglianza all’Istituto svizzero <br>per gli agenti terapeutici
+Ordinanza <br>sulla tassa di sorveglianza all’Istituto svizzero per gli agenti terapeutici
 
 (Ordinanza sulla tassa di sorveglianza per gli agenti terapeutici)
 
-del 21 settembre 2018 (Stato 1° gennaio 2019)
+del 21 settembre 2018 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -29,7 +29,7 @@ ordina:
 
 <sup>2</sup> La tassa è calcolata sulla base del prezzo di fabbrica dei medicamenti e degli espianti standardizzati omologati in Svizzera.
 
-<sup>3</sup> L’aliquota della tassa è pari all’8 per mille del prezzo di fabbrica per la consegna.
+<sup>3</sup> L’aliquota della tassa è pari al 6,5 per mille del prezzo di fabbrica per la consegna.[^2]
 
 ###### Art. 2 Destinazione d’uso
 
@@ -92,3 +92,4 @@ La tassa è esigibile:
 La presente ordinanza entra in vigore il 1° gennaio 2019.
 
 [^1]: RS 812.21
+[^2]: Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 598).

@@ -4,18 +4,18 @@ sr: "812.214.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/594"
 title: "Ordonnance du 21 septembre 2018 sur la taxe de surveillance versée à l'Institut suisse des produits thérapeutiques (Ordonnance sur la taxe de surveillance des produits thérapeutiques)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/594/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-594-20190101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/594/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-594-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
-812.214.6812.214.6
+812.214.6
 
-Ordonnance<br>sur la taxe de surveillance versée à l’Institut suisse<br>des produits thérapeutiques
+Ordonnance <br>sur la taxe de surveillance versée à l’Institut suisse des produits thérapeutiques
 
 (Ordonnance sur la taxe de surveillance des produits thérapeutiques)
 
-du 21 septembre 2018 (Etat le 1<sup>er</sup> janvier 2019)
+du 21 septembre 2018 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -29,7 +29,7 @@ arrête:
 
 <sup>2</sup> La taxe se calcule selon le prix de fabrique des médicaments et transplants standardisés autorisés en Suisse.
 
-<sup>3</sup> Le taux de la taxe est de 8 ‰ du prix de fabrique.
+<sup>3</sup> Le taux de la taxe est de 6,5 ‰ du prix de fabrique.[^2]
 
 ###### Art. 2 Affectation
 
@@ -66,7 +66,7 @@ Est assujetti à la taxe tout titulaire d’une autorisation de mise sur le marc
 
 <sup>3</sup> Les paiements par acomptes peuvent aussi être prélevés sur la base du chiffre d’affaires de l’année en cours pour autant que le titulaire de l’autorisation de mise sur le marché communique son chiffre d’affaires chaque trimestre.
 
-###### Art. 6 Echéance
+###### Art. 6 Échéance
 
 <sup>1</sup>
 
@@ -92,3 +92,4 @@ La taxe est due:
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 
 [^1]: RS 812.21
+[^2]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 598).
