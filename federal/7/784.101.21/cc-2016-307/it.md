@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210901-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 1° settembre 2021)
+del 26 maggio 2016 (Stato 1° gennaio 2022)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -146,20 +146,20 @@ Allegato 2
 | RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 21 |
 | RIR0301 | Ponti radio punto a multipunto | 11 |
 | RIR0302 | Ponti radio punto a punto | 27 |
-| RIR0501 | Telefonia digitale cellulare | 17 |
+| RIR0501 | Telefonia digitale cellulare | 18 |
 | RIR0503 | Telefoni senza filo | 9 |
 | RIR0504 | Impianti di radiocomunicazione del servizio di emergenza | 11 |
 | RIR0506 | Impianti di ricerca di persona (pager) | 9 |
 | RIR0507 | Impianti di radiocomunicazione PMR/PAMR | 18 |
 | RIR0510 | Sistemi intelligenti di trasporto (ITS) | 7 |
-| RIR0601 | Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare | 9 |
+| RIR0601 | Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare | 10 |
 | RIR0603 | Comunicazione marittima | 9 |
 | RIR0604 | Radionavigazione marittima | 11 |
 | RIR0702 | Sonde meteorologiche | 7 |
 | RIR0703 | Radar meteorologici | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Stazioni terrestri fisse di comunicazioni via satellite (FSS) | 15 |
-| RIR0808 | Stazioni terrestri mobili di comunicazioni via satellite (MSS) | 16 |
+| RIR0806 | Stazioni terrestri fisse di comunicazioni via satellite (FSS) | 16 |
+| RIR0808 | Stazioni terrestri mobili di comunicazioni via satellite (MSS) | 17 |
 | RIR0809 | Sistemi di navigazione satellitare (RNSS) | 4 |
 | RIR1001 | Sistemi d’allarme | 12 |
 | RIR1002 | Applicazioni ferroviarie | 11 |
@@ -198,8 +198,8 @@ Allegato 4
 
 ## 1 Domanda di omologazione
 
-- 1.1 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo[^17], corredato della documentazione tecnica di cui all’articolo 14 OIT.
-- 1.2 Le relazioni sulle prove effettuate (art. 14 cpv. 4 lett. h OIT) vanno allestite da un laboratorio di prova riconosciuto conformemente all’articolo 17 OIT.
+- 1.1 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo[^17], corredato dei documenti e informazioni necessari all’omologazione.
+- 1.2 Le relazioni sulle prove effettuate (art. 14 cpv. 4 lett. h OIT) circa i requisiti in materia di compatibilità elettromagnetica e di utilizzazione dello spettro delle frequenze (art. 26 cpv. 3 OIT) devono essere allestite da un laboratorio di prova riconosciuto conformemente all’articolo 17 OIT.
 - 1.3 Se il richiedente vuole basarsi su una relazione sulle prove effettuate o un certificato d’omologazione allestiti da terzi, deve provare che il suo impianto di telecomunicazione corrisponde in tutti i punti all’impianto originariamente sottoposto a prova o omologato.
 
 ## 2 Omologazione
@@ -237,9 +237,9 @@ Allegato 5
 | N. | Titolo del documento | Edizione |
 |---|---|---|
 | PTA 5.1 (art. 6) | Prescrizioni tecniche e amministrative concernenti gli impianti terminali di telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti in linea (CPL) | 5 |
-| PTA 5.2 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti fissi che provocano interferenze | 3 |
-| PTA 5.3 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti mobili che provocano interferenze | 3 |
-| PTA 5.4 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti di localizzazione, di sorveglianza e di comunicazione | 2 |
+| PTA 5.2 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti fissi che provocano interferenze | 4 |
+| PTA 5.3 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti mobili che provocano interferenze | 4 |
+| PTA 5.4 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti di localizzazione, di sorveglianza e di comunicazione | 3 |
 
 Allegato 6
 
