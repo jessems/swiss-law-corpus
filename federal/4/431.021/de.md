@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Registerharmonisierungsverordnung vom 21. November 2007 (RHV)"
 short: "RHV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2007-868-20170101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-868-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Registerharmonisierungsverordnung
 
 (RHV)
 
-vom 21. November 2007 (Stand am 1. Januar 2017)
+vom 21. November 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -38,14 +38,14 @@ Diese Verordnung regelt im Rahmen der Registerharmonisierung:
 
 <sup>2</sup> Sie regelt überdies die zentrale Informatik- und Kommunikationsplattform des Bundes (Sedex).
 
-<sup>3</sup> Sie enthält ergänzende Bestimmungen über die AHV-Versichertennummer.
+<sup>3</sup> Sie enthält ergänzende Bestimmungen über die AHV-Nummer[^2].
 
 ###### Art. 2 Begriffe
 
 In dieser Verordnung bedeuten:
 
-- a.[^2] *Privathaushalt:*Gesamtheit der Personen, die in derselben Wohnung in demselben Gebäude wohnen;
-- a<sup>bis</sup>.[^3]
+- a.[^3] *Privathaushalt:*Gesamtheit der Personen, die in derselben Wohnung in demselben Gebäude wohnen;
+- a<sup>bis</sup>.[^4]
   *Kollektivhaushalte:*
   - 1. Alters- und Pflegeheime,
   - 2. Wohn- und Erziehungsheime für Kinder und Jugendliche,
@@ -96,7 +96,7 @@ Die für die Register nach Artikel 2 RHG zuständigen Stellen (registerführende
 
 <sup>2</sup> Das BFS kann die Qualität der gelieferten Daten kontrollieren. Bei unvollständiger oder fehlerhafter Datenlieferung kann es eine erneute Lieferung auf den gleichen Stichtag verlangen; es bestimmt die erneut zu liefernden Daten und den Liefertermin.
 
-<sup>3</sup> Inhalt und Periodizität der Datenlieferungen richten sich nach der Verordnung vom 30. Juni 1993[^4] über die Durchführung von statistischen Erhebungen des Bundes.
+<sup>3</sup> Inhalt und Periodizität der Datenlieferungen richten sich nach der Verordnung vom 30. Juni 1993[^5] über die Durchführung von statistischen Erhebungen des Bundes.
 
 ###### Art. 8 Datenlieferung der kantonalen Register an das BFS
 
@@ -178,7 +178,7 @@ Der Validierungsservice kontrolliert:
 
 <sup>1</sup> Werden Daten zu weiteren behördlichen Zwecken über Sedex übermittelt, so erfolgt die Datenübermittlung nach den Richtlinien des BFS.
 
-<sup>2</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^5] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>2</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^6] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 ###### Art. 16 Datenschutz
 
@@ -196,21 +196,21 @@ Das Bundesamt für Informatik und Telekommunikation erteilt für jede dieser Ste
 
 - a. zur Überprüfung ihrer elektronischen Signatur;
 - b. zu ihrer Authentifizierung;
-- c. zur Verschlüsselung von für sie bestimmten elektronischen Daten.[^6]
+- c. zur Verschlüsselung von für sie bestimmten elektronischen Daten.[^7]
 
-<sup>4</sup> …[^7]
+<sup>4</sup> …[^8]
 
-# 5. Abschnitt: AHV-Versichertennummer
+# 5. Abschnitt: AHV-Nummer
 
-###### Art. 18 Meldung der systematischen Verwendung <br>der AHV-Versichertennummer an die ZAS
+###### Art. 18 Meldung der systematischen Verwendung <br>der AHV-Nummer an die ZAS
 
-Die Amtsstelle nach Artikel 9 RHG meldet der Zentralen Ausgleichsstelle der AHV (ZAS) die systematische Verwendung der AHV-Versichertennummer nach Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^8] über die Alters- und Hinterlassenenversicherung (AHVV) für alle im Kanton registerführenden Stellen nach Artikel 2 Absatz 2 RHG als Sammelmeldung.
+Die Amtsstelle nach Artikel 9 RHG meldet der Zentralen Ausgleichsstelle der AHV (ZAS) die systematische Verwendung der AHV-Nummer nach Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^9] über die Alters- und Hinterlassenenversicherung (AHVV) für alle im Kanton registerführenden Stellen nach Artikel 2 Absatz 2 RHG als Sammelmeldung.
 
 ###### Art. 19 Aufdatierung der Register im Kanton
 
-<sup>1</sup> Die Amtsstelle nach Artikel 9 RHG stellt sicher, dass alle im Kanton registerführenden Stellen nach Artikel 2 Absatz 2 RHG die erstmalige und umfassende Zuweisung und Bekanntgabe der AHV-Versichertennummer verlangen.
+<sup>1</sup> Die Amtsstelle nach Artikel 9 RHG stellt sicher, dass alle im Kanton registerführenden Stellen nach Artikel 2 Absatz 2 RHG die erstmalige und umfassende Zuweisung und Bekanntgabe der AHV-Nummer verlangen.
 
-<sup>2</sup> Das Verfahren für die Zuweisung und Bekanntgabe der Nummer richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup>AHVV[^9].
+<sup>2</sup> Das Verfahren für die Zuweisung und Bekanntgabe der Nummer richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup>AHVV[^10].
 
 <sup>3</sup> Das BFS koordiniert die Zuweisung und Bekanntgabe in Absprache mit der ZAS und den Amtsstellen nach Artikel 9 RHG.
 
@@ -220,21 +220,21 @@ Die Amtsstelle nach Artikel 9 RHG meldet der Zentralen Ausgleichsstelle der AHV 
 
 ###### Art. 20 Bekanntgabe innerhalb eines Kantons
 
-<sup>1</sup> Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG können die AHV-Versichertennummer denjenigen Stellen und Institutionen bekannt geben, die aufgrund eidgenössischer oder kantonaler Gesetze berechtigt sind, die Nummer zur Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
+<sup>1</sup> Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG können die AHV-Nummer denjenigen Stellen und Institutionen bekannt geben, die aufgrund eidgenössischer oder kantonaler Gesetze berechtigt sind, die Nummer zur Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
 
 <sup>2</sup> Die Erhebung von Gebühren richtet sich nach kantonalem Recht.
 
 ###### Art. 21 Aufdatierung der eidgenössischen Register
 
-<sup>1</sup> Die erstmalige und umfassende Zuweisung und Bekanntgabe der AHV-Versichertennummer an die Register nach Artikel 2 Absatz 1 RHG richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> AHVV[^10].
+<sup>1</sup> Die erstmalige und umfassende Zuweisung und Bekanntgabe der AHV-Nummer an die Register nach Artikel 2 Absatz 1 RHG richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> AHVV[^11].
 
 <sup>2</sup> Das BFS koordiniert die Bekanntgabe in Absprache mit der ZAS und den registerführenden Stellen.
 
 <sup>3</sup> Es legt fest, auf welche Weise, ab welchem Zeitpunkt und auf welchen Stichtag die für die Zuweisung und Bekanntgabe notwendigen Datenlieferungen an die ZAS erfolgen können.
 
-###### Art. 22 Nachführung der AHV-Versichertennummer
+###### Art. 22 Nachführung der AHV-Nummer
 
-Die registerführenden Stellen führen die AHV-Versichertennummer laufend nach.
+Die registerführenden Stellen führen die AHV-Nummer laufend nach.
 
 # 6. Abschnitt: Kantonale Amtsstelle
 
@@ -274,7 +274,7 @@ Das BFS verwendet das Adressverzeichnis ausschliesslich für Zwecke der Statisti
 
 ###### Art. 28 Fristen
 
-<sup>1</sup> Die Harmonisierung der Register und die Aufnahme der AHV-Versichertennummer in die Register nach Artikel 2 RHG ist spätestens am 15. Januar 2010 abgeschlossen.
+<sup>1</sup> Die Harmonisierung der Register und die Aufnahme der AHV-Nummer in die Register nach Artikel 2 RHG ist spätestens am 15. Januar 2010 abgeschlossen.
 
 <sup>2</sup> Der EGID wird spätestens ab 15. Januar 2010, der EWID spätestens ab 31. Dezember 2012 in allen Einwohnerregistern geführt.
 
@@ -304,16 +304,17 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^11]
+…[^12]
 
 [^1]: SR 431.02
-[^2]: Fassung gemäss Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008, in Kraft seit 1. Febr. 2009 (AS 2009 241).
-[^3]: Eingefügt durch Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008, in Kraft seit 1. Febr. 2009 (AS 2009 241).
-[^4]: SR 431.012.1
-[^5]: SR 431.09
-[^6]: Fassung gemäss Anhang Ziff. II 7 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^7]: Aufgehoben durch Anhang Ziff. II 7 der V vom 23. Nov. 2016 über die elektronische Signatur, mit Wirkung seit 1. Jan. 2017 (AS 2016 4667).
-[^8]: SR 831.101
+[^2]: Ausdruck gemäss Anhang Ziff. II 14 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^3]: Fassung gemäss Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008, in Kraft seit 1. Febr. 2009 (AS 2009 241).
+[^4]: Eingefügt durch Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008, in Kraft seit 1. Febr. 2009 (AS 2009 241).
+[^5]: SR 431.012.1
+[^6]: SR 431.09
+[^7]: Fassung gemäss Anhang Ziff. II 7 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^8]: Aufgehoben durch Anhang Ziff. II 7 der V vom 23. Nov. 2016 über die elektronische Signatur, mit Wirkung seit 1. Jan. 2017 (AS 2016 4667).
 [^9]: SR 831.101
 [^10]: SR 831.101
-[^11]: Die Änd. können unter AS 2007 6719 konsultiert werden.
+[^11]: SR 831.101
+[^12]: Die Änd. können unter AS 2007 6719 konsultiert werden.
