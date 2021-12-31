@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla prevenzione e lo smaltimento dei rifiuti
 
 (Ordinanza sui rifiuti, OPSR)
 
-del 4 dicembre 2015 (Stato 1° gennaio 2021)
+del 4 dicembre 2015 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -648,7 +648,7 @@ Allegato 1
 
 | Codice | Descrizione del rifiuto |
 |---|---|
-|  | Classe 1: rifiuti chimici |
+|  | **Classe 1: rifiuti chimici** |
 | 1101 | Solventi non alogenati |
 | 1102 | Solventi alogenati |
 | 1103 | Residui di reazione chimici |
@@ -671,20 +671,20 @@ Allegato 1
 | 1120 | Biocidi, prodotti per la protezione del legno e prodotti chimici analoghi |
 | 1121 | Altri rifiuti chimici speciali |
 | 1301 | Altri prodotti chimici non soggetti all’obbligo di controllo secondo l’OTRif |
-|  | Classe 2: rifiuti sanitari |
+|  | **Classe 2: rifiuti sanitari** |
 | 2101 | Rifiuti infettivi e a rischio di contaminazione |
 | 2102 | Medicamenti scaduti e rifiuti farmaceutici solidi |
 | 2103 | Rifiuti sanitari con pericolo di lesione |
 | 2104 | Rifiuti non infettivi provenienti dal settore sanitario |
 | 2301 | Rifiuti sanitari non soggetti all’obbligo di controllo secondo l’OTRif |
-|  | Classe 3: rifiuti metallici |
+|  | **Classe 3: rifiuti metallici** |
 | 3101 | Cavi usati contenenti sostanze pericolose |
 | 3102 | Altri rifiuti metallici speciali |
 | 3201 | Cavi usati |
 | 3202 | Residui di rottame metallico e materiale raccolto sui veicoli di trasporto |
 | 3301 | Metalli provenienti dalla raccolta comunale e da altre raccolte |
 | 3302 | Rifiuti metallici non soggetti all’obbligo di controllo secondo l’OTRif |
-|  | Classe 4: rifiuti minerali |
+|  | **Classe 4: rifiuti minerali** |
 | 4101 | Materiale di scavo inquinato da sostanze pericolose |
 | 4102 | Asfalto di demolizione con un tenore di oltre 1000 mg PAH al kg |
 | 4103 | Rifiuti edili misti contenenti sostanze pericolose |
@@ -706,7 +706,7 @@ Allegato 1
 | 4309 | Rifiuti di vetro provenienti dalla raccolta comunale e da altre raccolte |
 | 4310 | Altri rifiuti di vetro non soggetti all’obbligo di controllo secondo l’OTRif |
 | 4311 | Altri rifiuti minerali non soggetti all’obbligo di controllo secondo l’OTRif |
-|  | Classe 5: impianti, macchine, veicoli e accessori nonché apparecchiature elettriche ed elettroniche |
+|  | **Classe 5: impianti, macchine, veicoli e accessori nonché apparecchiature elettriche ed elettroniche** |
 | 5101 | Batterie al piombo e accumulatori al piombo |
 | 5102 | Altre batterie e accumulatori |
 | 5103 | Altre componenti di apparecchiature elettriche ed elettroniche contenenti PCB |
@@ -717,7 +717,7 @@ Allegato 1
 | 5203 | Apparecchiature elettriche ed elettroniche contenenti clorofluorocarburi (CFC) parzialmente o completamente alogenati |
 | 5204 | Altre apparecchiature elettriche ed elettroniche e componenti |
 | 5301 | Componenti di apparecchiature elettriche ed elettroniche non soggette all’obbligo di controllo secondo l’OTRif |
-|  | Classe 6: rifiuti biogeni |
+|  | **Classe 6: rifiuti biogeni** |
 | 6101 | Rifiuti di legno problematici |
 | 6201 | Oli e grassi commestibili, esclusi quelli provenienti dalle raccolte comunali |
 | 6202 | Legno usato |
@@ -725,7 +725,7 @@ Allegato 1
 | 6302 | Scarti di legno |
 | 6303 | Rifiuti biogeni provenienti dalla raccolta comunale e da altre raccolte |
 | 6304 | Rifiuti biogeni provenienti dall’agricoltura, dall’industria e dall’artigianato |
-|  | Classe 7: fanghi e residui di trattamento |
+|  | **Classe 7: fanghi e residui di trattamento** |
 | 7101 | Scorie e ceneri |
 | 7102 | Residui prodotti dalla depurazione dei fumi |
 | 7103 | Frazione leggera combustibile proveniente dalla frantumazione di rifiuti metallici |
@@ -739,7 +739,7 @@ Allegato 1
 | 7302 | Fanghi e residui di trattamento non soggetti all’obbligo di controllo secondo l’OTRif |
 | 7303 | Fanghi combustibili e altri residui di trattamento |
 | 7304 | Materiale fine proveniente dal trattamento di rifiuti edili |
-|  | Classe 8: altri tipi di rifiuti |
+|  | **Classe 8: altri tipi di rifiuti** |
 | 8101 | Rifiuti speciali provenienti dalla raccolta comunale e da altre raccolte |
 | 8301 | Residui della pulizia stradale |
 | 8302 | Residui di incendi |
@@ -920,13 +920,14 @@ Allegato 4
 
 ## 1 Utilizzo dei rifiuti come materia prima e come sostanza di correzione della farina cruda
 
-- 1.1 I rifiuti possono essere utilizzati come materia prima per la fabbricazione di clinker di cemento se non superano i valori limite seguenti (tenori totali) e il clinker di cemento fabbricato soddisfa i requisiti di cui al numero 1.4:
+- 1.1 I rifiuti possono essere utilizzati come materia prima per la fabbricazione di clinker di cemento se non superano i valori limite seguenti (tenori totali) e il clinker di cemento fabbricato soddisfa i requisiti di cui al numero 1.6:
 
 | Sostanza | Valore limite in mg/kg di sostanza secca |
 |---|---|
 | Antimonio | 30 |
 | Arsenico | 30 |
 | Piombo | 500 |
+| Benzo[*a*]pirene | 10 |
 | Cadmio | 5 |
 | Cromo totale | 500 |
 | Cobalto | 250 |
@@ -943,7 +944,7 @@ Allegato 4
 | Idrocarburi aromatici monociclici (BTEX)**** | 10 |
 | Benzene | 1 |
 | Idrocarburi aromatici policiclici (PAH)***** | 250 |
-| Benzo(a)pirene | 3 |
+| Benzo[*a*]pirene | 10 |
 | Carbonio organico totale (COT) | 50 000 |
 | * ∑7 HCFC: diclorometano, triclorometano, tetraclorometano, *cis*-1,2-dicloretilene, 1,1,1-tricloroetano, tricloroetilene (Tri), percloroetilene (Per) |  |
 | ** ∑6 congeneri × 4,3 (n. IUPAC): 28, 52, 101, 138, 153, 180 |  |
@@ -1356,7 +1357,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^36]: RS 916.171
 [^37]: RS 814.81
 [^38]: RS 510.620
-[^39]: [RU 1991 169 628 1370, 1993 3022 n. IV 4, 1996 905, 1998 2261 art. 26, 2000 703 n. II 15, 2004 3079 art. 43 cpv. 2 n. 2, 2005 2695 n. II 11 4199 all. 3 n. II 6, 2007 2929 4477 n. IV 32, 2008 2809 all. 2 n. 10 4771 all. n. II 1, 2009 6259 II III, 2011 2699 all. 8 n. II 1]
+[^39]: [RU 1991 169, 628, 1370; 1993 3022 n. IV 4; 1996 905; 1998 2261 art. 26; 2000 703 n. II 15; 2004 3079 art. 43 cpv. 2 n. 2; 2005 2695 n. II 11, 4199 all. 3 n. II 6; 2007 2929, 4477 n. IV 32; 2008 2809 all. 2 n. 10, 4771 all. n. II 1; 2009 6259 II III; 2011 2699 all. 8 n. II 1]
 [^40]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
 [^41]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
 [^42]: RS 814.318.142.1

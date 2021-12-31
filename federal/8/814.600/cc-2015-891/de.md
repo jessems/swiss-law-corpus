@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-891-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung über die Vermeidung und die Entsorgung von Abfällen
 
 (Abfallverordnung, VVEA)
 
-vom 4. Dezember 2015 (Stand am 1. Januar 2021)
+vom 4. Dezember 2015 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -647,7 +647,7 @@ Anhang 1
 
 | Code | Abfallbeschreibung |
 |---|---|
-|  | Klasse 1: Chemische Abfälle |
+|  | **Klasse 1: Chemische Abfälle** |
 | 1101 | Nicht halogenierte Lösungsmittel |
 | 1102 | Halogenierte Lösungsmittel |
 | 1103 | Chemische Reaktionsrückstände |
@@ -670,20 +670,20 @@ Anhang 1
 | 1120 | Biozide, Holzschutzmittel und ähnliche Chemikalien |
 | 1121 | Andere chemische Sonderabfälle |
 | 1301 | Nach VeVA nicht kontrollpflichtige chemische Abfälle |
-|  | Klasse 2: Medizinische Abfälle |
+|  | **Klasse 2: Medizinische Abfälle** |
 | 2101 | Kontaminationsgefährliche und infektiöse Abfälle |
 | 2102 | Altmedikamente und feste pharmazeutische Abfälle |
 | 2103 | Medizinische Abfälle mit Verletzungsgefahr |
 | 2104 | Nicht infektiöse Abfälle aus der Medizin |
 | 2301 | Nach VeVA nicht kontrollpflichtige medizinische Abfälle |
-|  | Klasse 3: Metallische Abfälle |
+|  | **Klasse 3: Metallische Abfälle** |
 | 3101 | Altkabel, die gefährliche Stoffe enthalten |
 | 3102 | Andere metallische Sonderabfälle |
 | 3201 | Altkabel |
 | 3202 | Schrottschutt und Wagenwischgut |
 | 3301 | Metalle aus kommunalen und übrigen Sammlungen |
 | 3302 | Nach VeVA nicht kontrollpflichtige metallische Abfälle |
-|  | Klasse 4: Mineralische Abfälle |
+|  | **Klasse 4: Mineralische Abfälle** |
 | 4101 | Durch gefährliche Stoffe verschmutztes Aushubmaterial |
 | 4102 | Ausbauasphalt mit einem Gehalt von mehr als 1000 mg PAK pro kg |
 | 4103 | Gemischte Bauabfälle, die gefährliche Stoffe enthalten |
@@ -705,7 +705,7 @@ Anhang 1
 | 4309 | Glasabfälle aus kommunalen und übrigen Sammlungen |
 | 4310 | Andere nach VeVA nicht kontrollpflichtige Glasabfälle |
 | 4311 | Andere nach VeVA nicht kontrollpflichtige mineralische Abfälle |
-|  | Klasse 5: Anlagen, Maschinen, Fahrzeuge und Zubehör sowie Elektro- und Elektronikgeräte |
+|  | **Klasse 5: Anlagen, Maschinen, Fahrzeuge und Zubehör sowie Elektro- und Elektronikgeräte** |
 | 5101 | Bleibatterien und Bleiakkumulatoren |
 | 5102 | Andere Batterien und Akkumulatoren |
 | 5103 | PCB-haltige Bestandteile aus Elektro-/Elektronikgeräten |
@@ -716,7 +716,7 @@ Anhang 1
 | 5203 | Elektro-/Elektronikgeräte, die teil- oder vollhalogenierte Fluorchlorkohlenwasserstoffe (FCKW) enthalten |
 | 5204 | Andere Elektro-/Elektronikgeräte und Bestandteile |
 | 5301 | Nach VeVA nicht kontrollpflichtige Bestandteile aus gebrauchten Elektro-/ Elektronikgeräten |
-|  | Klasse 6: Biogene Abfälle |
+|  | **Klasse 6: Biogene Abfälle** |
 | 6101 | problematische Holzabfälle |
 | 6201 | Speiseöle und –fette ohne diejenigen, die aus kommunalen Sammlungen stammen |
 | 6202 | Altholz |
@@ -724,7 +724,7 @@ Anhang 1
 | 6302 | Restholz |
 | 6303 | Biogene Abfälle aus kommunalen und übrigen Sammlungen |
 | 6304 | Biogene Abfälle aus Landwirtschaft, Industrie und Gewerbe |
-|  | Klasse 7: Schlämme und Behandlungsrückstände |
+|  | **Klasse 7: Schlämme und Behandlungsrückstände** |
 | 7101 | Schlacken und Aschen |
 | 7102 | Rauchgasreinigungs-Rückstände |
 | 7103 | Brennbare Leichtfraktion aus der Zerkleinerung metallhaltiger Abfälle |
@@ -738,7 +738,7 @@ Anhang 1
 | 7302 | Nach VeVA nicht kontrollpflichtige Schlämme und Behandlungsrückstände |
 | 7303 | Brennbare Schlämme und Behandlungsrückstände |
 | 7304 | Feinmaterial aus der Bauschuttaufbereitung |
-|  | Klasse 8: Weitere Abfallarten |
+|  | **Klasse 8: Weitere Abfallarten** |
 | 8101 | Sonderabfälle aus der kommunalen Sammlung |
 | 8301 | Strassenwischgut |
 | 8302 | Brandschutt |
@@ -919,7 +919,7 @@ Anhang 4
 
 ## 1 Verwendung von Abfällen als Rohmaterial und Rohmehlkorrekturstoffe
 
-- 1.1 Abfälle dürfen als Rohmaterial bei der Herstellung von Zementklinker verwendet werden, wenn sie die nachfolgenden Grenzwerte (Gesamtgehalte) nicht überschreiten und der hergestellte Zementklinker die Anforderungen nach Ziffer 1.4 einhält:
+- 1.1 Abfälle dürfen als Rohmaterial bei der Herstellung von Zementklinker verwendet werden, wenn sie die nachfolgenden Grenzwerte (Gesamtgehalte) nicht überschreiten und der hergestellte Zementklinker die Anforderungen nach Ziffer 1.6 einhält:
 
 | Stoff | Grenzwert in mg/kg Trockensubstanz |
 |---|---|
@@ -942,7 +942,7 @@ Anhang 4
 | Monocyclische aromatische Kohlenwasserstoffe (BTEX)**** | 10 |
 | Benzol | 1 |
 | Polycyclische aromatische Kohlenwasserstoffe (PAK)***** | 250 |
-| Benzo[*a*]pyren | 3 |
+| Benzo[*a*]pyren | 10 |
 | Gesamter organischer Kohlenstoff (TOC) | 50 000 |
 | * ∑7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, *cis*-1,2-Dichlorethylen, 1,1,1-Trichlorethan, Trichlorethylen (Tri), Perchlorethylen (Per) |  |
 | ** ∑6 Kongenere × 4.3 (IUPAC_Nr.): 28, 52, 101, 138, 153, 180 |  |
