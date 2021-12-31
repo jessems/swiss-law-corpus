@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.11"
 title: "Verordnung über den Gewässerschutz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/122398/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22082"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Insbesondere
 a. erfüllt es die Aufgaben der Fachstelle für Gewässerschutz im Sinne
 der Bundesgesetzgebung,
 
-1. 1. 18 - 99
+1. 1. 22 - 115
 
 1
 
@@ -124,7 +124,7 @@ die Bewilligung von Hofdüngerlageranlagen von Landwirtschaftsund Intensivtierha
 das Führen des Katasters der bewilligten Versickerungsanlagen
 und die Meldung über die erteilten Bewilligungen zur Abwassereinleitung in oberirdische Gewässer an das AWEL.
 
-1. 1. 18 - 99
+1. 1. 22 - 115
 
 3
 
@@ -144,14 +144,7 @@ a. wenn in den Fällen von Abs. 1 lit. a–c Industrie- und Gewerbebetriebe mit 
 b. in den Fällen von Abs. 1 lit. a bei übergeordneten Infrastrukturanlagen, bei Bauten in Grundwasserschutzarealen, in provisorischen
 Grundwasserschutzzonen und an belasteten Standorten.
 
-§ 3 b.23
-
-b. Anlagen
-mit wassergefährdenden
-Flüssigkeiten
-
-Auf ihrem Gebiet vollzieht die Stadt Zürich die §§ 19–33.
-
+§ 3 b.27
 c. Liegenschaftsentwässerung
 in den Städten
 Zürich und
@@ -174,6 +167,7 @@ Vollzugsüberprüfung
 § 3 d.23 1 Das AWEL stellt im Rahmen der Aufsicht sicher, dass die
 Massnahmen der Stadt Zürich in den Bereichen betrieblicher Umweltschutz in Industrie und Gewerbe sowie Lager- und Betriebsanlagen
 mit wassergefährdenden Flüssigkeiten dem kantonalen Vollzug entsprechen. Es erlässt die erforderlichen Weisungen.
+
 4
 
 Verordnung über den Gewässerschutz (KGSchV)
@@ -220,7 +214,7 @@ der notwendigen Vorreinigungsmassnahmen,
 die chemische, biologische, hygienische und toxikologische Untersuchung und Beurteilung der Gewässer bei besonderen Verhältnissen und Vorkommnissen wie akuten und latenten Verunreinigungen, Gefährdungen von Trinkwasser sowie baulichen Eingriffen,
 die Untersuchung und Beurteilung der Deponiefähigkeit von Abfallstoffen,
 
-1. 1. 18 - 99
+1. 1. 22 - 115
 
 5
 
@@ -299,7 +293,7 @@ Betrieb der Abwasseranlagen übermässig erschweren könnten, sind
 vor ihrer Einleitung in die Kanalisation auf Kosten des Verursachers
 am Anfallort in geeigneter Weise vorzubehandeln.
 § 15.16
-1. 1. 18 - 99
+1. 1. 22 - 115
 
 7
 
@@ -388,7 +382,7 @@ genügend Auskunft geben.
 § 24.20 1 Die Bewilligung erlischt, wenn die Ausführung der An- Geltungsdauer
 lage nicht innert zweier Jahre, von der Rechtskraft der Bewilligung an einer Bewilligerechnet, begonnen und sodann ohne erhebliche Unterbrechung durch- gung
 geführt wird.
-1. 1. 18 - 99
+1. 1. 22 - 115
 
 9
 
@@ -491,7 +485,7 @@ verwendet werden, die das Wasser möglichst wenig gefährden.
 D. Anlagen zur Erdwärmenutzung20
 § 35.19
 
-1. 1. 18 - 99
+1. 1. 22 - 115
 
 Die Nutzung der Erdwärme bedarf einer Bewilligung.
 
@@ -580,7 +574,7 @@ beansprucht werden können, 75% der anrechenbaren Kosten, so wird
 sie entsprechend herabgesetzt.
 §§ 63–66.16
 § 67.13
-1. 1. 18 - 99
+1. 1. 22 - 115
 
 13
 
@@ -662,12 +656,23 @@ Kraft seit 1. Januar 2012.
 Kraft seit 1. August 2013.
 24 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 240; ABl 2013-06-07). In Kraft
 seit 1. August 2013.
-25 Änderung der Gliederungstitel gemäss RRB vom 29. Mai 2013 (OS 68, 240;
+2
+
+1. 1. 22 - 115
+
+15
+
+711.11
+
+25
+
+Verordnung über den Gewässerschutz (KGSchV)
+
+Änderung der Gliederungstitel gemäss RRB vom 29. Mai 2013 (OS 68, 240;
 ABl 2013-06-07). In Kraft seit 1. August 2013.
 26 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 320; ABl 2016-07-15). In Kraft
 seit 1. Januar 2018.
-2
+27 Aufgehoben durch RRB vom 27. Oktober 2021 (OS 76, 611; ABl 2021-11-05).
+In Kraft seit 1. Januar 2022.
 
-1. 1. 18 - 99
-
-15
+16
