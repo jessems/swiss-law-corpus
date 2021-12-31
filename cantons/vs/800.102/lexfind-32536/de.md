@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.102"
 title: "Verordnung über die Ombudsstelle für das Gesundheitswesen und die sozialen Institutionen"
 lang: "de"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.102/versions/2901/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.102/versions/2987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32536"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Verordnung<br>über die Ombudsstelle für das Gesundheitswesen und die sozialen Institutionen
 
-vom 12.05.2021 (Stand 01.07.2021)
+vom 12.05.2021 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen den Artikel 15 des Gesundheitsgesetzes vom 12. März 2020 (GG);
 
-eingesehen das Gesetz über die Eingliederung behinderter Menschen vom 31. Januar 1991;
+eingesehen das Gesetz über die Rechte und die Inklusion von Menschen mit Behinderungen vom 31. Januar 1991 (GRIMB);
 
-auf Antrag des für die Gesundheit zuständigen Departements,
+auf Antrag des für die Gesundheit zuständigen Departements, \*
 
 verordnet:
 
@@ -127,9 +127,11 @@ CSW RO/AGS 2021-066
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 12.05.2021 | 01.07.2021 | Erlass | Erstfassung | RO/AGS 2021-066 |
+| 01.12.2021 | 01.01.2022 | Ingress | geändert | RO/AGS 2021-160 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.05.2021 | 01.07.2021 | Erstfassung | RO/AGS 2021-066 |
+| Ingress | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-160 |
