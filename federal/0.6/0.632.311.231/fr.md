@@ -4,8 +4,8 @@ sr: "0.632.311.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/685"
 title: "Accord de libre-échange du 17 décembre 2009 entre les Etats de l'AELE et la République d'Albanie (avec annexes et prot.)"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20170601/fr/xml/fedlex-data-admin-ch-eli-cc-2010-685-20170601-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-685-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 avril 2010
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 2010
 
-(Etat le 1<sup>er</sup> juin 2017)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 *Préambule*[^2]
 
@@ -670,6 +670,12 @@ Art. 53 Dépositaire
   - Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED
   - Appendix 5 to Protocol B – List of countries or territories participating in the Euro-Mediterranean Partnership based on the Barcelona Declaration
 
+***Joint Committee Decisions***
+
+Decision No 1/2013 Rules of Procedure
+
+Decision No 1/2021 Amending Protocol B
+
 Champ d’application le 4 octobre 2011
 
 | États parties | Ratification |  | Entrée en vigueur |  |
@@ -718,4 +724,4 @@ Champ d’application le 4 octobre 2011
 [^36]: Aux fins du présent chapitre, les termes «Partie» et «partie au différend» sont utilisés indépendamment de savoir si deux ou plusieurs Parties sont impliquées dans le différend.
 [^37]: RS 0.193.212
 [^38]: Anciennement chap. 8 (art. 35 à 43).
-[^39]: Ces annexes ne sont pas publiées RO. Ekkes ne sont disponibles qu’en anglais et peuvent être consultées sur le site Internet de l’AELE: www.efta.int/free-trade/free-trade-agreements/albania/
+[^39]: Ces documents ne sont pas publiés au RO (RO 2021 873). Ils ne sont disponibles qu’en anglais et peuvent être consultés sur le site Internet de l’AELE: www.efta.int > Global Trade relations > Free Trade Agreements > Albania
