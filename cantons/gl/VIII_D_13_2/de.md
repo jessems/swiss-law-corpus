@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2199/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Erg
 
 (Ergänzungsleistungsverordnung, ELV)
 
-Vom 27.11.2007 (Stand 01.01.2021)
+Vom 27.11.2007 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
@@ -442,6 +442,8 @@ SBE X/6 414
 | 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 16 | aufgehoben | SBE 2020 42 |
 | 15.12.2020 | 01.01.2021 | Art. A2-2 Abs. 1 | geändert | SBE 2020 42 |
 | 15.12.2020 | 01.01.2021 | Art. A2-2 Abs. 1, 22 | geändert | SBE 2020 42 |
+| 09.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, c., 2. | geändert | SBE 2021 26 |
+| 09.11.2021 | 01.01.2022 | Art. A1-1a Abs. 1, c., 2. | geändert | SBE 2021 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -529,6 +531,7 @@ SBE X/6 414
 | Art. A1-1 Abs. 1, c., 1. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-1 Abs. 1, c., 2. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
 | Art. A1-1 Abs. 1, c., 2. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
+| Art. A1-1 Abs. 1, c., 2. | 09.11.2021 | 01.01.2022 | geändert | SBE 2021 26 |
 | Art. A1-1 Abs. 1, c., 3. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
 | Art. A1-1 Abs. 1, c., 4. | 01.10.2019 | 01.01.2020 | aufgehoben | SBE 2019 30 |
 | Art. A1-1 Abs. 2, 1. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
@@ -539,6 +542,7 @@ SBE X/6 414
 | Art. A1-1a | 02.07.2020 | 01.08.2020 | eingefügt | SBE 2020 24 |
 | Art. A1-1a Abs. 1, c., 1. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-1a Abs. 1, c., 2. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
+| Art. A1-1a Abs. 1, c., 2. | 09.11.2021 | 01.01.2022 | geändert | SBE 2021 26 |
 | Art. A1-1a Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
 | Art. A1-2 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
 | Titel A2. | 15.12.2020 | 01.01.2021 | geändert | SBE 2020 42 |
