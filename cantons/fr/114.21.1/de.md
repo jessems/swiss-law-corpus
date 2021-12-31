@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.1"
 title: "Gesetz über die Einwohnerkontrolle"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.1/versions/6199/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.1/versions/8129/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5451"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einwohnerkontrolle
 
 (EKG)
 
-vom 23.05.1986 (Fassung in Kraft getreten am 01.01.2013)
+vom 23.05.1986 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>2</sup> Wer in einer Gemeinde Aufenthalt nimmt, muss innerhalb von vierzehn Tagen nach seiner Ankunft oder, bei nicht zusammenhängenden Aufenthaltsperioden, sobald voraussehbar ist, dass der Aufenthalt länger als drei Monate dauern wird, angemeldet sein.
 
-###### Art. 6 Ankunftserklärung – Ort und Form der Anmeldung
+###### Art. 6 Ankunftserklärung – Meldung durch betroffene Personen
 
 <sup>1</sup> Schweizerische sowie ausländische Staatsangehörige, die sich bereits in einer Gemeinde des Kantons niedergelassen haben oder aufhalten, melden sich beim Vorsteher der Einwohnerkontrolle (der Vorsteher) an.
 
@@ -73,6 +73,18 @@ beschliesst:
 <sup>4</sup> Aus dem Ausland oder aus einem anderen Kanton herkommende ausländische Staatsangehörige melden sich bei ihrer Ankunft bei dem für Bevölkerungs- und Migrationsfragen zuständigen Amt[^1] an.
 
 <sup>5</sup> Der Staatsrat regelt die Modalitäten der Anmeldung von Personen, die sich in Kollektivhaushalten nach Artikel 2 Bst. a<sup>bis</sup> der Registerharmonisierungsverordnung des Bundes vom 21. November 2007 (RHV) aufhalten.
+
+###### Art. 6a Ankunftserklärung – Meldepflicht Dritter
+
+<sup>1</sup> Alle Personen, wie Vermieter, Liegenschaftsverwaltungen oder Logisgeber, die gegen Entgelt Drittpersonen für eine Dauer von mehr als drei Monaten beherbergen, müssen die Ankunft dieser Drittpersonen innerhalb von vierzehn Tagen melden.
+
+###### Art. 6b Ankunftserklärung – Einzelheiten
+
+<sup>1</sup> Dritte, die gemäss Artikel 6a meldepflichtig sind, können die Meldung auf dem Korrespondenzweg oder auf elektronischem Weg beim Vorsteher der Einwohnerkontrolle vornehmen.
+
+<sup>2</sup> Personen, die gemäss Artikel 6a meldepflichtig sind, übermitteln die folgenden Informationen: Name, Vorname, Geburtsdatum, Geschlecht, Wohnadresse, Wohngemeinde, Umzugsdatum und soweit möglich Gebäudeidentifikator (EGID) und Wohnungsidentifikator (EWID).
+
+<sup>3</sup> Die Meldung durch Dritte entbindet die betroffene Person nicht von den Formalitäten, die sie persönlich vornehmen muss; dies gilt auch im umgekehrten Fall.
 
 ###### Art. 7 Ankunftserklärung – Organisation
 
@@ -86,7 +98,7 @@ beschliesst:
 
 ###### Art. 8 Ankunftserklärung – Vorlage und Hinterlegung der Schriften
 
-<sup>1</sup> Alle Meldepflichtigen müssen über die für die Führung der Einwohnerregister erforderlichen Daten wahrheitsgetreu Auskunft erteilen.
+<sup>1</sup> Alle Personen, die gemäss Artikel 6 und 6a meldepflichtig sind, müssen über Daten, die für die Führung der Einwohnerregister erforderlich sind, wahrheitsgetreu Auskunft erteilen.
 
 <sup>2</sup> Schweizerinnen und Schweizer, die sich in einer Gemeinde niederlassen, hinterlegen dort ihren Heimatschein oder, wenn kein solcher vorhanden ist, ein von den zuständigen Zivilstandsbehörden ausgestelltes gleichwertiges Dokument. Wer verpflichtet ist, sich für einen Aufenthalt anzumelden, hinterlegt eine von der Niederlassungsgemeinde ausgestellte Niederlassungsbescheinigung.
 
@@ -96,13 +108,13 @@ beschliesst:
 
 <sup>5</sup> Personen, die in einer Mietwohnung wohnen oder die innerhalb desselben Miethauses umziehen, müssen bei der Anmeldung oder beim Wohnungswechsel ihren Mietvertrag vorlegen. Der Vorsteher liest die Wohnungsnummer ab und gibt den Mietvertrag zurück.
 
-###### Art. 8a Auskunftspflicht
+###### Art. 8a Auskunftspflicht auf Verlangen
 
 <sup>1</sup> Kommen meldepflichtige Personen ihrer Verpflichtung nicht oder nur unvollständig nach, so erteilen die nachfolgenden Personen dem Vorsteher auf Anfrage hin die für die Führung des Einwohnerregisters notwendigen Auskünfte:
 
 - a) Arbeitgeber über die bei ihnen beschäftigten Personen;
-- b) Vermieter und Liegenschaftsverwaltungen über einziehende, ausziehende und wohnhafte Mieter;
-- c) Logisgeber über die in ihrem Haushalt wohnenden Personen.
+- b) …
+- c) Logisgeber über Personen, die unentgeltlich in ihrem Haushalt wohnen.
 
 <sup>2</sup> Die industriellen Betriebe und die übrigen Stellen, die amtliche Register führen, teilen dem Vorsteher auf Anfrage hin für jede Person die Daten mit, die zur Bestimmung und Nachführung des Wohnungsidentifikators nötig sind.
 
@@ -118,13 +130,15 @@ beschliesst:
 
 ###### Art. 10 Änderung der Umstände
 
-<sup>1</sup> Jede Änderung der Angaben betreffend Identität und Adresse eines Niedergelassenen oder eines Aufenthalters (Art. 6 Bst. a und e–g RHG und Art. 4 Abs. 2 Bst. a dieses Gesetzes), ist von der betreffenden Person innerhalb von dreissig Tagen mitzuteilen.
+<sup>1</sup> Jede Änderung der Angaben zur Identität und Adresse eines Niedergelassenen oder eines Aufenthalters (Art. 6 Bst. a und e–g RHG und Art. 4 Abs. 2 Bst. a dieses Gesetzes) ist von jeder Person, die nach den Artikeln 6 und 6a meldepflichtig ist, innerhalb von dreissig Tagen zu melden.
 
 <sup>2</sup> Bei Volljährigkeit müssen die betroffenen Personen die gleichen Formalitäten wie Neuzuzüger erfüllen.
 
 ###### Art. 11 Wegzugserklärung
 
 <sup>1</sup> Wer die Gemeinde verlässt, muss dem Vorsteher unverzüglich seinen Wegzug melden und den Bestimmungsort angeben.
+
+<sup>2</sup> Diese Pflicht gilt auch für alle Personen nach Artikel 6a, der Bestimmungsort der wegziehenden Person muss jedoch nicht angegeben werden.
 
 # 3 Organisation
 
@@ -166,9 +180,9 @@ beschliesst:
 - b) Es liefert dem Bundesamt für Statistik die Daten gemäss der Bundesgesetzgebung (Art. 14 RHG).
 - c) Es erfüllt die übrigen Aufgaben, die ihm nach der Gesetzgebung über die Einwohnerkontrolle übertragen werden.
 
-###### Art. 15b Amt für Statistik
+###### Art. 15b Amt für Statistik und Daten
 
-<sup>1</sup> Das Amt für Statistik ist die zuständige Stelle nach Artikel 9 RHG. Sie erfüllt alle Aufgaben, die ihr diesbezüglich von der Bundesgesetzgebung übertragen werden.
+<sup>1</sup> Das Amt für Statistik und Daten ist die zuständige Stelle nach Artikel 9 RHG. Sie erfüllt alle Aufgaben, die ihr diesbezüglich von der Bundesgesetzgebung übertragen werden.
 
 # 4 Mitteilung und Datenschutz
 
@@ -191,6 +205,7 @@ beschliesst:
 <sup>2</sup> Je nachdem, ob ihre Aufgaben einen regelmässigen oder punktuellen Zugriff auf die Daten der Informatikplattform erfordern, verfügen diese Behörden und Verwaltungen über:
 
 - a) einen direkten Zugriff auf gewisse Daten der Informatikplattform mittels Abrufverfahren;
+- a<sup>bis</sup>) die Möglichkeit, für die Bekanntgabe bestimmter Daten eine elektronische Anfrage an die Informatikplattform zu senden;
 - b) die Möglichkeit, bei dem für Bevölkerungs- und Migrationsfragen zuständigen Amt Daten über die Einwohner von mehreren Gemeinden zu verlangen.
 
 <sup>3</sup> Der Staatsrat regelt das Bewilligungsverfahren und die Modalitäten des Zugriffsrechts, wobei er die Anforderungen des Datenschutzes berücksichtigt.
@@ -213,7 +228,9 @@ beschliesst:
 
 ###### Art. 17a Bekanntgabe an private Personen – Mitteilung an private Personen, die eine öffentliche Aufgabe wahrnehmen
 
-<sup>1</sup> Artikel 16a Abs. 1 und 2 Bst. b ist anwendbar für private Personen und Organisationen, die mit der Erfüllung einer öffentlichen Aufgabe beauftragt sind, über einen Leistungsauftrag verfügen oder vom Staat Subventionen empfangen.
+<sup>1</sup> Artikel 16a gilt für private Personen und Organisationen, die mit der Erfüllung einer öffentlichen Aufgabe beauftragt sind, über einen Leistungsauftrag verfügen oder vom Staat Subventionen empfangen.
+
+<sup>2</sup> Das Organ, das für die Gewährung des Zugriffs auf die Informatikplattform zuständig ist, sorgt mit einem Vertrag für die Sicherheit der übermittelten Daten.
 
 ###### Art. 18 Bekanntgabe an private Personen – Sperrung
 
@@ -354,6 +371,18 @@ BL/AGS 1986 f 169 / d 171
 | 16.11.2009 | Art. 25 | aufgehoben | 01.07.2010 | 2009_121 |
 | 16.11.2009 | Art. 26 | aufgehoben | 01.07.2010 | 2009_121 |
 | 15.06.2012 | Art. 6 | geändert | 01.01.2013 | 2012_052 |
+| 06.10.2021 | Art. 6 | Titel geändert | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 6a | eingefügt | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 6b | eingefügt | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 8 Abs. 1 | geändert | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 8a | Titel geändert | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 8a Abs. 1, b) | aufgehoben | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 8a Abs. 1, c) | geändert | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 10 Abs. 1 | geändert | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 11 Abs. 2 | eingefügt | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 16a Abs. 2, a<sup>bis</sup>) | eingefügt | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 17a Abs. 1 | geändert | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 17a Abs. 2 | eingefügt | 01.01.2022 | 2021_119 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -369,14 +398,23 @@ BL/AGS 1986 f 169 / d 171
 | Art. 6 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 6 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 6 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 6 | Titel geändert | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 6a | eingefügt | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 6b | eingefügt | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 7 | geändert | 24.06.2003 | 01.01.2004 | 2003_084 |
 | Art. 7 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 7 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 8 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 8 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 8 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 8a | eingefügt | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 8a | Titel geändert | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 8a Abs. 1, b) | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 8a Abs. 1, c) | geändert | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 10 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 10 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 11 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 11 Abs. 2 | eingefügt | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 13 | geändert | 24.06.2003 | 01.01.2004 | 2003_084 |
 | Art. 13 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 14 | aufgehoben | 16.11.2009 | 01.07.2010 | 2009_121 |
@@ -390,9 +428,12 @@ BL/AGS 1986 f 169 / d 171
 | Art. 16 | geändert | 14.09.2004 | 01.01.2004 | 2004_096 |
 | Art. 16 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 16a | eingefügt | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 16a Abs. 2, a<sup>bis</sup>) | eingefügt | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 16b | eingefügt | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 17 | geändert | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 17a | eingefügt | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 17a Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 17a Abs. 2 | eingefügt | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 18 | geändert | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 18 | geändert | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 18a | eingefügt | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
@@ -411,6 +452,6 @@ BL/AGS 1986 f 169 / d 171
 | Art. 26 | aufgehoben | 16.11.2009 | 01.07.2010 | 2009_121 |
 
 [^1]: Heute: Amt für Bevölkerung und Migration.
-[^2]: Heute: Sicherheits- und Justizdirektion.
+[^2]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^3]: Heute: Amt für Bevölkerung und Migration.
 [^4]: Datum des Inkrafttretens: 1. Januar 1987 (StRB 09.09.1986).
