@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2803/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/3042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.08.2020)
+Vom 17.03.1981 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -72,17 +72,17 @@ beschliesst:
 
 <sup>3</sup> Aus wichtigen Gründen kann das Departement Bildung, Kultur und Sport ein Kind auf Gesuch der Inhaber der elterlichen Sorge vorübergehend von der Schulpflicht entbinden oder vorzeitig daraus entlassen. \*
 
-<sup>4</sup> Die Schulpflicht kann auch im Rahmen einer Privatschule oder einer privaten Schulung erfüllt werden. Der Regierungsrat regelt hinsichtlich des Unterrichts der schulpflichtigen Kinder die Meldepflicht der Inhaber der elterlichen Sorge gegenüber der zuständigen Schulpflege. \*
+<sup>4</sup> Die Schulpflicht kann auch im Rahmen einer Privatschule oder einer privaten Schulung erfüllt werden. Der Regierungsrat regelt hinsichtlich des Unterrichts der schulpflichtigen Kinder die Meldepflicht der Inhaber der elterlichen Sorge gegenüber dem zuständigen Gemeinderat. \*
 
 ###### § 5 \* Hinausschieben der Schulpflicht \*
 
-<sup>1</sup> Die Schulpflege kann auf Gesuch der Eltern den späteren Eintritt in den Kindergarten gestatten. \*
+<sup>1</sup> Der Gemeinderat kann auf Gesuch der Eltern den späteren Eintritt in den Kindergarten gestatten. \*
 
 ###### § 6 Unentgeltlicher Schulort Volksschule \*
 
 <sup>1</sup> Die Schulpflicht ist in der Regel in den öffentlichen Schulen der Wohngemeinde oder des Schulkreises, zu dem die Wohngemeinde gehört, zu erfüllen.
 
-<sup>2</sup> Erfolgt der Unterrichtsbesuch ohne wichtige Gründe an der Volksschule einer anderen Gemeinde, entfällt die Unentgeltlichkeit gemäss § 3 Abs. 3. Das Schulgeld, das die Gemeinde erhebt, darf höchstens kostendeckend sein. \*
+<sup>2</sup> Erfolgt der Unterrichtsbesuch ohne wichtige Gründe an der Volksschule einer anderen Gemeinde, entfällt die Unentgeltlichkeit gemäss § 3 Abs. 3. Der Gemeinderat der Wohngemeinde entscheidet über die Bezahlung eines höchstens kostendeckenden Schulgeldes durch die Eltern. \*
 
 <sup>3</sup> Kinder und Jugendliche mit Aufenthalt in Heimen erfüllen ihre Schulpflicht in den Heimschulen oder den öffentlichen Schulen der Region.
 
@@ -90,7 +90,7 @@ beschliesst:
 
 <sup>1</sup> Das Schuljahr beginnt am zweiten Montag im August. Das erste Schulhalbjahr endet frühestens am dritten und spätestens am fünften Samstag nach Neujahr. Das zweite Schulhalbjahr endet mit den Sommerferien. Je zwei Wochen Frühlings-, Herbst- und Weihnachtsferien sowie drei Wochen Sommerferien werden für den Kanton einheitlich durch den Erziehungsrat festgelegt.[^1] \*
 
-<sup>2</sup> Den Rahmen für vier weitere Ferienwochen setzt das zuständige Departement nach Anhören der Schulpflegen fest. \*
+<sup>2</sup> Den Rahmen für vier weitere Ferienwochen setzt das zuständige Departement nach Anhören der Gemeinderäte fest. \*
 
 <sup>3</sup> In der Volksschule dauert der Unterricht von Montag bis Freitag. An den kantonalen Schulen werden die Unterrichtstage vom Regierungsrat festgelegt. \*
 
@@ -148,7 +148,7 @@ beschliesst:
 
 <sup>1</sup> Die Promotion innerhalb der Primarschule und der Oberstufe findet aufgrund eines leistungsbezogenen und selektiven Notenzeugnisses statt. Es können weitere Leistungsbelege beigezogen werden. Vorbehalten bleibt die Promotion von Schülerinnen und Schülern in der 1. Klasse der Primarschule sowie von Schülerinnen und Schülern mit besonderen schulischen Bedürfnissen. \*
 
-<sup>2</sup> Für den Stufen- und Typenwechsel gilt ein Empfehlungsverfahren. Bei fehlender Übereinstimmung zwischen der Schulpflege und den Eltern der betroffenen Schülerin oder des betroffenen Schülers können Stufen- und Typenwechsel von einer Prüfung abhängig gemacht werden.
+<sup>2</sup> Für den Stufen- und Typenwechsel gilt ein Empfehlungsverfahren. Bei Uneinigkeit können Stufen- und Typenwechsel von einer Prüfung abhängig gemacht werden. \*
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten zu allen schulischen Laufbahnentscheiden.
 
@@ -230,11 +230,15 @@ beschliesst:
 
 <sup>1</sup> Über den lehrplanmässigen Unterricht hinaus können die Gemeinden besondere Einrichtungen für den Instrumental- und Gesangsunterricht sowie für schulunterstützende Angebote wie namentlich die Aufgabenhilfe führen. \*
 
+###### § 17a \* Kirchlicher Religionsunterricht
+
+<sup>1</sup> Zur Erteilung des kirchlichen Religionsunterrichts sind den öffentlich-rechtlich anerkannten Religionsgemeinschaften für zwei Wochenstunden pro Abteilung innerhalb der Unterrichtszeit unentgeltlich geeignete Schulräume zur Verfügung zu stellen.
+
 ###### § 18 \* …
 
-###### § 18a \* Klassenlehrer
+###### § 18a \* Klassenlehrperson \*
 
-<sup>1</sup> Die Schulpflege bestimmt für jede Abteilung einen hauptverantwortlichen Klassenlehrer.
+<sup>1</sup> Für jede Abteilung ist eine hauptverantwortliche Lehrperson zu bestimmen. \*
 
 ### 2.2.1<sup>bis</sup>. Kindergarten \*
 
@@ -364,7 +368,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden bieten den Sprachheilunterricht an. Der Regierungsrat legt den Umfang fest. Bei den übrigen Massnahmen werden Angebot und Umfang mittels kantonaler Planung festgelegt.
 
-<sup>2</sup> Der Besuch des Sprachheilunterrichts setzt eine Abklärung durch eine Fachperson und die Zuweisung durch die Schulpflege voraus.
+<sup>2</sup> Der Besuch des Sprachheilunterrichts setzt eine Abklärung durch eine Fachperson voraus. \*
 
 ## 2.4. Mittelschulen
 
@@ -422,29 +426,23 @@ beschliesst:
 
 <sup>1</sup> Die Eltern beziehungsweise Pflegeeltern müssen die Lehrpersonen oder die Schulleitung über Verhaltensänderungen ihres Kinds oder über Ereignisse, die sich in dessen Umfeld abspielen, informieren, soweit dies für den Schulalltag von Bedeutung ist.
 
-<sup>2</sup> Die Eltern beziehungsweise Pflegeeltern haben die Pflicht, an Elternveranstaltungen oder Gesprächen teilzunehmen, die von der Schulpflege, der Schulleitung oder einer Lehrperson angeordnet werden.
+<sup>2</sup> Die Eltern beziehungsweise Pflegeeltern haben die Pflicht, an Elternveranstaltungen oder Gesprächen teilzunehmen, die vom Gemeinderat, der Schulleitung oder einer Lehrperson angeordnet werden. \*
 
-<sup>3</sup> Bleiben die Eltern beziehungsweise die Pflegeeltern den von der Schulpflege, der Schulleitung oder einer Lehrperson angeordneten Elternveranstaltungen oder Gesprächen unentschuldigt fern, können sie von der Schulpflege unter Androhung von Strafe vorgeladen werden. Folgen die Eltern beziehungsweise Pflegeeltern der Vorladung nicht, spricht die Schulpflege eine Busse aus. Im Wiederholungsfall erstattet die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.– zu bestrafen. \*
+<sup>3</sup> Bleiben die Eltern beziehungsweise die Pflegeeltern den vom Gemeinderat, von der Schulleitung oder einer Lehrperson angeordneten Elternveranstaltungen oder Gesprächen unentschuldigt fern, können sie vom Gemeinderat unter Androhung von Strafe vorgeladen werden. \*
+
+<sup>4</sup> Folgen die Eltern beziehungsweise Pflegeeltern der Vorladung nicht, spricht der Gemeinderat eine Busse von höchstens Fr. 500.– aus. Im Wiederholungsfall erstattet der Gemeinderat von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.– zu bestrafen. \*
 
 ###### § 37 \* Schulversäumnisse
 
 <sup>1</sup> Die Eltern beziehungsweise Pflegeeltern sind verantwortlich, dass ihr schulpflichtiges Kind die Schule regelmässig besucht.
 
-<sup>2</sup> Bei vorsätzlichem unentschuldigtem Fernhalten des Kinds von der Schule bis höchstens drei Schultage werden die Eltern beziehungsweise Pflegeeltern von der Schulpflege gemahnt und im Wiederholungsfall mit einer Busse bestraft.
+<sup>2</sup> Bei vorsätzlichem unentschuldigtem Fernhalten des Kinds von der Schule bis maximal drei Schultage werden die Eltern beziehungsweise Pflegeeltern vom Gemeinderat gemahnt und im Wiederholungsfall mit einer Busse von höchstens Fr. 500.– bestraft. \*
 
-<sup>3</sup> Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke und nötigenfalls Meldung an die Kindes- und Erwachsenenschutzbehörde gemäss Art. 307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) vom 10. Dezember 1907[^3]. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. \*
+<sup>3</sup> Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet der Gemeinderat von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke und nötigenfalls Meldung an die Kindes- und Erwachsenenschutzbehörde. \*
 
-###### § 37a \* Strafkompetenz der Schulpflege; Rechtsmittel
+<sup>4</sup> Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.– zu bestrafen. \*
 
-<sup>1</sup> Die Schulpflege kann gemäss den §§ 36a Abs. 3 und 37 Abs. 2 Bussen durch Strafbefehl bis höchstens Fr. 500.– aussprechen.
-
-<sup>2</sup> Gegen einen Strafbefehl kann die gebüsste Person bei der Schulpflege unter Ausschluss der Verwaltungsbeschwerde innert 20 Tagen schriftlich Einsprache erheben. Dadurch wird der Strafbefehl aufgehoben.
-
-<sup>3</sup> Die Einsprache erhebende Person ist zu einer Verhandlung vor die Schulpflege oder ein von ihr bestimmtes Mitglied vorzuladen. Die Schulpflege fällt einen begründeten Entscheid.
-
-<sup>4</sup> Gegen den Strafentscheid kann innert 20 Tagen nach Eröffnung bei der Bezirksgerichtspräsidentin beziehungsweise beim Bezirksgerichtspräsidenten als Einzelrichterin beziehungsweise als Einzelrichter schriftlich Beschwerde zum endgültigen Entscheid erhoben werden.
-
-<sup>5</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^4]. \*
+###### § 37a \* …
 
 ###### § 38 Unterrichtsbesuch; Dispensation; Urlaub \*
 
@@ -465,7 +463,7 @@ beschliesst:
 
 ###### § 38b \* 2. Anordnung durch Lehrpersonen der Volksschule
 
-<sup>1</sup> Die Lehrpersonen an der Volksschule können folgende Disziplinarmassnahmen anordnen:
+<sup>1</sup> Die Lehrpersonen an der Volksschule können folgende Disziplinarmassnahmen anordnen, die sofort vollstreckbar sind: \*
 
 - a) Ermahnung;
 - b) schriftliche Arbeit, die von der anordnenden Lehrperson zu kontrollieren ist;
@@ -475,9 +473,9 @@ beschliesst:
 
 <sup>2</sup> Ist die Betreuung durch die Eltern beziehungsweise Pflegeeltern im Falle eines Ausschlusses gemäss Absatz 1 lit. d und e während der Unterrichtszeit nicht gewährleistet, muss sie von der Schule organisiert werden. Allfällige Betreuungskosten sind von den Eltern zu tragen. Die Wohnortsgemeinde erlässt eine Kostenverfügung. Dagegen kann innert 30 Tagen von der Zustellung an Beschwerde beim Departement Bildung, Kultur und Sport geführt werden. \*
 
-###### § 38c \* 3. Anordnung durch Schulpflegen
+###### § 38c \* 3. Anordnung durch den Gemeinderat \*
 
-<sup>1</sup> Die Schulpflegen können folgende Disziplinarmassnahmen anordnen:
+<sup>1</sup> Der Gemeinderat kann folgende Disziplinarmassnahmen anordnen: \*
 
 - a) schriftlicher Verweis;
 - b) gemeinnützige Arbeitsleistung bis maximal sechs unterrichtsfreie Halbtage;
@@ -489,9 +487,9 @@ beschliesst:
 
 ###### § 38d \* 4. Anordnung durch das Departement Bildung, Kultur und Sport
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege einen befristeten vollständigen oder teilweisen Schulausschluss bis höchstens zwölf Schulwochen pro Schuljahr verfügen.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag des Gemeinderats einen befristeten vollständigen oder teilweisen Schulausschluss bis höchstens zwölf Schulwochen pro Schuljahr verfügen. \*
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege in Abstimmung mit der Kindes- und Erwachsenenschutzbehörde beziehungsweise der Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen, wenn der ordentliche Schulbetrieb auf andere Weise nicht gewährleistet werden kann. \*
+<sup>2</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag des Gemeinderats in Abstimmung mit der Kindes- und Erwachsenenschutzbehörde beziehungsweise der Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen, wenn der ordentliche Schulbetrieb auf andere Weise nicht gewährleistet werden kann. \*
 
 ###### § 38e \* 5. Beschäftigung während des Schulausschlusses; Finanzierung
 
@@ -503,17 +501,7 @@ beschliesst:
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten zum Schulausschluss.
 
-###### § 38f \* 6. Rechtsmittel
-
-<sup>1</sup> Disziplinarmassnahmen, die von Lehrpersonen an der Volksschule angeordnet werden, sind nicht mittels Beschwerde anfechtbar und sofort vollstreckbar.
-
-<sup>2</sup> Disziplinarmassnahmen, die von der Schulpflege angeordnet werden, können mittels Beschwerde zum endgültigen Entscheid an den Schulrat des Bezirks weitergezogen werden. Vorbehalten bleibt Absatz 3.
-
-<sup>3</sup> Folgende Disziplinarmassnahmen sind mittels Beschwerde an den Regierungsrat weiterziehbar: \*
-
-- a) der durch die Schulpflege oder das Departement Bildung, Kultur und Sport angeordnete befristete vollständige oder teilweise Schulausschluss;
-- b) die Wegweisung von der Schule nach Vollendung der Schulpflicht;
-- c) der Schulausschluss für die Dauer eines Verfahrens um Einweisung in ein Erziehungsheim.
+###### § 38f \* …
 
 ###### § 39 Schülermitsprache
 
@@ -541,13 +529,13 @@ beschliesst:
 
 <sup>2</sup> Die Lehrpersonen einer Schule bilden die Lehrerkonferenz. \*
 
-<sup>3</sup> Als Vertreter der Lehrerschaft nehmen die Rektoren an den Sitzungen der Schulpflege, beziehungsweise der Aufsichtskommission mit beratender Stimme teil.
+<sup>3</sup> Der Regierungsrat regelt das Mitspracherecht der Lehrerkonferenz und die Vertretung der Anliegen der Lehrerschaft in der Schulleitung und gegenüber den zuständigen Behörden durch Verordnung. \*
 
 ###### § 48 Kantonalkonferenz
 
-<sup>1</sup> Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden die Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement[^5].
+<sup>1</sup> Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden die Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement[^3].
 
-<sup>2</sup> Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner Bedeutung und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes[^6]. Sie hat das Recht der Antragstellung an Erziehungsrat und Erziehungsdepartement[^7].
+<sup>2</sup> Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner Bedeutung und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes[^4]. Sie hat das Recht der Antragstellung an Erziehungsrat und Erziehungsdepartement[^5].
 
 <sup>3</sup> Sie hat das Vorschlagsrecht für die Wahl von vier Mitgliedern des Erziehungsrates.
 
@@ -566,7 +554,7 @@ beschliesst:
 - c) wiederholt durch ihr Verhalten die Sicherstellung des ordentlichen Schulbetriebs ernsthaft gefährdet haben;
 - d) sonst offensichtlich unfähig sind, genügenden Unterricht zu erteilen.
 
-<sup>2</sup> Das zuständige Departement erlässt eine beschwerdefähige Verfügung, wenn eine Weitermeldung gemäss Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^8] notwendig erscheint.
+<sup>2</sup> Das zuständige Departement erlässt eine beschwerdefähige Verfügung, wenn eine Weitermeldung gemäss Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^6] notwendig erscheint.
 
 ###### § 50b \* …
 
@@ -594,7 +582,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden sind verpflichtet, die Volksschule einschliesslich der Sonderschulen selbst zu führen oder sich an einer entsprechenden Kreisschule zu beteiligen beziehungsweise das Schulgeld für Kinder mit Aufenthalt auf ihrem Gebiet zu übernehmen. \*
 
-<sup>2</sup> Die Errichtung neuer Schulen und Abteilungen bedarf der Zustimmung des zuständigen Departements; es kann nach Anhören von Gemeinderat und Schulpflege die Errichtung neuer und die Aufhebung bisheriger Abteilungen anordnen. \*
+<sup>2</sup> Die Errichtung neuer Schulen bedarf der Zustimmung des zuständigen Departements. \*
 
 <sup>3</sup> Gemeinden und Gemeindeverbände, die einen Kindergarten, eine Einschulungsklasse, eine Kleinklasse, eine unterstützte Regelklasse, eine Schule der Oberstufe oder eine Sonderschule führen, sind im Rahmen der zulässigen Schülerzahlen der Abteilungen verpflichtet, Kinder aus anderen Gemeinden, in denen keine solchen Schulen bestehen, unter den gleichen Voraussetzungen aufzunehmen wie Kinder mit Aufenthalt in der Gemeinde selbst. \*
 
@@ -634,7 +622,9 @@ beschliesst:
 
 <sup>2</sup> Der Kreisschulverband übernimmt für seine Schulen die Rechte und Pflichten der beteiligten Gemeinden.
 
-<sup>3</sup> Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^9]. Die Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein zusätzliches Organ.
+<sup>3</sup> Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^7]. Der Vorstand übernimmt dabei die Funktion des Gemeinderats und konstituiert sich selbst. In der Regel soll ihm mindestens eine Vertreterin oder ein Vertreter pro angeschlossene Gemeinde angehören; er muss aber insgesamt mindestens drei Mitglieder umfassen. \*
+
+<sup>4</sup> Bei Kreisschulen, die vertraglich gemeinsam mit anderen Gemeinden geführt werden, kann den Mitgliedern von Gemeinderäten dieser Gemeinden in Bezug auf die im betreffenden Vertrag geregelten schulischen Angelegenheiten Einsitz mit beratender Stimme, abgestuftem oder vollem Stimmrecht in den Gemeinderäten der Standortgemeinden eingeräumt werden. \*
 
 ###### § 56a \* …
 
@@ -660,7 +650,7 @@ beschliesst:
 
 ###### § 58 \* Bewilligung; Nachweis des genügenden Unterrichts
 
-<sup>1</sup> Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^10]. \*
+<sup>1</sup> Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006[^8]. \*
 
 <sup>2</sup> Der Regierungsrat legt zur Sicherung einer den öffentlichen Schulen gleichwertigen Ausbildung die Bewilligungsvoraussetzungen fest. Die jeweilige Trägerschaft einer Privatschule muss vertrauenswürdig sein und Gewähr dafür bieten, dass die Schülerinnen und Schüler nicht Einflüssen ausgesetzt werden, die denjenigen Zielen der öffentlichen Schulen zuwiderlaufen, die sich aus der Präambel dieses Gesetzes ergeben.
 
@@ -803,7 +793,7 @@ beschliesst:
 
 <sup>2</sup> Der Grosse Rat legt die Zusammensetzung des Personalaufwands, die Berechnung sowie den Prozentsatz der Beteiligung gemäss Absatz 1 fest.
 
-<sup>3</sup> Bei Versetzungen in den vorzeitigen Ruhestand gemäss § 2 Abs. 2 des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^11] können die betreffenden Gemeinden an den Kosten beteiligt werden. Der Umfang bemisst sich am Prozentsatz, gemäss Absatz 2.
+<sup>3</sup> Bei Versetzungen in den vorzeitigen Ruhestand gemäss § 2 Abs. 2 des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^9] können die betreffenden Gemeinden an den Kosten beteiligt werden. Der Umfang bemisst sich am Prozentsatz, gemäss Absatz 2.
 
 <sup>4</sup> Der Kanton kann sich am Personalaufwand der Gemeinden oder Gemeindeverbände für weitere durch die Gesetzgebung vorgesehene Funktionen beteiligen. Der Grosse Rat regelt durch Dekret die Einzelheiten.
 
@@ -829,43 +819,31 @@ beschliesst:
 
 # 7. Behörden
 
-## 7.1. Schulpflege
+## 7.1. Gemeinderat \*
 
-###### § 69 Zusammensetzung
+###### § 69 \* …
 
-<sup>1</sup> Als Behörde für das Volksschulwesen besteht in jeder Gemeinde eine Schulpflege von mindestens 3 Mitgliedern. \*
+###### § 70 \* …
 
-<sup>2</sup> Für Schulen von Kreisschulverbänden ist die Kreisschulpflege zuständig. Die Bestimmungen über die Schulpflege gelten sinngemäss für die Kreisschulpflege. \*
+###### § 71 \* Aufgaben im schulischen Bereich \*
 
-<sup>3</sup> Die Schulpflege konstituiert sich selbst.
+<sup>1</sup> Der Gemeinderat ist verantwortlich für die Führung der Volksschule und beaufsichtigt die private Schulung. Er trifft alle Entscheidungen, die mit einem ordentlichen Rechtsmittel angefochten werden können. \*
 
-<sup>4</sup> Bei Kreisschulen, die vertraglich gemeinsam mit anderen Gemeinden geführt werden, kann den Mitgliedern von Schulpflegen dieser Gemeinden Sitz mit beratender Stimme, abgestuftem oder vollem Stimmrecht in den Schulpflegen der Standortgemeinden eingeräumt werden. \*
+<sup>1<sup>bis</sup></sup> Er kann seine Entscheidungsbefugnisse durch Reglement an eines seiner Mitglieder oder an die Schulleitung delegieren. § 39 Abs. 2 des Gemeindegesetzes kommt in diesem Fall nicht zur Anwendung. \*
 
-###### § 70 Kommissionen
+<sup>2</sup> Die Schulleitung führt die Schule operativ und entlastet den Gemeinderat. Sie nimmt die interne Qualitätssicherung und -entwicklung wahr und ist dem Gemeinderat unterstellt. \*
 
-<sup>1</sup> Für die Betreuung und Beaufsichtigung einzelner Bereiche kann die Schulpflege auf ihre Amtsdauer besondere Kommissionen von wenigstens 3 Mitgliedern wählen. \*
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten zur Schulleitung durch Verordnung. \*
 
-<sup>2</sup> Ein Vertreter der Lehrerschaft nimmt an den Sitzungen mit beratender Stimme teil.
-
-###### § 71 \* Aufgaben
-
-<sup>1</sup> Die Schulpflege ist verantwortlich für die Führung der Volksschule und beaufsichtigt die private Schulung. Sie trifft alle Entscheidungen, die mit einem ordentlichen Rechtsmittel angefochten werden können. \*
-
-<sup>2</sup> Die Schulleitung führt die Schule operativ und entlastet die Schulpflege. Sie nimmt die interne Qualitätssicherung und -entwicklung wahr und ist der Schulpflege unterstellt.
-
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten zur Schulleitung. Er kann für kleine Schulen von der Einsetzung einer Schulleitung absehen und die entsprechenden Kompetenzen bei der Schulpflege belassen.
-
-###### § 72 Kirchlicher Religionsunterricht
-
-<sup>1</sup> Zur Erteilung des kirchlichen Religionsunterrichtes sind den öffentlichrechtlich anerkannten Religionsgemeinschaften für zwei Wochenstunden pro Abteilung innerhalb der Unterrichtszeit unentgeltlich geeignete Schulräume zur Verfügung zu stellen.
+###### § 72 \* …
 
 ###### § 73 Laufbahnentscheide \*
 
-<sup>1</sup> Die Schulpflege trifft alle Laufbahnentscheide, wenn sich die Eltern der Beurteilung der beteiligten Lehrpersonen nicht anschliessen können. \*
+<sup>1</sup> Der Gemeinderat trifft alle Laufbahnentscheide, wenn sich die betroffene Schülerin, der betroffene Schüler beziehungsweise deren Eltern der Beurteilung der beteiligten Lehrpersonen nicht anschliessen können. \*
 
-<sup>2</sup> Die Schulpflege entscheidet über die Zuweisung von Kindern und Jugendlichen mit Behinderungen oder erheblichen sozialen Beeinträchtigungen in Regelklassen oder in die Sonderschulung. \*
+<sup>2</sup> Er entscheidet über die Zuweisung von Kindern und Jugendlichen mit Behinderungen oder erheblichen sozialen Beeinträchtigungen in die Sonderschulung. \*
 
-<sup>2<sup>bis</sup></sup> Liegt beim Übertritt von einer staatlich anerkannten Privatschule in die öffentliche Schule eine entsprechende Empfehlung vor, wird die Schülerin oder der Schüler ohne weiteren Entscheid der Schulpflege aufgenommen. \*
+<sup>2<sup>bis</sup></sup> Liegt beim Übertritt von einer staatlich anerkannten Privatschule in die öffentliche Volksschule eine entsprechende Empfehlung vor, wird die Schülerin oder der Schüler ohne weiteren Entscheid des Gemeinderats aufgenommen. \*
 
 <sup>3</sup> … \*
 
@@ -875,17 +853,15 @@ beschliesst:
 
 ###### § 73a \* Weiterbildung
 
-<sup>1</sup> Der Kanton kann für Mitglieder von Schulpflegen Weiterbildungskurse anbieten.
+<sup>1</sup> Der Kanton kann für Mitglieder von Gemeinderäten Weiterbildungskurse anbieten. \*
 
 <sup>2</sup> Er verrechnet die Kosten der Gemeinde oder dem Gemeindeverband weiter.
 
-###### § 74 Kompetenzgeld
-
-<sup>1</sup> Zur Bestreitung besonderer nicht voraussehbarer Bedürfnisse der Schule ist der Schulpflege alljährlich ein angemessener Budgetkredit einzuräumen. \*
+###### § 74 \* …
 
 ###### § 75 Beschwerderecht
 
-<sup>1</sup> Gegen Entscheide der Schulpflege kann innert 30 Tagen von der Zustellung an Beschwerde beim Schulrat des Bezirks geführt werden.Vorbehalten bleibt die Zuständigkeit der Bezirksgerichtspräsidentin beziehungsweise des Bezirksgerichtspräsidenten gemäss § 37a Abs. 4 sowie die für dieses Verfahren geltenden Fristen. \*
+<sup>1</sup> Gegen kommunale Entscheidungen in Schulangelegenheiten kann innert 30 Tagen von der Zustellung an Beschwerde beim Schulrat des Bezirks geführt werden. Vorbehalten bleiben die Rechtsmittel in Strafsachen gemäss § 112 des Gemeindegesetzes. \*
 
 ## 7.2. Schulrat des Bezirks
 
@@ -903,19 +879,19 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Der Schulrat des Bezirks entscheidet über Beschwerden gegen Entscheide der Schulpflegen des Bezirks, wenn es sich nicht um solche des Strafverfahrens gemäss § 37a handelt. \*
+<sup>3</sup> Der Schulrat des Bezirks ist die erste Beschwerdeinstanz in Schulangelegenheiten. \*
 
-<sup>4</sup> Er führt nach Bedarf Orientierungs- und Weiterbildungsveranstaltungen für die Schulpflegen des Bezirks durch und kann dazu die Unterstützung des zuständigen Departements anfordern. \*
+<sup>4</sup> Er führt nach Bedarf Orientierungs- und Weiterbildungsveranstaltungen für Mitglieder der Gemeinderäte und Schulleitungen des Bezirks durch und kann dazu die Unterstützung des zuständigen Departements anfordern. \*
 
 ###### § 78 \* Beschwerderecht
 
-<sup>1</sup> Gegen Entscheide des Schulrats des Bezirks kann innert 30 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt werden; vorbehalten bleibt § 38f Abs. 2 dieses Gesetzes.
+<sup>1</sup> Gegen Entscheide des Schulrats des Bezirks kann innert 30 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt werden. \*
 
 ## 7.3. Erziehungsrat
 
 ###### § 79 Zusammensetzung und Wahl
 
-<sup>1</sup> Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des Erziehungsdepartementes[^12]; die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
+<sup>1</sup> Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des Erziehungsdepartementes[^10]; die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
 
 ###### § 80 Aufgaben
 
@@ -951,7 +927,7 @@ beschliesst:
 
 ###### § 86a \* Berichterstattung
 
-<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^13] unterstellten Personals per Stichtag 1. November.
+<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^11] unterstellten Personals per Stichtag 1. November.
 
 ###### § 87 \* …
 
@@ -981,15 +957,13 @@ beschliesst:
 
 ###### § 90 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^14] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^15].
+<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^12] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^13].
 
 ###### § 90a \* …
 
 ###### § 90b \* …
 
-###### § 90c \* Einschulung
-
-<sup>1</sup> Der Gemeinderat entscheidet auf Antrag der Schulpflege über eine Staffelung der Verschiebung des Einschulungsstichtags gemäss § 4 Abs. 2. Die Verschiebung muss spätestens bis zum Schuljahresbeginn 2018/19 vollzogen sein.
+###### § 90c \* …
 
 ###### § 90d \* Organisation der Bezirksschulen
 
@@ -1017,7 +991,7 @@ Sieber
 
 *Angenommen in der Volksabstimmung vom 27. September 1981.*
 
-*Inkrafttreten: 1. April 1982*[^16]*; §§ 42 und 43: 1. August 1984*[^17]
+*Inkrafttreten: 1. April 1982*[^14]*; §§ 42 und 43: 1. August 1984*[^15]
 
 Bd. 10 S. 529
 
@@ -1346,6 +1320,52 @@ Bd. 10 S. 529
 | 22.11.2016 | 01.01.2018 | § 65 | aufgehoben | 2017/8-02 |
 | 25.10.2017 | 01.08.2018 | § 14b | eingefügt | 2018/4-02 |
 | 01.05.2019 | 01.08.2020 | § 13a Abs. 1 | geändert | 2019/3-09 |
+| 10.12.2019 | 01.01.2022 | § 4 Abs. 4 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 5 Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 6 Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 7 Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 13a Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 17a | eingefügt | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 18a | Titel geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 18a Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 29a Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 36a Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 36a Abs. 3 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 36a Abs. 4 | eingefügt | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 37 Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 37 Abs. 3 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 37 Abs. 4 | eingefügt | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 37a | aufgehoben | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 38b Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 38c | Titel geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 38c Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 38d Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 38d Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 38f | aufgehoben | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 47 Abs. 3 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 52 Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 56 Abs. 3 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 56 Abs. 4 | eingefügt | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | Titel 7.1. | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 69 | aufgehoben | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 70 | aufgehoben | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 71 | Titel geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 71 Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 71 Abs. 1<sup>bis</sup> | eingefügt | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 71 Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 71 Abs. 3 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 72 | aufgehoben | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 73 Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 73 Abs. 2 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 73 Abs. 2<sup>bis</sup> | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 73a Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 74 | aufgehoben | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 75 Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 77 Abs. 3 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 77 Abs. 4 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 78 Abs. 1 | geändert | 2021/12-03 |
+| 10.12.2019 | 01.01.2022 | § 90c | aufgehoben | 2021/12-03 |
+| 15.12.2020 | 01.01.2022 | § 58 Abs. 1 | geändert | 2021/12-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1367,13 +1387,17 @@ Bd. 10 S. 529
 | § 4 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 4 Abs. 3 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 4 Abs. 4 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 4 Abs. 4 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 5 | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
 | § 5 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
 | § 5 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 5 Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 6 | 17.03.1998 | 01.08.1998 | Titel geändert | 1998 S. 175 |
 | § 6 Abs. 2 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
+| § 6 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 7 Abs. 1 | 17.12.2002 | 01.01.2005 | geändert | 2004 S. 155 |
 | § 7 Abs. 2 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
+| § 7 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 7 Abs. 3 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 7 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 7 Abs. 4 | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
@@ -1395,6 +1419,7 @@ Bd. 10 S. 529
 | § 13 Abs. 3 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 13a | 04.12.2007 | 01.08.2010 | eingefügt | 2010 S. 39 |
 | § 13a Abs. 1 | 01.05.2019 | 01.08.2020 | geändert | 2019/3-09 |
+| § 13a Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 13b | 02.07.2014 | 01.08.2015 | eingefügt | 2015/2-02 |
 | § 14 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 14 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
@@ -1423,8 +1448,11 @@ Bd. 10 S. 529
 | § 16a | 22.11.2016 | 01.01.2018 | eingefügt | 2017/8-02 |
 | § 17 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
 | § 17 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 17a | 10.12.2019 | 01.01.2022 | eingefügt | 2021/12-03 |
 | § 18 | 17.03.1998 | 01.08.1998 | aufgehoben | 1998 S. 175 |
 | § 18a | 11.01.2000 | 01.01.2003 | eingefügt | 2002 S. 329 |
+| § 18a | 10.12.2019 | 01.01.2022 | Titel geändert | 2021/12-03 |
+| § 18a Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | Titel 2.2.1<sup>bis</sup>. | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 18b | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 18c | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
@@ -1460,16 +1488,24 @@ Bd. 10 S. 529
 | § 29 | 02.05.2006 | 01.01.2007 | totalrevidiert | 2006 S. 132 |
 | § 29 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 29a | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 132 |
+| § 29a Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 33a | 13.09.2016 | 01.08.2017 | eingefügt | 2017/5-06 |
 | Titel 2.5. | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
 | § 34 | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
 | Titel 3. | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
 | § 36a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 36a Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 36a Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
+| § 36a Abs. 3 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 36a Abs. 4 | 10.12.2019 | 01.01.2022 | eingefügt | 2021/12-03 |
 | § 37 | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
+| § 37 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 37 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 37 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 37 Abs. 3 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 37 Abs. 4 | 10.12.2019 | 01.01.2022 | eingefügt | 2021/12-03 |
 | § 37a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 37a | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 37a Abs. 5 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 38 | 17.03.1998 | 01.08.1998 | Titel geändert | 1998 S. 175 |
 | § 38 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
@@ -1478,13 +1514,19 @@ Bd. 10 S. 529
 | § 38 Abs. 4 | 17.03.1998 | 01.08.1998 | aufgehoben | 1998 S. 175 |
 | § 38a | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
 | § 38b | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 38b Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 38b Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 363 |
 | § 38c | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 38c | 10.12.2019 | 01.01.2022 | Titel geändert | 2021/12-03 |
+| § 38c Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 38d | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 38d Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 38d Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 38d Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 38e | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 38e Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 363 |
 | § 38f | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 38f | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 38f Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 363 |
 | § 40 | 16.05.2000 | 01.04.2001 | aufgehoben | 2000 S. 242 |
 | § 41 | 17.12.2002 | 01.01.2005 | aufgehoben | 2004 S. 155 |
@@ -1495,6 +1537,7 @@ Bd. 10 S. 529
 | § 46 | 17.12.2002 | 01.01.2005 | aufgehoben | 2004 S. 155 |
 | § 47 Abs. 1 | 17.12.2002 | 01.01.2005 | aufgehoben | 2004 S. 155 |
 | § 47 Abs. 2 | 17.12.2002 | 01.01.2005 | geändert | 2004 S. 155 |
+| § 47 Abs. 3 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 49 | 17.12.2002 | 01.01.2005 | aufgehoben | 2004 S. 155 |
 | § 50 | 17.12.2002 | 01.01.2005 | aufgehoben | 2004 S. 155 |
 | Titel 3.3. | 17.12.2002 | 01.01.2005 | geändert | 2004 S. 156 |
@@ -1508,6 +1551,7 @@ Bd. 10 S. 529
 | § 51a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-3, AGS 2010/5-4 |
 | § 52 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 52 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 52 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 52 Abs. 3 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 52 Abs. 4 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 52 Abs. 5 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
@@ -1518,6 +1562,8 @@ Bd. 10 S. 529
 | § 55 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
 | Titel 4.1.3. | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 56 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
+| § 56 Abs. 3 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 56 Abs. 4 | 10.12.2019 | 01.01.2022 | eingefügt | 2021/12-03 |
 | § 56a | 22.06.2004 | 01.03.2005 | totalrevidiert | 2005 S. 66 |
 | § 56a | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 57 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
@@ -1534,6 +1580,7 @@ Bd. 10 S. 529
 | Titel 4.2. | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 58 | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
 | § 58 Abs. 1 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 132 |
+| § 58 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 58a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 58b | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 58b | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
@@ -1616,28 +1663,43 @@ Bd. 10 S. 529
 | § 68 | 02.05.2006 | 01.01.2007 | totalrevidiert | 2006 S. 133 |
 | § 68a | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 133 |
 | § 68a | 12.01.2016 | 01.08.2016 | aufgehoben | 2016/4-01 |
+| Titel 7.1. | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 69 | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 69 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 69 Abs. 2 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 69 Abs. 4 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
+| § 70 | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 70 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 71 | 17.12.2002 | 01.01.2005 | totalrevidiert | 2004 S. 157 |
+| § 71 | 10.12.2019 | 01.01.2022 | Titel geändert | 2021/12-03 |
 | § 71 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 71 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 71 Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 71 Abs. 1<sup>bis</sup> | 10.12.2019 | 01.01.2022 | eingefügt | 2021/12-03 |
+| § 71 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 71 Abs. 3 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 72 | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 73 | 01.03.2005 | 01.08.2005 | Titel geändert | 2005 S. 254 |
 | § 73 Abs. 1 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 133 |
 | § 73 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 73 Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 73 Abs. 2 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 73 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 73 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 73 Abs. 2<sup>bis</sup> | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 73 Abs. 2<sup>bis</sup> | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 73 Abs. 2<sup>bis</sup> | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 73 Abs. 3 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 133 |
 | § 73 Abs. 3 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 73 Abs. 4 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 133 |
 | § 73 Abs. 4 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 73 Abs. 5 | 01.03.2005 | 01.08.2005 | aufgehoben | 2005 S. 254 |
 | § 73a | 17.12.2002 | 01.01.2005 | eingefügt | 2004 S. 157 |
+| § 73a Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 74 | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 74 Abs. 1 | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 75 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
+| § 75 Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 76 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 76 Abs. 2 | 07.03.2000 | 01.07.2000 | aufgehoben | 2000 S. 89 |
 | § 76 Abs. 3 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
@@ -1647,8 +1709,11 @@ Bd. 10 S. 529
 | § 77 Abs. 3 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 416 |
 | § 77 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 77 Abs. 3 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
+| § 77 Abs. 3 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 77 Abs. 4 | 13.09.2016 | 01.01.2017 | eingefügt | 2016/7-07 |
+| § 77 Abs. 4 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 78 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 363 |
+| § 78 Abs. 1 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 80 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 80 Abs. 2, lit. c) | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 82 | 17.12.2002 | 01.01.2005 | aufgehoben | 2004 S. 157 |
@@ -1668,6 +1733,7 @@ Bd. 10 S. 529
 | § 90b | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 90b | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 90c | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
+| § 90c | 10.12.2019 | 01.01.2022 | aufgehoben | 2021/12-03 |
 | § 90d | 08.11.2011 | 01.08.2014 | eingefügt | 2012/7-04 |
 | § 91 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 91 Abs. 3 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
@@ -1675,18 +1741,16 @@ Bd. 10 S. 529
 
 [^1]: Vorzeitige Inkraftsetzung auf den 1. Dezember 2003 mit RRB vom 15. Oktober 2003 (AGS 2003 S. 250).
 [^2]: SAR 400.300
-[^3]: SR 210
-[^4]: SR 311.0
+[^3]: Heute: Departement Bildung, Kultur und Sport
+[^4]: Heute: Departement Bildung, Kultur und Sport
 [^5]: Heute: Departement Bildung, Kultur und Sport
-[^6]: Heute: Departement Bildung, Kultur und Sport
-[^7]: Heute: Departement Bildung, Kultur und Sport
-[^8]: SAR 400.700
-[^9]: SAR 171.100
-[^10]: SAR 428.500
-[^11]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
-[^12]: Heute: Departement Bildung, Kultur und Sport
-[^13]: SAR 411.200
-[^14]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
-[^15]: AGS Bd. 1 S. 87
-[^16]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
-[^17]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
+[^6]: SAR 400.700
+[^7]: SAR 171.100
+[^8]: SAR 428.500
+[^9]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
+[^10]: Heute: Departement Bildung, Kultur und Sport
+[^11]: SAR 411.200
+[^12]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
+[^13]: AGS Bd. 1 S. 87
+[^14]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
+[^15]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
