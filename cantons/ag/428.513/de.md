@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2861/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/3071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen \*
 
-(V Schulung und Förderung bei Behinderungen)
+(VSBF)
 
-Vom 08.11.2006 (Stand 01.08.2020)
+Vom 08.11.2006 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 15 Abs. 6, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3 sowie 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1] und § 3 Abs. 3 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^2], \*
+gestützt auf die §§ 15 Abs. 6, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3 sowie 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1] und § 3 Abs. 3 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006[^2], \*
 
 beschliesst:
 
@@ -33,10 +33,12 @@ beschliesst:
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Die Bestimmungen zur Sonderschulung sowie zu den besonderen Förder- und Stützmassnahmen gelten \*
+<sup>1</sup> Die Bestimmungen zur Sonderschulung sowie zu den besonderen Förder- und Stützmassnahmen gelten für \*
 
-- a) für Sonderschulen, Ambulatorien und Durchführungsstellen von besonderen Förder- und Stützmassnahmen mit öffentlicher Trägerschaft sowie
-- b) für die vom Kanton anerkannten Sonderschulen, Ambulatorien und Durchführungsstellen mit privater Trägerschaft.
+- a) \* Sonderschulen mit öffentlich-rechtlicher Trägerschaft gemäss § 2 der Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung, BeV) vom 8. November 2006[^3],
+- a<sup>bis</sup>) \* Einrichtungen für besondere Förder- und Stützmassnahmen mit öffentlich-rechtlicher Trägerschaft gemäss § 1 BeV,
+- b) \* vom Kanton anerkannte Sonderschulen mit privatrechtlicher Trägerschaft gemäss § 2 BeV,
+- c) \* vom Kanton anerkannte Einrichtungen für besondere Förder- und Stützmassnahmen mit privatrechtlicher Trägerschaft gemäss § 1 BeV.
 
 ###### § 2a \* Behinderung
 
@@ -83,7 +85,7 @@ beschliesst:
 
 ###### § 6 \* …
 
-###### § 6a \* Planung und Durchführung
+###### § 6a \* Förder- und Sprachheilunterricht \*
 
 <sup>1</sup> Die Schulleitung plant den Förder- und den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen.
 
@@ -99,7 +101,7 @@ beschliesst:
 
 ###### § 9 \* Bildungsziele und Beurteilung
 
-<sup>1</sup> Grundsätzlich gelten für Kinder und Jugendliche mit Behinderungen die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Kinder und Jugendlichen angepasst sind. Gestützt darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den Regelungen der Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009[^3]. \*
+<sup>1</sup> Grundsätzlich gelten für Kinder und Jugendliche mit Behinderungen die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Kinder und Jugendlichen angepasst sind. Gestützt darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den Regelungen der Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009[^4]. \*
 
 # 3. Sonderschulung
 
@@ -141,13 +143,13 @@ beschliesst:
 
 <sup>2</sup> Die Sonderkindergärten und Sonderschulen übernehmen die notwendigen Transportkosten.
 
-<sup>3</sup> Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 70 Rappen (Personenwagen) oder die Auslagen für Taxifahrten vergütet. \*
+<sup>3</sup> Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 70 Rappen (Personenwagen) oder die Auslagen einer kostengünstigen Variante für Taxifahrten vergütet. \*
 
-<sup>4</sup> Können sich die Schule und die gesetzliche Vertretung der Schülerin oder des Schülers über die Modalitäten des Transports und den Kostenersatz nicht einigen, entscheidet darüber das Departement Bildung, Kultur und Sport. \*
+<sup>4</sup> Können sich die Schule und die gesetzliche Vertretung der Schülerin oder des Schülers über die Modalitäten des Transports und den Kostenersatz nicht einigen, entscheidet das Departement Bildung, Kultur und Sport (BKS). \*
 
-###### § 14 Verpflegung und Betreuung über Mittag
+###### § 14 Verpflegung und Betreuung \*
 
-<sup>1</sup> Die Tagessonderkindergärten und Tagessonderschulen organisieren für ihre Schülerinnen und Schüler Verpflegung und Betreuung über Mittag.
+<sup>1</sup> Die Tagessonderkindergärten und Tagessonderschulen organisieren für ihre Schülerinnen und Schüler Verpflegung und Betreuung über Mittag. Sie können eine Betreuung an schulfreien Nachmittagen anbieten. \*
 
 ## 3.2. Zuweisung
 
@@ -159,19 +161,19 @@ beschliesst:
 - b) \* beim Kind oder Jugendlichen ein Bedarf nach Sonderschulung ausgewiesen ist,
 - c) \* …
 - d) es sich beim vorgesehenen Sonderkindergarten beziehungsweise der vorgesehenen Sonderschule um eine kantonale oder eine vom Kanton anerkannte Einrichtung handelt,
-- e) im Falle einer ausserkantonalen Platzierung die Bewilligung des Departements Bildung, Kultur und Sport gemäss Betreuungsgesetzgebung vorliegt.
+- e) \* im Falle einer ausserkantonalen Platzierung die Bewilligung des BKS gemäss Betreuungsgesetzgebung vorliegt.
 
 <sup>2</sup> … \*
 
 ###### § 16 Zuständigkeit
 
-<sup>1</sup> Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die Zuweisung in einen Tagessonderkindergarten oder in eine Tagessonderschule.
+<sup>1</sup> Der Gemeinderat am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die Zuweisung in einen Tagessonderkindergarten oder in eine Tagessonderschule. \*
 
-<sup>2</sup> Die Schulpflege am zivilrechtlichen Wohnsitz des Kinds oder Jugendlichen entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Zuweisung in einen stationären Sonderkindergarten oder in eine stationäre Sonderschule. Unterbringungen gegen den Willen der Inhaber der elterlichen Sorge erfolgen nach den Bestimmungen des Kindsschutzrechts durch die Kindes- und Erwachsenenschutzbehörde. \*
+<sup>2</sup> Der Gemeinderat am zivilrechtlichen Wohnsitz des Kinds oder Jugendlichen entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Zuweisung in einen stationären Sonderkindergarten oder in eine stationäre Sonderschule. Unterbringungen gegen den Willen der Inhaber der elterlichen Sorge erfolgen nach den Bestimmungen des Kindsschutzrechts durch die Kindes- und Erwachsenenschutzbehörde. \*
 
-<sup>3</sup> Bei ausserkantonalen Platzierungen ist die zuweisende Behörde zuständig für das rechtzeitige Einholen der erforderlichen Bewilligung des Departements Bildung, Kultur und Sport. \*
+<sup>3</sup> Bei ausserkantonalen Platzierungen ist die zuweisende Behörde zuständig für das rechtzeitige Einholen der erforderlichen Bewilligung des BKS. \*
 
-<sup>4</sup> Bei Platzierungen in Sonderkindergärten und Sonderschulen, die ohne Zustimmung der zuständigen Schulpflege erfolgen, entfällt jede Leistungspflicht von Kanton und Gemeinden.
+<sup>4</sup> Bei Platzierungen in Sonderkindergärten und Sonderschulen, die ohne Zustimmung des zuständigen Gemeinderats erfolgen, entfällt jede Leistungspflicht von Kanton und Gemeinden. \*
 
 ###### § 17 \* Abklärungen
 
@@ -205,7 +207,7 @@ beschliesst:
 
 <sup>1</sup> Aus gesundheitlichen Gründen kann das Unterrichtspensum einer Schülerin oder eines Schülers auf Gesuch der Inhaber der elterlichen Sorge hin reduziert werden. Dem Gesuch muss ein Arztzeugnis beiliegen.
 
-<sup>2</sup> Zuständig für den Entscheid ist die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen beziehungsweise am zivilrechtlichen Wohnsitz bei stationärer Sonderschulung.
+<sup>2</sup> Zuständig für den Entscheid ist der Gemeinderat am Aufenthaltsort des Kinds oder Jugendlichen beziehungsweise am zivilrechtlichen Wohnsitz bei stationärer Sonderschulung. \*
 
 # 4. Besondere Förder- und Stützmassnahmen
 
@@ -227,7 +229,8 @@ beschliesst:
 
 - a) Erfassung und Abklärung der Behinderungen, Beeinträchtigungen und Entwicklungsmöglichkeiten,
 - b) heilpädagogische Förderung,
-- c) fachliche Beratung und Anleitung der Eltern.
+- c) \* fachliche Beratung und Anleitung der Eltern,
+- d) \* fachliche Beratung und Anleitung von Fachpersonen in Kindertagesstätten oder Spielgruppen sowie von Tagesfamilien.
 
 <sup>2</sup> Die heilpädagogische Früherziehung endet spätestens zwei Jahre nach der Einschulung. \*
 
@@ -263,7 +266,7 @@ beschliesst:
 
 ###### § 27 Behinderungsspezifische Beratung und Begleitung
 
-<sup>1</sup> Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung oder einer tiefgreifenden Entwicklungsstörung umfasst \*
+<sup>1</sup> Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung, einer tiefgreifenden Entwicklungsstörung oder einer erheblichen kognitiven Beeinträchtigung umfasst \*
 
 - a) Abklärungen und Kontrollen,
 - b) fachliche Beratung und Begleitung der Kinder und Jugendlichen,
@@ -274,27 +277,27 @@ beschliesst:
 
 ###### § 28 Logopädie für Säuglinge und Kleinkinder, heilpädagogische Früherziehung
 
-<sup>1</sup> Die Leitung der Durchführungsstelle von Logopädie für Säuglinge und Kleinkinder beziehungsweise die Leitung des heilpädagogischen Früherziehungsdiensts entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Säuglinge und Kleinkinder zur Erfassung, Abklärung, Förderung und Therapie.
+<sup>1</sup> Die Leitungen der Fachstellen für Logopädie bei Säuglingen und Kleinkindern beziehungsweise die Leitungen der Fachstellen für heilpädagogische Früherziehung entscheiden mit dem Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Säuglinge und Kleinkinder zur Erfassung, Abklärung, Förderung und Therapie. \*
 
 <sup>2</sup> Logopädische Therapie bei schweren Ess- und Trinkstörungen und heilpädagogische Förderung setzen eine fachärztliche Untersuchung voraus. \*
 
-<sup>3</sup> Die Leitung entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
+<sup>3</sup> Die Leitungen der Fachstellen entscheiden nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen. \*
 
-<sup>4</sup> Für Massnahmen eines vom Kanton nicht anerkannten Früherziehungsdiensts oder einer vom Kanton nicht anerkannten Durchführungsstelle entfällt jede Leistungspflicht von Kanton und Gemeinden.
+<sup>4</sup> Für Massnahmen einer vom Kanton nicht anerkannten Fachstelle entfällt jede Leistungspflicht von Kanton und Gemeinden. \*
 
 ###### § 29 Psychomotorik-Therapie
 
-<sup>1</sup> Die Leitung des Ambulatoriums für Psychomotorik-Therapie entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Kinder und Jugendlichen zur Abklärung und Therapie sowie über weitere Massnahmen.
+<sup>1</sup> Die Leitungen der Fachstellen für Psychomotorik-Therapie entscheiden mit dem Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Kinder und Jugendlichen zur Abklärung und Therapie sowie über weitere Massnahmen. \*
 
 <sup>2</sup> Die Therapie setzt eine fachärztliche Untersuchung voraus.
 
-<sup>3</sup> Die Leitung entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
+<sup>3</sup> Die Leitungen der Fachstellen entscheiden nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen. \*
 
-<sup>4</sup> Für Massnahmen eines vom Kanton nicht anerkannten Ambulatoriums entfällt jede Leistungspflicht von Kanton und Gemeinden.
+<sup>4</sup> Für Massnahmen einer vom Kanton nicht anerkannten Fachstelle entfällt jede Leistungspflicht von Kanton und Gemeinden. \*
 
 ###### § 30 Sprachheilunterricht, Zuweisung und Abklärung
 
-<sup>1</sup> Die Zuweisung zum Sprachheilunterricht erfolgt durch die Schulpflege am Schulort. \*
+<sup>1</sup> Die Zuweisung zum Sprachheilunterricht erfolgt durch den Gemeinderat am Schulort. \*
 
 <sup>2</sup> Die Zuweisung zur logopädischen Therapie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus. \*
 
@@ -302,7 +305,7 @@ beschliesst:
 
 <sup>4</sup> Bei allgemeinen Lernstörungen und bei schwerer Störung des Sprechens und der Sprache erfolgt eine zusätzliche Beurteilung durch den Schulpsychologischen Dienst. \*
 
-<sup>5</sup> Für Abklärungen, die nicht von einer zuständigen Sprachheilfachperson der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurden, entfällt jede Leistungspflicht von Kanton und Gemeinden. Das Gleiche gilt für Sprachtherapien, die nicht von der zuständigen Schulpflege angeordnet wurden.
+<sup>5</sup> Für Abklärungen, die nicht von einer zuständigen Sprachheilfachperson der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurden, entfällt jede Leistungspflicht von Kanton und Gemeinden. Das Gleiche gilt für Sprachtherapien, die nicht vom zuständigen Gemeinderat angeordnet wurden. \*
 
 ###### § 31 Durchführung des Sprachheilunterrichts
 
@@ -332,19 +335,19 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-###### § 36 Transportkosten
+###### § 36 \* …
 
-<sup>1</sup> Beim Sprachheilunterricht werden die notwendigen Transportkosten im Sinne von § 53 Abs. 4 lit. c des Schulgesetzes von den Gemeinden ab dem Kindergarten übernommen.
+###### § 36a \* Transportkosten
 
-<sup>1<sup>bis</sup></sup> Bei heilpädagogischer Früherziehung sowie bei Logopädie für Säuglinge und Kleinkinder, die in den Räumlichkeiten des Früherziehungsdiensts beziehungsweise der Durchführungsstelle von Logopädie für Säuglinge und Kleinkinder stattfinden, werden den Eltern die notwendigen Transportkosten vom Departement Bildung, Kultur und Sport vergütet. Die Modalitäten des Transports und der Kostenersatz werden vom Früherziehungsdienst beziehungsweise von der Durchführungsstelle festgelegt. Kommt keine Einigung zustande, erlässt das Departement eine Verfügung. \*
+<sup>1</sup> Die notwendigen Transportkosten für den Sprachheilunterricht ab dem Kindergarten gemäss den §§ 30–33 werden von den Gemeinden übernommen.
 
-<sup>2</sup> Bei den übrigen besonderen Förder- und Stützmassnahmen tragen die Eltern allfällige Transportkosten.
+<sup>2</sup> Die notwendigen Transportkosten für Fahrten zu Räumlichkeiten der vom Kanton anerkannten Fachstellen gemäss den §§ 22–25 und 27 werden den Eltern vom BKS vergütet. § 13 Abs. 3 und 4 gelten sinngemäss.
 
 # 5. Private Schulung
 
 ###### § 37 Nachweis des genügenden Unterrichts
 
-<sup>1</sup> Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit Behinderungen im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58 Abs. 3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege erbracht, wenn \*
+<sup>1</sup> Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit Behinderungen im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58 Abs. 3 des Schulgesetzes von den Eltern gegenüber dem zuständigen Gemeinderat erbracht, wenn \*
 
 - a) die Bildungsziele behinderungsspezifisch jenen der Sonderschulen entsprechen,
 - b) die unterrichtende Person im selben Semester nicht mehr als drei Kinder unterrichtet, ausser diese stammen aus derselben Familie,
@@ -352,9 +355,9 @@ beschliesst:
 - d) auf der Oberstufe ein Kind oder eine Gruppe von zwei Kindern mindestens drei Stunden und eine Gruppe von drei Kindern mindestens vier Stunden täglich fünf Mal pro Woche strukturierten Unterricht erhalten,
 - e) \* die unterrichtende Person sich über ausreichende heilpädagogische oder sozialpädagogische Fähigkeiten entsprechend der Art der Behinderung der von ihr unterrichteten Kinder ausweisen kann.
 
-<sup>2</sup> Planung, Umsetzung und Zielerreichung des Unterrichts werden von einer durch das Departement Bildung, Kultur und Sport beauftragten Person regelmässig überprüft. Erweist sich der Unterricht als ungenügend, beantragt es der Schulpflege die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule. \*
+<sup>2</sup> Planung, Umsetzung und Zielerreichung des Unterrichts werden von einer durch das BKS beauftragten Person regelmässig überprüft. Erweist sich der Unterricht als ungenügend, beantragt es dem Gemeinderat die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule. \*
 
-<sup>3</sup> Das Departement Bildung, Kultur und Sport und die Schulpflege können von den Eltern die Unterzeichnung einer schriftlichen Vereinbarung verlangen, worin die einzelnen Modalitäten der privaten Schulung festgelegt sind. \*
+<sup>3</sup> Das BKS und der Gemeinderat können von den Eltern die Unterzeichnung einer schriftlichen Vereinbarung verlangen, worin die einzelnen Modalitäten der privaten Schulung festgelegt sind. \*
 
 # 6. … \*
 
@@ -374,7 +377,7 @@ beschliesst:
 
 ###### § 44 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Sonderschulung vom 2. Mai 1988[^4] ist aufgehoben.
+<sup>1</sup> Die Verordnung über die Sonderschulung vom 2. Mai 1988[^5] ist aufgehoben.
 
 ###### § 45 \* …
 
@@ -555,6 +558,40 @@ Dr. Grünenfelder
 | 20.03.2019 | 01.01.2020 | § 33 Abs. 3 | aufgehoben | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 34 | aufgehoben | 2019/6-01 |
 | 29.04.2020 | 01.08.2020 | § 33 Abs. 2 | geändert | 2020/9-07 |
+| 31.03.2021 | 01.01.2022 | Erlasstitel | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | Ingress | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 2 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 2 Abs. 1, lit. a) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 2 Abs. 1, lit. a<sup>bis</sup>) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 2 Abs. 1, lit. b) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 2 Abs. 1, lit. c) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 6a | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 13 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 13 Abs. 4 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 14 | Titel geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 14 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 15 Abs. 1, lit. e) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 16 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 23 Abs. 1, lit. c) | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 23 Abs. 1, lit. d) | eingefügt | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 27 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 28 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 28 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 28 Abs. 4 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 29 Abs. 1 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 29 Abs. 3 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 29 Abs. 4 | geändert | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36 | aufgehoben | 2021/12-16 |
+| 31.03.2021 | 01.01.2022 | § 36a | eingefügt | 2021/12-16 |
+| 07.04.2021 | 01.01.2022 | § 16 Abs. 1 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 16 Abs. 2 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 16 Abs. 4 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 21 Abs. 2 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 30 Abs. 1 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 30 Abs. 5 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 37 Abs. 1 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 37 Abs. 2 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 37 Abs. 3 | geändert | 2021/12-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -562,9 +599,16 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 217 |
 | Erlasstitel | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| Erlasstitel | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | Ingress | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| Ingress | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 1 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 2 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 2 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 2 Abs. 1, lit. a) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 2 Abs. 1, lit. a<sup>bis</sup>) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 2 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 2 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 2a | 27.04.2011 | 01.08.2011 | eingefügt | 2011/3-22 |
 | § 2a Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 2a Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
@@ -628,6 +672,7 @@ Dr. Grünenfelder
 | § 6 Abs. 3<sup>bis</sup> | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 6 Abs. 3<sup>bis</sup> | 26.10.2016 | 01.01.2017 | geändert | 2016/7-32 |
 | § 6a | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| § 6a | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
 | § 7 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 7 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 7 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
@@ -641,14 +686,23 @@ Dr. Grünenfelder
 | § 10 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 13 Abs. 3 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 13 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 13 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 13 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
+| § 13 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 14 | 31.03.2021 | 01.01.2022 | Titel geändert | 2021/12-16 |
+| § 14 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 15 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 15 Abs. 1, lit. a) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 15 Abs. 1, lit. b) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 15 Abs. 1, lit. c) | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
+| § 15 Abs. 1, lit. e) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 15 Abs. 2 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
+| § 16 Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 16 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 16 Abs. 2 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 16 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 16 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 16 Abs. 4 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 17 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 475 |
 | § 17 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 17 Abs. 1 | 03.05.2017 | 01.01.2018 | geändert | 2017/8-03 |
@@ -658,8 +712,11 @@ Dr. Grünenfelder
 | § 19 Abs. 2 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 55 |
 | § 20 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 20 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 21 Abs. 2 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 22 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 23 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 23 Abs. 1, lit. c) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 23 Abs. 1, lit. d) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 23 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 24 | 07.11.2018 | 01.01.2019 | Titel geändert | 2018/7-19 |
@@ -670,15 +727,24 @@ Dr. Grünenfelder
 | § 26 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 27 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 27 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 27 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 27 Abs. 1, lit. d) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 28 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 28 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 28 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 28 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 29 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 29 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 29 Abs. 4 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 30 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 30 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 30 Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 30 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 30 Abs. 3 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 30 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 4 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 4 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 30 Abs. 5 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 31 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 32 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 32 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
@@ -699,12 +765,17 @@ Dr. Grünenfelder
 | § 35 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 35 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 35 Abs. 3 | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
+| § 36 | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
 | § 36 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 36 Abs. 1<sup>bis</sup> | 27.06.2012 | 01.01.2013 | geändert | 2012/7-16 |
+| § 36a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 37 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 37 Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 37 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 37 Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-32 |
+| § 37 Abs. 2 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 37 Abs. 3 | 26.10.2016 | 01.01.2017 | eingefügt | 2016/7-32 |
+| § 37 Abs. 3 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | Titel 6. | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
 | § 38 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
 | § 38 Abs. 2, lit. c) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
@@ -718,5 +789,6 @@ Dr. Grünenfelder
 
 [^1]: SAR 401.100
 [^2]: SAR 428.500
-[^3]: SAR 421.352
-[^4]: AGS Bd. 12 S. 605; 1997 S. 145, 240; 2002 S. 193, 439; 2004 S. 272; 2005 S. 411
+[^3]: SAR 428.511
+[^4]: SAR 421.352
+[^5]: AGS Bd. 12 S. 605; 1997 S. 145, 240; 2002 S. 193, 439; 2004 S. 272; 2005 S. 411
