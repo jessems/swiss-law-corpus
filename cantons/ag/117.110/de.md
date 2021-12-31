@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "117.110"
 title: "Dekret über die Bezirks- und Kreiseinteilung"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/188797/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/227079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1534"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Bezirks- und Kreiseinteilung (DBK)
-Vom 21. September 2010 (Stand 1. April 2013)
+Vom 21. September 2010 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 37 Abs. 1 des Gesetzes über die Organisation des Regierungsrates und
@@ -22,43 +22,59 @@ Abs. 2 der Kantonsverfassung,
 beschliesst:
 § 1
 Bezirkseinteilung
-1 Die Gemeinden werden wie folgt den Bezirken zugeteilt:
+1
+Die Gemeinden werden wie folgt den Bezirken zugeteilt:
 1.
 Bezirk Aarau: Aarau, Biberstein, Buchs, Densbüren, Erlinsbach, Gränichen,
 Hirschthal, Küttigen, Muhen, Oberentfelden, Suhr, Unterentfelden.
 2.
-Bezirk Baden: Baden, Bellikon, Bergdietikon, Birmenstorf, Ehrendingen,
-Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Killwangen, Künten, Mägenwil, Mellingen, Neuenhof, Niederrohrdorf, Oberrohrdorf, Obersiggenthal,
-Remetschwil, Spreitenbach, Stetten, Turgi, Untersiggenthal, Wettingen, Wohlenschwil, Würenlingen, Würenlos.
-3.
-Bezirk Bremgarten: Arni, Berikon, Bremgarten, Büttikon, Dottikon, Eggenwil, Fischbach-Göslikon, Hägglingen, Hermetschwil-Staffeln 2), Islisberg, Jonen, Niederwil, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg,
-Sarmenstorf, Tägerig, Uezwil, Unterlunkhofen, Villmergen, Widen, Wohlen,
-Zufikon.
+Bezirk Baden: Baden, Bellikon, Bergdietikon, Birmenstorf, Ehrendingen, Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Killwangen, Künten, Mägenwil,
+Mellingen, Neuenhof, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remetschwil, Spreitenbach, Stetten, Turgi, Untersiggenthal, Wettingen, Wohlenschwil, Würenlingen, Würenlos.
+3. * Bezirk Bremgarten: Arni, Berikon, Bremgarten, Büttikon, Dottikon, Eggenwil, Fischbach-Göslikon, Hägglingen, Islisberg, Jonen, Niederwil, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg, Sarmenstorf, Tägerig, Uezwil, Unterlunkhofen, Villmergen, Widen, Wohlen, Zufikon.
+4. * Bezirk Brugg: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen,
+Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Villnachern, Windisch.
 
 1)
-2)
 
 SAR 153.100
-Die Gemeinde Hermetschwil-Staffeln entfällt mit dem Inkrafttreten des Zusammenschlusses mit der Gemeinde Bremgarten am 1. Januar 2014 (GRB 2012-2121)
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2011/3-11
+2011/3-11
 
 1
 
 117.110
-4.
-
 5.
 
-6.
-
+Bezirk Kulm: Beinwil am See, Birrwil, Burg 1), Dürrenäsch, Gontenschwil,
+Holziken, Leimbach, Leutwil, Menziken 2), Oberkulm, Reinach, Schlossrued,
+Schmidrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
+6. * Bezirk Laufenburg: Böztal, Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach 3), Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen,
+Schwaderloch, Sisseln, Ueken 4), Wittnau, Wölflinswil, Zeihen.
 7.
-
-8.
-
+Bezirk Lenzburg: Ammerswil, Boniswil, Brunegg, Dintikon, Egliswil, Fahrwangen, Hallwil, Hendschiken, Holderbank, Hunzenschwil, Lenzburg, Meisterschwanden, Möriken-Wildegg, Niederlenz, Othmarsingen, Rupperswil,
+Schafisheim, Seengen, Seon, Staufen.
+8. * Bezirk Muri: Abtwil, Aristau, Auw, Beinwil/Freiamt, Besenbüren, Bettwil,
+Boswil, Bünzen, Buttwil, Dietwil, Geltwil, Kallern, Merenschwand, Mühlau,
+Muri, Oberrüti, Rottenschwil, Sins, Waltenschwil.
 9.
-
+Bezirk Rheinfelden: Hellikon, Kaiseraugst, Magden, Möhlin, Mumpf, Obermumpf, Olsberg, Rheinfelden, Schupfart, Stein, Wallbach, Wegenstetten, Zeiningen, Zuzgen.
+10. * Bezirk Zofingen: Aarburg, Bottenwil, Brittnau, Kirchleerau, Kölliken, Moosleerau, Murgenthal, Oftringen, Reitnau, Rothrist, Safenwil, Staffelbach, Strengelbach, Uerkheim, Vordemwald, Wiliberg, Zofingen.
+11. * Bezirk Zurzach: Böttstein, Döttingen, Endingen, Fisibach, Full-Reuenthal,
+Klingnau, Koblenz, Leibstadt, Lengnau, Leuggern, Mellikon, Schneisingen,
+Siglistorf, Tegerfelden, Zurzach.
+§ 2
+Kreiseinteilung
+1
+Die Gemeinden werden wie folgt den Kreisen zugeteilt:
+1. * Kreis I: Aarau, Biberstein, Densbüren, Erlinsbach, Küttigen.
+2. * Kreis II: Buchs, Gränichen, Hirschthal, Muhen, Oberentfelden, Suhr, Unterentfelden.
+3. * Kreis III: Baden, Ehrendingen, Ennetbaden, Freienwil, Obersiggenthal, Untersiggenthal, Würenlingen.
+4. * Kreis IV: Bergdietikon, Killwangen, Neuenhof, Spreitenbach, Wettingen, Würenlos.
+5. * Kreis V: Bellikon, Birmenstorf, Fislisbach, Gebenstorf, Künten, Mägenwil,
+Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Turgi, Wohlenschwil.
+6. * Kreis VI: Büttikon, Dottikon, Fischbach-Göslikon, Hägglingen, Niederwil,
+Sarmenstorf, Tägerig, Uezwil, Villmergen, Wohlen.
 1)
 
 2)
@@ -67,102 +83,24 @@ AGS 2011/3-11
 
 4)
 
-5)
-
-6)
-
-7)
-
-8)
-
-9)
-
 2
 
-Bezirk Brugg: Auenstein, Birr, Birrhard, Bözen, Brugg, Effingen, Elfingen,
-Gallenkirch 1), Habsburg, Hausen, Linn 2), Lupfig, Mandach, Mönthal, Mülligen, Oberbözberg 3), Oberflachs 4), Remigen, Riniken, Rüfenach, Scherz 5),
-Schinznach-Bad 6), Schinznach-Dorf 7), Thalheim, Unterbözberg 8), Veltheim,
-Villigen, Villnachern, Windisch.
-Bezirk Kulm: Beinwil am See, Birrwil, Burg, Dürrenäsch, Gontenschwil,
-Holziken, Leimbach, Leutwil, Menziken, Oberkulm, Reinach, Schlossrued,
-Schmidrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
-Bezirk Laufenburg: Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach, Hornussen, Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen,
-Schwaderloch, Sisseln, Ueken, Wittnau, Wölflinswil, Zeihen.
-Bezirk Lenzburg: Ammerswil, Boniswil, Brunegg, Dintikon, Egliswil, Fahrwangen, Hallwil, Hendschiken, Holderbank, Hunzenschwil, Lenzburg, Meisterschwanden, Möriken-Wildegg, Niederlenz, Othmarsingen, Rupperswil,
-Schafisheim, Seengen, Seon, Staufen.
-Bezirk Muri: Abtwil, Aristau, Auw, Beinwil/Freiamt, Benzenschwil 9), Besenbüren, Bettwil, Boswil, Bünzen, Buttwil, Dietwil, Geltwil, Kallern, Merenschwand, Mühlau, Muri, Oberrüti, Rottenschwil, Sins, Waltenschwil.
-Bezirk Rheinfelden: Hellikon, Kaiseraugst, Magden, Möhlin, Mumpf, Obermumpf, Olsberg, Rheinfelden, Schupfart, Stein, Wallbach, Wegenstetten,
-Zeiningen, Zuzgen.
-
-Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
-Gemeinde Bözberg per 1. Januar 2013; genehmigt durch den Grossen Rat am 18. September 2012 (GRB 2012-2120)
-Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
-Gemeinde Bözberg per 1. Januar 2013; genehmigt durch den Grossen Rat am 18. September 2012 (GRB 2012-2120)
-Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
-Gemeinde Bözberg per 1. Januar 2013; genehmigt durch den Grossen Rat am 18. September 2012 (GRB 2012-2120)
-Zusammenschluss der Gemeinden Oberflachs und Schinznach-Dorf zur Gemeinde Schinznach per 1. Januar 2014 (GRB 2013-2304)
-Zusammenschluss der Gemeinden Scherz und Lupfig zur Gemeinde Lupfig per 01. Januar
-2018; genehmigt durch den Grossen Rat am 7. März 2017 (GRB 2017-0068)
-Zusammenschluss der Gemeinden Schinznach-Bad und Brugg zur Gemeinde Brugg per
-1. Januar 2020; genehmigt durch den Grossen Rat am 28. August 2018 (GRB 2018-0799)
-Zusammenschluss der Gemeinden Oberflachs und Schinznach-Dorf zur Gemeinde Schinznach per 1. Januar 2014 (GRB 2013-2304)
-Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
-Gemeinde Bözberg per 1. Januar 2013; genehmigt durch den Grossen Rat am 18. September 2012 (GRB 2012-2120)
-Die Gemeinde Benzenschwil entfällt mit dem Inkrafttreten des Zusammenschlusses mit der
-Gemeinde Merenschwand am 1. Januar 2012
+Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
+Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
+Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
+Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
 
 117.110
-10.
+7. *
 
-11.
-
-Bezirk Zofingen: Aarburg, Attelwil 1), Bottenwil, Brittnau, Kirchleerau, Kölliken, Moosleerau, Murgenthal, Oftringen, Reitnau, Rothrist, Safenwil, Staffelbach, Strengelbach, Uerkheim, Vordemwald, Wiliberg, Zofingen.
-Bezirk Zurzach: Bad Zurzach, Baldingen, Böbikon, Böttstein, Döttingen,
-Endingen, Fisibach, Full-Reuenthal, Kaiserstuhl, Klingnau, Koblenz,
-Leibstadt, Lengnau, Leuggern, Mellikon, Rekingen, Rietheim, Rümikon,
-Schneisingen, Siglistorf, Tegerfelden, Unterendingen 2), Wislikofen.
-
-§ 2
-Kreiseinteilung
-1 Die Gemeinden werden wie folgt den Kreisen zugeteilt:
-1. * Kreis I: Aarau, Biberstein, Densbüren, Erlinsbach, Küttigen.
-2. * Kreis II: Buchs, Gränichen, Hirschthal, Muhen, Oberentfelden, Suhr, Unterentfelden.
-3. * Kreis III: Baden, Ehrendingen, Ennetbaden, Freienwil, Obersiggenthal, Untersiggenthal, Würenlingen.
-4. * Kreis IV: Bergdietikon, Killwangen, Neuenhof, Spreitenbach, Wettingen,
-Würenlos.
-5. * Kreis V: Bellikon, Birmenstorf, Fislisbach, Gebenstorf, Künten, Mägenwil,
-Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Turgi, Wohlenschwil.
-6. * Kreis VI: Büttikon, Dottikon, Fischbach-Göslikon, Hägglingen, Niederwil,
-Sarmenstorf, Tägerig, Uezwil, Villmergen, Wohlen.
-7. * Kreis VII: Arni, Berikon, Bremgarten, Eggenwil, Hermetschwil-Staffeln 3),
-Islisberg, Jonen, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg,
-Unterlunkhofen, Widen, Zufikon.
-
-1)
-
-2)
-
-3)
-
-Zusammenschluss der Gemeinden Attelwil und Reitnau zur Gemeinde Reitnau per
-01. Januar 2019; genehmigt durch den Grossen Rat am 5. Juni 2018 (GRB 2018-0700)
-Die Gemeinde Unterendingen entfällt mit dem Inkrafttreten des Zusammenschlusses mit
-der Gemeinde Endingen am 1. Januar 2014 (GRB 2012-2369)
-Die Gemeinde Hermetschwil-Staffeln entfällt mit dem Inkrafttreten des Zusammenschlusses mit der Gemeinde Bremgarten am 1. Januar 2014 (GRB 2012-2121)
-
-3
-
-117.110
-8. *
-
-Kreis VIII: Auenstein, Birr, Birrhard, Bözen, Brugg, Effingen, Elfingen, Gallenkirch 1), Habsburg, Hausen, Linn 2), Lupfig, Mandach, Mönthal, Mülligen,
-Oberbözberg 3), Oberflachs 4), Remigen, Riniken, Rüfenach, Scherz 5),
-Schinznach-Bad 6), Schinznach-Dorf 7), Thalheim, Unterbözberg 8), Veltheim,
-Villigen, Villnachern, Windisch.
-9. * Kreis IX: Beinwil am See, Birrwil, Burg, Dürrenäsch, Gontenschwil, Holziken, Leimbach, Leutwil, Menziken, Oberkulm, Reinach, Schlossrued,
+Kreis VII: Arni, Berikon, Bremgarten, Eggenwil, Islisberg, Jonen, Oberlunkhofen, Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon.
+8. * Kreis VIII: Auenstein, Birr, Birrhard, Bözberg, Brugg, Habsburg, Hausen,
+Lupfig, Mandach, Mönthal, Mülligen, Remigen, Riniken, Rüfenach, Schinznach, Thalheim, Veltheim, Villigen, Villnachern, Windisch.
+9. * Kreis IX: Beinwil am See, Birrwil, Burg 1), Dürrenäsch, Gontenschwil, Holziken, Leimbach, Leutwil, Menziken 2), Oberkulm, Reinach, Schlossrued,
 Schmiedrued, Schöftland, Teufenthal, Unterkulm, Zetzwil.
-10. * Kreis X: Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach, Hornussen,
-Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen, Schwaderloch, Sisseln, Ueken, Wittnau, Wölflinswil, Zeihen.
+10. * Kreis X: Böztal, Eiken, Frick, Gansingen, Gipf-Oberfrick, Herznach 3), Kaisten, Laufenburg, Mettauertal, Münchwilen, Oberhof, Oeschgen, Schwaderloch, Sisseln, Ueken 4), Wittnau, Wölflinswil, Zeihen.
 11. * Kreis XI: Ammerswil, Brunegg, Dintikon, Hendschiken, Holderbank, Lenzburg, Möriken-Wildegg, Niederlenz, Othmarsingen.
 12. * Kreis XII: Boniswil, Egliswil, Fahrwangen, Hallwil, Hunzenschwil, Meisterschwanden, Rupperswil, Schafisheim, Seengen, Seon, Staufen.
 13. * Kreis XIII: Abtwil, Aristau, Auw, Beinwil (Freiamt), Besenbüren, Bettwil,
@@ -172,46 +110,9 @@ Muri, Oberrüti, Rottenschwil, Sins, Waltenschwil.
 Olsberg, Rheinfelden, Schupfart, Stein, Wallbach, Wegenstetten, Zeiningen,
 Zuzgen.
 15. * Kreis XV: Aarburg, Murgenthal, Oftringen, Rothrist.
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-4
-
-Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
-Gemeinde Bözberg per 1. Januar 2013; genehmigt durch den Grossen Rat am 18. September 2012 (GRB 2012-2120)
-Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
-Gemeinde Bözberg per 1. Januar 2013; genehmigt durch den Grossen Rat am 18. September 2012 (GRB 2012-2120)
-Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
-Gemeinde Bözberg per 1. Januar 2013; genehmigt durch den Grossen Rat am 18. September 2012 (GRB 2012-2120)
-Zusammenschluss der Gemeinden Oberflachs und Schinznach-Dorf zur Gemeinde Schinznach per 1. Januar 2014 (GRB 2013-2304)
-Zusammenschluss der Gemeinden Scherz und Lupfig zur Gemeinde Lupfig per 01. Januar
-2018; genehmigt durch den Grossen Rat am 7. März 2017 (GRB 2017-0068)
-Zusammenschluss der Gemeinden Schinznach-Bad und Brugg zur Gemeinde Brugg per
-1. Januar 2020; genehmigt durch den Grossen Rat am 28. August 2018 (GRB 2018-0799)
-Zusammenschluss der Gemeinden Oberflachs und Schinznach-Dorf zur Gemeinde Schinznach per 1. Januar 2014 (GRB 2013-2304)
-Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
-Gemeinde Bözberg per 1. Januar 2013; genehmigt durch den Grossen Rat am 18. September 2012 (GRB 2012-2120)
-
-117.110
-16. * Kreis XVI: Attelwil 1), Bottenwil, Brittnau, Kirchleerau, Kölliken, Moosleerau, Reitnau, Safenwil, Staffelbach, Strengelbach, Uerkheim, Vordemwald,
-Wiliberg, Zofingen.
-17. * Kreis XVII: Bad Zurzach, Baldingen, Böbikon, Böttstein, Döttingen, Endingen, Fisibach, Full-Reuenthal, Kaiserstuhl, Klingnau, Koblenz, Leibstadt,
-Lengnau, Leuggern, Mellikon, Rekingen, Rietheim, Rümikon, Schneisingen,
-Siglistorf, Tegerfelden, Unterendingen 2), Wislikofen.
+16. * Kreis XVI: Bottenwil, Brittnau, Kirchleerau, Kölliken, Moosleerau, Reitnau,
+Safenwil, Staffelbach, Strengelbach, Uerkheim, Vordemwald, Wiliberg, Zofingen.
+17. * Kreis XVII: Böttstein, Döttingen, Endingen, Fisibach, Full-Reuenthal, Klingnau, Koblenz, Leibstadt, Lengnau, Leuggern, Mellikon, Schneisingen, Siglistorf, Tegerfelden, Zurzach.
 18. * …
 19. * …
 20. * …
@@ -220,6 +121,24 @@ Siglistorf, Tegerfelden, Unterendingen 2), Wislikofen.
 23. * …
 24. * …
 25. * …
+1)
+
+2)
+
+3)
+
+4)
+
+Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
+Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
+Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
+Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
+
+3
+
+117.110
 26. * …
 27. * …
 28. * …
@@ -246,18 +165,6 @@ Siglistorf, Tegerfelden, Unterendingen 2), Wislikofen.
 49. * …
 50. * …
 
-1)
-
-2)
-
-Zusammenschluss der Gemeinden Attelwil und Reitnau zur Gemeinde Reitnau per
-01. Januar 2019; genehmigt durch den Grossen Rat am 5. Juni 2018 (GRB 2018-0700)
-Die Gemeinde Unterendingen entfällt mit dem Inkrafttreten des Zusammenschlusses mit
-der Gemeinde Endingen am 1. Januar 2014 (GRB 2012-2369)
-
-5
-
-117.110
 Aarau, 21.September 2010
 
 Präsidentin des Grossen Rats
@@ -267,7 +174,7 @@ I.V. OMMERLI
 
 Inkrafttreten: 1. Juli 2011
 
-6
+4
 
 117.110
 
@@ -323,6 +230,17 @@ Beschluss
 05.06.2012
 05.06.2012
 05.06.2012
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
 
 Inkrafttreten
 01.04.2013
@@ -375,6 +293,17 @@ Inkrafttreten
 01.04.2013
 01.04.2013
 01.04.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 § 2 Abs. 1, lit. 1.
@@ -427,6 +356,17 @@ Element
 § 2 Abs. 1, lit. 48.
 § 2 Abs. 1, lit. 49.
 § 2 Abs. 1, lit. 50.
+§ 1 Abs. 1, lit. 3.
+§ 1 Abs. 1, lit. 4.
+§ 1 Abs. 1, lit. 6.
+§ 1 Abs. 1, lit. 8.
+§ 1 Abs. 1, lit. 10.
+§ 1 Abs. 1, lit. 11.
+§ 2 Abs. 1, lit. 7.
+§ 2 Abs. 1, lit. 8.
+§ 2 Abs. 1, lit. 10.
+§ 2 Abs. 1, lit. 16.
+§ 2 Abs. 1, lit. 17.
 
 Änderung
 geändert
@@ -479,65 +419,93 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
 
-7
+5
 
 117.110
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 1, lit. 3.
+§ 1 Abs. 1, lit. 4.
+§ 1 Abs. 1, lit. 6.
+§ 1 Abs. 1, lit. 8.
+§ 1 Abs. 1, lit. 10.
+§ 1 Abs. 1, lit. 11.
 § 2 Abs. 1, lit. 1.
 § 2 Abs. 1, lit. 2.
 § 2 Abs. 1, lit. 3.
@@ -545,8 +513,11 @@ Element
 § 2 Abs. 1, lit. 5.
 § 2 Abs. 1, lit. 6.
 § 2 Abs. 1, lit. 7.
+§ 2 Abs. 1, lit. 7.
+§ 2 Abs. 1, lit. 8.
 § 2 Abs. 1, lit. 8.
 § 2 Abs. 1, lit. 9.
+§ 2 Abs. 1, lit. 10.
 § 2 Abs. 1, lit. 10.
 § 2 Abs. 1, lit. 11.
 § 2 Abs. 1, lit. 12.
@@ -554,6 +525,8 @@ Element
 § 2 Abs. 1, lit. 14.
 § 2 Abs. 1, lit. 15.
 § 2 Abs. 1, lit. 16.
+§ 2 Abs. 1, lit. 16.
+§ 2 Abs. 1, lit. 17.
 § 2 Abs. 1, lit. 17.
 § 2 Abs. 1, lit. 18.
 § 2 Abs. 1, lit. 19.
@@ -589,9 +562,15 @@ Element
 § 2 Abs. 1, lit. 49.
 § 2 Abs. 1, lit. 50.
 
-8
+6
 
 Beschluss
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
 05.06.2012
 05.06.2012
 05.06.2012
@@ -599,16 +578,21 @@ Beschluss
 05.06.2012
 05.06.2012
 05.06.2012
+10.11.2020
+05.06.2012
+10.11.2020
+05.06.2012
+05.06.2012
+10.11.2020
 05.06.2012
 05.06.2012
 05.06.2012
 05.06.2012
 05.06.2012
 05.06.2012
+10.11.2020
 05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
+10.11.2020
 05.06.2012
 05.06.2012
 05.06.2012
@@ -644,6 +628,12 @@ Beschluss
 05.06.2012
 
 Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2013
 01.04.2013
 01.04.2013
@@ -651,16 +641,21 @@ Inkrafttreten
 01.04.2013
 01.04.2013
 01.04.2013
+01.01.2022
+01.04.2013
+01.01.2022
+01.04.2013
+01.04.2013
+01.01.2022
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
 01.04.2013
+01.01.2022
 01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
+01.01.2022
 01.04.2013
 01.04.2013
 01.04.2013
@@ -713,6 +708,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -748,53 +754,68 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
-AGS 2013/1-10
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2021/09-03
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2021/09-03
+2013/1-10
+2021/09-03
+2013/1-10
+2013/1-10
+2021/09-03
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2021/09-03
+2013/1-10
+2021/09-03
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+2013/1-10
+
+117.110
+
+7
