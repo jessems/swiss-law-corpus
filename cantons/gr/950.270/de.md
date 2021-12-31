@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.270"
 title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/39287/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
 format: "pdf"
 ---
@@ -14,11 +14,10 @@ format: "pdf"
 Ausführungsbestimmungen zum Gesetz über den sozialen
 Wohnungsbau und die Verbesserung der Wohnverhältnisse
 im Berggebiet
-Vom 2. Dezember 1985 (Stand 1. Januar 2008)
+Vom 2. Dezember 1985 (Stand 1. Januar 2022)
 
-Gestützt auf Art. 35 der grossrätlichen Vollziehungsverordnung zum Gesetz über den
-sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet
-vom 5. Oktober 19841)
+Gestützt auf Art. 35 der grossrätlichen Vollziehungsverordnung zum Gesetz über
+den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet vom 5. Oktober 19841)
 von der Regierung erlassen am 2. Dezember 1985
 
 1. Allgemeines
@@ -102,10 +101,10 @@ Bauliche Anforderungen, Nettowohnfläche, Zimmerfläche
 1
 Die baulichen Anforderungen, die minimalen Nettowohnflächen sowie die minimalen Zimmerflächen richten sich nach den bundesrechtlichen Vorschriften.
 2
-Der vom Bundesamt für Wohnungswesen jeweils herausgegebene «Technische Anhang» ist verbindlich.
+Der vom Bundesamt für Wohnungswesen jeweils herausgegebene «Technische
+Anhang» ist verbindlich.
 3
-Die Anforderungen, Nettowohn- und Zimmerflächen für Projekte zur Verbesserung
-der Wohnverhältnisse im Berggebiet sind im Anhang festgelegt. *
+Die Anforderungen, Nettowohn- und Zimmerflächen für Projekte zur Verbesserung der Wohnverhältnisse im Berggebiet sind im Anhang festgelegt. *
 Art. 10
 Kostengrenze
 1
@@ -232,6 +231,7 @@ Beschluss
 27.11.2007
 27.11.2007
 27.11.2007
+01.03.2022
 
 Inkrafttreten
 01.01.1986
@@ -248,6 +248,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2022
 
 Element
 Erlass
@@ -264,6 +265,7 @@ Art. 11
 Art. 13
 Art. 14
 Art. 18
+Anhang 1
 
 Änderung
 Erstfassung
@@ -280,11 +282,12 @@ Titel geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
+Inhalt geändert
 
 AGS Fundstelle
 2007, 4307
 2007, 4307
--
+2022-013
 
 5
 
@@ -306,6 +309,7 @@ Art. 11
 Art. 13
 Art. 14
 Art. 18
+Anhang 1
 
 6
 
@@ -324,6 +328,7 @@ Beschluss
 27.11.2007
 27.11.2007
 27.11.2007
+01.03.2022
 
 Inkrafttreten
 01.01.1986
@@ -340,6 +345,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2022
 
 Änderung
 Erstfassung
@@ -356,16 +362,17 @@ Titel geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
+Inhalt geändert
 
 AGS Fundstelle
 2007, 4307
 2007, 4307
--
+2022-013
 
 950.270-A1
 
 Anhang 1: Art. 9 Abs. 3 und Art. 10 Abs. 4
-(Stand 1. Januar 2008)
+(Stand 1. Januar 2022)
 
 In Anlehnung an den technischen Anhang für Eigentumswohnungen und Einfamilienhäuser des Bundesamtes für Wohnungswesen (BWO) vom Februar 1998 werden
 folgende baulichen Anforderungen für Projekte zur Verbesserung der Wohnverhältnisse im Berggebiet erlassen:
@@ -381,10 +388,10 @@ Bad und WC
 5
 6
 
-Minimale
-GemeinNettowohnflä- schaftsbe2
-che m
+GemeinMinimale
+Nettowohnflä- schaftsbe2
 reich m2
+che m
 
 50
 65
@@ -408,10 +415,10 @@ Arbeitsräume m2
 62
 
 5
-5.5
-6.0
-6.5
-7.0
+5,5
+6
+6,5
+7
 
 Bad,
 WC m2
@@ -423,14 +430,14 @@ Restflächen
 m2
 
 4
-4.5
-5.5
-6.0
-6.5
+4,5
+5,5
+6
+6,5
 
-1.5
-1.5
-1.5
+1,5
+1,5
+1,5
 
 9
 9
@@ -443,7 +450,7 @@ Pro Eigentumswohnung oder Einfamilienhaus wird maximal nur eine Garage oder
 ein Einstellhallenplatz berücksichtigt.
 
 3. Behindertengerechtes Bauen
-Die Anforderungen an das behindertengerechte Bauen müssen erfüllt sein. Die Türbreite beträgt mindestens 80 cm, die Gangbreite mindestens 1.2 m und die Treppenbreite mindestens 1.0 m.
+Die Anforderungen an das behindertengerechte Bauen müssen erfüllt sein. Die Türbreite beträgt mindestens 80 cm, die Gangbreite mindestens 1,2 m und die Treppenbreite mindestens 1,0 m.
 Bei bestehenden Wohnungen und Einfamilienhäusern, bei Erneuerungen oder falls
 die zu ergreifenden Massnahmen unverhältnismässig hohe Mehrkosten verursachen,
 sind in Ausnahmefällen Abweichungen möglich.
@@ -452,34 +459,56 @@ sind in Ausnahmefällen Abweichungen möglich.
 
 950.270-A1
 4. Kostengrenzen
-In Anlehnung an die Verordnung des BWO über die Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte (Stand 1. März 2007) werden für Projekte
-zur Verbesserung der Wohnverhältnisse im Berggebiet bei Stockwerkeigentum sowie Reihen- und Einfamilienhäusern höchstens folgende Erstellungskosten anerkannt.
-Stockwerkeigentum
+Die nachstehenden zulässigen Erstellungskosten für Projekte zur Verbesserung der
+Wohnverhältnisse im Berggebiet dürfen nicht überschritten werden (Art. 10 Abs. 4).
+Sie entsprechen einem Baupreisindex von 130,1 Punkten (Stand Oktober 2021, Region Ostschweiz, Basis Oktober 1998 = 100 Punkte).
 Zimmerzahl ohne Küche,
-Reihen- und EinfamilienBad und WC
+Reihen- und EinfamilienStockwerkeigentum
+Bad und WC
 haus Fr.
 Fr.
 2
-265 000.─
+305 000.–
+2,5
+339 000.–
 3
-325 000. ─
-430 000. ─
+374 000.–
+495 000.–
+3,5
+414 000.–
+532 000.–
 4
-395 000. ─
-495 000. ─
+455 000.–
+570 000.–
+4,5
+492 000.–
+622 000.–
 5
-460 000. ─
-585 000. ─
+529 000.–
+673 000.–
+5,5
+567 000.–
+708 000.–
 6
-645 000. ─
+604 000.–
+743 000.–
+6,5
+642 000.–
+771 000.–
+7
+800 000.–
+7,5
+829 000.–
 Für Garagen, Einstell- oder Parkplätze werden in der Regel folgende Zuschläge
 gewährt:
 Pro Garage oder Einstellplatz
-Fr. 27 000.–
+Fr. 31 000.–
 Pro gedeckter Parkplatz
-Fr. 17 000.–
+Fr. 19 000.–
 Pro Parkplatz im Freien
-Fr. 7000.–
+Fr. 8000.–
+Die zulässigen Erstellungskosten erhöhen oder vermindern sich entsprechend dem
+Baupreisindex, Region Ostschweiz, jeweils gemäss dem Stand im Oktober des Vorjahres.
 Die Finanzier- und Tragbarkeit wird aufgrund der Anlagekosten beurteilt. Die Kostenlimiten können aufgrund der regionalen Unterschiede (Standort, Bauart) tiefer
 oder höher angesetzt werden.
 
