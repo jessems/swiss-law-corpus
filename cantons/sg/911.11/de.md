@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.11"
 title: "Einführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.11/versions/2750/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.11/versions/3324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15185"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsverordnung<br>zum Schweizerischen Zivilgesetzbuch
 
-vom 14.12.1945 (Stand 01.06.2019)
+vom 14.12.1945 (Stand 01.01.2022)
 
 Landammann und Regierungsrat des Kantons St.Gallen,
 
@@ -87,7 +87,7 @@ verordnen:[^2]
 
 - a) zentrale Behörde des Kantons St.Gallen nach dem Haager Adoptionsübereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption;
 - b)\* zentrale Behörde des Kantons St.Gallen und Vollstreckungsbehörde nach dem Haager Kindesschutzübereinkommen vom 19. Oktober 1996 und dem Haager Erwachsenenschutzübereinkommen vom 13. Januar 2000;
-- c)\* Übermittlungs- und Empfangsstelle des Kantons St.Gallen nach dem Übereinkommen vom 20. Juni 1956 über die Geltendmachung von Unterhaltsansprüchen im Ausland.
+- c)\* Übermittlungs- und Empfangsstelle des Kantons St.Gallen nach den für die Schweiz anwendbaren Abkommen und Gegenseitigkeitserklärungen in Bezug auf die grenzüberschreitende Inkassohilfe.
 
 ###### Art. 11\* …\*
 
@@ -651,6 +651,7 @@ nGS GS 18, 357
 | Art. 10<sup>bis</sup> | Artikeltitel geändert | 2019-036 | 16.04.2019 | 01.06.2019 |
 | Art. 10<sup>bis</sup>, Abs. 1, b) | geändert | 2019-036 | 16.04.2019 | 01.06.2019 |
 | Art. 10<sup>bis</sup>, Abs. 1, c) | eingefügt | 2019-036 | 16.04.2019 | 01.06.2019 |
+| Art. 10<sup>bis</sup>, Abs. 1, c) | geändert | 2022-010 | 25.01.2022 | 01.01.2022 |
 | Art. 11 | Artikeltitel geändert | 12–93 | 06.12.1977 | *keine Angabe* |
 | Art. 11 | aufgehoben | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 12 | aufgehoben | 31–54 | 12.03.1996 | *keine Angabe* |
@@ -1161,6 +1162,7 @@ nGS GS 18, 357
 | 16.04.2019 | 01.06.2019 | Art. 10<sup>bis</sup> | Artikeltitel geändert | 2019-036 |
 | 16.04.2019 | 01.06.2019 | Art. 10<sup>bis</sup>, Abs. 1, b) | geändert | 2019-036 |
 | 16.04.2019 | 01.06.2019 | Art. 10<sup>bis</sup>, Abs. 1, c) | eingefügt | 2019-036 |
+| 25.01.2022 | 01.01.2022 | Art. 10<sup>bis</sup>, Abs. 1, c) | geändert | 2022-010 |
 
 [^1]: sGS 911.1.
 [^2]: GS 18, 357; bGS 5, 69; nGS 13–77; nGS 24–52; nGS 36–71. Vom Bundesrat genehmigt am 26. Dezember 1945; in Vollzug ab 26. Dezember 1945.
