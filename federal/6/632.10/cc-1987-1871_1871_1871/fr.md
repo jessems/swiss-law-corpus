@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur le tarif des douanes
 
 (LTaD)
 
-du 9 octobre 1986 (Etat le 1<sup>er</sup> janvier 2021)
+du 9 octobre 1986 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -155,13 +155,13 @@ Le Conseil fédéral institue une commission d’experts douaniers, comme organe
 
 <sup>1</sup> Le Conseil fédéral est chargé de l’exécution. Il édicte les dispositions transitoires nécessaires.
 
-<sup>2</sup> L’Administration des douanes publie le tarif d’usage.
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières publie le tarif d’usage.[^32]
 
 ###### Art. 16 Modification et abrogation du droit en vigueur
 
 <sup>1</sup> Le Conseil fédéral adapte au tarif général annexé à la présente loi les dispositions de la législation fédérale citant des positions tarifaires et met en vigueur ces modifications en même temps que la présente loi.
 
-<sup>2</sup> La loi du 19 juin 1959[^32] sur le tarif est abrogée.
+<sup>2</sup> La loi du 19 juin 1959[^33] sur le tarif est abrogée.
 
 ###### Art. 17 Référendum et entrée en vigueur
 
@@ -169,15 +169,15 @@ Le Conseil fédéral institue une commission d’experts douaniers, comme organe
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1988[^33]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1988[^34]
 
-# Disposition finale[^34]
+# Disposition finale[^35]
 
 Le Conseil fédéral est autorisé à procéder aux adaptations du Tarif général liées à la suppression de la dénaturation de blé panifiable consécutive à l’abrogation de la loi sur le blé.
 
 Annexes 1 et 2
 
-# Tarif des douanes suisses[^35]
+# Tarif des douanes suisses[^36]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
@@ -210,7 +210,8 @@ Annexes 1 et 2
 [^29]: Nouvelle teneur selon le ch. I 1 de la LF du 24 mars 2006 relative à la nouvelle réglementation concernant le rapport sur la politique économique extérieure, en vigueur depuis le 1er janv. 2007 (RO 2006 4097; FF 2006 1797).
 [^30]: Nouvelle teneur selon le ch. I de la LF du 30 avr. 1997, en vigueur depuis le 1er oct. 1997 (RO 1997 2236; FF 1997 II 1).
 [^31]: Anciennement section 7. Les anciens art. 12 à 15 deviennent les art. 14 à 17.
-[^32]: [RO 1959 1397]
-[^33]: Art. 1 de l’O du 4 nov. 1987 (RO 1987 2309).
-[^34]: Ch. IV de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, en vigueur depuis le 1er juil. 2001 (RO 2001 1539; FF 1999 8599).
-[^35]: Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général n’est pas publié au RO. Il peut être consulté auprès de la Direction générale des douanes, 3003 Berne. En outre, les mod. sont reprises dans le tarif général qui est publié sur Internet à l’adresse www.ezv.admin.ch. Elles seront également insérées dans le tarif des douanes, édité en vertu de l’art. 15, al. 2, de la loi du 9 oct. 1986 sur le tarif des douanes (LTaD), qui peut être consulté sur Internet à l’adresse www.tares.ch. (RO 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1, 1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634 ch. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 et 2 5366 art. 1, 1996 3045 annexe ch. 1 3310 art. 1 3371 annexe 2 ch. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2, 2002 3643, 2003 529 art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3, 2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 ch. I al. 1, 2011 3331 art. 1 et 2, 5249 ch. I al. 1 et 5923 art. 1, 2016 1401 ch. II 2445 art. 1 2647 art. 1, 2020 3749 art. 1).
+[^32]: Nouvelle teneur selon le ch. I 17 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^33]: [RO 1959 1397]
+[^34]: Art. 1 de l’O du 4 nov. 1987 (RO 1987 2309).
+[^35]: Ch. IV de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, en vigueur depuis le 1er juil. 2001 (RO 2001 1539; FF 1999 8599).
+[^36]: Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général n’est pas publié au RO. Il peut être consulté auprès de la Direction générale des douanes, 3003 Berne. En outre, les mod. sont reprises dans le tarif général qui est publié sur Internet à l’adresse www.ezv.admin.ch. Elles seront également insérées dans le tarif des douanes, édité en vertu de l’art. 15, al. 2, de la loi du 9 oct. 1986 sur le tarif des douanes (LTaD), qui peut être consulté sur Internet à l’adresse www.tares.ch. (RO 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1, 1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634 ch. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 et 2 5366 art. 1, 1996 3045 annexe ch. 1 3310 art. 1 3371 annexe 2 ch. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2, 2002 3643, 2003 529 art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3, 2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 ch. I al. 1, 2011 3331 art. 1 et 2, 5249 ch. I al. 1 et 5923 art. 1, 2016 1401 ch. II 2445 art. 1 2647 art. 1, 2020 3749 art. 1, 2021 445 art. 1 et 2).

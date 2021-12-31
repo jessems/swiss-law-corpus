@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zolltarifgesetz
 
 (ZTG)
 
-vom 9. Oktober 1986 (Stand am 1. Januar 2021)
+vom 9. Oktober 1986 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -84,7 +84,7 @@ Werden durch ausländische Massnahmen oder ausserordentliche Verhältnisse im Au
 
 ###### Art. 8[^10]
 
-Über die Ein-, Aus- und Durchfuhr von Waren über die schweizerische Zollgrenze wird eine Statistik (Aussenhandelsstatistik) geführt.
+Über die Ein‑, Aus- und Durchfuhr von Waren über die schweizerische Zollgrenze wird eine Statistik (Aussenhandelsstatistik) geführt.
 
 # 5. Abschnitt:[^11] Änderungen des Generaltarifs durch den Bundesrat aufgrund <br>internationaler Vereinbarungen[^12]
 
@@ -104,7 +104,7 @@ Der Bundesrat ist ermächtigt, den Generaltarif vorläufig zu ändern, wenn eine
 
 <sup>1</sup> Um die Ziele der Landwirtschaftsgesetzgebung zu erreichen, kann der Bundesrat die Zollansätze für landwirtschaftliche Erzeugnisse im Rahmen des Generaltarifs festsetzen; er nimmt dabei Rücksicht auf die anderen Wirtschaftszweige.
 
-<sup>2</sup> Die Vollzugsbehörden erheben in den erforderlichen Zeitabständen die als Entscheidungsgrundlage für die Festsetzung der Zollansätze notwendigen Daten bezüglich Importmengen und -preise landwirtschaftlicher Erzeugnisse.
+<sup>2</sup> Die Vollzugsbehörden erheben in den erforderlichen Zeitabständen die als Entscheidungsgrundlage für die Festsetzung der Zollansätze notwendigen Daten bezüglich Importmengen und ‑preise landwirtschaftlicher Erzeugnisse.
 
 <sup>3</sup> Erfordern die Marktverhältnisse häufige Anpassungen, so kann der Bundesrat die Kompetenz nach Absatz 1 dem Departement für Wirtschaft, Bildung und Forschung (WBF) oder dem Bundesamt für Landwirtschaft übertragen. Er kann die Kompetenz dem Bundesamt für Landwirtschaft nur übertragen, wenn er diesem für die Festlegung der Zolltarifansätze nur geringen Handlungsspielraum gewährt.[^19]
 
@@ -155,13 +155,13 @@ Der Bundesrat bestellt eine Zollexpertenkommission als beratendes Organ.
 
 <sup>1</sup> Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die nötigen Übergangsbestimmungen.
 
-<sup>2</sup> Die Zollverwaltung veröffentlicht den Gebrauchstarif.
+<sup>2</sup> Das Bundesamt für Zoll und Grenzsicherheit veröffentlicht den Gebrauchstarif.[^29]
 
 ###### Art. 16 Änderung und Aufhebung bisherigen Rechts
 
 <sup>1</sup> Der Bundesrat passt die Bestimmungen der Bundesgesetzgebung, die Zolltarifnummern nennen, dem Generaltarif dieses Gesetzes an und setzt die geänderten Bestimmungen gleichzeitig mit diesem Gesetz in Kraft.
 
-<sup>2</sup> Das Zolltarifgesetz vom 19. Juni 1959[^29] wird aufgehoben.
+<sup>2</sup> Das Zolltarifgesetz vom 19. Juni 1959[^30] wird aufgehoben.
 
 ###### Art. 17 Referendum und Inkrafttreten
 
@@ -169,15 +169,15 @@ Der Bundesrat bestellt eine Zollexpertenkommission als beratendes Organ.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1988[^30]
+Datum des Inkrafttretens: 1. Januar 1988[^31]
 
-# Schlussbestimmung[^31]
+# Schlussbestimmung[^32]
 
 Der Bundesrat wird ermächtigt, im Generaltarif die Anpassungen vorzunehmen, welche aus dem Wegfall der Denaturierung von Brotgetreide im Zusammenhang mit der Aufhebung des Getreidegesetzes notwendig werden.
 
 Anhänge 1 und 2
 
-# Generaltarif<sup>[^32]</sup>
+# Generaltarif<sup>[^33]</sup>
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
@@ -207,7 +207,8 @@ Anhänge 1 und 2
 [^26]: Fassung gemäss Ziff. I 1 des BG vom 24. März 2006 über die Neuregelung der Berichterstattung auf dem Gebiet der Aussenwirtschaftspolitik, in Kraft seit 1. Jan. 2007 (AS 2006 4097; BBl 2006 1831).
 [^27]: Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2236; BBl 1997 II 1).
 [^28]: Ursprünglich 7. Abschn. Die ursprünglichen Art. 12–15 wurden zu Art. 14–17.
-[^29]: [AS 1959 1343]
-[^30]: Art. 1 der V vom 4. Nov. 1987 (AS 1987 2309).
-[^31]: Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
-[^32]: Der Generaltarif wird nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der Amtlichen Sammlung nicht veröffentlicht. Die Verordnung mit dem Text dieser Änderungen kann bei der Oberzolldirektion, 3003 Bern, eingesehen werden. Ausserdem werden die Änderungen in den Generaltarif aufgenommen, der im Internet unter www.ezv.admin.ch publiziert wird. Sie werden ebenfalls in den gestützt auf Art. 15 Abs. 2 des Zolltarifgesetzes vom 9. Okt. 1986 herausgegebenen Zolltarif übernommen, der im Internet unter www.tares.ch konsultiert werden kann (AS 1987 1876 2311, 1988 1067, 1989 139 Art. 1 1124 Art. 1 2389 Art. 1, 1991 1599 Art. 1, 1992 1232 Art. 1, 1993 955 Anhang 2004 Art. 1, 1994 1430 Art. 1 1634 Ziff. I 9 2785 Art. 1, 1995 1829 Art. 1 4932 Art. 1 und 2 5366 Art. 1, 1996 3045 Anhang Ziff. 1 3310 Art. 1 3371 Anhang 2 Ziff. 3, 1997 2236 2632 Art. 1 2633 Art. 1 2831 Art. 1, 1998 1592 Art. 1, 1999 314 Art. 1 1514 Art. 1 1709 Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 Abs. 2, 2002 3643, 2003 529 Art. 1, 2005 503 Art. 1 und 2 5447 Art. 1, 2006 867 2995 Art. 1–3, 2007 2271 Art. 1 2885 Art. 1 2887 Art. 1, 2010 5057 Ziff. I Abs. 1, 2011 3331 Art. 1 und 2 5249 Ziff. I Abs. 1 5923 Art. 1, 2016 1401 Ziff. II 2445 Art. 1 2647 Art. 1, 2020 3749 Art. 1).
+[^29]: Fassung gemäss Ziff. I 17 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^30]: [AS 1959 1343]
+[^31]: Art. 1 der V vom 4. Nov. 1987 (AS 1987 2309).
+[^32]: Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
+[^33]: Der Generaltarif wird nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der Amtlichen Sammlung nicht veröffentlicht. Die Verordnung und der Generaltarif mit dem Text der Änderungen sind im Internet unter www.ezv.admin.ch publiziert. Diese Änderungen werden ebenfalls in den gestützt auf Art. 15 Abs. 2 des Zolltarifgesetzes vom 9. Okt. 1986 herausgegebenen Zolltarif übernommen, der im Internet unter www.tares.ch konsultiert werden kann (AS 1987 1876, 2311; 1988 1067; 1989 139 Art. 1, 1124 Art. 1, 2389 Art. 1; 1991 1599 Art. 1; 1992 1232 Art. 1; 1993 955 Anhang, 2004 Art. 1; 1994 1430 Art. 1, 1634 Ziff. I 9, 2785 Art. 1; 1995 1829 Art. 1, 4932 Art. 1 und 2, 5366 Art. 1; 1996 3045 Anhang Ziff. 1, 3310 Art. 1, 3371 Anhang 2 Ziff. 3; 1997 2236, 2632 Art. 1, 2633 Art. 1, 2831 Art. 1; 1998 1592 Art. 1; 1999 314 Art. 1, 1514 Art. 1, 1709 Art. 1, 1727 Art. 1; 2001 2091 Art. 1, 2409 Art. 1 Abs. 2; 2002 3643; 2003 529 Art. 1; 2005 503 Art. 1 und 2, 5447 Art. 1; 2006 867, 2995 Art. 1–3; 2007 2271 Art. 1, 2885 Art. 1, 2887 Art. 1; 2010 5057 Ziff. I Abs. 1; 2011 3331 Art. 1 und 2, 5249 Ziff. I Abs. 1, 5923 Art. 1; 2016 1401 Ziff. II, 2445 Art. 1, 2647 Art. 1; 2020 3749 Art. 1; 2021 445 Art. 1 und 2).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Customs Tariff Act of 9 October 1986 (CTA)"
 short: "CTA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20210101/en/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Customs Tariff Act
 
 (CTA)
 
-of 9 October 1986 (Status as of 1 January 2021)
+of 9 October 1986 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -157,13 +157,13 @@ The Federal Council shall appoint a Committee of Customs Experts as an advisory 
 
 <sup>1</sup> The Federal Council is responsible for implementation. It shall enact the required transitional provisions.
 
-<sup>2</sup> The Customs Administration shall publish the Working Tariff.
+<sup>2</sup> The Federal Office for Customs and Border Security shall publish the Working Tariff.[^29]
 
 ###### Art. 16 Amendment and repeal of previous legislation
 
 <sup>1</sup> The Federal Council shall revise the provisions of federal legislation that contain tariff headings in accordance with the General Tariff in this Act and shall bring the revised provisions into force at the same time as this Act.
 
-<sup>2</sup> The Customs Tariff Act of 19 June 1959[^29] is repealed.
+<sup>2</sup> The Customs Tariff Act of 19 June 1959[^30] is repealed.
 
 ###### Art. 17 Referendum and commencement
 
@@ -171,15 +171,15 @@ The Federal Council shall appoint a Committee of Customs Experts as an advisory 
 
 <sup>2</sup> The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement Date: 1 January 1988[^30]
+Commencement Date: 1 January 1988[^31]
 
-# Final Provision[^31]
+# Final Provision[^32]
 
 The Federal Council is authorised to make the amendments to the General Tariff that are necessary as a result of the discontinuation of the denaturation of bread grain due to the repeal of the Grain Act.
 
 Annexes 1 and 2
 
-# General Tariff[^32]
+# General Tariff[^33]
 
 [^1]: SR 101
 [^2]: Amended by Annex No I of the FA of 18 March 2016, in force since 1 Aug. 2016 (AS 2016 2429; BBl 2015 2883).
@@ -209,7 +209,8 @@ Annexes 1 and 2
 [^26]: Amended by No I 1 of the FA of 24 March 2006 on the Reorganisation of Reporting in the Field of External Economic Policy, in force since 1 Jan. 2007 (AS 2006 4097; BBl 2006 1831).
 [^27]: Amended by No I of the FA of 30 April 1997, in force since 1 Oct 1997 (AS 1997 2236; BBl 1997 II 1).
 [^28]: Originally Section 7. The original Arts. 12–15 became Arts. 14–17.
-[^29]: [AS 1959 1343]
-[^30]: Art. 1 of the O of 4 Nov. 1987 (AS 1987 2309).
-[^31]: Inserted by No IV of the FA of 24 March 2000 on the Repeal of the Grain Act, in force since 1 July 2001 (AS 2001 1539; BBl 1999 9261).
-[^32]: In accordance with Art. 5 para. 1 of the Publications Act of 18 June 2004 (SR 170.512), the General Tariff is not published in the Official Compilation. The Ordinance with the text of these amendments may be inspected at the General Directorate for Customs, 3003 Bern. These amendments are included in the General Tariff, which is published on the internet under www.ezv.admin.ch. The amendments are also included in the Customs Tariff, published in accordance with Art. 15 para. 2 of this Act, which may be consulted on the Internet under www.tares.ch (see AS 1987 1876 2311, 1988 1067, 1989 139 Art. 1 1124 Art. 1 2389 Art. 1, 1991 1599 Art. 1, 1992 1232 Art. 1, 1993 955 Annex 2004 Art. 1, 1994 1430 Art. 1 1634 No I 9 2785 Art. 1, 1995 1829 Art. 1 4932 Art. 1 and 2 5366 Art. 1, 1996 3045 Annex No 1 3310 Art. 1 3371 Annex 2 No 3, 1997 2236 2632 Art. 1 2633 Art. 1 2831 Art. 1, 1998 1592 Art. 1, 1999 314 Art. 1 1514 Art. 1 1709 Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 para. 2, 2002 3643, 2003 529 Art. 1, 2005 503 Art. 1 and 2 5447 Art. 1, 2006 867 2995 Art. 1–3, 2007 2271 Art. 1 2885 Art. 1 2887 Art. 1, 2010 5057 No I para. 1, 2011 3331 Art. 1 and 2 5249 No I para. 1 5923 Art. 1, 2016 1401 No II 2445 Art. 1 2647 Art. 1, 2020 3749 Art. 1).
+[^29]: Amended by No I 17 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^30]: [AS 1959 1343]
+[^31]: Art. 1 of the O of 4 Nov. 1987 (AS 1987 2309).
+[^32]: Inserted by No IV of the FA of 24 March 2000 on the Repeal of the Grain Act, in force since 1 July 2001 (AS 2001 1539; BBl 1999 9261).
+[^33]: In accordance with Art. 5 para. 1 of the Publications Act of 18 June 2004 (SR 170.512), the General Tariff is not published in the Official Compilation. The Ordinance with the text of these amendments may be inspected at the General Directorate for Customs, 3003 Bern. These amendments are included in the General Tariff, which is published on the internet under www.ezv.admin.ch. The amendments are also included in the Customs Tariff, published in accordance with Art. 15 para. 2 of this Act, which may be consulted on the Internet under www.tares.ch (AS 1987 1876, 2311; 1988 1067; 1989 139 Art. 1, 1124 Art. 1 2389 Art. 1; 1991 1599 Art. 1; 1992 1232 Art. 1; 1993 955 Annex, 2004 Art. ;, 1994 1430 Art. 1, 1634 No I 9, 2785 Art. 1; 1995 1829 Art. 1, 4932 Art. 1 and 2, 5366 Art. 1; 1996 3045 Annex No 1, 3310 Art. 1, 3371 Annex 2 No 3; 1997 2236, 2632 Art. 1, 2633 Art. 1, 2831 Art. 1; 1998 1592 Art. 1; 1999 314 Art. 1, 1514 Art. 1, 1709 Art. 1, 1727 Art. 1; 2001 2091 Art. 1, 2409 Art. 1 para. 2; 2002 3643; 2003 529 Art. 1; 2005 503 Art. 1 and 2, 5447 Art. 1; 2006 867, 2995 Art. 1–3; 2007 2271 Art. 1, 2885 Art. 1, 2887 Art. 1; 2010 5057 No I para. 1; 2011 3331 Art. 1 and 2, 5249 No I para. 1, 5923 Art. 1; 2016 1401 No II, 2445 Art. 1, 2647 Art. 1; 2020 3749 Art. 1; 2021 445 Art. 1 and 2).

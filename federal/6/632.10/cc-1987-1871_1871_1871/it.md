@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulla tariffa delle dogane
 
 (LTD)
 
-del 9 ottobre 1986 (Stato 1° gennaio 2021)
+del 9 ottobre 1986 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -155,13 +155,13 @@ Il Consiglio federale istituisce una commissione peritale doganale quale organo 
 
 <sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione. Esso emana le disposizioni transitorie.
 
-<sup>2</sup> L’Amministrazione delle dogane pubblica la tariffa d’uso.
+<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini pubblica la tariffa d’uso.[^29]
 
 ###### Art. 16 Modificazione e abrogazione del diritto federale vigente
 
 <sup>1</sup> Il Consiglio federale adatta alla tariffa generale della presente legge le disposizioni della legislazione federale che recano voci tariffali e le mette in vigore simultaneamente alla presente legge.
 
-<sup>2</sup> La legge federale del 19 giugno 1959[^29] su la tariffa delle dogane svizzere è abrogata.
+<sup>2</sup> La legge federale del 19 giugno 1959[^30] su la tariffa delle dogane svizzere è abrogata.
 
 ###### Art. 17 Referendum e entrata in vigore
 
@@ -169,15 +169,15 @@ Il Consiglio federale istituisce una commissione peritale doganale quale organo 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1988[^30]
+Data dell’entrata in vigore: 1° gennaio 1988[^31]
 
-# Disposizione finale[^31]
+# Disposizione finale[^32]
 
 Il Consiglio federale è autorizzato ad adeguare la tariffa generale in seguito alla soppressione della denaturazione dei cereali panificabili nell’ambito dell’abrogazione della legge sui cereali.
 
 Allegati 1 e 2
 
-# Tariffa Doganale[^32]
+# Tariffa Doganale[^33]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
@@ -194,7 +194,7 @@ Allegati 1 e 2
 [^13]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
 [^14]: RS 0.632.11
 [^15]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
-[^16]: La lista LIX-Svizzera-Liechtenstein non é pubblicata né nella RU, né nella RS. Un estratto può essere studiato o richiesto presso l’Amministrazione federale delle dogane, Direzione generale delle dogane, Tariffa doganale, 3003 Berna (031/322 67 11).
+[^16]: La lista LIX-Svizzera-Liechtenstein non é pubblicata né nella RU, né nella RS. Un estratto può essere studiato o richiesto presso l’Ufficio federale della dogana e della sicurezza dei confini, Direzione generale delle dogane, Tariffa doganale, 3003 Berna (031/322 67 11).
 [^17]: Introdotta dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 1826; FF 1994 IV 923).
 [^18]: Nuovo testo giusta l’all. n. 4 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^19]: RS 910.1
@@ -207,7 +207,8 @@ Allegati 1 e 2
 [^26]: Nuovo testo giusta il n. I 1 della LF del 24 mar. 2006 sul nuovo dispositivo normativo concernente il rapporto sulla politica economica esterna, in vigore dal 1° gen. 2007 (RU 2006 4097; FF 2006 1709).
 [^27]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2236; FF 1997 II 1).
 [^28]: Originaria Sez. 7. Gli originari art. 12 a 15 diventano art. 14 a 17.
-[^29]: [RU 1959 1397]
-[^30]: Art. 1 dell’O del 4 nov. 1987 (RU 1987 2309).
-[^31]: N. IV della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali, in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
-[^32]: Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale non è pubblicata nella RU. L’O con il testo di queste mod. può essere consultata presso la Direzione generale delle dogane, 3003 Berna. Inoltre le modificazioni sono inserite nella tariffa generale pubblicata su Internet all’indirizzo www.ezv.admin.ch e nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane, consultabile all’indirizzo www.tares.ch (RU 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1, 1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3045 all. n. 1 3310 art. 1 3371 all. 2 n. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503 art. 1 e 2 5447 art. 1, 2006 867 art. 1 – 3 2995 art. 1 – 3, 2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 n. I cpv. 1, 2011 3331 art. 1 e 2 5249 n. I cpv. 1 5923 art. 1, 2016 1401 n. II 2445 art. 1 2647 art. 1, 2020 3749 art.1).
+[^29]: Nuovo testo giusta il n. I 17 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^30]: [RU 1959 1397]
+[^31]: Art. 1 dell’O del 4 nov. 1987 (RU 1987 2309).
+[^32]: N. IV della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali, in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
+[^33]: Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale non è pubblicata nella RU. L’O con il testo di queste mod. può essere consultata presso la Direzione generale delle dogane, 3003 Berna. Inoltre le modificazioni sono inserite nella tariffa generale pubblicata su Internet all’indirizzo www.ezv.admin.ch e nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane, consultabile all’indirizzo www.tares.ch (RU 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1, 1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3045 all. n. 1 3310 art. 1 3371 all. 2 n. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503 art. 1 e 2 5447 art. 1, 2006 867 art. 1 – 3 2995 art. 1 – 3, 2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 n. I cpv. 1, 2011 3331 art. 1 e 2 5249 n. I cpv. 1 5923 art. 1, 2016 1401 n. II 2445 art. 1 2647 art. 1, 2020 3749 art.1, 2021 445 art. 1 e 2).
