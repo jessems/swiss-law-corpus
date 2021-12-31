@@ -4,28 +4,30 @@ sr: "0.631.256.934.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/207_207_204"
 title: "Convention du 31 janvier 1938 entre la Suisse et la France sur les rapports de voisinage et la surveillance des forêts limitrophes (avec protocole de signature et échange de notes)"
 lang: "fr"
-version: "1963-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/19631017/fr/xml/fedlex-data-admin-ch-eli-cc-54-207_207_204-19631017-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-54-207_207_204-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
-0.631.256.934.99 (Etat le 5 novembre 1999)Nicht löschen bitte "[^1] " !!
-
 0.631.256.934.99
+
+RS **12** 633; FF **1938** I 162
 
 Texte original
 
 Convention<br>entre la Suisse et la France<br>sur les rapports de voisinage<br>et la surveillance des forêts limitrophes
 
-Conclue le 31 janvier 1938<br>Approuvée par l’Assemblée fédérale le 1<sup>er</sup> avril 1938[^2]
+Conclue le 31 janvier 1938<br>Approuvée par l’Assemblée fédérale le 1<sup>er</sup> avril 1938[^1]
 
 Instruments de ratification échangés le 1<sup>er</sup> mai 1938
 
 Entrée en vigueur le 1<sup>er</sup> Juin 1938
 
+(Etat le 1<sup>er</sup> janvier 2022)
+
 Le Conseil fédéral suisse<br>et<br>le Président de la République française,
 
-Désirant apporter aux dispositions de la Convention du 23 février 1882[^3] les modifications reconnus utiles pour mieux assurer et régler entre la Suisse et la France les rapports de voisinage et la surveillance des forêts limitrophes, sans toucher toutefois au régime spécial des zones franches de la Haute‑Savoie et du Pays de Gex, ont résolu de conclure une nouvelle Convention et ont désigné pour leurs Plénipotentiaires, savoir:
+désirant apporter aux dispositions de la Convention du 23 février 1882[^2] les modifications reconnus utiles pour mieux assurer et régler entre la Suisse et la France les rapports de voisinage et la surveillance des forêts limitrophes, sans toucher toutefois au régime spécial des zones franches de la Haute‑Savoie et du Pays de Gex, ont résolu de conclure une nouvelle Convention et ont désigné pour leurs Plénipotentiaires, savoir:
 
 (Suivent les noms des plénipotentiaires)
 
@@ -39,17 +41,17 @@ Les listes des Communes suisses et françaises appelées à bénéficier des dis
 
 Le trafic frontalier s’entend, au sens de la présente Convention, des importations et des exportations en provenance et à destination desdites zones, ce trafic devant s’efectuer, pour chaque zone, avec la région voisine de l’autre zone.
 
-Les dispositions ci‑après ne sont toutefois pas applicables à la zone frontalière de l’Ain et à la zone frontalière de la HauteSavoie, depuis le Rhône jusqu’à la Dent‑du‑Velan dite Dent-du‑Lan, au sud de Saint‑Gingolph, pour lesquelles interviendra un arrangement spécial.[^4]
+Les dispositions ci‑après ne sont toutefois pas applicables à la zone frontalière de l’Ain et à la zone frontalière de la HauteSavoie, depuis le Rhône jusqu’à la Dent‑du‑Velan dite Dent-du‑Lan, au sud de Saint‑Gingolph, pour lesquelles interviendra un arrangement spécial.[^3]
 
-###### Art. 2[^5] Trafic d’exploitation agricole
+###### Art. 2[^4] Trafic d’exploitation agricole
 
-Pour faciliter l’exploitation des biens‑fonds situés dans l’une des zones frontalières et cultivés par des propriétaires, usufruitiers ou fermiers habitant l’autre zone, sont affranchis de tous droits, taxes et autres charges[^6] imposés à l’occasion de l’importation ou de l’exportation:
+Pour faciliter l’exploitation des biens‑fonds situés dans l’une des zones frontalières et cultivés par des propriétaires, usufruitiers ou fermiers habitant l’autre zone, sont affranchis de tous droits, taxes et autres charges[^5] imposés à l’occasion de l’importation ou de l’exportation:
 
 - 1. les engrais de tout genre, les matières pour le traitement des plantes, les graines et semences, les plants de végétaux (à l’exception des plants d’arbres fruitiers et d’arbres d’agrément, mais y compris les plants d’arbres résineux), les tuteurs d’arbres et échalas en bois destinés à la culture de ces biens‑fonds;
 - 2. les animaux, les machines agricoles, les tracteurs, les véhicules, les outils et autres objets importés pour cultiver ces biens‑fonds, sous réserve de leur réexportation; les carburants et lubrifiants, pour la quantité journalière strictement nécessaire à l’utilisation de ce matériel;
 - 3. les produits bruts provenant de ces biens‑fonds, à l’exception des produits de la vigne, importés par l’exploitant ou pour son compte et qui n’ont subi d’autres manipulations que celles nécessaires à la récolte et au transport; tout produit qui a été engrangé ou qui a été travaillé d’une manière quelconque ne bénéficie plus de la franchise;
 - 4. tous les produits de l’économie agricole, y compris les produits de l’arboniculture, de la viticulture et de l’élevage, qui, provenant de la portion, située dans l’une des zones, d’un bien‑fonds traversé par la frontière, sont introduits dans les bâtiments d’habitation ou d’exploitation rurale situés dans l’autre zone;
-- 5. les animaux qui sont amenés d’une zone frontalière dans l’autre en vue du ferrage, de la saillie, de la castration ou pour y subir un traitement vétérinaire, sous réserve de réexportation immédiate et à condition que les circonstances locales rendent ces facilités nécessaires[^7]. Lors de la réimportation dans leur zone de provenance des animaux conduits dans l’autre zone pour y être ferrés, aucun droit ou taxe quelconque ne sera perçu sur les fers. En ce qui concerne les bestiaux conduits d’une zone frontalière dans l’autre pour le pacage et ramenés le même jour dans la zone de provenance, les dispositions de l’Arrangement du 23 octobre 1912[^8] pour le pacage sur les pâturages situés des deux côtés de la frontière demeurent applicables;
+- 5. les animaux qui sont amenés d’une zone frontalière dans l’autre en vue du ferrage, de la saillie, de la castration ou pour y subir un traitement vétérinaire, sous réserve de réexportation immédiate et à condition que les circonstances locales rendent ces facilités nécessaires[^6]. Lors de la réimportation dans leur zone de provenance des animaux conduits dans l’autre zone pour y être ferrés, aucun droit ou taxe quelconque ne sera perçu sur les fers. En ce qui concerne les bestiaux conduits d’une zone frontalière dans l’autre pour le pacage et ramenés le même jour dans la zone de provenance, les dispositions de l’Arrangement du 23 octobre 1912[^7] pour le pacage sur les pâturages situés des deux côtés de la frontière demeurent applicables;
 - 6. les produits laitiers provenant du bétail originaire de l’une des zones frontalières estivant ou hivernant dans l’autre zone et importés par l’amodiataire ou le propriétaire du bétail. La franchise est limitée aux quantités journalières suivantes:
 
 |  | Fromage: | par vache | 0,3 kg |
@@ -65,7 +67,7 @@ Les facilités prévues au présent article sont également accordées aux commu
 
 ###### Art. 3 Exploitation des forêts
 
-<sup>1.</sup> Pour faciliter l’exploitation des forêts situées dans les zones frontalières, sont réciproquement affranchis de tous droits, taxes et autres charges[^9] imposés à l’occasion de l’importation ou de l’exportation, les produits bruts provenant de ces forêts (bois bruts[^10], écorces, branches, rameaux, brindilles, litière, mousse fraîche, petits fruits et fleurs de forêts, champignons frais, charbon de bois, cendres de bois), ainsi que les matériaux extraits de carrières, gravières ou sablières faisant partie d’une exploitation forestière de l’une des zones frontalières et destinés exclusivement à l’entretien des routes et chemins forestiers de l’autre zone.
+<sup>1.</sup> Pour faciliter l’exploitation des forêts situées dans les zones frontalières, sont réciproquement affranchis de tous droits, taxes et autres charges[^8] imposés à l’occasion de l’importation ou de l’exportation, les produits bruts provenant de ces forêts (bois bruts[^9], écorces, branches, rameaux, brindilles, litière, mousse fraîche, petits fruits et fleurs de forêts, champignons frais, charbon de bois, cendres de bois), ainsi que les matériaux extraits de carrières, gravières ou sablières faisant partie d’une exploitation forestière de l’une des zones frontalières et destinés exclusivement à l’entretien des routes et chemins forestiers de l’autre zone.
 
 Les bois bruts provenant de propriétés agricoles (jardins, haies, vergers, etc.) des zones frontalières suivent le même régime.
 
@@ -81,9 +83,9 @@ Lorsque le lieu d’origine est séparé du point de pénétration dans l’autr
 
 <sup>4.</sup> Les propriétaires français en Suisse et les propriétaires suisses en France jouiront, quant à l’exploitation de leurs forêts, des mêmes avantageux que les nationaux habitant la même localité, à condition qu’ils se soumettent à la législation et à la réglementation applicables aux habitants du pays.
 
-5.[^11] Les animaux, le matériel, les outils, les machines, les tracteurs et les véhicules importés pour l’exploitation des forêts des deux zones frontalières sont affranchis de tous droits, taxes et autres charges[^12], sous réserve de réexportation. La franchise est acquise aux carburants et lubrifiants pour la quantité journalière strictement nécessaire à l’utilisation des machines, tracteurs et véhicules.
+5.[^10] Les animaux, le matériel, les outils, les machines, les tracteurs et les véhicules importés pour l’exploitation des forêts des deux zones frontalières sont affranchis de tous droits, taxes et autres charges[^11], sous réserve de réexportation. La franchise est acquise aux carburants et lubrifiants pour la quantité journalière strictement nécessaire à l’utilisation des machines, tracteurs et véhicules.
 
-<sup>6.</sup> Lorsqu’une forêt appartenant soit à l’Etat, soit à une Commune, soit à un établissement public, soit à un particulier français, est située dans la zone frontalière suisse, ou réciproquement, des gardes pourront être désignés par les propriétaires pour en assurer la surveillance.
+<sup>6.</sup> Lorsqu’une forêt appartenant soit à l’État, soit à une Commune, soit à un établissement public, soit à un particulier français, est située dans la zone frontalière suisse, ou réciproquement, des gardes pourront être désignés par les propriétaires pour en assurer la surveillance.
 
 Ces gardes devront remplir les conditions de nationalité et de capacité exigées par les lois et règlements du pays où la forêt est située; ils seront commissionnés ou agréés par l’autorité compétente de ce pays et assermentés.
 
@@ -93,37 +95,37 @@ Les frais nécessités par leur nomination et l’exercice de leurs fonctions se
 
 <sup>7.</sup> Pour mieux assurer la répression des délits et contraventions qui seraient commis dans les forêts des zones frontalières, chacune des H.P.C. s’engage à poursuivre les personnes soumises à sa juridiction qui auraient commis ces infractions sur le territoire de l’autre partie, de la même manière et par application des mêmes lois que si ces personnes s’en étaient rendues coupables dans les forêts situées sur son territoire.
 
-La poursuite aura lieu sous la condition qu’il n’y ait pas eu jugement rendu dans le pays où l’infraction aura été commise, et sur transmission officielle et directe du procès‑verbal par l’autorité compétente de ce pays à celle de l’autre pays.[^13]
+La poursuite aura lieu sous la condition qu’il n’y ait pas eu jugement rendu dans le pays où l’infraction aura été commise, et sur transmission officielle et directe du procès‑verbal par l’autorité compétente de ce pays à celle de l’autre pays.[^12]
 
-Le montant des amendes et des frais demeurera acquis à l’Etat où la condamnation aura été prononcée, les indemnités seront versées dans les caisses de l’Etat où les infractions auront été commises.
+Le montant des amendes et des frais demeurera acquis à l’État où la condamnation aura été prononcée, les indemnités seront versées dans les caisses de l’État où les infractions auront été commises.
 
 Les procès‑verbaux dressés régulièrement par les gardes assermentés dans chaque pays feront foi, jusqu’à preuve contraire, devant les tribunaux de l’autre pays.
 
-<sup>8.</sup> Le personnel forestier qui constatera un délit ou une contravention dans la circonscription de la zone frontalière confiée à sa surveillance pourra, lorsque les objets enlevés auront été transportés de l’autre côté de la frontière, demander l’assistance des autorités compétentes de l’Etat voisin, en vue de suivre ces objets et d’en faire opérer la saisie.
+<sup>8.</sup> Le personnel forestier qui constatera un délit ou une contravention dans la circonscription de la zone frontalière confiée à sa surveillance pourra, lorsque les objets enlevés auront été transportés de l’autre côté de la frontière, demander l’assistance des autorités compétentes de l’État voisin, en vue de suivre ces objets et d’en faire opérer la saisie.
 
-Les autorités compétentes chargées de la police locale sont tenues d’assister ce personnel dans ses recherches, sans qu’il soit nécessaire de réclamer la permission d’un fonctionnaire supérieur.[^14]
+Les autorités compétentes chargées de la police locale sont tenues d’assister ce personnel dans ses recherches, sans qu’il soit nécessaire de réclamer la permission d’un fonctionnaire supérieur.[^13]
 
 Les perquisitions dans les maisons, bâtiments, cours adjacentes et enclos ne pourront avoir lieu que conformément aux lois du pays dans lequel ces perquisitions seront effectuées.
 
-Les administrations compétentes de chacun des deux Etats se communiqueront les listes nominatives du personnel forestier chargé de la surveillance des forêts des zones frontalières.
+Les administrations compétentes de chacun des deux États se communiqueront les listes nominatives du personnel forestier chargé de la surveillance des forêts des zones frontalières.
 
-<sup>9.</sup> Les bois bruts provenant des forêts de l’une des zones frontalières et introduits dans l’autre zone frontalière pour y être sciés sont admis en franchise de tous droits, taxes et autres charges[^15]; ces bois une fois sciés seront de même exempts de tous droits, taxes et autres charges[^16], à leur rentrée dans la zone de provenance, s’ils sont réimportés par ou pour le compte de la personne qui les a introduits dans la zone où a lieu le sciage.
+<sup>9.</sup> Les bois bruts provenant des forêts de l’une des zones frontalières et introduits dans l’autre zone frontalière pour y être sciés sont admis en franchise de tous droits, taxes et autres charges[^14]; ces bois une fois sciés seront de même exempts de tous droits, taxes et autres charges[^15], à leur rentrée dans la zone de provenance, s’ils sont réimportés par ou pour le compte de la personne qui les a introduits dans la zone où a lieu le sciage.
 
-10[^17]. Les bois originaires de l’un des Etats contractants et sciés dans les scieries situées dans sa zone frontalière pourront être importés dans l’autre Etat moyennant le paiement d’un droit de douane égal à la moitié du droit le plus réduit, selon l’espèce, jusqu’à concurrence de 12 500 tonnes par an.
+10[^16]. Les bois originaires de l’un des États contractants et sciés dans les scieries situées dans sa zone frontalière pourront être importés dans l’autre État moyennant le paiement d’un droit de douane égal à la moitié du droit le plus réduit, selon l’espèce, jusqu’à concurrence de 12 500 tonnes par an.
 
 Les bois sciés dans la forêt par des scieurs de long bénéficient des mêmes facilités, dans la limite du contingent ci‑dessus.
 
 Pour bénéficier du demi‑droit, les bois sciés ne devront pas avoir quitté la zone frontalière où ils auront été sciés, entre le sciage et l’importation, sauf le cas visé au chiffre 2, 3<sup>e</sup> alinéa, du présent article.
 
-###### Art. 4[^18] Trafic de marché
+###### Art. 4[^17] Trafic de marché
 
-<sup>1.</sup> Les légumes et fruits‑légumes frais, y compris les pommes de terre et les melons (positions 0701.10, 0701.22/30, 0701.42, 0701.50/90 et 0809.10 du tarif d’usage suisse[^19]) , originaires de la zone frontalière française et importés par les producteurs, soit personnellement, soit par l’entremise des membres de leur famille et de leur personnel, pourront être livrés tous les jours ouvrables et vendus sur les marchés aux habitants de la zone frontalière suisse pour leur propre consommation.[^20]
+<sup>1.</sup> Les légumes et fruits‑légumes frais, y compris les pommes de terre et les melons (positions 0701.10, 0701.22/30, 0701.42, 0701.50/90 et 0809.10 du tarif d’usage suisse[^18]) , originaires de la zone frontalière française et importés par les producteurs, soit personnellement, soit par l’entremise des membres de leur famille et de leur personnel, pourront être livrés tous les jours ouvrables et vendus sur les marchés aux habitants de la zone frontalière suisse pour leur propre consommation.[^19]
 
 La livraison à domicile, les jours de marché, pour leur propre compte, aux habitants de la localité où le marché a lieu est assimilée à la vente sur le marché.
 
 Ces facilités sont réservées aux importations effectuées par les bureaux de douane des cantons de Bâle‑Ville, Bâle‑Campagne et Soleure.
 
-<sup>2.</sup> Dans les limites annuelles fixées ci‑dessous, les produits visés au ch. 1 du présent article seront exonérés de tous droits, taxes et autres charges[^21] imposés à l’occasion de l’importation ou de l’exportation; ils seront également exemptés de toutes les formalités relatives à l’application du régime de contingentement:
+<sup>2.</sup> Dans les limites annuelles fixées ci‑dessous, les produits visés au ch. 1 du présent article seront exonérés de tous droits, taxes et autres charges[^20] imposés à l’occasion de l’importation ou de l’exportation; ils seront également exemptés de toutes les formalités relatives à l’application du régime de contingentement:
 
 Légumes et fruits‑légumes frais: 40 000 quintaux poids brut; Pommes de terre: 15 000 quintaux poids brut.
 
@@ -144,11 +146,11 @@ Les quantités admises en franchise qui n’auraient pas été vendues en fin de
 
 <sup>4.</sup> La vente sur les marchés et la livraison à domicile des produits ci‑dessus visés seront assujetties aux prescriptions de la législation cantonale sur le travail et sur le commerce.
 
-Les dispositions de l’article 1<sup>er</sup> du Traité d’établissement du 23 février 1882[^22] seront appliquées, pour la vente de leurs produits, aux bénéficiaires des facilités prévues au présent article.[^23]
+Les dispositions de l’article 1<sup>er</sup> du Traité d’établissement du 23 février 1882[^21] seront appliquées, pour la vente de leurs produits, aux bénéficiaires des facilités prévues au présent article.[^22]
 
-###### Art. 5[^24] Facilités douanières à l’importation en France
+###### Art. 5[^23] Facilités douanières à l’importation en France
 
-<sup>1.</sup> Les habitants de la zone frontalière française qui se rendent dans la zone frontalière suisse correspondante pourront, à leur retour, importer en France, en franchise de tous droits, taxes et autres charges[^25], du pain, destiné à leur usage personnel, pour une quantité journalière n’excédant pas 500 grammes.
+<sup>1.</sup> Les habitants de la zone frontalière française qui se rendent dans la zone frontalière suisse correspondante pourront, à leur retour, importer en France, en franchise de tous droits, taxes et autres charges[^24], du pain, destiné à leur usage personnel, pour une quantité journalière n’excédant pas 500 grammes.
 
 <sup>2.</sup> Les habitants de la zone frontalière française travaillant habituellement dans la zone frontalière suisse correspondante, ainsi que les producteurs de la zone frontalière française visés à l’article 4 de la présente Convention obtiendront, sur leur demande, un document de franchise douanière.
 
@@ -169,17 +171,17 @@ Sur présentation de ce document et pour leur consommation familiale exclusiveme
 
 Toutefois, le montant global des exonérations de droits accordées par la France au titre du présent article ne peut excéder, par année, la somme de 4 millions de francs français.
 
-<sup>3.</sup> Les producteurs de la zone frontalière française qui exportent des légumes dans la zone frontalière suisse peuvent importer à leur retour du marché, en franchise de tous droits, taxes et autres charges[^26], les graines de fleurs et légumes, ainsi que les semences de légumineuses destinées à leurs propres besoins, jusqu’à concurrence de 3 kg par importation.
+<sup>3.</sup> Les producteurs de la zone frontalière française qui exportent des légumes dans la zone frontalière suisse peuvent importer à leur retour du marché, en franchise de tous droits, taxes et autres charges[^25], les graines de fleurs et légumes, ainsi que les semences de légumineuses destinées à leurs propres besoins, jusqu’à concurrence de 3 kg par importation.
 
 ###### Art. 6 Petit trafic frontière
 
-<sup>1.</sup> Les médecins, les sages‑femmes et les vétérinaires domiciliés dans l’une des zones frontalières qui, dans l’exercice de leurs professions tel qu’il est réglementé par la Convention du 29 mai 1889[^27], franchissent la frontière avec un véhicule sont dispensés de fournir caution pour ce dernier, ainsi que pour les instruments nécessaires à la pratique de leur art. Seront admis en franchise de tous droits, taxes et autres charges[^28], les préparations pharmaceutiques et articles de pansement que ces praticiens transportent avec eux pour l’usage immédiat, sous réserve de l’observation des règlements sanitaires des deux pays.
+<sup>1.</sup> Les médecins, les sages‑femmes et les vétérinaires domiciliés dans l’une des zones frontalières qui, dans l’exercice de leurs professions tel qu’il est réglementé par la Convention du 29 mai 1889[^26], franchissent la frontière avec un véhicule sont dispensés de fournir caution pour ce dernier, ainsi que pour les instruments nécessaires à la pratique de leur art. Seront admis en franchise de tous droits, taxes et autres charges[^27], les préparations pharmaceutiques et articles de pansement que ces praticiens transportent avec eux pour l’usage immédiat, sous réserve de l’observation des règlements sanitaires des deux pays.
 
-2.[^29] Seront également admis en franchise de tous droits, taxes et autres charges[^30], les médicaments préparés sur ordonnance de médecins, de sages‑femmes ou de vétérinaires dûment autorisés à pratiquer, ainsi que les articles de pansement, dans les quantités strictement nécessaires, lorsque les conditions locales[^31] obligeront à recourir à des pharmaciens de l’autre zone frontalière. L’ordonnance devra être présentée, au passage de la frontière, à la douane qui la visera. Elle ne pourra être utilisée ultérieurement aux fins d’importation en franchise qu’à condition d’avoir été renouvelée.
+2.[^28] Seront également admis en franchise de tous droits, taxes et autres charges[^29], les médicaments préparés sur ordonnance de médecins, de sages‑femmes ou de vétérinaires dûment autorisés à pratiquer, ainsi que les articles de pansement, dans les quantités strictement nécessaires, lorsque les conditions locales[^30] obligeront à recourir à des pharmaciens de l’autre zone frontalière. L’ordonnance devra être présentée, au passage de la frontière, à la douane qui la visera. Elle ne pourra être utilisée ultérieurement aux fins d’importation en franchise qu’à condition d’avoir été renouvelée.
 
 <sup>3.</sup>
 
-Seront en outre admis en franchise de tous droits, taxes et autres charges[^32] dans le petit trafic frontière:
+Seront en outre admis en franchise de tous droits, taxes et autres charges[^31] dans le petit trafic frontière:
 
 - a. les denrées alimentaires, le vin ordinaire, le cidre, la bière et les boissons non alcooliques destinés à la consommation des habitants de l’une des zones frontalières qui effectuent temporairement des travaux dans l’autre zone, à condition que les quantités n’excèdent pas leurs besoins journaliers;
 - b. les produits nécessaires à l’alimentation journalière des animaux employés pour ces travaux;
@@ -188,13 +190,13 @@ Seront en outre admis en franchise de tous droits, taxes et autres charges[^32] 
 - e. les couronnes mortuaires, les bouquets de fleurs fraîches et les fleurs en pots envoyés dans l’une des zones frontalières par des personnes habitant l’autre zone pour une cérémonie funéraire ou pour la décoration de tombes, à condition que ces objets ne soient pas destinés à la vente;
 - f. les cercueils contenant des dépouilles mortelles et les urnes renfermant les cendres de personnes incinérées;
 - g. sous réserve de réexportation, les objets du culte et les livres de prières utilisés dans les cérémonies religieuses;
-- h.[^33] les tabacs manufacturés que les personnes du sexe masculin, âgées de plus de seize ans, domiciliées dans l’une des zones frontalières importent dans l’autre zone pour leur usage personnel, sous réserve qu’il s’agisse exclusivement d’une quantité ne dépassant pas la consommation nécessaire à un fumeur pour une journée au maximum.
+- h.[^32] les tabacs manufacturés que les personnes du sexe masculin, âgées de plus de seize ans, domiciliées dans l’une des zones frontalières importent dans l’autre zone pour leur usage personnel, sous réserve qu’il s’agisse exclusivement d’une quantité ne dépassant pas la consommation nécessaire à un fumeur pour une journée au maximum.
 
-<sup>4.</sup> En cas de sinistre, le personnel des corps de pompiers et de tous autres organismes de secours de l’une ou l’autre des zones frontalières pourra, en tous points et à toute heure, passer la frontière sans passeport ni carte frontalière. Le matériel, les véhicules, les attelages, le fourrage des chevaux, les lubrifiants et les carburants des véhicules seront admis sans aucune formalité douanière, en franchise de tous droits, taxes et autres charges[^34]; ils devront être réexportés, à l’exception des fourrages, des lubrifiants et des carburants consommés sur place.
+<sup>4.</sup> En cas de sinistre, le personnel des corps de pompiers et de tous autres organismes de secours de l’une ou l’autre des zones frontalières pourra, en tous points et à toute heure, passer la frontière sans passeport ni carte frontalière. Le matériel, les véhicules, les attelages, le fourrage des chevaux, les lubrifiants et les carburants des véhicules seront admis sans aucune formalité douanière, en franchise de tous droits, taxes et autres charges[^33]; ils devront être réexportés, à l’exception des fourrages, des lubrifiants et des carburants consommés sur place.
 
 ###### Art. 7 Petit trafic de perfectionnement
 
-Sont admis en franchise de tous droits, taxes et autres charges[^35] imposés à l’occasion de l’importation ou de l’exportation les produits ci‑après, originaires de l’une des zones frontalières, sous condition de réexportation dans la zone d’origine, lorsque ce trafic est rendu nécessaire par les circonstances locales[^36]:
+Sont admis en franchise de tous droits, taxes et autres charges[^34] imposés à l’occasion de l’importation ou de l’exportation les produits ci‑après, originaires de l’une des zones frontalières, sous condition de réexportation dans la zone d’origine, lorsque ce trafic est rendu nécessaire par les circonstances locales[^35]:
 
 - a. les fils et les toiles écrus envoyés pour être blanchis et qui ont été fabriqués avec les produits des terres cultivées dans les zones frontalières;
 - b. les écorces à tan destinées à être coupées ou moulues;
@@ -210,15 +212,15 @@ Le délai maximum pour le retour en franchise dans la zone d’origine sera fix�
 
 ###### Art. 8 Ventes incertaines
 
-Les produits, à l’exception des denrées alimentaires et des boissons, fabriqués par des artisans habitant l’une des zones frontalières, que ces artisans apportent eux‑mêmes pour être vendus aux marchés et foires de l’autre zone ne seront soumis aux droits, taxes et autres charges[^37] imposés à l’occasion de l’importation ou de l’exportation que pour les quantités restées définitivement dans cette dernière zone.
+Les produits, à l’exception des denrées alimentaires et des boissons, fabriqués par des artisans habitant l’une des zones frontalières, que ces artisans apportent eux‑mêmes pour être vendus aux marchés et foires de l’autre zone ne seront soumis aux droits, taxes et autres charges[^36] imposés à l’occasion de l’importation ou de l’exportation que pour les quantités restées définitivement dans cette dernière zone.
 
 L’application de ce régime est subordonnée à l’accomplissement des formalités douanières, y compris la consignation des droits, ainsi qu’à l’observation des prohibitions et restrictions en vigueur sur le territoire de chacune des H.P.C.
 
-Les produits invendus doivent être réexportés et les droits, taxes et autres charges[^38], afférents aux objets vendus, liquidés dans le délai de 24 heures après la clôture du marché ou de la foire.
+Les produits invendus doivent être réexportés et les droits, taxes et autres charges[^37], afférents aux objets vendus, liquidés dans le délai de 24 heures après la clôture du marché ou de la foire.
 
 ###### Art. 9 Admission temporaire
 
-Seront admis en franchise de tous droits, taxes et autres charges[^39] imposés à l’occasion de l’importation ou de lexportation, sous réserve des mesures de contrôle[^40] et sous condition de réexportation dans la zone d’origine dans un délai maximum de 6 mois:
+Seront admis en franchise de tous droits, taxes et autres charges[^38] imposés à l’occasion de l’importation ou de lexportation, sous réserve des mesures de contrôle[^39] et sous condition de réexportation dans la zone d’origine dans un délai maximum de 6 mois:
 
 - 1. le pianos envoyés en location de l’une des zones frontalières dans l’autre zone;
 - 2. les outils, les instruments de travail et le matériel usagés que des artisans domiciliés dans l’une des zones frontalières transportent dans l’autre zone pour y exercer leur profession ou leur métier, ainsi que les instruments destinés à des recherches scientifiques ou à des travaux artistiques;
@@ -235,19 +237,19 @@ En cas de soupçon de fraude, les administrations de chacun des deux pays se pr�
 
 <sup>3.</sup> Pour tenir compte des conditions locales, les autorités douanières des H.P.C. pourront autoriser, dans les cas prévus à l’art. 2, ch. 1, 2 et 3, à l’art. 3, ch. 5, et à l’art. 6, ch. 1 et 3, let. a, b et c, le franchissement de la frontière par d’autres passages que les routes douanières et hors des heures d’ouverture des bureaux, sans que ces autorisations donnent lieu nécessairement à la perception de taxes ou indemnités spéciales.
 
-Pour les territoires contigus du Département du Haut‑Rhin et des cantons suisses limitrophes, restent applicables les facilités et conditions particulières fixées par les Conventions additionnelles aux procès‑verbaux de délimitation de la frontière entre la France et les Cantons de Soleure et de Bâle des 20 et 24 décembre 1818, signées le 8 janvier 1825 et le 5 février 1825[^41], au sujet des transports de marchandises d’un point à l’autre du même territoire avec emprunt d’une route traversant le pays voisin.
+Pour les territoires contigus du Département du Haut‑Rhin et des cantons suisses limitrophes, restent applicables les facilités et conditions particulières fixées par les Conventions additionnelles aux procès‑verbaux de délimitation de la frontière entre la France et les Cantons de Soleure et de Bâle des 20 et 24 décembre 1818, signées le 8 janvier 1825 et le 5 février 1825[^40], au sujet des transports de marchandises d’un point à l’autre du même territoire avec emprunt d’une route traversant le pays voisin.
 
 <sup>4.</sup> Les restrictions d’importation ou d’exportation édictées pour des raisons d’ordre économique ne sont pas applicables aux marchandises mentionnées aux art. 2, 3, 5, 6, 7 et 9 ci‑dessus.
 
 <sup>5.</sup> Les prohibitions ou restrictions édictées en vue de protéger la santé publique ou d’assurer la protection des animaux et des plantes contre les maladies, les insectes et les parasites nuisibles restent applicables.
 
-Il en est de même des dispositions relatives aux produits faisant l’objet d’un monopole d’Etat sur le territoire de l’une ou l’autre des H.P.C.
+Il en est de même des dispositions relatives aux produits faisant l’objet d’un monopole d’État sur le territoire de l’une ou l’autre des H.P.C.
 
 <sup>6.</sup> Les dispositions de la présente Convention ne limitent pas le droit de chacune des H.P.C. de prendre des mesures restrictives temporaires pour des raisons de sécurité publique au sujet du franchissement de la frontière.
 
 De même, les dispositions ci‑dessus réglementant le trafic de frontière ne portent pas atteinte aux prescriptions en vigueur dans les territoires de chacune des H.P.C. sur la surveillance douanière et sur les mesures de police relatives au passage de la frontière.
 
-###### Art. 11[^42] Commission permanente
+###### Art. 11[^41] Commission permanente
 
 <sup>1.</sup> Une Commission Permanente sera constituée dès la mise en vigueur de la présente Convention.
 
@@ -259,7 +261,7 @@ Elle établira son règlement.
 
 <sup>3.</sup> Toute difficulté venant à s’élever au sujet de l’interprétation ou de l’application de la présente Convention, y compris le protocole de signature et les lettres annexes, sera soumise à la Commission Permanente, qui proposera aux administrations compétentes les mesures propres à la résoudre.
 
-<sup>4.</sup> Si une telle difficulté ne peut être réglée ni par la procédure ci‑dessus prévue ni par la vole diplomatique, les dispositions du Traité de conciliation et d’arbitrage du 6 avril 1925[^43] seront applicables.
+<sup>4.</sup> Si une telle difficulté ne peut être réglée ni par la procédure ci‑dessus prévue ni par la vole diplomatique, les dispositions du Traité de conciliation et d’arbitrage du 6 avril 1925[^42] seront applicables.
 
 ###### Art. 12 Dispositions finales
 
@@ -267,9 +269,9 @@ La présente Convention sera ratifiée et les instruments de ratification seront
 
 Si la Convention n’est pas dénoncée six mois avant l’expiration de cette période, elle sera prorogée par tacite reconduction, pour une durée indéterminée. Elle pourra alors être dénoncée, sur préavis de six mois, pour le 1<sup>er</sup> janvier ou le 1<sup>er</sup> juillet de chaque année.
 
-Dès sa mise en vigueur, la présente Convention remplacera la Convention du 23 février 1882[^44] sur les rapports de voisinage et sur la surveillance des forêts limitrophes, ainsi que l’Article additionnel à ladite convention, du 25 juin 1895[^45].
+Dès sa mise en vigueur, la présente Convention remplacera la Convention du 23 février 1882[^43] sur les rapports de voisinage et sur la surveillance des forêts limitrophes, ainsi que l’Article additionnel à ladite convention, du 25 juin 1895[^44].
 
-La Convention du 31 octobre 1884[^46] pour la répression des délits de chasse demeurera en vigueur aussi longtemps que la présente Convention et ne pourra être dénoncée qu’en même temps et de la même manière que celle‑ci.
+La Convention du 31 octobre 1884[^45] pour la répression des délits de chasse demeurera en vigueur aussi longtemps que la présente Convention et ne pourra être dénoncée qu’en même temps et de la même manière que celle‑ci.
 
 *En foi de quoi,* les Plénipotentiaires respectifs ont signé la présente Convention et y ont apposé leurs cachets.
 
@@ -299,13 +301,13 @@ La franchise de tous droits, taxes et autres charges pourra également, dans des
 
 Ad Art. 2, ch. 2, et Art. 3, ch. 5
 
-A l’entrée dans le territoire de l’autre pays des machines, des tracteurs et des véhicules importés dans les conditions prévues aux art. 2 et 3, les carburants et les lubrifiants bénéficieront de la franchise de tous droits, taxes et autres charges pour la quantité nécessaire à l’utilisation de ce matériel pendant une journée.
+À l’entrée dans le territoire de l’autre pays des machines, des tracteurs et des véhicules importés dans les conditions prévues aux art. 2 et 3, les carburants et les lubrifiants bénéficieront de la franchise de tous droits, taxes et autres charges pour la quantité nécessaire à l’utilisation de ce matériel pendant une journée.
 
 Toutefois, la Commission Permanente visée à l’art. 11 de la Convention examinera si, lorsque les conditions locales l’exigent, des facilités complémentaires pour l’importation des carburants et lubrifiants au‑delà de la quantité journalière prévue peuvent être consenties.
 
 Ad Art. 2
 
-Les dispositions de la Loi fédérale du 7 juillet 1932[^47] sur le ravitaillement du pays en blé ainsi que ses Ordonnances d’exécution actuellement en vigueur[^48] restent réservées.
+Les dispositions de la Loi fédérale du 7 juillet 1932[^46] sur le ravitaillement du pays en blé ainsi que ses Ordonnances d’exécution actuellement en vigueur[^47] restent réservées.
 
 Il en est de même des dispositions de la Loi française du 15 août 1936 ainsi que de ses règlements d’application.
 
@@ -350,9 +352,9 @@ Ad Art. 3, ch. 10
 
 Les bois sciés qui bénéficient des dispositions de l’art. 3, ch. 10, comprennent:
 
-à l’importation en Suisse, les bois sciés rentrant sous les positions 4405.10/22, 4406.01, 4407.10/12, 4408.10/20, 4409.20 et 4428.30/32 du tarif d’usage suisse[^49];
+à l’importation en Suisse, les bois sciés rentrant sous les positions 4405.10/22, 4406.01, 4407.10/12, 4408.10/20, 4409.20 et 4428.30/32 du tarif d’usage suisse[^48];
 
-à l’importation en France, les bois sciés rentrant sous les positions 4405, 4406, 4407, 4408, 4409.A, 4409.B, 4428.II.e du tarif douanier français.[^50]
+à l’importation en France, les bois sciés rentrant sous les positions 4405, 4406, 4407, 4408, 4409.A, 4409.B, 4428.II.e du tarif douanier français.[^49]
 
 Les bois rabotés, les planches et planchettes marquées au feu ou à la peinture sont exclus de l’admission au demi‑droit.
 
@@ -431,7 +433,7 @@ Fait en double exemplaire, à Berne, le 31 janvier 1938.
 |---|---|
 | Gassmann | René Thierry |
 
-# Echange de notes
+# Échange de notes
 
 Annexe n<sup>o</sup> 1
 
@@ -447,7 +449,7 @@ Les autorités douanières de chacune des H.P.C. pourront exiger, indépendammen
 
 Trafic de marché
 
-En vue du contrôle des importations en Suisse des légumes et fruits‑légumes frais et des pommes de terre en provenance de la zone frontalière française du Haut‑Rhin, chaque producteur français recevra un carnet spécial qui lui sera délivré par l’Administration des douanes suisses d’après les indications fournies par les autorités françaises compétentes.
+En vue du contrôle des importations en Suisse des légumes et fruits‑légumes frais et des pommes de terre en provenance de la zone frontalière française du Haut‑Rhin, chaque producteur français recevra un carnet spécial qui lui sera délivré par l’Administration des douanes suisses[^50] d’après les indications fournies par les autorités françaises compétentes.
 
 Ce carnet contiendra, pour chacun des produits susvisés, la mention des contingents globaux trimestriels auxquels le titulaire aura droit (contingent en franchise et contingent sous paiement des droits).
 
@@ -496,7 +498,7 @@ Au cours de la négociation de la Convention sur les rapports de voisinage et la
 
 Dès la mise en vigueur de la Convention, les personnes ayant dans la zone frontalière du Haut‑Rhin ou dans la zone frontalière des cantons suisses correspondants, leur domicile ou, depuis quatre mois au moins, leur résidence habituelle pourront obtenir une carte frontalière. Pourront y prétendre également les personnes qui, ne résidant pas dans l’une de ces zones frontalières mêmes, exploitent des biens‑fonds dans l’une ou l’autre de ces zones et bénéficient des avantages prévus à la Convention.
 
-Les titulaires de cartes frontalières délivrées dans l’un des deux Etats sont admis à franchir la frontière; ils peuvent séjourner pendant une durée maximum de trois jours consécutifs dans la zone frontalière de l’autre Etat. Les prescriptions régissant dans les deux Etats l’exercice d’une activité lucrative demeurent réservées.
+Les titulaires de cartes frontalières délivrées dans l’un des deux États sont admis à franchir la frontière; ils peuvent séjourner pendant une durée maximum de trois jours consécutifs dans la zone frontalière de l’autre État. Les prescriptions régissant dans les deux États l’exercice d’une activité lucrative demeurent réservées.
 
 Les cartes frontalières délivrées aux Français et aux Suisses sont valables pour une année au moins; pour les autres personnes, la durée de validité ne pourra dépasser celle de l’autorisation de résidence.
 
@@ -504,7 +506,7 @@ Ces cartes peuvent être renouvelées.
 
 Elles seront délivrées, du côté français, par le Préfet du Haut‑Rhin ou ses délégués et, du côté suisse, par les Directions de police des cantons ou par les servives que celles‑ci désigneront.
 
-Les autorités compétentes de chacun des deux Etats enverront directement aux autorités compétentes de l’autre Etat, pour être visées, les cartes frontalières qu’elles auront établies. Les autorités de l’autre Etat les retourneront dans le plus bref délai munies de leur visa qui sera apposé à titre gratuit.
+Les autorités compétentes de chacun des deux États enverront directement aux autorités compétentes de l’autre État, pour être visées, les cartes frontalières qu’elles auront établies. Les autorités de l’autre État les retourneront dans le plus bref délai munies de leur visa qui sera apposé à titre gratuit.
 
 Lorsque les conditions prévues par la présente lettre seront remplies, les visas ne pourront être refusés que pour des raisons d’ordre ou de sécurité publics.
 
@@ -514,7 +516,7 @@ Elle avisera d’urgence de la mesure prise l’autorité qui a délivré la car
 
 Les modèles des cartes frontalières seront arrêtés d’un commun accord par les services compétents de chaque pays.
 
-Les dispositions ci‑dessus ne portent pas atteinte aux tolérances d’usage pour le franchissement occasionnel de la frontière, étant toutefois entendu que les enfants de moins de 15 ans habitant une agglomération urbaine d’un des deux Etats ne pourront pénétrer dans le territoire de l’autre que s’ils sont munis d’une pièce d’identité personnelle ou si leurs nom, prénom, âge et domicile figurent sur la pièce d’identité de la personne adulte qui les accompagne.
+Les dispositions ci‑dessus ne portent pas atteinte aux tolérances d’usage pour le franchissement occasionnel de la frontière, étant toutefois entendu que les enfants de moins de 15 ans habitant une agglomération urbaine d’un des deux États ne pourront pénétrer dans le territoire de l’autre que s’ils sont munis d’une pièce d’identité personnelle ou si leurs nom, prénom, âge et domicile figurent sur la pièce d’identité de la personne adulte qui les accompagne.
 
 Les deux Gouvernements envisageront ultérieurement l’opportunité d’étendre le régime ci‑dessus défini à l’ensemble de la frontière franco‑suisse.
 
@@ -559,57 +561,57 @@ Les permis d’importation seront délivrés par les bureaux de douane suisses a
 
 Les quantités ainsi importées seront déduites des contingents globaux alloués à la France par l’Arrangement commercial du 31 mars 1937[^54].
 
-[^1]: RS 12 633, FF 1938 I 162
-[^2]: Art. 1er de l’AF du 1er avril 1938 (RO 54 206)
-[^3]: [RO 6 413, 15 214. RS 0.631.256.934.99 art. 12 al. 3]
-[^4]: Voir l’annexe no 3 publiée ci‑après.
-[^5]: Voir en outre le prot. de signature publié ci‑après.
-[^6]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^7]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 2).
-[^8]: RS 0.916.443.934.91
-[^9]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^10]: Pour l’interprétation, voir le prot. de signature publié ci‑après.
-[^11]: Voir en outre le prot. de signature publié ci‑après.
-[^12]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^1]: Art. 1er de l’AF du 1er avril 1938 (RO 54 206)
+[^2]: [RO 6 413; 15 214. RS 12 633 art. 12 al. 3]
+[^3]: Voir l’annexe no 3 publiée ci‑après.
+[^4]: Voir en outre le prot. de signature publié ci‑après.
+[^5]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^6]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 2).
+[^7]: [RS 14 176. RO 1997 802]
+[^8]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^9]: Pour l’interprétation, voir le prot. de signature publié ci‑après.
+[^10]: Voir en outre le prot. de signature publié ci‑après.
+[^11]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^12]: Voir en outre le prot. de signature publié ci‑après.
 [^13]: Voir en outre le prot. de signature publié ci‑après.
-[^14]: Voir en outre le prot. de signature publié ci‑après.
+[^14]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
 [^15]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^16]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^16]: Voir en outre le prot. de signature publié ci‑après.
 [^17]: Voir en outre le prot. de signature publié ci‑après.
-[^18]: Voir en outre le prot. de signature publié ci‑après.
-[^19]: RS 632.10 annexe
-[^20]: Nouvelle teneur selon le ch. 1 de l’échange de notes des 28 mai/28 août 1963 (RO 1963 1075).
-[^21]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^22]: RS 0.142.113.491
-[^23]: Voir aussi les annexes nos 3 et 4 publiées ci‑après.
-[^24]: Voir l’annexe no 1 (ch. 1) publiée ci‑après.
+[^18]: RS 632.10 annexe
+[^19]: Nouvelle teneur selon le ch. 1 de l’échange de notes des 28 mai/28 août 1963 (RO 1963 1075).
+[^20]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^21]: RS 0.142.113.491
+[^22]: Voir aussi les annexes nos 3 et 4 publiées ci‑après.
+[^23]: Voir l’annexe no 1 (ch. 1) publiée ci‑après.
+[^24]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
 [^25]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^26]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^27]: RS 0.811.119.349
-[^28]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^29]: Voir en outre le prot. de signature publié ci‑après.
-[^30]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^31]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 2).
-[^32]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^33]: Voir en outre le prot. de signature publié ci‑après.
+[^26]: RS 0.811.119.349
+[^27]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^28]: Voir en outre le prot. de signature publié ci‑après.
+[^29]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^30]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 2).
+[^31]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
+[^32]: Voir en outre le prot. de signature publié ci‑après.
+[^33]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
 [^34]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^35]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^36]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 2).
+[^35]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 2).
+[^36]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
 [^37]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
 [^38]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^39]: Pour l’interprétation, voir le prot. de signature publié ci‑après (définitions générales, ch. 1).
-[^40]: Voir l’annexe n° 1 (ch. 2) publiée ci‑après.
-[^41]: Voir la conv. add. du 8 janv. 1825 entre le canton de Soleure et la France dans le tome II, p. 654 du Recueil officiel des pièces concernant le droit public de la Suisse, et la conv. add. du 5 fév. 1825 entre le canton de Bâle et la France, p. 704 du même tome.
-[^42]: Voir en outre le prot. de signature publié ci‑après.
-[^43]: RS 0.193.413.49
-[^44]: [RO 6 413, 15 214]
-[^45]: [RO 15 214]
-[^46]: RS 0.922.934.9
-[^47]: [RS 9 431; RO 1953 1272 art. 45, 1958 409. RS 916.111.0 art. 68 al. 3]. Actuellement «loi fédérale du 20 mars 1959 sur l’approvisionnement du pays en blé» (RS 916.111.0).
-[^48]: [RS 9 444; RO 1953 1284 art. 19, 1954 662, 1956 1268, 1957 701, 1958 411 487 699; RS 171.011.1 art. 6. RO 1959 1057 art. 74 al. 2 let. a]. Actuellement l’O générale du 16 juin 1986 (RS 916.111.01) et l’O du 10 nov. 1959 concernant la réserve supplémentaire de blé (RS 916.111.121).
-[^49]: RS 632.10 annexe
-[^50]: Nouvelle teneur selon le ch. 2 de l’échange de notes des 28 mai/28 août 1963 (RO 1963 1075).
-[^51]: [RO 6 413, 15 214. RS 0.631.256.934.99 art. 12 al. 3]
+[^39]: Voir l’annexe n° 1 (ch. 2) publiée ci‑après.
+[^40]: Voir la conv. add. du 8 janv. 1825 entre le canton de Soleure et la France dans le tome II, p. 654 du Recueil officiel des pièces concernant le droit public de la Suisse, et la conv. add. du 5 fév. 1825 entre le canton de Bâle et la France, p. 704 du même tome.
+[^41]: Voir en outre le prot. de signature publié ci‑après.
+[^42]: RS 0.193.413.49
+[^43]: [RO 6 413; 15 214]
+[^44]: [RO 15 214]
+[^45]: RS 0.922.934.9
+[^46]: [RS 9 431; RO 1953 1272 art. 45; 1958 409. RO 1959 1033 art. 68 al. 3]
+[^47]: [RS 9 444; RO 1953 1284 art. 19; 1951 970 art. 6; 1954 662; 1956 1268; 1957 701; 1958 411, 487, 699. RO 1959 1057 art. 74 al. 2 let. a]
+[^48]: RS 632.10 annexe
+[^49]: Nouvelle teneur selon le ch. 2 de l’échange de notes des 28 mai/28 août 1963 (RO 1963 1075).
+[^50]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^51]: [RO 6 413; 15 214. RS 12 633 art. 12 al. 3]
 [^52]: RS 632.10 annexe
 [^53]: Nouvelle teneur selon le ch. 3 de l’échange de notes des 28 mai/28 août 1963 (RO 1963 1075).
 [^54]: RS 0.946.293.491
