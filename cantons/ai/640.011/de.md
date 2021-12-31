@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/1886/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/1974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung
 
-vom 05.12.2000 (Stand 01.01.2021)
+vom 05.12.2000 (Stand 01.01.2022)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -64,6 +64,12 @@ beschliesst:
 <sup>5</sup> Die Ansätze nach Abs. 3 und 4 gelten auch für die Benutzung eines Autos oder Motorrads für den Weg zur nächsten Haltestelle eines öffentlichen Verkehrsmittels. \*
 
 <sup>6</sup> Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die Höhe des vollen Abzugs für die auswärtige Verpflegung beschränkt. \*
+
+###### Art. 3<sup>bis</sup> \* abis) Fahrkosten bei unentgeltlicher privater Nutzung von Geschäftsfahrzeugen
+
+<sup>1</sup> Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für Fahrten zwischen Wohn- und Arbeitsstätte sowie für weitere private Zwecke, so kann anstelle der Abrechnung über die tatsächlichen Kosten der privaten Nutzung und des Fahrkostenabzugs nach Art. 3 eine pauschale Fahrkostenberechnung vorgenommen werden.
+
+<sup>2</sup> Bei der pauschalen Fahrkostenberechnung gelten 0.9% des Kaufpreises des Fahrzeugs als monatliches Einkommen aus dieser Nutzung.
 
 ###### Art. 4 b) Mehrkosten für Verpflegung (Art. 29 Abs. 1 lit. b StG)
 
@@ -484,6 +490,7 @@ cGS -
 | 17.11.2020 | 01.01.2021 | Art. 18 Abs. 1 | geändert | 2020-56 |
 | 17.11.2020 | 01.01.2021 | Art. 19 | Titel geändert | 2020-56 |
 | 17.11.2020 | 01.01.2021 | Art. 23 Abs. 1 | geändert | 2020-56 |
+| 07.12.2021 | 01.01.2022 | Art. 3<sup>bis</sup> | eingefügt | 2021-42 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -503,6 +510,7 @@ cGS -
 | Art. 3 Abs. 4 | 28.06.2016 | 01.01.2016 | geändert | - |
 | Art. 3 Abs. 5 | 28.06.2016 | 01.01.2016 | eingefügt | - |
 | Art. 3 Abs. 6 | 28.06.2016 | 01.01.2016 | eingefügt | - |
+| Art. 3<sup>bis</sup> | 07.12.2021 | 01.01.2022 | eingefügt | 2021-42 |
 | Art. 7 | 07.11.2006 | 01.01.2007 | Titel geändert | - |
 | Art. 7 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
 | Art. 12 | 22.06.2010 | 01.01.2011 | geändert | - |
