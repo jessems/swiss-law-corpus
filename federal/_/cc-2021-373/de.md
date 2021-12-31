@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/373"
 title: "Bundesgesetz vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose (ÜLG)"
 short: "ÜLG"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2021-373-20210701-de-xml-5.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-373-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über Überbrückungsleistungen für ältere Arbeitslose
 
 (ÜLG)
 
-vom 19. Juni 2020 (Stand am 1. Juli 2021)
+vom 19. Juni 2020 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -380,7 +380,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 <sup>1</sup> Personen, die vor dem Inkrafttreten dieses Gesetzes ausgesteuert wurden, haben keinen Anspruch auf Überbrückungsleistungen.
 
-<sup>1bis</sup> In Abweichung von Absatz 1 haben Personen, die zwischen dem 1. Januar 2021 und dem Inkrafttreten dieses Gesetzes ausgesteuert werden, einen Anspruch auf Überbrückungsleistungen nach diesem Gesetz, sofern sie die Anspruchsvoraussetzungen gemäss Artikel 5 erfüllen.[^40]
+<sup>1bis</sup> …[^40]
 
 <sup>2</sup> Artikel 10 Absatz 1 Buchstabe c letzter Teilsatz gilt auch für Solidaritätsbeiträge, die vor dem Inkrafttreten dieses Gesetzes ausbezahlt worden sind.
 
@@ -400,7 +400,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^42]
+…[^42]
 
 [^1]: SR 101
 [^2]: BBl 2019 8251

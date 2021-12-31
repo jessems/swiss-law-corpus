@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/373"
 title: "Legge federale del 19 giugno 2020 sulle prestazioni transitorie per i disoccupati anziani (LPTD)"
 short: "LPTD"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-373-20210701-it-xml-5.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-373-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sulle prestazioni transitorie per i disoccupati anziani
 
 (LPTD)
 
-del 19 giugno 2020 (Stato 1° luglio 2021)
+del 19 giugno 2020 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -380,7 +380,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>1</sup> Chi ha esaurito il diritto all’indennità di disoccupazione prima dell’entrata in vigore della presente legge non ha diritto alle prestazioni transitorie.
 
-<sup>1bis</sup> In deroga al capoverso 1, le persone che esauriscono il diritto all’indennità di disoccupazione tra il 1° gennaio 2021 e l’entrata in vigore della presente legge hanno diritto alle prestazioni transitorie ai sensi della presente legge se soddisfano le condizioni di cui all’articolo 5.[^40]
+<sup>1bis</sup> ...[^40]
 
 <sup>2</sup> L’articolo 10 capoverso 1 lettera c ultima frase si applica anche ai contributi di solidarietà versati prima dell’entrata in vigore della presente legge.
 
