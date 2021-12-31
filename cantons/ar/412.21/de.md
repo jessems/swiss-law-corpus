@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "412.21"
 title: "Verordnung über die Anstellung der Lehrenden an den Volksschulen"
 lang: "de"
-version: "2020-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/412.21/versions/1294/show_as_json"
+version: "2022-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/412.21/versions/1379/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2166"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Anstellung der Lehrenden an den Volksschulen
 
 (Anstellungsverordnung Volksschule)
 
-vom 02.06.2008 (Stand 01.01.2017)
+vom 02.06.2008 (Stand 01.01.2022)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -219,15 +219,15 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 ###### Art. 22 Besoldungshöhe
 
-<sup>1</sup> Die Arbeitgeber richten den Lehrenden der einzelnen Stufen bei vollem Pensum jährlich folgende Besoldung aus: [^8]
+<sup>1</sup> Die Arbeitgeber richten den Lehrenden der einzelnen Stufen bei vollem Pensum jährlich folgende Besoldung aus: \*
 
 | Stufe | I. | II. |
 |---|---|---|
-| A1 | 72'224 | 93'209 |
-| A2 | 76'289 | 97'237 |
-| A3 | 79'706 | 101'264 |
-| A4 | 79'706 | 101'264 |
-| B1 | 83'120 | 105'292 |
+| A1 | 78‘800 \* | 94'500 \* |
+| A2 | 81'600 \* | 97'300 \* |
+| A3 | 82‘000 \* | 101'300 \* |
+| A4 | 82‘600 \* | 101'300 \* |
+| B1 | 85‘000 \* | 105'300 \* |
 | B2 | 86'536 | 109'319 |
 | B3 | 89'951 | 113'346 |
 | B4 | 93'369 | 117'492 |
@@ -370,7 +370,7 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 ###### Art. 33 Familienzulagen
 
-<sup>1</sup> Die Familienzulagen richten sich nach dem Einführungsgesetz zum Bundesgesetz über die Familienzulagen[^9].
+<sup>1</sup> Die Familienzulagen richten sich nach dem Einführungsgesetz zum Bundesgesetz über die Familienzulagen[^8].
 
 ###### Art. 34 Pensionskasse
 
@@ -407,14 +407,14 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 - a) die hinterbliebene Ehegattin oder den hinterbliebenen Ehegatten;
 - b) \* hinterbliebene Kinder, welche zum Anspruch auf Kinder- und Ausbildungszulagen nach dem Bundesgesetz über die Familienzulagen berechtigen, sofern keine Auszahlung nach lit. a und c erfolgt;
-- c) hinterbliebene Personen in eingetragener Partnerschaft;[^10]
+- c) hinterbliebene Personen in eingetragener Partnerschaft;[^9]
 - d) \* die hinterbliebene Konkubinatspartnerin oder den hinterbliebenen Konkubinatspartner, wenn mit der verstorbenen Person unmittelbar vor deren Ableben nachweisbar mindestens fünf Jahre eine eheähnliche Gemeinschaft bestanden hat und sofern keine Auszahlung nach lit. a, b oder c erfolgt.
 
 <sup>2</sup> Führt der Todesfall bei den anspruchsberechtigten Hinterbliebenen zu einer finanziellen Notlage, kann der Gemeinderat die Dauer der Leistungen bis auf sechs Monate ausdehnen. Der Gemeinderat entscheidet endgültig.
 
 ###### Art. 38 Lohnfortzahlung bei Mutterschaft
 
-<sup>1</sup> Die Lohnfortzahlung bei Mutterschaft richtet sich nach dem Erwerbsersatzgesetz[^11].
+<sup>1</sup> Die Lohnfortzahlung bei Mutterschaft richtet sich nach dem Erwerbsersatzgesetz[^10].
 
 <sup>2</sup> Die Lohnfortzahlung beträgt 100 Prozent des Lohnes und dauert 112 Kalendertage. Der Mutterschaftsurlaub beginnt frühestens 14 Kalendertage vor der voraussichtlichen Geburt des Kindes und ist zusammenhängend zu beziehen.
 
@@ -428,11 +428,11 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 ###### Art. 38a \* Vaterschaftsurlaub
 
-<sup>1</sup> Der Vaterschaftsurlaub richtet sich nach dem Personalgesetz[^12] und dessen Ausführungsbestimmungen.
+<sup>1</sup> Der Vaterschaftsurlaub richtet sich nach dem Personalgesetz[^11] und dessen Ausführungsbestimmungen.
 
 ###### Art. 39 Militärische und ähnliche Dienstleistungen
 
-<sup>1</sup> Bei militärischen und ähnlichen Dienstleistungen (Zivilschutz, Zivildienst, Rotkreuzdienste) erhalten Lehrende während höchstens drei Monaten pro Jahr eine Lohnfortzahlung in der Höhe von 100 Prozent des Lohnes. Nach Ablauf dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz[^13].
+<sup>1</sup> Bei militärischen und ähnlichen Dienstleistungen (Zivilschutz, Zivildienst, Rotkreuzdienste) erhalten Lehrende während höchstens drei Monaten pro Jahr eine Lohnfortzahlung in der Höhe von 100 Prozent des Lohnes. Nach Ablauf dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz[^12].
 
 <sup>2</sup> Die Lohnausfallentschädigung fällt an den Arbeitgeber, auch wenn die Dienstleistung in die unterrichtsfreie Zeit fällt.
 
@@ -456,7 +456,7 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 ###### Art. 42 Datenschutz und Datenbearbeitung \*
 
-<sup>1</sup> Der Arbeitgeber bearbeitet Personendaten, soweit diese für Begründung, Durchführung und Beendigung des Arbeitsverhältnisses notwendig sind. Das Datenschutzgesetz[^14] findet Anwendung. \*
+<sup>1</sup> Der Arbeitgeber bearbeitet Personendaten, soweit diese für Begründung, Durchführung und Beendigung des Arbeitsverhältnisses notwendig sind. Das Datenschutzgesetz[^13] findet Anwendung. \*
 
 <sup>2</sup> Der Arbeitgeber ist berechtigt, den im Versicherungsverhältnis mit ihm stehenden Versicherungsgesellschaften, die für die Bearbeitung der Versicherungsfälle notwendigen Personendaten zu melden. \*
 
@@ -487,7 +487,7 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 <sup>2</sup> Verfügungen der Arbeitgeber können mit Rekurs beim Regierungsrat angefochten werden.
 
-<sup>3</sup> Beschwerde und Rekurs haben keine aufschiebende Wirkung; vorbehalten bleibt das Gesetz über die Verwaltungsrechtspflege[^15].
+<sup>3</sup> Beschwerde und Rekurs haben keine aufschiebende Wirkung; vorbehalten bleibt das Gesetz über die Verwaltungsrechtspflege[^14].
 
 <sup>4</sup> Beschwerde- und Rekursverfahren sind kostenlos. Bei missbräuchlichem Verhalten können der oder dem Lehrenden die Kosten des Verfahrens ganz oder teilweise auferlegt werden.
 
@@ -495,11 +495,11 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 ###### Art. 45 Gemeinden ohne Schulkommission
 
-<sup>1</sup> Setzt eine Gemeinde keine Schulkommission ein[^16], nimmt der Gemeinderat die in dieser Verordnung den Schulkommissionen übertragenen Aufgaben sachgemäss wahr.
+<sup>1</sup> Setzt eine Gemeinde keine Schulkommission ein[^15], nimmt der Gemeinderat die in dieser Verordnung den Schulkommissionen übertragenen Aufgaben sachgemäss wahr.
 
 ###### Art. 46 Besitzstandwahrung Turnunterricht
 
-<sup>1</sup> Die Besitzstandwahrung betreffend die altrechtliche Dispensation von zwei Lektionen Turnunterricht für Lehrende über dem 55. Altersjahr gilt weiterhin.[^17]
+<sup>1</sup> Die Besitzstandwahrung betreffend die altrechtliche Dispensation von zwei Lektionen Turnunterricht für Lehrende über dem 55. Altersjahr gilt weiterhin.[^16]
 
 ###### Art. 47 Übergangsbestimmung betreffend Pensionierung
 
@@ -522,17 +522,17 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung werden die nachstehende Bestimmung resp. der nachstehende Erlass aufgehoben:
 
-- a) Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an den Volksschulen[^18];
-- b) Art. 29 der Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung[^19].
+- a) Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an den Volksschulen[^17];
+- b) Art. 29 der Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung[^18].
 
-<sup>2</sup> Mit Inkrafttreten dieser Verordnung werden die nachfolgenden Bestimmungen geändert:[^20]
+<sup>2</sup> Mit Inkrafttreten dieser Verordnung werden die nachfolgenden Bestimmungen geändert:[^19]
 
-- a) Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung[^21];
-- b) Verordnung vom 30. Oktober 2006 über die Pensionskasse von Appenzell Ausserrhoden[^22]:
+- a) Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung[^20];
+- b) Verordnung vom 30. Oktober 2006 über die Pensionskasse von Appenzell Ausserrhoden[^21]:
 
 ###### Art. 50 Übergangsregelung Dienstaltersgeschenk
 
-<sup>1</sup> Für Lehrende, die bereits im Zeitpunkt der Inkraftsetzung der altrechtlichen Regelung des Dienstaltersgeschenks[^23] beim heutigen Arbeitgeber tätig waren, gilt die altrechtliche Regelung, sofern diese besser ist. Die Schulkommission entscheidet auf Antrag der oder des Lehrenden.
+<sup>1</sup> Für Lehrende, die bereits im Zeitpunkt der Inkraftsetzung der altrechtlichen Regelung des Dienstaltersgeschenks[^22] beim heutigen Arbeitgeber tätig waren, gilt die altrechtliche Regelung, sofern diese besser ist. Die Schulkommission entscheidet auf Antrag der oder des Lehrenden.
 
 ###### Art. 51 Besitzstandwahrung
 
@@ -540,9 +540,9 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 ###### Art. 52 Übergangsbestimmung betreffend Besoldung
 
-<sup>1</sup> Der Regierungsrat passt die altrechtlichen Besoldungstabellen[^24] der Lehrenden an den Volksschulen auf den 1. Januar 2009 hin so an, dass die paritätischen Pensionskassenbeiträge ausgeglichen werden.
+<sup>1</sup> Der Regierungsrat passt die altrechtlichen Besoldungstabellen[^23] der Lehrenden an den Volksschulen auf den 1. Januar 2009 hin so an, dass die paritätischen Pensionskassenbeiträge ausgeglichen werden.
 
-<sup>2</sup> Falls der Regierungsrat gestützt auf die altrechtliche Kompetenz[^25] auf den 1. Januar 2009 eine Anpassung der Besoldung an die Lebenshaltungskosten vornimmt, werden die Lohntabellen nach Art. 22 Abs. 1 entsprechend angepasst.
+<sup>2</sup> Falls der Regierungsrat gestützt auf die altrechtliche Kompetenz[^24] auf den 1. Januar 2009 eine Anpassung der Besoldung an die Lebenshaltungskosten vornimmt, werden die Lohntabellen nach Art. 22 Abs. 1 entsprechend angepasst.
 
 ###### Art. 53 Inkrafttreten
 
@@ -585,6 +585,17 @@ Lf. Nr. / Abl. 1085
 | 26.09.2016 | 01.01.2017 | Art. 43 Abs. 1 | geändert | 1320 / 2016, S. 1323 |
 | 26.09.2016 | 01.01.2017 | Art. 43 Abs. 2, a) | geändert | 1320 / 2016, S. 1323 |
 | 26.09.2016 | 01.01.2017 | Art. 47 Abs. 2 | aufgehoben | 1320 / 2016, S. 1323 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1 | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "A1" / "I." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "A1" / "II." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "A2" / "I." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "A2" / "II." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "A3" / "I." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "A3" / "II." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "A4" / "I." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "A4" / "II." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "B1" / "I." | geändert | 1428 / 01.04.2021 |
+| 29.03.2021 | 01.01.2022 | Art. 22 Abs. 1, Tabelle, "B1" / "II." | geändert | 1428 / 01.04.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -597,6 +608,17 @@ Lf. Nr. / Abl. 1085
 | Art. 14 Abs. 2 | 26.09.2016 | 01.01.2017 | geändert | 1320 / 2016, S. 1323 |
 | Art. 15 | 26.09.2016 | 01.01.2017 | aufgehoben | 1320 / 2016, S. 1323 |
 | Art. 19 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22 Abs. 1 | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "A1" / "I." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "A1" / "II." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "A2" / "I." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "A2" / "II." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "A3" / "I." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "A3" / "II." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "A4" / "I." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "A4" / "II." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "B1" / "I." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
+| Art. 22 Abs. 1, Tabelle, "B1" / "II." | 29.03.2021 | 01.01.2022 | geändert | 1428 / 01.04.2021 |
 | Art. 24 Abs. 3 | 26.09.2016 | 01.01.2017 | aufgehoben | 1320 / 2016, S. 1323 |
 | Art. 25 Abs. 2 | 26.09.2016 | 01.01.2017 | geändert | 1320 / 2016, S. 1323 |
 | Art. 26 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -627,21 +649,20 @@ Lf. Nr. / Abl. 1085
 [^5]: GIG (SR 151.1)
 [^6]: AHVG (SR 831.10)
 [^7]: bGS 411.1
-[^8]: Mit Beschluss des Regierungsrates vom 17. Dezember 2019 (RRB-2019-566) wurden die Werte gemäss Art. 22 Abs. 4 per 1. Januar 2020 um 0.6 % erhöht; Abl. 2019, S. 1705)
-[^9]: EG zum FamZG (bGS 822.41)
-[^10]: Partnerschaftsgesetz (PartG; SR 211.231)
-[^11]: EOG (SR 834.1)
-[^12]: PG (bGS 142.21)
-[^13]: EOG (SR 834.1)
-[^14]: Datenschutzgesetz (bGS 146.1)
-[^15]: VRPG (bGS 143.1)
-[^16]: Art. 47 Abs. 2 Schulgesetz
-[^17]: Art. 9 Abs. 4 Verordnung vom 15. März 1982 über die Besoldung der Lehrer an den Schulen der Gemeinden (lf. Nr. 457) i.V.m. Art. 26 Abs. 3 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
-[^18]: Anstellungsverordnung Volksschule (bGS 412.21; lf. Nr. 753)
-[^19]: Schulverordnung (bGS 411.1)
-[^20]: Die Änderungen wurden in den betreffenden Erlassen eingefügt.
-[^21]: Schulverordnung (bGS 411.1)
-[^22]: bGS 142.213
-[^23]: Art. 8 Abs. 9 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
-[^24]: Art. 8 Abs. 1 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
-[^25]: Art. 8 Abs. 3 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
+[^8]: EG zum FamZG (bGS 822.41)
+[^9]: Partnerschaftsgesetz (PartG; SR 211.231)
+[^10]: EOG (SR 834.1)
+[^11]: PG (bGS 142.21)
+[^12]: EOG (SR 834.1)
+[^13]: Datenschutzgesetz (bGS 146.1)
+[^14]: VRPG (bGS 143.1)
+[^15]: Art. 47 Abs. 2 Schulgesetz
+[^16]: Art. 9 Abs. 4 Verordnung vom 15. März 1982 über die Besoldung der Lehrer an den Schulen der Gemeinden (lf. Nr. 457) i.V.m. Art. 26 Abs. 3 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
+[^17]: Anstellungsverordnung Volksschule (bGS 412.21; lf. Nr. 753)
+[^18]: Schulverordnung (bGS 411.1)
+[^19]: Die Änderungen wurden in den betreffenden Erlassen eingefügt.
+[^20]: Schulverordnung (bGS 411.1)
+[^21]: bGS 142.213
+[^22]: Art. 8 Abs. 9 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
+[^23]: Art. 8 Abs. 1 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
+[^24]: Art. 8 Abs. 3 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
