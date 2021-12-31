@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/29626/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "pdf"
 ---
 
 122.0.21
 Reglement über die Ausarbeitung der Erlasse (AER)
-vom 24.05.2005 (Fassung in Kraft getreten am 01.01.2019)
+vom 24.05.2005 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
@@ -47,9 +47,11 @@ Umfang
 1
 Die Ausarbeitung der Erlasse umfasst in der Regel:
 a) die Planung der Tätigkeiten;
-b) die Prüfung, die Abfassung und die Übersetzung der Vorschläge;
-c) das Vernehmlassungsverfahren;
+b)
+c)
 
+die Prüfung, die Abfassung und die Übersetzung der Vorschläge;
+das Vernehmlassungsverfahren;
 1
 
 122.0.21
@@ -70,31 +72,31 @@ Art. 3
 Staatsrat
 1
 Unter Vorbehalt der Zuständigkeiten des Grossen Rates bestimmt der
-Staatsrat die allgemeinen Ziele und die Prioritäten der wichtigsten Rechtset zungsvorhaben und stellt deren Koordination auf höchster Ebene sicher.
+Staatsrat die allgemeinen Ziele und die Prioritäten der wichtigsten Rechtsetzungsvorhaben und stellt deren Koordination auf höchster Ebene sicher.
 Art. 4
 Direktionen
 1
-Die Direktionen arbeiten in ihren Zuständigkeitsbereichen die Gesetzge bung aus und treffen die dafür nötigen organisatorischen Vorkehrungen.
+Die Direktionen arbeiten in ihren Zuständigkeitsbereichen die Gesetzgebung aus und treffen die dafür nötigen organisatorischen Vorkehrungen.
 1a
 Sie erfassen ihre Gesetzgebungsdaten in den verschiedenen Etappen der
 Ausarbeitung in der dafür vorgesehenen Informatikanwendung.
 2
-Sie sorgen dafür, dass die Gesetzgebung, die sie anzuwenden haben, aktu ell bleibt, insbesondere indem sie die Entwicklung des übergeordneten
-Rechts verfolgen und die nötigen Ausführungsbestimmungen beantragen.
+Sie sorgen dafür, dass die Gesetzgebung, die sie anzuwenden haben, aktuell
+bleibt, insbesondere indem sie die Entwicklung des übergeordneten Rechts
+verfolgen und die nötigen Ausführungsbestimmungen beantragen.
 3
 Sie bestimmen für die Rechtsetzungsvorhaben in ihrem Bereich die Ziele,
-die Etappen sowie die nötigen Mittel und berücksichtigen dabei die Bedeu tung des Geschäfts und die allgemeine Planung, die der Staatsrat festgelegt
+die Etappen sowie die nötigen Mittel und berücksichtigen dabei die Bedeutung des Geschäfts und die allgemeine Planung, die der Staatsrat festgelegt
 hat.
 Art. 5
 Staatskanzlei – Allgemeine Befugnisse
 1
 Die Staatskanzlei hat insbesondere folgende Befugnisse:
-a) Sie achtet bei der Erfüllung ihrer Aufgaben darauf, dass die Direktionen ihren Verpflichtungen nachkommen.
+a) Sie achtet bei der Erfüllung ihrer Aufgaben darauf, dass die Direktionen
+ihren Verpflichtungen nachkommen.
 b) Sie erstellt die Darstellungsmuster für die Texte im Bereich der Rechtsetzung sowie die entsprechenden Richtlinien.
 c) Sie stellt den Direktionen und dem Sekretariat des Grossen Rates eine
-Informatikanwendung, in der die verschiedenen Etappen des Gesetzgebungsverfahrens festgelegt werden, mit der die Daten bis zur Veröffentlichung verwaltet werden können und mit der, soweit möglich, der
-Austausch mit den Systemen der computerunterstützten Übersetzung
-sichergestellt werden kann, zur Verfügung.
+Informatikanwendung, in der die verschiedenen Etappen des Gesetzgebungsverfahrens festgelegt werden, mit der die Daten bis zur Veröffentlichung verwaltet werden können und mit der, soweit möglich, der Austausch mit den Systemen der computerunterstützten Übersetzung sichergestellt werden kann, zur Verfügung.
 
 2
 
@@ -102,10 +104,12 @@ sichergestellt werden kann, zur Verfügung.
 
 Ausarbeitung der Erlasse – R
 
-c1) Sie organisiert den Datenaustausch zwischen dieser Informatikanwendung und der Anwendung zur elektronischen Verwaltung der Geschäfte des Staatsrats und des Grossen Rates.
+c1) Sie organisiert den Datenaustausch zwischen dieser Informatikanwendung und der Anwendung zur elektronischen Verwaltung der Geschäfte
+des Staatsrats und des Grossen Rates.
 d) …
 e) Sie kontrolliert die sprachliche Korrektheit der Entwürfe, die ihr im
-Hinblick auf die Beschlussfassung durch den Staatsrat oder die amtli che Veröffentlichung zugestellt werden.
+Hinblick auf die Beschlussfassung durch den Staatsrat oder die amtliche
+Veröffentlichung zugestellt werden.
 Art. 6
 Staatskanzlei – Befugnisse des Amts für Gesetzgebung
 1
@@ -113,8 +117,7 @@ Das Amt für Gesetzgebung hat bei der Ausarbeitung der Erlasse folgende
 Befugnisse:
 a) Es achtet allgemein auf die Einheitlichkeit und die Qualität der Gesetzgebung.
 b) Es unterstützt die Direktionen bei der Ausarbeitung der Gesetzgebung,
-die in ihre Zuständigkeit fällt, insbesondere durch die Prüfung ihrer
-Erlassentwürfe.
+die in ihre Zuständigkeit fällt, insbesondere durch die Prüfung ihrer Erlassentwürfe.
 c) Es erarbeitet die Texte der allgemeinen Gesetzgebung und die Erlasse
 der Staatskanzlei.
 d) Es berät die Direktionen bei allen Fragen der Ausarbeitung der Gesetzgebung.
@@ -129,9 +132,8 @@ Form der Erlasse
 Art. 6a
 Erlasse des Grossen Rates
 1
-Die Form der Erlasse des Grossen Rates wird in der Kantonsverfassung
-und in den Artikeln 87 und 88 des Grossratsgesetzes vom 6. September
-2006 festgelegt.
+Die Form der Erlasse des Grossen Rates wird in der Kantonsverfassung und
+in den Artikeln 87 und 88 des Grossratsgesetzes vom 6. September 2006 festgelegt.
 Art. 6b
 Erlasse der Verwaltungsbehörden
 1
@@ -155,8 +157,7 @@ Information
 
 Art. 7
 1
-Die Direktionen sorgen gemäss der Gesetzgebung über die Veröffentli chung der Erlasse für die Information der Personen, die von bedeutenden
-Erlassen unmittelbar betroffen werden.
+Die Direktionen sorgen gemäss der Gesetzgebung über die Veröffentlichung der Erlasse für die Information der Personen, die von bedeutenden Erlassen unmittelbar betroffen werden.
 2
 Die Information der Öffentlichkeit und die Veröffentlichung im Internet
 richten sich nach der Spezialgesetzgebung. Die Artikel 26, 30 und 31 Abs. 4
@@ -179,8 +180,8 @@ Art. 9
 Prüfung
 1
 Die Direktionen tragen insbesondere durch das Koordinationsverfahren die
-sachdienlichen Überlegungen und Meinungsäusserungen zusammen (Art.
-63 SVOG).
+sachdienlichen Überlegungen und Meinungsäusserungen zusammen (Art. 63
+SVOG).
 2
 Sie stellen sicher, dass das Vorhaben dem übergeordneten Recht entspricht
 und sich harmonisch in die bestehende Gesetzgebung einfügt. Sie prüfen die
@@ -188,7 +189,7 @@ Europaverträglichkeit des Vorhabens.
 3
 Sie schätzen die finanziellen und personellen Auswirkungen der geplanten
 Lösungen ab. Gegebenenfalls untersuchen sie die Auswirkungen auf weitere
-Bereiche wie die Aufgabenverteilung zwischen dem Staat und den Gemein den, die Familie, die Gesundheit, die Umwelt und die Energie.
+Bereiche wie die Aufgabenverteilung zwischen dem Staat und den Gemeinden, die Familie, die Gesundheit, die Umwelt und die Energie.
 4
 Sie schlagen wirksame und effiziente Lösungen und wenn nötig Varianten
 vor.
@@ -201,11 +202,12 @@ Ausarbeitung der Erlasse – R
 Art. 10
 Abfassung
 1
-Der Text wird klar und knapp gefasst. Die Verteilung des Inhalts richtet
-sich in der Regel nach einer Standardgliederung, die durch die gesetzestechnischen Richtlinien näher bestimmt wird.
+Der Text wird klar und knapp gefasst. Die Verteilung des Inhalts richtet sich
+in der Regel nach einer Standardgliederung, die durch die gesetzestechnischen Richtlinien näher bestimmt wird.
 2
-Die verwendete Terminologie ist kohärent sowohl unter den Bestimmungen desselben Erlasses als auch mit der übrigen Gesetzgebung, insbesondere
-im selben Rechtsgebiet.
+Die verwendete Terminologie ist kohärent sowohl unter den Bestimmungen
+desselben Erlasses als auch mit der übrigen Gesetzgebung, insbesondere im
+selben Rechtsgebiet.
 3
 Bei der Formulierung wird darauf geachtet, die Geschlechter je nach den
 Eigenheiten der Sprache und dem Kontext gleich zu behandeln, ohne dabei
@@ -217,14 +219,15 @@ das Amt für Gesetzgebung vertreten sind.
 Art. 11
 Zweisprachigkeit
 1
-Die Direktionen verfassen die Texte in beiden Amtssprachen und achten
-auf die Übereinstimmung zwischen den Sprachfassungen. Die Staatskanzlei
-ist für die Kontrolle verantwortlich (Art. 5 Bst. e und 15 Bst. d).
+Die Direktionen verfassen die Texte in beiden Amtssprachen und achten auf
+die Übereinstimmung zwischen den Sprachfassungen. Die Staatskanzlei ist
+für die Kontrolle verantwortlich (Art. 5 Bst. e und 15 Bst. d).
 2
-Die verwaltungsinternen Dokumente, insbesondere diejenigen eines verwaltungsinternen Vernehmlassungsverfahrens (Art. 32 f.), können in nur einer Sprache verfasst werden.
+Die verwaltungsinternen Dokumente, insbesondere diejenigen eines verwaltungsinternen Vernehmlassungsverfahrens (Art. 32 f.), können in nur einer
+Sprache verfasst werden.
 3
 In den Entwürfen wird so weit wie möglich auf eine Terminologie und
-einen Satzbau geachtet, die es erleichtern, die Zweisprachigkeit der Gesetz gebung zu wahren.
+einen Satzbau geachtet, die es erleichtern, die Zweisprachigkeit der Gesetzgebung zu wahren.
 4
 Die Übersetzerinnen und Übersetzer in den Direktionen werden früh genug
 beigezogen, damit allfällige Rückwirkungen der Übersetzung auf den Ausgangstext noch berücksichtigt werden können.
@@ -233,25 +236,25 @@ Vernehmlassungsverfahren und Einholen von Stellungnahmen
 1
 Über die Entwürfe wird nach den Voraussetzungen und Einzelheiten gemäss den Artikeln 22 ff. ein externes oder internes Vernehmlassungsverfahren durchgeführt.
 2
-Das Einholen von Stellungnahmen und die übrigen besonderen Konsultati onsarten, die in der Spezialgesetzgebung vorgesehen sind, bleiben vorbehal ten.
+Das Einholen von Stellungnahmen und die übrigen besonderen Konsultationsarten, die in der Spezialgesetzgebung vorgesehen sind, bleiben vorbehalten.
 Art. 13
 Botschaften und erläuternde Berichte
 1
-Der Inhalt der Botschaften des Staatsrats an den Grossen Rat ist in der Ge setzgebung über den Grossen Rat festgelegt.
+Der Inhalt der Botschaften des Staatsrats an den Grossen Rat ist in der Gesetzgebung über den Grossen Rat festgelegt.
 5
 
 122.0.21
 
 Ausarbeitung der Erlasse – R
-2
 
-Zu bedeutenderen Verordnungsentwürfen wird ein erläuternder Bericht
-verfasst, der in knapper Form mindestens folgende Punkte behandelt:
+Zu bedeutenderen Verordnungsentwürfen wird ein erläuternder Bericht verfasst, der in knapper Form mindestens folgende Punkte behandelt:
 a) Ursprung und Notwendigkeit des Entwurfs;
 b) die wichtigsten ausgeführten Tätigkeiten;
 c) die wichtigsten Vorschläge;
 d) die finanziellen und personellen Auswirkungen;
 e) die Übereinstimmung mit dem übergeordneten Recht.
+2
+
 2.2
 
 Unterbreitung zur Kontrolle
@@ -259,8 +262,8 @@ Unterbreitung zur Kontrolle
 Art. 14
 Abgabe
 1
-Die Direktionen stellen die Entwürfe der Staatskanzlei in beiden Amtssprachen so früh wie möglich zur Verfügung, spätestens jedoch 10 Tage vor
-dem Termin für die Aufnahme in die Traktandenliste des Staatsrats.
+Die Direktionen stellen die Entwürfe der Staatskanzlei in beiden Amtssprachen so früh wie möglich zur Verfügung, spätestens jedoch 10 Tage vor dem
+Termin für die Aufnahme in die Traktandenliste des Staatsrats.
 2
 Die Staatskanzlei kann für Entwürfe von geringem Umfang sowie für die
 Begleitdokumente Ausnahmen gewähren.
@@ -273,14 +276,13 @@ Erlasse entsprechen.
 b) Sie korrigiert offensichtliche Versehen in Bezug auf Texterfassung,
 Rechtschreibung, Satzbau oder formale Gestaltung oder lässt sie durch
 die Direktion korrigieren.
-c) Sie beantragt der Direktion vor der Behandlung des Entwurfs durch
-den Staatsrat die Umformulierungen, die sie für angebracht hält.
+c) Sie beantragt der Direktion vor der Behandlung des Entwurfs durch den
+Staatsrat die Umformulierungen, die sie für angebracht hält.
 d) Sie kontrolliert die Übereinstimmung der Sprachfassungen.
 Art. 16
 Zentrale Dienste
 1
-Gleichzeitig mit der Abgabe an die Staatskanzlei informieren die Direktionen das Amt für Gesetzgebung und die übrigen zuständigen zentralen
-Dienste, insbesondere wenn diese im Vernehmlassungs- oder Koordinationsverfahren Bemerkungen abgegeben haben.
+Gleichzeitig mit der Abgabe an die Staatskanzlei informieren die Direktionen das Amt für Gesetzgebung und die übrigen zuständigen zentralen Dienste, insbesondere wenn diese im Vernehmlassungs- oder Koordinationsverfahren Bemerkungen abgegeben haben.
 
 6
 
@@ -288,17 +290,12 @@ Dienste, insbesondere wenn diese im Vernehmlassungs- oder Koordinationsverfahren
 
 Ausarbeitung der Erlasse – R
 
-2.3
-
-Behandlung und Verabschiedung durch den Staatsrat
-
+2.3 Behandlung und Verabschiedung durch den Staatsrat
 Art. 17
 Verfahren
 1
-Die Behandlung der Anträge der Direktionen durch den Staatsrat, insbesondere die Aufnahme in die Traktandenliste, der Versand der Texte an die
-Mitglieder des Staatsrats, der Mitbericht und der Ablauf der Beratungen,
-richtet sich nach den entsprechenden Ausführungsbestimmungen zum
-SVOG.
+Die Behandlung der Anträge der Direktionen durch den Staatsrat, insbesondere die Aufnahme in die Traktandenliste, der Versand der Texte an die Mitglieder des Staatsrats, der Mitbericht und der Ablauf der Beratungen, richtet
+sich nach den entsprechenden Ausführungsbestimmungen zum SVOG.
 Art. 18
 Fachliche Begleitung
 1
@@ -308,26 +305,26 @@ auf Verlangen Varianten oder ergänzende Aktennotizen zu verfassen.
 Mit Zustimmung der Präsidentin oder des Präsidenten kann sie auch darin
 bestehen, dass eine Mitarbeiterin oder ein Mitarbeiter an der Sitzung anwesend ist, um die vorgeschlagenen Bestimmungen zu erläutern und Fragen zu
 beantworten.
-2.4
-
-Behandlung und Verabschiedung durch den Grossen Rat
-
+2.4 Behandlung und Verabschiedung durch den Grossen Rat
 Art. 19
 Verfahren
 1
 Die Behandlung der Entwürfe durch den Grossen Rat richtet sich nach der
 Gesetzgebung über den Grossen Rat.
 Art. 20
+
 Fachliche Begleitung
-1
+
 Die Kantonsverwaltung stellt eine fachliche Begleitung des Entwurfs während der Arbeiten des Grossen Rates sicher.
 2
 Die fachliche Begleitung besteht in der Unterstützung der Regierungsvertreterin oder des Regierungsvertreters bei folgenden Tätigkeiten:
 a) Mitwirkung bei den Arbeiten der parlamentarischen Kommission;
 b) Prüfung der Kommissionsanträge, insbesondere ihrer Auswirkungen
-auf die Kohärenz des Entwurfs, und Information des Staatsrats über
-die Anträge;
-c) Verfolgung der Beratungen im Plenum des Grossen Rates und allfällige Zusammenarbeit mit der Redaktionskommission.
+auf die Kohärenz des Entwurfs, und Information des Staatsrats über die
+Anträge;
+c) Verfolgung der Beratungen im Plenum des Grossen Rates und allfällige
+Zusammenarbeit mit der Redaktionskommission.
+1
 
 7
 
@@ -335,14 +332,12 @@ c) Verfolgung der Beratungen im Plenum des Grossen Rates und allfällige Zusamme
 
 Ausarbeitung der Erlasse – R
 
-2.5
-
-Bereinigung der Texte
-
+2.5 Bereinigung der Texte
 Art. 21
 1
 Die Direktionen sorgen für die Bereinigung der Texte, die vom Staatsrat
-verabschiedet worden sind. Punktuelle Änderungen, die der Staatsrat beschlossen hat, werden jedoch von der Staatskanzlei eingefügt; diese übermittelt der federführenden Direktion eine elektronische Kopie des geänderten Textes.
+verabschiedet worden sind. Punktuelle Änderungen, die der Staatsrat beschlossen hat, werden jedoch von der Staatskanzlei eingefügt; diese übermittelt der federführenden Direktion eine elektronische Kopie des geänderten
+Textes.
 2
 Bei Erlassen des Grossen Rates ist dessen Sekretariat für die Bereinigung
 der Texte zuständig. Soweit möglich fügt dieses die entsprechenden Daten
@@ -351,22 +346,20 @@ direkt in die Informatikanwendung nach Artikel 5 Abs. 1 Bst. c ein.
 Die Berichtigung offensichtlicher Versehen oder anderer Fehler (Art. 22
 und 23 VEG) bleibt vorbehalten.
 3
-3.1
 
 Vernehmlassungsverfahren
-Externes Vernehmlassungsverfahren
 
+3.1 Externes Vernehmlassungsverfahren
 Art. 22
 Grundsätze
 1
 Ein externes Vernehmlassungsverfahren wird eröffnet, um die betroffenen
 Kreise an der Ausarbeitung eines bedeutenderen Erlasses zu beteiligen und
 um zu prüfen, ob der Entwurf materiell richtig ist und voraussichtlich gut
-aufgenommen wird. Die in der Spezialgesetzgebung vorgesehenen Fälle
-bleiben zudem vorbehalten.
+aufgenommen wird. Die in der Spezialgesetzgebung vorgesehenen Fälle bleiben zudem vorbehalten.
 2
 Als bedeutendere Vorhaben gelten insbesondere die Projekte nach Artikel
-64 SVOG, diejenigen, die zu einem erheblichen Teil ausserhalb der Verwal tung vollzogen werden, und diejenigen, die in nicht geringem Mass bewilli gungspflichtige Tätigkeiten berühren.
+64 SVOG, diejenigen, die zu einem erheblichen Teil ausserhalb der Verwaltung vollzogen werden, und diejenigen, die in nicht geringem Mass bewilligungspflichtige Tätigkeiten berühren.
 3
 Für die Eröffnung des Verfahrens ist die Ermächtigung durch den Staatsrat
 erforderlich. Vorbehalten bleibt Artikel 31 über die eingeschränkten Vernehmlassungsverfahren.
@@ -384,11 +377,13 @@ Art. 23
 Vernehmlassungsadressaten
 1
 Die Vernehmlassungsunterlagen werden den Kreisen zugestellt, die vom
-Entwurf unmittelbar betroffen werden, insbesondere den Organisationen,
-die auf kantonaler Ebene im betreffenden Bereich tätig sind, und den Adressaten der internen Vernehmlassungsverfahren (Art. 32 Abs. 2).
+Entwurf unmittelbar betroffen werden, insbesondere den Organisationen, die
+auf kantonaler Ebene im betreffenden Bereich tätig sind, und den Adressaten
+der internen Vernehmlassungsverfahren (Art. 32 Abs. 2).
 2
 Entwürfe für Verfassungsbestimmungen und andere Entwürfe, die erhebliche Auswirkungen auf zahlreiche Kreise haben könnten, werden zudem zugestellt:
-a) den politischen Parteien, die im Grossen Rat oder im Staatsrat vertre ten sind;
+a) den politischen Parteien, die im Grossen Rat oder im Staatsrat vertreten
+sind;
 b) den wichtigsten Berufsorganisationen;
 c) dem Freiburger Gemeindeverband und der Konferenz der Ammänner
 der Hauptorte und der grossen Gemeinden.
@@ -403,8 +398,8 @@ Weitere Interessierte
 Jede Person oder Organisation kann die in die Vernehmlassung gegebenen
 Texte bei der zuständigen Direktion konsultieren.
 2
-Jede Direktion achtet in ihren Zuständigkeitsbereichen darauf, dass die
-vom Entwurf betroffenen Kreise zur Vernehmlassung eingeladen oder darüber informiert werden. Sie holt zudem die Stellungnahme ihrer Verwal tungseinheiten und Kommissionen, die vom Entwurf betroffen werden, ein.
+Jede Direktion achtet in ihren Zuständigkeitsbereichen darauf, dass die vom
+Entwurf betroffenen Kreise zur Vernehmlassung eingeladen oder darüber informiert werden. Sie holt zudem die Stellungnahme ihrer Verwaltungseinheiten und Kommissionen, die vom Entwurf betroffen werden, ein.
 Art. 25
 Vernehmlassungsunterlagen
 1
@@ -416,7 +411,7 @@ b) den Vernehmlassungsentwurf;
 c) einen erläuternden Bericht;
 d) das Verzeichnis der Adressaten.
 3
-Das Vernehmlassungsverfahren wird so weit wie möglich auf elektroni schem Weg durchgeführt. Den Vernehmlassungsadressaten werden die Dokumente auf Verlangen aber in gedruckter Form zugeschickt.
+Das Vernehmlassungsverfahren wird so weit wie möglich auf elektronischem Weg durchgeführt. Den Vernehmlassungsadressaten werden die Dokumente auf Verlangen aber in gedruckter Form zugeschickt.
 9
 
 122.0.21
@@ -446,35 +441,36 @@ Vernehmlassungsfrist
 1
 Die Vernehmlassungsfrist beträgt drei Monate ab dem Versand der Dokumente.
 2
-Ist das Vorhaben dringlich oder erfordert es der Inhalt oder der Umfang
-des Entwurfs, so kann eine andere Frist gesetzt werden. Den üblichen Feri enzeiten wird zudem angemessen Rechnung getragen.
+Ist das Vorhaben dringlich oder erfordert es der Inhalt oder der Umfang des
+Entwurfs, so kann eine andere Frist gesetzt werden. Den üblichen Ferienzeiten wird zudem angemessen Rechnung getragen.
 3
-Die Direktion kann auf begründetes Gesuch eine kurze Nachfrist gewähren. Ist eine Fristverlängerung von vornherein ausgeschlossen, so wird im
-Begleitschreiben darauf hingewiesen.
+Die Direktion kann auf begründetes Gesuch eine kurze Nachfrist gewähren.
+Ist eine Fristverlängerung von vornherein ausgeschlossen, so wird im Begleitschreiben darauf hingewiesen.
 Art. 29
 Auswertung der Ergebnisse
 1
 Die Direktion wertet die Vernehmlassungsergebnisse aus und entscheidet
 über das weitere Vorgehen.
 2
-Rechtfertigt es der Umfang der Antworten oder die Tragweite des Vorhabens, so erstellt sie ausserdem einen kurzen Synthesebericht, den sie den
-Vernehmlassungsadressaten zur Verfügung stellt.
+Rechtfertigt es der Umfang der Antworten oder die Tragweite des Vorhabens, so erstellt sie ausserdem einen kurzen Synthesebericht, den sie den Vernehmlassungsadressaten zur Verfügung stellt.
 Art. 30
 Öffentlichkeit
 1
-Die Vernehmlassungsunterlagen sind im Internet abrufbar, sobald sie an
-die Adressaten verschickt worden sind; wurde ein zusammenfassender Bericht erstellt, so wird dieser ebenfalls auf Internet verbreitet, nachdem die
-Direktion entschieden hat, welche Folge dem Entwurf gegeben wird.
+Die Vernehmlassungsunterlagen sind im Internet abrufbar, sobald sie an die
+Adressaten verschickt worden sind; wurde ein zusammenfassender Bericht
+erstellt, so wird dieser ebenfalls auf Internet verbreitet, nachdem die Direktion entschieden hat, welche Folge dem Entwurf gegeben wird.
 
 10
 
 122.0.21
 
 Ausarbeitung der Erlasse – R
-2
 
 Die Öffentlichkeit der eingereichten Stellungnahmen ist ausserdem gemäss
-der Gesetzgebung über die Information und den Zugang zu den Dokumenten gewährleistet, nachdem die Vernehmlassungsfrist abgelaufen ist.
+der Gesetzgebung über die Information und den Zugang zu den Dokumenten
+gewährleistet, nachdem die Vernehmlassungsfrist abgelaufen ist.
+2
+
 Art. 31
 Eingeschränktes Vernehmlassungsverfahren
 1
@@ -484,8 +480,8 @@ b) oder wenn es nur sehr wenige verwaltungsexterne Adressaten betrifft.
 2
 Eine Ermächtigung des Staatsrats ist nicht erforderlich.
 3
-Die Vernehmlassungsunterlagen können in nur einer Sprache erstellt werden, und es kann vorgesehen werden, Unterlagen und Stellungnahmen nur
-in elektronischer Form abzugeben bzw. entgegenzunehmen. Die Veröffentlichung der Vernehmlassungsunterlagen im Internet ist fakultativ.
+Die Vernehmlassungsunterlagen können in nur einer Sprache erstellt werden, und es kann vorgesehen werden, Unterlagen und Stellungnahmen nur in
+elektronischer Form abzugeben bzw. entgegenzunehmen. Die Veröffentlichung der Vernehmlassungsunterlagen im Internet ist fakultativ.
 4
 Die eingeschränkten Vernehmlassungsverfahren werden soweit möglich im
 Verzeichnis der vorgesehenen Vernehmlassungsverfahren erwähnt.
@@ -499,8 +495,9 @@ Grundsätze
 Die Direktion organisiert ein auf die Kantonsverwaltung beschränktes Vernehmlassungsverfahren, wenn es sich um einen bedeutenderen Entwurf handelt, der aber nur geringe Auswirkungen auf verwaltungsexterne Organisationen hat.
 2
 Die Adressaten sind:
-a) die Direktionen, die Staatskanzlei, das Amt für Gesetzgebung, das
-Büro für die Gleichstellung von Frau und Mann und für Familienfragen und die Kantonale Behörde für Öffentlichkeit und Datenschutz;
+a) die Direktionen, die Staatskanzlei, das Amt für Gesetzgebung, das Büro
+für die Gleichstellung von Frau und Mann und für Familienfragen und
+die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation;
 b) und – soweit der Entwurf sie besonders betrifft – die übrigen zentralen
 Dienste, die Oberamtmännerkonferenz und das Amt für Gemeinden.
 3
@@ -518,7 +515,6 @@ gilt Artikel 28 sinngemäss.
 122.0.21
 
 Ausarbeitung der Erlasse – R
-2
 
 Die Vernehmlassungsunterlagen bestimmen sich nach Artikel 25 Abs.
 2. Das Vernehmlassungsverfahren wird nur auf elektronischem Weg durchgeführt.
@@ -530,21 +526,18 @@ Die Direktion wertet die Vernehmlassungsergebnisse aus und entscheidet
 über das weitere Vorgehen. Rechtfertigt es der Umfang der Antworten oder
 die Tragweite des Vorhabens, so erstellt sie einen kurzen Synthesebericht
 und stellt ihn den Vernehmlassungsadressaten zur Verfügung.
-4
+2
 
-Erlasse anderer Behörden
-
+4 Erlasse anderer Behörden
 Art. 34
 1
-Entwürfe zu Erlassen, die nach der Gesetzgebung über die Veröffentli chung der Erlasse amtlich veröffentlicht werden müssen oder können, werden der Staatskanzlei und den betreffenden zentralen Diensten früh genug
-vor der Verabschiedung unterbreitet, um die Anwendung der Artikel 15 und
-16 sicherzustellen.
+Entwürfe zu Erlassen, die nach der Gesetzgebung über die Veröffentlichung
+der Erlasse amtlich veröffentlicht werden müssen oder können, werden der
+Staatskanzlei und den betreffenden zentralen Diensten früh genug vor der
+Verabschiedung unterbreitet, um die Anwendung der Artikel 15 und 16 sicherzustellen.
 2
-Für das Erfassen der Texte in der Datenbank der freiburgischen Gesetzge bung ist die Direktion, der die fragliche Behörde unterstellt ist, zuständig.
-5
-
-Schlussbestimmungen
-
+Für das Erfassen der Texte in der Datenbank der freiburgischen Gesetzgebung ist die Direktion, der die fragliche Behörde unterstellt ist, zuständig.
+5 Schlussbestimmungen
 Art. 35
 Aufhebung bisherigen Rechts
 1
@@ -559,16 +552,19 @@ Art. 36
 Der Beschluss vom 24. Januar 1967 über die Abfassung und die Ausfertigung der Beschlüsse des Staatsrates (SGF 122.0.17) wird wie folgt geändert:
 ...
 Art. 37
+
 Änderung bisherigen Rechts – Finanzhaushalt des Staates
-1
+
 Das Ausführungsreglement vom 12. März 1996 zum Gesetz über den Finanzhaushalt des Staates (FHR; SGF 610.11) wird wie folgt geändert:
+...
+1
+
 12
 
 122.0.21
 
 Ausarbeitung der Erlasse – R
 
-...
 Art. 38
 Änderung bisherigen Rechts – Subventionen
 1
@@ -579,11 +575,10 @@ Art. 39
 Übergangsrecht
 1
 Während einer Übergangsperiode nach dem Inkrafttreten der Änderung
-vom 27. November 2018 dieses Reglements stellt die Staatskanzlei die
-Übernahme der Texte in die Informatikanwendung nach Artikel 5 Abs. 1
-Bst. c und wenn nötig den Datenaustausch zwischen dieser Anwendung und
-der Anwendung zur elektronischen Verwaltung der Geschäfte des Staatsrats
-und des Grossen Rates sicher.
+vom 27. November 2018 dieses Reglements stellt die Staatskanzlei die Übernahme der Texte in die Informatikanwendung nach Artikel 5 Abs. 1 Bst. c
+und wenn nötig den Datenaustausch zwischen dieser Anwendung und der
+Anwendung zur elektronischen Verwaltung der Geschäfte des Staatsrats und
+des Grossen Rates sicher.
 2
 …
 Art. 40
@@ -621,6 +616,7 @@ Beschluss
 27.11.2018
 27.11.2018
 27.11.2018
+31.01.2022
 
 Berührtes Element
 Erlass
@@ -646,6 +642,7 @@ Art. 33 Abs. 2
 Art. 34 Abs. 2
 Art. 39 Abs. 1
 Art. 39 Abs. 2
+Art. 32 Abs. 2, a)
 
 Änderungstyp
 Grunderlass
@@ -671,6 +668,7 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
 
 Inkrafttreten
 01.01.2006
@@ -696,6 +694,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2022
 
 Quelle (ASF seit 2002)
 2005_053
@@ -721,6 +720,7 @@ Quelle (ASF seit 2002)
 2018_110
 2018_110
 2018_110
+2022_010
 
 Inkrafttreten
 01.01.2006
@@ -742,7 +742,6 @@ Inkrafttreten
 01.07.2008
 01.01.2011
 01.01.2011
-01.01.2019
 
 Quelle (ASF seit 2002)
 2005_053
@@ -764,7 +763,6 @@ Quelle (ASF seit 2002)
 2008_062
 2010_144
 2010_144
-2018_110
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -787,7 +785,6 @@ Art. 27 Abs. 1
 Art. 28
 Art. 30
 Art. 32
-Art. 33 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -801,7 +798,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -831,7 +827,6 @@ Beschluss
 16.06.2008
 14.12.2010
 14.12.2010
-27.11.2018
 
 14
 
@@ -839,16 +834,22 @@ Beschluss
 
 Ausarbeitung der Erlasse – R
 Berührtes Element
+Art. 32 Abs. 2, a)
+Art. 33 Abs. 2
 Art. 34 Abs. 2
 Art. 39 Abs. 1
 Art. 39 Abs. 2
 
 Änderungstyp
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 
 Beschluss
+31.01.2022
+27.11.2018
 27.11.2018
 27.11.2018
 27.11.2018
@@ -856,11 +857,15 @@ Beschluss
 15
 
 Inkrafttreten
+01.01.2022
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 
 Quelle (ASF seit 2002)
+2022_010
+2018_110
 2018_110
 2018_110
 2018_110
