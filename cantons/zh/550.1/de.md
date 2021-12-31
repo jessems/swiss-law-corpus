@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207303/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ c. Abwehr von unmittelbar drohenden Gefahren für Menschen,
 Tiere, Umwelt und Gegenstände sowie zur Beseitigung entsprechender Störungen.
 3 Stellt sie dabei strafbare Handlungen fest, ermittelt sie nach
 Art. 306 f. StPO13.18
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 1
 
@@ -140,7 +140,7 @@ a. die Gefahr nur durch sofortigen Einsatz unmittelbaren Zwangs
 abgewendet werden kann oder
 b. es offensichtlich ist, dass der Einsatz unmittelbaren Zwangs bevorsteht.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 3
 
@@ -226,7 +226,7 @@ erheblichen Schwierigkeiten vorgenommen werden können oder wenn
 zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und Bewilligungspapiere echt sind.
 4 Die Beherbergungsbetriebe führen eine Gästekontrolle und stellen Meldescheine aus. Diese sind der Polizei zum Zweck der Identitätsfeststellung zur Verfügung zu stellen.21
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 5
 
@@ -315,7 +315,7 @@ behörde (KESB) angeordneten Aufsicht entzieht,
 Personen
 b. an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle
 oder psychische Integrität droht.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 7
 
@@ -406,7 +406,7 @@ und der Abschluss von Scheingeschäften und Testkäufen.
 Legende ausstatten. Herstellung, Veränderung und Gebrauch von amtlichen Dokumenten wie Pässe, Identitätskarten und Führerausweise
 bedürfen der Genehmigung durch das Zwangsmassnahmengericht.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 9
 
@@ -492,7 +492,7 @@ vorgenommen, es sei denn, die Massnahme ertrage keinen Aufschub.
 3 Für weitergehende körperliche Untersuchungen beauftragt die
 Polizei eine Ärztin oder einen Arzt oder anderes medizinisches Fachpersonal.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 11
 
@@ -579,7 +579,7 @@ Kostenersatz
 In dringenden Fällen kann von der Androhung abgesehen werden.
 2 Die Rückgabe kann von der Zahlung der Kosten abhängig gemacht werden.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 13
 
@@ -661,7 +661,7 @@ Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss
 § 28 des Haftungsgesetzes vom 14. September 19694 wie bei Einsätzen
 im Kanton Zürich schadlos gehalten.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 15
 
@@ -690,26 +690,27 @@ und die Staatsangehörigkeit der Täterinnen und Täter, Tatverdächtigen
 und Opfer bekannt, sofern keine Gründe des Persönlichkeitsschutzes
 dagegen sprechen oder die Gefahr besteht, dass die Personen identifiziert werden können.29
 
-Datenbearbeitung
+Datenverarbeitung
 
-§ 52.19 1 Die Polizei ist befugt, zur Erfüllung ihrer Aufgaben und
-zur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu
-geeignete Datenbearbeitungssysteme zu betreiben.
-2 Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, und Persönlichkeitsprofile bearbeiten sowie Profiling vornehmen, soweit es zur Erfüllung der ihr gesetzlich übertragenen Aufgaben unentbehrlich ist.28
-3 Die Kantonspolizei und die kommunalen Polizeien gewähren
-einander Zugriff auf ihre Datenbestände, soweit dies zur Erfüllung der
-polizeilichen Aufgaben notwendig ist.
-4 Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, anderen öffentlichen Organen sowie den Organen anderer
-Kantone oder des Bundes und Dritten von Amtes wegen oder auf Ersuchen im Einzelfall unter den Voraussetzungen von §§ 16 und 17 IDG5
-bekannt geben.28
-5 Öffentliche Organe geben der Polizei Personendaten, einschliesslich besonderer Personendaten, im Rahmen ihrer Verpflichtungen zur
-Leistung von Amts- und Rechtshilfe sowie überdies unter den Voraussetzungen von §§ 16 und 17 IDG bekannt.
+§ 52.30 1 Die Polizei und das Forensische Institut Zürich sind befugt, zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu geeignete Datenbearbeitungssysteme zu betreiben.
+2 Die Polizei und das Forensische Institut Zürich können Personendaten, einschliesslich besonderer Personendaten, und Persönlichkeitsprofile bearbeiten sowie Profiling vornehmen, soweit es zur Erfüllung
+der ihnen gesetzlich übertragenen Aufgaben unentbehrlich ist.
+3 Die Kantonspolizei, die kommunalen Polizeien und das Forensische Institut Zürich gewähren einander Zugriff auf ihre Datenbestände,
+soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist.
+4 Die Polizei und das Forensische Institut Zürich können Personendaten, einschliesslich besonderer Personendaten, anderen öffentlichen
+Organen sowie den Organen anderer Kantone oder des Bundes und
+Dritten von Amtes wegen oder auf Ersuchen im Einzelfall unter den
+Voraussetzungen von §§ 16 und 17 IDG5 bekannt geben.
 
 16
 
 Polizeigesetz (PolG)
 
 550.1
+
+5 Öffentliche Organe geben der Polizei und dem Forensischen Institut Zürich Personendaten, einschliesslich besonderer Personendaten,
+im Rahmen ihrer Verpflichtungen zur Leistung von Amts- und Rechtshilfe sowie überdies unter den Voraussetzungen von §§ 16 und 17 IDG5
+bekannt.
 
 § 52 a.18 Ergreift die Polizei technische Überwachungsmassnah- Schutz von
 men, trifft sie Vorkehrungen im Sinne von § 7 IDG, um die missbräuch- Audio- und
@@ -740,11 +741,8 @@ für die Benutzerinnen und Benutzer.
 erfolgt nach Ablauf der Aktenaufbewahrungsvorschriften der StPO.
 Darüber hinaus erfolgt die Löschung von Daten nach Massgabe der
 vom Regierungsrat festgesetzten Aufbewahrungsvorschriften.
-§ 54 a.18 1 Die Strafbehörden teilen der Polizei zur Nachführung Nachführung
-der polizeilichen Datenbearbeitungssysteme Freisprüche sowie Ein- von Datenstellungen und Nichtanhandnahmen von Strafverfahren innert 14 Tagen systemen
-seit Eintritt der Rechtskraft mit.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 17
 
@@ -752,6 +750,12 @@ seit Eintritt der Rechtskraft mit.
 
 Polizeigesetz (PolG)
 
+Nachführung
+von Datensystemen
+
+§ 54 a.18 1 Die Strafbehörden teilen der Polizei zur Nachführung
+der polizeilichen Datenbearbeitungssysteme Freisprüche sowie Einstellungen und Nichtanhandnahmen von Strafverfahren innert 14 Tagen
+seit Eintritt der Rechtskraft mit.
 2 Die oder der Beauftragte für den Datenschutz überwacht die Aktualität und die Nachführung der in den Datenbearbeitungssystemen
 gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem
 Anlass.
@@ -790,14 +794,14 @@ Tätigkeit
 
 § 56. 1 Wenn Dritten durch rechtmässige polizeiliche Tätigkeit
 Schaden entsteht, leistet der Staat nach Billigkeit Ersatz.
-2 Der Staat leistet keinen Ersatz, wenn die geschädigte Person die
-polizeiliche Tätigkeit verursacht hat oder wenn sie ein grobes Verschulden an der Entstehung des Schadens trifft.
-
 18
 
 Polizeigesetz (PolG)
 
 550.1
+
+2 Der Staat leistet keinen Ersatz, wenn die geschädigte Person die
+polizeiliche Tätigkeit verursacht hat oder wenn sie ein grobes Verschulden an der Entstehung des Schadens trifft.
 
 § 57. Wenn Private der Polizei bei der Ausübung einer dienst- Schadenersatz
 lichen Verrichtung Hilfe leisten und dabei Schaden erleiden oder bei Hilfeleistungen Privater
@@ -829,10 +833,8 @@ b. die polizeiliche Massnahme verursacht hat.
 von Kontroll- und Aufsichtsdiensten, insbesondere
 a. Türsteherdiensten,
 b. Bewachungs- und Überwachungsdiensten,
-c. Schutzdiensten für Personen und Güter mit erhöhter Gefährdung,
-d. Sicherheitstransporten von Personen, Gütern und Wertsachen.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 19
 
@@ -840,9 +842,10 @@ d. Sicherheitstransporten von Personen, Gütern und Wertsachen.
 
 Polizeigesetz (PolG)
 
+c. Schutzdiensten für Personen und Güter mit erhöhter Gefährdung,
+d. Sicherheitstransporten von Personen, Gütern und Wertsachen.
 2 Nicht darunter fallen Kontroll-, Aufsichts- und Verkehrsdienste
 von untergeordneter Bedeutung, namentlich Ticketkontrollen, Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste.
-
 Bewilligungspflicht
 
 § 59 b.26 1 Natürliche und juristische Personen, die gewerbsmässig
@@ -877,8 +880,6 @@ Sicherheitsdienstleistungen nur Personen anstellen, die folgende Voraussetzungen
 a. Sie verfügen über die Schweizer Staatsangehörigkeit, die Staatsangehörigkeit eines Mitgliedstaates der Europäischen Union oder
 der Europäischen Freihandelsassoziation oder über eine Niederlassungsbewilligung.
 b. Sie sind handlungsfähig.
-c. Es erscheint keine Verurteilung wegen eines Verbrechens oder
-Vergehens in ihrem Strafregisterauszug für Privatpersonen.
 
 20
 
@@ -886,6 +887,8 @@ Polizeigesetz (PolG)
 
 550.1
 
+c. Es erscheint keine Verurteilung wegen eines Verbrechens oder
+Vergehens in ihrem Strafregisterauszug für Privatpersonen.
 § 59 e.22 Die Sicherheitsunternehmen stellen sicher, dass die für Aus- und
 sie tätigen Personen, die Sicherheitsdienstleistungen erbringen, über Weiterbildung
 eine den Aufgaben entsprechende praktische und theoretische Ausbildung verfügen und sich regelmässig weiterbilden.
@@ -920,17 +923,19 @@ Bewilligungszu bearbeiten.
 behörde
 2 Sie führt ein Verzeichnis über die erteilten und verweigerten Bewilligungen sowie über die erteilten Berufsverbote. Das Verzeichnis
 mit den erteilten Bewilligungen wird veröffentlicht.
-3 Sie kann den Sicherheitsunternehmen auf Ersuchen Auskunft erteilen, ob über die Person, die das Unternehmen anzustellen gedenkt,
-ein Berufsverbot verfügt wurde.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 21
 
 550.1
-Strafbestimmungen
 
 Polizeigesetz (PolG)
+
+3 Sie kann den Sicherheitsunternehmen auf Ersuchen Auskunft erteilen, ob über die Person, die das Unternehmen anzustellen gedenkt,
+ein Berufsverbot verfügt wurde.
+
+Strafbestimmungen
 
 § 59 j.22 1 Mit Busse wird bestraft, wer
 a. ohne Bewilligung Sicherheitsdienstleistungen erbringt, für die eine
@@ -964,11 +969,6 @@ c. Die Strafprozessordnung vom 4. Mai 19198: . . .15
 OS 64, 324.
 Inkrafttreten: 1. Juli 2009.
 3 ABl 2006, 856.
-4 LS 170.1; heute: Haftungsgesetz.
-5 LS 170.4.
-6 LS 177.10.
-7 LS 211.1.
-8 Aufgehoben.
 2
 
 22
@@ -977,10 +977,15 @@ Polizeigesetz (PolG)
 
 550.1
 
-9
+4
 
-LS 351.
-LS 551.1.
+LS 170.1; heute: Haftungsgesetz.
+LS 170.4.
+6 LS 177.10.
+7 LS 211.1.
+8 Aufgehoben.
+9 LS 351.
+10 LS 551.1.
 11 LS 551.104.
 12 SR 311.0.
 13 SR 312.0.
@@ -1011,10 +1016,20 @@ seit 1. April 2018.
 2019.
 27 Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
 28 Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
-29 Eingefügt durch G vom 9. März 2020 (OS 76, 231; ABl 2020-02-28). In Kraft
-seit 1. Juli 2021.
-10
+5
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 23
+
+550.1
+29
+
+Polizeigesetz (PolG)
+
+Eingefügt durch G vom 9. März 2020 (OS 76, 231; ABl 2020-02-28). In Kraft
+seit 1. Juli 2021.
+30 Fassung gemäss G vom 12. April 2021 (OS 76, 387; ABl 2020-05-15). In Kraft
+seit 1. Januar 2022.
+
+24
