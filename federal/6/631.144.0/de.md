@@ -4,8 +4,8 @@ sr: "631.144.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1781_1781_1781"
 title: "Verordnung vom 23. August 1989 über Zollvorrechte der diplomatischen Missionen in Bern und der konsularischen Posten in der Schweiz"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1781_1781_1781/20070501/de/xml/fedlex-data-admin-ch-eli-cc-1989-1781_1781_1781-20070501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1781_1781_1781/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1989-1781_1781_1781-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Zollvorrechte der diplomatischen Missionen <br>in Bern und der konsularischen Posten <br>in der Schweiz
 
-vom 23. August 1989 (Stand am 1. Mai 2007)
+vom 23. August 1989 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -256,13 +256,13 @@ Es gilt Artikel 11 sinngemäss.
 
 ## 1. Abschnitt: Motorfahrzeuge
 
-###### Art. 23 Motorfahrzeuge für diplomatische Missionen in Bern <br>und für konsularische Posten in der Schweiz
+###### Art. 23 Motorfahrzeuge für diplomatische Missionen in Bern und für konsularische Posten in der Schweiz
 
 <sup>1</sup> Die diplomatischen Missionen in Bern und die von einem Berufskonsularbeamten geleiteten konsularischen Posten in der Schweiz sind berechtigt, Motorfahrzeuge, die für ihren amtlichen Gebrauch bestimmt sind, abgabenfrei einzuführen oder zu kaufen.
 
 <sup>2</sup> Strassenfahrzeuge und Motorboote dürfen während dreier Jahre, Flugzeuge während unbeschränkter Dauer nicht verkauft werden.
 
-###### Art. 24 Motorfahrzeuge für diplomatische Vertreter und für <br>Berufskonsularbeamte
+###### Art. 24 Motorfahrzeuge für diplomatische Vertreter und für Berufskonsularbeamte
 
 <sup>1</sup> Die in den Artikeln 6 und 17 genannten Personen sind berechtigt, alle drei Jahre ein Personenauto und ein Motorboot für ihren persönlichen Gebrauch abgabenfrei einzuführen oder zu kaufen. Sie sind ebenfalls berechtigt, ein für den persönlichen Gebrauch bestimmtes Flugzeug abgabenfrei einzuführen.
 
@@ -272,7 +272,7 @@ Es gilt Artikel 11 sinngemäss.
 
 <sup>4</sup> Personenautomobile, Motorboote und Flugzeuge, die der Gesuchsteller vor seinem Postenantritt während mindestens sechs Monaten im Ausland benutzt hat, werden gestützt auf Artikel 14 der Zollverordnung vom 1. November 2006[^27] abgabenfrei zugelassen.[^28]
 
-###### Art. 25 Motorfahrzeuge für Mitglieder des Verwaltungs- und technischen <br>Personals der Missionen sowie für Konsularangestellte
+###### Art. 25 Motorfahrzeuge für Mitglieder des Verwaltungs- und technischen Personals der Missionen sowie für Konsularangestellte
 
 <sup>1</sup> Die in den Artikeln 9 und 20 genannten Personen sind berechtigt, bei ihrer Ersteinrichtung in der Schweiz ein Personenautomobil und ein Motorboot für ihren persönlichen Gebrauch abgabenfrei einzuführen oder zu kaufen.
 
@@ -302,9 +302,9 @@ Wird der Berechtigte amtlich ins Ausland versetzt, so können Strassenfahrzeuge 
 - b. 50 Prozent vor Ablauf von zwei Jahren;
 - c. 25 Prozent vor Ablauf von drei Jahren.
 
-<sup>3</sup> …[^34]
+<sup>3</sup> ...[^34]
 
-###### Art. 28 Beendung der dienstlichen Tätigkeit unter Beibehaltung<br>des Wohnsitzes in der Schweiz
+###### Art. 28 Beendung der dienstlichen Tätigkeit unter Beibehaltung des Wohnsitzes in der Schweiz
 
 <sup>1</sup> Verliert der Halter eines nach Artikel 24 oder 25 abgabenfrei zugelassenen Motorfahrzeugs seinen Anspruch auf die vorgesehenen Erleichterungen und behält er seinen Wohnsitz in der Schweiz bei, so hat er die Einfuhrabgaben für das Fahrzeug zu entrichten.
 
@@ -422,52 +422,53 @@ Soweit diese Verordnung nichts anderes bestimmt, sind die allgemeinen Bestimmung
 
 ###### Art. 45[^43] Vollzug
 
-Die Eidgenössische Zollverwaltung vollzieht diese Verordnung.
+das Bundesamt für Zoll und Grenzsicherheit[^44] vollzieht diese Verordnung.
 
 ###### Art. 46 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1990 in Kraft.
 
 [^1]: SR 631.0
-[^2]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^3]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^4]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^5]: Aufgehoben durch Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, mit Wirkung seit 1. Mai 2007 (SR 631.01).
-[^6]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^7]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^8]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^9]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^10]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^11]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^12]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^13]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^14]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^15]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^2]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^3]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^4]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^5]: Aufgehoben durch Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, mit Wirkung seit 1. Mai 2007 (AS 2007 1469).
+[^6]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^7]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^8]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^9]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^10]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^11]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^12]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^13]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^14]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^15]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^16]: SR 631.01
-[^17]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^18]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^19]: Aufgehoben durch Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^20]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^21]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^22]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^23]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^24]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^25]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^26]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^17]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^18]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^19]: Aufgehoben durch Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^20]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^21]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^22]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^23]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^24]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^25]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^26]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^27]: SR 631.01
-[^28]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^28]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^29]: SR 631.01
-[^30]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^31]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^32]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^33]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^34]: Aufgehoben durch Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^35]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^30]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^31]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^32]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^33]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^34]: Aufgehoben durch Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^35]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^36]: SR 0.191.01, 0.191.02
-[^37]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^38]: Eingefügt durch Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^39]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^37]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^38]: Eingefügt durch Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^39]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^40]: SR 210
 [^41]: SR 0.191.01
 [^42]: SR 0.191.02
-[^43]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^43]: Fassung gemäss Anhang 4 Ziff. 13 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^44]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
