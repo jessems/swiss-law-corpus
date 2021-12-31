@@ -4,8 +4,8 @@ sr: "946.231.154.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/683"
 title: "Ordonnance du 22 novembre 2017 instituant des mesures à l'encontre de la République du Mali"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/683/20200825/fr/xml/fedlex-data-admin-ch-eli-cc-2017-683-20200825-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/683/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-683-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République du Mali
 
-du 22 novembre 2017 (Etat le 25 août 2020)
+du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -70,7 +70,7 @@ Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations:
 
 <sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 3.
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^4].
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, telles que la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
@@ -106,11 +106,12 @@ Annexe
 
 Remarque
 
-- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité de l’ONU ou par son comité compétent[^4].
-- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par l’ONU[^5].
+- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité de l’ONU ou par son comité compétent[^5].
+- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par l’ONU[^6].
 
 [^1]: RS 946.231
 [^2]: Les textes des résolutions du Conseil de sécurité de l’ONU sont accessibles en ligne à l’adresse: www.un.org/fr > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 [^3]: Erratum du 25 août 2020 (RO 2020 3607).
-[^4]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions concernant le Mali > Matériaux relatifs à la liste de sanctions.
-[^5]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^5]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions concernant le Mali > Matériaux relatifs à la liste de sanctions.
+[^6]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
