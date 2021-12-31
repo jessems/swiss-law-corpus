@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Verordnung über die Stimmkreise"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192524/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 über die Stimmkreise (SKV)
-vom 04.09.2013 (Stand 01.01.2021)
+vom 04.09.2013 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 38 Absatz 2 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)1),
+gestützt auf Artikel 38 Absatz 2 des Gesetzes vom 5. Juni 2012 über die politi schen Rechte (PRG)1),
 auf Antrag der Staatskanzlei,
 beschliesst:
 Art. 1
@@ -30,30 +30,25 @@ Stimmkreise mit mehreren Gemeinden
 1
 Die nachgenannten Einwohnergemeinden bilden unter Vorbehalt von Artikel 4
 je einen Stimmkreis:
-a*
+a* …
 b
-c
-d*
-e
-f*
-g
-h
-
-…
 die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis BernMittelland) mit Sitz in Wald,
+c
 die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Verwaltungskreis Bern-Mittelland) mit Sitz in Wiggiswil,
-…
-die Gemeinden Höchstetten und Hellsau (Verwaltungskreis Emmental) mit
-Sitz in Höchstetten,
-…
+d* …
+e
+die Gemeinden Höchstetten und Hellsau (Verwaltungskreis Emmental)
+mit Sitz in Höchstetten,
+f* …
+g
 die Gemeinden Büren an der Aare und Meienried (Verwaltungskreis Seeland) mit Sitz in Büren,
-die Gemeinden Münchenwiler und Clavaleyres (Verwaltungskreis BernMittelland) mit Sitz in Münchenwiler.
-
+h* …
 Art. 3
 Stimmkreis Eriz
 1
 Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich
 des Zulggrabens, Inner-Horrenbach, zum Stimmkreis Eriz.
+
 1)
 
 BSG 141.1
@@ -99,21 +94,25 @@ Beschluss
 28.10.2015
 22.11.2017
 14.10.2020
+20.10.2021
 
 Inkrafttreten
 01.01.2014
 01.01.2016
 01.01.2018
 01.01.2021
+01.01.2022
 
 Element
 Erlass
 Art. 2 Abs. 1, f
 Art. 2 Abs. 1, a
 Art. 2 Abs. 1, d
+Art. 2 Abs. 1, h
 
 Änderung
 Erstfassung
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -123,6 +122,7 @@ BAG-Fundstelle
 15-89
 17-063
 20-104
+21-089
 
 141.111
 
@@ -134,21 +134,25 @@ Erlass
 Art. 2 Abs. 1, a
 Art. 2 Abs. 1, d
 Art. 2 Abs. 1, f
+Art. 2 Abs. 1, h
 
 Beschluss
 04.09.2013
 22.11.2017
 14.10.2020
 28.10.2015
+20.10.2021
 
 Inkrafttreten
 01.01.2014
 01.01.2018
 01.01.2021
 01.01.2016
+01.01.2022
 
 Änderung
 Erstfassung
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -158,3 +162,4 @@ BAG-Fundstelle
 17-063
 20-104
 15-89
+21-089
