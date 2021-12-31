@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/202092/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212398/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sul rapporto di lavoro dei collaboratori del Cantone
 dei Grigioni (Legge sul personale, LCPers)
-del 14 giugno 2006 (stato 1 gennaio 2017)
+del 14 giugno 2006 (stato 1 gennaio 2022)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 31 e 50 della Costituzione cantonale2),
@@ -166,8 +166,11 @@ Il rapporto di lavoro termina con il compimento del 65° anno di età.
 Il Governo può disporre il pensionamento anticipato se la rioccupazione del posto è
 di interesse pubblico. Esso fissa la liquidazione in base alle disposizioni dell'articolo 17.
 3
-Il collaboratore può andare in pensione anticipatamente secondo il regolamento sul
-pensionamento anticipato. Di regola, un pensionamento anticipato non deve provocare spese supplementari. *
+I collaboratori possono andare in pensione anticipata integrale o parziale non prima
+della fine del mese in cui compiono i 60 anni. Un pensionamento anticipato a partire
+da 62 anni può essere sostenuto finanziariamente con un contributo a favore di una
+rendita transitoria AVS. Il Governo disciplina i dettagli, in particolare un eventuale
+diritto al riguardo e l'ammontare del contributo. La regolamentazione transitoria viene determinata secondo l'articolo 72a della presente legge. *
 4
 Una continuazione del rapporto di lavoro dopo il compimento del 65° anno di età è
 possibile soltanto in casi eccezionali e nella misura in cui sia di particolare interesse
@@ -183,7 +186,7 @@ Art. 17
 Soppressione di un posto
 1
 Se un posto viene soppresso per motivi di ordine economico o aziendale senza che
-possa essere offerto al collaboratore un altro posto esigibile o senza che vi sia la possibilità di una riqualificazione con un dispendio proporzionato che consenta la continuazione del rapporto di lavoro, viene versata una liquidazione adeguata se:
+possa essere offerto al collaboratore un altro posto esigibile o senza che vi sia la pos sibilità di una riqualificazione con un dispendio proporzionato che consenta la continuazione del rapporto di lavoro, viene versata una liquidazione adeguata se:
 a)
 il rapporto di lavoro è durato almeno dieci anni e di regola senza alcuna interruzione oppure
 b)
@@ -196,18 +199,16 @@ Il Governo disciplina l'ammontare della liquidazione.
 La liquidazione ammonta di regola al massimo a dodici stipendi mensili incluse le
 indennità di funzione di cui all'articolo 26. Per i collaboratori con un volume di impiego variabile è determinante lo stipendio medio degli ultimi cinque anni.
 
+4
+
+170.400
 3. Diritti dei collaboratori
 3.1. RETRIBUZIONE
 Art. 18
 Classi di stipendio, stipendio base
 1
 Esistono 28 classi di stipendio. 1 è la più bassa, 28 la più alta.
-
-4
-
-170.400
 2
-
 Lo stipendio annuo minimo incl. tredicesima mensilità della classe di stipendio 1
 ammonta a circa 36 000 franchi, quello della classe di stipendio 28 a circa 154 000
 franchi. La differenza tra una classe di stipendio e l'altra ammonta a circa il cinque
@@ -246,7 +247,12 @@ Il Governo compensa il rincaro alla fine di ogni anno per l'anno civile successi
 Al riguardo è determinante l'indice nazionale dei prezzi al consumo di fine novem bre. In tempi di bassa congiuntura e di situazione precaria delle finanze cantonali è
 possibile rinunciare all'indennità totale di rincaro. In caso di mutamento delle condi zioni il Governo può, in un secondo tempo, reintegrare totalmente o parzialmente
 nello stipendio base il rincaro non compensato.
+
+5
+
+170.400
 2
+
 Il Governo fissa ogni anno l'importo minimo e massimo di ogni classe di stipendio.
 Questi consistono negli importi secondo le disposizioni degli articoli 18 e 19, nonché nell'indennità di rincaro integrata.
 Art. 21
@@ -254,11 +260,7 @@ Art. 21
 Piano di classificazione e principi per la determinazione degli stipendi
 1
 Il Governo stabilisce il piano di classificazione. Esso contiene le funzioni-tipo classificate in base ai settori di attività e alle classi di stipendio, valide anche per gli isti tuti cantonali autonomi, i tribunali e le autorità di conciliazione. *
-5
-
-170.400
 2
-
 Nella valutazione dei singoli posti vengono considerati in particolare i requisiti di
 base, i requisiti intellettuali, caratteriali e fisici, nonché il carico di lavoro e le condizioni di lavoro.
 Art. 22
@@ -303,19 +305,18 @@ Il premio di prestazione ammonta almeno all'uno per cento della massa salariale.
 3
 Prestazioni o impegni particolari unici di singole persone o gruppi possono essere
 premiati con un premio spontaneo. Il Governo chiede al Gran Consiglio con il pre ventivo un relativo credito.
+6
+
+170.400
 4
+
 Il premio spontaneo può essere utilizzato anche per il finanziamento di manifestazioni o eventi comuni.
 Art. 25
 Tredicesima mensilità
 1
 Qualora il rapporto di lavoro sia durato più di sei mesi o sia stato contratto per oltre
 sei mesi, viene versata una tredicesima mensilità in novembre ai collaboratori assunti con stipendio mensile e di regola in dicembre agli altri collaboratori.
-
-6
-
-170.400
 2
-
 La tredicesima mensilità ammonta ad 1/12 dello stipendio percepito secondo l'articolo 22 nel relativo anno civile incluse le indennità di funzione secondo l'articolo 26.
 3
 Il Governo può ridurre, revocare o sospendere la tredicesima mensilità, se le prestazioni sono insufficienti o se il comportamento non soddisfa.
@@ -348,6 +349,10 @@ L'indennità sociale speciale ammonta annualmente a 2640 franchi e in linea di
 principio viene versata ai collaboratori che hanno obblighi finanziari di mantenimento.
 2
 Il Governo può adeguare periodicamente al rincaro l'indennità sociale speciale.
+
+7
+
+170.400
 Art. 30
 Assegni familiari per i lavoratori agricoli
 1
@@ -357,12 +362,7 @@ Art. 31
 Fondo di previdenza per il personale
 1
 Il Cantone tiene un fondo di previdenza per il personale.
-
-7
-
-170.400
 2
-
 In caso di necessità i collaboratori possono essere sostenuti finanziariamente a carico del fondo. In casi motivati possono anche essere concessi mutui con o senza inte ressi.
 3
 Eccedenze di premio ed eventuali rimborsi dell'assicurazione contro gli infortuni
@@ -392,6 +392,9 @@ trasferimenti per motivi di servizio;
 c)
 locali e installazioni di lavoro in spazi privati dei collaboratori.
 
+8
+
+170.400
 3.4. RETRIBUZIONE IN CASO DI INABILITÀ AL LAVORO,
 PREVIDENZA PROFESSIONALE
 Art. 35
@@ -407,12 +410,7 @@ dello stipendio corrisposto durante i servizi di avanzamento.
 3
 Durante il periodo in cui un collaboratore è impedito al lavoro perché sta scontando
 una pena fuori dal regolare servizio militare, civile o di protezione civile, lo stipen dio non viene versato.
-
-8
-
-170.400
 4
-
 II Governo disciplina il versamento dello stipendio durante i servizi volontari ed il
 diritto all'indennità per perdita di guadagno.
 Art. 36
@@ -452,6 +450,10 @@ il versamento dello stipendio durante il periodo di inabilità al lavoro di cui 
 collaboratore ha colpa;
 c)
 la ripartizione dei premi tra le parti contraenti.
+
+9
+
+170.400
 Art. 38
 Versamento dello stipendio durante la gravidanza *
 1
@@ -465,12 +467,7 @@ L'assicurazione contro le conseguenze economiche della vecchiaia, dell'invalidit
 della morte si conforma alle disposizioni della legge sulla Cassa cantonale pensioni.
 I collaboratori sono obbligati ad aderire alla Cassa cantonale pensioni, se la legge lo
 prevede.
-
-9
-
-170.400
 2
-
 I contributi alla Cassa pensioni vengono ripartiti tra i collaboratori e il Cantone. Il
 Cantone si assume almeno la metà dei contributi fino al compimento del 40° anno di
 età, dopo il compimento del 40° anno di età esso si assume più della metà di essi in
@@ -509,7 +506,12 @@ Congedo per anzianità di servizio, omaggio, regalo di commiato
 A partire dal 10° anno di servizio viene concesso un congedo pagato ogni cinque
 anni. Questo ammonta per 10, 15 e 20 anni di servizio a due settimane e a partire dal
 25° anno di servizio a quattro settimane.
+
+10
+
+170.400
 2
+
 Se per motivi aziendali non è possibile usufruire del congedo, esso può venire interamente o parzialmente retribuito sotto forma di indennità. Un giorno di congedo di
 cui il collaboratore non ha fatto uso corrisponde ad un ventesimo dello stipendio
 base mensile incluse le indennità di funzione secondo l'articolo 26.
@@ -521,11 +523,7 @@ Congedi
 1
 I Dipartimenti hanno la facoltà di concedere, su proposta del servizio e dopo aver
 sentito l'Ufficio del personale, congedi pagati fino a una settimana. Per congedi pagati più lunghi è competente il Governo.
-10
-
-170.400
 2
-
 Per eventi come la nascita di figli propri, adozioni, feste in famiglia, decessi, cambiamenti di abitazione, manifestazioni sportive e culturali vengono concessi brevi
 congedi pagati. *
 3
@@ -557,7 +555,11 @@ Art. 46a *
 Protezione della salute in caso di gravidanza e maternità
 1
 Durante la gravidanza, la collaboratrice può assentarsi dal lavoro mediante semplice avviso.
+11
+
+170.400
 2
+
 La collaboratrice non può essere occupata durante le prime otto settimane dopo il
 parto e durante le otto settimane successive può esserlo solo con il suo consenso. Il
 Governo può prevedere che, in via eccezionale, per interventi lavorativi di scarsa entità è possibile derogare al divieto reciproco di occupazione. Se durante questo periodo la collaboratrice lavora di nuovo a tempo parziale o a tempo pieno, le viene
@@ -566,12 +568,7 @@ Art. 47
 Assistenza giudiziaria
 1
 Il Cantone protegge i collaboratori da attacchi e pretese ingiustificate che si presen tano in relazione alle loro attività di servizio.
-
-11
-
-170.400
 2
-
 Il Governo disciplina l'assunzione delle spese risultanti.
 
 4. Obblighi dei collaboratori
@@ -606,12 +603,17 @@ dei massmedia *
 1
 I collaboratori sono tenuti a serbare il segreto nei confronti di terzi sugli affari di
 servizio se esiste un interesse pubblico o privato preponderante alla segretezza secondo la legge sulla trasparenza o se lo prevede una disposizione legislativa partico lare. *
+12
+
+170.400
 2
+
 L'obbligo di segretezza sussiste anche dopo la cessazione del rapporto di lavoro.
-3
 Il Governo disciplina la competenza per la liberazione dall'obbligo di segretezza,
 per l'edizione di atti, per la deposizione dinanzi ai tribunali e per l'informazione dei
 massmedia. *
+3
+
 Art. 51
 Ricusa
 1
@@ -620,9 +622,6 @@ a)
 essi stessi;
 b)
 il coniuge;
-12
-
-170.400
 c)
 il partner registrato;
 d)
@@ -664,14 +663,6 @@ Uso di veicoli a motore privati per trasferte di servizio
 1
 I collaboratori possono essere obbligati ad usare dietro indennizzo i propri veicoli a
 motore privati per trasferte di servizio.
-
-5. Altre disposizioni
-Art. 56
-Prestazioni in natura
-1
-Il Governo regola la compensazione delle prestazioni in natura, quali spese di vitto,
-alloggio e di lavanderia.
-
 1)
 
 CSC 370.100
@@ -679,6 +670,12 @@ CSC 370.100
 13
 
 170.400
+5. Altre disposizioni
+Art. 56
+Prestazioni in natura
+1
+Il Governo regola la compensazione delle prestazioni in natura, quali spese di vitto,
+alloggio e di lavanderia.
 Art. 57
 Altre cariche pubbliche e attività accessorie
 1
@@ -709,6 +706,10 @@ impiego totale presso il Cantone di al massimo il 40 per cento. *
 Se un collaboratore con un volume di impiego superiore viene nominato in una di
 queste autorità, il volume di impiego deve essere ridotto di conseguenza. Se per motivi aziendali ciò non è possibile, il rapporto di lavoro deve essere disdetto entro sei
 mesi dalla nomina.
+
+14
+
+170.400
 Art. 59
 Ufficio specializzato e di consulenza
 1
@@ -717,9 +718,6 @@ nell'attuazione della politica del personale e nell'applicazione unitaria del di
 personale.
 2
 L'Ufficio del personale collabora direttamente con tutti i rami dell'Amministrazione. Esso prepara i contratti, le disposizioni e le decisioni in materia di diritto del personale, qualora il Governo non disponga altrimenti. Esso esamina la conformità delle decisioni previste agli atti normativi sul personale e alla prassi e può emanare direttive specifiche nell'ambito della sua sfera di attività.
-14
-
-170.400
 Art. 60
 
 Elaborazione dei dati
@@ -736,9 +734,9 @@ Art. 60a *
 
 2. Dossier centrali del personale, gestione elettronica dei dati, accesso ai dati
 1
-L'Ufficio del personale tiene dossier centrali del personale e gestisce sistemi elettronici di informazione concernente il personale che servono a un'evasione uniforme, adeguata e completa degli affari del settore risorse umane.
+L'Ufficio del personale tiene dossier centrali del personale e gestisce sistemi elet tronici di informazione concernente il personale che servono a un'evasione uniforme, adeguata e completa degli affari del settore risorse umane.
 2
-Nel quadro di una procedura di richiamo, ai collaboratori possono essere resi accessibili i dati personali che li concernono. Ai superiori può essere concesso l'accesso agli stessi dati.
+Nel quadro di una procedura di richiamo, ai collaboratori possono essere resi accessibili i dati personali che li concernono. Ai superiori può essere concesso l'acces so agli stessi dati.
 3
 Il Governo emana disposizioni per:
 a)
@@ -759,6 +757,10 @@ La Commissione del personale funge da interlocutrice e organo consultivo del Gov
 Ad essa vengono sottoposti importanti affari del personale, quali modifiche della
 legge sul personale e dell'ordinanza sul personale, nonché la determinazione
 dell'indennità di rincaro.
+
+15
+
+170.400
 Art. 62
 2. Composizione e nomina
 1
@@ -774,9 +776,6 @@ dei seggi, il Governo decide in via definitiva.
 Le associazioni del personale possono essere invitate a partecipare alle sedute in
 qualità di osservatrici.
 
-15
-
-170.400
 6. Competenze, protezione giuridica e procedura
 6.1. COMPETENZE
 Art. 63
@@ -784,7 +783,7 @@ Competenze in materia di assunzione e di disdetta
 1
 Fatte salve altre disposizioni sono competenti per le assunzioni e le disdette:
 a)
-il Governo per i capi servizio, i loro supplenti e i segretari di concetto;
+il Governo per i capi servizio, i loro supplenti e i segretari generali;
 b)
 i Dipartimenti e la Cancelleria dello Stato per gli altri collaboratori a partire
 dalla classe di stipendio 16;
@@ -808,7 +807,11 @@ di conciliazione *
 1
 Gli istituti cantonali autonomi, nonché il Tribunale cantonale e il Tribunale amministrativo hanno le stesse competenze del Governo. Fanno eccezione le disposizioni
 dell'articolo 20, dell'articolo 29 capoverso 2, dell'articolo 35 capoverso 4, dell'articolo 36 capoverso 2, dell'articolo 37 capoverso 2 e dell'articolo 73 capoverso 2. *
+16
+
+170.400
 2
+
 Gli istituti cantonali autonomi, nonché il Tribunale cantonale e il Tribunale amministrativo stabiliscono le autorità competenti. Sono fatte salve disposizioni particolari contenute nelle leggi sull'organizzazione. *
 3
 Su richiesta l'Ufficio del personale prepara dietro indennizzo i contratti, le disposizioni e le decisioni in materia di diritto del personale degli istituti cantonali autonomi, nonché dei tribunali e delle autorità di conciliazione ai sensi dell'articolo 59 capoverso 2. *
@@ -818,9 +821,6 @@ l'istituto o il Tribunale e l'Ufficio del personale non giungono ad un accordo, 
 in via definitiva: *
 a)
 il Governo per gli istituti cantonali autonomi;
-16
-
-170.400
 b) * la Commissione designata dal Gran Consiglio per il Tribunale cantonale e il
 Tribunale amministrativo.
 5
@@ -849,8 +849,12 @@ Le decisioni delle istituzioni cantonali indipendenti in materia di diritto del 
 5bis
 Le decisioni dei Tribunali regionali in materia di diritto del personale possono essere impugnate dinanzi al Tribunale cantonale. *
 6
-Le decisioni del Tribunale cantonale in materia di diritto del personale che riguardano i propri collaboratori possono essere impugnate dinanzi al Tribunale amministrativo e le decisioni del Tribunale amministrativo in materia di diritto del personale
+Le decisioni del Tribunale cantonale in materia di diritto del personale che riguar dano i propri collaboratori possono essere impugnate dinanzi al Tribunale amministrativo e le decisioni del Tribunale amministrativo in materia di diritto del personale
 che riguardano i propri collaboratori dinanzi al Tribunale cantonale. *
+
+17
+
+170.400
 Art. 67
 Decisioni giudiziarie
 1
@@ -862,9 +866,6 @@ Procedura in caso di decisione immediata
 Se nell'interesse pubblico è necessaria una decisione immediata, essa può essere
 presa provvisoriamente. La concessione del diritto di essere sentito deve essere recuperata il più presto possibile.
 
-17
-
-170.400
 7. Diritti e doveri dei collaboratori a titolo accessorio
 Art. 69
 Campo d'applicazione
@@ -919,6 +920,9 @@ Franchi
 
 160
 
+18
+
+170.400
 2
 
 In casi motivati il Governo può aumentare le indennità di cui al capoverso 1 fino al
@@ -929,15 +933,9 @@ Il Governo può adeguare periodicamente al rincaro questi importi.
 
 8. Disposizioni finali
 Art. 71
-1)
-
-18
 
 Modifica del diritto previgente1)
 
-Le modifiche del diritto previgente non vengono indicate.
-
-170.400
 Art. 72
 Disposizioni transitorie
 1
@@ -950,20 +948,27 @@ I collaboratori che sono stati nominati in un'autorità prima dell'entrata in vi
 della presente legge, il cui mandato non è compatibile con l'assunzione presso il
 Cantone secondo l'articolo 58, possono esercitare il mandato fino allo scadere del
 periodo di carica.
+Art. 72a *
+Disposizione transitoria dell'articolo 15 capoverso 3
+1
+I collaboratori che il 1° gennaio 2022 hanno già compiuto 60 anni possono chiedere un pensionamento anticipato a partire dal 63° anno d'età secondo il Regolamento
+sul pensionamento anticipato del 19 marzo 2013 (stato 1° aprile 2013).
 Art. 73
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo 2).
 2
-Il Governo stabilisce l'entrata in vigore2) della presente legge.
+Il Governo stabilisce l'entrata in vigore3) della presente legge.
 3
 L'articolo 65 capoverso 5 entra in vigore soltanto se viene approvata la revisione
-parziale dell'articolo 50 della Costituzione cantonale 3).
+parziale dell'articolo 50 della Costituzione cantonale 4).
 
 1)
 2)
 3)
+4)
 
+Le modifiche del diritto previgente non vengono indicate.
 Il termine di referendum è scaduto inutilizzato il 27 dic. 2006
 Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006
 La revisione parziale è stata accettata dal Popolo il 24 sett. 2006
@@ -1290,6 +1295,8 @@ Decisione
 31.08.2016
 31.08.2016
 31.08.2016
+26.08.2021
+26.08.2021
 
 Entrata in vigore
 01.01.2017
@@ -1297,6 +1304,8 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
 
 Elemento
 Art. 66 cpv. 5
@@ -1304,6 +1313,8 @@ Art. 66 cpv. 5bis
 Art. 66 cpv. 6
 Art. 67 cpv. 1
 Art. 72 cpv. 2
+Art. 15 cpv. 3
+Art. 72a
 
 Cambiamento
 modifica
@@ -1311,6 +1322,8 @@ modifica
 modifica
 modifica
 modifica
+modifica
+introduzione
 
 Rimando AGS
 2016-031
@@ -1318,6 +1331,8 @@ Rimando AGS
 2016-031
 2016-031
 2016-031
+2021-045
+2021-045
 
 21
 
@@ -1330,6 +1345,7 @@ Art. 3 cpv. 1
 Art. 3 cpv. 2, b)
 Art. 3 cpv. 4
 Art. 4 cpv. 2
+Art. 15 cpv. 3
 Art. 15 cpv. 3
 Art. 18 cpv. 2
 Art. 18 cpv. 4
@@ -1385,7 +1401,6 @@ Art. 66 cpv. 4, a)
 Art. 66 cpv. 4, b)
 Art. 66 cpv. 4, c)
 Art. 66 cpv. 5
-Art. 66 cpv. 5bis
 
 22
 
@@ -1396,6 +1411,7 @@ Decisione
 20.10.2015
 17.10.2006
 31.08.2016
+26.08.2021
 09.12.2008
 09.12.2008
 31.08.2016
@@ -1450,7 +1466,6 @@ Decisione
 31.08.2016
 31.08.2016
 31.08.2016
-20.10.2015
 
 Entrata in vigore
 01.01.2007
@@ -1459,6 +1474,7 @@ Entrata in vigore
 01.01.2017
 01.05.2007
 01.01.2017
+01.01.2022
 01.04.2009
 01.04.2009
 01.01.2017
@@ -1513,7 +1529,6 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
 
 Cambiamento
 prima versione
@@ -1524,6 +1539,7 @@ abrogazione
 modifica
 modifica
 modifica
+modifica
 modifica titolo
 modifica
 modifica
@@ -1558,12 +1574,6 @@ introduzione
 introduzione
 modifica
 introduzione
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-modifica
 modifica
 modifica titolo
 modifica
@@ -1571,18 +1581,24 @@ modifica
 modifica
 modifica
 modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 abrogazione
 abrogazione
 abrogazione
 modifica
-introduzione
 
 Rimando AGS
 2016-001
 2016-001
 2016-001
 2016-031
+2021-045
 2016-031
 2016-031
 2016-031
@@ -1632,22 +1648,25 @@ Rimando AGS
 2016-031
 2016-031
 2016-031
-2016-001
 
 170.400
 Elemento
+Art. 66 cpv. 5bis
 Art. 66 cpv. 5bis
 Art. 66 cpv. 6
 Art. 66 cpv. 6
 Art. 67 cpv. 1
 Art. 72 cpv. 2
+Art. 72a
 
 Decisione
+20.10.2015
 31.08.2016
 20.10.2015
 31.08.2016
 31.08.2016
 31.08.2016
+26.08.2021
 
 Entrata in vigore
 01.01.2017
@@ -1655,19 +1674,25 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2022
 
 Cambiamento
+introduzione
 modifica
 modifica
 modifica
 modifica
 modifica
+introduzione
 
 Rimando AGS
+2016-001
 2016-031
 2016-001
 2016-031
 2016-031
 2016-031
+2021-045
 
 23
