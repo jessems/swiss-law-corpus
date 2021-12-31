@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1999-344-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-344-20220101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Organisationsverordnung <br>für das Eidgenössische Departement <br>für Wirtschaft, Bildung und Forschung
 
-(OV–WBF)**[^1]**
+(OV–WBF)[^1]
 
-vom 14. Juni 1999 (Stand am 1. Januar 2021)
+vom 14. Juni 1999 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -66,11 +66,11 @@ Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt fo
 - c. Ihm obliegen die Informationsbeschaffung, die Informationsplanung und die Kommunikation.
 - d.[^5] Es steuert Personal, Finanzen, Logistik, Informatik und Übersetzungswesen auf Departementsstufe und betreibt ein SAP-Dienstleistungszentrum.
 - e. Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf Departementsstufe.
-- f.[^6] Es nimmt innerhalb des Departements die Eignerinteressen gegenüber dem ETH-Bereich (Art. 15*a–c*), der Schweizerischen Agentur für Innovationsförderung (Innosuisse, Art. 15*d*), dem Eidgenössischen Hochschulinstitut für Berufsbildung (Art. 15*e*), der Schweizerischen Exportrisikoversicherung (Art. 15*f*), der SIFEM AG (Swiss Investment Fund for Emerging Markets, Art. 15*i*) und der Identitas AG (Aktiengesellschaft zur Führung der Tierverkehrsdatenbank) wahr. Das Departement regelt die Zusammenarbeit der dafür im Generalsekretariat bestimmten Stelle mit den Fachämtern.
+- f.[^6] Es nimmt innerhalb des Departements die Eignerinteressen wahr gegenüber dem ETH-Bereich (Art. 15*a*–*c*), der Schweizerischen Agentur für Innovationsförderung (Innosuisse, Art. 15*d*), dem Eidgenössische Hochschule für Berufsbildung[^7] (Art. 15*e*), der Schweizerischen Exportrisikoversicherung (Art. 15*f*), der SIFEM AG (Swiss Investment Fund for Emerging Markets, Art. 15*i*) sowie, im Einvernehmen mit dem Generalsekretariat des Eidgenössischen Departements des Innern, der Identitas AG (Art. 7*a* des Tierseuchengesetzes vom 1. Juli 1966[^8]). Das Departement regelt die Zusammenarbeit der dafür im Generalsekretariat bestimmten Stelle mit den Fachämtern.
 
-<sup>2</sup> Dem Generalsekretariat unterstellt ist das Büro für Konsumentenfragen (Art. 12).[^7]
+<sup>2</sup> Dem Generalsekretariat unterstellt ist das Büro für Konsumentenfragen (Art. 12).[^9]
 
-<sup>2bis</sup> Dem Generalsekretariat unterstellt ist zudem der Informatik-Leistungserbringer ISCeco. Er integriert und betreibt die Fachanwendungen der Verwaltungseinheiten des Departements.[^8]
+<sup>2bis</sup> Dem Generalsekretariat unterstellt ist zudem der Informatik-Leistungserbringer ISCeco. Er integriert und betreibt die Fachanwendungen der Verwaltungseinheiten des Departements.[^10]
 
 <sup>3</sup> Dem Generalsekretariat administrativ zugewiesen ist die Preisüberwachung (Art. 11).
 
@@ -94,22 +94,22 @@ Das SECO verfolgt insbesondere folgende Ziele:
 - h. Es gestaltet das öffentliche Arbeitnehmerschutzrecht sowie die Rahmenbedingungen im Bereich des kollektiven Arbeitsrechts mit.
 - i. Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes Ersatzeinkommen für Arbeitslose.
 - j. Es unterstützt die Sozialpartnerschaft.
-- k. ...[^9]
-- l.[^10] Es erleichtert die Verabschiedung und die Umsetzung von Massnahmen zur Reduktion der administrativen Belastung und der Regulierungskosten der kleinen und mittleren Unternehmen (KMU) und zur Sicherstellung einer kohärenten KMU-Politik des Bundes.
+- k. …[^11]
+- l.[^12] Es erleichtert die Verabschiedung und die Umsetzung von Massnahmen zur Reduktion der administrativen Belastung und der Regulierungskosten der kleinen und mittleren Unternehmen (KMU) und zur Sicherstellung einer kohärenten KMU-Politik des Bundes.
 
-<sup>2bis</sup> Das SECO gibt periodische Publikationen über die allgemeine Wirtschaftspolitik und die Konjunkturtendenzen heraus.[^11]
+<sup>2bis</sup> Das SECO gibt periodische Publikationen über die allgemeine Wirtschaftspolitik und die Konjunkturtendenzen heraus.[^13]
 
-<sup>2ter</sup> Das SECO ist die Fachstelle für die Regulierungsfolgenabschätzung (RFA). Es stellt die methodischen Grundlagen der RFA zur Verfügung und berät und unterstützt die anderen Verwaltungseinheiten bei der Durchführung von RFA.[^12]
+<sup>2ter</sup> Das SECO ist die Fachstelle für die Regulierungsfolgenabschätzung (RFA). Es stellt die methodischen Grundlagen der RFA zur Verfügung und berät und unterstützt die anderen Verwaltungseinheiten bei der Durchführung von RFA.[^14]
 
-<sup>3</sup> Im Bereich der Entwicklungs- und Ostzusammenarbeit sind die Aufgaben und Zuständigkeiten des SECO in besonderen Erlassen[^13] festgelegt.
+<sup>3</sup> Im Bereich der Entwicklungs- und Ostzusammenarbeit sind die Aufgaben und Zuständigkeiten des SECO in besonderen Erlassen[^15] festgelegt.
 
 <sup>4</sup> Das SECO ist zuständig für die wirtschaftspolitische Gesetzgebung; vorbehalten bleiben die arbeitsmarktlichen Aufgaben des Eidgenössischen Justiz- und Polizeidepartements (EJPD) im Ausländer- und Flüchtlingswesen und die privatrechtliche Gesetzgebung.
 
-<sup>5</sup> Das SECO ist im Bereich der Arbeitslosenversicherung zur Beschwerde an das Bundesgericht berechtigt.[^14]
+<sup>5</sup> Das SECO ist im Bereich der Arbeitslosenversicherung zur Beschwerde an das Bundesgericht berechtigt.[^16]
 
-<sup>6</sup> Dem SECO unterstellt ist die Schweizerische Akkreditierungsstelle (SAS). Sie akkreditiert private und öffentliche Prüf- und Konformitätsbewertungsstellen in der Schweiz nach international anerkannten Anforderungen.[^15]
+<sup>6</sup> Dem SECO unterstellt ist die Schweizerische Akkreditierungsstelle (SAS). Sie akkreditiert private und öffentliche Prüf- und Konformitätsbewertungsstellen in der Schweiz nach international anerkannten Anforderungen.[^17]
 
-###### Art. 6[^16] Staatssekretariat für Bildung, Forschung und Innovation
+###### Art. 6[^18] Staatssekretariat für Bildung, Forschung und Innovation
 
 <sup>1</sup> Das Staatsekretariat für Bildung, Forschung und Innovation (SBFI) ist das Kompetenzzentrum des Bundes für national und international ausgerichtete Fragen der Bildungs-, Forschungs- und Innovationspolitik. Es sorgt für einen Bildungs-, Forschungs- und Innovationsraum Schweiz von hoher Qualität.
 
@@ -133,24 +133,24 @@ Das SBFI verfolgt insbesondere folgende Ziele:
 
 ###### Art. 7 Bundesamt für Landwirtschaft
 
-<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) ist das Kompetenzzentrum des Bundes für den Agrarsektor und für das bäuerliche Boden- und Pachtrecht.[^17]
+<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) ist das Kompetenzzentrum des Bundes für den Agrarsektor und für das bäuerliche Boden- und Pachtrecht.[^19]
 
 <sup>2</sup>
 
 Das BLW verfolgt insbesondere folgende Ziele:
 
 - a. Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung der natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur dezentralen Besiedlung des Landes.
-- b.[^18] Es schafft und sichert günstige Rahmenbedingungen für die Produktion und den Absatz landwirtschaftlicher Erzeugnisse im In- und Ausland, für ökologische Leistungen der Landwirtschaft mittels einer umweltverträglichen Bewirtschaftung, für eine sozialverträgliche Entwicklung der Landwirtschaft sowie für ein bäuerliches Grundeigentum.
+- b.[^20] Es schafft und sichert günstige Rahmenbedingungen für die Produktion und den Absatz landwirtschaftlicher Erzeugnisse im In- und Ausland, für ökologische Leistungen der Landwirtschaft mittels einer umweltverträglichen Bewirtschaftung, für eine sozialverträgliche Entwicklung der Landwirtschaft sowie für ein bäuerliches Grundeigentum.
 
-<sup>3</sup> Dem BLW ist Agroscope unterstellt. Agroscope ist das Kompetenzzentrum des Bundes im Bereich der Forschung für die Land- und Ernährungswirtschaft. Sie unterstützt die Landwirtschaft im Bestreben, qualitativ hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben sind in den Artikeln 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998[^19] und in der Verordnung vom 23. Mai 2012[^20] über die landwirtschaftliche Forschung geregelt.[^21]
+<sup>3</sup> Dem BLW ist Agroscope unterstellt. Agroscope ist das Kompetenzzentrum des Bundes im Bereich der Forschung für die Land- und Ernährungswirtschaft. Sie unterstützt die Landwirtschaft im Bestreben, qualitativ hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben sind in den Artikeln 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998[^21] und in der Verordnung vom 23. Mai 2012[^22] über die landwirtschaftliche Forschung geregelt.[^23]
 
-<sup>4</sup> ...[^22]
+<sup>4</sup> …[^24]
 
 <sup>5</sup> Das BLW führt das Sekretariat des nationalen Komitees der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO-Komitee).
 
-<sup>6</sup> Im Bereich des geistigen Eigentums nimmt das BLW die Aufgaben nach dem Sortenschutzgesetz vom 20. März 1975[^23] wahr.
+<sup>6</sup> Im Bereich des geistigen Eigentums nimmt das BLW die Aufgaben nach dem Sortenschutzgesetz vom 20. März 1975[^25] wahr.
 
-###### Art. 8[^24]
+###### Art. 8[^26]
 
 ###### Art. 9 Bundesamt für wirtschaftliche Landesversorgung
 
@@ -164,11 +164,11 @@ Das BWL verfolgt in Zusammenarbeit mit der Wirtschaft insbesondere folgende Ziel
 - b. Es sorgt bei Störungen der Versorgung mit lebenswichtigen Gütern und Dienstleistungen zusammen mit der Wirtschaft dafür, dass Importe, Vorräte, Konsum, Dienstleistungen und Logistik durch angemessene Bewirtschaftungsmassnahmen optimal aufeinander abgestimmt werden.
 - c. Es strebt bei der Versorgungssicherung eine internationale Zusammenarbeit und Solidarität an.
 
-<sup>3</sup> Die Organisation der wirtschaftlichen Landesversorgung wird durch besondere Erlasse geregelt[^25].
+<sup>3</sup> Die Organisation der wirtschaftlichen Landesversorgung wird durch besondere Erlasse geregelt[^27].
 
 ###### Art. 10 Bundesamt für Wohnungswesen
 
-<sup>1</sup> Das Bundesamt für Wohnungswesen (BWO) ist das Kompetenzzentrum des Bundes im Bereich der Wohnungspolitik; es ist für Massnahmen der Wohnbau- und Eigentumsförderung zuständig und erfüllt mietrechtliche Aufgaben gestützt auf Artikel 109 der Bundesverfassung[^26].[^27]
+<sup>1</sup> Das Bundesamt für Wohnungswesen (BWO) ist das Kompetenzzentrum des Bundes im Bereich der Wohnungspolitik; es ist für Massnahmen der Wohnbau- und Eigentumsförderung zuständig und erfüllt mietrechtliche Aufgaben gestützt auf Artikel 109 der Bundesverfassung[^28].[^29]
 
 <sup>2</sup>
 
@@ -179,9 +179,9 @@ Das BWO verfolgt insbesondere folgende Ziele:
 - c. Es sorgt für die Verhinderung missbräuchlicher Forderungen aus dem Mietverhältnis und für den Ausgleich der unterschiedlichen Interessen von Vermietern und Mietern.
 - d. Es fördert paritätische Vertragsbeziehungen zwischen Vermietern und Mietern, namentlich Rahmenmietverträge und deren Allgemeinverbindlicherklärung.
 
-<sup>3</sup> ...[^28]
+<sup>3</sup> …[^30]
 
-###### Art. 10a[^29] Bundesamt für Zivildienst
+###### Art. 10a[^31] Bundesamt für Zivildienst
 
 <sup>1</sup> Das Bundesamt für Zivildienst (ZIVI) ist das Kompetenzzentrum des Bundes für den Zivildienst. Es sorgt für eine rasche Behandlung der Gesuche um Zulassung zum Zivildienst, die effiziente Organisation der Einsätze der zivildienstpflichtigen Personen und die Sicherstellung des volkswirtschaftlichen Nutzens des Zivildienstes.
 
@@ -193,7 +193,7 @@ Das ZIVI nimmt insbesondere folgende Aufgaben wahr:
 - b. Es anerkennt Einsatzbetriebe.
 - c. Es setzt die zivildienstpflichtigen Personen ein.
 
-<sup>3</sup> Die Organisation und die genauen Aufgaben des ZIVI werden durch das Zivildienstgesetz vom 6. Oktober 1995[^30] und die dazugehörigen Verordnungen geregelt.
+<sup>3</sup> Die Organisation und die genauen Aufgaben des ZIVI werden durch das Zivildienstgesetz vom 6. Oktober 1995[^32] und die dazugehörigen Verordnungen geregelt.
 
 ## 3. Abschnitt: Weitere Verwaltungseinheiten der zentralen Bundesverwaltung
 
@@ -203,23 +203,23 @@ Das ZIVI nimmt insbesondere folgende Aufgaben wahr:
 
 <sup>2</sup> Ziele der Preisüberwachungen sind die Verhinderung und Beseitigung von missbräuchlichen Preisen sowie die Schaffung von Transparenz.
 
-<sup>3</sup> Organisation und Aufgaben der Preisüberwachung werden durch besondere Erlasse[^31] geregelt.
+<sup>3</sup> Organisation und Aufgaben der Preisüberwachung werden durch besondere Erlasse[^33] geregelt.
 
 ###### Art. 12 Das Büro für Konsumentenfragen
 
 <sup>1</sup> Das Büro für Konsumentenfragen ist das Kompetenzzentrum des Bundes für die Belange der Konsumentinnen und Konsumenten im Rahmen der allgemeinen Wirtschaftspolitik.
 
-<sup>2</sup> Organisation und Aufgaben des Büros für Konsumentenfragen werden durch besondere Erlasse[^32] geregelt.
+<sup>2</sup> Organisation und Aufgaben des Büros für Konsumentenfragen werden durch besondere Erlasse[^34] geregelt.
 
-###### Art. 13[^33]
+###### Art. 13[^35]
 
-###### Art. 14[^34]
+###### Art. 14[^36]
 
 # 3. Kapitel: Einheiten der dezentralen Bundesverwaltung
 
 ###### Art. 15 Die Wettbewerbskommission
 
-<sup>1</sup> Die Wettbewerbskommission (WEKO) und ihr Sekretariat sind das Kompetenzzentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes[^35].
+<sup>1</sup> Die Wettbewerbskommission (WEKO) und ihr Sekretariat sind das Kompetenzzentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes[^37].
 
 <sup>2</sup>
 
@@ -228,58 +228,58 @@ Die WEKO verfolgt insbesondere folgende Ziele:
 - a. Sie fördert den Wettbewerb im Interesse einer freiheitlichen marktwirtschaftlichen Ordnung.
 - b. Sie fördert den diskriminierungsfreien Zugang zum Binnenmarkt Schweiz.
 
-<sup>2bis</sup> ...[^36]
+<sup>2bis</sup> …[^38]
 
-<sup>3</sup> Organisation und Aufgaben der WEKO werden durch besondere Erlasse[^37] geregelt.
+<sup>3</sup> Organisation und Aufgaben der WEKO werden durch besondere Erlasse[^39] geregelt.
 
-###### Art. 15a[^38] ETH-Bereich
+###### Art. 15a[^40] ETH-Bereich
 
 <sup>1</sup> Der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) wirkt bei der Vorbereitung und Umsetzung der Hochschul-, Forschungs- und Technologiepolitik des Bundes mit.
 
-<sup>2</sup> Aufgaben und Organisation des ETH-Bereichs sind im ETH-Gesetz vom 4. Oktober 1991[^39] und in der Verordnung ETH-Bereich vom 19. November 2003[^40] geregelt.
+<sup>2</sup> Aufgaben und Organisation des ETH-Bereichs sind im ETH-Gesetz vom 4. Oktober 1991[^41] und in der Verordnung ETH-Bereich vom 19. November 2003[^42] geregelt.
 
-###### Art. 15b[^41] Eidgenössische Technische Hochschule Zürich und<br>Eidgenössische Technische Hochschule Lausanne
+###### Art. 15b[^43] Eidgenössische Technische Hochschule Zürich und <br>Eidgenössische Technische Hochschule Lausanne
 
-Aufgaben und Organisation der Eidgenössischen Technischen Hochschule Zürich (ETHZ) und der Eidgenössischen Technischen Hochschule Lausanne (ETHL) sind im ETH-Gesetz vom 4. Oktober 1991[^42] und in gestützt darauf erlassenen Verordnungen des Bundesrates und des ETH-Rates geregelt.
+Aufgaben und Organisation der Eidgenössischen Technischen Hochschule Zürich (ETHZ) und der Eidgenössischen Technischen Hochschule Lausanne (ETHL) sind im ETH-Gesetz vom 4. Oktober 1991[^44] und in gestützt darauf erlassenen Verordnungen des Bundesrates und des ETH-Rates geregelt.
 
-###### Art. 15c[^43] Forschungsanstalten des ETH-Bereichs
+###### Art. 15c[^45] Forschungsanstalten des ETH-Bereichs
 
-Aufgaben und Organisation der folgenden vier Forschungsanstalten des ETH-Bereichs sind im ETH-Gesetz vom 4. Oktober 1991[^44] und in gestützt darauf erlassenen Verordnungen des Bundesrates und des ETH-Rates geregelt:
+Aufgaben und Organisation der folgenden vier Forschungsanstalten des ETH-Bereichs sind im ETH-Gesetz vom 4. Oktober 1991[^46] und in gestützt darauf erlassenen Verordnungen des Bundesrates und des ETH-Rates geregelt:
 
 - a. Paul-Scherrer-Institut (PSI);
 - b. Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL);
 - c. Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA);
 - d. Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG).
 
-###### Art. 15d[^45] Schweizerische Agentur für Innovationsförderung
+###### Art. 15d[^47] Schweizerische Agentur für Innovationsförderung
 
-<sup>1</sup> Die Innosuisse ist das Förderorgan des Bundes für die wissenschaftsbasierte Inno-vation in allen Disziplinen, die an Hochschulforschungsstätten nach Artikel 4 Buch-stabe c des Bundesgesetzes vom 14. Dezember 2012[^46] über die Förderung der Forschung und der Innovation (FIFG) vertreten sind.
+<sup>1</sup> Die Innosuisse ist das Förderorgan des Bundes für die wissenschaftsbasierte Inno-vation in allen Disziplinen, die an Hochschulforschungsstätten nach Artikel 4 Buch-stabe c des Bundesgesetzes vom 14. Dezember 2012[^48] über die Förderung der Forschung und der Innovation (FIFG) vertreten sind.
 
-<sup>2</sup> Organisation und Aufgaben der Innosuisse sind im Innosuisse-Gesetz vom 17. Juni 2016[^47] geregelt.
+<sup>2</sup> Organisation und Aufgaben der Innosuisse sind im Innosuisse-Gesetz vom 17. Juni 2016[^49] geregelt.
 
-###### Art. 15e[^48] Eidgenössische Hochschule für Berufsbildung[^49]
+###### Art. 15e[^50] Eidgenössische Hochschule für Berufsbildung
 
 <sup>1</sup> Die EHB ist das Kompetenzzentrum des Bundes für Lehre und Forschung in der Berufspädagogik, der Berufsbildung und der Berufsentwicklung.
 
-<sup>2</sup> Organisation und Aufgaben der Hochschule werden durch die EHB-Verordnung vom 14. September 2005[^50] geregelt.
+<sup>2</sup> Organisation und Aufgaben der Hochschule werden durch die EHB-Verordnung vom 14. September 2005[^51] geregelt.
 
-###### Art. 15f[^51] Die Schweizerische Exportrisikoversicherung
+###### Art. 15f[^52] Die Schweizerische Exportrisikoversicherung
 
-Organisation und Aufgaben der Schweizerischen Exportrisikoversicherung (SERV) sind im Exportrisikoversicherungsgesetz vom 16. Dezember 2005[^52] geregelt.
+Organisation und Aufgaben der Schweizerischen Exportrisikoversicherung (SERV) sind im Exportrisikoversicherungsgesetz vom 16. Dezember 2005[^53] geregelt.
 
-###### Art. 15g[^53] Schweiz Tourismus
+###### Art. 15g[^54] Schweiz Tourismus
 
-Organisation und Aufgaben von Schweiz Tourismus (ST) sind im Bundesgesetz vom 21. Dezember 1955[^54] über Schweiz Tourismus geregelt.
+Organisation und Aufgaben von Schweiz Tourismus (ST) sind im Bundesgesetz vom 21. Dezember 1955[^55] über Schweiz Tourismus geregelt.
 
-###### Art. 15h[^55] Schweizerische Gesellschaft für Hotelkredit
+###### Art. 15h[^56] Schweizerische Gesellschaft für Hotelkredit
 
-Organisation und Aufgaben der Schweizerischen Gesellschaft für Hotelkredit (SGH) sind im Bundesgesetz vom 20. Juni 2003[^56] über die Förderung der Beherbergungswirtschaft geregelt.
+Organisation und Aufgaben der Schweizerischen Gesellschaft für Hotelkredit (SGH) sind im Bundesgesetz vom 20. Juni 2003[^57] über die Förderung der Beherbergungswirtschaft geregelt.
 
-###### Art. 15i[^57] SIFEM AG
+###### Art. 15i[^58] SIFEM AG
 
 <sup>1</sup> Die SIFEM AG ist eine Aktiengesellschaft des Bundes unter privatem Recht. Als Entwicklungsfinanzierungsgesellschaft investiert sie in lokale oder regionale Fonds zugunsten von KMU in Entwicklungs- und Schwellenländern.
 
-<sup>2</sup> Aufgaben und Organisation der SIFEM AG sind in der Verordnung vom 12. Dezember 1977[^58] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe geregelt.
+<sup>2</sup> Aufgaben und Organisation der SIFEM AG sind in der Verordnung vom 12. Dezember 1977[^59] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe geregelt.
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -293,10 +293,10 @@ Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
 
 Es werden aufgehoben:
 
-- a. der Bundesratsbeschluss vom 15. Januar 1946[^59] über die Organisation des Bundesamtes für Industrie, Gewerbe und Arbeit;
-- b. die Verordnung vom 1. Juli 1992[^60] über das Institut für Viruskrankheiten und Immunprophylaxe.
+- a. der Bundesratsbeschluss vom 15. Januar 1946[^60] über die Organisation des Bundesamtes für Industrie, Gewerbe und Arbeit;
+- b. die Verordnung vom 1. Juli 1992[^61] über das Institut für Viruskrankheiten und Immunprophylaxe.
 
-<sup>2–4</sup> ...[^61]
+<sup>2–4</sup> …[^62]
 
 ###### Art. 18 Inkrafttreten
 
@@ -307,59 +307,60 @@ Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 [^3]: SR 172.010.1
 [^4]: Fassung gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
 [^5]: Fassung gemäss Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^6]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631). Fassung gemäss Anhang Ziff. 2 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
-[^7]: Fassung gemäss Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4573).
-[^8]: Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^9]: Eingefügt durch Ziff. III 3 der V vom 10. März 2006 (AS 2006 1089). Aufgehoben durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
-[^10]: Eingefügt durch Art. 15 der V vom 8. Dez. 2006 über die Koordination der Politik des Bundes zugunsten der kleinen und mittleren Unternehmen (AS 2007 73). Fassung gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-[^11]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 7).
-[^12]: Eingefügt durch Ziff. I der V vom 6. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2019 4733).
-[^13]: V vom 12. Dez. 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe (SR 974.01). V vom 19. Dez. 2018 über die Zusammenarbeit mit den Staaten Osteuropas (SR 974.11). V vom 14. Aug. 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern (SR 172.018).
-[^14]: Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^15]: Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^16]: Fassung gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-[^17]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5391).
-[^18]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5391).
-[^19]: SR 910.1
-[^20]: SR 915.7
-[^21]: Fassung gemäss Art. 14 Abs. 2 der V vom 23. Mai 2012 über die landwirtschaftliche Forschung, in Kraft seit 1. Jan. 2013 (AS 2012 3431).
-[^22]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
-[^23]: SR 232.16
-[^24]: Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
-[^25]: Landesversorgungsgesetz vom 17. Juni 2016 (SR 531). V vom 10. Mai 2017 über die wirtschaftliche Landesversorgung (SR 531.11).
-[^26]: SR 101
-[^27]: Fassung gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-[^28]: Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
-[^29]: Eingefügt durch Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4573).
-[^30]: SR 824.0
-[^31]: Preisüberwachungsgesetz vom 20. Dez. 1985 (SR 942.20).
-[^32]: Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
-[^33]: Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
-[^34]: Aufgehoben durch Ziff. I der V vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4573).
-[^35]: Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02). Kartellgesetz vom 6. Okt. 1995 (SR 251).
-[^36]: Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 1067). Aufgehoben durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
-[^37]: Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02). Kartellgesetz vom 6. Okt. 1995 (SR 251). Luftfahrtgesetz vom 21. Dez. 1948 (SR 748.0).
-[^38]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-[^39]: SR 414.110
-[^40]: SR 414.110.3
-[^41]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-[^42]: SR 414.110
+[^6]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631). Fassung gemäss Anhang 3 Ziff. II 2 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. August 2021 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^8]: SR 916.40
+[^9]: Fassung gemäss Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4573).
+[^10]: Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^11]: Eingefügt durch Ziff. III 3 der V vom 10. März 2006 (AS 2006 1089). Aufgehoben durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
+[^12]: Eingefügt durch Art. 15 der V vom 8. Dez. 2006 über die Koordination der Politik des Bundes zugunsten der kleinen und mittleren Unternehmen (AS 2007 73). Fassung gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+[^13]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Febr. 2015 (AS 2015 7).
+[^14]: Eingefügt durch Ziff. I der V vom 6. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2019 4733).
+[^15]: V vom 12. Dez. 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe (SR 974.01). V vom 19. Dez. 2018 über die Zusammenarbeit mit den Staaten Osteuropas (SR 974.11). V vom 14. Aug. 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern (SR 172.018).
+[^16]: Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^17]: Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^18]: Fassung gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+[^19]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5391).
+[^20]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5391).
+[^21]: SR 910.1
+[^22]: SR 915.7
+[^23]: Fassung gemäss Art. 14 Abs. 2 der V vom 23. Mai 2012 über die landwirtschaftliche Forschung, in Kraft seit 1. Jan. 2013 (AS 2012 3431).
+[^24]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
+[^25]: SR 232.16
+[^26]: Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+[^27]: Landesversorgungsgesetz vom 17. Juni 2016 (SR 531). V vom 10. Mai 2017 über die wirtschaftliche Landesversorgung (SR 531.11).
+[^28]: SR 101
+[^29]: Fassung gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+[^30]: Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+[^31]: Eingefügt durch Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4573).
+[^32]: SR 824.0
+[^33]: Preisüberwachungsgesetz vom 20. Dez. 1985 (SR 942.20).
+[^34]: Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
+[^35]: Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+[^36]: Aufgehoben durch Ziff. I der V vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4573).
+[^37]: Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02). Kartellgesetz vom 6. Okt. 1995 (SR 251).
+[^38]: Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 1067). Aufgehoben durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
+[^39]: Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02). Kartellgesetz vom 6. Okt. 1995 (SR 251). Luftfahrtgesetz vom 21. Dez. 1948 (SR 748.0).
+[^40]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+[^41]: SR 414.110
+[^42]: SR 414.110.3
 [^43]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
 [^44]: SR 414.110
-[^45]: Ursprünglich 15a. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010 (AS 2010 3175). Fassung gemäss Anhang Ziff. 2 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
-[^46]: SR 420.1
-[^47]: SR 420.2
-[^48]: Ursprünglich 15a, dann 15b. Eingefügt durch Anhang Ziff. 1 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit 1. Jan. 2007 (AS 2005 4607).
-[^49]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. August 2021 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^50]: [AS 2005 4607; 2009 5933; 2016 575; AS 2021 405 Art. 5 Abs. 1]. Siehe heute die EHB-Verordnung vom 18. Juni 2021 (SR 412.106.1).
-[^51]: Ursprünglich 15b, dann 15c. Eingefügt durch Art. 30 Ziff. 1 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (AS 2006 4403).
-[^52]: SR 946.10
-[^53]: Urspünglich 15d. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^54]: SR 935.21
-[^55]: Urspünglich 15e. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^56]: SR 935.12
-[^57]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-[^58]: SR 974.01
-[^59]: [BS 1 423; AS 1948 123]
-[^60]: [AS 1992 1506]
-[^61]: Die Änderungen können unter AS 1999 2179 konsultiert werden.
+[^45]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+[^46]: SR 414.110
+[^47]: Ursprünglich 15a. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010 (AS 2010 3175). Fassung gemäss Anhang Ziff. 2 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^48]: SR 420.1
+[^49]: SR 420.2
+[^50]: Ursprünglich 15a, dann 15b. Eingefügt durch Anhang Ziff. 1 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit 1. Jan. 2007 (AS 2005 4607).
+[^51]: [AS 2005 4607; 2009 5933; 2016 575; AS 2021 405 Art. 5 Abs. 1]. Siehe heute die EHB-Verordnung vom 18. Juni 2021 (SR 412.106.1).
+[^52]: Ursprünglich 15b, dann 15c. Eingefügt durch Art. 30 Ziff. 1 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (AS 2006 4403).
+[^53]: SR 946.10
+[^54]: Urspünglich 15d. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^55]: SR 935.21
+[^56]: Urspünglich 15e. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^57]: SR 935.12
+[^58]: Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+[^59]: SR 974.01
+[^60]: [BS 1 423; AS 1948 123]
+[^61]: [AS 1992 1506]
+[^62]: Die Änderungen können unter AS 1999 2179 konsultiert werden.
