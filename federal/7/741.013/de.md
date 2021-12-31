@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Verordnung vom 28. März 2007 über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV)"
 short: "SKV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2007-296-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-296-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Kontrolle des Strassenverkehrs
 
 (Strassenverkehrskontrollverordnung, SKV)
 
-vom 28. März 2007 (Stand am 1. Januar 2020)
+vom 28. März 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -53,13 +53,13 @@ Es werden folgende Abkürzungen verwendet:
 
 <sup>2</sup> Die Polizei wirkt helfend und verkehrserziehend, verhindert Widerhandlungen, verzeigt Fehlbare und erhebt Ordnungsbussen nach dem Ordnungsbussengesetz vom 24. Juni 1970[^9].
 
-###### Art. 4 Zuständigkeit der Eidgenössischen Zollverwaltung [^10]
+###### Art. 4 Zuständigkeit des BAZG[^10]
 
-<sup>1</sup> Die Eidgenössische Zollverwaltung (EZV) ist an den Zollstellen für die verkehrspolizeiliche Kontrolle von Fahrzeugen sowie Fahrzeugführern und -führerinnen, die in die Schweiz einfahren oder die Schweiz verlassen, zuständig. Sie führt die verkehrspolizeilichen Kontrollen zusammen mit der Zollkontrolle von Fahrzeugen sowie ihren Ladungen und Insassen durch.[^11]
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^11] ist an den Zollstellen für die verkehrspolizeiliche Kontrolle von Fahrzeugen sowie Fahrzeugführern und ‑führerinnen, die in die Schweiz einfahren oder die Schweiz verlassen, zuständig. Es führt die verkehrspolizeilichen Kontrollen zusammen mit der Zollkontrolle von Fahrzeugen sowie ihren Ladungen und Insassen durch.[^12]
 
 <sup>2</sup>
 
-Sie kontrolliert insbesondere:[^12]
+Es kontrolliert insbesondere:[^13]
 
 - a. den Führer- und den Fahrzeugausweis sowie die Kontrollschilder;
 - b. den Zustand der Fahrzeugführer und -führerinnen;
@@ -73,22 +73,22 @@ Sie kontrolliert insbesondere:[^12]
 
 <sup>3</sup>
 
-Sie kann anordnen:[^13]
+Es kann anordnen:[^14]
 
 - a. bei der Kontrolle von Fahrzeugen und ihrer Ladung: die gleichen Massnahmen wie die kantonalen Polizeiorgane;
 - b. bei der Kontrolle von Fahrzeugführern und -führerinnen: die Verhinderung der Weiterfahrt (Art. 30).
 
-<sup>4</sup> Stellt die EZV eine Widerhandlung fest, so verhindert sie die Weiterfahrt.[^14]
+<sup>4</sup> Stellt das BAZG eine Widerhandlung fest, so verhindert es die Weiterfahrt.[^15]
 
-<sup>5</sup> Wird den Anordnungen der EZV nicht Folge geleistet oder kann sie eine Widerhandlung nicht im Ordnungsbussenverfahren nach dem Ordnungsbussengesetz vom 18. März 2016[^15] ahnden, so bietet sie die nächstgelegene kantonale Polizei auf.[^16]
+<sup>5</sup> Wird den Anordnungen des BAZG nicht Folge geleistet oder kann es eine Widerhandlung nicht im Ordnungsbussenverfahren nach dem Ordnungsbussengesetz vom 18. März 2016[^16] ahnden, so bietet es die nächstgelegene kantonale Polizei auf.[^17]
 
-<sup>6</sup> Ist die kantonale Polizei nicht erreichbar, so erstellt die EZV die Verzeigungsrapporte und übergibt sie mit den vorhandenen Beweismitteln dem zuständigen Polizeikommando. Dieses leitet das Strafverfahren ein.[^17]
+<sup>6</sup> Ist die kantonale Polizei nicht erreichbar, so erstellt das BAZG die Verzeigungsrapporte und übergibt sie mit den vorhandenen Beweismitteln dem zuständigen Polizeikommando. Dieses leitet das Strafverfahren ein.[^18]
 
-<sup>7</sup> Das ASTRA regelt im Einvernehmen mit der EZV die Einzelheiten der Durchführung verkehrspolizeilicher Kontrollen. Vorbehalten bleiben weitergehende Vereinbarungen der Kantone mit dem Eidgenössischen Finanzdepartement nach Artikel 97 des Zollgesetzes vom 18. März 2005[^18].[^19]
+<sup>7</sup> Das ASTRA regelt im Einvernehmen mit dem BAZG die Einzelheiten der Durchführung verkehrspolizeilicher Kontrollen. Vorbehalten bleiben weitergehende Vereinbarungen der Kantone mit dem Eidgenössischen Finanzdepartement nach Artikel 97 des Zollgesetzes vom 18. März 2005[^19].[^20]
 
 ###### Art. 5 Kontrollen
 
-<sup>1</sup> Die kantonalen Behörden richten die Kontrollen schwerpunktmässig nach sicherheitsrelevantem Fehlverhalten, den Gefahrenstellen und der Unterstützung des Verlagerungsziels nach dem Güterverkehrsverlagerungsgesetz vom 19. Dezember 2008[^20] aus.[^21]
+<sup>1</sup> Die kantonalen Behörden richten die Kontrollen schwerpunktmässig nach sicherheitsrelevantem Fehlverhalten, den Gefahrenstellen und der Unterstützung des Verlagerungsziels nach dem Güterverkehrsverlagerungsgesetz vom 19. Dezember 2008[^21] aus.[^22]
 
 <sup>2</sup> Die Kontrollen erfolgen stichprobenweise, systematisch oder im Rahmen von Grosskontrollen. Sie können kantons- oder staatenübergreifend koordiniert werden.
 
@@ -102,13 +102,13 @@ Auf öffentlichen Strassen ist die Kontrolle von Ausweisen und Bewilligungen jed
 
 Die Polizei kann Motorfahrzeuge und Anhänger zum Wägen auf Waagen und zu umfassenden Kontrollen in Kontrollzentren umleiten.
 
-###### Art. 8[^22]
+###### Art. 8[^23]
 
 ###### Art. 9 Einsatz technischer Hilfsmittel
 
 <sup>1</sup>
 
-Nach Möglichkeit sind bei den Kontrollen technische Hilfsmittel einzusetzen, insbesondere bei der Kontrolle:[^23]
+Nach Möglichkeit sind bei den Kontrollen technische Hilfsmittel einzusetzen, insbesondere bei der Kontrolle:[^24]
 
 - a. der Geschwindigkeit;
 - b. der Beachtung von Lichtsignalen;
@@ -118,20 +118,20 @@ Nach Möglichkeit sind bei den Kontrollen technische Hilfsmittel einzusetzen, in
 - f. der Abmessungen und Gewichte;
 - g. des Ladegutes;
 - h. der Verwendung eines Telefons ohne Freisprecheinrichtung während der Fahrt;
-- i.[^24] der Atemalkoholkonzentration[^25].
+- i.[^25] der Atemalkoholkonzentration[^26].
 
-<sup>1bis</sup> Für technische Hilfsmittel, die Messzwecken dienen, gelten die Messmittelverordnung vom 15. Februar 2006[^26] und die entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.[^27]
+<sup>1bis</sup> Für technische Hilfsmittel, die Messzwecken dienen, gelten die Messmittelverordnung vom 15. Februar 2006[^27] und die entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.[^28]
 
 <sup>2</sup>
 
-Für die Kontrollen mit technischen Hilfsmitteln regelt das ASTRA im Einvernehmen mit dem Eidgenössischen Institut für Metrologie:[^28]
+Für die Kontrollen mit technischen Hilfsmitteln regelt das ASTRA im Einvernehmen mit dem Eidgenössischen Institut für Metrologie:[^29]
 
 - a. die Durchführung und das Verfahren;
 - b. die Anforderungen an die Messsysteme und Messarten sowie die technisch bedingten Sicherheitsabzüge.
 
 <sup>3</sup> Das ASTRA legt die Anforderungen an das Kontroll- und Auswertungspersonal fest.
 
-<sup>4</sup> Zur Erprobung neuer technischer Hilfsmittel kann das ASTRA gestützt auf einen Prüfbericht des Eidgenössischen Instituts für Metrologie eine befristete Betriebsbewilligung erteilen und die technisch bedingten Sicherheitsabzüge festlegen.[^29]
+<sup>4</sup> Zur Erprobung neuer technischer Hilfsmittel kann das ASTRA gestützt auf einen Prüfbericht des Eidgenössischen Instituts für Metrologie eine befristete Betriebsbewilligung erteilen und die technisch bedingten Sicherheitsabzüge festlegen.[^30]
 
 # 2. Kapitel: Kontrolle der Fahrzeugführer und Fahrzeugführerinnen
 
@@ -147,9 +147,9 @@ Für die Kontrollen mit technischen Hilfsmitteln regelt das ASTRA im Einvernehme
 
 <sup>4</sup> Auf weitere Untersuchungen wird verzichtet, wenn die Vortests ein negatives Resultat ergeben und die kontrollierte Person keine Anzeichen von Fahrunfähigkeit aufweist.
 
-<sup>5</sup> Ergibt der Vortest hinsichtlich Alkoholkonsums ein positives Resultat oder hat die Polizei auf den Einsatz eines Vortestgerätes verzichtet, so führt sie eine Atemalkoholprobe[^30] durch.
+<sup>5</sup> Ergibt der Vortest hinsichtlich Alkoholkonsums ein positives Resultat oder hat die Polizei auf den Einsatz eines Vortestgerätes verzichtet, so führt sie eine Atemalkoholprobe[^31] durch.
 
-###### Art. 10a[^31] Atemalkoholprobe
+###### Art. 10a[^32] Atemalkoholprobe
 
 <sup>1</sup>
 
@@ -160,7 +160,7 @@ Die Atemalkoholprobe kann durchgeführt werden mit:
 
 <sup>2</sup> Wird eine Messung mit einem Testgerät durchgeführt, so können bestimmte Werte unterschriftlich anerkannt werden (Art. 11 Abs. 3).
 
-###### Art. 11[^32] Durchführung der Atemalkoholprobe mit einem Testgerät und Anerkennung der Werte
+###### Art. 11[^33] Durchführung der Atemalkoholprobe mit einem Testgerät und Anerkennung der Werte
 
 <sup>1</sup>
 
@@ -176,24 +176,24 @@ Die Atemalkoholprobe mit einem Testgerät darf durchgeführt werden:
 Massgebend ist der tiefere Wert der beiden Messungen. Dieser kann von der betroffenen Person unterschriftlich anerkannt werden, wenn er folgenden Atemalkoholkonzentrationen entspricht:
 
 - a. bei Personen, die ein Motorfahrzeug geführt haben: 0,25 oder mehr, aber weniger als 0,40 mg/l;
-- b. bei Personen, die dem Verbot des Fahrens unter Alkoholeinfluss nach Artikel 2*a* Absatz 1 VRV[^33] unterstehen: 0,05 oder mehr, aber weniger als 0,40 mg/l;
+- b. bei Personen, die dem Verbot des Fahrens unter Alkoholeinfluss nach Artikel 2*a* Absatz 1 VRV[^34] unterstehen: 0,05 oder mehr, aber weniger als 0,40 mg/l;
 - c. bei Personen, die ein motorloses Fahrzeug oder ein Motorfahrrad geführt haben: 0,25 oder mehr, aber weniger als 0,55 mg/l.
 
-<sup>4</sup> Die Testgeräte müssen die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^34] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements erfüllen.
+<sup>4</sup> Die Testgeräte müssen die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^35] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements erfüllen.
 
 - [tab] <sup>5</sup> Das ASTRA regelt die Handhabung der Testgeräte.
 
-###### Art. 11a[^35] Durchführung der Atemalkoholprobe mit einem Messgerät
+###### Art. 11a[^36] Durchführung der Atemalkoholprobe mit einem Messgerät
 
 <sup>1</sup> Die Atemalkoholprobe mit einem Messgerät darf frühestens nach einer Wartezeit von 10 Minuten durchgeführt werden.
 
 <sup>2</sup> Weist das Messgerät Mundalkohol nach, so muss mit der Durchführung der Atemalkoholprobe mindestens weitere 5 Minuten gewartet werden.
 
-<sup>3</sup> Die Messgeräte müssen die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^36] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements erfüllen.
+<sup>3</sup> Die Messgeräte müssen die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^37] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements erfüllen.
 
 <sup>4</sup> Das ASTRA regelt die Handhabung der Messgeräte.
 
-###### Art. 12[^37] Blutprobe zum Nachweis von Alkohol
+###### Art. 12[^38] Blutprobe zum Nachweis von Alkohol
 
 <sup>1</sup>
 
@@ -209,11 +209,11 @@ Eine Blutprobe zum Nachweis von Alkohol ist anzuordnen, wenn:
 
 <sup>2</sup> Eine Blutprobe kann angeordnet werden, wenn Anzeichen von Fahrunfähigkeit oder Hinweise auf Fahrunfähigkeit vorliegen und keine Atemalkoholprobe durchgeführt werden kann oder diese nicht geeignet ist, um die Widerhandlung festzustellen.
 
-###### Art. 12a[^38] Blutprobe und Sicherstellung von Urin zum Nachweis von anderen Substanzen als Alkohol
+###### Art. 12a[^39] Blutprobe und Sicherstellung von Urin zum Nachweis von anderen Substanzen als Alkohol
 
 Eine Blutprobe ist anzuordnen, wenn Anzeichen von Fahrunfähigkeit oder Hinweise auf Fahrunfähigkeit vorliegen, die nicht oder nicht allein auf Alkoholeinfluss zurückzuführen sind. Zusätzlich kann eine Sicherstellung von Urin angeordnet werden.
 
-###### Art. 12b[^39] Den Untersuchungen zu unterziehende Personen
+###### Art. 12b[^40] Den Untersuchungen zu unterziehende Personen
 
 Steht nicht fest, welche von mehreren Personen ein Fahrzeug geführt hat, so können alle in Frage kommenden Personen den Untersuchungen nach den Artikeln 10–12*a* unterzogen werden.
 
@@ -224,12 +224,12 @@ Steht nicht fest, welche von mehreren Personen ein Fahrzeug geführt hat, so kö
 Die Polizei muss die betroffene Person insbesondere darauf hinweisen, dass:
 
 - a. die Weigerung, an der Durchführung eines Vortests oder der Atemalkoholprobe mitzuwirken, die Anordnung der Blutprobe zur Folge hat (Art. 55 Abs. 3 SVG);
-- b.[^40] die Anerkennung des Resultats der Atemalkoholprobe nach Artikel 11 die Einleitung massnahme- und strafrechtlicher Verfahren zur Folge hat;
-- c.[^41] die betroffene Person die Durchführung einer Blutprobe verlangen kann.
+- b.[^41] die Anerkennung des Resultats der Atemalkoholprobe nach Artikel 11 die Einleitung massnahme- und strafrechtlicher Verfahren zur Folge hat;
+- c.[^42] die betroffene Person die Durchführung einer Blutprobe verlangen kann.
 
 <sup>2</sup> Verweigert die betroffene Person die Durchführung eines Vortests, die Atemalkoholprobe, die Blutentnahme, die Sicherstellung von Urin oder die ärztliche Untersuchung, so ist sie auf die Folgen aufmerksam zu machen (Art. 16*c* Abs. 1 Bst. d in Verbindung mit Abs. 2 und Art. 91*a* Abs. 1 SVG).
 
-<sup>3</sup> Die Durchführung der Atemalkoholprobe, die Sicherstellung von Urin, die Feststellungen der Polizei, die Anerkennung der Atemalkoholmessungen[^42] sowie der Auftrag zur Blutentnahme und Sicherstellung von Urin oder die Bestätigung des Auftrags sind in einem Protokoll festzuhalten. Das ASTRA legt die Mindestanforderungen an die Form und den Inhalt des Protokolls fest.
+<sup>3</sup> Die Durchführung der Atemalkoholprobe, die Sicherstellung von Urin, die Feststellungen der Polizei, die Anerkennung der Atemalkoholmessungen[^43] sowie der Auftrag zur Blutentnahme und Sicherstellung von Urin oder die Bestätigung des Auftrags sind in einem Protokoll festzuhalten. Das ASTRA legt die Mindestanforderungen an die Form und den Inhalt des Protokolls fest.
 
 ###### Art. 14 Blutentnahme und Sicherstellung von Urin
 
@@ -251,7 +251,7 @@ Die Polizei muss die betroffene Person insbesondere darauf hinweisen, dass:
 
 Die Ergebnisse der Blut- oder Urinanalyse sind zuhanden der Straf- und Entzugsbehörde durch anerkannte Sachverständige hinsichtlich ihrer Bedeutung für die Fahrfähigkeit begutachten zu lassen, wenn:
 
-- a. eine die Fahrfähigkeit herabsetzende Substanz im Blut nachgewiesen wird und es sich dabei nicht um Alkohol oder eine in Artikel 2 Absatz 2 VRV[^43] aufgeführte Substanz handelt;
+- a. eine die Fahrfähigkeit herabsetzende Substanz im Blut nachgewiesen wird und es sich dabei nicht um Alkohol oder eine in Artikel 2 Absatz 2 VRV[^44] aufgeführte Substanz handelt;
 - b. eine Person eine Substanz nach Artikel 2 Absatz 2 VRV gemäss ärztlicher Verschreibung eingenommen hat, jedoch Hinweise auf Fahrunfähigkeit bestehen.
 
 <sup>2</sup> Der oder die Sachverständige berücksichtigt die Feststellungen der Polizei, die Ergebnisse der ärztlichen sowie der chemisch-toxikologischen Untersuchung und begründet die daraus gezogenen Schlussfolgerungen.
@@ -261,9 +261,9 @@ Die Ergebnisse der Blut- oder Urinanalyse sind zuhanden der Straf- und Entzugsbe
 Das ASTRA anerkennt auf Antrag der Laboratorien Personen als Sachverständige, die:
 
 - a. den Facharzttitel Rechtsmedizin, den Titel «Forensischer Toxikologe/Forensische Toxikologin SGRM» der Schweizerischen Gesellschaft für Rechtsmedizin oder einen gleichwertigen ausländischen Fachtitel besitzen; und
-- b. umfassende theoretische Kenntnisse und praktische Erfahrungen in der Interpretation medizinischer und toxikologischer Befunde hinsichtlich ihrer Bedeutung für die Fahrfähigkeit nachweisen.[^44]
+- b. umfassende theoretische Kenntnisse und praktische Erfahrungen in der Interpretation medizinischer und toxikologischer Befunde hinsichtlich ihrer Bedeutung für die Fahrfähigkeit nachweisen.[^45]
 
-###### Art. 17[^45] Andere Feststellung der Fahrunfähigkeit
+###### Art. 17[^46] Andere Feststellung der Fahrunfähigkeit
 
 Die Angetrunkenheit oder der Einfluss einer anderen die Fahrfähigkeit herabsetzenden Substanz als Alkohol kann auch aufgrund von Zustand und Verhalten der verdächtigten Person oder durch Ermittlung über den Konsum festgestellt werden, namentlich wenn die Atemalkoholprobe, der Betäubungsmittel- oder Arzneimittelvortest oder die Blutprobe nicht vorgenommen werden konnten.
 
@@ -277,9 +277,9 @@ Gegenüber Führern und Führerinnen mit diplomatischen oder konsularischen Vorr
 
 ## 2. Abschnitt: Kontrolle der Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen
 
-###### Art. 20[^46] Kontrollen
+###### Art. 20[^47] Kontrollen
 
-<sup>1</sup> Kontrolliert werden die Arbeits-, Lenk- und Ruhezeit der Motorfahrzeugführer und -führerinnen, die der ARV 1[^47] und der ARV 2[^48] unterstehen.
+<sup>1</sup> Kontrolliert werden die Arbeits-, Lenk- und Ruhezeit der Motorfahrzeugführer und -führerinnen, die der ARV 1[^48] und der ARV 2[^49] unterstehen.
 
 <sup>2</sup> Bei den der ARV 1 unterstehenden Führern und Führerinnen stellen die kantonalen Behörden sicher, dass jährlich mindestens 3 Prozent der Arbeitstage kontrolliert werden; mindestens 30 Prozent dieser Kontrollen müssen im Rahmen von Strassenkontrollen und mindestens 50 Prozent im Rahmen von Betriebskontrollen erfolgen.
 
@@ -310,9 +310,9 @@ Die Polizei kann für die Früherkennung von Missbräuchen und Manipulationen de
 - h. Zeiteinstellungsdaten;
 - i. Kalibrierungsdaten einschliesslich des Datums der zwei letzten Kalibrierungen;
 - j. Kontrollschildnummer des Fahrzeugs;
-- k. vom Fahrtschreiber aufgezeichnete Geschwindigkeit.[^49]
+- k. vom Fahrtschreiber aufgezeichnete Geschwindigkeit.[^50]
 
-<sup>3</sup> Die per Funkverbindung übertragenen Daten müssen von der Polizei spätestens drei Stunden nach ihrer Übermittlung vernichtet werden, ausser die Daten lassen eine Manipulation oder einen Missbrauch des Fahrtschreibers vermuten. Bestätigt sich diese Vermutung im Lauf der anschliessenden Strassenkontrolle nicht, so sind die übertragenen Daten zu vernichten.[^50]
+<sup>3</sup> Die per Funkverbindung übertragenen Daten müssen von der Polizei spätestens drei Stunden nach ihrer Übermittlung vernichtet werden, ausser die Daten lassen eine Manipulation oder einen Missbrauch des Fahrtschreibers vermuten. Bestätigt sich diese Vermutung im Lauf der anschliessenden Strassenkontrolle nicht, so sind die übertragenen Daten zu vernichten.[^51]
 
 ###### Art. 22 Betriebskontrollen
 
@@ -327,7 +327,7 @@ Betriebskontrollen sind insbesondere dann durchzuführen, wenn:
 
 <sup>3</sup> Die Kontrollen nach Absatz 2 werden an die Anzahl Kontrollen nach Artikel 20 angerechnet.
 
-<sup>4</sup> Anstelle einer Kontrolle vor Ort kann die Kontrolle anhand von Kontrolldokumenten erfolgen. Erfasst ein Betrieb sämtliche Daten mit Kontrollmitteln nach Artikel 13 Buchstaben b, c und d ARV 1[^51] oder Artikel 16*a* ARV 2[^52], so können die Daten der Kontrollbehörde in der von ihr verlangten Form und unter Einhaltung der notwendigen Sicherheitsvorkehrungen auch auf elektronischem Weg übermittelt werden.[^53]
+<sup>4</sup> Anstelle einer Kontrolle vor Ort kann die Kontrolle anhand von Kontrolldokumenten erfolgen. Erfasst ein Betrieb sämtliche Daten mit Kontrollmitteln nach Artikel 13 Buchstaben b, c und d ARV 1[^52] oder Artikel 16*a* ARV 2[^53], so können die Daten der Kontrollbehörde in der von ihr verlangten Form und unter Einhaltung der notwendigen Sicherheitsvorkehrungen auch auf elektronischem Weg übermittelt werden.[^54]
 
 <sup>5</sup> Nach Möglichkeit sind mindestens die Kontrollmittel eines Monats in die Auswertung einzubeziehen.
 
@@ -364,8 +364,8 @@ Es wird mindestens eines der folgenden Kontrollverfahren durchgeführt:
 - b.
   Prüfung der Dokumente betreffend:
   - 1. eine kürzlich erfolgte Kontrolle des technischen Zustandes (Abs. 4),
-  - 2. die letzte periodische Nachprüfung nach Artikel 33 VTS[^54] oder nach ausländischem Recht;
-- c. technische Prüfung auf Wartungsmängel betreffend einen, mehrere oder die Gesamtheit der Prüfpunkte nach Anhang I Ziffer 10 der Richtlinie 2000/30/EG[^55];
+  - 2. die letzte periodische Nachprüfung nach Artikel 33 VTS[^55] oder nach ausländischem Recht;
+- c. technische Prüfung auf Wartungsmängel betreffend einen, mehrere oder die Gesamtheit der Prüfpunkte nach Anhang I Ziffer 10 der Richtlinie 2000/30/EG[^56];
 - d. Kontrolle nach Artikel 33 Absatz 1<sup>bis</sup> VTS, wenn die Wartungsmängel, insbesondere die Mängel an der Bremsanlage, ein Sicherheitsrisiko darstellen können.
 
 <sup>2</sup> Die Überprüfung der Bremsanlagen und der Abgasemissionen muss nach den Bestimmungen des Anhanges II der Richtlinie 2000/30/EG erfolgen.
@@ -378,7 +378,7 @@ Es wird mindestens eines der folgenden Kontrollverfahren durchgeführt:
 
 ###### Art. 25 Abgaswartungskontrolle
 
-<sup>1</sup> Die Polizei kontrolliert bei Fahrzeugen, die nach Artikel 59*a* VRV[^56] der Abgaswartung unterstehen, anhand des Abgas-Wartungsdokuments (Art. 35 Abs. 4 VTS[^57]), ob der Halter oder die Halterin die Abgaswartung durchgeführt hat.
+<sup>1</sup> Die Polizei kontrolliert bei Fahrzeugen, die nach Artikel 59*a* VRV[^57] der Abgaswartung unterstehen, anhand des Abgas-Wartungsdokuments (Art. 35 Abs. 4 VTS[^58]), ob der Halter oder die Halterin die Abgaswartung durchgeführt hat.
 
 <sup>2</sup> Sie kann in Zusammenarbeit mit der Zulassungsbehörde im Verkehr Abgas-Nachkontrollen nach Artikel 36 VTS durchführen.
 
@@ -386,7 +386,7 @@ Es wird mindestens eines der folgenden Kontrollverfahren durchgeführt:
 
 ###### Art. 26 Strassenkontrollen
 
-<sup>1</sup> Die Kontrolle von Gefahrguttransporten auf der Strasse muss nach der Prüfliste nach Anhang I der Richtlinie 95/50/EG[^58] erfolgen.
+<sup>1</sup> Die Kontrolle von Gefahrguttransporten auf der Strasse muss nach der Prüfliste nach Anhang I der Richtlinie (EU) 2022/1999[^59] erfolgen.
 
 <sup>2</sup> Die kantonalen Behörden stellen sicher, dass ein repräsentativer Anteil der Gefahrguttransporte auf der Strasse kontrolliert wird.
 
@@ -430,11 +430,11 @@ Die Polizei verhindert die Weiterfahrt, wenn der Führer oder die Führerin:
 
 - a. nicht den erforderlichen Führerausweis besitzt oder trotz Verweigerung oder Entzug des Ausweises gefahren ist;
 - b. in einem die sichere Führung ausschliessenden Zustand ein Fahrzeug führt, für das ein Führerausweis nicht erforderlich ist;
-- c.[^59] eine Atemalkoholkonzentration von 0,25 mg/l oder mehr aufweist;
-- c<sup>bis</sup>.[^60] eine Atemalkoholkonzentration von 0,05 mg/l oder mehr aufweist, sofern er oder sie dem Verbot nach Artikel 2*a* Absatz 1 VRV[^61], unter Alkoholeinfluss zu fahren, untersteht;
+- c.[^60] eine Atemalkoholkonzentration von 0,25 mg/l oder mehr aufweist;
+- c<sup>bis</sup>.[^61] eine Atemalkoholkonzentration von 0,05 mg/l oder mehr aufweist, sofern er oder sie dem Verbot nach Artikel 2*a* Absatz 1 VRV[^62], unter Alkoholeinfluss zu fahren, untersteht;
 - d. eine Auflage missachtet, die das Sehvermögen betrifft;
 - e. die im Führerausweis eingetragene Beschränkung auf Fahrzeuge missachtet, die der Behinderung oder Körpergrösse angepasst sind;
-- f. ein Fahrzeug führt, das nach Artikel 72 VZV[^62] ohne Fahrzeugausweis und ohne Kontrollschilder verkehren darf, wenn Gründe nach Artikel 32 vorliegen.
+- f. ein Fahrzeug führt, das nach Artikel 72 VZV[^63] ohne Fahrzeugausweis und ohne Kontrollschilder verkehren darf, wenn Gründe nach Artikel 32 vorliegen.
 
 ###### Art. 31 Abnahme des Lernfahr- oder des Führerausweises
 
@@ -442,7 +442,7 @@ Die Polizei verhindert die Weiterfahrt, wenn der Führer oder die Führerin:
 
 Die Polizei nimmt den Lernfahr- oder den Führerausweis auf der Stelle ab, wenn der Führer oder die Führerin:
 
-- a.[^63] offensichtlich angetrunken erscheint oder eine Atemalkoholkonzentration von 0,40 mg/l oder mehr aufweist;
+- a.[^64] offensichtlich angetrunken erscheint oder eine Atemalkoholkonzentration von 0,40 mg/l oder mehr aufweist;
 - b. aus anderen Gründen offensichtlich fahrunfähig erscheint;
 - c. ohne die erforderliche Begleitperson eine Lernfahrt ausführt.
 
@@ -482,7 +482,7 @@ Die Polizei nimmt den Fahrzeugausweis auf der Stelle ab, wenn:
 
 <sup>1</sup> Die Abnahme des Fahrzeugausweises und der Kontrollschilder, das Verbot der Weiterverwendung des Fahrzeugs oder die Sicherstellung sind bei ausländischen Fahrzeugen zulässig, wenn sie sich offensichtlich in einem nicht vorschriftsgemässen Zustand befinden.
 
-<sup>2</sup> Die Abnahme ausländischer Fahrzeugausweise und Kontrollschilder ist auch bei deren missbräuchlichen Verwendung zulässig. Artikel 60 Ziffer 4 zweiter Satz der Verkehrsversicherungsverordnung vom 20. November 1959[^64] bleibt vorbehalten.
+<sup>2</sup> Die Abnahme ausländischer Fahrzeugausweise und Kontrollschilder ist auch bei deren missbräuchlichen Verwendung zulässig. Artikel 60 Ziffer 4 zweiter Satz der Verkehrsversicherungsverordnung vom 20. November 1959[^65] bleibt vorbehalten.
 
 <sup>3</sup> Die nach Absatz 1 angeordneten Massnahmen sind aufzuheben, wenn sich das beanstandete Fahrzeug wieder in vorschriftsgemässem Zustand befindet. Kann der vorschriftsgemässe Zustand nicht wiederhergestellt werden, so annulliert die kantonale Behörde die Ausweise und vernichtet oder entwertet die Kontrollschilder. Sie sendet die Ausweise an die Zulassungsbehörde unter Hinweis auf die Vernichtung oder Entwertung der Kontrollschilder. Der Halter oder die Halterin kann verlangen, dass ihm oder ihr entwertete Kontrollschilder zurückgegeben werden oder die Vernichtung bestätigt wird.
 
@@ -498,7 +498,7 @@ Die Polizei nimmt den Fahrzeugausweis auf der Stelle ab, wenn:
 
 ###### Art. 36 Verzeigungen
 
-Die Polizei meldet Verzeigungen wegen Widerhandlungen gegen Strassenverkehrsvorschriften der für den Strassenverkehr zuständigen Behörde des Kantons, in dem der Täter oder die Täterin wohnt. Keine Meldung ist zu erstatten, wenn die Verzeigung gestützt auf Artikel 6 Absatz 4 des Ordnungsbussengesetzes vom 18. März 2016[^65] erfolgt.[^66]
+Die Polizei meldet Verzeigungen wegen Widerhandlungen gegen Strassenverkehrsvorschriften der für den Strassenverkehr zuständigen Behörde des Kantons, in dem der Täter oder die Täterin wohnt. Keine Meldung ist zu erstatten, wenn die Verzeigung gestützt auf Artikel 6 Absatz 4 des Ordnungsbussengesetzes vom 18. März 2016[^66] erfolgt.[^67]
 
 ###### Art. 37 Verdacht auf fehlende Fahreignung
 
@@ -549,7 +549,7 @@ Die Kantone melden dem ASTRA jährlich:
 - a. die bei Gefahrgutkontrollen erhobenen Daten nach Artikel 48 Buchstabe b Ziffer 1;
 - b. die bei technischen Kontrollen erhobenen Daten nach Artikel 48 Buchstabe b Ziffer 2;
 - c. die bei Kontrollen der Arbeits-, Lenk- und Ruhezeit erhobenen Daten nach Artikel 48 Buchstabe b Ziffer 3;
-- d. die Anzahl der im Kanton niedergelassenen und die Anzahl der kontrollierten Betriebe, die der ARV 1[^67] unterstehen;
+- d. die Anzahl der im Kanton niedergelassenen und die Anzahl der kontrollierten Betriebe, die der ARV 1[^68] unterstehen;
 - e. die von ausländischen Fahrzeugführern und -führerinnen in der Schweiz begangenen Widerhandlungen gegen die Arbeits-, Lenk- und Ruhezeitvorschriften und deren Ahndung sowie die Ahndung von solchen Widerhandlungen, die inländische Fahrzeugführer und Fahrzeugführerinnen in einem Mitgliedstaat der Europäischen Union begangen haben.
 
 <sup>2</sup> Das ASTRA regelt die Form der Meldungen und das Meldeverfahren.
@@ -577,7 +577,7 @@ Das ASTRA erstattet:
   der Europäischen Kommission:
   - 1. jährlich einen Bericht über die Gefahrgutkontrollen,
   - 2. jedes zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen sowie über die technischen Kontrollen;
-- b.[^68] dem Weltverkehrsforum (International Transport Forum, ITF) der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) jedes zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen.
+- b.[^69] dem Weltverkehrsforum (International Transport Forum, ITF) der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) jedes zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen.
 
 ## 3. Abschnitt: Datenbearbeitung
 
@@ -590,7 +590,7 @@ Das ASTRA erstattet:
 Die Datenbank dient:
 
 - a. der Erstellung von Statistiken über die Kontrolltätigkeit nach dieser Verordnung;
-- b.[^69] der Berichterstattung an die Europäische Kommission und an das ITF über die Kontrolltätigkeit nach dieser Verordnung.
+- b.[^70] der Berichterstattung an die Europäische Kommission und an das ITF über die Kontrolltätigkeit nach dieser Verordnung.
 
 <sup>3</sup> Es dürfen keine Daten bearbeitet werden (Art. 44–46 und 48), die sich auf eine bestimmte oder bestimmbare Person beziehen.
 
@@ -646,9 +646,9 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 50 Übergangsbestimmung
 
-In Abweichung von Artikel 20 müssen in den Jahren 2008 und 2009 jährlich lediglich 2 Prozent der Arbeitstage der der ARV 1[^70] unterstehenden Fahrzeugführer und ‑führerinnen kontrolliert werden.
+In Abweichung von Artikel 20 müssen in den Jahren 2008 und 2009 jährlich lediglich 2 Prozent der Arbeitstage der der ARV 1[^71] unterstehenden Fahrzeugführer und ‑führerinnen kontrolliert werden.
 
-###### Art. 50a[^71]
+###### Art. 50a[^72]
 
 ###### Art. 51 Inkrafttreten
 
@@ -662,66 +662,67 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^6]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4929).
 [^7]: SR 822.222
 [^8]: SR 510.710
-[^9]: [AS 1972 734, AS 1996 1075, 2006 3545 Art. 44 Ziff. 4, 2012 6291, 2013 4669. AS 2017 6559 Anhang Ziff. I]. Siehe heute: das Ordnungsbussengesetz vom 18. März 2016 (SR 314.1).
+[^9]: [AS 1972 734; AS 1996 1075; 2006 3545 Art. 44 Ziff. 4; 2012 6291; 2013 4669. AS 2017 6559 Anhang Ziff. I]. Siehe heute: das Ordnungsbussengesetz vom 18. März 2016 (SR 314.1).
 [^10]: Fassung gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^11]: Fassung gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^12]: Fassung gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
 [^13]: Fassung gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
 [^14]: Fassung gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^15]: SR 314.1
-[^16]: Fassung gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^17]: Eingefügt durch Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^18]: SR 631.0
-[^19]: Eingefügt durch Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^20]: SR 740.1
-[^21]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
-[^22]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4671).
-[^23]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 2355).
-[^24]: Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 2355).
-[^25]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^26]: SR 941.210
-[^27]: Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 2355).
-[^28]: Fassung gemäss Ziff. I 2 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7065).
-[^29]: Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 2355). Fassung gemäss Ziff. I 2 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7065).
-[^30]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^31]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^32]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^33]: SR 741.11
-[^34]: SR 941.210
-[^35]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^36]: SR 941.210
-[^37]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^38]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^15]: Fassung gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^16]: SR 314.1
+[^17]: Fassung gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^18]: Eingefügt durch Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^19]: SR 631.0
+[^20]: Eingefügt durch Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^21]: SR 740.1
+[^22]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
+[^23]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4671).
+[^24]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 2355).
+[^25]: Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 2355).
+[^26]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^27]: SR 941.210
+[^28]: Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 2355).
+[^29]: Fassung gemäss Ziff. I 2 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7065).
+[^30]: Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 2355). Fassung gemäss Ziff. I 2 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7065).
+[^31]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^32]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^33]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^34]: SR 741.11
+[^35]: SR 941.210
+[^36]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^37]: SR 941.210
+[^38]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
 [^39]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^40]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^41]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^42]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^43]: SR 741.11
-[^44]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^45]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
-[^46]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4929).
-[^47]: SR 822.221
-[^48]: SR 822.222
-[^49]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 239).
+[^40]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^41]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^42]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^43]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^44]: SR 741.11
+[^45]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^46]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
+[^47]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4929).
+[^48]: SR 822.221
+[^49]: SR 822.222
 [^50]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 239).
-[^51]: SR 822.221
-[^52]: SR 822.222
-[^53]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4929).
-[^54]: SR 741.41
-[^55]: Richtlinie 2000/30/EG des Europäischen Parlaments und des Rates vom 6. Juni 2000 über die technische Unterwegskontrolle von Nutzfahrzeugen, die in der Gemeinschaft am Strassenverkehr teilnehmen (ABl. L 203 vom 10.8.2000, S. 1; zuletzt geändert durch Richtlinie 2003/26/EG, ABl. L 90 vom 8.4.2003, S. 37)
-[^56]: SR 741.11
-[^57]: SR 741.41
-[^58]: Richtlinie 95/50/EG des Rates vom 6. Okt. 1995 über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Strasse (ABl. L 249 vom 17.10.1995, S. 35), zuletzt geändert durch die Richtlinie 2008/54/EG des Europäischen Parlaments und des Rates vom 17. Juni 2008 (ABl. L 162 vom 21.6.2008, S. 11), (siehe AS 2009 3139).
-[^59]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^60]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013 (AS 2013 4671). Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^61]: SR 741.11
-[^62]: SR 741.51
-[^63]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^64]: SR 741.31
-[^65]: SR 314.1
-[^66]: Fassung des zweiten Satzes gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^67]: SR 822.221
-[^68]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
+[^51]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 239).
+[^52]: SR 822.221
+[^53]: SR 822.222
+[^54]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4929).
+[^55]: SR 741.41
+[^56]: Richtlinie 2000/30/EG des Europäischen Parlaments und des Rates vom 6. Juni 2000 über die technische Unterwegskontrolle von Nutzfahrzeugen, die in der Gemeinschaft am Strassenverkehr teilnehmen (ABl. L 203 vom 10.8.2000, S. 1; zuletzt geändert durch Richtlinie 2003/26/EG, ABl. L 90 vom 8.4.2003, S. 37)
+[^57]: SR 741.11
+[^58]: SR 741.41
+[^59]: Richtlinie (EU) 2022/1999 des Europäischen Parlaments und des Rates vom 19. Oktober 2022 über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Strasse (ABl. L 274, vom 24.10.2022, S. 1). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 13. Nov. 2022 angepasst.
+[^60]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^61]: Eingefügt durch Ziff. I der V vom 29. Nov. 2013 (AS 2013 4671). Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^62]: SR 741.11
+[^63]: SR 741.51
+[^64]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^65]: SR 741.31
+[^66]: SR 314.1
+[^67]: Fassung des zweiten Satzes gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^68]: SR 822.221
 [^69]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
-[^70]: SR 822.221
-[^71]: Eingefügt durch Ziff. I 1 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Aufgehoben durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^70]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
+[^71]: SR 822.221
+[^72]: Eingefügt durch Ziff. I 1 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Aufgehoben durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).

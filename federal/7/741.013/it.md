@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS)"
 short: "OCCS"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2007-296-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-296-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo della circolazione stradale
 
 (OCCS)
 
-del 28 marzo 2007 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 28 marzo 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -52,13 +52,13 @@ La presente ordinanza disciplina i controlli della circolazione e i provvediment
 
 <sup>2</sup> La polizia agisce aiutando ed educando gli utenti della strada, impedisce che siano commesse infrazioni, denuncia i contravventori e infligge multe disciplinari conformemente alla legge federale del 24 giugno 1970[^9] concernente le multe disciplinari.
 
-###### Art. 4 Competenza dell’Amministrazione federale delle dogane[^10]
+###### Art. 4 Competenza dell’UDSC[^10]
 
-<sup>1</sup> L’Amministrazione federale delle dogane (AFD) è competente per il controllo in materia di polizia stradale dei veicoli e dei conducenti che entrano o escono dalla Svizzera. Effettua i controlli in materia di polizia stradale insieme alla verifica doganale dei veicoli, del loro carico e degli occupanti.[^11]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^11] è competente per il controllo in materia di polizia stradale dei veicoli e dei conducenti che entrano o escono dalla Svizzera. Effettua i controlli in materia di polizia stradale insieme alla verifica doganale dei veicoli, del loro carico e degli occupanti.[^12]
 
 <sup>2</sup>
 
-In particolare controlla:[^12]
+In particolare controlla:[^13]
 
 - a. la licenza di condurre, la licenza di circolazione e le targhe;
 - b. lo stato del conducente;
@@ -72,22 +72,22 @@ In particolare controlla:[^12]
 
 <sup>3</sup>
 
-Può ordinare:[^13]
+Può ordinare:[^14]
 
 - a. durante il controllo dei veicoli e del loro carico, gli stessi provvedimenti degli organi cantonali di polizia;
 - b. durante il controllo dei conducenti, il divieto di continuare la corsa (art. 30).
 
-<sup>4</sup> Se constata un’infrazione, l’AFD impedisce al conducente di continuare la corsa.[^14]
+<sup>4</sup> Se constata un’infrazione, l’UDSC impedisce al conducente di continuare la corsa.[^15]
 
-<sup>5</sup> Se i suoi ordini non sono eseguiti o se non può punire un’infrazione con la procedura della multa disciplinare ai sensi della legge del 18 marzo 2016[^15] sulle multe disciplinari, l’AFD chiede l’intervento del posto di polizia cantonale più vicino.[^16]
+<sup>5</sup> Se i suoi ordini non sono eseguiti o se non può punire un’infrazione con la procedura della multa disciplinare ai sensi della legge del 18 marzo 2016[^16] sulle multe disciplinari, l’UDSC chiede l’intervento del posto di polizia cantonale più vicino.[^17]
 
-<sup>6</sup> Se la polizia cantonale non può essere contattata, l’AFD redige il rapporto di denuncia e lo consegna, unitamente ai mezzi di prova di cui dispone, al comando di polizia competente. Quest’ultimo avvia il procedimento penale.[^17]
+<sup>6</sup> Se la polizia cantonale non può essere contattata, l’UDSC redige il rapporto di denuncia e lo consegna, unitamente ai mezzi di prova di cui dispone, al comando di polizia competente. Quest’ultimo avvia il procedimento penale.[^18]
 
-<sup>7</sup> L’USTRA disciplina, d’intesa con la Direzione generale delle dogane, i particolari dell’esecuzione dei controlli in materia di polizia stradale. Sono fatti salvi accordi più particolareggiati stipulati dai Cantoni con il Dipartimento federale delle finanze conformemente all’articolo 97 della legge del 18 marzo 2005[^18] sulle dogane.[^19]
+<sup>7</sup> L’USTRA disciplina, d’intesa con l’UDSC, i particolari dell’esecuzione dei controlli in materia di polizia stradale. Sono fatti salvi accordi più particolareggiati stipulati dai Cantoni con il Dipartimento federale delle finanze conformemente all’articolo 97 della legge del 18 marzo 2005[^19] sulle dogane.[^20]
 
 ###### Art. 5 Controlli
 
-<sup>1</sup> Le autorità cantonali concentrano i controlli sui comportamenti che compromettono la sicurezza, sui luoghi pericolosi e sul sostegno degli sforzi intesi a conseguire l’obiettivo di trasferimento secondo la legge del 19 dicembre 2008[^20] sul trasferimento del traffico merci.[^21]
+<sup>1</sup> Le autorità cantonali concentrano i controlli sui comportamenti che compromettono la sicurezza, sui luoghi pericolosi e sul sostegno degli sforzi intesi a conseguire l’obiettivo di trasferimento secondo la legge del 19 dicembre 2008[^21] sul trasferimento del traffico merci.[^22]
 
 <sup>2</sup> I controlli sono effettuati per campionatura, sistematicamente o nel quadro di controlli ad ampio raggio. Possono essere coordinati a livello intercantonale o internazionale.
 
@@ -101,7 +101,7 @@ Sulle strade pubbliche, il controllo delle licenze e dei permessi è ammesso in 
 
 La polizia può deviare dal loro itinerario i veicoli a motore e i rimorchi per farli pesare su bilance o sottoporli a controlli più approfonditi in un centro di controllo.
 
-###### Art. 8[^22]
+###### Art. 8[^23]
 
 ###### Art. 9 Impiego di ausili tecnici
 
@@ -117,26 +117,26 @@ Nella misura del possibile, durante i controlli vanno impiegati ausili tecnici, 
 - f. le dimensioni e i pesi;
 - g. la merce trasportata;
 - h. l’impiego durante la corsa di un telefono senza dispositivo «mani libere»;
-- i.[^23] la concentrazione di alcol nell’aria espirata[^24].
+- i.[^24] la concentrazione di alcol nell’aria espirata[^25].
 
-<sup>1bis</sup> Gli ausili tecnici utilizzati sono retti dall’ordinanza del 15 febbraio 2006[^25] sugli strumenti di misurazione e dalle pertinenti disposizioni di esecuzione del Dipartimento federale di giustizia e polizia.[^26]
+<sup>1bis</sup> Gli ausili tecnici utilizzati sono retti dall’ordinanza del 15 febbraio 2006[^26] sugli strumenti di misurazione e dalle pertinenti disposizioni di esecuzione del Dipartimento federale di giustizia e polizia.[^27]
 
 <sup>2</sup>
 
-Per i controlli mediante ausili tecnici, l’USTRA disciplina, d’intesa con l’Istituto federale di metrologia:[^27]
+Per i controlli mediante ausili tecnici, l’USTRA disciplina, d’intesa con l’Istituto federale di metrologia:[^28]
 
 - a. l’esecuzione e la procedura;
 - b. i requisiti dei sistemi e dei tipi di misurazione nonché i margini tecnici di tolleranza.
 
 <sup>3</sup> L’USTRA definisce le esigenze poste al personale incaricato del controllo e della valutazione.
 
-<sup>4</sup> Per sperimentare nuovi ausili tecnici, l’USTRA può rilasciare un permesso d’esercizio temporaneo basato su un rapporto di prova dell’Istituto federale di metrologia e può definire i margini tecnici di tolleranza conformi allo stato della tecnica.[^28]
+<sup>4</sup> Per sperimentare nuovi ausili tecnici, l’USTRA può rilasciare un permesso d’esercizio temporaneo basato su un rapporto di prova dell’Istituto federale di metrologia e può definire i margini tecnici di tolleranza conformi allo stato della tecnica.[^29]
 
 # Capitolo 2: Controllo dei conducenti di veicoli
 
 ## Sezione 1: Controllo dell’abilità alla guida
 
-###### Art. 10[^29] Test preliminari
+###### Art. 10[^30] Test preliminari
 
 <sup>1</sup> Per accertare il consumo di alcol, la polizia può utilizzare strumenti per test preliminari che danno indicazioni sullo stato di ebrietà.
 
@@ -148,7 +148,7 @@ Per i controlli mediante ausili tecnici, l’USTRA disciplina, d’intesa con l�
 
 <sup>5</sup> Se il test preliminare relativo al consumo di alcol risulta positivo oppure nel caso in cui la polizia non abbia impiegato uno strumento per test preliminari, viene eseguito un accertamento etilometrico.
 
-###### Art. 10a[^30] Accertamento etilometrico
+###### Art. 10a[^31] Accertamento etilometrico
 
 <sup>1</sup>
 
@@ -159,7 +159,7 @@ L’accertamento etilometrico può essere effettuato utilizzando:
 
 <sup>2</sup> Se una misurazione è effettuata mediante etilometro precursore, determinati valori possono essere riconosciuti tramite apposizione della firma (art. 11 cpv. 3).
 
-###### Art. 11[^31] Accertamento etilometrico preliminare e riconoscimento dei valori
+###### Art. 11[^32] Accertamento etilometrico preliminare e riconoscimento dei valori
 
 <sup>1</sup>
 
@@ -175,24 +175,24 @@ L’accertamento con etilometro precursore può essere effettuato:
 Fa fede il valore più basso delle due misurazioni. La persona interessata può riconoscerlo con la propria firma se corrisponde alle seguenti concentrazioni di alcol nell’aria espirata:
 
 - a. pari o superiore a 0,25 ma inferiore a 0,40 mg/l per i conducenti di un veicolo a motore;
-- b. pari o superiore a 0,05 ma inferiore a 0,40 mg/l per le persone soggette al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2*a* capoverso 1 ONC[^32];
+- b. pari o superiore a 0,05 ma inferiore a 0,40 mg/l per le persone soggette al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2*a* capoverso 1 ONC[^33];
 - c. pari o superiore a 0,25 ma inferiore a 0,55 mg/l per i conducenti di un veicolo senza motore o di un ciclomotore.
 
-<sup>4</sup> Gli etilometri precursori devono soddisfare i requisiti dell’ordinanza del 15 febbraio 2006[^33] sugli strumenti di misurazione e delle relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
+<sup>4</sup> Gli etilometri precursori devono soddisfare i requisiti dell’ordinanza del 15 febbraio 2006[^34] sugli strumenti di misurazione e delle relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
 
 <sup>5</sup> L’USTRA disciplina l’uso degli etilometri precursori.
 
-###### Art. 11a[^34] Accertamento etilometrico probatorio
+###### Art. 11a[^35] Accertamento etilometrico probatorio
 
 <sup>1</sup> L’accertamento con etilometro probatorio può essere effettuato dopo un tempo di attesa di almeno 10 minuti.
 
 <sup>2</sup> Se l’etilometro rileva la presenza di alcol in bocca, occorre attendere almeno altri 5 minuti prima di procedere all’accertamento etilometrico.
 
-<sup>3</sup> Gli etilometri probatori devono soddisfare i requisiti dell’ordinanza del 15 febbraio 2006[^35] sugli strumenti di misurazione e delle relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
+<sup>3</sup> Gli etilometri probatori devono soddisfare i requisiti dell’ordinanza del 15 febbraio 2006[^36] sugli strumenti di misurazione e delle relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
 
 <sup>4</sup> L’USTRA disciplina l’uso degli etilometri probatori.
 
-###### Art. 12[^36] Esame del sangue per rilevare la presenza di alcol
+###### Art. 12[^37] Esame del sangue per rilevare la presenza di alcol
 
 <sup>1</sup>
 
@@ -208,11 +208,11 @@ L’esame del sangue per rilevare la presenza di alcol deve essere disposto se:
 
 <sup>2</sup> L’esame del sangue può essere disposto se vi sono indizi di inabilità alla guida e non è possibile eseguire un accertamento etilometrico o se quest’ultimo non è idoneo ad accertare l’infrazione.
 
-###### Art. 12a[^37] Esame del sangue e prelievo delle urine per rilevare la presenza di sostanze diverse dall’alcol
+###### Art. 12a[^38] Esame del sangue e prelievo delle urine per rilevare la presenza di sostanze diverse dall’alcol
 
 L’esame del sangue deve essere disposto se vi sono indizi di inabilità alla guida non attribuibili o non unicamente attribuibili all’influsso dell’alcol. È possibile disporre anche un prelievo delle urine.
 
-###### Art. 12b[^38] Persone da sottoporre agli accertamenti
+###### Art. 12b[^39] Persone da sottoporre agli accertamenti
 
 Se non è possibile stabilire chi, tra le persone coinvolte, conduceva il veicolo, possono essere sottoposte agli accertamenti di cui agli articoli 10–12*a* tutte le persone da non escludere a tal fine.
 
@@ -224,11 +224,11 @@ La polizia deve informare la persona interessata in particolare sul fatto che:
 
 - a. in caso di rifiuto di sottoporsi a un test preliminare o all’accertamento etilometrico, verrà disposto un esame del sangue (art. 55 cpv. 3 LCStr);
 - b. il riconoscimento del risultato dell’accertamento etilometrico di cui all’articolo 11 comporta l’avvio di un procedimento amministrativo e penale;
-- c. la persona interessata può richiedere un esame del sangue.[^39]
+- c. la persona interessata può richiedere un esame del sangue.[^40]
 
-<sup>2</sup> Se la persona interessata si rifiuta di sottoporsi a un test preliminare, all’accertamento etilometrico, al prelievo del sangue o delle urine o all’esame medico, occorre informarla sulle conseguenze del suo rifiuto (art. 16*c*cpv. 1 lett. d in combinato disposto con il cpv. 2 e l’art. 91*a* cpv. 1 LCStr).[^40]
+<sup>2</sup> Se la persona interessata si rifiuta di sottoporsi a un test preliminare, all’accertamento etilometrico, al prelievo del sangue o delle urine o all’esame medico, occorre informarla sulle conseguenze del suo rifiuto (art. 16*c*cpv. 1 lett. d in combinato disposto con il cpv. 2 e l’art. 91*a* cpv. 1 LCStr).[^41]
 
-<sup>3</sup> L’accertamento etilometrico, il prelievo delle urine, gli accertamenti della polizia, il riconoscimento dei risultati delle misurazioni etilometriche e l’ordine di prelievo del sangue e delle urine o la conferma di tale ordine devono essere registrati in un rapporto. L’USTRA stabilisce i requisiti minimi riguardanti la forma e il contenuto del rapporto.[^41]
+<sup>3</sup> L’accertamento etilometrico, il prelievo delle urine, gli accertamenti della polizia, il riconoscimento dei risultati delle misurazioni etilometriche e l’ordine di prelievo del sangue e delle urine o la conferma di tale ordine devono essere registrati in un rapporto. L’USTRA stabilisce i requisiti minimi riguardanti la forma e il contenuto del rapporto.[^42]
 
 ###### Art. 14 Prelievo del sangue e delle urine
 
@@ -250,7 +250,7 @@ La polizia deve informare la persona interessata in particolare sul fatto che:
 
 I risultati dell’analisi del sangue o delle urine sono sottoposti, all’attenzione dell’autorità penale e dell’autorità di revoca, a un perito riconosciuto che ne valuta l’incidenza sull’abilità alla guida se:
 
-- a. nel sangue è rilevata la presenza di una sostanza che riduce l’abilità alla guida e non si tratta né di alcol né di una sostanza indicata nell’articolo 2 capoverso 2 ONC[^42];
+- a. nel sangue è rilevata la presenza di una sostanza che riduce l’abilità alla guida e non si tratta né di alcol né di una sostanza indicata nell’articolo 2 capoverso 2 ONC[^43];
 - b. una persona ha consumato su prescrizione medica una sostanza indicata nell’articolo 2 capoverso 2 ONC, ma vi sono indizi d’inabilità alla guida.
 
 <sup>2</sup> Il perito tiene conto degli accertamenti della polizia, dei risultati dell’esame medico e dell’analisi chimico-tossicologica e motiva le proprie conclusioni.
@@ -260,11 +260,11 @@ I risultati dell’analisi del sangue o delle urine sono sottoposti, all’atten
 Su proposta dei laboratori, l’USTRA riconosce la qualità di perito a persone che:
 
 - a. possiedono il titolo di medico specialista in medicina legale, il titolo di «Tossicologo/a forense SSLM» rilasciato dalla Società svizzera di medicina legale o un titolo di specializzazione estero equivalente; e
-- b. possiedono ampie conoscenze teoriche ed esperienza pratica nell’interpretazione di reperti medici e tossicologici riguardo alla loro incidenza sull’abilità alla guida.[^43]
+- b. possiedono ampie conoscenze teoriche ed esperienza pratica nell’interpretazione di reperti medici e tossicologici riguardo alla loro incidenza sull’abilità alla guida.[^44]
 
-###### Art. 17[^44] Altro accertamento dell’inabilità alla guida
+###### Art. 17[^45] Altro accertamento dell’inabilità alla guida
 
-È possibile stabilire l’ebrietà o l’influsso di una sostanza diversa dall’alcol sulla ridotta abilità alla guida in base allo stato e al comportamento della persona sospetta o mediante l’accertamento relativo al consumo, in particolare se non è stato possibile effettuare l’accertamento etilometrico[^45], l’analisi preliminare per rilevare tracce di stupefacenti o di medicamenti né il prelievo del sangue.
+È possibile stabilire l’ebrietà o l’influsso di una sostanza diversa dall’alcol sulla ridotta abilità alla guida in base allo stato e al comportamento della persona sospetta o mediante l’accertamento relativo al consumo, in particolare se non è stato possibile effettuare l’accertamento etilometrico[^46], l’analisi preliminare per rilevare tracce di stupefacenti o di medicamenti né il prelievo del sangue.
 
 ###### Art. 18 Procedura
 
@@ -276,9 +276,9 @@ I conducenti al beneficio di privilegi e immunità diplomatici o consolari non p
 
 ## Sezione 2: Controllo della durata del lavoro, della guida e del riposo dei conducenti professionali di veicoli a motore
 
-###### Art. 20[^46] Controlli
+###### Art. 20[^47] Controlli
 
-Sono effettuati controlli sulla durata del lavoro, della guida e del riposo dei conducenti di veicoli a motore che sottostanno all’OLR 1[^47] e all’OLR 2[^48].
+Sono effettuati controlli sulla durata del lavoro, della guida e del riposo dei conducenti di veicoli a motore che sottostanno all’OLR 1[^48] e all’OLR 2[^49].
 
 <sup>2</sup> Nei confronti dei conducenti che sottostanno all’OLR 1, le autorità cantonali provvedono affinché ogni anno siano effettuati controlli durante il 3 per cento almeno dei giorni lavorativi, almeno il 30 per cento dei quali da effettuarsi nel quadro di controlli stradali e almeno il 50 per cento nel quadro di controlli nell’azienda.
 
@@ -293,7 +293,7 @@ Sulla strada, La polizia controlla in particolare l’osservanza delle prescrizi
 - c. i periodi di riposo giornalieri;
 - d. l’ultimo periodo di riposo settimanale precedente il controllo;
 - e. la presenza a bordo del veicolo e l’uso dell’apparecchio di controllo;
-- f.[^49] l’impiego e il corretto funzionamento del tachigrafo.
+- f.[^50] l’impiego e il corretto funzionamento del tachigrafo.
 
 <sup>2</sup>
 
@@ -309,9 +309,9 @@ Per individuare precocemente abusi e manipolazioni del tachigrafo, la polizia pu
 - h. dati relativi alla regolazione dell’ora;
 - i. dati relativi alla calibrazione, inclusa la data delle ultime due calibrazioni;
 - j. targa del veicolo;
-- k. velocità indicata dal tachigrafo.[^50]
+- k. velocità indicata dal tachigrafo.[^51]
 
-<sup>3</sup> I dati trasmessi mediante collegamento radio devono essere distrutti dalla Polizia al più tardi entro tre ore dalla trasmissione, a meno che non facciano presumere una manipolazione o un abuso del tachigrafo. Se nel corso del controllo stradale tale sospetto non è confermato, i dati trasmessi vanno distrutti.[^51]
+<sup>3</sup> I dati trasmessi mediante collegamento radio devono essere distrutti dalla Polizia al più tardi entro tre ore dalla trasmissione, a meno che non facciano presumere una manipolazione o un abuso del tachigrafo. Se nel corso del controllo stradale tale sospetto non è confermato, i dati trasmessi vanno distrutti.[^52]
 
 ###### Art. 22 Controlli nell’azienda
 
@@ -326,7 +326,7 @@ I controlli nell’azienda devono essere effettuati in particolare se:
 
 <sup>3</sup> I controlli di cui al capoverso 2 sono conteggiati quali controlli giusta l’articolo 20.
 
-<sup>4</sup> Invece di un controllo in loco, il controllo può essere effettuato sulla base di documenti di controllo. Se un’azienda registra tutti i dati con i mezzi di controllo giusta l’articolo 13 lettere b, c e d OLR 1[^52] o l’articolo 16*a* OLR 2[^53], può trasmetterli per via elettronica all’autorità di controllo nella forma da essa richiesta e in osservanza delle necessarie misure di sicurezza.[^54]
+<sup>4</sup> Invece di un controllo in loco, il controllo può essere effettuato sulla base di documenti di controllo. Se un’azienda registra tutti i dati con i mezzi di controllo giusta l’articolo 13 lettere b, c e d OLR 1[^53] o l’articolo 16*a* OLR 2[^54], può trasmetterli per via elettronica all’autorità di controllo nella forma da essa richiesta e in osservanza delle necessarie misure di sicurezza.[^55]
 
 <sup>5</sup> Se possibile la valutazione deve coinvolgere almeno i mezzi di controllo di un mese.
 
@@ -343,7 +343,7 @@ Sono oggetto dei controlli:
 - g. la compensazione per la riduzione dei periodi di riposo giornalieri o settimanali;
 - h. l’impiego e la conservazione dei mezzi di controllo;
 - i. i riepiloghi del tempo di lavoro, di guida e di riposo;
-- j.[^55] lo scaricamento di dati da tachigrafi digitali.
+- j.[^56] lo scaricamento di dati da tachigrafi digitali.
 
 # Capitolo 3: Controllo dei veicoli
 
@@ -363,8 +363,8 @@ Le autorità cantonali provvedono affinché lo stato tecnico dei veicoli sia deb
 - b.
   esame dei documenti attestanti:
   - 1. un recente controllo dello stato tecnico (cpv. 4),
-  - 2. l’ultimo esame periodico giusta l’articolo 33 OETV[^56] o la legislazione straniera;
-- c. ispezione tecnica intesa a rilevare difetti di manutenzione, effettuata su uno, più o tutti i punti di controllo enumerati dall’allegato I numero 10 della direttiva 2000/30/CE[^57];
+  - 2. l’ultimo esame periodico giusta l’articolo 33 OETV[^57] o la legislazione straniera;
+- c. ispezione tecnica intesa a rilevare difetti di manutenzione, effettuata su uno, più o tutti i punti di controllo enumerati dall’allegato I numero 10 della direttiva 2000/30/CE[^58];
 - d. esame successivo giusta l’articolo 33 capoverso 1bis OETV, se i difetti di manutenzione, in particolare i difetti dei dispositivi di frenatura, possono costituire un rischio per la sicurezza.
 
 <sup>2</sup> I dispositivi di frenatura e le emissioni di gas di scarico devono essere verificati conformemente alle disposizioni dell’allegato II della direttiva 2000/30/CE.
@@ -377,7 +377,7 @@ Le autorità cantonali provvedono affinché lo stato tecnico dei veicoli sia deb
 
 ###### Art. 25 Controllo della manutenzione del sistema antinquinamento
 
-<sup>1</sup> Basandosi sul documento di manutenzione antinquinamento (art. 35 cpv. 4 OETV[^58]), la polizia controlla se il detentore di un veicolo assoggettato all’obbligo di manutenzione di cui all’articolo 59*a* ONC[^59] ha effettuato il servizio di manutenzione del sistema antinquinamento.
+<sup>1</sup> Basandosi sul documento di manutenzione antinquinamento (art. 35 cpv. 4 OETV[^59]), la polizia controlla se il detentore di un veicolo assoggettato all’obbligo di manutenzione di cui all’articolo 59*a* ONC[^60] ha effettuato il servizio di manutenzione del sistema antinquinamento.
 
 <sup>2</sup> Nel traffico essa può effettuare controlli successivi dei gas di scarico giusta l’articolo 36 OETV in collaborazione con l’autorità d’immatricolazione.
 
@@ -385,7 +385,7 @@ Le autorità cantonali provvedono affinché lo stato tecnico dei veicoli sia deb
 
 ###### Art. 26 Controlli stradali
 
-<sup>1</sup> Il controllo dei trasporti su strada di merci pericolose deve essere effettuato in base alla lista di controllo di cui all’allegato I della direttiva 95/50/CE[^60].
+<sup>1</sup> Il controllo dei trasporti su strada di merci pericolose deve essere effettuato in base alla lista di controllo di cui all’allegato I della direttiva (UE) 2022/1999[^61].
 
 <sup>2</sup> Le autorità cantonali provvedono affinché sia sottoposta a controllo una quota rappresentativa dei trasporti su strada di merci pericolose.
 
@@ -429,19 +429,19 @@ La polizia vieta al conducente di continuare la corsa se:
 
 - a. non è titolare della licenza di condurre richiesta o ha guidato nonostante il rifiuto o la revoca della licenza;
 - b. in uno stato che impedisce di guidare con sicurezza, conduce un veicolo per il quale non è richiesta una licenza di condurre;
-- c.[^61] presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,25 mg/l;
-- c<sup>bis</sup>.[^62] presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 mg/l ed è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2*a* capoverso 1 ONC <sup>[^63]</sup>;
+- c.[^62] presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,25 mg/l;
+- c<sup>bis</sup>.[^63] presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 mg/l ed è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2*a* capoverso 1 ONC <sup>[^64]</sup>;
 - d. non osserva una condizione concernente la vista;
 - e. non osserva la limitazione, iscritta nella licenza di condurre, relativa all’uso di veicoli adattati alla menomazione o alla statura;
-- f. conduce un veicolo che può circolare senza licenza di circolazione e senza targhe giusta l’articolo 72 OAC[^64], se è dato uno dei motivi di cui all’articolo 32.
+- f. conduce un veicolo che può circolare senza licenza di circolazione e senza targhe giusta l’articolo 72 OAC[^65], se è dato uno dei motivi di cui all’articolo 32.
 
 ###### Art. 31 Sequestro della licenza per allievo conducente o della licenza di condurre
 
 <sup>1</sup>
 
-La polizia sequestra immediatamente la licenza per allievo conducente o la licenza di condurre se il conducente:[^65]
+La polizia sequestra immediatamente la licenza per allievo conducente o la licenza di condurre se il conducente:[^66]
 
-- a.[^66] appare in evidente stato di ebrietà o presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,40 mg/l;
+- a.[^67] appare in evidente stato di ebrietà o presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,40 mg/l;
 - b. appare manifestamente inabile alla guida per altre ragioni;
 - c. effettua una corsa di scuola guida senza essere accompagnato conformemente alle prescrizioni.
 
@@ -481,7 +481,7 @@ La polizia sequestra sul posto la licenza di circolazione se:
 
 <sup>1</sup> Il sequestro della licenza di circolazione e delle targhe, il divieto di continuare a fare uso del veicolo o il sequestro del veicolo sono ammessi se si tratta di veicoli stranieri che sono manifestamente in uno stato non conforme alle prescrizioni.
 
-<sup>2</sup> Il sequestro della licenza di circolazione straniera e delle targhe straniere è pure ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 1959[^67] sull’assicurazione dei veicoli.
+<sup>2</sup> Il sequestro della licenza di circolazione straniera e delle targhe straniere è pure ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 1959[^68] sull’assicurazione dei veicoli.
 
 <sup>3</sup> Le misure ordinate giusta il capoverso 1 devono essere annullate se il veicolo contestato è rimesso in uno stato conforme alle prescrizioni. Se non può essere ripristinato lo stato conforme alle prescrizioni, l’autorità cantonale annulla la licenza e distrugge o oblitera le targhe. Restituisce le licenze all’autorità d’immatricolazione annunciandole che le targhe sono state distrutte o obliterate. Il detentore può esigere la restituzione delle targhe obliterate o la conferma che sono state distrutte.
 
@@ -491,13 +491,13 @@ La polizia sequestra sul posto la licenza di circolazione se:
 
 <sup>2</sup> I documenti di legittimazione come anche le licenze di condurre e di circolazione non possono essere sequestrati.
 
-<sup>3</sup> La polizia vieta al conducente di proseguire la corsa se egli stesso o il veicolo si trovano in uno stato tale da mettere in grave pericolo la circolazione.[^68]
+<sup>3</sup> La polizia vieta al conducente di proseguire la corsa se egli stesso o il veicolo si trovano in uno stato tale da mettere in grave pericolo la circolazione.[^69]
 
 ## Sezione 3: Notifiche degli organi di polizia
 
 ###### Art. 36 Denunce
 
-La polizia notifica all’autorità competente in materia di circolazione stradale del Cantone di domicilio del contravventore le denunce per infrazioni alle norme della circolazione stradale. Non deve essere fatta nessuna notifica se la denuncia si basa sull’articolo 6 capoverso 4 della legge del 18 marzo 2016[^69] sulle multe disciplinari.[^70]
+La polizia notifica all’autorità competente in materia di circolazione stradale del Cantone di domicilio del contravventore le denunce per infrazioni alle norme della circolazione stradale. Non deve essere fatta nessuna notifica se la denuncia si basa sull’articolo 6 capoverso 4 della legge del 18 marzo 2016[^70] sulle multe disciplinari.[^71]
 
 ###### Art. 37 Sospetto di inabilità alla guida
 
@@ -548,7 +548,7 @@ I Cantoni notificano ogni anno all’USTRA:
 - a. i dati rilevati durante i controlli delle merci pericolose giusta l’articolo 48 lettera b numero 1;
 - b. i dati rilevati durante i controlli tecnici giusta l’articolo 48 lettera b numero 2;
 - c. i dati rilevati durante i controlli dei periodi di lavoro, di guida e di controllo giusta l’articolo 48 lettera b numero 3;
-- d. il numero delle aziende sottoposte all’OLR 1[^71] domiciliate nel Cantone e il numero di quelle controllate;
+- d. il numero delle aziende sottoposte all’OLR 1[^72] domiciliate nel Cantone e il numero di quelle controllate;
 - e. le infrazioni alle prescrizioni sui periodi di lavoro, di guida e di riposo commesse da conducenti stranieri in Svizzera e le sanzioni inflitte, nonché le sanzioni per le infrazioni commesse da conducenti svizzeri in uno Stato membro dell’Unione europea.
 
 <sup>2</sup> L’USTRA disciplina la forma delle notifiche e la relativa procedura.
@@ -576,7 +576,7 @@ L’USTRA trasmette:
   alla Commissione europea:
   - 1. un rapporto annuale sui controlli delle merci pericolose,
   - 2. ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo nonché sui controlli tecnici;
-- b.[^72] al «Forum internazionale dei trasporti» (International Transport Forum, ITF) dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE), ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo.
+- b.[^73] al «Forum internazionale dei trasporti» (International Transport Forum, ITF) dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE), ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo.
 
 ## Sezione 3: Trattamento dei dati
 
@@ -589,7 +589,7 @@ L’USTRA trasmette:
 La banca dati serve:
 
 - a. ad allestire statistiche sulle attività di controllo svolte conformemente alla presente ordinanza;
-- b.[^73] alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
+- b.[^74] alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
 
 <sup>3</sup> Non possono essere trattati dati (art. 44–46 e 48) relativi a una persona identificata o identificabile.
 
@@ -645,9 +645,9 @@ La banca dati contiene:
 
 ###### Art. 50 Disposizione transitoria
 
-In deroga all’articolo 20, negli anni 2008 e 2009 devono essere effettuati controlli soltanto nel 2 per cento dei giorni lavorativi annui dei conducenti assoggettati all’OLR 1[^74].
+In deroga all’articolo 20, negli anni 2008 e 2009 devono essere effettuati controlli soltanto nel 2 per cento dei giorni lavorativi annui dei conducenti assoggettati all’OLR 1[^75].
 
-###### Art. 50a[^75]
+###### Art. 50a[^76]
 
 ###### Art. 51 Entrata in vigore
 
@@ -663,68 +663,69 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 [^8]: RS 510.710
 [^9]: [RU 1972 666, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291. RU 2017 6559 all. n. I]. Vedi ora la LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RS 314.1).
 [^10]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^11]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^12]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
 [^13]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
 [^14]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^15]: RS 314.1
-[^16]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^17]: Introdotto dall’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^18]: RS 631.0
-[^19]: Introdotto dall’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^20]: RS 740.1
-[^21]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-[^22]: Abrogato dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4671).
-[^23]: Introdotta dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
-[^24]: Nuova espr. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^25]: RS 941.210
-[^26]: Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
-[^27]: Nuovo testo giusta il n. I 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
-[^28]: Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 2355). Nuovo testo giusta il n. I 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
-[^29]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^30]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^31]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^32]: RS 741.11
-[^33]: RS 941.210
-[^34]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^35]: RS 941.210
-[^36]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^37]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^15]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^16]: RS 314.1
+[^17]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^18]: Introdotto dall’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^19]: RS 631.0
+[^20]: Introdotto dall’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^21]: RS 740.1
+[^22]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^23]: Abrogato dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4671).
+[^24]: Introdotta dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
+[^25]: Nuova espr. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^26]: RS 941.210
+[^27]: Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
+[^28]: Nuovo testo giusta il n. I 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
+[^29]: Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 2355). Nuovo testo giusta il n. I 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
+[^30]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^31]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^32]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^33]: RS 741.11
+[^34]: RS 941.210
+[^35]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^36]: RS 941.210
+[^37]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
 [^38]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^39]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^39]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
 [^40]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
 [^41]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^42]: RS 741.11
-[^43]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^44]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-[^45]: Nuova espr. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^46]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
-[^47]: RS 822.221
-[^48]: RS 822.222
-[^49]: Nuovo testo gisuta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
-[^50]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+[^42]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^43]: RS 741.11
+[^44]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^45]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^46]: Nuova espr. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^47]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
+[^48]: RS 822.221
+[^49]: RS 822.222
+[^50]: Nuovo testo gisuta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
 [^51]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
-[^52]: RS 822.221
-[^53]: RS 822.222
-[^54]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
-[^55]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
-[^56]: RS 741.41
-[^57]: Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giu. 2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1; modificata l’ultima volta dalla direttiva 2003/26/CE, GU L 90 dell’8.4.2003, pag. 37)
-[^58]: RS 741.41
-[^59]: RS 741.11
-[^60]: Direttiva 95/50/CE del Consiglio, del 6 ott. 1995, sull’adozione di procedure uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995, pag. 35); modificata l’ultima volta dalla direttiva 2008/54/CE del Parlamento europeo e del Consiglio, del 17 giu. 2008 (GU L 162 del 21.6.2008, pag. 11), (vedi RU 2009 3139).
-[^61]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^62]: Introdotta dal n. I dell’O del 29 nov. 2013 (RU 2013 4671). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^63]: RS 741.11
-[^64]: RS 741.51
-[^65]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^52]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+[^53]: RS 822.221
+[^54]: RS 822.222
+[^55]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
+[^56]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+[^57]: RS 741.41
+[^58]: Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giu. 2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1; modificata l’ultima volta dalla direttiva 2003/26/CE, GU L 90 dell’8.4.2003, pag. 37)
+[^59]: RS 741.41
+[^60]: RS 741.11
+[^61]: Direttiva (UE) 2022/1999 del Parlamento europeo e del Consiglio del 19 ottobre 2022 relativa a procedure uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L 274 del 24.10.2022, pag. 1). Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 13 nov. 2022.
+[^62]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^63]: Introdotta dal n. I dell’O del 29 nov. 2013 (RU 2013 4671). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^64]: RS 741.11
+[^65]: RS 741.51
 [^66]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^67]: RS 741.31
-[^68]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^69]: RS 314.1
-[^70]: Nuovo testo del per. giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^71]: RS 822.221
-[^72]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^67]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^68]: RS 741.31
+[^69]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^70]: RS 314.1
+[^71]: Nuovo testo del per. giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^72]: RS 822.221
 [^73]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-[^74]: RS 822.221
-[^75]: Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Abrogato dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^74]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^75]: RS 822.221
+[^76]: Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Abrogato dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
