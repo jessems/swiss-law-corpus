@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 1 50.16"
 title: "Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206599/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31767"
 format: "pdf"
 ---
 
 rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes(1) ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Contrat-type de travail avec
 salaires minimaux impératifs des
@@ -38,7 +39,7 @@ Dispositions générales
 Art. 1
 Champ d'application
 1 Sont considérés comme travailleuses et travailleurs du secteur de l'esthétique, au sens du présent contrattype, les esthéticiennes et/ou les prothésistes ongulaires exerçant dans des instituts de beauté, des salons de
-coiffure ou toute autre entreprise, y compris le personnel dont les services ont été loués. (3)
+coiffure ou toute autre entreprise, y compris le personnel dont les services ont été loués.(3)
 2 Le mot « esthéticiennes » s’applique aux travailleurs des deux sexes.
 3 Le présent contrat-type ne s'applique pas aux travailleurs du secteur de l'esthétique soumis à une convention
 collective de travail étendue, sous réserve de la convention collective de la branche du travail temporaire. (3)
@@ -73,28 +74,56 @@ Dommages (art. 321e CO)
 intention de réclamer réparation du préjudice, l’employeur est réputé avoir renoncé à toute prétention.
 
 Chapitre III
-Art. 6
 
 Obligations de l’employeur
-
-Salaires (art. 322 et 360a CO)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes(1) ...
-1 Les salaires minimaux sont les suivants :
 
-fr./mois
-a) Employée qualifiée avec CFC ou durée d'études
-4 110 fr.
+Art. 6
+Salaires (art. 322 et 360a CO)
+1 Les salaires minimaux bruts sont les suivants :
+Catégories salariales
+fr. x 12
+fr. x 13
+
+fr./h.
+
+Employée qualifiée avec
+CFC ou durée d’études
 équivalente
-b) Employée au bénéfice de 4 ans d'expérience
-4 011 fr.
-professionnelle dans la branche
-c) Employée qui n’est ni au bénéfice d’une formation
-4 011 fr.(3)
-professionnelle, ni d’une expérience utile au poste
-2 Le salaire minimum prévu à l'alinéa 1 a un caractère impératif au sens de l'article 360a CO pour une durée de
-travail hebdomadaire de 40 heures.
+
+4 134,00
+
+3 816,00
+
+23,85
+
+Employée au bénéfice de
+4 ans d’expérience
+professionnelle dans la
+branche
+
+4 033,47
+
+3 723,20
+
+23,27
+
+Employée qui n’est ni au
+bénéfice d’une formation
+professionnelle, ni d’une
+expérience utile au poste
+
+4 033,47
+
+3 723,20
+
+23,27(4)
+
+2 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l’article 360a CO; ils sont
+
+calculés pour une durée de travail hebdomadaire de 40 heures.(4)
 3 En cas de travail à temps partiel, le salaire minimum est calculé prorata temporis.
 4 Le caractère impératif des salaires minimaux est prorogé pour une durée de 3 ans, soit jusqu’au 31 décembre
 2023.(3)
@@ -103,20 +132,12 @@ Art. 6bis(2) Registre des heures
 en tout temps sur ses heures de travail, jours de repos, jours fériés et vacances qui lui restent à prendre.
 2 Si l'employeur faillit à son obligation de tenir un registre, l'enregistrement de la durée du travail fait par le
 travailleur vaut moyen de preuve en cas de litige.(3)
-Art. 7
+Art. 7(4)
 Maladie (art. 324a CO)
 1 Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant
 720 jours dans une période de 900 jours. Les primes sont payées paritairement chaque mois, sauf accord écrit
 mettant la totalité des primes à la charge de l’employeur.
-2 En l’absence d’assurance, lorsque les rapports de travail ont duré plus de 3 mois ou ont été conclus pour plus
-de 3 mois, l’employeur verse au travailleur le salaire pour un temps limité s’il est empêché de travailler pour un
-motif visé à l’article 324a, alinéas 1 et 3, CO, selon le barème ci-après :
-a) 3 semaines au cours de la première année de service chez le même employeur;
-b) 1 mois, dès 1 an de service chez le même employeur;(2)
-c) 2 mois, dès 2 ans de service chez le même employeur;(2)
-d) 3 mois, dès 5 ans de service chez le même employeur;(2)
-e) 4 mois, dès 10 ans de service chez le même employeur.(2)
-3 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas
+2 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas
 responsable du défaut d’assurance.
 Art. 8
 Accidents (art. 324b CO)
@@ -145,7 +166,7 @@ i) 31 Décembre.
 Art. 11
 
 Absences justifiées (art. 329, al. 3, CO)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes(1) ...
 1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
@@ -161,6 +182,10 @@ e) 1 jour de congé en cas de décès d’un oncle ou d’une tante.
 le voyage en train, simple course, dure plus de 8 heures, l’employeur accorde un jour de congé payé
 supplémentaire.
 3 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
+4 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
+(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
+(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
+maternité et d'adoption, du 21 avril 2005.(4)
 Art. 12
 Vacances (art. 329a et 329d CO)
 1 La durée des vacances annuelles payées obligatoires est de :
@@ -213,24 +238,19 @@ Dispositions finales
 Art. 17
 Clause abrogatoire
 Le contrat-type de travail des esthéticiennes, du 13 décembre 2011, est abrogé.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes(1) ...
 Art. 18
 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2013.
 Certifié conforme
-silgeneve, 3
-
-rsGE J 1 50.16: Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes(1) ...
 Le président de la Chambre :
 Laurent MOUTINOT
 Annexe(1)
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse
-suivante :
-http://www.ge.ch/legislation/rsg/f/rsg_j1_50p16.html
-Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, s’obtient en divisant
-le salaire mensuel minimum brut par les 173,33 heures travaillées par mois correspondant à un horaire
-hebdomadaire de 40 heures (ex. : employé non qualifié : 4 011 francs/mois : 173,33 heures =
-23,14 francs/heure).(3)
+l'adresse suivante :
+https://silgeneve.ch/legis
 
 RSG
 
@@ -254,6 +274,9 @@ n.t. : préambule, 1/3, 6/1, 6/4, 7/2b, 7/2c,
 a. : annexe (paragraphe 3)
 3. n.t. : 1/1, 1/3, 6/1, 6/4, 6bis/2, 15, annexe
 (paragraphe 2)
+4. n. : 11/4;
+n.t. : 6/1, 6/2, 7;
+a. : annexe (paragraphe 2)
 
 Date
 d'adoption
@@ -277,4 +300,8 @@ vigueur
 
 01.01.2021
 
-silgeneve, 4
+17.12.2021
+
+01.01.2022
+
+Source SILGENEVE PUBLIC, 4
