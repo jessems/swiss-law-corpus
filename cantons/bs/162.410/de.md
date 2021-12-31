@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/5294/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/5348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des
 
 (Ferien- und Urlaubsverordnung, FUV)
 
-Vom 6. Juli 2004 (Stand 1. August 2021)
+Vom 6. Juli 2004 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -171,7 +171,7 @@ beschliesst:
 
 - 1. \* Heirat oder Eintragung der Partnerschaft der Mitarbeiterin bzw. des Mitarbeiters 2 Arbeitstage
 - 2. \* Heirat oder Eintragung der Partnerschaft von nahen Angehörigen 1 Arbeitstag
-- 3. \* Geburt des Kindes der Partnerin zehn Arbeitstage. Der Bezug dieser zehn Arbeitstage hat innert zwölf Monaten zu erfolgen. Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
+- 3. \* Geburt des Kindes der Partnerin zwanzig Arbeitstage. Davon sind mindestens zehn Tage innert sechs Monaten sowie die restlichen Tage innert zwölf Monaten ab Geburt zu beziehen. Innert dieser Rahmenfristen kann der Urlaub unter Berücksichtigung der betrieblichen Verhältnisse auch tageweise bezogen werden. Der Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
 - 4. \* Bei unvorhergesehenen Betreuungsengpässen von eigenen Kindern bzw. nahen Angehörigen können Mitarbeiterinnen und Mitarbeiter, sofern es an der notwendigen Betreuung fehlt, bezahlten Urlaub beanspruchen. Pro Jahr wird hierfür bezahlter Urlaub im Umfang von maximal zehn Arbeitstagen, davon maximal drei Tage pro Ereignis, gewährt.
 - 5. \* …
 - 6. Todesfall von nahen Angehörigen bis 5 Arbeitstage
@@ -288,6 +288,7 @@ KB 10.07.2004
 | 15.12.2020 | 01.01.2021 | § 18 Abs. 1, lit. 4. | geändert | KB 19.12.2020 |
 | 22.06.2021 | 01.08.2021 | § 15c | eingefügt | KB 26.06.2021 |
 | 22.06.2021 | 01.07.2021 | § 18<sup>bis</sup> | eingefügt | KB 26.06.2021 |
+| 28.09.2021 | 01.01.2022 | § 18 Abs. 1, lit. 3. | geändert | KB 02.10.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -303,6 +304,7 @@ KB 10.07.2004
 | § 18 Abs. 1, lit. 1. | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 1, lit. 2. | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 18 Abs. 1, lit. 3. | 14.01.2014 | 01.01.2014 | geändert | - |
+| § 18 Abs. 1, lit. 3. | 28.09.2021 | 01.01.2022 | geändert | KB 02.10.2021 |
 | § 18 Abs. 1, lit. 4. | 15.12.2020 | 01.01.2021 | geändert | KB 19.12.2020 |
 | § 18 Abs. 1, lit. 5. | 05.07.2011 | 10.07.2011 | geändert | - |
 | § 18 Abs. 2 | 11.07.2006 | 10.12.2006 | geändert | - |
