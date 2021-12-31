@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Ordonnance du 21 novembre 2007 sur l'harmonisation de registres (OHR)"
 short: "OHR"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-868-20170101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-868-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’harmonisation de registres
 
 (OHR)
 
-du 21 novembre 2007 (Etat le 1<sup>er</sup> janvier 2017)
+du 21 novembre 2007 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -28,7 +28,9 @@ arrête:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> Dans le cadre de l’harmonisation de registres, la présente ordonnance règle
+<sup>1</sup>
+
+Dans le cadre de l’harmonisation de registres, la présente ordonnance règle:
 
 - a. la tenue des registres officiels de personnes (registres);
 - b. l’échange de données entre les registres;
@@ -36,14 +38,14 @@ arrête:
 
 <sup>2</sup> Elle règle par ailleurs la plateforme centrale informatique de communication de la Confédération (sedex).
 
-<sup>3</sup> Elle contient des dispositions complémentaires sur le numéro d’assuré AVS.
+<sup>3</sup> Elle contient des dispositions complémentaires sur le numéro AVS[^2].
 
 ###### Art. 2 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-- a.[^2] *ménage privé:*l’ensemble des personnes qui occupent le même logement dans le même bâtiment;
-- a<sup>bis</sup>.[^3]
+- a.[^3] *ménage privé:*l’ensemble des personnes qui occupent le même logement dans le même bâtiment;
+- a<sup>bis</sup>.[^4]
   *ménages collectifs:*
   - 1. les homes pour personnes âgées et les établissements médico-sociaux,
   - 2. les foyers et les maisons d’éducation pour enfants et adolescents,
@@ -80,7 +82,7 @@ Les services qui tiennent les registres visés à l’art. 2 LHR sont personnell
 
 <sup>4</sup> L’OFS est l’unité responsable de sedex à la Confédération. Il peut en confier l’exploitation à des tiers.
 
-###### Art. 6 Echange de données entre les registres des habitants
+###### Art. 6 Échange de données entre les registres des habitants
 
 <sup>1</sup> L’échange de données entre les registres des habitants lors d’arrivées et de départs se fait de manière continue.
 
@@ -94,7 +96,7 @@ Les services qui tiennent les registres visés à l’art. 2 LHR sont personnell
 
 <sup>2</sup> L’OFS peut contrôler la qualité des données livrées. S’il constate que celles-ci sont incomplètes ou erronées, il peut ordonner une nouvelle livraison pour le même jour de référence; il précise alors quelles données doivent lui être livrées encore une fois et la date de leur livraison.
 
-<sup>3</sup> Le contenu et la périodicité des livraisons de données sont réglés par l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^4].
+<sup>3</sup> Le contenu et la périodicité des livraisons de données sont réglés par l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^5].
 
 ###### Art. 8 Livraison de données des registres cantonaux à l’OFS
 
@@ -176,7 +178,7 @@ Ce service de validation contrôle que:
 
 <sup>1</sup> Toute transmission de données via sedex effectuée à d’autres fins officielles doit se faire conformément aux directives de l’OFS.
 
-<sup>2</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^5].
+<sup>2</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^6].
 
 ###### Art. 16 Protection des données
 
@@ -194,45 +196,45 @@ L’Office fédéral de l’informatique et de la télécommunication délivre �
 
 - a. à vérifier leur signature électronique;
 - b. à les authentifier;
-- c. à crypter les données électroniques qui leur sont destinées.[^6]
+- c. à crypter les données électroniques qui leur sont destinées.[^7]
 
-<sup>4</sup> …[^7]
+<sup>4</sup> …[^8]
 
-# Section 5 Numéro d’assuré AVS
+# Section 5 Numéro AVS
 
-###### Art. 18 Annonce d’utilisation systématique du numéro d’assuré AVS à la Centrale de compensation (CdC)
+###### Art. 18 Annonce d’utilisation systématique du numéro AVS à la Centrale de compensation (CdC)
 
-Le service compétent au sens de l’art. 9 LHR annonce collectivement, pour tous les services du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR, l’utilisation systématique du numéro d’assuré, conformément à l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^8], à la Centrale de compensation (CdC).
+Le service compétent au sens de l’art. 9 LHR annonce collectivement, pour tous les services du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR, l’utilisation systématique du numéro AVS, conformément à l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^9], à la Centrale de compensation (CdC).
 
 ###### Art. 19 Première mise à jour complète des registres au sein du canton
 
-<sup>1</sup> Le service compétent au sens de l’art. 9 LHR s’assure que tous les services au sein du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR demandent la première attribution globale et la communication du numéro d’assuré AVS.
+<sup>1</sup> Le service compétent au sens de l’art. 9 LHR s’assure que tous les services au sein du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR demandent la première attribution globale et la communication du numéro AVS.
 
-<sup>2</sup> La procédure pour l’attribution et la communication du numéro est faite selon les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^9].
+<sup>2</sup> La procédure pour l’attribution et la communication du numéro est faite selon les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^10].
 
 <sup>3</sup> L’OFS coordonne l’attribution et la communication d’entente avec la CdC et les services compétents au sens de l’art. 9 LHR.
 
 <sup>4</sup> D’entente avec les services compétents au sens de l’art. 9 LHR, l’OFS fixe comment, à partir de quelle date et par rapport à quel jour de référence les données cantonales nécessaires à l’attribution et à la communication peuvent être livrées à la CdC.
 
-<sup>5</sup> La CdC transmet le numéro d’assuré aux services qui tiennent les registres et leur redonne les informations qu’ils avaient livrées en vue de l’attribution ou de la communication. Elle fournit de plus les données personnelles officielles provenant des systèmes d’information Infostar et SYMIC.
+<sup>5</sup> La CdC transmet le numéro AVS aux services qui tiennent les registres et leur redonne les informations qu’ils avaient livrées en vue de l’attribution ou de la communication. Elle fournit de plus les données personnelles officielles provenant des systèmes d’information Infostar et SYMIC.
 
 ###### Art. 20 Communication au sein du canton
 
-<sup>1</sup> Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR peuvent communiquer le numéro d’assuré aux services et institutions qui sont autorisés en vertu de lois fédérales ou cantonales à utiliser systématiquement le numéro d’assuré pour accomplir leurs tâches légales.
+<sup>1</sup> Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR peuvent communiquer le numéro AVS aux services et institutions qui sont autorisés en vertu de lois fédérales ou cantonales à utiliser systématiquement le numéro AVS pour accomplir leurs tâches légales.
 
 <sup>2</sup> Dans ce cas, la perception d’émoluments relève du droit cantonal.
 
 ###### Art. 21 Mise à jour des registres fédéraux
 
-<sup>1</sup> La première attribution globale et la communication du numéro d’assuré aux registres visés à l’art. 2, al. 1, LHR sont réglées par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^10].
+<sup>1</sup> La première attribution globale et la communication du numéro AVS aux registres visés à l’art. 2, al. 1, LHR sont réglées par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^11].
 
 <sup>2</sup> L’OFS coordonne la communication d’entente avec la CdC et les services chargés de tenir ces registres.
 
 <sup>3</sup> L’OFS fixe comment, à partir de quelle date et par rapport à quel jour de référence les données nécessaires à l’attribution et à la communication peuvent être livrées à la CdC.
 
-###### Art. 22 Mise à jour du numéro d’assuré AVS
+###### Art. 22 Mise à jour du numéro AVS
 
-Les registres tiennent le numéro d’assuré AVS à jour.
+Les registres tiennent le numéro AVS à jour.
 
 # Section 6 Services cantonaux
 
@@ -272,7 +274,7 @@ L’OFS utilise le répertoire d’adresses uniquement à des fins statistiques,
 
 ###### Art. 28 Délais
 
-<sup>1</sup> L’harmonisation des registres et l’inscription du numéro d’assuré AVS dans les registres visés à l’art. 2 LHR sont achevées au plus tard le 15 janvier 2010.
+<sup>1</sup> L’harmonisation des registres et l’inscription du numéro AVS dans les registres visés à l’art. 2 LHR sont achevées au plus tard le 15 janvier 2010.
 
 <sup>2</sup> L’EGID est géré dans tous les registres des habitants au plus tard à partir du 15 janvier 2010, l’EWID au plus tard à partir du 31 décembre 2012.
 
@@ -296,20 +298,21 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 
 Annexe
 
-(Art. 30)
+(art. 30)
 
 # Modification du droit en vigueur
 
-…[^11]
+…[^12]
 
 [^1]: RS 431.02
-[^2]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
-[^3]: Introduit par le ch. 3 de l’annexe à l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
-[^4]: RS 431.012.1
-[^5]: RS 431.09
-[^6]: Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^7]: Abrogé par le ch. II 7 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, avec effet au 1er janv. 2017 (RO 2016 4667).
-[^8]: RS 831.101
+[^2]: Nouvelle expression selon l’annexe ch. II 14 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
+[^3]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
+[^4]: Introduit par l’annexe ch. 3 de l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
+[^5]: RS 431.012.1
+[^6]: RS 431.09
+[^7]: Nouvelle teneur selon l’annexe ch. II 7 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^8]: Abrogé par l’annexe ch. II 7 de l’O du 23 nov. 2016 sur la signature électronique, avec effet au 1er janv. 2017 (RO 2016 4667).
 [^9]: RS 831.101
 [^10]: RS 831.101
-[^11]: Les mod. peuvent être consultées au RO 2007 6719.
+[^11]: RS 831.101
+[^12]: Les mod. peuvent être consultées au RO 2007 6719.
