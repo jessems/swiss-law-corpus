@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/786"
 title: "Ordinanza del 23 novembre 2016 sullo scambio automatico internazionale di informazioni a fini fiscali (OSAIn)"
 short: "OSAIn"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-786-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-786-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 653.11
 
-Ordinanza <br>sullo scambio automatico internazionale <br>di informazioni a fini fiscali
+Ordinanza <br>sullo scambio automatico internazionale di informazioni a fini fiscali
 
 (OSAIn)
 
-del 23 novembre 2016 (Stato 1° gennaio 2021)
+del 23 novembre 2016 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -279,7 +279,7 @@ Prima di soddisfare un diritto esigibile l’istituto finanziario svizzero tenut
 
 I Cantoni comunicano all’AFC entro due mesi dalla fine di ogni anno civile:
 
-- a. il numero d’assicurato AVS delle persone fisiche imponibili illimitatamente nel proprio Cantone;
+- a. il numero AVS[^21] delle persone fisiche imponibili illimitatamente nel proprio Cantone;
 - b. il numero d’identificazione delle imprese attribuito agli enti imponibili illimitatamente nel proprio Cantone.
 
 <sup>2</sup> L’AFC attribuisce ai Cantoni le informazioni trasmesse automaticamente dall’estero basandosi sulle suddette comunicazioni ed eventualmente su altri dati che, secondo l’accordo applicabile, sono necessari ai fini dell’identificazione.
@@ -306,13 +306,13 @@ L’AFC può procedere al trattamento dei dati personali che le sono trasmessi i
 
 L’AFC distrugge i dati al più tardi entro 20 anni a contare dalla fine dell’anno civile in cui li ha ricevuti.
 
-# Sezione 11: Disposizioni finali[^21]
+# Sezione 11: Disposizioni finali[^22]
 
-###### Art. 35a[^22] Disposizione transitoria della modifica dell’11 novembre 2020
+###### Art. 35a[^23] Disposizione transitoria della modifica dell’11 novembre 2020
 
-In relazione ai conti già aperti il giorno antecedente l’entrata in vigore della modifica dell’11 novembre 2020 e per i quali l’istituto finanziario svizzero tenuto alla comunicazione dispone di un’autocertificazione che non contiene un numero d’identificazione fiscale, si applicano le regole secondo la sezione I parte C dell’allegato all’Accordo multilaterale del 29 ottobre 2014[^23] tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari.
+In relazione ai conti già aperti il giorno antecedente l’entrata in vigore della modifica dell’11 novembre 2020 e per i quali l’istituto finanziario svizzero tenuto alla comunicazione dispone di un’autocertificazione che non contiene un numero d’identificazione fiscale, si applicano le regole secondo la sezione I parte C dell’allegato all’Accordo multilaterale del 29 ottobre 2014[^24] tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari.
 
-###### Art. 36 Entrata in vigore[^24]
+###### Art. 36 Entrata in vigore[^25]
 
 La presente ordinanza entra in vigore il 1° gennaio 2017.
 
@@ -327,7 +327,7 @@ Allegato
   *«Un’istituzione finanziaria tenuta alla comunicazione può considerare un conto finanziario che è una quota di un membro in un contratto di assicurazione di gruppo per il quale è misurabile un valore maturato o in un contratto di rendita di gruppo come un conto finanziario che non è un conto oggetto di comunicazione fino alla data in cui un importo è dovuto al dipen**dente/titolare di un certificato o beneficiario, se il conto finanziario che è una quota di un membro in un contratto di assicurazione di gruppo per il quale è misurabile un valore maturato o in un contratto di rendita di gruppo soddisfa i seguenti requisiti:*
   - *a)* *il contratto di assicurazione di gruppo per il quale è misurabile un valore maturato o il contratto di rendita di gruppo è emesso nei confronti di un datore di lavoro e copre 25 o più dipendenti/titolari di certificato;*
   - *b)* *i dipendenti/titolari di certificato sono abilitati a ricevere qualsiasi valore contrattuale connesso alle loro quote e a nominare dei beneficiari per l’indennità dovuta al momento del decesso del dipendente; e*
-  - *c)* *l’importo aggregato dovuto a ciascun dipendente/titolare di certificato o beneficiario non supera 1 000 000 USD**.*
+  - *c)* *l’importo aggregato dovuto a ciascun dipendente/titolare di certificato o beneficiario non supera 1 000 000 USD.*
 - *Per «contratto di assicurazione di gruppo per il quale è misurabile un valore maturato» si intende un contratto di assicurazione di gruppo che i) prevede una copertura per le persone fisiche che sono affiliate tramite un datore di lavoro, un’associazione professionale, un sindacato o un’altra associa**zione o un altro gruppo e ii) applica un premio a ciascun membro del gruppo (o membro di una categoria al suo interno) che è determinato indipendentemente dalle condizioni di salute del singolo a parte l’età, il genere e l’eventuale tabagismo del membro (o della categoria di membri) del gruppo.*
 - *Per «contratto di rendita di gruppo» si intende un contratto di rendita i cui beneficiari sono persone fisiche affiliate tramite un datore di lavoro, un’associazione professionale, un sindacato o un’altra associazione o un altro gruppo.»*
 - 2. Anziché la nozione di «conto preesistente» così come definita nello SCC o in un accordo applicabile si applica quanto segue:
@@ -341,7 +341,7 @@ Allegato
     - *iii.* *relativamente a un conto finanziario che è oggetto di procedure AML/KYC, all’istituzione finanziaria tenuta alla comunicazione è permesso ottemperare a tali procedure per il conto finanziario basandosi sulle procedure AML/KYC espletate per il conto preesistente di cui alla parte C punto 9 lettera a, e*
     - *iv.* *l’apertura del conto finanziario non richiede la fornitura di informazioni sul cliente nuove, aggiuntive o modificate da parte del titolare del conto se non ai fini dello standard comune di comunicazione.»*
 - 3. Anziché la nozione di «entità collegata» così come definita nello SCC o in un accordo applicabile si applica quanto segue:
-- *«**Un’entità è un’**«entità collegata»**di un’altra entità se: i) una delle due entità controlla l’altra entità; ii) le due entità sono soggette a controllo comune; o iii) le due entità sono entità di investimento di cui alla parte A punto 6 lettera b, sono soggette a gestione comune e tale gestione adempie gli obblighi di adeguata verifica in materia fiscale di tali entità di investimento. A tal fine, il controllo comprende il possesso diretto o indiretto di più del 50 % dei diritti di voto e del valore in un’entità.**»*
+- *«Un’entità è un’«entità collegata» di un’altra entità se: i) una delle due entità controlla l’altra entità; ii) le due entità sono soggette a controllo comune; o iii) le due entità sono entità di investimento di cui alla parte A punto 6 lettera b, sono soggette a gestione comune e tale gestione adempie gli obblighi di adeguata verifica in materia fiscale di tali entità di investimento. A tal fine, il controllo comprende il possesso diretto o indiretto di più del 50 % dei diritti di voto e del valore in un’entità.»*
 
 [^1]: RS 653.1
 [^2]: Abrogato dal n. I dell’O del 7 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4333).
@@ -363,7 +363,8 @@ Allegato
 [^18]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5251).
 [^19]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5251).
 [^20]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5251).
-[^21]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5251).
-[^22]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5251).
-[^23]: RS 0.653.1
-[^24]: Introdotta dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5251).
+[^21]: Nuova espr. giusta l’all. n. II 25 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^22]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5251).
+[^23]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5251).
+[^24]: RS 0.653.1
+[^25]: Introdotta dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5251).
