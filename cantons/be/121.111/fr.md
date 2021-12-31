@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Kantons- und Gemeindebürgerrecht"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200885/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -16,24 +16,22 @@ format: "pdf"
 Ordonnance
 sur le droit de cité cantonal et le droit de cité communal (Ordonnance sur
 le droit de cité, ODC)
-du 20.09.2017 (état au 01.04.2021)
+du 20.09.2017 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 22, alinéa 3 et 29 de la loi du 13 juin 2017 sur le droit de cité
-cantonal et le droit de cité communal (loi sur le droit de cité, LDC) 1),
+cantonal et le droit de cité communal (loi sur le droit de cité, LDC)1),
 sur proposition de la Direction de la police et des affaires militaires, *
 arrête:
 
 1 Généralités
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance contient les dispositions d'exécution de la LDC.
 2
 
 Elle règle en particulier les compétences et concrétise et complète les conditions applicables à l'acquisition et à la perte des droits de cité cantonal et communal ainsi que la procédure.
-Art. 2
-Compétences
+Art. 2 Compétences
 1
 La Direction de la sécurité a compétence pour *
 a
@@ -91,8 +89,7 @@ et cantonal d'une personne (art. 43, al. 1 LN);
 recourir contre les décisions rendues par les autorités administratives de
 la Confédération en matière de droit de cité (art. 47, al. 2 LN).
 
-Art. 3
-Droit de cité en cas de une fusion de communes
+Art. 3 Droit de cité en cas de une fusion de communes
 1
 Les demandes formulées sur la base des articles 3, alinéa 2 et 31 LDC
 doivent être soumises par écrit à l'OPOP, au moyen du formulaire officiel accompagné d'une copie du passeport ou de la carte d'identité. *
@@ -122,8 +119,7 @@ leur volonté par écrit.
 
 2 Naturalisations ordinaires
 2.1 Personnes de nationalité suisse
-Art. 4
-Demande
+Art. 4 Demande
 1
 La demande d'admission au droit de cité ou au droit de bourgeoisie doit être
 déposée auprès de la commune concernée au moyen du formulaire officiel accompagné des documents requis.
@@ -143,8 +139,7 @@ copie du passeport ou de la carte d'identité.
 4
 Les communes déterminent les autres documents qui doivent être joints à la
 demande.
-Art. 5
-Attestation du lien étroit
+Art. 5 Attestation du lien étroit
 1
 Les personnes de nationalité suisse attestent de leur lien étroit avec la commune sur le formulaire officiel.
 2
@@ -158,8 +153,7 @@ d'une durée de résidence de plusieurs années,
 d'une relation familiale particulière, ou
 de prestations d'ordre professionnel, culturel ou social.
 
-Art. 6
-Décision communale et transmission du dossier
+Art. 6 Décision communale et transmission du dossier
 1
 Les communes consignent les faits déterminants pour l'admission au droit de
 cité ou au droit de bourgeoisie dans leur décision de préavis favorable.
@@ -178,8 +172,7 @@ Elles transmettent à l'OPOP toutes les décisions finales entrées en force, ac
 
 2.2 Personnes étrangères
 2.2.1 Conditions matérielles
-Art. 7
-Test de naturalisation en général
+Art. 7 Test de naturalisation en général
 1
 Les personnes étrangères doivent passer un test de naturalisation organisé
 par la commune avant de déposer une demande auprès de cette dernière.
@@ -214,10 +207,9 @@ c
 ont suivi une formation du degré secondaire II selon un programme d'enseignement suisse ou une formation du degré tertiaire en Suisse.
 5
 Les circonstances personnelles de la personne étrangère au sens de l'article 9, lettres a, b et c, chiffre 1 de l'ordonnance fédérale du 17 juin 2016 sur
-sur la nationalité suisse (ordonnance sur la nationalité, OLN) 1) doivent être
+sur la nationalité suisse (ordonnance sur la nationalité, OLN)3) doivent être
 prises en compte de manière appropriée dans des cas dûment justifiés.
-Art. 8
-Organisation du test de naturalisation
+Art. 8 Organisation du test de naturalisation
 1
 Les communes veillent à ce qu'un test de naturalisation soit organisé au
 moins trois fois par an. Elles peuvent s'associer pour accomplir cette tâche ou
@@ -226,12 +218,11 @@ la déléguer à des prestataires publics ou privés.
 
 Les coûts du test sont intégralement à la charge de la personne étrangère.
 
-Art. 9
-
-Conséquences de la réussite ou de l'échec au test de naturalisation
+Art. 9 Conséquences de la réussite ou de l'échec au test de naturalisation
 1
 Une attestation est émise en cas de réussite au test de naturalisation.
-1)
+
+3)
 
 RS 141.01
 
@@ -247,8 +238,7 @@ avec les conditions de vie suisses et locales conformément à l'article 12, ali
 3
 
 En cas d'échec au test de naturalisation, la personne étrangère se voit recommander de suivre un cours de naturalisation.
-Art. 10
-Attestation écrite (déclaration personnelle)
+Art. 10 Attestation écrite (déclaration personnelle)
 1
 Les personnes étrangères confirment, en signant une attestation écrite sur le
 formulaire officiel,
@@ -264,9 +254,7 @@ d
 qu'elles encouragent l'intégration des membres de leur famille.
 2
 L'attestation écrite doit être signée par toutes les personnes étrangères à partir de l'âge de 16 ans révolus.
-Art. 11
-
-Respect de la sécurité et de l'ordre publics sous l'angle de la délinquance
+Art. 11 Respect de la sécurité et de l'ordre publics sous l'angle de la délinquance
 1
 Les inscriptions au casier judiciaire informatisé VOSTRA visées à l'article 4
 OLN empêchent la naturalisation.
@@ -294,8 +282,7 @@ d'une copie de la demande de naturalisation et de l'extrait du casier judiciaire
 pour les particuliers qui leur ont été remis, des informations sur d'éventuelles
 inscriptions dans le casier judiciaire informatisé VOSTRA qui pourraient revêtir
 une pertinence pour la procédure de naturalisation en cours. *
-Art. 12
-Attestation des connaissances linguistiques
+Art. 12 Attestation des connaissances linguistiques
 1
 De bonnes connaissances de la langue officielle au sens de l'article 12, alinéa 1, lettre d LDC sont données lorsque la personne étrangère dispose de
 compétences linguistiques du niveau B1 à l'oral et A2 à l'écrit du Cadre européen commun de référence pour les langues (CECR) défini par le Conseil de
@@ -315,8 +302,7 @@ appropriée dans des cas dûment justifiés.
 
 Les coûts liés à l'obtention de l'attestation des connaissances linguistiques
 sont intégralement à la charge de la personne étrangère.
-Art. 13
-Participation à la vie économique ou acquisition d'une formation
+Art. 13 Participation à la vie économique ou acquisition d'une formation
 1
 L'appréciation de la participation à la vie économique ou de l'acquisition d'une
 formation se fonde sur les articles 7, alinéas 1 et 2 OLN et 12, alinéa 1, lettre c
@@ -344,8 +330,7 @@ LDC.
 
 Les remboursements effectués sont portés en compensation des prestations
 le plus récemment perçues.
-Art. 14
-Respect des engagements financiers
+Art. 14 Respect des engagements financiers
 1
 Les personnes étrangères doivent respecter leurs engagements financiers.
 Pour en attester, elles présentent un extrait du registre des poursuites pour
@@ -368,16 +353,14 @@ ou qu'un accord existant n'est pas respecté.
 Les personnes qui sont mariées ou liées par un partenariat enregistré assument solidairement leurs engagements financiers.
 
 2.2.2 Procédure
-Art. 15
-Demande
+Art. 15 Demande
 1
 La demande de naturalisation doit être déposée auprès de la commune dont
 le droit de cité est sollicité au moyen du formulaire officiel accompagné des documents requis.
 2
 
 Les personnes étrangères et les communes doivent utiliser le formulaire officiel mis à leur disposition par l'OPOP. *
-Art. 16
-Documents à joindre à la demande
+Art. 16 Documents à joindre à la demande
 1
 La demande de naturalisation doit être accompagnée des documents suivants:
 a
@@ -423,15 +406,13 @@ m attestation écrite et signée au sens de l'article 10.
 2
 Les communes déterminent les autres documents qui doivent être joints à la
 demande.
-Art. 17
-Langue de la procédure
+Art. 17 Langue de la procédure
 1
 La langue de la procédure dépend de la langue officielle déterminante pour la
 naturalisation en vertu de l'article 12, alinéa 1, lettre d LDC.
-Art. 18
-Étapes de la procédure
+Art. 18 Étapes de la procédure
 1
-Les communes mènent les enquêtes nécessaires à l'évaluation de l'intégration en vertu des prescriptions cantonales; elles ont un entretien de naturalisation avec la personne étrangère et examinent le respect des conditions de na turalisation.
+Les communes mènent les enquêtes nécessaires à l'évaluation de l'intégration en vertu des prescriptions cantonales; elles ont un entretien de naturalisation avec la personne étrangère et examinent le respect des conditions de naturalisation.
 
 9
 
@@ -455,8 +436,7 @@ L'OPOP examine la demande après le préavis communal, mène d'autres enquêtes 
 Les communes doivent utiliser les formulaires officiels mis à leur disposition
 par l'OPOP pour établir le rapport d'enquête et la décision relative au préavis
 sur l'octroi du droit de cité communal. *
-Art. 19
-Entretien de naturalisation
+Art. 19 Entretien de naturalisation
 1
 L'entretien individuel de naturalisation a lieu avec chaque personne étrangère
 dans les locaux de la commune; il fait l'objet d'un procès-verbal.
@@ -469,8 +449,7 @@ Il a lieu pour les enfants à partir de la douzième année et tient compte de l
 La commune contrôle l'identité de la personne étrangère sur la base de son
 passeport, de sa carte d'identité ou, exceptionnellement, d'autres documents
 appropriés.
-Art. 20
-Déménagement en cours de procédure
+Art. 20 Déménagement en cours de procédure
 1
 La demande de naturalisation devient sans objet si la personne étrangère
 transfère son domicile dans une autre commune avant le préavis communal
@@ -490,8 +469,7 @@ fin à son séjour en Suisse au sens de l'article 33, alinéa 3 LN.
 10
 
 2.3 Dispositions communes
-Art. 21
-Délais de traitement
+Art. 21 Délais de traitement
 1
 Les communes émettent leur préavis sur l'octroi du droit de cité dans un délai
 qui, en règle générale, ne doit pas dépasser douze mois à réception du dossier
@@ -505,14 +483,12 @@ commune.
 
 Les délais ne courent pas pendant la suspension de la procédure ni pendant
 le traitement de la demande par l'autorité fédérale.
-Art. 22
-Suspension
+Art. 22 Suspension
 1
 Lorsqu'une autre procédure aura des répercussions sur les conditions de naturalisation, les communes et le canton peuvent, avec l'accord de la personne
 requérante, suspendre la procédure de naturalisation une fois pour une durée
 de deux ans au maximum.
-Art. 23
-Communication
+Art. 23 Communication
 1
 L'OPOP communique *
 a
@@ -529,8 +505,7 @@ La commune communique la décision d'admission au droit de cité ou au droit
 de bourgeoisie à la personne requérante, après son entrée en force.
 
 3 Libération
-Art. 24
-Demande
+Art. 24 Demande
 1
 La demande de libération du droit de cité d'une commune municipale ou
 mixte doit être soumise à l'OPOP. *
@@ -542,8 +517,7 @@ La demande de libération du droit de bourgeoisie doit être soumise à la commu
 
 121.111
 
-Art. 25
-Communication
+Art. 25 Communication
 1
 La commune bourgeoise communique la libération du droit de bourgeoisie à
 l'OPOP après son entrée en force et y joint le dossier complet de la procédure. *
@@ -554,8 +528,7 @@ l'office de l'état civil responsable de l'enregistrement après son entrée en
 force. *
 
 4 Archivage et consultation des dossiers, émoluments
-Art. 26
-Archivage et consultation des dossiers
+Art. 26 Archivage et consultation des dossiers
 1
 Les dossiers relatifs aux procédures d'admission au droit de cité ou au droit
 de bourgeoisie et de libération sont conservés par l'OPOP. *
@@ -563,8 +536,7 @@ de bourgeoisie et de libération sont conservés par l'OPOP. *
 
 Les communes peuvent consulter gratuitement les dossiers qui les
 concernent.
-Art. 27
-Émoluments
+Art. 27 Émoluments
 1
 Les communes facturent en même temps les émoluments communaux et
 cantonaux aux personnes requérantes après qu'elles ont émis un préavis favorable quant à l'octroi du droit de cité ou du droit de bourgeoisie.
@@ -578,36 +550,53 @@ L'OPOP exige des communes au moins une fois par année qu'elles lui reversent le
 4
 
 Le montant des émoluments cantonaux est régi par l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur
-les émoluments, OEmo)1).
+les émoluments, OEmo)4).
 
-5 Dispositions finales
-Art. 28
-Modification d'un acte législatif
+4a Protection des données *
+Art. 27a *
 1
-L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments, OEmo) 2) est modifiée.
+Les autorités compétentes en matière de naturalisation peuvent utiliser des
+systèmes électroniques de traitement des données pour traiter les données
+dans leur champ d'activité.
 
-1)
-2)
+4)
 
-RSB 154.21
 RSB 154.21
 
 121.111
 
 12
 
-Art. 29
-Abrogration d'un acte législatif
+2
+
+Les collaborateurs et collaboratrices des autorités compétentes en matière de
+naturalisation n'ont accès qu'aux données de leur champ d'activité dans les
+systèmes électroniques cantonaux de traitement des données.
+3
+
+Le traitement, la conservation et la destruction de données dans les systèmes
+de traitement des données sont régis par la loi du 19 février 1986 sur la protection des données (LCPD)5).
+
+5 Dispositions finales
+Art. 28 Modification d'un acte législatif
 1
-L'ordonnance du 1er mars 2006 sur la procédure de naturalisation et d'admission au droit de cité (ordonnance sur la naturalisation, ONat) (RSB 121.111) est
-abrogée.
-Art. 30
-Entrée en vigueur
+L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
+cantonale (ordonnance sur les émoluments, OEmo)6) est modifiée.
+Art. 29 Abrogration d'un acte législatif
+1
+L'ordonnance du 1er mars 2006 sur la procédure de naturalisation et d'admission au droit de cité (ordonnance sur la naturalisation, ONat) (RSB 121.111)
+est abrogée.
+Art. 30 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2018.
 
 Berne, le 20 septembre 2017
+
+5)
+6)
+
+RSB 152.04
+RSB 154.21
 
 Au nom du Conseil-exécutif,
 le président: Pulver
@@ -640,6 +629,8 @@ Décision
 24.02.2021
 24.02.2021
 24.02.2021
+03.11.2021
+03.11.2021
 
 Entrée en vigueur
 01.01.2018
@@ -663,6 +654,8 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -691,6 +684,8 @@ Art. 25 al. 1
 Art. 25 al. 2
 Art. 26 al. 1
 Art. 27 al. 3
+Titre 4a
+Art. 27a
 
 première version
 modifié
@@ -713,6 +708,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
 
 17-046
 21-020
@@ -735,6 +732,8 @@ modifié
 21-020
 21-020
 21-020
+21-101
+21-101
 
 121.111
 
@@ -766,6 +765,8 @@ Art. 25 al. 1
 Art. 25 al. 2
 Art. 26 al. 1
 Art. 27 al. 3
+Titre 4a
+Art. 27a
 
 20.09.2017
 24.02.2021
@@ -788,6 +789,8 @@ Art. 27 al. 3
 24.02.2021
 24.02.2021
 24.02.2021
+03.11.2021
+03.11.2021
 
 Entrée en vigueur
 01.01.2018
@@ -811,6 +814,8 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 
 Modification
 
@@ -837,6 +842,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
 
 17-046
 21-020
@@ -859,3 +866,5 @@ modifié
 21-020
 21-020
 21-020
+21-101
+21-101

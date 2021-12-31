@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200885/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Kantons- und Gemeindebürgerrecht (Kantonale
 Bürgerrechtsverordnung, KBüV)
-vom 20.09.2017 (Stand 01.04.2021)
+vom 20.09.2017 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 22 Absatz 3 und Artikel 29 des Gesetzes vom 13. Juni 2017
@@ -26,16 +26,14 @@ auf Antrag der Polizei- und Militärdirektion, *
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Verordnung enthält die Ausführungsbestimmungen zum KBüG.
 2
 
 Sie regelt insbesondere die Zuständigkeiten und konkretisiert und ergänzt die
 Voraussetzungen für den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts sowie das Verfahren.
-Art. 2
-Zuständigkeiten
+Art. 2 Zuständigkeiten
 1
 Die Sicherheitsdirektion ist zuständig für *
 a
@@ -91,8 +89,7 @@ BüG),
 die Beschwerdeführung gegen Entscheide der Verwaltungsbehörden des
 Bundes in Bürgerrechtssachen (Art. 47 Abs. 2 BüG).
 
-Art. 3
-Bürgerrecht nach Gemeindezusammenschlüssen
+Art. 3 Bürgerrecht nach Gemeindezusammenschlüssen
 1
 Die Anträge nach Artikel 3 Absatz 2 KBüG und Artikel 31 KBüG sind auf dem
 amtlichen Formular unter Beilage einer Kopie des Reisepasses oder der Identitätskarte schriftlich beim ABEV einzureichen. *
@@ -102,7 +99,8 @@ Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft l
 gemeinsam stellen.
 3
 
-Kinder können in den Antrag der Eltern oder eines Elternteils einbezogen werden, wenn
+Kinder können in den Antrag der Eltern oder eines Elternteils einbezogen
+werden, wenn
 a
 b
 
@@ -120,8 +118,7 @@ Willen schriftlich zu erklären.
 
 2 Ordentliche Einbürgerungen
 2.1 Schweizerinnen und Schweizer
-Art. 4
-Gesuch
+Art. 4 Gesuch
 1
 Das Einbürgerungsgesuch oder das Einburgerungsgesuch ist auf dem amtlichen Gesuchsformular zusammen mit den erforderlichen Unterlagen bei der
 Gemeinde einzureichen, um deren Bürgerrecht oder Burgerrecht ersucht wird.
@@ -139,8 +136,7 @@ b
 Kopie des Reisepasses oder der Identitätskarte.
 4
 Die Gemeinden bestimmen, welche weiteren Unterlagen dem Gesuch beizulegen sind.
-Art. 5
-Nachweis der engen Verbundenheit
+Art. 5 Nachweis der engen Verbundenheit
 1
 Schweizerinnen und Schweizer weisen die enge Verbundenheit mit der
 Gemeinde im amtlichen Gesuchsformular nach.
@@ -155,8 +151,7 @@ langjährigen Wohnsitz,
 besondere Verbindung familiärer Art oder
 berufliche, kulturelle oder soziale Leistungen.
 
-Art. 6
-Kommunaler Entscheid und Aktenweitergabe
+Art. 6 Kommunaler Entscheid und Aktenweitergabe
 1
 Die Gemeinden halten die für die Einbürgerung oder Einburgerung massgebenden Sachverhalte im Entscheid über die Zusicherung des Gemeindebürgerrechts oder des Gemeindeburgerrechts fest.
 2
@@ -174,8 +169,7 @@ Die Gemeinden leiten dem ABEV sämtliche rechtskräftige verfahrensabschliessend
 
 2.2 Ausländerinnen und Ausländer
 2.2.1 Materielle Voraussetzungen
-Art. 7
-Einbürgerungstest im Allgemeinen
+Art. 7 Einbürgerungstest im Allgemeinen
 1
 Ausländerinnen und Ausländer haben vor der Gesuchseinreichung bei der
 Gemeinde einen von dieser organisierten Einbürgerungstest zu absolvieren.
@@ -201,27 +195,26 @@ bestanden, wenn mindestens 60 Prozent der Fragen korrekt beantwortet worden sind
 Vom Einbürgerungstest befreit sind
 
 a
-b
 
-Kinder, die zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind,
+Kinder, die zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt
+sind,
+b
 Personen, die während mindestens fünf Jahren die obligatorische Schule
 nach schweizerischem Lehrplan besucht haben,
 c
 Personen, die eine Ausbildung auf Sekundarstufe II nach schweizerischem Lehrplan oder Tertiärstufe in der Schweiz abgeschlossen haben.
 5
 Die persönlichen Verhältnisse der Ausländerin oder des Ausländers nach Artikel 9 Buchstabe a, b und c Ziffer 1 der Verordnung vom 17. Juni 2016 über das
-Schweizer Bürgerrecht (eidgenössische Bürgerrechtsverordnung, BüV) 1) sind in
+Schweizer Bürgerrecht (eidgenössische Bürgerrechtsverordnung, BüV)3) sind in
 klar begründeten Fällen angemessen zu berücksichtigen.
-Art. 8
-Durchführung des Einbürgerungstests
+Art. 8 Durchführung des Einbürgerungstests
 1
 Die Gemeinden sorgen dafür, dass die Einbürgerungstests mindestens dreimal jährlich durchgeführt werden. Sie können diese zusammen mit anderen
 Gemeinden durchführen oder an öffentliche oder private Anbieterinnen und Anbieter delegieren.
 2
 
 Die Kosten für den Einbürgerungstest gehen vollumfänglich zulasten der Ausländerinnen und Ausländer.
-
-1)
+3)
 
 SR 141.01
 
@@ -229,9 +222,7 @@ SR 141.01
 
 121.111
 
-Art. 9
-
-Folgen des Bestehens oder Nichtbestehens des Einbürgerungstests
+Art. 9 Folgen des Bestehens oder Nichtbestehens des Einbürgerungstests
 1
 Über das erfolgreiche Bestehen des Einbürgerungstests wird eine Bestätigung ausgestellt.
 2
@@ -244,8 +235,7 @@ den schweizerischen und örtlichen Lebensverhältnissen nach Artikel 12 Absatz
 
 Wird der Einbürgerungstest nicht bestanden, wird den Ausländerinnen und
 Ausländern der Besuch eines Einbürgerungskurses empfohlen.
-Art. 10
-Schriftliche Erklärung (Selbstdeklaration)
+Art. 10 Schriftliche Erklärung (Selbstdeklaration)
 1
 Ausländerinnen und Ausländer bestätigen durch Unterzeichnung einer schriftlichen Erklärung auf dem amtlichen Formular,
 a
@@ -260,10 +250,7 @@ d
 dass sie die Integration von Familienmitgliedern fördern.
 2
 Die Erklärung ist durch Ausländerinnen und Ausländer ab vollendetem 16. Altersjahr zu unterzeichnen.
-Art. 11
-
-Beachtung der öffentlichen Sicherheit und Ordnung im Bereich
-Straffälligkeit
+Art. 11 Beachtung der öffentlichen Sicherheit und Ordnung im Bereich Straffälligkeit
 1
 Einträge im Strafregister-Informationssystem VOSTRA stehen einer Einbürgerung nach Massgabe von Artikel 4 BüV entgegen.
 2
@@ -287,8 +274,7 @@ Die Gemeinden können unter Beilage einer Kopie des Einbürgerungsgesuchs
 und des eingereichten Strafregisterauszugs für Privatpersonen beim ABEV
 schriftlich Auskunft über allfällige Einträge im Strafregister-Informationssystem
 VOSTRA verlangen, die für das hängige Einbürgerungsverfahren von Bedeutung sein können. *
-Art. 12
-Sprachkenntnisse und -nachweis
+Art. 12 Sprachkenntnisse und -nachweis
 1
 Gute Kenntnisse der Amtssprache im Sinne von Artikel 12 Absatz 1 Buchstabe d KBüG liegen vor, wenn die Ausländerin oder der Ausländer über Sprachkompetenzen auf dem Niveau B1 (mündlich) und A2 (schriftlich) des Gemeinsamen Europäischen Referenzrahmens für Sprachen des Europarates (GER)
 verfügt.
@@ -305,8 +291,7 @@ Die persönlichen Verhältnisse der Ausländerin oder des Ausländers nach Artik
 5
 
 Die Kosten zur Erlangung des Sprachnachweises gehen vollumfänglich zulasten der Ausländerinnen und Ausländer.
-Art. 13
-Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung
+Art. 13 Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung
 1
 Für die Beurteilung der Teilnahme am Wirtschaftsleben oder am Erwerb von
 Bildung sind Artikel 7 Absatz 1 und 2 BüV sowie Artikel 12 Absatz 1 Buchstabe
@@ -331,8 +316,7 @@ wurden, werden nicht im Sinne von Artikel 12 Absatz 1 Buchstabe c KBüG berücks
 
 Zurückbezahlte Leistungen der Sozialhilfe werden an die zuletzt bezogenen
 Leistungen angerechnet.
-Art. 14
-Einhaltung der finanziellen Verpflichtungen
+Art. 14 Einhaltung der finanziellen Verpflichtungen
 1
 Ausländerinnen und Ausländer haben ihren finanziellen Verpflichtungen nachzukommen. Der Nachweis erfolgt durch Vorlage von Betreibungsregisterauszügen der Aufenthaltsorte der letzten fünf Jahre.
 2
@@ -354,16 +338,14 @@ die Vereinbarung nicht eingehalten wird.
 Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, haften für finanzielle Verpflichtungen solidarisch.
 
 2.2.2 Verfahren
-Art. 15
-Gesuch
+Art. 15 Gesuch
 1
 Das Einbürgerungsgesuch ist auf dem amtlichen Gesuchsformular zusammen mit den erforderlichen Unterlagen bei der Gemeinde einzureichen, um deren Bürgerrecht ersucht wird.
 2
 
 Ausländerinnen und Ausländer sowie die Gemeinden sind verpflichtet, das
 vom ABEV zur Verfügung gestellte amtliche Formular zu verwenden. *
-Art. 16
-Erforderliche Gesuchsunterlagen
+Art. 16 Erforderliche Gesuchsunterlagen
 1
 Dem Einbürgerungsgesuch sind folgende Unterlagen beizulegen:
 a
@@ -408,12 +390,10 @@ Nachweis der guten Kenntnisse der Amtssprache des jeweiligen Verwaltungskreises 
 m unterzeichnete schriftliche Erklärung nach Artikel 10.
 2
 Die Gemeinden bestimmen, welche weiteren Unterlagen dem Gesuch beizulegen sind.
-Art. 17
-Verfahrenssprache
+Art. 17 Verfahrenssprache
 1
 Die Verfahrenssprache richtet sich nach der für die Einbürgerung massgebenden Amtssprache nach Artikel 12 Absatz 1 Buchstabe d KBüG.
-Art. 18
-Ablauf
+Art. 18 Ablauf
 1
 Die Gemeinden treffen die nach kantonalen Vorgaben für die Integrationsprüfung erforderlichen Erhebungen, führen mit den Ausländerinnen und Ausländern ein Einbürgerungsgespräch und prüfen die Einbürgerungsvoraussetzungen.
 2
@@ -439,20 +419,19 @@ ein. *
 
 Die Gemeinden sind verpflichtet, für den Erhebungsbericht sowie den Entscheid über die Zusicherung des Gemeindebürgerrechts die vom ABEV zur
 Verfügung gestellten amtlichen Formulare zu verwenden. *
-Art. 19
-Einbürgerungsgespräch
+Art. 19 Einbürgerungsgespräch
 1
 Das Einbürgerungsgespräch wird in den Amtsräumen individuell durchgeführt
 und ist zu protokollieren.
 2
 
-Es ist bei Kindern ab dem 12. Altersjahr dem Alter und Entwicklungsstand entsprechend durchzuführen.
+Es ist bei Kindern ab dem 12. Altersjahr dem Alter und Entwicklungsstand
+entsprechend durchzuführen.
 3
 
 Die Gemeinde prüft die Identität der Ausländerinnen und Ausländer anhand
 des Reisepasses, der Identitätskarte oder in Ausnahmefällen auf andere geeignete Weise.
-Art. 20
-Wegzug während des Verfahrens
+Art. 20 Wegzug während des Verfahrens
 1
 Verlegt eine Ausländerin oder ein Ausländer den Aufenthalt vor Zusicherung
 des Gemeindebürgerrechts in eine andere Gemeinde, wird das Gesuch gegenstandslos.
@@ -466,8 +445,7 @@ Mit der Beendigung des Aufenthalts in der Schweiz nach Artikel 33 Absatz 3
 BüG wird das Gesuch gegenstandslos.
 
 2.3 Gemeinsame Bestimmungen
-Art. 21
-Behandlungsfristen
+Art. 21 Behandlungsfristen
 1
 Die Gemeinden entscheiden über die Zusicherung des Bürgerrechts in der
 Regel innerhalb von zwölf Monaten nach Eingang der vollständigen Gesuchsunterlagen.
@@ -485,14 +463,12 @@ Gemeinden.
 
 Während der Sistierung des Verfahrens und der Gesuchsbehandlung durch
 die Bundesbehörde ruhen die Behandlungsfristen.
-Art. 22
-Sistierung
+Art. 22 Sistierung
 1
 Die Gemeinden und der Kanton können das Verfahren mit Zustimmung der
 Gesuchstellerin oder des Gesuchstellers jeweils einmalig für höchstens zwei
 Jahre sistieren, wenn ein anderes Verfahren Auswirkungen auf die Einbürgerungsvoraussetzungen hat.
-Art. 23
-Mitteilungen
+Art. 23 Mitteilungen
 1
 Das ABEV teilt mit *
 a
@@ -510,8 +486,7 @@ Die Gemeinde teilt der Gesuchstellerin oder dem Gesuchsteller die
 rechtskräftige Einbürgerung oder Einburgerung mit.
 
 3 Entlassung
-Art. 24
-Gesuch
+Art. 24 Gesuch
 1
 Das Gesuch um Entlassung aus dem Bürgerrecht einer Einwohnergemeinde
 oder gemischten Gemeinde ist beim ABEV einzureichen. *
@@ -519,8 +494,7 @@ oder gemischten Gemeinde ist beim ABEV einzureichen. *
 
 Das Gesuch um Entlassung aus dem Burgerrecht ist bei der Burgergemeinde
 einzureichen.
-Art. 25
-Mitteilungen
+Art. 25 Mitteilungen
 1
 Die Burgergemeinde teilt dem ABEV die rechtskräftige Entlassung aus dem
 Burgerrecht unter Beilage der vollständigen Verfahrensakten mit. *
@@ -534,16 +508,14 @@ rechtskräftige Entlassung aus dem Bürgerrecht oder Burgerrecht mit. *
 121.111
 
 4 Aktenaufbewahrung und -einsicht sowie Gebühren
-Art. 26
-Aktenaufbewahrung und -einsicht
+Art. 26 Aktenaufbewahrung und -einsicht
 1
 Die Akten von Einbürgerungs- und Einburgerungsverfahren sowie von Entlassungsverfahren werden durch das ABEV aufbewahrt. *
 2
 
 Die Gemeinden können kostenfrei in die Akten Einsicht nehmen, die ihre
 Gemeinde betreffen.
-Art. 27
-Gebühren
+Art. 27 Gebühren
 1
 Die Gemeinden stellen der Gesuchstellerin oder dem Gesuchsteller die kommunalen und kantonalen Gebühren gemeinsam in Rechnung, nachdem das
 Gemeindebürgerrecht oder Gemeindeburgerrecht zugesichert worden ist.
@@ -556,32 +528,48 @@ Das ABEV fordert mindestens einmal jährlich die von den Gemeinden erhobenen kan
 4
 
 Die kantonalen Gebührensätze richten sich nach der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung,
-GebV)1).
+GebV)4).
+
+4a Datenschutz *
+Art. 27a *
+1
+Die Einbürgerungsbehörden können zur Datenbearbeitung in ihrem Aufgabenbereich elektronische Datenbearbeitungssysteme betreiben.
+2
+
+Die Zugriffsrechte der Mitarbeiterinnen und Mitarbeiter der Einbürgerungsbehörden auf die kantonalen elektronischen Datenbearbeitungssysteme beschränken sich auf ihren Aufgabenbereich.
+3
+
+Die Datenbearbeitung, -aufbewahrung und -vernichtung in den elektronischen
+Datenbearbeitungssystemen richten sich nach dem Datenschutzgesetz vom
+19. Februar 1986 (KDSG)5).
+
+4)
+5)
+
+BSG 154.21
+BSG 152.04
+
+121.111
+
+12
 
 5 Schlussbestimmungen
-Art. 28
-Änderung eines Erlasses
+Art. 28 Änderung eines Erlasses
 1
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)2) wird geändert.
-Art. 29
-Aufhebung eines Erlasses
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)6) wird geändert.
+Art. 29 Aufhebung eines Erlasses
 1
 Die Verordnung vom 1. März 2006 über das Einbürgerungsverfahren (Einbürgerungsverordnung, EbüV) (BSG 121.111) wird aufgehoben.
-Art. 30
-Inkrafttreten
+Art. 30 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
-1)
-2)
-
-BSG 154.21
-BSG 154.21
-
-121.111
 Bern, 20. September 2017
 
-12
+6)
+
+BSG 154.21
+
 Im Namen des Regierungsrates
 Der Präsident: Pulver
 Der Staatsschreiber: Auer
@@ -613,6 +601,8 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+03.11.2021
+03.11.2021
 
 Inkrafttreten
 01.01.2018
@@ -636,6 +626,8 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -659,6 +651,8 @@ Art. 25 Abs. 1
 Art. 25 Abs. 2
 Art. 26 Abs. 1
 Art. 27 Abs. 3
+Titel 4a
+Art. 27a
 
 Änderung
 Erstfassung
@@ -682,6 +676,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 17-046
@@ -705,6 +701,8 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+21-101
+21-101
 
 121.111
 
@@ -733,6 +731,8 @@ Art. 25 Abs. 1
 Art. 25 Abs. 2
 Art. 26 Abs. 1
 Art. 27 Abs. 3
+Titel 4a
+Art. 27a
 
 Beschluss
 20.09.2017
@@ -756,6 +756,8 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+03.11.2021
+03.11.2021
 
 Inkrafttreten
 01.01.2018
@@ -779,6 +781,8 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
@@ -802,6 +806,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 17-046
@@ -825,3 +831,5 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+21-101
+21-101
