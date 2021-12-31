@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Bundesgesetz vom 8. März 1960 über die Nationalstrassen (NSG)"
 short: "NSG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Nationalstrassen
 
 (NSG)**[^1]**
 
-vom 8. März 1960 (Stand am 1. Januar 2021)
+vom 8. März 1960 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -696,9 +696,11 @@ Das Bundesamt kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistung
 
 <sup>2</sup> Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrechnung zu mindestens kostendeckenden Preisen zu erbringen. Das Departement kann für bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die Privatwirtschaft nicht konkurrenziert wird.
 
+<sup>3</sup> Die erzielten Erträge werden dem Fonds zur Finanzierung der Nationalstrassen und des Agglomerationsverkehrs zugewiesen.[^112]
+
 ## II. Übergangsbestimmungen <br>zur Änderung <br>vom 18. Juni 1999
 
-###### Art. 62[^112]
+###### Art. 62[^113]
 
 <sup>1</sup> Gesuche, die im Zeitpunkt des Inkrafttretens dieser Änderung bereits aufgelegt worden sind, werden nach altem Verfahrensrecht beurteilt.
 
@@ -706,9 +708,9 @@ Das Bundesamt kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistung
 
 ## IIa. Übergangsbestimmungen zur Änderung vom 6. Oktober 2006
 
-###### Art. 62a[^113]
+###### Art. 62a[^114]
 
-<sup>1</sup> Das Eigentum an den Nationalstrassen geht bei Inkrafttreten der Änderung vom 6. Oktober 2006[^114] entschädigungslos auf den Bund über.
+<sup>1</sup> Das Eigentum an den Nationalstrassen geht bei Inkrafttreten der Änderung vom 6. Oktober 2006[^115] entschädigungslos auf den Bund über.
 
 <sup>2</sup> Der Bundesrat bezeichnet die Grundstücke und benennt die beschränkten dinglichen Rechte, die öffentlich-rechtlichen und obligatorischen Vereinbarungen sowie die Verfügungen, die auf den Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 2006 auf den Bund übertragen werden. Das Departement kann diese Zuweisung innert 15 Jahren nach Inkrafttreten der Änderung vom 6. Oktober 2006 durch Verfügung bereinigen.
 
@@ -716,7 +718,7 @@ Das Bundesamt kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistung
 
 <sup>4</sup> Die Grundstücke und die beschränkten dinglichen Rechte, die auf den Bund übertragen werden, sind gebührenfrei ins Grundbuch aufzunehmen oder auf den Bund umzuschreiben.
 
-<sup>5</sup> Der Bundesrat bezeichnet die Strecken, die im Rahmen der Fertigstellung des beschlossenen Nationalstrassennetzes[^115] zu bauen sind. Die Kantone bleiben Eigentümer dieser Strecken, bis diese dem Verkehr übergeben werden.
+<sup>5</sup> Der Bundesrat bezeichnet die Strecken, die im Rahmen der Fertigstellung des beschlossenen Nationalstrassennetzes[^116] zu bauen sind. Die Kantone bleiben Eigentümer dieser Strecken, bis diese dem Verkehr übergeben werden.
 
 <sup>6</sup> Auf den Zeitpunkt der Eigentumsübertragung übergeben die Kantone dem Bund Dokumente, Pläne und Datenbanken entsprechend dem aktuellen Ausführungsstand. Die Kantone archivieren die historischen <br>Akten unbefristet und die Buchhaltungsbelege entsprechend den gesetzlichen Vorschriften.
 
@@ -724,21 +726,21 @@ Das Bundesamt kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistung
 
 ## Übergangsbestimmung zur Änderung vom 30. September 2016
 
-###### Art. 63[^116]
+###### Art. 63[^117]
 
-Die Baubewilligungen für die vom Bund übernommenen Projekte «Umfahrung Näfels» der N 17 Niederurnen–Glarus sowie die «Umfahrung Le Locle» und die «Umfahrung La Chaux-de-Fonds» der N 20 Le Locle (Frontière)–La Chaux-de-Fonds–Tunnel de la Vue des Alpes–Neuchâtel und Thielle–Murten werden in Abweichung von Artikel 28 Absatz 3 als gültig betrachtet, auch wenn ihre Geltungsdauer im Zeitpunkt des Inkrafttretens des Bundesbeschlusses vom 10. Dezember 2012[^117] über das Nationalstrassennetz eigentlich abgelaufen ist.
+Die Baubewilligungen für die vom Bund übernommenen Projekte «Umfahrung Näfels» der N 17 Niederurnen–Glarus sowie die «Umfahrung Le Locle» und die «Umfahrung La Chaux-de-Fonds» der N 20 Le Locle (Frontière)–La Chaux-de-Fonds–Tunnel de la Vue des Alpes–Neuchâtel und Thielle–Murten werden in Abweichung von Artikel 28 Absatz 3 als gültig betrachtet, auch wenn ihre Geltungsdauer im Zeitpunkt des Inkrafttretens des Bundesbeschlusses vom 10. Dezember 2012[^118] über das Nationalstrassennetz eigentlich abgelaufen ist.
 
 ## III. Änderung von Gesetzen
 
 ###### Art. 64
 
-...[^118]
+...[^119]
 
 ## IV. Ausstand von Mitgliedern oder Ersatzmännern der enteignungsrechtlichen Schätzungskommissionen
 
 ###### Art. 65
 
-Für den Ausstand und die Ablehnung der Mitglieder und Ersatzmänner der Schätzungskommissionen findet Artikel 22 Absatz 1 Buchstabe *c* des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^119] keine Anwendung.
+Für den Ausstand und die Ablehnung der Mitglieder und Ersatzmänner der Schätzungskommissionen findet Artikel 22 Absatz 1 Buchstabe *c* des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^120] keine Anwendung.
 
 ## V. Inkrafttreten
 
@@ -746,7 +748,7 @@ Für den Ausstand und die Ablehnung der Mitglieder und Ersatzmänner der Schätz
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Datum des Inkrafttretens: 21. Juni 1960[^120]
+Datum des Inkrafttretens: 21. Juni 1960[^121]
 
 [^1]: Eingefügt durch Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^2]: Diese Bestimmung entspricht Art. 23 der BV vom 29. Mai 1874 (BS 1 3).
@@ -859,12 +861,13 @@ Datum des Inkrafttretens: 21. Juni 1960[^120]
 [^109]: Zweiter Satz aufgehoben durch Ziff. II 32 des BG vom 15. Dez. 1989 über die Genehmi-gung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
 [^110]: Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^111]: Eingefügt durch Anhang Ziff. 3 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5003; BBl 2009 7207).
-[^112]: Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und Ver-einfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^113]: Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^114]: AS 2007 5779
-[^115]: Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgeben-den Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
-[^116]: Fassung gemäss Anhang Ziff. II 4 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^117]: BBl 2013 2625, 2016 8349
-[^118]: Die Änderung kann unter AS 1960 525 konsultiert werden.
-[^119]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
-[^120]: BRB vom 13. Juni 1960
+[^112]: Eingefügt durch Anhang Ziff. 5 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^113]: Fassung gemäss Ziff. I 7 des BG vom 18. Juni 1999 über die Koordination und Ver-einfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^114]: Eingefügt durch Ziff. II 16 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^115]: AS 2007 5779
+[^116]: Gemäss BB vom 21. Juni 1960 über das Nationalstrassennetz, in den letzten, massgeben-den Fassungen (AS 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) und Art. 197 Ziff. 3 der BV (SR 101)
+[^117]: Fassung gemäss Anhang Ziff. II 4 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
+[^118]: BBl 2013 2625, 2016 8349
+[^119]: Die Änderung kann unter AS 1960 525 konsultiert werden.
+[^120]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288; 1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4 ,894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+[^121]: BRB vom 13. Juni 1960
