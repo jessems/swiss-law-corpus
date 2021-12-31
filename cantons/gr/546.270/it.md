@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192729/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211697/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge cantonale sull'assistenza *
 (DELCAss)
-del 8 novembre 2005 (stato 1 gennaio 2021)
+del 8 novembre 2005 (stato 1 gennaio 2022)
 
 emanate dal Governo l'8 novembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 18 della legge cantonale
@@ -67,27 +67,27 @@ Forfait per mese
 
 1 persona
 
-fr. 997.– *
+fr. 1006.– *
 
 2 persone
 
-fr. 1525.– *
+fr. 1539.– *
 
 3 persone
 
-fr. 1854.– *
+fr. 1871.– *
 
 4 persone
 
-fr. 2134.– *
+fr. 2153.– *
 
 5 persone *
 
-fr. 2413.– *
+fr. 2435.– *
 
 per ogni persona supplementare *
 
-fr. 202.– *
+fr. 204.– *
 
 Art. 4
 Parte non computabile del reddito
@@ -636,11 +636,33 @@ Entrata in vigore
 10.11.2020
 10.11.2020
 10.11.2020
+16.03.2021
 
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+
+16.03.2021
+
+01.01.2022
+
+16.03.2021
+
+01.01.2022
+
+16.03.2021
+
+01.01.2022
+
+16.03.2021
+
+01.01.2022
+
+16.03.2021
+
+01.01.2022
 
 Elemento
 Art. 3 cpv. 1, tabella,
@@ -650,6 +672,24 @@ Art. 1 cpv. 1
 Art. 2 cpv. 1, h)
 Art. 2 cpv. 1, i)
 Art. 8 cpv. 1
+Art. 3 cpv. 1, tabella, "1
+persona" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "2
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "4
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare" / "Forfait
+per mese"
 
 Cambiamento
 modifica
@@ -661,11 +701,33 @@ modifica
 modifica
 introduzione
 modifica
+modifica
 
 2020-053
 2020-053
 2020-053
 2020-053
+2021-012
+
+modifica
+
+2021-012
+
+modifica
+
+2021-012
+
+modifica
+
+2021-012
+
+modifica
+
+2021-012
+
+modifica
+
+2021-012
 
 9
 
@@ -684,10 +746,22 @@ Art. 3 cpv. 1
 Art. 3 cpv. 1, tabella, "1
 persona" / "Forfait per
 mese"
+Art. 3 cpv. 1, tabella, "1
+persona" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "2
+persone" / "Forfait per
+mese"
 Art. 3 cpv. 1, tabella, "2
 persone" / "Forfait per
 mese"
 Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "4
 persone" / "Forfait per
 mese"
 Art. 3 cpv. 1, tabella, "4
@@ -701,8 +775,14 @@ mese"
 Art. 3 cpv. 1, tabella, "5
 persone" / "Forfait per
 mese"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
 Art. 3 cpv. 1, tabella,
 "per ogni persona supplementare"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare" / "Forfait
+per mese"
 Art. 3 cpv. 1, tabella,
 "per ogni persona supplementare" / "Forfait
 per mese"
@@ -716,24 +796,6 @@ Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 8 cpv. 1
 Art. 9a
-Art. 9a cpv. 1
-Art. 9a cpv. 2
-Art. 10a
-Art. 10a cpv. 1
-Art. 10a cpv. 2
-Art. 10b
-Art. 10b
-Art. 10b cpv. 1
-Art. 10c
-Art. 11 cpv. 1
-Art. 11 cpv. 1, a)
-Art. 11 cpv. 1, a)
-Art. 11 cpv. 1, b)
-Art. 11 cpv. 2
-Titolo 2.
-Art. 12a
-Art. 12b
-Art. 12c
 
 10
 
@@ -779,6 +841,14 @@ Rimando AGS
 2019-008
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+modifica
+
+2021-012
+
 25.06.2019
 
 01.01.2020
@@ -787,6 +857,14 @@ modifica
 
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+modifica
+
+2021-012
+
 25.06.2019
 
 01.01.2020
@@ -795,6 +873,14 @@ modifica
 
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+modifica
+
+2021-012
+
 25.06.2019
 
 01.01.2020
@@ -802,6 +888,14 @@ modifica
 modifica
 
 2019-008
+
+16.03.2021
+
+01.01.2022
+
+modifica
+
+2021-012
 
 15.12.2015
 
@@ -827,6 +921,14 @@ modifica
 
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+modifica
+
+2021-012
+
 15.12.2015
 
 01.01.2016
@@ -843,6 +945,14 @@ modifica
 
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+modifica
+
+2021-012
+
 12.12.2006
 15.12.2015
 15.12.2015
@@ -853,6 +963,64 @@ modifica
 15.12.2015
 10.11.2020
 24.01.2012
+
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2021
+01.02.2012
+
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2020-053
+-
+
+546.270
+Elemento
+Art. 9a cpv. 1
+Art. 9a cpv. 2
+Art. 10a
+Art. 10a cpv. 1
+Art. 10a cpv. 2
+Art. 10b
+Art. 10b
+Art. 10b cpv. 1
+Art. 10c
+Art. 11 cpv. 1
+Art. 11 cpv. 1, a)
+Art. 11 cpv. 1, a)
+Art. 11 cpv. 1, b)
+Art. 11 cpv. 2
+Titolo 2.
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12c cpv. 1, c)
+Art. 12c cpv. 1, d)
+Art. 12d
+Art. 13
+Art. 13 cpv. 2
+
+Decisione
 18.06.2013
 18.06.2013
 11.12.2007
@@ -871,17 +1039,13 @@ modifica
 24.01.2017
 24.01.2017
 24.01.2017
+06.02.2018
+06.02.2018
+24.01.2017
+15.12.2015
+15.12.2015
 
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2021
-01.02.2012
+Entrata in vigore
 01.08.2013
 01.08.2013
 01.01.2008
@@ -900,17 +1064,13 @@ modifica
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2017
+01.01.2016
+01.01.2016
 
-modifica
-modifica
-abrogazione
-modifica
-abrogazione
-modifica
-modifica
-abrogazione
-modifica
-introduzione
+Cambiamento
 modifica
 introduzione
 revisione totale
@@ -929,13 +1089,13 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
 
-2015-048
-2015-048
-2015-048
-2015-048
-2015-048
-2020-053
+Rimando AGS
 2015-016
 2015-048
 2015-048
@@ -945,37 +1105,6 @@ introduzione
 2017-001
 2017-001
 2017-001
-
-546.270
-Elemento
-Art. 12c cpv. 1, c)
-Art. 12c cpv. 1, d)
-Art. 12d
-Art. 13
-Art. 13 cpv. 2
-
-Decisione
-06.02.2018
-06.02.2018
-24.01.2017
-15.12.2015
-15.12.2015
-
-Entrata in vigore
-01.01.2018
-01.01.2018
-01.01.2017
-01.01.2016
-01.01.2016
-
-Cambiamento
-modifica
-introduzione
-introduzione
-modifica titolo
-modifica
-
-Rimando AGS
 2018-001
 2018-001
 2017-001

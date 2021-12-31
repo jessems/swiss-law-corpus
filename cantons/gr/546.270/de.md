@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192729/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen
 Unterstützungsgesetz * (ABzUG)
-Vom 8. November 2005 (Stand 1. Januar 2021)
+Vom 8. November 2005 (Stand 1. Januar 2022)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
@@ -70,27 +70,27 @@ Pauschale pro Monat
 
 1 Person
 
-Fr. 997.– *
+Fr. 1006.– *
 
 2 Personen
 
-Fr. 1525.– *
+Fr. 1539.– *
 
 3 Personen
 
-Fr. 1854.– *
+Fr. 1871.– *
 
 4 Personen
 
-Fr. 2134.– *
+Fr. 2153.– *
 
 5 Personen *
 
-Fr. 2413.– *
+Fr. 2435.– *
 
 pro weitere Person *
 
-Fr. 202.– *
+Fr. 204.– *
 
 Art. 4
 Einkommensfreibetrag
@@ -636,23 +636,64 @@ Beschluss
 10.11.2020
 10.11.2020
 10.11.2020
+16.03.2021
 
 Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+
+16.03.2021
+
+01.01.2022
+
+16.03.2021
+
+01.01.2022
+
+16.03.2021
+
+01.01.2022
+
+16.03.2021
+
+01.01.2022
+
+16.03.2021
+
+01.01.2022
 
 Element
 Art. 1 Abs. 1
 Art. 2 Abs. 1, h)
 Art. 2 Abs. 1, i)
 Art. 8 Abs. 1
+Art. 3 Abs. 1, Tabelle, "1
+Person" / "Pauschale pro
+Monat"
+Art. 3 Abs. 1, Tabelle, "2
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "4
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
 
 Änderung
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 AGS Fundstelle
@@ -660,6 +701,27 @@ AGS Fundstelle
 2020-053
 2020-053
 2020-053
+2021-012
+
+geändert
+
+2021-012
+
+geändert
+
+2021-012
+
+geändert
+
+2021-012
+
+geändert
+
+2021-012
+
+geändert
+
+2021-012
 
 9
 
@@ -678,10 +740,22 @@ Art. 3 Abs. 1
 Art. 3 Abs. 1, Tabelle, "1
 Person" / "Pauschale pro
 Monat"
+Art. 3 Abs. 1, Tabelle, "1
+Person" / "Pauschale pro
+Monat"
+Art. 3 Abs. 1, Tabelle, "2
+Personen" / "Pauschale
+pro Monat"
 Art. 3 Abs. 1, Tabelle, "2
 Personen" / "Pauschale
 pro Monat"
 Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "4
 Personen" / "Pauschale
 pro Monat"
 Art. 3 Abs. 1, Tabelle, "4
@@ -695,8 +769,14 @@ pro Monat"
 Art. 3 Abs. 1, Tabelle, "5
 Personen" / "Pauschale
 pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
 Art. 3 Abs. 1, Tabelle,
 "pro weitere Person"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
 Art. 3 Abs. 1, Tabelle,
 "pro weitere Person" /
 "Pauschale pro Monat"
@@ -712,23 +792,6 @@ Art. 8 Abs. 1
 Art. 9a
 Art. 9a Abs. 1
 Art. 9a Abs. 2
-Art. 10a
-Art. 10a Abs. 1
-Art. 10a Abs. 2
-Art. 10b
-Art. 10b
-Art. 10b Abs. 1
-Art. 10c
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a)
-Art. 11 Abs. 1, a)
-Art. 11 Abs. 1, b)
-Art. 11 Abs. 2
-Titel 2.
-Art. 12a
-Art. 12b
-Art. 12c
-Art. 12c Abs. 1, c)
 
 10
 
@@ -774,6 +837,14 @@ AGS Fundstelle
 2019-008
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+geändert
+
+2021-012
+
 25.06.2019
 
 01.01.2020
@@ -782,6 +853,14 @@ geändert
 
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+geändert
+
+2021-012
+
 25.06.2019
 
 01.01.2020
@@ -790,6 +869,14 @@ geändert
 
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+geändert
+
+2021-012
+
 25.06.2019
 
 01.01.2020
@@ -797,6 +884,14 @@ geändert
 geändert
 
 2019-008
+
+16.03.2021
+
+01.01.2022
+
+geändert
+
+2021-012
 
 15.12.2015
 
@@ -822,6 +917,14 @@ geändert
 
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+geändert
+
+2021-012
+
 15.12.2015
 
 01.01.2016
@@ -838,6 +941,14 @@ geändert
 
 2019-008
 
+16.03.2021
+
+01.01.2022
+
+geändert
+
+2021-012
+
 12.12.2006
 15.12.2015
 15.12.2015
@@ -850,6 +961,66 @@ geändert
 24.01.2012
 18.06.2013
 18.06.2013
+
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2021
+01.02.2012
+01.08.2013
+01.08.2013
+
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2020-053
+-
+
+546.270
+Element
+Art. 10a
+Art. 10a Abs. 1
+Art. 10a Abs. 2
+Art. 10b
+Art. 10b
+Art. 10b Abs. 1
+Art. 10c
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a)
+Art. 11 Abs. 1, a)
+Art. 11 Abs. 1, b)
+Art. 11 Abs. 2
+Titel 2.
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12c Abs. 1, c)
+Art. 12c Abs. 1, d)
+Art. 12d
+Art. 13
+Art. 13 Abs. 2
+
+Beschluss
 11.12.2007
 25.09.2012
 11.12.2007
@@ -867,19 +1038,12 @@ geändert
 24.01.2017
 24.01.2017
 06.02.2018
+06.02.2018
+24.01.2017
+15.12.2015
+15.12.2015
 
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2021
-01.02.2012
-01.08.2013
-01.08.2013
+Inkrafttreten
 01.01.2008
 01.11.2012
 01.01.2008
@@ -897,19 +1061,12 @@ geändert
 01.01.2017
 01.01.2017
 01.01.2018
+01.01.2018
+01.01.2017
+01.01.2016
+01.01.2016
 
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
+Änderung
 totalrevidiert
 geändert
 eingefügt
@@ -927,13 +1084,12 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
 
-2015-048
-2015-048
-2015-048
-2015-048
-2015-048
-2020-053
+AGS Fundstelle
 2015-016
 2015-048
 2015-048
@@ -944,33 +1100,6 @@ geändert
 2017-001
 2017-001
 2018-001
-
-546.270
-Element
-Art. 12c Abs. 1, d)
-Art. 12d
-Art. 13
-Art. 13 Abs. 2
-
-Beschluss
-06.02.2018
-24.01.2017
-15.12.2015
-15.12.2015
-
-Inkrafttreten
-01.01.2018
-01.01.2017
-01.01.2016
-01.01.2016
-
-Änderung
-eingefügt
-eingefügt
-Titel geändert
-geändert
-
-AGS Fundstelle
 2018-001
 2017-001
 2015-048
