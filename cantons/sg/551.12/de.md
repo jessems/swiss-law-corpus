@@ -3,216 +3,174 @@ jurisdiction: "SG"
 number: "551.12"
 title: "Spesentarif für Eicharbeiten ausserhalb des Eichamtes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/185164/de"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/551.12/versions/3284/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16096"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 551.12
 
 Spesentarif für Eicharbeiten ausserhalb des Eichamtes
-vom 2. November 1994 (Stand 21. November 2006)
+
+vom 02.11.1994 (Stand 01.01.2022)
 
 Landammann und Regierungsrat des Kantons St.Gallen
+
 erlassen
-gestützt auf Art. 8 lit. b der Vollzugsverordnung über das Messwesen vom 17. November 19871
-als Spesentarif:2
-Art. 1
 
-Grundsatz
+gestützt auf Art. 8 lit. b der Vollzugsverordnung über das Messwesen vom 17. November 1987[^1]
 
-Der Besitzer der zu prüfenden Messmittel entschädigt den Eichmeister für Reisekosten, Reisezeit und Transport der Prüfmittel.
-1
+als Spesentarif:[^2]
 
-Art. 2*
+###### Art. 1 Grundsatz
 
-Eichung von
-a) Wiegegeräten
+<sup>1</sup> Die Besitzerin oder der Besitzer der zu prüfenden Messmittel entschädigt die Eichmeisterin oder den Eichmeister für Reisekosten, Reisezeit, Transport und Reinigung der Prüfmittel.\*
 
-Die Entschädigung beträgt aufgrund der Wiegefähigkeit des zu prüfenden Wiegegerätes:3
-a) bis 20 kg: Fr. 15.–
-b) über 20 bis 50 kg: Fr. 24.–
-c) über 50 bis 100 kg: Fr. 34.–
-d) über 100 bis 200 kg: Fr. 42.–
-e) über 200 bis 500 kg: Fr. 54.–
-f) über 500 bis 1000 kg: Fr. 72.–
-g) über 1000 bis 1500 kg: Fr. 94.–
-h) über 1500 kg: Fr. 110.–
-1
+###### Art. 2\* Eichung von a) Wiegegeräten
 
-In Betrieben mit zwei Wiegegeräten richtet sich die Entschädigung nach dem
-Wiegegerät mit der grösseren Wiegefähigkeit.
-2
+<sup>1</sup> Die Entschädigung beträgt aufgrund der Wiegefähigkeit des zu prüfenden Wiegegerätes:[^3]
 
-1
-2
-3
+- a)\* bis 20 kg: Fr. 25.–
+- b)\* über 20 bis 50 kg: Fr. 36.–
+- c)\* über 50 bis 100 kg: Fr. 45.–
+- d)\* über 100 bis 200 kg: Fr. 56.–
+- e)\* über 200 bis 500 kg: Fr. 75.–
+- f)\* über 500 bis 1000 kg: Fr. 120.–
+- g)\* über 1000 bis 1500 kg: Fr. 145.–
+- h)\* über 1500 kg: Fr. 165.–
 
-sGS 551.1.
-nGS 29–88. In Vollzug ab 1. Januar 1995.
-Im ursprünglichen Erlasstext war die tabellarische Aufzählung nicht mit entsprechenden
-Zeichen versehen. Die Buchstaben wurden im September 2013 aus technischen Gründen
-hinzugefügt.
+<sup>2</sup> In Betrieben mit zwei Wiegegeräten richtet sich die Entschädigung nach dem Wiegegerät mit der grösseren Wiegefähigkeit.
+
+<sup>3</sup> In Betrieben mit drei oder mehr Wiegegeräten wird die Entschädigung nach dem Wiegegerät mit der grössten Wiegefähigkeit um die Hälfte der Entschädigung nach dem Wiegegerät mit der drittgrössten Wiegefähigkeit erhöht.
+
+###### Art. 3\* b) Zapfhahnen und Abgasmessgeräten\*
+
+<sup>1</sup> Die Entschädigung bei der Eichung von Zapfhahnen beträgt:\*
+
+- a)\* Fr. 52.– je Betrieb mit 1 bis 2 Zapfhahnen;
+- b)\* Fr. 75.– je Betrieb mit 3 bis 5 Zapfhahnen;
+- c)\* Fr. 98.– je Betrieb mit 6 bis 9 Zapfhahnen;
+- d)\* Fr. 175.– je Betrieb mit 10 oder mehr Zapfhahnen.
+
+<sup>2</sup> Die Entschädigung bei der Eichung von Abgasmessgeräten beträgt:
+
+- a) Fr. 40.– je Betrieb mit einem Messsystem;
+- b) Fr. 60.– je Betrieb mit 2 oder mehr Messsystemen.
+
+###### Art. 4\* c) anderen Messmitteln
+
+<sup>1</sup> Die Entschädigung für die Reisekosten beträgt je Kilometer:\*
+
+- a)\* Fr. –.70 für Personenwagen;
+- b)\* Fr. –.80 für Kleintransportfahrzeuge;
+- c)\* Fr. 3.85 für Geländepersonenwagen mit Anhänger oder speziell ausgerüstete Fahrzeuge.
+
+<sup>2</sup> Die Entschädigung für die Reisezeit richtet sich nach Anhang A der eidgenössischen Verordnung über die Eich- und Kontrollgebühren im Messwesen vom 23. November 2005.[^4]\*
+
+###### Art. 5\* Ausserordentliche Eichung von Messmitteln und Tätigkeit auf Verlangen\*
+
+<sup>1</sup> Die Entschädigung richtet sich nach Art. 4 dieses Erlasses für:\*
+
+- a)\* die ausserordentliche Eichung von Messmitteln;
+- b)\* Eichungen und Kontrollen auf Verlangen der Messmittelverwenderin oder des Messmittelverwenders;
+- c)\* übrige hoheitliche Tätigkeiten auf Verlangen.
+
+###### Art. 6 Wartezeit und Reinigungsarbeiten\*
+
+<sup>1</sup> Die gebührenpflichtige Person entschädigt die Eichmeisterin oder den Eichmeister für Wartezeit und Reinigungsarbeiten, die sie verursacht hat, nach Anhang A der eidgenössischen Verordnung über die Eich- und Kontrollgebühren im Messwesen vom 23. November 2005[^5].\*
+
+###### Art. 7 Zusätzlicher Arbeitstag
+
+<sup>1</sup> Bedarf die Eichung im gleichen Betrieb mehr als eines Arbeitstages, wird die Entschädigung verdoppelt.
+
+###### Art. 8 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Spesentarif für Eicharbeiten ausserhalb des Eichamtes vom 17. Oktober 1990[^6] wird aufgehoben.
+
+###### Art. 9 Vollzugsbeginn
+
+<sup>1</sup> Dieser Spesentarif wird ab 1. Januar 1995 angewendet.
 
 nGS 42–20
 
-551.12
-In Betrieben mit drei oder mehr Wiegegeräten wird die Entschädigung nach dem
-Wiegegerät mit der grössten Wiegefähigkeit um die Hälfte der Entschädigung
-nach dem Wiegegerät mit der drittgrössten Wiegefähigkeit erhöht.
-3
+# \* Änderungstabelle - Nach Bestimmung
 
-Art. 3*
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 42–20 | 02.11.1994 | 01.01.1995 |
+| Art. 1, Abs. 1 | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 2 | geändert | 42–19 | 21.11.2006 | *keine Angabe* |
+| Art. 2, Abs. 1, a) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 2, Abs. 1, b) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 2, Abs. 1, c) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 2, Abs. 1, d) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 2, Abs. 1, e) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 2, Abs. 1, f) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 2, Abs. 1, g) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 2, Abs. 1, h) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 3 | geändert | 42–19 | 21.11.2006 | *keine Angabe* |
+| Art. 3 | Artikeltitel geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 3, Abs. 1 | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 3, Abs. 1, a) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 3, Abs. 1, b) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 3, Abs. 1, c) | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 3, Abs. 1, d) | eingefügt | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 4 | geändert | 42–19 | 21.11.2006 | *keine Angabe* |
+| Art. 4, Abs. 1 | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 4, Abs. 1, a) | eingefügt | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 4, Abs. 1, b) | eingefügt | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 4, Abs. 1, c) | eingefügt | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 4, Abs. 2 | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 5 | geändert | 42–19 | 21.11.2006 | *keine Angabe* |
+| Art. 5 | Artikeltitel geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 5, Abs. 1 | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 5, Abs. 1, a) | eingefügt | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 5, Abs. 1, b) | eingefügt | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 5, Abs. 1, c) | eingefügt | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 6 | Artikeltitel geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
+| Art. 6, Abs. 1 | geändert | 2021-071 | 31.08.2021 | 01.01.2022 |
 
-b) Tanksäulen und Abgasmessgeräten
+# \* Änderungstabelle - Nach Erlassdatum
 
-Die Entschädigung bei der Eichung von Tanksäulen beträgt:
-a) Fr. 45.– je Betrieb mit 1 bis 2 Tanksäulen;
-b) Fr. 65.– je Betrieb mit 3 bis 5 Tanksäulen;
-c) Fr. 85.– je Betrieb mit 6 oder mehr Tanksäulen.
-1
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 02.11.1994 | 01.01.1995 | Erlass | Grunderlass | 42–20 |
+| 21.11.2006 | *keine Angabe* | Art. 2 | geändert | 42–19 |
+| 21.11.2006 | *keine Angabe* | Art. 3 | geändert | 42–19 |
+| 21.11.2006 | *keine Angabe* | Art. 4 | geändert | 42–19 |
+| 21.11.2006 | *keine Angabe* | Art. 5 | geändert | 42–19 |
+| 31.08.2021 | 01.01.2022 | Art. 1, Abs. 1 | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 2, Abs. 1, a) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 2, Abs. 1, b) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 2, Abs. 1, c) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 2, Abs. 1, d) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 2, Abs. 1, e) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 2, Abs. 1, f) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 2, Abs. 1, g) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 2, Abs. 1, h) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 3 | Artikeltitel geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 3, Abs. 1 | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 3, Abs. 1, a) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 3, Abs. 1, b) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 3, Abs. 1, c) | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 3, Abs. 1, d) | eingefügt | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 4, Abs. 1 | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 4, Abs. 1, a) | eingefügt | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 4, Abs. 1, b) | eingefügt | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 4, Abs. 1, c) | eingefügt | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 4, Abs. 2 | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 5 | Artikeltitel geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 5, Abs. 1 | geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 5, Abs. 1, a) | eingefügt | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 5, Abs. 1, b) | eingefügt | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 5, Abs. 1, c) | eingefügt | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 6 | Artikeltitel geändert | 2021-071 |
+| 31.08.2021 | 01.01.2022 | Art. 6, Abs. 1 | geändert | 2021-071 |
 
-Die Entschädigung bei der Eichung von Abgasmessgeräten beträgt:
-a) Fr. 40.– je Betrieb mit einem Messsystem;
-b) Fr. 60.– je Betrieb mit 2 oder mehr Messsystemen.
-2
-
-Art. 4*
-1
-
-c) anderen Messmitteln
-
-Die Entschädigung für die Reisekosten beträgt Fr. –.75 je Kilometer.
-
-Die Entschädigung für die Reisezeit richtet sich nach Art. 3 der eidgenössischen
-Eichgebührenverordnung. 4
-2
-
-Art. 5*
-
-Ausserordentliche Eichung von Messmitteln
-
-Die Entschädigung für die ausserordentliche Eichung von Messmitteln richtet
-sich nach Art. 4 dieses Spesentarifs.
-1
-
-Art. 6
-
-Wartezeit
-
-Für Wartezeit, die der Eichmeister weder verursacht hat noch nutzen kann, entschädigt der Verursacher den Eichmeister nach Art. 3 der eidgenössischen Eichgebührenverordnung5.
-1
-
-Art. 7
-
-Zusätzlicher Arbeitstag
-
-Bedarf die Eichung im gleichen Betrieb mehr als eines Arbeitstages, wird die Entschädigung verdoppelt.
-1
-
-Art. 8
-
-Aufhebung bisherigen Rechts
-
-Der Spesentarif für Eicharbeiten ausserhalb des Eichamtes vom 17. Oktober
-19906 wird aufgehoben.
-1
-
-4
-5
-6
-
-2
-
-SR 941.298.1.
-Eidg Eichgebührenverordnung vom 30. Oktober 1985, SR 941.298.1.
-nGS 25–85 (sGS 551.12).
-
-551.12
-Art. 9
-1
-
-Vollzugsbeginn
-
-Dieser Spesentarif wird ab 1. Januar 1995 angewendet.
-
-3
-
-551.12
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-42–20
-42–19
-42–19
-42–19
-42–19
-
-Erlassdatum
-02.11.1994
-21.11.2006
-21.11.2006
-21.11.2006
-21.11.2006
-
-Vollzugsbeginn
-01.01.1995
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-42–20
-42–19
-42–19
-42–19
-42–19
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-02.11.1994
-21.11.2006
-21.11.2006
-21.11.2006
-21.11.2006
-
-4
-
-Vollzugsbeginn
-01.01.1995
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 2
-Art. 3
-Art. 4
-Art. 5
+[^1]: sGS 551.1.
+[^2]: nGS 29–88. In Vollzug ab 1. Januar 1995.
+[^3]: Im ursprünglichen Erlasstext war die tabellarische Aufzählung nicht mit entsprechenden Zeichen versehen. Die Buchstaben wurden im September 2013 aus technischen Gründen hinzugefügt.
+[^4]: SR 941.298.1.
+[^5]: SR 941.298.1.
+[^6]: nGS 25–85 (sGS 551.12).
