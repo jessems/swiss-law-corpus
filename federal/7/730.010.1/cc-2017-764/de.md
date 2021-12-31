@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/764"
 title: "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)"
 short: "HKSV"
 lang: "de"
-version: "2019-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20190402/de/xml/fedlex-data-admin-ch-eli-cc-2017-764-20190402-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-764-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK<br>über den Herkunftsnachweis und die Stromkennzeichnung
 
 (HKSV)
 
-vom 1. November 2017 (Stand am 2. April 2019)
+vom 1. November 2017 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
@@ -56,14 +56,16 @@ Der Herkunftsnachweis umfasst insbesondere:
 
 <sup>1</sup> Grundlage für die Registrierung der Anlage bilden die Angaben nach Artikel 1 Absatz 2 Buchstaben c–g.
 
-<sup>2</sup>
+<sup>2</sup> Die Angaben müssen durch eine für diesen Fachbereich akkreditierte Konformitätsbewertungsstelle (Auditorin) beglaubigt werden.[^6]
 
-Die Angaben müssen durch eine für diesen Fachbereich akkreditierte Konformitätsbewertungsstelle (Auditorin) beglaubigt werden. Bei Anlagen mit einer wechselstromseitigen Nennleistung von höchstens 30 kVA und bei Anlagen mit bestehenden Verträgen nach Artikel 73 Absatz 4 EnG[^6] reicht eine Beglaubigung durch:
+<sup>2bis</sup>
+
+Bei Photovoltaikanlagen mit einer Anlagenleistung von weniger als 100 kW reicht eine Beglaubigung durch:
 
 - a. die Betreiberin der Messstelle, sofern diese vom Produzenten rechtlich entflochten ist; oder
-- b. ein Kontrollorgan, das über eine Kontrollbewilligung nach Artikel 27 der Niederspannungs-Installationsverordnung vom 7. November 2001[^7] verfügt.[^8]
+- b. ein Kontrollorgan, das über eine Kontrollbewilligung nach Artikel 27 der Niederspannungs-Installationsverordnung vom 7. November 2001[^7] verfügt und an einer von der Vollzugsstelle durchgeführten Schulung teilgenommen hat.[^8]
 
-<sup>3</sup> Die Vollzugsstelle überprüft regelmässig die Daten der registrierten Anlage und die erfassten Produktionsdaten. Sie kann zu diesem Zweck Kontrollen vor Ort durchführen und eine periodische Erneuerung der Beglaubigung nach Absatz 2 verlangen.
+<sup>3</sup> Die Vollzugsstelle überprüft regelmässig die Daten der registrierten Anlage und die erfassten Produktionsdaten. Sie kann zu diesem Zweck Kontrollen vor Ort durchführen und eine periodische Erneuerung der Beglaubigung verlangen.[^9]
 
 <sup>4</sup> Der Produzent muss der Vollzugsstelle jede Änderung der Anlagedaten der betreffenden Produktionsanlage unverzüglich melden.
 
@@ -71,7 +73,7 @@ Die Angaben müssen durch eine für diesen Fachbereich akkreditierte Konformitä
 
 Nicht registriert werden können Anlagen mit:
 
-- a. einer Gleichstrom-Spitzenleistung von weniger als 2 kW bei der Photovoltaik;
+- a.[^10] einer Anlagenleistung von weniger als 2 kW bei der Photovoltaik;
 - b. einer wechselstromseitigen Nennleistung von weniger als 2 kVA bei den übrigen Technologien.
 
 ###### Art. 4 Erfassung der Produktionsdaten
@@ -86,9 +88,9 @@ Nicht registriert werden können Anlagen mit:
 
 ###### Art. 5 Übermittlung der Produktionsdaten
 
-<sup>1</sup> Die Produktionsdaten müssen der Vollzugsstelle im Auftrag des Produzenten über ein automatisiertes Verfahren unmittelbar von der Messstelle aus übermittelt werden. Von der automatisierten Übermittlung ausgenommen sind Anlagen nach Artikel 8*a* Absatz 3 der Stromversorgungsverordnung vom 14. März 2008[^9].[^10]
+<sup>1</sup> Die Produktionsdaten müssen der Vollzugsstelle im Auftrag des Produzenten über ein automatisiertes Verfahren unmittelbar von der Messstelle aus übermittelt werden. Von der automatisierten Übermittlung ausgenommen sind Anlagen nach Artikel 8*a* Absatz 3 der Stromversorgungsverordnung vom 14. März 2008[^11].[^12]
 
-<sup>2</sup> Ist bei Anlagen mit einer wechselstromseitigen Nennleistung von 30 oder weniger kVA eine automatisierte Übermittlung nicht möglich, so können die Daten durch die Betreiberin der Messstelle, sofern diese vom Produzenten rechtlich entflochten ist, oder durch die Auditorin über das Herkunftsnachweis-Portal der Vollzugsstelle übermittelt werden.[^11]
+<sup>2</sup> Ist bei Anlagen mit einer wechselstromseitigen Nennleistung von 30 oder weniger kVA eine automatisierte Übermittlung nicht möglich, so können die Daten durch die Betreiberin der Messstelle, sofern diese vom Produzenten rechtlich entflochten ist, oder durch die Auditorin über das Herkunftsnachweis-Portal der Vollzugsstelle übermittelt werden.[^13]
 
 <sup>3</sup> Bei Anlagen, in denen zur Produktion von Elektrizität verschiedene Energieträger eingesetzt werden (Hybridanlagen), müssen zusätzlich die Anteile der verschiedenen Energieträger übermittelt werden.
 
@@ -128,7 +130,7 @@ Die Produktionsdaten müssen der Vollzugsstelle spätestens übermittelt werden:
 
 <sup>1</sup>
 
-Die Stromkennzeichnung nach Artikel 9 Absatz 3 Buchstabe b EnG[^12] muss mindestens einmal pro Kalenderjahr auf der Elektrizitätsrechnung oder zusammen mit dieser erfolgen und folgende Angaben enthalten:
+Die Stromkennzeichnung nach Artikel 9 Absatz 3 Buchstabe b EnG[^14] muss mindestens einmal pro Kalenderjahr auf der Elektrizitätsrechnung oder zusammen mit dieser erfolgen und folgende Angaben enthalten:
 
 - a. die prozentualen Anteile der eingesetzten Energieträger an der gelieferten Elektrizität;
 - b. die prozentualen Anteile der Elektrizität, die im Inland und im Ausland produziert wurden;
@@ -145,9 +147,13 @@ Die Stromkennzeichnung nach Artikel 9 Absatz 3 Buchstabe b EnG[^12] muss mindest
 
 Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
 
-###### Art. 9a[^13] Übergangsbestimmung
+###### Art. 9a[^15] Übergangsbestimmung zur Änderung vom 20. Februar 2019[^16]
 
 Die Vorgaben in Anhang 1 gelten erstmals für das Lieferjahr 2019.
+
+###### Art. 9b[^17] Übergangsbestimmung zur Änderung vom 24. November 2021
+
+Muss die Beglaubigung der Angaben nach Artikel 1 Absatz 2 Buchstaben c–g bei einer Anlage erneuert werden, für die ein Vertrag zur Mehrkostenfinanzierung nach Artikel 73 Absatz 4 EnG[^18] besteht, so kann diese Erneuerung sowohl von einer Auditorin als auch von einer Person nach Artikel 2 Absatz 2<sup>bis</sup> vorgenommen werden.
 
 ###### Art. 10 Inkrafttreten
 
@@ -171,22 +177,22 @@ Anhang 1
 |  | Sonnenenergie |
 |  | Windenergie |
 |  | Biomasse <sup>a</sup> |
-|  | Geothermie |
-| – Geförderter Strom <sup>b</sup> |  |
+|  | Siedlungsabfälle<sup>b</sup> Geothermie |
+| – Geförderter Strom <sup>c</sup> |  |
 | Nicht erneuerbare Energien |  |
 | – Kernenergie |  |
 | – Fossile Energieträger |  |
 |  | Erdöl |
 |  | Erdgas |
 |  | Kohle |
-|  | Abfälle <sup>c</sup> |
-| <sup>a</sup> Feste und flüssige Biomasse, Abfälle aus Biomasse sowie Biogas |  |
-| <sup>b</sup> nach Artikel 19 des Gesetzes (Einspeisevergütung) |  |
-| <sup>c</sup> Fossile Anteile der Abfälle in Kehrichtverbrennungsanlagen und Deponien |  |
+|  | Siedlungsabfälle <sup>d</sup> |
+| <sup>a</sup> Feste und flüssige Biomasse mit Ausnahme der erneuerbaren Anteile der Siedlungsabfälle sowie Biogas<sup>b</sup> Erneuerbare Anteile der Siedlungsabfälle in Kehrrichtverbrennungsanlagen |  |
+| <sup>c</sup> nach Artikel 19 des Gesetzes (Einspeisevergütung) |  |
+| <sup>d</sup> Fossile Anteile der Siedlungsabfälle in Kehrichtverbrennungsanlagen |  |
 
 - 1.2 Sind in den Hauptkategorien «übrige erneuerbare Energien» und «fossile Energieträger» Anteile zu verbuchen, so müssen diejenigen dazugehörenden Unterkategorien aufgeführt werden, bei denen der Wert grösser als Null ist.
-- 1.3 Als Basis für die Zuteilung zu einer Kategorie dient der Herkunftsnachweis nach Artikel 1 oder ein europäischer Herkunftsnachweis nach Artikel 15 der Richtlinie 2009/28/EG[^14]. Werden für die Stromproduktion aus nicht erneuerbare Energien in einem europäischen Land keine europäischen Herkunftsnachweise ausgestellt, so kann die Vollzugsstelle entsprechende Ersatznachweise erfassen. Dazu muss bei der Vollzugsstelle eine Bestätigung des Produzenten eingereicht werden, wonach die Herkunft der entsprechenden Elektrizitätsmenge niemand anderem zugeteilt wird.
-- 1.4 Die nach Artikel 19 EnG[^15] ausgewiesene Elektrizitätsmenge wird der Hauptkategorie «geförderter Strom» in der Hauptkategorie «erneuerbare Energien» zugeschlagen. Die Aufteilung der Energieträger muss in einer Fussnote aufgeführt werden.
+- 1.3 Als Basis für die Zuteilung zu einer Kategorie dient der Herkunftsnachweis nach Artikel 1 oder ein europäischer Herkunftsnachweis nach Artikel 19 der Richtlinie (EU) 2018/2001[^19]. Werden für die Stromproduktion aus nicht erneuerbaren Energien in einem europäischen Land keine europäischen Herkunftsnachweise ausgestellt, so kann die Vollzugsstelle entsprechende Ersatznachweise erfassen. Dazu muss bei der Vollzugsstelle eine Bestätigung des Produzenten eingereicht werden, wonach die Herkunft der entsprechenden Elektrizitätsmenge niemand anderem zugeteilt wird.
+- 1.4 Die nach Artikel 19 EnG[^20] ausgewiesene Elektrizitätsmenge wird der Hauptkategorie «geförderter Strom» in der Hauptkategorie «erneuerbare Energien» zugeschlagen. Die Aufteilung der Energieträger muss in einer Fussnote aufgeführt werden.
 - 1.5 Jede Kategorie enthält die Angabe der Anteile der im Inland bzw. im Ausland produzierten Elektrizität.
 - 1.6 Nicht direkt an die eigenen Endverbraucherinnen und Endverbraucher gelieferte Elektrizität muss für die Berechnung des Lieferanten- oder des Produktemixes nach Artikel 4 Absatz 2 EnV in Abzug gebracht werden. Dies gilt insbesondere für vertraglich vereinbarte Lieferungen von Elektrizität einer oder mehrerer Energieträger-Kategorien an in- oder ausländische Wiederverkäufer oder an ausländische Endverbraucherinnen und Endverbraucher.
 
@@ -205,20 +211,20 @@ Figur 1
 |---|---|---|
 | Ihr Stromlieferant: | EVU ABC | (Bsp.) |
 | Kontakt: | www.evu-abc.ch, (Bsp.), Tel. 099 999 99 99 |  |
-| Bezugsjahr: | 2018 |  |
+| Bezugsjahr: | 2019 |  |
 | Der gesamthaft unseren Kundinnen und Kunden gelieferte Strom wurde produziert aus: |  |  |
 | in % | **Total** | **aus der Schweiz** |
-| erneuerbaren Energien | **55,0 %** | **45,0 %** |
+| erneuerbaren Energien | **58,0 %** | **48,0 %** |
 | Wasserkraft | 50,0 % | 40,0 % |
 | übrige erneuerbare Energien | 1,0 % | 1,0 % |
-| Biomasse | 1,0 % | 1,0 % |
-| geförderter Strom<sup>1</sup> | 4,0 % | 4,0 % |
-| **nicht erneuerbaren Energien** | **45,0 %** | **30,0 %** |
-| Kernenergie | 44,0 % | 29,0 % |
+| BiomasseSiedlungsabfälle | 0,5 % 0,5 % | 0,5 % 0,5 % |
+| geförderter Strom<sup>1</sup> | 7,0 % | 7,0 % |
+| **nicht erneuerbaren Energien** | **42,0 %** | **27,0 %** |
+| Kernenergie | 41,0 % | 26,0 % |
 | fossile Energieträger | 1,0 % | 1,0 % |
-| Abfälle | 1,0 % | 1,0 % |
+| Siedlungsabfälle | 1,0 % | 1,0 % |
 | **Total** | **100,0 %** | **75,0 %** |
-| <sup>1</sup> **Geförderter Strom: 40 % Wasserkraft, 20 % Sonnenenergie, 7 % Windener****gie, 30 % Biomasse und Abfälle aus Biomasse, 3 % Geothermie** |  |  |
+| <sup>1</sup> **Geförderter Strom: 40 % Wasserkraft, 20 % Sonnenenergie, 7 % Windener****gie, 29 % Biomasse, 1 % Siedlungsabfälle (erneuerbarer Anteil), 3 % Geothermie** |  |  |
 
 - Beispiel einer Tabelle zur Kennzeichnung von Elektrizität nach den Mindestanforderungen für die Angabe des Produktemixes:
 
@@ -228,22 +234,22 @@ Figur 2
 |---|---|---|
 | Ihr Stromlieferant: | EVU ABC | (Bsp.) |
 | Kontakt: | www.evu-abc.ch (Bsp.), Tel. 099 999 99 99 |  |
-| Bezugsjahr: | 2018 |  |
-| Der Ihnen gelieferte Strom (Stromprodukt XYZ) <br>wurde produziert aus: |  |  |
+| Bezugsjahr: | 2019 |  |
+| Der Ihnen gelieferte Strom (Stromprodukt XYZ) wurde produziert aus: |  |  |
 | in % | **Total** | **aus der Schweiz** |
 | erneuerbaren Energien | **99,0 %** | **97,0 %** |
-| Wasserkraft | 91,0 % | 91,0 % |
+| Wasserkraft | 88,0 % | 88,0 % |
 | übrige erneuerbare Energien | 4,0 % | 2,0 % |
 | Sonnenenergie | 0,5 % | 0,5 % |
 | Windenergie | 2,0 % | 0,0 % |
-| Biomasse | 1,5 % | 1,5 % |
-| geförderter Strom<sup>1</sup> | 4,0 % | 4,0 % |
+| BiomasseSiedlungsabfälle | 1,0 % 0,5 % | 1,0 % 0,5 % |
+| geförderter Strom<sup>1</sup> | 7,0 % | 7,0 % |
 | **nicht erneuerbaren Energien** | **1,0 %** | **1,0** **%** |
 | Kernenergie | 0,0 % | 0,0 % |
 | fossile Energieträger | 1,0 % | 1,0 % |
-| Abfälle | 1,0 % | 1,0 % |
+| Siedlungsabfälle | 1,0 % | 1,0 % |
 | **Total** | **100,0 %** | **98,0 %** |
-| <sup>1</sup> **Geförderter Strom: 40 % Wasserkraft, 20 % Sonnenenergie, 7 % Windenergie, 30 % Biomasse und Abfälle aus Biomasse, 3 % Geothermie** |  |  |
+| <sup>1</sup> **Geförderter Strom: 40 % Wasserkraft, 20 % Sonnenenergie, 7 % Windenergie, 29 % Biomasse, 1 % Siedlungsabfälle (erneuerbarer Anteil), 3 % Geothermie** |  |  |
 
 Anhang 2
 
@@ -253,31 +259,36 @@ Anhang 2
 
 I
 
-<sup>1</sup>Die Herkunftsnachweis-Verordnung vom 24. November 2006[^16] wird aufgehoben.
+<sup>1</sup>Die Herkunftsnachweis-Verordnung vom 24. November 2006[^21] wird aufgehoben.
 
-<sup>2</sup> Die Verordnung des UVEK vom 15. April 2003[^17] über das energietechnische Prüfverfahren für Wasserwärmer, Warmwasser- und Wärmespeicher wird aufgehoben.
+<sup>2</sup> Die Verordnung des UVEK vom 15. April 2003[^22] über das energietechnische Prüfverfahren für Wasserwärmer, Warmwasser- und Wärmespeicher wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^18]
+…[^23]
 
 [^1]: SR 730.01
 [^2]: Ausdruck gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^3]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
 [^4]: SR 730.0
 [^5]: Eingefügt durch Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
-[^6]: SR 730.0
+[^6]: Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
 [^7]: SR 734.27
-[^8]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
-[^9]: SR 734.71
-[^10]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
-[^11]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
-[^12]: SR 730.0
-[^13]: Eingefügt durch Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917). Berichtigung vom 2. April 2019 (AS 2019 1081).
-[^14]: Richtlinie 2009/28/EG des Europäischen Parlaments und des Rates vom 23. April 2009 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschliessenden Aufhebung der Richtlinien 2001/77/EG und 2003/30/EG, ABl. L 140 vom 5.6.2009, S. 16.
-[^15]: SR 730.0
-[^16]: [AS 2006 5361, 2008 1221, 2011 4103, 2012 5825, 2013 3657]
-[^17]: [AS 2003 769]
-[^18]: Die Änderungen können unter AS 2017 6939 konsultiert werden.
+[^8]: Eingefügt durch Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
+[^9]: Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
+[^10]: Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
+[^11]: SR 734.71
+[^12]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
+[^13]: Fassung gemäss Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917).
+[^14]: SR 730.0
+[^15]: Eingefügt durch Ziff. I der V des UVEK vom 20. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 917). Berichtigung vom 2. April 2019 (AS 2019 1081).
+[^16]: Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
+[^17]: Eingefügt durch Ziff. I der V des UVEK vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 829).
+[^18]: SR 730.0
+[^19]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, Fassung gemäss ABl. L 328 vom 21.12.2018, S. 82.
+[^20]: SR 730.0
+[^21]: [AS 2006 5361; 2008 1221; 2011 4103; 2012 5825; 2013 3657]
+[^22]: [AS 2003 769]
+[^23]: Die Änderungen können unter AS 2017 6939 konsultiert werden.
