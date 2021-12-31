@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512"
 title: "Règlement des fonctionnaires"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/194324/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11005"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 des fonctionnaires (RDF)
 
 Etat au
-1er mai 2019
+1er janvier 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -31,14 +31,9 @@ Disposition générale
 Champ
 d'application
 
-Article premier 1Sous
-réserve
-d'autres
-dispositions
-légales
-ou
-réglementaires, le présent règlement est applicable aux fonctionnaires de
-l'administration cantonale.
+Article premier 1Sous réserve d'autres dispositions légales ou réglementaires,
+le présent règlement est applicable aux fonctionnaires de l'administration
+cantonale.
 2
 
 Sont considérés comme fonctionnaires les membres du personnel désignés à
@@ -84,8 +79,8 @@ Modalités
 
 Art. 33) 1La présence est obligatoire en principe de 9h00 à 11h00 et de 14h30
 à 16h00 (horaire bloqué).
-Une pause d’une durée minimale de 30 minutes doit être observée entre
-11h00 et 14h30.
+Une pause d’une durée minimale de 30 minutes doit être observée entre 11h00
+et 14h30.
 2
 
 3
@@ -112,10 +107,10 @@ de travail supplémentaires et organiser un tournus pour assurer une
 permanence indispensable.
 3
 
-Si les restrictions en question entravent gravement et durablement la liberté
-de choix du ou de la fonctionnaire, elles ne peuvent entrer en vigueur, en cas
-de contestation, que moyennant le préavis du service des ressources
-humaines et une décision du ou de la chef/fe du département.
+Si les restrictions en question entravent gravement et durablement la liberté de
+choix du ou de la fonctionnaire, elles ne peuvent entrer en vigueur, en cas de
+contestation, que moyennant le préavis du service des ressources humaines et
+une décision du ou de la chef/fe du département.
 4
 
 Le ou la chef/fe de service peut également restreindre la liberté de choix d'une
@@ -127,15 +122,15 @@ Art. 5 1Chaque fonctionnaire doit utiliser les moyens de contrôle mis à sa
 disposition.
 2
 
-Pour le surplus, la gestion du temps de travail fait l'objet de directives du
-service des ressources humaines.
+Pour le surplus, la gestion du temps de travail fait l'objet de directives du service
+des ressources humaines.
 Solde en fin de
 mois
 
-Art. 6 1La différence entre le temps de travail dû et le temps de travail
-effectué peut librement évoluer à la fin de chaque mois entre 100 heures en
-plus et 10 heures en moins. Ce solde est reporté sur le mois suivant,
-respectivement sur l'année civile suivante.
+Art. 6 1La différence entre le temps de travail dû et le temps de travail effectué
+peut librement évoluer à la fin de chaque mois entre 100 heures en plus et 10
+heures en moins. Ce solde est reporté sur le mois suivant, respectivement sur
+l'année civile suivante.
 2
 
 Seule la limite positive de 100 heures mentionnée à l'alinéa précédent est
@@ -144,8 +139,8 @@ publiques travaillant à temps partiel.
 Congés
 compensatoires
 
-Art. 74) 1La différence entre le temps de travail dû et le temps de travail
-effectué donne droit à des congés compensatoires.
+Art. 74) 1La différence entre le temps de travail dû et le temps de travail effectué
+donne droit à des congés compensatoires.
 2
 
 Les congés compensatoires sont pris par journées ou demi-journées.
@@ -194,8 +189,8 @@ compensé en application de la réglementation relative à l'horaire variable.
 Sous réserve des cas d'urgence, elles doivent être ordonnées par le ou la
 chef/fe de service, qui en fixe à l'avance le nombre et la période au cours de
 laquelle elles sont exigées. Le ou la chef/fe de département dont dépend le
-service concerné doit autoriser préalablement leur accomplissement, sous
-peine de leur non-reconnaissance.
+service concerné doit autoriser préalablement leur accomplissement, sous peine
+de leur non-reconnaissance.
 3
 
 Les heures supplémentaires doivent être compensées par un congé de même
@@ -217,8 +212,8 @@ attachées à certaines fonctions de l’administration cantonale, du 18 décemb
 19966).
 3
 
-Ces fonctionnaires ne sont pas soumis aux dispositions régissant les
-modalités de l'horaire de travail et le contrôle du temps de travail.
+Ces fonctionnaires ne sont pas soumis aux dispositions régissant les modalités
+de l'horaire de travail et le contrôle du temps de travail.
 4
 
 Les heures de travail effectuées par ces fonctionnaires en sus de la durée du
@@ -278,9 +273,9 @@ un total inférieur à dix jours par année.
 Compensation
 
 Art. 12 Les fonctionnaires qui, dans le cadre de leur horaire régulier, doivent
-travailler les jours fériés ont droit au minimum à deux jours de congé par
-semaine et, chaque mois, à deux dimanches ou jours fériés de libres et à deux
-jours de congé consécutifs.
+travailler les jours fériés ont droit au minimum à deux jours de congé par semaine
+et, chaque mois, à deux dimanches ou jours fériés de libres et à deux jours de
+congé consécutifs.
 
 CHAPITRE 4
 Vacances
@@ -294,9 +289,9 @@ c) de 50 à 60 ans, 30 jours ouvrables;
 d) dès 60 ans, 35 jours ouvrables.
 Les fonctionnaires ont droit à 30 jours ouvrables de vacances si, avant d’avoir
 atteint l’âge de 50 ans, ils comptent 25 années complètes d’activité passée de
-manière ininterrompue au service de l’Etat, d’un établissement de l’Etat ou
-d’un établissement d’enseignement public en qualité autre que celle de
-stagiaire ou d’apprenti.
+manière ininterrompue au service de l’Etat, d’un établissement de l’Etat ou d’un
+établissement d’enseignement public en qualité autre que celle de stagiaire ou
+d’apprenti.
 2
 
 Calcul du droit aux Art. 14 1Le droit aux vacances se calcule en fonction du temps d'activité
@@ -304,9 +299,8 @@ vacances
 accompli.
 2
 
-Lorsque se produit un événement qui modifie le droit aux vacances, le
-nouveau droit prend naissance le premier jour du mois au cours duquel il a
-lieu.
+Lorsque se produit un événement qui modifie le droit aux vacances, le nouveau
+droit prend naissance le premier jour du mois au cours duquel il a lieu.
 3
 
 Le fonctionnaire qui commence ou qui quitte le service de l'Etat en cours
@@ -321,6 +315,7 @@ Art. 15
 Ne comptent pas comme vacances:
 
 a) les jours fériés;
+
 7)
 
 4
@@ -335,8 +330,8 @@ dans sa santé, dès le quatrième jour consécutif, si la maladie ou l'accident
 s'est produit pendant les vacances.
 2
 
-Dans ce dernier cas, l'atteinte à la santé doit être établie par la production
-d'un certificat médical.
+Dans ce dernier cas, l'atteinte à la santé doit être établie par la production d'un
+certificat médical.
 Perte du droit aux
 vacances en cas
 d'absence
@@ -346,16 +341,17 @@ d'absence.
 2
 
 Ne sont pas considérés comme absences au sens de la présente disposition,
-les jours résultant de l’octroi de congés de courte durée, de maternité et
-paternité, d’adoption, les jours destinés à l’accomplissement d’un service
-militaire ou de protection civile obligatoire, ainsi que les jours consacrés à
-l’exercice d’une charge publique dans les limites fixées à l’article 31 LSt.
+les jours résultant de l’octroi de congés de courte durée, de maternité et de
+paternité, d’adoption et de prise en charge d’un enfant gravement atteint dans
+sa santé, les jours destinés à l’accomplissement d’un service militaire ou de
+protection civile obligatoire, ainsi que les jours consacrés à l’exercice d’une
+charge publique dans les limites fixées à l’article 31 LSt.
 3
 
-Lorsque, pour d'autres raisons que celles mentionnées à l'alinéa précédent,
-les absences d'un fonctionnaire atteignent un total de 120 jours durant les
-douze derniers mois, les jours d'absence supplémentaires ne génèrent plus de
-droit aux vacances.
+Lorsque, pour d'autres raisons que celles mentionnées à l'alinéa précédent, les
+absences d'un fonctionnaire atteignent un total de 120 jours durant les douze
+derniers mois, les jours d'absence supplémentaires ne génèrent plus de droit
+aux vacances.
 Planification des
 vacances
 
@@ -367,13 +363,13 @@ En cas de fractionnement des vacances, l'une des périodes doit être égale au
 moins à 2 semaines consécutives.
 3
 
-Lorsque les vacances sont de 30 jours ouvrables ou plus et que les besoins
-du service le requièrent, le ou la chef/fe du service peut exiger qu’elles soient
+Lorsque les vacances sont de 30 jours ouvrables ou plus et que les besoins du
+service le requièrent, le ou la chef/fe du service peut exiger qu’elles soient
 fractionnées au minimum en deux périodes.
 4
 
-En cas de cessation des rapports de service, les fonctionnaires sont en
-principe tenus de prendre avant terme et en nature le solde de leurs vacances.
+En cas de cessation des rapports de service, les fonctionnaires sont en principe
+tenus de prendre avant terme et en nature le solde de leurs vacances.
 Report des
 vacances en fin
 d'année
@@ -398,35 +394,33 @@ Organisation
 interne
 
 Art. 19 1Le service des ressources humaines organise des cours dont la
-fréquentation peut être imposée aux fonctionnaires lorsqu'ils sont nécessaires
-à l'accomplissement du service ou de la fonction.
+fréquentation peut être imposée aux fonctionnaires lorsqu'ils sont nécessaires à
+l'accomplissement du service ou de la fonction.
 2
 
 La participation à des cours facultatifs est subordonnée à l'accord du ou de la
 chef/fe de service lorsqu'elle dépasse deux jours par année.
-Encouragement du Art. 20
-perfectionnement
 
-1
-
-Lorsqu'un fonctionnaire désire parfaire sa formation, l'Etat peut l'aider
-financièrement ou mettre du temps à sa disposition pour autant que la
-formation en question ait un lien avec la fonction.
 8)
 
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 15
+décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
 
 5
 
 152.512
+Encouragement du Art. 20 1Lorsqu'un fonctionnaire désire parfaire sa formation, l'Etat peut l'aider
+perfectionnement financièrement ou mettre du temps à sa disposition pour autant que la formation
+
+en question ait un lien avec la fonction.
 2
 
-L'aide accordée peut être assortie de conditions fixées par convention,
-lorsque le soutien s'étend sur plusieurs mois.
+L'aide accordée peut être assortie de conditions fixées par convention, lorsque
+le soutien s'étend sur plusieurs mois.
 3
 
-Dans tous les cas, le préavis favorable du ou de la chef/fe de service est
-requis.
+Dans tous les cas, le préavis favorable du ou de la chef/fe de service est requis.
+
 4
 
 L'article 10, alinéa 3, LSt est réservé.
@@ -457,8 +451,8 @@ candidats.
 3
 
 Lorsque le poste implique un engagement provisoire ou un engagement par
-contrat de droit privé, les candidatures retenues sont transmises au service
-des ressources humaines qui procède à l'engagement.
+contrat de droit privé, les candidatures retenues sont transmises au service des
+ressources humaines qui procède à l'engagement.
 4
 Les demandes de nomination sont transmises au Conseil d'Etat par le
 département concerné, accompagnées du préavis du service des ressources
@@ -469,20 +463,19 @@ par des dispositions spéciales.
 Retraite anticipée
 partielle
 
-Art. 23 1Avec l'accord de l'autorité de nomination et pour autant que la
-marche du service ne s'y oppose pas, les fonctionnaires en âge de prendre
-une retraite anticipée peuvent la prendre partiellement.
+Art. 23 1Avec l'accord de l'autorité de nomination et pour autant que la marche
+du service ne s'y oppose pas, les fonctionnaires en âge de prendre une retraite
+anticipée peuvent la prendre partiellement.
 2
-
-L'autorité de nomination doit en être informée dans les formes et délai
-prescrits à l'article 43 LSt.
+L'autorité de nomination doit en être informée dans les formes et délai prescrits
+à l'article 43 LSt.
 3
-
 La retraite partielle entraîne une réduction du traitement et des allocations au
 taux de l'activité subsistante.
 4
-Le passage d'un degré d'activité réduite à un autre est subordonné à toutes
-les conditions prévues par le présent article.
+Le passage d'un degré d'activité réduite à un autre est subordonné à toutes les
+conditions prévues par le présent article.
+
 Conséquences
 d'un déplacement
 pour justes motifs
@@ -498,16 +491,14 @@ Ergonomie
 
 6
 
+152.512
 Art. 25 1Les places de travail sont aménagées convenablement selon les
 recommandations de la Caisse nationale suisse d'assurance en cas d'accident
 (SUVA).
-
-152.512
 2
-
-Les difficultés liées à un aménagement inadéquat de la place de travail
-doivent être annoncées au ou à la chef/fe de service, qui prend toutes mesures
-utiles pour remédier aux défauts reconnus.
+Les difficultés liées à un aménagement inadéquat de la place de travail doivent
+être annoncées au ou à la chef/fe de service, qui prend toutes mesures utiles
+pour remédier aux défauts reconnus.
 
 CHAPITRE 7
 Dispositions transitoires et finales
@@ -517,18 +508,16 @@ vacances
 Art. 26 1Au 31 décembre 2004, chaque fonctionnaire reporte son droit aux
 vacances acquis à cette date dans sa totalité sur l'année 2005.
 2
-
 Pour les années suivantes et tant et aussi longtemps que le solde reporté des
-vacances au 31 décembre 2004 est supérieur à un droit annuel, le
-fonctionnaire ne peut reporter le solde des vacances pour l'année civile en
-cours sur l'année suivante.
+vacances au 31 décembre 2004 est supérieur à un droit annuel, le fonctionnaire
+ne peut reporter le solde des vacances pour l'année civile en cours sur l'année
+suivante.
 3
-
 Le solde non reporté ne donne droit à aucune compensation.
-
 Art. 26a9) Les fonctionnaires dont le poste disparaît de la liste relative à la
 gestion libre du temps de travail bénéficient, à titre personnel, du maintien du
 régime de libération de leur temps de travail jusqu’au 31 décembre 2020.
+
 Abrogation
 
 Art. 27 Le règlement des fonctionnaires, du 15 janvier 199610), est abrogé.
