@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Automobilsteuergesetz vom 21. Juni 1996 (AStG)"
 short: "AStG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20170101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Automobilsteuergesetz
 
 (AStG)
 
-vom 21. Juni 1996 (Stand am 1. Januar 2017)
+vom 21. Juni 1996 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -38,13 +38,13 @@ Als Automobile für den Personen- oder Warentransport im Sinne dieses Gesetzes g
 
 - a.[^4] Automobile zum Befördern von zehn Personen oder mehr, einschliesslich Fahrer, im Stückgewicht von nicht mehr als 1600 kg (Zolltarifnummern 8702.1030, 8702.2010, 8702.3010, 8702.4010 und 8702.9030[^5]);
 - b.[^6] Personenautomobile und andere hauptsächlich zum Befördern von Personen gebaute Automobile (andere als solche nach Bst. a), einschliesslich «Breaks» und Rennwagen (Zolltarifnummern 8703.1000–9060);
-- c. Automobile zum Befördern von Waren, im Stückgewicht von nicht mehr als 1600 kg (Zolltarifnummern 8704.2110 und 2120, 3110 und 3120, 9010 und 9020).
+- c.[^7] Automobile zum Befördern von Waren, im Stückgewicht von nicht mehr als 1600 kg (Zolltarifnummern 8704.2110 und 2120, 3110 und 3120, 4110 und 4120, 5110 und 5120, 6010 und 6020, 9010 und 9020).
 
 <sup>2</sup> Nicht als Automobile im Sinne dieses Gesetzes gelten die Automobilchassis mit Führerkabine für Automobile nach Absatz 1.
 
-###### Art. 3 Steuerbehörde
+###### Art. 3[^8] Steuerbehörde
 
-Steuerbehörde ist die Eidgenössische Zollverwaltung. Sie vollzieht alle Massnahmen, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen, deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.
+Steuerbehörde ist das Bundesamt für Zoll und Grenzsicherheit (BAZG). Es vollzieht alle Massnahmen, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen, deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.
 
 ###### Art. 4 Kontrollen durch die Steuerbehörde
 
@@ -86,7 +86,7 @@ Für Verfügungen und Dienstleistungen können Gebühren erhoben werden. Der Bun
 
 Steuerpflichtig sind:
 
-- a.[^7] für die eingeführten Automobile: die Zollschuldnerinnen und Zollschuldner;
+- a.[^9] für die eingeführten Automobile: die Zollschuldnerinnen und Zollschuldner;
 - b. für die im Inland hergestellten Automobile: die Hersteller und Herstellerinnen.
 
 <sup>2</sup> Der Bundesrat legt fest, welche Personen bei der Einfuhr in Zollausschlussgebiete steuerpflichtig sind.
@@ -121,10 +121,10 @@ Mit der steuerpflichtigen Person beziehungsweise mit dem Steuernachfolger oder d
 Von der Steuer befreit sind:
 
 - a. die Einfuhr von Automobilen, die aufgrund besonderer Umstände zollfrei sind;
-- b.[^8] die Einfuhr von Automobilen, für die unter bestimmten Voraussetzungen die Pflicht zur Bezahlung der Zollabgaben aufgehoben wird;
+- b.[^10] die Einfuhr von Automobilen, für die unter bestimmten Voraussetzungen die Pflicht zur Bezahlung der Zollabgaben aufgehoben wird;
 - c. die Lieferung von im Inland hergestellten Automobilen direkt ins Ausland oder die Lieferung von im Inland hergestellten Automobilen, die nach Buchstabe a bei der Einfuhr zollfrei wären;
 - d. die Einfuhr und die Lieferung von Automobilen, die aufgrund internationaler Abkommen steuerfrei sind;
-- e.[^9] die Einfuhr und die Lieferung von Automobilen, die nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^10] der Schwerverkehrsabgabe unterliegen.
+- e.[^11] die Einfuhr und die Lieferung von Automobilen, die nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^12] der Schwerverkehrsabgabe unterliegen.
 
 <sup>2</sup> Der Bundesrat kann Elektro-Automobile ganz oder teilweise von der Steuer befreien.
 
@@ -173,7 +173,7 @@ Die Steuerbehörde kann Sicherstellung verlangen:
 - a. wenn die steuerpflichtige Person mit der Zahlung der Steuer im Verzug ist;
 - b. wenn die Steuerforderung aus anderen Gründen als gefährdet erscheint.
 
-<sup>2</sup> Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom 11. April 1889[^11] über Schuldbetreibung und Konkurs; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
+<sup>2</sup> Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom 11. April 1889[^13] über Schuldbetreibung und Konkurs; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
 
 ###### Art. 19 Nachforderung und Rückzahlung der Steuer
 
@@ -217,7 +217,7 @@ Die Oberzolldirektion kann die Steuer ganz oder teilweise erlassen:
 
 ###### Art. 23 Entstehung und Fälligkeit der Steuerforderung
 
-<sup>1</sup> Die Steuerforderung entsteht zur gleichen Zeit wie die Zollschuld.[^12]
+<sup>1</sup> Die Steuerforderung entsteht zur gleichen Zeit wie die Zollschuld.[^14]
 
 <sup>2</sup> Der Bundesrat regelt das Verfahren für die Einfuhr in die Zollausschlussgebiete.
 
@@ -304,33 +304,29 @@ Die Steuerbehörde erfasst die für den Vollzug dieses Gesetzes benötigten Date
 
 ###### Art. 32 Einsprache
 
-<sup>1</sup> Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von
+<sup>1</sup> Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von 30 Tagen Einsprache erhoben werden. Ausgenommen sind Verfügungen über die Sicherstellung.
 
-30 Tagen Einsprache erhoben werden. Ausgenommen sind Verfügungen über die
-
-Sicherstellung
-
-<sup>2</sup> Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Verwaltungsbeschwerdeverfahren (Art. 51 ff. des Verwaltungsverfahrensgesetzes vom 20. Dez. 1968[^13]).
+<sup>2</sup> Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Verwaltungsbeschwerdeverfahren (Art. 51 ff. des Verwaltungsverfahrensgesetzes vom 20. Dez. 1968[^15]).
 
 ###### Art. 33 Beschwerde an die Zollkreisdirektionen und an die Oberzolldirektion
 
-<sup>1</sup> Gegen Verfügungen der Zollstellen kann innerhalb von 60 Tagen seit Ausstellen der Veranlagungsverfügung Beschwerde bei der Zollkreisdirektion erhoben werden. [^14]
+<sup>1</sup> Gegen Verfügungen der Zollstellen kann innerhalb von 60 Tagen seit Ausstellen der Veranlagungsverfügung Beschwerde bei der Zollkreisdirektion erhoben werden.[^16]
 
-<sup>2</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.[^15]
+<sup>2</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.[^17]
 
-###### Art. 34[^16]
+###### Art. 34[^18]
 
 ###### Art. 35 Beschwerde gegen Sicherstellungsverfügungen
 
-<sup>1</sup> ...[^17]
+<sup>1</sup> ...[^19]
 
 <sup>2</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.
 
-# 8. Abschnitt: Strafbestimmungen[^18]
+# 8. Abschnitt: Strafbestimmungen[^20]
 
 ###### Art. 36 Gefährdung oder Hinterziehung der Steuer
 
-<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig bei der Herstellung im Inland oder bei der Einfuhr durch Nichtanmeldung, Verheimlichung, unrichtige Deklaration der Automobile oder in irgendeiner andern Weise ganz oder teilweise hinterzieht oder gefährdet oder sich oder einer andern Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^19].
+<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig bei der Herstellung im Inland oder bei der Einfuhr durch Nichtanmeldung, Verheimlichung, unrichtige Deklaration der Automobile oder in irgendeiner andern Weise ganz oder teilweise hinterzieht oder gefährdet oder sich oder einer andern Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^21].
 
 <sup>2</sup>
 
@@ -341,7 +337,7 @@ Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die H
 
 <sup>3</sup> Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden, so wird er durch die Steuerbehörde geschätzt.
 
-<sup>4</sup> Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinterziehung der Steuer und einer durch die Zollverwaltung zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
+<sup>4</sup> Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinterziehung der Steuer und einer durch das BAZG zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.[^22]
 
 ###### Art. 37 Steuerhehlerei
 
@@ -357,11 +353,11 @@ Wer Automobile, von denen er oder sie weiss oder annehmen muss, dass die darauf 
 
 Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder eines Ausführungserlasses oder einer aufgrund solcher Vorschriften erlassenen Weisung oder einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten Einzelverfügung zuwiderhandelt, ohne dass der Tatbestand einer Gefährdung oder Hinterziehung der Steuer oder einer Verletzung der Melde- oder Aufzeichnungspflicht vorliegt, wird mit Busse bis zu 5000 Franken bestraft.
 
-###### Art. 40 Verhältnis zum Verwaltungsstrafrechtsgesetz[^20]
+###### Art. 40 Verhältnis zum Verwaltungsstrafrechtsgesetz[^23]
 
 <sup>1</sup> Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974 verfolgt und beurteilt.
 
-<sup>2</sup> Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
+<sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.[^24]
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -375,13 +371,13 @@ Der Steuer unterliegt auch die nachträgliche Überführung von Automobilen, die
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1997[^21]
+Datum des Inkrafttretens: 1. Januar 1997[^25]
 
 Anhang
 
 # Änderung bisherigen Rechts
 
-...[^22]
+...[^26]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
@@ -389,19 +385,23 @@ Anhang
 [^4]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
 [^5]: SR 632.10 Anhang
 [^6]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
-[^7]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^8]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^7]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2021 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2022 (AS 2021 445).
+[^8]: Fassung gemäss Ziff. I 21 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^9]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^10]: SR 641.81
-[^11]: SR 281.1
-[^12]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^13]: SR 172.021
+[^10]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^11]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^12]: SR 641.81
+[^13]: SR 281.1
 [^14]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^15]: Fassung gemäss Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^16]: Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^17]: Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^18]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^19]: SR 313.0
-[^20]: SR 313.0
-[^21]: BRB vom 20. Nov. 1996
-[^22]: Die Änderungen können unter AS 1996 3045 konsultiert werden.
+[^15]: SR 172.021
+[^16]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^17]: Fassung gemäss Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^18]: Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^19]: Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^20]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+[^21]: SR 313.0
+[^22]: Fassung gemäss Ziff. I 21 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^23]: SR 313.0
+[^24]: Fassung gemäss Ziff. I 21 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^25]: BRB vom 20. Nov. 1996
+[^26]: Die Änderungen können unter AS 1996 3045 konsultiert werden.
