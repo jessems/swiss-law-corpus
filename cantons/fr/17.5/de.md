@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.5"
 title: "Gesetz über die Information und den Zugang zu Dokumenten"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.5/versions/5830/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.5/versions/7470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6424"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Information und den Zugang zu Dokumenten
 
 (InfoG)
 
-vom 09.09.2009 (Fassung in Kraft getreten am 01.01.2017)
+vom 09.09.2009 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -361,7 +361,7 @@ beschliesst:
 
 ###### Art. 33a Entscheid der Kommission
 
-<sup>1</sup> Die Empfehlung der oder des Beauftragten und der Entscheid des öffentlichen Organs werden durch einen Entscheid der kantonalen Öffentlichkeits- und Datenschutzkommission ersetzt, wenn das Zugangsgesuch an folgende Stellen gerichtet wurde:
+<sup>1</sup> Die Empfehlung der oder des Beauftragten und der Entscheid des öffentlichen Organs werden durch einen Entscheid der kantonalen Öffentlichkeits-, Datenschutz- und Mediationskommission ersetzt, wenn das Zugangsgesuch an folgende Stellen gerichtet wurde:
 
 - a) eine Person oder ein Organ nach Artikel 2 Abs. 1 Bst. c, sofern diese Person oder dieses Organ keine Entscheidungsbefugnis hat;
 - b) eine Privatperson nach Artikel 20 Abs. 1bis.
@@ -374,7 +374,7 @@ beschliesst:
 
 <sup>2</sup> Entscheide eines Organs, für die diese Bestimmungen kein Rechtsmittel vorsehen, insbesondere eines Organs des Grossen Rates oder der richterlichen Gewalt, sind unmittelbar beim Kantonsgericht anfechtbar.
 
-<sup>3</sup> Personen nach den Artikeln 2 Abs. 1 Bst. c und 20 Abs. 1bis sind zur Beschwerde gegen Entscheide, die gegen sie von der kantonalen Öffentlichkeits- und Datenschutzkommission getroffen wurden, berechtigt.
+<sup>3</sup> Personen und Organe nach den Artikeln 2 Abs. 1 Bst. c und 20 Abs. 1<sup>bis</sup> sind zur Beschwerde gegen Entscheide, die gegen sie von der kantonalen Öffentlichkeits-, Datenschutz- und Mediationskommission getroffen wurden, berechtigt.
 
 ###### Art. 35 Rechtsmittel – Besondere Fälle
 
@@ -415,7 +415,7 @@ beschliesst:
 
 ###### Art. 39 Fachorgane – Im Allgemeinen
 
-<sup>1</sup> Die übrigen Massnahmen zur Umsetzung des Rechts auf Zugang zu amtlichen Dokumenten werden von der Kantonalen Behörde für Öffentlichkeit und Datenschutz getroffen; diese übt ausserdem die Aufsicht über diese Umsetzung aus.
+<sup>1</sup> Die übrigen Massnahmen zur Umsetzung des Rechts auf Zugang zu amtlichen Dokumenten werden von der Kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation getroffen; diese übt ausserdem die Aufsicht über diese Umsetzung aus.
 
 <sup>2</sup> Die Kantonale Behörde übt die Aufgaben, die ihr aufgrund dieses Gesetzes übertragen sind, über die kantonale Kommission und die Beauftragte oder den Beauftragten für Öffentlichkeit und Transparenz aus; im Übrigen wird sie unter Vorbehalt der nachfolgenden Bestimmungen durch die Datenschutzgesetzgebung geregelt.
 
@@ -425,10 +425,11 @@ beschliesst:
 
 ###### Art. 40 Fachorgane – Kantonale Kommission
 
-<sup>1</sup> Im Bereich des Rechts auf Zugang zu amtlichen Dokumenten hat die kantonale Öffentlichkeits- und Datenschutzkommission folgende Aufgaben:
+<sup>1</sup> Im Bereich des Rechts auf Zugang zu amtlichen Dokumenten hat die kantonale Öffentlichkeits-, Datenschutz- und Mediationskommission folgende Aufgaben:
 
 - a) Sie stellt die Koordination zwischen der Ausübung des Rechts auf Zugang zu amtlichen Dokumenten und den Erfordernissen des Datenschutzes sicher.
 - b) Sie leitet die Tätigkeit der oder des Beauftragten für Öffentlichkeit und Transparenz .
+- b<sup>bis</sup>) Sie führt das Verfahren zur Ernennung der oder des Beauftragten für Öffentlichkeit und Transparenz für den Staatsrat durch und nimmt zuhanden des Staatsrats Stellung zu den von ihr bevorzugten Kandidatinnen und Kandidaten.
 - c) Sie äussert sich zu Vorhaben, insbesondere Erlassentwürfen, die sich auf das Recht auf Zugang zu amtlichen Dokumenten auswirken.
 - c<sup>bis</sup>) Sie erlässt die Entscheide über das Zugangsrecht nach Artikel 33a.
 - d) Sie übt die Oberaufsicht über die Fachorgane der Gemeinden aus; diese Organe geben ihr einen Tätigkeitsbericht ab.
@@ -507,6 +508,11 @@ beschliesst:
 | 05.10.2016 | Art. 37 | geändert | 01.01.2017 | 2016_125 |
 | 05.10.2016 | Art. 40 | geändert | 01.01.2017 | 2016_125 |
 | 05.10.2016 | Art. 43 | aufgehoben | 01.01.2017 | 2016_125 |
+| 07.10.2021 | Art. 33a Abs. 1 | geändert | 01.01.2022 | 2021_121 |
+| 07.10.2021 | Art. 34 Abs. 3 | geändert | 01.01.2022 | 2021_121 |
+| 07.10.2021 | Art. 39 Abs. 1 | geändert | 01.01.2022 | 2021_121 |
+| 07.10.2021 | Art. 40 Abs. 1 | geändert | 01.01.2022 | 2021_121 |
+| 07.10.2021 | Art. 40 Abs. 1, b<sup>bis</sup>) | eingefügt | 01.01.2022 | 2021_121 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -522,11 +528,16 @@ beschliesst:
 | Art. 27 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 29 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 33a | eingefügt | 05.10.2016 | 01.01.2017 | 2016_125 |
+| Art. 33a Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 34 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
+| Art. 34 Abs. 3 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 35 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 36 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 37 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
+| Art. 39 Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 40 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
+| Art. 40 Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 40 Abs. 1, b<sup>bis</sup>) | eingefügt | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 43 | aufgehoben | 05.10.2016 | 01.01.2017 | 2016_125 |
 
 [^1]: Anhang mit den Änderungen in der SGF nicht wiedergegeben.
