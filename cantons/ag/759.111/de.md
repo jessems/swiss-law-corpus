@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "759.111"
 title: "Kantonale Verordnung über Fuss- und Wanderwege"
 lang: "de"
-version: "2018-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/759.111/versions/2576/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/759.111/versions/3131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/365"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonale Verordnung über Fuss- und Wanderwege \*
 
 (VFW-AG)
 
-Vom 03.04.1989 (Stand 01.04.2018)
+Vom 03.04.1989 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 4 Abs. 2, Art. 7 Abs. 3, Art. 13 und Art. 16 des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985[^1] und § 164a des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^2], \*
+gestützt auf die Art. 4 Abs. 2, 7 Abs. 3, 13 und 16 des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985[^1], § 91 Abs. 2 der Kantonsverfassung und § 20 des Gesetzes über das kantonale Strassenwesen (Strassengesetz, StrG) vom 15. Juni 2021[^2], \*
 
 beschliesst:
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985[^3] sowie der bundesrätlichen Verordnung über Fuss- und Wanderwege (FWV) vom 26. November 1986[^4].
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über Fuss- und Wanderwege, der bundesrätlichen Verordnung über Fuss- und Wanderwege (FWV) vom 26. November 1986[^3] sowie von § 20 des Gesetzes über das kantonale Strassenwesen. \*
 
 ###### § 2 Grundsätze
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Die Wanderwege sind ausserhalb des Baugebietes auf Naturwegen anzulegen. In Ausnahmefällen kann das Departement Bau, Verkehr und Umwelt das Einbringen von Hartbelägen bewilligen. Bestehende Wanderwege auf Festbelagsstrecken sind nach Möglichkeit durch Verlegen auf Naturwege zu verbessern. \*
 
-<sup>2</sup> Im Interesse der Sicherheit der Fussgänger und Wanderer sowie zur Erhaltung der Wege werden wo nötig entsprechende Fahr- und Reitverbote erlassen. Zuständig für den Erlass solcher Verbote ist bei Wanderwegen, die nur diesem Zwecke dienen, das Departement Bau, Verkehr und Umwelt, in allen übrigen Fällen der Gemeinderat. Für das Verfahren gelten die Vorschriften des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^5] und der dazugehörigen Verordnung vom 12. November 1984[^6]. \*
+<sup>2</sup> Im Interesse der Sicherheit der Fussgänger und Wanderer sowie zur Erhaltung der Wege werden wo nötig entsprechende Fahr- und Reitverbote erlassen. Zuständig für den Erlass solcher Verbote ist bei Wanderwegen, die nur diesem Zwecke dienen, das Departement Bau, Verkehr und Umwelt, in allen übrigen Fällen der Gemeinderat. Für das Verfahren gelten die Vorschriften des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^4] und der dazugehörigen Verordnung vom 12. November 1984[^5]. \*
 
 <sup>3</sup> Die Kennzeichnung für Fuss- und Wanderwege auf privatem Grund ist zu dulden. Die Eigentümer sind vorher anzuhören.
 
@@ -59,11 +59,11 @@ beschliesst:
 
 <sup>1</sup> Dem Departement Bau, Verkehr und Umwelt obliegen Planung, Anlage und Kennzeichnung der Wanderwege.
 
-###### § 6 Vereinigung Aargauer Wanderwege
+###### § 6 Verein Aargauer Wanderwege \*
 
-<sup>1</sup> Das Departement Bau, Verkehr und Umwelt arbeitet beim Vollzug der Gesetzgebung über Fuss- und Wanderwege mit der Vereinigung Aargauer Wanderwege zusammen. \*
+<sup>1</sup> Das Departement Bau, Verkehr und Umwelt arbeitet beim Vollzug der Gesetzgebung über Fuss- und Wanderwege mit dem Verein Aargauer Wanderwege zusammen. \*
 
-<sup>2</sup> Das Departement Bau, Verkehr und Umwelt kann die Durchführung bestimmter Aufgaben, so namentlich die Planung des Wanderwegnetzes und der Wegführung, die Kennzeichnung der Wanderwege und die Information der Bevölkerung über Wanderwege, durch Vertrag der Vereinigung Aargauer Wanderwege übertragen. \*
+<sup>2</sup> Das Departement Bau, Verkehr und Umwelt kann die Durchführung bestimmter Aufgaben, namentlich die Planung des Wanderwegnetzes und der Wegführung, die Kennzeichnung der Wanderwege und die Information der Bevölkerung über Wanderwege, durch Vertrag dem Verein Aargauer Wanderwege übertragen. \*
 
 <sup>3</sup> Der Kanton leistet für diese Mitwirkung jährliche Beiträge.
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>1</sup> Das Departement Bau, Verkehr und Umwelt erarbeitet Grundlagen und Richtlinien für die Fuss- und Wanderwegplanung, übernimmt die Koordination mit Nachbarkantonen und Bundesstellen und überprüft die Zweckmässigkeit der Fuss- und Wanderwegplanung.
 
-<sup>2</sup> Bei Meinungsverschiedenheiten der Vereinigung Aargauer Wanderwege mit Gemeinden oder Grundeigentümern über Wegführung, Ersatzmassnahmen oder Kennzeichnung entscheidet das Departement Bau, Verkehr und Umwelt.
+<sup>2</sup> Bei Meinungsverschiedenheiten des Vereins Aargauer Wanderwege mit Gemeinden oder Grundeigentümern über Wegführung, Ersatzmassnahmen oder Kennzeichnung entscheidet das Departement Bau, Verkehr und Umwelt. \*
 
 # 3. Planung
 
@@ -89,7 +89,7 @@ beschliesst:
 
 ###### § 10 Planung Wanderwegnetz
 
-<sup>1</sup> Das Wanderwegnetz wird in seiner grundsätzlichen Lage in der kantonalen Richtplanung (Gesamtplan Kulturland 1:50'000) vom Grossen Rat festgesetzt und periodisch nachgeführt.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die detaillierte Wegführung wird in einer Übersichtskarte festgehalten.
 
@@ -119,7 +119,7 @@ beschliesst:
 
 ###### § 14 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die §§ 3 und 4 der Vollziehungsverordnung zum Baugesetz des Kantons Aargau vom 17. April 1972[^7] sind aufgehoben.
+<sup>1</sup> Die §§ 3 und 4 der Vollziehungsverordnung zum Baugesetz des Kantons Aargau vom 17. April 1972[^6] sind aufgehoben.
 
 ###### § 15 Inkrafttreten
 
@@ -158,6 +158,13 @@ Bd. 13 S. 45
 | 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
 | 13.12.2017 | 01.04.2018 | Erlasstitel | geändert | 2018/1-10 |
 | 13.12.2017 | 01.04.2018 | § 7 Abs. 1 | geändert | 2018/1-10 |
+| 10.11.2021 | 01.01.2022 | Ingress | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 1 Abs. 1 | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 6 | Titel geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 6 Abs. 1 | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 6 Abs. 2 | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 8 Abs. 2 | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 10 Abs. 1 | aufgehoben | 2021/18-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -166,23 +173,29 @@ Bd. 13 S. 45
 | Erlass | 03.04.1989 | 01.07.1989 | Erstfassung | Bd. 13 S. 45 |
 | Erlasstitel | 13.12.2017 | 01.04.2018 | geändert | 2018/1-10 |
 | Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| Ingress | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
+| § 1 Abs. 1 | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
 | § 3 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
 | § 3 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
 | § 5 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 430 |
+| § 6 | 10.11.2021 | 01.01.2022 | Titel geändert | 2021/18-21 |
 | § 6 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
+| § 6 Abs. 1 | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
 | § 6 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
+| § 6 Abs. 2 | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
 | § 7 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 431 |
 | § 7 Abs. 1 | 13.12.2017 | 01.04.2018 | geändert | 2018/1-10 |
 | § 8 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 431 |
+| § 8 Abs. 2 | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
 | § 9 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
+| § 10 Abs. 1 | 10.11.2021 | 01.01.2022 | aufgehoben | 2021/18-21 |
 | § 10 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
 | § 11 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
 | § 12 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 432 |
 
 [^1]: SR 704
-[^2]: SAR 713.100
-[^3]: SR 704
-[^4]: SR 704.1
-[^5]: SAR 991.100
-[^6]: SAR 991.111
-[^7]: AGS Bd. 8 S. 213; aufgehoben (AGS Bd. 14 S. 588).
+[^2]: SAR 751.200
+[^3]: SR 704.1
+[^4]: SAR 991.100
+[^5]: SAR 991.111
+[^6]: AGS Bd. 8 S. 213; aufgehoben (AGS Bd. 14 S. 588).
