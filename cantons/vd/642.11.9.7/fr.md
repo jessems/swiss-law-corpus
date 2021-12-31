@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.9.7"
 title: "RÈGLEMENT sur le dépôt de la déclaration d'impôt des personnes physiques et des personnes morales, en particulier par voie électronique"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/211151/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/233159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24276"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 17.12.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 29.12.2023
 
 RÈGLEMENT
 642.11.9.7
@@ -46,7 +46,7 @@ impôts (ci-après : l'ACI) disponible sur le site internet de l'Etat de Vaud.
 
 Art. 3
 
-Quittance et envoi du résumé de la déclaration d'impôt 1, 2
+Quittance et envoi du résumé de la déclaration d'impôt 1, 2, 4
 
 1 Le contribuable qui a déposé sa déclaration d'impôt par voie électronique est immédiatement informé,
 
@@ -55,19 +55,20 @@ nouveaux envois ou faire parvenir sa déclaration d'impôt par courrier.
 2 A réception de la déclaration d'impôt par voie électronique, l'autorité fiscale fait parvenir au
 
 contribuable par le même canal un récapitulatif des éléments reçus et, à sa demande, par courrier dans
-les 10 jours.
-
+les 6 jours.
 3
 1
 2
+4
 
 Modifié par le règlement du 26.02.2020 entré en vigueur le 01.01.2020
 Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
+Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
 
 1
 
-3 Faute de contestation ou de dépôt d'une nouvelle déclaration d'impôt dans les 10 jours, la déclaration
+3 Faute de contestation ou de dépôt d'une nouvelle déclaration d'impôt dans les 6 jours, la déclaration
 
 d'impôt est réputée valablement déposée.
 
