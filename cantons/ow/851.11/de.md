@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/66035/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/251360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zum
 Krankenversicherungsgesetz
-vom 28. Januar 1999 (Stand 1. Januar 2020)
+(EV KVG)
+vom 28. Januar 1999 (Stand 1. Januar 2022)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 7 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19991),
 beschliesst:
@@ -26,14 +27,13 @@ a. Regierungsrat
 1
 
 Der Regierungsrat übt die Aufsicht über den Vollzug des KVG 2) aus, insbesondere indem er:
-a.
-die bedarfsgerechte Spitalversorgung festlegt (Art. 39 Abs. 1 Bst. d
-KVG);
-b.
-die Spitalliste des Kantons erlässt (Art. 39 Abs. 1 Bst. e KVG);
+a. * die bedarfsgerechte Spitalversorgung und Versorgung mit Pflegeleistungen festlegt und die entsprechenden Berichte genehmigt (Art.
+39 Abs. 1 Bst. d KVG);
+b. * die Spitalliste und die Pflegeheimliste des Kantons erlässt (Art. 39
+Abs. 1 Bst. e und Abs. 3 KVG);
 c. * über die Mitwirkung des Kantons an der Institution der Versicherer
 zur Förderung der Gesundheit und zur Verhütung von Krankheiten
-entscheidet (Art. 19 Abs. 2 KVG),
+entscheidet (Art. 19 Abs. 2 KVG);
 d. * bei Bedarf eine Liste säumiger Prämienzahlerinnen und Prämienzahler (Art. 64a Abs. 7 KVG) einführt.
 2
 
@@ -63,6 +63,8 @@ die Bevölkerung über die Versicherungspflicht und die Prämienverbilligung all
 b.
 Ausnahmen von der Versicherungspflicht zu bewilligen (Art. 3 Abs. 2
 KVG);
+b1. * die Spitalplanung und die Pflegeheimplanung zu erarbeiten und die
+entsprechenden Planungsberichte zu erstellen;
 c.
 die Erstellung der Gesundheitsstatistiken zu koordinieren (Art. 23
 KVG);
@@ -86,7 +88,7 @@ die Festlegung der Ansprüche im Einzelfall;
 c.
 der Erlass der Verfügungen und die Mitwirkung im Rechtsmittelverfahren;
 d. * die Rückforderung unrechtmässig ausbezahlter Prämienbeiträge
-mittels Verfügung,
+mittels Verfügung;
 e. * die Koordination zwischen Versicherern, Kanton, Gemeinden und
 Ausgleichskassen gemäss Art. 65 KVG.
 Art. 4
@@ -103,14 +105,12 @@ Krankenversicherung insbesondere durch:
 a.
 allgemeine Auskünfte im Einzelfall;
 b. * …
-c. * die Mitwirkung bei der Überprüfung der wirtschaftlichen Leistungsfähigkeit der Antragsteller im Einzelfall;
 2
 
 851.11
+c. * die Mitwirkung bei der Überprüfung der wirtschaftlichen Leistungsfähigkeit der Antragsteller im Einzelfall;
 d.
-
 die Mitwirkung bei der Information der Bevölkerung über die Möglichkeit der Prämienverbilligung in der Krankenversicherung zusammen mit der zuständigen kantonalen Stelle.
-
 3
 
 Die Einwohnergemeinden übernehmen uneinbringliche Prämien- und
@@ -157,8 +157,8 @@ Anspruchsberechtigte Personen
 1
 
 Anspruch auf Prämienverbilligung der Grundversicherung haben unter
-Vorbehalt abweichender Bestimmungen steuerpflichtige Personen, die am
-1. Januar des Jahres, für welches die Prämienverbilligung geltend gemacht wird, ihren primären steuerrechtlichen Wohnsitz oder Aufenthalt im
+Vorbehalt abweichender Bestimmungen steuerpflichtige Personen, die
+am 1. Januar des Jahres, für welches die Prämienverbilligung geltend gemacht wird, ihren primären steuerrechtlichen Wohnsitz oder Aufenthalt im
 Kanton hatten, einem vom Bund anerkannten Krankenversicherer angeschlossen sind und die Voraussetzungen dieser Verordnung erfüllen.
 2
 
@@ -172,9 +172,10 @@ Monats. *
 Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung.
 4
 
-Bei nicht gemeinsam besteuerten Eltern hat jener Elternteil Anspruch auf
-Prämienverbilligung für Kinder, welchem der Abzug gemäss Art. 37 Abs. 1
-Bst. a des Steuergesetzes (StG) 3) zusteht. Massgebend für die Beurteilung ist der 31. Dezember des Jahres, welches dem Anspruchsjahr vor ausgeht. *
+Bei nicht gemeinsam besteuerten Eltern hat jener Elternteil Anspruch
+auf Prämienverbilligung für Kinder, welchem der Abzug gemäss Art. 37
+Abs. 1 Bst. a des Steuergesetzes (StG)3) zusteht. Massgebend für die Beurteilung ist der 31. Dezember des Jahres, welches dem Anspruchsjahr
+vorausgeht. *
 Art. 7 *
 
 Anspruchsvoraussetzungen und Mindestanspruch *
@@ -184,8 +185,6 @@ Anspruchsvoraussetzungen und Mindestanspruch *
 Anspruch auf Prämienverbilligung besteht, soweit die kantonale Richtprämie den gesetzlichen Selbstbehalt des anrechenbaren Einkommens
 übersteigt und das anrechenbare Einkommen weniger als Fr. 50 000.–
 beträgt. *
-a. * …
-b. * …
 2
 
 Für Personen, welche Anspruch auf eine Prämienverbilligung für Kinder
@@ -217,7 +216,8 @@ Grundlage für die Berechnung (Bemessungsperiode) der Prämienverbilligung ist d
 6a
 
 Neu in die Steuerpflicht Eintretende erhalten im ersten Anspruchsjahr
-die kantonale Richtprämie für Kinder. Im Folgejahr wird auf die erste Steuerveranlagung abgestellt. *
+die kantonale Richtprämie für Kinder. Im Folgejahr wird auf die erste
+Steuerveranlagung abgestellt. *
 7
 
 Das Anspruchsjahr entspricht dem Jahr, für welches die Krankenkassenprämien geschuldet sind. *
@@ -293,15 +293,11 @@ Steuerperiode um 25 Prozent verringert, wird dies nur berücksichtigt,
 wenn die anspruchsberechtigte Person innert 30 Tagen seit Zustellung
 der Verfügung, welche auf der vorletzten Steuerperiode beruht, ein begründetes Gesuch einreicht. Die zuständige kantonale Stelle verfügt nach
 Vorliegen der entsprechenden, rechtskräftigen Steuerveranlagung neu. *
+6–7
+
 6
 
 …*
-
-7
-
-…*
-
-6
 
 851.11
 2.3. Verfahren
@@ -352,19 +348,12 @@ Die zuständigen Stellen der Einwohnergemeinden haben die Antragsformulare für 
 bis 30. November bei der zuständigen kantonalen Stelle einzureichen. *
 7
 
-Werden Ansprüche nicht fristgerecht geltend gemacht oder die erforderlichen Angaben nicht fristgerecht eingereicht und liegen dafür keine besonderen Gründe vor, so gelten die Ansprüche auf Prämienverbilligung als
-verwirkt. *
+Werden Ansprüche nicht fristgerecht geltend gemacht oder die erforderlichen Angaben nicht fristgerecht eingereicht und liegen dafür keine besonderen Gründe vor, so gelten die Ansprüche auf Prämienverbilligung
+als verwirkt. *
 7
 
 851.11
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
+Art. 11–12 * …
 Art. 13
 
 Einsprache
@@ -457,7 +446,7 @@ Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-
 
 Die Versicherer melden der zuständigen kantonalen Stelle den gesamten Versichertenbestand per 1. Januar bis spätestens am 15. Februar
 jedes Jahres. Die Meldung hat die Personendaten gemäss Art. 105g der
-Verordnung über die Krankenversicherung (KVV) 6) zu enthalten.
+Verordnung über die Krankenversicherung (KVV)6) zu enthalten.
 3
 
 Die zuständige kantonale Stelle meldet den Versicherern den gesamten
@@ -528,35 +517,146 @@ innert 30 Tagen schriftlich und begründet beim kantonalen Verwaltungsgericht Be
 10
 
 851.11
-3. Schluss- und Übergangsbestimmungen
+3. Spital- und Pflegeheimplanung *
 Art. 17a *
+
+…
+
+Art. 17b *
+
+Spitalplanung
+
+1
+
+Das zuständige Departement erstellt eine als Grundlage für die Spitalversorgung dienende Spitalplanung gemäss den Vorgaben der Krankenversicherungsgesetzgebung und verfasst einen entsprechenden Spitalplanungsbericht.
+2
+
+Der Spitalplanungsbericht ist vom Regierungsrat zu genehmigen.
+
+Art. 17c *
+
+Spitalliste
+
+1
+
+Der Regierungsrat erlässt basierend auf der Spitalplanung für die Bereiche Akutsomatik, Psychiatrie und Rehabilitation die nach Leistungsgruppen gegliederte Spitalliste der gemäss der Krankenversicherungsgesetzgebung zugelassenen inner- und ausserkantonalen Spitäler, mit welcher
+den Spitälern und Geburtshäusern Leistungsaufträge zugesprochen werden.
+2
+
+Die Spitalliste ist im Amtsblatt sowie elektronisch zu veröffentlichen.
+
+3
+
+Das zuständige Departement kann mit den auf der Spitalliste aufgeführten Spitälern und Geburtshäusern zwecks Konkretisierung der in den
+Leistungsaufträgen vorgesehenen Bedingungen und Auflagen Leistungsvereinbarungen abschliessen.
+Art. 17d *
+
+Periodische Überprüfung
+
+1
+
+Der Regierungsrat sorgt für die periodische Überprüfung der Spitalplanung und der Spitalliste und nimmt bei Bedarf sowie nach erfolgter Anhörung der Betroffenen die erforderlichen Anpassungen vor.
+Art. 17e *
+
+Ergänzende Vorschriften
+
+1
+
+Der Regierungsrat regelt die Einzelheiten der Spital- und Pflegeheimplanung, insbesondere zu den Voraussetzungen für die Aufnahme von Einrichtungen auf die Spital- und die Pflegeheimliste und zum Verfahren, in
+Ausführungsbestimmungen.
+
+11
+
+851.11
+Art. 17f *
+
+Förderung von ambulanten Behandlungen
+
+1
+
+Der Regierungsrat kann zusätzlich zu den bundesrechtlichen Vorgaben
+einen Katalog jener Untersuchungen und Behandlungen festlegen, bei
+denen die ambulante Durchführung in aller Regel wirksamer, zweckmässiger oder wirtschaftlicher ist als die stationäre.
+2
+
+Es leistet, sobald ein entsprechender Katalog festgelegt worden ist, den
+Kantonsanteil an die stationären Behandlungskosten lediglich noch in jenen Fällen, in welchen eine stationäre Durchführung aus besonderen
+Gründen angezeigt ist. Als besondere Gründen sind insbesondere zu erachten:
+a.
+Vorliegen einer besonders schweren Erkrankung oder einer schweren Begleiterkrankung;
+b.
+ausgewiesener Bedarf nach einer besonderen Behandlung oder
+Betreuung;
+c.
+Vorliegen von besonderen Umständen.
+3
+
+Die Spitäler und Geburtshäuser, welche eine Ausnahme gemäss Absatz
+2 geltend machen, haben dem zuständigen Departement die notwendigen
+Einsichtsrechte in die jeweiligen Patientendokumentationen einzuräumen.
+Der Regierungsrat kann die weiteren Einzelheiten, insbesondere das Verfahren, in Ausführungsbestimmungen regeln.
+4. Datenlieferung, -bearbeitung und -veröffentlichung *
+Art. 17g *
+1
+
+Datenlieferung
+
+Spitäler und Geburtshäuser haben dem zuständigen Departement innert
+der ihnen angesetzten Frist jene patienten- und betriebsbezogenen Daten
+unentgeltlich zu liefern, die erforderlich sind für:
+a.
+die Spitalplanung mitsamt Erstellung der Spitalliste, Vergabe der
+Leistungsaufträge und Abschluss der Leistungsvereinbarungen;
+b.
+die Überprüfung der Einhaltung der gesetzlichen Voraussetzungen
+für die Erteilung des Leistungsauftrags sowie der mit der Leistungsvereinbarung verbundenen Auflagen und Bedingungen;
+c.
+die Überprüfung der Qualität und der Leistungskosten anlässlich von
+Vergleichen;
+d.
+die Rechnungskontrolle im Zusammenhang mit Referenz- und
+Standorttarifen;
+e.
+die Prüfung des Kantonsanteils gemäss Art. 49a Abs. 1 KVG;
+
+12
+
+851.11
+f.
+
+die Ausübung des Rückgriffsrechts des Kantons gemäss Art. 79a
+KVG.
+
+Art. 17h *
+
+Datenbearbeitung und -veröffentlichung
+
+1
+
+Das zuständige Departement ist berechtigt, im Rahmen seiner Aufgaben
+sämtliche hierzu erforderlichen patienten- und betriebsbezogenen Daten
+zu bearbeiten.
+2
+
+Die Bearbeitung von betriebsbezogenen Daten, wie insbesondere Angaben über Zusatzhonorare, Personalbestand und die fallbezogene Kostenträgerrechnung, ist ohne Anonymisierung zulässig.
+3
+
+Patientenbezogene Daten, wie insbesondere Name, Alter, Geschlecht,
+Wohnort, AHV-Nummer sowie Art und Umfang der bezogenen medizinischen Leistung, werden anonymisiert erhoben, sofern sie nicht für die
+Rechnungskontrolle, die Kodierrevision oder die Leistungsstatistik verwendet werden.
+4
+
+Das zuständige Departement ist ermächtigt, unter Wahrung der Geschäftsgeheimnisse, betriebsbezogene Daten der Spitäler und Geburtshäuser in nicht anonymisierter Form zu veröffentlichen, sofern diese von
+öffentlichem Interesse sind. Patientenbezogene Daten dürfen einzig in anonymisierter Form veröffentlicht werden, wobei keine Rückschlüsse auf
+natürliche Personen möglich sein dürfen.
+5. Schluss- und Übergangsbestimmungen *
+Art. 17i *
 
 Ausführungsbestimmungen
 
 1
 
-Der Regierungsrat erlässt die zum Vollzug von Art. 64a KVG notwendigen Ausführungsbestimmungen. Er regelt darin insbesondere:
-a.
-das Verfahren und die Meldeprozesse;
-b.
-den elektronischen Datenaustausch und den Datenschutz;
-c.
-die Koordination, Verschlüsselung und Nachvollziehbarkeit der Meldungen zwischen Versicherern, Kanton und Gemeinden;
-d.
-den Beizug Dritter für die technische Umsetzung der Meldungen;
-e.
-die Grundsätze der Übernahme uneinbringlicher Prämien- und
-Kostenanteile der obligatorischen Krankenpflegeversicherung durch
-die Gemeinden;
-f.
-die Amts- und Rechtshilfe durch die Behörden und Amtsstellen des
-Kantons und der Gemeinden sowie der Ausgleichskassen;
-g.
-die unentgeltliche Auskunftserteilung durch die Versicherer.
-2
-
-Das Finanzdepartement kann Weisungen und Richtlinien über den
-Vollzug von Art. 64a KVG erlassen.
+Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
 Art. 18
 
 Aufhebung bisherigen Rechts
@@ -570,21 +670,27 @@ die Vollziehungsverordnung zum Krankenversicherungsgesetz vom
 b.
 die Ausführungsbestimmungen über die Prämienverbilligung in der
 Krankenversicherung vom 27. Februar 19968).
-Art. 19
-1
 
 7)
 8)
-9)
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 9)
 
 OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
 OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
+13
+
+851.11
+Art. 19
+1
+
+Inkrafttreten
+
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.9)
+
+9)
+
+14
+
 Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
-11
 
 851.11
 Informationen zum Erlass
@@ -618,14 +724,21 @@ vom 6. Dezember 2017 (23.17.05), in Kraft seit 1. Januar 2018,
 - Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz
 vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28.
 Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 28),
-- Nachtrag vom 28. Juni 2019 (OGS 2019, 29), Botschaft und Vorlage des
-Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und
-28. Juni 2019 (23.19.05), in Kraft seit 1. Januar 2020 (OGS 2019, 29)
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 29), Botschaft und Vorlage
+des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai
+und 28. Juni 2019 (23.19.05), in Kraft seit 1. Januar 2020 (OGS 2019,
+29),
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23),
+Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar
+2022 (OGS 2021, 41)
+15
+
+851.11
 Die Änderung der Verordnung durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016,
 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25.
 September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
-12
+16
 
 851.11
 
@@ -834,7 +947,7 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
-13
+17
 
 851.11
 
@@ -1058,7 +1171,7 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 
-14
+18
 
 851.11
 
@@ -1146,6 +1259,9 @@ OGS 2019, 29
 28.06.2019
 28.06.2019
 28.06.2019
+25.06.2021
+25.06.2021
+25.06.2021
 
 01.01.2020
 01.01.2020
@@ -1153,6 +1269,55 @@ OGS 2019, 29
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2019, 29
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Art. 16 Abs. 5
 Art. 6 Abs. 2
@@ -1177,22 +1342,50 @@ Art. 8 Abs. 7
 Art. 10 Abs. 5
 Art. 10 Abs. 6
 Art. 16 Abs. 2
+Art. 1 Abs. 1, a.
+Art. 1 Abs. 1, b.
+Art. 2 Abs. 1,
+b1.
+Titel 3.
+Art. 17a
+Art. 17b
+Art. 17c
+Art. 17d
+Art. 17e
+Art. 17f
+Titel 4.
+Art. 17g
+Art. 17h
+Titel 5.
+Art. 17i
 
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
-OGS 2019, 29
-OGS 2019, 29
-OGS 2019, 29
-OGS 2019, 29
-OGS 2019, 29
-OGS 2019, 29
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
 
-15
+19
 
 851.11
 
@@ -1208,10 +1401,14 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 1, a.
+Art. 1 Abs. 1, b.
 Art. 1 Abs. 1, c.
 Art. 1 Abs. 1, d.
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 2 Abs. 1,
+b1.
 Art. 3 Abs. 1, d.
 Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
@@ -1241,16 +1438,43 @@ Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 1
-Art. 7 Abs. 1, a.
-Art. 7 Abs. 1, b.
-Art. 7 Abs. 1, b.
-Art. 7 Abs. 2
 
 28.01.1999
+25.06.2021
+25.06.2021
 25.04.2013
 25.04.2013
 16.12.1999
 06.12.2017
+25.06.2021
+
+01.01.1999
+01.01.2022
+01.01.2022
+01.01.2014
+01.01.2014
+01.01.2000
+01.01.2018
+01.01.2022
+
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+
+OGS 1999, 65
+OGS 2021, 23
+OGS 2021, 23
+OGS 2013, 27
+OGS 2013, 27
+OGS 1999, 125
+OGS 2017, 64
+OGS 2021, 23
+
 25.04.2013
 25.04.2013
 06.12.2017
@@ -1280,16 +1504,7 @@ Art. 7 Abs. 2
 27.01.2000
 25.01.2008
 25.04.2013
-25.04.2013
-01.07.2011
-25.04.2013
-25.01.2008
 
-01.01.1999
-01.01.2014
-01.01.2014
-01.01.2000
-01.01.2018
 01.01.2014
 01.01.2014
 01.01.2018
@@ -1319,16 +1534,7 @@ Art. 7 Abs. 2
 01.01.2000
 01.01.2008
 01.01.2014
-01.01.2014
-01.01.2012
-01.01.2014
-01.01.2008
 
-Erstfassung
-geändert
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
@@ -1358,16 +1564,7 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
 
-OGS 1999, 65
-OGS 2013, 27
-OGS 2013, 27
-OGS 1999, 125
-OGS 2017, 64
 OGS 2013, 27
 OGS 2013, 27
 OGS 2017, 64
@@ -1397,12 +1594,8 @@ OGS 1999, 125
 OGS 2000, 15
 OGS 2008, 13
 OGS 2013, 27
-OGS 2013, 27
-OGS 2011, 86
-OGS 2013, 27
-OGS 2008, 13
 
-16
+20
 
 851.11
 
@@ -1416,6 +1609,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 7 Abs. 1, a.
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 2
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7 Abs. 3
@@ -1453,11 +1650,11 @@ Art. 10 Abs. 5
 Art. 10 Abs. 5
 Art. 10 Abs. 6
 Art. 10 Abs. 6
-Art. 10 Abs. 7
-Art. 11
-Art. 12
-Art. 13 Abs. 1
 
+25.04.2013
+01.07.2011
+25.04.2013
+25.01.2008
 25.04.2013
 02.12.2005
 25.04.2013
@@ -1472,6 +1669,10 @@ Art. 13 Abs. 1
 28.06.2019
 
 01.01.2014
+01.01.2012
+01.01.2014
+01.01.2008
+01.01.2014
 01.01.2006
 01.01.2014
 01.01.2014
@@ -1484,6 +1685,10 @@ Art. 13 Abs. 1
 01.01.2014
 01.01.2020
 
+aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1497,6 +1702,10 @@ eingefügt
 eingefügt
 geändert
 
+OGS 2013, 27
+OGS 2011, 86
+OGS 2013, 27
+OGS 2008, 13
 OGS 2013, 27
 OGS 2005, 85
 OGS 2013, 27
@@ -1534,10 +1743,6 @@ OGS 2019, 29
 28.06.2019
 25.04.2013
 28.06.2019
-25.04.2013
-02.12.2005
-02.12.2005
-02.12.2005
 
 01.01.2014
 01.01.2014
@@ -1563,10 +1768,6 @@ OGS 2019, 29
 01.01.2020
 01.01.2014
 01.01.2020
-01.01.2014
-01.01.2007
-01.01.2007
-01.01.2006
 
 geändert
 geändert
@@ -1591,10 +1792,6 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
 geändert
 
 OGS 2013, 27
@@ -1621,11 +1818,7 @@ OGS 2013, 27
 OGS 2019, 29
 OGS 2013, 27
 OGS 2019, 29
-OGS 2013, 27
-OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 85
-17
+21
 
 851.11
 
@@ -1639,6 +1832,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 10 Abs. 7
+Art. 11
+Art. 12
+Art. 13 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
@@ -1661,8 +1858,24 @@ Art. 16 Abs. 4
 Art. 16 Abs. 5
 Art. 16 Abs. 6
 Art. 17 Abs. 1
+Titel 3.
 Art. 17a
+Art. 17a
+Art. 17b
+Art. 17c
+Art. 17d
+Art. 17e
+Art. 17f
+Titel 4.
+Art. 17g
+Art. 17h
+Titel 5.
+Art. 17i
 
+25.04.2013
+02.12.2005
+02.12.2005
+02.12.2005
 02.12.2005
 26.01.2007
 25.04.2013
@@ -1685,8 +1898,24 @@ Art. 17a
 25.04.2013
 12.03.2015
 12.03.2015
+25.06.2021
 06.12.2017
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
+25.06.2021
 
+01.01.2014
+01.01.2007
+01.01.2007
+01.01.2006
 01.01.2007
 01.01.2007
 01.01.2014
@@ -1709,8 +1938,24 @@ Art. 17a
 01.01.2014
 01.04.2015
 01.04.2015
+01.01.2022
 01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1733,8 +1978,24 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
+OGS 2013, 27
+OGS 2005, 85
+OGS 2005, 85
+OGS 2005, 85
 OGS 2005, 85
 OGS 2007, 6
 OGS 2013, 27
@@ -1757,6 +2018,18 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 2015, 10
 OGS 2015, 10
+OGS 2021, 23
 OGS 2017, 64
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
 
-18
+22
