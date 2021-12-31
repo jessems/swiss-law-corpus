@@ -1,128 +1,349 @@
 ---
 jurisdiction: "SG"
 number: "551.1"
-title: "Vollzugsverordnung über das Messwesen"
+title: "Verordnung über das Messwesen"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/551.1/versions/212/show_as_json"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16668"
-format: "lexwork"
+format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 551.1
 
-Vollzugsverordnung<br>über das Messwesen
+Verordnung
+über das Messwesen
+vom 31. August 2021 (Stand 1. Januar 2022)
 
-vom 17.11.1987 (Stand 01.07.2000)
+Die Regierung des Kantons St.Gallen
+erlässt
+in Ausführung der Bundesgesetzgebung über das Messwesen 1
+als Verordnung:2
 
-Landammann und Regierungsrat des Kantons St.Gallen
+I. Allgemeines
+Art. 1
 
-erlassen
+(1.)
 
-in Ausführung des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^1] und der eidgenössischen Verordnung über Aufgaben und Befugnisse der Kantone im Messwesen (Eichämter-Verordnung) vom 25. Juni 1980[^2]
+Aufsicht und Vollzug
 
-als Verordnung:[^3]
+Das kantonale Messwesen steht unter der Aufsicht des Amtes für Wirtschaft und
+Arbeit.
+1
 
-# (1.) I. Organisation
+Das Amt für Wirtschaft und Arbeit vollzieht mit den Eichämtern die Bestimmungen über das Messwesen.
+2
 
-###### Art. 1 Aufsicht und Vollzug
+Art. 2
 
-<sup>1</sup> Das Volkswirtschaftsdepartement übt die Aufsicht über das Messwesen aus.
+Eichkreise und Eichämter
 
-<sup>2</sup> Es vollzieht mit den Eichmeistern die Bestimmungen über das Messwesen.
+Das Kantonsgebiet wird in die vier Eichkreise SG+1, SG+2, SG+3 und SG+4 eingeteilt.
+1
 
-###### Art. 2 Eichkreise
+2
 
-<sup>1</sup> Der Kanton wird eingeteilt in die vier Eichkreise:
+Die Einteilung der Eichkreise wird im Anhang dieses Erlasses aufgeführt.
 
-- 1. Bezirke St.Gallen, Wil und Gossau;
-- 2. Bezirke Obertoggenburg, Neutoggenburg, Alttoggenburg und Untertoggenburg;
-- 3. Bezirke Werdenberg, Sargans, Gaster und See;
-- 4. Bezirke Rorschach, Unterrheintal und Oberrheintal.
+3
 
-###### Art. 3 Eichämter
+Für jeden Eichkreis ist ein Eichamt zuständig.
 
-<sup>1</sup> Das Volkswirtschaftsdepartement bezeichnet die Eichämter.
+Das Eichamt ist die zuständige Behörde im Sinn von Art. 34 Abs. 1 der eidgenössischen Verordnung über die Mengenangabe im Offenverkauf und auf Fertigpackungen vom 5. September 2012.3
+4
 
-###### Art. 4\* Eichmeister
+1
+2
+3
 
-<sup>1</sup> Der Regierungsrat wählt einen Eichmeister je Eichkreis.
+SR 941.
+In Vollzug ab 1. Januar 2022.
+SR 941.204.
 
-<sup>2</sup> Der Eichmeister wird vom Bezirksgerichtspräsidenten seines Wohnortes vereidigt.
+nGS 2021-071
 
-<sup>3</sup> Er sorgt an seinem Wohnort für geeignete Räumlichkeiten zur Eichung und zur Aufbewahrung der Messmittel.
+551.1
 
-###### Art. 5 Kantonseichmeister
+II. Eichmeisterinnen und Eichmeister
+Art. 3
 
-<sup>1</sup> Der Regierungsrat bezeichnet den Kantonseichmeister aus der Mitte der Eichmeister.
+(2.)
 
-<sup>2</sup> Der Kantonseichmeister übt die Aufsicht über die Eichmeister und die Messmittel aus.
+Wahl
 
-<sup>3</sup> Er vertritt die Eichmeister gegenüber dem Volkswirtschaftsdepartement.
+Die Regierung wählt für jeden Eichkreis eine Eichmeisterin oder einen Eichmeister.
+1
 
-###### Art. 6 Vertretung
+Die Amtsdauer der Eichmeisterinnen und Eichmeister beträgt vier Jahre. Die Regierung kann ausnahmsweise eine kürzere Amtsdauer vorsehen.
+2
 
-<sup>1</sup> Die Eichmeister vertreten sich gegenseitig.[^4]
+Art. 4
 
-###### Art. 7\* Waagmeister
+Aufgaben und Befugnisse
 
-<sup>1</sup> Der Waagmeister wird vom Bezirksgerichtspräsidenten des Standorts der Waage vereidigt.
+Aufgaben und Befugnisse der Eichmeisterinnen und Eichmeister richten sich
+nach Art. 4 der eidgenössischen Verordnung über die Zuständigkeiten im Messwesen vom 7. Dezember 2012.4
+1
 
-<sup>2</sup> Er untersteht der Aufsicht des Eichmeisters.
+2
 
-# (2.) II. Abgaben
+Die Eichmeisterinnen und Eichmeister vertreten sich gegenseitig.
 
-###### Art. 8 Tarife
+Die Übertragung von Vollzugsaufgaben einer Eichmeisterin oder eines Eichmeisters an eine Mitarbeiterin oder einen Mitarbeiter ist nur mit Zustimmung des
+Amtes für Wirtschaft und Arbeit möglich.
+3
 
-<sup>1</sup> Der Regierungsrat erlässt je einen Tarif für:
+Art. 5
 
-- a) Benützungsgebühren der Brückenwaagen;[^5]
-- b) Spesen bei Eicharbeiten ausserhalb des Eichamtes.
+Leistungsvereinbarung
 
-###### Art. 9 Entschädigung
+Das Amt für Wirtschaft und Arbeit schliesst mit der Eichmeisterin oder dem
+Eichmeister eine Leistungsvereinbarung ab.
+1
 
-<sup>1</sup> Der Staat entschädigt die Eichmeister für den Vollzug der eidgenössischen Deklarationsverordnung[^6] nach dem Stundenansatz der eidgenössischen Eichgebühren-Verordnung.[^7]
+In der Leistungsvereinbarung werden insbesondere die bundesrechtlichen
+Kontrolltätigkeiten, für die keine Gebühren erhoben werden können und die zusätzlichen Aufgaben der Kantonseichmeisterin oder des Kantonseichmeisters geregelt.
+2
 
-<sup>2</sup> Der Kantonseichmeister erhält für seine zusätzlichen Aufgaben eine im Rahmen des Voranschlags festgesetzte Entschädigung.
+Art. 6
 
-###### Art. 10 Vergütung für Nachschau
+Berichterstattung
 
-<sup>1</sup> Der Eichmeister erhebt die Entschädigung für den bei der periodischen Nachschau entstandenen administrativen Aufwand bei der politischen Gemeinde.[^8]
+Die Eichmeisterinnen und Eichmeister erstatten dem Amt für Wirtschaft und
+Arbeit einen jährlichen Bericht über das vorangegangene Kalenderjahr. Der Bericht enthält insbesondere Angaben über:
+a) die erhobenen Gebühren und die übrigen Vergütungen;
+b) die Vollzugstätigkeit und die kontrollierten Betriebe;
+c) die gewerbsmässigen Tätigkeiten ausserhalb der hoheitlichen Aufgaben, für
+die das Amt für Wirtschaft und Arbeit eine Bewilligung erteilt hat; 5
+d) die in der Leistungsvereinbarung nach Art. 5 dieses Erlasses festgelegten Informationen.
+1
 
-# (3.) III. Schlussbestimmungen
+4
+5
 
-###### Art. 11 Aufhebung bisherigen Rechts
+2
 
-<sup>1</sup> Die Vollzugsverordnung über Mass und Gewicht vom 15. Juni 1918[^9] wird aufgehoben.
+SR 941.206; abgekürzt ZMessV.
+Art. 6 Abs. 3 ZMessV, SR 941.206.
 
-###### Art. 12 Vollzugsbeginn
+551.1
+Sie betreiben eine Datenbank für das nach der Bundesgesetzgebung 6 zu führende
+Verzeichnis.
+2
 
-<sup>1</sup> Diese Verordnung wird ab 1. Januar 1988 angewendet.
+Art. 7
 
-nGS 22–84
+Messmittel und Eichlokal
 
-# \* Änderungstabelle - Nach Bestimmung
+Der Kanton stellt die zur Durchführung der Eicharbeiten notwendigen Messmittel bereit.
+1
 
-| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
-|---|---|---|---|---|
-| Erlass | Grunderlass | 22–84 | 17.11.1987 | 01.01.1988 |
-| Art. 4 | geändert | 35-43 | 13.06.2000 | *keine Angabe* |
-| Art. 7 | geändert | 35-43 | 13.06.2000 | *keine Angabe* |
+Die Eichmeisterinnen und Eichmeister unterhalten im Eichkreis ein Eichlokal
+zur Eichung und zur Aufbewahrung der Messmittel.
+2
 
-# \* Änderungstabelle - Nach Erlassdatum
+Art. 8
 
-| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
-|---|---|---|---|---|
-| 17.11.1987 | 01.01.1988 | Erlass | Grunderlass | 22–84 |
-| 13.06.2000 | *keine Angabe* | Art. 4 | geändert | 35-43 |
-| 13.06.2000 | *keine Angabe* | Art. 7 | geändert | 35-43 |
+Kantonseichmeisterin oder Kantonseichmeister
 
-[^1]: SR 941.20.
-[^2]: SR 941.292.
-[^3]: In Vollzug ab 1. Januar 1988.
-[^4]: Vgl. Art. 5 Abs. 4 der eidgV über Aufgaben und Befugnisse der Kantone im Messwesen (Eichämter-Verordnung) vom 25. Juni 1980, SR 941.292.
-[^5]: Vgl. Art. 14 Abs. 1 der eidgV über Aufgaben und Befugnisse der Kantone im Messwesen (Eichämter-Verordnung) vom 25. Juni 1980, SR 941.292.
-[^6]: EidgV über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung) vom 8. Juni 1998, SR 941.281.
-[^7]: Eidg Eichgebühren-Verordnung vom 30. Oktober 1985, SR 941.298.1.
-[^8]: Vgl. Art. 10 Abs. 1 der eidgV über Aufgaben und Befugnisse der Kantone im Messwesen (Eichämter-Verordnung) vom 25. Juni 1980, SR 941.292.
-[^9]: nGS 11–138 und 16–67 (sGS 551.1).
+Die Regierung bezeichnet die Kantonseichmeisterin oder den Kantonseichmeister aus der Mitte der Eichmeisterinnen und Eichmeister.
+1
+
+Die Kantonseichmeisterin oder der Kantonseichmeister übt die Aufsicht über die
+Messmittel aus.
+2
+
+Sie oder er vertritt die Eichmeisterinnen und Eichmeister gegenüber dem Amt
+für Wirtschaft und Arbeit.
+3
+
+III. Entschädigung
+Art. 9
+
+(3.)
+
+Gebühren und Auslagen
+
+Den Eichmeisterinnen und Eichmeistern steht der Ertrag der Gebühren nach den
+Vorschriften der eidgenössischen Verordnung über die Eich- und Kontrollgebühren im Messwesen vom 23. November 20057 als Einkommen zu.
+1
+
+Die Regierung erlässt einen Tarif für den Auslagenersatz nach Art. 6 der eidgenössischen Verordnung über die Eich- und Kontrollgebühren im Messwesen vom
+23. November 20058.
+2
+
+Art. 10
+
+Entschädigung durch den Kanton
+
+Für bundesrechtliche Kontrolltätigkeiten 9, für die keine Gebühren erhoben werden können, haben die Eichmeisterinnen und Eichmeister Anspruch auf eine jährliche pauschale Entschädigung durch den Kanton.
+1
+
+6
+7
+8
+9
+
+Art. 4 Abs. 3 ZMessV, SR 941.206.
+SR 941.298.1.
+SR 941.298.1.
+Eidgenössische Verordnung über die Mengenangabe im Offenverkauf und auf Fertigpackungen vom 5. September 2012, SR 941.204, sowie eidgenössische Verordnung über die Bekanntgabe von Preisen vom 11. Dezember 1978, SR 942.211.
+
+3
+
+551.1
+Die Kantonseichmeisterin oder der Kantonseichmeister erhält für die zusätzlichen Aufgaben eine Entschädigung.
+2
+
+Die Einzelheiten dieser Entschädigungen werden in der Leistungsvereinbarung
+nach Art. 5 dieses Erlasses geregelt.
+3
+
+Art. 11
+
+Vergütung für Nachschau
+
+Die Eichmeisterinnen und Eichmeister erheben die Entschädigung für den bei
+der periodischen Nachschau10 entstandenen administrativen Aufwand bei der politischen Gemeinde.
+1
+
+10
+
+4
+
+Art. 25 der eidgenössischen Messmittelverordnung vom 15. Februar 2006, SR 941.210.
+
+551.1
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+2021-071
+
+Erlassdatum Vollzugsbeginn
+31.08.2021
+01.01.2022
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+31.08.2021
+01.01.2022
+Erlass
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+2021-071
+
+5
+
+551.1
+Anhang
+Einteilung der Eichkreise
+Eichkreis
+SG+1
+
+Politische Gemeinden
+St.Gallen
+Wittenbach
+Häggenschwil
+Muolen
+Waldkirch
+Andwil
+Gossau
+Gaiserwald
+Wil
+Zuzwil
+Oberbüren
+Niederbüren
+Niederhelfenschwil
+
+SG+3
+
+Sennwald
+Gams
+Grabs
+Buchs
+Sevelen
+Wartau
+Sargans
+Vilters-Wangs
+Bad Ragaz
+Pfäfers
+Mels
+Flums
+Walenstadt
+Quarten
+Amden
+Weesen
+Schänis
+Benken
+Kaltbrunn
+
+SG+2
+
+Jonschwil
+Uzwil
+Oberuzwil
+Flawil
+Degersheim
+Wildhaus-Alt St.Johann
+Nesslau
+Ebnat-Kappel
+Wattwil
+Lichtensteig
+Oberhelfenschwil
+Neckertal
+Hemberg
+Bütschwil-Ganterschwil
+Lütisburg
+Mosnang
+Kirchberg
+
+SG+4
+
+Eggersriet
+Mörschwil
+Goldach
+Steinach
+Berg
+Tübach
+Untereggen
+Rorschacherberg
+Rorschach
+Thal
+Rheineck
+St.Margrethen
+Au
+Berneck
+Balgach
+Diepoldsau
+Widnau
+Rebstein
+Marbach
+
+551.1
+Eichkreis
+SG+3
+
+Politische Gemeinden
+Gommiswald
+Uznach
+Schmerikon
+Rapperswil-Jona
+Eschenbach
+
+SG+4
+
+Altstätten
+Eichberg
+Oberriet
+Rüthi
