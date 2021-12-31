@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/362"
 title: "Verordnung vom 25. Mai 2011 über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV)"
 short: "BetmKV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2011-362-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-362-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Betäubungsmittelkontrolle
 
 (Betäubungsmittelkontrollverordnung, BetmKV)
 
-vom 25. Mai 2011 (Stand am 1. Januar 2013)
+vom 25. Mai 2011 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -402,7 +402,7 @@ Die einmalige Einfuhrbewilligung gilt längstens vier Monate, die generelle Einf
 
 ###### Art. 37 Ort der Ein-, Aus- und Durchfuhr
 
-Kontrollierte Substanzen müssen über die von der Zollverwaltung bezeichneten Zollstellen ein-, aus- oder durchgeführt werden.
+Kontrollierte Substanzen müssen über die vom Bundesamt für Zoll und Grenzsicherheit (BAZG)[^5] bezeichneten Zollstellen ein-, aus- oder durchgeführt werden.
 
 ###### Art. 38 Zollveranlagung
 
@@ -532,7 +532,7 @@ In der Meldung nach Artikel 11 Absatz 1<sup>bis</sup> BetmG sind anzugeben:
 - c. die Dosierung;
 - d. die Indikation.
 
-<sup>2</sup> Von dieser Meldepflicht ausgenommen sind Verschreibungen und Anwendungen im Rahmen von freigegebenen klinischen Versuchen nach dem Heilmittelgesetz vom 15. Dezember 2000[^5] (HMG).
+<sup>2</sup> Von dieser Meldepflicht ausgenommen sind Verschreibungen und Anwendungen im Rahmen von freigegebenen klinischen Versuchen nach dem Heilmittelgesetz vom 15. Dezember 2000[^6] (HMG).
 
 ###### Art. 50 Verschreibung und Abgabe für Tiere
 
@@ -773,7 +773,7 @@ Es veröffentlicht Listen folgender zum Umgang mit kontrollierten Substanzen Ber
 
 <sup>1</sup> Das Institut kann bei Verdacht auf Unregelmässigkeiten die zuständigen kantonalen Behörden beauftragen, besondere Kontrollen durchzuführen, oder anstelle der zuständigen kantonalen Behörden die Kontrolle der Bewilligungsinhaberin oder Bewilligungsinhaber selber vornehmen, wenn diese sie nicht wahrnehmen können.
 
-<sup>2</sup> Es kontrolliert in Zusammenarbeit mit der Zollverwaltung die Einhaltung der Bestimmungen über die Ein-, Aus- und Durchfuhr von kontrollierten Substanzen.
+<sup>2</sup> Es kontrolliert in Zusammenarbeit mit dem BAZG die Einhaltung der Bestimmungen über die Ein-, Aus- und Durchfuhr von kontrollierten Substanzen.
 
 <sup>3</sup> Zu Analysezwecken kann es unentgeltlich Muster von Substanzen entnehmen, die der Kontrolle unterliegen könnten. Es stellt der Eigentümerin oder dem Eigentümer eine Quittung aus.
 
@@ -815,7 +815,7 @@ Das Institut erstellt die jährlichen Schätzungen über den Bedarf an kontrolli
 
 <sup>1</sup> Das BAG vollzieht diese Verordnung in Bezug auf kontrollierte Substanzen des Verzeichnisses d, soweit diese nicht als Wirkstoff eines zugelassenen Arzneimittels dienen.
 
-<sup>2</sup> Es übernimmt gegenüber der Organisation der Vereinten Nationen auf dem Gebiet der Betäubungsmittelkontrolle die Funktion der Nationalen Cannabis-Agentur gemäss Artikel 28 des Einheits-Übereinkommens von 1961 über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972[^6] geänderten Fassung.
+<sup>2</sup> Es übernimmt gegenüber der Organisation der Vereinten Nationen auf dem Gebiet der Betäubungsmittelkontrolle die Funktion der Nationalen Cannabis-Agentur gemäss Artikel 28 des Einheits-Übereinkommens vom 30. März 1961[^7] über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972 geänderten Fassung.
 
 ## 4. Abschnitt: Zusammenarbeit und Datenübertragung
 
@@ -861,8 +861,8 @@ Das Institut betreibt ein internes Geschäfts- und Aufbewahrungssystem zur Erfas
 
 Es kann mit Zustimmung folgender Organe und Behörden Dokumente elektronisch bearbeiten, soweit Schutz und Sicherheit der Daten gewährleistet sind:
 
-- a. des Internationalen Betäubungsmittel-Kontrollorgans (INCB) nach Artikel 1 Absatz 1 Buchstabe a des Einheits-Übereinkommens von 1961 über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972[^7];
-- b. des Büros der Vereinten Nationen für Drogen- und Verbrechensbekämpfung (UNODC) nach Artikel 29 der Charta der Vereinten Nationen vom 10. September 2002[^8];
+- a. des Internationalen Betäubungsmittel-Kontrollorgans (INCB) nach Artikel 1 Absatz 1 Buchstabe a des Einheits-Übereinkommens vom 30. März 1961[^8] über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972 geänderten Fassung;
+- b. des Büros der Vereinten Nationen für Drogen- und Verbrechensbekämpfung (UNODC) nach Artikel 29 der Charta der Vereinten Nationen vom 10. September 2002[^9];
 - c. der zuständigen Behörden der betroffenen Länder;
 - d. der Oberzolldirektion.
 
@@ -870,11 +870,11 @@ Es kann mit Zustimmung folgender Organe und Behörden Dokumente elektronisch bea
 
 ###### Art. 80
 
-<sup>1</sup> Die Gebühren des Instituts richten sich nach der Heilmittel-Gebührenverordnung vom 22. Juni 2006[^9].
+<sup>1</sup> Die Gebühren des Instituts richten sich nach der Heilmittel-Gebührenverordnung vom 22. Juni 2006[^10].
 
 <sup>2</sup> Das Institut kann Organisationen mit humanitärem Charakter, internationale Organisationen und Behörden von der Gebührenpflicht ausnehmen, sofern diese nicht in der Bundesratsbewilligung geregelt wurde.
 
-<sup>3</sup> Die Gebühren des EDI und des BAG richten sich nach den Artikeln 38–40 BetmSV[^10].
+<sup>3</sup> Die Gebühren des EDI und des BAG richten sich nach den Artikeln 38–40 BetmSV[^11].
 
 # 8. Kapitel: Nationale und Internationale Organisationen
 
@@ -919,7 +919,7 @@ Nach Artikel 22 Absatz 1 Buchstabe d BetmG wird bestraft, wer vorsätzlich oder 
 
 <sup>1</sup> Werden kontrollierte Substanzen von der Zollstelle zurückbehalten (Art. 40 Abs. 1) und ergeben die Abklärungen des Instituts (Art. 40 Abs. 2), dass der Verdacht einer Verletzung der Bestimmungen dieser Verordnung begründet ist oder kann der Nachweis über den rechtmässigen Versand nach dem neuen Bestimmungsland beim Eintritt der kontrollierten Substanzen in das schweizerische Zollgebiet nicht erbracht werden, so übergibt das Institut das Dossier der für die Strafverfolgung von Widerhandlungen zuständigen kantonalen Behörde (Art. 28 BetmG).
 
-<sup>2</sup> Bei der Strafverfolgung von Widerhandlungen eingezogene kontrollierte Substanzen (Art. 69 des Strafgesetzbuches[^11]) können einer rechtmässigen Verwendung zugeführt oder nach den Bestimmungen von Artikel 70 entsorgt werden.
+<sup>2</sup> Bei der Strafverfolgung von Widerhandlungen eingezogene kontrollierte Substanzen (Art. 69 des Strafgesetzbuches[^12]) können einer rechtmässigen Verwendung zugeführt oder nach den Bestimmungen von Artikel 70 entsorgt werden.
 
 <sup>3</sup> Der Erlös aus einem allfälligen Verkauf eingezogener kontrollierter Substanzen fällt an die für die Kontrolle zuständige Behörde, es sei denn, er wird durch einen richterlichen Entscheid der früheren Eigentümerin oder dem früheren Eigentümer zugesprochen.
 
@@ -929,19 +929,19 @@ Nach Artikel 22 Absatz 1 Buchstabe d BetmG wird bestraft, wer vorsätzlich oder 
 
 Die folgenden Verordnungen werden aufgehoben:
 
-- 1. die Betäubungsmittelverordnung vom 29. Mai 1996[^12];
-- 2. die Betäubungsmittelverordnung Swissmedic vom 12. Dezember 1996[^13];
-- 3. die Vorläuferverordnung vom 29. Mai 1996[^14];
-- 4. die Vorläuferverordnung Swissmedic vom 8. November 1996[^15];
-- 5. die Verordnung vom 13. September 1930[^16] über den Verkehr mit Betäubungsmitteln in der Armee;
-- 6. der Bundesratsbeschluss vom 5. Juli 1963[^17] über Betäubungsmittel für das Schweizerische Rote Kreuz;
-- 7. der Bundesratsbeschluss vom 30. Dezember 1953[^18] betreffend Betäubungsmittel für das Internationale Komitee vom Roten Kreuz.
+- 1. die Betäubungsmittelverordnung vom 29. Mai 1996[^13];
+- 2. die Betäubungsmittelverordnung Swissmedic vom 12. Dezember 1996[^14];
+- 3. die Vorläuferverordnung vom 29. Mai 1996[^15];
+- 4. die Vorläuferverordnung Swissmedic vom 8. November 1996[^16];
+- 5. die Verordnung vom 13. September 1930[^17] über den Verkehr mit Betäubungsmitteln in der Armee;
+- 6. der Bundesratsbeschluss vom 5. Juli 1963[^18] über Betäubungsmittel für das Schweizerische Rote Kreuz;
+- 7. der Bundesratsbeschluss vom 30. Dezember 1953[^19] betreffend Betäubungsmittel für das Internationale Komitee vom Roten Kreuz.
 
 ###### Art. 87 Änderungen bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-### …[^19]
+### …[^20]
 
 ###### Art. 88 Übergangsbestimmungen
 
@@ -963,11 +963,11 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. das Abkommen vom 26. Oktober 2004[^20] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. das Abkommen vom 26. Oktober 2004[^21] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. das Übereinkommen vom 17. Dezember 2004[^22] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- d. das Abkommen vom 28. April 2005[^23] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- e. das Protokoll vom 28. Februar 2008[^24] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. das Abkommen vom 26. Oktober 2004[^21] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. das Abkommen vom 26. Oktober 2004[^22] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. das Übereinkommen vom 17. Dezember 2004[^23] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- d. das Abkommen vom 28. April 2005[^24] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- e. das Protokoll vom 28. Februar 2008[^25] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 Anhang 2
 
@@ -983,23 +983,24 @@ Rückseite der Bescheinigung
 [^2]: SR 0.812.121.03
 [^3]: AS 2011 3715
 [^4]: SR 812.121.6
-[^5]: SR 812.21
-[^6]: SR 0.812.121
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^6]: SR 812.21
 [^7]: SR 0.812.121
-[^8]: SR 0.120
-[^9]: SR 812.214.5
-[^10]: SR 812.121.6
-[^11]: SR 311.0
-[^12]: [AS 1996 1679, 2001 3133, 2004 4037 Ziff. I 1, 2007 1469 Anhang 4 Ziff. 38, 2008 55775583]
-[^13]: [AS 1997 273, 2001 3146, 2005 4961, 2010 4099 5375]
-[^14]: [AS 1996 1705, 2001 3152, 2007 1469 Anhang 4 Ziff. 39]
-[^15]: [AS 1997 211, 2001 3159 3160, 2005 4839, 2010 1293]
-[^16]: [BS 5 320]
-[^17]: [AS 1963 599]
-[^18]: [AS 1953 1309]
-[^19]: Die Änderungen können unter AS 2011 2561 konsultiert werden.
-[^20]: SR 0.362.31
-[^21]: SR 0.362.1
-[^22]: SR 0.362.32
-[^23]: SR 0.362.33
-[^24]: SR 0.362.311
+[^8]: SR 0.812.121
+[^9]: SR 0.120
+[^10]: SR 812.214.5
+[^11]: SR 812.121.6
+[^12]: SR 311.0
+[^13]: [AS 1996 1679; 2001 3133; 2004 4037 Ziff. I 1; 2007 1469 Anhang 4 Ziff. 38; 2008 5577,5583]
+[^14]: [AS 1997 273; 2001 3146; 2005 4961; 2010 4099, 5375]
+[^15]: [AS 1996 1705; 2001 3152; 2007 1469 Anhang 4 Ziff. 39]
+[^16]: [AS 1997 211; 2001 3159, 3160; 2005 4839; 2010 1293]
+[^17]: [BS 5 320]
+[^18]: [AS 1963 599]
+[^19]: [AS 1953 1309]
+[^20]: Die Änderungen können unter AS 2011 2561 konsultiert werden.
+[^21]: SR 0.362.31
+[^22]: SR 0.362.1
+[^23]: SR 0.362.32
+[^24]: SR 0.362.33
+[^25]: SR 0.362.311
