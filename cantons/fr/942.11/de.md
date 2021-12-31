@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "942.11"
 title: "Beschluss über die Preiskontrolle"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/942.11/versions/6335/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/942.11/versions/6984/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5964"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Preiskontrolle
 
-vom 23.09.1996 (Fassung in Kraft getreten am 01.01.2011)
+vom 23.09.1996 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### Art. 5 Strafbestimmung
 
-<sup>1</sup> Die in der Bundesgesetzgebung vorgesehenen Straftaten werden nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Die in der Bundesgesetzgebung vorgesehenen Straftaten werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung bleibt vorbehalten.
 
 ###### Art. 6 Aufhebung
 
@@ -90,6 +90,7 @@ BL/AGS 1996 f 431 / d 435
 | 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
 | 30.11.2010 | Art. 5 | geändert | 01.01.2011 | 2010_153 |
+| 23.11.2021 | Art. 5 Abs. 1 | geändert | 01.01.2022 | 2021_148 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -100,3 +101,4 @@ BL/AGS 1996 f 431 / d 435
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 5 Abs. 1 | geändert | 23.11.2021 | 01.01.2022 | 2021_148 |
