@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordinanza del 26 ottobre 2016 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-665-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema di ricerca informatizzato di polizia
 
 (Ordinanza RIPOL)
 
-del 26 ottobre 2016 (Stato 1° aprile 2021)
+del 26 ottobre 2016 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -78,16 +78,16 @@ Le autorità seguenti possono notificare a fedpol le segnalazioni in vista del l
 - a. il Ministero pubblico della Confederazione per gli scopi di cui all’articolo 15 capoverso 1 lettera a LSIP;
 - b. l’ambito direzionale Assistenza giudiziaria internazionale dell’Ufficio federale di giustizia per gli scopi di cui all’articolo 15 capoverso 1 lettere a e g LSIP;
 - c. la Segreteria di Stato della migrazione per gli scopi di cui all’articolo 15 capoverso 1 lettere a, d<sup>bis</sup> e g LSIP;
-- d. la Direzione generale delle dogane per gli scopi di cui all’articolo 15 capoverso 1 lettere a e g LSIP;
+- d. l’Ufficio federale della dogana e della sicurezza dei confini[^3] per gli scopi di cui all’articolo 15 capoverso 1 lettere a e g LSIP;
 - e. le autorità della giustizia militare per gli scopi di cui all’articolo 15 capoverso 1 lettera a LSIP;
 - f. le autorità di polizia dei Cantoni per gli scopi di cui all’articolo 15 capoverso 1 LSIP;
 - g. la Commissione federale delle case da gioco per gli scopi di cui all’articolo 15 capoverso 1 lettere a e g LSIP;
-- h. l’Autorità centrale in materia di rapimento internazionale di minori secondo la Convenzione del 25 ottobre 1980[^3] sugli aspetti civili del rapimento internazionale di minori presso l’Ufficio federale di giustizia, in adempimento dei compiti di cui all’articolo 15 capoverso 1 lettere a, c ed i LSIP;
+- h. l’Autorità centrale in materia di rapimento internazionale di minori secondo la Convenzione del 25 ottobre 1980[^4] sugli aspetti civili del rapimento internazionale di minori presso l’Ufficio federale di giustizia, in adempimento dei compiti di cui all’articolo 15 capoverso 1 lettere a, c ed i LSIP;
 - i. gli uffici della circolazione stradale per gli scopi di cui all’articolo 15 capoverso 1 lettere e ed f LSIP;
 - j. le autorità preposte all’esecuzione delle pene e delle misure per gli scopi di cui all’articolo 15 capoverso 1 lettere b, c e k LSIP;
 - k. il Servizio delle attività informative della Confederazione (SIC) per gli scopi di cui all’articolo 15 capoverso 1 lettera j LSIP;
-- l. l’organo federale incaricato dell’esecuzione del servizio civile[^4] per gli scopi di cui all’articolo 15 capoverso 1 lettera a LSIP;
-- m.[^5] le autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare (espulsione giudiziaria) per gli scopi di cui all’articolo 15 capoverso 1 lettera d LSIP.
+- l. l’organo federale incaricato dell’esecuzione del servizio civile[^5] per gli scopi di cui all’articolo 15 capoverso 1 lettera a LSIP;
+- m.[^6] le autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare (espulsione giudiziaria) per gli scopi di cui all’articolo 15 capoverso 1 lettera d LSIP.
 
 <sup>2</sup>
 
@@ -96,7 +96,7 @@ Nell’ambito dei loro compiti legali, anche le seguenti autorità partecipanti 
 - a. fedpol per la lotta contro la criminalità organizzata, per le misure di allontanamento nei confronti degli stranieri che mettono in pericolo la sicurezza interna o esterna della Svizzera nonché su richiesta di un’autorità estera o di un’autorità federale o cantonale per gli scopi di cui all’articolo 15 capoverso 1 LSIP;
 - b. le autorità di polizia dei Cantoni in virtù dell’articolo 15 capoverso 1 LSIP;
 - c. gli uffici della circolazione stradale per le targhe di controllo;
-- d.[^6] le autorità competenti per l’esecuzione dell’espulsione giudiziaria per gli scopi di cui all’articolo 15 capoverso 1 lettera d LSIP.
+- d.[^7] le autorità competenti per l’esecuzione dell’espulsione giudiziaria per gli scopi di cui all’articolo 15 capoverso 1 lettera d LSIP.
 
 ###### Art. 5 Obbligo d’informazione degli uffici dello stato civile
 
@@ -110,26 +110,26 @@ Gli uffici dello stato civile sono tenuti a fornire a fedpol e alle autorità pr
 
 Per svolgere i loro compiti legali, le autorità seguenti possono consultare direttamente i dati mediante procedura di richiamo:
 
-- a. fedpol, il Ministero pubblico della Confederazione, l’Amministrazione federale delle dogane nonché le autorità di polizia dei Cantoni: in relazione a segnalazioni di persone e di reati non chiariti;
+- a. fedpol, il Ministero pubblico della Confederazione, l’Ufficio federale della dogana e della sicurezza dei confini nonché le autorità di polizia dei Cantoni: in relazione a segnalazioni di persone e di reati non chiariti;
 - b. le rappresentanze svizzere all’estero che adempiono compiti consolari: in relazione a segnalazioni di persone e di documenti d’identità;
 - c. l’Ufficio federale di giustizia, il Servizio dei ricorsi del Dipartimento federale di giustizia e polizia (DFGP) e le autorità della giustizia militare: in relazione a segnalazioni di persone e di documenti d’identità;
 - d. la Segreteria di Stato della migrazione: in relazione a segnalazioni di persone e di documenti d’identità;
 - e. la Segreteria di Stato dell’economia (SECO), le autorità cantonali e comunali preposte al mercato del lavoro nonché le autorità cantonali e comunali che adempiono compiti in materia di diritto degli stranieri: in relazione a segnalazioni di documenti d’identità e di persone straniere;
 - f. gli uffici della circolazione stradale: in relazione a segnalazioni di veicoli e di documenti d’identità;
 - g. il Segretariato generale Interpol e i servizi esteri Interpol: in relazione a segnalazioni di veicoli, di oggetti e di documenti d’identità, ad eccezione dei dati relativi alle persone;
-- h. le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^7] sulle misure per la salvaguardia della sicurezza interna: in relazione a segnalazioni di persone e di documenti d’identità;
-- i. le autorità di rilascio secondo la legge del 22 giugno 2001[^8] sui documenti d’identità: in relazione a segnalazioni di persone e di documenti d’identità per verificare eventuali motivi di rifiuto;
-- j.[^9] il SIC: in relazione a segnalazioni di persone e di reati non chiariti per la ricerca del luogo di dimora di persone e per la ricerca di veicoli nonché per procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli al fine di prevenire minacce alla sicurezza pubblica: secondo la legge federale del 25 settembre 2015<sup>[^10]</sup> sulle attività informative;
+- h. le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997[^8] sulle misure per la salvaguardia della sicurezza interna: in relazione a segnalazioni di persone e di documenti d’identità;
+- i. le autorità di rilascio secondo la legge del 22 giugno 2001[^9] sui documenti d’identità: in relazione a segnalazioni di persone e di documenti d’identità per verificare eventuali motivi di rifiuto;
+- j.[^10] il SIC: in relazione a segnalazioni di persone e di reati non chiariti per la ricerca del luogo di dimora di persone e per la ricerca di veicoli nonché per procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli al fine di prevenire minacce alla sicurezza pubblica: secondo la legge federale del 25 settembre 2015<sup>[^11]</sup> sulle attività informative;
 - k. le autorità preposte all’esecuzione delle pene e delle misure: in relazione a segnalazioni di persone e di reati non chiariti;
-- l. l’organo federale incaricato dell’esecuzione del servizio civile[^11]: in relazione a segnalazioni di persone;
+- l. l’organo federale incaricato dell’esecuzione del servizio civile[^12]: in relazione a segnalazioni di persone;
 - m. la Commissione federale delle case da gioco: in relazione a segnalazioni di persone e di reati non chiariti;
 - n. il Servizio centrale d’incasso dell’Amministrazione delle finanze: in relazione a segnalazioni di persone e di documenti d’identità per valutare l’impossibilità di recuperare crediti e attestati di carenza di beni;
 - o. la Sicurezza militare (Sic mil) durante l’adempimento di attività di polizia giudiziaria e di controlli della circolazione stradale: in relazione a segnalazioni di reati non chiariti;
 - p. la Direzione consolare: in relazione a segnalazioni di persone;
 - q. Swissmedic, Divisione Diritto penale: in relazione a segnalazioni di persone e di documenti d’identità;
-- r.[^12] le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone;
-- s.[^13] il Protocollo DFAE: in relazione a segnalazioni di persone;
-- t.[^14] la Missione permanente della Svizzera presso l’Ufficio delle Nazioni Unite e le altre organizzazioni internazionali a Ginevra: in relazione a segnalazioni di persone.
+- r.[^13] le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone;
+- s.[^14] il Protocollo DFAE: in relazione a segnalazioni di persone;
+- t.[^15] la Missione permanente della Svizzera presso l’Ufficio delle Nazioni Unite e le altre organizzazioni internazionali a Ginevra: in relazione a segnalazioni di persone.
 
 <sup>2</sup> In caso di riscontro positivo, occorre trasmettere all’autorità che ha effettuato la consultazione tutte le informazioni correlate alla persona o al reato non chiarito.
 
@@ -190,11 +190,11 @@ Tali dati possono essere comunicati alle autorità seguenti per l’adempimento 
 - d. le autorità che adempiono compiti in materia di diritto degli stranieri;
 - e. i servizi esteri Interpol.
 
-<sup>3</sup> Fedpol, la Direzione generale delle dogane e le autorità di polizia dei Cantoni possono, in singoli casi, comunicare per iscritto o verbalmente dati del RIPOL alle autorità di cui all’articolo 6, nella misura in cui tali dati servano all’adempimento dei loro compiti legali.
+<sup>3</sup> Fedpol, l’Ufficio federale della dogana e della sicurezza dei confini e le autorità di polizia dei Cantoni possono, in singoli casi, comunicare per iscritto o verbalmente dati del RIPOL alle autorità di cui all’articolo 6, nella misura in cui tali dati servano all’adempimento dei loro compiti legali.
 
-<sup>4</sup> Su richiesta, fedpol può comunicare per iscritto o verbalmente dati del RIPOL all’Ufficio europeo di polizia (Europol) nell’ambito della cooperazione per la lotta contro la criminalità internazionale nei settori della criminalità di cui all’articolo 3 dell’accordo del 24 settembre 2004[^15] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
+<sup>4</sup> Su richiesta, fedpol può comunicare per iscritto o verbalmente dati del RIPOL all’Ufficio europeo di polizia (Europol) nell’ambito della cooperazione per la lotta contro la criminalità internazionale nei settori della criminalità di cui all’articolo 3 dell’accordo del 24 settembre 2004[^16] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
 
-<sup>5</sup> La comunicazione dei dati deve essere corredata da un’indicazione dalla quale risulti che l’informazione ha carattere interno ai sensi dell’ordinanza del 4 luglio 2007[^16] sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
+<sup>5</sup> La comunicazione dei dati deve essere corredata da un’indicazione dalla quale risulti che l’informazione ha carattere interno ai sensi dell’ordinanza del 4 luglio 2007[^17] sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
 
 ###### Art. 10 RIPOL-Offline
 
@@ -209,8 +209,8 @@ Tali dati possono essere comunicati alle autorità seguenti per l’adempimento 
 Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguenti:
 
 - a. il sistema d’informazione centrale sulla migrazione (SIMIC);
-- b.[^17] il sottosistema SIAC Veicoli del sistema d’informazione sull’ammissione alla circolazione (SIAC Veicoli);
-- c.[^18] il sottosistema SIAC Persone del sistema d’informazione sull’ammissione alla circolazione (SIAC Persone);
+- b.[^18] il sottosistema SIAC Veicoli del sistema d’informazione sull’ammissione alla circolazione (SIAC Veicoli);
+- c.[^19] il sottosistema SIAC Persone del sistema d’informazione sull’ammissione alla circolazione (SIAC Persone);
 - d. la banca dati Automated Search Facility di Interpol (ASF);
 - e. la parte nazionale del Sistema d’informazione di Schengen (N-SIS);
 - f. il sistema d’informazione sui documenti d’identità (ISA);
@@ -223,8 +223,8 @@ Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguen
 Il RIPOL può inoltre scambiare elettronicamente dati con i sistemi d’informazione seguenti:
 
 - a. SIMIC;
-- b.[^19] SIAC Veicoli;
-- c.[^20] SIAC Persone;
+- b.[^20] SIAC Veicoli;
+- c.[^21] SIAC Persone;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
@@ -232,7 +232,7 @@ Il RIPOL può inoltre scambiare elettronicamente dati con i sistemi d’informaz
 - h. Infostar;
 - i. il sistema d’informazione eVERA del Dipartimento federale degli affari esteri;
 - j. i sistemi d’informazione cantonali di polizia nonché degli uffici della circolazione stradale e della navigazione;
-- k.[^21] il sistema d’informazione Ordipro del DFAE.
+- k.[^22] il sistema d’informazione Ordipro del DFAE.
 
 ###### Art. 12 Segnalazioni
 
@@ -242,7 +242,7 @@ Fedpol disciplina nel regolamento sul trattamento dei dati i tipi di segnalazion
 
 ###### Art. 13 Diritti degli interessati
 
-<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e cancellazione, sono retti dalle disposizioni della legge federale del 19 giugno 1992[^22] sulla protezione dei dati.
+<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e cancellazione, sono retti dalle disposizioni della legge federale del 19 giugno 1992[^23] sulla protezione dei dati.
 
 <sup>2</sup> La persona interessata che volesse far valere i propri diritti deve comprovare la sua identità e presentare una domanda scritta a fedpol o a un’autorità di polizia del Cantone. Se la domanda concerne anche informazioni su segnalazioni effettuate sulla base di una richiesta estera, essa deve contenere il consenso a consultare l’autorità estera.
 
@@ -256,8 +256,8 @@ Fedpol disciplina nel regolamento sul trattamento dei dati i tipi di segnalazion
 
 La sicurezza dei dati è disciplinata:
 
-- a. dall’ordinanza del 14 giugno 1993[^23] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^24] sui ciber-rischi.[^25]
+- a. dall’ordinanza del 14 giugno 1993[^24] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^25] sui ciber-rischi.[^26]
 
 <sup>3</sup> Le autorità partecipanti adottano, nei rispettivi settori, le misure adeguate d’ordine organizzativo e tecnico in virtù delle disposizioni in materia di protezione dei dati.
 
@@ -346,16 +346,16 @@ Abbreviazioni:
 | UFG Ufficio federale di giustizia | MIGRA Autorità cantonali, regionali e comunali in materia di stranieri, autorità in materia di stranieri del Principato del Liechtenstein |
 | SEM Segreteria di Stato della migrazione | UCS Uffici della circolazione stradale |
 | SR Servizio dei ricorsi del DFGP | SECO/UCL Segreteria di Stato dell’economia, uffici cantonali e comunali del lavoro |
-| AFD Cgcf Amministrazione federale delle dogane: Antifrode doganale e Cgcf | PMCR Polizia municipale, comunale e regionale |
-| AFD Civi Amministrazione federale delle dogane senza Antifrode doganale e Cgcf | AEEG Autorità incaricate dell’esecuzione delle espulsioni giudiziarie |
+| UDSC Cgcf Ufficio federale della dogana e della sicurezza dei confini: Antifrode doganale e Cgcf | PMCR Polizia municipale, comunale e regionale |
+| UDSC Civi Ufficio federale della dogana e della sicurezza dei confini senza Antifrode doganale e Cgcf | AEEG Autorità incaricate dell’esecuzione delle espulsioni giudiziarie |
 | SIF Servizio centrale d’incasso dell’Amministrazione delle finanze | EPM Autorità di esecuzione delle pene e delle misure |
 | CFCG Commissione federale delle case da gioco | DFAE Dipartimento federale degli affari esteri |
 | GM Autorità della giustizia militare | IP Servizi Interpol e Segretariato generale |
 | SIC Servizio delle attività informative della Confederazione del Dipartimento federale della difesa, della protezione, della popolazione e dello sport | Sic mil Sicurezza militare |
 | ACSP Autorità della Confederazione competenti per i controlli di sicurezza relativi alle persone | ARDI Autorità di rilascio in base alla legge sui documenti d’identità |
-| OESC Organo d’esecuzione della Confederazione per il servizio civile[^26] | [tab] |
+| OESC Organo d’esecuzione della Confederazione per il servizio civile[^27] | [tab] |
 
-|  | UFP | MPC | UFG | SEM | SR | AFD Cgcf | AFD Civ | SIF | CFCG | GM | SIC | ACSP | OESC | SM | POLCA | MIGRA | UCS | SECO/UCL | PMCR | AEEG | EPM | DFAE | IP | Sic mil | ARDI |
+|  | UFP | MPC | UFG | SEM | SR | UDSC Cgcf | UDSC Civ | SIF | CFCG | GM | SIC | ACSP | OESC | SM | POLCA | MIGRA | UCS | SECO/UCL | PMCR | AEEG | EPM | DFAE | IP | Sic mil | ARDI |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1. Banca dei dati personali |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | a. Schema dei dati personali: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -549,37 +549,38 @@ Allegato 2
 
 I
 
-L’ordinanza RIPOL del 15 ottobre 2008[^27] è abrogata.
+L’ordinanza RIPOL del 15 ottobre 2008[^28] è abrogata.
 
 II
 
-...[^28]
+...[^29]
 
 [^1]: RS 361
 [^2]: RS 235.11
-[^3]: RS 0.211.230.02
-[^4]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
-[^5]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^3]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^4]: RS 0.211.230.02
+[^5]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
 [^6]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^7]: RS 120
-[^8]: RS 143.1
-[^9]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^10]: RS 121
-[^11]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
-[^12]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^13]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
+[^7]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^8]: RS 120
+[^9]: RS 143.1
+[^10]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^11]: RS 121
+[^12]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
+[^13]: Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^14]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
-[^15]: RS 0.362.2
-[^16]: RS 510.411
-[^17]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^15]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
+[^16]: RS 0.362.2
+[^17]: RS 510.411
 [^18]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^19]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^20]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^21]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
-[^22]: RS 235.1
-[^23]: RS 235.11
-[^24]: RS 120.73
-[^25]: Nuovo testo giusta l’all. n. 18 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^26]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
-[^27]: [RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
-[^28]: La mod. può essere consultata alla RU 2016 3931.
+[^21]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^22]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
+[^23]: RS 235.1
+[^24]: RS 235.11
+[^25]: RS 120.73
+[^26]: Nuovo testo giusta l’all. n. 18 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^27]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
+[^28]: [RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
+[^29]: La mod. può essere consultata alla RU 2016 3931.
