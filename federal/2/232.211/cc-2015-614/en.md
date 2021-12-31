@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/614"
 title: "Ordinance of 2 September 2015 on the Protection of the Swiss Coat of Arms and Other Public Signs (Coat of Arms Protection Ordinance, CAPO)"
 short: "CAPO"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20170101/en/xml/fedlex-data-admin-ch-eli-cc-2015-614-20170101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2015-614-20220101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Protection of the Swiss Coat of Arms and Other Public Signs
 
 (Coat of Arms Protection Ordinance, CAPO)
 
-of 2 September 2015 (Status as of 1 January 2017)
+of 2 September 2015 (Status as of 1 January 2022)
 
 The Federal Council,
 
@@ -38,7 +38,7 @@ The implementation of the administrative tasks as stipulated in the CAPA and thi
 
 ###### Art. 3 Use of the Swiss coat of arms
 
-The public bodies, organisations and companies entitled to use the Swiss coat of arms in their logo and carry out public tasks as autonomous entities may also use the logo for the identification of commercial services which they provide within the framework of the relevant legal bases.
+The public bodies, organisations and companies entitled to use the Swiss coat of arms in their logo and carry out public tasks as autonomous entities may also use the logo for the identification of commercial services that they provide within the framework of the relevant legal bases.
 
 ###### Art. 4 Other emblems of the Confederation
 
@@ -71,11 +71,11 @@ In addition to the particulars under paragraph 1, for every registered sign, the
 
 The IPI provides information on the content of the list.
 
-###### Art. 7 Assistance provided by the Federal Customs Administration
+###### Art. 7 Assistance provided by the Federal Office for Customs and Border Security[^5]
 
-The assistance provided by the Federal Customs Administration (FCA) extends to the transport of goods which are unlawfully marked with protected public domestic or foreign signs into or out of the customs territory, including the storage of such goods in a customs warehouse or free port.
+The assistance provided by the Federal Office for Customs and Border Security (FOCBS) extends to the transport of goods that are unlawfully marked with protected public domestic or foreign signs into or out of the customs territory, including the storage of such goods in a customs warehouse or free port.
 
-###### Art. 8 Request for the assistance of the FCA
+###### Art. 8 Request for the assistance of the FOCBS
 
 <sup>1</sup> An application for assistance may be submitted by those entitled under Articles 20, 21 or 22 of the CAPA.
 
@@ -85,9 +85,9 @@ The assistance provided by the Federal Customs Administration (FCA) extends to t
 
 <sup>4</sup> The application is valid for two years, unless it is made for a shorter period of validity. It may be renewed.
 
-###### Art. 9 Other provisions applicable to assistance provided by the FCA
+###### Art. 9 Other provisions applicable to assistance provided by the FOCBS
 
-For assistance provided by the FCA, Articles 56–57 of the Trade Mark Protection Ordinance of 23 December 1992[^5] also apply.
+For assistance provided by the FOCBS, Articles 56–57 of the Trade Mark Protection Ordinance of 23 December 1992[^6] also apply.
 
 ###### Art. 10 Transitional provisions
 
@@ -101,4 +101,5 @@ This Ordinance comes into force on 1 January 2017.
 [^2]: SR 941.210
 [^3]: SR 941.311
 [^4]: SR 946.512
-[^5]: SR 232.111
+[^5]: The name of this administrative unit was changed on 1 Jan. 2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^6]: SR 232.111

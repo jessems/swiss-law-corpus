@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/614"
 title: "Ordinanza del 2 settembre 2015 sulla protezione dello stemma della Svizzera e di altri segni pubblici (Ordinanza sulla protezione degli stemmi, OPSt)"
 short: "OPSt"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2015-614-20170101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-614-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione dello stemma della Svizzera <br>e di altri segni 
 
 (Ordinanza sulla protezione degli stemmi, OPSt)
 
-del 2 settembre 2015 (Stato 1° gennaio 2017)
+del 2 settembre 2015 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -69,11 +69,11 @@ Oltre alle indicazioni di cui al capoverso 1, l’elenco comprende se del caso p
 
 L’IPI fornisce informazioni sul contenuto dell’elenco.
 
-###### Art. 7 Intervento dell’Amministrazione federale delle dogane
+###### Art. 7 Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^5]
 
-L’Amministrazione federale delle dogane (AFD) è abilitata a intervenire in caso di introduzione sul territorio doganale o all’asportazione da esso di merce munita illecitamente di un segno pubblico protetto in Svizzera o all’estero incluso l’immagazzinamento di simili merci in un deposito doganale o in un deposito franco doganale.
+L’ Ufficio federale della dogana e della sicurezza dei confini (UDSC) è abilitato a intervenire in caso di introduzione sul territorio doganale o all’asportazione da esso di merce munita illecitamente di un segno pubblico protetto in Svizzera o all’estero incluso l’immagazzinamento di simili merci in un deposito doganale o in un deposito franco doganale.
 
-###### Art. 8 Domanda d’intervento all’AFD
+###### Art. 8 Domanda d’intervento all’UDSC
 
 <sup>1</sup> Può presentare una domanda d’intervento chi è legittimato in virtù degli articoli 20, 21 o 22 LPSt.
 
@@ -83,9 +83,9 @@ L’Amministrazione federale delle dogane (AFD) è abilitata a intervenire in ca
 
 <sup>4</sup> La domanda rimane valida per due anni qualora non sia stata posta per una durata di validità più breve. Può essere rinnovata.
 
-###### Art. 9 Ulteriori disposizioni applicabili all’intervento dell’AFD
+###### Art. 9 Ulteriori disposizioni applicabili all’intervento dell’UDSC
 
-All’intervento dell’AFD sono inoltre applicabili gli articoli 56–57 dell’ordinanza del 23 dicembre 1992[^5] sulla protezione dei marchi.
+All’intervento dell’UDSC sono inoltre applicabili gli articoli 56–57 dell’ordinanza del 23 dicembre 1992[^6] sulla protezione dei marchi.
 
 ###### Art. 10 Disposizione transitoria
 
@@ -99,4 +99,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2017.
 [^2]: RS 941.210
 [^3]: RS 941.311
 [^4]: RS 946.512
-[^5]: RS 232.111
+[^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^6]: RS 232.111
