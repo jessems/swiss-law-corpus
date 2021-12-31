@@ -3,211 +3,136 @@ jurisdiction: "FR"
 number: "130.421"
 title: "Richtlinien des Kantonsgerichts über die Vorarchivierung von Gerichtsakten und deren Ablieferung an das Staatsarchiv"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/31210/de"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.421/versions/8401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6446"
-format: "pdf"
+format: "lexwork"
 ---
 
 130.421
-Richtlinien des Kantonsgerichts über die Vorarchivierung
-von Gerichtsakten und deren Ablieferung an das
-Staatsarchiv
-vom 25.09.2000 (Fassung in Kraft getreten am 01.01.2011)
 
-Das Kantonsgericht des Staates Freiburg 1)
+Richtlinien des Kantonsgerichts über die Vorarchivierung von Gerichtsakten und deren Ablieferung an das Staatsarchiv
+
+vom 25.09.2000 (Fassung in Kraft getreten am 01.01.2022)
+
+Das Kantonsgericht des Staates Freiburg[^1]
+
 gestützt auf Artikel 95 des Gesetzes vom 22. November 1949 über die Gerichtsorganisation (GOG);
-gestützt auf Artikel 16 des Reglements des Staatsarchivs vom 2. März 1993
-(StAR);
+
+gestützt auf Artikel 16 des Reglements des Staatsarchivs vom 2. März 1993 (StAR);
 
 beschliesst:
-1
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Art. 1
-Definitionen
-1
-Die Vorarchivierungsdossiers bestehen aus Dokumenten, die keinen unmittelbaren Nutzen mehr haben und von den Organen, Dienststellen und Anstalten an einem geeigneten Ort aufbewahrt werden müssen.
-2
-Die Archivierungsdossiers bestehen aus vorarchivierten Dokumenten, die
-offensichtlich keinen praktischen Nutzen mehr haben, deren allfällige (in
-diesen Richtlinien festgesetzten) Aufbewahrungsfristen verstrichen sind und
-die vom Staatsarchiv aufbewahrt werden.
-Art. 2
-Gegenstand
-1
-Diese Richtlinien richten sich an die Organe der Justiz, die der Aufsicht
-des Kantonsgerichts unterstellt sind.
-2
-Sie finden auf die Vorarchivierung von Dokumenten Anwendung, die gerichtliche Aktenhefte im Sinne der Artikel 14 ZPO und 52 StPO darstellen,
-nachdem den Parteien die von ihnen eingereichten Beweisurkunden zurückerstattet worden sind.
+###### Art. 1 Definitionen
 
-1)
+<sup>1</sup> Die Vorarchivierungsdossiers bestehen aus Dokumenten, die keinen unmittelbaren Nutzen mehr haben und von den Organen, Dienststellen und Anstalten an einem geeigneten Ort aufbewahrt werden müssen.
 
-Erlass bis 31.12.2010 unter 131.0.421 eingeordnet.
+<sup>2</sup> Die Archivierungsdossiers bestehen aus vorarchivierten Dokumenten, die offensichtlich keinen praktischen Nutzen mehr haben, deren allfällige (in diesen Richtlinien festgesetzten) Aufbewahrungsfristen verstrichen sind und die vom Staatsarchiv aufbewahrt werden.
 
-1
+###### Art. 2 Gegenstand
 
-Vorarchivierung von Gerichtsakten – Richtlinien
+<sup>1</sup> Diese Richtlinien richten sich an die Organe der Justiz, die der Aufsicht des Kantonsgerichts unterstellt sind.
 
-130.421
+<sup>2</sup> Sie finden auf die Vorarchivierung von Dokumenten Anwendung, die gerichtliche Aktenhefte im Sinne der Artikel 14 ZPO[^2] und 52 StPO[^3] darstellen, nachdem den Parteien die von ihnen eingereichten Beweisurkunden zurückerstattet worden sind.
 
-3
+<sup>3</sup> Sie finden keine Anwendung auf Sammlungen von Urteilen, Entscheiden, Protokollen, Karteien und Register, die von der Behörde, von der sie herrühren, für unbeschränkte Zeit gebunden oder anderweitig fixiert aufbewahrt werden (abweichende gesetzliche Bestimmungen vorbehalten).
 
-Sie finden keine Anwendung auf Sammlungen von Urteilen, Entscheiden,
-Protokollen, Karteien und Register, die von der Behörde, von der sie herrühren, für unbeschränkte Zeit gebunden oder anderweitig fixiert aufbewahrt
-werden (abweichende gesetzliche Bestimmungen vorbehalten).
-4
-Besondere Bestimmungen des Bundes oder des Kantons, insbesondere
-jene des Reglements über die Sicherheit der Personendaten (DSR; SGF
-17.15), bleiben vorbehalten.
-2
+<sup>4</sup> Besondere Bestimmungen des Bundes oder des Kantons, insbesondere jene des Reglements über die Sicherheit der Personendaten (DSR; SGF 17.15)[^4], bleiben vorbehalten.
 
-Modalitäten der Vorarchivierung
+# 2 Modalitäten der Vorarchivierung
 
-Art. 3
-Zuständigkeit
-1
-Jedes Organ der Justiz archiviert die aus seiner Tätigkeit hervorgegangenen Akten vor; es gewährleistet deren Aufbewahrung und schützt deren Sicherheit mit allen zur Verfügung stehenden Mitteln.
-2
-Das Kantonsgericht überprüft in Zusammenarbeit mit dem Staatsarchiv die
-Vorarchivierung durch die Organe der Justiz, die der Aufsicht des Kantonsgerichts unterstellt sind.
-Art. 4
-Klassierung
-1
-Nach endgültiger Erledigung einer Angelegenheit werden die Aktenhefte
-unter Angabe des Datums ihrer Einschreibung im Gerichtsrodel, des Erledi gungsdatums, der Parteien und des Gegenstandes in einem Vorarchivierungsregister eingetragen.
-Art. 5
-Aufbewahrung und Zugang
-1
-Die Aktenhefte werden in einem geeigneten, abgeschlossenen und ausrei chend gegen Feuer und Feuchtigkeit geschützten Raum sorgfältig aufbewahrt. Die Sicherheit der Personendaten in den Vorarchivierungsdossiers
-muss sichergestellt werden (Art. 13 Abs. 1 DSR).
-2
-Die vorarchivierten Akten sind der Öffentlichkeit nicht zugänglich. Zum
-Zweck der wissenschaftlichen Forschung kann die betroffene Behörde mit
-Einwilligung des Kantonsgerichts Ausnahmen gewähren.
-Art. 6
-Dauer der Vorarchivierung
-1
-Strafakten werden aufbewahrt:
-a) 30 Jahre in Fällen von Verbrechen und Vergehen;
-b) 15 Jahre in Fällen von Übertretungen.
+###### Art. 3 Zuständigkeit
 
-2
+<sup>1</sup> Jedes Organ der Justiz archiviert die aus seiner Tätigkeit hervorgegangenen Akten vor; es gewährleistet deren Aufbewahrung und schützt deren Sicherheit mit allen zur Verfügung stehenden Mitteln.
 
-Vorarchivierung von Gerichtsakten – Richtlinien
+<sup>2</sup> Das Kantonsgericht überprüft in Zusammenarbeit mit dem Staatsarchiv die Vorarchivierung durch die Organe der Justiz, die der Aufsicht des Kantonsgerichts unterstellt sind.
 
-130.421
+###### Art. 4 Klassierung
 
-c)
+<sup>1</sup> Nach endgültiger Erledigung einer Angelegenheit werden die Aktenhefte unter Angabe des Datums ihrer Einschreibung im Gerichtsrodel, des Erledigungsdatums, der Parteien und des Gegenstandes in einem Vorarchivierungsregister eingetragen.
 
-Ausnahmen:
-1.
-Alle Akten der Jugendstrafrechtspflege werden während 15
-Jahren aufbewahrt.
-2.
-In Übertretungsstrafsachen und in Fällen, die durch Versöhnung
-erledigt wurden, werden die Akten der Oberamtmänner während
-zehn Jahren aufbewahrt.
-2
-Zivilakten werden während 30 Jahren aufbewahrt.
+###### Art. 5 Aufbewahrung und Zugang
+
+<sup>1</sup> Die Aktenhefte werden in einem geeigneten, abgeschlossenen und ausreichend gegen Feuer und Feuchtigkeit geschützten Raum sorgfältig aufbewahrt. Die Sicherheit der Personendaten in den Vorarchivierungsdossiers muss sichergestellt werden (Art. 13 Abs. 1 DSR[^5]).
+
+<sup>2</sup> Die vorarchivierten Akten sind der Öffentlichkeit nicht zugänglich. Zum Zweck der wissenschaftlichen Forschung kann die betroffene Behörde mit Einwilligung des Kantonsgerichts Ausnahmen gewähren.
+
+###### Art. 6 Dauer der Vorarchivierung
+
+<sup>1</sup> Strafakten werden aufbewahrt:
+
+- a) 30 Jahre in Fällen von Verbrechen und Vergehen;
+- b) 15 Jahre in Fällen von Übertretungen.
+- c) Ausnahmen:
+  -  Alle Akten der Jugendstrafrechtspflege werden während 15 Jahren aufbewahrt.
+  -  In Übertretungsstrafsachen und in Fällen, die durch Versöhnung erledigt wurden, werden die Akten der Oberamtmänner während zehn Jahren aufbewahrt.
+
+<sup>2</sup> Zivilakten werden während 30 Jahren aufbewahrt.
+
 Davon abweichend beträgt die Aufbewahrungsdauer:
-a) 15 Jahre für gewerbegerichtliche und mietrechtliche Angelegenheiten;
-b) 5 Jahre für Angelegenheiten, die im summarischen Verfahren, durch
-Versöhnung, Klagerückzug oder Vergleich erledigt wurden.
-3
-Gesetzliche Vorschriften, die andere Fristen vorsehen, bleiben vorbehalten.
-3
 
-Ablieferung an das Staatsarchiv und Vernichtung
+- a) 15 Jahre für gewerbegerichtliche und mietrechtliche Angelegenheiten;
+- b) 5 Jahre für Angelegenheiten, die im summarischen Verfahren, durch Versöhnung, Klagerückzug oder Vergleich erledigt wurden.
 
-Art. 7
-Ende der Vorarchivierung
-1
-Alle zehn Jahre wendet sich die vorarchivierende Behörde an das Kantonsgericht, das über die Abtretung derjenigen Akten entscheidet, deren Vorarchivierungsdauer verstrichen ist.
-2
-Für die Jugendstrafrechtspflege und die Oberamtmänner beträgt diese Frist
-fünf Jahre.
-3
-Das Kantonsgericht gelangt an das Staatsarchiv, das unter Mitwirkung der
-vorarchivierenden Behörde über die Archivierung oder die Vernichtung der
-Akten entscheidet.
-Art. 8
-Ablieferung an das Staatsarchiv
-1
-Dem Staatsarchiv werden Akten von dauerhaftem oder historischem Interesse abgeliefert, insbesondere die Akten, die sich:
-a) auf rechtlich besonders charakteristische Angelegenheiten beziehen;
-b) auf Persönlichkeiten oder Orte von besonderem Interesse beziehen;
-c) auf Angelegenheiten beziehen, die wertvolle kulturelle Hinweise enthalten (soziale Bedingungen, Epochen, Entwicklungsfaktoren).
-2
-Die Stellungnahme der Kantonalen Behörde für Öffentlichkeit und Datenschutz wird vorgängig eingeholt.
+<sup>3</sup> Gesetzliche Vorschriften, die andere Fristen vorsehen, bleiben vorbehalten.
 
-3
+# 3 Ablieferung an das Staatsarchiv und Vernichtung
 
-Vorarchivierung von Gerichtsakten – Richtlinien
+###### Art. 7 Ende der Vorarchivierung
 
-130.421
+<sup>1</sup> Alle zehn Jahre wendet sich die vorarchivierende Behörde an das Kantonsgericht, das über die Abtretung derjenigen Akten entscheidet, deren Vorarchivierungsdauer verstrichen ist.
 
-Art. 9
-Vernichtung
-1
-Akten, deren Archivierung gemäss Artikel 8 nicht vorgeschrieben ist, werden mit Einwilligung des Kantonsgerichts und mit Zustimmung des Staatsarchivs vernichtet.
-2
-Die Vernichtung muss auf geeignete Weise durchgeführt werden, um jede
-Möglichkeit einer Wiederherstellung auszuschliessen (Art. 13 Abs. 2 DSR).
-4
+<sup>2</sup> Für die Jugendstrafrechtspflege und die Oberamtmänner beträgt diese Frist fünf Jahre.
 
-Schlussbestimmungen
+<sup>3</sup> Das Kantonsgericht gelangt an das Staatsarchiv, das unter Mitwirkung der vorarchivierenden Behörde über die Archivierung oder die Vernichtung der Akten entscheidet.
 
-Art. 10
-1
-Diese Richtlinien treten am 1. Januar 2001 in Kraft.
-2
-Sie werden im Amtsblatt veröffentlicht und in die Amtliche Gesetzes sammlung aufgenommen.
+###### Art. 8 Ablieferung an das Staatsarchiv
 
-4
+<sup>1</sup> Dem Staatsarchiv werden Akten von dauerhaftem oder historischem Interesse abgeliefert, insbesondere die Akten, die sich:
 
-Vorarchivierung von Gerichtsakten – Richtlinien
+- a) auf rechtlich besonders charakteristische Angelegenheiten beziehen;
+- b) auf Persönlichkeiten oder Orte von besonderem Interesse beziehen;
+- c) auf Angelegenheiten beziehen, die wertvolle kulturelle Hinweise enthalten (soziale Bedingungen, Epochen, Entwicklungsfaktoren).
 
-130.421
+<sup>2</sup> Die Stellungnahme der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation wird vorgängig eingeholt.
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-25.09.2000
-14.12.2010
+###### Art. 9 Vernichtung
 
-Berührtes Element
-Erlass
-Art. 8
+<sup>1</sup> Akten, deren Archivierung gemäss Artikel 8 nicht vorgeschrieben ist, werden mit Einwilligung des Kantonsgerichts und mit Zustimmung des Staatsarchivs vernichtet.
 
-Änderungstyp
-Grunderlass
-geändert
+<sup>2</sup> Die Vernichtung muss auf geeignete Weise durchgeführt werden, um jede Möglichkeit einer Wiederherstellung auszuschliessen (Art. 13 Abs. 2 DSR[^6]).
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2001
+# 4 Schlussbestimmungen
+
+###### Art. 10
+
+<sup>1</sup> Diese Richtlinien treten am 1. Januar 2001 in Kraft.
+
+<sup>2</sup> Sie werden im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung aufgenommen.
+
 BL/AGS 2000 f 567 / 544
-01.01.2011
-2010_144
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 8
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
-geändert
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 25.09.2000 | Erlass | Grunderlass | 01.01.2001 | BL/AGS 2000 f 567 / 544 |
+| 14.12.2010 | Art. 8 | geändert | 01.01.2011 | 2010_144 |
+| 31.01.2022 | Art. 8 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 
-Beschluss
-25.09.2000
-14.12.2010
+# Änderungstabelle – Nach Artikel
 
-5
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 25.09.2000 | 01.01.2001 | BL/AGS 2000 f 567 / 544 |
+| Art. 8 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 8 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2001
-BL/AGS 2000 f 567 / 544
-01.01.2011
-2010_144
+[^1]: Erlass bis 31.12.2010 unter 131.0.421 eingeordnet.
+[^2]: SR 272
+[^3]: SR 312.0
+[^4]: SGF 17.15
+[^5]: SGF 17.15
+[^6]: SGF 17.15
