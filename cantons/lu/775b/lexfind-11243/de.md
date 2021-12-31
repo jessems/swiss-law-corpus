@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775b"
 title: "Reglement für den Verkehrsverbund Luzern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/59405/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11243"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 775b
 Reglement
 für den Verkehrsverbund Luzern
-vom 8. Januar 2010 (Stand 1. Januar 2010)
+vom 8. Januar 2010 (Stand 1. Januar 2022)
 
 Der Verbundrat des Verkehrsverbundes Luzern,
 gestützt auf die §§ 10 Absatz 2a, 11 und 12 des Gesetzes über den öffentlichen Verkehr
@@ -24,7 +24,8 @@ beschliesst:
 § 1
 
 Konstituierung
-Der Verbundrat konstituiert sich im Rahmen der Verordnung über den öffentlichen Verkehr vom 20. Oktober 20093 selber.
+Der Verbundrat konstituiert sich im Rahmen der Verordnung über den öffentlichen
+Verkehr vom 20. Oktober 20093 selber.
 1
 
 2
@@ -107,6 +108,8 @@ verabschiedet zuhanden des Regierungsrates die Entwürfe des Budget- und des
 öV-Berichtes,
 8.
 verabschiedet den Jahresbericht und die Jahresrechnung,
+8bis. * legt die Prinzipien für ein dem Unternehmen angepasstes Risikomanagement und
+internes Kontrollsystem fest,
 9.
 stellt der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilt
 die notwendigen Auskünfte,
@@ -114,11 +117,11 @@ die notwendigen Auskünfte,
 setzt das Angebot für den öffentlichen Personenverkehr fest,
 11. entscheidet über die von den Gemeinden beantragten ergänzenden betrieblichen
 und baulichen Massnahmen sowie über die Zusatzkosten dafür,
-12. stimmt den Angebotsvereinbarungen mit den Transportunternehmen zu,
-13. beschliesst über die Ausschreibung von Verkehrsleistungen,
 1
 
 Nr. 775b
+12.
+13.
 14.
 15.
 16.
@@ -133,12 +136,13 @@ Nr. 775b
 
 3
 
+stimmt den Angebotsvereinbarungen mit den Transportunternehmen zu,
+beschliesst über die Ausschreibung von Verkehrsleistungen,
 schliesst die für die Durchführung von Tarifverbunden notwendigen Vereinbarungen mit den weiteren Bestellern und den Transportunternehmen ab,
 bestimmt in Absprache mit den weiteren Bestellern den Geltungsbereich des Tarifverbundes Luzern/Obwalden/Nidwalden, befindet über dessen Ausweitung und
 dessen Zusammenführung mit anderen Tarifverbunden,
 legt in Absprache mit den weiteren Bestellern die Tarifverbundstrategie fest,
-befindet in Absprache mit den weiteren Bestellern über die grundsätzlichen Vorgaben zum Zonensystem, zum Sortiment und zu den Preisen sowie zur Kosten- und
-Erlösentwicklung innerhalb des Tarifverbundgebietes,
+befindet in Absprache mit den weiteren Bestellern über die grundsätzlichen Vorgaben zum Zonensystem, zum Sortiment und zu den Preisen sowie zur Kostenund Erlösentwicklung innerhalb des Tarifverbundgebietes,
 heisst die Beiträge an Tarifverbunde zur Abgeltung von Einnahmenausfällen gut,
 entscheidet über die Erteilung, Erneuerung, Änderung, Übertragung und Aufhebung von Personenbeförderungsbewilligungen sowie über deren Entzug und Widerruf, soweit dafür der Kanton zuständig ist,
 legt den jährlichen Kostenverteiler für die Gemeindebeiträge, die Höhe dieser Beiträge sowie den jährlichen Investitionskostenbeitrag der Gemeinden fest,
@@ -163,20 +167,27 @@ Bei den übrigen Tätigkeiten des Verbundrates zeichnet der Präsident oder die 
 § 6
 
 Entschädigung
-Die jährliche Grundentschädigung der Mitglieder des Verbundrates beträgt 5000 Franken, jene des Präsidenten oder der Präsidentin 12 000 Franken.
+Die jährliche Grundentschädigung der Mitglieder des Verbundrates beträgt 10 000
+Franken, jene des Präsidenten oder der Präsidentin 25 000 Franken. *
 1
 
 2
 
-Für jede halbtägige Verbundratssitzung wird zudem ein Sitzungsgeld von 500 Franken,
-einschliesslich der Entschädigung von Spesen, ausgerichtet.
-3
+Für jede halbtägige Verbundratssitzung wird zudem ein Sitzungsgeld von 700 Franken,
+einschliesslich der Entschädigung von Spesen, ausgerichtet. *
+2bis
 
-Es ist Sache des Gemeinwesens, dem ein Mitglied des Verbundrates angehört, die Abgeltung der Tätigkeit im Verbundrat zu regeln.
+Für weitere Verpflichtungen wie die Vertretung des Verkehrsverbundes in Gremien
+wird eine Pauschale von 150 Franken pro Stunde, einschliesslich der Entschädigung von
+Spesen, ausgerichtet. *
 
 4
 
 Nr. 775b
+
+3
+
+Es ist Sache des Gemeinwesens, dem ein Mitglied des Verbundrates angehört, die Abgeltung der Tätigkeit im Verbundrat zu regeln.
 
 2 Geschäftsleitung
 § 7
@@ -212,8 +223,7 @@ im Einzelfall und von jährlich 20 000 Franken bei wiederkehrenden Kosten nicht
 bereitet die Entwürfe des Budget- und des öV-Berichtes vor,
 7.
 erarbeitet den Jahresbericht und die Jahresrechnung,
-8.
-stellt ein umfassendes Qualitätsmanagement sicher,
+8. * stellt ein umfassendes Qualitätsmanagement, ein Risikomanagement und die Anwendung des internen Kontrollsystems sicher,
 9.
 stellt der Revisionsstelle im Auftrag des Verbundrates alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte,
 10. stellt die Zusammenarbeit mit den zuständigen Stellen des Bundes und der Kantone, mit den Gemeinden und mit den Transportunternehmen sicher und sorgt für
@@ -223,44 +233,35 @@ Personenverkehrs zu den Angebotsstufen durch den Verbundrat,
 12. bereitet die Entscheide des Verbundrates über die Zulässigkeit von ergänzenden
 betrieblichen und baulichen Massnahmen der Gemeinden vor,
 13. bereitet die Ausschreibung von Verkehrsleistungen vor und führt gemäss Beschluss des Verbundrates das Ausschreibungsverfahren durch,
-14. ist für die Durchführung des Bestellverfahrens und die Abwicklung des Fahrplanverfahrens innerhalb des Kantons verantwortlich,
-15. unterzeichnet die Angebotsvereinbarungen mit den Transportunternehmen,
-16. bereitet die für die Durchführung von Tarifverbunden notwendigen Vereinbarungen mit den weiteren Bestellern und den Transportunternehmen vor,
 1
 
 Nr. 775b
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-27.
-28.
+14.
 
-bereitet die weiteren Beschlüsse des Verbundrates im Zusammenhang mit dem Tarifverbund Luzern / Obwalden / Nidwalden vor,
-vertritt den Verkehrsverbund im Tarifverbund Luzern / Obwalden / Nidwalden
+5
+
+ist für die Durchführung des Bestellverfahrens und die Abwicklung des Fahrplanverfahrens innerhalb des Kantons verantwortlich,
+15. unterzeichnet die Angebotsvereinbarungen mit den Transportunternehmen,
+16. bereitet die für die Durchführung von Tarifverbunden notwendigen Vereinbarungen mit den weiteren Bestellern und den Transportunternehmen vor,
+17. bereitet die weiteren Beschlüsse des Verbundrates im Zusammenhang mit dem
+Tarifverbund Luzern / Obwalden / Nidwalden vor,
+18. vertritt den Verkehrsverbund im Tarifverbund Luzern / Obwalden / Nidwalden
 und sorgt für die Umsetzung der Vorgaben des Verbundrates,
-sorgt für die Führung der Verbundkasse des Tarifverbundes Luzern / Obwalden /
-Nidwalden,
-stellt die Grundlagen für die Infrastrukturplanung bereit,
-instruiert die Verfahren im Zusammenhang mit Personenbeförderungsbewilligungen,
-errechnet den jährlichen Kostenverteiler für die Gemeindebeiträge, die Höhe dieser Beiträge sowie den jährlichen Investitionskostenbeitrag der Gemeinden,
-bereitet den Entscheid des Verbundrates über die Kostentragung der Gemeinden
+19. * …
+20. stellt die Grundlagen für die Infrastrukturplanung bereit,
+21. instruiert die Verfahren im Zusammenhang mit Personenbeförderungsbewilligungen,
+22. errechnet den jährlichen Kostenverteiler für die Gemeindebeiträge, die Höhe dieser Beiträge sowie den jährlichen Investitionskostenbeitrag der Gemeinden,
+23. bereitet den Entscheid des Verbundrates über die Kostentragung der Gemeinden
 für ergänzende betriebliche und bauliche Massnahmen vor,
-regelt die finanziellen Leistungen Dritter für Massnahmen für den öffentlichen
+24. regelt die finanziellen Leistungen Dritter für Massnahmen für den öffentlichen
 Personenverkehr und bereitet, wo nötig, Entscheide des Verbundrates über die
 Kostenpflicht Dritter vor,
-beantragt dem Verbundrat die Übernahme von Aufgaben für Bund, Kantone,
+25. beantragt dem Verbundrat die Übernahme von Aufgaben für Bund, Kantone,
 Gemeinden oder Dritte bei der Organisation und Durchführung des öffentlichen
 Personenverkehrs,
-wirkt bei der Gestaltung des Mobilitätsmanagements mit,
-ist für das Marketing verantwortlich,
-führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
+26. wirkt bei der Gestaltung des Mobilitätsmanagements mit,
+27. ist für das Marketing verantwortlich,
+28. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
 § 9
 
@@ -277,8 +278,6 @@ Die Entwicklung der Leistungen und Kosten im öffentlichen Personenverkehr steue
 der Verkehrsverbund durch ein zweckmässiges Controlling. Dieses umfasst die Festlegung der Ziele, die Planung der Massnahmen, deren Umsetzung und die Überprüfung
 der Leistungen und Kosten.
 1
-
-5
 
 6
 
@@ -353,8 +352,8 @@ Nr. 775b
 § 16
 
 Betriebseinrichtungen
-Der Verkehrsverbund erwirbt seine Betriebseinrichtungen zu Eigentum, es sei denn, die
-Übernahme zu Eigentum sei nicht möglich oder nicht sinnvoll.
+Der Verkehrsverbund erwirbt seine Betriebseinrichtungen zu Eigentum, es sei denn,
+die Übernahme zu Eigentum sei nicht möglich oder nicht sinnvoll.
 1
 
 5 Marketing
@@ -374,9 +373,13 @@ Tarifverbunde
 Soweit sich der Verkehrsverbund an Tarifverbunden beteiligt, kann er für diese Tarifverbunde alle damit zusammenhängenden Aufgaben übernehmen.
 1
 
+1bis
+
+Die Geschäftsstelle des Tarifverbundes Luzern / Obwalden / Nidwalden ist
+administrativ beim Verkehrsverbund Luzern angesiedelt. *
 2
 
-Über diese Tätigkeiten ist im Jahresbericht zu informieren. Sie sind in der Jahresrechnung gesondert auszuweisen.
+Über die Tätigkeiten gemäss den Absätzen 1 und 1bis ist im Jahresbericht zu informieren. Sie sind in der Jahresrechnung gesondert auszuweisen. *
 3
 
 Die Einzelheiten sind in Verträgen zu regeln.
@@ -427,18 +430,58 @@ Nr. 775b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 4 Abs. 1, 8bis.
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 2bis
+§ 8 Abs. 1, 8.
+§ 8 Abs. 1, 19.
+§ 18 Abs. 1bis
+§ 18 Abs. 2
 
 Beschlussdatum
 08.01.2010
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
 
 Inkrafttreten
 01.01.2010
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
 
 Fundstelle G
 G 2010 7
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
 
 10
 
@@ -447,15 +490,55 @@ Nr. 775b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 08.01.2010
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
+04.02.2022
 
 Inkrafttreten
 01.01.2010
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
+§ 4 Abs. 1, 8bis.
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 2bis
+§ 8 Abs. 1, 8.
+§ 8 Abs. 1, 19.
+§ 18 Abs. 1bis
+§ 18 Abs. 2
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
 
 Fundstelle G
 G 2010 7
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
+G 2022-017
