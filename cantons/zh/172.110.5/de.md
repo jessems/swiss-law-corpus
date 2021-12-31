@@ -3,923 +3,812 @@ jurisdiction: "ZH"
 number: "172.110.5"
 title: "Organisationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/190863/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23844"
 format: "pdf"
 ---
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
-(OV GD)
-(vom 27. Oktober 2011)1, 2
-Die Gesundheitsdirektion verfügt:
+Organisationsverordnung
+der Gesundheitsdirektion (OV GD)
+(vom 23. Dezember 2021)1
+Die Gesundheitsdirektion,
+gestützt auf § 60 Abs. 1 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 18. Juli 2007 (VOG RR)3,
+verfügt:
 
-A.9 Einleitung
-§ 1. Diese Verordnung regelt:
-Geltungsbereich
-a. die Gliederung der Gesundheitsdirektion (Direktion),
-b. deren Organisation und Führung,
-c. die Aufgabenbereiche der Verwaltungseinheiten und der administrativ angegliederten Einheiten,
-d. die Vertretung im Zuständigkeitsbereich der Direktionsvorsteherin oder des Direktionsvorstehers,
-e. die Zuständigkeiten, die Unterschrifts- und Anweisungsberechtigung,
-f. die Kommunikation.
+1. Abschnitt: Organisation und Aufgaben
+A. Gliederung
+§ 1. 1 Die Gesundheitsdirektion (Direktion) ist wie folgt geglie- Direktion
+dert:
+a. Generalsekretariat (GS),
+b. Abteilung Kommunikation (KOM),
+c. Ämter:
+1. Amt für Gesundheit (AFG),
+2. Kantonsapotheke (KAZ),
+3. Kantonale Heilmittelkontrolle (KHZ),
+4. Kantonales Labor (KLZH),
+5. Veterinäramt (VETA).
+2 Die Ämter sind gemäss Anhang 1 gegliedert.
+§ 2. 1 Der Direktion ist die Kantonale Ethikkommission (KEK) Kommissionen
+und Anstalten
+administrativ angegliedert.
+2 Der Direktion sind folgende selbstständigen Anstalten zugeordnet:
+a. Universitätsspital Zürich (USZ),
+b. Kantonsspital Winterthur (KSW),
+c. Psychiatrische Universitätsklinik Zürich (PUK),
+d. Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw).
+3 Dem Amt für Gesundheit ist die Kommission HIV und andere
+übertragbare Krankheiten zugeordnet.
 
-B.9 Gliederung der Direktion
-§ 2. 1 Die Direktion gliedert sich in folgende Verwaltungseinhei- Verwaltungseinheiten
-ten (Organigramm siehe Anhang 1):9
-a. Geschäftsfelder:
-1. Generalsekretariat (GS),
-2. Gesundheitsversorgung (GV),
-3. Medizin (MED).
-4. . . .12
-b. Ämter:
-1. Kantonsapotheke (KAZ),
-2. Kantonale Heilmittelkontrolle (KHZ),
-3. Kantonales Labor (KLZH),
-4. Veterinäramt (VETA).
-2 Untereinheiten der Geschäftsfelder gemäss lit. a werden als Abteilungen, Untereinheiten der Abteilungen als Bereiche bezeichnet.
-
-1. 10. 20 - 110
+1. 4. 22 - 116
 
 1
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-Administrativ
-angegliederte
-Einheiten
+4 Dem Veterinäramt sind folgende Kommissionen administrativ angegliedert:
+a. Tierschutzkommission,
+b. Tierversuchskommission,
+c. Schadenskommission.
+5 §§ 30–32 gelten für die Kommissionen sinngemäss.
 
-§ 3. 1 Der Direktion sind folgende Einheiten administrativ angegliedert:
-1. die durch den Regierungsrat gewählten Kommissionen im Zuständigkeitsbereich der Direktion,
-2. die Konsultativorgane der Direktion.
-2 Die administrativ angegliederten Einheiten werden von den zuständigen Leiterinnen und Leitern der Geschäftsfelder oder der Ämter administriert (siehe Anhang 2).
-3 Für die administrativ angegliederten Einheiten gilt diese Verordnung direkt, wo es ausdrücklich erwähnt ist, und sinngemäss, soweit
-dies mit deren Funktion und Aufgaben vereinbar ist.
+B. Direktionsvorsteherin oder Direktionsvorsteher
+Stellung und
+Aufgaben
 
-Kantonale
-Spitäler und
-Kliniken
+§ 3. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher trägt
+die oberste Verantwortung für die Führung und Steuerung der Direktion und deren Aufgabenerfüllung.
+2 Sie oder er
+a. stellt die Umsetzung der Legislaturziele des Regierungsrates in der
+Direktion sicher,
+b. legt die Legislaturziele und die Aufgaben- und Finanzplanung der
+Direktion fest,
+c. genehmigt Planungen und Anträge des Generalsekretariats und der
+Ämter,
+d. weist dem Generalsekretariat und den Ämtern Aufgaben und Kompetenzen zu,
+e. beaufsichtigt das Generalsekretariat und stellt die Aufsicht über die
+Ämter und die zugeordneten oder administrativ angegliederten Einheiten sicher,
+f. gewährleistet den Vollzug des Rechts und von Entscheidungen des
+Regierungsrates und der Gerichte,
+g. führt die ihr oder ihm direkt Unterstellten,
+h. legt die Führungs- und Controllinginstrumente der Direktion fest.
 
-§ 3 a.8 Die Gesundheitsdirektion nimmt gegenüber folgenden
-selbstständigen Anstalten die Aufsicht und die Interessen des Kantons
-als Eigentümer wahr:
-a. Universitätsspital Zürich (USZ),
-b. Kantonsspital Winterthur (KSW),
-c. Psychiatrische Universitätsklinik Zürich (PUK),
-d. Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw).
+Unterstellungen
 
-C.9 Organisation und Führung der Direktion
-Direktionsvorsteherin
-oder
-Direktionsvorsteher
-
-§ 4. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
-trägt die oberste Verantwortung für die Organisation und Führung der
-Direktion und deren Aufgabenerfüllung.
-2 Sie oder er führt als Direktunterstellte die Generalsekretärin oder
-den Generalsekretär sowie die Leiterinnen und Leiter der Ämter.9
-
-Generalsekretärin
-oder
-Generalsekretär
-
-§ 5. Die Generalsekretärin oder der Generalsekretär führt im
-Auftrag der Direktionsvorsteherin oder des Direktionsvorstehers die
-Geschäftsfeldleiterinnen und -leiter und die Abteilungsleiterinnen
-und -leiter des Generalsekretariats.
-
-Stv. Generalsekretärin
-oder
-Stv. Generalsekretär
-
-§ 6.9 Die Stellvertretende Generalsekretärin oder der Stellvertretende Generalsekretär unterstützt die Direktionsvorsteherin oder
-den Direktionsvorsteher bei der Führung der Ämter.
+§ 4. Der Direktionsvorsteherin oder dem Direktionsvorsteher sind
+direkt unterstellt:
+a. die Generalsekretärin oder der Generalsekretär,
+b. die Amtsleiterinnen und Amtsleiter,
+c. die Leiterin oder der Leiter der Kommunikationsabteilung,
+d. die Direktionsassistentin oder der Direktionsassistent.
 
 2
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
 172.110.5
 
-§ 7. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher, die GeschäftsGeneralsekretärin oder der Generalsekretär, die Stellvertretende Gene- leitung
-ralsekretärin oder der Stellvertretende Generalsekretär, die Leiterinnen
-und Leiter der Geschäftsfelder, die oder der Personalbeauftragte, die
-oder der Kommunikationsbeauftragte sowie die Leiterin oder der Leiter der Abteilung Finanzen & Dienstleistungen bilden die Geschäftsleitung. Bei Bedarf können weitere Personen beigezogen werden. Die
-Direktionsvorsteherin oder der Direktionsvorsteher hat den Vorsitz.11
-2 Die Geschäftsleitung
-a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Organisation, Führung und Aufgabenerfüllung der Direktion,
-b. dient dem Informationsaustausch unter den Geschäftsfeldern.
+C. Generalsekretariat
+§ 5. 1 Das Generalsekretariat ist allgemeine Stabsstelle und Dienst- Aufgaben und
+Gliederung
+leistungszentrum der Direktion.
+2 Das Generalsekretariat erfüllt die Aufgaben eines Amtes gemäss
+§ 12, ferner folgende Aufgaben:
+a. Unterstützung der Direktionsvorsteherin oder des Direktionsvorstehers bei der Erfüllung ihrer oder seiner Aufgaben,
+b. Unterstützung und Begleitung der Ämter bei der Erfüllung ihrer
+Aufgaben, wobei es insbesondere die Sicht der Direktion einbringt,
+c. Erfüllung der Aufgaben der Direktion, die keinem Amt zugewiesen
+sind,
+d. Vertretung der Direktion in den Koordinationsorganen der Direktionen gemäss § 68 VOG RR,
+e. Geschäftskontrolle über die Direktionsgeschäfte.
+3 Das Generalsekretariat ist wie folgt gegliedert:
+a. Abteilung Recht & Politik (R&P)
+b. Abteilung Personal (HR),
+c. Abteilung Finanzen & Digital Management (F&D),
+d. Fachstelle Rechtsmittel (RM),
+e. Team Administration und Loge (A&L).
+4 Dem Generalsekretariat ist die Geschäftsstelle der kantonalen
+Ethikkommission angegliedert.
+§ 6. 1 Die Generalsekretärin oder der Generalsekretär unterstützt Generaldie Direktionsvorsteherin oder den Direktionsvorsteher im gesamten sekretärin oder
+Aufgabenbereich. Sie oder er vertritt die Vorsteherin oder den Vor- Generalsekretär
+steher im Einvernehmen mit ihr oder ihm gegen innen und aussen und
+ist insoweit gegenüber den Ämtern weisungsbefugt.
+2 Sie oder er trägt die Verantwortung für die Führung und Steuerung des Generalsekretariats und die Erfüllung seiner Aufgaben.
+3 Sie oder er erfüllt für das Generalsekretariat die Aufgaben der
+Amtsleiterinnen und Amtsleiter gemäss §§ 13 und 14, ferner folgende
+Aufgaben:
+a. Koordination der Zusammenarbeit zwischen dem Generalsekretariat
+und den Ämtern, unter den Ämtern sowie mit den anderen Direktionen und der Staatskanzlei,
+b. Sicherstellung der für die Direktion zentralen Führungsprozesse.
 
-D.9 Aufgabenbereiche der Verwaltungseinheiten und der administrativ
-angegliederten Einheiten
-§ 8.9 1 Der Kernauftrag der Geschäftsfelder und ihrer Untereinhei- Kernauftrag
-ten richtet sich nach Anhang 3, derjenige der Ämter nach Anhang 4 zu
-dieser Verordnung.
-2 Soweit sich der Kernauftrag der administrativ angegliederten Einheiten nicht aus dem eidgenössischen oder kantonalen Recht ergibt,
-richtet er sich nach dem jeweiligen Organisationsreglement. Dieses
-bedarf der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers und wird öffentlich zugänglich gemacht.
-§ 9.9 Die Geschäftsfelder, die Ämter und die administrativ ange- Sonderaufträge
-gliederten Einheiten erledigen Sonderaufträge der Direktionsvorsteherin oder des Direktionsvorstehers und der Generalsekretärin oder des
-Generalsekretärs.
-§ 10.9 1 Die Geschäftsfelder, die Ämter und die administrativ ange- Aufträge Dritter
-gliederten Einheiten dürfen in ihrem Zuständigkeitsbereich Aufträge
-Dritter annehmen, sofern:
-a. dadurch die Erfüllung des Kernauftrags und der Sonderaufträge
-nicht beeinträchtigt wird,
-b. der Auftraggeber oder andere Dritte die dadurch entstehenden Kosten decken.
-2 Vorbehalten bleiben §§ 13 Abs. 1 lit. c und 14 Abs. 1 lit. e.
-
-1. 10. 20 - 110
+1. 4. 22 - 116
 
 3
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-E.9 Vertretung im Zuständigkeitsbereich der Direktionsvorsteherin
-oder des Direktionsvorstehers sowie Zuständigkeiten, Unterschrifts- und Anweisungsberechtigung
-Vertretung im
-Zuständigkeitsbereich der
-Direktionsvorsteherin oder
-des Direktionsvorstehers
-a. Handeln in
-ihrem oder seinem Namen
+Abteilung
+Recht & Politik
 
-§ 11.9 Die Generalsekretärin oder der Generalsekretär sowie die
-Stellvertretende Generalsekretärin oder der Stellvertretende Generalsekretär sind ermächtigt, im Einvernehmen mit der Direktionsvorsteherin oder dem Direktionsvorsteher in allen Geschäften zu handeln und
-Dokumente aller Art in ihrem oder seinem Namen zu unterzeichnen.
+§ 7. 1 Die Abteilung Recht & Politik berät die Direktionsvorsteherin oder den Direktionsvorsteher und die Generalsekretärin oder
+den Generalsekretär in juristischen Fragen und bei politischen Geschäften.
+2 Auf Direktionsebene erfüllt sie folgende Aufgaben:
+a. Prüfung der Anträge und Eingaben der Ämter unter rechtlichen
+und politischen Gesichtspunkten zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers aus Sicht der Direktion,
+b. Bearbeitung parlamentarischer Geschäfte unter Miteinbezug der
+Ämter,
+c. Prüfung der Anträge anderer Direktionen an den Regierungsrat
+unter rechtlichen und politischen Gesichtspunkten,
+d. Leitung komplexer Rechtsetzungsvorhaben im Zuständigkeitsbereich der Direktion,
+e. Vorbereitung und Koordination des Austausches mit interkantonalen, nationalen oder internationalen Gremien, in denen die Direktionsvorsteherin oder der Direktionsvorsteher Einsitz hat,
+f. Wahrnehmung der allgemeinen Aufsicht über die kantonalen Spitäler,
+g. Bearbeitung von Geschäften, die nicht in den Zuständigkeitsbereich
+der Ämter und der anderen Abteilungen des Generalsekretariats
+fallen.
+3 Für die Ämter erfüllt sie folgende Aufgaben:
+a. Unterstützung und Beratung in juristischen Fragen,
+b. Unterstützung bei weniger komplexen Rechtsetzungsgeschäften im
+Zuständigkeitsbereich des Amts.
 
-b. Handeln im
-eigenen Namen
+Abteilung
+Finanzen &
+Digital
+Management
 
-§ 12.9 1 Die Generalsekretärin oder der Generalsekretär, die Stellvertretende Generalsekretärin oder der Stellvertretende Generalsekretär sowie die oder der Personalbeauftragte in Personalgeschäften sind
-ermächtigt, im Rahmen von Mitberichtsverfahren, Verfahren zur Einholung besonderer Stellungnahmen und Antragsbereinigungsverfahren im
-Sinne von §§ 39 und 40 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung (VOG RR)4 Dokumente in
-eigenem Namen zu unterzeichnen, sofern deren Inhalt nicht von erheblicher politischer Bedeutung ist.
-2 Die Berechtigung kann im Rahmen von Regelungen im Sinne von
-§ 15 Abs. 3 weiter delegiert werden.
-
-Zuständigkeiten
-
-§ 13.9 1 Die Leiterinnen und Leiter der Geschäftsfelder, der Abteilungen und der Ämter sowie die oder der Personalbeauftragte bzw. bei
-deren Abwesenheit deren Stellvertreterinnen und Stellvertreter sind
-zuständig für:
-a. die Führung und Steuerung ihrer Verwaltungseinheit,
-b. den Abschluss von Verträgen, sofern die finanziellen Auswirkungen
-im Rahmen ihrer Ausgabenkompetenzen gemäss Anhang 5 liegen,
-c. die Übernahme von Aufträgen, welche die Voraussetzungen von § 10
-erfüllen und die zu einmaligen Einnahmen bis höchstens Fr. 500 000
-oder zu wiederkehrenden Einnahmen bis höchstens Fr. 100 000 führen,
-d. den Entscheid über die Führung eines Prozesses oder über den Abschluss eines Vergleichs bei einem Streitwert bzw. einer Verpflichtung des Kantons bis Fr. 250 000,
-e. Annahmen von Erbschaften und Zuwendungen Dritter in den Fällen von § 49 Abs. 3 der Finanzcontrollingverordnung (FCV)5 bis zu
-einem Wert von Fr. 250 000 pro Zuwendung,
+§ 8. 1 Die Abteilung Finanzen & Digital Management erfüllt auf
+Direktionsebene folgende Aufgaben:
+a. finanzielle Gesamtsteuerung der Direktion (Koordination von Budgetierung, Finanzplanung, Sicherstellung Reporting und Jahresabschluss sowie Steuerung des internen Kontrollsystems [IKS]),
+b. Vorbereitung der Rahmen- und Jahreskontrakte zu den von den
+Ämtern zu erbringenden Leistungen,
+c. Sicherstellung der Umsetzung der finanziellen Vorgaben des Kantons und der Finanzverwaltung,
+d. Vorbereitung von Anträgen an den Regierungsrat in den Bereichen
+Finanzen, Digitalisierung und Informations- und Kommunikationstechnologie (IKT) sowie Prüfung der Anträge anderer Direktionen
+unter diesen Gesichtspunkten,
 
 4
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
 172.110.5
 
-f. die Entbindung ihrer Mitarbeitenden vom Amtsgeheimnis gemäss
-Art. 320 StGB6.
-2 Die Begründung neuer Mietverhältnisse sowie die Erneuerung
-oder Ablösung bestehender Mietverhältnisse unterstehen dem Standardprozess der Immobilienverordnung.
-3 Die administrativ angegliederten Einheiten verfügen nur dann über
-Finanzkompetenzen, wenn ihnen im Organisationsreglement ausdrücklich solche eingeräumt werden.
-§ 14.9 1 Unter Vorbehalt der §§ 11 und 12 sind der Direktionsvor- Unterschriftensteherin oder dem Direktionsvorsteher unabhängig von der Zuständig- berechtigung
-keit nach § 13 und der Ausgabenkompetenz nach Anhang 5 folgende a. Vorbehalt
-zugunsten der
-Geschäfte zur Unterschrift vorzulegen:
-Direktionsvorsteherin oder
-a. Anträge an den Regierungsrat,
-des Direktionsb. Korrespondenz mit Vorsteherinnen und Vorstehern von Bundes- vorstehers
-departementen, von Direktionen anderer Kantone, von anderen
-Direktionen des Regierungsrates, von Fachdirektorenkonferenzen
-und von vergleichbaren Stellen,
-c. Weitere Korrespondenz mit erheblicher politischer Bedeutung,
-d. Allgemeinverfügungen, Kreisschreiben und Weisungen von erheblicher politischer Bedeutung, unter Vorbehalt abweichender Zuständigkeitsregelungen des übergeordneten Rechts,
-e. Verträge mit erheblicher politischer Bedeutung,
-f. Übertragungen ins Finanzvermögen sowie Veräusserungen von
-nicht mehr benötigtem Verwaltungsvermögen.
-2 Die Direktionsvorsteherin oder der Direktionsvorsteher unterzeichnet in den Fällen gemäss lit. e zusammen mit der Leitung des
-Geschäftsfeldes, der Abteilung oder des Amtes. In den übrigen Fällen
-unterzeichnet sie bzw. er allein.
-3 Bei Gegenständen mit erheblicher politischer Bedeutung ist immer rechtzeitig Rücksprache mit der Direktionsvorsteherin oder dem
-Direktionsvorsteher zu nehmen.
-§ 15.9 1 Unter Vorbehalt von § 14 sind die Leiterinnen und Leiter b. Im Zuständigder Geschäftsfelder, der Abteilungen und der Ämter sowie die oder der keitsbereich der
-Personalbeauftragte bzw. bei deren Abwesenheit deren Stellvertreterin- Verwaltungseinheiten
-nen und Stellvertreter für die in ihren Zuständigkeitsbereich fallenden
-Geschäfte unterschriftsberechtigt.
-2 Im Kantonsärztlichen und im Kantonszahnärztlichen Dienst, in der
-Abteilung Gesundheitsberufe und Bewilligungen (Kernaufgaben Bewilligungswesen und Aufsicht) sowie in den Ämtern erfolgt die Unterzeichnung in deren Namen. In den übrigen Fällen erfolgt die Unterzeichnung
-im Namen der Direktion.
-1. 10. 20 - 110
+e. Vorbereitung und Koordination der Geschäfte der Finanzkontrolle
+sowie der Finanzkommission, der Kommission für soziale Sicherheit
+und Gesundheit (Geschäfte mit finanziellen Aspekten) und der Aufsichtskommission Bildung und Gesundheit (Beteiligungscontrolling)
+des Kantonsrates,
+f. Revisionen gemäss Staatsbeitragsrecht,
+g. Unterstützung der Ämter in den Bereichen Finanzen und Digital
+Management,
+h. Vertretung der Direktion in direktionsübergreifenden Gremien des
+Finanzwesens, der Digitalisierung und der IKT,
+i. Gesamtverantwortung für die Informationssicherheit, die IKT-Steuerung und die digitale Strategie,
+j. Wahrnehmung der Eigentümerrolle und Sicherstellung des Beteiligungscontrollings bei den kantonalen Spitälern und bei kantonalen
+Beteiligungen,
+k. finanzielle Gesamtsteuerung und Abrechnung im Bereich Prämienverbilligung.
+2 Für das Generalsekretariat, das Amt für Gesundheit, die Kantonale Heilmittelkontrolle und das Veterinäramt erfüllt die Abteilung
+folgende Aufgaben:
+a. Abschluss von Leistungsvereinbarungen (SLA) mit dem Amt für
+Informatik, Sicherstellung der Einhaltung der Vereinbarungen, Kontaktstelle zum Amt für Informatik (single point of contact) sowie
+Steuerung des IKT-Budgets,
+b. Leitung der Digitalisierungsprojekte, der IKT-Projekte sowie von
+Fachapplikationsprojekten (signifikante Änderungen, major releases).
+3 Für das Generalsekretariat und das Amt für Gesundheit erfüllt die
+Abteilung folgende Aufgaben:
+a. operatives Rechnungswesen, insbesondere Rechnungstellung und
+Debitorenbuchhaltung, sowie Sicherstellung des IKS,
+b. Betrieb einer Geschäftsverwaltung.
+§ 9. 1 Die Abteilung Personal bearbeitet für die gesamte Direktion Abteilung
+personalstrategische und personalrechtliche Fragen. Auf Direktions- Personal
+ebene erfüllt sie folgende Aufgaben:
+a. Umsetzung der kantonalen Personalstrategie und Erarbeitung der
+Personalstrategie der Direktion,
+b. Personalentwicklung und betriebliches Gesundheitsmanagement,
+
+1. 4. 22 - 116
 
 5
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-3 Die Leiterinnen und Leiter regeln die Unterschriftsberechtigung
-im Geschäftsfeld oder im Amt schriftlich.
-4 Verträge bedürfen der Doppelunterschrift.
-5 Sind administrativ angegliederte Einheiten gemäss den Bestimmungen des eidgenössischen oder kantonalen Rechts oder ihren Organisationsreglementen zum Erlass von Beschlüssen oder Verfügungen
-berechtigt, so unterzeichnet die Präsidentin oder der Präsident gemeinsam mit einem anderen Mitglied. Vorbehalten bleiben abweichende
-Spezialbestimmungen oder Regelungen im Organisationsreglement.
+c. Erarbeitung von Vorgaben im Personalbereich unter Berücksichtigung der kantonalen Vorgaben und unter Beachtung der Besonderheiten des Generalsekretariats und der Ämter,
+d. Führung der Stellenpläne und Erhebung der Führungskennzahlen
+für die Direktion,
+e. Kontrolle der Personalbudgets auf Direktionsstufe,
+f. Sicherstellung der Einhaltung des Personalrechts in der Direktion,
+g. Erstellung und Weiterentwicklung von Prozessen und Hilfsmitteln
+im Personalbereich,
+h. Unterstützung der Ämter im Personalwesen,
+i. Vertretung der Direktion in direktionsübergreifenden Gremien des
+Personalwesens,
+j. Vertretung der Direktion in personalrechtlichen Streitigkeiten.
+2 Für das Generalsekretariat und das Amt für Gesundheit erfüllt
+die Abteilung Personal die operativen Aufgaben im Personalbereich.
+Dazu gehören insbesondere:
+a. Controlling des Stellenplans sowie Erhebung und Aufbereitung der
+Führungskennzahlen,
+b. Unterstützung bei der Rekrutierung von Personal,
+c. Arbeitszeit- und Absenzenkontrolle,
+d. Sicherstellung der Mitarbeiterbeurteilung,
+e. Unterstützung und Begleitung der Vorgesetzten und Mitarbeitenden in personellen Fragestellungen,
+f. Initiierung und Begleitung von Case-Management-Fällen.
+Fachstelle
+Rechtsmittel
 
-Ausgabenkompetenz
-
-§ 16.11 1 Die Leiterinnen und Leiter der Geschäftsfelder, der Abteilungen und der Ämter sowie die oder der Personalbeauftragte (Leitungen) bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen in ihren Aufgabenbereichen über die Ausgabenkompetenzen nach Anhang 5.
-2 Die Leitungen können die Ausgabenkompetenz an Mitarbeitende
-ihres Geschäftsfeldes, ihrer Abteilung oder ihres Amtes delegieren. Die
-Delegation erfolgt schriftlich. Die Delegationsregelung ist der Abteilung
-Finanzen & Dienstleistungen mitzuteilen.
-3 Ausgabenbewilligungen über Fr. 1000 erfolgen schriftlich. Sie können in anderer Form erfolgen, wenn die Klarheit und Nachvollziehbarkeit der Ausgabenbewilligung sicherstellt ist.
-
-Anweisungsberechtigung
-
-§ 16 a.10 1 Die Leitungen nach § 16 Abs. 1 können im Rahmen ihrer
-Ausgabenkompetenz die Anweisung zur Freigabe einer Zahlung erteilen. Ist die Höhe einer Ausgabe in der Ausgabenbewilligung genau bestimmt oder bestimmbar, besteht die Anweisungsberechtigung in unbeschränkter Höhe.
-2 Für die Delegation der Anweisungsberechtigung gilt § 16 Abs. 2.
-3 Die Anweisung zur Freigabe einer Zahlung erfolgt durch Unterzeichnung des Rechnungsbelegs. Sie kann in anderer Form erfolgen,
-wenn die Klarheit und Nachvollziehbarkeit der Anweisung sichergestellt
-ist. Sie kann automatisiert erfolgen, wenn die Zuverlässigkeit des Automatismus gewährleistet ist.
-4 Wird der Direktion ohne vorgängige Ausgabenbewilligung Rechnung gestellt, gilt die Zahlungsanweisung als Ausgabenbewilligung.
-
-Budgetdeckung
-
-§ 17. 1 Ausgaben dürfen nur getätigt werden, wenn sie durch das
-Budget gedeckt sind.
+§ 10. 1 Die Fachstelle Rechtsmittel behandelt und entscheidet namens der Direktion über Rekurse gegen Anordnungen der Ämter. Zudem behandelt und entscheidet sie namens der Direktion über Rekurse,
+für die das Gesetz die Zuständigkeit der Direktion vorsieht.
+2 Sie vertritt die Direktion in Rechtsmittelverfahren gegen ihre Rekursentscheide.
+3 Sie bearbeitet Aufsichtsbeschwerden gegen die Ämter.
+4 Die Generalsekretärin oder der Generalsekretär kann der Fachstelle weitere Aufgaben übertragen.
 
 6
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
 172.110.5
 
-2 Reicht das Budget einer Leistungsgruppe voraussichtlich nicht aus,
-ist der Direktionsvorsteherin oder dem Direktionsvorsteher frühzeitig
-ein Antrag für einen Nachtragskredit oder eine Kreditüberschreitung zu
-unterbreiten. Der Antrag ist über die Abteilung Finanzen & Dienstleistungen einzureichen.11
+D. Abteilung Kommunikation
+§ 11. 1 Die Abteilung Kommunikation stellt die transparente, zielgruppenorientierte und inhaltlich abgestimmte Information über die
+Positionen, Entscheidungen und Handlungen der Direktion und ihrer
+Vorsteherin oder ihres Vorstehers sicher. Sie gewährleistet auf Direktionsstufe die Informationstätigkeit von Amtes wegen gemäss § 14 des
+Gesetzes über Information und Datenschutz vom 12. Februar 2007
+(IDG)2.
+2 Die Abteilung erfüllt insbesondere folgende Aufgaben:
+a. Erarbeitung und Umsetzung der Kommunikationsstrategie der Direktion,
+b. Information der Öffentlichkeit,
+c. Erteilung von Medienauskünften,
+d. direktionsinterne Kommunikation,
+e. Unterstützung der Ämter in der Kommunikation.
 
-F.9 Kommunikation und Öffentlichkeitsprinzip
-§ 18. 1 Zu Sachverhalten von grosser politischer Tragweite, insbe- Zuständigkeit
-sondere zu Gesetzesvorhaben, Grossprojekten und zu besonderen Vorkommnissen äussern sich gegenüber den Medien die Direktionsvorsteherin oder der Direktionsvorsteher, die Generalsekretärin oder der
-Generalsekretär sowie die Mitarbeiterinnen und Mitarbeiter der Kommunikationsabteilung der Direktion. Vorbehalten bleibt die ausdrückliche Delegation durch die Vorgenannten an weitere Personen im Einzelfall.
-2 Ohne ausdrückliche Delegation im Einzelfall äussern sich die Leiterinnen und Leiter der Verwaltungseinheiten sowie die Präsidentinnen
-und Präsidenten der administrativ angegliederten Einheiten gegenüber
-den Medien zu reinen Fachfragen im jeweiligen Zuständigkeitsbereich.
-Die Delegation an Mitarbeitende der Verwaltungseinheit ist zulässig.
-Gleiches gilt für die Kantonszahnärztin oder den Kantonszahnarzt und
-das Institut für Epidemiologie, Biostatistik und Prävention (EBPI) der
-Universität Zürich.9
-3 Die Kommunikation mit dem Kantonsrat und den politischen
-Parteien erfolgt grundsätzlich über die Direktionsvorsteherin oder den
-Direktionsvorsteher bzw. in ihrem oder seinem Auftrag. Soweit es sich
-nicht um reine Fachfragen handelt, sind entsprechende Kontakte an
-die Direktionsvorsteherin oder den Direktionsvorsteher weiterzuleiten.
-§ 19.9 Die Ämter und die administrativ angegliederten Einheiten Medienmitteistellen Medienmitteilungen und Einladungen zu Medienkonferenzen zu lungen und
-Sachverhalten nach § 18 Abs. 1 vorgängig der Kommunikationsabtei- -konferenzen
-lung der Direktion zur Prüfung zu. Diese leitet sie an die Kommunikationsabteilung des Regierungsrates zur zentralen Verbreitung weiter.
-§ 20. 1 Die Verwaltungseinheiten behandeln Gesuche um Informa- IDG-Gesuche
-tionszugang gemäss IDG3 in ihrem Aufgabenbereich. Sie informieren
-die IDG-Ansprechperson der Direktion jährlich über die behandelten
-Gesuche.
+E. Ämter
+§ 12. Die Ämter erfüllen in den Zuständigkeitsbereichen gemäss Aufgaben
+Anhang 2 folgende Aufgaben:
+a. Vollzug des Rechts,
+b. Umsetzung der Legislaturziele des Regierungsrates und der Direktion,
+c. Planungen zur vorausschauenden Steuerung und Fortentwicklung
+in den Zuständigkeitsbereichen des Amts,
+d. Mitwirkung bei Geschäften der Direktion und des Regierungsrates,
+insbesondere bei der Rechtsetzung,
+e. Erfüllung von Aufträgen der Direktionsvorsteherin oder des Direktionsvorstehers,
+f. Mitwirkung in ämter- oder direktionsübergreifenden Projekten und
+bei der Umsetzung von Strategien der Direktion,
+g. Budgetierung, Finanzplanung und Rechnungslegung.
+§ 13. 1 Die Amtsleiterin oder der Amtsleiter trägt die Verantwor- Amtsleiterin
+tung für die Führung und Steuerung des Amts und die Erfüllung seiner oder Amtsleiter
+Aufgaben.
 
-1. 10. 20 - 110
+1. 4. 22 - 116
 
 7
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-2 Betrifft ein Gesuch Belange der gesamten Direktion oder den
-Aufgabenbereich mehrerer Verwaltungseinheiten, ist es der IDG-Ansprechperson der Direktion zu überweisen.
-
-G.9 Übergangsbestimmungen
-Bisherige
-Regelungen
-
-§ 21. Bis zum Erlass neuer Regelungen betreffend die Unterschriftsberechtigung und die Ausgabenkompetenz im Geschäftsfeld, in
-der Abteilung, im Betrieb oder Amt im Sinne von §§ 15 Abs. 2 und 16
-Abs. 2, längstens aber bis ein Jahr nach Inkrafttreten der vorliegenden
-Verordnung, gelten die bisherigen Regelungen.
-
-1
-
-OS 66, 927; Begründung siehe ABl 2011, 3185.
-Inkrafttreten: 1. November 2011.
-3 LS 170.4.
-4 LS 172.11.
-5 LS 611.2.
-6 SR 311.0.
-7 SR 832.10.
-8 Eingefügt durch Vfg. vom 2. April 2019 (OS 74, 202; ABl 2019-04-18). In Kraft
-seit 1. Mai 2019.
-9 Fassung gemäss Vfg. vom 2. April 2019 (OS 74, 202; ABl 2019-04-18). In Kraft
-seit 1. Mai 2019.
-10 Eingefügt durch Vfg. vom 12. Mai 2020 (OS 75, 339; ABl 2020-06-05). In Kraft
-seit 1. Juni 2020.
-11 Fassung gemäss Vfg. vom 12. Mai 2020 (OS 75, 339; ABl 2020-06-05). In Kraft
-seit 1. Juni 2020.
-12 Aufgehoben durch Vfg. vom 12. Mai 2020 (OS 75, 339; ABl 2020-06-05). In Kraft
-seit 1. Juni 2020.
 2
+
+Sie oder er nimmt dazu insbesondere folgenden Aufgaben wahr:
+a. Organisation des Amts,
+b. Festlegung von kurz-, mittel- und langfristigen Zielen des Amts hinsichtlich des Vollzugs des Rechts und anderer Vorgaben sowie der
+Weiterentwicklung des Amts in seinem Aufgabenfeld,
+c. Aufgaben- und Ressourcenplanung sowie Steuerung der Aufgabenerfüllung des Amts,
+d. Führung der ihr oder ihm direkt Unterstellten,
+e. Beantragung der für die Aufgabenerfüllung erforderlichen Ressourcen,
+f. Regelung der eigenen Stellvertretung und der Stellvertretung der
+Direktunterstellten,
+g. Bezeichnung von Ansprechpersonen für die Zusammenarbeit mit
+anderen Verwaltungseinheiten und Dritten,
+h. Regelung der Geschäftsverwaltung und der Prozesse des Amts,
+i. Personalgeschäfte, soweit sie dem Amt übertragen sind,
+j. Vertretung des Amts gegen aussen unter Beachtung der Vorgaben
+gemäss §§ 30–32.
+Organisationsreglement
+
+§ 14. 1 Die Amtsleiterin oder der Amtsleiter regelt für das Amt
+schriftlich und nachvollziehbar:
+a. Gliederung und Organisation,
+b. Unterstellungsverhältnisse,
+c. Aufgaben der Organisationseinheiten des Amts und der Direktunterstellten,
+d. Aufgaben, Entscheidbefugnisse und Ausgabenkompetenzen der
+Organisationseinheiten,
+e. Information und Kommunikation innerhalb der Verwaltungseinheit
+und nach aussen, unter Berücksichtigung von §§ 30 und 31.
+2 Die Ausgabenkompetenzen der einzelnen Mitarbeitenden sind der
+Abteilung Finanzen & Digital Management zu melden.
+3 Die Amtsleiterin oder der Amtsleiter bringt der Direktionsvorsteherin oder dem Direktionsvorsteher das Organisationsreglement zur
+Kenntnis.
 
 8
 
-1. 10. 20 - 110
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-Stand: Mai 2020
+172.110.5
 
-Peter Kleist
-(Eva Brombacher)
+2. Abschnitt: Kompetenzen
+§ 15. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Handlungen
+handelt und entscheidet in folgenden Bereichen namens der Direk- und Entscheide
+a. Direktionstion:
+vorsteherin
+a. Austausch mit dem Kantonsrat und den eidgenössischen Räten ein- oder Direktionsvorsteher
+schliesslich ihrer Kommissionen,
+b. Austausch mit den Regierungsmitgliedern und Kanzleivorständen
+des Bundes und der Kantone,
+c. Anträge an den Regierungsrat,
+d. Austausch mit politischen Parteien und wichtigen Verbänden, Gremien und Organisationen, insbesondere den Fachdirektorenkonferenzen,
+e. Austausch mit den Spitalräten der kantonalen Spitäler,
+f. Abschluss von Verträgen mit Abschlussermächtigung oder Genehmigungspflicht des Regierungsrates.
+2 Zur Vor- oder Nachbereitung von Geschäften können die Mitarbeitenden der Direktion und der genannten Behörden, Organisationen und Organe direkt untereinander verkehren.
+§ 16. 1 Das Generalsekretariat handelt und entscheidet in seinen b. Generalsekretariat
+Aufgabenbereichen namens der Direktion.
+2 Das Generalsekretariat verkehrt namens der Direktion mit den
+anderen Direktionen, soweit es um die Einladung zu Mitberichten, besonderen Stellungnahmen und Antragsbereinigungen gemäss §§ 39 und
+40 VOG RR geht. Bei Inhalten von erheblicher politischer Bedeutung
+erfolgt der Verkehr über die Direktionsvorsteherin oder den Direktionsvorsteher.
+§ 17. Die Ämter handeln und entscheiden in den Zuständigkeits- c. Ämter
+bereichen gemäss Anhang 2 in eigenem Namen. § 29 betreffend Information der oder des Vorgesetzten bei besonderen Angelegenheiten
+bleibt vorbehalten.
+§ 18. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Ausgaben
+entscheidet im Rahmen des übergeordneten Rechts über Ausgaben, die a. Ausgabenüber den Kompetenzgrenzen des Generalsekretariats oder der Ämter kompetenzen
+liegen.
+2 Das Generalsekretariat und die Ämter entscheiden über:
+a. neue oder gebundene einmalige Ausgaben bis Fr. 250 000,
+b. neue oder gebundene wiederkehrende Ausgaben bis jährlich
+Fr. 50 000,
 
-Kantonale
-Ethikkommission
-
-Generalsekretär
-
-Anita Ruf
-
-Vorzimmer
-
-Datenanalyse
-
-Personal
-
-Rechtsmittel
+1. 4. 22 - 116
 
 9
 
-Christoph Mosimann*
-(Donat Kofmehl)
-
-Finanzen & Dienstleistungen
-
-Marianne Gussmann
-(Tanja Schärer)
-
-Christiane Meier / Bettina Bally
-
-Prävention
-
-Gesundheitsberufe &
-Bewilligung
-Kathrin Müller
-
-Finanzierung
-Tobias Wolf
-(Tobias Grisiger/Leonie Risch)
-
-Recht
-
-Christian Schuhmacher*
-(Luca Albertin)
-
-Marcell Hungerbühler
-
-Stefan Neubert
-(Christoph Altherr)
-
-Maja Zimmermann*
-(Walter Dietrich)
-
-Kantonszahnärztl. Dienst
-
-Kantonsärztl. Dienst
-Bettina Bally / Christiane Meier
-
-Versorgungsplanung
-Jörg Gruber
-(Nadja Weir)
-
-Politik & Aufsicht
-
-Walter Dietrich
-(Christian Schuhmacher)
-
-Lorenz Ineichen
-(Walter Dietrich)
-
-Veterinäramt
-
-Bernhard Schütz*
-(Tobias Wolf)
-
-*Mitglied der Geschäftsleitung
-
-Andreas Hintermann
-(Heinz Obertüfer)
-
-Kantonsapotheke
-
-Regula Vogel
-(Ruth Baumgartner/
-Urte Hinrichs
-
-Stefan Burkard
-(Reto Locher)
-
-Medizin
-Christiane Meier* (ad interim)
-(Bettina Bally)
-
-Gesundheitsversorgung
-
-Kantonale
-Heilmittelkontrolle
-
-Martin Brunner
-(Nadine Gerber)
-
-Kantonales Labor
-
-Generalsekretariat
-
-Barbara Suter Ammann
-
-Marcel Odermatt* /Patrick Borer
-
-Kommunikation
-
-Direktionsvorsteherin
-Natalie Rickli*
-
-Gesundheitsdirektion
-
-Walter Dietrich*
-(Stv. GS: Christian Schuhmacher)
-
-Anhang 1: Organigramm (§ 2)11
-
-Organisationsverordnung der Gesundheitsdirektion
-
 172.110.5
 
-172.110.5
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-Organisationsverordnung der Gesundheitsdirektion
+c. gebundene Ausgaben in unbegrenzter Höhe, sofern sie zulasten eines
+der in Anhang 1 der Finanzcontrollingverordnung vom 5. März 2008
+(FCV)4 aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind,
+d. gebundene Ausgaben in unbegrenzter Höhe, sofern sie aufgrund
+einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt
+werden.
+3 Die Ausgabenkompetenzen gelten sinngemäss auch für folgende
+Geschäfte:
+a. Abschluss von Verträgen, insbesondere Vergabe von Aufträgen an
+Dritte,
+b. Abschluss von Vergleichen.
+b. Form der
+Ausgabenbewilligung
 
-Anhang 2: Übersicht über die administrativ angegliederten
-Einheiten (Kommissionen des Regierungsrates
-und Konsultativorgane der Gesundheitsdirektion) (§ 3)11
-1. Kommissionen des Regierungsrates
+§ 19. 1 Die Bewilligung einer Ausgabe erfolgt durch Unterzeichnung einer Verfügung oder eines Vertrags oder in einer anderen Form,
+welche die Klarheit und Nachvollziehbarkeit der Willensäusserung der
+ausgabenberechtigten Person sicherstellt.
+2 Die Bewilligung kann in folgenden Fällen stattdessen durch Zahlungsanweisung gemäss § 22 erfolgen:
+a. Ausgaben bis Fr. 10 000,
+b. Zahlungen aufgrund von Urteilen und Beschlüssen von Rechtsmittelinstanzen,
+c. gesetzlich vorgeschriebene Abgaben und Gebühren,
+e. interne Verrechnungen.
+3 Bei Ausgaben über Fr. 10 000 ist die Zustimmung von zwei Personen erforderlich, wovon eine Person über die entsprechende Ausgabenkompetenz verfügen muss. Beruht die Ausgabe auf genehmigten Preislisten, Tarifen, Rahmenverträgen oder Ähnlichem, genügt die Zustimmung einer Person mit entsprechender Ausgabenkompetenz.
+4 Die Bewilligung von Ausgaben bis Fr. 100 000 kann automatisiert
+erfolgen, wenn die Zuverlässigkeit des Automatismus gewährleistet
+ist.
 
-Geschäftsfeld/Amt
+c. Budgetdeckung
 
-Tierschutzkommission
-Tierversuchskommission
-Schadenskommission
-Kommission HIV und andere sexuell übertragbare
-Krankheiten
-Kantonale Ethikkommission
-
-Veterinäramt
-Veterinäramt
-Veterinäramt
-Medizin
-
-2. Konsultativorgane der Gesundheitsdirektion
-
-Geschäftsfeld/Amt
-
-Prüfungskommission für Zahnprothetikerinnen
-und Zahnprothetiker
-Betriebliche Kommission der medizinisch-technischen
-und medizinisch-therapeutischen Berufe (BK MTTB)
-Pflegedienstkommission
-Kommission für die Koordination des Sanitätsdienstes
-in ausserordentlichen Lagen (KoSaL)
-Regionale Psychiatriekommission (RPK)
-– RPK Nord
-– RPK Zürich
-– RPK Horgen-Affoltern
-– RPK Zürcher Oberland
-
-Medizin
+§ 20. 1 Ausgaben dürfen nur getätigt werden, wenn sie durch das
+Budget gedeckt sind.
+2 Reicht das Budget einer Leistungsgruppe voraussichtlich nicht aus,
+ist der Direktionsvorsteherin oder dem Direktionsvorsteher frühzeitig
+Antrag für eine Kreditüberschreitung zu stellen oder der Bedarf für
+einen Nachtragskredit zu melden.
 
 10
 
-Generalsekretariat
-
-Medizin
-Medizin
-Medizin
-Medizin
-
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
 172.110.5
 
-Anhang 3: Kernauftrag der Geschäftsfelder und ihrer
-Untereinheiten (§ 8)9
-Verwaltungseinheit
+§ 21. 1 Die Kompetenz einer Person zur Freigabe einer Zahlung Zahlungsanweisung
+richtet sich nach ihrer Ausgabenkompetenz.
+2 Ist die Höhe einer Ausgabe in der Ausgabenbewilligung genau a. Anweisungskompetenz
+bestimmt oder genau bestimmbar, besteht die Kompetenz bis zu diesem Betrag.
+§ 22. 1 Die Anweisung zur Freigabe einer Zahlung erfolgt in der b. Form der
+Regel elektronisch. Sie kann durch Unterzeichnung des Rechnungs- Zahlungsbelegs oder in anderer Form erfolgen, welche die Klarheit und Nach- anweisung
+vollziehbarkeit der Anweisung sicherstellt.
+2 Bevor die berechtigte Person eine Zahlung freigibt, muss diese
+von einer anderen Person inhaltlich geprüft worden sein (materielle
+Prüfung).
+§ 23. Die Direktionsvorsteherin oder der Direktionsvorsteher legt Personalim Rahmen des Personalrechts fest, über welche Personalgeschäfte die geschäfte
+Direktion oder aber das Generalsekretariat und die Ämter entscheiden.
 
-Kernaufgaben
+3. Abschnitt: Zusammenarbeit
+A. Führungsgefässe
+§ 24. 1 Die Geschäftsleitung setzt sich aus der Direktionsvorste- Geschäftsherin oder dem Direktionsvorsteher, der Generalsekretärin oder dem leitung
+Generalsekretär und den Amtsleiterinnen und Amtsleitern zusammen.
+In erweiterter Form gehören ihr auch die Abteilungsleiterinnen und Abteilungsleiter des Generalsekretariats und die Leiterin oder der Leiter
+der Abteilung Kommunikation an.
+2 Die Geschäftsleitung erfüllt folgende Aufgaben:
+a. Unterstützung und Beratung der Direktionsvorsteherin oder des
+Direktionsvorstehers bei der Führung und Aufgabenerfüllung der
+Direktion,
+b. Erarbeitung strategischer Vorgaben für die Direktion, insbesondere
+Legislaturziele,
+c. Erarbeitung von Vorgaben für die Querschnittbereiche Personal,
+Digitalisierung, Controlling und Geschäftsverwaltung,
+e. Informationsaustausch zu Geschäften, die für die anderen Ämter,
+die Direktion oder den Kanton von Bedeutung sind,
+f. Berichterstattung über wichtige Projekte und Entwicklungen.
 
-1. Generalsekretariat11
-a. Politik und Aufsicht
-
-–
-
-–
-–
-–
-–
-–
-b. Personal
-
-–
-–
-–
-–
-
-c. Kommunikation
-
-HR-seitige Zuständigkeit für das GD-interne
-Personal
-Umsetzung gesamtkantonale HR-Strategie
-Einheitlicher Vollzug der personalrechtlichen
-Bestimmungen
-Personalrechtliche Beratung und Unterstützung der Ämter Personaladministration /
-Personalcontrolling / Case Management
-
-–
-
-Interne und externe Kommunikation
-
-–
-
-Unterstützung und Beratung im Bereich
-Kommunikation
-Konzeption und Betreuung des Intranetund Internetauftritts
-
-–
-
-1. 10. 20 - 110
-
-Beratung und Unterstützung der Direktionsvorsteherin / des Direktionsvorstehers in
-fachlicher, politischer und administrativer
-Hinsicht
-Allgemeine Aufsicht über verselbstständigte
-Anstalten
-Parlamentarische Geschäfte
-Geschäfte mit strategisch-politischer
-Bedeutung
-Ansprechpartner für die Ethikkommission
-und deren Geschäftsstelle
-Vernetzung
+1. 4. 22 - 116
 
 11
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-Verwaltungseinheit
+3 Die Sitzungen der Geschäftsleitung finden in der Regel monatlich
+statt.
+4 Es wird eine Traktandenliste und ein Kurzprotokoll erstellt und
+eine Pendenzenliste geführt.
+5 Ein- bis zweimal pro Jahr findet eine Klausur zu Grundsatzthemen
+und zur Strategieentwicklung statt.
 
-Kernaufgaben
+Amtsrapporte
 
-d. Recht
+§ 25. 1 Zur Wahrnehmung der Führungs- und Aufsichtsfunktion
+führt die Direktionsvorsteherin oder der Direktionsvorsteher mit den
+Amtsleiterinnen und Amtsleitern regelmässig Rapporte durch. An den
+Rapporten nehmen in der Regel auch die Generalsekretärin oder der
+Generalsekretär teil. Bei Bedarf können weitere Personen des Amts
+und des Generalsekretariats beigezogen werden.
+2 Gegenstände der Amtsrapporte sind:
+a. Berichterstattung über den Regelbetrieb,
+b. wichtige Projekte, Entwicklungen, Vorfälle und Personalangelegenheiten,
+c. Führungskennzahlen des Controllings, insbesondere Einhaltung des
+Budgets, Umsetzung der Legislaturziele und Personalcontrolling.
+3 Die Direktionsvorsteherin oder der Direktionsvorsteher erteilt
+Aufträge und legt die Ziele und Rahmenbedingungen zur eigenverantwortlichen Aufgabenerfüllung durch das Amt fest.
+4 Es wird eine Traktandenliste erstellt und eine Pendenzenliste geführt.
 
-–
-–
-–
-–
-–
-–
+B. Informationen
+Wege
+a. Dienstweg
 
-Rechtsetzung
-Rechtsberatung
-Vertretung der Direktion in Rechtsmittelverfahren
-Befreiung der Medizinalpersonen vom
-Berufsgeheimnis
-Prämienverbilligung (Recht)
-Befreiung vom OKP-Versicherungsobligatorium
-
-e. Rechtsmittel
-
-–
-
-Verwaltungsinterne Rechtspflege
-
-f.
-
-–
-
-Budget, Finanzplanung und Geschäftsbericht
-Prämienverbilligung (Finanzen)
-Projektmanagement und -controlling
-Eigentümercontrolling der Beteiligungen
-Rechnungswesen
-Rechnungswesen und Kodierrevision
-Informationsverwaltung
-Digitalisierung
-Digital Health
-
-Finanzen und Dienstleistungen
-
-–
-–
-–
-–
-–
-–
-–
-–
+§ 26. 1 Wichtige Informationen und Dokumente werden der organisatorischen Hierarchie folgend übermittelt.
+2 Bei besonderer Dringlichkeit ist die direkte Übermittlung an die
+Letztadressatin oder den Letztadressaten zulässig. Die übersprungenen
+Stufen werden zeitgleich mit Kopien bedient.
+3 Das Amt übermittelt wichtige Informationen und Dokumente, die
+für die Direktionsvorsteherin oder den Direktionsvorsteher bestimmt
+sind, in Kopie der Generalsekretärin oder dem Generalsekretär.
+4 Es übermittelt Dokumente, die von der Direktionsvorsteherin oder
+dem Direktionsvorsteher zu unterzeichnen sind, der Generalsekretärin
+oder dem Generalsekretär zwecks Prüfung und Weiterleitung an die
+Direktionsvorsteherin oder den Direktionsvorsteher.
 
 12
 
-Organisationsverordnung der Gesundheitsdirektion
-
-Verwaltungseinheit
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
 172.110.5
 
-Kernaufgaben
+5 Es übermittelt Informationen und Dokumente, die für die Planung
+von Sitzungen und Besprechungen erforderlich sind, der Direktionsassistentin oder dem Direktionsassistenten.
 
-2. Gesundheitsversorgung
-a. Versorgungsplanung
+§ 27. 1 Es verkehren direkt miteinander:
+b. horizontaler
+a. die Sachbearbeiterinnen und Sachbearbeiter des Generalsekreta- Austausch
+riats und der Ämter zwecks Vorbereitung oder Umsetzung von Entscheidungen,
+b. die Fachverantwortlichen des Generalsekretariats und der Ämter in
+den Querschnittbereichen Personal, Finanzen, Kommunikation,
+Zugang Dritter zu Informationen, Digital Management und Submissionswesen.
+2 Bei Geschäften von grosser Bedeutung nehmen sie Rücksprache
+mit den Vorgesetzten.
+§ 28. Die Generalsekretärin oder der Generalsekretär und die Inhalte
+Amtsleiterinnen und Amtsleiter informieren die Direktionsvorsteherin a. Planungen
+oder den Direktionsvorsteher frühzeitig insbesondere über folgende und Projekte
+Geschäfte:
+a. grundlegende Planungen und Zielfestlegungen,
+b. Projekte von besonderer politischer Bedeutung,
+c. Projekte mit erheblichem finanziellem oder personellem Aufwand
+oder mit entsprechenden Auswirkungen.
+§ 29. 1 Alle Mitarbeitenden der Direktion informieren ihre Vor- b. besondere
+gesetzte oder ihren Vorgesetzten umgehend über ausserordentliche Angelegenheiten
+Vorfälle in ihrem Aufgabenbereich, wenn diese
+a. von politischer Bedeutung oder grosser Tragweite sein können,
+b. einen dringenden Handlungs- oder Koordinationsbedarf auslösen
+können,
+c. die eigene Sicherheit oder die Sicherheit anderer Mitarbeitenden
+betreffen.
+d. private Angelegenheit betreffen, die sich wesentlich auf die Aufgabenerfüllung auswirken können.
+2 Sie nehmen vorgängig mit ihren Vorgesetzten Rücksprache, wenn
+in ihrem Aufgabenbereich Entscheidungen von politischer Bedeutung
+oder grosser Tragweite anstehen.
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Spitalplanung
-Ambulante Planung
-Leistungscontrolling
-Qualitätsentwicklung
-Qualitätscontrolling
-Versorgungsanalyse und -entwicklung
-Optimierung Schnitt- und Nahtstellen
-Weiterentwicklung Leistungsgruppen
-insbesondere SPLG
-Rettungswesen
-
-b. Datenanalyse
-
-–
-–
-–
-–
-–
-
-Datenerhebung und Datenmanagement
-Bedarfsprognosen
-Datenanalysen und Kostenvergleiche
-Berichterstattung und Publikationen
-SPLG-Grouper
-
-c.11 Finanzierung
-
-–
-–
-
-Kredite
-Abrechnung und Kontrolle Kantonsanteil der
-stationären IV- und KVG-Leistungen
-Eigentümerbeiträge
-Wirtschaftlichkeitsvergleiche
-Tarifwesen
-Festlegung Kantonsanteil (Art. 49 a KVG7)
-Prämienwesen KVG
-Langzeitpflege
-
-–
-–
-–
-–
-–
-–
-d.11 Subventionen und Darlehen –
-
-1. 10. 20 - 110
-
-Abrechnung von Subventionen und weiteren
-Staatsbeiträgen
+1. 4. 22 - 116
 
 13
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-Verwaltungseinheit
+3 Die Generalsekretärin oder der Generalsekretär und die Amtsleiterinnen und Amtsleiter nehmen mit der Direktionsvorsteherin oder
+dem Direktionsvorsteher Rücksprache:
+a. bei Angelegenheiten von grosser politischer Bedeutung oder mit
+sehr grosser Tragweite,
+b. vor geplanten Praxisänderungen.
 
-Kernaufgaben
+4. Abschnitt: Aussenkontakte und Medien
+Zuständigkeit
 
-3. Medizin
-a. Kantonsärztlicher Dienst
+§ 30. 1 Die Medien und die Öffentlichkeit werden informiert durch
+a. die Direktionsvorsteherin oder den Direktionsvorsteher,
+b. die Generalsekretärin oder den Generalsekretär,
+c. die Abteilung Kommunikation,
+d. die Kommunikationsstelle des VETA, ausgenommen bei Sachverhalten von grundsätzlicher Bedeutung oder grosser politischer Tragweite,
+e. die Amtsleiterinnen und Amtsleiter sowie weitere Mitarbeitende
+über fachliche Themen, jeweils in Absprache mit der Abteilung
+Kommunikation.
+2 Das Generalsekretariat und die Ämter informieren von sich aus
+über ihre fachlichen Tätigkeiten gemäss § 14 IDG, soweit sie nicht von
+besonderer politischer Bedeutung sind.
+3 Die Abteilung Kommunikation kann vom Generalsekretariat und
+von den Ämtern Informationen einfordern und dazu eine Frist ansetzen. Das Generalsekretariat und die Ämter können Personen bezeichnen, die in bestimmten Fachbereichen direkt mit der Abteilung Kommunikation verkehren können.
 
-–
-–
+Medienmitteilungen
+und -konferenzen
 
-Übertragbare Krankheiten inkl. Impfwesen
-Besondere und ausserordentliche Lagen
-
-b. Gesundheitsberufe
-und Bewilligungen
-
-–
-
-Bewilligungswesen Personen/
-Institutionen
-Aufsicht Medizinalpersonen
-Sicherung beruflicher Nachwuchs
-
-–
-–
-c. Prävention
-
-–
-
-Prävention und Gesundheitsförderung
-(delegiert an EBPI)
-
-d.10 Kantonszahnärztlicher
-Dienst
-
-–
-
-Bewilligungswesen Personen /
-Institutionen
-Aufsicht Medizinalpersonen
-Aufsicht Schulzahnpflege
-
-–
-–
+§ 31. 1 Medienmitteilungen und Einladungen zu Medienkonferenzen werden von der Abteilung Kommunikation erstellt. Die Inhalte
+dafür werden ihr vom Generalsekretariat oder von den Ämtern fristgerecht zur Verfügung gestellt. Die Abteilung Kommunikation leitet
+sie an die Kommunikationsabteilung des Regierungsrates zur zentralen Verbreitung weiter.
+2 Die Ämter informieren die Abteilung Kommunikation über geplante Aktivitäten, die eine Medienmitteilung erfordern können.
 
 14
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
 172.110.5
 
-Anhang 4: Kernauftrag der Ämter (§ 8)
-Amt
+§ 32. 1 Die Ämter und das Generalsekretariat behandeln Gesuche IDG-Gesuche
+um Informationszugang gemäss § 20 IDG in ihrem Aufgabenbereich.
+Die Ämter informieren das Generalsekretariat jährlich über die behandelten Gesuche.
+2 Betrifft ein Gesuch die Belange der gesamten Direktion oder von
+mehreren Ämtern, wird es vom Generalsekretariat in Zusammenarbeit
+mit den Ämtern behandelt.
+3 IDG-Gesuche von politischer Bedeutung werden in Absprache mit
+der Abteilung Kommunikation behandelt.
 
-Kernaufgaben
+5. Abschnitt: Schlussbestimmungen
+§ 33. Das Generalsekretariat und die Ämter erlassen die Regelun- Umsetzung
+gen gemäss § 14 bis 30. Juni 2022.
+§ 34. Bis zur Inkraftsetzung der Organisationsreglemente des Gene- Übergangsrecht
+ralsekretariats und der Ämter gelten die Ausgabenkompetenzen und
+Unterschriftenberechtigungen gemäss Anhang 5 der Organisationverordnung der Gesundheitsdirektion vom 27. Oktober 2011 und ihrer Konkretisierungen.
+§ 35. 1 Diese Verordnung tritt am 1. Januar 2022 in Kraft.
+Inkrafttreten
+2 Die Organisationsverordnung der Gesundheitsdirektion vom 27. Oktober 2011 wird aufgehoben.
 
-1. Kantonsapotheke
+1
 
-–
+OS 77, 63; Begründung siehe ABl 2022-01-07.
+LS 170.4.
+3 LS 172.11.
+4 LS 611.2.
+2
 
-–
-–
-–
-–
-2.11 Kantonale
-Heilmittelkontrolle
-
-–
-
-–
-
-–
-
-1. 10. 20 - 110
-
-Arzneimittelversorgung: Beschaffung,
-Lagerung und Verkauf/Abgabe
-von pharmazeutischen Produkten
-Arzneimittelherstellung
-(sterile und nichtsterile Arzneiformen)
-Klinische Studien
-Vorhalteleistungen (Notfallleistungen)
-Pharmazeutische Fachberatung und
-Wissensvermittlung
-Vollzug der Heilmittelgesetzgebung:
-Bewilligungserteilung für Herstellung,
-Abgabe und Versandhandel von Arzneimitteln sowie für Lagerung von Blut und
-Blutprodukten. Kontrolle der Arzneimittelherstellung, des Arzneimittelgrosshandels
-und der Heilmittelabgabe; Marktüberwachung von Heilmitteln
-Vollzug der Betäubungsmittelgesetzgebung:
-Bewilligungserteilung für Umgang mit
-Betäubungsmitteln, Betriebskontrollen,
-Abgabe amtlicher Formulare für Betäubungsmittelrezepte
-Vollzug der Medizinalberufegesetzgebung:
-Bewilligungserteilung an Apothekerinnen
-und Apotheker, Drogistinnen und Drogisten,
-Optometristinnen und Optometristen
-sowie deren Aufsicht
+1. 4. 22 - 116
 
 15
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-Amt
+Anhang 1: Gliederung der Ämter (§ 1 Abs. 2)
+A. Amt für Gesundheit
+Das Amt für Gesundheit (AFG) ist wie folgt gegliedert:
+1.
+2.
+3.
+4.
+5.
+6.
+7.
 
-Kernaufgaben
+Abteilung Versorgungsplanung (VP)
+Abteilung Kantonsärztlicher Dienst (KAD)
+Abteilungen Bewilligungen und Aufsicht (B&A)
+Abteilung Tarife und Rechnungskontrolle (T&R)
+Abteilung Datenanalyse (DA)
+Abteilung Recht (RA)
+Amtsstab
 
-3.11 Kantonales Labor
-
-–
-
-–
-
-–
-–
-4. Veterinäramt
-
-–
-
-–
-–
-
-–
-
-–
-–
+B. Kantonsapotheke
+Die Kantonsapotheke (KAZ) ist wie folgt gegliedert:
+1. Bereich Produktion und Qualität mit den Abteilungen
+a. Herstellung Steril (SS)
+b. Herstellung Nichtsteril (NS)
+c. Qualitätskontrolle (QK)
+d. Qualitätsmanagement/Validierungskoordination (QM)
+2. Bereich Pharmazeutische Dienste mit den Abteilungen
+a. Logistik (LS)
+b. Ofﬁzin (OZ)
+c. Klinikbetreuung (KZ)
+d. Kantonsspitalapotheke Winterthur (KAW)
+3. Support- und Stabsstellen
+a. Abteilung Finanzen und Controlling (FiCo)
+b. Abteilung IT (IT)
+c. Stabsstelle Personal
+d. Stabsstelle Sekretariat
+e. Supportstelle Facility Management (FM)
+f. Supportstelle Studienkoordination
 
 16
 
-Vollzug der Lebensmittelgesetzgebung:
-Chemische, mikrobiologische und physikalische Untersuchung von Lebensmitteln
-und Gebrauchsgegenständen, Betriebskontrollen in den der Lebensmittelgesetzgebung unterstellten Betrieben
-Vollzug der Chemikaliengesetzgebung:
-Sicherheit von Chemikalien durch Betriebsund Marktkontrollen
-Kontrolle des Badewassers in Oberflächengewässern
-Umsetzung der Werbebeschränkungen für
-Suchtmittel
-Prävention und Bekämpfung von Tierseuchen oder anderen übertragbaren
-Krankheiten
-Tierschutz und Wahrnehmung der Parteirechte in Strafverfahren
-Öffentliche Sicherheit bei der Haltung von
-Hunden und Information der Bevölkerung
-im Umgang mit Hunden
-Lebensmittelsicherheit bei der tierischen
-Primärproduktion sowie beim Schlachten
-und Zerlegen
-Heilmittel und Medizinalberufe, soweit sie
-Tiere und Tätigkeiten mit Tieren betreffen
-Findeltiermeldestelle
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
 172.110.5
 
-Organisationsverordnung der Gesundheitsdirektion
+C. Kantonale Heilmittelkontrolle
+Die Kantonale Heilmittelkontrolle (KHZ) ist wie folgt gegliedert:
+1. Abteilungen:
+a. lnspektorat A
+b. lnspektorat B
+c. Bewilligungen und Sekretariat
+d. Labor
+2. Support- und Stabsstellen:
+a. Qualitätsmanagement
+b. Personalwesen
+c. Rechnungswesen
+D. Kantonales Labor
+Das Kantonale Labor (KLZH) ist wie folgt gegliedert:
+1.
+2.
+3.
+4.
+5.
 
-Anhang 5: Ausgabenkompetenzen (§ 16)9
-1. Die Leitungen der Geschäftsfelder, der Abteilungen und der Ämter sowie die
-oder der Personalbeauftragte bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen im Rahmen des Budgets über folgende Ausgabenkompetenzen (gestützt auf § 39 der Finanzcontrollingverordnung, FCV5):11
-Art der Ausgabe
+Bereich Bioanalytik
+Bereich Chemische Analytik
+Bereich Spurenanalytik
+Bereich Inspektorate
+Bereich Dienste
 
-Betrag
+E. Veterinäramt
+Das Veterinäramt (VETA) ist wie folgt gegliedert:
+1.
+2.
+3.
+4.
 
-a. neue oder gebundene einmalig
+Abteilung Tierschutz (A-Tsch)
+Abteilung Tiergesundheit und Lebensmittelsicherheit (A-TGLM)
+Abteilungen Kundenservice (KS)
+Abteilung Amtsstab (AmtS)
 
-bis Fr. 250 000
-
-b. neue oder gebundene wiederkehrende Ausgaben
-
-bis Fr. 50 000 pro Jahr
-
-c. gebundene wiederkehrende Ausgaben, sofern sie
-zulasten eines der in Anhang 1 FCV5 aufgeführten
-Konten des kantonalen Kontenplans zu verbuchen
-sind
-
-unbegrenzt
-
-d. gebundene einmalige oder wiederkehrende Ausgaben, sofern sie aufgrund einer der in Anhang 2
-FCV5 aufgeführten Bestimmungen bewilligt werden
-
-unbegrenzt
-
-e. . . .12
-
-2. Die Leiterin oder der Leiter des Geschäftsfeldes Gesundheitsversorgung bzw.
-bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen im
-Rahmen des Budgets über folgende Ausgabenkompetenz:
-Art der Ausgabe
-
-Betrag
-
-Neue oder gebundene einmalige Ausgaben für
-lnvestitionsvorhaben sowie für Investitionsbeiträge
-an staatsbeitragsberechtigte Betriebe zulasten der
-Investitionsrechnung der Leistungsgruppen Nrn. 6300
-und 6400
-
-bis Fr. 1 000 000
-
-1. 10. 20 - 110
+1. 4. 22 - 116
 
 17
+
+172.110.5
+
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
+
+Anhang 2: Zuständigkeitsbereiche der Ämter (§ 12)
+Amt
+
+Zuständigkeitsbereich
+
+1. Amt für Gesundheit
+
+a. Versorgungsplanung: Planung und Controlling
+der stationären und ambulanten Gesundheitsversorgung in der Akutsomatik, Psychiatrie
+und Rehabilitation (einschliesslich Deﬁnition
+der Leistungsgruppen, Versorgungsanalysen,
+Leistungscontrolling, Qualitätsentwicklung
+und -controlling); Versorgungsanalysen sowie Berechnung der Normdeﬁzite und Kennzahlen im Langzeitbereich; Optimierung Rettungswesen; Prüfung von Subventionsanträgen gemäss § 11 SPFG; Durchführung von Kodierrevisionen
+b. Kantonsärztlicher Dienst: übertragbare Krankheiten einschliesslich Impfwesen und Epidemien; Gesundheitsversorgung in besonderen und ausserordentliche Lagen und im
+Bereich Bevölkerungsschutz; Prävention und
+Gesundheitsförderung; Mitwirkung bei Aufsicht über Ärztinnen und Ärzte, Spezialbewilligungen insbesondere in den Bereichen
+Fortpﬂanzungsmedizin, Betäubungsmittel
+und Schwangerschaftsabbruch
+c. Bewilligungen und Aufsicht: Gesundheitspolizeiliche Bewilligungen sowie Zulassungen
+nach KVG für Institutionen des Gesundheitswesens und für Medizinal- und Gesundheitsfachpersonen unter Vorbehalt der Zuständigkeit der Kantonalen Heilmittelkontrolle und
+des Veterinäramts; (Ober-)Aufsicht über diese
+Institutionen und Personen einschliesslich
+Schulzahnpﬂege
+d. Tarife und Rechnungskontrolle: Tarife nach
+KVG; Mitwirkung am Prämiengenehmigungsprozess nach KVG; Wirtschaftlichkeitsvergleiche; Kontraktmanagement mit Leistungserbringern; Abrechnung und Kontrolle des Kantonsanteils für stationäre Leistungen
+
+18
+
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
+
+Amt
+
+172.110.5
+
+Zuständigkeitsbereich
+e. Datenanalyse: Datenerhebung und Datenmanagement; Bedarfsprognosen; Kostenvergleiche; SPLG-Grouper
+f.
+
+Recht: juristische Unterstützung der Amtsleitung und Abteilungen; Rechtsetzung bei
+weniger komplexen Rechtsetzungsvorhaben;
+Führung förmlicher Aufsichts- und Beschwerdeverfahren gegenüber Medizinal- und Gesundheitsfachpersonen sowie Institutionen
+des Gesundheitswesens; Befreiung von der
+beruﬂichen Schweigepﬂicht nach Art. 321
+StGB bei allen Medizinal- und Gesundheitsfachpersonen
+
+g. Amtsstab: administrative Unterstützung des
+Amts und der Amtscheﬁn oder des Amtschefs
+2. Kantonsapotheke
+
+a. Beschaffung, Lagerung, Verkauf/Abgabe und
+Ver trieb von Heilmitteln an Institutionen und
+Private
+b. Herstellung von Arzneimitteln
+c. Vorhalteleistungen für Epidemien und andere
+aussergewöhnliche Ereignisse
+d. Pharmazeutische Fachberatung und Wissensvermittlung
+
+3. Kantonale Heilmittelkontrolle
+
+a. Vollzug der Heilmittelgesetzgebung: Bewilligungserteilung für Herstellung, Abgabe und
+Versandhandel von Arzneimitteln sowie für
+Lagerung von Blut und Blutprodukten; Kontrolle der Arzneimittelherstellung, des Arzneimittelgrosshandels und der Heilmittelabgabe;
+Marktüberwachung von Heilmit teln
+b. Vollzug der Betäubungsmittelgesetzgebung:
+Bewilligungserteilung für Umgang mit Betäubungsmitteln, Betriebskontrollen, Abgabe amtlicher Formulare für Betäubungsmittelrezepte
+
+1. 4. 22 - 116
+
+19
+
+172.110.5
+
+Organisationsverordnung der Gesundheitsdirektion (OV GD)
+
+Amt
+
+Zuständigkeitsbereich
+c. Vollzug der Medizinalberufegesetzgebung: Bewilligungserteilung an Apothekerinnen und
+Apotheker, Drogistinnen und Drogisten, Optometristinnen und Optometristen sowie deren
+Aufsicht
+
+4. Kantonales Labor
+
+a. Vollzug der Lebensmittelgesetzgebung: chemische, mikrobiologische und physikalische
+Untersuchung von Lebensmitteln und Gebrauchsgegenständen; Betriebskontrollen in
+den der Lebensmit telgesetzgebung unterstellten Betrieben
+b. Koordination des kantonalen Vollzugs und Vollzug von Teilen der Chemikaliengesetzgebung:
+Sicherheit vor Chemikalien durch Betriebsund Marktkontrollen
+c. Kontrolle des Badewassers in Oberﬂächengewässern
+d. Vollzug der rechtlichen Werbebeschränkungen
+für Suchtmittel
+e. Kontrolle der Solarien nach NISSG
+
+5. Veterinäramt
+
+a. Prävention und Bekämpfung von Tierseuchen
+und anderen übertragbaren Krankheiten
+b. Tierschutz und Wahrnehmung der Parteirechte
+in Strafverfahren
+c. öffentliche Sicherheit bei der Haltung von
+Hunden und Information der Bevölkerung im
+Umgang mit Hunden
+d. Lebensmittelsicherheit bei der tierischen Primärproduktion sowie beim Schlachten und
+Zerlegen
+e. Heilmittel und Medizinalberufe, soweit sie
+Tiere und Tätigkeiten mit Tieren betreffen
+f.
+
+20
+
+Findeltiermeldestelle
