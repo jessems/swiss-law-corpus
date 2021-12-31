@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt"
 lang: "fr"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.1/versions/5418/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.1/versions/7208/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4954"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la législation fédérale sur la navigation intérieure
 
 (LALNI)
 
-du 07.02.1991 (version entrée en vigueur le 01.05.2016)
+du 07.02.1991 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -157,7 +157,7 @@ Décrète:
 
 ###### Art. 15 Poursuite et jugement
 
-<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice.
+<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 
 ###### Art. 16 Mesures probatoires
 
@@ -197,6 +197,7 @@ BL/AGS 1991 f 57 / d 57
 | 31.05.2010 | Art. 15 | modifié | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 16 | modifié | 01.01.2011 | 2010_066 |
 | 12.09.2016 | Art. 4 | modifié | 01.05.2016 | 2016_111 |
+| 06.10.2021 | Art. 15 al. 1 | modifié | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -211,8 +212,9 @@ BL/AGS 1991 f 57 / d 57
 | Art. 14 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 15 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 15 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 15 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 16 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 16 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1992 (ACE 28.05.1991).
