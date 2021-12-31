@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207883/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation et les tâches de la Direction de la santé, des affaires
 sociales et de l’intégration (Ordonnance d’organisation DSSI, OO DSSI)
-du 30.06.2021 (état au 01.08.2021)
+du 30.06.2021 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre b
@@ -28,8 +28,7 @@ arrête:
 l’intégration
 Art. 1
 1
-La Direction de la santé, des affaires sociales et de l’intégration (DSSI) remplit
-les tâches qui lui sont attribuées dans les domaines suivants:
+La Direction de la santé, des affaires sociales et de l’intégration (DSSI) remplit les tâches qui lui sont attribuées dans les domaines suivants:
 a
 b
 c
@@ -105,7 +104,7 @@ b
 c
 d
 e
-f
+f*
 g
 h
 1)
@@ -115,7 +114,7 @@ Comités des institutions pédagogiques et socio-pédagogiques de la Direction d
 Commission cantonale pour le service médical scolaire,
 Commission cantonale de promotion de la santé et de lutte contre les dépendances,
 Commission pour la politique sociale, la politique de couverture du minimum vital et la politique de la famille,
-Commission des soins hospitaliers,
+Commission de la santé,
 Commission cantonale pour l’intégration de la population étrangère,
 Comité consultatif sur les innovations médicales,
 RSB 811.05
@@ -429,8 +428,7 @@ d
 de l’aide sociale en matière d’asile,
 e
 du handicap,
-f
-des mesures de pédagogie spécialisée, à l’exclusion des mesures pédagogiques particulières à l’école obligatoire,
+f * des mesures pédago-thérapeutiques préscolaires et postscolaires,
 g
 de l’aide en cas d’addiction.
 2
@@ -735,9 +733,13 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 30.06.2021
+17.11.2021
+24.11.2021
 
 Entrée en vigueur
 01.08.2021
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -746,10 +748,16 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 4 al. 1, f
+Art. 10 al. 1, f
 
 première version
+modifié
+modifié
 
 21-057
+21-107
+21-123
 
 15
 
@@ -761,19 +769,29 @@ Elément
 Décision
 
 Texte législatif
+Art. 4 al. 1, f
+Art. 10 al. 1, f
 
 30.06.2021
+17.11.2021
+24.11.2021
 
 Entrée en vigueur
 01.08.2021
+01.01.2022
+01.01.2022
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
 
 21-057
+21-107
+21-123
 
 1
 Annexe 1 à l’article 2
