@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione (OIT)"
 short: "OIT"
 lang: "it"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20210716/it/xml/fedlex-data-admin-ch-eli-cc-2016-24-20210716-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-24-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti di telecomunicazione
 
 (OIT)
 
-del 25 novembre 2015 (Stato 16 luglio 2021)
+del 25 novembre 2015 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -494,11 +494,11 @@ In caso di modifiche sostanziali delle norme o prescrizioni tecniche applicabili
 
 <sup>2</sup> A tale fine l’UFCOM procede a controlli a campione. Effettua un controllo qualora vi sia motivo di supporre che un impianto di telecomunicazione non è conforme alle disposizioni della presente ordinanza e alle prescrizioni dell’UFCOM. È inoltre autorizzato a controllare impianti di radiocomunicazione nell’ambito dell’esame di una domanda di concessione.
 
-<sup>3</sup> L’UFCOM può esigere che l’Amministrazione federale delle dogane (AFD) gli fornisca, per un periodo determinato, informazioni sull’importazione di impianti di telecomunicazione.
+<sup>3</sup> L’UFCOM può esigere che l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^48] gli fornisca, per un periodo determinato, informazioni sull’importazione di impianti di telecomunicazione.
 
-<sup>4</sup> Se, nel quadro delle sue attività ordinarie, l’AFD scopre impianti di telecomunicazione per i quali sospetta, in base a una lista di controllo fornita dall’UFCOM, la non conformità alla presente ordinanza, ne preleva un campione e lo trasmette senza indugio all’UFCOM.
+<sup>4</sup> Se, nel quadro delle sue attività ordinarie, l’UDSC scopre impianti di telecomunicazione per i quali sospetta, in base a una lista di controllo fornita dall’UFCOM, la non conformità alla presente ordinanza, ne preleva un campione e lo trasmette senza indugio all’UFCOM.
 
-<sup>5</sup> Per quanto attiene agli impianti di telecomunicazione militari, rimane salva l’ordinanza del 2 maggio 1990[^48] concernente la protezione delle opere militari.
+<sup>5</sup> Per quanto attiene agli impianti di telecomunicazione militari, rimane salva l’ordinanza del 2 maggio 1990[^49] concernente la protezione delle opere militari.
 
 ###### Art. 37 Competenze
 
@@ -535,7 +535,7 @@ L’UFCOM fa esaminare un impianto di telecomunicazione da un laboratorio ai sen
 
 <sup>4</sup>
 
-Quando informa la popolazione conformemente all’articolo 33 capoverso 4 LTC, l’UFCOM pubblica o rende accessibile mediante procedura di richiamo in particolare le informazioni seguenti:[^49]
+Quando informa la popolazione conformemente all’articolo 33 capoverso 4 LTC, l’UFCOM pubblica o rende accessibile mediante procedura di richiamo in particolare le informazioni seguenti:[^50]
 
 - a. le misure adottate;
 - b. l’utilizzo cui l’impianto di telecomunicazione è destinato;
@@ -559,11 +559,11 @@ Quando informa la popolazione conformemente all’articolo 33 capoverso 4 LTC, l
 
 ###### Art. 42 Abrogazione di un altro atto
 
-L’ordinanza del 14 giugno 2002[^50] sugli impianti di telecomunicazione è abrogata.
+L’ordinanza del 14 giugno 2002[^51] sugli impianti di telecomunicazione è abrogata.
 
 ###### Art. 43 Modifica di altri atti
 
-<sup>1</sup> e <sup>2</sup> ...[^51]
+<sup>1</sup> e <sup>2</sup> ...[^52]
 
 ###### Art. 44 Disposizioni transitorie
 
@@ -573,11 +573,11 @@ L’ordinanza del 14 giugno 2002[^50] sugli impianti di telecomunicazione è abr
 
 Possono ancora essere immessi in commercio fino al 12 giugno 2017 gli impianti di radiocomunicazione non conformi alla presente ordinanza ma:
 
-- a. conformi all’ordinanza del 14 giugno 2002[^52] sugli impianti di telecomunicazione; o
+- a. conformi all’ordinanza del 14 giugno 2002[^53] sugli impianti di telecomunicazione; o
 - b.
   che erano esentati da una valutazione della conformità e dall’apposizione del contrassegno ai sensi dell’articolo 16 lett. g<sup>bis</sup>–h<sup>bis</sup> dell’ordinanza del 14 giugno 2002 sugli impianti di telecomunicazione e che:
-  - 1. erano conformi all’ordinanza del 9 aprile 1997[^53] sui prodotti elettrici a bassa tensione e all’ordinanza del 18 novembre 2009[^54] sulla compatibilità elettromagnetica, o
-  - 2. sono conformi all’ordinanza del 25 novembre 2015[^55] sui prodotti elettrici a bassa tensione e all’ordinanza del 25 novembre 2015[^56] sulla compatibilità elettromagnetica.
+  - 1. erano conformi all’ordinanza del 9 aprile 1997[^54] sui prodotti elettrici a bassa tensione e all’ordinanza del 18 novembre 2009[^55] sulla compatibilità elettromagnetica, o
+  - 2. sono conformi all’ordinanza del 25 novembre 2015[^56] sui prodotti elettrici a bassa tensione e all’ordinanza del 25 novembre 2015[^57] sulla compatibilità elettromagnetica.
 
 ###### Art. 45 Entrata in vigore
 
@@ -599,7 +599,7 @@ Allegato 1
 
 - 1.2 In caso di riduzione o di ingrandimento del marchio di conformità, devono essere mantenute le sue proporzioni.
 - **2.** **Marchio di conformità estero**
-- 2.1 È ammesso il marchio di conformità definito nell’allegato II del regolamento (CE) n. 765/2008<sup>[^57]</sup>. L’illustrazione ha carattere informativo.
+- 2.1 È ammesso il marchio di conformità definito nell’allegato II del regolamento (CE) n. 765/2008<sup>[^58]</sup>. L’illustrazione ha carattere informativo.
 
 [Bild]
 
@@ -703,7 +703,7 @@ Allegato 4
   - f. della documentazione in materia di qualità, quale i rapporti d’ispezione, i dati sulle prove, le tarature, i rapporti sulle qualifiche del personale ecc.;
   - g. dei mezzi di controllo che permettano di verificare che gli obiettivi in materia di qualità di progettazione e del prodotto siano soddisfatti e che il sistema di qualità funzioni correttamente.
 - 3.3 L’organismo di valutazione della conformità valuta il sistema di qualità per determinare se soddisfa i requisiti di cui al numero 3.2.
-- Esso presume la conformità a tali requisiti per gli elementi dei sistemi di qualità che sono conformi alle relative specificazioni della norma applicabile designata dalla SECO (allegato 2 OAccD[^58]).
+- Esso presume la conformità a tali requisiti per gli elementi dei sistemi di qualità che sono conformi alle relative specificazioni della norma applicabile designata dalla SECO (allegato 2 OAccD[^59]).
 - Il gruppo d’ispettori deve avere esperienza dei sistemi di gestione della qualità, conoscere i requisiti applicabili della presente ordinanza e contare almeno un membro con esperienza nella valutazione del settore e nella tecnologia degli impianti di radiocomunicazione oggetto della valutazione. L’ispezione deve comprendere una visita di valutazione agli impianti del fabbricante. Gli ispettori esaminano la documentazione tecnica di cui al numero 3.1 b per controllare la capacità del fabbricante a soddisfare i requisiti della presente ordinanza che lo riguardano e a effettuare le prove necessarie per garantire la conformità degli impianti di radiocomunicazione a tali requisiti.
 - La decisione viene notificata al fabbricante o al suo mandatario.
 - La notifica contiene le conclusioni dell’ispezione e la decisione di valutazione motivata.
@@ -762,7 +762,7 @@ Allegato 5
   - [tab] (luogo e data del rilascio):
   - [tab] (nome, funzione) (firma):
 
-<sup>2</sup> La dichiarazione di conformità per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VI della direttiva 2014/53/UE<sup>[^59]</sup>.
+<sup>2</sup> La dichiarazione di conformità per un impianto di radiocomunicazione recante il marchio di conformità estero secondo l’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VI della direttiva 2014/53/UE<sup>[^60]</sup>.
 
 Allegato 6
 
@@ -775,7 +775,7 @@ Allegato 6
 - – Il richiedente, [nome del fabbricante], dichiara che l’impianto di radiocomunicazione del tipo [descrizione del tipo] è conforme all’ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione.
 - – Il testo completo della dichiarazione di conformità è disponibile all’indirizzo Internet seguente: [indirizzo esatto]
 
-<sup>2</sup> La dichiarazione di conformità abbreviata per un impianto di radiocomunicazione recante il marchio di conformità estero conformemente all’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VII della direttiva 2014/53/UE<sup>[^60]</sup>.
+<sup>2</sup> La dichiarazione di conformità abbreviata per un impianto di radiocomunicazione recante il marchio di conformità estero conformemente all’allegato 1 numero 2 deve essere redatta in base al modello di cui all’allegato VII della direttiva 2014/53/UE<sup>[^61]</sup>.
 
 [^1]: RS 784.10
 [^2]: RS 946.51
@@ -824,16 +824,17 @@ Allegato 6
 [^45]: RS 734.5
 [^46]: RS 734.5
 [^47]: RS 734.26
-[^48]: RS 510.518.1
-[^49]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
-[^50]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
-[^51]: Le mod. possono essere consultate alla RU 2016 179.
-[^52]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
-[^53]: [RU 1997 1016, 2000 734art. 19 n. 2762 n. I 3, 2007 4477 n. IV 23, 2009 6243 all. 3 n. II 4, 2010 2583 all. 4 n. II 12749 n. I 1, 2013 3509 all. n. 2. RU 2016 105 art. 29]
-[^54]: [RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
-[^55]: RS 734.26
-[^56]: RS 734.5
-[^57]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, versione della GU L 218, del 13.08.2008, pag. 30.
-[^58]: RS 946.512
-[^59]: Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica e che abroga la direttiva 1999/5/CE, GU L 153 del 22.05.2014, pag. 62.
-[^60]: Cfr. nota a piè di pagina relativa all’all. 5 cpv. 2.
+[^48]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^49]: RS 510.518.1
+[^50]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6213).
+[^51]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
+[^52]: Le mod. possono essere consultate alla RU 2016 179.
+[^53]: [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
+[^54]: [RU 1997 1016, 2000 734art. 19 n. 2762 n. I 3, 2007 4477 n. IV 23, 2009 6243 all. 3 n. II 4, 2010 2583 all. 4 n. II 12749 n. I 1, 2013 3509 all. n. 2. RU 2016 105 art. 29]
+[^55]: [RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
+[^56]: RS 734.26
+[^57]: RS 734.5
+[^58]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, versione della GU L 218, del 13.08.2008, pag. 30.
+[^59]: RS 946.512
+[^60]: Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica e che abroga la direttiva 1999/5/CE, GU L 153 del 22.05.2014, pag. 62.
+[^61]: Cfr. nota a piè di pagina relativa all’all. 5 cpv. 2.
