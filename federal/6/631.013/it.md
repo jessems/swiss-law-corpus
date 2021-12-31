@@ -5,28 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Ordinanza dell’UDSC del 4 aprile 2007 sulle dogane (OD-UDSC)"
 short: "OD-UDSC"
 lang: "it"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20181201/it/xml/fedlex-data-admin-ch-eli-cc-2007-253-20181201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-253-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
 631.013
 
-Ordinanza dell’AFD<br>sulle dogane
+Ordinanza dell’UDSC<br>sulle dogane
 
-(OD-AFD)
+(OD-UDSC)
 
-del 4 aprile 2007 (Stato 1° dicembre 2018)
+del 4 aprile 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
-L’Amministrazione federale delle dogane (AFD),
+L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^1],
 
-visti gli articoli 24 capoverso 4, 25 capoverso 3, 28 capoverso 2, 29 capoverso 1,<br>33 capoverso 2, 40 capoversi 1 e 3, 56 capoverso 1, 66 capoverso 1, 71, 73 <br>capoverso 3 e 100 capoverso 2 della legge del 18 marzo 2005[^1] sulle dogane (LD);<br>in esecuzione dell’ordinanza del 1° novembre 2006[^2] sulle dogane (OD),
+visti gli articoli 24 capoverso 4, 25 capoverso 3, 28 capoverso 2, 29 capoverso 1,<br>33 capoverso 2, 40 capoversi 1 e 3, 56 capoverso 1, 66 capoverso 1, 71, 73 <br>capoverso 3 e 100 capoverso 2 della legge del 18 marzo 2005[^2] sulle dogane (LD);<br>in esecuzione dell’ordinanza del 1° novembre 2006[^3] sulle dogane (OD),
 
 ordina:
 
 # Titolo 1: Obbligo doganale
 
-###### Art. 1[^3] Materiale bellico e materiale della protezione civile (art. 8 cpv. 2 lett. m LD; art. 29 OD)
+###### Art. 1[^4] Materiale bellico e materiale della protezione civile (art. 8 cpv. 2 lett. m LD; art. 29 OD)
 
 Sono considerate materiale bellico della Confederazione e materiale della protezione civile della Confederazione e dei Cantoni le merci destinate alla difesa nazionale, alla protezione della popolazione in caso di catastrofi, situazioni d’emergenza e conflitti armati nonché alla relativa formazione, nella misura in cui tali merci:
 
@@ -46,7 +46,7 @@ Le spese per la distruzione di merci nel territorio doganale sono assunte dal ri
 
 <sup>1</sup> La dichiarazione sommaria deve essere presentata in forma cartacea o elettronica. Fanno eccezione le merci del traffico turistico.
 
-<sup>2</sup> ...[^4]
+<sup>2</sup> ...[^5]
 
 ###### Art. 4 Termine per la dichiarazione doganale (art. 25 cpv. 1 LD)
 
@@ -61,7 +61,7 @@ Le spese per la distruzione di merci nel territorio doganale sono assunte dal ri
 La persona soggetta all’obbligo di dichiarazione può dichiarare le merci presso l’ufficio doganale:
 
 - a. in caso di introduzione della merce nel territorio doganale: al più presto il giorno lavorativo precedente;
-- b. in caso di asportazione della merce dal territorio doganale: al più presto quattro giorni lavorativi prima.[^5]
+- b. in caso di asportazione della merce dal territorio doganale: al più presto quattro giorni lavorativi prima.[^6]
 
 <sup>2</sup> Le merci che possono essere importate o esportate solo in quantità limitate (contingenti doganali) possono essere dichiarate al più presto il giorno in cui sono presentate in dogana. L’ufficio doganale può prevedere ulteriori restrizioni al fine di garantire il rispetto della legislazione doganale e dei disposti federali di natura non doganale.
 
@@ -69,7 +69,7 @@ La persona soggetta all’obbligo di dichiarazione può dichiarare le merci pres
 
 ## Capitolo 2: Forma della dichiarazione doganale
 
-### Sezione 1:[^6] Disposizioni generali
+### Sezione 1:[^7] Disposizioni generali
 
 ###### Art. 6 Principio (art. 28 cpv. 2 LD)
 
@@ -81,13 +81,13 @@ La dichiarazione doganale elettronica è effettuata:
 
 - a. nel sistema «e-dec» o «NCTS» (sezione 2);
 - b. nell’applicazione Internet «e-dec web» (sezione 3); oppure
-- c.[^7] mediante un terminale di dichiarazione (sezione 3*a*).
+- c.[^8] mediante un terminale di dichiarazione (sezione 3*a*).
 
-###### Art. 6a[^8] Dichiarazione di merci destinate all’esportazione e immagazzinate in depositi doganali aperti o depositi franchi doganali (art. 28 cpv. 2 LD)
+###### Art. 6a[^9] Dichiarazione di merci destinate all’esportazione e immagazzinate in depositi doganali aperti o depositi franchi doganali (art. 28 cpv. 2 LD)
 
 Le merci imposte all’esportazione e successivamente immagazzinate in un deposito doganale aperto o in deposito franco doganale non possono essere dichiarate all’esportazione nel sistema «NCTS».
 
-###### Art. 6b[^9] Dichiarazione sommaria di entrata e di uscita ai fini della sicurezza (art. 112t OD) [^10]
+###### Art. 6b[^10] Dichiarazione sommaria di entrata e di uscita ai fini della sicurezza (art. 112t OD) [^11]
 
 La dichiarazione sommaria di entrata e di uscita ai fini della sicurezza è effettuata in forma elettronica secondo gli articoli 7–9 e 11–17*a*.
 
@@ -95,9 +95,9 @@ La dichiarazione sommaria di entrata e di uscita ai fini della sicurezza è effe
 
 La dichiarazione doganale deve essere redatta in una lingua ufficiale della Confederazione.
 
-### Sezione 2:[^11] Dichiarazione doganale elettronica nei sistemi «e-dec» e «NCTS»[^12]
+### Sezione 2:[^12] Dichiarazione doganale elettronica nei sistemi «e-dec» e «NCTS»[^13]
 
-###### Art. 8[^13] Autorizzazione a utilizzare i sistemi «e-dec» e «NCTS» (art. 28 cpv. 2 LD)
+###### Art. 8[^14] Autorizzazione a utilizzare i sistemi «e-dec» e «NCTS» (art. 28 cpv. 2 LD)
 
 <sup>1</sup>
 
@@ -113,36 +113,36 @@ La Direzione generale delle dogane (DGD) autorizza la persona soggetta all’obb
 La DGD può autorizzare la persona soggetta all’obbligo di dichiarazione con sede o domicilio all’estero nei pressi del confine a utilizzare il sistema «e-dec» per la dichiarazione doganale all’importazione se tale persona soddisfa le condizioni di cui al capoverso 1 lettere b–d e:
 
 - a. dispone di un recapito nel territorio doganale; e
-- b. provvede affinché l’AFD possa accedere, dal territorio doganale, ai dati e documenti da conservare conformemente agli articoli 94–98 OD.
+- b. provvede affinché l’UDSC possa accedere, dal territorio doganale, ai dati e documenti da conservare conformemente agli articoli 94–98 OD.
 
 <sup>3</sup>
 
 La DGD può autorizzare la persona soggetta all’obbligo di dichiarazione con sede o domicilio nel territorio doganale estero a utilizzare i sistemi «e-dec» e «NCTS Esportazione» per la dichiarazione doganale all’esportazione se tale persona soddisfa le condizioni di cui al capoverso 1 lettere b e d e:
 
 - a. dispone di uffici nell’area di un ufficio a controlli nazionali abbinati; e
-- b. provvede affinché l’AFD possa accedere, dal territorio doganale, ai dati e documenti da conservare conformemente agli articoli 94–98 OD.
+- b. provvede affinché l’UDSC possa accedere, dal territorio doganale, ai dati e documenti da conservare conformemente agli articoli 94–98 OD.
 
-<sup>4</sup> Se la DGD autorizza la persona soggetta all’obbligo di dichiarazione a effettuare la dichiarazione doganale elettronica nel sistema «e-dec», nel sistema «NCTS» o in entrambi i sistemi, tale persona deve dichiarare in questi sistemi le merci presentate in dogana e dichiarate sommariamente. Altre forme di dichiarazione sono ammesse solamente se l’AFD non può offrire la possibilità della dichiarazione doganale in questi sistemi.
+<sup>4</sup> Se la DGD autorizza la persona soggetta all’obbligo di dichiarazione a effettuare la dichiarazione doganale elettronica nel sistema «e-dec», nel sistema «NCTS» o in entrambi i sistemi, tale persona deve dichiarare in questi sistemi le merci presentate in dogana e dichiarate sommariamente. Altre forme di dichiarazione sono ammesse solamente se l’UDSC non può offrire la possibilità della dichiarazione doganale in questi sistemi.
 
 <sup>5</sup> Il capoverso 1 lettera a non è applicabile per le dichiarazioni doganali in transito.
 
-<sup>6</sup> Al più tardi dieci giorni dopo aver ricevuto la documentazione completa, la DGD decide se autorizzare la richiesta e, se del caso, attribuisce alla persona soggetta all’obbligo di dichiarazione un numero della ditta.[^14]
+<sup>6</sup> Al più tardi dieci giorni dopo aver ricevuto la documentazione completa, la DGD decide se autorizzare la richiesta e, se del caso, attribuisce alla persona soggetta all’obbligo di dichiarazione un numero della ditta.[^15]
 
-###### Art. 9[^15] Revoca dell’autorizzazione (art. 28 cpv. 2 LD)
+###### Art. 9[^16] Revoca dell’autorizzazione (art. 28 cpv. 2 LD)
 
-L’AFD revoca l’autorizzazione a utilizzare il sistema «e-dec», il sistema «NCTS» o entrambi i sistemi se la persona: [^16]
+L’UDSC revoca l’autorizzazione a utilizzare il sistema «e-dec», il sistema «NCTS» o entrambi i sistemi se la persona: [^17]
 
 - a. non soddisfa più le condizioni per l’autorizzazione;
 - b. non adempie alle esigenze e alle condizioni connesse con l’autorizzazione; oppure
-- c.[^17] commette una grave infrazione o ripetute infrazioni contro il diritto federale, sempre che la relativa esecuzione competa all’AFD.
+- c.[^18] commette una grave infrazione o ripetute infrazioni contro il diritto federale, sempre che la relativa esecuzione competa all’UDSC.
 
-###### Art. 10[^18] Notifica di persone che allestiscono dichiarazioni doganali (art. 28 cpv. 2 e 109 cpv. 1 LD)
+###### Art. 10[^19] Notifica di persone che allestiscono dichiarazioni doganali (art. 28 cpv. 2 e 109 cpv. 1 LD)
 
 <sup>1</sup> La persona soggetta all’obbligo di dichiarazione deve notificare alla DGD i collaboratori che sono autorizzati ad allestire dichiarazioni doganali nei sistemi «e-dec» e «NCTS» nonché i numeri personali loro attribuiti.
 
 <sup>2</sup> Essa deve notificare immediatamente alla DGD eventuali cambiamenti.
 
-###### Art. 11[^19] Identificazione delle persone che allestiscono dichiarazioni doganali (art. 28 cpv. 2 LD)
+###### Art. 11[^20] Identificazione delle persone che allestiscono dichiarazioni doganali (art. 28 cpv. 2 LD)
 
 Le persone che allestiscono dichiarazioni doganali nei sistemi «e-dec» e «NCTS» devono indicare nella dichiarazione doganale il numero della ditta e il numero personale attribuiti.
 
@@ -150,54 +150,54 @@ Le persone che allestiscono dichiarazioni doganali nei sistemi «e-dec» e «NCT
 
 <sup>1</sup> La DGD comunica alla persona soggetta all’obbligo di dichiarazione l’indirizzo elettronico al quale trasmettere i dati.
 
-<sup>2</sup> Essa fornisce le indicazioni tecniche necessarie per garantire che i dati siano trasmessi in modo sicuro ai sistemi «e-dec» e «NCTS».[^20]
+<sup>2</sup> Essa fornisce le indicazioni tecniche necessarie per garantire che i dati siano trasmessi in modo sicuro ai sistemi «e-dec» e «NCTS».[^21]
 
-<sup>3</sup> La persona soggetta all’obbligo di dichiarazione non ha accesso ai dati memorizzati elettronicamente dall’AFD.
+<sup>3</sup> La persona soggetta all’obbligo di dichiarazione non ha accesso ai dati memorizzati elettronicamente dall’UDSC.
 
-<sup>4</sup> La dichiarazione doganale elettronica è considerata non presentata fintanto che il sistema «e-dec» o «NCTS» non ha confermato l’avvenuta ricezione dei dati.[^21]
+<sup>4</sup> La dichiarazione doganale elettronica è considerata non presentata fintanto che il sistema «e-dec» o «NCTS» non ha confermato l’avvenuta ricezione dei dati.[^22]
 
 ###### Art. 13 Esclusione della responsabilità (art. 28 cpv. 2 LD)
 
-L’AFD non è responsabile:
+L’UDSC non è responsabile:
 
-- a. delle conseguenze dei guasti tecnici, a condizione che tali guasti non siano dovuti a grave negligenza da parte dell’AFD; oppure
+- a. delle conseguenze dei guasti tecnici, a condizione che tali guasti non siano dovuti a grave negligenza da parte dell’UDSC; oppure
 - b. dei danni indiretti e successivi in relazione con il trattamento elettronico dei dati.
 
-###### Art. 14 Manutenzione e sviluppo ulteriore dei sistemi «e-dec» e «NCTS»[^22] (art. 28 cpv. 2 LD)
+###### Art. 14 Manutenzione e sviluppo ulteriore dei sistemi «e-dec» e «NCTS»[^23] (art. 28 cpv. 2 LD)
 
-<sup>1</sup> La persona soggetta all’obbligo di dichiarazione deve mantenere la propria infrastruttura informatica in uno stato che soddisfi le esigenze dell’AFD.
+<sup>1</sup> La persona soggetta all’obbligo di dichiarazione deve mantenere la propria infrastruttura informatica in uno stato che soddisfi le esigenze dell’UDSC.
 
-<sup>2</sup> La DGD comunica per tempo i cambiamenti dei sistemi «e-dec» e «NCTS» alla persona soggetta all’obbligo di dichiarazione. Quest’ultima deve operare i cambiamenti entro il termine impartito.[^23]
+<sup>2</sup> La DGD comunica per tempo i cambiamenti dei sistemi «e-dec» e «NCTS» alla persona soggetta all’obbligo di dichiarazione. Quest’ultima deve operare i cambiamenti entro il termine impartito.[^24]
 
-###### Art. 15[^24] Spese (art. 28 cpv. 2 LD)
+###### Art. 15[^25] Spese (art. 28 cpv. 2 LD)
 
 La persona soggetta all’obbligo di dichiarazione si assume le spese di:
 
 - a. acquisto, funzionamento e manutenzione della propria infrastruttura informatica; e
 - b. allacciamento, funzionamento e manutenzione delle linee per la trasmissione dei dati ai sistemi «e-dec» e «NCTS».
 
-###### Art. 16[^25] Accettazione della dichiarazione doganale (art. 33 cpv. 2 LD)
+###### Art. 16[^26] Accettazione della dichiarazione doganale (art. 33 cpv. 2 LD)
 
 La dichiarazione doganale è considerata accettata se ha superato con successo l’esame sommario da parte del sistema «e-dec» o «NCTS». Il sistema aggiunge alla dichiarazione doganale elettronica la data e l’ora di accettazione.
 
-###### Art. 17 Selezione all’importazione[^26] (art. 35 e 40 LD)[^27]
+###### Art. 17 Selezione all’importazione[^27] (art. 35 e 40 LD)[^28]
 
-<sup>1</sup> Dopo l’accettazione della dichiarazione doganale, il sistema «e-dec» procede a una selezione sulla base di un’analisi dei rischi.[^28]
+<sup>1</sup> Dopo l’accettazione della dichiarazione doganale, il sistema «e-dec» procede a una selezione sulla base di un’analisi dei rischi.[^29]
 
 <sup>2</sup> Se il risultato della selezione è «bloccato», la persona soggetta all’obbligo di dichiarazione deve presentare all’ufficio doganale una copia della dichiarazione doganale e i documenti di scorta necessari. Le merci possono essere sgomberate solamente se sono state liberate dall’ufficio doganale.
 
 <sup>3</sup> Se il risultato della selezione è «libero con», la persona soggetta all’obbligo di dichiarazione deve presentare all’ufficio doganale una copia della dichiarazione doganale e i documenti di scorta necessari. Le merci sono considerate liberate.
 
-<sup>4</sup> Se il risultato della selezione è «libero senza» o «libero senza / con DNND», la persona soggetta all’obbligo di dichiarazione deve presentare all’ufficio doganale gli eventuali documenti di transito e autorizzazioni nonché gli eventuali certificati o conferme necessari per l’esecuzione dei disposti federali di natura non doganale. Per l’AFD le merci sono considerate liberate.[^29]
+<sup>4</sup> Se il risultato della selezione è «libero senza» o «libero senza / con DNND», la persona soggetta all’obbligo di dichiarazione deve presentare all’ufficio doganale gli eventuali documenti di transito e autorizzazioni nonché gli eventuali certificati o conferme necessari per l’esecuzione dei disposti federali di natura non doganale. Per l’UDSC le merci sono considerate liberate.[^30]
 
 <sup>5</sup>
 
 Se le merci soggiacciono a disposti federali di natura non doganale, indipendentemente dal risultato della selezione la persona soggetta all’obbligo di dichiarazione deve:
 
 - a. consegnare le merci agli organi di controllo competenti; oppure
-- b.[^30] provare che le esigenze basate sui disposti federali di natura non doganale sono adempiute.[^31]
+- b.[^31] provare che le esigenze basate sui disposti federali di natura non doganale sono adempiute.[^32]
 
-###### Art. 17a[^32] Selezione all’esportazione (art. 25 cpv. 1, 35 cpv. 1 e 40 cpv. 1 LD)
+###### Art. 17a[^33] Selezione all’esportazione (art. 25 cpv. 1, 35 cpv. 1 e 40 cpv. 1 LD)
 
 <sup>1</sup> Dopo l’accettazione della dichiarazione doganale, il sistema «e-dec» o «NCTS Esportazione» procede a una selezione sulla base di un’analisi dei rischi.
 
@@ -211,7 +211,7 @@ Se le merci soggiacciono a disposti federali di natura non doganale, indipendent
 
 La persona soggetta all’obbligo di dichiarazione deve contrassegnare i documenti di scorta in modo tale che possano inequivocabilmente essere attribuiti alla corrispondente dichiarazione doganale.
 
-###### Art. 19 Termini per la presentazione dei documenti all’importazione[^33] (art. 25 cpv. 1 e 35 cpv. 1 LD)
+###### Art. 19 Termini per la presentazione dei documenti all’importazione[^34] (art. 25 cpv. 1 e 35 cpv. 1 LD)
 
 <sup>1</sup>
 
@@ -231,7 +231,7 @@ Se la dichiarazione doganale viene effettuata dopo la presentazione in dogana, l
 
 <sup>4</sup> Sono fatti salvi gli articoli 38–41.
 
-###### Art. 19a[^34] Termini per la presentazione dei documenti all’esportazione (art. 25 cpv. 1 e 35 cpv. 1 LD)
+###### Art. 19a[^35] Termini per la presentazione dei documenti all’esportazione (art. 25 cpv. 1 e 35 cpv. 1 LD)
 
 <sup>1</sup>
 
@@ -248,25 +248,25 @@ Se il risultato della selezione è «bloccato», la persona soggetta all’obbli
 
 <sup>1</sup> Se constata un’inesattezza o una lacuna nella dichiarazione doganale, l’ufficio doganale può chiedere alla persona soggetta all’obbligo di dichiarazione di rettificare o completare la dichiarazione doganale.
 
-<sup>2</sup> La persona soggetta all’obbligo di dichiarazione deve presentare la dichiarazione doganale rettificata o completata al più tardi il decimo giorno lavorativo seguente il rifiuto della dichiarazione inesatta o incompleta. In casi motivati, l’ufficio doganale può prorogare questo termine.[^35]
+<sup>2</sup> La persona soggetta all’obbligo di dichiarazione deve presentare la dichiarazione doganale rettificata o completata al più tardi il decimo giorno lavorativo seguente il rifiuto della dichiarazione inesatta o incompleta. In casi motivati, l’ufficio doganale può prorogare questo termine.[^36]
 
-<sup>3</sup> Se la persona soggetta all’obbligo di dichiarazione non presenta la dichiarazione doganale rettificata o completata entro il termine, l’ufficio doganale può imporre d’ufficio le merci. All’importazione esso applica l’aliquota di dazio e le basi di calcolo più elevate applicabili alle merci in questione.[^36]
+<sup>3</sup> Se la persona soggetta all’obbligo di dichiarazione non presenta la dichiarazione doganale rettificata o completata entro il termine, l’ufficio doganale può imporre d’ufficio le merci. All’importazione esso applica l’aliquota di dazio e le basi di calcolo più elevate applicabili alle merci in questione.[^37]
 
-###### Art. 20a[^37] Notifica della decisione d’imposizione (art. 38 LD; art. 92 OD)
+###### Art. 20a[^38] Notifica della decisione d’imposizione (art. 38 LD; art. 92 OD)
 
 <sup>1</sup> La decisione d’imposizione è pubblicata nel sistema «e-dec» o «NCTS» e da quel momento è considerata notificata. Il sistema registra immediatamente il momento in cui la persona soggetta all’obbligo di dichiarazione scarica la decisione d’imposizione.
 
-<sup>2</sup> ... [^38]
+<sup>2</sup> ... [^39]
 
-<sup>3</sup> Nel sistema «NCTS Esportazione» l’Amministrazione delle dogane rilascia la decisione d’imposizione in forma cartacea.
+<sup>3</sup> Nel sistema «NCTS Esportazione» l’UDSC rilascia la decisione d’imposizione in forma cartacea.
 
-###### Art. 20b[^39] Restituzione della decisione d’imposizione (art. 174 OD)
+###### Art. 20b[^40] Restituzione della decisione d’imposizione (art. 174 OD)
 
 <sup>1</sup> Se una decisione d’imposizione elettronica deve essere restituita, la decisione d’imposizione già notificata è annullata nel sistema «e-dec» e contrassegnata in quanto tale. L’annullamento è comunicato alla persona soggetta all’obbligo di dichiarazione.
 
 <sup>2</sup> Se la decisione d’imposizione è stata rilasciata in forma cartacea, la persona soggetta all’obbligo di dichiarazione deve restituirla all’ufficio doganale che ha imposto la merce al più tardi il giorno lavorativo successivo all’annullamento.
 
-### Sezione 3:[^40] Dichiarazione doganale elettronica nell’applicazione Internet «e-dec web»
+### Sezione 3:[^41] Dichiarazione doganale elettronica nell’applicazione Internet «e-dec web»
 
 ###### Art. 20c Principio (art. 28 e 33 LD)
 
@@ -282,7 +282,7 @@ Chi non utilizza i sistemi «e-dec» e «NCTS» per la dichiarazione doganale de
 
 <sup>4</sup> La decisione d’imposizione è pubblicata nell’applicazione Internet «e-dec web». L’articolo 20*b* si applica per analogia.
 
-### Sezione 3a:[^41] Dichiarazione elettronica e dichiarazione doganale elettronica effettuata mediante un terminale di dichiarazione
+### Sezione 3a:[^42] Dichiarazione elettronica e dichiarazione doganale elettronica effettuata mediante un terminale di dichiarazione
 
 ###### Art. 20e Campo d’applicazione (art. 24, 28 e 33 LD)
 
@@ -292,12 +292,12 @@ La dichiarazione elettronica e la dichiarazione doganale elettronica mediante un
 
 - a.
   le merci accompagnate da un documento di transito internazionale conformemente a uno dei seguenti accordi internazionali:
-  - 1. Convenzione del 20 maggio 1987[^42] relativa ad un regime comune di transito,
-  - 2. Convenzione doganale del 14 novembre 1975[^43] concernente il trasporto internazionale di merci con libretti TIR;
+  - 1. Convenzione del 20 maggio 1987[^43] relativa ad un regime comune di transito,
+  - 2. Convenzione doganale del 14 novembre 1975[^44] concernente il trasporto internazionale di merci con libretti TIR;
 - b.
   le merci accompagnate da un libretto A.T.A. conformemente a uno dei seguenti accordi internazionali:
-  - 1. Convenzione doganale del 6 dicembre 1961[^44] concernente libretti A.T.A. per l’ammissione temporanea delle merci,
-  - 2. allegato A della Convenzione del 26 giugno 1990[^45] relativa all’ammissione temporanea;
+  - 1. Convenzione doganale del 6 dicembre 1961[^45] concernente libretti A.T.A. per l’ammissione temporanea delle merci,
+  - 2. allegato A della Convenzione del 26 giugno 1990[^46] relativa all’ammissione temporanea;
 - c. le merci di imprese che operano nel traffico locale e che dispongono di un’autorizzazione dell’ufficio doganale competente;
 - d. i mezzi di trasporto di cui all’articolo 25 capoverso 1 lettere b, e o f, con i quali vengono introdotte nel territorio doganale solo merci per le quali è consentita la dichiarazione doganale verbale.
 
@@ -322,14 +322,14 @@ La persona soggetta all’obbligo di dichiarazione riceve l’indicazione:
 
 Per le merci di cui all’articolo 20*e* capoverso 1 lettera a numero 1 e per i mezzi di trasporto di cui all’articolo 20*e*capoverso 1 lettera d, la dichiarazione doganale è considerata accettata quando il terminale di dichiarazione conferma la ricezione dei dati.
 
-### Sezione 4:[^46] Dichiarazione doganale in forma cartacea
+### Sezione 4:[^47] Dichiarazione doganale in forma cartacea
 
-###### Art. 21[^47] Campo d’applicazione (art. 28 cpv. 1 lett. b LD)
+###### Art. 21[^48] Campo d’applicazione (art. 28 cpv. 1 lett. b LD)
 
 La dichiarazione doganale in forma cartacea è ammessa:
 
 - a.
-  in caso di immissione in libera pratica (art. 48 LD) di:[^48]
+  in caso di immissione in libera pratica (art. 48 LD) di:[^49]
   - 1. merci per capi di Stato e per servizi diplomatici, consolari e internazionali e loro membri (art. 6 OD),
   - 2. bare con salme, urne cinerarie e accessori funebri (art. 7 OD),
   - 3. premi di onore, oggetti ricordo e doni d’onore (art. 8 OD), sempre che non soggiacciano a tributi,
@@ -347,42 +347,42 @@ La dichiarazione doganale in forma cartacea è ammessa:
   - 15. imballaggi indigeni (art. 28 OD),
   - 16. materiale bellico della Confederazione (art. 29 OD),
   - 17. oggetti d’uso personale (art. 63 e all. 1 OD), sempre che non soggiacciano a tributi,
-  - 18. invii regalo (art. 1 dell’O del DFF del 4 apr. 2007[^49] sulle dogane), sempre che non soggiacciano a tributi,
+  - 18. invii regalo (art. 1 dell’O del DFF del 4 apr. 2007[^50] sulle dogane), sempre che non soggiacciano a tributi,
   - 19. merci delle zone franche dell’Alta Savoia e del Paese di Gex, sempre che siano oggetto di un’autorizzazione della Direzione delle dogane di Ginevra,
   - 20. altre merci in quantità esigue, sempre che non soggiacciano a tributi e non siano destinate al commercio;
-- b.[^50] …
+- b.[^51] …
 - c. in caso di assegnazione di merci al regime di ammissione temporanea (art. 58 LD);
 - d. in caso di assegnazione di merci al regime del perfezionamento attivo secondo il regime di non riscossione semplificato e di restituzione semplificato (art. 59 LD; art. 168 cpv. 3 OD);
-- e.[^51] in caso di assegnazione al regime d’esportazione (art. 61 LD) di merci secondo la lettera a, ad eccezione dei numeri 7–9, 15, 16 e 19;
+- e.[^52] in caso di assegnazione al regime d’esportazione (art. 61 LD) di merci secondo la lettera a, ad eccezione dei numeri 7–9, 15, 16 e 19;
 - f. in caso di assegnazione al regime d’esportazione (art. 61 LD) di tabacchi manufatti che beneficiano della restituzione o della sospensione dell’imposta sul tabacco;
 - g. in singoli casi eccezionali con un’autorizzazione straordinaria della DGD o della direzione di circondario.
 
 ###### Art. 22 Requisiti formali (art. 28 cpv. 1 lett. b e 32 cpv. 2 LD)
 
-<sup>1</sup> La persona soggetta all’obbligo di dichiarazione deve compilare il modulo o documento ufficiale prescritto per il corrispondente regime doganale e apporvi il proprio nome completo nonché la propria firma.[^52]
+<sup>1</sup> La persona soggetta all’obbligo di dichiarazione deve compilare il modulo o documento ufficiale prescritto per il corrispondente regime doganale e apporvi il proprio nome completo nonché la propria firma.[^53]
 
 <sup>2</sup> Se il modulo o documento ufficiale è compilato a mano, occorre scrivere in stampatello e con penna stilografica o a sfera.
 
 <sup>3</sup> La persona soggetta all’obbligo di dichiarazione deve autenticare con la propria firma le rettifiche o i completamenti eventualmente necessari nella dichiarazione doganale.
 
-###### Art. 23 Compilazione della dichiarazione doganale da parte dell’AFD (art. 28 cpv. 1 lett. b LD)
+###### Art. 23 Compilazione della dichiarazione doganale da parte dell’UDSC (art. 28 cpv. 1 lett. b LD)
 
 <sup>1</sup> Se la persona soggetta all’obbligo di dichiarazione non è in grado di compilare la dichiarazione doganale, l’ufficio doganale può, eccezionalmente e dietro pagamento di una tassa, compilare il modulo ufficiale.
 
 <sup>2</sup> La persona soggetta all’obbligo di dichiarazione deve attestare l’esattezza della dichiarazione apponendovi la propria firma.
 
-###### Art. 23a[^53] Utilizzazione della cassetta delle dichiarazioni (art. 28 cpv. 1 lett. b LD)
+###### Art. 23a[^54] Utilizzazione della cassetta delle dichiarazioni (art. 28 cpv. 1 lett. b LD)
 
-Chi importa merci del traffico turistico deve depositare la dichiarazione doganale in una cassetta delle dichiarazioni autorizzata dall’AFD, se non è possibile o non è ammessa la dichiarazione doganale verbale o in un’altra forma di manifestazione della volontà.
+Chi importa merci del traffico turistico deve depositare la dichiarazione doganale in una cassetta delle dichiarazioni autorizzata dall’UDSC, se non è possibile o non è ammessa la dichiarazione doganale verbale o in un’altra forma di manifestazione della volontà.
 
-###### Art. 24[^54] Accettazione della dichiarazione doganale in forma cartacea (art. 33 cpv. 2 LD)
+###### Art. 24[^55] Accettazione della dichiarazione doganale in forma cartacea (art. 33 cpv. 2 LD)
 
 La dichiarazione doganale in forma cartacea è considerata accettata se:
 
 - a. l’ufficio doganale vi ha apposto il timbro a data e la firma; oppure
 - b. la persona soggetta all’obbligo di dichiarazione l’ha depositata in una cassetta delle dichiarazioni di cui all’articolo 23*a*.
 
-###### Art. 24a[^55] Predichiarazione nel traffico rurale di confine (art. 25 cpv. 1 e 3, 28 cpv. 1 e 2 nonché 43 cpv. 1 lett. a LD; art. 118 OD)
+###### Art. 24a[^56] Predichiarazione nel traffico rurale di confine (art. 25 cpv. 1 e 3, 28 cpv. 1 e 2 nonché 43 cpv. 1 lett. a LD; art. 118 OD)
 
 <sup>1</sup>
 
@@ -401,20 +401,20 @@ Il gestore che intende sollecitare la franchigia doganale o la riduzione dei tri
 
 <sup>6</sup> Il gestore deve annunciare, mediante il modulo previsto a tal fine, l’identità dei propri impiegati e collaboratori; deve contemporaneamente indicare se dette persone sono abilitate a effettuare la predichiarazione di cui al presente articolo.
 
-### Sezione 5:[^56] Dichiarazione doganale verbale
+### Sezione 5:[^57] Dichiarazione doganale verbale
 
 ###### Art. 25 Campo d’applicazione (art. 28 cpv. 1 lett. c LD)
 
 <sup>1</sup>
 
-La dichiarazione doganale verbale è ammessa per:[^57]
+La dichiarazione doganale verbale è ammessa per:[^58]
 
 - a. le merci del traffico turistico;
-- b.[^58] i mezzi di trasporto per i quali l’allegato C della Convenzione del 26 giugno 1990[^59] relativa all’ammissione temporanea non richiede né una dichiarazione doganale né una garanzia;
-- c.[^60] i rimorchi esteri destinati al trasporto di cose che beneficiano dell’ammissione temporanea per trasporti transfrontalieri conformemente all’articolo 34 capoverso 3 OD;
-- d.[^61] il pesce fresco pescato nelle acque confinarie (art. 26 OD);
-- e.[^62] i mezzi di trasporto esteri ammessi alla circolazione, impiegati per uso proprio nel territorio doganale da persone con domicilio al di fuori del territorio doganale al massimo per un anno e dichiarati nel regime di ammissione temporanea;
-- f.[^63] i mezzi di trasporto svizzeri ammessi alla circolazione, introdotti nel territorio doganale estero nel regime di ammissione temporanea.
+- b.[^59] i mezzi di trasporto per i quali l’allegato C della Convenzione del 26 giugno 1990[^60] relativa all’ammissione temporanea non richiede né una dichiarazione doganale né una garanzia;
+- c.[^61] i rimorchi esteri destinati al trasporto di cose che beneficiano dell’ammissione temporanea per trasporti transfrontalieri conformemente all’articolo 34 capoverso 3 OD;
+- d.[^62] il pesce fresco pescato nelle acque confinarie (art. 26 OD);
+- e.[^63] i mezzi di trasporto esteri ammessi alla circolazione, impiegati per uso proprio nel territorio doganale da persone con domicilio al di fuori del territorio doganale al massimo per un anno e dichiarati nel regime di ammissione temporanea;
+- f.[^64] i mezzi di trasporto svizzeri ammessi alla circolazione, introdotti nel territorio doganale estero nel regime di ammissione temporanea.
 
 <sup>2</sup>
 
@@ -427,7 +427,7 @@ L’ufficio doganale può escludere dalla dichiarazione doganale verbale la pers
 
 La dichiarazione doganale verbale è considerata accettata nel momento in cui l’ufficio doganale la riceve.
 
-### Sezione 6:[^64] Dichiarazione doganale presso un passaggio verde
+### Sezione 6:[^65] Dichiarazione doganale presso un passaggio verde
 
 ###### Art. 27 Passaggio verde (art. 28 cpv. 1 lett. d LD)
 
@@ -447,30 +447,30 @@ La persona soggetta all’obbligo di dichiarazione può utilizzare il passaggio 
 
 <sup>3</sup> Se introduce nel territorio doganale o asporta da esso merci diverse da quelle di cui al capoverso 1, la persona soggetta all’obbligo di dichiarazione deve dichiarare le merci secondo le disposizioni generali della legislazione doganale.
 
-### Sezione 7:[^65] Dichiarazione doganale verde a vista nel traffico stradale
+### Sezione 7:[^66] Dichiarazione doganale verde a vista nel traffico stradale
 
-###### Art. 29[^66] Dichiarazione doganale verde a vista (art. 28 cpv. 1 lett. d LD)
+###### Art. 29[^67] Dichiarazione doganale verde a vista (art. 28 cpv. 1 lett. d LD)
 
-L’AFD può consentire la dichiarazione doganale verde a vista per i mezzi di trasporto impiegati privatamente nel traffico stradale.
+L’UDSC può consentire la dichiarazione doganale verde a vista per i mezzi di trasporto impiegati privatamente nel traffico stradale.
 
 ###### Art. 30 Impiego della dichiarazione doganale verde a vista (art. 28 cpv. 1 lett. d e 33 cpv. 2 LD)
 
 <sup>1</sup>
 
-Il conducente può impiegare la dichiarazione doganale verde a vista solamente se è alla guida di un mezzo di trasporto ammesso alla circolazione stradale secondo l’articolo 25 capoverso 1 lettera b, e o f e se tutte le merci trasportate:[^67]
+Il conducente può impiegare la dichiarazione doganale verde a vista solamente se è alla guida di un mezzo di trasporto ammesso alla circolazione stradale secondo l’articolo 25 capoverso 1 lettera b, e o f e se tutte le merci trasportate:[^68]
 
 - a. sono merci del traffico turistico;
 - b. sono esenti da dazio;
 - c. non soggiacciono a restrizioni o divieti; e
 - d. non soggiacciono all’obbligo di certificati o autorizzazioni.
 
-<sup>2</sup> Il conducente deve posizionare la dichiarazione doganale verde a vista sul parabrezza in modo tale che sia ben visibile dal personale dell’AFD.
+<sup>2</sup> Il conducente deve posizionare la dichiarazione doganale verde a vista sul parabrezza in modo tale che sia ben visibile dal personale dell’UDSC.
 
 <sup>3</sup> L’impiego della dichiarazione doganale verde a vista vale come dichiarazione doganale. Al passaggio del confine doganale la dichiarazione è considerata accettata.
 
 <sup>4</sup> Se introduce nel territorio doganale o asporta da esso merci diverse da quelle di cui al capoverso 1, il conducente deve dichiarare le merci secondo le disposizioni generali della legislazione doganale.
 
-### Sezione 8:[^68] Targa verde di dichiarazione doganale per mezzi di trasporto pubblici
+### Sezione 8:[^69] Targa verde di dichiarazione doganale per mezzi di trasporto pubblici
 
 ###### Art. 31 Targa verde di dichiarazione doganale (art. 28 cpv. 1 lett. d LD)
 
@@ -496,7 +496,7 @@ La persona soggetta all’obbligo di dichiarazione può impiegare un mezzo di tr
 
 <sup>4</sup> I capoversi 1–3 si applicano per analogia ai mezzi di trasporto pubblici nei quali la persona soggetta all’obbligo di dichiarazione è stata informata in altro modo circa le disposizioni di cui al capoverso 1.
 
-### Sezione 9:[^69] Dichiarazione doganale su strade doganali con cartello di dichiarazione doganale
+### Sezione 9:[^70] Dichiarazione doganale su strade doganali con cartello di dichiarazione doganale
 
 ###### Art. 33 Cartello di dichiarazione doganale (art. 28 cpv. 1 lett. d LD)
 
@@ -512,7 +512,7 @@ Le strade doganali con cartello «Nulla da dichiarare» possono essere utilizzat
 - b. non soggiacciono a restrizioni o divieti; e
 - c. non soggiacciono all’obbligo di certificati o autorizzazioni.
 
-<sup>2</sup> Le merci di cui al capoverso 1 possono essere condotte oltre il confine doganale solo con un mezzo di trasporto impiegato privatamente secondo l’articolo 25 capoverso 1 lettera b, e o f. [^70]
+<sup>2</sup> Le merci di cui al capoverso 1 possono essere condotte oltre il confine doganale solo con un mezzo di trasporto impiegato privatamente secondo l’articolo 25 capoverso 1 lettera b, e o f. [^71]
 
 <sup>3</sup> Il passaggio del confine doganale vale come dichiarazione doganale. Al passaggio del confine doganale la dichiarazione è considerata accettata.
 
@@ -535,7 +535,7 @@ Il passaggio del confine doganale vale come dichiarazione doganale, se le merci:
 - b. non soggiacciono a restrizioni o divieti; e
 - c. non soggiacciono all’obbligo di certificati o autorizzazioni.
 
-<sup>3</sup> Le merci di cui al capoverso 2 possono essere condotte oltre il confine doganale solo con un mezzo di trasporto impiegato privatamente secondo l’articolo 25 capoverso 1 lettera b, e o f. [^71]
+<sup>3</sup> Le merci di cui al capoverso 2 possono essere condotte oltre il confine doganale solo con un mezzo di trasporto impiegato privatamente secondo l’articolo 25 capoverso 1 lettera b, e o f. [^72]
 
 <sup>4</sup> Al passaggio del confine doganale la dichiarazione è considerata accettata.
 
@@ -549,8 +549,8 @@ Lo sgombero delle merci può essere autorizzato sulla base:
 
 - a. del documento di riferimento timbrato dall’ufficio doganale;
 - b. del documento di trasporto timbrato dall’ufficio doganale;
-- c.[^72] del documento di riferimento non timbrato relativo alle merci liberate dal sistema «e-dec», «NCTS Esportazione» o dall’applicazione Internet «e-dec web»;
-- d.[^73] dell’indicazione del terminale di dichiarazione secondo cui le merci sono liberate (art. 20*f* cpv. 2 lett. b).
+- c.[^73] del documento di riferimento non timbrato relativo alle merci liberate dal sistema «e-dec», «NCTS Esportazione» o dall’applicazione Internet «e-dec web»;
+- d.[^74] dell’indicazione del terminale di dichiarazione secondo cui le merci sono liberate (art. 20*f* cpv. 2 lett. b).
 
 ###### Art. 37 Termine per lo sgombero delle merci (art. 40 cpv. 3 LD)
 
@@ -562,19 +562,19 @@ Lo sgombero delle merci può essere autorizzato sulla base:
 
 ###### Art. 38 Termine per la dichiarazione doganale (art. 25 cpv. 1 e 42 cpv. 1 lett. a e d LD)
 
-<sup>1</sup> Il destinatario autorizzato deve dichiarare presso l’ufficio doganale di controllo le merci presentate in dogana e dichiarate sommariamente al più tardi il trentesimo giorno seguente la presentazione in dogana.[^74]
+<sup>1</sup> Il destinatario autorizzato deve dichiarare presso l’ufficio doganale di controllo le merci presentate in dogana e dichiarate sommariamente al più tardi il trentesimo giorno seguente la presentazione in dogana.[^75]
 
 <sup>2</sup> Per il rimanente si applica l’articolo 4 capoverso 2.
 
-###### Art. 39 Modalità di pagamento (art. 42 cpv. 1 lett. a e d nonché 73 cpv. 3 LD; art. 15 cpv. 1 lett. a dell’O del DFF <br> del 4 apr. 2007[^75] sulle dogane)
+###### Art. 39 Modalità di pagamento (art. 42 cpv. 1 lett. a e d nonché 73 cpv. 3 LD; art. 15 cpv. 1 lett. a dell’O del DFF <br> del 4 apr. 2007[^76] sulle dogane)
 
-Nell’ambito della procedura accentrata di conteggio dell’AFD (PCD), lo speditore autorizzato o il destinatario autorizzato deve pagare l’obbligazione doganale mediante fattura e non in contanti.
+Nell’ambito della procedura accentrata di conteggio dell’UDSC (PCD), lo speditore autorizzato o il destinatario autorizzato deve pagare l’obbligazione doganale mediante fattura e non in contanti.
 
 ###### Art. 40 Termine per la presentazione della dichiarazione doganale e dei necessari documenti di scorta (art. 25 cpv. 1, 35 nonché 42 cpv. 1 lett. a e d LD)
 
 <sup>1</sup>
 
-Dopo la comunicazione del risultato della selezione, lo speditore autorizzato o il destinatario autorizzato deve presentare all’ufficio doganale di controllo i documenti di cui all’articolo 17 o 17*a*: [^76]
+Dopo la comunicazione del risultato della selezione, lo speditore autorizzato o il destinatario autorizzato deve presentare all’ufficio doganale di controllo i documenti di cui all’articolo 17 o 17*a*: [^77]
 
 - a. prima del controllo doganale, in caso di intervento dell’ufficio doganale di controllo ai sensi dell’articolo 108 o 112 OD;
 - b. al più tardi il giorno lavorativo seguente la comunicazione del risultato della selezione, negli altri casi.
@@ -611,7 +611,7 @@ Se il documento di transito non può essere scaricato a causa di un incidente o 
 
 ###### Art. 46 Prova dell’identità (art. 49 cpv. 4 LD)
 
-Se il regime di transito per merci che sono già state asportate dal territorio doganale non è concluso regolarmente, l’AFD può subordinare la prova dell’identità alla presentazione di un documento ufficiale, in particolare la decisione di imposizione di un’autorità doganale estera.
+Se il regime di transito per merci che sono già state asportate dal territorio doganale non è concluso regolarmente, l’UDSC può subordinare la prova dell’identità alla presentazione di un documento ufficiale, in particolare la decisione di imposizione di un’autorità doganale estera.
 
 ## Capitolo 6: Regime di deposito doganale
 
@@ -623,9 +623,9 @@ Al più tardi il giorno lavorativo seguente la presentazione in dogana, il depos
 
 ###### Art. 48 Contenuto dell’inventario (art. 56 cpv. 1 LD)
 
-<sup>1</sup> L’inventario deve contenere le indicazioni di cui all’articolo 184 capoverso 1 OD.[^77]
+<sup>1</sup> L’inventario deve contenere le indicazioni di cui all’articolo 184 capoverso 1 OD.[^78]
 
-<sup>2</sup> Gli articoli 184 capoversi 2–4 e 185 LD si applicano per analogia.[^78]
+<sup>2</sup> Gli articoli 184 capoversi 2–4 e 185 LD si applicano per analogia.[^79]
 
 ### Sezione 2: Depositi per merci di gran consumo
 
@@ -633,23 +633,23 @@ Al più tardi il giorno lavorativo seguente la presentazione in dogana, il depos
 
 Sono considerate merci di gran consumo le merci in quantità pari ad almeno 10 000 chilogrammi di massa netta che, a causa delle loro proprietà fisiche uniformi, sono atte a essere trasbordate e trasportate sfuse.
 
-###### Art. 50 e 51[^79]
+###### Art. 50 e 51[^80]
 
 ## Capitolo 7: Regime di ammissione temporanea
 
 ###### Art. 52 Prova dell’identità (art. 58 cpv. 3 LD)
 
-Se il regime di ammissione temporanea per merci che sono già state asportate dal territorio doganale non è concluso regolarmente, l’AFD può subordinare la prova dell’identità alla presentazione di un documento ufficiale, in particolare la decisione di imposizione dell’autorità doganale estera.
+Se il regime di ammissione temporanea per merci che sono già state asportate dal territorio doganale non è concluso regolarmente, l’UDSC può subordinare la prova dell’identità alla presentazione di un documento ufficiale, in particolare la decisione di imposizione dell’autorità doganale estera.
 
 ###### Art. 53 Proroga del termine di validità (art. 30 cpv. 2 OD)
 
 Il termine di validità della dichiarazione doganale è prorogato ogni volta al massimo di un anno.
 
-###### Art. 54[^80] Cavalli (art. 30 cpv. 3 OD)
+###### Art. 54[^81] Cavalli (art. 30 cpv. 3 OD)
 
 L’identità dei cavalli condotti oltre il confine doganale o che si trovano sotto vigilanza doganale deve essere provata mediante un passaporto per equidi.
 
-###### Art. 55[^81] Presentazione della nuova dichiarazione doganale in un secondo momento (art. 162 cpv. 3 OD)
+###### Art. 55[^82] Presentazione della nuova dichiarazione doganale in un secondo momento (art. 162 cpv. 3 OD)
 
 In deroga all’articolo 162 capoverso 3 OD, la nuova dichiarazione doganale può essere presentata entro 30 giorni civili dal trasferimento di proprietà della merce se:
 
@@ -671,7 +671,7 @@ In deroga all’articolo 162 capoverso 3 OD, la nuova dichiarazione doganale pu�
 
 Gli uffici doganali rilasciano le autorizzazioni relative al perfezionamento attivo e passivo per le merci e i generi di perfezionamento menzionati nell’allegato.
 
-## Capitolo 9:[^82] Depositi doganali aperti (art. 66 cpv. 1 LD)
+## Capitolo 9:[^83] Depositi doganali aperti (art. 66 cpv. 1 LD)
 
 ###### Art. 57a
 
@@ -698,7 +698,7 @@ La DGD decide circa il condono di tributi doganali.
 
 Le spese per la distruzione di merci sono assunte dal richiedente.
 
-# Titolo 4: Competenze del personale dell’AFD
+# Titolo 4: Competenze del personale dell’UDSC
 
 (art. 100 cpv. 2 LD)
 
@@ -707,8 +707,8 @@ Le spese per la distruzione di merci sono assunte dal richiedente.
 Le competenze di cui agli articoli 101, 102 capoversi 1 e 2 nonché 103–105 LD spettano a:
 
 - a. i membri del Corpo delle guardie di confine;
-- b.[^83] i collaboratori delle Sezioni antifrode doganale delle direzioni di circondario e della divisione Cause penali della DGD;
-- c. i collaboratori dell’AFD incaricati dei controlli ai sensi degli articoli 30 e 31 LD nonché della visita ai sensi dell’articolo 36 LD.
+- b.[^84] i collaboratori delle Sezioni antifrode doganale delle direzioni di circondario e della divisione Cause penali della DGD;
+- c. i collaboratori dell’UDSC incaricati dei controlli ai sensi degli articoli 30 e 31 LD nonché della visita ai sensi dell’articolo 36 LD.
 
 # Titolo 5: Disposizioni finali
 
@@ -716,8 +716,8 @@ Le competenze di cui agli articoli 101, 102 capoversi 1 e 2 nonché 103–105 LD
 
 I seguenti atti normativi sono abrogati:
 
-- 1. ordinanza della Direzione generale delle dogane del 19 novembre 1987[^84] concernente le merci di deposito privato;
-- 2. regolamento della Direzione generale delle dogane del 25 ottobre 1967[^85] concernente il trattamento doganale di materiale di protezione civile importato dalla Confederazione.
+- 1. ordinanza della Direzione generale delle dogane del 19 novembre 1987[^85] concernente le merci di deposito privato;
+- 2. regolamento della Direzione generale delle dogane del 25 ottobre 1967[^86] concernente il trattamento doganale di materiale di protezione civile importato dalla Confederazione.
 
 ###### Art. 63 Entrata in vigore
 
@@ -729,7 +729,7 @@ Allegato
 
 # Rilascio di autorizzazioni da parte degli uffici doganali
 
-Gli uffici doganali autorizzano il perfezionamento delle merci menzionate qui appresso, a condizione che l’imposizione sia effettuata conformemente alla procedura prescritta dagli articoli 1 e 2 dell’ordinanza del DFF del 4 aprile 2007[^86] concernente il traffico di perfezionamento:
+Gli uffici doganali autorizzano il perfezionamento delle merci menzionate qui appresso, a condizione che l’imposizione sia effettuata conformemente alla procedura prescritta dagli articoli 1 e 2 dell’ordinanza del DFF del 4 aprile 2007[^87] concernente il traffico di perfezionamento:
 
 | Merce | Generi di perfezionamento |
 |---|---|
@@ -738,24 +738,24 @@ Gli uffici doganali autorizzano il perfezionamento delle merci menzionate qui ap
 | c. Macchine, apparecchi, software | Modifica, aggiornamento |
 | d. Mezzi di trasporto di ogni genere (compresi gli accessori) | Lavori di carrozzeria, trasformazione, montaggio o simili |
 
-[^1]: RS 631.0
-[^2]: RS 631.01
-[^3]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^4]: Abrogato dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
-[^5]: Nuovo testo giusta il n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
-[^6]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^7]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^8]: Introdotto dal n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
-[^9]: Originario 6a.
-[^10]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^11]: Originaria avanti l’art. 7.
-[^12]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^1]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^2]: RS 631.0
+[^3]: RS 631.01
+[^4]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^5]: Abrogato dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
+[^6]: Nuovo testo giusta il n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
+[^7]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^8]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^9]: Introdotto dal n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
+[^10]: Originario 6a.
+[^11]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^12]: Originaria avanti l’art. 7.
 [^13]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^14]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^15]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^16]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^14]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^15]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^16]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
 [^17]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^18]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^18]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
 [^19]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
 [^20]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
 [^21]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
@@ -764,63 +764,64 @@ Gli uffici doganali autorizzano il perfezionamento delle merci menzionate qui ap
 [^24]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
 [^25]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
 [^26]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^27]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^28]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^27]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^28]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
 [^29]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^30]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^31]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^32]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^33]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^34]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^35]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 2119).
-[^36]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^37]: Introdotto dal n. I dell’O dell’AFD del 27 feb. 2009 (RU 2009 1147). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^38]: Abrogato dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
-[^39]: Introdotto dal n. I dell’O dell’AFD del 27 feb. 2009 (RU 2009 1147). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^40]: Introdotta dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^41]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^42]: RS 0.631.242.04
-[^43]: RS 0.631.252.512
-[^44]: RS 0.631.244.57
-[^45]: RS 0.631.24
-[^46]: Originaria Sez. 3
-[^47]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^48]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^49]: RS 631.011
-[^50]: Abrogata dal n. I dell’O dell’AFD del 25 feb. 2015, con effetto dal 1° mag. 2015 (RU 2015 853).
-[^51]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^52]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^53]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012 (RU 2013 219). Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^54]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^55]: Introdotta dal n. I dell’O dell’AFD dell’11 apr. 2008, in vigore dal 1° mag. 2008 (RU 2008 1811).
-[^56]: Originaria Sez. 4.
-[^57]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^58]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^59]: RS 0.631.24
-[^60]: Introdotta dal n. I dell’O dell’AFD del 16 dic. 2010 (RU 2011 5). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^61]: Introdotta dal n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^62]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^30]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^31]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^32]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^33]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^34]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^35]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^36]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 2119).
+[^37]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^38]: Introdotto dal n. I dell’O dell’AFD del 27 feb. 2009 (RU 2009 1147). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^39]: Abrogato dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
+[^40]: Introdotto dal n. I dell’O dell’AFD del 27 feb. 2009 (RU 2009 1147). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^41]: Introdotta dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^42]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^43]: RS 0.631.242.04
+[^44]: RS 0.631.252.512
+[^45]: RS 0.631.244.57
+[^46]: RS 0.631.24
+[^47]: Originaria Sez. 3
+[^48]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^49]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^50]: RS 631.011
+[^51]: Abrogata dal n. I dell’O dell’AFD del 25 feb. 2015, con effetto dal 1° mag. 2015 (RU 2015 853).
+[^52]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^53]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^54]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012 (RU 2013 219). Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^55]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^56]: Introdotta dal n. I dell’O dell’AFD dell’11 apr. 2008, in vigore dal 1° mag. 2008 (RU 2008 1811).
+[^57]: Originaria Sez. 4.
+[^58]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^59]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^60]: RS 0.631.24
+[^61]: Introdotta dal n. I dell’O dell’AFD del 16 dic. 2010 (RU 2011 5). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^62]: Introdotta dal n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
 [^63]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^64]: Originaria Sez. 5.
-[^65]: Originaria Sez. 6.
-[^66]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^64]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^65]: Originaria Sez. 5.
+[^66]: Originaria Sez. 6.
 [^67]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^68]: Originaria Sez. 7.
-[^69]: Originaria Sez. 8.
-[^70]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^68]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^69]: Originaria Sez. 7.
+[^70]: Originaria Sez. 8.
 [^71]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^72]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^73]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^74]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^75]: RS 631.011
-[^76]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^77]: Nuovo testo giusta il n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
-[^78]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^79]: Abrogati dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
-[^80]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^72]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^73]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^74]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^75]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^76]: RS 631.011
+[^77]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^78]: Nuovo testo giusta il n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
+[^79]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^80]: Abrogati dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
 [^81]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^82]: Introdotto dal n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
-[^83]: Nuovo testo giusta il n. I dell’O dell’AFD del 16 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 5).
-[^84]: [RU 1987 2668]
-[^85]: Testo, disponibile solo in tedesco e francese, non pubblicato nella RU.
-[^86]: RS 631.016
+[^82]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^83]: Introdotto dal n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
+[^84]: Nuovo testo giusta il n. I dell’O dell’AFD del 16 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 5).
+[^85]: [RU 1987 2668]
+[^86]: Testo, disponibile solo in tedesco e francese, non pubblicato nella RU.
+[^87]: RS 631.016
