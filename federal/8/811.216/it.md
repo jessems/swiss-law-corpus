@@ -4,18 +4,18 @@ sr: "811.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/20"
 title: "Ordinanza del 13 dicembre 2019 sul registro delle professioni sanitarie (Ordinanza sul registro LPSan)"
 lang: "it"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/20/20200201/it/xml/fedlex-data-admin-ch-eli-cc-2020-20-20200201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/20/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-20-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 811.216
 
-Ordinanza<br>sul registro delle professioni sanitarie
+Ordinanza <br>sul registro delle professioni sanitarie
 
 (Ordinanza sul registro LPSan)
 
-del 13 dicembre 2019 (Stato 1° febbraio 2020)
+del 13 dicembre 2019 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -61,7 +61,7 @@ La CRS iscrive nel registro delle professioni sanitarie i seguenti dati relativi
 - b. la data di nascita e il sesso;
 - c. la lingua di corrispondenza;
 - d. le cittadinanze;
-- e. il numero d’assicurato di cui all’articolo 50*e* capoverso 1 della legge federale del 20 dicembre 1946[^2] sull’assicurazione per la vecchiaia e per i superstiti;
+- e. il numero AVS[^2] sull’assicurazione per la vecchiaia e per i superstiti;
 - f. titoli di studio svizzeri di cui all’articolo 12 capoverso 2 LPSan con la data d’emissione e il Paese di rilascio;
 - g. titoli di studio esteri riconosciuti di cui all’articolo 10 capoverso 1 LPSan con la data d’emissione e il Paese di rilascio, nonché la data di riconoscimento;
 - h. titoli di studio esteri verificati di cui all’articolo 15 capoverso 1 LPSan con la data d’emissione e il Paese di rilascio, nonché la data della verifica;
@@ -132,7 +132,7 @@ Esse notificano senza indugio alla CRS i seguenti dati personali degni di partic
 
 ###### Art. 6 Scuole universitarie e altri istituti accademici
 
-Le scuole universitarie e gli altri istituti accademici di cui alla legge federale del 30 settembre 2011[^3] sulla promozione e sul coordinamento del settore universitario svizzero notificano alla CRS i dati di cui all’articolo 4 capoverso 1 lettere <br>a–d ed f relativi a coloro che hanno concluso un ciclo di studi accreditato ai sensi della LPSan.
+Le scuole universitarie e gli altri istituti accademici di cui alla legge federale del 30 settembre 2011[^3] sulla promozione e sul coordinamento del settore universitario svizzero notificano alla CRS i dati di cui all’articolo 4 capoverso 1 lettere a–d ed f relativi a coloro che hanno concluso un ciclo di studi accreditato ai sensi della LPSan.
 
 ###### Art. 7 Scuole specializzate superiori
 
@@ -253,7 +253,7 @@ Tutti i servizi che partecipano al registro delle professioni sanitarie adottano
 
 ###### Art. 21 Modifica di altri atti normativi
 
-...[^6]
+…[^6]
 
 ###### Art. 22 Disposizioni transitorie
 
@@ -296,9 +296,9 @@ Allegato
 | UST | Ufficio federale di statistica |
 | Refdata | Fondazione Refdata |
 
-|  | Campi di dati del registro delle professioni sanitarie | Contenuto e accesso |  |  | Fornitore responsabile |  |  |  |  |  |  |
+|  | Campi di dati del registro <br>delle professioni sanitarie | Contenuto e accesso | Fornitore responsabile |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  | Contenuto | Accessibile al pubblico (mediante procedura di richiamo via Internet) | Dati accessibili al pubblico (su richiesta) | UFSP | CRS | Refdata | UST | Cantoni | Scuole universitarie | Scuole specializzate superiori |
+|  |  | Contenuto | Accessibile al pubblico <br>(mediante procedura di richiamo via Internet) | Dati accessibili <br>al pubblico <br>(su richiesta) | UFSP | CRS | Refdata | UST | Cantoni | Scuole universitarie | Scuole specializzate superiori |
 | 1 | Dati personali di base |  |  |  |  |  |  |  |  |  |  |
 | 1.1 | Nomi, cognome | X | I |  | C | A | B | B | B | D | D |
 | 1.2 | Cognomi precedenti | X | I |  | C | A | B | B | B | D | D |
@@ -307,7 +307,7 @@ Allegato
 | 1.5 | Sesso | X | I |  | C | A | B | B | B | D | D |
 | 1.6 | Lingua di corrispondenza | X |  | O | C | A | B | B | B | D | D |
 | 1.7 | Cittadinanze | X | I |  | C | A | B | B | B | D | D |
-| 1.8 | Numero d’assicurato AVS | X |  |  | C | A |  |  | B |  |  |
+| 1.8 | Numero AVS | X |  |  | C | A |  |  | B |  |  |
 | 1.9 | Numero d’identificazione delle persone (GLN) | X | I |  | C | B | A | C | B |  |  |
 | 1.10 | Numero d’identificazione delle imprese (IDI) | X | I |  | C | B | B | A | B |  |  |
 | 1.11 | Numero di registrazione CRS | Y | I |  | C | A | B | B | B |  |  |
@@ -357,7 +357,7 @@ Allegato
 | 5.10 | Misure disciplinari di cui all’art. 25 cpv. 1 LPSan fondate sul diritto cantonale con il motivo e la data della decisione | X |  |  | C | C |  |  | S |  |  |
 
 [^1]: RS 811.21
-[^2]: RS 831.10
+[^2]: Nuova espr. giusta l’all. n. II 30 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^3]: RS 414.20
 [^4]: GLN è l’acronimo di Global Location Number.
 [^5]: RS 172.041.1

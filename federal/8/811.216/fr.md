@@ -4,22 +4,22 @@ sr: "811.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/20"
 title: "Ordonnance du 13 décembre 2019 concernant le registre des professions de la santé (Ordonnance concernant le registre LPSan)"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/20/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-20-20200201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/20/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-20-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
 811.216
 
-Ordonnance<br>concernant le registre des professions de la santé
+Ordonnance <br>concernant le registre des professions de la santé
 
 (Ordonnance concernant le registre LPSan)
 
-du 13 décembre 2019 (Etat le 1<sup>er</sup> février 2020)
+du 13 décembre 2019 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 23, al. 3, 24, al. 4, 26, al. 5, et 28, al. 2, de la loi fédérale <br>du 30 septembre 2016 sur les professions de la santé (LPSan)[^1],
+vu les art. 23, al. 3, 24, al. 4, 26, al. 5, et 28, al. 2, de la loi fédérale du 30 septembre 2016 sur les professions de la santé (LPSan)[^1],
 
 arrête:
 
@@ -61,7 +61,7 @@ La CRS inscrit les données suivantes relatives aux professionnels de la santé 
 - b. date de naissance et sexe;
 - c. langue de correspondance;
 - d. nationalité(s);
-- e. numéro AVS visé à l’art. 50*e*, al. 1, de la loi fédérale 20 décembre 1946 sur l’assurance-vieillesse et survivants[^2];
+- e. numéro AVS[^2];
 - f. diplôme suisse visé à l’art. 12, al. 2, LPSan, date et pays d’établissement du diplôme;
 - g. diplôme étranger reconnu visé à l’art. 10, al. 1, LPSan, date et pays d’établissement du diplôme ainsi que date de la reconnaissance;
 - h. diplôme étranger vérifié visé à l’art. 15, al. 1, LPSan, date et pays d’établissement du diplôme et date de la vérification;
@@ -253,7 +253,7 @@ Tous les services participant au registre des professions de la santé prennent 
 
 ###### Art. 21 Modification d’autres actes
 
-...[^6]
+…[^6]
 
 ###### Art. 22 Dispositions transitoires
 
@@ -287,16 +287,18 @@ Annexe
 
 ## 2. Fournisseurs de données:
 
-| OFSP | Office fédéral de la santé publique (surveillance de la tenue du registre des professions de la santé) |  |  |  |  |  |  |  |  |  |  |
+| OFSP | Office fédéral de la santé publique (surveillance de la tenue du registre des professions de la santé) |
+|---|---|
+| CRS | Croix-Rouge suisse |
+| Cantons | Autorités compétentes pour l’octroi des autorisations de pratiquer et pour la surveillance |
+| Hautes écoles | Hautes écoles et autres institutions du domaine des hautes écoles |
+| Écoles supérieures | Écoles supérieures |
+| OFS | Office fédéral de la statistique |
+| Refdata | Fondation Refdata |
+
+|  | Champs de données du registre <br>des professions de la santé | Contenu et accès | Fournisseur de données responsable |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| CRS | Croix-Rouge suisse |  |  |  |  |  |  |  |  |  |  |
-| Cantons | Autorités compétentes pour l’octroi des autorisations de pratiquer et pour la surveillance |  |  |  |  |  |  |  |  |  |  |
-| Hautes écoles | Hautes écoles et autres institutions du domaine des hautes écoles |  |  |  |  |  |  |  |  |  |  |
-| Écoles supérieures | Écoles supérieures |  |  |  |  |  |  |  |  |  |  |
-| OFS | Office fédéral de la statistique |  |  |  |  |  |  |  |  |  |  |
-| Refdata | Fondation Refdata |  |  |  |  |  |  |  |  |  |  |
-|  | Champs de données du registre des professions de la santé | Contenu et accès |  |  | Fournisseur de données responsable |  |  |  |  |  |  |
-|  |  | Contenu | Accès libre en ligne (Internet) | Accès libre sur demande | OFSP | CRS | Refdata | OFS | Cantons | Hautes écoles | Écoles supérieures |
+|  |  | Contenu | Accès libre en ligne <br>(Internet) | Accès libre <br>sur demande | OFSP | CRS | Refdata | OFS | Cantons | Hautes écoles | Écoles supérieures |
 | 1 | Données personnelles de base |  |  |  |  |  |  |  |  |  |  |
 | 1.1 | Prénom(s), nom | X | I |  | C | A | B | B | B | D | D |
 | 1.2 | Nom(s) antérieur(s) | X | I |  | C | A | B | B | B | D | D |
@@ -355,7 +357,7 @@ Annexe
 | 5.10 | Mesures disciplinaires visées à l’art. 25, al. 1, LPSan fondées sur le droit cantonal, avec motif et date de la décision | X |  |  | C | C |  |  | S |  |  |
 
 [^1]: RS 811.21
-[^2]: RS 831.10
+[^2]: Nouvelle expression selon l’annexe ch. II 30 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^3]: RS 414.20
 [^4]: L’abréviation GLN signifie Global Location Number.
 [^5]: RS 172.041.1
