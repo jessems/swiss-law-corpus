@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210038/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ und der kantonalen Verwaltung (VOG RR)
 (vom 18. Juli 2007)1
 Der Regierungsrat,
 gestützt auf §§ 30 Abs. 2 und 38 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni
-2005 (OG RR)5,
+2005 (OG RR)3,
 beschliesst:
 
 1. Teil: Regierungsrat
@@ -294,13 +294,13 @@ Unterstützung der Mitglieder des Regierungsrates bei der Wahrnehmung ihrer Vert
 b. Betreuung von Aussenbeziehungen, die nicht in den Zuständigkeitsbereich einer Direktion fallen,
 c. Unterstützung des Regierungsrates beim Controlling der Aussenbeziehungen,
 d.24 Antragstellung an den Regierungsrat für die Berichterstattung
-gemäss § 34 q Abs. 2 des Kantonsratsgesetzes vom 5. April 19814.
+gemäss § 34 q Abs. 2 des Kantonsratsgesetzes vom 5. April 1981.
 2 Die Staatskanzlei kann die Erfüllung ihrer Aufgaben im Einzelfall
 dem Koordinationsgremium für Aussenbeziehungen (KAB) gemäss
 § 74 übertragen.
 a.
 
-§ 23.25 1 Die zuständige Direktion holt beim Regierungsrat in den VerhandlungsFällen von § 7 a OG RR5 ein Verhandlungsmandat ein. In weiteren mandate
+§ 23.25 1 Die zuständige Direktion holt beim Regierungsrat in den VerhandlungsFällen von § 7 a OG RR3 ein Verhandlungsmandat ein. In weiteren mandate
 Fällen der Aufnahme von Vertragsverhandlungen oder der Mitwirkung in interkantonalen Konferenzen und Gremien kann sie ein Mandat einholen.
 2 Das Verhandlungsmandat enthält insbesondere:
 a. Vorgehens- und Terminplanung,
@@ -343,7 +343,7 @@ des Regierungsrates
 
 § 27. 1 Die Kommunikationsabteilung des Regierungsrates unterstützt diesen bei seinen Informations- und Kommunikationsaufgaben
 und nimmt die Informationsaufgaben gemäss § 26 Abs. 2 lit. d und e
-OG RR5 wahr.
+OG RR3 wahr.
 2 Sie erfüllt insbesondere folgende Aufgaben:
 a. Orientierung der Öffentlichkeit über aktuelle Geschäfte und Beschlüsse des Regierungsrates,
 b. Information der Stimmberechtigten im Vorfeld kantonaler Volksabstimmungen,
@@ -570,12 +570,12 @@ nachvollziehbar zu kennzeichnen.35
 neuer Antrag eingereicht.
 
 E.36 Verhandlung und Beschlussfassung
-§ 47. 1 Wenn es die Umstände erfordern und keine Zeit für die AusserDurchführung einer Sitzung gemäss §§ 13 ff. OG RR5 zur Verfügung ordentliche
+§ 47. 1 Wenn es die Umstände erfordern und keine Zeit für die AusserDurchführung einer Sitzung gemäss §§ 13 ff. OG RR3 zur Verfügung ordentliche
 steht, kann die Regierungspräsidentin oder der Regierungspräsident Beschlussfassung
 einzelne Geschäfte schriftlich oder auf andere Weise verhandeln und
 beschliessen lassen.
 2 Diese Beschlüsse sind den in Sitzungen gefassten gleichgestellt.
-§ 48. 1 Das Begehren, einen Minderheitsantrag gemäss § 16 Abs. 4 MinderheitsOG RR5 im Protokoll vermerken zu lassen, ist unverzüglich nach der anträge
+§ 48. 1 Das Begehren, einen Minderheitsantrag gemäss § 16 Abs. 4 MinderheitsOG RR3 im Protokoll vermerken zu lassen, ist unverzüglich nach der anträge
 Beschlussfassung zu stellen und nachfolgend sobald als möglich zu
 begründen.
 2 Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
@@ -648,7 +648,7 @@ b. Förderung und Koordination der Nutzung von elektronischen Mitteln für den d
 c. Koordination und Unterstützung der Strategieumsetzung innerhalb der Verwaltung in den Bereichen Digitale Verwaltung und
 E-Government,
 d.7 Koordination der Umsetzung des Gesetzes über die Information
-und den Datenschutz vom 12. Februar 2007 (IDG)3 durch die kantonale Verwaltung,
+und den Datenschutz vom 12. Februar 2007 (IDG)2 durch die kantonale Verwaltung,
 e. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
 f.
 Postdienst und Weibeldienst,
@@ -743,7 +743,7 @@ b. die Unterstellung der Leitungen der Verwaltungseinheiten gemäss
 Anhang 2 dieser Verordnung,
 c. die Zuweisung der einzelnen Aufgabenbereiche,
 d. Vertretungsbefugnisse und Finanzkompetenzen,
-e.7 Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG3 erforderlichen
+e.7 Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG2 erforderlichen
 Regelungen.
 2 Vertretungsbefugnisse und Finanzkompetenzen werden schriftlich festgehalten.
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann ein
@@ -989,11 +989,11 @@ Inkrafttreten
 1
 
 OS 62, 273; Begründung siehe ABl 2007, 1333.
-LS 131.1.
-3 LS 170.4.
-4 LS 171.1.
-5 LS 172.1.
-6 LS 935.21.
+LS 170.4.
+3 LS 172.1.
+4 LS 412.100.
+5 LS 413.21.
+6 LS 413.31.
 7 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft
 seit 1. Oktober 2008.
 8 Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In
@@ -1117,6 +1117,14 @@ Kraft seit 1. Januar 2021.
 Kraft seit 1. Januar 2021.
 58 Eingefügt durch RRB vom 25. August 2021 (OS 76, 351; ABl 2021-09-10). In
 Kraft seit 1. November 2021.
+59 Eingefügt durch RRB vom 7. Juli 2021 (OS 76, 390; ABl 2021-07-16). In Kraft
+seit 1. Januar 2022.
+60 Fassung gemäss RRB vom 8. September 2021 (OS 76, 452; ABl 2021-09-24). In
+Kraft seit 1. Januar 2022.
+61 Aufgehoben durch RRB vom 8. September 2021 (OS 76, 452; ABl 2021-09-24).
+In Kraft seit 1. Januar 2022.
+62 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 594; ABl 2021-10-29). In
+Kraft seit 1. Januar 2022.
 
 1. 1. 22 - 115
 
@@ -1176,6 +1184,7 @@ B. Sicherheitsdirektion14, 16, 18
 13. Fonds zur Bekämpfung der Lotteriespielsucht
 14. Feuerwehrwesen, Feuerpolizei und Gebäudeversicherung
 15.26 Intervention gegen häusliche Gewalt
+16.59 Forensisches Institut Zürich
 
 C. Finanzdirektion32
 1.
@@ -1256,23 +1265,15 @@ durch Personen im Ausland
 E. Gesundheitsdirektion32
 1.
 
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-
 Gesundheitswesen, einschliesslich Bewilligungen und Aufsicht, Epidemiewesen, Gesundheitsförderung, Prävention sowie Krankentransport- und Rettungswesen
-Gesundheitsversorgung, einschliesslich Spital- und Pflegeversorgung
-Bestattungswesen
-Kranken- und Unfallversicherungswesen, einschliesslich Spitalfinanzierung
+2.60 Gesundheitsversorgung, einschliesslich Spital-, Pflege- und ambulante Versorgung
+3. Bestattungswesen
+4. Kranken- und Unfallversicherungswesen, einschliesslich Spitalfinanzierung
 und Prämienverbilligung
-Kantonsapotheke
-Heilmittel und Betäubungsmittel
-Lebensmittel, Gebrauchsgegenstände und Chemikalien
-Veterinärwesen, einschliesslich Prävention und Bekämpfung von Tierseuchen,
+5. Kantonsapotheke
+6. Heilmittel und Betäubungsmittel
+7. Lebensmittel, Gebrauchsgegenstände und Chemikalien
+8. Veterinärwesen, einschliesslich Prävention und Bekämpfung von Tierseuchen,
 Tierschutz, Tierische Primärproduktion, Hundehaltung und Findeltiermeldestelle
 
 F. Bildungsdirektion32
@@ -1419,17 +1420,14 @@ a. Zürcher Verkehrsverbund ZVV
 
 172.11
 5. Gesundheitsdirektion11, 12
-5.1 Verwaltungseinheiten mit Amtsstruktur32
-a. Psychiatrische Universitätsklinik Zürich
-b. Integrierte Psychiatrie Winterthur
-c. Kantonsapotheke
-d. Kantonale Heilmittelkontrolle
-e.30 Kantonales Labor
-f. Veterinäramt
-5.2 Weitere Verwaltungseinheiten10
-a.31 Abteilung Gesundheitsberufe und Bewilligungen
-b. Kantonsärztlicher Dienst
-c. Kantonszahnärztlicher Dienst
+5.1 Verwaltungseinheiten mit Amtsstruktur32, 60
+a. Amt für Gesundheit
+b. Kantonsapotheke
+c. Kantonale Heilmittelkontrolle
+d.30 Kantonales Labor
+e. Veterinäramt
+5.2 Administrativ angegliederte Einheiten60
+a. Kantonale Ethikkommission
 6. Bildungsdirektion
 6.1 Verwaltungseinheiten mit Amtsstruktur
 a. Volksschulamt
@@ -1492,9 +1490,9 @@ soweit der Kanton zuständig ist.
 Ordnungsbussen gemäss Art. 943 OR.
 a. Festlegung des Zutrittsalters zu öffentlichen Filmvorführungen gemäss § 6 Abs. 1
 des Gesetzes über den Jugendschutz bei
-öffentlichen Filmvorführungen und Trägermedien vom 26. November 2018 (JFTG)6,
+öffentlichen Filmvorführungen und Trägermedien vom 26. November 2018 (JFTG),
 b. Anordnung von verwaltungsrechtlichen
-Massnahmen gemäss § 10 Abs. 1 JFTG6.
+Massnahmen gemäss § 10 Abs. 1 JFTG.
 
 2. Sicherheitsdirektion22
 2.1
@@ -1537,48 +1535,19 @@ c.31 Alle Aufgaben gemäss Seilbahngesetz
 und Personenbeförderungsgesetz.
 
 5. Gesundheitsdirektion8, 12, 32
-5.111
-5.230
+5.111 Veterinäramt
+5.230 Kantonales Labor
 5.3
-5.411
-5.5
-
-5.9
-
-Veterinäramt
-Kantonales Labor
 Kantonsapotheke
-Heilmittelkontrolle
-Psychiatrische Universitätsklinik
-Zürich
-Integrierte Psychiatrie Winterthur
-Kinder- und Jugendpsychiatrischer
-Dienst
-Abteilung Gesundheitsberufe
-und Bewilligungen
-Kantonsärztlicher Dienst
-
-5.10
-
-Kantonszahnärztlicher Dienst
-
-5.6
-5.7
-5.8
+5.460 Kantonale Heilmittelkontrolle
+5.560 Amt für Gesundheit
+5.6–5.1061
 
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
 Gesamter Aufgabenbereich.
-Gesamter Aufgabenbereich.
-Gesamter Aufgabenbereich.
-Gesamter Aufgabenbereich unter Vorbehalt von
-personalrechtlichen Anordnungen.
-Gesamter Aufgabenbereich unter Vorbehalt von
-personalrechtlichen Anordnungen.
-Gesamter Aufgabenbereich unter Vorbehalt von
-personalrechtlichen Anordnungen.
 
 6. Bildungsdirektion9
 6.1 Hochschulamt
@@ -1618,9 +1587,11 @@ e. Anerkennung von Kursen in heimatlicher
 Sprache und Kultur gestützt auf § 15 VSG,
 f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt
 auf § 62 Abs. 3 VSG,
-g.32 Beitragsberechtigung von Sonderschulen
-und Schulheimen gemäss § 65 Abs. 1
-VSG,
+g.62 Beitragsberechtigung von Spitalschulen
+gemäss § 62 a VSG4, § 31 Abs. 4 des
+Mittelschulgesetzes vom 13. Juni 19995
+und § 36 a Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die
+Berufsbildung vom 14. Januar 20086,
 h.44 Aufsicht sowie aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den
 Gemeinden gestützt auf § 73 VSG,
 i.47 Anordnungen im Zusammenhang mit dem
