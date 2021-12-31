@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Loi fédérale du 5 octobre 2001 sur la protection des designs (Loi sur les designs, LDes)"
 short: "LDes"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-2002-226-20190401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-226-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des designs
 
 (Loi sur les designs, LDes)
 
-du 5 octobre 2001 (Etat le 1<sup>er</sup> avril 2019)
+du 5 octobre 2001 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -77,9 +77,9 @@ Le droit sur un design appartient à la personne qui a effectué le dépôt en p
 
 <sup>2</sup> Si plusieurs personnes ont créé ensemble le design, elles sont autorisées à le déposer en commun, sauf convention contraire.
 
-## Section 3 Etendue de la protection et effets
+## Section 3 Étendue de la protection et effets
 
-###### Art. 8 Etendue de la protection
+###### Art. 8 Étendue de la protection
 
 La protection du droit sur un design s’étend aux designs qui présentent les mêmes caractéristiques essentielles et qui, de ce fait, dégagent la même impression générale qu’un design enregistré.
 
@@ -135,7 +135,7 @@ Jusqu’à l’inscription du transfert:
 
 <sup>1</sup> Le titulaire peut autoriser des tiers à utiliser, à titre exclusif ou non, le droit sur le design ou certains droits en découlant.
 
-<sup>2</sup> A la demande de l’une des personnes concernées, la licence est inscrite dans le registre. Elle devient ainsi opposable à tout droit acquis postérieurement découlant du design.
+<sup>2</sup> À la demande de l’une des personnes concernées, la licence est inscrite dans le registre. Elle devient ainsi opposable à tout droit acquis postérieurement découlant du design.
 
 ###### Art. 16 Usufruit et droit de gage
 
@@ -153,7 +153,7 @@ Le droit sur un design peut être l’objet de mesures d’exécution forcée.
 
 ###### Art. 18[^5]
 
-<sup>1</sup> Quiconque participe à une procédure administrative prévue dans la présente loi sans avoir de domicile ou de siège en Suisse doit élire un domicile de notification en Suisse, à moins que le droit international ou l’autorité étrangère compétente n’autorise la notification directe dans l’Etat considéré.
+<sup>1</sup> Quiconque participe à une procédure administrative prévue dans la présente loi sans avoir de domicile ou de siège en Suisse doit élire un domicile de notification en Suisse, à moins que le droit international ou l’autorité étrangère compétente n’autorise la notification directe dans l’État considéré.
 
 <sup>2</sup> L’Institut fédéral de la Propriété intellectuelle (IPI) est autorisé à remettre à l’autorité étrangère compétente une déclaration indiquant que, dans le domaine de la propriété intellectuelle, la Suisse autorise la notification directe sur son territoire si la réciprocité lui est accordée.
 
@@ -190,9 +190,9 @@ Le dépôt crée la présomption de la nouveauté et de l’originalité du desi
 
 ###### Art. 22 Conditions et effets de la priorité
 
-<sup>1</sup> Lorsqu’un design a été légalement déposé pour la première fois dans un autre Etat partie à la Convention d’Union de Paris du 20 mars 1883 pour la protection de la propriété industrielle[^9], ou que le dépôt a effet dans l’un de ces Etats, le déposant ou son ayant cause peut revendiquer la date du premier dépôt pour déposer le même design en Suisse, à condition que le dépôt en Suisse ait lieu dans les six mois qui suivent le premier dépôt.
+<sup>1</sup> Lorsqu’un design a été légalement déposé pour la première fois dans un autre État partie à la Convention d’Union de Paris du 20 mars 1883 pour la protection de la propriété industrielle[^9], ou que le dépôt a effet dans l’un de ces États, le déposant ou son ayant cause peut revendiquer la date du premier dépôt pour déposer le même design en Suisse, à condition que le dépôt en Suisse ait lieu dans les six mois qui suivent le premier dépôt.
 
-<sup>2</sup> Le premier dépôt dans un Etat accordant la réciprocité à la Suisse déploie les mêmes effets que le premier dépôt dans un Etat partie à la Convention d’Union de Paris.
+<sup>2</sup> Le premier dépôt dans un État accordant la réciprocité à la Suisse déploie les mêmes effets que le premier dépôt dans un État partie à la Convention d’Union de Paris.
 
 ###### Art. 23 Règles de forme
 
@@ -246,7 +246,7 @@ Le dépôt crée la présomption de la nouveauté et de l’originalité du desi
 
 <sup>2</sup> Le dossier des designs enregistrés peut également être consulté. Le Conseil fédéral ne peut restreindre le droit à la consultation du dossier qu’à la condition que le secret de fabrication ou d’affaires ou d’autres intérêts prépondérants s’y opposent.
 
-<sup>3</sup> A titre exceptionnel, le dossier peut être consulté avant l’inscription, pour autant que cela reste sans effets sur les conditions et la portée de la protection (art. 2 à 17). Le Conseil fédéral règle les modalités.
+<sup>3</sup> À titre exceptionnel, le dossier peut être consulté avant l’inscription, pour autant que cela reste sans effets sur les conditions et la portée de la protection (art. 2 à 17). Le Conseil fédéral règle les modalités.
 
 ###### Art. 28 Radiation de l’enregistrement
 
@@ -287,7 +287,7 @@ La poursuite de la procédure est exclue en cas d’inobservation des délais:
 - a. impartis pour présenter la requête de poursuite de la procédure;
 - b. impartis pour revendiquer une priorité.
 
-## Section 2 …
+## Section 2 ...
 
 ###### Art. 32[^15]
 
@@ -384,79 +384,79 @@ Même en cas d’acquittement, le tribunal peut ordonner la confiscation ou la d
 
 La poursuite pénale incombe aux cantons.
 
-## Section 5 Intervention de l’Administration des douanes
+## Section 5 <br>Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^25]
 
-###### Art. 46 Dénonciation d’objets suspects[^25]
+###### Art. 46 Dénonciation d’objets suspects[^26]
 
-<sup>1</sup> L’Administration des douanes est habilitée à informer le titulaire d’un design déposé lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes.[^26]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’un *design* déposé lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes.[^27]
 
-<sup>2</sup> Dans ce cas, l’Administration des douanes est habilitée à retenir les objets pendant trois jours ouvrables afin de permettre au titulaire de déposer une demande en vertu de l’art. 47.
+<sup>2</sup> Dans ce cas, l’OFDF[^28] est habilité à retenir les objets pendant trois jours ouvrables afin de permettre au titulaire de déposer une demande en vertu de l’art. 47.
 
 ###### Art. 47 Demande d’intervention
 
-<sup>1</sup> Lorsque le titulaire d’un design déposé ou le preneur de licence qui a qualité pour agir ont des indices concrets permettant de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes, ils peuvent demander par écrit à l’Administration des douanes de refuser la mainlevée de ces objets.[^27]
+<sup>1</sup> Lorsque le titulaire d’un design déposé ou le preneur de licence qui a qualité pour agir ont des indices concrets permettant de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF de refuser la mainlevée de ces objets.[^29]
 
-<sup>2</sup> Le requérant fournit à l’Administration des douanes toutes les indications dont il dispose et dont celle-ci a besoin pour statuer sur la demande; il lui remet notamment une description précise des objets.
+<sup>2</sup> Le requérant fournit à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur la demande; il lui remet notamment une description précise des objets.
 
-<sup>3</sup> L’Administration des douanes statue définitivement. Elle peut percevoir une taxe pour couvrir les frais administratifs.
+<sup>3</sup> L’OFDF statue définitivement. Il peut percevoir une taxe pour couvrir les frais administratifs.
 
 ###### Art. 48 Rétention des objets
 
-<sup>1</sup> Lorsque, à la suite d’une demande déposée en vertu de l’art. 47, al. 1, l’Administration des douanes a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie, elle en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des objets, d’autre part.[^28]
+<sup>1</sup> Lorsque, à la suite d’une demande déposée en vertu de l’art. 47, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des objets, d’autre part.[^30]
 
-<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’Administration des douanes retient les objets en cause durant dix jours ouvrables au plus à compter de la communication prévue à l’al. 1.
+<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’OFDF retient les objets en cause durant dix jours ouvrables au plus à compter de la communication prévue à l’al. 1.
 
-<sup>3</sup> Si les circonstances le justifient, l’Administration des douanes peut retenir les objets en cause durant un délai supplémentaire de dix jours ouvrables au plus.
+<sup>3</sup> Si les circonstances le justifient, l’OFDF peut retenir les objets en cause durant un délai supplémentaire de dix jours ouvrables au plus.
 
-###### Art. 48a[^29] Echantillons
+###### Art. 48a[^31] Échantillons
 
-<sup>1</sup> Sur demande, l’Administration des douanes est habilitée, pendant la durée de la rétention des objets, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les objets retenus.
+<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des objets, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les objets retenus.
 
 <sup>2</sup> Le requérant supporte les frais liés au prélèvement et à l’envoi des échantillons.
 
 <sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
 
-###### Art. 48b[^30] Protection des secrets de fabrication ou d’affaires
+###### Art. 48b[^32] Protection des secrets de fabrication ou d’affaires
 
-<sup>1</sup> En même temps que la communication visée à l’art. 48, al. 1 l’Administration des douanes informe le déclarant, le possesseur ou le propriétaire des objets de la possibilité, prévue à l’art. 48*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les objets retenus.
+<sup>1</sup> En même temps que la communication visée à l’art. 48, al. 1 l’OFDF informe le déclarant, le possesseur ou le propriétaire des objets de la possibilité, prévue à l’art. 48*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les objets retenus.
 
 <sup>2</sup> Le déclarant, le possesseur ou le propriétaire des objets peut demander d’assister à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
 
-<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des objets, l’Administration des douanes peut refuser la remise d’échantillons.
+<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des objets, l’OFDF peut refuser la remise d’échantillons.
 
-###### Art. 48c[^31] Demande de destruction des objets
+###### Art. 48c[^33] Demande de destruction des objets
 
-<sup>1</sup> Lorsqu’il dépose une demande en vertu de l’art. 47, al. 1 le requérant peut demander par écrit à l’Administration des douanes la destruction des objets.
+<sup>1</sup> Lorsqu’il dépose une demande en vertu de l’art. 47, al. 1 le requérant peut demander par écrit à l’OFDF la destruction des objets.
 
-<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’Administration des douanes en informe le déclarant, le possesseur ou le propriétaire des objets dans le cadre de l’information visée à l’art. 48, al. 1.
+<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF en informe le déclarant, le possesseur ou le propriétaire des objets dans le cadre de l’information visée à l’art. 48, al. 1.
 
 <sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 48, al. 2 et 3 pour l’obtention de mesures provisionnelles.
 
-###### Art. 48d[^32] Approbation
+###### Art. 48d[^34] Approbation
 
 <sup>1</sup> La destruction des objets requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
 <sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des objets ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 48, al. 2 et 3.
 
-###### Art. 48e[^33] Moyens de preuve
+###### Art. 48e[^35] Moyens de preuve
 
-Avant la destruction des produits, l’Administration des douanes prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
+Avant la destruction des produits, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
-###### Art. 48f[^34] Dommages-intérêts
+###### Art. 48f[^36] Dommages-intérêts
 
 <sup>1</sup> Si la destruction des objets se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
 <sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des objets donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
 
-###### Art. 48g[^35] Coûts
+###### Art. 48g[^37] Coûts
 
 <sup>1</sup> Le requérant supporte les frais liés à la destruction des objets.
 
 <sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 48*e* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 48*f*, al. 1.
 
-###### Art. 49[^36] Déclaration de responsabilité et dommages-intérêts
+###### Art. 49[^38] Déclaration de responsabilité et dommages-intérêts
 
-<sup>1</sup> Si la rétention des objets risque d’occasionner un dommage, l’Administration des douanes peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, elle peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
+<sup>1</sup> Si la rétention des objets risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
 <sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des objets et par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.
 
@@ -486,7 +486,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2002[^37]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2002[^39]
 
 Annexe
 
@@ -496,13 +496,13 @@ Annexe
 
 I
 
-La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^38] est abrogée.
+La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^40] est abrogée.
 
 II
 
 Le droit en vigueur est modifié comme suit:
 
-…[^39]
+...[^41]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
@@ -528,18 +528,20 @@ Le droit en vigueur est modifié comme suit:
 [^22]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^23]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^24]: RS 313.0
-[^25]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^26]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^27]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^28]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^29]: Introduit par l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^30]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^31]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^25]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^26]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^27]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^28]: Nouvelle expression selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
+[^29]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^30]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^31]: Introduit par l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^32]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^33]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^34]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^35]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^36]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^37]: ACF du 8 mars 2002
-[^38]: [RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3]
-[^39]: Les mod. peuvent être consultées au RO 2002 1456.
+[^36]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^37]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^38]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^39]: ACF du 8 mars 2002
+[^40]: [RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3]
+[^41]: Les mod. peuvent être consultées au RO 2002 1456.
