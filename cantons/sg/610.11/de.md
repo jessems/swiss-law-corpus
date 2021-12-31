@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/189278/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/238289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14623"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 610.11
 
 Landwirtschaftsverordnung
-vom 17. September 2002 (Stand 1. Juni 2020)
+vom 17. September 2002 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -42,7 +42,7 @@ Vollzug
 a) Landwirtschaftsamt
 
 Das Landwirtschaftsamt:
-a)* vollzieht die Landwirtschaftsgesetzgebung 4, soweit die kantonale Gesetzgebung5 nichts anderes bestimmt;
+a)* vollzieht die Landwirtschaftsgesetzgebung4, soweit die kantonale Gesetzgebung5 nichts anderes bestimmt;
 b)* sorgt für eine rationelle Abwicklung der gesetzlich vorgeschriebenen Kontrollen und koordiniert die Zusammenarbeit mit anderen Stellen.
 1
 
@@ -64,15 +64,15 @@ nGS 37–92
 610.11
 Art. 3*
 
-b) Landwirtschaftliche Kreditgenossenschaft des Kantons St.Gallen 6
+b) Landwirtschaftliche Kreditgenossenschaft des Kantons St.Gallen6
 
 Die Landwirtschaftliche Kreditgenossenschaft des Kantons St.Gallen vollzieht die
 Vorschriften über:
 a) Beiträge an:
 1. landwirtschaftliche Gebäude;7
 2. die Unterstützung von Projekten zur regionalen Entwicklung sowie zur
-Förderung von einheimischen und regionalen Produkten; 8
-3. Bauten gewerblicher Kleinbetriebe im Berggebiet; 9
+Förderung von einheimischen und regionalen Produkten;8
+3. Bauten gewerblicher Kleinbetriebe im Berggebiet;9
 b) Kredite für Strukturverbesserungen;10
 c) Betriebshilfe.11
 1
@@ -85,8 +85,8 @@ Das Amt für Verbraucherschutz und Veterinärwesen vollzieht die Vorschriften
 über:
 a) den Schutz von Ursprungsbezeichnungen und geographischen Angaben für
 landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse12, ausgenommen die Mitwirkung im Eintragungsverfahren;
-b)* die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel; 13
-c)* das Inverkehrbringen von Pflanzenschutzmitteln 14, ausgenommen die Anwendung der Pflanzenschutzmittel in der Landwirtschaft;
+b)* die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel;13
+c)* das Inverkehrbringen von Pflanzenschutzmitteln14, ausgenommen die Anwendung der Pflanzenschutzmittel in der Landwirtschaft;
 d) das Inverkehrbringen von Düngern;15
 1
 
@@ -256,7 +256,7 @@ von Landschaftsqualitätsprojekten.
 1
 
 Das Landwirtschaftsamt erlässt Weisungen zur Überprüfung der Geodaten. Die
-politische Gemeinde überprüft nach diesen Weisungen die Geodaten 29, insbesondere die Übereinstimmung mit der amtlichen Vermessung und den Bewirtschaftungseinheiten (Geobasisdatensatz 153.6).
+politische Gemeinde überprüft nach diesen Weisungen die Geodaten29, insbesondere die Übereinstimmung mit der amtlichen Vermessung und den Bewirtschaftungseinheiten (Geobasisdatensatz 153.6).
 2
 
 2. Kantonsbeiträge*
@@ -329,7 +329,7 @@ Art. 10
 Weitergabe
 
 Das Landwirtschaftsamt gewährt amtlichen Stellen Zugang zu den Betriebsdaten,
-soweit dies für den Vollzug der Gesetzgebung über die Landwirtschaft 30, den Tierschutz31, die Raumplanung32, den Umweltschutz33, den Gewässerschutz34, die Tierseuchen35 sowie den Natur- und Heimatschutz36 notwendig ist.
+soweit dies für den Vollzug der Gesetzgebung über die Landwirtschaft30, den Tierschutz31, die Raumplanung32, den Umweltschutz33, den Gewässerschutz34, die Tierseuchen35 sowie den Natur- und Heimatschutz36 notwendig ist.
 1
 
 4. Kantonale Betriebe und Produktionsstätten37*
@@ -453,7 +453,7 @@ Art. 17
 Beiträge zur Registrierung40
 
 Mit Beiträgen unterstützt wird die Registrierung von Ursprungsbezeichnungen
-und geographischen Angaben nach dem Bundesrecht. 41
+und geographischen Angaben nach dem Bundesrecht.41
 1
 
 Anrechenbar sind die Kosten für die Ausarbeitung von Unterlagen, die für die
@@ -540,7 +540,7 @@ a) Beitragsvoraussetzungen45
 
 Viehschauen werden mit Beiträgen unterstützt, wenn sie:
 a) einen Vergleich der züchterischen Qualität ermöglichen;
-b) von anerkannten Zuchtorganisationen 46 durchgeführt werden;
+b) von anerkannten Zuchtorganisationen46 durchgeführt werden;
 c) eine fachlich anerkannte Beurteilung beinhalten.
 1
 
@@ -685,7 +685,7 @@ Vor Erteilung der Bewilligung wird das Amt für Natur, Jagd und Fischerei angeh�
 
 3
 
-Neuanpflanzungen, die nicht der Weinerzeugung dienen, sind meldepflichtig. 53
+Neuanpflanzungen, die nicht der Weinerzeugung dienen, sind meldepflichtig.53
 
 Art. 31a*
 1
@@ -922,7 +922,7 @@ Vorsitzender;
 SR 916.140.
 
 610.11
-b) vier weitere Mitglieder, die vom Kantonschemiker 68 auf eine Amtsdauer von
+b) vier weitere Mitglieder, die vom Kantonschemiker68 auf eine Amtsdauer von
 vier Jahren ernannt werden.
 Art. 42b*
 
@@ -934,7 +934,7 @@ Erlasses durch.
 
 2
 
-Sie erstattet dem Kantonschemiker 69 Bericht über das Prüfungsergebnis.
+Sie erstattet dem Kantonschemiker69 Bericht über das Prüfungsergebnis.
 
 Art. 42c*
 
@@ -1001,13 +1001,13 @@ Art. 45
 
 Überbrückungsmassnahmen73
 
-Besteht keine Nachfolgeregelung, können ausserordentliche Beiträge an Strukturverbesserungen im Tier- und Gewässerschutz 74 gewährt werden, wenn:
+Besteht keine Nachfolgeregelung, können ausserordentliche Beiträge an Strukturverbesserungen im Tier- und Gewässerschutz74 gewährt werden, wenn:
 a) eine Massnahme zur Erfüllung des ökologischen Leistungsnachweises notwendig ist;
 b) die Bewirtschafterin oder der Bewirtschafter wenigstens 45 und höchstens 60
 Jahre alt ist;
 c) die Existenz nur durch die Weiterführung der landwirtschaftlichen Tätigkeit
 gesichert werden kann;
-d) die Voraussetzungen für ordentliche einzelbetriebliche Strukturverbesserungsmassnahmen nach dem Bundesrecht 75 mit Ausnahme der längerfristigen
+d) die Voraussetzungen für ordentliche einzelbetriebliche Strukturverbesserungsmassnahmen nach dem Bundesrecht75 mit Ausnahme der längerfristigen
 Existenzsicherung76 erfüllt sind.
 1
 
@@ -1030,7 +1030,7 @@ Art. 48
 
 Bemessung78
 
-Die Höhe der Entschädigung für Beratung und andere kantonale Dienstleistungen, die im privaten Interesse liegen, richtet sich nach dem Sach- und Zeitauf wand.*
+Die Höhe der Entschädigung für Beratung und andere kantonale Dienstleistungen, die im privaten Interesse liegen, richtet sich nach dem Sach- und Zeitaufwand.*
 1
 
 Der Ansatz für die Entschädigung des Zeitaufwandes entspricht dem durchschnittlichen Besoldungsaufwand zuzüglich einem Gemeinkostenzuschlag von einem Drittel.
@@ -1369,6 +1369,7 @@ Anhang A
 Anhang B
 Anhang Bbis
 Anhang C
+Anhang C
 
 Änderungstyp
 eingefügt
@@ -1393,6 +1394,7 @@ Inhalt geändert
 Inhalt geändert
 eingefügt
 eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
 45–94
@@ -1417,6 +1419,7 @@ nGS-Fundstelle
 2016-013
 2016-013
 2015-041
+2021-075
 
 Erlassdatum
 17.08.2010
@@ -1441,6 +1444,7 @@ Erlassdatum
 10.11.2015
 10.11.2015
 09.12.2014
+19.10.2021
 
 Vollzugsbeginn
 keine Angabe
@@ -1465,6 +1469,7 @@ keine Angabe
 01.01.2016
 01.01.2016
 01.01.2015
+01.01.2022
 
 Änderungstyp
 Grunderlass
@@ -1477,7 +1482,6 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -1502,13 +1506,11 @@ nGS-Fundstelle
 45–94
 45–94
 45–94
-45–94
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 17.09.2002
 16.06.2009
-17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1543,7 +1545,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
@@ -1562,10 +1563,10 @@ Art. 36
 Art. 37
 Art. 38
 Art. 39
-Art. 40
 
 610.11
 Erlassdatum
+17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1619,6 +1620,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1650,6 +1652,7 @@ keine Angabe
 01.07.2017
 
 Bestimmung
+Art. 40
 Art. 41
 Art. 41a
 Art. 41b
@@ -1693,17 +1696,15 @@ Art. 4a
 
 16.05.2017
 20.11.2018
-20.11.2018
 
 01.07.2017
-01.01.2019
 01.01.2019
 
 Art. 4a, Abs. 1
 Art. 46
-Art. 47
 
 Änderungstyp
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1746,9 +1747,9 @@ eingefügt
 Artikeltitel geändert
 geändert
 aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+45–94
 45–94
 45–94
 45–94
@@ -1791,20 +1792,36 @@ nGS-Fundstelle
 2017-043
 2017-043
 2019-013
-2019-013
 
 21
 
 610.11
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
+20.11.2018
 23.06.2020
-01.06.2020
-Anhang A
+19.10.2021
 
 22
 
-Änderungstyp nGS-Fundstelle
-Inhalt geändert 2020-056
+Vollzugsbeginn
+01.01.2019
+01.06.2020
+01.01.2022
+
+Bestimmung
+Art. 47
+Anhang A
+Anhang C
+
+Änderungstyp
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2019-013
+2020-056
+2021-075
 
 610.11
 Anhang A1, 2
@@ -1991,7 +2008,7 @@ vember 2013, SR 817.022.110.
 6	Vgl. Anlage 14 von Anhang 2 zur Verordnung des EDI über alkoholische Getränke vom 29. No­
 vember 2013, SR 817.022.110.
 
-610.11
+610.11
 Anhang C1
 
 Umsetzungskonzept für Landschaftsqualitätsbeiträge
@@ -2030,7 +2047,7 @@ Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-041.
 Art. 63 f. und Art. 115 Abs. 10 der eidgenössischen Direktzahlungsverordnung (SR 910.13;
 abgekürzt DZV) sowie Ziff. 4.1 von Anhang 7 zur DZV.
 
-610.11
+610.11
 3.5 Gleichbehandlung aller Projekte im Kanton:
 a)	einheitlicher Massnahmenkatalog (siehe unten Ziff. 5.5) mit gleichen Beitragssätzen für alle Projekte;
 b) gleiche finanzielle Bedingungen für alle Projekte.
@@ -2066,7 +2083,7 @@ Art. 64 Abs. 4 DZV).
 
 Vgl. Ziff. 1 der Richtlinie Landschaftsqualitätsbeitrag des BLW vom 7. November 2013.
 
-610.11
+610.11
 5
 
 Ausgestaltung des Beitragssystems
@@ -2105,7 +2122,7 @@ desmitteln für die Jahre 2014 bis 2017 beträgt je Jahr höchstens:
 Plafond von 10,296 Mio. Franken für Landschaftsqualitätsbeiträge aus
 Bundesmitteln (gemäss Mitteilung des BLW vom 28. Januar 2014).
 
-610.11
+610.11
 5.4 Beitragssätze von Bund und Kanton:
 a)	Es werden ein jährlicher Grundbeitrag sowie einmalige und jährlich wiederkehrende Beiträge für Massnahmen zur Verbesserung der Landschaftsqualität gewährt.
 Die Höchstsätze des Bundes auf Stufe Betrieb werden für den Kanton überb)	
@@ -2171,7 +2188,11 @@ d) einmalige Massnahmen.
 
 Landwirtschaftsamt.
 
-610.11
+610.11
+5.7	Verwendung freier Landschaftsqualitätsbeiträge5
+	Unterschreitet innerhalb eines Landschaftsqualitätsprojekts der Mittelbedarf
+Fr. 133.33 je ha LN und Fr. 88.89 je NST, können die freien Mittel im jeweiligen
+Beitragsjahr gemäss Massnahmenkatalog (siehe oben Ziff. 5.5) zuhanden anderer Landschaftsqualitätsprojekte für zusätzliche Landschaftsqualitätsbeiträge, die keine wiederkehrenden Beiträge auslösen, verwendet werden.
 6
 
 Vorgaben für den Projektablauf
@@ -2192,9 +2213,19 @@ Aufgaben der Projektträgerschaft
 
 7.1 Die Trägerschaft eines Landschaftsqualitätsprojekts:
 a)	ist für die Projektleitung zuständig und in allen Projektbelangen Ansprechpartnerin für das Landwirtschaftsamt und die Akteure im Projekt;
-b)	ist für die Finanzierung des Projekts besorgt. Gesuche um Coaching-Beiträge5 für die Projekterarbeitung müssen beim Landwirtschaftsamt eingereicht werden. Die Restkosten der Projekterarbeitung sind von der Trägerschaft zu beschaffen;
+b)	ist für die Finanzierung des Projekts besorgt. Gesuche um Coaching-Beiträge6 für die Projekterarbeitung müssen beim Landwirtschaftsamt eingereicht werden. Die Restkosten der Projekterarbeitung sind von der Trägerschaft zu beschaffen;
 c)	ist für die Ausarbeitung des Projektgesuchs zuständig, das dem Landwirtschaftsamt eingereicht wird. Die Anforderungen an dieses Projektgesuch
-richten sich nach den Vorgaben des Bundes6;
+richten sich nach den Vorgaben des Bundes7;
+
+5	Eingefügt durch VIII. Nachtrag vom 19. Oktober 2021, nGS 2021-075.
+6	Die auf Grundlage eines Mandats erbrachten und von der Trägerschaft bezahlten Leistungen
+können vom Bund mit 50 Prozent der fakturierten und von der Trägerschaft bezahlten Kosten
+oder höchstens Fr. 20 000.– unterstützt werden (vgl. Art. 136 Abs. 3bis des Bundesgesetzes
+über die Landwirtschaft [SR 910.1; abgekürzt LwG]).
+7
+Siehe www.landwirtschaft.sg.ch > Direktzahlungen > Landschaftsqualitätsbeiträge.
+
+610.11
 d)	reicht das Projektgesuch bis zum 31. August des Vorjahres beim Landwirtschaftsamt ein. Sie erhält bis Ende März (des Beitragsjahres) eine Rückmeldung;
 e)	schliesst mit dem Landwirtschaftsamt einen Vertrag ab (siehe oben Ziff. 4),
 der die Rechte und Pflichten der Partner bestimmt;
@@ -2205,14 +2236,6 @@ jährlich auch für Betriebe, die im Verlauf der achtjährigen Projektperiode
 ins Projekt einsteigen. Die Trägerschaft erfasst sämtliche Massnahmen und
 reicht sie zusammen mit dem durch die Landwirtin bzw. den Landwirt
 unterzeichneten Vertrag (siehe oben Ziff. 4.6) beim Landwirtschaftsamt ein;
-5	Die auf Grundlage eines Mandats erbrachten und von der Trägerschaft bezahlten Leistungen
-können vom Bund mit 50 Prozent der fakturierten und von der Trägerschaft bezahlten Kosten
-oder höchstens Fr. 20 000.– unterstützt werden (vgl. Art. 136 Abs. 3bis des Bundesgesetzes
-über die Landwirtschaft [SR 910.1; abgekürzt LwG]).
-6
-Siehe www.landwirtschaft.sg.ch > Direktzahlungen > Landschaftsqualitätsbeiträge.
-
-610.11
 g)	stellt die Projektumsetzung sicher, stellt dem Landwirtschaftsamt die für
 die Beitragsauszahlung notwendigen Informationen zur Verfügung und ist
 für das Berichtwesen zuständig. Dazu gehört auch eine jährliche Finanzplanung unter Berücksichtigung der Prioritätenordnung nach Ziff. 5.6
