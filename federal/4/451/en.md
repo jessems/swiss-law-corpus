@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
 title: "Federal Act of 1 July 1966 on the Protection of Nature and Cultural Heritage (NCHA)"
 short: "NCHA"
 lang: "en"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20200401/en/xml/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20200401-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20220101-en-xml-25.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act<br>on the Protection of Nature and Cultural Heritage
 
-(NCHA)**<sup>[^1]</sup>**
+(NCHA)<sup>[^1]</sup>
 
-of 1 July 1966 (Status as of 1 April 2020)
+of 1 July 1966 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -49,7 +49,7 @@ The aim of this Act, subject to the authority of the Confederation under Article
 
 The fulfilment of federal tasks as defined in Article 24<sup>sexies</sup> paragraph 2 of the Federal Constitution[^12] is taken to mean in particular:[^13]
 
-- a.[^14] the planning, construction and alteration of works and installations by the Confederation, its institutions and enterprises, such as buildings and installations of the federal administration, national roads, and buildings and installations of the Swiss Federal Railways;
+- a.[^14] the planning, construction and alteration of works and installations by the Confederation, its institutions and enterprises, such as buildings and installations of the federal administration, national roads, and buildings and installations of the Swiss Federal Railways;<br>
 - b. the issuing of licences and authorisations, such as those for the construction and operation of transport infrastructure and facilities (including approval of plans) and of works and installations for conveying energy, liquids or gases, and for telecommunications, as well as authorisations for forest-clearing operations;
 - c. the provision of subsidies for planning, works and installations, e.g. for land improvement projects, renovation of agricultural buildings, river training, water body protection structures and transport infrastructure.
 
@@ -281,19 +281,19 @@ In cases where a natural landscape as defined in Article 15, a historical site, 
 
 ###### Art. 16a[^49]
 
-<sup>1</sup> The Federal Assembly shall approve by simple federal decree temporary framework credits to guarantee the provision of subsidies.
+<sup>1</sup> The Federal Assembly shall approve by simple federal decree temporary guarantee credits[^50] to guarantee the provision of subsidies.
 
-<sup>2</sup> The financing of the areas of cultural heritage protection and monument preservation is governed by Article 27 of the Culture Promotion Act of 11 December 2009[^50].[^51]
+<sup>2</sup> The financing of the areas of cultural heritage protection and monument preservation is governed by Article 27 of the Culture Promotion Act of 11 December 2009[^51].[^52]
 
 ### Repayment of subsidies
 
-###### Art. 17[^52]
+###### Art. 17[^53]
 
 If a site is no longer deemed worthy of protection, repayment of all or part of the subsidy provided may be requested.
 
 ### Special reports
 
-###### Art. 17a[^53]
+###### Art. 17a[^54]
 
 The Federal Council shall define those cases where, with the approval of the canton, a commission may prepare an expert report either on its own initiative or at the request of third parties.
 
@@ -305,9 +305,9 @@ The Federal Council shall define those cases where, with the approval of the can
 
 <sup>1</sup> The extinction of indigenous animal and plant species must be prevented by preserving sufficiently extensive habitats (biotopes) and by other appropriate measures. These measures must pay due regard to agricultural and forestry interests deserving protection.
 
-<sup>1bis</sup> Special protection shall be given to riparian zones, fenlands and mires, rare forest communities, hedgerows, thickets, dry grasslands and other sites that play a role in preserving the ecological balance or which provide especially favourable conditions for biocoenoses.[^54]
+<sup>1bis</sup> Special protection shall be given to riparian zones, fenlands and mires, rare forest communities, hedgerows, thickets, dry grasslands and other sites that play a role in preserving the ecological balance or which provide especially favourable conditions for biocoenoses.[^55]
 
-<sup>1ter</sup> If, after due consideration of the interests of all parties, damage by technical interventions to habitats deserving of protection is unavoidable, the party responsible must take measures to ensure the best possible protection, restoration, or, failing that, the provision of appropriate compensation.[^55]
+<sup>1ter</sup> If, after due consideration of the interests of all parties, damage by technical interventions to habitats deserving of protection is unavoidable, the party responsible must take measures to ensure the best possible protection, restoration, or, failing that, the provision of appropriate compensation.[^56]
 
 <sup>2</sup> If pest control measures are taken, particularly by using toxic substances, care must be taken not to endanger animal and plant species deserving protection.
 
@@ -317,17 +317,17 @@ The Federal Council shall define those cases where, with the approval of the can
 
 ### Biotopes of national importance
 
-###### Art. 18a[^56]
+###### Art. 18a[^57]
 
 <sup>1</sup> The Federal Council shall designate biotopes of national importance after consulting the cantons. It shall define the location of these biotopes and specify the protection objectives.
 
 <sup>2</sup> The cantons shall make arrangements for the protection and upkeep of biotopes of national importance. They shall take appropriate measures in good time and ensure that they are implemented.
 
-<sup>3</sup> The Federal Council may, after consulting the cantons, set time limits for arranging protection measures. Should a canton fail, despite a reminder, to arrange protection measures within the set period, the Federal Department of the Environment, Transport, Energy and Communications[^57] may carry out the measures required and pass an appropriate proportion of the costs incurred on to the canton.
+<sup>3</sup> The Federal Council may, after consulting the cantons, set time limits for arranging protection measures. Should a canton fail, despite a reminder, to arrange protection measures within the set period, the Federal Department of the Environment, Transport, Energy and Communications[^58] may carry out the measures required and pass an appropriate proportion of the costs incurred on to the canton.
 
 ### Biotopes of regional and local importance and ecological compensation
 
-###### Art. 18b[^58]
+###### Art. 18b[^59]
 
 <sup>1</sup> The cantons are responsible for the protection and upkeep of biotopes of regional and local importance.
 
@@ -335,7 +335,7 @@ The Federal Council shall define those cases where, with the approval of the can
 
 ### Position of land owners and operators
 
-###### Art. 18c[^59]
+###### Art. 18c[^60]
 
 <sup>1</sup> The protection and upkeep of biotopes should be achieved wherever possible on the basis of agreements with landowners and farm or forestry operators, and also by appropriate agricultural and forestry use.
 
@@ -343,11 +343,11 @@ The Federal Council shall define those cases where, with the approval of the can
 
 <sup>3</sup> If a landowner fails to use the site as required for the protection objectives to be achieved, he must tolerate its use by third parties, as ordered by the authorities.
 
-<sup>4</sup> If land must be acquired for the protection objectives to be achieved, the cantons shall have a power of compulsory purchase. In their implementation regulations, they may declare the Compulsory Purchase Act[^60] to be applicable, whereby the cantonal government shall rule on any objections that remain in dispute. If the site to be protected extends over the territory of more than one canton, the Compulsory Purchase Act applies.
+<sup>4</sup> If land must be acquired for the protection objectives to be achieved, the cantons shall have a power of compulsory purchase. In their implementation regulations, they may declare the Compulsory Purchase Act[^61] to be applicable, whereby the cantonal government shall rule on any objections that remain in dispute. If the site to be protected extends over the territory of more than one canton, the Compulsory Purchase Act applies.
 
 ### Financing
 
-###### Art. 18d[^61]
+###### Art. 18d[^62]
 
 <sup>1</sup> The Confederation shall provide the cantons with global compensatory payments within the scope of the authorised credits and on the basis of programme agreements for the protection and upkeep of biotopes of national, regional and local importance and for ecological compensation.
 
@@ -369,19 +369,19 @@ The gathering of wild plants and capturing of animals living in the wild for com
 
 ###### Art. 20
 
-<sup>1</sup> The Federal Council may completely or partially prohibit the picking, digging up, uprooting, removal, offering for sale, sale, purchase or destruction of rare plants. It may likewise take appropriate measures to protect animal species that are at risk or otherwise deserve to be protected.[^62]
+<sup>1</sup> The Federal Council may completely or partially prohibit the picking, digging up, uprooting, removal, offering for sale, sale, purchase or destruction of rare plants. It may likewise take appropriate measures to protect animal species that are at risk or otherwise deserve to be protected.[^63]
 
 <sup>2</sup> The cantons may issue such prohibitions for additional species.
 
-<sup>3</sup> For the purposes of species protection, the Federal Council may also impose conditions on, restrict or prohibit the production, placing on the market, import, export and transit of plants or plant products.[^63]
+<sup>3</sup> For the purposes of species protection, the Federal Council may also impose conditions on, restrict or prohibit the production, placing on the market, import, export and transit of plants or plant products.[^64]
 
 ### Riparian vegetation
 
-###### Art. 21[^64]
+###### Art. 21[^65]
 
 <sup>1</sup> Riparian vegetation (reed and rush beds, alluvial zone vegetation and other natural riparian plant communities) may not be cleared or covered up, or otherwise destroyed.
 
-<sup>2</sup> Where conditions permit, the cantons shall ensure that riparian vegetation is established if none is present, or at least that conditions favourable to its development are created.[^65]
+<sup>2</sup> Where conditions permit, the cantons shall ensure that riparian vegetation is established if none is present, or at least that conditions favourable to its development are created.[^66]
 
 ### Exceptional approval
 
@@ -389,17 +389,17 @@ The gathering of wild plants and capturing of animals living in the wild for com
 
 <sup>1</sup> The competent cantonal authority may, for scientific purposes or for educational and therapeutic purposes, grant exceptional approval for protected plants to be gathered or dug up or for animals to be captured in specified areas.
 
-<sup>2</sup> It may authorise the removal of riparian vegetation for projects limited to a specific site in cases permitted under the legislation on the water bodies protection authorities or on the protection of water bodies.[^66]
+<sup>2</sup> It may authorise the removal of riparian vegetation for projects limited to a specific site in cases permitted under the legislation on the water bodies protection authorities or on the protection of water bodies.[^67]
 
-<sup>3</sup> If on the basis of a different enactment a federal authority is competent to decide on a project, this authority shall grant the exceptional approval. ...[^67].[^68]
+<sup>3</sup> If on the basis of a different enactment a federal authority is competent to decide on a project, this authority shall grant the exceptional approval. ...[^68].[^69]
 
 ### Foreign animal and plant species: obligatory approval
 
-###### Art. 23[^69]
+###### Art. 23[^70]
 
 The establishment of animals and plants of species, subspecies and breeds not native to the country or site shall be subject to approval by the Federal Council. The foregoing does not apply to enclosures, gardens and parks, or to agricultural and forestry enterprises.
 
-## Section 3a[^70] Mires and Mire Landscapes of Outstanding Beauty and National Importance
+## Section 3a[^71] Mires and Mire Landscapes of Outstanding Beauty and National Importance
 
 ### Protection of mires
 
@@ -432,13 +432,13 @@ A mire landscape is deemed to be of outstanding beauty and national importance i
 
 <sup>2</sup> The cantons are responsible for formulating specific protection objectives and for their implementation. They shall take the appropriate protection and upkeep measures in good time. Articles 18*a* paragraph 3 and 18*c*apply by analogy.
 
-<sup>3</sup> The Confederation shall provide the cantons with global compensatory payments within the scope of the authorised credits and on the basis of programme agreements for the protection and upkeep measures.[^71]
+<sup>3</sup> The Confederation shall provide the cantons with global compensatory payments within the scope of the authorised credits and on the basis of programme agreements for the protection and upkeep measures.[^72]
 
-<sup>4</sup> By way of exception, it may provide compensatory payments by means of a ruling for projects that require an individual assessment by the Confederation.[^72]
+<sup>4</sup> By way of exception, it may provide compensatory payments by means of a ruling for projects that require an individual assessment by the Confederation.[^73]
 
-<sup>5</sup> The amount of the subsidies is determined by the effectiveness of the measures.[^73]
+<sup>5</sup> The amount of the subsidies is determined by the effectiveness of the measures.[^74]
 
-<sup>6</sup> Compensatory payments shall be provided only if the measures are cost-effective and are carried out professionally.[^74]
+<sup>6</sup> Compensatory payments shall be provided only if the measures are cost-effective and are carried out professionally.[^75]
 
 ### Remodelling and use of mire landscapes
 
@@ -455,7 +455,7 @@ Subject to paragraph 1, the following are permitted in particular:
 - c. measures designed to protect people against natural disasters;
 - d. infrastructure required for the application of letters a–c above.
 
-## Section 3b[^75] Parks of National Importance
+## Section 3b[^76] Parks of National Importance
 
 ### Definition and categories
 
@@ -572,17 +572,17 @@ The Federal Council shall issue regulations on:
 
 ###### Art. 23m
 
-<sup>1</sup> The existing National Park in Canton Graubünden is governed by the National Park Act of 19 December 1980[^76].
+<sup>1</sup> The existing National Park in Canton Graubünden is governed by the National Park Act of 19 December 1980[^77].
 
 <sup>2</sup> The Confederation may award the «Swiss National Park Foundation» a park label before any expansion through the addition of a buffer zone in accordance with Article 23*f* paragraph 3 letter b.
 
 <sup>3</sup> Any expansion by means of a buffer zone shall be promoted in accordance with Article 23*k*.
 
-## Section 3c[^77] Genetic Resources
+## Section 3c[^78] Genetic Resources
 
 ### Due diligence requirement
 
-###### Art. 23n[^78]
+###### Art. 23n[^79]
 
 <sup>1</sup>
 
@@ -612,7 +612,7 @@ Genetic resources are not subject to the due diligence requirement if they:
 
 ### Notification requirement
 
-###### Art. 23o[^79]
+###### Art. 23o[^80]
 
 <sup>1</sup> Notification of compliance with the due diligence requirement must be given to the FOEN before market authorisation has been obtained or, if such authorisation is not required, before the commercialisation of products developed on the basis of utilised genetic resources.
 
@@ -638,60 +638,56 @@ Articles 23*n* and 23*o* also apply to traditional knowledge of indigenous and l
 
 ### Misdemeanours
 
-###### Art. 24[^80]
+###### Art. 24[^81]
 
 <sup>1</sup>
 
-Any person who wilfully and without authorisation:[^81]
+Any person shall be liable to a term of imprisonment not exceeding one year or to a monetary penalty who wilfully and without authorisation:[^82]
 
-- a.[^82] destroys or seriously damages a natural or cultural monument protected under this Act, a protected historical site, a protected natural landscape or a protected biotope;
+- a.[^83] destroys or seriously damages a natural or cultural monument protected under this Act, a protected historical site, a protected natural landscape or a protected biotope;
 - b. clears, covers up or otherwise destroys riparian vegetation as specified in Article 21;
-- c.[^83] destroys or seriously damages buried natural objects or antiquities of substantial scientific value[^84] (Art. 724 para. 1 Civil Code[^85]);
-- d.[^86] ...
+- c.[^84] destroys or seriously damages buried natural objects or antiquities of substantial scientific value[^85] (Art. 724 para. 1 Civil Code[^86]);
+- d.[^87] ...
 
-shall be liable to a term of imprisonment not exceeding one year or to a monetary penalty.
-
-<sup>2</sup> In cases of negligence, the penalty shall be a fine not exceeding 40,000 Swiss francs.[^87]
+<sup>2</sup> In cases of negligence, the penalty shall be a fine not exceeding 40,000 Swiss francs.[^88]
 
 ### Contraventions
 
-###### Art. 24a[^88]
+###### Art. 24a[^89]
 
 <sup>1</sup>
 
-Any person who:
+Any person shall be liable to a fine not exceeding 20,000 Swiss francs who:
 
 - a. fails to comply with a condition or requirement that makes specific reference to this provision that is related to the provision of a federal subsidy;
-- b.[^89] contravenes an implementation regulation issued under Articles 16, 18, 18*a*, 18*b*, 18*c*, 19, 20, 23*c*, 23*d*or 25*a*, where infringements have been declared to be offences;
+- b.[^90] contravenes an implementation regulation issued under Articles 16, 18, 18*a*, 18*b*, 18*c*, 19, 20, 23*c*, 23*d*or 25*a*, where infringements have been declared to be offences;
 - c. performs an action without authorisation where approval is required as specified in Articles 19, 22 paragraph 1, or 23
 
-shall be liable to a fine not exceeding 20,000 Swiss francs.
-
-<sup>2</sup> Any person who wilfully fails to provide information or provides false information under Article 23*o* shall be liable to a fine not exceeding 100,000 Swiss francs; in cases of negligence, the penalty shall be a fine not exceeding 40,000 Swiss francs. The court may order the publication of the judgment.[^90]
+<sup>2</sup> Any person who wilfully fails to provide information or provides false information under Article 23*o* shall be liable to a fine not exceeding 100,000 Swiss francs; in cases of negligence, the penalty shall be a fine not exceeding 40,000 Swiss francs. The court may order the publication of the judgment.[^91]
 
 ### Application to legal entities and commercial companies
 
-###### Art. 24b[^91]
+###### Art. 24b[^92]
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^92] on Administrative Criminal Law apply.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^93] on Administrative Criminal Law apply.
 
 ### Forfeiture
 
-###### Art. 24c[^93]
+###### Art. 24c[^94]
 
-Article 69 of the Criminal Code[^94] relating to the forfeiture of unlawfully acquired items and pecuniary benefits applies.
+Article 69 of the Criminal Code[^95] relating to the forfeiture of unlawfully acquired items and pecuniary benefits applies.
 
 ### Prosecution
 
-###### Art. 24d[^95]
+###### Art. 24d[^96]
 
 <sup>1</sup> The cantons are responsible for prosecution.
 
-<sup>2</sup> ...[^96]
+<sup>2</sup> ...[^97]
 
 ### Restitution
 
-###### Art. 24e[^97]
+###### Art. 24e[^98]
 
 Any person who damages a natural or cultural monument protected under this Act, a protected historical site, a protected natural landscape, a protected biotope or protected riparian vegetation may, irrespective of any criminal proceedings, be required:
 
@@ -699,17 +695,17 @@ Any person who damages a natural or cultural monument protected under this Act, 
 - b. to pay the costs of remedying the damage;
 - c. to take appropriate compensatory measures if the damage is irreparable.
 
-## Section 5 Implementation, Organisation and Information[^98]
+## Section 5 Implementation, Organisation and Information[^99]
 
 ### Implementing powers of the cantons
 
-###### Art. 24f[^99]
+###### Art. 24f[^100]
 
 The cantons shall implement this Act unless implementation is assigned to the Confederation. They shall issue the required regulations.
 
 ### Supervision and coordination by the Confederation
 
-###### Art. 24g[^100]
+###### Art. 24g[^101]
 
 <sup>1</sup> The Confederation supervises the implementation of this Act.
 
@@ -717,9 +713,9 @@ The cantons shall implement this Act unless implementation is assigned to the Co
 
 ### Implementing powers of the Confederation
 
-###### Art. 24h[^101]
+###### Art. 24h[^102]
 
-<sup>1</sup> The federal authority that implements another federal act or international treaty is also responsible when fulfilling that task for implementing this Act. It shall consult the cantons concerned before making its decision. The FOEN, the Federal Office of Culture, the Federal Roads Office and the other federal offices concerned shall cooperate in implementing this Act in accordance with Articles 62*a*and 62*b*of the Government and Administration Organisation Act of 21 March 1997[^102].
+<sup>1</sup> The federal authority that implements another federal act or international treaty is also responsible when fulfilling that task for implementing this Act. It shall consult the cantons concerned before making its decision. The FOEN, the Federal Office of Culture, the Federal Roads Office and the other federal offices concerned shall cooperate in implementing this Act in accordance with Articles 62*a*and 62*b*of the Government and Administration Organisation Act of 21 March 1997[^103].
 
 <sup>2</sup> If the procedure under paragraph 1 is unsuitable for certain tasks, the Federal Council shall regulate implementation by the federal authorities concerned.
 
@@ -727,9 +723,9 @@ The cantons shall implement this Act unless implementation is assigned to the Co
 
 <sup>4</sup> The federal implementing authorities shall take account of cantonal nature and cultural heritage protection measures.
 
-### Organisation[^103]
+### Organisation[^104]
 
-###### Art. 25[^104]
+###### Art. 25[^105]
 
 <sup>1</sup> The Federal Council shall appoint one or more advisory commissions for nature protection, cultural heritage protection and monument preservation.
 
@@ -737,39 +733,39 @@ The cantons shall implement this Act unless implementation is assigned to the Co
 
 ### Information and advice
 
-###### Art. 25a[^105]
+###### Art. 25a[^106]
 
 <sup>1</sup> The Confederation and the cantons are responsible for informing and advising the authorities and the public on the importance and the condition of nature and the landscape.
 
 <sup>2</sup> They shall recommend appropriate measures for protection and upkeep.
 
-## Section 6 Final Provisions[^106]
+## Section 6 Final Provisions[^107]
 
 ### Restoration of mires and mire landscapes
 
-###### Art. 25b[^107]
+###### Art. 25b[^108]
 
-<sup>1</sup> The cantons shall designate the installations, buildings and areas of soil degradation originating after 1 June 1983 within mires and mire landscapes of outstanding beauty and national importance that conflict with the protection objectives and were not duly approved on the basis of land use zones in accordance with the Spatial Planning Act of 22 June 1979[^108].
+<sup>1</sup> The cantons shall designate the installations, buildings and areas of soil degradation originating after 1 June 1983 within mires and mire landscapes of outstanding beauty and national importance that conflict with the protection objectives and were not duly approved on the basis of land use zones in accordance with the Spatial Planning Act of 22 June 1979[^109].
 
-<sup>2</sup> Within the mire landscape at Rothenthurm, the cantons of Schwyz and Zug shall designate installations, buildings and areas of soil degradation originating after 1 June 1983 that are covered by the transitional provision to Article 24<sup>sexies</sup> paragraph 5 of the Federal Constitution.[^109]
+<sup>2</sup> Within the mire landscape at Rothenthurm, the cantons of Schwyz and Zug shall designate installations, buildings and areas of soil degradation originating after 1 June 1983 that are covered by the transitional provision to Article 24<sup>sexies</sup> paragraph 5 of the Federal Constitution.[^110]
 
 <sup>3</sup> Restoration to the original condition shall ordered by the cantonal or federal authority that would be responsible for decisions on the authorisation or implementation of such projects. In restoring the original condition, due consideration shall be given to the principle of proportionality.
 
-###### Art. 25c[^110]
+###### Art. 25c[^111]
 
 ### Transition provision to the amendment of 21 March 2014
 
-###### Art. 25d[^111]
+###### Art. 25d[^112]
 
 Articles 23*n* and 23*o* apply to cases relating to access to genetic resources that occurs after the said provisions come into force.
 
-### Commencement[^112]
+### Commencement[^113]
 
 ###### Art. 26
 
 The Federal Council shall determine the date on which this Act comes into force. It shall issue the necessary implementing regulations.
 
-Commencement date: 1 January 1967[^113]
+Commencement date: 1 January 1967[^114]
 
 [^1]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
 [^2]: SR 101
@@ -820,67 +816,68 @@ Commencement date: 1 January 1967[^113]
 [^47]: Amended by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
 [^48]: The group of administrative units affected was modified in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 [^49]: Inserted by Annex No 9 of the Subsidies Act of 5 Oct. 1990 (AS 1991 857; BBl 1987 I 369). Amended by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^50]: SR 442.1
-[^51]: Inserted by Annex No II 5 of the Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^52]: Amended by Section 9 of the Annex to the Subsidy Act of 5 Oct. 1990, in force since 1 April 1991 (AS 1991 857; BBl 1997 I 369).
-[^53]: Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^54]: Inserted by Art. 66 No 1 of the FA of 7 Oct. 1983 on Protection of the Environment (Environmental Protection Act), in force since 1 Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
+[^50]: Term in accordance with Annex No 3 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^51]: SR 442.1
+[^52]: Inserted by Annex No II 5 of the Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^53]: Amended by Section 9 of the Annex to the Subsidy Act of 5 Oct. 1990, in force since 1 April 1991 (AS 1991 857; BBl 1997 I 369).
+[^54]: Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
 [^55]: Inserted by Art. 66 No 1 of the FA of 7 Oct. 1983 on Protection of the Environment (Environmental Protection Act), in force since 1 Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
-[^56]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
-[^57]: The title of this administrative unit was modified in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
-[^58]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
+[^56]: Inserted by Art. 66 No 1 of the FA of 7 Oct. 1983 on Protection of the Environment (Environmental Protection Act), in force since 1 Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
+[^57]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
+[^58]: The title of this administrative unit was modified in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 [^59]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
-[^60]: SR 711
-[^61]: Inserted by No I of the FA of 19 June 1987 (AS 1988 254; BBl 1985 II 1445). Amended by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^62]: Amended by Annex No 2 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^63]: Inserted by No I of the FA of 21 June 1996, in force since 1 July 1997 (AS 1997 1152; BBl 1995 IV 629).
-[^64]: Amended by Art. 66 Section I of the Environmental Protection Act of 7 Oct. 1983, in force since 1 Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
-[^65]: Inserted by Art. 75 Section 2 of the Water Protection Act of 24 Jan. 1991 (AS 1992 1860; BBl 1987 II 1061). Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^66]: Amended by Art. 75 Section 2 of the Water Protection Act of 24 Jan. 1991, in force since 1 Nov. 1992 (AS 1992 1860; BBl 1987 II 1061).
-[^67]: Second sentence deleted by the Section I 3 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-Making Procedures, with effect of 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^68]: Amended by Section 6 of the Annex to the Armed Forces Act of 3 Feb. 1995, in force since 1 Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
-[^69]: Amended by Art. 27 Section 2 of the Hunting Act of 20 June 1986, in force since 1 April 1988 (AS 1988 506; BBl 1983 II 1197).
-[^70]: Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^71]: Amended by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^72]: Inserted by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^60]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
+[^61]: SR 711
+[^62]: Inserted by No I of the FA of 19 June 1987 (AS 1988 254; BBl 1985 II 1445). Amended by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^63]: Amended by Annex No 2 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^64]: Inserted by No I of the FA of 21 June 1996, in force since 1 July 1997 (AS 1997 1152; BBl 1995 IV 629).
+[^65]: Amended by Art. 66 Section I of the Environmental Protection Act of 7 Oct. 1983, in force since 1 Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
+[^66]: Inserted by Art. 75 Section 2 of the Water Protection Act of 24 Jan. 1991 (AS 1992 1860; BBl 1987 II 1061). Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
+[^67]: Amended by Art. 75 Section 2 of the Water Protection Act of 24 Jan. 1991, in force since 1 Nov. 1992 (AS 1992 1860; BBl 1987 II 1061).
+[^68]: Second sentence deleted by the Section I 3 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-Making Procedures, with effect of 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^69]: Amended by Section 6 of the Annex to the Armed Forces Act of 3 Feb. 1995, in force since 1 Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^70]: Amended by Art. 27 Section 2 of the Hunting Act of 20 June 1986, in force since 1 April 1988 (AS 1988 506; BBl 1983 II 1197).
+[^71]: Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
+[^72]: Amended by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^73]: Inserted by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^74]: Inserted by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^75]: Inserted by No I of the FA of 6 Oct. 2006, in force since 1 Dec. 2007 (AS 2007 5237 5240; BBl 2005 2151).
-[^76]: SR 454
-[^77]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 12 Oct. 2014 (AS 2014 2629; BBl 2013 3009).
-[^78]: See also: Art. 25d.
+[^75]: Inserted by No II 7 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^76]: Inserted by No I of the FA of 6 Oct. 2006, in force since 1 Dec. 2007 (AS 2007 5237 5240; BBl 2005 2151).
+[^77]: SR 454
+[^78]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 12 Oct. 2014 (AS 2014 2629; BBl 2013 3009).
 [^79]: See also: Art. 25d.
-[^80]: Amended by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
-[^81]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^82]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^83]: Inserted by No I of the FA of 24 March 1995 (AS 1996 214; BBl 1991 III 1121). Amended by Art. 32 No 4 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535).
-[^84]: Revised by the Drafting Committee of the Federal Assembly (Art. 58 para. 1 ParlA; SR 171.10).
-[^85]: SR 210
-[^86]: Inserted by No I of the FA of 21 June 1996 (AS 1997 1152; BBl 1995 IV 629). Repealed by Annex 1 No 1 of the FA of 16 March 2012 on the Trade in Protected Animal and Plant Species, with effect from 1 Oct. 2013 (AS 2013 3095; BBl 2011 6985).
-[^87]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^88]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
-[^89]: Amended by No I of the FA of 21 June 1996, in force since 1 July 1997 (AS 1997 1152; BBl 1995 IV 629).
-[^90]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 12 Oct. 2014 (AS 2014 2629; BBl 2013 3009).
-[^91]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
-[^92]: SR 313.0
-[^93]: Inserted by No I of the FA of 19 June 1987 (AS 1988 254; BBl 1985 II 1445). Amended by Art. 334 of the Criminal Code (SR 311.0) in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^94]: SR 311.0
-[^95]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
-[^96]: Inserted by No I of the FA of 21 June 1996 (AS 1997 1152; BBl 1995 IV 629). Repealed by Annex 1 No 1 of the FA of 16 March 2012 on the Trade in Protected Animal and Plant Species, with effect from 1 Oct. 2013 (AS 2013 3095; BBl 2011 6985).
-[^97]: Inserted by No I of the FA of 19 June 1987 (AS 1988 254; BBl 1985 II 1445). Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^98]: Amended by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 1 Sept. 2014 (AS 2014 2629; BBl 2013 3009).
-[^99]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 1 Sept. 2014 (AS 2014 2629; BBl 2013 3009).
+[^80]: See also: Art. 25d.
+[^81]: Amended by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
+[^82]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^83]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
+[^84]: Inserted by No I of the FA of 24 March 1995 (AS 1996 214; BBl 1991 III 1121). Amended by Art. 32 No 4 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535).
+[^85]: Revised by the Drafting Committee of the Federal Assembly (Art. 58 para. 1 ParlA; SR 171.10).
+[^86]: SR 210
+[^87]: Inserted by No I of the FA of 21 June 1996 (AS 1997 1152; BBl 1995 IV 629). Repealed by Annex 1 No 1 of the FA of 16 March 2012 on the Trade in Protected Animal and Plant Species, with effect from 1 Oct. 2013 (AS 2013 3095; BBl 2011 6985).
+[^88]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^89]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
+[^90]: Amended by No I of the FA of 21 June 1996, in force since 1 July 1997 (AS 1997 1152; BBl 1995 IV 629).
+[^91]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 12 Oct. 2014 (AS 2014 2629; BBl 2013 3009).
+[^92]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
+[^93]: SR 313.0
+[^94]: Inserted by No I of the FA of 19 June 1987 (AS 1988 254; BBl 1985 II 1445). Amended by Art. 334 of the Criminal Code (SR 311.0) in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^95]: SR 311.0
+[^96]: Inserted by No I of the FA of 19 June 1987, in force since 1 Feb. 1988 (AS 1988 254; BBl 1985 II 1445).
+[^97]: Inserted by No I of the FA of 21 June 1996 (AS 1997 1152; BBl 1995 IV 629). Repealed by Annex 1 No 1 of the FA of 16 March 2012 on the Trade in Protected Animal and Plant Species, with effect from 1 Oct. 2013 (AS 2013 3095; BBl 2011 6985).
+[^98]: Inserted by No I of the FA of 19 June 1987 (AS 1988 254; BBl 1985 II 1445). Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
+[^99]: Amended by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 1 Sept. 2014 (AS 2014 2629; BBl 2013 3009).
 [^100]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 1 Sept. 2014 (AS 2014 2629; BBl 2013 3009).
-[^101]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 1 Sept. 2014, para. 3 in force since 12 Oct. 2014 (AS 2014 2629; BBl 2013 3009).
-[^102]: SR 172.010
-[^103]: Inserted by No 1 of the Annex to the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155 1174; BBl 1993 II 1445).
-[^104]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^105]: Inserted by No 1 of the Annex to the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155 1174; BBl 1993 II 1445).
-[^106]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^107]: Originally Art. 25a. Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^108]: SR 700
-[^109]: [AS 1988 352]. Now Art. 78 para. 5 of the Federal Constitution of 18 April 1999 (SR 101).
-[^110]: Inserted by Annex No I of the Gene Technology Act of 21 March 2003 (AS 2003 4803; BBl 2000 2391). Repealed by Annex No 43 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^111]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 12 Oct. 2014 (AS 2014 2629; BBl 2013 3009).
-[^112]: Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
-[^113]: FCD of 27 Dec. 1966.
+[^101]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 1 Sept. 2014 (AS 2014 2629; BBl 2013 3009).
+[^102]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 1 Sept. 2014, para. 3 in force since 12 Oct. 2014 (AS 2014 2629; BBl 2013 3009).
+[^103]: SR 172.010
+[^104]: Inserted by No 1 of the Annex to the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155 1174; BBl 1993 II 1445).
+[^105]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
+[^106]: Inserted by No 1 of the Annex to the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155 1174; BBl 1993 II 1445).
+[^107]: Amended by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
+[^108]: Originally Art. 25a. Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
+[^109]: SR 700
+[^110]: [AS 1988 352]. Now Art. 78 para. 5 of the Federal Constitution of 18 April 1999 (SR 101).
+[^111]: Inserted by Annex No I of the Gene Technology Act of 21 March 2003 (AS 2003 4803; BBl 2000 2391). Repealed by Annex No 43 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^112]: Inserted by the Annex to the FD of 21 March 2014 (Nagoya Protocol), in force since 12 Oct. 2014 (AS 2014 2629; BBl 2013 3009).
+[^113]: Inserted by No I of the FA of 24 March 1995, in force since 1 Feb. 1996 (AS 1996 214; BBl 1991 III 1121).
+[^114]: FCD of 27 Dec. 1966.
