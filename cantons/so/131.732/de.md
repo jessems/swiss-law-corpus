@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2021"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2022"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192898/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 131.732
 Steuerungsgrössen im Finanz- und
 Lastenausgleich der
-Einwohnergemeinden für das Jahr 2021*
-Vom 1. September 2015 (Stand 1. Januar 2021)
+Einwohnergemeinden für das Jahr 2022*
+Vom 1. September 2015 (Stand 1. Januar 2022)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 32 und die §§ 10, 11, 13, 14, 15, 16 und 34 des Gesetzes über
@@ -78,11 +78,11 @@ Zentrumslastenabgeltung
 1
 Die Prozentanteile der einzelnen Städte betragen:
 a)*
-für Solothurn: 55.08 Prozent;
+für Solothurn: 54.46 Prozent;
 b)*
-für Grenchen: 8.99 Prozent;
+für Grenchen: 9.12 Prozent;
 c)*
-für Olten: 35.93 Prozent.
+für Olten: 36.42 Prozent.
 § 5bis* Arbeitsmarktlicher Lastenausgleich
 1
 Die minimale Abweichung vom Medianwert (mAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten
@@ -102,25 +102,25 @@ Einwohner pro Gemeinde beträgt 2.00.
 Dotation der Mittel
 1
 Die Grundbeiträge für die einzelnen Lastenausgleiche betragen:
-a)
-für die Strassenlänge pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'000'000 Franken;
-b)
-für die Fläche pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'000'000 Franken;
-c)
+a)*
+für die Strassenlänge pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'500'000 Franken;
+b)*
+für die Fläche pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'500'000 Franken;
+c)*
 für die EL-Quote beim soziodemografischen Lastenausgleich:
-4'500'000 Franken;
-d)
+5'000'000 Franken;
+d)*
 für die Ausländerquote beim soziodemografischen Lastenausgleich:
-4'500'000 Franken;
+5'000'000 Franken;
 e)*
 für die Zentrumslastenabgeltung: 1'150'000 Franken;
 f)*
 für eine überdurchschnittliche Anzahl an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro
-Einwohner beim arbeitsmarktlichen Lastenausgleich: 16’965’000
+Einwohner beim arbeitsmarktlichen Lastenausgleich: 19’080’000
 Franken;
 g)*
 für eine überdurchschnittliche Anzahl an Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit
-Sitz in der betreffenden Gemeinde pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 1’885’000 Franken.
+Sitz in der betreffenden Gemeinde pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 2’120’000 Franken.
 
 2
 
@@ -185,6 +185,16 @@ Beschluss
 08.09.2020
 08.09.2020
 08.09.2020
+31.08.2021
+31.08.2021
+31.08.2021
+31.08.2021
+31.08.2021
+31.08.2021
+31.08.2021
+31.08.2021
+31.08.2021
+31.08.2021
 
 4
 
@@ -222,6 +232,16 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlasstitel
@@ -255,6 +275,16 @@ Erlasstitel
 § 5 Abs. 1, c)
 § 5bis
 § 6 Abs. 1, e)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
+Erlasstitel
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
+§ 6 Abs. 1, a)
+§ 6 Abs. 1, b)
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, d)
 § 6 Abs. 1, f)
 § 6 Abs. 1, g)
 
@@ -292,6 +322,16 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2016, 28
@@ -327,10 +367,21 @@ GS 2020, 51
 GS 2020, 51
 GS 2020, 51
 GS 2020, 51
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
 
 131.732
 * Änderungstabelle - Nach Artikel
 Element
+Erlasstitel
 Erlasstitel
 Erlasstitel
 Erlasstitel
@@ -348,18 +399,27 @@ Erlasstitel
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
+§ 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5bis
+§ 6 Abs. 1, a)
+§ 6 Abs. 1, b)
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, d)
 § 6 Abs. 1, e)
 § 6 Abs. 1, f)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
 § 6 Abs. 1, g)
 Titel 2.
 §7
@@ -371,6 +431,7 @@ Beschluss
 04.09.2018
 03.09.2019
 08.09.2020
+31.08.2021
 03.09.2019
 30.08.2016
 03.09.2019
@@ -383,19 +444,28 @@ Beschluss
 04.09.2018
 03.09.2019
 08.09.2020
+31.08.2021
 05.09.2017
 04.09.2018
 03.09.2019
 08.09.2020
+31.08.2021
 30.08.2016
 05.09.2017
 04.09.2018
 03.09.2019
 08.09.2020
+31.08.2021
+08.09.2020
+31.08.2021
+31.08.2021
+31.08.2021
+31.08.2021
 08.09.2020
 08.09.2020
+31.08.2021
 08.09.2020
-08.09.2020
+31.08.2021
 03.09.2019
 03.09.2019
 03.09.2019
@@ -406,6 +476,7 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2020
 01.01.2017
 01.01.2020
@@ -418,19 +489,28 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
+01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2021
 01.01.2021
+01.01.2022
 01.01.2021
-01.01.2021
+01.01.2022
 01.01.2020
 01.01.2020
 01.01.2020
@@ -462,10 +542,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -476,6 +566,7 @@ GS 2017, 42
 GS 2018, 19
 GS 2019, 29
 GS 2020, 51
+GS 2021, 40
 GS 2019, 29
 GS 2016, 28
 GS 2019, 29
@@ -488,19 +579,28 @@ GS 2017, 42
 GS 2018, 19
 GS 2019, 29
 GS 2020, 51
+GS 2021, 40
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
 GS 2020, 51
+GS 2021, 40
 GS 2016, 28
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
 GS 2020, 51
+GS 2021, 40
+GS 2020, 51
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
+GS 2021, 40
 GS 2020, 51
 GS 2020, 51
+GS 2021, 40
 GS 2020, 51
-GS 2020, 51
+GS 2021, 40
 GS 2019, 29
 GS 2019, 29
 GS 2019, 29
