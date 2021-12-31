@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinance of 16 December 1985 on Air Pollution Control (OAPC)"
 short: "OAPC"
 lang: "en"
-version: "2021-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20211130/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20211130-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Air Pollution Control
 
 (OAPC)
 
-of 16 December 1985 (Status as of 30 November 2021)
+of 16 December 1985 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -89,7 +89,7 @@ Additional or different requirements apply in the case of the following installa
 
 - a. installations listed in Annex 2: the requirements specified therein;
 - b. combustion installations: the requirements specified in Annex 3;
-- c.[^4] construction machines and particle filter systems as specified in Article 19*a*, combustion installations as specified in Articles 20 and 20*d* and machines and equipment with internal combustion engines as specified in Article 20*b*: the requirements specified in Annex 4.
+- c.[^4] construction machines and particle filter systems as specified in Article 19*a*, and machines and equipment with internal combustion engines as specified in Article 20*b*: the requirements specified in Annex 4.
 
 ###### Art. 4 Preventive emission limits specified by the authorities
 
@@ -259,11 +259,11 @@ If vehicles or transport infrastructure have been shown or are expected to cause
 
 <sup>1</sup> Machines and equipment for use on construction sites with internal combustion compression-ignition engines having a power output of more than 18 kW (construction machines) shall comply with the requirements specified in Annex 4 Number 3.
 
-<sup>2</sup> New construction machines are only to be placed on the market if their conformity with the requirements specified in Annex 4 Number 3 has been demonstrated.
+<sup>2</sup> ...[^16]
 
 <sup>3</sup> Construction machines are only to be operated with a particle filter system whose conformity with the requirements specified in Annex 4 Numbers 32 and 33 has been demonstrated.
 
-<sup>4</sup> The authority may on request grant exemptions from the requirements set out in Annex 4 Number 3 for construction equipment used for test or demonstration purposes. The exemptions are granted for a maximum of 10 days.[^16]
+<sup>4</sup> The authority may on request grant exemptions from the requirements set out in Annex 4 Number 3 for construction equipment used for test or demonstration purposes. The exemptions are granted for a maximum of 10 days.[^17]
 
 ###### Art. 19b Proof of conformity
 
@@ -271,7 +271,7 @@ If vehicles or transport infrastructure have been shown or are expected to cause
 
 Proof of conformity comprises:
 
-- a. a certificate issued by a conformity assessment body as specified in Article 18 of the Federal Act of 6 October 1995[^17] on Technical Barriers to Trade (TBA) to the effect that the type of construction machine or particle filter system meets the requirements of Annex 4 Number 3 (certificate of conformity);
+- a. a certificate issued by a conformity assessment body as specified in Article 18 of the Federal Act of 6 October 1995[^18] on Technical Barriers to Trade (TBA) to the effect that the type of construction machine or particle filter system meets the requirements of Annex 4 Number 3 (certificate of conformity);
 - b.
   a declaration by the manufacturer or importer that the construction machines or particle filter systems to be placed on the market conform to the tested types (declaration of conformity), including the following details:
   - 1. name and address of the manufacturer or importer,
@@ -282,54 +282,19 @@ Proof of conformity comprises:
   - 6. the precise location of the markings on the construction machine; and
 - c. markings as specified in Annex 4 Number 33.
 
-<sup>1bis</sup> For construction machines that meet the requirements of Annex II of Regulation (EU) No 2016/1628[^18], proof of conformity comprises type approval by a member state of the European Union for the engine type or the engine family in accordance with Regulation (EU) No 2016/1628.[^19]
+<sup>1bis</sup> For construction machines that meet the requirements of Annex II of Regulation (EU) No 2016/1628[^19], proof of conformity comprises type approval by a member state of the European Union for the engine type or the engine family in accordance with Regulation (EU) No 2016/1628.[^20]
 
-<sup>2</sup> The conformity assessment bodies shall send certificates of conformity, together with the relevant test reports, to the FOEN. The FOEN shall publish lists of compliant particle filter system and engine types.[^20]
+<sup>2</sup> The conformity assessment bodies shall send certificates of conformity, together with the relevant test reports, to the FOEN. The FOEN shall publish lists of compliant particle filter system and engine types.[^21]
 
 <sup>3</sup> The manufacturer or importer shall retain the declaration of conformity for ten years after placing the construction machine or particle filter system on the market.
 
-## Section 5[^21] Placing on the Market of Combustion Installations
+## Section 5 ...
 
-###### Art. 20[^22] Conditions for placing on the market
+###### Art. 20[^22]
 
-<sup>1</sup>
+###### Art. 20a[^23]
 
-The following combustion installations are only to be placed on the market if their conformity with the requirements specified in Annex 4 has been demonstrated (Art. 20*a*):
-
-- a. forced draught burners for «extra light» heating oil or gas with a rated thermal input of up to 350 kW;
-- b. boilers for forced draught burners as specified in letter a, provided that the heat carrier is water and the shut-off temperature of the safety temperature limiter does not exceed 110 °C;
-- c. boilers as specified in letter b intended to be equipped with forced draught burners (units);
-- d.[^23] gas-fired boilers with a rated thermal input of up to 350 kW, provided that the heat carrier is water and the shut-off temperature of the safety temperature limiter does not exceed 110°C;
-- e.[^24] ...
-- f. direct gas-fired storage water heaters (boilers) containing more than 30 litres of water and with a rated thermal input of up to 350 kW;
-- g. gas-fired instantaneous water heaters with a rated thermal input of 35 kW to 350 kW;
-- h.[^25] boilers fired by solid fuels as specified in Annex 5 with a rated thermal input of up to 350 kW and pellet burners for small boilers with a rated thermal input of up to 70 kW.
-
-<sup>2</sup> ...[^26]
-
-<sup>3</sup> The cantons may allow practical testing of a limited number of installations without a declaration of conformity for a period of no more than two years. Installations which at the end of this period still lack a declaration of conformity in their existing form must be taken out of service.
-
-###### Art. 20a Proof of conformity
-
-<sup>1</sup>
-
-Proof of conformity for a combustion installation comprises:
-
-- a.[^27] a test report from a body under Article 18 TBA[^28] confirming that the type in question meets the requirements of Annex 4;
-- b.
-  a declaration by the manufacturer or importer that the combustion installation to be placed on the market conforms to the tested type (declaration of conformity), including the following details:
-  - 1. name and address of the manufacturer or importer,
-  - 2. description of the combustion installation,
-  - 3. provisions applicable in accordance with Annex 4,
-  - 4. name and address of the conformity assessment body and number of the certificate of conformity,
-  - 5. name and function of the person signing the declaration of conformity for the manufacturer or importer;
-- c.[^29] markings as specified in Annex 4 Number 23.
-
-<sup>1bis</sup> For equipment in terms of Annex 1.15 or 1.16 of the Energy Efficiency Ordinance of 1 November 2017[^30], proof of conformity may also be provided in accordance with the requirements in Article 5 paragraph 2 and Article 7 paragraph 2 of that ordinance.[^31]
-
-<sup>2</sup> The manufacturer or importer shall retain the declaration of conformity for ten years after placing the installation on the market.
-
-## Section 5a[^32] <br>Requirements for Machines and Equipment with Internal Combustion Engines
+## Section 5a[^24] <br>Requirements for Machines and Equipment with Internal Combustion Engines
 
 ###### Art. 20b Requirements
 
@@ -343,20 +308,14 @@ Proof of conformity for a combustion installation comprises:
 
 Proof of conformity comprises:
 
-- a. type-approval granted by an EU Member State for an engine type or engine family in accordance with Regulation (EU) No 2016/1628[^33]; and
+- a. type-approval granted by an EU Member State for an engine type or engine family in accordance with Regulation (EU) No 2016/1628[^25]; and
 - b. engine markings as specified in Article 32 of Regulation (EU) No 2016/1628.
 
-<sup>2</sup> Conformity may also be proven by means of a certificate issued by a conformity assessment body as specified in Article 18 TBA[^34] to the effect that the type of machine or equipment with internal combustion engine meets the requirements of Annex 4 Number 4 (certificate of conformity). In this case, the engine must bear the trade mark or trade name of the manufacturer of the engine and the name of the conformity assessment body.
+<sup>2</sup> Conformity may also be proven by means of a certificate issued by a conformity assessment body as specified in Article 18 TBA[^26] to the effect that the type of machine or equipment with internal combustion engine meets the requirements of Annex 4 Number 4 (certificate of conformity). In this case, the engine must bear the trade mark or trade name of the manufacturer of the engine and the name of the conformity assessment body.
 
-## Section 5b[^35] Commissioning Combustion Installations
+## Section 5b ...
 
-###### Art. 20d Requirements for commissioning
-
-Series-produced solid-fuel-fired local space heaters as specified in Annex 5 with a rated heat output of up to 50 kW, in particular room heaters, cookers, storage heaters and inset appliances including open fires, may only be commissioned if their conformity with the requirements specified in Annex 4 Number 212 is proven (Art. 20*e*).
-
-###### Art. 20e Proof of conformity
-
-Proof of conformity of a series-produced local space heater in accordance with Article 20*d* includes a declaration of performance or an equivalent declaration from the manufacturer or importer that indicates that the type meets the requirements of Annex 4 Number 212.
+###### Art. 20d and 20e[^27]
 
 ## Section 6 Thermal Fuels
 
@@ -368,7 +327,7 @@ Thermal fuels are subject to the requirements specified in Annex 5.
 
 Any person who imports thermal fuels or offers them for sale on a commercial basis must declare the quality of the thermal fuel to the customer or consumer. On import, he must also declare the quality to the customs authorities.
 
-###### Art. 23[^36]
+###### Art. 23[^28]
 
 ## Section 7 Motor Fuels
 
@@ -386,13 +345,13 @@ Any person who imports motor fuels or offers them for sale on a commercial basis
 
 <sup>2</sup> If an installation which previously contained leaded petrol is to be used for unleaded petrol, the owner of the installation must clean it thoroughly beforehand or take other measures to ensure that it does not contain excessive lead residues.
 
-## Section 8[^37] Waste Incineration
+## Section 8[^29] Waste Incineration
 
-###### Art. 26a[^38] Incineration in installations
+###### Art. 26a[^30] Incineration in installations
 
 Waste may only be incinerated or thermally decomposed in installations specified in Annex 2 Number 7; an exception to this is the incineration of waste specified in Annex 2 Number 11.
 
-###### Art. 26b[^39] Incineration outside of installations
+###### Art. 26b[^31] Incineration outside of installations
 
 <sup>1</sup> Natural forest, field and garden waste may be incinerated outside installations if it is sufficiently dry to ensure minimal smoke formation.
 
@@ -428,14 +387,14 @@ The authorities shall assess whether the ambient air pollution levels measured a
 
 ## Section 2 Measures to Control Excessive Ambient Air Pollution Levels
 
-###### Art. 31[^40] Preparation of an action plan
+###### Art. 31[^32] Preparation of an action plan
 
 The authorities shall draw up an action plan in accordance with Article 44*a* of the Act if it has been established or is to be expected that, in spite of the preventive limiting of emissions, excessive ambient air pollution levels are caused by:
 
 - a. an item of transport infrastructure;
 - b. a number of stationary installations.
 
-###### Art. 32[^41] Content of the action plan
+###### Art. 32[^33] Content of the action plan
 
 <sup>1</sup>
 
@@ -456,11 +415,11 @@ Measures under paragraph 1 letter c are:
 - a. for stationary installations: shorter time limits for retrofitting or additional or stricter emission limits;
 - b. for transport infrastructure: structural, operational, traffic management or traffic restriction measures.
 
-###### Art. 33[^42] Putting the action plan into effect
+###### Art. 33[^34] Putting the action plan into effect
 
 <sup>1</sup> The measures contained in the action plan are generally to be put into effect within five years*.*
 
-<sup>2</sup> As a matter of priority, the authorities shall order measures for installations which account for more than 10 % of the total pollution load.
+<sup>2</sup> As a matter of priority, the authorities shall order measures for installations that account for more than 10 % of the total pollution load.
 
 <sup>3</sup> The cantons shall regularly review the effectiveness of the measures and shall amend the action plans if necessary. They shall inform the public accordingly.
 
@@ -484,29 +443,29 @@ Subject to the provisions of Article 36, the cantons shall be responsible for en
 
 The Confederation shall enforce the provisions concerning:
 
-- a.[^43] market surveillance for construction machines and particle filter systems, combustion installations and machines and equipment with internal combustion engines (Article 37);
-- b.[^44] control of thermal and motor fuels on import and on placing on the market (Article 38).[^45]
+- a.[^35] market surveillance for construction machines and particle filter systems, and machines and equipment with internal combustion engines (Article 37);
+- b.[^36] control of thermal and motor fuels on import and on placing on the market (Article 38).[^37]
 
-<sup>2</sup> When applying other federal acts or international agreements or resolutions relating to matters regulated by this Ordinance, federal authorities shall also enforce this Ordinance. Cooperation of the FOEN and the cantons is governed by Article 41 paragraphs 2 and 4 of the Act; these provisions are subject to legal requirements concerning secrecy.[^46]
+<sup>2</sup> When applying other federal acts or international agreements or resolutions relating to matters regulated by this Ordinance, federal authorities shall also enforce this Ordinance. Cooperation of the FOEN and the cantons is governed by Article 41 paragraphs 2 and 4 of the Act; these provisions are subject to legal requirements concerning secrecy.[^38]
 
 <sup>3</sup>
 
-The Federal Department of the Environment, Transport, Energy and Communications[^47] may order implementing and supplementary provisions, particularly concerning:
+The Federal Department of the Environment, Transport, Energy and Communications[^39] may order implementing and supplementary provisions, particularly concerning:
 
 - a. methods of testing, measurement and calculation;
 - b. type-approval;
 - c. stacks.
 
-<sup>4</sup> The Confederation shall carry out surveys of the air pollution situation and trends in Switzerland as a whole (Article 39).[^48]
+<sup>4</sup> The Confederation shall carry out surveys of the air pollution situation and trends in Switzerland as a whole (Article 39).[^40]
 
-###### Art. 37[^49] Market surveillance for construction machines and their particle filter systems, combustion installations and machines and equipment with internal combustion engines[^50]
+###### Art. 37[^41] Market surveillance for construction machines and their particle filter systems, and machines and equipment with internal combustion engines[^42]
 
 <sup>1</sup>
 
-The FOEN shall monitor compliance with the regulations concerning placing construction machines, particle filter systems, combustion installations and machines and equipment with internal combustion engines on the market. It shall monitor in particular:[^51]
+The FOEN shall monitor compliance with the regulations concerning placing construction machines, particle filter systems, and machines and equipment with internal combustion engines on the market. It shall monitor in particular:[^43]
 
 - a. whether the information given in the declaration of conformity is correct; or
-- b.[^52] whether the internal combustion engines of the machines and equipment which bear an approval mark conform to the type-approved engine or to the type-approved engine family.
+- b.[^44] whether the internal combustion engines of the machines and equipment which bear an approval mark conform to the type-approved engine or to the type-approved engine family.
 
 <sup>2</sup> It may entrust control tasks to public entities and private specialist organisations.
 
@@ -514,13 +473,13 @@ The FOEN shall monitor compliance with the regulations concerning placing constr
 
 ###### Art. 38 Thermal and motor fuels
 
-<sup>1</sup> The customs authorities shall take samples of thermal and motor fuels which are imported or supplied by domestic refineries. They shall either submit the samples to a laboratory designated by the FOEN or analyse them themselves.[^53]
+<sup>1</sup> The customs authorities shall take samples of thermal and motor fuels which are imported or supplied by domestic refineries. They shall either submit the samples to a laboratory designated by the FOEN or analyse them themselves.[^45]
 
-<sup>2</sup> The customs authorities or the laboratory shall report the results of the tests to the FOEN.[^54]
+<sup>2</sup> The customs authorities or the laboratory shall report the results of the tests to the FOEN.[^46]
 
-<sup>3</sup> The FOEN shall verify compliance with the regulations on placing thermal and motor fuels on the market by testing samples.[^55]
+<sup>3</sup> The FOEN shall verify compliance with the regulations on placing thermal and motor fuels on the market by testing samples.[^47]
 
-<sup>4</sup> If the FOEN establishes that an importer or dealer is repeatedly importing or placing on the market thermal or motor fuels which fail to meet the quality requirements in Annex 5, it shall inform the competent cantonal prosecution authorities and, if applicable, the customs authorities.[^56]
+<sup>4</sup> If the FOEN establishes that an importer or dealer is repeatedly importing or placing on the market thermal or motor fuels which fail to meet the quality requirements in Annex 5, it shall inform the competent cantonal prosecution authorities and, if applicable, the customs authorities.[^48]
 
 ###### Art. 39 Air pollution surveys
 
@@ -528,17 +487,17 @@ The FOEN shall monitor compliance with the regulations concerning placing constr
 
 <sup>2</sup> The Swiss Federal Institute for Materials Testing and Research (EMPA) in Dübendorf shall operate the National Air Pollution Monitoring Network (NABEL) on behalf of the FOEN.
 
-###### Art. 39a[^57] Geoinformation
+###### Art. 39a[^49] Geoinformation
 
-The FOEN shall specify the minimal geodata models and presentation models for official geodata in accordance with this Ordinance for which it is designated as the competent federal authority in Annex 1 of the Ordinance of 21 May 2008[^58] on Geoinformation.
+The FOEN shall specify the minimal geodata models and presentation models for official geodata in accordance with this Ordinance for which it is designated as the competent federal authority in Annex 1 of the Ordinance of 21 May 2008[^50] on Geoinformation.
 
 ## Section 2 Amendment and Repeal of Existing Legislation
 
-###### Art. 40[^59]
+###### Art. 40[^51]
 
 ###### Art. 41 Repeal of existing legislation
 
-The Ordinance of 10 December 1984[^60] on Air Pollution Control Measures for Combustion Installations is repealed.
+The Ordinance of 10 December 1984[^52] on Air Pollution Control Measures for Combustion Installations is repealed.
 
 ## Section 3 Transitional Provisions
 
@@ -550,18 +509,9 @@ The Ordinance of 10 December 1984[^60] on Air Pollution Control Measures for Com
 
 <sup>3</sup> In cases of existing excessive ambient air pollution levels, action plans shall be prepared in accordance with Article 31 within three years after the commencement of this Ordinance.
 
-## Section 3a[^61] Time Limits for Provisions on the Placing on the Market and Commissioning of Combustion Installations
+## Section 3a ...
 
-###### Art. 42a
-
-<sup>1</sup>
-
-The provisions on the placing on the market of combustion installations are subject to the following time limits:
-
-- a. installations under Article 20 paragraph 1 letters a–g: until 25 September 2018;
-- b. installations under Article 20 paragraph 1 letter h: until 31 December 2019.
-
-<sup>2</sup> The provisions on the commissioning of combustion installations under Article 20*d* are subject to a time limit of 31 December 2021.
+###### Art. 42a[^53]
 
 ## Section 4 Commencement
 
@@ -569,35 +519,35 @@ The provisions on the placing on the market of combustion installations are subj
 
 This Ordinance comes into force on 1 March 1986.
 
-# Transitional Provisions to the Amendment of 20 November 1991[^62]
+# Transitional Provisions to the Amendment of 20 November 1991[^54]
 
-# Transitional Provisions to the Amendment of 15 December 1997[^63]
+# Transitional Provisions to the Amendment of 15 December 1997[^55]
 
-# Transitional Provisions to the Amendment of 25 August 1999[^64]
+# Transitional Provisions to the Amendment of 25 August 1999[^56]
 
-# Transitional Provisions to the Amendment of 30 April 2003[^65]
+# Transitional Provisions to the Amendment of 30 April 2003[^57]
 
 <sup>1</sup> Installations which require a construction permit or planning permission with regard to which no binding decision has been taken at the time this Amendment enters into force must comply with the requirements of the new legislation.
 
-<sup>2</sup> Notwithstanding Article 10, the authorities shall grant time limits of five to ten years for the retrofitting of installations which become subject to mandatory retrofitting after 1 July 2003, but which already comply with the preventive emission limits based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+<sup>2</sup> Notwithstanding Article 10, the authority shall grant time limits of five to ten years for the retrofitting of installations that become subject to mandatory retrofitting after 1 July 2003, but which already comply with the preventive emission limits based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
 
-# Transitional Provisions to the Amendment of 23 June 2004[^66]
+# Transitional Provisions to the Amendment of 23 June 2004[^58]
 
-<sup>1</sup> Notwithstanding Article 10, the authorities shall grant time limits of six to ten years for the retrofitting of installations which become subject to mandatory retrofitting under the Amendment of 23 June 2004, but which already comply with the preventive emission limits based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+<sup>1</sup> Notwithstanding Article 10, the authority shall grant time limits of six to ten years for the retrofitting of installations that become subject to mandatory retrofitting under the Amendment of 23 June 2004, but which already comply with the preventive emission limits based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
 
-<sup>2</sup> ...[^67]
+<sup>2</sup> ...[^59]
 
-<sup>3</sup> Petrol and diesel oil which meet the existing requirements under Annex 5 of this Ordinance[^68] may be placed on the market from licensed storage stocks, compulsory stocks and army stocks until 31 December 2008.
+<sup>3</sup> Petrol and diesel oil which meet the existing requirements under Annex 5 of this Ordinance[^60] may be placed on the market from licensed storage stocks, compulsory stocks and army stocks until 31 December 2008.
 
-# Transitional Provisions to the Amendment of 4 July 2007[^69]
+# Transitional Provisions to the Amendment of 4 July 2007[^61]
 
-<sup>1</sup> Notwithstanding Article 10, the authorities shall grant time limits of five to ten years for the retrofitting of installations which become subject to mandatory retrofitting under the Amendment of 4 July 2007, but which already comply with the preventive emission limits based on the existing provisions. For wood-fired installations they shall grant a time limit of ten years for retrofitting; this is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+<sup>1</sup> Notwithstanding Article 10, the authority shall grant time limits of five to ten years for the retrofitting of installations that become subject to mandatory retrofitting under the Amendment of 4 July 2007, but which already comply with the preventive emission limits based on the existing provisions. For wood-fired installations they shall grant a time limit of ten years for retrofitting; this is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
 
 <sup>2</sup> Combustion installations as specified in Article 20 paragraph 1 letter h may be placed on the market without a proof of conformity until 31 December 2007.
 
 <sup>3</sup> Wood-fired installations may be placed on the market without a proof of conformity until 31 December 2009 if they meet the requirements of Annex 4. In particular, these requirements are regarded as having been met in cases where wood‑fired installations were awarded the Swiss Wood Energy Association (VHE) quality mark after 31 December 2003.
 
-# Transitional provisions relating to the Amendment of 19 September 2008[^70]
+# Transitional provisions relating to the Amendment of 19 September 2008[^62]
 
 <sup>1</sup> The requirements specified in Annex 4 Number 3 apply to construction machines with a net power of 37 kW or more:
 
@@ -610,19 +560,27 @@ This Ordinance comes into force on 1 March 1986.
 
 <sup>4</sup> «Extra light» heating oil which meets the existing requirements specified in Annex 5 may be placed on the market from licensed storage stocks, compulsory stocks and army stocks until 31 December 2011.
 
-# Transitional provisions relating to the Amendment of 18 June 2010[^71]
+# Transitional provisions relating to the Amendment of 18 June 2010[^63]
 
-# Transitional provisions relating to the Amendment of 14 October 2015[^72]
+# Transitional provisions relating to the Amendment of 14 October 2015[^64]
 
-Notwithstanding Article 10, the authorities shall grant time limits of six to ten years for the retrofitting of stationary internal combustion engines and gas turbines which become subject to mandatory retrofitting in accordance with the Amendment of 14 October 2015 but which already comply with the preventive emission limits based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+Notwithstanding Article 10, the authority shall grant time limits of six to ten years for the retrofitting of stationary internal combustion engines and gas turbines which become subject to mandatory retrofitting in accordance with the Amendment of 14 October 2015 but which already comply with the preventive emission limits based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
 
-# Transitional provisions relating to the Amendment of 11 April 2018[^73]
+# Transitional provisions relating to the Amendment of 11 April 2018[^65]
 
-<sup>1</sup> Notwithstanding Article 10, the authorities shall grant time limits of ten years for retrofitting installations which become subject to mandatory retrofitting under the Amendment of 11 April 2018 but which already comply with the preventive emission limits based on the existing provisions; this is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+<sup>1</sup> Notwithstanding Article 10, the authority shall grant time limits of ten years for retrofitting installations that become subject to mandatory retrofitting under the Amendment of 11 April 2018 but which already comply with the preventive emission limits based on the existing provisions; this is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
 
 <sup>2</sup> «Euro extra-light» heating oil may be used in installations or operating units that have a rated thermal input of less than 5 MW for these thermal fuels until 31 May 2023.
 
 <sup>3</sup> The emission limit values for solids as specified in Annex 3 Numbers 511 paragraph 1 and 522 paragraph 1 for installations with a rated thermal input of up to 70 kW apply from 1 June 2019.
+
+# Transitional Provisions to the Amendment of 12 February 2020[^66]
+
+Notwithstanding Article 10, the authority shall grant time limits of six to eight years for retrofitting installations that become subject to mandatory retrofitting under the Amendment of 12 February 2020; this is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+
+# Transitional Provisions to the Amendment of 20 October 2021[^67]
+
+Notwithstanding Article 10, the authority shall grant time limits of ten years for retrofitting cement and lime kilns which become subject to mandatory retrofitting under the Amendment of 20 October 2021 but which already comply with the preventive emission limits based on the existing provisions; this is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
 
 Annex 1
 
@@ -708,11 +666,11 @@ If the mass flow of dust is 0.20 kg/h or more, total dust emissions must not exc
 
 The requirements specified in Numbers 5, 7 and 8 apply for the limitation of exposure to individual components of dust.
 
-### 43 Measures relating to treatment, storage, transshipment and transport
+### 43 Measures relating to treatment, storage, trans-shipment and transport
 
 <sup>1</sup> If significant dust emissions may occur in commercial or industrial facilities as a result of processes such as the conveyance, crushing, sorting or filling of dust-forming materials, the dust-containing flue gases must be captured and fed into a dust removal system.
 
-<sup>2</sup> When dust-forming materials are stored or transshipped in the open, measures must be taken to prevent significant dust emissions.
+<sup>2</sup> When dust-forming materials are stored or trans-shipped in the open, measures must be taken to prevent significant dust emissions.
 
 <sup>3</sup> When dust-forming materials are transported, transport equipment must be used which prevents significant dust emissions.
 
@@ -814,9 +772,9 @@ The emission concentration of any of the substances listed in Number 62 must not
 
 <sup>4</sup> If the flue gas contains substances of different classes, the sum of the substances at a total mass flow of 3.0 kg/h or more must not exceed the limit value of 150 mg/m<sup>3</sup>, in addition to the requirements specified in paragraphs 1 and 2.
 
-<sup>5</sup> Emissions of substances for which there is good cause to believe that they are carcinogenic[^74] and which are not listed as Class 1 substances in the Table under Number 72 must be controlled in accordance with paragraph 1 letter a.
+<sup>5</sup> Emissions of substances for which there is good cause to believe that they are carcinogenic[^68] and which are not listed as Class 1 substances in the Table under Number 72 must be controlled in accordance with paragraph 1 letter a.
 
-<sup>6</sup> Emissions of substances which are classified as ozone depleting substances in Annex 1.4 of the Ordinance of 18 May 2005[^75] on Chemical Risk Reduction, but which are not listed as Class 1 substances in the Table under Number 72, must be controlled in accordance with paragraph 1 letter a. This is without prejudice to the provisions of Number 8.
+<sup>6</sup> Emissions of substances which are classified as ozone depleting substances in Annex 1.4 of the Ordinance of 18 May 2005[^69] on Chemical Risk Reduction, but which are not listed as Class 1 substances in the Table under Number 72, must be controlled in accordance with paragraph 1 letter a. This is without prejudice to the provisions of Number 8.
 
 ### 72 Table of organic substances in gaseous, vaporous or particulate form
 
@@ -975,7 +933,7 @@ The emission concentration of any of the substances listed in Number 62 must not
 
 ### 81 Definition
 
-*Carcinogens* means those substances which are designated as carcinogenic (C) in the list of limit values for exposure at the workplace[^76] published by the Swiss Accident Insurance Fund (SUVA).
+*Carcinogens* means those substances that are designated as carcinogenic (C) in the list of limit values for exposure at the workplace[^70] published by the Swiss Accident Insurance Fund (SUVA).
 
 ### 82 Limitation of emissions
 
@@ -1109,7 +1067,7 @@ Annex 2
 
 54 Installations for drying green fodder
 
-55 ...
+55 Installations for the storage and spreading of liquid farmyard manure
 
 56 Installations for roasting coffee and cocoa
 
@@ -1153,25 +1111,34 @@ Annex 2
 
 <sup>1</sup> Number 81 does not apply to cement kilns.
 
-<sup>2</sup> Waste may only be used in cement kilns if it is suitable for this purpose in accordance with Article 24 of the Waste Ordinance of 4 December 2015[^77].
+<sup>2</sup> Waste may only be used in cement kilns if it is suitable for this purpose in accordance with Article 24 of the Waste Ordinance of 4 December 2015[^71].
 
 #### 111<sup>bis</sup> Reference value
 
-Emission limit values are based on a flue gas oxygen content of 10 % (% vol).
+Emission limit values are based on a flue gas oxygen content of 10% (% vol).
 
-#### 112 Nitrogen oxides
+#### 112 Nitrogen oxides und ammonia
 
-Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed as nitrogen dioxide, shall be limited as far as is technically and operationally feasible and economically acceptable, but at least to 500 mg/m<sup>3</sup>.
+<sup>1</sup> Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed as nitrogen dioxide must not exceed 200 mg/m<sup>3</sup>.
+
+<sup>2</sup> Emissions of ammonia must not exceed 30 mg/m<sup>3</sup>.
 
 #### 113 Sulphur oxides
 
-Emissions of sulphur oxides, expressed as sulphur dioxide, must not exceed 500 mg/m<sup>3</sup>.
+Emissions of sulphur oxides, expressed as sulphur dioxide, shall be limited as far as is technically and operationally feasible and economically acceptable, but at least to 400 mg/m<sup>3</sup>.
 
 #### 114 Gaseous organic substances
 
 <sup>1</sup> The emission limits in Annex 1 Number 7 do not apply.
 
-<sup>2</sup> Emissions of gaseous organic substances are expressed as total carbon and must not exceed 80 mg/m<sup>3</sup>.
+<sup>2</sup> Emissions of gaseous organic substances are expressed as total carbon.
+
+<sup>3</sup> The authority shall specify an installation-specific limit value for the total carbon taking the composition of the natural raw materials into account, subject to the following requirements:
+
+- a. the emissions of gaseous organic substances from the use of waste in accordance with Number 111 paragraph 2 may amount to 10 mg/m<sup>3</sup>;
+- b. the limit value must not exceed a total of 50 mg/m<sup>3</sup>.
+
+<sup>4</sup> The FOEN shall issue recommendations on suitable procedures to determine emissions of gaseous organic substances from natural raw materials.
 
 #### 115 Dust
 
@@ -1187,13 +1154,13 @@ Emissions of lead and zinc and compounds, expressed as metals, must not exceed 1
 
 #### 118 Dioxins and furans
 
-Emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) expressed as the sum of the toxicity equivalents in accordance with EN 1948-1[^78] must not exceed 0.1 ng/m<sup>3</sup>.
+Emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) expressed as the sum of the toxicity equivalents in accordance with EN 1948-1[^72] must not exceed 0.1 ng/m<sup>3</sup>.
 
 #### 119 Monitoring
 
 <sup>1</sup> The flue gas content of the following must be continuously measured and recorded:
 
-- a. nitrogen oxides;
+- a. nitrogen oxides und ammonia;
 - b. sulphur oxides;
 - c. gaseous organic substances;
 - d. dust.
@@ -1233,7 +1200,7 @@ The provisions of Number 81 apply.
 
 #### 131 Scope
 
-The provisions of this Number apply to installations which produce more than 2 tonnes of glass per year.
+The provisions of this Number apply to installations that produce more than 2 tonnes of glass per year.
 
 #### 132 Reference value
 
@@ -1309,7 +1276,7 @@ The provisions of this Number apply to installations for the production of sulph
 
 <sup>1</sup> The emission limitation requirement specified for sulphur dioxide in Annex 1 Number 6 does not apply.
 
-<sup>2</sup> Emissions of sulphur dioxide must not exceed 2.6 kg per tonne of 100 % sulphuric acid.
+<sup>2</sup> Emissions of sulphur dioxide must not exceed 2.6 kg per tonne of 100% sulphuric acid.
 
 #### 213 Sulphur trioxide
 
@@ -1448,7 +1415,7 @@ Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed
 
 <sup>1</sup> Gases from desulphurisation installations and other sources shall be further processed if they simultaneously meet the following conditions:
 
-- a. volume content of hydrogen sulphide more than 0.4 %
+- a. volume content of hydrogen sulphide more than 0.4%
 - b. mass flow of hydrogen sulphide more than 2 t/day
 
 <sup>2</sup> Emissions of hydrogen sulphide in gases which are not further processed must not exceed 10 mg/m<sup>3</sup>.
@@ -1469,7 +1436,7 @@ The provisions of this Number apply to large storage tank installations with a c
 
 Fixed-roof tanks with internal floating cover, floating-roof tanks equipped with effective seals or other equivalent measures to reduce emissions shall be provided for storage.
 
-### 33 Installations for transshipment of petrol
+### 33 Installations for trans-shipment of petrol
 
 <sup>1</sup> The filling of road tankers, tank wagons or similar transport containers with automotive or aviation petrol must be carried out using bottom loading or other equivalent measures to reduce emissions.
 
@@ -1478,7 +1445,7 @@ Fixed-roof tanks with internal floating cover, floating-roof tanks equipped with
 <sup>3</sup> Petrol stations shall be equipped and operated in such a way that:
 
 - a. the organic gases and vapours displaced during delivery at the petrol station are collected and returned to the transport container (vapour recovery); the vapour recovery system and connected equipment shall not have any openings to the air during vapour recovery under normal operating conditions;
-- b. when vehicles with standardised fuel tank filler pipes[^79] are filled, no more than 10 % of the organic substances contained in the displaced air shall be emitted; this requirement shall be deemed to be met if results to this effect are available from an official measurement agency and if the vapour recovery system is properly installed and operated.
+- b. when vehicles with standardised fuel tank filler pipes[^73] are filled, no more than 10 % of the organic substances contained in the displaced air shall be emitted; this requirement shall be deemed to be met if results to this effect are available from an official measurement agency and if the vapour recovery system is properly installed and operated.
 
 <sup>4</sup> The provisions of paragraph 3 letter b do not apply when low-volume dispensing devices are used for filling.
 
@@ -1604,7 +1571,7 @@ Dust emissions must not exceed a total of 5 mg/m<sup>3</sup>.
 
 #### 483 Dioxins and furans
 
-The emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) produced in electric arc furnaces expressed as the sum of the toxicity equivalents in accordance with EN 1948-1[^80], must not exceed 0.1 ng/m<sup>3</sup>.
+The emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) produced in electric arc furnaces expressed as the sum of the toxicity equivalents in accordance with EN 1948-1[^74], must not exceed 0.1 ng/m<sup>3</sup>.
 
 ## 5 Agriculture and foodstuffs
 
@@ -1616,11 +1583,11 @@ The provisions of this Number apply to installations for traditional stock reari
 
 #### 512 Minimum distance
 
-When installations are constructed, the minimum distances from residential areas required in accordance with the recognised rules of stock rearing shall be observed. These include, in particular, the recommendations of the Swiss Federal Research Station for Farm Management and Agricultural Engineering.[^81]
+When installations are constructed, the minimum distances from residential areas required in accordance with the recognised rules of stock rearing shall be observed. These include, in particular, the recommendations of the Swiss Federal Research Station for Farm Management and Agricultural Engineering.[^75]
 
 #### 513 Ventilation systems
 
-Ventilation systems must comply with the recognised rules of ventilation engineering. These include, in particular, the recommendations given in the Swiss Standard on Climatisation of Animal Houses.[^82]
+Ventilation systems must comply with the recognised rules of ventilation engineering. These include, in particular, the recommendations given in the Swiss Standard on Climatisation of Animal Houses.[^76]
 
 #### 514 Ammonia
 
@@ -1687,7 +1654,13 @@ Dust emissions shall be limited as far as is technically and operationally feasi
 
 The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
 
-### 55 ...
+### 55 Installations for storing and spreading liquid farmyard manure
+
+#### 551 Storage of liquid farmyard manure
+
+Facilities for the storage of liquid manure and liquid fermentation products must be equipped with a permanently effective cover to limit ammonia and odour emissions. The FOEN and the Federal Office for Agriculture shall issue joint recommendations.
+
+### 552 ...[^77]
 
 ### 56 Installations for roasting coffee and cocoa
 
@@ -1765,7 +1738,7 @@ The provisions of Number 81 also apply to installations in which products are tr
 - h. waste gases as defined in Annex 5 Number 41 paragraph 2;
 - i. waste as defined in Annex 5 Number 31 paragraph 2 letter b.
 
-<sup>3</sup> *Special waste* means waste classified as special waste in the list issued in accordance with Article 2 of the Ordinance of 22 June 2005[^83] on Movements of Waste (OMW).
+<sup>3</sup> *Special waste* means waste classified as special waste in the list issued in accordance with Article 2 of the Ordinance of 22 June 2005[^78] on Movements of Waste (OMW).
 
 #### 712 Relation to Annex 1
 
@@ -1797,7 +1770,7 @@ The provisions of Number 81 also apply to installations in which products are tr
 - h. Ammonia and ammonium compounds, <br> expressed as ammonia: 5 mg/m<sup>3</sup>
 - i. Gaseous organic substances, expressed as total carbon: 20 mg/m<sup>3</sup>
 - k. Carbon monoxide: 50 mg/m<sup>3</sup>
-- l. Polychloriated dibenzo-p-dioxins (dioxins) and <br> dibenzofurans (furans), expressed as the sum of the <br> toxic equivalents in accordance with EN 1948-1[^84] 0.1 ng/m<sup>3</sup>
+- l. Polychloriated dibenzo-p-dioxins (dioxins) and <br> dibenzofurans (furans), expressed as the sum of the <br> toxic equivalents in accordance with EN 1948-1[^79] 0.1 ng/m<sup>3</sup>
 
 <sup>2</sup> For installations with a nitrogen oxide content (nitrogen monoxide and nitrogen dioxide), expressed as nitrogen dioxide, of 1000 mg/m<sup>3</sup> or more in the raw gas, the authorities may specify a less strict emission limit value for ammonia and ammonium compounds, notwithstanding paragraph 1 letter h.
 
@@ -2301,7 +2274,7 @@ In combustion installations with a rated thermal input of less than 1 MW, only c
 | – Ammonia and ammonium compounds, expressed as ammonia<sup>3</sup> | mg/m<sup>3</sup> | – | – | – | 30 | 30 |
 | [tab]*Notes:* |  |  |  |  |  |  |
 | – A dash in the table means that no limitations are specified either in Annex 3 or in Annex 1. |  |  |  |  |  |  |
-| <sup>1</sup>In the case of one off basic stoves as specified inr SN EN 15544 (one off tiled/mortared stoves – dimensioning)[^85] the emission limits for solids and CO apply up to 70 kW irrespective of their rated thermal input. |  |  |  |  |  |  |
+| <sup>1</sup>In the case of one off basic stoves as specified in SN EN 15544 (one off tiled/mortared stoves – dimensioning)[^80] the emission limits for solids and CO apply up to 70 kW irrespective of their rated thermal input. |  |  |  |  |  |  |
 | <sup>2</sup>Does not apply to central heating cookers. |  |  |  |  |  |  |
 | <sup>3</sup>See the limit value specified for nitrogen oxides in Annex 1 Number 6. |  |  |  |  |  |  |
 | <sup>4</sup>This emission limitation requirement is only relevant for combustion installations fitted with a denitrification system. |  |  |  |  |  |  |
@@ -2326,18 +2299,21 @@ Hand-stoked boilers with a rated heat output of up to 500 kW must be fitted with
 
 <sup>2</sup> Automatic boilers with a rated heat output of up to 500 kW must be fitted with a heat accumulator with a volume of at least 25 litres per kW of rated heat output. The foregoing does not apply to wood pellet boilers with a rated thermal input of up to 70 kW.
 
-<sup>3</sup> In derogation from paragraphs 1 and 2, the authority may specify smaller accumulator volumes if this is appropriate for technical or operational reasons.
+<sup>2bis</sup> In the case of boilers with a rated heat output of over 500 kW, the authority shall specify the accumulator volume. If these boilers are used to heat rooms or water, they must be fitted with a heat accumulator with a volume of at least 25 litres per kW of rated heat output.
 
-<sup>4</sup> Where two or more individual installations as specified in paragraphs 1 or 2 are operated as a single operating unit in order to cover a variable heat or steam requirement in changing constellations, the authority may specify smaller accumulator volumes.
+<sup>3</sup> In derogation from paragraphs 1, 2 and 2<sup>bis</sup>, the authority may specify a smaller accumulator volume if.
+
+- a. two or more individual installations as are operated as a single operating unit in order to cover a variable heat or steam requirement in changing situations;
+- b. this is appropriate for technical or operational reasons
 
 #### 524 Measurement and control
 
-<sup>1</sup> Series-produced local space heaters in accordance with Number 22 letter f are exempted from an acceptance measurement provided a declaration of performance or an equivalent declaration from the manufacturer pursuant to Article 20*e* is submitted.
+<sup>1</sup> Series-produced local space heaters in accordance with Number 22 letter f are exempted from an acceptance measurement provided that it is confirmed by means of a declaration of conformity under Article 7 of the Energy Efficiency Ordinance of 1 November 2017[^81] (EnEO) that the installation meets the requirements set out in Annex 1.19 EnEO.
 
 <sup>2</sup> Local space heaters in accordance with Number 22 letter f that are produced by craftsmen are exempted from an acceptance measurement if:
 
 - a. they have been constructed according to a recognised calculation procedure, in particular the tiled stove calculation program of the feusuisse association; or
-- b. they are equipped with a dust removal system that corresponds to the best available technology, in particular the requirements of the VDI 3670 technical standard[^86] (waste gas cleaning – downstream dust control devices for small-sized solid fuel combustion systems).
+- b. they are equipped with a dust removal system that corresponds to the best available technology, in particular the requirements of the VDI 3670 technical standard[^82] (waste gas cleaning – downstream dust control devices for small-sized solid fuel combustion systems).
 
 <sup>3</sup> Historic stoves that are worthy of protection up to volume of 0.4 m<sup>3</sup> and cookers produced by craftsmen are also exempted from the acceptance measurement if they were built according to the recognised rules of combustion technology or are equipped with a dust removal system in accordance with paragraph 2 letter b.
 
@@ -2391,11 +2367,11 @@ Emissions from combustion installations operating on gaseous fuels must not exce
 
 <sup>1</sup> The flue gas losses from furnaces and boilers must not exceed the following limit values:
 
-- a. For forced draught burners with single-stage operation <br> and for gas burners 7 %
+- a. For forced draught burners with single-stage operation <br> and for gas burners 7%
 - b.
   For forced draught burners with two-stage operation:
-  - 1. during first-stage operation 6 %
-  - 2. during second-stage operation 8 %
+  - 1. during first-stage operation 6%
+  - 2. during second-stage operation 8%
 
 <sup>1bis</sup> Flue gas losses from boilers used to heat rooms or water that are commissioned from 1 January 2019 must not exceed 4 per cent.
 
@@ -2427,7 +2403,7 @@ If a single installation operates alternately on different kinds of fuel, the em
 where:
 
 - G<sub>m</sub> = composite limit value based on the oxygen content B<sub>1</sub>
-- G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = emission limit value for the various fuels[^87]
+- G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = emission limit value for the various fuels[^83]
 - E<sub>1</sub>, E<sub>2</sub> ... E<sub>n</sub> = energy supplied per hour by the individual fuels
 - E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + .... E<sub>n</sub>
 - B<sub>1</sub>, B<sub>2</sub> ... B<sub>n</sub> = reference value (oxygen content on which the emission limit value for the first, second and subsequent fuels is based)
@@ -2438,73 +2414,23 @@ Annex 4
 
 (Art. 3 para. 2 let. c)
 
-# Requirements for combustion installations, construction machines and particle filter systems, and machines and equipment with internal combustion engines
+# Requirements for construction machines and particle filter systems, and machines and equipment with internal combustion engines
 
 ## 1 Scope
 
-The provisions of this Annex apply to combustion installations as specified in Articles 20 paragraph 1 and 20*d*, construction machines and particle filter systems as specified in Article 19*a* and machines and equipment with internal combustion engines as specified in Article 20*b*.
+The provisions of this Annex apply construction machines and particle filter systems as specified in Article 19*a* and machines and equipment with internal combustion engines as specified in Article 20*b*.
 
-## 2 Requirements for combustion installations
-
-### 21 Air pollution control requirements
-
-#### 211 Oil- and gas-fired installations
-
-Oil- and gas-fired installations must comply with the air pollution control requirements of the relevant European standards, and the emission limit values given in the following Table.
-
-| Type of installation | Relevant European standard[^88] | Relevant emission class or emission limit value for nitrogen oxides (NO<sub>x</sub>) and for carbon monoxide (CO) |
-|---|---|---|
-| Forced draught burners for «extra light» heating oil <br>(Art. 20 para. 1 let. a) | EN 267 | NO<sub>x</sub> class 3 CO class 3 |
-| Gas-fired automatic forced draught burners (Art. 20 para. 1 let. a) | EN 676 | NO<sub>x</sub> class 3 CO: 100 mg/kWh |
-| Boilers with forced draught burners for «extra light» heating oil <br>(Art. 20 para. 1 let. b and c) | EN 303 and 304 | NO<sub>x</sub> class 3 CO class 3 |
-| Gas-fired boilers with forced draught burners (Art. 20 para. 1 let. b and c) | EN 303 and 304 | NO<sub>x</sub> class 3 CO: 100 mg/kWh |
-| Gas-fired boilers <br>(Art. 20 para. 1 let. d) | EN 656, EN 15502 | NO<sub>x</sub> class 5 CO: 100 mg/kWh |
-| Direct gas-fired storage water heaters (boilers) (Art. 20 para. 1 let. f) | EN 89 | NO<sub>x</sub> class 5 |
-| Gas-fired instantaneous water heaters (Article 20 paragraph 1 letter g) | EN 26 |  |
-
-#### 212 Coal- and wood-fired installations
-
-Coal- and wood-fired installations must comply with the air pollution control requirements of the relevant European standards, and the emission limit values given in the following Table.
-
-| Type of installation | Relevant European standard<sup>[^89]</sup> |  | Relevant emission class or emission limit values<sup>a</sup> for carbon monoxide (CO) and for solids (dust) |  |
-|---|---|---|---|---|
-|  |  |  | CO | Dust |
-| Boilers fired by firewood and coal, hand stoked | EN 303-5 or EN 12809 | mg/m<sup>3</sup> | 800 | 50 |
-| Boilers fired by wood chips and coal, automatically stoked | EN 303-5 or EN 12809 | mg/m<sup>3</sup> | 400 | 60 |
-| Boilers fired by wood pellets, automatically stoked | EN 303-5 or EN 12809 | mg/m<sup>3</sup> | 300 | 40 |
-| Residential cookers fired by solid fuels | EN 12815 | mg/m<sup>3</sup> | 3000 | 90 |
-| Central heating cookers fired by <br>solid fuel | EN 12815 | mg/m<sup>3</sup> | 3000 | 120 |
-| Inset appliances and open fires fired by solid fuels | EN 13229 | mg/m<sup>3</sup> | 1500 | 75 |
-| Room heaters fired by solid fuels | EN 13240 | mg/m<sup>3</sup> | 1500 | 75 |
-| Room heaters fired by wood pellets | EN 14785 | mg/m<sup>3</sup> | 500 | 40 |
-| Slow heat release appliances fired by solid fuels | EN 15250 | mg/m<sup>3</sup> | 1500 | 75 |
-| Pellet burners for small boilers | EN 15270 |  | Class 4 | Class 4 |
-| <sup>a</sup> Reference oxygen content:– for wood-fired installations 13 % vol;– for coal-fired installations 7 % vol. |  |  |  |  |
-
-### 22 ...
-
-### 23 Markings
-
-<sup>1</sup> The manufacturer shall affix to each combustion installation a readily visible, durable and clearly legible data plate/label which includes the information required by the relevant European standards, but at least the following details:
-
-- a. name of the manufacturer or trademark of the installation;
-- b. trade name, type designation or model number;
-- c. number of the relevant European standard according to which the equipment was tested in accordance with Number 21;
-- d. rated thermal input, rated heat output/space heat output or corresponding output range in W or kW.
-
-<sup>2</sup> The data plate/label of oil- and gas-fired installations must also indicate the NO<sub>x</sub> class of the relevant European standard.
-
-<sup>3</sup> The data plate/label of wood- and coal-fired installations must also indicate the emission values for CO and dust in mg/m<sup>3</sup>, based on the relevant flue gas oxygen content, measured in accordance with Number 212.
+## 2 …
 
 ## 3 Air pollution control requirements for construction machines and particle filter systems
 
 ### 31 Requirements for construction machines
 
-<sup>1</sup> Emissions from construction machines must comply with the relevant requirements corresponding to the year of manufacture for non-road mobile machinery in accordance with Directive 97/68/EC[^90].
+<sup>1</sup> Emissions from construction machines must comply with the relevant requirements corresponding to the year of manufacture for non-road mobile machinery in accordance with Directive 97/68/EC[^84].
 
-<sup>2</sup> In addition, exhaust emissions from construction machines must not exceed the particle count of 1×10<sup>12</sup> 1/kWh for solid particles with a diameter greater than 23 nm, determined in accordance with the best available technology, specifically the UNECE Particle Measurement Programme[^91] and the test cycles specified in Directive 97/68/EC.
+<sup>2</sup> In addition, exhaust emissions from construction machines must not exceed the particle count of 1×10<sup>12</sup> 1/kWh for solid particles with a diameter greater than 23 nm, determined in accordance with the best available technology, specifically the UNECE Particle Measurement Programme[^85] and the test cycles specified in Directive 97/68/EC.
 
-<sup>2bis</sup> The requirements specified in paragraphs 1 and 2 are deemed to have been met if the construction machine meets the requirements of Annex II of Regulation (EU) No 2016/1628[^92].
+<sup>2bis</sup> The requirements specified in paragraphs 1 and 2 are deemed to have been met if the construction machine meets the requirements of Annex II of Regulation (EU) No 2016/1628[^86].
 
 <sup>3</sup> The requirements specified in paragraph 2 are deemed to be complied with if the construction machine is operated with a particle filter system which meets the requirements specified in Number 32.
 
@@ -2521,7 +2447,7 @@ Coal- and wood-fired installations must comply with the air pollution control re
 - g. be operated without additives containing copper or catalytic coatings containing copper in the exhaust treatment system; and
 - h. limit the secondary emissions arising during operation as far as is technically and operationally feasible and economically acceptable.
 
-<sup>2</sup> The measurement methods and test procedures shall be based on the best available technology, specifically in accordance with SN 277206[^93] or UNECE Regulation <br>No 132[^94].
+<sup>2</sup> The measurement methods and test procedures shall be based on the best available technology, specifically in accordance with SN 277206[^87] or UNECE Regulation <br>No 132[^88].
 
 ### 33 Markings
 
@@ -2552,7 +2478,7 @@ Coal- and wood-fired installations must comply with the air pollution control re
 
 ### 41 Requirements for machines and equipment with internal combustion engines
 
-<sup>1</sup> The internal combustion engines of machines and equipment must meet the relevant requirements of Regulation (EU) No 2016/1628[^95].
+<sup>1</sup> The internal combustion engines of machines and equipment must meet the relevant requirements of Regulation (EU) No 2016/1628[^89].
 
 <sup>2</sup> The emission limitation requirements specified in Annex 1 do not apply.
 
@@ -2574,7 +2500,7 @@ Annex 5
 
 <sup>1</sup> «Extra light» heating oil comprises «Euro extra-light» heating oil and «eco extra-light» heating oil.
 
-<sup>2</sup> Untreated vegetable oils and vegetable oil methyl esters that meet the requirements of standard SN EN 14214 (Liquid petroleum products – fatty acid methyl esters (FAME) for use in diesel engines and heating applications – requirements and test methods)[^96] are deemed to be equivalent to «eco extra-light» heating oil.
+<sup>2</sup> Untreated vegetable oils and vegetable oil methyl esters that meet the requirements of standard SN EN 14214 (Liquid petroleum products – fatty acid methyl esters (FAME) for use in diesel engines and heating applications – requirements and test methods)[^90] are deemed to be equivalent to «eco extra-light» heating oil.
 
 ### 11<sup>bis</sup> Sulphur content of heating oils
 
@@ -2656,8 +2582,8 @@ The sulphur content of coal, coal briquettes and coke must not exceed 3.0 % (m/m
 
 Wood pellets and briquettes that are untreated wood in accordance with Number 31 paragraph 1 letters a and b may only be commercially imported or placed on the market if:
 
-- a. the wood pellets meet the requirements of Standard SN EN ISO 17225-2 (Solid Biofuels - Fuel Specifications and Classes - Part 2: classification of wood pellets)[^97] for Class A1 or A2 or are of an equivalent quality;
-- b. the wood briquettes meet the requirements of Standard SN EN ISO 17225-3 (Solid Biofuels - Fuel Specifications and Classes - Part 3: classification of wood briquettes)[^98] for Class A1 or A2 or are of an equivalent quality.
+- a. the wood pellets meet the requirements of Standard SN EN ISO 17225-2 (Solid Biofuels - Fuel Specifications and Classes - Part 2: classification of wood pellets)[^91] for Class A1 or A2 or are of an equivalent quality;
+- b. the wood briquettes meet the requirements of Standard SN EN ISO 17225-3 (Solid Biofuels - Fuel Specifications and Classes - Part 3: classification of wood briquettes)[^92] for Class A1 or A2 or are of an equivalent quality.
 
 ## 4 Gaseous fuels
 
@@ -2925,98 +2851,92 @@ Annex 7
 [^1]: SR 814.01
 [^2]: Inserted by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992 (AS 1992 124).
 [^3]: Amended by No I of the O of 18 June 2010, in force since 15 July 2010 (AS 2010 2965).
-[^4]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
+[^4]: Amended by No I of the O of 20 Oct. 2021, in force since 1 Jan. 2022 (AS 2021 632).
 [^5]: Amended by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992 (AS 1992 124).
 [^6]: Amended by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992 (AS 1992 124).
 [^7]: Second sentence inserted by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992 (AS 1992 124).
 [^8]: See also the Final Provisions of the Amendments of 23 June 2004 and 11 April 2018 at the end of this text.
 [^9]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^10]: The correction of 16 April 2019 concerns the Itaian text only (AS 2019 1225).
+[^10]: The correction of 16 April 2019 concerns the Italian text only (AS 2019 1225).
 [^11]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
 [^12]: Inserted by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
 [^13]: SR 941.210
 [^14]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
 [^15]: Inserted by No I of the O of 19 Sept. 2008, in force since 1 Jan. 2009 (AS 2008 4639).
-[^16]: Inserted by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
-[^17]: SR 946.51
-[^18]: Regulation (EU) 2016/1628 of the European Parliament and of the Council of 14 September 2016 on requirements relating to gaseous and particulate pollutant emission limits and type-approval for internal combustion engines for non-road mobile machinery, Amended by OJ L 252 of 16.09.2016, p. 53; supplemented by: Commission Delegated Regulation (EU) 2017/654 of 19 December 2016, OJ L 102 of 13.04.2017, p. 1; Commission Delegated Regulation (EU) 2017/655 of 19 December 2016, OJ L 102 of 13.04.2017, p. 334; Commission Implementing Regulation (EU) 2017/656 of 19 December 2016, OJ L 102 of 13.04.2017, p. 364.
-[^19]: Inserted by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^20]: Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
-[^21]: Amended by No I of the O of 23 June 2004, in force since 1 Jan. 2005 (AS 2004 3561).
-[^22]: See also the Final Provisions of the Amendments of 23 June 2004 below.
-[^23]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^24]: Repealed by No I of the O of 11 April 2018, with effect from 1 June 2018 (AS 2018 1687).
-[^25]: Inserted by No I of the O of 4 July 2007 (AS 2007 3875). Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^26]: Repealed by No I of the O of 18 June 2010, with effect from 15 July 2010 (AS 2010 2965).
-[^27]: Amended by No III 1 of the O of 22 June 2016, in force since 1 Aug. 2016 (AS 2016 2479).
-[^28]: SR 946.51
-[^29]: Inserted by No I of the O of 22 Oct. 2008, in force since 1 Jan. 2009 (AS 2008 5163).
-[^30]: SR 730.02
-[^31]: Inserted by No III 1 of the O of 22 June 2016 (AS 2016 2479). Amended by Annex 5 No 3 of the Energy Efficiency Ordinance of 1 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6951)
-[^32]: Inserted by No I of the O of 18 June 2010 (AS 2010 2965). Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^33]: See footnote to Art. 19b para. 1bis.
-[^34]: SR 946.51
-[^35]: Inserted by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^36]: Repealed by No I of the O of 4 July 2007, with effect from 1 Sept. 2007 (AS 2007 3875).
-[^37]: Inserted by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992 (AS 1992 124).
-[^38]: Amended by No I of the O of 4 July 2007, in force since 1 Sept. 2007 (AS 2007 3875).
-[^39]: Inserted by No I of the O of 4 July 2007, in force since 1 Sept. 2007 (AS 2007 3875).
-[^40]: Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998 (AS 1998 223).
-[^41]: Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998 (AS 1998 223).
-[^42]: Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998 (AS 1998 223).
-[^43]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^44]: Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
-[^45]: Amended by No I of the O of 18. June 2010, in force since 15 July 2010 (AS 2010 2965).
-[^46]: Amended by No II 13 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
-[^47]: The designation of the administration unit was amended by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
-[^48]: Inserted by No I of the O of 18 June 2010, in force since 15 July 2010 (AS 2010 2965).
-[^49]: Amended by No I of the O of 18 June 2010, in force since 15 July 2010 (AS 2010 2965).
-[^50]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^51]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^52]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^53]: Amended by No I of the O of 23 June 2004, in force since 1 Jan. 2005 (AS 2004 3561).
-[^54]: Amended by No I of the O of 23 June 2004, in force since 1 Jan. 2005 (AS 2004 3561).
-[^55]: Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
-[^56]: Inserted by No I of the O of 14 Oct. 2015 Nov, in force since 16 Nov. 2015 (AS 2015 4171).
-[^57]: Inserted by Annex 2 No 8 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-[^58]: SR 510.620
-[^59]: Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^60]: [AS 1984 1516]
-[^61]: Inserted by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
-[^62]: AS 1992 124. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^63]: AS 1998 223. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^64]: AS 1999 2498. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^65]: AS 2003 1345
-[^66]: AS 2004 3561
-[^67]: Repealed by No IV of the O of 14 Oct. 2015, with effect from 16 Nov. 2015 (AS 2015 4171).
-[^68]: AS 1999 2498
-[^69]: AS 2007 3875
-[^70]: AS 2008 4639
-[^71]: AS 2010 2965. Repealed by No IV of the O of 11 April 2018, with effect from 1 June 2018 (AS 2018 1687).
-[^72]: AS 2015 4171
-[^73]: AS 2018 1687
-[^74]: Substances for which there is good cause to believe that they are carcinogenic means in particular those substances contained in Section III of the «List of MAK and BAT Values» (Maximum Concentrations and Biological Tolerance Values at the Workplace) issued by the German Research Foundation (DFG). Available from: VCH Verlags-AG, Postfach, CH-4020 Basel.
-[^75]: SR 814.81
-[^76]: List of limit values for exposure at the workplace, available from: Schweizerische Unfallversicherungsanstalt SUVA, Postfach, 6002 Luzern.
-[^77]: SR 814.600
-[^78]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^79]: ISO 13331 This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^16]: Repealed by No I of the O of 20 Oct. 2021, with effect from 1 Jan. 2022 (AS 2021 632).
+[^17]: Inserted by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
+[^18]: SR 946.51
+[^19]: Regulation (EU) 2016/1628 of the European Parliament and of the Council of 14 September 2016 on requirements relating to gaseous and particulate pollutant emission limits and type-approval for internal combustion engines for non-road mobile machinery, Amended by OJ L 252 of 16.09.2016, p. 53; supplemented by: Commission Delegated Regulation (EU) 2017/654 of 19 December 2016, OJ L 102 of 13.04.2017, p. 1; Commission Delegated Regulation (EU) 2017/655 of 19 December 2016, OJ L 102 of 13.04.2017, p. 334; Commission Implementing Regulation (EU) 2017/656 of 19 December 2016, OJ L 102 of 13.04.2017, p. 364.
+[^20]: Inserted by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
+[^21]: Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
+[^22]: Repealed by No I of the O of 20 Oct. 2021, with effect from 1 Jan. 2022 (AS 2021 632).
+[^23]: Inserted by No I of the O of 23 June 2004 (AS 2004 3561). Repealed by No I of the O of 20 Oct. 2021, with effect from 1 Jan. 2022 (AS 2021 632).
+[^24]: Inserted by No I of the O of 18 June 2010 (AS 2010 2965). Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
+[^25]: See footnote to Art. 19b para. 1bis.
+[^26]: SR 946.51
+[^27]: Inserted by No I of the O of 11 April 2018 (AS 2018 1687). Repealed by No I of the O of 20 Oct. 2021, with effect from 1 Jan. 2022 (AS 2021 632).
+[^28]: Repealed by No I of the O of 4 July 2007, with effect from 1 Sept. 2007 (AS 2007 3875).
+[^29]: Inserted by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992 (AS 1992 124).
+[^30]: Amended by No I of the O of 4 July 2007, in force since 1 Sept. 2007 (AS 2007 3875).
+[^31]: Inserted by No I of the O of 4 July 2007, in force since 1 Sept. 2007 (AS 2007 3875).
+[^32]: Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998 (AS 1998 223).
+[^33]: Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998 (AS 1998 223).
+[^34]: Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998 (AS 1998 223).
+[^35]: Amended by No I of the O of 20 Oct. 2021, in force since 1 Jan. 2022 (AS 2021 632).
+[^36]: Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
+[^37]: Amended by No I of the O of 18. June 2010, in force since 15 July 2010 (AS 2010 2965).
+[^38]: Amended by No II 13 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
+[^39]: The name of this administrative unit was changed by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
+[^40]: Inserted by No I of the O of 18 June 2010, in force since 15 July 2010 (AS 2010 2965).
+[^41]: Amended by No I of the O of 18 June 2010, in force since 15 July 2010 (AS 2010 2965).
+[^42]: Amended by No I of the O of 20 Oct. 2021, in force since 1 Jan. 2022 (AS 2021 632).
+[^43]: Amended by No I of the O of 20 Oct. 2021, in force since 1 Jan. 2022 (AS 2021 632).
+[^44]: Amended by No I of the O of 11 April 2018, in force since 1 June 2018 (AS 2018 1687).
+[^45]: Amended by No I of the O of 23 June 2004, in force since 1 Jan. 2005 (AS 2004 3561).
+[^46]: Amended by No I of the O of 23 June 2004, in force since 1 Jan. 2005 (AS 2004 3561).
+[^47]: Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
+[^48]: Inserted by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
+[^49]: Inserted by Annex 2 No 8 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+[^50]: SR 510.620
+[^51]: Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^52]: [AS 1984 1516]
+[^53]: Inserted by No I of the O of 11 April 2018 (AS 2018 1687). Repealed by No I of the O of 20 Oct. 2021, with effect from 1 Jan. 2022 (AS 2021 632).
+[^54]: AS 1992 124. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^55]: AS 1998 223. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^56]: AS 1999 2498. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^57]: AS 2003 1345
+[^58]: AS 2004 3561
+[^59]: Repealed by No IV of the O of 14 Oct. 2015, with effect from 16 Nov. 2015 (AS 2015 4171).
+[^60]: AS 1999 2498
+[^61]: AS 2007 3875
+[^62]: AS 2008 4639
+[^63]: AS 2010 2965. Repealed by No IV of the O of 11 April 2018, with effect from 1 June 2018 (AS 2018 1687).
+[^64]: AS 2015 4171
+[^65]: AS 2018 1687
+[^66]: AS 2020 793
+[^67]: AS 2021 632
+[^68]: Substances for which there is good cause to believe that they are carcinogenic means in particular those substances contained in Section III of the «List of MAK and BAT Values» (Maximum Concentrations and Biological Tolerance Values at the Workplace) issued by the German Research Foundation (DFG). Available from: VCH Verlags-AG, Postfach, CH-4020 Basel.
+[^69]: SR 814.81
+[^70]: List of limit values for exposure at the workplace, available from: Schweizerische Unfallversicherungsanstalt SUVA, Postfach, 6002 Luzern.
+[^71]: SR 814.600
+[^72]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^73]: ISO 13331 This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^74]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^75]: Available from: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
+[^76]: Available from: Institute of Plant, Animal and Agroecosystem Sciences, Universitätstr.2, CH-8092 Zürich, Switzerland.
+[^77]: Comes into force on 1 Jan. 2024 (AS 2021 682, 789).
+[^78]: SR 814.610
+[^79]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^80]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^81]: Available from: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
-[^82]: Available from: Institute of Plant, Animal and Agroecosystem Sciences, Universitätstr.2, CH-8092 Zürich, Switzerland.
-[^83]: SR 814.610
-[^84]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^85]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^86]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^87]: Note: The following shall be taken as the emission limit values for sulphur dioxides: a. for «extra light» heating oil: G = 330 mg/m3, based on a flue gas oxygen content of 3% (v/v); b. for gas: G = 38 mg/m3, based on a flue gas oxygen content of 3% (v/v).
-[^88]: These standards may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^89]: These standards may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^90]: OJ. L 59 of 27.02.1998, p. 1; last amended by Directive 2012/46/EU, OJ. L 353 of 06.12.2012, p. 80.
-[^91]: UNECE Regulation No 49 of 15 Apr. 1982 on uniform provisions concerning the measures to be taken against the emission of gaseous and particulate pollutants from compression ignition engines for use in vehicles and the emission of gaseous pollutants from positive ignition engines fuelled with natural gas or liquefied petroleum gas for use in vehicles; last amended by the 04 series of amendments, addendum 8, in force since 22 Jan. 2015, Annex 4C, Particle Number Measurement Test Procedure. Available from: www.unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
-[^92]: See footnote to Art. 19b para. 1bis.
-[^93]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^94]: UNECE Regulation No 132 of 17 June 2014 on uniform provisions concerning the approval of Retrofit Emission Control devices (REC) for heavy duty vehicles, agricultural and forestry tractors and non-road mobile machinery equipped with compression ignition engines; revised by the 01 series of amendments, in force since 22 Jan. 2015 (Add.131 Rev.1). Available from: www. unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
-[^95]: See footnote to Art. 19b para. 1bis.
-[^96]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^97]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^98]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^81]: SR 730.02
+[^82]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^83]: Note: The following shall be taken as the emission limit values for sulphur dioxides: a. for «extra light» heating oil: G = 330 mg/m3, based on a flue gas oxygen content of 3% (v/v); b. for gas: G = 38 mg/m3, based on a flue gas oxygen content of 3% (v/v).
+[^84]: OJ L 59 of 27.02.1998, p. 1; last amended by Directive 2012/46/EU, OJ L 353 of 06.12.2012, p. 80.
+[^85]: UNECE Regulation No 49 of 15 Apr. 1982 on uniform provisions concerning the measures to be taken against the emission of gaseous and particulate pollutants from compression ignition engines for use in vehicles and the emission of gaseous pollutants from positive ignition engines fuelled with natural gas or liquefied petroleum gas for use in vehicles; last amended by the 04 series of amendments, addendum 8, in force since 22 Jan. 2015, Annex 4C, Particle Number Measurement Test Procedure. Available from: www.unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
+[^86]: See footnote to Art. 19b para. 1bis.
+[^87]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^88]: UNECE Regulation No 132 of 17 June 2014 on uniform provisions concerning the approval of Retrofit Emission Control devices (REC) for heavy duty vehicles, agricultural and forestry tractors and non-road mobile machinery equipped with compression ignition engines; revised by the 01 series of amendments, in force since 22 Jan. 2015 (Add.131 Rev.1). Available from: www. unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
+[^89]: See footnote to Art. 19b para. 1bis.
+[^90]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^91]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^92]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
