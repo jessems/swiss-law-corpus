@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "835.120"
 title: "Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/52314/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211703/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9848"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart l'indemnisaziun da donns
 elementars betg assicurabels (OIDE)
-dals 26-10-2010 (versiun dals 01-01-2018)
+dals 26-10-2010 (versiun dals 01-01-2022)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 26 d'october 2010
@@ -131,15 +131,10 @@ Taxas a la cassa
 1
 Proprietarias e proprietaris da bains immobigliars sco er persunas che han il dretg
 da construcziun ston pajar las suandantas taxas annualas a la cassa:
-a)
-1 rap per mintga 1000.– francs da la summa da l'assicuranza d'edifizis dals
-edifizis assicurads e dals objects sumegliants ad edifizis per bains
-immobigliars surbajegiads, minimalmain dentant 5.– francs per proprietaria u
-per proprietari da bains immobigliars e per vischnanca da staziunament;
-b)
-1 promil da la valur da la taglia sin la facultad da bains immobigliars betg
-surbajegiads, minimalmain dentant 5.– francs per proprietaria u per proprietari
-da bains immobigliars e per vischnanca da staziunament.
+a) * 0,5 raps per mintga 1000 francs da la summa da l'assicuranza d'edifizis dals
+edifizis assicurads;
+b) * 0,25 promils da la valur da la taglia sin la facultad da bains immobigliars betg
+surbajegiads.
 
 6. Disposiziuns finalas
 Art. 14
@@ -176,6 +171,8 @@ Conclus
 25-11-2014
 25-11-2014
 26-09-2017
+22-06-2021
+22-06-2021
 
 4
 
@@ -195,6 +192,8 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2018
+01-01-2022
+01-01-2022
 
 Element
 relasch
@@ -212,6 +211,8 @@ Art. 9 al. 1
 Art. 10
 Art. 11 al. 3
 Art. 4 al. 2
+Art. 13 al. 1, a)
+Art. 13 al. 1, b)
 
 Modificaziun
 emprima versiun
@@ -229,6 +230,8 @@ midada
 aboliziun
 integraziun
 midada
+midada
+midada
 
 Publicaziun en la CUL
 2014-033
@@ -245,6 +248,8 @@ Publicaziun en la CUL
 2014-033
 2014-033
 2017-035
+2021-023
+2021-023
 
 835.120
 
@@ -265,6 +270,8 @@ Art. 8 al. 2
 Art. 9 al. 1
 Art. 10
 Art. 11 al. 3
+Art. 13 al. 1, a)
+Art. 13 al. 1, b)
 
 Conclus
 26-10-2010
@@ -282,6 +289,8 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
+22-06-2021
+22-06-2021
 
 Entrada en vigur
 01-01-2011
@@ -299,6 +308,8 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2022
+01-01-2022
 
 Modificaziun
 emprima versiun
@@ -316,6 +327,8 @@ midada
 midada
 aboliziun
 integraziun
+midada
+midada
 
 Publicaziun en la CUL
 2014-033
@@ -332,5 +345,7 @@ Publicaziun en la CUL
 2014-033
 2014-033
 2014-033
+2021-023
+2021-023
 
 5
