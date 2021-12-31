@@ -3,120 +3,65 @@ jurisdiction: "GL"
 number: "VIII D/21/8"
 title: "Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/39157/de"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/8/versions/2273/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7689"
-format: "pdf"
+format: "lexwork"
 ---
 
 VIII D/21/8
-Ergänzungsvereinbarung zur Ostschweizer
-Spitalvereinbarung
-Vom 26. April 2018 (Stand 1. Januar 2019)
 
-Die Gesundheitsdirektorinnen und -direktoren der Kantone der GDK-Ost (AI,
-AR, GL, GR, SG, SH, TG und ZH)
+Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung
+
+Vom 01.04.2021 (Stand 01.01.2022)
+
+Die Gesundheitsdirektorinnen und -direktoren der Kantone der GDK-Ost (AI, AR, GL, GR, SG, SH, TG und ZH)
+
 erlassen:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-Die Ergänzungsvereinbarung stellt eine Ergänzung zur Ostschweizer
-Spitalvereinbarung vom 17. August 20111). dar und legt die Abgeltung der
-Kosten für die universitäre Lehre und Forschung der Vereinbarungskantone
-fest.
-1
+<sup>1</sup> Die Ergänzungsvereinbarung stellt eine Ergänzung zur Ostschweizer Spitalvereinbarung vom 17. August 2011[^1] dar und legt die Abgeltung der Kosten für die universitäre Lehre und Forschung der Vereinbarungskantone fest.
 
-Art. 2
+###### Art. 2 Abgeltung der Kosten für die universitäre Lehre und Forschung
 
-Abgeltung der Kosten für die universitäre Lehre und Forschung
+<sup>1</sup> In Anlehnung an die interkantonale Vereinbarung zur Finanzierung der ärztlichen Weiterbildung (WFV)[^2] ergeben sich auf der Basis von 9 000 Franken pro Vollzeitäquivalent (VZÄ) für die Vereinbarungskantone jährlich folgende Ansprüche und Verpflichtungen:
 
-In Anlehnung an die interkantonale Vereinbarung zur Finanzierung der ärztlichen Weiterbildung (WFV) 2) ergeben sich auf der Basis von 9 000 Franken
-pro Vollzeitäquivalent (VZÄ) für die Vereinbarungskantone jährlich folgende
-Ansprüche und Verpflichtungen:
-1
+|  | Bevölkerung[^3] | VZÄ[^4] | zu beziehen (in Franken) | zu zahlen (in Franken) | Netto-Betrag (in Franken) |
+|---|---|---|---|---|---|
+| AI | 16 128 | 0.00 | 0 | 185 101 | -185 101 |
+| AR | 55 445 | 63.16 | 568 440 | 636 344 | -67 904 |
+| GL | 40 590 | 34.00 | 306 000 | 465 852 | -159 852 |
+| GR | 199 021 | 244.81 | 2 203 290 | 2 284 169 | -80 879 |
+| SG | 510 734 | 661.22 | 5 950 980 | 5 861 707 | 89 273 |
+| SH | 82 348 | 57.71 | 519 390 | 945 110 | -425 720 |
+| TG | 279 547 | 263.55 | 2 371 950 | 3 208 368 | -836 418 |
+| ZH | 1 539 275 | 2148.10 | 19 332 900 | 17 666 298 | 1 666 602 |
+|  | 2 723 088 | 3472.55 | 31 252 950 | 31 252 950 | 0 |
 
-Bevölkerung1) VZÄ2)
-AI 15 974
-AR 54 543
-GL 40 028
-GR 196 610
-SG 499 065
-SH 79 836
-TG 267 429
-ZH 1 466 424
-2 619 909
+<sup>2</sup> Die Vereinbarungskantone mit einem negativen Netto-Betrag überweisen diesen bis Ende Oktober 2022 dem Kanton Zürich. Der Kanton Zürich überweist den Vereinbarungskantonen mit einem positiven Netto-Betrag deren Betrag bis Ende November 2022.
 
-zu beziehen (in Franken) zu zahlen (in
-Franken)
-0
-0
-172 498
-55.69 501 210
-588 991
-29.36 264 240
-432 249
-225.31 2 027 790
-2 123 124
-622.2 5 599 800
-5 389 232
-51.41 462 690
-862 122
-221.75 1 995 750
-2 887 874
-1937.78 17 440 020
-15 835 411
-3143.5 28 291 500
-28 291 500
+###### Art. 3 Inkrafttreten / Dauer
 
-Netto-Betrag
-(in Franken)
--172 498
--87 781
--168 009
--95 334
-210 568
--399 432
--892 124
-1 604 609
-0
+<sup>1</sup> Die Ergänzungsvereinbarung tritt per 1. Januar 2022 in Kraft. Sie ist bis am 31. Dezember 2022 befristet.
 
-Die Vereinbarungskantone mit einem negativen Netto-Betrag überweisen
-diesen bis Ende Oktober 2019 dem Kanton Zürich. Der Kanton Zürich überweist den Vereinbarungskantonen mit einem positiven Netto-Betrag deren
-Betrag bis Ende November 2019.
-2
+<sup>2</sup> Die Ergänzungsvereinbarung tritt mit Inkrafttreten der WFV ausser Kraft.
 
-Art. 3
+SBE 2022 06
 
-Aufhebung von bisherigen Bestimmungen
+# Änderungstabelle - Nach Beschluss
 
-Artikel 4 und 6 der Ostschweizer Spitalvereinbarung vom 17. August 2011
-werden aufgehoben.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 01.04.2021 | 01.01.2022 | Erlass | Erstfassung | SBE 2022 06 |
 
-1)
-2)
-1)
-2)
+# Änderungstabelle - Nach Artikel
 
-GS VIII D/21/7
-Noch nicht in Kraft getreten. Die Vereinbarung tritt erst in Kraft, wenn ihr 18 Kanto ne beigetreten sind.
-Ständige Wohnbevölkerung am 31.12.2015, BFS
-Quelle: Krankenhausstatistik BFS 2015
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.04.2021 | 01.01.2022 | Erstfassung | SBE 2022 06 |
 
-SBE 2018 41
-
-1
-
-VIII D/21/8
-Art. 4
-
-Inkrafttreten / Dauer
-
-Die Ergänzungsvereinbarung tritt per 1. Januar 2019 in Kraft. Sie ist bis am
-31. Dezember 2019 befristet.
-2
-Die Ergänzungsvereinbarung tritt mit Inkrafttreten der WFV ausser Kraft.
-1
-
-2
+[^1]: GS VIII D/21/7
+[^2]: Noch nicht in Kraft getreten. Die Vereinbarung tritt in Kraft, sobald ihr 18 Kantone beigetreten sind.
+[^3]: Ständige Wohnbevölkerung am 31.12.2019, BFS
+[^4]: Quelle: Krankenhausstatistik BFS 2019
