@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/1513/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/3052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/593"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen un
 
 (EG BGFA)
 
-Vom 02.11.2004 (Stand 01.01.2013)
+Vom 02.11.2004 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -72,7 +72,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Die Justizleitung wählt die Mitglieder der Anwaltskommission auf vier Jahre und bestimmt eine vorsitzende sowie eine stellvertretende Person. Die Amtsperiode beginnt 24 Monate nach derjenigen des Grossen Rats und des Regierungsrats. \*
 
-<sup>2</sup> Die Anwaltskommission setzt sich zusammen aus zwei Oberrichterinnen oder Oberrichtern, zwei in einem kantonalen Anwaltsregister eingetragenen Anwältinnen oder Anwälten und einer weiteren Person mit Fähigkeitsausweis als Anwältin oder Anwalt sowie einer gleichen Zahl von Ersatzmitgliedern mit entsprechender beruflicher Tätigkeit beziehungsweise Fähigkeitsausweis.
+<sup>2</sup> Die Anwaltskommission setzt sich zusammen aus zwei Oberrichterinnen oder Oberrichtern, zwei in einem kantonalen Anwaltsregister eingetragenen Anwältinnen oder Anwälten und einer weiteren Person mit Fähigkeitsausweis als Anwältin oder Anwalt sowie einer von der Justizleitung festzulegenden Zahl von Ersatzmitgliedern mit entsprechender beruflicher Tätigkeit beziehungsweise Fähigkeitsausweis. \*
 
 <sup>3</sup> Für die Wahl der Mitglieder und Ersatzmitglieder holt die Justizleitung die Vorschläge des aargauischen Anwaltsverbands sowie des Obergerichts für die jeweiligen Vertretungen ein. \*
 
@@ -165,9 +165,11 @@ beschliesst:
 
 ###### § 19 Gebühren und Entschädigung
 
-<sup>1</sup> Für die von der Anwaltskommission durchgeführten Prüfungen werden Gebühren von Fr. 1'000.– bis Fr. 3'500.– erhoben. Innerhalb dieses Rahmens bestimmt der Regierungsrat durch Verordnung die Gebühr für die einzelnen Prüfungen näher.
+<sup>1</sup> … \*
 
-<sup>2</sup> Für die von der Anwaltskommission durchgeführten Disziplinarverfahren werden Gebühren von Fr. 300.– bis Fr. 6'000.– erhoben.
+<sup>2</sup> … \*
+
+<sup>2<sup>bis</sup></sup> Für die von der Anwaltskommission durchgeführten Verfahren werden Gebühren von Fr. 100.– bis Fr. 6'000.– erhoben. Der Regierungsrat bestimmt innerhalb dieses Rahmens die Gebühren für die einzelnen Verfahren durch Verordnung. \*
 
 <sup>3</sup> Der Regierungsrat regelt die Entschädigung der Kommissionsmitglieder.
 
@@ -236,6 +238,10 @@ i.V. Meier
 | 06.12.2011 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 6 Abs. 1<sup>bis</sup> | eingefügt | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 6 Abs. 3 | geändert | 2012/5-02 |
+| 23.03.2021 | 01.01.2022 | § 6 Abs. 2 | geändert | 2021/12-15 |
+| 23.03.2021 | 01.01.2022 | § 19 Abs. 1 | aufgehoben | 2021/12-15 |
+| 23.03.2021 | 01.01.2022 | § 19 Abs. 2 | aufgehoben | 2021/12-15 |
+| 23.03.2021 | 01.01.2022 | § 19 Abs. 2<sup>bis</sup> | eingefügt | 2021/12-15 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -246,8 +252,12 @@ i.V. Meier
 | § 6 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 6 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 6 Abs. 1<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 6 Abs. 2 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-15 |
 | § 6 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 362 |
+| § 19 Abs. 1 | 23.03.2021 | 01.01.2022 | aufgehoben | 2021/12-15 |
+| § 19 Abs. 2 | 23.03.2021 | 01.01.2022 | aufgehoben | 2021/12-15 |
+| § 19 Abs. 2<sup>bis</sup> | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-15 |
 | § 20 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 21 | 03.05.2011 | 01.01.2012 | Titel geändert | 2011/6-05 |
 | § 21 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
