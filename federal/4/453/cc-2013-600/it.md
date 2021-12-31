@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Legge federale del 16 marzo 2012 sulla circolazione delle specie di fauna e di flora protette (LF-CITES)"
 short: "LF-CITES"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20170501/it/xml/fedlex-data-admin-ch-eli-cc-2013-600-20170501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla circolazione delle specie di fauna <br>e di flora protet
 
 (LF-CITES)
 
-del 16 marzo 2012 (Stato 1° maggio 2017)
+del 16 marzo 2012 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -299,9 +299,9 @@ Nei casi gravi, la pena è una pena detentiva sino a tre anni o una pena pecunia
 
 ###### Art. 27 Azione penale
 
-<sup>1</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 26. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^6] sulle dogane o alla legge del 12 giugno 2009[^7] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane. La procedura è retta dalla legge federale del 22 marzo 1974[^8] sul diritto penale amministrativo.
+<sup>1</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 26. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^6] sulle dogane o alla legge del 12 giugno 2009[^7] sull’IVA, le infrazioni sono perseguite e giudicate dall’Ufficio federale della dogana e della sicurezza dei confini. La procedura è retta dalla legge federale del 22 marzo 1974[^8] sul diritto penale amministrativo.[^9]
 
-<sup>2</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1 e un’infrazione alla legge federale del 16 dicembre 2005[^9] sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^10] sulle derrate alimentari, alla legge del 29 aprile 1998[^11] sull’agricoltura, alla legge del 1° luglio 1966[^12] sulle epizoozie, alla legge del 20 giugno 1986[^13] sulla caccia o alla legge federale del 21 giugno 1991[^14] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^15]
+<sup>2</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1 e un’infrazione alla legge federale del 16 dicembre 2005[^10] sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^11] sulle derrate alimentari, alla legge del 29 aprile 1998[^12] sull’agricoltura, alla legge del 1° luglio 1966[^13] sulle epizoozie, alla legge del 20 giugno 1986[^14] sulla caccia o alla legge federale del 21 giugno 1991[^15] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^16]
 
 <sup>3</sup> L’azione penale per le contravvenzioni si prescrive in cinque anni; la pena per una contravvenzione in quattro anni.
 
@@ -321,7 +321,7 @@ Il coordinamento di disposizioni di altri atti normativi con la presente legge �
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^16] 1° ottobre 2013
+Data dell’entrata in vigore:[^17] 1° ottobre 2013
 
 Allegato 1
 
@@ -331,15 +331,15 @@ Allegato 1
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^17]
+...[^18]
 
 Allegato 2
 
 (art. 29)
 
-# Coordinamento con la legge del 1° luglio 1966<sup>[^18]</sup> sulle epizoozie (LFE)
+# Coordinamento con la legge del 1° luglio 1966<sup>[^19]</sup> sulle epizoozie (LFE)
 
-…[^19]
+...[^20]
 
 [^1]: RS 101
 [^2]: RS 0.453
@@ -349,14 +349,15 @@ Allegato 2
 [^6]: RS 631.0
 [^7]: RS 641.20
 [^8]: RS 313.0
-[^9]: RS 455
-[^10]: RS 817.0
-[^11]: RS 910.1
-[^12]: RS 916.40
-[^13]: RS 922.0
-[^14]: RS 923.0
-[^15]: Nuovo testo giusta il n. II 1 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
-[^16]: DCF del 4 set. 2013
-[^17]: Le mod. possono essere consultate alla RU 2013 3095.
-[^18]: RS 916.40
-[^19]: La mod. può essere consultata alla RU 2013 3095.
+[^9]: Nuovo testo giusta il n. I 10 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^10]: RS 455
+[^11]: RS 817.0
+[^12]: RS 910.1
+[^13]: RS 916.40
+[^14]: RS 922.0
+[^15]: RS 923.0
+[^16]: Nuovo testo giusta il n. II 1 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^17]: DCF del 4 set. 2013.
+[^18]: Le mod. possono essere consultate alla RU 2013 3095.
+[^19]: RS 916.40
+[^20]: La mod. può essere consultata alla RU 2013 3095.
