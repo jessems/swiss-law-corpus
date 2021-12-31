@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193047/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "pdf"
 ---
@@ -16,14 +16,15 @@ betreffend die Festsetzung der fakturierbaren
 Kosten und der Restbeiträge der öffentlichen
 Hand für die Alters- und Pflegeheime und die
 Wartebetten in den Spitälern
-vom 02.12.2020 (Stand 01.01.2021)
+vom 01.12.2021 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Krankenversicherung vom 18.
-März 1994 (KVG), insbesondere Artikel 25a;
-eingesehen der Verordnung des Eidgenössischen Departements des Innern über Leistungen in der obligatorischen Krankenpflegeversicherung
-vom 29. September 1995 (KLV);
+eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
+1994 (KVG), insbesondere Artikel 25a;
+eingesehen der Verordnung des Eidgenössischen Departements des Innern
+über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29.
+September 1995 (KLV);
 eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011
 (GLP);
 eingesehen die Verordnung über die Planung und die Finanzierung der
@@ -45,9 +46,9 @@ b)
 die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
 Absatz 2 der Verordnung über die Planung und die Finanzierung der
 Langzeitpflege, und
-die Restfinanzierung der öffentlichen Hand an den Pflegekosten der
-im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4
-der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
+die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im
+Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der
+Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -56,7 +57,7 @@ der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 805.110
 Art. 2
 
-Fakturierbare Kosten 2021
+Fakturierbare Kosten 2022
 
 Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen
 die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
@@ -64,28 +65,9 @@ die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 
 a)
 b)
-
-bei einem Pflegebedarf bis 20 Minuten:
-bei einem Pflegebedarf von 21 bis 40 Minuten:
-
 c)
-
-bei einem Pflegebedarf von 41 bis 60 Minuten:
-
 d)
-
-bei einem Pflegebedarf von 61 bis 80 Minuten:
-
 e)
-
-bei einem Pflegebedarf von 81 bis 100 Minuten:
-
-Fr. 16.00
-Fr. 30.00
-Fr. 49.00
-Fr. 67.50
-Fr. 87.50
-
 f)
 g)
 h)
@@ -94,6 +76,11 @@ j)
 k)
 l)
 
+bei einem Pflegebedarf bis 20 Minuten:
+bei einem Pflegebedarf von 21 bis 40 Minuten:
+bei einem Pflegebedarf von 41 bis 60 Minuten:
+bei einem Pflegebedarf von 61 bis 80 Minuten:
+bei einem Pflegebedarf von 81 bis 100 Minuten:
 bei einem Pflegebedarf von 101 bis 120 Minuten:
 bei einem Pflegebedarf von 121 bis 140 Minuten:
 bei einem Pflegebedarf von 141 bis 160 Minuten:
@@ -104,6 +91,11 @@ bei einem Pflegebedarf von mehr als 220 Minuten:
 
 Art. 3
 
+Fr. 16.00
+Fr. 30.00
+Fr. 49.00
+Fr. 67.50
+Fr. 87.50
 Fr. 103.50
 Fr. 123.00
 Fr. 142.00
@@ -112,7 +104,7 @@ Fr. 182.00
 Fr. 200.00
 Fr. 232.00
 
-Restbeitrag 2021
+Restbeitrag 2022
 
 Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen
 die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
@@ -144,19 +136,6 @@ bis Fr. 199'999
 0.45
 
 0.20
-
-2
-
-805.110
-Pflegestufe
-
-Vermögen des
-Versicherten
-
-Anteil Kanton
-(Fr.)
-
-Anteil Gemeinde (Fr.)
 
 BESA 1
 
@@ -200,6 +179,19 @@ bis Fr. 499'999
 0.00
 
 0.00
+
+2
+
+805.110
+Pflegestufe
+
+Vermögen des
+Versicherten
+
+Anteil Kanton
+(Fr.)
+
+Anteil Gemeinde (Fr.)
 
 BESA 2
 
@@ -328,19 +320,6 @@ bis Fr. 199'999
 
 12.05
 
-3
-
-805.110
-Pflegestufe
-
-Vermögen des
-Versicherten
-
-Anteil Kanton
-(Fr.)
-
-Anteil Gemeinde (Fr.)
-
 BESA 6
 
 von Fr. 200'000
@@ -383,6 +362,19 @@ bis Fr. 499'999
 31.00
 
 13.30
+
+3
+
+805.110
+Pflegestufe
+
+Vermögen des
+Versicherten
+
+Anteil Kanton
+(Fr.)
+
+Anteil Gemeinde (Fr.)
 
 BESA 7
 
@@ -511,19 +503,6 @@ bis Fr. 199'999
 
 26.60
 
-4
-
-805.110
-Pflegestufe
-
-Vermögen des
-Versicherten
-
-Anteil Kanton
-(Fr.)
-
-Anteil Gemeinde (Fr.)
-
 BESA 11
 
 von Fr. 200'000
@@ -567,6 +546,19 @@ bis Fr. 499'999
 
 31.60
 
+4
+
+805.110
+Pflegestufe
+
+Vermögen des
+Versicherten
+
+Anteil Kanton
+(Fr.)
+
+Anteil Gemeinde (Fr.)
+
 BESA 12
 
 ≥ Fr. 500'000
@@ -583,7 +575,8 @@ Art. 4
 
 Schlussbestimmungen
 
-Das für die Gesundheit zuständigen Departements wird mit der Ausführung dieses Beschlusses beauftragt.
+Das für die Gesundheit zuständigen Departements wird mit der Ausführung
+dieses Beschlusses beauftragt.
 1
 
 5
@@ -592,12 +585,12 @@ Das für die Gesundheit zuständigen Departements wird mit der Ausführung diese
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-02.12.2020
+01.12.2021
 
 6
 
 Inkrafttreten
-01.01.2021
+01.01.2022
 
 Element
 Erlass
@@ -606,7 +599,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-125
+RO/AGS 2021-167
 
 805.110
 
@@ -615,15 +608,15 @@ Element
 Erlass
 
 Beschluss
-02.12.2020
+01.12.2021
 
 Inkrafttreten
-01.01.2021
+01.01.2022
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-125
+RO/AGS 2021-167
 
 7

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193047/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Arrêté
 fixant les coûts facturables et les
 contributions résiduelles des pouvoirs
 publics pour les établissements médicosociaux et les lits d’attente hospitaliers
-du 02.12.2020 (état 01.01.2021)
+du 01.12.2021 (état 01.01.2022)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -45,8 +45,8 @@ les coûts facturables pour les prestations de soins au sens de l’article
 soins de longue durée, et
 les contributions résiduelles des pouvoirs publics aux coûts des soins
 pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3
-et 4 de l’ordonnance sur la planification et le financement des soins
-de longue durée.
+et 4 de l’ordonnance sur la planification et le financement des soins de
+longue durée.
 
 * Tableaux des modifications à la fin du document
 
@@ -55,10 +55,10 @@ de longue durée.
 805.110
 Art. 2
 
-Coûts facturables 2021
+Coûts facturables 2022
 
-Pour les établissements médico-sociaux et les lits d’attente hospitaliers,
-les coûts facturables pour les prestations de soins s’élèvent, par jour, à:
+Pour les établissements médico-sociaux et les lits d’attente hospitaliers, les
+coûts facturables pour les prestations de soins s’élèvent, par jour, à:
 1
 
 a)
@@ -102,16 +102,18 @@ Fr. 182.00
 Fr. 200.00
 Fr. 232.00
 
-Contributions résiduelles 2021
+Contributions résiduelles 2022
 
-Pour les établissements médico-sociaux et les lits d’attente hospitaliers,
-les contributions résiduelles des pouvoirs publics aux coûts de soins
-s’élèvent, par jour, à:
+Pour les établissements médico-sociaux et les lits d’attente hospitaliers, les
+contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent,
+par jour, à:
 1
 
-Niveau de soins Fortune de l'as- Part canton (Fr.) Part communes
-suré
+Niveau de soins Fortune de l'assuré
+
+Part canton (Fr.) Part communes
 (Fr.)
+
 BESA 1
 
 < Fr. 100'000
@@ -175,9 +177,11 @@ Fr. 499'999
 2
 
 805.110
-Niveau de soins Fortune de l'as- Part canton (Fr.) Part communes
-suré
+Niveau de soins Fortune de l'assuré
+
+Part canton (Fr.) Part communes
 (Fr.)
+
 BESA 2
 
 ≥ Fr. 500'000
@@ -351,9 +355,11 @@ Fr. 499'999
 3
 
 805.110
-Niveau de soins Fortune de l'as- Part canton (Fr.) Part communes
-suré
+Niveau de soins Fortune de l'assuré
+
+Part canton (Fr.) Part communes
 (Fr.)
+
 BESA 7
 
 ≥ Fr. 500'000
@@ -527,14 +533,16 @@ Fr. 499'999
 4
 
 805.110
-Niveau de soins Fortune de l'as- Part canton (Fr.) Part communes
-suré
+Niveau de soins Fortune de l'assuré
+
+Part canton (Fr.) Part communes
 (Fr.)
+
 BESA 12
 
-≥ Fr. 500'000
-
 65.65
+
+≥ Fr. 500'000
 
 28.15
 
@@ -546,7 +554,8 @@ Art. 4
 
 Dispositions finales
 
-Le département en charge de la santé est chargé de l’exécution du pré sent arrêté.
+Le département en charge de la santé est chargé de l’exécution du présent
+arrêté.
 1
 
 5
@@ -555,13 +564,13 @@ Le département en charge de la santé est chargé de l’exécution du pré sen
 
 Tableau des modifications par date de décision
 Décision
-02.12.2020
+01.12.2021
 
 6
 
 Entrée en
 vigueur
-01.01.2021
+01.01.2022
 
 Elément
 
@@ -574,7 +583,7 @@ Acte législatif
 première
 version
 
-RO/AGS 2020-125
+RO/AGS 2021-167
 
 805.110
 
@@ -585,11 +594,11 @@ Décision
 
 Acte législatif
 
-02.12.2020
+01.12.2021
 
 Entrée en
 vigueur
-01.01.2021
+01.01.2022
 
 Modification
 
@@ -598,6 +607,6 @@ Source publication
 première
 version
 
-RO/AGS 2020-125
+RO/AGS 2021-167
 
 7
