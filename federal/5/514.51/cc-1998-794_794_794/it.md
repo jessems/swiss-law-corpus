@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Legge federale del 13 dicembre 1996 sul materiale bellico (LMB)"
 short: "LMB"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20130201/it/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20130201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul materiale bellico
 
 (LMB)
 
-del 13 dicembre 1996 (Stato 1° febbraio 2013)
+del 13 dicembre 1996 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -194,7 +194,7 @@ L’autorizzazione di principio è rilasciata a persone fisiche o giuridiche:
 
 Per le attività sottoposte ad autorizzazione conformemente alla presente legge si distingue tra le seguenti autorizzazioni specifiche:
 
-- a.[^19] …
+- a.[^19] ...
 - b. autorizzazione di mediazione;
 - c. autorizzazione d’importazione;
 - d. autorizzazione d’esportazione;
@@ -202,7 +202,7 @@ Per le attività sottoposte ad autorizzazione conformemente alla presente legge 
 - f. autorizzazione per la stipulazione di contratti relativi al trasferimento di beni immateriali, «know how» compreso, o il conferimento di diritti sugli stessi beni;
 - g.[^20] autorizzazione di commercio.
 
-## Sezione 2: …
+## Sezione 2: ...
 
 ###### Art. 13 e 14[^21]
 
@@ -272,7 +272,7 @@ Non è richiesta l’autorizzazione d’importazione conformemente alla presente
 
 <sup>2</sup> Possono essere sospese o revocate, se circostanze eccezionali lo esigono.
 
-## Sezione 5: Autorizzazioni per il trasferimento di beni immateriali<br>o il conferimento di diritti sugli stessi beni
+## Sezione 5: Autorizzazioni per il trasferimento di beni immateriali o il conferimento di diritti sugli stessi beni
 
 ###### Art. 20 Oggetto
 
@@ -327,7 +327,7 @@ I titolari di un’autorizzazione giusta la presente legge e i titolari e il per
 
 <sup>1</sup> Gli organi di controllo sono autorizzati ad accedere, durante le ore normali di lavoro e senza preavviso, nei locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a prendere atto dei documenti utili. Sequestrano il materiale a carico. Sono fatte salve le prescrizioni più severe che si applicano se vi è sospetto di infrazioni.
 
-<sup>2</sup> Se necessario, per i controlli possono farsi assistere dalle polizie cantonali e comunali, dagli organi inquirenti dell’Amministrazione delle dogane, come pure dal Servizio delle attività informative della Confederazione.[^33]
+<sup>2</sup> Se necessario, per i controlli possono farsi assistere dalle polizie cantonali e comunali, dagli organi inquirenti dell’Ufficio federale della dogana e della sicurezza dei confini, come pure dal Servizio delle attività informative della Confederazione.[^33]
 
 <sup>3</sup> Gli organi di controllo possono, nel quadro degli obiettivi della presente legge, trattare dati personali. Tra i dati personali degni di particolare protezione, possono essere trattati soltanto quelli concernenti procedimenti e sanzioni amministrativi o penali. Possono essere trattati ulteriori dati personali degni di particolare protezione, se indispensabili per la trattazione del singolo caso.
 
@@ -518,7 +518,7 @@ Se lo Stato estero accorda la reciprocità, le autorità federali di cui al capo
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-<sup>2</sup> …[^63]
+<sup>2</sup> ...[^63]
 
 ###### Art. 44 Diritto previgente: abrogazione
 
@@ -526,11 +526,11 @@ La legge federale del 30 giugno 1972[^64] sul materiale bellico è abrogata.
 
 ###### Art. 45 Modifica di altri atti legislativi
 
-…[^65]
+...[^65]
 
 ###### Art. 46 Disposizioni transitorie
 
-<sup>1</sup> …[^66]
+<sup>1</sup> ...[^66]
 
 <sup>2</sup> I contratti relativi al trasferimento di beni immateriali, «know how» compreso, o al conferimento di diritti sugli stessi beni conclusi prima dell’entrata in vigore della presente legge non sono sottoposti ad autorizzazione secondo la presente legge.
 
@@ -576,7 +576,7 @@ Data dell’entrata in vigore: 1° aprile 1998[^67]
 [^30]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
 [^31]: Nuovo testo giusta l’art. 17 n. 1 della L del 22 mar. 2002 sugli embarghi, in vigore dal 1° gen. 2003 (RU 2002 3673; FF 2001 1247).
 [^32]: RS 946.231
-[^33]: Nuovo testo giusta il n. I 7 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921).
+[^33]: Nuovo testo giusta il n. I 15 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^34]: RS 172.021
 [^35]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
 [^36]: Nuovo testo giusta il n. I 6 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
@@ -609,5 +609,5 @@ Data dell’entrata in vigore: 1° aprile 1998[^67]
 [^63]: Abrogato dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, con effetto dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
 [^64]: [RU 1973 113]
 [^65]: Le mod. possono essere consultate alla RU 1998 794.
-[^66]: Abgrogato dal n. II 23 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 ; FF 2007 5575).
-[^67]: DCF del 25 feb. 1998
+[^66]: Abgrogato dal n. II 23 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^67]: DCF del 25 feb. 1998.
