@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.700"
 title: "Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.700/versions/3725/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.700/versions/5347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialle
 
 (Harmonisierungsgesetz Sozialleistungen, SoHaG)
 
-Vom 25. Juni 2008 (Stand 1. Juli 2015)
+Vom 25. Juni 2008 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -27,13 +27,13 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Dieses Gesetz bezweckt die Harmonisierung und Koordination folgender kantonaler und kommunaler bedarfsabhängiger Sozialleistungen:
+<sup>1</sup> Dieses Gesetz regelt insbesondere die Grundsätze für \*
 
 - a) Alimentenbevorschussung[^2];
 - b) \* …
 - c) Mietzinsbeiträge[^3];
 - d) Prämienverbilligung[^4];
-- e) Betreuungsbeiträge/Tagesbetreuung[^5] Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien[^6] ;
+- e) \* Beiträge an die Tagesbetreuung[^5], Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien[^6] ;
 - f) Leistungen, für welche einkommensabhängige Vergünstigungen gewährt werden.
 
 <sup>2</sup> Die Sozialleistungen gemäss Abs. 1 lit. a bis e werden nachfolgend als Leistungen, jene nach Abs. 1 lit. f als Verbilligungen bezeichnet.
@@ -97,7 +97,7 @@ beschliesst:
   -  Ausbildungsbeiträge;
   -  Ergänzungsleistungen und Beihilfen;
   -  Mietzinsbeiträge des Bundes.
-- e) \* für die Anspruchsermittlung auf Betreuungsbeiträge und Verbilligungen sowie zur Ermittlung der Elternbeiträge an die Tagesbetreuung und an die Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien gemäss § 1 Abs. 1 lit. e und f dieses Gesetzes
+- e) \* für die Anspruchsermittlung auf Beiträge an die Tagesbetreuung und Verbilligungen sowie an die Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien gemäss § 1 Abs. 1 lit. e und f dieses Gesetzes
   -  das anrechenbare Einkommen gemäss § 7 dieses Gesetzes;
   -  nach § 1 Abs. 1 lit. a bis d dieses Gesetzes bezogene Leistungen;
   -  Ausbildungsbeiträge;
@@ -307,18 +307,24 @@ KB 28.06.2008
 | 21.05.2014 | 01.07.2015 | Titel VI. Kapitel: | geändert | - |
 | 21.05.2014 | 01.07.2015 | § 25 | totalrevidiert | - |
 | 21.05.2014 | 01.07.2015 | § 26 | aufgehoben | - |
+| 08.05.2019 | 01.01.2022 | § 1 Abs. 1 | geändert | KB 11.05.2019 |
+| 08.05.2019 | 01.01.2022 | § 1 Abs. 1, lit. e) | geändert | KB 11.05.2019 |
+| 08.05.2019 | 01.01.2022 | § 6 Abs. 2, lit. e) | geändert | KB 11.05.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.2008 | 01.01.2009 | Erstfassung | KB 28.06.2008 |
+| § 1 Abs. 1 | 08.05.2019 | 01.01.2022 | geändert | KB 11.05.2019 |
 | § 1 Abs. 1, lit. b) | 11.01.2012 | 26.02.2012 | aufgehoben | - |
+| § 1 Abs. 1, lit. e) | 08.05.2019 | 01.01.2022 | geändert | KB 11.05.2019 |
 | § 2 Abs. 1, lit. f) | 21.05.2014 | 01.07.2015 | geändert | - |
 | § 6 Abs. 2, lit. b) | 11.01.2012 | 26.02.2012 | aufgehoben | - |
 | § 6 Abs. 2, lit. c) | 11.01.2012 | 26.02.2012 | geändert | - |
 | § 6 Abs. 2, lit. d) | 11.01.2012 | 26.02.2012 | geändert | - |
 | § 6 Abs. 2, lit. e) | 11.01.2012 | 26.02.2012 | geändert | - |
+| § 6 Abs. 2, lit. e) | 08.05.2019 | 01.01.2022 | geändert | KB 11.05.2019 |
 | § 10 Abs. 2, lit. j<sup>bis</sup>) | 11.01.2012 | 26.02.2012 | eingefügt | - |
 | § 11 Abs. 1 | 21.05.2014 | 01.07.2015 | geändert | - |
 | § 18 Abs. 1, lit. a) | 21.05.2014 | 01.07.2015 | geändert | - |
@@ -335,8 +341,8 @@ KB 28.06.2008
 [^2]: Verordnung über das Inkasso und die Bevorschussung von Unterhaltsforderungen (Alimentenbevorschussungsverordnung, ABVV) vom 25. November 2008 (SG 212.200).
 [^3]: Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern (Mietbeitragsgesetz, MBG) vom 21. November 1990 (SG 890.500).
 [^4]: Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989 (SG 834.400).
-[^5]: Gesetz betreffend die Tagesbetreuung von Kindern vom 17. September 2003 (SG 815.100). Mit Änderung vom 17. 9. 2015 ist § 10 des Tagesbetreuungsgesetzes per 1. 1. 2016 aufgehoben worden. Diese Bestimmung war Grundlage für die Ausrichtung von Betreuungsbeiträgen, die somit seither nicht mehr ausgerichtet werden.
-[^6]: Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien vom 25. Oktober 1988 (SG 212.470; Fussnote in der Fassung von § 27 Abs. 2 lit. q des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+[^5]: Gesetz betreffend Tagesbetreuung von Kindern vom 8. Mai 2019 (SG 815.100).
+[^6]: Verordnung über die Beiträge der Kinder, Jugendlichen und Eltern an die Kosten der Unterbringung von Kindern und Jugendlichen in Heimen und in Pflegefamilien (Kinderbetreuungsbeitragsverordnung, KBBV) vom 6. Dezember 2016 (SG 212.470)
 [^7]: § 6: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
 [^8]: § 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
 [^9]: § 29: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
