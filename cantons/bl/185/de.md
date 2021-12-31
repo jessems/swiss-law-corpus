@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/2750/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/3092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsgesetz
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2019)
+Vom 25.06.2009 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -171,7 +171,7 @@ beschliesst:[^2]
 
 ###### § 15a \* Leistung der Einwohnergemeinden
 
-<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich CHF 7'550'000.–. \*
+<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme», «Kindes- und Erwachsenenschutzbehörde» und «Ambulante Kinder- und Jugendhilfe» leisten die Einwohnergemeinden dem Kanton jährlich CHF 8'550'000.–. \*
 
 - a. \* …
 - b. \* …
@@ -241,7 +241,7 @@ GS 36.1176
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8551)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10581)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -304,6 +304,8 @@ GS 36.1176
 | 27.09.2018 | 01.01.2019 | § 9a | eingefügt | GS 2019.014 |
 | 27.09.2018 | 01.01.2019 | § 22 | eingefügt | GS 2019.014 |
 | 27.09.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2019.014 |
+| 16.12.2020 | 01.01.2022 | § 15a Abs. 1 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.077 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -347,6 +349,7 @@ GS 36.1176
 | Titel 4 | 18.09.2014 | 01.01.2015 | geändert | GS 2014.119 |
 | § 15a | 10.02.2011 | 01.08.2011 | eingefügt | GS 37.509 |
 | § 15a Abs. 1 | 18.09.2014 | 01.01.2015 | geändert | GS 2014.119 |
+| § 15a Abs. 1 | 16.12.2020 | 01.01.2022 | geändert | GS 2021.077 |
 | § 15a Abs. 1, Bst. a. | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
 | § 15a Abs. 1, Bst. b. | 08.03.2012 | 01.01.2013 | geändert | wg. GS 37.893 |
 | § 15a Abs. 1, Bst. b. | 18.09.2014 | 01.01.2015 | aufgehoben | GS 2014.119 |
@@ -366,6 +369,7 @@ GS 36.1176
 | Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.046 |
 | Anhang 1 | 04.03.2018 | 05.03.2018 | Inhalt geändert | GS 2018.057 |
 | Anhang 1 | 27.09.2018 | 01.01.2019 | Inhalt geändert | GS 2019.014 |
+| Anhang 1 | 16.12.2020 | 01.01.2022 | Inhalt geändert | GS 2021.077 |
 
 [^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
