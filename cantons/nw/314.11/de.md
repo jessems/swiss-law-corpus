@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/314.11/versions/587/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/314.11/versions/930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die kantonale Mittelschule \*
 
 (Mittelschulverordnung, MSV)
 
-vom 12.06.2007 (Stand 01.08.2020)
+vom 12.06.2007 (Stand 01.01.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -32,6 +32,8 @@ beschliesst:
 <sup>1</sup> In die 1. Klasse der Mittelschule werden Schülerinnen und Schüler aufgenommen, welche die Primarschule abgeschlossen haben.
 
 <sup>2</sup> In die 3. Klasse der Mittelschule werden Schülerinnen und Schüler aufgenommen, welche die 3. Klasse der Orientierungsschule abgeschlossen haben.
+
+<sup>3</sup> Im Rahmen der Begabtenförderung kann der Übertritt aus der Orientierungsstufe mit Zustimmung der Bildungsdirektion abweichend von Abs.2 erfolgen. \*
 
 ###### § 2 Aufnahmekriterien 1. allgemein
 
@@ -740,6 +742,8 @@ A 2007, 1015
 | 15.10.2019 | 01.08.2020 | § 61 Abs. 1, 1. | geändert | A 2019, 1770 |
 | 15.10.2019 | 01.08.2020 | § 89b | eingefügt | A 2019, 1770 |
 | 03.12.2019 | 01.08.2020 | § 79a | eingefügt | A 2019, 2120 |
+| 16.11.2021 | 01.01.2021 | § 1 Abs. 3 | eingefügt | A 2021, 2107 |
+| 16.11.2021 | 01.01.2022 | § 1 Abs. 3 | eingefügt | A 2021, 2107 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -747,6 +751,8 @@ A 2007, 1015
 |---|---|---|---|---|
 | Erlass | 12.06.2007 | 01.08.2007 | Erstfassung | A 2007, 1015 |
 | Erlasstitel | 13.07.2010 | 01.08.2010 | geändert | A 2010, 1383 |
+| § 1 Abs. 3 | 16.11.2021 | 01.01.2021 | eingefügt | A 2021, 2107 |
+| § 1 Abs. 3 | 16.11.2021 | 01.01.2022 | eingefügt | A 2021, 2107 |
 | § 3 Abs. 1 | 08.07.2008 | 01.08.2008 | geändert | A 2008, 1621 |
 | § 14 | 13.07.2010 | 01.08.2010 | totalrevidiert | A 2010, 1383 |
 | § 15 | 15.10.2019 | 01.08.2020 | totalrevidiert | A 2019, 1770 |
