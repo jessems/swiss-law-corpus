@@ -4,20 +4,20 @@ sr: "672.934.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/590"
 title: "Verordnung vom 23. August 2006 zum schweizerisch-finnischen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/590/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2006-590-20070101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/590/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-590-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
 672.934.51
 
-Verordnung<br>zum schweizerisch-finnischen<br>Doppelbesteuerungsabkommen
+Verordnung <br>zum schweizerisch-finnischen Doppelbesteuerungsabkommen
 
-vom 23. August 2006 (Stand am 1. Januar 2007)
+vom 23. August 2006 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf den Bundesbeschluss vom 22. Juni 1951[^1] über die Durchführung <br>von zwischenstaatlichen Abkommen des Bundes zur Vermeidung <br>der Doppelbesteuerung, <br>in Ausführung des Abkommens vom 16. Dezember 1991[^2] <br>zwischen der Schweizerischen Eidgenossenschaft und der Republik Finnland <br>zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern <br>vom Einkommen und vom Vermögen (Abkommen),
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^1] über die Durchführung von internationalen Abkommen im Steuerbereich, <br>in Ausführung des Abkommens vom 16. Dezember 1991[^2] zwischen der Schweizerischen Eidgenossenschaft und der Republik Finnland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (Abkommen),[^3]
 
 verordnet:
 
@@ -73,7 +73,7 @@ verordnet:
 
 <sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Austausch von Auskünften stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^3] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^4] über das Verwaltungsstrafrecht.
 
 ###### Art. 7 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -116,5 +116,6 @@ verordnet:
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 [^1]: SR 672.2
-[^2]: SR 0.672.934.51; BBl 2006 4781
-[^3]: SR 313.0
+[^2]: SR 0.672.934.51
+[^3]: Fassung gemäss Ziff. II 10 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^4]: SR 313.0
