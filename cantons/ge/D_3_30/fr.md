@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/206560/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31401"
 format: "pdf"
 ---
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Loi sur les droits d’enregistrement
 (LDE)
@@ -69,12 +70,12 @@ matrimonial lorsque les époux, ou l’un d’entre eux, sont domiciliés ou ré
 h) les donations et autres avantages semblables que les dispositions du titre IV assujettissent à cette
 obligation sous réserve des dispositions de l’article 6, lettres u et v;
 i) les cessions de droits mentionnées à l’article 50, alinéa 2, quelle que soit leur forme;
-j) les reprises de biens visées à l’article 57 ainsi que les souscriptions d’actions de sociétés anonymes et de
-parts de sociétés à responsabilité limitée;
-k) les contrats d’entreprise mentionnés à l’article 83, alinéa 2, et autres contrats analogues;(5)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+j) les reprises de biens visées à l’article 57 ainsi que les souscriptions d’actions de sociétés anonymes et de
+parts de sociétés à responsabilité limitée;
+k) les contrats d’entreprise mentionnés à l’article 83, alinéa 2, et autres contrats analogues; (5)
 l) les actes et opérations mentionnés dans un acte civil, un compromis ou un jugement arbitral, ou dont il est
 fait état dans une opération présentée à l’enregistrement, à la condition qu’ils n’aient pas été auparavant
 enregistrés ou ne soient pas exempts de cette formalité;(5)
@@ -117,7 +118,7 @@ suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;(60
 i) les extraits ou attestations délivrés par l’office du registre foncier(63);
 j) les actes et pièces administratifs faits à l’occasion de l’établissement du registre foncier fédéral et de la
 révision du cadastre;
-k) les actes dressés par l’office du registre foncier(63) en vue de la suppression des anciens droits d’étage,
+k) les actes dressés par l’office du registre foncier (63) en vue de la suppression des anciens droits d’étage,
 ainsi que ceux destinés à adapter ces anciens droits d’étage aux dispositions du chapitre 3 du titre XIX du
 code civil;
 l) les actes et opérations prévus par la loi sur les améliorations foncières, du 5 juin 1987, à l’exception des
@@ -134,12 +135,12 @@ r) les actes, titres, pièces et documents mentionnés ou décrits dans un inven
 procuration, un acte de cautionnement, un acte portant décharge de mandat, un jugement, une ordonnance
 ou une expédition de jugement, à condition qu’ils ne soient pas de par leur nature soumis obligatoirement
 à cette formalité;
+Source SILGENEVE PUBLIC, 2
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 s) les actes et opérations mentionnés aux articles 121, 125 et 128;
 t) les actes, écrits et pièces portant partage sous seing privé de biens exclusivement mobiliers dépendant de
 successions ouvertes dans le canton de Genève, lorsque l'actif net successoral est inférieur à
-silgeneve, 2
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 50 000 francs et à la condition que cet actif soit dévolu aux héritiers mentionnés aux articles 6A et 17 de
 la loi sur les droits de succession, du 26 novembre 1960;(43)
 u) les donations faites aux institutions visées à l’article 28;(50)
@@ -196,13 +197,14 @@ Art. 8A(42) Acquisition de son logement
 l’acquéreur, les droits d’enregistrement sur l’acte de vente sont réduits de 15 000 francs pour les opérations
 n’excédant pas 1 million de francs. Ces montants sont indexés annuellement à l’indice genevois de la
 construction.
+Source SILGENEVE PUBLIC, 3
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 2 Les droits d’enregistrement sur les actes hypothécaires, y compris les centimes additionnels, sont réduits de
+
 moitié pour les opérations n’excédant pas 1 million de francs au sens de l’alinéa 1.
 3 Le bénéficiaire de la réduction doit, dans tous les cas, 2 ans au maximum après l’enregistrement de l’acte
 d’acquisition, remettre à l’administration la preuve de l’affectation de l’immeuble à sa résidence principale. Il
-silgeneve, 3
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 doit, en outre, dès ce moment, occuper ce dernier, conformément à l’alinéa 1, durant une période continue de
 3 ans. A défaut, le solde non perçu des droits est immédiatement exigible. Fait exception le cas du décès du
 bénéficiaire.
@@ -251,7 +253,7 @@ des experts.
 Communication
 7 L’administration de l’enregistrement(61) communique sans retard au débiteur des droits ou à son mandataire un
 exemplaire du rapport d’expertise.
-8 Le directeur de l’administration de l’enregistrement(61) et le débiteur des droits ou son mandataire sont liés par
+8 Le directeur de l’administration de l’enregistrement (61) et le débiteur des droits ou son mandataire sont liés par
 un avis unanime des experts ou par l’avis de la majorité d’entre eux; en l’absence d’avis unanime ou majoritaire,
 le directeur de l’administration de l’enregistrement(61) décide. Dans ce dernier cas, le débiteur des droits ou son
 mandataire peut utiliser les voies de recours prévues au titre XXIV.
@@ -263,14 +265,13 @@ d’opération; dans les autres cas, l’Etat de Genève prend à sa charge les 
 Titre IV
 
 Donations entre vifs
+Source SILGENEVE PUBLIC, 4
 
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 11
 Principe
 1 Sous réserve des exceptions mentionnées aux articles 6, lettres u et v, 28 et 29, alinéa 5, toute disposition
 entre vifs par laquelle une personne physique ou morale cède, sans contrepartie correspondante, à une autre
-silgeneve, 4
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 personne physique ou morale, tout ou partie de ses biens ou de ses droits, en propriété, en nue-propriété ou
 en usufruit, est, en tant que donation, soumise obligatoirement aux droits d’enregistrement. (50)
 2 Est également réputé donation, tout abandon de biens, de droits ou d’autres avantages semblables, ainsi que
@@ -328,14 +329,14 @@ donation. En ce qui concerne les actions de sociétés anonymes immobilières, l
 prenant comme base la valeur vénale des biens immobiliers et autres actifs de ces sociétés, sous déduction du
 passif dont il est justifié.
 Créances
-5 Les créances sont estimées au pair, à moins qu’à raison de l’insolvabilité plus ou moins complète du débiteur,
-il n’y ait lieu de les considérer comme partiellement ou totalement perdues.
-Assurances
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-6 Les assurances sur la vie sont taxées sur leur valeur de rachat au jour de la donation.
+5 Les créances sont estimées au pair, à moins qu’à raison de l’insolvabilité plus ou moins complète du débiteur,
 
+il n’y ait lieu de les considérer comme partiellement ou totalement perdues.
+Assurances
+6 Les assurances sur la vie sont taxées sur leur valeur de rachat au jour de la donation.
 Art. 16
 Rentes viagères
 1 Les rentes viagères, pensions et autres prestations analogues, créées à titre gratuit, sont estimées en tenant
@@ -391,12 +392,13 @@ porteurs sont indiqués par le donateur et déterminés d’une façon certaine.
 dispositions de l’alinéa 2, l’administration de l’enregistrement(61) peut en outre exiger que le donateur apporte la
 preuve, par une attestation fiscale, que la créance ou les intérêts en dérivant ont été effectivement déclarés
 antérieurement à la donation à l’administration fiscale du domicile du porteur.
-4 Il n’est admis aucune déduction sur les donations d’immeubles faites par un donateur domicilié hors du canton.
-Toutefois, les dettes hypothécaires grevant ces immeubles au moment de l’enregistrement de la donation
-depuis une année au moins, sont déduites, si le créancier est domicilié en Suisse et à la condition que la
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+4 Il n’est admis aucune déduction sur les donations d’immeubles faites par un donateur domicilié hors du canton.
+
+Toutefois, les dettes hypothécaires grevant ces immeubles au moment de l’enregistrement de la donation
+depuis une année au moins, sont déduites, si le créancier est domicilié en Suisse et à la condition que la
 créance ait été effectivement déclarée antérieurement à la donation à l’administration fiscale du domicile du
 créancier ou que la créance ait été constituée par des établissements non assujettis à cette déclaration.
 5 Pour la perception des droits, il n’est pas tenu compte de la réserve d’usufruit faite au profit du donateur.
@@ -436,7 +438,7 @@ une majoration de 20%.(43)
 6 Pour les conjoints des descendants du donateur jusqu’aux petits-enfants inclus, pour les conjoints de ses
 ascendants jusqu’aux grands-parents inclus, pour ses beaux-fils et belles-filles ainsi que pour le père et la mère
 du conjoint, le droit est doublé.(43)
-7 L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant. (43)
+7 L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant.(43)
 8 L’enfant d’un des époux que l’autre a adopté, ou l’enfant qu’ils ont adopté tous les deux est réputé issu de leur
 mariage.(43)
 Art. 20(43)
@@ -478,12 +480,12 @@ Pour tous les cas non prévus aux articles 19 à 22, le tarif est fixé à :
 5 001 à
 100 000 fr.
 26% au-dessus de 100 000 fr.
-Art. 24(43) Exemption des centimes additionnels
-Il n'est perçu aucun centime additionnel sur les droits de donation de la première catégorie, visée à l'article 19.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
+Art. 24(43) Exemption des centimes additionnels
+Il n'est perçu aucun centime additionnel sur les droits de donation de la première catégorie, visée à l'article 19.
 Art. 25(43) Calcul des droits
 Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 19, et 21 à 23, en tenant compte
 des taux applicables aux tranches inférieures ainsi que de l'exonération de base.
@@ -537,13 +539,14 @@ droits d’enregistrement octroyées à des institutions à l’étranger. (53)
 des droits d’enregistrement prévus au présent titre, à l'effet d'étendre la portée de l'alinéa 1 à des personnes
 morales ayant leur siège à l'étranger.(53)
 Art. 29
-Capital de dotation d’une fondation
-1 Le capital de dotation des fondations est soumis aux dispositions du présent titre.
-Personnes morales
 
-silgeneve, 8
+Capital de dotation d’une fondation
+Source SILGENEVE PUBLIC, 8
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+1 Le capital de dotation des fondations est soumis aux dispositions du présent titre.
+
+Personnes morales
 2 Les donations subséquentes faites à ces fondations ainsi que les donations faites à toute autre personne
 
 morale sont soumises aux dispositions du présent titre.
@@ -575,7 +578,7 @@ restent soumises aux dispositions de la loi sur les droits de succession.
 Art. 30
 Donation lors du mariage
 1 Toute donation faite aux futurs époux ou à l'un d'eux dans les 15 jours qui précèdent le mariage n'est soumise
-qu'au demi-droit lorsque les conditions à l'exonération selon l'article 27A, alinéa 1, ne sont pas réunies. (43)
+qu'au demi-droit lorsque les conditions à l'exonération selon l'article 27A, alinéa 1, ne sont pas réunies.(43)
 2 Les parties doivent justifier de la célébration du mariage.
 Art. 31
 Donation sous condition suspensive de la survie du donataire
@@ -604,13 +607,11 @@ biens.
 sont soumises au droit prévu pour les actes translatifs à titre onéreux de la propriété immobilière.
 3 Le transfert de biens immobiliers résultant de la fusion ou de l’absorption de patrimoines est soumis au même
 droit.
-Art. 34
-
-Transferts d’actions de sociétés immobilières
-
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+Art. 34
+Transferts d’actions de sociétés immobilières
 Sous réserve des exceptions mentionnées à l’article 6, lettre r, les transferts d’actions de sociétés anonymes
 immobilières sont soumis au droit de vente prévu à l’article 33, lorsqu’ils sont constatés dans des actes
 présentés obligatoirement ou facultativement à l’enregistrement.
@@ -665,15 +666,17 @@ En cas d’exercice d’un droit de préemption légal, les droits perçus sur l
 à la personne qui les a acquittés, après l’enregistrement de l’acte constatant le transfert de l’immeuble au
 bénéficiaire du droit de préemption.
 Art. 41
+
 Rescision de vente
-1 En cas de rescision de vente par décision judiciaire, les droits perçus sur cette vente sont restitués, si le
-jugement, qui a prononcé cette rescision, a ordonné, eu égard à la bonne foi du débiteur des droits, la restitution
-de ces derniers.
-silgeneve, 10
+
+Source SILGENEVE PUBLIC, 10
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-2 Les droits sont dus sur le retour de l’immeuble au propriétaire primitif, sauf si l’autorité judiciaire a constaté,
+1 En cas de rescision de vente par décision judiciaire, les droits perçus sur cette vente sont restitués, si le
 
+jugement, qui a prononcé cette rescision, a ordonné, eu égard à la bonne foi du débiteur des droits, la restitution
+de ces derniers.
+2 Les droits sont dus sur le retour de l’immeuble au propriétaire primitif, sauf si l’autorité judiciaire a constaté,
 lors de la rescision de la vente, la bonne foi du débiteur des nouveaux droits et ordonné cette restitution.
 Art. 42(50) Acquisition d’immeubles par une entité visée à l’art. 28
 1 Les acquisitions d’immeubles faites dans un but d’utilité publique ou cultuel par les entités visées à l’article 28
@@ -728,11 +731,10 @@ perçu un droit fixe de 2 francs par propriétaire intéressé ayant un intérê
 Constructions à titre précaire
 4 La convention par laquelle, sans constituer de droit de superficie, l’une des parties accorde à l’autre le droit
 de construire à titre précaire est soumise aux mêmes droits que ceux prévus aux alinéas précédents.
-Charges foncières
-
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+Charges foncières
 5 La constitution de charges foncières est soumise au droit de 1‰ sur la valeur indiquée dans la réquisition
 
 d’inscription au registre foncier; toutefois, aucun droit n’est perçu si la charge foncière garantit la rente due par
@@ -788,15 +790,16 @@ tels que bail, clientèle, qui font partie intégrante du fonds, le tout en tena
 Art. 54
 Ventes volontaires aux enchères publiques de biens mobiliers
 1 Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%.
-2 Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou
-littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du
-département des finances et des ressources humaines(62), 10 jours au moins avant le début de la vente.
-silgeneve, 12
+
+Source SILGENEVE PUBLIC, 12
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+2 Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou
+
+littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du
+département des finances et des ressources humaines(62), 10 jours au moins avant le début de la vente.
 3 Ces droits sont perçus sur le produit brut des ventes.
 4 Le conseiller d’Etat chargé du département des finances et des ressources humaines (62) a la faculté d’exonérer
-
 les intéressés de tout ou partie des droits indiqués ci-dessus.
 5 Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque
 année.(29)
@@ -850,12 +853,12 @@ Art. 61
 Cession à la masse
 Il n’est dû qu’un droit fixe de 5 francs sur l’acte par lequel un débiteur fait cession de tous ses biens à la masse
 de ses créanciers, en cas de faillite ou de concordat.
-Art. 61A(53) Restructurations
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-1 Il n'est perçu aucun droit prévu au présent titre en cas de restructuration en franchise d’impôts au sens des
 
+Art. 61A(53) Restructurations
+1 Il n'est perçu aucun droit prévu au présent titre en cas de restructuration en franchise d’impôts au sens des
 articles 20, alinéa 1, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, et 24, alinéas 3
 et 3quater de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre
 1990.
@@ -912,13 +915,15 @@ Actions de sociétés anonymes immobilières
 3 Les règles prévues à l’article 11 de la loi sur les droits de succession sont applicables à l’estimation des actions
 de sociétés anonymes immobilières.
 Art. 64
+
 1er partage
+
+Source SILGENEVE PUBLIC, 14
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Le droit de partage n’est applicable qu’une seule fois sur les biens faisant l’objet des opérations prévues aux
 articles 62 et 63, qu’il s’agisse d’un partage total ou de partages partiels et à condition que tous les ayants droit
 participent à l’opération ou y soient représentés.
-silgeneve, 14
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 65
 Partage avec constitution de rente viagère
 Lorsque l’un des copartageants est désintéressé de ses droits au moyen d’une rente viagère ou d’une autre
@@ -974,15 +979,17 @@ Art. 71
 Cession de biens entre époux séparés judiciairement pour cause d’insolvabilité
 1 Il n’est perçu qu’un droit fixe de 10 francs sur l’acte par lequel un des époux séparé judiciairement d’avec
 l’autre pour cause d’insolvabilité, lui cède des biens en paiement et jusqu’à concurrence de ses droits.
+Source SILGENEVE PUBLIC, 15
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 2 Cette disposition est applicable seulement si la cession a lieu dans l’année qui suit le jour où le jugement de
+
 séparation de biens est devenu définitif.
 
 Titre VII
 
 Echanges
-silgeneve, 15
 
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 72
 Principes en matière d’estimation des biens immobiliers(24)
 1 Sont soumis obligatoirement au droit de 1½%, sous réserve des exceptions prévues par la présente loi, les
@@ -1038,6 +1045,9 @@ ainsi que sur la soulte ou sur la différence de valeur entre eux.
 Estimation
 2 Les dispositions de l’article 53 sont applicables à la détermination de la valeur des biens mobiliers soumis au
 droit d’échange.
+Source SILGENEVE PUBLIC, 16
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Titre VIII
 
@@ -1046,10 +1056,6 @@ Baux
 Art. 79
 Taux
 Sont soumis au droit de 2‰, les baux, sous-baux et autres conventions de location ainsi que leur prorogation.
-silgeneve, 16
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-
 Art. 80
 Valeur
 La valeur servant d’assiette à la perception des droits est égale, qu’il s’agisse de meubles ou d’immeubles, au
@@ -1108,14 +1114,15 @@ Art. 87
 Titres fonciers
 Les titres régis par les articles 875 à 883 du code civil ne sont pas soumis au droit proportionnel
 d’enregistrement.
+Source SILGENEVE PUBLIC, 17
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+
 Art. 88
 
 Exemption
 Communes
 Les emprunts contractés par les communes du canton de Genève sont exempts des droits d’enregistrement.
-silgeneve, 17
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 89(50) Autres institutions
 1 Les emprunts contractés exclusivement dans un but d’utilité publique par les institutions visées à l’article 28
 sont exemptés des droits d’enregistrement.
@@ -1146,9 +1153,10 @@ Titre XI
 
 Cessions de créances
 
-Art. 91(14) Taux
+Art. 91(65) Taux
 Le droit exigible lors de l’enregistrement d’actes constatant une cession de créance est de 0,65% de la valeur
-nominale de la créance cédée.
+nominale de la créance cédée. Aucun droit n’est exigible lors de la cession d’une cédule hypothécaire de
+registre ou d’une cédule hypothécaire sur papier pour laquelle le droit a déjà été prélevé en vertu de l’article 84.
 Art. 92
 Créances sur immeubles sis hors du canton
 Les cessions des créances hypothécaires grevant exclusivement des immeubles sis hors du canton de Genève
@@ -1173,17 +1181,15 @@ une inscription de gage immobilier.
 place du droit de constitution de rente.
 3 Le droit est perçu sur la base du barème d’une des institutions d’assurances habilitées à pratiquer à Genève
 ce genre d’opérations.
+Source SILGENEVE PUBLIC, 18
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 96
 Cas d’exemption
 1 Il n’est perçu aucun droit proportionnel sur la rente ou pension constituée en paiement du prix de vente ou de
 la soulte dans les cas visés aux articles 33, 52, 66 et 72, lorsque cette rente ou pension est constituée par l’acte
 même de vente ou d’échange.
-
-silgeneve, 18
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 2 La conversion d’un usufruit conventionnel en rente viagère intervenue au cours d’un acte de partage ou de
-
 donation, ainsi que la conversion de l’usufruit légal du conjoint survivant en rente viagère, n’est passible d’aucun
 droit, à condition que les prestations soient équivalentes en valeur.
 Art. 97
@@ -1240,16 +1246,17 @@ Art. 102 Taux
 1 Il est perçu sur l’acte par lequel un débiteur nouveau prend à sa charge exclusive la dette du débiteur
 précédent un droit de 0,65%.(14)
 Assiette
-2 Le droit est perçu sur le montant de la dette exprimée dans l’acte.
-Reprises de dettes dans les actes translatifs de la propriété de biens immobiliers
-3 Toutefois, il n’est dû aucun droit sur les reprises de dettes résultant d’actes enregistrés contenues dans les
-actes translatifs de la propriété de biens immobiliers.
-silgeneve, 19
+Source SILGENEVE PUBLIC, 19
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+2 Le droit est perçu sur le montant de la dette exprimée dans l’acte.
+
+Reprises de dettes dans les actes translatifs de la propriété de biens immobiliers
+3 Toutefois, il n’est dû aucun droit sur les reprises de dettes résultant d’actes enregistrés contenues dans les
+
+actes translatifs de la propriété de biens immobiliers.
 Reprises de dettes dans d’autres actes
 4 Il n’est dû aucun droit sur les reprises de dettes, qu’elles résultent ou non d’actes enregistrés, lorsqu’elles sont
-
 contenues dans un partage, dans une donation, dans un changement ou une liquidation du régime matrimonial
 ou dans un acte translatif de la propriété de biens mobiliers visé à l’article 52.
 Droit afférent à la dette
@@ -1304,18 +1311,17 @@ Si l’opération en garantie de laquelle le gage est constitué ne résulte pas
 par la présente loi, pour cette opération, est exigible en sus du droit de 1‰ prévu à l’alinéa 1 de l’article 108.
 
 Titre XVII
+Art. 110
 
 Quittances
 
-Art. 110 Taux
-Il est perçu un droit de 1‰ sur le montant des quittances, décharges, remboursements et tous autres actes ou
-opérations portant libération de sommes, prestations et valeurs.
-Art. 111
-
-Exemption
-silgeneve, 20
+Taux
+Source SILGENEVE PUBLIC, 20
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+Il est perçu un droit de 1‰ sur le montant des quittances, décharges, remboursements et tous autres actes ou
+opérations portant libération de sommes, prestations et valeurs.
+Art. 111 Exemption
 Le droit prévu à l’article 110 n’est pas perçu lorsque l’acte ou l’opération, qui donne lieu à quittance, est luimême assujetti à un autre droit proportionnel.
 Art. 112 Droit fixe
 1 Il n’est perçu qu’un droit fixe de 2 francs pour les décharges pures et simples sans indication de montant ainsi
@@ -1369,6 +1375,9 @@ présente loi selon la nature de l’acte ou de l’opération sont exigibles. L
 dans l’acte ou dans une annexe toutes précisions nécessaires à la perception des droits;
 i) tous titres, pièces et autres actes qui, par une disposition spéciale, ne sont pas soumis à un autre droit ou
 exemptés de tout droit.
+Source SILGENEVE PUBLIC, 21
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Titre XIX
 
@@ -1377,9 +1386,7 @@ Jugements, actes et décisions judiciaires
 Chapitre I
 
 Principe
-silgeneve, 21
 
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 117 Principe
 Tous les actes ou opérations que la présente loi assujettit obligatoirement à l’enregistrement, mais qui n’ont pas
 été soumis à cette formalité, doivent être enregistrés, dès que ces actes ou opérations sont mentionnés dans
@@ -1396,7 +1403,7 @@ Art. 118 Objet
 Sont soumis obligatoirement à l’enregistrement en matière civile :
 a) les procès-verbaux de conciliation, les jugements, décisions et ordonnances au fond, dont il est demandé
 une expédition;
-b) les actes établis ou reçus en dépôt par le Tribunal de protection de l’adulte et de l’enfant; (60)
+b) les actes établis ou reçus en dépôt par le Tribunal de protection de l’adulte et de l’enfant;(60)
 c) les copies certifiées conformes, les attestations, les certificats, les extraits de jugements, de décisions et
 d’ordonnances délivrés par leur greffe, si l’acte original n’a pas été enregistré;
 d) les ordonnances relatives aux ventes aux enchères publiques;
@@ -1440,12 +1447,12 @@ l) les comptes, les reconnaissances et tous autres documents servant à établir
 d’enfants et des curateurs, à moins que lesdites pièces ne soient par elles-mêmes soumises
 obligatoirement à l’enregistrement;(60)
 m) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, d’objets et de valeurs;
+Source SILGENEVE PUBLIC, 22
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 n) les certificats relatifs à la capacité civile et à l’exercice de la puissance paternelle;
 o) les actes de signification et les citations faits par le ministère d’un huissier ou par voie postale; (55)
 p) tous les autres actes et opérations spécialement exemptés par des dispositions légales.
-silgeneve, 22
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Chapitre III
 
@@ -1475,9 +1482,9 @@ effectivement domiciliée dans le canton, le jour de la signature de ce compromi
 2 Cette convention est assujettie :
 a) à un droit fixe de 5 francs;
 b) à un droit proportionnel de 1‰, qui ne peut excéder la somme de 1 500 francs, sur l’obligation de payer
-une somme ou sur tous engagements similaires; il n’est perçu aucun centime additionnel sur ces droits; (32)
+une somme ou sur tous engagements similaires; il n’est perçu aucun centime additionnel sur ces droits;(32)
 c) aux droits prévus par la présente loi, sur tous les autres actes et opérations mentionnés dans ladite
-convention et ses annexes, à moins que lesdits actes et opérations n’aient été préalablement enregistrés. (32)
+convention et ses annexes, à moins que lesdits actes et opérations n’aient été préalablement enregistrés.(32)
 3 Sont obligatoirement soumis à l’enregistrement, les jugements arbitraux rendus exécutoires par l’autorité
 genevoise compétente, si aucune des parties n’est effectivement domiciliée dans le canton, le jour de la
 signature du compromis d’arbitrage.
@@ -1504,15 +1511,16 @@ e) les jugements relatifs aux faillites et aux concordats;
 f) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, d’objets et de valeurs;
 g) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un
 huissier ou par voie postale;(55)
+
+Source SILGENEVE PUBLIC, 23
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 h) les jugements rendus en application de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, de la loi
 fédérale sur l’assurance-accidents, du 20 mars 1981, et de la loi fédérale sur l’assurance-invalidité, du
 19 juin 1959;(33)
 i) les compromis et jugements arbitraux lorsqu’une des parties au moins est domiciliée dans le canton de
 Genève;
 j) les procès-verbaux de non-conciliation;
-silgeneve, 23
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 k) tous les autres actes et opérations spécialement exemptés par des dispositions légales.
 
 Chapitre IV
@@ -1551,7 +1559,7 @@ c) les jugements et arrêts en matière d’assurance militaire et ceux rendus e
 l’assurance-maladie, du 18 mars 1994, de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et
 de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;(33)
 d) les arrêts, jugements et décisions rendus dans les cas où le Ministère public intente une action;
-e) les arrêts rendus dans les cas visés à la lettre e de l’article 125 de la présente loi; (59)
+e) les arrêts rendus dans les cas visés à la lettre e de l’article 125 de la présente loi;(59)
 f) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, objets et valeurs;
 g) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un
 huissier ou par voie postale;(55)
@@ -1571,15 +1579,13 @@ opérations obligatoirement soumis à l’enregistrement, à moins qu’ils n’
 b) au droit proportionnel prévu par la présente loi, s’il s’agit d’un arrêt, d’un jugement, d’une décision ou d’une
 ordonnance au fond ayant pour effet de faire apparaître l’existence d’actes ou d’opérations, qui auraient
 dû être obligatoirement soumis à l’enregistrement.
+Source SILGENEVE PUBLIC, 24
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 130 Sursis à perception
 1 Le droit proportionnel, prévu à l’article 129, lettre b, n’est perçu que lorsque l’arrêt, le jugement, la décision du
 tribunal ou celle d’une autorité administrative genevoise, le jugement arbitral rendu exécutoire ou le procèsverbal de conciliation, ont pris force de chose jugée.
-
-silgeneve, 24
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 2 Toutefois, ce droit peut être perçu antérieurement, si la nature de l’opération obligatoirement taxable et le
-
 montant du droit à percevoir ne sont contestés par aucune des parties à l’instance.
 3 Ces dispositions s’appliquent également en cas de recours aux tribunaux fédéraux.
 Art. 131 Actes judiciaires passés hors du canton
@@ -1629,22 +1635,19 @@ Art. 139 Dispositions à cause de mort
 testateurs, même si elles revêtent la forme authentique.
 2 Toutefois, les pactes successoraux donnant lieu à un transfert de biens quelconques ou au paiement d’une
 indemnité avant le décès du disposant doivent être enregistrés dans le délai prévu à l’article 154.
-Art. 140 Dispense de reçus
-L’administration de l’enregistrement(61) est dispensée de délivrer des reçus pour les dépôts d’actes et pièces.
-Art. 141
-
-Délivrance d’expéditions, extraits et copies
-silgeneve, 25
+Source SILGENEVE PUBLIC, 25
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+Art. 140 Dispense de reçus
+L’administration de l’enregistrement(61) est dispensée de délivrer des reçus pour les dépôts d’actes et pièces.
+Art. 141 Délivrance d’expéditions, extraits et copies
 1 Les notaires, les huissiers judiciaires, les préposés aux offices cantonaux des poursuites et des faillites (63) et
-
 le conservateur du registre foncier ne peuvent délivrer aucune expédition, aucun extrait ou copie certifié
 conforme d’actes civils ou judiciaires soumis à l’enregistrement, sans que ces actes civils ou judiciaires n’aient
 été préalablement enregistrés.
 Actes annexés ou mentionnés
 2 Il en est de même de tous actes civils, judiciaires et sous seing privé que les notaires, les huissiers judiciaires,
-les préposés aux offices cantonaux des poursuites et des faillites (63) et le conservateur du registre foncier ne
+les préposés aux offices cantonaux des poursuites et des faillites(63) et le conservateur du registre foncier ne
 peuvent ni annexer aux actes et procès-verbaux de leur ministère, ni mentionner dans ceux-ci, ni recevoir en
 dépôt au rang de leurs minutes, s’ils n’ont pas été soumis à l’enregistrement ou n’y sont soumis en même
 temps, à moins qu’ils ne soient exemptés de cette formalité.
@@ -1655,14 +1658,14 @@ qu’elles sont appelées à faire enregistrer.
 Art. 142 Infractions à signaler
 1 Les juges, les arbitres, les greffiers et tous les autres fonctionnaires de l’administration cantonale, qui, dans
 l’exercice de leurs fonctions, constatent qu’un acte ou une opération obligatoirement assujetti à l’enregistrement
-n’a pas été soumis à cette formalité, doivent signaler cette infraction à l’administration de l’enregistrement (61).
+n’a pas été soumis à cette formalité, doivent signaler cette infraction à l’administration de l’enregistrement(61).
 2 Ils doivent faire cette communication par écrit, dès la constatation de l’infraction précitée avec indication des
 éléments dont ils ont eu connaissance.
 Art. 143 Mention de l’enregistrement
 1 Il est fait mention par les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices cantonaux
 des poursuites et des faillites(63) et par le conservateur du registre foncier de la quittance des droits par une
 transcription littérale sur les expéditions, extraits et copies certifiés conformes des actes civils et judiciaires
-enregistrés. Toutefois, en cas d’urgence, l’expédition destinée à l’office du registre foncier (63), au registre du
+enregistrés. Toutefois, en cas d’urgence, l’expédition destinée à l’office du registre foncier(63), au registre du
 commerce et au registre des régimes matrimoniaux peut ne mentionner que la date, le volume et le numéro de
 l’enregistrement.
 2 Toute décision judiciaire concernant un acte ou une opération obligatoirement soumis à l’enregistrement doit
@@ -1688,16 +1691,15 @@ l’enregistrement(61) ou à tout fonctionnaire mandaté par lui, leurs réperto
 procès-verbaux, toutefois sans déplacement et en présence des dépositaires ou de leurs mandataires.
 2 Du vivant des disposants, sont exceptés de cette communication les testaments et autres actes de disposition
 à cause de mort.
+Source SILGENEVE PUBLIC, 26
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 147 Obligations et responsabilité des notaires
 1 Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeubles, sans qu’ils
 se soient préalablement assurés du paiement des droits de succession afférents à l’immeuble dont ils requièrent
 la mutation ou le transfert, sous réserve des dispositions de l’article 73 de la loi sur les droits de succession, du
 26 novembre 1960.
-silgeneve, 26
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 2 En cas d’infraction à l’alinéa 1, les notaires sont personnellement responsables des droits dus à l’Etat.
-
 Art. 148 Obligations des huissiers judiciaires
 L’huissier judiciaire chargé de la vente aux enchères de biens meubles doit au moins 24 heures avant d’y
 procéder en faire la déclaration à l’administration de l’enregistrement (61).
@@ -1707,7 +1709,7 @@ ponctualité et impartialité et de garder le secret le plus absolu sur tout ce 
 de ses fonctions. Ce personnel reste tenu au secret fiscal lors même qu’il n’exerce plus ses fonctions.
 2 Tout employé ou fonctionnaire qui, sans autorisation, révèle à un tiers un renseignement dont il a eu
 connaissance dans l’exercice de ses fonctions, est passible de la révocation, sans préjudice des peines prévues
-par le code pénal.
+par le code pénal suisse, du 21 décembre 1937.
 Exceptions
 3 Par exception, les fonctionnaires de l’administration de l’enregistrement(61) communiquent :
 a) aux administrations fiscales fédérales,
@@ -1720,7 +1722,7 @@ les actes et opérations enregistrés par cette administration :
 a) sur leur demande et à condition qu’ils justifient de leurs qualités, aux parties à l’acte ou à l’opération, ou à
 leurs ayants cause;
 b) en vertu d’une ordonnance motivée, aux juges du Tribunal de protection de l’adulte et de l’enfant, du
-Tribunal civil et de la Cour de justice du canton de Genève, pour les causes portées devant eux. (60)
+Tribunal civil et de la Cour de justice du canton de Genève, pour les causes portées devant eux.(60)
 Art. 150 Renseignements à fournir par les administrations et par les autorités judiciaires
 1 Les administrations publiques cantonales et communales, les institutions dépendant de l’Etat, les greffes des
 tribunaux et, sur demande, les autorités judiciaires, sont tenus de fournir gratuitement à l’administration de
@@ -1747,13 +1749,13 @@ qu’il n’en existe pas.
 Exceptions
 3 Lorsque le notaire atteste l’urgence de la réquisition d’inscription au registre foncier, au registre du commerce
 ou au registre des régimes matrimoniaux, il peut obtenir de l’administration de l’enregistrement (61), dès la
+Source SILGENEVE PUBLIC, 27
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 transcription de l’acte sur le registre approprié, le numéro du volume et celui de l’acte pour les apposer sur
 l’expédition.
 4 Pour les droits dont le recouvrement s’opère ensuite de l’envoi d’un bordereau, la mention de l’enregistrement
 n’est transcrite que lorsque la totalité des droits a été acquittée.
-silgeneve, 27
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 153(61)
 
 Titre XXI
@@ -1807,6 +1809,9 @@ Tous les autres actes et opérations obligatoirement soumis à l’enregistremen
 notamment les donations, les partages de succession, les liquidations résultant de changement de régime
 matrimonial, les reprises de biens, visés à l’article 3, doivent être déposés en vue de cette formalité, dans le
 délai de 2 mois à compter de la date de l’acte ou de l’opération.
+Source SILGENEVE PUBLIC, 28
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 
 Titre XXII
 
@@ -1815,9 +1820,6 @@ Perception, paiement et recouvrement
 Art. 161 Débiteurs des droits
 1 Les droits dus sur les actes et opérations soumis obligatoirement ou facultativement à l’enregistrement doivent
 être payés avant cette formalité :
-silgeneve, 28
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 a) par les notaires, pour les actes de leur ministère;
 b) par les huissiers judiciaires, pour les actes de leur ministère;
 c) par les greffiers, pour les actes des tribunaux y compris les compromis et jugements arbitraux qualifiés à
@@ -1868,19 +1870,20 @@ aux alinéas 1 et 2 du présent article.
 Art. 164 Assistance judiciaire
 1 Les droits prévus par la présente loi sont dus, même si la personne qui doit les supporter est au bénéfice de
 l’assistance judiciaire.
-2 Le greffier verse ces droits à l’administration de l’enregistrement(61), dans le délai prévu par la présente loi.
-Art. 165 Envoi d’un bordereau
+2 Le greffier verse ces droits à l’administration de l’enregistrement (61), dans le délai prévu par la présente loi.
+Art. 165
+
+Envoi d’un bordereau
+Source SILGENEVE PUBLIC, 29
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 1 L ’administration de l’enregistrement(61) envoie un bordereau dans les cas où la loi prévoit une telle notification,
+
 notamment pour le recouvrement des droits prévus aux articles 45, 57, alinéa 5, et 130, ainsi que dans le cas
 où cette administration le juge nécessaire.
 2 Le délai de paiement des droits est de 30 jours au moins à compter de l’envoi du bordereau. Ce dernier indique
 les modalités de réclamation et de recours.
-silgeneve, 29
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-3 Dans
-
-les cas visés ci-dessus, la mention de l’enregistrement n’est transcrite sur l’acte ou la déclaration
+3 Dans les cas visés ci-dessus, la mention de l’enregistrement n’est transcrite sur l’acte ou la déclaration
 d’opération que lorsque la totalité des droits a été acquittée.
 Art. 166 Solidarité
 1 Sont solidairement responsables du paiement des droits, intérêts et frais, les cohéritiers qui se partagent une
@@ -1931,12 +1934,13 @@ a) la mainmise;
 b) l’hypothèque légale.
 2 Ces mesures sont requises par le directeur de l’administration de l’enregistrement (61) et levées par lui dès qu’il
 ne les juge plus nécessaires.
-Art. 172 Mainmise
-1 Le directeur de l’administration de l’enregistrement(61) peut bloquer par écrit en mains de toutes personnes, de
-tous établissements et de toutes administrations publiques, les fonds, les valeurs et tous autres biens meubles
-silgeneve, 30
+Source SILGENEVE PUBLIC, 30
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+
+Art. 172 Mainmise
+1 Le directeur de l’administration de l’enregistrement (61) peut bloquer par écrit en mains de toutes personnes, de
+tous établissements et de toutes administrations publiques, les fonds, les valeurs et tous autres biens meubles
 appartenant à celui qui, aux termes de l’acte enregistré ou à enregistrer, est personnellement ou solidairement
 débiteur des droits :
 a) lorsqu’il y a lieu de craindre le non-paiement des droits;
@@ -1948,7 +1952,7 @@ l’égard de tout débiteur de droits d’enregistrement.
 Art. 173(58) Hypothèque légale
 1 La part des droits d'enregistrement, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale
 sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 147 de la loi
-d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(60)
+d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. (60)
 2 L’hypothèque légale ne peut viser que des immeubles qui sont ou ont été la propriété du contribuable.
 
 Titre XXIII
@@ -1993,17 +1997,15 @@ différence des droits dus par le fait du supplément d’estimation; en cas de 
 200 francs peut être infligée dans les cas prévus au présent article.
 5 Est passible des amendes prévues aux alinéas 1 et 4, celui qui ne fait pas enregistrer un acte ou une opération
 obligatoirement soumis à l’enregistrement.
-6 Est passible des mêmes pénalités que l’auteur des actes et omissions mentionnés au présent article, celui qui
-y incite ou qui intentionnellement ou par négligence y participe ou les favorise.
-Art. 176
-
-Dispositions diverses
-silgeneve, 31
+Source SILGENEVE PUBLIC, 31
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
-1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
-2 Le directeur de l’administration de l’enregistrement (61) fixe la quotité des amendes prévues aux articles 174 et
+6 Est passible des mêmes pénalités que l’auteur des actes et omissions mentionnés au présent article, celui qui
 
+y incite ou qui intentionnellement ou par négligence y participe ou les favorise.
+Art. 176 Dispositions diverses
+1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
+2 Le directeur de l’administration de l’enregistrement(61) fixe la quotité des amendes prévues aux articles 174 et
 175.
 3 Le recouvrement des amendes a lieu de la même manière que celui des droits d’enregistrement.
 Art. 177 Poursuite pénale
@@ -2046,41 +2048,41 @@ Notification de la décision
 
 lettre recommandée.
 7 Cette décision mentionne qu'elle peut être l'objet d'un recours dans les 30 jours et en application des
-dispositions des articles 179 et 180, sans préjudice des possibilités de recours prévues par le droit fédéral.(52)
+dispositions des articles 179 et 180, sans préjudice des possibilités de recours prévues par le droit fédéral. (52)
 Art. 179 Recours ordinaire au Tribunal administratif de première instance(56)
 1 Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du
-département des finances et des ressources humaines (62) au Tribunal administratif de première instance(56), dans
+département des finances et des ressources humaines(62) au Tribunal administratif de première instance(56), dans
 sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(52)
 Procédure
-2 Le recours est adressé au Tribunal administratif de première instance(56).(52)
+2 Le recours est adressé au Tribunal administratif de première instance (56).(52)
 Paiement partiel
 3 Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le
-délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance (56)
-peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169.(52)
+délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance(56)
+peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169. (52)
 4 (23)
 
+Source SILGENEVE PUBLIC, 32
+
+rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Notification de la décision
 5 La décision du Tribunal administratif de première instance (56) est notifiée aux deux parties, en copie certifiée
 
 conforme, par lettre recommandée, avec accusé de réception.(52)
-silgeneve, 32
-
-rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
 Art. 180 Recours à la chambre administrative de la Cour de justice(56)
 1 En cas de recours à la chambre administrative de la Cour de justice (56) contre la décision du Tribunal
 administratif de première instance(56), si le débiteur n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat
-peut, à la première audience, obtenir par provision jugement pour la somme reconnue. (52)
+peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(52)
 2 Ce jugement est immédiatement exécutoire.(35)
 Art. 181 Remise exceptionnelle
 1 Dans des cas exceptionnels, une remise partielle des droits d'enregistrement peut être accordée par le
-département des finances et des ressources humaines(62) au débiteur qui se trouve, par suite de circonstances
+département des finances et des ressources humaines (62) au débiteur qui se trouve, par suite de circonstances
 indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui
 des conséquences particulièrement dures.(51)
 Procédure
 2 La demande de remise partielle des droits doit être présentée dans le délai de réclamation; toutefois, en cas
 de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où
 la taxation est devenue définitive.
-3 Elle est adressée au département des finances et des ressources humaines (62), par écrit, sur papier libre, avec
+3 Elle est adressée au département des finances et des ressources humaines(62), par écrit, sur papier libre, avec
 justification des motifs et, s'il y a lieu, production des pièces justificatives. (51)
 4 Les décisions du département des finances et des ressources humaines (62) ouvrent les mêmes voies de droit
 que les décisions de taxation.(51)
@@ -2090,7 +2092,7 @@ de l’opération, restitution de l’indu, avec intérêts au taux fixé selon 
 à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin
 2008, s’il établit :(51)
 a) qu’il a payé une somme supérieure au montant qui lui était réclamé;
-b) qu’une erreur de calcul ou de taux a été commise par l’administration de l’enregistrement (61) concernant la
+b) qu’une erreur de calcul ou de taux a été commise par l’administration de l’enregistrement(61) concernant la
 taxation de l’acte ou de l’opération;
 c) que tout ou partie de la taxation constitue manifestement un déni de justice.
 2 La demande motivée est adressée au département des finances et des ressources humaines (62), par écrit, sur
@@ -2110,7 +2112,7 @@ duquel il court.
 4 Lorsque le dernier jour du délai tombe sur un samedi, un dimanche ou un jour légalement férié, le délai expire
 à la fin du premier jour ouvrable suivant.
 5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 162
-et 184 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent.(55)
+et 184 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent. (55)
 Art. 184 Prolongation de délais
 1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie
 grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en
@@ -2120,14 +2122,15 @@ temps utile et qu’il l’a présenté dans les 10 jours après la disparition 
 
 conseiller d’Etat chargé du département des finances et des ressources humaines (62) statue sur la
 prolongation du délai en matière de réclamation tardive.
-4 Le Tribunal administratif de première instance(56) statue sur la prolongation de délai en matière de recours
+4 Le Tribunal administratif de première instance (56) statue sur la prolongation de délai en matière de recours
 tardif.(52)
-5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
-Art. 185 Prescription en matière fiscale
-1 Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
-silgeneve, 33
+Source SILGENEVE PUBLIC, 33
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
+
+Art. 185 Prescription en matière fiscale
+1 Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
 a) 2 ans :
 1° à compter du jour de l’enregistrement de l’acte ou de l’opération, en cas de perception insuffisante à la
 suite d’une estimation erronée d’un élément de l’acte ou de l’opération enregistrée, d’une erreur de
@@ -2180,14 +2183,10 @@ le 31 décembre 2003.(37)
 l’actionnaire est inscrit au Registre foncier au plus tard le 31 décembre 2003. (37)
 
 RSG
+D 3 30
 
 Intitulé
-
-D 3 30 L sur les droits d’enregistrement
-Modifications et commentaire :
-1. n.t. : 180/1; a. : 179/6-7
-2. n.t. : 28/1d selon statuts approuvés par
-le Conseil d’Etat
+L sur les droits d’enregistrement
 
 Date
 d'adoption
@@ -2198,15 +2197,13 @@ vigueur
 09.10.1969
 
 01.01.1970
-
-29.05.1970
-20.11.1970
-
-21.06.1971
-—
-silgeneve, 34
+Source SILGENEVE PUBLIC, 34
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+Modifications et commentaire :
+1. n.t. : 180/1; a. : 179/6-7
+2. n.t. : 28/1d selon statuts approuvés par
+le Conseil d’Etat
 3. n.t. : 28/1o
 4. a. : 28/1n
 5. n. : (d. : 3/k-l >> 3/l-m) 3/k;
@@ -2258,12 +2255,12 @@ a. : 43, 63/2
 178/6, 179/1, 181/1, 181/3-4, 182/2-3,
 184/3)
 28. n. : 189
-29. n.t. : 54/5, 48/2 dérogation temporaire
-(du 01.01.1995 au 31.12.1997) au taux
-de 48/1
-30. n.t. : 48/2 dérogation temporaire (du
-01.01.1996 au 31.12.1997) au taux de
-48/1
+
+29.05.1970
+20.11.1970
+
+21.06.1971
+—
 
 19.02.1971
 01.12.1972
@@ -2342,18 +2339,18 @@ de 48/1
 25.06.1994
 
 23.06.1994
-16.12.1994
 
 01.01.1995
-01.01.1995
 
-15.12.1995
-
-01.01.1996
-
-silgeneve, 35
+Source SILGENEVE PUBLIC, 35
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+29. n.t. : 54/5, 48/2 dérogation temporaire
+(du 01.01.1995 au 31.12.1997) au taux
+de 48/1
+30. n.t. : 48/2 dérogation temporaire (du
+01.01.1996 au 31.12.1997) au taux de
+48/1
 31. n.t. : chap. II du titre XIX, 118/b, 134/1,
 149/5b, 156/2c, 163/5
 32. n. : 124/2c; n.t. : 124/2b, 124/4b
@@ -2403,14 +2400,14 @@ l’impôt), du 22 septembre 2000 » par
 physiques, du 27 septembre 2009 » :
 27A/2
 54. n.t. : 177/8
-55. n.t. : 6/h, 6/n, 10/3, 121/o, 125/c, 125/g,
-128/g, 133, 163/6, 173, 183/5;
-a. : 125/d, 180/3
-56. n.t. : rectification selon 7C/1, B 2 05
-(chap. III du titre XIX, 134/2, 149/5b,
-179 (note), 179/1, 179/2, 179/3, 179/5,
-180 (note), 180/1, 184/4)
-57. n.t. : 137/1
+
+16.12.1994
+
+01.01.1995
+
+15.12.1995
+
+01.01.1996
 
 26.01.1996
 
@@ -2483,21 +2480,20 @@ a. : 125/d, 180/3
 01.01.2010
 
 26.09.2010
-28.11.2010
-
-01.01.2011
-01.01.2011
 
 01.01.2011
 
-01.01.2011
-
-14.10.2011
-
-01.01.2012
-silgeneve, 36
+Source SILGENEVE PUBLIC, 36
 
 rsGE D 3 30: Loi sur les droits d’enregistrement (LDE)
+55. n.t. : 6/h, 6/n, 10/3, 121/o, 125/c, 125/g,
+128/g, 133, 163/6, 173, 183/5;
+a. : 125/d, 180/3
+56. n.t. : rectification selon 7C/1, B 2 05
+(chap. III du titre XIX, 134/2, 149/5b,
+179 (note), 179/1, 179/2, 179/3, 179/5,
+180 (note), 180/1, 184/4)
+57. n.t. : 137/1
 58. n.t. : 173
 59. n. : 90A; n.t. : 128/e
 60. n.t. : 6/h, 55, 90/b, 116/g, chap. II du
@@ -2525,11 +2521,22 @@ a. : 153
 6/i, 6/k, 135 (note), 135, 141/1, 141/2,
 143/1, 146/1, 158 (note), 158, 161/1d)
 64. n.t. : 160, 174
+65. n.t. : 91
 
+28.11.2010
+
+01.01.2011
+
+01.01.2011
+
+01.01.2011
+
+14.10.2011
 18.11.2011
 27.11.2011
 11.10.2012
 
+01.01.2012
 01.01.2012
 28.01.2012
 01.01.2013
@@ -2547,7 +2554,9 @@ a. : 153
 14.05.2019
 
 15.05.2019
+07.10.2021
 
 01.01.2020
+01.01.2022
 
-silgeneve, 37
+Source SILGENEVE PUBLIC, 37
