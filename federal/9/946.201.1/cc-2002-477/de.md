@@ -4,8 +4,8 @@ sr: "946.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/477"
 title: "Verordnung vom 11. September 2002 über die Überwachung der Einfuhr bestimmter Industriegüter"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/477/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2002-477-20130101-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/477/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-477-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Überwachung der Einfuhr <br>bestimmter Industriegüter
 
-vom 11. September 2002 (Stand am 1. Januar 2013)
+vom 11. September 2002 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -67,7 +67,7 @@ Weicht der Preis pro Einheit, zu dem das Geschäft getätigt wird, um weniger al
 
 ###### Art. 6 Vollzug
 
-Die Eidgenössische Zollverwaltung wird mit dem Vollzug an der Grenze beauftragt.
+Das Bundesamt für Zoll und Grenzsicherheit[^4] wird mit dem Vollzug an der Grenze beauftragt.
 
 ###### Art. 7 Inkrafttreten
 
@@ -76,3 +76,4 @@ Diese Verordnung tritt am 12. September 2002 in Kraft.
 [^1]: SR 946.201
 [^2]: SR 632.10 Anhang
 [^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
