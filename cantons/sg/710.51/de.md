@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.51"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192861/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den öffentlichen Verkehr
-vom 8. Dezember 2015 (Stand 1. Januar 2021)
+vom 8. Dezember 2015 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -370,6 +370,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 3
 Anhang 3
@@ -389,6 +390,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-016
@@ -402,6 +404,7 @@ nGS-Fundstelle
 2018-071
 2019-085
 2020-079
+2021-086
 2018-071
 2017-009
 2020-079
@@ -418,6 +421,7 @@ Erlassdatum
 21.08.2018
 19.11.2019
 20.10.2020
+16.11.2021
 21.08.2018
 15.11.2016
 20.10.2020
@@ -434,6 +438,7 @@ Vollzugsbeginn
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2019
 01.01.2017
 01.01.2021
@@ -453,6 +458,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-016
@@ -469,6 +475,7 @@ nGS-Fundstelle
 2019-085
 2020-079
 2020-079
+2021-086
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -486,6 +493,7 @@ Erlassdatum
 19.11.2019
 20.10.2020
 20.10.2020
+16.11.2021
 
 Vollzugsbeginn
 01.01.2016
@@ -502,6 +510,7 @@ Vollzugsbeginn
 01.01.2020
 01.01.2021
 01.01.2021
+01.01.2022
 
 Bestimmung
 Erlass
@@ -518,6 +527,7 @@ Anhang 2
 Anhang 1
 Anhang 1
 Anhang 3
+Anhang 1
 
 7
 
@@ -805,6 +815,7 @@ Linie/Strecke
 80.767
 80.768
 80.770
+80.770N9
 80.771
 80.772
 80.780
@@ -812,7 +823,7 @@ Linie/Strecke
 80.792
 80.942
 90.022
-90.0309
+90.03010
 
 Wil–Littenheid
 Wil–Sirnach–Dussnang–Fischingen
@@ -829,6 +840,7 @@ Bütschwil–Mosnang–Mühlrüti(–Hulftegg)
 Ganterschwil–Lütisburg–Rindal–Flawil
 Bütschwil–Ganterschwil–Lütisburg
 Lichtensteig–Wattwil–Ebnat-Kappel
+Wil–Wattwil–Nesslau-Neu St.Johann (Nachtangebot)
 Dietfurt–Oberhelfenschwil–Brunnadern–Neckertal
 Krinau–Lichtensteig–Dietfurt
 Wattwil–Hemberg
@@ -857,7 +869,9 @@ Linie/Strecke
 Unterterzen–Oberterzen–Tannenbodenalp (Flumserberg)
 
 9
+10
 
+Eingefügt durch V. Nachtrag vom 16. November 2021, nGS 2021-086.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 
 710.51
@@ -890,18 +904,19 @@ St.Gallen Oberhofstetten–Bahnhof–Rosenberg–Bahnhof
 80.011
 St.Gallen Bahnhof–Abacus-Platz
 Abtwil Sonnenberg–St.Gallen Spisegg–Bahnhof
-80.01210
+80.01211
 Wil
 Linie Nr.
 
 Linie/Strecke
 
 80.701
-80.70211
-80.70312
+80.70212
+80.70313
 80.704
 80.705
 80.706
+80.73114
 
 Wil Bahnhof–Neulanden
 Wilen bei Wil–Wil Bahnhof–Rossrüti
@@ -909,6 +924,7 @@ Wil Reuttistrasse–Bahnhof–Neugruben
 Wil Bahnhof–Wilerwald
 Wil Bahnhof–Bildfeld–Bronschhofen Himmelrich
 Wil Bahnhof–Bronschhofen–Braunau
+Wil Bahnhof–Rickenbach–Kirchberg Fetzhof
 
 Rapperswil-Jona
 Linie Nr.
@@ -927,13 +943,15 @@ Rapperswil Bahnhof–Hanfländer–Vogelau–Tägernau Rank
 Rapperswil Bahnhof–Kempraten–Jona Wohnheim Balm–Bahnhof
 Rapperswil Bahnhof–Jona Kreuz–Hummelberg
 
-10
 11
 12
+13
+14
 
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
+Eingefügt durch V. Nachtrag vom 16. November 2021, nGS 2021-086.
 
 710.51
 Rorschach / Goldach / Rorschacherberg
