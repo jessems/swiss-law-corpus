@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "753.11"
 title: "Verordnung über die Gebühren im Schiffsverkehr"
 lang: "de"
-version: "2020-02-29"
-source: "https://bgs.zg.ch/api/de/texts_of_law/753.11/versions/2076/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/753.11/versions/2290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20514"
 format: "lexwork"
 ---
 
 753.11
 
-Verordnung<br>über die Gebühren im Schiffsverkehr
+Verordnung<br>über die Gebühren im Schiffsverkehr \*
 
-Vom 13. Dezember 2005 (Stand 29. Februar 2020)
+(Schiffsgebührenverordnung; SGV)
+
+Vom 13. Dezember 2005 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -26,10 +28,10 @@ beschliesst:
 <sup>1</sup> Schiffsführerausweise
 
 - 1. Ausstellung: Fr. 60.–
-- 2. Änderungen im Schiffsführerausweis: Fr.25.–
-- 3. Duplikat: Fr.40.–
-- 4. Internationales Fähigkeitszeugnis (Schiffsführerausweis): Fr.60.–
-- 5. Prüfung des Gesuchs um einen Schiffsführerausweis: Fr.50.–
+- 2. \* Änderungen im Schiffsführerausweis: Fr. 25.–
+- 3. \* Duplikat: Fr. 40.–
+- 4. \* Internationales Fähigkeitszeugnis (Schiffsführerausweis): Fr. 60.–
+- 5. \* Prüfung des Gesuchs um einen Schiffsführerausweis: Fr. 50.–
 
 <sup>2</sup> Schiffsausweis
 
@@ -38,7 +40,9 @@ beschliesst:
 - 3. Duplikat: Fr. 40.–
 - 4. Versicherungswechsel: Fr. 35.–
 - 5. \* …
-- 6. Eintrag «Halterwechsel verboten»: Fr. 40.–
+- 6. \* Eintrag und Löschung «Halterwechsel verboten»:
+  -  Als Schaltergeschäft: Fr. 40.–
+  -  Anträge über Clearingstelle: Fr. 10.–
 - 7. In Schiffsführer- und Schiffsausweisen sind gebührenfrei
   -  die Einträge von Adressänderungen
   -  Namensänderungen infolge einer Änderung im Zivilstand
@@ -47,9 +51,13 @@ beschliesst:
 
 <sup>1</sup> Schiffsprüfungen
 
-- 1. Die Gebühren richten sich nach dem zeitlichen Aufwand für die Prüfung. Der Stundenansatz beträgt Fr. 144.–
+- 1. \* Die Gebühren richten sich nach dem zeitlichen Aufwand für die Prüfung. Der Stundenansatz beträgt Fr. 174.–
 - 2. Das Strassenverkehrsamt setzt für die einzelnen Schiffskategorien die Dauer der Schiffsprüfung fest.
 - 3. Besondere Aufwendungen wie Fahrten zum Abnahmeplatz und zurück werden nach zeitlichem Aufwand in Rechnung gestellt.
+- 4. \* Schiffsprüfungen nach Beanstandungen ohne Aufgebot (Reparaturbestätigungsverfahren [RBV]): Fr. 20.–
+- 5. \* Bei auswärtigen Schiffsprüfungen werden folgende Zuschläge erhoben:
+  -  Einzelprüfung: Fr. 30.–
+  -  Gruppenprüfung zwei oder mehrere Schiffe am gleichen Ort: Fr. 10.–
 
 <sup>2</sup> Schiffsführerprüfung
 
@@ -57,25 +65,25 @@ beschliesst:
   -  Die Gebühr für die praktische Schiffsführerprüfung richtet sich nach dem zeitlichen Aufwand für die Prüfung. Der Stundenansatz beträgt: Fr. 120.–
   -  Das Strassenverkehrsamt setzt für die einzelnen Ausweiskategorien die Dauer der praktischen Schiffsführerprüfung fest.
   -  Besondere Aufwendungen wie Fahrten zum Prüfungsort und zurück werden nach dem zeitlichen Aufwand in Rechnung in gestellt.
-  -  Bei auswärtigen Schiffsprüfungen werden folgende Zuschläge erhoben: Einzelprüfung: Fr. 30.–; Gruppenprüfung, zwei oder mehrere Schiffe am gleichen Ort: Fr. 10.–
+  -  …
 - 2. Theoretische Schiffsführerprüfung
   -  Theorieprüfungen gruppenweise pro Person: Fr. 40.–
-  -  Einzelprüfung pro Person gemäss zeitlichem Aufwand
+  -  Einzelprüfung pro Person gemäss zeitlichem Aufwand (Fr. 120.– pro Stunde)
 
 <sup>3</sup> Ausfallgebühren
 
-- 1. Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben ist die Gebühr für die reservierte Zeit gemäss § 2 Abs. 1 Ziff. 1 zu entrichten.
+- 1. \* Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben ist die Gebühr für die reservierte Zeit gemäss § 2 Abs. 1 Ziff. 1 (im Falle von Schiffsprüfungen) respektive gemäss § 2 Abs. 2 Ziff. 1 Bst. a (im Falle von Schiffsführerprüfungen) zu entrichten.
 - 2. Gebühr für die Verschiebung einer festgesetzten theoretischen oder praktischen Schiffsführerprüfung sowie einer Schiffsprüfung: Fr. 15.–
 
 ###### § 3 Bewilligungen
 
-<sup>1</sup> Bewilligungen für Versuchsfahrten und nautische Veranstaltungen: Fr. 70.– bis Fr. 600.–
+<sup>1</sup> Bewilligungen für Versuchsfahrten und nautische Veranstaltungen: Fr. 200.– bis Fr. 2 400.– \*
 
 <sup>2</sup> Bewilligung zum Ablegen der Schiffsführerprüfung in einem anderen Kanton: Fr. 35.–
 
 <sup>3</sup> Zulassungsbewilligung ausserkantonaler Schiffe (inkl. Kontrollvignette) pro Kalendermonat: Fr. 200.–
 
-<sup>4</sup> Übrige Bewilligungen: Fr. 60.– bis Fr. 2 500.–
+<sup>4</sup> Übrige Verfügungen und Bewilligungen (für Gesuchsprüfungen und Abklärungen aller Art): Fr. 60.– bis Fr. 2 500.– \*
 
 ###### § 4 Verschiedene Gebühren
 
@@ -92,6 +100,10 @@ beschliesst:
 <sup>6</sup> Mitteilung Annullierung der Haftpflichtversicherung: Fr. 35.–
 
 <sup>7</sup> Kilometerentschädigung (Expertisen etc.): Fr. 1.50
+
+<sup>8</sup> Abtretung von Kennzeichen bzw. Gebühr bei Verweigerung: Fr. 150.– bis Fr. 400.– \*
+
+<sup>9</sup> Die Übertragung der Kennzeichen im Todesfall der bisherigen Halterin oder des bisherigen Halters auf die überlebende Ehegattin, den überlebenden Ehegatten, die überlebende registrierte Partnerin oder den überlebenden registrierten Partner ist gebührenfrei. Die Möglichkeit der gebührenfreien Übertragung besteht während eines Jahres nach dem Ableben. \*
 
 ###### § 5 Administrativmassnahmen
 
@@ -112,13 +124,49 @@ GS 28, 579
 | 13.12.2005 | 01.01.2006 | Erlass | Erstfassung | GS 28, 579 |
 | 18.02.2020 | 29.02.2020 | § 1 Abs. 2, 5. | aufgehoben | GS 2020/009 |
 | 18.02.2020 | 29.02.2020 | § 5 Abs. 2 | aufgehoben | GS 2020/009 |
+| 07.12.2021 | 01.01.2022 | Erlasstitel | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 1 Abs. 1, 2. | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 1 Abs. 1, 3. | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 1 Abs. 1, 4. | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 1 Abs. 1, 5. | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 1 Abs. 2, 6. | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 1 Abs. 2, 6., a) | eingefügt | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 1 Abs. 2, 6., b) | eingefügt | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 2 Abs. 1, 1. | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 2 Abs. 1, 4. | eingefügt | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 2 Abs. 1, 5. | eingefügt | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 2 Abs. 2, 1., d) | aufgehoben | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 2 Abs. 2, 2., b) | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 2 Abs. 3, 1. | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 3 Abs. 1 | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 3 Abs. 4 | geändert | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 4 Abs. 8 | eingefügt | GS 2021/072 |
+| 07.12.2021 | 01.01.2022 | § 4 Abs. 9 | eingefügt | GS 2021/072 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2005 | 01.01.2006 | Erstfassung | GS 28, 579 |
+| Erlasstitel | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 1 Abs. 1, 2. | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 1 Abs. 1, 3. | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 1 Abs. 1, 4. | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 1 Abs. 1, 5. | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
 | § 1 Abs. 2, 5. | 18.02.2020 | 29.02.2020 | aufgehoben | GS 2020/009 |
+| § 1 Abs. 2, 6. | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 1 Abs. 2, 6., a) | 07.12.2021 | 01.01.2022 | eingefügt | GS 2021/072 |
+| § 1 Abs. 2, 6., b) | 07.12.2021 | 01.01.2022 | eingefügt | GS 2021/072 |
+| § 2 Abs. 1, 1. | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 2 Abs. 1, 4. | 07.12.2021 | 01.01.2022 | eingefügt | GS 2021/072 |
+| § 2 Abs. 1, 5. | 07.12.2021 | 01.01.2022 | eingefügt | GS 2021/072 |
+| § 2 Abs. 2, 1., d) | 07.12.2021 | 01.01.2022 | aufgehoben | GS 2021/072 |
+| § 2 Abs. 2, 2., b) | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 2 Abs. 3, 1. | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 3 Abs. 1 | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 3 Abs. 4 | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 4 Abs. 8 | 07.12.2021 | 01.01.2022 | eingefügt | GS 2021/072 |
+| § 4 Abs. 9 | 07.12.2021 | 01.01.2022 | eingefügt | GS 2021/072 |
 | § 5 Abs. 2 | 18.02.2020 | 29.02.2020 | aufgehoben | GS 2020/009 |
 
 [^1]: BGS 753.1
