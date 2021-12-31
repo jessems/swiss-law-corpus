@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinance of 3 June 2016 on the Export, Import and Transit of Dual Use Goods, Specific Military Goods and Strategic Goods (Goods Control Ordinance, GCO)"
 short: "GCO"
 lang: "en"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20211101/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20211101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Export, Import and Transit of Dual Use Goods, Specific Mili
 
 (Goods Control Ordinance, GCO)
 
-of 3 June 2016 (Status as of 1 November 2021)
+of 3 June 2016 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -186,7 +186,7 @@ Supplies of goods listed in Annexes 2–5 to public warehouses or bonded warehou
 
 <sup>2</sup> In the case of a general export licence, the commercial documents that relate to the export must be marked: «These goods are subject to international export controls».
 
-<sup>3</sup> Any person who exports goods covered by Customs Tariff chapters[^12] 28–29, 30 (only tariff numbers 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (only tariff numbers 6506.1000), 68–76, 79, 81–90 and 93 but which are not subject to a licence requirement under Article 3 or which are exempted from an export licence in terms of Article 4 must mark the customs declaration: «Licence not required».
+<sup>3</sup> Any person who exports goods covered by Customs Tariff chapters[^12] 28–29, 30 (only tariff numbers 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (only tariff numbers 6506.1000), 68–76, 79, 81–90 and 93 but which are not subject to a licence requirement under Article 3 or which are exempted from an export licence in terms of Article 4 must mark the customs declaration: «Licence not required».[^13]
 
 ###### Art. 18 Proof and retention of documents
 
@@ -234,7 +234,7 @@ Import licences and import certificates are valid for two years.
 
 ###### Art. 23 Special import conditions
 
-<sup>1</sup> Any person who wishes to import goods in accordance with Annex 2 Part 1 must provide the SFOE with written confirmation that they are aware that the goods are subject to international obligations.[^13]
+<sup>1</sup> Any person who wishes to import goods in accordance with Annex 2 Part 1 must provide the SFOE with written confirmation that they are aware that the goods are subject to international obligations.[^14]
 
 <sup>2</sup> The SFOE may request proof of import in due form or of end use from the importer and end recipient.
 
@@ -290,7 +290,7 @@ Paragraphs 2 and 3 do not apply to:
 
 <sup>1</sup> SECO may consult other federal authorities, trade associations, specialist organisations and specialist individuals to obtain technical advice.
 
-<sup>2</sup> Employees of the associations and specialist organisations and the specialist individuals are obliged to maintain official secrecy as defined in Article 320 of the Criminal Code[^14].
+<sup>2</sup> Employees of the associations and specialist organisations and the specialist individuals are obliged to maintain official secrecy as defined in Article 320 of the Criminal Code[^15].
 
 # Chapter 5 Final Provisions
 
@@ -300,7 +300,7 @@ The content of Annexes 1–3 is not published in the Official Compilation of Fed
 
 ###### Art. 30 Repeal of legislation
 
-The Goods Control Ordinance of 25 June 1997[^15] is repealed.
+The Goods Control Ordinance of 25 June 1997[^16] is repealed.
 
 ###### Art. 31 Amendment of legislation
 
@@ -332,8 +332,8 @@ Annex 5
 
 # Goods subject to national export controls
 
-- 1. Weapons, essential weapons parts and components, weapons accessories, ammunition or ammunition parts and components in terms of the WA that are not subject to the legislation on war material and are not included in Annex 3. Exempted from the foregoing are knives and daggers in terms of Article 7 of the Weapons Ordinance of 2 July 2008[^16] that are in non-commercial circulation.
-- 2. Explosives and propellant powder under the Explosives Act of 25 March 1977[^17] that are not subject to the legislation on war material and are not included in Annexes 2 and 3.
+- 1. Weapons, essential weapons parts and components, weapons accessories, ammunition or ammunition parts and components in terms of the WA that are not subject to the legislation on war material and are not included in Annex 3. Exempted from the foregoing are knives and daggers in terms of Article 7 of the Weapons Ordinance of 2 July 2008[^17] that are in non-commercial circulation.
+- 2. Explosives and propellant powder under the Explosives Act of 25 March 1977[^18] that are not subject to the legislation on war material and are not included in Annexes 2 and 3.
 
 Annex 6
 
@@ -483,7 +483,7 @@ Annex 8
 
 The legislation below is amended as follows:
 
-...**[^18]**
+...**[^19]**
 
 [^1]: SR 946.202
 [^2]: SR 514.54
@@ -497,9 +497,10 @@ The legislation below is amended as follows:
 [^10]: SR 946.201
 [^11]: Amended by No III 2 of the O of 17 Sept. 2021, in force since 1 Nov. 2021 (AS 2021 595).
 [^12]: Customs Tariff Act of 9 Oct. 1986 (SR 632.10). Annex 1 and 2 of the Customs Tariff Act can be viewed free of charges at www.ezv.admin.ch > Zolltarif - Tares.
-[^13]: The correction of 23 Aug. 2016 relates to the Italian text only (AS 2016 2969).
-[^14]: SR 311.0
-[^15]: [AS 1997 1704; 1999 2471; 2000 187 Art. 21 No 11; 2002 349 No II; 2005 601 Annex 7 No 4, 3537; 2007 1469 Annex 4 No 63; 2008 5525 Annex 4 No II 3; 2009 6937 Annex 4 No II 22; 2011 3981; 2012 1703 Annex 6 No II 1, 1773, 6781 Attachment 2 No 4; 2014 2507, 4553; 2016 493]
-[^16]: SR 514.541
-[^17]: SR 941.41
-[^18]: The amendments may be consulted under AS 2016 2195.
+[^13]: Amended by Annex 3 No 16 of the O of 30 June 2021 on the Amendment of the Customs Tariff, in force since 1 Jan. 2022 (AS 2021 445).
+[^14]: The correction of 23 Aug. 2016 relates to the Italian text only (AS 2016 2969).
+[^15]: SR 311.0
+[^16]: [AS 1997 1704; 1999 2471; 2000 187 Art. 21 No 11; 2002 349 No II; 2005 601 Annex 7 No 4, 3537; 2007 1469 Annex 4 No 63; 2008 5525 Annex 4 No II 3; 2009 6937 Annex 4 No II 22; 2011 3981; 2012 1703 Annex 6 No II 1, 1773, 6781 Attachment 2 No 4; 2014 2507, 4553; 2016 493]
+[^17]: SR 514.541
+[^18]: SR 941.41
+[^19]: The amendments may be consulted under AS 2016 2195.
