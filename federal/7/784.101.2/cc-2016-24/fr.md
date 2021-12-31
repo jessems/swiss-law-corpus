@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20210716/fr/xml/fedlex-data-admin-ch-eli-cc-2016-24-20210716-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-24-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations de télécommunication
 
 (OIT)
 
-du 25 novembre 2015 (Etat le 16 juillet 2021)
+du 25 novembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -495,11 +495,11 @@ En cas de modifications substantielles des normes ou prescriptions techniques ap
 
 <sup>2</sup> Il procède à cet effet à des contrôles par sondage. Il effectue aussi un contrôle lorsqu’il a des raisons de supposer qu’une installation de télécommunication n'est pas conforme aux dispositions de la présente ordonnance et aux prescriptions de l’OFCOM. Il est également habilité à procéder à des contrôles sur les installations de télécommunication à la suite d’une demande de concession.
 
-<sup>3</sup> Il peut demander à l’Administration fédérale des douanes (AFD) de lui fournir, pour une période déterminée, des renseignements sur les importations d’installations de télécommunication.
+<sup>3</sup> Il peut demander à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^48] de lui fournir, pour une période déterminée, des renseignements sur les importations d’installations de télécommunication.
 
-<sup>4</sup> Si l’AFD découvre dans le cadre de ses activités ordinaires des installations de télécommunication qu’elle soupçonne, sur la base d’une liste de contrôle fournie par l’OFCOM, de ne pas être conformes aux dispositions de la présente ordonnance, elle en prélève un échantillon qu’elle transmet sans délai à l’OFCOM.
+<sup>4</sup> Si l’OFDF découvre dans le cadre de ses activités ordinaires des installations de télécommunication qu’il soupçonne, sur la base d’une liste de contrôle fournie par l’OFCOM, de ne pas être conformes aux dispositions de la présente ordonnance, il en prélève un échantillon qu’il transmet sans délai à l’OFCOM.
 
-<sup>5</sup> L’ordonnance du 2 mai 1990 sur la protection des ouvrages[^48] demeure réservée pour les installations de télécommunication militaires.
+<sup>5</sup> L’ordonnance du 2 mai 1990 sur la protection des ouvrages[^49] demeure réservée pour les installations de télécommunication militaires.
 
 ###### Art. 37 Compétences
 
@@ -537,7 +537,7 @@ L’OFCOM fait procéder à des essais sur une installation de télécommunicati
 
 <sup>4</sup>
 
-Lorsque l’OFCOM informe la population en application de l’art. 33, al. 4, LTC, il publie ou rend accessibles en ligne en particulier les informations suivantes:[^49]
+Lorsque l’OFCOM informe la population en application de l’art. 33, al. 4, LTC, il publie ou rend accessibles en ligne en particulier les informations suivantes:[^50]
 
 - a. les mesures prises;
 - b. l’usage auquel l’installation de télécommunication est destinée;
@@ -561,11 +561,11 @@ Lorsque l’OFCOM informe la population en application de l’art. 33, al. 4, LT
 
 ###### Art. 42 Abrogation d’un autre acte
 
-L’ordonnance du 14 juin 2002 sur les installations de télécommunication[^50] est abrogée.
+L’ordonnance du 14 juin 2002 sur les installations de télécommunication[^51] est abrogée.
 
 ###### Art. 43 Modification d’autres actes
 
-<sup>1</sup> et <sup>2</sup> …[^51]
+<sup>1</sup> et <sup>2</sup> …[^52]
 
 ###### Art. 44 Dispositions transitoires
 
@@ -575,11 +575,11 @@ L’ordonnance du 14 juin 2002 sur les installations de télécommunication[^50]
 
 Peuvent encore être mises sur le marché jusqu’au 12 juin 2017 les installations de radiocommunication qui ne sont pas conformes à la présente ordonnance, mais:
 
-- a. qui sont conformes à l’ordonnance du 14 juin 2002 sur les installations de télécommunication[^52], ou
+- a. qui sont conformes à l’ordonnance du 14 juin 2002 sur les installations de télécommunication[^53], ou
 - b.
   qui étaient exemptées d’une évaluation de la conformité ainsi que de la caractérisation au sens de l’art. 16, let. g<sup>bis</sup> à h<sup>bis</sup>, de l’ordonnance du 14 juin 2002 sur les installations de télécommunication et:
-  - 1. qui étaient conformes et à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension[^53] et à l’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique[^54], ou
-  - 2. qui sont conformes et à l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension[^55] et à l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^56].
+  - 1. qui étaient conformes et à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension[^54] et à l’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique[^55], ou
+  - 2. qui sont conformes et à l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension[^56] et à l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^57].
 
 ###### Art. 45 Entrée en vigueur
 
@@ -601,7 +601,7 @@ Annexe 1
 
 - 1.2 En cas de réduction ou d’agrandissement de la marque de conformité, les proportions de celle-ci doivent être respectées.
 - **2.** **Marque de conformité étrangère**
-- 2.1 Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^57]</sup>. L’illustration a un caractère informatif.
+- 2.1 Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^58]</sup>. L’illustration a un caractère informatif.
 
 [Bild]
 
@@ -704,7 +704,7 @@ Annexe 4
   - f. des rapports concernant la qualité, tels que les rapports d’inspection, les données d’essais et d’étalonnage, les rapports sur les qualifications du personnel, etc.;
   - g. des moyens de surveillance permettant de vérifier que les objectifs en matière de qualité de la conception et du produit sont atteints et que le système de qualité fonctionne correctement.
 - 3.3 L’organisme d’évaluation de la conformité évalue le système de qualité afin de déterminer s’il satisfait aux exigences visées au ch. 3.2.
-- Il présume la conformité à ces exigences pour les éléments du système de qualité qui sont conformes aux spécifications correspondantes de la norme applicable désignée par le SECO (annexe 2 OAccD[^58]).
+- Il présume la conformité à ces exigences pour les éléments du système de qualité qui sont conformes aux spécifications correspondantes de la norme applicable désignée par le SECO (annexe 2 OAccD[^59]).
 - L’équipe d’inspecteurs doit posséder une expérience des systèmes de gestion de la qualité, connaître les exigences applicables de la présente ordonnance et comporter au moins un membre ayant une expérience d’évaluateur dans le domaine et la technologie des installations de radiocommunication concernées. L’inspection comprend une visite d’évaluation dans les installations du fabricant. Les inspecteurs examinent la documentation technique visée au ch. 3.1, let. b, afin de contrôler la capacité du fabricant à identifier les exigences de la présente ordonnance qui le concernent et à procéder aux examens nécessaires pour garantir la conformité des installations de radiocommunications à ces exigences.
 - La décision est notifiée au fabricant ou à son mandataire.
 - La notification comprend les conclusions de l’inspection et la décision d’évaluation motivée.
@@ -763,7 +763,7 @@ Annexe 5
   - [tab] (lieu et date d’établissement):
   - [tab] (nom, fonction) (signature):
 
-<sup>2</sup> La déclaration de conformité pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VI de la directive 2014/53/UE<sup>[^59]</sup>.
+<sup>2</sup> La déclaration de conformité pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VI de la directive 2014/53/UE<sup>[^60]</sup>.
 
 Annexe 6
 
@@ -776,7 +776,7 @@ Annexe 6
 - – Le soussigné, [nom du fabricant], déclare que l’installation de radiocommunication du type [désignation du type] est conforme à l’ordonnance du 25 novembre 2015 sur les installations de télécommunication.
 - – Le texte complet de la déclaration de conformité est disponible à l’adresse internet suivante: [adresse exacte]
 
-<sup>2</sup> La déclaration de conformité simplifiée pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VII de la directive 2014/53/UE<sup>[^60]</sup>.
+<sup>2</sup> La déclaration de conformité simplifiée pour une installation de radiocommunication portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe VII de la directive 2014/53/UE<sup>[^61]</sup>.
 
 [^1]: RS 784.10
 [^2]: RS 946.51
@@ -825,16 +825,17 @@ Annexe 6
 [^45]: RS 734.5
 [^46]: RS 734.5
 [^47]: RS 734.26
-[^48]: RS 510.518.1
-[^49]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
-[^50]: [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 58376243 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
-[^51]: Les mod. peuvent être consultées au RO 2016 179.
-[^52]: [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 58376243 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
-[^53]: [RO 1997 1016, 2000 734art. 19 ch. 2762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 12749 ch. I 1, 2013 3509 annexe ch. 2. RO 2016 105 art. 29]
-[^54]: [RO 2009 6243, 2014 4159. RO 2016 119 art. 30 al. 1]
-[^55]: RS 734.26
-[^56]: RS 734.5
-[^57]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
-[^58]: RS 946.512
-[^59]: Directive 2014/53/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’équipements radioélectriques et abrogeant la directive 1999/5/CE, version du JO L 153, du 22.05.2014, p. 62.
-[^60]: Cf. note de bas de page relative à l’annexe 5 al. 2
+[^48]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^49]: RS 510.518.1
+[^50]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6213).
+[^51]: [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 58376243 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
+[^52]: Les mod. peuvent être consultées au RO 2016 179.
+[^53]: [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 58376243 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
+[^54]: [RO 1997 1016, 2000 734art. 19 ch. 2762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 12749 ch. I 1, 2013 3509 annexe ch. 2. RO 2016 105 art. 29]
+[^55]: [RO 2009 6243, 2014 4159. RO 2016 119 art. 30 al. 1]
+[^56]: RS 734.26
+[^57]: RS 734.5
+[^58]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
+[^59]: RS 946.512
+[^60]: Directive 2014/53/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d’équipements radioélectriques et abrogeant la directive 1999/5/CE, version du JO L 153, du 22.05.2014, p. 62.
+[^61]: Cf. note de bas de page relative à l’annexe 5 al. 2

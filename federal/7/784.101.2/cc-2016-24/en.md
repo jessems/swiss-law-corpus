@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinance of 25 November 2015 on Telecommunications Installations (FAV)"
 short: "FAV"
 lang: "en"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20210716/en/xml/fedlex-data-admin-ch-eli-cc-2016-24-20210716-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2016-24-20220101-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Telecommunications Installations
 
 (FAV)
 
-of 25 November 2015 (Status as of 16 July 2021)
+of 25 November 2015 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -345,7 +345,7 @@ Importers and distributors shall ensure that, while radio equipment is under the
 
 <sup>2</sup> The information and documents must be provided in paper or electronic form and in a language that OFCOM can easily understand.
 
-<sup>3</sup> The economic operators und information society service providers shall cooperate with OFCOM, at its request, on any action taken to eliminate the risks posed by radio equipment which they have placed on the market. This obligation also applies to the authorised representative for the radio equipment covered by the mandate.[^23]
+<sup>3</sup> The economic operators and information society service providers shall cooperate with OFCOM, at its request, on any action taken to eliminate the risks posed by radio equipment which they have placed on the market. This obligation also applies to the authorised representative for the radio equipment covered by the mandate.[^23]
 
 # Chapter 3 Exemptions
 
@@ -355,7 +355,7 @@ Importers and distributors shall ensure that, while radio equipment is under the
 
 The following are exempted from the provisions in Chapter 2:
 
-- a.[^24] radio equipment that is installed and operated exclusively on frequencies allocated to the military for military, civil defence or other purposes involving exceptional situations, unless it is installed and operated in a common radio network with other bodies;
+- a.[^24] radio equipment that is installed and operated exclusively on frequencies allocated to the armed forces for military, civil defence or other purposes involving exceptional situations, unless it is installed and operated in a common radio network with other bodies;
 - b. radio equipment that is installed and operated solely for technical tests by virtue of a radiocommunications licence granted for that purpose;
 - c. radio equipment that is installed and operated on frequencies of over 3000 GHz;
 - d. radio equipment for radio amateurs that is not made available on the market;
@@ -497,11 +497,11 @@ If the applicable technical standards or regulations are substantially amended, 
 
 <sup>2</sup> For this purpose, it shall carry out sample tests. It shall carry out an inspection if it has reason to believe that a telecommunications installation is not in conformity with the provisions of this Ordinance and the OFCOM regulations. It is also authorised to inspect telecommunications installations after a licence application has been filed
 
-<sup>3</sup> It may ask the Federal Customs Administration (FCA) to provide information on imports of telecommunications installations over a specific period.
+<sup>3</sup> It may ask the Federal Office for Customs and Border Security (FOCBS)[^50] to provide information on imports of telecommunications installations over a specific period.
 
-<sup>4</sup> If the FCA encounters telecommunications installations in the course of its normal activities that it suspects, on the basis of a checklist from OFCOM, do not comply with this Ordinance, it shall obtain a sample and send it immediately to OFCOM.
+<sup>4</sup> If the FOCBS encounters telecommunications installations in the course of its normal activities that it suspects, on the basis of a checklist from OFCOM, do not comply with this Ordinance, it shall obtain a sample and send it immediately to OFCOM.
 
-<sup>5</sup> The Ordinance of 2 May 1990[^50] on the Protection of Military Installations remains reserved as regards military telecommunications installations.
+<sup>5</sup> The Ordinance of 2 May 1990[^51] on the Protection of Military Installations remains reserved as regards military telecommunications installations.
 
 ###### Art. 37 Powers
 
@@ -539,7 +539,7 @@ OFCOM shall arrange for a body under Article 17 to test a telecommunications ins
 
 <sup>4</sup>
 
-If OFCOM provides information to the public pursuant to Article 33 paragraph 4 TCA, it shall publish the following information in particular or make it available online:[^51]
+If OFCOM provides information to the public pursuant to Article 33 paragraph 4 TCA, it shall publish the following information in particular or make it available online:[^52]
 
 - a. the measures taken;
 - b. how to use the telecommunications installation as intended;
@@ -563,11 +563,11 @@ If OFCOM provides information to the public pursuant to Article 33 paragraph 4 T
 
 ###### Art. 42 Repeal of other legislation
 
-The Ordinance of 14 June 2002[^52] on Telecommunications Installations is repealed.
+The Ordinance of 14 June 2002[^53] on Telecommunications Installations is repealed.
 
 ###### Art. 43 Amendment of other legislation
 
-<sup>1</sup> and <sup>2</sup> ...[^53]
+<sup>1</sup> and <sup>2</sup> ...[^54]
 
 ###### Art. 44 Transitional provisions
 
@@ -577,11 +577,11 @@ The Ordinance of 14 June 2002[^52] on Telecommunications Installations is repeal
 
 Until 12 June 2017, radio equipment that does not comply with this Ordinance may still be placed on the market if:
 
-- a. it complies with the Ordinance of 14 June 2002[^54] on Telecommunications Installations; or
+- a. it complies with the Ordinance of 14 June 2002[^55] on Telecommunications Installations; or
 - b.
   it was exempted from a conformity assessment in accordance with Article 16 letter g<sup>bis</sup>–h<sup>bis</sup> of the Ordinance of 14 June 2002 on Telecommunications Installations and:
-  - 1. it complied with the Ordinance of 9 April 1997[^55] on Low Voltage Electrical Equipment and the Ordinance of 18 November 2009[^56] on Electromagnetic Compatibility, or
-  - 2. it complies with the Ordinance of 25 November 2015[^57] on Low Voltage Electrical Equipment and the Ordinance of 25 November 2015[^58] on Electromagnetic Compatibility.
+  - 1. it complied with the Ordinance of 9 April 1997[^56] on Low Voltage Electrical Equipment and the Ordinance of 18 November 2009[^57] on Electromagnetic Compatibility, or
+  - 2. it complies with the Ordinance of 25 November 2015[^58] on Low Voltage Electrical Equipment and the Ordinance of 25 November 2015[^59] on Electromagnetic Compatibility.
 
 ###### Art. 45 Commencement
 
@@ -603,7 +603,7 @@ Annex 1
 
 - 1.2 In the case of any reduction in size or enlargement of the conformity marking, these proportions must be retained.
 - **2.** **Foreign conformity marking**
-- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^59] is permitted. The illustration below is for information purposes only.
+- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^60] is permitted. The illustration below is for information purposes only.
 
 [Bild]
 
@@ -663,7 +663,7 @@ Annex 3
 - **9** The manufacturer shall retain a copy of the type examination certificate, its annexes and additions and the technical documentation for ten years after the radio equipment has been placed on the market for submission to OFCOM.
 - **10** The manufacturer’s authorised representative may submit the request referred to in point 3 and fulfil the obligations set out in points 7 and 9, provided they are specified in a mandate.
 
-## II Conformiy to type based on internal production control (Module C)
+## II Conformity to type based on internal production control (Module C)
 
 - **1** Conformity to type based on an internal production control is the part of a conformity assessment procedure in which the manufacturer fulfils the obligations set out in points 2 and 3 and ensures and under its responsibility declares that the radio equipment concerned conforms to the type described in the type examination certificate and satisfies the applicable requirements of this Ordinance.
 - **2** **Manufacture**
@@ -706,7 +706,7 @@ Annex 4
   - f. the quality records, such as inspection reports and test data, calibration data, reports concerning the qualifications of the personnel, etc.;
   - g. the means of monitoring the achievement of the required design and product quality and the effective operation of the quality system.
 - 3.3 The conformity assessment body shall assess the quality system to determine whether it satisfies the requirements referred to in point 3.2.
-- It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant standard designated by SECO (Annex 2 AccDO[^60]).
+- It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant standard designated by SECO (Annex 2 AccDO[^61]).
 - In addition to experience in quality management systems, the auditing team shall have at least one member experienced as an assessor in the relevant radio equipment field and radio equipment technology concerned, and knowledge of the applicable requirements of this Ordinance. The audit shall include an assessment visit to the manufacturer's premises. The auditing team shall review the technical documentation referred to in point 3.1 letter b to verify the manufacturer's ability to identify the applicable requirements of this Ordinance and to carry out the necessary examinations with a view to ensuring compliance of the radio equipment with those requirements.
 - The manufacturer or its authorised representative shall be notified of the decision.
 - The notification shall contain the conclusions of the audit and the reasoned assessment decision.
@@ -765,7 +765,7 @@ Annex 5
   - [tab] (Place and date of signature):
   - [tab] (Name, function) (Signature):
 
-<sup>2</sup> The declaration of conformity for radio equipment that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex VI of Directive 2014/53/EU[^61].
+<sup>2</sup> The declaration of conformity for radio equipment that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex VI of Directive 2014/53/EU[^62].
 
 Annex 6
 
@@ -778,7 +778,7 @@ Annex 6
 - – Hereby, [Name of manufacturer] declares that the radio equipment type [designation of type of radio equipment] is in compliance with the Ordinance of 25 November 2015 on Telecommunications Installations.
 - – The full text of the declaration of conformity is available at the following internet address: [exact address]
 
-<sup>2</sup> The simplified declaration of conformity for radio equipment bearing the foreign conformity marking in accordance with Annex 1 point 2 must be issued in accordance with the template in Annex VII to Directive 2014/53/EU[^62].
+<sup>2</sup> The simplified declaration of conformity for radio equipment bearing the foreign conformity marking in accordance with Annex 1 point 2 must be issued in accordance with the template in Annex VII to Directive 2014/53/EU[^63].
 
 [^1]: SR 784.10
 [^2]: SR 946.51
@@ -829,16 +829,17 @@ Annex 6
 [^47]: SR 734.5
 [^48]: SR 734.5
 [^49]: SR 734.26
-[^50]: SR 510.518.1
-[^51]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
-[^52]: [AS 2002 2086, 2003 4771, 2005 677, 2007 995 7085 No II, 2008 1903, 2009 5837 6243 Annex 3 No II 7, 2012 6561, 2014 4169, 2016 119 Art. 30 para. 2 let. e]
-[^53]: The amendments may be consulted under AS 2016 179.
-[^54]: [AS 2002 2086, 2003 4771, 2005 677, 2007 995 7085 No II, 2008 1903, 2009 5837 6243 Annex 3 No II 7, 2012 6561, 2014 4169, 2016 119 Art. 30 para. 2 let. e]
-[^55]: [AS 1997 1016, 2000 734 Art. 19 No 2762 No I 3, 2007 4477 No IV 23, 2009 6243 Annex 3 No II 4, 2010 2583 Annex 4 No II 12749 No I 1, 2013 3509 Annex No 2. AS 2016 105 Art. 29]
-[^56]: [AS 2009 6243, 2014 4159. AS 2016 119 Art. 30 para. 1]
-[^57]: SR 734.26
-[^58]: SR 734.5
-[^59]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
-[^60]: SR 946.512
-[^61]: Directive 2014/53/EU of the European Parliaments and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by OJ L 153, of 22.5.2014, p. 62
-[^62]: See footnote to Annex 5 para. 2.
+[^50]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^51]: SR 510.518.1
+[^52]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6213).
+[^53]: [AS 2002 2086; 2003 4771: 2005 677; 2007 995, 7085 No II; 2008 1903; 2009 5837, 6243 Annex 3 No II 7; 2012 6561; 2014 4169; 2016 119 Art. 30 para. 2 let. e]
+[^54]: The amendments may be consulted under AS 2016 179.
+[^55]: [AS 2002 2086; 2003 4771; 2005 677; 2007 995, 7085 No II; 2008 1903; 2009 5837, 6243 Annex 3 No II 7; 2012 6561; 2014 4169; 2016 119 Art. 30 para. 2 let. e]
+[^56]: [AS 1997 1016, 2000 734 Art. 19 No 2762 No I 3, 2007 4477 No IV 23, 2009 6243 Annex 3 No II 4, 2010 2583 Annex 4 No II 12749 No I 1, 2013 3509 Annex No 2. AS 2016 105 Art. 29]
+[^57]: [AS 2009 6243, 2014 4159. AS 2016 119 Art. 30 para. 1]
+[^58]: SR 734.26
+[^59]: SR 734.5
+[^60]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
+[^61]: SR 946.512
+[^62]: Directive 2014/53/EU of the European Parliaments and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by OJ L 153, of 22.5.2014, p. 62
+[^63]: See footnote to Annex 5 para. 2.
