@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Bundesgesetz vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer (UIDG)"
 short: "UIDG"
 lang: "de"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20201219/de/xml/fedlex-data-admin-ch-eli-cc-2010-705-20201219-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-705-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Unternehmens-Identifikationsnummer
 
 (UIDG)
 
-vom 18. Juni 2010 (Stand am 19. Dezember 2020)
+vom 18. Juni 2010 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -113,13 +113,11 @@ Das UID-Register enthält die Daten zu folgenden Merkmalen der UID-Einheiten (UI
 
 ###### Art. 6a[^6] Personenidentifikator im UID-Register
 
-<sup>1</sup> Das BFS kann die Versichertennummer der AHV nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946<sup>[^7]</sup> über die Alters- und Hinterlassenenversicherung systematisch verwenden, wenn dies zur Identifizierung von natürlichen Personen im UID-Register erforderlich ist.
-
-<sup>2</sup> Es kann die Versichertennummer UID-Stellen, welche die Versichertennummer ebenfalls systematisch verwenden dürfen, bekannt geben, wenn die Bekanntgabe zur Identifizierung der betroffenen Person im Register erforderlich ist.
+Das BFS kann die AHV-Nummer UID-Stellen, welche die AHV-Nummer systematisch verwenden dürfen, bekannt geben, wenn die Bekanntgabe zur Identifizierung der betroffenen Person im Register erforderlich ist.
 
 ###### Art. 7 Rechtswirkung der UID
 
-Die UID entfaltet keine Wirkungen nach dem Bundesgesetz vom 19. Dezember 2003[^8] über die elektronische Signatur.
+Die UID entfaltet keine Wirkungen nach dem Bundesgesetz vom 19. Dezember 2003[^7] über die elektronische Signatur.
 
 ###### Art. 8 Beschaffung, Aktualisierung und Verwendung der UID-Daten
 
@@ -127,7 +125,7 @@ Die UID entfaltet keine Wirkungen nach dem Bundesgesetz vom 19. Dezember 2003[^8
 
 Das BFS beschafft die UID-Daten der UID-Einheiten:
 
-- a. erstmals aus dem Betriebs- und Unternehmensregister nach Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 1992[^9];
+- a. erstmals aus dem Betriebs- und Unternehmensregister nach Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 1992[^8];
 - b. laufend aus den Angaben der UID-Stellen.
 
 <sup>2</sup> Es aktualisiert die UID-Daten der UID-Einheiten laufend und macht den UID-Stellen die Aktualisierungen in geeigneter Form zugänglich.
@@ -158,7 +156,7 @@ Die UID-Stellen melden dem BFS:
 
 <sup>3</sup> Der Bundesrat regelt die Zuweisung und Benützung der Administrativnummern und bezeichnet die zur Identifizierung der Administrativeinheiten erforderlichen Merkmale.
 
-# 2a. Abschnitt:[^10] LEI
+# 2a. Abschnitt:[^9] LEI
 
 ###### Art. 10a Zuweisung der LEI
 
@@ -186,13 +184,13 @@ Das BFS gibt der GLEIF die zur Registrierung im GLEIF-Register erforderlichen Da
 
 <sup>2</sup> Der Bundesrat kann die UID ohne weitere Merkmale für Sammelabfragen öffentlich zugänglich machen. Er regelt die Modalitäten der Abfrage.
 
-<sup>3</sup> Die Daten zu den Kernmerkmalen einer UID-Einheit werden nur mit deren Einwilligung veröffentlicht, soweit keine andere bundesgesetzliche Regelung die Veröffentlichung vorschreibt. Bis zum Ausserkrafttreten des Covid-19-Solidarbürgschaftsgesetzes vom 18. Dezember 2020[^11] veröffentlicht das BFS im Internet die Daten zu den Kernmerkmalen aller UID-Einheiten ohne deren Einwilligung.[^12]
+<sup>3</sup> Die Daten zu den Kernmerkmalen einer UID-Einheit werden nur mit deren Einwilligung veröffentlicht, soweit keine andere bundesgesetzliche Regelung die Veröffentlichung vorschreibt. Bis zum Ausserkrafttreten des Covid-19-Solidarbürgschaftsgesetzes vom 18. Dezember 2020[^10] veröffentlicht das BFS im Internet die Daten zu den Kernmerkmalen aller UID-Einheiten ohne deren Einwilligung.[^11]
 
 <sup>4</sup> Daten zu den Zusatzmerkmalen dürfen nur den UID-Stellen zugänglich gemacht werden.
 
 <sup>5</sup> Daten zu den Systemmerkmalen sind nur dem BFS zugänglich.
 
-<sup>6</sup> Die Versichertennummer der AHV ist nicht öffentlich.[^13]
+<sup>6</sup> Die AHV-Nummer[^12] ist nicht öffentlich.[^13]
 
 ###### Art. 12 Löschung der UID-Daten
 
@@ -269,13 +267,13 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
 [^4]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
 [^5]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
-[^6]: Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^7]: SR 831.10
-[^8]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
-[^9]: SR 431.01
-[^10]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
-[^11]: SR 951.26
-[^12]: Zweiter Satz eingefügt durch Art. 28 Ziff. 1 des Covid-19-Solidarbürgschaftsgesetzes vom 18. Dez. 2020, in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2032 (AS 2020 5831; BBl 2020 8477 8819).
+[^6]: Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016 (AS 2017 3575; BBl 2015 2615). Fassung gemäss Anhang Ziff. 12 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^7]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
+[^8]: SR 431.01
+[^9]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
+[^10]: SR 951.26
+[^11]: Zweiter Satz eingefügt durch Art. 28 Ziff. 1 des Covid-19-Solidarbürgschaftsgesetzes vom 18. Dez. 2020, in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2032 (AS 2020 5831; BBl 2020 8477 8819).
+[^12]: Ausdruck gemäss Anhang Ziff. 12 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^13]: Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^14]: BRB vom 27. Okt. 2010
 [^15]: Die Änderungen können unter AS 2010 4989 konsultiert werden.
