@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192534/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Beschluss des Regierungsrates betreffend die amtliche Schreibweise der
 Gemeindenamen
-vom 07.02.1956 (Stand 01.01.2021)
+vom 07.02.1956 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf den Bundesratsbeschluss vom 5. Februar 1954 über die Orts-,
@@ -56,44 +56,31 @@ Art. 5
 1
 Die offizielle Schreibweise der Namen der politischen Gemeinden des
 Kantons Bern ist wie folgt:
-a*
-b*
-
-c
-d*
-e*
-
-f*
-
-g*
-
-h
-i*
-
-k
-
-Amtsbezirk Aarberg: Aarberg, Bargen (BE), Grossaffoltern, Kallnach, Kappelen, Lyss, Meikirch, Radelfingen [Radelfingen bei Aarberg], Rapperswil
+a * Amtsbezirk Aarberg: Aarberg, Bargen (BE), Grossaffoltern, Kallnach, Kappelen, Lyss, Meikirch, Radelfingen [Radelfingen bei Aarberg], Rapperswil
 (BE), Schüpfen, Seedorf (BE).
-Amtsbezirk Aarwangen: Aarwangen, Auswil, Bannwil, Bleienbach, Busswil
+b * Amtsbezirk Aarwangen: Aarwangen, Auswil, Bannwil, Bleienbach, Busswil
 bei Melchnau, Gondiswil, Langenthal, Lotzwil, Madiswil, Melchnau, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach [Rohrbach bei Huttwil],
 Rohrbachgraben, Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach,
 Wynau.
+c
 Amtsbezirk Bern: Bern, Bolligen, Bremgarten bei Bern, Ittigen, Kirchlindach, Köniz, Muri bei Bern, Oberbalm, Ostermundigen, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen.
-Amtsbezirk Biel: Biel/Bienne, Evilard f.
-Amtsbezirk Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried,
+d * Amtsbezirk Biel: Biel/Bienne, Evilard f.
+e * Amtsbezirk Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried,
 Meinisberg, Oberwil bei Büren, Pieterlen, Rüti bei Büren, Wengi [Wengi
 bei Büren].
-Amtsbezirk Burgdorf: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
+f * Amtsbezirk Burgdorf: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
 Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach, Willadingen, Wynigen.
-Amtsbezirk Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
+g * Amtsbezirk Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
 f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte f., Renan (BE)
 f., Romont (BE) f., Saint-Imier f., Sauge f., Sonceboz-Sombeval f., Sonvilier f., Tramelan f., Villeret f.
+h
 Amtsbezirk Erlach: Brüttelen, Erlach, Finsterhennen, Gals, Gampelen,
 Ins, Lüscherz, Müntschemier, Siselen [Siselen (BE)], Treiten, Tschugg, Vinelz.
-Amtsbezirk Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
+i * Amtsbezirk Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
 Diemerswil, Fraubrunnen, Jegenstorf, Iffwil, Mattstetten, Moosseedorf,
 Münchenbuchsee, Urtenen-Schönbühl, Utzenstorf , Wiggiswil, Wiler bei
 Utzenstorf, Zielebach, ZuzwiI (BE).
+k
 Amtsbezirk Frutigen: Adelboden, Aeschi bei Spiez, Frutigen, Kandergrund, Kandersteg, Krattigen, Reichenbach im Kandertal.
 
 3
@@ -109,9 +96,8 @@ Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
 Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach], Mirchel, Münsingen, Niederhünigen, Oberdiessbach, Oberthal, Oberhünigen,
 Oppligen, Rubigen, Walkringen, Wichtrach, Worb, Zäziwil.
 n*
-o * Amtsbezirk Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Gurbrü,
-Kriechenwil, Laupen [Laupen (BE)], Mühleberg, Münchenwiler, Neuenegg,
-Wileroltigen.
+o * Amtsbezirk Laupen: Ferenbalm, Frauenkappelen, Gurbrü, Kriechenwil,
+Laupen [Laupen (BE)], Mühleberg, Münchenwiler, Neuenegg, Wileroltigen.
 p * Amtsbezirk Münster: Belprahon f., Champoz f., Corcelles (BE) f., Court f.,
 Crémines f., Eschert f., Grandval f., Loveresse f., Moutier f., Perrefitte f.,
 Petit-Val f., Rebévelier f., Reconvilier f., Roches (BE) f., Saicourt f., Saules
@@ -141,10 +127,10 @@ Amtsbezirk Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emme
 
 z*
 
-Amtsbezirk Thun: Amsoldingen, Blumenstein, Buchholterberg, Eriz, Fahrni
-[Fahrni bei Thun], Forst-Längenbühl, Heiligenschwendi, Heimberg, Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen
+Amtsbezirk Thun: Amsoldingen, Blumenstein, Buchholterberg, Eriz, Fahrni [Fahrni bei Thun], Forst-Längenbühl, Heiligenschwendi, Heimberg, Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen
 am Thunersee, Oberlangenegg, Pohlern, Sigriswil, Steffisburg, StockenHöfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn, Zwieselberg.
-aa Amtsbezirk Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil, Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE),
+aa Amtsbezirk Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil,
+Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE),
 Wyssachen.
 ab * Amtsbezirk Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben,
 Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach.
@@ -405,6 +391,7 @@ Beschluss
 14.10.2020
 14.10.2020
 16.12.2020
+20.10.2021
 
 6
 Inkrafttreten
@@ -423,6 +410,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
 
 Element
 Art. 5 Abs. 1, i
@@ -440,8 +428,10 @@ Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, b
 Art. 5 Abs. 1, f
 Art. 5 Abs. 1, x
+Art. 5 Abs. 1, o
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -474,6 +464,7 @@ BAG-Fundstelle
 20-104
 20-104
 20-141
+21-089
 
 7
 
@@ -514,6 +505,7 @@ Art. 5 Abs. 1, m
 Art. 5 Abs. 1, n
 Art. 5 Abs. 1, n
 Art. 5 Abs. 1, o
+Art. 5 Abs. 1, o
 Art. 5 Abs. 1, p
 Art. 5 Abs. 1, p
 Art. 5 Abs. 1, p
@@ -522,7 +514,6 @@ Art. 5 Abs. 1, r
 Art. 5 Abs. 1, s
 Art. 5 Abs. 1, t
 Art. 5 Abs. 1, w
-Art. 5 Abs. 1, x
 
 Beschluss
 07.02.1956
@@ -558,6 +549,7 @@ Beschluss
 14.01.2004
 28.11.2018
 28.11.2018
+20.10.2021
 19.02.1997
 12.11.2014
 28.11.2018
@@ -566,7 +558,6 @@ Beschluss
 06.11.2013
 06.11.2013
 01.12.2010
-14.01.2004
 
 Inkrafttreten
 07.02.1956
@@ -602,6 +593,7 @@ Inkrafttreten
 01.01.2004
 01.01.2019
 01.01.2019
+01.01.2022
 01.07.1996
 01.01.2015
 01.01.2019
@@ -610,7 +602,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2011
-01.01.2004
 
 Änderung
 Erstfassung
@@ -690,6 +681,7 @@ GS 1993
 04-7
 18-101
 18-101
+21-089
 97–27
 14-111
 18-101
@@ -698,10 +690,10 @@ GS 1993
 13-98
 13-98
 10-106
-04-7
 
 172.121
 Element
+Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
@@ -720,6 +712,7 @@ Art. 5 Abs. 1, ab
 
 8
 Beschluss
+14.01.2004
 15.10.2008
 14.12.2011
 06.11.2013
@@ -737,6 +730,7 @@ Beschluss
 06.11.2019
 
 Inkrafttreten
+01.01.2004
 01.01.2009
 01.01.2012
 01.01.2014
@@ -769,8 +763,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
+04-7
 08-116
 12–8
 13-98

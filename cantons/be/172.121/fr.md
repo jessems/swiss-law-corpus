@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192534/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'orthographe officielle des noms des communes
-du 07.02.1956 (état au 01.01.2021)
+du 07.02.1956 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l'arrêté du Conseil fédéral du 5 février 1954 concernant les
@@ -60,44 +60,31 @@ Art. 5
 1
 L'orthographe officielle des noms des communes politiques du canton de
 Berne est la suivante:
-a*
-b*
-
-c
-d*
-e*
-
-f*
-
-g*
-
-h
-i*
-
-k
-
-District d'Aarberg: Aarberg, Bargen (BE), Grossaffoltern, Kallnach, Kappelen, Lyss, Meikirch, Radelfingen [Radelfingen bei Aarberg], Rapperswil
+a * District d'Aarberg: Aarberg, Bargen (BE), Grossaffoltern, Kallnach, Kappelen, Lyss, Meikirch, Radelfingen [Radelfingen bei Aarberg], Rapperswil
 (BE), Schüpfen, Seedorf (BE).
-District d'Aarwangen: Aarwangen, Auswil, Bannwil, Bleienbach, Busswil
+b * District d'Aarwangen: Aarwangen, Auswil, Bannwil, Bleienbach, Busswil
 bei Melchnau, Gondiswil, Langenthal, Lotzwil, Madiswil, Melchnau, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach [Rohrbach bei Huttwil],
 Rohrbachgraben, Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach,
 Wynau.
+c
 District de Berne: Bern, Bolligen, Bremgarten bei Bern, Ittigen, Kirchlindach, Köniz, Muri bei Bern, Oberbalm, Ostermundigen, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen.
-District de Bienne: Biel/Bienne , Evilard f.
-District de Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried,
+d * District de Bienne: Biel/Bienne , Evilard f.
+e * District de Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried,
 Meinisberg, Oberwil bei Büren, Pieterlen, Rüti bei Büren, Wengi [Wengi
 bei Büren].
-District de Berthoud: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
+f * District de Berthoud: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
 Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach, Willadingen, Wynigen.
-District de Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
+g * District de Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
 f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte f., Renan (BE)
 f., Romont (BE) f., Saint-Imier f., Sauge f., Sonceboz-Sombeval f., Sonvilier f., Tramelan f., Villeret f.
+h
 District de Cerlier: Brüttelen, Erlach, Finsterhennen, Gals, Gampelen, Ins,
 Lüscherz, Müntschemier, Siselen [Siselen (BE)], Treiten, Tschugg, Vinelz.
-District de Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
+i * District de Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
 Diemerswil, Fraubrunnen, Jegenstorf, Iffwil, Mattstetten, Moosseedorf,
 Münchenbuchsee, Urtenen-Schönbühl, Utzenstorf , Wiggiswil, Wiler bei
 Utzenstorf, Zielebach, ZuzwiI (BE).
+k
 District de Frutigen: Adelboden, Aeschi bei Spiez, Frutigen, Kandergrund,
 Kandersteg, Krattigen, Reichenbach im Kandertal.
 
@@ -115,9 +102,8 @@ Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
 Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach], Mirchel, Münsingen, Niederhünigen, Oberdiessbach, Oberthal, Oberhünigen,
 Oppligen, Rubigen, Walkringen, Wichtrach, Worb, Zäziwil.
 n*
-o * District de Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Gurbrü,
-Kriechenwil, Laupen [Laupen (BE)], Mühleberg, Münchenwiler, Neuenegg,
-Wileroltigen.
+o * District de Laupen: Ferenbalm, Frauenkappelen, Gurbrü, Kriechenwil,
+Laupen [Laupen (BE)], Mühleberg, Münchenwiler, Neuenegg, Wileroltigen.
 p * District de Moutier: Belprahon f., Champoz f., Corcelles (BE) f., Court f.,
 Crémines f., Eschert f., Grandval f., Loveresse f., Moutier f., Perrefitte f.,
 Petit-Val f., Rebévelier f., Reconvilier f., Roches (BE) f., Saicourt f., Saules
@@ -152,9 +138,8 @@ Fahrni [Fahrni bei Thun], Forst-Längenbühl, Heiligenschwendi, Heimberg,
 Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern, Thun,
 Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn, Zwieselberg.
 aa District de Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil, Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE), Wyssachen.
-ab * District de Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben, Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp,
-Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp,
-Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach.
+ab * District de Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben,
+Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach.
 Art. 6
 1
 Les sceaux comportant des noms de communes non conformes à la liste cidessus seront modifiés jusqu'à fin 1956; les entêtes imprimés du papier à
@@ -411,6 +396,7 @@ Décision
 14.10.2020
 14.10.2020
 16.12.2020
+20.10.2021
 
 6
 Entrée en vigueur
@@ -430,6 +416,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
 
 Elément
 
@@ -453,7 +440,9 @@ Art. 5 al. 1, ab
 Art. 5 al. 1, b
 Art. 5 al. 1, f
 Art. 5 al. 1, x
+Art. 5 al. 1, o
 
+modifié
 modifié
 modifié
 modifié
@@ -487,6 +476,7 @@ modifié
 20-104
 20-104
 20-141
+21-089
 
 7
 
@@ -530,6 +520,7 @@ Art. 5 al. 1, m
 Art. 5 al. 1, n
 Art. 5 al. 1, n
 Art. 5 al. 1, o
+Art. 5 al. 1, o
 Art. 5 al. 1, p
 Art. 5 al. 1, p
 Art. 5 al. 1, p
@@ -537,7 +528,6 @@ Art. 5 al. 1, q
 Art. 5 al. 1, r
 Art. 5 al. 1, s
 Art. 5 al. 1, t
-Art. 5 al. 1, w
 
 07.02.1956
 28.10.2015
@@ -572,6 +562,7 @@ Art. 5 al. 1, w
 14.01.2004
 28.11.2018
 28.11.2018
+20.10.2021
 19.02.1997
 12.11.2014
 28.11.2018
@@ -579,7 +570,6 @@ Art. 5 al. 1, w
 11.11.2009
 06.11.2013
 06.11.2013
-01.12.2010
 
 Entrée en vigueur
 07.02.1956
@@ -615,6 +605,7 @@ Entrée en vigueur
 01.01.2004
 01.01.2019
 01.01.2019
+01.01.2022
 01.07.1996
 01.01.2015
 01.01.2019
@@ -622,7 +613,6 @@ Entrée en vigueur
 01.01.2010
 01.01.2014
 01.01.2014
-01.01.2011
 
 Modification
 
@@ -703,6 +693,7 @@ GS 1993
 04-7
 18-101
 18-101
+21-089
 97–27
 14-111
 18-101
@@ -710,7 +701,6 @@ GS 1993
 09-143
 13-98
 13-98
-10-106
 
 172.121
 
@@ -720,6 +710,7 @@ Elément
 
 Décision
 
+Art. 5 al. 1, w
 Art. 5 al. 1, x
 Art. 5 al. 1, x
 Art. 5 al. 1, x
@@ -737,6 +728,7 @@ Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 
+01.12.2010
 14.01.2004
 15.10.2008
 14.12.2011
@@ -755,6 +747,7 @@ Art. 5 al. 1, ab
 06.11.2019
 
 Entrée en vigueur
+01.01.2011
 01.01.2004
 01.01.2009
 01.01.2012
@@ -792,7 +785,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
+10-106
 04-7
 08-116
 12–8
