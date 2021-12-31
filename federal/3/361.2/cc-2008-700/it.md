@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema informatizzato di gestione e indice <br>informatizzato 
 
 (Ordinanza IPAS)
 
-del 15 ottobre 2008 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 15 ottobre 2008 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -128,13 +128,13 @@ Fedpol può, nell’ambito dell’assistenza amministrativa, trasmettere su rich
 - b. gli uffici centrali nazionali Interpol e la segreteria generale di Interpol;
 - c.[^3] i servizi della Segreteria di Stato della migrazione competenti per l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione e per l’adempimento dei compiti previsti dalla legge federale del 16 dicembre 2005[^4] sugli stranieri e dalla legge del 20 giugno 2014[^5] sulla cittadinanza;
 - d. Europol;
-- e. i servizi competenti dell’Amministrazione federale delle dogane;
+- e. i servizi competenti dell’Ufficio federale della dogana e della sicurezza dei confini[^6];
 - f. le rappresentanze svizzere all’estero competenti per il rilascio dei visti;
-- g.[^6] il Servizio delle attività informative della Confederazione, nel quadro delle sue attività secondo la LMSI;
-- h.[^7] il servizio dell’Ufficio federale di giustizia competente del casellario giudiziale per l’identificazione di persone registrate nel sistema d’informazione VOSTRA sul casellario giudiziale qualora si sospetti un errore nel collegamento dei dati;
-- i.[^8] i servizi centrali di coordinamento dei Cantoni per determinare se sussistono i presupposti legali per cancellare un profilo del DNA ai sensi degli articoli 16–19 della legge del 20 giugno 2003[^9] sui profili del DNA, nonché per cancellare i dati segnaletici di natura biometrica ai sensi degli articoli 17–21 dell’ordinanza del 6 dicembre 2013[^10] sul trattamento dei dati segnaletici di natura biometrica.
+- g.[^7] il Servizio delle attività informative della Confederazione, nel quadro delle sue attività secondo la LMSI;
+- h.[^8] il servizio dell’Ufficio federale di giustizia competente del casellario giudiziale per l’identificazione di persone registrate nel sistema d’informazione VOSTRA sul casellario giudiziale qualora si sospetti un errore nel collegamento dei dati;
+- i.[^9] i servizi centrali di coordinamento dei Cantoni per determinare se sussistono i presupposti legali per cancellare un profilo del DNA ai sensi degli articoli 16–19 della legge del 20 giugno 2003[^10] sui profili del DNA, nonché per cancellare i dati segnaletici di natura biometrica ai sensi degli articoli 17–21 dell’ordinanza del 6 dicembre 2013[^11] sul trattamento dei dati segnaletici di natura biometrica.
 
-<sup>2</sup> Sono fatte salve le disposizioni legali che disciplinano il trattamento di dati segnaletici, dati provenienti da Interpol, Europol, N-SIS, nonché dati sulla ricerca di persone scomparse e documenti d’identità.[^11]
+<sup>2</sup> Sono fatte salve le disposizioni legali che disciplinano il trattamento di dati segnaletici, dati provenienti da Interpol, Europol, N-SIS, nonché dati sulla ricerca di persone scomparse e documenti d’identità.[^12]
 
 ###### Art. 8 Ulteriori disposizioni sulla trasmissione dei dati
 
@@ -150,9 +150,9 @@ Fedpol può, nell’ambito dell’assistenza amministrativa, trasmettere su rich
 
 ###### Art. 9 Durata di conservazione dei dati
 
-<sup>1</sup> I dati registrati nell’IPAS che sono in correlazione con i dati dattiloscopici memorizzati nel sistema automatico d’identificazione delle impronte digitali (O del 6 dic. 2013[^12] sul trattamento dei dati segnaletici di natura biometrica) o con profili del DNA memorizzati nel sistema d’informazione basato sui profili del DNA (O del 3 dic. 2004[^13] sui profili del DNA) sono cancellati contemporaneamente ai dati corrispondenti memorizzati in questi sistemi d’informazione.[^14]
+<sup>1</sup> I dati registrati nell’IPAS che sono in correlazione con i dati dattiloscopici memorizzati nel sistema automatico d’identificazione delle impronte digitali (O del 6 dic. 2013[^13] sul trattamento dei dati segnaletici di natura biometrica) o con profili del DNA memorizzati nel sistema d’informazione basato sui profili del DNA (O del 3 dic. 2004[^14] sui profili del DNA) sono cancellati contemporaneamente ai dati corrispondenti memorizzati in questi sistemi d’informazione.[^15]
 
-<sup>1bis</sup> Sono escluse dalla cancellazione ai sensi del capoverso 1 le pratiche «hit» di cui all’allegato 1. Esse restano memorizzate finché nell’IPAS figura almeno una pratica con il numero di controllo del processo delle categorie «AFIS» o «DNA». Dopo la cancellazione degli ultimi dati ancora rimasti delle categorie «AFIS» o «DNA», la pratica «hit» resta memorizzata nell’IPAS per una durata massima di cinque anni.[^15]
+<sup>1bis</sup> Sono escluse dalla cancellazione ai sensi del capoverso 1 le pratiche «hit» di cui all’allegato 1. Esse restano memorizzate finché nell’IPAS figura almeno una pratica con il numero di controllo del processo delle categorie «AFIS» o «DNA». Dopo la cancellazione degli ultimi dati ancora rimasti delle categorie «AFIS» o «DNA», la pratica «hit» resta memorizzata nell’IPAS per una durata massima di cinque anni.[^16]
 
 <sup>2</sup> Al momento della cancellazione dei profili del DNA sono cancellati anche tutti gli altri dati conservati nell’IPAS relativi alla persona in questione, se non vi è altro materiale segnaletico che si riferisca alla stessa persona. Se gli altri dati conservati in IPAS non possono essere cancellati, la nota riguardante l’esistenza di un profilo del DNA nell’IPAS è cancellata contemporaneamente al profilo del DNA.
 
@@ -162,32 +162,32 @@ Fedpol può, nell’ambito dell’assistenza amministrativa, trasmettere su rich
 
 <sup>5</sup> I dati della categoria «Interpol» sono cancellati dopo dieci anni.
 
-<sup>6</sup> I dati della categoria «Europol» sono cancellati conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 2004[^16] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
+<sup>6</sup> I dati della categoria «Europol» sono cancellati conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 2004[^17] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
 
-<sup>7</sup> I dati della categoria «NSIS» trasmessi come informazioni supplementari nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 2008[^17].
+<sup>7</sup> I dati della categoria «NSIS» trasmessi come informazioni supplementari nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 2008[^18].
 
 <sup>8</sup> I dati del sistema di gestione delle pratiche e degli atti che non sono in correlazione con altre categorie sono cancellati dopo tre anni.
 
-###### Art. 9a[^18] Verbalizzazione delle cancellazioni
+###### Art. 9a[^19] Verbalizzazione delle cancellazioni
 
 I verbali delle cancellazioni sono conservati per un anno a partire dal momento della cancellazione dei dati. I verbali sono accessibili esclusivamente all’incaricato per la protezione dei dati dell’Ufficio e possono essere utilizzati unicamente per sorvegliare il rispetto delle disposizioni in materia di protezione dei dati.
 
 ###### Art. 10 Archiviazione
 
-In virtù dell’articolo 21 della legge federale del 19 giugno 1992[^19] sulla protezione dei dati (LPD), la consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dalla legge federale del 26 giugno 1998[^20] sull’archiviazione.
+In virtù dell’articolo 21 della legge federale del 19 giugno 1992[^20] sulla protezione dei dati (LPD), la consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dalla legge federale del 26 giugno 1998[^21] sull’archiviazione.
 
 # Sezione 4: Protezione dei dati e sicurezza dei dati
 
 ###### Art. 11 Diritti delle persone interessate
 
-Il diritto d’accesso, il diritto alla rettifica e alla cancellazione dei dati è retto dalle disposizioni della LPD[^21]. Per i dati comunicati da Interpol è fatto salvo l’articolo 13 dell’ordinanza del 1° dicembre 1986[^22] sull’Ufficio centrale nazionale Interpol Berna. Per i dati comunicati da Europol è fatto salvo l’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 2004[^23] tra la Confederazione Svizzera e l’Ufficio europeo di polizia. Per i dati che hanno una correlazione con una segnalazione in N-SIS è fatto salvo l’articolo 49 dell’ordinanza N-SIS del 7 maggio 2008[^24]. Per le iscrizioni nel sistema di gestione delle pratiche e degli atti di fedpol di dati che rientrano nella competenza della PGF è fatto salvo l’articolo 8 LSIP.
+Il diritto d’accesso, il diritto alla rettifica e alla cancellazione dei dati è retto dalle disposizioni della LPD[^22]. Per i dati comunicati da Interpol è fatto salvo l’articolo 13 dell’ordinanza del 1° dicembre 1986[^23] sull’Ufficio centrale nazionale Interpol Berna. Per i dati comunicati da Europol è fatto salvo l’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 2004[^24] tra la Confederazione Svizzera e l’Ufficio europeo di polizia. Per i dati che hanno una correlazione con una segnalazione in N-SIS è fatto salvo l’articolo 49 dell’ordinanza N-SIS del 7 maggio 2008[^25]. Per le iscrizioni nel sistema di gestione delle pratiche e degli atti di fedpol di dati che rientrano nella competenza della PGF è fatto salvo l’articolo 8 LSIP.
 
-###### Art. 12[^25] Sicurezza dei dati
+###### Art. 12[^26] Sicurezza dei dati
 
 La sicurezza dei dati è garantita:
 
-- a. dall’ordinanza del 14 giugno 1993[^26] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^27] sui ciber-rischi.
+- a. dall’ordinanza del 14 giugno 1993[^27] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^28] sui ciber-rischi.
 
 ###### Art. 13 Verbalizzazione
 
@@ -197,7 +197,7 @@ Ogni trattamento di dati nell’IPAS è verbalizzato. I verbali devono essere co
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza IPAS del 21 novembre 2001[^28] è abrogata.
+L’ordinanza IPAS del 21 novembre 2001[^29] è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
@@ -211,7 +211,7 @@ Allegato 1
 
 ## IPAS<br>(Categorie «AFIS-DNA», «Interpol», «Europol», «NSIS», «Ricerca di persone scomparse» e «Documenti d’identità»)
 
-Sottocategoria «Dati di base» relativa alle persone fisiche
+## Sottocategoria «Dati di base» relativa alle persone fisiche
 
 - 1. Numero
 - 2. Cognome
@@ -233,7 +233,7 @@ Sottocategoria «Dati di base» relativa alle persone fisiche
 - 18. Identità o non identità con un’altra persona dallo stesso nome registrata nel sistema
 - 19. Persone che vivono nella stessa economia domestica
 
-Sottocategoria «Dati di base» relativa alle persone giuridiche
+## Sottocategoria «Dati di base» relativa alle persone giuridiche
 
 - 1. Numero
 - 2. Nome
@@ -246,7 +246,7 @@ Sottocategoria «Dati di base» relativa alle persone giuridiche
 - 9. Altri nomi e caratteristiche
 - 10. Identità o non identità con un’altra persona dallo stesso nome registrata nel sistema
 
-Sottocategoria «Dati di base» relativa agli oggetti
+## Sottocategoria «Dati di base» relativa agli oggetti
 
 - 1. Numero
 - 2. Nome dell’oggetto
@@ -257,7 +257,7 @@ Sottocategoria «Dati di base» relativa agli oggetti
 - 7. Indirizzo
 - 8. Identità o non identità con un altro oggetto dallo stesso nome registrato nel sistema
 
-Sottocategoria «Fascicoli» relativa alle persone fisiche o giuridiche e agli oggetti
+## Sottocategoria «Fascicoli» relativa alle persone fisiche o giuridiche e agli oggetti
 
 - 1. Numero
 - 2. Collaboratore che ha aperto il fascicolo
@@ -268,7 +268,7 @@ Sottocategoria «Fascicoli» relativa alle persone fisiche o giuridiche e agli o
 - 7. Data dei documenti del fascicolo
 - 8. Osservazioni
 
-Sottocategoria «Pratiche» relativa alle persone fisiche o giuridiche e agli oggetti
+## Sottocategoria «Pratiche» relativa alle persone fisiche o giuridiche e agli oggetti
 
 - 1. Numero
 - 2. Tipo (entrata/uscita, autorità emittente o destinatario)
@@ -288,18 +288,18 @@ Sottocategoria «Pratiche» relativa alle persone fisiche o giuridiche e agli og
 - 16. Numero del documento
 - 17. Testo della fase
 
-Sottocategoria «Contenuti» relativa alle persone fisiche o giuridiche e agli oggetti
+## Sottocategoria «Contenuti» relativa alle persone fisiche o giuridiche e agli oggetti
 
 - 1. Numero del controllo del processo (impronte digitali e/o DNA)
 - 2. Esistenza di un profilo di DNA in CODIS
 - 3. Tipo (informazioni sulle fotografie, le impronte digitali e i profili di DNA disponibili)
 - 4. Osservazioni (domande e risposte inerenti alla pratica)
 - 5. «Hit» (confronti effettuati, risultato)
-- 6. Misure[^29]
-- 7. Osservazioni (testo libero di 600 caratteri con antecedenti e fattispecie relativi alla persona o all’oggetto)[^30]
+- 6. Misure[^30]
+- 7. Osservazioni (testo libero di 600 caratteri con antecedenti e fattispecie relativi alla persona o all’oggetto)[^31]
 - 8. Ulteriori osservazioni
 
-Sistema di gestione delle pratiche e degli atti di fedpol
+## Sistema di gestione delle pratiche e degli atti di fedpol
 
 - 1. Operazione (nome, descrizione dell’operazione; data e nome d’utente)
 - 2. Fascicolo (numero, genere, categoria e descrizione del fascicolo; data d’esecuzione, osservazioni e nome d’utente)
@@ -429,28 +429,29 @@ GPA Sistema di gestione delle pratiche e degli atti di fedpol
 [^3]: Nuovo testo giusta l’all. l n. II 5 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
 [^4]: RS 142.20
 [^5]: RS 141.0
-[^6]: Introdotta dall’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^7]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^7]: Introdotta dall’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 [^8]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^9]: RS 363
-[^10]: RS 361.3
-[^11]: Introdotto dall’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^12]: RS 361.3
-[^13]: RS 363.1
-[^14]: Nuovo testo giusta l’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^15]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^16]: RS 0.362.2
-[^17]: [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^18]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^19]: RS 235.1
-[^20]: RS 152.1
-[^21]: RS 235.1
-[^22]: [RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6. RU 2013 2201 art. 18]. Vedi ora l’art. 16 dell’O Interpol del 21 giu. 2013 (RS 366.1).
-[^23]: RS 0.362.2
-[^24]: [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^25]: Nuovo testo giusta l’all. n. 19 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^26]: RS 235.11
-[^27]: RS 120.73
-[^28]: [RU 2002 111, 2004 4813 all. n.10, 2006 945]
-[^29]: I campi di dati di cui ai n. 1–6 sono utilizzati solo per la categoria «AFIS-DNA».
-[^30]: Il campo di dati di cui al n. 7 è utilizzato solo per le categorie «Interpol», «Ricerca di persone scomparse» e «Documenti d’identità».
+[^9]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^10]: RS 363
+[^11]: RS 361.3
+[^12]: Introdotto dall’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^13]: RS 361.3
+[^14]: RS 363.1
+[^15]: Nuovo testo giusta l’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^16]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^17]: RS 0.362.2
+[^18]: [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^19]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^20]: RS 235.1
+[^21]: RS 152.1
+[^22]: RS 235.1
+[^23]: [RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6. RU 2013 2201 art. 18]. Vedi ora l’art. 16 dell’O Interpol del 21 giu. 2013 (RS 366.1).
+[^24]: RS 0.362.2
+[^25]: [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^26]: Nuovo testo giusta l’all. n. 19 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^27]: RS 235.11
+[^28]: RS 120.73
+[^29]: [RU 2002 111, 2004 4813 all. n.10, 2006 945]
+[^30]: I campi di dati di cui ai n. 1–6 sono utilizzati solo per la categoria «AFIS-DNA».
+[^31]: Il campo di dati di cui al n. 7 è utilizzato solo per le categorie «Interpol», «Ricerca di persone scomparse» e «Documenti d’identità».
