@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.227"
 title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF"
 lang: "de"
-version: "2019-09-07"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/1646/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/2000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18558"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF
 
-vom 30.08.2010 (Stand 07.09.2019)
+vom 30.08.2010 (Stand 01.01.2022)
 
 # 1. Allgemeines
 
@@ -23,9 +23,9 @@ vom 30.08.2010 (Stand 07.09.2019)
 
 ###### § 2 Umfang und Dauer der Ausbildung
 
-<sup>1</sup> Die Ausbildung umfasst 5 400 Lernstunden während sechs Semestern.
+<sup>1</sup> Die Ausbildung umfasst 5'400 Lernstunden während sechs bis acht Semestern. \*
 
-<sup>2</sup> Für Personen, die über ein eidgenössisches Fähigkeitszeugnis als Fachfrau/Fachmann Gesundheit oder einen gleichwertigen Abschluss verfügen, kann sie auf vier Semester mit 3 600 Lernstunden verkürzt werden. \*
+<sup>2</sup> Für Personen, die über ein eidgenössisches Fähigkeitszeugnis als Fachfrau/Fachmann Gesundheit oder einen gleichwertigen Abschluss verfügen, kann sie auf vier Semester mit 3'600 Lernstunden verkürzt werden. \*
 
 <sup>3</sup> Andere Vorleistungen können individuell angerechnet werden. \*
 
@@ -33,7 +33,7 @@ vom 30.08.2010 (Stand 07.09.2019)
 
 ###### § 3 \* Organisation \*
 
-<sup>1</sup> Die Ausbildung beginnt jeweils im September und verläuft in Blockkursen während drei beziehungsweise sechs Monaten. \*
+<sup>1</sup> Die regulären Bildungsgänge beginnen im September, die berufsbegleitenden im Januar. Sie verlaufen in Blockkursen. \*
 
 <sup>2</sup> Der Betrieb läuft ganzjährig, mit Ausnahme der unterrichtsfreien Kalenderwochen 1, 11, 37 und 52. \*
 
@@ -49,26 +49,26 @@ vom 30.08.2010 (Stand 07.09.2019)
 
 <sup>1</sup> Die Aufnahme wird von folgenden Voraussetzungen abhängig gemacht:
 
-- 1. \* erfolgreicher Abschluss einer Ausbildung auf Sekundarstufe II, mindestens auf Stufe Eidgenössisches Fähigkeitszeugnis;
-- 2. bestandene Eignungsabklärung;
-- 3. \* Vertrag mit einem vom BfGS anerkannten Praktikumsbetrieb;
-- 4. ausreichende physische und psychische Gesundheit.
+- 1. \* erfolgreicher Abschluss einer Ausbildung auf Sekundarstufe II, mindestens auf Stufe Eidgenössisches Fähigkeitszeugnis
+- 2. bestandene Eignungsabklärung
+- 3. \* Vertrag mit einem vom BfGS anerkannten Praktikumsbetrieb
+- 4. ausreichende physische und psychische Gesundheit
 
 ###### § 7 Zulassung zur verkürzten Ausbildung
 
 <sup>1</sup> Die Aufnahme in den verkürzten Ausbildungsgang wird zusätzlich von folgenden Voraussetzungen abhängig gemacht:
 
-- 1. \* Besitz eines eidgenössischen Fähigkeitszeugnisses als Fachfrau/Fachmann Gesundheit;
-- 2. \* Notendurchschnitt von mindestens 5.0 im Zeugnis des vierten Semesters der beruflichen Grundbildung;
-- 3. Empfehlung der Berufsfachschule und des Lehrbetriebes oder mindestens zweijährige Berufserfahrung.
+- 1. \* Besitz eines eidgenössischen Fähigkeitszeugnisses als Fachfrau/Fachmann Gesundheit
+- 2. \* Notendurchschnitt von mindestens 5.0 im Zeugnis des vierten Semesters der beruflichen Grundbildung
+- 3. Empfehlung der Berufsfachschule und des Lehrbetriebes oder mindestens zweijährige Berufserfahrung
 
 ###### § 8 Eignungsabklärung
 
 <sup>1</sup> Die Eignungsabklärung umfasst Gespräche sowie schriftliche und mündliche Prüfungen in folgenden Bereichen:
 
-- 1. Selbstkompetenz mit den Erfassungsbereichen psychische und physische Belastbarkeit, Eigenständigkeit/Reife, Berufswahl;
-- 2. Sozialkompetenz mit den Erfassungsbereichen Beziehungsfähigkeit, Teamfähigkeit und Kommunikationsfähigkeit;
-- 3. Sachkompetenz mit den Erfassungsbereichen intellektuelle Leistungsfähigkeit, Fähigkeit zu methodischem und vernetztem Denken, Arbeitsverhalten und praktische Fähigkeiten.
+- 1. Selbstkompetenz mit den Erfassungsbereichen psychische und physische Belastbarkeit, Eigenständigkeit/Reife, Berufswahl
+- 2. Sozialkompetenz mit den Erfassungsbereichen Beziehungsfähigkeit, Teamfähigkeit und Kommunikationsfähigkeit
+- 3. Sachkompetenz mit den Erfassungsbereichen intellektuelle Leistungsfähigkeit, Fähigkeit zu methodischem und vernetztem Denken, Arbeitsverhalten und praktische Fähigkeiten
 
 <sup>2</sup> Zur Beurteilung können neben dem Bewerbungsdossier weitere Unterlagen und Referenzauskünfte beigezogen werden.
 
@@ -84,11 +84,11 @@ vom 30.08.2010 (Stand 07.09.2019)
 
 ###### § 11 Kompetenznachweise
 
-<sup>1</sup> Kompetenznachweise werden erbracht durch
+<sup>1</sup> Kompetenznachweise werden erbracht durch:
 
-- 1. Praktikumsqualifikation;
-- 2. praxisorientierte Projektarbeit;
-- 3. sechs Leistungsprüfungen in allen Kompetenzfeldern.
+- 1. Praktikumsqualifikation
+- 2. praxisorientierte Projektarbeit
+- 3. sechs Leistungsprüfungen in allen Kompetenzfeldern
 
 <sup>2</sup> In der verkürzten Ausbildung sind sechs Leistungsprüfungen im ersten Ausbildungsjahr abzulegen. \*
 
@@ -108,12 +108,12 @@ vom 30.08.2010 (Stand 07.09.2019)
 
 <sup>1</sup> Als Raster für die Beurteilung gilt:
 
-- 1. A: hervorragend;
-- 2. B: sehr gut;
-- 3. C: gut;
-- 4. D: befriedigend;
-- 5. E: ausreichend;
-- 6. F: nicht bestanden.
+- 1. A: hervorragend
+- 2. B: sehr gut
+- 3. C: gut
+- 4. D: befriedigend
+- 5. E: ausreichend
+- 6. F: nicht bestanden
 
 ###### § 16 Unredlichkeit bei der Prüfung
 
@@ -143,9 +143,7 @@ vom 30.08.2010 (Stand 07.09.2019)
 
 <sup>2</sup> Das Qualifikationsverfahren richtet sich nach den Vorgaben des massgeblichen Rahmenlehrplans. \*
 
-###### § 21 Zulassung
-
-###### § 22 Umfang des Qualifikationsverfahrens
+###### § 21–22 …
 
 ###### § 23 Beurteilung
 
@@ -163,15 +161,11 @@ vom 30.08.2010 (Stand 07.09.2019)
 
 ###### § 26 \* Diplom
 
-<sup>1</sup> Wer alle Prüfungsteile bestanden und nicht mehr als 10 % der Ausbildungszeit versäumt hat, erhält ein von der zuständigen Regierungsrätin oder dem zuständigen Regierungsrat und vom BfGS unterzeichnetes Diplom als „dipl. Pflegefachfrau/dipl. Pflegefachmann HF“. \*
+<sup>1</sup> Wer alle Prüfungsteile bestanden und nicht mehr als 10 % der Ausbildungszeit versäumt hat, erhält ein von der zuständigen Regierungsrätin oder dem zuständigen Regierungsrat und vom BfGS unterzeichnetes Diplom als «dipl. Pflegefachfrau»/«dipl. Pflegefachmann HF». \*
 
-# 5. Schlussbestimmungen
+# 5. …
 
-###### § 27 \* …
-
-###### § 28 ...[^1]
-
-###### § 29 \* …
+###### § 27–29 \* …
 
 ABl. 36/2010
 
@@ -181,12 +175,14 @@ ABl. 36/2010
 |---|---|---|---|---|
 | Erlass | 30.08.2010 | 11.09.2011 | Erstfassung | ABl. 36/2010 |
 | § 1 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
+| § 2 Abs. 1 | 16.07.2021 | 01.01.2022 | geändert | 4/2022 |
 | § 2 Abs. 2 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 2 Abs. 2 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
 | § 2 Abs. 3 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
 | § 3 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 3 | 08.12.2017 | 01.01.2018 | Titel geändert | 50/2017 |
 | § 3 Abs. 1 | 08.12.2017 | 01.01.2018 | geändert | 50/2017 |
+| § 3 Abs. 1 | 16.07.2021 | 01.01.2022 | geändert | 4/2022 |
 | § 3 Abs. 2 | 08.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
 | § 4 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
 | § 4 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
@@ -215,5 +211,3 @@ ABl. 36/2010
 | § 26 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
 | § 27 | 04.07.2012 | 01.08.2012 | aufgehoben | 28/2012 |
 | § 29 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-
-[^1]: Aufhebung bisherigen Rechtes, ABl. 2010, Seite 2147.
