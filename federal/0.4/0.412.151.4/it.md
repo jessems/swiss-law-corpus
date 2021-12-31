@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accordo del 30 ottobre 2014 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sul riconoscimento reciproco di attestati di capacità e certificati di formazione pratica della formazione professionale di base (con all.)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduzione
 
 Accordo<br>tra il Consiglio federale svizzero e il Governo <br>del Principato del Liechtenstein sul riconoscimento reciproco <br>di attestati di capacità e certificati di formazione pratica <br>della formazione professionale di base
 
-Concluso il 30 ottobre 2014
+Concluso il 30 ottobre 2014<br>Entrato in vigore mediante scambio di note il 1° gennaio 2015
 
-Entrato in vigore mediante scambio di note il 1° gennaio 2015
-
-(Stato 1° gennaio 2021)
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero
 
@@ -403,6 +401,13 @@ Allegato
 | 88601 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Sviluppo di applicazioni |
 | 88602 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Informatica aziendale |
 | 88603 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Tecnica dei sistemi |
+| 88611 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC |  |
+| 88612 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC | Gestione di infrastrutture |
+| 88613 | Informatico AFC / Informatico AC | Informatica AFC / Informatica AC | Sviluppo di applicazioni |
+| 88607 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC |  |
+| 88608 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC | Progettazione |
+| 88609 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC | Domotica |
+| 88610 | Informatico degli edifici AFC / <br>Informatico degli edifici AC | Informatica degli edifici AFC / <br>Informatica degli edifici AC | Comunicazione e multimedia |
 | 47704 | Installatore di impianti <br>sanitari AFC/Installatore <br>di impianti sanitari AC | Installatrice di impianti <br>sanitari AFC/Installatrice <br>di impianti sanitari AC |  |
 | 47706 | Installatore di impianti sanitari AFC / Installatore di impianti sanitari AC | Installatrice di impianti sanitari AFC / Installatrice di impianti sanitari AC |  |
 | 47604 | Installatore di riscaldamenti AFC/<br>Installatore di riscaldamenti AC | Installatrice di riscaldamenti AFC/<br>Installatrice di riscaldamenti AC |  |
@@ -479,6 +484,10 @@ Allegato
 | 94305 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Assistenza agli anziani |
 | 94306 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Assistenza all’infanzia |
 | 94307 | Operatore socioassistenziale AFC/<br>Operatore socioassistenziale AC | Operatrice socioassistenziale AFC/<br>Operatrice socioassistenziale AC | Formazione generica |
+| 94308 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC |  |
+| 94309 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale infanzia |
+| 94310 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale persone con disabilità |
+| 94311 | Operatore socioassistenziale AFC / Operatore socioassistenziale AC | Operatrice socioassistenziale AFC / Operatrice socioassistenziale AC | Indirizzo professionale persone anziane |
 | 86911 | Operatore sociosanitario AFC/<br>Operatore sociosanitario AC | Operatrice sociosanitaria AFC/<br>Operatrice sociosanitaria AC |  |
 | 86914 | Operatore sociosanitario AFC/ Operatore sociosanitario AC | Operatrice sociosanitaria AFC/ Operatrice sociosanitaria AC |  |
 | 17011 | Orticoltore AFC (campo professionale agricoltura)/ Orticoltore AC (campo professionale agricoltura) | Orticoltrice AFC (campo professionale agricoltura)/ Orticoltrice AC (campo professionale agricoltura) |  |
@@ -495,6 +504,7 @@ Allegato
 | 53002 | Pittore AFC/ Pittore AC | Pittrice AFC/ Pittrice AC |  |
 | 82116 | Podologo AFC/Podologo AC | Podologa AFC/Podologo AC |  |
 | 82117 | Podologo AFC/ Podologo AC | Podologa AFC/ Podologo AC |  |
+| 82118 | Podologo AFC / Podologo AC | Podologa AFC / Podologa AC |  |
 | 51908 | Policostruttore AFC/<br>Policostruttore AC | Policostruttrice AFC/<br>Policostruttrice AC | Impermeabilizzazione |
 | 51909 | Policostruttore AFC/<br>Policostruttore AC | Policostruttrice AFC/<br>Policostruttrice AC | Copertura di tetti |
 | 51910 | Policostruttore AFC/<br>Policostruttore AC | Policostruttrice AFC/<br>Policostruttrice AC | Costruzione di facciate |
