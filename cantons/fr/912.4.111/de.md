@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung ILFD über die Reben und den Wein"
 lang: "de"
-version: "2020-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.111/versions/6480/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.111/versions/7446/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Verordnung ILFD über die Reben und den Wein
 
-vom 01.10.2009 (Fassung in Kraft getreten am 01.04.2020)
+vom 01.10.2009 (Fassung in Kraft getreten am 01.01.2022)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft (LwG) und die eidgenössische Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung);
 
-gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG) und die Verordnung des EDI vom 23. November 2005 über alkoholische Getränke;
+gestützt auf das Bundesgesetz vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände (LMG) und die Verordnung des EDI vom 16. Dezember 2016 über Getränke;
 
 gestützt auf das Landwirtschaftsgesetz vom 3. Oktober 2006 (LandwG);
 
-gestützt auf das Ausführungsgesetz vom 9. Mai 1995 zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände;
+gestützt auf das Gesetz über die Lebensmittelsicherheit vom 13. Juni 2007 (LMSG);
 
 gestützt auf das Landwirtschaftsreglement vom 27. März 2007 (LandwR);
 
@@ -74,7 +74,7 @@ beschliesst:
 
 ###### Art. 6 Rebbaukataster – Gültigkeitserklärung der Daten
 
-<sup>1</sup> Die erforderlichen Daten werden im Rebbaukataster erst eingetragen oder erfasst, nachdem sie vom Amt für Landwirtschaft (das Amt) für gültig erklärt worden sind.
+<sup>1</sup> Die erforderlichen Daten werden im Rebbaukataster erst eingetragen oder erfasst, nachdem sie von Grangeneuve für gültig erklärt worden sind.
 
 ###### Art. 7 Rebbaukataster – Öffentlichkeit
 
@@ -82,7 +82,7 @@ beschliesst:
 
 ###### Art. 8 Pflichten der Eigentümerinnen und Eigentümer und der Bewirtschafterinnen und Bewirtschafter
 
-<sup>1</sup> Die Eigentümerinnen und Eigentümer oder Bewirtschafterinnen und Bewirtschafter der Rebgrundstücke müssen dem Amt laufend, spätestens jedoch bis zum 30. Juni jedes Jahres, jede Änderung von Angaben nach Artikel 5 melden.
+<sup>1</sup> Die Eigentümerinnen und Eigentümer oder Bewirtschafterinnen und Bewirtschafter der Rebgrundstücke müssen Grangeneuve laufend, spätestens jedoch bis zum 30. Juni jedes Jahres, jede Änderung von Angaben nach Artikel 5 melden.
 
 ###### Art. 9 Pflanzungen
 
@@ -96,9 +96,9 @@ beschliesst:
 
 ###### Art. 10 Erneuerung von Rebflächen
 
-<sup>1</sup> Jede Erneuerung von Rebflächen im Sinne von Artikel 3 der Weinverordnung des Bundes innerhalb der Rebbauzone muss dem Amt gemeldet werden, damit sie im Rebbaukataster eingetragen werden kann.
+<sup>1</sup> Jede Erneuerung von Rebflächen im Sinne von Artikel 3 der Weinverordnung des Bundes innerhalb der Rebbauzone muss Grangeneuve gemeldet werden, damit sie im Rebbaukataster eingetragen werden kann.
 
-<sup>2</sup> Das Amt erstellt die entsprechenden Musterformulare, die die für die Registrierung im Rebbaukataster wesentlichen Daten enthalten.
+<sup>2</sup> Grangeneuve erstellt die entsprechenden Musterformulare, welche die für die Registrierung im Rebbaukataster wesentlichen Daten enthalten.
 
 ###### Art. 11 Anbaumethoden
 
@@ -110,7 +110,7 @@ beschliesst:
 - b) innert nützlicher Frist geeignete Behandlungen zur Schädlingsbekämpfung vorzunehmen;
 - c) die notwendigen Massnahmen zu treffen, um schädliche Pflanzen sowie Pflanzen, die eine gesundheitliche Gefahr für benachbarte Parzellen darstellen, zu vernichten.
 
-<sup>3</sup> Werden diese Anforderungen nicht erfüllt, so kann das Amt anordnen, dass die nötigen Arbeiten auf Kosten der betreffenden Personen von Dritten ausgeführt werden.
+<sup>3</sup> Werden diese Anforderungen nicht erfüllt, so kann Grangeneuve anordnen, dass die nötigen Arbeiten auf Kosten der betreffenden Personen von Dritten ausgeführt werden.
 
 ###### Art. 12 Rebsortenwahl
 
@@ -151,10 +151,10 @@ beschliesst:
 
 <sup>2</sup> Für den Rebberg Vully gelten folgende natürliche Mindestzuckergehalte:
 
-- a) Chasselas: 64° Oechsle
-- b) Übrige weisse Trauben: 70° Oechsle
-- c) Pinot noir: 75° Oechsle
-- d) Übrige rote Trauben: 70° Oechsle
+- a) Chasselas:
+- b) Übrige weisse Trauben:
+- c) Pinot noir:
+- d) Übrige rote Trauben:
 
 ###### Art. 18 Kontrollierte Ursprungsbezeichnung (KUB/AOC) – Weinbereitung
 
@@ -232,7 +232,7 @@ beschliesst:
 
 ###### Art. 27 Qualitative und quantitative Weinlesekontrolle – Traubenpass
 
-<sup>1</sup> Vor jeder Weinlese stellt das Amt, gestützt auf die Daten im Rebbaukataster, der Bewirtschafterin oder dem Bewirtschafter eine Bescheinigung aus, welche die Traubenhöchstmengen festlegt, die für die Produktion von Wein verwendet werden dürfen (Art. 24b der Weinverordnung des Bundes).
+<sup>1</sup> Vor jeder Weinlese stellt Grangeneuve, gestützt auf die Daten im Rebbaukataster, der Bewirtschafterin oder dem Bewirtschafter eine Bescheinigung aus, welche die Traubenhöchstmengen festlegt, die für die Produktion von Wein verwendet werden dürfen (Art. 24b der Weinverordnung des Bundes).
 
 <sup>2</sup> Der Traubenpass muss der Einkellerin oder dem Einkellerer für jeden Traubenposten vorgelegt werden.
 
@@ -242,21 +242,21 @@ beschliesst:
 
 ###### Art. 29 Qualitative und quantitative Weinlesekontrolle – Pflichten der Einkellerin oder des Einkellerers
 
-<sup>1</sup> Für die einzelnen Traubenposten muss die Einkellerin oder der Einkellerer in dem vom Amt zur Verfügung gestellten Informatiktool die Daten nach Artikel 29 der Weinverordnung des Bundes erfassen.
+<sup>1</sup> Für die einzelnen Traubenposten muss die Einkellerin oder der Einkellerer in dem von Grangeneuve zur Verfügung gestellten Informatiktool die Daten nach Artikel 29 der Weinverordnung des Bundes erfassen.
 
-<sup>2</sup> Die erfassten Daten müssen dem Amt bis spätestens 30. November des Weinjahrgangs übermittelt werden. Für Weine aus Spätlese endet die Frist am 31. Dezember.
+<sup>2</sup> Die erfassten Daten müssen Grangeneuve bis spätestens 30. November des Weinjahrgangs übermittelt werden. Für Weine aus Spätlese endet die Frist am 31. Dezember.
 
 ###### Art. 29a Qualitative und quantitative Weinlesekontrolle – Überwachung der Eigenkontrolle
 
-<sup>1</sup> Das Amt wird mit der Überwachung der Eigenkontrolle der Einkellerin oder des Einkellerers auf der Grundlage einer Risikoanalyse beauftragt.
+<sup>1</sup> Grangeneuve wird mit der Überwachung der Eigenkontrolle der Einkellerin oder des Einkellerers auf der Grundlage einer Risikoanalyse beauftragt.
 
 <sup>2</sup> Es verfügt dazu über Weinbaukommissärinnen und Weinbaukommissäre und kann für spezielle Kontrollen die Unterstützung des Amts für Lebensmittelsicherheit und Veterinärwesen anfordern.
 
-<sup>3</sup> Das Amt erstellt für jede Einkellerin und jeden Einkellerer, die Traubengut entsprechend den vom Amt ausgestellten Traubenpässen einkellern, ein Kellerblatt.
+<sup>3</sup> Grangeneuve erstellt für jede Einkellerin und jeden Einkellerer, die Traubengut entsprechend den vom Grangeneuve ausgestellten Traubenpässen einkellern, ein Kellerblatt.
 
 ###### Art. 29b Qualitative und quantitative Weinlesekontrolle – Ergebnisse der Kontrolle und Statistiken
 
-<sup>1</sup> Das Amt ist zuständig für die Meldung der Ergebnisse der Weinlesekontrolle und der Statistiken nach Artikel 30b der Weinverordnung des Bundes.
+<sup>1</sup> Grangeneuve ist zuständig für die Meldung der Ergebnisse der Weinlesekontrolle und der Statistiken nach Artikel 30b der Weinverordnung des Bundes.
 
 ###### Art. 30 Weinhandelskontrolle
 
@@ -274,7 +274,7 @@ beschliesst:
 
 ###### Art. 32 Degustation – Regelmässigkeit
 
-<sup>1</sup> Das Amt sorgt dafür, dass die Produktion jedes Kellers im Durchschnitt alle drei Jahre einer Degustation unterzogen wird.
+<sup>1</sup> Grangeneuve sorgt dafür, dass die Produktion jedes Kellers im Durchschnitt alle drei Jahre einer Degustation unterzogen wird.
 
 ###### Art. 33 Finanzierung
 
@@ -286,7 +286,7 @@ beschliesst:
 
 ###### Art. 35 Nachführung des Rebbaukatasters
 
-<sup>1</sup> Die Nachführung des Rebbaukatasters durch das Amt erfolgt bis spätestens Ende 2015.
+<sup>1</sup> Die Nachführung des Rebbaukatasters ist am 31. Dezember 2015 erfolgt.
 
 <sup>2</sup> Rebflächen ausserhalb der Rebbauzone, denen keine Bewilligung erteilt werden kann, müssen beseitigt werden.
 
@@ -553,12 +553,32 @@ Zweigelt
 | 27.03.2020 | Art. A2-4 | eingefügt | 01.04.2020 | 2020_036 |
 | 27.03.2020 | Anhang 1 | aufgehoben | 01.04.2020 | 2020_036 |
 | 27.03.2020 | Anhang 2 | aufgehoben | 01.04.2020 | 2020_036 |
+| 26.11.2021 | Ingress | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 6 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 8 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 10 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 10 Abs. 2 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 11 Abs. 3 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 27 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29 Abs. 2 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29a Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29a Abs. 3 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29b Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 32 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 35 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 01.10.2009 | 01.10.2009 | 2009_113 |
+| Ingress | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 6 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 8 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 10 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 10 Abs. 2 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 11 Abs. 3 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 12 Abs. 1 | geändert | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. 13 | geändert | 11.03.2010 | 01.10.2009 | 2010_040 |
 | Art. 14 | geändert | 01.07.2015 | 01.07.2015 | 2015_071 |
@@ -574,12 +594,20 @@ Zweigelt
 | Art. 25a | eingefügt | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Art. 25b | eingefügt | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Art. 27 | geändert | 25.04.2018 | 01.07.2018 | 2018_028 |
+| Art. 27 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 28 | geändert | 25.04.2018 | 01.07.2018 | 2018_028 |
 | Art. 29 | geändert | 25.04.2018 | 01.07.2015 | 2018_028 |
+| Art. 29 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 29 Abs. 2 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 29a | eingefügt | 25.04.2018 | 01.07.2018 | 2018_028 |
+| Art. 29a Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 29a Abs. 3 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 29b | eingefügt | 25.04.2018 | 01.07.2018 | 2018_028 |
+| Art. 29b Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 32 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 33 | geändert | 25.04.2018 | 01.07.2018 | 2018_028 |
 | Art. 34 | aufgehoben | 25.04.2018 | 01.07.2018 | 2018_028 |
+| Art. 35 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 35a | eingefügt | 11.03.2010 | 01.10.2009 | 2010_040 |
 | Art. 35b | eingefügt | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Abschnitt A1 | eingefügt | 27.03.2020 | 01.04.2020 | 2020_036 |

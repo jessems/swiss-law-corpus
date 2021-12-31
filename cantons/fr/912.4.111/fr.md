@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung ILFD über die Reben und den Wein"
 lang: "fr"
-version: "2020-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.111/versions/6480/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.111/versions/7446/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Ordonnance DIAF sur la vigne et le vin
 
-du 01.10.2009 (version entrée en vigueur le 01.04.2020)
+du 01.10.2009 (version entrée en vigueur le 01.01.2022)
 
 La Direction des institutions, de l'agriculture et des forêts
 
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr) et l'ordonnance fédérale du 14 novembre 2007 sur la viticulture et l'importation de vin (ordonnance sur le vin);
 
-Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (LDAl) et l'ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques;
+Vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (LDAl) et l'ordonnance du DFI du 16 décembre 2016 sur les boissons;
 
 Vu la loi du 3 octobre 2006 sur l'agriculture (LAgri);
 
-Vu la loi du 9 mai 1995 d'application de la loi fédérale sur les denrées alimentaires et les objets usuels;
+Vu la loi du 13 juin 2007 sur la sécurité alimentaire (LSAl);
 
 Vu le règlement du 27 mars 2007 sur l'agriculture (RAgri);
 
@@ -74,7 +74,7 @@ Adopte ce qui suit:
 
 ###### Art. 6 Cadastre viticole – Validation des données
 
-<sup>1</sup> Les inscriptions ou les enregistrements des données requises ne sont portés au cadastre viticole qu'après leur validation par le Service de l'agriculture (ci-après: le Service).
+<sup>1</sup> Les inscriptions ou les enregistrements des données requises ne sont portés au cadastre viticole qu'après leur validation par Grangeneuve.
 
 ###### Art. 7 Cadastre viticole – Publicité
 
@@ -82,7 +82,7 @@ Adopte ce qui suit:
 
 ###### Art. 8 Obligations des propriétaires et des exploitants
 
-<sup>1</sup> Les propriétaires ou les exploitants des biens-fonds viticoles doivent annoncer au Service au fur et à mesure, mais au plus tard le 30 juin de chaque année, toutes les modifications qui se rapportent aux mentions figurant à l'article 5.
+<sup>1</sup> Les propriétaires ou les exploitants des biens-fonds viticoles doivent annoncer à Grangeneuve au fur et à mesure, mais au plus tard le 30 juin de chaque année, toutes les modifications qui se rapportent aux mentions figurant à l'article 5.
 
 ###### Art. 9 Plantation
 
@@ -96,9 +96,9 @@ Adopte ce qui suit:
 
 ###### Art. 10 Reconstitution
 
-<sup>1</sup> Toute reconstitution de surfaces viticoles, au sens de l'article 3 de l'ordonnance fédérale sur le vin, doit être obligatoirement notifiée au Service en vue de son enregistrement au cadastre viticole.
+<sup>1</sup> Toute reconstitution de surfaces viticoles, au sens de l'article 3 de l'ordonnance fédérale sur le vin, doit être obligatoirement notifiée à Grangeneuve en vue de son enregistrement au cadastre viticole.
 
-<sup>2</sup> Le Service établit à cet égard les formules types qui comprennent les données essentielles pour l'enregistrement au cadastre viticole.
+<sup>2</sup> Grangeneuve établit à cet égard les formules types qui comprennent les données essentielles pour l'enregistrement au cadastre viticole.
 
 ###### Art. 11 Méthode de plantation et de culture de la vigne
 
@@ -110,7 +110,7 @@ Adopte ce qui suit:
 - b) de procéder en temps utile à des traitements appropriés contre les parasites;
 - c) de prendre les mesures nécessaires pour détruire les végétaux nuisibles qui constituent un danger sanitaire pour les parcelles voisines.
 
-<sup>3</sup> En cas de carence, le Service peut ordonner que les travaux nécessaires soient exécutés par des tiers à charge des personnes concernées.
+<sup>3</sup> En cas de carence, Grangeneuve peut ordonner que les travaux nécessaires soient exécutés par des tiers à charge des personnes concernées.
 
 ###### Art. 12 Encépagement
 
@@ -151,10 +151,10 @@ Adopte ce qui suit:
 
 <sup>2</sup> Pour le vignoble du Vully, les teneurs naturelles minimales en sucre sont les suivantes:
 
-- a) Chasselas: 64° Oechslé
-- b) Autres blancs: 70° Oechslé
-- c) Pinot noir: 75° Oechslé
-- d) Autres rouges: 70° Oechslé
+- a) Chasselas:
+- b) Autres blancs:
+- c) Pinot noir:
+- d) Autres rouges:
 
 ###### Art. 18 Appellation d'origine contrôlée (AOC) – Vinification
 
@@ -232,7 +232,7 @@ Adopte ce qui suit:
 
 ###### Art. 27 Contrôle qualitatif et quantitatif de la vendange – Acquit
 
-<sup>1</sup> Avant le début de chaque vendange, sur la base des données du cadastre viticole, le Service délivre à l'exploitant un certificat fixant la quantité maximale de raisin pouvant être utilisée pour la production de vin (art. 24b de l'ordonnance fédérale sur le vin).
+<sup>1</sup> Avant le début de chaque vendange, sur la base des données du cadastre viticole, Grangeneuve délivre à l'exploitant un certificat fixant la quantité maximale de raisin pouvant être utilisée pour la production de vin (art. 24b de l'ordonnance fédérale sur le vin).
 
 <sup>2</sup> Lors de chaque apport de vendange, l'acquit doit être présenté à l'encaveur
 
@@ -242,21 +242,21 @@ Adopte ce qui suit:
 
 ###### Art. 29 Contrôle qualitatif et quantitatif de la vendange – Obligations de l'encaveur
 
-<sup>1</sup> Pour chaque lot de vendange, l'encaveur doit saisir les données prévues à l'article 29 de l'ordonnance fédérale sur le vin, au moyen de l'outil informatique mis à sa disposition par le Service.
+<sup>1</sup> Pour chaque lot de vendange, l'encaveur doit saisir les données prévues à l'article 29 de l'ordonnance fédérale sur le vin, au moyen de l'outil informatique mis à sa disposition par Grangeneuve.
 
-<sup>2</sup> Les données saisies doivent être transmises au Service au plus tard le 30 novembre de l'année du millésime, sauf pour les vendanges tardives pour lesquelles le délai est reporté au 31 décembre.
+<sup>2</sup> Les données saisies doivent être transmises à Grangeneuve au plus tard le 30 novembre de l'année du millésime, sauf pour les vendanges tardives pour lesquelles le délai est reporté au 31 décembre.
 
 ###### Art. 29a Contrôle qualitatif et quantitatif de la vendange – Surveillance de l'autocontrôle
 
-<sup>1</sup> Le Service est chargé de la surveillance de l'autocontrôle de l'encaveur sur la base d'une analyse des risques.
+<sup>1</sup> Grangeneuve est chargé de la surveillance de l'autocontrôle de l'encaveur sur la base d'une analyse des risques.
 
 <sup>2</sup> A cet effet, il dispose des commissaires viticoles et peut requérir l'appui du Service de la sécurité alimentaire et des affaires vétérinaires pour assurer l'exécution de contrôles spécialisés.
 
-<sup>3</sup> Le Service établit une fiche de cave pour chaque encaveur qui a encavé des raisins au titre des acquits délivrés par le Service.
+<sup>3</sup> Grangeneuve établit une fiche de cave pour chaque encaveur qui a encavé des raisins au titre des acquits délivrés par Grangeneuve.
 
 ###### Art. 29b Contrôle qualitatif et quantitatif de la vendange – Résultats du contrôle et statistiques
 
-<sup>1</sup> Le Service est responsable de la communication des résultats du contrôle de la vendange et des statistiques prévus à l'article 30b de l'ordonnance fédérale sur le vin.
+<sup>1</sup> Grangeneuve est responsable de la communication des résultats du contrôle de la vendange et des statistiques prévus à l'article 30b de l'ordonnance fédérale sur le vin.
 
 ###### Art. 30 Contrôle du commerce des vins
 
@@ -274,7 +274,7 @@ Adopte ce qui suit:
 
 ###### Art. 32 Dégustation – Périodicité
 
-<sup>1</sup> Le Service veille à ce que la production de chaque cave fasse l'objet d'une dégustation officielle en moyenne tous les trois ans.
+<sup>1</sup> Grangeneuve veille à ce que la production de chaque cave fasse l'objet d'une dégustation officielle en moyenne tous les trois ans.
 
 ###### Art. 33 Financement
 
@@ -286,7 +286,7 @@ Adopte ce qui suit:
 
 ###### Art. 35 Mise à jour du cadastre viticole
 
-<sup>1</sup> Le Service procède à la mise à jour du cadastre viticole au plus tard jusqu'à la fin de l'année 2015.
+<sup>1</sup> Le cadastre viticole a été mis à jour le 31 décembre 2015.
 
 <sup>2</sup> Les surfaces de vigne situées hors de la zone vinicole qui ne peuvent être mises au bénéfice d'une autorisation doivent être arrachées.
 
@@ -509,7 +509,7 @@ Zweigelt
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
 - [Annexe 1: Liste des cépages autorisés (art. 12 et 14)](#)
-- [Annexe 2: Procédés de vinification admis pour les vins d’appellation d’origine contrôlée (art. 18)](#)
+- [Annexe 2: Procédés de vinification admis pour les vins d&amp;#39;appellation d&amp;#39;origine contrôlée (art. 18)](#)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -553,12 +553,32 @@ Zweigelt
 | 27.03.2020 | Art. A2-4 | introduit | 01.04.2020 | 2020_036 |
 | 27.03.2020 | Annexe 1 | abrogé | 01.04.2020 | 2020_036 |
 | 27.03.2020 | Annexe 2 | abrogé | 01.04.2020 | 2020_036 |
+| 26.11.2021 | Préambule | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 6 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 8 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 10 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 10 al. 2 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 11 al. 3 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 27 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29 al. 2 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29a al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29a al. 3 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 29b al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 32 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 35 al. 1 | modifié | 01.01.2022 | 2021_161 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 01.10.2009 | 01.10.2009 | 2009_113 |
+| Préambule | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 6 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 8 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 10 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 10 al. 2 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 11 al. 3 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 12 al. 1 | modifié | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. 13 | modifié | 11.03.2010 | 01.10.2009 | 2010_040 |
 | Art. 14 | modifié | 01.07.2015 | 01.07.2015 | 2015_071 |
@@ -574,12 +594,20 @@ Zweigelt
 | Art. 25a | introduit | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Art. 25b | introduit | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Art. 27 | modifié | 25.04.2018 | 01.07.2018 | 2018_028 |
+| Art. 27 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 28 | modifié | 25.04.2018 | 01.07.2018 | 2018_028 |
 | Art. 29 | modifié | 25.04.2018 | 01.07.2015 | 2018_028 |
+| Art. 29 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 29 al. 2 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 29a | introduit | 25.04.2018 | 01.07.2018 | 2018_028 |
+| Art. 29a al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 29a al. 3 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 29b | introduit | 25.04.2018 | 01.07.2018 | 2018_028 |
+| Art. 29b al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 32 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 33 | modifié | 25.04.2018 | 01.07.2018 | 2018_028 |
 | Art. 34 | abrogé | 25.04.2018 | 01.07.2018 | 2018_028 |
+| Art. 35 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 35a | introduit | 11.03.2010 | 01.10.2009 | 2010_040 |
 | Art. 35b | introduit | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Section A1 | introduit | 27.03.2020 | 01.04.2020 | 2020_036 |
