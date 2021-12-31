@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Loi fédérale du 28 août 1992 sur la protection des marques et des indications de provenance (Loi sur la protection des marques, LPM)"
 short: "LPM"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20211201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des marques et des indications<br>de provena
 
 (Loi sur la protection des marques, LPM)
 
-du 28 août 1992 (Etat le 1<sup>er</sup> décembre 2021)
+du 28 août 1992 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -80,13 +80,13 @@ Le droit à la marque appartient à celui qui la dépose le premier.
 
 ###### Art. 7 Priorité au sens de la Convention de Paris
 
-<sup>1</sup> Lorsqu’une marque a été légalement déposée pour la première fois dans un autre Etat membre de la Convention de Paris[^5] ou que le dépôt a effet dans l’un de ces Etats, le déposant ou son ayant cause peut revendiquer la date du premier dépôt pour déposer la même marque en Suisse, à condition que le dépôt en Suisse ait lieu dans les six mois qui suivent le premier dépôt.
+<sup>1</sup> Lorsqu’une marque a été légalement déposée pour la première fois dans un autre État membre de la Convention de Paris[^5] ou que le dépôt a effet dans l’un de ces États, le déposant ou son ayant cause peut revendiquer la date du premier dépôt pour déposer la même marque en Suisse, à condition que le dépôt en Suisse ait lieu dans les six mois qui suivent le premier dépôt.
 
-<sup>2</sup> Le premier dépôt dans un Etat accordant la réciprocité à la Suisse déploie les mêmes effets que le premier dépôt dans un Etat membre de la Convention de Paris.
+<sup>2</sup> Le premier dépôt dans un État accordant la réciprocité à la Suisse déploie les mêmes effets que le premier dépôt dans un État membre de la Convention de Paris.
 
 ###### Art. 8 Priorité découlant d’une exposition
 
-Quiconque présente un produit ou des services désignés par une marque dans une exposition, officielle ou officiellement reconnue au sens de la Convention du 22 novembre 1928[^6] concernant les expositions internationales, organisée dans un Etat membre de la Convention de Paris[^7] peut se prévaloir de la date de l’ouverture de l’exposition, à condition que la marque soit déposée dans les six mois qui suivent cette date.
+Quiconque présente un produit ou des services désignés par une marque dans une exposition, officielle ou officiellement reconnue au sens de la Convention du 22 novembre 1928[^6] concernant les expositions internationales, organisée dans un État membre de la Convention de Paris[^7] peut se prévaloir de la date de l’ouverture de l’exposition, à condition que la marque soit déposée dans les six mois qui suivent cette date.
 
 ###### Art. 9 Déclaration de priorité
 
@@ -106,7 +106,7 @@ Quiconque présente un produit ou des services désignés par une marque dans un
 
 <sup>3</sup> La demande de prolongation doit être présentée auprès de l’IPI dans les douze mois qui précèdent l’échéance de l’enregistrement, ou au plus tard dans les six mois qui la suivent.[^11]
 
-<sup>4</sup> …[^12]
+<sup>4</sup> ...[^12]
 
 ###### Art. 11 Usage de la marque
 
@@ -184,19 +184,19 @@ Si une marque est reproduite dans un dictionnaire, un autre ouvrage de référen
 
 <sup>1</sup> Le titulaire de la marque peut autoriser des tiers à l’utiliser sur l’ensemble ou sur une partie du territoire suisse pour tout ou partie des produits ou des services enregistrés.
 
-<sup>2</sup> A la demande d’une partie, la licence est inscrite au registre. Elle devient ainsi opposable à tout droit à la marque acquis postérieurement.
+<sup>2</sup> À la demande d’une partie, la licence est inscrite au registre. Elle devient ainsi opposable à tout droit à la marque acquis postérieurement.
 
 ###### Art. 19 Usufruit et droit de gage; exécution forcée
 
 <sup>1</sup> La marque peut être l’objet d’un usufruit et d’un droit de gage ainsi que de mesures d’exécution forcée.
 
-<sup>2</sup> A l’égard des tiers de bonne foi, l’usufruit et le droit de gage n’ont d’effet qu’après leur enregistrement.
+<sup>2</sup> À l’égard des tiers de bonne foi, l’usufruit et le droit de gage n’ont d’effet qu’après leur enregistrement.
 
 ### Section 6 Traités internationaux
 
 ###### Art. 20
 
-<sup>1</sup> …[^18]
+<sup>1</sup> ...[^18]
 
 <sup>2</sup> Les traités internationaux auxquels la Suisse est partie qui accordent des droits plus étendus que ceux prévus dans la présente loi s’appliquent aussi aux ressortissants suisses.
 
@@ -296,7 +296,7 @@ Quiconque veut déposer une marque doit remettre à l’IPI:
 
 <sup>3</sup> Pour le dépôt, les taxes prévues à cet effet par l’ordonnance sont dues.[^24]
 
-<sup>4</sup> …[^25]
+<sup>4</sup> ...[^25]
 
 ###### Art. 29 Date du dépôt
 
@@ -384,7 +384,7 @@ L’IPI rejette la demande dans les cas suivants:
 
 Le Conseil fédéral règle les modalités de la procédure.
 
-### Section 4 …
+### Section 4 ...
 
 ###### Art. 36[^36]
 
@@ -453,7 +453,7 @@ La poursuite de la procédure est exclue en cas d’inobservation:
 
 ###### Art. 42[^45]
 
-<sup>1</sup> Quiconque participe à une procédure administrative prévue dans la présente loi sans avoir de domicile ou de siège en Suisse doit élire un domicile de notification en Suisse, à moins que le droit international ou l’autorité étrangère compétente n’autorise la notification directe dans l’Etat considéré.
+<sup>1</sup> Quiconque participe à une procédure administrative prévue dans la présente loi sans avoir de domicile ou de siège en Suisse doit élire un domicile de notification en Suisse, à moins que le droit international ou l’autorité étrangère compétente n’autorise la notification directe dans l’État considéré.
 
 <sup>2</sup> L’IPI est autorisé à remettre à l’autorité étrangère compétente une déclaration indiquant que, dans le domaine de la propriété intellectuelle, la Suisse autorise la notification directe sur son territoire si la réciprocité lui est accordée.
 
@@ -463,7 +463,7 @@ La poursuite de la procédure est exclue en cas d’inobservation:
 
 <sup>1</sup> Outre les taxes prévues par la présente loi, des taxes doivent être acquittées pour les prestations de l’IPI à la suite de requêtes particulières.
 
-<sup>2</sup> …[^46]
+<sup>2</sup> ...[^46]
 
 ## Chapitre 4 Enregistrement international des marques
 
@@ -834,7 +834,7 @@ Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au
 
 <sup>2</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
-<sup>3</sup> …[^93]
+<sup>3</sup> ...[^93]
 
 ###### Art. 63 Usage d’une marque de garantie ou d’une marque collective contraire au règlement
 
@@ -888,79 +888,79 @@ L’art. 69 du code pénal[^102] est applicable; le juge peut ordonner la confis
 
 La poursuite pénale incombe aux cantons.
 
-## Chapitre 3 Intervention de l’Administration des douanes
+## Chapitre 3 <br>Intervention de l’Office fédéral de la douane et de la sécurité <br>des frontières[^103]
 
-###### Art. 70[^103] Dénonciation d’envois suspects
+###### Art. 70[^104] Dénonciation d’envois suspects
 
-<sup>1</sup> L’Administration des douanes est habilitée à informer le titulaire d’une marque, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes.[^104]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’une marque, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes.[^105]
 
-<sup>2</sup> Dans ce cas, elle est habilitée à retenir les produits pendant trois jours ouvrables afin de permettre au titulaire de la marque, à l’ayant droit à l’indication de provenance ou à une association professionnelle ou économique ayant qualité pour intenter une action en vertu de l’art. 56 de déposer une demande conformément à l’art. 71.
+<sup>2</sup> Dans ce cas, il est habilité à retenir les produits pendant trois jours ouvrables afin de permettre au titulaire de la marque, à l’ayant droit à l’indication de provenance ou à une association professionnelle ou économique ayant qualité pour intenter une action en vertu de l’art. 56 de déposer une demande conformément à l’art. 71.
 
 ###### Art. 71 Demande d’intervention
 
-<sup>1</sup> Lorsque le titulaire d’une marque, le preneur de licence qui a qualité pour agir, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes, ils peuvent demander par écrit à l’Administration des douanes de refuser la mainlevée de ces produits.[^105]
+<sup>1</sup> Lorsque le titulaire d’une marque, le preneur de licence qui a qualité pour agir, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF[^106] de refuser la mainlevée de ces produits.[^107]
 
-<sup>2</sup> Le requérant fournira à l’Administration des douanes toutes les indications dont il dispose et dont celle-ci a besoin pour statuer sur sa demande; il lui remettra notamment une description précise des produits.
+<sup>2</sup> Le requérant fournira à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur sa demande; il lui remettra notamment une description précise des produits.
 
-<sup>3</sup> L’administration statue définitivement. Elle peut percevoir un émolument pour couvrir les frais administratifs.
+<sup>3</sup> L’OFDF statue définitivement. Il peut percevoir un émolument pour couvrir les frais administratifs.
 
-###### Art. 72[^106] Rétention des produits
+###### Art. 72[^108] Rétention des produits
 
-<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 71, al. 1, l’Administration des douanes a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse de produits sur lesquels une marque ou une indication de provenance a été illicitement apposée ou leur sortie, elle en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^107]
+<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 71, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse de produits sur lesquels une marque ou une indication de provenance a été illicitement apposée ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^109]
 
-<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, elle retient les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
+<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, il retient les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
 
-<sup>3</sup> Si les circonstances le justifient, elle peut retenir les produits en cause pendant une durée supplémentaire de dix jours ouvrables au plus.
+<sup>3</sup> Si les circonstances le justifient, il peut retenir les produits en cause pendant une durée supplémentaire de dix jours ouvrables au plus.
 
-###### Art. 72a[^108] Echantillons
+###### Art. 72a[^110] Échantillons
 
-<sup>1</sup> Sur demande, l’Administration des douanes est habilitée, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
+<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
 
 <sup>2</sup> Les échantillons sont prélevés et envoyés aux frais du requérant.
 
 <sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
 
-###### Art. 72b[^109] Protection des secrets de fabrication ou d’affaires
+###### Art. 72b[^111] Protection des secrets de fabrication ou d’affaires
 
-<sup>1</sup> En même temps que la communication visée à l’art. 72, al. 1 l’Administration des douanes informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 72*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les produits retenus.
+<sup>1</sup> En même temps que la communication visée à l’art. 72, al. 1 l’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 72*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les produits retenus.
 
 <sup>2</sup> Le déclarant, le possesseur ou le propriétaire des produits peut demander d’assister à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
 
-<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’Administration des douanes peut refuser la remise d’échantillons.
+<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’OFDF peut refuser la remise d’échantillons.
 
-###### Art. 72c[^110] Demande de destruction des produits
+###### Art. 72c[^112] Demande de destruction des produits
 
-<sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 71, al. 1 le requérant peut demander par écrit à l’Administration des douanes la destruction des produits.
+<sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 71, al. 1 le requérant peut demander par écrit à l’OFDF la destruction des produits.
 
-<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’Administration des douanes en informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de l’information visée à l’art. 72, al. 1.
+<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF en informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de l’information visée à l’art. 72, al. 1.
 
 <sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 72, al. 2 et 3 pour l’obtention de mesures provisionnelles.
 
-###### Art. 72d[^111] Approbation
+###### Art. 72d[^113] Approbation
 
 <sup>1</sup> La destruction des produits requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
 <sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des produits ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 72, al. 2 et 3.
 
-###### Art. 72e[^112] Moyens de preuve
+###### Art. 72e[^114] Moyens de preuve
 
-Avant la destruction des produits, l’Administration des douanes prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
+Avant la destruction des produits, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
-###### Art. 72f[^113] Dommages-intérêts
+###### Art. 72f[^115] Dommages-intérêts
 
 <sup>1</sup> Si la destruction des produits se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
 <sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des produits donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
 
-###### Art. 72g[^114] Coûts
+###### Art. 72g[^116] Coûts
 
 <sup>1</sup> Le requérant supporte les frais liés à la destruction des produits.
 
 <sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 72*e* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 72*f*, al. 1.
 
-###### Art. 72h[^115] Déclaration de responsabilité et dommages-intérêts
+###### Art. 72h[^117] Déclaration de responsabilité et dommages-intérêts
 
-<sup>1</sup> Si la rétention des produits risque d’occasionner un dommage, l’Administration des douanes peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, elle peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
+<sup>1</sup> Si la rétention des produits risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
 <sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des produits et par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.
 
@@ -976,13 +976,13 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 74 Abrogation du droit en vigueur
 
-La loi fédérale du 26 septembre 1890[^116] concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16<sup>bis</sup>, al. 2, reste applicable jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
+La loi fédérale du 26 septembre 1890[^118] concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16<sup>bis</sup>, al. 2, reste applicable jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
 
 ###### Art. 75 Modification du droit en vigueur
 
-<sup>1.</sup> et 2. …[^117]
+<sup>1.</sup> et 2. ...[^119]
 
-<sup>3.</sup> Dans tous les actes législatifs, l’expression «*marque de fabrique et de com**merce*» est remplacée par l’expression «*marque*», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^118]. Les actes législatifs concernés seront adaptés à la prochaine occasion.
+<sup>3.</sup> Dans tous les actes législatifs, l’expression «*marque de fabrique et de com**merce*» est remplacée par l’expression «*marque*», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^120]. Les actes législatifs concernés seront adaptés à la prochaine occasion.
 
 ## Chapitre 3 Dispositions transitoires
 
@@ -1008,9 +1008,9 @@ Si les demandes d’enregistrement concernant des marques exclues de l’enregis
 
 <sup>1</sup> Celui qui, avant l’entrée en vigueur de la présente loi, a le premier utilisé une marque sur des produits ou leur emballage ou pour des services jouit d’un droit qui prime celui du premier déposant, à condition de déposer la marque dans les deux ans suivant l’entrée en vigueur de la présente loi et d’indiquer le moment à partir duquel la marque a été utilisée.
 
-<sup>2</sup> …[^119]
+<sup>2</sup> ...[^121]
 
-###### Art. 78a[^120] Qualité pour agir des preneurs de licence
+###### Art. 78a[^122] Qualité pour agir des preneurs de licence
 
 Les art. 55, al. 4 et 59, al. 5, ne sont applicables qu’aux contrats de licence conclus ou confirmés après l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi.
 
@@ -1022,9 +1022,9 @@ Les art. 55, al. 4 et 59, al. 5, ne sont applicables qu’aux contrats de licenc
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1993[^121]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1993[^123]
 
-Art. 36: 1<sup>er</sup> janvier 1994[^122]
+Art. 36: 1<sup>er</sup> janvier 1994[^124]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
@@ -1128,23 +1128,25 @@ Art. 36: 1<sup>er</sup> janvier 1994[^122]
 [^100]: RS 313.0
 [^101]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^102]: RS 311.0
-[^103]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^104]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^105]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^106]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^103]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^104]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^105]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^106]: Nouvelle expression selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
 [^107]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^108]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^109]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^108]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^109]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 [^110]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^111]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^112]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^113]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^114]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^115]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^116]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1988 1776 annexe ch. I let. e]
-[^117]: Ces mod. peuvent être consultées au RO 1993 274.
-[^118]: [RS 2 928; RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13. RO 2015 3679 annexe 3 ch. I al. 1]. Voir actuellement la L du 21 juin 2013 sur la protection des armoiries (RS 232.21).
-[^119]: Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^120]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^121]: ACF du 23 déc. 1992
-[^122]: O du 26 avr. 1993 (RO 1993 1839)
+[^116]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^117]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^118]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1988 1776 annexe ch. I let. e]
+[^119]: Ces mod. peuvent être consultées au RO 1993 274.
+[^120]: [RS 2 928; RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13. RO 2015 3679 annexe 3 ch. I al. 1]. Voir actuellement la L du 21 juin 2013 sur la protection des armoiries (RS 232.21).
+[^121]: Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^122]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^123]: ACF du 23 déc. 1992
+[^124]: O du 26 avr. 1993 (RO 1993 1839)
