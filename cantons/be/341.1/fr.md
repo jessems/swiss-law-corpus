@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Justizvollzug"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/208203/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -15,19 +15,18 @@ format: "pdf"
 
 Loi
 sur l'exécution judiciaire (LEJ)
-du 23.01.2018 (état au 01.04.2021)
+du 23.01.2018 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 123, alinéa 2 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst.)1), vu les articles 91, alinéa 3, 372, alinéa
 1, 376, 377, 379 et 380, alinéa 3 du Code pénal suisse du 21 décembre 1937
 (CP)2), et vu les articles 235, alinéa 5 et 439, alinéa 1 du Code de procédure
-pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP) 3),
+pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)3),
 sur proposition du Conseil-exécutif,
 arrête:
 
 1. Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente loi règle l'exécution
 a
@@ -75,31 +74,26 @@ g
 h
 
 détention provisoire et détention pour des motifs de sûreté aux sens du
-CPP, de la loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (procédure pénale applicable aux mineurs, PPMin) 1) et
-de la Procédure pénale militaire du 23 mars 1979 (PPM)2),
+CPP, de la loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (procédure pénale applicable aux mineurs, PPMin)6) et
+de la Procédure pénale militaire du 23 mars 1979 (PPM)7),
 mesures pénales de protection entraînant la privation de liberté et privation de liberté concernant des mineurs au sens de la loi fédérale du 20
-juin 2003 régissant la condition pénale des mineurs (droit pénal des mineurs, DPMin)3),
+juin 2003 régissant la condition pénale des mineurs (droit pénal des mineurs, DPMin)8),
 détention en vue de l'extradition,
 arrestation provisoire au sens du CPP et de la PPM,
 garde et garde prolongée au sens de la loi du 10 février 2019 sur la police
-(LPol)4),
+(LPol)9),
 mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté,
 arrêts en dehors du service au sens du CPM,
-placement à des fins d'assistance au sens du Code civil suisse du 10 décembre 1907 (CC)5).
+placement à des fins d'assistance au sens du Code civil suisse du 10 décembre 1907 (CC)10).
 
-Art. 2
-Champ d'application
+Art. 2 Champ d'application
 1
 La présente loi s'applique aux placements prononcés par
 a
 b
 c
 
-1)
-2)
-3)
-4)
-5)
+6)
 
 une autorité du canton de Berne en vue de l'exécution dans le même canton, sous réserve des compétences revenant à l'autorité de placement;
 une autorité du canton de Berne en vue de l'exécution dans un autre canton, dans le cadre des compétences revenant à l'autorité de placement et
@@ -109,20 +103,23 @@ l'autorité de placement.
 
 RS 312.1
 RS 322.1
+8)
 RS 311.1
+9)
 RSB 551.1
+10)
 RS 210
+7)
 
 3
 
 341.1
 
-Art. 3
-Droit déterminant
+Art. 3 Droit déterminant
 1
 Le droit fédéral, les dispositions particulières du droit cantonal et le concordat
 de la Suisse du Nord-Ouest et de la Suisse centrale sur l'exécution des peines
-et mesures du 5 mai 20063) sont réservés.
+et mesures du 5 mai 200611) sont réservés.
 2
 
 Les autres actes législatifs édictés par la conférence du Concordat de la
@@ -132,13 +129,10 @@ rattachés à des organisations internationales sont consultés à des fins d'in
 
 2. Organisation et tâches
 2.1 Autorités d'exécution judiciaire
-Art. 4
-Conseil-exécutif
+Art. 4 Conseil-exécutif
 1
 Le Conseil-exécutif a compétence pour
 a
-
-b
 
 conclure des accords avec d'autres cantons sur la construction et l'exploitation communes d'établissements d'exécution ou sur le droit d'utilisation
 conjointe d'établissements appartenant à d'autres cantons, sous réserve
@@ -146,20 +140,22 @@ des accords soumis à la votation populaire;
 conclure des accords d'exécution avec des cantons appartenant à un
 autre concordat sur l'exécution des peines et mesures.
 
-Art. 5
-Direction de la sécurité *
+b
+
+Art. 5 Direction de la sécurité *
 1
 La Direction de la sécurité est responsable de l'exécution judiciaire dans le
 canton de Berne. *
 2
 
+Lui incombent notamment
+
 a
 b
 c
 
-3)
+11)
 
-Lui incombent notamment
 la surveillance des unités organisationnelles qui lui sont subordonnées;
 la collaboration avec les cantons appartenant à un autre concordat sur
 l'exécution des peines et mesures;
@@ -171,8 +167,7 @@ RSB 349.1-1
 
 4
 
-Art. 6
-Service compétent de la Direction de la sécurité *
+Art. 6 Service compétent de la Direction de la sécurité *
 1
 Le service compétent de la Direction de la sécurité *
 a
@@ -189,49 +184,45 @@ i
 est l'autorité compétente en matière d'exécution judiciaire concernant des
 adultes ou l'autorité d'exécution au sens du droit fédéral, dans la mesure
 où la loi du 11 juin 2009 portant introduction du code de procédure civile,
-du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM)1) n'en dispose pas expressément autrement;
+du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM)12) n'en dispose pas expressément autrement;
 est responsable de la planification des besoins, de la conception, de la direction et de l'exploitation des établissements cantonaux d'exécution;
-accomplit, avec ses sections et ses établissements d'exécution, l'ensemble des tâches en lien avec l'exécution des peines privatives de liberté et des mesures de droit pénal concernant des adultes; 2)
+accomplit, avec ses sections et ses établissements d'exécution, l'ensemble des tâches en lien avec l'exécution des peines privatives de liberté et des mesures de droit pénal concernant des adultes;13)
 accomplit, avec ses établissements d'exécution, l'ensemble des tâches en
 lien avec l'exécution des mesures pénales de protection entraînant la privation de liberté et de la privation de liberté concernant des mineurs;
 assume les tâches prévues par le CP en matière de probation et d'assistance sociale;
 ordonne des règles de conduite et des conditions pendant l'exécution des
 peines privatives de liberté et des mesures de droit pénal concernant des
-adultes;3)
+adultes;14)
 accomplit, avec ses sections et ses établissements, d'autres tâches d'exécution;
 a la qualité de partie en tant qu'autorité d'exécution et exerce l'ensemble
 des droits correspondants dans les procédures en cas de décisions judiciaires ultérieures indépendantes au sens du CPP;
 tient le registre de l'exécution des peines et mesures.
 
-Art. 7
-Autorités pénales
+Art. 7 Autorités pénales
 1
 Les autorités pénales exercent les compétences qui leur sont attribuées par
 le CPP, la PPMin, la PPM, la LiCPM et la loi du 11 juin 2009 sur l'organisation
-des autorités judiciaires et du Ministère public (LOJM) 4) en matière d'exécution
+des autorités judiciaires et du Ministère public (LOJM) 15) en matière d'exécution
 judiciaire.
 
-1)
-2)
-
-3)
-
-4)
+12)
 
 RSB 271.1
 Rectifiée par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la
 loi sur les publications officielles.
+14)
 Rectifiée par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la
 loi sur les publications officielles.
+15)
 RSB 161.1
+13)
 
 5
 
 341.1
 
 2.2 Établissements d'exécution
-Art. 8
-Généralités
+Art. 8 Généralités
 1
 Les établissements d'exécution sont les prisons, les établissements pénitentiaires, les foyers d'éducation et d'autres établissements selon l'article 12.
 2
@@ -245,8 +236,7 @@ remplir les tâches qui leur sont confiées;
 prévoir des possibilités d'exécution séparées et
 pouvoir mettre en œuvre les principes de l'exécution conformément à l'article 22.
 
-Art. 9
-Prisons
+Art. 9 Prisons
 1
 Les prisons servent à l'exécution
 a
@@ -290,7 +280,7 @@ a
 
 de peines privatives de liberté et de mesures privatives de liberté de droit
 pénal concernant des adultes qui, pour des raisons de discipline, de sécurité ou de place, ne peuvent temporairement pas être exécutées à un
-autre endroit;1)
+autre endroit;16)
 b
 de la détention pour des motifs de sécurité relevant du droit de l'exécution
 des peines et mesures;
@@ -302,13 +292,12 @@ de placements à des fins d'assistance au sens du CC.
 3
 Le Conseil-exécutif peut exceptionnellement leur impartir d'autres tâches
 d'exécution par voie d'ordonnance.
-Art. 10
-Établissements pénitentiaires
+Art. 10 Établissements pénitentiaires
 1
 Les établissements pénitentiaires servent à l'exécution par des adultes de
 peines privatives de liberté et de mesures privatives de liberté de droit pénal, et
 à l'exécution par des adultes et des mineurs de mesures de contrainte relevant
-du droit des étrangers et requérant la privation de liberté. 2)
+du droit des étrangers et requérant la privation de liberté.17)
 2
 
 Ils servent exceptionnellement à l'exécution de la détention pour des motifs
@@ -317,8 +306,7 @@ de sécurité relevant du droit de l'exécution des peines et mesures et au plac
 
 Le Conseil-exécutif peut exceptionnellement leur impartir d'autres tâches
 d'exécution par voie d'ordonnance.
-Art. 11
-Foyers d'éducation
+Art. 11 Foyers d'éducation
 1
 Les foyers d'éducation servent à l'exécution par des mineurs de mesures pénales de protection entraînant la privation de liberté et de la privation de liberté
 au sens du DPMin, et à l'exécution de mesures de protection de l'enfant au
@@ -328,12 +316,11 @@ sens du CC.
 Le Conseil-exécutif peut exceptionnellement leur impartir d'autres tâches
 d'exécution en lien avec les mineurs par voie d'ordonnance.
 
-1)
-
-2)
+16)
 
 Rectifiée par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la
 loi sur les publications officielles.
+17)
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
 
@@ -341,12 +328,11 @@ sur les publications officielles.
 
 341.1
 
-Art. 12
-Autres établissements d'exécution2)
+Art. 12 Autres établissements d'exécution18)
 1
 Les peines privatives de liberté et les mesures privatives de liberté de droit
 pénal peuvent être exécutées dans d'autres établissements d'exécution, dans
-le cadre du droit fédéral:3)
+le cadre du droit fédéral:19)
 a
 b
 c
@@ -359,8 +345,7 @@ cliniques psychiatriques,
 2
 En cas de besoin, d'autres formes de privation de liberté figurant à l'article 1
 peuvent être exécutées dans les établissements visés à l'alinéa 1.
-Art. 13
-Prescriptions de séparation
+Art. 13 Prescriptions de séparation
 1
 Les établissements d'exécution logent séparément
 a
@@ -386,12 +371,11 @@ l'autorité de placement, déroger aux prescriptions de séparation lorsque les
 personnes concernées y ont un intérêt prépondérant et qu'aucune disposition
 particulière ne s'y oppose.
 
-2)
-
-3)
+18)
 
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
+19)
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
 
@@ -399,19 +383,18 @@ sur les publications officielles.
 
 8
 
-2.3 Implication d'établissements et de personnes privés1)
-Art. 14
-Établissements privés
+2.3 Implication d'établissements et de personnes privés20)
+Art. 14 Établissements privés
 1
 La Direction de la sécurité peut, dans le cadre du droit fédéral et en cas de
-besoin, autoriser des établissements privés au bénéfice d'une autorisation
-d'exploiter en vertu de la législation sur l'aide sociale à exécuter des peines privatives de liberté et des mesures privatives de liberté de droit pénal concernant
-des adultes. *
+besoin, autoriser des établissements privés au bénéfice d’une autorisation
+d’exploiter en vertu de la législation sur les programmes d’action sociale à exécuter des peines privatives de liberté et des mesures privatives de liberté de
+droit pénal concernant des adultes. *
 2
 
-Dans des cas exceptionnels, elle peut délivrer une autorisation d'exploiter à
-un établissement privé de manière autonome. Elle applique ce faisant les prescriptions de la législation sur l'aide sociale par analogie et entend le service
-compétent en vertu de cette législation.
+Dans des cas exceptionnels, elle peut délivrer une autorisation d’exploiter à
+un établissement privé de manière autonome. Elle applique ce faisant les prescriptions de la législation sur les programmes d’action sociale par analogie et
+entend le service compétent en vertu de cette législation. *
 3
 
 Une autorisation peut être octroyée sur la base de l'alinéa 1 si l'établissement
@@ -440,7 +423,7 @@ alinéa 1, lettre d.
 La Direction de la sécurité indique dans son autorisation les compétences qui
 reviennent à l'établissement privé concerné et détermine en particulier les mesures de sûreté, les contraintes et les sanctions disciplinaires qui y sont admises. *
 
-1)
+20)
 
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
@@ -449,8 +432,7 @@ sur les publications officielles.
 
 341.1
 
-Art. 15
-Personnes privées
+Art. 15 Personnes privées
 1
 Le service compétent de la Direction de la sécurité peut impliquer des personnes privées dans l'accomplissement de certaines tâches, en particulier
 dans les domaines de la santé, de l'encadrement, de la sécurité et du transport. *
@@ -467,8 +449,7 @@ transport, lorsque la sécurité et l'ordre ne peuvent être assurés d'une autr
 Le service compétent de la Direction de la sécurité détermine dans un contrat
 de prestations les compétences qui reviennent aux personnes privées et détermine en particulier les usages de contrainte qui sont admissibles dans chaque
 cas selon l'alinéa 3. *
-Art. 16
-Dispositions communes
+Art. 16 Dispositions communes
 1
 Les établissements et personnes privés doivent se conformer au droit fédéral
 et au droit cantonal.
@@ -512,8 +493,7 @@ Le Conseil-exécutif règle les détails par voie d'ordonnance, en particulier a
 sujet de la surveillance ainsi que de la durée et de la révocation des autorisations visées à l'article 14, alinéas 1 et 2.
 
 3. Procédure d'exécution
-Art. 17
-Ajournement et interruption
+Art. 17 Ajournement et interruption
 1
 L'autorité d'exécution peut, pour de justes motifs, ajourner ou interrompre
 l'exécution d'une peine privative de liberté ou d'une mesure de droit pénal
@@ -543,8 +523,7 @@ d'une interruption.
 6
 
 Les présentes dispositions s'appliquent par analogie aux autres formes de privation de liberté visées à l'article 1, dans la mesure où aucune disposition particulière ne s'y oppose.
-Art. 18
-Transfert
+Art. 18 Transfert
 1
 L'autorité d'exécution peut transférer les personnes adultes exécutant une
 peine ou une mesure dans un autre établissement d'exécution, lorsque
@@ -580,8 +559,7 @@ L'établissement d'exécution communique le transfert sans délai à l'autorité
 placement.
 
 4. Statut juridique des personnes détenues
-Art. 19
-Droits des personnes détenues
+Art. 19 Droits des personnes détenues
 1
 Les personnes détenues ont droit au respect de leur personnalité et de leur
 dignité.
@@ -596,8 +574,7 @@ de séjourner à l'air libre quotidiennement pendant au moins une heure;
 d'être entendues dans les affaires qui les concernent personnellement.
 3
 Leurs droits ne peuvent être restreints que dans la mesure où le but de la privation de liberté et la vie commune dans l'établissement l'exigent.
-Art. 20
-Devoirs des personnes détenues
+Art. 20 Devoirs des personnes détenues
 1
 Les personnes détenues doivent se conformer aux prescriptions d'exécution
 et suivre les ordres qui leur sont donnés par la direction et le personnel de
@@ -628,11 +605,10 @@ de se conformer aux obligations qui leur sont imposées dans le cadre du
 plan d'exécution;
 d'effectuer le travail qui leur est attribué pendant l'exécution d'une peine
 privative de liberté ou d'une mesure privative de liberté de droit pénal
-concernant des adultes;1)
+concernant des adultes;21)
 de fournir les réparations ordonnées par le tribunal.
 
-Art. 21
-Possession et réalisation de valeurs patrimoniales et d'objets
+Art. 21 Possession et réalisation de valeurs patrimoniales et d'objets
 1
 Tout l'argent liquide de la personne détenue est saisi et crédité sur son
 compte personnel, administré par l'établissement d'exécution.
@@ -659,8 +635,7 @@ administré par l'établissement d'exécution.
 À l'échéance d'un délai de dix ans à compter de la date d'évasion, le solde
 des valeurs patrimoniales de la personne évadée est versé sur un fonds de
 soutien aux victimes et à leurs proches, aux personnes détenues ou aux personnes libérées.
-Art. 22
-Principes de l'exécution
+Art. 22 Principes de l'exécution
 1
 L'exécution doit être aménagée de manière à
 a
@@ -673,7 +648,7 @@ assurer aux personnes détenues l'assistance nécessaire;
 combattre les effets nocifs de la privation de liberté;
 tenir compte de manière adéquate du besoin de protection de la collectivité, du personnel et des personnes codétenues.
 
-1)
+21)
 
 Rectifiée par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la
 loi sur les publications officielles.
@@ -683,8 +658,7 @@ loi sur les publications officielles.
 341.1
 
 5. Gestion des données personnelles
-Art. 23
-Traitement de données
+Art. 23 Traitement de données
 1
 Les autorités compétentes pour l'application de la présente loi peuvent traiter
 des données personnelles, y compris des données personnelles particulièrement dignes de protection, et procéder au profilage dans la mesure où elles en
@@ -704,9 +678,8 @@ pour la surveillance de mesures de substitution au sens du CPP,
 e * pour la surveillance du respect des règles de conduite et des conditions
 ordonnées par le service compétent de la Direction de la sécurité.
 3
-Le Conseil-exécutif règle par voie d'ordonnance le traitement et, en particu lier, l'exploitation et la destruction de données personnelles.
-Art. 24
-Échange de données entre autorités
+Le Conseil-exécutif règle par voie d'ordonnance le traitement et, en particulier, l'exploitation et la destruction de données personnelles.
+Art. 24 Échange de données entre autorités
 1
 Les autorités compétentes pour l'application de la présente loi peuvent, sous
 réserve d'obligations particulières de garder le secret, s'échanger des données
@@ -753,7 +726,7 @@ Police cantonale, dans la mesure où elle en a besoin pour accomplir des
 tâches policières lorsqu'elle appréhende des personnes afin de contrôler
 leur identité, lorsqu'elle effectue une recherche ou lorsqu'elle applique la
 loi fédérale du 18 décembre 2015 relative à la Convention internationale
-pour la protection de toutes les personnes contre les disparitions forcées1);
+pour la protection de toutes les personnes contre les disparitions forcées22);
 b
 autorités pénales, dans la mesure où elles en ont besoin pour procéder à
 des recherches du lieu de séjour.
@@ -764,10 +737,8 @@ de la sécurité peut, sous réserve d'obligations particulières de garder le s
 communiquer des données personnelles de personnes détenues, y compris
 celles qui sont particulièrement dignes de protection, à la Police cantonale,
 dans la mesure nécessaire. *
-Art. 25
-
-Échange de données avec des spécialistes et des établissements
-et personnes privés impliqués
+Art. 25 Échange de données avec des spécialistes et des établissements et
+personnes privés impliqués
 1
 Les spécialistes et les établissements et personnes privés chargés de tâches
 d'exécution peuvent consulter les données personnelles des personnes détenues, y compris celles qui sont particulièrement dignes de protection, dans la
@@ -777,7 +748,7 @@ mesure où ils en ont besoin pour accomplir des tâches légales ou contractuell
 Ils font part à l'autorité d'exécution et à la direction de l'établissement de leurs
 conclusions, diagnostics et prévisions dans la mesure permise par leurs obligations particulières de garder le secret. L'article 27 est réservé.
 
-1)
+22)
 
 RS 150.2
 
@@ -794,8 +765,7 @@ informations pertinentes pour évaluer les efforts de socialisation, le degré d
 préparation à la libération et la mise en danger de la sécurité publique par la
 personne détenue; ils n'ont pas besoin, pour ce faire, d'être libérés de leurs
 obligations particulières de garder le secret.
-Art. 26
-Communication de données à des tiers
+Art. 26 Communication de données à des tiers
 1
 Les agents et agentes du service compétent de la Direction de la sécurité ainsi que les spécialistes et les établissements et personnes privés impliqués
 peuvent communiquer des données personnelles, y compris celles qui sont
@@ -805,8 +775,7 @@ le secret professionnel le leur permet. *
 
 Le droit à l'information dont jouissent les victimes, leurs proches ou des tiers
 en vertu du CP est réservé.
-Art. 27
-Obligation d'annonce
+Art. 27 Obligation d'annonce
 1
 Les agents et agentes du service compétent de la Direction de la sécurité ainsi que les spécialistes et les établissements et personnes privés impliqués ont
 l'obligation d'annoncer à l'organe de direction compétent les faits importants
@@ -832,7 +801,7 @@ l'exécution des peines et mesures
 Art. 28
 1
 Avant ou pendant l'engagement d'une procédure de décision judiciaire ultérieure indépendante en vertu du CPP, l'autorité d'exécution peut placer une
-personne en détention pour des motifs de sécurité, si la protection de la collec tivité ne peut être assurée par d'autres moyens.
+personne en détention pour des motifs de sécurité, si la protection de la collectivité ne peut être assurée par d'autres moyens.
 2
 
 Elle demande au tribunal des mesures de contrainte, au plus tard dans les 48
@@ -845,11 +814,10 @@ Les dispositions du CPP s'appliquent à la procédure par analogie.
 4
 
 La détention pour des motifs de sécurité relevant de l'exécution des peines et
-mesures est exécutée selon les mêmes règles que les peines privatives de liberté et les mesures privatives de liberté de droit pénal. 1)
+mesures est exécutée selon les mêmes règles que les peines privatives de liberté et les mesures privatives de liberté de droit pénal.23)
 
 6.2 Mesures de sûreté
-Art. 29
-Généralités
+Art. 29 Généralités
 1
 La direction de l'établissement d'exécution prend des dispositions pour assurer la sûreté et édicte les instructions nécessaires.
 2
@@ -860,8 +828,7 @@ sûreté en son sein.
 
 En situation extraordinaire, la Police cantonale, les sapeurs-pompiers et les
 services de sauvetage peuvent être appelés à intervenir.
-Art. 30
-Mesures d'identification
+Art. 30 Mesures d'identification
 1
 Pour assurer l'exécution, les mesures d'identification suivantes sont admises:
 a
@@ -869,7 +836,7 @@ b
 c
 d
 
-1)
+23)
 
 le prélèvement d'empreintes digitales,
 la prise de photographies,
@@ -887,8 +854,7 @@ sur les publications officielles.
 
 Les documents résultant de ces mesures doivent être détruits au plus tard
 cinq ans après la libération définitive.
-Art. 31
-Fouilles, inspections et contrôles
+Art. 31 Fouilles, inspections et contrôles
 1
 La direction de l'établissement d'exécution peut soumettre les personnes détenues à une fouille corporelle superficielle par un membre du personnel appartenant au même sexe qu'elles et faire inspecter leurs effets personnels et
 leur cellule.
@@ -902,8 +868,7 @@ d'un instrument.
 En cas de soupçon d'abus de stupéfiants ou d'alcool, elle peut faire procéder
 à des prélèvements d'urine, à des contrôles de l'haleine, à des prélèvements
 de sang, à des analyses de cheveux et à d'autres contrôles assimilés.
-Art. 32
-Surveillance visuelle et enregistrement de données
+Art. 32 Surveillance visuelle et enregistrement de données
 1
 Les établissements d'exécution et les véhicules du service compétent de la
 Direction de la sécurité peuvent être équipés d'instruments techniques pour la
@@ -946,8 +911,7 @@ du droit de surveillance.
 
 Elles doivent être détruites au plus tard 100 jours après leur enregistrement.
 
-Art. 33
-Arrestation et reconduite en cas d'évasion
+Art. 33 Arrestation et reconduite en cas d'évasion
 1
 Si une personne détenue s'évade ou séjourne en dehors de l'établissement
 d'exécution sans en avoir reçu l'autorisation, ce dernier en informe la Police
@@ -956,8 +920,7 @@ cantonale sans délai et ordonne l'arrestation et la reconduite de la personne.
 
 L'autorité de placement doit être immédiatement avisée.
 
-Art. 34
-Fouille et exclusion de visiteurs et visiteuses
+Art. 34 Fouille et exclusion de visiteurs et visiteuses
 1
 Pour des raisons d'ordre et de sûreté dans l'établissement d'exécution, les visites peuvent être subordonnées à l'obligation pour le visiteur ou la visiteuse de
 subir une fouille. L'article 31, alinéa 1 s'applique par analogie.
@@ -974,8 +937,7 @@ permanente.
 
 La direction de l'établissement d'exécution notifie l'interdiction de visite aux
 personnes concernées par voie de décision écrite.
-Art. 35
-Mesures de sûreté particulières
+Art. 35 Mesures de sûreté particulières
 1
 La direction de l'établissement d'exécution peut ordonner des mesures de sûreté particulières lorsqu'il existe un risque élevé que la personne détenue
 s'évade ou un risque qu'elle commette des actes de violence sur des tiers, sur
@@ -1003,7 +965,7 @@ l'emploi de contentions dans le but de protéger la personne détenue.
 3
 L'autorité de placement peut ordonner le transfert dans une section de sûreté
 renforcée pour les motifs visés à l'alinéa 1 ou la détention cellulaire pour les
-motifs mentionnés dans le CP, pour une durée maximale de six mois. 1)
+motifs mentionnés dans le CP, pour une durée maximale de six mois.24)
 4
 
 Le transfert dans un autre établissement d'exécution est réservé.
@@ -1015,8 +977,7 @@ qu'un motif contraignant les justifie.
 
 6.3 Usage de la contrainte
 6.3.1 Généralités
-Art. 36
-Principes
+Art. 36 Principes
 1
 L'usage de la contrainte physique est admis, dans la mesure où le but poursuivi ne peut être atteint d'aucune autre manière, notamment
 a
@@ -1029,8 +990,7 @@ c
 sur des personnes qui se trouvent illégalement dans l'enceinte de l'établissement d'exécution, qui tentent d'y pénétrer ou de libérer des personnes détenues, ou qui présentent un comportement violent.
 2
 Les personnes qui usent de contrainte physique doivent avoir suivi une formation à ce sujet.
-Art. 37
-Utilisation de moyens auxiliaires et d'armes
+Art. 37 Utilisation de moyens auxiliaires et d'armes
 1
 En cas d'usage de contrainte physique, des moyens auxiliaires et des armes
 peuvent être employés.
@@ -1042,7 +1002,7 @@ ou les pieds, les autres types de liens et les chiens de service.
 
 Sont admis comme armes les matraques, les bâtons de défense et les substances lacrymogènes.
 
-1)
+24)
 
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
@@ -1052,12 +1012,10 @@ sur les publications officielles.
 20
 
 6.3.2 Mesures médicales de contrainte en particulier
-Art. 38
-Mesures de contrainte pour raisons médicales
+Art. 38 Mesures de contrainte pour raisons médicales
 1
 En cas d'indication médicale, la prise de mesures de contrainte et la procédure s'y appliquant sont régies par les dispositions du CC.
-Art. 39
-Alimentation sous contrainte
+Art. 39 Alimentation sous contrainte
 1
 En cas de grève de la faim, un médecin ordonne et dirige l'alimentation sous
 contrainte des personnes détenues qui se trouvent en danger de mort ou
@@ -1072,8 +1030,7 @@ doivent être respectées.
 L'alimentation sous contrainte doit être exigible des personnes impliquées et
 ne doit pas entraîner de danger de mort ou de danger grave pour la santé de la
 personne détenue.
-Art. 40
-Médication sous contrainte dans le cadre d'une mesure
+Art. 40 Médication sous contrainte dans le cadre d'une mesure
 1
 L'autorité d'exécution peut ordonner la médication sous contrainte de personnes détenues condamnées par le tribunal à l'exécution d'une mesure thérapeutique institutionnelle en vertu de l'article 59 CP, si cette médication paraît
 incontournable pour le succès de la mesure, d'un point de vue médico-légal et
@@ -1088,8 +1045,7 @@ L'autorité d'exécution et le personnel médical se fondent sur les disposition
 du CC, dans la mesure où cela paraît approprié.
 
 6.4 Discipline
-Art. 41
-Infractions disciplinaires
+Art. 41 Infractions disciplinaires
 1
 Les personnes détenues qui, de manière fautive, enfreignent la présente loi,
 ses dispositions d'exécution, le règlement d'un établissement d'exécution,
@@ -1140,8 +1096,7 @@ La tentative, l'instigation et la complicité en lien avec une infraction discip
 
 Les poursuites pénales sont réservées.
 
-Art. 42
-Sanctions disciplinaires
+Art. 42 Sanctions disciplinaires
 1
 Les sanctions disciplinaires sont
 a
@@ -1176,8 +1131,7 @@ b
 le cumul de l'avertissement écrit avec une autre sanction,
 le cumul des arrêts et de l'amende.
 
-Art. 43
-Fixation de la sanction
+Art. 43 Fixation de la sanction
 1
 La sanction disciplinaire est fixée d'après la gravité de la faute, laquelle est
 fonction, en particulier, de la gravité de la violation commise par la personne
@@ -1186,8 +1140,7 @@ situation personnelle et des effets de la sanction sur sa réinsertion.
 2
 
 En cas de récidive, les sanctions disciplinaires peuvent être augmentées jusqu'aux plafonds prévus par la loi.
-Art. 44
-Sursis et fin anticipée
+Art. 44 Sursis et fin anticipée
 1
 L'exécution d'une sanction disciplinaire peut être ajournée, totalement ou partiellement, pendant un délai d'épreuve de six mois au plus.
 2
@@ -1197,8 +1150,7 @@ disciplinaire entraînant une sanction pendant le délai d'épreuve.
 3
 
 Les arrêts peuvent être écourtés si le but de la sanction disciplinaire est atteint de manière anticipée.
-Art. 45
-Confiscation et destruction
+Art. 45 Confiscation et destruction
 1
 Les objets et les valeurs patrimoniales qui ont été obtenus par le biais d'une
 infraction disciplinaire, qui ont servi à la commettre ou sur lesquels elle était dirigée, ou qui devaient servir à la commettre sont confisqués.
@@ -1206,8 +1158,7 @@ infraction disciplinaire, qui ont servi à la commettre ou sur lesquels elle ét
 
 Ils peuvent être réalisés en faveur du canton, rendus inutilisables ou détruits.
 Les droits légitimes de tiers sont réservés.
-Art. 46
-Prescription
+Art. 46 Prescription
 1
 La poursuite d'une infraction disciplinaire se prescrit par trois mois à compter
 de la date où celle-ci a été commise.
@@ -1227,8 +1178,7 @@ la date où elle a été commise.
 
 L'exécution d'une sanction disciplinaire se prescrit par six mois à compter de
 l'entrée en force de la décision.
-Art. 47
-Compétences
+Art. 47 Compétences
 1
 Le service compétent de la Direction de la sécurité prononce les sanctions
 disciplinaires portant sur des infractions dirigées contre le directeur ou la directrice de l'établissement d'exécution. *
@@ -1238,8 +1188,7 @@ La direction de l'établissement d'exécution prononce les sanctions dans tous
 les autres cas.
 
 7. Procédure et protection juridique
-Art. 48
-Décision
+Art. 48 Décision
 1
 Le service compétent de la Direction de la sécurité peut rendre des décisions
 oralement. *
@@ -1259,8 +1208,7 @@ disciplinaires,
 décisions de placement et décisions de transfert rendues par l'autorité
 d'exécution.
 
-Art. 49
-Recours
+Art. 49 Recours
 1
 Les personnes détenues peuvent recourir contre les décisions rendues par le
 service compétent de la Direction de la sécurité devant la Direction de la sécurité *
@@ -1279,8 +1227,7 @@ suisse ou au personnel de l'établissement d'exécution. Le personnel accuse ré
 
 24
 
-Art. 50
-Effet suspensif
+Art. 50 Effet suspensif
 1
 Le recours a effet suspensif, à moins que l'autorité de décision ou d'instruction n'en décide autrement pour de justes motifs.
 2
@@ -1296,8 +1243,7 @@ décisions portant sur des mesures de sûreté particulières et sur des sanctio
 décisions de placement et décisions de transfert,
 décisions de révocation de la semi-détention et de la surveillance électronique au sens du CP.
 
-Art. 51
-Procédure de conciliation
+Art. 51 Procédure de conciliation
 1
 Les recours formés contre des décisions rendues par la direction de l'établissement d'exécution doivent être adressés au service compétent de la Direction
 de la sécurité. *
@@ -1310,9 +1256,8 @@ après un échange d'écritures simple. *
 Si la conciliation n'aboutit pas dans les 30 jours qui suivent la réception du recours, il transmet le dossier à la Direction de la sécurité pour suite du traitement et décision. *
 4
 
-La procédure de conciliation n'est pas engagée si le recours porte intégralement ou partiellement sur le retrait de l'effet suspensif ou sur le refus de l'ac corder.
-Art. 52
-Recours devant la Cour suprême
+La procédure de conciliation n'est pas engagée si le recours porte intégralement ou partiellement sur le retrait de l'effet suspensif ou sur le refus de l'accorder.
+Art. 52 Recours devant la Cour suprême
 1
 Les décisions et les décisions sur recours rendues par la Direction de la sécurité en matière d'exécution judiciaire peuvent être contestées devant la Cour
 suprême dans les 30 jours à compter de leur notification. *
@@ -1327,16 +1272,14 @@ suspensif du recours.
 
 341.1
 
-Art. 53
-Dispositions complémentaires
+Art. 53 Dispositions complémentaires
 1
 Au surplus, la procédure et la protection juridique sont régies par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
-(LPJA)1)
+(LPJA)25)
 
 8. Frais
 8.1 Types de frais
-Art. 54
-Frais d'exécution
+Art. 54 Frais d'exécution
 1
 Les frais d'exécution sont ceux qui sont en lien direct avec l'exécution judiciaire.
 2
@@ -1363,19 +1306,19 @@ les activités en lien direct avec l'exécution dans le cadre du plan d'exécuti
 Pour couvrir les frais d'exécution, les établissements d'exécution perçoivent
 une indemnité calculée sur la base de la charge de travail occasionnée et fixée
 par la Direction de la sécurité. *
-Art. 55
-Dépenses personnelles
+Art. 55 Dépenses personnelles
 1
 Les dépenses personnelles des personnes détenues ne sont pas en lien direct avec l'exécution judiciaire.
 2
+
+Elles comprennent en particulier les dépenses pour
 
 a
 b
 c
 d
-1)
+25)
 
-Elles comprennent en particulier les dépenses pour
 le séjour et les traitements médicaux dans un hôpital ou une clinique,
 les traitements médicaux ambulatoires,
 les traitements médicaux dispensés par des spécialistes externes,
@@ -1406,8 +1349,7 @@ les pensions alimentaires, les procédures judiciaires, les dommages-intérêts 
 8.2 Prise en charge des frais d'exécution pendant les peines privatives
 de liberté et les mesures de droit pénal concernant des adultes
 8.2.1 Personnes détenues domiciliées dans le canton de Berne
-Art. 56
-Canton
+Art. 56 Canton
 1
 Lorsqu'une personne est domiciliée dans le canton de Berne et qu'elle est
 placée par une autorité cantonale bernoise, le canton prend en charge les frais
@@ -1424,8 +1366,7 @@ l'exécution d'une peine privative de liberté prononcée simultanément,
 une interdiction d'exercer une activité, une interdiction de contact ou une
 interdiction géographique concernant des adultes.
 
-Art. 57
-Compensation des charges de l'aide sociale
+Art. 57 Compensation des charges de l'aide sociale
 1
 Lorsqu'une personne est domiciliée dans le canton de Berne et qu'elle est
 placée par une autorité cantonale bernoise, le canton prend en charge les frais
@@ -1479,17 +1420,14 @@ une interdiction d'exercer une activité, une interdiction de contact ou une
 interdiction géographique concernant des adultes.
 
 8.2.3 Dispositions communes
-Art. 59
-Participation des personnes détenues aux frais
+Art. 59 Participation des personnes détenues aux frais
 1
 Les personnes détenues adultes doivent, dans le cadre des dispositions du
 CP, verser une participation appropriée aux frais d'exécution des peines privatives de liberté et des mesures de droit pénal.
-Art. 60
-Prise en charge des frais par des tiers
+Art. 60 Prise en charge des frais par des tiers
 1
 La prise en charge des frais par des tiers est réservée.
-Art. 61
-Concordat sur la prise en charge des frais
+Art. 61 Concordat sur la prise en charge des frais
 1
 L'adhésion à un concordat intercantonal sur la prise en charge des frais pendant l'exécution de peines privatives de liberté et de mesures de droit pénal relève de la compétence exclusive du Grand Conseil.
 
@@ -1515,8 +1453,7 @@ des mineurs est régie par la PPMin.
 La prise en charge des frais par des tiers est réservée.
 
 8.4 Prise en charge des dépenses personnelles
-Art. 63
-Personnes détenues et prise en charge subsidiaire
+Art. 63 Personnes détenues et prise en charge subsidiaire
 1
 Les personnes détenues prennent en charge leurs dépenses personnelles.
 2
@@ -1549,10 +1486,7 @@ la créance est cédée au canton.
 
 341.1
 
-Art. 64
-
-Compensation des charges de l'aide sociale pour les personnes
-détenues domiciliées dans le canton de Berne
+Art. 64 Compensation des charges de l'aide sociale pour les personnes détenues domiciliées dans le canton de Berne
 1
 Le service compétent en matière d'octroi d'aide sociale examine les demandes d'aide matérielle émanant de personnes détenues domiciliées dans le
 canton de Berne conformément à la législation sur l'aide sociale.
@@ -1591,19 +1525,18 @@ la sécurité et l'ordre,
 les frais.
 
 10. Dispositions finales
-Art. 66
-Modification d'actes législatifs
+Art. 66 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
 2.
 
-1)
-2)
+26)
+27)
 
 loi du 20 janvier 2009 portant introduction de la loi fédérale sur l'asile et de
-la loi fédérale sur les étrangers (LiLFAE)1),
-loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)2),
+la loi fédérale sur les étrangers (LiLFAE)26),
+loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)27),
 RSB 122.20
 RSB 152.01
 
@@ -1616,18 +1549,16 @@ RSB 152.01
 
 loi du 11 juin 2009 portant introduction du code de procédure civile, du
 code de procédure pénale et de la loi sur la procédure pénale applicable
-aux mineurs (LiCPM)1),
+aux mineurs (LiCPM)28),
 loi du 16 juin 2011 sur les mesures restreignant la liberté des mineurs
-dans le cadre de l'exécution des peines et mesures et de l'aide à la jeunesse (LMMin)2),
-loi du 2 décembre 1984 sur la santé publique (LSP) 3).
+dans le cadre de l'exécution des peines et mesures et de l'aide à la jeunesse (LMMin)29),
+loi du 2 décembre 1984 sur la santé publique (LSP)30).
 
-Art. 67
-Abrogation d'un acte législatif
+Art. 67 Abrogation d'un acte législatif
 1
 La loi du 25 juin 2003 sur l'exécution des peines et mesures (LEPM)
 (RSB 341.1) est abrogée.
-Art. 68
-Entrée en vigueur
+Art. 68 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
@@ -1646,13 +1577,13 @@ Le chancelier: Auer
 ACE n° 739 du 27 juin 2018:
 entrée en vigueur le 1er décembre 2018
 
-1)
-2)
-3)
+28)
 
 RSB 271.1
 RSB 341.13
+30)
 RSB 811.01
+29)
 
 31
 
@@ -1683,6 +1614,8 @@ Décision
 24.02.2021
 24.02.2021
 24.02.2021
+09.03.2021
+09.03.2021
 
 Entrée en vigueur
 01.12.2018
@@ -1708,6 +1641,8 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -1738,11 +1673,15 @@ Art. 51 al. 2
 Art. 51 al. 3
 Art. 52 al. 1
 Art. 54 al. 3
+Art. 14 al. 1
+Art. 14 al. 2
 
 première version
 titre modifié
 modifié
 titre modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1786,6 +1725,8 @@ modifié
 21-020
 21-020
 21-020
+21-121
+21-121
 
 341.1
 
@@ -1802,6 +1743,8 @@ Art. 5 al. 1
 Art. 6
 Art. 6 al. 1
 Art. 14 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
 Art. 14 al. 5
 Art. 15 al. 1
 Art. 15 al. 4
@@ -1826,6 +1769,8 @@ Art. 54 al. 3
 24.02.2021
 24.02.2021
 24.02.2021
+09.03.2021
+09.03.2021
 24.02.2021
 24.02.2021
 24.02.2021
@@ -1851,6 +1796,8 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 01.04.2021
 01.04.2021
 01.04.2021
@@ -1896,6 +1843,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 18-074
 21-020
@@ -1903,6 +1852,8 @@ modifié
 21-020
 21-020
 21-020
+21-121
+21-121
 21-020
 21-020
 21-020
