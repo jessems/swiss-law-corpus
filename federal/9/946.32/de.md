@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/393"
 title: "Verordnung vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen (VAU)"
 short: "VAU"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2012-393-20170101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-393-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Ausstellen von Ursprungsnachweisen
 
 (VAU)
 
-vom 23. Mai 2012 (Stand am 1. Januar 2017)
+vom 23. Mai 2012 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -66,13 +66,13 @@ Wer einen Ursprungsnachweis beantragt, ausfertigt oder den Auftrag dazu gibt, mu
 - a. über die notwendigen Angaben verfügen und deren Richtigkeit nachweisen können; und
 - b.[^15] Belege zu den Angaben auf Ursprungsnachweisen während dreier Jahre aufbewahren; vorbehalten bleiben längere Aufbewahrungsfristen nach den rechtlichen Grundlagen nach Artikel 1.
 
-<sup>2</sup> Wer einen Ursprungsnachweis beantragt, ausfertigt oder den Auftrag dazu gibt und nachträglich feststellt, dass der Ursprungsnachweis zu Unrecht ausgestellt worden ist, muss dies der Eidgenössischen Zollverwaltung (EZV) melden.
+<sup>2</sup> Wer einen Ursprungsnachweis beantragt, ausfertigt oder den Auftrag dazu gibt und nachträglich feststellt, dass der Ursprungsnachweis zu Unrecht ausgestellt worden ist, muss dies dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^16] melden.
 
-<sup>1bis</sup> Die Aufbewahrungsfristen für Belege zu den Angaben auf Ursprungsnachweisen gelten auch für Belege zu den Angaben auf Lieferantenerklärungen nach Artikel 4 Buchstabe f.[^16]
+<sup>1bis</sup> Die Aufbewahrungsfristen für Belege zu den Angaben auf Ursprungsnachweisen gelten auch für Belege zu den Angaben auf Lieferantenerklärungen nach Artikel 4 Buchstabe f.[^17]
 
 # 2. Abschnitt: Verfahren
 
-###### Art. 6 Ausstellen einer WVB oder eines Ersatzursprungszeugnisses <br>Formular A
+###### Art. 6 Ausstellen einer WVB oder eines Ersatzursprungszeugnisses Formular A
 
 <sup>1</sup> Wer eine WVB oder ein Ersatzursprungszeugnis Formular A benötigt, beantragt diese beziehungsweise dieses bei der zuständigen Zollstelle.
 
@@ -82,13 +82,13 @@ Wer einen Ursprungsnachweis beantragt, ausfertigt oder den Auftrag dazu gibt, mu
 
 ###### Art. 7 Nachprüfung
 
-<sup>1</sup> Die EZV behandelt die Gesuche von Behörden des Einfuhrlandes um Nachprüfung von Ursprungsnachweisen nach Massgabe der rechtlichen Grundlagen nach Artikel 1.
+<sup>1</sup> Das BAZG behandelt die Gesuche von Behörden des Einfuhrlandes um Nachprüfung von Ursprungsnachweisen nach Massgabe der rechtlichen Grundlagen nach Artikel 1.
 
-<sup>2</sup> Sie kann von sich aus Ursprungsnachweise auf ihre Richtigkeit hin überprüfen.
+<sup>2</sup> Es kann von sich aus Ursprungsnachweise auf ihre Richtigkeit hin überprüfen.
 
 ###### Art. 8 Auskünfte und Augenschein
 
-Soweit es die Abklärung der Ursprungsverhältnisse erfordert, kann die EZV bei Personen, die einen Ursprungsnachweis beantragen, ausfertigen oder den Auftrag dazu geben:
+Soweit es die Abklärung der Ursprungsverhältnisse erfordert, kann das BAZG bei Personen, die einen Ursprungsnachweis beantragen, ausfertigen oder den Auftrag dazu geben:
 
 - a. Auskünfte einholen;
 - b. Einsicht in Bücher, Geschäftspapiere, Urkunden und Unterlagen zu Herstellungsvorgängen nehmen; und
@@ -102,7 +102,7 @@ Soweit es die Abklärung der Ursprungsverhältnisse erfordert, kann die EZV bei 
 
 <sup>3</sup> Stellen die Handelskammern eine Widerhandlung gegen diese Verordnung fest oder haben sie Grund für einen entsprechenden Verdacht, so benachrichtigen sie unverzüglich die zuständige Zollkreisdirektion.
 
-###### Art. 10 Aufgaben der EZV
+###### Art. 10 Aufgaben des BAZG
 
 <sup>1</sup> Die Oberzolldirektion beaufsichtigt die Handelskammern in Bezug auf deren Tätigkeit nach dieser Verordnung.
 
@@ -110,11 +110,11 @@ Soweit es die Abklärung der Ursprungsverhältnisse erfordert, kann die EZV bei 
 
 <sup>3</sup> Die Zollkreisdirektion überwacht das Ausfertigen von Ursprungsnachweisen durch den ermächtigten Ausführer.
 
-<sup>4</sup> Die EZV kann den Ausführer bei der Aneignung der für ermächtigte Ausführer notwendigen Kenntnisse unterstützen.
+<sup>4</sup> Das BAZG kann den Ausführer bei der Aneignung der für ermächtigte Ausführer notwendigen Kenntnisse unterstützen.
 
 ###### Art. 11 Gebühren
 
-<sup>1</sup> Die Gebühren der EZV richten sich nach der Verordnung vom 4. April 2007<sup>[^17]</sup> über die Gebühren der Zollverwaltung.
+<sup>1</sup> Die Gebühren des BAZG richten sich nach der Verordnung vom 4. April 2007<sup>[^18]</sup> über die Gebühren des Bundesamts für Zoll und Grenzsicherheit.
 
 <sup>2</sup> Die Handelskammern erheben für Leistungen im Rahmen des Vollzugs dieser Verordnung Gebühren nach der Verordnung vom 4. April 2007 über die Gebühren der Zollverwaltung. Die Gebühren fliessen den Handelskammern zu.
 
@@ -122,7 +122,7 @@ Soweit es die Abklärung der Ursprungsverhältnisse erfordert, kann die EZV bei 
 
 ###### Art. 12 Bewilligung
 
-Wer Ursprungsnachweise als ermächtigter Ausführer ausfertigen möchte, braucht dazu die Bewilligung der EZV.
+Wer Ursprungsnachweise als ermächtigter Ausführer ausfertigen möchte, braucht dazu die Bewilligung des BAZG.
 
 ###### Art. 13 Voraussetzungen
 
@@ -151,7 +151,7 @@ Sie kann bei Bedarf:
 Sie berücksichtigt, ob der Ausführer innerhalb der letzten drei Jahre vor der Einreichung des Gesuchs:
 
 - a. eine Widerhandlung gegen diese Verordnung begangen hat;
-- b. eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug der EZV obliegt.
+- b. eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug dem BAZG obliegt.
 
 <sup>4</sup> Erfüllt der Ausführer die Voraussetzungen nach Artikel 13, so erteilt die Zollkreisdirektion ihm kostenlos die unbefristete Bewilligung, Ursprungsnachweise als ermächtigter Ausführer auszufertigen, und weist ihm eine Bewilligungsnummer zu.
 
@@ -164,7 +164,7 @@ Sie kann die Bewilligung:
 - a. für alle Niederlassungen des ermächtigten Ausführers erteilen;
 - b. auf einzelne Niederlassungen des ermächtigten Ausführers beschränken.
 
-<sup>7</sup> Sie entscheidet spätestens 60 Tage nach Erhalt der vollständigen Unterlagen über die Bewilligung.[^18]
+<sup>7</sup> Sie entscheidet spätestens 60 Tage nach Erhalt der vollständigen Unterlagen über die Bewilligung.[^19]
 
 ###### Art. 15 Verweigerung der Bewilligung
 
@@ -181,18 +181,18 @@ Der ermächtigte Ausführer hat folgende Pflichten:
 - a. Er stellt sicher, dass die Voraussetzungen nach Artikel 13 erfüllt bleiben.
 - b. Er sorgt dafür, dass die nach Artikel 13 Buchstabe c verantwortlichen Personen über die notwendigen Kenntnisse verfügen und sich regelmässig fachlich weiterbilden.
 - c.
-  Er wirkt bei Kontrollen der EZV mit, indem er insbesondere:
+  Er wirkt bei Kontrollen des BAZG mit, indem er insbesondere:
   - 1. Einsicht in die Herstellungsvorgänge gewährt;
   - 2. Abläufe offenlegt;
   - 3. Geschäftsdokumente und Unterlagen bereitstellt und herausgibt;
   - 4. Auskunft erteilt;
-  - 5. bei umfangreichen Überprüfungen die benötigten Daten in der von der EZV verlangten Form elektronisch zur Verfügung stellt.
-- d. Er unterstützt die EZV bei der Erstellung einer Risikoanalyse, indem er die notwendigen Angaben liefert.
-- e. Er befolgt die von der EZV erteilten Weisungen und trifft die erforderlichen Massnahmen.
+  - 5. bei umfangreichen Überprüfungen die benötigten Daten in der vom BAZG verlangten Form elektronisch zur Verfügung stellt.
+- d. Er unterstützt das BAZG bei der Erstellung einer Risikoanalyse, indem er die notwendigen Angaben liefert.
+- e. Er befolgt die vom BAZG erteilten Weisungen und trifft die erforderlichen Massnahmen.
 - f.
   Er teilt der Zollkreisdirektion unverzüglich mit:
   - 1. Änderungen der Voraussetzungen nach Artikel 13;
-  - 2. Angaben, die für die EZV für den Vollzug dieser Verordnung von Bedeutung sein könnten.
+  - 2. Angaben, die für das BAZG für den Vollzug dieser Verordnung von Bedeutung sein könnten.
 
 ###### Art. 18 Entzug der Bewilligung
 
@@ -202,17 +202,17 @@ Die Zollkreisdirektion entzieht dem ermächtigten Ausführer die Bewilligung, we
 
 - a. die Voraussetzungen nach Artikel 13 nicht mehr erfüllt;
 - b. gegen eine Pflicht nach Artikel 17 verstösst; oder
-- c. Bedingungen und Auflagen der EZV nicht einhält.
+- c. Bedingungen und Auflagen des BAZG nicht einhält.
 
 <sup>2</sup> Vor dem beabsichtigten Entzug der Bewilligung kann dem ermächtigten Ausführer eine angemessene Frist gewährt werden, damit er erforderliche Massnahmen treffen kann, um die Voraussetzungen nach Artikel 13 wieder zu erfüllen sowie die Pflichten, Bedingungen und Auflagen einhalten zu können.
 
-3 Die Zollkreisdirektion kann die Bewilligung entziehen, wenn der ermächtigte Ausführer wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen Vollzug der EZV obliegt.
+<sup>3</sup> Die Zollkreisdirektion kann die Bewilligung entziehen, wenn der ermächtigte Ausführer wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen Vollzug dem BAZG obliegt.
 
-# 3a. Abschnitt:[^19] Verfahren für registrierte Ausführer
+# 3a. Abschnitt:[^20] Verfahren für registrierte Ausführer
 
 ###### Art. 18a Registrierungspflicht
 
-Wer Ursprungserklärungen als registrierter Ausführer ausfertigen möchte, muss sich dazu bei der EZV registrieren lassen.
+Wer Ursprungserklärungen als registrierter Ausführer ausfertigen möchte, muss sich dazu beim BAZG registrieren lassen.
 
 ###### Art. 18b Voraussetzungen für die Registrierung
 
@@ -220,7 +220,7 @@ Um eine Registrierung nach Artikel 18*a* zu erlangen, muss der Ausführer folgen
 
 - a. Der Ausführer ist eine juristische oder natürliche Person mit Sitz oder Wohnsitz in der Schweiz.
 - b. Er ist in der Lage nachzuweisen, dass der ausgeführten Ware die Eigenschaft eines Ursprungserzeugnisses zukommt.
-- c. Er erklärt sich damit einverstanden, dass seine Daten den in Artikel 1 Absatz 2 der VUZPE[^20] genannten Staaten übermittelt werden.
+- c. Er erklärt sich damit einverstanden, dass seine Daten den in Artikel 1 Absatz 2 der VUZPE[^21] genannten Staaten übermittelt werden.
 
 ###### Art. 18c Prüfung, Entscheid, Kosten
 
@@ -241,7 +241,7 @@ Sie kann bei Bedarf:
 
 ###### Art. 18d Rechte des registrierten Ausführers
 
-Der registrierte Ausführer kann nach Massgabe der rechtlichen Grundlagen nach der VUZPE[^21] Ursprungserklärungen ausfertigen.
+Der registrierte Ausführer kann nach Massgabe der rechtlichen Grundlagen nach der VUZPE[^22] Ursprungserklärungen ausfertigen.
 
 ###### Art. 18e Pflichten des registrierten Ausführers
 
@@ -249,13 +249,13 @@ Der registrierte Ausführer hat folgende Pflichten:
 
 - a. Er teilt der Zollkreisdirektion Änderungen, welche die Erfüllung der Voraussetzungen nach Artikel 18*b* betreffen, unverzüglich mit.
 - b.
-  Er wirkt bei Kontrollen der EZV mit, indem er insbesondere:
+  Er wirkt bei Kontrollen des BAZG mit, indem er insbesondere:
   - 1. Einsicht in allfällige Herstellungsvorgänge gewährt;
   - 2. Abläufe offenlegt;
   - 3. Geschäftsdokumente und Unterlagen bereitstellt und herausgibt;
   - 4. Auskunft erteilt;
-  - 5. bei umfangreichen Überprüfungen die benötigten Daten in der von der EZV verlangten Form elektronisch zur Verfügung stellt.
-- c. Er befolgt die von der EZV erteilten Weisungen und trifft die erforderlichen Massnahmen.
+  - 5. bei umfangreichen Überprüfungen die benötigten Daten in der vom BAZG verlangten Form elektronisch zur Verfügung stellt.
+- c. Er befolgt die vom BAZG erteilten Weisungen und trifft die erforderlichen Massnahmen.
 
 ###### Art. 18f Entzug der Registrierung
 
@@ -273,14 +273,14 @@ Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
 - a. im Zusammenhang mit dem Ausstellen einer WVB EUR.1, einer WVB EUR-MED oder eines Ersatzursprungszeugnisses Formular A unrichtige Angaben macht, erhebliche Tatsachen verschweigt oder unrichtige Belege über erhebliche Tatsachen vorlegt;
 - b. unrichtige Ursprungsnachweise beantragt, ausfertigt oder den Auftrag dazu gibt oder solche verwendet;
-- c.[^22] der Pflicht nach Artikel 5 Absätze 1 Buchstabe b und 1<sup>bis</sup> nicht nachkommt;
-- d. der EZV die Rechte nach Artikel 8 verweigert;
+- c.[^23] der Pflicht nach Artikel 5 Absätze 1 Buchstabe b und 1<sup>bis</sup> nicht nachkommt;
+- d. dem BAZG die Rechte nach Artikel 8 verweigert;
 - e. die Durchführung einer Kontrolle oder eines Augenscheins erschwert, behindert oder verunmöglicht;
 - f. als Organ, Angestellte oder Angestellter, Beauftragte oder Beauftragter einer Handelskammer im Vorprüfungsverfahren zu Unrecht ein Antragsformular visiert.
 
 <sup>2</sup> Handelt der Täter in den Fällen von Absatz 1 Buchstabe a, b oder c fahrlässig, so beträgt die Busse bis zu 20 000 Franken.
 
-<sup>3</sup> Widerhandlungen werden von der EZV nach dem Bundesgesetz vom 22. März 1974[^23] über das Verwaltungsstrafrecht verfolgt und beurteilt.
+<sup>3</sup> Widerhandlungen werden vom BAZG nach dem Bundesgesetz vom 22. März 1974[^24] über das Verwaltungsstrafrecht verfolgt und beurteilt.
 
 <sup>4</sup> Die Verfolgungsverjährung richtet sich nach Artikel 11 Absatz 2 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht.
 
@@ -288,17 +288,17 @@ Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 20 Vollzug
 
-Die EZV ist mit dem Vollzug beauftragt.
+Das BAZG ist mit dem Vollzug beauftragt.
 
 ###### Art. 21 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 28. Mai 1997[^24] über die Ausstellung von Ursprungsnachweisen wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 28. Mai 1997[^25] über die Ausstellung von Ursprungsnachweisen wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### Art. 22 Übergangsbestimmung
 
-Bewilligungen der EZV zum Ausstellen von Ursprungsnachweisen im vereinfachten Verfahren, die vor dem Inkrafttreten dieser Verordnung erteilt wurden, behalten ihre Gültigkeit und gelten als Bewilligung nach Artikel 12 dieser Verordnung. Stellt die Zollkreisdirektion fest, dass der ermächtigte Ausführer die Voraussetzungen nach Artikel 13 nicht erfüllt, so setzt sie ihm eine angemessene Frist.
+Bewilligungen des BAZG zum Ausstellen von Ursprungsnachweisen im vereinfachten Verfahren, die vor dem Inkrafttreten dieser Verordnung erteilt wurden, behalten ihre Gültigkeit und gelten als Bewilligung nach Artikel 12 dieser Verordnung. Stellt die Zollkreisdirektion fest, dass der ermächtigte Ausführer die Voraussetzungen nach Artikel 13 nicht erfüllt, so setzt sie ihm eine angemessene Frist.
 
 ###### Art. 23 Inkrafttreten
 
@@ -312,7 +312,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^25]
+…[^26]
 
 [^1]: SR 946.201
 [^2]: SR 632.421.0
@@ -322,20 +322,21 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^6]: SR 946.39
 [^7]: Ausdruck gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4955). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^8]: Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4955).
-[^9]: Ursprungsregeln und Zusammenarbeit der Verwaltungen: in der AS nicht veröffentlicht; Anhang C kann in französischer und englischer Sprache auf den Internetseiten des EFTA-Sekretariats (http://secretariat.efta.int) oder der Zollverwaltung (www.ezv.admin.ch > Dokumentation > Vorschriften > D.30) abgerufen werden.
+[^9]: Ursprungsregeln und Zusammenarbeit der Verwaltungen: in der AS nicht veröffentlicht; Anhang C kann in französischer und englischer Sprache auf den Internetseiten des EFTA-Sekretariats (http://secretariat.efta.int) oder des BAZG (www.bazg.admin.ch > Dokumentation > Vorschriften > D.30) abgerufen werden.
 [^10]: SR 0.632.312.32
-[^11]: Protokoll B über die Bestimmungen des Begriffs Erzeugnisse mit Ursprung oder Ursprungserzeugnisse und über Methoden der Zusammenarbeit der Verwaltungen: in der AS nicht veröffentlicht; das Prot. kann in französischer und englischer Sprache auf den Internetseiten des EFTA-Sekretariats (http://secretariat.efta.int) oder der Zollverwaltung (www.ezv.admin.ch > Dokumentation > Vorschriften > D.30) abgerufen werden.
+[^11]: Protokoll B über die Bestimmungen des Begriffs Erzeugnisse mit Ursprung oder Ursprungserzeugnisse und über Methoden der Zusammenarbeit der Verwaltungen: in der AS nicht veröffentlicht; das Prot. kann in französischer und englischer Sprache auf den Internetseiten des EFTA-Sekretariats (http://secretariat.efta.int) oder des BAZG (www.bazg.admin.ch > Dokumentation > Vorschriften > D.30) abgerufen werden.
 [^12]: SR 0.632.317.581
 [^13]: Eingefügt durch Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4955).
 [^14]: SR 946.39
 [^15]: Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 713).
-[^16]: Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 713).
-[^17]: SR 631.035
-[^18]: Fassung gemäss Ziff. I 8 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^19]: Eingefügt durch Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4955).
-[^20]: SR 946.39
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^17]: Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 713).
+[^18]: SR 631.035
+[^19]: Eingefügt durch Ziff. I 8 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^20]: Eingefügt durch Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4955).
 [^21]: SR 946.39
-[^22]: Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 713).
-[^23]: SR 313.0
-[^24]: [AS 1997 1382, 2005 2289 Ziff. II, 2006 1079, 2007 1469 Anhang 4 Ziff. 21, 2008 1833 Anhang Ziff. 2]
-[^25]: Die Änderungen können unter AS 2012 3477 konsultiert werden.
+[^22]: SR 946.39
+[^23]: Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 713).
+[^24]: SR 313.0
+[^25]: [AS 1997 1382; 2005 2289 Ziff. II; 2006 1079; 2007 1469 Anhang 4 Ziff. 21; 2008 1833 Anhang Ziff. 2]
+[^26]: Die Änderungen können unter AS 2012 3477 konsultiert werden.

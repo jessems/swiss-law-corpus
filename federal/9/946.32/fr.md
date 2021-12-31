@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/393"
 title: "Ordonnance du 23 mai 2012 sur la délivrance des preuves d'origine (ODPO)"
 short: "ODPO"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-393-20170101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-393-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la délivrance des preuves d’origine
 
 (ODPO)
 
-du 23 mai 2012 (Etat le 1<sup>er</sup> janvier 2017)
+du 23 mai 2012 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -30,7 +30,7 @@ arrête:
 
 Sur le territoire douanier, les preuves d’origine doivent être délivrées conformément aux dispositions:
 
-- a. des accords internationaux cités à l’annexe 1 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^2] et à l’annexe 1 de l’ordonnance du 27 juin 1995 sur le libre-échange 2[^3]; et
+- a. des accords internationaux cités à l’annexe 1 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^2] et à l’annexe 1 de l’ordonnance du 27 juin 1995 sur le libre-échange 2[^3], et
 - b. de l’ordonnance du 30 mars 2011 relative aux règles d’origine[^4].
 
 ###### Art. 2 Droit applicable
@@ -52,8 +52,8 @@ Sont réputés preuves d’origine au sens de la présente ordonnance:
 - a. les certificats de circulation des marchandises (CCM) EUR. 1 et EUR-MED qui sont demandés par l’exportateur ou son représentant et délivrés par le bureau de douane;
 - b. les certificats d’origine de remplacement (formule A) qui sont demandés par l’exportateur ou son représentant et délivrés par le bureau de douane;
 - c.[^7] les déclarations d’origine et déclarations d’origine EUR-MED qui, conformément aux bases juridiques visées à l’art. 1, let. a, sont établies par l’exportateur ou, pour autant que ces bases juridiques le prévoient, par un représentant de l’exportateur;
-- d. les déclarations au sens des art. 16, al. 3, et 21 de l’annexe C[^8] de l’accord de libre-échange du 26 janvier 2008 entre les Etats de l’AELE et le Canada[^9] qui sont établies par l’exportateur;
-- e. les déclarations du fournisseur au sens de l’art. 27*a* du protocole B[^10] de l’accord de libre-échange du 17 décembre 2004 entre les Etats de l’AELE et la République Tunisienne[^11] qui sont établies par l’exportateur;
+- d. les déclarations au sens des art. 16, al. 3, et 21 de l’annexe C[^8] de l’accord de libre-échange du 26 janvier 2008 entre les États de l’AELE et le Canada[^9] qui sont établies par l’exportateur;
+- e. les déclarations du fournisseur au sens de l’art. 27*a* du protocole B[^10] de l’accord de libre-échange du 17 décembre 2004 entre les États de l’AELE et la République Tunisienne[^11] qui sont établies par l’exportateur;
 - f. les déclarations concernant le caractère originaire des marchandises qui sont établies par des fournisseurs suisses à l’intention de leurs clients suisses (déclarations du fournisseur);
 - g.[^12] les déclarations d’origine et déclarations d’origine de remplacement qui sont établies par l’exportateur enregistré conformément à l’OROPD[^13].
 
@@ -68,7 +68,7 @@ Quiconque demande ou établit une preuve d’origine, ou charge un tiers de le f
 
 <sup>1bis</sup> Les durées de conservation valables pour les justificatifs relatifs aux indications figurant sur les preuves d’origine s’appliquent également aux justificatifs relatifs aux indications figurant sur les déclarations du fournisseur visées à l’art. 4, let. f.[^15]
 
-<sup>2</sup> Quiconque demande ou établit une preuve d’origine, ou charge un tiers de le faire, et constate a posteriori que la preuve d’origine a été délivrée à tort doit le signaler à l’Administration fédérale des douanes (AFD).
+<sup>2</sup> Quiconque demande ou établit une preuve d’origine, ou charge un tiers de le faire, et constate a posteriori que la preuve d’origine a été délivrée à tort doit le signaler à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^16].
 
 # Section 2 Procédure
 
@@ -82,16 +82,16 @@ Quiconque demande ou établit une preuve d’origine, ou charge un tiers de le f
 
 ###### Art. 7 Contrôle subséquent
 
-<sup>1</sup> L’AFD traite les demandes, adressées par les autorités du pays d’importation, de contrôle subséquent des preuves d’origine conformément aux bases juridiques visées à l’art. 1.
+<sup>1</sup> L’OFDF traite les demandes, adressées par les autorités du pays d’importation, de contrôle subséquent des preuves d’origine conformément aux bases juridiques visées à l’art. 1.
 
-<sup>2</sup> Elle peut procéder au contrôle de l’exactitude de preuves d’origine de sa propre initiative.
+<sup>2</sup> Il peut procéder au contrôle de l’exactitude de preuves d’origine de sa propre initiative.
 
 ###### Art. 8 Renseignements et inspections
 
-Dans la mesure où l’élucidation de l’origine le requiert, l’AFD est habilitée, auprès des personnes qui demandent ou établissent une preuve d’origine, ou chargent un tiers de le faire:
+Dans la mesure où l’élucidation de l’origine le requiert, l’OFDF est habilité, auprès des personnes qui demandent ou établissent une preuve d’origine, ou chargent un tiers de le faire:
 
 - a. à demander des renseignements;
-- b. à consulter les livres comptables, papiers d’affaires, pièces et documents relatifs aux processus de fabrication; et
+- b. à consulter les livres comptables, papiers d’affaires, pièces et documents relatifs aux processus de fabrication, et
 - c. à procéder en tout temps et sans préavis à des inspections.
 
 ###### Art. 9 Responsabilité et obligations des chambres de commerce
@@ -102,7 +102,7 @@ Dans la mesure où l’élucidation de l’origine le requiert, l’AFD est habi
 
 <sup>3</sup> Lorsque les chambres de commerce constatent ou ont une raison de soupçonner une infraction à la présente ordonnance, elles en avisent sans délai la direction d’arrondissement des douanes compétente.
 
-###### Art. 10 Tâches de l’AFD
+###### Art. 10 Tâches de l’OFDF
 
 <sup>1</sup> La Direction générale des douanes surveille les activités que les chambres de commerce exercent en vertu de la présente ordonnance.
 
@@ -110,11 +110,11 @@ Dans la mesure où l’élucidation de l’origine le requiert, l’AFD est habi
 
 <sup>3</sup> La direction d’arrondissement des douanes surveille l’établissement de preuves d’origine par l’exportateur agréé.
 
-<sup>4</sup> L’AFD peut aider l’exportateur à acquérir les connaissances propres aux exportateurs agréés.
+<sup>4</sup> L’OFDF peut aider l’exportateur à acquérir les connaissances propres aux exportateurs agréés.
 
-###### Art. 11 Emoluments
+###### Art. 11 Émoluments
 
-<sup>1</sup> Les émoluments perçus par l’AFD se fondent sur l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^16].
+<sup>1</sup> Les émoluments perçus par l’OFDF se fondent sur l’ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières[^17].
 
 <sup>2</sup> Les chambres de commerce perçoivent, pour les prestations fournies en exécution de la présente ordonnance, les émoluments prévus par l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes. Ces émoluments reviennent aux chambres de commerce.
 
@@ -122,7 +122,7 @@ Dans la mesure où l’élucidation de l’origine le requiert, l’AFD est habi
 
 ###### Art. 12 Autorisation
 
-Quiconque désire établir des preuves d’origine en qualité d’exportateur agréé a besoin à cet effet de l’autorisation de l’AFD.
+Quiconque désire établir des preuves d’origine en qualité d’exportateur agréé a besoin à cet effet de l’autorisation de l’OFDF.
 
 ###### Art. 13 Conditions
 
@@ -151,7 +151,7 @@ Elle peut en cas de besoin:
 Elle s’assure que l’exportateur n’a pas, au cours des trois années précédant la présentation de la demande:
 
 - a. commis une infraction à la présente ordonnance;
-- b. commis une infraction grave ou des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’AFD.
+- b. commis une infraction grave ou des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’OFDF.
 
 <sup>4</sup> Si l’exportateur remplit les conditions énoncées à l’art. 13, la direction d’arrondissement des douanes lui octroie gratuitement et pour une durée illimitée l’autorisation d’établir des preuves d’origine en qualité d’exportateur agréé et lui attribue un numéro d’autorisation.
 
@@ -164,7 +164,7 @@ Elle peut:
 - a. octroyer l’autorisation pour tous les établissements de l’exportateur agréé;
 - b. limiter l’autorisation à certains établissements de l’exportateur agréé.
 
-<sup>7</sup> Elle rend sa décision sur l’autorisation au plus tard 60 jours après réception de l’intégralité des documents.[^17]
+<sup>7</sup> Elle rend sa décision sur l’autorisation au plus tard 60 jours après réception de l’intégralité des documents.[^18]
 
 ###### Art. 15 Refus de l’autorisation
 
@@ -181,18 +181,18 @@ L’exportateur agréé a les obligations suivantes:
 - a. il s’assure que les conditions énoncées à l’art. 13 demeurent remplies;
 - b. il veille à ce que les personnes responsables visées à l’art. 13, let. c, disposent des connaissances nécessaires et se perfectionnent régulièrement sur le plan technique;
 - c.
-  il prête son concours lors des contrôles effectués par l’AFD, en particulier:
+  il prête son concours lors des contrôles effectués par l’OFDF, en particulier:
   - 1. en autorisant le contrôle des processus de fabrication,
   - 2. en exposant le déroulement des opérations,
   - 3. en préparant et en produisant des papiers d’affaires et des documents,
   - 4. en fournissant des renseignements,
-  - 5. en mettant à disposition par voie électronique, en cas de contrôle de grande envergure, les données nécessaires sous la forme demandée par l’AFD;
-- d. il soutient l’AFD dans l’établissement d’une analyse des risques en lui fournissant les indications nécessaires;
-- e. il suit les instructions données par l’AFD et prend les mesures nécessaires;
+  - 5. en mettant à disposition par voie électronique, en cas de contrôle de grande envergure, les données nécessaires sous la forme demandée par l’OFDF;
+- d. il soutient l’OFDF dans l’établissement d’une analyse des risques en lui fournissant les indications nécessaires;
+- e. il suit les instructions données par l’OFDF et prend les mesures nécessaires;
 - f.
   il communique immédiatement à la direction d’arrondissement des douanes:
   - 1. toute modification des conditions énoncées à l’art. 13,
-  - 2. les indications susceptibles de revêtir de l’importance aux yeux de l’AFD pour l’exécution de la présente ordonnance.
+  - 2. les indications susceptibles de revêtir de l’importance aux yeux de l’OFDF pour l’exécution de la présente ordonnance.
 
 ###### Art. 18 Retrait de l’autorisation
 
@@ -201,18 +201,18 @@ L’exportateur agréé a les obligations suivantes:
 La direction d’arrondissement des douanes retire l’autorisation à l’exportateur agréé lorsque celui-ci:
 
 - a. ne remplit plus les conditions énoncées à l’art. 13;
-- b. enfreint une obligation énoncée à l’art. 17; ou
-- c. n’observe pas les conditions et les charges fixées par l’AFD.
+- b. enfreint une obligation énoncée à l’art. 17, ou
+- c. n’observe pas les conditions et les charges fixées par l’OFDF.
 
-<sup>2</sup> Lorsqu’elle envisage de retirer l’autorisation à un exportateur agréé, l’AFD peut lui accorder un délai approprié afin qu’il puisse prendre les mesures nécessaires pour remplir de nouveau les conditions énoncées à l’art. 13 et pouvoir remplir ses obligations ainsi que les conditions et les charges fixées par l’AFD.
+<sup>2</sup> Lorsqu’elle envisage de retirer l’autorisation à un exportateur agréé, l’OFDF peut lui accorder un délai approprié afin qu’il puisse prendre les mesures nécessaires pour remplir de nouveau les conditions énoncées à l’art. 13 et pouvoir remplir ses obligations ainsi que les conditions et les charges fixées par l’OFDF.
 
-<sup>3</sup> La direction d’arrondissement des douanes peut retirer l’autorisation si l’exportateur agréé commet des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’AFD.
+<sup>3</sup> La direction d’arrondissement des douanes peut retirer l’autorisation si l’exportateur agréé commet des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’OFDF.
 
-# Section 3a[^18] Procédure pour exportateurs enregistrés
+# Section 3a[^19] Procédure pour exportateurs enregistrés
 
 ###### Art. 18a Obligation d’enregistrement
 
-Quiconque souhaite établir des déclarations d’origine en tant qu’exportateur enregistré doit se faire enregistrer à cet effet auprès de l’AFD.
+Quiconque souhaite établir des déclarations d’origine en tant qu’exportateur enregistré doit se faire enregistrer à cet effet auprès de l’OFDF.
 
 ###### Art. 18b Conditions d’enregistrement
 
@@ -220,7 +220,7 @@ Pour obtenir l’enregistrement visé à l’art. 18*a*, l’exportateur doit re
 
 - a. être une personne morale ou physique dont le siège ou le domicile est en Suisse;
 - b. être en mesure de prouver que la marchandise exportée a le caractère de produit originaire;
-- c. accepter que ses données soient transmises aux Etats désignés à l’art. 1, al. 2, de l’OROPD[^19].
+- c. accepter que ses données soient transmises aux États désignés à l’art. 1, al. 2, de l’OROPD[^20].
 
 ###### Art. 18c Contrôle, décision, frais
 
@@ -241,7 +241,7 @@ Elle peut en cas de besoin:
 
 ###### Art. 18d Droits de l’exportateur enregistré
 
-L’exportateur enregistré peut établir des déclarations d’origine conformément aux bases juridiques visées dans l’OROPD[^20].
+L’exportateur enregistré peut établir des déclarations d’origine conformément aux bases juridiques visées dans l’OROPD[^21].
 
 ###### Art. 18e Obligations de l’exportateur enregistré
 
@@ -249,19 +249,19 @@ L’exportateur enregistré a les obligations suivantes:
 
 - a. il communique immédiatement à la direction d’arrondissement des douanes toute modification qui concerne les conditions énoncées à l’art. 18*b*;
 - b.
-  il prête son concours lors des contrôles effectués par l’AFD, en particulier:
+  il prête son concours lors des contrôles effectués par l’OFDF, en particulier:
   - 1. en autorisant le contrôle des éventuels processus de fabrication,
   - 2. en exposant le déroulement des opérations,
   - 3. en préparant et en produisant des papiers d’affaires et des documents,
   - 4. en fournissant des renseignements,
-  - 5. en mettant à disposition par voie électronique, en cas de contrôle de grande envergure, les données nécessaires sous la forme demandée par l’AFD;
-- c. il suit les instructions données par l’AFD et prend les mesures nécessaires.
+  - 5. en mettant à disposition par voie électronique, en cas de contrôle de grande envergure, les données nécessaires sous la forme demandée par l’OFDF;
+- c. il suit les instructions données par l’OFDF et prend les mesures nécessaires.
 
 ###### Art. 18f Retrait de l’enregistrement
 
 <sup>1</sup> La direction d’arrondissement des douanes retire l’enregistrement à l’exportateur enregistré lorsque celui-ci ne remplit plus les conditions énoncées à l’art. 18*b*.
 
-<sup>2</sup> Lorsqu’elle envisage de retirer l’enregistrement à un exportateur enregistré, l’AFD peut lui accorder un délai approprié afin qu’il puisse prendre les mesures nécessaires pour remplir de nouveau les conditions énoncées à l’art. 18*b*.
+<sup>2</sup> Lorsqu’elle envisage de retirer l’enregistrement à un exportateur enregistré, l’OFDF peut lui accorder un délai approprié afin qu’il puisse prendre les mesures nécessaires pour remplir de nouveau les conditions énoncées à l’art. 18*b*.
 
 # Section 4 Infractions
 
@@ -273,14 +273,14 @@ Est puni d’une amende de 40 000 francs au plus quiconque, intentionnellement:
 
 - a. donne des indications inexactes, passe sous silence des faits importants ou présente des pièces inexactes concernant des faits importants en relation avec la délivrance d’un CCM EUR. 1, d’un CCM EUR-MED ou d’un certificat d’origine de remplacement (formule A);
 - b. demande ou établit des preuves d’origine inexactes, charge un tiers de le faire ou en utilise;
-- c.[^21] ne se conforme pas à l’obligation énoncée à l’art. 5, al. 1, let. b, et 1<sup>bis</sup>;
-- d. refuse à l’AFD les droits énoncés à l’art. 8;
+- c.[^22] ne se conforme pas à l’obligation énoncée à l’art. 5, al. 1, let. b, et 1<sup>bis</sup>;
+- d. refuse à l’OFDF les droits énoncés à l’art. 8;
 - e. complique, entrave ou empêche l’exécution d’un contrôle ou d’une inspection;
 - f. en qualité d’organe, d’employé ou de mandataire d’une chambre de commerce, appose indûment un visa sur une formule de demande lors de l’examen préalable.
 
 <sup>2</sup> Si, dans les cas énoncés à l’al. 1, let. a, b ou c, l’auteur de l’infraction agit par négligence, l’amende se monte à 20 000 francs au plus.
 
-<sup>3</sup> Les infractions sont poursuivies et jugées par l’AFD conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^22].
+<sup>3</sup> Les infractions sont poursuivies et jugées par l’OFDF conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^23].
 
 <sup>4</sup> La prescription de la poursuite est régie par l’art. 11, al. 2, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
 
@@ -288,17 +288,17 @@ Est puni d’une amende de 40 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 20 Exécution
 
-L’AFD est chargée de l’exécution.
+L’OFDF est chargé de l’exécution.
 
 ###### Art. 21 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’ordonnance du 28 mai 1997 sur l’établissement des preuves d’origine[^23] est abrogée.
+<sup>1</sup> L’ordonnance du 28 mai 1997 sur l’établissement des preuves d’origine[^24] est abrogée.
 
 <sup>2</sup> La modification du droit en vigueur est réglée en annexe.
 
 ###### Art. 22 Disposition transitoire
 
-Les autorisations d’établissement de preuves d’origine en procédure simplifiée octroyées par l’AFD avant l’entrée en vigueur de la présente ordonnance restent valables et sont réputées autorisations au sens de l’art. 12 de la présente ordonnance. Si la direction d’arrondissement des douanes constate que l’exportateur agréé ne remplit pas les conditions énoncées à l’art. 13, elle lui impartit un délai approprié pour y remédier.
+Les autorisations d’établissement de preuves d’origine en procédure simplifiée octroyées par l’OFDF avant l’entrée en vigueur de la présente ordonnance restent valables et sont réputées autorisations au sens de l’art. 12 de la présente ordonnance. Si la direction d’arrondissement des douanes constate que l’exportateur agréé ne remplit pas les conditions énoncées à l’art. 13, elle lui impartit un délai approprié pour y remédier.
 
 ###### Art. 23 Entrée en vigueur
 
@@ -310,7 +310,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^24]
+…[^25]
 
 [^1]: RS 946.201
 [^2]: RS 632.421.0
@@ -319,20 +319,21 @@ Annexe
 [^5]: Introduite par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4955).
 [^6]: RS 946.39
 [^7]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4955).
-[^8]: «Règles d’origine et coopération administrative»: non publiée dans le RO; l’annexe peut être consultée en français et en anglais sur le site Internet du secrétariat de l’AELE http://secretariat.efta.int, ou sur le site Internet de l’administration des douanes www.ezv.admin.ch > Documentation > Prescriptions > D. 30.
+[^8]: «Règles d’origine et coopération administrative»: non publiée dans le RO; l’annexe peut être consultée en français et en anglais sur le site Internet du secrétariat de l’AELE http://secretariat.efta.int, ou sur le site Internet de l’OFDF (www.ofdf.admin.ch > Documentation > Prescriptions > D. 30).
 [^9]: RS 0.632.312.32
-[^10]: Prot. B relatif à la définition de la notion de produits originaires et aux méthodes de coopération administrative: non publié dans le RO; le Prot. peut être consulté en français et en anglais sur le site Internet du secrétariat de l’AELE http://secretariat.efta.int ou sur le site Internet de l’administration des douanes www.ezv.admin.ch > Documentation > Prescriptions > D. 30.
+[^10]: Prot. B relatif à la définition de la notion de produits originaires et aux méthodes de coopération administrative: non publié dans le RO; le Prot. peut être consulté en français et en anglais sur le site Internet du secrétariat de l’AELE http://secretariat.efta.int ou sur le site Internet de l’OFDF (www.ofdf.admin.ch > Documentation > Prescriptions > D. 30).
 [^11]: RS 0.632.317.581
 [^12]: Introduite par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4955).
 [^13]: RS 946.39
 [^14]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 713).
 [^15]: Introduit par le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 713).
-[^16]: RS 631.035
-[^17]: Introduit par le ch. I 8 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^18]: Introduite par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4955).
-[^19]: RS 946.39
+[^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^17]: RS 631.035
+[^18]: Introduit par le ch. I 8 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^19]: Introduite par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4955).
 [^20]: RS 946.39
-[^21]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 713).
-[^22]: RS 313.0
-[^23]: [RO 1997 1382, 2005 2289 ch. II, 2006 1079, 2007 1469 annexe 4 ch. 21, 2008 1833 annexe ch. 2]
-[^24]: Les mod. peuvent être consultées au RO 2012 3477.
+[^21]: RS 946.39
+[^22]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 713).
+[^23]: RS 313.0
+[^24]: [RO 1997 1382, 2005 2289 ch. II, 2006 1079, 2007 1469 annexe 4 ch. 21, 2008 1833 annexe ch. 2]
+[^25]: Les mod. peuvent être consultées au RO 2012 3477.
