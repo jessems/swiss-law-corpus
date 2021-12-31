@@ -4,8 +4,8 @@ sr: "0.360.514.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/80"
 title: "Accordo del 3 dicembre 2008 tra il Consiglio federale svizzero e il Principato del Liechtenstein sulla cooperazione di polizia nell'area di confine (con all.)"
 lang: "it"
-version: "2011-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/80/20111219/it/xml/fedlex-data-admin-ch-eli-cc-2012-80-20111219-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/80/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-80-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Accordo<br>tra il Consiglio federale svizzero e<br>il Principato del Liechtenstein sulla cooperazione di polizia nell’area di confine
 
-Concluso il 3 dicembre 2008
+Concluso il 3 dicembre 2008<br>Applicato provvisoriamente dal 12 dicembre 2008[^1]<br>Entrato in vigore il 19 dicembre 2011[^2]
 
-Applicato provvisoriamente dal 12 dicembre 2008[^1]
-
-Entrato in vigore il 19 dicembre 2011[^2]
-
-(Stato 19 dicembre 2011)
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero<br>e <br>il Governo del Principato del Liechtenstein,
 
@@ -33,7 +29,7 @@ hanno convenuto quanto segue:
 
 ###### Art. 1 Scopo e oggetto
 
-Il presente Accordo disciplina la cooperazione fra l’Amministrazione federale delle dogane (AFD) e la Polizia nazionale nonché l’*Ausländer- und Passamt* (APA) del Liechtenstein. Esso stabilisce più da vicino segnatamente quali sono i compiti e i poteri di polizia dell’AFD sul territorio nazionale del Liechtenstein.
+Il presente Accordo disciplina la cooperazione fra l’Amministrazione federale delle dogane (AFD)[^4] e la Polizia nazionale nonché l’*Ausländer- und Passamt* (APA) del Liechtenstein. Esso stabilisce più da vicino segnatamente quali sono i compiti e i poteri di polizia dell’AFD sul territorio nazionale del Liechtenstein.
 
 ###### Art. 2 Esercizio dei poteri di polizia
 
@@ -136,7 +132,7 @@ Legislazione sugli stranieri
 
 Norme di circolazione stradale nelle aree degli uffici doganali
 
-- 1. Infrazioni alla LCStr[^4] contemplate dalla legge sulle multe disciplinari[^5]
+- 1. Infrazioni alla LCStr[^5] contemplate dalla legge sulle multe disciplinari[^6]
 - 2. Verbali delle infrazioni notificate
 - 3. Rilevatori di radar
 
@@ -175,5 +171,6 @@ Controlli del denaro contante
 [^1]: RU 2009 977
 [^2]: Con l’Acc. quadro, sulla base della notifica del Liechtenstein del 13 dic. 2011 e della notifica svizzera del 23 nov. 2009, e in quanto l’acquis di Schengen è entrato in vigore per entrambe le Parti contraenti (per il Liechtenstein il 19 dic. 2011).
 [^3]: RS 0.360.514.2
-[^4]: LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01).
-[^5]: L del 24 giu. 1970 sulle multe disciplinari (RS 741.03).
+[^4]: Con effetto dal 1° gen. 2022: Ufficio federale della dogana e della sicurezza dei confini (UDSC) (RU 2021 589).
+[^5]: LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01).
+[^6]: L del 24 giu. 1970 sulle multe disciplinari (RS 741.03).
