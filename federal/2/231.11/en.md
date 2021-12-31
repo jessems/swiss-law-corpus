@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordinance of 26 April 1993 on Copyright and Related Rights (Copyright Ordinance, CopO)"
 short: "CopO"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20180101/en/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20180101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20220101-en-xml-10.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Copyright and Related Rights
 
 (Copyright Ordinance, CopO)
 
-of 26 April 1993 (Status as of 1 January 2018)
+of 26 April 1993 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -220,63 +220,63 @@ The permitted use of a computer program in accordance with Article 12 paragraph 
 
 ###### Art. 17a[^23]
 
-# Chapter 3 Assistance provided by the Customs Administration
+# Chapter 3 Assistance provided by the Federal Office for Customs and Border Security[^24]
 
-###### Art. 18[^24] Scope
+###### Art. 18[^25] Scope
 
-The assistance provided by the Customs Administration shall extend to the movement of goods into or out of the customs territory if it is suspected that their distribution infringes applicable legislation in Switzerland on copyright and related rights.
+The assistance provided by the Federal Office for Customs and Border Security (FOCBS) shall extend to the movement of goods into or out of the customs territory if it is suspected that their distribution infringes applicable legislation in Switzerland on copyright and related rights.
 
 ###### Art. 19 Application for assistance
 
-<sup>1</sup> The holders of the copyright or related rights or licensees entitled to initiate proceedings (applicants) must submit the application for assistance to the Directorate General of Customs.[^25]
+<sup>1</sup> The holders of the copyright or related rights or licensees entitled to initiate proceedings (applicants) must submit the application for assistance to the Directorate General of Customs.[^26]
 
-<sup>1bis</sup> <sup></sup>The Directorate General of Customs shall make a decision on the application no later than 40 days after receipt of the complete documentation.[^26]
+<sup>1bis</sup> <sup></sup>The Directorate General of Customs shall make a decision on the application no later than 40 days after receipt of the complete documentation.[^27]
 
 <sup>2</sup> The application is valid for a period of two years unless a shorter period of validity is requested. It may be renewed.
 
 ###### Art. 20 Withholding of goods
 
-<sup>1</sup> If the customs office withholds goods, it shall retain the goods for a fee or shall place them in the custody of a third party at the cost of the applicant.[^27]
+<sup>1</sup> If the customs office withholds goods, it shall retain the goods for a fee or shall place them in the custody of a third party at the cost of the applicant.[^28]
 
-<sup>2</sup> It shall provide the applicant with the name and address of the declarant, holder or owner, a precise description, and details of the quantity and the sender of the goods withheld in Switzerland or abroad.[^28]
+<sup>2</sup> It shall provide the applicant with the name and address of the declarant, holder or owner, a precise description, and details of the quantity and the sender of the goods withheld in Switzerland or abroad.[^29]
 
-<sup>3</sup> If it is established prior to the expiry of the time limit under Article 77 paragraph 2 or paragraph 2<sup>bis</sup>[^29] CopA that the applicant will be unable to obtain preliminary measures, the goods shall be released immediately.[^30]
+<sup>3</sup> If it is established prior to the expiry of the time limit under Article 77 paragraph 2 or paragraph 2<sup>bis</sup>[^30] CopA that the applicant will be unable to obtain preliminary measures, the goods shall be released immediately.[^31]
 
-###### Art. 20a[^31] Samples
+###### Art. 20a[^32] Samples
 
-<sup>1</sup> The applicant may request that samples are handed over or delivered to them for examination or that the goods are inspected. Instead of samples, the Customs Administration may provide the applicant with photographs of the goods withheld if this enables the applicant to assess the goods.
+<sup>1</sup> The applicant may request that samples are handed over or delivered to them for examination or that the goods are inspected. Instead of samples, the FOCBS may provide the applicant with photographs of the goods withheld if this enables the applicant to assess the goods.
 
 <sup>2</sup> The request may be submitted with the application for assistance to the Directorate General of Customs or, while the goods are being withheld, directly to the customs office that is withholding the goods.
 
-###### Art. 20b[^32] Safeguarding of manufacturing and trade secrets
+###### Art. 20b[^33] Safeguarding of manufacturing and trade secrets
 
-<sup>1</sup> The Customs Administration shall inform the declarant, holder or owner of the goods of the possibility of submitting a reasoned request for refusal to take samples. It shall set a suitable time limit for him or her to submit the request.
+<sup>1</sup> The FOCBS shall inform the declarant, holder or owner of the goods of the possibility of submitting a reasoned request for refusal to take samples. It shall set a suitable time limit for him or her to submit the request.
 
-<sup>2</sup> If the Customs Administration permits the applicant to inspect the withheld goods, it shall take appropriate consideration of the interests of the applicant and declarant, holder or owner when determining the date of inspection.
+<sup>2</sup> If the FOCBS permits the applicant to inspect the withheld goods, it shall take appropriate consideration of the interests of the applicant and declarant, holder or owner when determining the date of inspection.
 
-###### Art. 20c[^33] Safekeeping of evidence in the event of destruction of goods
+###### Art. 20c[^34] Safekeeping of evidence in the event of destruction of goods
 
-<sup>1</sup> The Customs Administration shall keep the samples collected for a period of one year starting from the date of notification of the declarant, holder or owner in accordance with Article 77 paragraph 1 CopA. After this time limit expires, the Customs Administration shall request the declarant, holder or owner to take possession of the samples or bear the costs of their continued safekeeping. If the declarant, holder or owner is not willing to do so or does not respond to this request within 30 days, the Customs Administration shall destroy the samples.
+<sup>1</sup> The FOCBS shall keep the samples collected for a period of one year starting from the date of notification of the declarant, holder or owner in accordance with Article 77 paragraph 1 CopA. After this time limit expires, the FOCBS shall request the declarant, holder or owner to take possession of the samples or bear the costs of their continued safekeeping. If the declarant, holder or owner is not willing to do so or does not respond to this request within 30 days, the FOCBS shall destroy the samples.
 
-<sup>2</sup> Instead of collecting samples, the Customs Administration may take photographs of the destroyed goods, provided this serves the purpose of preserving evidence.
+<sup>2</sup> Instead of collecting samples, the FOCBS may take photographs of the destroyed goods, provided this serves the purpose of preserving evidence.
 
-###### Art. 21[^34] Fees
+###### Art. 21[^35] Fees
 
-The fees for assistance provided by the Customs Administration are governed by the Ordinance of 4 April 2007[^35] on Federal Customs Administration Charges.
+The fees for assistance provided by the FOCBS are governed by the Ordinance of 4 April 2007[^36] on Federal Customs Administration Charges.
 
 # Chapter 4 …
 
-###### Art. 21a–21f[^36]
+###### Art. 21a–21f[^37]
 
-# Chapter 5[^37] Final Provisions
+# Chapter 5[^38] Final Provisions
 
 ###### Art. 22 Repeal of current law
 
 The following are repealed:
 
-- a. the Implementing Ordinance of 7 February 1941[^38] to the Federal Act on the Collection of Copyright Royalties;
-- b. the Ordinance of the FDJP of 8 April 1982[^39] on the Granting of Authorisations for the Exploitation of Copyrights;
-- c. the Regulations of 22 May 1958[^40] of the Federal Arbitration Commission on the Exploitation of Copyrights.
+- a. the Implementing Ordinance of 7 February 1941[^39] to the Federal Act on the Collection of Copyright Royalties;
+- b. the Ordinance of the FDJP of 8 April 1982[^40] on the Granting of Authorisations for the Exploitation of Copyrights;
+- c. the Regulations of 22 May 1958[^41] of the Federal Arbitration Commission on the Exploitation of Copyrights.
 
 ###### Art. 23 Commencement
 
@@ -297,7 +297,7 @@ This Ordinance comes into force on 1 July 1993.
 [^13]: Amended by No I of the O of 25 Oct. 1995, in force since 1 Jan. 1996 (AS 1995 5152).
 [^14]: Amended by No I of the O of 25 Oct. 1995, in force since 1 Jan. 1996 (AS 1995 5152).
 [^15]: Amended by No I of the O of 25 Oct. 1995, in force since 1 Jan. 1996 (AS 1995 5152).
-[^16]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2427).
+[^16]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2427).
 [^17]: SR 172.041.0
 [^18]: SR 172.041.1
 [^19]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2427).
@@ -305,20 +305,21 @@ This Ordinance comes into force on 1 July 1993.
 [^21]: Repealed by No I of the O of 29 Sept. 2017, in effect since 1 Jan. 2018 (AS 2017 6213).
 [^22]: Amended by No I of the O of 29 Sept. 2017, in force since 1 Jan. 2018 (AS 2017 6213).
 [^23]: Inserted by Annex 2 No 3 of the Ordinance on Equality for People with Disabilities of 19 Nov. 2003 (AS 2003 4501). Repealed by No I of the O of 21 Mar. 2008, with effect from 1 July 2008 (AS 2008 2427).
-[^24]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
+[^24]: The name of this administrative unit was amended on 1 Jan. 2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This amendment has been made throughout the text.
 [^25]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^26]: Inserted by No I 1 of the Ordinance of 6 June 2014 on Official Processing Times for Matters within the Jurisdiction of the Federal Customs Administration, in force since 1 Sept. 2014 (AS 2014 2051).
-[^27]: Amended by Annex 4 No 1 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^28]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^29]: Now para. 2 and 3.
-[^30]: Amended by No I of the O of 17 May 1995, in force since 1 July 1995 (AS 1995 1778).
-[^31]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
+[^26]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
+[^27]: Inserted by No I 1 of the Ordinance of 6 June 2014 on Official Processing Times for Matters within the Jurisdiction of the Federal Customs Administration, in force since 1 Sept. 2014 (AS 2014 2051).
+[^28]: Amended by Annex 4 No 1 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^29]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
+[^30]: Now para. 2 and 3.
+[^31]: Amended by No I of the O of 17 May 1995, in force since 1 July 1995 (AS 1995 1778).
 [^32]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
 [^33]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^34]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
-[^35]: SR 631.035
-[^36]: Inserted by No I of the O of 17 May 1995 (AS 1995 1778). Repealed by No I of the O of 21 May 2008, with effect from 1 July 2008 (AS 2008 2427).
-[^37]: Originally Chapter 4.
-[^38]: [BS 2 836; AS 1956 1692, 1978 1692, 1982 523]
-[^39]: [AS 1982 525]
-[^40]: [AS 1958 273]
+[^34]: Inserted by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
+[^35]: Amended by No I of the O of 21 May 2008, in force since 1 July 2008 (AS 2008 2541).
+[^36]: SR 631.035
+[^37]: Inserted by No I of the O of 17 May 1995 (AS 1995 1778). Repealed by No I of the O of 21 May 2008, with effect from 1 July 2008 (AS 2008 2427).
+[^38]: Originally Chapter 4.
+[^39]: [BS 2 836; AS 1956 1692, 1978 1692, 1982 523]
+[^40]: [AS 1982 525]
+[^41]: [AS 1958 273]
