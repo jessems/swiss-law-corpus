@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG)"
 short: "DesG"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2002-226-20190401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-226-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Schutz von Design
 
 (Designgesetz, DesG)
 
-vom 5. Oktober 2001 (Stand am 1. April 2019)
+vom 5. Oktober 2001 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -287,7 +287,7 @@ Die Weiterbehandlung ist ausgeschlossen beim Versäumen der Fristen:
 - a. für die Einreichung des Weiterbehandlungsantrags;
 - b. für die Inanspruchnahme einer Priorität.
 
-## 2. Abschnitt: …
+## 2. Abschnitt: ...
 
 ###### Art. 32[^15]
 
@@ -384,79 +384,79 @@ Das Gericht kann selbst im Falle eines Freispruchs die Einziehung oder Vernichtu
 
 Die Strafverfolgung ist Sache der Kantone.
 
-## 5. Abschnitt: Hilfeleistung der Zollverwaltung
+## 5. Abschnitt: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^25]
 
-###### Art. 46 Anzeige verdächtiger Waren[^25]
+###### Art. 46 Anzeige verdächtiger Waren[^26]
 
-<sup>1</sup> Die Zollverwaltung ist ermächtigt, die Rechtsinhaberin eines hinterlegten Designs zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich hergestellten Gegenständen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^26]
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, die Rechtsinhaberin eines hinterlegten Designs zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich hergestellten Gegenständen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^27]
 
-<sup>2</sup> In diesem Falle ist die Zollverwaltung ermächtigt, die Gegenstände während drei Arbeitstagen zurückzuhalten, damit die Rechtsinhaberin einen Antrag nach Artikel 47 stellen kann.
+<sup>2</sup> In diesem Falle ist das BAZG[^28] ermächtigt, die Gegenstände während drei Arbeitstagen zurückzuhalten, damit die Rechtsinhaberin einen Antrag nach Artikel 47 stellen kann.
 
 ###### Art. 47 Antrag auf Hilfeleistung
 
-<sup>1</sup> Hat die Rechtsinhaberin oder die klageberechtigte Lizenznehmerin beziehungsweise der klageberechtigte Lizenznehmer eines hinterlegten Designs konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich hergestellten Gegenständen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann sie oder er bei der Zollverwaltung schriftlich beantragen, die Freigabe der Gegenstände zu verweigern.[^27]
+<sup>1</sup> Hat die Rechtsinhaberin oder die klageberechtigte Lizenznehmerin beziehungsweise der klageberechtigte Lizenznehmer eines hinterlegten Designs konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich hergestellten Gegenständen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann sie oder er beim BAZG schriftlich beantragen, die Freigabe der Gegenstände zu verweigern.[^29]
 
-<sup>2</sup> Die den Antrag stellende Person (Antragstellerin) muss alle ihr zur Verfügung stehenden Angaben machen, die für den Entscheid der Zollverwaltung erforderlich sind; dazu gehört eine genaue Beschreibung der Gegenstände.
+<sup>2</sup> Die den Antrag stellende Person (Antragstellerin) muss alle ihr zur Verfügung stehenden Angaben machen, die für den Entscheid des BAZG erforderlich sind; dazu gehört eine genaue Beschreibung der Gegenstände.
 
-<sup>3</sup> Die Zollverwaltung entscheidet endgültig über den Antrag. Sie kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
+<sup>3</sup> Das BAZG entscheidet endgültig über den Antrag. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
 
 ###### Art. 48 Zurückbehaltung der Gegenstände
 
-<sup>1</sup> Hat die Zollverwaltung aufgrund eines Antrags nach Artikel 47 Absatz 1 den begründeten Verdacht, dass zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Gegenstände widerrechtlich hergestellt worden sind, so teilt sie dies einerseits der Antragstellerin beziehungsweise dem Antragsteller und andererseits der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise dem Anmelder, Besitzer oder Eigentümer der Gegenstände mit.[^28]
+<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 47 Absatz 1 den begründeten Verdacht, dass zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Gegenstände widerrechtlich hergestellt worden sind, so teilt es dies einerseits der Antragstellerin beziehungsweise dem Antragsteller und andererseits der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise dem Anmelder, Besitzer oder Eigentümer der Gegenstände mit.[^30]
 
-<sup>2</sup> Die Zollverwaltung behält die betreffenden Gegenstände bis zu zehn Arbeitstage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit die Antragstellerin vorsorgliche Massnahmen erwirken kann.
+<sup>2</sup> Das BAZG behält die betreffenden Gegenstände bis zu zehn Arbeitstage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit die Antragstellerin vorsorgliche Massnahmen erwirken kann.
 
-<sup>3</sup> In begründeten Fällen kann die Zollverwaltung die betreffenden Gegenstände während höchstens zehn weiteren Arbeitstagen zurückbehalten.
+<sup>3</sup> In begründeten Fällen kann das BAZG die betreffenden Gegenstände während höchstens zehn weiteren Arbeitstagen zurückbehalten.
 
-###### Art. 48a[^29] Proben oder Muster
+###### Art. 48a[^31] Proben oder Muster
 
-<sup>1</sup> Während des Zurückbehaltens der Gegenstände ist die Zollverwaltung ermächtigt, der Antragstellerin auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihr die Besichtigung der Gegenstände zu gestatten.
+<sup>1</sup> Während des Zurückbehaltens der Gegenstände ist das BAZG ermächtigt, der Antragstellerin auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihr die Besichtigung der Gegenstände zu gestatten.
 
 <sup>2</sup> Die Proben oder Muster werden auf Kosten der Antragstellerin entnommen und versandt.
 
 <sup>3</sup> Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Verbleiben Proben oder Muster bei der Antragstellerin, so unterliegen sie den Bestimmungen der Zollgesetzgebung.
 
-###### Art. 48b[^30] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 48b[^32] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
-<sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 48 Absatz 1 informiert die Zollverwaltung die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 48*a* Absatz 1.
+<sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 48 Absatz 1 informiert das BAZG die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 48*a* Absatz 1.
 
 <sup>2</sup> Die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer kann verlangen, zur Wahrung ihrer beziehungsweise seiner Fabrikations- oder Geschäftsgeheimnisse bei der Besichtigung anwesend zu sein.
 
-<sup>3</sup> Die Zollverwaltung kann auf begründeten Antrag der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
+<sup>3</sup> Das BAZG kann auf begründeten Antrag der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
 
-###### Art. 48c[^31] Antrag auf Vernichtung der Gegenstände
+###### Art. 48c[^33] Antrag auf Vernichtung der Gegenstände
 
-<sup>1</sup> Zusammen mit dem Antrag nach Artikel 47 Absatz 1 kann die Antragstellerin bei der Zollverwaltung schriftlich beantragen, die Gegenstände zu vernichten.
+<sup>1</sup> Zusammen mit dem Antrag nach Artikel 47 Absatz 1 kann die Antragstellerin beim BAZG schriftlich beantragen, die Gegenstände zu vernichten.
 
-<sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt die Zollverwaltung dies der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise dem Anmelder, Besitzer oder Eigentümer im Rahmen der Mitteilung nach Artikel 48 Absatz 1 mit.
+<sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt das BAZG dies der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise dem Anmelder, Besitzer oder Eigentümer im Rahmen der Mitteilung nach Artikel 48 Absatz 1 mit.
 
 <sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 48 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
-###### Art. 48d[^32] Zustimmung
+###### Art. 48d[^34] Zustimmung
 
 <sup>1</sup> Für die Vernichtung der Gegenstände ist die Zustimmung der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers erforderlich.
 
 <sup>2</sup> Die Zustimmung gilt als erteilt, wenn die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer die Vernichtung nicht innerhalb der Fristen nach Artikel 48 Absätze 2 und 3 ausdrücklich ablehnt.
 
-###### Art. 48e[^33] Beweismittel
+###### Art. 48e[^35] Beweismittel
 
-Vor der Vernichtung der Gegenstände entnimmt die Zollverwaltung Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
+Vor der Vernichtung der Gegenstände entnimmt das BAZG Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
-###### Art. 48f[^34] Schadenersatz
+###### Art. 48f[^36] Schadenersatz
 
 <sup>1</sup> Erweist sich die Vernichtung der Gegenstände als unbegründet, so haftet ausschliesslich die Antragstellerin für den entstandenen Schaden.
 
 <sup>2</sup> Hat die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer der Vernichtung schriftlich zugestimmt, so entstehen gegenüber der Antragstellerin auch dann keine Ansprüche auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
-###### Art. 48g[^35] Kosten
+###### Art. 48g[^37] Kosten
 
 <sup>1</sup> Die Vernichtung der Gegenstände erfolgt auf Kosten der Antragstellerin.
 
 <sup>2</sup> Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern nach Artikel 48*e* entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 48*f* Absatz 1.
 
-###### Art. 49[^36] Haftungserklärung und Schadenersatz
+###### Art. 49[^38] Haftungserklärung und Schadenersatz
 
-<sup>1</sup> Ist durch das Zurückbehalten der Gegenstände ein Schaden zu befürchten, so kann die Zollverwaltung das Zurückbehalten davon abhängig machen, dass die Antragstellerin ihr eine Haftungserklärung abgibt. An deren Stelle kann die Zollverwaltung von der Antragstellerin in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
+<sup>1</sup> Ist durch das Zurückbehalten der Gegenstände ein Schaden zu befürchten, so kann das BAZG das Zurückbehalten davon abhängig machen, dass die Antragstellerin ihm eine Haftungserklärung abgibt. An deren Stelle kann das BAZG von der Antragstellerin in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
 <sup>2</sup> Die Antragstellerin muss den Schaden, der durch das Zurückbehalten der Gegenstände und die Entnahme von Proben oder Mustern entstanden ist, ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als unbegründet erweisen.
 
@@ -486,7 +486,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2002[^37]
+Datum des Inkrafttretens: 1. Juli 2002[^39]
 
 Anhang
 
@@ -496,13 +496,13 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 30. März 1900[^38] betreffend die gewerblichen Muster und Modelle wird aufgehoben.
+Das Bundesgesetz vom 30. März 1900[^40] betreffend die gewerblichen Muster und Modelle wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^39]
+...[^41]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -528,18 +528,20 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^22]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^23]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^24]: SR 313.0
-[^25]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^26]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^27]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^28]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^29]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^30]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^25]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^26]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^27]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^28]: Ausdruck gemäss Ziff. I 4 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^29]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^30]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^31]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^32]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^33]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^34]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^35]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^36]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^37]: BRB vom 8. März 2002
-[^38]: [BS 2 873; AS 1956 805, 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang Ziff. 9, 1995 1784 5050 Anhang Ziff. 3]
-[^39]: Die Änderungen können unter AS 2002 1456 konsultiert werden.
+[^36]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^37]: Eingefügt durch Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^38]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^39]: BRB vom 8. März 2002
+[^40]: [BS 2 873; AS 1956 805, 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang Ziff. 9, 1995 1784 5050 Anhang Ziff. 3]
+[^41]: Die Änderungen können unter AS 2002 1456 konsultiert werden.
