@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.405"
 title: "Richtlinien zur Freiwilligenarbeit"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/134087/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23968"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Freiwilligensie namentlich
 arbeit
 a. geeignete und ansprechende Rahmenbedingungen für die Freiwilligen und die Freiwilligenarbeit schaffen,
 b. die Kirchgemeindemitglieder und weitere Personen für die Freiwilligenarbeit gewinnen,
-1. 1. 18 - 99
+1. 1. 22 - 115
 
 1
 
@@ -111,25 +111,30 @@ des Haftungsgesetzes2. Diese Bestimmungen sind sinngemäss anwendbar.
 § 12. Die Kirchgemeinden weisen den Freiwilligen auf Wunsch Ausweis der
 Einsätze
 die geleistete Freiwilligenarbeit schriftlich aus.
-§ 13. Die Kirchenpflegen und die Ansprechpersonen gemäss § 6 Anwendbare
+§ 13.8 1 Die Kirchenpflegen und die Ansprechpersonen gemäss § 6 Anwendbare
 Abs. 1 sowie Pfarrerinnen, Pfarrer und Angestellte orientieren sich bei Bestimmungen
-der Erfüllung ihres Auftrags an diesen Richtlinien und am Leitfaden
-des Kirchenrates zur Freiwilligenarbeit in reformierten Kirchgemeinden.
+der Erfüllung ihres Auftrags an diesen Richtlinien und den Leitfäden
+des Kirchenrates betreffend die Freiwilligenarbeit.
+2 Der Kirchenrat kann die Leitfäden betreffend die Freiwilligenarbeit
+und weitere Regelungen als verbindlich erklären.
 
 C. Rechte und Pflichten der Freiwilligen
 § 14. Der Schutz der Persönlichkeit der Freiwilligen richtet sich Rechte
 nach § 75 der Personalverordnung4 und § 170 der Vollzugsverordnung a. Persönlichzur Personalverordnung5. Diese Bestimmungen sind sinngemäss an- keitsschutz
 wendbar.
-§ 15. Der Ersatz von Sachschäden, die Freiwillige im Zusammen- b. Sachschaden
-hang mit der Freiwilligenarbeit erleiden, richtet sich nach §§ 78 und 79
-der Vollzugsverordnung zur Personalverordnung5. Diese Bestimmungen sind sinngemäss anwendbar.
-1. 1. 18 - 99
+
+1. 1. 22 - 115
 
 3
 
 181.405
 
 Richtlinien zur Freiwilligenarbeit
+
+b. Sachschaden
+
+§ 15. Der Ersatz von Sachschäden, die Freiwillige im Zusammenhang mit der Freiwilligenarbeit erleiden, richtet sich nach §§ 78 und 79
+der Vollzugsverordnung zur Personalverordnung5. Diese Bestimmungen sind sinngemäss anwendbar.
 
 c. Rechtsschutz
 
@@ -156,14 +161,32 @@ zuständigen Person der Kirchgemeinde.
 
 b. Weiterbildung6
 
-§ 19. 1 Die Freiwilligen besuchen Weiterbildungen6, die sie persönlich und fachlich befähigen, Freiwilligenarbeit zu leisten.
-2 Die Kirchgemeinde trägt die Kosten für Weiterbildungen6, welche
-die Freiwilligen auf Anweisung oder mit Bewilligung der Ansprechperson gemäss § 6 Abs. 1 besuchen.
+§ 19.8 1 Die Freiwilligen besuchen Weiterbildungen6, die sie persönlich und fachlich befähigen, Freiwilligenarbeit zu leisten.
+2 Die Kirchenpflege oder der Kirchenrat kann den Besuch einer Weiterbildungsveranstaltung für Freiwillige als verbindlich erklären.
+3 Der Kirchenrat trägt die Kosten einer von ihm als verbindlich erklärten Weiterbildung. Die Kirchgemeinde trägt gemäss § 17 die im Zusammenhang mit einer Weiterbildung anfallenden Auslagen sowie die
+Kosten für Weiterbildungen, welche die Freiwilligen gemäss Abs. 2 auf
+Anweisung der Kirchenpflege oder mit Bewilligung der Ansprechperson gemäss § 6 Abs. 1 besuchen.
 
 c. Schweigepflicht
 
 § 20. Die Freiwilligen unterstehen hinsichtlich ihrer Tätigkeit der
 Schweigepflicht gemäss Art. 22 und 101 KO3.
+
+4
+
+Richtlinien zur Freiwilligenarbeit
+
+181.405
+
+§ 20 a.7 1 Volljährige Freiwillige, die regelmässig mit Minderjähri- d. Privatauszug
+gen oder anderen besonders schutzbedürftigen Personen tätig sind, rei- und Sonderchen dem personalverantwortlichen Mitglied der Kirchenpflege oder der privatauszug
+von der Kirchenpflege bezeichneten Person vor Aufnahme ihrer Tätigkeit und jeweils auf Beginn der Amtsdauer der Pfarrerinnen und Pfarrer
+einen Privatauszug und einen Sonderprivatauszug aus dem Strafregister
+ein.
+2 Der Privatauszug und der Sonderprivatauszug gemäss Abs. 1 dürfen nicht älter als ein Jahr sein.
+3 Die Verpflichtung gemäss Abs. 1 entfällt, wenn sich beim personalverantwortlichen Mitglied der Kirchenpflege oder bei der von der Kirchenpflege bezeichneten Person ein Privatauszug und ein Sonderprivatauszug finden, die nicht älter als zwei Jahre sind.
+4 Die Kirchenpflege kann Freiwillige in begründeten Fällen jederzeit verpflichten, einen aktuellen Privat- und Sonderprivatauszug einzureichen.
+5 Die Kirchgemeinde trägt die Kosten des Privatauszugs und des Sonderprivatauszugs, den Freiwillige gemäss Abs. 1 und 4 einzureichen haben.
 
 D. Schlussbestimmung
 § 21. Diese Richtlinien treten am 1. April 2014 in Kraft.
@@ -179,6 +202,12 @@ LS 170.1.
 5 LS 181.401.
 6 Fassung gemäss B vom 20. September 2017 (OS 72, 617; ABl 2017-10-06). In
 Kraft seit 1. Januar 2018.
+7 Eingefügt durch B vom 25. August 2021 (OS 76, 469; ABl 2021-09-03). In Kraft
+seit 1. Januar 2022.
+8 Fassung gemäss B vom 25. August 2021 (OS 76, 469; ABl 2021-09-03). In Kraft
+seit 1. Januar 2022.
 2
 
-4
+1. 1. 22 - 115
+
+5
