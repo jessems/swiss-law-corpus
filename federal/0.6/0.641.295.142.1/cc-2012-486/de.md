@@ -4,8 +4,8 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Vereinbarung vom 12. Juli 2012 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zum Vertrag betreffend die Mehrwertsteuer im Fürstentum Liechtenstein (mit Anlagen)"
 lang: "de"
-version: "2019-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20191222/de/xml/fedlex-data-admin-ch-eli-cc-2012-486-20191222-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-486-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 12. Juli 2012
 
 In Kraft getreten durch Notenaustausch am 17. August 2012
 
-(Stand am 22. Dezember 2019)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein,
 
@@ -57,7 +57,7 @@ Für den Anspruch auf Vorsteuerabzug ist unerheblich, aus welchem Teil des gemei
 
 <sup>(2)</sup> In Einzelfällen können die Steuerverwaltungen der beiden Vertragsstaaten vereinbaren, Unternehmen im anderen Vertragsstaat als steuerpflichtige Person einzutragen.
 
-<sup>(3)</sup> Die Steuer auf den Einfuhren von Gegenständen wird im gemeinsamen Anwendungsgebiet von der Eidgenössischen Zollverwaltung nach den in der Anlage II zu dieser Vereinbarung aufgeführten Vorschriften erhoben. Änderungen und Ergänzungen der Anlage II erfolgen mit Ausnahme der Zollgesetzgebung nach dem Verfahren gemäss Artikel 1 Absatz 2 des Vertrages.
+<sup>(3)</sup> Die Steuer auf den Einfuhren von Gegenständen wird im gemeinsamen Anwendungsgebiet von der Eidgenössischen Zollverwaltung[^2] nach den in der Anlage II zu dieser Vereinbarung aufgeführten Vorschriften erhoben. Änderungen und Ergänzungen der Anlage II erfolgen mit Ausnahme der Zollgesetzgebung nach dem Verfahren gemäss Artikel 1 Absatz 2 des Vertrages.
 
 ###### Art. 6 Verwaltungspraxis und Steuerregister
 
@@ -67,7 +67,7 @@ Für den Anspruch auf Vorsteuerabzug ist unerheblich, aus welchem Teil des gemei
 
 ###### Art. 7 Poolung der Mehrwertsteuererträge
 
-Die von den Steuerverwaltungen der beiden Vertragsstaaten und von der Eidgenössischen Zollverwaltung verbuchten Mehrwertsteuererträge werden unter Anwendung einheitlicher Kriterien einem beim Eidgenössischen Finanzdepartement errichteten Pool zugeführt.
+Die von den Steuerverwaltungen der beiden Vertragsstaaten und von der Eidgenössischen Zollverwaltung[^3] verbuchten Mehrwertsteuererträge werden unter Anwendung einheitlicher Kriterien einem beim Eidgenössischen Finanzdepartement errichteten Pool zugeführt.
 
 ###### Art. 8 Sicherstellung der Liquidität der Liechtensteinischen <br>Steuerverwaltung
 
@@ -81,13 +81,13 @@ Ergibt sich bei der Liechtensteinischen Steuerverwaltung in einem Monat ein Liqu
 
 ###### Art. 10 Gegenseitige Unterstützung
 
-<sup>(1)</sup> Die Steuerverwaltungen der beiden Vertragsstaaten sowie im Bereich der Einfuhrsteuer die Eidgenössische Zollverwaltung und die Liechtensteinische Steuerverwaltung unterstützen sich gegenseitig in der Erfüllung ihrer Aufgaben.[^2] Sie stellen sich unentgeltlich alle Praxisbekanntmachungen, Formulare und sonstigen zweckdienlichen Unterlagen zu oder gewähren den Zugang zu den Unterlagen.
+<sup>(1)</sup> Die Steuerverwaltungen der beiden Vertragsstaaten sowie im Bereich der Einfuhrsteuer die Eidgenössische Zollverwaltung[^4] und die Liechtensteinische Steuerverwaltung unterstützen sich gegenseitig in der Erfüllung ihrer Aufgaben.[^5] Sie stellen sich unentgeltlich alle Praxisbekanntmachungen, Formulare und sonstigen zweckdienlichen Unterlagen zu oder gewähren den Zugang zu den Unterlagen.
 
 <sup>(2)</sup> Die Steuerverwaltungen der beiden Vertragsstaaten teilen sich gegenseitig Wahrnehmungen über unrichtige, unvollständige oder zu Zweifeln Anlass gebende Selbstveranlagungen der steuerpflichtigen Personen mit, sofern die Interessen des andern Vertragsstaates berührt werden könnten.
 
 <sup>(3)</sup> Zur Kontrolle der Entrichtung und Erhebung der Mehrwertsteuer in Fällen von Artikel 3 Absatz 2 sowie zur Überprüfung von erbrachten und bezogenen Leistungen können Transaktionen auf Verlangen der Eidgenössischen Steuerverwaltung durch die Liechtensteinische Steuerverwaltung auf liechtensteinischem Hoheitsgebiet und auf Verlangen der Liechtensteinischen Steuerverwaltung durch die Eidgenössische Steuerverwaltung im übrigen Anwendungsgebiet überprüft werden.
 
-(3a) In Abweichung von Absatz 3 kann die Steuerverwaltung des einen Vertragsstaats steuerpflichtige Personen, die in ihrem Mehrwertsteuer-Register eingetragen sind, auch auf dem Gebiet des anderen Vertragsstaats kontrollieren. Die Steuerverwaltung des anderen Vertragsstaats ist vorgängig zu informieren.[^3]
+(3a) In Abweichung von Absatz 3 kann die Steuerverwaltung des einen Vertragsstaats steuerpflichtige Personen, die in ihrem Mehrwertsteuer-Register eingetragen sind, auch auf dem Gebiet des anderen Vertragsstaats kontrollieren. Die Steuerverwaltung des anderen Vertragsstaats ist vorgängig zu informieren.[^6]
 
 <sup>(4)</sup> Anstände über die gegenseitige Unterstützung zwischen den Steuerverwaltungen der beiden Vertragsstaaten werden der Gemischten Kommission unterbreitet. Wird hierbei keine Einigung erzielt, ist diese auf diplomatischem Weg zu suchen.
 
@@ -95,9 +95,9 @@ Ergibt sich bei der Liechtensteinischen Steuerverwaltung in einem Monat ein Liqu
 
 <sup>(1)</sup> Die beiden Vertragsstaaten geben einander Daten bekannt, soweit dies für die Durchführung dieser Vereinbarung notwendig ist.
 
-(1<sup>bis</sup>) Die Liechtensteinische Steuerverwaltung kann den in der Eidgenössischen Zollverwaltung mit der Erhebung und dem Einzug der Mehrwertsteuer sowie der Durchführung von Straf- und Verwaltungsverfahren betrauten Personen die Daten im Abrufverfahren zugänglich machen, für die das liechtensteinische Mehrwertsteuergesetz eine Bekanntgabe vorsieht.[^4]
+(1<sup>bis</sup>) Die Liechtensteinische Steuerverwaltung kann den in der Eidgenössischen Zollverwaltung[^7] mit der Erhebung und dem Einzug der Mehrwertsteuer sowie der Durchführung von Straf- und Verwaltungsverfahren betrauten Personen die Daten im Abrufverfahren zugänglich machen, für die das liechtensteinische Mehrwertsteuergesetz eine Bekanntgabe vorsieht.[^8]
 
-(1<sup>ter</sup>) Die Eidgenössische Zollverwaltung kann den in der Liechtensteinischen Steuerverwaltung mit der Erhebung und dem Einzug der Mehrwertsteuer betrauten Personen die Daten im Abrufverfahren zugänglich machen, die bei der Ein- und Ausfuhr von Gegenständen durch im liechtensteinischen Mehrwertsteuer-Register eingetragene Personen zur Zollveranlagung notwendig sind.[^5]
+(1<sup>ter</sup>) Die Eidgenössische Zollverwaltung[^9] kann den in der Liechtensteinischen Steuerverwaltung mit der Erhebung und dem Einzug der Mehrwertsteuer betrauten Personen die Daten im Abrufverfahren zugänglich machen, die bei der Ein- und Ausfuhr von Gegenständen durch im liechtensteinischen Mehrwertsteuer-Register eingetragene Personen zur Zollveranlagung notwendig sind.[^10]
 
 <sup>(2)</sup> Die gestützt auf die vorliegende Vereinbarung übermittelten Daten sind unter Berücksichtigung der in beiden Vertragsstaaten geltenden Datenschutzbestimmungen zu bearbeiten und zu sichern.
 
@@ -111,9 +111,9 @@ Dabei:
 
 <sup>(4)</sup> Die Vertragsstaaten verpflichten sich, die Übermittlung, den Empfang und die Weitergabe von Daten zu verzeichnen und die übermittelten Daten durch angemessene technische und organisatorische Massnahmen gegen unbefugtes Bearbeiten zu schützen. Die für den Datenschutz zuständigen Behörden der beiden Vertragsstaaten überprüfen die Bearbeitung der übermittelten Daten.
 
-<sup>(5)</sup> Der betroffenen Person ist auf Anfrage über die zu ihrer Person vorhandenen Daten sowie über den vorgesehenen Verwendungszweck Auskunft zu erteilen. Die Steuerverwaltungen der beiden Vertragsstaaten sowie die Eidgenössische Zollverwaltung können die Auskunft verweigern, einschränken oder aufschieben, soweit es wegen überwiegender öffentlicher Interessen erforderlich ist oder wenn die Auskunft den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt. Die Auskunft wird durch die Steuerverwaltungen der beiden Vertragsstaaten sowie durch die Eidgenössische Zollverwaltung erteilt, sobald der Grund für die Verweigerung, Einschränkung oder Aufschiebung einer Auskunft weggefallen ist, ausser dies ist unmöglich oder nur mit einem unverhältnismässigen Aufwand möglich.[^6]
+<sup>(5)</sup> Der betroffenen Person ist auf Anfrage über die zu ihrer Person vorhandenen Daten sowie über den vorgesehenen Verwendungszweck Auskunft zu erteilen. Die Steuerverwaltungen der beiden Vertragsstaaten sowie die Eidgenössische Zollverwaltung[^11] können die Auskunft verweigern, einschränken oder aufschieben, soweit es wegen überwiegender öffentlicher Interessen erforderlich ist oder wenn die Auskunft den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt. Die Auskunft wird durch die Steuerverwaltungen der beiden Vertragsstaaten sowie durch die Eidgenössische Zollverwaltung[^12] erteilt, sobald der Grund für die Verweigerung, Einschränkung oder Aufschiebung einer Auskunft weggefallen ist, ausser dies ist unmöglich oder nur mit einem unverhältnismässigen Aufwand möglich.[^13]
 
-###### Art. 12[^7] Rechtsprechung durch das Bundesgericht
+###### Art. 12[^14] Rechtsprechung durch das Bundesgericht
 
 Letztinstanzliche liechtensteinische Entscheidungen über materielle Vorschriften des Mehrwertsteuerrechts können innert 30 Tagen nach Zustellung mit Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Schweizerischen Bundesgericht angefochten werden. Das Verfahren richtet sich nach schweizerischem Recht. Von der Anfechtung ausgenommen sind steuerstrafrechtliche Entscheidungen.
 
@@ -137,7 +137,7 @@ Letztinstanzliche liechtensteinische Entscheidungen über materielle Vorschrifte
 
 ###### Art. 15 Inkrafttreten und Geltungsdauer
 
-<sup>(1)</sup> Diese Vereinbarung ersetzt die Vereinbarung vom 28. November 1994[^8]. Sie tritt dreissig Tage nach dem Tag in Kraft, an dem die Vertragsparteien einander mitgeteilt haben, dass die innerstaatlichen Voraussetzungen für das Inkrafttreten erfüllt sind. Massgebend ist der Tag des Eingangs der letzten Mitteilung.
+<sup>(1)</sup> Diese Vereinbarung ersetzt die Vereinbarung vom 28. November 1994[^15]. Sie tritt dreissig Tage nach dem Tag in Kraft, an dem die Vertragsparteien einander mitgeteilt haben, dass die innerstaatlichen Voraussetzungen für das Inkrafttreten erfüllt sind. Massgebend ist der Tag des Eingangs der letzten Mitteilung.
 
 <sup>(2)</sup> Diese Vereinbarung bleibt so lange in Kraft wie der Vertrag.
 
@@ -152,13 +152,13 @@ Anlage I
 
 # Massgebende schweizerische Mehrwertsteuergesetzgebung
 
-Artikel 1 Absätze 1, 2 Buchstaben a und b und 3, Artikel 3, die Artikel 5–14, Artikel 15 Absätze 1, 2, 4 und 5, die Artikel 16 und 17, Artikel 18 Absätze 1 und 2 Buchstaben a, b und d–l, die Artikel 19 und 20, Artikel 21 Absatz 1, Absatz 2 Ziffern 1–24 und 26–30 sowie Absätze 3–7, die Artikel 22 und 23, Artikel 24 Absätze 1–5 und Absatz 6 Buchstaben a–c, die Artikel 24*a*–36, Artikel 37 Absätze 1, 2, 3 erster Satz, 4 und 5, die Artikel 38–49, Artikel 63, die Artikel 107 und 108, Artikel 112 Absätze 1, 2 erster Satzteil und 3, die Artikel 113–115*a* sowie Artikel 116 Absatz 2 des Bundesgesetzes vom 12. Juni 2009[^9] über die Mehrwertsteuer einschliesslich der gestützt darauf erlassenen Ausführungsverordnungen.
+Artikel 1 Absätze 1, 2 Buchstaben a und b und 3, Artikel 3, die Artikel 5–14, Artikel 15 Absätze 1, 2, 4 und 5, die Artikel 16 und 17, Artikel 18 Absätze 1 und 2 Buchstaben a, b und d–l, die Artikel 19 und 20, Artikel 21 Absatz 1, Absatz 2 Ziffern 1–24 und 26–30 sowie Absätze 3–7, die Artikel 22 und 23, Artikel 24 Absätze 1–5 und Absatz 6 Buchstaben a–c, die Artikel 24*a*–36, Artikel 37 Absätze 1, 2, 3 erster Satz, 4 und 5, die Artikel 38–49, Artikel 63, die Artikel 107 und 108, Artikel 112 Absätze 1, 2 erster Satzteil und 3, die Artikel 113–115*a* sowie Artikel 116 Absatz 2 des Bundesgesetzes vom 12. Juni 2009[^16] über die Mehrwertsteuer einschliesslich der gestützt darauf erlassenen Ausführungsverordnungen.
 
 Anlage II
 
 # Vorschriften zur Einfuhrsteuer
 
-Artikel 50–62 und 64 des Bundesgesetzes vom 12. Juni 2009[^10] über die Mehrwertsteuer.
+Artikel 50–62 und 64 des Bundesgesetzes vom 12. Juni 2009[^17] über die Mehrwertsteuer.
 
 Anlage III
 
@@ -169,12 +169,19 @@ Anlage IV
 # Verteilung der Mehrwertsteuererträge
 
 [^1]: SR 0.641.295.142
-[^2]: Fassung gemäss Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
-[^3]: Eingefügt durch Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
-[^4]: Eingefügt durch Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
-[^5]: Eingefügt durch Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
-[^6]: Fassung gemäss Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
-[^7]: Die Berichtigung vom 11. Okt. 2016 betrifft nur die französische und italienische Sprache (AS 2016 3415).
-[^8]: [AS 1996 1217, 2009 7107]
-[^9]: SR 641.20
-[^10]: SR 641.20
+[^2]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^3]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^4]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^5]: Fassung gemäss Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
+[^6]: Eingefügt durch Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
+[^7]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^8]: Eingefügt durch Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
+[^9]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^10]: Eingefügt durch Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
+[^11]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^12]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^13]: Fassung gemäss Beschluss der Gemischten Kommission vom 29. Mai 2019, in Kraft seit 22. Dez. 2019 (AS 2019 4283).
+[^14]: Die Berichtigung vom 11. Okt. 2016 betrifft nur die französische und italienische Sprache (AS 2016 3415).
+[^15]: [AS 1996 1217; 2009 7107]
+[^16]: SR 641.20
+[^17]: SR 641.20
