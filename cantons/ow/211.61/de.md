@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2021-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/1451/show_as_json"
+version: "2022-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/1547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Einführung des Kindes- und Erwachsenenschutzrechts
 
-vom 03.05.2012 (Stand 01.01.2021)
+vom 03.05.2012 (Stand 01.01.2022)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -146,9 +146,9 @@ beschliesst:
 
 <sup>1</sup> Wenn Gefahr im Verzug liegt, kann die fürsorgerische Unterbringung auch durch die im Kanton zur selbstständigen Berufsausübung zugelassenen Ärztinnen oder Ärzte sowie durch die Chefärztinnen und Chefärzte, die leitenden Ärztinnen und Ärzte und die Oberärztinnen und Oberärzte des Kantonsspitals Obwalden angeordnet werden, längstens jedoch für sechs Wochen.
 
-<sup>2</sup> Die anordnende Ärztin oder der anordnende Arzt stellt den Unterbringungsentscheid unverzüglich der Kindes- und Erwachsenenschutzbehörde zu.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Einrichtung meldet der Kindes- und Erwachsenenschutzbehörde unverzüglich die Entlassung. Sie organisiert mit der Entlassung eine geeignete Nachbetreuung.
+<sup>3</sup> Die Einrichtung organisiert mit der Entlassung eine geeignete Nachbetreuung. \*
 
 ###### Art. 15 Weiterführung der Unterbringung
 
@@ -158,7 +158,7 @@ beschliesst:
 
 ###### Art. 16 Zurückbehaltung freiwillig Eingetretener
 
-<sup>1</sup> Die Bestimmungen in Art. 14 bis 19 dieser Verordnung über die Meldepflichten, die Weiterführung der Unterbringung sowie die Nachbetreuung gelten sinngemäss auch für Fälle der Zurückbehaltung freiwillig Eingetretener durch die Einrichtung.
+<sup>1</sup> Die Bestimmungen in Art. 14 bis 19 dieser Verordnung über die Weiterführung der Unterbringung sowie die Nachbetreuung gelten sinngemäss auch für Fälle der Zurückbehaltung freiwillig Eingetretener durch die Einrichtung. \*
 
 ## 2.3. Nachbetreuung
 
@@ -277,7 +277,8 @@ geändert durch:
 - Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 57), Botschaft und Vorlage des Regierungsrats vom 14. Oktober 2014, Sitzung des Kantonsrats vom 4. Dezember 2014 (23.14.03),
 - Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Vorlage des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
 - Nachtrag vom 1. Juli 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 46), Botschaft und Vorlage des Regierungsrats vom 17. Mai 2016, Sitzung des Kantonsrats vom 1. Juli 2016 (23.16.04)
-- Nachtrag vom 28. Mai 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 17), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Sitzung des Kantonsrats vom 28. Mai 2020 (32.20.01/ 23.20.02)
+- Nachtrag vom 28. Mai 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 17), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Sitzung des Kantonsrats vom 28. Mai 2020 (32.20.01/ 23.20.02),
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
 
 OGS 2012, 30
 
@@ -296,6 +297,9 @@ OGS 2012, 30
 | 28.05.2020 | 01.01.2021 | Art. 23 Abs. 1 | geändert | OGS 2020, 17 |
 | 28.05.2020 | 01.01.2021 | Art. 23 Abs. 2 | geändert | OGS 2020, 17 |
 | 28.05.2020 | 01.01.2021 | Art. 23 Abs. 3 | geändert | OGS 2020, 17 |
+| 25.06.2021 | 01.01.2022 | Art. 14 Abs. 2 | aufgehoben | OGS 2021, 23 |
+| 25.06.2021 | 01.01.2022 | Art. 14 Abs. 3 | geändert | OGS 2021, 23 |
+| 25.06.2021 | 01.01.2022 | Art. 16 Abs. 1 | geändert | OGS 2021, 23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -303,6 +307,9 @@ OGS 2012, 30
 |---|---|---|---|---|
 | Erlass | 03.05.2012 | 01.01.2013 | Erstfassung | OGS 2012, 30 |
 | Art. 2 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
+| Art. 14 Abs. 2 | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
+| Art. 14 Abs. 3 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 16 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 22 Abs. 1 | 03.12.2015 | 01.02.2016 | aufgehoben | OGS 2015, 64 |
 | Art. 23 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
 | Art. 23 Abs. 1 | 01.07.2016 | 01.01.2017 | geändert | OGS 2016, 46 |
