@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/855"
 title: "Bundesgesetz vom 23. Dezember 2011 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Gesetz)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/855/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2012-855-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/855/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-855-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz*<br>*über die Reduktion der CO<sub>2</sub>-Emissionen
 
 (CO<sub>2</sub>-Gesetz)
 
-vom 23. Dezember 2011 (Stand am 1. Januar 2021)
+vom 23. Dezember 2011 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -39,21 +39,25 @@ beschliesst:
 
 <sup>3</sup> Emissionsrechte sind handelbare Berechtigungen zum Ausstoss von Treibhausgasen, die vom Bund oder von Staaten oder Staatengemeinschaften mit vom Bundesrat anerkannten Emissionshandelssystemen (EHS) kostenlos zugeteilt oder versteigert werden.[^5]
 
-<sup>4</sup> Emissionsminderungszertifikate sind international anerkannte handelbare Bescheinigungen über im Ausland erzielte Emissionsverminderungen.
+<sup>4</sup> Emissionsminderungszertifikate sind international anerkannte handelbare Bescheinigungen über im Ausland erzielte Emissionsverminderungen nach dem Protokoll von Kyoto vom 11. Dezember 1997[^6] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.[^7]
 
-<sup>5</sup> Anlagen sind ortsfeste technische Einheiten an einem Standort.[^6]
+<sup>4bis</sup> Internationale Bescheinigungen sind Bescheinigungen über nachweislich erzielte Verminderungen von Treibhausgasemissionen im Ausland nach dem Klimaübereinkommen vom 12. Dezember 2015[^8].[^9]
+
+<sup>5</sup> Anlagen sind ortsfeste technische Einheiten an einem Standort.[^10]
 
 ###### Art. 3 Reduktionsziel
 
 <sup>1</sup> Die Treibhausgasemissionen im Inland sind bis zum Jahr 2020 gegenüber 1990 gesamthaft um 20 Prozent zu vermindern. Der Bundesrat kann sektorielle Zwischenziele festlegen.
 
-<sup>1bis</sup> Die Treibhausgasemissionen im Inland sind im Jahr 2021 um weitere 1,5 Prozent gegenüber 1990 zu vermindern. Der Bundesrat kann sektorielle Zwischenziele festlegen.[^7]
+<sup>1bis</sup> Die Treibhausgasemissionen sind bis im Jahr 2024 jährlich um weitere 1,5 Prozent gegenüber 1990 zu vermindern. Der Bundesrat kann sektorielle Zwischenziele festlegen.[^11]
 
-<sup>2</sup> Der Bundesrat kann das Reduktionsziel in Einklang mit internationalen Vereinbarungen auf 40 Prozent erhöhen. Diese zusätzlichen Reduktionen der Treibhausgasemissionen dürfen maximal zu 75 Prozent durch im Ausland durchgeführte Massnahmen erfolgen.
+<sup>1ter</sup> Die Verminderung der Treibhausgasemissionen nach Absatz 1<sup>bis</sup> muss mindestens zu 75 Prozent mit im Inland durchgeführten Massnahmen erfolgen.[^12]
+
+<sup>2</sup> …[^13]
 
 <sup>3</sup> Die Gesamtmenge der Treibhausgasemissionen berechnet sich nach Massgabe der in der Schweiz ausgestossenen Treibhausgase. Emissionen aus Flugtreibstoffen für internationale Flüge werden nicht berücksichtigt.
 
-<sup>3bis</sup> Der Bundesrat legt fest, inwieweit Emissionsrechte von Staaten oder Staatengemeinschaften mit vom Bundesrat anerkannten EHS zur Erreichung des Reduktionsziels nach Absatz 1 berücksichtigt werden.[^8]
+<sup>3bis</sup> Der Bundesrat legt fest, inwieweit Emissionsrechte von Staaten oder Staatengemeinschaften mit vom Bundesrat anerkannten EHS zur Erreichung des Reduktionsziels nach Absatz 1 berücksichtigt werden.[^14]
 
 <sup>4</sup> Der Bundesrat kann im Einvernehmen mit den betroffenen Kreisen Reduktionsziele für einzelne Wirtschaftszweige festlegen.
 
@@ -106,7 +110,7 @@ Die Qualitätsanforderungen müssen insbesondere folgenden Qualitätskriterien g
 
 <sup>2</sup> Die Kantone erstatten dem Bund jährlich Bericht über die getroffenen Massnahmen.
 
-## 2. Abschnitt:[^9] Bei Personenwagen, Lieferwagen und leichten Sattelschleppern
+## 2. Abschnitt:[^15] Bei Personenwagen, Lieferwagen und leichten Sattelschleppern
 
 ###### Art. 10 Grundsatz
 
@@ -116,7 +120,7 @@ Die Qualitätsanforderungen müssen insbesondere folgenden Qualitätskriterien g
 
 <sup>3</sup> Zu diesem Zweck hat jeder Importeur oder Hersteller von Fahrzeugen nach den Absätzen 1 und 2 (nachfolgend Fahrzeuge) die durchschnittlichen CO<sub>2</sub>-Emissionen der von ihm eingeführten oder in der Schweiz hergestellten Fahrzeuge, die im jeweiligen Jahr erstmals in Verkehr gesetzt werden, gemäss seiner individuellen Zielvorgabe (Art. 11) zu vermindern.
 
-<sup>4</sup> Die Zielwerte nach den Absätzen 1 und 2 basieren auf den bisher üblichen Messmethoden. Bei einer Änderung der Messmethoden legt der Bundesrat in den Ausführungsbestimmungen die Zielwerte fest, welche den Zielwerten nach diesen Absätzen entsprechen. Er bezeichnet die anwendbaren Messmethoden und berücksichtigt die Regelungen der Europäischen Union.[^10]
+<sup>4</sup> Die Zielwerte nach den Absätzen 1 und 2 basieren auf den bisher üblichen Messmethoden. Bei einer Änderung der Messmethoden legt der Bundesrat in den Ausführungsbestimmungen die Zielwerte fest, welche den Zielwerten nach diesen Absätzen entsprechen. Er bezeichnet die anwendbaren Messmethoden und berücksichtigt die Regelungen der Europäischen Union.[^16]
 
 ###### Art. 10a Zwischenziele, Erleichterungen und Ausnahmen
 
@@ -182,7 +186,7 @@ Das Bundesamt für Energie berechnet am Ende des jeweiligen Jahres für jeden Im
 
 <sup>4</sup> Die Mitglieder von Emissionsgemeinschaften haften solidarisch.
 
-<sup>5</sup> Im Übrigen gelten die Artikel 10 und 11 des Mineralölsteuergesetzes vom 21. Juni 1996[^11] sinngemäss.
+<sup>5</sup> Im Übrigen gelten die Artikel 10 und 11 des Mineralölsteuergesetzes vom 21. Juni 1996[^17] sinngemäss.
 
 <sup>6</sup> Der Bundesrat kann vorsehen, dass in den Verkaufsunterlagen für Fahrzeuge der Betrag anzugeben ist, der nach Massgabe der Absätze 1–3 zu entrichten wäre, wenn die Sanktion aufgrund der CO<sub>2</sub>-Emissionen des einzelnen Fahrzeugs festgesetzt würde.
 
@@ -196,11 +200,11 @@ Die Leistung der Senken von verbautem Holz ist anrechenbar.
 
 ## 1. Abschnitt: Emissionshandelssystem
 
-###### Art. 15[^12] Teilnahme auf Gesuch
+###### Art. 15[^18] Teilnahme auf Gesuch
 
 <sup>1</sup> Betreiber von Anlagen, die einer bestimmten Kategorie angehören und hohe oder mittlere Treibhausgasemissionen verursachen, können auf Gesuch am EHS teilnehmen.
 
-<sup>2</sup> Sie müssen dem Bund jährlich im Umfang der von diesen Anlagen verursachten Emissionen Emissionsrechte abgeben.[^13]
+<sup>2</sup> Sie müssen dem Bund jährlich im Umfang der von diesen Anlagen verursachten Emissionen Emissionsrechte abgeben.[^19]
 
 <sup>3</sup>
 
@@ -209,15 +213,15 @@ Der Bundesrat legt die Anlagekategorien fest und berücksichtigt dabei:
 - a. wie sich die Belastung durch die CO<sub>2</sub>-Abgabe und die Wertschöpfung der Anlagen der betreffenden Kategorie zueinander verhalten;
 - b. wie stark die CO<sub>2</sub>-Abgabe die internationale Wettbewerbsfähigkeit der Anlagen der betreffenden Kategorie beeinträchtigt.
 
-###### Art. 16[^14] Verpflichtung zur Teilnahme: Betreiber von Anlagen
+###### Art. 16[^20] Verpflichtung zur Teilnahme: Betreiber von Anlagen
 
 <sup>1</sup> Betreiber von Anlagen, die einer bestimmten Kategorie angehören und hohe Treibhausgasemissionen verursachen, sind zur Teilnahme am EHS verpflichtet.
 
-<sup>2</sup> Sie müssen dem Bund jährlich im Umfang der von diesen Anlagen verursachten Emissionen Emissionsrechte abgeben.[^15]
+<sup>2</sup> Sie müssen dem Bund jährlich im Umfang der von diesen Anlagen verursachten Emissionen Emissionsrechte abgeben.[^21]
 
 <sup>3</sup> Der Bundesrat legt die Anlagekategorien fest.
 
-###### Art. 16a[^16] Verpflichtung zur Teilnahme: Betreiber von Luftfahrzeugen
+###### Art. 16a[^22] Verpflichtung zur Teilnahme: Betreiber von Luftfahrzeugen
 
 <sup>1</sup> Betreiber von Luftfahrzeugen, die in der Schweiz starten oder landen, sind nach Massgabe völkerrechtlicher Verträge zur Teilnahme am EHS verpflichtet.
 
@@ -228,25 +232,25 @@ Der Bundesrat regelt:
 - a. die Ausnahmen für Flüge, die von einem vom Bundesrat anerkannten EHS erfasst werden;
 - b. die Ausnahmen für Flüge, die nicht im Europäischen Wirtschaftsraum (EWR) ankommen oder abgehen, sowie weitere Ausnahmen; dabei berücksichtigt er die Vorschriften der Europäischen Union.
 
-<sup>3</sup> Die Betreiber müssen dem Bund jährlich im Umfang der von den Luftfahrzeugen verursachten Emissionen Emissionsrechte abgeben.[^17]
+<sup>3</sup> Die Betreiber müssen dem Bund jährlich im Umfang der von den Luftfahrzeugen verursachten Emissionen Emissionsrechte abgeben.[^23]
 
 <sup>4</sup> Wenn aufgrund völkerrechtlicher Verträge mehrere internationale Systeme zur Verminderung von Treibhausgasemissionen von Luftfahrzeugen bestehen, so sorgt der Bundesrat dafür, dass die Betreiber von Luftfahrzeugen diesen Systemen für Treibhausgasemissionen aus Flügen nicht kumulativ unterliegen.
 
-###### Art. 17[^18] Rückerstattung der CO<sub>2</sub>-Abgabe
+###### Art. 17[^24] Rückerstattung der CO<sub>2</sub>-Abgabe
 
 <sup>1</sup> Betreibern von Anlagen, die am EHS teilnehmen, wird die CO<sub>2</sub>-Abgabe auf Brennstoffen auf Gesuch hin zurückerstattet.
 
 <sup>2</sup> Bei fossil-thermischen Kraftwerken erfolgt die Rückerstattung nur soweit, wie der CO2-Preis einen Mindestpreis übersteigt. Dieser richtet sich nach dem Mittelwert der externen Kosten abzüglich der Auktionskosten für die abgegebenen Emissionsrechte.
 
-###### Art. 18[^19] Festlegung der zur Verfügung stehenden Menge der Emissionsrechte
+###### Art. 18[^25] Festlegung der zur Verfügung stehenden Menge der Emissionsrechte
 
-<sup>1</sup> Der Bundesrat legt im Voraus die Menge der Emissionsrechte für Anlagen und die Menge der Emissionsrechte für Luftfahrzeuge fest, die jährlich zur Verfügung stehen; er berücksichtigt dabei das Reduktionsziel nach Artikel 3 sowie vergleichbare internationale Regelungen.[^20]
+<sup>1</sup> Der Bundesrat legt im Voraus die Menge der Emissionsrechte für Anlagen und die Menge der Emissionsrechte für Luftfahrzeuge fest, die jährlich zur Verfügung stehen; er berücksichtigt dabei das Reduktionsziel nach Artikel 3 sowie vergleichbare internationale Regelungen.[^26]
 
 <sup>2</sup> Er kann die zur Verfügung stehende Menge der Emissionsrechte anpassen, wenn er neue Anlagekategorien nach Artikel 16 Absatz 3 bezeichnet, Anlagekategorien nachträglich von der Teilnahmepflicht am EHS ausnimmt oder wenn vergleichbare internationale Regelungen geändert werden.
 
 <sup>3</sup> Er behält jährlich eine angemessene Zahl von Emissionsrechten für Anlagen und für Luftfahrzeuge zurück, um diese künftigen EHS-Teilnehmern und stark wachsenden EHS-Teilnehmern zugänglich zu machen.
 
-###### Art. 19[^21] Ausgabe von Emissionsrechten für Anlagen
+###### Art. 19[^27] Ausgabe von Emissionsrechten für Anlagen
 
 <sup>1</sup> Die Emissionsrechte für Anlagen werden jährlich ausgegeben.
 
@@ -260,7 +264,7 @@ Der Bundesrat regelt:
 
 <sup>6</sup> Der Bundesrat regelt die Einzelheiten; er berücksichtigt dabei vergleichbare internationale Regelungen.
 
-###### Art. 19a[^22] Ausgabe von Emissionsrechten für Luftfahrzeuge
+###### Art. 19a[^28] Ausgabe von Emissionsrechten für Luftfahrzeuge
 
 <sup>1</sup> Die Emissionsrechte für Luftfahrzeuge werden jährlich ausgegeben.
 
@@ -270,11 +274,11 @@ Der Bundesrat regelt:
 
 <sup>4</sup> Der Bundesrat regelt die Einzelheiten; er berücksichtigt dabei die Vorschriften der Europäischen Union.
 
-###### Art. 20[^23] Berichterstattung
+###### Art. 20[^29] Berichterstattung
 
 Die Betreiber von Anlagen und die Betreiber von Luftfahrzeugen müssen dem Bund jährlich über ihre Treibhausgasemissionen Bericht erstatten.
 
-###### Art. 21[^24] Sanktion bei Nichtabgabe von Emissionsrechten
+###### Art. 21[^30] Sanktion bei Nichtabgabe von Emissionsrechten
 
 <sup>1</sup> Die Betreiber von Anlagen und die Betreiber von Luftfahrzeugen müssen dem Bund für Emissionen, die nicht durch Emissionsrechte gedeckt sind, einen Betrag von 125 Franken pro Tonne CO<sub>2</sub>-Äquivalente (CO<sub>2</sub>eq) entrichten.
 
@@ -282,15 +286,15 @@ Die Betreiber von Anlagen und die Betreiber von Luftfahrzeugen müssen dem Bund 
 
 ## 2. Abschnitt: …
 
-###### Art. 22–25[^25]
+###### Art. 22–25[^31]
 
 ## 3. Abschnitt: Kompensation bei Treibstoffen
 
 ###### Art. 26 Grundsatz
 
-<sup>1</sup> Wer nach dem Mineralölsteuergesetz vom 21. Juni 1996[^26] Treibstoffe in den steuerrechtlich freien Verkehr überführt, muss einen Teil der CO<sub>2</sub>-Emissionen, die bei der energetischen Nutzung der Treibstoffe entstehen, kompensieren.
+<sup>1</sup> Wer nach dem Mineralölsteuergesetz vom 21. Juni 1996[^32] Treibstoffe in den steuerrechtlich freien Verkehr überführt, muss einen Teil der CO<sub>2</sub>-Emissionen, die bei der energetischen Nutzung der Treibstoffe entstehen, kompensieren.
 
-<sup>2</sup> Der Bundesrat legt den Kompensationssatz, nach Anhörung der Branche, nach Massgabe der Erreichung des Reduktionsziels nach Artikel 3 zwischen 5 und 40 Prozent fest und bestimmt den Anteil der im Inland durchzuführenden Kompensationsmassnahmen.
+<sup>2</sup> Der Bundesrat legt den Kompensationssatz, nach Anhörung der Branche, nach<br>Massgabe der Erreichung des Reduktionsziels nach Artikel 3 oder der Entwicklung der CO<sub>2</sub>-Emissionen des Verkehrs zwischen 5 und 40 Prozent fest und bestimmt den Anteil der im Inland durchzuführenden Kompensationsmassnahmen.[^33]
 
 <sup>3</sup> Der zulässige Kompensations-Aufschlag auf Treibstoffe beträgt maximal 5 Rappen pro Liter.
 
@@ -298,15 +302,20 @@ Die Betreiber von Anlagen und die Betreiber von Luftfahrzeugen müssen dem Bund 
 
 ###### Art. 27 Kompensationspflicht
 
-Kompensationspflichtig sind die nach dem Mineralölsteuergesetz vom 21. Juni 1996[^27] steuerpflichtigen Personen. Sie können sich zu Kompensationsgemeinschaften zusammenschliessen.
+Kompensationspflichtig sind die nach dem Mineralölsteuergesetz vom 21. Juni 1996[^34] steuerpflichtigen Personen. Sie können sich zu Kompensationsgemeinschaften zusammenschliessen.
 
 ###### Art. 28 Sanktion bei fehlender Kompensation
 
 <sup>1</sup> Wer seine Kompensationspflicht nicht erfüllt, muss dem Bund pro nicht kompensierte Tonne CO<sub>2</sub> einen Betrag von 160 Franken entrichten.
 
-<sup>2</sup> Die fehlenden Emissionsminderungszertifikate sind dem Bund im Folgejahr abzugeben.
+<sup>2</sup>
 
-## 3a. Abschnitt:[^28] Emissionshandelsregister
+Zudem müssen dem Bund im Folgejahr im entsprechenden Umfang abgegeben werden:
+
+- a. für das Jahr 2021: Emissionsminderungszertifikate;
+- b. ab dem Jahr 2022: Emissionsrechte oder internationale Bescheinigungen.[^35]
+
+## 3a. Abschnitt:[^36] Emissionshandelsregister
 
 ###### Art. 28a
 
@@ -318,7 +327,7 @@ Kompensationspflichtig sind die nach dem Mineralölsteuergesetz vom 21. Juni 199
 
 # 5. Kapitel: CO<sub>2</sub>-Abgabe
 
-## 1. Abschnitt: Abgabeerhebung[^29]
+## 1. Abschnitt: Abgabeerhebung[^37]
 
 ###### Art. 29 CO<sub>2</sub>-Abgabe auf Brennstoffen
 
@@ -330,16 +339,20 @@ Kompensationspflichtig sind die nach dem Mineralölsteuergesetz vom 21. Juni 199
 
 Abgabepflichtig sind:
 
-- a. für die Abgabe auf Kohle: die bei der Einfuhr nach dem Zollgesetz vom 18. März 2005[^30] anmeldepflichtigen Personen sowie die Hersteller und Erzeuger im Inland;
-- b. für die Abgabe auf den übrigen fossilen Energieträgern: die nach dem Mineralölsteuergesetz vom 21. Juni 1996[^31] steuerpflichtigen Personen.
+- a. für die Abgabe auf Kohle: die bei der Einfuhr nach dem Zollgesetz vom 18. März 2005[^38] anmeldepflichtigen Personen sowie die Hersteller und Erzeuger im Inland;
+- b. für die Abgabe auf den übrigen fossilen Energieträgern: die nach dem Mineralölsteuergesetz vom 21. Juni 1996[^39] steuerpflichtigen Personen.
 
-## 2. Abschnitt: Rückerstattung der CO<sub>2</sub>-Abgabe an Betreiber[^32] mit Verpflichtung zur Verminderung der Treibhausgasemissionen[^33]
+## 2. Abschnitt: Rückerstattung der CO<sub>2</sub>-Abgabe an Betreiber[^40] mit Verpflichtung zur Verminderung der Treibhausgasemissionen[^41]
 
-###### Art. 31 Verpflichtung zur Verminderung der Treibhausgasemissionen[^34]
+###### Art. 31 Verpflichtung zur Verminderung der Treibhausgasemissionen[^42]
 
-<sup>1</sup> Betreibern von Anlagen[^35] bestimmter Wirtschaftszweige wird die CO<sub>2</sub>-Abgabe auf Gesuch hin zurückerstattet, sofern sie sich gegenüber dem Bund verpflichten, die Treibhausgasemissionen bis zum Jahr 2020 in einem bestimmten Umfang zu vermindern (Verminderungsverpflichtung) und jedes Jahr darüber Bericht zu erstatten.[^36]
+<sup>1</sup> Betreibern von Anlagen[^43] bestimmter Wirtschaftszweige wird die CO<sub>2</sub>-Abgabe auf Gesuch hin zurückerstattet, sofern sie sich gegenüber dem Bund verpflichten, die Treibhausgasemissionen bis zum Jahr 2020 in einem bestimmten Umfang zu vermindern (Verminderungsverpflichtung) und jedes Jahr darüber Bericht zu erstatten.[^44]
 
-<sup>1bis</sup> Die Verminderungsverpflichtungen nach Absatz 1 können unter der Voraussetzung, dass der Umfang der Verminderung linear weitergeführt wird und ein entsprechendes Gesuch bis zum 31. Mai 2021 eingereicht wird, bis Ende 2021 verlängert werden.[^37]
+<sup>1bis</sup> Die Verminderungsverpflichtungen nach Absatz 1 können unter der Voraussetzung, dass der Umfang der Verminderung linear weitergeführt wird und ein entsprechendes Gesuch bis zum 31. Mai 2021 eingereicht wird, bis Ende 2021 verlängert werden.[^45]
+
+<sup>1ter</sup> Die Verminderungsverpflichtungen nach Absatz 1<sup>bis</sup> können unter der Voraussetzung, dass sich die Betreiber zu einer gegenüber den Absätzen 1 und 1<sup>bis</sup> zusätzlichen Verminderung in einem bestimmten Umfang verpflichten und ein entsprechendes Gesuch bis zum vom Bundesrat festgelegten Zeitpunkt eingereicht wird, bis Ende 2024 verlängert werden.[^46]
+
+<sup>1quater</sup> Betreiber nach Absatz 1, die bisher keine Verminderungsverpflichtung eingegangen sind, können sich ebenfalls verpflichten, die Treibhausgasemissionen bis Ende 2024 in einem bestimmten Umfang zu vermindern.[^47]
 
 <sup>2</sup>
 
@@ -350,27 +363,32 @@ Der Bundesrat bezeichnet die Wirtschaftszweige und berücksichtigt dabei:
 
 <sup>3</sup>
 
-Der Umfang der Verminderungsverpflichtung orientiert sich namentlich:[^38]
+Der Umfang der Verminderungsverpflichtung orientiert sich namentlich:[^48]
 
 - a. an den im Durchschnitt der Jahre 2008–2012 zugestandenen Treibhausgasemissionen;
 - b. am Reduktionsziel nach Artikel 3.
 
-<sup>4</sup> Der Bundesrat legt fest, inwieweit die Betreiber ihre Verminderungsverpflichtung durch die Abgabe von Emissionsminderungszertifikaten erfüllen können.[^39]
+<sup>4</sup>
+
+Der Bundesrat legt fest, inwieweit die Betreiber ihre Verminderungsverpflichtung erfüllen können:
+
+- a. bis zum Jahr 2021: durch die Abgabe von Emissionsminderungszertifikaten;
+- b. ab dem Jahr 2022: durch die Abgabe von Emissionsrechten.[^49]
 
 <sup>5</sup> Auf Gesuch des Betreibers kann der Bund auch Emissionsreduktionen berücksichtigen, welche aufgrund von Produkteverbesserungen ausserhalb der eigenen Produktionsanlagen realisiert werden.
 
 <sup>6</sup> Der Bundesrat kann die Rückerstattung ausschliessen, wenn sie gemessen an ihrem Betrag einen unverhältnismässigen Aufwand erfordern würde.
 
-###### Art. 31a[^40] Betreiber von WKK-Anlagen mit Verminderungsverpflichtung[^41]
+###### Art. 31a[^50] Betreiber von WKK-Anlagen mit Verminderungsverpflichtung[^51]
 
 <sup>1</sup>
 
 Die Verminderungsverpflichtung wird auf Gesuch hin angepasst für Betreiber, die:
 
 - a. eine WKK-Anlage betreiben, welche die Anforderungen nach Artikel 32*a*erfüllt; und
-- b. gegenüber dem Referenzjahr 2012 in einem vom Bundesrat bestimmten Mass zusätzlich Strom produzieren, der ausserhalb der Anlage[^42] verwendet wird.
+- b. gegenüber dem Referenzjahr 2012 in einem vom Bundesrat bestimmten Mass zusätzlich Strom produzieren, der ausserhalb der Anlage[^52] verwendet wird.
 
-<sup>2</sup> 40 Prozent der CO<sub>2</sub>-Abgabe auf Brennstoffen, die nachweislich für die Produktion des Stroms nach Absatz 1 eingesetzt werden, werden in diesem Fall nur zurückerstattet, sofern das Betreiber gegenüber dem Bund nachweist, dass es im Umfang dieser Mittel Massnahmen ergriffen hat für die Steigerung seiner eigenen Energieeffizienz oder der Energieeffizienz von Anlagen[^43], die aus der WKK-Anlage Strom oder Wärme beziehen.
+<sup>2</sup> 40 Prozent der CO<sub>2</sub>-Abgabe auf Brennstoffen, die nachweislich für die Produktion des Stroms nach Absatz 1 eingesetzt werden, werden in diesem Fall nur zurückerstattet, sofern der Betreiber gegenüber dem Bund nachweist, dass er im Umfang dieser Mittel Massnahmen ergriffen hat für die Steigerung seiner eigenen Energieeffizienz oder der Energieeffizienz von Anlagen[^53], die aus der WKK-Anlage Strom oder Wärme beziehen.
 
 <sup>3</sup>
 
@@ -384,11 +402,11 @@ Der Bundesrat regelt die Einzelheiten, insbesondere:
 
 ###### Art. 32 Sanktion bei Nichteinhalten der Verpflichtung
 
-<sup>1</sup> Betreiber nach Artikel 31, die ihre gegenüber dem Bund eingegangene Verminderungsverpflichtung nicht einhalten, müssen dem Bund pro zu viel emittierte Tonne CO<sub>2</sub>eq einen Betrag von 125 Franken entrichten.[^44]
+<sup>1</sup> Betreiber nach Artikel 31, die ihre gegenüber dem Bund eingegangene Verminderungsverpflichtung nicht einhalten, müssen dem Bund pro zu viel emittierte Tonne CO<sub>2</sub>eq einen Betrag von 125 Franken entrichten.[^54]
 
-<sup>2</sup> Für die zu viel emittierten Tonnen CO<sub>2</sub>eq sind dem Bund im Folgejahr Emissionsminderungszertifikate abzugeben.
+<sup>2</sup> Für die zu viel emittierten Tonnen CO<sub>2</sub>eq sind dem Bund im Folgejahr Emissionsrechte abzugeben.[^55]
 
-## 3. Abschnitt:[^45] Rückerstattung der CO<sub>2</sub>-Abgabe an Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch eine Verminderungsverpflichtung eingegangen sind
+## 3. Abschnitt:[^56] Rückerstattung der CO<sub>2</sub>-Abgabe an Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch eine Verminderungsverpflichtung eingegangen sind
 
 ###### Art. 32a Berechtigte Betreiber von WKK-Anlagen
 
@@ -409,15 +427,15 @@ Betreibern von WKK-Anlagen, die weder am EHS teilnehmen noch eine Verminderungsv
 
 <sup>3</sup> Der Bundesrat regelt die Einzelheiten analog zu Artikel 31*a* Absatz 3. Für die Abgabebeträge, die nicht zurückerstattet werden können, gilt Artikel 31*a* Absatz 4.
 
-## 4. Abschnitt:[^46] Rückerstattung der CO<sub>2</sub>-Abgabe bei nicht energetischer Nutzung
+## 4. Abschnitt:[^57] Rückerstattung der CO<sub>2</sub>-Abgabe bei nicht energetischer Nutzung
 
 ###### Art. 32c
 
 Personen, die nachweisen, dass sie Brennstoffe nicht energetisch genutzt haben, wird die CO<sub>2</sub>-Abgabe auf diesen Brennstoffen auf Gesuch hin zurückerstattet.
 
-## 5. Abschnitt: Verfahren[^47]
+## 5. Abschnitt: Verfahren[^58]
 
-###### Art. 33 …[^48]
+###### Art. 33 …[^59]
 
 <sup>1</sup> Für die Erhebung und die Rückerstattung der CO<sub>2</sub>-Abgabe gelten die Verfahrensbestimmungen der Mineralölsteuergesetzgebung. Vorbehalten bleibt Absatz 2.
 
@@ -425,9 +443,9 @@ Personen, die nachweisen, dass sie Brennstoffe nicht energetisch genutzt haben, 
 
 # 6. Kapitel: Verwendung der Erträge
 
-###### Art. 34[^49] Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden
+###### Art. 34[^60] Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden
 
-<sup>1</sup> Ein Drittel des Ertrags aus der CO<sub>2</sub>-Abgabe, höchstens aber 450 Millionen Franken pro Jahr wird für Massnahmen zur langfristigen Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden einschliesslich Senkung des Stromverbrauchs im Winterhalbjahr verwendet. Zu diesem Zweck gewährt der Bund den Kantonen Globalbeiträge an Massnahmen nach den Artikeln 47, 48 und 50 des Energiegesetzes vom 30. September 2016[^50] (EnG).
+<sup>1</sup> Ein Drittel des Ertrags aus der CO<sub>2</sub>-Abgabe, höchstens aber 450 Millionen Franken pro Jahr wird für Massnahmen zur langfristigen Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden einschliesslich Senkung des Stromverbrauchs im Winterhalbjahr verwendet. Zu diesem Zweck gewährt der Bund den Kantonen Globalbeiträge an Massnahmen nach den Artikeln 47, 48 und 50 des Energiegesetzes vom 30. September 2016[^61] (EnG).
 
 <sup>2</sup> Der Bund unterstützt zur langfristigen Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden Projekte zur direkten Nutzung der Geothermie für die Wärmebereitstellung. Er setzt dafür einen kleinen Teil der in Absatz 1 vorgesehenen Mittel ein, höchstens aber 30 Millionen Franken. Der Bundesrat legt die Kriterien und Einzelheiten der Unterstützung sowie den jährlichen Höchstbetrag der Finanzhilfen fest.
 
@@ -462,9 +480,9 @@ Mit den Mitteln aus dem Technologiefonds verbürgt der Bund Darlehen an Unterneh
 
 <sup>2</sup> Der Anteil der Bevölkerung wird gleichmässig an alle natürlichen Personen verteilt. Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kantone, öffentlich-rechtliche Körperschaften oder Private gegen angemessene Entschädigung mit der Verteilung beauftragen.
 
-<sup>3</sup> Der Anteil der Wirtschaft wird den Arbeitgebern entsprechend dem abgerechneten massgebenden Lohn der Arbeitnehmerinnen und Arbeitnehmer (Art. 5 des BG vom 20. Dez. 1946[^51] über die Alters- und Hinterlassenenversicherung) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
+<sup>3</sup> Der Anteil der Wirtschaft wird den Arbeitgebern entsprechend dem abgerechneten massgebenden Lohn der Arbeitnehmerinnen und Arbeitnehmer (Art. 5 des BG vom 20. Dez. 1946[^62] über die Alters- und Hinterlassenenversicherung) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
 
-###### Art. 37[^52] Zuweisung des Ertrags aus der Sanktion
+###### Art. 37[^63] Zuweisung des Ertrags aus der Sanktion
 
 Der Ertrag aus der Sanktion nach Artikel 13 wird dem Fonds für die Nationalstrassen und den Agglomerationsverkehr zugewiesen
 
@@ -472,7 +490,7 @@ Der Ertrag aus der Sanktion nach Artikel 13 wird dem Fonds für die Nationalstra
 
 Die Erträge berechnen sich aus den Einnahmen einschliesslich der Zinsen und abzüglich der Vollzugskosten.
 
-# 7. Kapitel: Vollzug und Förderung
+# 7. Kapitel: Vollzug, Verfahren und Förderung[^64]
 
 ###### Art. 39 Vollzug
 
@@ -483,15 +501,15 @@ Die Erträge berechnen sich aus den Einnahmen einschliesslich der Zinsen und abz
 Im Rahmen des Vollzugs völkerrechtlicher Verträge über die Verknüpfung von EHS kann der Bundesrat:
 
 - a. Vorschriften erlassen, wie die der Schweiz übertragenen Aufgaben zu erfüllen sind;
-- b. bestimmte Aufgaben ausländischen oder internationalen Behörden übertragen.[^53]
+- b. bestimmte Aufgaben ausländischen oder internationalen Behörden übertragen.[^65]
 
 <sup>2</sup> Er kann für bestimmte Aufgaben die Kantone oder private Organisationen beiziehen.
 
 <sup>3</sup> Er regelt das Sanktionsverfahren.
 
-<sup>4</sup> Das Bundesamt für Umwelt ist für die Beurteilung von Fragen des Klimaschutzes zuständig.
+<sup>4</sup> Das Bundesamt für Umwelt (BAFU) ist für die Beurteilung von Fragen des Klimaschutzes zuständig.[^66]
 
-<sup>5</sup> Es erlässt Vorschriften über die Form von Gesuchen, Meldungen und Berichten. Es kann den Einsatz der elektronischen Datenverarbeitung anordnen. In diesem Fall legt es insbesondere Anforderungen an die Interoperabilität der Informatiksysteme und an die Datensicherheit fest.[^54]
+<sup>5</sup> Es erlässt Vorschriften über die Form von Gesuchen, Meldungen und Berichten. Es kann den Einsatz der elektronischen Datenverarbeitung anordnen. In diesem Fall legt es insbesondere Anforderungen an die Interoperabilität der Informatiksysteme und an die Datensicherheit fest.[^67]
 
 ###### Art. 40 Evaluation
 
@@ -508,7 +526,7 @@ Der Bundesrat überprüft periodisch:
 
 <sup>4</sup> Er erstattet der Bundesversammlung regelmässig Bericht.
 
-###### Art. 40a[^55] Auskunftspflicht
+###### Art. 40a[^68] Auskunftspflicht
 
 <sup>1</sup> Den Bundesbehörden sind Auskünfte zu erteilen, die für den Vollzug dieses Gesetzes erforderlich sind.
 
@@ -525,13 +543,37 @@ Auskunftspflichtig sind insbesondere:
 
 <sup>3</sup> Den Bundesbehörden sind die notwendigen Unterlagen unentgeltlich zur Verfügung zu stellen, und es ist ihnen während der üblichen Arbeitszeit der Zutritt zum Betrieb zu ermöglichen.
 
-###### Art. 40b[^56] Bearbeitung von Personendaten
+###### Art. 40b[^69] Bearbeitung von Personendaten
 
 <sup>1</sup> Die zuständigen Bundesbehörden können im Rahmen des Zwecks dieses Gesetzes Personendaten, einschliesslich besonders schützenswerter Daten über administrative oder strafrechtliche Verfolgungen und Sanktionen, bearbeiten.
 
 <sup>2</sup> Sie können diese Daten elektronisch aufbewahren.
 
 <sup>3</sup> Der Bundesrat legt fest, welche Kategorien von Personendaten bearbeitet werden dürfen und wie lange die Daten aufzubewahren sind.
+
+###### Art. 40c[^70] Informations- und Dokumentationssysteme
+
+<sup>1</sup> Das BAFU betreibt Informations- und Dokumentationssysteme für die elektronische Durchführung von Verfahren nach diesem Gesetz. Der Bundesrat bezeichnet die Verfahren, die elektronisch durchgeführt werden.
+
+<sup>2</sup> Das BAFU stellt bei der elektronischen Durchführung von Verfahren die Authentizität und die Integrität der übermittelten Daten sicher.
+
+<sup>3</sup> Die zuständigen Bundesbehörden können bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die im jeweiligen Verfahren betroffene Person anerkennen.
+
+<sup>4</sup>
+
+Das BAFU kann folgenden Stellen und Personen Zugang zu den Informations- und Dokumentationssystemen gewähren:
+
+- a. dem Bundesamt für Energie;
+- b. dem Bundesamt für Sozialversicherungen;
+- c. dem Bundesamt für Zivilluftfahrt;
+- d. das Bundesamt für Zoll und Grenzsicherheit (BAZG);
+- e. privaten Organisationen nach Artikel 39 Absatz 2;
+- f. Gesuchstellern, Meldepflichtigen und Betreibern nach diesem Gesetz;
+- g. zugelassenen Validierungs- und Verifizierungsstellen;
+- h. von ihm beauftragten Prüfstellen;
+- i. den vom Bundesrat bezeichneten weiteren Stellen oder Personen, soweit dies für die Erfüllung von Aufgaben und Pflichten nach diesem Gesetz erforderlich ist.
+
+<sup>5</sup> Die in Absatz 4 genannten Stellen und Personen können aus den Informations- und Dokumentationssystemen Personendaten, einschliesslich besonders schützenswerte Personendaten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen, abrufen und diese bearbeiten, soweit dies für die Erfüllung ihrer Aufgaben und Pflichten nach diesem Gesetz erforderlich ist.
 
 ###### Art. 41 Aus- und Weiterbildung
 
@@ -564,7 +606,7 @@ Sofern die Tat nicht nach einer anderen Bestimmung mit höherer Strafe bedroht i
 
 <sup>2</sup> In schweren Fällen oder bei Rückfall kann eine Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Betrag der gefährdeten Abgabe ausgesprochen werden.
 
-###### Art. 44 Falschangaben über Fahrzeuge[^57]
+###### Art. 44 Falschangaben über Fahrzeuge[^71]
 
 <sup>1</sup> Wer für die Berechnungen nach Artikel 12 vorsätzlich falsche Angaben macht, wird mit Busse bis zu 30 000 Franken bestraft.
 
@@ -572,21 +614,21 @@ Sofern die Tat nicht nach einer anderen Bestimmung mit höherer Strafe bedroht i
 
 ###### Art. 45 Verhältnis zum Bundesgesetz über das Verwaltungsstrafrecht
 
-<sup>1</sup> Widerhandlungen werden nach dem Bundesgesetz vom 22. März 1974[^58] über das Verwaltungsstrafrecht verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach dem Bundesgesetz vom 22. März 1974[^72] über das Verwaltungsstrafrecht verfolgt und beurteilt.
 
-<sup>2</sup> Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
+<sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.[^73]
 
-<sup>3</sup> Erfüllt eine Handlung zugleich den Tatbestand einer Widerhandlung nach Artikel 42 oder 43 und einer durch die Eidgenössische Zollverwaltung zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt und angemessen erhöht.
+<sup>3</sup> Erfüllt eine Handlung zugleich den Tatbestand einer Widerhandlung nach Artikel 42 oder 43 und einer durch das BAZG zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt und angemessen erhöht.[^74]
 
 # 9. Kapitel: Schlussbestimmungen
 
 ###### Art. 46 Aufhebung bisherigen Rechts
 
-Das CO<sub>2</sub>-Gesetz vom 8. Oktober 1999[^59] wird aufgehoben.
+Das CO<sub>2</sub>-Gesetz vom 8. Oktober 1999[^75] wird aufgehoben.
 
 ###### Art. 47 Änderung bisherigen Rechts
 
-…[^60]
+…[^76]
 
 ###### Art. 48 Übertragung nicht verwendeter Emissionsrechte und <br>Emissionsminderungszertifikate
 
@@ -594,11 +636,19 @@ Das CO<sub>2</sub>-Gesetz vom 8. Oktober 1999[^59] wird aufgehoben.
 
 <sup>2</sup> Emissionsminderungszertifikate, die in den Jahren 2008–2012 nicht verwendet wurden, können in beschränktem Umfang in den Zeitraum 2013–2020 übertragen werden. Der Bundesrat regelt die Einzelheiten.
 
-###### Art. 48a[^61] Übertragung nicht verwendeter Emissionsrechte und <br>Emissionsminderungszertifikate 2013–2020
+###### Art. 48a[^77] Übertragung nicht verwendeter Emissionsrechte und <br>Emissionsminderungszertifikate 2013–2020
 
 <sup>1</sup> Emissionsrechte, die in den Jahren 2013–2020 nicht verwendet wurden, können unbeschränkt in das Jahr 2021 übertragen werden.
 
 <sup>2</sup> Emissionsminderungszertifikate, die in den Jahren 2013–2020 nicht verwendet wurden, können in beschränktem Umfang in das Jahr 2021 übertragen werden. Der Bundesrat regelt die Einzelheiten
+
+###### Art. 48b[^78] Übertragung nicht verwendeter Emissionsrechte, Emissionsminderungszertifikate und Bescheinigungen 2021
+
+<sup>1</sup> Emissionsrechte, die im Jahr 2021 nicht verwendet wurden, können unbeschränkt in den Zeitraum 2022–2024 übertragen werden.
+
+<sup>2</sup> Emissionsminderungszertifikate, die im Jahr 2021 nicht verwendet wurden, können unbeschränkt in den Zeitraum 2022–2024 übertragen werden.
+
+<sup>3</sup> Bescheinigungen für in den Jahren 2013–2021 erzielte Emissionsverminderungen im Inland, die nicht verwendet wurden, können unbeschränkt in den Zeitraum 2022–2024 übertragen werden.
 
 ###### Art. 49 Übergangsbestimmung für die Erhebung und Rückerstattung <br>der CO<sub>2</sub>-Abgabe und die Verteilung des Ertrags
 
@@ -606,11 +656,11 @@ Das CO<sub>2</sub>-Gesetz vom 8. Oktober 1999[^59] wird aufgehoben.
 
 <sup>2</sup> Der Ertrag aus der CO<sub>2</sub>-Abgabe, die vor Inkrafttreten dieses Gesetzes erhoben wurde, wird nach bisherigem Recht an Bevölkerung und Wirtschaft verteilt.
 
-###### Art. 49a[^62] Übergangsbestimmungen zur Änderung vom 30. September 2016
+###### Art. 49a[^79] Übergangsbestimmungen zur Änderung vom 30. September 2016
 
 <sup>1</sup> Für Lieferwagen und leichte Sattelschlepper erfolgt die Berichterstattung nach Artikel 10*b* Absatz 1 erstmals im Jahr 2019.
 
-<sup>2</sup> Der nach Artikel 34 in der Fassung vom 23. Dezember 2011[^63] gebundene Ertrag aus der bis zum Inkrafttreten der Änderung vom 30. September 2016 erhobenen, aber nicht verwendeten CO<sub>2</sub>-Abgabe wird nach neuem Recht verwendet.
+<sup>2</sup> Der nach Artikel 34 in der Fassung vom 23. Dezember 2011[^80] gebundene Ertrag aus der bis zum Inkrafttreten der Änderung vom 30. September 2016 erhobenen, aber nicht verwendeten CO<sub>2</sub>-Abgabe wird nach neuem Recht verwendet.
 
 <sup>3</sup> Der nach Artikel 34 gebundene Ertrag des Jahres 2017 kann bis zu einer Höhe von 100 Millionen Franken im Rahmen des Artikels 34 Absatz 3 Buchstabe a in der Fassung vom 23. Dezember 2011 verwendet werden. Zusätzlich können den Kantonen Vollzugskosten erstattet werden, die aufgrund der vorzeitigen Ablösung der Programmvereinbarungen durch Globalbeiträge verbleiben.
 
@@ -620,69 +670,86 @@ Das CO<sub>2</sub>-Gesetz vom 8. Oktober 1999[^59] wird aufgehoben.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2013[^64]
+Datum des Inkrafttretens: 1. Januar 2013[^81]
 
 [^1]: SR 101
 [^2]: BBl 2009 7433
 [^3]: BBl 2010 973
 [^4]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 [^5]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^6]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^7]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
-[^8]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^9]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^10]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
-[^11]: SR 641.61
-[^12]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^13]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
-[^14]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^15]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
-[^16]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^17]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
+[^6]: SR 0.814.011
+[^7]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^8]: SR 0.814.012
+[^9]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^10]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^11]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen (AS 2020 1269; BBl 2019 5679, 5813). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^12]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^13]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^14]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^15]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^16]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679, 5813).
+[^17]: SR 641.61
 [^18]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^19]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^20]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
-[^21]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^19]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679, 5813).
+[^20]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^21]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679, 5813).
 [^22]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^23]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^24]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
-[^25]: Aufgehoben durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, mit Wirkung seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^26]: SR 641.61
-[^27]: SR 641.61
+[^23]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679, 5813).
+[^24]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^25]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^26]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679, 5813).
+[^27]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
 [^28]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^29]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^30]: SR 631.0
-[^31]: SR 641.61
-[^32]: Ausdruck gemäss Anhang Abs. 2 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung (Änderung des CO2-Gesetzes), in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^33]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^34]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^35]: Ausdruck gemäss Anhang Abs. 1 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung (Änderung des CO2-Gesetzes), in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^36]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^37]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
-[^38]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^39]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^40]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^41]: Fassung gemäss Anhang Abs. 3 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^42]: Ausdruck gemäss Anhang Abs. 4 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^43]: Ausdruck gemäss Anhang Abs. 5 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^29]: Fassung gemäss Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^30]: Fassung gemäss Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679, 5813).
+[^31]: Aufgehoben durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, mit Wirkung seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^32]: SR 641.61
+[^33]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^34]: SR 641.61
+[^35]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^36]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^37]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^38]: SR 631.0
+[^39]: SR 641.61
+[^40]: Ausdruck gemäss Anhang Abs. 2 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung (Änderung des CO2-Gesetzes), in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^41]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^42]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^43]: Ausdruck gemäss Anhang Abs. 1 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung (Änderung des CO2-Gesetzes), in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^44]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^45]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^46]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^47]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^48]: Aufgehoben durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^49]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^50]: SR 730.0
-[^51]: SR 831.10
-[^52]: Fassung gemäss Anhang Ziff. II 2 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
-[^53]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^54]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^55]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^56]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
-[^57]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^58]: SR 313.0
-[^59]: [AS 2000 979, 2007 1411 Anhang Ziff. 10, 2009 5043 Art. 10, 2010 951, 2011 13, 2012 351]
-[^60]: Die Änderung kann unter AS 2012 6989 konsultiert werden.
-[^61]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679 5813).
-[^62]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^63]: AS 2012 6989
-[^64]: BRB vom 20. Nov. 2012
+[^45]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679, 5813).
+[^46]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^47]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^48]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^49]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^50]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^51]: Fassung gemäss Anhang Abs. 3 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^52]: Ausdruck gemäss Anhang Abs. 4 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^53]: Ausdruck gemäss Anhang Abs. 5 des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^54]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^55]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^56]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^57]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^58]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^59]: Aufgehoben durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^60]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^61]: SR 730.0
+[^62]: SR 831.10
+[^63]: Fassung gemäss Anhang Ziff. II 2 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2018 (AS 2017 6825; BBl 2015 2065).
+[^64]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^65]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^66]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^67]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^68]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^69]: Eingefügt durch Anhang des BB vom 22. März 2019 über die Genehmigung des Abk. zwischen der Schweiz und der EU zur Verknüpfung der Emissionshandelssysteme und über seine Umsetzung, in Kraft seit 1. Jan. 2020 (AS 2019 4327; BBl 2018 411).
+[^70]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^71]: Fassung gemäss Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^72]: SR 313.0
+[^73]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^74]: Fassung gemäss Ziff. I 23 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^75]: [AS 2000 979; 2007 1411 Anhang Ziff. 10; 2009 5043 Art. 10; 2010 951; 2011 13; 2012 351]
+[^76]: Die Änderung kann unter AS 2012 6989 konsultiert werden.
+[^77]: Eingefügt durch Ziff. I 2 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft seit 1. Jan. 2021 (AS 2020 1269; BBl 2019 5679, 5813).
+[^78]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2022 262; BBl 2021 2252, 2254).
+[^79]: Eingefügt durch Anhang Ziff. II 2 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^80]: AS 2012 6989
+[^81]: BRB vom 20. Nov. 2012
