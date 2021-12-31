@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "641.1"
 title: "Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien"
 lang: "de"
-version: "2021-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/641.1/versions/647/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/641.1/versions/648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12574"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die sparsame Energienutzung und die Förderung erneuerbarer Ener
 
 (Kantonales Energiegesetz, kEnG)
 
-vom 16.12.2009 (Stand 01.11.2021)
+vom 16.12.2009 (Stand 01.01.2022)
 
 Der Landrat von Nidwalden,
 
@@ -216,6 +216,10 @@ beschliesst:
 
 <sup>3</sup> Die Bewilligungsbehörde verfügt die Ersatzabgabe mit der Baubewilligung.
 
+###### Art. 19c \* 3. Verwendung
+
+<sup>1</sup> Der Kanton weist die Ersatzabgabe dem Fonds zur Finanzierung des Förderprogramms gemäss Art. 27 zu.
+
 ###### Art. 20 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung 1. Ausrüstungspflicht bei Neubauten \*
 
 <sup>1</sup> Neue Gebäude mit zentraler Wärmeversorgung mit mehr als vier Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Verbrauchs für Warmwasser auszurüsten.
@@ -294,6 +298,8 @@ beschliesst:
 <sup>1</sup> Der Kanton fördert Massnahmen zur sparsamen und rationellen Energienutzung sowie zur Nutzung umweltschonender, erneuerbarer Energien und Abwärme.
 
 <sup>2</sup> Der Regierungsrat legt das kantonale Förderprogramm fest.
+
+<sup>3</sup> Der Kanton führt einen Fonds zur Finanzierung des Förderprogramms. \*
 
 ###### Art. 28 Förderbeiträge
 
@@ -420,6 +426,7 @@ A 2009, 2237, A 2010, 739
 | 31.03.2021 | 01.11.2021 | Art. 19 | totalrevidiert | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 19a | eingefügt | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 19b | eingefügt | A 2021, 601, 1239 |
+| 31.03.2021 | 01.01.2022 | Art. 19c | eingefügt | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 20 | Titel geändert | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 20a | eingefügt | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 20b | eingefügt | A 2021, 601, 1239 |
@@ -427,6 +434,7 @@ A 2009, 2237, A 2010, 739
 | 31.03.2021 | 01.11.2021 | Art. 22 Abs. 1 | geändert | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 23 Abs. 2 | geändert | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 24a | eingefügt | A 2021, 601, 1239 |
+| 31.03.2021 | 01.01.2022 | Art. 27 Abs. 3 | eingefügt | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 28 Abs. 1 | geändert | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 29 | totalrevidiert | A 2021, 601, 1239 |
 | 31.03.2021 | 01.11.2021 | Art. 35a | eingefügt | A 2021, 601, 1239 |
@@ -458,6 +466,7 @@ A 2009, 2237, A 2010, 739
 | Art. 19 | 31.03.2021 | 01.11.2021 | totalrevidiert | A 2021, 601, 1239 |
 | Art. 19a | 31.03.2021 | 01.11.2021 | eingefügt | A 2021, 601, 1239 |
 | Art. 19b | 31.03.2021 | 01.11.2021 | eingefügt | A 2021, 601, 1239 |
+| Art. 19c | 31.03.2021 | 01.01.2022 | eingefügt | A 2021, 601, 1239 |
 | Art. 20 | 31.03.2021 | 01.11.2021 | Titel geändert | A 2021, 601, 1239 |
 | Art. 20a | 31.03.2021 | 01.11.2021 | eingefügt | A 2021, 601, 1239 |
 | Art. 20b | 31.03.2021 | 01.11.2021 | eingefügt | A 2021, 601, 1239 |
@@ -467,6 +476,7 @@ A 2009, 2237, A 2010, 739
 | Art. 24 Abs. 2 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
 | Art. 24a | 31.03.2021 | 01.11.2021 | eingefügt | A 2021, 601, 1239 |
 | Art. 25 Abs. 1 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 27 Abs. 3 | 31.03.2021 | 01.01.2022 | eingefügt | A 2021, 601, 1239 |
 | Art. 28 Abs. 1 | 31.03.2021 | 01.11.2021 | geändert | A 2021, 601, 1239 |
 | Art. 29 | 31.03.2021 | 01.11.2021 | totalrevidiert | A 2021, 601, 1239 |
 | Art. 30 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
