@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.15"
 title: "Verordnung über den Besuch von Schulen der Sekundarstufe II im Kanton Basel-Stadt durch Schülerinnen und Schüler der Einwohnergemeinden Allschwil und Schönenbuch"
 lang: "de"
-version: "2007-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.15/versions/183/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.15/versions/3033/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2026"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Besuch von Schulen der Sekundarstufe II im Kanton Basel-Stadt durch Schülerinnen und Schüler der Einwohnergemeinden Allschwil und Schönenbuch \*
 
-Vom 05.11.2002 (Stand 01.08.2007)
+Vom 05.11.2002 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -22,7 +22,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 <sup>1</sup> Schülerinnen und Schülern mit stipendienrechtlichem Wohnsitz in den Einwohnergemeinden Allschwil und Schönenbuch, welche die Sekundarschule Allschwil besucht haben, steht der Besuch der folgenden Schulen im Kanton Basel-Stadt offen: \*
 
 - a. Gymnasium (10.-12. Schuljahr),
-- b. Diplommittelschule,
+- b. \* …
 - c. Wirtschaftsmittelschule.
 
 <sup>2</sup> Der Besuch der Sportklasse am Gymnasium Bäumlihof erfordert die Genehmigung der Bildungs-, Kultur- und Sportdirektion.
@@ -60,6 +60,7 @@ GS 34.0687
 | 09.12.2003 | 01.01.2004 | § 1 | totalrevidiert | GS 34.1290 |
 | 09.12.2003 | 01.01.2004 | § 4 | totalrevidiert | GS 34.1290 |
 | 22.08.2006 | 01.08.2007 | § 1 Abs. 1 | geändert | GS 35.967 |
+| 22.06.2021 | 01.01.2022 | § 1 Abs. 1, Bst. b. | aufgehoben | GS 2021.056 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -69,6 +70,7 @@ GS 34.0687
 | Erlasstitel | 09.12.2003 | 01.01.2004 | geändert | GS 34.1290 |
 | § 1 | 09.12.2003 | 01.01.2004 | totalrevidiert | GS 34.1290 |
 | § 1 Abs. 1 | 22.08.2006 | 01.08.2007 | geändert | GS 35.967 |
+| § 1 Abs. 1, Bst. b. | 22.06.2021 | 01.01.2022 | aufgehoben | GS 2021.056 |
 | § 4 | 09.12.2003 | 01.01.2004 | totalrevidiert | GS 34.1290 |
 
 [^1]: GS 30.507, SGS 640.21
