@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/44011/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/245019/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 613.000
 
 Legge sulla polizia del Cantone dei Grigioni (LPol)
-del 20 ottobre 2004 (stato 1 gennaio 2019)
+del 20 ottobre 2004 (stato 1 gennaio 2022)
 
 Il Gran Consiglio del Cantone dei Grigioni,
-visto l'art. 79 della Costituzione cantonale1), visto il messaggio del Governo del
-15 giugno 20042),
+visto l'art. 79 della Costituzione cantonale1),
+visto il messaggio del Governo del 15 giugno 20042),
 decide:
 
 1. Disposizioni generali
@@ -35,17 +35,16 @@ Compiti della Polizia cantonale
 1
 La Polizia cantonale adempie ai seguenti compiti:
 a)
-intraprende misure atte a riconoscere, impedire ed eliminare pericoli per persone, animali, ambiente e cose oppure disturbi alla sicurezza e all’ordine pubblici.
+intraprende misure atte a riconoscere, impedire ed eliminare pericoli per persone, animali, ambiente e cose oppure disturbi alla sicurezza e all’ordine pubblici;
 b)
 esercita la funzione di polizia giudiziaria e adotta misure atte a prevenire ed a
-combattere i reati.
+combattere i reati;
 c)
 procede alle necessarie chiarificazioni già prima di avviare indagini di polizia
-giudiziaria o per la difesa da pericoli.
+giudiziaria o per la difesa da pericoli;
 d)
 provvede ad un’adeguata sorveglianza e gestione del traffico stradale e adotta
-misure atte a prevenire gli incidenti, nonché a moderare il traffico.
-
+misure atte a prevenire gli incidenti, nonché a moderare il traffico;
 1)
 2)
 
@@ -60,9 +59,9 @@ pagina 859
 e)
 
 aiuta persone la cui integrità fisica o la cui vita è direttamente minacciata o
-che si trovano altrimenti in situazioni d’emergenza.
+che si trovano altrimenti in situazioni d’emergenza;
 f)
-garantisce il coordinamento dell’intervento quando un incidente o un’emergenza richiede l’intervento di polizia, pompieri e di altre organizzazioni.
+garantisce il coordinamento dell’intervento quando un incidente o un’emergenza richiede l’intervento di polizia, pompieri e di altre organizzazioni;
 g) * assicura il sostegno di polizia in occasione di grandi eventi; può assumere il
 coordinamento dell'intervento;
 h)
@@ -104,7 +103,7 @@ Art. 4
 Collaborazione con la Confederazione, il Cantone, l'estero e i comuni *
 1
 Il Governo ha la facoltà di concludere accordi amministrativi sulla collaborazione
-tra le polizie con la Confederazione ed i Cantoni, nonché con gli Stati esteri confi nanti.
+tra le polizie con la Confederazione ed i Cantoni, nonché con gli Stati esteri confinanti.
 2
 Esso può richiedere sostegno di polizia alla Confederazione, ad altri Cantoni e agli
 Stati esteri confinanti, qualora la Polizia cantonale non sia in grado di adempiere ai
@@ -135,7 +134,7 @@ Su richiesta di un comune, dietro indennizzo, il Governo può disciplinare contr
 polizia comunale.
 4
 Esso può concordare contrattualmente con un comune la trasmissione, dietro indennizzo, di compiti della Polizia cantonale alla polizia comunale, nella misura in
-cui ciò appaia sensato nel caso concreto e siano adempiuti i presupposti organizzati vi e personali.
+cui ciò appaia sensato nel caso concreto e siano adempiuti i presupposti organizzativi e personali.
 Art. 5a *
 Esecuzione sostitutiva
 1
@@ -167,17 +166,18 @@ Qualora sussista un pericolo serio, imminente e non evitabile altrimenti per la 
 Art. 8
 Destinatari dell’azione di polizia
 1
-L’azione di polizia si rivolge contro quelle persone che disturbano o minacciano direttamente la sicurezza e l’ordine pubblici o sono responsabili del comportamento
+L’azione di polizia si rivolge contro quelle persone che disturbano o minacciano
+direttamente la sicurezza e l’ordine pubblici o sono responsabili del comportamento
 disturbante o minaccioso di una terza persona.
 2
 Se il disturbo o la minaccia dell’ordine e della sicurezza pubblici derivano direttamente da un animale o da una cosa, l’azione di polizia si rivolge contro la persona
 che può effettivamente disporre sull’animale o sulla cosa.
 3
-L’azione di polizia si può rivolgere contro altre persone se
+L’azione di polizia si può rivolgere contro altre persone se:
 a)
-va evitato un notevole disturbo o neutralizzata una notevole minaccia imminente,
+va evitato un notevole disturbo o neutralizzata una notevole minaccia imminente;
 b)
-non sono possibili per tempo misure contro i perturbatori o se non fanno spe rare in un successo e
+non sono possibili per tempo misure contro i perturbatori o se non fanno spe rare in un successo; e
 c)
 lo si può pretendere dalle persone interessate.
 
@@ -214,7 +214,7 @@ scritto.
 Art. 11
 Misure di identificazione
 1
-La Polizia cantonale può procedere a misure di identificazione su una persona
+La Polizia cantonale può procedere a misure di identificazione su una persona:
 a)
 la cui identità non può essere stabilita in altro modo o solo con notevoli difficoltà;
 b)
@@ -238,7 +238,7 @@ Allontanamento e tenuta a distanza
 1
 Per preservare la sicurezza e l’ordine, nonché per limitare i pericoli, la Polizia cantonale può disporre le misure necessarie riferite all'evento.
 2
-In particolare può
+In particolare può:
 a)
 ordinare a persone di lasciare un determinato luogo o una determinata area;
 b)
@@ -250,7 +250,7 @@ In caso di inosservanza dell'ordine, lo può imporre con i mezzi necessari e ade
 Art. 13
 Pubblicazione
 1
-La Polizia cantonale segnala persone il cui luogo di dimora è sconosciuto se
+La Polizia cantonale segnala persone il cui luogo di dimora è sconosciuto se:
 a)
 lo prevede la legislazione;
 b)
@@ -274,7 +274,7 @@ Il tipo di segnalazione si regola secondo le esigenze concrete.
 
 Persone e oggetti possono essere segnalati ai fini di una sorveglianza discreta ai
 sensi dell'articolo 33 e dell'articolo 34 dell'ordinanza federale sulla parte nazionale
-del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE 1). *
+del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE3). *
 Art. 14 *
 Consegna di minori
 1
@@ -284,7 +284,7 @@ Art. 15
 Custodia di polizia
 1
 La Polizia cantonale può porre provvisoriamente una persona sotto la custodia di
-polizia se
+polizia se:
 a)
 ciò è necessario per la sua protezione o per quella di un’altra persona da un
 pericolo per la sua integrità fisica, la sua vita o la sua integrità psichica, non ché per evitare o eliminare un’importante minaccia per la sicurezza e l’ordine
@@ -303,10 +303,12 @@ le circostanze lo consentono deve esserle offerta l’opportunità di informare 
 3
 La persona non può essere trattenuta in custodia di polizia oltre lo stretto necessario, tuttavia al massimo 24 ore.
 Art. 16 *
-Intervento in caso di violenza domestica
+
+Violenza domestica
+1. Intervento *
 1
 La Polizia cantonale può decidere l'allontanamento immediato conformemente
-all'articolo 28b capoverso 4 CC2) per al massimo 14 giorni. La decisione va accompagnata da un'indicazione dei rimedi giuridici e: *
+all'articolo 28b capoverso 4 CC4) per al massimo 14 giorni. La decisione va accompagnata da un'indicazione dei rimedi giuridici e: *
 a)
 va consegnata in forma scritta alla persona allontanata e alla vittima, al più
 tardi dopo l'intervento;
@@ -316,9 +318,8 @@ misure di protezione dei minori e degli adulti, all'autorità di protezione dei 
 c)
 va trasmessa all'ufficio di consulenza per le persone che esercitano violenza
 insieme all'eventuale ulteriore documentazione necessaria.
-
-1)
-2)
+3)
+4)
 
 6
 
@@ -339,12 +340,17 @@ la vittima sugli ulteriori passi procedurali possibili;
 b)
 la vittima e la persona che esercita violenza in merito a offerte di consulenza.
 4
-L'Ufficio di consulenza prende immediatamente contatto con le persone che esercitano violenza, nei casi di allontanamento di persone secondo l'articolo 28b capoverso 4 CC. Se una persona non desidera una consulenza, i dati e la documentazione
-trasmessi dalla polizia vengono immediatamente distrutti dall'Ufficio di consulenza.
+…*
+Art. 16a *
+2. Segnalazione
+1
+Dopo un intervento a seguito di violenza domestica, la Polizia cantonale segnala il
+nome, l'indirizzo e il numero di telefono della persona che ha esercitato violenza
+all'Ufficio di consulenza per le persone che esercitano violenza.
 Art. 17
 Perquisizione di persone
 1
-La Polizia cantonale può perquisire una persona se
+La Polizia cantonale può perquisire una persona se:
 a)
 ciò appare necessario a seconda delle circostanze a protezione della Polizia
 cantonale o di terzi;
@@ -363,12 +369,11 @@ La perquisizione va eseguita da una persona dello stesso sesso, a meno che la mi
 Art. 18
 Perquisizione di oggetti
 1
-La Polizia cantonale può perquisire veicoli e altri oggetti se
+La Polizia cantonale può perquisire veicoli e altri oggetti se:
 a)
 si trovano in custodia di una persona che può essere perquisita giusta l’art. 17;
 b)
-vi è il sospetto che in essi si trovi una persona trattenuta illegalmente o che
-deve essere presa in custodia;
+vi è il sospetto che in essi si trovi una persona trattenuta illegalmente o che deve essere presa in custodia;
 c)
 vi è il sospetto che in essi si trovi un oggetto che va sequestrato.
 2
@@ -378,14 +383,13 @@ Art. 19
 Accesso a fondi
 1
 La Polizia cantonale può accedere a fondi privati se questo è necessario per assolvere a compiti di polizia.
-
 7
 
 613.000
 Art. 20
 Accesso e perquisizione di spazi non pubblici
 1
-La Polizia cantonale può accedere e perquisire spazi e fondi non pubblicamente accessibili senza l’autorizzazione della persona avente diritto, solo se
+La Polizia cantonale può accedere e perquisire spazi e fondi non pubblicamente accessibili senza l’autorizzazione della persona avente diritto, solo se:
 a)
 ciò è necessario per impedire un importante pericolo;
 b)
@@ -399,7 +403,7 @@ Se possibile la misura viene eseguita in presenza della persona che esercita il 
 Art. 21
 Sequestro di oggetti
 1
-La Polizia cantonale può sequestrare un oggetto allo scopo di
+La Polizia cantonale può sequestrare un oggetto allo scopo di:
 a)
 evitare un pericolo per la sicurezza e l’ordine pubblici;
 b)
@@ -501,10 +505,10 @@ di procedura penale.
 Art. 21f *
 Identità fittizia preparatoria
 1
-Per preparare un'inchiesta preliminare mascherata secondo l'articolo 21a capoverso 1 lettera c della presente legge oppure un'inchiesta mascherata secondo l'artico lo 286 del Codice di procedura penale il comandante di polizia può assegnare ad
+Per preparare un'inchiesta preliminare mascherata secondo l'articolo 21a capoverso 1 lettera c della presente legge oppure un'inchiesta mascherata secondo l'articolo 286 del Codice di procedura penale il comandante di polizia può assegnare ad
 agenti e alle loro persone di contatto un'identità fittizia che celi la loro vera identità.
 2
-Per costituire o mantenere l'identità fittizia è possibile allestire o alterare documen ti.
+Per costituire o mantenere l'identità fittizia è possibile allestire o alterare documenti.
 3
 L'identità fittizia può essere utilizzata solo se è disponibile l'approvazione per
 l'intervento secondo l'articolo 21d capoverso 3 della presente legge oppure secondo
@@ -530,33 +534,39 @@ Se sussiste il pericolo concreto che vengano commessi reati, la Polizia cantonal
 può sorvegliare in segreto luoghi accessibili al pubblico e registrare dati personali su
 supporti visivi e sonori.
 2
-Per la ricerca di persone e di oggetti è ammesso il raffronto automatizzato con banche dati.
+Per la ricerca di persone e di oggetti è ammesso il raffronto automatizzato con ban che dati.
 3
 Dati personali registrati devono essere cancellati dopo 30 giorni se non sono necessari in un procedimento penale o per la difesa da pericoli.
 4
-La sorveglianza nascosta di luoghi accessibili al pubblico viene disposta dal co mandante di polizia.
+La sorveglianza nascosta di luoghi accessibili al pubblico viene disposta dal comandante di polizia.
 
 10
 
 613.000
 Art. 22b *
-Sorveglianza del traffico
+Ricerca automatizzata di veicoli *
 1
-Nel traffico stradale la Polizia cantonale può registrare targhe di controllo di veicoli
-in maniera automatizzata e raffrontarle con banche dati.
+La Polizia cantonale può registrare in maniera automatizzata i veicoli e le targhe di
+controllo per la ricerca di persone od oggetti nonché per impedire, individuare e perseguire reati. *
 2
-È ammesso il raffronto automatizzato di dati:
+Può raffrontare e analizzare in maniera automatizzata i dati con banche dati e utilizzarli per creare dei profili di movimento. È ammesso il raffronto automatizzato di
+dati: *
 a)
 con repertori di polizia delle persone segnalate e della ricerca di oggetti;
+b) * con indicazioni relative a targhe di controllo di veicoli ai cui detentori è stata
+revocata o negata la licenza di condurre; e
+c) * con mandati di ricerca concreti.
+2bis
+La Polizia cantonale può utilizzare i dati rilevati in maniera automatizzata per 90
+giorni allo scopo di: *
+a)
+chiarire crimini e delitti;
 b)
-con elenchi di targhe di controllo di veicoli ai cui detentori è stata revocata o
-negata la licenza di condurre; e
-c)
-con ordini di ricerca della Polizia cantonale.
+cercare persone scomparse o evase.
 3
-Nei casi in cui non vi sono corrispondenze con una banca dati, i dati rilevati automaticamente devono essere cancellati immediatamente. Altrimenti devono essere
-cancellati conformemente alle disposizioni inerenti la procedura amministrativa o
-penale.
+I dati rilevati in maniera automatizzata vengono distrutti: *
+a) * al più tardi dopo 90 giorni in caso di mancato riscontro con una banca dati;
+b) * in caso di riscontro con una banca dati, secondo le disposizioni della corrispondente procedura amministrativa o penale.
 Art. 22c *
 Acquisizione di informazioni e sorveglianza riferite a un intervento
 1
@@ -572,13 +582,20 @@ Sorveglianza della corrispondenza postale e del traffico delle comunicazioni
 1
 La Polizia cantonale dispone la sorveglianza della corrispondenza postale e del
 traffico delle comunicazioni per la ricerca d'emergenza e per la ricerca di condannati
-secondo la legge federale sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni 1).
+secondo la legge federale sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni5).
 2
 Il giudice unico cantonale dei provvedimenti coercitivi autorizza questa disposizione e adotta i provvedimenti necessari per il rispetto del segreto professionale.
 3
 Le decisioni del giudice possono essere impugnate con ricorso al Tribunale cantonale. Per la procedura fanno stato per analogia le disposizioni concernenti il ricorso
 di diritto penale.
 
+5)
+
+RS 780.1
+
+11
+
+613.000
 4. Coercizione di polizia
 Art. 23
 Coercizione diretta
@@ -586,22 +603,14 @@ Coercizione diretta
 Nei limiti della proporzionalità la Polizia cantonale può esercitare la coercizione
 diretta contro persone, oggetti e animali ed impiegare mezzi ausiliari adeguati per
 adempiere ai propri compiti.
-1)
-
-RS 780.1
-
-11
-
-613.000
 2
-
 L’esercizio della coercizione diretta va dapprima minacciato, nella misura in cui le
 circostanze lo consentano.
 Art. 24
 Ammanettamento
 1
 La Polizia cantonale può ammanettare persone che vengono fermate in virtù della
-presente legge qualora vi sia il sospetto che
+presente legge qualora vi sia il sospetto che:
 a)
 aggrediranno persone, opporranno resistenza o danneggeranno cose;
 b)
@@ -611,7 +620,7 @@ si suicideranno o si feriranno.
 Art. 25
 Utilizzo di armi da fuoco
 1
-L’impiego di armi da fuoco è ammissibile
+L’impiego di armi da fuoco è ammissibile:
 a)
 in caso di un attacco che comporti un pericolo immediato o in caso di relative
 minacce contro membri della Polizia cantonale o contro terzi;
@@ -638,6 +647,10 @@ Informazione
 La Polizia cantonale informa il pubblico riguardo ad avvenimenti di interesse pubblico, qualora non vi si oppongano interessi superiori.
 2
 L'informazione riguardo a procedure penali si conforma al Codice di procedura penale. *
+
+12
+
+613.000
 Art. 26a *
 Eccezione al principio di trasparenza
 1
@@ -645,9 +658,6 @@ La legge cantonale sulla trasparenza non vale per l'accesso a documenti ufficial
 della Polizia cantonale che permettono di trarre conclusioni riguardo ai mezzi, alle
 capacità e alle disposizioni di quest'ultima.
 
-12
-
-613.000
 6. Elaborazione di dati personali
 Art. 27
 Elaborazione dei dati
@@ -684,7 +694,7 @@ Comunicazione dei dati *
 1
 La Polizia cantonale può trasmettere dati a terzi, qualora ciò sia previsto dalla legge oppure indispensabile per: *
 a)
-adempiere a compiti di polizia oppure
+adempiere a compiti di polizia; oppure
 b)
 respingere un pericolo per la sicurezza e l’ordine pubblici.
 2
@@ -693,6 +703,9 @@ nonché federali può avvenire anche in maniera automatizzata. *
 3
 La Polizia cantonale può concedere accesso a dati di polizia, nella misura in cui ciò
 sia necessario per l'adempimento di compiti di polizia delegati. *
+13
+
+613.000
 Art. 29a *
 Distruzione dei dati
 1
@@ -701,15 +714,23 @@ I dati devono essere distrutti entro cinque anni.
 Essi non vengono distrutti se:
 a)
 la legislazione dispone altrimenti;
-13
-
-613.000
 b)
-c)
-
 una durata di conservazione più lunga è nell'interesse degli interessati; oppure
+c)
 interessi preponderanti di polizia giudiziaria o di polizia di sicurezza richiedono una durata di conservazione più lunga.
-
+Art. 29b *
+Scambio di dati nella ricerca automatizzata di veicoli
+1
+La Polizia cantonale può ottenere mediante una procedura di richiamo da altre autorità di polizia federali, cantonali e comunali, dalla Polizia del Principato del Liechtenstein, dall'Ufficio federale delle strade nonché dall'Ufficio federale delle dogane e
+della sicurezza dei confini dati relativi alla ricerca automatizzata di veicoli per gli
+scopi di cui all'articolo 22b, capoverso 1 ed elaborare i dati raccolti conformemente
+all'articolo 22b, capoverso 3.
+2
+Essa può rendere accessibili mediante procedura di richiamo alle autorità di cui al
+capoverso 1, escluso l'Ufficio federale delle strade, i dati della ricerca automatizzata
+di veicoli per gli scopi menzionati nell'articolo 22b capoverso 1.
+3
+A questo scopo essa può creare interfacce con i sistemi di rilevamento automatizzato di veicoli di queste autorità.
 Art. 30
 Dettagli
 1
@@ -727,10 +748,14 @@ Nel fare questo tiene in considerazione le esigenze di sicurezza e le condizioni
 3
 In questioni di polizia giudiziaria la Polizia cantonale è subordinata agli organi di
 giustizia penale.
+
+14
+
+613.000
 Art. 32
 Diritto del personale
 1
-Nella misura in cui la presente legge e le relative disposizioni esecutive 1) non contengano disposizioni particolari, per le e gli agenti di polizia vale il diritto cantonale
+Nella misura in cui la presente legge e le relative disposizioni esecutive 6) non contengano disposizioni particolari, per le e gli agenti di polizia vale il diritto cantonale
 relativo al personale.
 2
 Per le e gli agenti di polizia vi è un obbligo di residenza e di trasferimento. Il Go verno disciplina i dettagli e le eccezioni.
@@ -743,13 +768,6 @@ Obbligo di legittimarsi
 Le e gli agenti di polizia devono legittimarsi in occasione di ogni azione d’ufficio,
 le e gli agenti in divisa solo su richiesta.
 
-1)
-
-14
-
-CSC 613.100
-
-613.000
 8. Diritti e doveri di terzi
 Art. 34
 Trasmissione di compiti a terzi
@@ -760,7 +778,7 @@ in particolare per quanto riguarda contrassegni, veicoli e distintivi.
 2
 La trasmissione di compiti va disciplinata, con i relativi diritti e doveri, in un contratto di diritto pubblico.
 3
-I comuni notificano alla Polizia cantonale la trasmissione a terzi di compiti di poli zia.
+I comuni notificano alla Polizia cantonale la trasmissione a terzi di compiti di polizia.
 
 9. Rimborso spese e risarcimento danni
 Art. 35
@@ -778,7 +796,15 @@ Risarcimento danni
 1
 Il Cantone ed i comuni rispondono per danni provocati dagli organi di polizia
 nell’esercizio delle loro funzioni, secondo i principi della legge sulla responsabilità.
+6)
+
+CSC 613.100
+
+15
+
+613.000
 2
+
 Il Cantone o i comuni risarciscono a persone che hanno prestato aiuto agli organi di
 polizia nell’adempimento dei loro compiti, il danno materiale subito durante il loro
 aiuto.
@@ -797,10 +823,6 @@ mette questi oggetti a disposizione di persone non completamente imputabili o
 di minori sotto i diciotto anni senza la debita sorveglianza;
 c)
 consegna armi, esplosivi o munizioni a ubriachi.
-
-15
-
-613.000
 Art. 36b *
 Possesso punibile di arnesi da scasso
 1
@@ -820,7 +842,7 @@ a)
 senza il permesso della polizia del fuoco fabbrica, offre o consegna fuochi
 d'artificio a detonazione o giocattoli pirici atti a provocare lesioni;
 b)
-accende fuochi d'artificio, o li lascia accendere da persone che deve sorveglia re, vicino a persone oppure vicino a oggetti facilmente infiammabili in modo
+accende fuochi d'artificio, o li lascia accendere da persone che deve sorvegliare, vicino a persone oppure vicino a oggetti facilmente infiammabili in modo
 da metterli in pericolo.
 Art. 36d *
 Disobbedienza nei confronti della polizia
@@ -835,9 +857,14 @@ a)
 su invito di un'autorità o di un funzionario che si legittima debitamente, rifiuta
 di indicare il suo nome o il suo domicilio o di dare altre indicazioni sulla sua
 persona o intenzionalmente le dà false;
+16
+
+613.000
 b)
+
 nel modulo ufficiale di notifica per il controllo degli alloggiati da parte della
 polizia dà informazioni false su se stesso o sui suoi accompagnatori oppure rifiuta di dare tali informazioni.
+
 Art. 36f *
 Eccessi
 1
@@ -849,14 +876,10 @@ Comportamento sconveniente, disturbi
 1
 Chiunque offende gravemente in pubblico la moralità o il buon costume o provoca
 rumore inutile, è punito con la multa.
-
-16
-
-613.000
 Art. 36h *
 Insudiciamento di proprietà altrui
 1
-Chiunque intenzionalmente insudicia cose pubbliche o proprietà privata altrui è punito con la multa, se non si tratta di danneggiamento ai sensi dell'articolo 144 CP1).
+Chiunque intenzionalmente insudicia cose pubbliche o proprietà privata altrui è punito con la multa, se non si tratta di danneggiamento ai sensi dell'articolo 144 CP7).
 2
 L'insudiciamento di proprietà privata è perseguito solo a querela di parte.
 Art. 36i *
@@ -883,7 +906,16 @@ Coltivazione di canapa
 1. Obbligo di notifica
 1
 Le persone che coltivano dieci e più piante di canapa devono notificarlo alla Polizia cantonale. La notifica deve avvenire prima che le piante coltivate abbiano raggiunto un'altezza di dieci centimetri, misurata dall'inserzione delle radici alla punta.
+
+7)
+
+RS 311.0
+
+17
+
+613.000
 2
+
 La notifica deve includere le seguenti indicazioni e la seguente documentazione:
 a)
 la varietà coltivata;
@@ -904,17 +936,11 @@ Art. 36n *
 3. Multa
 1
 Le persone che non danno seguito all'obbligo di notifica conformemente all'articolo 36l sono punite con la multa fino a 10 000 franchi.
-1)
 
-RS 311.0
-
-17
-
-613.000
 11. Disposizioni finali *
 Art. 37
 
-Modifica del diritto previgente1)
+Modifica del diritto previgente8)
 
 Art. 38
 Disposizione transitoria
@@ -925,24 +951,24 @@ suo equipaggiamento.
 Art. 39
 Disposizioni esecutive
 1
-Il Governo emana le necessarie disposizioni esecutive 2).
+Il Governo emana le necessarie disposizioni esecutive9).
 Art. 40
 Referendum ed entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce l'entrata in vigore della presente legge 3).
+Il Governo stabilisce l'entrata in vigore della presente legge10).
 
-1)
-2)
-3)
-
-18
+8)
 
 Le modifiche del diritto previgente non vengono indicate.
 CSC 613.100
+10)
 Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore il 1° lug.
 2005 con DG del 21 giu. 2005.
+9)
+
+18
 
 613.000
 
@@ -1266,6 +1292,19 @@ Decisione
 31.08.2018
 31.08.2018
 31.08.2018
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
 
 20
 
@@ -1274,17 +1313,56 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elemento
 Art. 29a
 Art. 36j cpv. 1
 Art. 36k cpv. 1
 Art. 36k cpv. 2
+Art. 16
+Art. 16 cpv. 4
+Art. 16a
+Art. 22b
+Art. 22b cpv. 1
+Art. 22b cpv. 2
+Art. 22b cpv. 2, b)
+Art. 22b cpv. 2, c)
+Art. 22b cpv. 2bis
+Art. 22b cpv. 3
+Art. 22b cpv. 3, a)
+Art. 22b cpv. 3, b)
+Art. 29b
 
 Cambiamento
 introduzione
 modifica
 modifica
+introduzione
+modifica titolo
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
 introduzione
 
 Rimando AGS
@@ -1292,6 +1370,19 @@ Rimando AGS
 2018-023
 2018-023
 2018-023
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
 
 613.000
 
@@ -1313,6 +1404,7 @@ Art. 5a
 Art. 13 cpv. 3
 Art. 14
 Art. 16
+Art. 16
 Art. 16 cpv. 1
 Art. 16 cpv. 1
 Art. 16 cpv. 1, b)
@@ -1320,6 +1412,8 @@ Art. 16 cpv. 1, b)
 Art. 16 cpv. 1, b)
 Art. 16 cpv. 2
 Art. 16 cpv. 2
+Art. 16 cpv. 4
+Art. 16a
 Art. 21a
 Art. 21b
 Art. 21c
@@ -1331,6 +1425,15 @@ Art. 22
 Art. 22 cpv. 2
 Art. 22a
 Art. 22b
+Art. 22b
+Art. 22b cpv. 1
+Art. 22b cpv. 2
+Art. 22b cpv. 2, b)
+Art. 22b cpv. 2, c)
+Art. 22b cpv. 2bis
+Art. 22b cpv. 3
+Art. 22b cpv. 3, a)
+Art. 22b cpv. 3, b)
 Art. 22c
 Art. 22d
 Art. 26 cpv. 2
@@ -1343,21 +1446,9 @@ Art. 29 cpv. 1
 Art. 29 cpv. 2
 Art. 29 cpv. 3
 Art. 29a
+Art. 29b
 Titolo 10.
 Art. 36a
-Art. 36b
-Art. 36c
-Art. 36d
-Art. 36e
-Art. 36f
-Art. 36g
-Art. 36h
-Art. 36i
-Art. 36j
-Art. 36j cpv. 1
-Art. 36k
-Art. 36k cpv. 1
-Art. 36k cpv. 2
 
 Decisione
 20.10.2004
@@ -1376,6 +1467,7 @@ Decisione
 31.08.2018
 07.12.2011
 27.08.2009
+27.08.2021
 02.02.2016
 31.08.2018
 07.12.2011
@@ -1383,6 +1475,8 @@ Decisione
 31.08.2018
 16.06.2010
 02.02.2016
+27.08.2021
+27.08.2021
 31.08.2018
 31.08.2018
 31.08.2018
@@ -1394,6 +1488,15 @@ Decisione
 16.06.2010
 31.08.2018
 31.08.2018
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
 31.08.2018
 31.08.2018
 16.06.2010
@@ -1406,21 +1509,9 @@ Decisione
 31.08.2018
 31.08.2018
 31.08.2018
+27.08.2021
 16.06.2010
 16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-31.08.2018
-16.06.2010
-31.08.2018
-31.08.2018
 
 Entrata in vigore
 01.07.2005
@@ -1439,6 +1530,7 @@ Entrata in vigore
 01.01.2019
 01.01.2013
 01.01.2010
+01.01.2022
 01.01.2017
 01.01.2019
 01.01.2013
@@ -1446,6 +1538,8 @@ Entrata in vigore
 01.01.2019
 01.01.2011
 01.01.2017
+01.01.2022
+01.01.2022
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1457,6 +1551,15 @@ Entrata in vigore
 01.01.2011
 01.01.2019
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2019
 01.01.2019
 01.01.2011
@@ -1469,21 +1572,9 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2022
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2019
 
 Cambiamento
 prima versione
@@ -1502,6 +1593,7 @@ introduzione
 introduzione
 revisione totale
 revisione totale
+modifica titolo
 modifica
 modifica
 modifica
@@ -1509,6 +1601,8 @@ modifica
 modifica
 modifica
 modifica
+abrogazione
+introduzione
 introduzione
 introduzione
 introduzione
@@ -1517,6 +1611,15 @@ introduzione
 introduzione
 introduzione
 abrogazione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+introduzione
 modifica
 introduzione
 introduzione
@@ -1532,18 +1635,6 @@ modifica
 introduzione
 introduzione
 introduzione
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
 introduzione
 modifica
 introduzione
@@ -1562,12 +1653,15 @@ Rimando AGS
 2018-023
 2018-023
 2018-023
+2021-049
 2016-001
 2018-023
 2016-001
 2018-023
 2010, 2491
 2016-001
+2021-049
+2021-049
 2018-023
 2018-023
 2018-023
@@ -1579,6 +1673,15 @@ Rimando AGS
 2010, 2407
 2018-023
 2018-023
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
 2018-023
 2018-023
 2010, 2407
@@ -1591,26 +1694,27 @@ Rimando AGS
 2018-023
 2018-023
 2018-023
+2021-049
 2010, 2407
 2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2018-023
-2010, 2407
-2018-023
-2018-023
 
 21
 
 613.000
 Elemento
+Art. 36b
+Art. 36c
+Art. 36d
+Art. 36e
+Art. 36f
+Art. 36g
+Art. 36h
+Art. 36i
+Art. 36j
+Art. 36j cpv. 1
+Art. 36k
+Art. 36k cpv. 1
+Art. 36k cpv. 2
 Art. 36l
 Art. 36m
 Art. 36n
@@ -1619,12 +1723,38 @@ Titolo 11.
 22
 
 Decisione
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+31.08.2018
+16.06.2010
+31.08.2018
+31.08.2018
 02.09.2016
 02.09.2016
 02.09.2016
 16.06.2010
 
 Entrata in vigore
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1635,8 +1765,34 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2018-023
+2010, 2407
+2018-023
+2018-023
 2017-023
 2017-023
 2017-023
