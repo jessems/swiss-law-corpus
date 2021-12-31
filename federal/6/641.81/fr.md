@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)"
 short: "LRPL"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-24-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-24-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>concernant une redevance sur le trafic des poids lourds liée 
 
 (Loi relative à une redevance sur le trafic des poids lourds, LRPL)
 
-du 19 décembre 1997 (Etat le 1<sup>er</sup> janvier 2018)
+du 19 décembre 1997 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -117,7 +117,7 @@ Pour l’introduction de la redevance et l’adaptation des tarifs, le Conseil f
 
 <sup>3</sup> La Confédération verse des contributions aux cantons pour les contrôles du trafic des poids lourds.[^5]
 
-###### Art. 11 Etablissement du kilométrage
+###### Art. 11 Établissement du kilométrage
 
 <sup>1</sup> L’assujetti est tenu de collaborer à l’établissement du kilométrage.
 
@@ -214,15 +214,15 @@ Les cantons utilisent les moyens supplémentaires qui leur reviennent à la suit
 
 <sup>3</sup> La tentative et la complicité sont punissables.
 
-<sup>4</sup> Si un acte constitue à la fois une mise en péril ou une soustraction de la redevance et une infraction à d’autres dispositions fédérales régissant des redevances poursuivies par l’Administration des douanes ou une infraction douanière, c’est la peine applicable à l’infraction la plus grave qui est prononcée; celle-ci sera aggravée proportionnellement.
+<sup>4</sup> Si un acte constitue à la fois une mise en péril ou une soustraction de la redevance et une infraction à d’autres dispositions fédérales régissant des redevances poursuivies par l’Office fédéral de la douane et de la sécurité des frontières (OFDF) ou une infraction douanière, c’est la peine applicable à l’infraction la plus grave qui est prononcée; celle-ci est augmentée de manière appropriée.[^16]
 
-<sup>5</sup> Celui qui, par négligence, n’introduit pas les données relatives à sa remorque dans l’instrument de mesure de son véhicule tracteur n’est pas punissable si cet instrument fonctionne dûment.[^16]
+<sup>5</sup> Celui qui, par négligence, n’introduit pas les données relatives à sa remorque dans l’instrument de mesure de son véhicule tracteur n’est pas punissable si cet instrument fonctionne dûment.[^17]
 
-###### Art. 21[^17]
+###### Art. 21[^18]
 
-###### Art. 22[^18] Poursuite pénale
+###### Art. 22[^19] Poursuite pénale par l’OFDF
 
-L’Administration fédérale des douanes poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^19].
+L’OFDF poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^20].
 
 ###### Art. 23 Voies de droit
 
@@ -230,21 +230,21 @@ L’Administration fédérale des douanes poursuit et juge les infractions confo
 
 <sup>2</sup> Dans la mesure où l’exécution incombe aux autorités douanières, la décision du Bureau des douanes peut faire l’objet d’un recours auprès de la Direction générale des douanes dans un délai de 30 jours.
 
-<sup>3</sup> Les décisions de taxation rendues en première instance par la Direction générale des douanes sont sujettes à opposition dans un délai de 30 jours.[^20]
+<sup>3</sup> Les décisions de taxation rendues en première instance par la Direction générale des douanes sont sujettes à opposition dans un délai de 30 jours.[^21]
 
-<sup>4</sup> Au surplus, les voies de droit sont régies par les dispositions générales de la procédure fédérale*.*[^21]
+<sup>4</sup> Au surplus, les voies de droit sont régies par les dispositions générales de la procédure fédérale*.*[^22]
 
 # Section 7 Dispositions finales
 
 ###### Art. 24 Abrogation du droit en vigueur
 
-<sup>1</sup> La redevance prévue à l’art. 21 des dispositions transitoires de la constitution fédérale[^22] est supprimée conformément à l’al. 8 de cette disposition.
+<sup>1</sup> La redevance prévue à l’art. 21 des dispositions transitoires de la constitution fédérale[^23] est supprimée conformément à l’al. 8 de cette disposition.
 
-<sup>2</sup> L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre 1994[^23] réglant la redevance sur le trafic des poids lourds.
+<sup>2</sup> L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre 1994[^24] réglant la redevance sur le trafic des poids lourds.
 
 ###### Art. 25 Disposition transitoire
 
-Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l’utilisation prévue à l’art. 19, al. 2, du produit de la redevance, cette utilisation est régie par l’art. 36<sup>quater</sup> de la constitution fédérale[^24].
+Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l’utilisation prévue à l’art. 19, al. 2, du produit de la redevance, cette utilisation est régie par l’art. 36<sup>quater</sup> de la constitution fédérale[^25].
 
 ###### Art. 26 Référendum et entrée en vigueur
 
@@ -252,7 +252,7 @@ Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l�
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur: 1<sup>er</sup> janvier 2001[^25]<br>Art. 11 al. 2: 1<sup>er</sup> février 2000[^26]<br>Art. 23: 1<sup>er</sup> avril 2000[^27]
+Entrée en vigueur: 1<sup>er</sup> janvier 2001[^26]<br>Art. 11 al. 2: 1<sup>er</sup> février 2000[^27]<br>Art. 23: 1<sup>er</sup> avril 2000[^28]
 
 [^1]: [RS 1 3; RO 1971 905, 1994 1096 1102, 1999 742]. Aux disp. mentionnées correspondent actuellement les art. 74, 84, 85 et 196 ch. 3 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
@@ -260,24 +260,25 @@ Entrée en vigueur: 1<sup>er</sup> janvier 2001[^25]<br>Art. 11 al. 2: 1<sup>er<
 [^4]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
 [^5]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
 [^6]: RS 631.0
-[^7]: Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^7]: Nouvelle teneur selon l’annexe ch. 11 de la loi du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 [^8]: RS 281.1
 [^9]: Introduit par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
 [^10]: RS 313.0
-[^11]: Introduit par le ch. II 3 de l’annexe à la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
+[^11]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
 [^12]: [RS 1 3; RO 1999 742]. Actuellement: art. 196 ch. 12 de la Cst. du 18 avr. 1999 (RS 101).
-[^13]: Introduit par le ch. II 3 de l’annexe à la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
+[^13]: Introduit par l’annexe ch. II 3 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
 [^14]: RS 725.116.2
 [^15]: RS 313.0
-[^16]: Introduit par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^17]: Abrogé par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, avec effet au 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^18]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^19]: RS 313.0
-[^20]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
-[^21]: Nouvelle teneur selon le ch. 56 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^22]: [RS 1 3; RO 1994 1100, 1999 742]. Actuellement: art. 196 ch. 2 de la Cst. du 18 avr. 1999 (RS 101).
-[^23]: [RO 1994 2509, 1998 1796 art. 1 ch. 19, 1999 1750 3585. RO 2000 98 art. 24 al. 2 1169]
-[^24]: [RS 1 3; RO 1994 1096]. Actuellement: art. 85 de la Cst. du 18 avr. 1999 (RS 101).
-[^25]: O du 6 mars 2000 (RO 2000 1169).
-[^26]: ACF du 23 déc. 1999
-[^27]: O du 6 mars 2000 (RO 2000 1169).
+[^16]: Nouvelle teneur selon le ch. I 24 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^17]: Introduit par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
+[^18]: Abrogé par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, avec effet au 1er avr. 2008 (RO 2008 765; FF 2006 9029).
+[^19]: Nouvelle teneur selon le ch. I 24 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^20]: RS 313.0
+[^21]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur depuis le 1er avr. 2008 (RO 2008 765; FF 2006 9029).
+[^22]: Nouvelle teneur selon l’annexe ch. 56 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^23]: [RS 1 3; RO 1994 1100, 1999 742]. Actuellement: art. 196 ch. 2 de la Cst. du 18 avr. 1999 (RS 101).
+[^24]: [RO 1994 2509, 1998 1796 art. 1 ch. 19, 1999 1750 3585. RO 2000 98 art. 24 al. 2 1169]
+[^25]: [RS 1 3; RO 1994 1096]. Actuellement: art. 85 de la Cst. du 18 avr. 1999 (RS 101).
+[^26]: O du 6 mars 2000 (RO 2000 1169).
+[^27]: ACF du 23 déc. 1999
+[^28]: O du 6 mars 2000 (RO 2000 1169).

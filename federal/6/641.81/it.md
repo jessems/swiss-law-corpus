@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni (Legge sul traffico pesante, LTTP)"
 short: "LTTP"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Legge federale<br>concernente una tassa sul traffico pesante<br>commisurata alle prestazioni<br>(Legge sul traffico pesante, LTTP)
 
-del 19 dicembre 1997 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 19 dicembre 1997 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -212,15 +212,15 @@ I mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento 
 
 <sup>3</sup> Il tentativo e la complicità sono punibili.
 
-<sup>4</sup> Se un atto costituisce contemporaneamente una sottrazione o messa in pericolo della tassa e un’infrazione ad altre disposizioni federali sulle tasse perseguibile da parte dell’Amministrazione federale delle dogane oppure un’infrazione doganale, si applica la pena corrispondente all’infrazione più grave; la pena è adeguatamente aumentata.
+<sup>4</sup> Se un atto costituisce contemporaneamente una sottrazione o messa in pericolo della tassa e un’infrazione ad altre disposizioni federali sulle tasse perseguibile da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) oppure un’infrazione doganale, si applica la pena corrispondente all’infrazione più grave; la pena è adeguatamente aumentata.[^16]
 
-<sup>5</sup> Il fatto di omettere per negligenza di dichiarare il rimorchio a un apparecchio di rilevazione che funziona correttamente è esente da pena.[^16]
+<sup>5</sup> Il fatto di omettere per negligenza di dichiarare il rimorchio a un apparecchio di rilevazione che funziona correttamente è esente da pena.[^17]
 
-###### Art. 21[^17]
+###### Art. 21[^18]
 
-###### Art. 22[^18] Perseguimento penale da parte dell’Amministrazione delle dogane
+###### Art. 22[^19] Perseguimento penale da parte dell’UDSC
 
-L’Amministrazione federale delle dogane persegue e giudica le infrazioni conformemente alla legge federale del 22 marzo 1974[^19] sul diritto penale amministrativo.
+L’UDSC persegue e giudica le infrazioni conformemente alla legge federale del 22 marzo 1974[^20] sul diritto penale amministrativo..
 
 ###### Art. 23 Rimedi giuridici
 
@@ -228,21 +228,21 @@ L’Amministrazione federale delle dogane persegue e giudica le infrazioni confo
 
 <sup>2</sup> Per quanto l’esecuzione spetti alle autorità doganali, le decisioni dell’ufficio doganale possono essere impugnate entro 30 giorni dinanzi alla Direzione generale delle dogane.
 
-<sup>3</sup> Le decisioni d’imposizione di primo grado della Direzione generale delle dogane possono essere impugnate entro 30 giorni mediante opposizione.[^20]
+<sup>3</sup> Le decisioni d’imposizione di primo grado della Direzione generale delle dogane possono essere impugnate entro 30 giorni mediante opposizione.[^21]
 
-<sup>4</sup> Per il rimanente, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^21]
+<sup>4</sup> Per il rimanente, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^22]
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 24 Diritto previgente: abrogazione
 
-<sup>1</sup> La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione federale[^22] è abrogata in base al capoverso 8 di tale articolo.
+<sup>1</sup> La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione federale[^23] è abrogata in base al capoverso 8 di tale articolo.
 
-<sup>2</sup> Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 1994[^23] concernente la tassa sul traffico pesante.
+<sup>2</sup> Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 1994[^24] concernente la tassa sul traffico pesante.
 
 ###### Art. 25 Disposizione transitoria
 
-Fino all’entrata in vigore di una base costituzionale per l’impiego della tassa ai sensi dell’articolo 19 capoverso 2, l’impiego dei proventi della tassa sul traffico pesante avviene in base all’articolo 36<sup>quater</sup> della Costituzione federale[^24].
+Fino all’entrata in vigore di una base costituzionale per l’impiego della tassa ai sensi dell’articolo 19 capoverso 2, l’impiego dei proventi della tassa sul traffico pesante avviene in base all’articolo 36<sup>quater</sup> della Costituzione federale[^25].
 
 ###### Art. 26 Referendum ed entrata in vigore
 
@@ -250,7 +250,7 @@ Fino all’entrata in vigore di una base costituzionale per l’impiego della ta
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2001[^25] <br>art. 11 cpv. 2: 1° febbraio 2000[^26]<br>art. 23: 1° aprile 2000[^27]
+Data dell’entrata in vigore: 1° gennaio 2001[^26] <br>art. 11 cpv. 2: 1° febbraio 2000[^27]<br>art. 23: 1° aprile 2000[^28]
 
 [^1]: [CS 1 3; RU 1971 905, 1994 1096 1101, 1999 742]. A queste disp. corrispondono ora gli art. 74, 84, 85 e 196 n. 3 della Cost. federale del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta l’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
@@ -267,15 +267,16 @@ Data dell’entrata in vigore: 1° gennaio 2001[^25] <br>art. 11 cpv. 2: 1° feb
 [^13]: Introdotto dal n. II 3 dell’all. alla LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
 [^14]: RS 725.116.2
 [^15]: RS 313.0
-[^16]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^17]: Abrogato dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, con effetto dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^18]: Nuovo testo giusta il n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^19]: RS 313.0
-[^20]: Nuovo testo giusta il n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
-[^21]: Nuovo testo giusta il n. 56 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^22]: [CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del 18 apr. 1999 (RS 101).
-[^23]: [RU 1994 2509, 1995 4425 all. 1 n. II 12, 1998 1796 art. 1 n. 19, 1999 1750 3385]
-[^24]: [CS 1 3; RU 1994 1096]. Vedi ora l’art. 85 della Cost. federale del 18 apr. 1999 (RS 101).
-[^25]: O del 6 mar. 2000 (RU 2000 1169).
-[^26]: DCF del 23 dic. 1999.
-[^27]: O del 6 mar. 2000 (RU 2000 1169).
+[^16]: Nuovo testo giusta il n. I 24 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^17]: Introdotto dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^18]: Abrogato dal n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, con effetto dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^19]: Nuovo testo giusta il n. I 24 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^20]: RS 313.0
+[^21]: Nuovo testo giusta il n. I della LF del 5 ott. 2007 concernente misure atte a migliorare le procedure nell’ambito della tassa sul traffico pesante commisurata alle prestazioni, in vigore dal 1° apr. 2008 (RU 2008 765; FF 2006 8743).
+[^22]: Nuovo testo giusta il n. 56 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^23]: [CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del 18 apr. 1999 (RS 101).
+[^24]: [RU 1994 2509, 1995 4425 all. 1 n. II 12, 1998 1796 art. 1 n. 19, 1999 1750 3385]
+[^25]: [CS 1 3; RU 1994 1096]. Vedi ora l’art. 85 della Cost. federale del 18 apr. 1999 (RS 101).
+[^26]: O del 6 mar. 2000 (RU 2000 1169).
+[^27]: DCF del 23 dic. 1999.
+[^28]: O del 6 mar. 2000 (RU 2000 1169).
