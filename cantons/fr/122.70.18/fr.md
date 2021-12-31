@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.18"
 title: "Verordnung über den Unterstützungsbeitrag an die Personalverbände"
 lang: "fr"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.18/versions/5022/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.18/versions/7013/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6237"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la contribution de soutien en faveur des associations de personnel
 
-du 12.12.2006 (version entrée en vigueur le 01.01.2007)
+du 12.12.2006 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ Arrête:
 
 ###### Art. 2 Montant de la contribution de soutien facultative
 
-<sup>1</sup> Le montant de la contribution de soutien facultative (ci-après: la contribution) s'élève à 2 francs par mois (24 francs par an).
+<sup>1</sup> Le montant de la contribution de soutien facultative (ci-après: la contribution) s'élève à 2,50 francs par mois (30 francs par an).
 
 <sup>2</sup> Il n'est pas fractionné en fonction du taux d'activité.
 
@@ -72,9 +72,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.12.2006 | Acte | acte de base | 01.01.2007 | 2006_168 |
+| 30.11.2021 | Art. 2 al. 1 | modifié | 01.01.2022 | 2021_172 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.12.2006 | 01.01.2007 | 2006_168 |
+| Art. 2 al. 1 | modifié | 30.11.2021 | 01.01.2022 | 2021_172 |
