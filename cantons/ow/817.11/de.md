@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "817.11"
 title: "Verordnung über Friedhöfe und Bestattungen"
 lang: "de"
-version: "2016-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/817.11/versions/1037/show_as_json"
+version: "2022-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/817.11/versions/1550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13467"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Friedhöfe und Bestattungen
 
-vom 24.10.1991 (Stand 01.02.2016)
+vom 24.10.1991 (Stand 01.01.2022)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -89,7 +89,7 @@ als Verordnung:
 
 ###### Art. 12 \* Ausserordentliche Todesfälle
 
-<sup>1</sup> Ist der Tod gewaltsam durch Verbrechen, Selbsttötung, Unglücksfall oder ohne sichtbare Ursache eingetreten, so meldet der Arzt den Fall der Staatsanwaltschaft oder der Polizei.
+<sup>1</sup> … \*
 
 <sup>2</sup> Bei ausserordentlichen Todesfällen darf die Bestattung erst nach Zustimmung der Staatsanwaltschaft erfolgen.
 
@@ -178,7 +178,8 @@ Ursprüngliche Fundstelle: OGS 1991, 83
 geändert durch
 
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33),
-- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
 
 OGS 1991, 83
 
@@ -192,6 +193,7 @@ OGS 1991, 83
 | 03.12.2015 | 01.02.2016 | Ingress | geändert | OGS 2015, 64 |
 | 03.12.2015 | 01.02.2016 | Art. 14 Abs. 3 | eingefügt | OGS 2015, 64 |
 | 03.12.2015 | 01.02.2016 | Art. 16 | aufgehoben | OGS 2015, 64 |
+| 25.06.2021 | 01.01.2022 | Art. 12 Abs. 1 | aufgehoben | OGS 2021, 23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -200,6 +202,7 @@ OGS 1991, 83
 | Erlass | 24.10.1991 | 01.01.1992 | Erstfassung | OGS 1991, 83 |
 | Ingress | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
 | Art. 12 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 12 Abs. 1 | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
 | Art. 13 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 14 Abs. 3 | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
 | Art. 16 | 03.12.2015 | 01.02.2016 | aufgehoben | OGS 2015, 64 |
