@@ -4,8 +4,8 @@ sr: "631.016"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/254"
 title: "Ordonnance du DFF du 4 avril 2007 sur le trafic de perfectionnement"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/254/20120301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-254-20120301-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/254/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-254-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFF<br>sur le trafic de perfectionnement
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> mars 2012)
+du 4 avril 2007 (État le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral des finances,
 
@@ -73,11 +73,11 @@ Le trafic de perfectionnement actif selon le régime spécial applicable aux pro
 
 <sup>1</sup> Les marchandises visées à l’art. 3, al. 1, qui sont importées pour perfectionnement actif doivent être déclarées pour la mise en libre pratique. Les droits de douane sont remboursés lorsque des produits compensateurs contenant des marchandises visées à l’art. 3, al. 1, sont déclarées pour le régime de l’exportation.
 
-<sup>2</sup> Le remboursement doit déjà être demandé dans la déclaration en douane d’exportation. Il doit en plus faire l’objet d’une demande écrite à l’Administration fédérale des douanes (AFD) dans les treize mois suivant la première exportation de marchandises.[^4]
+<sup>2</sup> Le remboursement doit déjà être demandé dans la déclaration en douane d’exportation. Il doit en plus faire l’objet d’une demande écrite à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^4] dans les treize mois suivant la première exportation de marchandises.[^5]
 
 <sup>3</sup> La demande doit porter sur les exportations d’une période d’un à douze mois.
 
-<sup>4</sup> L’AFD peut exiger que des décisions de taxation lui soient présentées pour le remboursement. Les décisions de taxation doivent avoir été établies à une période correspondant à celle sur laquelle porte la demande.[^5]
+<sup>4</sup> L’OFDF peut exiger que des décisions de taxation lui soient présentées pour le remboursement. Les décisions de taxation doivent avoir été établies à une période correspondant à celle sur laquelle porte la demande.[^6]
 
 ###### Art. 5 Montant du remboursement
 
@@ -96,7 +96,7 @@ Les taux de remboursement applicables aux ovoproduits suivants sont fondés sur 
 - a. Fr. 215.15 par 100 kg de masse nette pour les jaunes d’œufs séchés des numéros 0408.1110/1190 du tarif;
 - b. Fr. 82.95 par 100 kg de masse nette pour les jaunes d’œufs frais, congelés ou pasteurisés des numéros 0408.1910/1990 du tarif;
 - c. Fr. 156.73 par 100 kg de masse nette pour les œufs entiers séchés des numéros 0408.9110/9190 du tarif;
-- d. Fr. 43.23 par 100 kg de masse nette pour les œufs entiers frais, congelés ou pasteurisés des numéros 0408.9910/9990 du tarif.[^6]
+- d. Fr. 43.23 par 100 kg de masse nette pour les œufs entiers frais, congelés ou pasteurisés des numéros 0408.9910/9990 du tarif.[^7]
 
 ###### Art. 6 Bases pour le remboursement
 
@@ -110,7 +110,7 @@ Les taux de remboursement applicables aux ovoproduits suivants sont fondés sur 
 
 ###### Art. 7 Abrogation du droit en vigueur
 
-L’ordonnance du DFF du 19 juin 1995 réglant l’octroi d’allégements douaniers pour des produits agricoles de base dans le trafic de perfectionnement actif[^7] est abrogée.
+L’ordonnance du DFF du 19 juin 1995 réglant l’octroi d’allégements douaniers pour des produits agricoles de base dans le trafic de perfectionnement actif[^8] est abrogée.
 
 ###### Art. 8 Entrée en vigueur
 
@@ -119,7 +119,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2007.
 [^1]: RS 631.01
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
 [^3]: RS 632.10
-[^4]: Nouvelle teneur selon le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
 [^5]: Nouvelle teneur selon le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
-[^6]: Introduit par le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
-[^7]: [RO 1995 3206, 2000 2667, 2002 411, 2004 5049, 2005 1043 3553]
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
+[^7]: Introduit par le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
+[^8]: [RO 1995 3206; 2000 2667; 2002 411; 2004 5049; 2005 1043, 3553]
