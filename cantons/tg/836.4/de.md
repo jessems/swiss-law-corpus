@@ -3,160 +3,112 @@ jurisdiction: "TG"
 number: "836.4"
 title: "Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/184515/de"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.4/versions/2287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18483"
-format: "pdf"
+format: "lexwork"
 ---
 
 836.4
 
-Gesetz über die Inkassohilfe für familienrechtliche
-Unterhaltsbeiträge und die Bevorschussung von
-Kinderalimenten
-vom 7. März 2007 (Stand 1. Januar 2013)
+Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten
 
-1. Allgemeines
-§ 1
-Inhalt
-1 Dieses Gesetz regelt die Zuständigkeit, das Verfahren und die Anspruchsvoraussetzungen für die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten.
-§ 2
-Zuständigkeit
-1 Zuständig für die Inkassohilfe und die Bevorschussung ist die Politische Gemeinde
-am zivilrechtlichen Wohnsitz des Unterhaltsgläubigers oder der Unterhaltsgläubigerin.
-2 Für die Durchführung können auch private Organisationen beigezogen werden.
-§ 3
-Geltendmachung
-1 Inkassohilfe oder Bevorschussung können der Unterhaltsgläubiger oder die Unterhaltsgläubigerin sowie der gesetzliche Vertreter oder die gesetzliche Vertreterin gel tend machen.
-§ 4
-Mitwirkungspflicht
-1 Inkassohilfe oder Bevorschussung sind ausgeschlossen, wenn der Gesuchsteller
-oder die Gesuchstellerin die Mitwirkungspflicht trotz Mahnung verletzt.
+(AliG)
 
-2. Inkassohilfe
-§ 5
-Anspruch
-1 Personen, denen gerichtlich oder vertraglich festgesetzte familienrechtliche Unterhaltsbeiträge zustehen, haben Anspruch auf unentgeltliche Inkassohilfe.
+vom 07.03.2007 (Stand 01.01.2022)
 
-* Änderungstabelle am Schluss des Erlasses
+# 1. Allgemeines
 
-1
+###### § 1 Inhalt
 
-836.4
+<sup>1</sup> Dieses Gesetz regelt die Zuständigkeit, das Verfahren und die Anspruchsvoraussetzungen für die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten.
 
-G Inkassohilfe für familienrechtliche Unterhaltsbeiträge (AliG)
+###### § 2 Zuständigkeit
 
-3. Bevorschussung
-§ 6
-Voraussetzungen
-1 Gehen elterliche Unterhaltsbeiträge für minderjährige Kinder nicht rechtzeitig ein,
-kann bei der zuständigen Gemeinde ein Vorschuss verlangt werden. Der Unterhaltsbeitrag muss in einem rechtskräftigen Urteil oder in einem von der Kindes- und Erwachsenenschutzbehörde genehmigten Vertrag festgesetzt sein. *
-2 Der Vorschuss wird ausgerichtet, soweit die anrechenbaren Einnahmen
-1.
-des nicht zu Unterhaltszahlungen verpflichteten Elternteils, bei dem das Kind
-wohnt, und
-2.
-des Kindes, sowie
-3.
-des Stiefelternteils, oder
-4.
-des Lebenspartners oder der Lebenspartnerin die anerkannten Ausgaben nicht
-decken oder nicht gute Vermögensverhältnisse vorliegen. Die anrechenbaren
-Einnahmen sowie die anerkannten Ausgaben bestimmen sich nach der Gesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1), wobei die Erwerbseinkünfte zu 100 Prozent abzüglich eines monatlichen Freibetrags von Fr. 400.– pro Haushalt angerechnet werden.
-3 Lebt der nicht zu Unterhaltszahlungen verpflichtete Elternteil länger als ein Jahr
-mit einem Partner oder einer Partnerin in Wohngemeinschaft, gelten diese als dessen
-Lebenspartner oder Lebenspartnerin.
-§ 7
-Höhe
-1 Aus der Differenz zwischen den anerkannten Ausgaben und den anrechenbaren
-Einnahmen ergibt sich der bevorschussungsberechtigte Betrag.
-2 Als Vorschuss wird höchstens der gerichtlich oder vertraglich festgesetzte Unterhaltsbeitrag ausgerichtet. Der Vorschuss darf den Höchstbetrag der Waisenrente gemäss der Gesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung
-nicht übersteigen.
-§ 8
-Ausschluss
-1 Kein Anspruch auf Bevorschussung besteht, wenn:
-1.
-das Kind seinen gewöhnlichen Aufenthalt im Ausland hat;
-2.
-das Kind seinen Unterhalt selbst bestreiten kann;
-3.
-der Unterhalt des Kindes rechtsverbindlich anderweitig gesichert ist;
-4.
-das Kind dauernd bei keinem der beiden Elternteile wohnt;
-5.
-die Eltern des Kindes zusammen wohnen.
+<sup>1</sup> Zuständig für die Inkassohilfe und die Bevorschussung ist die Politische Gemeinde am zivilrechtlichen Wohnsitz des Unterhaltsgläubigers oder der Unterhaltsgläubigerin.
 
-1)
+<sup>2</sup> Für die Durchführung können auch private Organisationen beigezogen werden.
 
-2
+###### § 3 Geltendmachung
 
-831.3; SR 831.30; SR 831.301
+<sup>1</sup> Inkassohilfe oder Bevorschussung können der Unterhaltsgläubiger oder die Unterhaltsgläubigerin sowie der gesetzliche Vertreter oder die gesetzliche Vertreterin geltend machen.
 
-G Inkassohilfe für familienrechtliche Unterhaltsbeiträge (AliG)
+###### § 4 Mitwirkungspflicht
 
-§ 9
+<sup>1</sup> Inkassohilfe oder Bevorschussung sind ausgeschlossen, wenn der Gesuchsteller oder die Gesuchstellerin die Mitwirkungspflicht trotz Mahnung verletzt.
 
-836.4
+# 2. Inkassohilfe
 
-Rückerstattung
+###### § 5 Anspruch
 
-Bezahlt der Schuldner oder die Schuldnerin bevorschusste Unterhaltsbeiträge oder
-beerbt ihn oder sie der Alimentengläubiger oder die Alimentengläubigerin, sind die
-Vorschüsse im Rahmen der Begünstigung zurückzuerstatten.
-2 Zu Unrecht bezogene Bevorschussungen sind samt Zins zurückzuerstatten.
-3 Die Verjährungsfrist für Rückerstattungsansprüche beträgt fünf Jahre. Diese Frist
-beginnt zu laufen, sobald die zuständige Behörde Kenntnis vom unrechtmässigen
-Bezug oder der Erbschaft erhalten hat.
-1
+<sup>1</sup> Personen, denen gerichtlich oder vertraglich festgesetzte familienrechtliche Unterhaltsbeiträge zustehen, haben Anspruch auf unentgeltliche Inkassohilfe.
 
-4. Rechtsschutz
-§ 10
-Rechtsmittel
-1 Gegen Entscheide der Gemeinden über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge oder Bevorschussung von Kinderalimenten kann innert 20 Tagen
-beim zuständigen Departement Rekurs erhoben werden.
+# 3. Bevorschussung
 
-5. Übergangs- und Schlussbestimmungen
-§ 11
-Änderung bisherigen Rechtes
-1 Die §§ 13 bis 16 des Gesetzes über die öffentliche Sozialhilfe vom 29. März 1984
-werden aufgehoben.
-§ 12
-Laufende Bevorschussungen
-1 Laufende Bevorschussungen werden nach neuem Recht beurteilt.
-§ 13
-Inkrafttreten
-1 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt
-in Kraft1).
+###### § 6 Voraussetzungen
 
-1)
+<sup>1</sup> Gehen elterliche Unterhaltsbeiträge für Kinder, die bis zum 25. Altersjahr keine angemessene Ausbildung abgeschlossen haben, nicht rechtzeitig ein, kann bei der zuständigen Gemeinde ein Vorschuss verlangt werden. Der Unterhaltsbeitrag muss in einem rechtskräftigen Urteil oder in einem von der Kindes- und Erwachsenenschutzbehörde genehmigten Vertrag festgesetzt sein. \*
 
-In Kraft gesetzt auf den 1. Januar 2008.
+<sup>2</sup> Der Vorschuss wird ausgerichtet, soweit die anrechenbaren Einnahmen
 
-3
+- 1. des nicht zu Unterhaltszahlungen verpflichteten Elternteils, bei dem das Kind wohnt, und
+- 2. des Kindes, sowie
+- 3. des Stiefelternteils, oder
+- 4. des Lebenspartners oder der Lebenspartnerin die anerkannten Ausgaben nicht decken oder nicht gute Vermögensverhältnisse vorliegen. Die anrechenbaren Einnahmen sowie die anerkannten Ausgaben bestimmen sich nach der Gesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^1], wobei die Erwerbseinkünfte zu 100 Prozent abzüglich eines monatlichen Freibetrags von Fr. 400 pro Haushalt angerechnet werden.
 
-836.4
+<sup>3</sup> Lebt der nicht zu Unterhaltszahlungen verpflichtete Elternteil länger als ein Jahr mit einem Partner oder einer Partnerin in Wohngemeinschaft, gelten diese als dessen Lebenspartner oder Lebenspartnerin.
 
-G Inkassohilfe für familienrechtliche Unterhaltsbeiträge (AliG)
+###### § 7 Höhe
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 6 Abs. 1
+<sup>1</sup> Aus der Differenz zwischen den anerkannten Ausgaben und den anrechenbaren Einnahmen ergibt sich der bevorschussungsberechtigte Betrag.
 
-4
+<sup>2</sup> Als Vorschuss wird höchstens der gerichtlich oder vertraglich festgesetzte Unterhaltsbeitrag ausgerichtet. Der Vorschuss darf den Höchstbetrag der Waisenrente gemäss der Gesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung nicht übersteigen.
 
-Beschluss
-07.03.2007
-29.02.2012
+###### § 8 Ausschluss
 
-Inkrafttreten
-01.01.2008
-01.01.2013
+<sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn:
 
-Änderung
-Erstfassung
-geändert
+- 1. das Kind seinen gewöhnlichen Aufenthalt im Ausland hat;
+- 2. das Kind seinen Unterhalt selbst bestreiten kann;
+- 3. der Unterhalt des Kindes rechtsverbindlich anderweitig gesichert ist;
+- 4. \* das minderjährige Kind dauernd bei keinem der beiden Elternteile wohnt;
+- 5. die Eltern des Kindes zusammen wohnen.
 
-Amtsblatt
+###### § 9 Rückerstattung
+
+<sup>1</sup> Bezahlt der Schuldner oder die Schuldnerin bevorschusste Unterhaltsbeiträge oder beerbt ihn oder sie der Alimentengläubiger oder die Alimentengläubigerin, sind die Vorschüsse im Rahmen der Begünstigung zurückzuerstatten.
+
+<sup>2</sup> Zu Unrecht bezogene Bevorschussungen sind samt Zins zurückzuerstatten.
+
+<sup>3</sup> Die Verjährungsfrist für Rückerstattungsansprüche beträgt fünf Jahre. Diese Frist beginnt zu laufen, sobald die zuständige Behörde Kenntnis vom unrechtmässigen Bezug oder der Erbschaft erhalten hat.
+
+# 4. Rechtsschutz
+
+###### § 10 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide der Gemeinden über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge oder Bevorschussung von Kinderalimenten kann innert 20 Tagen beim zuständigen Departement Rekurs erhoben werden.
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### § 11 \* …
+
+###### § 12 Laufende Bevorschussungen
+
+<sup>1</sup> Laufende Bevorschussungen werden nach neuem Recht beurteilt.
+
+###### § 13 \* …
+
 ABl. 11/2007
-10/2012
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 07.03.2007 | 01.01.2008 | Erstfassung | ABl. 11/2007 |
+| § 6 Abs. 1 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
+| § 6 Abs. 1 | 05.05.2021 | 01.01.2022 | geändert | 19/2021 |
+| § 8 Abs. 1, 4. | 05.05.2021 | 01.01.2022 | geändert | 19/2021 |
+| § 11 | 05.05.2021 | 01.01.2022 | aufgehoben | 19/2021 |
+| § 13 | 05.05.2021 | 01.01.2022 | aufgehoben | 19/2021 |
+
+[^1]: RB 831.3; SR 831.30; SR 831.301
