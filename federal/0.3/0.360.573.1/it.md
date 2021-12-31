@@ -4,8 +4,8 @@ sr: "0.360.573.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/254"
 title: "Accordo del 7 aprile 2016 tra il Consiglio federale svizzero e il Governo del Montenegro sulla cooperazione di polizia nella lotta contro la criminalità"
 lang: "it"
-version: "2018-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/254/20180405/it/xml/fedlex-data-admin-ch-eli-cc-2018-254-20180405-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/254/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-254-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ RU **2018** 1713; FF **2016** 7291
 
 Accordo<br>tra il Consiglio federale svizzero e il Governo<br>del Montenegro sulla cooperazione di polizia nella lotta<br>contro la criminalità
 
-Concluso a Podgorica il 7 aprile 2016
+Concluso a Podgorica il 7 aprile 2016<br>Approvato dall’Assemblea federale il 29 settembre 2017[^1]<br>Entrato in vigore mediante scambio di note il 5 aprile 2018
 
-Approvato dall’Assemblea federale il 29 settembre 2017[^1]
-
-Entrato in vigore mediante scambio di note il 5 aprile 2018
-
-(Stato 5 aprile 2018)
+(Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero<br>e<br>il Governo del Montenegro,
 
@@ -59,7 +55,7 @@ L’attuazione del presente Accordo conformemente al rispettivo diritto nazional
   per il Consiglio federale svizzero:
   - [tab] l’Ufficio federale di polizia,
   - [tab] i corpi cantonali di polizia,
-  - [tab] l’Amministrazione federale delle dogane, rappresentata
+  - [tab] l’Amministrazione federale delle dogane[^2], rappresentata
   - [tab] dal Corpo delle guardie di confine e dalla Sezione antifrode doganale;
 - –
   per il Governo del Montenegro:
@@ -201,7 +197,7 @@ Gli agenti addetti all’osservazione in virtù del presente articolo sono:
 
 ###### Art. 15 Agenti di collegamento
 
-<sup>1.</sup> Le autorità competenti delle Parti contraenti possono stipulare accordi relativi al distacco, a tempo determinato o indeterminato, di agenti di collegamento presso l’altra Parte contraente. Essi beneficiano dello status di agenti diplomatici ai sensi della Convenzione di Vienna del 18 aprile 1961[^2] sulle relazioni diplomatiche.
+<sup>1.</sup> Le autorità competenti delle Parti contraenti possono stipulare accordi relativi al distacco, a tempo determinato o indeterminato, di agenti di collegamento presso l’altra Parte contraente. Essi beneficiano dello status di agenti diplomatici ai sensi della Convenzione di Vienna del 18 aprile 1961[^3] sulle relazioni diplomatiche.
 
 <sup>2.</sup> Lo scopo del distacco di agenti di collegamento è di migliorare e accelerare la cooperazione tra le Parti contraenti, soprattutto fornendo assistenza nell’esecuzione di domande di assistenza di polizia e giudiziaria in materia penale.
 
@@ -251,7 +247,7 @@ Nel corso dei loro interventi, gli agenti di entrambe le Parti contraenti sono p
 
 La protezione dei dati personali scambiati dalle Parti contraenti nel quadro del presente Accordo è disciplinata, nel rispetto delle vigenti legislazioni nazionali e degli obblighi internazionali delle Parti contraenti, dalle disposizioni seguenti:
 
-- a. i dati sensibili su singole persone e i profili della personalità ai sensi dell’articolo 6 della Convenzione del Consiglio d’Europa del 28 gennaio 1981[^3] per la protezione delle persone in relazione all’elaborazione automatica dei dati a carattere personale possono essere trasmessi unicamente se strettamente necessario e in relazione con altri dati di polizia;
+- a. i dati sensibili su singole persone e i profili della personalità ai sensi dell’articolo 6 della Convenzione del Consiglio d’Europa del 28 gennaio 1981[^4] per la protezione delle persone in relazione all’elaborazione automatica dei dati a carattere personale possono essere trasmessi unicamente se strettamente necessario e in relazione con altri dati di polizia;
 - b. l’uso dei dati ad opera della Parte contraente destinataria è consentito unicamente per gli scopi indicati nel presente Accordo e alle condizioni stabilite dalla Parte contraente mittente. I dati possono essere utilizzati per altri scopi soltanto previo consenso scritto della Parte contraente mittente e nel rispetto della legislazione nazionale della Parte contraente destinataria;
 - c. su richiesta della Parte contraente mittente, la Parte contraente destinataria la informa in merito all’uso dei dati trasmessi e ai risultati ottenuti grazie a questi ultimi;
 - d. i dati possono essere utilizzati da autorità giudiziarie o di polizia o da un’altra autorità preposta dalle Parti contraenti alla lotta e alla prevenzione della criminalità. Le Parti contraenti si trasmettono vicendevolmente un elenco delle competenti autorità. La trasmissione di dati ad altre autorità è consentita soltanto previo consenso scritto della Parte contraente mittente;
@@ -306,5 +302,6 @@ Fatto a Podgorica il 7 aprile 2016, in due esemplari originali, nelle lingue ted
 |---|---|
 
 [^1]: RU 2018 1711
-[^2]: RS 0.191.01
-[^3]: RS 0.235.1
+[^2]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^3]: RS 0.191.01
+[^4]: RS 0.235.1

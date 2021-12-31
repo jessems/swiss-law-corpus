@@ -4,8 +4,8 @@ sr: "0.360.573.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/254"
 title: "Abkommen vom 7. April 2016 zwischen dem Schweizerischen Bundesrat und der Regierung von Montenegro über die polizeiliche Zusammenarbeit bei der Bekämpfung der Kriminalität"
 lang: "de"
-version: "2018-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/254/20180405/de/xml/fedlex-data-admin-ch-eli-cc-2018-254-20180405-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/254/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-254-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 29. September 2017[^1]
 
 In Kraft getreten durch Notenaustausch am 5. April 2018
 
-(Stand am 5. April 2018)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung von Montenegro,
 
@@ -59,7 +59,7 @@ Die Umsetzung dieses Abkommens nach innerstaatlichem Recht liegt jeweils in der 
   für den Schweizerischen Bundesrat:
   - [tab] das Bundesamt für Polizei,
   - [tab] die kantonalen Polizeikorps,
-  - [tab] die Eidgenössische Zollverwaltung, vertreten durch
+  - [tab] die Eidgenössische Zollverwaltung[^2], vertreten durch
   - [tab] das Grenzwachtkorps und die Zollfahndung;
 - – für die Regierung von Montenegro:
 - das dem Innenministerium angegliederte Polizeidirektorat,
@@ -200,7 +200,7 @@ Als observierende Beamte nach diesem Artikel gelten:
 
 ###### Art. 15 Verbindungsbeamte
 
-<sup>1.</sup> Die zuständigen Behörden der Vertragsparteien können Vereinbarungen über die befristete oder unbefristete Entsendung von Verbindungsbeamten zur anderen Vertragspartei treffen. Die Verbindungsbeamten haben den Status diplomatischer Vertreter gemäss dem Wiener Übereinkommen vom 18. April 1961[^2] über diplomatische Beziehungen.
+<sup>1.</sup> Die zuständigen Behörden der Vertragsparteien können Vereinbarungen über die befristete oder unbefristete Entsendung von Verbindungsbeamten zur anderen Vertragspartei treffen. Die Verbindungsbeamten haben den Status diplomatischer Vertreter gemäss dem Wiener Übereinkommen vom 18. April 1961[^3] über diplomatische Beziehungen.
 
 <sup>2.</sup> Die Entsendung von Verbindungsbeamten hat zum Ziel, die Zusammenarbeit zwischen den Vertragsparteien zu verbessern und zu beschleunigen, insbesondere durch die Unterstützung der Ausführung polizeilicher und justizieller Rechtshilfe in Strafsachen.
 
@@ -250,7 +250,7 @@ Bei Einsätzen werden die Beamten beider Vertragsparteien in Bezug auf Straftate
 
 Der Schutz der im Rahmen dieses Abkommens zwischen den Vertragsparteien übermittelten personenbezogenen Daten richtet sich unter Beachtung der für die Vertragsparteien jeweils geltenden innerstaatlichen Rechtsvorschriften und unter Berücksichtigung ihrer internationalen Verpflichtungen nach den folgenden Bestimmungen:
 
-- a. Sensitive Daten über Einzelpersonen und Persönlichkeitsprofile im Sinne von Artikel 6 des Europarats-Übereinkommens vom 28. Januar 1981[^3] zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten dürfen nur falls unbedingt erforderlich und in Verbindung mit weiteren polizeilichen Daten übermittelt werden.
+- a. Sensitive Daten über Einzelpersonen und Persönlichkeitsprofile im Sinne von Artikel 6 des Europarats-Übereinkommens vom 28. Januar 1981[^4] zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten dürfen nur falls unbedingt erforderlich und in Verbindung mit weiteren polizeilichen Daten übermittelt werden.
 - b. Die Verwendung der Daten durch die empfangende Vertragspartei ist nur zu den in diesem Abkommen aufgeführten Zwecken und unter den durch die übermittelnde Vertragspartei vorgegebenen Bedingungen zulässig. Die Daten dürfen nur mit vorgängiger schriftlicher Zustimmung der übermittelnden Vertragspartei und unter Beachtung der innerstaatlichen Rechtsvorschriften der empfangenden Vertragspartei für andere Zwecke verwendet werden.
 - c. Die empfangende Vertragspartei unterrichtet die übermittelnde Vertragspartei auf Ersuchen über die Verwendung der übermittelten Daten und über die dadurch erzielten Ergebnisse.
 - d. Daten dürfen von Justiz- oder Polizeibehörden oder einer anderen durch die Vertragsparteien bezeichneten Behörde zur Bekämpfung und Verhinderung der Kriminalität verwendet werden. Die Vertragsparteien übermitteln einander eine Liste mit den entsprechenden Behörden. Die Weitergabe an andere Stellen ist nur mit vorgängiger schriftlicher Zustimmung der übermittelnden Vertragspartei erlaubt.
@@ -305,5 +305,6 @@ Geschehen zu Podgorica am 7. April 2016, in zwei Urschriften in deutscher, monte
 |---|---|
 
 [^1]: AS 2018 1711
-[^2]: SR 0.191.01
-[^3]: SR 0.235.1
+[^2]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^3]: SR 0.191.01
+[^4]: SR 0.235.1
