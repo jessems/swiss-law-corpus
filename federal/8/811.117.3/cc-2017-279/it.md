@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/279"
 title: "Ordinanza del 5 aprile 2017 sul registro delle professioni mediche universitarie (Ordinanza sul registro LPMed)"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2017-279-20211101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-279-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul registro delle professioni mediche universitarie
 
 (Ordinanza sul registro LPMed)
 
-del 5 aprile 2017 (Stato 1° novembre 2021)
+del 5 aprile 2017 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -60,7 +60,7 @@ La Commissione delle professioni mediche (MEBEKO) iscrive nel registro delle pro
 - c. la lingua di corrispondenza;
 - d. le conoscenze linguistiche del titolare del diploma;
 - e. [^2] le cittadinanze;
-- f. il numero d’assicurato di cui all’articolo 50*e* capoverso 1 della legge federale del 20 dicembre 1946[^3] sull’assicurazione per la vecchiaia e per i superstiti;
+- f. il numero AVS[^3] sull’assicurazione per la vecchiaia e per i superstiti;
 - g. i diplomi federali con la data d’emissione e il luogo di rilascio del diploma;
 - h. i diplomi esteri riconosciuti di cui all’articolo 15 capoverso 1 LPMed e i titoli di perfezionamento esteri riconosciuti di cui all’articolo 21 capoverso 1 LPMed con la data d’emissione, il luogo e il Paese di rilascio, nonché la data di riconoscimento da parte della MEBEKO;
 - i. gli attestati di equivalenza per i diplomi e i titoli di perfezionamento di cui all’articolo 36 capoverso 3 LPMed con la data d’emissione, il luogo e il Paese di rilascio, nonché la data dell’attestato di equivalenza concesso dalla MEBEKO;
@@ -292,7 +292,7 @@ Allegato 1
 
 # Fornitura, trattamento e utilizzazione dei dati: diritti e obblighi
 
-## 1 Contenuto e accesso:
+## 1 Contenuto e accesso
 
 A Iscrizione, modifica, cancellazione, lettura (per motivi tecnici i campi di dati contrassegnati con * possono essere iscritti anche dall’UFSP)
 
@@ -334,7 +334,7 @@ USAV Ufficio federale della sicurezza alimentare e di veterinaria
 
 Cantoni Autorità competenti per il rilascio delle autorizzazioni all’esercizio della professione e la vigilanza
 
-|  | Campi di dati del registro delle professioni mediche | Contenuto e accesso |  |  | Fornitore responsabile |  |  |  |  |  |  |  |  |  |
+|  | Campi di dati del registro delle professioni mediche | Contenuto e accesso | Fornitore responsabile |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  | Contenuto | Accessibile al pubblico (mediante procedura di richiamo via Internet) | Dati accessibili al pubblico (su richiesta) | MEBEKO | UFSP | FMH/ISFM | pharmaSuisse | SSO | ChiroSuisse | SVS | Cantoni | UST | USAV |
 | 1 | Dati personali di base: |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -349,7 +349,7 @@ Cantoni Autorità competenti per il rilascio delle autorizzazioni all’esercizi
 | 1.8 | Conoscenze linguistiche | X | I |  | A | A* | B | B | B | B | B | B | B | B |
 | 1.9 | … |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1.10 | Cittadinanze | X | I |  | A | A* | B | B | B | B | B | B | B | B |
-| 1.11 | Numero d’assicurato AVS | X |  |  | A | A* |  |  |  |  |  | B |  |  |
+| 1.11 | Numero AVS | X |  |  | A | A* |  |  |  |  |  | B |  |  |
 | 1.12 | Data del decesso | X |  |  | C | A | B | B | B | B | B | B | B | B |
 | 2 | Dati riguardanti i diplomi: |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2.1 | Diplomi federali con la data d’emissione | X | I |  | A | A* | C | C | C | C | C | B | C | C |
@@ -417,7 +417,7 @@ Cantoni Autorità competenti per il rilascio delle autorizzazioni all’esercizi
 | 6.5 | Avvertimento con il motivo e la data della decisione | X |  |  |  | C |  |  |  |  |  | S |  |  |
 | 6.6 | Ammonimento con il motivo e la data della decisione | X |  |  |  | C |  |  |  |  |  | S |  |  |
 | 6.7 | Multa con il motivo, la data della decisione e l’importo della multa | X |  |  |  | C |  |  |  |  |  | S |  |  |
-| 6.8 | Divieto temporaneo all’esercizio della professione sotto la propria responsabilità professionale, con il motivo e la data della decisione nonché l'inizio e la fine del divieto | X |  |  |  | C |  |  |  |  |  | S |  |  |
+| 6.8 | Divieto temporaneo all’esercizio della professione sotto la propria responsabilità professionale, con il motivo e la data della decisione nonché l’inizio e la fine del divieto | X |  |  |  | C |  |  |  |  |  | S |  |  |
 | 6.9 | Divieto definitivo all’esercizio della professione sotto la propria responsabilità professionale, con il motivo e la data della decisione | X |  |  |  | C |  |  |  |  |  | S |  |  |
 | 6.10 | Misure disciplinari di cui all’art. 52 cpv. 1 lett. b LPMed fondate sul diritto cantonale con il motivo e la data della decisione | X |  |  |  | C |  |  |  |  |  | S |  |  |
 
@@ -439,7 +439,7 @@ I seguenti attestati di capacità ISFM di diritto privato in medicina umana auto
 
 [^1]: RS 811.11
 [^2]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
-[^3]: RS 831.10
+[^3]: Nuova espr. giusta l’all. n. II 29 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il testo.
 [^4]: GLN è l’acronimo di Global Location Number.
 [^5]: Introdotto dal n. I 3 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
 [^6]: RS 811.112.0
@@ -460,7 +460,7 @@ I seguenti attestati di capacità ISFM di diritto privato in medicina umana auto
 [^21]: Introdotto dal n. I dell’O. del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
 [^22]: Introdotto dal n. I dell’O. del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
 [^23]: RS 172.041.1
-[^24]: [RU 2008 4743, 2014 4657]
+[^24]: [RU 2008 4743; 2014 4657]
 [^25]: Abrogato dal n. I dell’O. del 13 dic. 2019, con effetto dal 1° feb. 2020 (RU 2020 51).
 [^26]: Questa informazione riguarda tutte le persone che esercitano una professione medica secondo la LPMed, ad eccezione dei veterinari.
 [^27]: RS 832.112.31
