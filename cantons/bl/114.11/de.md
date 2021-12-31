@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "114.11"
 title: "Verordnung zum Integrationsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/114.11/versions/2243/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/114.11/versions/3175/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3756"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Integrationsgesetz
 
 (Integrationsverordnung)
 
-Vom 18.12.2007 (Stand 01.01.2019)
+Vom 18.12.2007 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -72,11 +72,11 @@ beschliesst:
 
 ###### § 7 Kursanbietende
 
-<sup>1</sup> Die Information, welche Sprach- und Integrationskurse sowie deren Zertifikate im Sinne von § 6 Absatz 3 Buchstaben a und b anerkennungswürdig sind und den kantonalen Qualitätsanforderungen entsprechen, ist bei der Bildungs-, Kultur- und Sportdirektion, Fachstelle Erwachsenenbildung, einzuholen.
+<sup>1</sup> Die Information, welche Sprach- und Integrationskurse sowie deren Zertifikate im Sinne von § 6 Abs. 3 Bst. a und b anerkennungswürdig sind und den kantonalen Qualitätsanforderungen entsprechen, ist bei der Bildungs-, Kultur- und Sportdirektion, Dienststelle Berufsbildung, Mittelschulen und Hochschulen, einzuholen. \*
 
 <sup>2</sup> Die Sicherheitsdirektion sorgt für die Bekanntmachung der anerkannten Kursanbietenden sowie der anerkannten Kurse und Zertifikate. \*
 
-<sup>3</sup> Die Anerkennung der Kursanbietenden und deren Kurse sowie Zertifikate wird von der Bildungs-, Kultur- und Sportdirektion, Fachstelle Erwachsenenbildung, regelmässig überprüft.
+<sup>3</sup> Die Anerkennung der Kursanbietenden und deren Kurse sowie Zertifikate wird von der Bildungs-, Kultur- und Sportdirektion, Dienststelle Berufsbildung, Mittelschulen und Hochschulen, regelmässig überprüft. \*
 
 ###### § 8 \* Zuständige Direktion für Koordination und Berichterstattung (§ 5 Abs. 2 + § 6 IntegrG[^10])
 
@@ -111,6 +111,8 @@ GS 36.0491
 | 15.01.2013 | 01.03.2013 | § 9 Abs. 1 | geändert | wg. GS 38.12 |
 | 15.01.2013 | 01.03.2013 | § 10 | totalrevidiert | wg. GS 38.12 |
 | 05.06.2018 | 01.01.2019 | § 6 Abs. 2 | geändert | GS 2018.040 |
+| 14.12.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 7 Abs. 3 | geändert | GS 2021.118 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -121,7 +123,9 @@ GS 36.0491
 | § 3 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 5 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
 | § 6 Abs. 2 | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 7 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 7 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
+| § 7 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 8 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
 | § 9 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 10 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
