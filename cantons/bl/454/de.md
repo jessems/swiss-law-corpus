@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "454"
 title: "Gesetz über die Nutzung und den Schutz des Grundwassers"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/454/versions/2575/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/454/versions/3165/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2429"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Nutzung und den Schutz des Grundwassers
 
 (Grundwassergesetz)
 
-Vom 03.04.1967 (Stand 01.01.2015)
+Vom 03.04.1967 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
@@ -173,9 +173,26 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 # 5 Schutz des Grundwassers
 
-###### § 29 \* Schutzzonen
+###### § 28a \* Wasserversorgungsplanung
 
-<sup>1</sup> Die Gemeinden scheiden in ihren Zonenplänen Schutzzonen für die im öffentlichen Interesse liegenden Grundwasserfassungen (inkl. Quellen) und Grundwasseranreicherungsanlagen aus.
+<sup>1</sup> Der Kanton setzt die für die Wasserversorgung im Kanton regional bedeutenden Grundwasserfassungen im Kantonalen Richtplan fest.
+
+<sup>2</sup> Die Bau- und Umweltschutzdirektion kann die Gemeinden dazu auffordern, die Grundwasserschutzzonen der Grundwasserfassungen gemäss Abs. 1 zu überprüfen und, soweit erforderlich, anzupassen.
+
+<sup>3</sup> Kommen die Gemeinden einer Aufforderung gemäss Abs. 2 innerhalb von 2 Jahren nicht nach oder dauert der Prozess bis zur Ausscheidung mehr als 5 Jahre, kann der Kanton die Überprüfung und bei Bedarf die Anpassung der Grundwasserschutzzonen in der Form kantonaler Nutzungspläne vornehmen.
+
+<sup>4</sup> Die Kosten für die Überprüfung und Anpassung der Grundwasserschutzzonen verbleiben bei den Gemeinden, auch wenn der Kanton die Arbeiten gemäss Abs. 3 vornimmt.
+
+###### § 29 \* Grundwasserschutzzonen \*
+
+<sup>1</sup> Die Gemeinden: \*
+
+- a. \* setzen in ihren Zonenplänen Grundwasserschutzzonen für die im öffentlichen Interesse liegenden Grundwasserfassungen (inkl. Quellen) und Grundwasseranreicherungsanlagen fest;
+- b. \* überprüfen die Grundwasserschutzzonen gemäss den kantonalen und eidgenössischen Vorgaben und passen sie bei Bedarf den hydrogeologischen Verhältnissen an.
+
+###### § 29a \* Entschädigung
+
+<sup>1</sup> Entschädigungen für Nutzungseinschränkungen infolge von angepassten oder ausgeschiedenen Grundwasserschutzzonen sind von den Inhaberinnen oder Inhabern der Grundwasserfassungen zu bezahlen, zu deren Schutz die Grundwasserschutzzonen festgesetzt wurden.
 
 ###### § 30 \* Erhaltung des Grundwassers
 
@@ -263,7 +280,7 @@ GS 23.439
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6735)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10646)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -285,6 +302,13 @@ GS 23.439
 | 13.02.2014 | 01.01.2015 | § 37 Abs. 3 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | § 39 Abs. 1 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
+| 16.09.2021 | 01.01.2022 | § 28a | eingefügt | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29 | Titel geändert | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29 Abs. 1 | geändert | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29 Abs. 1, Bst. a. | eingefügt | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29 Abs. 1, Bst. b. | eingefügt | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29a | eingefügt | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.114 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -294,7 +318,13 @@ GS 23.439
 | § 5 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 8 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 8 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 28a | 16.09.2021 | 01.01.2022 | eingefügt | GS 2021.114 |
 | § 29 | 18.04.1994 | 01.01.1995 | totalrevidiert | GS 31.774 |
+| § 29 | 16.09.2021 | 01.01.2022 | Titel geändert | GS 2021.114 |
+| § 29 Abs. 1 | 16.09.2021 | 01.01.2022 | geändert | GS 2021.114 |
+| § 29 Abs. 1, Bst. a. | 16.09.2021 | 01.01.2022 | eingefügt | GS 2021.114 |
+| § 29 Abs. 1, Bst. b. | 16.09.2021 | 01.01.2022 | eingefügt | GS 2021.114 |
+| § 29a | 16.09.2021 | 01.01.2022 | eingefügt | GS 2021.114 |
 | § 30 | 18.04.1994 | 01.01.1995 | totalrevidiert | GS 31.774 |
 | § 31 | 18.04.1994 | 01.01.1995 | aufgehoben | GS 31.774 |
 | § 33 Abs. 1 | 23.06.1982 | 01.01.1983 | geändert | GS 28.162 |
@@ -306,6 +336,7 @@ GS 23.439
 | § 37 Abs. 3 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 39 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
+| Anhang 1 | 16.09.2021 | 01.01.2022 | Inhalt geändert | GS 2021.114 |
 
 [^1]: SGS 410
 [^2]: Vom Bundesrat am 9. April 1976 genehmigt.
