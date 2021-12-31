@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "114.11"
 title: "Verordnung zum Integrationsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/16146/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/237698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3756"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Integrationsgesetz (Integrationsverordnung)
-Vom 18. Dezember 2007 (Stand 1. Januar 2019)
-
+Vom 18. Dezember 2007 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -28,9 +27,8 @@ Eine Person gilt als integriert, wenn sie:
 a.
 die schweizerische Rechtsordnung, insbesondere deren Grundwerte, respektiert;
 b.
-die deutsche Sprache in einem Ausmass beherrscht, dass sie in der
-Lage ist, selbständig in den Angelegenheiten des täglichen Lebens zu
-handeln;
+die deutsche Sprache in einem Ausmass beherrscht, dass sie in der Lage
+ist, selbständig in den Angelegenheiten des täglichen Lebens zu handeln;
 c.
 sich mit den hiesigen gesellschaftlichen Verhältnissen und Lebensbedingungen auseinandersetzt;
 d.
@@ -42,7 +40,7 @@ Information von Ausländerinnen und Ausländern
 1
 Die Sicherheitsdirektion stellt sicher, dass der Ausländerdienst Baselland für
 die in den Kanton zuziehenden Ausländerinnen und Ausländer, die nicht über
-eine Niederlassungsbewilligung verfügen, Informationsveranstaltungen anbietet. Im Beisein von dolmetschenden Personen sind insbesondere Informationen über die hiesigen Einrichtungen und Lebens- und Arbeitsbedingungen so wie über die Angebote zur Integrationsförderung zu vermitteln.
+eine Niederlassungsbewilligung verfügen, Informationsveranstaltungen anbietet. Im Beisein von dolmetschenden Personen sind insbesondere Informationen über die hiesigen Einrichtungen und Lebens- und Arbeitsbedingungen sowie über die Angebote zur Integrationsförderung zu vermitteln.
 2
 Die Sicherheitsdirektion sorgt dafür, dass die in den Kanton zuziehenden
 Ausländerinnen und Ausländer, die nicht über eine Niederlassungsbewilligung
@@ -69,23 +67,24 @@ GS 36.0491
 2
 
 § 3
-Anlaufstelle gegen Diskriminierung (§ 1 Abs. 3 IntegrG3))
+Anlaufstelle gegen Diskriminierung (§ 1 Abs. 3 IntegrG6))
 1
-Anlaufstelle gegen Diskriminierung ist die Nordwestschweizer Beratungsstelle gegen Diskriminierung und Rassismus.
+Anlaufstelle gegen Diskriminierung ist die Nordwestschweizer Beratungsstelle
+gegen Diskriminierung und Rassismus.
 2
 Die Einzelheiten werden in einer Leistungsvereinbarung zwischen der Sicherheitsdirektion und der Beratungsstelle geregelt. *
 § 4
-Schulung der Kantonalen Mitarbeitenden (§ 1 Abs. 5 IntegrG4))
+Schulung der Kantonalen Mitarbeitenden (§ 1 Abs. 5 IntegrG7))
 1
 Das Personalamt sorgt für die Aus- und Weiterbildung der Mitarbeitenden im
 Umgang mit Ausländerinnen und Ausländern. Das Kursangebot steht gegen
 Entgelt auch den Mitarbeitenden der Einwohnergemeinden offen.
 § 5*
-Information der Arbeitgeberschaft (§ 1 Absatz 6 IntegrG 5))
+Information der Arbeitgeberschaft (§ 1 Absatz 6 IntegrG8))
 1
-Die Sicherheitsdirektion sorgt für die zeitgerechte Information und Dokumentation der Arbeitgeberinnen und Arbeitgeber über die Angebote zur Integrati onsförderung.
+Die Sicherheitsdirektion sorgt für die zeitgerechte Information und Dokumentation der Arbeitgeberinnen und Arbeitgeber über die Angebote zur Integrationsförderung.
 § 6
-Sprach- und Integrationskurse (Art. 54 AuG, § 3 IntegrG 6))
+Sprach- und Integrationskurse (Art. 54 AuG, § 3 IntegrG9))
 1
 Die Verpflichtung zur Absolvierung eines Sprach- oder Integrationskurses hat
 die Befähigung zur Teilnahme am wirtschaftlichen, sozialen und kulturellen
@@ -94,7 +93,7 @@ Leben (Art. 4 Absatz 2 AuG) und die Herstellung der Chancengleichheit
 2
 Das Amt für Migration und Bürgerrecht kann Integrationsvereinbarungen abschliessen mit Ausländerinnen und Ausländern: *
 a.
-die in den Kanton zuziehen und die aufgrund mangelnder Sprachkenntnisse nicht in der Lage sind, selbständig in den Angelegenheiten des täg lichen Lebens zu handeln, oder
+die in den Kanton zuziehen und die aufgrund mangelnder Sprachkenntnisse nicht in der Lage sind, selbständig in den Angelegenheiten des täglichen Lebens zu handeln, oder
 b.
 deren Aufenthaltsbewilligung zu erneuern oder zu verlängern ist und bei
 denen erhebliche Defizite der Integration im Sinne von § 1 dieser Verordnung vorliegen, insbesondere wenn sie nicht in der Lage sind, selbständig in den Angelegenheiten des täglichen Lebens zu handeln.
@@ -107,10 +106,10 @@ Sprachenportfolio; nachzuweisen durch Vorlegen eines Zertifikats über
 Absolvierung eines anerkannten Sprachkurses und über bestandenen
 Test innert einer festgelegten Frist;
 
-3)
-4)
-5)
 6)
+7)
+8)
+9)
 
 GS 36.0394, SGS 114
 GS 36.0394, SGS 114
@@ -134,33 +133,33 @@ nachzuweisen durch Vorlegen eines Zertifikats über Absolvierung eines
 anerkannten Integrationskurses und über bestandenen Test innert einer
 festgelegten Frist.
 4
-Die Integrationsvereinbarung ist bei verheirateten und in eingetragener Partnerschaft lebenden Ausländerinnen und Ausländern im Sinne der Kenntnisnahme vom Ehegatten oder der Partnerin bzw. dem Partner unterzeichnen zu
-lassen.
+Die Integrationsvereinbarung ist bei verheirateten und in eingetragener Partnerschaft lebenden Ausländerinnen und Ausländern im Sinne der Kenntnisnahme vom Ehegatten oder der Partnerin bzw. dem Partner unterzeichnen zu lassen.
 5
 Das Lernpotential der Ausländerinnen und Ausländer ist durch anerkannte
 Kursanbietende feststellen zu lassen.
 § 7
 Kursanbietende
 1
-Die Information, welche Sprach- und Integrationskurse sowie deren Zertifikate im Sinne von § 6 Absatz 3 Buchstaben a und b anerkennungswürdig sind
-und den kantonalen Qualitätsanforderungen entsprechen, ist bei der Bildungs-,
-Kultur- und Sportdirektion, Fachstelle Erwachsenenbildung, einzuholen.
+Die Information, welche Sprach- und Integrationskurse sowie deren Zertifikate
+im Sinne von § 6 Abs. 3 Bst. a und b anerkennungswürdig sind und den kantonalen Qualitätsanforderungen entsprechen, ist bei der Bildungs-, Kultur- und
+Sportdirektion, Dienststelle Berufsbildung, Mittelschulen und Hochschulen, einzuholen. *
 2
 Die Sicherheitsdirektion sorgt für die Bekanntmachung der anerkannten Kursanbietenden sowie der anerkannten Kurse und Zertifikate. *
 3
 Die Anerkennung der Kursanbietenden und deren Kurse sowie Zertifikate
-wird von der Bildungs-, Kultur- und Sportdirektion, Fachstelle Erwachsenenbil dung, regelmässig überprüft.
+wird von der Bildungs-, Kultur- und Sportdirektion, Dienststelle Berufsbildung,
+Mittelschulen und Hochschulen, regelmässig überprüft. *
 § 8*
 
 Zuständige Direktion für Koordination und Berichterstattung
-(§ 5 Abs. 2 + § 6 IntegrG1))
+(§ 5 Abs. 2 + § 6 IntegrG10))
 1
 Zuständige Direktion gemäss § 5 Absatz 2 und § 6 Integrationsgesetz ist die
 Sicherheitsdirektion.
 § 9
 
 Information der Einwohnergemeinden (Art. 56 Abs. 2 AuG, § 5
-Abs. 2 IntegrG2))
+Abs. 2 IntegrG11))
 1
 Die Sicherheitsdirektion stellt sicher, dass die Einwohnergemeinden über die
 Angebote zur Integrationsförderung zeitgerecht informiert und dokumentiert
@@ -168,8 +167,8 @@ werden. *
 2
 Die Einwohnergemeinden legen die Dokumentation über die Angebote zur Integrationsförderung auf.
 
-1) GS 36.0394, SGS 114
-2) GS 36.0394, SGS 114
+10) GS 36.0394, SGS 114
+11) GS 36.0394, SGS 114
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -180,7 +179,7 @@ GS 36.0491
 114.11
 
 § 10 *
-Ansprechstelle für Integrationsfragen (§ 5 Absatz 3 IntegrG 2))
+Ansprechstelle für Integrationsfragen (§ 5 Absatz 3 IntegrG12))
 1
 Ansprechstelle im Sinne von § 5 Absatz 3 Integrationsgesetz ist die Fachstelle für Integrationsfragen der Sicherheitsdirektion.
 § 11
@@ -188,7 +187,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-2) GS 36.0394, SGS 114
+12) GS 36.0394, SGS 114
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -299,6 +298,26 @@ geändert
 
 GS 2018.040
 
+14.12.2021
+
+01.01.2022
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 7 Abs. 3
+
+geändert
+
+GS 2021.118
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0491
@@ -368,6 +387,16 @@ geändert
 
 GS 2018.040
 
+§ 7 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 7 Abs. 2
 
 15.01.2013
@@ -377,6 +406,16 @@ GS 2018.040
 geändert
 
 wg. GS 38.12
+
+§ 7 Abs. 3
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 §8
 
