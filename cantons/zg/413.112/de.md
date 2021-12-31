@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.112"
 title: "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193067/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/236640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20847"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen 2 zum Einführungsgesetz
 Berufsbildung (Regelung des Qualifikationsverfahrens)
-Vom 30. Mai 2008 (Stand 1. Januar 2021)
+Vom 30. Mai 2008 (Stand 1. Januar 2022)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
@@ -41,8 +41,7 @@ Krankheit und Unfall
 1
 Lernende, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen nicht an der Prüfung teilnehmen können, haben dies unverzüglich der
 Prüfungsleitung zumelden. Bei Krankheit oder Unfall ist ein Arztzeugnis
-einzureichen. Die Lernende oder der Lernende hat sich zu Beginn der Prüfung zu entscheiden, ob sie bzw. er diese aus gesundheitlichen Gründen
-ohne Vorbehalte ablegen kann. Plötzliche Erkrankungen während einer Prüfung können nicht berücksichtigt werden.
+einzureichen. Die Lernende oder der Lernende hat sich zu Beginn der Prüfung zu entscheiden, ob sie bzw. er diese aus gesundheitlichen Gründen ohne Vorbehalte ablegen kann. Plötzliche Erkrankungen während einer Prüfung können nicht berücksichtigt werden.
 1)
 
 BGS 413.11
@@ -71,20 +70,18 @@ Fernbleiben
 Für Lernende, welche ohne entschuldbaren Grund eine Prüfung oder einen
 Prüfungsteil nicht ablegen, nicht rechtzeitig oder nicht am vorgegebenen
 Prüfungsort erscheinen, gilt die betreffende Prüfung als nicht ausgeführt
-und wird mit der Note 1.0 erfasst.
+und wird nicht bewertet. *
 2
-In Fällen von leichten Verschulden kann die Prüfungsleitung auf schriftliches Gesuch der Lernenden oder des Lernenden eine Nachprüfung ansetzen.
+In Fällen von leichtem Verschulden kann die Prüfungsleitung auf schriftliches Gesuch der Lernenden oder des Lernenden eine Nachprüfung ansetzen.
 Die Kosten der Nachprüfung sind von der lernenden Person zu tragen. Der
-Nachprüfungstermin wird von der Prüfungsleitung festgelegt. Das Fähigkeitszeugnis wird frühestens nach dem ordentlichen Ende der beruflichen
-Grundbildung ausgehändigt.
+Nachprüfungstermin wird von der Prüfungsleitung festgelegt. *
 § 8
 Sammelprüfung
 1
 Je nach den Bedürfnissen der einzelnen Berufsgruppen und der Anzahl der
-Kandidatinnen und Kandidaten werden die praktischen Arbeiten im Rahmen
-von Einzel- oder Sammelprüfungen durchgeführt. Sammelprüfungen sind
-anzustreben und sollen überall dort durchgeführt werden, wo durch zweckmässige Räumlichkeiten und Betriebseinrichtungen sowie eine genügende
-Anzahl von Fachexpertinnen und -experten eine einwandfreie Durchführung gewährleistet ist.
+Kandidatinnen und Kandidaten werden die praktischen Arbeiten im Rahmen von Einzel- oder Sammelprüfungen durchgeführt. Sammelprüfungen
+sind anzustreben und sollen überall dort durchgeführt werden, wo durch
+zweckmässige Räumlichkeiten und Betriebseinrichtungen sowie eine genügende Anzahl von Fachexpertinnen und -experten eine einwandfreie Durchführung gewährleistet ist.
 
 1)
 
@@ -109,7 +106,7 @@ Vertreterinnen und Vertretern des Bundes und des Kantons sowie den Prüfungsexpe
 Prüfungsergebnis
 1
 Aufgrund der Bestimmungen über das Qualifikationsverfahren stellt das
-Amt fest, ob die Prüfung bestanden ist. In Grenzfällen setzt es nach Rücksprache mit den Chefexpertinnen und -experten die Fachnoten und das
+Amt fest, ob die Prüfung bestanden ist. In Grenzfällen setzt es nach Rück sprache mit den Chefexpertinnen und -experten die Fachnoten und das
 Schlussergebnis endgültig fest. Die Prüfungsresultate werden den Lernenden und Lehrbetrieben schriftlich mitgeteilt.
 § 12
 Anerkennung
@@ -157,18 +154,22 @@ Widerhandlung gegen die Prüfungsordnung
 1
 Das Amt entscheidet aufgrund der Expertenmeldung darüber, in welchem
 Qualifikationsbereich, welcher Position oder Unterposition die Leistungen
-der Kandidatin bzw. des Kandidaten mit der Note 1.0 erfasst wird, wenn
-diese bzw. dieser unerlaubte Hilfsmittel benützt, fremde Hilfe beansprucht
-oder in anderer Weise gegen die Prüfungsordnung verstösst.
+der Kandidatin bzw. des Kandidaten nicht bewertet werden, wenn diese
+bzw. dieser unerlaubte Hilfsmittel benützt, fremde Hilfe beansprucht oder in
+anderer Weise gegen die Prüfungsordnung verstösst. *
 2
 Die Kandidatin oder der Kandidat, die bzw. der erheblich stört oder die
-vorgeschriebenen Prüfungszeiten grundlos nicht einhält, kann von der Expertin bzw. vom Experten unter Meldung an die Prüfungsleitung weggewiesen werden.
+vorgeschriebenen Prüfungszeiten grundlos nicht einhält, kann von der Expertin bzw. vom Experten unter Meldung an die Prüfungsleitung weggewiesen werden. Die Prüfung wird in diesem Fall nicht bewertet. *
 
 4
 
 413.112
-3
+2a
 
+Die Prüfungsleitung entscheidet, ob nur die nicht bewerteten Prüfungen
+oder das gesamte Qualifikationsverfahren wiederholt werden. Prüfungen
+können frühestens nach einem Jahr wiederholt werden. *
+3
 Wird der Verstoss gegen die Prüfungsordnung erst nachträglich erkannt,
 kann das Amt das Fähigkeitszeugnis zurückfordern bzw. allenfalls ungültig
 erklären.
@@ -203,6 +204,10 @@ Entschädigungen
 1
 Die Entschädigung der Prüfungsexpertinnen und -experten werden vom
 Regierungsrat festgelegt. Berufsfachschul-Lehrpersonen, die im Rahmen ihres Arbeitspensums tätig sind, haben keinen Anspruch auf Entschädigung.
+
+5
+
+413.112
 § 21
 Materialkosten
 1
@@ -211,12 +216,7 @@ Verfügung gestellten Materials werden durch das Amt für Berufsbildung
 übernommen. *
 2
 …*
-
-5
-
-413.112
 3
-
 Wenn die Administration von Qualifikationsverfahren über elektronische
 Plattformen abgewickelt wird, übernimmt das Amt die entsprechenden
 Kosten. *
@@ -273,6 +273,11 @@ Beschluss
 14.12.2020
 14.12.2020
 14.12.2020
+13.12.2021
+13.12.2021
+13.12.2021
+13.12.2021
+13.12.2021
 
 Inkrafttreten
 01.06.2008
@@ -286,6 +291,11 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -299,6 +309,11 @@ Erlass
 § 21 Abs. 1
 § 21 Abs. 2
 § 21a Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 2a
 
 Änderung
 Erstfassung
@@ -312,6 +327,11 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 29, 763
@@ -325,6 +345,11 @@ GS 2019/065
 GS 2020/096
 GS 2020/096
 GS 2020/096
+GS 2021/073
+GS 2021/073
+GS 2021/073
+GS 2021/073
+GS 2021/073
 
 7
 
@@ -335,6 +360,11 @@ Element
 Erlass
 § 2 Abs. 1
 § 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 2a
 § 21 Abs. 1
 § 21 Abs. 1
 § 21 Abs. 2
@@ -350,6 +380,11 @@ Beschluss
 30.05.2008
 28.11.2019
 28.11.2019
+13.12.2021
+13.12.2021
+13.12.2021
+13.12.2021
+13.12.2021
 28.05.2015
 14.12.2020
 14.12.2020
@@ -363,6 +398,11 @@ Inkrafttreten
 01.06.2008
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2016
 01.01.2021
 01.01.2021
@@ -378,6 +418,11 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -389,6 +434,11 @@ GS Fundstelle
 GS 29, 763
 GS 2019/065
 GS 2019/065
+GS 2021/073
+GS 2021/073
+GS 2021/073
+GS 2021/073
+GS 2021/073
 GS 2015/023
 GS 2020/096
 GS 2020/096
