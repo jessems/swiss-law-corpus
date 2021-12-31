@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2513"
 title: "REGLEMENT zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193475/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18230"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 20.2513
 REGLEMENT
 zum Gesetz über die Familienzulagen (FZR)
-(vom 9. Dezember 20081; Stand am 1. Januar 2021)
+(vom 9. Dezember 20081; Stand am 1. Januar 2022)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 25 des Gesetzes vom 28. September 2008 über die
@@ -69,8 +69,8 @@ Familienzulagen der Arbeitnehmenden beträgt 2,1 Prozent der AHVpflichtigen Lohn
 
 2 Der Beitragssatz der Familienausgleichskasse Uri für die Finanzierung der
 
-Familienzulagen der Selbstständigerwerbenden beträgt 0,7 Prozent der
-AHV-pflichtigen Einkommen.
+Familienzulagen der Selbstständigerwerbenden beträgt 1,1 Prozent der
+AHV-pflichtigen Einkommen.8
 Artikel 4
 
 Inkrafttreten
@@ -82,6 +82,9 @@ Der Kanzleidirektor: Dr. Peter Huber
 
 Fassung gemäss RRB vom 3. November 2020, in Kraft gesetzt auf den 1. Januar 2021
 (AB vom 13. November 2020).
+8
+Fassung gemäss RRB vom 9. November 2021, in Kraft gesetzt auf den 1. Januar 2022
+(AB vom 19. November 2021).
 7
 
 2
