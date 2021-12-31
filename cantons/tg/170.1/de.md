@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/194909/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/237241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.1
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
-vom 23. Februar 1981 (Stand 1. Januar 2018)
+vom 23. Februar 1981 (Stand 1. Januar 2022)
 
 1. Abschnitt: Geltungsbereich und Begriffe
 1.1. Geltungsbereich
@@ -25,14 +25,11 @@ das Verfahren vor Privaten und privaten Organisationen, soweit sie öffentliche
 Verwaltungsaufgaben erfüllen;
 3.
 das Verfahren vor den Rekursbehörden und vor dem Verwaltungsgericht.
-2 Für das Verfahren vor kirchlichen Behörden gilt dieses Gesetz, soweit es die Kir chenorganisationen vorsehen.
+2 Für das Verfahren vor kirchlichen Behörden gilt dieses Gesetz, soweit es die Kirchenorganisationen vorsehen.
 § 2
-
 Ausnahmen
-
-Dieses Gesetz ist auf alle Verwaltungsverfahren anwendbar, soweit nicht andere
+1 Dieses Gesetz ist auf alle Verwaltungsverfahren anwendbar, soweit nicht andere
 Gesetze besondere Vorschriften aufstellen.
-1
 
 1.2. Begriffe
 § 3
@@ -68,7 +65,7 @@ Grundsätze
 1 Die Zuständigkeit der Verwaltungsbehörden richtet sich nach der Gesetzgebung.
 Abweichende Vereinbarungen zwischen Behörde und Beteiligten sind nichtig. Vorbehalten bleiben Schiedsgerichtsklauseln in öffentlich-rechtlichen Verträgen.
 2 Die Verwaltungsbehörden prüfen ihre Zuständigkeit von Amtes wegen.
-3 Eingaben an eine unzuständige Behörde sind unter Benachrichtigung des Absenders an die zuständige Behörde weiterzuleiten. Eine Frist gilt auch dann als einge halten, wenn die Eingabe rechtzeitig bei einer unzuständigen Behörde eingereicht
+3 Eingaben an eine unzuständige Behörde sind unter Benachrichtigung des Absenders an die zuständige Behörde weiterzuleiten. Eine Frist gilt auch dann als eingehalten, wenn die Eingabe rechtzeitig bei einer unzuständigen Behörde eingereicht
 worden ist.
 4 Die Verwaltungsbehörden sind gegenseitig zur Rechtshilfe verpflichtet.
 § 6
@@ -168,7 +165,7 @@ Mitwirkung verweigern.
 Vorschriften der Schweizerischen Zivilprozessordnung (Zivilprozessordnung,
 ZPO)1) sinngemäss. *
 § 12a * Amtshilfe
-1 Die Behörden im Sinne von § 1 Absatz 1 Ziffern 1 und 3 sind zu gegenseitiger
+1 Die Behörden im Sinne von § 1 Abs. 1 Ziff. 1 und Ziff. 3 sind zu gegenseitiger
 Amtshilfe verpflichtet, soweit nichts anderes bestimmt ist.
 
 1)
@@ -177,20 +174,16 @@ Amtshilfe verpflichtet, soweit nichts anderes bestimmt ist.
 
 SR 272
 
-170.1
-
 VRG
 
+170.1
+
 § 13
-
 Rechtliches Gehör
-
-Jeder Betroffene ist vor Erlass eines Entscheides anzuhören, ausgenommen im
+1 Jeder Betroffene ist vor Erlass eines Entscheides anzuhören, ausgenommen im
 Vollstreckungsverfahren.
 2 In dringenden Fällen kann die vorgängige Anhörung unterbleiben; sie ist möglichst
 bald nachzuholen.
-1
-
 § 14
 Akteneinsicht
 1 Die Beteiligten haben Anspruch auf Akteneinsicht. Behörden sowie den nach dem
@@ -209,7 +202,7 @@ neue Tatsachen oder Beweismittel berufen, soweit nicht besondere Vorschriften en
 1 Sofern durch vorgängige Erledigung einer Vorfrage wahrscheinlich erheblicher
 Aufwand an Zeit und Kosten vermieden wird, kann sie auf Antrag eines Beteiligten
 oder von Amtes wegen zum Gegenstand eines Vorentscheides gemacht werden.
-2 Unter den gleichen Voraussetzungen kann das Verfahren auf einen Teil der Streit sache beschränkt und ein Teilentscheid gefällt werden.
+2 Unter den gleichen Voraussetzungen kann das Verfahren auf einen Teil der Streitsache beschränkt und ein Teilentscheid gefällt werden.
 § 16
 Entscheidungsgrundlagen
 1 Die Behörde entscheidet aufgrund des Sachverhaltes in freier Würdigung der Beweise, ohne an die Begehren der Beteiligten gebunden zu sein. Sie wendet das Recht
@@ -222,18 +215,15 @@ SR 935.61
 5
 
 170.1
-§ 17
 
 VRG
 
+§ 17
 Beschlussfassung von Kollegialbehörden
-
-Kollegialbehörden sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sind Ersatzmitglieder gesetzlich vorgesehen, muss die Behörde vollzählig
+1 Kollegialbehörden sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sind Ersatzmitglieder gesetzlich vorgesehen, muss die Behörde vollzählig
 sein.
 2 Massgebend ist die Mehrheit der Stimmenden. Bei Stimmengleichheit ist der Antrag angenommen, für den der Vorsitzende gestimmt hat. *
 3 Die Geschäftsordnung kann Zirkulationsbeschlüsse vorsehen.
-1
-
 § 18 *
 Inhalt des Entscheides
 1 Ein Entscheid muss enthalten:
@@ -245,9 +235,8 @@ die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt;
 das Erkenntnis;
 4.
 die Kostenregelung;
-5.
-den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe von Frist
-und Instanz;
+5. * den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe von Frist
+und Instanz sowie bei Beschwerden auf allfällige Ausnahmen von den Gerichtsferien;
 6.
 die Bezeichnung der Adressaten;
 7.
@@ -275,21 +264,16 @@ oder das Departement nicht weiterziehbar ist. *
 
 6
 
-170.1
-
 VRG
 
+170.1
+
 § 20
-
 Eröffnung
-
-Entscheide sind den Beteiligten und den betroffenen Dritten schriftlich zu eröffnen.
-Bei Dringlichkeit kann die Eröffnung mündlich erfolgen; sie ist ohne Verzug
+1 Entscheide sind den Beteiligten und den betroffenen Dritten schriftlich zu eröffnen.
+2 Bei Dringlichkeit kann die Eröffnung mündlich erfolgen; sie ist ohne Verzug
 schriftlich zu bestätigen.
 3 Die Rechtsmittelfrist läuft in jedem Fall von der schriftlichen Zustellung an.
-1
-2
-
 § 20a * Zustellungsdomizil
 1 Beteiligte mit Sitz oder Wohnsitz im Ausland haben in der Schweiz ein Zustellungsdomizil zu bezeichnen.
 2 Kommen die Beteiligten dieser Aufforderung innert angesetzter Frist nicht nach,
@@ -305,7 +289,7 @@ Wiedererwägungsgesuch
 auf Eintreten und hemmen den Fristenlauf nicht.
 § 23
 Änderung und Widerruf
-1 Ein Entscheid kann durch die Behörde, die ihn gefällt hat, oder durch die Auf sichtsbehörde geändert oder widerrufen werden, sofern wichtige öffentliche Interessen dies erfordern oder sich die Verhältnisse wesentlich geändert haben. Vorbehalten bleiben Entscheide, die gemäss ausdrücklicher Vorschrift oder nach der Natur
+1 Ein Entscheid kann durch die Behörde, die ihn gefällt hat, oder durch die Aufsichtsbehörde geändert oder widerrufen werden, sofern wichtige öffentliche Interessen dies erfordern oder sich die Verhältnisse wesentlich geändert haben. Vorbehalten bleiben Entscheide, die gemäss ausdrücklicher Vorschrift oder nach der Natur
 der Sache nicht zurückgenommen werden können.
 2 Ist ein Entscheid durch ordentliches Rechtsmittel angefochten, sind Änderung oder
 Widerruf in allen Fällen möglich, bis die Rechtsmittelinstanz ihren Entscheid eröffnet hat.
@@ -347,7 +331,7 @@ sind innert 14 Tagen seit Wegfall des Grundes einzureichen, der die Einhaltung d
 Frist verhindert hat.
 § 27
 Ordnungsbussen
-1 Wer ein Verfahren mutwillig einleitet oder im Verfahren Sitte und Anstand verletzt, kann mit einer Ordnungsbusse bis zu 1 000 Franken bestraft werden.
+1 Wer ein Verfahren mutwillig einleitet oder im Verfahren Sitte und Anstand verletzt, kann mit einer Ordnungsbusse bis zu Fr. 1'000 bestraft werden.
 
 8
 
@@ -390,7 +374,7 @@ Berichterstattung
 
 1)
 
-173.31
+RB 173.31
 
 9
 
@@ -409,8 +393,8 @@ Rechtsstellung *
 1 Der Grosse Rat wählt die Mitglieder des Verwaltungsgerichtes und aus deren Mitte
 den Präsidenten und den Vizepräsidenten sowie die ordentlichen Ersatzmitglieder. *
 2 Das Verwaltungsgericht stellt den Gerichtsschreiber und das Kanzleipersonal an.
-Die Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals 1)
-findet sinngemäss Anwendung. *
+Die Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
+(RSV)1) findet sinngemäss Anwendung. *
 3 Personalrechtliche Streitigkeiten beurteilt das Obergericht als einzige Instanz im
 Beschwerdeverfahren. *
 § 33 *
@@ -430,8 +414,8 @@ Berichterstattung
 
 10
 
-177.112
-173.21
+RB 177.112
+RB 173.21
 
 VRG
 
@@ -474,17 +458,14 @@ Rekurskommission für die Gebäudeversicherung
 11
 
 170.1
-§ 40 *
 
 VRG
 
+§ 40 *
 Rekurskommission für Strassenverkehrssachen
-
-Die Rekurskommission für Strassenverkehrssachen beurteilt Rekurse gegen Entscheide des Strassenverkehrsamtes; ausgenommen sind Entscheide über die
+1 Die Rekurskommission für Strassenverkehrssachen beurteilt Rekurse gegen Entscheide des Strassenverkehrsamtes; ausgenommen sind Entscheide über die
 Strassensignalisation, die Strassenverkehrsabgaben sowie in personalrechtlichen
 Angelegenheiten.
-1
-
 § 41 *
 Rekurskommission für Landwirtschaftssachen
 1 Die Rekurskommission für Landwirtschaftssachen beurteilt Rekurse gegen:
@@ -522,15 +503,13 @@ sein.
 SR 211.412.11
 SR 916.351.0
 
-170.1
-
 VRG
 
+170.1
+
 § 43
-
 Departement des Regierungsrates
-
-Sofern nicht der Weiterzug an eine Rekurskommission offen steht, beurteilt das zuständige Departement Rekurse gegen Entscheide:
+1 Sofern nicht der Weiterzug an eine Rekurskommission offen steht, beurteilt das zuständige Departement Rekurse gegen Entscheide:
 1.
 der kantonalen Amtsstellen;
 2.
@@ -541,7 +520,6 @@ der obersten Gemeindeorgane;
 der öffentlich-rechtlichen Korporationen und der selbständigen öffentlichrechtlichen Anstalten;
 5.
 von Privaten oder privaten Organisationen, soweit sie öffentliche Verwaltungsaufgaben erfüllen.
-1
 
 3.2.3. Das Verfahren
 § 44
@@ -554,10 +532,9 @@ dessen Aufhebung oder Änderung hat;
 jede durch ein Gesetz dazu ermächtigte Person, Organisation oder Behörde.
 § 45
 Frist und Form
-1 Die Rekursschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Rekursinstanz
-unterzeichnet und im Doppel einzureichen. Der Rekurs muss einen Antrag und eine
-Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert
-und mit einem Aktenverzeichnis einzureichen. *
+1 Die Rekursschrift ist innert 30 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage desselben bei der Rekursinstanz unterzeichnet in je einem
+Exemplar für die Rekursinstanz und die Beteiligten einzureichen. Der Rekurs muss
+einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert und mit einem Aktenverzeichnis einzureichen. *
 2 Rechtsschriften dürfen nicht unleserlich, ungebührlich, unverständlich, übermässig
 weitschweifig oder in einer anderen Sprache als der Amtssprache verfasst sein. *
 3 Für Rekurse gegen vorsorgliche Massnahmen sowie in dringlichen Fällen kann die
@@ -610,20 +587,16 @@ Verständigungsversuch
 
 14
 
-170.1
-
 VRG
 
+170.1
+
 § 51
-
 Erledigung durch Entscheid
-
-Die Rekursinstanz entscheidet, ohne an die Anträge der Beteiligten gebunden zu
+1 Die Rekursinstanz entscheidet, ohne an die Anträge der Beteiligten gebunden zu
 sein. Sie kann zugunsten des Rekurrenten über dessen Antrag hinausgehen, den
 angefochtenen Entscheid zu seinem Nachteil ändern oder die Sache zu neuer Entscheidung an die Vorinstanz zurückweisen.
 2 Wegen Unangemessenheit darf der angefochtene Entscheid zu Ungunsten des Rekurrenten nur geändert werden, sofern die Änderung zugunsten eines anderen Beteiligten erfolgt. Die Betroffenen sind zuvor anzuhören.
-1
-
 § 52
 Erledigung durch Abschreibung
 1 Wird der Rekurs durch Vergleich, Rückzug oder Anerkennung erledigt oder gegenstandslos, wird er durch den Vorsitzenden am Protokoll abgeschrieben. *
@@ -636,29 +609,40 @@ Ergänzende Vorschriften
 3.3.1. Die Beschwerdeinstanzen
 § 54 *
 Verwaltungsgericht
-1 Unter Vorbehalt der Zuständigkeit des Grossen Rates und des Regierungsrates gemäss § 55 können alle Entscheide der für die Handelsregisterführung verantwortlichen Amtsstelle, der Rekursinstanzen, der Enteignungskommission und der Departemente mit Beschwerde beim Verwaltungsgericht angefochten werden, sofern nicht
-das Bundesrecht die Beschwerde an das Bundesgericht, das Bundesverwaltungsgericht oder eine andere Bundesbehörde zulässt, der Entscheid nicht aufgrund eines
-Gesetzes endgültig oder die Weiterzugsmöglichkeit ausdrücklich ausgeschlossen
-ist. *
-2 Personalrechtliche Entscheide des Regierungsrates und des Obergerichtes im Sinne
-von § 42 Absatz 1 können mit Beschwerde beim Verwaltungsgericht angefochten
-werden. § 42 Absatz 2 ist analog anwendbar.
-3 Entscheide des Grossen Rates im Bereich der Bürgerrechtsgesetzgebung können
-mit Beschwerde beim Verwaltungsgericht angefochten werden. *
+1 Mit Beschwerde beim Verwaltungsgericht können Entscheide der folgenden Behörden angefochten werden: *
+1. * Amtsstelle, die für die Handelsregisterführung verantwortlich ist
+2. * Zwangsmassnahmengericht im Bereich der ausländerrechtlichen Zwangsmassnahmen, wobei der Beschwerde keine aufschiebende Wirkung zukommt
+3. * Rekursinstanzen
+4. * Enteignungskommission
+5. * Departemente.
+1bis Die Beschwerde ist ausgeschlossen, wenn *
+1.
+das Bundesrecht die direkte Beschwerde an das Bundesgericht, das Bundesverwaltungsgericht oder eine andere Bundesbehörde zulässt
+2.
+der Entscheid endgültig ist
+3.
+eine Beschwerde an den Regierungsrat gemäss § 55 erhoben werden kann
+4.
+der Grosse Rat zuständig ist.
 
 15
 
 170.1
-§ 55 *
 
 VRG
 
-Regierungsrat
+Personalrechtliche Entscheide des Regierungsrates und des Obergerichtes im Sinne
+von § 42 Abs. 1 können mit Beschwerde beim Verwaltungsgericht angefochten werden. § 42 Abs. 2 ist analog anwendbar.
+3 Entscheide des Grossen Rates im Bereich der Bürgerrechtsgesetzgebung können
+mit Beschwerde beim Verwaltungsgericht angefochten werden. *
+2
 
-Soweit nicht das Bundesrecht die Beschwerde an das Bundesverwaltungsgericht
+§ 55 *
+Regierungsrat
+1 Soweit nicht das Bundesrecht die Beschwerde an das Bundesverwaltungsgericht
 oder eine andere Bundesbehörde vorsieht, können beim Regierungsrat mit Beschwerde angefochten werden: *
-1. * Entscheide gemäss § 45 Absatz 2 Ziffern 2 und 3 des Gesetzes über das
-Stimm- und Wahlrecht1);
+1. * Entscheide gemäss § 45 Abs. 2 Ziff. 2 und Ziff. 3 des Gesetzes über das
+Stimm- und Wahlrecht (StWG)1);
 2.
 Entscheide des Departementes gemäss dem Gesetz über die Kulturförderung
 und die Kulturpflege2);
@@ -683,8 +667,6 @@ Ordnung;
 10. Entscheide der Departemente über Aufsichtsbeschwerden, unter Vorbehalt
 von § 72a.
 2 Für das Verfahren gelten die Bestimmungen über den Rekurs.
-1
-
 § 55a * Unzulässigkeit der Beschwerde
 1 Die Beschwerde an das Verwaltungsgericht oder den Regierungsrat ist grundsätzlich unzulässig in Fällen, in denen der Grosse Rat entscheidet. *
 
@@ -696,11 +678,11 @@ von § 72a.
 
 16
 
-161.1
-442.1
-Jetzt § 17 des Gesetzes über die Förderung des öffentlichen Verkehrs; 742.1.
-837.1
-842.1
+RB 161.1
+RB 442.1
+Heute: § 17 des Gesetzes über die Förderung des öffentlichen Verkehrs (FöVG; RB 742.1)
+RB 837.1
+RB 842.1
 
 VRG
 
@@ -727,9 +709,10 @@ unbeschränkter Überprüfungsbefugnis weitergezogen werden können oder wenn ei
 Gesetz oder Staatsvertrag dies vorschreibt. *
 § 57
 Frist und Form
-1 Die Beschwerdeschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen
-Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Beschwerdeinstanz unterzeichnet und im Doppel einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind
-nummeriert und mit einem Aktenverzeichnis einzureichen. *
+1 Die Beschwerdeschrift ist innert 30 Tagen seit der Eröffnung des angefochtenen
+Entscheides unter Beilage desselben bei der Beschwerdeinstanz unterzeichnet in je
+einem Exemplar für die Beschwerdeinstanz und die Beteiligten einzureichen. Die
+Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert und mit einem Aktenverzeichnis einzureichen. *
 2 Rechtsschriften dürfen nicht unleserlich, ungebührlich, unverständlich, übermässig
 weitschweifig oder in einer anderen Sprache als der Amtssprache verfasst sein. *
 3 Für Beschwerden gegen vorsorgliche Massnahmen sowie in dringlichen Fällen
@@ -740,21 +723,18 @@ Neue Vorbringen
 2 Neue Tatsachen können die Parteien geltend machen, soweit dies durch den angefochtenen Entscheid nötig wird.
 § 59
 Verfahrensleitung und Instruktion
-1 Der Präsident oder ein von ihm als Instruktionsrichter bestimmtes Mitglied des
-Verwaltungsgerichtes leitet das Vorverfahren und trifft die vorsorglichen Massnahmen.
+1 Ein Mitglied des Verwaltungsgerichtes leitet das Vorverfahren und trifft die vorsorglichen Massnahmen. *
 2 Der Instruktionsrichter kann Beweise abnehmen, soweit nicht die Beweisabnahme
 durch das Gericht angezeigt ist.
 
 17
 
 170.1
+3–4
 
 VRG
 
-Zeugeneinvernahmen und Parteibefragungen haben in der Regel vor dem Gericht
-zu erfolgen. *
-4 … *
-3
+…*
 
 § 60
 Beweiswürdigung
@@ -779,10 +759,12 @@ und mit dem 2. Januar. *
 3 Gerichtssitzungen und Augenscheine können auch während der Gerichtsferien
 durchgeführt werden, sofern die zur Teilnahme Berechtigten zustimmen. *
 4 Die Gerichtsferien gelten nicht in Verfahren betreffend aufschiebende Wirkung
-und andere vorsorgliche Massnahmen, in Verfahren betreffend Erteilung oder Verweigerung einer Bewilligung für Bauten oder Anlagen, im Submissions- sowie im
-Steuerverfahren. *
-5 In den Fällen vor Versicherungsgericht gilt Artikel 38 des Bundesgesetzes über den
+und andere vorsorgliche Massnahmen, in Verfahren betreffend Erteilung oder Verweigerung einer Bewilligung für Bauten oder Anlagen, im Submissions-, im Steuer-,
+im Zwangsvollstreckungsverfahren sowie im Bereich der ausländerrechtlichen
+Zwangsmassnahmen. Fehlt in der Rechtsmittelbelehrung der Hinweis auf diese Bestimmung, gelten die Gerichtsferien. *
+5 In den Fällen vor Versicherungsgericht gilt Art. 38 des Bundesgesetzes über den
 Allgemeinen Teil des Sozialversicherungsrechts (ATSG)1). *
+
 1)
 
 18
@@ -801,14 +783,11 @@ Klagefälle
 1.
 Streitigkeiten aus öffentlichem Recht mit Ausnahme von solchen über Staatsbeiträge zwischen dem Staat Thurgau und Gemeinden, Gemeindezweckverbänden, öffentlich-rechtlichen Korporationen und selbständigen öffentlichrechtlichen Anstalten sowie zwischen diesen untereinander;
 1a. * Streitigkeiten aus verwaltungsrechtlichen Verträgen;
-2.
-Streitigkeiten zwischen Verleihungsbehörde und Konzessionär, zwischen
-Konzessionären untereinander sowie zwischen Konzessionären und anderen
-Nutzungsberechtigten;
+2. * …
 3.
 Entschädigungsansprüche aus der Änderung oder dem Widerruf einer Verwaltungsverfügung;
-3a. * vermögensrechtliche Ansprüche eines Behördenmitgliedes aus dem Dienstverhältnis gegen Körperschaften des kantonalen öffentlichen Rechtes einschliesslich Schadenersatzforderungen;
-4. * Klagen gemäss § 12 Absatz 1 des Gesetzes über die Verantwortlichkeit sowie
+3a. * …
+4. * Klagen gemäss § 12 Abs. 1 des Gesetzes über die Verantwortlichkeit 1) sowie
 vermögensrechtliche Ansprüche gegen öffentliche Versicherungskassen;
 5. * Streitigkeiten aus öffentlichem Recht zwischen Familienausgleichskassen.
 
@@ -825,15 +804,16 @@ unterbreiten oder sie zu einer mündlichen Vergleichsverhandlung einladen.
 § 67
 Grundsatz der Öffentlichkeit
 1 Mündliche Verhandlungen vor Verwaltungsgericht sind allgemein zugänglich, sofern nicht wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen.
+2 Die Beratung des Gerichtes erfolgt unter Ausschluss der Parteien und der Öffentlichkeit.
+1)
+
+RB 170.3
 
 19
 
 170.1
 
 VRG
-
-Die Beratung des Gerichtes erfolgt unter Ausschluss der Parteien und der Öffentlichkeit.
-2
 
 § 68
 Beteiligung Dritter
@@ -848,24 +828,22 @@ Beschwerde.
 § 69a * Zuständigkeit
 1 Das Verwaltungsgericht beurteilt als einzige kantonale Instanz:
 1.
-sämtliche Streitigkeiten gemäss Artikel 57 ATSG1);
+sämtliche Streitigkeiten gemäss Art. 57 ATSG1);
 2.
-Klagen gemäss Artikel 73 des Bundesgesetzes über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge2);
+Klagen gemäss Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2);
 3.
 Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung
 nach dem Bundesgesetz über die Krankenversicherung3);
 4.
 Streitigkeiten gemäss der Sozialversicherungsgesetzgebung des Kantons.
-5.
-…
-2 Das Verwaltungsgericht ist kantonales Schiedsgericht gemäss Artikel 27bis des
-Bundesgesetzes über die Invalidenversicherung4), Artikel 89 des Bundesgesetzes
-über die Krankenversicherung und Artikel 57 des Bundesgesetzes über die Unfallversicherung5). Es führt eine Liste mit geeigneten Schiedsrichtern zur Vertretung der
-beteiligten Versicherer und Leistungserbringer.
-3 In Fällen ohne grundsätzliche Bedeutung oder bei klarer Rechtslage beurteilt der
-Präsident des Verwaltungsgerichtes als Einzelrichter Streitigkeiten bis zu
-8 000 Franken.
+2 Das Verwaltungsgericht ist kantonales Schiedsgericht gemäss Art. 27bis des Bundesgesetzes über die Invalidenversicherung4), Art. 89 des Bundesgesetzes über die
+Krankenversicherung und Art. 57 des Bundesgesetzes über die Unfallversicherung 5).
+Es führt eine Liste mit geeigneten Schiedsrichtern zur Vertretung der beteiligten
+Versicherer und Leistungserbringer.
+3 In Fällen ohne grundsätzliche Bedeutung oder bei klarer Rechtslage beurteilt ein
+Mitglied des Verwaltungsgerichtes als Einzelrichter Streitigkeiten bis zu Fr. 8'000. *
+§ 69b * Verfahren
+1 Unter Vorbehalt der besonderen Verfahrensvorschriften des Bundes gelten sinngemäss die Bestimmungen über das Beschwerde- und Klageverfahren vor dem Verwaltungsgericht.
 
 1)
 2)
@@ -881,18 +859,13 @@ SR 832.10
 SR 831.20
 SR 832.20
 
-170.1
-
 VRG
 
-§ 69b *
+170.1
 
-Verfahren
-
-Unter Vorbehalt der besonderen Verfahrensvorschriften des Bundes gelten sinngemäss die Bestimmungen über das Beschwerde- und Klageverfahren vor dem Verwaltungsgericht.
-2 Die Artikel 34 bis 54 und 61 Buchstaben a bis c und e bis i ATSG 1) finden mit
+Art. 34 bis Art. 54 und Art. 61 lit. a bis lit. c und lit. e bis lit. i ATSG1) finden mit
 Ausnahme der Kostenlosigkeit auf alle Verfahren vor Versicherungsgericht sinngemäss Anwendung. *
-1
+2
 
 4. Abschnitt: Ausserordentliche Rechtsmittel, Rechtsbehelfe
 4.1. Die Revision und die Erläuterung
@@ -917,24 +890,20 @@ Zuständigkeit
 1 Die Aufsichtsbeschwerde ist bei der Aufsichtsinstanz einzureichen.
 2 Die Aufsichtsbeschwerde ist an keine Frist gebunden.
 3 Richtet sich die Aufsichtsbeschwerde gegen den Präsidenten oder das verfahrensleitende Mitglied einer Kollegialbehörde, ist diese zur Behandlung zuständig.
+§ 72a * Rechtsverweigerung oder -verzögerung
+1 Gegen das unrechtmässige Verweigern oder Verzögern eines anfechtbaren Entscheides kann bei der Rechtsmittelinstanz Rekurs beziehungsweise Beschwerde geführt werden.
 
 1)
 2)
 
 SR 830.1
-Vom 6. Juli 1988; aufgehoben; jetzt SR 272.
+Heute: Schweizerische Zivilprozessordnung (ZPO; SR 272)
 
 21
 
 170.1
-§ 72a *
 
 VRG
-
-Rechtsverweigerung oder -verzögerung
-
-Gegen das unrechtmässige Verweigern oder Verzögern eines anfechtbaren Entscheides kann bei der Rechtsmittelinstanz Rekurs beziehungsweise Beschwerde geführt werden.
-1
 
 § 73
 Aufschiebende Wirkung
@@ -960,24 +929,20 @@ Grundsatz, amtliche Kosten
 Streitigkeiten
 1 In streitigen Verfahren trägt in der Regel der Unterliegende die Kosten. Unterliegt
 ein Beteiligter nur teilweise, wird ihm ein entsprechender Teil der Kosten auferlegt.
-
-22
-
-170.1
-
-VRG
-
 § 78
-
 Sonderfälle
-
-Kosten gehen zulasten eines Beteiligten, soweit er sie durch Verletzung wesentlicher Verfahrensvorschriften, durch nachträgliche Begehren oder Geltendmachung
+1 Kosten gehen zulasten eines Beteiligten, soweit er sie durch Verletzung wesentlicher Verfahrensvorschriften, durch nachträgliche Begehren oder Geltendmachung
 wichtiger Tatsachen oder Beweismittel, die er schon früher hätte vorbringen können,
 oder durch ungehöriges Verhalten verursacht hat.
 2 Sofern es die Umstände rechtfertigen, kann auf die Erhebung amtlicher Kosten verzichtet werden.
 3 Von Kanton, Gemeinden, öffentlich-rechtlichen Korporationen und Anstalten mit
 Ausnahme der Kantonalbank werden in der Regel keine Gebühren erhoben.
-1
+
+22
+
+VRG
+
+170.1
 
 § 79
 Kostenvorschuss
@@ -995,7 +960,7 @@ unterliegende Privatpartei. Im Übrigen wird Ersatz ausseramtlicher Kosten nur z
 rechtfertigt. *
 3 Wird Ersatz ausseramtlicher Kosten zugesprochen, sind die unterliegende Partei
 oder das unterliegende Gemeinwesen zur Bezahlung der Entschädigung verpflichtet.
-Artikel 106 ZPO1) wird sinngemäss angewendet. *
+Art. 106 ZPO1) wird sinngemäss angewendet. *
 4 In der Regel wird Gemeinwesen keine Parteientschädigung zugesprochen.
 5 In den übrigen Verwaltungsverfahren werden keine Parteientschädigungen zugesprochen.
 § 81
@@ -1003,6 +968,11 @@ Unentgeltliche Rechtspflege
 1 Einem bedürftigen Beteiligten kann auf Antrag die unentgeltliche Rechtspflege bewilligt werden, sofern das Verfahren nicht als aussichtslos oder mutwillig erscheint.
 2 Sofern es die Umstände erfordern, namentlich im Verfahren vor Verwaltungsgericht, kann einem Beteiligten ein für ihn unentgeltlicher, im Anwaltsregister des
 Kantons Thurgau eingetragener Anwalt bewilligt werden. *
+3 Ist einem Beteiligten im Verfahren vor Verwaltungsgericht, den Rekurskommissionen oder der Enteignungskommission die unentgeltliche Rechtspflege oder ein unentgeltlicher Anwalt bewilligt worden, ist er zur Zahlung des Honorars und der
+Kosten des Anwalts sowie der gewährten unentgeltlichen Rechtspflege verpflichtet,
+sobald er dazu in der Lage ist. *
+4 Der Anspruch verjährt zehn Jahre nach Abschluss des Verfahrens. *
+
 1)
 
 SR 272
@@ -1013,17 +983,11 @@ SR 272
 
 VRG
 
-Ist einem Beteiligten im Verfahren vor Verwaltungsgericht, den Rekurskommissionen oder der Enteignungskommission die unentgeltliche Rechtspflege oder ein unentgeltlicher Anwalt bewilligt worden, ist er zur Zahlung des Honorars und der
-Kosten des Anwalts sowie der gewährten unentgeltlichen Rechtspflege verpflichtet,
-sobald er dazu in der Lage ist. *
-4 Der Anspruch verjährt zehn Jahre nach Abschluss des Verfahrens. *
-3
-
 § 81a * Nachzahlung
 1 Eine besondere, der Finanzverwaltung angegliederte Stelle überprüft regelmässig,
 ob Beteiligte, denen die unentgeltliche Rechtspflege oder ein unentgeltlicher Anwalt
-bewilligt worden ist, zur Nachzahlung im Sinne von § 81 Absatz 3 verpflichtet wer den können. Die Instanzen gemäss § 81 Absatz 3 teilen entsprechende rechtskräftige
-Entscheide dieser Stelle mit.
+bewilligt worden ist, zur Nachzahlung im Sinne von § 81 Abs. 3 verpflichtet werden
+können. Die Instanzen gemäss § 81 Abs. 3 teilen entsprechende rechtskräftige Entscheide dieser Stelle mit.
 2 Die Beteiligten haben ihre Einkommens- und Vermögensverhältnisse umfassend
 darzulegen. Die Steuerbehörden und die übrigen Behörden des Kantons und der
 Gemeinden sowie die öffentlich-rechtlichen Körperschaften und Anstalten, ausgenommen die Kantonalbank, sind zur unentgeltlichen Auskunftserteilung sowie Offenlegung von Unterlagen verpflichtet, soweit dies zum Vollzug dieser Bestimmung
@@ -1032,7 +996,7 @@ erforderlich ist.
 besondere, der Finanzverwaltung angegliederte Stelle nach Anhörung des Beteiligten einen Nachzahlungsentscheid.
 § 82
 Ergänzende Vorschriften
-1 Das Nähere regelt der Grosse Rat durch Verordnung 1).
+1 Das Nähere regelt der Grosse Rat durch Verordnung1).
 
 6. Abschnitt: Vollzug
 § 83
@@ -1044,19 +1008,18 @@ schon vor Eintritt der Rechtskraft anordnen.
 § 84
 Zuständigkeit
 1 Der Vollzug eines Entscheides obliegt derjenigen Behörde, die erstinstanzlich befunden hat.
+2 Die amtlichen Kosten eines Rechtsmittelverfahrens werden durch die betreffende
+Rechtsmittelinstanz erhoben.
+
 1)
 
 24
 
-631.1; 638.1
+RB 631.1; RB 638.1
 
 VRG
 
 170.1
-
-Die amtlichen Kosten eines Rechtsmittelverfahrens werden durch die betreffende
-Rechtsmittelinstanz erhoben.
-2
 
 § 85
 Geldzahlung, Sicherheitsleistung
@@ -1078,7 +1041,7 @@ Strafandrohung
 1 Neben den Zwangsmitteln gemäss § 86 kann die für den Fall des Ungehorsams
 vorgesehene Strafe angedroht werden.
 2 Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung mit
-Busse gemäss Artikel 292 des Schweizerischen Strafgesetzbuches2) angedroht werden. *
+Busse gemäss Art. 292 des Schweizerischen Strafgesetzbuches2) angedroht werden. *
 § 88
 Verwaltungsgerichtliche Klagen
 1 Urteile des Verwaltungsgerichtes gemäss § 64 werden nach den Vorschriften der
@@ -1117,7 +1080,8 @@ festzusetzenden Zeitpunkt in Kraft. *
 
 26
 
-Die ursprünglich in §§ 89 bis 128 festgehaltenen Aufhebungen, Änderungen und Ergänzungen bisherigen Rechtes in ABl. 1981, Seiten 874-889. § 90 wieder eingefügt; Änderung bisherigen Rechtes ABl. 2008 Seiten 2234-2236.
+Die ursprünglich in § 89 bis § 128 festgehaltenen Aufhebungen, Änderungen und Ergänzungen bisherigen Rechtes in ABl. 1981, Seiten 874-889. § 90 wieder eingefügt; Änderung
+bisherigen Rechtes ABl. 2008 Seiten 2234-2236.
 
 170.1
 
@@ -1146,6 +1110,7 @@ Erlass
 § 15a
 § 17 Abs. 2
 § 18
+§ 18 Abs. 1, 5.
 § 19 Abs. 2
 § 20a
 § 20b
@@ -1168,7 +1133,6 @@ Erlass
 § 37 Abs. 1
 § 38 Abs. 1, 2a.
 § 38 Abs. 1, 2a.
-§ 38 Abs. 1, 3.
 
 Beschluss
 23.02.1981
@@ -1192,6 +1156,7 @@ Beschluss
 18.08.1993
 23.04.2014
 18.08.1993
+24.03.2021
 18.08.1993
 21.03.2007
 17.06.2009
@@ -1214,7 +1179,6 @@ Beschluss
 18.08.1993
 21.12.2011
 29.08.2012
-10.09.2008
 
 Inkrafttreten
 01.06.1984
@@ -1238,6 +1202,7 @@ Inkrafttreten
 01.01.1994
 01.10.2014
 01.01.1994
+01.01.2022
 01.01.1994
 01.01.2008
 01.01.2011
@@ -1260,7 +1225,6 @@ Inkrafttreten
 01.01.1994
 01.01.2013
 01.01.2013
-01.01.2009
 
 Änderung
 Erstfassung
@@ -1281,6 +1245,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -1305,7 +1270,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 
 Amtsblatt
 ABl. 41/1981
@@ -1329,6 +1293,7 @@ ABl. 1/2002
 ABl. 34/1993
 ABl. 18/2014
 ABl. 34/1993
+ABl. 13/2021
 ABl. 34/1993
 ABl. 13/2007
 ABl. 26/2009
@@ -1351,12 +1316,12 @@ ABl. 18/2014
 ABl. 34/1993
 ABl. 1/2012
 ABl. 36/2012
-ABl. 38/2008
 
 27
 
 170.1
 Element
+§ 38 Abs. 1, 3.
 § 38 Abs. 1, 3a.
 § 38 Abs. 1, 4.
 § 39
@@ -1369,6 +1334,7 @@ Element
 § 42 Abs. 1
 § 42 Abs. 1, 4.
 § 42 Abs. 1, 5.
+§ 45 Abs. 1
 § 45 Abs. 1
 § 45 Abs. 2
 § 45 Abs. 3
@@ -1384,6 +1350,13 @@ Element
 § 54
 § 54 Abs. 1
 § 54 Abs. 1
+§ 54 Abs. 1
+§ 54 Abs. 1, 1.
+§ 54 Abs. 1, 2.
+§ 54 Abs. 1, 3.
+§ 54 Abs. 1, 4.
+§ 54 Abs. 1, 5.
+§ 54 Abs. 1bis
 § 54 Abs. 3
 § 55
 § 55 Abs. 1
@@ -1393,22 +1366,14 @@ Element
 § 55a Abs. 1
 § 56 Abs. 3
 § 57 Abs. 1
-§ 57 Abs. 2
-§ 57 Abs. 3
-§ 59 Abs. 3
-§ 59 Abs. 4
-§ 59 Abs. 4
-§ 61a
-§ 63 Abs. 1
-§ 63 Abs. 2
-§ 63 Abs. 3
-§ 63 Abs. 4
+§ 57 Abs. 1
 
 28
 
 VRG
 
 Beschluss
+10.09.2008
 10.09.2008
 18.08.1993
 03.07.2002
@@ -1422,6 +1387,7 @@ Beschluss
 23.04.2014
 23.04.2014
 23.04.2014
+24.03.2021
 23.04.2014
 23.04.2014
 23.04.2014
@@ -1436,6 +1402,13 @@ Beschluss
 10.09.2008
 30.06.2004
 21.03.2007
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
 06.12.2017
 18.08.1993
 20.12.2000
@@ -1445,18 +1418,10 @@ Beschluss
 06.12.2017
 18.08.1993
 23.04.2014
-23.04.2014
-23.04.2014
-18.08.1993
-18.08.1993
-23.04.2014
-23.04.2014
-10.09.2008
-10.09.2008
-18.08.1993
-21.11.2001
+24.03.2021
 
 Inkrafttreten
+01.01.2009
 01.01.2009
 01.01.1994
 01.01.2003
@@ -1470,6 +1435,7 @@ Inkrafttreten
 01.10.2014
 01.10.2014
 01.10.2014
+01.01.2022
 01.10.2014
 01.10.2014
 01.10.2014
@@ -1484,6 +1450,13 @@ Inkrafttreten
 01.01.2009
 01.01.2005
 01.01.2008
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2018
 01.01.1994
 01.06.2004
@@ -1493,18 +1466,10 @@ Inkrafttreten
 01.01.2018
 01.01.1994
 01.10.2014
-01.10.2014
-01.10.2014
-01.01.1994
-01.01.1994
-01.10.2014
-01.10.2014
-01.01.2009
-01.01.2009
-01.01.1994
-01.04.2002
+01.01.2022
 
 Änderung
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1519,11 +1484,6 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
@@ -1531,7 +1491,20 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1542,17 +1515,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
 
 Amtsblatt
+ABl. 38/2008
 ABl. 38/2008
 ABl. 34/1993
 ABl. 28/2002
@@ -1566,6 +1531,7 @@ ABl. 18/2014
 ABl. 18/2014
 ABl. 18/2014
 ABl. 18/2014
+ABl. 13/2021
 ABl. 18/2014
 ABl. 18/2014
 ABl. 18/2014
@@ -1580,6 +1546,13 @@ ABl. 1/2001
 ABl. 38/2008
 ABl. 26/2004
 ABl. 13/2007
+ABl. 13/2021
+ABl. 13/2021
+ABl. 13/2021
+ABl. 13/2021
+ABl. 13/2021
+ABl. 13/2021
+ABl. 13/2021
 ABl. 50/2017
 ABl. 34/1993
 ABl. 1/2001
@@ -1589,25 +1562,31 @@ ABl. 38/2008
 ABl. 50/2017
 ABl. 34/1993
 ABl. 18/2014
-ABl. 18/2014
-ABl. 18/2014
-ABl. 34/1993
-ABl. 34/1993
-ABl. 18/2014
-ABl. 18/2014
-ABl. 38/2008
-ABl. 38/2008
-ABl. 34/1993
-ABl. 48/2001
+ABl. 13/2021
 
 170.1
 
 VRG
 
 Element
+§ 57 Abs. 2
+§ 57 Abs. 3
+§ 59 Abs. 1
+§ 59 Abs. 3
+§ 59 Abs. 3
+§ 59 Abs. 4
+§ 59 Abs. 4
+§ 61a
+§ 63 Abs. 1
+§ 63 Abs. 2
+§ 63 Abs. 3
+§ 63 Abs. 4
+§ 63 Abs. 4
 § 63 Abs. 4
 § 63 Abs. 5
 § 64 Abs. 1, 1a.
+§ 64 Abs. 1, 2.
+§ 64 Abs. 1, 3a.
 § 64 Abs. 1, 3a.
 § 64 Abs. 1, 4.
 § 64 Abs. 1, 4.
@@ -1615,6 +1594,7 @@ Element
 Titel 3.5.
 § 69a
 § 69a
+§ 69a Abs. 3
 § 69b
 § 69b Abs. 2
 § 69b Abs. 2
@@ -1636,16 +1616,32 @@ Titel 3.5.
 § 130 Abs. 1
 
 Beschluss
+23.04.2014
+23.04.2014
+24.03.2021
+18.08.1993
+24.03.2021
+18.08.1993
+23.04.2014
+23.04.2014
 10.09.2008
+10.09.2008
+18.08.1993
+21.11.2001
+10.09.2008
+24.03.2021
 21.03.2007
 10.09.2008
+24.03.2021
 10.09.2008
+24.03.2021
 18.08.1993
 20.12.2000
 29.09.1986
 18.08.1993
 18.08.1993
 21.03.2007
+24.03.2021
 18.08.1993
 03.07.2002
 21.03.2007
@@ -1667,16 +1663,32 @@ Beschluss
 23.04.2014
 
 Inkrafttreten
+01.10.2014
+01.10.2014
+01.01.2022
+01.01.1994
+01.01.2022
+01.01.1994
+01.10.2014
+01.10.2014
 01.01.2009
+01.01.2009
+01.01.1994
+01.04.2002
+01.01.2009
+01.01.2022
 01.01.2008
 01.01.2009
+01.01.2022
 01.01.2009
+01.01.2022
 01.01.1994
 01.06.2004
 01.01.1987
 01.01.1994
 01.01.1994
 01.01.2008
+01.01.2022
 01.01.1994
 01.01.2003
 01.01.2008
@@ -1700,13 +1712,29 @@ Inkrafttreten
 Änderung
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -1729,16 +1757,32 @@ geändert
 geändert
 
 Amtsblatt
+ABl. 18/2014
+ABl. 18/2014
+ABl. 13/2021
+ABl. 34/1993
+ABl. 13/2021
+ABl. 34/1993
+ABl. 18/2014
+ABl. 18/2014
 ABl. 38/2008
+ABl. 38/2008
+ABl. 34/1993
+ABl. 48/2001
+ABl. 38/2008
+ABl. 13/2021
 ABl. 13/2007
 ABl. 38/2008
+ABl. 13/2021
 ABl. 38/2008
+ABl. 13/2021
 ABl. 34/1993
 ABl. 1/2001
 ABl. 41/1986
 ABl. 34/1993
 ABl. 34/1993
 ABl. 13/2007
+ABl. 13/2021
 ABl. 34/1993
 ABl. 28/2002
 ABl. 13/2007
