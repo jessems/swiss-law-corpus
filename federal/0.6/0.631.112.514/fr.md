@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse (avec protocole final et annexes)"
 lang: "fr"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20211005/fr/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20211005-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,13 +25,13 @@ Instruments de ratification échangés le 28 décembre 1923
 
 Entré en vigueur le 1<sup>er</sup> janvier 1924
 
-(Etat le 5 octobre 2021)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse<br>et<br>Son Altesse Sérénissime le Prince régnant de Liechtenstein,
 
 animés du désir de rendre plus étroites et plus intimes les relations d’amitié existant entre la Suisse et la Principauté de Liechtenstein,
 
-et ayant l’intention de conclure un traité en vue de la réunion de la Principauté de Liechtenstein au territoire douanier suisse, sous réserve des droits de souveraineté de Son Altesse Sérénissime le Prince de Liechtenstein.
+et ayant l’intention de conclure un traité en vue de la réunion de la Principauté de Liechtenstein au territoire douanier suisse, sous réserve des droits de souveraineté de Son Altesse Sérénissime le Prince de Liechtenstein,
 
 ont désigné dans ce but leurs plénipotentiaires, savoir:
 
@@ -117,7 +117,7 @@ La même procédure sera appliquée pour les lois fédérales, arrêtés fédér
 
 ###### Art. 11
 
-La protection douanière à la frontière austro-liechtensteinoise sera assumée par l’administration des douanes suisses ...[^4]
+La protection douanière à la frontière austro-liechtensteinoise sera assumée par l’administration des douanes suisses[^4]. …[^5]
 
 ###### Art. 12
 
@@ -135,7 +135,7 @@ La direction générale des douanes suisses déterminera, en en avisant le gouve
 
 Des bureaux de douane seront institués aux stations de Schaan-Vaduz et Nendeln pour l’expédition douanière dans le trafic par chemin de fer de la Principauté vers l’extérieur ou vice versa.
 
-L’administration des douanes suisses établira, d’après les exigences du trafic, les compétences de ces bureaux de douane en matière d’opérations douanières.
+L’administration des douanes suisses[^6] établira, d’après les exigences du trafic, les compétences de ces bureaux de douane en matière d’opérations douanières.
 
 L’expédition douanière s’effectue à Buchs pour les trains express qui ne s’arrêtent pas sur le territoire de la Principauté.
 
@@ -145,11 +145,11 @@ La station de Schaanwald est supprimée.
 
 Le gouvernement princier fournira les bâtiments nécessaires aux bureaux de douane et les maintiendra en bon état.
 
-Les frais d’installation, de chauffage et d’éclairage des locaux de service sont à la charge de l’administration des douanes suisses.
+Les frais d’installation, de chauffage et d’éclairage des locaux de service sont à la charge de l’administration des douanes suisses[^7].
 
 ###### Art. 17
 
-L’administration des douanes suisses prend à sa charge les frais de logement des gardes-frontière.
+L’administration des douanes suisses[^8] prend à sa charge les frais de logement des gardes-frontière.
 
 Si l’administration des douanes suisses ne peut se procurer les locaux dont elle a besoin pour loger le personnel des gardes-frontière, le logement de ces derniers incombera au gouvernement princier. Dans ce cas, l’administration des douanes suisses versera, pour les locaux utilisés à cet effet, une indemnité correspondant au loyer payé suivant l’usage local.
 
@@ -171,7 +171,7 @@ Les gardes-frontière suisses portent dans la Principauté de Liechtenstein l’
 
 ###### Art. 21
 
-Toute mutation dans l’état du personnel suisse occupé dans la Principauté de Liechtenstein sera communiquée au gouvernement princier. Les réclamations fondées formulées par ce dernier contre le maintien, sur le territoire de la Principauté, d’un fonctionnaire ou employé seront prises en considération par l’administration des douanes suisses.
+Toute mutation dans l’état du personnel suisse occupé dans la Principauté de Liechtenstein sera communiquée au gouvernement princier. Les réclamations fondées formulées par ce dernier contre le maintien, sur le territoire de la Principauté, d’un fonctionnaire ou employé seront prises en considération par l’administration des douanes suisses[^9].
 
 De même, les autorités suisses donneront suite, pour autant que faire se pourra, aux demandes que, pour des motifs d’ordre public, le gouvernement princier serait amené à présenter aux fins de transfert de fonctionnaires et employés exerçant leurs fonctions sur le territoire de la Principauté.
 
@@ -184,7 +184,7 @@ Les fonctionnaires et employés suisses exerçant leurs fonctions dans la Princi
 
 ###### Art. 23
 
-Les fonctionnaires et employés suisses exerçant leurs fonctions dans la Principauté, ainsi que les parents de nationalité suisse[^5] qui font ménage commun avec eux, ont leur domicile légal à Buchs.
+Les fonctionnaires et employés suisses exerçant leurs fonctions dans la Principauté, ainsi que les parents de nationalité suisse[^10] qui font ménage commun avec eux, ont leur domicile légal à Buchs.
 
 ###### Art. 24
 
@@ -210,7 +210,7 @@ En ce qui concerne les actes punissables qui ne sont pas prévus par le droit p�
 
 ###### Art. 26
 
-Des ressortissants liechtensteinois pourront être engagés dans le service des douanes suisses, exception faite pour le service dans le corps des gardes-frontière, suivant une proportion qui sera établie par l’administration des douanes.
+Des ressortissants liechtensteinois pourront être engagés dans le service des douanes suisses, exception faite pour le service dans le corps des gardes-frontière, suivant une proportion qui sera établie par l’administration des douanes[^11].
 
 L’administration des douanes suisses se réserve d’employer également, en dehors du territoire de la Principauté, les ressortissants liechtensteinois engagés dans le service des douanes suisses.
 
@@ -218,17 +218,17 @@ L’administration des douanes suisses se réserve d’employer également, en d
 
 ###### Art. 27
 
-Les contraventions à la législation fédérale applicable sur le territoire de la Principauté de Liechtenstein en vertu du présent traité sont poursuivies et jugées conformément à la loi fédérale du 30 juin 1849[^6] sur le mode de procéder à la poursuite des contraventions aux lois fiscales et de police de la Confédération, pour autant que cette procédure est prévue par la législation fédérale.
+Les contraventions à la législation fédérale applicable sur le territoire de la Principauté de Liechtenstein en vertu du présent traité sont poursuivies et jugées conformément à la loi fédérale du 30 juin 1849[^12] sur le mode de procéder à la poursuite des contraventions aux lois fiscales et de police de la Confédération, pour autant que cette procédure est prévue par la législation fédérale.
 
-Le tribunal cantonal du canton de Saint-Gall est désigné comme instance d’appel au sens de l’art. 17, al. 5,[^7] de la loi fédérale, du 30 juin 1849, et la cour de cassation du Tribunal fédéral suisse comme tribunal de cassation au sens de l’art. 18[^8] de la même loi.
+Le tribunal cantonal du canton de Saint-Gall est désigné comme instance d’appel au sens de l’art. 17, al. 5,[^13] de la loi fédérale, du 30 juin 1849, et la cour de cassation du Tribunal fédéral suisse comme tribunal de cassation au sens de l’art. 18[^14] de la même loi.
 
 ###### Art. 28
 
-Les contraventions à la législation fédérale applicable dans la Principauté de Liechtenstein en vertu du présent traité qui ne doivent pas être poursuivies conformément à la loi fédérale du 30 juin 1849[^9], concernant le mode de procéder à la poursuite des contraventions aux lois fiscales et de police de la Confédération, sont jugées par le tribunal princier de première instance, pour autant que la poursuite de ces contraventions est renvoyée directement aux tribunaux cantonaux par la législation fédérale ou est déférée, par arrêté du Conseil fédéral ou d’une autorité désignée par ce dernier, au tribunal princier de première instance.
+Les contraventions à la législation fédérale applicable dans la Principauté de Liechtenstein en vertu du présent traité qui ne doivent pas être poursuivies conformément à la loi fédérale du 30 juin 1849[^15], concernant le mode de procéder à la poursuite des contraventions aux lois fiscales et de police de la Confédération, sont jugées par le tribunal princier de première instance, pour autant que la poursuite de ces contraventions est renvoyée directement aux tribunaux cantonaux par la législation fédérale ou est déférée, par arrêté du Conseil fédéral ou d’une autorité désignée par ce dernier, au tribunal princier de première instance.
 
 L’appel contre des jugements rendus par le tribunal princier de première instance est interjeté devant le tribunal cantonal du canton de Saint-Gall conformément à la procédure pénale saint-galloise.
 
-Demeure réservé le pourvoi en cassation prévu par les art. 160 et suivants de la loi fédérale sur l’organisation judiciaire fédérale, du 22 mars 1893/6 octobre 1911[^10].
+Demeure réservé le pourvoi en cassation prévu par les art. 160 et suivants de la loi fédérale sur l’organisation judiciaire fédérale, du 22 mars 1893/6 octobre 1911[^16].
 
 ###### Art. 29
 
@@ -246,7 +246,7 @@ La Principauté de Liechtenstein se trouve dans la même situation juridique que
 
 Le droit de grâce pour les peines prononcées en vertu de la législation fédérale en vigueur sur le territoire de la Principauté de Liechtenstein conformément au présent traité appartient exclusivement aux autorités fédérales.
 
-# Chapitre VI: Police des étrangers[^11]
+# Chapitre VI: Police des étrangers[^17]
 
 ###### Art. 33
 
@@ -270,21 +270,21 @@ La Principauté de Liechtenstein s’engage à rembourser à la Confédération 
 
 ###### Art. 35
 
-<sup>1.</sup> À titre de participation au produit des taxes douanières et émoluments perçus en exécution des lois fédérales applicables dans la Principauté aux termes de ce traité, le Liechtenstein recevra par tête d’habitant le même montant que l’on obtient pour la Suisse en divisant les recettes de l’administration des douanes suisses, déduction faite des dépenses de cette administration, par le nombre total d’habitants de la Suisse et du Liechtenstein.
+<sup>1.</sup> À titre de participation au produit des taxes douanières et émoluments perçus en exécution des lois fédérales applicables dans la Principauté aux termes de ce traité, le Liechtenstein recevra par tête d’habitant le même montant que l’on obtient pour la Suisse en divisant les recettes de l’administration des douanes suisses[^18], déduction faite des dépenses de cette administration, par le nombre total d’habitants de la Suisse et du Liechtenstein.
 
 <sup>2.</sup> Sont considérées comme recettes de l’administration des douanes les recettes, la part du Liechtenstein y comprise, figurant sous ce titre au compte d’État de la Confédération suisse de l’année pour laquelle la part est assignée, mais sans les recettes provenant des sous-locations et des amendes douanières et de monopole. Sont considérées comme dépenses de l’administration des douanes les dépenses figurant sous ce titre au compte d’État de la Confédération.
 
-Le nombre d’habitants est l’effectif de la population tel qu’il ressort du dernier recensement effectué en Suisse et au Liechtenstein.[^12]
+Le nombre d’habitants est l’effectif de la population tel qu’il ressort du dernier recensement effectué en Suisse et au Liechtenstein.[^19]
 
 Cette somme comprend les subsides que la Confédération aurait à verser, le cas échéant, en vertu de la législation fédérale applicable sur le territoire de Liechtenstein, mais qui, sous réserve de l’art. 37 du traité, ne sont pas alloués à la Principauté conformément à l’art. 4, al. 2.
 
-###### Art. 36[^13]
+###### Art. 36[^20]
 
-La règle prévue à l’art. 35, al. 1, pour calculer la quote-part du Liechtenstein aux produits des taxes douanières et aux émoluments, ainsi que la contribution de la principauté aux frais de l’administration des douanes, peut être modifiée, par l’accord des deux gouvernements, au cas où un changement considérable des circonstances l’exigerait.
+La règle prévue à l’art. 35, al. 1, pour calculer la quote-part du Liechtenstein aux produits des taxes douanières et aux émoluments, ainsi que la contribution de la principauté aux frais de l’administration des douanes[^21], peut être modifiée, par l’accord des deux gouvernements, au cas où un changement considérable des circonstances l’exigerait.
 
-###### Art. 37[^14]
+###### Art. 37[^22]
 
-L’administration fédérale des contributions tiendra un compte spécial des recettes réalisées dans la Principauté de Liechtenstein en application de la loi fédérale du 27 juin 1973[^15] sur les droits de timbre. Chaque année, le compte des recettes sera arrêté à la clôture de l’année civile, et le montant des recettes nettes diminué de la part afférente aux frais d’administration, sera versé à la Principauté de Liechtenstein. La part afférente aux frais d’administration de la Confédération suisse s’élève à 1 % des recettes nettes, ainsi qu’à un forfait annuel de 30 000 francs.
+L’administration fédérale des contributions tiendra un compte spécial des recettes réalisées dans la Principauté de Liechtenstein en application de la loi fédérale du 27 juin 1973[^23] sur les droits de timbre. Chaque année, le compte des recettes sera arrêté à la clôture de l’année civile, et le montant des recettes nettes diminué de la part afférente aux frais d’administration, sera versé à la Principauté de Liechtenstein. La part afférente aux frais d’administration de la Confédération suisse s’élève à 1 % des recettes nettes, ainsi qu’à un forfait annuel de 30 000 francs.
 
 # Chapitre VIII: Dispositions transitoires et finales
 
@@ -294,7 +294,7 @@ La Principauté de Liechtenstein édictera, avant l’entrée en vigueur du pré
 
 ###### Art. 39
 
-L’administration fédérale des douanes édictera les dispositions d’exécution du présent traité.
+L’administration fédérale des douanes[^24] édictera les dispositions d’exécution du présent traité.
 
 ###### Art. 40
 
@@ -331,9 +331,9 @@ Fait à Berne, en double exemplaire, le vingt-neuf mars mil neuf cent vingt-troi
 
 Protocole final
 
-I. ...[^16]
+I. …[^25]
 
-II. Les parties contractantes conviennent, en outre, que, sous réserve de l’exécution des prescriptions de la législation fédérale applicable dans la Principauté de Liechtenstein conformément au traité qui précède, l’estivage de bétail liechtensteinois dans les alpages du Vorarlberg sera, en principe, autorisé en application de l’art. 75, 3<sup>e</sup> alinéa, de l’ordonnance d’exécution du 30 août 1920[^17] de la loi fédérale sur les mesures à prendre pour combattre les épizooties.
+II. Les parties contractantes conviennent, en outre, que, sous réserve de l’exécution des prescriptions de la législation fédérale applicable dans la Principauté de Liechtenstein conformément au traité qui précède, l’estivage de bétail liechtensteinois dans les alpages du Vorarlberg sera, en principe, autorisé en application de l’art. 75, 3<sup>e</sup> alinéa, de l’ordonnance d’exécution du 30 août 1920[^26] de la loi fédérale sur les mesures à prendre pour combattre les épizooties.
 
 Au cas où, conformément à ces prescriptions, le bétail conduit pour l’estivage dans les alpages du Vorarlberg devrait, au retour, être soumis à une quarantaine, il est entendu que cette dernière se fera sur le territoire de Liechtenstein, si les conditions exigées par la police des épizooties s’y trouvent remplies.
 
@@ -355,17 +355,26 @@ Annexes
 [^1]: RO 39 564
 [^2]: Introduit par l’art. 1er de l’ac. du 26 nov. 1990, approuvé par l’Ass. féd. le 21 juin 1991 et en vigueur depuis le 28 août 1991 (RO 1991 2212, 2211; FF 1991 I 573).
 [^3]: Par. introduit par l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass. féd. le 12 déc. 1994 et en vigueur depuis le 1er mai 1995 (RO 1995 3825, 3813; FF 1994 V 641).
-[^4]: Abrogé par l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass. féd. le 12 déc. 1994 (RO 1995 3825, 3813; FF 1994 V 641).
-[^5]: Rectification, d’après le texte original, de la traduction publiée au RO.
-[^6]: [RO I 87, 28 113 art. 227 al. 2. RS 3 295 art. 342 al. 2 ch. 1]. Actuellement «conformément au DPA» (RS 313.0).
-[^7]: Actuellement «art. 78 ss LTF» (RS 173.110).
-[^8]: Actuellement «art. 83 DPA» (RS 313.0).
-[^9]: [RO I 87, 28 113 art. 227 al. 2. RS 3 295 art. 342 al. 2 ch. 1]. Actuellement «conformément au DPA» (RS 313.0).
-[^10]: [RO 28 113, 402; 37 718; 43 459 art. 80 al. 2; 44 765; 50 529 art. 16 let. c et in fine, disp. fin. mod. 20 juin 1947, 709 art. 342 al. 2 ch. 4. RS 3 521 art. 169]. Actuellement «art. 78 ss LTF» (RS 173.110).
-[^11]: Voir aussi l’Accord-cadre du 3 déc. 2008 entre la Confédération suisse et la Principauté de Liechtenstein sur la collaboration concernant la procédure de visa, l’entrée et le séjour ainsi que sur la coopération policière dans la zone frontalière (RS 0.360.514.2).
-[^12]: Nouvelle teneur selon l’art. 1er de l’ac. du 24 sept. 1964, en vigueur depuis le 1er janv. 1962 (RO 1964 851).
-[^13]: Nouvelle teneur selon l’art. 1er du tr. du 22 nov. 1950, approuvé par l’Ass. féd. le 5 avril 1951 et en vigueur depuis le 21 juin 1951 (RO 1952 119, 118).
-[^14]: Nouvelle teneur selon l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass. féd. le 12 déc. 1994 et en vigueur depuis le 1er mai 1995 (RO 1995 3825, 3813; FF 1994 V 641).
-[^15]: RS 641.10
-[^16]: Abrogé par l’échange de notes des 29 juin 2009/10 déc. 2010, avec effet au 10 déc. 2010 (RO 2010 6409).
-[^17]: [RS 9 270; RO 1948 711,; 1949 II 1150; 1950 II 1566; 1952 10; 1954 259; 1955 32 art. 6 al. 2; 1959 2243 art. 7 al. 2 ch. 2; 1961 409; 1964 138. RO 1967 2086 art. 62.6 al. 1]. Voir actuellement l’O du 27 juin 1995 sur les épizooties (RS 916.401).
+[^4]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^5]: Abrogé par l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass. féd. le 12 déc. 1994 (RO 1995 3825, 3813; FF 1994 V 641).
+[^6]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^7]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^8]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^9]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^10]: Rectification, d’après le texte original, de la traduction publiée au RO.
+[^11]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^12]: [RO I 87, 28 113 art. 227 al. 2. RS 3 295 art. 342 al. 2 ch. 1]. Actuellement «conformément au DPA» (RS 313.0).
+[^13]: Actuellement «art. 78 ss LTF» (RS 173.110).
+[^14]: Actuellement «art. 83 DPA» (RS 313.0).
+[^15]: [RO I 87, 28 113 art. 227 al. 2. RS 3 295 art. 342 al. 2 ch. 1]. Actuellement «conformément au DPA» (RS 313.0).
+[^16]: [RO 28 113, 402; 37 718; 43 459 art. 80 al. 2; 44 765; 50 529 art. 16 let. c et in fine, disp. fin. mod. 20 juin 1947, 709 art. 342 al. 2 ch. 4. RS 3 521 art. 169]. Actuellement «art. 78 ss LTF» (RS 173.110).
+[^17]: Voir aussi l’Accord-cadre du 3 déc. 2008 entre la Confédération suisse et la Principauté de Liechtenstein sur la collaboration concernant la procédure de visa, l’entrée et le séjour ainsi que sur la coopération policière dans la zone frontalière (RS 0.360.514.2).
+[^18]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^19]: Nouvelle teneur selon l’art. 1er de l’ac. du 24 sept. 1964, en vigueur depuis le 1er janv. 1962 (RO 1964 851).
+[^20]: Nouvelle teneur selon l’art. 1er du tr. du 22 nov. 1950, approuvé par l’Ass. féd. le 5 avril 1951 et en vigueur depuis le 21 juin 1951 (RO 1952 119, 118).
+[^21]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^22]: Nouvelle teneur selon l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass. féd. le 12 déc. 1994 et en vigueur depuis le 1er mai 1995 (RO 1995 3825, 3813; FF 1994 V 641).
+[^23]: RS 641.10
+[^24]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^25]: Abrogé par l’échange de notes des 29 juin 2009/10 déc. 2010, avec effet au 10 déc. 2010 (RO 2010 6409).
+[^26]: [RS 9 270; RO 1948 711,; 1949 II 1150; 1950 II 1566; 1952 10; 1954 259; 1955 32 art. 6 al. 2; 1959 2243 art. 7 al. 2 ch. 2; 1961 409; 1964 138. RO 1967 2086 art. 62.6 al. 1]. Voir actuellement l’O du 27 juin 1995 sur les épizooties (RS 916.401).

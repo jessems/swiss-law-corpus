@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Vertrag vom 29. März 1923 zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (mit Schlussprotokoll und Anhängen)"
 lang: "de"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20211005/de/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20211005-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20220101/de/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag <br>zwischen der Schweiz und Liechtenstein <br>über den Anschluss des F
 
 Abgeschlossen am 29. März 1923 <br>Von der Bundesversammlung genehmigt am 21. Dezember 1923[^1] <br>Ratifikationsurkunden ausgetauscht am 28. Dezember 1923 <br>In Kraft getreten am 1. Januar 1924
 
-(Stand am 5. Oktober 2021) (Stand am 5. Oktober 2021)
+(Stand am 1. Januar 2022) (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der regierende Fürst von Liechtenstein,
 
@@ -109,7 +109,7 @@ Das nämliche Verfahren findet statt mit Bezug auf die während der Dauer dieses
 
 ###### Art. 11
 
-Der Zollschutz der liechtensteinisch-österreichischen Grenze wird durch die schweizerische Zollverwaltung übernommen ...[^4]
+Der Zollschutz der liechtensteinisch-österreichischen Grenze wird durch die schweizerische Zollverwaltung[^4] übernommen …[^5]
 
 ###### Art. 12
 
@@ -127,7 +127,7 @@ Die im Fürstentum Liechtenstein zu errichtenden Zollämter und Wachtposten sowi
 
 Für die Zollabfertigung im Bahnverkehr von und nach dem Fürstentum werden auf den Stationen Schaan-Vaduz und Nendeln Zollämter errichtet.
 
-Die schweizerische Zollverwaltung wird die Abfertigungsbefugnisse dieser Zollämter nach den Bedürfnissen des Verkehrs festsetzen.
+Die schweizerische Zollverwaltung[^6] wird die Abfertigungsbefugnisse dieser Zollämter nach den Bedürfnissen des Verkehrs festsetzen.
 
 Bei den auf dem Gebiete des Fürstentums nicht haltenden Schnellzügen findet die Zollabfertigung in Buchs statt.
 
@@ -137,11 +137,11 @@ Die Haltestelle Schaanwald wird aufgehoben.
 
 Die Fürstliche Regierung wird die erforderlichen Zollamtsgebäude beschaffen und diese in benützungsfähigem Zustande erhalten.
 
-Die Kosten der Einrichtung, Beheizung und Beleuchtung der Diensträume fallen zu Lasten der schweizerischen Zollverwaltung.
+Die Kosten der Einrichtung, Beheizung und Beleuchtung der Diensträume fallen zu Lasten der schweizerischen Zollverwaltung[^7].
 
 ###### Art. 17
 
-Die schweizerische Zollverwaltung trägt die Kosten für die Unterbringung der Grenzwache.
+Die schweizerische Zollverwaltung[^8] trägt die Kosten für die Unterbringung der Grenzwache.
 
 Sollte die schweizerische Zollverwaltung sich die notwendigen Unterkunftsräume für das Grenzwachtpersonal nicht beschaffen können, so wird die Fürstliche Regierung für die Unterkunft besorgt sein. In diesem Falle wird die schweizerische Zollverwaltung für die in Anspruch genommenen Räumlichkeiten eine dem ortsüblichen Mietzins entsprechende Entschädigung entrichten.
 
@@ -163,7 +163,7 @@ Die schweizerischen Grenzwächter tragen auch im Fürstentum Liechtenstein Unifo
 
 ###### Art. 21
 
-Jede Änderung im Bestande des im Fürstentum Liechtenstein tätigen schweizerischen Personals wird der Fürstlichen Regierung mitgeteilt. Von dieser geäusserte begründete Bedenken gegen die Stationierung eines Beamten oder Angestellten im Gebiete des Fürstentums werden von der schweizerischen Zollverwaltung berücksichtigt.
+Jede Änderung im Bestande des im Fürstentum Liechtenstein tätigen schweizerischen Personals wird der Fürstlichen Regierung mitgeteilt. Von dieser geäusserte begründete Bedenken gegen die Stationierung eines Beamten oder Angestellten im Gebiete des Fürstentums werden von der schweizerischen Zollverwaltung[^9] berücksichtigt.
 
 Ebenso werden die schweizerischen Behörden allfälligen von der Fürstlichen Regierung aus öffentlichen Rücksichten gestellten Begehren um Versetzung von im Gebiete des Fürstentums stationierten Beamten und Angestellten tunlichst Rücksicht tragen.
 
@@ -202,7 +202,7 @@ Hinsichtlich der im eidgenössischen Militärstrafrecht nicht vorgesehenen straf
 
 ###### Art. 26
 
-Liechtensteinische Staatsangehörige können in einer von der Zollverwaltung zu bestimmenden Zahl im schweizerischen Zolldienste angestellt werden, mit Ausnahme des Dienstes im Grenzwachtkorps.
+Liechtensteinische Staatsangehörige können in einer von der Zollverwaltung[^10] zu bestimmenden Zahl im schweizerischen Zolldienste angestellt werden, mit Ausnahme des Dienstes im Grenzwachtkorps.
 
 Die schweizerische Zollverwaltung behält sich vor, die im schweizerischen Zolldienste angestellten liechtensteinischen Staatsangehörigen auch ausserhalb des Gebietes des Fürstentums zu verwenden.
 
@@ -210,17 +210,17 @@ Die schweizerische Zollverwaltung behält sich vor, die im schweizerischen Zolld
 
 ###### Art. 27
 
-Widerhandlungen gegen die kraft dieses Vertrages im Gebiete des Fürstentums Liechtenstein anwendbare Bundesgesetzgebung werden nach Massgabe des Bundesgesetzes vom 30. Juni 1849[^5] betreffend das Verfahren bei Übertretung fiskalischer und polizeilicher Bundesgesetze verfolgt und beurteilt, sofern in der Bundesgesetzgebung dieses Verfahren vorgesehen ist.
+Widerhandlungen gegen die kraft dieses Vertrages im Gebiete des Fürstentums Liechtenstein anwendbare Bundesgesetzgebung werden nach Massgabe des Bundesgesetzes vom 30. Juni 1849[^11] betreffend das Verfahren bei Übertretung fiskalischer und polizeilicher Bundesgesetze verfolgt und beurteilt, sofern in der Bundesgesetzgebung dieses Verfahren vorgesehen ist.
 
-Als Appellationsinstanz nach Artikel 17 Absatz 5[^6] des Bundesgesetzes vom 30. Juni 1849 wird das Kantonsgericht des Kantons St. Gallen als Kassationsgericht nach Artikel 18[^7] der Kassationshof des schweizerischen Bundesgerichtes bestimmt.
+Als Appellationsinstanz nach Artikel 17 Absatz 5[^12] des Bundesgesetzes vom 30. Juni 1849 wird das Kantonsgericht des Kantons St. Gallen als Kassationsgericht nach Artikel 18[^13] der Kassationshof des schweizerischen Bundesgerichtes bestimmt.
 
 ###### Art. 28
 
-Diejenigen Widerhandlungen gegen die kraft dieses Vertrages im Fürstentum Liechtenstein anwendbare Bundesgesetzgebung, die nicht nach Massgabe des Bundesgesetzes vom 30. Juni 1849[^8] betreffend das Verfahren bei Übertretung fiskalischer und polizeilicher Bundesgesetze zu verfolgen sind, werden durch das fürstliche Landgericht beurteilt, sofern die Beurteilung solcher Widerhandlungen entweder unmittelbar durch die Bundesgesetzgebung den kantonalen Gerichten zugewiesen ist oder durch Beschluss des Bundesrates oder einer von ihm bezeichneten Behörde dem fürstlichen Landgerichte überwiesen wird.
+Diejenigen Widerhandlungen gegen die kraft dieses Vertrages im Fürstentum Liechtenstein anwendbare Bundesgesetzgebung, die nicht nach Massgabe des Bundesgesetzes vom 30. Juni 1849[^14] betreffend das Verfahren bei Übertretung fiskalischer und polizeilicher Bundesgesetze zu verfolgen sind, werden durch das fürstliche Landgericht beurteilt, sofern die Beurteilung solcher Widerhandlungen entweder unmittelbar durch die Bundesgesetzgebung den kantonalen Gerichten zugewiesen ist oder durch Beschluss des Bundesrates oder einer von ihm bezeichneten Behörde dem fürstlichen Landgerichte überwiesen wird.
 
-Gegen die vom fürstlichen Landgericht ausgefällten Urteile findet die Appellation an das Kantonsgericht des Kantons St. Gallen in Anwendung des sanktgallischen Strafprozessrechtes[^9] statt.
+Gegen die vom fürstlichen Landgericht ausgefällten Urteile findet die Appellation an das Kantonsgericht des Kantons St. Gallen in Anwendung des sanktgallischen Strafprozessrechtes[^15] statt.
 
-Das Rechtsmittel der Kassationsbeschwerde nach Artikel 160ff. des Bundesgesetzes vom 22. März 1893/6. Oktober 1911 betreffend die Organisation der Bundesrechtspflege[^10] bleibt vorbehalten.
+Das Rechtsmittel der Kassationsbeschwerde nach Artikel 160ff. des Bundesgesetzes vom 22. März 1893/6. Oktober 1911 betreffend die Organisation der Bundesrechtspflege[^16] bleibt vorbehalten.
 
 ###### Art. 29
 
@@ -238,7 +238,7 @@ Mit Beziehung auf die Vollstreckung der Strafen, welche nach Massgabe der kraft 
 
 Das Recht der Begnadigung steht hinsichtlich der Strafen, welche in Anwendung der kraft des gegenwärtigen Vertrages im Gebiete des Fürstentums Liechtenstein geltenden Bundesgesetzgebung ausgefällt worden sind, ausschliesslich den eidgenössischen Behörden zu.
 
-# Sechster Abschnitt Handhabung der Fremdenpolizei[^11]
+# Sechster Abschnitt Handhabung der Fremdenpolizei[^17]
 
 ###### Art. 33
 
@@ -262,21 +262,21 @@ Das Fürstentum Liechtenstein verpflichtet sich, der Schweizerischen Eidgenossen
 
 ###### Art. 35
 
-<sup>1.</sup> Als Anteil an den Einnahmen aus den Zöllen und Gebühren, die in Anwendung der nach diesem Vertrag im Fürstentum Liechtenstein geltenden Bundesgesetzgebung erhoben werden, wird dem Fürstentum Liechtenstein auf den Kopf seiner Wohnbevölkerung der gleiche Betrag vergütet, wie er sich für die Schweiz ergibt, wenn die Einnahmen der schweizerischen Zollverwaltung abzüglich ihrer Ausgaben durch die Gesamtzahl der Wohnbevölkerung der Schweiz und Liechtensteins geteilt werden.[^12]
+<sup>1.</sup> Als Anteil an den Einnahmen aus den Zöllen und Gebühren, die in Anwendung der nach diesem Vertrag im Fürstentum Liechtenstein geltenden Bundesgesetzgebung erhoben werden, wird dem Fürstentum Liechtenstein auf den Kopf seiner Wohnbevölkerung der gleiche Betrag vergütet, wie er sich für die Schweiz ergibt, wenn die Einnahmen der schweizerischen Zollverwaltung[^18] abzüglich ihrer Ausgaben durch die Gesamtzahl der Wohnbevölkerung der Schweiz und Liechtensteins geteilt werden.[^19]
 
 <sup>2.</sup> Als Einnahmen der Zollverwaltung gelten die in der Staatsrechnung der Schweizerischen Eidgenossenschaft des Jahres, für das der Anteil entrichtet wird, unter dem Titel «Zollverwaltung» ausgewiesenen Einnahmenbeträge, einschliesslich der Anteile des Fürstentums Liechtenstein, jedoch ohne die Einnahmenbeträge für Untermieten und Zoll- und Monopolbussen. Als Ausgaben der Zollverwaltung gelten die in der Staatsrechnung der Schweizerischen Eidgenossenschaft unter dem Titel «Zollverwaltung» ausgewiesenen Ausgabenbeträge.
 
-Als Wohnbevölkerung gilt die Bevölkerung, wie sie nach dem Ergebnis der jeweiligen letzten Volkszählung als in der Schweiz bzw. in Liechtenstein wohnhaft ermittelt wurde.[^13]
+Als Wohnbevölkerung gilt die Bevölkerung, wie sie nach dem Ergebnis der jeweiligen letzten Volkszählung als in der Schweiz bzw. in Liechtenstein wohnhaft ermittelt wurde.[^20]
 
 In der Anteilsumme sind inbegriffen allfällige Beiträge des Bundes, die durch die übernommene Bundesgesetzgebung begründet würden, aber gemäss Artikel 4 Absatz 2 hiervor im Fürstentum nicht ausgerichtet werden, unter Vorbehalt von Artikel 37 des Vertrages.
 
-###### Art. 36[^14]
+###### Art. 36[^21]
 
-Die in Artikel 35 Absatz 1 vorgesehene Berechnungsweise des liechtensteinischen Anteils an den Einnahmen aus den Zöllen und Gebühren und des Beitrages an die Kosten der Zollverwaltung kann, sofern eine wesentliche Änderung der massgebenden Tatsachenverhältnisse es erfordert, durch Vereinbarung zwischen den beiden Regierungen abgeändert werden.
+Die in Artikel 35 Absatz 1 vorgesehene Berechnungsweise des liechtensteinischen Anteils an den Einnahmen aus den Zöllen und Gebühren und des Beitrages an die Kosten der Zollverwaltung[^22] kann, sofern eine wesentliche Änderung der massgebenden Tatsachenverhältnisse es erfordert, durch Vereinbarung zwischen den beiden Regierungen abgeändert werden.
 
-###### Art. 37[^15]
+###### Art. 37[^23]
 
-Über die aus dem Fürstentum Liechtenstein aufgrund des Bundesgesetzes vom 27. Juni 1973[^16] über die Stempelabgaben eingehenden Einnahmen führt die Eidgenössische Steuerverwaltung besondere Rechnung. Alljährlich wird auf Schluss des Kalenderjahres über diese Einnahmen abgerechnet und der Fürstlichen Regierung der Betrag der reinen Einnahmen, vermindert um den Verwaltungskostenanteil, ausbezahlt. Der Verwaltungskostenanteil der Schweizerischen Eidgenossenschaft setzt sich zusammen aus 1 Prozent der reinen Einnahmen sowie einer fixen Jahrespauschale von 30 000 Franken.
+Über die aus dem Fürstentum Liechtenstein aufgrund des Bundesgesetzes vom 27. Juni 1973[^24] über die Stempelabgaben eingehenden Einnahmen führt die Eidgenössische Steuerverwaltung besondere Rechnung. Alljährlich wird auf Schluss des Kalenderjahres über diese Einnahmen abgerechnet und der Fürstlichen Regierung der Betrag der reinen Einnahmen, vermindert um den Verwaltungskostenanteil, ausbezahlt. Der Verwaltungskostenanteil der Schweizerischen Eidgenossenschaft setzt sich zusammen aus 1 Prozent der reinen Einnahmen sowie einer fixen Jahrespauschale von 30 000 Franken.
 
 # Achter Abschnitt Übergangs- und Schlussbestimmungen
 
@@ -286,7 +286,7 @@ Das Fürstentum Liechtenstein wird vor dem Inkrafttreten dieses Vertrages die Au
 
 ###### Art. 39
 
-Die schweizerische Zollverwaltung wird die erforderlichen Ausführungsbestimmungen zu diesem Vertrage erlassen.
+Die schweizerische Zollverwaltung[^25] wird die erforderlichen Ausführungsbestimmungen zu diesem Vertrage erlassen.
 
 ###### Art. 40
 
@@ -323,9 +323,9 @@ Geschehen in Bern, in doppelter Ausfertigung, am neunundzwanzigsten März neunze
 
 Schlussprotokoll
 
-I. ...[^17]
+I. …[^26]
 
-II. Die vertragschliessenden Teile sind sich ferner darüber einig, dass die Sömmerung liechtensteinischen Viehs in Vorarlbergeralpen in Anwendung des Artikels 75 Absatz 3 der Vollziehungsverordnung vom 30. August 1920[^18] zum Bundesgesetz betreffend die Bekämpfung von Tierseuchen grundsätzlich gestattet sein soll, unter Vorbehalt der Durchführung der vom Fürstentum Liechtenstein gemäss vorliegendem Vertrage übernommenen Vorschriften der Bundesgesetzgebung.
+II. Die vertragschliessenden Teile sind sich ferner darüber einig, dass die Sömmerung liechtensteinischen Viehs in Vorarlbergeralpen in Anwendung des Artikels 75 Absatz 3 der Vollziehungsverordnung vom 30. August 1920[^27] zum Bundesgesetz betreffend die Bekämpfung von Tierseuchen grundsätzlich gestattet sein soll, unter Vorbehalt der Durchführung der vom Fürstentum Liechtenstein gemäss vorliegendem Vertrage übernommenen Vorschriften der Bundesgesetzgebung.
 
 Sofern das in Vorarlbergeralpen untergebrachte liechtensteinische Sömmerungsvieh infolge dieser Vorschriften beim Heimtrieb sich einer Quarantäne unterziehen muss, besteht Einverständnis darüber, dass diese Quarantäne, wenn die erforderlichen seuchenpolizeilichen Vorbedingungen hierzu vorhanden sind, auf liechtensteinischem Gebiete durchgeführt wird.
 
@@ -347,18 +347,27 @@ Anlagen
 [^1]: AS 39 550
 [^2]: Eingefügt durch Art. 1 des Vertrages vom 26. Nov. 1990, von der BVers genehmigt am 21. Juni 1991 und in Kraft seit 28. Aug. 1991 (AS 1991 2212 2211; BBl 1991 I 597).
 [^3]: Eingefügt durch Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt am 12. Dez. 1994 und in Kraft seit 1. Mai 1995 (AS 1995 3825 3813; BBl 1994 V 661).
-[^4]: Satzteil aufgehoben durch Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt am 12. Dez. 1994 (AS 1995 3825 3813; BBl 1994 V 661).
-[^5]: [AS I 87, 28 129 Art. 227 Abs. 2. BS 3 303 Art. 342 Abs. 2 Ziff. 1]. Heute: nach Massgabe des VStrR (SR 313.0).
-[^6]: Heute gilt Art. 80 VStrR (SR 313.0).
-[^7]: Heute gelten Art. 78 ff. BGG (SR 173.110).
-[^8]: [AS I 87, 28 129 Art. 227 Abs. 2. BS 3 303 Art. 342 Abs. 2 Ziff. 1]. Heute: nach Massgabe des VStrR (SR 313.0).
-[^9]: Ab 1. Jan. 2011 gilt die Schweizerische Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
-[^10]: [AS 28 129 408, 37 717, 43 439 Art. 80 Abs. 2, 44 711; 50 509 Art. 16 Bst. c und am Schluss, SchlB Änd. vom 20. Juni 1947 685 Art. 342 Abs. 2 Ziff. 4. BS 3 531 Art.169]. Heute gelten Art. 78 ff. BGG (SR 173.110).
-[^11]: Siehe auch den Rahmenvertrag 3. Dez. 2008 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Bereich des Visumverfahrens, der Einreise und des Aufenthalts sowie über die polizeiliche Zusammenarbeit im Grenzraum (SR 0.360.514.2).
-[^12]: Fassung gemäss Art. 1 der Vereinb. vom 24. Sept. 1964, in Kraft seit 1. Jan. 1962 (AS 1964 855).
-[^13]: Fassung gemäss Art. 1 der Vereinb. vom 24. Sept. 1964, in Kraft seit 1. Jan. 1962 (AS 1964 855).
-[^14]: Fassung gemäss Art. 1 des Vertrages vom 22. Nov. 1950, von der BVers genehmigt am 5. April 1951, in Kraft seit 21. Juni 1951 (AS 1952 118 117).
-[^15]: Fassung gemäss Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt am 12. Dez. 1994 und in Kraft seit 1. Mai 1995 (AS 1995 3825 3813; BBl 1994 V 661).
-[^16]: SR 641.10
-[^17]: Aufgehoben durch Notenaustausch vom 29. Juni 2009/10. Dez. 2010, in Kraft seit 10. Dez. 2010 (AS 2010 6409).
-[^18]: [BS 9 273; AS 1948 731; 1949 II 1058; 1950 II 1523; 1952 10; 1954 252; 1955 32 Art. 6 Abs. 2; 1959 2178 Art. 7 Abs. 2 Ziff. 2; 1961 399; 1964 142. AS 1967 2042 Art. 62.6 Abs. 1]. Siehe heute die Tierseuchenverordnung vom 27. Juni 1995 (SR 916.401).
+[^4]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^5]: Satzteil aufgehoben durch Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt am 12. Dez. 1994 (AS 1995 3825 3813; BBl 1994 V 661).
+[^6]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^7]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^8]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^9]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^10]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^11]: [AS I 87; 28 129 Art. 227 Abs. 2. BS 3 303 Art. 342 Abs. 2 Ziff. 1]. Heute: nach Massgabe des VStrR (SR 313.0).
+[^12]: Heute gilt Art. 80 VStrR (SR 313.0).
+[^13]: Heute gelten Art. 78 ff. BGG (SR 173.110).
+[^14]: [AS I 87; 28 129 Art. 227 Abs. 2. BS 3 303 Art. 342 Abs. 2 Ziff. 1]. Heute: nach Massgabe des VStrR (SR 313.0).
+[^15]: Ab 1. Jan. 2011 gilt die Schweizerische Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
+[^16]: [AS 28 129 408; 37 717; 43 439 Art. 80 Abs. 2; 44 711; 50 509 Art. 16 Bst. c und am Schluss, SchlB Änd. vom 20. Juni 1947, 685 Art. 342 Abs. 2 Ziff. 4. BS 3 531 Art.169]. Heute gelten Art. 78 ff. BGG (SR 173.110).
+[^17]: Siehe auch den Rahmenvertrag 3. Dez. 2008 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Bereich des Visumverfahrens, der Einreise und des Aufenthalts sowie über die polizeiliche Zusammenarbeit im Grenzraum (SR 0.360.514.2).
+[^18]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^19]: Fassung gemäss Art. 1 der Vereinb. vom 24. Sept. 1964, in Kraft seit 1. Jan. 1962 (AS 1964 855).
+[^20]: Fassung gemäss Art. 1 der Vereinb. vom 24. Sept. 1964, in Kraft seit 1. Jan. 1962 (AS 1964 855).
+[^21]: Fassung gemäss Art. 1 des Vertrages vom 22. Nov. 1950, von der BVers genehmigt am 5. April 1951, in Kraft seit 21. Juni 1951 (AS 1952 118 117).
+[^22]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^23]: Fassung gemäss Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt am 12. Dez. 1994 und in Kraft seit 1. Mai 1995 (AS 1995 3825 3813; BBl 1994 V 661).
+[^24]: SR 641.10
+[^25]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^26]: Aufgehoben durch Notenaustausch vom 29. Juni 2009/10. Dez. 2010, in Kraft seit 10. Dez. 2010 (AS 2010 6409).
+[^27]: [BS 9 273; AS 1948 731; 1949 II 1058; 1950 II 1523; 1952 10; 1954 252; 1955 32 Art. 6 Abs. 2; 1959 2178 Art. 7 Abs. 2 Ziff. 2; 1961 399; 1964 142. AS 1967 2042 Art. 62.6 Abs. 1]. Siehe heute die Tierseuchenverordnung vom 27. Juni 1995 (SR 916.401).
