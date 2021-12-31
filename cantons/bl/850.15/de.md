@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/208832/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/221986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "pdf"
 ---
@@ -15,10 +15,9 @@ format: "pdf"
 
 Verordnung
 über die Kinder- und Jugendhilfe
-Vom 3. Dezember 2013 (Stand 1. Januar 2020)
-
+Vom 3. Dezember 2013 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) sowie
+gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) sowie
 § 28a des Gesetzes vom 21. Juni 20012) über die Sozial-, die Jugend- und die
 Behindertenhilfe (Sozialhilfegesetz, SHG),
 beschliesst:
@@ -26,19 +25,33 @@ beschliesst:
 Regelungsbereich
 1
 Diese Verordnung regelt den Vollzug des Sozialhilfegesetzes im Bereich der
-Hilfe an Kinder und Jugendliche in Wohnheimen und in Pflegefamilien.
+Hilfen an Kinder und Jugendliche. *
 2
 Sie regelt:
 a.
 die Anerkennung von Wohnheimen und von Pflegefamilien;
+abis. * die Anerkennung von Anbietenden ambulanter erzieherischer Hilfen;
 b.
 die Beiträge an die Kosten von Kindern und Jugendlichen in Wohnheimen
 und in Pflegefamilien;
+bis *
+b . die Beiträge an die Kosten von ambulanten erzieherischen Hilfen;
 c. * die Kostenbeteiligung der Unterhaltspflichtigen, der Minderjährigen mit
 eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung
 sowie der jungen Erwachsenen, die gemäss § 28 Abs. 3 Sozialhilfegesetz
 weiterhin Anspruch auf Beiträge haben;
 d. * die Ausgestaltung von Leistungsvereinbarungen im Bereich der Familienpflege.
+
+1) SGS 100
+2) SGS 850
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+2
+
+850.15
 
 1 Anerkennung von Wohnheimen
 
@@ -51,30 +64,16 @@ a.
 sie eine Einrichtung der stationären Jugendhilfe sind;
 b.
 sie überwiegend Minderjährige zur Betreuung aufnehmen;
-1) GS 29.276, SGS 100
-2) GS 34.0143, SGS 850
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-2
-
-850.15
-
 c.
-d.
-
 sie im Besitze einer Betriebsbewilligung sind;
+d.
 sie ihre Betriebsrechungen offenlegen, eine Kostenrechnung führen und
 einen wirtschaftlichen Betrieb gewährleisten können;
+e.
 ihr Platzangebot und ihr Konzept einem ausgewiesenem qualitativen und
 quantitativen Bedarf des Kantons oder einer Region entsprechen;
-sich ihr Bestand und die Qualifikation ihres Personals nach dem Betreuungsbedarf der Kinder und Jugendlichen richten.
-
-e.
 f.
-
+sich ihr Bestand und die Qualifikation ihres Personals nach dem Betreuungsbedarf der Kinder und Jugendlichen richten.
 § 3
 Entscheid
 1
@@ -89,7 +88,7 @@ Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden
 werden. *
 3
 Das Amt unterstellt anerkannte Wohnheime, welche die Voraussetzungen der
-Interkantonalen Vereinbarung vom 13. Dezember 2002 1) für soziale Einrichtungen (kurz: IVSE) erfüllen, dieser Vereinbarung.
+Interkantonalen Vereinbarung vom 13. Dezember 2002 3) für soziale Einrichtungen (kurz: IVSE) erfüllen, dieser Vereinbarung.
 § 4
 Leistungsvereinbarungen
 1
@@ -101,6 +100,15 @@ Reglemente
 1
 Das Amt kann zur einheitlichen Ausgestaltung der Leistungserbringung im
 Rahmen von Leistungsvereinbarungen inklusive Infrastruktur Reglemente erlassen.
+3) SGS 855.2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+3
+
+850.15
 
 1.2 Ausserkantonal
 § 6
@@ -111,17 +119,6 @@ und Jugendliche, wenn sie der Standortkanton der Vereinbarung für soziale
 Einrichtungen unterstellt hat.
 2
 In Ausnahmefällen kann er die Anerkennung verweigern oder widerrufen.
-
-1) GS 35.0726, SGS 855.2
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-3
-
-850.15
-
 § 7
 Weitere Anerkennung
 1
@@ -132,10 +129,9 @@ sie vom Bundesamt für Justiz Betriebsbeiträge erhalten oder wenn
 b.
 sie den Nachweis spezifischer-sozialpädagogischer Betreuungsarbeit erbringen.
 2
-Im Falle von Absatz 1 Buchstabe b müssen sie im Besitze einer Betriebsbewilligung des Standortkantons sein, ihre Betriebsrechnung offenlegen, eine
-Kostenrechnung führen, einen Bestand und eine Qualifikation ihres Personals
-entsprechend dem Betreuungsbedarf der Kinder und Jugendlichen aufweisen
-sowie einen wirtschaftlichen Betrieb gewährleisten können.
+Im Falle von Abs. 1 Bst. b müssen sie im Besitze einer Betriebsbewilligung
+des Standortkantons sein, ihre Betriebsrechnung offenlegen, eine Kostenrechnung führen, einen Bestand und eine Qualifikation ihres Personals entsprechend dem Betreuungsbedarf der Kinder und Jugendlichen aufweisen sowie
+einen wirtschaftlichen Betrieb gewährleisten können.
 3
 Das Amt entscheidet über die Anerkennung.
 4
@@ -150,19 +146,11 @@ Anerkennung im Einzelfall
 Der Kanton kann ein inländisches oder benachbartes ausländisches Heim auf
 Antrag der anordnenden oder indizierenden Stelle für die Dauer des Aufenthaltes eines bestimmten Kindes oder Jugendlichen anerkennen. *
 2
-Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen gemäss § 7 Absatz 1 Buchstabe b und Absatz 2 erfüllt sind, wobei ausländische Heime im Besitze einer Betriebsbewilligung des Standortlandes und
-für die Unterbringung die Voraussetzungen gemäss Art. 2a Absatz 1 Buchstaben a und b der Verordnung vom 19. Oktober 19771) über die Aufnahme von
-Pflegekindern erfüllt sein müssen. *
-3
-Die Kindesschutzbehörde oder die indizierende Stelle muss im Rahmen des
-Gesuchs um Anerkennung den Nachweis erbringen, dass kein geeigneter
-Platz in einem anerkannten kantonalen oder ausserkantonalen Wohnheim zur
-Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird
-und dass die Bedingungen gemäss Abs. 2 erfüllt sind. *
-4
-Das Amt entscheidet über die Anerkennung.
+Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen gemäss § 7 Abs. 1 Bst. b und Abs. 2 erfüllt sind, wobei ausländische
+Heime im Besitze einer Betriebsbewilligung des Standortlandes und für die Unterbringung die Voraussetzungen gemäss Art. 2a Abs. 1 Bst. a und b der Verordnung vom 19. Oktober 19774) über die Aufnahme von Pflegekindern erfüllt
+sein müssen. *
 
-1) SR 211.222.338
+4) SR 211.222.338
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -172,12 +160,20 @@ GS 38.0318
 
 850.15
 
+Die Kindesschutzbehörde oder die indizierende Stelle muss im Rahmen des
+Gesuchs um Anerkennung den Nachweis erbringen, dass kein geeigneter
+Platz in einem anerkannten kantonalen oder ausserkantonalen Wohnheim zur
+Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird
+und dass die Bedingungen gemäss Abs. 2 erfüllt sind. *
+4
+Das Amt entscheidet über die Anerkennung.
+3
+
 2 Anerkennung von Pflegefamilien
 § 9
 Anerkennung (§ 30 Abs. 2 SHG)
 1
-Pflegefamilien, die Minderjährige im Sinne von Artikel 4 Absatz 1 und 2 der
-Verordnung vom 19. Oktober 19772) über die Aufnahme von Pflegekindern aufnehmen, können anerkannt werden.
+Pflegefamilien, die Minderjährige im Sinne von Art. 4 Abs. 1 und 2 der Verordnung vom 19. Oktober 19775) über die Aufnahme von Pflegekindern aufnehmen, können anerkannt werden.
 2
 Anerkannt werden können auch Pflegefamilien, die Minderjährige zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege in ihren
 Haushalt aufnehmen.
@@ -195,11 +191,11 @@ Anerkennung als Pflegefamilie
 Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden:
 a.
 wenn sie im Besitze einer Bewilligung zur Aufnahme des Pflegekindes
-gemäss § 76 Absatz 1 des Gesetzes vom 16. November 2006 3) über die
+gemäss § 76 Abs. 1 des Gesetzes vom 16. November 20066) über die
 Einführung des Zivilgesetzbuches (EG ZGB) ist oder
 b.
 wenn sie einen empfehlenden Bericht einer Fachstelle in Sozial- oder Familienberatung vorlegt, sofern sie in einem Kanton wohnt, der für das
-fragliche Pflegekinderverhältnis keine Bewilligung vorsieht oder
+fragliche Pflegekinderverhältnis keine Bewilligung vorsieht, oder
 c.
 wenn sie eine Minderjährige oder einen Minderjährigen, die oder der nicht
 bereits untergebracht ist, zur regelmässigen Kurzzeit- (Wochenende oder
@@ -210,17 +206,8 @@ Die Anerkennung setzt einen schriftlichen Pflegevertrag zwischen den Pflegeelter
 Der Pflegevertrag muss mindestens regeln:
 a.
 den Zeitpunkt des Beginns des Pflegekinderverhältnisses;
-b.
-das Pflegegeld, welches nicht höher ist als der maximale kantonale Beitrag;
-c.
-die Kostenträgerschaften für alle finanziellen Aufwendungen für das Pflegekind wie Kleider, Schulauslagen, Versicherungsprämien usw.;
-d.
-den Kontakt mit der Schule oder mit der Arbeitgeberin oder dem Arbeitgeber;
-e.
-die Aufenthalte bei den Eltern.
-
-2) SR 211.222.338
-3) GS 36.0153, SGS 211
+5) SR 211.222.338
+6) SGS 211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -230,6 +217,17 @@ GS 38.0318
 
 850.15
 
+b.
+
+das Pflegegeld, welches nicht höher ist als der maximale kantonale Beitrag;
+die Kostenträgerschaften für alle finanziellen Aufwendungen für das Pflegekind wie Kleider, Schulauslagen, Versicherungsprämien usw.;
+den Kontakt mit der Schule oder mit der Arbeitgeberin oder dem Arbeitgeber;
+die Aufenthalte bei den Eltern.
+
+c.
+d.
+e.
+
 § 11
 Anerkennung als Fachpflegefamilie
 1
@@ -238,9 +236,7 @@ a. * eine besondere Fachlichkeit mit einer entsprechenden Ausbildung sowie
 eine kontinuierliche Fortbildung nachweisen kann und sich fachlich im
 Hinblick auf die spezifischen Bedürfnisse des Pflegekindes begleiten lässt
 oder
-*
-b.
-eine Grundbildung im Bereich Pflegekinderhilfe sowie eine kontinuierliche
+b. * eine Grundbildung im Bereich Pflegekinderhilfe sowie eine kontinuierliche
 Fortbildung nachweisen kann und sich fachlich im Hinblick auf die spezifischen Bedürfnisse des Pflegekindes begleiten lässt.
 § 12
 Anerkennung als Pflegefamilie für Kriseninterventionen
@@ -248,17 +244,17 @@ Anerkennung als Pflegefamilie für Kriseninterventionen
 Eine Familie kann als Pflegefamilie für Kriseninterventionen anerkannt werden, wenn sie:
 a.
 im Besitz einer Bewilligung des Angebots zur entgeltlichen Aufnahme bis
-zu 3 Monaten gemäss § 76 Absatz 2 EG ZGB ist;
+zu 3 Monaten gemäss § 76 Abs. 2 EG ZGB ist;
 b.
 fachlich geeignet ist;
 c.
 sich kontinuierlich fortbildet;
-d.
-mit einem Pflegefamiliendienst zusammenarbeitet und
+d. * mit einer Dienstleistungsanbieterin bzw. einem Dienstleistungsanbieter in
+der Familienpflege zusammenarbeitet und
 e.
 sich verpflichtet, bei Bedarf ein Kind in einer Krisensituation unverzüglich
-für eine Zeit von höchstens 90 Tagen bei sich aufzunehmen und bei ei nem voraussichtlichen Pflegeverhältnis von mehr als 2 Wochen einen
-Pflegevertrag gemäss § 10 Absätze 2 und 3 abzuschliessen.
+für eine Zeit von höchstens 90 Tagen bei sich aufzunehmen und bei einem voraussichtlichen Pflegeverhältnis von mehr als 2 Wochen einen
+Pflegevertrag gemäss § 10 Abs. 2 und 3 abzuschliessen.
 2
 Die Anerkennung ist auf maximal 2 Jahre befristet.
 § 13
@@ -268,12 +264,6 @@ Das Amt entscheidet über Anerkennungsgesuche.
 2
 Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden
 werden.
-§ 13a * Leistungsvereinbarungen
-1
-Der Kanton kann mit Dienstleistungsanbietern in der Familienpflege Leistungsvereinbarungen zur Vermittlung von Plätzen in Pflegefamilien und deren
-Begleitung sowie für die Aus- und Weiterbildung von Pflegefamilien abschliessen.
-2
-Das Amt ist für den Abschluss der Leistungsvereinbarungen zuständig.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -283,11 +273,82 @@ GS 38.0318
 
 850.15
 
-3 Beiträge an Unterbringungen
+§ 13a * Leistungsvereinbarungen
+1
+Der Kanton kann mit Dienstleistungsanbietenden in der Familienpflege Leistungsvereinbarungen zur Vermittlung von Plätzen in Pflegefamilien und für die
+Aus- und Weiterbildung von Pflegefamilien abschliessen. *
+1bis
+Der Kanton kann Dienstleistungsanbietende in der Familienpflege mit der
+Unterstützung von Pflegeverhältnissen nach deren individuellem Bedarf beauftragen und ihre Leistungen mit Beiträgen abgelten. *
+2
+Das Amt ist für den Abschluss der Leistungsvereinbarungen zuständig.
 
-3.1 In Wohnheimen
+2a Anerkennung von Anbietenden ambulanter erzieherischer Hilfen *
+§ 13b * Anerkennung (§ 30 Abs. 3 SHG)
+1
+Anbietende ambulanter erzieherischer Hilfen können anerkannt werden,
+wenn:
+a.
+sie aufsuchende sozialpädagogische Unterstützung für Kinder, Jugendliche und Familien erbringen;
+b.
+ihr Leistungsangebot und ihr Konzept einem ausgewiesenen qualitativen
+und quantitativen Bedarf des Kantons entsprechen;
+c.
+sie über die notwendigen fachlichen Voraussetzungen für die Leistungserbringung verfügen, insbesondere hinsichtlich Methodik und Qualitätsmanagement;
+d.
+sie über die notwendigen personellen Voraussetzungen für die Leistungserbringung verfügen, insbesondere hinsichtlich Bestand, Qualifikation und
+Eignung ihres Personals;
+e.
+sie über die notwendigen betrieblichen Voraussetzungen für die Leistungserbringung verfügen und einen wirtschaftlichen Betrieb gewährleisten können.
+§ 13c * Entscheid
+1
+Das Amt entscheidet über die Anerkennungsgesuche.
+2
+Der Anerkennungsentscheid regelt die anerkannten Angebote.
+3
+Der Anerkennungsentscheid ist befristet und kann mit Auflagen verbunden
+werden.
+§ 13d * Leistungsvereinbarungen
+1
+Der Kanton und die anerkannten Anbietenden ambulanter erzieherischer Hilfen regeln die gegenseitigen Leistungen in einer Leistungsvereinbarung.
+2
+Das Amt ist für den Abschluss der Leistungsvereinbarung zuständig.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+7
+
+850.15
+
+§ 13e * Reglemente
+1
+Das Amt kann zur einheitlichen Ausgestaltung der Leistungserbringung im
+Rahmen von Leistungsvereinbarungen Reglemente erlassen.
+§ 13f *
+Aufsicht
+1
+Das Amt beaufsichtigt die anerkannten Anbietenden ambulanter erzieherischer Hilfen.
+§ 13g * Anerkennung im Einzelfall
+1
+Der Kanton kann Anbietende ambulanter erzieherischer Hilfen auf Antrag der
+anordnenden oder indizierenden Stelle für die Dauer der Leistungserbringung
+für ein bestimmtes Kind oder eine bestimmte jugendliche Person anerkennen.
+2
+Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen gemäss § 13b Abs. 1 Bst. a, c, d und e erfüllt sind.
+3
+Die Kindesschutzbehörde oder die indizierende Stelle muss im Rahmen des
+Gesuchs den Nachweis erbringen, dass keine geeignete ambulante erzieherische Hilfe von bereits anerkannten Anbietenden innert angemessener Frist zur
+Verfügung steht und dass die Bedingungen gemäss Abs. 2 erfüllt sind.
+4
+Das Amt entscheidet über die Anerkennung.
+
+3 Beiträge *
+
+3.1 An Unterbringungen in Wohnheimen *
 § 14
-Beiträge (§ 28 Abs. 1 Buchst. a, § 28 Abs. 2 SHG)
+Beiträge (§ 28 Abs. 1 Bst. a, § 28 Abs. 2 SHG)
 1
 Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen oder benachbarten
 ausländischen Wohnheimen und dezentralen sozialpädagogischen Angeboten
@@ -300,17 +361,26 @@ zur Verfügung stehen wird.
 3
 Beiträge an die Aufenthalts- und Betreuungskosten in ausserkantonalen
 Wohnheimen werden ausgerichtet, wenn Angebot und Kosten eines geeigneten Platzes im interkantonalen Vergleich angemessen sind.
-3bis
-Das Amt leistet Beiträge gemäss Art. 22 Abs. 2 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 20021). *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+8
+
+850.15
+
+Das Amt leistet Beiträge gemäss Art. 22 Abs. 2 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 20027). *
 4
 …*
 5
 Der Beitrag wird für den Eintritts- und Austrittsmonat abhängig vom Eintrittsbzw. Austrittsdatum anteilsmässig ausgerichtet. *
+3bis
+
 § 15
 Gesuch
 1
-Die indizierende Stelle oder die Kindesschutzbehörde stellt für die Unterhaltspflichtigen, für die Minderjährigen ohne Unterhaltspflichtige mit einem Einkommen sowie für die jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, das Beitragsgesuch. Die
-indizierende Stelle muss dazu schriftlich bevollmächtigt sein.
+Die indizierende Stelle oder die Kindesschutzbehörde stellt für die Unterhaltspflichtigen, für die Minderjährigen mit eigenem Einkommen und ohne Unterhaltspflichtige sowie für die jungen Erwachsenen, die gemäss § 28 Abs. 3 des
+Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, das Beitragsgesuch. Die indizierende Stelle muss dazu schriftlich bevollmächtigt sein. *
 2
 Das Gesuch ist dem Amt zusammen mit der Berechnung der Kostenbeteiligung inklusive der relevanten Nachweise zu Einkommen und Vermögen vor
 dem Heimeintritt einzureichen. Bei Kriseninterventionen kann das Gesuch unmittelbar nach dem Heimeintritt eingereicht werden.
@@ -319,19 +389,9 @@ Ausrichtung
 1
 Der Beitrag wird an das Wohnheim ausgerichtet.
 
-1) SGS 855.2
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-7
-
-850.15
-
-3.2 In anerkannten Pflegefamilien
+3.2 An Unterbringungen in anerkannten Pflegefamilien *
 § 17
-Beiträge (§ 28 Abs. 1 Buchst. b, § 28 Abs. 2 SHG)
+Beiträge (§ 28 Abs. 1 Bst. b, § 28 Abs. 2 SHG)
 1
 Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten von
 Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen Pflegefamilien, Fachpflegefamilien und Pflegefamilien
@@ -339,20 +399,31 @@ für Kriseninterventionen, sofern die Unterbringung fachlich indiziert oder kind
 2
 Der Beitrag für die Unterbringung in einer anerkannten Pflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 a.
-bei Wochenpflege CHF 1'250 für ein Pflegekind pro Monat;
+bei Wochenpflege CHF 1'250.– für ein Pflegekind pro Monat;
 b.
-bei Dauerpflege CHF 1'680 für ein Pflegekind pro Monat;
+bei Dauerpflege CHF 1'680.– für ein Pflegekind pro Monat;
 c.
-bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 52 für ein Pflegekind pro Tag.
+bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 52.– für ein Pflegekind pro Tag.
 3
 Der Beitrag für die Unterbringung in einer anerkannten Fachpflegefamilie entspricht
 dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 a.
-bei Wochenpflege CHF 2'030 für ein Pflegekind pro Monat;
+bei Wochenpflege CHF 2'030.– für ein Pflegekind pro Monat;
+7) SGS 855.2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+9
+
+850.15
+
 b.
-bei Dauerpflege CHF 2'560 für ein Pflegekind pro Monat;
 c.
-bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 85 für ein Pflegekind pro Tag.
+
+bei Dauerpflege CHF 2'560.– für ein Pflegekind pro Monat;
+bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 85.– für ein Pflegekind pro Tag.
 4
 In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen sowie in Härtefällen bei allen Unterbringungen von den Höchstbeträgen gemäss Abs. 2 und 3 bis zu einer maximalen Höhe von CHF 7500.– für
 ein Pflegekind pro Monat abgewichen werden. *
@@ -360,7 +431,7 @@ ein Pflegekind pro Monat abgewichen werden. *
 Bei Wochenpflege und Dauerpflege wird der Beitrag für den Eintritts- und
 Austrittsmonat abhängig vom Eintritts- bzw. Austrittsdatum anteilsmässig ausgerichtet. *
 6
-Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 96 für ein Pflegekind pro Tag. Er wird höchstens
+Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 96.– für ein Pflegekind pro Tag. Er wird höchstens
 während 90 Tagen ausgerichtet.
 7
 Die Beträge gemäss Abs. 2, 3, 4 und 6 beinhalten pauschalierte Auslagen für
@@ -369,15 +440,6 @@ CHF 35.70 pro Tag bei Kriseninterventionen und regelmässiger Kurzzeit- (Wochene
 8
 Hat ein Pflegekind Anspruch auf Hilflosenentschädigung bzw. Intensivpflegezuschlag, werden diese Leistungen für die Aufenthaltstage in der Pflegefamilie
 zusätzlich an die Pflegefamilie ausgerichtet.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-8
-
-850.15
-
 § 18
 AHV-rechtlicher Arbeitgeber
 1
@@ -388,43 +450,43 @@ Liegt eine unselbständige Tätigkeit im Sinne der Bundesgesetzgebung über
 die Alters- und Hinterlassenenversicherung vor, ist der Kanton AHV-rechtlicher
 Arbeitgeber. Vorbehalten sind Anstellungen von Pflegeeltern bei einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung. Diesfalls besteht ausschliesslich ein Arbeitsverhältnis mit dieser Organisation.
 3
-Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sind in der Verordnung vom 12. März 2013 1) über
+Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sind in der Verordnung vom 12. März 20138) über
 die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die
 Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung
 des Pflegeverhältnisses führen. *
 4
 Es erfolgt keine Anstellung im Sinne des Personalgesetzes. Für personalrechtliche Fragen gilt das Obligationenrecht.
+
+8) SGS 153.18
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+10
+
+850.15
+
 § 19
 Wochenpflege, Dauerpflege
 1
 Als Wochenpflege gilt die Aufnahme während der Woche sowie während
 höchstens 1 Wochenende pro Kalendermonat.
 2
-Als Dauerpflege gilt jede längere Aufnahme als diejenige gemäss Absatz 1.
+Als Dauerpflege gilt jede längere Aufnahme als diejenige gemäss Abs. 1.
 § 20
 Gesuch
 1
-Die indizierende Stelle oder die Kindesschutzbehörde stellt für die Unterhaltspflichtigen, für die Minderjährigen ohne Unterhaltspflichtige mit einem Einkommen sowie für die jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, das Beitragsgesuch. Die
-indizierende Stelle muss dazu unterschriftlich bevollmächtigt sein.
+Die indizierende Stelle oder die Kindesschutzbehörde stellt für die Unterhaltspflichtigen, für die Minderjährigen mit eigenem Einkommen und ohne Unterhaltspflichtige sowie für die jungen Erwachsenen, die gemäss § 28 Abs. 3 des
+Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, das Beitragsgesuch. Die indizierende Stelle muss dazu unterschriftlich bevollmächtigt sein. *
 2
 Das Gesuch ist dem Amt zusammen mit der Berechnung der Kostenbeteiligung inklusive der relevanten Nachweise zu Einkommen und Vermögen vor
 dem Beginn des Aufenthaltes in der Pflegefamilie einzureichen. Bei Kriseninterventionen kann das Gesuch unmittelbar nach dem Beginn eingereicht werden.
 § 21
 Ausrichtung
 1
-Der Beitrag wird monatlich an die Pflegeeltern oder, bei Anstellung der Pfle geeltern bei einem Dienstleistungsanbieter im Bereich der Familienpflege, an
+Der Beitrag wird monatlich an die Pflegeeltern oder, bei Anstellung der Pflegeeltern bei einem Dienstleistungsanbieter im Bereich der Familienpflege, an
 diesen ausgerichtet. *
-
-1) GS 38.0081, SGS 153.18
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-9
-
-850.15
-
 § 22
 Administration und Auszahlung der Beiträge
 1
@@ -434,10 +496,33 @@ bei sozialversicherungsrechtlich als unselbständige Erwerbstätigkeit qualifizi
 b.
 bei sozialversicherungsrechtlich als selbständige Erwerbstätigkeit qualifizierten Pflegeverhältnissen sowie bei anerkannten Pflegefamilien, die bei
 einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung angestellt sind, durch das Amt.
+3.2a An ambulante erzieherische Hilfen *
+§ 22a * Beiträge (§ 28 Abs. 1 Bst. c, § 28 Abs. 2 SHG)
+1
+Der Kanton gewährt Beiträge an die Kosten für die ambulanten erzieherischen Hilfen für Kinder und Jugendliche mit zivilrechtlichem Wohnsitz im
+Kanton, sofern die ambulanten erzieherischen Hilfen fachlich indiziert oder kindesschutzrechtlich angeordnet sind und sie von anerkannten Anbietenden ambulanter erzieherischer Hilfen erbracht werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+11
+
+850.15
+
+§ 22b * Gesuch
+1
+Die indizierende Stelle oder die Kindesschutzbehörde stellt für die Unterhaltspflichtigen, für die Minderjährigen mit eigenem Einkommen und ohne Unterhaltspflichtige sowie für die jungen Erwachsenen, die gemäss § 28 Abs. 3 des
+Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, das Beitragsgesuch. Die indizierende Stelle muss dazu schriftlich bevollmächtigt sein.
+2
+Das Gesuch ist dem Amt vor dem Beginn der ambulanten erzieherischen Hilfe einzureichen.
+§ 22c * Ausrichtung
+1
+Der Beitrag wird an die Anbietenden ambulanter erzieherischer Hilfen ausgerichtet.
 
 3.3 Gemeinsame Bestimmungen
 § 23
-Beiträge für junge Erwachsene (§ 28 Absatz 3 SHG)
+Beiträge für junge Erwachsene (§ 28 Abs. 3 SHG)
 1
 Als wichtige Gründe für die Beitragsgewährung über den Zeitpunkt der Volljährigkeit hinaus gelten insbesondere:
 a.
@@ -448,40 +533,45 @@ der bevorstehende Abschluss einer beruflichen Ausbildung.
 Beitragsverfügung
 1
 Das Amt prüft die Gesuche gemäss §§ 15 und 20, bei Gesuchen durch die indizierende Stelle zudem die fachliche Indikation, und verfügt die Beiträge.
+1bis
+Das Amt prüft Gesuche gemäss § 22b, bei Gesuchen durch die indizierende
+Stelle zudem stichprobenartig die fachliche Indikation, und verfügt die Beiträge. *
 2
 Es stützt sich inhaltlich auf die Indikation oder die kindesschutzrechtliche Anordnung ab.
 3
 Beiträge können grundsätzlich erst ab dem Zeitpunkt der Beitragsverfügung
-geltend gemacht werden. Ausgenommen sind Kriseninterventionen.
+geltend gemacht werden. Ausgenommen sind Beiträge für Kriseninterventionen im stationären Bereich. *
 § 25
 Indizierende Stellen (§ 28 Abs. 2 SHG)
 1
 Zur Indikation ermächtigte Stellen sind:
 a.
 die Sozialdienste der Gemeinden;
-abis. * die Kindesschutzbehörden;
+bis *
+a . die Kindesschutzbehörden;
 b.
 die Beratungsstelle der Stiftung Mosaik;
 c.
 die Sozialberatung der Birmann-Stiftung;
-d.
-die Kinder- und Jugendpsychiatrie im Falle einer kinder- und jugendpsychiatrischen Indikation;
-e. * …
-f.
-das Amt für tageweise Aufenthalte behinderter Kinder und Jugendlichen
-zur Entlastung der Erziehungsberechtigten, auf Antrag derselben.
-2
-Gemeinden und Kindesschutzbehörden können an Stelle eines Sozialdienstes geeignete Personen mit der fachlichen Indikationsstellung und Fallbegleitung beauftragen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
 
-10
+12
 
 850.15
 
-3
+d.
 
+die Kinder- und Jugendpsychiatrie im Falle einer kinder- und jugendpsychiatrischen Indikation;
+e. * …
+f. * das Amt:
+1. * für tageweise Aufenthalte behinderter Kinder und Jugendlicher zur
+Entlastung der Erziehungsberechtigten, auf Antrag derselben;
+2. * in begründeten Ausnahmefällen.
+2
+Gemeinden und Kindesschutzbehörden können an Stelle eines Sozialdienstes geeignete Personen mit der fachlichen Indikationsstellung und Fallbegleitung beauftragen. *
+3
 Geeignet ist eine Person, wenn sie über einen Hochschulabschluss in Sozialer Arbeit oder eine vergleichbare Qualifikation sowie über eine mehrjährige
 Berufserfahrung in der Kinder- und Jugendhilfe verfügt. *
 § 26
@@ -506,48 +596,57 @@ Kindesschutzrechtliche Anordnungen (§ 28 Abs. 2 SHG)
 1
 Kindesschutzrechtliche Anordnungen im Sinne dieser Verordnung sind:
 a.
-die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB1) gegenüber Minderjährigen angeordneten Unterbringungen,
+die durch die Kindesschutzbehörde gestützt auf Art. 310 ZGB9) gegenüber Minderjährigen angeordneten Unterbringungen,
 b.
-die durch die Kindesschutzbehörde gestützt auf Artikel 327c Absatz 3/Artikel 428 Absatz 1 ZGB oder durch den Vormund gestützt auf Artikel 327c Absatz 1 ZGB gegenüber Kindern unter Vormundschaft angeordneten Unterbringungen,
-c.
-die durch das Gericht gestützt auf Artikel 315a Absatz 1 ZGB gegenüber
-Minderjährigen angeordneten Unterbringungen.
-§ 27a *
-
-Indikationsstellung und kindesschutzrechtliche Anordnung im
-Zusammenhang mit schulischen Massnahmen
-1
-Sind zusätzlich zur Fremdunterbringung von Kindern und Jugendlichen möglicherweise schulische Massnahmen indiziert, sind vor dem Entscheid über die
-Unterbringung angemessene, insbesondere auch integrative schulische Massnahmen unter Beiziehung der zuständigen Fachstelle zu prüfen.
-§ 27b * Begleitung von Fremdunterbringungen
-1
-Die anordnende oder indizierende Stelle begleitet die Fremdunterbringung bis
-zu deren Beendigung.
-2
-Sie kann eine geeignete Person mit der Begleitung der Fremdunterbringung
-beauftragen.
-3
-Geeignet ist eine Person, wenn sie die Voraussetzungen gemäss § 25 Abs. 3
-erfüllt.
-1) SR 210
+die
+durch
+die
+Kindesschutzbehörde
+gestützt
+auf
+Art. 327c Abs. 3/ Art. 428 Abs. 1 ZGB oder durch den Vormund gestützt
+auf Art. 327c Abs. 1 ZGB gegenüber Kindern unter Vormundschaft angeordneten Unterbringungen,
+c. * die durch das Gericht gestützt auf Art. 315a Abs. 1 ZGB gegenüber Minderjährigen angeordneten Unterbringungen,
+d. * die durch die Kindesschutzbehörde gestützt auf Art. 307 ZGB gegenüber
+Minderjährigen angeordneten ambulanten erzieherischen Hilfen,
+e. * die durch das Gericht gestützt auf Art. 315a Abs. 1 ZGB gegenüber Minderjährigen angeordneten ambulanten erzieherischen Hilfen.
+9) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
 
-11
+13
 
 850.15
 
+§ 27a *
+
+Indikationsstellung und kindesschutzrechtliche Anordnung im
+Zusammenhang mit schulischen Massnahmen
+1
+Sind zusätzlich zur Unterbringung von Kindern und Jugendlichen möglicherweise schulische Massnahmen indiziert, sind vor dem Entscheid über die Unterbringung angemessene, insbesondere auch integrative schulische Massnahmen unter Beiziehung der zuständigen Fachstelle zu prüfen. *
+§ 27b *
+
+Begleitung von Unterbringungen und ambulanten erzieherischen Hilfen *
+1
+Die anordnende oder indizierende Stelle begleitet die Unterbringung bzw. die
+ambulante erzieherische Hilfe bis zu deren Beendigung. *
+2
+Sie kann eine geeignete Person mit der Begleitung beauftragen. *
+3
+Geeignet ist eine Person, wenn sie die Voraussetzungen gemäss § 25 Abs. 3
+erfüllt.
+
 4 Kostenbeteiligung
 
-4.1 Allgemeine Bestimmungen
+4.1 Kostenbeteiligung bei Unterbringungen *
 § 28
 Grundsätze (§ 28a SHG) *
 1
 Die Unterhaltspflichtigen, die Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie die jungen Erwachsenen,
-die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, haben sich nach Massgabe ihrer finanziellen Leistungskraft an
-den Beiträgen gemäss den §§ 14 und 17 zu beteiligen.
+die gemäss § 28 Abs. 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, haben sich nach Massgabe ihrer finanziellen Leistungskraft an den
+Beiträgen gemäss den §§ 14 und 17 zu beteiligen.
 1bis
 Bei Unterhaltspflichtigen mit Beistand einer gesetzlich verpflichteten Person
 und bei Unterhaltspflichtigen in gefestigter Lebensgemeinschaft wird die finanzielle Leistungskraft der gesetzlich verpflichteten Person oder der Partnerin
@@ -558,11 +657,22 @@ von der Anzahl untergebrachter Kinder oder Jugendlicher einer unterhaltspflichti
 3
 Die gesamte Kostenbeteiligung darf den Kantonsbeitrag nicht übersteigen.
 4
-Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Absatz 1 Buchstabe a oder b der kantonalen Asylverordnung vom 16. Oktober
-20071) an der Deckung der Kosten der stationären Unterbringung.
+Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss
+§ 18 Abs. 1 Bst. a oder b der kantonalen Asylverordnung vom 16. Oktober 200710) an der Deckung der Kosten der stationären Unterbringung.
+10) SGS 850.19
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+14
+
+850.15
+
+Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Abs. 3 des Sozialhilfegesetzes weiterhin Ansprüche auf Beiträge haben, die Kostenbeteiligung
+angemessen reduzieren. *
 5
-Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 des
-Sozialhilfegesetzes weiterhin Ansprüche auf Beiträge haben, die Kostenbeteiligung angemessen reduzieren. *
+
 § 29
 Kostenbeteiligung nach Monaten
 1
@@ -570,21 +680,15 @@ Die Kostenbeteiligung wird nach Kalendermonaten erhoben. Vorbehalten
 bleiben §§ 30 und 36.
 2
 Sie entfällt für den betreffenden Kalendermonat, wenn sich ein Kind oder eine
-Jugendliche bzw. ein Jugendlicher regulär weniger als 10 Tage eines Kalendermonats im Wohnheim oder in der Pflegefamilie aufhält.
+jugendliche Person regulär weniger als 10 Tage eines Kalendermonats im
+Wohnheim oder in der Pflegefamilie aufhält. *
 3
-Ist ein Kind oder eine Jugendliche bzw. ein Jugendlicher zur Wochenpflege
-oder im gleichen Umfang im Heim untergebracht, reduziert sich die Kostenbeteiligung um 20%.
-
-1) GS 36.0303, SGS 850.19
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-12
-
-850.15
-
+Ist ein Kind oder eine jugendliche Person zur Wochenpflege oder im gleichen
+Umfang im Heim untergebracht, reduziert sich die Kostenbeteiligung um 20
+%. *
+4
+Ist ein Kind oder eine jugendliche Person teilstationär bis max. 50 % der möglichen Aufenthaltstage eines Kalendermonats untergebracht, reduziert sich die
+Kostenbeteiligung um 50 %. *
 § 30
 Kostenbeteiligung nach Tagen
 1
@@ -592,18 +696,80 @@ Bei Aufenthalt in einer Pflegefamilie für Kriseninterventionen sowie bei regelm
 Kostenbeteiligung nach Tagen erhoben.
 2
 Die beteiligungspflichtigen Tage beginnen am Eintrittstag und enden am Austrittstag.
+§ 30a * Massgebendes Jahreseinkommen
+1
+Das massgebende Jahreseinkommen besteht aus dem im vorangegangenen
+Kalenderjahr erzielten Gesamteinkommen:
+a.
+beider unterhaltspflichtiger Personen oder der unterhaltspflichtigen Person unter Beizug des anrechenbaren Gesamteinkommens des Beistands
+einer gesetzlich verpflichteten Person oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen
+bzw. Verwandtenunterstützung im Falle von § 32;
+b.
+der unterhaltspflichtigen Person sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung im Falle von § 33;
+c.
+der bzw. des jungen Erwachsenen, die oder der gemäss § 28 Abs. 3 des
+Sozialhilfegesetzes weiterhin Anspruch auf Beiträge hat, oder der bzw.
+des Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw.
+Verwandtenunterstützung im Falle von § 34.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+15
+
+850.15
+
+Das Gesamteinkommen besteht aus:
+a.
+dem Zwischentotal der steuerbaren Einkünfte gemäss Steuergesetzgebung, wobei aus nicht selbst bewohnten Liegenschaften das Nettoeinkommen angerechnet wird;
+b.
+10 % des steuerbaren Vermögens.
+3
+Das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften gemäss
+Abs. 2 Bst. a entspricht den steuerbaren Einkünften aus diesen Liegenschaften
+abzüglich dem Pauschalabzug für Liegenschaftsunterhaltskosten.
+4
+Das anrechenbare Gesamteinkommen der gesetzlich verpflichteten Person
+oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft beträgt 50 %.
+5
+Vom Gesamteinkommen werden abgezogen:
+a.
+für jede Minderjährige bzw. jeden Minderjährigen oder jede junge Erwachsene bzw. jeden jungen Erwachsenen, die oder der zu einem Steuerabzug berechtigt, CHF 5'000.–;
+b.
+die durch eine Kindesschutzbehörde genehmigten oder durch ein Gericht
+verfügten oder genehmigten Unterhaltsbeiträge;
+c.
+für jedes im gemeinsamen Haushalt lebende Kind die für eine Tagesbetreuung aufgebrachten jährlichen Kosten;
+d.
+die abzugsberechtigten Kosten für Krankheit, Unfall und behinderungsbedingten Kosten gemäss Staatssteuerverfügung.
+6
+Bei erheblicher Veränderung der Verhältnisse der Unterhaltspflichtigen, der
+Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Abs. 3 des
+Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, richtet sich das
+massgebende Jahreseinkommen nach den Einkommensverhältnissen ab dem
+1. vollen Monat der Veränderung.
+2
+
 § 31
 Verfügung
 1
 Die indizierende Stelle bzw. die Kindesschutzbehörde klären den Sachverhalt
 für die Verfügung der Kostenbeteiligung ab.
 2
-Das Amt prüft bei Unterbringungen den Sachverhalt, verfügt die Kostenbeteiligungen und zieht diese bei den Unterhaltspflichtigen sowie den jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, und gegebenenfalls bei den Minderjährigen mit
+Das Amt prüft bei Unterbringungen den Sachverhalt, verfügt die Kostenbeteiligungen und zieht diese bei den Unterhaltspflichtigen sowie den jungen Erwachsenen, die gemäss § 28 Abs. 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, und gegebenenfalls bei den Minderjährigen mit
 eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung ein.
 3
 Es kann bei Heimaufenthalt den Kosteneinzug dem Heim übertragen.
 
-4.2 Finanzielle Leistungskraft
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+16
+
+850.15
+
+4.2 … *
 § 32
 
 Kostenbeteiligung der Unterhaltspflichtigen in gemeinsamem
@@ -615,130 +781,123 @@ gemeinsamem Haushalt lebende gemeinsam Unterhaltspflichtige, Unterhaltspflichtig
 Jahreseinkommen: *
 a.
 über CHF 100'000
-13,5% desselben pro rata, jedoch höchstens CHF
+13,5 % desselben pro rata, jedoch höchstens CHF
 2'500 pro Monat;
 b.
 über CHF 95'000 bis CHF 100'000
-12,5% desselben pro rata;
+12,5 % desselben pro rata;
 c.
 über CHF 90'000 bis CHF 95'000
-11,5% desselben pro rata;
+11,5 % desselben pro rata;
 d.
 über CHF 85'000 bis CHF 90'000
-10,5% desselben pro rata;
+10,5 % desselben pro rata;
 e.
 über CHF 80'000 bis CHF 85'000
-9,5% desselben pro rata;
+9,5 % desselben pro rata;
 f.
 über CHF 75'000 bis CHF 80'000
-8,5% desselben pro rata;
+8,5 % desselben pro rata;
 g.
 über CHF 70'000 bis CHF 75'000
-7,5% desselben pro rata;
+7,5 % desselben pro rata;
 h.
 über CHF 65'000 bis CHF 70'000
-6,5% desselben pro rata;
+6,5 % desselben pro rata;
 i.
 über CHF 60'000 bis CHF 65'000
-5,5% desselben pro rata;
+5,5 % desselben pro rata;
 j.
 über CHF 55'000 bis CHF 60'000
-4,5% desselben pro rata;
+4,5 % desselben pro rata;
 k.
 bis CHF 55'000
 null.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-13
-
-850.15
-
 § 33
 Kostenbeteiligung der übrigen Unterhaltspflichtigen
 1
 Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für die
 übrigen Unterhaltspflichtigen mit einem massgebenden Jahreseinkommen:
 a.
-über CHF 95'000 15% desselben pro rata,jedoch höchstens CHF 2'500
+über CHF 95'000 15 % desselben pro rata,jedoch höchstens CHF 2'500
 pro Monat;
 b.
 über CHF 90'000 bis CHF 95'000
-14% desselben pro rata;
+14 % desselben pro rata;
 c.
 über CHF 85'000 bis CHF 90'000
-13% desselben pro rata;
+13 % desselben pro rata;
 d.
 über CHF 80'000 bis CHF 85'000
-12% desselben pro rata;
+12 % desselben pro rata;
 e.
 über CHF 75'000 bis CHF 80'000
-11% desselben pro rata;
+11 % desselben pro rata;
 f.
 über CHF 70'000 bis CHF 75'000
-10% desselben pro rata;
+10 % desselben pro rata;
 g.
 über CHF 65'000 bis CHF 70'000
-9% desselben pro rata;
+9 % desselben pro rata;
 h.
 über CHF 60'000 bis CHF 65'000
-8% desselben pro rata;
+8 % desselben pro rata;
 i.
 über CHF 55'000 bis CHF 60'000
-7% desselben pro rata;
+7 % desselben pro rata;
 j.
 über CHF 50'000 bis CHF 55'000
-6% desselben pro rata;
+6 % desselben pro rata;
 k.
 über CHF 45'000 bis CHF 50'000
-5% desselben pro rata;
+5 % desselben pro rata;
 l.
 über CHF 40'000 bis CHF 45'000
-4% desselben pro rata;
-m. bis CHF 40'000
+4 % desselben pro rata;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+17
+m.
+
+bis CHF 40'000
+
 null.
+
 § 34
 
 Kostenbeteiligung der Minderjährigen ohne Unterhaltspflichtige sowie der jungen Erwachsenen (§ 28a Abs. 1bis SHG)
 1
 Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für
-Minderjährige ohne Unterhaltspflichtige, die ein eigenes Einkommen erzielen
-bzw. Verwandtenunterstützung erhalten, sowie für junge Erwachsene, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge
-haben, mit einem massgebenden Jahreseinkommen
+Minderjährige, die ein eigenes Einkommen erzielen bzw. Verwandtenunterstützung erhalten und die keine Unterhaltspflichtigen haben, sowie für junge Er wachsene, die gemäss § 28 Abs. 3 des Sozialhilfegesetzes weiterhin Anspruch
+auf Beiträge haben, mit einem massgebenden Jahreseinkommen *
 a.
-über CHF 35'000 60% desselben pro rata, jedoch höchstens CHF 2'500
+über CHF 35'000 60 % desselben pro rata, jedoch höchstens CHF 2'500
 pro Monat;
 b.
 über CHF 30'000 bis CHF 35'000
-55% desselben pro rata;
+55 % desselben pro rata;
 c.
 über CHF 25'000 bis CHF 30'000
-45% desselben pro rata;
+45 % desselben pro rata;
 d.
 über CHF 20'000 bis CHF 25'000
-35% desselben pro rata;
+35 % desselben pro rata;
 e.
 über CHF 15'000 bis CHF 20'000
-25% desselben pro rata;
+25 % desselben pro rata;
 f.
 über CHF 10'000 bis CHF 15'000
-15% desselben pro rata;
+15 % desselben pro rata;
 g.
 über CHF 9'000 bis CHF 10'000
-5% desselben pro rata;
+5 % desselben pro rata;
 h.
 bis CHF 9'000
 null.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-14
-
-850.15
-
 § 35
 
 Kostenbeteiligung der Minderjährigen, deren Einkommen, Unterhaltsbeiträge bzw. Verwandtenunterstützung nicht den Unterhaltspflichtigen zukommen
@@ -753,524 +912,10 @@ Die Kostenbeteiligung beträgt für die oder den untergebrachten Minderjährigen
 3
 Die Kostenbeteiligung beträgt für die Unterhaltspflichtigen die Differenz zwischen der Kostenbeteiligung der oder des untergebrachten Minderjährigen und
 der berechneten Kostenbeteiligung gemäss § 32 oder § 33, sofern die errechnete Kostenbeteiligung gemäss § 32 oder § 33 höher ist als die Kostenbeteiligung gemäss § 34.
-§ 36
-Spezielle Kostenbeteiligung
+4.3 Kostenbeteiligung bei ambulanten erzieherischen Hilfen *
+§ 35a * Grundsätze (§ 28a SHG)
 1
-Bei tageweisen Aufenthalten behinderter Kinder und Jugendlicher zur Entlastung der Erziehungsberechtigten beträgt die Kostenbeteiligung CHF 25 pro
-Tag.
-2
-In Härtefällen ist die Kostenbeteiligung angemessen zu reduzieren.
-§ 37
-Massgebendes Jahreseinkommen
-1
-Das massgebende Jahreseinkommen besteht aus dem im vorangegangenen
-Kalenderjahr erzielten Gesamteinkommen:
-a. * beider unterhaltspflichtiger Personen oder der unterhaltspflichtigen Person unter Beizug des anrechenbaren Gesamteinkommens des Beistands
-einer gesetzlich verpflichteten Person oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen
-bzw. Verwandtenunterstützung im Falle von § 32;
-b.
-der unterhaltspflichtigen Person sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung im Falle von § 33;
-c.
-der bzw. des jungen Erwachsenen, die oder der gemäss § 28 Absatz 3
-des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge hat, oder der
-bzw. des Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen
-bzw. Verwandtenunterstützung im Falle von § 34.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-15
-
-850.15
-
-2
-
-Das Gesamteinkommen besteht aus:
-a. * dem Zwischentotal der steuerbaren Einkünfte gemäss Steuergesetzgebung, wobei aus nicht selbst bewohnten Liegenschaften das Nettoeinkommen angerechnet wird;
-b. * 10% des steuerbaren Vermögens.
-c. * …
-d. * …
-e. * …
-f. * …
-g. * …
-h. * …
-2bis
-Das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften gemäss
-Absatz 2 Buchstabe a entspricht den steuerbaren Einkünften aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftsunterhaltskosten. *
-2ter
-Das anrechenbare Gesamteinkommen der gesetzlich verpflichteten Person
-oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft beträgt 50%. *
-3
-Vom Gesamteinkommen werden abgezogen:
-a.
-für jede Minderjährige bzw. jeden Minderjährigen oder jede junge Erwachsene bzw. jeden jungen Erwachsenen, die oder der zu einem Steuerabzug berechtigt, CHF 5'000;
-b.
-die durch eine Kindesschutzbehörde genehmigten oder durch ein Gericht
-verfügten oder genehmigten Unterhaltsbeiträge;
-c.
-für jedes im gemeinsamen Haushalt lebende Kind die für eine Tagesbetreuung aufgebrachten jährlichen Kosten;
-d.
-die abzugsberechtigten Kosten für Krankheit, Unfall und behinderungsbedingten Kosten gemäss Staatssteuerverfügung.
-4
-Bei erheblicher Veränderung der Verhältnisse der Unterhaltspflichtigen, der
-Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3
-des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, richtet sich
-das massgebende Jahreseinkommen für den Rest des laufenden Kalenderjahres sowie für das folgende Kalenderjahr nach den Einkommensverhältnissen
-im 1. Kalendermonat nach Eintritt der Veränderung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-850.15
-
-16
-5 Übergangs- und Schlussbestimmungen
-
-§ 38
-Übergangsbestimmungen
-1
-Die Bestimmungen der §§ 28 - 37 gelten bei bestehenden Unterbringungen
-erst ab Erlass einer neuen Verfügung.
-2
-Bestehende Verfügungen behalten bis zum Ablauf ihrer Befristung grundsätzlich ihre Gültigkeit.
-3
-Führen die Bestimmungen der §§ 28 - 37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung
-vom 5. September 20061) über die Kinder- und Jugendhilfe, kann diese innert
-3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung
-für den Rest ihrer Dauer beantragen.
-§ 39
-Änderung bisherigen Rechts
-1
-Die Verordnung vom 15. Januar 20022) über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt
-geändert: ...3)
-2
-Die Verordnung vom 12. März 2013 4) über die Vergütung von Mandaten an
-unselbständig Erwerbende wird wie folgt geändert: ... 5)
-§ 40
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 5. September 2006 6) über die Kinder- und Jugendhilfe
-wird aufgehoben.
-§ 41
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2014 in Kraft.
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-GS 35.971, SGS 850.15
-GS 34.0399, SGS 261.31
-GS 38.330
-GS 38.0081, SGS 153.18
-GS 38.331
-GS 35.971, SGS 850.15
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-850.15
-
-17
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-03.12.2013
-
-01.01.2014
-
-Erlass
-
-Erstfassung
-
-GS 38.0318
-
-30.06.2015
-
-01.08.2015
-
-§ 27a
-
-eingefügt
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 28
-
-Titel geändert
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 28 Abs. 1bis
-
-eingefügt
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 28 Abs. 5
-
-eingefügt
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 32
-
-Titel geändert
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 32 Abs. 1
-
-geändert
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 1, lit. a.
-
-geändert
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2, lit. a.
-
-geändert
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2, lit. b.
-
-geändert
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2, lit. c.
-
-aufgehoben
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2, lit. d.
-
-aufgehoben
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2, lit. e.
-
-aufgehoben
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2, lit. f.
-
-aufgehoben
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2, lit. g.
-
-aufgehoben
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2, lit. h.
-
-aufgehoben
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2bis
-
-eingefügt
-
-GS 2015.043
-
-30.06.2015
-
-01.08.2015
-
-§ 37 Abs. 2ter
-
-eingefügt
-
-GS 2015.043
-
-20.12.2016
-
-01.01.2017
-
-§ 3 Abs. 2
-
-geändert
-
-GS 2016.084
-
-20.12.2016
-
-01.01.2017
-
-§ 8 Abs. 1
-
-geändert
-
-GS 2016.084
-
-20.12.2016
-
-01.01.2017
-
-§ 8 Abs. 2
-
-geändert
-
-GS 2016.084
-
-20.12.2016
-
-01.01.2017
-
-§ 17 Abs. 5
-
-geändert
-
-GS 2016.084
-
-20.12.2016
-
-01.01.2017
-
-§ 25 Abs. 1, lit. abis.
-
-eingefügt
-
-GS 2016.084
-
-20.12.2016
-
-01.01.2017
-
-§ 25 Abs. 2
-
-eingefügt
-
-GS 2016.084
-
-20.12.2016
-
-01.01.2017
-
-§ 25 Abs. 3
-
-eingefügt
-
-GS 2016.084
-
-20.12.2016
-
-01.01.2017
-
-§ 37 Abs. 2bis
-
-geändert
-
-GS 2016.084
-
-26.11.2019
-
-01.12.2019
-
-§ 1 Abs. 2, lit. c.
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 1 Abs. 2, lit. d.
-
-eingefügt
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 3 Abs. 2
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 3 Abs. 2bis
-
-eingefügt
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 8 Abs. 3
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 11 Abs. 1
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 11 Abs. 1, lit. a.
-
-eingefügt
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 11 Abs. 1, lit. b.
-
-eingefügt
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 13a
-
-eingefügt
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 14 Abs. 1
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 14 Abs. 4
-
-aufgehoben
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 14 Abs. 5
-
-eingefügt
-
-GS 2019.068
-
+Die Unterhaltspflichtigen haben sich an den Beiträgen gemäss § 22a zu beteiligen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
@@ -1278,494 +923,98 @@ GS 38.0318
 850.15
 
 18
-Beschluss
 
-Inkraft seit
+Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen die
+Kostenbeteiligung angemessen reduzieren oder sie davon befreien.
+3
+Nimmt eine Familie in einem Kalendermonat gleichzeitig eine stationäre Hilfe
+für ein Kind oder eine jugendliche Person und eine ambulante erzieherische
+Hilfe in Anspruch, dann richtet sich die Kostenbeteiligung nach §§ 32–35. Vorbehalten bleibt § 36.
+2
 
-Element
+§ 35b * Kostenbeteiligung nach Einsatztagen
+1
+Die Kostenbeteiligung für die Unterhaltspflichtigen beträgt CHF 25.– pro Einsatztag.
+2
+Als Einsatztag gilt jeder Tag, an welchem ambulante erzieherische Hilfe in
+der Familie geleistet wird.
+3
+Die Kostenbeteiligung beträgt maximal CHF 200.– pro Monat.
+4
+Von der Kostenbeteiligung befreit sind Unterhaltspflichtige, die Sozialhilfe
+oder Ergänzungsleistungen beziehen.
+§ 35c * Verfügung
+1
+Die indizierende Stelle bzw. die Kindesschutzbehörde klärt den Sachverhalt
+für die Verfügung der Kostenbeteiligung ab.
+2
+Das Amt verfügt die Kostenbeteiligungen und zieht diese bei den Unterhaltspflichtigen ein.
+3
+Es kann den Kosteneinzug der Anbieterin bzw. dem Anbieter der ambulanten
+erzieherischen Hilfe übertragen.
+4.4 Besondere Bestimmungen *
+§ 36
+Spezielle Kostenbeteiligung
+1
+Bei tageweisen Aufenthalten behinderter Kinder und Jugendlicher zur Entlastung der Erziehungsberechtigten beträgt die Kostenbeteiligung CHF 25.– pro
+Tag.
+2
+In Härtefällen ist die Kostenbeteiligung angemessen zu reduzieren.
+§ 37 *
 
-Wirkung
+…
 
-Publiziert mit
-
-26.11.2019
-
-01.12.2019
-
-§ 17 Abs. 4
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 17 Abs. 5
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 17 Abs. 7
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 18 Abs. 3
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 21 Abs. 1
-
-geändert
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 25 Abs. 1, lit. e.
-
-aufgehoben
-
-GS 2019.068
-
-26.11.2019
-
-01.12.2019
-
-§ 27b
-
-eingefügt
-
-GS 2019.068
-
-14.09.2021
-
-01.01.2020
-
-§ 14 Abs. 3bis
-
-eingefügt
-
-GS 2021.078
-
+5 Übergangs- und Schlussbestimmungen
+§ 38
+Übergangsbestimmungen
+1
+Die Bestimmungen der §§ 28–37 gelten bei bestehenden Unterbringungen
+erst ab Erlass einer neuen Verfügung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
 
-850.15
-
 19
 
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-03.12.2013
-
-01.01.2014
-
-Erstfassung
-
-GS 38.0318
-
-§ 1 Abs. 2, lit. c.
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 1 Abs. 2, lit. d.
-
-26.11.2019
-
-01.12.2019
-
-eingefügt
-
-GS 2019.068
-
-§ 3 Abs. 2
-
-20.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.084
-
-§ 3 Abs. 2
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 3 Abs. 2bis
-
-26.11.2019
-
-01.12.2019
-
-eingefügt
-
-GS 2019.068
-
-§ 8 Abs. 1
-
-20.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.084
-
-§ 8 Abs. 2
-
-20.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.084
-
-§ 8 Abs. 3
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 11 Abs. 1
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 11 Abs. 1, lit. a.
-
-26.11.2019
-
-01.12.2019
-
-eingefügt
-
-GS 2019.068
-
-§ 11 Abs. 1, lit. b.
-
-26.11.2019
-
-01.12.2019
-
-eingefügt
-
-GS 2019.068
-
-§ 13a
-
-26.11.2019
-
-01.12.2019
-
-eingefügt
-
-GS 2019.068
-
-§ 14 Abs. 1
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 14 Abs. 3bis
-
-14.09.2021
-
-01.01.2020
-
-eingefügt
-
-GS 2021.078
-
-§ 14 Abs. 4
-
-26.11.2019
-
-01.12.2019
-
-aufgehoben
-
-GS 2019.068
-
-§ 14 Abs. 5
-
-26.11.2019
-
-01.12.2019
-
-eingefügt
-
-GS 2019.068
-
-§ 17 Abs. 4
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 17 Abs. 5
-
-20.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.084
-
-§ 17 Abs. 5
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 17 Abs. 7
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 18 Abs. 3
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 21 Abs. 1
-
-26.11.2019
-
-01.12.2019
-
-geändert
-
-GS 2019.068
-
-§ 25 Abs. 1, lit. abis.
-
-20.12.2016
-
-01.01.2017
-
-eingefügt
-
-GS 2016.084
-
-§ 25 Abs. 1, lit. e.
-
-26.11.2019
-
-01.12.2019
-
-aufgehoben
-
-GS 2019.068
-
-§ 25 Abs. 2
-
-20.12.2016
-
-01.01.2017
-
-eingefügt
-
-GS 2016.084
-
-§ 25 Abs. 3
-
-20.12.2016
-
-01.01.2017
-
-eingefügt
-
-GS 2016.084
-
-§ 27a
-
-30.06.2015
-
-01.08.2015
-
-eingefügt
-
-GS 2015.043
-
-§ 27b
-
-26.11.2019
-
-01.12.2019
-
-eingefügt
-
-GS 2019.068
-
-§ 28
-
-30.06.2015
-
-01.08.2015
-
-Titel geändert
-
-GS 2015.043
-
-§ 28 Abs. 1bis
-
-30.06.2015
-
-01.08.2015
-
-eingefügt
-
-GS 2015.043
-
-§ 28 Abs. 5
-
-30.06.2015
-
-01.08.2015
-
-eingefügt
-
-GS 2015.043
-
-§ 32
-
-30.06.2015
-
-01.08.2015
-
-Titel geändert
-
-GS 2015.043
-
-§ 32 Abs. 1
-
-30.06.2015
-
-01.08.2015
-
-geändert
-
-GS 2015.043
-
-§ 37 Abs. 1, lit. a.
-
-30.06.2015
-
-01.08.2015
-
-geändert
-
-GS 2015.043
-
-§ 37 Abs. 2, lit. a.
-
-30.06.2015
-
-01.08.2015
-
-geändert
-
-GS 2015.043
-
-§ 37 Abs. 2, lit. b.
-
-30.06.2015
-
-01.08.2015
-
-geändert
-
-GS 2015.043
-
-§ 37 Abs. 2, lit. c.
-
-30.06.2015
-
-01.08.2015
-
-aufgehoben
-
-GS 2015.043
+850.15
+
+Bestehende Verfügungen behalten bis zum Ablauf ihrer Befristung grundsätzlich ihre Gültigkeit.
+3
+Führen die Bestimmungen der §§ 28–37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung
+vom 5. September 200611) über die Kinder- und Jugendhilfe, kann diese innert
+3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung
+für den Rest ihrer Dauer beantragen.
+2
+
+§ 38a * Übergangsbestimmung zur Änderung vom 14. September 2021
+1
+Zur Einführung der Bestimmungen der ambulanten erzieherischen Hilfen bzw.
+zur Erreichung einer Verlagerung von stationären zu ambulanten Hilfen oder
+zu Unterbringungen in Pflegefamilien kann das Amt Dritte beauftragen, für Mitarbeitende anordnender oder indizierender Stellen bis Ende 2024 Weiterbildungen anzubieten und Arbeitsmaterialien zu entwickeln.
+§ 39
+Änderung bisherigen Rechts
+1
+Die Verordnung vom 15. Januar 2002 12) über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt
+geändert: ...13)
+2
+Die Verordnung vom 12. März 2013 14) über die Vergütung von Mandaten an
+unselbständig Erwerbende wird wie folgt geändert: ... 15)
+§ 40
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 5. September 2006 16) über die Kinder- und Jugendhilfe
+wird aufgehoben.
+§ 41
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+
+11) SGS 850.15
+12) SGS 261.31
+13) GS 38.330
+14) SGS 153.18
+15) GS 38.331
+16) GS 35.971
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1774,15 +1023,1894 @@ GS 38.0318
 850.15
 
 20
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+03.12.2013
+
+01.01.2014
+
+Erlass
+
+Erstfassung
+
+GS 38.0318
+
+30.06.2015
+
+01.08.2015
+
+§ 27a
+
+eingefügt
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 28
+
+Titel geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 28 Abs. 1bis
+
+eingefügt
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 28 Abs. 5
+
+eingefügt
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 32
+
+Titel geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 1, lit. a.
+
+geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. a.
+
+geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. b.
+
+geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. d.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. e.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. f.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. g.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. h.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2bis
+
+eingefügt
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2ter
+
+eingefügt
+
+GS 2015.043
+
+20.12.2016
+
+01.01.2017
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2016.084
+
+20.12.2016
+
+01.01.2017
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2016.084
+
+20.12.2016
+
+01.01.2017
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2016.084
+
+20.12.2016
+
+01.01.2017
+
+§ 17 Abs. 5
+
+geändert
+
+GS 2016.084
+
+20.12.2016
+
+01.01.2017
+
+§ 25 Abs. 1, lit. abis.
+
+eingefügt
+
+GS 2016.084
+
+20.12.2016
+
+01.01.2017
+
+§ 25 Abs. 2
+
+eingefügt
+
+GS 2016.084
+
+20.12.2016
+
+01.01.2017
+
+§ 25 Abs. 3
+
+eingefügt
+
+GS 2016.084
+
+20.12.2016
+
+01.01.2017
+
+§ 37 Abs. 2bis
+
+geändert
+
+GS 2016.084
+
+26.11.2019
+
+01.12.2019
+
+§ 1 Abs. 2, lit. c.
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 1 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 3 Abs. 2bis
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 8 Abs. 3
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 11 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 11 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 13a
+
+eingefügt
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 14 Abs. 4
+
+aufgehoben
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 14 Abs. 5
+
+eingefügt
+
+GS 2019.068
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+21
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.11.2019
+
+01.12.2019
+
+§ 17 Abs. 4
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 17 Abs. 5
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 17 Abs. 7
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 18 Abs. 3
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 21 Abs. 1
+
+geändert
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 25 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2019.068
+
+26.11.2019
+
+01.12.2019
+
+§ 27b
+
+eingefügt
+
+GS 2019.068
+
+14.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 1 Abs. 2, lit. abis.
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 1 Abs. 2, lit. bbis.
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 12 Abs. 1, lit. d.
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 13a Abs. 1
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 13a Abs. 1bis
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 2a
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 13b
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 13c
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 13d
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 13e
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 13f
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 13g
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 3
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 3.1
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2020
+
+§ 14 Abs. 3bis
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 3.2
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 20 Abs. 1
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 3.2a
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 22a
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 22b
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 22c
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 24 Abs. 1bis
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 24 Abs. 3
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 25 Abs. 1, lit. f.
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 25 Abs. 1, lit. f., 1.
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 25 Abs. 1, lit. f., 2.
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 27 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 27 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 27 Abs. 1, lit. e.
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 27a Abs. 1
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 27b
+
+Titel geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 27b Abs. 1
+
+geändert
+
+GS 2021.078
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+22
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+14.09.2021
+
+01.01.2022
+
+§ 27b Abs. 2
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 4.1
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 29 Abs. 2
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 29 Abs. 3
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 29 Abs. 4
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 30a
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 4.2
+
+aufgehoben
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 34 Abs. 1
+
+geändert
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 4.3
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 35a
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 35b
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 35c
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+Titel 4.4
+
+eingefügt
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 37
+
+aufgehoben
+
+GS 2021.078
+
+14.09.2021
+
+01.01.2022
+
+§ 38a
+
+eingefügt
+
+GS 2021.078
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+23
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+Erlass
+
+03.12.2013
+
+01.01.2014
+
+Erstfassung
+
+GS 38.0318
+
+§ 1 Abs. 1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 1 Abs. 2, lit. abis.
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 1 Abs. 2, lit. bbis.
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 1 Abs. 2, lit. c.
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 1 Abs. 2, lit. d.
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 3 Abs. 2
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.084
+
+§ 3 Abs. 2
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 3 Abs. 2bis
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 8 Abs. 1
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.084
+
+§ 8 Abs. 2
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.084
+
+§ 8 Abs. 3
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 11 Abs. 1
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 11 Abs. 1, lit. a.
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 11 Abs. 1, lit. b.
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 12 Abs. 1, lit. d.
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 13a
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 13a Abs. 1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 13a Abs. 1bis
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+Titel 2a
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 13b
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 13c
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 13d
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 13e
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 13f
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 13g
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+Titel 3
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+Titel 3.1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 14 Abs. 1
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 14 Abs. 3bis
+
+14.09.2021
+
+01.01.2020
+
+eingefügt
+
+GS 2021.078
+
+§ 14 Abs. 4
+
+26.11.2019
+
+01.12.2019
+
+aufgehoben
+
+GS 2019.068
+
+§ 14 Abs. 5
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 15 Abs. 1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+Titel 3.2
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 17 Abs. 4
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 17 Abs. 5
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.084
+
+§ 17 Abs. 5
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 17 Abs. 7
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+24
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 18 Abs. 3
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+§ 20 Abs. 1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 21 Abs. 1
+
+26.11.2019
+
+01.12.2019
+
+geändert
+
+GS 2019.068
+
+Titel 3.2a
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 22a
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 22b
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 22c
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 24 Abs. 1bis
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 24 Abs. 3
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 25 Abs. 1, lit. abis.
+
+20.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.084
+
+§ 25 Abs. 1, lit. e.
+
+26.11.2019
+
+01.12.2019
+
+aufgehoben
+
+GS 2019.068
+
+§ 25 Abs. 1, lit. f.
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 25 Abs. 1, lit. f., 1.
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 25 Abs. 1, lit. f., 2.
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 25 Abs. 2
+
+20.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.084
+
+§ 25 Abs. 3
+
+20.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.084
+
+§ 27 Abs. 1, lit. c.
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 27 Abs. 1, lit. d.
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 27 Abs. 1, lit. e.
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 27a
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.043
+
+§ 27a Abs. 1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 27b
+
+26.11.2019
+
+01.12.2019
+
+eingefügt
+
+GS 2019.068
+
+§ 27b
+
+14.09.2021
+
+01.01.2022
+
+Titel geändert
+
+GS 2021.078
+
+§ 27b Abs. 1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 27b Abs. 2
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+Titel 4.1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 28
+
+30.06.2015
+
+01.08.2015
+
+Titel geändert
+
+GS 2015.043
+
+§ 28 Abs. 1bis
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.043
+
+§ 28 Abs. 5
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.043
+
+§ 29 Abs. 2
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 29 Abs. 3
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+§ 29 Abs. 4
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 30a
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+Titel 4.2
+
+14.09.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2021.078
+
+§ 32
+
+30.06.2015
+
+01.08.2015
+
+Titel geändert
+
+GS 2015.043
+
+§ 32 Abs. 1
+
+30.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.043
+
+§ 34 Abs. 1
+
+14.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.078
+
+Titel 4.3
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 35a
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 35b
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 35c
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+850.15
+
+25
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Titel 4.4
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
+
+§ 37
+
+14.09.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2021.078
+
+§ 37 Abs. 1, lit. a.
+
+30.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. a.
+
+30.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. b.
+
+30.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. c.
+
+30.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.043
 
 § 37 Abs. 2, lit. d.
 
@@ -1863,6 +2991,16 @@ GS 2016.084
 eingefügt
 
 GS 2015.043
+
+§ 38a
+
+14.09.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.078
 
 * Änderungstabellen am Schluss des Erlasses
 
