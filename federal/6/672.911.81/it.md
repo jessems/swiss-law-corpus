@@ -4,20 +4,20 @@ sr: "672.911.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/146"
 title: "Ordinanza del 14 novembre 2007 concernente la convenzione svizzero-sudafricana di doppia imposizione"
 lang: "it"
-version: "2009-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/146/20090127/it/xml/fedlex-data-admin-ch-eli-cc-2009-146-20090127-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/146/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-146-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
 672.911.81
 
-Ordinanza<br>concernente la convenzione svizzero-sudafricana<br>di doppia imposizione
+Ordinanza <br>concernente la convenzione svizzero-sudafricana di doppia imposizione
 
-del 14 novembre 2007 (Stato 27 gennaio 2009)
+del 14 novembre 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto il decreto federale del 22 giugno 1951[^1] concernente l’esecuzione delle<br>convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di<br>doppia imposizione;<br>in esecuzione della Convenzione dell’8 maggio 2007[^2] tra la Confederazione<br>Svizzera e il Governo della Repubblica del Sudafrica intesa a evitare la doppia imposizione in materia di imposte sul reddito,
+visto l’articolo 35 capoverso 1 della legge federale del 18 giugno 2021[^1] concernente l’esecuzione delle convenzioni internazionali in ambito fiscale;<br>in esecuzione della Convenzione dell’8 maggio 2007[^2] tra la Confederazione Svizzera e il Governo della Repubblica del Sudafrica intesa a evitare la doppia imposizione in materia di imposte sul reddito (Convenzione),[^3]
 
 ordina:
 
@@ -73,7 +73,7 @@ ordina:
 
 <sup>1</sup> Si può procedere alla perquisizione di locali soltanto se è probabile che in essi si trovino gli oggetti, i documenti e gli atti che sono in relazione con la richiesta di scambio di informazioni.
 
-<sup>2</sup> L’esecuzione della perquisizione è disciplinata nell’articolo 49 della legge federale del 22 marzo 1974[^3] sul diritto penale amministrativo.
+<sup>2</sup> L’esecuzione della perquisizione è disciplinata nell’articolo 49 della legge federale del 22 marzo 1974[^4] sul diritto penale amministrativo.
 
 ###### Art. 7 Sequestro di oggetti, documenti e atti
 
@@ -117,4 +117,5 @@ La presente ordinanza entra in vigore il 27 gennaio 2009.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.911.82
-[^3]: RS 313.0
+[^3]: Nuovo testo giusta il n. II 3 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 704).
+[^4]: RS 313.0
