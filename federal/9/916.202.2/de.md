@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/825"
 title: "Verordnung des BAFU vom 29. November 2017 über phytosanitäre Massnahmen für den Wald (VpM-BAFU)"
 short: "VpM-BAFU"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-825-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-825-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAFU <br>über phytosanitäre Massnahmen für den Wald
 
 (VpM-BAFU)
 
-vom 29. November 2017 (Stand am 1. Januar 2021)
+vom 29. November 2017 (Stand am 1. Januar 2022)
 
 Das Bundesamt für Umwelt (BAFU),
 
@@ -38,13 +38,13 @@ Die vorübergehend vom Einfuhrverbot ausgenommenen Waren, die Einfuhrbedingungen
 
 Die Waren, für deren Einfuhr aus Drittländern Voraussetzungen gelten, die als gleichwertig mit den spezifischen Voraussetzungen nach Anhang 7 der Verordnung des WBF und des UVEK vom 14. November 2019[^4] zur Pflanzengesundheitsverordnung (PGesV-WBF-UVEK) anerkannt werden, sind in Anhang 2*a* aufgeführt.
 
-###### Art. 3[^5] Massnahmen gegen neue Schadorganismen
+###### Art. 3[^5] Massnahmen gegen potenzielle Quarantäneorganismen
 
-Die Massnahmen gegen die Einschleppung und Ausbreitung von neuen, potenziell besonders gefährlichen Schadorganismen, die nicht in Anhang 1 PGesV-WBF-UVEK[^6] aufgeführt sind, sind in Anhang 3 aufgeführt.
+Die Massnahmen gegen die Einschleppung und Ausbreitung von potenziellen Quarantäneorganismen sind in Anhang 3 aufgeführt.
 
-###### Art. 4[^7] Besondere Massnahmen bei erhöhtem phytosanitärem Risiko
+###### Art. 4[^6] Besondere Massnahmen bei erhöhtem phytosanitärem Risiko
 
-Die besonderen Massnahmen, die bei erhöhtem phytosanitärem Risiko gegen die Einschleppung und Ausbreitung von bestimmten Schadorganismen nach Anhang 1 PGesV-WBF-UVEK[^8] ergriffen werden, sind in Anhang 4 aufgeführt.
+Die besonderen Massnahmen, die bei erhöhtem phytosanitärem Risiko gegen die Einschleppung und Ausbreitung von bestimmten Quarantäneorganismen nach Anhang 1 PGesV-WBF-UVEK[^7] ergriffen werden, sind in Anhang 4 aufgeführt.
 
 ###### Art. 5 Inkrafttreten
 
@@ -95,7 +95,7 @@ Wird in dieser Verordnung auf EU-Rechtsakte verwiesen, die ihrerseits auf andere
 | Richtlinie 92/90/EWG der Kommission vom 3. November 1992 über die Verpflichtungen der Erzeuger und Einführer von Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen sowie über die Einzelheiten ihrer Registrierung, ABl. L 344 vom 26.11.1992, S. 38. | Art. 76–82 PGesV |
 | Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine begrenzte Vereinheitlichung der bei der Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse oder anderer Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe, zur Festlegung des Verfahrens für ihre Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4 vom 8.1.1993, S. 22. | Art. 83–88 PGesV |
 | Richtlinie 2000/29/EG des Rates vom 8. Mai 2000 über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse, ABl. L 169 vom 10.7.2000, S. 1. | PGesV |
-| Art. 13 Abs. 1 | Art. 7 Abs. 2 und 3 PGesV-WBF-UVEK[^9] |
+| Art. 13 Abs. 1 | Art. 7 Abs. 2 und 3 PGesV-WBF-UVEK[^8] |
 | Art. 13*a* Abs. 1 | Art. 43 Abs. 1, 46 und 49 Abs. 1 und 4 PGesV |
 | Art. 13*c* Abs. 1 | Art. 43 Abs. 2 bis 4 und Art. 64 PGesV |
 | Richtlinie 2004/103/EG der Kommission vom 7. Oktober 2004 zur Regelung der Nämlichkeitskontrollen und Gesundheitsuntersuchungen von in Anhang V Teil B der Richtlinie 2000/29/EG des Rates genannten Pflanzen, Pflanzenerzeugnissen und anderen Gegenständen, die an einem anderen Ort als dem Ort des Eingangs in das Gebiet der Gemeinschaft oder an einem nahe gelegenen Ort durchgeführt werden können. ABl. L 313 vom 12.10.2004, S 16. | Art. 47 Abs. 2 PGesV |
@@ -117,37 +117,17 @@ Anhang 2
 
 # Vorübergehend vom Einfuhrverbot ausgenommene Waren, Einfuhrbedingungen und Dauer der Aufhebung des Einfuhrverbots
 
-## 1 Auf natürliche oder künstliche Weise kleinwüchsig gehaltene Pflanzen von Chamaecyparis Spach, Juniperus L. und Pinus L. mit Ursprung in der Republik Korea
-
-### 1.1 Vorübergehende Ausnahme vom Einfuhrverbot
-
-Die Einfuhr von Pflanzen von *Chamaecyparis*Spach, *Juniperus*L. und *Pinus*L., ausser Früchten und Samen, mit Ursprung in der Republik Korea, ist vorübergehend vom Einfuhrverbot ausgenommen, wenn die folgenden Voraussetzungen erfüllt sind:
-
-- a. Dem Importeur steht ein geeigneter Raum für die Quarantäne nach Ziffer 10 des Anhangs der Entscheidung 2002/499/EG[^10] zur Verfügung.
-- b. Der Lieferant ist auf dem von der Republik Korea jährlich aktualisierten Verzeichnis der für den Export nach Europa zugelassenen Baumschulen nach Ziffer 3 des Anhangs der Entscheidung 2002/499/EG aufgeführt.
-- c. Die Pflanzen erfüllen zusätzlich zu den Anforderungen nach Anhang 7 Ziffer 30 PGesV-WBF-UVEK[^11] die im Anhang der Entscheidung 2002/499/EG festgelegten Anforderungen.
-
-### 1.2 Anmeldung von Einfuhrsendungen
-
-Der voraussichtliche Zeitpunkt der Ankunft einer Einfuhrsendung mit Pflanzen nach Ziffer 1.1, deren Menge sowie der Ort der Ausschiffung der Sendung in der EU sind dem Eidgenössischen Pflanzenschutzdienst (EPSD) mindestens eine Woche im Voraus anzumelden.
-
-### 1.3 Dauer der Aufhebung des Einfuhrverbots
-
-Die Ausnahme vom Einfuhrverbot gilt während den in Artikel 4 der Entscheidung 2002/499/EG genannten Zeiträumen.
-
-### 1.4 Besondere Bestimmung
-
-Wo gemäss der Entscheidung 2002/499/EG die Zuständigkeit bei den Mitgliedstaaten liegt, ist in der Schweiz der EPSD zuständig.
+## 1 …
 
 ## 2 Auf natürliche oder künstliche Weise kleinwüchsig gehaltene Pflanzen von Chamaecyparis Spach, Juniperus L. und Pinus L. mit Ursprung in Japan
 
 ### 2.1 Vorübergehende Ausnahme vom Einfuhrverbot
 
-Die Einfuhr von Pflanzen nach Artikel 1 der Durchführungsverordnung (EU) 2020/1217[^12], mit Ursprung in Japan, ist vorübergehend vom Einfuhrverbot ausgenommen, wenn die folgenden Voraussetzungen erfüllt sind:
+Die Einfuhr von Pflanzen nach Artikel 1 der Durchführungsverordnung (EU) 2020/1217[^9], mit Ursprung in Japan, ist vorübergehend vom Einfuhrverbot ausgenommen, wenn die folgenden Voraussetzungen erfüllt sind:
 
 - a. Dem Importeur steht ein geeigneter Raum für die Quarantäne nach Ziffer 10 des Anhangs der Durchführungsverordnung (EU) 2020/1217 zur Verfügung.
 - b. Der Lieferant ist auf dem von Japan jährlich aktualisierten Verzeichnis der für den Export nach Europa zugelassenen Baumschulen nach Ziffer 3 des Anhangs der Durchführungsverordnung (EU) 2020/1217 aufgeführt.
-- c. Die Pflanzen erfüllen zusätzlich zu den Anforderungen nach Anhang 7 Ziffer 30 PGesV-WBF-UVEK die im Anhang der Durchführungsverordnung (EU) 2020/1217 festgelegten Anforderungen.
+- c. Die Pflanzen erfüllen zusätzlich zu den Anforderungen nach Anhang 7 Ziffer 30 PGesV-WBF-UVEK[^10] die im Anhang der Durchführungsverordnung (EU) 2020/1217 festgelegten Anforderungen.
 
 ### 2.2 Anmeldung von Einfuhrsendungen
 
@@ -171,12 +151,12 @@ Anhang 2a
 
 ### 1.1 Als gleichwertig anerkannte spezifische Voraussetzungen
 
-Für die Einfuhr von Eschenholz (Fraxinus L.) nach Anhang 7 Ziffer 87 PGesV-WBF-UVEK[^13], dessen Ursprung Kanada ist oder das dort verarbeitet wurde, werden die folgenden Voraussetzungen als gleichwertig mit den spezifischen Voraussetzungen nach Anhang 7 Ziffer 87 Buchstaben a und b PGesV-WBF-UVEK anerkannt:
+Für die Einfuhr von Eschenholz (Fraxinus L.) nach Anhang 7 Ziffer 87 PGesV-WBF-UVEK[^11], dessen Ursprung Kanada ist oder das dort verarbeitet wurde, werden die folgenden Voraussetzungen als gleichwertig mit den spezifischen Voraussetzungen nach Anhang 7 Ziffer 87 Buchstaben a und b PGesV-WBF-UVEK anerkannt:
 
 - a. Dem Holz muss ein in Kanada ausgestelltes Pflanzengesundheitszeugnis beiliegen, mit dem bescheinigt wird, dass das Holz nach der Inspektion frei von Quarantäneorganismen und von potenziellen Quarantäneorganismen ist.
 - b.
   Das Pflanzengesundheitszeugnis muss in der Rubrik «Zusätzliche Erklärung» folgende Angaben enthalten:
-  - 1. die Angabe «Im Einklang mit den von der Europäischen Union in der Durchführungsverordnung (EU) 2020/918[^14] der Kommission festgelegten Anforderungen»;
+  - 1. die Angabe «Im Einklang mit den von der Europäischen Union in der Durchführungsverordnung (EU) 2020/918[^12] der Kommission festgelegten Anforderungen»;
   - 2. die Nummer des Bündels für jedes einzelne Bündel, das ausgeführt wird;
   - 3. den Namen der zugelassenen Einrichtung in Kanada.
 - c. Das Holz erfüllt die im Anhang der Durchführungsverordnung (EU) 2020/<br> 918 festgelegten Anforderungen.
@@ -194,7 +174,7 @@ Für die Einfuhr von Eschenholz (*Fraxinus* L.) nach Anhang 7 Ziffer 87 PGesV-WB
 - a. Dem Holz muss ein in den Vereinigten Staaten von Amerika ausgestelltes Pflanzengesundheitszeugnis beiliegen, mit dem bescheinigt wird, dass das Holz nach der Inspektion frei von Quarantäneorganismen und von potenziellen Quarantäneorganismen ist.
 - b.
   Das Pflanzengesundheitszeugnis muss in der Rubrik «Zusätzliche Erklärung» folgende Angaben enthalten:
-  - 1. die Angabe «Im Einklang mit den von der Europäischen Union in der Durchführungsverordnung (EU) 2020/1002[^15] der Kommission festgelegten Anforderungen»;
+  - 1. die Angabe «Im Einklang mit den von der Europäischen Union in der Durchführungsverordnung (EU) 2020/1002[^13] der Kommission festgelegten Anforderungen»;
   - 2. die Nummer des Bündels für jedes einzelne Bündel, das ausgeführt wird;
   - 3. den Namen der zugelassenen Einrichtung in den Vereinigten Staaten von Amerika.
 - c. Das Holz erfüllt die im Anhang der Durchführungsverordnung (EU) 2020/<br> 1002 festgelegten Anforderungen.
@@ -207,13 +187,13 @@ Anhang 3
 
 (Art. 3)
 
-# Massnahmen gegen die Einschleppung und Ausbreitung von neuen, potenziell besonders gefährlichen Schadorganismen, die nicht in Anhang 1 PGesV-WBF-UVEK[^16] aufgeführt sind
+# Massnahmen gegen die Einschleppung und Ausbreitung von potenziellen Quarantäneorganismen
 
 ## 1 Phytophthora ramorum Werres, <br>De Cock & Man in ’t Veld sp. nov.
 
 ### 1.1 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von *Phytophthora ramorum* Werres, De Cock & Man in ’t Veld sp. nov. gelten die Artikel 1–7 der Entscheidung 2002/757/EG[^17] und die darin genannten Anhänge I und II.
+Zum Schutz gegen die Einschleppung und Ausbreitung von *Phytophthora ramorum* Werres, De Cock & Man in ’t Veld sp. nov. gelten die Artikel 1–7 der Entscheidung 2002/757/EG[^14] und die darin genannten Anhänge I und II.
 
 ### 1.2 Besondere Bestimmungen
 
@@ -221,7 +201,7 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von *Phytophthora ramorum* We
 - 1.2.2 Anstelle der Frist nach Artikel 6 Absatz 2 der Entscheidung 2002/757/EG gilt die vom Eidgenössischen Pflanzenschutzdienst (EPSD) festgelegte Frist. Dieser gibt die Frist den Kantonen in geeigneter Form bekannt.
 - 1.2.3 Wo gemäss den Artikeln 5, 6 Absätze 2 und 3, 6*a* und 7 der Entscheidung 2002/757/EG die Zuständigkeit bei den Mitgliedstaaten liegt, ist in der Schweiz der EPSD zuständig.
 
-## 2 ...
+## 2 …
 
 Anhang 4
 
@@ -233,12 +213,12 @@ Anhang 4
 
 ### 1.1 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von Schadorganismen nach Anhang 1 PGesV-WBF-UVEK[^18] gelten für die Einfuhr von Waren mit Holzverpackungsmaterial aus Drittländern bei erhöhtem phytosanitärem Risiko die Artikel 1–5 des Durchführungsbeschlusses (EU) 2018/1137[^19].
+Zum Schutz gegen die Einschleppung und Ausbreitung von Quarantäneorganismen nach Anhang 1 PGesV-WBF-UVEK[^15] gelten für die Einfuhr von Waren mit Holzverpackungsmaterial aus Drittländern bei erhöhtem phytosanitärem Risiko die Artikel 1–4 der Durchführungsverordnung (EU) 2021/127[^16].
 
 ### 1.2 Besondere Bestimmungen
 
-- 1.2.1 Wo gemäss dem Durchführungsbeschluss (EU) 2018/1137 von Holzverpackungsmaterial mit Ursprung in China die Rede ist, ist darunter in dieser Verordnung Holzverpackungsmaterial aus Drittländern gemäss Artikel 2 Buchstabe k PGesV zu verstehen.
-- 1.2.2 Wo gemäss dem Durchführungsbeschluss (EU) 2018/1137 die Zuständigkeit bei den Mitgliedstaaten liegt, ist in der Schweiz der Eidgenössische Pflanzenschutzdienst (EPSD) zuständig.
+- 1.2.1 Wo gemäss der Durchführungsverordnung (EU) 2021/127 von Holzverpackungsmaterial mit Ursprung in Belarus, China, und Indien die Rede ist, ist darunter in dieser Verordnung Holzverpackungsmaterial aus Drittländern gemäss Artikel 2 Buchstabe k PGesV zu verstehen.
+- 1.2.2 Wo gemäss der Durchführungsverordnung (EU) 2021/127 die Zuständigkeit bei den zuständigen Behörden liegt, ist in der Schweiz der Eidgenössische Pflanzenschutzdienst (EPSD) zuständig.
 - 1.2.3 Waren gemäss Ziffer 1.2.8, die mit Holzverpackungsmaterial eingeführt werden, müssen zwei Arbeitstage vor der Einfuhr dem EPSD angemeldet werden. Sie sind so lange für den Verkauf und die Verteilung gesperrt, bis die Kontrolle des EPSD ergeben hat, dass das Holzverpackungsmaterial befallsfrei ist und die Anforderungen nach Anhang 7 Ziffern 9–14 PGesV-WBF-UVEK erfüllt sind.
 - 1.2.4 Verpackungseinheiten sind mit dem Originalsiegel versehen zwischenzulagern.
 - 1.2.5 Die Waren mit Holzverpackungsmaterial sind so zwischenzulagern, dass die Kontrolleure des EPSD ungehinderten Zugang zur Verpackungseinheit und deren Inhalt haben.
@@ -247,7 +227,7 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von Schadorganismen nach Anha
   - a. wenn der Importeur die Einfuhr der Ware mindestens zwei Arbeitstage vorher angemeldet hat: unmittelbar nach Eintreffen der Ware am Kontrollort;
   - b. in den übrigen Fällen: innerhalb von zwei Arbeitstagen nach Eintreffen der Ware am Kontrollort.
 - 1.2.7 Der EPSD gibt das Lieferungslos schriftlich für die Verteilung oder den Verkauf frei, wenn die Kontrolle keine Beanstandung ergeben hat.
-- 1.2.8 Anstelle von Anhang I des Durchführungsbeschlusses (EU) 2018/1137 gilt die folgende Tabelle:
+- 1.2.8 Anstelle des Anhangs der Durchführungsverordnung (EU) 2021/127 gilt die folgende Tabelle:
 
 | HS-Code/Zolltarifnummer | Warenbezeichnung |
 |---|---|
@@ -257,7 +237,7 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von Schadorganismen nach Anha
 | 2515 | Marmor, Travertin, Ecaussine und andere Werk- oder Hausteine aus Kalkstein mit einem augenscheinlichen Schüttgewicht von 2,5 oder mehr und Alabaster, auch grob behauen oder durch Sägen oder auf andere Weise lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten |
 | 2516 | Granit, Porphyr, Basalt, Sandstein und andere Werk- oder Hausteine, auch grob behauen oder durch Sägen oder auf andere Weise lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten |
 | 2517 | Steine, Kies, zerkleinerte Steine, der gewöhnlich zum Betonieren oder zur Beschotterung im Strassen- oder Bahnbau oder zu anderen Beschotterungen verwendeten Art, Kiesel und Feuerstein (Flint), auch wärmebehandelt; Makadam aus Schlacke oder ähnlichen Industrieabfällen, auch im ersten Teil dieser Nummer erfasste Stoffe enthaltend; Teermakadam; Körner, Splitt und Pulver von Steinen der Nrn. 2515 oder 2516, auch wärmebehandelt |
-| 2518 | Dolomit, auch gesintert oder gebrannt, einschliesslich Dolomit, grob behauen oder durch Sägen oder auf andere Weise lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten; Dolomitstampfmasse |
+| 2518 | Dolomit, auch gesintert oder gebrannt, einschliesslich Dolomit, grob behauen oder durch Sägen oder auf andere Weise lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten |
 | 2521 | Kalksteine, wie sie üblicherweise als Hochofenzuschläge oder zum Herstellen von Kalk oder Zement verwendet werden |
 | 2526 | Natürlicher Speckstein, auch grob behauen oder durch Sägen oder auf andere Weise lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten; Talk |
 |  | Holz, Holzkohle und Holzwaren |
@@ -265,12 +245,8 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von Schadorganismen nach Anha
 | 4415 | Kisten, Kistchen, Verschläge, Trommeln und ähnliche Verpackungsmittel, aus Holz; Kabeltrommeln (Haspel) aus Holz; Paletten, Boxpaletten und andere Ladeplatten, aus Holz; Palettenrahmen aus Holz |
 | 4418 | Bauschreiner- und Zimmermannsarbeiten, einschliesslich Verbundplatten mit Hohlraum-Mittellage, zusammengesetzte Fussbodenplatten und Schindeln, aus Holz |
 | 4421 | Andere Waren aus Holz |
-|  | Kork und Korkwaren |
-| 4504 | Presskork (mit oder ohne Bindemittel hergestellt) und Waren aus Presskork |
 |  | Papiere und Pappen; Waren aus Papierhalbstoff, Papier oder Pappe |
 | 4823 | Andere Papiere, Pappen, Zellstoffwatte und Vliese aus Zellstofffasern, auf Format zugeschnitten; andere Waren aus Papierhalbstoff, Papier, Pappe, Zellstoffwatte oder Vliesen aus Zellstofffasern |
-|  | Kopfbedeckungen und Teile davon |
-| 6501 | Hutstumpen, weder geformt noch mit Randbearbeitung, Hutplatten, Manchons (Zylinder) auch aufgeschnitten, aus Filz, zum Herstellen von Hüten |
 |  | Waren aus Steinen, Gips, Zement, Asbest, Glimmer oder ähnlichen Stoffen |
 | 6801 | Pflastersteine, Bordsteine und Pflasterplatten, aus Naturstein (ausgenommen Schiefer) |
 | 6802 | Bearbeitete Werk- oder Hausteine (andere als Schiefer) und Waren daraus, ausgenommen solche der Nr. 6801; Würfel, Steinchen und ähnliche Waren für Mosaike, aus Naturstein (einschliesslich Schiefer), auch auf Unterlage; Körner, Splitter und Pulver von Naturstein (einschliesslich Schiefer), künstlich gefärbt |
@@ -296,47 +272,27 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von Schadorganismen nach Anha
 | 7007 | Sicherheitsglas, aus gehärtetem Glas oder mehrschichtigem Glas (Verbundglas) |
 | 7008 | Isolierverglasungen, mehrschichtig |
 | 7009 | Spiegel aus Glas, auch gerahmt, einschliesslich Rückspiegel |
-|  | Echte Perlen oder Zuchtperlen, Edelsteine, Schmucksteine oder dergleichen, Edelmetalle, Edelmetallplattierungen und Waren daraus; Phantasieschmuck; Münzen |
-| 7108 | Gold (einschliesslich platiniertes Gold), in Rohform oder in Form von Halbzeug oder Pulver |
-| 7110 | Platin, in Rohform oder in Form von Halbzeug oder Pulver |
 |  | Eisen und Stahl |
 | 7210 | Flachgewalzte Erzeugnisse aus Eisen oder nicht legiertem Stahl, mit einer Breite von 600 mm oder mehr, plattiert oder überzogen |
-|  | Waren aus Gusseisen, Eisen oder Stahl |
-| 7303 | Rohre und Hohlprofile, aus Gusseisen |
-| 7304 | Rohre und Hohlprofile, nahtlos, aus Eisen oder Stahl |
-| 7305 | Andere Rohre (z.B. geschweisst oder genietet), mit kreisförmigem Querschnitt, mit einem äusseren Durchmesser von mehr als 406,4 mm, aus Eisen oder Stahl |
-| 7306 | Andere Rohre und Hohlprofile (z.B. geschweisst, genietet, gefalzt oder mit einfach aneinandergefügten Rändern), aus Eisen oder Stahl |
-| 7307 | Zubehör zu Rohren (z.B. Verbindungsstücke, Kniestücke, Muffen), aus Gusseisen, Eisen oder Stahl |
-| 7313 | Stacheldraht aus Eisen oder Stahl; verwundene Drähte oder Bänder, auch mit Stacheln, aus Eisen oder Stahl, der für Zäune oder Einfriedungen verwendeten Art |
-| 7317 | Stifte, Nägel, Reissnägel, zugespitzte Krampen, gewellte oder abgeschrägte Klammern und ähnliche Waren, aus Gusseisen, Eisen oder Stahl, auch mit Kopf aus anderen Stoffen, ausgenommen solche mit Kopf aus Kupfer |
-| 7318 | Schrauben, Bolzen, Muttern, Schwellenschrauben, Hakenschrauben, Nieten, Splinte, Keile, Unterlegscheiben (einschliesslich Federringscheiben) und ähnliche Waren, aus Gusseisen, Eisen oder Stahl |
 |  | Kupfer und Waren daraus |
 | 7411 | Rohre aus Kupfer |
 | 7412 | Zubehör zu Rohren (z.B. Verbindungsstücke, Kniestücke, Muffen), aus Kupfer |
 | 7415 | Stifte, Nägel, Reissnägel, zugespitzte Krampen und ähnliche Waren, aus Kupfer oder mit Schaft aus Eisen oder Stahl und Kopf aus Kupfer; Schrauben, Bolzen, Muttern, Hakenschrauben, Nieten, Splinte, Stifte, Keile, Unterlegscheiben (einschliesslich Federringscheiben) und ähnliche Waren, aus Kupfer |
 |  | Aluminium und Waren daraus |
+| 7606 | Bleche und Bänder, aus Aluminium, mit einer Dicke von mehr als 0,2 mm |
 | 7608 | Rohre aus Aluminium |
 | 7609 | Zubehör zu Rohren (z.B. Verbindungsstücke, Kniestücke, Muffen), aus Aluminium |
-|  | Andere unedle Metalle; Cermets; Waren aus diesen Stoffen |
-| 8101 | Wolfram und Waren daraus, einschliesslich Abfälle und Schrott |
-| 8102 | Molybdän und Waren daraus, einschliesslich Abfälle und Schrott |
-|  | Werkzeuge, Messerschmiedewaren, Essbestecke, aus unedlen Metallen; Teile von diesen Waren, aus unedlen Metallen |
-| 8205 | Handwerkzeuge (einschliesslich Glasschneidediamanten) anderweit weder genannt noch inbegriffen; Lötlampen und dergleichen; Schraubstöcke, Schraubzwingen und dergleichen, andere als solche, die Zubehör oder Teile von Werkzeugmaschinen oder Wasserstrahlschneidemaschinen darstellen; Ambosse; tragbare Feldschmieden; Schleifapparate für Hand- oder Fussbetrieb |
 |  | Kernreaktoren, Kessel, Maschinen, Apparate und mechanische Geräte; Teile dieser Maschinen oder Apparate |
 | 8407 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) |
 | 8424 | Mechanische Apparate (auch handbetrieben) zum Verteilen, Verspritzen oder Zerstäuben von Flüssigkeiten oder Pulver; Feuerlöscher, auch mit Füllung; Spritzpistolen und ähnliche Apparate; Sandstrahlmaschinen, Dampfstrahlapparate und dergleichen |
 | 8465 | Werkzeugmaschinen (einschliesslich Maschinen zum Nageln, Heften, Verleimen oder anderweitigem Zusammenfügen) zum Bearbeiten von Holz, Kork, Bein, Hartkautschuk, harten Kunststoffen oder ähnlichen harten Stoffen |
 | 8467 | Von Hand zu führende, pneumatisch, hydraulisch oder mit eingebautem Motor (elektrisch oder nichtelektrisch) betriebene Werkzeuge |
-|  | Elektrische Maschinen und Apparate und andere elektrotechnische Waren sowie Teile davon; Tonaufnahme- oder Tonwiedergabegeräte, Fernsehbild- und Fernsehtonaufzeichnungs- oder -wiedergabegeräte sowie Teile und Zubehör für diese Geräte |
-| 8544 | Isolierte (auch lackisolierte oder elektrolytisch oxidierte) Drähte, Kabel (einschliesslich Koaxialkabel) und andere isolierte Leiter für die Elektrotechnik, auch mit Anschlussstücken; Kabel aus optischen, einzeln umhüllten Fasern, auch elektrische Leiter enthaltend oder mit Anschlussstücken versehen: |
-|  | Automobile, Traktoren, Motorräder, Fahrräder und andere Landfahrzeuge; Teile und Zubehör dazu |
-| 8708 | Teile und Zubehör für Motorfahrzeuge der Nrn. 8701 bis 8705 |
 
 ## 2 Anoplophora chinensis (Forster)
 
 ### 2.1 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora chinensis* (Forster) gelten bei erhöhtem phytosanitärem Risiko die Artikel 1–8 des Durchführungsbeschlusses 2012/138/EU[^20] und die darin genannten Anhänge I und II sowie der darin genannte Internationale Standard für Pflanzenschutzmassnahmen Nr. 5 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM Nr. 5)[^21].
+Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora chinensis* (Forster) gelten bei erhöhtem phytosanitärem Risiko die Artikel 1–8 des Durchführungsbeschlusses 2012/138/EU[^17] und die darin genannten Anhänge I und II sowie der darin genannte Internationale Standard für Pflanzenschutzmassnahmen Nr. 5 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM Nr. 5)[^18].
 
 ### 2.2 Besondere Bestimmungen
 
@@ -348,7 +304,7 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora chinensis* (
 
 ### 3.1 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von *Bursaphelenchus xylophilus* (Steiner et Burher) gelten bei erhöhtem phytosanitärem Risiko die Artikel <br>1–17 des Durchführungsbeschlusses 2012/535/EU[^22] und die darin genannten Anhänge I bis III.
+Zum Schutz gegen die Einschleppung und Ausbreitung von *Bursaphelenchus xylophilus* (Steiner et Burher) gelten bei erhöhtem phytosanitärem Risiko die Artikel <br>1–17 des Durchführungsbeschlusses 2012/535/EU[^19] und die darin genannten Anhänge I bis III.
 
 ### 3.2 Besondere Bestimmungen
 
@@ -360,7 +316,7 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von *Bursaphelenchus xylophil
 
 ### 4.1 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora glabripennis* (Motschulsky) gelten bei erhöhtem phytosanitärem Risiko die Artikel 1–9 des Durchführungsbeschlusses (EU) 2015/893[^23] und die darin genannten Anhänge I bis III.
+Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora glabripennis* (Motschulsky) gelten bei erhöhtem phytosanitärem Risiko die Artikel 1–9 des Durchführungsbeschlusses (EU) 2015/893[^20] und die darin genannten Anhänge I bis III.
 
 ### 4.2 Besondere Bestimmungen
 
@@ -398,7 +354,7 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora glabripennis
 
 ### 5.1 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von *Fusarium circinatum* Nirenberg & O’Donnell (vormals *Gibberella circinata*) gelten bei erhöhtem phytosanitärem Risiko die Artikel 1–12 des Durchführungsbeschlusses (EU) 2019/2032[^24].
+Zum Schutz gegen die Einschleppung und Ausbreitung von *Fusarium circinatum* Nirenberg & O’Donnell (vormals *Gibberella circinata*) gelten bei erhöhtem phytosanitärem Risiko die Artikel 1–12 des Durchführungsbeschlusses (EU) 2019/2032[^21].
 
 ### 5.2 Besondere Bestimmungen
 
@@ -413,30 +369,27 @@ In Abweichung von den spezifischen Voraussetzungen für die Einfuhr nach Anhang 
 
 ### 6.2 Dauer der Abweichung von den spezifischen Voraussetzungen für die Einfuhr
 
-Die Abweichung von den spezifischen Voraussetzungen für die Einfuhr gilt während den in Artikel 2 der Durchführungsverordnung (EU) 2020/1164[^25] genannten Zeiträumen.
+Die Abweichung von den spezifischen Voraussetzungen für die Einfuhr gilt während den in Artikel 2 der Durchführungsverordnung (EU) 2020/1164[^22] genannten Zeiträumen.
 
 [^1]: SR 916.20
 [^2]: Fassung gemäss Ziff. I der V des BAFU vom 17. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5313).
 [^3]: Eingefügt durch Ziff. I der V des BAFU vom 17. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5313).
 [^4]: SR 916.201
-[^5]: Fassung gemäss Ziff. I der V des BAFU vom 17. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5313).
-[^6]: SR 916.201
-[^7]: Fassung gemäss Ziff. I der V des BAFU vom 19. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4989).
+[^5]: Fassung gemäss Ziff. I der V des BAFU vom 30. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 833).
+[^6]: Fassung gemäss Ziff. I der V des BAFU vom 30. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 833).
+[^7]: SR 916.201
 [^8]: SR 916.201
-[^9]: SR 916.201
-[^10]: Entscheidung der Kommission 2002/499/EG vom 26. Juni 2002 zur Genehmigung von Ausnahmen von bestimmten Vorschriften der Richtlinie 2000/29/EG des Rates für auf natürliche oder künstliche Weise kleinwüchsig gehaltene Pflanzen von Chamaecyparis Spach, Juniperus L. und Pinus L. mit Ursprung in der Republik Korea, ABl. L 168 vom 27.6.2010, S. 53; zuletzt geändert durch Beschluss 2010/646/EU, ABl. L 281 vom 27.10.2010, S. 98.
+[^9]: Durführungsverordnung (EU) 2020/1217 der Kommission vom 25. August 2020 über eine Ausnahme von der Durchführungsverordnung (EU) 2019/2072 hinsichtlich der Einführung in die Union von auf natürliche oder künstliche Weise kleinwüchsig gehaltenen, zum Anpflanzen bestimmten Pflanzen von Chamaecyparis Spach, Juniperus L. und bestimmten Arten von Pinus L. mit Ursprung in Japan und zur Aufhebung der Entscheidung 2002/887/EG, Fassung gemäss ABl. L 277 vom 26.8.2020, S. 6.
+[^10]: SR 916.201
 [^11]: SR 916.201
-[^12]: Durführungsverordnung (EU) 2020/1217 der Kommission vom 25. August 2020 über eine Ausnahme von der Durchführungsverordnung (EU) 2019/2072 hinsichtlich der Einführung in die Union von auf natürliche oder künstliche Weise kleinwüchsig gehaltenen, zum Anpflanzen bestimmten Pflanzen von Chamaecyparis Spach, Juniperus L. und bestimmten Arten von Pinus L. mit Ursprung in Japan und zur Aufhebung der Entscheidung 2002/887/EG, Fassung gemäss ABl. L 277 vom 26.8.2020, S. 6.
-[^13]: SR 916.201
-[^14]: Durchführungsverordnung (EU) 2020/918 der Kommission vom 1. Juli 2020 zur Festlegung einer Ausnahme von der Durchführungsverordnung (EU) 2019/2072 hinsichtlich der Anforderungen für die Einfuhr in die Union von Eschenholz, dessen Ursprung Kanada ist oder das dort verarbeitet wurde, Fassung gemäss ABl. L 209 vom 2.7.2020, S. 14.
-[^15]: Durchführungsverordnung (EU) 2020/1002 der Kommission vom 9. Juli 2020 zur Gewährung einer Ausnahme von der Durchführungsverordnung (EU) 2019/2072 hinsichtlich der Anforderungen an das Einführen von Eschenholz in die Union, dessen Ursprung die Vereinigten Staaten von Amerika sind oder das dort verarbeitet wurde, Fassung gemäss ABl. L 221 vom 10.7.2020, S. 122.
-[^16]: SR 916.201
-[^17]: Entscheidung 2002/757/EG der Kommission vom 19. September 2002 über vorläufige Sofortmassnahmen zur Verhinderung der Einschleppung und Ausbreitung von Phytophthora ramorum Werres, De Cock & Man in 't Veld sp. nov. in die bzw. in der Gemeinschaft, ABl. L 252, vom 20.9.2002; zuletzt geändert durch Beschluss 2016/1967/EU, ABl. L 303 vom 10.11.2016, S. 21.
-[^18]: SR 916.201
-[^19]: Durchführungsbeschluss (EU) 2018/1137 der Kommission vom 10. August 2018 betreffend Überwachung, Pflanzengesundheitskontrollen und zu ergreifende Massnahmen bei Holzverpackungsmaterial für den Transport von Waren mit Ursprung in bestimmten Drittländern, ABl. L 205 vom 14.8.2018, S. 54.
-[^20]: Durchführungsbeschluss 2012/138/EU der Kommission vom 1. März 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Anoplophora chinensis (Forster), ABl. L 64 vom 3.3.2012; zuletzt geändert durch Durchführungsbeschluss 2014/356/EU, ABl. L 175 vom 14.6.2014, S. 38.
-[^21]: Der ISPM Nr. 5 «Glossary of Phytosanitary Terms» (Ausgabe vom 29.05.2017) kann kostenlos abgerufen werden unter www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards.
-[^22]: Durchführungsbeschluss 2012/535/EU der Kommission vom 26. September 2012 über Sofortmassnahmen gegen die Ausbreitung von Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (Kiefernfadenwurm) in der Union, ABl. L 266, vom 2.10.2012, S. 42; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/618, ABl. L 102 vom 23.4.2018, S. 17.
-[^23]: Durchführungsbeschluss (EU) 2015/893 der Kommission vom 9. Juni 2015 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Anoplophora glabripennis (Motschulsky); Fassung gemäss ABl. L 146 vom 11.6.2015, S. 16.
-[^24]: Durchführungsbeschluss (EU) 2019/2032 der Kommission vom 26. November 2019 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Fusarium circinatum Nirenberg & O’Donnell (vormals Gibberella circinata) und zur Aufhebung der Entscheidung 2007/433/EG, Fassung gemäss ABl. L 313 vom 4.12.2019, S. 94.
-[^25]: Durchführungsverordnung (EU) 2020/1164 der Kommission vom 6. August 2020 über eine vorübergehende Ausnahme von bestimmten Vorschriften der Durchführungsverordnung (EU) 2019/2072 in Bezug auf Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Schädlings Agrilus planipennis Fairmaire aus Kanada und den Vereinigten Staaten, Fassung gemäss ABl. L 258 vom 7.8.2020, S. 6.
+[^12]: Durchführungsverordnung (EU) 2020/918 der Kommission vom 1. Juli 2020 zur Festlegung einer Ausnahme von der Durchführungsverordnung (EU) 2019/2072 hinsichtlich der Anforderungen für die Einfuhr in die Union von Eschenholz, dessen Ursprung Kanada ist oder das dort verarbeitet wurde, Fassung gemäss ABl. L 209 vom 2.7.2020, S. 14.
+[^13]: Durchführungsverordnung (EU) 2020/1002 der Kommission vom 9. Juli 2020 zur Gewährung einer Ausnahme von der Durchführungsverordnung (EU) 2019/2072 hinsichtlich der Anforderungen an das Einführen von Eschenholz in die Union, dessen Ursprung die Vereinigten Staaten von Amerika sind oder das dort verarbeitet wurde, Fassung gemäss ABl. L 221 vom 10.7.2020, S. 122.
+[^14]: Entscheidung 2002/757/EG der Kommission vom 19. September 2002 über vorläufige Sofortmassnahmen zur Verhinderung der Einschleppung und Ausbreitung von Phytophthora ramorum Werres, De Cock & Man in 't Veld sp. nov. in die bzw. in der Gemeinschaft, ABl. L 252, vom 20.9.2002; zuletzt geändert durch Beschluss 2016/1967/EU, ABl. L 303 vom 10.11.2016, S. 21.
+[^15]: SR 916.201
+[^16]: Durchführungsverordnung (EU) 2021/127 der Kommission vom 3. Februar 2021 zur Festlegung der Anforderungen an das Einführen von Verpackungsmaterial aus Holz für die Beförderung bestimmter Waren mit Ursprung in bestimmten Drittländern in das Gebiet der Union und für Pflanzengesundheitskontrollen bei diesem Material sowie zur Aufhebung des Durchführungsbeschlusses (EU) 2018/1137, Fassung gemäss ABl. L 40 vom 4.2.2021, S. 3.
+[^17]: Durchführungsbeschluss 2012/138/EU der Kommission vom 1. März 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Anoplophora chinensis (Forster), ABl. L 64 vom 3.3.2012; zuletzt geändert durch Durchführungsbeschluss 2014/356/EU, ABl. L 175 vom 14.6.2014, S. 38.
+[^18]: Der ISPM Nr. 5 «Glossary of Phytosanitary Terms» (Ausgabe vom 29.05.2017) kann kostenlos abgerufen werden unter www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards.
+[^19]: Durchführungsbeschluss 2012/535/EU der Kommission vom 26. September 2012 über Sofortmassnahmen gegen die Ausbreitung von Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (Kiefernfadenwurm) in der Union, ABl. L 266, vom 2.10.2012, S. 42; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/618, ABl. L 102 vom 23.4.2018, S. 17.
+[^20]: Durchführungsbeschluss (EU) 2015/893 der Kommission vom 9. Juni 2015 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Anoplophora glabripennis (Motschulsky); Fassung gemäss ABl. L 146 vom 11.6.2015, S. 16.
+[^21]: Durchführungsbeschluss (EU) 2019/2032 der Kommission vom 26. November 2019 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Fusarium circinatum Nirenberg & O’Donnell (vormals Gibberella circinata) und zur Aufhebung der Entscheidung 2007/433/EG, Fassung gemäss ABl. L 313 vom 4.12.2019, S. 94.
+[^22]: Durchführungsverordnung (EU) 2020/1164 der Kommission vom 6. August 2020 über eine vorübergehende Ausnahme von bestimmten Vorschriften der Durchführungsverordnung (EU) 2019/2072 in Bezug auf Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Schädlings Agrilus planipennis Fairmaire aus Kanada und den Vereinigten Staaten, Fassung gemäss ABl. L 258 vom 7.8.2020, S. 6.
