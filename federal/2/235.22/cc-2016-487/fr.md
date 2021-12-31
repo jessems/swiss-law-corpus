@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordonnance du 17 août 2016 sur le système d'information E-VERA (O E-VERA)"
 short: "O E-VERA"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système d’information E-VERA
 
 (O E-VERA)
 
-du 17 août 2016 (Etat le 1<sup>er</sup> avril 2021)
+du 17 août 2016 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -69,7 +69,7 @@ Sont traitées dans E-VERA les données relatives aux personnnes ci‑après:
 
 <sup>1</sup> Toutes les données sont saisies dans E-VERA par les représentations. Le système attribue automatiquement un numéro à toute personne qui y est saisie.
 
-<sup>2</sup> Les numéros AVS au sens de l’art. 50*c* LAVS[^5] (numéros AVS) saisis dans E‑VERA sont vérifiés conformément aux art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^6] et, le cas échéant, corrigés. La Centrale de compensation (CdC) attribue un numéro AVS aux personnes qui n’en ont pas.
+<sup>2</sup> Les numéros AVS saisis dans E-VERA sont vérifiés conformément aux art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^5] et, le cas échéant, corrigés. La Centrale de compensation (CdC) attribue un numéro AVS aux personnes qui n’en ont pas.[^6]
 
 <sup>3</sup> E-VERA vérifie par consultation en ligne si les personnes qui y sont saisies sont inscrites dans le système de recherches informatisées de police (RIPOL) en raison d’un crime ou d’un délit. Le résultat de la consultation n’est pas enregistré dans E‑VERA.
 
@@ -257,8 +257,8 @@ Annexe 2
 [^2]: RS 195.1
 [^3]: RS 831.10
 [^4]: RS 831.111
-[^5]: RS 831.10
-[^6]: RS 831.101
+[^5]: RS 831.101
+[^6]: Nouvelle teneur selon l’annexe ch. II 11 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^7]: RS 431.012.1
 [^8]: RS 431.021
 [^9]: RS 235.11

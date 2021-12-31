@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Verordnung vom 17. August 2016 über das Informationssystem E-VERA (Verordnung E-VERA, VEVERA)"
 short: "VEVERA"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Informationssystem E-VERA
 
 (Verordnung E-VERA, VEVERA)
 
-vom 17. August 2016 (Stand am 1. April 2021)
+vom 17. August 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -69,7 +69,7 @@ Im E-VERA werden die Daten folgender Personen bearbeitet:
 
 <sup>1</sup> Sämtliche Daten des E-VERA werden von den Vertretungen erfasst. Das System teilt jeder Person automatisch eine Nummer zu.
 
-<sup>2</sup> Die im E-VERA erfassten Versichertennummern nach Artikel 50*c* AHVG[^5] (Versichertennummer) werden nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^6] über die Alters- und Hinterlassenenversicherung verifiziert und gegebenenfalls berichtigt. Personen ohne Versichertennummer weist die Zentrale Ausgleichsstelle (ZAS) die Versichertennummer zu.
+<sup>2</sup> Die im E-VERA erfassten AHV-Nummern werden nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^5] über die Alters- und Hinterlassenenversicherung verifiziert und gegebenenfalls berichtigt. Personen ohne AHV-Nummer weist die Zentrale Ausgleichsstelle (ZAS) die AHV-Nummer zu.[^6]
 
 <sup>3</sup> Das E-VERA überprüft mittels Online-Abfrage, ob im E-VERA erfasste Personen wegen eines Verbrechens oder Vergehens im automatisierten Polizeifahndungssystem (RIPOL) verzeichnet sind. Das Resultat der Abfrage wird im E-VERA nicht gespeichert.
 
@@ -88,7 +88,7 @@ Die folgenden Stellen können für die nachstehenden Zwecke die Daten nach Anhan
 - c. das Krisenmanagementzentrum des EDA: zur raschen Lokalisierung von Schweizer Bürgerinnen und Bürgern in Krisensituationen;
 - d. das Passbüro EDA: zum Auffinden von Inhaberinnen und Inhabern von Diplomaten- und Dienstpässen im Ausland;
 - e. die SAK: zur Erfüllung der gesetzlichen Aufgaben im Bereich der Alters- und Hinterlassenenversicherung sowie der Invalidenversicherung;
-- f. die ZAS: zur Zuweisung der Versichertennummer.
+- f. die ZAS: zur Zuweisung der AHV-Nummer[^7].
 
 <sup>4</sup> Die Einheit für Informatik des EDA verfügt über diejenigen Zugriffsrechte, die zur Erfüllung ihrer Aufgaben notwendig sind.
 
@@ -100,9 +100,9 @@ Die folgenden Stellen können für die nachstehenden Zwecke die Daten nach Anhan
 
 Den folgenden Stellen werden die Daten nach Anhang 1 automatisch und verschlüsselt übermittelt:
 
-- a. dem Bundesamt für Statistik: im Rahmen der Statistikerhebungsverordnung vom 30. Juni 1993[^7] und der Registerharmonisierungsverordnung vom 21. November 2007[^8];
+- a. dem Bundesamt für Statistik: im Rahmen der Statistikerhebungsverordnung vom 30. Juni 1993[^8] und der Registerharmonisierungsverordnung vom 21. November 2007[^9];
 - b. der SAK: zur Vornahme der den Vertretungen gemeldeten Mutationen, die Dossiers betreffen, die von der SAK verwaltet werden;
-- c. der ZAS: zur Verifizierung und Zuweisung der Versichertennummer.
+- c. der ZAS: zur Verifizierung und Zuweisung der AHV-Nummer.
 
 <sup>3</sup> Die Vertretungen und die KD können im E-VERA erfasste Daten anderen Behörden bekannt geben, sofern diese die Daten zur Erfüllung ihrer Aufgaben benötigen.
 
@@ -154,9 +154,9 @@ Das E-VERA weist eine elektronische Schnittstelle zum Informationssystem EDAssis
 
 Die Informatiksicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^9] zum Bundesgesetz über den Datenschutz;
-- b.[^10] der Cyberrisikenverordnung vom 27. Mai 2020[^11];
-- c.[^12] ...
+- a. der Verordnung vom 14. Juni 1993[^10] zum Bundesgesetz über den Datenschutz;
+- b.[^11] der Cyberrisikenverordnung vom 27. Mai 2020[^12];
+- c.[^13] …
 
 <sup>2</sup> Die KD erlässt ein Bearbeitungsreglement. Dieses enthält die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie zur Kontrolle der Datenbearbeitung.
 
@@ -170,13 +170,13 @@ Die Informatiksicherheit richtet sich nach:
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die VERA-Verordnung vom 7. Juni 2004[^13] wird aufgehoben.
+Die VERA-Verordnung vom 7. Juni 2004[^14] wird aufgehoben.
 
 ###### Art. 17 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^14]
+…[^15]
 
 ###### Art. 18 Inkrafttreten
 
@@ -215,15 +215,15 @@ Zeichenerklärung
 | Angaben zu Einbürgerung, Verlust des Bürgerrechts: Ort, Datum, Behörde, Rechtskraft | A | A | B | B | B | B | B/D | B/D | D | C |
 | Anrede | A | A | B | B | B | B | D |  |  | C |
 | Titel | A | A | B | B | B | B | D |  |  | C |
-| Versichertennummer | A | A | B | B | B | B | B/D | B/D | D | C |
+| AHV-Nummer | A | A | B | B | B | B | B/D | B/D | D | C |
 | Bildungsstand | A | A | B | B | B | B |  |  | D | C |
 | Beruf: Berufsbezeichnung, Berufsgruppe, höchster Bildungsabschluss, Erfassungsdatum | A | A | B | B | B | B |  |  | D | C |
 | Angaben über Zivilstandsereignisse: Eheschliessung, Scheidung, Eintragung Partnerschaft, Auflösung Partnerschaft, Trennung, Trennungsbeginn, Trennungsende, Auflösungsgrund, Ungültigkeitserklärung, Adoption, Geburt, Namensänderung, amtlicher Nachweis, Datum, Ort, Urteil, Datum der Rechtskraft | A | A | B | B | B | B | B/D | B/D | D | C |
 | Angaben zum Tod: Datum, Ort, Meldungsart | A | A | B | B | B | B | B/D | B/D | D | C |
 | Sprache | A | A | B | B | B | B | B/D | B/D | D | C |
 | Korrespondenzsprache | A | A | B | B | B | B |  |  | D | C |
-| Angaben zur Ehegattin / zum Ehegatten, zur Partnerin / zum Partner: Name, Vorname, Geburtsdatum, Versichertennummer | A | A | B | B | B | B | B/D | B |  | C |
-| Angaben zu Kindern und Sorgerecht: Name, Vorname, Geburtsdatum, Versichertennummer, Sorgerechtsberechtigte | A | A | B | B | B | B | B/D | B |  | C |
+| Angaben zur Ehegattin / zum Ehegatten, zur Partnerin / zum Partner: Name, Vorname, Geburtsdatum, AHV-Nummer | A | A | B | B | B | B | B/D | B |  | C |
+| Angaben zu Kindern und Sorgerecht: Name, Vorname, Geburtsdatum, AHV-Nummer, Sorgerechtsberechtigte | A | A | B | B | B | B | B/D | B |  | C |
 | Kontaktangaben: Adressen, GPS-Daten, E-Mail-Adresse, Telefonnummer, Faxnummer | A | A | B | B | B | B | B/D | B | D | C |
 | Angaben zum Konsularkreis | A | A | B | B | B | B | B/D |  | D | C |
 | Personennummer nach Art. 6 Abs. 1 | A | A | B | B | B | B | B/D | B/D |  |  |
@@ -251,19 +251,20 @@ Anhang 2
 
 | Informationssystem | Personendaten | Periodizität |
 |---|---|---|
-| EDAssist+ | a. Namenb. Vornamenc. Adressdaten und Kommunikationsmittel (Kontaktangaben)d. Geburtsdatume. Geschlechtf. Spracheng. Heimatorteh. Staatsangehörigkeiteni. Versichertennummerj. Personennummer | Nach Bedarf |
+| EDAssist+ | a. Namenb. Vornamenc. Adressdaten und Kommunikationsmittel <br>(Kontaktangaben)d. Geburtsdatume. Geschlechtf. Spracheng. Heimatorteh. Staatsangehörigkeiteni. AHV-Nummerj. Personennummer | Nach Bedarf |
 
 [^1]: SR 235.2
 [^2]: SR 195.1
 [^3]: SR 831.10
 [^4]: SR 831.111
-[^5]: SR 831.10
-[^6]: SR 831.101
-[^7]: SR 431.012.1
-[^8]: SR 431.021
-[^9]: SR 235.11
-[^10]: Fassung gemäss Anhang Ziff. 12 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^11]: SR 120.73
-[^12]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^13]: [AS 2004 2997, 2007 6719 Anhang Ziff. 4, 2012 337 Art. 19]
-[^14]: Die Änderungen können unter AS 2016 2933 konsultiert werden.
+[^5]: SR 831.101
+[^6]: Fassung gemäss Anhang Ziff. II 11 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^7]: Ausdruck gemäss Anhang Ziff. II 11 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^8]: SR 431.012.1
+[^9]: SR 431.021
+[^10]: SR 235.11
+[^11]: Fassung gemäss Anhang Ziff. 12 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^12]: SR 120.73
+[^13]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^14]: [AS 2004 2997; 2007 6719 Anhang Ziff. 4; 2012 337 Art. 19]
+[^15]: Die Änderungen können unter AS 2016 2933 konsultiert werden.
