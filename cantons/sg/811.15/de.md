@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "811.15"
-title: "Regierungsbeschluss über Tarife der Quellensteuer für das Jahr 2021"
+title: "Regierungsbeschluss über Tarife der Quellensteuer für das Jahr 2022"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192865/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15707"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 811.15
 
 Regierungsbeschluss
-über Tarife der Quellensteuer für das Jahr 2021
-vom 8. Dezember 2020 (Stand 1. Januar 2021)
+über Tarife der Quellensteuer für das Jahr 2022
+vom 7. Dezember 2021 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -24,12 +24,12 @@ Steuergesetzes vom 9. April 19981 sowie von Art. 55 und Art. 56 der Steuerverord
 als Beschluss:3
 Ziff. 1
 Die Quellensteuer auf Einkünften von natürlichen Personen wird erhoben:
-a) für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben, nach dem Tarifcode A 4 2021;
-b) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist, nach dem Tarifcode B5 2021;
-c) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen beide Ehegatten erwerbstätig sind, nach dem Tarifcode C6 2021;
+a) für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben, nach dem Tarifcode A 4 2022;
+b) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist, nach dem Tarifcode B5 2022;
+c) für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen beide Ehegatten erwerbstätig sind, nach dem Tarifcode C6 2022;
 d) für Personen, die im vereinfachten Abrechnungsverfahren nach Art. 122bis bis
-122quater des Steuergesetzes7 besteuert werden, nach dem Tarifcode E8 2021;
-e) für Ersatzeinkünfte, die nicht über die Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden, nach dem Tarifcode G9 2021;
+122quater des Steuergesetzes7 besteuert werden, nach dem Tarifcode E8 2022;
+e) für Ersatzeinkünfte, die nicht über die Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden, nach dem Tarifcode G9 2022;
 1
 
 1
@@ -42,9 +42,9 @@ e) für Ersatzeinkünfte, die nicht über die Arbeitgeber an die quellensteuerpf
 8
 9
 
-sGS 811.1; in der Fassung gemäss XIV. Nachtrag zum Steuergesetz, nGS 2018-073.
+sGS 811.1.
 sGS 811.11.
-In Vollzug ab 1. Januar 2021.
+In Vollzug ab 1. Januar 2022.
 In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
@@ -52,19 +52,19 @@ sGS 811.1.
 In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 
-nGS 2020-102
+nGS 2021-098
 
 811.15
 f)
 
 für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen
 im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache
-bestreiten, nach dem Tarifcode H10 2021;
-g) für Grenzgänger aus Deutschland11, welche die Voraussetzungen für den Tarifcode A erfüllen, nach dem Tarifcode L12 2021;
-h) für Grenzgänger aus Deutschland13, welche die Voraussetzungen für den Tarifcode B erfüllen, nach dem Tarifcode M14 2021;
-i) für Grenzgänger aus Deutschland15, welche die Voraussetzungen für den Tarifcode C erfüllen, nach dem Tarifcode N16 2021;
-j) für Grenzgänger aus Deutschland17, welche die Voraussetzungen für den Tarifcode H erfüllen, nach dem Tarifcode P18 2021;
-k) für Grenzgänger aus Deutschland19, welche die Voraussetzungen für den Tarifcode G erfüllen, nach dem Tarifcode Q20 2021.
+bestreiten, nach dem Tarifcode H10 2022;
+g) für Grenzgänger aus Deutschland11, welche die Voraussetzungen für den Tarifcode A erfüllen, nach dem Tarifcode L12 2022;
+h) für Grenzgänger aus Deutschland13, welche die Voraussetzungen für den Tarifcode B erfüllen, nach dem Tarifcode M14 2022;
+i) für Grenzgänger aus Deutschland15, welche die Voraussetzungen für den Tarifcode C erfüllen, nach dem Tarifcode N16 2022;
+j) für Grenzgänger aus Deutschland17, welche die Voraussetzungen für den Tarifcode H erfüllen, nach dem Tarifcode P18 2022;
+k) für Grenzgänger aus Deutschland19, welche die Voraussetzungen für den Tarifcode G erfüllen, nach dem Tarifcode Q20 2022.
 
 10
 11
@@ -92,16 +92,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2020-102
+2021-098
 
 Erlassdatum Vollzugsbeginn
-08.12.2020
-01.01.2021
+07.12.2021
+01.01.2022
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-08.12.2020
-01.01.2021
+07.12.2021
+01.01.2022
 Erlass
 
 14
@@ -116,7 +116,7 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2020-102
+2021-098
 
 In der Gesetzessammlung nicht veröffentlicht; publiziert unter www.steuern.sg.ch.
 Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der
