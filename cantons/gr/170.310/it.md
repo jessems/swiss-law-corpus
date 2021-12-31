@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185554/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211704/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 aprile 2020)
+del 24 ottobre 2006 (stato 1 gennaio 2022)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -156,6 +156,7 @@ Forme di firma
 1. Decisioni singole e decisioni su ricorso
 1
 Decisioni singole e decisioni su ricorso devono di regola recare una firma autografa.
+
 3
 
 170.310
@@ -216,6 +217,7 @@ Decisione
 17.09.2019
 20.01.2020
 20.01.2020
+21.12.2021
 
 Entrata in vigore
 01.01.2007
@@ -225,6 +227,7 @@ Entrata in vigore
 01.10.2019
 01.04.2020
 01.04.2020
+01.01.2022
 
 Elemento
 atto normativo
@@ -233,6 +236,7 @@ Allegato 1
 Allegato 1
 Allegato 1
 Art. 9 cpv. 1, e)
+Allegato 1
 Allegato 1
 
 Cambiamento
@@ -243,6 +247,7 @@ contenuto modificato
 contenuto modificato
 modifica
 contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2015-021
@@ -251,6 +256,7 @@ Rimando AGS
 2019-021
 2020-001
 2020-001
+2021-048
 
 5
 
@@ -260,6 +266,7 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 9 cpv. 1, e)
+Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
@@ -276,6 +283,7 @@ Decisione
 27.02.2018
 17.09.2019
 20.01.2020
+21.12.2021
 
 Entrata in vigore
 01.01.2007
@@ -285,10 +293,12 @@ Entrata in vigore
 01.03.2018
 01.10.2019
 01.04.2020
+01.01.2022
 
 Cambiamento
 prima versione
 modifica
+contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
@@ -302,12 +312,13 @@ Rimando AGS
 2018-004
 2019-021
 2020-001
+2021-048
 
 170.310-A1
 
 Allegato 1: Settori di competenza e articolazione dei
 Dipartimenti (art. 10 e 11)
-(Stato 1° aprile 2020)
+(Stato 1° gennaio 2022)
 
 1. Settori di competenza dei Dipartimenti e della Cancelleria
 dello Stato
@@ -458,6 +469,7 @@ h) Assicurazione malattia
 – riduzione dei premi
 – obbligo di assicurazione
 – tariffe
+– autorizzazione dei fornitori di prestazioni e vigilanza sugli stessi
 i) Cliniche psichiatriche
 – sussidi
 – pianificazione

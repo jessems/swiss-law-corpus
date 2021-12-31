@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185554/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. April 2020)
+Vom 24. Oktober 2006 (Stand 1. Januar 2022)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -132,7 +132,8 @@ Die Departementsvorsteherinnen oder Departementsvorsteher sind für den Aufgaben
 2
 Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen festlegen.
 3
-Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein anderes Mitglied der Regierung.
+Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein anderes Mitglied der
+Regierung.
 Art. 13
 2. In den Ämtern
 1
@@ -208,6 +209,7 @@ Beschluss
 17.09.2019
 20.01.2020
 20.01.2020
+21.12.2021
 
 Inkrafttreten
 01.01.2007
@@ -217,6 +219,7 @@ Inkrafttreten
 01.10.2019
 01.04.2020
 01.04.2020
+01.01.2022
 
 Element
 Erlass
@@ -225,6 +228,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Art. 9 Abs. 1, e)
+Anhang 1
 Anhang 1
 
 Änderung
@@ -235,6 +239,7 @@ Inhalt geändert
 Inhalt geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2015-021
@@ -243,6 +248,7 @@ AGS Fundstelle
 2019-021
 2020-001
 2020-001
+2021-048
 
 5
 
@@ -252,6 +258,7 @@ AGS Fundstelle
 Element
 Erlass
 Art. 9 Abs. 1, e)
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -268,6 +275,7 @@ Beschluss
 27.02.2018
 17.09.2019
 20.01.2020
+21.12.2021
 
 Inkrafttreten
 01.01.2007
@@ -277,10 +285,12 @@ Inkrafttreten
 01.03.2018
 01.10.2019
 01.04.2020
+01.01.2022
 
 Änderung
 Erstfassung
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -294,12 +304,13 @@ AGS Fundstelle
 2018-004
 2019-021
 2020-001
+2021-048
 
 170.310-A1
 
 Anhang 1: Aufgabenbereiche und Gliederung der
 Departemente (Art. 10 und 11)
-(Stand 1. April 2020)
+(Stand 1. Januar 2022)
 
 1. Aufgabenbereiche der Departemente und der Standeskanzlei
 
@@ -450,6 +461,7 @@ h) Krankenversicherung
 – Prämienverbilligung
 – Versicherungsobligatorium
 – Tarife
+– Zulassung und Aufsicht der Leistungserbringer
 i) Psychiatrische Kliniken
 – Beiträge
 – Planung
