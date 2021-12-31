@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.13"
 title: "Verordnung über die Alimentenhilfe"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/133931/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23917"
 format: "pdf"
 ---
@@ -14,87 +14,82 @@ Verordnung über die Alimentenhilfe (AlimV)
 852.13
 
 Verordnung
-über die Alimentenhilfe (AlimV)8
+über die Alimentenhilfe (AlimV)10
 (vom 21. November 2012)1, 2
 Der Regierungsrat,
-gestützt auf §§ 21 Abs. 3 und 26 Abs. 3 des Kinder- und Jugendhilfegesetzes (KJHG) vom 14. März 20115,
+gestützt auf §§ 21 Abs. 3 und 26 Abs. 3 des Kinder- und Jugendhilfegesetzes (KJHG) vom 14. März 20116,
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
 § 1. Diese Verordnung regelt die Inkassohilfe der Jugendhilfe- Gegenstand
 stellen und die finanziellen Leistungen der Gemeinden gemäss §§ 16
 und 21–27 KJHG.
-§ 2. 1 Die gesuchstellende Person erteilt die nötigen Auskünfte. Pflichten der
+§ 1 a.12 Zur Gesuchstellung ist berechtigt:
+Gesuchstellende
+a. bei Unterhaltsbeiträgen für ein minderjähriges Kind der nicht ver- Person
+pflichtete Elternteil, wenn die Unterhaltspflicht gemäss Art. 289
+Abs. 1 ZGB7 durch Leistung an diesen zu erfüllen ist,
+b. in den übrigen Fällen die unterhaltsberechtigte Person.
+§ 2.13 1 Die gesuchstellende Person erteilt die nötigen Auskünfte. Pflichten der
 2 Sie reicht die für die Abklärung des Gesuchs nötigen Unterlagen gesuchstellenden Person
-ein. Fehlende Unterlagen reicht sie innert der von der Jugendhilfe- a. Auskünfte
-stelle angesetzten Frist nach. Bei Säumnis wird auf das Gesuch nicht und Unterlagen
-eingetreten.
-3 Sie reicht die für die Überprüfung gemäss § 15 nötigen Unterlagen
-innert der von der Jugendhilfestelle angesetzten Frist ein. Bei Säumnis
-werden die Leistungen eingestellt.
+ein. Fehlende Unterlagen reicht sie innert der von der Jugendhilfestelle a. Auskünfte
+angesetzten Frist nach. Bei Säumnis wird das Gesuch abgewiesen.
+und Unterlagen
+3 Bei einer Überprüfung des Anspruchs gemäss § 15 reicht die gesuchstellende Person die dafür nötigen Unterlagen innert der von der
+Jugendhilfestelle angesetzten Frist ein. Bei Säumnis werden die Leistungen rückwirkend eingestellt
+a. auf den Zeitpunkt, ab dem sie bei der letzten ordentlichen Überprüfung zugesprochen wurden,
+b. falls noch keine ordentliche Überprüfung stattgefunden hat, auf den
+Zeitpunkt, ab dem sie erstmals zugesprochen wurden.
 § 3. Die gesuchstellende Person teilt der Jugendhilfestelle Verän- b. Verderungen, die sich auf die Leistungen auswirken können, unverzüglich änderungen
 mit.
-§ 4. 1 Bei der Inkassohilfe trägt die gesuchstellende Person und Kosten
-bei der Bevorschussung die Gemeinde die folgenden Kosten:
-a. Barauslagen der Jugendhilfestelle,
-b. uneinbringliche Vollstreckungskosten.
-2 Die Jugendhilfestelle kann von der gesuchstellenden Person einen
-Kostenvorschuss verlangen.
-3 Verfahrensentschädigungen stehen der Jugendhilfestelle zu.
 
-1. 4. 16 - 92
+1. 1. 22 - 115
 
 1
 
 852.13
+Kosten
 
 Verordnung über die Alimentenhilfe (AlimV)
 
+§ 4.13 1 Die Jugendhilfestelle bevorschusst Leistungen Dritter gemäss
+Art. 18 der Verordnung vom 6. Dezember 2019 über die Inkassohilfe
+bei familienrechtlichen Unterhaltsansprüchen (InkHV)8.
+2 Die berechtigte Person verfügt nicht über die erforderlichen Mittel gemäss Art. 19 Abs. 2 InkHV, wenn sie Bevorschussung von Unterhaltsbeiträgen erhält oder Anspruch auf unentgeltliche Rechtspflege
+gemäss § 16 des Verwaltungsrechtspflegegesetzes vom 24. Mai 19593
+hat.
+3 Bei der Bevorschussung trägt die Gemeinde die Barauslagen der
+Jugendhilfestelle und die uneinbringlichen Vollstreckungskosten.
+4 Verfahrensentschädigungen stehen der Jugendhilfestelle zu.
+
 2. Abschnitt: Inkassohilfe
-Voraussetzung
-
-§ 5. Inkassohilfe wird geleistet, wenn gestützt auf einen Rechtstitel eine laufende Unterhaltsverpflichtung besteht.
-
-Rechtstitel
-
-§ 6. 1 Rechtstitel sind:
-a. vollstreckbare gerichtliche Entscheide über den Unterhalt von Kindern und Eltern,
-b. vollstreckbare aussergerichtliche, durch die Kindes- und Erwachsenenschutzbehörde genehmigte Unterhaltsvereinbarungen,
-c. schriftliche Unterhaltsvereinbarungen des volljährigen Kindes mit
-einem oder beiden Elternteilen.
-2 Bei einem Auslandbezug erfolgt die Inkassohilfe gestützt auf die
-anwendbaren internationalen Vereinbarungen.
-
-Unterlagen und
-Auskünfte
-
-§ 7. 1 Die gesuchstellende Person reicht insbesondere folgende
-Unterlagen ein:
-a. Rechtstitel,
-b. Wohnsitzbestätigung,
-c. Nummer der Alters-, Hinterlassenen- und Invalidenversicherung
-(AHV/IV) der unterhaltsberechtigten Kinder,
-d. Aufstellung über ausstehende Unterhaltsbeiträge und Familienzulagen.
-2 Sie teilt die Adressen der unterhaltspflichtigen Person und deren
-Arbeitgeberin oder Arbeitgeber mit, wenn sie diese ausfindig machen
-kann.
-
+§§ 5–7.14
 Aufgaben der
 Jugendhilfestelle
 
-§ 8. 1 Die Jugendhilfestelle erfüllt im Rahmen der Inkassohilfe
-insbesondere folgende Aufgaben:
-a. Sie erteilt Auskünfte und berät die unterhaltsberechtigte Person
-bei der Vollstreckung der laufenden Unterhaltsansprüche.
-b. Sie führt Vergleichsgespräche mit der unterhaltspflichtigen Person
-und erarbeitet Vergleichsvorschläge.
-c. Sie leitet Vollstreckungsverfahren für laufende Unterhaltsansprüche
-unter Einschluss von Familienzulagen ein und vertritt die unterhaltsberechtigte Person in diesen Verfahren.
-d. Sie reicht Strafanträge wegen Vernachlässigung von Unterstützungspflichten gemäss Art. 217 StGB7 und § 168 GOG3 ein und
-zieht diese allenfalls zurück.
-e. Sie nimmt Zahlungen für die unterhaltsberechtigte Person oder
-das Gemeinwesen entgegen, soweit der Unterhaltsanspruch auf
-dieses übergegangen ist, und leitet diese weiter.
+§ 8.13 1 Die Jugendhilfestelle fällt alle Entscheide im Zusammenhang mit der Inkassohilfe, die nicht ausdrücklich einer anderen Stelle
+vorbehalten sind.
+2 Sie erteilt Auskünfte bei Fragen zum Inkasso von Unterhaltsforderungen.
+
+Verwendung
+eingehender
+Zahlungen
+
+§ 9. 1 Wird Inkassohilfe zugunsten mehrerer Personen geleistet,
+werden die Zahlungen der unterhaltspflichtigen Person im Verhältnis
+der Unterhaltsforderungen auf die unterhaltsberechtigten Personen aufgeteilt.13
+2 Zahlungen, die gestützt auf ein Betreibungsverfahren eingehen,
+werden nach Abzug der Betreibungskosten im Verhältnis der betriebenen Forderungen auf die unterhaltsberechtigten Personen aufgeteilt.
+
+3. Abschnitt: Finanzielle Leistungen
+A. Gemeinsame Bestimmungen
+§ 10. Gesuche um finanzielle Leistungen sind schriftlich zu stellen.
+
+Gesuch
+a. Form
+b. Unterlagen
+
+§ 11.13 1 Die gesuchstellende Person reicht mit dem Gesuch Unterlagen zur Ermittlung der anrechenbaren Einnahmen und des anrechenbaren Vermögens der massgebenden Personen gemäss §§ 21–25 ein.
 
 2
 
@@ -102,78 +97,46 @@ Verordnung über die Alimentenhilfe (AlimV)
 
 852.13
 
-2 Die Jugendhilfestelle fällt alle Entscheide im Zusammenhang mit
-der Inkassohilfe, die nicht ausdrücklich einer anderen Stelle vorbehalten sind.
+2 Die Jugendhilfestelle kann von der gesuchstellenden Person jederzeit weitere Angaben und Unterlagen verlangen, die sie zur Erfüllung
+ihrer Aufgabe benötigt.
 
-§ 9. 1 Wird Inkassohilfe zugunsten mehrerer Personen geleistet, Verwendung
-werden die Zahlungen der unterhaltspflichtigen Person vorab auf die eingehender
-von dieser geschuldeten Familienzulagen angerechnet. Der Restbetrag Zahlungen
-der Zahlungen wird im Verhältnis der Unterhaltsforderungen auf die
-unterhaltsberechtigten Personen aufgeteilt.
-2 Zahlungen, die gestützt auf ein Betreibungsverfahren eingehen,
-werden nach Abzug der Betreibungskosten im Verhältnis der betriebenen Forderungen auf die unterhaltsberechtigten Personen aufgeteilt.
-
-3. Abschnitt: Finanzielle Leistungen
-A. Gemeinsame Bestimmungen
-§ 10. Gesuche um finanzielle Leistungen sind schriftlich zu stellen. Gesuch
-a. Form
-
-§ 11. 1 Die gesuchstellende Person reicht insbesondere folgende b. Unterlagen
-Unterlagen ein:
-a. Wohnsitzbestätigung,
-b. AHV/IV-Nummern der massgebenden Personen,
-c. Unterlagen zur Ermittlung der anrechenbaren Einnahmen und des
-anrechenbaren Vermögens der massgebenden Personen gemäss
-§§ 21–25.
-2 Sind die Erwerbseinnahmen aus unselbstständiger Erwerbstätigkeit einer massgebenden Person unregelmässig, reicht die gesuchstellende Person deren Lohnabrechnungen für die letzten drei Monate
-unaufgefordert vierteljährlich ein. Bei Säumnis werden die Leistungen
-eingestellt.
 § 12. 1 Die gesuchstellende Person ist verpflichtet, ihr zustehende Geltendmachung von
 Einkommensansprüche geltend zu machen.
 Einkommens2 Kommt sie dieser Pflicht innert der von der Jugendhilfestelle angeansprüchen
 setzten Frist nicht nach, wird auf ihr Gesuch nicht eingetreten, oder die
 finanziellen Leistungen werden eingestellt.
+§ 13.10 Ein Anspruch auf finanzielle Leistungen besteht, wenn
+Anspruch
+a. der Gesamtbetrag der anrechenbaren Vermögen der massgeben- a. Grundsatz
+den Personen kleiner ist als die Vermögensgrenze gemäss § 19 und
+b. die anerkannten Lebenskosten gemäss § 20 höher sind als der
+Gesamtbetrag der anrechenbaren Einnahmen der massgebenden
+Personen gemäss §§ 21–24.
+§ 14. Die finanziellen Leistungen entsprechen der Differenz zwi- b. Höhe
+schen den anerkannten Lebenskosten und dem Gesamtbetrag der
+anrechenbaren Einnahmen.
+§ 15.13 1 Die Jugendhilfestelle nimmt jährlich mindestens eine or- c. Überprüfung
+dentliche Überprüfung des Anspruchs vor.
+2 Bei Veränderungen der Verhältnisse und bei Verdacht auf unkorrekte Angaben nimmt sie eine ausserordentliche Überprüfung vor.
+3 Während der ausserordentlichen Überprüfung kann sie die Auszahlung der finanziellen Leistungen ganz oder teilweise sistieren.
+§ 16. 1 Für die erstmalige Ermittlung des Anspruchs und dessen d. Massgebende
+ordentliche Überprüfung sind das anrechenbare Vermögen und die Verhältnisse
+anrechenbaren Einnahmen im jeweiligen Zeitpunkt massgebend.
+2 Bei einer ausserordentlichen Überprüfung werden die Leistungen
+wie folgt angepasst:13
+a. bei einer Erhöhung der anrechenbaren Einnahmen um mindestens
+10%, ab dem Zeitpunkt dieser Erhöhung,
+b. bei einer Verminderung der anrechenbaren Einnahmen um mindestens 10% auf Antrag, ab dem Zeitpunkt der Antragstellung,
+c. bei einer Änderung anderer für die Bemessung der Leistungen massgebender Faktoren, insbesondere bei einer Änderung der familiären Verhältnisse oder einem Vermögensanfall, ab dem Zeitpunkt
+der Änderung.
 
-1. 4. 16 - 92
+1. 1. 22 - 115
 
 3
 
 852.13
 
 Verordnung über die Alimentenhilfe (AlimV)
-
-Anspruch
-a. Grundsatz
-
-§ 13.8 Ein Anspruch auf finanzielle Leistungen besteht, wenn
-a. der Gesamtbetrag der anrechenbaren Vermögen der massgebenden Personen kleiner ist als die Vermögensgrenze gemäss § 19 und
-b. die anerkannten Lebenskosten gemäss § 20 höher sind als der
-Gesamtbetrag der anrechenbaren Einnahmen der massgebenden
-Personen gemäss §§ 21–24.
-
-b. Höhe
-
-§ 14. Die finanziellen Leistungen entsprechen der Differenz zwischen den anerkannten Lebenskosten und dem Gesamtbetrag der
-anrechenbaren Einnahmen.
-
-c. Überprüfung
-
-§ 15. 1 Die Jugendhilfestelle nimmt jährlich eine ordentliche Überprüfung des Anspruchs vor.
-2 Bei Veränderungen der Verhältnisse und bei Verdacht auf unkorrekte Angaben nimmt sie eine ausserordentliche Überprüfung vor.
-
-d. Massgebende
-Verhältnisse
-
-§ 16. 1 Für die erstmalige Ermittlung des Anspruchs und dessen
-ordentliche Überprüfung sind das anrechenbare Vermögen und die
-anrechenbaren Einnahmen im jeweiligen Zeitpunkt massgebend.
-2 Bei einer ausserordentlichen Überprüfung werden die Leistungen wie folgt angepasst:
-a. bei einer Erhöhung der anrechenbaren Einnahmen um mindestens
-10%, ab dem Zeitpunkt dieser Erhöhung,
-b. bei einer Verminderung der anrechenbaren Einnahmen um mindestens 10% auf Antrag, ab dem Zeitpunkt der Antragstellung,
-c. bei einer Erhöhung oder Verminderung von unregelmässigen Erwerbseinnahmen aus unselbstständiger Erwerbstätigkeit um mindestens 10%, ab den Zeitpunkten gemäss § 11 Abs. 2,
-d. bei einer Änderung anderer für die Bemessung der Leistungen massgebender Faktoren, insbesondere bei einer Änderung der familiären Verhältnisse oder einem Vermögensanfall, ab dem Zeitpunkt
-der Änderung.
 
 Sonderfälle
 
@@ -184,74 +147,60 @@ b. bei ausserordentlich hohen Krankheits- oder Unfallkosten,
 c. aufgrund von Ausbildungskosten,
 d. bei illiquiden Vermögenswerten.
 
-4
+Massgebende
+Personen
 
-Verordnung über die Alimentenhilfe (AlimV)
-
-852.13
-
-§ 18.8 1 Bei Gesuchen um Bevorschussung oder Überbrückungs- Massgebende
-hilfe sind für die Ermittlung des anrechenbaren Vermögens, der an- Personen
-rechenbaren Einnahmen und der anerkannten Lebenskosten massgebend:
+§ 18.13 1 Für die Ermittlung des anrechenbaren Vermögens, der anrechenbaren Einnahmen und der anerkannten Lebenskosten sind massgebend:
 a. das anspruchsberechtigte Kind, wenn es bevormundet ist,
 b. die volljährige Person gemäss § 23 Abs. 1 KJHG, die mit keinem
 Elternteil im gleichen Haushalt lebt,
 c. in den übrigen Fällen der Elternteil, der nicht zu Unterhaltsleistungen verpflichtet ist.
 2 Massgebend sind zusätzlich folgende Personen, wenn sie mit einer
 Person gemäss Abs. 1 im gleichen Haushalt leben:
-a. Kinder und Enkelkinder der Personen gemäss Abs. 1,
-b. Ehegatten bzw. eingetragene Partnerinnen und Partner der Personen gemäss Abs. 1 lit. c,
-c. Personen, die mit einer Person gemäss Abs. 1 lit. c im selben Haushalt leben, ab der Geburt eines gemeinsamen Kindes,
-d. Kinder und Enkelkinder der Personen gemäss lit. b und c.
-§ 19.8 1 Die Vermögensgrenze beträgt:
-Vermögensa. Fr. 120 000, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 lit. c grenzen
-eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-b. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
+a. Kinder und Enkelkinder der Personen gemäss Abs. 1 bis zum Eintritt der Volljährigkeit oder solange sie sich in einer Ausbildung gemäss Art. 277 Abs. 2 ZGB befinden,
+b. Ehegatten bzw. eingetragene Partnerinnen und Partner der Personen
+gemäss Abs. 1 lit. b und c,
+c. Personen, mit denen eine Person gemäss Abs. 1 ein gemeinsames
+Kind hat, ab dessen Geburt,
+d. Kinder und Enkelkinder der Personen gemäss lit. b und c bis zum
+Eintritt der Volljährigkeit oder solange sie sich in einer Ausbildung
+gemäss Art. 277 Abs. 2 ZGB befinden.
+
+Vermögensgrenzen
+
+§ 19. 1 Die Vermögensgrenze beträgt:13
+a. Fr. 120 000, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine
+Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+b. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
 c. Fr. 75 000 in den übrigen Fällen.
 2 Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 000 für jedes Kind
 und Enkelkind gemäss § 18 Abs. 2.
-§ 19 a.9
-a.
+§ 19 a.11
 
-b.
-c.
-a.
-b.
-c.
-
-§ 20.8 1 Die anerkannten Lebenskosten betragen:
-Anerkannte
-Fr. 57 300 pro Jahr, wenn zusätzlich zum Elternteil gemäss § 18 Lebenskosten
-Abs. 1 lit. c eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend
-ist,
-Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b,
-Fr. 41 500 pro Jahr in den übrigen Fällen.
-2 Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
-Fr. 12 400 pro Jahr für das erste und zweite Kind oder Enkelkind
-gemäss § 18 Abs. 2,
-Fr. 9100 pro Jahr für das dritte und vierte Kind oder Enkelkind
-gemäss § 18 Abs. 2,
-Fr. 5800 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18
-Abs. 2.
-
-1. 4. 16 - 92
-
-5
-
-852.13
+4
 
 Verordnung über die Alimentenhilfe (AlimV)
 
-§ 20 a.9
-Anrechenbare
-Einnahmen
-a. Erwerbseinnahmen
+852.13
 
-b. Übrige
-Einnahmen
-
-§ 21. 1 Als Erwerbseinnahmen der massgebenden Personen gelten
-sämtliche nach kantonalem Recht steuerbaren Einkünfte aus unselbstständiger und selbstständiger Erwerbstätigkeit, abzüglich folgender
+§ 20. 1 Die anerkannten Lebenskosten betragen:13
+Anerkannte
+a. Fr. 57 300 pro Jahr, wenn zusätzlich zu einer Person gemäss § 18 Lebenskosten
+Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+b. Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne
+zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+c. Fr. 41 500 pro Jahr in den übrigen Fällen.
+2 Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
+a. Fr. 12 400 pro Jahr für das erste und zweite Kind oder Enkelkind
+gemäss § 18 Abs. 2,
+b. Fr. 9100 pro Jahr für das dritte und vierte Kind oder Enkelkind
+gemäss § 18 Abs. 2,
+c. Fr. 5800 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18
+Abs. 2.
+§ 20 a.11
+§ 21. 1 Als Erwerbseinnahmen der massgebenden Personen gelten Anrechenbare
+sämtliche nach kantonalem Recht steuerbaren Einkünfte aus unselbst- Einnahmen
+ständiger und selbstständiger Erwerbstätigkeit, abzüglich folgender a. Erwerbseinnahmen
 Beträge:
 a. Familienzulagen,
 b. Beiträge an die AHV/IV, die Arbeitslosenversicherung, die Erwerbsersatzordnung und die obligatorischen Unfallversicherungen
@@ -261,77 +210,105 @@ c. gemäss kantonalem Steuerrecht abzugsfähige Berufskosten und
 geschäfts- oder berufsmässig begründete Kosten,
 d. Kosten für die Betreuung von weniger als 15 Jahre alten Kindern
 durch Drittpersonen gemäss kantonalem Steuerrecht.
-2 Bei unregelmässigen Einkünften aus unselbstständiger Erwerbstätigkeit wird der Durchschnitt der letzten drei Monate angerechnet.
+2 Bei unregelmässigen Einkünften aus unselbstständiger Erwerbstätigkeit ist das Durchschnittseinkommen der letzten zwölf Monate
+massgebend. Ist das Einkommen seit weniger als zwölf Monaten unregelmässig, wird es gestützt auf die vorliegenden Angaben ermittelt.13
 3 Soweit die Abzüge die Einkünfte übersteigen, werden sie nicht
 berücksichtigt.
-4 Die Erwerbseinnahmen werden zu zwei Dritteln angerechnet.8
-a.
-b.
-c.
+4 Die Erwerbseinnahmen werden zu zwei Dritteln angerechnet.10
+§ 22. 1 Als übrige Einnahmen gelten:
+b. Übrige
+Einnahmen
+a. Familienzulagen,
+b. Einkünfte aus der AHV/IV, aus Einrichtungen der beruflichen
+Vorsorge und aus sämtlichen Formen der Selbstvorsorge,
 
-d.
-e.
+1. 1. 22 - 115
 
-f.
-g.
-h.
+5
+
+852.13
+
+Verordnung über die Alimentenhilfe (AlimV)
+
+c. Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, abzüglich der einkommensabhängigen Beiträge an die obligatorischen Sozialversicherungen,
+d. gemäss kantonalem Recht steuerbare Erträge aus beweglichem
+Vermögen,
+e. gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem
+Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5
+des Steuergesetzes vom 8. Juni 1997 (StG)5 und der geleisteten Hypothekarzinsen,
+f. familienrechtliche Unterhaltsbeiträge, deren Bevorschussung weder
+beantragt noch zugesprochen wurde,
+g. Zahlungen an Rückstände von familienrechtlichen Unterhaltsbeiträgen,
+h. weitere nach kantonalem Recht steuerbare Einkünfte, mit Ausnahme von Kapitalabfindungen.
+2 Kinder- und Waisenrenten sind anrechenbar, wenn sich der Unterhaltsbeitrag der anspruchsberechtigten Person nicht bereits nach
+Art. 285 a Abs. 3 ZGB vermindert.13
+3 . . .11
+c. Vermögensverzehr
+
+§ 23. 1 Als Einnahme angerechnet wird 1/15 des anrechenbaren
+Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:13
+a. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+b. Fr. 60 000, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine
+Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+c. Fr. 37 500 in den übrigen Fällen.
+2 Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 000 für
+jedes Kind oder Enkelkind gemäss § 18 Abs. 2.
+
+d. Abzüge
+
+§ 24.13 1 Von den anrechenbaren Einnahmen werden abgezogen:
+a. Unterhaltsbeiträge, welche die massgebende Person aufgrund eines
+rechtskräftigen Unterhaltstitels für den geschiedenen, gerichtlich
+oder tatsächlich getrennt lebenden Ehegatten bzw. die eingetragene Partnerin oder den eingetragenen Partner bezahlt,
+b. Kinderunterhaltsbeiträge, welche die massgebende Person aufgrund
+eines Unterhaltstitels gemäss Art. 4 InkHV bezahlt, vorbehältlich
+einer Überprüfung gemäss § 34 a,
+c. bezahlte Elternbeiträge an die Kosten der Platzierung von Kindern
+ausserhalb der eigenen Familie.
 
 6
-
-§ 22. 1 Als übrige Einnahmen gelten:
-Familienzulagen,
-Einkünfte aus der AHV/IV, aus Einrichtungen der beruflichen
-Vorsorge und aus sämtlichen Formen der Selbstvorsorge,
-Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, abzüglich der einkommensabhängigen Beiträge an die obligatorischen Sozialversicherungen,
-gemäss kantonalem Recht steuerbare Erträge aus beweglichem
-Vermögen,
-gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem
-Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5
-des Steuergesetzes vom 8. Juni 1997 (StG)4 und der geleisteten Hypothekarzinsen,
-familienrechtliche Unterhaltsbeiträge, deren Bevorschussung weder
-beantragt noch zugesprochen wurde,
-Zahlungen an Rückstände von familienrechtlichen Unterhaltsbeiträgen,
-weitere nach kantonalem Recht steuerbare Einkünfte, mit Ausnahme von Kapitalabfindungen.
 
 Verordnung über die Alimentenhilfe (AlimV)
 
 852.13
 
-2 Kinder- und Waisenrenten sind anrechenbar, wenn sich der Unterhaltsbeitrag der anspruchsberechtigten Person nicht bereits nach
-Art. 285 Abs. 2bis ZGB6 vermindert.
-3 . . .9
-
-§ 23.8 1 Als Einnahme angerechnet wird 1/15 des anrechenbaren c. VermögensVermögens, soweit das Vermögen die folgenden Beträge überschrei- verzehr
-tet:
-a. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
-b. Fr. 60 000, wenn zusätzlich zu einem Elternteil gemäss § 18 Abs. 1
-lit. c eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-c. Fr. 37 500 in den übrigen Fällen.
-2 Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 000 für
-jedes Kind oder Enkelkind gemäss § 18 Abs. 2.
-§ 24. 1 Von den anrechenbaren Einnahmen werden abgezogen: d. Abzüge
-a. Unterhaltsbeiträge, welche die massgebende Person aufgrund eines
-rechtskräftigen Unterhaltstitels für den geschiedenen, gerichtlich
-oder tatsächlich getrennt lebenden Ehegatten bzw. die eingetragene Partnerin oder den eingetragenen Partner bezahlt,
-b. Kinderunterhaltsbeiträge, welche die massgebende Person aufgrund
-eines rechtskräftigen Unterhaltstitels oder einer schriftlichen Unterhaltsvereinbarung gemäss § 6 Abs. 1 lit. c bezahlt, vorbehältlich
-einer Überprüfung gemäss § 34 Abs. 2,
-c. bezahlte Elternbeiträge an die Kosten der Platzierung von Kindern
-ausserhalb der eigenen Familie.
 2 Gelten massgebende Personen gemäss der Gesetzgebung des Bundes zur AHV/IV als nichterwerbstätig, werden bezahlte Beiträge an
 die AHV/IV, die Arbeitslosenversicherung, die Erwerbsersatzordnung
 und die obligatorische Unfallversicherung abgezogen.
+3 Bei einem Bezug von Arbeitslosenentschädigung werden die Kosten gemäss § 21 Abs. 1 lit. d abgezogen, soweit die Betreuung für den
+Nachweis der Vermittlungsfähigkeit notwendig ist.
+
 § 25. 1 Das anrechenbare Vermögen entspricht dem Betrag, der Anrechenbares
 gemäss kantonalem Recht der Vermögenssteuer unterliegt, zuzüglich: Vermögen
 a. Kapitalabfindungen im Zeitpunkt ihrer Auszahlung,
 b. Verwandtenunterstützungsbeiträge und Schenkungen, soweit sie
 den Betrag von Fr. 5000 übersteigen,
 c. Erbvorbezüge und Erbschaften.
-2 In Abweichung von § 46 StG4 werden nur Hypothekarschulden
+2 In Abweichung von § 46 StG5 werden nur Hypothekarschulden
 der massgebenden Person abgezogen. Sie werden höchstens bis zur
 Summe der Beträge gemäss Abs. 1 berücksichtigt.
+§ 26. 1 Die Bildungsdirektion passt die Beträge gemäss §§ 19, 20 Teuerungsausgleich
+und 23 alle drei Jahre auf den 1. Oktober an die Teuerung an.10
+2 Die Anpassung an die Teuerung erfolgt nach dem Stand des Landesindexes der Konsumentenpreise. Massgebend ist der Indexstand
+Ende November des Vorjahres.
+3 Die angepassten Beträge werden auf die nächsten Fr. 100 aufgerundet.
+§ 27. 1 Die Jugendhilfestelle erfüllt insbesondere folgende Aufga- Aufgaben der
+Jugendhilfeben:13
+stelle
+10
+a. Sie prüft die Voraussetzungen für den Bezug von Leistungen gemäss §§ 23 und 24 KJHG.
+b. Sie ermittelt die Höhe der Leistungen.
+c. Sie stellt den zuständigen Gemeindeorganen Antrag.
+d. Sie zahlt die festgelegten Leistungen zulasten der Gemeinde aus.
+e. Sie übernimmt das Inkasso der bevorschussten Unterhaltsbeiträge,
+der geleisteten Überbrückungshilfen und der Rückforderungen
+gemäss § 27 KJHG6.
+f.
+Sie nimmt Zahlungen für das Gemeinwesen entgegen und leitet
+diese weiter.
+g. Sie erstattet der bevorschussenden Gemeinde jährlich einen Rechenschaftsbericht über die im Einzelfall ergriffenen Inkassomassnahmen.
 
-1. 4. 16 - 92
+1. 1. 22 - 115
 
 7
 
@@ -339,29 +316,6 @@ Summe der Beträge gemäss Abs. 1 berücksichtigt.
 
 Verordnung über die Alimentenhilfe (AlimV)
 
-Teuerungsausgleich
-
-§ 26. 1 Die Bildungsdirektion passt die Beträge gemäss §§ 19, 20
-und 23 alle drei Jahre auf den 1. Oktober an die Teuerung an.8
-2 Die Anpassung an die Teuerung erfolgt nach dem Stand des Landesindexes der Konsumentenpreise. Massgebend ist der Indexstand
-Ende November des Vorjahres.
-3 Die angepassten Beträge werden auf die nächsten Fr. 100 aufgerundet.
-
-Aufgaben der
-Jugendhilfestelle
-
-§ 27. 1 Die Jugendhilfestelle erfüllt insbesondere folgende Aufgaben:
-a.8 Sie prüft die Voraussetzungen für den Bezug von Leistungen gemäss
-§§ 23 und 24 KJHG.
-b. Sie ermittelt die Höhe der Leistungen.
-c. Sie stellt den zuständigen Gemeindeorganen Antrag.
-d. Sie zahlt die festgelegten Leistungen zulasten der Gemeinde aus.
-e. Sie übernimmt das Inkasso gemäss §§ 5 ff. der bevorschussten Unterhaltsbeiträge und der geleisteten Überbrückungshilfen.
-f. Sie übernimmt das Inkasso bei Rückforderungen gestützt auf § 27
-Abs. 2 KJHG.
-g. Sie reicht Strafanträge wegen Vernachlässigung von Unterstützungspflichten gemäss Art. 217 StGB7 und § 168 GOG3 ein und
-zieht diese allenfalls zurück.
-h. Sie erstattet der bevorschussenden Gemeinde jährlich einen Rechenschaftsbericht über die im Einzelfall ergriffenen Inkassomassnahmen.
 2 Sie fällt die Entscheide im Zusammenhang mit den finanziellen
 Leistungen, die nicht ausdrücklich einer anderen Stelle übertragen
 sind.
@@ -369,16 +323,48 @@ sind.
 Zuständige
 Gemeindebehörde
 
-§ 28. 1 Die Fürsorgebehörde der Gemeinde entscheidet über die
-Ausrichtung von finanziellen Leistungen. Die Gemeinde kann eine
-andere Behörde als zuständig bezeichnen.
-2 Die zuständige Behörde genehmigt den Rechenschaftsbericht
-gemäss § 27 lit. h und die Rechnung gemäss § 30 Abs. 1. Ohne Widerspruch innert 30 Tagen gelten diese als genehmigt.
-3 Die zuständige Behörde kann Entscheide an ein Mitglied delegieren. Ausgenommen sind Entscheide über
-a. die Ablehnung von Gesuchen um finanzielle Leistungen,
-b. die Rückforderung zu Unrecht ausgerichteter Leistungen gemäss
-§ 27 Abs. 2 KJHG,
-c. die Genehmigung des Rechenschaftsberichts und der Rechnung.
+§ 28.13 1 Die für die Ausrichtung von Sozialhilfe zuständige Behörde
+entscheidet über die Ausrichtung von finanziellen Leistungen sowie die
+Genehmigung des Rechenschaftsberichts gemäss § 27 Abs. 1 lit. g und
+der Rechnung gemäss § 30 Abs. 1.
+2 Die Gemeinde kann eine andere Behörde als zuständig erklären.
+
+Auszahlung
+
+§ 29. 1 Die finanziellen Leistungen werden der gesuchstellenden
+Person oder einer von ihr bezeichneten Person oder Stelle monatlich
+im Voraus ausbezahlt.
+2 Kommen Dritte für den Unterhalt des Kindes auf, kann die Bevorschussung oder die Überbrückungshilfe direkt diesen ausbezahlt werden.
+
+Gemeindeabrechnung
+und Rechenschaftsbericht
+
+§ 30.13 1 Die Jugendhilfestelle stellt den leistungspflichtigen Gemeinden vierteljährlich Rechnung für die ausgerichteten Leistungen sowie
+die Barauslagen und die uneinbringlichen Vollstreckungskosten gemäss
+§ 4 Abs. 3. Sie berücksichtigt Zahlungseingänge gemäss §§ 9 und 37.
+2 Rechnungen gemäss Abs. 1 und Rechenschaftsberichte gemäss § 27
+Abs. 1 lit. g gelten ohne Widerspruch innert 30 Tagen als genehmigt.
+3 Die Gemeinden bezahlen die geschuldeten Beträge innert 30 Tagen.
+§ 31.13
+
+Rückerstattungsforderungen
+a. Unverzinslichkeit
+
+Rückerstattungsforderungen sind unverzinslich.
+
+b. Verjährungsfrist für die
+Festsetzung
+
+§ 31 a.12 Das Recht, unrechtmässig bezogene Leistungen zurückzufordern, verjährt
+a. ein Jahr, nachdem die Jugendhilfestelle Kenntnis erhalten hat, dass
+die Leistungen zu Unrecht ausgerichtet wurden, und
+b. spätestens fünf Jahre, nachdem die Leistungen letztmals zu Unrecht
+ausgerichtet wurden.
+
+c. Vollstreckungsverjährung
+
+§ 31 b.12 Rückforderungen unrechtmässig bezogener Leistungen
+verjähren 20 Jahre nach Eintritt der Rechtskraft des Rückforderungsentscheids.
 
 8
 
@@ -386,21 +372,6 @@ Verordnung über die Alimentenhilfe (AlimV)
 
 852.13
 
-§ 29. 1 Die finanziellen Leistungen werden der gesuchstellenden Auszahlung
-Person oder einer von ihr bezeichneten Person oder Stelle monatlich
-im Voraus ausbezahlt.
-2 Kommen Dritte für den Unterhalt des Kindes auf, kann die Bevorschussung oder die Überbrückungshilfe direkt diesen ausbezahlt werden.
-§ 30. 1 Die Jugendhilfestelle stellt den leistungspflichtigen Gemein- Rechnungsden vierteljährlich Rechnung für die ausgerichteten Leistungen und stellung
-die uneinbringlichen Vollstreckungskosten und Barauslagen gemäss
-§ 4 Abs. 1. Sie berücksichtigt Zahlungseingänge gemäss §§ 9 und 37.
-2 Die Gemeinden bezahlen die geschuldeten Beträge innert 30 Tagen.
-§ 31. 1 Rückerstattungsforderungen gemäss § 27 Abs. 2 KJHG sind Rückerstattungsforderungen
-unverzinslich.
-2 Sie verjähren
-a. ein Jahr, nachdem die Jugendhilfestelle Kenntnis erhalten hat, dass
-die Leistungen zu Unrecht ausgerichtet wurden, und
-b. spätestens fünf Jahre, nachdem die Leistungen letztmals zu Unrecht
-ausgerichtet wurden.
 § 32. Wechselt die anspruchsberechtigte Person ihren Wohnsitz Wohnsitzinnerhalb des Kantons, gewährt ihr die neue Wohngemeinde die finan- änderung
 des
 ziellen Leistungen rückwirkend ab Beginn des ersten vollen Monats innerhalb
@@ -408,37 +379,42 @@ Kantons
 der Wohnsitznahme, wenn
 a. innerhalb von drei Monaten seit der Wohnsitznahme bei der zuständigen Jugendhilfestelle ein Gesuch um Ausrichtung der finanziellen Leistungen gestellt wird und
 b. die Voraussetzungen für die Leistungen weiterhin erfüllt sind.
-§ 33. 1 Die Jugendhilfestelle stellt erfolglose Inkassomassnahmen Einstellung der
-gemäss § 27 Abs. 1 lit. e vier Jahre nach Auszahlung der letzten Bevor- Inkassomassnahmen
-schussung oder Überbrückungshilfe ein.
+§ 33. 1 Die Jugendhilfestelle stellt Inkassomassnahmen gemäss Einstellung
+§ 27 Abs. 1 lit. e ein, wenn sie während vier Jahren erfolglos waren, frü- der Inkassohestens aber vier Jahre nach Auszahlung der letzten Bevorschussung massnahmen
+oder Überbrückungshilfe oder der Rechtskraft des Rückforderungsentscheids.13
 2 Im Einvernehmen mit der zuständigen Gemeinde können die
 Inkassomassnahmen früher eingestellt werden.
 
 B. Bevorschussung von Unterhaltsbeiträgen
-§ 34. 1 Unterhaltsbeiträge werden bevorschusst, wenn gestützt Voraussetzung
-auf einen Rechtstitel eine laufende Unterhaltsverpflichtung besteht.
+§ 34.13 1 Unterhaltsbeiträge werden bevorschusst, wenn gestützt auf Vorauseinen Unterhaltstitel gemäss Art. 4 InkHV eine laufende Unterhalts- setzungen
+a. Allgemein
+verpflichtung besteht.
+2 Die Erfüllung von Bedingungen und die Fälligkeit der Unterhaltsbeiträge müssen durch die gesuchstellende Person belegt werden.
+§ 34 a.12 1 Bei Unterhaltsverträgen gemäss Art. 4 Bst. c InkHV b. Unterhaltssowie Vergleichen, Klageanerkennungen und Urteilen betreffend Un- beiträge
+volljährige
+terhaltsbeiträge für volljährige Kinder kann die Leistungsfähigkeit der für
+Kinder
+unterhaltsverpflichteten Personen überprüft werden.
+2 Entspricht die Leistungsfähigkeit nicht den festgesetzten oder vereinbarten Unterhaltsbeiträgen oder ist ihre Überprüfung nur mit übermässigem Aufwand möglich, kann die Leistung verweigert werden.
+§ 35.13 Die gesuchstellende Person reicht zusätzlich die Unterlagen Zusätzliche
+Unterlagen
+gemäss Art. 9 Abs. 1 InkHV ein.
 
-1. 4. 16 - 92
+und Auskünfte
+
+§ 35 a.12 1 Die gesuchstellende Person ist verpflichtet, während der Zahlungen
+an die gesuchBevorschussung keine eigenen Inkassomassnahmen zu ergreifen.
+stellende Person
+2 Erhält die gesuchstellende Person Zahlungen der unterhaltspflichtigen Person, die auf den Unterhalt gemäss § 37 lit. a und c anzurechnen
+sind, leitet sie diese an die Jugendhilfestelle weiter.
+
+1. 1. 22 - 115
 
 9
 
 852.13
 
 Verordnung über die Alimentenhilfe (AlimV)
-
-2 Bei Unterhaltsvereinbarungen gemäss § 6 Abs. 1 lit. c kann die
-Leistungsfähigkeit der unterhaltsverpflichteten Personen überprüft
-werden. Entspricht diese nicht den vereinbarten Unterhaltsbeiträgen,
-oder ist eine Überprüfung nur mit übermässigem Aufwand möglich,
-kann die Leistung verweigert werden.
-
-Zusätzliche
-Unterlagen
-und Auskünfte
-
-§ 35. Die gesuchstellende Person reicht zusätzlich die Unterlagen
-gemäss § 7 Abs. 1 lit. a und d ein und erteilt die Auskünfte gemäss § 7
-Abs. 2.
 
 Beginn und
 Ende des
@@ -481,21 +457,19 @@ Anspruchs
 im Monat, in dem
 a. das Gesuch um Überbrückungshilfe eingereicht wird und
 b. eine Unterhaltsklage rechtshängig ist.
+2 Er erlischt
+13
+a. am Tag, an dem ein vollstreckbarer Unterhaltstitel gemäss Art. 4
+Bst. a oder b InkHV vorliegt,
+b. am Ende des Monats, in dem eine andere Voraussetzung für die
+Ausrichtung wegfällt.
+§§ 40–43.11
 
 10
 
 Verordnung über die Alimentenhilfe (AlimV)
 
 852.13
-
-2
-
-Er erlischt
-a. am Tag, an dem ein vollstreckbarer Unterhaltstitel gemäss § 6 lit. a
-oder b vorliegt,
-b. am Ende des Monats, in dem eine andere Voraussetzung für die
-Ausrichtung wegfällt.
-§§ 40–43.9
 
 Übergangsbestimmung zur Änderung vom 7. Januar 2014 (OS 69, 30)
 Bei Gesuchen um Kleinkinderbetreuungsbeiträge, die vor dem
@@ -507,21 +481,45 @@ Gesuche werden nach dem bisherigen Recht behandelt, wenn der
 Anspruch vor dem 1. April 2016 entstanden ist und bis zum 30. April
 2016 geltend gemacht wurde. Beiträge werden längstens bis zum 30. September 2016 ausgerichtet.
 
+Übergangsbestimmungen zur Änderung vom 6. Oktober 2021
+(OS 76, 657)
+1 Für Verfahren betreffend Inkassohilfe und finanzielle Leistungen,
+die bei Inkrafttreten dieser Änderung hängig sind, gilt ab dem Inkrafttreten der Änderung das neue Recht.
+2 Die Verjährungsfrist gemäss § 31 b gilt für alle Forderungen, die
+im Zeitpunkt des Inkrafttretens der Änderung noch nicht verjährt sind.
+
 1
 
 OS 67, 644; Begründung siehe ABl 2012-11-30.
 Inkrafttreten: 1. Januar 2013.
-3 LS 211.1.
-4 LS 631.1.
-5 LS 852.1.
-6 SR 210.
-7 SR 311.0.
-8 Fassung gemäss RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In
-Kraft seit 1. April 2016.
-9 Aufgehoben durch RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In
-Kraft seit 1. April 2016.
+3 LS 175.2.
+4 LS 211.1.
+5 LS 631.1.
+6 LS 852.1.
+7 SR 210.
+8 SR 211.214.32.
+9 SR 311.0.
 2
 
-1. 4. 16 - 92
+1. 1. 22 - 115
 
 11
+
+852.13
+
+10
+
+Verordnung über die Alimentenhilfe (AlimV)
+
+Fassung gemäss RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In Kraft
+seit 1. April 2016.
+11 Aufgehoben durch RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In
+Kraft seit 1. April 2016.
+12 Eingefügt durch RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22). In
+Kraft seit 1. Januar 2022.
+13 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22). In
+Kraft seit 1. Januar 2022.
+14 Aufgehoben durch RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22).
+In Kraft seit 1. Januar 2022.
+
+12
