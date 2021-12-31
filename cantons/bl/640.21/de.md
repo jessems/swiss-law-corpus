@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207890/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. August 2021)
+Vom 11. Juni 2013 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Bst. f des Bildungsgesetzes vom 6. Juni 20021),
@@ -331,10 +331,10 @@ GS 38.0147
 § 17
 Reglemente
 1
-Auf Antrag des Amtes für Volksschulen, der Dienststelle Gymnasien und des
-Amtes für Berufsbildung und Berufsberatung erlässt die Bildungs-, Kultur- und
-Sportdirektion Reglemente zur Leistungsbeurteilung, insbesondere über die
-Art, Durchführung und Gewichtung der Leistungserhebungen, je für die einzelnen Bereiche.
+Auf Antrag des Amtes für Volksschulen, der Hauptabteilung Mittelschulen und
+der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen
+und Hochschulen (BMH) erlässt die Bildungs-, Kultur- und Sportdirektion Reglemente zur Leistungsbeurteilung, insbesondere über die Art, Durchführung
+und Gewichtung der Leistungserhebungen, je für die einzelnen Bereiche. *
 
 1.3 Individuelle Beurteilung
 § 18
@@ -838,7 +838,7 @@ GS 38.0147
 Übertritt in die duale berufliche Grundbildung
 1
 Der Übertritt in den schulischen Teil der beruflichen Grundbildung setzt das
-Durchlaufen der Sekundarstufe I und das Vorliegen eines vom Amt für Berufsbildung und Berufsberatung genehmigten Lehrvertrages voraus. *
+Durchlaufen der Sekundarstufe I und das Vorliegen eines von der Hauptabteilung Berufsbildung der Dienststelle BMH genehmigten Lehrvertrages voraus. *
 § 48a * Ein- und Übertritt in ein Brückenangebot
 1
 Jugendliche können in das schulische oder das kombinierte Brückenangebotsprofil aufgenommen werden, wenn:
@@ -873,9 +873,7 @@ In begründeten Fällen sind Ausnahmen möglich. Zur Klärung des Sachverhalts k
 § 48b * Zugangsverfahren
 1
 Die Anmeldung für den Besuch eines Brückenangebots im schulischen oder
-kombinierten Profil erfolgt schriftlich in Form einer Bewerbung an das Amt für
-Berufsbildung und Berufsberatung, Koordinationsstelle Brückenangebote, bis
-zum Anmeldedatum für das darauffolgende Schuljahr.
+kombinierten Profil erfolgt schriftlich in Form einer Bewerbung an die Hauptab teilung Berufsbildung der Dienststelle BMH, Koordinationsstelle Brückenangebote, bis zum Anmeldedatum für das darauffolgende Schuljahr. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -923,7 +921,7 @@ oder
 f.
 die Weiterführung der beruflichen Grundbildung aufgrund einer Mehrfachproblematik ernsthaft gefährdet ist.
 2
-Über Ausnahmen entscheidet das Amt für Berufsbildung und Berufsberatung.
+Über Ausnahmen entscheidet die Hauptabteilung Berufsbildung der Dienststelle BMH. *
 3
 Besteht ein Anspruch auf erstmalige berufliche Massnahmen der Invalidenversicherung, sind die Angebote der Berufsintegration subsidiär.
 § 48d * Zugangsverfahren
@@ -939,9 +937,8 @@ GS 38.0147
 19
 2
 
-Die Anlauf- und Aufnahmestelle des Zentrums Berufsintegration weist zu seinen Angeboten zu oder empfiehlt dem Amt für Berufsbildung und Berufsberatung, Abteilung Berufsintegration, die Zuweisung zu speziellen Programmen
-gemäss § 3b Abs. 2 der Verordnung für die Berufsbildung vom
-17. März 20091).
+Die Anlauf- und Aufnahmestelle des Zentrums Berufsintegration weist zu seinen Angeboten zu oder empfiehlt der Hauptabteilung Berufsbildung der Dienststelle BMH, Abteilung Berufsintegration, die Zuweisung zu speziellen Programmen gemäss § 3b Abs. 2 der Verordnung für die Berufsbildung vom
+17. März 20091). *
 3
 Die Inanspruchnahme der einzelnen Angebote richtet sich nach dem individuellen Bedarf der Jugendlichen oder jungen Erwachsenen.
 4
@@ -1067,7 +1064,7 @@ erfolgt bei Erfüllung der Bedingungen gemäss Abs. 2 im 1. oder 2. Zeugnis defi
 § 55a * Übertritt aus den Brückenangeboten
 1
 Der Übertritt in den schulischen Teil der beruflichen Grundbildung setzt das
-Durchlaufen der Sekundarstufe I und das Vorliegen eines vom Amt für Berufsbildung und Berufsberatung genehmigten Lehrvertrags voraus.
+Durchlaufen der Sekundarstufe I und das Vorliegen eines von der Hauptabteilung Berufsbildung der Dienststelle BMH genehmigten Lehrvertrags voraus. *
 2
 Der Übertritt in die weiterführenden Schulen richtet sich nach den Übertrittsvoraussetzungen für den Übertritt aus der Sekundarstufe I, namentlich für Absolventinnen und Absolventen des Leistungszugs E nach § 51. Sind diese
 nicht erfüllt, kann auf Empfehlung des Klassenkonvents und für die Aufnahme
@@ -1292,7 +1289,8 @@ die weder durch diese Verordnung noch durch die Reglemente der Dienststellen bes
 Ist voraussehbar, dass die Nachfrage nach Ausbildungsplätzen an der
 Wirtschaftsmittelschule das Angebot an Praktikumsplätzen im 4. Ausbildungsjahr übersteigen wird, kann die Bildungs-, Kultur- und Sportdirektion die Zulas sung beschränken und vom Bestehen eines Eignungsverfahrens abhängig machen.
 3
-Die Dienststelle Gymnasien und das Amt für Berufsbildung und Berufsberatung regeln je für ihren Bereich:
+Die Hauptabteilungen Mittelschulen und Berufsbildung der Dienststelle BMH
+regeln je für ihren Bereich: *
 a.
 das Eignungsverfahren für die Aufnahme an die Wirtschaftsmittelschule
 im Falle einer Zulassungsbeschränkung gemäss Abs. 2;
@@ -3076,6 +3074,76 @@ Inhalt geändert
 
 GS 2021.064
 
+14.12.2021
+
+01.01.2022
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 48 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 48b Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 48c Abs. 2
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 48d Abs. 2
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 55a Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 67 Abs. 3
+
+geändert
+
+GS 2021.118
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -3254,6 +3322,16 @@ GS 2017.026
 geändert
 
 GS 2015.033
+
+§ 17 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 18 Abs. 1
 
@@ -3465,16 +3543,6 @@ geändert
 
 GS 2021.058
 
-§ 26 Abs. 3
-
-22.06.2021
-
-01.08.2021
-
-geändert
-
-GS 2021.058
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -3491,6 +3559,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 26 Abs. 3
+
+22.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.058
 
 § 30 Abs. 4
 
@@ -3752,6 +3830,16 @@ geändert
 
 GS 2019.035
 
+§ 48 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 48a
 
 18.06.2019
@@ -3772,6 +3860,16 @@ eingefügt
 
 GS 2019.035
 
+§ 48b Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 48c
 
 18.06.2019
@@ -3782,6 +3880,16 @@ eingefügt
 
 GS 2019.033
 
+§ 48c Abs. 2
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 48d
 
 18.06.2019
@@ -3791,6 +3899,16 @@ GS 2019.033
 eingefügt
 
 GS 2019.033
+
+§ 48d Abs. 2
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 48e
 
@@ -3852,6 +3970,23 @@ aufgehoben
 
 GS 2019.035
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+36
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 51 Abs. 1, lit. b.
 
 31.05.2016
@@ -3901,23 +4036,6 @@ GS 2016.016
 geändert
 
 GS 2017.026
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-36
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 51 Abs. 2, lit. b.
 
@@ -4139,6 +4257,16 @@ eingefügt
 
 GS 2019.035
 
+§ 55a Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 56
 
 18.06.2019
@@ -4269,6 +4397,23 @@ geändert
 
 GS 2015.015
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+37
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 61 Abs. 1, lit. b., 1.
 
 10.03.2015
@@ -4328,23 +4473,6 @@ GS 2015.015
 geändert
 
 GS 2015.015
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-37
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 62 Abs. 1, lit. a.
 
@@ -4435,6 +4563,16 @@ GS 2015.015
 geändert
 
 wg. GS 2014.063
+
+§ 67 Abs. 3
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 67 Abs. 3, lit. h.
 
