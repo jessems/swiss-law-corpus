@@ -4,8 +4,8 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Accord du 12 juillet 2012 entre la Confédération suisse et la Principauté de Liechtenstein concernant le Traité relatif à la taxe sur la valeur ajoutée dans la Principauté de Liechtenstein (avec appendices)"
 lang: "fr"
-version: "2019-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20191222/fr/xml/fedlex-data-admin-ch-eli-cc-2012-486-20191222-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-486-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduction
 
 Accord<br>entre la Confédération suisse et la Principauté de Liechtenstein concernant le Traité relatif à la taxe sur la valeur ajoutée dans la Principauté de Liechtenstein
 
-Conclu le 12 juillet 2012
+Conclu le 12 juillet 2012<br>Entré en vigueur par échange de notes le 17 août 2012
 
-Entré en vigueur par échange de notes le 17 août 2012
-
-(Etat le 22 décembre 2019)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse <br>et <br>le Gouvernement de la Principauté de Liechtenstein,
 
@@ -57,7 +55,7 @@ La provenance des prestations acquises au sein du territoire commun d’applicat
 
 <sup>(2)</sup> Dans certains cas, les administrations fiscales des États contractants peuvent convenir d’inscrire des entreprises assujetties dans l’autre État.
 
-<sup>(3)</sup> L’impôt frappant les importations de biens est perçu sur l’ensemble du territoire commun par l’Administration fédérale des douanes conformément aux dispositions figurant dans l’Appendice II au présent Accord. Toute modification apportée à l’Appendice II est régie par la procédure prévue à l’art. 1, al. 2, du Traité, sauf en ce qui concerne la législation douanière.
+<sup>(3)</sup> L’impôt frappant les importations de biens est perçu sur l’ensemble du territoire commun par l’Administration fédérale des douanes[^2] conformément aux dispositions figurant dans l’Appendice II au présent Accord. Toute modification apportée à l’Appendice II est régie par la procédure prévue à l’art. 1, al. 2, du Traité, sauf en ce qui concerne la législation douanière.
 
 ###### Art. 6 Pratique administrative et registres fiscaux
 
@@ -67,7 +65,7 @@ La provenance des prestations acquises au sein du territoire commun d’applicat
 
 ###### Art. 7 Mise en commun des recettes de la TVA
 
-Les recettes de la TVA comptabilisées par les administrations fiscales des États contractants et par l’Administration fédérale des douanes sont versées selon des critères uniformes dans une caisse commune constituée et tenue par le Département fédéral des finances.
+Les recettes de la TVA comptabilisées par les administrations fiscales des États contractants et par l’Administration fédérale des douanes[^3] sont versées selon des critères uniformes dans une caisse commune constituée et tenue par le Département fédéral des finances.
 
 ###### Art. 8 Garantie des moyens de trésorerie de l’Administration fiscale du Liechtenstein
 
@@ -81,13 +79,13 @@ En cas de difficultés de trésorerie en fin de mois, l’Administration fiscale
 
 ###### Art. 10 Entraide mutuelle
 
-<sup>(1)</sup> Les administrations fiscales des États contractants et, dans le domaine de l’impôt sur les importations, l’Administration fédérale des douanes et l’Administration fiscale du Liechtenstein se prêtent mutuellement assistance dans l’accomplissement de leurs tâches.[^2] Elles mettent chacune gratuitement à disposition de l’autre toutes les publications relatives à la pratique, tous les formulaires ou tout autre document utile ou garantissent l’accès à ces documents.
+<sup>(1)</sup> Les administrations fiscales des États contractants et, dans le domaine de l’impôt sur les importations, l’Administration fédérale des douanes[^4] et l’Administration fiscale du Liechtenstein se prêtent mutuellement assistance dans l’accomplissement de leurs tâches.[^5] Elles mettent chacune gratuitement à disposition de l’autre toutes les publications relatives à la pratique, tous les formulaires ou tout autre document utile ou garantissent l’accès à ces documents.
 
 <sup>(2)</sup> Les administrations fiscales des États contractants se communiquent réciproquement les observations concernant des auto-taxations inexactes, incomplètes ou pouvant donner lieu à des doutes établies par les assujettis, dans la mesure où ces observations peuvent affecter les intérêts de l’autre État contractant.
 
 <sup>(3)</sup> Pour le contrôle de l’acquittement et de la perception de la TVA dans les cas prévus à l’art. 3, al. 2, ainsi que pour le contrôle des prestations fournies et acquises, certaines transactions peuvent être vérifiées à la demande de l’Administration fédérale des contributions par l’Administration fiscale du Liechtenstein sur son territoire national et à l’inverse, à la demande de l’Administration fiscale du Liechtenstein par l’Administration fédérale des contributions sur le reste du territoire commun d’application.
 
-(3a) En dérogation à l’al. 3, l’administration fiscale d’un État contractant peut aussi contrôler sur le territoire de l’autre État contractant des assujettis inscrits dans son registre des assujettis à la TVA. L’administration fiscale de l’autre État contractant doit en être informée au préalable.[^3]
+(3a) En dérogation à l’al. 3, l’administration fiscale d’un État contractant peut aussi contrôler sur le territoire de l’autre État contractant des assujettis inscrits dans son registre des assujettis à la TVA. L’administration fiscale de l’autre État contractant doit en être informée au préalable.[^6]
 
 <sup>(4)</sup> Les différends survenant dans le cadre de l’entraide mutuelle entre les administrations fiscales des États contractants sont soumis à une commission mixte. Si celleci ne parvient pas à un règlement du différend, les États contractants agissent par la voie diplomatique.
 
@@ -95,9 +93,9 @@ En cas de difficultés de trésorerie en fin de mois, l’Administration fiscale
 
 <sup>(1)</sup> Les États contractants s’échangent les données nécessaires à l’application du présent Accord.
 
-(1<sup>bis</sup>) L’Administration fiscale du Liechtenstein peut donner aux personnes responsables de la perception et de l’encaissement de la TVA et de l’exécution des procédures pénales et administratives au sein de l’Administration fédérale des douanes un accès en ligne aux données dont la communication est prévue par le droit du Liechtenstein régissant la TVA.[^4]
+(1<sup>bis</sup>) L’Administration fiscale du Liechtenstein peut donner aux personnes responsables de la perception et de l’encaissement de la TVA et de l’exécution des procédures pénales et administratives au sein de l’Administration fédérale des douanes[^7] un accès en ligne aux données dont la communication est prévue par le droit du Liechtenstein régissant la TVA.[^8]
 
-(1<sup>ter</sup>) L’Administration fédérale des douanes peut donner aux personnes responsables de la perception et de l’encaissement de la TVA au sein de l’Administration fiscale du Liechtenstein un accès en ligne aux données qui sont nécessaires au placement sous régime douanier en cas d’importation ou d’exportation de biens par des personnes inscrites au registre des assujettis à la TVA du Liechtenstein.[^5]
+(1<sup>ter</sup>) L’Administration fédérale des douanes[^9] peut donner aux personnes responsables de la perception et de l’encaissement de la TVA au sein de l’Administration fiscale du Liechtenstein un accès en ligne aux données qui sont nécessaires au placement sous régime douanier en cas d’importation ou d’exportation de biens par des personnes inscrites au registre des assujettis à la TVA du Liechtenstein.[^10]
 
 <sup>(2)</sup> Les données échangées entre les États contractants en vertu du présent Accord sont traitées et sécurisées conformément aux dispositions sur la protection des données en vigueur dans les États contractants.
 
@@ -111,9 +109,9 @@ Subséquemment:
 
 <sup>(4)</sup> Les États contractants s’engagent à documenter la réception, la transmission et la mise à disposition des données et à protéger les données échangées par des mesures techniques et organisationnelles de nature à prévenir tout usage non-autorisé. Les autorités compétentes pour la protection des données des États contractants contrôlent la manière dont ces dernières sont utilisées.
 
-<sup>(5)</sup> Toute personne concernée qui en fait la demande doit être informée des données qui la concernent et de l’utilisation qui en est faite. Les autorités fiscales des États contractants et l’Administration fédérale des douanes peuvent refuser de donner les renseignements, restreindre l’étendue des renseignements fournis ou différer leur remise, dans la mesure où des intérêts publics prépondérants l’exigent ou si les renseignements risquent de compromettre une instruction pénale ou une autre procédure d’instruction. Les renseignements sont fournis par les administrations fiscales des États contractants et par l’Administration fédérale des douanes dès que les motifs justifiant le refus, la restriction ou l’ajournement disparaissent, pour autant que cela ne s’avère pas impossible ou ne nécessite pas un travail disproportionné.[^6]
+<sup>(5)</sup> Toute personne concernée qui en fait la demande doit être informée des données qui la concernent et de l’utilisation qui en est faite. Les autorités fiscales des États contractants et l’Administration fédérale des douanes[^11] peuvent refuser de donner les renseignements, restreindre l’étendue des renseignements fournis ou différer leur remise, dans la mesure où des intérêts publics prépondérants l’exigent ou si les renseignements risquent de compromettre une instruction pénale ou une autre procédure d’instruction. Les renseignements sont fournis par les administrations fiscales des États contractants et par l’Administration fédérale des douanes[^12] dès que les motifs justifiant le refus, la restriction ou l’ajournement disparaissent, pour autant que cela ne s’avère pas impossible ou ne nécessite pas un travail disproportionné.[^13]
 
-###### Art. 12[^7] Compétence du Tribunal fédéral suisse
+###### Art. 12[^14] Compétence du Tribunal fédéral suisse
 
 Les décisions prises en dernière instance par un tribunal du Liechtenstein et concernant des dispositions de droit matériel régissant la TVA peuvent faire l’objet d’un recours en matière de droit public, dans les 30 jours suivant leur notification, devant le Tribunal fédéral. La procédure est régie par le droit suisse. Il n’y a pas de recours possible contre des décisions rendues dans le domaine pénal fiscal.
 
@@ -137,7 +135,7 @@ Les décisions prises en dernière instance par un tribunal du Liechtenstein et 
 
 ###### Art. 15 Entrée en vigueur et durée de validité
 
-<sup>(1)</sup> Le présent Accord remplace l’Accord du 28 novembre 1994[^8]. Il entre en vigueur 30 jours après la date à laquelle chaque État contractant a communiqué à l’autre que les conditions internes pour l’entrée en vigueur sont remplies. La date qui fait foi est celle de la réception de la dernière communication.
+<sup>(1)</sup> Le présent Accord remplace l’Accord du 28 novembre 1994[^15]. Il entre en vigueur 30 jours après la date à laquelle chaque État contractant a communiqué à l’autre que les conditions internes pour l’entrée en vigueur sont remplies. La date qui fait foi est celle de la réception de la dernière communication.
 
 <sup>(2)</sup> Le présent Accord reste en vigueur aussi longtemps que le Traité.
 
@@ -152,13 +150,13 @@ Appendice I
 
 # Droit suisse régissant la TVA déterminant
 
-Les art. 1, al. 1, 2, let. a et b, et 3; art. 3; art. 5 à 14; art. 15, al. 1, 2, 4 et 5; art. 16 et 17; art. 18, al. 1, 2, let. a, b et d à l; art. 19 et 20; art. 21, al. 1, 2, ch. 1 à 24 et 26 à 30, et al. 3 à 7; art. 22 et 23; art. 24, al. 1 à 5, 6, let. a à c; art. 24*a* à 36; art. 37, al. 1, 2, 3, 1<sup>re</sup> phrase, 4 et 5; art. 38 à 49; art. 63; art. 107 et 108; art. 112, al. 1, 2, 1<sup>re</sup> partie de phrase, et 3; art. 113 à 115*a*; art. 116, al. 2 de la loi du 12 juin 2009 sur la TVA[^9], y compris les ordonnances d’exécution y relatives.
+Les art. 1, al. 1, 2, let. a et b, et 3; art. 3; art. 5 à 14; art. 15, al. 1, 2, 4 et 5; art. 16 et 17; art. 18, al. 1, 2, let. a, b et d à l; art. 19 et 20; art. 21, al. 1, 2, ch. 1 à 24 et 26 à 30, et al. 3 à 7; art. 22 et 23; art. 24, al. 1 à 5, 6, let. a à c; art. 24*a* à 36; art. 37, al. 1, 2, 3, 1<sup>re</sup> phrase, 4 et 5; art. 38 à 49; art. 63; art. 107 et 108; art. 112, al. 1, 2, 1<sup>re</sup> partie de phrase, et 3; art. 113 à 115*a*; art. 116, al. 2 de la loi du 12 juin 2009 sur la TVA[^16], y compris les ordonnances d’exécution y relatives.
 
 Appendice II
 
 # Dispositions relatives à l’impôt sur les importations
 
-Les art. 50 à 62 et 64 de la loi du 12 juin 2009 sur la TVA[^10].
+Les art. 50 à 62 et 64 de la loi du 12 juin 2009 sur la TVA[^17].
 
 Appendice III
 
@@ -169,12 +167,19 @@ Appendice IV
 # Répartition des recettes de la TVA
 
 [^1]: RS 0.641.295.142
-[^2]: Nouvelle teneur selon la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
-[^3]: Introduit par la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
-[^4]: Introduit par la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
-[^5]: Introduit par la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
-[^6]: Nouvelle teneur selon la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
-[^7]: Erratum du 11 oct. 2016 (RO 2016 3415).
-[^8]: [RO 1996 1217, 2009 7107]
-[^9]: RS 641.20
-[^10]: RS 641.20
+[^2]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^3]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^4]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^5]: Nouvelle teneur selon la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
+[^6]: Introduit par la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
+[^7]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^8]: Introduit par la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
+[^9]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^10]: Introduit par la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
+[^11]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^12]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^13]: Nouvelle teneur selon la D de la Commission mixte du 29 mai 2019, en vigueur depuis le 22 déc. 2019 (RO 2019 4283).
+[^14]: Erratum du 11 oct. 2016 (RO 2016 3415).
+[^15]: [RO 1996 1217, 2009 7107]
+[^16]: RS 641.20
+[^17]: RS 641.20
