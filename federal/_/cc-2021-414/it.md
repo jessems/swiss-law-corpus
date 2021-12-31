@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/414"
 title: "Legge federale del 25 settembre 2020 sulla Scuola universitaria federale per la formazione professionale (Legge sulla SUFFP)"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2021-414-20210801-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-414-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Legge federale<br>sulla Scuola universitaria federale <br>per la formazione prof
 
 (Legge sulla SUFFP)
 
-del 25 settembre 2020 (Stato 1° agosto 2021)
+del 25 settembre 2020 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -211,11 +211,29 @@ Sono membri della Scuola:
 
 # Sezione 5: Personale e diritti sui beni immateriali
 
-###### Art. 14 e 15[^9]
+###### Art. 14 Rapporti di lavoro secondo la LPers
+
+<sup>1</sup> La Direzione della Scuola e il resto del personale sottostanno alla LPers[^9], per quanto la presente legge non disponga altrimenti.
+
+<sup>2</sup> La SUFFP è il datore di lavoro ai sensi dell’articolo 3 capoverso 2 LPers.
+
+<sup>3</sup> Per gli impiegati attivi in progetti d’insegnamento e di ricerca e per le persone che collaborano a progetti finanziati da terzi, il rapporto di lavoro a tempo determinato può essere rinnovato più volte per una durata complessiva di nove anni al massimo e disdetto secondo la procedura ordinaria.
+
+###### Art. 15 Rapporti di lavoro secondo il CO
+
+<sup>1</sup>
+
+La SUFFP può sottoporre al CO[^10] i rapporti di lavoro del personale seguente:
+
+- a. dottorandi;
+- b. impiegati che collaborano a progetti finanziati da terzi;
+- c. incaricati di corsi nell’ambito di incarichi d’insegnamento esterni.
+
+<sup>2</sup> Se è stato concluso secondo il CO, il contratto di lavoro a tempo determinato per le categorie di personale di cui al capoverso 1 può essere rinnovato più volte per una durata complessiva di nove anni al massimo e disdetto secondo la procedura ordinaria. Oltre tale durata il contratto di lavoro è considerato di durata indeterminata
 
 ###### Art. 16 Cassa pensioni
 
-<sup>1</sup> La Direzione della Scuola e il resto del personale sono assicurati presso PUBLICA secondo le disposizioni degli articoli 32*a*–32*m* LPers[^10].
+<sup>1</sup> La Direzione della Scuola e il resto del personale sono assicurati presso PUBLICA secondo le disposizioni degli articoli 32*a*–32*m* LPers[^11].
 
 <sup>2</sup> La SUFFP è considerata datore di lavoro secondo l’articolo 32*b* capoverso 2 LPers. È affiliata alla cassa di previdenza della Confederazione. È applicabile l’articolo 32*d* capoverso 3 LPers.
 
@@ -254,7 +272,7 @@ La SUFFP riscuote emolumenti per:
 
 <sup>2</sup> Gli emolumenti per le formazioni e i cicli di studio universitari sono calcolati in modo da contribuire alla copertura dei costi, senza peraltro limitare l’accesso agli studi.
 
-<sup>3</sup> Gli emolumenti per le formazioni continue sono calcolati in base ai principi di cui all’articolo 9 della legge federale del 20 giugno 2014[^11] sulla formazione continua.
+<sup>3</sup> Gli emolumenti per le formazioni continue sono calcolati in base ai principi di cui all’articolo 9 della legge federale del 20 giugno 2014[^12] sulla formazione continua.
 
 <sup>4</sup> Gli emolumenti per altre prestazioni devono coprire i costi. È ammessa una deroga a tale principio nel caso di emolumenti per prestazioni che rispondono a un interesse pubblico preponderante.
 
@@ -414,7 +432,7 @@ Nel caso di infrazioni gravi e reiterate può prevedere i seguenti provvedimenti
 
 <sup>3</sup> Per l’adempimento di compiti legali può comunicare o rendere accessibili mediante procedura di richiamo i dati contenuti nei sistemi d’informazione. I dati degni di particolare protezione e i profili della personalità sono comunicati o resi accessibili mediante procedura di richiamo unicamente ai servizi cui compete la gestione degli studi all’interno della SUFFP.
 
-<sup>4</sup> Per adempiere i propri compiti legali la SUFFP è autorizzata a utilizzare sistematicamente il numero AVS secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^12] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>4</sup> Per adempiere i propri compiti legali la SUFFP è autorizzata a utilizzare sistematicamente il numero AVS secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^13] sull’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>5</sup> Al trattamento dei dati personali del personale della SUFFP si applicano le disposizioni del diritto del personale federale.
 
@@ -436,11 +454,11 @@ Il Consiglio federale emana le disposizioni d’esecuzione per quanto la present
 
 ###### Art. 36 Modifica di un altro atto normativo
 
-...[^13]
+...[^14]
 
 ###### Art. 37 Coordinamento con la legge federale sulla protezione dei dati
 
-All’entrata in vigore della legge federale del 25 settembre 2020*[^14]* sulla protezione dei dati, le disposizioni qui appresso della presente legge avranno il tenore seguente:
+All’entrata in vigore della legge federale del 25 settembre 2020*[^15]* sulla protezione dei dati, le disposizioni qui appresso della presente legge avranno il tenore seguente:
 
 Art. 33 cpv. 1, secondo periodo e 3, secondo periodo
 
@@ -458,7 +476,7 @@ Art. 34 cpv. 1
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Date dell’entrata in vigore:[^15] <br>art. 1–13 e 16–38: 1° agosto 2021;<br>art. 14 e 15: 1° gennaio 2022
+Date dell’entrata in vigore:[^16] <br>art. 1–13 e 16–38: 1° agosto 2021;<br>art. 14 e 15: 1° gennaio 2022
 
 [^1]: RS 101
 [^2]: FF 2020 627
@@ -468,10 +486,11 @@ Date dell’entrata in vigore:[^15] <br>art. 1–13 e 16–38: 1° agosto 2021;<
 [^6]: RS 414.20
 [^7]: RS 220
 [^8]: RS 172.220.1
-[^9]: In vigore dal 1° gen. 2022.
-[^10]: RS 172.220.1
-[^11]: RS 419.1
-[^12]: RS 831.10
-[^13]: La mod. può essere consultata alla RU 2021 414.
-[^14]: RS 235.1; FF 2020 6695
-[^15]: DCF del 18 giu. 2021.
+[^9]: RS 172.220.1
+[^10]: RS 220
+[^11]: RS 172.220.1
+[^12]: RS 419.1
+[^13]: RS 831.10
+[^14]: La mod. può essere consultata alla RU 2021 414.
+[^15]: RS 235.1; FF 2020 6695
+[^16]: DCF del 18 giu. 2021.
