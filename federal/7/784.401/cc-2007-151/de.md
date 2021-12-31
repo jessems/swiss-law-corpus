@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2007-151-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-151-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Radio- und Fernsehverordnung
 
 (RTVV)
 
-vom 9. März 2007 (Stand am 1. Januar 2021)
+vom 9. März 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -921,7 +921,7 @@ Das EDA stellt der Erhebungsstelle die folgenden Angaben aus dem Informationssys
 - b. Wohnadresse;
 - c. Geburtsdatum;
 - d. Legitimationskartendaten;
-- e. Versichertennummer im Sinne von Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^80] über die Alters- und Hinterlassenenversicherung (AHVG).
+- e.[^80] AHV-Nummer.
 
 <sup>2</sup> Die Daten sind der Erhebungsstelle monatlich innerhalb der ersten drei Werktage des Monats über die Informatik- und Kommunikationsplattform des Bundes zu liefern. Jede Lieferung umfasst den vollen Datenbestand zu jedem Datenmerkmal. Das BAKOM bezeichnet in einer Weisung die anwendbaren Standards für die Datenlieferungen und für die Bereinigung von mangelhaften Datenlieferungen.
 
@@ -1768,7 +1768,7 @@ In der Sprache der jeweiligen Sprachregion:
 [^77]: SR 220
 [^78]: SR 220
 [^79]: SR 431.02
-[^80]: SR 831.10
+[^80]: Fassung gemäss Anhang Ziff. II 26 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^81]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5519).
 [^82]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
 [^83]: SR 641.20
@@ -1789,16 +1789,16 @@ In der Sprache der jeweiligen Sprachregion:
 [^98]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
 [^99]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
 [^100]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^101]: [AS 1997 2903, 1999 1845, 2001 1680, 2002 1915 Art. 20 3482, 2003 4789, 2004 4531, 2006 959 4395]
+[^101]: [AS 1997 2903; 1999 1845; 2001 1680; 2002 1915 Art. 20, 3482; 2003 4789; 2004 4531; 2006 959, 4395]
 [^102]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
 [^103]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5519).
 [^104]: AS 2007 737
-[^105]: AS 2007 787 6657, 2010 5219, 2014 3849
+[^105]: AS 2007 787 6657; 2010 5219; 2014 3849
 [^106]: AS 2010 5219
-[^107]: AS 2007 787 6657
+[^107]: AS 2007 787, 6657
 [^108]: AS 2007 787
 [^109]: AS 2007 737
-[^110]: AS 2007 787 6657, 2010 5219, 2014 3849
+[^110]: AS 2007 787 6657; 2010 5219; 2014 3849
 [^111]: AS 2007 787
 [^112]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5931).
 [^113]: Ursprünglich: Art. 83
