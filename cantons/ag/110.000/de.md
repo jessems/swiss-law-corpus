@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/2904/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/3031/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.01.2021)
+Vom 25.06.1980 (Stand 01.01.2022)
 
 Das Aargauer Volk,
 
@@ -241,7 +241,7 @@ gibt sich nachstehende Verfassung:
 <sup>1</sup> Durch Gesetz werden festgelegt:
 
 - a) die Entscheidungsbefugnisse des Erziehungsrates und seine Zuständigkeiten als vorberatendes Organ des Regierungsrates,
-- b) die Zuständigkeiten der Bezirksschulräte und der Schulpflegen.
+- b) \* die Zuständigkeiten der Bezirksschulräte und der Gemeinderäte.
 
 ###### § 32 e) Hochschulwesen
 
@@ -1209,6 +1209,7 @@ Bd. 10 S. 561
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. d) | aufgehoben | 2012/4-02 |
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. e) | aufgehoben | 2012/4-02 |
 | 28.08.2018 | 01.07.2019 | § 59 Abs. 3 | eingefügt | 2019/3-02 |
+| 10.12.2019 | 01.01.2022 | § 31 Abs. 1, lit. b) | geändert | 2021/12-02 |
 | 30.06.2020 | 01.01.2021 | § 55<sup>bis</sup> Abs. 1 | aufgehoben | 2020/15-04 |
 
 # Änderungstabelle - Nach Paragraph
@@ -1223,6 +1224,7 @@ Bd. 10 S. 561
 | § 29 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-03 |
 | § 29 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-03 |
 | § 29 Abs. 5 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-03 |
+| § 31 Abs. 1, lit. b) | 10.12.2019 | 01.01.2022 | geändert | 2021/12-02 |
 | § 34 Abs. 1 | 21.03.1995 | 14.04.1997 | geändert | 1997 S. 105 |
 | § 34 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-03 |
 | § 38<sup>bis</sup> | 16.03.1999 | 01.10.2002 | eingefügt | 2002 S. 197 |
