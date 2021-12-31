@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/5154/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/6906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative à l'exécution des peines et des mesures
 
 (OEPM)
 
-du 05.12.2017 (version entrée en vigueur le 01.01.2018)
+du 05.12.2017 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -54,6 +54,7 @@ Arrête:
 - m) garantir l'application de l'assistance de probation et des règles de conduite (art. 93s. du code pénal suisse du 21 décembre 1937, CP) ordonnées par les autorités;
 - n) statuer sur l'octroi ou la révocation, promouvoir, organiser et superviser l'exécution des peines sous forme de travail d'intérêt général, de semi-détention et de surveillance électronique;
 - o) statuer sur les demandes d'information des victimes, des proches de la victime et des tiers ayant un intérêt digne de protection, selon l'article 92a CP.
+- p) exécuter la surveillance électronique ordonnée en vertu de l'article 28c du code civil suisse du 10 décembre 1907 (CC) dans le domaine de la violence, des menaces et du harcèlement.
 
 ## 2.2 Service de la population et des migrants
 
@@ -562,9 +563,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 05.12.2017 | Acte | acte de base | 01.01.2018 | 2017_107 |
+| 25.08.2020 | Art. 2 al. 1, p) | introduit | 01.01.2022 | 2020_099 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Art. 2 al. 1, p) | introduit | 25.08.2020 | 01.01.2022 | 2020_099 |

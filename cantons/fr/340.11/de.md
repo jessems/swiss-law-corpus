@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/5154/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/6906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Straf- und Massnahmenvollzug
 
 (SMVV)
 
-vom 05.12.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 05.12.2017 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -54,6 +54,7 @@ beschliesst:
 - m) Es stellt die Umsetzung der Bewährungshilfe und der Weisungen (Art. 93 f. des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, StGB), die von den Behörden angeordnet wurden, sicher.
 - n) Es gewährt oder widerruft, fördert, organisiert und überwacht den Strafvollzug in Form von gemeinnütziger Arbeit, Halbgefangenschaft und elektronischer Überwachung.
 - o) Es entscheidet über Informationsgesuche eines Opfers, von Angehörigen eines Opfers und Drittpersonen mit einem schutzwürdigen Interesse gemäss Artikel 92a StGB.
+- p) Es vollzieht bei Gewalt, Drohungen und Nachstellungen die elektronische Überwachung gemäss Artikel 28c des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB).
 
 ## 2.2 Amt für Bevölkerung und Migration
 
@@ -562,9 +563,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 05.12.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_107 |
+| 25.08.2020 | Art. 2 Abs. 1, p) | eingefügt | 01.01.2022 | 2020_099 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Art. 2 Abs. 1, p) | eingefügt | 25.08.2020 | 01.01.2022 | 2020_099 |
