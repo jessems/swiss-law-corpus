@@ -4,16 +4,16 @@ sr: "641.811.912"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/404"
 title: "Verordnung des EFD vom 5. Mai 2000 über die Entschädigung des Bundesamt für Zoll und Grenzsicherheit für den Vollzug der Schwerverkehrsabgabe"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/404/20110101/de/xml/fedlex-data-admin-ch-eli-cc-2000-404-20110101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/404/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2000-404-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
 641.811.912
 
-Verordnung des EFD <br>über die Entschädigung der Zollverwaltung <br>für den Vollzug der Schwerverkehrsabgabe
+Verordnung des EFD <br>über die Entschädigung des Bundesamts für Zoll und Grenzsicherheit für den Vollzug der Schwerverkehrsabgabe
 
-vom 5. Mai 2000 (Stand am 1. Januar 2011)
+vom 5. Mai 2000 (Stand am 1. Januar 2022) (Stand am 1. Januar 2022)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -23,7 +23,7 @@ verordnet:
 
 ###### Art. 1[^2]
 
-Die Zollverwaltung erhält 5 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für den Aufwand beim Vollzug der Gesetzgebung über die leistungsabhängige Schwerverkehrsabgabe.
+Das Bundesamt für Zoll und Grenzsicherheit[^3] erhält 5 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für den Aufwand beim Vollzug der Gesetzgebung über die leistungsabhängige Schwerverkehrsabgabe.
 
 ###### Art. 2
 
@@ -31,3 +31,4 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
 [^1]: SR 641.811
 [^2]: Fassung gemäss Ziff. I der V des EFD vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5059).
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
