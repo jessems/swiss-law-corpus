@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/348"
 title: "Verordnung vom 19. Mai 2010 über die Produktesicherheit (PrSV)"
 short: "PrSV"
 lang: "de"
-version: "2018-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20180421/de/xml/fedlex-data-admin-ch-eli-cc-2010-348-20180421-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-348-20220101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Produktesicherheit
 
 (PrSV)
 
-vom 19. Mai 2010 (Stand am 21. April 2018)
+vom 19. Mai 2010 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf den Artikel 4 Absatz 1, die Artikel 7, 9 und 14 Absatz 1 des <br>Bundesgesetzes vom 12. Juni 2009[^1] über die Produktesicherheit (PrSG), <br>in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^2] über die technischen Handelshemmnisse (THG),
+gestützt auf den Artikel 4 Absatz 1, die Artikel 7, 9 und 14 Absatz 1 <br>des Bundesgesetzes vom 12. Juni 2009[^1] über die Produktesicherheit (PrSG), <br>in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^2] <br>über die technischen Handelshemmnisse (THG),
 
 verordnet:
 
@@ -150,7 +150,7 @@ Die Kontrolle über die Einhaltung der Vorschriften über das Inverkehrbringen o
 
 <sup>3</sup> Das WBF kann andere Behörden und Organisationen zur Mitwirkung heranziehen und mit ihnen entsprechende Vereinbarungen abschliessen.
 
-<sup>4</sup> Die Kontrollorgane können von der Eidgenössischen Zollverwaltung für eine beschränkte Dauer Meldungen über die Einfuhr genau bezeichneter Produkte verlangen.
+<sup>4</sup> Die Kontrollorgane können vom Bundesamt für Zoll und Grenzsicherheit[^13] für eine beschränkte Dauer Meldungen über die Einfuhr genau bezeichneter Produkte verlangen.
 
 ###### Art. 22 Aufgaben und Befugnisse der Kontrollorgane
 
@@ -194,7 +194,7 @@ Sie ordnen die erforderlichen Massnahmen nach Artikel 10 Absätze 3 und 4 PrSG a
 
 ###### Art. 23 Verfahren der Kontrollorgane
 
-Das Bundesgesetz vom 20. Dezember 1968[^13] über das Verwaltungsverfahren ist auch für Kontrollorgane, die nicht dem öffentlichen Recht unterstehen, anwendbar.
+Das Bundesgesetz vom 20. Dezember 1968[^14] über das Verwaltungsverfahren ist auch für Kontrollorgane, die nicht dem öffentlichen Recht unterstehen, anwendbar.
 
 ###### Art. 24 Koordination und Information der Kontrollorgane
 
@@ -231,7 +231,7 @@ Die Behörden erheben Gebühren für:
 Die folgenden Gebühren werden nach dem Zeitaufwand bemessen:
 
 - a. die Gebühren nach Artikel 27;
-- b. die Gebühren für die Bezeichnung und die Kontrollen von Konformitätsbewertungsstellen nach den Artikeln 24–33 AkkBV[^14], die sich auf Produkte nach diesem Abschnitt beziehen;
+- b. die Gebühren für die Bezeichnung und die Kontrollen von Konformitätsbewertungsstellen nach den Artikeln 24–33 AkkBV[^15], die sich auf Produkte nach diesem Abschnitt beziehen;
 
 <sup>2</sup> Der Stundenansatz beträgt 200 Franken.
 
@@ -239,7 +239,7 @@ Die folgenden Gebühren werden nach dem Zeitaufwand bemessen:
 
 ###### Art. 29 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^15] (AllgGebV).
+<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^16] (AllgGebV).
 
 <sup>2</sup> Für die Kontrollen und die Verfügungen der Kontrollorgane nach Artikel 20 gelten die Artikel 2 und 6–14 AllgGebV sinngemäss.
 
@@ -269,32 +269,33 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 12. Juni 1995[^16] über die Sicherheit von technischen Einrichtungen und Geräten;
-- 2. Verordnung des EVD vom 12. Juni 1995[^17] über die Verfahren der Konformitätsbewertung von Gasgeräten und persönlichen Schutzausrüstungen;
-- 3. Verordnung des EVD vom 16. Juni 2006[^18] über die Gebühren für technische Einrichtungen und Geräte.
+- 1. Verordnung vom 12. Juni 1995[^17] über die Sicherheit von technischen Einrichtungen und Geräten;
+- 2. Verordnung des EVD vom 12. Juni 1995[^18] über die Verfahren der Konformitätsbewertung von Gasgeräten und persönlichen Schutzausrüstungen;
+- 3. Verordnung des EVD vom 16. Juni 2006[^19] über die Gebühren für technische Einrichtungen und Geräte.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^19]
+…[^20]
 
 [^1]: SR 930.11
 [^2]: SR 946.51
 [^3]: Aufgehoben durch Art. 7 der Gasgeräteverordnung 25. Okt. 2017, mit Wirkung seit 21. April 2018 (AS 2017 5865).
 [^4]: Aufgehoben durch Art. 7 der Gasgeräteverordnung 25. Okt. 2017, mit Wirkung seit 21. April 2018 (AS 2017 5865).
 [^5]: SR 819.14
-[^6]: [AS 1999 1875, 2000 187 Art. 22 Abs. 1 Ziff. 6, 2005 4265, 2008 1785 Anhang 2 Ziff. 2, 2010 2583 Anhang 4 Ziff. II 7, 2011 1755 Ziff. III. AS 2016 219 Art. 9]. Siehe heute: die V vom 25. Nov. 2015 über die Sicherheit von Aufzügen (SR 930.112).
+[^6]: [AS 1999 1875; 2000 187 Art. 22 Abs. 1 Ziff. 6; 2005 4265; 2008 1785 Anhang 2 Ziff. 2; 2010 2583 Anhang 4 Ziff. II 7; 2011 1755 Ziff. III. AS 2016 219 Art. 9]. Siehe heute: die V vom 25. Nov. 2015 über die Sicherheit von Aufzügen (SR 930.112).
 [^7]: SR 930.116.Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 21. April 2018 angepasst.
 [^8]: [AS 2003 38, 2010 2583 Anhang 4 Ziff. II 5, 2015 1903 Anhang 6 Ziff. 6. AS 2016 233 Art. 7 Abs. 1]. Siehe heute: die Druckgeräteverordnung vom 25. Nov. 2015 (SR 930.114).
-[^9]: [AS 2003 107, 2010 2583 Anhang 4 Ziff. II 6. AS 2016 227 Art. 7]. Siehe heute: die Druckbehälterverordnung vom 25. Nov. 2015 (SR 930.113).
+[^9]: [AS 2003 107; 2010 2583 Anhang 4 Ziff. II 6. AS 2016 227 Art. 7]. Siehe heute: die Druckbehälterverordnung vom 25. Nov. 2015 (SR 930.113).
 [^10]: SR 930.115. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 21. April 2018 angepasst.
 [^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^12]: SR 822.11
-[^13]: SR 172.021
-[^14]: SR 946.512
-[^15]: SR 172.041.1
-[^16]: [AS 1995 2770,1996 1867, 2000 187 Art. 21 Ziff. 8, 22 Abs. 1 Ziff. 5, 2002 853, 2008 1785 Anhang 2 Ziff. 1]
-[^17]: [AS 1995 2783, 2009 2571]
-[^18]: [AS 2006 2681]
-[^19]: Die Änd. können unter AS 2010 2583 konsultiert werden.
+[^13]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^14]: SR 172.021
+[^15]: SR 946.512
+[^16]: SR 172.041.1
+[^17]: [AS 1995 2770;1996 1867; 2000 187 Art. 21 Ziff. 8; 22 Abs. 1 Ziff. 5; 2002 853; 2008 1785 Anhang 2 Ziff. 1]
+[^18]: [AS 1995 2783; 2009 2571]
+[^19]: [AS 2006 2681]
+[^20]: Die Änd. können unter AS 2010 2583 konsultiert werden.
