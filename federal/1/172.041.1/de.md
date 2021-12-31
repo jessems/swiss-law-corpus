@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/677"
 title: "Allgemeine Gebührenverordnung vom 8. September 2004 (AllgGebV)"
 short: "AllgGebV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2004-677-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-677-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Allgemeine Gebührenverordnung
 
-(AllgGebV)**[^1]**
+(AllgGebV)[^1]
 
-vom 8. September 2004 (Stand am 1. Januar 2013)
+vom 8. September 2004 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes<br>vom 21. März 1997[^2] (RVOG),
+gestützt auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes <br>vom 21. März 1997[^2] (RVOG),
 
 verordnet:
 
@@ -40,20 +40,22 @@ verordnet:
 
 <sup>2</sup> Haben mehrere Personen gemeinsam eine Verfügung veranlasst oder eine Dienstleistung beansprucht, so haften sie für die Gebühr solidarisch.
 
-###### Art. 3 Verzicht auf Gebührenerhebung
+###### Art. 3[^3] Keine Gebührenerhebung
 
-<sup>1</sup> Die Bundesverwaltung erhebt keine Gebühren von interkantonalen Organen, Kantonen und Gemeinden, soweit diese Gegenrecht gewähren.
-
-<sup>2</sup>
+<sup>1</sup>
 
 Auf die Gebührenerhebung kann verzichtet werden, wenn:
 
 - a. ein überwiegendes öffentliches Interesse an der Verfügung oder Dienstleistung besteht; oder
 - b. es sich um Verfügungen oder Dienstleistungen mit geringem Aufwand, insbesondere um einfache Auskünfte, handelt.
 
-###### Art. 4 Bemessungsgrundlage
+<sup>2</sup> Die Bundesverwaltung erhebt keine Gebühren von interkantonalen Organen, Kantonen und Gemeinden, soweit diese Gegenrecht gewähren.
 
-<sup>1</sup> Gebühren werden so bemessen, dass der Gesamtertrag der Gebühren die Gesamtkosten einer Verwaltungseinheit nicht übersteigt.
+<sup>3</sup> Einheiten der zentralen Bundesverwaltung stellen untereinander keine Gebühren in Rechnung.
+
+###### Art. 4 Bemessungsgrundlagen für Gebührenregelungen[^4]
+
+<sup>1</sup> Die Gebührenbemessung wird so geregelt, dass der Gesamtertrag der Gebühren die Gesamtkosten einer Verwaltungseinheit nicht übersteigt.[^5]
 
 <sup>2</sup>
 
@@ -66,13 +68,17 @@ Die Gesamtkosten setzen sich zusammen aus:
 
 <sup>3</sup> Die Eidgenössische Finanzverwaltung (EFV) berechnet jährlich die direkten Personal- und Arbeitsplatzkosten der Bundesverwaltung.
 
-###### Art. 5 Festlegung der Gebührenansätze
+###### Art. 5 Gebührenansätze in Gebührenregelungen[^6]
 
 <sup>1</sup> Die Gebührenansätze werden nach Zeitaufwand oder pauschal festgelegt.
 
 <sup>2</sup> Bei der Festlegung der Höhe der Gebührenansätze werden das öffentliche Interesse und das Interesse oder der Nutzen der gebührenpflichtigen Person berücksichtigt.
 
 <sup>3</sup> Für Verfügungen und Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit kann ein spezialrechtlicher Zuschlag zum ordentlichen Gebührenansatz vorgesehen werden.
+
+###### Art. 5a[^7] Konsultation der Preisüberwachung zu Gebührenregelungen
+
+Bei der Vorbereitung von Anträgen zum Erlass oder zur Änderung von Gebührenregelungen lädt die federführende Verwaltungseinheit die Preisüberwachung unter Ansetzung angemessener Fristen zur Stellungnahme ein.
 
 ###### Art. 6 Auslagen
 
@@ -129,9 +135,11 @@ Die Gebühr wird fällig:
 
 <sup>2</sup> Die Zahlungsfrist beträgt 30 Tage ab Fälligkeit. Die Verwaltungseinheit kann in besonderen Fällen die Zahlungsfrist verlängern.
 
-<sup>3</sup> Nach Ablauf der Zahlungsfrist setzt die Verwaltungseinheit der gebührenpflichtigen Person in der Regel mit eingeschriebenem Brief eine Nachfrist von 20 Tagen und weist sie darauf hin, dass nach Ablauf dieser Nachfrist die EFV mit dem Eintreiben der Forderung beauftragt wird.
+<sup>3</sup> Nach Ablauf der Zahlungsfrist setzt die Verwaltungseinheit der gebührenpflichtigen Person schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, eine Nachfrist von 20 Tagen. Sie weist die gebührenpflichtige Person darauf hin, dass nach Ablauf der Nachfrist die EFV mit dem Eintreiben der Forderung beauftragt wird.[^8]
 
 <sup>4</sup> Mit dem Ansetzen der Nachfrist wird die gebührenpflichtige Person in Verzug gesetzt. Der Verzugszins beträgt fünf Prozent.
+
+<sup>5</sup> Für die Nachfristansetzung kann in der Gebührenregelung eine Mahngebühr vorgesehen werden. Deren Höhe bemisst sich nach dem zusätzlichen Zeitaufwand zuzüglich Übermittlungskosten.[^9]
 
 ###### Art. 13 Stundung, Herabsetzung und Erlass
 
@@ -147,7 +155,7 @@ Die Verwaltungseinheit kann die Gebühr wegen Bedürftigkeit der gebührenpflich
 
 ###### Art. 15 Änderung bisherigen Rechts
 
-…[^3]
+…[^10]
 
 ###### Art. 16 Übergangsbestimmung
 
@@ -159,4 +167,11 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 [^1]: Fassung gemäss Anhang Ziff. 1 der Gebührenverordnung SBFI vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2639).
 [^2]: SR 172.010
-[^3]: Die Änderung kann unter AS 2004 4471 konsultiert werden.
+[^3]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 771).
+[^4]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 771).
+[^5]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 771).
+[^6]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 771).
+[^7]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 771).
+[^8]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 771).
+[^9]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 771).
+[^10]: Die Änderung kann unter AS 2004 4471 konsultiert werden.
