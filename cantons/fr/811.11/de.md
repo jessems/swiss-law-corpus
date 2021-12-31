@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27732/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
 format: "pdf"
 ---
 
 811.11
 Verordnung über den Bodenschutz
-vom 20.08.2002 (Fassung in Kraft getreten am 01.04.2019)
+vom 20.08.2002 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 33, 34, 35 und 42 des Bundesgesetzes vom 7. Oktober
@@ -32,8 +32,8 @@ Die Vollzugsorgane für die Bestimmungen über den Bodenschutz sind:
 a) die Raumplanungs-, Umwelt- und Baudirektion;
 b) die Direktion der Institutionen und der Land- und Forstwirtschaft;
 c) das Amt für Umwelt;
-d) das Amt für Landwirtschaft (LwA);
-e) das Landwirtschaftliche Institut des Kantons Freiburg;
+d) …
+e) Grangeneuve;
 f)
 das Amt für Wald und Natur;
 g) …
@@ -73,8 +73,7 @@ und Artikel 10 VBBo für Waldböden sowie für landwirtschaftliche Böden bei
 physikalischen oder chemischen Belastungen, die auf die landwirtschaftliche
 Nutzung zurückzuführen sind.
 2
-Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem
-Amt für Landwirtschaft oder dem Amt für Wald und Natur delegieren.
+Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle Grangeneuve oder dem Amt für Wald und Natur delegieren.
 Art. 5
 Aufgaben des Amts für Umwelt
 1
@@ -87,40 +86,37 @@ Es sorgt für die Anwendung der VBBo bei Bodenveränderungen auf Baustellen in e
 Es gewährleistet die Koordination mit dem Kataster der belasteten
 Standorte.
 Art. 6
-Aufgaben des Amts für Landwirtschaft
+
+…
+
+Art. 7
+Aufgaben von Grangeneuve
 1
-Das Amt für Landwirtschaft wirkt beim Vollzug von Artikel 4 Abs. 1 und 3,
-Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo bei landwirtschaftlichen Böden mit, indem es die im Rahmen des ökologischen Leistungsnachweises erforderlichen Kontrollen durchführt.
-2
-Es achtet auf die Anwendung der VBBo bei Bodenveränderungen auf Baustellen in Landwirtschaftszonen. Zu diesem Zweck kann es vom Bauherrn
-eine bodenkundliche Baubegleitung durch eine Fachstelle verlangen.
+Grangeneuve übernimmt die Aufgaben, die zur Vermeidung von physikalischen Bodenbelastungen auf landwirtschaftlichen Böden (Anbautechnik, aktive Massnahmen usw.) und von chemischen Bodenbelastungen, die durch
+die landwirtschaftliche Nutzung verursacht werden können, erforderlich sind.
+
 2
 
 811.11
 
 Bodenschutz – V
 
-Es prüft vor der Genehmigung durch die Direktion der Institutionen und
-der Land- und Forstwirtschaft, ob insbesondere bei Güterzusammenlegungen
-aktive Bodenschutzmassnahmen gegen die Erosion in die Meliorationsprojekte integriert wurden.
-3
-Es begutachtet die Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
-2bis
-
-Art. 7
-
-Aufgaben des Landwirtschaftlichen Instituts des Kantons Freiburg
-1
-Das Landwirtschaftliche Institut des Kantons Freiburg übernimmt die Aufgaben, die zur Vermeidung von physikalischen Bodenbelastungen auf landwirtschaftlichen Böden (Anbautechnik, aktive Massnahmen usw.) und von
-chemischen Bodenbelastungen, die durch die landwirtschaftliche Nutzung
-verursacht werden können, erforderlich sind.
-2
 Es vollzieht die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel 5, Artikel 8
-Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für landwirtschaftliche Böden, mit
-Ausnahme der Kontrolle der Bodenschutzmassnahmen im Rahmen des ökologischen Leistungsnachweises.
+Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für landwirtschaftliche Böden.
 3
 Es kontrolliert die Düngerbilanzen für diejenigen Flächen, die für die Ausbringung des aus rezykliertem organischem Material bestehenden Düngers
 notwendig sind, namentlich im Rahmen der Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
+4
+Es achtet auf die Anwendung der VBBo bei Bodenveränderungen auf Baustellen in Landwirtschaftszonen. Zu diesem Zweck kann es vom Bauherrn
+eine bodenkundliche Baubegleitung durch eine Fachstelle verlangen.
+5
+Es prüft vor der Genehmigung durch die Direktion der Institutionen und der
+Land- und Forstwirtschaft, ob insbesondere bei Güterzusammenlegungen aktive Bodenschutzmassnahmen gegen die Erosion in die Meliorationsprojekte
+integriert wurden.
+6
+Es begutachtet die Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
+2
+
 Art. 8
 Aufgaben des Amts für Wald und Natur
 1
@@ -139,6 +135,13 @@ Aufgaben des Bau- und Raumplanungsamts
 1
 Das Bau- und Raumplanungsamt achtet in Zusammenarbeit mit den betroffenen Dienststellen auf die Berücksichtigung der im kantonalen Richtplan genannten Grundsätze, insbesondere zur Dimensionierung der Bauzonen und
 zur Erhaltung der guten Ackerböden und Waldflächen.
+Art. 11
+Koordination
+1
+In der Koordinationsgruppe für den Boden sind das Amt für Umwelt, Grangeneuve, das Bau- und Raumplanungsamt und das Amt für Wald und Natur
+vertreten. Sie erarbeitet das kantonale Bodenschutzkonzept nach den Zielen
+und Grundsätzen des kantonalen Richtplans und nach den Ergebnissen des
+Bodenbeobachtungsnetzes.
 
 3
 
@@ -146,20 +149,13 @@ zur Erhaltung der guten Ackerböden und Waldflächen.
 
 Bodenschutz – V
 
-Art. 11
-Koordination
-1
-In der Koordinationsgruppe für den Boden sind das Amt für Umwelt, das
-Landwirtschaftliche Institut des Kantons Freiburg, das Amt für Landwirtschaft, das Bau- und Raumplanungsamt und das Amt für Wald und Natur
-vertreten. Sie erarbeitet das kantonale Bodenschutzkonzept nach den Zielen
-und Grundsätzen des kantonalen Richtplans und nach den Ergebnissen des
-Bodenbeobachtungsnetzes.
-2
 Der dem Amt für Umwelt angegliederte Koordinator für den Boden sorgt
 für die allgemeine Koordination des qualitativen und quantitativen Bodenschutzes, welche die notwendigen Beziehungen zu den anderen Kantonen
 und den Bundesbehörden umfasst.
 3
 Die Aufgaben des Koordinators für den Boden werden in einem Pflichtenheft festgelegt und von den zuständigen Direktionen genehmigt.
+2
+
 Art. 12
 Inkrafttreten
 1
@@ -196,6 +192,17 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -221,6 +228,17 @@ Art. 1 Abs. 1, f)
 Art. 4 Abs. 2
 Art. 8
 Art. 8 Abs. 1
+Art. 11 Abs. 1
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, e)
+Art. 4 Abs. 2
+Art. 6
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
 Art. 11 Abs. 1
 
 Änderungstyp
@@ -248,6 +266,17 @@ geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 Inkrafttreten
 01.09.2002
@@ -274,6 +303,17 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2002_081
@@ -300,48 +340,37 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 
 Inkrafttreten
 01.09.2002
 01.01.2003
 01.01.2003
 01.03.2007
+01.01.2022
+01.01.2022
 01.04.2019
 01.01.2003
-01.01.2003
-01.01.2003
-01.04.2019
-01.01.2003
-01.01.2003
-01.01.2003
-01.03.2007
-01.01.2003
-01.01.2003
-01.04.2019
-01.04.2019
-01.01.2003
-01.03.2007
 
 Quelle (ASF seit 2002)
 2002_081
 2002_120
 2003_054
 2007_044
+2021_186
+2021_186
 2019_023
 2002_120
-2002_120
-2003_054
-2019_023
-2002_120
-2002_120
-2003_054
-2007_044
-2002_120
-2002_120
-2019_023
-2019_023
-2002_120
-2007_044
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -349,63 +378,30 @@ Erlass
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, e)
 Art. 1 Abs. 1, f)
 Art. 3
-Art. 4
-Art. 4
-Art. 4 Abs. 2
-Art. 5
-Art. 6
-Art. 6
-Art. 6
-Art. 7
-Art. 8
-Art. 8
-Art. 8 Abs. 1
-Art. 9
-Art. 9
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
 aufgehoben
+geändert
+geändert
+geändert
 
 Beschluss
 20.08.2002
 14.11.2002
 08.04.2003
 27.03.2007
+14.12.2021
+14.12.2021
 02.04.2019
 14.11.2002
-14.11.2002
-08.04.2003
-02.04.2019
-14.11.2002
-14.11.2002
-08.04.2003
-27.03.2007
-14.11.2002
-14.11.2002
-02.04.2019
-02.04.2019
-14.11.2002
-27.03.2007
 
 5
 
@@ -413,10 +409,32 @@ Beschluss
 
 Bodenschutz – V
 Berührtes Element
+Art. 4
+Art. 4
+Art. 4 Abs. 2
+Art. 4 Abs. 2
+Art. 5
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 7
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
+Art. 8
+Art. 8
+Art. 8 Abs. 1
+Art. 9
+Art. 9
 Art. 10
 Art. 11
 Art. 11
 Art. 11
+Art. 11 Abs. 1
 Art. 11 Abs. 1
 
 Änderungstyp
@@ -425,26 +443,114 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
+14.11.2002
+08.04.2003
+02.04.2019
+14.12.2021
+14.11.2002
+14.11.2002
+08.04.2003
+27.03.2007
+14.12.2021
+14.11.2002
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.11.2002
+02.04.2019
+02.04.2019
+14.11.2002
+27.03.2007
 14.11.2002
 14.11.2002
 08.04.2003
 27.03.2007
 02.04.2019
+14.12.2021
 
 6
 
 Inkrafttreten
 01.01.2003
 01.01.2003
+01.04.2019
+01.01.2022
+01.01.2003
+01.01.2003
+01.01.2003
+01.03.2007
+01.01.2022
+01.01.2003
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2003
+01.04.2019
+01.04.2019
+01.01.2003
+01.03.2007
+01.01.2003
+01.01.2003
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
 
 Quelle (ASF seit 2002)
+2002_120
+2003_054
+2019_023
+2021_186
+2002_120
+2002_120
+2003_054
+2007_044
+2021_186
+2002_120
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2002_120
+2019_023
+2019_023
+2002_120
+2007_044
 2002_120
 2002_120
 2003_054
 2007_044
 2019_023
+2021_186

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27732/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
 format: "pdf"
 ---
 
 811.11
 Ordonnance sur la protection des sols
-du 20.08.2002 (version entrée en vigueur le 01.04.2019)
+du 20.08.2002 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 33, 34, 35 et 42 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE);
@@ -33,8 +33,8 @@ sont:
 a) la Direction de l'aménagement, de l'environnement et des constructions;
 b) la Direction des institutions, de l'agriculture et des forêts;
 c) le Service de l'environnement (SEn);
-d) le Service de l'agriculture (SAgri);
-e) l'Institut agricole de l'Etat de Fribourg, à Grangeneuve (IAG);
+d) …
+e) Grangeneuve;
 f)
 le Service des forêts et de la nature (SFN);
 g) …
@@ -74,8 +74,8 @@ des forêts
 La Direction des institutions, de l'agriculture et des forêts prend les décisions prévues à l'article 6 al. 2, à l'article 8 al. 3 et 4, à l'article 9 al. 2 et à l'ar ticle 10 OSol pour les sols forestiers; elle fait de même pour les sols agricoles
 lors d'atteintes physiques ou d'atteintes chimiques d'origine agricole.
 2
-Elle peut déléguer certaines décisions au SAgri ou au SFN pour les cas cités
-à l'alinéa 1.
+Elle peut déléguer certaines décisions à Grangeneuve ou au SFN pour les
+cas cités à l'alinéa 1.
 Art. 5
 Tâches du SEn
 1
@@ -86,13 +86,18 @@ zone à bâtir. Il peut imposer à cet effet au maître d'ouvrage un suivi pédo
 3
 Il assure la coordination avec le cadastre des sites pollués.
 Art. 6
-Tâches du SAgri
+
+…
+
+Art. 7
+Tâches de Grangeneuve
 1
-Le SAgri participe à l'exécution de l'article 4 al. 1 et 3, de l'article 5, de l'article 8 al. 1 et 2 et de l'article 9 al. 1 OSol pour les sols agricoles, par les
-contrôles effectués dans le cadre des prestations écologiques requises.
+Grangeneuve assume les tâches de prévention en matière de lutte contre les
+atteintes physiques des sols agricoles (techniques culturales, mesures actives,
+etc.) et contre les pollutions d'origine agricole.
 2
-Il veille à l'application de l'OSol pour les sols modifiés lors de chantiers en
-zone agricole. Il peut imposer à cet effet au maître d'ouvrage un suivi pédologique du chantier par une instance spécialisée.
+Il est l'organe d'exécution de l'article 4 al. 1 et 3, de l'article 5, de l'article 8
+al. 1 et 2 et de l'article 9 al. 1 OSol pour les sols agricoles.
 
 2
 
@@ -100,27 +105,21 @@ zone agricole. Il peut imposer à cet effet au maître d'ouvrage un suivi pédol
 
 Protection des sols – O
 
-Il vérifie que les mesures actives de protection des sols contre l'érosion ont
-été intégrées dans les projets d'améliorations foncières, notamment de remaniements parcellaires, avant leur approbation par la Direction des institutions,
-de l'agriculture et des forêts.
-3
-Il est l'organe de préavis lors des demandes de permis de construire d'installations d'élevage d'animaux de rente.
-2bis
-
-Art. 7
-Tâches de l'IAG
-1
-L'IAG assume les tâches de prévention en matière de lutte contre les atteintes physiques des sols agricoles (techniques culturales, mesures actives,
-etc.) et contre les pollutions d'origine agricole.
-2
-Il est l'organe d'exécution de l'article 4 al. 1 et 3, de l'article 5, de l'article 8
-al. 1 et 2 et de l'article 9 al. 1 OSol pour les sols agricoles, à l'exception du
-contrôle des mesures de protection des sols prévues dans les prestations écologiques requises.
-3
 Il contrôle les bilans de fumure pour les surfaces nécessaires à l'épandage
 des engrais provenant de matières organiques recyclées, notamment dans le
 cadre des demandes de permis de construire pour les installations d'élevage
 d'animaux de rente.
+4
+Il veille à l'application de l'OSol pour les sols modifiés lors de chantiers en
+zone agricole. Il peut imposer à cet effet au maître d'ouvrage un suivi pédologique du chantier par une instance spécialisée.
+5
+Il vérifie que les mesures actives de protection des sols contre l'érosion ont
+été intégrées dans les projets d'améliorations foncières, notamment de remaniements parcellaires, avant leur approbation par la Direction des institutions,
+de l'agriculture et des forêts.
+6
+Il est l'organe de préavis lors des demandes de permis de construire d'installations d'élevage d'animaux de rente.
+3
+
 Art. 8
 Tâches du SFN
 1
@@ -143,20 +142,20 @@ Art. 11
 Coordination
 1
 Le groupe de coordination pour le sol est composé de représentants du SEn,
-de l'IAG, du SAgri, du SeCA et du SFN. Il établit le concept cantonal de protection des sols, selon les buts et principes fixés dans le plan directeur cantonal et selon les résultats du réseau de surveillance.
-3
-
-811.11
-
-Protection des sols – O
-
+de Grangeneuve, du SeCA et du SFN. Il établit le concept cantonal de protection des sols, selon les buts et principes fixés dans le plan directeur cantonal
+et selon les résultats du réseau de surveillance.
+2
 Le coordinateur Sol, rattaché au SEn, est chargé de la coordination générale
 en matière de protection qualitative et quantitative des sols, qui prend en
 compte les relations nécessaires avec les autres cantons et les instances fédérales.
 3
 Les tâches incombant au coordinateur Sol sont fixées dans un cahier des
 charges approuvé par les Directions compétentes.
-2
+3
+
+811.11
+
+Protection des sols – O
 
 Art. 12
 Entrée en vigueur
@@ -197,6 +196,17 @@ Elément touché
 02.04.2019
 02.04.2019
 02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 
 Acte
 Art. 1
@@ -221,6 +231,17 @@ Art. 1 al. 1, f)
 Art. 4 al. 2
 Art. 8
 Art. 8 al. 1
+Art. 11 al. 1
+Art. 1 al. 1, d)
+Art. 1 al. 1, e)
+Art. 4 al. 2
+Art. 6
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 7 al. 6
 Art. 11 al. 1
 
 Type de
@@ -249,6 +270,17 @@ modifié
 titre modifié
 modifié
 modifié
+abrogé
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 
 Entrée en
 vigueur
@@ -276,6 +308,17 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -285,19 +328,8 @@ vigueur
 01.01.2003
 01.01.2003
 01.03.2007
-01.04.2019
-01.01.2003
-01.01.2003
-01.01.2003
-01.04.2019
-01.01.2003
-01.01.2003
-01.01.2003
-01.03.2007
-01.01.2003
-01.01.2003
-01.04.2019
-01.04.2019
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -325,6 +357,17 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
@@ -332,19 +375,8 @@ Acte
 Art. 1
 Art. 1
 Art. 1
-Art. 1 al. 1, f)
-Art. 3
-Art. 4
-Art. 4
-Art. 4 al. 2
-Art. 5
-Art. 6
-Art. 6
-Art. 6
-Art. 7
-Art. 8
-Art. 8
-Art. 8 al. 1
+Art. 1 al. 1, d)
+Art. 1 al. 1, e)
 
 Type de
 modification
@@ -352,18 +384,7 @@ acte de base
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
+abrogé
 modifié
 
 Adoption
@@ -371,19 +392,8 @@ Adoption
 14.11.2002
 08.04.2003
 27.03.2007
-02.04.2019
-14.11.2002
-14.11.2002
-08.04.2003
-02.04.2019
-14.11.2002
-14.11.2002
-08.04.2003
-27.03.2007
-14.11.2002
-14.11.2002
-02.04.2019
-02.04.2019
+14.12.2021
+14.12.2021
 
 5
 
@@ -391,24 +401,34 @@ Adoption
 2002_120
 2003_054
 2007_044
-2019_023
-2002_120
-2002_120
-2003_054
-2019_023
-2002_120
-2002_120
-2003_054
-2007_044
-2002_120
-2002_120
-2019_023
-2019_023
+2021_186
+2021_186
 
 811.11
 
 Protection des sols – O
 Elément touché
+Art. 1 al. 1, f)
+Art. 3
+Art. 4
+Art. 4
+Art. 4 al. 2
+Art. 4 al. 2
+Art. 5
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 7
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 7 al. 6
+Art. 8
+Art. 8
+Art. 8 al. 1
 Art. 9
 Art. 9
 Art. 10
@@ -416,9 +436,31 @@ Art. 11
 Art. 11
 Art. 11
 Art. 11 al. 1
+Art. 11 al. 1
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
 modifié
 abrogé
 modifié
@@ -426,8 +468,30 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Adoption
+02.04.2019
+14.11.2002
+14.11.2002
+08.04.2003
+02.04.2019
+14.12.2021
+14.11.2002
+14.11.2002
+08.04.2003
+27.03.2007
+14.12.2021
+14.11.2002
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.11.2002
+02.04.2019
+02.04.2019
 14.11.2002
 27.03.2007
 14.11.2002
@@ -435,11 +499,33 @@ Adoption
 08.04.2003
 27.03.2007
 02.04.2019
+14.12.2021
 
 6
 
 Entrée en
 vigueur
+01.04.2019
+01.01.2003
+01.01.2003
+01.01.2003
+01.04.2019
+01.01.2022
+01.01.2003
+01.01.2003
+01.01.2003
+01.03.2007
+01.01.2022
+01.01.2003
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2003
+01.04.2019
+01.04.2019
 01.01.2003
 01.03.2007
 01.01.2003
@@ -447,8 +533,30 @@ vigueur
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
 
 Source (ROF depuis 2002)
+2019_023
+2002_120
+2002_120
+2003_054
+2019_023
+2021_186
+2002_120
+2002_120
+2003_054
+2007_044
+2021_186
+2002_120
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2002_120
+2019_023
+2019_023
 2002_120
 2007_044
 2002_120
@@ -456,3 +564,4 @@ Source (ROF depuis 2002)
 2003_054
 2007_044
 2019_023
+2021_186
