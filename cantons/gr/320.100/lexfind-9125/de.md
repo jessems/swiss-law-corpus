@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.100"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/48414/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Zivilprozessordnung (EGzZPO)
-Vom 16. Juni 2010 (Stand 1. Januar 2017)
+Vom 16. Juni 2010 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -29,9 +29,11 @@ Dieses Gesetz enthält die kantonalen Ausführungsbestimmungen zur Schweizerisch
 Es regelt die Zuständigkeit der Schlichtungsbehörden und der Gerichte auf dem
 Gebiet der Zivilgerichtsbarkeit.
 3
-Die Organisation der Schlichtungsbehörden und Gerichte richtet sich nach dem Gerichtsorganisationsgesetz5), soweit die ZPO oder dieses Gesetz keine Regelung enthalten.
+Die Organisation der Schlichtungsbehörden und Gerichte richtet sich nach dem
+Gerichtsorganisationsgesetz5), soweit die ZPO oder dieses Gesetz keine Regelung
+enthalten.
 4
-Das kantonale Zivilrecht sowie die zivilrechtlichen Zuständigkeiten von Verwal tungsbehörden richten sich nach der Einführungsgesetzgebung zum ZGB 6) und zum
+Das kantonale Zivilrecht sowie die zivilrechtlichen Zuständigkeiten von Verwaltungsbehörden richten sich nach der Einführungsgesetzgebung zum ZGB 6) und zum
 OR7).
 
 1)
@@ -58,14 +60,14 @@ BR 210.200
 Art. 2
 Verfahrenssprache
 1
-Die Verfahrenssprachen der Schlichtungsbehörden und der Zivilgerichte im Kanton
-Graubünden richten sich nach dem kantonalen Sprachengesetz 4).
+Die Verfahrenssprachen der Schlichtungsbehörden und der Zivilgerichte im
+Kanton Graubünden richten sich nach dem kantonalen Sprachengesetz8).
 
 2. Zuständigkeit der Schlichtungsbehörden und Zivilgerichte
 Art. 3
 Schlichtungsbehörden
 1
-Die Aufgaben der Schlichtungsbehörde gemäss Zivilprozessordnung 5) obliegen:
+Die Aufgaben der Schlichtungsbehörde gemäss Zivilprozessordnung9) obliegen:
 a)
 dem Vermittleramt, soweit nicht eine andere Schlichtungsbehörde zuständig
 ist;
@@ -74,7 +76,7 @@ der Schlichtungsbehörde für Mietsachen bei Streitigkeiten aus Miete und
 Pacht von Wohn- und Geschäftsräumen;
 c)
 der Schlichtungsbehörde für Gleichstellungssachen bei Streitigkeiten nach
-dem bundesrechtlichen Gleichstellungsgesetz 6).
+dem bundesrechtlichen Gleichstellungsgesetz10).
 2
 Die örtliche Zuständigkeit der Schlichtungsbehörde richtet sich nach den Bestimmungen der Zivilprozessordnung über den Gerichtsstand.
 Art. 4
@@ -93,7 +95,7 @@ Partnerschaft auf gemeinsames Begehren bei umfassender Einigung;
 d)
 über die Vollstreckung;
 e)
-über Widerhandlungen gegen gerichtliche Verbote im Sinn der Zivilprozessordnung7).
+über Widerhandlungen gegen gerichtliche Verbote im Sinn der Zivilprozessordnung11).
 2
 Sie oder er erledigt Rechtshilfegesuche, soweit nicht das Kantonsgericht dafür zuständig ist.
 Art. 5
@@ -104,17 +106,17 @@ Das Regionalgericht amtet als erstinstanzliches Zivilgericht, soweit nicht die E
 Es entscheidet in Fünferbesetzung:
 a)
 in Angelegenheiten, für die das ordentliche Verfahren gilt;
-4)
-5)
-6)
-7)
-
-2
+8)
 
 BR 492.100
 SR 272
+10)
 SR 151.1
+11)
 SR 272
+9)
+
+2
 
 320.100
 b)
@@ -177,6 +179,25 @@ Rahmen des Bundesrechts die Kantons- oder die Gemeindepolizei beiziehen.
 Geht es um Kinderbelange, kann das Gericht die Kindesschutzbehörde am Aufenthaltsort der Kinder mit dem Vollzug beauftragen. *
 3
 Mitwirkungspflichten in anderen kantonalen Erlassen bleiben vorbehalten.
+Art. 9a *
+Elektronische Überwachung
+1
+Das Amt für Justizvollzug vollstreckt elektronische Überwachungen gemäss Artikel 28c ZGB12).
+2
+Es wertet die erhobenen Daten periodisch oder auf Antrag des anordnenden Gerichts hin aus. Erhält das Amt für Justizvollzug Kenntnis von einer Verletzung des
+zu überwachenden Verbots, informiert es das anordnende Gericht. Es ist berechtigt,
+der Kantonspolizei und den Gemeindepolizeien eine solche Verletzung zu melden.
+3
+Missachtet die zu überwachende Person die Instruktionen des Amts für Justizvollzug und vereitelt sie dadurch die elektronische Überwachung, kann das Amt für Justizvollzug beim anordnenden Gericht die Aufhebung der elektronischen Überwachung beantragen.
+4
+Nach Ablauf der Massnahmendauer erstattet das Amt für Justizvollzug dem anordnenden Gericht Bericht.
+5
+Im Übrigen bearbeitet es die Überwachungsdaten nach den Regeln, die für die
+elektronische Überwachung von strafrechtlichen Kontakt- und Rayonverboten gelten.
+6
+Das Amt für Justizvollzug stellt die Kosten der elektronischen Überwachung dem
+anordnenden Gericht in Rechnung. Dieses trägt die Vollstreckungskosten, soweit sie
+nicht der überwachten Person überbunden werden können.
 
 3.2. BESONDERE BESTIMMUNGEN
 Art. 10
@@ -188,16 +209,23 @@ Die Schlichtungsverhandlung findet in einem Amtslokal am Wohnsitz, Sitz oder
 Aufenthaltsort der beklagten Partei statt, sofern dieser im Gerichtssprengel liegt. In
 den übrigen Fällen oder mit Zustimmung der Parteien findet die Verhandlung am
 Sitz des Vermittleramts statt.
+
+12)
+
+4
+
+SR 210
+
+320.100
 Art. 11
 Ausnahmen vom Anwaltszwang
 1
 Die Vertretung durch eine handlungsfähige, nicht im Anwaltsregister eingetragene
-oder Freizügigkeit nach dem BGFA1) geniessende Person ist auf begründetes Gesuch
-im Einzelfall mit Genehmigung der oder des Vorsitzenden möglich:
+oder Freizügigkeit nach dem BGFA13) geniessende Person ist auf begründetes Gesuch im Einzelfall mit Genehmigung der oder des Vorsitzenden möglich:
 a)
 zur nichtberufsmässigen Vertretung;
 b)
-in Schuldbetreibungs- und Konkurssachen nach Massgabe der Zivilprozessordnung2);
+in Schuldbetreibungs- und Konkurssachen nach Massgabe der Zivilprozessordnung14);
 c)
 in miet- und arbeitsrechtlichen Streitigkeiten durch beruflich qualifizierte Personen.
 Art. 12
@@ -210,27 +238,12 @@ Der Kanton ist in der Regel anzuhören. Die Steuerverwaltung teilt dem für die
 Stellungnahme zuständigen Amt oder dem Gericht die notwendigen Daten mit. Es
 kann die Daten mittels Abrufverfahren zugänglich machen.
 3
-Die Kosten der unentgeltlichen Rechtspflege werden auf die Gerichtskasse genommen, soweit sie gemäss Zivilprozessordnung3) zu Lasten des Kantons gehen.
+Die Kosten der unentgeltlichen Rechtspflege werden auf die Gerichtskasse genommen, soweit sie gemäss Zivilprozessordnung15) zu Lasten des Kantons gehen.
 4
-Die Zuständigkeit und das Verfahren zur Nachzahlung richten sich nach dem Ver waltungsrechtpflegegesetz 4).
-
-1)
-2)
-3)
-4)
-
-4
-
-SR 935.61
-SR 272
-SR 272
-BR 370.100
-
-320.100
+Die Zuständigkeit und das Verfahren zur Nachzahlung richten sich nach dem Verwaltungsrechtpflegegesetz16).
 5
-
 Die Bestimmungen über die unentgeltliche Rechtspflege gelten für die Mediation
-im Sinn der Zivilprozessordnung1), wenn:
+im Sinn der Zivilprozessordnung17), wenn:
 a)
 die Parteien nicht über die erforderlichen Mittel verfügen;
 b)
@@ -247,7 +260,25 @@ b)
 das Gericht in Ausstandsfällen bei einzelrichterlichen Zuständigkeiten;
 c) * das Regionalgericht in Ausstandsfällen bei Schlichtungsbehörden.
 2
-Die Beschlussfähigkeit richtet sich nach dem Gerichtsorganisationsgesetz 2).
+Die Beschlussfähigkeit richtet sich nach dem Gerichtsorganisationsgesetz18).
+
+13)
+
+SR 935.61
+SR 272
+15)
+SR 272
+16)
+BR 370.100
+17)
+SR 272
+18)
+BR 173.000
+14)
+
+5
+
+320.100
 Art. 14
 Aktenaufbewahrung und Akteneinsicht
 1
@@ -265,54 +296,58 @@ Entscheide über die Akteneinsicht können schriftlich innert 30 Tagen mit Besch
 Art. 15
 Verfahrenskosten
 1
-Die Tragung der Prozesskosten richtet sich nach der Zivilprozessordnung 3).
+Die Tragung der Prozesskosten richtet sich nach der Zivilprozessordnung19).
 2
 Die Pauschalen für das Schlichtungsverfahren und die Entscheidgebühr bemessen
 sich nach dem Aufwand, dem Interesse und den wirtschaftlichen Verhältnissen der
 kostenpflichtigen Person.
 3
 Die Pauschale beträgt höchstens 30 000 Franken. In Verfahren, die einen besonders
-grossen Aufwand verursachen, erhöht sich der Gebührenrahmen auf 100 000 Franken. Bei Einigung oder Verzicht auf ein vollständig begründetes Urteil wird die Pau schale für das Schlichtungsverfahren beziehungsweise die Entscheidgebühr angemessen reduziert.
-
-1)
-2)
-3)
-
-SR 272
-BR 173.000
-SR 272
-
-5
-
-320.100
+grossen Aufwand verursachen, erhöht sich der Gebührenrahmen auf 100 000 Franken. Bei Einigung oder Verzicht auf ein vollständig begründetes Urteil wird die
+Pauschale für das Schlichtungsverfahren beziehungsweise die Entscheidgebühr
+angemessen reduziert.
 4
-
-Das Kantonsgericht regelt die Höhe der Pauschalen in einer Verordnung 4).
-
+Das Kantonsgericht regelt die Höhe der Pauschalen in einer Verordnung20).
 Art. 16
 Entschädigungen
 1
 Die Entschädigung der Parteivertretung sowie der unentgeltlichen Rechtspflege
-richten sich nach der Zivilprozessordnung 2)und der Anwaltsgesetzgebung3).
+richten sich nach der Zivilprozessordnung21)und der Anwaltsgesetzgebung22).
 2
 Die Entschädigung von Zeuginnen und Zeugen für den Erwerbsausfall beträgt
 höchstens 500 Franken pro Tag. Die Entschädigung der Spesen erfolgt höchstens zu
 den für die Angestellten des Kantons geltenden Ansätzen. Das Kantonsgericht regelt
-die Einzelheiten in einer Verordnung4).
+die Einzelheiten in einer Verordnung23).
 Art. 17
 Rechnungswesen und Inkasso
 1
 Die Schlichtungsbehörden und Zivilgerichte führen für jeden Fall eine eigene
 Rechnung.
+19)
+
+SR 272
+BR 320.210
+21)
+SR 272
+22)
+BR 310.100 und BR 310.250
+23)
+BR 310.210
+20)
+
+6
+
+320.100
 2
-Im Übrigen richten sich das Rechnungswesen und das Inkasso nach den Bestimmungen über die Gerichtsorganisation 5).
+
+Im Übrigen richten sich das Rechnungswesen und das Inkasso nach den Bestimmungen über die Gerichtsorganisation24).
 
 4. Zivilverfahren vor Verwaltungsbehörden
 Art. 18
 Grundsatz
 1
 Die Zuständigkeit von Verwaltungsbehörden auf dem Gebiet des Zivilrechts sowie
-das Verfahren richten sich insbesondere nach den Einführungsgesetzen zum Zivilgesetzbuch6) und zum Obligationenrecht7).
+das Verfahren richten sich insbesondere nach den Einführungsgesetzen zum Zivilgesetzbuch25) und zum Obligationenrecht26).
 
 5. Schlussbestimmungen
 Art. 19
@@ -320,55 +355,57 @@ Aufhebung von Erlassen
 1
 Mit dem Inkrafttreten dieses Gesetzes werden folgende Erlasse aufgehoben:
 a)
-Zivilprozessordnung des Kantons Graubünden vom 1. Dezember 19858);
+Zivilprozessordnung des Kantons Graubünden vom 1. Dezember 198527);
 b)
 Beitritt vom 2. März 1975 zum Konkordat vom 28. Oktober 1971 über die
 Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher
-Ansprüche9);
-4)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-6
-
-BR 320.210
-SR 272
-BR 310.100 und BR 310.250
-BR 310.210
-BR 173.000
-BR 210.100
-BR 210.200
-AGS 1985, 1516; BR 320.000
-AGS 1975, 871; BR 220.300
-
-320.100
+Ansprüche28);
 c)
-
-Beitritt vom 14. Juni 1987 zum Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 19771);
+Beitritt vom 14. Juni 1987 zum Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 197729);
 d)
 Beitritt vom 2. März 1975 zum Konkordat vom 27. März 1969 über die
-Schiedsgerichtsbarkeit 2);
+Schiedsgerichtsbarkeit30);
 e)
 Beitritt vom 28. Mai 1978 zum Konkordat über die Gewährung gegenseitiger
-Rechtshilfe in Zivilsachen vom 26. April 1974 und 8./9. November 19743);
+Rechtshilfe in Zivilsachen vom 26. April 1974 und 8./9. November 197431);
 f)
 Beitritt vom 28. Februar 1904 zum Konkordat betreffend Befreiung von der
-Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 5./20. November 19034).
+Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 5./20. November 190332).
 2
-Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz aufgehoben werden, finden die entsprechenden Bestimmungen der Schweizerischen Zivil prozessordnung5)sowie dieses Gesetzes Anwendung.
+Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz aufgehoben werden, finden die entsprechenden Bestimmungen der Schweizerischen Zivilprozessordnung33)sowie dieses Gesetzes Anwendung.
+
+24)
+
+BR 173.000
+BR 210.100
+26)
+BR 210.200
+27)
+AGS 1985, 1516; BR 320.000
+28)
+AGS 1975, 871; BR 220.300
+29)
+AGS 1987, 1974; BR 320.030
+30)
+AGS 1975, 747; BR 320.050
+31)
+AGS 1978, 333; BR 320.065
+32)
+aRB 574; BR 320.400
+33)
+SR 272
+25)
+
+7
+
+320.100
 Art. 20
 Änderung bisherigen Rechts
 1
-Die Änderung von Gesetzen wird im Anhang6) geregelt.
+Die Änderung von Gesetzen wird im Anhang34) geregelt.
 2
 Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1
-Kantonsverfassung7) nicht entsprechen, den Bestimmungen der Schweizerischen Zivilprozessordnung8) oder deren Umsetzung in diesem Gesetz widersprechen, kann
+Kantonsverfassung35) nicht entsprechen, den Bestimmungen der Schweizerischen Zivilprozessordnung36) oder deren Umsetzung in diesem Gesetz widersprechen, kann
 der Grosse Rat sie durch Verordnung an diese Erlasse anpassen.
 Art. 21
 Übergangsrecht
@@ -386,32 +423,23 @@ Verfahren nach dem neuen Recht.
 Art. 22
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 9).
+Dieses Gesetz untersteht dem fakultativen Referendum37).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 10).
-1)
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens38).
 
-AGS 1987, 1974; BR 320.030
-AGS 1975, 747; BR 320.050
-3)
-AGS 1978, 333; BR 320.065
-4)
-aRB 574; BR 320.400
-5)
-SR 272
-6)
+34)
+
 Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 2483 ff.
-7)
 BR 110.100
-8)
+36)
 SR 272
-9)
+37)
 Die Referendumsfrist ist am 29. September 2009 ungenutzt abgelaufen.
-10)
+38)
 Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetzt.
-2)
+35)
 
-7
+8
 
 320.100
 
@@ -423,8 +451,7 @@ Beschluss
 02.02.2016
 02.02.2016
 02.02.2016
-
-8
+27.08.2021
 
 Inkrafttreten
 01.01.2011
@@ -433,6 +460,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
 
 Element
 Erlass
@@ -441,6 +469,7 @@ Art. 4 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 13 Abs. 1, c)
+Art. 9a
 
 Änderung
 Erstfassung
@@ -449,12 +478,16 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2016-001
 2016-001
 2016-001
 2016-001
+2021-049
+
+9
 
 320.100
 
@@ -465,7 +498,10 @@ Art. 4 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 9 Abs. 2
+Art. 9a
 Art. 13 Abs. 1, c)
+
+10
 
 Beschluss
 16.06.2010
@@ -473,6 +509,7 @@ Beschluss
 02.02.2016
 02.02.2016
 11.12.2012
+27.08.2021
 02.02.2016
 
 Inkrafttreten
@@ -481,6 +518,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2013
+01.01.2022
 01.01.2017
 
 Änderung
@@ -489,12 +527,12 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 
 AGS Fundstelle
 2016-001
 2016-001
 2016-001
+2021-049
 2016-001
-
-9
