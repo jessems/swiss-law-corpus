@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.51"
 title: "Verordnung über die spezielle Förderung von sportbegabten Jugendlichen"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/7524/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/232624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2064"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Verordnung
 über die spezielle Förderung von sportbegabten
 Jugendlichen
-Vom 31. August 2004 (Stand 1. März 2018)
+Vom 31. August 2004 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft, auf § 44 Absatz 3 und § 45 Absatz 5 des Bildungsgesetzes
-vom 6. Juni 20022) und § 36 Absatz 1 des Gesetzes vom 6. Juni 19833) über
-die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841), das Bildungsgesetz vom 6. Juni 20022) und das Gesetz über
+die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) vom 6. Juni 19833),
 beschliesst:
 
 1 Allgemeines
@@ -44,8 +44,8 @@ Im Berufsbildungsbereich engagiert er sich im Rahmen der Trägerschaft
 «Spitzensport und Berufsbildung», welche zum Ziel hat, Lehrverträge für Leistungssportlerinnen und Leistungssportler abzuschliessen.
 6
 Der Kanton kann den Besuch ausserkantonaler Sportklassen unterstützen. *
-1) GS 29.276, SGS 100
-2) GS 34.637, SGS 640
+1) SGS 100
+2) SGS 640
 3) GS 28.436, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
@@ -89,7 +89,7 @@ Leistungsvereinbarung zwischen dem kaufmännischen Verband Baselland und
 dem Kanton Basel-Landschaft vereinbart. *
 6
 Die Sportklasse Kaufmännische Lehre EFZ mit den Anforderungsprofilen E
-und B und die Sportklasse Büroassistenten EBA werden jeweils als Mehrjahr gangsklasse geführt. *
+und B und die Sportklasse Büroassistenten EBA werden jeweils als Mehrjahrgangsklasse geführt. *
 7
 Der Regierungsrat kann Ausnahmen von der Anzahl der geführten Sportklassen und von den Standorten beschliessen. *
 
@@ -186,14 +186,15 @@ Zusammensetzung
 Die Kommission setzt sich zusammen aus Vertreterinnen und Vertretern:
 a. * …
 b.
-des Sportamtes;
-c.
-des Amtes für Berufsbildung und Berufsberatung;
+des Sportamts;
+c. * der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
 d.
-des Amtes für Volksschulen;
+des Amts für Volksschulen;
 e.
 der Schulleitungen der Schulen, an denen Sportklassen geführt werden;
-f. * …
+*
+f.
+…
 g.
 weiterer interessierter Kreise.
 2
@@ -206,18 +207,19 @@ Aufgaben
 1
 Der Kommission obliegen folgende Aufgaben:
 a.
-sie koordiniert und begleitet die Sportklasse auf der Sekundarstufe I als
-Schulrat;
+Sie koordiniert und begleitet die Sportklasse auf der Sekundarstufe I als
+Schulrat.
 b.
-sie koordiniert die spezielle Förderung der sportbegabten Jugendlichen
+Sie koordiniert die spezielle Förderung der sportbegabten Jugendlichen
 zusammen mit den zuständigen Dienststellen der Bildungs-, Kultur- und
-Sportdirektion sowie den beteiligten Schulleitungen, Lehrerinnen und Lehrern, Erziehungsberechtigten, Trainerinnen und Trainern sowie Schülerinnen und Schülern;
+Sportdirektion sowie den beteiligten Schulleitungen, Lehrerinnen und
+Lehrern, Erziehungsberechtigten, Trainerinnen und Trainern sowie Schülerinnen und Schülern.
 c.
-sie trifft die Aufnahmeentscheide in die Sportklassen für die am besten
-geeigneten Schülerinnen und Schüler im Rahmen der zur Verfügung stehenden Plätze nach schulischen und sportlichen Kriterien;
+Sie trifft die Aufnahmeentscheide in die Sportklassen für die am besten
+geeigneten Schülerinnen und Schüler im Rahmen der zur Verfügung stehenden Plätze nach schulischen und sportlichen Kriterien.
 d.
-sie bezeichnet jene Schülerinnen und Schüler, welche eine Lehrstelle im
-Rahmen der Trägerschaft «Spitzensport und Berufsbildung» erhalten sollen;
+Sie bezeichnet jene Schülerinnen und Schüler, welche eine Lehrstelle im
+Rahmen der Trägerschaft «Spitzensport und Berufsbildung» erhalten sollen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -228,19 +230,18 @@ GS 35.0233
 
 e.
 
-sie schliesst zusammen mit der Schülerin oder dem Schüler, der Trainerin
-oder dem Trainer, den Erziehungsberechtigten, dem Lehrbetrieb und den
-Sportpartnerinnen und -partnern Vereinbarungen ab und entscheidet über
-das weitere Vorgehen bei Nichterfüllen dieser Vereinbarungen;
+Sie schliesst zusammen mit der Schülerin oder dem Schüler, der Trainerin oder dem Trainer, den Erziehungsberechtigten, dem Lehrbetrieb und
+den Sportpartnerinnen und -partnern Vereinbarungen ab und entscheidet
+über das weitere Vorgehen bei Nichterfüllen dieser Vereinbarungen.
 f.
-sie entscheidet über die dezentralen Individuallösungen gemäss § 1 Absatz 3 dieser Verordnung;
+Sie entscheidet über die dezentralen Individuallösungen gemäss
+§ 1 Abs. 3 dieser Verordnung.
 g.
-sie leitet bei Austritt oder Ausschluss einer Schülerin oder eines Schülers
-aus einer der Sportklassen oder bei Abbruch der Sportkarriere zusammen
-mit allen involvierten Stellen die notwendigen Schritte für den Eintritt in
-die Regelklasse ein;
+Sie leitet bei Austritt oder Ausschluss einer Schülerin oder eines Schülers
+aus einer der Sportklassen oder bei Abbruch der Sportkarriere zusammen mit allen involvierten Stellen die notwendigen Schritte für den Eintritt
+in die Regelklasse ein.
 h.
-bei Berufslehren unterstützt sie bei Ausschluss aus der speziellen Förderung oder bei Abbruch der Sportkarriere zusammen mit dem Lehrbetrieb
+Bei Berufslehren unterstützt sie bei Ausschluss aus der speziellen Förderung oder bei Abbruch der Sportkarriere zusammen mit dem Lehrbetrieb
 und der Berufsfachschule die Bestrebungen für die Weiterführung des
 Lehrverhältnisses.
 2
@@ -254,14 +255,14 @@ Für den Besuch ausserkantonaler Sportklassen durch Schüler und Schülerinnen a
 Kontingent von maximal 16 ausserkantonalen Sportklassenplätzen zur Verfügung. *
 2
 Bis zum Schuljahr 2019/2020 werden die bisherigen ausserkantonalen Plätze
-laufend auf die 16 Plätze gemäss Absatz 1 reduziert. *
+laufend auf die 16 Plätze gemäss Abs. 1 reduziert. *
 3
 Die Voraussetzungen für den Besuch ausserkantonaler Sportklassen legt die
 Kommission Leistungssportförderung fest. *
 4
 Über die Bewilligung eines ausserkantonalen Sportklassenplatzes entscheidet das Generalsekretariat der Bildungs-, Kultur- und Sportdirektion. *
 5
-Über eine ausnahmsweise Überschreitung der Maximalzahl gemäss Absatz 1
+Über eine ausnahmsweise Überschreitung der Maximalzahl gemäss Abs. 1
 entscheidet der Regierungsrat. *
 6
 Ausserkantonale Schüler und Schülerinnen können in die Sportklassen des
@@ -310,7 +311,7 @@ Antrag an den Koordinator oder die Koordinatorin Sportklassen einer
 Schulstufe auf das Aussprechen einer schriftlichen Verwarnung durch die
 Kommission Leistungssportförderung.
 2
-Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmit tagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere
+Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichts der Schülerin oder dem Schüler zurückzugeben. Die weitere
 Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer
 mit dem Koordinator resp. der Koordinatorin Sportklassen beziehungsweise
 der Schulleitung der entsprechenden Schulstufe.
@@ -361,12 +362,12 @@ Regelschulklasse zur Folge hat.
 § 10d * Verhältnismässigkeit
 1
 Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieherisch wirken und verhältnismässig sein. Art und Dauer der Massnahme
-werden nach dem Verschulden des Schülers oder der Schülerin, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebes festgesetzt.
+werden nach dem Verschulden des Schülers oder der Schülerin, nach den
+Umständen des Falls und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
 2
-Die Bestimmungen der Verordnung vom 11. Juni 2013 1) über die schulische
-Laufbahn (Laufbahnverordnung) über nicht abgelegte Prüfungen sind zu beachten. *
+Die Bestimmungen der Verordnung über die schulische Laufbahn (Laufbahnverordnung) vom 11. Juni 20134) über nicht abgelegte Prüfungen sind zu beachten. *
 
-1) GS 38.0147, SGS 640.21
+4) SGS 640.21
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -386,33 +387,33 @@ der entsprechenden Schule für die Ergreifung von Massnahmen zuständig.
 § 10f *
 Rechtliches Gehör
 1
-Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 7a Buchstaben d und e, § 7b und § 7c vorgesehen ist, hat Anspruch
-darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
+Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 7a Bst. d und e, § 7b und § 7c vorgesehen ist, hat Anspruch darauf,
+vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
 2
-Vor der Verfügung von Disziplinarmassnahmen durch die Kommission Leistungssportförderung gemäss § 10c Buchstabe d sind auch die Erziehungsberechtigten und die Sportverantwortlichen anzuhören.
+Vor der Verfügung von Disziplinarmassnahmen durch die Kommission Leistungssportförderung gemäss § 10c Bst. d sind auch die Erziehungsberechtigten und die Sportverantwortlichen anzuhören.
 
-6 Schlussbestimmungen 1)
+6 Schlussbestimmungen5)
 § 11
 Aufhebung bestehenden Rechts
 1
-Die Verordnung vom 9. Juli 20022) über die Sportklassen wird aufgehoben.
+Die Verordnung über die Sportklassen vom 9. Juli 20026) wird aufgehoben.
 § 12
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 13. Mai 2003 3) für die Sekundarschule wird wie folgt geändert: ...4)
+Die Verordnung für die Sekundarschule vom 13. Mai 20037) wird wie folgt geändert: ...8)
 § 13
-In-Kraft-Treten
+Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. August 2004 in Kraft.
 
-1)
-2)
-3)
-4)
+5)
+6)
+7)
+8)
 
 Fassung vom 14. Oktober 2008 (GS 36.786), in Kraft seit 1. November 2008.
-GS 34.562, SGS 640.51
-GS 34.968, SGS 642.11
+GS 34.562
+SGS 642.11
 GS 35.237
 
 * Änderungstabellen am Schluss des Erlasses
@@ -931,6 +932,16 @@ eingefügt
 
 GS 2018.008
 
+14.12.2021
+
+01.01.2022
+
+§ 8 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.118
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -1240,6 +1251,16 @@ aufgehoben
 
 GS 2015.028
 
+§ 8 Abs. 1, lit. c.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 8 Abs. 1, lit. f.
 
 28.04.2015
@@ -1320,16 +1341,6 @@ eingefügt
 
 GS 2017.020
 
-§ 10 Abs. 4
-
-21.03.2017
-
-01.03.2017
-
-eingefügt
-
-GS 2017.020
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -1346,6 +1357,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 10 Abs. 4
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
 
 § 10 Abs. 5
 
