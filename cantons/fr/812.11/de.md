@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27078/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "pdf"
 ---
 
 812.11
 Gewässerreglement (GewR)
-vom 21.06.2011 (Fassung in Kraft getreten am 01.04.2019)
+vom 21.06.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 24. Januar 1991 über den Schutz der
@@ -399,7 +399,7 @@ Gewässerschutz in der Landwirtschaft
 Art. 25
 Bodenbewirtschaftung
 1
-Das Amt für Landwirtschaft (LwA) wird mit dem Vollzug der Bestimmungen über die Bodenbewirtschaftung (Art. 27 GSchG) beauftragt.
+Grangeneuve wird mit dem Vollzug der Bestimmungen über die Bodenbewirtschaftung (Art. 27 GSchG) beauftragt.
 
 8
 
@@ -413,10 +413,9 @@ Lagerung von Hofdünger in Betrieben mit Nutztierhaltung –
 Richtlinien
 1
 Die Lagerkapazität für Hofdünger und Abwasser wird gemäss den Richtlinien berechnet, die das AfU auf der Grundlage der Vorgaben des Bundes und
-in Abstimmung mit dem LwA und dem Landwirtschaftlichen Institut des
-Kantons Freiburg (LIG) aufstellt.
+in Abstimmung mit Grangeneuve aufstellt.
 2
-Das LIG wird mit der Düngerberatung (Art. 51 GSchG) beauftragt.
+Grangeneuve wird mit der Düngerberatung (Art. 51 GSchG) beauftragt.
 Art. 27
 
 Lagerung von Hofdünger in Betrieben mit Nutztierhaltung – Lagerkapazität
@@ -468,13 +467,13 @@ pro Hektare düngbare Fläche (DGVE/ha DF) beurteilt.
 Ist die Düngerbilanz nicht ausgeglichen, so beträgt die pro Hektare düngbare Fläche maximal zulässige Anzahl Düngergrossvieheinheiten (Art. 14 Abs.
 6 GSchG) in der
 a) Ackerbau- und Übergangszone: 2,5 DGVE/ha DF
+b) voralpinen Hügelzone: 2,1 DGVE/ha DF
 9
 
 812.11
 
 Gewässerreglement
 
-b) voralpinen Hügelzone: 2,1 DGVE/ha DF
 c) Bergzone I: 1,8 DGVE/ha DF
 d) Bergzone II: 1,6 DGVE/ha DF
 e) Bergzone III: 1,4 DGVE/ha DF
@@ -505,8 +504,8 @@ die eine Bewilligung erforderlich ist (Art. 19 Abs. 2 GSchG), müssen diese
 Einrichtungen gemäss Artikel 28 GSchV kontrollieren lassen. Das AfU sorgt
 mit Inspektionen für eine angemessene Kontrolle.
 2
-Die Inspektionen erfolgen gemäss der Verordnung des Bundes über die Koordination der Inspektionen auf Landwirtschaftsbetrieben (VKIL). Das AfU
-ist in der Koordinationsgruppe vertreten.
+Die Inspektionen erfolgen gemäss der Verordnung des Bundes über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL). Das AfU ist
+in der Koordinationsgruppe vertreten.
 2.4
 
 Planerischer Schutz
@@ -516,27 +515,26 @@ Schutzzonen und -massnahmen
 1
 Für die Bezeichnung der Gewässerschutzbereiche, der Grundwasserschutzzonen und -areale sowie für die Bestimmung der Schutzmassnahmen gilt die
 Wegleitung des Bundesamts für Umwelt.
-
-10
-
-812.11
-
-Gewässerreglement
-
 Art. 32
 Grundwasserschutzareale
 1
 Die Grundwasserschutzareale werden auf der Grundlage des Sachplans der
 Wasserentnahmen aus öffentlichen Gewässern ausgeschieden mit dem Ziel,
 ausreichend lokale Wasservorkommen zu sichern.
+10
+
+812.11
+
+Gewässerreglement
+
 Art. 33
 
 Massnahmen der Landwirtschaft – Abschwemmung und Auswaschung von Stoffen
 1
 Die Massnahmen, die nötig sind, um die Abschwemmung und Auswaschung von Stoffen zu verhindern, werden in einer Vereinbarung zwischen
 der Landwirtin oder dem Landwirt, der Inhaberin oder dem Inhaber der
-Wasserfassung und dem Staat, der durch das AfU und das LwA vertreten ist,
-festgelegt.
+Wasserfassung und dem Staat, der durch das AfU und Grangeneuve vertreten
+ist, festgelegt.
 2
 In der Vereinbarung werden namentlich die Abgeltung, die die Landwirtin
 oder der Landwirt für die Schutzmassnahmen erhält, die Dauer und die Folgen einer Nichteinhaltung der vereinbarten Massnahmen definiert.
@@ -550,12 +548,10 @@ Art. 34
 Massnahmen der Landwirtschaft – Studien, Abgeltungen und
 Kontrollen
 1
-Das LIG führt vor Abschluss der Vereinbarung die agronomischen Studien
-durch und informiert das AfU sowie das LwA.
+Grangeneuve führt vor Abschluss der Vereinbarung die agronomischen Studien durch und informiert das AfU.
 2
-Das LwA überweist die geschuldete Abgeltung und wacht darüber, dass die
-vereinbarten Massnahmen ausgeführt werden. Gegebenenfalls verhängt es
-die in der Vereinbarung vorgesehenen Strafen.
+Es überweist die geschuldete Abgeltung und wacht darüber, dass die vereinbarten Massnahmen ausgeführt werden. Gegebenenfalls verhängt es die in
+der Vereinbarung vorgesehenen Strafen.
 2.5
 
 Wassergefährdende Stoffe (Art. 13 GewG)
@@ -569,6 +565,10 @@ Stand.
 Die Gemeinden, die Inhaberinnen und Inhaber von Anlagen und die Revisionsunternehmen erteilen dem AfU die dafür nötigen Auskünfte.
 3
 Das Revisionsunternehmen übermittelt der Gemeinde und dem AfU spätestens dreissig Tage nach seiner Intervention eine Kopie der Berichte (Kontrolle, Revision, Nachbesserung, Ausserbetriebsetzung).
+Art. 36
+Kontrolle von Lageranlagen (Art. 32a GSchV)
+1
+Die Gemeinde sorgt dafür, dass die Anlagen von der Inhaberin oder dem Inhaber periodisch kontrolliert werden.
 
 11
 
@@ -576,11 +576,6 @@ Das Revisionsunternehmen übermittelt der Gemeinde und dem AfU spätestens dreis
 
 Gewässerreglement
 
-Art. 36
-Kontrolle von Lageranlagen (Art. 32a GSchV)
-1
-Die Gemeinde sorgt dafür, dass die Anlagen von der Inhaberin oder dem Inhaber periodisch kontrolliert werden.
-2
 Das AfU stellt der Gemeinde gestützt auf den Kataster und die ihm übermittelten Berichte (Art. 35) zu:
 a) die Liste der Anlagen, die im laufenden Jahr kontrolliert werden müssen;
 b) die Liste der Anlagen, die im abgelaufenen Jahr hätten kontrolliert werden sollen, aber nicht kontrolliert wurden.
@@ -599,6 +594,8 @@ GSchV).
 6
 Wird die Kontrolle nicht ausgeführt, so lässt das AfU die Kontrolle auf
 Kosten der Inhaberin oder des Inhabers ausführen.
+2
+
 2.6 Einsatz bei Schadenereignissen (Art. 21 und 55 GewG)
 Art. 37
 Benachrichtigung
@@ -613,6 +610,10 @@ Art. 38
 Einsatzarten – Feuerwehrstützpunkt
 1
 Die Feuerwehrstützpunkte (StP) von Freiburg, Bulle und Murten sind zuständig bei Störfällen oder Verschmutzungen infolge von Chemikalien (Chemie-StP).
+2
+Die StP von Freiburg, Düdingen, Bulle, Murten, Romont, Estavayer-le-Lac
+und Châtel-Saint-Denis sind zuständig bei Störfällen und Verschmutzungen
+mit Kohlenwasserstoffen oder anderen verunreinigenden Flüssigkeiten (ÖlStP).
 
 12
 
@@ -620,14 +621,10 @@ Die Feuerwehrstützpunkte (StP) von Freiburg, Bulle und Murten sind zuständig b
 
 Gewässerreglement
 
-Die StP von Freiburg, Düdingen, Bulle, Murten, Romont, Estavayer-le-Lac
-und Châtel-Saint-Denis sind zuständig bei Störfällen und Verschmutzungen
-mit Kohlenwasserstoffen oder anderen verunreinigenden Flüssigkeiten (ÖlStP).
-3
 Der StP Freiburg verfügt über eine Messgruppe. Diese hat die Aufgabe, bei
 Störfällen oder Verschmutzungen infolge von Chemikalien die Art und das
 Ausmass anhand von Proben zu bestimmen.
-2
+3
 
 Art. 39
 Einsatzarten – Kommando
@@ -661,6 +658,12 @@ gegen die Umweltverschmutzung und der Sofortmassnahmen zur Abfallentsorgung.
 3
 Bei Gewässerverschmutzungen ohne Einsatz eines StP oder der Ortsfeuerwehr legen der UDV und das Amt für Wald und Natur die notwendigen
 Massnahmen fest.
+Art. 43
+Verschmutzung auf den Nationalstrassen
+1
+Bei Verschmutzungen auf den Nationalstrassen ist der Beschluss über die
+Einsätze der Feuerwehren und der Ölwehren auf den Nationalstrassen
+massgebend.
 
 13
 
@@ -668,12 +671,6 @@ Massnahmen fest.
 
 Gewässerreglement
 
-Art. 43
-Verschmutzung auf den Nationalstrassen
-1
-Bei Verschmutzungen auf den Nationalstrassen ist der Beschluss über die
-Einsätze der Feuerwehren und der Ölwehren auf den Nationalstrassen
-massgebend.
 Art. 44
 Einsatzkosten – bei Umweltverschmutzungen
 1
@@ -703,17 +700,16 @@ c) die Gemeinde bei einem Einsatz auf einer Gemeindestrasse.
 2
 Erfolgt der Einsatz auf Strassen unterschiedlicher Kategorien, so stellt die
 für die höchstklassierte Strasse zuständige Instanz die administrative Begleitung sicher.
+3
+Die Instanz nach Absatz 1 kontrolliert die Rechnungen und begleicht sie in
+Form eines Kostenvorschusses. Sie erlässt eine Verfügung, in der die Kosten
+zulasten der Störerin oder des Störers festgelegt werden. Sind mehrere Störerinnen oder Störer beteiligt, so regelt sie die Aufteilung der Kosten unter ihnen.
 
 14
 
 812.11
 
 Gewässerreglement
-
-Die Instanz nach Absatz 1 kontrolliert die Rechnungen und begleicht sie in
-Form eines Kostenvorschusses. Sie erlässt eine Verfügung, in der die Kosten
-zulasten der Störerin oder des Störers festgelegt werden. Sind mehrere Störerinnen oder Störer beteiligt, so regelt sie die Aufteilung der Kosten unter ihnen.
-3
 
 Art. 46
 Aufwendungen des StP
@@ -751,13 +747,6 @@ Der Wasserhaushalt soll naturnahen Verhältnissen entsprechen. Andernfalls
 ist dieser Zustand nach Möglichkeit wieder herzustellen.
 2
 Techniken mit geringem Wasserverbrauch sind vorzuziehen.
-
-15
-
-812.11
-
-Gewässerreglement
-
 Art. 48
 Angemessene Restwassermengen
 1
@@ -766,10 +755,18 @@ Berechnungen, die für die Bestimmungen der Abflussmenge Q347 nötig
 sind.
 2
 Die Abflussmenge Q347 wird vom AfU festgelegt.
-3
+
+15
+
+812.11
+
+Gewässerreglement
+
 Das AfU kann von Nutzniesserinnen und Nutzniessern einer Bewilligung
 zur Wasserentnahme verlangen, dass sie eine Installation einrichten und betreiben, mit der die Einhaltung der Dotierwassermenge kontrolliert werden
 kann. Ist der Aufwand nicht zumutbar, so kann der Nachweis durch Berechnung der Wasserbilanz erbracht werden.
+3
+
 Art. 49
 Sanierung der bestehenden Wasserentnahmen
 1
@@ -798,13 +795,6 @@ oder den Inhaber der Anlage und die betroffenen Organisationen an und
 4
 Die Sanierungsverfügung wird der Inhaberin oder dem Inhaber der Anlage
 zugestellt und im Amtsblatt veröffentlicht.
-
-16
-
-812.11
-
-Gewässerreglement
-
 3
 
 Wasserbau an Fliessgewässern und Seen
@@ -816,7 +806,16 @@ Der Unterhalt umfasst insbesondere folgende Arbeiten:
 a) Pflege der Vegetation im Bett und an den Ufern (Mähen); Sicherung
 von Bäumen und Sträuchern, die eine Gefahr darstellen; Verjüngung
 des Gehölzes (regelmässiges Zurückschneiden und Auslichten); Bestockung mit einheimischen standortgerechten Arten;
-b) Reinigung der Fliessgewässer, Seen und deren Ufer (Entfernung des
+
+16
+
+812.11
+
+Gewässerreglement
+
+b)
+
+Reinigung der Fliessgewässer, Seen und deren Ufer (Entfernung des
 Holzes, das zu einer Verklausung der Gerinne führen könnte, Entfernung von Treibgut und Abfällen);
 c) Räumung und Entleerung (Entleerung der Geschiebesammler, Entfernung von Geschiebeablagerungen, die eine Gefahr darstellen und grosse
 Schäden anrichten können, Baggerung von Sedimenten);
@@ -843,13 +842,6 @@ Art. 53
 Hochwasserschutzmassnahmen
 1
 Die baulichen Schutzmassnahmen müssen den Wegleitungen des Bundesamts für Umwelt entsprechen.
-
-17
-
-812.11
-
-Gewässerreglement
-
 Art. 54
 Revitalisierung
 1
@@ -859,6 +851,12 @@ Die Revitalisierung der Gewässer und der dafür vorgesehene Zeitplan (Art.
 Die Revitalisierung kann eine zusätzliche Massnahme am Gewässer im Sinne von Artikel 28 GSchG oder Artikel 5 GewG sein, doch kann sie kein
 Ersatz für die Massnahmen sein, die beim Verursacher der nachteiligen
 Einwirkungen getroffen werden müssen.
+17
+
+812.11
+
+Gewässerreglement
+
 Art. 55
 Verfahren für Wasserbauprojekte
 1
@@ -889,6 +887,19 @@ Im Hinblick auf eine spätere Offenlegung des Fliessgewässers kann der
 Gewässerraum einem Gewässerverlauf folgen, der sich vom Verlauf des eingedolten Fliessgewässers unterscheidet. In einem solchen Fall wird auf beiden Seiten des eingedolten Fliessgewässers die Baugrenze bei je 4 Metern
 festgelegt, um bis zur Offenlegung des Fliessgewässers den Zugang zum
 Bauwerk sicherzustellen.
+4
+Bei einer Überquerung eines Fliessgewässers durch einen Weg oder eine
+Strasse ist das Bauwerk so zu gestalten, dass die ökologischen Funktionen
+des Fliessgewässers gewahrt bleiben und dass das Wasser abfliessen kann,
+ohne Schäden anzurichten.
+5
+Im Wald wird der Gewässerraum nicht festgelegt.
+Art. 57
+Dringliche Massnahmen (Art. 30 GewG)
+1
+Die dringlichen Massnahmen bestehen in Räumungsarbeiten und in der
+Wiederinstandstellung der Schutzbauten während des Ereignisses sowie in
+Arbeiten zur schnellstmöglichen Behebung bestehender Sicherheitsmängel.
 
 18
 
@@ -896,21 +907,6 @@ Bauwerk sicherzustellen.
 
 Gewässerreglement
 
-Bei einer Überquerung eines Fliessgewässers durch einen Weg oder eine
-Strasse ist das Bauwerk so zu gestalten, dass die ökologischen Funktionen
-des Fliessgewässers gewahrt bleiben und dass das Wasser abfliessen kann,
-ohne Schäden anzurichten.
-5
-Im Wald wird der Gewässerraum nicht festgelegt.
-4
-
-Art. 57
-Dringliche Massnahmen (Art. 30 GewG)
-1
-Die dringlichen Massnahmen bestehen in Räumungsarbeiten und in der
-Wiederinstandstellung der Schutzbauten während des Ereignisses sowie in
-Arbeiten zur schnellstmöglichen Behebung bestehender Sicherheitsmängel.
-2
 Für dringliche Massnahmen gelten folgende Grundsätze:
 a) Priorität haben die Massnahmen, mit denen Risiken und Schäden am
 wirkungsvollsten reduziert werden können.
@@ -921,6 +917,8 @@ eingeholt werden. Für die Massnahmen, die während des Ereignisses
 oder unmittelbar danach getroffen werden, ist jedoch keine Bewilligung
 erforderlich. Das AfU muss über die Massnahmen in Kenntnis gesetzt
 werden.
+2
+
 Art. 58
 Materialgewinnung aus öffentlichen Gewässern
 1
@@ -935,13 +933,6 @@ Schlammsammler sind von dieser Pflicht ausgenommen.
 4
 Die Baubewilligungspflicht nach der Raumplanungs- und Baugesetzgebung
 bleibt vorbehalten.
-
-19
-
-812.11
-
-Gewässerreglement
-
 4
 4.1
 
@@ -962,7 +953,12 @@ Subventionen: Grundsätze
 1
 Die Wasserbauarbeiten, für die Subventionen beantragt werden, dürfen erst
 in Angriff genommen werden, wenn deren Kostendeckung gewährleistet ist.
-2
+19
+
+812.11
+
+Gewässerreglement
+
 Die RUBD entscheidet über die Gewährung von Beiträgen bis zu 500'000
 Franken pro Projekt.
 3
@@ -982,17 +978,13 @@ die empfohlenen lokalen Schutzmassnahmen nicht getroffen wurden. Als bekannt gel
 6
 Die Subventionsverfügungen tragen den dafür gesprochenen Krediten sowie
 den Beiträgen Rechnung, die der Staat im Rahmen der Programmvereinbarungen mit dem Bund erhält.
+2
+
 Art. 61
 Subventionen für Wasserbauarbeiten
 1
 Der kantonale Höchstsatz nach Artikel 47 Abs. 1 GewG beträgt 32 %.
-
-20
-
-812.11
-
-Gewässerreglement
-
+2
 Der Beitragssatz beträgt 22−32 % und wird nach dem Punktetotal, für das
 folgende Kriterien massgebend sind, berechnet:
 a) öffentliches Interesse: max. 4 Punkte;
@@ -1000,8 +992,6 @@ b) finanzielle Belastung: max. 4 Punkte;
 c) Qualität des Projekts und der Massnahmen: max. 4 Punkte.
 3
 Aus dem Punktetotal wird der Beitragssatz wie folgt berechnet:
-2
-
 Punktetotal (P)
 
 Beitragssatz
@@ -1017,6 +1007,12 @@ Beitragssatz
 8 < P ≤ 12
 
 32 %
+
+20
+
+812.11
+
+Gewässerreglement
 
 Bei Wasserbauprojekten, die Bestandteil von Programmvereinbarungen
 sind, werden die Beiträge, die der Staat vom Bund erhält, und der Anteil des
@@ -1050,12 +1046,6 @@ Grundstücken im Rahmen eines Bodenverbesserungsprojekts für Wasserbauarbeiten 
 Der Satz der zusätzlichen Subvention für Revitalisierungsarbeiten beträgt
 10−20 % und wird nach dem Punktetotal, für das folgende Kriterien massgebend sind, berechnet:
 a) Breite des Gewässerraums nach der Revitalisierung: max. 2 Punkte;
-21
-
-812.11
-
-Gewässerreglement
-
 b) Nutzen für Natur und Landschaft: max. 2 Punkte;
 c) Länge des revitalisierten Gewässerabschnitts: max. 2 Punkte;
 d) Nutzen für die Erholung: max. 1 Punkt.
@@ -1081,6 +1071,12 @@ Der Satz der zusätzlichen Subvention für Unterhaltsarbeiten an naturnahen
 oder revitalisierten Fliessgewässern beträgt 15 %.
 5
 
+21
+
+812.11
+
+Gewässerreglement
+
 Art. 64
 Mindestkosten (Art. 50 GewG)
 1
@@ -1105,13 +1101,6 @@ festgelegt: bis 1 km, bis 2 km, bis 3 km und bis 4 km. Die finanzielle Beteiligu
 innerhalb der Einflussperimeter und der Gesamtfläche der Perimeter festgelegt.
 3
 Vereinbarungen über eine andere Kostenaufteilung bleiben vorbehalten.
-
-22
-
-812.11
-
-Gewässerreglement
-
 Art. 67
 Subventionen
 1
@@ -1126,11 +1115,23 @@ von wassergefährdenden Flüssigkeiten dienenden Anlagen besitzt und
 die für die Erstellung des in Artikel 35 vorgesehenen Katasters der Lageranlagen nötig sind (Brandversicherungsnummer, Name, Vorname
 und Adresse der Eigentümerin oder des Eigentümers), und zum anderen
 den Brandversicherungswert der Gebäude.
-b) Das Amt für Strassenverkehr und Schifffahrt übermittelt die Daten zu
+
+22
+
+812.11
+
+Gewässerreglement
+
+b)
+
+c)
+
+Das Amt für Strassenverkehr und Schifffahrt übermittelt die Daten zu
 den Berufsschildern, damit die Gefahren für die Umwelt beurteilt werden können (Art. 23 Abs. 2 der Verkehrsversicherungsverordnung des
 Bundes vom 20. November 1959, VVV).
-c) Das LwA übermittelt die im GELAN-System (Gesamtlösung EDV
+Grangeneuve übermittelt die im GELAN-System (Gesamtlösung EDV
 Landwirtschaft) gespeicherten Daten, die für die Umsetzung der Gesetzgebung über die Gewässer nötig sind.
+
 6 Schlussbestimmungen
 Art. 69
 Beiträge
@@ -1143,13 +1144,6 @@ Die Gemeinden eines Einzugsgebiets haben bis Ende 2016 Zeit, sich gemäss Artike
 2
 Die Frist für die kantonale Planung nach Artikel 3 GewG wird ebenfalls bis
 Ende 2016 erstreckt.
-
-23
-
-812.11
-
-Gewässerreglement
-
 Art. 70
 Aufhebung bisherigen Rechts
 1
@@ -1168,14 +1162,26 @@ Verteilung der Kosten (SGF 810.44);
 f)
 der Ausführungsbeschluss vom 7. Dezember 1992 zum Bundesgesetz
 über den Schutz der Gewässer (SGF 812.11);
-g) der Beschluss vom 2. November 1982 über die Revision, die Instandstellung und die Ausserbetriebsetzung von Anlagen für die Lagerung,
+23
+
+812.11
+
+Gewässerreglement
+
+g)
+
+h)
+
+i)
+
+der Beschluss vom 2. November 1982 über die Revision, die Instandstellung und die Ausserbetriebsetzung von Anlagen für die Lagerung,
 den Umschlag und die Beförderung sowie die Herstellung, die Aufbereitung und die Verwertung von wassergefährdenden Flüssigkeiten
 (SGF 812.12);
-h) der Beschluss vom 28. November 2000 über die Verringerung der Nitratbelastung aus der landwirtschaftlichen Bodenbewirtschaftung (SGF
+der Beschluss vom 28. November 2000 über die Verringerung der Nitratbelastung aus der landwirtschaftlichen Bodenbewirtschaftung (SGF
 812.18);
-i)
 der Beschluss vom 20. Januar 1998 über die Lagerung von Hofdünger
 (SGF 812.19).
+
 Art. 71
 Änderung bisherigen Rechts – Raumplanung und Bauwesen
 1
@@ -1189,12 +1195,6 @@ den Nationalstrassen
 Der Beschluss vom 15. Oktober 1991 über die Einsätze der Feuerwehren
 und der Ölwehren auf den Nationalstrassen (SGF 731.3.72) wird wie folgt
 geändert:
-24
-
-812.11
-
-Gewässerreglement
-
 ...
 Art. 73
 Änderung bisherigen Rechts – Abfallbewirtschaftung
@@ -1213,6 +1213,12 @@ ANHANG 1 – Abgrenzung der Einzugsgebiete (Art. 11a)
 Art. A1-1
 1
 Die Perimeter der Einzugsgebiete sind:
+
+24
+
+812.11
+
+Gewässerreglement
 Einzugsgebiete
 
 Abgrenzug
@@ -1247,15 +1253,6 @@ Das Einzugsgebiet Obere Broye umfasst die folgenden
 Gemeinden: Attalens, Auboranges, Bossonnens, Chapelle,
 Ecublens, Le Flon, Granges, Montet, Remaufens, Rue, SaintMartin, Semsales, Ursy, La Verrerie.
 
-25
-
-812.11
-
-Gewässerreglement
-Einzugsgebiete
-
-Abgrenzug
-
 6. Obere Saane
 
 Das Einzugsgebiet Obere Saane umfasst die folgenden
@@ -1283,6 +1280,15 @@ Estavayer-le-Lac, Gletterens, Lully, Murist, Vernay.
 Das Einzugsgebiet Murtensee umfasst die folgenden Gemeinden: Bas-Vully, Courgevaux, Courlevon, Cressier, Fräschels,
 Galmiz, Gempenach, Greng, Gurmels, Haut-Vully, Jeuss, Kerzers, Lurtigen, Meyriez, Muntelier, Murten/Morat, Ried bei
 Kerzers, Salvenach, Ulmiz.
+
+25
+
+812.11
+
+Gewässerreglement
+Einzugsgebiete
+
+Abgrenzug
 
 11. Obere Sense
 
@@ -1328,6 +1334,14 @@ Beschluss
 12.09.2016
 12.09.2016
 02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -1343,6 +1357,14 @@ Art. 55
 Art. 57
 Art. 60
 Art. 42 Abs. 3
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 30 Abs. 2
+Art. 33 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 68 Abs. 1, c)
 
 Änderungstyp
 Grunderlass
@@ -1358,6 +1380,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.07.2011
@@ -1373,6 +1403,14 @@ Inkrafttreten
 01.05.2016
 01.05.2016
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2011_061
@@ -1388,18 +1426,34 @@ Quelle (ASF seit 2002)
 2016_111
 2016_111
 2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 
 Inkrafttreten
 01.07.2011
 01.05.2016
 01.05.2016
 01.01.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2019
 01.05.2016
 01.05.2016
 01.05.2016
 01.05.2016
 01.05.2016
+01.01.2022
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1409,12 +1463,20 @@ Quelle (ASF seit 2002)
 2016_111
 2016_111
 2014_110
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 2019_023
 2016_111
 2016_111
 2016_111
 2016_111
 2016_111
+2021_186
 2014_110
 2014_110
 2014_110
@@ -1425,12 +1487,20 @@ Erlass
 Art. 4
 Art. 5
 Art. 11a
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 30 Abs. 2
+Art. 33 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
 Art. 42 Abs. 3
 Art. 48
 Art. 52
 Art. 55
 Art. 57
 Art. 60
+Art. 68 Abs. 1, c)
 Art. 69a
 Abschnitt A1
 Art. A1-1
@@ -1440,6 +1510,14 @@ Grunderlass
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1455,14 +1533,28 @@ Beschluss
 12.09.2016
 12.09.2016
 15.12.2014
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 02.04.2019
 12.09.2016
 12.09.2016
 12.09.2016
 12.09.2016
 12.09.2016
+14.12.2021
 15.12.2014
 15.12.2014
 15.12.2014
 
 27
+
+812.11
+
+Gewässerreglement
+
+28

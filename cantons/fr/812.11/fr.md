@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27078/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "pdf"
 ---
 
 812.11
 Règlement sur les eaux (RCEaux)
-du 21.06.2011 (version entrée en vigueur le 01.04.2019)
+du 21.06.2011 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) et
@@ -389,18 +389,17 @@ Protection des eaux en milieu agricole
 Art. 25
 Exploitation des sols
 1
-Le Service de l'agriculture (ci-après: SAgri) est chargé de l'exécution des
-dispositions relatives à l'exploitation des sols (art. 27 LEaux).
+Grangeneuve est chargé de l'exécution des dispositions relatives à l'exploitation des sols (art. 27 LEaux).
 Art. 26
 
 Entreposage des engrais de ferme d'exploitations pratiquant la
 garde d'animaux de rente – Directives
 1
-La quantité d'engrais de ferme et d'eaux usées à entreposer est calculée selon les directives établies par le SEn, en accord avec le SAgri et l'Institut
-agricole de l'Etat de Fribourg (ci-après: IAG) et sur la base des prescriptions
-de la Confédération.
+La quantité d'engrais de ferme et d'eaux usées à entreposer est calculée selon les directives établies par le SEn, en accord avec Grangeneuve et sur la
+base des prescriptions de la Confédération.
 2
-L'IAG est chargé de la vulgarisation en matière d'engrais (art. 51 LEaux).
+Grangeneuve est chargé de la vulgarisation en matière d'engrais (art. 51
+LEaux).
 Art. 27
 
 Entreposage des engrais de ferme d'exploitations pratiquant la
@@ -496,7 +495,7 @@ Le détenteur ou la détentrice d'une installation d'entreposage soumise à auto
 28 OEaux. Le SEn veille au contrôle par des inspections.
 2
 Les inspections sont réalisées conformément à l'ordonnance fédérale sur la
-coordination des inspections dans les exploitations agricoles (OCI). Le SEn
+coordination des contrôles dans les exploitations agricoles (OCCEA). Le SEn
 est représenté dans le groupe de coordination.
 2.4
 
@@ -520,7 +519,7 @@ substances
 1
 Les mesures nécessaires afin d'empêcher le ruissellement et le lessivage de
 substances sont fixées par convention passée entre l'exploitant ou l'exploitante agricole, le détenteur ou la détentrice du captage et l'Etat, représenté par
-le SEn et le SAgri.
+le SEn et Grangeneuve.
 2
 La convention fixe notamment l'indemnité due à l'exploitant ou à l'exploitante en contrepartie des mesures de protection, la durée et les conséquences
 en cas de non-respect des mesures convenues.
@@ -539,12 +538,10 @@ Le SEn assure le suivi analytique de la qualité de l'eau.
 Art. 34
 Mesures prises par l'agriculture – Etudes, indemnité et contrôle
 1
-L'IAG procède aux études agronomiques préalables à la conclusion de la
-convention et en informe le SEn et le SAgri.
+Grangeneuve procède aux études agronomiques préalables à la conclusion
+de la convention et en informe le SEn.
 2
-Le SAgri verse l'indemnité et veille au respect des mesures par l'exploitant
-ou l'exploitante. Le cas échéant, il applique les sanctions prévues par la
-convention.
+Il verse l'indemnité et veille au respect des mesures par l'exploitant ou l'exploitante. Le cas échéant, il applique les sanctions prévues par la convention.
 2.5 Substances de nature à polluer les eaux (art. 13 LCEaux)
 Art. 35
 Registre des installations d'entreposage
@@ -1126,8 +1123,7 @@ b) par l'Office de la circulation et de la navigation, les données relatives
 aux immatriculations des véhicules des garagistes professionnels afin
 de vérifier les risques pour l'environnement (art. 23 al. 2 de l'ordonnance fédérale du 20 novembre 1959 sur l'assurance des véhicules,
 OAV);
-c) par le SAgri, les données du système d'information GELAN (Gesamtlösung EDV Landwirtschaft) nécessaires à l'application de la législation
-sur les eaux.
+c) par Grangeneuve, les données du système d'information GELAN (Gesamtlösung EDV Landwirtschaft) nécessaires à l'application de la législation sur les eaux.
 6
 
 Dispositions finales
@@ -1334,6 +1330,14 @@ Elément touché
 12.09.2016
 12.09.2016
 02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 
 Acte
 Art. 11a
@@ -1348,6 +1352,14 @@ Art. 55
 Art. 57
 Art. 60
 Art. 42 al. 3
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 30 al. 2
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 68 al. 1, c)
 
 Type de
 modification
@@ -1364,6 +1376,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -1380,6 +1400,14 @@ vigueur
 01.05.2016
 01.05.2016
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1389,13 +1417,20 @@ vigueur
 01.05.2016
 01.05.2016
 01.01.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2019
 01.05.2016
 01.05.2016
 01.05.2016
 01.05.2016
 01.05.2016
-01.01.2015
+01.01.2022
 01.01.2015
 01.01.2015
 
@@ -1414,6 +1449,14 @@ Source (ROF depuis 2002)
 2016_111
 2016_111
 2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
@@ -1421,15 +1464,22 @@ Acte
 Art. 4
 Art. 5
 Art. 11a
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 30 al. 2
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 34 al. 2
 Art. 42 al. 3
 Art. 48
 Art. 52
 Art. 55
 Art. 57
 Art. 60
+Art. 68 al. 1, c)
 Art. 69a
 Section A1
-Art. A1-1
 
 Type de
 modification
@@ -1443,7 +1493,14 @@ modifié
 modifié
 modifié
 modifié
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 
@@ -1452,13 +1509,20 @@ Adoption
 12.09.2016
 12.09.2016
 15.12.2014
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 02.04.2019
 12.09.2016
 12.09.2016
 12.09.2016
 12.09.2016
 12.09.2016
-15.12.2014
+14.12.2021
 15.12.2014
 15.12.2014
 
@@ -1468,12 +1532,41 @@ Adoption
 2016_111
 2016_111
 2014_110
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 2019_023
 2016_111
 2016_111
 2016_111
 2016_111
 2016_111
+2021_186
 2014_110
 2014_110
+
+812.11
+
+Eaux – R
+Elément touché
+Art. A1-1
+
+Type de
+modification
+introduit
+
+Adoption
+15.12.2014
+
+27
+
+Entrée en
+vigueur
+01.01.2015
+
+Source (ROF depuis 2002)
 2014_110
