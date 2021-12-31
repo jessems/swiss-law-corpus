@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "9.3432"
 title: "REGLEMENT über Geoinformation"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/90815/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/234215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18289"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über Geoinformation
 (kantonales Geoinformationsreglement; kGeoIR)
-(vom 19. Februar 20131; Stand am 1. Januar 2018)
+(vom 19. Februar 20131; Stand am 1. Januar 2022)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 30 der Verordnung vom 21. Mai 2012 über Geoinformation (kGeoIV)2,
@@ -81,9 +81,8 @@ Die Lisag AG ist nutzungsberechtigte Behörde im Sinne von Artikel 2 des
 Vertrags zwischen dem Bund und den Kantonen betreffend die Abgeltung
 und die Modalitäten des Austauschs von Geobasisdaten des Bundesrechts
 unter Behörden4.
-2a. Abschnitt:5 Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
-Artikel 4b
-Die Lisag AG ist die zuständige Stelle für die Erstellung und Abgabe beglaubigter Auszüge aus dem Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen6.
+2a. Abschnitt:5
+Artikel 4b6
 3. Abschnitt:
 
 Gebühren
@@ -94,21 +93,6 @@ Datenbezug im Abrufverfahren
 
 Der Bezug digitaler Daten im Abrufverfahren über den Geodienst-Download
 ist kostenlos.
-
-Eingefügt durch RRB vom 7. November 2017; in Kraft gesetzt auf den 1. Januar 2018
-(AB vom 17. November 2017).
-4
-SR 510.620.3
-5
-Eingefügt durch RRB vom 7. November 2017; in Kraft gesetzt auf den 1. Januar 2018
-(AB vom 17. November 2017).
-6
-Artikel 14 Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen; SR 510.622.4
-3
-
-2
-
-9.3432
 Artikel 6
 
 Datenbezug über die Lisag AG
@@ -116,6 +100,22 @@ Datenbezug über die Lisag AG
 Beim Bezug digitaler Daten über die Lisag AG werden die effektiven
 Aufwendungen nach Zeitaufwand verrechnet, mindestens jedoch 150
 Franken.
+
+Eingefügt durch RRB vom 7. November 2017; in Kraft gesetzt auf den 1. Januar 2018
+(AB vom 17. November 2017).
+4
+SR 510.620.3
+5
+Aufgehoben durch RRB vom 15. März 2022, in Kraft gesetzt auf den 1. Januar 2022 (AB
+vom 25. März 2022).
+6
+Aufgehoben durch RRB vom 15. März 2022, in Kraft gesetzt auf den 1. Januar 2022 (AB
+vom 25. März 2022).
+3
+
+2
+
+9.3432
 Artikel 7
 
 Datenbezug analoger Produkte
@@ -183,15 +183,15 @@ Artikel 9
 Nutzung der Geodienste
 
 Die Nutzung der Geodienste-Darstellung und -Download ist gebührenfrei.
-
-3
-
-9.3432
 Artikel 10
 
 Abrechnung nach Zeitaufwand
 
 Die Abrechnung nach Zeitaufwand erfolgt entsprechend den Stundenansätzen für Architekten- und Ingenieurverträge (KBOB).
+
+3
+
+9.3432
 Artikel 11
 
 Mehrwertsteuer
@@ -203,6 +203,7 @@ Inkrafttreten
 
 Artikel 12
 Dieses Reglement tritt rückwirkend auf den 1. Januar 2013 in Kraft.
+
 Im Namen des Regierungsrats
 Der Landammann: Josef Dittli
 Der Kanzleidirektor: Roman Balli
@@ -215,6 +216,43 @@ Kanton und Gemeinden
 4
 
 9.3432
+Änderungen
+Datum Erlass /
+Änderung
+9. Mai 2013
+11. Januar 2018
+
+Amtsblatt des Kantons
+Uri
+AB 01.03.2013, Seite 305
+AB 17.11.2017, Seite 1613
+
+15. März 2022
+
+AB 25.03.2022, Seite 519
+
+Geänderte Artikel
+Anhang 3,
+Anhang 2,
+Anhang 1,
+Art. 4b (neu),
+vor Art. 4b (neu) Sachüberschrift 2a. Abschnitt,
+Art. 4a (neu)
+Abschnitt 2a (aufgehoben),
+Art. 4b (aufgehoben),
+Anhang 1,
+Anhang 2
+
+Inkrafttreten /
+Stand ab
+1. Januar 2013
+1. Januar 2018
+
+1. Januar 2022
+
+5
+
+9.3432
 Anhang I
 Katalog der Geobasisdaten nach Bundesrecht mit Zuständigkeiten von
 Kanton und Gemeinden7
@@ -223,13 +261,8 @@ Identifikator
 Bezeichnung
 7
 
-67
-68
-69
-73A
-73B
-74
-76A
+67A
+67B
 
 Grundbuch: Grundstücksbezeichnung,
 Grundstücksbeschreibung, Eigentümer, Eigentumsform, Erwerbsdatum
@@ -267,21 +300,26 @@ Administrative Einteilungen
 Rohrleitungen
 (amtliche Vermessung)
 Inventar Trinkwasserversorgung in Notlagen
-Velowegnetze
-Fruchtfolgeflächen gemäss Sachplan FFF
+Velowegnetze (ohne Bikewegnetze)
+Bikewegnetze
+
+68
+69
+73A
+73B
+
+Fruchtfolgeflächen
 Richtpläne der Kantone
 Kantonale Nutzungsplanung
 Gemeindliche Nutzungsplanung
-Stand der Erschliessung
-Kantonale Planungszonen
 
-76B
+73C
 
-Gemeindliche Planungszonen
+Quartierpläne
 
-79A
+73D
 
-Fusswegnetze
+Quartiergestaltungspläne
 
 8
 14
@@ -384,38 +422,51 @@ RB 40.7011 Art. 53
 
 AfU
 
+RB 50.1161 Art. 4 Abs. 2,
+Art. 5 bis 7
 RB 40.1111 Art. 9, 10
 RB 40.1111 Art. 11-13
-RB 40.1111 Art. 19, 21, 22-45
-RB 40.1111 Art. 64-68
-RB 40.1111 Art. 56, 57 Abs. 1
-lit. b, Abs.2, 3, Art. 58, 59
-RB 40.1111 Art. 56, 57 Abs. 1
-lit. a, Abs.2, 3, Art. 58, 59
-RB 50.1161 Art. 4 Abs. 1,
-Art. 5-7
-RB 50.1111 Art. 9
+RB 40.1111 Art. 17, 19, 21, 22
+bis 45
+RB 40.1111 Art. 47 Bst. b,
+Art. 52 Abs. 1, 3, 4,
+Art. 53 bis 55
+RB 40.1111 Art. 47 Bst. c,
+Art. 52 Abs. 2, 3, 4,
 
 Lisag
 Lisag
 
+AfT
 ARE
 ARE
 ARE
 ARE
 Gemeinden [ARE]
-Gemeinden [ARE]
 ARE
-Gemeinden [ARE]
-Gemeinden [AfT]
+ARE
 
-Fassung gemäss RRB vom 7. November 2017; in Kraft gesetzt auf den 1. Januar 2018
-(AB vom 17. November 2017).
+Fassung gemäss RRB vom 15. März 2022, in Kraft gesetzt auf den 1. Januar 2022 (AB
+vom 25. März 2022).
 7
 
-5
+6
 
 9.3432
+74
+76A
+
+Stand der Erschliessung
+Kantonale Planungszonen
+
+76B
+
+Gemeindliche Planungszonen
+
+79A
+
+Fusswegnetze
+
 79B
 
 Wanderwegnetze
@@ -425,12 +476,12 @@ Wanderwegnetze
 151
 153
 
-Hochwasserschutz und –sicherheit
+Schutz vor Naturereignissen
 (weitere Erhebungen)
 Einschränkungen für die Binnenschifffahrt
 Risikokataster (Erhebungen der Kantone)
 Abfallanlagen
-Deponieverzeichnis
+aufgehoben
 Kataster der belasteten Standorte
 Kantonale Erhebungen der Luftbelastung
 (Messnetze)
@@ -445,8 +496,7 @@ Hydrologische Verhältnisse
 (weitere Erhebungen)
 Trinkwasserversorgung
 (weitere Erhebungen)
-Inventar über Grundwasservorkommen
-und Wasserversorgungsanlagen
+Grundwasservorkommen
 Inventar der bestehenden Wasserentnahmen
 Grundwasseraustritte, -fassungen und –
 anreicherungsanlagen
@@ -469,13 +519,34 @@ Waldabstandslinien
 
 160
 161
+166
+167
+168
 
 Waldreservate
 Forstliche Planung (Standortverhältnisse,
 Waldfunktionen)
 Gefahrenkarten
-Gefahrenkataster
+Gefahrenkataster (Ereigniskataster)
 Jagdbanngebiete kantonal
+
+172
+174
+182
+183
+184
+185
+187
+188
+
+Vogelreservate kantonal
+Fischschongebiete
+Radondatenbank
+Stromversorgungssicherheit: Netzgebiete
+Kantonale Ausnahmetransportrouten
+Rodungen und Rodungsersatz
+Pärke von nationaler Bedeutung
+Kantonales Inventar der Kulturgüter von
 
 100
 113
@@ -499,50 +570,29 @@ Jagdbanngebiete kantonal
 144B
 145
 
-166
-167
-168
-172
-174
-182
-183
-184
-185
-187
-188
-189
-190
-191
-192
-
-6
-
-Vogelreservate kantonal
-Fischschongebiete
-Radondatenbank
-Stromversorgungssicherheit: Netzgebiete
-Kantonale Ausnahmetransportrouten
-Rodungen und Rodungsersatz
-Pärke von nationaler Bedeutung
-Kantonales Inventar der Kulturgüter von
-regionaler und lokaler Bedeutung
-Kantonales Inventar der Trockenwiesen
-und -weiden von nationaler, regionaler und
-lokaler Bedeutung
-Gewässerraum
-Planung der Revitalisierung von
-Gewässern
-Planung und Berichterstattung der
-
+Art. 53 bis 55
+RB 40.1111 Art. 64-68
+RB 40.1111 Art. 56,
+Art. 57 Abs. 1 lit. b, Abs.2, 3,
+Art. 58, 59
+RB 40.1111 Art. 56,
+Art. 57 Abs. 1 lit. a, Abs.2, 3,
+Art. 58, 59
+RB 50.1161 Art. 4 Abs. 1,
+Art. 5 bis 7
+RB 50.1111 Art. 9
 RB 50.1161 Art. 4 Abs. 2,
 Art. 5-7
 
+Gemeinden [ARE]
+ARE
+Gemeinden [ARE]
+Gemeinden [ARE]
 ARE
 AfT
 
 RB 50.2111 Art. 1, 2
-RB 40.7011 Art. 37
-RB 40.7011 Art. 37
+
 RB 40.7011 Art. 54
 RB 40.7011 Art. 60 Abs. 5
 
@@ -572,13 +622,16 @@ AfU
 AfU
 AfU
 AfU
-AfU
-AfU
 
+RB 40.7011 Art. 37
+
+AfU
 RB 40.4101 Art. 40
 RB 40.4105 Art. 2 ff.
 RB 40.7011 Art. 53
 
+AfU
+AfU
 AfU
 
 RB 40.7011 Art. 66
@@ -621,15 +674,14 @@ AFJ
 AFJ
 AFJ
 
-AfU
+RB 40.2111 Art. 5
+RB 3.6205 Art. 11
 
 ALA
 AFJ
 Gemeinden [ARE]
 AFJ
 AFJ
-
-RB 3.6205 Art. 11
 
 AFJ
 AfU
@@ -638,7 +690,38 @@ AfE
 AfT
 AFJ
 ARE
-ARE
+ABM
+
+7
+
+9.3432
+189
+190
+191
+192
+194
+195
+199
+210
+
+8
+
+regionaler und lokaler Bedeutung
+Kantonales Inventar der Trockenwiesen
+und -weiden von nationaler, regionaler und
+lokaler Bedeutung
+Gewässerraum
+Planung der Revitalisierung von
+Gewässern
+Planung und Berichterstattung der
+Sanierung Wasserkraft
+Stauanlagen unter kantonaler Aufsicht
+Ruhezonen für Wildtiere (inkl. Routennetz)
+Nutzungseinschränkungen bei belasteten
+Böden
+Lage und angrenzende Bereiche gemäss
+Störfallverordnung
+(Erhebungen der Kantone)
 
 RB 10.5101 Art. 6, 17-19
 
@@ -649,27 +732,20 @@ RB 40.1115 Art. 3-5
 RB 40.7011 Art. 12 Abs. 2
 
 Gemeinden [AfU]
-
-RB 40.2111 Art. 5
-
 AfU
-AfE
-
-9.3432
-194
-195
-
-Sanierung Wasserkraft
-Stauanlagen unter kantonaler Aufsicht
-Ruhezonen für Wildtiere (inkl. Routennetz)
+AfU
 
 RB 40.1211 Art. 6
 RB 40.3111 Art. 28
+RB 40.7011 Art. 1
 
 AfT
 AFJ
+AfU
 
-7
+RB 40.7011 Art. 1
+
+AfU
 
 9.3432
 Anhang II
@@ -692,44 +768,7 @@ Kanton]
 1-UR
 2-UR
 3-UR
-4-UR
-5-UR
 
-7-UR
-8-UR
-9-UR
-10UR
-11UR
-12UR
-13UR
-14UR
-15UR
-16UR
-17UR
-
-Gemeinden
-Gerichtsbezirke
-Steuerwerte
-(Grundstückschätzungen)
-Schutzbautenkataster
-(Bevölkerungsschutz)
-Rayonverbote (Massnahmen gegen Gewalt
-anlässlich von Sportveranstaltungen)
-Bodenverbesserungsgenossenschaften
-Güterzusammenlegungen und Gesamtmeliorationen
-Schulkreise
-Kantonales Inventar der
-Schutzobjekte
-Gebiete und Beitragsobjekte betreffend landwirtschaftlichen Naturschutz
-Verzeichnis der Schutzmassnahmen
-Einsatzgebiete Stützpunktfeuerwehren
-Kantonale Nutzungsplanung, Erweiterungen gemäss DM.12-UR
-Kantonale Baulinien
-Gemeindliche Nutzungsplanung, Erweiterungen
-gemäss DM.12-UR
-Quartierpläne
-
-Georeferenzdaten
 (Art.
 3
 Abs.
@@ -860,61 +899,20 @@ RB 40.1111 Art. 19,
 
 Gemeinden
 [ARE]
-Gemeinden
-[ARE]
-Gemeinden
-[ARE]
-Gemeinden
-[ARE]
-Gemeinden
-[ARE]
-AfT
 
 X
 
 A
 
 X
-
-X
-
-A
-
-X
-
-X
-
-A
-
-X
-
-A
-
-X
-
-A
-
-X
-
-A
-
-X
-
-RB 40.1111 Art. 47
-lit. b, Art. 52 Abs. 1,
-3, 4, Art. 53-55
-RB 40.1111 Art. 47
-lit. c, Art. 52 Abs. 2,
-3, 4, Art. 53-55
-RB 40.1111 Art. 6063
-
-18UR
-
-Quartiergestaltungspläne
-
-19UR
 
 Gebiete mit Bausperren
+
+RB 40.1111 Art. 6063
+
+A
+
+X
 
 20UR
 
@@ -923,6 +921,10 @@ Baugesuche
 RB 40.1111 Art. 100
 ff.
 
+A
+
+X
+
 21UR
 
 Kataster der öffentlichen
@@ -930,18 +932,82 @@ Kataster der öffentlichen
 RB 40.1211 Art. 2
 Abs. 1
 
+Gemeinden
+[ARE]
+Gemeinden
+[ARE]
+AfT
+
+A
+
 X
 
+AfT
+
+A
+
+4-UR
+5-UR
+
+7-UR
+8-UR
+9-UR
+10UR
+11UR
+12UR
+13UR
+14UR
+15UR
+16UR
+17UR
+18UR
+19UR
+
+22UR
+
+Gemeinden
+Gerichtsbezirke
+Steuerwerte
+(Grundstückschätzungen)
+Schutzbautenkataster
+(Bevölkerungsschutz)
+Rayonverbote (Massnahmen gegen Gewalt
+anlässlich von Sportveranstaltungen)
+Bodenverbesserungsgenossenschaften
+Güterzusammenlegungen und Gesamtmeliorationen
+Schulkreise
+
+Georeferenzdaten
+
+Kantonales Inventar der
+Schutzobjekte
+Gebiete und Beitragsobjekte betreffend landwirtschaftlichen Naturschutz
+Verzeichnis der Schutzmassnahmen
+Einsatzgebiete Stützpunktfeuerwehren
+Kantonale Nutzungsplanung, Erweiterungen gemäss DM.12-UR
+Kantonale Baulinien
+Gemeindliche Nutzungsplanung, Erweiterungen
+gemäss DM.12-UR
+aufgehoben
+
+X
+
+aufgehoben
+
+Gewässer
+Kataster der privaten
 Gewässer
 
-Fassung gemäss RRB vom 7. November 2017; in Kraft gesetzt auf den 1. Januar 2018
-(AB vom 17. November 2017).
+RB 40.1211 Art. 2
+Abs. 2
+
+Fassung gemäss RRB vom 15. März 2022, in Kraft gesetzt auf den 1. Januar 2022 (AB
+vom 25. März 2022).
 8
 
-8
+9
 
 9.3432
-22UR
 23UR
 24UR
 25UR
@@ -963,9 +1029,6 @@ Fassung gemäss RRB vom 7. November 2017; in Kraft gesetzt auf den 1. Januar 201
 40UR
 41UR
 
-Kataster der privaten
-Gewässer
-Wasserbauprojekte
 Waldpflegepläne
 Forstliche Projekte
 Forstkreise und Forstreviere
@@ -998,16 +1061,10 @@ Förderung energetischer
 Massnahmen im Gebäudebereich
 Kantonsstrassennetz
 
-RB 40.1211 Art. 2
-Abs. 2
 RB 40.1211 Art. 1119
 RB 40.2111 Art. 19,
 23
 RB 40.2111 Art. 24
-
-AfT
-
-A
 
 AfT
 
@@ -1144,11 +1201,17 @@ RB 50.1111 Art. 1,
 Beitragsperimeter
 Kantonsstrassen
 Beitragsperimeter Gemeindestrassen (Perimeterplan und Perimeterverzeichnis)
-Beitragsperimeter Korporationsstrassen (Perimeterplan und Perime-
+Beitragsperimeter Korporationsstrassen (Perimeterplan und Perimeterverzeichnis)
+Dauernde Verkehrsbe-
 
 RB 50.1111 Art. 23
 
 49UR
+50-
+
+10
+
+Wasserbauprojekte
 
 X
 
@@ -1191,12 +1254,16 @@ Korporationen
 
 A
 
+RB 50.1311 Art. 14
+
+BD-DS
+
 A
 
-9
+A
 
 9.3432
-50UR
+UR
 51UR
 
 52UR
@@ -1205,14 +1272,27 @@ A
 55UR
 56UR
 
-Verbotszonen Schifffahrt
+schränkungen bei Kantonsstrassen
+Dauernde Verkehrsbeschränkungen bei Gemeindestrassen und bei
+öffentlichen Strassen
+privater Eigentümer oder
+öffentlich-rechtlicher
+Körperschaften
+Dauernde Verkehrsbeschränkungen bei Korporationsstrassen
+Signalisationen (Strassenverkehr)
+Strassenreklamen und
+Betriebswegweiser
+Standplätze (Schifffahrt)
 
-RB 50.1311 Art. 14
 Abs. 1 lit. b
 
-BD-DS
+Verbotszonen Schifffahrt
 
-A
+RB 50.2115 Art. 1,
+2,
+Anhänge 1-3
+RB 50.3211 Art. 3
+RB 50.3213 Art. 1 ff.
 
 RB 50.1311 Art. 14
 Abs. 1 lit. c
@@ -1237,12 +1317,6 @@ A
 ASSV
 
 A
-
-RB 50.2115 Art. 1,
-2,
-Anhänge 1-3
-RB 50.3211 Art. 3
-RB 50.3213 Art. 1 ff.
 
 ASSV
 
@@ -1301,21 +1375,6 @@ lit. a, Art. 48-51
 57UR
 58UR
 
-10
-
-terverzeichnis)
-Dauernde Verkehrsbeschränkungen bei Kantonsstrassen
-Dauernde Verkehrsbeschränkungen bei Gemeindestrassen und bei
-öffentlichen Strassen
-privater Eigentümer oder
-öffentlich-rechtlicher
-Körperschaften
-Dauernde Verkehrsbeschränkungen bei Korporationsstrassen
-Signalisationen (Strassenverkehr)
-Strassenreklamen und
-Betriebswegweiser
-Standplätze (Schifffahrt)
-
 A
 
 X
@@ -1331,6 +1390,8 @@ X
 A
 
 X
+
+11
 
 9.3432
 Anhang III
@@ -1359,4 +1420,4 @@ Fassung gemäss RRB vom 7. November 2017; in Kraft gesetzt auf den 1. Januar 201
 (AB vom 17. November 2017)
 9
 
-11
+12
