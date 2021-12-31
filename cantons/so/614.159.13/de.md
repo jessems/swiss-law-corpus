@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "614.159.13"
-title: "Steuerverordnung Nr. 13 - Abzüge für Berufskosten"
+title: "Steuerverordnung Nr. 13: Abzüge für Berufskosten"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.13/versions/4436/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.13/versions/5145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15203"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 13: Abzüge für Berufskosten\*
 
-Vom 19.05.1987 (Stand 01.01.2016)
+Vom 19.05.1987 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -65,6 +65,10 @@ beschliesst:
 <sup>3</sup> Wenn der Steuerpflichtige das Motorrad oder das Privatauto zur Berufsausübung benützen muss, können die Kosten der beruflichen Fahrten nach den Ansätzen von Absatz 1 Buchstabe d abgezogen werden, soweit die Kosten nicht vom Arbeitgeber vergütet werden.
 
 <sup>4</sup> …\*
+
+<sup>5</sup> Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für Fahrten zwischen Wohn- und Arbeitsstätte sowie für weitere private Zwecke, so kann anstelle der Abrechnung über die tatsächlichen Kosten der privaten Nutzung und des Fahrkostenabzugs eine pauschale Fahrkostenabrechnung vorgenommen werden.\*
+
+<sup>6</sup> Bei der pauschalen Fahrkostenabrechnung gelten 0.9 Prozent des Kaufpreises des Fahrzeugs als monatliches Einkommen aus dieser Nutzung, mindestens aber 150 Franken pro Monat.\*
 
 ###### § 4 2. Mehrkosten für Verpflegung und bei Schichtarbeit
 
@@ -165,6 +169,8 @@ GS 90, 865
 | 31.08.2015 | 01.01.2016 | § 3 Abs. 4 | aufgehoben | GS 2015, 39 |
 | 31.08.2015 | 01.01.2016 | § 6 Abs. 3 | geändert | GS 2015, 39 |
 | 31.08.2015 | 01.01.2016 | § 6<sup>bis</sup> | aufgehoben | GS 2015, 39 |
+| 21.09.2021 | 01.01.2022 | § 3 Abs. 5 | eingefügt | GS 2021, 44 |
+| 21.09.2021 | 01.01.2022 | § 3 Abs. 6 | eingefügt | GS 2021, 44 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -188,6 +194,8 @@ GS 90, 865
 | § 3 Abs. 2 | 23.09.1997 | 01.01.1998 | geändert | - |
 | § 3 Abs. 4 | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 3 Abs. 4 | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 39 |
+| § 3 Abs. 5 | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 44 |
+| § 3 Abs. 6 | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 44 |
 | § 4 Abs. 1 | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 4 Abs. 1, a) | 30.10.2006 | 01.01.2007 | geändert | - |
 | § 4 Abs. 1, b) | 30.10.2006 | 01.01.2007 | geändert | - |
