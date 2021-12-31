@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2006-227-20160101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-227-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle finanze della Confederazione
 
 (LFC)
 
-del 7 ottobre 2005 (Stato 1° gennaio 2016)
+del 7 ottobre 2005 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -52,31 +52,31 @@ La presente legge si applica:
 - e. ai gruppi e agli uffici;
 - f. alle unità amministrative dell’Amministrazione federale decentralizzata che non tengono una contabilità propria.
 
-###### Art. 3 Definizioni
+###### Art. 3[^5] Definizioni
 
-<sup>1</sup>
+<sup>1</sup> I *beni amministrativi* comprendono i valori patrimoniali che servono direttamente all’adempimento dei compiti pubblici, segnatamente gli investimenti materiali, i mutui e le partecipazioni.
 
-Le*uscite* sono pagamenti a terzi che:
+<sup>2</sup> I *beni patrimoniali*comprendono tutti i valori patrimoniali rimanenti.
 
-- a. riducono il patrimonio (uscite correnti);
-- b. creano valori patrimoniali direttamente destinati a scopi amministrativi (uscite per investimenti).
+<sup>3</sup> Si considera *spesa*la diminuzione di valori patrimoniali e l’incremento di capitale di terzi che comportano la diminuzione del capitale proprio. Fanno parte di questa categoria anche le variazioni di valutazione.
 
-<sup>2</sup>
+<sup>4</sup> Si considera *ricavo* l’incremento di valori patrimoniali e la diminuzione di capitale di terzi che comportano l’aumento del capitale proprio. Fanno parte di questa categoria anche le variazioni di valutazione.
 
-Le*entrate* sono pagamenti di terzi che:
+<sup>5</sup>
 
-- a. aumentano il patrimonio (entrate correnti);
-- b. avvengono a titolo di compenso per l’alienazione di beni amministrativi (entrate per investimenti).
+Si considerano*uscite*:
 
-<sup>3</sup> Si considera *spesa* tutta la diminuzione di valore nell’arco di un determinato periodo di tempo.
+- a. le spese, a eccezione delle variazioni di valutazione dei beni amministrativi della Confederazione e delle rettifiche di valore dei contributi per investimenti (uscite correnti);
+- b. gli investimenti finalizzati alla costituzione di beni amministrativi della Confederazione e i contributi per investimenti (uscite per investimenti).
 
-<sup>4</sup> Si considera *ricavo* tutto l’aumento di valore nell’arco di un determinato periodo di tempo.
+<sup>6</sup>
 
-<sup>5</sup> I *beni**amministrativi*comprendono i valori patrimoniali che servono direttamente all’adempimento dei compiti pubblici.
+Si considerano*entrate*:
 
-<sup>6</sup> I *beni* *patrimoniali* comprendono tutti i valori patrimoniali rimanenti.
+- a. i ricavi, a eccezione delle variazioni di valutazione dei beni amministrativi della Confederazione (entrate correnti);
+- b. il compenso per l’alienazione di beni amministrativi della Confederazione, i rimborsi dei contributi per investimenti concessi dalla Confederazione, le distribuzioni di utili provenienti da partecipazioni e i contributi per investimenti che la Confederazione riceve (entrate per investimenti).
 
-<sup>7</sup> Nei *gruppi di prestazioni* sono riunite le prestazioni di un’unità amministrativa con le quali si intendono raggiungere obiettivi simili.[^5]
+<sup>7</sup> Nei *gruppi di prestazioni*sono riunite le prestazioni di un’unità amministrativa con le quali si intendono raggiungere obiettivi simili.
 
 # Capitolo 2: Consuntivo
 
@@ -99,33 +99,30 @@ Il consuntivo della Confederazione comprende:
 
 Il conto annuale della Confederazione comprende:
 
-- a. il conto di finanziamento;
+- a.[^7] ...
 - b. il conto economico;
 - c. il conto degli investimenti;
 - d. il conto dei flussi di tesoreria;
 - e. il bilancio;
 - f. la documentazione del capitale proprio;
+- f <sup>bis</sup>.[^8] l’attestato del rispetto del freno all’indebitamento;
 - g. l’allegato.
 
-###### Art. 7[^7] Conto di finanziamento
+###### Art. 7[^9]
 
-<sup>1</sup> Il conto di finanziamento documenta il risultato dei finanziamenti in funzione delle uscite e delle entrate.
+###### Art. 8[^10] Conto economico
 
-<sup>2</sup> Indica il risultato ordinario e il risultato straordinario.
+Il conto economico documenta le spese e i ricavi di un periodo contabile; indica segnatamente il risultato operativo e il risultato da partecipazioni.
 
-###### Art. 8 Conto economico
-
-<sup>1</sup> Il conto economico documenta le spese e i ricavi di un periodo contabile; indica il risultato operativo, il risultato finanziario e il risultato da partecipazioni rilevanti.[^8]
-
-<sup>2</sup> Il conto economico è articolato in tipi di spese e di ricavi.
-
-###### Art. 8a[^9] Conto degli investimenti
+###### Art. 8a[^11] Conto degli investimenti
 
 <sup>1</sup> Il conto degli investimenti documenta le uscite e le entrate per investimenti.
 
-<sup>2</sup> Indica il risultato ordinario e il risultato straordinario.
+<sup>2</sup> Le uscite per investimenti comprendono segnatamente le uscite per investimenti materiali, mutui, partecipazioni e contributi per investimenti.
 
-###### Art. 8b[^10] Conto dei flussi di tesoreria
+<sup>3</sup> Le entrate per investimenti comprendono segnatamente il compenso per l’alienazione di investimenti materiali, i rimborsi di mutui e di contributi per investimenti concessi dalla Confederazione, le distribuzioni di utili provenienti da partecipazioni e i contributi per investimenti ricevuti.
+
+###### Art. 8b[^12] Conto dei flussi di tesoreria
 
 <sup>1</sup> Il conto dei flussi di tesoreria documenta la variazione delle liquidità e degli investimenti di denaro a breve termine.
 
@@ -137,13 +134,19 @@ Il conto annuale della Confederazione comprende:
 
 <sup>2</sup> I valori patrimoniali sono articolati in beni patrimoniali e beni amministrativi.
 
-<sup>3</sup> Gli impegni sono articolati in capitale di terzi a breve e a lunga scadenza e in fondi a destinazione vincolata.
+<sup>3</sup> Gli impegni sono articolati in capitale di terzi a breve e a lunga scadenza.[^13]
 
-###### Art. 9a[^11] Documentazione del capitale proprio
+###### Art. 9a[^14] Documentazione del capitale proprio
 
 <sup>1</sup> La documentazione del capitale proprio indica le ripercussioni delle operazioni finanziarie contabilizzate sulle diverse componenti del capitale proprio.
 
 <sup>2</sup> Le spese e i ricavi accreditati o addebitati direttamente al capitale proprio devono essere documentati separatamente.
+
+###### Art. 9b[^15] Attestato del rispetto del freno all’indebitamento
+
+<sup>1</sup> In base alle entrate, al fattore congiunturale e alle uscite, l’attestato mostra se le direttive del freno all’indebitamento di cui agli articoli 13–18 sono rispettate e indica l’ammontare delle entrate e delle uscite ordinarie e straordinarie.
+
+<sup>2</sup> Il conto di compensazione e il conto di ammortamento sono aggiornati nel quadro del consuntivo.
 
 ###### Art. 10 Allegato
 
@@ -153,9 +156,9 @@ L’allegato al conto annuale della Confederazione:
 - b. riassume i principi della presentazione dei conti, compresi i principi essenziali dell’iscrizione a bilancio e della valutazione;
 - c. illustra in forma concisa i dettagli essenziali relativi alle altre parti del conto annuale;
 - d. contiene ulteriori indicazioni importanti per valutare la situazione inerente al patrimonio e ai ricavi, gli impegni e i rischi finanziari;
-- e.[^12] *...*
+- e.[^16] *...*
 - f. menziona i metodi e i tassi di ammortamento;
-- g.[^13] *...*
+- g.[^17] *...*
 
 ###### Art. 11 Conto delle istituzioni e delle unità amministrative
 
@@ -172,7 +175,7 @@ Il conto di un’istituzione o di un’unità amministrativa comprende:
 
 - a. il conto economico;
 - b. il conto degli investimenti;
-- c.[^14] il rendiconto sui gruppi di prestazioni.
+- c.[^18] il rendiconto sui gruppi di prestazioni.
 
 <sup>3</sup>
 
@@ -194,7 +197,7 @@ Il rendiconto sui gruppi di prestazioni comprende:
 
 - a. obiettivi, parametri e informazioni contestuali;
 - b. le rubriche di spesa e le rubriche di ricavo;
-- c. le uscite per investimenti e le entrate per investimenti.[^15]
+- c. le uscite per investimenti e le entrate per investimenti.[^19]
 
 <sup>6</sup>
 
@@ -202,7 +205,7 @@ Indica segnatamente:
 
 - a. il numero di collaboratori espresso in equivalenti a tempo pieno;
 - b. le spese per beni e servizi informatici;
-- c. le spese per consulenze esterne.[^16]
+- c. le spese per consulenze esterne.[^20]
 
 # Capitolo 3: Gestione globale delle finanze federali
 
@@ -246,7 +249,7 @@ L’Assemblea federale può, al momento dell’adozione del preventivo o dei cre
 
 ###### Art. 16 Conto di compensazione
 
-<sup>1</sup> Dopo l’approvazione del consuntivo, l’importo massimo fissato per le uscite totali dell’anno precedente è rettificato sulla base delle entrate ordinarie effettivamente conseguite.[^17]
+<sup>1</sup> Dopo l’approvazione del consuntivo, l’importo massimo fissato per le uscite totali dell’anno precedente è rettificato sulla base delle entrate ordinarie effettivamente conseguite.[^21]
 
 <sup>2</sup> Se le uscite totali iscritte nel consuntivo sono superiori o inferiori all’importo massimo rettificato, la differenza è addebitata o accreditata a un conto di compensazione distinto dal consuntivo.
 
@@ -256,7 +259,7 @@ L’Assemblea federale può, al momento dell’adozione del preventivo o dei cre
 
 <sup>2</sup> Se il disavanzo supera il 6 per cento delle uscite totali dell’esercizio annuale precedente, la compensazione deve essere eseguita entro i tre esercizi annuali successivi.
 
-###### Art. 17a[^18] Conto di ammortamento
+###### Art. 17a[^22] Conto di ammortamento
 
 <sup>1</sup> Le entrate o le uscite straordinarie iscritte nel consuntivo sono accreditate o addebitate a un conto di ammortamento distinto dal consuntivo.
 
@@ -267,7 +270,7 @@ Nel conto di ammortamento non vengono tuttavia allibrate:
 - a. le entrate straordinarie a destinazione vincolata;
 - b. le uscite straordinarie coperte da entrate secondo la lettera a.
 
-###### Art. 17b[^19] Disavanzi del conto di ammortamento
+###### Art. 17b[^23] Disavanzi del conto di ammortamento
 
 <sup>1</sup> I disavanzi del conto di ammortamento dell’esercizio annuale precedente devono essere compensati sull’arco dei sei esercizi annuali successivi per il tramite della riduzione dell’importo massimo di cui agli articoli 13 o 15.
 
@@ -279,13 +282,13 @@ Nel conto di ammortamento non vengono tuttavia allibrate:
 
 <sup>5</sup> L’Assemblea federale determina ogni anno l’ammontare delle riduzioni in occasione dell’adozione del preventivo.
 
-###### Art. 17c[^20] Risparmi a titolo precauzionale
+###### Art. 17c[^24] Risparmi a titolo precauzionale
 
 <sup>1</sup> Al fine di compensare disavanzi prevedibili del conto di ammortamento, l’Assemblea federale può, al momento dell’adozione del preventivo, ridurre l’importo massimo di cui agli articoli 13 o 15.
 
 <sup>2</sup> La riduzione presuppone che il conto di compensazione di cui all’articolo 16 sia almeno in pareggio.
 
-###### Art. 17d[^21] Accrediti al conto di ammortamento
+###### Art. 17d[^25] Accrediti al conto di ammortamento
 
 Le riduzioni di cui agli articoli 17*b* capoverso 1 o 17*c* sono accreditate al conto di ammortamento, purché l’accredito non gravi il conto di compensazione.
 
@@ -293,7 +296,7 @@ Le riduzioni di cui agli articoli 17*b* capoverso 1 o 17*c* sono accreditate al 
 
 <sup>1</sup>
 
-Il Consiglio federale realizza le riduzioni di cui agli articoli 17, 17*b* capoverso 1 <br>o 17*c* come segue:[^22]
+Il Consiglio federale realizza le riduzioni di cui agli articoli 17, 17*b* capoverso 1 <br>o 17*c* come segue:[^26]
 
 - a. decreta risparmi supplementari nel proprio ambito di competenza;
 - b. propone all’Assemblea federale le modifiche di legge necessarie per conseguire risparmi supplementari; in tal ambito tiene conto del diritto di partecipazione dei Cantoni.
@@ -312,14 +315,14 @@ Il Consiglio federale allestisce una pianificazione finanziaria pluriennale; ess
 
 - a. il fabbisogno di finanziamento prospettato nel periodo di pianificazione;
 - b. la copertura del fabbisogno di finanziamento prospettato;
-- c. le spese e i ricavi presumibili;
-- d.[^23] i gruppi di prestazioni e i relativi obiettivi di prestazione e di efficacia.
+- c.[^27] le spese e i ricavi presumibili nonché le uscite e le entrate per investimenti presumibili;
+- d.[^28] i gruppi di prestazioni e i relativi obiettivi di prestazione e di efficacia.
 
 <sup>2</sup> Se propone all’Assemblea federale crediti per progetti non previsti nella pianificazione finanziaria, il Consiglio federale espone nel contempo le modalità di finanziamento dell’onere supplementare.
 
 <sup>3</sup> Il Consiglio federale coordina quanto possibile la pianificazione finanziaria della Confederazione con quella dei Cantoni.
 
-<sup>4</sup> Il contenuto e l’articolazione della pianificazione finanziaria sono retti dagli articoli 143 capoverso 2 e 146 capoverso 4 della legge del 13 dicembre 2002[^24] sul Parlamento.[^25]
+<sup>4</sup> Il contenuto e l’articolazione della pianificazione finanziaria sono retti dagli articoli 143 capoverso 2 e 146 capoverso 4 della legge del 13 dicembre 2002[^29] sul Parlamento.[^30]
 
 ###### Art. 20 Limite di spesa
 
@@ -381,15 +384,15 @@ L’unità amministrativa tiene un registro di controllo dell’utilizzazione de
 
 <sup>2</sup> Se il progetto è stato attuato, la parte inutilizzata del credito d’impegno decade.
 
-###### Art. 27 Crediti aggiuntivi
+###### Art. 27 Crediti addizionali[^31]
 
-<sup>1</sup> Se, prima o durante l’attuazione di un progetto, risulta che il credito d’impegno già stanziato è insufficiente, il Consiglio federale deve domandare senza indugio un credito aggiuntivo.
+<sup>1</sup> Se, prima o durante l’attuazione di un progetto, risulta che il credito d’impegno già stanziato è insufficiente, il Consiglio federale deve domandare senza indugio un credito addizionale.[^32]
 
-<sup>2</sup> Per i maggiori costi dovuti al rincaro o alle variazioni monetarie, esso può chiedere il credito aggiuntivo dopo l’esecuzione del progetto.
+<sup>2</sup> Per i maggiori costi dovuti al rincaro o alle variazioni monetarie, esso può chiedere il credito addizionale dopo l’esecuzione del progetto.[^33]
 
 <sup>3</sup> I pagamenti non devono in nessun caso superare il credito d’impegno stanziato.
 
-###### Art. 28[^26] Urgenza
+###### Art. 28[^34] Urgenza
 
 <sup>1</sup> Per i progetti la cui esecuzione non ammette rinvii, il Consiglio federale può autorizzare l’avvio o il proseguimento dei lavori prima dello stanziamento del credito d’impegno. Domanda previamente il consenso della Delegazione delle finanze delle Camere federali (Delegazione delle finanze).
 
@@ -408,18 +411,18 @@ L’unità amministrativa tiene un registro di controllo dell’utilizzazione de
 Può stabilire per singoli gruppi di prestazioni:
 
 - a. obiettivi, parametri e valori di riferimento;
-- b. valori finanziari di pianificazione.[^27]
+- b. valori finanziari di pianificazione.[^35]
 
 <sup>3</sup>
 
 I valori finanziari di pianificazione concernono:
 
 - a. le spese e i ricavi;
-- b. le uscite per investimenti e le entrate per investimenti.[^28]
+- b. le uscite per investimenti e le entrate per investimenti.[^36]
 
 ###### Art. 30 Contenuto
 
-<sup>1</sup> Il preventivo segue, per contenuto e articolazione, il consuntivo della Confederazione, ma non comprende alcun conto dei flussi di tesoreria né alcun bilancio né alcuna documentazione del capitale proprio.[^29]
+<sup>1</sup> Il preventivo segue, per contenuto e articolazione, il consuntivo della Confederazione. Non comprende tuttavia il conto dei flussi di tesoreria, il bilancio, la documentazione del capitale proprio e nemmeno l’allegato.[^37]
 
 <sup>2</sup>
 
@@ -434,11 +437,11 @@ Il preventivo contiene:
 I dati di cui al capoverso 2 lettere a e b sono articolati secondo:
 
 - a. unità amministrative;
-- b. scopo dell’impiego e provenienza dei fondi.[^30]
+- b. scopo dell’impiego e provenienza dei fondi.[^38]
 
 <sup>4</sup> Nel messaggio sul preventivo il Consiglio federale indica le singole voci di bilancio che ha introdotto, soppresso, disgiunto o riunito rispetto all’esercizio precedente.
 
-###### Art. 30a[^31] Preventivi globali
+###### Art. 30a[^39] Preventivi globali
 
 <sup>1</sup> Le unità amministrative sono gestite nel proprio settore amministrativo mediante preventivi globali.
 
@@ -474,7 +477,7 @@ Un’unità amministrativa può superare le spese e le uscite per investimenti a
 
 <sup>3</sup> Per i provvedimenti che durano oltre un anno, nella motivazione della domanda di credito dev’essere menzionato l’ammontare della spesa totale presunta o dell’investimento globale.
 
-###### Art. 32a[^32] Riserve
+###### Art. 32a[^40] Riserve
 
 <sup>1</sup>
 
@@ -488,59 +491,53 @@ Le unità amministrative possono costituire riserve se:
 
 <sup>2</sup> In merito alla costituzione di riserve l’Assemblea federale decide insieme con il consuntivo.
 
-###### Art. 33 Aggiunte ordinarie
+###### Art. 33[^41] Crediti aggiuntivi
 
-<sup>1</sup> Se il preventivo non prevede crediti per una spesa o per un’uscita per investimenti oppure non ne contiene in misura sufficiente, occorre chiedere un credito aggiuntivo.
+<sup>1</sup> Se il preventivo non prevede crediti o crediti sufficienti per spese o uscite per investimenti, il Consiglio federale chiede all’Assemblea federale di stanziare crediti aggiuntivi.
 
 <sup>2</sup> Il Consiglio federale sottopone periodicamente all’Assemblea federale le domande di crediti aggiuntivi.
 
+###### Art. 34[^42] Crediti aggiuntivi urgenti
+
+<sup>1</sup> Prima dello stanziamento da parte dell’Assemblea federale, il Consiglio federale può decidere spese o uscite per investimenti secondo l’articolo 33 soltanto se non le può differire e se la Delegazione delle finanze vi ha acconsentito.
+
+<sup>2</sup> Con la successiva domanda di crediti aggiuntivi, il Consiglio federale sottopone all’Assemblea federale, per approvazione a posteriori, le spese e uscite per investimenti urgenti decise con il consenso della Delegazione delle finanze.
+
+<sup>3</sup> Se la spesa o l’uscita per investimenti è superiore a 500 milioni di franchi e se, entro una settimana dal consenso della Delegazione delle finanze, un quarto dei membri di una Camera o il Consiglio federale chiede, per approvazione a posteriori, la convocazione dell’Assemblea federale in sessione straordinaria, questa sessione si svolge nella terza settimana successiva al deposito della domanda di convocazione.
+
+###### Art. 35[^43] Limitazione dei crediti aggiuntivi
+
+Per quanto possibile, l’importo totale dei crediti aggiuntivi non deve superare l’importo totale delle parti dei crediti a preventivo che non saranno probabilmente utilizzate.
+
+###### Art. 36[^44] Sorpassi di credito
+
+<sup>1</sup> Se per motivi di tempo non può chiedere crediti aggiuntivi per spese o uscite per investimenti, il Consiglio federale può, previo consenso della Delegazione delle finanze, operare sorpassi dei crediti stanziati. Il consenso non è necessario se l’importo della spesa o dell’investimento non supera i 5 milioni di franchi.
+
+<sup>2</sup> Secondo l’articolo 30*a* capoversi 1–3 e 5, nel proprio settore amministrativo i crediti a preventivo possono essere superati dell’1 per cento senza crediti aggiuntivi né consenso della Delegazione delle finanze, per un massimo tuttavia di 10 milioni di franchi.
+
 <sup>3</sup>
 
-Non sono necessari crediti aggiuntivi per:
+Inoltre, sono ammessi sorpassi di credito per le seguenti spese e uscite per investimenti, senza che il Consiglio federale debba chiedere previamente crediti aggiuntivi all’Assemblea federale oppure il consenso della Delegazione delle finanze:
 
-- a. partecipazioni non preventivate di terzi a determinate entrate;
-- b. conferimenti a fondi mediante entrate a destinazione vincolata;
-- c.[^33] ammortamenti non preventivati, rettificazioni di valore e accantonamenti.
+- a. quote di terzi a determinate entrate, se stabilite nella Costituzione o in una legge;
+- b. conferimenti a fondi secondo l’articolo 52, se provengono da entrate a destinazione vincolata o se sono stabiliti nella legge;
+- c. l’impiego di entrate vincolate all’adempimento di un compito determinato e il conferimento di tali entrate a finanziamenti speciali secondo l’articolo 53, sempre che sussista un obbligo di prestazione;
+- d. contributi alle assicurazioni sociali, se sono vincolati all’evoluzione delle entrate derivanti dall’imposta sul valore aggiunto o se sono stabiliti nella legge;
+- e. i sorpassi di preventivi globali secondo l’articolo 30*a* capoverso 4;
+- f. ammortamenti e rettifiche di valore;
+- g. gli oneri dovuti a differenze tra valute estere o a circolazione monetaria ridotta.
 
-###### Art. 34[^34] Aggiunte urgenti
+<sup>4</sup> Il Consiglio federale può operare sorpassi di altri crediti senza chiedere crediti aggiuntivi né il consenso della Delegazione delle finanze, se il decreto federale concernente il preventivo o un credito aggiuntivo lo prevede e se dispone soltanto di un margine di discrezionalità esiguo per le spese e le uscite per investimenti.
 
-<sup>1</sup> Il Consiglio federale può decidere spese o uscite per investimenti non coperte o insufficientemente coperte da crediti ma indifferibili, anche prima che l’Assemblea federale abbia stanziato il credito aggiuntivo. Domanda previamente il consenso della Delegazione delle finanze.
+<sup>5</sup> Esso sottopone tutti i sorpassi di credito all’Assemblea federale per approvazione a posteriori nel quadro del consuntivo.
 
-<sup>2</sup> Con la successiva aggiunta al preventivo oppure, se ciò non sia più possibile, con il consuntivo come sorpassi di credito, il Consiglio federale sottopone all’Assemblea federale le spese e uscite urgenti decise con il consenso della Delegazione delle finanze.
+###### Art. 37[^45] Riporti di credito
 
-<sup>3</sup>
+<sup>1</sup> Se si verificano ritardi nella realizzazione di progetti di investimento, progetti e misure a carattere individuale, il Consiglio federale può riportare all’anno successivo i crediti a preventivo e i crediti aggiuntivi già stanziati dall’Assemblea federale che non sono stati completamente utilizzati.
 
-Il Consiglio federale può sottoporre all’Assemblea federale per successiva approvazione le spese e le uscite per investimenti urgenti, senza previo consenso della Delegazione delle finanze, se:
+<sup>2</sup> Sui riporti di credito esso riferisce all’Assemblea federale nel quadro del consuntivo.
 
-- a. un sorpasso di credito è necessario;
-- b. l’importo nel singolo caso non supera i 5 milioni di franchi.
-
-<sup>4</sup> Se la spesa o l’uscita per investimenti è superiore a 500 milioni di franchi e se, per la sua successiva approvazione, è chiesta la convocazione dell’Assemblea federale in sessione straordinaria entro una settimana dal consenso della Delegazione delle finanze, questa sessione si svolge nella terza settimana successiva al deposito della domanda di convocazione.
-
-###### Art. 35[^35] Sorpassi di credito
-
-Sono sottoposti all’Assemblea federale per approvazione a posteriori insieme con il consuntivo:
-
-- a. il sorpasso di preventivi globali secondo l’articolo 30*a* capoverso 4;
-- b.
-  le seguenti spese, sempre che non siano già state preventivate:
-  - 1. delimitazioni contabili passive,
-  - 2. oneri dovuti a differenze tra valute estere o a circolazione monetaria ridotta,
-  - 3. contributi alle assicurazioni sociali, se per legge sono legati all’evoluzione delle entrate derivanti dall’imposta sul valore aggiunto,
-  - 4. conferimenti dal bilancio generale della Confederazione al Fondo per il finanziamento dell’infrastruttura ferroviaria;
-- c. le aggiunte urgenti che non possono essere presentate con la successiva aggiunta al preventivo (art. 34 cpv. 2).
-
-###### Art. 36 Riporti di credito
-
-<sup>1</sup> Se si verificano ritardi nella realizzazione di progetti di investimento, misure a carattere individuale e progetti, il Consiglio federale può riportare all’anno successivo i crediti a preventivo e i crediti aggiuntivi già stanziati dall’Assemblea federale che non sono stati completamente utilizzati.
-
-<sup>2</sup> Sui riporti di credito il Consiglio federale riferisce all’Assemblea federale nei messaggi concernenti le domande di crediti aggiuntivi o, se ciò non fosse possibile, insieme con il consuntivo.
-
-###### Art. 37 Limitazione delle aggiunte
-
-Per quanto possibile, l’importo totale delle aggiunte al preventivo non deve superare l’importo totale delle parti dei crediti a preventivo che non saranno probabilmente utilizzate.
-
-## Sezione 6:[^36] Blocco e liberazione di crediti
+## Sezione 6:[^46] Blocco e liberazione di crediti
 
 ###### Art. 37a Blocco di crediti
 
@@ -561,7 +558,7 @@ Il Consiglio federale è autorizzato a sopprimere parzialmente o totalmente un b
 
 <sup>2</sup> La liberazione di crediti a causa di una grave recessione sottostà all’approvazione dell’Assemblea federale. Circa le altre liberazioni di crediti il Consiglio federale riferisce all’Assemblea federale nei messaggi sulle domande di crediti aggiuntivi o nell’ambito del consuntivo.
 
-# Capitolo 4: Gestione finanziaria a livello amministrativo[^37]
+# Capitolo 4: Gestione finanziaria a livello amministrativo[^47]
 
 ###### Art. 38 Principi di contabilità
 
@@ -590,11 +587,11 @@ Il Consiglio federale adotta le misure necessarie per:
 
 <sup>4</sup> Le rimunerazioni tra le unità amministrative della Confederazione sono ammesse qualora siano indispensabili per calcolare le spese e i ricavi o per adempiere i compiti in modo economico.
 
-###### Art. 41 Prestazioni commerciali; principio[^38]
+###### Art. 41 Prestazioni commerciali; principio[^48]
 
 Le unità amministrative possono fornire a terzi prestazioni commerciali soltanto per quanto siano autorizzate a farlo a norma di legge.
 
-###### Art. 41a[^39] Prestazioni commerciali; autorizzazioni
+###### Art. 41a[^49] Prestazioni commerciali; autorizzazioni
 
 <sup>1</sup>
 
@@ -615,75 +612,41 @@ Le unità amministrative autorizzate possono fornire prestazioni commerciali se 
 
 <sup>3</sup> Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a prezzi che consentano almeno di coprire i costi. Il Dipartimento competente può concedere deroghe per singole prestazioni, a condizione di non entrare in tal modo in concorrenza con l’economia privata.
 
-###### Art. 42 a 46[^40]
+###### Art. 42 a 46[^50]
 
 # Capitolo 5: Presentazione dei conti
 
-## Sezione 1: Principi e norme di riferimento
+## Sezione 1:[^51] Conto annuale della Confederazione
 
-###### Art. 47 Principi
+###### Art. 47 Scopo e principi
 
-<sup>1</sup> La presentazione dei conti ha lo scopo di esporre la situazione reale inerente al patrimonio, alle finanze e ai ricavi.
-
-<sup>2</sup> La presentazione dei conti è retta dai principi dell’essenzialità, della comprensibilità, della continuità e dell’espressione al lordo.
-
-###### Art. 48 Norme di riferimento
-
-<sup>1</sup> La presentazione dei conti è retta da norme generalmente riconosciute.
-
-<sup>2</sup> Il Consiglio federale disciplina i particolari. Consulta previamente le Commissioni delle finanze.
-
-<sup>3</sup> Qualsiasi deroga alle norme dev’essere motivata nell’allegato del conto annuale della Confederazione.
-
-<sup>4</sup> Il Consiglio federale si adopera affinché nella Confederazione, nei Cantoni e nei Comuni siano applicate norme armonizzate di presentazione dei conti. A tal fine può concedere contributi.[^41]
-
-## Sezione 2: Iscrizione a bilancio e valutazione
-
-###### Art. 49 Principi per l’iscrizione a bilancio
-
-<sup>1</sup>
-
-Gli elementi patrimoniali sono iscritti a bilancio come attivi se:
-
-- a. produrranno un’utilità economica o servono all’adempimento immediato di compiti pubblici; e
-- b. il loro valore può esser determinato in modo affidabile.
-
-<sup>2</sup> Gli impegni esistenti sono iscritti a bilancio come passivi se il loro adempimento comporterà verosimilmente un deflusso di fondi.
-
-<sup>3</sup> Gli accantonamenti sono costituiti per impegni esistenti a proposito dei quali vige incertezza circa il momento dell’adempimento o l’ammontare del futuro deflusso di fondi.
-
-<sup>4</sup> Se richiesto da norme generalmente riconosciute, le garanzie finanziarie e le fideiussioni sono iscritte a bilancio come passivi.[^42]
-
-###### Art. 50[^43] Principi di valutazione
-
-<sup>1</sup> I beni patrimoniali sono iscritti a bilancio al valore di mercato o al costo ammortizzato.
+<sup>1</sup> Il conto annuale della Confederazione ha lo scopo di esporre la situazione reale inerente al patrimonio, alle finanze e ai ricavi.
 
 <sup>2</sup>
 
-I beni amministrativi sono iscritti a bilancio:
+Per il suo allestimento sono determinanti i seguenti principi di una corretta presentazione dei conti:
 
-- a. al valore di acquisto, dedotti gli ammortamenti e le rettificazioni di valore, oppure al valore di mercato;
-- b.
-  in caso di partecipazioni:
-  - 1. se rilevanti, proporzionalmente alla quota detenuta dalla Confederazione nel capitale proprio dell’impresa interessata,
-  - 2. le rimanenti, al valore di mercato oppure, se tale valore non può essere determinato, al valore di acquisto.
+- a. essenzialità;
+- b. affidabilità;
+- c. comprensibilità;
+- d. tempestività;
+- e. espressione al lordo;
+- f. verificabilità;
+- g. continuità.
 
-<sup>3</sup> Gli impegni finanziari sono iscritti a bilancio al valore di mercato o al costo ammortizzato.
+###### Art. 48 Norme di riferimento
 
-<sup>4</sup> Si applica il principio della valutazione singola.
+<sup>1</sup> L’allestimento del conto annuale della Confederazione è retto dai principi contabili internazionali applicabili al settore pubblico («International Public Sector Accounting Standards»; IPSAS) dell’omonimo comitato («International Public Sector Accounting Standards Board»).
 
-###### Art. 51 Ammortamenti e rettificazioni dei valori
+<sup>2</sup> Il Consiglio federale disciplina nelle disposizioni esecutive le deroghe sostanziali agli IPSAS. Consulta previamente le Commissioni delle finanze.
 
-<sup>1</sup>
+<sup>3</sup> Il Consiglio federale motiva qualsiasi deroga agli IPSAS nell’allegato del conto annuale.
 
-I valori di bilancio per gli investimenti materiali sono così ammortizzati:
+<sup>4</sup> Si adopera affinché le amministrazioni a livello federale, cantonale e comunale applichino norme armonizzate di presentazione dei conti. A tal fine può concedere contributi.
 
-- a. valori di bilancio pianificati: per tenere conto delle diminuzioni di valore dovute all’utilizzazione ordinaria;
-- b. valori di bilancio non pianificati: per tenere conto di altre diminuzioni di valore.
+## Sezione 2: ...
 
-<sup>2</sup> Se diminuisce il valore di averi e partecipazioni, si rettificano i valori di bilancio. Le rettificazioni dei valori non influiscono sulle pretese della Confederazione nei confronti di terzi.
-
-<sup>3</sup> Gli ammortamenti e le rettificazioni di valore non pianificati si effettuano non appena la diminuzione di valore sia prevedibile.
+###### Art. 49 a 51[^52]
 
 ## Sezione 3: Generi di finanziamento particolari
 
@@ -695,7 +658,7 @@ I valori di bilancio per gli investimenti materiali sono così ammortizzati:
 
 <sup>3</sup> Le spese e i ricavi sono contabilizzati su conti di bilancio, al di fuori del conto economico.
 
-<sup>4</sup> La presentazione dei conti dei fondi disciplinati da una legge speciale, compresi i fondi con conti speciali ai sensi dell’articolo 5 lettera b, è retta dalle disposizioni della presente legge.[^44]
+<sup>4</sup> La presentazione dei conti dei fondi disciplinati da una legge speciale, compresi i fondi con conti speciali ai sensi dell’articolo 5 lettera b, è retta dalle disposizioni della presente legge.[^53]
 
 ###### Art. 53 Finanziamenti speciali
 
@@ -703,28 +666,21 @@ I valori di bilancio per gli investimenti materiali sono così ammortizzati:
 
 <sup>2</sup> Le uscite che non servono per l’acquisto di valori patrimoniali possono essere iscritte a bilancio come attivi soltanto se devono essere coperte mediante entrate a destinazione vincolata.
 
-###### Art. 54[^45]
+###### Art. 54[^54]
 
 ## Sezione 4: Consuntivo consolidato
 
-###### Art. 55
+###### Art. 55[^55]
 
-<sup>1</sup>
+<sup>1</sup> Il Consiglio federale allestisce ogni anno un consuntivo consolidato. Lo sottopone all’Assemblea federale insieme al consuntivo.
 
-Ai fini della deliberazione sul consuntivo si raggruppano sul piano contabile, secondo il principio del consolidamento integrale:
+<sup>2</sup> Il consuntivo consolidato della Confederazione espone la situazione reale inerente al patrimonio, alle finanze e ai ricavi, rettificata quanto alle interrelazioni interne. È retto dagli standard IPSAS.
 
-- a. le istituzioni e le unità amministrative rientranti nel conto della Confederazione (art. 5 lett. a n. 3);
-- b. le unità amministrative e i fondi della Confederazione che presentano un conto speciale nel quadro del consuntivo (art. 5 lett. b);
-- c. le unità amministrative dell’Amministrazione federale decentralizzata che tengono una contabilità propria.
+<sup>3</sup> La cerchia di consolidamento è determinata sulla base del principio del controllo secondo gli standard IPSAS. Il Consiglio federale può ampliare la cerchia di consolidamento nelle disposizioni esecutive, se vi è una stretta interconnessione con le finanze federali.
 
-<sup>2</sup>
+<sup>4</sup> Il Consiglio federale motiva ogni deroga agli standard IPSAS nell’allegato del consuntivo consolidato.
 
-Il Consiglio federale può, mediante ordinanza:
-
-- a. escludere dal consolidamento integrale le unità amministrative dell’Amministrazione federale decentralizzata che tengono una contabilità propria oppure prescrivere loro l’applicazione dei principi della presentazione dei conti;
-- b.[^46] includere nel consolidamento integrale ulteriori organizzazioni strettamente interconnesse con le finanze federali.
-
-<sup>3</sup> Il consuntivo consolidato fornisce una visione globale della situazione inerente al patrimonio, alle finanze e ai ricavi, rettificata quanto alle interrelazioni interne. Le partecipazioni rilevanti possono essere incluse nel consolidamento proporzionalmente al loro capitale proprio.[^47]
+<sup>5</sup> I principi che reggono l’allestimento del conto annuale di cui all’articolo 47 capoverso 2 si applicano per analogia.
 
 # Capitolo 6: Compiti e attribuzioni dell’Amministrazione federale
 
@@ -775,24 +731,26 @@ L’AFF è autorizzata a:
   - 2. nella proposizione di azioni civili nel processo penale,
   - 3. nell’ambito del diritto in materia di esecuzione e fallimento;
 - b. rinunciare all’esazione di pretese pecuniarie contestate ove appaia che sarà infruttuosa o che il dispendio amministrativo e la spesa risulteranno sproporzionati rispetto all’ammontare litigioso;
-- c. chiedere alle autorità competenti, comprese le autorità fiscali federali, cantonali e comunali, informazioni circa la situazione inerente al reddito e al patrimonio dei debitori in mora ai fini dell’attuazione di pretese di diritto pubblico.[^48]
+- c. chiedere alle autorità competenti, comprese le autorità fiscali federali, cantonali e comunali, informazioni circa la situazione inerente al reddito e al patrimonio dei debitori in mora ai fini dell’attuazione di pretese di diritto pubblico.[^56]
 
 <sup>3</sup>
 
 Se non vi è alcuna prospettiva di un esito più vantaggioso per la Confederazione, a prescindere da disposizioni previste da leggi speciali, l’AFF può:
 
 - a. approvare concordati;
-- b. cedere ai debitori attestati di carenza di beni e di insufficienza del pegno al di sotto del valore nominale.[^49]
+- b. cedere ai debitori attestati di carenza di beni e di insufficienza del pegno al di sotto del valore nominale.[^57]
 
 ###### Art. 60 Tesoreria centrale e raccolta di fondi
 
-<sup>1</sup> L’AFF gestisce la tesoreria centrale delle istituzioni e unità amministrative soggette alla presente legge e provvede alla solvibilità permanente.[^50]
+<sup>1</sup> L’AFF gestisce la tesoreria centrale delle istituzioni e unità amministrative soggette alla presente legge e provvede alla solvibilità permanente.[^58]
 
 <sup>2</sup> Per garantire la solvibilità, l’AFF può raccogliere fondi sul mercato monetario e su quello finanziario.
 
+<sup>2bis</sup> L’AFF emette i suoi prestiti sotto forma di titoli contabili basati su certificati globali o diritti valori secondo gli articoli 973*b* e 973*c* del Codice delle obbligazioni[^59]. Può convertire certificati globali in diritti valori e viceversa in qualsiasi momento e senza il consenso dei creditori. Tale diritto di conversione le spetta anche per prestiti emessi già prima dell’entrata in vigore della presente disposizione.[^60]
+
 <sup>3</sup> Il piano finanziario, il preventivo e il consuntivo includono un prospetto, rispettivamente un rendiconto annuale concernente la tesoreria e la raccolta di fondi.
 
-###### Art. 60a[^51] Cassa di risparmio del personale federale
+###### Art. 60a[^61] Cassa di risparmio del personale federale
 
 <sup>1</sup> Nel quadro della Tesoreria federale l’AFF gestisce la Cassa di risparmio del personale federale (CRPF) al fine di raccogliere fondi per la Confederazione e promuovere l’attività di risparmio. L’AFF può affidare a terzi la gestione della CRPF.
 
@@ -808,7 +766,7 @@ I conti sono gestiti per conto di:
 
 <sup>4</sup> La Confederazione risponde degli impegni della CRPF e ne assume i costi, sempre che non siano coperti dai clienti.
 
-###### Art. 60b[^52] Relazione di conto
+###### Art. 60b[^62] Relazione di conto
 
 <sup>1</sup> Sempre che la presente legge o il diritto d’esecuzione non disponga altrimenti, le relazioni di conto della CRPF sono rette dal diritto privato. Le controversie tra la CRPF e i suoi clienti sono giudicate dai tribunali civili.
 
@@ -825,7 +783,7 @@ La CRPF può sciogliere la relazione di conto in particolare se:
 
 <sup>5</sup> Per le sue prestazioni di servizi la CRPF può chiedere di essere indennizzata a prezzi che consentano di coprire i costi.
 
-###### Art. 60c[^53] Trattamento dei dati
+###### Art. 60c[^63] Trattamento dei dati
 
 <sup>1</sup>
 
@@ -839,7 +797,7 @@ La CRPF tratta in forma cartacea e in un sistema d’informazione i dati dei suo
 
 <sup>3</sup> Per l’adempimento dei propri compiti, gli impiegati della CRPF possono trasmettere dati personali, compresi dati personali degni di particolare protezione e profili della personalità, ai propri superiori diretti, anche se questi ultimi non sono impiegati della CRPF.
 
-<sup>4</sup> Al fine di verificare il diritto a un conto e di adempiere gli obblighi secondo la legge del 10 ottobre 1997[^54] sul riciclaggio di denaro, la CRPF scambia regolarmente dati personali con l’Ufficio federale del personale, con altri datori di lavoro dei clienti e con PUBLICA. Lo scambio di dati è reciproco.
+<sup>4</sup> Al fine di verificare il diritto a un conto e di adempiere gli obblighi secondo la legge del 10 ottobre 1997[^64] sul riciclaggio di denaro, la CRPF scambia regolarmente dati personali con l’Ufficio federale del personale, con altri datori di lavoro dei clienti e con PUBLICA. Lo scambio di dati è reciproco.
 
 <sup>5</sup> La CRPF è responsabile della protezione dei dati e della sicurezza del sistema d’informazione.
 
@@ -879,27 +837,25 @@ Il Consiglio federale determina in particolare:
 - c. i metodi e i tassi d’ammortamento;
 - d. le sottocategorie dei crediti a preventivo e d’impegno.
 
-###### Art. 63a[^55] Valutazione del nuovo modello di gestione della Confederazione
+###### Art. 63a[^65] Valutazione del nuovo modello di gestione della Confederazione
 
 Il Consiglio federale presenta all’Assemblea federale, al più tardi sei anni dopo l’entrata in vigore della modifica del 26 settembre 2014, un rapporto di valutazione sull’attuazione e l’efficacia del nuovo modello di gestione della Confederazione.
 
 ###### Art. 64 Diritto previgente: abrogazione
 
-La legge del 6 ottobre 1989[^56] sulle finanze della Confederazione è abrogata.
+La legge del 6 ottobre 1989[^66] sulle finanze della Confederazione è abrogata.
 
 ###### Art. 65 Modifica del diritto vigente
 
-Le leggi federali qui appresso sono modificate come segue:
+…[^67]
 
-…[^57]
-
-###### Art. 66[^58] Disposizioni transitorie della modifica del 20 marzo 2009
+###### Art. 66[^68] Disposizioni transitorie della modifica del 20 marzo 2009
 
 <sup>1</sup> Al momento dell’entrata in vigore della presente modifica, il saldo del conto di compensazione di cui all’articolo 16 capoverso 2 si riduce di un miliardo di franchi.
 
 <sup>2</sup> L’articolo 17*a* si applica a tutte le entrate e uscite straordinarie dell’esercizio annuale in corso al momento dell’entrata in vigore della presente modifica.
 
-###### Art. 66a[^59] Disposizioni transitorie della modifica del 26 settembre 2014
+###### Art. 66a[^69] Disposizioni transitorie della modifica del 26 settembre 2014
 
 <sup>1</sup>
 
@@ -910,12 +866,12 @@ Il diritto anteriore resta applicabile:
 
 <sup>2</sup>
 
-Per le unità amministrative gestite mediante mandati di prestazione e preventivo globale secondo l’articolo 44 della legge del 21 marzo 1997[^60] sull’organizzazione del Governo e dell’Amministrazione (LOGA), il Consiglio federale proroga fino all’entrata in vigore della presente modifica i mandati di prestazione che scadono alla fine del 2015. All’atto della proroga il Consiglio federale può:
+Per le unità amministrative gestite mediante mandati di prestazione e preventivo globale secondo l’articolo 44 della legge del 21 marzo 1997[^70] sull’organizzazione del Governo e dell’Amministrazione (LOGA), il Consiglio federale proroga fino all’entrata in vigore della presente modifica i mandati di prestazione che scadono alla fine del 2015. All’atto della proroga il Consiglio federale può:
 
 - a. adeguare i mandati di prestazione alle mutate condizioni;
 - b. rinunciare alla consultazione delle commissioni parlamentari competenti prevista nell’articolo 44 capoverso 3 LOGA.
 
-###### Art. 66b[^61] Disposizioni transitorie della modifica del 19 giugno 2015
+###### Art. 66b[^71] Disposizioni transitorie della modifica del 19 giugno 2015
 
 <sup>1</sup>
 
@@ -926,75 +882,92 @@ Il diritto anteriore rimane applicabile:
 
 <sup>2</sup> Con il consuntivo per il 2016 l’Assemblea federale corregge il saldo del conto di compensazione di cui all’articolo 16 capoverso 2 deducendone la differenza cumulata tra il 2007 e il 2016 rispetto a una contabilizzazione secondo la conformità temporale di aggi e disaggi su prestiti della Confederazione.
 
+###### Art. 66c[^72] Disposizioni transitorie della modifica del 19 marzo 2021
+
+<sup>1</sup> Nel primo consuntivo dopo l’entrata in vigore della modifica del 19 marzo 2021, l’Assemblea federale corregge il saldo del conto di compensazione di cui all’articolo 16 capoverso 2. L’entità della correzione si ottiene dalla differenza tra quanto già contabilizzato e l’importo accertato che risulterebbe se la nuova normativa fosse stata applicata dal 2007.
+
+<sup>2</sup> Nel primo consuntivo dopo l’entrata in vigore della presente modifica, l’Assemblea federale corregge il saldo del conto di ammortamento di cui all’articolo 17*a* capoverso 1. L’entità della correzione risulta dalla differenza tra quanto già contabilizzato e l’importo accertato che risulterebbe se la nuova normativa fosse stata applicata dal 2010.
+
 ###### Art. 67 Referendum ed entrata in vigore
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2006[^62]<br>Art. 55: 1° gennaio 2009[^63] <br>Art. 41: 1° gennaio 2011[^64]
+Data dell’entrata in vigore: 1° maggio 2006[^73]<br>Art. 55: 1° gennaio 2009[^74] <br>Art. 41: 1° gennaio 2011[^75]
 
 [^1]: RS 101
 [^2]: FF 2005 5
 [^3]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
 [^4]: Introdotta dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^5]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^5]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
 [^6]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^7]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^8]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^9]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^10]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^11]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^12]: Abrogata dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), con effetto dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^13]: Abrogata dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), con effetto dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^14]: Introdotta dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^15]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^16]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^17]: Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
-[^18]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
-[^19]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
-[^20]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
-[^21]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
-[^22]: Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
-[^23]: Introdotta dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^24]: RS 171.10
-[^25]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^26]: Nuovo testo giusta il n. I 3 della LF del 17 dic. 2010 concernente la salvaguardia della democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie, in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
-[^27]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^28]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^29]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^7]: Abrogata dal n. I della LF del 19 mar. 2021, con effetto dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^8]: Introdotta dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^9]: Abrogato dal n. I della LF del 19 mar. 2021, con effetto dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^10]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^11]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile) (RU 2015 4009; FF 2014 8061). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^12]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^13]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^14]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^15]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^16]: Abrogata dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), con effetto dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^17]: Abrogata dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), con effetto dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^18]: Introdotta dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^19]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^20]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^21]: Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
+[^22]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
+[^23]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
+[^24]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
+[^25]: Introdotto dal n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
+[^26]: Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
+[^27]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^28]: Introdotta dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^29]: RS 171.10
 [^30]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^31]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^32]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^33]: Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^31]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^32]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^33]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
 [^34]: Nuovo testo giusta il n. I 3 della LF del 17 dic. 2010 concernente la salvaguardia della democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie, in vigore dal 1° mag. 2011 (RU 2011 1381; FF 2010 1393 2473).
-[^35]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^36]: Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 321; FF 2007 295).
-[^37]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^38]: Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
-[^39]: Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
-[^40]: Abrogati dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^41]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^42]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^43]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^44]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^45]: Abrogato dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^46]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^47]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).).
+[^35]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^36]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^37]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^38]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^39]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^40]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^41]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^42]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^43]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^44]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^45]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^46]: Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 321; FF 2007 295).
+[^47]: Nuovo testo giusta il n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
 [^48]: Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
 [^49]: Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
-[^50]: Nuovo testo giusta il n. II 8 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^51]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^52]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^50]: Abrogati dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^51]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^52]: Abrogati dal n. I della LF del 19 mar. 2021, con effetto dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
 [^53]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^54]: RS 955.0
-[^55]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^56]: [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
-[^57]: Le mod. possono essere consultate alla RU 2006 1275
-[^58]: Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
-[^59]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^60]: RS 172.010
+[^54]: Abrogato dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^55]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^56]: Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^57]: Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^58]: Nuovo testo giusta il n. II 8 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^59]: RS 220
+[^60]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
 [^61]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^62]: DCF del 5 apr. 2006.
-[^63]: O del 5 dic. 2008 (RU 2008 6453).
-[^64]: O del 13 ott. 2010 (RU 2010 5011).
+[^62]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^63]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^64]: RS 955.0
+[^65]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^66]: [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
+[^67]: Le mod. possono essere consultate alla RU 2006 1275
+[^68]: Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
+[^69]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^70]: RS 172.010
+[^71]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^72]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^73]: DCF del 5 apr. 2006.
+[^74]: O del 5 dic. 2008 (RU 2008 6453).
+[^75]: O del 13 ott. 2010 (RU 2010 5011).

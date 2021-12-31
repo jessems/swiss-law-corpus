@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2006-227-20160101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-227-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den eidgenössischen Finanzhaushalt
 
 (Finanzhaushaltgesetz, FHG)
 
-vom 7. Oktober 2005 (Stand am 1. Januar 2016)
+vom 7. Oktober 2005 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -52,31 +52,31 @@ Dieses Gesetz gilt für:
 - e. die Gruppen und Ämter;
 - f. die Verwaltungseinheiten der dezentralen Bundesverwaltung, die keine eigene Rechnung führen.
 
-###### Art. 3 Begriffe
+###### Art. 3[^5] Begriffe
 
-<sup>1</sup>
+<sup>1</sup> Das *Verwaltungsvermögen* umfasst die Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen, namentlich Sachanlagen, Darlehen und Beteiligungen.
 
-*Ausgaben* sind Zahlungen an Dritte, die:
+<sup>2</sup> Das *Finanzvermögen* umfasst alle übrigen Vermögenswerte.
 
-- a. das Vermögen vermindern (laufende Ausgaben);
-- b. Vermögenswerte schaffen, die unmittelbar Verwaltungszwecken dienen (Investitionsausgaben).
+<sup>3</sup> Als *Aufwand* gelten die Abnahme von Vermögenswerten und die Zunahme von Fremdkapital, die zur Senkung des Eigenkapitals führen. Dazu gehören auch Bewertungsänderungen.
 
-<sup>2</sup>
+<sup>4</sup> Als *Ertrag* gelten die Zunahme von Vermögenswerten und die Abnahme von Fremdkapital, die zur Erhöhung des Eigenkapitals führen. Dazu gehören auch Bewertungsänderungen.
 
-*Einnahmen* sind Zahlungen Dritter, die:
+<sup>5</sup>
 
-- a. das Vermögen vermehren (laufende Einnahmen);
-- b. als Entgelt für die Veräusserung von Verwaltungsvermögen geleistet werden (Investitionseinnahmen).
+Als *Ausgaben* gelten:
 
-<sup>3</sup> Als *Aufwand* gilt der gesamte Wertverzehr innerhalb einer bestimmten Periode.
+- a. der Aufwand mit Ausnahme der Bewertungsänderungen des Verwaltungsvermögens des Bundes und der Wertberichtigungen der Investitionsbeiträge (laufende Ausgaben);
+- b. die Investitionen zur Schaffung von Verwaltungsvermögen des Bundes und die Investitionsbeiträge (Investitionsausgaben).
 
-<sup>4</sup> Als *Ertrag* gilt der gesamte Wertzuwachs innerhalb einer bestimmten Periode.
+<sup>6</sup>
 
-<sup>5</sup> Das *Verwaltungsvermögen*umfasst die Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen.
+Als*Einnahmen*gelten:
 
-<sup>6</sup> Das *Finanzvermögen* umfasst alle übrigen Vermögenswerte.
+- a. der Ertrag mit Ausnahme der Bewertungsänderungen des Verwaltungsvermögens des Bundes (laufende Einnahmen);
+- b. das Entgelt für die Veräusserung von Verwaltungsvermögen des Bundes, Rückzahlungen der vom Bund gewährten Investitionsbeiträge, Gewinnausschüttungen aus Beteiligungen sowie Investitionsbeiträge, die der Bund erhält (Investitionseinnahmen).
 
-<sup>7</sup> In *Leistungsgruppen* zusammengefasst werden Leistungen einer Verwaltungseinheit, mit denen gleichartige Ziele erreicht werden sollen.[^5]
+<sup>7</sup> In *Leistungsgruppen* zusammengefasst werden Leistungen einer Verwaltungseinheit, mit denen gleichartige Ziele erreicht werden sollen.
 
 # 2. Kapitel: Staatsrechnung
 
@@ -99,33 +99,30 @@ Die Staatsrechnung des Bundes umfasst:
 
 Die Jahresrechnung des Bundes umfasst:
 
-- a. die Finanzierungsrechnung;
+- a.[^7] ...
 - b. die Erfolgsrechnung;
 - c. die Investitionsrechnung;
 - d. die Geldflussrechnung;
 - e. die Bilanz;
 - f. den Eigenkapitalnachweis;
+- f<sup>bis</sup>.[^8] den Nachweis der Einhaltung der Schuldenbremse;
 - g. den Anhang.
 
-###### Art. 7[^7] Finanzierungsrechnung
+###### Art. 7[^9]
 
-<sup>1</sup> Die Finanzierungsrechnung weist anhand der Ausgaben und Einnahmen das Finanzierungsergebnis aus.
+###### Art. 8[^10] Erfolgsrechnung
 
-<sup>2</sup> Sie zeigt das ordentliche Ergebnis und das ausserordentliche Ergebnis.
+Die Erfolgsrechnung weist den Aufwand und den Ertrag einer Rechnungsperiode aus; sie zeigt namentlich das operative Ergebnis und das Ergebnis aus Beteiligungen.
 
-###### Art. 8 Erfolgsrechnung
-
-<sup>1</sup> Die Erfolgsrechnung weist den Aufwand und den Ertrag einer Rechnungsperiode aus; sie zeigt das operative Ergebnis, das Finanzergebnis und das Ergebnis aus namhaften Beteiligungen.[^8]
-
-<sup>2</sup> Sie ist nach Aufwand- und Ertragsarten gegliedert.
-
-###### Art. 8a[^9] Investitionsrechnung
+###### Art. 8a[^11] Investitionsrechnung
 
 <sup>1</sup> Die Investitionsrechnung weist die Investitionsausgaben und die Investitionseinnahmen aus.
 
-<sup>2</sup> Sie zeigt das ordentliche Ergebnis und das ausserordentliche Ergebnis.
+<sup>2</sup> Die Investitionsausgaben umfassen namentlich die Ausgaben für Sachanlagen, Darlehen, Beteiligungen und Investitionsbeiträge.
 
-###### Art. 8b[^10] Geldflussrechnung
+<sup>3</sup> Die Investitionseinnahmen umfassen namentlich das Entgelt für die Veräusserung von Sachanlagen, Rückzahlung der vom Bund gewährten Darlehen und Investitionsbeiträge, Gewinnausschüttungen aus Beteiligungen sowie erhaltene Investitionsbeiträge.
+
+###### Art. 8b[^12] Geldflussrechnung
 
 <sup>1</sup> Die Geldflussrechnung weist die Veränderung der flüssigen Mittel und der kurzfristigen Geldanlagen aus.
 
@@ -137,13 +134,19 @@ Die Jahresrechnung des Bundes umfasst:
 
 <sup>2</sup> Die Vermögenswerte werden in Finanz- und Verwaltungsvermögen gegliedert.
 
-<sup>3</sup> Die Verpflichtungen werden in kurzfristiges und langfristiges Fremdkapital sowie in zweckgebundene Mittel gegliedert.
+<sup>3</sup> Die Verpflichtungen werden in kurzfristiges und langfristiges Fremdkapital gegliedert.[^13]
 
-###### Art. 9a[^11] Eigenkapitalnachweis
+###### Art. 9a[^14] Eigenkapitalnachweis
 
 <sup>1</sup> Der Eigenkapitalnachweis zeigt die Auswirkungen der erfassten Finanzvorfälle auf die verschiedenen Bestandteile des Eigenkapitals.
 
 <sup>2</sup> Aufwände und Erträge, die dem Eigenkapital direkt gutgeschrieben oder belastet werden, sind gesondert auszuweisen.
+
+###### Art. 9b[^15] Nachweis der Einhaltung der Schuldenbremse
+
+<sup>1</sup> Der Nachweis legt anhand der Einnahmen, des Konjunkturfaktors und der Ausgaben dar, ob die Vorgaben der Schuldenbremse nach den Artikeln 13−18 eingehalten werden und wie hoch die ordentlichen und ausserordentlichen Einnahmen und Ausgaben sind.
+
+<sup>2</sup> Im Rahmen der Staatsrechnung werden das Ausgleichskonto und das Amortisationskonto nachgeführt.
 
 ###### Art. 10 Anhang
 
@@ -153,9 +156,9 @@ Der Anhang der Jahresrechnung des Bundes:
 - b. fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Grundsätze für die Bilanzierung und Bewertung zusammen;
 - c. legt in geraffter Form wesentliche Einzelheiten zu den anderen Teilen der Jahresrechnung offen;
 - d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind;
-- e.[^12] …
+- e.[^16] ...
 - f. nennt die Abschreibungsmethoden und -sätze;
-- g.[^13] …
+- g.[^17] ...
 
 ###### Art. 11 Rechnung der Institutionen und Verwaltungseinheiten
 
@@ -172,7 +175,7 @@ Die Rechnung einer Institution oder Verwaltungseinheit umfasst:
 
 - a. die Erfolgsrechnung;
 - b. die Investitionsrechnung;
-- c.[^14] die Berichterstattung über die Leistungsgruppen.
+- c.[^18] die Berichterstattung über die Leistungsgruppen.
 
 <sup>3</sup>
 
@@ -194,7 +197,7 @@ Die Berichterstattung über die Leistungsgruppen umfasst:
 
 - a. Ziele, Messgrössen und Kontextinformationen;
 - b. Aufwandpositionen und Ertragspositionen;
-- c. Investitionsausgaben und Investitionseinnahmen.[^15]
+- c. Investitionsausgaben und Investitionseinnahmen.[^19]
 
 <sup>6</sup>
 
@@ -202,7 +205,7 @@ Sie weist insbesondere aus:
 
 - a. die Zahl der Mitarbeitenden nach Vollzeitstellen;
 - b. den Informatiksachaufwand;
-- c. den externen Beratungsaufwand.[^16]
+- c. den externen Beratungsaufwand.[^20]
 
 # 3. Kapitel: Gesamtsteuerung des Bundeshaushalts
 
@@ -246,7 +249,7 @@ Die Bundesversammlung kann bei der Verabschiedung des Voranschlags oder seiner N
 
 ###### Art. 16 Ausgleichskonto
 
-<sup>1</sup> Nach Genehmigung der Staatsrechnung wird der Höchstbetrag für die Gesamtausgaben des Vorjahres aufgrund der tatsächlich erzielten ordentlichen Einnahmen berichtigt.[^17]
+<sup>1</sup> Nach Genehmigung der Staatsrechnung wird der Höchstbetrag für die Gesamtausgaben des Vorjahres aufgrund der tatsächlich erzielten ordentlichen Einnahmen berichtigt.[^21]
 
 <sup>2</sup> Sind die in der Staatsrechnung ausgewiesenen Gesamtausgaben höher oder tiefer als der berichtigte Höchstbetrag, so wird die Abweichung einem ausserhalb der Staatsrechnung geführten Ausgleichskonto belastet oder gutgeschrieben.
 
@@ -256,7 +259,7 @@ Die Bundesversammlung kann bei der Verabschiedung des Voranschlags oder seiner N
 
 <sup>2</sup> Überschreitet ein Fehlbetrag 6 Prozent der im vergangenen Rechnungsjahr getätigten Gesamtausgaben, so wird diese Überschreitung innerhalb der drei folgenden Rechnungsjahre beseitigt.
 
-###### Art. 17a[^18] Amortisationskonto
+###### Art. 17a[^22] Amortisationskonto
 
 <sup>1</sup> In der Staatsrechnung ausgewiesene ausserordentliche Einnahmen oder Ausgaben werden einem ausserhalb der Staatsrechnung geführten Amortisationskonto gutgeschrieben oder belastet.
 
@@ -267,7 +270,7 @@ Nicht auf das Amortisationskonto gebucht werden jedoch:
 - a. ausserordentliche Einnahmen mit gesetzlicher Zweckbindung;
 - b. ausserordentliche Ausgaben, die durch Einnahmen nach Buchstabe a gedeckt sind.
 
-###### Art. 17b[^19] Fehlbeträge des Amortisationskontos
+###### Art. 17b[^23] Fehlbeträge des Amortisationskontos
 
 <sup>1</sup> Ein Fehlbetrag des Amortisationskontos im vergangenen Rechnungsjahr wird innerhalb der folgenden 6 Rechnungsjahre durch Kürzung der nach Artikel 13 oder 15 festzulegenden Höchstbeträge ausgeglichen.
 
@@ -279,13 +282,13 @@ Nicht auf das Amortisationskonto gebucht werden jedoch:
 
 <sup>5</sup> Über das Ausmass der Kürzungen beschliesst die Bundesversammlung jährlich bei der Verabschiedung des Voranschlags.
 
-###### Art. 17c[^20] Vorsorgliche Einsparungen
+###### Art. 17c[^24] Vorsorgliche Einsparungen
 
 <sup>1</sup> Zum Ausgleich voraussehbarer Fehlbeträge des Amortisationskontos kann die Bundesversammlung bei der Verabschiedung des Voranschlags die nach Artikel 13 oder 15 festzulegenden Höchstbeträge kürzen.
 
 <sup>2</sup> Die Kürzung setzt voraus, dass das Ausgleichskonto nach Artikel 16 mindestens ausgeglichen ist.
 
-###### Art. 17d[^21] Gutschriften auf das Amortisationskonto
+###### Art. 17d[^25] Gutschriften auf das Amortisationskonto
 
 Kürzungen nach den Artikeln 17*b* Absatz 1 oder 17*c* werden dem Amortisationskonto gutgeschrieben, soweit die Gutschrift das Ausgleichskonto nicht belastet.
 
@@ -293,7 +296,7 @@ Kürzungen nach den Artikeln 17*b* Absatz 1 oder 17*c* werden dem Amortisationsk
 
 <sup>1</sup>
 
-Kürzungen nach den Artikeln 17, 17*b* Absatz 1 oder 17*c* setzt der Bundesrat wie folgt um:[^22]
+Kürzungen nach den Artikeln 17, 17*b* Absatz 1 oder 17*c* setzt der Bundesrat wie folgt um:[^26]
 
 - a. Er beschliesst zusätzliche Einsparungen in seiner Zuständigkeit.
 - b. Er beantragt der Bundesversammlung die für zusätzliche Einsparungen notwendigen Gesetzesänderungen; dabei berücksichtigt er die Mitwirkungsrechte der Kantone.
@@ -312,14 +315,14 @@ Der Bundesrat erstellt eine mehrjährige Finanzplanung; diese umfasst die drei d
 
 - a. den in der Planperiode erwarteten Finanzierungsbedarf;
 - b. die Deckung des erwarteten Finanzierungsbedarfs;
-- c. die voraussichtlichen Aufwände und Erträge;
-- d.[^23] die Leistungsgruppen und die dazugehörigen Leistungs- und Wirkungsziele.
+- c.[^27] die voraussichtlichen Aufwände und Erträge sowie die voraussichtlichen Investitionsausgaben und -einnahmen;
+- d.[^28] die Leistungsgruppen und die dazugehörigen Leistungs- und Wirkungsziele.
 
 <sup>2</sup> Beantragt der Bundesrat der Bundesversammlung Kredite für Vorhaben, die in der Finanzplanung nicht vorgesehen sind, so legt er gleichzeitig dar, wie die Zusatzbelastung finanziert werden soll.
 
 <sup>3</sup> Der Bundesrat koordiniert soweit als möglich die Finanzplanung des Bundes mit derjenigen der Kantone.
 
-<sup>4</sup> Inhalt und Gliederung der Finanzplanung richten sich nach den Artikeln 143 Absatz 2 und 146 Absatz 4 des Parlamentsgesetzes vom 13. Dezember 2002[^24].[^25]
+<sup>4</sup> Inhalt und Gliederung der Finanzplanung richten sich nach den Artikeln 143 Absatz 2 und 146 Absatz 4 des Parlamentsgesetzes vom 13. Dezember 2002[^29].[^30]
 
 ###### Art. 20 Zahlungsrahmen
 
@@ -389,7 +392,7 @@ Die Verwaltungseinheit führt über die Beanspruchung des Verpflichtungskredites
 
 <sup>3</sup> Die Zahlungen dürfen in keinem Fall den bewilligten Verpflichtungskredit übersteigen.
 
-###### Art. 28[^26] Dringlichkeit
+###### Art. 28[^31] Dringlichkeit
 
 <sup>1</sup> Erträgt die Ausführung eines Vorhabens keinen Aufschub, so kann der Bundesrat die Ermächtigung zur Inangriffnahme oder Fortsetzung des Vorhabens schon vor der Bewilligung des erforderlichen Verpflichtungskredites erteilen. Er holt vorgängig die Zustimmung der Finanzdelegation der eidgenössischen Räte (Finanzdelegation) ein.
 
@@ -408,18 +411,18 @@ Die Verwaltungseinheit führt über die Beanspruchung des Verpflichtungskredites
 Sie kann für einzelne Leistungsgruppen bestimmen:
 
 - a. Ziele, Messgrössen und Sollwerte;
-- b. finanzielle Planungsgrössen.[^27]
+- b. finanzielle Planungsgrössen.[^32]
 
 <sup>3</sup>
 
 Die finanziellen Planungsgrössen umfassen:
 
 - a. die Aufwände und die Erträge;
-- b. die Investitionsausgaben und die Investitionseinnahmen.[^28]
+- b. die Investitionsausgaben und die Investitionseinnahmen.[^33]
 
 ###### Art. 30 Inhalt
 
-<sup>1</sup> Der Voranschlag folgt nach Inhalt und Gliederung der Staatsrechnung des Bundes, umfasst aber keine Geldflussrechnung, keine Bilanz und keinen Eigenkapitalnachweis.[^29]
+<sup>1</sup> Der Voranschlag folgt nach Inhalt und Gliederung der Staatsrechnung des Bundes. Er umfasst aber weder Geldflussrechnung, Bilanz, Eigenkapitalnachweis noch Anhang.[^34]
 
 <sup>2</sup>
 
@@ -434,11 +437,11 @@ Er enthält:
 Die Angaben nach Absatz 2 Buchstaben a und b sind gegliedert nach:
 
 - a. Verwaltungseinheiten;
-- b. Verwendungszweck und Herkunft der Mittel.[^30]
+- b. Verwendungszweck und Herkunft der Mittel.[^35]
 
 <sup>4</sup> In der Botschaft zum Voranschlag gibt der Bundesrat eine Übersicht über die einzelnen Budgetpositionen, die er gegenüber dem Vorjahr neu eingeführt, aufgehoben, getrennt oder zusammengelegt hat.
 
-###### Art. 30a[^31] Globalbudgets
+###### Art. 30a[^36] Globalbudgets
 
 <sup>1</sup> Die Verwaltungseinheiten werden im verwaltungseigenen Bereich mit Globalbudgets geführt.
 
@@ -474,7 +477,7 @@ Eine Verwaltungseinheit darf die in den Globalbudgets bewilligten Aufwände und 
 
 <sup>3</sup> Für Massnahmen, die sich über mehr als ein Jahr erstrecken, ist in der Begründung des Kreditbegehrens auf die Höhe des zu erwartenden Gesamtaufwands oder der Gesamtinvestition hinzuweisen.
 
-###### Art. 32a[^32] Reserven
+###### Art. 32a[^37] Reserven
 
 <sup>1</sup>
 
@@ -488,59 +491,53 @@ Verwaltungseinheiten können Reserven bilden, wenn sie:
 
 <sup>2</sup> Die Bundesversammlung beschliesst mit der Staatsrechnung über die Bildung von Reserven.
 
-###### Art. 33 Ordentliche Nachträge
+###### Art. 33[^38] Nachtragskredite
 
-<sup>1</sup> Enthält der Voranschlag für einen Aufwand oder eine Investitionsausgabe keinen oder keinen ausreichenden Kredit, so ist ein Nachtragskredit zu beantragen.
+<sup>1</sup> Enthält der Voranschlag für Aufwände oder Investitionsausgaben keine oder keine ausreichenden Kredite, so beantragt der Bundesrat der Bundesversammlung Nachtragskredite.
 
-<sup>2</sup> Der Bundesrat unterbreitet der Bundesversammlung die Nachtragskreditbegehren periodisch.
+<sup>2</sup> Er unterbreitet der Bundesversammlung die Anträge auf Nachtragskredite periodisch.
+
+###### Art. 34[^39] Dringliche Nachtragskredite
+
+<sup>1</sup> Vor der Bewilligung durch die Bundesversammlung darf der Bundesrat Aufwände oder Investitionsausgaben nach Artikel 33 nur beschliessen, wenn er sie nicht aufschieben kann und die Finanzdelegation ihnen zugestimmt hat.
+
+<sup>2</sup> Er unterbreitet der Bundesversammlung die mit Zustimmung der Finanzdelegation beschlossenen dringlichen Aufwände und Investitionsausgaben zusammen mit dem nächsten Antrag auf Nachtragskredite nachträglich zur Genehmigung.
+
+<sup>3</sup> Überschreitet der Aufwand oder die Investitionsausgabe 500 Millionen Franken und verlangt ein Viertel der Mitglieder eines Rates oder der Bundesrat innert einer Woche nach der Zustimmung der Finanzdelegation die Einberufung der Bundesversammlung zu einer ausserordentlichen Session zur nachträglichen Genehmigung, so findet diese in der dritten Kalenderwoche nach der Einreichung des Begehrens für die Einberufung der Session statt.
+
+###### Art. 35[^40] Begrenzung der Nachtragskredite
+
+Der Gesamtbetrag der Nachtragskredite zum Voranschlag soll den Gesamtbetrag der voraussichtlich nicht beanspruchten Teile der Voranschlagskredite nach Möglichkeit nicht überschreiten.
+
+###### Art. 36[^41] Kreditüberschreitungen
+
+<sup>1</sup> Ist es dem Bundesrat aus zeitlichen Gründen nicht möglich, für Aufwände oder Investitionsausgaben Nachtragskredite einzuholen, so kann er bewilligte Kredite mit vorgängiger Zustimmung der Finanzdelegation überschreiten. Die Zustimmung ist nicht erforderlich, wenn der Betrag im Einzelfall 5 Millionen Franken nicht überschreitet.
+
+<sup>2</sup> Im verwaltungseigenen Bereich dürfen Voranschlagskredite nach Artikel 30*a* Absätze 1–3 und 5 ohne Nachtragskredite und Zustimmung der Finanzdelegation um 1 Prozent, höchstens aber um 10 Millionen Franken, überschritten werden.
 
 <sup>3</sup>
 
-Keine Nachtragskredite sind erforderlich für:
+Kreditüberschreitungen sind zudem für folgende Aufwände und Investitionsausgaben zulässig, ohne dass der Bundesrat vorgängig von der Bundesversammlung Nachtragskredite oder von der Finanzdelegation die Zustimmung einholen muss:
 
-- a. nicht budgetierte Anteile Dritter an bestimmten Einnahmen;
-- b. Fondseinlagen aus zweckgebundenen Einnahmen;
-- c.[^33] nicht budgetierte Abschreibungen, Wertberichtigungen und Rückstellungen.
+- a. in Verfassung oder Gesetz festgelegte Anteile Dritter an bestimmten Einnahmen;
+- b. Einlagen in Fonds nach Artikel 52, wenn sie aus zweckgebundenen Einnahmen stammen oder im Gesetz festgelegt sind;
+- c. die Verwendung zweckgebundener Einnahmen zur Erfüllung einer bestimmten Aufgabe und die Einlage solcher Einnahmen in die Spezialfinanzierungen nach Artikel 53, sofern eine Leistungsverpflichtung vorliegt;
+- d. Beiträge an Sozialversicherungen, wenn sie an die Entwicklung der Mehrwertsteuereinnahmen gebunden oder im Gesetz festgelegt sind;
+- e. die Überschreitung von Globalbudgets nach Artikel 30*a* Absatz 4;
+- f. Abschreibungen und Wertberichtigungen;
+- g. die Belastung durch Fremdwährungsdifferenzen oder verminderten Münzumlauf.
 
-###### Art. 34[^34] Dringliche Nachträge
+<sup>4</sup> Der Bundesrat kann weitere Kredite ohne Nachtragskredite und Zustimmung der Finanzdelegation überschreiten, wenn der Bundesbeschluss zum Voranschlag oder zu einem Nachtragskredit dies vorsieht und er nur über ein geringfügiges Ermessen für die Aufwände und Investitionsausgaben verfügt.
 
-<sup>1</sup> Ertragen Aufwände oder Investitionsausgaben, für die im Voranschlag kein oder kein ausreichender Kredit bewilligt ist, keinen Aufschub, so kann sie der Bundesrat vor der Bewilligung eines Nachtragskredites durch die Bundesversammlung beschliessen. Er holt vorgängig die Zustimmung der Finanzdelegation ein.
+<sup>5</sup> Er unterbreitet der Bundesversammlung alle Kreditüberschreitungen im Rahmen der Staatsrechnung nachträglich zur Genehmigung.
 
-<sup>2</sup> Der Bundesrat unterbreitet die mit Zustimmung der Finanzdelegation beschlossenen dringlichen Aufwände und Investitionsausgaben der Bundesversammlung mit dem nächsten Nachtrag zum Voranschlag oder, wenn dies nicht mehr möglich ist, als Kreditüberschreitung mit der Staatsrechnung zur nachträglichen Genehmigung.
+###### Art. 37[^42] Kreditübertragungen
 
-<sup>3</sup>
+<sup>1</sup> Im Falle von zeitlichen Verzögerungen bei der Realisierung von Investitionsvorhaben, Projekten und Einzelmassnahmen kann der Bundesrat nicht vollständig beanspruchte Voranschlags- und Nachtragskredite, die von der Bundesversammlung bereits bewilligt worden sind, auf das Folgejahr übertragen.
 
-Er kann der Bundesversammlung dringliche Aufwände oder Investitionsausgaben ohne vorgängige Zustimmung der Finanzdelegation zur nachträglichen Genehmigung unterbreiten, wenn:
+<sup>2</sup> Er erstattet der Bundesversammlung im Rahmen der Staatsrechnung Bericht über die Kreditübertragungen.
 
-- a. eine Kreditüberschreitung beansprucht werden muss; und
-- b. der Betrag im Einzelfall 5 Millionen Franken nicht überschreitet.
-
-<sup>4</sup> Überschreitet der Aufwand oder die Investitionsausgabe 500 Millionen Franken und wird für die nachträgliche Genehmigung innert einer Woche nach der Zustimmung der Finanzdelegation die Einberufung der Bundesversammlung zu einer ausserordentlichen Session verlangt, so findet diese in der dritten Kalenderwoche nach der Einreichung des Begehrens für die Einberufung der Session statt.
-
-###### Art. 35[^35] Kreditüberschreitungen
-
-Der Bundesversammlung sind nachträglich mit der Staatsrechnung zur Genehmigung zu unterbreiten:
-
-- a. die Überschreitung von Globalbudgets nach Artikel 30*a*Absatz 4;
-- b.
-  folgende Aufwände, soweit sie nicht budgetiert worden sind:
-  - 1. passive Rechnungsabgrenzung,
-  - 2. Belastung durch Fremdwährungsdifferenzen oder verminderten Münzumlauf,
-  - 3. Beiträge an Sozialversicherungen, wenn sie durch Gesetz an die Entwicklung der Mehrwertsteuereinnahmen gebunden sind,
-  - 4. Einlagen aus dem allgemeinen Bundeshaushalt in den Fonds zur Finanzierung der Eisenbahninfrastruktur;
-- c. dringliche Nachträge, die nicht mit dem nächsten Nachtrag zum Voranschlag unterbreitet werden können (Art. 34 Abs. 2).
-
-###### Art. 36 Kreditübertragungen
-
-<sup>1</sup> Im Falle von zeitlichen Verzögerungen bei der Realisierung von Investitionsvorhaben, Einzelmassnahmen und Projekten kann der Bundesrat nicht vollständig beanspruchte Voranschlags- und Nachtragskredite, die von der Bundesversammlung bereits bewilligt worden sind, auf das Folgejahr übertragen.
-
-<sup>2</sup> Er erstattet der Bundesversammlung in den Botschaften über die Nachtragskreditbegehren oder, wenn dies nicht möglich ist, mit der Staatsrechnung über die Kreditübertragungen Bericht.
-
-###### Art. 37 Begrenzung der Nachträge
-
-Der Gesamtbetrag der Nachträge zum Voranschlag soll den Gesamtbetrag der voraussichtlich nicht beanspruchten Teile von Voranschlagskrediten nach Möglichkeit nicht überschreiten.
-
-## 6. Abschnitt:[^36] Sperrung und Freigabe von Krediten
+## 6. Abschnitt:[^43] Sperrung und Freigabe von Krediten
 
 ###### Art. 37a Sperrung
 
@@ -561,7 +558,7 @@ Der Bundesrat ist befugt, die von der Bundesversammlung beschlossenen Kreditsper
 
 <sup>2</sup> Die Kreditfreigabe wegen schwerer Rezession bedarf der Genehmigung durch die Bundesversammlung. Über andere Freigaben erstattet der Bundesrat der Bundesversammlung in den Botschaften über die Nachtragskreditbegehren oder mit der Staatsrechnung Bericht.
 
-# 4. Kapitel: Finanzielle Führung auf Verwaltungsebene[^37]
+# 4. Kapitel: Finanzielle Führung auf Verwaltungsebene[^44]
 
 ###### Art. 38 Grundsätze der Buchführung
 
@@ -590,11 +587,11 @@ Der Bundesrat trifft die notwendigen Massnahmen, um:
 
 <sup>4</sup> Vergütungen zwischen Verwaltungseinheiten des Bundes sind zulässig, soweit sie für die Aufwand- und Ertragsermittlung oder für die wirtschaftliche Aufgabenerfüllung unerlässlich sind.
 
-###### Art. 41 Gewerbliche Leistungen; Grundsatz[^38]
+###### Art. 41 Gewerbliche Leistungen; Grundsatz[^45]
 
 Verwaltungseinheiten dürfen Dritten gewerbliche Leistungen nur erbringen, soweit ein Gesetz sie hierzu ermächtigt.
 
-###### Art. 41a[^39] Gewerbliche Leistungen; Ermächtigungen
+###### Art. 41a[^46] Gewerbliche Leistungen; Ermächtigungen
 
 <sup>1</sup>
 
@@ -615,75 +612,41 @@ Die ermächtigten Verwaltungseinheiten dürfen gewerbliche Leistungen erbringen,
 
 <sup>3</sup> Die gewerblichen Leistungen sind auf der Grundlage einer Kosten- und Leistungsrechnung zu mindestens kostendeckenden Preisen zu erbringen. Das zuständige Departement kann für bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die Privatwirtschaft nicht konkurrenziert wird.
 
-###### Art. 42–46[^40]
+###### Art. 42–46[^47]
 
 # 5. Kapitel: Rechnungslegung
 
-## 1. Abschnitt: Grundsätze und Standards
+## 1. Abschnitt:[^48] Jahresrechnung des Bundes
 
-###### Art. 47 Grundsätze
+###### Art. 47 Zweck und Grundsätze
 
-<sup>1</sup> Mit der Rechnungslegung sollen die Vermögens-, die Finanz- und die Ertragslage den tatsächlichen Verhältnissen entsprechend dargestellt werden.
-
-<sup>2</sup> Die Rechnungslegung folgt den Grundsätzen der Wesentlichkeit, der Verständlichkeit, der Stetigkeit und der Bruttodarstellung.
-
-###### Art. 48 Standards
-
-<sup>1</sup> Die Rechnungslegung richtet sich nach allgemein anerkannten Standards.
-
-<sup>2</sup> Der Bundesrat regelt die Einzelheiten. Er konsultiert vorgängig die Finanzkommissionen.
-
-<sup>3</sup> Jede Abweichung von diesen Standards ist im Anhang der Jahresrechnung des Bundes zu begründen.
-
-<sup>4</sup> Der Bundesrat setzt sich für harmonisierte Rechnungslegungsstandards von Bund, Kantonen und Gemeinden ein. Er kann diese Bestrebungen mit Beiträgen fördern.[^41]
-
-## 2. Abschnitt: Bilanzierung und Bewertung
-
-###### Art. 49 Bilanzierungsgrundsätze
-
-<sup>1</sup>
-
-Vermögensteile werden als Aktiven in der Bilanz aufgeführt:
-
-- a. wenn sie einen künftigen wirtschaftlichen Nutzen hervorbringen oder wenn sie unmittelbar der Erfüllung öffentlicher Aufgaben dienen; und
-- b. wenn ihr Wert verlässlich ermittelt werden kann.
-
-<sup>2</sup> Bestehende Verpflichtungen werden als Passiven in der Bilanz aufgeführt, wenn ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird.
-
-<sup>3</sup> Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
-
-<sup>4</sup> Finanzielle Garantien und Bürgschaften werden in der Bilanz als Passiven aufgeführt, wenn dies nach allgemein anerkannten Standards erforderlich ist.[^42]
-
-###### Art. 50[^43] Bewertungsgrundsätze
-
-<sup>1</sup> Das Finanzvermögen wird zum Verkehrswert oder zu fortgeführten Anschaffungskosten in der Bilanz aufgeführt.
+<sup>1</sup> Die Jahresrechnung des Bundes soll die Vermögens-, die Finanz- und die Ertragslage den tatsächlichen Verhältnissen entsprechend darstellen.
 
 <sup>2</sup>
 
-Das Verwaltungsvermögen wird in der Bilanz aufgeführt:
+Für ihre Erstellung sind die folgenden Grundsätze ordnungsgemässer Rechnungslegung massgebend:
 
-- a. zum Anschaffungswert abzüglich Abschreibungen und Wertberichtigungen oder zum Verkehrswert;
-- b.
-  im Falle von Beteiligungen:
-  - 1. wenn sie namhaft sind: zu dem Anteil, den der Bund am Eigenkapital des betreffenden Unternehmens hält,
-  - 2. im Übrigen: zum Verkehrswert oder, wenn dieser nicht ermittelt werden kann, zum Anschaffungswert.
+- a. die Wesentlichkeit;
+- b. die Verlässlichkeit;
+- c. die Verständlichkeit;
+- d. die Rechtzeitigkeit;
+- e. die Bruttodarstellung;
+- f. die Überprüfbarkeit;
+- g. die Stetigkeit.
 
-<sup>3</sup> Die Finanzverbindlichkeiten werden zum Verkehrswert oder zu fortgeführten Anschaffungskosten in der Bilanz aufgeführt.
+###### Art. 48 Standards
 
-<sup>4</sup> Es gilt der Grundsatz der Einzelbewertung.
+<sup>1</sup> Die Erstellung der Jahresrechnung des Bundes richtet sich nach den «International Public Sector Accounting Standards» (IPSAS) des «International Public Sector Accounting Standards Board».
 
-###### Art. 51 Abschreibungen und Wertberichtigungen
+<sup>2</sup> Wesentliche Abweichungen von den IPSAS regelt der Bundesrat in den Ausführungsbestimmungen. Er konsultiert vorgängig die Finanzkommissionen.
 
-<sup>1</sup>
+<sup>3</sup> Der Bundesrat begründet jede Abweichung von den IPSAS im Anhang der Jahresrechnung.
 
-Die Bilanzwerte für Sachanlagen werden abgeschrieben:
+<sup>4</sup> Er setzt sich für harmonisierte Standards zur Rechnungslegung von Bund, Kantonen und Gemeinden ein. Er kann diese Bestrebungen mit Beiträgen fördern.
 
-- a. planmässig: um Wertverminderungen zu berücksichtigen, die durch die ordentliche Nutzung verursacht werden;
-- b. ausserplanmässig: um anderen Wertverminderungen Rechnung zu tragen.
+## 2. Abschnitt: ...
 
-<sup>2</sup> Vermindert sich der Wert von Guthaben und Beteiligungen, so werden die Bilanzwerte berichtigt. Die Wertberichtigungen beeinflussen die Ansprüche des Bundes gegenüber Dritten nicht.
-
-<sup>3</sup> Ausserplanmässige Abschreibungen und Wertberichtigungen werden vorgenommen, sobald die Wertverminderung absehbar ist.
+###### Art. 49–51[^49]
 
 ## 3. Abschnitt: Besondere Finanzierungsarten
 
@@ -695,7 +658,7 @@ Die Bilanzwerte für Sachanlagen werden abgeschrieben:
 
 <sup>3</sup> Aufwand und Ertrag werden ausserhalb der Erfolgsrechnung auf Bilanzkonten verbucht.
 
-<sup>4</sup> Die Rechnungslegung der spezialgesetzlich geregelten Fonds, einschliesslich derjenigen mit Sonderrechnung nach Artikel 5 Buchstabe b, richtet sich nach den Bestimmungen dieses Gesetzes.[^44]
+<sup>4</sup> Die Rechnungslegung der spezialgesetzlich geregelten Fonds, einschliesslich derjenigen mit Sonderrechnung nach Artikel 5 Buchstabe b, richtet sich nach den Bestimmungen dieses Gesetzes.[^50]
 
 ###### Art. 53 Spezialfinanzierungen
 
@@ -703,28 +666,21 @@ Die Bilanzwerte für Sachanlagen werden abgeschrieben:
 
 <sup>2</sup> Ausgaben, die nicht der Anschaffung von Vermögenswerten dienen, dürfen nur dann als Aktiven in der Bilanz aufgeführt werden, wenn sie durch zweckgebundene Einnahmen gedeckt werden müssen.
 
-###### Art. 54[^45]
+###### Art. 54[^51]
 
 ## 4. Abschnitt: Konsolidierte Rechnung
 
-###### Art. 55
+###### Art. 55[^52]
 
-<sup>1</sup>
+<sup>1</sup> Der Bundesrat erstellt jährlich eine konsolidierte Rechnung. Er unterbreitet sie der Bundesversammlung gleichzeitig mit der Staatsrechnung.
 
-Für die Beratung der Staatsrechnung werden nach dem Grundsatz der Vollkonsolidierung rechnungsmässig zusammengefasst:
+<sup>2</sup> Die konsolidierte Rechnung des Bundes stellt die Vermögens-, die Finanz- und die Ertragslage den tatsächlichen Verhältnissen entsprechend dar, bereinigt um die Innenbeziehungen. Sie richtet sich nach den IPSAS.
 
-- a. die Institutionen und die Verwaltungseinheiten, die in der Bundesrechnung erfasst sind (Art. 5 Bst. a Ziff. 3);
-- b. die Verwaltungseinheiten und die Fonds des Bundes, die im Rahmen der Staatsrechnung eine Sonderrechnung unterbreiten (Art. 5 Bst. b);
-- c. die Verwaltungseinheiten der dezentralen Bundesverwaltung, die eine eigene Rechnung führen.
+<sup>3</sup> Der Konsolidierungskreis bestimmt sich anhand des Kontrollprinzips gemäss IPSAS. Der Bundesrat kann in den Ausführungsbestimmungen den Konsolidierungskreis erweitern, wenn eine enge Verflechtung mit dem Bundeshaushalt vorliegt.
 
-<sup>2</sup>
+<sup>4</sup> Der Bundesrat begründet jede Abweichung von den IPSAS im Anhang der konsolidierten Rechnung.
 
-Der Bundesrat kann durch Verordnung:
-
-- a. Verwaltungseinheiten der dezentralen Bundesverwaltung, die eine eigene Rechnung führen, von der Vollkonsolidierung ausnehmen oder diesen die Grundsätze der Rechnungslegung vorschreiben;
-- b.[^46] weitere Organisationen in die Vollkonsolidierung einbeziehen, wenn sie mit dem Bundeshaushalt eng verflochten sind.
-
-<sup>3</sup> Die konsolidierte Rechnung vermittelt einen Überblick über die Vermögens-, die Finanz- und die Ertragslage, bereinigt um die Innenbeziehungen. Namhafte Beteiligungen können mit ihrem anteiligen Eigenkapital konsolidiert werden.[^47]
+<sup>5</sup> Die Grundsätze der Jahresrechnung nach Artikel 47 Absatz 2 gelten sinngemäss.
 
 # 6. Kapitel: Aufgaben und Zuständigkeiten der Bundesverwaltung
 
@@ -775,24 +731,26 @@ Sie ist befugt:
   - 2. zur Einreichung von Adhäsionsklagen,
   - 3. in Angelegenheiten des Schuldbetreibungs- und Konkursrechts;
 - b. auf die Eintreibung bestrittener Ansprüche zu verzichten, wenn sie aussichtslos erscheint oder wenn Verwaltungsaufwand und Kosten nicht in angemessenem Verhältnis zur Höhe des Betrags stehen;
-- c. bei den zuständigen Behörden einschliesslich der Steuerbehörden des Bundes, der Kantone und der Gemeinden zur Durchsetzung öffentlich-rechtlicher Forderungen Auskünfte über die Einkommens- und Vermögensverhältnisse säumiger Schuldner einzuholen.[^48]
+- c. bei den zuständigen Behörden einschliesslich der Steuerbehörden des Bundes, der Kantone und der Gemeinden zur Durchsetzung öffentlich-rechtlicher Forderungen Auskünfte über die Einkommens- und Vermögensverhältnisse säumiger Schuldner einzuholen.[^53]
 
 <sup>3</sup>
 
 Besteht keine Aussicht auf ein für den Bund günstigeres Ergebnis, so kann die EFV unabhängig von spezialgesetzlichen Bestimmungen:
 
 - a. Nachlassverträgen zustimmen;
-- b. Schuldnern Verlust- und Pfandausfallscheine unter dem Nennwert überlassen.[^49]
+- b. Schuldnern Verlust- und Pfandausfallscheine unter dem Nennwert überlassen.[^54]
 
 ###### Art. 60 Zentrale Tresorerie und Geldaufnahme
 
-<sup>1</sup> Die EFV führt die zentrale Tresorerie der diesem Gesetz unterstehenden Institutionen und Verwaltungseinheiten und sorgt für die ständige Zahlungsbereitschaft.[^50]
+<sup>1</sup> Die EFV führt die zentrale Tresorerie der diesem Gesetz unterstehenden Institutionen und Verwaltungseinheiten und sorgt für die ständige Zahlungsbereitschaft.[^55]
 
 <sup>2</sup> Zur Sicherstellung der Zahlungsbereitschaft kann die EFV Gelder am Geld- und Kapitalmarkt aufnehmen.
 
+<sup>2bis</sup> Sie begibt ihre Anleihen in der Form von Bucheffekten auf der Basis von Globalurkunden oder Wertrechten nach den Artikeln 973*b* und 973*c* des Obligationenrechts[^56]. Sie kann Globalurkunden und Wertrechte jederzeit und ohne Zustimmung der Gläubiger und Gläubigerinnen in die jeweils andere Form umwandeln. Dieses Wandlungsrecht steht ihr auch für Anleihen zu, welche bereits vor Inkraftsetzung dieser Bestimmung ausstehend sind.[^57]
+
 <sup>3</sup> Über die Tresorerie und die Geldaufnahme wird jährlich im Rahmen des Finanzplans und des Voranschlags berichtet sowie in der Staatsrechnung Rechenschaft abgelegt.
 
-###### Art. 60a[^51] Sparkasse Bundespersonal
+###### Art. 60a[^58] Sparkasse Bundespersonal
 
 <sup>1</sup> Die EFV führt im Rahmen der Bundestresorerie die Sparkasse Bundespersonal (SKB) zur Mittelbeschaffung des Bundes und zur Förderung der Spartätigkeit. Sie kann die SKB durch Dritte führen lassen.
 
@@ -808,7 +766,7 @@ Konten können geführt werden für:
 
 <sup>4</sup> Der Bund haftet für die Verbindlichkeiten der SKB und trägt ihre Kosten, soweit diese nicht von den Kundinnen und Kunden gedeckt werden.
 
-###### Art. 60b[^52] Kontobeziehung
+###### Art. 60b[^59] Kontobeziehung
 
 <sup>1</sup> Soweit dieses Gesetz oder das Ausführungsrecht nichts anderes bestimmt, richten sich die Kontobeziehungen der SKB nach den Vorschriften des Privatrechts. Streitigkeiten zwischen der SKB und ihren Kundinnen und Kunden werden durch die Zivilgerichte beurteilt.
 
@@ -825,7 +783,7 @@ Die SKB kann die Kontobeziehung insbesondere auflösen, wenn:
 
 <sup>5</sup> Die SKB kann für das Erbringen ihrer Dienstleistungen kostendeckende Preise verlangen.
 
-###### Art. 60c[^53] Datenbearbeitung
+###### Art. 60c[^60] Datenbearbeitung
 
 <sup>1</sup>
 
@@ -839,7 +797,7 @@ Die SKB bearbeitet in Papierform und in einem Informationssystem die Daten, eins
 
 <sup>3</sup> Die Angestellten der SKB können für die Erfüllung ihrer Aufgaben Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, an ihre direkten Vorgesetzten weitergeben, auch wenn diese nicht Angestellte der SKB sind.
 
-<sup>4</sup> Die SKB tauscht regelmässig Personendaten zur Abklärung der Kontoberechtigung und zur Erfüllung der Pflichten nach dem Geldwäschereigesetz vom 10. Oktober 1997[^54] mit dem Eidgenössischen Personalamt, weiteren Arbeitgebern der Kundinnen und Kunden sowie mit PUBLICA aus. Der Datenaustausch findet gegenseitig statt.
+<sup>4</sup> Die SKB tauscht regelmässig Personendaten zur Abklärung der Kontoberechtigung und zur Erfüllung der Pflichten nach dem Geldwäschereigesetz vom 10. Oktober 1997[^61] mit dem Eidgenössischen Personalamt, weiteren Arbeitgebern der Kundinnen und Kunden sowie mit PUBLICA aus. Der Datenaustausch findet gegenseitig statt.
 
 <sup>5</sup> Die SKB ist verantwortlich für den Schutz der Daten und die Sicherheit des Informationssystems.
 
@@ -879,27 +837,27 @@ Er bestimmt insbesondere:
 - c. die Abschreibungsmethoden und -sätze;
 - d. die Unterarten der Voranschlags- und Verpflichtungskredite.
 
-###### Art. 63a[^55] Evaluation des neuen Führungsmodells des Bundes
+###### Art. 63a[^62] Evaluation des neuen Führungsmodells des Bundes
 
 Der Bundesrat legt der Bundesversammlung spätestens sechs Jahre nach Inkrafttreten der Änderung vom 26. September 2014 einen Evaluationsbericht zur Umsetzung und Wirksamkeit des neuen Führungsmodells des Bundes vor.
 
 ###### Art. 64 Aufhebung bisherigen Rechts
 
-Das Finanzhaushaltgesetz vom 6. Oktober 1989[^56] wird aufgehoben.
+Das Finanzhaushaltgesetz vom 6. Oktober 1989[^63] wird aufgehoben.
 
 ###### Art. 65 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^57]
+...[^64]
 
-###### Art. 66[^58] Übergangsbestimmungen zur Änderung vom 20. März 2009
+###### Art. 66[^65] Übergangsbestimmungen zur Änderung vom 20. März 2009
 
 <sup>1</sup> Beim Inkrafttreten dieser Änderung reduziert sich der Stand des Ausgleichskontos nach Artikel 16 Absatz 2 um eine Milliarde Franken.
 
 <sup>2</sup> Artikel 17*a* ist auf alle ausserordentlichen Einnahmen und Ausgaben des beim Inkrafttreten dieser Änderung laufenden Rechnungsjahres anwendbar.
 
-###### Art. 66a[^59] Übergangsbestimmungen zur Änderung vom 26. September 2014
+###### Art. 66a[^66] Übergangsbestimmungen zur Änderung vom 26. September 2014
 
 <sup>1</sup>
 
@@ -910,12 +868,12 @@ Das bisherige Recht bleibt anwendbar auf:
 
 <sup>2</sup>
 
-Der Bundesrat verlängert die Ende 2015 auslaufenden Leistungsaufträge bis zum Inkrafttreten dieser Änderung für Verwaltungseinheiten, die nach Artikel 44 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^60] (RVOG) mit Leistungsauftrag und Globalbudget geführt werden. Er kann bei der Verlängerung:
+Der Bundesrat verlängert die Ende 2015 auslaufenden Leistungsaufträge bis zum Inkrafttreten dieser Änderung für Verwaltungseinheiten, die nach Artikel 44 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^67] (RVOG) mit Leistungsauftrag und Globalbudget geführt werden. Er kann bei der Verlängerung:
 
 - a. die Leistungsaufträge an die veränderten Bedingungen anpassen;
 - b. auf die in Artikel 44 Absatz 3 RVOG vorgesehene Konsultation der zuständigen parlamentarischen Kommissionen verzichten.
 
-###### Art. 66b[^61] Übergangsbestimmung zur Änderung vom 19. Juni 2015
+###### Art. 66b[^68] Übergangsbestimmung zur Änderung vom 19. Juni 2015
 
 <sup>1</sup>
 
@@ -926,75 +884,89 @@ Das bisherige Recht bleibt anwendbar auf:
 
 <sup>2</sup> Die Bundesversammlung korrigiert den Stand des Ausgleichskontos nach Artikel 16 Absatz 2 mit der Staatsrechnung 2016 um die in den Jahren 2007 bis 2016 kumulierte Abweichung gegenüber einer periodengerechten Erfassung der Agios und Disagios aus Bundesanleihen.
 
+###### Art. 66c[^69] Übergangsbestimmungen zur Änderung vom 19. März 2021
+
+<sup>1</sup> Die Bundesversammlung korrigiert den Stand des Ausgleichskontos nach Artikel 16 Absatz 2 mit der ersten Staatsrechnung nach Inkrafttreten der Änderung vom 19. März 2021. Der Umfang der Korrektur ergibt sich aus der Abweichung zwischen dem Betrag aus den bisherigen Verbuchungen und dem ermittelten Betrag, der sich bei einer Anwendung des neuen Rechts ab 2007 ergeben hätte.
+
+<sup>2</sup> Die Bundesversammlung korrigiert den Stand des Amortisationskontos nach Artikel 17*a* Absatz 1 mit der ersten Staatsrechnung nach Inkrafttreten dieser Änderung. Der Umfang der Korrektur ergibt sich aus der Abweichung zwischen dem Betrag aus den bisherigen Verbuchungen und dem ermittelten Betrag, der sich bei einer Anwendung des neuen Rechts ab 2010 ergeben hätte.
+
 ###### Art. 67 Referendum und Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2006[^62] <br>Art. 55: 1. Januar 2009[^63] <br>Art. 41: 1. Januar 2011[^64]
+Datum des Inkrafttretens: 1. Mai 2006[^70] <br>Art. 55: 1. Januar 2009[^71] <br>Art. 41: 1. Januar 2011[^72]
 
 [^1]: SR 101
 [^2]: BBl 2005 5
 [^3]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
 [^4]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^5]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^5]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
 [^6]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^7]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^8]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^9]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^11]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^12]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), mit Wirkung seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^13]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), mit Wirkung seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^14]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^15]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^16]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^17]: Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
-[^18]: Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
-[^19]: Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
-[^20]: Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
-[^21]: Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
-[^22]: Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
-[^23]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^24]: SR 171.10
-[^25]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^26]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563 2803).
-[^27]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^7]: Aufgehoben durch Ziff. I des BG vom 19. März 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^8]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^9]: Aufgehoben durch Ziff. I des BG vom 19. März 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^10]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^11]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell) (AS 2015 4009; BBl 2014 9329). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^12]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^13]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^14]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^15]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^16]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), mit Wirkung seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^17]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), mit Wirkung seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^18]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^19]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^20]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^21]: Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
+[^22]: Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
+[^23]: Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
+[^24]: Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
+[^25]: Eingefügt durch Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
+[^26]: Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
+[^27]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
 [^28]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^29]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^29]: SR 171.10
 [^30]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^31]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^31]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563 2803).
 [^32]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^33]: Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
-[^34]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2010 über die Wahrung von Demokratie, Rechtsstaat und Handlungsfähigkeit in ausserordentlichen Lagen, in Kraft seit 1. Mai 2011 (AS 2011 1381; BBl 2010 1563 2803).
-[^35]: Fassung gemäss Ziff. III des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^36]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 321; BBl 2007 301).
-[^37]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^38]: Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
-[^39]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
-[^40]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^41]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^42]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^43]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^44]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^45]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^46]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^47]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^48]: Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
-[^49]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
-[^50]: Fassung gemäss Ziff. II 8 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-[^51]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^52]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^53]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^54]: SR 955.0
-[^55]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^56]: [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471,2003 535, 3543 Anhang Ziff. II 7 4265 5191, 2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143]
-[^57]: Die Änderungen können unter AS 2006 1275 konsultiert werden.
-[^58]: Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
-[^59]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^60]: SR 172.010
-[^61]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^62]: BRB vom 5. April 2006
-[^63]: V vom 5. Dez. 2008 (AS 2008 6453).
-[^64]: V vom 13. Okt. 2010 (AS 2010 5011).
+[^33]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^34]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^35]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^36]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^37]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^38]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^39]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^40]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^41]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^42]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^43]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2008 321; BBl 2007 301).
+[^44]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^45]: Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
+[^46]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
+[^47]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^48]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^49]: Aufgehoben durch Ziff. I des BG vom 19. März 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^50]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^51]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^52]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^53]: Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
+[^54]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan 2011 (AS 2010 5003; BBl 2009 7207).
+[^55]: Fassung gemäss Ziff. II 8 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+[^56]: SR 220
+[^57]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^58]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^59]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^60]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^61]: SR 955.0
+[^62]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^63]: [AS 1990 985; 1995 836 Ziff. II; 1996 3042; 1997 2022 Anhang Ziff. 2, 2465 Anhang Ziff. 11; 1998 1202 Art. 7 Ziff. 3; 2847 Anhang Ziff. 5; 1999 3131; 2000 273 Anhang Ziff. 7; 2001 707 Art. 31 Ziff. 2; 2002 2471;2003 535, 3543 Anhang Ziff. II 7, 4265, 5191, 2004 1633 Ziff. I 6, 1985 Anhang Ziff. II 3, 2143]
+[^64]: Die Änderungen können unter AS 2006 1275 konsultiert werden.
+[^65]: Fassung gemäss Ziff. I des BG vom 20. März 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5941; BBl 2008 8491).
+[^66]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^67]: SR 172.010
+[^68]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^69]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^70]: BRB vom 5. April 2006
+[^71]: V vom 5. Dez. 2008 (AS 2008 6453).
+[^72]: V vom 13. Okt. 2010 (AS 2010 5011).
