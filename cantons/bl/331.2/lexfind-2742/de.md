@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "331.2"
-title: "Dekret über den Steuerfuss 2015"
+title: "Dekret über den Steuerfuss"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9882/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/222262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2742"
 format: "pdf"
 ---
@@ -14,66 +14,124 @@ format: "pdf"
 331.2
 
 Dekret
-über den Steuerfuss 2015
-Vom 11. Dezember 2014 (Stand 1. Januar 2015)
-
+über den Steuerfuss (Steuerfussdekret BL)
+Vom 16. Dezember 2021 (Stand 1. Januar 2022)
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 19bis des Gesetzes vom 7. Februar 19741) über die Staats- und
-Gemeindesteuern (Steuergesetz) sowie gestützt auf § 32b Absatz 3 des Finanzhaushaltsgesetzes vom 18. Juni 19872),
+gestützt auf § 19bis Abs. 1 des Gesetzes vom 7. Februar 19741) über die Staatsund Gemeindesteuern (Steuergesetz),
 beschliesst:
 § 1
+Steuerfuss 2009
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2009 beträgt 100 %.
+§ 2
+Steuerfuss 2010
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2010 beträgt 100 %.
+§ 3
+Steuerfuss 2011
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2011 beträgt 100 %.
+§ 4
+Steuerfuss 2012
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2012 beträgt 100 %.
+§ 5
+Steuerfuss 2013
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2013 beträgt 100 %.
+§ 6
+Steuerfuss 2014
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2014 beträgt 100 %.
+§ 7
 Steuerfuss 2015
 1
-Der kantonale Einkommenssteuerfuss für das Steuerjahr 2015 beträgt 100%.
-§ 2
-Inkrafttreten
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2015 beträgt 100 %.
+§ 8
+Steuerfuss 2016
 1
-Dieses Dekret tritt am 1. Januar 2015 in Kraft.
-
-1) GS 25.427, SGS 331
-2) GS 29.492, SGS 310
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2016 beträgt 100 %.
+1) SGS 331
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 2014.115
-
-331.2
+GS 2022.001
 
 2
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+331.2
 
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-11.12.2014
-
-01.01.2015
-
-Erlass
-
-Erstfassung
-
-GS 2014.115
+§ 9
+Steuerfuss 2017
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2017 beträgt 100 %.
+§ 10
+Steuerfuss 2018
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2018 beträgt 100 %
+der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+§ 11
+Steuerfuss 2019
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2019 beträgt 100 %
+der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+§ 12
+Steuerfuss 2020
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2020 beträgt 100 %
+der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+§ 13
+Steuerfuss 2021
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2021 beträgt 100 %
+der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+§ 14
+Steuerfuss 2022
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2022 beträgt 100 %
+der normalen Staatssteuer vom Einkommen der natürlichen Personen.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 2014.115
+GS 2022.001
 
 331.2
 
 3
 
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.12.2021
+
+01.01.2022
+
+Erlass
+
+Erstfassung
+
+GS 2022.001
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.001
+
+331.2
+
+4
+
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -83,21 +141,23 @@ Publiziert mit
 
 Erlass
 
-11.12.2014
+16.12.2021
 
-01.01.2015
+01.01.2022
 
 Erstfassung
 
-GS 2014.115
+GS 2022.001
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 2014.115
+GS 2022.001
+
+Vademecum SGS 331.2
 
 Erlasstitel
 
-Dekret über den Steuerfuss
+Dekret über den Steuerfuss (Steuerfussdekret BL)
 
 SGS-Nr.
 
@@ -105,34 +165,104 @@ SGS-Nr.
 
 GS-Nr.
 
-2014.115
+2022.001
 
-Erlass-Datum
+Erlassdatum
 
-10./11. Dezember 2014 (LRV 2014-250)
+16.12.2021 (2021/503, Aufgaben- und Finanzplan 2022-2025)
 
 In Kraft seit
 
-1. Januar 2009
+01.01.2022
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+> Übersicht Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+Vorgängerversionen
+17.12.2020
+
+2020.123
+
+01.01.2021 2020/393, AFP 2021-2024
+
+12.12.2019
+
+2019.086
+
+01.01.2020 2019/530, AFP 2020-2023
+
+13.12.2018
+
+2018.085
+
+01.01.2019 2018/707, AFP 2019-2022
+
+14.12.2017
+
+2017.094
+
+01.01.2018 2017/250, AFP 2018-2021
+
+15.12.2016
+
+2016.080
+
+01.01.2017 2016/250, AFP 2017-2020
+
+17.12.2015
+
+2015.092
+
+01.01.2016 2015/250, Jahresplanung 2016
 
 11.12.2014
 
 2014.115
 
-01.01.2015
+01.01.2015 2014/250, Jahresplanung 2015
 
-LRV 2014/250
+12.12.2013
+
+---
+
+01.01.2014 2013/250, Jahresplanung 2014
+
+13.12.2012
+
+37.1254
+
+01.01.2013 2012/250, Jahresplanung 2013
+
+15.12.2011
+
+37.0800
+
+01.01.2012 2011/250, Jahresplanung 2012
+
+09.12.2010
+
+37.0362
+
+01.01.2011 2010/316, Voranschlag 2011
+
+10.12.2009
+
+36.1298
+
+01.01.2010 2009/255, Voranschlag 2010
+
+10.12.2008
+
+36.0867
+
+01.01.2009 2008/199, Budget 2009
+
+1/1
