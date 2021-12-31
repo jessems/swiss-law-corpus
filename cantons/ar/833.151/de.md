@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.151"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/833.151/versions/1347/show_as_json"
+version: "2022-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.151/versions/1370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2704"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Pflegefinanzierung
 
 (PFV)
 
-vom 20.12.2016 (Stand 01.01.2021)
+vom 20.12.2016 (Stand 01.01.2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -44,17 +44,17 @@ verordnet:
 | Pflegestufe | Pflegebedarf in Minuten | Franken je Tag |
 |---|---|---|
 | 1 | bis 20 | 13.60 \* |
-| 2 | 21 - 40 | 37.20 \* |
-| 3 | 41 - 60 | 61.60 \* |
-| 4 | 61 - 80 | 86.00 \* |
-| 5 | 81 - 100 | 110.40 \* |
-| 6 | 101 - 120 | 134.80 \* |
-| 7 | 121 - 140 | 159.20 \* |
-| 8 | 141 - 160 | 183.60 \* |
-| 9 | 161 - 180 | 208.00 \* |
-| 10 | 181 - 200 | 232.40 \* |
-| 11 | 201 - 220 | 256.80 \* |
-| 12 | mehr als 220 | 281.20 \* |
+| 2 | 21 - 40 | 37.80 \* |
+| 3 | 41 - 60 | 62.70 \* |
+| 4 | 61 - 80 | 87.50 \* |
+| 5 | 81 - 100 | 112.30 \* |
+| 6 | 101 - 120 | 137.10 \* |
+| 7 | 121 - 140 | 161.90 \* |
+| 8 | 141 - 160 | 186.80 \* |
+| 9 | 161 - 180 | 211.60 \* |
+| 10 | 181 - 200 | 236.40 \* |
+| 11 | 201 - 220 | 261.20 \* |
+| 12 | mehr als 220 | 286.00 \* |
 
 ###### Art. 4 Spezialisierter Leistungsauftrag
 
@@ -63,17 +63,17 @@ verordnet:
 | Pflegestufe | Pflegebedarf in Minuten | Franken je Tag |
 |---|---|---|
 | 1 | bis 20 | 14.30 \* |
-| 2 | 21 - 40 | 39.10 \* |
-| 3 | 41 - 60 | 64.70 \* |
-| 4 | 61 - 80 | 90.30 \* |
-| 5 | 81 - 100 | 115.90 \* |
-| 6 | 101 - 120 | 141.50 \* |
-| 7 | 121 - 140 | 167.20 \* |
-| 8 | 141 - 160 | 192.80 \* |
-| 9 | 161 - 180 | 218.40 \* |
-| 10 | 181 - 200 | 244.00 \* |
-| 11 | 201 - 220 | 269.60 \* |
-| 12 | mehr als 220 | 295.30 \* |
+| 2 | 21 - 40 | 39.70 \* |
+| 3 | 41 - 60 | 65.80 \* |
+| 4 | 61 - 80 | 91.90 \* |
+| 5 | 81 - 100 | 117.90 \* |
+| 6 | 101 - 120 | 144.00 \* |
+| 7 | 121 - 140 | 170.00 \* |
+| 8 | 141 - 160 | 196.10 \* |
+| 9 | 161 - 180 | 222.20 \* |
+| 10 | 181 - 200 | 248.20 \* |
+| 11 | 201 - 220 | 274.30 \* |
+| 12 | mehr als 220 | 300.30 \* |
 
 ###### Art. 5 Ermittlung des Pflegebedarfs
 
@@ -302,6 +302,28 @@ Lf. Nr. / Abl. 1330 / 2016, S. 1710
 | 22.09.2020 | 01.01.2021 | Art. 12 Abs. 3, Tabelle, "Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
 | 22.09.2020 | 01.01.2021 | Art. 12 Abs. 3, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
 | 22.09.2020 | 01.01.2021 | Art. 12 Abs. 3, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
+| 14.09.2021 | 01.01.2022 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 1437 / 17.09.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -311,50 +333,72 @@ Lf. Nr. / Abl. 1330 / 2016, S. 1710
 | Art. 3 Abs. 1, Tabelle, "1" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | 14.09.2021 | 01.01.2022 | geändert | 1437 / 17.09.2021 |
 | Art. 12 Abs. 1, Tabelle, "Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
 | Art. 12 Abs. 1, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
 | Art. 12 Abs. 1, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
