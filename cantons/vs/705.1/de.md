@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/95104/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 
 Baugesetz
 (BauG)
-vom 15.12.2016 (Stand 01.01.2018)
+vom 15.12.2016 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 6, 31 Absatz 1 und 42 Absatz 1 der Kantonsverfassung;
-eingesehen Artikel 2 Absatz 1 des Gesetzes über den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe vom 15.
-Dezember 2016;
+eingesehen Artikel 2 Absatz 1 des Gesetzes über den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe vom 15. Dezember 2016;
 auf Antrag des Staatsrates,
-verordnet: 1)
+verordnet:1)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -29,8 +28,8 @@ Zweck und Geltungsbereich
 
 Das vorliegende Gesetz regelt die Erstellung, die Änderung, den Abbruch,
 den Wiederaufbau sowie den Unterhalt von Bauten und Anlagen einheitlich.
-Es sorgt namentlich dafür, dass Letztere den Anforderungen der öffentlichen Gesundheit, der öffentlichen Sicherheit und des Umweltschutzes entsprechen sowie eine hohe Qualität des überbauten Gebietes und seiner
-Umgebung gewährleisten.
+Es sorgt namentlich dafür, dass Letztere den Anforderungen der öffentlichen
+Gesundheit, der öffentlichen Sicherheit und des Umweltschutzes entsprechen sowie eine hohe Qualität des überbauten Gebietes und seiner Umgebung gewährleisten.
 1
 
 Es befolgt unter Achtung des Privateigentums die Ziele und Grundsätze
@@ -49,10 +48,10 @@ a)
 
 Wohnzonen;
 
-1)
-
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann oder Frau.
 * Änderungstabellen am Schluss des Erlasses
+1)
 
 1
 
@@ -100,9 +99,42 @@ Eigentümerin des Grundstücks ist oder durch ein anderes dingliches Recht
 am Bauvorhaben beteiligt ist.
 3
 
+Art. 2a *
+
+Informatikplattform
+
+Der Kanton stellt eine Informatikplattform (nachstehend: Plattform) zur Verfügung, welche die Eingabe und die Verwaltung von Baudossiers erlaubt.
+1
+
+Die KBK und die Gemeinden benützen die Plattform für die Verwaltung von
+Baudossiers. Für Dossiers in ihrer Zuständigkeit können die Gemeinden auf
+die zwingende Benutzung der Plattform verzichten.
+2
+
+Über den Zugang zu den Dossiers bestimmen die gemäss Artikel 2 BauG
+zuständigen Behörden.
+3
+
 2
 
 705.1
+Die Validierung der auf der Plattform eingegebenen Unterlagen ersetzt die
+persönliche Unterschrift. Die Plattform gewährleistet die Integrität und den
+Zeitstempel der einzelnen Dokumente und bescheinigt die Identität der Person, die es eingereicht oder validiert hat.
+4
+
+Der Staatsrat erlässt ein Reglement betreffend Zugang zur Plattform und
+deren Benutzung.
+5
+
+Die Systeme, die von den Gemeinden, den Verwaltungseinheiten oder Dritten verwendet werden und eine Dokumenteneingabe auf der Plattform ermöglichen, haben den im Reglement hinsichtlich Technik und Sicherheit
+festgesetzten Anforderungen zu entsprechen.
+6
+
+7
+
+Die Datenschutzbestimmungen bleiben ausdrücklich vorbehalten.
+
 2 Bauvorschriften
 2.1 Allgemeines
 Art. 3
@@ -129,17 +161,20 @@ Anwendung anderer Gesetzgebungen, Regelungen und Normen
 
 Die Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe
 (nachstehend: IVHB) gelangt zur Anwendung, wenn das kantonale oder
-kommunale Recht Vorschriften unter Verwendung der Definitionen der
-IVHB erlässt. Die kantonale Gesetzgebung und die Gemeindereglemente
-können Begriffe, die nicht in der IVHB enthalten sind, einführen.
+kommunale Recht Vorschriften unter Verwendung der Definitionen der IVHB
+erlässt. Die kantonale Gesetzgebung und die Gemeindereglemente können
+Begriffe, die nicht in der IVHB enthalten sind, einführen.
 1
 
+3
+
+705.1
 Vorbehalten bleiben öffentlich-rechtliche Bestimmungen, die sich aus
 Spezialgesetzgebungen ergeben.
 2
 
-Wenn es im kantonalen Gesetz und im kommunalen Reglement keine
-Vorschrift gibt, kann sich die zuständige Behörde an den Regeln orientieren, welche Fachorganisationen in technischen Normen erlassen haben.
+Wenn es im kantonalen Gesetz und im kommunalen Reglement keine Vorschrift gibt, kann sich die zuständige Behörde an den Regeln orientieren,
+welche Fachorganisationen in technischen Normen erlassen haben.
 3
 
 Vorbehalten bleiben privatrechtliche Bestimmungen, insbesondere das
@@ -154,9 +189,6 @@ Bestehende, nach altem Recht rechtmässig erstellte Bauten und Anlagen,
 die den geltenden Plänen oder Vorschriften widersprechen, dürfen unterhalten, umgebaut, erweitert, wieder aufgebaut oder umgenutzt werden.
 1
 
-3
-
-705.1
 Im Rahmen der Interessenabwägung ist dem Heimat- und Denkmalschutz
 und den öffentlichen oder privaten Interessen angemessen Rechnung zu
 tragen.
@@ -165,9 +197,8 @@ tragen.
 Die Besitzstandsgarantie ausserhalb der Bauzone wird durch das Bundesrecht geregelt.
 3
 
-Die Gemeinden können in ihren BZR vorsehen, dass das Vergrössern,
-der Wiederaufbau und die Zweckänderung nur auf der Grundlage eines
-Sondernutzungsplans möglich sind.
+Die Gemeinden können in ihren BZR vorsehen, dass das Vergrössern, der
+Wiederaufbau und die Zweckänderung nur auf der Grundlage eines Sondernutzungsplans möglich sind.
 4
 
 Für Bauvorhaben in der Nähe einer Kantonsstrasse bleibt die Bewilligung
@@ -183,13 +214,16 @@ Ausnahmen von den Nutzungsvorschriften der Bauzonen sowie von den
 und weder öffentliche noch überwiegende private Interessen eines Nachbarn beeinträchtigt werden.
 1
 
-Ausnahmen für jederzeit entfernbare Klein- oder Fahrnisbauten können
-auf Zusehen hin bewilligt werden, wenn der Gesuchsteller ein hinreichendes Interesse geltend machen kann und wenn keine öffentlichen oder überwiegenden privaten Interessen eines Nachbarn beeinträchtigt werden.
+Ausnahmen für jederzeit entfernbare Klein- oder Fahrnisbauten können auf
+Zusehen hin bewilligt werden, wenn der Gesuchsteller ein hinreichendes Interesse geltend machen kann und wenn keine öffentlichen oder überwiegenden privaten Interessen eines Nachbarn beeinträchtigt werden.
 2
 
+4
+
+705.1
 Bei Bauvorhaben mit traditionellem oder experimentellem Charakter (sowohl in architektonischer als auch in bautechnischer Hinsicht) können die
-zuständigen Behörden unter Beachtung der Rechte Dritter sowie des Landschafts- und Ortsbildschutzes Ausnahmen von den im vorliegenden Gesetz, in seinen Ausführungsbestimmungen und in den BZR festgelegten
-Vorschriften bewilligen.
+zuständigen Behörden unter Beachtung der Rechte Dritter sowie des Landschafts- und Ortsbildschutzes Ausnahmen von den im vorliegenden Gesetz,
+in seinen Ausführungsbestimmungen und in den BZR festgelegten Vorschriften bewilligen.
 3
 
 Ausnahmebewilligungen können für eine bestimmte Dauer oder mit dem
@@ -202,24 +236,20 @@ Ausnahmebewilligungen können an Bedingungen geknüpft und mit Auflagen verbunde
 
 a)
 
-4
-
-im Enteignungsfall für wertvermehrende Aufwendungen im Rahmen
-von Arbeiten, die aufgrund einer Ausnahmebewilligung ausgeführt
-werden, keine Entschädigung geleistet wird;
-
-705.1
 b)
 
 c)
 
+im Enteignungsfall für wertvermehrende Aufwendungen im Rahmen
+von Arbeiten, die aufgrund einer Ausnahmebewilligung ausgeführt
+werden, keine Entschädigung geleistet wird;
 Bauten und Anlagen, die nur im Hinblick auf einen bestimmten Zweck
 bewilligt werden, nicht umgenutzt, abparzelliert oder in Stockwerkeigentum aufgeteilt werden dürfen;
 eine Sicherheit für die Einhaltung von Pflichten, die mit der Baubewilligung verbunden sind, zu leisten ist.
 
 Die Befristung, die Wegbedingung der Entschädigung (Beseitigungs- und
-Mehrwertrevers), die Zweckentfremdungs-, Abparzellierungs- und Aufteilungsverbote sowie die Pflicht zur Sicherheitsleistung sind vor Baubeginn
-im Grundbuch anzumerken.
+Mehrwertrevers), die Zweckentfremdungs-, Abparzellierungs- und Aufteilungsverbote sowie die Pflicht zur Sicherheitsleistung sind vor Baubeginn im
+Grundbuch anzumerken.
 6
 
 Die Ausnahmebewilligungen ausserhalb der Bauzone werden durch das
@@ -236,8 +266,10 @@ Grenzabstand und Gebäudeabstand
 Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze. Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude.
 1
 
-Vorspringende Gebäudeteile werden bei der Abstandberechnung nicht berücksichtigt. Vorbehalten bleiben die spezifischen Vorschriften der
-Strassengesetzgebung betreffend die vorspringenden Gebäudeteile.
+5
+
+705.1
+Vorspringende Gebäudeteile werden bei der Abstandberechnung nicht berücksichtigt. Vorbehalten bleiben die spezifischen Vorschriften der Strassengesetzgebung betreffend die vorspringenden Gebäudeteile.
 2
 
 Unterirdische Bauten unterstehen nicht den Regeln über die Bauabstände
@@ -247,26 +279,23 @@ und können bis an die Grundstückgrenzen gebaut werden.
 Die Abstände gegenüber Strassen werden durch die Strassengesetzgebung und die Gemeindereglemente bestimmt.
 4
 
-Setzen die Gemeinden einen Mindestabstand in Abhängigkeit zur Fassadenhöhe fest, so gilt für den Begriff der Fassadenhöhe die Definition gemäss IVHB. Die Gemeinden können Bestimmungen über den Einbezug
-von Lukarnen und anderer analoger Bauten zur Berechnung der Fassadenhöhe erlassen.
+Setzen die Gemeinden einen Mindestabstand in Abhängigkeit zur Fassadenhöhe fest, so gilt für den Begriff der Fassadenhöhe die Definition gemäss
+IVHB. Die Gemeinden können Bestimmungen über den Einbezug von Lukarnen und anderer analoger Bauten zur Berechnung der Fassadenhöhe erlassen.
 5
 
-5
-
-705.1
 Art. 8
 
 Festlegung der Abstände
 
-Die Gemeinden legen grundsätzlich für jeden Zonentyp ihres Nutzungsplans einen Grenz- und Gebäudeabstand fest. Ebenso legen sie für Anund Kleinbauten grundsätzlich einen verminderten Grenzabstand fest.
+Die Gemeinden legen grundsätzlich für jeden Zonentyp ihres Nutzungsplans einen Grenz- und Gebäudeabstand fest. Ebenso legen sie für An- und
+Kleinbauten grundsätzlich einen verminderten Grenzabstand fest.
 1
 
-Die Gemeinden können darauf verzichten, für jeden Zonentyp ihres Zonennutzungsplans eines Grenz- und Gebäudeabstand festzulegen, sofern
-durch andere Vorschriften für eine kohärente Ortsplanung gesorgt ist.
+Die Gemeinden können darauf verzichten, für jeden Zonentyp ihres Zonennutzungsplans eines Grenz- und Gebäudeabstand festzulegen, sofern durch
+andere Vorschriften für eine kohärente Ortsplanung gesorgt ist.
 2
 
-Die Gemeinden können unter speziellen Bedingungen durch einen
-Sondernutzungsplan Abweichungen von ihren im BZR festgelegten Gebäudeabständen zulassen.
+Die Gemeinden können unter speziellen Bedingungen durch einen Sondernutzungsplan Abweichungen von ihren im BZR festgelegten Gebäudeabständen zulassen.
 3
 
 Der Verzicht auf die Festlegung von Abständen für einen Zonentyp sowie
@@ -287,9 +316,11 @@ Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehend
 Gestaltung.
 1
 
-Baulinien werden insbesondere entlang von Verkehrsanlagen und Leitungen sowie Natur- und Kulturobjekten festgelegt. Die Verfahren und die
-Festsetzung der Baulinien werden durch die Spezialgesetzgebung und
-durch die kommunalen Reglemente festgelegt.
+6
+
+705.1
+Baulinien werden insbesondere entlang von Verkehrsanlagen und Leitungen sowie Natur- und Kulturobjekten festgelegt. Die Verfahren und die Festsetzung der Baulinien werden durch die Spezialgesetzgebung und durch die
+kommunalen Reglemente festgelegt.
 2
 
 Gestaltungsbaulinien bestimmen die Lage und die Umrisse der Bauten
@@ -306,41 +337,42 @@ Art. 10
 
 Vorbehalte zugunsten Spezialgesetzgebungen
 
-Vorbehalten bleiben in anderen Gesetzgebungen festgesetzte einzuhaltende Abstände oder Freiräume, insbesondere aus dem Bereich des
-Brandschutzes, des Forst- oder Gewässerschutzrechts.
+Vorbehalten bleiben in anderen Gesetzgebungen festgesetzte einzuhaltende Abstände oder Freiräume, insbesondere aus dem Bereich des Brandschutzes, des Forst- oder Gewässerschutzrechts.
 1
 
-6
-
-705.1
 2.2.2 Höhenbegriffe - Höhenmasse
 Art. 11
 
 Gesamthöhe
 
-Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten Punkt der Dachkonstruktion und dem lotrecht darunter auf dem
-massgebenden Terrain liegenden Punkt.
+Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten Punkt der Dachkonstruktion und dem lotrecht darunter auf dem massgebenden Terrain liegenden Punkt.
 1
 
-Als massgebendes Terrain gilt der natürlich gewachsene Boden. Kann
-dieser infolge früherer Abgrabungen und Aufschüttungen nicht mehr festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen. Aus raumplanerischen oder erschliessungstechnischen Gründen kann
-das massgebende Terrain in einem Planungsverfahren abweichend festgelegt werden.
+Als massgebendes Terrain gilt der natürlich gewachsene Boden. Kann dieser infolge früherer Abgrabungen und Aufschüttungen nicht mehr festgestellt
+werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen.
+Aus raumplanerischen oder erschliessungstechnischen Gründen kann das
+massgebende Terrain in einem Planungsverfahren abweichend festgelegt
+werden.
 2
 
-Bei Gebäuden, die in der Höhe oder in der Lage (IVHB: Situation) gestaffelt sind, wird die Gesamthöhe für jeden Gebäudeteil separat ermittelt.
+Bei Gebäuden, die in der Höhe oder in der Lage (IVHB: Situation) gestaffelt
+sind, wird die Gesamthöhe für jeden Gebäudeteil separat ermittelt.
 3
 
 Dachaufbauten werden bei der Berechnung der Gesamthöhe nicht mitgerechnet.
 4
 
+7
+
+705.1
 Art. 12
 
 Aushubhöhe
 
-Die Aushubhöhe entspricht der Differenz der Höhe zwischen dem natürlich gewachsenen Boden und dem tiefsten Punkt des gestalteten Bodens,
-in der Verlängerung der Gesamthöhe. Die Bauverordnung (nachstehend:
-BauV) kann für spezifische Fälle vorsehen, dass die Aushubhöhe nicht in
-der Verlängerung der Gesamthöhe gemessen wird.
+Die Aushubhöhe entspricht der Differenz der Höhe zwischen dem natürlich
+gewachsenen Boden und dem tiefsten Punkt des gestalteten Bodens, in der
+Verlängerung der Gesamthöhe. Die Bauverordnung (nachstehend: BauV)
+kann für spezifische Fälle vorsehen, dass die Aushubhöhe nicht in der Verlängerung der Gesamthöhe gemessen wird.
 1
 
 Art. 13
@@ -359,9 +391,6 @@ Die kumulierte Höhe mit Aushub entspricht der Differenz zwischen dem
 höchsten Punkt der Dachkonstruktion des höchsten gestaffelten Gebäudeteils und dem tiefsten Punkt des gestalteten Bodens.
 1
 
-7
-
-705.1
 Art. 15
 
 Festlegung der Höhe
@@ -383,6 +412,9 @@ Die Gemeinden können für jeden Zonentyp eine minimale oder maximale
 Vollgeschosszahl festlegen.
 2
 
+8
+
+705.1
 2.2.4 Nutzungsziffern
 Art. 17
 
@@ -410,9 +442,6 @@ Summe aller Geschossflächen besteht aus den Haupt- und Nebennutzflächen, den V
 Die Überbauungsziffer (ÜZ) ist das Verhältnis der anrechenbaren Gebäudefläche (aGbF) zur anrechenbaren Grundstücksfläche (aGSF). Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie.
 2
 
-8
-
-705.1
 Die Baumassenziffer (BMZ) ist das Verhältnis des Bauvolumens über dem
 massgebenden Terrain (BVm) zur anrechenbaren Grundstücksfläche
 (aGSF). Als Bauvolumen über dem massgebenden Terrain gilt das Volumen
@@ -428,10 +457,12 @@ Art. 19
 Festlegung
 
 Die Gemeinden können eine oder mehrere Nutzungsziffern einfügen und
-für jede ihrer Bauzonen die Art und den Höchstwert der Nutzungsziffern
-festlegen.
+für jede ihrer Bauzonen die Art und den Höchstwert der Nutzungsziffern festlegen.
 1
 
+9
+
+705.1
 Falls sie ganz oder teilweise auf die Festlegung einer Nutzungsziffer verzichten, müssen sie andere Vorschriften erlassen, um eine kohärente Ortsplanung sicherzustellen.
 2
 
@@ -457,9 +488,6 @@ Die Dienstbarkeit ist vor Baubeginn ebenfalls zugunsten der Gemeinde im
 Grundbuch einzutragen.
 3
 
-9
-
-705.1
 Art. 21
 
 Zuschläge
@@ -482,19 +510,25 @@ gestattet:
 1
 
 a)
+
+10
+
+wenn das BZR es vorsieht;
+
+705.1
 b)
 
 c)
 
-wenn das BZR es vorsieht;
 wenn das Nachbargebäude an der Grundstücksgrenze steht und die
 geschlossene Bauweise hinsichtlich Architektur und Hygiene zulässig
 ist;
 durch Errichtung eines gegenseitigen Grenz- oder Anbaurechts, das
 ebenfalls zugunsten der Gemeinde im Grundbuch eingetragen ist.
 
-Verzichtet einer der Eigentümer nach Begründung des Anbaurechts auf
-die geschlossene Bauweise, hat er den doppelten gesetzlichen Grenzabstand einzuhalten.
+Verzichtet einer der Eigentümer nach Begründung des Anbaurechts auf die
+geschlossene Bauweise, hat er den doppelten gesetzlichen Grenzabstand
+einzuhalten.
 2
 
 2.2.6 Kontrolle der Einhaltung der Bauvorschriften und Register
@@ -503,23 +537,20 @@ Art. 23
 Kontrolle
 
 Die Fläche, die als Basis für die Berechnung der Gebäudeabstände,
-Grenzabstände, Nutzungsziffern sowie der übrigen von der Parzellengrösse abhängigen Faktoren gedient hat, darf bei späteren Bauten nicht wiederverwendet werden.
+Grenzabstände, Nutzungsziffern sowie der übrigen von der Parzellengrösse
+abhängigen Faktoren gedient hat, darf bei späteren Bauten nicht wiederverwendet werden.
 1
 
 Die Gemeinden, bei Überprüfung ihrer Register, sowie der patentierte, im
 eidgenössischen Register eingetragene Geometer, der ein Mutationsprotokoll für eine Grenzänderung oder Parzelleneinteilung vornimmt, vergewissern sich, dass die materiellen Vorschriften eingehalten werden.
 2
 
-10
-
-705.1
 Art. 24
 
 Register und Verzeichnis
 
-Die Gemeinden führen ein Register mit einem Verzeichnis der beanspruchten Landflächen in der Bauzone. Dieses Register ist bei Bedarf
-durch einen Situationsplan zu ergänzen. Es ist öffentlich und jährlich der für
-die Raumplanung zuständigen kantonalen Dienststelle vorzulegen.
+Die Gemeinden führen ein Register mit einem Verzeichnis der beanspruchten Landflächen in der Bauzone. Dieses Register ist bei Bedarf durch einen
+Situationsplan zu ergänzen. Es ist öffentlich und jährlich der für die Raumplanung zuständigen kantonalen Dienststelle vorzulegen.
 1
 
 Sie führen auch ein Verzeichnis, das alle durch den Gemeinderat und die
@@ -534,12 +565,14 @@ Art. 25
 Einordnung und Erscheinungsbild
 
 Bauten und Anlagen müssen sich namentlich hinsichtlich Grösse, Lage,
-Form, Material und Farbe in die bauliche und landschaftliche Umgebung
-einordnen.
+Form, Material und Farbe in die bauliche und landschaftliche Umgebung einordnen.
 1
 
-Bauten, Anlagen und Aussenanlagen sind so zu gestalten und zu unterhalten, dass sie sich harmonisch in die landschaftliche und bauliche Umgebung einfügen und so ein qualitativ ansprechendes Erscheinungsbild
-gewährleisten.
+11
+
+705.1
+Bauten, Anlagen und Aussenanlagen sind so zu gestalten und zu unterhalten, dass sie sich harmonisch in die landschaftliche und bauliche Umgebung
+einfügen und so ein qualitativ ansprechendes Erscheinungsbild gewährleisten.
 2
 
 Art. 26
@@ -558,12 +591,11 @@ Art. 27
 Veränderungen des natürlich gewachsenen Bodens, Aufschüttungen, Abtragungen und Stützmauern
 
 Veränderungen des natürlich gewachsenen Bodens haben so gering wie
-möglich auszufallen. Das Bauvorhaben ist an die Geländeform anzupassen. Der gestaltete Boden muss sich harmonisch in die benachbarten Parzellen einfügen.
+möglich auszufallen. Das Bauvorhaben ist an die Geländeform anzupassen.
+Der gestaltete Boden muss sich harmonisch in die benachbarten Parzellen
+einfügen.
 1
 
-11
-
-705.1
 Die Gemeinden können für jeden Bauzonentyp vom natürlich gewachsenen Boden ausgehende maximale Höhen für Aufschüttungen und Abtragungen festlegen, damit eine genügende Einordnung der Baute in das bestehende Gelände sichergestellt werden kann.
 2
 
@@ -584,6 +616,9 @@ Bauten und Anlagen müssen den anerkannten Regeln der Baukunde entsprechen. Sie 
 gesundheits- und gewerbepolizeilichen Anforderungen entsprechen.
 1
 
+12
+
+705.1
 Bauten und Anlagen dürfen die Sicherheit und Gesundheit von Personen
 nicht gefährden und das Eigentum Dritter nicht beeinträchtigen.
 2
@@ -601,18 +636,15 @@ Art. 29
 Spielplätze und Aussenräume
 
 Das BZR kann vorschreiben, dass der Bauherr beim Bau von mehreren
-Wohneinheiten von der zuständigen Behörde verpflichtet werden kann,
-ausreichend Spielplätze für Kinder zu schaffen. Ihre Zweckbestimmung
-kann durch Errichtung einer Dienstbarkeit zugunsten der Gemeinde gesichert werden.
+Wohneinheiten von der zuständigen Behörde verpflichtet werden kann, ausreichend Spielplätze für Kinder zu schaffen. Ihre Zweckbestimmung kann
+durch Errichtung einer Dienstbarkeit zugunsten der Gemeinde gesichert
+werden.
 1
 
 Die Aussenräume sind so zu gestalten, dass sie den Anforderungen an
 eine gute Wohnqualität entsprechen.
 2
 
-12
-
-705.1
 Art. 30
 
 Parkplätze
@@ -621,10 +653,8 @@ Die Pflichten im Zusammenhang mit Parkplätzen (obligatorische Einrichtung, Anza
 und die kommunalen Reglemente geregelt.
 1
 
-Die Gemeinden können in ihrem BZR eine Pflicht zur Einrichtung von
-Parkplätzen für alle Arten von Fahrzeugen vorsehen, namentlich solche für
-Fahr- und Motorräder. Sie können ebenfalls vorschreiben, dass die Parkplätze für bestimmte Typen von Bauten und Anlagen unterirdisch erstellt
-werden müssen.
+Die Gemeinden können in ihrem BZR eine Pflicht zur Einrichtung von Parkplätzen für alle Arten von Fahrzeugen vorsehen, namentlich solche für Fahrund Motorräder. Sie können ebenfalls vorschreiben, dass die Parkplätze für
+bestimmte Typen von Bauten und Anlagen unterirdisch erstellt werden müssen.
 2
 
 Art. 31
@@ -643,31 +673,34 @@ Baubewilligungsverfahren können die erforderlichen Bedingungen und Auflagen ver
 
 Vorbehalten bleiben die Vorschriften der Umweltschutzgesetzgebung.
 
+13
+
+705.1
 Art. 32
 
 Energietechnische Bauvorschriften
 
 Bei bestehenden Gebäuden, die umgebaut oder erneuert werden, um die
-Anforderungen der kantonalen Gesetzgebung betreffend die rationelle
-Energienutzung in Bauten und Anlagen zu erfüllen oder um ein von der zuständigen Kantonsbehörde anerkanntes Label zu erhalten:
+Anforderungen der kantonalen Gesetzgebung betreffend die rationelle Energienutzung in Bauten und Anlagen zu erfüllen oder um ein von der zuständigen Kantonsbehörde anerkanntes Label zu erhalten:
 1
 
 a)
 
 b)
 
-wird die Überschreitung von maximal 20 Zentimeter für die Wärmedämmung oder Solaranlagen weder bei der Berechnung insbesondere der Gebäudehöhe, der Gebäude-, Grenz-, Gewässer-, Strassenoder Parkplatzabstände noch bei den Baulinien angerechnet;
+wird die Überschreitung von maximal 20 Zentimeter für die Wärmedämmung oder Solaranlagen weder bei der Berechnung insbesondere
+der Gebäudehöhe, der Gebäude-, Grenz-, Gewässer-, Strassen- oder
+Parkplatzabstände noch bei den Baulinien angerechnet;
 wird eine Zusatzdämmung an Fassaden, einschliesslich Aussenverkleidung, bei der Berechnung der Nutzungsziffern nicht angerechnet.
 
-Absatz 1 geht den kantonalen oder kommunalen Bestimmungen bezüglich Bauabstände, Bauhöhen, Baulinien und Berechnung der Nutzungsziffern vor. Vorbehalten bleiben insbesondere die feuerpolizeilichen Vorschriften (Baustoffe) und die Spezialgesetzgebung des Heimatschutzes.
+Absatz 1 geht den kantonalen oder kommunalen Bestimmungen bezüglich
+Bauabstände, Bauhöhen, Baulinien und Berechnung der Nutzungsziffern
+vor. Vorbehalten bleiben insbesondere die feuerpolizeilichen Vorschriften
+(Baustoffe) und die Spezialgesetzgebung des Heimatschutzes.
 2
 
-13
-
-705.1
 Bei einem Neubau wird eine Überschreitung bis zu 20 Zentimeter der im
-BZR festgelegten Gesamthöhe des Gebäudes zugelassen, sofern die Anforderungen an die Wärmedämmung von Dächern gemäss BauV erfüllt
-sind.
+BZR festgelegten Gesamthöhe des Gebäudes zugelassen, sofern die Anforderungen an die Wärmedämmung von Dächern gemäss BauV erfüllt sind.
 3
 
 Art. 33
@@ -684,11 +717,14 @@ Art. 34
 Baubewilligungspflicht
 
 Baubewilligungspflichtig sind die Errichtung, Umgestaltung, Erweiterung,
-Erneuerung, Zweckänderung und der Abbruch sämtlicher künstlich geschaffenen und auf Dauer angelegten Einrichtungen, die eine Auswirkung
-auf die Raumplanung, den Umweltschutz oder das Baupolizeiwesen haben.
-Die Baubewilligungspflicht für Solaranlagen wird, unter Vorbehalt des Bundesrechts, in der BauV geregelt.
+Erneuerung, Zweckänderung und der Abbruch sämtlicher künstlich geschaffenen und auf Dauer angelegten Einrichtungen, die eine Auswirkung auf die
+Raumplanung, den Umweltschutz oder das Baupolizeiwesen haben. Die
+Baubewilligungspflicht für Solaranlagen wird, unter Vorbehalt des Bundesrechts, in der BauV geregelt.
 1
 
+14
+
+705.1
 Art. 35
 
 Ausnahme von der Bewilligungspflicht nach dem vorliegenden
@@ -696,20 +732,15 @@ Gesetz
 
 Keiner Baubewilligung nach dem vorliegenden Gesetz bedürfen Bauten
 und Anlagen, die nach der eidgenössischen Gesetzgebung der kantonalen
-Bauhoheit ganz oder teilweise entzogen sind. Der kantonalen Hoheit entzogen sind insbesondere Bauten betreffend die Landesverteidigung, die
-Bahnanlagen, die Nationalstrassen, die Schifffahrt, die Luftfahrt, die Rohrleitungsanlagen zur Gasversorgung, die Atomanlagen sowie die Seil- und
-Standseilbahnanlagen.
+Bauhoheit ganz oder teilweise entzogen sind. Der kantonalen Hoheit entzogen sind insbesondere Bauten betreffend die Landesverteidigung, die Bahnanlagen, die Nationalstrassen, die Schifffahrt, die Luftfahrt, die Rohrleitungsanlagen zur Gasversorgung, die Atomanlagen sowie die Seil- und Standseilbahnanlagen.
 1
 
 Keiner Baubewilligung nach dem vorliegenden Gesetz bedürfen Bauten
 und Anlagen, deren Bewilligung Gegenstand eines besonderen kantonalrechtlichen Verfahrens bilden, insbesondere die öffentlichen Strassen, die
 Strukturverbesserungsprojekte, die Wasserbauprojekte, die Skilifte, die
-Projekte zur Wasserkraftnutzung, die Bauwerke für Wege des Freizeitver kehrs sowie die Schutzbauten gegen Naturgefahren.
+Projekte zur Wasserkraftnutzung, die Bauwerke für Wege des Freizeitverkehrs sowie die Schutzbauten gegen Naturgefahren.
 2
 
-14
-
-705.1
 Art. 36
 
 Anwendbare Verfahrensbestimmungen
@@ -742,10 +773,12 @@ Baubewilligungsbehörde um einen Vorentscheid ersucht werden. Dem Gesuch sind al
 
 Anwendbar ist dasselbe Verfahren wie bei einem Baugesuch.
 
-Der Vorentscheid ist für Dritte und die Baubewilligungsbehörden für die
-behandelten Gegenstände verbindlich, sofern er immer noch in Kraft ist
-und sich die Verhältnisse nicht verändert haben. Er entfaltet seine Wirkung
-erst im Rahmen des nachträglichen Baubewilligungsverfahrens.
+15
+
+705.1
+Der Vorentscheid ist für Dritte und die Baubewilligungsbehörden für die behandelten Gegenstände verbindlich, sofern er immer noch in Kraft ist und
+sich die Verhältnisse nicht verändert haben. Er entfaltet seine Wirkung erst
+im Rahmen des nachträglichen Baubewilligungsverfahrens.
 3
 
 4
@@ -758,13 +791,14 @@ Art. 39
 
 Baugesuch
 
-Der Gesuchsteller leitet das Verfahren mit der Einreichung des Baugesuchs bei der zuständigen Behörde ein. Das Baugesuch gilt zugleich als
-Gesuch für die weiteren Bewilligungen, die für das Bauvorhaben erforderlich sind.
+Der Gesuchsteller leitet das Verfahren mit der Einreichung des Baugesuchs auf der Plattform ein. In Papierform eingereichte Dossiers werden von
+der zuständigen Behörde digitalisiert. *
 1
 
-15
+Baugesuche in Zuständigkeit des Gemeinderats einer Gemeinde, die auf
+die Benutzung der Plattform verzichtet, sind dieser in Papierform einzureichen. *
+1bis
 
-705.1
 Das Baugesuch muss alle Angaben und Unterlagen enthalten, die für die
 Prüfung des Baugesuchs und der weiteren Bewilligungsgesuche notwendig
 sind.
@@ -774,7 +808,39 @@ Erfordert das Bauvorhaben Ausnahmen, so ist dem Baugesuch das begründete Ausnah
 3
 
 Das Baugesuch ist vom Gesuchsteller, vom Grundeigentümer und vom
-Projektverfasser zu unterzeichnen. Bei Vorhandensein mehrerer Eigentümer gelten für die Zustimmung die Regeln des Zivilrechts.
+Projektverfasser zu unterzeichnen oder zu validieren. Bei Vorhandensein
+mehrerer Eigentümer gelten für die Zustimmung insbesondere die Regeln
+des Zivilrechts. *
+4
+
+Das Baugesuch gilt zugleich als Gesuch für die weiteren Bewilligungen, die
+für das Bauvorhaben erforderlich sind. *
+5
+
+Art. 39a * Anhörung der kantonalen Organe durch die Gemeinden
+Entspricht das Bauvorhaben den Bauvorschriften, deren Anwendung der
+Gemeinde obliegt, so kann diese das Gesuch dem KBS übermitteln, welches das Bauvorhaben den zuständigen kantonalen Dienststellen zur Vormeinung unterbreitet. Die Übermittlung des Dossiers erfolgt über die Plattform.
+1
+
+16
+
+705.1
+Baugesuche für Projekte, die aufgrund gesetzlicher Vorschriften zwingend
+der Anhörung einer kantonalen Fachdienststelle bedürfen, sind dem KBS
+über die Plattform zu überweisen. Daraufhin konsultiert das KBS ausschliesslich die zwingend anzuhörenden kantonalen Organe. Der Gemeinde
+steht es frei, weitere Vormeinungen der kantonalen Dienststellen einzuverlangen.
+2
+
+Die begründeten Vormeinungen der kantonalen Dienststellen, die sich auf
+die Anwendung von zwingenden spezialgesetzlichen Vorschriften beziehen,
+müssen die gesetzlichen Bestimmungen, auf die sie sich stützen, enthalten.
+3
+
+Im Vernehmlassungsfall teilt das KBS dem Gemeinderat innert 30 Tagen
+nach Erhalt der vollständigen Bauakten das Ergebnis der Stellungnahmen
+der kantonalen Dienststellen mit. Muss diese Frist aus zwingenden Gründen
+verlängert werden, sind die Beteiligten unter Angabe der Gründe über diese
+Fristverlängerung zu benachrichtigen.
 4
 
 Art. 40
@@ -796,7 +862,8 @@ von einem Inhaber eines Bachelor- oder Masterabschlusses im Bauwesen, insbesonde
 Schule;
 von einem Inhaber eines Diploms einer Höheren Fachschule für Technik (HF) im Bereich des Bauwesens;
 von einem Inhaber eines eidgenössischen Meisterdiploms oder eines
-eidgenössischen Fachausweises, der im Bereich des Bauwesens tätig ist;
+eidgenössischen Fachausweises, der im Bereich des Bauwesens tätig
+ist;
 von einer im Berufsregister REG A, B oder C eingetragenen Person.
 
 Der Begriff "unbedeutend" ist in der BauV definiert.
@@ -812,13 +879,13 @@ Eine Sistierung ist nur zulässig, wenn der Gemeinderat zumindest definitiv
 über die Änderung entschieden hat.
 2
 
+17
+
+705.1
 Die Sistierung bleibt aufrechterhalten, wenn innerhalb von zwölf Monaten
 nach Bekanntgabe der Sistierung die öffentliche Auflage der Änderung erfolgt.
 3
 
-16
-
-705.1
 3.3.2 Publikation und öffentliche Auflage
 Art. 42
 
@@ -833,7 +900,7 @@ Die Publikation hat im kantonalen Amtsblatt zu erfolgen.
 
 Für unbedeutende Arbeiten und Projektänderungen, die keine Interessen
 Dritter betreffen, kann von einer öffentlichen Auflage abgesehen werden.
-Der Gesuchsteller wird über den Verzicht auf die öffentliche Auflage schriftlich benachrichtigt.
+Der Gesuchsteller wird über den Verzicht auf die öffentliche Auflage benachrichtigt. *
 3
 
 Art. 43
@@ -856,8 +923,7 @@ Grundeigentümers sowie die Art des Bauvorhabens;
 die Nutzungszone und den Hinweis auf allenfalls geltende Sonderbauvorschriften für Detailnutzungs- oder Quartierpläne;
 allenfalls die Angabe darüber, dass das Bauvorhaben Ausnahmen im
 Sinne der geltenden Gesetzgebung benötigt;
-die Art und Weise der Einsichtnahme in die Baugesuchsakten, der
-Einsprachemöglichkeit mit Angabe der Einsprachefrist.
+die Art und Weise der Einsichtnahme in die Baugesuchsakten, der Einsprachemöglichkeit mit Angabe der Einsprachefrist.
 
 Art. 44
 
@@ -867,7 +933,7 @@ Das Baugesuch, die zugehörigen Pläne und die weiteren Unterlagen können von j
 der Kompetenz der KBK können auch bei der Gemeindeverwaltung eingesehen werden.
 1
 
-17
+18
 
 705.1
 3.3.3 Einsprache
@@ -901,12 +967,14 @@ Die Einsprachefrist beträgt 30 Tage und beginnt mit der Publikation im
 Amtsblatt.
 1
 
-Die Einsprachen sind schriftlich bei der in der Publikation als zuständig
-bezeichneten Behörde einzureichen. Sie sind insbesondere in Bezug auf
-die Einsprachebefugnis zu begründen.
+Die Einsprachen sind schriftlich bei der in der Publikation als zuständig bezeichneten Behörde einzureichen. Einsprachen gegen ein Bauvorhaben in
+Zuständigkeit einer Behörde, welche die Plattform benutzt, können schriftlich
+oder auf der Plattform eingereicht werden. Sie sind insbesondere in Bezug
+auf die Einsprachebefugnis zu begründen. *
 2
 
-Bei gemeinsamen Einsprachen ist ein Vertreter zu bezeichnen. Fehlt diese Bezeichnung, so gilt der Erstunterzeichnete als Vertreter.
+Bei gemeinsamen Einsprachen ist ein Vertreter zu bezeichnen. Fehlt diese
+Bezeichnung, so gilt der Erstunterzeichnete als Vertreter.
 3
 
 Art. 48
@@ -922,6 +990,9 @@ könnten.
 Zur Anmeldung einer Rechtsverwahrung ist innert der Einsprachefrist jedermann befugt, der zivilrechtlich rechts- und handlungsfähig ist.
 2
 
+19
+
+705.1
 Art. 49
 
 Einigungsverhandlung
@@ -931,9 +1002,6 @@ zuständige Baubewilligungsbehörde die Beteiligten zu einer Einigungsverhandlun
 tun.
 1
 
-18
-
-705.1
 Über das Verhandlungsergebnis und die unerledigten Einsprachen kann
 ein Protokoll geführt werden.
 2
@@ -949,11 +1017,13 @@ Der Bauentscheid umfasst die Beurteilung des Baugesuchs, der zugehörigen Ausnah
 Der Bauentscheid kann Bedingungen und Auflagen enthalten, deren Anmerkung im Grundbuch angeordnet werden kann.
 2
 
-Für Bauten und Anlagen, die eigens zum Zweck einer bestimmten Tätigkeit errichtet werden und deren Entfernung mit Beendigung dieser Tätigkeit
-gerechtfertigt ist, namentlich für besondere landwirtschaftliche, gewerbliche
-oder industrielle Bauten, kann die zuständige Behörde in der Baubewilligung verlangen, dass die Baute nach Beendigung der Tätigkeit wieder beseitigt werden muss. Zur Gewährleistung der Beseitigung der Baute kann
-die zuständige Behörde vor Erteilung der Bewilligung vom Gesuchsteller
-zudem verlangen, dass er die erforderlichen Sicherheiten in Form einer Garantie oder eines Grundpfandes erbringt.
+Für Bauten und Anlagen, die eigens zum Zweck einer bestimmten Tätigkeit
+errichtet werden und deren Entfernung mit Beendigung dieser Tätigkeit gerechtfertigt ist, namentlich für besondere landwirtschaftliche, gewerbliche
+oder industrielle Bauten, kann die zuständige Behörde in der Baubewilligung
+verlangen, dass die Baute nach Beendigung der Tätigkeit wieder beseitigt
+werden muss. Zur Gewährleistung der Beseitigung der Baute kann die zuständige Behörde vor Erteilung der Bewilligung vom Gesuchsteller zudem
+verlangen, dass er die erforderlichen Sicherheiten in Form einer Garantie
+oder eines Grundpfandes erbringt.
 3
 
 Gleichzeitig mit dem Bauentscheid sind den Beteiligten die weiteren erforderlichen Bewilligungen zu eröffnen, soweit dem keine Bestimmungen der
@@ -963,6 +1033,9 @@ besonderen Gesetzgebung entgegenstehen.
 Die Gemeinden fällen ihren Entscheid innert acht Wochen ab Ende der öffentlichen Auflage oder gegebenenfalls ab Erhalt der vollständigen Bauakten.
 5
 
+20
+
+705.1
 Art. 51
 
 Geltungsdauer
@@ -970,27 +1043,23 @@ Geltungsdauer
 Die Baubewilligung erlischt, wenn mit der Ausführung des Bauvorhabens
 nicht innerhalb von drei Jahren seit ihrem Rechtskrafteintritt begonnen wird.
 Der Bau gilt als begonnen, sobald bedeutende Arbeiten erfolgt sind, insbesondere wenn die Erdarbeiten abgeschlossen sind oder wenn ein für das
-Projekt erforderlicher bedeutender Aushub stattgefunden hat. Bei Gebäuden gilt die Ausführung des Bauvorhabens in jedem Fall als begonnen,
-wenn die Fundamentskonsolen oder die Bodenplatte erstellt sind.
+Projekt erforderlicher bedeutender Aushub stattgefunden hat. Bei Gebäuden
+gilt die Ausführung des Bauvorhabens in jedem Fall als begonnen, wenn die
+Fundamentskonsolen oder die Bodenplatte erstellt sind.
 1
 
-Die Frist beginnt nicht zu laufen oder wird gehemmt, wenn von der Baubewilligung aus rechtlichen Gründen kein Gebrauch gemacht werden kann
-und der Inhaber der Baubewilligung unverzüglich die notwendigen Schritte
-zur Beseitigung der Ausführungshindernisse unternimmt.
+Die Frist beginnt nicht zu laufen oder wird gehemmt, wenn von der Baubewilligung aus rechtlichen Gründen kein Gebrauch gemacht werden kann und
+der Inhaber der Baubewilligung unverzüglich die notwendigen Schritte zur
+Beseitigung der Ausführungshindernisse unternimmt.
 2
 
-19
-
-705.1
 Umfasst die gleiche Bewilligung mehrere Gebäude, ist die Frist gewahrt,
 wenn innerhalb von fünf Jahren seit Rechtskrafteintritt mit dem Bau eines
 Gebäudes begonnen wird.
 3
 
 Die zuständige Baubewilligungsbehörde kann die Geltungsdauer einer Bewilligung aus hinreichenden Gründen um höchstens drei Jahre verlängern.
-Die Verlängerung ist ausgeschlossen, wenn sich die zum Zeitpunkt des
-Bauentscheids massgebenden tatsächlichen oder rechtlichen Verhältnisse
-verändert haben.
+Die Verlängerung ist ausgeschlossen, wenn sich die zum Zeitpunkt des Bauentscheids massgebenden tatsächlichen oder rechtlichen Verhältnisse verändert haben.
 4
 
 3.3.5 Beschwerde
@@ -998,11 +1067,12 @@ Art. 52
 
 Beschwerde - Aufschiebende Wirkung
 
-Bauentscheide können innert 30 Tagen seit ihrer Eröffnung mit schriftlicher und begründeter Beschwerde beim Staatsrat angefochten werden.
+Bauentscheide können innert 30 Tagen seit ihrer Eröffnung mit schriftlicher
+und begründeter Beschwerde beim Staatsrat angefochten werden.
 1
 
-Die Beschwerde hat keine aufschiebende Wirkung. Diese kann jedoch
-von Amtes wegen oder auf Gesuch hin angeordnet werden.
+Die Beschwerde hat keine aufschiebende Wirkung. Diese kann jedoch von
+Amtes wegen oder auf Gesuch hin angeordnet werden.
 2
 
 Das Gesuch um Gewährung der aufschiebenden Wirkung ist innert einer
@@ -1015,13 +1085,15 @@ Der Inhaber einer Bewilligung für den vollständigen oder teilweisen Abbruch ei
 rechtskräftig ist.
 4
 
+21
+
+705.1
 Mit Ausnahme der Entscheide bezüglich der aufschiebenden Wirkung und
-allfälliger vorsorglicher Massnahmen obliegt die Baupolizei während des
-Beschwerdeverfahrens der erstinstanzlichen Behörde.
+allfälliger vorsorglicher Massnahmen obliegt die Baupolizei während des Beschwerdeverfahrens der erstinstanzlichen Behörde.
 5
 
 Wurde die aufschiebende Wirkung auf Antrag des Beschwerdeführers
-angeordnet, so kann von diesem die Leistung von Sicherheiten für Verfah renskosten und für allfällige Parteientschädigung verlangt werden. Werden
+angeordnet, so kann von diesem die Leistung von Sicherheiten für Verfahrenskosten und für allfällige Parteientschädigung verlangt werden. Werden
 die Sicherheiten nicht innert der von der zuständigen Behörde festgelegten
 Frist geleistet, so wird die verfügte aufschiebende Wirkung hinfällig.
 6
@@ -1033,9 +1105,6 @@ Schaden
 Der Beschwerdeführer hat den durch das Gesuch um aufschiebende Wirkung entstandenen Schaden zu ersetzen, wenn er arglistig oder grobfahrlässig gehandelt hat.
 1
 
-20
-
-705.1
 Die Schadenersatzklage ist nach Wahl des Klägers beim Zivilrichter, in
 dessen Kreis das vom Baugesuch betroffene Grundstück liegt, oder am
 Wohnsitz des Beschwerdeführers zu erheben.
@@ -1049,17 +1118,17 @@ Zuständigkeiten und Oberaufsicht
 
 Die Baupolizei ist Aufgabe der zuständigen Baubewilligungsbehörde.
 
-Der Staatsrat übt die Oberaufsicht über die Baupolizei aus. Für ihn handelt das zuständige Departement.
+Der Staatsrat übt die Oberaufsicht über die Baupolizei aus. Für ihn handelt
+das zuständige Departement.
 2
 
 Die Organe der Baupolizei treffen im Rahmen ihrer Zuständigkeit alle
-Massnahmen, die zur Durchführung des vorliegenden Gesetzes erforderlich sind.
+Massnahmen, die zur Durchführung des vorliegenden Gesetzes erforderlich
+sind.
 3
 
 Art. 55
 1
-
-Aufgaben
 
 Den Baupolizeibehörden obliegt insbesondere:
 
@@ -1067,11 +1136,17 @@ a)
 
 b)
 
-c)
-d)
+22
+
+Aufgaben
 
 die Wiederherstellung des rechtmässigen Zustands bei widerrechtlicher Bauausführung oder bei nachträglicher Missachtung von Bauvorschriften, Bedingungen und Auflagen;
 die Beseitigung von Störungen der öffentlichen Ordnung, die von unvollendeten, mangelhaft unterhaltenen oder anderweitig ordnungswidrigen Bauten und Anlagen ausgehen;
+
+705.1
+c)
+d)
+
 die Erteilung oder Verweigerung der Wohn- oder Nutzungsbewilligung;
 die Erstellung eines Protokolls über die begangenen Widerhandlungen.
 
@@ -1082,15 +1157,12 @@ a)
 b)
 c)
 
+3
+
 Anhörungen durchführen;
 Grundstücke betreten, Baustellen, Räume und andere Anlagen inspizieren;
 von den angesprochenen Personen alle Auskünfte, wie auch alle nötigen Dokumente über die sich in Ausführung befindlichen Arbeiten und
 die früheren Belege über das Objekt verlangen.
-
-21
-
-705.1
-3
 
 Der Inhaber einer Baubewilligung oder sein Vertreter ist verpflichtet:
 
@@ -1098,9 +1170,8 @@ a)
 
 b)
 
-während der Dauer der Bauarbeiten am Eingang der Baustelle auf
-seine Kosten eine Bescheinigung der Baubewilligung anzubringen,
-wenn die zuständige Behörde dies in der Baubewilligung verlangt;
+während der Dauer der Bauarbeiten am Eingang der Baustelle auf seine Kosten eine Bescheinigung der Baubewilligung anzubringen, wenn
+die zuständige Behörde dies in der Baubewilligung verlangt;
 der zuständigen Behörde den Baubeginn und die Beendigung der
 Bauarbeiten mitzuteilen. Vorbehalten bleibt die Verpflichtung der Anzeige an andere Behörden, insbesondere an das für den Zivilschutz
 zuständige Amt.
@@ -1108,10 +1179,7 @@ zuständige Amt.
 Die Gemeindearbeiter und das Staatspersonal, die für diesen Zweck vom
 Gemeinderat respektive vom Staatsrat eingesetzt wurden, sind verpflichtet,
 die KBK über alle Bauarbeiten an ausserhalb der Bauzonen befindlichen
-Objekten zu informieren, die ohne Baubewilligung, in Nichteinhaltung der
-erteilten Bewilligung oder in Verletzung anderer Vorschriften ausgeführt
-werden. Die Interventionskosten der Gemeinden werden dem Kanton in
-Rechnung gestellt.
+Objekten zu informieren, die ohne Baubewilligung, in Nichteinhaltung der erteilten Bewilligung oder in Verletzung anderer Vorschriften ausgeführt werden. Die Interventionskosten der Gemeinden werden dem Kanton in Rechnung gestellt.
 4
 
 Art. 56
@@ -1129,6 +1197,9 @@ Diese Verfügungen sind unverzüglich vollstreckbar und eine Beschwerde
 gegen sie hat keine aufschiebende Wirkung.
 2
 
+23
+
+705.1
 Art. 57
 
 Wiederherstellung des rechtmässigen Zustands und Legalisierung
@@ -1140,43 +1211,37 @@ dem Störer (Zustandsstörer und/oder Verhaltensstörer) eine angemessene
 Frist zur Abgabe einer Stellungnahme zu den ausgeführten Bauarbeiten.
 1
 
-22
-
-705.1
 Ist eine Legalisierung der Baute nicht von vornherein ausgeschlossen, so
-gewährt die Behörde zur Legalisierung der ausgeführten Arbeiten eine
-angemessene Frist zur Eingabe eines Baugesuchs. Wird innert der
-gewährten Frist kein Gesuch eingereicht, lässt die Behörde auf Kosten des
-Störers ein Baugesuchsdossier erarbeiten. Zur Sicherstellung der Forderungen und Zinsen der Erstellung des Dossier und des Verfahrens verfügt
-das durchführende Gemeinwesen über ein gesetzliches Pfandrecht, vorrangig vor allen anderen auf dem Grundstück lastenden Pfandrechten, das
-zur Gültigkeit keiner Eintragung in das Grundbuch bedarf.
+gewährt die Behörde zur Legalisierung der ausgeführten Arbeiten eine angemessene Frist zur Eingabe eines Baugesuchs. Wird innert der gewährten
+Frist kein Gesuch eingereicht, lässt die Behörde auf Kosten des Störers ein
+Baugesuchsdossier erarbeiten. Zur Sicherstellung der Forderungen und Zinsen der Erstellung des Dossier und des Verfahrens verfügt das durchführende Gemeinwesen über ein gesetzliches Pfandrecht, vorrangig vor allen
+anderen auf dem Grundstück lastenden Pfandrechten, das zur Gültigkeit keiner Eintragung in das Grundbuch bedarf.
 2
 
-Ist eine Legalisierung der Baute von vornherein offensichtlich ausgeschlossen, so erlässt die Behörde eine Verfügung zur Wiederherstellung
-des rechtmässigen Zustands. Diese Verfügung muss die genaue Bezeichnung der Massnahmen, die zur Herbeiführung des rechtmässigen Zustands
-zu treffen sind, die Frist, innert welcher die verfügten Massnahmen auszuführen sind, die Androhung der Ersatzvornahme von Amtes wegen im Unterlassungsfall sowie die Rechtsmittelbelehrung enthalten.
+Ist eine Legalisierung der Baute von vornherein offensichtlich ausgeschlossen, so erlässt die Behörde eine Verfügung zur Wiederherstellung des rechtmässigen Zustands. Diese Verfügung muss die genaue Bezeichnung der
+Massnahmen, die zur Herbeiführung des rechtmässigen Zustands zu treffen
+sind, die Frist, innert welcher die verfügten Massnahmen auszuführen sind,
+die Androhung der Ersatzvornahme von Amtes wegen im Unterlassungsfall
+sowie die Rechtsmittelbelehrung enthalten.
 3
 
-Nach Ablauf von zehn Jahren, seitdem die Rechtswidrigkeit erkennbar
-war, kann die Wiederherstellung des rechtmässigen Zustands nur verlangt
-werden, wenn zwingende öffentliche Interessen es erfordern. Die absolute
-Verjährung beträgt 20 Jahre nach Beendigung der Bauarbeiten.
+Nach Ablauf von zehn Jahren, seitdem die Rechtswidrigkeit erkennbar war,
+kann die Wiederherstellung des rechtmässigen Zustands nur verlangt werden, wenn zwingende öffentliche Interessen es erfordern. Die absolute Verjährung beträgt 20 Jahre nach Beendigung der Bauarbeiten.
 4
 
 Art. 58
 
 Störung der öffentlichen Ordnung
 
-Die Landschaft, die Umwelt, das Ortsbild, die Sicherheit und die Gesundheit von Personen sowie erhebliche Sachwerte dürfen nicht durch unvollendete, mangelhaft unterhaltene, beschädigte oder vorschriftswidrig betriebene Bauten und Anlagen beeinträchtigt werden.
+Die Landschaft, die Umwelt, das Ortsbild, die Sicherheit und die Gesundheit von Personen sowie erhebliche Sachwerte dürfen nicht durch unvollendete, mangelhaft unterhaltene, beschädigte oder vorschriftswidrig betriebene
+Bauten und Anlagen beeinträchtigt werden.
 1
 
-Wer die öffentliche Ordnung in der genannten Weise stört, ist von der
-Baupolizeibehörde zur Behebung der Störung innert angemessener Frist
-aufzufordern. Ist der Störer unbekannt, so ist die Aufforderung an den
-Eigentümer des Grundstücks zu richten, von dem die Störung ausgeht.
+Wer die öffentliche Ordnung in der genannten Weise stört, ist von der Baupolizeibehörde zur Behebung der Störung innert angemessener Frist aufzufordern. Ist der Störer unbekannt, so ist die Aufforderung an den Eigentümer
+des Grundstücks zu richten, von dem die Störung ausgeht.
 2
 
-23
+24
 
 705.1
 Art. 59
@@ -1185,22 +1250,21 @@ Beseitigung nicht mehr genutzter oder nicht mehr betriebener
 Bauten und Anlagen
 
 Wenn eine Baute und Anlage nicht mehr genutzt oder betrieben wird und
-aus Gründen des Landschaftsschutzes, der Raumentwicklung, des Umweltschutzes, der Gesundheit oder der Sicherheit ein überwiegendes öffentliches Interesse an ihrer Beseitigung besteht, kann die Baupolizeibehörde vom Eigentümer, Baurechtsnehmer oder jeder anderen Person, welche
-die Herrschaft über die Baute oder Anlage hat oder hatte, verlangen, dass
-sie zur Deckung der Kosten für die Beseitigung der Baute oder Anlage und
-die vollständige Wiederherstellung des ursprünglichen Zustands sowie zur
-Deckung der Kosten einer allfälligen Ersatzvornahme eine Sicherheitsleistung in angemessener Form (Personalsicherheiten, Realsicherheiten,
-andere Sicherheiten) erbringt.
+aus Gründen des Landschaftsschutzes, der Raumentwicklung, des Umweltschutzes, der Gesundheit oder der Sicherheit ein überwiegendes öffentliches Interesse an ihrer Beseitigung besteht, kann die Baupolizeibehörde
+vom Eigentümer, Baurechtsnehmer oder jeder anderen Person, welche die
+Herrschaft über die Baute oder Anlage hat oder hatte, verlangen, dass sie
+zur Deckung der Kosten für die Beseitigung der Baute oder Anlage und die
+vollständige Wiederherstellung des ursprünglichen Zustands sowie zur Deckung der Kosten einer allfälligen Ersatzvornahme eine Sicherheitsleistung
+in angemessener Form (Personalsicherheiten, Realsicherheiten, andere Sicherheiten) erbringt.
 1
 
-Bevor die Behörde die Sicherheitsleistung anordnet, setzt sie eine angemessene Frist für die Stellungnahme zu Art, Umfang und Modalitäten der
-Sicherheit. Die Höhe der Sicherheit wird unter Berücksichtigung von Art,
-Aufwand und Besonderheiten der auszuführenden Arbeiten festgelegt. Die
-Behörde und der Empfänger der Anordnung können sich auf die Bedingungen der Sicherheit einigen, so dass diese nicht verfügt werden muss.
+Bevor die Behörde die Sicherheitsleistung anordnet, setzt sie eine angemessene Frist für die Stellungnahme zu Art, Umfang und Modalitäten der Sicherheit. Die Höhe der Sicherheit wird unter Berücksichtigung von Art, Aufwand und Besonderheiten der auszuführenden Arbeiten festgelegt. Die Behörde und der Empfänger der Anordnung können sich auf die Bedingungen
+der Sicherheit einigen, so dass diese nicht verfügt werden muss.
 2
 
-Sind die Voraussetzungen von Absatz 1 erfüllt, setzt die Baupolizeibehörde eine angemessene Frist für die Beseitigung der Baute und Anlage und
-die Wiederherstellung des ursprünglichen Zustands, unter Androhung der
+Sind die Voraussetzungen von Absatz 1 erfüllt, setzt die Baupolizeibehörde
+eine angemessene Frist für die Beseitigung der Baute und Anlage und die
+Wiederherstellung des ursprünglichen Zustands, unter Androhung der
 Ersatzvornahme.
 3
 
@@ -1213,28 +1277,26 @@ ist.
 Die Veräusserung oder die Teilung einer Liegenschaft, für die von einer
 Behörde eine Massnahme gemäss vorliegendem Artikel angeordnet wurde,
 ist von dieser Behörde zu bewilligen. Die zuständige Behörde lässt im
-Grundbuch die Anmerkung eintragen, dass die Liegenschaft mit einer
-Massnahme gemäss vorliegendem Artikel belastet ist.
+Grundbuch die Anmerkung eintragen, dass die Liegenschaft mit einer Massnahme gemäss vorliegendem Artikel belastet ist.
 5
 
 Art. 60
 
 Ersatzvornahme
 
-Verfügungen nach den Artikeln des vorliegenden Titels, die sofort vollstreckbar oder rechtskräftig sind, setzt die zuständige Behörde zwangsweise durch, wenn der Pflichtige trotz Androhung der Ersatzvornahme der Verfügung nicht nachkommt.
+Verfügungen nach den Artikeln des vorliegenden Titels, die sofort vollstreckbar oder rechtskräftig sind, setzt die zuständige Behörde zwangsweise
+durch, wenn der Pflichtige trotz Androhung der Ersatzvornahme der Verfügung nicht nachkommt.
 1
 
-24
+25
 
 705.1
 Besteht unmittelbare und ernste Gefahr für Personen oder erhebliche
 Sachwerte, so handelt die zuständige Behörde ohne weiteres Verfahren.
 2
 
-Die Kosten der Ersatzvornahme sind vom Pflichtigen zu tragen. Das
-durchführende Gemeinwesen verfügt für Forderungen und Zinsen über ein
-gesetzliches Pfandrecht, vorrangig vor allen anderen auf dem Grundstück
-lastenden Pfandrechten, das zur Gültigkeit keiner Eintragung in das Grundbuch bedarf.
+Die Kosten der Ersatzvornahme sind vom Pflichtigen zu tragen. Das durchführende Gemeinwesen verfügt für Forderungen und Zinsen über ein gesetzliches Pfandrecht, vorrangig vor allen anderen auf dem Grundstück lastenden Pfandrechten, das zur Gültigkeit keiner Eintragung in das Grundbuch
+bedarf.
 3
 
 Vernachlässigt eine Baupolizeibehörde ihre Pflichten, verfügt an ihrer Stelle der Staatsrat die erforderlichen Massnahmen. Die Gemeinde haftet gegenüber dem Staat für die Kosten dieser Intervention.
@@ -1262,17 +1324,16 @@ Baubeginn und die Beendigung der Bauarbeiten nicht anzeigt, die Bedingungen und 
 eine Baubewilligung aufgrund ungenauer Angaben beantragt, ohne
 Wohn- oder Nutzungsbewilligung eine Baute oder Anlage bewohnt,
 vermietet oder benutzt, baupolizeilichen Anordnungen nicht nachkommt, die ihm gegenüber ergangen sind;
-wer einer ihm vom vorliegenden Gesetz auferlegten Verpflichtung
-nicht nachkommt;
+wer einer ihm vom vorliegenden Gesetz auferlegten Verpflichtung nicht
+nachkommt;
 wer in irgendeiner anderen Weise gegen die Bestimmungen des vorliegenden Gesetzes oder dessen Ausführungsbestimmungen verstösst.
 
 In leichten Fällen kann die Busse reduziert werden.
-In schweren Fällen, insbesondere bei Ausführung von Bauten und Anlagen trotz rechtskräftigem Bauabschlag, bei Verletzung der Vorschriften aus
-Habgier oder im Wiederholungsfall, kann die Busse bis auf 200'000 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss den
-Bestimmungen des Schweizerischen Strafgesetzbuches einzuziehen.
+In schweren Fällen, insbesondere bei Ausführung von Bauten und Anlagen
+trotz rechtskräftigem Bauabschlag, bei Verletzung der Vorschriften aus Habgier oder im Wiederholungsfall, kann die Busse bis auf 200'000 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss den Bestimmungen des Schweizerischen Strafgesetzbuches einzuziehen.
 2
 
-25
+26
 
 705.1
 Eine Busse von mindestens 10'000 Franken wird gegenüber demjenigen
@@ -1300,21 +1361,20 @@ Art. 63
 Verschiedene Bestimmungen
 
 Bussen bis zu 5'000 Franken sind nach der Schwere der Widerhandlung
-und des Verschuldens zu bemessen. Andere Strafzumessungsgründe
-muss die zuständige Behörde nicht berücksichtigen.
+und des Verschuldens zu bemessen. Andere Strafzumessungsgründe muss
+die zuständige Behörde nicht berücksichtigen.
 1
 
 Wird eine Widerhandlung bei der Geschäftsführung einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher
-oder dienstlicher Verrichtungen für einen Dritten begangen, so kann die Behörde diese zur Bezahlung der Busse verurteilen und deren widerrechtlichen Gewinn einziehen.
+oder dienstlicher Verrichtungen für einen Dritten begangen, so kann die Behörde diese zur Bezahlung der Busse verurteilen und deren widerrechtlichen
+Gewinn einziehen.
 2
 
-Staat und Gemeinden können im Strafverfahren Parteirechte ausüben.
-Sie sind befugt, auch hinsichtlich des Strafmasses Berufung einzulegen.
+Staat und Gemeinden können im Strafverfahren Parteirechte ausüben. Sie
+sind befugt, auch hinsichtlich des Strafmasses Berufung einzulegen.
 3
 
-Falls das vorliegende Gesetz keine besonderen Bestimmungen enthält,
-gelangen die eidgenössischen und kantonalen Strafgesetzgebungen zur
-Anwendung.
+Falls das vorliegende Gesetz keine besonderen Bestimmungen enthält, gelangen die eidgenössischen und kantonalen Strafgesetzgebungen zur Anwendung.
 4
 
 6 Kosten und Parteientschädigungen
@@ -1327,7 +1387,7 @@ ihre Tätigkeiten im Baubewilligungsverfahren gesonderte Kosten. Diese
 Kosten beinhalten die Gebühren und die Auslagen.
 1
 
-26
+27
 
 705.1
 Die von der KBK und vom Kantonalen Bausekretariat erhobenen Kosten
@@ -1379,10 +1439,11 @@ Die BauV regelt insbesondere:
 a)
 b)
 
+28
+
 die Anwendung der baurechtlichen Vorschriften in besonderen Fällen;
 das Baubewilligungsverfahren, insbesondere das Baugesuch, die beizubringenden Unterlagen, die vorläufige Prüfung, die Eröffnung der
 Entscheide;
-27
 
 705.1
 c)
@@ -1414,9 +1475,7 @@ b)
 die Ausnützungsziffer nach altem Recht wird mit Inkrafttreten des vorliegenden Gesetzes durch die GFZ ersetzt. Eine Tabelle im Anhang
 zur BauV gibt für die bisherigen Werte der Ausnützungsziffer die entsprechenden GFZ-Werte an. Die Einführung der neuen Bauziffer soll
 keinesfalls zu einer Verringerung des Baupotenzials führen;
-bis die kantonalen Bestimmungen im BZR eingefügt worden sind,
-werden die Gesamthöhe und die Fassadenhöhe nach altem Recht
-berechnet.
+bis die kantonalen Bestimmungen im BZR eingefügt worden sind, werden die Gesamthöhe und die Fassadenhöhe nach altem Recht berechnet.
 
 Die BZR sind innert sieben Jahren ab Inkrafttreten des vorliegenden Gesetzes anzupassen.
 2
@@ -1430,7 +1489,20 @@ Personen, welche die Mindestqualifikationen für die Erarbeitung von Plänen nic
 vorliegenden Gesetzes, um die erforderlichen Kompetenzen oder Anerkennungen zu erwerben.
 4
 
-28
+29
+
+705.1
+T2 Übergangsbestimmung der Änderung vom 11. Februar
+2021 *
+Art. T2-1 *
+Der Zeitplan für die Initialisierung der Plattform wird vom Staatsrat festgelegt. Der Staatsrat stellt ebenfalls für jede Gemeinde und das KBS einzeln
+fest, dass die Plattform funktionstüchtig ist.
+1
+
+In den 6 Monaten nach der Feststellung der Funktionstüchtigkeit der Plattform in einer Gemeinde oder beim KBS durch den Staatsrat werden in Papierform eingereichte Dossier von der zuständigen Behörde kostenlos digitalisiert und auf der Plattform eingegeben.
+2
+
+30
 
 705.1
 
@@ -1447,19 +1519,118 @@ Erlass
 Änderung
 Erstfassung
 
+15.12.2016
+
+01.01.2022
+
+Art. 2a
+
+eingefügt
+
+15.12.2016
+
+01.01.2022
+
+Art. 39 Abs. 1
+
+15.12.2016
+
+01.01.2022
+
+Art. 39 Abs. 1
+
+15.12.2016
+
+01.01.2022
+
+Art. 39 Abs. 4
+
+geändert
+
+15.12.2016
+
+01.01.2022
+
+Art. 39 Abs. 5
+
+eingefügt
+
+15.12.2016
+
+01.01.2022
+
+Art. 39a
+
+eingefügt
+
+15.12.2016
+
+01.01.2022
+
+Art. 42 Abs. 3
+
+geändert
+
+15.12.2016
+
+01.01.2022
+
+Art. 47 Abs. 2
+
+geändert
+
+15.12.2016
+
+01.01.2022
+
+Titel T2
+
+eingefügt
+
+15.12.2016
+
+01.01.2022
+
+Art. T2-1
+
+eingefügt
+
+geändert
+bis
+
+eingefügt
+
 Quelle Publikation
 BO/Abl. 1/2017,
 31/2017
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
 
-29
+31
 
 705.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-30
 
 Beschluss
 15.12.2016
@@ -1470,6 +1641,109 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Art. 2a
+
+15.12.2016
+
+01.01.2022
+
+eingefügt
+
+15.12.2016
+
+01.01.2022
+
+geändert
+
+15.12.2016
+
+01.01.2022
+
+eingefügt
+
+Art. 39 Abs. 4
+
+15.12.2016
+
+01.01.2022
+
+geändert
+
+Art. 39 Abs. 5
+
+15.12.2016
+
+01.01.2022
+
+eingefügt
+
+Art. 39a
+
+15.12.2016
+
+01.01.2022
+
+eingefügt
+
+Art. 42 Abs. 3
+
+15.12.2016
+
+01.01.2022
+
+geändert
+
+Art. 47 Abs. 2
+
+15.12.2016
+
+01.01.2022
+
+geändert
+
+Titel T2
+
+15.12.2016
+
+01.01.2022
+
+eingefügt
+
+Art. T2-1
+
+15.12.2016
+
+01.01.2022
+
+eingefügt
+
+Art. 39 Abs. 1
+Art. 39 Abs. 1
+
+32
+
+bis
+
 Quelle Publikation
 BO/Abl. 1/2017,
 31/2017
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184

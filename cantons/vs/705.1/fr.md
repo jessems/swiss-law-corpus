@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/95104/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -14,26 +14,25 @@ format: "pdf"
 Loi
 sur les constructions
 (LC)
-du 15.12.2016 (état 01.01.2018)
+du 15.12.2016 (état 01.01.2022)
 
 Le Grand Conseil du canton du Valais
 vu les articles 6, 31 alinéa 1 et 42 alinéa 1 de la Constitution cantonale;
-vu l'article 2 alinéa 1 de la loi d'adhésion à l'Accord intercantonal sur l'har monisation de la terminologie dans le domaine de la construction du 15 décembre 2016;
+vu l'article 2 alinéa 1 de la loi d'adhésion à l'Accord intercantonal sur l'harmonisation de la terminologie dans le domaine de la construction du 15 décembre 2016;
 sur la proposition du Conseil d’Etat,
-ordonne: 1)
+ordonne:1)
 
 1 Dispositions générales
 Art. 1
 
 But et champ d'application
 
-La présente loi fixe de manière uniforme la réalisation, la transformation,
-la démolition, la reconstruction ainsi que l'entretien des constructions et installations et veille notamment à ce que ces dernières respectent les exigences relatives à la santé publique, à la sécurité publique, à la protection
-de l'environnement et garantissent la qualité du milieu bâti et de son environnement.
+La présente loi fixe de manière uniforme la réalisation, la transformation, la
+démolition, la reconstruction ainsi que l'entretien des constructions et installations et veille notamment à ce que ces dernières respectent les exigences
+relatives à la santé publique, à la sécurité publique, à la protection de l'environnement et garantissent la qualité du milieu bâti et de son environnement.
 1
 
-Elle observe les buts et les principes de droit fédéral et cantonal sur
-l'aménagement du territoire dans le respect de la propriété privée.
+Elle observe les buts et les principes de droit fédéral et cantonal sur l'aménagement du territoire dans le respect de la propriété privée.
 2
 
 Art. 2
@@ -48,10 +47,9 @@ a)
 
 les zones d'habitation;
 
-1)
-
 Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
 * Tableaux des modifications à la fin du document
+1)
 
 1
 
@@ -100,9 +98,39 @@ est propriétaire du terrain ou est impliquée dans le projet par l'intermédiai
 d'un autre droit réel.
 3
 
+Art. 2a *
+
+Plateforme informatique
+
+Le canton met à disposition une plateforme informatique (ci-après: plateforme) permettant le dépôt et la gestion des dossiers de construction.
+1
+
+La CCC et les communes utilisent la plateforme pour la gestion des dossiers de construction. Les communes peuvent renoncer à imposer l’utilisation de celle-ci pour les dossiers relevant de leur compétence.
+2
+
+Les accès aux dossiers sont déterminés par l’autorité compétente au sens
+de l’article 2 LC.
+3
+
 2
 
 705.1
+La validation des documents déposés sur la plateforme remplace la signature individuelle. La plateforme assure l’intégrité et l’horodatage de chaque
+document et certifie l’identité de la personne l’ayant déposé ou validé.
+4
+
+Le Conseil d’Etat édicte un règlement d’accès et d’utilisation de la plateforme.
+5
+
+Les systèmes utilisés par les communes, les unités administratives ou les
+tiers permettant le dépôt de documents sur la plateforme doivent être
+conformes aux exigences techniques et sécuritaires fixées par le règlement.
+6
+
+Les dispositions en matière de protection des données sont expressément
+réservées.
+7
+
 2 Règles de construction
 2.1 Généralités
 Art. 3
@@ -138,8 +166,11 @@ peuvent introduire des notions qui ne sont pas comprises dans l'AIHC.
 
 Les règles de droit public ressortant de lois spéciales sont réservées.
 
-A défaut de prescriptions prévues dans la législation cantonale et la réglementation communale, l'autorité compétente peut s'inspirer des règles
-fixées dans des normes techniques d'organismes spécialisés.
+3
+
+705.1
+A défaut de prescriptions prévues dans la législation cantonale et la réglementation communale, l'autorité compétente peut s'inspirer des règles fixées
+dans des normes techniques d'organismes spécialisés.
 3
 
 L'application des dispositions de droit civil, en particulier la loi cantonale
@@ -152,13 +183,10 @@ Droits acquis
 
 Les constructions et installations existantes réalisées conformément au
 droit antérieur mais devenues contraires aux plans ou aux prescriptions en
-vigueur peuvent être entretenues, transformées, agrandies, reconstruites
-ou changées d'affectation.
+vigueur peuvent être entretenues, transformées, agrandies, reconstruites ou
+changées d'affectation.
 1
 
-3
-
-705.1
 La protection du patrimoine bâti et les autres intérêts privés et publics
 doivent être dûment pris en compte dans le cadre d'une pesée des intérêts.
 2
@@ -180,8 +208,9 @@ Art. 6
 
 Dérogations
 
-Des dérogations aux prescriptions relatives à l'affectation de la zone à bâtir ainsi qu'aux autres dispositions en matière de construction peuvent être
-octroyées par l'autorité compétente lorsque des circonstances exceptionnelles ou des motifs importants le justifient et qu'aucun intérêt public ou privé prépondérant d'un voisin ne s'en trouve lésé.
+Des dérogations aux prescriptions relatives à l'affectation de la zone à bâtir
+ainsi qu'aux autres dispositions en matière de construction peuvent être octroyées par l'autorité compétente lorsque des circonstances exceptionnelles
+ou des motifs importants le justifient et qu'aucun intérêt public ou privé prépondérant d'un voisin ne s'en trouve lésé.
 1
 
 Des dérogations peuvent être octroyées à titre précaire pour de petites
@@ -191,16 +220,20 @@ dans la mesure où aucun intérêt public ni aucun intérêt privé prépondéra
 d'un voisin ne s'en trouve lésé.
 2
 
+4
+
+705.1
 Les autorités compétentes peuvent, dans le respect des droits des tiers et
 de la protection du paysage et des sites, accorder des dérogations aux
-règles fixées dans la présente loi, dans ses règlements d'application et
-dans les RCCZ, pour des projets de construction ayant un caractère tradi tionnel ou expérimental tant sur le plan de l'architecture que sur celui de la
-technique de construction.
+règles fixées dans la présente loi, dans ses règlements d'application et dans
+les RCCZ, pour des projets de construction ayant un caractère traditionnel
+ou expérimental tant sur le plan de l'architecture que sur celui de la technique de construction.
 3
 
-Les autorisations dérogatoires peuvent être accordées pour une durée
-déterminée ou sous réserve d'une révocation en tout temps. Dans ce cas,
-à l'échéance du délai et en cas de révocation, la construction ou l'installation autorisée doit être enlevée par son propriétaire dans un délai convenable; celui-ci ne peut prétendre à aucune indemnité.
+Les autorisations dérogatoires peuvent être accordées pour une durée déterminée ou sous réserve d'une révocation en tout temps. Dans ce cas, à
+l'échéance du délai et en cas de révocation, la construction ou l'installation
+autorisée doit être enlevée par son propriétaire dans un délai convenable;
+celui-ci ne peut prétendre à aucune indemnité.
 4
 
 Les dérogations peuvent être assorties de conditions et de charges. Les
@@ -209,23 +242,18 @@ conditions suivantes peuvent notamment être imposées:
 
 a)
 
-4
-
-aucune indemnité n'est versée en cas d'expropriation pour les dépenses occasionnées par des travaux entrepris en vue d'augmenter
-la valeur du bien-fonds et qui ont été autorisés par le biais d'une dérogation;
-
-705.1
 b)
 
 c)
 
-les constructions et installations autorisées en vue d'une utilisation
-déterminée ne peuvent faire l'objet d'un changement d'affectation, de
-la constitution d'une propriété par étages ou d'une division de parcelles;
+aucune indemnité n'est versée en cas d'expropriation pour les dépenses occasionnées par des travaux entrepris en vue d'augmenter la
+valeur du bien-fonds et qui ont été autorisés par le biais d'une dérogation;
+les constructions et installations autorisées en vue d'une utilisation déterminée ne peuvent faire l'objet d'un changement d'affectation, de la
+constitution d'une propriété par étages ou d'une division de parcelles;
 une sûreté doit être fournie pour garantir l'exécution des obligations
 découlant de l'autorisation de construire.
 
-Les délais, l'exclusion d'une indemnité (revers d'enlèvement ou de plusvalue), l'interdiction de changer l'affectation, de distraire une parcelle, de diviser un immeuble ainsi que l'obligation de fournir une sûreté doivent être
+Les délais, l'exclusion d'une indemnité (revers d'enlèvement ou de plus-value), l'interdiction de changer l'affectation, de distraire une parcelle, de diviser un immeuble ainsi que l'obligation de fournir une sûreté doivent être
 mentionnés au registre foncier avant le début des travaux.
 6
 
@@ -245,6 +273,9 @@ et la limite de parcelle. La distance entre bâtiments est la distance entre les
 projections des pieds de façade de deux bâtiments.
 1
 
+5
+
+705.1
 Les saillies ne sont pas considérées dans le calcul des distances. Sont réservées les règles spécifiques sur les saillies ressortant de la législation sur
 les routes.
 2
@@ -258,25 +289,22 @@ routes et la réglementation communale.
 4
 
 Si les communes fixent une distance minimale en fonction de la hauteur
-des façades, cette dernière notion correspond à celle de l'AIHC. Les com munes peuvent fixer des règles concernant la prise en compte de lucarnes
+des façades, cette dernière notion correspond à celle de l'AIHC. Les communes peuvent fixer des règles concernant la prise en compte de lucarnes
 et autres constructions analogues dans le calcul de la hauteur des façades.
 5
 
-5
-
-705.1
 Art. 8
 
 Détermination des distances
 
-Les communes fixent en principe une distance à la limite et entre bâtiments pour chaque type de zones de leur plan d'affectation. De même,
-elles déterminent en principe une distance réduite pour les annexes et les
-petites constructions.
+Les communes fixent en principe une distance à la limite et entre bâtiments
+pour chaque type de zones de leur plan d'affectation. De même, elles déterminent en principe une distance réduite pour les annexes et les petites
+constructions.
 1
 
 Les communes peuvent renoncer à fixer une distance à la limite et entre
-bâtiments pour chaque type de zones de leur plan d'affectation, dans la
-mesure où d'autres prescriptions sont prévues afin d'assurer un aménagement local cohérent.
+bâtiments pour chaque type de zones de leur plan d'affectation, dans la mesure où d'autres prescriptions sont prévues afin d'assurer un aménagement
+local cohérent.
 2
 
 Les communes peuvent, par le biais d'un plan d'affectation spécial, permettre de déroger aux distances à la limite et entre bâtiments prévues dans
@@ -287,23 +315,22 @@ La renonciation à fixer des distances pour un type de zones ainsi que les
 dérogations accordées sur la base d'un plan d'affectation spécial ne s'appliquent pas par rapport aux parcelles voisines à ces périmètres.
 4
 
-La distance à la limite peut être modifiée par la constitution d'une servitude sur le fonds voisin, pour autant que la distance entre bâtiments soit
-respectée. Cette servitude doit être inscrite au registre foncier également
-en faveur de la commune.
+La distance à la limite peut être modifiée par la constitution d'une servitude
+sur le fonds voisin, pour autant que la distance entre bâtiments soit respectée. Cette servitude doit être inscrite au registre foncier également en faveur
+de la commune.
 5
 
 Art. 9
 
 Alignements
 
-L'alignement correspond à une limite d'implantation des constructions,
-dictée notamment par des motifs d'urbanisme ou réservant l'espace à des
-installations existantes ou projetées.
+L'alignement correspond à une limite d'implantation des constructions, dictée notamment par des motifs d'urbanisme ou réservant l'espace à des installations existantes ou projetées.
 1
 
-Des alignements sont fixés en particulier le long des voies de communication, des conduites, des objets naturels et culturels. Les procédures et la
-détermination des alignements sont régies par la législation spéciale et la
-réglementation communale.
+6
+
+705.1
+Des alignements sont fixés en particulier le long des voies de communication, des conduites, des objets naturels et culturels. Les procédures et la détermination des alignements sont régies par la législation spéciale et la réglementation communale.
 2
 
 Les alignements architecturaux déterminent l'emplacement et le gabarit
@@ -311,19 +338,17 @@ des constructions ou fixent l'alignement d'une rangée de façades. Les aligneme
 peuvent être déterminés dans le cadre d'une procédure de planification.
 3
 
-Les alignements priment les dispositions générales relatives aux distances.
 4
 
-6
+Les alignements priment les dispositions générales relatives aux distances.
 
-705.1
 Art. 10
 
 Réserves des législations spéciales
 
-Les distances et autres espaces libres définis dans d'autres législations,
-en particulier en matière de protection incendie, de forêts ou de protection
-des eaux, sont réservés.
+Les distances et autres espaces libres définis dans d'autres législations, en
+particulier en matière de protection incendie, de forêts ou de protection des
+eaux, sont réservés.
 1
 
 2.2.2 Hauteur
@@ -331,9 +356,8 @@ Art. 11
 
 Hauteur totale
 
-La hauteur totale correspond à la plus grande hauteur entre le point le
-plus haut de la charpente du toit et le terrain de référence mesurée à
-l'aplomb.
+La hauteur totale correspond à la plus grande hauteur entre le point le plus
+haut de la charpente du toit et le terrain de référence mesurée à l'aplomb.
 1
 
 Le terrain de référence équivaut au terrain naturel. S'il ne peut être déterminé en raison d'excavations et de remblais antérieurs, la référence est le
@@ -351,18 +375,19 @@ Art. 12
 
 Hauteur d'excavation
 
-La hauteur d'excavation correspond à la différence de hauteur entre le
-terrain naturel et le point le plus bas du terrain aménagé, en prolongation
-de la hauteur totale. L'ordonnance sur les constructions (ci-après: OC) peut
-prévoir, pour des cas spécifiques, que la hauteur d'excavation ne se mesure pas en prolongation de la hauteur totale.
+La hauteur d'excavation correspond à la différence de hauteur entre le terrain naturel et le point le plus bas du terrain aménagé, en prolongation de la
+hauteur totale. L'ordonnance sur les constructions (ci-après: OC) peut prévoir, pour des cas spécifiques, que la hauteur d'excavation ne se mesure
+pas en prolongation de la hauteur totale.
 1
 
+7
+
+705.1
 Art. 13
 
 Hauteur totale avec excavation
 
-La hauteur totale avec excavation correspond à la somme de la hauteur
-totale et de la hauteur d'excavation.
+La hauteur totale avec excavation correspond à la somme de la hauteur totale et de la hauteur d'excavation.
 1
 
 Art. 14
@@ -374,15 +399,13 @@ point le plus haut de la charpente du toit du corps de bâtiment échelonné le
 plus élevé et le point le plus bas du terrain aménagé.
 1
 
-7
-
-705.1
 Art. 15
 
 Détermination de la hauteur
 
 Les communes fixent une hauteur totale et une hauteur d'excavation pour
-chaque type de zones à bâtir. Elles peuvent en outre fixer une hauteur totale avec excavation et une hauteur cumulée avec excavation.
+chaque type de zones à bâtir. Elles peuvent en outre fixer une hauteur totale
+avec excavation et une hauteur cumulée avec excavation.
 1
 
 2.2.3 Etages
@@ -394,8 +417,8 @@ Les étages correspondent au nombre de niveaux d'un bâtiment à l'exception du 
 compté indépendamment pour chaque corps de bâtiment.
 1
 
-Les communes peuvent fixer un nombre minimal ou maximal d'étages
-pour chaque type de zones.
+Les communes peuvent fixer un nombre minimal ou maximal d'étages pour
+chaque type de zones.
 2
 
 2.2.4 Indices
@@ -403,20 +426,20 @@ Art. 17
 
 Surface de terrain déterminante
 
-La surface de terrain déterminante (STd) servant de base au calcul des
-indices correspond aux terrains ou parties de terrains compris dans la zone
-à bâtir correspondante.
+La surface de terrain déterminante (STd) servant de base au calcul des indices correspond aux terrains ou parties de terrains compris dans la zone à
+bâtir correspondante.
 1
 
 La surface des accès et routes privées sur le terrain déterminant est prise
 en compte.
 2
 
-La surface des accès au bâtiment est prise en compte. Ne sont pas
-comptées les surfaces relatives au réseau routier (principal, collecteur et de
-desserte).
+La surface des accès au bâtiment est prise en compte. Ne sont pas comptées les surfaces relatives au réseau routier (principal, collecteur et de desserte).
 3
 
+8
+
+705.1
 Art. 18
 
 Indices
@@ -427,17 +450,14 @@ somme des surfaces de plancher (SP) et la surface de terrain déterminante
 principales et secondaires, de dégagement, de constructions et d'installations. Ne sont pas prises en compte les surfaces dont le vide d'étage est inférieur à 1.80 mètre.
 1
 
-8
-
-705.1
 L'indice d'occupation du sol (IOS) correspond au rapport entre la surface
 déterminante d'une construction (SdC) et la surface de terrain déterminante
-(STd). Par surface déterminante d'une construction, on entend la surface
-située à l'intérieur de la projection du pied de façade.
+(STd). Par surface déterminante d'une construction, on entend la surface située à l'intérieur de la projection du pied de façade.
 2
 
-L'indice de masse (IM) correspond au rapport entre le volume bâti au-dessus du terrain de référence (VBr) et la surface de terrain déterminante
-(STd). Le volume bâti correspond au volume déterminé par les limites extérieures d'un corps de bâtiment au-dessus du terrain de référence.
+L'indice de masse (IM) correspond au rapport entre le volume bâti au-dessus du terrain de référence (VBr) et la surface de terrain déterminante (STd).
+Le volume bâti correspond au volume déterminé par les limites extérieures
+d'un corps de bâtiment au-dessus du terrain de référence.
 3
 
 L'indice de surface verte (Sver) correspond au rapport entre la surface
@@ -450,8 +470,8 @@ Art. 19
 
 Détermination
 
-Les communes peuvent introduire un ou plusieurs indices et fixer le type
-et la valeur de l'indice maximal pour chacune de leurs zones à bâtir.
+Les communes peuvent introduire un ou plusieurs indices et fixer le type et
+la valeur de l'indice maximal pour chacune de leurs zones à bâtir.
 1
 
 En cas de renonciation partielle ou totale à fixer un ou plusieurs indices,
@@ -460,8 +480,8 @@ local cohérent.
 2
 
 Les communes peuvent fixer un indice minimal pour chacune de leurs
-zones à bâtir pour les nouvelles constructions, ceci en considération des
-objectifs à atteindre en matière de densification. Sont réservées les dispositions spéciales en matière d'aménagement du territoire fixant d'autres limites à la mesure d'utilisation du sol.
+zones à bâtir pour les nouvelles constructions, ceci en considération des objectifs à atteindre en matière de densification. Sont réservées les dispositions spéciales en matière d'aménagement du territoire fixant d'autres limites
+à la mesure d'utilisation du sol.
 3
 
 Art. 20
@@ -472,27 +492,26 @@ Les propriétaires fonciers concernés peuvent convenir, en constituant une
 servitude, de transférer sur une autre parcelle à bâtir l'indice non utilisé.
 1
 
-Le transfert n'est possible que sur des fonds situés dans la même zone à
-bâtir et pour autant que le transfert n'entraîne pas une dénaturation ou un
-aménagement contraire à la zone en cause. Le transfert au-delà d'une
-route de desserte servant en principe d'équipement routier de détail est
-possible.
-2
-
-La servitude doit être inscrite au registre foncier également en faveur de
-la commune avant le début des travaux.
-3
-
 9
 
 705.1
+Le transfert n'est possible que sur des fonds situés dans la même zone à
+bâtir et pour autant que le transfert n'entraîne pas une dénaturation ou un
+aménagement contraire à la zone en cause. Le transfert au-delà d'une route
+de desserte servant en principe d'équipement routier de détail est possible.
+2
+
+La servitude doit être inscrite au registre foncier également en faveur de la
+commune avant le début des travaux.
+3
+
 Art. 21
 
 Majoration
 
-L'OC fixe les cas où les indices peuvent être majorés, en particulier en
-cas de planification spéciale, de bâtiments qui consomment particulièrement peu d'énergie, de rez-de-chaussée commerciaux ou de bâtiments de
-l'hôtellerie.
+L'OC fixe les cas où les indices peuvent être majorés, en particulier en cas
+de planification spéciale, de bâtiments qui consomment particulièrement peu
+d'énergie, de rez-de-chaussée commerciaux ou de bâtiments de l'hôtellerie.
 1
 
 La réglementation communale ou d'autres législations cantonales spéciales ne peuvent fixer des règles en matière de majoration d'indices ou de
@@ -519,19 +538,20 @@ l'hygiène;
 moyennant la constitution par les propriétaires d'une servitude réciproque de contiguïté inscrite au registre foncier également en faveur
 de la commune.
 
-Si, après constitution de la servitude de contiguïté, un des propriétaires
-renonce à construire en contiguïté, il doit respecter le double de la distance
-légale à la limite.
+Si, après constitution de la servitude de contiguïté, un des propriétaires renonce à construire en contiguïté, il doit respecter le double de la distance légale à la limite.
 2
 
+10
+
+705.1
 2.2.6 Contrôle du respect des règles de construction et registre
 Art. 23
 
 Contrôle
 
-Lorsque les distances entre bâtiments, les distances aux limites et les indices ainsi que les autres facteurs dépendant de la surface de la parcelle
-ont été calculés, la surface ayant servi de base aux calculs ne peut plus
-être réutilisée en vue de constructions ultérieures.
+Lorsque les distances entre bâtiments, les distances aux limites et les indices ainsi que les autres facteurs dépendant de la surface de la parcelle ont
+été calculés, la surface ayant servi de base aux calculs ne peut plus être
+réutilisée en vue de constructions ultérieures.
 1
 
 Les communes, en examinant leur registre, ainsi que le géomètre breveté
@@ -539,9 +559,6 @@ inscrit au registre fédéral qui est appelé à établir notamment un verbal de
 modification de limite ou de division d'une parcelle, s'assurent que les prescriptions matérielles soient respectées.
 2
 
-10
-
-705.1
 Art. 24
 
 Registre et liste
@@ -557,7 +574,9 @@ Art. 25
 
 Intégration et aspect général
 
-Les constructions et installations doivent respecter l'environnement naturel et bâti dans lequel elles s'inscrivent notamment du point de vue du volume, de l'emplacement, de la forme, des matériaux et de leur couleur.
+Les constructions et installations doivent respecter l'environnement naturel
+et bâti dans lequel elles s'inscrivent notamment du point de vue du volume,
+de l'emplacement, de la forme, des matériaux et de leur couleur.
 1
 
 Les constructions, installations et aménagements extérieurs doivent être
@@ -572,8 +591,12 @@ Les matériaux et les teintes des façades et toitures doivent assurer une
 unité et une harmonie dans l'aspect général et dans l'intégration au site.
 1
 
-L'autorité compétente peut exiger, en tant que condition dans l'autorisation de construire, que des échantillons lui soient remis pour validation au
-plus tard lors de l'annonce du début des travaux.
+11
+
+705.1
+L'autorité compétente peut exiger, en tant que condition dans l'autorisation
+de construire, que des échantillons lui soient remis pour validation au plus
+tard lors de l'annonce du début des travaux.
 2
 
 Art. 27
@@ -585,13 +608,9 @@ projet doit être adapté à la topographie du terrain. Le terrain aménagé doi
 être en harmonie avec les parcelles voisines.
 1
 
-Les communes peuvent fixer, pour chaque type de zones à bâtir, des hauteurs maximales de remblai et déblai par rapport au terrain naturel afin
-d'assurer une intégration suffisante dans le site existant.
+Les communes peuvent fixer, pour chaque type de zones à bâtir, des hauteurs maximales de remblai et déblai par rapport au terrain naturel afin d'assurer une intégration suffisante dans le site existant.
 2
 
-11
-
-705.1
 Un mur de soutènement ou tout autre ouvrage similaire prévu sur la limite
 parcellaire ou à l'intérieur d'une parcelle, ainsi que la pente du terrain aménagé doivent être réalisés en tenant compte des caractéristiques du terrain
 naturel, en particulier sa configuration et sa nature.
@@ -606,29 +625,31 @@ Art. 28
 
 Sécurité et hygiène
 
-Les constructions et installations doivent respecter les règles reconnues
-de l'architecture. Elles doivent être conformes aux exigences en matière de
-protection incendie, de santé et du commerce.
+Les constructions et installations doivent respecter les règles reconnues de
+l'architecture. Elles doivent être conformes aux exigences en matière de protection incendie, de santé et du commerce.
 1
 
-Les constructions et installations ne doivent pas porter atteinte à la sécurité et à la santé des personnes ou à la propriété de tiers.
+Les constructions et installations ne doivent pas porter atteinte à la sécurité
+et à la santé des personnes ou à la propriété de tiers.
 2
 
 Les maîtres de l'ouvrage et leurs mandataires sont responsables du respect des prescriptions et des règles en matière de construction.
 3
 
 Les logements d'ouvriers, les réfectoires, les installations de chantier et
-toutes les activités liées à la construction sont soumis aux exigences en
-matière d'hygiène et de prévention des accidents.
+toutes les activités liées à la construction sont soumis aux exigences en matière d'hygiène et de prévention des accidents.
 4
 
+12
+
+705.1
 Art. 29
 
 Terrain de jeux et espaces extérieurs
 
-Le RCCZ peut prévoir que lors de la construction d'ensembles de logements, le maître de l'ouvrage peut être contraint par l'autorité compétente
-de créer des terrains de jeux suffisants pour les enfants; leur affectation
-peut être garantie par la constitution d'une servitude en faveur de la commune.
+Le RCCZ peut prévoir que lors de la construction d'ensembles de logements, le maître de l'ouvrage peut être contraint par l'autorité compétente de
+créer des terrains de jeux suffisants pour les enfants; leur affectation peut
+être garantie par la constitution d'une servitude en faveur de la commune.
 1
 
 Les espaces extérieurs doivent être aménagés en fonction des exigences
@@ -644,13 +665,9 @@ dimensionnement, implantation, places communes, exceptions et contribution de re
 réglementation communale.
 1
 
-12
-
-705.1
-Les communes peuvent prévoir dans leur RCCZ l'obligation de réaliser
-des places de parc pour tout type de véhicules, notamment pour les motos
-et les vélos. Elles peuvent également exiger que les places de parc soient
-souterraines pour certains types de constructions ou installations.
+Les communes peuvent prévoir dans leur RCCZ l'obligation de réaliser des
+places de parc pour tout type de véhicules, notamment pour les motos et les
+vélos. Elles peuvent également exiger que les places de parc soient souterraines pour certains types de constructions ou installations.
 2
 
 Art. 31
@@ -662,14 +679,16 @@ des effets qui seraient en contradiction avec le RCCZ.
 1
 
 Dans les secteurs jouxtant les zones d'habitation, il faut tenir compte de
-ces dernières. Des conditions et charges nécessaires peuvent être imposées ou la modification du projet exigée dans le cadre de la procédure
-d'autorisation de construire.
+ces dernières. Des conditions et charges nécessaires peuvent être imposées ou la modification du projet exigée dans le cadre de la procédure d'autorisation de construire.
 2
 
 Les dispositions de la législation sur la protection de l'environnement sont
 réservées.
 3
 
+13
+
+705.1
 Art. 32
 
 Normes de construction en matière d'énergie
@@ -683,23 +702,22 @@ a)
 b)
 
 un dépassement de 20 centimètres au plus pour l'ajout d'une isolation
-thermique ou la pose d'une installation solaire n'est pas pris en
-compte lors du calcul notamment de la hauteur du bâtiment, de la distance entre les bâtiments, à la limite, aux eaux publiques, à la route
-ou à la place de parc, ni dans le cadre de l'alignement des constructions;
+thermique ou la pose d'une installation solaire n'est pas pris en compte
+lors du calcul notamment de la hauteur du bâtiment, de la distance
+entre les bâtiments, à la limite, aux eaux publiques, à la route ou à la
+place de parc, ni dans le cadre de l'alignement des constructions;
 un ajout d'isolation sur les façades, y compris le parement extérieur,
 n'est pas considéré dans le calcul de l'indice.
 
-Les principes fixés à l'alinéa 1 priment les dispositions cantonales ou communales relatives aux distances, aux hauteurs, aux alignements et au calcul des indices. Sont notamment réservées les exigences à respecter en
-matière de police du feu (matériaux de construction) et en vertu de la législation spéciale en matière de protection du patrimoine.
+Les principes fixés à l'alinéa 1 priment les dispositions cantonales ou communales relatives aux distances, aux hauteurs, aux alignements et au calcul
+des indices. Sont notamment réservées les exigences à respecter en matière de police du feu (matériaux de construction) et en vertu de la législation
+spéciale en matière de protection du patrimoine.
 2
 
 Pour une nouvelle construction, un dépassement d'au maximum 20 centimètres de la hauteur totale du bâtiment fixée par le RCCZ est admis, pour
 autant que l'exigence d'isolation du toit prévue dans l'OC soit respectée.
 3
 
-13
-
-705.1
 Art. 33
 
 Réserves en faveur des législations spéciales
@@ -709,16 +727,19 @@ prescriptions techniques concernant la prévention des dangers naturels ou
 l'accessibilité des personnes handicapées sont réservées.
 1
 
+14
+
+705.1
 3 Autorisation de construire
 3.1 Dispositions générales
 Art. 34
 
 Assujettissement à une autorisation de construire
 
-Sont assujetties à une autorisation de construire la création, la transformation, l'agrandissement, la rénovation, le changement d'affectation ainsi
-que la démolition de tout aménagement durable créé par l'homme et ayant
-une incidence du point de vue de l'aménagement du territoire, de la protection de l'environnement ou de la police des constructions. L'assujettissement à autorisation de construire des installations solaires est régi par l'OC,
-sous réserve du droit fédéral.
+Sont assujetties à une autorisation de construire la création, la transformation, l'agrandissement, la rénovation, le changement d'affectation ainsi que
+la démolition de tout aménagement durable créé par l'homme et ayant une
+incidence du point de vue de l'aménagement du territoire, de la protection de
+l'environnement ou de la police des constructions. L'assujettissement à autorisation de construire des installations solaires est régi par l'OC, sous réserve du droit fédéral.
 1
 
 Art. 35
@@ -726,10 +747,10 @@ Art. 35
 Dispense d'autorisation de construire selon la présente loi
 
 Les constructions et installations totalement ou partiellement soustraites à
-la souveraineté cantonale par la législation fédérale ne sont pas subordon nées à une autorisation de construire selon la présente loi. Sont en particulier soustraites à la souveraineté cantonale les constructions et installations
-concernant la défense nationale, les chemins de fer, les routes nationales,
-la navigation, la navigation aérienne, les conduites pour la fourniture de
-gaz, les installations atomiques ainsi que les téléphériques et funiculaires.
+la souveraineté cantonale par la législation fédérale ne sont pas subordonnées à une autorisation de construire selon la présente loi. Sont en particulier soustraites à la souveraineté cantonale les constructions et installations
+concernant la défense nationale, les chemins de fer, les routes nationales, la
+navigation, la navigation aérienne, les conduites pour la fourniture de gaz,
+les installations atomiques ainsi que les téléphériques et funiculaires.
 1
 
 Ne sont pas soumises à autorisation de construire selon la présente loi les
@@ -739,9 +760,6 @@ les projets d'améliorations structurelles, les cours d'eau, les skilifts, les p
 dangers naturels.
 2
 
-14
-
-705.1
 Art. 36
 
 Règles procédurales applicables
@@ -751,6 +769,9 @@ applicable dans la mesure où la législation sur les constructions ne contient
 pas de dispositions spéciales.
 1
 
+15
+
+705.1
 3.2 Demande de renseignements et demande de décision préalable
 Art. 37
 
@@ -760,50 +781,86 @@ Sur la base d'un dossier sommaire, une demande de renseignements sur
 les possibilités de construire sur un fonds déterminé peut être déposée auprès de l'autorité compétente.
 1
 
-Elle n'équivaut pas à une demande d'autorisation de construire. Les renseignements fournis ne lient pas l'autorité compétente et ne peuvent faire
-l'objet d'un recours.
+Elle n'équivaut pas à une demande d'autorisation de construire. Les renseignements fournis ne lient pas l'autorité compétente et ne peuvent faire l'objet d'un recours.
 2
 
 Art. 38
 
 Demande de décision préalable
 
-Une demande de décision préalable sur les questions importantes relatives à la construction et à l'affectation, accompagnée de tous les documents nécessaires à l'évaluation, peut être déposée auprès de l'autorité
-compétente en matière de construction.
+Une demande de décision préalable sur les questions importantes relatives
+à la construction et à l'affectation, accompagnée de tous les documents nécessaires à l'évaluation, peut être déposée auprès de l'autorité compétente
+en matière de construction.
 1
 
 La procédure applicable est identique à celle applicable à une demande
 d'autorisation de construire.
 2
 
-La décision préalable a force obligatoire pour les tiers et les autorités
-compétentes en matière de construction pour les aspects traités, pour autant qu'elle soit toujours en force et que les circonstances n'aient pas changé. Elle ne déploie ses effets que dans le cadre d'une procédure postérieure d'autorisation de construire.
+La décision préalable a force obligatoire pour les tiers et les autorités compétentes en matière de construction pour les aspects traités, pour autant
+qu'elle soit toujours en force et que les circonstances n'aient pas changé.
+Elle ne déploie ses effets que dans le cadre d'une procédure postérieure
+d'autorisation de construire.
 3
 
 La durée de validité de la décision préalable est identique à celle de l'autorisation de construire.
 4
 
-15
-
-705.1
 3.3 Procédure d'autorisation de construire
 3.3.1 Demande d'autorisation de construire
 Art. 39
 
 Demande
 
-Le requérant engage la procédure par le dépôt d'une demande d'autorisation de construire auprès de l'autorité compétente. Cette demande est également valable pour les autres autorisations que nécessite le projet.
+Le requérant engage la procédure par le dépôt d’une demande d’autorisation de construire sur la plateforme. Les dossiers déposés sous forme papier
+sont digitalisés par l’autorité compétente. *
 1
 
+Les demandes relevant de la compétence du conseil municipal d’une
+commune ayant renoncé à l’utilisation de la plateforme sont déposées sous
+forme papier auprès de celle-ci. *
+1bis
+
+16
+
+705.1
 La demande doit contenir toutes les indications et tous les documents nécessaires à son examen ainsi qu'à l'examen des autres demandes d'autorisations nécessaires.
 2
 
 Lorsque le projet nécessite des dérogations, la demande motivée de dérogation doit être annexée à la demande d'autorisation de construire.
 3
 
-La demande est signée par le requérant, le propriétaire et l'auteur des
-plans. En présence de plusieurs propriétaires, les règles de consentement
-sont régies par le droit civil.
+La demande est signée ou validée par le requérant, le propriétaire et l'auteur des plans. En présence de plusieurs propriétaires, les règles de
+consentement sont notamment régies par le droit civil. *
+4
+
+La demande est également valable pour les autres autorisations que nécessite le projet. *
+5
+
+Art. 39a * Consultation des organes cantonaux par les communes
+Après avoir examiné la conformité du projet aux dispositions du droit des
+constructions dont l’application lui incombe, la commune peut transmettre le
+dossier au SeCC afin que ce dernier consulte les organes cantonaux
+concernés. La transmission du dossier est faite par le biais de la plateforme.
+1
+
+Les demandes d'autorisation de construire qui, en raison de prescriptions
+légales, nécessitent obligatoirement la consultation d'un service cantonal
+spécialisé, doivent être transmises au SeCC par le biais de la plateforme. Le
+SeCC consulte ensuite uniquement les organes cantonaux devant obligatoirement être consultés. La commune est libre de solliciter d'autres préavis
+des services cantonaux.
+2
+
+Les préavis motivés des organes cantonaux qui répondent à l’application
+impérative d’une législation spéciale doivent préciser les dispositions légales
+sur lesquelles ils se fondent.
+3
+
+En cas de consultation, le SeCC communique au conseil municipal, dans
+les 30 jours dès réception des dossiers complets, le résultat des prises de
+position des organes cantonaux. Si pour des raisons impératives ce délai
+doit être prolongé, les parties doivent être informées de cet ajournement et
+de ses motifs.
 4
 
 Art. 40
@@ -816,16 +873,19 @@ plans de construction doivent être établis par:
 
 a)
 
+un titulaire d'un master ou d'un bachelor dans le domaine de la
+construction, en particulier d'une école polytechnique fédérale, d'une
+haute école spécialisée, ou d'une école jugée équivalente;
+17
+
+705.1
 b)
 c)
 d)
 2
 
-un titulaire d'un master ou d'un bachelor dans le domaine de la
-construction, en particulier d'une école polytechnique fédérale, d'une
-haute école spécialisée, ou d'une école jugée équivalente;
-un titulaire d'un diplôme d'une école supérieure technique (ES) dans
-le domaine de la construction;
+un titulaire d'un diplôme d'une école supérieure technique (ES) dans le
+domaine de la construction;
 un titulaire d'une maîtrise fédérale ou d'un brevet fédéral exerçant son
 activité dans le domaine de la construction;
 une personne inscrite au registre professionnel REG A, B ou C.
@@ -836,14 +896,10 @@ Art. 41
 
 Suspension du traitement de la demande
 
-Le traitement de la demande d'autorisation peut être suspendu si, bien
-que le projet apparaisse conforme à la législation, il se révèle contraire à un
-projet de modification de plan d'affectation ou du RCCZ.
+Le traitement de la demande d'autorisation peut être suspendu si, bien que
+le projet apparaisse conforme à la législation, il se révèle contraire à un projet de modification de plan d'affectation ou du RCCZ.
 1
 
-16
-
-705.1
 Pour admettre la suspension, le conseil municipal doit au moins avoir pris
 la décision définitive de procéder à une telle modification.
 2
@@ -866,44 +922,46 @@ plus tard dans les 30 jours dès réception du dossier complet.
 
 La publication a lieu par insertion dans le Bulletin officiel.
 
-Pour les travaux et les modifications de projets de peu d'importance qui
-ne touchent pas aux intérêts des tiers, il peut être fait abstraction de l'enquête publique. Le requérant est avisé par écrit de la renonciation à l'enquête publique.
+Pour les travaux et les modifications de projets de peu d'importance qui ne
+touchent pas aux intérêts des tiers, il peut être fait abstraction de l'enquête
+publique. Le requérant est avisé de la renonciation à l'enquête publique. *
 3
 
 Art. 43
 1
-
-Contenu de la publication
 
 La publication doit contenir:
 
 a)
 b)
 
-c)
+18
 
-d)
-e)
+Contenu de la publication
 
 le nom du requérant et de l'auteur des plans;
 la désignation exacte de la parcelle (numéro, plan et nom local), les
 coordonnées de la carte topographique, le nom du propriétaire et la
 nature du projet;
-l'affectation de la zone et l'éventuelle indication des dispositions spéciales relatives à la construction pour les plans d'aménagement détaillés ou les plans de quartier;
-l'éventuelle indication que le projet nécessite des dérogations par rapport à la législation en vigueur;
-l'indication des modalités de consultation du dossier et de la possibilité de faire opposition avec mention du délai d'opposition.
-
-17
 
 705.1
+c)
+
+d)
+e)
+
+l'affectation de la zone et l'éventuelle indication des dispositions spéciales relatives à la construction pour les plans d'aménagement détaillés ou les plans de quartier;
+l'éventuelle indication que le projet nécessite des dérogations par rapport à la législation en vigueur;
+l'indication des modalités de consultation du dossier et de la possibilité
+de faire opposition avec mention du délai d'opposition.
+
 Art. 44
 
 Dépôt
 
 La demande d'autorisation, les plans et les pièces annexes peuvent être
 consultés auprès de l'autorité compétente par toute personne intéressée,
-dans le délai d'opposition. Les dossiers de compétence de la CCC sont
-également consultables auprès de l'administration communale.
+dans le délai d'opposition. Les dossiers de compétence de la CCC sont également consultables auprès de l'administration communale.
 1
 
 3.3.3 Opposition
@@ -936,9 +994,14 @@ Le délai d'opposition est de 30 jours à partir de la date de la publication
 dans le Bulletin officiel.
 1
 
-Les oppositions doivent être formulées par écrit auprès de l'autorité com pétente mentionnée dans la publication officielle. Elles doivent être motivées en particulier quant à la qualité pour faire opposition.
+Les oppositions doivent être formulées par écrit auprès de l’autorité compétente mentionnée dans la publication officielle. Pour les projets relevant
+de la compétence d’une autorité utilisant la plateforme, les oppositions
+peuvent être formulées par écrit ou déposées sur la plateforme. Les oppositions doivent être motivées en particulier quant à la qualité pour faire opposition. *
 2
 
+19
+
+705.1
 Un représentant est désigné pour les oppositions collectives; à défaut, le
 premier des signataires est considéré comme représentant.
 3
@@ -951,20 +1014,16 @@ La réserve de droit a pour but d'orienter le requérant et l'autorité sur l'ex
 d'indemnité.
 1
 
-Quiconque a la jouissance et l'exercice des droits civils peut invoquer la
-réserve de ses droits, dans le délai d'opposition.
+Quiconque a la jouissance et l'exercice des droits civils peut invoquer la réserve de ses droits, dans le délai d'opposition.
 2
 
-18
-
-705.1
 Art. 49
 
 Séance de conciliation
 
 En cas d'opposition, l'autorité compétente peut inviter les parties à une
-séance de conciliation. Elle peut également le faire en cas d'allégation
-d'une réserve de droit.
+séance de conciliation. Elle peut également le faire en cas d'allégation d'une
+réserve de droit.
 1
 
 Le résultat des pourparlers et l'indication des oppositions non liquidées
@@ -986,40 +1045,39 @@ mention au registre foncier peut être ordonnée.
 
 Pour des constructions et installations liées à une activité spécifique et
 dont la suppression est justifiée à la fin d'une telle activité, notamment pour
-des constructions agricoles ou des constructions artisanales ou industrielles particulières, l'autorité compétente peut exiger, dans l'autorisation de
+des constructions agricoles ou des constructions artisanales ou industrielles
+particulières, l'autorité compétente peut exiger, dans l'autorisation de
 construire, la suppression des constructions au terme de l'activité; afin de
-garantir la suppression des constructions, l'autorité compétente peut, préalablement à la délivrance de l'autorisation, exiger du requérant de fournir
-les assurances nécessaires, sous forme de garantie ou de gages immobiliers.
+garantir la suppression des constructions, l'autorité compétente peut, préalablement à la délivrance de l'autorisation, exiger du requérant de fournir les
+assurances nécessaires, sous forme de garantie ou de gages immobiliers.
 3
 
 Les autres autorisations nécessaires doivent être notifiées aux intéressés
-en même temps que la décision relative à l'autorisation de construire dans
-la mesure où aucune disposition de la législation spéciale ne s'y oppose.
+en même temps que la décision relative à l'autorisation de construire dans la
+mesure où aucune disposition de la législation spéciale ne s'y oppose.
 4
 
-Les communes rendent leur décision dans un délai de huit semaines dès
-la fin de la mise à l'enquête ou, le cas échéant, à partir du moment où
-celles-ci disposent d'un dossier complet.
-5
-
-19
+20
 
 705.1
+Les communes rendent leur décision dans un délai de huit semaines dès la
+fin de la mise à l'enquête ou, le cas échéant, à partir du moment où celles-ci
+disposent d'un dossier complet.
+5
+
 Art. 51
 
 Durée de validité
 
-L'autorisation de construire devient caduque si l'exécution du projet n'a
-pas commencé dans les trois ans dès son entrée en force. L'exécution est
-considérée comme commencée lorsque des travaux importants ont été
-réalisés, en particulier l'ensemble du terrassement ou une fouille importante
-nécessaire au projet. Dans tous les cas, l'exécution du projet est réputée
-commencée lorsque les semelles ou le radier de fondation sont exécutés.
+L'autorisation de construire devient caduque si l'exécution du projet n'a pas
+commencé dans les trois ans dès son entrée en force. L'exécution est considérée comme commencée lorsque des travaux importants ont été réalisés,
+en particulier l'ensemble du terrassement ou une fouille importante nécessaire au projet. Dans tous les cas, l'exécution du projet est réputée commencée lorsque les semelles ou le radier de fondation sont exécutés.
 1
 
-Le délai ne commence pas à courir ou il est suspendu lorsque l'autorisation de construire ne peut être mise en œuvre pour des motifs juridiques et
-que le bénéficiaire entreprend avec diligence les démarches nécessaires à
-la suppression de l'empêchement.
+Le délai ne commence pas à courir ou il est suspendu lorsque l'autorisation
+de construire ne peut être mise en œuvre pour des motifs juridiques et que
+le bénéficiaire entreprend avec diligence les démarches nécessaires à la
+suppression de l'empêchement.
 2
 
 Lorsqu'il s'agit d'un ensemble de constructions autorisées sous la forme
@@ -1027,10 +1085,10 @@ d'une seule autorisation de construire, le délai est respecté si l'exécution 
 l'une des constructions a débuté dans les cinq ans dès l'entrée en force.
 3
 
-L'autorité compétente peut, pour de justes motifs, prolonger de trois ans
-au plus la durée de validité d'une autorisation de construire. La prolongation
-est exclue lorsque la situation de fait ou de droit déterminante au moment
-de l'octroi de l'autorisation de construire a changé.
+L'autorité compétente peut, pour de justes motifs, prolonger de trois ans au
+plus la durée de validité d'une autorisation de construire. La prolongation est
+exclue lorsque la situation de fait ou de droit déterminante au moment de
+l'octroi de l'autorisation de construire a changé.
 4
 
 3.3.5 Recours
@@ -1042,8 +1100,7 @@ Les décisions peuvent faire l'objet d'un recours motivé au Conseil d'Etat
 dans les 30 jours dès leur notification.
 1
 
-Le recours n'a pas d'effet suspensif; celui-ci peut toutefois être octroyé
-d'office ou sur requête.
+Le recours n'a pas d'effet suspensif; celui-ci peut toutefois être octroyé d'office ou sur requête.
 2
 
 La demande d'octroi de l'effet suspensif doit être déposée dans le délai de
@@ -1055,19 +1112,19 @@ Le bénéficiaire d'une autorisation de démolition totale ou partielle d'une
 construction ne peut en faire usage avant qu'elle ne soit entrée en force.
 4
 
+21
+
+705.1
 Durant les procédures de recours, la police des constructions incombe à
 l'autorité de première instance, hormis le prononcé relatif à l'effet suspensif
 et à d'éventuelles mesures provisionnelles.
 5
 
-20
-
-705.1
 Lorsque l'effet suspensif est ordonné sur requête du recourant, celui-ci
 peut être astreint à fournir des sûretés pour les frais de procédure et pour
-une éventuelle indemnité de partie. Si les sûretés ne sont pas fournies
-dans le délai fixé par l'autorité compétente, la décision ordonnant l'effet
-suspensif devient caduque.
+une éventuelle indemnité de partie. Si les sûretés ne sont pas fournies dans
+le délai fixé par l'autorité compétente, la décision ordonnant l'effet suspensif
+devient caduque.
 6
 
 Art. 53
@@ -1078,7 +1135,9 @@ En cas de recours abusif ou téméraire, le recourant est tenu de réparer le
 préjudice causé par la demande de l'effet suspensif.
 1
 
-L'action en dommages-intérêts est intentée au choix du demandeur devant le juge civil dans le ressort duquel est situé l'immeuble objet de la demande ou au domicile du recourant.
+L'action en dommages-intérêts est intentée au choix du demandeur devant
+le juge civil dans le ressort duquel est situé l'immeuble objet de la demande
+ou au domicile du recourant.
 2
 
 4 Police des constructions
@@ -1110,19 +1169,21 @@ a)
 
 b)
 
-c)
-d)
+22
 
 de faire rétablir l'état conforme au droit lorsque les travaux de
 construction sont illicites ou que des dispositions en matière de
 construction ou les conditions et charges n'ont pas été respectées;
 de veiller à la suppression des troubles causés à l'ordre public et provenant de constructions et installations inachevées, mal entretenues
 ou contraires aux prescriptions;
-de délivrer ou de refuser le permis d'habiter ou d'utiliser;
-de dresser le procès-verbal des infractions commises.
-21
 
 705.1
+c)
+d)
+
+de délivrer ou de refuser le permis d'habiter ou d'utiliser;
+de dresser le procès-verbal des infractions commises.
+
 Pour l'établissement des faits, les organes de police des constructions
 peuvent notamment:
 2
@@ -1149,9 +1210,8 @@ b)
 d'afficher à ses frais l'attestation de l'autorisation à l'entrée du chantier
 pendant la durée des travaux, pour autant que l'autorité compétente
 l'exige dans l'autorisation de construire;
-d'informer l'autorité compétente du début et de la fin des travaux.
-Sont réservés les devoirs d'annonces à d'autres entités, en particulier
-à l'office compétent en matière de protection civile.
+d'informer l'autorité compétente du début et de la fin des travaux. Sont
+réservés les devoirs d'annonces à d'autres entités, en particulier à l'office compétent en matière de protection civile.
 
 Pour tous les objets sis hors de la zone à bâtir, les agents communaux et
 les employés de l'Etat du Valais désignés à cet effet par le conseil municipal, respectivement par le Conseil d'Etat, sont tenus d'informer la CCC de
@@ -1166,14 +1226,14 @@ Arrêt des travaux et interdiction d'utiliser
 
 Lorsqu'un projet est exécuté sans autorisation de construire ou contrairement à l'autorisation délivrée, ou que lors de l'exécution d'un projet autorisé
 des dispositions sont violées, l'autorité compétente ordonne l'arrêt total ou
-partiel des travaux et le fait observer; lorsque les circonstances l'exigent,
-elle peut ordonner l'interdiction d'utiliser les bâtiments et installations illicites.
+partiel des travaux et le fait observer; lorsque les circonstances l'exigent, elle
+peut ordonner l'interdiction d'utiliser les bâtiments et installations illicites.
 1
 
 Ces décisions sont immédiatement exécutoires et un recours n'a pas d'effet suspensif.
 2
 
-22
+23
 
 705.1
 Art. 57
@@ -1188,33 +1248,37 @@ sur les travaux exécutés.
 
 Si une régularisation n'est pas d'emblée exclue, l'autorité impartit un délai
 convenable pour déposer une demande d'autorisation de construire en vue
-de la régularisation des travaux effectués. A défaut de dépôt d'une demande dans le délai fixé, l'autorité fait élaborer un dossier de demande
-d'autorisation de construire, les frais y relatifs étant à la charge du pertur bateur. La collectivité publique dispose d'une hypothèque légale directe, primant sur tous les autres droits de gage existant sur l'immeuble et valable
-sans inscription au registre foncier, pour garantir la créance et les intérêts
-concernant les frais d'établissement du dossier et de la procédure y relative.
+de la régularisation des travaux effectués. A défaut de dépôt d'une demande
+dans le délai fixé, l'autorité fait élaborer un dossier de demande d'autorisation de construire, les frais y relatifs étant à la charge du perturbateur. La
+collectivité publique dispose d'une hypothèque légale directe, primant sur
+tous les autres droits de gage existant sur l'immeuble et valable sans inscription au registre foncier, pour garantir la créance et les intérêts concernant les frais d'établissement du dossier et de la procédure y relative.
 2
 
-Si une régularisation est manifestement exclue d'emblée, l'autorité compétente rend une décision de remise en état des lieux conforme au droit.
-Cette décision doit indiquer la mesure exacte à prendre pour rétablir une situation conforme au droit, le délai d'exécution, la menace d'exécution d'of fice en cas de non-respect de la mesure ordonnée et les voies de recours.
+Si une régularisation est manifestement exclue d'emblée, l'autorité compétente rend une décision de remise en état des lieux conforme au droit. Cette
+décision doit indiquer la mesure exacte à prendre pour rétablir une situation
+conforme au droit, le délai d'exécution, la menace d'exécution d'office en cas
+de non-respect de la mesure ordonnée et les voies de recours.
 3
 
-Dix ans après le jour où l'état de fait contraire au droit était reconnaissable, la remise en état des lieux ne peut être exigée que si elle est commandée par des intérêts publics impératifs. La prescription absolue est de
-20 ans dès l'achèvement des travaux.
+Dix ans après le jour où l'état de fait contraire au droit était reconnaissable,
+la remise en état des lieux ne peut être exigée que si elle est commandée
+par des intérêts publics impératifs. La prescription absolue est de 20 ans dès
+l'achèvement des travaux.
 4
 
 Art. 58
 
 Atteinte à l'ordre public
 
-Il est interdit de porter atteinte au paysage, à l'environnement, aux sites
-bâtis, à la sécurité, à la santé des personnes, aux biens de valeur par des
-constructions non terminées, mal entretenues, endommagées ou exploitées en violation des prescriptions en vigueur.
+Il est interdit de porter atteinte au paysage, à l'environnement, aux sites bâtis, à la sécurité, à la santé des personnes, aux biens de valeur par des
+constructions non terminées, mal entretenues, endommagées ou exploitées
+en violation des prescriptions en vigueur.
 1
 
-Quiconque porte une telle atteinte à l'ordre public fait l'objet d'une sommation de l'autorité de police des constructions l'obligeant à remédier à l'atteinte dans un délai convenable. Si le perturbateur est inconnu, la somma tion est adressée au propriétaire du bien-fonds duquel émane l'atteinte.
+Quiconque porte une telle atteinte à l'ordre public fait l'objet d'une sommation de l'autorité de police des constructions l'obligeant à remédier à l'atteinte dans un délai convenable. Si le perturbateur est inconnu, la sommation est adressée au propriétaire du bien-fonds duquel émane l'atteinte.
 2
 
-23
+24
 
 705.1
 Art. 59
@@ -1223,21 +1287,23 @@ Suppression de constructions et installations plus utilisées ou
 plus exploitées
 
 En présence de constructions et installations qui ne sont plus utilisées ou
-plus exploitées et dont la suppression se justifie par un intérêt public prépondérant tel que la protection du paysage, l'aménagement du territoire ou
-les atteintes potentielles à l'environnement, la santé ou à la sécurité, l'autorité de police des constructions peut ordonner que le propriétaire, le superficiaire ou toute autre personne ayant ou ayant eu une maîtrise sur la
-construction garantisse, sous une forme adéquate (sûretés personnelles,
-sûretés réelles ou autres garanties), la couverture des coûts de suppression de la construction, de remise en état complète des lieux conformément à l'état initial, ainsi que des frais liés à une éventuelle exécution par
-substitution.
+plus exploitées et dont la suppression se justifie par un intérêt public prépondérant tel que la protection du paysage, l'aménagement du territoire ou les
+atteintes potentielles à l'environnement, la santé ou à la sécurité, l'autorité
+de police des constructions peut ordonner que le propriétaire, le superficiaire
+ou toute autre personne ayant ou ayant eu une maîtrise sur la construction
+garantisse, sous une forme adéquate (sûretés personnelles, sûretés réelles
+ou autres garanties), la couverture des coûts de suppression de la construction, de remise en état complète des lieux conformément à l'état initial, ainsi
+que des frais liés à une éventuelle exécution par substitution.
 1
 
-Préalablement à l'ordre de fournir une garantie, l'autorité offre la possibilité de se déterminer, dans un délai convenable, au sujet du principe, de
-l'étendue et des modalités de la garantie. Le montant de la garantie est fixé
-en fonction du type, de l'envergure et de la particularité des travaux à effectuer. L'autorité et le destinataire de l'ordre peuvent convenir ensemble des
-conditions de garantie, de sorte qu'aucune décision ne soit nécessaire.
+Préalablement à l'ordre de fournir une garantie, l'autorité offre la possibilité
+de se déterminer, dans un délai convenable, au sujet du principe, de l'étendue et des modalités de la garantie. Le montant de la garantie est fixé en
+fonction du type, de l'envergure et de la particularité des travaux à effectuer.
+L'autorité et le destinataire de l'ordre peuvent convenir ensemble des conditions de garantie, de sorte qu'aucune décision ne soit nécessaire.
 2
 
 Si les conditions de l'alinéa 1 sont remplies, l'autorité de police des
-constructions fixe un délai convenable pour la suppression de la construc tion et l'installation et la remise en état des lieux sous la menace d'une exécution d'office.
+constructions fixe un délai convenable pour la suppression de la construction et l'installation et la remise en état des lieux sous la menace d'une exécution d'office.
 3
 
 Les décisions concernant les garanties ainsi que celles concernant la suppression de la construction et l'installation et la remise en état des lieux
@@ -1254,22 +1320,20 @@ Art. 60
 Exécution par substitution
 
 L'autorité compétente exécute, par voie de contrainte, les décisions prises
-sur la base des articles du présent titre, immédiatement exécutoires ou
-passées en force, lorsque malgré la commination d'une exécution par substitution, l'obligé ne donne pas suite à ces décisions.
+sur la base des articles du présent titre, immédiatement exécutoires ou passées en force, lorsque malgré la commination d'une exécution par substitution, l'obligé ne donne pas suite à ces décisions.
 1
 
 En cas de danger imminent et sérieux pour des personnes ou des biens
 importants, l'autorité compétente agit sans procédure préalable.
 2
 
-24
+25
 
 705.1
 Les frais d'exécution par substitution incombent à l'obligé. Pour garantir la
 créance et les intérêts y afférents, la collectivité publique procédant à cette
 exécution bénéficie d'une hypothèque légale directe, primant sur tous les
-autres droits de gage existant sur l'immeuble, valable sans inscription au
-registre foncier.
+autres droits de gage existant sur l'immeuble, valable sans inscription au registre foncier.
 3
 
 Si une autorité de police des constructions néglige ses devoirs, le Conseil
@@ -1290,16 +1354,16 @@ a)
 b)
 c)
 
-celui qui en tant que responsable (notamment le propriétaire, le requérant, le responsable du projet, le maître d'ouvrage, l'architecte,
-l'ingénieur, le chef de chantier, l'entrepreneur) exécute ou fait exécuter des travaux sans autorisation ou avec autorisation non entrée en
-force, ne signale pas à l'autorité compétente le début et la fin des tra vaux, ne respecte pas les conditions et charges de l'autorisation octroyée, requiert une autorisation sur la base d'informations inexactes,
-habite, met en location ou utilise une construction ou installation sans
-avoir obtenu le permis d'habiter ou d'utiliser, ne se soumet pas à des
-ordres de police des constructions qui lui ont été adressés;
+celui qui en tant que responsable (notamment le propriétaire, le requérant, le responsable du projet, le maître d'ouvrage, l'architecte, l'ingénieur, le chef de chantier, l'entrepreneur) exécute ou fait exécuter des
+travaux sans autorisation ou avec autorisation non entrée en force, ne
+signale pas à l'autorité compétente le début et la fin des travaux, ne
+respecte pas les conditions et charges de l'autorisation octroyée, requiert une autorisation sur la base d'informations inexactes, habite,
+met en location ou utilise une construction ou installation sans avoir
+obtenu le permis d'habiter ou d'utiliser, ne se soumet pas à des ordres
+de police des constructions qui lui ont été adressés;
 celui qui ne satisfait pas à une obligation que la présente loi met à sa
 charge;
-celui qui contrevient de toute autre manière aux dispositions de la
-présente loi ou de ses dispositions d'exécution.
+celui qui contrevient de toute autre manière aux dispositions de la présente loi ou de ses dispositions d'exécution.
 
 Dans les cas de peu de gravité, l'amende peut être réduite.
 Dans les cas graves, notamment lorsqu'un projet de construction est réalisé malgré un refus de l'autorisation de construire, que des prescriptions ont
@@ -1314,7 +1378,7 @@ ordre d'arrêt ou une interdiction d'utiliser la construction ou l'installation 
 été signifié.
 3
 
-25
+26
 
 705.1
 En cas d'inexécution de la remise en état des lieux dans le délai imparti,
@@ -1338,7 +1402,8 @@ Art. 63
 Dispositions diverses
 
 Les amendes n'excédant pas 5'000 francs sont fixées selon la gravité de
-l'infraction et de la faute; l'autorité compétente n'est pas tenue de considérer d'autres éléments d'appréciation.
+l'infraction et de la faute; l'autorité compétente n'est pas tenue de considérer
+d'autres éléments d'appréciation.
 1
 
 Lorsqu'une infraction est commise dans la gestion d'une personne morale,
@@ -1364,12 +1429,13 @@ Frais et dépens
 Les communes, la CCC et le secrétariat cantonal des constructions prélèvent des frais séparés pour leurs activités en matière de procédure d'autorisation de construire. Ces frais comportent les émoluments et des débours.
 1
 
-26
+27
 
 705.1
 Les frais perçus par la CCC et le secrétariat cantonal des constructions
 sont fixés dans un arrêté du Conseil d'Etat. Les émoluments peuvent varier
-entre un minimum de 100 francs et un maximum de 4'000 francs par dos sier traité et par autorisation de construire délivrée. Ils peuvent aller jusqu'à
+entre un minimum de 100 francs et un maximum de 4'000 francs par dossier
+traité et par autorisation de construire délivrée. Ils peuvent aller jusqu'à
 15'000 francs pour les dossiers complexes comportant notamment une autorisation de défricher ou une étude d'impact sur l'environnement.
 2
 
@@ -1389,18 +1455,18 @@ Les frais de délivrance ou de refus de l'autorisation de construire sont à la
 charge du requérant ou de son mandataire.
 1
 
-Les frais peuvent être mis à la charge de l'opposant qui invoque des motifs manifestement infondés ou qui n'a manifestement pas qualité pour faire
-opposition.
+Les frais peuvent être mis à la charge de l'opposant qui invoque des motifs
+manifestement infondés ou qui n'a manifestement pas qualité pour faire opposition.
 2
 
 Art. 66
 
 Avance de frais
 
-L'autorité compétente peut en tout temps demander au requérant ou à
-son mandataire et aux opposants une avance de frais appropriée en leur
-fixant un délai convenable et en les avisant qu'à défaut de versement, il
-n'est pas entré en matière sur la demande d'autorisation de construire, respectivement sur l'opposition.
+L'autorité compétente peut en tout temps demander au requérant ou à son
+mandataire et aux opposants une avance de frais appropriée en leur fixant
+un délai convenable et en les avisant qu'à défaut de versement, il n'est pas
+entré en matière sur la demande d'autorisation de construire, respectivement sur l'opposition.
 1
 
 7 Disposition finale
@@ -1420,11 +1486,11 @@ L'OC fixe des règles concernant notamment:
 a)
 b)
 
-l'application des règles de construction pour des cas particuliers;
-la procédure d'autorisation de construire, en particulier la demande,
-les documents à fournir, l'examen préliminaire, la notification des décisions;
+28
 
-27
+l'application des règles de construction pour des cas particuliers;
+la procédure d'autorisation de construire, en particulier la demande, les
+documents à fournir, l'examen préliminaire, la notification des décisions;
 
 705.1
 c)
@@ -1432,8 +1498,9 @@ c)
 d)
 e)
 
-l'organisation, la composition et les tâches de la CCC et du secrétariat cantonal des constructions, y compris la compétence du président
-de la CCC pour statuer sur des demandes d'importance mineure;
+l'organisation, la composition et les tâches de la CCC et du secrétariat
+cantonal des constructions, y compris la compétence du président de
+la CCC pour statuer sur des demandes d'importance mineure;
 la police des constructions;
 la validité, la durée et la prolongation de l'autorisation de construire
 ainsi que le début des travaux.
@@ -1446,8 +1513,7 @@ Adaptations de dispositions et dispositions transitoires
 La présente loi s'applique dès son entrée en vigueur. Toute décision prise
 après son entrée en vigueur doit appliquer la présente loi. Les dispositions
 spéciales suivantes sont applicables jusqu'à l'implémentation des nouvelles
-dispositions cantonales dans les RCCZ selon le délai fixé dans le présent
-article:
+dispositions cantonales dans les RCCZ selon le délai fixé dans le présent article:
 1
 
 a)
@@ -1461,8 +1527,7 @@ ne doit résulter de ce remplacement d'indice;
 la hauteur totale et celle des façades des constructions sont calculées
 selon l'ancien droit jusqu'à l'implémentation des dispositions cantonales dans le RCCZ.
 
-Les RCCZ doivent être adaptés dans les sept ans à partir de l'entrée en
-vigueur de la présente loi.
+Les RCCZ doivent être adaptés dans les sept ans à partir de l'entrée en vigueur de la présente loi.
 2
 
 Dans la période transitoire de sept ans, les adaptations exclusivement rédactionnelles et non matérielles, telles que le remplacement des notions et
@@ -1472,26 +1537,30 @@ décision du conseil municipal.
 3
 
 Les personnes ne répondant pas aux exigences minimales posées pour
-les auteurs de plans disposent d'un délai de cinq ans dès l'entrée en vigueur de la présente loi pour acquérir les compétences ou les reconnaissances requises.
+les auteurs de plans disposent d'un délai de cinq ans dès l'entrée en vigueur
+de la présente loi pour acquérir les compétences ou les reconnaissances requises.
 4
 
-28
+29
 
 705.1
+T2 Disposition transitoire de la modification du 11 février 2021 *
+Art. T2-1 *
+L’échéancier d’initialisation de la plateforme est défini par le Conseil d’Etat.
+Le Conseil d’Etat constate pour chaque commune et pour le SeCC que la
+plateforme fonctionne de manière adéquate.
+1
 
-29
+Durant les 6 mois suivant la constatation par le Conseil d’Etat du fonctionnement adéquat de la plateforme dans une commune ou au SeCC, les dossiers déposés sous forme papier sont digitalisés et déposés sans frais sur la
+plateforme par l’autorité compétente.
+2
+
+30
 
 705.1
 
 Tableau des modifications par date de décision
 Décision
-15.12.2016
-
-30
-
-Entrée en
-vigueur
-01.01.2018
 
 Elément
 
@@ -1499,13 +1568,121 @@ Modification
 
 Source publication
 
+15.12.2016
+
+Entrée en
+vigueur
+01.01.2018
+
 Acte législatif
+
+15.12.2016
+
+01.01.2022
+
+Art. 2a
 
 première
 version
+introduit
+
+15.12.2016
+
+01.01.2022
+
+Art. 39 al. 1
+
+15.12.2016
+
+01.01.2022
+
+Art. 39 al. 1
+
+15.12.2016
+
+01.01.2022
+
+Art. 39 al. 4
+
+modifié
+
+15.12.2016
+
+01.01.2022
+
+Art. 39 al. 5
+
+introduit
+
+15.12.2016
+
+01.01.2022
+
+Art. 39a
+
+introduit
+
+15.12.2016
+
+01.01.2022
+
+Art. 42 al. 3
+
+modifié
+
+15.12.2016
+
+01.01.2022
+
+Art. 47 al. 2
+
+modifié
+
+15.12.2016
+
+01.01.2022
+
+Titre T2
+
+introduit
+
+15.12.2016
+
+01.01.2022
+
+Art. T2-1
+
+introduit
 
 BO/Abl. 1/2017,
 31/2017
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+
+modifié
+bis
+
+introduit
+
+31
 
 705.1
 
@@ -1522,14 +1699,114 @@ Entrée en
 vigueur
 01.01.2018
 
+Art. 2a
+
+15.12.2016
+
+Art. 39 al. 1
+Art. 39 al. 1
+
 Modification
 
 Source publication
 
+01.01.2022
+
 première
 version
+introduit
+
+15.12.2016
+
+01.01.2022
+
+modifié
 
 BO/Abl. 1/2017,
 31/2017
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
+RO/AGS 2021-182,
+2021-183, 2021-184
 
-31
+15.12.2016
+
+01.01.2022
+
+introduit
+
+Art. 39 al. 4
+
+15.12.2016
+
+01.01.2022
+
+modifié
+
+Art. 39 al. 5
+
+15.12.2016
+
+01.01.2022
+
+introduit
+
+Art. 39a
+
+15.12.2016
+
+01.01.2022
+
+introduit
+
+Art. 42 al. 3
+
+15.12.2016
+
+01.01.2022
+
+modifié
+
+Art. 47 al. 2
+
+15.12.2016
+
+01.01.2022
+
+modifié
+
+Titre T2
+
+15.12.2016
+
+01.01.2022
+
+introduit
+
+Art. T2-1
+
+15.12.2016
+
+01.01.2022
+
+introduit
+
+32
+
+bis
