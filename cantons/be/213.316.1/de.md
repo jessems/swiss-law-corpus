@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316.1"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191760/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23768"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ format: "pdf"
 
 Verordnung
 über den Kindes- und Erwachsenenschutz (KESV)
-vom 24.10.2012 (Stand 01.11.2020)
+vom 24.10.2012 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 3 Absatz 4, 4 Absatz 2, 12 Absatz 3, 21 Absatz 3, 23 Absatz 3, 42 Absatz 3, 63 Absatz 4 und 75 des Gesetzes vom 1. Februar 2012
-über den Kindes- und Erwachsenenschutz (KESG) 1),
+gestützt auf die Artikel 3 Absatz 4, 4 Absatz 2, 12 Absatz 3, 21 Absatz 3, 23
+Absatz 3, 42 Absatz 3, 63 Absatz 4 und 75 des Gesetzes vom 1. Februar 2012
+über den Kindes- und Erwachsenenschutz (KESG)1),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 
@@ -108,14 +109,14 @@ Franken.
 Art. 4
 Zuständige Behörde
 1
-Die Direktion für Inneres und Justiz (DIJ) übt nach den Grundsätzen der Verordnung vom 9. September 2009 über die Organisation und Steuerung der dezentralen Verwaltung der Direktion für Inneres und Justiz (OSDV)1) die Aufsicht
+Die Direktion für Inneres und Justiz (DIJ) übt nach den Grundsätzen der Verordnung vom 9. September 2009 über die Organisation und Steuerung der dezentralen Verwaltung der Direktion für Inneres und Justiz (OSDV)2) die Aufsicht
 über die administrative und organisatorische Führung der KESB aus. *
 2
 
 Innerhalb der DIJ ist das Kantonale Jugendamt (KJA) zuständig für die Instruktion von Aufsichtsverfahren und die Vorbereitung aufsichtsrechtlicher
 Massnahmen. *
 
-1)
+2)
 
 BSG 152.322.1
 
@@ -139,7 +140,7 @@ Vorbereitung der Leistungsvereinbarung und Wahrnehmung des Controllings,
 e
 Vollzugsaufgaben gestützt auf die Verordnung vom 19. September 2012
 über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und
-Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen (ZAV)1),
+Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen (ZAV)3),
 f
 Erlass von Richtlinien und Weisungen,
 g
@@ -171,7 +172,7 @@ Gemeinsame Nutzung der Infrastruktur
 1
 Wo die räumliche Unterbringung und die übrigen Verhältnisse es zulassen,
 nutzen die KESB die Infrastruktur gemeinsam mit den Regierungsstatthalterinnen und Regierungsstatthaltern.
-1)
+3)
 
 BSG 213.318
 
@@ -211,10 +212,10 @@ Art. 8a *
 1
 Die KESB nehmen Meldungen bei Fällen von vorliegenden oder drohenden
 suchtbedingten Störungen im Sinne von Artikel 3c des Bundesgesetzes vom 3.
-Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)1) entgegen und sorgen für die fachlich angezeigte
+Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)4) entgegen und sorgen für die fachlich angezeigte
 Weiterbearbeitung.
 
-1)
+4)
 
 SR 812.121
 
@@ -230,8 +231,12 @@ Ordnet die KESB die Behandlung oder Unterbringung in einer Einrichtung
 oder eine andere kostenpflichtige Massnahme an, so leistet sie auf Gesuch der
 für den Vollzug der Massnahme vorgesehenen Einrichtung oder Stelle eine
 Kostengutsprache. *
+2
+
+Sie leistet im Rahmen einer fürsorgerischen Unterbringung oder einer anderen Massnahme des Erwachsenenschutzes Kostengutsprache für diejenigen
+Kosten, die nicht durch eine andere kantonale Stelle oder eine Krankenversicherung übernommen werden. *
 Art. 10
-Kostenpflicht der betroffenen Person
+Kostenpflicht für Erwachsenenschutzmassnahmen *
 1
 Die KESB entscheidet nach pflichtgemässem Ermessen, ob Massnahmekosten, für die nicht Dritte zahlungspflichtig sind, ganz oder teilweise von der
 betroffenen Person getragen werden.
@@ -247,31 +252,39 @@ Massnahmen massgebend sind.
 Sie ist verpflichtet, Einsicht in alle Unterlagen zu gewähren, die für die Bestimmung ihrer Einkommens- und Vermögensverhältnisse relevant sind (Lohnabrechnungen, Rentenverfügungen, Bankbelege, Mietverträge, Hypothekarverträge, Versicherungspolicen, Steuerveranlagung usw.). *
 4
 
-Handelt es sich bei der Massnahme um die Behandlung oder Unterbringung
-in einer Einrichtung, die durch Betriebsbeiträge des Kantons finanziert wird, so
-trifft die KESB den Entscheid über die Kostenbeteiligung aufgrund einer Vollkostenrechnung. *
-Art. 11
-Nachzahlung
+Die Kosten einer fürsorgerischen Unterbringung oder einer anderen Massnahme des Erwachsenenschutzes werden der betroffenen Person im gleichen
+Umfang auferlegt, wie sie im Rahmen eines freiwilligen Aufenthalts oder einer
+freiwilligen Inanspruchnahme zur Kostenübernahme verpflichtet ist. *
+Art. 10a * Kostenpflicht für Kindesschutzmassnahmen
 1
-Hat der Kanton oder die für die Sozialhilfe zuständige Burgergemeinde die
-Kosten für die Massnahme finanziert, so ist die betroffene Person zur Nachzahlung verpflichtet, wenn sich ihre wirtschaftlichen Verhältnisse so weit verbessert
-haben, dass ihr Einkommen und Vermögen die in der Sozialhilfegesetzgebung
-festgelegten Grenzen übersteigt, welche für die Berechnung der Rückerstattung wirtschaftlicher Hilfe massgebend sind.
-2
+Die Kostenpflicht der betroffenen Person richtet sich nach den Artikel 32
+ff. der Verordnung vom 30. Juni 2021 über die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf (KFSV)5).
 
-Die Vorschriften der Sozialhilfegesetzgebung über die Befreiung von der
-Rückerstattungspflicht gelten sinngemäss.
+5)
+
+BSG 213.319.1
 
 213.316.1
 
 6
+
+Art. 11
+Nachzahlung
+1
+Hat der Kanton oder die für die Sozialhilfe zuständige Burgergemeinde die
+Kosten für die Massnahme finanziert, so ist die betroffene Person zur Nachzahlung verpflichtet, wenn sich ihre wirtschaftlichen Verhältnisse so weit verbessert haben, dass ihr Einkommen und Vermögen die in der Sozialhilfegesetzgebung festgelegten Grenzen übersteigt, welche für die Berechnung der
+Rückerstattung wirtschaftlicher Hilfe massgebend sind.
+2
+
+Die Vorschriften der Sozialhilfegesetzgebung über die Befreiung von der
+Rückerstattungspflicht gelten sinngemäss.
 
 7 Kosten für besondere Untersuchungen und Gutachten
 Art. 12
 1
 Die betroffene Person hat sich in dem Umfang an den Kosten für besondere
 Untersuchungen und Gutachten zu beteiligen, in dem ihr Einkommen und Vermögen die Grenzen übersteigt, die für die Pflicht zur Unterstützung Verwandter
-gemäss Artikel 328 Absatz 1 des Schweizerischen Zivilgesetzbuches (ZGB) 1)
+gemäss Artikel 328 Absatz 1 des Schweizerischen Zivilgesetzbuches (ZGB)6)
 massgebend sind (Art. 63 Abs. 4 KESG). *
 2
 
@@ -285,17 +298,27 @@ Die örtlich zuständige KESB tritt auf den Zeitpunkt des Inkrafttretens dieser
 Verordnung als Rechtsnachfolgerin in folgende Verträge der Vormundschaftsbehörden ihres Zuständigkeitsgebiets ein:
 a
 
-Leistungsvereinbarungen, mit denen die Vormundschaftsbehörde die Erfüllung von Aufgaben auf dem Gebiet des Vormundschafts- und Kindesrechts an eine andere Behörde oder an Institutionen oder Private ausserhalb der Verwaltung übertragen hat,
 b
+c
+d
+
+6)
+
+Leistungsvereinbarungen, mit denen die Vormundschaftsbehörde die Erfüllung von Aufgaben auf dem Gebiet des Vormundschafts- und Kindesrechts an eine andere Behörde oder an Institutionen oder Private ausserhalb der Verwaltung übertragen hat,
 Leistungsvereinbarungen im Sinne von Buchstabe a auf dem Gebiet der
 Pflegekinderaufsicht,
-c
 Verträge mit Einrichtungen und Privatpersonen im Zusammenhang mit
 der Behandlung oder Unterbringung von betroffenen Personen,
-d
 Verträge mit betroffenen Personen oder Eltern von betroffenen Personen
 über die Beteiligung an der Finanzierung von Massnahmekosten.
+SR 210
+
+7
+
+213.316.1
+
 2
+
 Verträge nach Absatz 1 Buchstaben a und b sind innerhalb eines Jahres zu
 überprüfen und anzupassen oder zu bestätigen, andernfalls sie nach Fristablauf dahinfallen.
 3
@@ -303,15 +326,6 @@ Verträge nach Absatz 1 Buchstaben a und b sind innerhalb eines Jahres zu
 Verträge nach Absatz 1 Buchstaben c und d sind zusammen mit der Überführung der bisherigen Massnahme in eine Massnahme des neuen Rechts (Art.
 14 Abs. 3 SchlT ZGB), spätestens jedoch innert einer Frist von drei Jahren zu
 überprüfen und anzupassen oder zu bestätigen, andernfalls sie nach Fristablauf dahinfallen.
-
-1)
-
-SR 210
-
-7
-
-213.316.1
-
 Art. 14
 Löschung und Umwandlung altrechtlicher Massnahmen
 1
@@ -321,7 +335,7 @@ Gemeinde über die Aufhebung der altrechtlichen Massnahme.
 
 Die Gemeinde löscht die altrechtliche Massnahme im Einwohnerregister und
 trägt die neurechtliche Massnahme im Rahmen von Artikel 2 Buchstabe d der
-Verordnung vom 18. Juni 1986 über Niederlassung und Aufenthalt der Schweizer (VNA)1) im Einwohnerregister nach.
+Verordnung vom 18. Juni 1986 über Niederlassung und Aufenthalt der Schweizer (VNA)7) im Einwohnerregister nach.
 3
 
 Mit Ausnahme der in umfassende Beistandschaften umgewandelten Entmündigungen sind sämtliche Einträge zu altrechtlichen Massnahmen spätestens
@@ -339,36 +353,26 @@ Art. 15
 1.
 2.
 3.
-4.
-5.
-6.
 
-1)
-2)
-3)
-4)
-5)
-6)
 7)
 
-Verordnung vom 1. März 2006 über das Einbürgerungsverfahren (Einbürgerungsverordnung, EbüV)2)
+Verordnung vom 1. März 2006 über das Einbürgerungsverfahren (Einbürgerungsverordnung, EbüV)8)
 Verordnung vom 18. Juni 1986 über Niederlassung und Aufenthalt der
-Schweizer (VNA)3)
-Verordnung vom 10. Dezember 1980 über das Stimmregister 4)
-Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion (Organisationsverordnung
-GEF, OrV GEF)5)
-Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion (Organisationsverordnung JGK; OrV JGK)6)
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung7)
+Schweizer (VNA)9)
+Verordnung vom 10. Dezember 1980 über das Stimmregister10)
 
 BSG 122.161
 BSG 121.111
+9)
 BSG 122.161
+10)
 BSG 141.113
-BSG 152.221.121
-BSG 152.221.131
-BSG 154.21
+8)
 
 213.316.1
+4.
+5.
+6.
 7.
 8.
 9.
@@ -380,26 +384,63 @@ BSG 154.21
 15.
 16.
 17.
-18.
+
+11)
 
 8
 
+Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion (Organisationsverordnung
+GEF, OrV GEF)11)
+Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion (Organisationsverordnung JGK; OrV JGK)12)
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung13)
 Verordnung vom 25. Februar 1942 über den Bezug und die Verrechnung
-von Gebühren und Kosten durch die Verwaltungsbehörden 8)
-Verordnung vom 3. Juni 2009 über das Zivilstandswesen 2)
-Verordnung vom 10. September 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder3)
+von Gebühren und Kosten durch die Verwaltungsbehörden14)
+Verordnung vom 3. Juni 2009 über das Zivilstandswesen15)
+Verordnung vom 10. September 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder16)
 Verordnung vom 16. März 2005 über die Vormundschaftspflege in der
-Burgergemeinde Bern und ihren burgerlichen Korporationen 4)
-Verordnung vom 18. Oktober 2000 über die Errichtung des Inventars 5)
-Pflegekinderverordnung vom 4. Juli 19796)
+Burgergemeinde Bern und ihren burgerlichen Korporationen17)
+Verordnung vom 18. Oktober 2000 über die Errichtung des Inventars18)
+Pflegekinderverordnung vom 4. Juli 197919)
 Verordnung vom 5. Mai 2004 über den Straf- und Massnahmenvollzug
-(SMVV)7)
-Verordnung vom 8. Juni 1994 über den schulärztlichen Dienst (SDV) 8)
-Verordnung vom 24. März 2010 über die Erziehungsberatung (EBV) 9)
-Verordnung vom 5. April 2006 über die Ausbildungsbeiträge (ABV) 10)
-Verordnung vom 23. Oktober 2002 über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen (Patientenrechtsverordnung, PatV)11)
-Verordnung vom 22. Mai 1979 über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung12)
+(SMVV)20)
+Verordnung vom 8. Juni 1994 über den schulärztlichen Dienst (SDV)21)
+Verordnung vom 24. März 2010 über die Erziehungsberatung (EBV)22)
+Verordnung vom 5. April 2006 über die Ausbildungsbeiträge (ABV)23)
+Verordnung vom 23. Oktober 2002 über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen (Patientenrechtsverordnung, PatV)24)
 
+BSG 152.221.121
+BSG 152.221.131
+13)
+BSG 154.21
+14)
+BSG 154.61
+15)
+BSG 212.121
+16)
+Aufgehoben durch V vom 29. 10. 2014 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen, BSG 213.221
+17)
+BSG 213.321
+18)
+BSG 214.431.1
+19)
+BSG 213.223
+20)
+BSG 341.11
+21)
+BSG 430.41
+22)
+Aufgehoben durch Volksschulverordnung vom 10. 1. 2013, BSG 432.211.1
+23)
+BSG 438.312
+24)
+BSG 811.011
+12)
+
+9
+
+213.316.1
+
+18. Verordnung vom 22. Mai 1979 über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung25)
 Art. 16
 Inkrafttreten
 1
@@ -407,39 +448,17 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 Bern, 24. Oktober 2012
 
-8)
+25)
+
+BSG 815.122
 
 Im Namen des Regierungsrates
 Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
 
-BSG 154.61
-BSG 212.121
-3)
-Aufgehoben durch V vom 29. 10. 2014 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen, BSG 213.221
-4)
-BSG 213.321
-5)
-BSG 214.431.1
-6)
-BSG 213.223
-7)
-BSG 341.11
-8)
-BSG 430.41
-9)
-Aufgehoben durch Volksschulverordnung vom 10. 1. 2013, BSG 432.211.1
-10)
-BSG 438.312
-11)
-BSG 811.011
-12)
-BSG 815.122
-2)
-
-9
-
 213.316.1
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -458,6 +477,10 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 Inkrafttreten
 01.01.2013
@@ -475,6 +498,10 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -492,6 +519,10 @@ Art. 4 Abs. 1
 Art. 4 Abs. 2
 Art. 7 Abs. 3
 Art. 8 Abs. 2
+Art. 9 Abs. 2
+Art. 10
+Art. 10 Abs. 4
+Art. 10a
 
 Änderung
 Erstfassung
@@ -509,6 +540,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 12-97
@@ -526,10 +561,14 @@ BAG-Fundstelle
 20-088
 20-088
 20-088
+21-061
+21-061
+21-061
+21-061
+
+11
 
 213.316.1
-
-10
 
 Änderungstabelle - nach Artikel
 Element
@@ -544,8 +583,12 @@ Art. 8 Abs. 2
 Titel 5a
 Art. 8a
 Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 10
 Art. 10 Abs. 3
 Art. 10 Abs. 4
+Art. 10 Abs. 4
+Art. 10a
 Art. 12 Abs. 1
 Art. 12 Abs. 2
 
@@ -561,8 +604,12 @@ Beschluss
 29.05.2013
 29.05.2013
 15.02.2017
+30.06.2021
+30.06.2021
 15.02.2017
 15.02.2017
+30.06.2021
+30.06.2021
 15.02.2017
 15.02.2017
 
@@ -578,8 +625,12 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.04.2017
+01.01.2022
+01.01.2022
 01.04.2017
 01.04.2017
+01.01.2022
+01.01.2022
 01.04.2017
 01.04.2017
 
@@ -595,6 +646,10 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -612,7 +667,11 @@ BAG-Fundstelle
 13-52
 13-52
 17-011
+21-061
+21-061
 17-011
 17-011
+21-061
+21-061
 17-011
 17-011

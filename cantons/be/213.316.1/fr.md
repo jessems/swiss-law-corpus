@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316.1"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191760/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23768"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection de l’enfant et de l’adulte (OPEA)
-du 24.10.2012 (état au 01.11.2020)
+du 24.10.2012 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 3, alinéa 4, 4, alinéa 2, 12, alinéa 3, 21, alinéa 3, 23, alinéa 3,
@@ -112,9 +112,9 @@ Autorité compétente
 La Direction de l’intérieur et de la justice (DIJ) pilote et surveille la conduite
 des APEA dans les domaines administratif et organisationnel en application
 des principes énoncés par l’ordonnance du 9 septembre 2009 sur l’organisation et le pilotage de l’administration décentralisée de la Direction de l’intérieur
-et de la justice (OOPAD)1). *
+et de la justice (OOPAD)2). *
 
-1)
+2)
 
 RSB 152.322.1
 
@@ -132,7 +132,8 @@ L’OM accomplit les tâches suivantes sous sa propre responsabilité:
 
 a
 
-conseils spécialisés et soutien en faveur des APEA, du directoire et du comité,
+conseils spécialisés et soutien en faveur des APEA, du directoire et du
+comité,
 b
 garantie du perfectionnement approprié des membres des APEA,
 c
@@ -142,7 +143,7 @@ préparation de la convention de prestations et controlling,
 e
 tâches d’exécution prévues par l’ordonnance du 19 septembre 2012 sur la
 collaboration des services communaux avec les autorités de protection de
-l’enfant et de l’adulte et l’indemnisation des communes (OCInd) 1),
+l’enfant et de l’adulte et l’indemnisation des communes (OCInd)3),
 f
 édiction de directives et d’instructions,
 g
@@ -175,7 +176,7 @@ Utilisation commune des infrastructures
 Lorsque l’attribution des locaux et les autres circonstances le permettent, les
 APEA utilisent les mêmes infrastructures que les préfectures.
 
-1)
+3)
 
 RSB 213.318
 
@@ -216,7 +217,7 @@ l’adoption. *
 Art. 8a *
 1
 Les APEA réceptionnent les annonces de cas de personnes souffrant de
-troubles liés à l’addiction ou présentant des risques de troubles au sens de l’article 3c de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (loi sur les stupéfiants, LStup) 1) et s’assurent du suivi
+troubles liés à l’addiction ou présentant des risques de troubles au sens de l’article 3c de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (loi sur les stupéfiants, LStup)4) et s’assurent du suivi
 professionnel requis.
 
 6 Coûts de l’exécution des mesures
@@ -227,7 +228,7 @@ Lorsqu’elle ordonne un traitement ou un placement dans une institution, ou
 encore une autre mesure entraînant des coûts, l’APEA fournit, à la demande
 de l’institution ou du service dont relève l’exécution de la mesure, une garantie
 de prise en charge des coûts. *
-1)
+4)
 
 RS 812.121
 
@@ -235,8 +236,14 @@ RS 812.121
 
 213.316.1
 
+2
+
+Elle fournit une garantie de prise en charge des coûts, dans le cadre d’un placement à des fins d’assistance ou d’une autre mesure relevant de la protection
+de l’adulte, pour les coûts qui ne sont pas assumés par un autre service cantonal ou par une assurance-maladie. *
 Art. 10
-Prise en charge des coûts par la personne concernée
+
+Prise en charge des coûts pour les mesures de protection de
+l’adulte *
 1
 L’APEA décide dans les limites de son pouvoir d’appréciation si les coûts
 d’une mesure qu’aucun tiers n’est tenu de prendre à sa charge peuvent être
@@ -254,7 +261,16 @@ déterminer son revenu et sa fortune (décomptes de salaire, décisions de rente
 justificatifs bancaires, contrats de bail, contrats hypothécaires, polices d'assurance, taxation fiscale, etc.). *
 4
 
-Si la mesure consiste en un traitement ou placement dans une institution financée par des subventions d’exploitation du canton, l’APEA statue sur la participation aux coûts en se fondant sur un calcul des coûts complets. *
+Les coûts d’un placement à des fins d’assistance ou d’une autre mesure de
+protection de l’adulte sont mis à la charge de la personne concernée à hauteur
+du même montant que celui qu’elle doit assumer dans le cadre d’un séjour librement consenti ou d’un financement volontaire des coûts. *
+Art. 10a *
+
+Prise en charge des coûts pour les mesures de protection de l’enfant
+1
+L’obligation de prise en charge des coûts de la personne concernée est régie
+par les articles 32 et suivants de l’ordonnance du 30 juin 2021 sur les prestations particulières d’encouragement et de protection destinées aux enfants
+(OPEP)5).
 Art. 11
 Remboursement
 1
@@ -263,6 +279,14 @@ a préfinancé les coûts de la mesure, la personne concernée est tenue de s’
 acquitter ultérieurement lorsque ses conditions économiques s’améliorent au
 point que son revenu et sa fortune dépassent les limites applicables, selon la
 législation sur l’aide sociale, au calcul du remboursement de l’aide matérielle.
+5)
+
+RSB 213.319.1
+
+213.316.1
+
+6
+
 2
 
 Les prescriptions de la législation sur l’aide sociale concernant la libération de
@@ -273,20 +297,12 @@ Art. 12
 1
 La personne concernée doit participer aux coûts des enquêtes particulières et
 des expertises à concurrence de la part de son revenu et de sa fortune qui dépasse les limites déterminant l’obligation de fournir des aliments à ses parents
-au sens de l’article 328, alinéa 1 du Code civil suisse (CCS) 1) (art. 63, al. 4
+au sens de l’article 328, alinéa 1 du Code civil suisse (CCS) 6) (art. 63, al. 4
 LPEA). *
 2
 
 Le revenu et la fortune sont déterminés en application de l’article 10, alinéa
 3. *
-
-1)
-
-RS 210
-
-213.316.1
-
-6
 
 8 Dispositions transitoires et dispositions finales
 Art. 13
@@ -314,6 +330,15 @@ coûts des mesures.
 Les contrats au sens de l’alinéa 1, lettres a et b doivent être réexaminés et
 adaptés ou confirmés dans un délai d’une année, faute de quoi ils deviennent
 caducs à l’expiration du délai.
+
+6)
+
+RS 210
+
+7
+
+213.316.1
+
 3
 
 Les contrats au sens de l’alinéa 1, lettres c et d doivent être réexaminés et
@@ -332,21 +357,12 @@ levée de la mesure ordonnée sous l’ancien droit.
 
 La commune radie la mesure ordonnée sous l’ancien droit du registre des habitants et y inscrit la mesure relevant du nouveau droit conformément à l’article
 2, lettre d de l’ordonnance du 18 juin 1986 sur l’établissement et le séjour des
-Suisses (OES)1).
-
-1)
-
-RSB 122.161
-
-7
-
-213.316.1
-
+Suisses (OES)7).
 3
 
 A l’exception des interdictions transformées en curatelles de portée générale,
 toutes les inscriptions concernant des mesures ordonnées sous l’ancien droit
-doivent être radiées dans les trois ans suivant l’entrée en vigueur de la pré sente ordonnance.
+doivent être radiées dans les trois ans suivant l’entrée en vigueur de la présente ordonnance.
 4
 
 La commune inscrit dans le registre des habitants les transformations, de par
@@ -358,67 +374,100 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 3.
+
+7)
+
+Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission au droit de cité (Ordonnance sur la naturalisation, ONat)8):
+Ordonnance du 18 juin 1986 sur l’établissement et le séjour des Suisses
+(OES)9):
+Ordonnance du 10 décembre 1980 concernant le registre des électeurs
+(ORE)10):
+
+RSB 122.161
+RSB 121.111
+9)
+RSB 122.161
+10)
+RSB 141.113
+8)
+
+213.316.1
 4.
 5.
 6.
 7.
 8.
 9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission au droit de cité (Ordonnance sur la naturalisation, ONat) 1):
-Ordonnance du 18 juin 1986 sur l’établissement et le séjour des Suisses
-(OES)2):
-Ordonnance du 10 décembre 1980 concernant le registre des électeurs
-(ORE)3):
-Ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la
-Direction de la santé publique et de la prévoyance sociale (Ordonnance
-d’organisation SAP, OO SAP)4):
-Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (Ordonnance d’organisation JCE, OO JCE)5):
-Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments, OEmo) 6):
-Ordonnance du 25 février 1942 concernant la perception et la mise en
-compte d’émoluments et de frais par les autorités administratives
-(OPEA)7):
-Ordonnance du 3 juin 2009 sur l’état civil (OCEC) 8):
-Ordonnance du 10 septembre 1980 sur l’aide au recouvrement et les
-avances de contributions d’entretien pour enfants9):
-RSB 121.111
-RSB 122.161
-RSB 141.113
-RSB 152.221.121
-RSB 152.221.131
-RSB 154.21
-RSB 154.61
-RSB 212.121
-
-213.316.1
+11)
 
 8
 
-10. Ordonnance du 16 mars 2005 sur la tutelle dans la commune bourgeoise
-de Berne et dans ses corporations bourgeoises1):
-11. Ordonnance du 18 octobre 2000 sur l’établissement d’inventaires 2):
-12. Ordonnance du 4 juillet 1979 réglant le placement d’enfants 3):
-13. Ordonnance du 5 mai 2004 sur l’exécution des peines et mesures
-(OEPM)4):
-14. Ordonnance du 8 juin 1994 concernant le service médical scolaire
-(OSMS)5):
-15. Ordonnance du 24 mars 2010 sur le service psychologique pour enfants
-et adolescents (OSPE)6):
-16. Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF) 7):
+Ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la
+Direction de la santé publique et de la prévoyance sociale (Ordonnance
+d’organisation SAP, OO SAP)11):
+Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (Ordonnance d’organisation JCE, OO JCE)12):
+Ordonnance du 22 février 1995 fixant les émoluments de l’administration
+cantonale (ordonnance sur les émoluments, OEmo)13):
+Ordonnance du 25 février 1942 concernant la perception et la mise en
+compte d’émoluments et de frais par les autorités administratives
+(OPEA)14):
+Ordonnance du 3 juin 2009 sur l’état civil (OCEC)15):
+Ordonnance du 10 septembre 1980 sur l’aide au recouvrement et les
+avances de contributions d’entretien pour enfants16):
+Ordonnance du 16 mars 2005 sur la tutelle dans la commune bourgeoise
+de Berne et dans ses corporations bourgeoises17):
+Ordonnance du 18 octobre 2000 sur l’établissement d’inventaires18):
+Ordonnance du 4 juillet 1979 réglant le placement d’enfants19):
+Ordonnance du 5 mai 2004 sur l’exécution des peines et mesures
+(OEPM)20):
+Ordonnance du 8 juin 1994 concernant le service médical scolaire
+(OSMS)21):
+Ordonnance du 24 mars 2010 sur le service psychologique pour enfants
+et adolescents (OSPE)22):
+Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF)23):
+
+RSB 152.221.121
+RSB 152.221.131
+13)
+RSB 154.21
+14)
+RSB 154.61
+15)
+RSB 212.121
+16)
+Abrogée par O du 29. 10. 2014 sur l'aide au recouvrement et les avances de contributions d'entretien (OARCE); RSB 213.221
+17)
+RSB 213.321
+18)
+RSB 214.431.1
+19)
+RSB 213.223
+20)
+RSB 341.11
+21)
+RSB 430.41
+22)
+Abrogée par O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
+23)
+RSB 438.312
+12)
+
+9
+
+213.316.1
+
 17. Ordonnance du 23 octobre 2002 sur les droits et les devoirs des patients
-et patientes et des professionnels et professionnelles de la santé (Ordon nance sur les patients et les professionnels de la santé, OPat) 8):
+et patientes et des professionnels et professionnelles de la santé (Ordonnance sur les patients et les professionnels de la santé, OPat)24):
 18. Ordonnance du 22 mai 1979 portant exécution de la législation fédérale
-sur les épidémies et la tuberculose9)
+sur les épidémies et la tuberculose25)
 Art. 16
 Entrée en vigueur
 1
@@ -426,36 +475,19 @@ La présente ordonnance entre en vigueur le 1er janvier 2013.
 
 Berne, le 24 octobre 2012
 
-9)
+24)
+25)
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
+RSB 811.011
+RSB 815.122
 
 Au nom du Conseil-exécutif,
 le président: Rickenbacher
 le chancelier: Nuspliger
 
-Abrogée par O du 29. 10. 2014 sur l'aide au recouvrement et les avances de contributions d'entretien (OARCE); RSB 213.221
-RSB 213.321
-RSB 214.431.1
-RSB 213.223
-RSB 341.11
-RSB 430.41
-Abrogée par O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
-RSB 438.312
-RSB 811.011
-RSB 815.122
-
-9
-
 213.316.1
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -474,6 +506,10 @@ Décision
 02.09.2020
 02.09.2020
 02.09.2020
+30.06.2021
+30.06.2021
+30.06.2021
+30.06.2021
 
 Entrée en vigueur
 01.01.2013
@@ -491,6 +527,10 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -513,6 +553,10 @@ Art. 4 al. 1
 Art. 4 al. 2
 Art. 7 al. 3
 Art. 8 al. 2
+Art. 9 al. 2
+Art. 10
+Art. 10 al. 4
+Art. 10a
 
 première version
 introduit
@@ -529,6 +573,10 @@ modifié
 modifié
 modifié
 modifié
+introduit
+titre modifié
+modifié
+introduit
 
 12-97
 13-52
@@ -545,10 +593,14 @@ modifié
 20-088
 20-088
 20-088
+21-061
+21-061
+21-061
+21-061
+
+11
 
 213.316.1
-
-10
 
 Tableau des modifications par disposition
 Elément
@@ -566,8 +618,12 @@ Art. 8 al. 2
 Titre 5a
 Art. 8a
 Art. 9 al. 1
+Art. 9 al. 2
+Art. 10
 Art. 10 al. 3
 Art. 10 al. 4
+Art. 10 al. 4
+Art. 10a
 Art. 12 al. 1
 Art. 12 al. 2
 
@@ -582,8 +638,12 @@ Art. 12 al. 2
 29.05.2013
 29.05.2013
 15.02.2017
+30.06.2021
+30.06.2021
 15.02.2017
 15.02.2017
+30.06.2021
+30.06.2021
 15.02.2017
 15.02.2017
 
@@ -599,8 +659,12 @@ Entrée en vigueur
 01.08.2013
 01.08.2013
 01.04.2017
+01.01.2022
+01.01.2022
 01.04.2017
 01.04.2017
+01.01.2022
+01.01.2022
 01.04.2017
 01.04.2017
 
@@ -619,6 +683,10 @@ modifié
 introduit
 introduit
 modifié
+introduit
+titre modifié
+modifié
+introduit
 modifié
 introduit
 modifié
@@ -635,7 +703,11 @@ introduit
 13-52
 13-52
 17-011
+21-061
+21-061
 17-011
 17-011
+21-061
+21-061
 17-011
 17-011
