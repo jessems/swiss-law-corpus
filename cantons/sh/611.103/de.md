@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "611.103"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2021-12-31"
-source: "https://www.lexfind.ch/tolv/212830/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32123"
 format: "pdf"
 ---
@@ -106,16 +106,15 @@ Ein Nachtragskredit ist zu beantragen, wenn eine neue einmalige Nachtrags- und
 Ausgabe Mehrkosten von über 100'000 Franken oder neue jährlich Exekutivkredit
 wiederkehrende Ausgaben Mehrkosten von über 20'000 Franken
 verursacht.
-2
-Ein Exekutivkredit ist für Ausgaben von mehr als 10'000 Franken
+2 Ein Exekutivkredit ist für Ausgaben von mehr als 10'000 Franken
 zu beantragen, wenn der genehmigte Budgetkredit um mehr als 10
 Prozent überschritten wird. 2)
-3
-Es sind Angaben zu machen:
+3 Es sind Angaben zu machen:
 a) zu den Ursachen und der Notwendigkeit der Krediterhöhung,
 b) zur zeitlichen Dringlichkeit und
 c) zum Einfluss auf den Kreditbedarf der Finanzplanjahre.
-4 Gesammelt vor dem Jahresabschluss zu beantragen sind Exekutivkredite 3)
+4
+Gesammelt vor dem Jahresabschluss zu beantragen sind Exekutivkredite 3)
 a) wenn es sich um gebundene Ausgaben handelt;
 b) wenn die Ausgaben auf einer anderen Finanzposition budgetiert
 wurden;
@@ -137,28 +136,31 @@ monisierte Rechnungsmodell für die Kantone und Gemeinden Kontenplan
 (HRM2) der kantonalen Finanzdirektorinnen und Finanzdirektoren
 vom 25. Januar 2008 in der gültigen Fassung. Abweichungen vom
 HRM2 sind im Anhang zur Jahresrechnung auszuweisen.
+2 Die ersten vier Positionen des Kontenrahmens gemäss dem HRM2
+sind für den Kontenplan verbindlich.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 3
 
 611.103
 
 Finanzhaushaltsverordnung
-2 Die ersten vier Positionen des Kontenrahmens gemäss dem HRM2
-sind für den Kontenplan verbindlich.
-3
-Die Finanzverwaltung legt den Kontenplan nach Anhörung der betroffenen Verwaltungseinheiten fest.
+3 Die Finanzverwaltung legt den Kontenplan nach Anhörung der betroffenen Verwaltungseinheiten fest.
 
 §9
 Periodenabgrenzung
 
+Steuerabgrenzung
+
+1
 Die Aufwände und Erträge der Erfolgsrechnung sowie die Ausgaben und Einnahmen der Investitionsrechnung sind grundsätzlich in
 derjenigen Periode (Rechnungsjahr) zu erfassen, in der sie verursacht werden.
-2 Rechnungsabgrenzungen sind vorzunehmen, wenn der einzelne
-Geschäftsvorfall mehr als 10'000 Franken beträgt.
+2 Rechnungsabgrenzungen sind grundsätzlich vorzunehmen, wenn
+der einzelne Geschäftsvorfall mehr als 10'000 Franken beträgt. Auf
+Abgrenzungen kann bei Schul- und Studiengeldern verzichtet werden. 7)
 3 Rückstellungen sind zu bilden, wenn:
 a) die Höhe der Verpflichtung schätzbar ist und mehr als 100'000
 Franken beträgt;
@@ -167,31 +169,27 @@ c) der Mittelabfluss zur Erfüllung der Verpflichtung wahrscheinlich
 ist.
 4 Rückstellungen können für Mehraufwände infolge des aktuellen
 Bemessungsjahres im Ressourcenausgleich des Nationalen Finanzausgleichs im Vergleich zum aktuellen Referenzjahr gebildet werden, soweit dies nicht zu einem negativen Jahresergebnis führt. 5)
-1
 
 § 10 6)
-Steuerabgrenzung
-
+1
 Steuern sind grundsätzlich nach dem Soll-Prinzip abzugrenzen.
 Für Quellensteuern gilt das Kassaprinzip, für die Direkten Bundessteuern das jeweils für den Bund geltende Prinzip.
 2 Steuerrelevante Informationen sind mindestens bis zum Stichtag
 vom 15. Dezember des jeweiligen Rechnungsjahres für die Steuerabgrenzung nach dem Soll-Prinzip zu berücksichtigen.
-1
-
 § 11
+
 Abschreibung
 des Verwaltungsvermögens
 
 4
 
-Die Anlagen des Verwaltungsvermögens werden linear über die
+1 Die Anlagen des Verwaltungsvermögens werden linear über die
 folgende Nutzungsdauer abgeschrieben:
 a) Gebäude, Hochbauten: 25 Jahre
 b) Tiefbauten: 40 Jahre
 c) Abwasseranlagen: 15 Jahre
 d) Abfallanlagen: 30 Jahre
 e) Mobilien, Ausstattungen, Maschinen und allgemeine Motorfahrzeuge: 5 Jahre
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -229,24 +227,23 @@ bekannt zu geben.
 Anweisung nicht selbst erteilen.
 4 Für die Anweisung von zugesicherten oder durchlaufenden Beiträgen sowie gesetzlich oder vertraglich bezüglich Zweck, Höhe, Auszahlungsjahr und Empfänger feststehenden finanziellen Verpflichtungen sind die zuständigen Verwaltungseinheiten befugt.
 
-§ 14
-Die Anweisung für eine Buchung zulasten oder zugunsten eines Buchungsbeleg
-Kontos der Erfolgsrechnung, der Investitionsrechnung oder Bilanz
-
-1
-
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 5
 
 611.103
 
 Finanzhaushaltsverordnung
+§ 14
+
+Buchungsbeleg
+
+Die Anweisung für eine Buchung zulasten oder zugunsten eines
+Kontos der Erfolgsrechnung, der Investitionsrechnung oder Bilanz
 bedarf eines Belegs mit einer Unterschrift einer anweisungsberechtigten Person.
-2
-Mit der Unterschrift wird die Richtigkeit der Buchung bestätigt bezüglich:
+2 Mit der Unterschrift wird die Richtigkeit der Buchung bestätigt bezüglich:
 a) Lieferung der Güter respektive Erbringung der Dienstleistungen
 an den Kanton;
 b) Übereinstimmung mit dem Auftrag;
@@ -257,8 +254,9 @@ Rabatte und Skonti;
 f) Richtigkeit der Kontierung.
 3
 Die Finanzverwaltung ist befugt, in Absprache mit den anweisungsberechtigten Personen Korrekturbuchungen vorzunehmen.
-§ 15
+1
 
+§ 15
 Elektronische
 Belege
 
@@ -275,40 +273,43 @@ Schuldenbereinigungen zu treffen.
 die Voraussetzungen für den Forderungsverzicht ausgewiesen sind.
 Bei Beträgen von mehr als 100'000 Franken ist die Zustimmung des
 Finanzdepartementes einzuholen.
-4 Sie kann Forderungen mit Zustimmung des Finanzdepartementes
+4
+Sie kann Forderungen mit Zustimmung des Finanzdepartementes
 abschreiben.
 5 Vorbehalten bleiben in den Fällen gemäss Abs. 2 bis 4 spezialgesetzliche Bestimmungen der Verwaltungseinheiten zum Inkasso.
 
 § 16
-1
-
-§ 17
-Kosten- und
-Leistungsrechnung
 
 6
 
-Eine Kosten- und Leistungsrechnung führen können:
-a) Amt für Geoinformation,
-b) IKL,
+1
+
 Schaffhauser Rechtsbuch 1997
 
 Finanzhaushaltsverordnung
 
 611.103
 
+§ 17
+Eine Kosten- und Leistungsrechnung führen können:
+a) Amt für Geoinformation,
+b) IKL,
 c) KSD,
 d) Strassenverkehrs- und Schifffahrtsamt,
 e) Tiefbauamt.
+
+Kosten- und
+Leistungsrechnung
+
 § 18
-Risiken, die nicht von Gesetzes wegen zu versichern sind, werden Versicherungen
+1 Risiken, die nicht von Gesetzes wegen zu versichern sind, werden
+Versicherungen
 grundsätzlich versichert, wenn das Schadenpotenzial mehr als
 100'000 Franken beträgt. Auf eine Versicherung kann verzichtet
 werden, wenn die Eintretenswahrscheinlichkeit des Schadensereignisses tief oder das Preis-Leistungs-Verhältnis unbefriedigend ist.
 2 Die Finanzverwaltung koordiniert die Sachversicherungen und
 schliesst Policen ab. Die Verwaltungseinheiten haben Risiken mit
 Schadenpotential von mehr als 100'000 Franken und die Eintretenswahrscheinlichkeit eines Schadenereignisses in ihrem Zuständigkeitsbereich der Finanzverwaltung zu melden.
-1
 
 § 19
 Dem Finanzdepartement zur Vorprüfung zuzustellen sind:
@@ -316,8 +317,7 @@ Finanzieller Mita) Anträge mit erheblichen Auswirkungen auf den Finanzhaushalt 
 des Kantons,
 b) Antworten auf parlamentarische Aufträge und Anfragen mit erheblicher Kostenfolge für den Kanton,
 c) grundsätzliche Fragen zur Anwendung des Finanzhaushaltsrechts und zur Regelung von finanziell relevanten Zuständigkeiten.
-2
-Erheblich sind einmalige Ausgaben von mehr als 100'000 Franken
+2 Erheblich sind einmalige Ausgaben von mehr als 100'000 Franken
 und wiederkehrende Ausgaben von mehr als 20'000 Franken.
 3 Die Frist zur Stellungnahme beträgt mindestens 10 Arbeitstage.
 1
@@ -327,23 +327,22 @@ und wiederkehrende Ausgaben von mehr als 20'000 Franken.
 Zuständigkeiten
 
 § 20
-Die Verwaltungseinheiten:
+1 Die Verwaltungseinheiten:
 Aufgaben der
 a) kontrollieren laufend die Beanspruchung der Kredite, ein- Verwaltungseinheiten
 schliesslich der noch nicht zur Zahlung gelangten finanziellen
 Verpflichtungen, und sind für deren Einhaltung verantwortlich;
-b) stellen sicher, dass ihre Ausgaben und Einnahmen auf einer genügenden Rechtsgrundlage beruhen;
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 7
 
 611.103
 
 Finanzhaushaltsverordnung
+b) stellen sicher, dass ihre Ausgaben und Einnahmen auf einer genügenden Rechtsgrundlage beruhen;
 c) stellen die Einhaltung der Haushaltsgrundsätze bei der Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte
 sicher;
 d) führen über die Rückstellungen und die Eventualverpflichtungen
@@ -361,7 +360,8 @@ Finanzverwaltung
 
 Die Finanzverwaltung besorgt grundsätzlich den Zahlungsverkehr,
 die Führung von Kassen, Post- und Bankkonten für die Verwaltungseinheiten.
-2 Kassenbestände sind zweimal monatlich abzustimmen und unter
+2
+Kassenbestände sind zweimal monatlich abzustimmen und unter
 sicherem Verschluss getrennt von anderen Vermögenswerten aufzubewahren.
 3 Über Post- und Bankkonten darf nur mit Kollektivunterschrift verfügt
 werden. Das Finanzdepartement erteilt die Zeichnungsberechtigungen.
@@ -370,10 +370,13 @@ werden. Das Finanzdepartement erteilt die Zeichnungsberechtigungen.
 § 22
 Spezielle Zuständigkeiten
 
-1 Für den Unterhalt der Gebäude und Anlagen, den ausserordentlichen baulichen Unterhalt und die Anschaffung von Mobiliar ist das
+Für den Unterhalt der Gebäude und Anlagen, den ausserordentlichen baulichen Unterhalt und die Anschaffung von Mobiliar ist das
 Hochbauamt zuständig.
-2 Für die Beschaffung von Informatikmitteln ist KSD zuständig.
-3 Für finanzrelevante Belange des Personalwesens ist das Einverständnis des Personalamtes erforderlich.
+2
+Für die Beschaffung von Informatikmitteln ist KSD zuständig.
+3
+Für finanzrelevante Belange des Personalwesens ist das Einverständnis des Personalamtes erforderlich.
+1
 
 6.
 
@@ -386,8 +389,7 @@ und Bilanzanpassung
 8
 
 Die Jahresrechnung ist nach dem während dem Kalenderjahr geltenden Recht abzuschliessen.
-2 Das per 31. Dezember 2017 bestehende Verwaltungsvermögen ist
-mit Ausnahme der Beteiligungen grundsätzlich nicht neu zu bewerten. Es ist linear über die im Anhang zu dieser Verordnung festgelegte Restnutzungsdauer abzuschreiben.
+
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -396,10 +398,11 @@ Finanzhaushaltsverordnung
 
 611.103
 
+2 Das per 31. Dezember 2017 bestehende Verwaltungsvermögen ist
+mit Ausnahme der Beteiligungen grundsätzlich nicht neu zu bewerten. Es ist linear über die im Anhang zu dieser Verordnung festgelegte Restnutzungsdauer abzuschreiben.
 3 Das Beteiligungen im Verwaltungsvermögen werden in der Regel
 zu Nominalwerten bewertet.
-4
-Nach altem Recht gebildete Rückstellungen gelten längstens zwei
+4 Nach altem Recht gebildete Rückstellungen gelten längstens zwei
 Jahre.
 
 § 24 4)
@@ -415,6 +418,7 @@ Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlun
 2
 
 Fussnoten:
+
 1) Amtsblatt 2017, S. 1991.
 2) Fassung gemäss RRB vom 17. Dezember 2019, in Kraft getreten am
 1. Januar 2020 (Amtsblatt 2019, S. 2187).
@@ -427,10 +431,12 @@ S. 475).
 31. Dezember 2021 (Amtsblatt 2021, S. 2316).
 6) Fassung gemäss RRB vom 14. Dezember 2021, in Kraft getreten am
 31. Dezember 2021 (Amtsblatt 2021, S. 2316).
+7) Fassung gemäss RRB vom 22. Februar 2022, in Kraft getreten am
+1. Januar 2022 (Amtsblatt 2022, S. 351).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 9
 
