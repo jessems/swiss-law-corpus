@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Bundesgesetz vom 24. März 2006 über die Familienzulagen und Finanzhilfen an Familienorganisationen (Familienzulagengesetz, FamZG)"
 short: "FamZG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2008-51-20210101-de-xml-5.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-51-20220101-de-xml-11.xml"
 format: "akn"
 ---
 
 836.2
 
-Bundesgesetz <br>über die Familienzulagen und Finanzhilfen an Familienorganisationen**[^1]**
+Bundesgesetz <br>über die Familienzulagen und Finanzhilfen an Familienorganisationen[^1]
 
 (Familienzulagengesetz, FamZG)
 
-vom 24. März 2006 (Stand am 1. Januar 2021)
+vom 24. März 2006 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 116 Absätze 1, 2 und 4 der Bundesverfassung[^2],[^3]<br>nach Einsicht in den Bericht der Kommission für soziale Sicherheit und <br>Gesundheit des Nationalrates vom 20. November 1998[^4] <br>und in den Zusatzbericht vom 8. September 2004[^5] <br>sowie in die Stellungnahmen des Bundesrates vom 28. Juni 2000[^6] und vom <br>10. November 2004[^7],
+gestützt auf Artikel 116 Absätze 1, 2 und 4 der Bundesverfassung[^2],[^3]<br>nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit des Nationalrates vom 20. November 1998[^4] und in den Zusatzbericht vom 8. September 2004[^5] <br>sowie in die Stellungnahmen des Bundesrates vom 28. Juni 2000[^6] und vom 10. November 2004[^7],
 
 beschliesst:
 
@@ -244,15 +244,15 @@ Die Zentrale Ausgleichsstelle führt ein Familienzulagenregister, um:
 
 <sup>1</sup> Der Bundesrat bezeichnet die Stellen, denen das Familienzulagenregister durch Abrufverfahren zugänglich ist.
 
-<sup>2</sup> Öffentlich zugänglich sind die Informationen darüber, ob für ein Kind eine Familienzulage bezogen wird und welche Stelle diese ausrichtet. Für die Abfrage sind die Versichertennummer und das Geburtsdatum des Kindes anzugeben. Zur Wahrung des Kindeswohls kann der Bundesrat Ausnahmen von der öffentlichen Zugänglichkeit festlegen.
+<sup>2</sup> Öffentlich zugänglich sind die Informationen darüber, ob für ein Kind eine Familienzulage bezogen wird und welche Stelle diese ausrichtet. Für die Abfrage sind die AHV-Nummer[^33] und das Geburtsdatum des Kindes anzugeben. Zur Wahrung des Kindeswohls kann der Bundesrat Ausnahmen von der öffentlichen Zugänglichkeit festlegen.
 
 ###### Art. 21c Meldepflicht
 
 Die folgenden Stellen melden der Zentralen Ausgleichsstelle unverzüglich die für die Führung des Familienzulagenregisters notwendigen Daten:
 
 - a. die Familienausgleichskassen nach Artikel 14;
-- b. die Arbeitslosenkassen nach den Artikeln 77 und 78 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^33];
-- c. die AHV-Ausgleichskassen für die Erfüllung ihrer Aufgaben nach Artikel 13 des Bundesgesetzes vom 20. Juni 1952[^34] über die Familienzulagen in der Landwirtschaft und nach Artikel 60 Absatz 1 des Bundesgesetzes vom 19. Juni 1959[^35] über die Invalidenversicherung;
+- b. die Arbeitslosenkassen nach den Artikeln 77 und 78 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^34];
+- c. die AHV-Ausgleichskassen für die Erfüllung ihrer Aufgaben nach Artikel 13 des Bundesgesetzes vom 20. Juni 1952[^35] über die Familienzulagen in der Landwirtschaft und nach Artikel 60 Absatz 1 des Bundesgesetzes vom 19. Juni 1959[^36] über die Invalidenversicherung;
 - d. die kantonalen Stellen, die für die Durchführung der Familienzulagen für Nichterwerbstätige zuständig sind.
 
 ###### Art. 21d Finanzierung
@@ -268,7 +268,7 @@ Der Bundesrat erlässt in Zusammenarbeit mit den Stellen nach Artikel 21*c* die 
 - c. die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen;
 - d. die Aufbewahrungsdauer der Daten.
 
-# 3b. Kapitel:[^36] Finanzhilfen an Familienorganisationen
+# 3b. Kapitel:[^37] Finanzhilfen an Familienorganisationen
 
 ###### Art. 21f Zweck und Förderbereiche
 
@@ -326,28 +326,28 @@ Finanzhilfen können einer im ganzen Gebiet einer Sprachregion tätigen Familien
 
 ###### Art. 22 Besonderheiten der Rechtspflege
 
-Über Beschwerden gegen Entscheide der Familienausgleichskassen entscheidet in Abweichung von Artikel 58 Absätze 1 und 2 ATSG[^37] das Versicherungsgericht des Kantons, dessen Familienzulagenordnung anwendbar ist.
+Über Beschwerden gegen Entscheide der Familienausgleichskassen entscheidet in Abweichung von Artikel 58 Absätze 1 und 2 ATSG[^38] das Versicherungsgericht des Kantons, dessen Familienzulagenordnung anwendbar ist.
 
 ###### Art. 23 Strafbestimmungen
 
-Die Artikel 87–91 AHVG[^38] sind anwendbar auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften des vorliegenden Gesetzes verletzen.
+Die Artikel 87–91 AHVG[^39] sind anwendbar auf Personen, die in einer in diesen Bestimmungen umschriebenen Weise die Vorschriften des vorliegenden Gesetzes verletzen.
 
 # 5. Kapitel: Verhältnis zum europäischen Recht
 
-###### Art. 24[^39]
+###### Art. 24[^40]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^40] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^41] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^41];
-- b. Verordnung (EG) Nr. 987/2009[^42];
-- c. Verordnung (EWG) Nr. 1408/71[^43];
-- d. Verordnung (EWG) Nr. 574/72[^44].
+- a. Verordnung (EG) Nr. 883/2004[^42];
+- b. Verordnung (EG) Nr. 987/2009[^43];
+- c. Verordnung (EWG) Nr. 1408/71[^44];
+- d. Verordnung (EWG) Nr. 574/72[^45].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^45] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^46] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -362,17 +362,17 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 ###### Art. 25 Anwendbarkeit der AHV-Gesetzgebung
 
-Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen vom ATSG[^46] gelten sinngemäss für:
+Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen vom ATSG[^47] gelten sinngemäss für:
 
-- a. das Bearbeiten von Personendaten (Art. 49*a* AHVG[^47] [^48]);
+- a. das Bearbeiten von Personendaten (Art. 49*a* AHVG[^48] [^49]);
 - b. die Datenbekanntgabe (Art. 50*a* AHVG);
 - c. die Haftung der Arbeitgeber (Art. 52 AHVG);
 - d. die Verrechnung (Art. 20 AHVG);
 - e. die Höhe der Verzugs- und Vergütungszinsen;
-- e<sup>bis</sup>.[^49] die Herabsetzung und den Erlass von Beiträgen (Art. 11 AHVG);
-- e<sup>ter</sup>.[^50] den Bezug der Beiträge (Art. 14–16 AHVG);
-- f.[^51] die Versichertennummer (Art. 50*c* AHVG);
-- g.[^52] die systematische Verwendung der Versichertennummer (Art. 50*d* AHVG).
+- e<sup>bis</sup>.[^50] die Herabsetzung und den Erlass von Beiträgen (Art. 11 AHVG);
+- e<sup>ter</sup>.[^51] den Bezug der Beiträge (Art. 14–16 AHVG);
+- f.[^52] die AHV-Nummer (Art. 50*c* AHVG);
+- g.[^53] die systematische Verwendung der AHV-Nummer (Art. 153*b*–153*i* AHVG).
 
 ###### Art. 26 Vorschriften der Kantone
 
@@ -386,19 +386,19 @@ Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen vom AT
 
 <sup>1</sup> Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die für eine einheitliche Anwendung nötigen Ausführungsbestimmungen.
 
-<sup>2</sup> Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 Absatz 1 ATSG[^53] das BSV beauftragen, den mit der Durchführung dieses Gesetzes betrauten Stellen Weisungen zu erteilen und einheitliche Statistiken zu erstellen.[^54]
+<sup>2</sup> Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 Absatz 1 ATSG[^54] das BSV beauftragen, den mit der Durchführung dieses Gesetzes betrauten Stellen Weisungen zu erteilen und einheitliche Statistiken zu erstellen.[^55]
 
 ###### Art. 28 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-###### Art. 28a[^55] Übergangsbestimmungen zur Änderung vom 18. Juni 2010
+###### Art. 28a[^56] Übergangsbestimmungen zur Änderung vom 18. Juni 2010
 
 <sup>1</sup> Die Stellen nach Artikel 21*c* müssen die für die Inbetriebnahme des Familienzulagenregisters notwendigen Daten spätestens drei Monate nach Inkrafttreten der vorliegenden Änderung für die Meldung an die Zentrale Ausgleichsstelle aufbereitet haben.
 
 <sup>2</sup> Der Bundesrat bestimmt die Einzelheiten der erstmaligen Datenlieferung an die Zentrale Ausgleichsstelle.
 
-###### Art. 28b[^56] Übergangsbestimmung zur Änderung vom 18. März 2011
+###### Art. 28b[^57] Übergangsbestimmung zur Änderung vom 18. März 2011
 
 Die Kantone passen ihre Familienzulagenordnungen bis zum Inkrafttreten dieser Änderung an.
 
@@ -410,7 +410,7 @@ Die Kantone passen ihre Familienzulagenordnungen bis zum Inkrafttreten dieser Ä
 
 <sup>3</sup> Die Artikel 17 und 26 treten am ersten Tag des zweiten Monats nach dem unbenützten Ablauf der Referendumsfrist oder am ersten Tag des vierten Monats nach Annahme des Gesetzes in der Volksabstimmung in Kraft.
 
-Datum des Inkrafttretens: 1. Januar 2009[^57] <br>Art. 17 und 26: 1. März 2007
+Datum des Inkrafttretens: 1. Januar 2009[^58] <br>Art. 17 und 26: 1. März 2007
 
 Anhang
 
@@ -420,7 +420,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^58]
+...[^59]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
 [^2]: SR 101
@@ -436,47 +436,48 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^12]: SR 210
 [^13]: Fassung des vierten Satzes gemäss Anhang Ziff. 4 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^14]: SR 210
-[^15]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^16]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^15]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
+[^16]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
 [^17]: SR 830.1
-[^18]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^18]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
 [^19]: SR 831.10
-[^20]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^21]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^22]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^23]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^24]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^25]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
-[^26]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^20]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
+[^21]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
+[^22]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
+[^23]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
+[^24]: Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
+[^25]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
+[^26]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
 [^27]: SR 836.1
-[^28]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973 4949; BBl 2009 5991 6009).
+[^28]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013 (AS 2011 3973, 4949; BBl 2009 5991, 6009).
 [^29]: SR 834.1
 [^30]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
 [^31]: SR 831.10
 [^32]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
-[^33]: SR 837.0
-[^34]: SR 836.1
-[^35]: SR 831.20
-[^36]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
-[^37]: SR 830.1
-[^38]: SR 831.10
-[^39]: Fassung gemäss Anhang Ziff. 9 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^40]: SR 0.142.112.681
-[^41]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. L 166 vom 30.4.2004, S. 1; eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.1.
-[^42]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (mit Anhängen); eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.11.
-[^43]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
-[^44]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
-[^45]: SR 0.632.31
-[^46]: SR 830.1
-[^47]: SR 831.10
-[^48]: Siehe heute: Art. 49b.
-[^49]: Eingefügt durch Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5521; BBl 2016 157).
+[^33]: Ausdruck gemäss Anhang Ziff. 35 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^34]: SR 837.0
+[^35]: SR 836.1
+[^36]: SR 831.20
+[^37]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
+[^38]: SR 830.1
+[^39]: SR 831.10
+[^40]: Fassung gemäss Anhang Ziff. 9 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^41]: SR 0.142.112.681
+[^42]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. L 166 vom 30.4.2004, S. 1; eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.1.
+[^43]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (mit Anhängen); eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.11.
+[^44]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
+[^45]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern.
+[^46]: SR 0.632.31
+[^47]: SR 830.1
+[^48]: SR 831.10
+[^49]: Siehe heute: Art. 49b.
 [^50]: Eingefügt durch Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5521; BBl 2016 157).
-[^51]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
+[^51]: Eingefügt durch Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5521; BBl 2016 157).
 [^52]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
-[^53]: SR 830.1
-[^54]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
-[^55]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
-[^56]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3973; BBl 2009 5991 6009).
-[^57]: BRB vom 31. Okt. 2007
-[^58]: Die Änderungen können unter AS 2008 131 konsultiert werden.
+[^53]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (AS 2010 4491; BBl 2009 6101). Fassung gemäss Anhang Ziff. 35 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^54]: SR 830.1
+[^55]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2775; BBl 2019 1019).
+[^56]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4491; BBl 2009 6101).
+[^57]: Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3973; BBl 2009 5991, 6009).
+[^58]: BRB vom 31. Okt. 2007
+[^59]: Die Änderungen können unter AS 2008 131 konsultiert werden.
