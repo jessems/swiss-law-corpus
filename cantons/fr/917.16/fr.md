@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "fr"
-version: "2021-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8567/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant les subventions cantonales en faveur d'améliorations foncières
 
-du 19.12.1995 (version entrée en vigueur le 01.04.2021)
+du 19.12.1995 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -48,7 +48,7 @@ Arrête:
 
 <sup>2<sup>bis</sup></sup> Les décisions d'octroi de subventions ne peuvent en principe être prises que dans les limites des crédits budgétaires approuvés par le Grand Conseil.
 
-<sup>3</sup> Lorsque les crédits disponibles ne suffisent pas à couvrir toutes les demandes de subventions, le Service de l'agriculture établit un ordre de priorités, qui s'applique aux demandes pendantes et à celles qui seront déposées ultérieurement.
+<sup>3</sup> Lorsque les crédits disponibles ne suffisent pas à couvrir toutes les demandes de subventions, Grangeneuve établit un ordre de priorités, qui s'applique aux demandes pendantes et à celles qui seront déposées ultérieurement.
 
 ###### Art. 3
 
@@ -67,7 +67,7 @@ Arrête:
 
 ###### Art. 4a
 
-<sup>1</sup> La Direction des institutions, de l'agriculture et des forêts peut déléguer au Service de l'agriculture la compétence de statuer sur les subventions lorsque leur montant n'excède pas 50'000 francs.
+<sup>1</sup> La Direction des institutions, de l'agriculture et des forêts peut déléguer à Grangeneuve la compétence de statuer sur les subventions lorsque leur montant n'excède pas 50'000 francs.
 
 <sup>2</sup> Les demandes de subventions sont soumises pour préavis à la Commission pour l'amélioration des structures en agriculture si le montant de la subvention est supérieur à 150'000 francs ou, lorsque plusieurs aides peuvent être octroyées pour le même objet (aide combinée), si le montant global excède 250'000 francs.
 
@@ -182,6 +182,8 @@ BL/AGS 1995 f 639 / d 637
 | 11.11.2013 | Art. 9 | modifié | 01.01.2014 | 2013_114 |
 | 11.11.2013 | Art. 10a | introduit | 01.01.2014 | 2013_114 |
 | 02.03.2021 | Art. 7 al. 3 | introduit | 01.04.2021 | 2021_030 |
+| 14.12.2021 | Art. 2 al. 3 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 4a al. 1 | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
@@ -193,8 +195,10 @@ BL/AGS 1995 f 639 / d 637
 | Art. 2 | modifié | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 2 | modifié | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 2 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 2 al. 3 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 3 | modifié | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 4a | introduit | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 4a al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 5 | modifié | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 5 | modifié | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 6 | modifié | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "de"
-version: "2021-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8567/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Kantonsbeiträge an die Bodenverbesserungen
 
-vom 19.12.1995 (Fassung in Kraft getreten am 01.04.2021)
+vom 19.12.1995 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -48,7 +48,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Die Entscheide über die Gewährung von Beiträgen können grundsätzlich nur im Rahmen der vom Grossen Rat genehmigten Voranschlagskredite getroffen werden.
 
-<sup>3</sup> Reichen die verfügbaren Kredite nicht zur Finanzierung aller Beitragsgesuche aus, so legt das Amt für Landwirtschaft die Prioritäten für die hängigen und die später eingereichten Gesuche fest.
+<sup>3</sup> Reichen die verfügbaren Kredite nicht zur Finanzierung aller Beitragsgesuche aus, so legt Grangeneuve die Prioritäten für die hängigen und die später eingereichten Gesuche fest.
 
 ###### Art. 3
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### Art. 4a
 
-<sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft kann dem Amt für Landwirtschaft die Zuständigkeit übertragen, über Gesuche bis 50'000 Franken zu entscheiden.
+<sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft kann Grangeneuve die Zuständigkeit übertragen, über Gesuche bis 50'000 Franken zu entscheiden.
 
 <sup>2</sup> Die Beitragsgesuche werden der Kommission für die Strukturverbesserungen in der Landwirtschaft zur Stellungnahme unterbreitet, wenn es sich um Beträge von über 150'000 Franken handelt, oder, wenn für das gleiche Objekt mehrere Hilfen gewährt werden können (kombinierte Finanzhilfe), der Gesamtbetrag mehr als 250'000 Franken beträgt.
 
@@ -182,6 +182,8 @@ BL/AGS 1995 f 639 / d 637
 | 11.11.2013 | Art. 9 | geändert | 01.01.2014 | 2013_114 |
 | 11.11.2013 | Art. 10a | eingefügt | 01.01.2014 | 2013_114 |
 | 02.03.2021 | Art. 7 Abs. 3 | eingefügt | 01.04.2021 | 2021_030 |
+| 14.12.2021 | Art. 2 Abs. 3 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 4a Abs. 1 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -193,8 +195,10 @@ BL/AGS 1995 f 639 / d 637
 | Art. 2 | geändert | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 2 | geändert | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 2 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 2 Abs. 3 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 3 | geändert | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 4a | eingefügt | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 4a Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 5 | geändert | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 5 | geändert | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 6 | geändert | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
