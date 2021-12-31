@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "10.22"
 title: "Verordnung über die Unterstützung von Initiativen zur Förderung der Zweisprachigkeit"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/220286/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/225601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6687"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.22
 Verordnung über die Unterstützung von Initiativen zur
 Förderung der Zweisprachigkeit
-vom 05.06.2018 (Fassung in Kraft getreten am 01.07.2018)
+vom 05.06.2018 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 Abs. 4, 2. Satz, der Verfassung des Kantons Freiburg
@@ -34,7 +34,6 @@ durchgeführten Massnahmen (insbesondere denjenigen, die mit der Unterstützung 
 dadurch gefördert, dass Initiativen von Akteuren, die ausserhalb der kantonalen Verwaltung stehen, unterstützt werden. Das ist das Ziel dieser Verordnung.
 Diese Finanzhilfen müssen den geltenden Rechtsvorschriften über Subventionen entsprechen, insbesondere denjenigen über die Finanzkraft und die eigenen Bemühungen der Empfängerinnen und Empfänger, die verfügbaren Mittel und den fehlenden Anspruch auf die Gewährung einer Hilfe des Bundes.
 Auf Antrag der Staatskanzlei und der Direktion der Institutionen und der
-
 1
 
 Unterstützung von Initiativen zur Förderung der Zweisprachigkeit – V
@@ -76,27 +75,31 @@ Ein Gesuch um Finanzhilfe können sowohl öffentliche als auch private Akteure w
 Einheiten der kantonalen Verwaltung sind davon ausgeschlossen.
 2
 Die Mittel werden im Rahmen des verfügbaren Voranschlags und unter Bezugnahme auf die in der Spezialgesetzgebung festgelegten Ziele vergeben.
-Art. 4
-Finanzierung
-1
-Der jährliche Betrag der Finanzhilfen wird in den Voranschlag der Staatskanzlei aufgenommen.
+
 2
 
 Unterstützung von Initiativen zur Förderung der Zweisprachigkeit – V
 
 10.22
 
+Art. 4
+Finanzierung
+1
+Der jährliche Betrag der Finanzhilfen wird in den Voranschlag des Amts für
+institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (das
+Amt) aufgenommen.
 Art. 5
 Verfahren
 1
-Die Staatskanzlei sorgt für die Information der Öffentlichkeit über die in
-dieser Verordnung vorgesehenen Finanzhilfen zur Förderung der Zweisprachigkeit.
+Das Amt sorgt für die Information der Öffentlichkeit über die in dieser Verordnung vorgesehenen Finanzhilfen zur Förderung der Zweisprachigkeit.
 2
-Gesuche sind an die Staatskanzlei zu richten. Diese holt die Stellungnahme
-der von der Tätigkeit, die subventioniert werden soll, direkt betroffenen Verwaltungseinheiten ein.
+Gesuche sind an das Amt zu richten. Dieses holt die Stellungnahme der von
+der Tätigkeit, die subventioniert werden soll, direkt betroffenen Verwaltungseinheiten ein.
 3
-Die Staatskanzlei entscheidet regelmässig über die eingegangen Gesuche.
-Wenn der für eine Tätigkeit geplante Betrag ihre Finanzkompetenzen übersteigt, ist der Staatsrat für den Entscheid zuständig.
+Die Verteilung der Finanzhilfen wird von der Direktion der Institutionen
+und der Land- und Forstwirtschaft auf Antrag des Amts festgelegt. Wenn der
+für eine Tätigkeit geplante Betrag ihre Finanzkompetenzen übersteigt, ist der
+Staatsrat für den Entscheid zuständig.
 4
 Diese Verordnung gibt keinen Anspruch auf einen staatlichen Beitrag und
 dessen Erneuerung.
@@ -120,29 +123,73 @@ Unterstützung von Initiativen zur Förderung der Zweisprachigkeit – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 05.06.2018
+31.01.2023
+31.01.2023
+31.01.2023
+31.01.2023
 
 Berührtes Element
 Erlass
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.07.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
 2018_039
+2023_008
+2023_008
+2023_008
+2023_008
+
+Inkrafttreten
+01.07.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2018_039
+2023_008
+2023_008
+2023_008
+2023_008
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 05.06.2018
+31.01.2023
+31.01.2023
+31.01.2023
+31.01.2023
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.07.2018
-2018_039

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "10.22"
 title: "Verordnung über die Unterstützung von Initiativen zur Förderung der Zweisprachigkeit"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/220286/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/225601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6687"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.22
 Ordonnance sur le soutien aux initiatives en faveur du
 bilinguisme
-du 05.06.2018 (version entrée en vigueur le 01.07.2018)
+du 05.06.2018 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 6 al. 4, 2e phr., de la Constitution du canton de Fribourg du 16
@@ -74,26 +74,27 @@ Les moyens sont octroyés dans la mesure du budget disponible et en se référan
 Art. 4
 Financement
 1
-Le montant annuel des aides financières est prévu au budget de la Chancellerie d'Etat.
-Art. 5
-Procédure
-1
-La Chancellerie d'Etat pourvoit à l'information du public sur les aides financières en faveur du bilinguisme prévues par la présente ordonnance.
+Le montant annuel des aides financières est prévu au budget du Service des
+affaires institutionnelles, des naturalisations et de l'état civil (ci-après: le Service).
+
 2
 
 Soutien aux initiatives en faveur du bilinguisme – O
 
 10.22
 
-Les demandes sont adressées à la Chancellerie d'Etat. Celle-ci prend le préavis des unités administratives directement concernées par l'activité à subventionner.
+Art. 5
+Procédure
+1
+Le Service pourvoit à l'information du public sur les aides financières en faveur du bilinguisme prévues par la présente ordonnance.
+2
+Les demandes sont adressées au Service. Celui-ci prend le préavis des unités administratives directement concernées par l'activité à subventionner.
 3
-La Chancellerie d'Etat statue, périodiquement, sur les demandes reçues. Si
-le montant envisagé pour une activité dépasse ses compétences financières, la
-décision relève du Conseil d'Etat.
+La répartition des aides est fixée par la Direction des institutions, de l'agri culture et des forêts, sur proposition du Service. Si le montant envisagé pour
+une activité dépasse ses compétences financières, la décision relève du
+Conseil d'Etat.
 4
 La présente ordonnance ne confère pas de droit à l'obtention d'une subvention.
-2
-
 Art. 6
 Modification
 1
@@ -116,38 +117,78 @@ Adoption
 Elément touché
 
 05.06.2018
+31.01.2023
+31.01.2023
+31.01.2023
+31.01.2023
 
 Acte
+Art. 4 al. 1
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
 01.07.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2018_039
+2023_008
+2023_008
+2023_008
+2023_008
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 4 al. 1
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 05.06.2018
+31.01.2023
+31.01.2023
+31.01.2023
+31.01.2023
 
 4
 
 2018_039
+2023_008
+2023_008
+2023_008
+2023_008
