@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/6326/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/7049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsreglement zum Gesetz über die Bodenverbesserungen
 
-vom 11.08.1992 (Fassung in Kraft getreten am 01.04.2019)
+vom 11.08.1992 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Weisungen (Art. 5 und 7 BVG)
 
-<sup>1</sup> Das Amt für Landwirtschaft oder das Amt für Wald und Natur (das zuständige Amt) kann Weisungen in bezug auf den technischen und administrativen Bereich, die Honorare, die Buchhaltung usw. erlassen, um die rationelle Ausführung aller Haupt- und Nebenarbeiten zu gewährleisten.
+<sup>1</sup> Grangeneuve oder das Amt für Wald und Natur (das zuständige Amt) kann Weisungen in Bezug auf den technischen und administrativen Bereich, die Honorare, die Buchhaltung usw. erlassen, um die rationelle Ausführung aller Haupt- und Nebenarbeiten zu gewährleisten.
 
 <sup>2</sup> …
 
@@ -213,7 +213,7 @@ beschliesst:
 
 ###### Art. 28 Holzschläge (Art. 86 BVG)
 
-<sup>1</sup> Wer Einzelbäume fällen oder Hecken beseitigen will, braucht eine Bewilligung des Amtes für Landwirtschaft; für das Säubern von Waldrändern ist die Bewilligung des Amtes für Wald und Natur erforderlich.
+<sup>1</sup> Wer Einzelbäume fällen oder Hecken beseitigen will, braucht eine Bewilligung von Grangeneuve; für das Säubern von Waldrändern ist die Bewilligung des Amtes für Wald und Natur erforderlich.
 
 <sup>2</sup> Der Eigentümer muss sein schriftliches Gesuch um Bewilligung vor dem 1. Oktober an das zuständige Amt richten.
 
@@ -227,7 +227,7 @@ beschliesst:
 - b) durch zweimalige Veröffentlichung im Amtsblatt, das erste Mal sogleich nach der Auflage des Perimeters der Körperschaft, das zweite Mal einen Monat später, und
 - c) bis zum Ablauf der Frist für die Geltendmachung der Rechte: durch öffentlichen Anschlag in den betroffenen Gemeinden und in den Nachbargemeinden.
 
-<sup>2</sup> Der Artikel 19 Absatz 4 des Ausführungsreglements vom 9. Dezember 1986 zum Gesetz über das Grundbuch ist in bezug auf den Inhalt der Bekanntmachung sinngemäss anwendbar.
+<sup>2</sup> Der Artikel 19 Absatz 4 des Ausführungsreglements vom 9. Dezember 1986 zum Gesetz über das Grundbuch ist in Bezug auf den Inhalt der Bekanntmachung sinngemäss anwendbar.
 
 ###### Art. 30 Mutationen (Art. 88 BVG)
 
@@ -255,7 +255,7 @@ beschliesst:
 
 <sup>2</sup> Überschreitet die Differenz zwischen der Fläche gemäss Güterzusammenlegung und der im Grundbuch eingetragenen Fläche die übliche Toleranzgrenze, so ist die Fläche gemäss Güterzusammenlegung in Form einer Bemerkung in der Liegenschaftsbeschreibung des Grundbuchs einzutragen.
 
-<sup>3</sup> Diese Eintragung untersteht der Genehmigung des Amtes für Vermessung und Geomatik und des Amtes für Landwirtschaft.
+<sup>3</sup> Diese Eintragung untersteht der Genehmigung des Amtes für Vermessung und Geomatik und von Grangeneuve.
 
 ###### Art. 34 Alter Zustand (Art. 91 BVG) – Auflage (Art. 120 Abs. 1 Bst. b BVG)
 
@@ -474,7 +474,7 @@ beschliesst:
 
 ###### Art. 67 Gewinnbringende Veräusserung (Art. 179 Abs. 2 und Abs. 4 BVG)
 
-<sup>1</sup> Das Amt für Landwirtschaft fordert die vollständige oder teilweise Rückerstattung der eidgenössischen und kantonalen Beiträge, wenn landwirtschaftliche Hochbauten, für die öffentliche Beiträge gewährt wurden, innert zwanzig Jahren seit der Auszahlung der letzten Beitragsrate gewinnbringend veräussert werden.
+<sup>1</sup> Grangeneuve fordert die vollständige oder teilweise Rückerstattung der eidgenössischen und kantonalen Beiträge, wenn landwirtschaftliche Hochbauten, für die öffentliche Beiträge gewährt wurden, innert zwanzig Jahren seit der Auszahlung der letzten Beitragsrate gewinnbringend veräussert werden.
 
 # 4 Erhaltung der Bodenverbesserung
 
@@ -579,7 +579,7 @@ beschliesst:
 
 ###### Art. 85a Entschädigung
 
-<sup>1</sup> Die Mitglieder und die Sekretärin oder der Sekretär der Rekurskommission erhalten die gleichen Entschädigungen wie die nichtständigen Mitglieder der Gerichtsbehörden. Die Auszahlung der Entschädigung an die Betroffenen wird vom Amt für Landwirtschaft angewiesen.
+<sup>1</sup> Die Mitglieder und die Sekretärin oder der Sekretär der Rekurskommission erhalten die gleichen Entschädigungen wie die nichtständigen Mitglieder der Gerichtsbehörden. Die Auszahlung der Entschädigung an die Betroffenen wird von Grangeneuve angewiesen.
 
 ###### Art. 86 Kosten und Erhebung
 
@@ -636,6 +636,12 @@ BL/AGS 1992 f 294 / d 294
 | 27.03.2007 | Art. 85a | geändert | 01.03.2007 | 2007_044 |
 | 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 28 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 1 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 28 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 29 Abs. 2 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 33 Abs. 3 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 67 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 85a Abs. 1 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -646,6 +652,7 @@ BL/AGS 1992 f 294 / d 294
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 3 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | aufgehoben | 27.03.2007 | 01.03.2007 | 2007_044 |
@@ -654,12 +661,17 @@ BL/AGS 1992 f 294 / d 294
 | Art. 28 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 28 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 28 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 29 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 33 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 33 Abs. 3 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 47 | geändert | 22.03.2005 | 01.04.2005 | 2005_036 |
 | Art. 52 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 54 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 67 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 67 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 74 | aufgehoben | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 85a | eingefügt | 22.03.2005 | 01.04.2005 | 2005_036 |
 | Art. 85a | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 85a Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
