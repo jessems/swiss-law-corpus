@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/194073/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 V A/11/1
 Polizeigesetz *
 (PolG)
-Vom 6. Mai 2007 (Stand 1. Januar 2017)
+Vom 6. Mai 2007 (Stand 1. Januar 2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -830,16 +830,32 @@ Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte fehlt, werden die
 über sie erhobenen Personendaten gelöscht.
 1
 
+Art. 32c * Datenschutzberatung
+Die Kantonspolizei bezeichnet eine für die Datenschutzberatung zuständige Person.
+1
+
 15
 
 V A/11/1
+Diese hat folgende Aufgaben:
+a.
+sie berät und unterstützt die Mitarbeitenden der Kantonspolizei
+bei der Bearbeitung von Personendaten;
+b.
+sie nimmt Datenschutz-Folgenabschätzungen gemäss dem kantonalen Datenschutzrecht vor;
+c.
+sie ist Ansprechperson der oder des Beauftragten für Datenschutz
+und arbeitet mit dieser oder diesem zusammen.
+2
+
 Art. 33
 
 Weitere Bestimmungen *
 
 Der Regierungsrat erlässt nähere ausführende Bestimmungen, insbesondere zum Zweck und Inhalt der Datenbearbeitung, zur Zugriffsberechtigung,
 zum Datenaustausch mit anderen Behörden und zur Aufbewahrungsdauer
-und Löschung von Daten und Aufzeichnungen. *
+und Löschung von Daten und Aufzeichnungen. Die Kantonspolizei führt ein
+Register über ihre Datenbearbeitungstätigkeiten. *
 2
 …… *
 1
@@ -871,6 +887,13 @@ die in Artikel 50 Absatz 1 Personalgesetz1) aufgeführten Sanktionen in
 Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
 1
 
+1)
+
+16
+
+GS II A/6/1
+
+V A/11/1
 7. Ortsgemeinden
 Art. 36
 
@@ -880,18 +903,11 @@ Der Kantonspolizei obliegt die Erfüllung der Gesamtheit ihrer Aufgaben auf
 dem ganzen Kantonsgebiet.
 1
 
-1)
-
-16
-
-GS II A/6/1
-
-V A/11/1
 Art. 37
 
 Kontrolle und Überwachung des ruhenden Verkehrs
 
-Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr 2) durch das zuständige Departement
+Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr 1) durch das zuständige Departement
 die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf
 ihrem Gemeindegebiet erteilt werden.
 1
@@ -916,7 +932,7 @@ Art. 39
 Schadenersatz
 
 Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung
-der Gemeinwesen und ihrer Amtsträger 3) für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
+der Gemeinwesen und ihrer Amtsträger 2) für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
 2
 Personen, die der Kantonspolizei bei der Erfüllung ihrer Aufgaben Hilfe leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung dieser
 Tätigkeit erleiden, sofern sie diesen Schaden nicht vorsätzlich oder grobfahrlässig verursachen.
@@ -925,6 +941,15 @@ Der Kanton nimmt im Umfang seiner Schadenersatzleistung Rückgriff auf
 Dritte, die für den Schaden haften.
 1
 
+1)
+2)
+
+GS VII D/11/1
+GS II F/2
+
+17
+
+V A/11/1
 9. Private Sicherheitsdienstleistungen *
 Art. 40
 
@@ -938,19 +963,7 @@ der Polizei die Gefährdung oder Verletzung bedeutsamer Rechtsgüter zu melden, 
 b. *
 der Polizei auf Verlangen Auskunft über getroffene und geplante
 Einsatzmassnahmen zu erteilen;
-1
-
-2)
-3)
-
-GS VII D/11/1
-GS II F/2
-
-17
-
-V A/11/1
 c. *
-
 über ihre Wahrnehmungen aus den Tätigkeitsbereichen der Polizei
 Stillschweigen zu bewahren;
 d. *
@@ -959,6 +972,8 @@ und bei gemeinsamen Einsätzen mit ihnen zusammenzuarbeiten.
 2
 Die Erscheinung der privaten Sicherheitsdienstleister in der Öffentlichkeit
 darf zu keiner Verwechslung mit staatlichen Behörden und Institutionen Anlass geben. Das Sicherheitsgefühl der Bevölkerung beeinträchtigende Werbung ist untersagt. *
+1
+
 Art. 41
 
 Bewilligung
@@ -993,6 +1008,9 @@ In leichteren Fällen kann ein Verweis ausgesprochen werden. *
 Gerichts- und Verwaltungsbehörden melden der zuständigen Verwaltungsbehörde den Eintritt von Verbotsgründen. *
 1
 
+18
+
+V A/11/1
 Art. 43
 
 Aufsicht *
@@ -1009,9 +1027,6 @@ die mit einer Bewilligung verbundenen Pflichten verstösst, wird mit Busse
 bestraft. Fahrlässigkeit, Versuch und Gehilfenschaft sind strafbar.
 1
 
-18
-
-V A/11/1
 10. Rechtsschutz
 Art. 44
 Wer ein schutzwürdiges Interesse hat, kann gegen die Anordnung und
@@ -1042,25 +1057,29 @@ Art. 46
 
 Änderung bisherigen Rechts2)
 
+1)
+2)
+
+GS III G/1
+Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+
+19
+
+V A/11/1
 Art. 47
+1
 
 Inkrafttreten
-
-1
 
 Der Regierungsrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens: 1. Mai 20083)
 
-1)
-2)
 3)
 
-GS III G/1
-Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-B des RR vom 29. April 2008
+20
 
-19
+B des RR vom 29. April 2008
 
 V A/11/1
 
@@ -1445,7 +1464,7 @@ eingefügt
 
 SBE 2016 14
 
-20
+21
 
 V A/11/1
 Beschluss
@@ -1668,7 +1687,27 @@ eingefügt
 
 SBE 2016 14
 
-21
+05.09.2021
+
+01.01.2022
+
+Art. 32c
+
+eingefügt
+
+SBE 2021 31
+
+05.09.2021
+
+01.01.2022
+
+Art. 33 Abs. 1
+
+geändert
+
+SBE 2021 31
+
+22
 
 V A/11/1
 
@@ -1983,6 +2022,16 @@ eingefügt
 
 SBE 2016 14
 
+Art. 32c
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 31
+
 Art. 33
 
 01.05.2016
@@ -2002,6 +2051,16 @@ Art. 33 Abs. 1
 geändert
 
 SBE 2016 14
+
+Art. 33 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 31
 
 Art. 33 Abs. 2
 
@@ -2033,6 +2092,19 @@ geändert
 
 SBE 2014 41
 
+23
+
+V A/11/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 40 Abs. 1
 
 04.05.2014
@@ -2052,19 +2124,6 @@ Art. 40 Abs. 1, a.
 geändert
 
 SBE 2014 41
-
-22
-
-V A/11/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 40 Abs. 1, b.
 
@@ -2276,4 +2335,4 @@ aufgehoben
 
 SBE 2014 41
 
-23
+24
