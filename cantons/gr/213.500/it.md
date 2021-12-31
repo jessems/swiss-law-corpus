@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "it"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/211114/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211696/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sullo stato civile del Cantone dei Grigioni
 (OSCC)
-del 20 marzo 2007 (stato 1 dicembre 2021)
+del 20 marzo 2007 (stato 1 gennaio 2022)
 
 emanata dal Governo il 20 marzo 2007
 visti l'art. 45 della Costituzione cantonale1) e l'art. 20 della legge d'introduzione al
@@ -24,7 +24,7 @@ Art. 1
 Circondari dello stato civile
 1
 L'ente responsabile di un circondario dello stato civile (ente responsabile) disciplina l'organizzazione e la ripartizione delle spese amministrative in un accordo. Tale
-accordo va portato a conoscenza dell'autorità cantonale di vigilanza. *
+accordo va portato a conoscenza dell'Ufficio della migrazione e del diritto civile. *
 2
 Vengono definiti circondari dello stato civile: *
 1. * Albula con sede dell'ufficio a Tiefencastel, comprendente la Regione Albula;
@@ -51,6 +51,11 @@ CSC 210.100
 11. * Viamala con sede dell'ufficio a Thusis, comprendente la Regione Viamala.
 12. * …
 13. * …
+Art. 1a *
+Ufficio dello stato civile speciale
+1
+Il Cantone gestisce un ufficio dello stato civile speciale con sede a Coira.
+Quest'ultimo è annesso all'Ufficio della migrazione e del diritto civile.
 Art. 2
 Lingua ufficiale
 1
@@ -68,19 +73,21 @@ Ufficiale dello stato civile
 1
 Gli ufficiali dello stato civile che non sono in possesso dell'attestato professionale
 richiesto dal diritto federale, devono conseguirlo entro tre anni dalla nomina. In casi
-eccezionali motivati, l'autorità cantonale di vigilanza può prolungare questo termine.
+eccezionali motivati, l'Ufficio della migrazione e del diritto civile può prolungare
+questo termine. *
 Art. 4
 2. Supplenza
 1
 Con il consenso dell'ente responsabile, a un ufficiale dello stato civile può essere
 affidata la supplenza per un altro circondario dello stato civile. *
 2
-Se esistono circostanze particolari l'autorità cantonale di vigilanza designa un supplente straordinario. La sfera di attività può essere adeguata alle circostanze particolari.
+Se esistono circostanze particolari, l'Ufficio della migrazione e del diritto civile designa un supplente straordinario. La sfera di attività può essere adeguata alle circostanze particolari. *
 Art. 5
 3. Corsi di perfezionamento e di istruzione
 1
-L'autorità cantonale di vigilanza organizza secondo necessità corsi di perfezionamento e di istruzione per ufficiali dello stato civile. Essa può demandare questo
-compito anche a un'altra istituzione.
+L'Ufficio della migrazione e del diritto civile organizza secondo necessità corsi di
+perfezionamento e di istruzione per ufficiali dello stato civile. Esso può demandare
+questo compito anche a un'altra istituzione. *
 2
 La partecipazione è obbligatoria per tutti gli ufficiali dello stato civile.
 Art. 6
@@ -89,15 +96,17 @@ Locali e orari d'apertura
 L'ente responsabile mette a disposizione dell'ufficio dello stato civile perlomeno un
 locale dignitoso per lo svolgimento di matrimoni e per la documentazione di unioni
 domestiche registrate, nonché locali adeguati per le altre attività dello stato civile. *
+
 2
+
+213.500
+2
+
 Esso stabilisce gli orari d'apertura dell'ufficio dello stato civile e gli orari nei quali
 è possibile unire in matrimonio gli sposi e documentare unioni domestiche registrate. *
 3
 Esso fissa un sabato al mese nel quale è possibile celebrare matrimoni e documentare unioni domestiche registrate. I locali designati vanno considerati a seconda del
-bisogno. In caso di controversie decide l'autorità di vigilanza. *
-2
-
-213.500
+bisogno. In caso di controversie decide l'Ufficio della migrazione e del diritto civile. *
 Art. 6a *
 Esenzione da tasse
 1
@@ -133,21 +142,6 @@ Art. 9
 La tariffa oraria per il trasferimento nel registro dello stato civile informatizzato di
 iscrizioni a registro grossolanamente errate ammonta a 60 franchi.
 
-2. Attività
-Art. 10
-
-Documentazione
-1. Competenza
-1
-Sono competenti per la documentazione di cambiamenti dello stato civile:
-a)
-l'ufficio dello stato civile competente per il luogo di attinenza per:
-1.
-decisioni estere,
-2.
-documenti esteri,
-3.
-decisioni amministrative della Confederazione,
 1)
 
 CSC 171.200
@@ -155,6 +149,19 @@ CSC 171.200
 3
 
 213.500
+2. Attività
+Art. 10
+
+Documentazione
+1. Competenza dell'ufficio dello stato civile *
+1
+Fatto salvo l'articolo 10a, è competente per la documentazione di cambiamenti dello stato civile: *
+a)
+l'ufficio dello stato civile competente per il luogo di attinenza per:
+1. * decisioni estere,
+2. * documenti esteri,
+3.
+decisioni amministrative della Confederazione,
 4. * …
 5.
 naturalizzazioni (nel nuovo luogo di attinenza),
@@ -163,60 +170,75 @@ svincoli dall'attinenza (nel precedente luogo di attinenza),
 7. * curatele generali e loro annullamento;
 b)
 l'ufficio dello stato civile competente nel luogo della decisione per:
-1.
-sentenze giudiziarie emanate in Svizzera (nella sede del tribunale di prima istanza),
-2. * cambiamenti di nome,
-3. * riconoscimenti testamentari di bambini,
-4. * decisioni d'adozione delle autorità di protezione dei minori e degli adulti.
+1. * sentenze giudiziarie emanate in Svizzera (nella sede del tribunale di prima istanza).
+2. * …
+3. * …
+4. * …
 2
-Negli altri casi la competenza spetta all'ufficio dello stato civile del domicilio
-dell'interessato oppure all'ufficio dello stato civile che dovrà in seguito procedere a
-un ulteriore atto d'ufficio. *
+Negli altri casi e fatto salvo l'articolo 10a, la competenza spetta all'ufficio dello stato civile del domicilio dell'interessato oppure all'ufficio dello stato civile che dovrà
+in seguito procedere a un ulteriore atto d'ufficio. *
+Art. 10a *
+2. Competenza dell'ufficio dello stato civile speciale
+1
+L'ufficio dello stato civile speciale è competente per la documentazione di cambia menti dello stato civile nei casi seguenti:
+a)
+decisioni d'adozione dell'Autorità di protezione dei minori e degli adulti dei
+Grigioni;
+b)
+decisioni d'adozione prese all'estero;
+c)
+decisioni di cambiamento di nome prese dall'autorità cantonale;
+d)
+cambiamenti di nome e dichiarazioni concernenti il cognome effettuati
+all'estero;
+e)
+dichiarazioni di annullamento di naturalizzazioni;
+f)
+riconoscimento testamentario di figli;
+g)
+dichiarazione di scomparsa e relativa revoca sulla base di decisioni cantonali o
+estere.
+
+4
+
+213.500
 Art. 11 *
 2. Comunicazione di decisioni giudiziarie e amministrative
 1
-I tribunali e le autorità amministrative comunicano immediatamente all'ufficio dello stato civile competente secondo l'articolo 10 le loro decisioni passate in giudicato
-che comportano una modifica dello stato civile (art. 43 cpv. 3 e 5 OSC1)).
+I tribunali e le autorità amministrative comunicano immediatamente all'ufficio
+competente secondo l'articolo 10 e l'articolo 10a le loro decisioni passate in giudicato che comportano una modifica dello stato civile (art. 43 cpv. 3 e 5 OSC1)). *
 Art. 12
 
-Partecipazione dell'autorità cantonale di vigilanza
-1. Fatti di stato civile in Svizzera con un legame con l'estero
+Partecipazione dell'Ufficio della migrazione e del diritto civile
+1. Fatti di stato civile in Svizzera con un legame con l'estero *
 1
-L'ufficio dello stato civile sottopone all'autorità cantonale di vigilanza gli atti per
-esame, qualora una persona straniera venga iscritta nel registro dello stato civile.
-L'autorità di vigilanza può: *
+L'ufficio dello stato civile sottopone all'Ufficio della migrazione e del diritto civile
+gli atti per esame, qualora una persona straniera venga iscritta nel registro dello stato
+civile. L'Ufficio della migrazione e del diritto civile può: *
 a)
 stabilire eccezioni all'obbligo di esame degli atti;
 b)
 sottoporre altri casi all'obbligo di esame degli atti.
 2
-L'autorità cantonale di vigilanza può esonerare totalmente o parzialmente da questo
-obbligo un ufficio dello stato civile.
+L'Ufficio della migrazione e del diritto civile può esonerare totalmente o parzialmente da questo obbligo un ufficio dello stato civile. *
 Art. 13
 2. Fatti di stato civile all'estero
 1
-L'autorità cantonale di vigilanza trasmette i documenti di stato civile esteri, muniti
-della decisione di documentazione, al competente ufficio dello stato civile.
+A seconda della competenza, l'Ufficio della migrazione e del diritto civile trasmette
+i documenti di stato civile esteri, muniti della decisione di documentazione, a un ufficio dello stato civile oppure all'ufficio dello stato civile speciale. *
 2
-I documenti originali vengono archiviati dall'ufficio dello stato civile competente.
+I documenti originali vengono archiviati dall'ufficio che ha proceduto alla documentazione. *
 Art. 14 *
-
-1)
-
-4
-
-RS 211.112.2
 
 …
 
-213.500
 Art. 14a *
 
 Indicazione dell'origine in caso di attinenza (aggiunta tra parentesi)
 1. Richiesta
 1
 Richieste secondo l'articolo 71 capoverso 3 della legge sui comuni del Cantone dei
-Grigioni1) devono essere presentate su modulo ufficiale, allegando una fotocopia del
+Grigioni2) devono essere presentate su modulo ufficiale, allegando una fotocopia del
 passaporto o della carta d'identità, all'ufficio dello stato civile competente per il luogo di attinenza. Persone non residenti nel Cantone dei Grigioni devono inoltre allegare un certificato di domicilio. *
 2
 I coniugi o le persone che vivono in unione domestica registrata possono presentare richiesta congiunta, se il comune di attinenza precedente che deve essere iscritto
@@ -229,7 +251,17 @@ b)
 hanno la stessa attinenza dei genitori richiedenti o del genitore richiedente; e
 c)
 è dato il consenso di chi detiene l'autorità parentale.
+1)
+2)
+
+RS 211.112.2
+CSC 175.050
+
+5
+
+213.500
 4
+
 A partire da 16 anni compiuti, i figli minorenni devono dichiarare per iscritto la
 propria volontà.
 Art. 14b *
@@ -238,44 +270,35 @@ Art. 14b *
 L'emolumento in caso di accoglimento della richiesta ammonta a 75 franchi per
 una persona singola e a 10 franchi di supplemento per ogni persona inclusa in una richiesta congiunta.
 2
-Per il resto sono applicabili le disposizioni dell'ordinanza sulle spese nelle procedure amministrative2).
+Per il resto sono applicabili le disposizioni dell'ordinanza sulle spese nelle procedure amministrative1).
 Art. 15
 Procedura di ricorso
 1
-La procedura di ricorso si conforma alle disposizioni della legge sulla giustizia amministrativa3) relative al ricorso amministrativo.
+La procedura di ricorso si conforma alle disposizioni della legge sulla giustizia amministrativa2) relative al ricorso amministrativo.
 
 3. Disposizioni finali
 Art. 16
 
-Modifica del diritto previgente4)
+Modifica del diritto previgente3)
 
 Art. 17
 Entrata in vigore, abrogazione del diritto previgente
 1
 La presente ordinanza entra in vigore il 1° aprile 2007.
+2
+A questa data viene abrogata l'ordinanza sullo stato civile (OSCC) del 1° febbraio
+20054).
 
 1)
 2)
 3)
 4)
 
-CSC 175.050
+6
+
 CSC 370.120
 CSC 370.100
 Le modifiche del diritto previgente non vengono indicate.
-
-5
-
-213.500
-2
-
-A questa data viene abrogata l'ordinanza sullo stato civile (OSCC) del 1° febbraio
-20055).
-
-5)
-
-6
-
 AGS 2005, FUC 354
 
 213.500
@@ -325,6 +348,24 @@ Decisione
 12.12.2017
 20.02.2018
 16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
 
 Entrata in vigore
 01.04.2007
@@ -369,7 +410,25 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.07.2018
+01.01.2022
 01.12.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elemento
 atto normativo
@@ -414,7 +473,25 @@ Art. 1 cpv. 2, 10.
 Art. 14a
 Art. 14b
 Art. 14a cpv. 1
+Art. 1 cpv. 1
 Art. 1 cpv. 2, 11.
+Art. 1a
+Art. 3 cpv. 1
+Art. 4 cpv. 2
+Art. 5 cpv. 1
+Art. 6 cpv. 3
+Art. 10
+Art. 10 cpv. 1
+Art. 10 cpv. 1, a), 1.
+Art. 10 cpv. 1, a), 2.
+Art. 10 cpv. 1, b), 1.
+Art. 10 cpv. 1, b), 2.
+Art. 10 cpv. 1, b), 3.
+Art. 10 cpv. 1, b), 4.
+Art. 10 cpv. 2
+Art. 10a
+Art. 11 cpv. 1
+Art. 12
 
 Cambiamento
 prima versione
@@ -460,6 +537,24 @@ introduzione
 introduzione
 modifica
 modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+introduzione
+modifica
+modifica titolo
 
 Rimando AGS
 2015-043
@@ -498,14 +593,66 @@ Rimando AGS
 2017-044
 2018-003
 2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
 
 7
+
+213.500
+Decisione
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+
+8
+
+Entrata in vigore
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Elemento
+Art. 12 cpv. 1
+Art. 12 cpv. 2
+Art. 13 cpv. 1
+Art. 13 cpv. 2
+
+Cambiamento
+modifica
+modifica
+modifica
+modifica
+
+Rimando AGS
+2021-040
+2021-040
+2021-040
+2021-040
 
 213.500
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
 Art. 1 cpv. 1
 Art. 1 cpv. 2
 Art. 1 cpv. 2, 1.
@@ -524,11 +671,16 @@ Art. 1 cpv. 2, 11.
 Art. 1 cpv. 2, 11.
 Art. 1 cpv. 2, 12.
 Art. 1 cpv. 2, 13.
+Art. 1a
 Art. 2 cpv. 1
 Art. 2 cpv. 2
+Art. 3 cpv. 1
 Art. 4 cpv. 1
+Art. 4 cpv. 2
+Art. 5 cpv. 1
 Art. 6 cpv. 1
 Art. 6 cpv. 2
+Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 6a
@@ -536,24 +688,35 @@ Art. 6a cpv. 1
 Art. 6a cpv. 2
 Art. 7 cpv. 1
 Art. 7a
+Art. 10
+Art. 10 cpv. 1
+Art. 10 cpv. 1, a), 1.
+Art. 10 cpv. 1, a), 2.
 Art. 10 cpv. 1, a), 4.
 Art. 10 cpv. 1, a), 7.
+Art. 10 cpv. 1, b), 1.
+Art. 10 cpv. 1, b), 2.
 Art. 10 cpv. 1, b), 2.
 Art. 10 cpv. 1, b), 3.
+Art. 10 cpv. 1, b), 3.
+Art. 10 cpv. 1, b), 4.
 Art. 10 cpv. 1, b), 4.
 Art. 10 cpv. 2
+Art. 10 cpv. 2
+Art. 10a
 Art. 11
+Art. 11 cpv. 1
+Art. 12
 Art. 12 cpv. 1
-Art. 14
-Art. 14a
-Art. 14a cpv. 1
-Art. 14b
-
-8
+Art. 12 cpv. 1
+Art. 12 cpv. 2
+Art. 13 cpv. 1
+Art. 13 cpv. 2
 
 Decisione
 20.03.2007
 01.12.2015
+16.11.2021
 20.12.2011
 01.12.2015
 01.12.2015
@@ -571,34 +734,52 @@ Decisione
 16.11.2021
 01.12.2015
 01.12.2015
+16.11.2021
 01.12.2015
 01.12.2015
+16.11.2021
 01.12.2015
+16.11.2021
+16.11.2021
 01.12.2015
 01.12.2015
 23.02.2010
 01.12.2015
+16.11.2021
 21.12.2010
 01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
 01.12.2015
 11.12.2012
+16.11.2021
 01.12.2015
+16.11.2021
 01.12.2015
+16.11.2021
 01.12.2015
+16.11.2021
 01.12.2015
+16.11.2021
+16.11.2021
 23.02.2010
+16.11.2021
+16.11.2021
 21.12.2010
-01.12.2015
-12.12.2017
-20.02.2018
-12.12.2017
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
 
 Entrata in vigore
 01.04.2007
 01.01.2016
+01.01.2022
 01.01.2012
 01.01.2016
 01.01.2016
@@ -616,30 +797,47 @@ Entrata in vigore
 01.12.2021
 01.01.2016
 01.01.2016
+01.01.2022
 01.01.2016
 01.01.2016
+01.01.2022
 01.01.2016
+01.01.2022
+01.01.2022
 01.01.2016
 01.01.2016
 01.04.2010
 01.01.2016
+01.01.2022
 01.01.2011
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2016
 01.01.2013
+01.01.2022
 01.01.2016
+01.01.2022
 01.01.2016
+01.01.2022
 01.01.2016
+01.01.2022
 01.01.2016
+01.01.2022
+01.01.2022
 01.04.2010
+01.01.2022
+01.01.2022
 01.01.2011
-01.01.2016
-01.01.2018
-01.07.2018
-01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Cambiamento
 prima versione
@@ -659,35 +857,54 @@ modifica
 modifica
 modifica
 modifica
-abrogazione
-abrogazione
 modifica
 abrogazione
+abrogazione
+introduzione
+modifica
+abrogazione
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
 introduzione
 modifica
+modifica
 introduzione
 modifica
 abrogazione
 modifica
 introduzione
+modifica titolo
+modifica
+modifica
+modifica
 abrogazione
 modifica
 modifica
 modifica
+abrogazione
+modifica
+abrogazione
 introduzione
+abrogazione
+introduzione
+modifica
 introduzione
 revisione totale
 modifica
-abrogazione
-introduzione
+modifica titolo
 modifica
-introduzione
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2015-043
+2021-040
 2015-043
 2015-043
 2015-043
@@ -704,21 +921,73 @@ Rimando AGS
 2021-040
 2015-043
 2015-043
+2021-040
+2015-043
+2015-043
+2021-040
+2015-043
+2021-040
+2021-040
+2015-043
+2015-043
+2015-043
+2021-040
 2015-043
 2015-043
 2015-043
 2015-043
+2021-040
+2021-040
+2021-040
+2021-040
 2015-043
+2021-040
 2015-043
+2021-040
 2015-043
+2021-040
 2015-043
+2021-040
 2015-043
-2015-043
-2015-043
-2015-043
-2015-043
-2015-043
-2015-043
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+
+9
+
+213.500
+Elemento
+Art. 14
+Art. 14a
+Art. 14a cpv. 1
+Art. 14b
+
+10
+
+Decisione
+01.12.2015
+12.12.2017
+20.02.2018
+12.12.2017
+
+Entrata in vigore
+01.01.2016
+01.01.2018
+01.07.2018
+01.01.2018
+
+Cambiamento
+abrogazione
+introduzione
+modifica
+introduzione
+
+Rimando AGS
 2015-043
 2017-044
 2018-003
