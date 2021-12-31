@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "180.51.5"
 title: "RÈGLEMENT sur la Commission consultative en matière religieuse"
 lang: "fr"
-version: "2015-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/971334e1-aeca-41cc-ac65-a418b7143bbb/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/180.51.5?id=edecab74-b9d7-469c-b9f0-707ffba60065"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24336"
 format: "portal-html"
 ---
@@ -71,7 +71,7 @@ arrête
 
 ###### Art. 7 Nomination[^3]
 
-<sup>1</sup> La Commission est composée de 7 à 9 experts en matière de religions, d'éthique ou d'insertion sociale.
+<sup>1</sup> La Commission est composée de 9 à 11 experts en matière de religions, d'éthique ou d'insertion sociale.
 
 <sup>2</sup> Ses membres sont nommés ad personam par le Conseil d'Etat.
 
@@ -85,7 +85,7 @@ arrête
 
 ###### Art. 9 Quorum[^4]
 
-<sup>1</sup> La Commission peut délibérer valablement en présence d'au moins cinq de ses membres.
+<sup>1</sup> La Commission peut délibérer valablement en présence d'au moins six de ses membres.
 
 ###### Art. 10 Majorité
 
