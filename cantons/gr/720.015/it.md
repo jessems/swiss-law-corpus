@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/211235/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211708/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legislazione sulle imposte
 (DELIG)
-del 27 novembre 2007 (stato 1 luglio 2021)
+del 27 novembre 2007 (stato 1 gennaio 2022)
 
 emanate dal Governo il 27 novembre 2007
 visti l'art. 182 cpv. 4 della legge federale del 14 dicembre 1990 sull'imposta federale
@@ -214,7 +214,7 @@ Art. 10c *
 1
 Sono esenti da imposta i proventi in base alla legge federale sulle prestazioni transitorie per i disoccupati anziani2).
 Art. 11
-6. Gettoni di presenza (art. 31 cpv. 2 LIG) *
+7. Gettoni di presenza (art. 31 cpv. 2 LIG) *
 1
 Per attività accessorie nell'interesse della collettività, a decorrere dal periodo fiscale
 2008 fa stato la seguente normativa:
@@ -237,14 +237,14 @@ quale spesa di conseguimento forfettaria. Spese di conseguimento superiori
 devono essere comprovate nell'insieme.
 
 Art. 11a *
-7. Ammortamenti e accantonamenti *
+8. Ammortamenti e accantonamenti *
 1
 Gli ammortamenti di cui all'articolo 32 capoverso 1 lettera a e all'articolo 81 capoverso 1 lettera b LIG, nonché gli accantonamenti di cui all'articolo 32 capoverso 1
 lettera b e all'articolo 81 capoverso 1 lettera c LIG vengono disciplinati negli allegati
 al presente atto normativo.
 Art. 12
 
-8. Riserve per spese di ricerca e di sviluppo
+9. Riserve per spese di ricerca e di sviluppo
 a) Principio *
 1
 Possono essere costituite riserve per la ricerca e lo sviluppo ai sensi dell'artico lo 32 capoverso 1 lettera c, rispettivamente dell'articolo 81 capoverso 1 lettera d
@@ -264,29 +264,51 @@ citato periodo di tempo non vengono sostenute spese per la ricerca e lo sviluppo
 Le spese di ricerca e sviluppo per prodotti o progetti per i quali è stata costituita
 una riserva devono essere contabilizzate a carico della riserva e non devono essere
 aggiunte al dispendio.
+Art. 14a *
+10. Sanzioni pecuniarie (art. 32 cpv. 1 lett. h, cpv. 2 e cpv. 3 LIG)
+1
+Chi svolge un'attività lucrativa indipendente può dedurre le spese giustificate
+dall'uso commerciale o professionale, specialmente le sanzioni finalizzate al prelievo
+dell'utile illecito, nella misura in cui non abbiano carattere penale.
+2
+Non sono deducibili segnatamente:
+a)
+i versamenti di retribuzioni corruttive ai sensi del diritto penale svizzero;
+b)
+le spese finalizzate a rendere possibili reati o che costituiscono la controprestazione per la commissione di reati;
+c)
+le multe e le pene pecuniarie;
+d)
+le sanzioni pecuniarie amministrative, nella misura in cui abbiano carattere
+penale.
+1)
+
+6
+
+CSC 720.000
+
+720.015
+3
+
+Se pronunciate da autorità penali o amministrative estere, le sanzioni di cui al ca poverso 2 lettera c e lettera d sono deducibili se:
+a)
+sono contrarie all'ordine pubblico svizzero; o
+b)
+il contribuente dimostra in modo plausibile di aver intrapreso tutto quanto si
+poteva ragionevolmente pretendere per conformarsi alla legge.
 Art. 15
-9. Sostituzioni di beni *
+11. Sostituzioni di beni *
 1
 Su domanda motivata, il periodo di due anni per l'ammortamento del bene sostituito ai sensi dell'articolo 33 capoverso 3, rispettivamente dell'articolo 84 capoverso 3
-LIG2) può essere esteso per un ulteriore anno. L'autorità di tassazione deve decidere
+LIG1) può essere esteso per un ulteriore anno. L'autorità di tassazione deve decidere
 in merito entro 60 giorni. Il risultato deve essere comunicato con una decisione, contro la quale si può presentare reclamo e ricorso.
 2
 Le domande a cui non si può dare seguito non sospendono il decorso del periodo di
 due anni secondo l'articolo 33 capoverso 3, rispettivamente l'articolo 84 capoverso 3
 LIG.
-
-1)
-2)
-
-6
-
-CSC 720.000
-CSC 720.000
-
-720.015
 Art. 16
 
-10. Manutenzione di immobili (art. 35 cpv. 2 LIG)
+12. Manutenzione di immobili (art. 35 cpv. 2 LIG)
 a) Deduzione forfetaria *
 1
 Per la deduzione di spese di amministrazione e di manutenzione di immobili privati
@@ -303,17 +325,26 @@ b) Sottoutilizzazione
 In caso di sottoutilizzazione l'importo forfettario per la manutenzione deve essere
 calcolato partendo dal valore locativo proprio decurtato della deduzione per sottoutilizzazione.
 Art. 18 *
-11. Deduzione per i figli: concubinato (art. 38 cpv. 1 lett. d LIG) *
+13. Deduzione per i figli: concubinato (art. 38 cpv. 1 lett. d LIG) *
 1
 Nei rapporti di concubinato con figli comuni si presume che il concubino con il
 reddito netto maggiore provveda in misura principale al mantenimento dei figli.
 Art. 19
-12. Tariffa per coniugati *
+14. Tariffa per coniugati *
 1
 Se il figlio vive alternamente nell'economia domestica della madre, rispettivamente
 del padre e nessun genitore può dedurre gli alimenti per figli, lo sgravio ai sensi
-dell'articolo 39 capoverso 3 LIG1) viene di regola concesso al genitore con il reddito
+dell'articolo 39 capoverso 3 LIG2) viene di regola concesso al genitore con il reddito
 netto superiore. *
+1)
+2)
+
+CSC 720.000
+CSC 720.000
+
+7
+
+720.015
 Art. 20 *
 
 …
@@ -325,20 +356,11 @@ Negozi giuridici misti (art. 43 lett. a LIG)
 In caso di negozi giuridici parzialmente rimunerati la tassazione viene dilazionata
 soltanto se il compenso non supera il valore d'investimento del proprietario prece dente.
 2
-Nel caso di dilazione fiscale, per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG2). In caso contrario fa stato il compenso quale prezzo d'acquisto.
+Nel caso di dilazione fiscale, per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG1). In caso contrario fa stato il compenso quale prezzo d'acquisto.
 3
 La deduzione per durata di possesso è commisurata alla durata media del possesso
 in considerazione dei valori d'investimento.
 
-1)
-2)
-
-CSC 720.000
-CSC 720.000
-
-7
-
-720.015
 1.4. COMPUTO TEMPORALE
 Art. 22
 
@@ -360,10 +382,43 @@ La data della chiusura dei conti non deve essere spostata per motivi prevalentem
 2. Le imposte delle persone giuridiche
 Art. 23a *
 
+1)
+
+8
+
+CSC 720.000
+
 …
 
+720.015
+1. Sanzioni pecuniarie (art. 81 cpv. 1 lett. a e lett. j, cpv. 3 e cpv. 3bis
+LIG)
+1
+Gli oneri giustificati dall'uso commerciale comprendono in particolare le imposte
+della Confederazione, del Cantone e dei comuni nonché le sanzioni finalizzate al
+prelievo dell'utile illecito, nella misura in cui non abbiano carattere penale.
+2
+Gli oneri giustificati dall'uso commerciale non comprendono segnatamente:
+a)
+i versamenti di retribuzioni corruttive ai sensi del diritto penale svizzero;
+b)
+le spese finalizzate a rendere possibili reati o che costituiscono la controprestazione per la commissione di reati;
+c)
+le multe;
+d)
+le sanzioni pecuniarie amministrative, nella misura in cui abbiano carattere
+penale.
+3
+Se pronunciate da autorità penali o amministrative estere, le sanzioni di cui al ca poverso 2 lettera c e lettera d sono deducibili se:
+a)
+sono contrarie all'ordine pubblico svizzero; o
+b)
+il contribuente dimostra in modo plausibile di aver intrapreso tutto quanto si
+poteva ragionevolmente pretendere per conformarsi alla legge.
+Art. 23b *
+
 Art. 24
-Società con entrate passive *
+2. Società con entrate passive *
 1
 Per entrate passive ai sensi dell'articolo 87 capoverso 3 LIG1) si intendono in particolare i redditi di capitale, le tasse di licenze e di patenti, i canoni d'affitto, nonché i
 premi di riassicurazione.
@@ -376,13 +431,6 @@ Art. 24a *
 
 3. Imposte alla fonte *
 3.1. DISPOSIZIONI GENERALI *
-1)
-
-8
-
-CSC 720.000
-
-720.015
 Art. 25
 1. Tariffe
 1
@@ -393,7 +441,15 @@ vedove, che non vivono in comunione domestica con figli o persone bisognose di s
 b)
 tariffario B: coniugi non separati legalmente o di fatto, nel caso in cui uno
 solo dei coniugi eserciti un'attività lucrativa;
+1)
+
+CSC 720.000
+
+9
+
+720.015
 c)
+
 tariffario C: coniugi non separati legalmente o di fatto che esercitano entrambi
 un'attività lucrativa;
 d) * …
@@ -425,15 +481,6 @@ m) * tariffario Q: frontalieri secondo la CDI-D che adempiono le condizioni rich
 L'imposta alla fonte (compresa la quota di comune e Chiesa) sui proventi com pensativi cui si applica il tariffario G è fissata come segue: *
 a)
 0,0 % per i primi fr. 18 000.–
-1)
-2)
-
-RS 0.642.045.43
-RS 0.672.913.62
-
-9
-
-720.015
 b)
 9,8 % per i successivi fr. 6000.–
 c)
@@ -450,6 +497,15 @@ h)
 19,1 % per i successivi fr. 60 000.–
 i)
 21,2 % per i successivi fr. 640 000.–
+1)
+2)
+
+10
+
+RS 0.642.045.43
+RS 0.672.913.62
+
+720.015
 j)
 20,0 % per l'intero reddito imponibile, se questo supera fr. 820 000.–.
 2
@@ -489,10 +545,6 @@ Sono assoggettati all'imposta alla fonte tutti i proventi compensativi del reddi
 attività lucrativa derivanti da un rapporto di lavoro nonché dall'assicurazione malattie, dall'assicurazione contro gli infortuni, dall'assicurazione per l'invalidità e
 dall'assicurazione contro la disoccupazione. Ne fanno parte in particolare le indennità giornaliere, le indennità, le rendite parziali e le prestazioni in capitale versate in
 loro vece.
-
-10
-
-720.015
 Art. 27b *
 4. Tassazione ordinaria in caso di rimunerazioni dall'estero
 1
@@ -503,10 +555,15 @@ Tuttavia il contribuente è assoggettato all'imposta alla fonte in Svizzera se:
 a)
 la rimunerazione della prestazione è a carico di uno stabilimento d'impresa o
 di una sede fissa del datore di lavoro in Svizzera;
+
+11
+
+720.015
 b)
+c)
+
 viene effettuato un distacco di lavoratori tra società collegate e la società con
 sede in Svizzera è considerata il datore di lavoro effettivo; o
-c)
 un prestatore estero di personale fornisce, in violazione dell'articolo 12 capoverso 2 della legge sul collocamento del 6 ottobre 1989 1), personale a prestito
 a un'impresa acquisitrice in Svizzera e la rimunerazione della prestazione è a
 carico di tale impresa acquisitrice.
@@ -540,20 +597,21 @@ Una volta presentata, la richiesta ai sensi dell'articolo 105abis LIG non può p
 Ai coniugi divorziati o separati legalmente o di fatto che su richiesta sono stati tassati secondo la procedura ordinaria ulteriore di cui all'articolo 105abis LIG si applica
 la tassazione ordinaria ulteriore fino al termine dell'assoggettamento all'imposta alla
 fonte.
-1)
-
-RS 823.11
-
-11
-
-720.015
 Art. 28b *
 3. Disciplinamento dei casi di rigore
 1
 Su richiesta delle persone assoggettate all'imposta alla fonte che versano alimenti
 di cui all'articolo 36 capoverso 1 lettera c LIG e a cui si applica il tariffario A, B, C o
 H, al fine di attenuare i casi di rigore nel calcolo dell'imposta alla fonte l'autorità fiscale può riconoscere deduzioni per i figli al massimo fino all'ammontare degli ali menti.
+1)
+
+12
+
+RS 823.11
+
+720.015
 2
+
 Se nell'applicare uno di questi tariffari sono stati presi in considerazione gli alimenti, la tassazione ordinaria ulteriore è effettuata soltanto se la persona assoggettata
 all'imposta alla fonte ne fa richiesta. In caso di richiesta di tassazione ordinaria ulteriore, questa è effettuata fino al termine dell'assoggettamento all'imposta alla fonte.
 Art. 29
@@ -589,9 +647,6 @@ Art. 31 *
 
 …*
 
-12
-
-720.015
 3.3. PERSONE FISICHE SENZA DOMICILIO O DIMORA
 FISCALE IN SVIZZERA E PERSONE GIURIDICHE SENZA
 SEDE O AMMINISTRAZIONE EFFETTIVA IN SVIZZERA *
@@ -600,6 +655,9 @@ Art. 32
 1
 Sono considerati contribuenti residenti all'estero le persone fisiche senza domicilio
 o dimora fiscale in Svizzera e le persone giuridiche senza sede o amministrazione effettiva in Svizzera.
+13
+
+720.015
 Art. 33 *
 
 …
@@ -633,12 +691,7 @@ dei giorni di rappresentazione e di prova. Fanno parte degli introiti giornalier
 a) * i proventi lordi, comprensivi delle indennità e dei proventi accessori, nonché
 le prestazioni in natura; e
 b) * tutte le spese, i costi e le imposte alla fonte pagati dall'organizzatore.
-
-13
-
-720.015
 2
-
 Per i gruppi dove la quota di ogni membro non è nota o è difficile da stabilire, ai
 fini della determinazione di tale quota è calcolato il reddito medio pro capite giornaliero. *
 Art. 34a *
@@ -647,6 +700,10 @@ Art. 34a *
 Sono considerati proventi imponibili di creditori ipotecari residenti all'estero i proventi lordi derivanti da crediti secondo l'articolo 102 LIG. Ne fanno parte anche gli
 interessi che non sono versati direttamente alla persona assoggettata all'imposta alla
 fonte, bensì a una terza persona.
+
+14
+
+720.015
 Art. 35
 
 6. Beneficiari di rendite previdenziali domiciliati all'estero (art. 103
@@ -683,9 +740,6 @@ c)
 d)
 1000 franchi in un anno civile in caso di beneficiari di prestazioni di previdenza.
 
-14
-
-720.015
 3.4. DISPOSIZIONI COMUNI *
 Art. 38
 1. Esigibilità dell'imposta
@@ -693,6 +747,10 @@ Art. 38
 L'imposta riscossa alla fonte diventa esigibile al momento del pagamento, del versamento, dell'accreditamento o della compensazione della prestazione imponibile. Il
 debitore della prestazione imponibile deve trattenere l'imposta alla fonte senza tener
 conto di eventuali contestazioni (art. 133 LIG) o pignoramenti del salario. *
+
+15
+
+720.015
 Art. 39
 2. Prestazioni a terzi
 1
@@ -728,16 +786,6 @@ di conteggio semestrali. I conteggi devono pervenire entro un mese dalla conclus
 …*
 5
 …*
-
-1)
-2)
-
-CSC 720.000
-CSC 720.000
-
-15
-
-720.015
 Art. 41a *
 c) Obblighi di comunicazione
 1
@@ -745,7 +793,18 @@ I datori di lavoro hanno l'obbligo di comunicare all'autorità fiscale competent
 l'impiego di persone assoggettate all'imposta alla fonte secondo l'articolo 98 LIG entro otto giorni dall'inizio della loro attività, utilizzando il modulo apposito.
 2
 Se trasmette elettronicamente il conteggio dell'imposta alla fonte, il datore di lavoro può comunicare le nuove assunzioni insieme al conteggio mensile.
+
+1)
+2)
+
+16
+
+CSC 720.000
+CSC 720.000
+
+720.015
 3
+
 I lavoratori devono comunicare al datore di lavoro ogni modifica di un fatto determinante per la riscossione dell'imposta alla fonte. Il datore di lavoro comunica le
 modifiche all'autorità fiscale competente entro le scadenze di cui ai capoversi 1 e 2.
 Art. 41b *
@@ -777,18 +836,18 @@ misura insufficiente la deduzione dell'imposta, è tenuto al pagamento degli arr
 più interessi. È fatto salvo il regresso del debitore nei confronti del contribuente.
 2
 Il diritto di far valere il pagamento degli arretrati si estingue dieci anni dopo il decorso dell'anno civile, nel quale la deduzione dell'imposta avrebbe dovuto essere attuata. *
-
-16
-
-720.015
 3
-
 Se il debitore della prestazione imponibile ha operato una deduzione dell'imposta
 troppo elevata, deve restituire la differenza al contribuente. Qualora egli l'abbia già
 dichiarata nel suo rendiconto all'autorità di riscossione competente, questa può restituire la differenza direttamente al contribuente.
 4
 Per il resto, l'obbligo di restituzione si conforma all'articolo 157 LIG.
+
+17
+
+720.015
 5
+
 Se il debitore della prestazione imponibile non ha operato oppure ha operato solo
 in parte la ritenuta d'imposta e non è possibile procedere a una riscossione posticipata presso il medesimo, l'autorità di tassazione può obbligare il contribuente a pagare
 gli arretrati dell'imposta alla fonte dovuta. *
@@ -831,28 +890,32 @@ Art. 45b *
 1
 Per gli assoggettati all'imposta alla fonte secondo il tariffario A - C nonché F - Q
 l'assegnazione alle Chiese avviene in ragione dell'appartenenza alle Chiese degli assoggettati all'imposta alla fonte. *
-
-1)
-
-CSC 720.000
-
-17
-
-720.015
 Art. 46
 7. Istruzioni *
 1
 L'Amministrazione cantonale delle imposte rilascia istruzioni complementari ai debitori della prestazione imponibile e ai comuni.
 
+1)
+
+18
+
+CSC 720.000
+
+720.015
 4. Diritto procedurale
 4.1. CRITERI PROCEDURALI GENERALI
 Art. 46a *
-Registrazione e conservazione di dati in forma elettronica
+1. Registrazione e conservazione di dati in forma elettronica *
 1
 L'Amministrazione cantonale delle imposte emana le regolamentazioni relative alla
 trasmissione, alla forza probatoria, alla durata della conservazione e alla cancellazio ne dei dati.
 Art. 47
-Posizione dei coniugi (art. 123a cpv. 2 LIG)
+2. Trasmissione elettronica senza firma (art. 123a cpv. 2 LIG) *
+1
+L'Amministrazione cantonale delle imposte emana le prescrizioni necessarie per la
+trasmissione elettronica senza firma. *
+Art. 47a *
+3. Posizione dei coniugi (art. 123b cpv. 2 LIG)
 1
 Il termine per la sottoscrizione della dichiarazione d'imposta da parte del secondo
 coniuge viene di principio accordato al coniuge interessato con la pubblicazione nel
@@ -881,7 +944,7 @@ deve essere pagata a fine febbraio dell'anno successivo all'anno fiscale.
 2
 La seconda rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno fisca le deve essere pagata a fine aprile dell'anno successivo all'anno fiscale.
 
-18
+19
 
 720.015
 3
@@ -929,12 +992,12 @@ Art. 52
 1)
 2)
 
-Amministrazione cantonale delle imposte (art. 104 cpv. 4 LIFD) *
+20
 
 RS 831.30
 CSC 546.250
 
-19
+Amministrazione cantonale delle imposte (art. 104 cpv. 4 LIFD) *
 
 720.015
 1
@@ -985,9 +1048,9 @@ una quota maggiore, purché non ne consegua una complicazione dei processi lavor
 
 1)
 
-20
-
 RS 642.11
+
+21
 
 720.015
 Art. 56
@@ -1039,7 +1102,7 @@ e)
 La quota percentuale deve essere calcolata deducendo dal totale dei contribuenti
 coloro che esercitano un'attività lucrativa indipendente.
 
-21
+22
 
 720.015
 3
@@ -1089,10 +1152,10 @@ Un pagamento degli arretrati ai sensi dell'articolo 52 capoverso 2 LIG2) non da 
 1)
 2)
 
-22
+CSC 720.000
+CSC 720.000
 
-CSC 720.000
-CSC 720.000
+23
 
 720.015
 Art. 61a *
@@ -1137,11 +1200,11 @@ Il rimborso delle imposte alla fonte estere computabili nonché della trattenuta
 
 1)
 
+24
+
 Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 segg. dell'ordinanza sul computo di imposte alla
 fonte estere (RS 672.201) nonché art. 11 segg. dell'ordinanza concernente la convenzione
 svizzero-americana di doppia imposizione (RS 672.933.61)
-
-23
 
 720.015
 Art. 65
@@ -1189,9 +1252,9 @@ La tassazione dell'imposta sugli immobili del periodo fiscale 2008 e dei periodi
 
 1)
 
-24
-
 RS 672.201
+
+25
 
 720.015
 Art. 69c *
@@ -1216,9 +1279,9 @@ Con l'entrata in vigore delle presenti disposizioni esecutive vengono abrogate l
 
 1)
 
-AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
+26
 
-25
+AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
 
 720.015
 
@@ -1285,8 +1348,6 @@ Decisione
 15.10.2013
 15.10.2013
 15.10.2013
-
-26
 
 Entrata in vigore
 01.01.2008
@@ -1480,6 +1541,8 @@ introduzione
 Rimando AGS
 -
 
+27
+
 720.015
 Decisione
 15.10.2013
@@ -1548,6 +1611,8 @@ Decisione
 09.02.2021
 09.02.2021
 09.02.2021
+
+28
 
 Entrata in vigore
 01.01.2014
@@ -1820,8 +1885,6 @@ Rimando AGS
 2021-008
 2021-008
 
-27
-
 720.015
 Decisione
 09.02.2021
@@ -1890,8 +1953,6 @@ Decisione
 09.02.2021
 09.02.2021
 09.02.2021
-
-28
 
 Entrata in vigore
 01.01.2021
@@ -2165,28 +2226,100 @@ Rimando AGS
 2021-008
 2021-008
 
+29
+
 720.015
 Decisione
 09.02.2021
 21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+
+30
 
 Entrata in vigore
 01.01.2021
 01.07.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elemento
 Art. 69c
 Art. 10c
+Art. 11
+Art. 11a
+Art. 12
+Art. 14a
+Art. 15
+Art. 16
+Art. 18
+Art. 19
+Art. 23b
+Art. 24
+Art. 46a
+Art. 47
+Art. 47 cpv. 1
+Art. 47a
 
 Cambiamento
 introduzione
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+modifica
 introduzione
 
 Rimando AGS
 2021-008
 2021-053
-
-29
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
 
 720.015
 
@@ -2207,23 +2340,33 @@ Art. 10b
 Art. 10c
 Art. 11
 Art. 11
+Art. 11
+Art. 11a
 Art. 11a
 Art. 11a
 Art. 12
 Art. 12
+Art. 12
+Art. 14a
+Art. 15
 Art. 15
 Art. 15
 Art. 16
 Art. 16
+Art. 16
 Art. 18
 Art. 18
 Art. 18
+Art. 18
+Art. 19
 Art. 19
 Art. 19
 Art. 19 cpv. 1
 Art. 20
 Art. 23a
 Art. 23a
+Art. 23b
+Art. 24
 Art. 24
 Art. 24
 Art. 24
@@ -2243,18 +2386,6 @@ Art. 25 cpv. 1, m)
 Art. 25 cpv. 1bis
 Art. 25 cpv. 2
 Art. 25 cpv. 2
-Art. 25 cpv. 3
-Art. 25 cpv. 3
-Art. 25 cpv. 4
-Art. 25 cpv. 4
-Art. 26
-Art. 26 cpv. 2
-Art. 26 cpv. 3
-Art. 26 cpv. 4
-Art. 26 cpv. 5
-Art. 26 cpv. 6
-
-30
 
 Decisione
 27.11.2007
@@ -2272,26 +2403,36 @@ Decisione
 21.12.2021
 15.02.2016
 11.12.2018
+21.12.2021
 15.02.2016
 11.12.2018
+21.12.2021
 15.02.2016
 11.12.2018
+21.12.2021
+21.12.2021
 15.02.2016
 11.12.2018
+21.12.2021
 15.02.2016
 11.12.2018
+21.12.2021
 18.12.2012
 15.02.2016
 11.12.2018
+21.12.2021
 15.02.2016
 11.12.2018
+21.12.2021
 15.02.2016
 15.10.2013
 11.12.2018
 09.02.2021
+21.12.2021
 22.12.2009
 11.12.2018
 09.02.2021
+21.12.2021
 01.03.2011
 09.02.2021
 15.10.2013
@@ -2307,16 +2448,6 @@ Decisione
 09.02.2021
 09.02.2021
 15.10.2013
-09.02.2021
-15.10.2013
-09.02.2021
-15.10.2013
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
 09.02.2021
 
 Entrata in vigore
@@ -2335,26 +2466,36 @@ Entrata in vigore
 01.07.2021
 01.01.2016
 01.01.2019
+01.01.2022
 01.01.2016
 01.01.2019
+01.01.2022
 01.01.2016
 01.01.2019
+01.01.2022
+01.01.2022
 01.01.2016
 01.01.2019
+01.01.2022
 01.01.2016
 01.01.2019
+01.01.2022
 01.01.2013
 01.01.2016
 01.01.2019
+01.01.2022
 01.01.2016
 01.01.2019
+01.01.2022
 01.01.2016
 01.01.2014
 01.01.2019
 01.01.2021
+01.01.2022
 01.01.2010
 01.01.2019
 01.01.2021
+01.01.2022
 01.01.2011
 01.01.2021
 01.01.2014
@@ -2370,16 +2511,6 @@ Entrata in vigore
 01.01.2021
 01.01.2021
 01.01.2014
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 01.01.2021
 
 Cambiamento
@@ -2398,8 +2529,14 @@ introduzione
 introduzione
 modifica titolo
 modifica titolo
+modifica titolo
 introduzione
 modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+introduzione
 modifica titolo
 modifica titolo
 modifica titolo
@@ -2411,39 +2548,33 @@ modifica titolo
 modifica titolo
 modifica titolo
 modifica titolo
+modifica titolo
+modifica titolo
 modifica
 abrogazione
 introduzione
 abrogazione
+introduzione
 modifica titolo
 modifica titolo
 modifica titolo
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-introduzione
-abrogazione
-modifica
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-introduzione
-abrogazione
 modifica titolo
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
 abrogazione
-abrogazione
-abrogazione
+modifica
+modifica
 introduzione
+abrogazione
+modifica
+introduzione
+introduzione
+modifica
+modifica
 
 Rimando AGS
 2020-010
@@ -2458,31 +2589,33 @@ Rimando AGS
 2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
 2021-008
+2021-053
 2018-019
 2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
+2021-053
 2021-008
 2021-008
 2021-008
@@ -2496,8 +2629,20 @@ Rimando AGS
 2021-008
 2021-008
 
+31
+
 720.015
 Elemento
+Art. 25 cpv. 3
+Art. 25 cpv. 3
+Art. 25 cpv. 4
+Art. 25 cpv. 4
+Art. 26
+Art. 26 cpv. 2
+Art. 26 cpv. 3
+Art. 26 cpv. 4
+Art. 26 cpv. 5
+Art. 26 cpv. 6
 Art. 26 cpv. 7
 Art. 27
 Art. 27 cpv. 1
@@ -2554,18 +2699,20 @@ Art. 37 cpv. 1, a)
 Titolo 3.4.
 Art. 38 cpv. 1
 Art. 40
-Art. 41 cpv. 1, b)
-Art. 41 cpv. 1, c)
-Art. 41 cpv. 3
-Art. 41 cpv. 3
-Art. 41 cpv. 4
-Art. 41 cpv. 4
-Art. 41 cpv. 5
-Art. 41 cpv. 5
-Art. 41a
-Art. 41b
+
+32
 
 Decisione
+15.10.2013
+09.02.2021
+15.10.2013
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
 09.02.2021
 09.02.2021
 15.02.2016
@@ -2622,18 +2769,18 @@ Decisione
 15.10.2013
 09.02.2021
 15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-09.02.2021
-15.10.2013
-09.02.2021
-15.10.2013
-09.02.2021
-09.02.2021
-09.02.2021
 
 Entrata in vigore
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2016
@@ -2690,18 +2837,18 @@ Entrata in vigore
 01.01.2014
 01.01.2021
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2021
-01.01.2021
 
 Cambiamento
+modifica
+modifica
+introduzione
+abrogazione
+modifica titolo
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+introduzione
 introduzione
 abrogazione
 modifica
@@ -2758,41 +2905,19 @@ modifica
 modifica
 modifica
 revisione totale
-modifica
-abrogazione
-modifica
-modifica
-introduzione
-abrogazione
-introduzione
-abrogazione
-introduzione
-introduzione
 
 Rimando AGS
 2021-008
 2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 2016-002
-2016-002
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
 2016-002
 2021-008
 2021-008
@@ -2813,6 +2938,7 @@ Rimando AGS
 2021-008
 2021-008
 2021-008
+2016-002
 2021-008
 2021-008
 2021-008
@@ -2820,11 +2946,34 @@ Rimando AGS
 2021-008
 2021-008
 2021-008
-
-31
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+-
 
 720.015
 Elemento
+Art. 41 cpv. 1, b)
+Art. 41 cpv. 1, c)
+Art. 41 cpv. 3
+Art. 41 cpv. 3
+Art. 41 cpv. 4
+Art. 41 cpv. 4
+Art. 41 cpv. 5
+Art. 41 cpv. 5
+Art. 41a
+Art. 41b
 Art. 42
 Art. 42
 Art. 42 cpv. 1
@@ -2849,6 +2998,10 @@ Art. 45b
 Art. 45b cpv. 1
 Art. 46
 Art. 46a
+Art. 46a
+Art. 47
+Art. 47 cpv. 1
+Art. 47a
 Art. 48
 Art. 48a
 Art. 48a cpv. 1
@@ -2877,25 +3030,19 @@ Art. 58 cpv. 1
 Art. 59 cpv. 4
 Art. 59a
 Art. 60 cpv. 3
-Art. 61a
-Art. 61b
-Titolo 5.
-Art. 64 cpv. 1
-Art. 65 cpv. 1
-Art. 65 cpv. 2
-Titolo 6.
-Art. 66
-Art. 67
-Art. 68
-Art. 69
-Art. 69a
-Art. 69b
-Art. 69c
-
-32
 
 Decisione
 15.10.2013
+15.10.2013
+15.10.2013
+09.02.2021
+15.10.2013
+09.02.2021
+15.10.2013
+09.02.2021
+09.02.2021
+09.02.2021
+15.10.2013
 09.02.2021
 09.02.2021
 09.02.2021
@@ -2919,6 +3066,10 @@ Decisione
 09.02.2021
 15.10.2013
 15.02.2016
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
 18.12.2012
 18.12.2012
 15.02.2016
@@ -2947,23 +3098,19 @@ Decisione
 15.10.2013
 15.10.2013
 15.02.2016
-15.10.2013
-15.02.2016
-17.03.2020
-17.03.2020
-17.03.2020
-17.03.2020
-22.12.2009
-22.12.2009
-22.12.2009
-22.12.2009
-22.12.2009
-22.12.2009
-22.12.2009
-09.02.2021
 
 Entrata in vigore
 01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2014
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2987,6 +3134,10 @@ Entrata in vigore
 01.01.2021
 01.01.2014
 01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2013
 01.01.2013
 01.01.2016
@@ -3015,22 +3166,18 @@ Entrata in vigore
 01.01.2014
 01.01.2014
 01.01.2016
-01.01.2014
-01.01.2016
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2021
 
 Cambiamento
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+abrogazione
+introduzione
+abrogazione
+introduzione
+introduzione
 revisione totale
 modifica titolo
 modifica
@@ -3056,6 +3203,10 @@ modifica
 modifica titolo
 introduzione
 modifica titolo
+modifica titolo
+modifica
+introduzione
+modifica titolo
 introduzione
 modifica
 abrogazione
@@ -3080,20 +3231,6 @@ modifica
 modifica
 abrogazione
 modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-modifica
-introduzione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica titolo
 introduzione
 introduzione
 introduzione
@@ -3108,10 +3245,19 @@ Rimando AGS
 2021-008
 2021-008
 2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 2016-002
 2016-002
 2021-008
 2016-002
+2021-053
+2021-053
+2021-053
+2021-053
 2016-002
 2016-002
 2016-002
@@ -3125,35 +3271,93 @@ Rimando AGS
 2016-002
 2016-002
 2016-002
-2016-002
-2020-010
-2020-010
-2020-010
-2020-010
-2021-008
+
+33
 
 720.015
 Elemento
+Art. 61a
+Art. 61b
+Titolo 5.
+Art. 64 cpv. 1
+Art. 65 cpv. 1
+Art. 65 cpv. 2
+Titolo 6.
+Art. 66
+Art. 67
+Art. 68
+Art. 69
+Art. 69a
+Art. 69b
+Art. 69c
 Allegato 1
 Allegato 2
 
+34
+
 Decisione
+15.10.2013
+15.02.2016
+17.03.2020
+17.03.2020
+17.03.2020
+17.03.2020
+22.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+09.02.2021
 15.02.2016
 15.02.2016
 
 Entrata in vigore
+01.01.2014
+01.01.2016
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2021
 01.01.2016
 01.01.2016
 
 Cambiamento
 introduzione
 introduzione
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica titolo
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2016-002
+2020-010
+2020-010
+2020-010
+2020-010
+2021-008
 2016-002
-
-33
+2016-002
 
 720.015-A1
 
