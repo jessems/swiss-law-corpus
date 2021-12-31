@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro delle imprese e degli stabilimenti
 
 (ORIS)**[^1]**
 
-del 30 giugno 1993 (Stato 1° aprile 2021)
+del 30 giugno 1993 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -98,33 +98,33 @@ Sempre che ciò sia necessario per la tenuta del registro, il RIS può utilizzar
 
 - a. gli identificatori delle fonti di cui all’articolo 4;
 - b. le indicazioni su mutazioni nelle fonti di cui all’articolo 4;
-- c. le indicazioni sul capo azienda, in particolare il nome, l’anno di nascita, il sesso e il numero di assicurato AVS;
+- c. le indicazioni sul capo azienda, in particolare il nome, l’anno di nascita, il sesso e il numero AVS[^30];
 - d. le indicazioni su collegamenti giuridici ed economici tra imprese e stabilimenti;
-- e. le indicazioni sulle persone occupate nell’impresa o nello stabilimento, in particolare l’anno di nascita, il sesso, la nazionalità, il numero di assicurato AVS, l’attività accessoria, il salario o reddito e la durata dell’attività.
+- e. le indicazioni sulle persone occupate nell’impresa o nello stabilimento, in particolare l’anno di nascita, il sesso, la nazionalità, il numero AVS, l’attività accessoria, il salario o reddito e la durata dell’attività.
 
 <sup>2</sup> Tali dati supplementari possono essere scambiati solo con la rispettiva fonte di cui all’articolo 4.
 
-<sup>3</sup> I dati del registro IVA sono accessibili mediante una procedura di richiamo.[^30]
+<sup>3</sup> I dati del registro IVA sono accessibili mediante una procedura di richiamo.[^31]
 
 ###### Art. 4 Fonti
 
 I dati registrati nel RIS provengono dalle seguenti fonti:
 
-- a.[^31] rilevazioni per l’aggiornamento del RIS giusta l’ordinanza del 30 giugno 1993[^32] sull’esecuzione di rilevazioni statistiche federali;
+- a.[^32] rilevazioni per l’aggiornamento del RIS giusta l’ordinanza del 30 giugno 1993[^33] sull’esecuzione di rilevazioni statistiche federali;
 - b. ulteriori rilevazioni statistiche presso le imprese e gli stabilimenti;
 - c. Registro di commercio;
 - d. Registri della Confederazione, dei Cantoni e dei Comuni (RCCC);
-- e.[^33] comunicazioni del personale di distribuzione della Posta Svizzera;
-- f.[^34] elenchi ufficiali di indirizzi;
-- g.[^35] comunicazioni di imprese, di stabilimenti e di associazioni;
-- h.[^36] comunicazioni di utenti di dati del registro;
-- i.[^37] Registri delle casse di compensazione cantonali (CCC);
-- j.[^38] Registri delle casse di compensazione professionali (CCP):
-- k.[^39] Banche dati d’imprese private;
-- l.[^40] Registro IVA dell’Amministrazione federale delle contribuzioni (AFC);
-- m.[^41] Banca dati STOLIS dell’Amministrazione federale delle contribuzioni;
-- n.[^42] Sistema d’informazione per i dati su aziende, strutture e contributi (AGIS) dell’Ufficio federale dell’agricoltura (UFAG);
-- [tab] o.[^43] registro IDI dell’UST.
+- e.[^34] comunicazioni del personale di distribuzione della Posta Svizzera;
+- f.[^35] elenchi ufficiali di indirizzi;
+- g.[^36] comunicazioni di imprese, di stabilimenti e di associazioni;
+- h.[^37] comunicazioni di utenti di dati del registro;
+- i.[^38] Registri delle casse di compensazione cantonali (CCC);
+- j.[^39] Registri delle casse di compensazione professionali (CCP):
+- k.[^40] Banche dati d’imprese private;
+- l.[^41] Registro IVA dell’Amministrazione federale delle contribuzioni (AFC);
+- m.[^42] Banca dati STOLIS dell’Amministrazione federale delle contribuzioni;
+- n.[^43] Sistema d’informazione per i dati su aziende, strutture e contributi (AGIS) dell’Ufficio federale dell’agricoltura (UFAG);
+- [tab] o.[^44] registro IDI dell’UST.
 
 ###### Art. 5 Accesso ai dati
 
@@ -132,11 +132,11 @@ L’entità e le modalità dell’accesso ai dati sono definiti nell’allegato.
 
 ###### Art. 6 Registrazione e modificazione dei dati
 
-<sup>1</sup> I dati sono ripresi dall’UST[^44], registrati nel RIS e modificati previa la necessaria verifica.[^45]
+<sup>1</sup> I dati sono ripresi dall’UST[^45], registrati nel RIS e modificati previa la necessaria verifica.[^46]
 
-<sup>2</sup> …[^46]
+<sup>2</sup> …[^47]
 
-###### Art. 7[^47] Conservazione, archiviazione e distruzione dei dati
+###### Art. 7[^48] Conservazione, archiviazione e distruzione dei dati
 
 <sup>1</sup> I dati sono conservati per trent’anni dall’ufficio incaricato della loro elaborazione tecnica e successivamente distrutti.
 
@@ -156,13 +156,13 @@ L’entità e le modalità dell’accesso ai dati sono definiti nell’allegato.
 
 <sup>4</sup> Per poter svolgere le sue attività statistiche, per un periodo di tempo limitato, l’UST può completare informazioni statistiche con i dati contenuti nel RIS, conformemente all’articolo 4 della legge.
 
-###### Art. 9[^48] Comunicazione dei dati a scopi statistici
+###### Art. 9[^49] Comunicazione dei dati a scopi statistici
 
 <sup>1</sup> Per consentire ai servizi definiti nell’articolo 2 capoverso 2 lettera a come pure ai Cantoni e ai Comuni l’esecuzione di lavori statistici, conformemente all’articolo 19 capoverso 2 della legge l’UST può rendere noti i dati contenuti nel RIS, ad eccezione della cifra d’affari.
 
-<sup>2</sup> Per la statistica dei gruppi di imprese multinazionali e delle loro unità, l’UST comunica a Eurostat i dati obbligatori secondo gli articoli 5 capoverso 1 e 11 capoverso 1 del regolamento (CE) n. 177/2008[^49].
+<sup>2</sup> Per la statistica dei gruppi di imprese multinazionali e delle loro unità, l’UST comunica a Eurostat i dati obbligatori secondo gli articoli 5 capoverso 1 e 11 capoverso 1 del regolamento (CE) n. 177/2008[^50].
 
-<sup>3</sup> Per quanto concerne il formato, la riservatezza, la sicurezza e la trasmissione dei dati che l’UST comunica a Eurostat si applicano gli articoli 11 capoverso 3, 12 e 13 del regolamento (CE) n. 177/2008 nonché i regolamenti (CE) n. 192/2009[^50] e (UE) n. 1097/2010[^51].
+<sup>3</sup> Per quanto concerne il formato, la riservatezza, la sicurezza e la trasmissione dei dati che l’UST comunica a Eurostat si applicano gli articoli 11 capoverso 3, 12 e 13 del regolamento (CE) n. 177/2008 nonché i regolamenti (CE) n. 192/2009[^51] e (UE) n. 1097/2010[^52].
 
 <sup>4</sup>
 
@@ -183,9 +183,9 @@ L’UST può comunicare a servizi ufficiali e a privati i dati seguenti concerne
 
 <sup>5</sup> L’utilizzazione durevole dei dati e le modalità di accesso agli stessi sono disciplinate nell’allegato.
 
-###### Art. 10[^52] Comunicazione dei dati ad altri scopi
+###### Art. 10[^53] Comunicazione dei dati ad altri scopi
 
-<sup>1</sup> L’UST può comunicare in generale i numeri d’identificazione, il genere dell’attività economica nonché la struttura dell’impresa, a meno che gli interessati lo vietino espressamente.[^53]
+<sup>1</sup> L’UST può comunicare in generale i numeri d’identificazione, il genere dell’attività economica nonché la struttura dell’impresa, a meno che gli interessati lo vietino espressamente.[^54]
 
 <sup>2</sup>
 
@@ -193,72 +193,72 @@ L’UST può inoltre comunicare il nome, l’indirizzo, i numeri d’identificaz
 
 - a. i dati siano necessari e utilizzati esclusivamente per tali scopi;
 - b. i dati non vengano trasmessi a terzi;
-- c. siano state prese le misure organizzative e tecniche atte a garantire la protezione dei dati.[^54]
+- c. siano state prese le misure organizzative e tecniche atte a garantire la protezione dei dati.[^55]
 
 <sup>3</sup> L’utilizzazione durevole dei dati secondo il capoverso 2 nonché le loro modalità di accesso sono disciplinate nell’allegato.
 
-<sup>4</sup> Per il resto, l’elaborazione dei dati è disciplinata dalle disposizioni della legge federale del 19 giugno 1992[^55] sulla protezione dei dati.
+<sup>4</sup> Per il resto, l’elaborazione dei dati è disciplinata dalle disposizioni della legge federale del 19 giugno 1992[^56] sulla protezione dei dati.
 
 ###### Art. 11 Servizi ufficiali autorizzati a accedere ai dati
 
 <sup>1</sup>
 
-I seguenti servizi ufficiali sono collegati al sistema a scopi statistici:[^56]
+I seguenti servizi ufficiali sono collegati al sistema a scopi statistici:[^57]
 
 - a. l’UST;
-- b.[^57] la Segreteria di Stato dell’economia (SECO);[^58]
-- c. la Segreteria di Stato della migrazione (SEM)[^59];
+- b.[^58] la Segreteria di Stato dell’economia (SECO);[^59]
+- c. la Segreteria di Stato della migrazione (SEM)[^60];
 - d. l’Ufficio federale delle assicurazioni sociali (UFAS);
 - e. l’Ufficio federale dell’energia (UFE);
 - f. gli uffici cantonali e comunali di statistica (UCS);
-- g.[^60] gli uffici cantonali dell’economia e del lavoro (UECL);
-- h.[^61] gli uffici regionali e comunali dell’economia e del lavoro (URCEL);
-- i.[^62] l’AFC;
-- j.[^63] l’Amministrazione federale delle dogane (AFD);
-- k.[^64] gli Uffici cantonali dell’agricoltura (UCA);
-- l.[^65] ...
-- m.[^66] la Banca nazionale svizzera (BNS);
-- n.[^67] l’Ufficio federale dello sviluppo territoriale (ARE);
-- o.[^68] l’Ufficio federale dell’ambiente (UFAM).
+- g.[^61] gli uffici cantonali dell’economia e del lavoro (UECL);
+- h.[^62] gli uffici regionali e comunali dell’economia e del lavoro (URCEL);
+- i.[^63] l’AFC;
+- j.[^64] l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^65];
+- k.[^66] gli Uffici cantonali dell’agricoltura (UCA);
+- l.[^67] ...
+- m.[^68] la Banca nazionale svizzera (BNS);
+- n.[^69] l’Ufficio federale dello sviluppo territoriale (ARE);
+- o.[^70] l’Ufficio federale dell’ambiente (UFAM).
 
 <sup>2</sup>
 
-I seguenti servizi ufficiali sono collegati al sistema ad altri scopi:[^69]
+I seguenti servizi ufficiali sono collegati al sistema ad altri scopi:[^71]
 
-- a.[^70] la SECO;
-- a<sup>bis</sup>.[^71] l’UST per la gestione del registro IDI;
+- a.[^72] la SECO;
+- a<sup>bis</sup>.[^73] l’UST per la gestione del registro IDI;
 - b. la SEM;
 - c. l’UFAS;
-- d.[^72] l’UFAM;
+- d.[^74] l’UFAM;
 - e. l’UFAG;
-- f.[^73] l’Ufficio federale per l’approvvigionamento economico del Paese (UFAE);
-- g.[^74] gli UCEL;
-- h.[^75] gli URCEL;
-- i.[^76] Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^77];
-- j.[^78] l’Istituto di virologia e di immunologia[^79] (IVI);
-- k.[^80] l’Unità federale per la filiera alimentare (UFAL);
-- l.[^81] gli UCA;
-- m.[^82] gli Uffici cantonali di veterinaria (UCV);
-- n.[^83] la RFA;
-- o.[^84] l’AFD;
-- p.[^85] le CCC;
-- q.[^86] le CCP;
-- r.[^87] l’Ufficio federale per l’uguaglianza fra donna e uomo (UFU);
-- s.[^88] i chimici cantonali;
-- t.[^89] la Commissione federale di coordinamento per la sicurezza sul lavoro;
-- u.[^90] gli Uffici AI cantonali;
-- v.[^91] l’Ufficio federale della sanità pubblica (UFSP);
-- w.[^92] le Casse di disoccupazione riconosciute (CD);
-- x.[^93] la Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)[^94]
-- y.[^95] i RCCC;
-- z.[^96] l’Ufficio federale dell’aviazione civile (UFAC);
-- [tab] z<sup>bis</sup>.[^97] l’Ufficio federale delle comunicazioni (UFCOM);
-- [tab] z<sup>ter</sup>.[^98] l’ARE;
-- [tab] z<sup>quater</sup>.[^99] la Commissione federale delle poste (PostCom).
+- f.[^75] l’Ufficio federale per l’approvvigionamento economico del Paese (UFAE);
+- g.[^76] gli UCEL;
+- h.[^77] gli URCEL;
+- i.[^78] Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^79];
+- j.[^80] l’Istituto di virologia e di immunologia[^81] (IVI);
+- k.[^82] l’Unità federale per la filiera alimentare (UFAL);
+- l.[^83] gli UCA;
+- m.[^84] gli Uffici cantonali di veterinaria (UCV);
+- n.[^85] la RFA;
+- o.[^86] l’UDSC;
+- p.[^87] le CCC;
+- q.[^88] le CCP;
+- r.[^89] l’Ufficio federale per l’uguaglianza fra donna e uomo (UFU);
+- s.[^90] i chimici cantonali;
+- t.[^91] la Commissione federale di coordinamento per la sicurezza sul lavoro;
+- u.[^92] gli Uffici AI cantonali;
+- v.[^93] l’Ufficio federale della sanità pubblica (UFSP);
+- w.[^94] le Casse di disoccupazione riconosciute (CD);
+- x.[^95] la Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)[^96];
+- y.[^97] i RCCC;
+- z.[^98] l’Ufficio federale dell’aviazione civile (UFAC);
+- [tab] z<sup>bis</sup>.[^99] l’Ufficio federale delle comunicazioni (UFCOM);
+- [tab] z<sup>ter</sup>.[^100] l’ARE;
+- [tab] z<sup>quater</sup>.[^101] la Commissione federale delle poste (PostCom).
 
 <sup>3</sup> Le modalità d’accesso e il diritto di elaborare i dati sono disciplinati dettagliatamente nell’allegato.
 
-###### Art. 12[^100] Pubblicazione dei dati
+###### Art. 12[^102] Pubblicazione dei dati
 
 I dati del RIS che consentono di trarre conclusioni sulla situazione di determinate imprese o stabilimenti non possono essere pubblicati, ad eccezione del codice dell’attività economica.
 
@@ -268,22 +268,22 @@ I dati del RIS che consentono di trarre conclusioni sulla situazione di determin
 
 <sup>2</sup> La comunicazione di dati contenuti nel RIS ai servizi della Confederazione e ai servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono compiti della Confederazione è gratuita.
 
-<sup>3</sup> Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 1993[^101] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>3</sup> Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 1993[^103] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 # Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 
 ###### Art. 14 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone interessate, in particolare il diritto di informazione, di rettificazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale del 19 giugno 1992[^102] sulla protezione dei dati.
+<sup>1</sup> I diritti delle persone interessate, in particolare il diritto di informazione, di rettificazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale del 19 giugno 1992[^104] sulla protezione dei dati.
 
 <sup>2</sup> I dati inesatti devono essere rettificati.
 
-###### Art. 15[^103] Sicurezza dei dati
+###### Art. 15[^105] Sicurezza dei dati
 
 La sicurezza dei dati è garantita:
 
-- a. dall’ordinanza del 14 giugno 1993[^104] relativa alla legge sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^105] sui ciber-rischi.
+- a. dall’ordinanza del 14 giugno 1993[^106] relativa alla legge sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^107] sui ciber-rischi.
 
 ###### Art. 16 Disposizioni penali
 
@@ -293,7 +293,7 @@ La violazione dell’obbligo d’informare, della protezione dei dati e il perse
 
 ###### Art. 17 Abrogazione del diritto vigente
 
-L’ordinanza del 12 dicembre 1988[^106] sulla tenuta di un registro delle imprese e degli stabilimenti è abrogata.
+L’ordinanza del 12 dicembre 1988[^108] sulla tenuta di un registro delle imprese e degli stabilimenti è abrogata.
 
 ###### Art. 18 Entrata in vigore
 
@@ -305,13 +305,13 @@ Allegato
 
 # Contenuto e accesso al RIS
 
-Abbreviazioni e spiegazioniIn ordine alfabetico:AFC Amministrazione federale delle contribuzioniAFD Amministrazione federale delle dogane AI Uffici AI cantonaliARE Ufficio federale dello sviluppo territorialeBNS Banca Nazionale SvizzeraCC Chimici cantonaliCCC Casse di compensazione cantonaliCCP Casse di compensazione professionaliCD Casse di disoccupazione riconosciuteCFSL Commissione federale di coordinamento per la sicurezza sul lavoroINSAI Istituto nazionale svizzero di assicurazione contro gli infortuniIVI Istituto di virologia e di immunologiaPostCom Commissione federale delle posteRCCC Registri della Confederazione, dei Cantoni e dei ComuniRFA Regia federale degli alcoolSCPA Servizi cantonali della protezione dell’ambienteSECO Segreteria di Stato dell’economiaSEFRI Segreteria di Stato per la formazione, la ricerca e l’innovazioneSEM Segreteria di Stato della migrazioneUCA Uffici cantonali dell’agricolturaUCEL Uffici regionali e comunali dell’economia e del lavoroUCS Uffici cantonali e comunali di statisticaUCV Uffici cantonali di veterinariaUFAC Ufficio federale dell’aviazione civileUFAE Ufficio federale per l’approvvigionamento economico del PaeseUFAG Ufficio federale dell’agricolturaUFAL Unità federale per la filiera alimentareUFAM Ufficio federale dell’ambienteUFAS Ufficio federale delle assicurazioni socialiUFCOM Ufficio federale delle comunicazioniUFE Ufficio federale dell’energiaUFSP Ufficio federale della sanità pubblicaUFU Ufficio federale per l’uguaglianza fra donna e uomoURCEL Uffici regionali e comunali dell’economia e del lavoroUSAV Ufficio federale della sicurezza alimentare e di veterinariaUST Ufficio federale di statistica1 Sistema d’informazione per i dati su aziende, strutture e contributi (AGIS) dell’UFAG2 Sistema ASAN, sistema dʼinformazione per i dati del servizio veterinario pubblico raccolti nell’ambito dellʼesecuzione3 Sistema COLSTA – Mediazione di posti di lavoro e statistica del mercato del lavoro (SECO)4 Sistema SIMIC – Registro centrale degli stranieri (SEM)5 –6 Sistema MOLIS (AFC)7 Sistema STOLIS (AFC)8 SPAD – Sistemi di pagamento delle casse di disoccupazione (SECO)9 Registri cantonali e comunali10 Registri CCC e CCP11 Registro IDI12 EuroGroup Register (EGR)X Contenuto obbligatorioF Contenuto facoltativo– Nessun contenutoA Accesso diretto, con possibilità di visualizzazione e di notifica di mutazioniB Accesso diretto, con possibilità di visualizzazione e di registrazione di mutazioniC Accesso mediante chiavi comuni (numeri RIS)D Accesso sotto altre forme (elenchi, copie e supporti di dati)
+Abbreviazioni e spiegazioniIn ordine alfabetico:AFC Amministrazione federale delle contribuzioniAI Uffici AI cantonaliARE Ufficio federale dello sviluppo territorialeBNS Banca Nazionale SvizzeraCC Chimici cantonaliCCC Casse di compensazione cantonaliCCP Casse di compensazione professionaliCD Casse di disoccupazione riconosciuteCFSL Commissione federale di coordinamento per la sicurezza sul lavoroINSAI Istituto nazionale svizzero di assicurazione contro gli infortuniIVI Istituto di virologia e di immunologiaPostCom Commissione federale delle posteRCCC Registri della Confederazione, dei Cantoni e dei ComuniRFA Regia federale degli alcoolSCPA Servizi cantonali della protezione dell’ambienteSECO Segreteria di Stato dell’economiaSEFRI Segreteria di Stato per la formazione, la ricerca e l’innovazioneSEM Segreteria di Stato della migrazioneUCA Uffici cantonali dell’agricolturaUCEL Uffici regionali e comunali dell’economia e del lavoroUCS Uffici cantonali e comunali di statisticaUCV Uffici cantonali di veterinariaUDSC Ufficio federale della dogana e della sicurezza dei confiniUFAC Ufficio federale dell’aviazione civileUFAE Ufficio federale per l’approvvigionamento economico del PaeseUFAG Ufficio federale dell’agricolturaUFAL Unità federale per la filiera alimentareUFAM Ufficio federale dell’ambienteUFAS Ufficio federale delle assicurazioni socialiUFCOM Ufficio federale delle comunicazioniUFE Ufficio federale dell’energiaUFSP Ufficio federale della sanità pubblicaUFU Ufficio federale per l’uguaglianza fra donna e uomoURCEL Uffici regionali e comunali dell’economia e del lavoroUSAV Ufficio federale della sicurezza alimentare e di veterinariaUST Ufficio federale di statistica1 Sistema d’informazione per i dati su aziende, strutture e contributi (AGIS) dell’UFAG2 Sistema ASAN, sistema dʼinformazione per i dati del servizio veterinario pubblico raccolti nell’ambito dellʼesecuzione3 Sistema COLSTA – Mediazione di posti di lavoro e statistica del mercato del lavoro (SECO)4 Sistema SIMIC – Registro centrale degli stranieri (SEM)5 –6 Sistema MOLIS (AFC)7 Sistema STOLIS (AFC)8 SPAD – Sistemi di pagamento delle casse di disoccupazione (SECO)9 Registri cantonali e comunali10 Registri CCC e CCP11 Registro IDI12 EuroGroup Register (EGR)X Contenuto obbligatorioF Contenuto facoltativo– Nessun contenutoA Accesso diretto, con possibilità di visualizzazione e di notifica di mutazioniB Accesso diretto, con possibilità di visualizzazione e di registrazione di mutazioniC Accesso mediante chiavi comuni (numeri RIS)D Accesso sotto altre forme (elenchi, copie e supporti di dati)
 
 # RIS
 
 | Tipo di accesso e contenuto | Contenuto RIS | Scambio con altri sistemi | Utente |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  | UST | ARE, SECO, UFAM | AFC, AFD, AI, CD, CFSL, IVI, PostCom, RCCC, RFA, SEFRI, SEM, UCEL, UFAC, UFCOM, UFE, URCEL | UFAS, CCC, CCP | INSAI | UCS | BNS | UFU | CC, SCPA, UCA, UCV, UFAE, UFAG, UFAL, UFSP, USAV |
+|  |  |  | UST | ARE, SECO, UFAM | AFC, AI, CD, CFSL, IVI, PostCom, RCCC, RFA, SEFRI, SEM, UCEL, UDSC, UFAC, UFCOM, UFE, URCEL | UFAS, CCC, CCP | INSAI | UCS | BNS | UFU | CC, SCPA, UCA, UCV, UFAE, UFAG, UFAL, UFSP, USAV |
 | Numero RIS dello stabilimento | X | 1,2,3,4,5,6,7, 8,9,10,12 | A,D | A,C,D | A,C,D | A,C,D | D | A,C,D | A,C,D | A | A,C,D |
 | Numero ENTID dell’impresa | X | 1,2,3,4,5,6,7, 8,9,10,12 | A,D | A,C,D | A,C,D | A,C,D | D | A,C,D | A,C,D | A | A,C,D |
 | Numero di riferimento neutrale REF‑ENT | X | 1,2,3,4,5,6,7, 8,9,10,11,12 | A,D | A,C,D | A,C,D | A,C,D | D | A,C,D | A,C,D | A | A,C,D |
@@ -373,80 +373,82 @@ Abbreviazioni e spiegazioniIn ordine alfabetico:AFC Amministrazione federale del
 [^27]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
 [^28]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
 [^29]: Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^30]: Introdotto dal n. II 2 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
-[^31]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
-[^32]: RS 431.012.1
-[^33]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^30]: Nuova espr. giusta l’all. n. II 16 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^31]: Introdotto dal n. II 2 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
+[^32]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
+[^33]: RS 431.012.1
 [^34]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
 [^35]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
 [^36]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^37]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^37]: Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
 [^38]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 [^39]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 [^40]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 [^41]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^42]: Introdotta dal n. I dell’O del 23 giu. 2004 (RU 2004 3373). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
-[^43]: Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^44]: Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945). Di detta mod. è tenuto conto in tutto il presente testo.
-[^45]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^46]: Abrogato dal n. I dell’O del 29 giu. 1994, con effetto dal 1° ago. 1994 (RU 1994 1585).
-[^47]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^42]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^43]: Introdotta dal n. I dell’O del 23 giu. 2004 (RU 2004 3373). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
+[^44]: Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^45]: Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945). Di detta mod. è tenuto conto in tutto il presente testo.
+[^46]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^47]: Abrogato dal n. I dell’O del 29 giu. 1994, con effetto dal 1° ago. 1994 (RU 1994 1585).
 [^48]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^49]: Regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio, del 20 febbraio 2008, che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici e abroga il regolamento (CEE) n. 2186/93 del Consiglio, versione della GU L 61 del 5.3.2008, pag. 6.
-[^50]: Regolamento (CE) n. 192/2009 della Commissione, dell’11 marzo 2009, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e gli Stati membri, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 67 del 12.3.2009, pag. 14.
-[^51]: Regolamento (UE) n. 1097/2010 della Commissione, del 26 novembre 2010, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e le banche centrali, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 312 del 27.11.2010, pag. 1.
-[^52]: Nuovo testo giusta il n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001 (RU 2001 1703).
-[^53]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
-[^54]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
-[^55]: RS 235.1
-[^56]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-[^57]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^58]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^59]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^60]: Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003 (RU 2003 1989).
+[^49]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^50]: Regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio, del 20 febbraio 2008, che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici e abroga il regolamento (CEE) n. 2186/93 del Consiglio, versione della GU L 61 del 5.3.2008, pag. 6.
+[^51]: Regolamento (CE) n. 192/2009 della Commissione, dell’11 marzo 2009, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e gli Stati membri, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 67 del 12.3.2009, pag. 14.
+[^52]: Regolamento (UE) n. 1097/2010 della Commissione, del 26 novembre 2010, recante attuazione, per quanto riguarda gli scambi di dati riservati tra la Commissione (Eurostat) e le banche centrali, del regolamento (CE) n. 177/2008 del Parlamento europeo e del Consiglio che istituisce un quadro comune per i registri di imprese utilizzati a fini statistici, versione della GU L 312 del 27.11.2010, pag. 1.
+[^53]: Nuovo testo giusta il n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001 (RU 2001 1703).
+[^54]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
+[^55]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
+[^56]: RS 235.1
+[^57]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+[^58]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^59]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^60]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^61]: Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003 (RU 2003 1989).
-[^62]: Introdotta dal n. I dell’O del 29 giu. 1994, in vigore dal 1° ago. 1994 (RU 1994 1585).
-[^63]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^64]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^65]: Introdotta dal n. I dell’O del 26 giu. 1996 (RU 1996 2274). Abrogata dell’all. 2 n. II 5 dell’O del 15 set. 2017 sull’alcol, in vigore dal 1° gen. 2018 (RU 2017 5161).
-[^66]: Introdotta dal n. I dell’O del 26 giu. 1996 (RU 1996 2274). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^67]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^68]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^69]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-[^70]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^71]: Introdotta dall’all. n. 5 all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^72]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
-[^73]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^74]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^62]: Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003 (RU 2003 1989).
+[^63]: Introdotta dal n. I dell’O del 29 giu. 1994, in vigore dal 1° ago. 1994 (RU 1994 1585).
+[^64]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^65]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^66]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^67]: Introdotta dal n. I dell’O del 26 giu. 1996 (RU 1996 2274). Abrogata dell’all. 2 n. II 5 dell’O del 15 set. 2017 sull’alcol, in vigore dal 1° gen. 2018 (RU 2017 5161).
+[^68]: Introdotta dal n. I dell’O del 26 giu. 1996 (RU 1996 2274). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^69]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^70]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^71]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+[^72]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^73]: Introdotta dall’all. n. 5 all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^74]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
 [^75]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^76]: Introdotta dal n. I dell’O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
-[^77]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^78]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^79]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° mag. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^80]: Introdotta dal n. I dell’O del 27 giu. 1995 (RU 1995 3502). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^81]: Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-[^82]: Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+[^76]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^77]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^78]: Introdotta dal n. I dell’O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
+[^79]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^80]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^81]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° mag. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^82]: Introdotta dal n. I dell’O del 27 giu. 1995 (RU 1995 3502). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 [^83]: Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 [^84]: Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-[^85]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^86]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^87]: Introdotta dal n. I dell’O del 15 giu. 2001 (RU 2001 1703). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^88]: Introdotta dal n. I dell’O del 25 giu. 2003 (RU 2003 1989). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^89]: Introdotta dal n. I dell’O del 28 giu. 2006 (RU 2006 2851). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^90]: Introdotta dal n. I dell’O del 28 giu. 2006 (RU 2006 2851). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^91]: Introdotta dal n. I dell’O del 2 lug. 2008 (RU 2008 3511). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^92]: Introdotta dal n. I dell’O del 2 lug. 2008 (RU 2008 3511). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^93]: Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^94]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
+[^85]: Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+[^86]: Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+[^87]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^88]: Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^89]: Introdotta dal n. I dell’O del 15 giu. 2001 (RU 2001 1703). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^90]: Introdotta dal n. I dell’O del 25 giu. 2003 (RU 2003 1989). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^91]: Introdotta dal n. I dell’O del 28 giu. 2006 (RU 2006 2851). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^92]: Introdotta dal n. I dell’O del 28 giu. 2006 (RU 2006 2851). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^93]: Introdotta dal n. I dell’O del 2 lug. 2008 (RU 2008 3511). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^94]: Introdotta dal n. I dell’O del 2 lug. 2008 (RU 2008 3511). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 [^95]: Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^96]: Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^96]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
 [^97]: Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^98]: Introdotta dal n. I dell’O del 18 ago. 2010 (RU 2010 3945). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^99]: Introdotta dal n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
-[^100]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^101]: [RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
-[^102]: RS 235.1
-[^103]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^104]: RS 235.11
-[^105]: RS 120.73
-[^106]: [RU 1988 2187, 1990 521]
+[^98]: Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^99]: Introdotta dal n. I dell’O del 19 ago. 2009 (RU 2009 4145). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^100]: Introdotta dal n. I dell’O del 18 ago. 2010 (RU 2010 3945). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
+[^101]: Introdotta dal n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
+[^102]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^103]: [RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
+[^104]: RS 235.1
+[^105]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^106]: RS 235.11
+[^107]: RS 120.73
+[^108]: [RU 1988 2187, 1990 521]

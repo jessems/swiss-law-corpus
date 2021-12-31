@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20210401/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Betriebs- und Unternehmensregister
 
 (BURV)**<sup>[^1]</sup>**
 
-vom 30. Juni 1993 (Stand am 1. April 2021)
+vom 30. Juni 1993 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -65,7 +65,7 @@ Im BUR sind die folgenden Daten enthalten:
 - j. Grundkapital der Aktiengesellschaften;
 - k.[^6] für Betriebe, die dem Landwirtschaftsgesetz vom 29. April 1998[^7], dem Tierseuchengesetz vom 1. Juli 1966[^8], dem Tierschutzgesetz vom 16. Dezember 2005[^9] oder dem Lebensmittelgesetz vom 9. Oktober 1992[^10] unterstehen: Name und Adresse des Betriebs und des Bewirtschafters oder der Bewirtschafterin beziehungsweise des Tierhalters oder der Tierhalterin sowie Name, Beruf und Geburtsjahr der verantwortlichen Person;
 - k<sup>bis</sup>.[^11] für Landwirtschaftsbetriebe zusätzlich zu den Daten nach Buchstabe k: Betriebsstruktur;
-- l.[^12] ...
+- l.[^12] …
 - m. nichtsprechende Identifikationsnummer (ENTID-Nummer) des Unternehmens;
 - n. nichtsprechende Referenz-Identifikationsnummer (REF-ENT Nummer);
 - o. Statusangaben zur Aktivität;
@@ -98,33 +98,33 @@ Soweit es für die Registerführung erforderlich ist, kann das BUR insbesondere 
 
 - a. Identifikatoren von Quellen nach Artikel 4;
 - b. Angaben über Mutationen in Quellen nach Artikel 4;
-- c. Angaben über den Betriebsleiter oder die Betriebsleiterin, insbesondere Name, Geburtsjahr, Geschlecht und AHV-Versichertennummer;
+- c. Angaben über den Betriebsleiter oder die Betriebsleiterin, insbesondere Name, Geburtsjahr, Geschlecht und AHV-Nummer[^22];
 - d. Angaben über rechtliche und wirtschaftliche Verbindungen zwischen Unternehmen und Betrieben;
-- e. Angaben über die Beschäftigten eines Unternehmens oder Betriebs, insbesondere Geburtsjahr, Geschlecht, Nationalität, AHV-Versichertennummer, Nebenerwerbstätigkeit, Lohn oder Einkommen und Tätigkeitsdauer.
+- e. Angaben über die Beschäftigten eines Unternehmens oder Betriebs, insbesondere Geburtsjahr, Geschlecht, Nationalität, AHV-Nummer, Nebenerwerbstätigkeit, Lohn oder Einkommen und Tätigkeitsdauer.
 
 <sup>2</sup> Diese Zusatzdaten dürfen nur mit der jeweiligen Quelle nach Artikel 4 ausgetauscht werden.
 
-<sup>3</sup> Der Zugriff auf die Daten des Mehrwertsteuer-Registers erfolgt mittels Abrufverfahren.[^22]
+<sup>3</sup> Der Zugriff auf die Daten des Mehrwertsteuer-Registers erfolgt mittels Abrufverfahren.[^23]
 
 ###### Art. 4 Quellen
 
 Die im BUR gespeicherten Daten stammen aus folgenden Quellen:
 
-- a.[^23] Aktualisierungserhebungen des BUR nach der Verordnung vom 30. Juni 1993[^24] über die Durchführung von statistischen Erhebungen des Bundes;
+- a.[^24] Aktualisierungserhebungen des BUR nach der Verordnung vom 30. Juni 1993[^25] über die Durchführung von statistischen Erhebungen des Bundes;
 - b. weitere statistische Erhebungen bei Unternehmen und Betrieben;
 - c. Handelsregister;
 - d. Register von Bund, Kantonen und Gemeinden (RBKB);
-- e.[^25] Meldungen von Zustellpersonal der Schweizerischen Post;
+- e.[^26] Meldungen von Zustellpersonal der Schweizerischen Post;
 - f. öffentliche Adressverzeichnisse;
 - g. Meldungen von Betrieben, Unternehmen und Verbänden;
 - h. Meldungen von Benützern der Daten des Registers;
-- i.[^26] Register der kantonalen Ausgleichskassen (KAK);
-- j.[^27] Register der Verbandsausgleichskassen (VAK);
-- k.[^28] private Unternehmensdatenbanken;
-- l.[^29] Mehrwertsteuer-Register der Eidgenössischen Steuerverwaltung (ESTV);
-- m.[^30] STOLIS-Datenbank der ESTV;
-- n.[^31] Informationssystems für Betriebs-, Struktur- und Beitragsdaten (AGIS) des Bundesamts für Landwirtschaft (BLW);
-- o.[^32] UID-Register des BFS.
+- i.[^27] Register der kantonalen Ausgleichskassen (KAK);
+- j.[^28] Register der Verbandsausgleichskassen (VAK);
+- k.[^29] private Unternehmensdatenbanken;
+- l.[^30] Mehrwertsteuer-Register der Eidgenössischen Steuerverwaltung (ESTV);
+- m.[^31] STOLIS-Datenbank der ESTV;
+- n.[^32] Informationssystems für Betriebs-, Struktur- und Beitragsdaten (AGIS) des Bundesamts für Landwirtschaft (BLW);
+- o.[^33] UID-Register des BFS.
 
 ###### Art. 5 Zugriff auf Daten
 
@@ -132,11 +132,11 @@ Umfang und Modalitäten des Zugriffs auf die Daten sind im Anhang festgelegt.
 
 ###### Art. 6 Eingeben und Mutieren der Daten
 
-<sup>1</sup> Die Daten werden vom BFS[^33] übernommen, eingegeben und mutiert, nachdem die nötigen Überprüfungen vorgenommen worden sind.[^34]
+<sup>1</sup> Die Daten werden vom BFS[^34] übernommen, eingegeben und mutiert, nachdem die nötigen Überprüfungen vorgenommen worden sind.[^35]
 
-<sup>2</sup> ...[^35]
+<sup>2</sup> …[^36]
 
-###### Art. 7[^36] Aufbewahrung, Archivierung und Vernichtung der Daten
+###### Art. 7[^37] Aufbewahrung, Archivierung und Vernichtung der Daten
 
 <sup>1</sup> Die Daten werden von der für ihre technische Bearbeitung zuständigen Stelle während dreissig Jahren aufbewahrt und danach vernichtet.
 
@@ -156,13 +156,13 @@ Umfang und Modalitäten des Zugriffs auf die Daten sind im Anhang festgelegt.
 
 <sup>4</sup> Das BFS kann, um seine statistischen Aufgaben zu erfüllen, für eine befristete Zeit nach Artikel 4 des Bundesstatistikgesetzes vom 9. Oktober 1992 statistische Informationen mit dem BUR-Inhalt ergänzen.
 
-###### Art. 9[^37] Weitergabe der Daten zu statistischen Zwecken
+###### Art. 9[^38] Weitergabe der Daten zu statistischen Zwecken
 
 <sup>1</sup> Um den Stellen nach Artikel 2 Absatz 2 Buchstabe a sowie den Kantonen und Gemeinden die Durchführung von statistischen Arbeiten zu ermöglichen, kann das BFS nach Artikel 19 Absatz 2 des Bundesstatistikgesetzes vom 9. Oktober 1992 die im BUR registrierten Daten, mit Ausnahme des Umsatzes, bekannt geben.
 
-<sup>2</sup> Für die Statistik multinationaler Unternehmensgruppen und ihrer Einheiten gibt das BFS Eurostat die nach den Artikeln 5 Absatz 1 und 11 Absatz 1 der Verordnung (EG) Nr. 177/2008[^38] obligatorisch zu liefernden Daten bekannt.
+<sup>2</sup> Für die Statistik multinationaler Unternehmensgruppen und ihrer Einheiten gibt das BFS Eurostat die nach den Artikeln 5 Absatz 1 und 11 Absatz 1 der Verordnung (EG) Nr. 177/2008[^39] obligatorisch zu liefernden Daten bekannt.
 
-<sup>3</sup> Für das Format, die Vertraulichkeit, die Sicherheit und die Übermittlung der Daten, die das BFS Eurostat bekannt gibt, gelten die Artikel 11 Absatz 3, 12 und 13 der Verordnung (EG) Nr. 177/2008 sowie die Verordnungen (EG) Nr.192/2009[^39] und (EU) Nr. 1097/2010[^40].
+<sup>3</sup> Für das Format, die Vertraulichkeit, die Sicherheit und die Übermittlung der Daten, die das BFS Eurostat bekannt gibt, gelten die Artikel 11 Absatz 3, 12 und 13 der Verordnung (EG) Nr. 177/2008 sowie die Verordnungen (EG) Nr.192/2009[^40] und (EU) Nr. 1097/2010[^41].
 
 <sup>4</sup>
 
@@ -183,9 +183,9 @@ Das BFS kann Amtsstellen und Privaten folgende Daten von Unternehmen und Betrieb
 
 <sup>5</sup> Die dauerhafte Verwendung der Daten sowie die Zugriffsmodalitäten sind im Anhang geregelt.
 
-###### Art. 10[^41] Weitergabe der Daten zu anderen Zwecken
+###### Art. 10[^42] Weitergabe der Daten zu anderen Zwecken
 
-<sup>1</sup> Das BFS kann die Identifikations-Nummern, die Art der wirtschaftlichen Tätigkeit und die Unternehmensstruktur generell bekannt geben, sofern die Betroffenen dies nicht ausdrücklich untersagen.[^42]
+<sup>1</sup> Das BFS kann die Identifikations-Nummern, die Art der wirtschaftlichen Tätigkeit und die Unternehmensstruktur generell bekannt geben, sofern die Betroffenen dies nicht ausdrücklich untersagen.[^43]
 
 <sup>2</sup>
 
@@ -193,11 +193,11 @@ Es kann ferner den Namen, die Adresse, die Identifikationsnummern, die Art der w
 
 - a. die Daten für diese Zwecke notwendig sind und ausschliesslich dafür verwendet werden;
 - b. die Daten nicht an Dritte weitergegeben werden;
-- c. die organisatorischen und technischen Massnahmen zur Gewährleistung des Datenschutzes getroffen worden sind.[^43]
+- c. die organisatorischen und technischen Massnahmen zur Gewährleistung des Datenschutzes getroffen worden sind.[^44]
 
 <sup>3</sup> Die dauerhafte Verwendung der Daten nach Absatz 2 sowie die Zugriffsmodalitäten sind im Anhang geregelt.
 
-<sup>4</sup> Im Übrigen gelten für das Bearbeiten der Daten die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^44] über den Datenschutz (DSG).
+<sup>4</sup> Im Übrigen gelten für das Bearbeiten der Daten die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^45] über den Datenschutz (DSG).
 
 ###### Art. 11 Zugriffsberechtigte Amtsstellen
 
@@ -205,60 +205,60 @@ Es kann ferner den Namen, die Adresse, die Identifikationsnummern, die Art der w
 
 Folgende Amtsstellen sind für statistische Zwecke an das System angeschlossen:
 
-- a.[^45] BFS;
-- b.[^46] Staatssekretariat für Wirtschaft (SECO);
-- c. Staatssekretariat für Migration (SEM)[^47];
-- d. Bundesamt für Sozialversicherungen (BSV)[^48];
-- e. Bundesamt für Energie (BFE)[^49];
+- a.[^46] BFS;
+- b.[^47] Staatssekretariat für Wirtschaft (SECO);
+- c. Staatssekretariat für Migration (SEM)[^48];
+- d. Bundesamt für Sozialversicherungen (BSV)[^49];
+- e. Bundesamt für Energie (BFE)[^50];
 - f. kantonale und kommunale statistische Ämter (KAS);
-- g.[^50] kantonale Wirtschafts- und Arbeitsämter (KWAA);
-- h.[^51] regionale und kommunale Wirtschafts- und Arbeitsämter (WAA);
-- i.[^52] ESTV;
-- j.[^53] Eidgenössische Zollverwaltung (EZV);
-- k.[^54] kantonale Landwirtschaftsämter (KLA);
-- 1.[^55] ...
-- [tab] m.[^56] Schweizerische Nationalbank (SNB).
-- n.[^57] Bundesamt für Raumentwicklung (ARE);
-- o.[^58] Bundesamt für Umwelt (BAFU).
+- g.[^51] kantonale Wirtschafts- und Arbeitsämter (KWAA);
+- h.[^52] regionale und kommunale Wirtschafts- und Arbeitsämter (WAA);
+- i.[^53] ESTV;
+- j.[^54] Bundesamt für Zoll und Grenzsicherheit (BAZG)[^55];
+- k.[^56] kantonale Landwirtschaftsämter (KLA);
+- 1.[^57] …
+- [tab] m.[^58] Schweizerische Nationalbank (SNB).
+- n.[^59] Bundesamt für Raumentwicklung (ARE);
+- o.[^60] Bundesamt für Umwelt (BAFU).
 
 <sup>2</sup>
 
 Folgende Amtsstellen sind für andere Zwecke an das System angeschlossen:
 
-- a.[^59] SECO;
-- a<sup>bis</sup>.[^60] BFS für die Führung des UID-Registers;
+- a.[^61] SECO;
+- a<sup>bis</sup>.[^62] BFS für die Führung des UID-Registers;
 - b. SEM;
 - c. BSV;
-- d.[^61] Bundesamt für Umwelt (BAFU);
+- d.[^63] Bundesamt für Umwelt (BAFU);
 - e. BLW;
-- f.[^62] Bundesamt für wirtschaftliche Landesversorgung (BWL);
-- g.[^63] KWAA;
-- h.[^64] WAA;
-- i.[^65] Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^66];
-- j.[^67] Institut für Virologie und Immunologie[^68] (IVI);
-- k.[^69] Bundeseinheit für die Lebensmittelkette (BLK);
-- 1.[^70] KLA;
-- m.[^71] Kantonale Veterinärämter (KVA);
-- n.[^72] EAV;
-- o.[^73] EZV;
-- p.[^74] KAK;
-- q.[^75] VAK;
-- r.[^76] Eidgenössisches Büro für die Gleichstellung von Frau und Mann (EBG);
-- s.[^77] Kantonschemiker;
-- t.[^78] Eidgenössische Koordinationskommission für Arbeitssicherheit;
-- u.[^79] kantonale IV-Stellen;
-- v.[^80] Bundesamt für Gesundheit (BAG);
-- w.[^81] anerkannte Arbeitslosenkassen (ALK);
-- x.[^82] Staatssekretariat für Bildung, Forschung und Innovation (SBFI)[^83];
-- y.[^84] RBKG;
-- z.[^85] Bundesamt für Zivilluftfahrt (BAZL);
-- z<sup>bis</sup>.[^86] Bundesamt für Kommunikation (BAKOM);
-- z<sup>ter</sup>.[^87] ARE;
-- [tab] z<sup>quater</sup>.[^88] die Eidgenössische Postkommission (PostCom).
+- f.[^64] Bundesamt für wirtschaftliche Landesversorgung (BWL);
+- g.[^65] KWAA;
+- h.[^66] WAA;
+- i.[^67] Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^68];
+- j.[^69] Institut für Virologie und Immunologie[^70] (IVI);
+- k.[^71] Bundeseinheit für die Lebensmittelkette (BLK);
+- 1.[^72] KLA;
+- m.[^73] Kantonale Veterinärämter (KVA);
+- n.[^74] EAV;
+- o.[^75] BAZG;
+- p.[^76] KAK;
+- q.[^77] VAK;
+- r.[^78] Eidgenössisches Büro für die Gleichstellung von Frau und Mann (EBG);
+- s.[^79] Kantonschemiker;
+- t.[^80] Eidgenössische Koordinationskommission für Arbeitssicherheit;
+- u.[^81] kantonale IV-Stellen;
+- v.[^82] Bundesamt für Gesundheit (BAG);
+- w.[^83] anerkannte Arbeitslosenkassen (ALK);
+- x.[^84] Staatssekretariat für Bildung, Forschung und Innovation (SBFI)[^85];
+- y.[^86] RBKG;
+- z.[^87] Bundesamt für Zivilluftfahrt (BAZL);
+- z<sup>bis</sup>.[^88] Bundesamt für Kommunikation (BAKOM);
+- z<sup>ter</sup>.[^89] ARE;
+- [tab] z<sup>quater</sup>.[^90] die Eidgenössische Postkommission (PostCom).
 
 <sup>3</sup> Der Umfang des Zugriffs und der Berechtigung zur Datenbearbeitung im einzelnen wird im Anhang festgelegt.
 
-###### Art. 12[^89] Veröffentlichung der Daten
+###### Art. 12[^91] Veröffentlichung der Daten
 
 Aus dem BUR dürfen keine Daten veröffentlicht werden, die Rückschlüsse auf die Verhältnisse einzelner Betriebe und Unternehmen zulassen. Ausgenommen ist der Code der wirtschaftlichen Tätigkeit.
 
@@ -268,22 +268,22 @@ Aus dem BUR dürfen keine Daten veröffentlicht werden, die Rückschlüsse auf d
 
 <sup>2</sup> Die Weitergabe von Daten aus dem BUR an Bundesstellen und Statistikstellen der Kantone und Gemeinden sowie an übrige Stellen, die Bundesaufgaben durchführen, ist kostenlos.
 
-<sup>3</sup> Die Berechnung der Gebühr erfolgt nach der Verordnung vom 30. Juni 1993[^90] über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>3</sup> Die Berechnung der Gebühr erfolgt nach der Verordnung vom 30. Juni 1993[^92] über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 # 4. Abschnitt: Datenschutz und -sicherheit, Strafbestimmungen
 
 ###### Art. 14 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^91] über den Datenschutz.
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^93] über den Datenschutz.
 
 <sup>2</sup> Unrichtige Daten sind zu berichtigen.
 
-###### Art. 15[^92] Datensicherheit
+###### Art. 15[^94] Datensicherheit
 
 Für die Datensicherheit gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^93] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^94].
+- a. die Verordnung vom 14. Juni 1993[^95] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^96].
 
 ###### Art. 16 Strafbestimmungen
 
@@ -293,7 +293,7 @@ Die Verletzung der Auskunftspflicht, des Datenschutzes und die Strafverfolgung s
 
 ###### Art. 17 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Dezember 1988[^95] über die Führung eines Betriebs- und Unternehmensregisters wird aufgehoben.
+Die Verordnung vom 12. Dezember 1988[^97] über die Führung eines Betriebs- und Unternehmensregisters wird aufgehoben.
 
 ###### Art. 18 Inkrafttreten
 
@@ -314,6 +314,7 @@ In der jeweiligen Sprache alphabetisch aufgenommen:
 - BAFU Bundesamt für Umwelt
 - BAG Bundesamt für Gesundheit
 - BAKOM Bundesamt für Kommunikation
+- BAZG Bundesamt für Zoll und Grenzsicherheit
 - BAZL Bundesamt für Zivilluftfahrt
 - BFE Bundesamt für Energie
 - BFS Bundesamt für Statistik
@@ -326,7 +327,6 @@ In der jeweiligen Sprache alphabetisch aufgenommen:
 - EBG Eidgenössisches Büro für die Gleichstellung von Frau und Mann
 - EKAS Eidgenössische Koordinationskommission für Arbeitssicherheit
 - ESTV Eidgenössische Steuerverwaltung
-- EZV Eidgenössische Zollverwaltung
 - IV kantonale IV-Stellen
 - IVI Institut für Virologie und Immunologie
 - KAK kantonale Ausgleichskassen
@@ -369,7 +369,7 @@ In der jeweiligen Sprache alphabetisch aufgenommen:
 
 | Zugriffsart und Inhalt | Inhalt BUR | Austausch mit anderen Systemen | Benutzer |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  | BFS | ARE, BAFU, SECO | ALK, BAKOM, BAZL, BFE, EAV, EKAS, ESTV, EZV, IV, IVI, KWAA, PostCom, RBKG, SBFI, SEM, WAA | BSV, KAK, VAK | SUVA | KAS | SNB | EBG | BAG, BLK, BLV, BLW, BWL, KC, KLA, KVA, KUW |
+|  |  |  | BFS | ARE, BAFU, SECO | ALK, BAKOM, BAZG, BAZL, <br>BFE, EAV, EKAS, ESTV, IV, IVI, KWAA, PostCom, RBKG, SBFI, SEM, WAA | BSV, KAK, VAK | SUVA | KAS | SNB | EBG | BAG, BLK, BLV, BLW, BWL, KC, KLA, KVA, KUW |
 | BUR-Nummer des Betriebs | X | 1,2,3,4,5,6, 7,8,9,10,12 | A,D | A,C,D | A,C,D | A,C,D | D | A,C,D | A,C,D | A | A,C,D |
 | ENTID-Nummer des Unternehmens | X | 1,2,3,4,5,6, 7,8,9,10,12 | A,D | A,C,D | A,C,D | A,C,D | D | A,C,D | A,C,D | A | A,C,D |
 | REF-ENT Nummer; nichtsprechende Referenz-Identifikationsnummer | X | 1,2,3,4,5,6,7, 8,9,10,11,12 | A,D | A,C,D | A,C,D | A,C,D | D | A,C,D | A,C,D | A | A,C,D |
@@ -423,77 +423,79 @@ In der jeweiligen Sprache alphabetisch aufgenommen:
 [^19]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009 (AS 2009 4145).
 [^20]: Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001 1703).
 [^21]: Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3945).
-[^22]: Eingefügt durch Ziff. II 2 der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
-[^23]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2851).
-[^24]: SR 431.012.1
-[^25]: Fassung gemäss Ziff. II 25 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2779).
-[^26]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
+[^22]: Ausdruck gemäss Anhang Ziff. II 16 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^23]: Eingefügt durch Ziff. II 2 der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
+[^24]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2851).
+[^25]: SR 431.012.1
+[^26]: Fassung gemäss Ziff. II 25 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2779).
 [^27]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
 [^28]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
 [^29]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
 [^30]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
-[^31]: Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3373). Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3677).
-[^32]: Eingefügt durch Anhang Ziff. 5 der V vom 26. Jan. 2011 über die Unternehmens-Identi-fikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^33]: Ausdruck gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3945). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^34]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009 (AS 2009 4145).
-[^35]: Aufgehoben durch Ziff. I der V vom 29. Juni 1994, mit Wirkung seit 1. Aug. 1994 (AS 1994 1585).
-[^36]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^31]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
+[^32]: Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3373). Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3677).
+[^33]: Eingefügt durch Anhang Ziff. 5 der V vom 26. Jan. 2011 über die Unternehmens-Identi-fikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+[^34]: Ausdruck gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3945). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^35]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009 (AS 2009 4145).
+[^36]: Aufgehoben durch Ziff. I der V vom 29. Juni 1994, mit Wirkung seit 1. Aug. 1994 (AS 1994 1585).
 [^37]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^38]: Verordnung (EG) Nr. 177/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Schaffung eines gemeinsamen Rahmens für Unternehmensregister für statistische Zwecke und zur Aufhebung der Verordnung (EWG) Nr. 2186/93 des Rates, Fassung gemäss ABl. L 61 vom 5.3.2008, S. 6.
-[^39]: Verordnung (EG) Nr. 192/2009 der Kommission vom 11. März 2009 zur Durchführung der Verordnung (EG) Nr. 177/2008 des Europäischen Parlaments und des Rates zur Schaffung eines gemeinsamen Rahmens für Unternehmensregister für statistische Zwecke im Hinblick auf den Austausch vertraulicher Daten zwischen der Kommission (Eurostat) und den Mitgliedstaaten, Fassung gemäss ABl. L 67 vom 12.3.2009, S. 14.
-[^40]: Verordnung (EU) Nr. 1097/2010 der Kommission vom 26. November 2010 zur Durchführung der Verordnung (EG) Nr. 177/2008 des Europäischen Parlaments und des Rates zur Schaffung eines gemeinsamen Rahmens für Unternehmensregister für statistische Zwecke im Hinblick auf den Austausch vertraulicher Daten zwischen der Kommission (Eurostat) und den Zentralbanken, Fassung gemäss ABl. L 312 vom 27.11.2010, S. 1.
-[^41]: Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001 1703).
-[^42]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009 (AS 2009 4145).
-[^43]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3945).
-[^44]: SR 235.1
-[^45]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^46]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
-[^47]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^48]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Erlass vorgenommen.
-[^49]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[^50]: Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003 (AS 2003 1989).
+[^38]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^39]: Verordnung (EG) Nr. 177/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Schaffung eines gemeinsamen Rahmens für Unternehmensregister für statistische Zwecke und zur Aufhebung der Verordnung (EWG) Nr. 2186/93 des Rates, Fassung gemäss ABl. L 61 vom 5.3.2008, S. 6.
+[^40]: Verordnung (EG) Nr. 192/2009 der Kommission vom 11. März 2009 zur Durchführung der Verordnung (EG) Nr. 177/2008 des Europäischen Parlaments und des Rates zur Schaffung eines gemeinsamen Rahmens für Unternehmensregister für statistische Zwecke im Hinblick auf den Austausch vertraulicher Daten zwischen der Kommission (Eurostat) und den Mitgliedstaaten, Fassung gemäss ABl. L 67 vom 12.3.2009, S. 14.
+[^41]: Verordnung (EU) Nr. 1097/2010 der Kommission vom 26. November 2010 zur Durchführung der Verordnung (EG) Nr. 177/2008 des Europäischen Parlaments und des Rates zur Schaffung eines gemeinsamen Rahmens für Unternehmensregister für statistische Zwecke im Hinblick auf den Austausch vertraulicher Daten zwischen der Kommission (Eurostat) und den Zentralbanken, Fassung gemäss ABl. L 312 vom 27.11.2010, S. 1.
+[^42]: Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001 1703).
+[^43]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009 (AS 2009 4145).
+[^44]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3945).
+[^45]: SR 235.1
+[^46]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^47]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
+[^48]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^49]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Erlass vorgenommen.
+[^50]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 [^51]: Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003 (AS 2003 1989).
-[^52]: Eingefügt durch Ziff. I der V vom 29. Juni 1994, in Kraft seit 1. Aug. 1994 (AS 1994 1585).
-[^53]: Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^54]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^55]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Aufgehoben durch Anhang 2 Ziff. II 5 der Alkoholverordnung vom 15. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5161).
-[^56]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^57]: Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^58]: Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^59]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
-[^60]: Eingefügt durch Anhang Ziff. 5 der V vom 26. Jan. 2011 über die Unternehmens-Identi-fikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-[^61]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2851).
-[^62]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^63]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^52]: Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003 (AS 2003 1989).
+[^53]: Eingefügt durch Ziff. I der V vom 29. Juni 1994, in Kraft seit 1. Aug. 1994 (AS 1994 1585).
+[^54]: Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^55]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^56]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^57]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Aufgehoben durch Anhang 2 Ziff. II 5 der Alkoholverordnung vom 15. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5161).
+[^58]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 2274). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^59]: Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^60]: Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^61]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
+[^62]: Eingefügt durch Anhang Ziff. 5 der V vom 26. Jan. 2011 über die Unternehmens-Identi-fikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+[^63]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2851).
 [^64]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^65]: Eingefügt durch Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3502).
-[^66]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^67]: Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^68]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^69]: Eingefügt durch Ziff. I der V vom 27. Juni 1995 (AS 1995 3502). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^70]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2274).
-[^71]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2274).
+[^65]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^66]: Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^67]: Eingefügt durch Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3502).
+[^68]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^69]: Eingefügt durch Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^70]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^71]: Eingefügt durch Ziff. I der V vom 27. Juni 1995 (AS 1995 3502). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 [^72]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2274).
 [^73]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2274).
-[^74]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
-[^75]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
-[^76]: Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1703). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^77]: Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 1989). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^78]: Eingefügt durch Ziff. I der V vom 28. Juni 2006 (AS 2006 2851). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^79]: Eingefügt durch Ziff. I der V vom 28. Juni 2006 (AS 2006 2851). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^80]: Eingefügt durch Ziff. I der V vom 2. Juli 2008 (AS 2008 3511). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^81]: Eingefügt durch Ziff. I der V vom 2. Juli 2008 (AS 2008 3511). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^82]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^83]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^74]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2274).
+[^75]: Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2274).
+[^76]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
+[^77]: Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
+[^78]: Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1703). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^79]: Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 1989). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^80]: Eingefügt durch Ziff. I der V vom 28. Juni 2006 (AS 2006 2851). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^81]: Eingefügt durch Ziff. I der V vom 28. Juni 2006 (AS 2006 2851). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^82]: Eingefügt durch Ziff. I der V vom 2. Juli 2008 (AS 2008 3511). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^83]: Eingefügt durch Ziff. I der V vom 2. Juli 2008 (AS 2008 3511). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
 [^84]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^85]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^85]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^86]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^87]: Eingefügt durch Ziff. I der V vom 18. Aug. 2010 (AS 2010 3945). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
-[^88]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3677).
-[^89]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
-[^90]: [AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18. AS 2003 2197 Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
-[^91]: SR 235.1
-[^92]: Fassung gemäss Anhang Ziff. 26 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^93]: SR 235.11
-[^94]: SR 120.73
-[^95]: [AS 1988 2187, 1990 521]
+[^87]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^88]: Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4145). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^89]: Eingefügt durch Ziff. I der V vom 18. Aug. 2010 (AS 2010 3945). Fassung gemäss Ziff. I der V vom 4. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1779).
+[^90]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3677).
+[^91]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
+[^92]: [AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18. AS 2003 2197 Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
+[^93]: SR 235.1
+[^94]: Fassung gemäss Anhang Ziff. 26 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^95]: SR 235.11
+[^96]: SR 120.73
+[^97]: [AS 1988 2187; 1990 521]
