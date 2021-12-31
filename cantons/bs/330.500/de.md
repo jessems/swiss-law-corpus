@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "330.500"
 title: "Beschluss des Regierungsrates betreffend die Spitalliste 2021 des Kantons Basel-Stadt (Akutsomatik, Rehabilitation und Psychiatrie)"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207448/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2920"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Spitalliste: RRB
 
 Beschluss des Regierungsrates betreffend die Spitalliste 2021 des Kantons
 Basel-Stadt (Akutsomatik, Rehabilitation und Psychiatrie)
-Vom 25. Mai 2021 (Stand 1. Juli 2021)
+Vom 25. Mai 2021 (Stand 1. Januar 2022)
 Gleichlautende Spitallisten 2021 für die Kantone Basel-Stadt und Basel-Landschaft in den Berei chen Akutsomatik, Psychiatrie und Rehabilitation
 1. Der Regierungsrat des Kantons Basel-Stadt erlässt, gestützt auf Art. 39 des Bundesgesetzes über
 die Krankenversicherung (KVG) vom 18. März 1994 1), § 7 des Gesundheitsgesetzes (GesG) vom
@@ -51,13 +51,13 @@ Anhang 1
 
 Spitalliste des Kantons Basel-Stadt (Akutsomatik, Rehabilitation und
 Psychiatrie) per 1. Juli 2021
-Vom 25. Mai 2021
+Vom 25. Mai 2021 1)
 
 Vorbemerkungen: Leistungsaufträge an die einzelnen Spitäler
 Die Vorbemerkungen sind Teil des Beschlusses des Regierungsrates über die gleichlautende Spitalliste
-für den Kanton Basel-Stadt und den Kanton Basel-Landschaft und ergänzen die nachfolgenden Leistungsaufträge (Nr. 1. bis 35.).
+für den Kanton Basel-Stadt und den Kanton Basel-Landschaft und ergänzen die nachfolgenden Leistungsaufträge (Nr. 1. bis 35.). 2)
 1. Grundsätze
-Der Kanton Basel-Stadt hat gemäss § 26 der Kantonsverfassung vom 23. März 2005 1) für seine Einwohnerinnen und Einwohner die medizinische Versorgung sicher zu stellen. Für die Versorgungssicherheit und im Hinblick auf eine gegenseitige Koordination des Angebotes ist eine partnerschaftliche Zusammenarbeit zwischen dem Kanton einerseits sowie den öffentlichen und privaten Spitälern andererseits sinnvoll und notwendig.
+Der Kanton Basel-Stadt hat gemäss § 26 der Kantonsverfassung vom 23. März 2005 3) für seine Einwohnerinnen und Einwohner die medizinische Versorgung sicher zu stellen. Für die Versorgungssicherheit und im Hinblick auf eine gegenseitige Koordination des Angebotes ist eine partnerschaftliche Zusammenarbeit zwischen dem Kanton einerseits sowie den öffentlichen und privaten Spitälern andererseits sinnvoll und notwendig.
 Die Versorgungsplanung sowie der Erlass der nach Leistungsaufträgen gegliederten Spitalliste erfolgt
 nach Massgabe des Staatsvertrags zwischen den Kantonen Basel-Stadt und Basel-Landschaft betreffend
 Planung, Regulation und Aufsicht in der Gesundheitsversorgung vom 6. Februar 2018 (nachfolgend:
@@ -71,8 +71,13 @@ der Spitalliste aufgeführten Spital unterschriebene Leistungsvereinbarung vorau
 Der Leistungsauftrag ist für das Spital verbindlich. Sollte das Spital die im Leistungsauftrag festgelegten
 Bedingungen und Auflagen nicht oder nur teilweise erfüllen, kann der Kanton den Leistungsauftrag oder
 dessen Bedingungen und Auflagen ändern, neu festsetzen oder den Leistungsauftrag entziehen.
-Das Spital erbringt die im Leistungsauftrag definierten Leistungen wirksam, zweckmässig und wirtschaftlich.
+
 1)
+
+In der Fassung vom 18. Januar 2022, in Kraft seit 1. Januar 2022 (KB 22.01.2022).
+
+2) Die Ziffern 17 - 35 erhöhen sich durch die Aufnahme eines neuen Leistungserbringers um Eins.
+3)
 
 SG 110.100
 
@@ -82,6 +87,7 @@ Spitalliste: RRB
 
 Anhang 1 330.500
 
+Das Spital erbringt die im Leistungsauftrag definierten Leistungen wirksam, zweckmässig und wirtschaftlich.
 Die Leistungsaufträge sind in den Einrichtungen des jeweiligen Spitals zu erfüllen. Die Auslagerung
 von medizinischen, therapeutischen und pflegerischen Dienstleistungen am Patienten an Dritte bedarf
 der Genehmigung durch den Kanton. Dies gilt auch für Kooperationen, welche Spitäler miteinander
@@ -92,15 +98,15 @@ Der Leistungsauftrag wird für die Dauer vom 1. Juli 2021 bis zum 31. Dezember 2
 Die Leistungsgruppen für die einzelnen Spitäler sind unter Ziffer 4 aufgeführt.
 2. Grundlagen
 2.1 Gesetzliche Grundlagen
-- Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 2);
-- Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995 3);
+- Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 4);
+- Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995 5);
 - Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und
-Pflegeheime in der Krankenversicherung (VKL) vom 3. Juli 2002 4);
-- Verfassung des Kantons Basel-Stadt vom 23. März 2005 5);
-- Staatsvertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft betreffend Planung, Regulation und Aufsicht in der Gesundheitsversorgung vom 6. Februar 2018 6);
-- Gesundheitsgesetzes vom 21. September 2011 7);
-- Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989 8);
-- Verordnung über die Krankenversicherung im Kanton Basel-Stadt vom 25. November 2008 9).
+Pflegeheime in der Krankenversicherung (VKL) vom 3. Juli 2002 6);
+- Verfassung des Kantons Basel-Stadt vom 23. März 2005 7);
+- Staatsvertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft betreffend Planung, Regulation und Aufsicht in der Gesundheitsversorgung vom 6. Februar 2018 8);
+- Gesundheitsgesetzes vom 21. September 2011 9);
+- Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989 10);
+- Verordnung über die Krankenversicherung im Kanton Basel-Stadt vom 25. November 2008 11).
 2.2 Zuständigkeiten
 Das Gesundheitsdepartement erarbeitet gemäss § 4 der Verordnung über die Krankenversicherung im
 Kanton Basel-Stadt und gestützt auf das im Staatsvertrag vorgesehene Verfahren (§§ 7 - 16) zu Handen
@@ -110,24 +116,22 @@ sowie die Erteilung der Leistungsaufträge erfolgt mittels Beschluss des Regieru
 Kontaktstelle für die administrative und operative Abwicklung des Leistungsauftrages ist der Bereich
 Gesundheitsversorgung des Gesundheitsdepartements.
 Die Leistungsaufträge werden erteilt:
-- im akutsomatischen Sektor gemäss der Leistungsgruppensystematik der Gesundheitsdirektion des
-Kantons Zürich. Es gelten jeweils die in der aktuellen Leistungsgruppensystematik verwendeten
-Definitionen;
-2)
+
+4)
 
 SR 832.10
 SR 832.102
-4)
+6)
 SR 832.104
-5)
-SG 111.100
-6) SG 333.200
 7)
-SG 300.100
-8) SG 834.400
+SG 111.100
+8) SG 333.200
 9)
+SG 300.100
+10) SG 834.400
+11)
 SG 834.410
-3)
+5)
 
 2
 
@@ -135,6 +139,9 @@ Spitalliste: RRB
 
 Anhang 1 330.500
 
+- im akutsomatischen Sektor gemäss der Leistungsgruppensystematik der Gesundheitsdirektion des
+Kantons Zürich. Es gelten jeweils die in der aktuellen Leistungsgruppensystematik verwendeten
+Definitionen;
 - im Rehabilitationsbereich gemäss den im Zürcher Versorgungsbericht festgelegten Leistungsbereichen;
 - im Psychiatrie-Sektor bei den psychiatrischen Spezialkliniken gemäss den durch den Kanton Aargau entwickelten psychiatrischen Leistungsgruppen. Erhalten akutsomatisch ausgerichtete Spitäler
 psychiatrische Leistungsaufträge, werden diese anhand der ICD-Klassifikation (F-Diagnosen) erteilt.
@@ -376,7 +383,7 @@ Grundversorgung Neugeborene
 Rehabilitation
 Muskuloskelettale Rehabilitation
 
-4. Felix Platter Spital
+4. Felix Platter-Spital
 4012 Basel
 Kürzel
 
@@ -399,11 +406,13 @@ Rehabilitation
 Muskuloskelettale Rehabilitation, inkl. Frührehabilitation von orthopädischen Patienten
 Neurologische Rehabilitation, inkl. Frührehabilitation
 Internistisch-onkologische Rehabilitation
+
+Schwerpunkt betagte Patienten
+
 Geriatrische Rehabilitation
 Pulmonale Rehabilitation
 
 Schwerpunkt betagte Patienten
-
 6
 
 Anhang 1 330.500
@@ -612,14 +621,14 @@ Rheumatologie
 
 mengengesteuert
 
+7. Palliativzentrum Hildegard
+Spital Stiftung
 8
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
-7. Palliativzentrum Hildegard
-Spital Stiftung
 4020 Basel
 Kürzel
 
@@ -677,14 +686,14 @@ Rehabilitation und Behandlung Querschnittgelähmter (Paraplegiologische Rehabili
 Frührehabilitation
 Spezialabteilung Vegetative State – Minimally Conscious State (Wachkoma)
 
+10. Schmerzklinik Basel
+4010 Basel
 9
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
-10. Schmerzklinik Basel
-4010 Basel
 Kürzel
 
 Leistungsgruppe
@@ -769,7 +778,12 @@ GAE1
 
 Gastroenterologie
 
+GAE1.1
+
+Spezialisierte Gastroenterologie
+
 mengengesteuert
+
 10
 
 Anhang 1 330.500
@@ -779,10 +793,6 @@ Spitalliste: RRB
 Kürzel
 
 Leistungsgruppe
-
-GAE1.1
-
-Spezialisierte Gastroenterologie
 
 Bemerkungen
 
@@ -847,8 +857,6 @@ Myelodysplastische Syndrome
 Gefässe
 RAD1
 
-GEFA
-
 Interventionelle Radiologie (bei Gefässen
 nur Diagnostik)
 
@@ -859,12 +867,21 @@ Aorta, ohne Gefässmissbildungen; inklusive die
 Anlage und Revision eines TIPSS (Transjugulärer intrahepatischer portosystemischer StentShunt) bei palliativer,
 onkologischer Indikation
 
+KAR1
+
 Kardiologie (inkl. Schrittmacher)
 
 mengengesteuert
 
+KAR1.1
+
+Interventionelle Kardiologie (Koronareingriffe)
+
+mengengesteuert
+
+GEFA
+
 Herz
-KAR1
 
 11
 
@@ -876,17 +893,11 @@ Kürzel
 
 Leistungsgruppe
 
-Bemerkungen
-
-KAR1.1
-
-Interventionelle Kardiologie (Koronareingriffe)
-
-mengengesteuert
-
 KAR1.3
 
 Implantierbarer Cardioverter Defibrillator/Biventrikuläre Schrittmacher (CRT)
+
+Bemerkungen
 
 Nephrologie
 Nephrologie
@@ -974,6 +985,12 @@ Maligne Neoplasien der Mamma
 ONK1
 
 Onkologie
+
+RAO1
+
+Radio-Onkologie
+
+Schwere Verletzungen
 12
 
 Anhang 1 330.500
@@ -984,13 +1001,8 @@ Kürzel
 
 Leistungsgruppe
 
-RAO1
-
-Radio-Onkologie
-
 Bemerkungen
 
-Schwere Verletzungen
 UNF1
 
 Unfallchirurgie (Polytrauma)
@@ -1074,6 +1086,10 @@ KIE1
 
 Kieferchirurgie
 
+Neurochirurgie
+NCH1
+
+Kraniale Neurochirurgie
 13
 
 Anhang 1 330.500
@@ -1085,11 +1101,6 @@ Kürzel
 Leistungsgruppe
 
 Bemerkungen
-
-Neurochirurgie
-NCH1
-
-Kraniale Neurochirurgie
 
 NCH1.1
 
@@ -1195,6 +1206,11 @@ Katarakt
 AUG1.5
 
 Glaskörper/Netzhautprobleme
+
+Endokrinologie
+END1
+
+Endokrinologie
 14
 
 Anhang 1 330.500
@@ -1206,11 +1222,6 @@ Kürzel
 Leistungsgruppe
 
 Bemerkungen
-
-Endokrinologie
-END1
-
-Endokrinologie
 
 Gastroenterologie
 GAE1
@@ -1300,6 +1311,11 @@ Interventionen und Gefässchirurgie intraabdominale Gefässe
 GEF3
 
 Gefässchirurgie Carotis
+
+ANG3
+
+Interventionen Carotis und extrakranielle
+Gefässe
 15
 
 Anhang 1 330.500
@@ -1309,11 +1325,6 @@ Spitalliste: RRB
 Kürzel
 
 Leistungsgruppe
-
-ANG3
-
-Interventionen Carotis und extrakranielle
-Gefässe
 
 RAD1
 
@@ -1401,6 +1412,11 @@ Cystische Fibrose
 PNE2
 
 Polysomnographie
+
+Thoraxchirurgie
+THO1
+
+Thoraxchirurgie
 16
 
 Anhang 1 330.500
@@ -1411,13 +1427,6 @@ Kürzel
 
 Leistungsgruppe
 
-Bemerkungen
-
-Thoraxchirurgie
-THO1
-
-Thoraxchirurgie
-
 THO1.1
 
 Maligne Neoplasien des Atmungssystems
@@ -1426,6 +1435,8 @@ Maligne Neoplasien des Atmungssystems
 THO1.2
 
 Mediastinaleingriffe
+
+Bemerkungen
 
 Bewegungsapparat chirurgisch
 BEW1
@@ -1517,6 +1528,12 @@ Maligne Neoplasien der Mamma
 PLC1
 
 Eingriffe im Zusammenhang mit Transsexualität
+
+Neugeborene
+NEO1
+
+Grundversorgung Neugeborene
+(ab GA 34 0/7 SSW und GG 2000g)
 17
 
 Anhang 1 330.500
@@ -1526,14 +1543,6 @@ Spitalliste: RRB
 Kürzel
 
 Leistungsgruppe
-
-Bemerkungen
-
-Neugeborene
-NEO1
-
-Grundversorgung Neugeborene
-(ab GA 34 0/7 SSW und GG 2000g)
 
 NEO1.1
 
@@ -1549,6 +1558,8 @@ NEO1.1.1.1
 
 Hochspezialisierte Neonatologie
 (GA < 28 0/7 SSW und GG < 1000g)
+
+Bemerkungen
 
 IVHSM
 
@@ -1621,6 +1632,7 @@ Grundversorgung
 Spezialangebote
 
 Schwere Essstörungen
+
 18
 
 Anhang 1 330.500
@@ -1645,6 +1657,10 @@ Stationäre Psychotherapie inkl. somatopsychischer Behandlungen
 Spezialangebote
 
 Schwere Essstörungen
+
+Spezialangebote
+
+Elektro-Krampf-Therapie (EKT)
 
 Spezialangebote
 
@@ -1695,7 +1711,6 @@ Persönlichkeitsstörungen
 Inkl. Multisystemische
 Therapie bei Störungen
 im Sozialverhalten und
-
 19
 
 Anhang 1 330.500
@@ -2643,7 +2658,22 @@ Bewegungsapparat chirurgisch
 
 mengengesteuert
 
-17. Ergolz-Klinik
+17. ZURZACH Care Rehaklinik Basel – Standort St. Claraspital
+4058 Basel
+Rehabilitation
+Leistungsbereich
+
+Bemerkungen
+
+Internistisch-onkologische Rehabilitation
+
+29
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+18. Ergolz-Klinik
 4410 Liestal
 Kürzel
 
@@ -2680,21 +2710,10 @@ HNO1.3
 Mittelohrchirurgie (Tympanoplastik,
 Mastoidchirurgie, Osikuloplastik inkl.
 Stapesoperationen)
-29
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-Kürzel
-
-Leistungsgruppe
 
 HNO2
 
 Schild- und Nebenschilddrüsenchirurgie
-
-Bemerkungen
 
 Urologie
 URO1
@@ -2703,7 +2722,7 @@ Urologie ohne Schwerpunktstitel 'Operative Urologie'
 
 mengengesteuert
 
-18. ESTA Klinik für Suchttherapien
+19. ESTA Klinik für Suchttherapien
 4153 Reinach
 Psychiatrie
 Leistungsbereich
@@ -2725,7 +2744,13 @@ Verhaltenssüchte
 
 Bemerkungen
 
-19. Geburtshaus ambra
+30
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+20. Geburtshaus ambra
 4443 Wittinsburg
 Kürzel
 
@@ -2743,13 +2768,7 @@ NEOG
 
 Grundversorgung Neugeborene Geburtshaus (ab 37 SSW und GG 2000g)
 
-30
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-20. Geburtshaus Tagmond
+21. Geburtshaus Tagmond
 4133 Pratteln
 Kürzel
 
@@ -2767,7 +2786,7 @@ NEOG
 
 Grundversorgung Neugeborene Geburtshaus (ab 37 SSW und GG 2000g)
 
-21. Hirslanden Klinik Birshof
+22. Hirslanden Klinik Birshof
 4142 Münchenstein
 Kürzel
 
@@ -2813,6 +2832,17 @@ BEW5
 Arthroskopie des Knies
 
 mengengesteuert
+31
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
+Bemerkungen
 
 BEW6
 
@@ -2857,26 +2887,19 @@ Rheumatologie
 
 mengengesteuert
 
-31
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-22. Hospiz im Park
-4144 Arlesheim
-Kürzel
-
 Leistungsgruppe
 
 Bemerkungen
 
+23. Hospiz im Park
+4144 Arlesheim
+Kürzel
 Querschnittsbereiche
 PAL
 
 Palliative Care Kompetenzzentrum
 
-23. Kantonsspital Baselland, Standort Liestal
+24. Kantonsspital Baselland, Standort Liestal
 4410 Liestal
 Kürzel
 
@@ -2923,6 +2946,16 @@ Erweiterte Nasenchirurgie mit Nebenhöhlen
 
 mengengesteuert
 
+32
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
 HNO1.3
 
 Mittelohrchirurgie (Tympanoplastik,
@@ -2936,6 +2969,8 @@ Schild- und Nebenschilddrüsenchirurgie
 KIE1
 
 Kieferchirurgie
+
+Bemerkungen
 
 Neurologie
 NEU1
@@ -2955,17 +2990,6 @@ Primäre Neubildung des Zentralnervensystems
 NEU3
 
 Zerebrovaskuläre Störungen
-32
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-Kürzel
-
-Leistungsgruppe
-
-Bemerkungen
 
 NEU3.1
 
@@ -3040,6 +3064,18 @@ VIS1.4
 
 Bariatrische Chirurgie
 
+33
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
+Bemerkungen
+
 VIS1.4.1
 
 Spezialisierte Bariatrische Chirurgie
@@ -3067,22 +3103,10 @@ HAE2
 Indolente Lymphome und chronische
 Leukämien
 
-33
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-Kürzel
-
-Leistungsgruppe
-
 HAE3
 
 Myeloproliferative Erkrankungen und
 Myelodysplastische Syndrome
-
-Bemerkungen
 
 Gefässe
 GEF1
@@ -3135,12 +3159,24 @@ NEP1
 
 Nephrologie (akute Nierenversagen wie
 auch chronisch terminales Nierenversagen)
+34
 
-Urologie
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
+Bemerkungen
+
 URO1
 
 Urologie ohne Schwerpunktstitel
 'Operative Urologie'
+
+mengengesteuert
 
 URO1.1
 
@@ -3168,21 +3204,9 @@ URO1.1.8
 
 Perkutane Nephrostomie mit Desintegration von Steinmaterial
 
-mengengesteuert
+Urologie
 
 Befristet bis 31.12.22
-
-34
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-Kürzel
-
-Leistungsgruppe
-
-Bemerkungen
 
 Pneumologie
 PNE1
@@ -3230,6 +3254,18 @@ auf Traumatologie und/oder Infektorthopädie
 und/oder Tumororthopädie
 und/oder Patientinnen und
 Patienten mit einer ASA
+
+35
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
+Bemerkungen
 (American Society of Anesthesiologists)-Risikoklassifikation von ≥ 3
 
 BEW2
@@ -3250,17 +3286,6 @@ Handchirurgie
 
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
 Tumororthopädie und/oder
-35
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-Kürzel
-
-Leistungsgruppe
-
-Bemerkungen
 Patientinnen und Patienten
 mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation
@@ -3295,6 +3320,17 @@ Rekonstruktion obere Extremität
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
 Tumororthopädie und/oder
 Patientinnen und Patienten
+36
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
+Bemerkungen
 mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
@@ -3316,17 +3352,6 @@ BEW7.1
 Erstprothese Hüfte
 
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
-36
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-Kürzel
-
-Leistungsgruppe
-
-Bemerkungen
 Tumororthopädie und/oder
 Patientinnen und Patienten
 mit einer ASA (American
@@ -3361,6 +3386,17 @@ Wechseloperationen Knieprothese
 
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
 Tumororthopädie und/oder
+37
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
+Bemerkungen
 Patientinnen und Patienten
 mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation
@@ -3383,32 +3419,22 @@ Spezialisierte Wirbelsäulenchirurgie
 
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
 Tumororthopädie und/oder
-37
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-Kürzel
-
-Leistungsgruppe
-
-Bemerkungen
 Patientinnen und Patienten
 mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
 
-Rheumatologie
 RHE1
 
 Rheumatologie
+
+mengengesteuert
 
 RHE2
 
 Interdisziplinäre Rheumatologie
 
-mengengesteuert
+Rheumatologie
 
 Gynäkologie
 GYN1
@@ -3447,14 +3473,24 @@ Radio-Onkologie
 NUK1
 
 Nuklearmedizin
+38
 
-Schwere Verletzungen
-UNF1
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
+Bemerkungen
 
 Unfallchirurgie (Polytrauma)
 
 IVHSM
 
+Schwere Verletzungen
+UNF1
 Querschnittsbereiche
 KINB
 
@@ -3468,13 +3504,13 @@ PAL
 
 Palliative Care Kompetenzzentrum
 
-38
+39
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
-24. Kantonsspital Baselland, Standort Bruderholz
+25. Kantonsspital Baselland, Standort Bruderholz
 4101 Bruderholz
 Kürzel
 
@@ -3576,7 +3612,7 @@ HAE3
 Myeloproliferative Erkrankungen und
 Myelodysplastische Syndrome
 
-39
+40
 
 Anhang 1 330.500
 
@@ -3710,7 +3746,7 @@ Interdisziplinäre Rheumatologie
 
 mengengesteuert
 
-40
+41
 
 Anhang 1 330.500
 
@@ -3752,7 +3788,7 @@ Geriatrische Rehabilitation
 Psychosomatisch-sozialmedizinische Rehabilitation
 Allgemeine pädiatrische Rehabilitation (Kinder und Jugendliche)
 
-25. Klinik Arlesheim
+26. Klinik Arlesheim
 4144 Arlesheim
 Kürzel
 
@@ -3790,7 +3826,7 @@ PNE1
 
 Pneumologie
 
-41
+42
 
 Anhang 1 330.500
 
@@ -3838,7 +3874,7 @@ Psychische und Verhaltensstörungen infolge Abhängigkeiten
 
 Entwöhnungstherapie
 
-26. Praxisklinik Rennbahn
+27. Praxisklinik Rennbahn
 4132 Muttenz
 Kürzel
 
@@ -3892,13 +3928,13 @@ Erstprothese Knie
 
 mengengesteuert
 
-42
+43
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
-27. Psychiatrie Baselland
+28. Psychiatrie Baselland
 4410 Liestal
 Psychiatrie
 Leistungsbereich
@@ -3966,13 +4002,13 @@ Spezialangebote
 Behandlung psychiatrischer Störungen
 bei kognitiver oder körperlicher Behinderung
 
-43
+44
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
-28. VISTA Klinik
+29. VISTA Klinik
 4102 Binningen
 Kürzel
 
@@ -4005,7 +4041,7 @@ AUG1.5
 
 Glaskörper/Netzhautprobleme
 
-29. Clinique Le Noirmont
+30. Clinique Le Noirmont
 2340 Le Noirmont
 Rehabilitation
 Leistungsbereich
@@ -4014,7 +4050,7 @@ Bemerkungen
 
 Kardiovaskuläre Rehabilitation
 
-30. Hôpital du Jura
+31. Hôpital du Jura
 2800 Delémont
 Rehabilitation
 Leistungsbereich
@@ -4025,7 +4061,7 @@ Muskuloskelettale Rehabilitation
 Neurologische Rehabilitation
 Frührehabilitation
 
-31. Klinik Lengg
+32. Klinik Lengg
 8008 Zürich
 Kürzel
 
@@ -4041,13 +4077,13 @@ Epileptologie: Komplex-Behandlung
 
 Bemerkungen
 
-44
+45
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
-32. Klinik Barmelweid
+33. Klinik Barmelweid
 5017 Barmelweid
 Rehabilitation
 Leistungsbereich
@@ -4057,7 +4093,7 @@ Bemerkungen
 Kardiovaskuläre Rehabilitation
 Pulmonale Rehabilitation
 
-33. Reha Rheinfelden
+34. Reha Rheinfelden
 4310 Rheinfelden
 Rehabilitation
 Leistungsbereich
@@ -4067,7 +4103,7 @@ Bemerkungen
 Muskuloskelettale Rehabilitation
 Neurologische Rehabilitation
 
-34. Salina Rehaklinik Rheinfelden
+35. Salina Rehaklinik Rheinfelden
 4310 Rheinfelden
 Rehabilitation
 Leistungsbereich
@@ -4076,7 +4112,7 @@ Bemerkungen
 
 Muskuloskelettale Rehabilitation
 
-35. Solothurner Spitäler - Spital Dornach
+36. Solothurner Spitäler - Spital Dornach
 4143 Dornach
 Kürzel
 
@@ -4117,7 +4153,7 @@ Hals-Nasen-Ohren
 Bewegungsapparat chirurgisch
 BEW1
 
-45
+46
 
 Anhang 1 330.500
 
@@ -4183,7 +4219,7 @@ Wechseloperationen Knieprothese
 
 mengengesteuert
 
-46
+47
 
 Anhang 1a 330.500
 
@@ -11890,314 +11926,26 @@ IVHSM
 
 3
 
-Anhang 1b 330.500
-
 Spitalliste: RRB
 
-Anhang 1b
+Anhang 1b 330.500
 
-KSBL Bruderholz
+Anhang 1b 1)
 
-X
+1)
 
-Hôpital du Jura 3
-
-Salina Rehaklinik
-
-X
-
-Reha Rheinfelden
+In der Fassung vom 18. Januar 2022, in Kraft seit 1. Januar 2022 (KB 22.01.2022)
 
 1
 
-Clinique Le Noirmont
-
-REHAB Basel 2
-
-1
-
-Klinik Barmelweid
-
-Adullam Riehen
-
-4
-
-Neurologische Rehabilitation
-
-Adullam Spital Basel
-
-Bethesda-Spital
-
-FPS Burgfelderstr.
-
-Hauptbereiche
-
-UKBB
-
-Spitalliste Rehabilitation 2021 ff
-
-X
-
-4
-
-X
-
-4
-
-X
-
-Rehabilitation und Behandlung Querschnittgelähmter
-Muskuloskelettale Rehabilitation
-
-4
-
-Kardiovaskuläre Rehabilitation
-Pulmonale Rehabilitation
-
-1
-
-1
-
-1
-
-1
-
-1
-
-X
-
-1
-
-1
-
-1
-
-X
-
-Internistisch-onkologische Rehabilitation
-
-X
-
-1
-
-1
-
-Psychosomatisch-sozialmedizinische Rehabilitation
-
-1
-
-1
-
-1
-
-1
-
-1
-
-X
-
-X
-
-Frührehabilitation
-
-X
-
-Geriatrische Reha
-Neurologische Rehabilitation bei Kinden und Jugendlichen
-
-X
-
-Allgemeine pädiatrische Rehabilitation
-
-X
-
-Frührehabilitation von Kindern und Jugendlichen
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-1
-X
-X
-
-1: Schwerpunkt betagte Patienten
-2: Spezialbteilung Vegetative State im REHAB
-3: Hôpital du Jura nur im Kanton Basel-Stadt auf der Spitalliste bisher
-4: Inkl. Frührehabilitation
-
-Leistungauftrag uneingeschränkt
-Leistungauftrag mit Einschränkung und/oder Befristung
-
-1
+Spitalliste: RRB
 
 Anhang 1c 330.500
 
-Spitalliste: RRB
+Anhang 1c 1)
 
-Anhang 1c
+1)
 
-Kinder- und
-Jugendpsychiatrie
-
-Forensik
-
-PBL
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-Allgemeine Kinderpsychiatrie Grundversorgung
-
-X
-
-X
-
-X
-
-Allgemeine
-Jugendpsychiatrie
-
-Grundversorgung
-
-X
-
-X
-
-X
-
-Schwere Essstörungen
-Suchtbehandlungen
-Behandlung psychiatrischer Störungen bei
-kognitiver oder körperlicher Behinderung
-Krisenintervention für Jugendliche und
-Erwachsene aus dem Strafvollzug sowie
-Vollzug von strafrechtlichen Massnahmen
-
-X
-X
-
-X
-
-X
-X
-
-Spezialangebote
-
-Forensik
-
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-X
-X
-
-X
-
-Klinik ESTA
-
-Klinik Arlesheim
-
-Felix Platter-Spital
-
-X
-X
-X
-X
-
-Grundversorgung mit Akutbehandlung
-Stationäre Psychotherapie
-Somato-psychische Behandlungen
-Schwere Essstörungen
-Elektro-Krampf-Therapie (EKT)
-Spezialangebote
-Mutter-Kind-Hospitalisation
-Psychiatrische Rehabilitation
-Krisenintervention psychiatrischer
-Störungen bei Intelligenzminderung
-Grundversorgung (vor allem Entzug,
-Psychische und
-Krisenintervention)
-Verhaltensstörungen infolge
-Entwöhnungstherapie
-Abhängigkeiten
-Verhaltenssüchte
-Grundversorgung
-Alterspsychiatrie
-Spezialisierte Langzeitbehandlung
-
-Allgemeine Psychiatrie
-
-Erwachsenenpsychiatrie
-
-UKBB
-
-Leistungsgruppe
-
-Klinik Sonnenhalde
-
-Leistungsbereiche
-
-UPK Basel
-
-Spitalliste Psychiatrie 2021 ff
-
-X
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-X
-
-X
-X
-
-X
-
-X
+In der Fassung vom 18. Januar 2022, in Kraft seit 1. Januar 2022 (KB 22.01.2022)
 
 1
