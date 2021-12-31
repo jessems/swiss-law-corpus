@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191325/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.11
 Reglement über den Wald und den Schutz vor
 Naturereignissen (WSR)
-vom 11.12.2001 (Fassung in Kraft getreten am 01.10.2020)
+vom 11.12.2001 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor
@@ -290,7 +290,6 @@ f)
 Wildbachverbauungen gegen Geröllmaterial oder Muren, wenn sie Teil
 eines integrierten Projekts sind;
 g) Waldzusammenlegungen.
-
 6
 
 921.11
@@ -833,8 +832,9 @@ Wald und Schutz vor Naturereignissen – R
 Art. 55
 Berufsbildung (Art. 61 WSG)
 1
-Für die Durchführung der Kurse arbeitet das Amt mit dem Landwirtschaftlichen Institut des Kantons Freiburg und den Berufsverbänden und -organisationen zusammen. Es nutzt dabei soweit wie möglich die Infrastrukturen des
-Instituts.
+Für die Durchführung der Kurse arbeitet das Amt mit Grangeneuve und den
+Berufsverbänden und -organisationen zusammen. Es nutzt dabei so weit wie
+möglich die Infrastrukturen von Grangeneuve.
 2
 Die Kurse zur Sensibilisierung über die Gefahren von forstlichen Arbeiten
 sind obligatorisch für Personen, die in der Holzgewinnung oder mit der
@@ -870,6 +870,7 @@ Verwendung von Holz (Art. 63 WSG)
 Bei Bauvorhaben, bei denen der Staat Bauherr oder finanziell beteiligt ist,
 muss jeweils eine zweckmässige Verwendung von Holz als Baustoff oder
 Energiequelle berücksichtigt werden.
+
 18
 
 921.11
@@ -961,50 +962,21 @@ Art. 68
 1
 Zuwiderhandlungen gegen Artikel 32 dieses Reglements sind Übertretungen
 im Sinne von Artikel 77 Abs. 1 Bst. b des Gesetzes.
-Art. 68a Ordnungsbussen (Art. 77a WSG)
-1
-Zuwiderhandlungen gegen die Artikel 30, 32 Abs. 1, 33 Abs. 1 und 44 Abs.
-2 des Gesetzes sowie Artikel 33 Abs. 2 dieses Reglements werden mit einer
-Ordnungsbusse im Sinne von Artikel 77a des Gesetzes bestraft.
-Art. 68b Pauschalbetrag der Ordnungsbussen
-1
-Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
+2
+Zuwiderhandlungen gegen dieses Reglement, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
+Art. 68a
+
+…
+
+Art. 68b
+
+…
+
 20
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
-Nr.
-
-Zuwiderhandlung
-
-Pauschalbetrag
-
-FR 601 Verkehr – Fahrräder, andere Fahrzeuge, Reiter abseits der
-Fahrwege und gekennzeichneten Strecken (Art. 30 WSG /
-Art. 77a WSG)
-
-Fr. 100
-
-FR 602 Feuer im Wald – Verletzung des Verbots (Art. 32 Abs. 1
-WSG / Art. 77a WSG)
-
-Fr. 300
-
-FR 603 Feuer im Wald – Vernünftiger Abstand (Art. 33 Abs. 2
-WSR / Art. 77a WSG)
-
-Fr. 100
-
-FR 604 Sauberkeit des Waldes (Art. 33 Abs. 1 WSG / Art. 77a
-WSG)
-
-Fr. 300
-
-FR 605 Illegale Gewinnung von forstlichem Gut (Art. 44 Abs. 2
-WSG / Art. 77a WSG)
-
-Fr. 300
 
 Art. 68c Vom Bundesrecht vorgesehene Ordnungsbussen
 1
@@ -1026,12 +998,6 @@ Art. 70
 
 …
 
-21
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Art. 70a Übergangsrecht zur Änderung vom 22. September 2020
 1
 Die Betriebseinheiten verfügen über eine Frist von drei Jahren ab dem Inkrafttreten der Änderung vom 22. September 2020 dieses Reglements, um
@@ -1049,11 +1015,22 @@ Folgende Erlasse werden aufgehoben:
 a) die Vollziehungsverordnung vom 2. November 1954 zum Forstgesetzbuch des Kantons Freiburg (SGF 921.11);
 b) der Beschluss vom 26. Oktober 1962 betreffend die Bekämpfung des
 Borkenkäfers (SGF 921.12);
-c) der Beschluss vom 21. Dezember 1962 betreffend die Instandstellung
+21
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
+c)
+d)
+e)
+
+der Beschluss vom 21. Dezember 1962 betreffend die Instandstellung
 der von Elementarschäden betroffenen Wälder (SGF 921.14);
-d) der Beschluss vom 8. Januar 1963 betreffend die Ausrichtung von Beiträgen aus dem kantonalen Aufforstungsfonds für Ausgleichsaufforstungen und einschlägige Arbeiten (SGF 921.15);
-e) der Beschluss vom 4. Februar 1991 über die Beiträge an die Löhne und
+der Beschluss vom 8. Januar 1963 betreffend die Ausrichtung von Beiträgen aus dem kantonalen Aufforstungsfonds für Ausgleichsaufforstungen und einschlägige Arbeiten (SGF 921.15);
+der Beschluss vom 4. Februar 1991 über die Beiträge an die Löhne und
 Sozialzulagen der bei öffentlichen Waldeigentümern ständig angestellten Förster (SGF 921.26).
+
 Art. 72
 
 Änderung bisherigen Rechts – Kommission für Grundstückerwerb
@@ -1066,13 +1043,6 @@ Art. 73
 1
 Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird wie folgt geändert:
 ...
-
-22
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Art. 74
 Änderung bisherigen Rechts – Naturschutz
 1
@@ -1093,6 +1063,13 @@ Art. 76
 Das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet des
 Pérolles-Sees (SGF 721.2.31) wird wie folgt geändert:
 ...
+
+22
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Art. 77
 
 Änderung bisherigen Rechts – Freiwillige Aufseher im Naturschutzgebiet des Vanil Noir
@@ -1116,13 +1093,6 @@ Der Beschluss vom 19. April 1995 über das Waldreservat Vanil du Paradis
 und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens (SGF
 721.2.92) wird wie folgt geändert:
 ...
-
-23
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Art. 80
 
 Änderung bisherigen Rechts – Benützung von öffentlichen oder
@@ -1144,6 +1114,12 @@ Art. 82
 ausserhalb der Strassen
 1
 Der Beschluss vom 16. August 1988 über die Benützung von Motorfahrzeugen ausserhalb der Strassen (SGF 781.31) wird wie folgt geändert:
+23
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 ...
 Art. 83
 Änderung bisherigen Rechts – Stoffverordnung
@@ -1162,13 +1138,6 @@ Art. 85
 1
 Das Ausführungsreglement vom 11. August 1992 zum Gesetz über die Bodenverbesserungen (SGF 917.11) wird wie folgt geändert:
 ...
-
-24
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Art. 86
 
 Änderung bisherigen Rechts – Ingenieurhonorare für Bodenverbesserungsarbeiten
@@ -1189,6 +1158,13 @@ Art. 88
 1
 Der Beschluss vom 20. November 1995 über den Fonds für forstliche Investitionskredite (SGF 921.17) wird wie folgt geändert:
 ...
+
+24
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Art. 89
 
 Änderung bisherigen Rechts – Besondere Entschädigungen für
@@ -1213,12 +1189,6 @@ und Fischereiaufseher
 1
 Der Beschluss vom 17. August 1999 über die Mietentschädigung der Wildhüter und Fischereiaufseher (SGF 922.22) wird wie folgt geändert:
 ...
-25
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Art. 92
 Inkrafttreten
 1
@@ -1238,6 +1208,13 @@ Stunden wird durch die Kumulierung dieser Elemente bestimmt.
 2
 Der Stundenansatz (Fr./h) wird in einer Vereinbarung zwischen der Direktion der Institutionen und der Land- und Forstwirtschaft und dem Arbeitgeber
 der Försterin oder des Försters festgelegt. Er richtet sich nach der Gehaltsskala des Kantons Freiburg für Revierförsterinnen und -förster.
+
+25
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 A1.2
 
 Erhaltung und Schutz des Waldes
@@ -1268,32 +1245,20 @@ a) weniger als 20 % Privatwald
 ×1
 b) 20–35 % Privatwald
 × 1,5
-26
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
-c)
-d)
-e)
-
-36–45 % Privatwald
-46–50 % Privatwald
-mehr als 50 % Privatwald
-
+c) 36–45 % Privatwald
 ×2
+d) 46–50 % Privatwald
 × 2,5
+e) mehr als 50 % Privatwald
 ×3
-
 A1.3
 
 Unterstützung bei der Waldbewirtschaftung
 
 Art. A1-4 Öffentlicher Wald – Bemessungsgrundlagen
 1
-Berücksichtigt wird das Nutzungspotenzial des öffentlichen Waldes (Silven/
-Jahr).
+Berücksichtigt wird das Nutzungspotenzial des öffentlichen Waldes
+(Silven/Jahr).
 2
 Der jährliche Basiszeitaufwand beträgt 0,06 Stunden pro Silve.
 Art. A1-5 Privatwald – Bemessungsgrundlagen
@@ -1302,7 +1267,12 @@ Berücksichtigt wird das Nutzungspotenzial des nutzbaren Privatwaldes (Silven/Ja
 Eigentümerin oder Eigentümer.
 2
 Der jährliche Basiszeitaufwand beträgt 0,06 Stunden pro Silve.
-3
+26
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Der angewandte Gewichtungsfaktor hängt von der Zahl der Eigentümerinnen und Eigentümer pro Hektare Wald ab:
 a) Durchschnitt kleiner oder gleich 1 ha/Eigentümer oder
 Eigentümer
@@ -1314,6 +1284,8 @@ oder Eigentümer
 c) Durchschnitt grösser als 3 ha/Eigentümerin oder
 Eigentümer
 ×1
+3
+
 Art. A1-6 Zulage – Bemessungsgrundlagen
 1
 Eine Zulage ist für Natur- und Landschaftsschutz vorgesehen.
@@ -1328,16 +1300,9 @@ Förderung von Wald und Holz
 
 Art. A1-7 Bemessungsgrundlagen
 1
-2
-
 Als Grundlage für die Berechnung dient die Waldfläche.
+2
 Der jährliche Basiszeitaufwand beträgt 0,04 Stunden pro Hektare.
-27
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 A1.5
 
 Schutz vor Naturgefahren
@@ -1361,6 +1326,12 @@ Art. A1-10 Bemessungsgrundlagen
 Als Grundlage für die Berechnung dient die Waldfläche.
 2
 Der jährliche Basiszeitaufwand beträgt 0,02 Stunden pro Hektare.
+27
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 A1.7
 
 Verschiedene Zulagen für namentlich übertragene Aufgaben
@@ -1379,19 +1350,13 @@ Anhang 2:
 …
 …
 
-28
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Genehmigung
 Die Artikel 24, 32, 37, 38, 39 Abs. 1 und 3 und 47–52 sind vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am
 04.04.2002 genehmigt worden.
 Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009
 vom eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt worden.
 
-29
+28
 
 921.11
 
@@ -1553,7 +1518,7 @@ geändert
 Titel geändert
 Titel geändert
 
-30
+29
 
 Inkrafttreten
 01.01.2002
@@ -1824,6 +1789,281 @@ eingefügt
 aufgehoben
 eingefügt
 
+30
+
+Inkrafttreten
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+Beschluss
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+Berührtes Element
+Art. 21 Abs. 3
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 5
+Art. 22a
+Art. 23
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1a
+Art. 24 Abs. 4
+Art. 24a
+Abschnitt 2.3
+Art. 25
+Art. 30 Abs. 1
+Art. 32 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 4
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 35
+Art. 36 Abs. 1
+Art. 40 Abs. 3
+Art. 43 Abs. 1
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 50
+Art. 50 Abs. 1
+Art. 51
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 52
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 53a
+Art. 55
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 55 Abs. 3
+Art. 55 Abs. 4
+
+Änderungstyp
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+
 31
 
 Inkrafttreten
@@ -1971,281 +2211,10 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-
-Berührtes Element
-Art. 21 Abs. 3
-Art. 22
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Art. 22 Abs. 5
-Art. 22a
-Art. 23
-Art. 24
-Art. 24 Abs. 1
-Art. 24 Abs. 1a
-Art. 24 Abs. 4
-Art. 24a
-Abschnitt 2.3
-Art. 25
-Art. 30 Abs. 1
-Art. 32 Abs. 1
-Art. 33 Abs. 1
-Art. 33 Abs. 2
-Art. 33 Abs. 3
-Art. 33 Abs. 4
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 34 Abs. 3
-Art. 35
-Art. 36 Abs. 1
-Art. 40 Abs. 3
-Art. 43 Abs. 1
-Art. 47
-Art. 47 Abs. 1
-Art. 47 Abs. 2
-Art. 48
-Art. 48 Abs. 1
-Art. 48 Abs. 2
-Art. 48 Abs. 3
-Art. 49
-Art. 49 Abs. 1
-Art. 50
-Art. 50 Abs. 1
-Art. 51
-Art. 51 Abs. 1
-Art. 51 Abs. 2
-Art. 52
-Art. 53 Abs. 1
-Art. 53 Abs. 2
-Art. 53a
-Art. 55
-Art. 55 Abs. 1
-Art. 55 Abs. 2
-Art. 55 Abs. 3
-Art. 55 Abs. 4
-
-Änderungstyp
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-32
-
-Inkrafttreten
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-
-Quelle (ASF seit 2002)
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-2020_114
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-Beschluss
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
+23.11.2021
+23.11.2021
+23.11.2021
+14.12.2021
 
 Berührtes Element
 Art. 56 Abs. 1
@@ -2281,6 +2250,10 @@ Art. A1-10
 Abschnitt A1.7
 Art. A1-11
 Anhang 2
+Art. 68 Abs. 2
+Art. 68a
+Art. 68b
+Art. 55 Abs. 1
 
 Änderungstyp
 geändert
@@ -2316,6 +2289,10 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 
 Inkrafttreten
 01.10.2020
@@ -2351,6 +2328,10 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2020_114
@@ -2386,6 +2367,10 @@ Quelle (ASF seit 2002)
 2020_114
 2020_114
 2020_114
+2021_148
+2021_148
+2021_148
+2021_186
 
 Inkrafttreten
 01.01.2002
@@ -2396,10 +2381,6 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
 2002_008
@@ -2407,10 +2388,6 @@ Quelle (ASF seit 2002)
 2020_114
 2004_144
 2015_092
-2020_114
-2020_114
-2020_114
-2020_114
 2020_114
 2020_114
 2020_114
@@ -2425,10 +2402,6 @@ Art. 1
 Art. 1
 Abschnitt 1.1a
 Abschnitt 1.1a.1
-Art. 1a
-Art. 1b
-Abschnitt 1.1b
-Abschnitt 1.1b.1
 
 Änderungstyp
 Grunderlass
@@ -2437,10 +2410,6 @@ aufgehoben
 geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
@@ -2453,17 +2422,17 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
 
-33
+32
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 1a
+Art. 1b
+Abschnitt 1.1b
+Abschnitt 1.1b.1
 Art. 1c
 Abschnitt 1.1.2
 Art. 2
@@ -2512,13 +2481,13 @@ Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11a
 Art. 12
-Art. 12 Abs. 1
-Art. 13
-Art. 15 Abs. 1
-Art. 15 Abs. 2
 
 Änderungstyp
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2566,12 +2535,12 @@ eingefügt
 eingefügt
 eingefügt
 Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
 
 Beschluss
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 14.11.2002
@@ -2620,14 +2589,14 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
 
-34
+33
 
 Inkrafttreten
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.10.2020
 01.10.2020
 01.01.2003
@@ -2676,12 +2645,12 @@ Inkrafttreten
 01.10.2020
 01.10.2020
 01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
+2020_114
+2020_114
+2020_114
 2020_114
 2020_114
 2002_120
@@ -2730,15 +2699,15 @@ Quelle (ASF seit 2002)
 2020_114
 2020_114
 2020_114
-2020_114
-2020_114
-2020_114
-2020_114
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 12 Abs. 1
+Art. 13
+Art. 15 Abs. 1
+Art. 15 Abs. 2
 Art. 16 Abs. 1
 Art. 16 Abs. 2
 Art. 16 Abs. 3
@@ -2787,13 +2756,13 @@ Art. 33 Abs. 4
 Art. 33a
 Art. 34 Abs. 1
 Art. 34 Abs. 2
-Art. 34 Abs. 3
-Art. 35
-Art. 35
-Art. 36 Abs. 1
 
 Änderungstyp
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -2841,12 +2810,12 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
-Titel geändert
-aufgehoben
 
 Beschluss
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2895,14 +2864,14 @@ Beschluss
 30.09.2008
 22.09.2020
 22.09.2020
-22.09.2020
-25.11.2008
-22.09.2020
-22.09.2020
 
-35
+34
 
 Inkrafttreten
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2951,12 +2920,12 @@ Inkrafttreten
 01.01.2009
 01.10.2020
 01.10.2020
-01.10.2020
-01.01.2009
-01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
+2020_114
+2020_114
+2020_114
 2020_114
 2020_114
 2020_114
@@ -3005,15 +2974,15 @@ Quelle (ASF seit 2002)
 2008_104
 2020_114
 2020_114
-2020_114
-2008_136
-2020_114
-2020_114
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 34 Abs. 3
+Art. 35
+Art. 35
+Art. 36 Abs. 1
 Art. 40 Abs. 3
 Art. 43 Abs. 1
 Art. 47
@@ -3039,6 +3008,7 @@ Art. 55
 Art. 55
 Art. 55
 Art. 55 Abs. 1
+Art. 55 Abs. 1
 Art. 55 Abs. 2
 Art. 55 Abs. 3
 Art. 55 Abs. 4
@@ -3052,22 +3022,21 @@ Art. 65 Abs. 1
 Art. 66
 Art. 67
 Art. 68 Abs. 1
+Art. 68 Abs. 2
 Art. 68a
+Art. 68a
+Art. 68b
 Art. 68b
 Art. 68c
 Art. 69
 Art. 69 Abs. 1
 Art. 69a
-Art. 70
-Art. 70a
-Art. 89
-Art. 89 Abs. 1
-Abschnitt A1
-Abschnitt A1.1
-Art. A1-1
-Abschnitt A1.2
 
 Änderungstyp
+eingefügt
+geändert
+Titel geändert
+aufgehoben
 geändert
 geändert
 Titel geändert
@@ -3092,6 +3061,7 @@ eingefügt
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -3108,20 +3078,19 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-Titel geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 
 Beschluss
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3147,6 +3116,7 @@ Beschluss
 29.06.2010
 22.09.2020
 22.09.2020
+14.12.2021
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3160,24 +3130,23 @@ Beschluss
 14.11.2002
 14.11.2002
 22.09.2020
+23.11.2021
 22.09.2020
+23.11.2021
 22.09.2020
+23.11.2021
 22.09.2020
 16.12.2003
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
-02.04.2019
-02.04.2019
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
 
-36
+35
 
 Inkrafttreten
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3203,6 +3172,7 @@ Inkrafttreten
 01.09.2010
 01.10.2020
 01.10.2020
+01.01.2022
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3216,22 +3186,21 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.10.2020
+01.01.2022
 01.10.2020
+01.01.2022
 01.10.2020
+01.01.2022
 01.10.2020
 01.01.2004
 01.10.2020
 01.10.2020
-01.10.2020
-01.10.2020
-01.04.2019
-01.04.2019
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
+2008_136
+2020_114
+2020_114
 2020_114
 2020_114
 2020_114
@@ -3257,6 +3226,7 @@ Quelle (ASF seit 2002)
 2010_077
 2020_114
 2020_114
+2021_186
 2020_114
 2020_114
 2020_114
@@ -3270,18 +3240,13 @@ Quelle (ASF seit 2002)
 2002_120
 2002_120
 2020_114
+2021_148
 2020_114
+2021_148
 2020_114
+2021_148
 2020_114
 2003_188
-2020_114
-2020_114
-2020_114
-2020_114
-2019_023
-2019_023
-2020_114
-2020_114
 2020_114
 2020_114
 
@@ -3289,6 +3254,14 @@ Quelle (ASF seit 2002)
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 70
+Art. 70a
+Art. 89
+Art. 89 Abs. 1
+Abschnitt A1
+Abschnitt A1.1
+Art. A1-1
+Abschnitt A1.2
 Art. A1-2
 Art. A1-3
 Abschnitt A1.3
@@ -3310,6 +3283,14 @@ Anhang 1
 Anhang 2
 
 Änderungstyp
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3333,6 +3314,14 @@ aufgehoben
 Beschluss
 22.09.2020
 22.09.2020
+02.04.2019
+02.04.2019
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3351,9 +3340,17 @@ Beschluss
 22.09.2015
 22.09.2020
 
-37
+36
 
 Inkrafttreten
+01.10.2020
+01.10.2020
+01.04.2019
+01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3375,6 +3372,14 @@ Inkrafttreten
 01.10.2020
 
 Quelle (ASF seit 2002)
+2020_114
+2020_114
+2019_023
+2019_023
+2020_114
+2020_114
+2020_114
+2020_114
 2020_114
 2020_114
 2020_114

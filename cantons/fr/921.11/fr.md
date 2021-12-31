@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191325/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.11
 Règlement sur les forêts et la protection contre les
 catastrophes naturelles (RFCN)
-du 11.12.2001 (version entrée en vigueur le 01.10.2020)
+du 11.12.2001 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes
@@ -201,7 +201,6 @@ Comité
 Le comité se compose de trois membres au moins et de neuf membres au
 plus, selon l'importance de l'unité de gestion. S'il ou si elle n'est pas membre
 du comité, le ou la chef-fe de l'arrondissement forestier est invité-e à participer aux séances du comité, avec voix consultative.
-
 4
 
 Forêts et protection contre les catastrophes naturelles – R
@@ -769,7 +768,6 @@ Planification directrice des forêts – Contenu (art. 48 LFCN)
 La planification directrice des forêts contient notamment les documents suivants:
 a) les documents de base ou leurs références pour la région concernée;
 b) les fiches de mesures;
-
 15
 
 Forêts et protection contre les catastrophes naturelles – R
@@ -861,8 +859,8 @@ Formation professionnelle, vulgarisation et information
 Art. 55
 Formation professionnelle (art. 61 LFCN)
 1
-Pour assurer les cours, le Service collabore avec l'Institut agricole de l'Etat
-de Fribourg et les associations et organisations professionnelles. Il utilise, autant que possible, les infrastructures de l'Institut.
+Pour assurer les cours, le Service collabore avec Grangeneuve et les associations et organisations professionnelles. Il utilise, autant que possible, les
+infrastructures de Grangeneuve.
 2
 Les cours de sensibilisation aux dangers des travaux forestiers sont obligatoires pour les personnes qui exécutent des travaux de récolte de bois ou des
 travaux à la tronçonneuse pour le compte de tiers ou des collectivités publiques. Le Service en règle l'application avec la Commission d'apprentissage
@@ -978,11 +976,11 @@ Les crédits d'investissements sont réglés par un arrêté spécial.
 
 19
 
-921.11
-
 Forêts et protection contre les catastrophes naturelles – R
 
 7
+
+921.11
 
 Forêts domaniales
 
@@ -1009,51 +1007,16 @@ Art. 68
 Contraventions (art. 77 LFCN)
 1
 Les infractions à l'article 32 du présent règlement constituent des contraventions au sens de l'article 77 al. 1 let. b de la loi.
-Art. 68a Amendes d'ordre (art. 77a LFCN)
-1
-Les infractions aux dispositions des articles 30, 32 al. 1, 33 al. 1 et 44 al. 2
-de la loi ainsi que de l'article 33 al. 2 du présent règlement sont passibles
-d'une amende d'ordre au sens de l'article 77a de la loi.
-Art. 68b Montant forfaitaire des amendes d'ordre
-1
-Le montant forfaitaire des amendes d'ordre est le suivant:
-No
+2
+Les infractions au présent règlement que la législation cantonale sur les
+amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
+Art. 68a
 
-Infraction
+…
 
-Montant forfaitaire
+Art. 68b
 
-FR 601 Circulation – Cycles, autres véhicules, cavaliers hors
-chemins carrossables et parcours réservés (art. 30
-LFCN / art. 77a LFCN)
-
-Fr. 100
-
-FR 602 Feux en forêt – Violation de l'interdiction (art. 32 al. 1
-LFCN / art. 77a LFCN)
-
-Fr. 300
-
-FR 603 Feux en forêt – Distance raisonnable (art. 33 al. 2
-RFCN / art. 77a LFCN)
-
-Fr. 100
-
-FR 604 Propreté des forêts (art. 33 al. 1 LFCN / art. 77a
-LFCN)
-
-Fr. 300
-
-FR 605 Récolte illégale de matériel forestier (art. 44 al. 2
-LFCN / art. 77a LFCN)
-
-Fr. 300
-
-20
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
+…
 
 Art. 68c Amendes d'ordre prévues par le droit fédéral
 1
@@ -1064,6 +1027,13 @@ Dénonciation (art. 79 LFCN)
 1
 Outre les personnes désignées à l'article 79 de la loi, le personnel assermenté du Service a l'obligation de rechercher les infractions commises en matière
 forestière et de les dénoncer.
+
+20
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 69a Prestation de serment (art. 79a LFCN)
 1
 Outre les chef-fe-s d'arrondissement forestier, les ingénieurs forestiers adjoints et ingénieures forestières adjointes d'arrondissement, les forestiers adjoints et forestières adjointes, les forestiers et forestières de triage, les collaborateurs et collaboratrices scientifiques désignés par le ou la chef-fe de service prêtent serment ou font la promesse solennelle devant le préfet du lieu
@@ -1095,24 +1065,18 @@ a) l'arrêté du 2 novembre 1954 d'exécution du code forestier du canton de
 Fribourg (RSF 921.11);
 b) l'arrêté du 26 octobre 1962 concernant la lutte contre les bostryches
 (RSF 921.12);
+c) l'arrêté du 21 décembre 1962 relatif à la restauration des forêts endommagées par les éléments naturels (RSF 921.14);
+d) l'arrêté du 8 janvier 1963 relatif à l'octroi de subventions par le Fonds
+cantonal de reboisement pour les reboisements de compensation et les
+travaux qui s'y rattachent (RSF 921.15);
+e) l'arrêté du 4 février 1991 relatif au subventionnement des traitements et
+des allocations sociales des forestiers permanents employés par des propriétaires de forêts publiques (RSF 921.26).
 
 21
 
 Forêts et protection contre les catastrophes naturelles – R
 
-c)
-d)
-
-e)
-
 921.11
-
-l'arrêté du 21 décembre 1962 relatif à la restauration des forêts endommagées par les éléments naturels (RSF 921.14);
-l'arrêté du 8 janvier 1963 relatif à l'octroi de subventions par le Fonds
-cantonal de reboisement pour les reboisements de compensation et les
-travaux qui s'y rattachent (RSF 921.15);
-l'arrêté du 4 février 1991 relatif au subventionnement des traitements et
-des allocations sociales des forestiers permanents employés par des propriétaires de forêts publiques (RSF 921.26).
 
 Art. 72
 Modifications – Commission d'acquisition des immeubles
@@ -1144,13 +1108,6 @@ Modifications – Réserve naturelle du lac de Pérolles
 1
 Le règlement du 31 mai 1983 concernant la réserve naturelle du lac de Pérolles (RSF 721.2.31) est modifié comme il suit:
 ...
-
-22
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 Art. 77
 
 Modifications – Surveillants volontaires de la réserve naturelle
@@ -1167,6 +1124,12 @@ Châbles, Cheyres et Font
 Le règlement du 12 juillet 1983 concernant la protection du site naturel et
 architectural de Châbles, de Cheyres et de Font (RSF 721.2.81) est modifié
 comme il suit:
+22
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 ...
 Art. 79
 
@@ -1200,13 +1163,6 @@ Modifications – Emploi de véhicules à moteur hors des routes
 L'arrêté du 16 août 1988 sur l'emploi de véhicules à moteur hors des routes
 (RSF 781.31) est modifié comme il suit:
 ...
-
-23
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 Art. 83
 Modifications – Substances dangereuses pour l'environnement
 1
@@ -1220,6 +1176,12 @@ L'arrêté du 23 juin 1992 d'exécution de l'ordonnance fédérale relative à
 l'étude de l'impact sur l'environnement (RSF 810.15) est modifié comme il
 suit:
 ...
+23
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 85
 Modifications – Améliorations foncières
 1
@@ -1249,13 +1211,6 @@ Modifications – Fonds d'investissement forestier
 L'arrêté du 20 novembre 1995 portant création d'un fonds d'investissement
 forestier (RSF 921.17) est modifié comme il suit:
 ...
-
-24
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 Art. 89
 
 Modifications – Indemnités spéciales versées au personnel du
@@ -1273,6 +1228,13 @@ Le règlement du 20 juin 2000 sur la chasse et la protection des mammifères,
 des oiseaux sauvages et de leurs biotopes (RSF 922.11) est modifié comme il
 suit:
 ...
+
+24
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 91
 
 Modifications – Indemnité de loyer versée aux surveillants de la
@@ -1300,14 +1262,7 @@ annuel d'heures à indemniser.
 Le tarif horaire (fr./h) est fixé dans la convention établie entre la Direction
 des institutions, de l'agriculture et des forêts et l'employeur du forestier ou de
 la forestière. Il s'oriente sur l'échelle des traitements appliqués à l'Etat de Fribourg pour la fonction de forestier ou forestière de triage.
-
-25
-
-Forêts et protection contre les catastrophes naturelles – R
-
 A1.2
-
-921.11
 
 Conservation et protection des forêts
 
@@ -1328,9 +1283,13 @@ Art. A1-3 Protection des forêts – Eléments de calcul
 1
 La surface forestière est modulée en fonction des conditions de propriété.
 Les réserves forestières totales ne sont pas prises en considération dans le calcul de la surface.
-2
+25
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Le temps de base annuel est de 0,04 heure par hectare.
-3
 Le facteur de pondération appliqué dépend du pourcentage de forêt privée:
 a) moins de 20 % de forêt privée
 ×1
@@ -1342,6 +1301,9 @@ d) de 46 à 50 % de forêt privée
 × 2,5
 e) plus de 50 % de forêt privée
 ×3
+2
+3
+
 A1.3
 
 Appui à la gestion de la forêt
@@ -1362,21 +1324,11 @@ Le facteur de pondération appliqué dépend du nombre de propriétaires par
 hectare de forêt:
 a) moyenne inférieure ou égale à 1 ha/propriétaire
 ×2
-26
-
-Forêts et protection contre les catastrophes naturelles – R
-
-b)
-c)
-
-moyenne supérieure à 1 ha/propriétaire et inférieure
+b) moyenne supérieure à 1 ha/propriétaire et inférieure
 ou égale à 3 ha/propriétaire
-moyenne supérieure à 3 ha/propriétaire
-
-921.11
 × 1,5
+c) moyenne supérieure à 3 ha/propriétaire
 ×1
-
 Art. A1-6 Supplément – Eléments de calcul
 1
 Un supplément est prévu pour la protection de la nature et du paysage.
@@ -1391,10 +1343,17 @@ Promotion de la forêt et du bois
 
 Art. A1-7 Eléments de calcul
 1
-La surface forestière sert de base de calcul.
 2
+
+La surface forestière sert de base de calcul.
 Le temps de base annuel est de 0,04 heure par hectare.
+26
+
+Forêts et protection contre les catastrophes naturelles – R
+
 A1.5
+
+921.11
 
 Protection contre les dangers naturels
 
@@ -1417,14 +1376,7 @@ Art. A1-10 Eléments de calcul
 La surface forestière sert de base de calcul.
 2
 Le temps de base annuel est de 0,02 heure par hectare.
-
-27
-
-Forêts et protection contre les catastrophes naturelles – R
-
 A1.7
-
-921.11
 
 Suppléments divers pour tâches nominatives
 
@@ -1442,6 +1394,12 @@ Annexe 2:
 
 …
 …
+
+27
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
 
 Approbation
 Les articles 24, 32, 37, 38, 39 al. 1 et 3 et 47 à 52 ont été approuvés par le
@@ -2309,6 +2267,10 @@ Elément touché
 22.09.2020
 22.09.2020
 22.09.2020
+23.11.2021
+23.11.2021
+23.11.2021
+14.12.2021
 
 Art. 55 al. 2
 Art. 55 al. 3
@@ -2346,6 +2308,10 @@ Art. A1-10
 Section A1.7
 Art. A1-11
 Annexe 2
+Art. 68 al. 2
+Art. 68a
+Art. 68b
+Art. 55 al. 1
 
 Type de
 modification
@@ -2385,6 +2351,10 @@ introduit
 introduit
 introduit
 abrogé
+introduit
+abrogé
+abrogé
+modifié
 
 Entrée en
 vigueur
@@ -2424,6 +2394,10 @@ vigueur
 01.10.2020
 01.10.2020
 01.10.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -2432,10 +2406,6 @@ vigueur
 01.01.2002
 01.10.2020
 01.10.2020
-01.06.2005
-01.03.2016
-01.10.2020
-01.10.2020
 
 Source (ROF depuis 2002)
 
@@ -2475,33 +2445,25 @@ Source (ROF depuis 2002)
 2020_114
 2020_114
 2020_114
+2021_148
+2021_148
+2021_148
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Section 1.1
 Section 1.1.1
-Art. 1
-Art. 1
-Art. 1
-Section 1.1a
 
 Type de
 modification
 acte de base
 abrogé
 abrogé
-modifié
-modifié
-abrogé
-introduit
 
 Adoption
 11.12.2001
-22.09.2020
-22.09.2020
-30.11.2004
-22.09.2015
 22.09.2020
 22.09.2020
 
@@ -2510,15 +2472,15 @@ Adoption
 2002_008
 2020_114
 2020_114
-2004_144
-2015_092
-2020_114
-2020_114
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 1
+Art. 1
+Art. 1
+Section 1.1a
 Section 1.1a.1
 Art. 1a
 Art. 1b
@@ -2566,13 +2528,13 @@ Art. 9 al. 3
 Art. 10
 Art. 10 al. 1
 Art. 11
-Art. 11
-Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 3
 
 Type de
 modification
+modifié
+modifié
+abrogé
+introduit
 introduit
 introduit
 introduit
@@ -2620,12 +2582,12 @@ modifié
 titre modifié
 modifié
 modifié
-titre modifié
-modifié
-introduit
-introduit
 
 Adoption
+30.11.2004
+22.09.2015
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2673,15 +2635,15 @@ Adoption
 22.09.2020
 22.09.2020
 25.11.2008
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
 
 33
 
 Entrée en
 vigueur
+01.06.2005
+01.03.2016
+01.10.2020
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -2729,12 +2691,12 @@ vigueur
 01.10.2020
 01.10.2020
 01.01.2009
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
 
 Source (ROF depuis 2002)
+2004_144
+2015_092
+2020_114
+2020_114
 2020_114
 2020_114
 2020_114
@@ -2782,15 +2744,15 @@ Source (ROF depuis 2002)
 2020_114
 2020_114
 2008_136
-2020_114
-2020_114
-2020_114
-2020_114
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
 Art. 11a
 Art. 12
 Art. 12 al. 1
@@ -2838,13 +2800,13 @@ Art. 28
 Art. 28
 Art. 30 al. 1
 Art. 32 al. 1
-Art. 33 al. 1
-Art. 33 al. 2
-Art. 33 al. 3
-Art. 33 al. 4
 
 Type de
 modification
+titre modifié
+modifié
+introduit
+introduit
 introduit
 titre modifié
 modifié
@@ -2892,12 +2854,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
 
 Adoption
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -2945,15 +2907,15 @@ Adoption
 25.11.2008
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
 
 34
 
 Entrée en
 vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3001,12 +2963,12 @@ vigueur
 01.01.2009
 01.10.2020
 01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
 
 Source (ROF depuis 2002)
+2020_114
+2020_114
+2020_114
+2020_114
 2020_114
 2020_114
 2020_114
@@ -3054,15 +3016,15 @@ Source (ROF depuis 2002)
 2008_136
 2020_114
 2020_114
-2020_114
-2020_114
-2020_114
-2020_114
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 33 al. 1
+Art. 33 al. 2
+Art. 33 al. 3
+Art. 33 al. 4
 Art. 33a
 Art. 34 al. 1
 Art. 34 al. 2
@@ -3095,6 +3057,7 @@ Art. 55
 Art. 55
 Art. 55
 Art. 55 al. 1
+Art. 55 al. 1
 Art. 55 al. 2
 Art. 55 al. 3
 Art. 55 al. 4
@@ -3108,15 +3071,14 @@ Art. 65 al. 1
 Art. 66
 Art. 67
 Art. 68 al. 1
-Art. 68a
-Art. 68b
-Art. 68c
-Art. 69
-Art. 69 al. 1
-Art. 69a
+Art. 68 al. 2
 
 Type de
 modification
+modifié
+modifié
+introduit
+introduit
 introduit
 modifié
 modifié
@@ -3151,6 +3113,7 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -3160,16 +3123,15 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
-introduit
 modifié
 modifié
 introduit
 
 Adoption
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 30.09.2008
 22.09.2020
 22.09.2020
@@ -3202,6 +3164,7 @@ Adoption
 29.06.2010
 22.09.2020
 22.09.2020
+14.12.2021
 22.09.2020
 22.09.2020
 22.09.2020
@@ -3215,17 +3178,16 @@ Adoption
 14.11.2002
 14.11.2002
 22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-16.12.2003
-22.09.2020
-22.09.2020
+23.11.2021
 
 35
 
 Entrée en
 vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2009
 01.10.2020
 01.10.2020
@@ -3258,6 +3220,7 @@ vigueur
 01.09.2010
 01.10.2020
 01.10.2020
+01.01.2022
 01.10.2020
 01.10.2020
 01.10.2020
@@ -3271,14 +3234,13 @@ vigueur
 01.01.2003
 01.01.2003
 01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.01.2004
-01.10.2020
-01.10.2020
+01.01.2022
 
 Source (ROF depuis 2002)
+2020_114
+2020_114
+2020_114
+2020_114
 2008_104
 2020_114
 2020_114
@@ -3311,6 +3273,7 @@ Source (ROF depuis 2002)
 2010_077
 2020_114
 2020_114
+2021_186
 2020_114
 2020_114
 2020_114
@@ -3324,17 +3287,20 @@ Source (ROF depuis 2002)
 2002_120
 2002_120
 2020_114
-2020_114
-2020_114
-2020_114
-2003_188
-2020_114
-2020_114
+2021_148
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Art. 68a
+Art. 68a
+Art. 68b
+Art. 68b
+Art. 68c
+Art. 69
+Art. 69 al. 1
+Art. 69a
 Art. 70
 Art. 70a
 Art. 89
@@ -3365,6 +3331,14 @@ Annexe 2
 
 Type de
 modification
+introduit
+abrogé
+introduit
+abrogé
+introduit
+modifié
+modifié
+introduit
 abrogé
 introduit
 titre modifié
@@ -3394,6 +3368,14 @@ abrogé
 abrogé
 
 Adoption
+22.09.2020
+23.11.2021
+22.09.2020
+23.11.2021
+22.09.2020
+16.12.2003
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 02.04.2019
@@ -3427,6 +3409,14 @@ Adoption
 Entrée en
 vigueur
 01.10.2020
+01.01.2022
+01.10.2020
+01.01.2022
+01.10.2020
+01.01.2004
+01.10.2020
+01.10.2020
+01.10.2020
 01.10.2020
 01.04.2019
 01.04.2019
@@ -3455,6 +3445,14 @@ vigueur
 01.10.2020
 
 Source (ROF depuis 2002)
+2020_114
+2021_148
+2020_114
+2021_148
+2020_114
+2003_188
+2020_114
+2020_114
 2020_114
 2020_114
 2019_023
