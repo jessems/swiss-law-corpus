@@ -4,16 +4,16 @@ sr: "412.101.220.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/807"
 title: "Verordnung des SBFI vom 9. Oktober 2006 über die berufliche Grundbildung Diätköchin/Diätkoch mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/807/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2006-807-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/807/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-807-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
 412.101.220.32
 
-Verordnung des SBFI**<sup>[^1]</sup>**<br>über die berufliche Grundbildung<br>Diätköchin/Diätkoch mit <br>eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Diätköchin/Diätkoch mit <br>eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 9. Oktober 2006 (Stand am 1. Januar 2013)
+vom 9. Oktober 2006 (Stand am 1. Januar 2022)
 
 | 79004 | Diätköchin EFZ/Diätkoch EFZ |
 |---|---|
@@ -22,7 +22,7 @@ vom 9. Oktober 2006 (Stand am 1. Januar 2013)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2]1 (BBG)<br>und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3]2 (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2]1 (BBG) <br>und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3]2 (BBV),
 
 verordnet:
 
@@ -154,8 +154,7 @@ Die fachlichen Mindestanforderungen an eine Berufsbildnerin oder einen Berufsbil
 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
 - a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-
-b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
 
 <sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
@@ -277,8 +276,6 @@ Die Kommission hat folgende Aufgaben:
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup>
-
 Es werden aufgehoben:
 
 - a. das Reglement vom 5. Dezember 1986[^5] über die Ausbildung und die Lehrabschlussprüfung der Diätköchinnen und Diätköche;
@@ -296,9 +293,16 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–20) treten am 1. Januar 2008 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+# Übergangsbestimmungen zur Aufhebung vom 15. Juni 2021[^7]
+
+<sup>1</sup> Lernende, die ihre Bildung als Diätköchin/Diätkoch vor dem 1. Januar 2022 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2024.
+
+<sup>2</sup> Das Qualifikationsverfahren kann längstens bis zum 31. Dezember 2024 nach bisherigem Recht wiederholt werden.
+
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^2]: 1 SR 412.10
 [^3]: 2 SR 412.101
 [^4]: SR 172.31
 [^5]: BBl 1987 I 705
 [^6]: BBl 1987 I 705
+[^7]: AS 2021 362

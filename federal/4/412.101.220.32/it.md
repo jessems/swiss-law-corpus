@@ -4,16 +4,16 @@ sr: "412.101.220.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/807"
 title: "Ordinanza della SEFRI del 9 ottobre 2006 sulla formazione professionale di base Cuoca in dietetica/Cuoco in dietetica con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/807/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2006-807-20130101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/807/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-807-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
 412.101.220.32
 
-Ordinanza della SEFRI**[^1]**<br>sulla formazione professionale di base<br>Cuoca in dietetica/Cuoco in dietetica<br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<sup>[^1]</sup> <br>sulla formazione professionale di base <br>Cuoca in dietetica / Cuoco in dietetica <br>con attestato federale di capacità (AFC)
 
-del 9 ottobre 2006 (Stato 1° gennaio 2013)
+del 9 ottobre 2006 (Stato 1° gennaio 2022)
 
 | 79004 | Cuoca in dietetica AFC/Cuoco in dietetica AFC |
 |---|---|
@@ -22,7 +22,7 @@ del 9 ottobre 2006 (Stato 1° gennaio 2013)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002<sup>[^2]</sup> sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003<sup>[^3]</sup> sulla formazione <br>professionale (OFPr),
+visto l’articolo 19 della legge federale del 13 dicembre 2002<sup>[^2]</sup> sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003<sup>[^3]</sup> sulla formazione <br>professionale (OFPr),
 
 ordina:
 
@@ -249,7 +249,7 @@ Nel certificato delle note figurano:
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione e le note dei luoghi di formazione.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per cuochi in dietetica AFC
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per cuochi in dietetica AFC
 
 ###### Art. 21
 
@@ -276,8 +276,6 @@ La Commissione ha i seguenti compiti:
 
 ###### Art. 22 Abrogazione del diritto previgente
 
-<sup>1</sup>
-
 Sono abrogati:
 
 - a. il regolamento del 5 dicembre 1986[^5] concernente il tirocinio e l’esame finale di tirocinio per cuochi dietisti;
@@ -295,9 +293,16 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (articoli da 15 a 20) entrano in vigore il 1° gennaio 2008.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+# Disposizioni transitorie dell’abrogazione del 15 giugno 2021[^7]
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di cuoco dietista prima del 1° gennaio 2022 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2024.
+
+<sup>2</sup> La procedura di qualificazione può essere ripetuta per l’ultima volta entro il 31 dicembre 2024 in base al diritto anteriore.
+
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 172.31
 [^5]: FF 1987 I 596
 [^6]: FF 1987 I 596
+[^7]: RU 2021 362
