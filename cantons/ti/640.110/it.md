@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.110"
 title: "Regolamento della legge tributaria"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/207521/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211303/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21598"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ Art. 3-4
 Capitolo II
 Imposizione delle persone giuridiche
 
-Esenzioni (art. 65 LT)
-
+Esenzioni
+(art. 65 LT)
 Titolo modificato dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371.
 Art. abrogato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 582; precedenti modifiche: BU 2002,
 467; BU 2009, 537; BU 2013, 554.
@@ -176,35 +176,36 @@ Procedura
 Autorità di vigilanza (art. 179 LT)
 Art. 13
 Al Dipartimento delle Finanze e dell’Economia è affidata la vigilanza sull’applicazione
-della Legge tributaria e della Legge sull’imposta di bollo e sugli spettacoli cinematografici.
-Autorità di applicazione (art. 80 LT)
-Art. 1417 1Quale autorità di tassazione sono designati i seguenti uffici:
+della legge tributaria e della Legge sull’imposta di bollo e sugli spettacoli cinematografici.
+Autorità di applicazione (art. 180 LT)17
+Art. 1418 1Quale autorità di tassazione sono designati i seguenti uffici:
 a) gli Uffici circondariali di tassazione per le imposte sul reddito, sulla sostanza e sugli utili
 immobiliari delle persone fisiche. Essi sono competenti anche per la decisione di tassazione ai
-sensi degli articoli 108, 109 e 118 e 119 LT;18
+sensi degli articoli 108, 109 e 118 e 119 LT;19
 b) l’Ufficio di tassazione delle persone giuridiche per le imposte sull’utile, sul capitale, immobiliare
 e sugli utili immobiliari delle persone giuridiche;
 c) l’Ufficio delle imposte alla fonte e del bollo per le imposte alla fonte di determinate persone
 fisiche e giuridiche e per statuire sull’adempimento dei requisiti per la quasi residenza ai sensi
-dell’articolo 118 LT;19
+dell’articolo 118 LT;20
 d) l’Ufficio delle imposte di successione e donazione per le imposte sulle successioni e sulle
 donazioni.
 2Le multe per violazione degli obblighi procedurali (art. 266 cpv. 1 LT) sono di pertinenza delle
 autorità di tassazione e degli altri uffici competenti per materia; i ricuperi d’imposta (art. 236 LT), le
 procedure semplificate di ricupero d’imposta per gli eredi (art. 238a LT), le autodenunce esenti da
 pena (art. 258 cpv. 3 e 265a LT) e le altre procedure penali amministrative (art. 266 cpv. 2 LT) sono
-di competenza dell’Ufficio delle procedure speciali, salvo nei casi di contravvenzioni fiscali di lieve
 Art. introdotto dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
-Art. modificato dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 500; precedente modifica: BU 2015,
+Nota marginale modificata dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331.
+18 Art. modificato dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 500; precedente modifica: BU 2015,
 582.
-18 Lett. modificata dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371.
 19 Lett. modificata dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371.
+20 Lett. modificata dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371.
 16
 17
 
 3
 
 640.110
+di competenza dell’Ufficio delle procedure speciali, salvo nei casi di contravvenzioni fiscali di lieve
 entità (procedura semplificata per casi bagattella) che possono essere decisi anche dalla
 competente autorità di tassazione.
 2bisLa procedura semplificata per casi bagattella è applicabile, di principio, a tutti i casi di lieve entità
@@ -216,20 +217,20 @@ fiscali non prescritti, di fr. 100’000.–;
 b) fr. 200’000.– di sostanza lorda non dichiarata, per ogni periodo fiscale, per un massimo, nei
 periodi fiscali non prescritti, di fr. 2’000’000.–.
 Criteri di attribuzione dei contribuenti ai singoli uffici (art. 180 LT)
-a) Imposizione delle persone fisiche20
+a) Imposizione delle persone fisiche21
 Art. 15
 I comprensori degli uffici circondariali di tassazione sono fissati come segue:
 a) l’Ufficio circondariale di Mendrisio comprende i Comuni del Distretto di Mendrisio e quelli del
 Circolo del Ceresio;
 b) l’Ufficio circondariale di Lugano comprende i comuni del Distretto di Lugano (ad eccezione di
-quelli del circolo del Ceresio) e il comune di Medeglia;21
+quelli del circolo del Ceresio) e il comune di Medeglia;22
 c) l’Ufficio circondariale di Locarno comprende i comuni dei Distretti di Locarno e Vallemaggia ad
-eccezione di quelli del Circolo del Gambarogno;22
+eccezione di quelli del Circolo del Gambarogno;23
 d) l’Ufficio circondariale di Bellinzona comprende i Comuni del Distretto di Bellinzona e quelli del
-Circolo del Gambarogno;23
+Circolo del Gambarogno;24
 e) l’Ufficio circondariale di Biasca comprende i Comuni dei Distretti di Blenio, Leventina e
-Riviera.24
-f) …25
+Riviera.25
+f) …26
 Criteri di attribuzione dei contribuenti ai singoli uffici (art. 180 LT)
 a) imposizione delle persone fisiche
 Art. 16
@@ -237,60 +238,59 @@ Per l’imposta sul reddito e sulla sostanza delle persone fisiche l’attribuzi
 contribuenti ai singoli uffici circondariali di tassazione avviene secondo i seguenti criteri:
 a) 1. per le persone fisiche assoggettate a motivo della loro appartenenza personale (art. 2 LT) fa
 stato il comune di domicilio o di dimora fiscali alla fine del periodo fiscale o
-dell’assoggettamento.26
+dell’assoggettamento.27
 2. Per i coniugi tassati congiuntamente è determinante il Comune in cui è situata l’abitazione
 coniugale. In assenza di una abitazione coniugale è determinante il Comune nel quale i coniugi
 hanno le relazioni più strette;
 3. Per i partner registrati tassati congiuntamente è determinante il Comune in cui è situata
 l’abitazione comune. In assenza di un’abitazione comune è determinante il Comune nel quale
-i partner registrati hanno le relazioni più strette;27
+i partner registrati hanno le relazioni più strette;28
 b) per le persone sotto tutela fa stato il Comune di residenza o, se esse soggiornano in casa di
 cura al di fuori del Comune, il Comune sede dell’autorità tutoria;
 c) per le persone fisiche assoggettate in virtù della loro appartenenza economica (art. 3 e 4 LT)
 fa stato il luogo in cui si verificano le condizioni dell’assoggettamento alla fine del periodo fiscale
 o al momento in cui cessa l’imponibilità. Se queste condizioni si verificano
 contemporaneamente in più luoghi, fa stato il luogo in cui si trova la preponderanza dei beni
-imponibili; 28
+imponibili; 29
 d) per le comunioni ereditarie e le società di persone fa stato il luogo a cui appartengono
 economicamente oppure dove vi è la sede o l’amministrazione.
-b) imposizione degli utili immobiliari
 Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 454.
 Lett. modificata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457; precedenti modifiche: BU
 2004, 454; BU 2009, 537; BU 2012, 615; BU 2013, 554.
-22 Lett. modificata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457; precedente modifica: BU 2009,
+23 Lett. modificata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457; precedente modifica: BU 2009,
 537.
-23 Lett. modificata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457.
 24 Lett. modificata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457.
-25 Lett. abrogata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457.
-26 Cifra modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
-27 Cifra introdotta dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 702.
-28 Lett. modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
-20
+25 Lett. modificata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457.
+26 Lett. abrogata dal R 12.12.2018; in vigore dal 1.1.2019 - BU 2018, 457.
+27 Cifra modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
+28 Cifra introdotta dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 702.
+29 Lett. modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 21
+22
 
 4
 
 640.110
+b) imposizione degli utili immobiliari
 1Per l’imposta sugli utili immobiliari l’attribuzione dei contribuenti avviene ai singoli uffici
 Art. 17
 di tassazione competenti in base al domicilio del contribuente al momento del trasferimento
-imponibile.29
+imponibile.30
 2Quando l’alienante non è assoggettato per appartenenza personale nel Cantone, l’imposizione
 sugli utili immobiliari è assegnata all’ufficio competente per la tassazione ordinaria dell’immobile
-oggetto di trasferimento o al quale il trasferimento imponibile si riferisce.30
+oggetto di trasferimento o al quale il trasferimento imponibile si riferisce.31
 3In presenza di una comunione ereditaria l’ufficio di tassazione competente per la tassazione è
-quello in cui è situato l’immobile oggetto di trasferimento o al quale l’imposizione fa riferimento.31
-
+quello in cui è situato l’immobile oggetto di trasferimento o al quale l’imposizione fa riferimento.32
 Informazioni di altre autorità (art. 185 LT)
 Art. 18
 La Divisione delle contribuzioni disciplina il genere e le modalità di trasmissione delle
 informazioni che le autorità amministrative e giudiziarie devono comunicare in modo sistematico e
 senza preventiva richiesta all’autorità fiscale per l’applicazione della legge tributaria.
 Diffida per mancato inoltro della dichiarazione d’imposta (art. 198 LT)
-Art. 1932 Per ogni diffida inviata al contribuente che non osserva i termini di consegna della
+Art. 1933 Per ogni diffida inviata al contribuente che non osserva i termini di consegna della
 dichiarazione d’imposta viene percepita una tassa di fr. 50.–.
 Tassa di esenzione (art. 226a LT)
-Art. 19a33 1Per ogni decisione positiva di esenzione dal pagamento dell’imposta sull’utile e sul
+Art. 19a34 1Per ogni decisione positiva di esenzione dal pagamento dell’imposta sull’utile e sul
 capitale viene percepita una tassa di fr. 50.--.
 2Per ogni decisione positiva di esenzione dal pagamento dell’imposta di successione e donazione
 viene percepita una tassa di fr. 50.--.
@@ -303,48 +303,55 @@ Art. 20
 condoni.
 2L’Ufficio esazione e condoni procede annualmente al conteggio e al versamento delle
 partecipazioni comunali all’imposta immobiliare delle aziende idroelettriche (art. 99 LT), all’imposta
-sugli utili immobiliari (art. 140 LT) e all’imposta di successione (art. 168 LT).34
-Diffida per inosservanza dei termini di pagamento (art. 242 LT, art. 253a LT)35
-Art. 2136 1Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di
+sugli utili immobiliari (art. 140 LT) e all’imposta di successione (art. 168 LT).35
+Diffida per inosservanza dei termini di pagamento (art. 242, 253a e 253b LT)36
+Art. 2137 1Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di
 imposte, di interessi, di multe o di spese viene percepita una tassa di fr. 50.--.
 2Per ogni diffida inviata al contribuente che non osserva i termini di versamento del deposito o di
-prestazione della garanzia ex art. 253a LT viene percepita una tassa di fr. 50.--.37
+prestazione della garanzia ex art. 253a LT viene percepita una tassa di fr. 50.--.38
+3Per ogni diffida inviata al notaio rogante che omette di riversare il deposito ricevuto viene percepita
+una tassa di fr. 50.-.39
 Autorità competente in materia di condoni (art. 246 LT)
 1L’ufficio esazione e condoni è l’autorità competente per le decisioni di condono.
 Art. 22
-2Per le decisioni di condono si applicano per analogia i criteri stabiliti dalla legge federale
-concernente la nuova disciplina del condono dell’imposta del 20 giugno 2014 e dalla relativa
-ordinanza federale concernente l’esame delle domande di condono dell’imposta federale diretta.38
-Autorità competente per le certificazioni sulla crescita in giudicato delle decisioni
+
 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
-31 Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precedente modifica: BU 2009,
+32 Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precedente modifica: BU 2009,
 537.
-32 Art. modificato dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371; precedente modifica: BU 2013,
+33 Art. modificato dal R 2.12.2020; in vigore dal 1.1.2021 - BU 2020, 371; precedente modifica: BU 2013,
 554.
-33 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-34 Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009,
+34 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+35 Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009,
 537; precedente modifica: BU 2002, 467.
-35 Nota marginale modificata dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
-36 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-37 Cpv. introdotto dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
-38 Cpv. modificato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 582.
-29
+36 Nota marginale modificata dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331; precedente
+modifica: BU 2014, 184.
+37 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+38 Cpv. introdotto dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
+39 Cpv. introdotto dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331.
 30
+31
 
 5
 
 640.110
-Art. 22a39 1Ogni singolo Ufficio è competente a certificare la crescita in giudicato delle proprie
+2Per
+
+le decisioni di condono si applicano per analogia i criteri stabiliti dalla legge federale
+concernente la nuova disciplina del condono dell’imposta del 20 giugno 2014 e dalla relativa
+ordinanza federale concernente l’esame delle domande di condono dell’imposta federale diretta.40
+
+Autorità competente per le certificazioni sulla crescita in giudicato delle decisioni
+Art. 22a41 1Ogni singolo Ufficio è competente a certificare la crescita in giudicato delle proprie
 decisioni. Per le decisioni oggetto di una procedura esecutiva la certificazione è rilasciata dall’Ufficio
 esazione e condoni, rispettivamente dal competente Ufficio di tassazione quando oggetto della
-procedura esecutiva è un’imposta comunale.40
+procedura esecutiva è un’imposta comunale.42
 2Le certificazioni che attestano la crescita in giudicato delle decisioni dell’Ufficio imposte alla fonte
 sono sempre di competenza di quest’ultimo ufficio.
-Tassa per il rilascio di attestazioni fiscali (191a LT)41
-Art. 2342 1Per ogni attestazione fiscale rilasciata o fotocopie di documenti, può essere prelevata
+Tassa per il rilascio di attestazioni fiscali (191a LT)43
+Art. 2344 1Per ogni attestazione fiscale rilasciata o fotocopie di documenti, può essere prelevata
 una tassa da un minimo di fr. 30.-- a un massimo di fr. 300.-- a dipendenza dell’aggravio
-amministrativo.43
+amministrativo.45
 2Per le attestazioni vincolanti ai sensi dell’art. 252 cpv. 4 LT e i nulla osta ai sensi dell’art. 172 della
 legge federale sull’imposta federale diretta, rilasciate dall’Ufficio esazione e condoni, è prelevata
 una tassa di fr. 150.--.
@@ -354,12 +361,9 @@ Riversamento ai Comuni delle imposte alla fonte (art. 274 LT)
 1L’Ufficio delle imposte alla fonte procede annualmente al conteggio e al versamento
 Art. 24
 dell’imposta alla fonte comunale. Esso può versare ai Comuni una o più rate di acconto.
-2Ai fini della determinazione dell’appartenenza fiscale comunale delle persone assoggettate alle
-trattenute dell’imposta alla fonte valgono per analogia i criteri degli articoli 122 capoverso 4 e 277
-capoverso 3 e 3bis LT. Quando non è possibile fare una ripartizione secondo questi criteri, l’imposta
-è attribuita al Comune ove ha sede o domicilio il debitore della prestazione imponibile.44
+2…46
 Provvigione di rappresentanza (art. 296 LT)
-Art. 24a45 1Nel caso in cui l’autorità cantonale rappresenta il Comune nelle procedure di riscossione
+Art. 24a47 1Nel caso in cui l’autorità cantonale rappresenta il Comune nelle procedure di riscossione
 particolarmente complesse può essere trattenuta una provvigione del 10% sulla parte d’imposta
 incassata di pertinenza comunale.
 2Costituiscono procedure di riscossione particolarmente complesse le procedure speciali che
@@ -367,7 +371,7 @@ causano un aggravio amministrativo importante, in particolare i riscatti di atte
 procedure esecutive, l’allestimento delle domande di garanzia o di sequestro e le relative procedure
 amministrative.
 3L’Ufficio imposte alla fonte rappresenta il Comune nella procedura di riscossione dell’imposta alla
-fonte e trattiene una provvigione del 5% sulla parte d’imposta di pertinenza comunale.46
+fonte e trattiene una provvigione del 5% sulla parte d’imposta di pertinenza comunale.48
 Capitolo VIII
 Disposizioni finali
 Abrogazioni
@@ -380,23 +384,23 @@ l’organizzazione dell’Amministrazione cantonale delle contribuzioni del 1° 
 c) il decreto esecutivo concernente il Comune di iscrizione a ruolo dei coniugi ai fini della
 determinazione dell’ufficio giurisdizionale competente per la tassazione ed il riparto del 20
 dicembre 1988;
-d) il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico
-di assuntori d’aziende agricole del 21 dicembre 1976;
+Cpv. modificato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 582.
 Art. introdotto dal R 5.7.2005; in vigore dal 8.7.2005 - BU 2005, 216.
-Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
-41 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-42 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-43 Cpv. modificato dal R 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 57.
-44 Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precedente modifica: BU 2002,
-467.
-45 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-46 Cpv. introdotto dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566.
-39
+42 Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
+43 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+44 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+45 Cpv. modificato dal R 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 57.
+46 Cpv. abrogato dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331; precedenti modifiche: BU 2002,
+467; BU 2014, 566.
+47 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+48 Cpv. introdotto dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566.
 40
+41
 
 6
 
 640.110
+d)
 e)
 f)
 g)
@@ -404,6 +408,8 @@ h)
 i)
 l)
 
+il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico
+di assuntori d’aziende agricole del 21 dicembre 1976;
 il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
 assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
 il regolamento di applicazione della legge tributaria in materia di previdenza professionale
