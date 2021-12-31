@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-703-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-703-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’extension des mesures d’entraide des interprofessions et
 
 (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)
 
-du 30 octobre 2002 (Etat le 1<sup>er</sup> janvier 2020)
+du 30 octobre 2002 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -219,7 +219,7 @@ Le Service administratif visé à l’art. 12 de l’ordonnance du 25 juin 2008 
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2021.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
 
 # B. Organisation de producteurs Union suisse des paysans
 
@@ -242,7 +242,7 @@ L’office transmet sur demande à l’USP les adresses des détenteurs de béta
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2021.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
 
 # C. Organisation de producteurs GalloSuisse
 
@@ -268,7 +268,7 @@ L’office transmet sur demande à GalloSuisse les données suivantes:
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2021.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
 
 # D. Interprofession Emmentaler Switzerland
 
@@ -300,7 +300,7 @@ Le Service administratif visé à l’art. 12 OSL transmet sur demande à ES les
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2021.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
 
 # E. Interprofession du Vacherin Fribourgeois
 
@@ -330,7 +330,7 @@ Le Service administratif visé à l’art. 12 OSL transmet sur demande à l’IP
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2021.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
 
 # F. Interprofession de la vigne et des vins suisses
 
