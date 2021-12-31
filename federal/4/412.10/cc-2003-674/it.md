@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20210801-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla formazione professionale
 
 (Legge sulla formazione professionale, LFPr)
 
-del 13 dicembre 2002 (Stato 1° agosto 2021) (Stato 1° agosto 2021)
+del 13 dicembre 2002 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -613,7 +613,7 @@ Nel sistema d’informazione la SEFRI tratta i dati seguenti:
 
 - a. informazioni per l’identificazione dei beneficiari dei contribuiti di cui all’articolo 56*a* capoversi 1 e 4;
 - b. informazioni per l’identificazione delle persone che hanno sostenuto gli esami federali di professione e gli esami professionali federali superiori di cui all’articolo 28;
-- c. numero di assicurato delle persone di cui alle lettere a e b secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^24] sull’assicurazione per la vecchiaia e per i superstiti;
+- c.[^24] ...
 - d. informazioni sui contribuiti ricevuti secondo l’articolo 56*a* capoversi 1 e 4;
 - e. informazioni sui corsi di preparazione seguiti;
 - f. informazioni sugli esami federali di professione e sugli esami professionali federali superiori sostenuti.
@@ -848,7 +848,7 @@ Gli atti legislativi seguenti sono modificati come segue:
 [^21]: Nuovo testo giusta il n. II 4 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^22]: Introdotto dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
 [^23]: Introdotto dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
-[^24]: RS 831.10
+[^24]: Abrogata dall’all. n. 8 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^25]: Nuovo testo giusta il n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143; FF 2016 2701).
 [^26]: Introdotta dall’art. 36 della L del 25 set. 2020 sulla SUFFP, in vigore dal 1° ago. 2021 (RU 2021 414; FF 2020 627).
 [^27]: Nuovo testo del per. giusta l’all. n. 13 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).

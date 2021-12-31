@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Federal Act of 13 December 2002 on Vocational and Professional Education and Training (Vocational and Professional Education and Training Act, VPETA)"
 short: "VPETA"
 lang: "en"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20210801/en/xml/fedlex-data-admin-ch-eli-cc-2003-674-20210801-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act*<br>*on Vocational and Professional Education and Training
 
 (Vocational and Professional Education and Training Act, VPETA)
 
-of 13 December 2002 (Status as of 1 August 2021)
+of 13 December 2002 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -607,7 +607,7 @@ It shall process the following data in the information system:
 
 - a. information to identify recipients of subsidies under Article 56*a*paragraphs 1 and 4;
 - b. information to identify persons completing a preparatory course for a federal professional examination or an advanced federal professional examination under Article 28;
-- c. the national insurance number under Article 50*c* of the Federal Act of 20 December 1946[^22] on Old-Age and Survivors Insurance of the persons referred to in letters a and b;
+- c.[^22] ...
 - d. information about the subsidy amounts received in the cases referred to in Article 56*a*paragraphs 1 and 4;
 - e. information about the preparatory courses;
 - f. information about the successfully completed federal professional examination or advanced federal professional examination.
@@ -844,7 +844,7 @@ The following enactments are amended as follows:
 [^19]: Amended by No II 4 of the FA of 6 Oct. 2006 on New System of Fiscal Equalisation and Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^20]: Inserted by No I of FA of 16 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^21]: Inserted by No I of FA of 16 Dec 2016, in force since 1 Jan. 2018 (AS 2017 5143; BBl 2016 3089).
-[^22]: SR 831.10
+[^22]: Repealed by Annex No 8 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), with effect from 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^23]: Amended by No I of FA of 16 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^24]: Inserted by Art. 36 of the SFUVET Act of 25 Sept. 2020, in force since 1 Aug. 2021 (AS 2021 414; BBl 2020 661).
 [^25]: Second sentence amended by Annex No 13 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
