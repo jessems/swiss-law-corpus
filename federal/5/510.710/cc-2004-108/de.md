@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Verordnung vom 11. Februar 2004 über den militärischen Strassenverkehr (VMSV)"
 short: "VMSV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2004-108-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-108-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den militärischen Strassenverkehr
 
 (VMSV)
 
-vom 11. Februar 2004 (Stand am 1. Januar 2021)
+vom 11. Februar 2004 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -58,7 +58,7 @@ Es gelten folgende Definitionen:
 - a.[^12] Militärfahrzeuge sind Fahrzeuge, die für die Armee gekauft, gemietet, geleast, geliehen oder requiriert werden;
 - b. Fahrzeugführer oder Fahrzeugführerin ist, wer im Besitz einer militärischen Fahrberechtigung ist.
 - c. Militärdienst ist der besoldete Truppendienst.
-- d.[^13] ...
+- d.[^13] …
 - e. Werkinterner Verkehr ist der Fahrverkehr auf militärischen Arealen oder auf öffentlichen Strassen zwischen benachbarten Teilen der militärischen Areale.
 - f. Militärische Areale sind Immobilien oder Gelände, die als solche gekennzeichnet sind oder mit baulichen Massnahmen (Schranken, Zäune etc.) abgesperrt oder absperrbar sind.
 - g. Verkehrsmassnahmen sind Verkehrsbeschränkungen, Anordnungen zur Regulierung oder Sicherung des Verkehrs und weitere Vorkehrungen, die sich auf den Verkehr auswirken.
@@ -188,31 +188,31 @@ Militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruf
 Keine militärische Fahrberechtigung benötigen:
 
 - a. militärisches Personal, wenn es im Militärdienst oder während seiner ausserdienstlichen militärischen Tätigkeit Militärfahrzeuge mit einem zivilen Führerausweis der entsprechenden Ausweiskategorie führt;
-- b. aktive Angehörige der Polizei, der Feuerwehr, der Sanität und der Zollverwaltung, wenn sie während ihrer ausserdienstlichen militärischen Tätigkeit Militärfahrzeuge mit einem zivilen Führerausweis der entsprechenden Ausweiskategorie führen;
-- c.[^39] Angehörige der Armee, wenn sie im Militärdienst ihr ziviles Fahrzeug mit einer Bewilligung nach Artikel 106 VVA[^40] dienstlich verwenden;
-- d.[^41] in Flugplatz- oder Logistikformationen eingeteiltes ziviles Personal der Gruppe Verteidigung, wenn es im Militärdienst die gleichen Fahrzeugtypen wie in seiner beruflichen Tätigkeit mit einem zivilen Führerausweis der entsprechenden Ausweiskategorie führt;
-- e.[^42]
+- b. aktive Angehörige der Polizei, der Feuerwehr, der Sanität und des Bundesamts für Zoll und Grenzsicherheit[^39], wenn sie während ihrer ausserdienstlichen militärischen Tätigkeit Militärfahrzeuge mit einem zivilen Führerausweis der entsprechenden Ausweiskategorie führen;
+- c.[^40] Angehörige der Armee, wenn sie im Militärdienst ihr ziviles Fahrzeug mit einer Bewilligung nach Artikel 106 VVA[^41] dienstlich verwenden;
+- d.[^42] in Flugplatz- oder Logistikformationen eingeteiltes ziviles Personal der Gruppe Verteidigung, wenn es im Militärdienst die gleichen Fahrzeugtypen wie in seiner beruflichen Tätigkeit mit einem zivilen Führerausweis der entsprechenden Ausweiskategorie führt;
+- e.[^43]
   aktives und ehemaliges ziviles Personal der Gruppe Verteidigung sowieehemaliges militärisches Personal, wenn:
   - 1. es anlässlich einer medizinischen Beurteilung seiner Militärdiensttauglichkeit nicht den Tauglichkeitsentscheid «Militärdiensttauglich, kein Führen von militärischen Motorfahrzeugen» erhalten hat,
   - 2. ihm die militärische Fahrberechtigung nicht nach Artikel 38 entzogen wurde,
-  - 3. es nach Artikel 8 VATV[^43] berechtigt ist, an freiwilligen ausserdienstlichen Tätigkeiten teilzunehmen,
+  - 3. es nach Artikel 8 VATV[^44] berechtigt ist, an freiwilligen ausserdienstlichen Tätigkeiten teilzunehmen,
   - 4. es während der freiwilligen ausserdienstlichen Tätigkeit Militärfahrzeuge mit einem zivilen Führerausweis der entsprechenden Ausweiskategorie führt, und
   - 5. es nachweislich eine Einführung durch den durchführenden militärischen Verein auf den zu führenden Militärfahrzeugen gemäss den Vorgaben des LVb Log erhalten hat.
 
-<sup>4</sup> Wer Militärfahrzeuge mit einem Ausweis nach Absatz 1, 2 oder 3 Buchstabe a, b oder c führt, ist auch dann zum Personen- und Sachtransport berechtigt, wenn der zivile Führerausweis diese Berechtigung nicht umfasst.[^44]
+<sup>4</sup> Wer Militärfahrzeuge mit einem Ausweis nach Absatz 1, 2 oder 3 Buchstabe a, b oder c führt, ist auch dann zum Personen- und Sachtransport berechtigt, wenn der zivile Führerausweis diese Berechtigung nicht umfasst.[^45]
 
 <sup>5</sup>
 
 Wer als ziviles Personal der Gruppe Verteidigung während eines militärischen Einsatzes nach Artikel 65*c* MG den gleichen Fahrzeugtyp wie in seiner beruflichen Tätigkeit führt, benötigt:
 
 - a. einen zivilen Führerausweis der entsprechenden Ausweiskategorie; oder
-- b. einen zivilen Führerausweis mit der entsprechenden militärischen Fahrberechtigung.[^45]
+- b. einen zivilen Führerausweis mit der entsprechenden militärischen Fahrberechtigung.[^46]
 
-<sup>6</sup> Das zivile Personal der Gruppe Verteidigung ist während eines militärischen Einsatzes nach Artikel 65*c* MG zu Personen- und Sachtransporten berechtigt, wenn der zivile Führerausweis diese Berechtigung umfasst.[^46]
+<sup>6</sup> Das zivile Personal der Gruppe Verteidigung ist während eines militärischen Einsatzes nach Artikel 65*c* MG zu Personen- und Sachtransporten berechtigt, wenn der zivile Führerausweis diese Berechtigung umfasst.[^47]
 
 ###### Art. 19 Fahrberechtigungskategorien
 
-<sup>1</sup> Die militärische Fahrberechtigung[^47] wird für folgende Hauptkategorien erteilt:
+<sup>1</sup> Die militärische Fahrberechtigung[^48] wird für folgende Hauptkategorien erteilt:
 
 |  | Code |
 |---|---|
@@ -244,15 +244,15 @@ Die Fahrberechtigungskategorie 930 mit entsprechendem PISA-Ausbildungscode berec
 
 - a. Militärdienst absolvieren; oder
 - b. als militärisches Personal oder Fachlehrer und Fachlehrerin ihre berufliche Tätigkeit ausüben;
-- c.[^48] als Mitglieder einer militärischen Gesellschaft oder eines militärischen Dachverbandes nach Artikel 6 VATV[^49] an einer durch die SAT bewilligten ausserdienstlichen Tätigkeit teilnehmen;
-- d.[^50] als Gäste an einer durch die SAT bewilligten ausserdienstlichen Tätigkeit teilnehmen und nach Artikel 47 Absatz 2 Buchstabe a oder b befördert werden; oder
-- e.[^51] Zivilpersonen sind, die nach Artikel 47 Absatz 2 Buchstabe e in Notfällen oder zur Hilfeleistung mitgeführt werden müssen.[^52]
+- c.[^49] als Mitglieder einer militärischen Gesellschaft oder eines militärischen Dachverbandes nach Artikel 6 VATV[^50] an einer durch die SAT bewilligten ausserdienstlichen Tätigkeit teilnehmen;
+- d.[^51] als Gäste an einer durch die SAT bewilligten ausserdienstlichen Tätigkeit teilnehmen und nach Artikel 47 Absatz 2 Buchstabe a oder b befördert werden; oder
+- e.[^52] Zivilpersonen sind, die nach Artikel 47 Absatz 2 Buchstabe e in Notfällen oder zur Hilfeleistung mitgeführt werden müssen.[^53]
 
-<sup>1bis</sup> Andere Personen dürfen in Gesellschaftswagen nur mitgeführt werden, wenn der Fahrzeugführer oder die Fahrzeugführerin die Voraussetzungen nach Artikel 18 Absatz 3 Buchstabe a oder b erfüllt.[^53]
+<sup>1bis</sup> Andere Personen dürfen in Gesellschaftswagen nur mitgeführt werden, wenn der Fahrzeugführer oder die Fahrzeugführerin die Voraussetzungen nach Artikel 18 Absatz 3 Buchstabe a oder b erfüllt.[^54]
 
-<sup>2</sup> Fahrzeugführer und Fahrzeugführerinnen von militärisch immatrikulierten Kranwagen benötigen keinen Kranführerausweis der Kategorie A gemäss der Kranverordnung vom 27. September 1999[^54].
+<sup>2</sup> Fahrzeugführer und Fahrzeugführerinnen von militärisch immatrikulierten Kranwagen benötigen keinen Kranführerausweis der Kategorie A gemäss der Kranverordnung vom 27. September 1999[^55].
 
-###### Art. 22[^55]
+###### Art. 22[^56]
 
 ## 2. Abschnitt: Ausbildung
 
@@ -265,16 +265,16 @@ Angehörige der Armee werden zur Ausbildung als Fahrzeugführer oder Fahrzeugfü
 - a. ein militärisches Bedürfnis besteht;
 - b. sie den medizinischen Mindestanforderungen genügen;
 - c. sie die Eignungsprüfung für Fahrzeugführer oder Fahrzeugführerinnen bestanden haben;
-- d. sie den geforderten zivilen Führerausweis[^56] besitzen;
-- e.[^57]
+- d. sie den geforderten zivilen Führerausweis[^57] besitzen;
+- e.[^58]
   ihnen der zivile Führerausweis der Kategorie A, A1, B, B1, C, C1, D oder D1 in den letzten zwei Jahren nicht entzogen wurde:
   - 1. für mehr als drei Monate, oder
   - 2. wegen Fahrens in angetrunkenem Zustand oder unter Betäubungsmitteleinfluss;
-- f.[^58] ihr Führerausweis auf Probe nicht annulliert wurde.
+- f.[^59] ihr Führerausweis auf Probe nicht annulliert wurde.
 
-<sup>2</sup> Angehörige der Armee, die nach Anhang 1 Ziffer 4 VMBM[^59] nur für besondere Funktionen militärdiensttauglich sind, sowie Mitglieder von militärischen Gesellschaften und Dachverbänden während ihrer ausserdienstlichen Tätigkeiten werden zur Ausbildung als Fahrzeugführer oder Fahrzeugführerin zugelassen, wenn sie die Voraussetzungen nach Absatz 1 Buchstaben b–f erfüllen.[^60]
+<sup>2</sup> Angehörige der Armee, die nach Anhang 1 Ziffer 4 VMBM[^60] nur für besondere Funktionen militärdiensttauglich sind, sowie Mitglieder von militärischen Gesellschaften und Dachverbänden während ihrer ausserdienstlichen Tätigkeiten werden zur Ausbildung als Fahrzeugführer oder Fahrzeugführerin zugelassen, wenn sie die Voraussetzungen nach Absatz 1 Buchstaben b–f erfüllen.[^61]
 
-###### Art. 24[^61] Eignungsprüfung
+###### Art. 24[^62] Eignungsprüfung
 
 <sup>1</sup> Zur Erlangung einer militärischen Fahrberechtigung ist eine Eignungsprüfung zu bestehen.
 
@@ -284,7 +284,7 @@ Angehörige der Armee werden zur Ausbildung als Fahrzeugführer oder Fahrzeugfü
 
 ###### Art. 25 Ziviler Führerausweis
 
-<sup>1</sup> Wer sich zum Fahrzeugführer oder zur Fahrzeugführerin ausbilden lassen will, muss grundsätzlich im Besitz des zivilen Führerausweises der Kategorie B sein.[^62]
+<sup>1</sup> Wer sich zum Fahrzeugführer oder zur Fahrzeugführerin ausbilden lassen will, muss grundsätzlich im Besitz des zivilen Führerausweises der Kategorie B sein.[^63]
 
 <sup>2</sup> Für die Ausbildung auf Motorrädern genügt ein ziviler Führerausweis der Kategorie A oder der Unterkategorie A1.
 
@@ -292,28 +292,28 @@ Angehörige der Armee werden zur Ausbildung als Fahrzeugführer oder Fahrzeugfü
 
 <sup>4</sup>
 
-Angehörige der Armee, die nach Anhang 1 Ziffer 4 VMBM[^63] nur für besondere Funktionen militärdiensttauglich sind, sowie Mitglieder von militärischen Gesellschaften und Dachverbänden während ihrer ausserdienstlichen Tätigkeiten dürfen nur auf leichten nicht geländegängigen Motorwagen und auf Gabelstaplern ausgebildet werden. Sie müssen:[^64]
+Angehörige der Armee, die nach Anhang 1 Ziffer 4 VMBM[^64] nur für besondere Funktionen militärdiensttauglich sind, sowie Mitglieder von militärischen Gesellschaften und Dachverbänden während ihrer ausserdienstlichen Tätigkeiten dürfen nur auf leichten nicht geländegängigen Motorwagen und auf Gabelstaplern ausgebildet werden. Sie müssen:[^65]
 
 - a. den zivilen Führerausweis der entsprechenden Ausweiskategorie besitzen;
-- b. für das Führen von Gabelstaplern zusätzlich eine entsprechende Ausbildungsbestätigung nach der EKAS-Richtlinie Nr. 6518[^65] vorlegen.[^66]
+- b. für das Führen von Gabelstaplern zusätzlich eine entsprechende Ausbildungsbestätigung nach der EKAS-Richtlinie Nr. 6518[^66] vorlegen.[^67]
 
-###### Art. 26[^67] Ausbildungsverantwortung
+###### Art. 26[^68] Ausbildungsverantwortung
 
 Der LVb Log trägt die Aus- und Weiterbildungsverantwortung für das im Bereich Verkehr und Transport eingesetzte Lehrpersonal.
 
 ###### Art. 27 Ausbilder und Ausbilderinnen
 
-<sup>1</sup> Wer Fahrschüler oder Fahrschülerinnen der Fahrberechtigungskategorie 910, 930 oder 930E individuell ausbildet, benötigt die Fahrlehrerbewilligung der betreffenden Kategorie.[^68]
+<sup>1</sup> Wer Fahrschüler oder Fahrschülerinnen der Fahrberechtigungskategorie 910, 930 oder 930E individuell ausbildet, benötigt die Fahrlehrerbewilligung der betreffenden Kategorie.[^69]
 
-<sup>1bis</sup> Das SVSAA ist Aufsichtsbehörde für die ausschliesslich in der Armee und der Gruppe Verteidigung eingesetzten Fahrlehrer und Fahrlehrerinnen. Es regelt die Berufsausübung und Weiterbildung.[^69]
+<sup>1bis</sup> Das SVSAA ist Aufsichtsbehörde für die ausschliesslich in der Armee und der Gruppe Verteidigung eingesetzten Fahrlehrer und Fahrlehrerinnen. Es regelt die Berufsausübung und Weiterbildung.[^70]
 
-<sup>1ter</sup> Die für die Anstellung der Fahrlehrer und Fahrlehrerinnen zuständigen Stellen der Gruppe Verteidigung melden dem SVSAA die zur Erfüllung seiner Kontrollaufgaben erforderlichen Daten über die Fahrlehrer und Fahrlehrerinnen, namentlich Name, Vorname, Adresse, AHV-Versichertennummer, Beschäftigungsgrad und Arbeitsort.[^70]
+<sup>1ter</sup> Die für die Anstellung der Fahrlehrer und Fahrlehrerinnen zuständigen Stellen der Gruppe Verteidigung melden dem SVSAA die zur Erfüllung seiner Kontrollaufgaben erforderlichen Daten über die Fahrlehrer und Fahrlehrerinnen, namentlich Name, Vorname, Adresse, AHV-Nummer[^71], Beschäftigungsgrad und Arbeitsort.[^72]
 
 <sup>2</sup> Die für die Fahrausbildung eingesetzten Begleiter oder Begleiterinnen müssen die militärische Fahrberechtigung oder den zivilen Führerausweis der entsprechenden Kategorie besitzen und eine entsprechende Ausbildung absolviert haben.
 
 ###### Art. 28 Fahrschule, Fahrausbildung
 
-<sup>1</sup> Als Fahrschule gilt die Fahrt, auf welcher der Fahrzeugführer oder die Fahrzeugführerin, der oder die den entsprechenden zivilen Führerausweis noch nicht besitzt, durch einen Inhaber oder eine Inhaberin der Fahrlehrerbewilligung der entsprechenden Kategorie begleitet und individuell ausgebildet wird. Für dieses Fahren ist am Fahrzeug die blaue Tafel mit weissem L anzubringen.[^71]
+<sup>1</sup> Als Fahrschule gilt die Fahrt, auf welcher der Fahrzeugführer oder die Fahrzeugführerin, der oder die den entsprechenden zivilen Führerausweis noch nicht besitzt, durch einen Inhaber oder eine Inhaberin der Fahrlehrerbewilligung der entsprechenden Kategorie begleitet und individuell ausgebildet wird. Für dieses Fahren ist am Fahrzeug die blaue Tafel mit weissem L anzubringen.[^73]
 
 <sup>2</sup> Als Fahrausbildung gelten die übrigen begleiteten oder unbegleiteten militärisch angeordneten Fahrten zu Ausbildungs- und Übungszwecken. Für diese Fahrten darf die blaue Tafel mit dem weissen L nicht angebracht werden.
 
@@ -335,21 +335,21 @@ Das SVSAA bestimmt im Einvernehmen mit dem ASTRA die einzelnen Kategorien der Au
 
 ###### Art. 31
 
-<sup>1</sup> Das SVSAA legt im Einvernehmen mit dem ASTRA, auf Basis der VZV[^72] über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr, die Anforderungen für die theoretische und praktische Prüfung fest.
+<sup>1</sup> Das SVSAA legt im Einvernehmen mit dem ASTRA, auf Basis der VZV[^74] über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr, die Anforderungen für die theoretische und praktische Prüfung fest.
 
-<sup>2</sup> Die Führerprüfungen sind von militärischen Verkehrsexperten und Verkehrsexpertinnen abzunehmen. Das SVSAA ernennt diese nach Rücksprache mit dem LVb Log.[^73]
+<sup>2</sup> Die Führerprüfungen sind von militärischen Verkehrsexperten und Verkehrsexpertinnen abzunehmen. Das SVSAA ernennt diese nach Rücksprache mit dem LVb Log.[^75]
 
-<sup>3</sup> Zur Abnahme der Führerprüfung für leichte nicht geländegängige Motorwagen während des Militärdienstes sind bei Vorliegen der Führerausweiskategorie B auch die Verantwortlichen für Verkehr und Transport berechtigt.[^74]
+<sup>3</sup> Zur Abnahme der Führerprüfung für leichte nicht geländegängige Motorwagen während des Militärdienstes sind bei Vorliegen der Führerausweiskategorie B auch die Verantwortlichen für Verkehr und Transport berechtigt.[^76]
 
-<sup>4</sup> Zur Abnahme der Führerprüfung für leichte nicht geländegängige Motorwagen während der ausserdienstlichen militärischen Tätigkeit sind bei Vorliegen der Führerausweiskategorie B die durch die SAT bezeichneten sachverständigen Personen berechtigt. Die SAT meldet dem SVSAA die berechtigten Personen.[^75]
+<sup>4</sup> Zur Abnahme der Führerprüfung für leichte nicht geländegängige Motorwagen während der ausserdienstlichen militärischen Tätigkeit sind bei Vorliegen der Führerausweiskategorie B die durch die SAT bezeichneten sachverständigen Personen berechtigt. Die SAT meldet dem SVSAA die berechtigten Personen.[^77]
 
 ## 4. Abschnitt: Erteilung der militärischen Fahrberechtigung und Nachkontrollen
 
-###### Art. 32[^76] Zuständigkeit
+###### Art. 32[^78] Zuständigkeit
 
 <sup>1</sup> Das SVSAA erteilt die militärische Fahrberechtigung und verfügt allfällige militärische Auflagen und Beschränkungen.
 
-<sup>2</sup> Es sorgt für die Übermittlung der Daten nach Artikel 6 Buchstabe a der Verordnung vom 30. November 2018[^77] über das Informationssystem Verkehrszulassung an das Subsystem IVZ-Personen.
+<sup>2</sup> Es sorgt für die Übermittlung der Daten nach Artikel 6 Buchstabe a der Verordnung vom 30. November 2018[^79] über das Informationssystem Verkehrszulassung an das Subsystem IVZ-Personen.
 
 ###### Art. 33 Gültigkeit; Eintragung
 
@@ -365,19 +365,19 @@ Die militärische Fahrberechtigung wird unbefristet erteilt und im zivilen Führ
 
 ###### Art. 35 Vertrauensärztliche Kontrolluntersuchung
 
-<sup>1</sup> Inhaber und Inhaberinnen einer militärischen Fahrberechtigung der Hauptkategorie 930 werden gemäss den zivilen Vorschriften durch die zuständige zivile Behörde zur vertrauensärztlichen Kontrolluntersuchung aufgeboten. Unterstehen sie nicht oder nicht mehr der zivilen Kontrolluntersuchungspflicht, so werden sie durch das SVSAA nach den Bestimmungen von Artikel 27 Absatz 1 VZV<sup>[^78]</sup> bis zur Entlassung aus der Militärdienstpflicht zur Kontrolluntersuchung durch den Truppenarzt oder die Truppenärztin aufgeboten.[^79]
+<sup>1</sup> Inhaber und Inhaberinnen einer militärischen Fahrberechtigung der Hauptkategorie 930 werden gemäss den zivilen Vorschriften durch die zuständige zivile Behörde zur vertrauensärztlichen Kontrolluntersuchung aufgeboten. Unterstehen sie nicht oder nicht mehr der zivilen Kontrolluntersuchungspflicht, so werden sie durch das SVSAA nach den Bestimmungen von Artikel 27 Absatz 1 VZV<sup>[^80]</sup> bis zur Entlassung aus der Militärdienstpflicht zur Kontrolluntersuchung durch den Truppenarzt oder die Truppenärztin aufgeboten.[^81]
 
-<sup>2</sup> Inhaber und Inhaberinnen einer militärischen Fahrberechtigung der Hauptkategorien 950 und 960 werden durch das SVSAA nach den Bestimmungen von Artikel 27 Absatz 1 VZV bis zur Entlassung aus der Militärdienstpflicht zur Kontrolluntersuchung durch den Truppenarzt oder die Truppenärztin aufgeboten.[^80]
+<sup>2</sup> Inhaber und Inhaberinnen einer militärischen Fahrberechtigung der Hauptkategorien 950 und 960 werden durch das SVSAA nach den Bestimmungen von Artikel 27 Absatz 1 VZV bis zur Entlassung aus der Militärdienstpflicht zur Kontrolluntersuchung durch den Truppenarzt oder die Truppenärztin aufgeboten.[^82]
 
-<sup>3</sup> Für nicht militärdienstpflichtige Inhaber und Inhaberinnen einer militärischen Fahrberechtigung, die im Rahmen von beruflichen oder ausserdienstlichen militärischen Tätigkeiten schwere Motorwagen lenken, richtet sich die verkehrsmedizinische Kontrolluntersuchung nach Artikel 27 Absatz 1 VZV.[^81]
+<sup>3</sup> Für nicht militärdienstpflichtige Inhaber und Inhaberinnen einer militärischen Fahrberechtigung, die im Rahmen von beruflichen oder ausserdienstlichen militärischen Tätigkeiten schwere Motorwagen lenken, richtet sich die verkehrsmedizinische Kontrolluntersuchung nach Artikel 27 Absatz 1 VZV.[^83]
 
-<sup>4</sup> Das SVSAA erlässt im Einvernehmen mit dem LVb Log Weisungen über die Kontrolluntersuchung nach Absatz 3, insbesondere über die ärztliche Zuständigkeit.[^82]
+<sup>4</sup> Das SVSAA erlässt im Einvernehmen mit dem LVb Log Weisungen über die Kontrolluntersuchung nach Absatz 3, insbesondere über die ärztliche Zuständigkeit.[^84]
 
 ###### Art. 36 Repetitorium
 
-<sup>1</sup> Zu Beginn der Dienstleistung haben die Fahrzeugführer und Fahrzeugführerinnen aller Kategorien eine funktionsbezogene Repetitionsausbildung zu absolvieren.[^83]
+<sup>1</sup> Zu Beginn der Dienstleistung haben die Fahrzeugführer und Fahrzeugführerinnen aller Kategorien eine funktionsbezogene Repetitionsausbildung zu absolvieren.[^85]
 
-<sup>2</sup> Der LVb Log erlässt die dafür notwendigen Vorgaben und Anforderungen und bestimmt die Gültigkeitsdauer des Repetitoriums.[^84]
+<sup>2</sup> Der LVb Log erlässt die dafür notwendigen Vorgaben und Anforderungen und bestimmt die Gültigkeitsdauer des Repetitoriums.[^86]
 
 <sup>3</sup> Die Truppenkommandanten und Truppenkommandantinnen sind für die Durchführung verantwortlich.
 
@@ -385,7 +385,7 @@ Die militärische Fahrberechtigung wird unbefristet erteilt und im zivilen Führ
 
 ###### Art. 37 Entzug des zivilen Führerausweises
 
-<sup>1</sup> Wem der zivile Führerausweis entzogen ist, darf auch im Militärdienst keine Motorfahrzeuge führen. Lenker und Lenkerinnen müssen dem Truppenkommandanten oder der Truppenkommandantin den Entzug unverzüglich melden, wenn dieser in eine Dienstleistung fällt.[^85]
+<sup>1</sup> Wem der zivile Führerausweis entzogen ist, darf auch im Militärdienst keine Motorfahrzeuge führen. Lenker und Lenkerinnen müssen dem Truppenkommandanten oder der Truppenkommandantin den Entzug unverzüglich melden, wenn dieser in eine Dienstleistung fällt.[^87]
 
 <sup>2</sup> Tritt im Militärdienst ein Grund für den möglichen Entzug des zivilen Führerausweises ein, so verständigt entweder der Truppenkommandant oder die Truppenkommandantin die militärischen Polizeiorgane oder die Organe der Militärjustiz das SVSAA.
 
@@ -399,11 +399,11 @@ Das SVSAA entzieht dem oder der Angehörigen der Armee die militärische Fahrber
 
 - a. ihm oder ihr der zivile Führerausweis wiederholt oder dauernd entzogen wurde;
 - b. er oder sie den Anforderungen als militärischer Fahrzeugführer oder Fahrzeugführerin nicht mehr genügt;
-- c.[^86] er oder sie die militärischen Vorschriften bezüglich Alkohol- oder Betäubungsmittelkonsum missachtet;
+- c.[^88] er oder sie die militärischen Vorschriften bezüglich Alkohol- oder Betäubungsmittelkonsum missachtet;
 - d. er oder sie die Anforderungen und Voraussetzungen zur Erteilung des zivilen Führerausweises oder der militärischen Fahrberechtigung nicht mehr erfüllt;
-- e.[^87] er oder sie den medizinischen Anforderungen nicht mehr genügt.
+- e.[^89] er oder sie den medizinischen Anforderungen nicht mehr genügt.
 
-<sup>2</sup> Die militärische Fahrberechtigung wird für alle Kategorien entzogen. Den Angehörigen der Armee, die nach Anhang 1 Ziffer 4 VMBM[^88] nur für besondere Funktionen militärdiensttauglich erklärt werden, werden die militärischen Fahrberechtigungen bis auf die in Artikel 25 Absatz 4 genannten Kategorien entzogen.[^89]
+<sup>2</sup> Die militärische Fahrberechtigung wird für alle Kategorien entzogen. Den Angehörigen der Armee, die nach Anhang 1 Ziffer 4 VMBM[^90] nur für besondere Funktionen militärdiensttauglich erklärt werden, werden die militärischen Fahrberechtigungen bis auf die in Artikel 25 Absatz 4 genannten Kategorien entzogen.[^91]
 
 <sup>3</sup> Gegen den Entzug der militärischen Fahrberechtigung kann Dienstbeschwerde geführt werden.
 
@@ -411,13 +411,13 @@ Das SVSAA entzieht dem oder der Angehörigen der Armee die militärische Fahrber
 
 ## 1. Abschnitt: Ausnahmen von den zivilen technischen Anforderungen <br>an Strassenfahrzeuge
 
-###### Art. 39[^90] Grundsatz
+###### Art. 39[^92] Grundsatz
 
-Das SVSAA kann in begründeten Einzelfällen für Militärfahrzeuge Ausnahmen von der VTS[^91] sowie von den Vorschriften über Masse und Gewichte der Fahrzeuge und deren Ladung anordnen.
+Das SVSAA kann in begründeten Einzelfällen für Militärfahrzeuge Ausnahmen von der VTS[^93] sowie von den Vorschriften über Masse und Gewichte der Fahrzeuge und deren Ladung anordnen.
 
 ###### Art. 40 Raupenfahrzeuge
 
-<sup>1</sup> Raupenfahrzeuge benötigen kein Datenaufzeichnungsgerät und keinen Fahrtschreiber.[^92]
+<sup>1</sup> Raupenfahrzeuge benötigen kein Datenaufzeichnungsgerät und keinen Fahrtschreiber.[^94]
 
 <sup>2</sup> Die periodische Prüfungspflicht der Raupenfahrzeuge entfällt; an ihre Stelle treten die regelmässigen technischen Kontrollen im Rahmen der Instandhaltung.
 
@@ -425,13 +425,13 @@ Das SVSAA kann in begründeten Einzelfällen für Militärfahrzeuge Ausnahmen vo
 
 <sup>1</sup> Die Vorschriften über die technischen Anforderungen an Strassenfahrzeuge sowie über Bau, Ausrüstung, Masse und Gewichte der Fahrzeuge (Motorleistung, Rauch-, Abgas- oder Geräuschwerte etc.), die zum Zeitpunkt der Erstellung der Typengenehmigung des Fahrzeuges gelten, finden auch auf später erstmals in Verkehr gesetzte Militärfahrzeuge desselben Typs Anwendung.
 
-<sup>1bis</sup> Bei schweren Motorwagen, insbesondere bei Lastwagen, können zusätzliche Sitzeinrichtungen im Laderaum bewilligt werden.[^93]
+<sup>1bis</sup> Bei schweren Motorwagen, insbesondere bei Lastwagen, können zusätzliche Sitzeinrichtungen im Laderaum bewilligt werden.[^95]
 
-<sup>2</sup> Die Vorschriften des ADR[^94] sowie der SDR[^95], die den Bau und die Ausrüstung von Fahrzeugen betreffen, gelten nicht für Militärfahrzeuge für den Stückgutverkehr, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden und deren Verwendungszweck in den Geltungsbereich der Anhänge 1 und 2 dieser Verordnung fällt. Sie sind jedoch anwendbar für Fahrzeuge mit festverbundenen Tanks (Tankfahrzeuge), Aufsetztanks, Tankcontainern, Tankwechselaufbauten (Tankwechselbehältern) oder ortsbeweglichen Tanks sowie für Batterie-Fahrzeuge und Fahrzeuge mit Gascontainern mit mehreren Elementen (MEGC). Ausnahmen sind im Anhang 1 aufgeführt.[^96]
+<sup>2</sup> Die Vorschriften des ADR[^96] sowie der SDR[^97], die den Bau und die Ausrüstung von Fahrzeugen betreffen, gelten nicht für Militärfahrzeuge für den Stückgutverkehr, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden und deren Verwendungszweck in den Geltungsbereich der Anhänge 1 und 2 dieser Verordnung fällt. Sie sind jedoch anwendbar für Fahrzeuge mit festverbundenen Tanks (Tankfahrzeuge), Aufsetztanks, Tankcontainern, Tankwechselaufbauten (Tankwechselbehältern) oder ortsbeweglichen Tanks sowie für Batterie-Fahrzeuge und Fahrzeuge mit Gascontainern mit mehreren Elementen (MEGC). Ausnahmen sind im Anhang 1 aufgeführt.[^98]
 
-<sup>3</sup> Gepanzerte Rad- und Raupenfahrzeuge, die über eine Bordfeuerlöschanlage oder über einen Feuerlöscher von mindestens 2 Kilogramm verfügen, sind von der Pflicht zur Ausrüstung mit Feuerlöscher nach Artikel 114 Absatz 2 VTS[^97] befreit.[^98]
+<sup>3</sup> Gepanzerte Rad- und Raupenfahrzeuge, die über eine Bordfeuerlöschanlage oder über einen Feuerlöscher von mindestens 2 Kilogramm verfügen, sind von der Pflicht zur Ausrüstung mit Feuerlöscher nach Artikel 114 Absatz 2 VTS[^99] befreit.[^100]
 
-<sup>3bis</sup> Gepanzerte Radfahrzeuge sind für die Rauch-, Abgas- und Verdampfungsmessung den Raupenfahrzeugen gleichgestellt. Andere Militärfahrzeuge müssen die Vorschriften über Rauch-, Abgas- und Verdampfungsmessung so weit erfüllen, als ihr Einsatz dies zulässt.[^99]
+<sup>3bis</sup> Gepanzerte Radfahrzeuge sind für die Rauch-, Abgas- und Verdampfungsmessung den Raupenfahrzeugen gleichgestellt. Andere Militärfahrzeuge müssen die Vorschriften über Rauch-, Abgas- und Verdampfungsmessung so weit erfüllen, als ihr Einsatz dies zulässt.[^101]
 
 <sup>4</sup> Die periodischen Prüfungsintervalle von Militärfahrzeugen werden durch das SVSAA festgelegt.
 
@@ -445,9 +445,9 @@ Das SVSAA ist für die Typengenehmigung zuständig, sofern das Fahrzeug nicht ei
 
 <sup>1</sup> Militärfahrzeuge verkehren in der Regel mit Militärkontrollschildern. Sie sind bei Benützung durch die Truppe mit den Kennzeichen des Verbandes zu beschriften.
 
-<sup>2</sup> Die Abgabe von Militärfahrzeugen an Dritte richtet sich nach Artikel 8 VFBF[^100].[^101]
+<sup>2</sup> Die Abgabe von Militärfahrzeugen an Dritte richtet sich nach Artikel 8 VFBF[^102].[^103]
 
-###### Art. 43a[^102] Formale Anforderungen an Militärkontrollschilder
+###### Art. 43a[^104] Formale Anforderungen an Militärkontrollschilder
 
 <sup>1</sup> Die Militärkontrollschilder müssen ein rechteckiges Format aufweisen.
 
@@ -479,7 +479,7 @@ Eingemietete Fahrzeuge verkehren mit kantonalen Kontrollschildern. Der zivile Ha
 
 ## 3. Abschnitt: Verwendung der Fahrzeuge
 
-###### Art. 46a[^103] Verwendung der Militärfahrzeuge
+###### Art. 46a[^105] Verwendung der Militärfahrzeuge
 
 Fahrzeugführer und Fahrzeugführerinnen dürfen Militärfahrzeuge nur führen, wenn sie ausdrücklich oder nach den Umständen zur Fahrt berechtigt sind.
 
@@ -493,19 +493,19 @@ In Militärfahrzeugen dürfen keine Zivilpersonen mitgeführt werden. Ausgenomme
 
 - a. bei einer militärischen Übung, einer dienstlichen Verrichtung der Truppe oder bei ausserdienstlichen militärischen Veranstaltungen mitwirken;
 - b. als Besucher oder Besucherin bei militärischen Übungen, Besuchstagen, Fahnen- oder Standartenübergaben, Beförderungsfeiern oder ausserdienstlichen militärischen Veranstaltungen transportiert werden müssen;
-- c.[^104] an organisierten militärischen Führung teilnehmen oder im Rahmen von bewilligten Truppeneinsätzen nach der Verordnung vom 21. August 2013[^105] über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln transportiert werden müssen;
+- c.[^106] an organisierten militärischen Führung teilnehmen oder im Rahmen von bewilligten Truppeneinsätzen nach der Verordnung vom 21. August 2013[^107] über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln transportiert werden müssen;
 - d. aus anderen dienstlichen oder militärischen Gründen mitfahren müssen;
-- e. in Notfällen oder zur Hilfeleistung mitgeführt werden.[^106]
+- e. in Notfällen oder zur Hilfeleistung mitgeführt werden.[^108]
 
-<sup>3</sup> ...[^107]
+<sup>3</sup> …[^109]
 
-###### Art. 48[^108] Private Verwendung ziviler Fahrzeuge
+###### Art. 48[^110] Private Verwendung ziviler Fahrzeuge
 
 Die private Verwendung ziviler Fahrzeuge im Militärdienst ist nur zum Einrücken, im Urlaub und nach der Entlassung gestattet. Der Kommandant oder die Kommandantin kann in begründeten Fällen Ausnahmen bewilligen.
 
 ###### Art. 49 Dienstliche Verwendung ziviler Fahrzeuge
 
-<sup>1</sup> In besonderen Fällen kann die vorübergehende dienstliche Verwendung ziviler Fahrzeuge bewilligt werden. Für diese gelten im Übrigen die Artikel 105–109 VVA[^109].[^110]
+<sup>1</sup> In besonderen Fällen kann die vorübergehende dienstliche Verwendung ziviler Fahrzeuge bewilligt werden. Für diese gelten im Übrigen die Artikel 105–109 VVA[^111].[^112]
 
 <sup>2</sup> Die Verwendungsbeschränkungen für zivile Arbeitsfahrzeuge und zivile landwirtschaftliche Fahrzeuge gelten nicht, wenn die Fahrzeuge von der Truppe eingesetzt werden.
 
@@ -513,19 +513,19 @@ Die private Verwendung ziviler Fahrzeuge im Militärdienst ist nur zum Einrücke
 
 <sup>1</sup> Auf der Ladebrücke von Militärfahrzeugen dürfen Personen nur mitgeführt werden, wenn sie durch genügend hohe Seitenwände geschützt sind. Stehen und hinauslehnen sowie sitzen auf Seiten- und Rückwänden sind verboten. Es ist für genügend Lüftung zu sorgen.
 
-<sup>2</sup> Der Personentransport auf Ladebrücken von Militärfahrzeugen mit Hebebühnen oder Wechselabrollaufbauten ist verboten.[^111]
+<sup>2</sup> Der Personentransport auf Ladebrücken von Militärfahrzeugen mit Hebebühnen oder Wechselabrollaufbauten ist verboten.[^113]
 
 <sup>3</sup> Mitfahrende dürfen nicht durch mitgeführte Gegenstände oder Stoffe gefährdet werden.
 
-<sup>4</sup> ...[^112]
+<sup>4</sup> …[^114]
 
 <sup>5</sup> Das Mitführen von Personen auf dem Oberbau gepanzerter Rad- und Raupenfahrzeuge ist verboten. Auf den übrigen Ausnahme- und Arbeitsfahrzeugen dürfen sich Mitfahrende nötigenfalls während der Fahrt ausserhalb der Führerkabine aufhalten. Sie müssen sich genügend festhalten können.
 
-<sup>6</sup> ...[^113]
+<sup>6</sup> …[^115]
 
 <sup>7</sup> Angehörige der Armee dürfen zum Abrollen und Einziehen von Feuerwehrschläuchen auf dem Fahrzeug auch stehend mitfahren, sofern sie sich festhalten können und nicht schneller als 30 km/h gefahren wird.
 
-<sup>8</sup> Auf Fahrzeugen, die mit aufgesetzter Schutzmaske, geschlossenen Luken, Nachtsichtgeräten oder Restlichtverstärkern geführt werden, dürfen Angehörige der Armee nur mitfahren, wenn die Sicherheitsmassnahmen nach Artikel 69 ergriffen worden sind.[^114]
+<sup>8</sup> Auf Fahrzeugen, die mit aufgesetzter Schutzmaske, geschlossenen Luken, Nachtsichtgeräten oder Restlichtverstärkern geführt werden, dürfen Angehörige der Armee nur mitfahren, wenn die Sicherheitsmassnahmen nach Artikel 69 ergriffen worden sind.[^116]
 
 ###### Art. 51 Bau von Truppenleitungen
 
@@ -552,7 +552,7 @@ Wird beim Leitungsbau nicht schneller als mit 30 km/h gefahren, gilt folgendes:
 
 <sup>2</sup> Motorschlitten dürfen zwei Skifahrer oder Skifahrerinnen zum Anlegen einer Langlaufspur mitziehen.
 
-<sup>3</sup> Die Skifahrer oder Skifahrerinnen müssen sich am Zugseil so festhalten, dass sie sich sofort loslösen können. Der Lenker oder die Lenkerin informiert die Skifahrer oder Skifahrerinnen vor der Fahrt, wie sie sich zu verhalten haben.[^115]
+<sup>3</sup> Die Skifahrer oder Skifahrerinnen müssen sich am Zugseil so festhalten, dass sie sich sofort loslösen können. Der Lenker oder die Lenkerin informiert die Skifahrer oder Skifahrerinnen vor der Fahrt, wie sie sich zu verhalten haben.[^117]
 
 ## 4. Abschnitt: Ausnahmefahrzeuge und Ausnahmetransporte
 
@@ -560,15 +560,15 @@ Wird beim Leitungsbau nicht schneller als mit 30 km/h gefahren, gilt folgendes:
 
 <sup>1</sup>
 
-Fahrten mit gepanzerten Radfahrzeugen und militärischen Ausnahmefahrzeugen sowie Ausnahmetransporte ausserhalb von Kasernenarealen, Übungsplätzen und dergleichen sind ohne Bewilligung gestattet, wenn folgende Masse und Gewichte nicht überschritten werden:[^116]
+Fahrten mit gepanzerten Radfahrzeugen und militärischen Ausnahmefahrzeugen sowie Ausnahmetransporte ausserhalb von Kasernenarealen, Übungsplätzen und dergleichen sind ohne Bewilligung gestattet, wenn folgende Masse und Gewichte nicht überschritten werden:[^118]
 
 - a. eine Länge von 30 m;
 - b. ein Ladungsüberhang von 3 m nach vorn, gemessen von der Mitte der Lenkvorrichtung, oder 5 m nach hinten, gemessen ab Mitte der Hinterachse oder ab dem Drehpunkt der Hinterachsen;
 - c. eine Breite von 3 m;
-- d. ...[^117]
+- d. …[^119]
 - e. eine Höhe von 4 m;
-- f.[^118] ein Betriebsgewicht von 44 t;
-- g.[^119] eine Achsbelastung von 12 t bei Einzelachsen, von 20 t bei Doppelachsen und von 30 t bei Dreifachachsen.
+- f.[^120] ein Betriebsgewicht von 44 t;
+- g.[^121] eine Achsbelastung von 12 t bei Einzelachsen, von 20 t bei Doppelachsen und von 30 t bei Dreifachachsen.
 
 <sup>2</sup> Werden die Masse und Gewichte nach Absatz 1 überschritten, ist eine Bewilligung des SVSAA erforderlich. Dieses hört die zuständigen zivilen Behörden an und verfügt die notwendigen Auflagen und Sicherheitsmassnahmen. Dauerbewilligungen sind auf 36 Monate zu beschränken.
 
@@ -583,37 +583,37 @@ Der Transport von Waren und Lasten auf Arbeitsfahrzeugen durch die Truppe ist ge
 
 ###### Art. 56 Fahrten mit Raupenfahrzeugen
 
-<sup>1</sup> Für Fahrten mit Raupenfahrzeugen der Hauptkategorie 950 ausserhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee und Übungsplätzen ist grundsätzlich eine Bewilligung der Militärpolizei erforderlich. Diese hört die zuständigen zivilen Behörden an und verfügt die notwendigen Auflagen und Sicherheitsmassnahmen.[^120]
+<sup>1</sup> Für Fahrten mit Raupenfahrzeugen der Hauptkategorie 950 ausserhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee und Übungsplätzen ist grundsätzlich eine Bewilligung der Militärpolizei erforderlich. Diese hört die zuständigen zivilen Behörden an und verfügt die notwendigen Auflagen und Sicherheitsmassnahmen.[^122]
 
 <sup>2</sup>
 
 Ohne Bewilligung dürfen ausser auf Autostrassen und Autobahnen verkehren:
 
-- a.[^121] Bergepanzer zur Hilfeleistung;
+- a.[^123] Bergepanzer zur Hilfeleistung;
 - b. Schützenpanzer der Baureihe M 113;
 - c. Raupentransportwagen M 548;
 - d. Raupenfahrzeuge auf den in den Panzerkarten bezeichneten Strassen der Klasse P1.
 
-###### Art. 57 Sicherheitsmassnahmen bei Fahrten mit gepanzerten Rad- und Raupenfahrzeugen[^122]
+###### Art. 57 Sicherheitsmassnahmen bei Fahrten mit gepanzerten Rad- und Raupenfahrzeugen[^124]
 
 <sup>1</sup> Bei allen Fahrten mit Raupenfahrzeugen ausserhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee und Übungsplätzen ist die Marschstrasse unmittelbar vor der Fahrt zu erkunden.
 
-<sup>2</sup> Der Abstand zwischen den gepanzerten Rad- und Raupenfahrzeugen muss während der Fahrt mindestens 50 Meter betragen, ausser bei Fahrten innerhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee, Schiessplätzen sowie Übungsplätzen und -dörfern.[^123]
+<sup>2</sup> Der Abstand zwischen den gepanzerten Rad- und Raupenfahrzeugen muss während der Fahrt mindestens 50 Meter betragen, ausser bei Fahrten innerhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee, Schiessplätzen sowie Übungsplätzen und -dörfern.[^125]
 
-<sup>2bis</sup> Überbreite gepanzerte Rad- und Raupenfahrzeuge sind bei Fahrten ausserhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee, Schiessplätzen sowie Übungsplätzen und -dörfern mit den hierfür vorgesehenen Mitteln zu kennzeichnen.[^124]
+<sup>2bis</sup> Überbreite gepanzerte Rad- und Raupenfahrzeuge sind bei Fahrten ausserhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee, Schiessplätzen sowie Übungsplätzen und -dörfern mit den hierfür vorgesehenen Mitteln zu kennzeichnen.[^126]
 
 <sup>3</sup> Die Besatzung der Raupenfahrzeuge darf dem nachfolgenden Verkehr die Erlaubnis zum Überholen erst erteilen, wenn das Überholen nach den allgemeinen Regeln zulässig ist. Das Zeichen zum Überholen darf ausnahmsweise auch an Stellen erteilt werden, wo Signale oder Markierungen das Überholen untersagen, sofern jede Gefährdung ausgeschlossen ist.
 
 <sup>4</sup> Dem nachfolgenden Verkehr ist das Überholen zu erleichtern, nötigenfalls durch Anhalten.
 
-<sup>5</sup> Bei Fahrten ausserhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee, Schiessplätzen sowie Übungsplätzen und -dörfern ist an der Spitze der Kolonne oder des einzelnen Raupenfahrzeugs ein Begleitfahrzeug mit eingeschaltetem gelbem Gefahrenlicht einzusetzen. Auf Autostrassen und Autobahnen fährt das Begleitfahrzeug hinter der Kolonne oder dem Einzelfahrzeug.[^125]
+<sup>5</sup> Bei Fahrten ausserhalb von Kasernenarealen, Arealen der Logistikbetriebe der Armee, Schiessplätzen sowie Übungsplätzen und -dörfern ist an der Spitze der Kolonne oder des einzelnen Raupenfahrzeugs ein Begleitfahrzeug mit eingeschaltetem gelbem Gefahrenlicht einzusetzen. Auf Autostrassen und Autobahnen fährt das Begleitfahrzeug hinter der Kolonne oder dem Einzelfahrzeug.[^127]
 
 <sup>6</sup>
 
 Ohne Begleitfahrzeuge dürfen ausser auf Autostrassen und Autobahnen verkehren:
 
 - a. Schützenpanzer der Baureihe M 113;
-- b. Raupentransportwagen M 548.[^126]
+- b. Raupentransportwagen M 548.[^128]
 
 # 5. Kapitel: Gefahrguttransporte
 
@@ -623,29 +623,29 @@ Ohne Begleitfahrzeuge dürfen ausser auf Autostrassen und Autobahnen verkehren:
 
 <sup>2</sup> Das VBS kann die Anhänge 1 und 2 dieser Verordnung mit Zustimmung des UVEK ändern.
 
-###### Art. 59[^127] Ausbildung[^128]
+###### Art. 59[^129] Ausbildung[^130]
 
 <sup>1</sup> Wer Gefahrgut transportiert, muss eine entsprechende Ausbildung absolviert haben.
 
-<sup>2</sup> Das SVSAA definiert die Ausbildungs- und Prüfungsvorgaben in Anlehnung an die Vorschriften des ADR[^129].
+<sup>2</sup> Das SVSAA definiert die Ausbildungs- und Prüfungsvorgaben in Anlehnung an die Vorschriften des ADR[^131].
 
-<sup>3</sup> Es kann diese Aufgabe Dritten übertragen.[^130]
+<sup>3</sup> Es kann diese Aufgabe Dritten übertragen.[^132]
 
 # 6. Kapitel: Regeln für den Fahrverkehr
 
 ## 1. Abschnitt: Fahrfähigkeit
 
-###### Art. 60 Fahrfähigkeit des Fahrzeugführers oder der Fahrzeugführerin[^131]
+###### Art. 60 Fahrfähigkeit des Fahrzeugführers oder der Fahrzeugführerin[^133]
 
-<sup>1</sup> Wer ein Fahrzeug im Militärdienst, für die ausserdienstlichen militärischen Tätigkeiten oder als ziviles Personal der Gruppe Verteidigung während eines militärischen Einsatzes nach Artikel 65*c* MG führt, ist dafür verantwortlich, dass er oder sie fahrfähig ist. Er oder sie muss der vorgesetzten Person die Umstände melden, die ihm oder ihr das Fahren erschweren oder verunmöglichen. Die Fahrunfähigkeit gilt in jedem Fall als erwiesen, wenn er oder sie gegen die Vorgaben in den Artikeln 60–63 verstösst.[^132]
+<sup>1</sup> Wer ein Fahrzeug im Militärdienst, für die ausserdienstlichen militärischen Tätigkeiten oder als ziviles Personal der Gruppe Verteidigung während eines militärischen Einsatzes nach Artikel 65*c* MG führt, ist dafür verantwortlich, dass er oder sie fahrfähig ist. Er oder sie muss der vorgesetzten Person die Umstände melden, die ihm oder ihr das Fahren erschweren oder verunmöglichen. Die Fahrunfähigkeit gilt in jedem Fall als erwiesen, wenn er oder sie gegen die Vorgaben in den Artikeln 60–63 verstösst.[^134]
 
 <sup>2</sup> Grundsätzlich überwachen die Vorgesetzten die Fahrfähigkeit der Fahrzeugführer und Fahrzeugführerinnen.
 
-<sup>3</sup> Militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruflichen Tätigkeit Militärfahrzeuge führen, unterstehen bezüglich Fahrfähigkeit der zivilen Strassenverkehrsgesetzgebung. Die Artikel 61–63 sind nicht anwendbar.[^133]
+<sup>3</sup> Militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruflichen Tätigkeit Militärfahrzeuge führen, unterstehen bezüglich Fahrfähigkeit der zivilen Strassenverkehrsgesetzgebung. Die Artikel 61–63 sind nicht anwendbar.[^135]
 
-###### Art. 61[^134] Ruhe- und Lenkzeit
+###### Art. 61[^136] Ruhe- und Lenkzeit
 
-<sup>1</sup> Wer ein Motorfahrzeug im Militärdienst führt, muss zu jedem Zeitpunkt dieser Tätigkeit innerhalb der vorangegangenen 24 Stunden eine zusammenhängende Ruhezeit von sechs Stunden eingehalten haben.[^135]
+<sup>1</sup> Wer ein Motorfahrzeug im Militärdienst führt, muss zu jedem Zeitpunkt dieser Tätigkeit innerhalb der vorangegangenen 24 Stunden eine zusammenhängende Ruhezeit von sechs Stunden eingehalten haben.[^137]
 
 <sup>2</sup> Bei Übungen kann die Ruhezeit aufgeteilt werden. In diesem Fall muss sie mindestens 8 Stunden dauern. Möglich ist eine Aufteilung in Blöcke von einmal 4 und zweimal 2 Stunden, einmal 5 und einmal 3 Stunden oder zweimal 4 Stunden.
 
@@ -653,34 +653,34 @@ Ohne Begleitfahrzeuge dürfen ausser auf Autostrassen und Autobahnen verkehren:
 
 Als Ruhezeit gilt:
 
-- a.[^136] die Zeit, in welcher der Lenker oder die Lenkerin frei von dienstlichen Verrichtungen ist und Gelegenheit zum Schlafen hat;
+- a.[^138] die Zeit, in welcher der Lenker oder die Lenkerin frei von dienstlichen Verrichtungen ist und Gelegenheit zum Schlafen hat;
 - b. der allgemeine Urlaub (ohne Hin- und Rückweg).
 
 <sup>4</sup> Die befohlenen Essenszeiten gelten nicht als Ruhezeit.
 
 <sup>5</sup> Die reine Lenkzeit darf innerhalb von 24 Stunden 10 Stunden nicht überschreiten.
 
-###### Art. 62[^137] Einsatzzeitkontrolle
+###### Art. 62[^139] Einsatzzeitkontrolle
 
 Wer ein Motorfahrzeug im Militärdienst führt, muss eine Einsatzzeitkontrolle über die der Fahrt vorangegangenen 24 Stunden führen und diese stets auf sich tragen.
 
-###### Art. 63[^138] Alkohol- und Betäubungsmittelkonsum
+###### Art. 63[^140] Alkohol- und Betäubungsmittelkonsum
 
-<sup>1</sup> Wer weiss oder nach den Umständen wissen kann, dass er oder sie im Militärdienst oder für die ausserdienstlichen militärischen Tätigkeiten ein Motorfahrzeug führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.[^139]
+<sup>1</sup> Wer weiss oder nach den Umständen wissen kann, dass er oder sie im Militärdienst oder für die ausserdienstlichen militärischen Tätigkeiten ein Motorfahrzeug führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.[^141]
 
-<sup>2</sup> Er oder sie darf kein Motorfahrzeug führen, wenn er oder sie eine Atemalkoholkonzentration von 0,05 mg/l oder mehr oder eine Blutalkoholkonzentration von 0,10 Promille oder mehr aufweist oder eine Alkoholmenge im Körper hat, die zu einer solchen Blutalkoholkonzentration führt.[^140]
+<sup>2</sup> Er oder sie darf kein Motorfahrzeug führen, wenn er oder sie eine Atemalkoholkonzentration von 0,05 mg/l oder mehr oder eine Blutalkoholkonzentration von 0,10 Promille oder mehr aufweist oder eine Alkoholmenge im Körper hat, die zu einer solchen Blutalkoholkonzentration führt.[^142]
 
 <sup>3</sup> Die Fahrunfähigkeit gilt in jedem Fall als erwiesen, wenn Betäubungsmittel konsumiert wurden.
 
 <sup>4</sup> Bei Konsum von Medikamenten und anderen Stoffen, welche die Fahrfähigkeit beeinträchtigen können, muss der Fahrzeugführer oder die Fahrzeugführerin dies dem Truppenarzt oder der Truppenärztin unverzüglich melden und den Vorgesetzten oder die Vorgesetzte über eine Einschränkung der Fahrfähigkeit informieren. In diesem Fall darf er oder sie als Fahrer oder Fahrerin nicht eingesetzt werden.
 
-###### Art. 63a[^141] Verfahren
+###### Art. 63a[^143] Verfahren
 
 <sup>1</sup> Für die Feststellung der Missachtung des Alkoholverbotes gelten für die zuständigen militärischen Behörden die Vorgaben der zivilen Strassenverkehrsgesetzgebung.
 
-<sup>2</sup> Wird die Atemalkoholprobe mit einem Testgerät nach Artikel 11 der Strassenverkehrskontrollverordnung vom 28. März 2007[^142] durchgeführt, gilt die Missachtung des Alkoholverbotes als festgestellt, wenn der tiefere Wert der beiden Atemalkoholmessungen einer Atemalkoholkonzentration von 0,05 oder mehr, aber weniger als 0,40 mg/l entspricht und der Fahrzeugführer oder die Fahrzeugführerin diesen Wert unterschriftlich anerkennt.
+<sup>2</sup> Wird die Atemalkoholprobe mit einem Testgerät nach Artikel 11 der Strassenverkehrskontrollverordnung vom 28. März 2007[^144] durchgeführt, gilt die Missachtung des Alkoholverbotes als festgestellt, wenn der tiefere Wert der beiden Atemalkoholmessungen einer Atemalkoholkonzentration von 0,05 oder mehr, aber weniger als 0,40 mg/l entspricht und der Fahrzeugführer oder die Fahrzeugführerin diesen Wert unterschriftlich anerkennt.
 
-###### Art. 63b und 63c[^143]
+###### Art. 63b und 63c[^145]
 
 ## 2. Abschnitt: Verkehrsregeln
 
@@ -690,11 +690,11 @@ Wer ein Motorfahrzeug im Militärdienst führt, muss eine Einsatzzeitkontrolle �
 
 <sup>2</sup> Von den Ausnahmen zu den zivilen Verkehrsregeln darf nur Gebrauch gemacht werden, wenn militärische Bedürfnisse es erfordern und die nötigen Sicherheitsmassnahmen sowie Vorkehrungen im Interesse des übrigen Verkehrs getroffen worden sind. Dies ist jedoch ausgeschlossen auf Autostrassen und Autobahnen.
 
-###### Art. 65[^144] Höchstgeschwindigkeiten
+###### Art. 65[^146] Höchstgeschwindigkeiten
 
 <sup>1</sup> Das SVSAA kann die zulässige Geschwindigkeit für einzelne Fahrzeugtypen und Fahrzeugkombinationen beschränken. Es trägt die Beschränkung im Fahrzeugausweis als Auflage ein.
 
-<sup>2</sup> ...[^145]
+<sup>2</sup> …[^147]
 
 <sup>3</sup> Auf Autostrassen und Autobahnen können Raupenfahrzeuge unter Berücksichtigung der Strassen-, Verkehrs- und Sichtverhältnisse mit der betrieblichen Höchstgeschwindigkeit gefahren werden.
 
@@ -705,7 +705,7 @@ Wer ein Motorfahrzeug im Militärdienst führt, muss eine Einsatzzeitkontrolle �
 Nur mit einer Bewilligung des SVSAA dürfen auf Autostrassen und Autobahnen verkehren:
 
 - a. Verbände von mehr als 30 Motorwagen sowie Teile von Verbänden, die sich innerhalb einer Stunde folgen und zusammen mehr als 30 Motorwagen umfassen;
-- b. gepanzerte Radfahrzeuge, Ausnahmefahrzeuge und Ausnahmetransporte, welche die Masse und Gewichte nach Artikel 54 überschreiten.[^146]
+- b. gepanzerte Radfahrzeuge, Ausnahmefahrzeuge und Ausnahmetransporte, welche die Masse und Gewichte nach Artikel 54 überschreiten.[^148]
 
 <sup>2</sup> Gefechtsübungen, Wegweisung, Vorbeimärsche, Leitungsbau sind auf Autostrassen und Autobahnen verboten.
 
@@ -721,25 +721,25 @@ Nur mit einer Bewilligung des SVSAA dürfen auf Autostrassen und Autobahnen verk
 
 ###### Art. 68 Beleuchtung
 
-<sup>1</sup> Militärmotorfahrzeuge verkehren tagsüber mit Abblend- oder Tagfahrlicht.[^147]
+<sup>1</sup> Militärmotorfahrzeuge verkehren tagsüber mit Abblend- oder Tagfahrlicht.[^149]
 
-<sup>2</sup> Militärfahrzeuge dürfen ohne Licht nur dort fahren, wo kein ziviler Verkehr zugelassen ist und die erforderlichen Sicherheitsvorkehrungen getroffen sind.[^148]
+<sup>2</sup> Militärfahrzeuge dürfen ohne Licht nur dort fahren, wo kein ziviler Verkehr zugelassen ist und die erforderlichen Sicherheitsvorkehrungen getroffen sind.[^150]
 
-###### Art. 69[^149] Fahren mit Schutzmaske, geschlossenen Luken, <br>Fahrernachtsichtgeräten oder Restlichtverstärkerbrillen
+###### Art. 69[^151] Fahren mit Schutzmaske, geschlossenen Luken, <br>Fahrernachtsichtgeräten oder Restlichtverstärkerbrillen
 
 <sup>1</sup> Das Fahren mit aufgesetzter Schutzmaske, geschlossenen Luken, Fahrernachtsichtgeräten oder Restlichtverstärkerbrillen ist nur auf für diesen Zweck ausgeschiedenen und abgesperrten Übungsgeländen zulässig. Die Truppe hat mit geeigneten Mitteln wie Signalisation, Plantons, Beobachtern und Beobachterinnen sicherzustellen, dass keine zivilen Fahrzeuge oder Personen Zutritt haben.
 
 <sup>2</sup> Bei Dunkelheitsind für die in der Übung eingesetzten Truppen zu Fuss entsprechende Sperrzonen auszuscheiden, sofern diese Truppen über keine Restlichtverstärkerbrillen oder andere geeignete Nachtsichtmittel verfügen.
 
-###### Art. 70[^150] Sicherheitsgurten
+###### Art. 70[^152] Sicherheitsgurten
 
 <sup>1</sup> Die Sicherheitsgurten sind, sofern vorhanden, in sämtlichen Motorfahrzeugen zu tragen.
 
-<sup>2</sup> Von dieser Pflicht ausgenommen sind der Kommandant oder die Kommandantin und der Rückwärtsbeobachter oder die Rückwärtsbeobachterin von Fahrzeugen der Fahrberechtigungskategorien 950 und 960.[^151]
+<sup>2</sup> Von dieser Pflicht ausgenommen sind der Kommandant oder die Kommandantin und der Rückwärtsbeobachter oder die Rückwärtsbeobachterin von Fahrzeugen der Fahrberechtigungskategorien 950 und 960.[^153]
 
-<sup>3</sup> Befiehlt der Kommandant oder die Kommandantin die Vorbereitung des Schnellausstiegs, so sind auch die übrigen Insassen und Insassinnen von der Gurtentragpflicht befreit.[^152]
+<sup>3</sup> Befiehlt der Kommandant oder die Kommandantin die Vorbereitung des Schnellausstiegs, so sind auch die übrigen Insassen und Insassinnen von der Gurtentragpflicht befreit.[^154]
 
-###### Art. 70a[^153] Helm und Schutzausrüstung
+###### Art. 70a[^155] Helm und Schutzausrüstung
 
 Angehörige der Armee haben zu tragen:
 
@@ -762,9 +762,9 @@ Reit-, Zug- und Tragtiere, die von der Truppe eingesetzt werden, sind nachts ode
 
 <sup>1</sup> Das gelbe Gefahrenlicht ist bei gefährlichen Situationen wie beispielsweise Arbeiten auf der linken Strassenseite, auf schnell befahrenen Strassen, bei Nacht oder witterungsbedingten Sichterschwernissen etc. einzuschalten; nötigenfalls muss der Verkehr gemäss Artikel 9 geregelt werden.
 
-<sup>2</sup> Jedes Mitglied der Truppe, das auf der Strasse Arbeiten verrichtet, muss mindestens mit einer reflektierenden Warnweste und zwei reflektierenden Beinstulpen ausgerüstet sein.[^154]
+<sup>2</sup> Jedes Mitglied der Truppe, das auf der Strasse Arbeiten verrichtet, muss mindestens mit einer reflektierenden Warnweste und zwei reflektierenden Beinstulpen ausgerüstet sein.[^156]
 
-<sup>3</sup> Verkehrsregelungsorgane der Truppe müssen zusätzlich mit weissen Handschuhen mit Manschetten oder Armstulpen und nachts mit Stablampen ausgerüstet sein.[^155]
+<sup>3</sup> Verkehrsregelungsorgane der Truppe müssen zusätzlich mit weissen Handschuhen mit Manschetten oder Armstulpen und nachts mit Stablampen ausgerüstet sein.[^157]
 
 ###### Art. 74 Verlegen von Telefon- und Wasserleitungen
 
@@ -802,7 +802,7 @@ Die Militärpolizei sorgt allgemein für Sicherheit im militärischen Strassenve
 
 Die Polizeiorgane melden Widerhandlungen gegen Strassenverkehrsvorschriften von militärischen Strassenbenützern dem Kommandanten oder der Kommandantin der Fehlbaren.
 
-###### Art. 78[^156] Feststellung der Fahrunfähigkeit; Blut-, Urinproben und andere Vortests
+###### Art. 78[^158] Feststellung der Fahrunfähigkeit; Blut-, Urinproben und andere Vortests
 
 <sup>1</sup> Ist die Abnahme einer Blut- oder Urinprobe oder ein anderer Vortest erforderlich, so können die Militärpolizei, die Organe der Militärjustiz oder der Truppenkommandant oder die Truppenkommandantin diese Massnahmen anordnen.
 
@@ -814,15 +814,15 @@ Die Polizeiorgane melden Widerhandlungen gegen Strassenverkehrsvorschriften von 
 
 ## 1. Abschnitt: Sicherstellen von Beweismitteln; Beizug von Polizei und Militärjustiz
 
-###### Art. 79 Fahrtschreiber[^157]
+###### Art. 79 Fahrtschreiber[^159]
 
-<sup>1</sup> Bei jedem nach Artikel 83 zu meldenden Verkehrsunfall muss, falls ein Fahrtschreiber vorhanden ist, auf der Unfallstelle vor der Fahrzeugbergung oder <br>-verschiebung der Datenträger oder das Einlageblatt des Fahrtschreibers sichergestellt werden.[^158]
+<sup>1</sup> Bei jedem nach Artikel 83 zu meldenden Verkehrsunfall muss, falls ein Fahrtschreiber vorhanden ist, auf der Unfallstelle vor der Fahrzeugbergung oder <br>-verschiebung der Datenträger oder das Einlageblatt des Fahrtschreibers sichergestellt werden.[^160]
 
-<sup>2</sup> Für die Auswertung sind diese unverzüglich an die Militärpolizei zu senden.[^159]
+<sup>2</sup> Für die Auswertung sind diese unverzüglich an die Militärpolizei zu senden.[^161]
 
 <sup>3</sup> Die Truppe ist verantwortlich, dass vor der Weiterverwendung des Fahrzeuges, spätestens jedoch nach 48 Stunden, ein neuer Datenträger eingebaut wird.
 
-###### Art. 80[^160] Beizug des militärischen Untersuchungsrichters oder der militärischen Untersuchungsrichterin und der Polizei
+###### Art. 80[^162] Beizug des militärischen Untersuchungsrichters oder der militärischen Untersuchungsrichterin und der Polizei
 
 <sup>1</sup>
 
@@ -835,7 +835,7 @@ Der militärische Untersuchungsrichter oder die militärische Untersuchungsricht
 
 <sup>2</sup> Die militärische oder die zivile Polizei ist auch dann zwingend beizuziehen, wenn die Gesamtschadensumme mindestens 5000 Franken beträgt.
 
-## 2. Abschnitt:[^161] Schadenregulierung
+## 2. Abschnitt:[^163] Schadenregulierung
 
 ###### Art. 81
 
@@ -851,33 +851,33 @@ Aufgehoben
 
 ## 3. Abschnitt: Meldewesen und Instandsetzung
 
-###### Art. 83[^162] Unfall- und Schadenmeldungen
+###### Art. 83[^164] Unfall- und Schadenmeldungen
 
 <sup>1</sup> Verkehrsunfälle und Schadenfälle sind stets der vorgesetzten Person zu melden.
 
-<sup>2</sup> Die vorgesetzte Person leitet Meldungen über Verkehrsunfälle und Schadenfälle innert fünf Tagen mittels des Formulars «Unfallmeldung/Schadenanzeige» an das Schadenzentrum VBS weiter.[^163]
+<sup>2</sup> Die vorgesetzte Person leitet Meldungen über Verkehrsunfälle und Schadenfälle innert fünf Tagen mittels des Formulars «Unfallmeldung/Schadenanzeige» an das Schadenzentrum VBS weiter.[^165]
 
-<sup>3</sup> Sind Angehörige der Armee verletzt oder getötet worden, so leitet sie die Meldung umgehend auch an die Militärversicherung weiter.[^164]
+<sup>3</sup> Sind Angehörige der Armee verletzt oder getötet worden, so leitet sie die Meldung umgehend auch an die Militärversicherung weiter.[^166]
 
 <sup>4</sup> Bei der dienstlichen Verwendung von Privatfahrzeugen hat der Fahrzeugführer oder die Fahrzeugführerin zudem die eigene Motorfahrzeugversicherung zu informieren.
 
-###### Art. 84[^165]
+###### Art. 84[^167]
 
 ###### Art. 85 Schwere Unfälle; Benachrichtigung der Angehörigen
 
-<sup>1</sup> Bei schweren Unfällen mit Militärfahrzeugen ist zusätzlich zum Beizug der Personen und Stellen nach Artikel 80 und zu den Meldungen nach Artikel 83 eine erste Meldung sofort telefonisch an die Pikettstelle des VBS zu erstatten und mittels entsprechendem Formular umgehend zu bestätigen.[^166]
+<sup>1</sup> Bei schweren Unfällen mit Militärfahrzeugen ist zusätzlich zum Beizug der Personen und Stellen nach Artikel 80 und zu den Meldungen nach Artikel 83 eine erste Meldung sofort telefonisch an die Pikettstelle des VBS zu erstatten und mittels entsprechendem Formular umgehend zu bestätigen.[^168]
 
 <sup>2</sup> Der zuständige Kommandant oder die zuständige Kommandantin ist für die unverzügliche Benachrichtigung der Angehörigen von verletzten oder getöteten Militärpersonen verantwortlich.
 
-###### Art. 86[^167]
+###### Art. 86[^169]
 
-###### Art. 87[^168] Instandsetzung
+###### Art. 87[^170] Instandsetzung
 
 Die beschädigten Militärfahrzeuge dürfen frühestens nach Ablauf einer Wartefrist von 14 Tagen repariert werden. Vorbehalten bleiben anderslautende Weisungen der Untersuchungsorgane, des SVSAA oder des Schadenzentrums VBS.
 
 # 9. Kapitel: Schlussbestimmungen
 
-###### Art. 88[^169] Vollzug
+###### Art. 88[^171] Vollzug
 
 <sup>1</sup> Die LBA erlässt die zum Vollzug dieser Verordnung notwendigen Weisungen.
 
@@ -885,19 +885,19 @@ Die beschädigten Militärfahrzeuge dürfen frühestens nach Ablauf einer Wartef
 
 ###### Art. 89 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. August 1994[^170] über den militärischen Strassenverkehr (VMSV) wird aufgehoben.
+Die Verordnung vom 17. August 1994[^172] über den militärischen Strassenverkehr (VMSV) wird aufgehoben.
 
 ###### Art. 90 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^171]
+…[^173]
 
 ###### Art. 91 Übergangsbestimmungen
 
 <sup>1</sup> Der militärische eosinrote Führerausweis behält seine Gültigkeit.
 
-<sup>2–4</sup> ...[^172]
+<sup>2–4</sup> …[^174]
 
 <sup>5</sup> Vor dem 1. Januar 1995 im Verkehr gesetzte Militäranhänger werden nicht mit einem Unterlegkeil ausgerüstet.
 
@@ -905,27 +905,27 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 <sup>7</sup> Für bereits im Verkehr stehende Militäranhänger muss der Fahrzeugausweis nicht mitgeführt werden, sofern die zulässigen Zugfahrzeuge und die erlaubte Höchstgeschwindigkeit auf einer Tafel am Anhänger vermerkt sind. Der Ausweis wird bei der Abgabestelle des Anhängers hinterlegt.
 
-###### Art. 91a[^173] Übergangsbestimmungen zur Änderung vom 12. November 2008
+###### Art. 91a[^175] Übergangsbestimmungen zur Änderung vom 12. November 2008
 
 <sup>1</sup> Alle gepanzerten Radfahrzeuge der Armee, welche ab dem 1. Januar 2004 erstmals in Verkehr gesetzt wurden, sind bis am 31. Dezember 2010 mit einem Datenaufzeichnungsgerät oder Fahrtschreiber auszurüsten.
 
-<sup>2</sup> Militärfahrzeuge, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden, benötigen für Gefahrguttransporte im Stückgutverkehr keine Zulassungsbescheinigung gemäss ADR[^174].
+<sup>2</sup> Militärfahrzeuge, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden, benötigen für Gefahrguttransporte im Stückgutverkehr keine Zulassungsbescheinigung gemäss ADR[^176].
 
-<sup>3</sup> ...[^175]
+<sup>3</sup> …[^177]
 
 <sup>4</sup> Personenwagen 8 Plätze PUCH/MBG sowie Militärfahrzeuge der Klasse N2, die vor dem 1. März 2006 in Verkehr gesetzt wurden und mit quer zur Fahrtrichtung angeordneten Sitzbänken ausgerüstet sind, müssen nicht mit Beckengurten nachgerüstet werden.
 
-###### Art. 91b[^176] Übergangsbestimmung zur Änderung vom 27. Mai 2015
+###### Art. 91b[^178] Übergangsbestimmung zur Änderung vom 27. Mai 2015
 
-Sofern nicht anders im Fahrzeugausweis spezifiziert, können Militärfahrzeuge mit Kompressionszündung über 3,5 Tonnen Gesamtgewicht, Wechselaufbauanhänger 9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger der Typen 85 und 87 allesamt mit Plane bis 31. Dezember 2022 als EX/II-Beförderungseinheiten gemäss ADR[^177] verwendet werden.
+Sofern nicht anders im Fahrzeugausweis spezifiziert, können Militärfahrzeuge mit Kompressionszündung über 3,5 Tonnen Gesamtgewicht, Wechselaufbauanhänger 9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger der Typen 85 und 87 allesamt mit Plane bis 31. Dezember 2022 als EX/II-Beförderungseinheiten gemäss ADR[^179] verwendet werden.
 
-###### Art. 91c[^178] Übergangsbestimmung zur Änderung vom 16. November 2016
+###### Art. 91c[^180] Übergangsbestimmung zur Änderung vom 16. November 2016
 
 <sup>1</sup> Fahrberechtigungen, für welche gelbe Fahrausweise ausgestellt wurden, können bis spätestens 31. Dezember 2017 in militärische Fahrberechtigungen nach neuem Recht umgetauscht werden.
 
 <sup>2</sup> Danach verlieren sie ihre Gültigkeit.
 
-###### Art. 91d[^179] Übergangsbestimmung zur Änderung vom 13. Februar 2019
+###### Art. 91d[^181] Übergangsbestimmung zur Änderung vom 13. Februar 2019
 
 Militärkontrollschilder, die nicht den Anforderungen nach Artikel 43*a* entsprechen, können noch bis zum 30. Juni 2019 verwendet werden.
 
@@ -943,10 +943,10 @@ Anhang 1
 
 ### 1100 Geltungsbereich und Anwendbarkeit
 
-- 1101 Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 29. November 2002[^180] über die Beförderung gefährlicher Güter auf der Strasse (SDR).
+- 1101 Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 29. November 2002[^182] über die Beförderung gefährlicher Güter auf der Strasse (SDR).
 - 1102
   Die Anhänge 1 und 2 der vorliegenden Verordnung gelten für:
-  - a. die Truppe im Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR[^181] als Absenderin, Beförderin, Empfängerin, Verladerin, Verpackerin oder Entladerin von gefährlichen Gütern beteiligt ist;
+  - a. die Truppe im Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR[^183] als Absenderin, Beförderin, Empfängerin, Verladerin, Verpackerin oder Entladerin von gefährlichen Gütern beteiligt ist;
   - b. militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruflichen Tätigkeit gefährliche Güter mit Militärfahrzeugen befördern;
   - c. ziviles Personal der Gruppe Verteidigung, das in Erfüllung seiner Aufgaben gefährliche Güter mit Bundesfahrzeugen befördert.
 - 1103
@@ -955,7 +955,7 @@ Anhang 1
   - b. für Beförderungen durch zivile Leistungserbringer;
   - c. im Rahmen ausserdienstlicher Tätigkeiten;
   - d. wenn gefährliche Güter befördert werden, die in Anhang 2 nicht aufgeführt sind, ausgenommen neubeschaffte Munition;
-  - e. für den Verkehr mit Abfällen, namentlich Sonder- und anderen kontrollpflichtigen Abfällen, zu zivilen Entsorgungsunternehmen im Sinne der Verordnung vom 22. Juni 2005[^182] über den Verkehr mit Abfällen.
+  - e. für den Verkehr mit Abfällen, namentlich Sonder- und anderen kontrollpflichtigen Abfällen, zu zivilen Entsorgungsunternehmen im Sinne der Verordnung vom 22. Juni 2005[^184] über den Verkehr mit Abfällen.
 - 1104 Beförderungen von gefährlichen Gütern, die nicht unter den Geltungsbereich der Anhänge 1 und 2 fallen, unterstehen grundsätzlich den zivilen Transportvorschriften. Diese können allenfalls durch nationale oder internationale Bestimmungen ergänzt werden, zum Beispiel durch Verständigungsprotokolle (MOU), Einsatz- und Verhaltensregeln (ROE/ROB), multilaterale Übereinkommen oder zeitlich begrenzte Verfügungen bzw. Ausnahmebewilligungen, die von den zuständigen nationalen Behörden gewährt werden.
 - 1105 Militärfahrzeuge mit festverbundenen Tanks (Tankfahrzeuge), Aufsetztanks, Tankcontainern, Tankwechselaufbauten (Tankwechselbehälter), ortsbewegliche Tanks sowie Batterie-Fahrzeuge und Gascontainer mit mehreren Elementen (MEGC) sowie die Führer und Führerinnen solcher Fahrzeuge sind der SDR und dem ADR unterstellt.
 - 1106 Das SVSAA kann mit Zustimmung des ASTRA Ausnahmen bewilligen, namentlich von den Vorschriften über die Art der Beförderung des Gutes, die zu verwendenden Fahrzeuge sowie die Kennzeichnung der Versandstücke, Container, Fahrzeuge und Aggregate.
@@ -1009,13 +1009,13 @@ Anhang 1
 
 ### 1700 Beförderungseinschränkungen durch die zuständigen Behörden
 
-- 1701 Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und Anhang 2 Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 1979[^183]; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen verkehren.
+- 1701 Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und Anhang 2 Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 1979[^185]; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen verkehren.
 - 1702 Bestimmte, entsprechend signalisierte Strassenstrecken (Anhang 2 Ziff. 2.10.1 Signal «Verbot für Fahrzeuge mit gefährlicher Ladung», 2.11 Signal «Verbot für Fahrzeuge mit wassergefährdender Ladung» und Art. 19 Abs. 1 SSV) dürfen von Fahrzeugen mit gefährlichen Gütern nicht oder nur beschränkt befahren werden. Diese Strecken sowie die damit verbundenen Beschränkungen sind in Teil 10, Tabellen 10A und 10B, sowie in Anhang 2 dieser Verordnung enthalten.
 - 1703 Bei einer Überschreitung der vorgeschriebenen Grenzen für die freie Durchfahrt durch die in Teil 10, Tabelle 10B, aufgeführten Tunnels kann das SVSAA in besonderen Härtefällen und im Einvernehmen mit den zuständigen zivilen Behörden eine Einzelbewilligung für die Beförderung gefährlicher Güter erteilen. Dabei können besondere betriebliche Massnahmen angeordnet werden (u.a. Durchfahrt während bestimmten Uhrzeiten, Durchfahrt in Konvois mit Begleitfahrzeugen oder Verwendung besonderer Warnvorrichtungen).
 
 ### 1800 Beförderung von radioaktiven Stoffen
 
-- 1801 Armeematerial mit radioaktiven Stoffen, das gemäss SDR/ADR als freigestelltes Versandstück befördert werden kann, und Gegenstände, die nach Artikel 15 der Strahlenschutzverordnung vom 26. April 2017[^184] vom Bundesamt für Gesundheit (BAG) zugelassen sind, unterliegen nicht den Transportvorschriften nach SDR/ADR, Klasse 7.
+- 1801 Armeematerial mit radioaktiven Stoffen, das gemäss SDR/ADR als freigestelltes Versandstück befördert werden kann, und Gegenstände, die nach Artikel 15 der Strahlenschutzverordnung vom 26. April 2017[^186] vom Bundesamt für Gesundheit (BAG) zugelassen sind, unterliegen nicht den Transportvorschriften nach SDR/ADR, Klasse 7.
 - 1802 In allen anderen Fällen, insbesondere wenn das Material nuklidspezifisch in einer Umgangsbewilligung des BAG aufgeführt ist, sind die Vorschriften der SDR/ADR, Klasse 7, zwingend einzuhalten. Beförderungen dieser Art müssen mindestens 10 Tage im Voraus dem SVSAA gemeldet werden.
 
 ### 1900 Bewilligungsregelungen für Beförderungen nach den Ziffern 1703–1802 und Kontrollen
@@ -1084,7 +1084,7 @@ Ausserhalb der Bürozeiten Fax +41 (0)58 463 37 88 oder Mobile +41 (0)79 211 69 
 
 ## Teil 6 Bau- und Prüfvorschriften für Verpackungen und Tanks
 
-- 6100 Die Bau- und Prüfvorschriften der SDR und des ADR für Verpackungen, Grosspackmittel (IBC), Grossverpackungen und Tanks gelten sinngemäss. Die armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann mit Zustimmung einer nach Artikel 15 der Gefahrgutumschliessungsverordnung vom 31. Oktober 2012[^185] bezeichneten Konformitätsbewertungsstelle Ausnahmen von der SDR und vom ADR bewilligen.
+- 6100 Die Bau- und Prüfvorschriften der SDR und des ADR für Verpackungen, Grosspackmittel (IBC), Grossverpackungen und Tanks gelten sinngemäss. Die armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann mit Zustimmung einer nach Artikel 15 der Gefahrgutumschliessungsverordnung vom 31. Oktober 2012[^187] bezeichneten Konformitätsbewertungsstelle Ausnahmen von der SDR und vom ADR bewilligen.
 
 ## Teil 7 Vorschriften für die Beförderung, die Be- und Entladung und die Handhabung
 
@@ -1277,7 +1277,467 @@ Anhang 2
 
 # Liste der zugelassenen Güter und Mengen
 
-Klasse 1 – Explosive Stoffe und Gegenstände mit Explosivstoff
+# Klasse 1 – Explosive Stoffe und Gegenstände mit Explosivstoff
+
+Zeichenerklärung:
+
+| [F0EA] Beförderung gemäss den Bestimmungen des Sicherungsorgans und in Abhängigkeit von der aktuellen Gefährdungslage. |
+|---|
+| **[F058]**Bahntransport verboten |
+
+| Gefahrgutdaten | Freigrenzenberechnung | Tunnel | Wasserschutz |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ALN | UN-Nr. | Name und Beschreibung | Klasse | Klassifizierungscode | Gefahrzettel | Freigrenze bei Alleingut (kg) | Multiplikator | NEM pro Schuss oder Stück in kg | Tunnelbeschränkungscode | Fahrverbot bei geschützten Gewässern |
+| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11) |
+| 590-0440 | 0012 | 5,6MM MATCH TRAININGS PAT | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0016 | E |  |
+| 590-0501 | 0012 | 6MM BR NORMA | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 590-0509 | 0012 | 7,5MM MATCH TRAINING 11,3G | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0033 | E |  |
+| 590-0655 | 0012 | 7,65MM PARA FMJ | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 590-0760 | 0012 | 10,4X33MM GW PAT ZU G 150 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0033 | E |  |
+| 590-0853 | 0475 | SORT MIL SPRST | 1 | 1.1D | 1 | 20 | 50 | 7.3404 | B1000C |  |
+| 590-0854 | 0475 | SORT ZIV SPRST | 1 | 1.1D | 1 | 20 | 50 | 10.6200 | B1000C |  |
+| 590-0856 | 0475 | SORT SPUERHUNDE, ZIV SPRST IN KISTE | 1 | 1.1D | 1 | 20 | 50 | 3.6500 | B1000C |  |
+| 590-0863 | 0414 | 12CM MW TEIL LADG ENTS | 1 | 1.2C | 1 | 20 | 50 | 35.0000 | B1000C |  |
+| 590-0927 | 0303 | TGW 73 NB G | 1 | 1.4G | 1.4<br>+ 8 | 333 | 3 | 0.1300 | E |  |
+| 590-0948 | 0006 | 12CM WG 68 MVZ 68 LADG 0-6 LAW ABSCH | 1 | 1.1E | 1 | 20 | 50 | 3.7200 | B1000C |  |
+| 591-0235 | 0408 | AMZ M9327A1 (8,1CM MW WG 94 AMZ LADG 0-6) | 1 | 1.1D | 1 | 20 | 50 | 0.0085 | B1000C |  |
+| 591-1050 | 0012 | 5,6MM GW PAT 90 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0016 | E |  |
+| 591-1051 | 0012 | 5,6MM GW PAT 90 (GEGURTET) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0016 | E |  |
+| 591-1055 | 0012 | 5,6MM GW LSP PAT 90 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0019 | E |  |
+| 591-1065 | 0012 | 5,6MM GW PAT 90 U LSP PAT 90 (3:1) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0016 | E |  |
+| 591-1070 | 0012 | 5,6MM GW PAT 19 EXP | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0017 | E |  |
+| 591-1100 | 0012 | 7,5MM GP 11 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0033 | E |  |
+| 591-1108 | 0012 | 7,5MM LSP PAT 11 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0038 | E |  |
+| 591-1120 | 0012 | 7.62MM GW PAT 12 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0029 | E |  |
+| 591-1125 | 0012 | 7,62MM HK PAT 12 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0029 | E |  |
+| 591-1235 | 0012 | 8,6MM GW PAT 04 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0057 | E |  |
+| 591-1236 | 0012 | 8,6MM GW PAT 05 HK | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0058 | E |  |
+| 591-1237 | 0012 | 8,6MM GW PAT 06 TC | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0058 | E |  |
+| 591-1240 | 0012 | 9MM PIST PAT 41 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 591-1241 | 0012 | 9MM PIST PAT 14 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 591-1242 | 0012 | 9MM PIST PAT S | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 591-1243 | 0012 | 9MM PIST PAT HK | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 591-1244 | 0012 | 9MM PIST PAT A 4 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 591-1255 | 0012 | MZ GW 91 FLINTENLAUF PAT | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0023 | E |  |
+| 591-1275 | 0009 | 12,7MM MG 64 PZ SPR PAT 92 | 1 | 1.2G | 1 | 20 | 50 | 0.0180 | B1000C |  |
+| 591-1276 | 0300 | 12,7MM MG 64 PZ SPR PAT 93 LSP | 1 | 1.4G | 1.4 | 333 | 3 | 0.0260 | E |  |
+| 591-1280 | 0300 | 12,7MM MG 64 PZ SPR PAT 92 + PZ SPR PAT | 1 | 1.4G | 1.4 | 333 | 3 | 0.0260 | E |  |
+| 591-1430 | 0339 | 20MM FLZ KANN 92 MZWK PAT | 1 | 1.4C | 1.4 | 333 | 3 | 0.0400 | E |  |
+| 591-1450 | 0012 | MZGW 91 SCHROT PAT 04 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0021 | E |  |
+| 591-1451 | 0301 | MZGW 91 RS PAT LANG | 1 | 1.4G | 1.4<br>+ 6.1<br>+ 8 | 333 | 3 | 0.0010 | E |  |
+| 591-1452 | 0301 | MZGW 91 RS PAT KURZ | 1 | 1.4G | 1.4<br>+ 6.1<br>+ 8 | 333 | 3 | 0.0015 | E |  |
+| 591-1453 | 0012 | MZGW 91 TUEROE PAT | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0013 | E |  |
+| 591-1500 | 0328 | 30MM SPZ KAN 00 PFEIL PAT LSP | 1 | 1.2C | 1 | 20 | 50 | 0.1860 | B1000C |  |
+| 591-1505 | 0328 | 30MM SPZ KAN 00 MZWK PAT LSP | 1 | 1.2C | 1 | 20 | 50 | 0.1820 | B1000C |  |
+| 591-1545 | 0321 | 35MM FLAB KAN 63/90 MI BR PAT 93 BOZ | 1 | 1.2E | 1 | 20 | 50 | 0.4450 | B1000C |  |
+| 591-1546 | 0321 | 35MM FLAB KAN 63/90 MI BR PAT 93 MZ LSP | 1 | 1.2E | 1 | 20 | 50 | 0.4450 | B1000C |  |
+| 591-1555 | 0049 | 40MM GW BS PAT 08 | 1 | 1.1G | 1 | 20 | 50 | 0.0033 | B1000C |  |
+| 591-1560 | 0321 | 40MM GW SPLI PAT 97 MZ | 1 | 1.2E | 1 | 20 | 50 | 0.0411 | B1000C |  |
+| 591-1561 | 0301 | 40MM MZW 10 RS PAT | 1 | 1.4G | 1.4<br>+ 6.1<br>+ 8 | 333 | 3 | 0.0660 | E |  |
+| 591-1563 | 0339 | 40MM MZW 10 E PAT M | 1 | 1.4C | 1.4 | 333 | 3 | 0.0002 | E |  |
+| 591-1564 | 0312 | 40MM MZW 10 SIG PAT | 1 | 1.4G | 1.4 | 333 | 3 | 0.0160 | E |  |
+| 591-1565 | 0012 | 40MM MZW 10 GS PAT | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 591-1566 | 0006 | 40MM GW SPR PAT 15 | 1 | 1.1E | 1 | 20 | 50 | 0.0563 | B1000C |  |
+| 591-1567 | 0012 | 40MM GW RS PAT 15 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0100 | E |  |
+| 591-1570 | 0171 | 6CM W BEL G 87 ZZ | 1 | 1.2G | 1 | 20 | 50 | 0.2528 | B1000C |  |
+| 591-1823 | 0321 | 8,1CM MW WG 66 + MVZ 55 | 1 | 1.2E | 1 | 20 | 50 | 0.5640 | B1000C |  |
+| 591-1831 | 0171 | 8,1CM MW BEL G 73 ZZ LADG 0-6 | 1 | 1.2G | 1 | 20 | 50 | 0.7260 | B1000C |  |
+| 591-1837 | 0015 | 8,1CM MW NB WG 68 LADG 0-6 | 1 | 1.2G | 1 | 20 | 50 | 2.1200 | B1000C |  |
+| 591-1842 | 0321 | 8,1CM MW WG 94 AMZ LADG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.8760 | B1000C |  |
+| 591-1844 | 0321 | 8,1CM MW WG 12 MVZ LADG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.8760 | B1000C |  |
+| 591-2252 | 0171 | 12CM MW BEL G 74 ZZ LADG 0-7 | 1 | 1.2G | 1 | 20 | 50 | 2.6070 | B1000C |  |
+| 591-2256 | 0321 | 12CM MW WG 88 AMZ LADG 0-7 | 1 | 1.2E | 1 | 20 | 50 | 3.8200 | B1000C |  |
+| 591-2258 | 0321 | 12CM MW WG 93 MVZ LADG 0-7 | 1 | 1.2E | 1 | 20 | 50 | 3.8250 | B1000C |  |
+| 591-2260 | 0006 | 12CM MW INT G 96 STRIX [F0EA]**[F058]** | 1 | 1.1E | 1 | 20 | 50 | 2.5000 | B1000C |  |
+| 591-2261 | 0279 | 12CM MW LADG TRG 96 STRIX | 1 | 1.1C | 1 | 20 | 50 | 0.6500 | B1000C |  |
+| 591-2262 | 0281 | 12CM MW ZU ANTR 96 STRIX | 1 | 1.2C | 1 | 20 | 50 | 0.9230 | B1000C |  |
+| 591-2272 | 0328 | 12CM PZ KAN PFEIL PAT 98 LSP | 1 | 1.2C | 1 | 20 | 50 | 9.5770 | B1000C |  |
+| 591-2500 | 0168 | 15,5CM HB 66 ST G OZ | 1 | 1.1D | 1 | 20 | 50 | 6.7400 | B1000C |  |
+| 591-2501 | 0171 | 15,5CM HB 66 BEL G OZ | 1 | 1.2G | 1 | 20 | 50 | 2.8930 | B1000C |  |
+| 591-2505 | 0320 | 15,5CM HB 66 ZUE PAT | 1 | 1.4G | 1.4 | 333 | 3 | 0.0020 | E |  |
+| 591-2509 | 0242 | 15,5CM HB 66 U 74 LADG 3-7 | 1 | 1.3C | 1 | 20 | 50 | 5.6000 | C5000D |  |
+| 591-2510 | 0414 | 15,5CM HB CONT LADG 3-7 GRUNDMODUL | 1 | 1.2C | 1 | 20 | 50 | 3.3500 | B1000C |  |
+| 591-2511 | 0414 | 15,5CM HB CONT LADG 3-7 MODULE | 1 | 1.2C | 1 | 20 | 50 | 1.3500 | B1000C |  |
+| 591-2512 | 0409 | MVZ 67 | 1 | 1.2D | 1 | 20 | 50 | 0.0200 | B1000C |  |
+| 591-2513 | 0409 | MZZ 68 | 1 | 1.2D | 1 | 20 | 50 | 0.0150 | B1000C |  |
+| 591-2518 | 0410 | MZZ 88 | 1 | 1.4D | 1.4 | 333 | 3 | 0.0004 | E |  |
+| 591-2529 | 0414 | 15,5CM HB66 U 74 LADG 3-4 | 1 | 1.2C | 1 | 20 | 50 | 2.1000 | B1000C |  |
+| 591-2531 | 0414 | 15,5CM KAN LADG 10 | 1 | 1.2C | 1 | 20 | 50 | 14.0000 | B1000C |  |
+| 591-2535 | 0414 | 15,5CM KAN CONT LADG 7-9 | 1 | 1.2C | 1 | 20 | 50 | 11.7000 | B1000C |  |
+| 591-2545 | 0168 | 15,5CM KANN INT G 01 SMART | 1 | 1.1D | 1 | 20 | 50 | 4.4850 | B1000C |  |
+| 591-2550 | 0409 | AMZ 91 | 1 | 1.2D | 1 | 20 | 50 | 0.0200 | B1000C |  |
+| 591-3151 | 0181 | PZF HL PAT 95 | 1 | 1.1E | 1 | 20 | 50 | 1.6420 | B1000C |  |
+| 591-3160 | 0321 | RGW 90 HH PAT 16 SMW | 1 | 1.2E | 1 | 20 | 50 | 0.88750 | B1000C |  |
+| 591-3170 | 0181 | M72 MK2 PAT 16SMW | 1 | 1.1E | 1 | 20 | 50 | 0.4510 | B1000C |  |
+| 591-3210 | 0182 | FLAB LWF BL 84 RAPIER [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 17.5700 | B1000C |  |
+| 591-3211 | 0182 | FLAB LWF BL 01 RAPIER [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 19.2720 | B1000C |  |
+| 591-3220 | 0181 | L FLAB LWF BL 94 STINGER [F0EA]**[F058]** | 1 | 1.1E | 1 | 20 | 50 | 4.9800 | B1000C |  |
+| 591-3235 | inert | FLZ LWF LL 63 STABIFL |  |  |  |  |  |  |  |  |
+| 591-3240 | 0181 | FLZ LWF LL 63/91 GEBRAUCHSBEREIT [F0EA]**[F058]** | 1 | 1.1E | 1 | 20 | 50 | 24.7200 | B1000C |  |
+| 591-3241 | 0276 | FLZ LWF LL 63/91 STEKO [F0EA]**[F058]** | 1 | 1.4C | 1.4 | 333 | 3 | 0.3500 | E |  |
+| 591-3242 | 0286 | FLZ LWF LL 63/80 SPRK | 1 | 1.1D | 1 | 20 | 50 | 4.7500 | B1000C |  |
+| 591-3243 | 0409 | FLZ LWF LL 63/80 AZ 63/93 [F0EA]**[F058]** | 1 | 1.2D | 1 | 20 | 50 | 0.0360 | B1000C |  |
+| 591-3244 | 0281 | FLZ LWF LL 63/80 RAK ANTR [F0EA]**[F058]** | 1 | 1.2C | 1 | 20 | 50 | 19.8000 | B1000C |  |
+| 591-3245 | inert | FLZ LWF LL 63/80 STABIFL |  |  |  |  |  |  |  |  |
+| 591-3246 | inert | FLZ LWF LL 63/90 STEUERFL |  |  |  |  |  |  |  |  |
+| 591-3250 | 0182 | FLZ LWF LL 97 AMRAAM [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 54.3000 | B1000C |  |
+| 591-3252 | 0182 | FLZ LWF LL AMRAAM 120C-7 [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 61.3508 | B1000C |  |
+| 591-3255 | 0181 | LWF LL AIM-9X [F0EA]**[F058]** | 1 | 1.1E | 1 | 20 | 50 | 30.8000 | B1000C |  |
+| 591-3303 | 0182 | TOW HL LWF 96 PIP [F0EA]**[F058]** | 1 | 1.2E | 1 | 20 | 50 | 6.9500 | B1000C |  |
+| 591-3310 | 0182 | NLAW PAT 16 SMW | 1 | 1.2E | 1 | 20 | 50 | 1.7300 | B1000C |  |
+| 591-3470 | 0285 | HG 85 | 1 | 1.2D | 1 | 20 | 50 | 0.1668 | B1000C |  |
+| 591-3800 | 0137 | RI LADG 96 L KOMPL | 1 | 1.1D | 1 | 20 | 50 | 1.5000 | B1000C |  |
+| 591-3810 | 0137 | RI LADG 96 SCH KOMPL | 1 | 1.1D | 1 | 20 | 50 | 9.6000 | B1000C |  |
+| 591-3825 | 0463 | TRI SPR LADG 88 KOMPL | 1 | 1.1D | 1 | 20 | 50 | 41.0000 | B1000C |  |
+| 591-4010 | 0048 | 200G SPR PAT, 3 ZUE LOECHER | 1 | 1.1D | 1 | 20 | 50 | 0.2030 | B1000C |  |
+| 591-4020 | 0084 | 1KG SPR PAT, PLASTIT | 1 | 1.1D | 1 | 50 | 20 | 1.0000 | B1000C |  |
+| 591-4030 | 0084 | 100G BOHR-PAT, PLASTIT | 1 | 1.1D | 1 | 50 | 20 | 0.1000 | B1000C |  |
+| 591-4091 | 0059 | 5KG V-LADG 66 | 1 | 1.1D | 1 | 20 | 50 | 5.8500 | B1000C |  |
+| 591-4093 | 0059 | 10KG V-LADG 66 | 1 | 1.1D | 1 | 20 | 50 | 11.3000 | B1000C |  |
+| 591-4095 | 0059 | 20KG V-LADG 66 | 1 | 1.1D | 1 | 20 | 50 | 22.4000 | B1000C |  |
+| 591-4098 | 0048 | SPR ROHR | 1 | 1.1D | 1 | 20 | 50 | 3.3200 | B1000C |  |
+| 591-4160 | 0048 | SPRK 75 | 1 | 1.1D | 1 | 20 | 50 | 0.5250 | B1000C |  |
+| 591-4181 | 0048 | SPRST SORT (AUSB) | 1 | 1.1D | 1 | 20 | 50 | 13.120 | B1000C |  |
+| 591-4200 | 0463 | KMB SORT 95 | 1 | 1.1D | 1 | 20 | 50 | 0.8900 | B1000C |  |
+| 591-4201 | 0059 | 33MM KMB LADG 95 | 1 | 1.1D | 1 | 20 | 50 | 0.0570 | B1000C |  |
+| 591-4202 | 0059 | 67MM KMB LADG 95 | 1 | 1.1D | 1 | 20 | 50 | 0.4450 | B1000C |  |
+| 591-4204 | 0441 | 20MM KMB LADG 99 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0115 | E |  |
+| 591-4210 | 0467 | KMB SORT 99 (UW SPRENG) | 1 | 1.2D | 1 | 20 | 50 | 0.0580 | B1000C |  |
+| 591-4212 | 0500 | ZUE SCHLAUCH 100M + SV (UW SPRENG) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0010 | E |  |
+| 591-4213 | 0500 | ZUE SCHLAUCH 10M ZUE KAP TRG (UW SPRENG) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0010 | E |  |
+| 591-4214 | 0361 | ZUE SCHLAUCH SORT (UW SRPENG) | 1 | 1.4B | 1.4 | 333 | 3 | 0.0100 | E |  |
+| 591-4405 | 0283 | DETO 82 | 1 | 1.2D | 1 | 20 | 50 | 0.0012 | B1000C |  |
+| 591-4409 | 0255 | ELEKTRON SPR KAP 16 ESK3, 3M | 1 | 1.4B | 1.4 | 333 | 3 | 0.0024 | E |  |
+| 591-4410 | 0029 | SPR KAP 8 | 1 | 1.1B | 1 | 20 | 50 | 0.0016 | B1000C |  |
+| 591-4411 | 0255 | ELEKTRON SPR KAP 16 ESK3, 20M | 1 | 1.4B | 1.4 | 333 | 3 | 0.0024 | E |  |
+| 591-4412 | 0255 | EL ANZUENDPILLE | 1 | 1.4G | 1.4 | 333 | 3 | 0.0006 | E |  |
+| 591-4415 | 0361 | ZUE VOR 90 (SPR ROHR) | 1 | 1.4B | 1.4 | 333 | 3 | 0.0021 | E |  |
+| 591-4435 | 0350 | ZUE SORT (PYRO) | 1 | 1.4B | 1.4 | 333 | 3 | 0.5410 | E |  |
+| 591-4437 | 0255 | ZUE SORT B (EL HU) | 1 | 1.4B | 1.4 | 333 | 3 | 0.2100 | E |  |
+| 591-4441 | 0361 | SCHL Z SYST PZ SAP SORT E | 1 | 1.4B | 1.4 | 333 | 3 | 0.0509 | E |  |
+| 591-4442 | 0361 | SCHL Z SYST G/RTTG SORT C | 1 | 1.4B | 1.4 | 333 | 3 | 0.1504 | E |  |
+| 591-4443 | 0361 | SCHL Z SYST G/RTTG SORT D | 1 | 1.4B | 1.4 | 333 | 3 | 0.0213 | E |  |
+| 591-4444 | 0065 | SPR SCHNUR 74 | 1 | 1.1D | 1 | 20 | 50 | 0.0120/m | B1000C |  |
+| 591-4445 | 0065 | SPR SCHNUR 96, 5G | 1 | 1.1D | 1 | 20 | 50 | 0.0050/m | B1000C |  |
+| 591-4446 | 0361 | ZZUE SCHNUR, 150,3M, KONFEKT SPR KAP 8 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0185 | E |  |
+| 591-4447 | 0361 | ZZUE SCHNUR,150,2M, KONFEKT SPRKAP 8+SZ83 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0135 | E |  |
+| 591-4448 | 0500 | STARTER SL 0, 15M | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 591-4450 | 0255 | ESPR KAP 66 HU, 0/30 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0007 | E |  |
+| 591-4453 | 0255 | ESPR KAP 66 HU, 3/30 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0007 | E |  |
+| 591-4456 | 0255 | ESPR KAP 66 HU, 6/30 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0007 | E |  |
+| 591-4459 | 0255 | ESPR KAP 66 HU, 9/30 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0007 | E |  |
+| 591-4462 | 0255 | ESPR KAP 66 HU, 12/30 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0007 | E |  |
+| 591-4464 | 0500 | ZUE SCHLAUCH 65M + MECH SV 09 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 591-4467 | 0500 | ZUE SCHLAUCH 5M + MECH SV 09 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 591-4468 | 0500 | ZUE SCHLAUCH 20M + MECH SV 09 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 591-4469 | 0500 | ZUE SCHLAUCH 10M + MECH SV 09 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 591-4476 | 0255 | ZUE SORT B (AUSB) | 1 | 1.4B | 1.4 | 333 | 3 | 0.1500 | E |  |
+| 591-4500 | inert | ZUE SCHLAUCH, 750M |  |  |  |  |  |  |  |  |
+| 591-4510 | 0500 | ZUE SCHLAUCH 15M + KZUE 15 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 591-4511 | 0257 | ZUE SCHLAUCH 30M + SZUE 15 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0020 | E |  |
+| 591-4512 | 0257 | ZUE SCHLAUCH 30M DOPPELT + KZUE 15 | 1 | 1.4B | 1.4 | 333 | 3 | 0.0020 | E |  |
+| 591-4513 | 0500 | ZUE SCHLAUCH 100M + SZUE 15 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 591-4651 | 0048 | REAKT SCHUTZ ELE 15,5CM FEST KAN 93 | 1 | 1.1D | 1 | 20 | 50 | 0.3520 | B1000C |  |
+| 591-4652 | 0048 | REAKT SCHUTZ ELE R OBEN 15,5CM FEST KAN | 1 | 1.1D | 1 | 20 | 50 | 0.5900 | B1000C |  |
+| 591-4653 | 0048 | REAKT SCHUTZ ELE L OBEN 15,5CM FEST KAN | 1 | 1.1D | 1 | 20 | 50 | 0.5900 | B1000C |  |
+| 591-4670 | 0475 | BLT SPRST C2, ROLLE 9 KG | 1 | 1.1D | 1 | 20 | 50 | 9.0000 | B1000C |  |
+| 591-4671 | 0475 | BLT SPRST C2, STREIFEN 20 MM | 1 | 1.1D | 1 | 20 | 50 | 0.7690 | B1000C |  |
+| 591-4672 | 0475 | BLT SPRST C3, STREIFEN 20 MM | 1 | 1.1D | 1 | 20 | 50 | 0.8200 | B1000C |  |
+| 591-4673 | 0475 | BLT SPRST C5, ROLLE 9 KG | 1 | 1.1D | 1 | 20 | 50 | 9.0000 | B1000C |  |
+| 591-4680 | 0288 | SCHNEID LDG 13, 125 G/M | 1 | 1.1D | 1 | 20 | 50 | 0.1275 | B1000C |  |
+| 591-4681 | 0288 | SCHNEID LDG 13, 250 G/M | 1 | 1.1D | 1 | 20 | 50 | 0.2550 | B1000C |  |
+| 591-4682 | 0288 | SCHNEID LDG 13, 500 G/M | 1 | 1.1D | 1 | 20 | 50 | 0.5100 | B1000C |  |
+| 591-4683 | 0288 | SCHNEID LDG 13, 1150 G/M | 1 | 1.1D | 1 | 20 | 50 | 1.1500 | B1000C |  |
+| 591-4684 | 0042 | ZUE VERST 20 G | 1 | 1.1D | 1 | 20 | 50 | 0.0200 | B1000C |  |
+| 591-4686 | 0288 | SCHNEID LADG 20, 10MM | 1 | 1.1D | 1 | 20 | 50 | 0.0700 | B1000C |  |
+| 591-4687 | 0288 | SCHNEID LADG 20, 15MM | 1 | 1.1D | 1 | 20 | 50 | 0.1550 | B1000C |  |
+| 591-4688 | 0288 | SCHNEID LADG 20, 25M | 1 | 1.1D | 1 | 20 | 50 | 0.4300 | B1000C |  |
+| 591-4689 | 0288 | SCHNEID LADG 20, 40MM | 1 | 1.1D | 1 | 20 | 50 | 1.1000 | B1000C |  |
+| 591-4690 | inert | K-SCHNEIDER 16 |  |  |  |  |  |  |  |  |
+| 591-4710 | 1950 | RSG 2000 | 2 | siehe UN 1950 DRUCKGASPACKUNGEN, entzündbar, 2.1 |  |  |  |  |  |  |
+| 591-4800 | 0500 | KZ MS STUFE 03 75MS, 6M | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0009 | E |  |
+| 591-4801 | 0500 | KZ MS STUFE 04 100MS, 6M | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0009 | E |  |
+| 591-4802 | 0500 | KZ MS STUFE 05 125MS, 6M | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0009 | E |  |
+| 591-4803 | 0500 | KZ MS STUFE 06 150MS, 6M | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0009 | E |  |
+| 591-4819 | 0500 | VZ 0MS, 7,8M | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 591-4822 | 0500 | VZ 25MS, 4,8M | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 592-5052 | 0012 | 5,6MM RFPAT | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 592-5053 | 0012 | 5,6MM FARB PAT ROT STGW 90 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 592-5054 | 0012 | 5,6MM FARB PAT BLAU STGW 90 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 592-5055 | 0012 | 5,6MM FARB PAT ROT LMG 05 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 592-5056 | 0012 | 5,6MM FARB PAT BLAU LMG 05 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 592-5080 | 0012 | 7,5MM UPAT 92 LSP (PZF EI-LAUF) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 592-5090 | 0012 | 7,62MM UPAT 16 LSP (EI LAUF RGW 90) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0010 | E |  |
+| 592-5120 | 0012 | 9MM FARB PAT ROT PIST | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 592-5121 | 0012 | 9MM FARB PAT BLAU PIST | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 592-5143 | 0339 | 12,7MM MG 64 UPAT 04 + UPAT 05 LSP (3:1) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0157 | E |  |
+| 592-5144 | 0339 | 12,7MM MG 64 UPAT 04 (GEGURTET) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0150 | E |  |
+| 592-5155 | 0339 | 12,7MM MG 64 UPAT 05 LSP (GEGURTET) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0170 | E |  |
+| 592-5165 | 0012 | MZGW 91 U RS PAT LANG | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0012 | E |  |
+| 592-5166 | 0012 | MZGW 91 U RS PAT KURZ | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0013 | E |  |
+| 592-5198 | 0339 | 20MM FLZ KAN 92 UPAT 97 | 1 | 1.4C | 1.4 | 333 | 3 | 0.0380 | E |  |
+| 592-5200 | 0183 | 21MM UPAT 16 LSP (EI LAUF SYST M72 MK2) | 1 | 1.3C | 1 | 20 | 50 | 0.0215 | C5000D |  |
+| 592-5220 | 0328 | 27MM UPAT 90 LSP (PZ KAN EI LAEUFE) | 1 | 1.2C | 1 | 20 | 50 | 0.1620 | B1000C |  |
+| 592-5221 | 0328 | 30MM SPZ KAN 00 UPAT LSP | 1 | 1.2C | 1 | 20 | 50 | 0.1820 | B1000C |  |
+| 592-5270 | 0328 | 35MM FLAB KAN 63 UG O LSP | 1 | 1.2C | 1 | 20 | 50 | 0.3400 | B1000C |  |
+| 592-5272 | 0328 | 35MM FLAB KAN 63 UG LSP | 1 | 1.2C | 1 | 20 | 50 | 0.3540 | B1000C |  |
+| 592-5281 | 0012 | 40MM GW UPAT 08 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 592-5282 | 0197 | 40MM MZW 10 U RS PAT | 1 | 1.4G | 1.4 | 333 | 3 | 0.0690 | E |  |
+| 592-5355 | 0303 | 7,6CM UNB PAT 97 EL ZUE | 1 | 1.4G | 1.4 | 333 | 3 | 0.0895 | E |  |
+| 592-5363 | 0321 | 8,1CM MW EUG 66 + MVZ 55 | 1 | 1.2E | 1 | 20 | 50 | 0.0197 | B1000C |  |
+| 592-5365 | 0321 | 8,1CM MW EUG 91 MVZ LADG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.1983 | B1000C |  |
+| 592-5366 | 0321 | 8,1CM MW EUG 04 MVZ LADG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.1983 | B1000C |  |
+| 592-5367 | 0321 | 8,1CM MW EUG 12 MVZ LADG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.1870 | B1000C |  |
+| 592-5368 | 0321 | 8,1CM MW EUG 16 MVZ LADG 0-6 | 1 | 1.2E | 1 | 20 | 50 | 0.2020 | B1000C |  |
+| 592-5459 | 0321 | 12CM MW EUG 93 MVZ LADG 0-7 | 1 | 1.2E | 1 | 20 | 50 | 1.2350 | B1000C |  |
+| 592-5460 | 0328 | 12CM PZ KAN UHL PAT 87 LSP | 1 | 1.2C | 1 | 20 | 50 | 6.2160 | B1000C |  |
+| 592-5463 | 0328 | 12CM PZ KAN UPFEIL PAT 10 LSP | 1 | 1.2C | 1 | 20 | 50 | 6.3420 | B1000C |  |
+| 592-5485 | 0169 | 15,5CM HB 74 EUG OZ | 1 | 1.2D | 1 | 20 | 50 | 0.5230 | B1000C |  |
+| 592-5489 | 0414 | 15,5CM HB ULADG 2 / L47 | 1 | 1.2C | 1 | 20 | 50 | 1.2000 | B1000C |  |
+| 592-5551 | 0502 | PZF UPAT 95 | 1 | 1.2C | 1 | 20 | 50 | 0.2560 | B1000C |  |
+| 592-5630 | 0281 | TOW U LWF [F0EA]**[F058]** | 1 | 1.2C | 1 | 20 | 50 | 3.7400 | B1000C |  |
+| 592-5656 | 0285 | EUHG 11 | 1 | 1.2D | 1 | 20 | 50 | 0.0830 | B1000C |  |
+| 592-5870 | 0255 | ELEKTRON SPR KAP 18 ESK3, UEB | 1 | 1.4B | 1.4 | 333 | 3 | 0.0001 | E |  |
+| 593-6021 | 0014 | PLATZ PAT 6MM | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 593-6062 | 0054 | 40MM GW BEL PAT 15 (WL) | 1 | 1.3G | 1 | 20 | 50 | 0.0690 | C5000D |  |
+| 593-6063 | 0054 | 40MM GW BEL PAT 15 (IR) | 1 | 1.3G | 1 | 20 | 50 | 0.0634 | C5000D |  |
+| 593-6067 | 0016 | 7,6CM NB PAT 95 EL ZUE | 1 | 1.3G | 1<br>+ 8 | 20 | 50 | 0.3050 | C5000D |  |
+| 593-6152 | 0238 | LEINENW AUSR 90, 250M (4 PACK) | 1 | 1.2G | 1 | 20 | 50 | 0.4000 | B1000C |  |
+| 593-6153 | 0238 | LEINENW AUSR 90, 400M (4 PACK) | 1 | 1.2G | 1 | 20 | 50 | 0.9840 | B1000C |  |
+| 593-6155 | 0238 | PACK LEINENW RAK 90, LEINE 250M | 1 | 1.2G | 1 | 20 | 50 | 0.1000 | B1000C |  |
+| 593-6156 | 0238 | PACK LEINENW RAK 90, LEINE 400M | 1 | 1.2G | 1 | 20 | 50 | 0.2460 | B1000C |  |
+| 593-6404 | 0430 | BR PLATTE RSZ | 1 | 1.3G | 1 | 20 | 50 | 0.2200 | C5000D |  |
+| 593-6405 | 0430 | BR BLATT | 1 | 1.3G | 1 | 20 | 50 | 0.0200 | C5000D |  |
+| 593-6406 | 0131 | SPEZ RSZ 78 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6413 | 0131 | SZ 83 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6414 | 0105 | ZZUE SCHNUR, 150 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0051/m | E |  |
+| 593-6420 | inert | MECH ZUENDPISTOLE 10 |  |  |  |  |  |  |  |  |
+| 593-6421 | inert | EL ZUENDMASCHINE 10 |  |  |  |  |  |  |  |  |
+| 593-6435 | 0325 | PYRO ZUE 74 | 1 | 1.4G | 1.4 | 333 | 3 | 0.0229 | E |  |
+| 593-6440 | 0323 | 12,7MM EL IMPULS KART (EOD GT) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0105 | E |  |
+| 593-6470 | 0054 | 15MM PYRO-KPAT | 1 | 1.3G | 1 | 20 | 50 | 0.0039 | C5000D |  |
+| 593-6471 | 0312 | 15MM PYRO-PFPAT | 1 | 1.4G | 1.4 | 333 | 3 | 0.0035 | E |  |
+| 593-6540 | 0312 | 26,5MM RAKP 78 SIG PAT ROT | 1 | 1.4G | 1.4 | 333 | 3 | 0.0207 | E |  |
+| 593-6542 | 0312 | 26,5MM RAKP 78 SIG PAT GRUEN | 1 | 1.4G | 1.4 | 333 | 3 | 0.0210 | E |  |
+| 593-6544 | 0312 | 26,5MM RAKP 78 SIG PAT ROT (PISTENWART) | 1 | 1.4G | 1.4 | 333 | 3 | 0.0510 | E |  |
+| 593-6548 | 0054 | 26,5MM RAKP 78 LE PAT GELB (FSCH, 300M) | 1 | 1.3G | 1 | 20 | 50 | 0.0400 | C5000D |  |
+| 593-6550 | 0312 | 26,5MM RAKP 78 LE PAT GELB | 1 | 1.4G | 1.4 | 333 | 3 | 0.0215 | E |  |
+| 593-6553 | 0312 | SIG PAT 04 | 1 | 1.4G | 1.4 | 333 | 3 | 0.0379 | E |  |
+| 593-6555 | 0431 | SIG RAK ROT FSCH (HAND) | 1 | 1.4G | 1.4 | 333 | 3 | 0.0610 | E |  |
+| 593-6557 | 0191 | SIG FACKEL ROT NACHT (HAND) | 1 | 1.4G | 1.4 | 333 | 3 | 0.0730 | E |  |
+| 593-6558 | 0191 | SIG FACKEL TAG/NACHT (HAND) | 1 | 1.4G | 1.4 | 333 | 3 | 0.0900 | E |  |
+| 593-6559 | 0323 | AUTOMATISCHE AUSLOESUNG FLU-8B/P, 0,11KG | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6560 | 0191 | SIG RAK ROT FSCH (HAND) | 1 | 1.4G | 1.4 | 333 | 3 | 0.0920 | E |  |
+| 593-6610 | 0367 | F/A18 D SMDC (DODIC MH 03) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6611 | 0367 | F/A18 D SMDC (DODIC MH 07) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0010 | E |  |
+| 593-6612 | 0367 | F/A18 C SMDC (DODIC MH 32) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6613 | 0367 | F/A18 C SMDC (DODIC MH 33) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6614 | 0367 | F/A18 C SMDC (DODIC MH 34) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6615 | 0367 | F/A18 C SMDC (DODIC MH 35) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6616 | 0367 | F/A18 C SMDC (DODIC MH 36) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6617 | 0367 | F/A18 C SMDC (DODIC MH 37) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6618 | 0367 | F/A18 C SMDC (DODIC MH 38) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6619 | 0367 | F/A18 C SMDC (DODIC MH 39) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6620 | 0367 | F/A18 C SMDC (DODIC MH 41) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6621 | 0367 | F/A18 D SMDC (DODIC MH 23) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6622 | 0367 | F/A18 D SMDC (DODIC MH 24) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6623 | 0367 | F/A18 D SMDC (DODIC MH 25) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6624 | 0367 | F/A18 D SMDC (DODIC MH 26) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6625 | 0367 | F/A18 C SMDC (DODIC MH 42) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6626 | 0367 | F/A18 D SMDC (DODIC MG 83) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6627 | 0367 | F/A18 D SMDC (DODIC MG 84) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6628 | 0367 | F/A18 D SMDC (DODIC MG 85) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 593-6629 | 0367 | F/A18 D SMDC (DODIC MG 87) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6630 | 0367 | F/A18 D SMDC (DODIC MG 92) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6631 | 0367 | F/A18 D SMDC (DODIC MG 93) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6632 | 0367 | F/A18 D SMDC (DODIC MG 94) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 593-6633 | 0367 | F/A18 D SMDC (DODIC MH 71) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6634 | 0367 | F/A18 D SMDC (DODIC MG 95) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6635 | 0367 | F/A18 D SMDC (DODIC MG 98) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6636 | 0367 | F/A18 D SMDC (DODIC MH 04) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6637 | 0367 | F/A18 D SMDC (DODIC MH 08) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6638 | 0367 | F/A18 D SMDC (DODIC MH 10) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6639 | 0367 | F/A18 D SMDC (DODIC MH 11) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6640 | 0367 | F/A18 D SMDC (DODIC MG 96) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6641 | 0367 | F/A18 D SMDC (DODIC MH 30) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6642 | 0367 | F/A18 D SMDC (DODIC MG 97) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6643 | 0367 | F/A18 D SMDC (DODIC MH 12) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6644 | 0367 | F/A18 D SMDC (DODIC MH 13) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6645 | 0367 | F/A18 D SMDC (DODIC MH 14) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6646 | 0367 | F/A18 D SMDC (DODIC MH 15) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6647 | 0367 | F/A18 D SMDC (DODIC MH 19) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6648 | 0367 | F/A18 D SMDC (DODIC MH 20) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0008 | E |  |
+| 593-6649 | 0367 | F/A18 D SMDC (DODIC MH 22) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6650 | 0367 | F/A18 D SMDC (DODIC MH 28) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6651 | 0367 | F/A18 D SMDC (DODIC MH 21) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6652 | 0367 | F/A18 D SMDC (DODIC MH 06) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0010 | E |  |
+| 593-6653 | 0367 | F/A18 D SMDC (DODIC MH 29) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6654 | 0367 | F/A18 D SMDC (DODIC MS 71) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6655 | 0367 | F/A18 C/D SMDC (DODIC MS 73) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0007 | E |  |
+| 593-6657 | 0367 | F/A18 D SMDC (DODIC MU 50) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6658 | 0367 | F/A18 D SMDC (DODIC MU 51) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6659 | 0367 | F/A18 D SMDC (DODIC MU 55) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6660 | 0367 | F/A18 D SMDC (DODIC MU 52) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6661 | 0367 | F/A18 D SMDC (DODIC MU 53) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0007 | E |  |
+| 593-6662 | 0367 | F/A18 D SMDC (DODIC MU 54) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6663 | 0367 | F/A18 D SMDC (DODIC MU 56) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6664 | 0367 | F/A18 D SMDC (DODIC MU 57) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6665 | 0367 | F/A18 C SMDC (DODIC MU 59) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6666 | 0367 | F/A18 D SMDC (DODIC MU 68) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6667 | 0367 | F/A18 D SMDC (DODIC MU 70) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6668 | 0367 | F/A18 D SMDC (DODIC MU 71) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6669 | 0367 | F/A18 D SMDC (DODIC MU 72) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6670 | 0367 | F/A18 D SMDC (DODIC MU 61) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6671 | 0367 | F/A18 D SMDC (DODIC MU 62) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6672 | 0367 | F/A18 D SMDC (DODIC MU 63) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6673 | 0367 | F/A18 D SMDC (DODIC MU 64) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0006 | E |  |
+| 593-6674 | 0367 | F/A18 D SMDC (DODIC MU 65) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6675 | 0367 | F/A18 D SMDC (DODIC MU 66) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6676 | 0367 | F/A18 D SMDC (DODIC MU 67) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6708 | 0431 | IRRITATIONSKOERPER 2 KNALL | 1 | 1.4G | 1.4 | 333 | 3 | 0.0050 | E |  |
+| 593-6709 | 0431 | IRRITATIONSKOERPER 9 KNALL | 1 | 1.4G | 1.4 | 333 | 3 | 0.0100 | E |  |
+| 593-6710 | 0431 | IRRITATIONSKOERPER, 1 KNALL 14 | 1 | 1.4G | 1.4 | 333 | 3 | 0.0080 | E |  |
+| 593-6711 | 0431 | IRRITATIONSKOERPER 6 KNALL 20 | 1 | 1.4G | 1.4 | 333 | 3 | 0.0110 | E |  |
+| 593-6716 | 0301 | TGW 73 CS G | 1 | 1.4G | 1.4<br>+ 6.1<br>+ 8 | 333 | 3 | 0.1300 | E |  |
+| 593-6721 | 0301 | TRAENENGAS-VK, 1 G CS | 1 | 1.4G | 1.4<br>+ 6.1<br>+ 8 | 333 | 3 | 0.0045 | E |  |
+| 593-6726 | 0368 | KZUE 05 Z CS G U NB G | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0019 | E |  |
+| 593-6728 | 0431 | CS HG 20 | 1 | 1.4G | 1.4 | 333 | 3 | 0.1220 | E |  |
+| 593-6741 | 0303 | NBK 09 | 1 | 1.4G | 1.4 | 333 | 3 | 0.1160 | E |  |
+| 593-6742 | 0303 | 2KG NBK | 1 | 1.4G | 1.4<br>+ 8 | 333 | 3 | 1.9300 | E |  |
+| 593-6750 | 0303 | NB HG 06 (SPIRCO) | 1 | 1.4G | 1.4 | 333 | 3 | 0.2130 | E |  |
+| 593-6755 | 0431 | BK HG 20 | 1 | 1.4G | 1.4 | 333 | 3 | 0.0118 | E |  |
+| 593-6760 | 0507 | RK 12 GELB | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0500 | E |  |
+| 593-6761 | 0507 | RK 12 GRUEN | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0590 | E |  |
+| 593-6762 | 0507 | RK 12 ROT | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0550 | E |  |
+| 593-6801 | 0276 | F/A18 C/D INIT JAU-27/A (DODIC MF 72) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0002 | E |  |
+| 593-6802 | 0276 | F/A18 C/D INIT JAU-25/A (DODIC XW 52) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0002 | E |  |
+| 593-6803 | 0173 | F/A18 C/D CART ACT INIT (DODIC MJ 98)) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 593-6806 | 0276 | F/A18 C CART CCU-71/A (DODIC XW 57) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0026 | E |  |
+| 593-6807 | 0276 | F/A18 D CART CCU-72/A (DODIC XW 58) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0028 | E |  |
+| 593-6808 | 0410 | F/A18 D EXPL SEQ DCU-241/A (DODIC XW 53) | 1 | 1.4D | 1.4 | 333 | 3 | 0.0007 | E |  |
+| 593-6809 | 0276 | F/A18 D EXPL INIT JAU-24/A (DODIC XW 55) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0003 | E |  |
+| 593-6810 | 0276 | F/A18 D EXPL INIT JAU-23/A (DODIC XW 54) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0003 | E |  |
+| 593-6811 | 0367 | F/A18 C DET CORD RAU-2/A (DODIC SN 97) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6812 | 0367 | F/A18 D DET CORD RAU-2/A (DODIC SN 98) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6818 | 0323 | F/A18 C/D FIRE EXT CART (DODIC JL 43) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6819 | 0323 | F/A18 C/D FIRE EXT CART (DODIC JL 44) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6820 | 0186 | F/A18 C/D ROCK MK109 MOD 1 (DODIC SS 67) | 1 | 1.3C | 1 | 20 | 50 | 0.4536 | C5000D |  |
+| 593-6824 | 0367 | F/A18 C/D FIRE EXT CART (DODIC JL 42) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6831 | 0276 | F/A18 C/D CART CCU-99/A (DODIC MT 97) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0034 | E |  |
+| 593-6832 | 0276 | F/A18 C/D CART CCU-118/A (DODIC MT 13) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0062 | E |  |
+| 593-6833 | 0276 | F/A18 C/D CART CCU-105/A (DODIC MT 91) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0077 | E |  |
+| 593-6835 | 0276 | F/A18 C/D CART CCU-102/A (DODIC MT 98) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0081 | E |  |
+| 593-6836 | 0276 | F/A18 C/D CART CCU-101/A (DODIC MT 89) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0248 | E |  |
+| 593-6837 | 0276 | F/A18 C/D CART CCU-100/A (DODIC MT 88) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0728 | E |  |
+| 593-6839 | 0276 | F/A18 C/D INIT 0.3 SEC DEL (DODIC MC 50) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0022 | E |  |
+| 593-6840 | 0276 | F/A18 C/D INIT JAU-56/A (DODIC MT 07) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0415 | E |  |
+| 593-6841 | 0276 | F/A18 D INIT JAU-66/A (DODIC MT 16) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0068 | E |  |
+| 593-6843 | inert | F/A18 C/D BATT MXU-792A/A (DODIC CWDR) |  |  |  |  |  |  |  |  |
+| 593-6844 | 0186 | F/A18 C/D ROCK MK124 MOD 0 (DODIC MT 31) | 1 | 1.3C | 1 | 20 | 50 | 3.0969 | C5000D |  |
+| 593-6845 | 0186 | F/A18 C/D ROCK MK122 MOD 0 (DODIC MT 29) | 1 | 1.3C | 1 | 20 | 50 | 0.2110 | C5000D |  |
+| 593-6846 | 0186 | F/A18 D ROCK MK123 MOD 0 (DODIC MT 30) | 1 | 1.3C | 1 | 20 | 50 | 3.0969 | C5000D |  |
+| 593-6848 | 0276 | F/A18 C/D T DELAY JAU-76/A (DODIC WB 55) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0020 | E |  |
+| 593-6849 | 0276 | F/A18 D T DELAY JAU-77/A (DODIC WB 56) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0020 | E |  |
+| 593-6851 | 0367 | F/A18 C/D CART CCU-132/A (DODIC SR 94) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6852 | 0173 | F/A18 C/D INIT CCU-133/A (DODIC SQ 03) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6853 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 14) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6854 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 12) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6855 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 11) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6856 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 07) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6857 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 10) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6858 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 08) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6859 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 17) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6860 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 16) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6861 | 0367 | F/A18 C/D DET CORD RAU-2/A (DODIC SP 15) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6862 | 0367 | F/A18 C DET CORD RAU-2/A (DODIC SP 18) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6863 | 0367 | F/A18 C DET CORD RAU-2/A (DODIC SP 06) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6864 | 0367 | F/A18 C DET CORD RAU-2/A (DODIC SP 19) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6865 | 0367 | F/A18 C DET CORD RAU-2/A (DODIC SP 09) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6866 | 0367 | F/A18 C DET CORD RAU-2/A (DODIC SP 05) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6867 | 0367 | F/A18 C DET CORD RAU-2/A (DODIC SP 04) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 593-6869 | 0237 | F/A18 C/D CUTTER BBU-57/A (DODIC SR 95) | 1 | 1.4D | 1.4 | 333 | 3 | 0.0159 | E |  |
+| 593-6870 | 0173 | F/A18 C/D CUTTER BBU-58/A (DODIC SQ 04) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6885 | 0276 | F/A18 C/D CART CCU-136A/A | 1 | 1.4C | 1.4 | 333 | 3 | 0.0003 | E |  |
+| 593-6886 | 0093 | F/A18 C/D FLARE (MJU-38A/B) | 1 | 1.3G | 1 | 20 | 50 | 0.1512 | C5000D |  |
+| 593-6887 | 1383 | F/A18 C/D FLARE (MJU-49/B) | 4.2 | siehe UN 1383 PYROPHORES METALL, N.A.G. <br>oder PYROPHORE LEGIERUNG, N.A.G. |  |  |  |  |  |  |
+| 593-6891 | 0276 | F/A18 C/D CART MK 19 MOD 0 (DODIC MO 12) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0020 | E |  |
+| 593-6892 | 0276 | F/A18 C/D CART CCU-45/B (DODIC MD 65) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0088 | E |  |
+| 593-6893 | 0276 | F/A18 C/D INIT JAU-74/A (DODIC WB 15) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0410 | E |  |
+| 593-6894 | 0276 | F/A18 C/D CART CCU-146/A (DODIC WB 16) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0395 | E |  |
+| 593-6901 | 0323 | EKAPP PAT 07 (HELI) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0007 | E |  |
+| 593-6902 | 0323 | KAPP-PAT EL ZUE (TAA 76 LLS) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 593-6903 | 0323 | EC635 EKAPP-PAT 05 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0002 | E |  |
+| 593-6910 | 0276 | LASTENABSCH PAT 78 EL ZUE (DODIC M 189) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0043 | E |  |
+| 593-6911 | 0276 | LASTENABSCH PAT 79 EL ZUE (MAU-50,TIGER) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0152 | E |  |
+| 593-6914 | 1383 | IR-PAT 12 (1"X1" FLZ) | 4.2 | siehe UN 1383 PYROPHORES METALL, N.A.G. <br>oder PYROPHORE LEGIERUNG, N.A.G. |  |  |  |  |  |  |
+| 593-6915 | 0093 | IR-PAT 10 EL ZUE (1"X1" FLZ) | 1 | 1.3G | 1 | 20 | 50 | 0.0710 | C5000D |  |
+| 593-6917 | 0093 | IR-PAT 06 EL ZUE (1"X1" FLZ) | 1 | 1.3G | 1 | 20 | 50 | 0.1100 | C5000D |  |
+| 593-6920 | 0240 | ADS 95 EJECTION ROCKET | 1 | 1.3G | 1 | 20 | 50 | 0.0850 | C5000D |  |
+| 593-6921 | 0070 | PARACHUTE COVER CUTTER | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0001 | E |  |
+| 593-6923 | 0093 | IR-PAT 22 EL ZUE (1"x1" FLZ) | 1 | 1.3G | 1 | 20 | 50 | 0.1050 | C5000D |  |
+| 593-6926 | 0323 | ABSCH PAT 12 EL ZUE (CCU-145/A)) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 593-6927 | 0323 | ABSCH PAT 16 EL ZUE (CCM 11 MK1)) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0005 | E |  |
+| 593-6951 | 0276 | FLOESCHPAT 89 EL ZUE(861-345, HINTEN) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0007 | E |  |
+| 593-6952 | 0276 | FLOESCHPAT 89 EL ZUE (861-355, VORNE) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0007 | E |  |
+| 593-6953 | 0276 | FLOESCHPAT VORNE EL ZUE, EC635 | 1 | 1.4C | 1.4 | 333 | 3 | 0.0004 | E |  |
+| 593-6954 | 0276 | FLOESCHPAT HINTEN EL ZUE, EC635 | 1 | 1.4C | 1.4 | 333 | 3 | 0.0004 | E |  |
+| 593-6955 | 0276 | SATZ SS PAT (MK CH11A PC9, VORN U HINT) | 1 | 1.4C | 1.4 | 333 | 3 | 0.1562 | E |  |
+| 593-6956 | 0276 | SATZ KDO SYST AUSL PAT (SS MK CH11A PC9) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0065 | E |  |
+| 593-6982 | 0276 | SS F-5 E/F MANN/SITZ TRENN PAT | 1 | 1.4C | 1.4 | 333 | 3 | 0.0030 | E |  |
+| 593-6983 | 0276 | SS F-5 E/F TREIB PAT (DODIC MT 84) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0020 | E |  |
+| 593-6984 | 0276 | SS F-5 E/F VERST PAT (PIL SCHIRMAUSZPAT) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0001 | E |  |
+| 593-6985 | 0276 | SS F-5 E/F HANDAUSL PAT (DODIC M 700) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0035 | E |  |
+| 593-6986 | 0276 | SS F-5 F HANDAUSL PAT (DODIC MF 69) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0031 | E |  |
+| 593-6987 | 0276 | SS F-5 E/F SITZAUSL PAT (DODIC M 710) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0027 | E |  |
+| 593-6988 | 0276 | SS F-5 E/F SITZAUFRICHT PAT | 1 | 1.4C | 1.4 | 333 | 3 | 0.0040 | E |  |
+| 593-6989 | 0276 | SS F-5 E/F STABISCHIRM AUSZIEH PAT | 1 | 1.4C | 1.4 | 333 | 3 | 0.0035 | E |  |
+| 593-6990 | 0186 | SS F-5 E/F SITZABSCH PAT (CKU-7A/A) | 1 | 1.3C | 1 | 20 | 50 | 3.2330 | C5000D |  |
+| 593-6992 | 0276 | SS F-5 F ROLLGURTEN PAT (DODIC SP 97) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0081 | E |  |
+| 593-6993 | 0276 | SS F-5 F TREIB PAT VORNE (DODIC MF 70) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0031 | E |  |
+| 593-6994 | 0276 | SS F-5 F TREIB PAT HINTEN (DODIC MF 71) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0052 | E |  |
+| 593-6995 | 0276 | SS F-5 F DACHABWURF VPAT (DODIC M 703) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0045 | E |  |
+| 593-6996 | 0276 | SS F-5 F VORDERSITZAUSL VPAT | 1 | 1.4C | 1.4 | 333 | 3 | 0.0045 | E |  |
+| 593-6997 | 0276 | SS F-5 E/F DACHABWURF PAT (DODIC M 897) | 1 | 1.4C | 1.4 | 333 | 3 | 0.0068 | E |  |
+| 593-6998 | 0276 | SS F-5 E/F PILOTENSCHIRM AUSZIEH PAT | 1 | 1.4C | 1.4 | 333 | 3 | 0.0009 | E |  |
+| 593-6999 | 0276 | SS F-5 E ROLLGURTEN PAT | 1 | 1.4C | 1.4 | 333 | 3 | 0.0081 | E |  |
+| 594-7005 | 0014 | 5,6MM GW MARK PAT 90 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 594-7006 | 0014 | 5,6MM GW MARK PAT 90 (gegurtet) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 594-7036 | 0014 | 7,5MM MARK PAT MG 51 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0007 | E |  |
+| 594-7040 | 0014 | 8,6MM GW MARK PAT 10 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0022 | E |  |
+| 594-7055 | 0014 | 9MM PIST MARK PAT 77 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 594-7061 | 0014 | 9MM REV KPAT 05 | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0003 | E |  |
+| 594-7070 | 0413 | 35MM FLAB KAN 63 MARK PAT | 1 | 1.2C | 1 | 20 | 50 | 0.3035 | B1000C |  |
+| 594-7110 | 0413 | 7,5CM FKAN MARK PAT | 1 | 1.2C | 1 | 20 | 50 | 0.1350 | B1000C |  |
+| 594-7350 | 0312 | ABSCH MARK PAT 93 (SIM SYST PZF) | 1 | 1.4G | 1.4 | 333 | 3 | 0.0060 | E |  |
+| 594-7360 | 0281 | ABSCH MARK PAT 94 (ABSCH SIM STINGER) | 1 | 1.2C | 1 | 20 | 50 | 0.2000 | B1000C |  |
+| 594-7425 | inert | MARK HG 85 |  |  |  |  |  |  |  |  |
+| 594-7426 | inert | Z KOMPL (MARK HG 85) |  |  |  |  |  |  |  |  |
+| 594-7427 | 0373 | KPAT (MARK HG 85) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0010 | E |  |
+| 594-7428 | 0373 | KPAT MARK HG 85, (153 DB) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0020 | E |  |
+| 594-7710 | inert | MARK SPR ROHR |  |  |  |  |  |  |  |  |
+| 594-7770 | 0373 | MARK ZUE VOR 90 (MARK SPR ROHR) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0004 | E |  |
+| 594-7812 | 0054 | 26,5MM RAKP 78 KPAT | 1 | 1.3G | 1 | 20 | 50 | 0.0115 | C5000D |  |
+| 594-7817 | 0431 | U IRRITATIONSKOERPER 14 | 1 | 1.4G | 1.4 | 333 | 3 | 0.0050 | E |  |
+| 594-7845 | 0405 | ABSCH MARK PAT 83, 6 SCHUSS (SIM SYST 81) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0216 | E |  |
+| 594-7847 | 0405 | TREFFER MARK PAT 87, ORANGE (SIM SYST 81) | 1 | 1.4S | 1.4 | unbegrenzt |  | 0.0685 | E |  |
+| 594-7848 | 0431 | MARK PAT 03, WEISS (SIMUG), | 1 | 1.4G | 1.4 | 333 | 3 | 0.0240 | E |  |
+| 594-7850 | 0487 | HEULPET ROT | 1 | 1.3G | 1 | 20 | 50 | 0.0380 | C5000D |  |
+| 594-7851 | 0487 | HEULPET BLAU | 1 | 1.3G | 1 | 20 | 50 | 0.0380 | C5000D |  |
+| 594-7852 | 0487 | HEULPET GELB | 1 | 1.3G | 1 | 20 | 50 | 0.0380 | C5000D |  |
+| 594-7857 | 0487 | KPET ROT | 1 | 1.3G | 1 | 20 | 50 | 0.0270 | C5000D |  |
+| 594-7858 | 0487 | KPET BLAU | 1 | 1.3G | 1 | 20 | 50 | 0.0270 | C5000D |  |
+| 594-7859 | 0487 | KPET GELB | 1 | 1.3G | 1 | 20 | 50 | 0.0270 | C5000D |  |
+| 594-7875 | 0197 | MARK PAT SIK, ORANGE | 1 | 1.4G | 1.4 | 333 | 3 | 0.0105 | E |  |
+| 594-7900 | 1950 | MARK SPRAY MARK RSG 2000 | 2 | siehe UN 1950 DRUCKGASPACKUNGEN, entzündbar, 2.1 |  |  |  |  |  |  |
+| 594-7910 | 1950 | MARK RSG 2000 | 2 | siehe UN 1950 DRUCKGASPACKUNGEN, entzündbar, 2.1 |  |  |  |  |  |  |
+| 595-8444 | 3363 | LWF LL AIM-9X CATM | 9 | siehe UN 3363 GEFÄHRLICHE GÜTER IN GERÄTEN |  |  |  |  |  |  |
+| Zivil | 0027 | SCHWARZPULVER, gekörnt oder in Mehlform | 1 | 1.1D | 1 | 20 | 50 | verschieden | B1000C |  |
+| Zivil | 0081 | SPRENGSTOFF, TYP A | 1 | 1.1D | 1 | 50 | 20 | verschieden | B1000C |  |
+| Zivil | 0082 | SPRENGSTOFF, TYP B | 1 | 1.1D | 1 | 50 | 20 | verschieden | B1000C |  |
+| Zivil | 0083 | SPRENGSTOFF, TYP C | 1 | 1.1D | 1 | 20 | 50 | verschieden | B1000C |  |
+| Zivil | 0084 | SPRENGSTOFF, TYP D | 1 | 1.1D | 1 | 50 | 20 | verschieden | B1000C |  |
+| Zivil | 0241 | SPRENGSTOFF, TYP E | 1 | 1.1D | 1 | 50 | 20 | verschieden | B1000C |  |
+| Zivil | 0456 | SPRENGKAPSELN, ELEKTRISCH | 1 | 1.4S | 1.4 | unbegrenzt |  | verschieden | E |  |
 
 ## Übrige Klassen
 
@@ -1695,150 +2155,152 @@ Klasse 1 – Explosive Stoffe und Gegenstände mit Explosivstoff
 [^36]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
 [^37]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
 [^38]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^39]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 4423). Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^40]: SR 510.301
-[^41]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^42]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^43]: SR 512.30
-[^44]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^45]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^39]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^40]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016 (AS 2016 4423). Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^41]: SR 510.301
+[^42]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^43]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^44]: SR 512.30
+[^45]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
 [^46]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^47]: Ausdruck gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^48]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^49]: SR 512.30
-[^50]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^47]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^48]: Ausdruck gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^49]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^50]: SR 512.30
 [^51]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^52]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^53]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^54]: SR 832.312.15
-[^55]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
-[^56]: Ausdruck gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^57]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^58]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
-[^59]: SR 511.12
-[^60]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019 (AS 2019 771). Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^61]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^52]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^53]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^54]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^55]: SR 832.312.15
+[^56]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
+[^57]: Ausdruck gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^58]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^59]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
+[^60]: SR 511.12
+[^61]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019 (AS 2019 771). Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
 [^62]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^63]: SR 511.12
-[^64]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^65]: Diese EKAS-Richtlinie kann abgerufen werden unter www.ekas.admin.ch.
-[^66]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^67]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^63]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^64]: SR 511.12
+[^65]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^66]: Diese EKAS-Richtlinie kann abgerufen werden unter www.ekas.admin.ch.
+[^67]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
 [^68]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^69]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^70]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^71]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^72]: SR 741.51
+[^69]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^70]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^71]: Ausdruck gemäss Anhang Ziff. II 17 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^72]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
 [^73]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^74]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^75]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^76]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^77]: SR 741.58
-[^78]: SR 741.51
-[^79]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^80]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^74]: SR 741.51
+[^75]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^76]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^77]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^78]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^79]: SR 741.58
+[^80]: SR 741.51
 [^81]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^82]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^82]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
 [^83]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^84]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^85]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^86]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^84]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^85]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^86]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
 [^87]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^88]: SR 511.12
-[^89]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^90]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^91]: SR 741.41
-[^92]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^93]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^94]: SR 0.741.621
-[^95]: SR 741.621
-[^96]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^97]: SR 741.41
-[^98]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
-[^99]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^100]: SR 514.31
-[^101]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^102]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^103]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^104]: Fassung gemäss Ziff. II der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
-[^105]: SR 513.74
-[^106]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^107]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
-[^108]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^109]: SR 510.301
+[^88]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^89]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^90]: SR 511.12
+[^91]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^92]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^93]: SR 741.41
+[^94]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^95]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^96]: SR 0.741.621
+[^97]: SR 741.621
+[^98]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^99]: SR 741.41
+[^100]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
+[^101]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^102]: SR 514.31
+[^103]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^104]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^105]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^106]: Fassung gemäss Ziff. II der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^107]: SR 513.74
+[^108]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^109]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
 [^110]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^111]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^112]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
-[^113]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
-[^114]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^115]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^111]: SR 510.301
+[^112]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^113]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^114]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
+[^115]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
 [^116]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^117]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6015).
+[^117]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
 [^118]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^119]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^119]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6015).
 [^120]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
 [^121]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^122]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^123]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^124]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^125]: Eingefügt durch Ziff. I der V vom 14. Juni 2013 (AS 2013 1801). Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^126]: Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 467).
-[^127]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^128]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^129]: SR 0.741.621
-[^130]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^131]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^122]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^123]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^124]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^125]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^126]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^127]: Eingefügt durch Ziff. I der V vom 14. Juni 2013 (AS 2013 1801). Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^128]: Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 467).
+[^129]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^130]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^131]: SR 0.741.621
 [^132]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^133]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^134]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^135]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
-[^136]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^133]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^134]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^135]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^136]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
 [^137]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
-[^138]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^139]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^140]: Fassung gemäss Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^141]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Fassung gemäss Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^142]: SR 741.013
-[^143]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Aufgehoben durch Ziff. II der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2016 (AS 2015 2585).
-[^144]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^145]: Aufgehoben durch Ziff. I der V vom 13. Febr. 2019, mit Wirkung seit 15. März 2019 (AS 2019 771).
+[^138]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^139]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
+[^140]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^141]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^142]: Fassung gemäss Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^143]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Fassung gemäss Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^144]: SR 741.013
+[^145]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Aufgehoben durch Ziff. II der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2016 (AS 2015 2585).
 [^146]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^147]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^148]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
-[^149]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^150]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^151]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^152]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^153]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^154]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^155]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^156]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
-[^157]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^158]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^159]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
+[^147]: Aufgehoben durch Ziff. I der V vom 13. Febr. 2019, mit Wirkung seit 15. März 2019 (AS 2019 771).
+[^148]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^149]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^150]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
+[^151]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^152]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^153]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^154]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^155]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^156]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^157]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^158]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
+[^159]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
 [^160]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^161]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^162]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^163]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^164]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^165]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
-[^166]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^161]: Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
+[^162]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^163]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^164]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^165]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^166]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
 [^167]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
-[^168]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-[^169]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
-[^170]: [AS 1994 2211, 1996 158, 1997 2779 Ziff. II 29, 1998 1796 Art. 1 Ziff. 1]
-[^171]: Die Änderungen können unter AS 2004 945 konsultiert werden.
-[^172]: Aufgehoben durch Ziff. I der V vom 12. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5653).
-[^173]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
-[^174]: SR 0.741.621
-[^175]: Aufgehoben durch Ziff. I der V vom 27. Mai 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1695).
-[^176]: Eingefügt durch Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1695).
-[^177]: SR 0.741.621
-[^178]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
-[^179]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
-[^180]: SR 741.621
-[^181]: SR 0.741.621
-[^182]: SR 814.610
-[^183]: SR 741.21
-[^184]: SR 814.501
-[^185]: SR 930.111.4
+[^168]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^169]: Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1801).
+[^170]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
+[^171]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6015).
+[^172]: [AS 1994 2211, 1996 158, 1997 2779 Ziff. II 29, 1998 1796 Art. 1 Ziff. 1]
+[^173]: Die Änderungen können unter AS 2004 945 konsultiert werden.
+[^174]: Aufgehoben durch Ziff. I der V vom 12. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5653).
+[^175]: Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5653).
+[^176]: SR 0.741.621
+[^177]: Aufgehoben durch Ziff. I der V vom 27. Mai 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1695).
+[^178]: Eingefügt durch Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1695).
+[^179]: SR 0.741.621
+[^180]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4423).
+[^181]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 15. März 2019 (AS 2019 771).
+[^182]: SR 741.621
+[^183]: SR 0.741.621
+[^184]: SR 814.610
+[^185]: SR 741.21
+[^186]: SR 814.501
+[^187]: SR 930.111.4
