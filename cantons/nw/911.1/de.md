@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "911.1"
 title: "Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/911.1/versions/666/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/911.1/versions/961/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12016"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Polizeiwesen
 
 (Polizeigesetz, PolG)
 
-vom 11.06.2014 (Stand 01.01.2016)
+vom 11.06.2014 (Stand 01.01.2022)
 
 Der Landrat von Nidwalden,
 
@@ -59,6 +59,8 @@ beschliesst:
 - 7. Wahrnehmung der Aufgaben der Bewilligungsbehörde im Sinne des Konkordates über private Sicherheitsdienstleistungen[^3];
 - 8. Erfüllung der weiteren ihr durch die Gesetzgebung übertragenen Aufgaben.
 
+<sup>4</sup> Sie ist die für die Fälle häuslicher Gewalt zuständige kantonale Stelle gemäss Art. 55a Abs. 2 StGB[^4]. \*
+
 ###### Art. 4 3. Hilfskräfte der Polizei
 
 <sup>1</sup> Die Polizei kann Hilfskräfte beiziehen.
@@ -99,7 +101,7 @@ beschliesst:
 
 <sup>2</sup> Personalrechtlich unterstehen sie dem Kanton Nidwalden.
 
-<sup>3</sup> Soweit die Polizeiangehörigen durch die am Einsatzort geltenden Bestimmungen über die Haftung für von ihnen verursachte Schäden schlechter gestellt werden als bei der Anwendung des Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz)[^4], übernimmt der Kanton den Mehrbetrag.
+<sup>3</sup> Soweit die Polizeiangehörigen durch die am Einsatzort geltenden Bestimmungen über die Haftung für von ihnen verursachte Schäden schlechter gestellt werden als bei der Anwendung des Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz)[^5], übernimmt der Kanton den Mehrbetrag.
 
 # 2 Polizeiliches Handeln
 
@@ -291,7 +293,7 @@ beschliesst:
 - 4. die Person selber ernsthaft und unmittelbar gefährdet ist; oder
 - 5. die Wahrung der Rechte von Personen dies erfordert.
 
-<sup>2</sup> In besonderen Fällen, insbesondere bei Ausführungs-, Fortsetzungs- oder Wiederholungsgefahr der Gefährdung oder Störung, kann die Polizei das Verbot unter Androhung der Straffolgen von Art. 292 Strafgesetzbuch (StGB)[^5] für höchstens 14 Tage verfügen.
+<sup>2</sup> In besonderen Fällen, insbesondere bei Ausführungs-, Fortsetzungs- oder Wiederholungsgefahr der Gefährdung oder Störung, kann die Polizei das Verbot unter Androhung der Straffolgen von Art. 292 Strafgesetzbuch (StGB)[^6] für höchstens 14 Tage verfügen.
 
 ## 3.5 Zu- und Rückführung
 
@@ -458,11 +460,11 @@ beschliesst:
 
 <sup>4</sup> Für den Einsatz technischer Geräte gilt Art. 46 Abs. 2 und 3 sinngemäss.
 
-<sup>5</sup> Der Einsatz einer verdeckten Vorermittlerin oder eines verdeckten Vorermittlers bedarf vorgängig der Bewilligung durch das Zwangsmassnahmengericht. Das Bewilligungsverfahren richtet sich sinngemäss nach Art. 289 StPO[^6].
+<sup>5</sup> Der Einsatz einer verdeckten Vorermittlerin oder eines verdeckten Vorermittlers bedarf vorgängig der Bewilligung durch das Zwangsmassnahmengericht. Das Bewilligungsverfahren richtet sich sinngemäss nach Art. 289 StPO[^7].
 
 ###### Art. 49 Verdeckte Registrierung
 
-<sup>1</sup> Die Polizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen und Fahrzeuge gemäss Art. 36 ff. des EU-Beschlusses über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems der zweiten Generation (SIS II)[^7] verdeckt registrieren lassen.
+<sup>1</sup> Die Polizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen und Fahrzeuge gemäss Art. 36 ff. des EU-Beschlusses über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems der zweiten Generation (SIS II)[^8] verdeckt registrieren lassen.
 
 ###### Art. 50 Vertrauliche Quellen
 
@@ -472,7 +474,7 @@ beschliesst:
 
 <sup>1</sup> Die Polizei kann ausserhalb von Strafverfahren zur Auffindung einer vermissten Person eine auf Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs anordnen.
 
-<sup>2</sup> Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^8].
+<sup>2</sup> Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^9].
 
 <sup>3</sup> Genehmigungsbehörde ist das Zwangsmassnahmengericht, Beschwerdeinstanz ist das Verwaltungsgericht.
 
@@ -502,7 +504,7 @@ beschliesst:
 
 ###### Art. 56 Grundsatz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über den Datenschutz (Kantonales Datenschutzgesetz, kDSG)[^9].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über den Datenschutz (Kantonales Datenschutzgesetz, kDSG)[^10].
 
 ###### Art. 57 Datenbeschaffung und ‑bearbeitung, Datenbearbeitungssysteme
 
@@ -525,9 +527,9 @@ beschliesst:
 
 <sup>3</sup> Das gegenseitige Übernehmen von Stammdaten sowie der Austausch von Informationen über laufende und abgeschlossene Verfahren zwischen Staatsanwaltschaft und Polizei sind zulässig.
 
-<sup>4</sup> Die Bekanntgabe von Personendaten, die bei einem Schengen-Staat erhoben wurden, an einen Drittstaat, eine internationale Einrichtung oder an Private richtet sich ausserhalb von Strafverfahren sinngemäss nach dem Bundesgesetz über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG)[^10].
+<sup>4</sup> Die Bekanntgabe von Personendaten, die bei einem Schengen-Staat erhoben wurden, an einen Drittstaat, eine internationale Einrichtung oder an Private richtet sich ausserhalb von Strafverfahren sinngemäss nach dem Bundesgesetz über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG)[^11].
 
-<sup>5</sup> Besonders schützenswerte Personendaten dürfen nur gemäss Art. 11 Abs. 2 kDSG[^11] weitergegeben werden.
+<sup>5</sup> Besonders schützenswerte Personendaten dürfen nur gemäss Art. 11 Abs. 2 kDSG[^12] weitergegeben werden.
 
 ###### Art. 59 Datenaustausch im Abrufverfahren
 
@@ -555,7 +557,7 @@ beschliesst:
 
 ###### Art. 61 Erhebung von amtlichen Kosten
 
-<sup>1</sup> Die Erhebung von amtlichen Kosten für polizeiliche Tätigkeiten richtet sich nach der Gebührengesetzgebung[^12].
+<sup>1</sup> Die Erhebung von amtlichen Kosten für polizeiliche Tätigkeiten richtet sich nach der Gebührengesetzgebung[^13].
 
 <sup>2</sup> Die Bezahlung der amtlichen Kosten wird insbesondere verlangt von:
 
@@ -577,7 +579,7 @@ beschliesst:
 
 ###### Art. 63 Haftung
 
-<sup>1</sup> Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes[^13].
+<sup>1</sup> Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes[^14].
 
 # 7 Alarmanlagen
 
@@ -591,7 +593,7 @@ beschliesst:
 
 <sup>1</sup> Beschwerden gegen Verfügungen oder Entscheide, die in Anwendung dieses Erlasses ergehen, haben keine aufschiebende Wirkung.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^14].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^15].
 
 # 9 Vollzugs-, Übergangs- und Schlussbestimmungen
 
@@ -605,41 +607,41 @@ beschliesst:
 
 ###### Art. 68 Änderung bisherigen Rechts 1. Einführungsgesetz zum Zivilgesetzbuch
 
-<sup>1</sup> Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)[^15] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)[^16] wird wie folgt geändert: …
 
 ###### Art. 69 2. Gerichtsgesetz
 
-<sup>1</sup> Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^16] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^17] wird wie folgt geändert: …
 
 ###### Art. 70 3. Verwaltungsrechtspflegeverordnung
 
-<sup>1</sup> Die Verordnung über das Verfahren und die Verwaltungsrechtspflege vom 8. Februar 1985 (Verwaltungsrechtspflegeverordnung)[^17] wird wie folgt geändert: …
+<sup>1</sup> Die Verordnung über das Verfahren und die Verwaltungsrechtspflege vom 8. Februar 1985 (Verwaltungsrechtspflegeverordnung)[^18] wird wie folgt geändert: …
 
 ###### Art. 71 4. Zivilschutzgesetz
 
-<sup>1</sup> Das Einführungsgesetz vom 22. Oktober 2003 zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz)[^18] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 22. Oktober 2003 zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz)[^19] wird wie folgt geändert: …
 
 ###### Art. 72 5. Kantonales Strassenverkehrsgesetz
 
-<sup>1</sup> Das Einführungsgesetz vom 22. Oktober 2008 zur Bundesgesetzgebung über den Strassenverkehr (Kantonales Strassenverkehrsgesetz)[^19] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 22. Oktober 2008 zur Bundesgesetzgebung über den Strassenverkehr (Kantonales Strassenverkehrsgesetz)[^20] wird wie folgt geändert: …
 
 ###### Art. 73 6. Sozialhilfegesetz
 
-<sup>1</sup> Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^20] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^21] wird wie folgt geändert: …
 
 ###### Art. 74 7. Polizeigesetz
 
-<sup>1</sup> Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)[^21] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)[^22] wird wie folgt geändert: …
 
 ###### Art. 75 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das Polizeiwesen (Polizeiverordnung, PolV)[^22] wird aufgehoben. …
+<sup>1</sup> Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das Polizeiwesen (Polizeiverordnung, PolV)[^23] wird aufgehoben. …
 
 ###### Art. 76 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^23].
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^24].
 
 A 2014, 1085, 1578
 
@@ -649,34 +651,37 @@ A 2014, 1085, 1578
 |---|---|---|---|---|
 | 11.06.2014 | 01.11.2014 | Erlass | Erstfassung | A 2014, 1085, 1578 |
 | 27.05.2015 | 01.01.2016 | Art. 65 | totalrevidiert | A 2015, 881, 1338 |
+| 29.09.2021 | 01.01.2022 | Art. 3 Abs. 4 | eingefügt | A 2021, 1786, 2311 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.06.2014 | 01.11.2014 | Erstfassung | A 2014, 1085, 1578 |
+| Art. 3 Abs. 4 | 29.09.2021 | 01.01.2022 | eingefügt | A 2021, 1786, 2311 |
 | Art. 65 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
 
 [^1]: SR 312.0
 [^2]: SR 312.1
 [^3]: NG 911.2
-[^4]: NG 161.2
-[^5]: SR 311.0
-[^6]: SR 312.0
-[^7]: Beschluss 2007/533/JI vom 12. Juni 2007, Amtsblatt der EU Nr. L 205/63 vom 7.8.2007
-[^8]: SR 780.1
-[^9]: NG 232.1
-[^10]: SR 362.2
-[^11]: NG 232.1
-[^12]: NG 265.5
-[^13]: NG 161.2
-[^14]: NG 265.1
-[^15]: NG 211.1
-[^16]: NG 261.1
-[^17]: NG 265.1
-[^18]: NG 421.1
-[^19]: NG 651.1
-[^20]: NG 761.1
-[^21]: NG 911.1
-[^22]: NG 911.11
-[^23]: In Kraft seit 1. November 2014
+[^4]: SR 311.0
+[^5]: NG 161.2
+[^6]: SR 311.0
+[^7]: SR 312.0
+[^8]: Beschluss 2007/533/JI vom 12. Juni 2007, Amtsblatt der EU Nr. L 205/63 vom 7.8.2007
+[^9]: SR 780.1
+[^10]: NG 232.1
+[^11]: SR 362.2
+[^12]: NG 232.1
+[^13]: NG 265.5
+[^14]: NG 161.2
+[^15]: NG 265.1
+[^16]: NG 211.1
+[^17]: NG 261.1
+[^18]: NG 265.1
+[^19]: NG 421.1
+[^20]: NG 651.1
+[^21]: NG 761.1
+[^22]: NG 911.1
+[^23]: NG 911.11
+[^24]: In Kraft seit 1. November 2014
