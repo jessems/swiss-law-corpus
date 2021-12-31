@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "341.101"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192875/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14375"
 format: "pdf"
 ---
@@ -51,7 +51,6 @@ Schaffhauser Rechtsbuch 1997
 341.101
 
 Justizvollzugsverordnung (JVV)
-
 che Geldforderungen zum Inhalt haben, sowie für die Anordnung
 von Sicherheitsleistungen. Das Inkasso erfolgt durch die kantonale
 Finanzverwaltung. 15)
@@ -277,7 +276,6 @@ Schaffhauser Rechtsbuch 1997
 341.101
 
 Justizvollzugsverordnung (JVV)
-
 2 Sie werden auf die Vollzugsform der Halbgefangenschaft, des Arbeitsexternates sowie den Massnahmenvollzug und den der Verwahrung vorausgehenden Strafvollzug sinngemäss angewendet,
 soweit keine besondere Regelung besteht.
 3 Unter Vorbehalt der nachfolgenden Bestimmungen richtet sich die
@@ -370,9 +368,9 @@ Schaffhauser Rechtsbuch 1997
 341.101
 
 Justizvollzugsverordnung (JVV)
-
 oder für Besprechungen mit den für die Nachbetreuung zuständigen Stellen.
 § 21
+
 b) Dauer
 
 Die Dauer des Sachurlaubs richtet sich nach dem Urlaubszweck
@@ -479,7 +477,6 @@ Schaffhauser Rechtsbuch 1997
 341.101
 
 Justizvollzugsverordnung (JVV)
-
 e)
 
 keinen grösseren Strafrest aus einem früheren Strafvollzug
@@ -574,7 +571,6 @@ Schaffhauser Rechtsbuch 1997
 341.101
 
 Justizvollzugsverordnung (JVV)
-
 § 30 13)
 
 E.
@@ -885,20 +881,20 @@ ungsfachpersonal und die durch die Gefängnisleitung zugelassenen Gefängnisseel
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2022
 
 17
 
 341.101
 
 Justizvollzugsverordnung (JVV)
-
 diesem Zweck können auch Dienste beigezogen werden, die nicht
 dem Gefängnis angehören.
 2
 Die Seelsorgerinnen und Seelsorger werden vor Aufnahme ihrer
 Tätigkeit über ihre Pflichten orientiert.
 § 55
+
 Sozialhilfe
 
 Die Gefängnisverwaltung sorgt im Bedarfsfall für die Orientierung
@@ -913,33 +909,32 @@ c)
 
 Arbeitsentgelt
 
-§ 57
+§ 56a 18)
+Kostenträger für
+Vollzugskosten
+und persönliche
+Auslagen
+
+Die Kostenträger und die Abgrenzung von Vollzugskosten und Kosten für persönliche Auslagen richten sich nach den im Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
+
 Allgemein
 
-1
 Die Gefängnisleitung ist dafür besorgt, dass den Gefangenen Arbeit zugewiesen werden kann (Art. 81 StGB).
-2 Für eingewiesene Personen ausserhalb des Strafvollzugs besteht
+2
+Für eingewiesene Personen ausserhalb des Strafvollzugs besteht
 kein Arbeitszwang. Sie sind berechtigt, freigewählte Arbeiten zu
 verrichten, soweit diese mit dem Gefängnisbetrieb und dem Haftzweck vereinbar sind.
 3 Die Zuweisung von Arbeiten ausserhalb des Gefängnisses ist zulässig, sofern der Gefangene damit einverstanden ist und keine
 Fluchtgefahr besteht.
+4 Im Übrigen richtet sich die Regelung des Arbeitsentgeltes nach
+den im Anhang bezeichneten Richtlinien der Ostschweizerischen
+Strafvollzugskommission. 18)
 
-§ 58
-Ansatz
+§ 57
 
 18
 
 1
-Für die Arbeit wird ein von der Leistung abhängiges Entgelt ausgerichtet.
-2 Das Entgelt soll ermöglichen, persönliche Auslagen während des
-Vollzugs zu decken, sozialen Verpflichtungen nachzukommen,
-Wiedergutmachungsleistungen zu erbringen und ein Startkapital für
-die Zeit nach der Entlassung zu ersparen.
-3 Bei unverschuldeter Beschäftigungslosigkeit oder unverschuldeter
-Arbeitsunfähigkeit wegen Krankheit oder Unfall wird eine Entschädigung von wenigstens Fr. 5.-- je Arbeitstag ausbezahlt, höchstens
-aber soviel wie das zuletzt entrichtete Arbeitsentgelt.
-4 Bei Ausgang und Urlaub, Freizeitaktivitäten, Arbeitsverweigerung
-und Arbeitssperre sowie während des Arrestvollzugs wird kein Arbeitsentgelt ausgerichtet.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -947,79 +942,26 @@ Justizvollzugsverordnung (JVV)
 
 341.101
 
-§ 59
-1 Das Arbeitsentgelt wird auf das persönliche Konto gutgeschrie- Auszahlung und
-Abrechnung
-ben.
-2 Die Abrechnungen erfolgen regelmässig und werden auf Anfrage
-bekannt gegeben.
-
-§ 60
-Das Konto dient zur Bezahlung der persönlichen Auslagen wäh- Freie
-Verwendung
-rend des Vollzugs, insbesondere für:
-a) Einkäufe von Gebrauchsartikeln und Genussmitteln;
-b) Gebühren für Porti und die Benutzung von Telefon und Fernseher;
-c)
-Zeitungs- und Zeitschriftenabonnemente;
-d) Freizeitmaterial;
-e) die Kosten von Ausgang und Urlaub;
-f)
-Kostenbeteiligung für AHV/IV, Kranken- und Unfallversicherung, nicht gedeckte medizinische Leistungen und Behandlungskosten, besondere Weiterbildungsmassnahmen oder
-Zahnbehandlungen;
-g) Wiedergutmachungsleistungen und die Abzahlung von Schulden.
-2
-Über das Konto kann im Rahmen der Hausordnung und des Vollzugsplans frei verfügt werden, sofern zumindest Fr. 2'000.-- auf
-dem Konto verbleiben.
-1
-
-§ 61
-Bezüge, mit denen die Kontolimite von Fr. 2'000.-- unterschritten Besondere
-Verwendung
-wird, kann die Gefängnisverwaltung bewilligen, insbesondere
-a) zur Unterstützung des Ehepartners, des eingetragenen Partners, des Lebenspartners und der Kinder der eingewiesenen
-Person;
-b) für besondere Aus- und Weiterbildungen;
-c)
-für Leistungen an Geschädigte oder zur Abzahlung von
-Schulden;
-d) für Zahnbehandlungen.
-2
-Das Guthaben wird am Entlassungstag nach Vereinbarung mit
-den zuständigen Betreuungsorganen der zu entlassenden Person
-oder zu seinen Gunsten dem Bewährungsdienst respektive bei umfassender Beistandschaft dem Beistand ausbezahlt oder überwiesen. Vorbehalten bleibt eine von den zuständigen Behörden verfüg1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-19
-
-341.101
-
-Justizvollzugsverordnung (JVV)
-
-te Kostenbeteiligung. Ergeben sich Anstände, entscheidet die Gefängnisverwaltung. 5)
+§ 58 19)
+§ 59 19)
+§ 60 19)
+§ 61 19)
 
 d)
 
 Disziplinarrecht
 
 § 62
-Das Disziplinarwesen dient der Aufrechterhaltung der Ordnung
+Das Disziplinarwesen dient der Aufrechterhaltung der Ordnung Grundsatz
 und Sicherheit im Gefängnis.
 2 Bei Verletzung der Gefängnisregeln werden gegenüber den eingewiesenen Personen Disziplinarmassnahmen angeordnet.
-3
-In leichten Fällen kann von Disziplinarmassnahmen abgesehen
+3 In leichten Fällen kann von Disziplinarmassnahmen abgesehen
 werden, wenn der Disziplinarfehler auf andere Weise erledigt werden kann.
-
-Grundsatz
-
 1
 
-Disziplinarfehler
-
-Disziplinarfehler sind vorsätzliche oder grobfahrlässige Verletzungen der Vollzugsvorschriften, der Hausordnung oder anderer Regelungen der Anstalt sowie Verstösse gegen den Vollzugsplan.
+§ 63
+1 Disziplinarfehler sind vorsätzliche oder grobfahrlässige Verletzun- Disziplinarfehler
+gen der Vollzugsvorschriften, der Hausordnung oder anderer Regelungen der Anstalt sowie Verstösse gegen den Vollzugsplan.
 Als Disziplinarfehler gelten insbesondere:
 a) Flucht, Fluchtversuch und Fluchthilfe;
 b) Tätlichkeit oder Drohung gegen Anstaltspersonal, Mitgefangene oder Drittpersonen;
@@ -1034,35 +976,34 @@ waffenähnlichen Gegenständen, oder von Schriftstücken und
 nicht bewilligtem Geld unter Umgehung der Kontrolle;
 g) Beschädigung von Gebäuden und Gegenständen, Verschleuderung von Material oder mangelnde Sorgfalt im Umgang mit
 Tieren;
-h) Einführen, Besitz, Herstellung, Konsum von oder Handel mit
+
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+19
+
+341.101
+
+Justizvollzugsverordnung (JVV)
+h)
+
+Einführen, Besitz, Herstellung, Konsum von oder Handel mit
 Drogen oder Alkohol sowie Missbrauch von Medikamenten;
 i)
 ungebührliches Verhalten gegenüber dem Anstaltspersonal,
 Mitgefangenen oder Drittpersonen;
 j)
 Missachtung von ausdrücklichen Anordnungen.
-2 Die Anstiftung gilt als Disziplinarfehler.
-
-§ 63
-
-20
-
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
-
+2
+Die Anstiftung gilt als Disziplinarfehler.
+3
 Zur Kontrolle können Tests, insbesondere mittels Blut- oder Urinproben, durchgeführt werden. Die Verweigerung dieser Kontrollen
 gilt als positiver Befund. 14)
-
-3
-
 § 64
-DisziplinarDisziplinarmassnahmen sind:
-massnahmen
+Disziplinarmassnahmen
+
+Disziplinarmassnahmen sind:
 a) Verweis;
 b) zeitweiser Entzug oder Beschränkung der Verfügung über
 Geldmittel;
@@ -1077,54 +1018,53 @@ Zellen- oder Zimmereinschluss bis zu 14 Tagen;
 g) Arrest bis zu 20 Tagen.
 2 Mehrere Disziplinarmassnahmen können miteinander verbunden
 werden.
-3 Wenn es das bisherige Verhalten der eingewiesenen Person
+3
+Wenn es das bisherige Verhalten der eingewiesenen Person
 rechtfertigt, kann der Vollzug der Disziplinarmassnahme unter Ansetzung einer Probezeit aufgeschoben werden. Begeht die eingewiesene Person während der Probezeit einen neuen Disziplinarfehler oder hält sie den Vollzugsplan oder besondere Vereinbarungen
 nicht ein, wird die Disziplinarmassnahme vollzogen. In leichten Fällen kann eine Verwarnung erfolgen und die Probezeit höchstens
 um die Hälfte der ursprünglichen Dauer verlängert werden.
+
+Arrest
+
+1
+
 1
 
 § 65
-Arrest wird nur bei schweren oder wiederholten Disziplinarfehlern Arrest
-angeordnet. Ein schwerer Disziplinarfehler liegt vor bei grober Widersetzlichkeit, Missbrauch der Halbgefangenschaft, des Arbeitsoder des Wohnexternats, des Ausgangs und Urlaubs, bei Aufhetzung von Mitgefangenen, bei Flucht oder Fluchtversuch.
-2 Der Arrest wird in den dafür bestimmten Zellen vollzogen. Die
-ärztliche und soziale Betreuung ist gewährleistet. Die Zelle darf nur
-für das Spazieren verlassen werden.
-3 Die eingewiesene Person bleibt von Arbeit, Freizeitmöglichkeiten,
-Veranstaltungen, Einkauf und Aussenkontakten ausgeschlossen.
-1
 
-Schaffhauser Rechtsbuch 1997
+20
 
-1/2018
-
-21
-
-341.101
+Arrest wird nur bei schweren oder wiederholten Disziplinarfehlern
+angeordnet. Ein schwerer Disziplinarfehler liegt vor bei grober Widersetzlichkeit, Missbrauch der Halbgefangenschaft, des ArbeitsSchaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
+341.101
+
+oder des Wohnexternats, des Ausgangs und Urlaubs, bei Aufhetzung von Mitgefangenen, bei Flucht oder Fluchtversuch.
+2
+Der Arrest wird in den dafür bestimmten Zellen vollzogen. Die
+ärztliche und soziale Betreuung ist gewährleistet. Die Zelle darf nur
+für das Spazieren verlassen werden.
+3
+Die eingewiesene Person bleibt von Arbeit, Freizeitmöglichkeiten,
+Veranstaltungen, Einkauf und Aussenkontakten ausgeschlossen.
 Vorbehalten bleibt der Verkehr mit Behörden und der Rechtsvertreterin oder dem Rechtsvertreter.
 § 66
-Sicherstellung
-
-Gegenstände, die bei der Begehung von Disziplinarverstössen
+1 Gegenstände, die bei der Begehung von Disziplinarverstössen Sicherstellung
 verwendet werden, werden sichergestellt. Sie werden dem Eigentümer zurückgegeben, wenn keine Gefahr von ihnen ausgeht.
 Kann das Eigentum nicht festgestellt werden oder gefährden die
 Gegenstände die Sicherheit und Ordnung, werden sie verwertet
 oder vernichtet.
 2
 Ein Verwertungserlös fliesst der Staatskasse zu.
-1
 
 § 67
-Versetzung
-
-Bei schweren oder wiederholten Disziplinarfehlern kann die eingewiesene Person von der Einweisungsbehörde auf Antrag der Gefängnisverwaltung in eine andere Vollzugseinrichtung versetzt werden.
+Bei schweren oder wiederholten Disziplinarfehlern kann die einge- Versetzung
+wiesene Person von der Einweisungsbehörde auf Antrag der Gefängnisverwaltung in eine andere Vollzugseinrichtung versetzt werden.
 § 68
-
-Verfahren
-
-Für die Anordnung von Disziplinarmassnahmen ist die Gefängnisleitung zuständig.
+Für die Anordnung von Disziplinarmassnahmen ist die Gefängnis- Verfahren
+leitung zuständig.
 2 Die Massnahme soll zum begangenen Disziplinarfehler in Beziehung stehen und geeignet sein, künftige Verstösse gegen die Anstaltsdisziplin zu verhindern. Kollektive Disziplinarmassnahmen
 sind nicht zulässig.
 3 Die Disziplinarverfügung wird der eingewiesenen Person mit kurzer Begründung und Rechtsmittelbelehrung schriftlich gegen Empfangsbescheinigung ausgehändigt und wenn nötig erläutert. Bei
@@ -1134,89 +1074,93 @@ erhält eine Abschrift der Verfügung.
 1
 
 § 69
-Verjährung
+Die Verfolgung eines Disziplinarfehlers verjährt sechs Monate Verjährung
+nach der Begehung. Die Verjährung ruht während einer Entwei1
 
-22
+Schaffhauser Rechtsbuch 1997
 
-1 Die Verfolgung eines Disziplinarfehlers verjährt sechs Monate
-nach der Begehung. Die Verjährung ruht während einer Entweichung. Der Disziplinarfehler kann nicht mehr geahndet werden,
+1/2022
+
+21
+
+341.101
+
+Justizvollzugsverordnung (JVV)
+chung. Der Disziplinarfehler kann nicht mehr geahndet werden,
 wenn seit der Begehung ein Jahr verstrichen ist.
 2
 Der Vollzug einer Disziplinarmassnahme verjährt nach sechs Monaten.
+
+e)
+
+Untersuchungs- und Sicherheitshaft 2)
+
+§ 70 2)
+Anwendbare
+Bestimmungen
+
+Die Durchführung der Untersuchungs- und der Sicherheitshaft erfolgt nach den Bestimmungen über den Eintritt und Aufenthalt im
+kantonalen Gefängnis (§ 35 ff.), soweit nachfolgend nicht abweichende Regelungen getroffen werden.
+
+Zusammenarbeit zwischen
+Verfahrensleitung und
+Gefängnisleitung
+
+Bei der Anordnung von Untersuchungs- oder Sicherheitshaft hat
+die Verfahrensleitung der Gefängnisverwaltung sofort schriftlich
+Mitteilung zu machen. 2)
+2 Ist im Anschluss an eine solche Haft eine Freiheitsstrafe zu vollziehen, so ist auch die Vollzugsbehörde zu benachrichtigen.
+3 Die richterliche Behörde teilt der Gefängnisverwaltung unverzüglich die Entlassung und jede Änderung des Haftstatus sowie einen
+allfälligen Wechsel der zuständigen Behörde mit.
+4 Die Gefängnisverwaltung stellt sicher, dass die Verhafteten den
+Strafverfolgungsbehörden und den Gerichten jederzeit zur Verfügung stehen. Diese teilen ihrerseits der Gefängnisverwaltung mit,
+wenn sich die verhaftete Person für längere Zeit nicht in der Zelle
+befindet. 2)
+
+Einzelhaft
+
+Untersuchungs- und Sicherheitshaft wird in der Regel in Einzelhaft vollzogen. Über Ausnahmen entscheidet die Verfahrensleitung. 2)
+2 In Einzelhaft arbeiten die Verhafteten alleine und verbringen ihre
+Freizeit in der Zelle.
+3
+Mit Ausnahme der Mitwirkung bei den für die Verpflegung und
+Reinigung erforderlichen Arbeiten sind die inhaftierten Personen
+nicht zur Arbeit verpflichtet.
+
+§ 71
+1
+
+§ 72
+1
+
+§ 73
+Verkehr mit der
+Aussenwelt 15)
+
+22
+
+1 Alle Kontakte zwischen einem Verhafteten und anderen eingewiesenen Personen sowie mit externen Personen bedürfen der
 
 Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
-e)
-
 341.101
 
-Untersuchungs- und Sicherheitshaft 2)
-
-§ 70 2)
-Die Durchführung der Untersuchungs- und der Sicherheitshaft er- Anwendbare
-folgt nach den Bestimmungen über den Eintritt und Aufenthalt im Bestimmungen
-kantonalen Gefängnis (§ 35 ff.), soweit nachfolgend nicht abweichende Regelungen getroffen werden.
-§ 71
-Bei der Anordnung von Untersuchungs- oder Sicherheitshaft hat Zusammenzwischen
-die Verfahrensleitung der Gefängnisverwaltung sofort schriftlich arbeit
-VerfahrensMitteilung zu machen. 2)
-leitung und
-2 Ist im Anschluss an eine solche Haft eine Freiheitsstrafe zu voll- Gefängnisleitung
-ziehen, so ist auch die Vollzugsbehörde zu benachrichtigen.
-3
-Die richterliche Behörde teilt der Gefängnisverwaltung unverzüglich die Entlassung und jede Änderung des Haftstatus sowie einen
-allfälligen Wechsel der zuständigen Behörde mit.
-4
-Die Gefängnisverwaltung stellt sicher, dass die Verhafteten den
-Strafverfolgungsbehörden und den Gerichten jederzeit zur Verfügung stehen. Diese teilen ihrerseits der Gefängnisverwaltung mit,
-wenn sich die verhaftete Person für längere Zeit nicht in der Zelle
-befindet. 2)
-1
-
-§ 72
-Untersuchungs- und Sicherheitshaft wird in der Regel in Einzel- Einzelhaft
-haft vollzogen. Über Ausnahmen entscheidet die Verfahrensleitung. 2)
-2 In Einzelhaft arbeiten die Verhafteten alleine und verbringen ihre
-Freizeit in der Zelle.
-3 Mit Ausnahme der Mitwirkung bei den für die Verpflegung und
-Reinigung erforderlichen Arbeiten sind die inhaftierten Personen
-nicht zur Arbeit verpflichtet.
-1
-
-§ 73
-1
-der
-Alle Kontakte zwischen einem Verhafteten und anderen einge- Verkehr mit 15)
-wiesenen Personen sowie mit externen Personen bedürfen der Aussenwelt
 Bewilligung der Verfahrensleitung, welche die zur Verhütung von
 Missbräuchen erforderlichen Anordnungen trifft. Die Übergabe oder
 Annahme von Nachrichten, Gegenständen oder Gaben ist ohne
 Zustimmung der Verfahrensleitung untersagt. Diese kann weiter
 Einschränkungen verfügen und zur Überwachung der Kontakte eines Verhafteten namentlich die Gefängnisverwaltung beiziehen. 15)
-
-Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-23
-
-341.101
-
-Justizvollzugsverordnung (JVV)
-
 1bis
-
 Die Verfahrensleitung kann die Kontrolle der Brief- und Paketpost der Staatsanwaltschaft übertragen, welche ihrerseits die Gefängnisverwaltung beiziehen kann. 17)
-2 Das Recht auf unkontrollierten Verkehr und Besuch steht nur der
+2
+Das Recht auf unkontrollierten Verkehr und Besuch steht nur der
 zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter sowie schweizerischen Amtspersonen oder konsularischen Vertretungen zu. Dies gilt auch für den Kontakt zum Mandatsträger beim Vorliegen einer umfassenden Beistandschaft. 5)
 § 73bis 17)
-Klinik- und
-Spitaleinweisung
-
-Erfordert der Gesundheitszustand eine Verlegung in eine Klinik
-oder ein Spital zur stationären Behandlung, so holt die Gefängnisverwaltung vorgängig die Zustimmung der Verfahrensleitung ein. In
+Erfordert der Gesundheitszustand eine Verlegung in eine Klinik Klinik- und
+oder ein Spital zur stationären Behandlung, so holt die Gefängnis- Spitaleinweisung
+verwaltung vorgängig die Zustimmung der Verfahrensleitung ein. In
 dringenden Fällen wird die Verlegung von der Gefängnisverwaltung
 unter gleichzeitiger Information der Verfahrensleitung veranlasst.
 
@@ -1225,40 +1169,84 @@ f)
 Haft gestützt auf das Asyl- und Ausländerrecht
 
 § 74
-Anwendbare
-Bestimmungen
-
-1 Die Durchführung der Haft gestützt auf das Asyl- und Ausländerrecht erfolgt nach den Bestimmungen über den Eintritt und Aufenthalt im kantonalen Gefängnis (§ 35ff.), soweit nachfolgend nicht
+1 Die Durchführung der Haft gestützt auf das Asyl- und Ausländer- Anwendbare
+recht erfolgt nach den Bestimmungen über den Eintritt und Aufent- Bestimmungen
+halt im kantonalen Gefängnis (§ 35ff.), soweit nachfolgend nicht
 abweichende Regelungen getroffen werden.
 2 … 4)
 
 § 75
-Aufnahme und
-Entlassung
-
-Die Aufnahme und die Entlassung erfolgt aufgrund einer schriftlichen Anordnung der gemäss ausländerrechtlichen Bestimmungen
+Die Aufnahme und die Entlassung erfolgt aufgrund einer schriftli- Aufnahme und
+chen Anordnung der gemäss ausländerrechtlichen Bestimmungen Entlassung
 von Bund und Kanton dafür zuständigen Behörde.
 § 76 2)
-
-Trennung von
-anderen
+Die Haft gestützt auf das Asyl- und Ausländerrecht erfolgt getrennt Trennung von
+von der Untersuchungs- und Sicherheitshaft und dem Vollzug von anderen
 Haftarten
-
-Die Haft gestützt auf das Asyl- und Ausländerrecht erfolgt getrennt
-von der Untersuchungs- und Sicherheitshaft und dem Vollzug von
 Freiheitsstrafen oder Massnahmen.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+23
+
+341.101
+
+Justizvollzugsverordnung (JVV)
 
 Unterbringung
 
 Den inhaftierten Personen wird nach Möglichkeit eine Einzelzelle
 zugewiesen.
-2 Frauen und Männer werden getrennt untergebracht. Die Hausordnung regelt, in welchem Umfang weibliche und männliche An-
+2 Frauen und Männer werden getrennt untergebracht. Die Hausordnung regelt, in welchem Umfang weibliche und männliche Angehörige der gleichen Familie die Freizeit gemeinsam verbringen
+dürfen.
 
 § 77
+1
+
+§ 78
+Gemeinschaftsund Einzelhaft
+
+1 Die inhaftierten Personen arbeiten gemeinsam und können auch
+die Freizeit im Rahmen der Hausordnung gemeinsam verbringen.
+Sie halten sich gemeinsam im Freien auf.
+2
+Inhaftierte Personen können vorübergehend von der Gemeinschaft ausgeschlossen werden, wenn sie andere Inhaftierte gefährden oder den Gemeinschaftsbetrieb erheblich stören.
+3
+Die Hausordnung regelt, in welchem Umfang bestimmte Gruppen
+inhaftierter Personen ihr Essen selbst zubereiten können.
+
+§ 79
+Arbeitsangebot
+und
+Arbeitspflicht
+
+Den inhaftierten Personen wird die Möglichkeit gegeben, entschädigte Arbeit zu leisten, soweit das Arbeitsangebot dies erlaubt.
+Die Bemessung des Arbeitsentgelts erfolgt wie bei der Untersuchungshaft.
+2 Reicht das Arbeitsangebot nicht aus, wird den inhaftierten Personen andere sinnvolle Beschäftigung ermöglicht.
+3 Mit Ausnahme der Mitwirkung bei den für die Verpflegung und
+Reinigung erforderlichen Arbeiten sind die inhaftierten Personen
+nicht zur Arbeit verpflichtet.
+1
+
+§ 80
+Selbstbeschäftigung
+
+Die inhaftierten Personen sind berechtigt, sich selbst zu beschäftigen. Die selbstgewählte Arbeit ist in der Zelle zu verrichten.
+§ 81
+
+Arbeitsentgelt
+und
+Verwendung
 
 24
 
-1
+1 Die Gefängnisverwaltung führt für jede inhaftierte Person ein Konto, dem die bei Eintritt vorhandene Barschaft, das Arbeitsentgelt
+und die während der Haft eingehenden Beträge gutgeschrieben
+werden.
+2 Vom Guthaben wird ein minimaler Betrag bis zum Austritt für die
+Deckung von Schäden zurückbehalten. Im Übrigen können die inhaftierten Personen frei über ihre Konten verfügen. Mit ihrem Ein-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1266,133 +1254,97 @@ Justizvollzugsverordnung (JVV)
 
 341.101
 
-gehörige der gleichen Familie die Freizeit gemeinsam verbringen
-dürfen.
-§ 78
-1 Die inhaftierten Personen arbeiten gemeinsam und können auch Gemeinschaftsdie Freizeit im Rahmen der Hausordnung gemeinsam verbringen. und Einzelhaft
-Sie halten sich gemeinsam im Freien auf.
-2 Inhaftierte Personen können vorübergehend von der Gemeinschaft ausgeschlossen werden, wenn sie andere Inhaftierte gefährden oder den Gemeinschaftsbetrieb erheblich stören.
-3 Die Hausordnung regelt, in welchem Umfang bestimmte Gruppen
-inhaftierter Personen ihr Essen selbst zubereiten können.
-
-§ 79
-1 Den inhaftierten Personen wird die Möglichkeit gegeben, ent- Arbeitsangebot
-schädigte Arbeit zu leisten, soweit das Arbeitsangebot dies erlaubt. und
-Arbeitspflicht
-Die Bemessung des Arbeitsentgelts erfolgt wie bei der Untersuchungshaft.
-2 Reicht das Arbeitsangebot nicht aus, wird den inhaftierten Personen andere sinnvolle Beschäftigung ermöglicht.
-3 Mit Ausnahme der Mitwirkung bei den für die Verpflegung und
-Reinigung erforderlichen Arbeiten sind die inhaftierten Personen
-nicht zur Arbeit verpflichtet.
-
-§ 80
-Die inhaftierten Personen sind berechtigt, sich selbst zu beschäfti- Selbstbeschäftigung
-gen. Die selbstgewählte Arbeit ist in der Zelle zu verrichten.
-§ 81
-Die Gefängnisverwaltung führt für jede inhaftierte Person ein Kon- Arbeitsentgelt
-to, dem die bei Eintritt vorhandene Barschaft, das Arbeitsentgelt und
-Verwendung
-und die während der Haft eingehenden Beträge gutgeschrieben
-werden.
-2 Vom Guthaben wird ein minimaler Betrag bis zum Austritt für die
-Deckung von Schäden zurückbehalten. Im Übrigen können die inhaftierten Personen frei über ihre Konten verfügen. Mit ihrem Einverständnis oder auf Anordnung des zuständigen Betreibungsamts
+verständnis oder auf Anordnung des zuständigen Betreibungsamts
 oder Richters können auch Zahlungen an Dritte erfolgen.
-3 Das Guthaben wird den inhaftierten Personen bei der Entlassung
+3
+Das Guthaben wird den inhaftierten Personen bei der Entlassung
 ausbezahlt.
+§ 82
+Die einweisende Behörde ist dafür verantwortlich, dass vor der Kosten der
+oder
+Einweisung in ein Spital oder eine Klinik und in dringenden Fällen KlinikSpitaleinspätestens innert 30 Tagen eine Kostengutsprache der fürsorge- weisung
+rechtlich zuständigen Behörde eingeholt wird. Durch diese nicht
+übernommene Kosten werden der einweisenden Behörde in Rechnung gestellt.
+2
+Müssen inhaftierte Personen mit Wohnsitz im Kanton Schaffhausen in einer ausserkantonalen Klinik untergebracht werden, trägt
+der Kanton die deswegen anfallenden Mehrkosten.
+1
+
+§ 83
+Die inhaftierten Personen können sich durch Ärztinnen und Ärzte Freie Arztwahl
+betreuen lassen, bei denen sie vor der Haft in Behandlung standen,
+wenn deren Bezahlung sichergestellt ist.
+2 Die Behandlung erfolgt sofern möglich im kantonalen Gefängnis.
+3 Die verschriebenen Medikamente werden bei Zulassung durch
+die Gefängnisärztin oder den Gefängnisarzt vom Personal abgegeben.
+1
+
+§ 84
+Die inhaftierten Personen können zur Behandlung persönlicher Sozialberatung
+Probleme im Zusammenhang mit der Haft oder der Vorbereitung
+der Ausschaffung Sozialberatung beantragen.
+2 Die Gefängnisverwaltung informiert den Bewährungsdienst, wenn
+eine inhaftierte Person sozialer Beratung bedarf.
+3
+Auf Wunsch der inhaftierten Personen wird ihnen der Kontakt mit
+nicht dem Justizvollzug angehörenden Betreuungsorganisationen
+ermöglicht. Besuche von Mitarbeitenden solcher Organisationen
+unterliegen keinen zeitlichen Einschränkungen, soweit die Belegung der Besuchsräumlichkeiten dies zulässt.
+1
+
+§ 85
+Die inhaftierten Personen dürfen auf eigene Kosten ohne Be- Verkehr mit der
+Aussenwelt;
+schränkung des Umfangs Briefe versenden und empfangen.
+1. Briefe
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 25
 
 341.101
 
 Justizvollzugsverordnung (JVV)
-
-Kosten der
-Klinik- oder
-Spitaleinweisung
-
-Die einweisende Behörde ist dafür verantwortlich, dass vor der
-Einweisung in ein Spital oder eine Klinik und in dringenden Fällen
-spätestens innert 30 Tagen eine Kostengutsprache der fürsorgerechtlich zuständigen Behörde eingeholt wird. Durch diese nicht
-übernommene Kosten werden der einweisenden Behörde in Rechnung gestellt.
-2 Müssen inhaftierte Personen mit Wohnsitz im Kanton Schaffhausen in einer ausserkantonalen Klinik untergebracht werden, trägt
-der Kanton die deswegen anfallenden Mehrkosten.
-
-§ 82
-1
-
-§ 83
-Die inhaftierten Personen können sich durch Ärztinnen und Ärzte
-betreuen lassen, bei denen sie vor der Haft in Behandlung standen,
-wenn deren Bezahlung sichergestellt ist.
-2 Die Behandlung erfolgt sofern möglich im kantonalen Gefängnis.
-3 Die verschriebenen Medikamente werden bei Zulassung durch
-die Gefängnisärztin oder den Gefängnisarzt vom Personal abgegeben.
-
-Freie Arztwahl
-
-1
-
-Sozialberatung
-
-Die inhaftierten Personen können zur Behandlung persönlicher
-Probleme im Zusammenhang mit der Haft oder der Vorbereitung
-der Ausschaffung Sozialberatung beantragen.
-2 Die Gefängnisverwaltung informiert den Bewährungsdienst, wenn
-eine inhaftierte Person sozialer Beratung bedarf.
-3 Auf Wunsch der inhaftierten Personen wird ihnen der Kontakt mit
-nicht dem Justizvollzug angehörenden Betreuungsorganisationen
-ermöglicht. Besuche von Mitarbeitenden solcher Organisationen
-unterliegen keinen zeitlichen Einschränkungen, soweit die Belegung der Besuchsräumlichkeiten dies zulässt.
-
-§ 84
-1
-
-§ 85
-Verkehr mit der
-Aussenwelt;
-1. Briefe
-
-26
-
-Die inhaftierten Personen dürfen auf eigene Kosten ohne Beschränkung des Umfangs Briefe versenden und empfangen.
 2 Die Briefe dürfen keine unzulässigen Gegenstände enthalten.
 Solche werden im Beisein der inhaftierten Person entnommen und
 zu ihren Effekten gelegt.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
 
 § 86
-Gespräche mit Amtsstellen sind zu ermöglichen. Zudem haben 2. Telefon
+2. Telefon
+
+Gespräche mit Amtsstellen sind zu ermöglichen. Zudem haben
 die inhaftierten Personen die Möglichkeit, auf eigene Kosten Telefongespräche zu führen.
 2 Bestehen konkrete Hinweise, dass Telefongespräche die Sicherheit oder den Haftzweck gefährden oder zur Fluchthilfe missbraucht werden, kann vorübergehend der Telefonverkehr mit bestimmten Personen ausgeschlossen oder auf bestimmte Personen
 beschränkt werden.
 1
 
 § 87
-Die inhaftierten Personen können entsprechend der Verfügbarkeit 3. Besuche
+Die inhaftierten Personen können entsprechend der Verfügbarkeit
 der Besuchsräumlichkeiten besucht werden. Die Besuchszeit beträgt mindestens eine Stunde pro Woche.
 2
 Besucherinnen und Besucher haben bei der Gefängnisverwaltung
 eine Besuchsbewilligung einzuholen. Diese kann generell erteilt
 werden.
-3
-Besuche werden nicht überwacht, doch wird die Identität der Besucherinnen und Besucher festgehalten. Die Kleider der Besucherinnen und Besucher sowie die Effekten, die in die Besuchsräume
+3 Besuche werden nicht überwacht, doch wird die Identität der Besucherinnen und Besucher festgehalten. Die Kleider der Besucherinnen und Besucher sowie die Effekten, die in die Besuchsräume
 mitgenommen werden, werden vorgängig mit technischen Mitteln
 kontrolliert oder durchsucht. Die Durchsuchung wird von einer Person gleichen Geschlechts vorgenommen.
+
+3. Besuche
+
+1
+
+4. Vorführung
+
 1
 
 § 88
-Das Verlassen der Vollzugseinrichtung ist von der einweisenden 4. Vorführung
+
+26
+
+Das Verlassen der Vollzugseinrichtung ist von der einweisenden
 Behörde zu bewilligen und nur zulässig für:
 a) den Kontakt mit schwer kranken Angehörigen;
 b) Teilnahme an der Bestattung von Angehörigen;
@@ -1400,9 +1352,14 @@ c)
 nur persönlich zu erledigende Angelegenheiten.
 2
 Die einweisende Behörde sorgt für die erforderliche Begleitung.
-1
+
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
 
 g)
+
+341.101
 
 Personal
 
@@ -1412,36 +1369,25 @@ leitung und
 Das Personal verrichtet seine Arbeit nach den Weisungen der Ge- Personal
 fängnisleitung im Rahmen der Anstellungsbedingungen und der
 Hausordnung.
-3
-Im Übrigen gilt das kantonale Personalrecht.
+3 Im Übrigen gilt das kantonale Personalrecht.
 1
 2
 
-Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-27
-
-341.101
-
-Justizvollzugsverordnung (JVV)
-
 § 90
-Ärztlicher Dienst
-und Seelsorge
-
-Der Regierungsrat ernennt unter Abschluss einer Leistungsvereinbarung eine Gefängnisärztin oder einen Gefängnisarzt sowie eine Gefängnispsychiaterin oder einen Gefängnispsychiater.
-2 Die Seelsorge ist Sache der Landeskirchen. Die Gefängnisleitung
+Der Regierungsrat ernennt unter Abschluss einer Leistungsver- Ärztlicher Dienst
+einbarung eine Gefängnisärztin oder einen Gefängnisarzt sowie ei- und Seelsorge
+ne Gefängnispsychiaterin oder einen Gefängnispsychiater.
+2
+Die Seelsorge ist Sache der Landeskirchen. Die Gefängnisleitung
 setzt die vorgeschlagenen Seelsorgerinnen und Seelsorger ein.
 3 Diese betreuen die eingewiesenen Personen und stehen der Gefängnisverwaltung beratend zur Seite.
 1
 
 § 91
-Sicherheitsdienst
-
-Der Sicherheitsdienst obliegt der Gefängnisverwaltung. Im Bedarfsfall kann sie die Dienste der Polizei in Anspruch nehmen.
-2 … 16)
+Der Sicherheitsdienst obliegt der Gefängnisverwaltung. Im Be- Sicherheitsdienst
+darfsfall kann sie die Dienste der Polizei in Anspruch nehmen.
+16)
+2 …
 1
 
 III.
@@ -1453,96 +1399,89 @@ A.
 Gemeinnützige Arbeit
 
 § 92
-Liste geeigneter
-Institutionen
-
-Die Vollzugsbehörde führt eine Liste von Institutionen, die zur
-Durchführung der gemeinnützigen Arbeit bereit und geeignet sind.
+Die Vollzugsbehörde führt eine Liste von Institutionen, die zur Liste geeigneter
+Durchführung der gemeinnützigen Arbeit bereit und geeignet sind. Institutionen
 § 93
-
-Grundsatz
-
-1 Die Vollzugsbehörde bestimmt die Art und Form der zu leistenden
+1 Die Vollzugsbehörde bestimmt die Art und Form der zu leistenden Grundsatz
 gemeinnützigen Arbeit.
 2 Sie bestimmt den Zeitraum, innerhalb welchem die verurteilte
 Person die gemeinnützige Arbeit zu leisten hat. Pro Woche sind in
-der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die gemeinnützige Arbeit ist innerhalb einer Frist von längstens zwei Jahren beziehungsweise bei Übertretungen innert einem
+der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die gemeinnützige Arbeit ist innerhalb einer Frist von längs-
+
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+27
+
+341.101
+
+Justizvollzugsverordnung (JVV)
+tens zwei Jahren beziehungsweise bei Übertretungen innert einem
 Jahr zu leisten.
-3 Die verurteilte Person trägt die persönlichen Aufwendungen zur
+3
+Die verurteilte Person trägt die persönlichen Aufwendungen zur
 Erbringung der gemeinnützigen Arbeit, wie namentlich die Auslagen für Arbeitsweg und Verpflegung.
-
 § 94
-Verfahren
 
-28
+Verfahren
 
 1 Das Verhältnis zwischen Vollzugsbehörde, verurteilter Person und
 arbeitgebender Institution wird in der Regel in einer Vereinbarung
 festgelegt. Diese enthält:
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
-
-a)
-b)
+a) Name der verurteilten Person;
+b) Name der arbeitgebenden Institution;
 c)
-d)
-e)
-
-Name der verurteilten Person;
-Name der arbeitgebenden Institution;
 Art und Dauer der gemeinnützigen Arbeit;
-Vollzugsbeginn und Arbeitszeit;
-Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige Arbeit zu überwachen sowie die Verletzung der
+d) Vollzugsbeginn und Arbeitszeit;
+e) Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige Arbeit zu überwachen sowie die Verletzung der
 Arbeitspflicht und den Abschluss des Arbeitseinsatzes der
 Vollzugsbehörde zu melden.
-2 Die Vollzugsbehörde kann der verurteilten Person eine geeignete
-Tätigkeit zuweisen und einen Einsatz unter Bedingungen und Auflagen bewilligen. Sie kann im Einzelfall den Einsatz zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
-§ 95 12)
-Die verurteilte Person ist während der Verrichtung der gemeinnüt- Weitere Bezigen Arbeit durch den Kanton gegen Unfall und Haftpflicht aus ih- stimmungen 12)
-rer Tätigkeit gegenüber dem Arbeitgeber versichert. Der Rückgriff
-bei grobem Verschulden bleibt vorbehalten.
 2
-Im Übrigen gelten die im Anhang bezeichneten Richtlinien der
+Die Vollzugsbehörde kann der verurteilten Person eine geeignete
+Tätigkeit zuweisen und einen Einsatz unter Bedingungen und Auflagen bewilligen. Sie kann im Einzelfall den Einsatz zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
+
+§ 95 12)
+Weitere Bestimmungen 12)
+
+Die verurteilte Person ist während der Verrichtung der gemeinnützigen Arbeit durch den Kanton gegen Unfall und Haftpflicht aus ihrer Tätigkeit gegenüber dem Arbeitgeber versichert. Der Rückgriff
+bei grobem Verschulden bleibt vorbehalten.
+2 Im Übrigen gelten die im Anhang bezeichneten Richtlinien der
 Ostschweizerischen Strafvollzugskommission.
 1
 
 Abis. Elektronische Überwachung (Electronic
 Monitoring) 14)
 § 96 12)
-Die Vollzugsbehörde kann auf Gesuch der verurteilten Person bei Grundsatz 12)
+Grundsatz 12)
+
+28
+
+Die Vollzugsbehörde kann auf Gesuch der verurteilten Person bei
 einer Freiheits- oder Ersatzfreiheitsstrafe von 20 Tagen bis zu 12
 Monaten oder anstelle eines Arbeitsexternates oder des Arbeitsund Wohnexternates für die Dauer von 3 bis 12 Monaten die elektronische Überwachung anordnen.
+
+1
+
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+341.101
+
 2 Der Vollzug durch die Vollzugsbehörde richtet sich nach den im
 Anhang bezeichneten Richtlinien der Ostschweizerischen Strafvollzugskommission.
-1
 
 § 97 12)
 Die Vollzugsbehörde legt die Höhe der von der verurteilten Person Kostenvorschuss 12)
 zu leistenden Kostenvorschüsse fest.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-29
-
-341.101
-
-Justizvollzugsverordnung (JVV)
 
 B.
 
 Halbgefangenschaft
 
 § 98
-Grundsatz
-
-1
-Freiheitsstrafen bis zu einer Gesamtdauer von einem Jahr werden
+1 Freiheitsstrafen bis zu einer Gesamtdauer von einem Jahr werden Grundsatz
 in Form der Halbgefangenschaft vollzogen, wenn:
 a) keine Fluchtgefahr besteht;
 b) keine Gefahr besteht, dass die verurteilte Person weitere
@@ -1566,43 +1505,52 @@ zusammengerechnet.
 3 Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung während des Vollzugs fort und verbringt die Ruhe- und Freizeit in der Anstalt.
 
 § 99
-Verfahren
+1 Die verurteilte Person hat innert der von der Vollzugsbehörde ge- Verfahren
+setzten Frist ein Gesuch um Bewilligung der Halbgefangenschaft
 
-30
+Schaffhauser Rechtsbuch 1997
 
-1 Die verurteilte Person hat innert der von der Vollzugsbehörde gesetzten Frist ein Gesuch um Bewilligung der Halbgefangenschaft
+1/2022
+
+29
+
+341.101
+
+Justizvollzugsverordnung (JVV)
 sowie eine Bestätigung des Arbeitgebers, einen Ausweis für eine
 selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung
 jeweils mit Angabe von Arbeitsort beziehungsweise Ausbildungsstätte und Arbeits- beziehungsweise Unterrichtszeiten einzureichen.
 2 Die Vollzugsbehörde entscheidet über die Bewilligung der Halbgefangenschaft. Die Bewilligung kann unter Bedingungen und Auflagen erteilt werden.
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
-
 3 Die Vollzugsbehörde legt den Termin des Strafantritts fest und
 bestimmt den Vollzugsort. Dabei nimmt sie auf den Wohn- und Arbeits- oder Ausbildungsort der verurteilten Person Rücksicht.
-
 § 100
-Die verurteilte Person behält ihren Arbeitserwerb. Sie entrichtet Kostgeld
+
+Kostgeld
+
+1 Die verurteilte Person behält ihren Arbeitserwerb. Sie entrichtet
 ein Kostgeld und stellt dieses mit regelmässigen Barvorschüssen
 sicher.
 2 Die Höhe des Kostgeldes und die Höhe der Barvorschüsse werden von der Vollzugsbehörde festgelegt.
-3 Die Vollzugsbehörde kann den Kostenbeitrag ganz oder teilweise
+3
+Die Vollzugsbehörde kann den Kostenbeitrag ganz oder teilweise
 erlassen, wenn die verurteilte Person darum ersucht und ihre Notlage nachweist, insbesondere wenn die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde.
-1
 
 § 101
-Die Halbgefangenschaft wird in der Regel im kantonalen Gefäng- Unterbringung
-nis vollzogen.
+Unterbringung
+
+1 Die Halbgefangenschaft wird in der Regel im kantonalen Gefängnis vollzogen.
 2 Die Bestimmungen für die Vollzugsplanung werden sachgemäss
 angewendet. Der Vollzugsplan enthält insbesondere die auf die Arbeitszeit abgestimmte Aus- und Einrückungszeit.
+
+Abbruch
+
 1
 
 § 102
-Die Halbgefangenschaft wird abgebrochen und die Strafe ist im Abbruch
+
+30
+
+Die Halbgefangenschaft wird abgebrochen und die Strafe ist im
 Normalvollzug zu verbüssen, wenn die verurteilte Person:
 a) die Voraussetzungen zur Gewährung der Halbgefangenschaft
 (§ 98) bei Strafantritt oder während des Strafvollzugs nicht
@@ -1611,26 +1559,18 @@ Vollzugseinrichtung missbraucht, nicht oder trotz Ermahnung
 verspätet einrückt, in alkoholisiertem Zustand oder unter Drogeneinfluss einrückt oder in der Vollzugseinrichtung Alkohol
 oder Drogen besitzt, konsumiert oder weitergibt;
 b) die Leistung des Barvorschusses oder die Zahlung des Kostgeldes verweigert.
-2 Bei leichtem Verschulden kann von einem Widerruf der Bewilligung Umgang genommen werden. Ebenso kann von einem Widerruf Umgang genommen werden, wenn die verurteilte Person nach
-unverschuldetem Verlust der Beschäftigung während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete Einsatzmöglichkeit findet, sofern die Betreuung und Überwachung
-während der Beschäftigungslosigkeit gewährleistet sind.
-1
-
 Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-31
-
-341.101
 
 Justizvollzugsverordnung (JVV)
 
-Disziplinarmassnahmen bleiben vorbehalten. Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug
+341.101
+
+2 Bei leichtem Verschulden kann von einem Widerruf der Bewilligung Umgang genommen werden. Ebenso kann von einem Widerruf Umgang genommen werden, wenn die verurteilte Person nach
+unverschuldetem Verlust der Beschäftigung während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete Einsatzmöglichkeit findet, sofern die Betreuung und Überwachung
+während der Beschäftigungslosigkeit gewährleistet sind.
+3 Disziplinarmassnahmen bleiben vorbehalten. Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug
 der Halbgefangenschaft unterbrochen und bei einer Verurteilung
 abgebrochen werden.
-
-3
 
 C.
 
@@ -1641,41 +1581,37 @@ Beschäftigung von eingewiesenen Personen
 bei einem privaten Arbeitgeber 12)
 
 § 103 12)
-Grundsatz
-
-1 Das Arbeitsexternat und das Wohn- und Arbeitsexternat (nachfolgend Wohnexternat) sind Vorstufen zur Entlassung. Sie dienen der
+1 Das Arbeitsexternat und das Wohn- und Arbeitsexternat (nachfol- Grundsatz
+gend Wohnexternat) sind Vorstufen zur Entlassung. Sie dienen der
 schrittweisen Eingliederung der eingewiesenen Person und sind
 damit Teil der Vollzugsplanung und des Vollzugsplans.
-2 Bewährt sich die eingewiesene Person im Arbeitsexternat, bei
+2
+Bewährt sich die eingewiesene Person im Arbeitsexternat, bei
 dem sie ihre Ruhe- und Freizeit in der Vollzugseinrichtung verbringt, kann sie bei langen Strafen auch ausserhalb der Vollzugseinrichtung wohnen und dabei nötigenfalls elektronisch überwacht
 werden (EM-Backdoor). Ausnahmsweise kann ein direkter Übertritt
 aus dem offenen Vollzug ins EM-Backdoor bewilligt werden.
-3
-Die eingewiesene Person kann während des offenen Vollzugs mit
+3 Die eingewiesene Person kann während des offenen Vollzugs mit
 ihrer Zustimmung bei einem privaten oder öffentlichen Arbeitgeber
 beschäftigt werden. Sie bleibt während dieser Zeit dem Vollzugsregime und der Disziplinargewalt der Vollzugseinrichtung unterstellt.
 
-Zuständigkeit
-
-Die Vollzugsbehörde entscheidet über die Bewilligung und den
+§ 104 12)
+1
+Die Vollzugsbehörde entscheidet über die Bewilligung und den Zuständigkeit
 Abbruch des Arbeitsexternats, des Wohnexternats und von EMBackdoor. Sie bestimmt den Vollzugsort. Sie kann die Vollzugseinrichtung beziehungsweise die für den EM-Vollzug zuständigen Stellen mit der Regelung der Rahmenbedingungen beauftragen.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+31
+
+341.101
+
+Justizvollzugsverordnung (JVV)
 2 Die Vollzugseinrichtung entscheidet über den Einsatz der eingewiesenen Person bei einem privaten oder öffentlichen Arbeitgeber.
 Die Vollzugsbehörde kann sich diese Kompetenz vorbehalten.
 3 Die Bewilligung des Arbeitsexternats, des Wohnexternats, des
 EM-Backdoors und der Beschäftigung bei einem privaten oder öffentlichen Arbeitgeber kann mit Bedingungen und Auflagen verbunden werden, insbesondere auch mit der Pflicht zur Erfüllung finanzieller Verpflichtungen.
-
-§ 104 12)
-
-32
-
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
-
 4 Im Übrigen gelten die im Anhang bezeichneten Richtlinien der
 Ostschweizerischen Strafvollzugskommission.
 
@@ -1690,20 +1626,31 @@ D.
 Stationäre Suchttherapien
 
 § 110
-Der Vollzug einer stationären Suchttherapie erfolgt in staatlichen Grundsatz
+Grundsatz
+
+Der Vollzug einer stationären Suchttherapie erfolgt in staatlichen
 oder privaten Einrichtungen, die vom Standortkanton anerkannt
 sind oder mit denen eine Leistungsvereinbarung abgeschlossen
 wurde.
 2 Das Konkordatssekretariat führt eine Liste der anerkannten Einrichtungen aufgrund der Mitteilungen der Konkordatskantone.
-3
-Unter Vorbehalt der nachfolgenden Bestimmungen richtet sich der
+3 Unter Vorbehalt der nachfolgenden Bestimmungen richtet sich der
 Vollzug von stationären Suchttherapien nach der im Anhang bezeichneten Richtlinie der Ostschweizerischen Strafvollzugskommission.
 1
 
 § 111
-Die Vollzugsbehörde bestimmt in Zusammenarbeit mit dem Bewäh- Festlegung des
-rungsdienst oder einer Suchtfachstelle die geeignete Einrichtung. Therapieortes
+Festlegung des
+Therapieortes
+
+32
+
+Die Vollzugsbehörde bestimmt in Zusammenarbeit mit dem Bewährungsdienst oder einer Suchtfachstelle die geeignete Einrichtung.
 Sie beauftragt die Einrichtung schriftlich mit dem Vollzug der strafrechtlichen Massnahmen (Vollzugsauftrag).
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+341.101
+
 § 112
 Die Bestimmungen für die Vollzugsplanung werden sachgemäss Vollzugsplanung
 angewendet.
@@ -1711,20 +1658,9 @@ angewendet.
 und die Behandlungsphasen.
 1
 
-Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-33
-
-341.101
-
-Justizvollzugsverordnung (JVV)
-
 § 113
-Kosten
-
-Die Einweisungsbehörde trägt die Kosten gemäss Leistungsvereinbarung beziehungsweise soweit sie Kostengutsprache geleistet
+Die Einweisungsbehörde trägt die Kosten gemäss Leistungsver- Kosten
+einbarung beziehungsweise soweit sie Kostengutsprache geleistet
 hat und soweit nicht die eingewiesene Person selbst, ihre Angehörigen, die Sozialhilfebehörde oder eine Versicherung Kosten zu
 übernehmen haben. Bei einem Massnahmeabbruch oder einer
 Entweichung wird die Tagespauschale für maximal sieben nachfolgende Tage übernommen.
@@ -1734,9 +1670,7 @@ E.
 Sicherheitshaft 9)
 
 § 113a 9)
-Sicherheitshaft
-
-1 Das überwiegende öffentliche Interesse für die Anordnung von
+1 Das überwiegende öffentliche Interesse für die Anordnung von Sicherheitshaft
 Sicherheitshaft gemäss Art. 95bis Justizgesetz liegt insbesondere
 dann vor, wenn
 a) die Öffentlichkeit erheblich gefährdet ist;
@@ -1749,6 +1683,16 @@ von Gründen gemäss § 113a Abs. 1, kann sie die Verfahrensleitung informieren.
 3
 Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+33
+
+341.101
+
+Justizvollzugsverordnung (JVV)
+
 IV.
 
 Bewährungshilfe, Weisungen und soziale
@@ -1757,26 +1701,19 @@ Betreuung
 § 114
 Bewährungsdienst
 
-34
-
+1
 Die Bewährungshilfe im Erwachsenenstrafrecht wird durch den
 Bewährungsdienst wahrgenommen.
-2
-Er ist ebenso zuständig für die soziale Betreuung (Art. 96 StGB).
+2 Er ist ebenso zuständig für die soziale Betreuung (Art. 96 StGB).
 Zudem unterstützt er die Vollzugsbehörde im Bereich der gemeinnützigen Arbeit.
-3 In besonderen Fällen kann er Sozialberatungs- und Suchtberatungsstellen, Privatpersonen und private Organisationen beiziehen.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
+3
+In besonderen Fällen kann er Sozialberatungs- und Suchtberatungsstellen, Privatpersonen und private Organisationen beiziehen.
 
 § 115
-Die Aufgaben des Bewährungsdienstes können bei bedingten Ent- Aufgaben des
-Bewährungslassungen folgende Bereiche beinhalten:
-dienstes
+Aufgaben des
+Bewährungsdienstes
+
+Die Aufgaben des Bewährungsdienstes können bei bedingten Entlassungen folgende Bereiche beinhalten:
 –
 Persönliche Beratung;
 –
@@ -1804,19 +1741,32 @@ Vermitteln von spezieller Fachhilfe in den Bereichen Gesundheit, therapeutischer
 –
 Beratung bei der Freizeitgestaltung.
 § 116
-Wird von einem erhöhten Rückfallrisiko ausgegangen, soll Be- Mögliche
+
+Mögliche
 Gründe für die
-währungshilfe angeordnet werden.
 Anordnung von
-2 Von einem erhöhten Rückfallrisiko ist auszugehen, wenn
 Bewährungshilfe
+
+34
+
+Wird von einem erhöhten Rückfallrisiko ausgegangen, soll Bewährungshilfe angeordnet werden.
+2 Von einem erhöhten Rückfallrisiko ist auszugehen, wenn
 –
 die zu entlassende Person wegen gleichartiger Delikte vorbestraft ist;
+1
+
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+341.101
+
 –
+–
+–
+
 die Vollzugszeit ein Jahr oder länger dauerte;
-–
 die Einsicht für das Unrecht der Tat fehlt;
-–
 während dem Vollzug keine deliktorientierte Behandlung erfolgte oder die Behandlung nicht erfolgreich war beziehungsweise die persönlichen Fortschritte bei der zu entlassenden
 Person ungenügend sind;
 –
@@ -1825,59 +1775,48 @@ Suchtprobleme bestehen;
 Weisungen empfohlen werden.
 3 Muss angenommen werden, dass die soziale Integration erschwert sein wird, soll ebenfalls Bewährungshilfe angeordnet werden. Die soziale Integration kann erschwert und damit auch das
 Rückfallrisiko erhöht sein, wenn
-1
+–
+intakte Beziehungen fehlen;
+–
+psychische Probleme oder Krankheiten bestehen, die zur Isolation führen können;
+–
+andere Gesundheitsprobleme vorhanden sind;
+–
+ein Arbeitsplatz fehlt beziehungsweise es an Arbeitserfahrungen mangelt;
+–
+in der Vergangenheit eine Arbeitslosigkeit selbst verschuldet
+war;
+–
+die Wohnsituation unbefriedigend ist;
+–
+eine nennenswerte Verschuldung besteht und eine Schuldenbearbeitung nötig ist;
+–
+mangelnde soziale Kompetenzen festgestellt werden;
+–
+Beratung/Unterstützung bei lebenspraktischen Fragen benötigt wird.
+§ 117
+1 Auf die Anordnung von Bewährungshilfe kann verzichtet werden, Verzicht auf die
+von
+wenn bereits ein soziales Netz beziehungsweise entsprechende Anordnung
+Bewährungssoziale Einrichtungen vorhanden sind, welche sich der Problem- hilfe
+stellungen und Defizite im Einzelfall annehmen.
+2
+Eine bestehende umfassende Beistandschaft entbindet nicht von
+der Prüfung, ob Bewährungshilfe anzuordnen ist. Der Bewährungsdienst kann das Betreuungsmandat nach Absprache soweit
+sinnvoll und zweckmässig dem Beistand übertragen. Dieser erstattet gegenüber dem Bewährungsdienst Bericht. 5)
 
+§ 118
+Bewährungshilfe wird in der Regel für die Dauer der Probezeit, je- Dauer der
+doch mindestens für ein Jahr und in der Regel höchstens für zwei Bewährungshilfe
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2022
 
 35
 
 341.101
 
 Justizvollzugsverordnung (JVV)
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-intakte Beziehungen fehlen;
-psychische Probleme oder Krankheiten bestehen, die zur Isolation führen können;
-andere Gesundheitsprobleme vorhanden sind;
-ein Arbeitsplatz fehlt beziehungsweise es an Arbeitserfahrungen mangelt;
-in der Vergangenheit eine Arbeitslosigkeit selbst verschuldet
-war;
-die Wohnsituation unbefriedigend ist;
-eine nennenswerte Verschuldung besteht und eine Schuldenbearbeitung nötig ist;
-mangelnde soziale Kompetenzen festgestellt werden;
-Beratung/Unterstützung bei lebenspraktischen Fragen benötigt wird.
-
-§ 117
-Verzicht auf die
-Anordnung von
-Bewährungshilfe
-
-Auf die Anordnung von Bewährungshilfe kann verzichtet werden,
-wenn bereits ein soziales Netz beziehungsweise entsprechende
-soziale Einrichtungen vorhanden sind, welche sich der Problemstellungen und Defizite im Einzelfall annehmen.
-2 Eine bestehende umfassende Beistandschaft entbindet nicht von
-der Prüfung, ob Bewährungshilfe anzuordnen ist. Der Bewährungsdienst kann das Betreuungsmandat nach Absprache soweit
-sinnvoll und zweckmässig dem Beistand übertragen. Dieser erstattet gegenüber dem Bewährungsdienst Bericht. 5)
-1
-
-§ 118
-Dauer der
-Bewährungshilfe
-
-36
-
-Bewährungshilfe wird in der Regel für die Dauer der Probezeit, jedoch mindestens für ein Jahr und in der Regel höchstens für zwei
 Jahre angeordnet. Ausnahmsweise soll sie für mehr als zwei Jahre
 angeordnet werden bei:
 –
@@ -1894,27 +1833,25 @@ geleistet werden kann;
 Straftäterinnen und Straftätern, die schwerwiegende Delikte
 verübt haben und deren Aufarbeitung während des Vollzugs
 nicht abgeschlossen werden konnte.
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
-
 § 119
-1 Die Vollzugsbehörde des Urteilskantons beauftragt stets die in ih- Zusammenzwischen
-rem Kanton zuständige Stelle mit der Bewährungshilfe und der arbeit
-VollzugsWeisungskontrolle. Wohnt die entlassene Person nicht im Ur- behörde und
-teilskanton, überträgt diese Stelle den Auftrag an die zuständige Bewährungsdienst
+
+Zusammenarbeit zwischen
+Vollzugsbehörde und
+Bewährungsdienst
+
+Die Vollzugsbehörde des Urteilskantons beauftragt stets die in ihrem Kanton zuständige Stelle mit der Bewährungshilfe und der
+Weisungskontrolle. Wohnt die entlassene Person nicht im Urteilskanton, überträgt diese Stelle den Auftrag an die zuständige
 Stelle des Wohnsitzkantons. Der Wohnsitz richtet sich nach Art. 23
 ff. ZGB.
-2 Die Bewährungshilfe und die Weisungskontrolle können an einen
+2
+Die Bewährungshilfe und die Weisungskontrolle können an einen
 anderen als den Wohnsitzkanton übertragen werden, wenn der
 Auftrag so besser erfüllt werden kann, beispielsweise bei geregeltem Wochenaufenthalt der zu betreuenden beziehungsweise kontrollierenden Person.
 
-§ 120
-Weisungen werden von der mit der Kontrolle beauftragten Behör- Weisungen und
-de oder privaten Vereinigung regelmässig kontrolliert. Sie prüft, in Kontrollen
+Weisungen und
+Kontrollen
+
+Weisungen werden von der mit der Kontrolle beauftragten Behörde oder privaten Vereinigung regelmässig kontrolliert. Sie prüft, in
 welcher Form die angeordnete Weisung im Einzelfall kontrolliert
 wird.
 2
@@ -1922,7 +1859,20 @@ Die entlassene Person wird in der Regel schriftlich zur Einhaltung
 der angeordneten Weisung ermahnt, wenn sie die Weisung missachtet. Hält die entlassene Person trotz Mahnung die Weisung
 nicht ein, erstattet die mit der Kontrolle beauftragte Behörde oder
 private Vereinigung der Vollzugsbehörde schriftlich Bericht.
+
 1
+
+§ 120
+
+36
+
+1
+
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+341.101
 
 V. Kosten, Inkasso und Verwertung 15)
 § 121 12)
@@ -1937,45 +1887,40 @@ kosten
 § 123
 Geldstrafen, Bussen, Ersatzforderungen und Verfahrenskosten Rechnungswerden in der Regel von der entscheidenden Behörde in Rechnung stellung
 gestellt. Geldstrafen oder Bussen, die im Auftrag einer Bundesbehörde oder anderen gerichtlichen Instanz einzuziehen sind, werden
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-37
-
-341.101
-
-Justizvollzugsverordnung (JVV)
-
 von der Finanzverwaltung eingezogen, sofern keine spezielle Regelung gilt.
-2
-Die Finanzverwaltung überwacht den Zahlungseingang und erhält
+2 Die Finanzverwaltung überwacht den Zahlungseingang und erhält
 die dafür notwendigen Akten. Sie kann Ratenzahlungen bewilligen
 und auf Gesuch die Fristen verlängern. Sie ist zudem zuständig für
 die Stellung des Verwertungsbegehrens beim Betreibungsamt im
 Zusammenhang mit eingezogenen Vermögenswerten nach Art.
 70 ff StGB, wobei die Bestimmungen des betreibungsrechtlichen
 Verwertungsverfahrens zur Anwendung kommen. 15)
-3
-Die Information der verurteilten Person zur Verlängerung der Zahlungsfrist und Ratenzahlung sowie zur ersatzweisen Verrichtung
+3 Die Information der verurteilten Person zur Verlängerung der Zahlungsfrist und Ratenzahlung sowie zur ersatzweisen Verrichtung
 von gemeinnütziger Arbeit erfolgt mit der Mahnung. 12)
 4 Die Finanzverwaltung informiert die rechnungsstellende Behörde,
 wenn Geldstrafe und Busse trotz Mahnung nicht beglichen werden
 und die Betreibung erfolglos war, oder wenn infolge Aussichtslosigkeit auf eine Betreibung verzichtet wird.
-§ 124
-Sicherheitsleistungen
+1
 
-In bar oder in Wertschriften geleistete Sicherheiten sind bei der
-Finanzverwaltung einzubezahlen beziehungsweise zu hinterlegen.
+§ 124
+In bar oder in Wertschriften geleistete Sicherheiten sind bei der SicherheitsFinanzverwaltung einzubezahlen beziehungsweise zu hinterlegen. leistungen
 Hierüber und über die mittels Bankgarantie geleisteten Sicherheiten führt die Finanzverwaltung eine Kontrolle.
 2
 Die Finanzverwaltung zeigt der zuständigen Stelle den Eingang
 der Sicherheitsleistung unverzüglich an.
 1
 
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+37
+
+341.101
+
+Justizvollzugsverordnung (JVV)
 § 125
+
 Ausrichtung von
 Entschädigungen
 
@@ -1990,23 +1935,11 @@ Schlussbestimmungen
 bisherigen
 Rechts
 
-38
-
 Die nachstehenden Verordnungen werden aufgehoben:
 a) Verordnung über die verdeckte Ermittlung vom 25. Januar
 2005;
 b) Verordnung über das Inkasso von Bussen und Verfahrenskosten und die Auszahlung von Entschädigungen im Strafverfahren (Inkassoverordnung) vom 27. September 1988;
-
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
-
 c)
-
 Verordnung über den Vollzug von Freiheitsstrafen und sichernden Massnahmen (Strafvollzugsverordnung) vom 23.
 August 1988;
 d) Verordnung über die Halbgefangenschaft vom 28. Oktober
@@ -2016,6 +1949,7 @@ vom 22. Dezember 1992;
 f)
 Verordnung betreffend das kantonale Gefängnis vom 23. August 1988.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
+1
 
 a) Verordnung über die Organisation der kantonalen
 Verwaltung (Organisationsverordnung) vom 6. Mai
@@ -2023,6 +1957,14 @@ Verwaltung (Organisationsverordnung) vom 6. Mai
 § 4 Abs. 1 lit. g
 1 Der Aufgabenbereich des Volkswirtschaftsdepartementes umfasst:
 g) Justizvollzug
+
+38
+
+Schaffhauser Rechtsbuch 1997
+
+Justizvollzugsverordnung (JVV)
+
+341.101
 
 b) Schulordnung der Primar- und
 Orientierungsschulen vom 31. März 1988:
@@ -2033,16 +1975,6 @@ a) Ordnungsbusse von Fr. 50.-- für jeden unentschuldigten
 Schulhalbtag;
 b) in schweren Fällen: Antrag an das Erziehungsdepartement
 auf Bestrafung mit Busse gemäss Art. 25 Abs. 3 des Schulgesetzes.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2021
-
-39
-
-341.101
-
-Justizvollzugsverordnung (JVV)
 
 c) Verordnung über den Naturschutz
 (Naturschutzverordnung) vom 6. März 1979:
@@ -2063,12 +1995,20 @@ Patientinnen und Patienten
 (Patientenrechtsverordnung; PatV) vom 8. Mai
 2001:
 § 13
-Personen in
-Haft oder
+Für den Eintritt und die Behandlung von Personen, die sich in Haft Personen in
+oder
+oder Justizvollzug befinden, treffen die einweisenden Behörden im Haft
 Justizvollzug
 
-Für den Eintritt und die Behandlung von Personen, die sich in Haft
-oder Justizvollzug befinden, treffen die einweisenden Behörden im
+Schaffhauser Rechtsbuch 1997
+
+1/2022
+
+39
+
+341.101
+
+Justizvollzugsverordnung (JVV)
 Einvernehmen mit der Kranken- und Pflegeinstitution die erforderlichen Sicherheitsmassnahmen.
 
 f)
@@ -2085,19 +2025,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-
 1
 2
 
-40
-
-Schaffhauser Rechtsbuch 1997
-
-Justizvollzugsverordnung (JVV)
-
-341.101
-
 Fussnoten:
+
 1) Amtsblatt 2006, S. 1851.
 2) Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1881).
@@ -2124,23 +2056,31 @@ am 1. Januar 2021 (Amtsblatt 2020, S 2252).
 17) Eingefügt durch RRB vom 15. Dezember 2020, in Kraft getreten am
 1. Januar 2021 (Amtsblatt 2020, S 2252).
 
+40
+
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+Justizvollzugsverordnung (JVV)
+
+341.101
+
+18) Eingefügt durch RRB vom 23. November 2021, in Kraft getreten am
+1. Januar 2022 (Amtsblatt 2021, S. 2123).
+19) Aufgehoben durch RRB vom 23. November 2021, in Kraft getreten
+am 1. Januar 2022 (Amtsblatt 2021, S. 2123).
+20) Fassung gemäss RRB vom 23. November 2021, in Kraft getreten am
+1. Januar 2022 (Amtsblatt 2021, S. 2123).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2022
 
 41
 
 341.101
 
 Justizvollzugsverordnung (JVV)
-
 Anhang 12)
--
-
--
-
--
-
 -
 
 -
@@ -2157,6 +2097,9 @@ gefährlichen Straftätern und Straftäterinnen und vom 30. Oktober 2015 über d
 § 15: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 über die Ausgangs- und Urlaubsgewährung;
 § 27: Richtlinien der Ostschweizerischen Strafvollzugskommission über die bedingte Entassung aus dem Strafvollzug vom
 7. April 2006;
+§ 56a: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 26. März 2021 betreffend die Kostenträger für
+Vollzugskosten und persönliche Auslagen; 18)
+§ 57: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 23. Oktober 2020 über das Arbeitsentgelt; 18)
 § 95, § 96: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 31. März 2017 für die besonderen Vollzugsformen (gemeinnützige Arbeit, elektronische Überwachung
 [electronic Monitoring, EM], Halbgefangenschaft);
 § 103: Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 über die Gewährung des Arbeitsexternats und des Wohnexternats, die elektronische Überwachung anstelle des Arbeits- oder Wohnexternats (EM-Backdoor)
@@ -2165,7 +2108,7 @@ einem privaten Arbeitgeber;
 § 110: Richtlinien der Ostschweizerischen Strafvollzugskommission über den Vollzug von stationären Suchttherapien vom
 8. April 2011.
 
-Die aufgeführten Richtlinien können unter www.ajg.sh.ch (Justizvollzug) eingesehen werden.
+Die aufgeführten Richtlinien können unter www.osk-web.ch eingesehen werden. 20)
 
 42
 
