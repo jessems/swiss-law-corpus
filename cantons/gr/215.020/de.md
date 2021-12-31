@@ -3,178 +3,81 @@ jurisdiction: "GR"
 number: "215.020"
 title: "Kantonale Adoptionsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/52467/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/263263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9869"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-215.020
-
 Kantonale Adoptionsverordnung (KAdoV)
-Vom 11. Dezember 2012 (Stand 1. Januar 2018)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
+Vom 11. Dezember 2012 (Stand 1. Januar 2022)
+
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1]
+
 von der Regierung erlassen am 11. Dezember 2012
-Art. 1
-Verfahren
-1
-Das Verfahren und der Weiterzug richten sich nach Artikel 56 beziehungsweise Artikel 60 Absätze 1 und 2 des Einführungsgesetzes zum Zivilgesetzbuch 2). *
-Art. 2
-Gesuchseinreichung
-1
-Das schriftliche Adoptionsgesuch ist zusammen mit den erforderlichen Unterlagen
-bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der adoptionswilligen
-Personen einzureichen. *
-Art. 3
-Zustimmung der Eltern
-1
-Die Kindes- und Erwachsenenschutzbehörde klärt den zustimmenden Elternteil
-über die Folgen der Zustimmungserklärung und sein Widerrufsrecht auf.
-2
-…*
-Art. 4
-Verfahrenskosten
-1
-Die Entscheidgebühr für Adoptionsverfahren beträgt 500 bis 30 000 Franken.
-2
-Die Kosten des Entscheids über die Adoption sind von den adoptionswilligen Personen zu tragen. Im Übrigen finden die Bestimmungen der Zivilprozessordnung 3)
-und des Einführungsgesetzes zur Zivilprozessordnung 4) Anwendung. *
 
-1)
-2)
-3)
-4)
+###### Art. 1 Verfahren
 
-BR 110.100
-BR 210.100
-SR 272
-BR 320.100
+<sup>1</sup> Das Verfahren und der Weiterzug richten sich nach Artikel 56 beziehungsweise Artikel 60 Absätze 1 und 2 des Einführungsgesetzes zum Zivilgesetzbuch[^2]. \*
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 Gesuchseinreichung
 
-1
+<sup>1</sup> Das schriftliche Adoptionsgesuch ist zusammen mit den erforderlichen Unterlagen bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der adoptionswilligen Personen einzureichen. \*
 
-215.020
-Art. 5
-Aufbewahrungsfrist
-1
-Die wesentlichen Akten aus Adoptionsverfahren sind während mindestens 100
-Jahren aufzubewahren.
-Art. 6
-Kenntnis der Abstammung
-1
-Die Kindes- und Erwachsenenschutzbehörde ist die zuständige Behörde im Sinn
-von Artikel 36a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 3). *
-Art. 7
-Übergangsrecht
-1
-Für die im Zeitpunkt des Inkrafttretens der vorliegenden Verordnung hängigen Verfahren ist das neue Recht anwendbar.
-Art. 8
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Januar 2013 in Kraft.
+###### Art. 3 Zustimmung der Eltern
 
-3)
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde klärt den zustimmenden Elternteil über die Folgen der Zustimmungserklärung und sein Widerrufsrecht auf.
 
-2
+<sup>2</sup> … \*
 
-BR 210.100
+###### Art. 4 Verfahrenskosten
 
-215.020
+<sup>1</sup> Die Entscheidgebühr für Adoptionsverfahren beträgt 500 bis 30 000 Franken.
+
+<sup>2</sup> Die Kosten des Entscheids über die Adoption sind von den adoptionswilligen Personen zu tragen. Im Übrigen finden die Bestimmungen der Zivilprozessordnung[^3] und des Einführungsgesetzes zur Zivilprozessordnung[^4] Anwendung. \*
+
+###### Art. 5 Aufbewahrungsfrist
+
+<sup>1</sup> Die wesentlichen Akten aus Adoptionsverfahren sind während mindestens 100 Jahren aufzubewahren.
+
+###### Art. 6 \*…
+
+###### Art. 7 Übergangsrecht
+
+<sup>1</sup> Für die im Zeitpunkt des Inkrafttretens der vorliegenden Verordnung hängigen Verfahren ist das neue Recht anwendbar.
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2013 in Kraft.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-11.12.2012
-21.06.2016
-07.11.2017
-07.11.2017
-07.11.2017
-07.11.2017
-07.11.2017
 
-Inkrafttreten
-01.01.2013
-01.07.2016
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-
-Element
-Erlass
-Art. 4 Abs. 2
-Art. 1 Abs. 1
-Art. 2 Abs. 1
-Art. 3 Abs. 2
-Art. 4 Abs. 2
-Art. 6 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-
-AGS Fundstelle
-2016-015
-2017-037
-2017-037
-2017-037
-2017-037
-2017-037
-
-3
-
-215.020
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 11.12.2012 | 01.01.2013 | Erlass | Erstfassung | - |
+| 21.06.2016 | 01.07.2016 | Art. 4 Abs. 2 | geändert | 2016-015 |
+| 07.11.2017 | 01.01.2018 | Art. 1 Abs. 1 | geändert | 2017-037 |
+| 07.11.2017 | 01.01.2018 | Art. 2 Abs. 1 | geändert | 2017-037 |
+| 07.11.2017 | 01.01.2018 | Art. 3 Abs. 2 | aufgehoben | 2017-037 |
+| 07.11.2017 | 01.01.2018 | Art. 4 Abs. 2 | geändert | 2017-037 |
+| 07.11.2017 | 01.01.2018 | Art. 6 Abs. 1 | geändert | 2017-037 |
+| 02.11.2021 | 01.01.2022 | Art. 6 | aufgehoben | 2021-034 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 1 Abs. 1
-Art. 2 Abs. 1
-Art. 3 Abs. 2
-Art. 4 Abs. 2
-Art. 4 Abs. 2
-Art. 6 Abs. 1
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.12.2012 | 01.01.2013 | Erstfassung | - |
+| Art. 1 Abs. 1 | 07.11.2017 | 01.01.2018 | geändert | 2017-037 |
+| Art. 2 Abs. 1 | 07.11.2017 | 01.01.2018 | geändert | 2017-037 |
+| Art. 3 Abs. 2 | 07.11.2017 | 01.01.2018 | aufgehoben | 2017-037 |
+| Art. 4 Abs. 2 | 21.06.2016 | 01.07.2016 | geändert | 2016-015 |
+| Art. 4 Abs. 2 | 07.11.2017 | 01.01.2018 | geändert | 2017-037 |
+| Art. 6 | 02.11.2021 | 01.01.2022 | aufgehoben | 2021-034 |
+| Art. 6 Abs. 1 | 07.11.2017 | 01.01.2018 | geändert | 2017-037 |
 
-Beschluss
-11.12.2012
-07.11.2017
-07.11.2017
-07.11.2017
-21.06.2016
-07.11.2017
-07.11.2017
-
-Inkrafttreten
-01.01.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.07.2016
-01.01.2018
-01.01.2018
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2017-037
-2017-037
-2017-037
-2016-015
-2017-037
-2017-037
+[^1]: BR 110.100
+[^2]: BR 210.100
+[^3]: SR 272
+[^4]: BR 320.100
