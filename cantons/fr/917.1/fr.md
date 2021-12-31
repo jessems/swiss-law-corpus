@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/6346/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7066/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les améliorations foncières
 
 (LAF)
 
-du 30.05.1990 (version entrée en vigueur le 01.04.2019)
+du 30.05.1990 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -70,7 +70,7 @@ Décrète:
 
 ###### Art. 5 Attributions – Services
 
-<sup>1</sup> Le Service de l'agriculture est le service chargé des améliorations foncières agricoles et viticoles et le Service des forêts et de la nature, celui à qui incombent les améliorations forestières.
+<sup>1</sup> Grangeneuve est considéré comme le service chargé des améliorations foncières agricoles et viticoles et le Service des forêts et de la nature, celui à qui incombent les améliorations forestières.
 
 <sup>2</sup> Ils collaborent étroitement, lorsque les deux domaines sont touchés.
 
@@ -139,7 +139,7 @@ Décrète:
 
 ###### Art. 14 Coordination
 
-<sup>1</sup> Lors de l'élaboration de projets d'améliorations foncières, le Service de l'agriculture ou le Service des forêts et de la nature assure la coordination avec les services et les commissions cantonales que concernent ces projets.
+<sup>1</sup> Lors de l'élaboration de projets d'améliorations foncières, Grangeneuve ou le Service des forêts et de la nature assure la coordination avec les services et les commissions cantonales que concernent ces projets.
 
 <sup>2</sup> …
 
@@ -1096,7 +1096,7 @@ Décrète:
 
 <sup>1</sup> Est considéré notamment comme amélioration alpestre l'aménagement de chemins qui permettent une meilleure exploitation des alpages et des forêts en montagne.
 
-<sup>2</sup> Les chemins alpestres sont aménagés sous la surveillance du Service de l'agriculture ou du Service des forêts et de la nature, selon qu'ils desservent de manière prépondérante des alpages ou des forêts.
+<sup>2</sup> Les chemins alpestres sont aménagés sous la surveillance de Grangeneuve ou du Service des forêts et de la nature, selon qu'ils desservent de manière prépondérante des alpages ou des forêts.
 
 ###### Art. 153 Projet
 
@@ -1352,7 +1352,7 @@ Décrète:
 
 ###### Art. 193 Procédure
 
-<sup>1</sup> La demande de subvention est adressée au Service de l'agriculture.
+<sup>1</sup> La demande de subvention est adressée à Grangeneuve.
 
 <sup>2</sup> La subvention est décidée par la Direction. Celle-ci peut déléguer cette tâche pour les aides de moindre importance.
 
@@ -1360,13 +1360,13 @@ Décrète:
 
 ###### Art. 194 Versement
 
-<sup>1</sup> La subvention est versée après la reconnaissance des travaux et la vérification du décompte final par le Service de l'agriculture.
+<sup>1</sup> La subvention est versée après la reconnaissance des travaux et la vérification du décompte final par Grangeneuve.
 
 <sup>2</sup> Des acomptes peuvent être versés selon l'avancement des travaux.
 
 ###### Art. 195 Mention
 
-<sup>1</sup> En principe, le Service de l'agriculture requiert une mention au registre foncier ou la modification d'une mention existante.
+<sup>1</sup> En principe, Grangeneuve requiert une mention au registre foncier ou la modification d'une mention existante.
 
 <sup>2</sup> La mention peut être, au besoin, remplacée par une déclaration de garantie.
 
@@ -1470,9 +1470,11 @@ Décrète:
 
 ###### Art. 208 Principe
 
-<sup>1</sup> Les décisions qui ne peuvent pas faire l'objet d'une opposition (art.197) ou d'un recours à la Commission (art. 203) peuvent être attaquées conformément au code de procédure et de juridiction administrative.
+<sup>1</sup> Les décisions qui ne peuvent pas faire l'objet d'une opposition (art. 197) ou d'un recours à la Commission (art. 203) sont sujettes à recours auprès de la Direction.
 
-<sup>2</sup> Sont en particulier susceptibles d'un recours au Tribunal cantonal, dans les trente jours suivant l'assemblée, les décisions de l'assemblée constitutive et de l'assemblée générale d'un syndicat.
+<sup>2</sup> Sont susceptibles d'un recours au Tribunal cantonal, dans les trente jours suivant l'assemblée, les décisions de l'assemblée constitutive et de l'assemblée générale d'un syndicat.
+
+<sup>3</sup> Pour le surplus, la procédure est réglée par code de procédure et de juridiction administrative.
 
 ###### Art. 209 Cas particuliers
 
@@ -1677,6 +1679,16 @@ BL/AGS 1990 f 241 / d 242
 | 02.04.2019 | Art. 140 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 145 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 152 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 05.11.2021 | Art. 5 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 5 al. 3 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 14 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 152 al. 2 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 193 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 194 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 195 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 208 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 208 al. 2 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 208 al. 3 | introduit | 01.01.2022 | 2021_144 |
 
 # Tableau des modifications – Par article
 
@@ -1692,6 +1704,8 @@ BL/AGS 1990 f 241 / d 242
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 5 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 5 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 5 al. 3 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 6 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 13 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -1699,6 +1713,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 14 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 14 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 14 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 14 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 16 | modifié | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 18a | introduit | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 18b | introduit | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
@@ -1732,6 +1747,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 152 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 152 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 152 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 152 al. 2 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 155 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 160 | abrogé | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 58 / d 59 |
 | Art. 161 | modifié | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 58 / d 59 |
@@ -1751,8 +1767,11 @@ BL/AGS 1990 f 241 / d 242
 | Art. 190 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 193 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 193 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 193 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 194 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 194 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 195 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 195 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Section 6 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Section 6.1 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 197 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
@@ -1783,6 +1802,9 @@ BL/AGS 1990 f 241 / d 242
 | Section 6.3 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 208 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 208 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 208 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 208 al. 2 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 208 al. 3 | introduit | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 209 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 209 | modifié | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 209 | modifié | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
