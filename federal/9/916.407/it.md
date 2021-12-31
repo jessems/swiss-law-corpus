@@ -4,16 +4,16 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2004-743-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-743-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 916.407
 
-Ordinanza<br>concernente l’assegnazione di contributi ai costi <br>per l’eliminazione dei sottoprodotti di origine animale
+Ordinanza <br>concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale
 
-del 10 novembre 2004 (Stato 1° gennaio 2020)
+del 10 novembre 2004 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -42,7 +42,7 @@ Trattandosi di animali della specie bovina, di bufali e di bisonti, i contributi
 - b.
   se la banca dati sul traffico di animali ha ricevuto la notifica di macellazione dell’animale e se all’atto della notifica di macellazione:
   - 1. la notifica di nascita era registrata nella banca dati sul traffico di animali, e
-  - 2. la storia dell’animale di cui all’articolo 3 capoverso 1<sup>bis</sup> dell’ordinanza BDTA del 26 ottobre 2011[^11] ha lo stato «OK» o «provvisoriamente OK».
+  - 2.[^11] la storia dell’animale di cui all’articolo 11 capoverso 2 dell’ordinanza del 3 novembre 2021[^12] concernente Identitas AG e la banca dati sul traffico di animali (OIBDTA) ha lo stato «OK» o «provvisoriamente OK».
 
 <sup>1bis</sup>
 
@@ -50,9 +50,9 @@ Trattandosi di animali delle specie ovina e caprina i contributi sono assegnati:
 
 - a. se la banca dati sul traffico di animali (BDTA) ha ricevuto la notifica di nascita dell’animale;
 - b.
-  se la BDTA ha ricevuto la notifica di macellazione dell’animale e se all’atto della notifica della macellazione:
-  - 1. l’importazione o la notifica di nascita sono registrate nella banca dati sul traffico di animali oppure è avvenuta la prima registrazione secondo l’articolo 29*b* dell’ordinanza BDTA del 26 ottobre 2011[^12], e
-  - 2. la storia dell’animale di cui all’articolo 3 capoverso 1<sup>bis</sup> dell’ordinanza BDTA ha lo stato «OK» o «provvisoriamente OK».[^13]
+  se la banca dati sul traffico di animali ha ricevuto la notifica di macellazione dell’animale e se all’atto della notifica della macellazione:[^13]
+  - 1. l’importazione o la notifica di nascita sono registrate nella banca dati sul traffico di animali oppure è avvenuta la prima registrazione secondo l’articolo 29*b* dell’ordinanza BDTA del 26 ottobre 2011[^14], e
+  - 2.[^15] la storia dell’animale di cui all’articolo 11 capoverso 2 OIBDTA ha lo stato «OK» o «provvisoriamente OK».[^16]
 
 <sup>2</sup> Trattandosi di animali delle specie suina, i contributi sono assegnati se la banca dati sul traffico di animali ha ricevuto la notifica di macellazione dell’animale.
 
@@ -63,23 +63,23 @@ Trattandosi di equidi, i contributi sono assegnati:
 - a. se la banca dati sul traffico di animali ha ricevuto la notifica di macellazione dell’animale; e
 - b. se la banca dati sul traffico di animali ha ricevuto la notifica di identificazione, a condizione che l’animale sia nato dopo il 1° gennaio 2011.
 
-<sup>4</sup> Trattandosi di pollame, i contributi sono assegnati se il gestore della banca dati sul traffico di animali ha ricevuto la domanda.
+<sup>4</sup> Trattandosi di pollame, i contributi sono assegnati se Identitas AG ha ricevuto la domanda. La domanda deve essere presentata elettronicamente.[^17]
 
-<sup>5</sup> I contributi ai macelli sono assegnati soltanto se i sottoprodotti di origine animale sono eliminati in stabilimenti d’eliminazione e soddisfano i requisiti di cui all’articolo 36 capoverso 2 OSOAn[^14].[^15]
+<sup>5</sup> I contributi ai macelli sono assegnati soltanto se i sottoprodotti di origine animale sono eliminati in stabilimenti d’eliminazione e soddisfano i requisiti di cui all’articolo 36 capoverso 2 OSOAn[^18].[^19]
 
-###### Art. 3[^16] Versamento e compensazione dei contributi
+###### Art. 3[^20] Versamento e compensazione dei contributi
 
-<sup>1</sup> Il gestore della banca dati sul traffico di animali stila un conteggio e versa i contributi. Può compensare tali contributi con emolumenti esigibili in virtù dell’ordinanza del 28 ottobre 2015[^17] sugli emolumenti per il traffico di animali.[^18]
+<sup>1</sup> Identitas AG stila un conteggio e versa i contributi. Li fattura mensilmente all’Ufficio federale dell’agricoltura.
 
-<sup>2</sup> Al momento del loro versamento, i contributi destinati ai macelli vengono ridotti di un importo pari alle tasse di macellazione che questi ultimi riscuotono secondo l’articolo 38*a* dell’ordinanza del 27 giugno 1995[^19] sulle epizoozie.[^20]
+<sup>2</sup> Può compensare i contributi con gli emolumenti esigibili secondo l’allegato 2 OIBDTA[^21] e con le tasse di macellazione di cui all’articolo 38*a* dell’ordinanza del 27 giugno 1995[^22] sulle epizoozie.
 
 ###### Art. 4 Rimedi giuridici
 
-<sup>1</sup> Chi non è d’accordo con il conteggio dei contributi o delle tasse di macellazione può chiedere entro 30 giorni all’Ufficio federale dell’agricoltura di emanare una decisione.[^21]
+<sup>1</sup> Chi non è d’accordo con il conteggio dei contributi o delle tasse di macellazione può chiedere entro 30 giorni all’Ufficio federale dell’agricoltura di emanare una decisione.[^23]
 
-<sup>2</sup> Il ricorso contro tale decisione è retto dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^22]
+<sup>2</sup> Il ricorso contro tale decisione è retto dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^24]
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^25]
 
 ###### Art. 5 Disposizioni transitorie
 
@@ -92,25 +92,27 @@ Trattandosi di equidi, i contributi sono assegnati:
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 [^1]: RS 916.40
-[^2]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
+[^2]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
 [^3]: RS 916.441.22
-[^4]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
-[^5]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
-[^6]: Introdotta dal n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
-[^7]: Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
-[^8]: Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
-[^9]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
-[^10]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
-[^11]: RS 916.404.1
+[^4]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
+[^5]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
+[^6]: Introdotta dalla cifra I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
+[^7]: Introdotta dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
+[^8]: Introdotta dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
+[^9]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4003).
+[^10]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
+[^11]: Nuovo testo giusta l’all. 3 cifra II 10 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
 [^12]: RS 916.404.1
-[^13]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
-[^14]: RS 916.441.22
-[^15]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
-[^16]: Nuovo testo giusta il n. III dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5475).
-[^17]: RS 916.404.2
-[^18]: Nuovo testo giusta l’art. 7 cpv. 2 dell’O del 28 ott. 2015 emolumenti per il traffico di animali, in vigore dal 1° gen. 2016 (RU 2015 4577).
-[^19]: RS 916.401
-[^20]: Introdotto dal n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 947).
-[^21]: Nuovo testo giusta il n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 947).
-[^22]: Nuovo testo giusta il n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^23]: Abrogato dal n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^13]: Nuovo testo giusta l’all. 3 cifra II 10 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^14]: RS 916.404.1
+[^15]: Nuovo testo giusta l’all. 3 cifra II 10 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^16]: Introdotto dalla cifra I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
+[^17]: Nuovo testo giusta l’all. 3 cifra II 10 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^18]: RS 916.441.22
+[^19]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2095).
+[^20]: Nuovo testo giusta l’all. 3 cifra II 10 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^21]: RS 916.404.1
+[^22]: RS 916.401
+[^23]: Nuovo testo giusta la cifra I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 947).
+[^24]: Nuovo testo giusta la cifra II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^25]: Abrogato dalla cifra II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).

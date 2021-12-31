@@ -4,16 +4,16 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-743-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-743-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
 916.407
 
-Ordonnance<br>concernant l’allocation de contributions pour payer<br>les frais d’élimination des sous-produits animaux
+Ordonnance <br>concernant l’allocation de contributions pour payer les frais d’élimination des sous-produits animaux
 
-du 10 novembre 2004 (Etat le 1<sup>er</sup> janvier 2020)
+du 10 novembre 2004 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -42,7 +42,7 @@ Les contributions pour les bovins, les buffles et les bisons sont allouées:[^10
 - b.
   lorsque la banque de données sur le trafic des animaux a reçu la notification de l’abattage de l’animal et lorsqu’au moment de la notification de l’abattage:
   - 1. la notification de la naissance est enregistrée dans la banque de données sur le trafic des animaux, et que
-  - 2. le statut de l’historique de l’animal est «OK» ou «provisoirement OK» conformément à l’art. 3, al. 1<sup>bis</sup>, de l’ordonnance du 26 octobre 2011 sur la BDTA[^11].
+  - 2.[^11] le statut de l’historique de l’animal est «OK» ou «provisoirement OK» conformément à l’art. 3, al. 2, de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux (OId-BDTA)[^12].
 
 <sup>1bis</sup>
 
@@ -50,9 +50,9 @@ Les contributions pour les ovins et les caprins sont allouées:
 
 - a. lorsque la banque de données sur le trafic des animaux (BDTA) a reçu la notification de la naissance de l’animal;
 - b.
-  lorsque la BDTA a reçu la notification de l’abattage de l’animal et lorsqu’au moment de la notification de l’abattage:
-  - 1. l’importation ou la notification de la naissance était enregistrée dans la BDTA ou le premier enregistrement visé à l’art. 29*b* de l’ordonnance du 26 octobre 2011 sur la BDTA[^12] a été effectué, et
-  - 2. le statut de l’historique de l’animal visé à l’art. 3, al. 1<sup>bis</sup>, de l’ordonnance sur la BDTA est «OK» ou «provisoirement OK».[^13]
+  lorsque la banque de données sur le trafic des animaux a reçu la notification de l’abattage de l’animal et lorsqu’au moment de la notification de l’abattage:[^13]
+  - 1. l’importation ou la notification de la naissance était enregistrée dans la BDTA ou le premier enregistrement visé à l’art. 29*b* de l’ordonnance du 26 octobre 2011 sur la BDTA[^14] a été effectué, et
+  - 2.[^15] le statut de l’historique de l’animal est «OK» ou «provisoirement OK» conformément à l’art. 11, al. 2, OId-BDTA.[^16]
 
 <sup>2</sup> Les contributions pour les porcins sont allouées lorsque la banque de données sur le trafic des animaux a reçu la notification de l’abattage d’un animal.
 
@@ -63,23 +63,23 @@ Les contributions pour les équidés sont allouées lorsque:
 - a. la banque de données sur le trafic des animaux a reçu la notification de l’abattage de l’animal; et que
 - b. la banque de données sur le trafic des animaux a reçu la notification de l’identification, pour autant que l’animal soit né après le 1<sup>er</sup> janvier 2011.
 
-<sup>4</sup> Les contributions pour la volaille sont allouées lorsque l’exploitant de la banque de données a reçu la demande.
+<sup>4</sup> Les contributions pour la volaille sont allouées lorsque Identitas SA a reçu la demande. La demande doit être déposée au format électronique.[^17]
 
-<sup>5</sup> Les contributions ne sont allouées aux abattoirs que s’ils ont fait éliminer les sous-produits animaux dans des entreprises d’élimination et qu’ils remplissent les conditions fixées à l’art. 36, al. 2, OSPA[^14].[^15]
+<sup>5</sup> Les contributions ne sont allouées aux abattoirs que s’ils ont fait éliminer les sous-produits animaux dans des entreprises d’élimination et qu’ils remplissent les conditions fixées à l’art. 36, al. 2, OSPA[^18].[^19]
 
-###### Art. 3[^16] Versement des contributions et compensation
+###### Art. 3[^20] Versement des contributions et compensation
 
-<sup>1</sup> L’exploitant de la banque de données sur le trafic des animaux établit un décompte et verse les contributions. Il peut compenser au moyen de ces contributions les émoluments dus par les exploitations en vertu de l’ordonnance du 28 octobre 2015 concernant les émoluments liés au trafic des animaux[^17].[^18]
+<sup>1</sup> Identitas SA établit un décompte et verse les contributions. Dans ce but, elle établit une facture mensuelle à l’intention de l’Office fédéal de l’agriculture.
 
-<sup>2</sup> Au moment de leur virement, les contributions destinées aux abattoirs font l’objet d’une déduction égale aux taxes qu’ils doivent percevoir à l’abattage conformément à l’art. 38*a* de l’ordonnance du 27juin 1995 sur les épizooties[^19].[^20]
+<sup>2</sup> Elle peut compenser les contributions au moyen des émoluments dus selon l’annexe 2 OId-BDTA[^21] et au moyen des taxes perçues à l’abattage visées à l’art. 38*a* de l’ordonnance du 27 juin 1995 sur les épizooties[^22].
 
 ###### Art. 4 Voies de droit
 
-<sup>1</sup> Quiconque conteste le décompte des contributions ou des taxes perçues à l’abattage peut, dans un délai de 30 jours, demander à l’Office fédéral de l’agriculture de rendre une décision.[^21]
+<sup>1</sup> Quiconque conteste le décompte des contributions ou des taxes perçues à l’abattage peut, dans un délai de 30 jours, demander à l’Office fédéral de l’agriculture de rendre une décision.[^23]
 
-<sup>2</sup> La décision est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^22]
+<sup>2</sup> La décision est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^24]
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^25]
 
 ###### Art. 5 Dispositions transitoires
 
@@ -101,16 +101,18 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2005.
 [^8]: Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4003).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4003).
 [^10]: Nouvelle teneur selon le ch. I de l’O du 25 avril 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2095).
-[^11]: RS 916.404.1
+[^11]: Nouvelle teneur selon l’annexe 3 ch. II 10 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
 [^12]: RS 916.404.1
-[^13]: Introduit par le ch. I de l’O du 25 avril 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2095).
-[^14]: RS 916.441.22
-[^15]: Nouvelle teneur selon le ch. I de l’O du 25 avril 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2095).
-[^16]: Nouvelle teneur selon le ch. III de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5475).
-[^17]: RS 916.404.2
-[^18]: Nouvelle teneur selon l’art. 7 al. 2 de l’O du 28 oct. 2015 relative aux émoluments liés au trafic des animaux, en vigueur depuis le 1er janv. 2016 (RO 2015 4577).
-[^19]: RS 916.401
-[^20]: Introduit par le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 947).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 947).
-[^22]: Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^23]: Abrogé par le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), avec effet au 1er janv. 2007 (RO 2006 4705).
+[^13]: Nouvelle teneur selon l’annexe 3 ch. II 10 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^14]: RS 916.404.1
+[^15]: Nouvelle teneur selon l’annexe 3 ch. II 10 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^16]: Introduit par le ch. I de l’O du 25 avril 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2095).
+[^17]: Nouvelle teneur selon l’annexe 3 ch. II 10 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^18]: RS 916.441.22
+[^19]: Nouvelle teneur selon le ch. I de l’O du 25 avril 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 2095).
+[^20]: Nouvelle teneur selon l’annexe 3 ch. II 10 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^21]: RS 916.404.1
+[^22]: RS 916.401
+[^23]: Nouvelle teneur selon le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 947).
+[^24]: Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^25]: Abrogé par le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale), avec effet au 1er janv. 2007 (RO 2006 4705).
