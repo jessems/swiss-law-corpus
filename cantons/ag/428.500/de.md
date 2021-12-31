@@ -3,19 +3,19 @@ jurisdiction: "AG"
 number: "428.500"
 title: "Gesetz über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2017-12-31"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/2479/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/3041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1249"
 format: "lexwork"
 ---
 
 428.500
 
-Gesetz<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen
+Gesetz<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen \*
 
-(Betreuungsgesetz)
+(Betreuungsgesetz, BeG)
 
-Vom 02.05.2006 (Stand 31.12.2017)
+Vom 02.05.2006 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -35,15 +35,19 @@ beschliesst:
 
 <sup>1</sup> Das Gesetz gilt für folgende Einrichtungen:
 
-- a) Ambulatorien für besondere Förder- und Stützmassnahmen gemäss Schulgesetz vom 17. März 1981[^1],
+- a) \* Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetz vom 17. März 1981[^1],
+- a<sup>bis</sup>) \* Einrichtungen mit ambulanten Angeboten für Kinder, Jugendliche, junge Erwachsene und Familien,
 - b) stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten,
 - c) stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen,
-- d) stationäre Einrichtungen sowie Werk-, Beschäftigungs- und Tagesstätten für erwachsene Menschen mit Behinderungen,
+- c<sup>bis</sup>) \* Dienstleistungsanbieter in der Familienpflege, die Platzierungen in Pflegefamilien begleiten,
+- d) \* stationäre Einrichtungen für erwachsene Menschen mit Behinderungen,
+- d<sup>bis</sup>) \* Werk- und Tagesstätten für erwachsene Menschen mit Behinderungen,
+- d<sup>ter</sup>) \* Einrichtungen mit ambulanten Angeboten für erwachsene Menschen mit Behinderungen,
 - e) stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen.
 
-<sup>2</sup> Der Regierungsrat kann die Einrichtungen näher umschreiben.
+<sup>2</sup> Der Regierungsrat regelt die Einrichtungen und ihre Angebote näher. \*
 
-<sup>3</sup> Nicht unter dieses Gesetz fallen insbesondere Einrichtungen, die der Sozialhilfe- und Präventions-, der Strafrechtspflege-, der Spital-, der Arbeitslosenversicherungs- oder der Pflegegesetzgebung unterstehen.
+<sup>3</sup> … \*
 
 ###### § 3 Menschen mit besonderen Betreuungsbedürfnissen
 
@@ -51,7 +55,7 @@ beschliesst:
 
 - a) Menschen mit Behinderungen
   -  bis zum Erreichen des Rentenalters der Alters- und Hinterlassenenversicherung (AHV),
-  -  im AHV-Alter, die sich bereits beim Erreichen desselben in einer stationären Einrichtung gemäss § 2 Abs. 1 lit. d befanden.
+  -  im AHV-Alter, die bereits beim Erreichen desselben eine Behinderung aufwiesen.
 - b) Menschen, die aufgrund familiärer oder sozialer Umstände einer sozialpädagogischen Betreuung bedürfen.
 
 <sup>2</sup> Als behindert gelten Menschen, die aufgrund von Beeinträchtigungen körperlicher, sprachlicher, sensorischer, geistiger, psychischer oder sozialer Art so stark benachteiligt sind, dass ihre Teilnahme an Bildung, Erwerbsleben oder Gesellschaft erschwert oder verunmöglicht ist.
@@ -64,7 +68,9 @@ beschliesst:
 
 ###### § 4 Bewilligungspflicht
 
-<sup>1</sup> Der Betrieb von Einrichtungen gemäss § 2 Abs. 1 bedarf einer Betriebsbewilligung oder einer Anerkennung des zuständigen Departements.
+<sup>1</sup> Einrichtungen gemäss § 2 Abs. 1 lit. b, c, d, d<sup>bis</sup> und e bedürfen einer Betriebsbewilligung oder einer Anerkennung des zuständigen Departements. \*
+
+<sup>2</sup> Das zuständige Departement kann Einrichtungen gemäss § 2 Abs. 1 lit. a, a<sup>bis</sup>, c<sup>bis</sup> und d<sup>ter</sup> anerkennen. \*
 
 ## 2.2. Einrichtungen mit Betriebsbewilligung
 
@@ -88,13 +94,13 @@ beschliesst:
 
 - a) Angebot und Konzept der Einrichtung einem ausgewiesenen quantitativen und qualitativen Bedarf des Kantons entsprechen und mit seiner Gesamtplanung übereinstimmen,
 - b) \* die §§ 7–12 erfüllt sind und
-- c) eine Leistungsvereinbarung gemäss § 19 besteht.
+- c) \* ein Leistungsvertrag gemäss § 19 besteht.
 
 Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>2</sup> Die Anerkennung kann mit Auflagen und Bedingungen verbunden werden. Sie kann auch nur für Teilbereiche einer Einrichtung erteilt werden.
 
-<sup>3</sup> Die Anerkennung ist auf die Dauer der Leistungsvereinbarung befristet. Für die Erneuerung der Anerkennung gelten die Bestimmungen über die Erteilung.
+<sup>3</sup> Die Anerkennung ist auf die Dauer des Leistungsvertrags befristet. Für die Erneuerung der Anerkennung gelten die Bestimmungen über die Erteilung. \*
 
 <sup>4</sup> Die anerkannten Einrichtungen haben Anspruch auf Finanzierung gemäss diesem Gesetz.
 
@@ -128,7 +134,7 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 ###### § 12 Lehrpersonen und Sprachheilfachpersonen
 
-<sup>1</sup> Sonderschulen und Ambulatorien mit privater Trägerschaft richten sich bei der Ausgestaltung der Anstellungsverhältnisse und Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen nach der Gesetzgebung über die Anstellung von Lehrpersonen.
+<sup>1</sup> Sonderschulen und Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetz mit privater Trägerschaft richten sich bei der Ausgestaltung der Anstellungsverhältnisse und Entlöhnung ihrer Lehrpersonen und Sprachheilfachpersonen nach der Gesetzgebung über die Anstellung von Lehrpersonen. \*
 
 ## 2.4. Gemeinsame Bestimmungen
 
@@ -156,13 +162,25 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>3</sup> Das Departement kann die sofortige Schliessung einer Einrichtung verfügen, wenn für die betreuten Menschen eine ernsthafte Gefahr besteht oder unmittelbar droht.
 
-# 3. Kantonale Einrichtungen
+# 3. Kantonale Einrichtungen und Abklärungsstelle \*
 
-###### § 17 Grundsatz, Zuständigkeit
+###### § 17 Kantonale Einrichtungen \*
 
 <sup>1</sup> Der Kanton kann Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen selber führen.
 
 <sup>2</sup> Der Regierungsrat beschliesst über die Errichtung und den Zweck von kantonalen Einrichtungen abschliessend und regelt deren Organisation und Betrieb.
+
+###### § 17a \* Abklärungsstelle
+
+<sup>1</sup> Die Abklärungsstelle bemisst den Unterstützungs- oder Betreuungsbedarf für die Nutzung von ambulanten Leistungen.
+
+<sup>2</sup> Ist eine betroffene Person mit dem Ergebnis der Abklärung nicht einverstanden, erlässt das zuständige Departement auf Gesuch hin eine Verfügung.
+
+<sup>3</sup> Der Regierungsrat regelt, für welche ambulanten Leistungen die Abklärungsstelle zuständig ist. Er kann vorsehen, dass für den Bezug bestimmter ambulanter Leistungen eine Abklärung erforderlich ist.
+
+<sup>4</sup> Das zuständige Departement beauftragt durch Leistungsvertrag eine Drittorganisation mit der Führung der Abklärungsstelle. Der Kanton kann die Abklärungsstelle selber führen, wenn keine geeignete Drittorganisation zur Verfügung steht.
+
+<sup>5</sup> Bei der Bemessung des Unterstützungs- oder Betreuungsbedarfs im Einzelfall ist der Kanton gegenüber der Abklärungsstelle nicht weisungsbefugt.
 
 # 4. Planung und Steuerung
 
@@ -170,11 +188,11 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>1</sup> Der Regierungsrat unterbreitet dem Grossen Rat mit dem Aufgaben- und Finanzplan eine Gesamtplanung des bedarfsgerechten Angebots für die Menschen mit besonderen Betreuungsbedürfnissen.
 
-###### § 19 Leistungsvereinbarungen
+###### § 19 Leistungsverträge \*
 
-<sup>1</sup> Der Kanton und die anerkannten Einrichtungen regeln die gegenseitigen Leistungen durch Leistungsvereinbarungen. Bei deren Ausgestaltung ist darauf zu achten, dass unternehmerisches Handeln der Einrichtungen gefördert wird.
+<sup>1</sup> Der Kanton und die anerkannten Einrichtungen regeln die gegenseitigen Leistungen durch Leistungsverträge. Bei deren Ausgestaltung ist darauf zu achten, dass unternehmerisches Handeln der Einrichtungen gefördert wird. \*
 
-<sup>2</sup> Die Leistungsvereinbarungen umfassen in der Regel mehrjährige Rahmenverträge und einjährige Leistungsverträge.
+<sup>2</sup> Die Leistungsverträge umfassen in der Regel mehrjährige Rahmenverträge und Jahresverträge. \*
 
 <sup>3</sup> Der Rahmenvertrag regelt insbesondere
 
@@ -184,17 +202,17 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 - d) die Form der Leistungsabgeltung sowie
 - e) die Leistungsüberprüfung.
 
-<sup>4</sup> Der Leistungsvertrag regelt insbesondere Menge und Kosten der Leistungen sowie die Umsetzung der Entwicklungsschwerpunkte. Die Festsetzung der Kosten erfolgt nach dem bestmöglichen Preis-/Leistungsverhältnis.
+<sup>4</sup> Der Jahresvertrag regelt insbesondere Menge und Preise der Leistungen sowie die Umsetzung der Entwicklungsschwerpunkte. Die Festsetzung der Preise erfolgt nach dem bestmöglichen Preis-/Leistungsverhältnis. \*
 
 <sup>5</sup> Der Regierungsrat legt fest, welche Aufwendungen und Erträge in der Betriebsrechnung grundsätzlich anrechenbar sind, und erlässt Vorschriften zur Form und Berechnung der Leistungsabgeltung sowie über die Verwendung von Überschüssen beziehungsweise die Übernahme von Fehlbeträgen. Bauvorhaben gemäss § 21 werden über die Betriebsrechnung finanziert.
 
-<sup>6</sup> Das zuständige Departement schliesst für den Kanton die Leistungsvereinbarungen ab.
+<sup>6</sup> Das zuständige Departement schliesst für den Kanton die Leistungsverträge ab. \*
 
-###### § 20 Rechtsschutz bei Leistungsverträgen
+###### § 20 Rechtsschutz bei Jahresverträgen \*
 
-<sup>1</sup> Können sich Departement und Einrichtung bei bestehendem Rahmenvertrag über Inhalt und Modalitäten des Leistungsvertrags nicht einigen, erlässt das Departement eine Verfügung, die von der Einrichtung mit Beschwerde an das Verwaltungsgericht weitergezogen werden kann.
+<sup>1</sup> Können sich das zuständige Departement und die Einrichtung bei bestehendem Rahmenvertrag über Inhalt und Modalitäten des Jahresvertrags nicht einigen, erlässt das Departement eine Verfügung, die von der Einrichtung mit Beschwerde an das Verwaltungsgericht weitergezogen werden kann. \*
 
-<sup>2</sup> Das Verwaltungsgericht entscheidet innert zwei Monaten. Eine Überprüfung des Ermessens des Departements ist ausgeschlossen. Der Entscheid des Verwaltungsgerichts ist abschliessend. Im Übrigen sind für das Verfahren sinngemäss die Bestimmungen des Dekrets über das Verfahren gemäss § 18 Spitalgesetz (VD-SpiG) vom 2. Dezember 2003[^2] anwendbar.
+<sup>2</sup> … \*
 
 ###### § 21 Bauvorhaben
 
@@ -208,38 +226,57 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>2</sup> Das Departement kann anerkannte Einrichtungen im Einzelfall verpflichten, Menschen mit besonderen Betreuungsbedürfnissen aufzunehmen.
 
+###### § 22a \* Pilotprojekte
+
+<sup>1</sup> In Zusammenarbeit mit Einrichtungen kann der Kanton befristete Pilotprojekte durchführen, um neue Leistungsarten, Abgeltungsformen oder Steuerungsinstrumente zu erproben.
+
+<sup>2</sup> Der Regierungsrat entscheidet über die Durchführung von befristeten Pilotprojekten. Er regelt die hierfür erforderlichen Abweichungen von kantonalen Bestimmungen durch befristete Verordnung.
+
+<sup>3</sup> Das zuständige Departement schliesst mit den am Pilotprojekt beteiligten Einrichtungen einen Leistungsvertrag ab.
+
+<sup>4</sup> Der Regierungsrat informiert den Grossen Rat über die befristeten Abweichungen in geeigneter Weise.
+
 # 5. Finanzierung und Kostenverteilung
 
 ###### § 23 Grundsatz
 
-<sup>1</sup> Die nachfolgenden Bestimmungen zu Finanzierung und Kostenverteilung gelten für alle Leistungen, die anerkannte und kantonale Einrichtungen im Rahmen ihres Leistungsauftrags für Menschen mit besonderen Betreuungsbedürfnissen mit zivilrechtlichem Wohnsitz beziehungsweise bei Ambulatorien und Tagessonderschulen mit Aufenthalt im Kanton erbringen.
+<sup>1</sup> Die nachfolgenden Bestimmungen zu Finanzierung und Kostenverteilung gelten für alle Leistungen, die anerkannte und kantonale Einrichtungen im Rahmen ihres Leistungsauftrags für Menschen mit besonderen Betreuungsbedürfnissen mit zivilrechtlichem Wohnsitz beziehungsweise bei Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetz und bei Tagessonderschulen mit Aufenthalt im Kanton Aargau erbringen. \*
 
-<sup>2</sup> Diese Bestimmungen finden auch Anwendung für die vom zuständigen Departement bewilligten Leistungen ausserkantonaler Einrichtungen. Der Regierungsrat regelt die Bewilligungsvoraussetzungen und das Verfahren.
+<sup>2</sup> Diese Bestimmungen finden auch Anwendung für \*
 
-<sup>3</sup> Von diesen Bestimmungen ausgenommen sind die Vollzugskosten von Massnahmen und Strafen nach Bundesgesetz über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003[^3] und Schweizerischem Strafgesetzbuch vom 21. Dezember 1937[^4], deren Deckung sich nach den Bestimmungen dieser Erlasse und des Strafprozessrechts richtet. \*
+- a) \* Leistungen anerkannter Dienstleistungsanbieter in der Familienpflege für Kinder und Jugendliche mit Unterstützungswohnsitz im Kanton Aargau und ausserkantonalem zivilrechtlichem Wohnsitz,
+- b) \* die vom zuständigen Departement bewilligten Leistungen ausserkantonaler Einrichtungen.
 
-###### § 24 Kostentragung von Kanton und Gemeinden
+<sup>2<sup>bis</sup></sup> Der Regierungsrat regelt, welche ausserkantonalen Leistungen gemäss Absatz 2 lit. b bewilligt werden können, deren Bewilligungsvoraussetzungen sowie das Verfahren. \*
 
-<sup>1</sup> Kanton und Gemeinden tragen gemeinsam, soweit sie nicht von anderen Kostenpflichtigen zu decken sind:
+<sup>3</sup> Von diesen Bestimmungen ausgenommen sind die Vollzugskosten von Massnahmen und Strafen nach Bundesgesetz über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003[^2] und Schweizerischem Strafgesetzbuch vom 21. Dezember 1937[^3], deren Deckung sich nach den Bestimmungen dieser Erlasse und des Strafprozessrechts richtet. \*
 
-- a) die in den Leistungsverträgen vereinbarten Kosten der anerkannten Einrichtungen,
-- b) die Kosten der kantonalen Einrichtungen,
+###### § 24 Vergütungen von Kanton und Gemeinden \*
+
+<sup>1</sup> Kanton und Gemeinden vergüten gemeinsam, soweit sie nicht von anderen Pflichtigen zu entrichten sind: \*
+
+- a) \* die in den Jahresverträgen vereinbarten Preise für Leistungen der anerkannten Einrichtungen,
+- b) \* die Preise für Leistungen kantonaler Einrichtungen,
 - c) die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen,
 - d) \* …
 
-<sup>2</sup> Der Kanton vergütet den Einrichtungen die Kosten.
+<sup>1<sup>bis</sup></sup> Der Regierungsrat kann regeln, dass bestimmte Geld- oder Sachleistungen von Sozialversicherungen beim Bezug bestimmter ambulanter Leistungen nicht auszuschöpfen sind. \*
 
-<sup>3</sup> Der Kostenanteil der Gemeinden beträgt 40 %. Die Verteilung auf die einzelnen Gemeinden erfolgt nach Massgabe ihrer Einwohnerzahl durch den Kanton.
+<sup>2</sup> Der Kanton vergütet den Einrichtungen die Preise. \*
+
+<sup>3</sup> Der Vergütungsanteil der Gemeinden beträgt 40 %. Die Verteilung auf die einzelnen Gemeinden erfolgt nach Massgabe ihrer Einwohnerzahl durch den Kanton. \*
 
 ###### § 25 Beiträge der Gemeinden
 
 <sup>1</sup> Die Aufenthaltsgemeinden der Kinder, Jugendlichen und jungen Erwachsenen in Tagessonderschulen leisten diesen Schulen eine vom Regierungsrat auf maximal Fr. 800.– pro Person und Monat festgesetzte Pauschale. Vorbehalten ist § 26.
 
-<sup>2</sup> Die Wohnsitzgemeinden der Kinder, Jugendlichen und jungen Erwachsenen in stationären Einrichtungen gemäss § 2 Abs. 1 lit. b und c leisten diesen Einrichtungen eine vom Regierungsrat auf maximal Fr. 1'600.– pro Person und Monat festgesetzte Pauschale.
+<sup>1<sup>bis</sup></sup> Die Gemeinden am zivilrechtlichen Wohnsitz der Kinder, Jugendlichen und jungen Erwachsenen leisten den Einrichtungen mit ambulanten Angeboten gemäss § 2 Abs. 1 lit. a<sup>bis</sup> eine vom Regierungsrat auf maximal Fr. 1'200.– pro Familie und Monat festgesetzte Pauschale für die Nutzung ambulanter Angebote. Von dieser Pauschale sind die zugunsten derselben Familie geleisteten Beiträge gemäss Absatz 1 abzuziehen. \*
+
+<sup>2</sup> Die Gemeinden am zivilrechtlichen Wohnsitz der Kinder, Jugendlichen und jungen Erwachsenen in stationären Einrichtungen gemäss § 2 Abs. 1 lit. b und c sowie in Einrichtungen gemäss § 2 Abs. 1 lit. c<sup>bis</sup> leisten diesen Einrichtungen eine vom Regierungsrat auf maximal Fr. 1'600.– pro Person und Monat festgesetzte Pauschale. \*
 
 <sup>3</sup> Die maximalen Beiträge passen sich alle vier Jahre dem Landesindex der Konsumentenpreise an (Totalindex; Basis: Jahr 2000).
 
-<sup>4</sup> Der Regierungsrat kann zur Vermeidung von Benachteiligungen der Standortgemeinden Ausnahmen von der Beitragspflicht vorsehen sowie bei der Festsetzung der Beiträge die unterschiedlichen Kostenstrukturen der verschiedenen Angebote berücksichtigen.
+<sup>4</sup> Der Regierungsrat kann Ausnahmen von der Beitragspflicht regeln sowie bei der Festsetzung der Beiträge die unterschiedlichen Preisstrukturen der verschiedenen Angebote berücksichtigen. \*
 
 ###### § 26 Schulgelder, Transportkosten
 
@@ -249,56 +286,82 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>1</sup> Die Eltern leisten den Tagessonderschulen für den Aufenthalt ihrer Kinder über Mittag eine vom Regierungsrat auf maximal Fr. 15.– pro Kind und Mittag festgesetzte Pauschale.
 
-<sup>2</sup> Die Eltern leisten den stationären Einrichtungen gemäss § 2 Abs. 1 lit. b und c für den Aufenthalt ihrer Kinder eine vom Regierungsrat auf maximal Fr. 30.– pro Kind und Nacht festgesetzte Pauschale. Ausserdem haben sie den Einrichtungen allfällige Hilflosenentschädigungen der Invalidenversicherung (IV) zu entrichten.
+<sup>1<sup>bis</sup></sup> Die Eltern leisten den Einrichtungen mit ambulanten Angeboten gemäss § 2 Abs. 1 lit. a<sup>bis</sup> eine vom Regierungsrat auf maximal Fr. 240.– pro Familie und Monat festgesetzte Pauschale für die Nutzung ambulanter Angebote. Diese Pauschale entfällt, wenn ein Kind derselben Familie gleichzeitig eine Tagessonderschule besucht. \*
 
-<sup>3</sup> Die nach § 25 beitragspflichtigen Gemeinden bevorschussen den Einrichtungen die Elternbeiträge und beziehen diese von den Eltern.
+<sup>2</sup> Die Eltern leisten den stationären Einrichtungen gemäss § 2 Abs. 1 lit. b und c sowie den Einrichtungen gemäss § 2 Abs. 1 lit. c<sup>bis</sup> für den Aufenthalt ihrer Kinder eine vom Regierungsrat auf maximal Fr. 30.– pro Person und Nacht festgesetzte Pauschale. Ausserdem haben sie den Einrichtungen allfällige Hilflosenentschädigungen der Invalidenversicherung (IV) zu entrichten. \*
 
-<sup>4</sup> Eltern, die ihre Kinder ohne Zustimmung der zuständigen Zuweisungsbehörden platzieren, tragen die vollen Kosten. Kanton und Gemeinden sind zu keinen Leistungen verpflichtet.
+<sup>3</sup> Die gemäss § 25 beitragspflichtigen Gemeinden bevorschussen den Einrichtungen die Elternbeiträge und beziehen diese von den Eltern. \*
+
+<sup>4</sup> Ohne Entscheid oder Kostengutsprache der zuständigen Behörden gemäss den §§ 32 und 32a tragen die Eltern die vollen Kosten. Kanton und Gemeinden sind zu keinen Leistungen verpflichtet. \*
+
+<sup>5</sup> Der Regierungsrat kann Ausnahmen von der Beitragspflicht regeln sowie bei der Festsetzung der Beiträge die unterschiedlichen Preisstrukturen der verschiedenen Angebote berücksichtigen. \*
 
 ###### § 28 Sonderschulen in medizinisch geleiteten Einrichtungen
 
 <sup>1</sup> Für Sonderschulen in medizinisch geleiteten Einrichtungen werden von Gemeinden und Eltern keine Beiträge erhoben.
 
-###### § 29 Beiträge der erwachsenen Menschen mit Behinderungen
+###### § 29 \* …
 
-<sup>1</sup> Die erwachsenen Menschen mit Behinderungen in stationären Einrichtungen und Tagesstätten gemäss § 2 Abs. 1 lit. d leisten Beiträge an die Kosten der Einrichtungen.
+###### § 29a \* Beiträge der erwachsenen Menschen mit Behinderungen in stationären Einrichtungen
 
-<sup>2</sup> Bei den stationären Einrichtungen sind individuelle Beiträge nach Massgabe der finanziellen Leistungskraft sowie allfällige Hilflosenentschädigungen der IV oder AHV zu entrichten. Die Höhe der individuellen Beiträge bemisst sich nach
+<sup>1</sup> Die erwachsenen Menschen mit Behinderungen entrichten den stationären Einrichtungen gemäss § 2 Abs. 1 lit. d individuelle Beiträge sowie Hilflosenentschädigungen der Sozialversicherungen, die zusammen höchstens dem Preis der bezogenen Leistungen gemäss § 19 Abs. 4 entsprechen.
 
-- a) den anrechenbaren Einnahmen abzüglich den anerkannten Ausgaben ohne die Tagestaxe gemäss den Bestimmungen des Bundes und des Kantons Aargau zu den Ergänzungsleistungen zur AHV und IV,
+<sup>2</sup> Die Höhe der individuellen Beiträge bemisst sich nach
+
+- a) den anrechenbaren Einnahmen abzüglich der anerkannten Ausgaben ohne die Tagestaxe gemäss den Bestimmungen des Bundes und des Kantons Aargau zu den Ergänzungsleistungen der AHV und IV,
 - b) den Ergänzungsleistungen der IV oder AHV.
 
-<sup>3</sup> Bei den Tagesstätten entspricht der Beitrag pro Aufenthaltstag dem Höchstbetrag, der gemäss den Bestimmungen des Kantons zu den Ergänzungsleistungen zur AHV und IV an die Kosten für Hilfe, Pflege und Betreuung von Menschen mit Behinderungen in Tagesstrukturen ausgerichtet wird. \*
+<sup>3</sup> Die erwachsenen Menschen, bei denen die materiellen Voraussetzungen einer Invalidität in Abklärung sind und die keinen Anspruch auf Geldleistungen einer Sozialversicherung oder auf ein Krankentaggeld haben, entrichten einen Beitrag pro Kalendertag, der höchstens der Tagestaxe gemäss § 2 Abs. 1 lit. a Ziff. 2 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007[^4] entspricht.
 
-<sup>4</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere die Zuständigkeiten und das Verfahren bei der Bemessung der Beiträge von Absatz 2.
+<sup>4</sup> Die Gemeinden am Unterstützungswohnsitz bevorschussen den stationären Einrichtungen die Beiträge gemäss Absatz 3 und beziehen diese von den erwachsenen Menschen. Können diese die Beiträge nicht aufbringen, haben sie bei der zuständigen Sozialbehörde ein Gesuch um materielle Hilfe zu stellen.
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten zur Bemessung der Beiträge und das Verfahren. Er kann Dritte mit der Bemessung der Beiträge beauftragen und Höchstbeiträge festlegen.
+
+###### § 29b \* Beiträge der erwachsenen Menschen mit Behinderungen beim Bezug ambulanter Leistungen
+
+<sup>1</sup> Die erwachsenen Menschen mit Behinderungen, die keinen Anspruch auf jährliche Ergänzungsleistungen der IV oder AHV haben, leisten den Einrichtungen mit ambulanten Angeboten gemäss § 2 Abs. 1 lit. d<sup>ter</sup> individuelle Beiträge, die höchstens dem Preis der bezogenen Leistungen gemäss § 19 Abs. 4 entsprechen.
+
+<sup>2</sup> Die Höhe der individuellen Beiträge bemisst sich nach den anrechenbaren Einnahmen abzüglich der anerkannten Ausgaben gemäss den Bestimmungen des Bundes und des Kantons Aargau zu den Ergänzungsleistungen der AHV und IV.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten zur Bemessung der Beiträge und das Verfahren. Er kann Dritte mit der Bemessung der Beiträge beauftragen, Höchstbeiträge festlegen und bestimmte ambulante Leistungen von der Beitragspflicht ausnehmen.
 
 ###### § 30 Beiträge der erwachsenen Menschen in familiären oder sozialen Notlagen
 
-<sup>1</sup> Die Menschen in familiären oder sozialen Notlagen leisten Beiträge für den Aufenthalt in stationären Einrichtungen gemäss § 2 Abs. 1 lit. e.
+<sup>1</sup> Die erwachsenen Menschen in familiären oder sozialen Notlagen leisten Beiträge für den Aufenthalt in stationären Einrichtungen gemäss § 2 Abs. 1 lit. e. \*
 
-<sup>2</sup> Der Beitrag pro Aufenthaltstag entspricht der Tagestaxe gemäss § 2 Abs. 1 lit. a Ziff. 2 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007[^5]. Die Beiträge für die Kinder der Erwachsenen richten sich nach § 27 Abs. 2. \*
+<sup>2</sup> Der Beitrag pro Kalendertag entspricht der Tagestaxe gemäss § 2 Abs. 1 lit. a Ziff. 2 ELG-AG. Die Beiträge für die Kinder der erwachsenen Menschen richten sich nach § 27 Abs. 2. \*
 
-<sup>3</sup> Die Gemeinden am Unterstützungswohnsitz bevorschussen den Einrichtungen die Beiträge nach Absatz 2 und beziehen diese von den Erwachsenen. Können die Erwachsenen die Beiträge nicht aufbringen, so haben sie bei der zuständigen Sozialbehörde ein Gesuch um materielle Hilfe zu stellen.
+<sup>3</sup> Die Gemeinden am Unterstützungswohnsitz bevorschussen den Einrichtungen die Beiträge gemäss Absatz 2 und beziehen diese von den erwachsenen Menschen. Können die erwachsenen Menschen die Beiträge nicht aufbringen, so haben sie bei der zuständigen Sozialbehörde ein Gesuch um materielle Hilfe zu stellen. \*
 
-<sup>4</sup> Für Menschen in familiären oder sozialen Notlagen, die sich ausnahmsweise in stationären Einrichtungen für Menschen mit Behinderungen aufhalten, gelten die Absätze 2 und 3 analog.
+<sup>4</sup> Für erwachsene Menschen in familiären oder sozialen Notlagen, die sich ausnahmsweise in stationären Einrichtungen für erwachsene Menschen mit Behinderungen aufhalten, gelten die Absätze 2 und 3 analog. \*
 
 <sup>5</sup> Vorbehalten ist die Kostentragung nach der Gesetzgebung über die Hilfe an Opfer von Straftaten.
 
 ###### § 31 Rechtsschutz
 
-<sup>1</sup> Bei Streitigkeiten über den Bestand, die Höhe und die Bevorschussung von Beiträgen gemäss den §§ 25, 27, 29 und 30 sowie bei Zahlungsverzug erlässt das zuständige Departement auf Gesuch hin eine Verfügung. Davon ausgenommen sind die Fälle von § 27 Abs. 4.
+<sup>1</sup> Bei Streitigkeiten über den Bestand, die Höhe und die Bevorschussung von Beiträgen gemäss den §§ 25, 29a, 29b und 30 sowie bei Zahlungsverzug erlässt das zuständige Departement auf Gesuch hin eine Verfügung. \*
 
-<sup>2</sup> Gegen Verfügungen des Departements kann beim Regierungsrat und gegen Entscheide des Regierungsrats beim Verwaltungsgericht Beschwerde erhoben werden.
+<sup>2</sup> … \*
 
 # 6. Weitere Bestimmungen
 
-###### § 32 Zuweisungen und Unterbringungen von Kindern, Jugendlichen und jungen Erwachsenen
+###### § 32 Zuweisungen und Unterbringungen von Kindern, Jugendlichen und jungen Erwachsenen sowie Kostengutsprachen \*
 
-<sup>1</sup> Zuweisungen und Unterbringungen von Kindern, Jugendlichen und jungen Erwachsenen in Einrichtungen gemäss § 2 Abs. 1 lit. b und c erfolgen nach den Bestimmungen des Schul-, Jugendstraf- und Kindesschutzrechts sowie nach den Absätzen 2 und 3.
+<sup>1</sup> Zuweisungen und Unterbringungen von Kindern, Jugendlichen und jungen Erwachsenen in Einrichtungen gemäss § 2 Abs. 1 lit. b, c und c<sup>bis</sup> erfolgen nach den Bestimmungen des Schul-, Jugendstraf- und Kindesschutzrechts. \*
 
 <sup>2</sup> Zuweisungen und Unterbringungen in ausserkantonalen Einrichtungen bedürfen der Zustimmung des zuständigen Departements.
 
-<sup>3</sup> Für Zuweisungen in Einrichtungen gemäss § 2 Abs. 1 lit. c im Einverständnis mit den Inhabern der elterlichen Sorge ist während des Kindergartens und der Volksschule die Schulpflege und in den übrigen Fällen der Gemeinderat der Wohnsitzgemeinde zuständig. Die Zuweisung setzt eine Abklärung bei einer Fachstelle voraus.
+<sup>3</sup> Für Kostengutsprachen zur Nutzung von Einrichtungen gemäss § 2 Abs. 1 lit. c und c<sup>bis</sup> im Einverständnis mit den Inhabern der elterlichen Sorge ist der Gemeinderat der Wohnsitzgemeinde zuständig. Die Kostengutsprache setzt eine Abklärung bei einer Fachstelle voraus. \*
+
+<sup>4</sup> Der Regierungsrat kann regeln, welche Fachstellen eine Abklärung gemäss Absatz 3 vornehmen können. \*
+
+###### § 32a \* Anordnung beziehungsweise Kostengutsprache für ambulante Angebote für Kinder, Jugendliche, junge Erwachsene und Familien
+
+<sup>1</sup> Die Anordnung ambulanter Angebote in Einrichtungen gemäss § 2 Abs. 1 lit. a<sup>bis</sup> erfolgt nach den Bestimmungen des Jugendstraf- und Kindesschutzrechts.
+
+<sup>2</sup> Für Kostengutsprachen zur Nutzung von ambulanten Angeboten in Einrichtungen gemäss § 2 Abs. 1 lit. a<sup>bis</sup> im Einverständnis mit den Inhabern der elterlichen Sorge ist der Gemeinderat der Wohnsitzgemeinde zuständig. Die Kostengutsprache setzt eine Abklärung bei einer Fachstelle voraus.
+
+<sup>3</sup> Der Regierungsrat kann regeln, welche Fachstellen eine Abklärung gemäss Absatz 2 vornehmen können.
 
 ###### § 33 Verwendung des Vermögens beim Wegfall der Anerkennung
 
@@ -312,49 +375,39 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>1</sup> Der Kanton kann gemeinnützige Organisationen, die Dienstleistungen zu Gunsten von Menschen mit Behinderungen erbringen, mit Beiträgen unterstützen.
 
-<sup>2</sup> Über die Beitragsleistungen entscheidet der Regierungsrat auf der Grundlage eines Leistungsvertrags.
+<sup>2</sup> Der Regierungsrat regelt, welche Dienstleistungen mit Beiträgen unterstützt werden können. \*
 
 ###### § 35 Überkantonale Zusammenarbeit
 
 <sup>1</sup> Der Kanton Aargau kann Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen gemeinsam mit anderen Kantonen oder Staaten führen.
 
-<sup>2</sup> Der Regierungsrat wird ermächtigt, interkantonale und internationale Verträge über die Unterbringung von Menschen mit besonderen Betreuungsbedürfnissen in geeigneten Einrichtungen abzuschliessen.
+<sup>2</sup> Der Regierungsrat kann interkantonale und internationale Verträge zu Angeboten für Menschen mit besonderen Betreuungsbedürfnissen in geeigneten Einrichtungen abschliessen. \*
 
-###### § 36 \* Verfahren und Rechtsschutz
+###### § 35a \* Datenbearbeitungen
 
-<sup>1</sup> Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für das Verfahren und für den Rechtsschutz die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^6].
+<sup>1</sup> Das zuständige Departement, die Einrichtungen und die Abklärungsstelle gemäss § 17a bearbeiten und geben einander Personendaten von Menschen mit besonderen Betreuungsbedürfnissen bekannt, einschliesslich besonders schützenswerter Personendaten, soweit dies zur Erfüllung der gesetzlichen und insbesondere der folgenden Aufgaben erforderlich ist:
+
+- a) Prüfung des Anspruchs auf Leistungen,
+- b) Erhebung und Überprüfung des individuellen Betreuungs- oder Förderbedarfs,
+- c) Bemessung und Überprüfung der Leistungsabgeltung der Einrichtung.
+
+<sup>2</sup> Die zuständigen Stellen gemäss Absatz 1 dürfen die Versichertennummer gemäss Art. 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^5] zur Erfüllung ihrer Aufgaben verwenden.
+
+###### § 36 \* …
 
 # 7. Schluss- und Übergangsbestimmungen
 
-###### § 37 Aufhebung bisherigen Rechts
+###### § 37 \* …
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-
-- a) das Gesetz über die Leistungen des Staates für das Volksschulwesen vom 10. November 1919[^7],
-- b) das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime (Erziehungsheimgesetz) vom 6. Oktober 1964[^8],
-- c) das Sozialhilfegesetz vom 2. März 1982[^9].
-
-###### § 38 Änderung bisherigen Rechts
-
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^10] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
-
-<sup>2</sup> Das Schulgesetz vom 17. März 1981[^11] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
-
-<sup>3</sup> Das Gesetz über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^12] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
+###### § 38 \* …
 
 ###### § 39 Übergangsrecht
 
-<sup>1</sup> Einrichtungen gemäss § 2 Abs. 1, die bereits vor Inkrafttreten dieses Gesetzes in Betrieb waren, haben innert 6 Monaten nach dessen Inkrafttreten ein Gesuch um Erteilung der Betriebsbewilligung oder der Anerkennung einzureichen. Beim Vorliegen wichtiger Gründe kann die Betriebsbewilligung oder die Anerkennung für längstens drei Jahre unter erleichterten Bedingungen erteilt werden.
+<sup>1</sup> … \*
 
-<sup>2</sup> Bei den gemäss IV-Gesetzgebung beitragsberechtigten Ambulatorien für besondere Förder- und Stützmassnahmen, Sonderschulen und Einrichtungen für erwachsene Menschen mit Behinderungen sowie bei den bisher nach Erziehungsheimgesetz beitragsberechtigten stationären Einrichtungen für Kinder, Jugendliche und junge Erwachsene erfolgen die Finanzierung und Kostenverteilung mit Inkrafttreten dieses Gesetzes nach dessen Bestimmungen, bei den übrigen Einrichtungen bis zum Entscheid um Erteilung der Anerkennung nach bisherigem Recht.
+<sup>2</sup> … \*
 
-<sup>3</sup> Für Bauvorhaben, die dem zuständigen Departement mit den vollständigen Unterlagen für Raumprogramm und Konzeption gemäss kantonaler Checkliste über die Eingabe von Bauprojekten vor Inkrafttreten dieses Gesetzes eingereicht wurden, besteht Anspruch auf einen Baubeitrag nach bisherigem Recht, sofern die Bewilligungsvoraussetzungen dafür erfüllt und die vollständigen Projektunterlagen bis ein Jahr nach Inkrafttreten beim zuständigen Departement eingereicht sind.
+<sup>3</sup> … \*
 
 <sup>4</sup> Baubeiträge des Kantons, welche Einrichtungen nach bisherigen Recht erhalten haben, sind dem Kanton nach Massgabe des bisherigen Rechts zurückzuerstatten, wenn die Anerkennung nicht beantragt, diese nicht erteilt wird oder nach der Erteilung wegfällt.
 
@@ -378,9 +431,9 @@ Schmid
 
 *Ablauf der Referendumsfrist: 18. September 2006*
 
-*Inkrafttreten: 1. Januar 2007*[^13]
+*Inkrafttreten: 1. Januar 2007*[^6]
 
-*Beitritt zu Bereich B (Einrichtung für erwachsene Menschen mit Behinderungen) der Interkantonalen Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002*[^14]
+*Beitritt zu Bereich B (Einrichtung für erwachsene Menschen mit Behinderungen) der Interkantonalen Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002*[^7]
 
 2006 S. 119
 
@@ -396,31 +449,166 @@ Schmid
 | 04.12.2007 | 01.01.2009 | § 36 | totalrevidiert | 2008 S. 366 |
 | 16.03.2010 | 01.01.2011 | § 23 Abs. 3 | geändert | 2010/5-03 |
 | 01.03.2016 | 31.12.2017 | § 24 Abs. 1, lit. d) | aufgehoben | 2017/9-02 |
+| 10.12.2019 | 01.01.2022 | § 32 Abs. 3 | geändert | 2021/12-03 |
+| 15.12.2020 | 01.01.2022 | Erlasstitel | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 2 Abs. 1, lit. a) | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 2 Abs. 1, lit. a<sup>bis</sup>) | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 2 Abs. 1, lit. c<sup>bis</sup>) | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 2 Abs. 1, lit. d) | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 2 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 2 Abs. 1, lit. d<sup>ter</sup>) | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 2 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 2 Abs. 3 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 3 Abs. 1, lit. a), 2. | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 4 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 4 Abs. 2 | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 6 Abs. 1, lit. c) | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 6 Abs. 3 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 12 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | Titel 3. | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 17 | Titel geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 17a | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 19 | Titel geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 19 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 19 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 19 Abs. 4 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 19 Abs. 6 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 20 | Titel geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 20 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 20 Abs. 2 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 22a | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 23 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 23 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 23 Abs. 2, lit. a) | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 23 Abs. 2, lit. b) | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 23 Abs. 2<sup>bis</sup> | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 24 | Titel geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 24 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 24 Abs. 1, lit. a) | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 24 Abs. 1, lit. b) | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 24 Abs. 1<sup>bis</sup> | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 24 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 24 Abs. 3 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 25 Abs. 1<sup>bis</sup> | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 25 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 25 Abs. 4 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 27 Abs. 1<sup>bis</sup> | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 27 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 27 Abs. 3 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 27 Abs. 4 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 27 Abs. 5 | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 29 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 29a | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 29b | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 30 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 30 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 30 Abs. 3 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 30 Abs. 4 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 31 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 31 Abs. 2 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 32 | Titel geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 32 Abs. 1 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 32 Abs. 3 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 32 Abs. 4 | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 32a | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 34 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 35 Abs. 2 | geändert | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 35a | eingefügt | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 36 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 37 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 38 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 39 Abs. 1 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 39 Abs. 2 | aufgehoben | 2021/12-07 |
+| 15.12.2020 | 01.01.2022 | § 39 Abs. 3 | aufgehoben | 2021/12-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2006 | 01.01.2007 | Erstfassung | 2006 S. 119 |
+| Erlasstitel | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 2 Abs. 1, lit. a) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 2 Abs. 1, lit. a<sup>bis</sup>) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 2 Abs. 1, lit. c<sup>bis</sup>) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 2 Abs. 1, lit. d) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 2 Abs. 1, lit. d<sup>bis</sup>) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 2 Abs. 1, lit. d<sup>ter</sup>) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 2 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 2 Abs. 3 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 3 Abs. 1, lit. a), 2. | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 4 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 4 Abs. 2 | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 6 Abs. 1, lit. b) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 6 Abs. 1, lit. c) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 6 Abs. 3 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 12 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| Titel 3. | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 17 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
+| § 17a | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 19 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
+| § 19 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 19 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 19 Abs. 4 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 19 Abs. 6 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 20 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
+| § 20 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 20 Abs. 2 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 22a | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 23 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 23 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 23 Abs. 2, lit. a) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 23 Abs. 2, lit. b) | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 23 Abs. 2<sup>bis</sup> | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 23 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 24 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
+| § 24 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 24 Abs. 1, lit. a) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 24 Abs. 1, lit. b) | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 24 Abs. 1, lit. d) | 01.03.2016 | 31.12.2017 | aufgehoben | 2017/9-02 |
+| § 24 Abs. 1<sup>bis</sup> | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 24 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 24 Abs. 3 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 25 Abs. 1<sup>bis</sup> | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 25 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 25 Abs. 4 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 27 Abs. 1<sup>bis</sup> | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 27 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 27 Abs. 3 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 27 Abs. 4 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 27 Abs. 5 | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 29 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
 | § 29 Abs. 3 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 29a | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 29b | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 30 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
 | § 30 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 30 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 30 Abs. 3 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 30 Abs. 4 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 31 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 31 Abs. 2 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 32 | 15.12.2020 | 01.01.2022 | Titel geändert | 2021/12-07 |
+| § 32 Abs. 1 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 32 Abs. 3 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
+| § 32 Abs. 3 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 32 Abs. 4 | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 32a | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
+| § 34 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 35 Abs. 2 | 15.12.2020 | 01.01.2022 | geändert | 2021/12-07 |
+| § 35a | 15.12.2020 | 01.01.2022 | eingefügt | 2021/12-07 |
 | § 36 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 366 |
+| § 36 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 37 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 38 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 39 Abs. 1 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 39 Abs. 2 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
+| § 39 Abs. 3 | 15.12.2020 | 01.01.2022 | aufgehoben | 2021/12-07 |
 | § 40 | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 333 |
 
 [^1]: SAR 401.100
-[^2]: SAR 331.210
-[^3]: SR 311.1
-[^4]: SR 311.0
-[^5]: SAR 831.300
-[^6]: SAR 271.200
-[^7]: AGS Bd. 2 S. 200; Bd. 7 S. 254; Bd. 9 S. 569; 1995 S. 142; 2002 S. 385; 2005 S. 565
-[^8]: AGS Bd. 6 S. 177; Bd. 11 S. 547; 1995 S. 143; 2004 S. 158
-[^9]: AGS Bd. 11 S. 13; 1995 S. 146; 2002 S. 273
-[^10]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367; 2002 S. 274, 386; 2003 S. 165; 2005 S. 563 (SAR 210.100)
-[^11]: AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283; 1998 S. 175, 191; 1999 S. 119; 2000 S. 89, 111, 155, 242; 2002 S. 329, 390; 2003 S. 250; 2004 S. 155; 2005 S. 66, 193, 230, 254, 567 (SAR 401.100)
-[^12]: AGS 2002 S. 254, 392; 2003 S. 290; 2004 S. 189 (SAR 851.200)
-[^13]: RRB vom 8. November 2006 (AGS 2006 S. 135)
-[^14]: AGS 2006 S. 119 (SAR 428.030)
+[^2]: SR 311.1
+[^3]: SR 311.0
+[^4]: SAR 831.300
+[^5]: SR 831.10
+[^6]: RRB vom 8. November 2006 (AGS 2006 S. 135)
+[^7]: AGS 2006 S. 119 (SAR 428.030)
