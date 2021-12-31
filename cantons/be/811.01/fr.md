@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201997/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la santé publique * (LSP)
-du 02.12.1984 (état au 01.03.2021)
+du 02.12.1984 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -156,7 +156,7 @@ n'est déclarée compétente. *
 2
 
 Elle est compétente pour délier une personne du secret professionnel au
-sens de l'article 321, chiffre 2 du Code pénal suisse1).
+sens de l'article 321, chiffre 2 du Code pénal suisse 1).
 3
 
 Le service compétent de la Direction de la santé, des affaires sociales et de
@@ -358,8 +358,9 @@ Le Conseil-exécutif désigne les entreprises qui sont soumises à autorisation
 et réglemente les contrôles de qualité.
 Art. 16a * 2 Exceptions
 1
-Les entreprises titulaires d'une autorisation d'exploiter en vertu de la législa tion sur les hôpitaux ou les œuvres sociales ou d'autres dispositions spéciales
-cantonales ou fédérales sont dispensées d'une autorisation au sens de la présente loi.
+Les entreprises titulaires d’une autorisation d’exploiter en vertu de la législation sur les soins hospitaliers ou sur les programmes d’action sociale ou
+d’autres dispositions spéciales cantonales ou fédérales sont dispensées d’une
+autorisation au sens de la présente loi. *
 Art. 16b * 3 Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exploiter est accordée lorsque l'entreprise
@@ -584,7 +585,7 @@ et toutes les observations dont ils prennent note.
 2
 
 lls sont libérés de leur devoir de discrétion lorsque le patient ou la patiente ou
-le service compétent de la Direction de la santé, des affaires sociales et de l’intégration les autorisent à donner des renseignements ou lorsqu'une disposition
+le service compétent de la Direction de la santé, des affaires sociales et de l’in tégration les autorisent à donner des renseignements ou lorsqu'une disposition
 légale prévoit un droit ou une obligation d'informer. *
 Art. 28 *
 Droit et obligation d'informer
@@ -952,7 +953,7 @@ dans l'exercice d'une activité pour un tiers, les dispositions pénales sont ap
 2
 
 Le chef d'entreprise, l'employeur, le mandant ou le représenté qui, intentionnellement ou par négligence et en violation d'une obligation juridique, omet de
-prévenir une infraction commise par le subordonné, le mandataire ou le représentant ou d'en supprimer les effets, tombe sous le coup des dispositions pénales applicables à l'auteur ayant agi intentionnellement ou par négligence.
+prévenir une infraction commise par le subordonné, le mandataire ou le représentant ou d'en supprimer les effets, tombe sous le coup des dispositions pé nales applicables à l'auteur ayant agi intentionnellement ou par négligence.
 3
 
 Lorsque le chef d'entreprise, l'employeur, le mandant ou le représenté est une
@@ -1788,6 +1789,7 @@ Décision
 16.12.2020
 16.12.2020
 16.12.2020
+09.03.2021
 
 811.01
 Entrée en vigueur
@@ -1813,6 +1815,7 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
 
 Elément
 
@@ -1842,6 +1845,7 @@ Art. 35 al. 3
 Art. 38 al. 1
 Art. 49a al. 1
 Art. 50 al. 1
+Art. 16a al. 1
 
 modifié
 modifié
@@ -1865,6 +1869,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 21-001
 21-001
@@ -1888,6 +1893,7 @@ modifié
 21-001
 21-001
 21-001
+21-121
 
 811.01
 
@@ -2123,6 +2129,7 @@ Décision
 Art. 16 al. 1
 Art. 16 al. 1
 Art. 16a
+Art. 16a al. 1
 Art. 16b
 Art. 17
 Art. 17 al. 1
@@ -2163,11 +2170,11 @@ Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3a
 Art. 28 al. 4
-Art. 29
 
 19.01.2010
 16.12.2020
 06.02.2001
+09.03.2021
 06.02.2001
 19.01.2010
 16.12.2020
@@ -2208,12 +2215,12 @@ Art. 29
 23.01.2018
 23.01.2018
 11.06.2009
-19.01.2010
 
 Entrée en vigueur
 01.01.2011
 01.03.2021
 01.01.2002
+01.01.2022
 01.01.2002
 01.01.2011
 01.03.2021
@@ -2254,7 +2261,6 @@ Entrée en vigueur
 01.12.2018
 01.12.2018
 01.01.2011
-01.01.2011
 
 Modification
 
@@ -2263,6 +2269,7 @@ Référence ROB
 modifié
 modifié
 introduit
+modifié
 introduit
 modifié
 modifié
@@ -2303,11 +2310,11 @@ modifié
 modifié
 introduit
 modifié
-abrogé
 
 10-86
 21-001
 01-83
+21-121
 01-83
 10-86
 21-001
@@ -2348,7 +2355,6 @@ abrogé
 18-074
 18-074
 09-148, 10-44
-10-86
 
 811.01
 
@@ -2358,6 +2364,7 @@ Elément
 
 Décision
 
+Art. 29
 Art. 30
 Art. 30a
 Art. 30a al. 3
@@ -2401,8 +2408,8 @@ Art. 41d
 Art. 41e
 Titre 4
 Art. 43
-Art. 43a
 
+19.01.2010
 19.01.2010
 06.02.2001
 16.12.2020
@@ -2446,9 +2453,9 @@ Art. 43a
 01.02.2012
 06.02.2001
 27.11.2000
-27.11.2000
 
 Entrée en vigueur
+01.01.2011
 01.01.2011
 01.01.2002
 01.03.2021
@@ -2492,12 +2499,12 @@ Entrée en vigueur
 01.01.2013
 01.01.2002
 01.01.2002
-01.01.2002
 
 Modification
 
 Référence ROB
 
+abrogé
 abrogé
 introduit
 modifié
@@ -2541,8 +2548,8 @@ abrogé
 abrogé
 modifié
 abrogé
-abrogé
 
+10-86
 10-86
 01-83
 21-001
@@ -2586,7 +2593,6 @@ abrogé
 12-47
 01-83
 01-48
-01-48
 
 29
 
@@ -2596,6 +2602,7 @@ Elément
 
 Décision
 
+Art. 43a
 Art. 45a
 Art. 45a
 Art. 45b
@@ -2619,6 +2626,7 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+27.11.2000
 29.11.2000
 05.06.2005
 29.11.2000
@@ -2643,6 +2651,7 @@ Art. T2-1
 06.02.2001
 
 Entrée en vigueur
+01.01.2002
 01.08.2001
 01.01.2006
 01.08.2001
@@ -2670,6 +2679,7 @@ Modification
 
 Référence ROB
 
+abrogé
 modifié
 abrogé
 modifié
@@ -2693,6 +2703,7 @@ introduit
 introduit
 introduit
 
+01-48
 01-43
 05-106
 01-43
