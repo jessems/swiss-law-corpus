@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV)"
 short: "ZStGV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1999-490-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-490-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren im Zivilstandswesen
 
 (ZStGV)
 
-vom 27. Oktober 1999 (Stand am 1. Januar 2020)
+vom 27. Oktober 1999 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -175,7 +175,7 @@ Gebührenverfügungen sind in der ganzen Schweiz den Gerichtsurteilen im Sinne v
 
 ###### Art. 17 Änderung bisherigen Rechts
 
-…[^28]
+...[^28]
 
 ###### Art. 18 Inkrafttreten
 
@@ -202,7 +202,6 @@ Die Übertragung der Personenstandsdaten aus dem Familienregister in das Persone
 | 2. Ausfertigung von Dokumenten gestützt auf die in Papierform geführten Zivilstandsregister nach Artikel 47–47*b* ZStV |  |
 | 2.1 Urkunde, Bestätigung, Bescheinigung oder schriftliche Auskunft betreffend ein Zivilstandsereignis, einen Sachverhalt, den Personenstand oder das Bürgerrecht einer Person, ausgenommen Dokumente nach den Ziffern 2.2 und 2.3 | <br><br><br>30 |
 | [tab] |  |
-| [tab] |  |
 | 2.2 Familienschein: |  |
 | – Grundgebühr, die ebenfalls die Erfassung der Angaben der Bezugsperson und deren Eltern im Personenstandsregister umfasst | <br><br>40 |
 | – Zuschlag für jede weitere im Dokument aufgeführte Person | 10 |
@@ -213,12 +212,12 @@ Die Übertragung der Personenstandsdaten aus dem Familienregister in das Persone
 | 3. Andere Dienstleistungen im Zusammenhang mit der Bekanntgabe von Personenstandsdaten |  |
 | 3.1 Nachforschungen in Zivilstandsregistern und Belegen gestützt auf einen Suchauftrag zur Abklärung eines Sachverhaltes, pro halbe Stunde | <br><br>75 |
 | 3.2 Mitwirkung bei der Einsichtnahme Interessierter in die in Papierform geführten Zivilstandsregister (Art. 92*b* Abs. 4 ZStV), pro halbe Stunde | <br><br>75 |
-| 3.3 Erstellung einer Kopie oder einer Abschrift eines archivierten Registerbeleges: |  |
+| 3.3 Erstellung einer Kopie oder einer Abschrift eines archivierten Registerbeleges (Art. 47 Abs. 2 Bst. c und f ZStV): |  |
+| – Grundgebühr (inkl. allfälliger Beglaubigung nach Art. 18*a* Abs. 2 i.V.m. Art. 47 Abs. 2 Bst. c ZStV) | 30 |
 | – pro Seite | 2 |
-| – Beglaubigung (Art. 18*a* Abs. 2 i. V. m. Art. 47 Abs. 2 Bst. c ZStV) | 30 |
 | II. Entgegennahme von Erklärungen |  |
 | *In der Gebühr inbegriffen ist die Beratung und Information bezüglich Voraussetzungen und Rechtswirkungen sowie das allfällige Gesuch des Zivilstandsamtes an die zuständige Au**f**sichtsb**e**hörde um Bewilligung der Entgegennahme* |  |
-| 4. Namensführung |  |
+| 4. Namensführung und Geschlecht |  |
 | 4.1 Namenserklärung vor der Trauung (Art. 12 ZStV), wenn sie unabhängig vom Ehevorbereitungsverfahren abgegeben wird: |  |
 | – wenn die Erklärung gemeinsam abgegeben wird | 75 |
 | – wenn die Erklärung einzeln abgegeben wird, pro erklärende Person | <br>60 |
@@ -232,6 +231,8 @@ Die Übertragung der Personenstandsdaten aus dem Familienregister in das Persone
 | 4.6 Erklärung über den Namen des Kindes, sofern sie nicht mit der Geburtsmeldung erfolgt (Art. 37, 37*a* ZStV) | <br>75 |
 | 4.7 Namenserklärung nach Artikel 14*a* ZStV | 75 |
 | 4.8 Meldung einer Fehlgeburt und Ausstellung einer Bestätigung durch das Zivilstandsamt | 30 |
+| 4.9 Erklärung über die Änderung des im Personenstandsregister eingetragenen Geschlechts und eine damit verbundene Änderung von Vornamen (Art. 14*b* Abs. 1 ZStV) | 75 |
+| 4.10 Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters (Art. 14*b* Abs. 2 ZStV) | <br>30 |
 | 5. Kindesanerkennung |  |
 | 5.1 Erklärung über die Anerkennung eines Kindes (Art. 11 Abs. 5 ZStV) | <br>75 |
 | 5.2 Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters (Art. 11 Abs. 4 ZStV) | <br>30 |
@@ -273,9 +274,9 @@ Die Übertragung der Personenstandsdaten aus dem Familienregister in das Persone
 | 18. Vermittlung, Instruktion und Beauftragung einer Dolmetscherin oder eines Dolmetschers | <br>20 |
 | 19. Befragung einer Person oder eines Paares zur Klärung von Tatsachen, die darauf hindeuten, dass die betroffene Person offensichtlich keine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will (Art. 97*a* ZGB; Art. 6 Abs. 2 PartG), wenn das Gesuch des betroffenen Paares wegen Rechtsmissbrauchs abgewiesen wird, pro halbe Stunde | <br><br><br><br><br><br>75 |
 | 20. Übermittlung einer Kopie per Fax oder mit elektronischer Post, zusätzlich zur Gebühr und den Auslagen für die Ausfertigung und Zustellung des Dokumentes | <br><br>20 |
-| 21. Erstellung einer Kopie oder Abschrift eines Dokumentes auf Verlangen: | [tab] |
+| 21. Erstellung einer Kopie oder einer Abschrift eines Dokumentes auf Verlangen: |  |
+| – Grundgebühr (inkl. allfälliger Beglaubigung nach Art. 18*a* Abs. 2 ZStV) | 30 |
 | – pro Seite | 2 |
-| – Beglaubigung (Art. 18*a* Abs. 2 i. V. m. Art. 47 Abs. 2 Bst. c ZStV) | 30 |
 | 22. Erstellung einer Kopie eines Ausweises zu administrativen <br>Zwecken (z.B. Pass, Identitätskarte, Ausländerausweis) | kostenfrei |
 | 23. Vorsorgeauftrag (Art. 23*a* ZStV): |  |
 | – Eintragung der Tatsache, dass eine Person einen Vorsorgeauftrag errichtet hat, und Eintragung des Hinterlegungsortes | <br>75 |
@@ -286,7 +287,7 @@ Die Übertragung der Personenstandsdaten aus dem Familienregister in das Persone
 
 Anhang 2
 
-(Art. 4 Bst. b)
+(Art. 4 Abs. 1 Bst. b)
 
 # Dienstleistungen der kantonalen Aufsichtsbehörden im <br>Zivilstandswesen
 
@@ -311,7 +312,7 @@ Die Verfügung über die Anerkennung einer ausländischen Entscheidung oder Urku
 
 Anhang 3
 
-(Art. 4 Bst. c)
+(Art. 4 Abs. 1 Bst. c)
 
 # Dienstleistungen der schweizerischen Vertretungen im Ausland
 
@@ -327,7 +328,7 @@ Anhang 3
 | *Für die Bestellung wird keine Gebühr erh**o**ben* |  |
 | II. Entgegennahme von Erklärungen |  |
 | *In der Gebühr inbegriffen ist die Beratung und Information bezüglich Voraussetzungen und Rechtswirkungen (Art. 5 Abs. 1 Bst. a ZStV*[^32]*)* |  |
-| 3. Namenserklärungen |  |
+| 3. Erklärungen über die Namensführung und das Geschlecht |  |
 | 3.1 Namenserklärung vor der Trauung, sofern sie unabhängig vom Gesuch um Vorbereitung der Eheschliessung (Art. 63 Abs. 2 ZStV) oder von der Erklärung über die Voraussetzungen für die Eheschliessung (Art. 98 Abs. 3 ZGB; Art. 69 Abs. 2 ZStV) entgegengenommen wird: |  |
 | – wenn die Erklärung gemeinsam abgegeben wird | 75 |
 | – wenn die Erklärung einzeln abgegeben wird, pro erklärende Person | <br>60 |
@@ -339,8 +340,12 @@ Anhang 3
 | 3.5 Namenserklärung nach Auflösung der eingetragenen Partnerschaft (Art. 13*a* ZStV) | <br>75 |
 | 3.6 Erklärung über den Namen des Kindes, sofern sie nicht mit der Geburtsmeldung erfolgt (Art. 37, 37*a* ZStV) | <br>75 |
 | 3.7 Namenserklärung nach Artikel 14*a* ZStV | 75 |
-| 4. Erklärung über die Anerkennung eines Kindes (Art. 11 Abs. 6 ZStV) | <br>75 |
-| III. Vorbereitung der Eheschliessung und Vorverfahren zur Begründung der eingetragenen Partnerschaft |  |
+| 3.8 Erklärung über die Änderung des im Personenstandsregister eingetragenen Geschlechts und damit verbundene Änderung von Vornamen (Art. 14*b* Abs. 1 ZStV) | 75 |
+| 3.9 Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters (Art. 14*b* Abs. 2 ZStV) | 30 |
+| 4. Weitere Erklärungen |  |
+| 4.1 Erklärung über die Anerkennung eines Kindes <br>(Art. 11 Abs. 6 ZStV) | 75 |
+| 4.2 Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters (Art. 11 Abs. 4 ZStV) | <br>30 |
+| III. Vorbereitung der Eheschliessung und Vorverfahren zur <br> Begründung der eingetragenen Partnerschaft |  |
 | 5. In der Schweiz vorgesehene Eheschliessung oder Begründung <br>der eingetragenen Partnerschaft |  |
 | 5.1 Entgegennahme des von den Brautleuten einzeln oder gemeinsam eingereichten Gesuches um Vorbereitung der Eheschliessung (Art. 63 Abs. 2 ZStV) und Entgegennahme der Erklärungen über die Erfüllung der Voraussetzungen für die Eheschliessung <br>(Art. 98 Abs. 3 ZGB; Art. 69 Abs. 2 ZStV) sowie Entgegennahme der Namenserklärung vor der Trauung (Art. 12 ZStV) oder der Erklärung über die Unterstellung des Namens unter das Heimatrecht (Art. 14 Abs. 2 ZStV) | <br><br><br><br><br><br><br>150 |
 | 5.2 Entgegennahme des von den Partnerinnen oder Partnern einzeln oder gemeinsam eingereichten Gesuches um Vorbereitung zur Begründung der eingetragenen Partnerschaft (Art. 75*b* Abs. 2 ZStV) und Entgegennahme der Erklärungen über die Erfüllung der Voraussetzungen für die Begründung der eingetragenen Partnerschaft (Art. 5 Abs. 3 PartG; Art. 75*h* Abs. 2 ZStV) sowie Entgegennahme der Namenserklärung vor der Beurkundung der eingetragenen Partnerschaft (Art. 12*a* ZStV) oder der Erklärung über die Unterstellung des Namens unter das Heimatrecht (Art. 14 Abs. 2 ZStV) | <br><br><br><br><br><br><br><br><br>150 |
@@ -355,7 +360,7 @@ Anhang 3
 
 Anhang 4
 
-(Art. 4 Bst. d)
+(Art. 4 Abs. 1 Bst. d)
 
 # Dienstleistungen des Eidgenössischen Amtes<br>für das Zivilstandswesen
 
@@ -373,10 +378,11 @@ Anhang 4
 | 4. Behandlung von Auskunftsgesuchen |  |
 | 4.1 Auskunft über die Personalien des Samenspenders gemäss Artikel 27 des Fortpflanzungsmedizingesetzes vom 18. Dezember 1998[^33], pro halbe Stunde | <br><br>75 |
 | 4.2 Auskunft über die Personalien der leiblichen Eltern gemäss Artikel 268*c* ZGB, pro halbe Stunde | <br>75 |
-| 5. Erstellung einer Kopie oder Abschrift eines Dokumentes auf Verlangen:– pro Seite2– Beglaubigung (Art. 18*a* Abs. 2 i. V. m. Art. 47 Abs. 2 Bst. c ZStV)30 6. Eintreibung nicht bezahlter Gebühren Schriftliche Mahnung der gebührenpflichtigen Person nach Ablauf der Zahlungsfrist (spätestens nach drei Mahnungen) | <br><br>20 |
-| 5. Erstellung einer Kopie oder Abschrift eines Dokumentes auf Verlangen: |  |
+| [tab] |  |
+| 5. Erstellung einer Kopie oder einer Abschrift eines Dokumentes auf Verlangen: |  |
+| – Grundgebühr (inkl. allfälliger Beglaubigung nach Art. 18*a* Abs. 2 ZStV) | 30 |
 | – pro Seite | 2 |
-| – Beglaubigung (Art. 18*a* Abs. 2 i. V. m. Art. 47 Abs. 2 Bst. c ZStV) | 30 |
+| 6. Eintreibung nicht bezahlter Gebühren Schriftliche Mahnung der gebührenpflichtigen Person nach Ablauf der Zahlungsfrist (spätestens nach drei Mahnungen) | <br><br>20 |
 
 [^1]: SR 210
 [^2]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
