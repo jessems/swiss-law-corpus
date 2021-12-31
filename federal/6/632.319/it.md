@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20211101/it/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20211101-it-xml-6.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle aliquote di dazio per le merci<br>nel traffico con partner di
 
 (Ordinanza sul libero scambio 2)<sup>[^1]</sup>
 
-del 27 giugno 1995 (Stato 1° novembre 2021)
+del 27 giugno 1995 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -40,25 +40,25 @@ Il trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell
 
 <sup>1</sup> Le merci il cui quantitativo importato con trattamento preferenziale è limitato (contingenti doganali) sono specificate con le quantità corrispondenti nell’allegato 2 e, per il Regno Unito, nell’allegato 6.[^15]
 
-<sup>2</sup> La dichiarazione doganale di merci che fanno parte di contingenti doganali deve essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell’agricoltura, l’Amministrazione federale delle dogane può concedere deroghe alla dichiarazione doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
+<sup>2</sup> La dichiarazione doganale di merci che fanno parte di contingenti doganali deve essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell’agricoltura, l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^16] può concedere deroghe alla dichiarazione doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
 
-<sup>3</sup> Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di dazio preferenziali riportate negli allegati 2 e 6 sono attribuite nell’ordine di accettazione delle dichiarazioni doganali d’importazione fino ad esaurimento del rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del 26 ottobre 2011[^16] sulle importazioni agricole (OIAgr) e dalle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.[^17]
+<sup>3</sup> Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di dazio preferenziali riportate negli allegati 2 e 6 sono attribuite nell’ordine di accettazione delle dichiarazioni doganali d’importazione fino ad esaurimento del rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del 26 ottobre 2011[^17] sulle importazioni agricole (OIAgr) e dalle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.[^18]
 
 <sup>4</sup> Se sono applicabili disposizioni speciali ai sensi del capoverso 3, le quote di contingenti doganali sono attribuite solo se una quota di contingente doganale è stata previamente attribuita in virtù dell’OIAgr e delle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.
 
-<sup>5</sup> All’esaurimento di un contingente doganale ai sensi dell’OIAgr, l’Ufficio federale dell’agricoltura autorizza, sempre che obblighi convenzionali lo prevedano, l’importazione di una merce all’aliquota preferenziale di cui agli allegati 2 e 6 fino ad esaurimento del contingente corrispondente.[^18]
+<sup>5</sup> All’esaurimento di un contingente doganale ai sensi dell’OIAgr, l’Ufficio federale dell’agricoltura autorizza, sempre che obblighi convenzionali lo prevedano, l’importazione di una merce all’aliquota preferenziale di cui agli allegati 2 e 6 fino ad esaurimento del contingente corrispondente.[^19]
 
-<sup>6</sup> L’Amministrazione federale delle dogane pubblica periodicamente, per via elettronica, il saldo dei contingenti doganali.
+<sup>6</sup> L’UDSC pubblica periodicamente, per via elettronica, il saldo dei contingenti doganali.
 
-###### Art. 2 e 3[^19]
+###### Art. 2 e 3[^20]
 
-###### Art. 4[^20] Disposizioni in materia d’origine
+###### Art. 4[^21] Disposizioni in materia d’origine
 
 Le aliquote di dazio fissate negli allegati alla presente ordinanza sono applicabili solo alle merci che adempiono le condizioni d’origine stabilite negli accordi e le convenzioni menzionati nell’allegato 1.
 
-###### Art. 4a[^21] Preferenza doganale in base all’utilizzo della merce
+###### Art. 4a[^22] Preferenza doganale in base all’utilizzo della merce
 
-Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 2006[^22] sulle dogane.
+Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 2006[^23] sulle dogane.
 
 ###### Art. 5 Modificazioni di questa ordinanza
 
@@ -68,15 +68,15 @@ Il Dipartimento federale dell’economia, della formazione e della ricerca è ab
 
 Sono abrogate le seguenti ordinanze:
 
-- a. ordinanza del 25 marzo 1992[^23] sulle aliquote di dazio per le merci nel traffico con la Turchia;
-- b. ordinanza del 24 giugno 1992[^24] sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
-- c. ordinanza del 14 dicembre 1992[^25] sulle aliquote di dazio per le merci nel traffico con Israele;
-- d. ordinanza del 31 marzo 1993[^26] sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
-- e. ordinanza del 26 aprile 1993[^27] sulle aliquote di dazio per le merci nel traffico con la Romania;
-- f. ordinanza del 14 giugno 1993[^28] sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
-- g. ordinanza del 30 settembre 1993[^29] sulle aliquote di dazio per le merci nel traffico con l’Ungheria;
-- h. ordinanza del 12 novembre 1993[^30] sulle aliquote di dazio per le merci nel traffico con la Polonia;
-- i. ordinanza del 14 marzo 1994[^31] sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
+- a. ordinanza del 25 marzo 1992[^24] sulle aliquote di dazio per le merci nel traffico con la Turchia;
+- b. ordinanza del 24 giugno 1992[^25] sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
+- c. ordinanza del 14 dicembre 1992[^26] sulle aliquote di dazio per le merci nel traffico con Israele;
+- d. ordinanza del 31 marzo 1993[^27] sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
+- e. ordinanza del 26 aprile 1993[^28] sulle aliquote di dazio per le merci nel traffico con la Romania;
+- f. ordinanza del 14 giugno 1993[^29] sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
+- g. ordinanza del 30 settembre 1993[^30] sulle aliquote di dazio per le merci nel traffico con l’Ungheria;
+- h. ordinanza del 12 novembre 1993[^31] sulle aliquote di dazio per le merci nel traffico con la Polonia;
+- i. ordinanza del 14 marzo 1994[^32] sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
 
 ###### Art. 7 Entrata in vigore
 
@@ -88,46 +88,47 @@ Allegato 1
 
 # Elenco degli accordi e delle convenzioni in forma di scambi di lettere
 
-- 1. Accordo di libero scambio del 25 giugno 2018[^32] tra gli Stati dell’AELS e la Turchia (art. 2.3–2.6) e Accordo agricolo del 25 giugno 2018[^33] tra la Svizzera e la Turchia.
-- 2. Accordo di libero scambio del 17 settembre 1992[^34] tra gli Stati dell’AELS e Israele (art. 3–6) e Accordo agricolo del 22 novembre 2018[^35] tra la Svizzera e Israele.
-- 3. Accordo del 12 gennaio 1994[^36] tra il Governo Svizzero da una parte, il Governo della Danimarca ed il Governo autonomo delle Isole Färöer dall’altra, sul libero scambio tra la Svizzera e le Isole Färöer (art. 3–4).
-- 4. Accordo del 19 giugno 1997[^37] tra gli Stati dell’AELS e il Regno del Marocco (art. 3–7), e Accordo in forma di scambio di lettere del 19 giugno 1997[^38] tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli.
-- 5. Accordo interinale del 30 novembre 1998[^39] tra gli Stati dell’AELS e l’OLP per conto dell’Autorità palestinese (art. 3–7), e Accordo in forma di scambio di lettere del 30 novembre 1998[^40] tra la Confederazione Svizzera e l’Autorità palestinese relativo al commercio dei prodotti agricoli.
-- 6. Accordo del 19 giugno 2000[^41] tra gli Stati dell’AELS e la Repubblica di Macedonia (art. 3–7), e Accordo in forma di scambio di lettere del 19 giugno 2000[^42] tra la Confederazione Svizzera e la Repubblica di Macedonia relativo al commercio dei prodotti agricoli.
-- 7. Accordo di libero scambio del 27 novembre 2000[^43] tra gli Stati dell’AELS e gli Stati Uniti del Messico (art. 3–7), e Accordo agricolo del 27 novembre 2000[^44] tra la Confederazione Svizzera e gli Stati Uniti del Messico.
+- 1. Accordo di libero scambio del 25 giugno 2018[^33] tra gli Stati dell’AELS e la Turchia (art. 2.3–2.6) e Accordo agricolo del 25 giugno 2018[^34] tra la Svizzera e la Turchia.
+- 2. Accordo di libero scambio del 17 settembre 1992[^35] tra gli Stati dell’AELS e Israele (art. 3–6) e Accordo agricolo del 22 novembre 2018[^36] tra la Svizzera e Israele.
+- 3. Accordo del 12 gennaio 1994[^37] tra il Governo Svizzero da una parte, il Governo della Danimarca ed il Governo autonomo delle Isole Färöer dall’altra, sul libero scambio tra la Svizzera e le Isole Färöer (art. 3–4).
+- 4. Accordo del 19 giugno 1997[^38] tra gli Stati dell’AELS e il Regno del Marocco (art. 3–7), e Accordo in forma di scambio di lettere del 19 giugno 1997[^39] tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli.
+- 5. Accordo interinale del 30 novembre 1998[^40] tra gli Stati dell’AELS e l’OLP per conto dell’Autorità palestinese (art. 3–7), e Accordo in forma di scambio di lettere del 30 novembre 1998[^41] tra la Confederazione Svizzera e l’Autorità palestinese relativo al commercio dei prodotti agricoli.
+- 6. Accordo del 19 giugno 2000[^42] tra gli Stati dell’AELS e la Repubblica di Macedonia (art. 3–7), e Accordo in forma di scambio di lettere del 19 giugno 2000[^43] tra la Confederazione Svizzera e la Repubblica di Macedonia relativo al commercio dei prodotti agricoli.
+- 7. Accordo di libero scambio del 27 novembre 2000[^44] tra gli Stati dell’AELS e gli Stati Uniti del Messico (art. 3–7), e Accordo agricolo del 27 novembre 2000[^45] tra la Confederazione Svizzera e gli Stati Uniti del Messico.
 - 8. ...
-- 9. Accordo di libero scambio del 21 giugno 2001[^45] tra gli Stati dell’AELS e il Regno ascemita di Giordania (art. 4–8), e Accordo in forma di scambio di lettere del 21 giugno 2001[^46] tra la Confederazione Svizzera e il Regno ascemita di Giordania relativo al commercio di prodotti agricoli.
-- 10. Accordo di libero scambio del 26 giugno 2002[^47] tra gli Stati dell’AELS e la Repubblica di Singapore (art. 3–11), e Accordo agricolo del 26 giugno 2002[^48] fra la Confederazione Svizzera e la Repubblica di Singapore.
-- 11. Accordo di libero scambio del 26 giugno 2003[^49] tra gli Stati dell’AELS e la Repubblica del Cile (art. 4–15), e Accordo aggiuntivo del 26 giugno 2003[^50] tra la Confederazione Svizzera e la Repubblica del Cile relativo al commercio di prodotti agricoli.
-- 12. Accordo di libero scambio del 17 dicembre 2004[^51] tra gli Stati dell’AELS e la Repubblica Tunisina (art. 2–10), e Accordo in forma di scambio di lettere del 17 dicembre 2004[^52] tra la Confederazione Svizzera e la Repubblica Tunisina relativo al commercio di prodotti agricoli.
-- 13. Accordo di libero scambio del 24 giugno 2004[^53] tra gli Stati dell’AELS e la Repubblica del Libano (art. 2–10), e Accordo agricolo del 24 giugno 2004[^54] tra la Svizzera e il Libano.
-- 14. Accordo di libero scambio del 15 dicembre 2005[^55] tra gli Stati dell’AELS e la Repubblica di Corea (art. 1.3 e 1.5–2.6), e Accordo agricolo del 15 dicembre 2005[^56] tra la Confederazione Svizzera e la Repubblica di <br> Corea.
-- 15. Accordo di libero scambio del 7 agosto 2006[^57] tra gli Stati dell’AELS e gli Stati della SACU (art. 2–10), e Accordo agricolo del 7 agosto 2006[^58] tra la Svizzera e gli Stati della SACU.
-- 16. Accordo di libero scambio del 27 gennaio 2007[^59] tra gli Stati dell’AELS e la Repubblica araba d’Egitto (art. 2–10), e Accordo del 27 gennaio 2007[^60] tra la Confederazione Svizzera e la Repubblica araba d’Egitto relativo al commercio di prodotti agricoli.
-- 17. Accordo di libero scambio del 26 gennaio 2008[^61] tra gli Stati dell’AELS e il Canada (art. 2–11), e Accordo agricolo del 26 gennaio 2008[^62] tra la Confederazione Svizzera e il Canada.
-- 18. Accordo di libero scambio e di partenariato economico del 19 febbraio 2009[^63] tra la Confederazione Svizzera e il Giappone (art. 2–23).
-- 19. Accordo di libero scambio del 22 giugno 2009[^64] tra gli Stati dell’AELS e gli Stati membri del Consiglio di cooperazione degli Stati Arabi del Golfo (art. 1.2–2.3), e Accordo agricolo del 22 giugno 2009[^65] tra la Svizzera e gli Stati membri del CCG.
-- 20. Accordo di libero scambio del 25 novembre 2008[^66] tra la Repubblica di Colombia (art. 1.3–2.10) e gli Stati dell’AELS, e Accordo agricolo del 25 novembre 2008[^67] tra la Confederazione Svizzera e la Repubblica di Colombia.
-- 21. Accordo di libero scambio del 17 dicembre 2009[^68] tra gli Stati dell’AELS e la Repubblica di Albania (art. 2–9), e Accordo agricolo del 17 dicembre 2009[^69] tra la Confederazione Svizzera e la Repubblica di Albania.
-- 22. Accordo di libero scambio del 17 dicembre 2009[^70] tra gli Stati dell’AELS e la Repubblica di Serbia (art. 2–10), e Accordo agricolo del 17 dicembre 2009[^71] tra la Confederazione Svizzera e la Repubblica di Serbia.
-- 23. Accordo di libero scambio del 14 luglio 2010[^72] tra gli Stati dell’AELS e la Repubblica del Perù (art. 2.1–2.12), e Accordo agricolo del 14 luglio 2010[^73] tra la Confederazione Svizzera e la Repubblica del Perù.
-- 24. Accordo di libero scambio del 24 giugno 2010[^74] tra gli Stati dell’AELS e la Repubblica dell’Ucraina (art. 2.1–2.7 e 2.10–2.11), e Accordo agricolo del 24 giugno 2010[^75] tra la Confederazione Svizzera e la Repubblica dell’Ucraina.
-- 25. Accordo di libero scambio del 14 novembre 2011[^76] tra gli Stati dell’AELS e il Montenegro (art. 2–10), e Accordo agricolo del 14 novembre 2011[^77] tra la Confederazione Svizzera e il Montenegro.
-- 26. Accordo di libero scambio del 21 giugno 2011[^78] tra gli Stati dell’AELS e Hongkong, Cina (art. 1.2–2.4), e Accordo agricolo del 21 giugno 2011[^79] tra la Confederazione Svizzera e Hongkong, Cina.
-- 27. Accordo di libero scambio del 24 giugno 2013<sup>[^80]</sup> tra gli Stati dell’AELS e la Bosnia e Erzegovina (art. 7–12) e Accordo agricolo del 24 giugno 2013<sup>[^81]</sup> tra la Svizzera e la Bosnia e Erzegovina.
-- 28. Accordo di libero scambio del 6 luglio 2013<sup>[^82]</sup> tra la Confederazione Svizzera e la Repubblica popolare Cinese (art. 2.1–2.5).
-- 29. Accordo di libero scambio del 24 giugno 2013[^83] tra gli Stati dell’AELS e gli Stati dell’America centrale (concluso con il Costa Rica e il Panama) (art. 1.3–3.2) e Protocollo di adesione del 22 giugno 2015[^84] della Repubblica del Guatemala all’Accordo di libero scambio tra gli Stati dell’AELS e gli Stati dell’America centrale.
-- 30. Accordo di libero scambio del 27 giugno 2016[^85] tra gli Stati dell’AELS e la Georgia (art. 1.2–3.2).
-- 31. Accordo di libero scambio del 28 aprile 2016[^86] tra gli Stati dell’AELS e le Filippine (art. 1.3–3.2).
-- 32. Accordo di partenariato economico globale del 25 giugno 2018[^87] tra gli Stati dell’AELS e l’Ecuador (art. 1.2–2.22).
-- 33. Accordo commerciale dell’11 febbraio 2019[^88] tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell’Irlanda del Nord (con allegati).
-- 34. Accordo di partenariato economico globale del 16 dicembre 2018[^89] tra gli Stati dell’AELS e l’Indonesia (art. 1.3–2.23).
+- 9. Accordo di libero scambio del 21 giugno 2001[^46] tra gli Stati dell’AELS e il Regno ascemita di Giordania (art. 4–8), e Accordo in forma di scambio di lettere del 21 giugno 2001[^47] tra la Confederazione Svizzera e il Regno ascemita di Giordania relativo al commercio di prodotti agricoli.
+- 10. Accordo di libero scambio del 26 giugno 2002[^48] tra gli Stati dell’AELS e la Repubblica di Singapore (art. 3–11), e Accordo agricolo del 26 giugno 2002[^49] fra la Confederazione Svizzera e la Repubblica di Singapore.
+- 11. Accordo di libero scambio del 26 giugno 2003[^50] tra gli Stati dell’AELS e la Repubblica del Cile (art. 4–15), e Accordo aggiuntivo del 26 giugno 2003[^51] tra la Confederazione Svizzera e la Repubblica del Cile relativo al commercio di prodotti agricoli.
+- 12. Accordo di libero scambio del 17 dicembre 2004[^52] tra gli Stati dell’AELS e la Repubblica Tunisina (art. 2–10), e Accordo in forma di scambio di lettere del 17 dicembre 2004[^53] tra la Confederazione Svizzera e la Repubblica Tunisina relativo al commercio di prodotti agricoli.
+- 13. Accordo di libero scambio del 24 giugno 2004[^54] tra gli Stati dell’AELS e la Repubblica del Libano (art. 2–10), e Accordo agricolo del 24 giugno 2004[^55] tra la Svizzera e il Libano.
+- 14. Accordo di libero scambio del 15 dicembre 2005[^56] tra gli Stati dell’AELS e la Repubblica di Corea (art. 1.3 e 1.5–2.6), e Accordo agricolo del 15 dicembre 2005[^57] tra la Confederazione Svizzera e la Repubblica di <br> Corea.
+- 15. Accordo di libero scambio del 7 agosto 2006[^58] tra gli Stati dell’AELS e gli Stati della SACU (art. 2–10), e Accordo agricolo del 7 agosto 2006[^59] tra la Svizzera e gli Stati della SACU.
+- 16. Accordo di libero scambio del 27 gennaio 2007[^60] tra gli Stati dell’AELS e la Repubblica araba d’Egitto (art. 2–10), e Accordo del 27 gennaio 2007[^61] tra la Confederazione Svizzera e la Repubblica araba d’Egitto relativo al commercio di prodotti agricoli.
+- 17. Accordo di libero scambio del 26 gennaio 2008[^62] tra gli Stati dell’AELS e il Canada (art. 2–11), e Accordo agricolo del 26 gennaio 2008[^63] tra la Confederazione Svizzera e il Canada.
+- 18. Accordo di libero scambio e di partenariato economico del 19 febbraio 2009[^64] tra la Confederazione Svizzera e il Giappone (art. 2–23).
+- 19. Accordo di libero scambio del 22 giugno 2009[^65] tra gli Stati dell’AELS e gli Stati membri del Consiglio di cooperazione degli Stati Arabi del Golfo (art. 1.2–2.3), e Accordo agricolo del 22 giugno 2009[^66] tra la Svizzera e gli Stati membri del CCG.
+- 20. Accordo di libero scambio del 25 novembre 2008[^67] tra la Repubblica di Colombia (art. 1.3–2.10) e gli Stati dell’AELS, e Accordo agricolo del 25 novembre 2008[^68] tra la Confederazione Svizzera e la Repubblica di Colombia.
+- 21. Accordo di libero scambio del 17 dicembre 2009[^69] tra gli Stati dell’AELS e la Repubblica di Albania (art. 2–9), e Accordo agricolo del 17 dicembre 2009[^70] tra la Confederazione Svizzera e la Repubblica di Albania.
+- 22. Accordo di libero scambio del 17 dicembre 2009[^71] tra gli Stati dell’AELS e la Repubblica di Serbia (art. 2–10), e Accordo agricolo del 17 dicembre 2009[^72] tra la Confederazione Svizzera e la Repubblica di Serbia.
+- 23. Accordo di libero scambio del 14 luglio 2010[^73] tra gli Stati dell’AELS e la Repubblica del Perù (art. 2.1–2.12), e Accordo agricolo del 14 luglio 2010[^74] tra la Confederazione Svizzera e la Repubblica del Perù.
+- 24. Accordo di libero scambio del 24 giugno 2010[^75] tra gli Stati dell’AELS e la Repubblica dell’Ucraina (art. 2.1–2.7 e 2.10–2.11), e Accordo agricolo del 24 giugno 2010[^76] tra la Confederazione Svizzera e la Repubblica dell’Ucraina.
+- 25. Accordo di libero scambio del 14 novembre 2011[^77] tra gli Stati dell’AELS e il Montenegro (art. 2–10), e Accordo agricolo del 14 novembre 2011[^78] tra la Confederazione Svizzera e il Montenegro.
+- 26. Accordo di libero scambio del 21 giugno 2011[^79] tra gli Stati dell’AELS e Hongkong, Cina (art. 1.2–2.4), e Accordo agricolo del 21 giugno 2011[^80] tra la Confederazione Svizzera e Hongkong, Cina.
+- 27. Accordo di libero scambio del 24 giugno 2013<sup>[^81]</sup> tra gli Stati dell’AELS e la Bosnia e Erzegovina (art. 7–12) e Accordo agricolo del 24 giugno 2013<sup>[^82]</sup> tra la Svizzera e la Bosnia e Erzegovina.
+- 28. Accordo di libero scambio del 6 luglio 2013<sup>[^83]</sup> tra la Confederazione Svizzera e la Repubblica popolare Cinese (art. 2.1–2.5).
+- 29. Accordo di libero scambio del 24 giugno 2013[^84] tra gli Stati dell’AELS e gli Stati dell’America centrale (concluso con il Costa Rica e il Panama) (art. 1.3–3.2) e Protocollo di adesione del 22 giugno 2015[^85] della Repubblica del Guatemala all’Accordo di libero scambio tra gli Stati dell’AELS e gli Stati dell’America centrale.
+- 30. Accordo di libero scambio del 27 giugno 2016[^86] tra gli Stati dell’AELS e la Georgia (art. 1.2–3.2).
+- 31. Accordo di libero scambio del 28 aprile 2016[^87] tra gli Stati dell’AELS e le Filippine (art. 1.3–3.2).
+- 32. Accordo di partenariato economico globale del 25 giugno 2018[^88] tra gli Stati dell’AELS e l’Ecuador (art. 1.2–2.22).
+- 33. Accordo commerciale dell’11 febbraio 2019[^89] tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell’Irlanda del Nord (con allegati).
+- 34. Accordo di partenariato economico globale del 16 dicembre 2018[^90] tra gli Stati dell’AELS e l’Indonesia (art. 1.3–2.23).
+- [tab]
 
 Allegato 2
 
 (art. 1 cpv. 1 lett. a, 1*a* cpv. 1, 3 e 5)
 
-# Aliquote di dazio all’importazione: merci, aliquote e Paesi beneficiari
+# Aliquote di dazio all’importazione: merci, aliquote e Paesi beneficianti
 
 | Voce di tariffa | Aliquota preferenziale | Paesi beneficianti (Codice ISO 2 o sigla) | Contingenti doganali; disposizioni particolari |  |  |
 |---|---|---|---|---|---|
@@ -416,7 +417,7 @@ Allegato 2
 |  | 9951 |  | 3.— | CN |  |
 |  | 9981 |  | 3.— | CN |  |
 |  | 9990 | esente |  | SACU | di selvaggina: contingente doganale annuo di 20 t (voci di tariffa 0210.2010 e ex 9990) |
-| 0301. | 1100/ 0308.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 0301. | 1100/ 0309. 9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 0401. | 1010 | 16.20 |  | CN |  |
 |  |  | esente |  | ID |  |
 |  | 2010 | 16.20 |  | CN |  |
@@ -427,14 +428,14 @@ Allegato 2
 |  |  | esente |  | ID |  |
 |  | 2911 | 45.— |  | CN, ID |  |
 |  | 9110 |  | 5.— | CO, ID, PE |  |
-| 0403. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+| 0403. | 2011 | 16.20 |  | CN |  |
+|  |  | esente |  | ID |  |
+|  | 2091 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 10.— | CN, TR |  |
 |  |  |  | 12.— | ID |  |
-|  | 1020 | 100.— |  | JO, MA, TN |  |
+|  | 2099 | 100.— |  | JO, MA, TN |  |
 |  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
-|  | 1091 | 16.20 |  | CN |  |
-|  |  | esente |  | ID |  |
 |  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
 |  | 9041 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
@@ -528,7 +529,7 @@ Allegato 2
 |  |  | 26.— |  | CA |  |
 |  |  | esente |  | GE, GT |  |
 |  |  | 8.— |  | AL, BA, ME, RS, SACU | miele d’acacia |
-| 0410. | 0000 | esente |  | BA, CAS, CL, CN, CO, EC, GCC, GE, ID, JP, KR, ME, MX, PE, SACU, SG |  |
+| 0410. | 1000/9000 | esente |  | BA, CAS, CL, CN, CO, EC, GCC, GE, ID, JP, KR, ME, MX, PE, SACU, SG |  |
 | 0501. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0502. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0504. | 0010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
@@ -744,6 +745,7 @@ Allegato 2
 | 0704. | 1010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 1011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 1020/1021 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  | 1030/1031 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
 |  | 1090/1091 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, UA |  |
 |  | 2010/2011 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  |  | esente |  | CN, EC, EG, GE, ID |  |
@@ -751,8 +753,6 @@ Allegato 2
 |  | 9020/9021 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
 |  | 9030/9031 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
 |  | 9040/9041 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
-|  | 9050 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
-|  | 9051 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
 |  | 9060 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
 |  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 9061 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
@@ -885,8 +885,9 @@ Allegato 2
 |  | 4090/4091 | 5.— |  | AL, CAS, CL, CO, JO, JP, KR, LB, MA, PE, RS, SACU, UA |  |
 |  |  | esente |  | BA, CN, EC, EG, GE, ID, IL, ME, PH |  |
 |  | 5100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
-|  | 5900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, UA |  |
-|  |  | esente |  | SACU | diversi dai tartufi |
+|  | 5200/5500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, SACU, UA |  |
+|  | 5600 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, UA |  |
+|  | 5900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 6011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 6012 | 5.— |  | AL, BA, CAS, CO, JO, JP, MA, ME, MK, MX, RS |  |
 |  |  |  | 8.60 | EC, GE, PH, UA |  |
@@ -904,7 +905,10 @@ Allegato 2
 |  | 9200 |  | 5.— | MA, TN, TR |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
-|  | 9300 | 3.50 |  | AL, BA, CL, CO, CR, JP, KR, LB, ME, PA, PE, RS, SACU, UA |  |
+|  | 9310/9320 | 5.— |  | AL, BA, CL, CO, CR, JP, KR, LB, MA, ME, PA, PE, RS, SACU, UA |  |
+|  |  | esente |  | JO | di tipo Baladi |
+|  |  | esente |  | CN, EC, EG, GE, GT, ID, IL, PH, TR |  |
+|  | 9390 | 3.50 |  | AL, BA, CL, CO, CR, JP, KR, LB, ME, PA, PE, RS, SACU, UA |  |
 |  |  | esente |  | CN, EC, EG, GE, GT, ID, IL |  |
 |  | 9911 | esente |  | CN, ID |  |
 |  | 9918 | esente |  | CN, CO, EC, ID, IL, PE |  |
@@ -913,9 +917,6 @@ Allegato 2
 |  | 9931 | esente |  | CN, ID |  |
 |  | 9940/9941 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
 |  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
-|  | 9950/9951 | 5.— |  | AL, BA, CL, CO, CR, JP, KR, LB, MA, ME, PA, PE, RS, SACU, UA |  |
-|  |  | esente |  | JO | di tipo «Baladi» |
-|  |  | esente |  | CN, EC, EG, GE, GT, ID, IL, PH, TR |  |
 |  | 9960/9961 | esente |  | CN, ID |  |
 |  | 9970/9971 | esente |  | CN, ID |  |
 |  | 9980 |  | 5.— | MA |  |
@@ -967,7 +968,7 @@ Allegato 2
 |  | 3100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 3200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 3300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 3900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 3400/3900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9021 | 10.— |  | AL, BA, CL, CN, CO, EC, EG, GE, IL, KR, MK, PE, PH, RS, SACU |  |
 |  |  |  | 10.— | MA, TN |  |
 |  |  | esente |  | ID |  |
@@ -1096,8 +1097,8 @@ Allegato 2
 |  | 4100/4200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 5100/5200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | MA | per l’alimentazione umana |
-|  | 6100/9030 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  | 6100/8000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 9100/9900 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 | 0803. | 1000 | esente |  | CN, CO, CR, EC, GCC, GE, GT, ID, MX, PE, PH |  |
 |  | 9000 | esente |  | CAS, CN, CO, EC, GCC, GE, ID, MX, PE, PH |  |
 | 0804. | 1000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
@@ -1640,6 +1641,7 @@ Allegato 2
 | 1211. | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 3000/4000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 5000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, ID, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 6000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | MA | diversi dalle radici di liquirizia |
 | 1212. | 2100 | esente |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
@@ -1720,26 +1722,78 @@ Allegato 2
 |  | 9018/9019 | esente |  | AL, BA, CO, CR, GE, HK, ID, KR, ME, PE, RS, TR | per usi tecnici |
 |  | 9098 | esente |  | AL, BA, CO, CR, GE, HK, ID, KR, ME, PE, RS, TR | per usi tecnici |
 |  | 9099 | esente |  | AL, BA, CO, CR, EC, GE, HK, ID, KR, ME, PE, RS, TR | per usi tecnici |
-| 1509. | 1010 |  | 5.50 | JO, JP, MA, PS |  |
+| 1509. | 2010 |  | 5.50 | JO, JP, MA, PS |  |
 |  |  | esente |  | ID |  |
-|  | 1091 | esente |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
+|  | 2091 | esente |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
 |  |  | esente |  | JO | per l’alimentazione umana: contingente doganale annuo di 200 t |
 |  |  | esente |  | AL | per l’alimentazione umana: contingente doganale annuo di 500 t |
 |  |  | esente |  | TN | per l’alimentazione umana: contingente doganale annuo di 1000 t |
 |  |  | esente |  | LB | non per usi tecnici: contingente doganale annuo di 500 t |
 |  |  | esente |  | EG | contingente doganale annuo di 500 t |
 |  |  | esente |  | ME | per l’alimentazione umana: contingente doganale annuo di 100 t |
-|  |  | esente |  | TR | contingente doganale annuo di 2000 t<br>(voci di tariffa 1509.1091 e 1099) |
+|  |  | esente |  | TR | contingente doganale annuo di 2000 t (voci di tariffa 1509.2091, 2099, 3091, 3099, 4091 e 4099) |
 |  |  |  | 5.50 | IL, JO, MA | non per usi tecnici |
 |  |  |  | 5.50 | PS |  |
 |  |  | 60.60 |  | CL |  |
 |  |  |  | 40.60 | GE, ID, JP, KR, PH, SACU |  |
 |  |  | 61.— |  | CO, PE |  |
 |  |  |  | 18.60 | CN |  |
-|  | 1099 | esente |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
+|  | 2099 | esente |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
 |  |  | esente |  | EG | non per usi tecnici: contingente doganale annuo di 500 t |
 |  |  | esente |  | AL | per l’alimentazione umana: contingente doganale annuo di 500 t |
-|  |  | esente |  | TR | contingente doganale annuo di 2000 t<br>(voci di tariffa 1509.1091 e 1099) |
+|  |  | esente |  | TR | contingente doganale annuo di 2000 t (voci di tariffa 1509.2091, 2099, 3091, 3099, 4091 e 4099) |
+|  |  |  | 5.50 | IL, JO, LB, MA, TN | non per usi tecnici |
+|  |  |  | 5.50 | PS |  |
+|  |  | 86.70 |  | CL |  |
+|  |  |  | 57.30 | GE, ID, JP, KR, PH, SACU |  |
+|  |  | 87.— |  | CO, PE |  |
+|  |  |  | 28.30 | CN |  |
+|  | 3010 |  | 5.50 | JO, JP, MA, PS |  |
+|  |  | esente |  | ID |  |
+|  | 3091 | esente |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
+|  |  | esente |  | JO | per l’alimentazione umana: contingente doganale annuo di 200 t |
+|  |  | esente |  | AL | per l’alimentazione umana: contingente doganale annuo di 500 t |
+|  |  | esente |  | TN | per l’alimentazione umana: contingente doganale annuo di 1000 t |
+|  |  | esente |  | LB | non per usi tecnici: contingente doganale annuo di 500 t |
+|  |  | esente |  | EG | contingente doganale annuo di 500 t |
+|  |  | esente |  | ME | per l’alimentazione umana: contingente doganale annuo di 100 t |
+|  |  | esente |  | TR | contingente doganale annuo di 2000 t (voci di tariffa 1509.2091, 2099, 3091, 3099, 4091 e 4099) |
+|  |  |  | 5.50 | IL, JO, MA | non per usi tecnici |
+|  |  |  | 5.50 | PS |  |
+|  |  | 60.60 |  | CL |  |
+|  |  |  | 40.60 | GE, ID, JP, KR, PH, SACU |  |
+|  |  | 61.— |  | CO, PE |  |
+|  |  |  | 18.60 | CN |  |
+|  | 3099 | esente |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
+|  |  | esente |  | EG | non per usi tecnici: contingente doganale annuo di 500 t |
+|  |  | esente |  | AL | per l’alimentazione umana: contingente doganale annuo di 500 t |
+|  |  | esente |  | TR | contingente doganale annuo di 2000 t (voci di tariffa 1509.2091, 2099, 3091, 3099, 4091 e 4099) |
+|  |  |  | 5.50 | IL, JO, LB, MA, TN | non per usi tecnici |
+|  |  |  | 5.50 | PS |  |
+|  |  | 86.70 |  | CL |  |
+|  |  |  | 57.30 | GE, ID, JP, KR, PH, SACU |  |
+|  |  | 87.— |  | CO, PE |  |
+|  |  |  | 28.30 | CN |  |
+|  | 4010 |  | 5.50 | JO, JP, MA, PS |  |
+|  |  | esente |  | ID |  |
+|  | 4091 | esente |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
+|  |  | esente |  | JO | per l’alimentazione umana: contingente doganale annuo di 200 t |
+|  |  | esente |  | AL | per l’alimentazione umana: contingente doganale annuo di 500 t |
+|  |  | esente |  | TN | per l’alimentazione umana: contingente doganale annuo di 1000 t |
+|  |  | esente |  | LB | non per usi tecnici: contingente doganale annuo di 500 t |
+|  |  | esente |  | EG | contingente doganale annuo di 500 t |
+|  |  | esente |  | ME | per l’alimentazione umana: contingente doganale annuo di 100 t |
+|  |  | esente |  | TR | contingente doganale annuo di 2000 t (voci di tariffa 1509.2091, 2099, 3091, 3099, 4091 e 4099) |
+|  |  |  | 5.50 | IL, JO, MA | non per usi tecnici |
+|  |  |  | 5.50 | PS |  |
+|  |  | 60.60 |  | CL |  |
+|  |  |  | 40.60 | GE, ID, JP, KR, PH, SACU |  |
+|  |  | 61.— |  | CO, PE |  |
+|  |  |  | 18.60 | CN |  |
+|  | 4099 | esente |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
+|  |  | esente |  | EG | non per usi tecnici: contingente doganale annuo di 500 t |
+|  |  | esente |  | AL | per l’alimentazione umana: contingente doganale annuo di 500 t |
+|  |  | esente |  | TR | contingente doganale annuo di 2000 t (voci di tariffa 1509.2091, 2099, 3091, 3099, 4091 e 4099) |
 |  |  |  | 5.50 | IL, JO, LB, MA, TN | non per usi tecnici |
 |  |  |  | 5.50 | PS |  |
 |  |  | 86.70 |  | CL |  |
@@ -1762,17 +1816,20 @@ Allegato 2
 |  |  |  | 57.30 | GE, ID, JP, KR, SACU |  |
 |  |  | 87.— |  | CO, PE |  |
 |  |  |  | 29.10 | CN |  |
-| 1510. | 0010 | esente |  | ID |  |
-|  | 0091 | esente |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | per usi tecnici |
+| 1510. | 10 10 | esente |  | ID |  |
+|  | 10 90 | esente |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | per usi tecnici |
 |  |  |  | 13.40 | CN, ID |  |
-|  | 0099 | esente |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | per usi tecnici |
+|  | 90 10 | esente |  | ID |  |
+|  | 90 91 | esente |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | per usi tecnici |
+|  |  |  | 13.40 | CN, ID |  |
+|  | 90 99 | esente |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | per usi tecnici |
 |  |  |  | 14.55 | CN, ID |  |
 | 1511. | 1010 | esente |  | ID |  |
 |  | 1090 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
-|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | GT | per la fabbricazione di prodotti della voce di tariffa 2104.1000 |
-|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti delle voci di tariffa 2103.9000 o 2104.1000 |
 |  |  | esente |  | GT | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti delle voci di tariffa 2103.9000 o 2104.1000 |
 |  |  |  | 36.70 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «A» (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
 |  |  | esente |  | ID | con prova di sostenibilità, per l’alimentazione umana, in recipienti di capacità non eccedente 2 l e pronto per l’uso: contingente doganale annuo «D» di 100 t (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) |
 |  | 9011 | esente |  | ID |  |
@@ -1789,7 +1846,7 @@ Allegato 2
 |  | 9091 | esente |  | ID |  |
 |  | 9098 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
 |  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
-|  |  |  | 43.70 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «A» (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31. 2.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+|  |  |  | 43.70 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «A» (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31. 12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
 |  |  | esente |  | ID | con prova di sostenibilità, per l’alimentazione umana, in recipienti di capacità non eccedente 2 l e pronto per l’uso: contingente doganale annuo «D» di 100 t (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) |
 |  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti delle voci di tariffa 2103.9000 o 2104.1000 |
 |  | 9099 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
@@ -1822,14 +1879,14 @@ Allegato 2
 |  |  | esente |  | ID, PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
 |  | 2110 | esente |  | ID |  |
 |  | 2190 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
-|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | GT, PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
 |  |  |  | 51.30 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C1» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – dal 1.1.2026: 2500 t |
 |  |  |  | 25.60 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
 |  | 2918 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
-|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
 |  |  |  | 65.80 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C1» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – dal 1.1.2026: 2500 t |
 |  |  |  | 32.90 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
@@ -1844,8 +1901,8 @@ Allegato 2
 |  |  |  | 30.50 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
 |  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
 |  | 2999 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
-|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | GT | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
 |  |  |  | 65.60 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C1» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – dal 1.1.2026: 2500 t |
 |  |  |  | 32.80 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
@@ -1872,6 +1929,10 @@ Allegato 2
 |  |  |  | 14.55 | CN, ID |  |
 |  | 5099 | esente |  | AL, BA, CAS, CO, EG, GE, HK, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
 |  |  |  | 15.70 | CN, ID |  |
+|  | 6091 | esente |  | AL, BA, CAS, CO, EG, GE, ID, IL, JP, KR, LB, ME, PE, RS, TR | per usi tecnici |
+|  |  |  | 14.55 | CN, EC, ID |  |
+|  | 6099 | esente |  | AL, BA, CAS, CO, EG, GE, ID, IL, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  |  | 15.70 | CN, EC, ID |  |
 |  | 9011 | esente |  | ID |  |
 |  | 9013 | esente |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
 |  |  |  | 13.10 | CN, EC |  |
@@ -1915,6 +1976,7 @@ Allegato 2
 |  | 2097 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 2098 | esente |  | AL, BA, CAS, CO, EC, EG, GE, ID, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
 |  |  | esente |  | ID, KR | olio di Perilla, presentato sotto forma galenica |
+|  | 3093/3099 | esente |  | AL, BA, CAS, CO, EC, EG, GE, ID, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
 | 1517. | 1062 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
 |  | 1067 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
@@ -1941,11 +2003,8 @@ Allegato 2
 |  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9062 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
-|  | 9063 |  | 24.50 | CN, EC, ID |  |
 |  | 9067 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
-|  | 9068 |  | 24.45 | CN, EC, ID |  |
-|  |  | esente |  | EC | per usi tecnici |
 |  | 9071 |  | 22.55 | CN, EC, ID |  |
 |  |  | esente |  | EC | per usi tecnici |
 |  | 9079 |  | 23.90 | CN, EC, ID |  |
@@ -1980,7 +2039,7 @@ Allegato 2
 |  |  | 60.— |  | AL, KR, LB, ME, SACU |  |
 |  |  | esente |  | ID |  |
 |  | 0039 | 803.70 |  | ID |  |
-|  | 0049 | 110.— |  | AL, CL, CN, CO, EC, GE, ID, KR, LB, ME, PE, RS, SACU, UA |  |
+|  | 0048 | 110.— |  | AL, CL, CN, CO, EC, GE, ID, KR, LB, ME, PE, RS, SACU, UA |  |
 | 1602. | 1010 | 42.50 |  | IL |  |
 |  |  |  | 42.50 | CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  | esente |  | ID |  |
@@ -2014,7 +2073,7 @@ Allegato 2
 |  | 9011 | 90.— |  | CN |  |
 |  |  | esente |  | ID |  |
 |  | 9019 | 574.20 |  | ID |  |
-|  | 9089 | 90.— |  | ID |  |
+|  | 9088 | 90.— |  | ID |  |
 | 1603. | 0000 | esente |  | CN, EC, GE, HK, ID, KR, MX, PH |  |
 |  |  | esente |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, IL, JO, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, TR, UA | estratti e sughi di carne di balena, di pesci, di crostacei, di molluschi o di altri invertebrati acquatici |
 |  |  | esente |  | JP | ottenuti esclusivamente da pesci |
@@ -2975,6 +3034,14 @@ Allegato 2
 |  | 9930 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, SG |  |
 |  | 9940 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 9990 | 497.70 |  | CN, ID |  |
+| 2404. | 1100/1210 | 497.70 |  | CN, ID |  |
+|  | 1290 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1910 | 497.70 |  | CN, ID |  |
+|  | 1990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9110 | 497.70 |  | CN, ID |  |
+|  | 9190 | 7.30 |  | IL, JO, JP, MA, TN |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9200/9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2501. | 0010/ 2904.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2905. | 1110/4200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 4300/4500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3016,7 +3083,7 @@ Allegato 2
 | 3809. | 1010 |  | 4.50 | FO, MA |  |
 |  | 1090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9100/9300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3810. | 1000/ 3822.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3810. | 1000/ 3822.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3823. | 1110 | esente |  | ID |  |
 |  | 1190 |  | 1.— | IL |  |
 |  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3027,13 +3094,13 @@ Allegato 2
 | 3824. | 1010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 1090/5000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 6000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 7100/9920 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 8100/9920 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9991 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9999 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3825. | 1000/6900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3826. | 0010/0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3826. | 0010/ 3827.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3901. | 1000/ 4017.0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4101. | 2000/ 4103.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4104. | 1100/ 4206.0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3046,7 +3113,7 @@ Allegato 2
 | 5201. | 0010/ 5203.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5204. | 1100/ 5212.2500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5301. | 1000/ 5302.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5303. | 1000/ 9706.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5303. | 1000/ 9706.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 
 Allegato 3
 
@@ -3090,8 +3157,9 @@ Le aliquote di dazio addizionali menzionate sono accordate per merci originarie 
 | 1502. 10 91/10 99 | esente |  | CO, PE | per usi tecnici |
 | 90 91/90 99 | esente |  | CO, PE | per usi tecnici |
 | 1505. 00 99 | esente |  | CO, PE |  |
-| 1509. 10 91/10 99 | esente |  | CO, PE | per usi tecnici |
-| 90 91/90 99 | esente |  | CO, PE | per usi tecnici |
+| 1509. 20 91/20 99 | esente |  | CO, PE | per usi tecnici |
+| 30 91/30 99 | esente |  | CO, PE | per usi tecnici |
+| 40 91/40 99 | esente |  | CO, PE | per usi tecnici |
 | 1515. 90 38/90 39 | esente |  | CO, PE | per usi tecnici |
 | 1516. 10 91/10 99 | esente |  | CO, PE | per usi tecnici |
 | 1518. 00 97 | esente |  | CO, PE |  |
@@ -3144,8 +3212,8 @@ Allegato 4
 | 1505. | 00 11/ | esente |  |
 |  | 1515.90 99 |  |  |
 | ex1516. | 10 10/10 99 | esente | merci di queste voci, escluse quelle di pesci o di mammiferi marini |
-| 1516. | 20 10/ | esente |  |
-|  | 1602.90 89 |  |  |
+| 1516. | 2010/ | esente |  |
+|  | 1602.9088 |  |  |
 | ex1603. | 00 00 | esente | merci di questa voce, escluse quelle di pesci, di crostacei, di molluschi o di altri<br>invertebrati acquatici |
 | 1701. | 12 00/ | esente |  |
 |  | 2209.00 00 |  |  |
@@ -3153,7 +3221,7 @@ Allegato 4
 | 2302. | 10 10/ | esente |  |
 |  | 2309.90 30 |  |  |
 | 2309. | 90 81/ | esente |  |
-|  | 2403.99 90 |  |  |
+|  | 2404.9900 |  |  |
 | 2905. | 43 00/44 00 | esente |  |
 | 3301. | 12 00/90 90 | esente |  |
 | 3501. | 10 10/ | esente |  |
@@ -3185,7 +3253,7 @@ Allegato 6
 
 # Aliquote di dazio all’importazione per il Regno Unito: merci, aliquote di dazio e contingenti doganali
 
-- 1. In base all’Accordo menzionato nell’allegato 1 numero 32, alle merci provenienti dal Regno Unito si applica il trattamento preferenziale previsto per le merci provenienti dall’Unione europea secondo quanto stabilito nell’allegato 2 dell’ordinanza del 18 giugno 2008[^90] sul libero scambio 1.
+- 1. In base all’Accordo menzionato nell’allegato 1 numero 32, alle merci provenienti dal Regno Unito si applica il trattamento preferenziale previsto per le merci provenienti dall’Unione europea secondo quanto stabilito nell’allegato 2 dell’ordinanza del 18 giugno 2008[^91] sul libero scambio 1.
 - 2. Alle merci provenienti dal Regno Unito si applicano i contingenti doganali seguenti:
 
 | N. del contingente doganale | Voce di tariffa | Designazione della merce | Volume del contingente doganale |
@@ -3283,87 +3351,88 @@ Allegato 6
 [^4]: RS 632.10
 [^5]: Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 605).
 [^6]: Nuovo testo giusta il n. I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2669), dal 1° ott. 2010 per la Serbia (RU 2010 4095), dal 1° nov. 2010 per l’Albania (RU 2010 4609), dal 1° lug. 2014 per gli Stati membri del CCG (RU 2014 1463).
-[^7]: Nuovo testo giusta il n. I dell’O del 24 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 596).
+[^7]: Nuovo testo giusta il n. I dell’O del 24 set. 2021, in vigore dal 1° nov. 2021, ad eccezione del Guatemala (RU 2021 596).
 [^8]: Botswana, Eswatini, Lesotho, Namibia, Sudafrica.
 [^9]: Arabia Saudita, Bahrain, Emirati Arabi Uniti, Kuwait, Oman, Qatar.
-[^10]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 ad eccezione del Guatemala (RU 2020 4191).
+[^10]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020, ad eccezione del Guatemala (RU 2020 4191).
 [^11]: Introdotta dal n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6433).
 [^12]: RS 632.111.722
 [^13]: Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 605).
 [^14]: Introdotto dal n. I dell’O del 22 ago. 2001 (RU 2001 2130). Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 15 apr. 2008 (RU 2008 1661).
 [^15]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6433).
-[^16]: RS 916.01
-[^17]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6433).
+[^16]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il testo.
+[^17]: RS 916.01
 [^18]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6433).
-[^19]: Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 605).
-[^20]: Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007 (RU 2007 3483).
-[^21]: Introdotto dal n. III 1 dell’O del 18 ago. 2004 (RU 2004 4599). Nuovo testo giusta l’all. 4 n. 20 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^22]: RS 631.01
-[^23]: [RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
-[^24]: [RU 1992 1315, 1994 1430 art. 7]
-[^25]: [RU 1993 18, 1994 1430 art. 6]
-[^26]: [RU 1993 1319, 1994 1430 art. 7, 1995 1466]
-[^27]: [RU 1993 1482, 1994 1430 art. 7]
-[^28]: [RU 1993 2272, 1994 1430 art. 7]
-[^29]: [RU 1993 2773, 1994 1430 art. 7]
-[^30]: [RU 1993 2970, 1994 1430 art. 7]
-[^31]: [RU 1994 670]
-[^32]: RS 0.632.317.631
-[^33]: RS 0.632.317.631.1
-[^34]: RS 0.632.314.491
-[^35]: RS 0.632.314.491.1
-[^36]: RS 0.946.293.142
-[^37]: RS 0.632.315.491
-[^38]: RS 0.632.315.491.1
-[^39]: RS 0.632.316.251
-[^40]: RS 0.632.316.251.1
-[^41]: RS 0.632.315.201.1
-[^42]: RS 0.632.315.201.11
-[^43]: RS 0.632.315.631.1
-[^44]: RS 0.632.315.631.11
-[^45]: RS 0.632.314.671
-[^46]: RS 0.632.314.671.1
-[^47]: RS 0.632.316.891.1
-[^48]: RS 0.632.316.891.11
-[^49]: RS 0.632.312.451
-[^50]: RS 0.632.312.451.1
-[^51]: RS 0.632.317.581
-[^52]: RS 0.632.317.581.1
-[^53]: RS 0.632.314.891
-[^54]: RS 0.632.314.891.1
-[^55]: RS 0.632.312.811
-[^56]: RS 0.632.312.811.1
-[^57]: RS 0.632.311.181
-[^58]: RS 0.632.311.181.1
-[^59]: RS 0.632.313.211
-[^60]: RS 0.632.313.211.1
-[^61]: RS 0.632.312.32
-[^62]: RS 0.632.312.321
-[^63]: RS 0.946.294.632
-[^64]: RS 0.632.311.491
-[^65]: RS 0.632.311.491.1
-[^66]: RS 0.632.312.631
-[^67]: RS 0.632.312.631.1
-[^68]: RS 0.632.311.231
-[^69]: RS 0.632.311.231.1
-[^70]: RS 0.632.316.821
-[^71]: RS 0.632.316.821.1
-[^72]: RS 0.632.316.411
-[^73]: RS 0.632.316.411.1
-[^74]: RS 0.632.317.671
-[^75]: RS 0.632.317.671.1
-[^76]: RS 0.632.315.731
-[^77]: RS 0.632.315.731.1
-[^78]: RS 0.632.314.161
-[^79]: RS 0.632.314.161.1
-[^80]: RS 0.632.311.911
-[^81]: RS 0.632.311.911.1
-[^82]: RS 0.946.292.492
-[^83]: RS 0.632.312.851
-[^84]: RS ...; FF 2016 873
-[^85]: RS 0.632.313.601
-[^86]: RS 0.632.316.451
-[^87]: RS 0.632.313.271
-[^88]: RS 0.946.293.671
-[^89]: RS 0.632.314.271; FF 2019 4409
-[^90]: RS 632.421.0
+[^19]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6433).
+[^20]: Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 605).
+[^21]: Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007 (RU 2007 3483).
+[^22]: Introdotto dal n. III 1 dell’O del 18 ago. 2004 (RU 2004 4599). Nuovo testo giusta l’all. 4 n. 20 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^23]: RS 631.01
+[^24]: [RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
+[^25]: [RU 1992 1315, 1994 1430 art. 7]
+[^26]: [RU 1993 18, 1994 1430 art. 6]
+[^27]: [RU 1993 1319, 1994 1430 art. 7, 1995 1466]
+[^28]: [RU 1993 1482, 1994 1430 art. 7]
+[^29]: [RU 1993 2272, 1994 1430 art. 7]
+[^30]: [RU 1993 2773, 1994 1430 art. 7]
+[^31]: [RU 1993 2970, 1994 1430 art. 7]
+[^32]: [RU 1994 670]
+[^33]: RS 0.632.317.631
+[^34]: RS 0.632.317.631.1
+[^35]: RS 0.632.314.491
+[^36]: RS 0.632.314.491.1; RU 2021 435
+[^37]: RS 0.946.293.142
+[^38]: RS 0.632.315.491
+[^39]: RS 0.632.315.491.1
+[^40]: RS 0.632.316.251
+[^41]: RS 0.632.316.251.1
+[^42]: RS 0.632.315.201.1
+[^43]: RS 0.632.315.201.11
+[^44]: RS 0.632.315.631.1
+[^45]: RS 0.632.315.631.11
+[^46]: RS 0.632.314.671
+[^47]: RS 0.632.314.671.1
+[^48]: RS 0.632.316.891.1
+[^49]: RS 0.632.316.891.11
+[^50]: RS 0.632.312.451
+[^51]: RS 0.632.312.451.1
+[^52]: RS 0.632.317.581
+[^53]: RS 0.632.317.581.1
+[^54]: RS 0.632.314.891
+[^55]: RS 0.632.314.891.1
+[^56]: RS 0.632.312.811
+[^57]: RS 0.632.312.811.1
+[^58]: RS 0.632.311.181
+[^59]: RS 0.632.311.181.1
+[^60]: RS 0.632.313.211
+[^61]: RS 0.632.313.211.1
+[^62]: RS 0.632.312.32
+[^63]: RS 0.632.312.321
+[^64]: RS 0.946.294.632
+[^65]: RS 0.632.311.491
+[^66]: RS 0.632.311.491.1
+[^67]: RS 0.632.312.631
+[^68]: RS 0.632.312.631.1
+[^69]: RS 0.632.311.231
+[^70]: RS 0.632.311.231.1
+[^71]: RS 0.632.316.821
+[^72]: RS 0.632.316.821.1
+[^73]: RS 0.632.316.411
+[^74]: RS 0.632.316.411.1
+[^75]: RS 0.632.317.671
+[^76]: RS 0.632.317.671.1
+[^77]: RS 0.632.315.731
+[^78]: RS 0.632.315.731.1
+[^79]: RS 0.632.314.161
+[^80]: RS 0.632.314.161.1
+[^81]: RS 0.632.311.911
+[^82]: RS 0.632.311.911.1
+[^83]: RS 0.946.292.492
+[^84]: RS 0.632.312.851
+[^85]: RS ...; FF 2016 873
+[^86]: RS 0.632.313.601
+[^87]: RS 0.632.316.451
+[^88]: RS 0.632.313.271
+[^89]: RS 0.946.293.671
+[^90]: RS 0.632.314.271; FF 2019 4409
+[^91]: RS 632.421.0
