@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Bundesgesetz vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"
 short: "LMG"
 lang: "de"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2017-62-20210501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-62-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über Lebensmittel und Gebrauchsgegenstände
 
 (Lebensmittelgesetz, LMG)
 
-vom 20. Juni 2014 (Stand am 1. Mai 2021)
+vom 20. Juni 2014 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 97 Absatz 1, 105 und 118 Absatz 2 Buchstabe a <br>der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 25. Mai 2011[^2],
+gestützt auf die Artikel 97 Absatz 1, 105 und 118 Absatz 2 Buchstabe a der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 25. Mai 2011[^2],
 
 beschliesst:
 
@@ -285,10 +285,10 @@ Für die Gewährleistung der Gesundheit der Konsumentinnen und Konsumenten und D
 
 Er kann zur Gewährleistung der Sicherheit von Gebrauchsgegenständen darüber hinaus:
 
-- a. Konformitätsbewertungsverfahren oder Meldepflichten für bestimmte <br> Gebrauchsgegenstände vorschreiben;
+- a. Konformitätsbewertungsverfahren oder Meldepflichten für bestimmte Gebrauchsgegenstände vorschreiben;
 - b. vorsehen, dass für bestimmte Gebrauchsgegenstände technische Normen bezeichnet werden, bei deren Beachtung die Vermutung besteht, dass der Gebrauchsgegenstand sicher ist;
 - c. die Verwendung bestimmter Gebrauchsgegenstände oder bestimmter Stoffe für die Verwendung in Gebrauchsgegenständen einschränken oder verbieten;
-- d. verlangen, dass die Öffentlichkeit über die Eigenschaften bestimmter <br> Gebrauchsgegenstände informiert wird;
+- d. verlangen, dass die Öffentlichkeit über die Eigenschaften bestimmter Gebrauchsgegenstände informiert wird;
 - e. Anforderungen an die Hygiene von Gebrauchsgegenständen festlegen;
 - f. Anforderungen an die Fachkenntnisse von Personen festlegen, welche mit Gebrauchsgegenständen umgehen.
 
@@ -302,7 +302,7 @@ Er kann zur Gewährleistung der Sicherheit von Gebrauchsgegenständen darüber h
 
 Der Bundesrat kann für Betriebe, die mit Gebrauchsgegenständen umgehen, eine Meldepflicht vorsehen.
 
-## 3. Abschnitt: Gemeinsame Bestimmungen für Lebensmittel und <br>Gebrauchsgegenstände
+## 3. Abschnitt: Gemeinsame Bestimmungen für Lebensmittel und Gebrauchsgegenstände
 
 ###### Art. 18 Täuschungsschutz
 
@@ -709,7 +709,7 @@ Die Kantone setzen als Vollzugsorgane ein:
 
 <sup>2</sup> Sie bringen ihre Ausführungsbestimmungen den Bundesbehörden zur Kenntnis.
 
-###### Art. 51 Koordination, Leitung und Zusammenarbeit <br>mit den Bundesbehörden
+###### Art. 51 Koordination, Leitung und Zusammenarbeit mit den Bundesbehörden
 
 <sup>1</sup> Jeder Kanton koordiniert auf seinem Gebiet den Vollzug der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände von der Herstellung bis zur Abgabe an die Konsumentinnen und Konsumenten.
 
@@ -844,7 +844,7 @@ Der Bundesrat regelt:
 - c. den Datenaustausch mit Dritten, denen nach Artikel 55 öffentliche Aufgaben übertragen sind;
 - d. den Datenaustausch mit Dritten, die mit Aufgaben nach den Artikeln 14–16, 18, 64 und 180 des Landwirtschaftsgesetzes vom 29. April 1998[^15] betraut sind.
 
-###### Art. 61 Datenaustausch mit dem Ausland und <br>mit internationalen Organisationen
+###### Art. 61 Datenaustausch mit dem Ausland und mit internationalen Organisationen
 
 <sup>1</sup> Der Bundesrat regelt Zuständigkeiten und Verfahren für den Austausch von Personendaten mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen.
 
@@ -882,7 +882,7 @@ Im Rahmen ihrer gesetzlichen Aufgaben können die folgenden Behörden Daten im I
 
 - a. das BLV: zur Gewährleistung der Sicherheit von Lebensmitteln und Gebrauchsgegenständen, der Hygiene von Lebensmitteln und Gebrauchsgegenständen, des Täuschungsschutzes, der Futtermittelsicherheit, der Tiergesundheit, des Tierschutzes und einer einwandfreien Primärproduktion;
 - b. das BLW: zur Gewährleistung der Sicherheit von Lebensmitteln, der Hygiene von Lebensmitteln, des Täuschungsschutzes, der Futtermittelsicherheit, der Tiergesundheit und des Tierschutzes und einer einwandfreien Primärproduktion;
-- c. die Eidgenössische Zollverwaltung (EZV): zum Zweck des Aufgabenvollzugs nach Artikel 38 Absatz 1;
+- c.[^16] das Bundesamt für Zoll und Grenzsicherheit (BAZG): zum Zweck des Aufgabenvollzugs nach Artikel 38 Absatz 1;
 - d. die kantonalen Vollzugsbehörden zur Erfüllung ihrer Aufgaben in ihrem jeweiligen Zuständigkeitsbereich.
 
 <sup>5</sup>
@@ -891,11 +891,11 @@ Zur Erfüllung ihrer Aufgaben können die folgenden Stellen die nachstehenden Da
 
 - a. das BLV: Daten über die Sicherheit von Lebensmitteln und Gebrauchsgegenständen, die Hygiene von Lebensmitteln und Gebrauchsgegenständen, den Täuschungsschutz, die Futtermittelsicherheit, die Tiergesundheit, den Tierschutz und die Primärproduktion;
 - b. das BLW: Daten über die Sicherheit von Lebensmitteln, die Hygiene von Lebensmitteln, den Täuschungsschutz, die Futtermittelsicherheit, die Tiergesundheit, den Tierschutz und die Primärproduktion;
-- c. die EZV: Daten zum Zweck des Aufgabenvollzugs nach Artikel 38 Absatz 1;
+- c.[^17] das BAZG: Daten zum Zweck des Aufgabenvollzugs nach Artikel 38 Absatz 1;
 - d. weitere Bundesstellen, die mit Aufgaben zur Umsetzung dieses Gesetzes beauftragt sind: Daten, welche zur Erfüllung der ihnen übertragenen Aufgaben erforderlich sind, sofern der Bundesrat dies vorsieht;
 - e. die kantonalen Vollzugsbehörden: Daten über die Sicherheit von Lebensmitteln und Gebrauchsgegenständen, die Hygiene von Lebensmitteln und Gebrauchsgegenständen, den Täuschungsschutz, die Futtermittelsicherheit, die Tiergesundheit, den Tierschutz und die Primärproduktion;
 - f. Dritte, denen nach Artikel 55 öffentliche Aufgaben übertragen sind: Daten, welche zur Erfüllung der ihnen übertragenen Aufgaben erforderlich sind;
-- g. Dritte, die mit Aufgaben nach den Artikeln 14–16, 18, 64 und 180 des Landwirtschaftsgesetzes vom 29. April 1998[^16] betraut sind: Daten, welche zur Erfüllung der ihnen übertragenen Aufgaben erforderlich sind.
+- g. Dritte, die mit Aufgaben nach den Artikeln 14–16, 18, 64 und 180 des Landwirtschaftsgesetzes vom 29. April 1998[^18] betraut sind: Daten, welche zur Erfüllung der ihnen übertragenen Aufgaben erforderlich sind.
 
 <sup>6</sup>
 
@@ -959,7 +959,7 @@ Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 65 Widerhandlungen in Geschäftsbetrieben, Urkundenfälschung
 
-Die Strafbestimmungen über Widerhandlungen in Geschäftsbetrieben und über Urkundenfälschung nach den Artikeln 6, 7 und 15 des Bundesgesetzes vom 22. März 1974[^17] über das Verwaltungsstrafrecht gelten im Bereich des Lebensmittelrechts auch für die kantonalen Behörden.
+Die Strafbestimmungen über Widerhandlungen in Geschäftsbetrieben und über Urkundenfälschung nach den Artikeln 6, 7 und 15 des Bundesgesetzes vom 22. März 1974[^19] über das Verwaltungsstrafrecht gelten im Bereich des Lebensmittelrechts auch für die kantonalen Behörden.
 
 ###### Art. 66 Strafverfolgung
 
@@ -967,9 +967,9 @@ Die Strafbestimmungen über Widerhandlungen in Geschäftsbetrieben und über Urk
 
 <sup>2</sup> Das für die Aufsicht des Bundes zuständige Bundesamt kann die kantonalen Untersuchungsbehörden verpflichten, eine Untersuchung einzuleiten.
 
-<sup>3</sup> Die EZV und das BLV verfolgen und beurteilen in ihren Zuständigkeitsbereichen Widerhandlungen gegen die Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen über die Ein-, Aus- und Durchfuhr.
+<sup>3</sup> Das BAZG und das BLV verfolgen und beurteilen in ihren Zuständigkeitsbereichen Widerhandlungen gegen die Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen über die Ein-, Aus- und Durchfuhr.[^20]
 
-<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 3 durch die EZV sowie eine andere durch die EZV zu verfolgende Widerhandlung dar, so wendet die EZV die für die schwerste Widerhandlung angedrohte Strafe an; sie kann diese angemessen erhöhen.
+<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 3 durch das BAZG sowie eine andere durch das BAZG zu verfolgende Widerhandlung dar, so wendet das BAZG die für die schwerste Widerhandlung angedrohte Strafe an; es kann diese angemessen erhöhen.[^21]
 
 ## 2. Abschnitt: Rechtsschutz
 
@@ -1005,9 +1005,9 @@ Die Aufhebung und Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 73 Übergangsbestimmung
 
-<sup>1</sup> Für Tabak und andere Raucherwaren sowie für Tabakerzeugnisse gelten bis zum Erlass eines entsprechenden besonderen Bundesgesetzes, jedoch längstens vier Jahre nach Inkrafttreten dieses Gesetzes, die Artikel 2–4, 6, 10, 12, 13, 15, 18, 20–25, <br>27–34, 36–43, 44, 45 und 47–57 des Lebensmittelgesetzes vom 9. Oktober 1992[^18] in der Fassung vor dem Inkrafttreten dieses Gesetzes.
+<sup>1</sup> Für Tabak und andere Raucherwaren sowie für Tabakerzeugnisse gelten bis zum Erlass eines entsprechenden besonderen Bundesgesetzes, jedoch längstens vier Jahre nach Inkrafttreten dieses Gesetzes, die Artikel 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 und 47–57 des Lebensmittelgesetzes vom 9. Oktober 1992[^22] in der Fassung vor dem Inkrafttreten dieses Gesetzes.
 
-<sup>2</sup> Die Geltungsdauer nach Absatz 1 wird bis zum 30. April 2025 verlängert.[^19]
+<sup>2</sup> Die Geltungsdauer nach Absatz 1 wird bis zum 30. April 2025 verlängert.[^23]
 
 ###### Art. 74 Referendum und Inkrafttreten
 
@@ -1015,7 +1015,7 @@ Die Aufhebung und Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Mai 2017[^20]
+Inkrafttreten: 1. Mai 2017[^24]
 
 Anhang
 
@@ -1025,13 +1025,13 @@ Anhang
 
 I
 
-Das Lebensmittelgesetz vom 9. Oktober 1992[^21] wird unter Vorbehalt von Artikel 73 aufgehoben.
+Das Lebensmittelgesetz vom 9. Oktober 1992[^25] wird unter Vorbehalt von Artikel 73 aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^22]
+…[^26]
 
 [^1]: SR 101
 [^2]: BBl 2011 5571
@@ -1048,10 +1048,14 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^13]: [AS 1996 508; 1997 2465 Anhang Ziff. 3; 2006 2197 Anhang Ziff. 11; 2007 5635 Art. 25 Ziff. 1; 2011 5659 Anhang Ziff. 1, 6515 Art. 26 Ziff. 1; 2012 3655 Ziff. I 2; 2015 773; 2017 7563 Anhang Ziff. II 1; 2019 4101 Art. 1. AS 2020 641 Anhang 7 Ziff. I]. Siehe heute: das BG vom 21. Juni 2019 (SR 172.056.1).
 [^14]: SR 946.51
 [^15]: SR 910.1
-[^16]: SR 910.1
-[^17]: SR 313.0
-[^18]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3]
-[^19]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Verlängerung der Übergangsregelung für Tabakprodukte), in Kraft seit 1. Mai 2021 (AS 2021 240; BBl 2020 8765, 9317).
-[^20]: BRB vom 16. Dez. 2016
-[^21]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3]
-[^22]: Die Änderungen können unter AS 2017 249 konsultiert werden.
+[^16]: Fassung gemäss Ziff. I 32 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^17]: Fassung gemäss Ziff. I 32 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^18]: SR 910.1
+[^19]: SR 313.0
+[^20]: Fassung gemäss Ziff. I 32 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^21]: Fassung gemäss Ziff. I 32 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^22]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3]
+[^23]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Verlängerung der Übergangsregelung für Tabakprodukte), in Kraft seit 1. Mai 2021 (AS 2021 240; BBl 2020 8765, 9317).
+[^24]: BRB vom 16. Dez. 2016
+[^25]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3]
+[^26]: Die Änderungen können unter AS 2017 249 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAl)"
 short: "LDAl"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-62-20210501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-62-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale<br>sur les denrées alimentaires et les objets usuels
 
-(Loi sur les denrées alimentaires, LDAl)**[^1]**
+(Loi sur les denrées alimentaires, LDAl)[^1]
 
-du 20 juin 2014 (Etat le 1<sup>er</sup> mai 2021)
+du 20 juin 2014 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -47,7 +47,7 @@ La présente loi s’applique:
 - b. à l’étiquetage et à la présentation des denrées alimentaires et des objets usuels ainsi qu’à la publicité et à l’information relatives à ces produits;
 - c. à l’importation, à l’exportation et au transit des denrées alimentaires et des objets usuels.
 
-<sup>2</sup> La présente loi s’applique à toutes les étapes de la production, de la transformation et de la distribution, y compris à la production primaire, dans la mesure où celle-ci est destinée à la fabrication de denrées alimentaires ou d’objets usuels.
+<sup>2</sup> La présente loi s’applique à toutes les étapes de la production, de la transformation et de la distribution, y compris à la production primaire, dans la mesure où celle‑ci est destinée à la fabrication de denrées alimentaires ou d’objets usuels.
 
 <sup>3</sup> Elle s’applique aux denrées alimentaires et aux objets usuels importés pour autant que la Suisse n’ait pas contracté d’autres engagements en vertu d’un accord international.
 
@@ -248,7 +248,7 @@ Il règle:
 
 <sup>6</sup> Ces prescriptions ne doivent pas conduire à une surcharge administrative déraisonnable des entreprises.
 
-###### Art. 14 Restrictions s’appliquant à la remise de boissons alcooliques et <br>à la publicité pour ces boissons
+###### Art. 14 Restrictions s’appliquant à la remise de boissons alcooliques et à la publicité pour ces boissons
 
 <sup>1</sup> La remise de boissons alcooliques aux jeunes de moins de 16 ans est interdite.
 
@@ -376,7 +376,7 @@ Les autorités compétentes informent le public, notamment:
 
 Ne sont pas accessibles au public:
 
-- a. les rapports de contrôle officiels ainsi que les documents contenant des conclusions sur les résultats et les informations obtenus lors des contrôles (art. 32, al. 1;
+- a. les rapports de contrôle officiels ainsi que les documents contenant des conclusions sur les résultats et les informations obtenus lors des contrôles (art. 32, al. 1);
 - b. les résultats des études et de la recherche (art. 40), lorsque ceux-ci permettent d’identifier les fabricants, les distributeurs ou les produits concernés;
 - c. la classification des risques des entreprises par les autorités d’exécution.
 
@@ -487,7 +487,7 @@ Il fixe:
 
 <sup>1</sup> Les autorités d’exécution notifient le résultat du contrôle par écrit à la personne responsable dans l’entreprise. Le Conseil fédéral peut prévoir des exceptions pour l’inspection des animaux avant l’abattage et pour l’inspection de la viande après l’abattage.
 
-<sup>2</sup> Lorsqu’un échantillon n’est pas contesté, le propriétaire peut exiger le remboursement de sa valeur si celle-ci atteint ou dépasse un montant minimal déterminé. Le Conseil fédéral fixe ce montant.
+<sup>2</sup> Lorsqu’un échantillon n’est pas contesté, le propriétaire peut exiger le remboursement de sa valeur si celle‑ci atteint ou dépasse un montant minimal déterminé. Le Conseil fédéral fixe ce montant.
 
 ###### Art. 33 Contestations
 
@@ -741,7 +741,7 @@ Les cantons instituent en leur qualité d’organes d’exécution:
 
 <sup>5</sup> L’office fédéral compétent statue sur la reconnaissance des formations et des examens.
 
-## Section 4 Dispositions communes à l’exécution par la Confédération<br>et à l’exécution par les cantons
+## Section 4 Dispositions communes à l’exécution par la Confédération et à l’exécution par les cantons
 
 ###### Art. 54 Mise en garde publique
 
@@ -882,7 +882,7 @@ Dans le cadre des tâches qui leur sont assignées par la loi, les autorités ci
 
 - a. OSAV: en vue de garantir la sécurité et l’hygiène des denrées alimentaires et des objets usuels, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux ainsi qu’une production primaire irréprochable;
 - b. OFAG: en vue de garantir la sécurité et l’hygiène des denrées alimentaires, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux et la protection des animaux ainsi qu’une production primaire irréprochable;
-- c. Administration fédérale des douanes (AFD): en vue d’exécuter les tâches visées à l’art. 38, al. 1;
+- c.[^17] Office fédéral de la douane et de la sécurité des frontières (OFDF): en vue d’exécuter les tâches visées à l’art. 38, al. 1;
 - d. autorités cantonales d’exécution: afin de remplir les tâches qui leur sont attribuées dans leurs domaines de compétence respectifs.
 
 <sup>5</sup> Pour accomplir les tâches qui leur sont confiées, les autorités et organes ci-après peuvent consulter en ligne les données suivantes dans le système d’information de l’OSAV:
@@ -890,11 +890,11 @@ Dans le cadre des tâches qui leur sont assignées par la loi, les autorités ci
 a. OSAV: données sur la sécurité et l’hygiène des denrées alimentaires et des objets usuels, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et la production primaire;
 
 - b. OFAG: données sur la sécurité et l’hygiène des denrées alimentaires, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et la production primaire;
-- c. AFD: données permettant d’accomplir les tâches d’exécution visées à l’art. 38, al. 1;
+- c.[^18] OFDF: données permettant d’accomplir les tâches d’exécution visées à l’art. 38, al. 1;
 - d. autres services fédéraux chargés de tâches relevant de la mise en œuvre de la présente loi: données nécessaires à l’accomplissement des tâches qui leur sont assignées dans la mesure où le Conseil fédéral le prévoit;
 - e. autorités d’exécution cantonales: données sur la sécurité et l’hygiène des denrées alimentaires et des objets usuels, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et la production primaire;
 - f. tiers auxquels des tâches publiques sont confiées en vertu de l’art. 55: données nécessaires à l’accomplissement de ces tâches;
-- g. tiers auxquels des tâches sont confiées en vertu des art. 14 à 16, 18, 64 et 180 de la loi du 29 avril 1998 sur l’agriculture[^17]: données nécessaires à l’accomplissement de ces tâches.
+- g. tiers auxquels des tâches sont confiées en vertu des art. 14 à 16, 18, 64 et 180 de la loi du 29 avril 1998 sur l’agriculture[^19]: données nécessaires à l’accomplissement de ces tâches.
 
 <sup>6</sup>
 
@@ -958,7 +958,7 @@ Est puni d’une amende de 40 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 65 Infractions commises dans une entreprise, faux dans les titres
 
-Les dispositions pénales relatives aux infractions commises dans une entreprise et aux faux dans les titres fixées aux art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^18] s’appliquent également aux autorités cantonales dans le domaine régi par le droit sur les denrées alimentaires.
+Les dispositions pénales relatives aux infractions commises dans une entreprise et aux faux dans les titres fixées aux art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^20] s’appliquent également aux autorités cantonales dans le domaine régi par le droit sur les denrées alimentaires.
 
 ###### Art. 66 Poursuite pénale
 
@@ -966,9 +966,9 @@ Les dispositions pénales relatives aux infractions commises dans une entreprise
 
 <sup>2</sup> L’office fédéral qui assume la surveillance dévolue à la Confédération peut obliger les autorités d’instruction cantonales à engager une poursuite.
 
-<sup>3</sup> L’AFD et l’OSAV poursuivent et jugent, dans leurs domaines de compétences respectifs, les infractions aux prescriptions sur l’importation, l’exportation et le transit fixées dans la présente loi ou dans ses dispositions d’exécution.
+<sup>3</sup> L’OFDF et l’OSAV poursuivent et jugent, dans leurs domaines de compétences respectifs, les infractions aux prescriptions sur l’importation, l’exportation et le transit fixées dans la présente loi ou dans ses dispositions d’exécution.[^21]
 
-<sup>4</sup> Si un acte constitue à la fois une infraction relevant de l’al. 3 poursuivie par l’AFD et une autre infraction poursuivie par cette même administration, l’AFD applique la peine encourue pour l’infraction la plus grave; elle peut augmenter cette peine dans une juste mesure.
+<sup>4</sup> Si un acte constitue à la fois une infraction relevant de l’al. 3 poursuivie par l’OFDF et une autre infraction poursuivie par ce même office, l’OFDF applique la peine encourue pour l’infraction la plus grave; il peut augmenter cette peine dans une juste mesure.[^22]
 
 ## Section 2 Voies de droit
 
@@ -1004,9 +1004,9 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 73 Disposition transitoire
 
-<sup>1</sup> Tant qu’aucune loi particulière régissant le tabac, les autres produits destinés à être fumés et les produits du tabac n’est édictée, les art. 2 à 4, 6, 10, 12, 13, 15, 18, 20 à 25, 27 à 34, 36 à 43, 44, 45 et 47 à 57 de la loi du 9 octobre 1992 sur les denrées alimentaires[^19] dans sa version antérieure à la présente loi sont applicables dans un délai de quatre ans au plus suivant l’entrée en vigueur de la présente loi.
+<sup>1</sup> Tant qu’aucune loi particulière régissant le tabac, les autres produits destinés à être fumés et les produits du tabac n’est édictée, les art. 2 à 4, 6, 10, 12, 13, 15, 18, 20 à 25, 27 à 34, 36 à 43, 44, 45 et 47 à 57 de la loi du 9 octobre 1992 sur les denrées alimentaires[^23] dans sa version antérieure à la présente loi sont applicables dans un délai de quatre ans au plus suivant l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Le délai fixé à l’al. 1 est prolongé jusqu’au 30 avril 2025.[^20]
+<sup>2</sup> Le délai fixé à l’al. 1 est prolongé jusqu’au 30 avril 2025.[^24]
 
 ###### Art. 74 Référendum et entrée en vigueur
 
@@ -1014,7 +1014,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur : 1<sup>er</sup> mai 2017[^21]
+Entrée en vigueur: 1<sup>er</sup> mai 2017[^25]
 
 Annexe
 
@@ -1024,13 +1024,13 @@ Annexe
 
 I
 
-La loi du 9 octobre 1992 sur les denrées alimentaires[^22] est abrogée, sous réserve de l’art. 73 de la loi du 20 juin 2014 sur les denrées alimentaires.
+La loi du 9 octobre 1992 sur les denrées alimentaires[^26] est abrogée, sous réserve de l’art. 73 de la loi du 20 juin 2014 sur les denrées alimentaires.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^23]
+…[^27]
 
 [^1]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 [^2]: RS 101
@@ -1048,10 +1048,14 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^14]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1. RO 2020 641 annexe 7 ch. I]. Voir actuellement la LF du 21 juin 2019 (RS 172.056.1).
 [^15]: RS 946.51
 [^16]: RS 910.1
-[^17]: RS 910.1
-[^18]: RS 313.0
-[^19]: RO 1995 1469, 1996 1725, 1998 3033, 2001 2790, 2002 775, 2003 4803, 2005 971, 2006 2197 2363, 2008 785, 2011 5227, 2013 3095
-[^20]: Introduit par le ch. I de la LF du 18 déc. 2020 (Prolongation de la réglementation provisoire sur les produits du tabac), en vigueur depuis le 1er mai 2021 (RO 2021 240; FF 2020 8441, 9011).
-[^21]: ACF du 16 déc. 2016
-[^22]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3]
-[^23]: La mod peut être consultée au RO 2017 249.
+[^17]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^18]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^19]: RS 910.1
+[^20]: RS 313.0
+[^21]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^22]: Nouvelle teneur selon le ch. I 32 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^23]: RO 1995 1469; 1996 1725; 1998 3033; 2001 2790; 2002 775; 2003 4803; 2005 971; 2006 2197, 2363; 2008 785; 2011 5227; 2013 3095
+[^24]: Introduit par le ch. I de la LF du 18 déc. 2020 (Prolongation de la réglementation provisoire sur les produits du tabac), en vigueur depuis le 1er mai 2021 (RO 2021 240; FF 2020 8441, 9011).
+[^25]: ACF du 16 déc. 2016
+[^26]: [RO 1995 1469; 1996 1725 annexe ch. 3; 1998 3033 annexe ch. 5; 2001 2790 annexe ch. 5; 2002 775; 2003 4803 annexe ch. 6; 2005 971; 2006 2197 annexe ch. 94 2363 ch. II; 2008 785, 2011 5227 ch. I 2.8; 2013 3095 annexe 1 ch. 3]
+[^27]: La mod peut être consultée au RO 2017 249.

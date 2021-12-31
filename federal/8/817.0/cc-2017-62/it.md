@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Legge federale del 20 giugno 2014 sulle derrate alimentari e gli oggetti d'uso (Legge sulle derrate alimentari, LDerr)"
 short: "LDerr"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2017-62-20210501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-62-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sulle derrate alimentari e gli oggetti d’uso
 
 (Legge sulle derrate alimentari, LDerr)
 
-del 20 giugno 2014 (Stato 1° maggio 2021) (Stato 1° maggio 2021)
+del 20 giugno 2014 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 97 capoverso 1, 105 e 118 capoverso 2 lettera a della<br>Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 25 maggio 2011[^2],
+visti gli articoli 97 capoverso 1, 105 e 118 capoverso 2 lettera a della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 25 maggio 2011[^2],
 
 decreta:
 
@@ -741,7 +741,7 @@ I Cantoni istituiscono come organi di esecuzione:
 
 <sup>5</sup> L’ufficio federale competente decide sul riconoscimento di formazioni ed esami.
 
-## Sezione 4: Disposizioni comuni per l’esecuzione da parte della Confederazione<br>e dei Cantoni
+## Sezione 4: Disposizioni comuni per l’esecuzione da parte della Confederazione e dei Cantoni
 
 ###### Art. 54 Avvertimento al pubblico
 
@@ -855,7 +855,7 @@ I dati concernenti procedimenti amministrativi e penali possono essere trasmessi
 - a. lo esigono trattati internazionali o risoluzioni di organizzazioni internazionali; oppure
 - b. è assolutamente necessario per scongiurare pericoli che minacciano direttamente la salute.
 
-###### Art. 62 Sistema d’informazione dell’Ufficio federale della sicurezza<br>alimentare e di veterinaria
+###### Art. 62 Sistema d’informazione dell’Ufficio federale della sicurezza alimentare e di veterinaria
 
 <sup>1</sup>
 
@@ -882,7 +882,7 @@ Nell’ambito dei loro compiti legali, le autorità seguenti possono trattare on
 
 - a. l’USAV: al fine di garantire la sicurezza e l’igiene delle derrate alimentari e degli oggetti d’uso, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché una produzione primaria ineccepibile;
 - b. l’UFAG: al fine di garantire la sicurezza e l’igiene delle derrate alimentari, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché una produzione primaria ineccepibile;
-- c. l’Amministrazione federale delle dogane (AFD): ai fini dell’esecuzione dei compiti di cui all’articolo 38 capoverso 1;
+- c.[^16] l’Ufficio federale della dogana e della sicurezza dei confini (UDSC): ai fini dell’esecuzione dei compiti di cui all’articolo 38 capoverso 1;
 - d. le autorità cantonali di esecuzione: al fine di adempiere i loro compiti nei loro rispettivi settori di competenza.
 
 <sup>5</sup>
@@ -891,11 +891,11 @@ Per adempiere i loro compiti legali, le autorità e i servizi qui appresso posso
 
 - a. l’USAV: i dati concernenti la sicurezza e l’igiene delle derrate alimentari e degli oggetti d’uso, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché la produzione primaria;
 - b. l’UFAG: i dati concernenti la sicurezza e l’igiene delle derrate alimentari, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché la produzione primaria;
-- c. l’AFD: i dati per l’esecuzione dei compiti di cui all’articolo 38 capoverso 1;
+- c.[^17] l’UDSC: i dati per l’esecuzione dei compiti di cui all’articolo 38 capoverso 1;
 - d. altri servizi federali incaricati di compiti per l’attuazione della presente legge: i dati necessari all’adempimento dei compiti conferiti loro, per quanto il Consiglio federale lo preveda;
 - e. le autorità cantonali di esecuzione: i dati concernenti la sicurezza e l’igiene delle derrate alimentari e degli oggetti d’uso, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali, nonché la produzione primaria;
 - f. terzi cui sono stati affidati compiti ufficiali secondo l’articolo 55: i dati necessari all’adempimento dei loro compiti;
-- g. terzi cui sono stati affidati compiti secondo gli articoli 14–16, 18, 64 e 180 della legge del 29 aprile 1998[^16] sull’agricoltura: i dati necessari all’adempimento dei loro compiti.
+- g. terzi cui sono stati affidati compiti secondo gli articoli 14–16, 18, 64 e 180 della legge del 29 aprile 1998[^18] sull’agricoltura: i dati necessari all’adempimento dei loro compiti.
 
 <sup>6</sup>
 
@@ -942,7 +942,7 @@ Per il sistema d’informazione dell’USAV il Consiglio federale disciplina:
 - c. utilizza, nella produzione agricola o nella fabbricazione di derrate alimentari, sostanze o procedimenti vietati;
 - d. contravviene alle prescrizioni fondate sulla presente legge concernenti l’importazione, l’esportazione e il transito di derrate alimentari e di oggetti d’uso;
 - e. macella illecitamente animali fuori dei macelli autorizzati;
-- f. sottrae all’esame delle autorità di esecuzione derrate alimentari, oggetti <br> d’uso, locali, installazioni, impianti, veicoli e procedimenti di fabbricazione, come anche animali, piante o terreni, utilizzati per la fabbricazione di derrate alimentari, oppure impedisce o rende difficile tale controllo;
+- f. sottrae all’esame delle autorità di esecuzione derrate alimentari, oggetti d’uso, locali, installazioni, impianti, veicoli e procedimenti di fabbricazione, come anche animali, piante o terreni, utilizzati per la fabbricazione di derrate alimentari, oppure impedisce o rende difficile tale controllo;
 - g. nega alle autorità di esecuzione le informazioni richieste conformemente all’articolo 29 capoverso 1;
 - h. contravviene alle prescrizioni sulla consegna di bevande alcoliche;
 - i. contravviene alle prescrizioni sulla protezione dagli inganni in relazione a derrate alimentari od oggetti d’uso;
@@ -959,7 +959,7 @@ Per il sistema d’informazione dell’USAV il Consiglio federale disciplina:
 
 ###### Art. 65 Infrazioni commesse nell’azienda, falsità in documenti
 
-Nel settore disciplinato dal diritto sulle derrate alimentari, le disposizioni penali concernenti le infrazioni commesse nell’azienda e la falsità in documenti di cui agli articoli 6, 7 e 15 della legge federale del 22 marzo 1974[^17] sul diritto penale amministrativo sono applicabili anche alle autorità cantonali.
+Nel settore disciplinato dal diritto sulle derrate alimentari, le disposizioni penali concernenti le infrazioni commesse nell’azienda e la falsità in documenti di cui agli articoli 6, 7 e 15 della legge federale del 22 marzo 1974[^19] sul diritto penale amministrativo sono applicabili anche alle autorità cantonali.
 
 ###### Art. 66 Perseguimento penale
 
@@ -967,9 +967,9 @@ Nel settore disciplinato dal diritto sulle derrate alimentari, le disposizioni p
 
 <sup>2</sup> L’ufficio federale cui compete la vigilanza conferita alla Confederazione può obbligare le autorità istruttorie cantonali ad avviare un procedimento.
 
-<sup>3</sup> L’AFD e l’USAV perseguono e giudicano, nei loro ambiti di competenza, le infrazioni alle prescrizioni concernenti l’importazione, l’esportazione e il transito previste dalla presente legge e dalle sue disposizioni di esecuzione.
+<sup>3</sup> L’UDSC e l’USAV perseguono e giudicano, nei loro ambiti di competenza, le infrazioni alle prescrizioni concernenti l’importazione, l’esportazione e il transito previste dalla presente legge e dalle sue disposizioni di esecuzione.[^20]
 
-<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 3 e un’altra infrazione perseguibile dall’AFD, è applicata la pena comminata per l’infrazione più grave; l’AFD può aumentare la pena adeguatamente.
+<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 3 e un’altra infrazione perseguibile dall’UDSC, è applicata la pena comminata per l’infrazione più grave; l’UDSC può aumentare la pena adeguatamente.[^21]
 
 ## Sezione 2: Tutela giurisdizionale
 
@@ -1005,9 +1005,9 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 73 Disposizione transitoria
 
-<sup>1</sup> Fino all’emanazione di una legge federale specifica, ma al più tardi fino a quattro anni dopo l’entrata in vigore della presente legge, al tabacco e agli altri articoli per fumatori, nonché ai prodotti del tabacco, si applicano gli articoli 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 e 47–57 della legge del 9 ottobre 1992[^18] sulle derrate alimentari nella versione precedente all’entrata in vigore della presente legge.
+<sup>1</sup> Fino all’emanazione di una legge federale specifica, ma al più tardi fino a quattro anni dopo l’entrata in vigore della presente legge, al tabacco e agli altri articoli per fumatori, nonché ai prodotti del tabacco, si applicano gli articoli 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 e 47–57 della legge del 9 ottobre 1992[^22] sulle derrate alimentari nella versione precedente all’entrata in vigore della presente legge.
 
-<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 30 aprile 2025.[^19]
+<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 30 aprile 2025.[^23]
 
 ###### Art. 74 Referendum ed entrata in vigore
 
@@ -1015,7 +1015,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2017[^20]
+Data dell’entrata in vigore: 1° maggio 2017[^24]
 
 Allegato
 
@@ -1025,13 +1025,13 @@ Allegato
 
 I
 
-La legge del 9 ottobre 1992[^21] sulle derrate alimentari è abrogata, fatto salvo l’articolo 73 della legge del 20 giugno 2014 sulle derrate alimentari.
+La legge del 9 ottobre 1992[^25] sulle derrate alimentari è abrogata, fatto salvo l’articolo 73 della legge del 20 giugno 2014 sulle derrate alimentari.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^22]
+…[^26]
 
 [^1]: RS 101
 [^2]: FF 2011 5017
@@ -1045,13 +1045,17 @@ Le leggi federali qui appresso sono modificate come segue:
 [^10]: RS 818.101
 [^11]: RS 910.1
 [^12]: RS 916.40
-[^13]: [RU 1996 508, 1997 2465 all. n. 3, 2006 2197 all. n. 11, 2007 5635 art. 25 n. 1, 2011 5659 all. n. 1 6515 art. 26 n. 1, 2012 3655 n. I 2, 2015 773, 2017 7563 all. n. II 1, 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
+[^13]: [RU 1996 508; 1997 2465 all. n. 3; 2006 2197 all. n. 11; 2007 5635 art. 25 n. 1; 2011 5659 all. n. 1, 6515 art. 26 n. 1; 2012 3655 n. I 2; 2015 773; 2017 7563 all. n. II 1; 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
 [^14]: RS 946.51
 [^15]: RS 910.1
-[^16]: RS 910.1
-[^17]: RS 313.0
-[^18]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3.]
-[^19]: Introdotto dal n. I della LF del 18 dic. 2020 (Proroga della disposizione transitoria sui prodotti del tabacco), in vigore dal 1° mag. 2021 (RU 2021 240; FF 2020 7669, 8159).
-[^20]: DCF del 16 dic. 2016.
-[^21]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3.]
-[^22]: Le mod. possono essere consultate alla RU 2017 249.
+[^16]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^17]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^18]: RS 910.1
+[^19]: RS 313.0
+[^20]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^21]: Nuovo testo giusta il n. I 32 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^22]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3.]
+[^23]: Introdotto dal n. I della LF del 18 dic. 2020 (Proroga della disposizione transitoria sui prodotti del tabacco), in vigore dal 1° mag. 2021 (RU 2021 240; FF 2020 7669, 8159).
+[^24]: DCF del 16 dic. 2016.
+[^25]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3.]
+[^26]: Le mod. possono essere consultate alla RU 2017 249.
