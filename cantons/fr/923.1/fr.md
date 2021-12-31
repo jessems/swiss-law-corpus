@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6566/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la pêche
 
 (LPêche)
 
-du 15.05.1979 (version entrée en vigueur le 01.01.2020)
+du 15.05.1979 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -432,37 +432,19 @@ Décrète:
 
 <sup>1</sup> Est passible d'une amende jusqu'à 5000 francs, ou jusqu'à 10'000 francs en cas de récidive dans les deux ans à compter du moment de l'infraction, la personne qui contrevient aux articles 4 al. 1, 22 al. 2, 28, 30, 32, 37 et 39 de la présente loi. La législation spéciale est réservée.
 
-<sup>2</sup> Les contraventions sujettes à la procédure d'amendes d'ordre demeurent réservées.
+<sup>2</sup> Les infractions aux dispositions de la présente loi et à celles de sa réglementation d'exécution que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
 
-###### Art. 45a Procédure
+<sup>3</sup> La tentative et la complicité sont punissables, excepté pour les infractions que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre.
 
-<sup>1</sup> ...
+###### Art. 45a …
 
-<sup>2</sup> La poursuite et le jugement des infractions ont lieu conformément à la présente loi et à la loi sur la justice.
+###### Art. 45b …
 
-###### Art. 45b Amendes d'ordre – Principes
+###### Art. 45c …
 
-<sup>1</sup> Le Conseil d'Etat fixe les cas dans lesquels des contraventions de peu d'importance peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces amendes.
+###### Art. 45d …
 
-<sup>2</sup> La limite supérieure du montant des amendes d'ordre correspond à celle qui est prévue par la loi fédérale sur les amendes d'ordre.
-
-###### Art. 45c Amendes d'ordre – Concours de plusieurs contraventions
-
-<sup>1</sup> En cas de contraventions à une ou plusieurs dispositions réprimées par plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende globale.
-
-###### Art. 45d Amendes d'ordre – Compétence et mode de sanction
-
-<sup>1</sup> Le personnel de surveillance du Service constate les contraventions.
-
-<sup>2</sup> Le cas échéant, il inflige les amendes d'ordre au moyen de formules officielles.
-
-###### Art. 45e Amendes d'ordre – Paiement ou dénonciation
-
-<sup>1</sup> Le contrevenant peut payer l'amende d'ordre immédiatement ou dans les trente jours.
-
-<sup>2</sup> En cas de paiement immédiat, une quittance est établie.
-
-<sup>3</sup> A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au préfet, qui statue conformément à la loi sur la justice.
+###### Art. 45e …
 
 ###### Art. 46 Privation du droit de pêche
 
@@ -486,7 +468,7 @@ Décrète:
 
 ###### Art. 49 Poursuite et jugement
 
-<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice.
+<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 
 ###### Art. 50 Communication des jugements
 
@@ -554,6 +536,14 @@ BL/AGS 1979 f 76 / d 78
 | 17.05.2017 | Art. 45a | modifié | 01.08.2017 | 2017_043 |
 | 02.04.2019 | Art. 7 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 25.06.2020 | Art. 41 al. 1, g) | introduit | 01.01.2020 | 2020_087 |
+| 06.10.2021 | Art. 45 al. 2 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45 al. 3 | introduit | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45a | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45b | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45c | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45d | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45e | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 49 al. 1 | modifié | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -589,14 +579,22 @@ BL/AGS 1979 f 76 / d 78
 | Art. 44<sup>ter</sup> | introduit | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 45 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 45 | modifié | 17.05.2017 | 01.08.2017 | 2017_043 |
+| Art. 45 al. 2 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 45 al. 3 | introduit | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 45a | modifié | 17.05.2017 | 01.08.2017 | 2017_043 |
+| Art. 45a | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45b | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 45b | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45c | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 45c | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45d | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 45d | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45e | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 45e | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 49 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 49 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 49 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 50 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 50 | modifié | 28.03.2014 | 01.07.2014 | 2014_034 |
 

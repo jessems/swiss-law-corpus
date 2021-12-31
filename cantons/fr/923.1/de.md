@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6566/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Fischerei
 
 (FischG)
 
-vom 15.05.1979 (Fassung in Kraft getreten am 01.01.2020)
+vom 15.05.1979 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -432,37 +432,19 @@ beschliesst:
 
 <sup>1</sup> Wer gegen eine Bestimmung der Artikel 4 Abs. 1, 22 Abs. 2, 28, 30, 32, 37 und 39 dieses Gesetzes verstösst, wird mit einer Busse bis zu 5000 Franken oder bis zu 10'000 Franken im Wiederholungsfall innerhalb von zwei Jahren nach der ersten Widerhandlung bestraft. Die Spezialgesetzgebung bleibt vorbehalten.
 
-<sup>2</sup> Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben vorbehalten.
+<sup>2</sup> Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 
-###### Art. 45a Zuständigkeit
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar; ausgenommen sind Widerhandlungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden.
 
-<sup>1</sup> ...
+###### Art. 45a …
 
-<sup>2</sup> Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz verfolgt und beurteilt.
+###### Art. 45b …
 
-###### Art. 45b Ordnungsbussen – Grundsatz
+###### Art. 45c …
 
-<sup>1</sup> Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
+###### Art. 45d …
 
-<sup>2</sup> Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
-
-###### Art. 45c Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
-
-<sup>1</sup> Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt, und es wird eine Gesamtbusse auferlegt.
-
-###### Art. 45d Ordnungsbussen – Zuständigkeit und Art der Strafe
-
-<sup>1</sup> Das Aufsichtspersonal des Amts stellt die Übertretungen fest.
-
-<sup>2</sup> Gegebenenfalls verhängt es Ordnungsbussen mit offiziellem Formular.
-
-###### Art. 45e Ordnungsbussen – Bezahlung oder Anzeige
-
-<sup>1</sup> Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse sofort oder innert 30 Tagen bezahlen.
-
-<sup>2</sup> Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
-
-<sup>3</sup> Wird die Busse weder sofort noch während der folgenden 30 Tage bezahlt, so wird die Widerhandlung der Oberamtsperson angezeigt, die gemäss dem Justizgesetz entscheidet.
+###### Art. 45e …
 
 ###### Art. 46 Entzug des Fischereirechtes
 
@@ -486,7 +468,7 @@ beschliesst:
 
 ###### Art. 49 Verfolgung und Beurteilung
 
-<sup>1</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 ###### Art. 50 Bekanntgabe der Urteile
 
@@ -554,6 +536,14 @@ BL/AGS 1979 f 76 / d 78
 | 17.05.2017 | Art. 45a | geändert | 01.08.2017 | 2017_043 |
 | 02.04.2019 | Art. 7 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 | 25.06.2020 | Art. 41 Abs. 1, g) | eingefügt | 01.01.2020 | 2020_087 |
+| 06.10.2021 | Art. 45 Abs. 2 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45 Abs. 3 | eingefügt | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45a | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45b | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45c | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45d | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 45e | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 49 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -589,14 +579,22 @@ BL/AGS 1979 f 76 / d 78
 | Art. 44<sup>ter</sup> | eingefügt | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 45 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 45 | geändert | 17.05.2017 | 01.08.2017 | 2017_043 |
+| Art. 45 Abs. 2 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 45 Abs. 3 | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 45a | geändert | 17.05.2017 | 01.08.2017 | 2017_043 |
+| Art. 45a | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45b | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 45b | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45c | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 45c | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45d | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 45d | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 45e | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 45e | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 49 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 49 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 49 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 50 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 50 | geändert | 28.03.2014 | 01.07.2014 | 2014_034 |
 
