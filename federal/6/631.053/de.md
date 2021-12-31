@@ -4,32 +4,32 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Verordnung vom 4. April 2007 über den Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten durch das Bundesamt für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2007-257-20190101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-257-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
 631.053
 
-Verordnung <br>über den Einsatz von Bildaufnahme-, <br>Bildaufzeichnungs- und anderen Überwachungsgeräten <br>durch die Eidgenössische Zollverwaltung
+Verordnung <br>über den Einsatz von Bildaufnahme-, <br>Bildaufzeichnungs- und anderen Überwachungsgeräten <br>durch das Bundesamt für Zoll und Grenzsicherheit**[^1]**
 
-vom 4. April 2007 (Stand am 1. Januar 2019)
+vom 4. April 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 108 Absatz 2 des Zollgesetzes vom 18. März 2005[^1] (ZG),
+gestützt auf Artikel 108 Absatz 2 des Zollgesetzes vom 18. März 2005[^2] (ZG),
 
 verordnet:
 
 ###### Art. 1 Gegenstand
 
-Diese Verordnung regelt den Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten (Geräte) durch die Eidgenössische Zollverwaltung (Zollverwaltung).
+Diese Verordnung regelt den Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten (Geräte) durch das Bundesamt für Zoll und Grenzsicherheit (BAZG).
 
 ###### Art. 2 Zulässige Geräte
 
 <sup>1</sup>
 
-Die Zollverwaltung kann Geräte einsetzen, die:
+Das BAZG kann Geräte einsetzen, die:
 
 - a. visuelle Signale aufnehmen und aufzeichnen (Fotokameras, Videogeräte, Wärmebildgeräte, Infrarotgeräte oder Bewegungsmelder);
 - b. akustische Signale aufnehmen und aufzeichnen (Tonbildgeräte oder Geräuschmelder);
@@ -70,14 +70,14 @@ Die Geräte nach Artikel 2 Absatz 1 Buchstaben a und b dürfen eingesetzt werden
 
 ###### Art. 6 Zuständigkeit für den Einsatz
 
-Die Chefin oder der Chef eines Zollkreises, des Grenzwachtkorps sowie der Hauptabteilung Zollfahndung entscheiden in ihrem jeweiligen Zuständigkeitsbereich:[^2]
+Die Chefin oder der Chef eines Zollkreises, des Grenzwachtkorps sowie der Hauptabteilung Zollfahndung entscheiden in ihrem jeweiligen Zuständigkeitsbereich:[^3]
 
 - a. über den Einsatz der Geräte;
 - b. über die Art der einzusetzenden Geräte.
 
 ###### Art. 7 Aufbewahrung von Aufzeichnungen
 
-<sup>1</sup> Die Aufzeichnungen dürfen während eines Monats aufbewahrt werden. Nach diesem Zeitpunkt sind sie zu vernichten.[^3]
+<sup>1</sup> Die Aufzeichnungen dürfen während eines Monats aufbewahrt werden. Nach diesem Zeitpunkt sind sie zu vernichten.[^4]
 
 <sup>2</sup> Soweit abzuklären ist, ob ein Verwaltungsstrafverfahren wegen Zollwiderhandlungen eröffnet wird oder ob die Aufzeichnungen herauszugeben sind, können die Aufzeichnungen über die Frist nach Absatz 1 hinaus aufbewahrt werden.
 
@@ -85,15 +85,15 @@ Die Chefin oder der Chef eines Zollkreises, des Grenzwachtkorps sowie der Haupta
 
 <sup>1</sup>
 
-Die Zollverwaltung darf im Einzelfall Aufzeichnungen herausgeben:
+Das BAZG darf im Einzelfall Aufzeichnungen herausgeben:
 
 - a. bei unerlaubten Grenzübertritten von Personen: den zuständigen Bundesbehörden sowie den für die Strafverfolgung zuständigen kantonalen Behörden;
 - b. bei Gefahren für die Sicherheit im grenzüberschreitenden Verkehr und bei der Überwachung von Zollfreilagern: den für den Vollzug der jeweiligen nichtzollrechtlichen Erlasse des Bundes zuständigen eidgenössischen oder kantonalen Verwaltungsbehörden sowie den für die Strafverfolgung zuständigen eidgenössischen oder kantonalen Behörden;
 - c. bei Fahndungen nach Personen, Fahrzeugen und Gegenständen: den zuständigen eidgenössischen und kantonalen Behörden sowie den für die Strafverfolgung zuständigen eidgenössischen oder kantonalen Behörden;
 - d. bei der Überwachung von Räumen mit Wertsachen: den zuständigen Bundesbehörden sowie den für die Strafverfolgung zuständigen eidgenössischen oder kantonalen Behörden;
-- e. bei der Überwachung von Räumen mit abgeführten oder vorläufig festgenommenen Personen: den zuständigen eidgenössischen oder kantonalen Gerichts- und Verwaltungsbehörden zur Beurteilung von Ansprüchen nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^4] sowie zur Abwehr von Verfahren gegen das Personal der Zollverwaltung.
+- e. bei der Überwachung von Räumen mit abgeführten oder vorläufig festgenommenen Personen: den zuständigen eidgenössischen oder kantonalen Gerichts- und Verwaltungsbehörden zur Beurteilung von Ansprüchen nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^5] sowie zur Abwehr von Verfahren gegen das Personal des BAZG.
 
-<sup>2</sup> Sie kann Informationen aufgrund des Einsatzes der Geräte sowie Aufzeichnungen zur Aufklärung von Verbrechen und Vergehen den zuständigen eidgenössischen oder kantonalen Strafverfolgungsbehörden bekannt- bzw. herausgeben (Art. 112 und 114 ZG).
+<sup>2</sup> Es kann Informationen aufgrund des Einsatzes der Geräte sowie Aufzeichnungen zur Aufklärung von Verbrechen und Vergehen den zuständigen eidgenössischen oder kantonalen Strafverfolgungsbehörden bekannt- bzw. herausgeben (Art. 112 und 114 ZG).
 
 ###### Art. 9 Zuständigkeit zur Herausgabe von Aufzeichnungen
 
@@ -105,9 +105,9 @@ Die Zollverwaltung darf im Einzelfall Aufzeichnungen herausgeben:
 - b. die Zollkreisdirektionen;
 - c. die Kommandos der Grenzwachtregionen.
 
-<sup>2</sup> Über die Herausgabe an ausländische Behörden (Art. 113 ZG) entscheidet die Oberzolldirektion.
+<sup>2</sup> Über die Herausgabe an ausländische Behörden (Art. 113 ZG) entscheidet das BAZG.
 
-###### Art. 9a[^5] Einsatz fest installierter Geräte durch die Polizeibehörden
+###### Art. 9a[^6] Einsatz fest installierter Geräte durch die Polizeibehörden
 
 <sup>1</sup> Fest installierte Geräte nach Artikel 2 Absatz 1 Buchstabe a dürfen durch die zuständigen Polizeibehörden im Territorium des jeweiligen Kantons eingesetzt werden.
 
@@ -115,9 +115,9 @@ Die Zollverwaltung darf im Einzelfall Aufzeichnungen herausgeben:
 
 ###### Art. 10 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der von Aufzeichnungen betroffenen Personen, insbesondere das Auskunfts- und Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^6] über den Datenschutz und seinen Ausführungsbestimmungen.[^7]
+<sup>1</sup> Die Rechte der von Aufzeichnungen betroffenen Personen, insbesondere das Auskunfts- und Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^7] über den Datenschutz und seinen Ausführungsbestimmungen.[^8]
 
-<sup>2</sup> Entsprechende Gesuche sind an die Oberzolldirektion zu richten.
+<sup>2</sup> Entsprechende Gesuche sind an das BAZG zu richten.
 
 ###### Art. 11 Sicherheitsmassnahmen
 
@@ -125,17 +125,18 @@ Aufzeichnungen sind sicher aufzubewahren und gegen missbräuchliche Verwendung o
 
 ###### Art. 12 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Oktober 1994[^8] über die Geländeüberwachung mit Videogeräten wird aufgehoben.
+Die Verordnung vom 26. Oktober 1994[^9] über die Geländeüberwachung mit Videogeräten wird aufgehoben.
 
 ###### Art. 13 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-[^1]: SR 631.0
-[^2]: Fassung gemäss Anhang Ziff. 2 der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
-[^3]: Fassung gemäss Art. 16 der Datenbearbeitungsverordnung für die EZV vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
-[^4]: SR 170.32
-[^5]: Eingefügt durch Art. 16 der Datenbearbeitungsverordnung für die EZV vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
-[^6]: SR 235.1
-[^7]: Fassung gemäss Art. 16 der Datenbearbeitungsverordnung für die EZV vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
-[^8]: [AS 1994 2471, 2005 1101]
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 631.0
+[^3]: Fassung gemäss Anhang Ziff. 2 der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
+[^4]: Fassung gemäss Art. 16 der Datenbearbeitungsverordnung für die EZV vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
+[^5]: SR 170.32
+[^6]: Eingefügt durch Art. 16 der Datenbearbeitungsverordnung für die EZV vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
+[^7]: SR 235.1
+[^8]: Fassung gemäss Art. 16 der Datenbearbeitungsverordnung für die EZV vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
+[^9]: [AS 1994 2471; 2005 1101]

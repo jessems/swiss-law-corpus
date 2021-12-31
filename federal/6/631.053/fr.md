@@ -4,32 +4,32 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Ordonnance du 4 avril 2007 régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-257-20190101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-257-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
 631.053
 
-Ordonnance <br>régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Administration fédérale des douanes
+Ordonnance <br>régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières**[^1]**
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2019)
+du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 108, al. 2, de la loi du 18 mars 2005 sur les douanes (LD)[^1],
+vu l’art. 108, al. 2, de la loi du 18 mars 2005 sur les douanes (LD)[^2],
 
 arrête:
 
 ###### Art. 1 Objet
 
-La présente ordonnance règle l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance (appareils) par l’Administration fédérale des douanes (administration des douanes).
+La présente ordonnance règle l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance (appareils) par l’Office fédéral de la douane et de la sécurité des frontières (OFDF).
 
 ###### Art. 2 Appareils autorisés
 
 <sup>1</sup>
 
-L’administration des douanes peut utiliser des appareils qui:
+L’OFDF peut utiliser des appareils qui:
 
 - a. captent et enregistrent des signaux visuels (appareils photos, appareils vidéo, appareils à image thermique, appareils infrarouge ou détecteurs de mouvement);
 - b. captent et enregistrent des signaux acoustiques (appareils d’enregistrement de vidéogrammes ou détecteurs de bruit);
@@ -70,14 +70,14 @@ Les appareils visés à l’art. 2, al. 1, let. a et b, peuvent être utilisés:
 
 ###### Art. 6 Compétences en matière d’utilisation
 
-Le chef d’un arrondissement des douanes, le chef du Corps des gardes-frontière et le chef de la division principale Antifraude douanière décident dans leur domaine de compétence:[^2]
+Le chef d’un arrondissement des douanes, le chef du Corps des gardes-frontière et le chef de la division principale Antifraude douanière décident dans leur domaine de compétence:[^3]
 
 - a. de l’utilisation des appareils;
 - b. du genre d’appareils à utiliser.
 
 ###### Art. 7 Relevés
 
-<sup>1</sup> Les relevés peuvent être conservés pendant un mois. A l’issue de ce délai, ils sont détruits.
+<sup>1</sup> Les relevés peuvent être conservés pendant un mois. À l’issue de ce délai, ils sont détruits.
 
 <sup>2</sup> Les relevés peuvent être conservés au-delà du délai prévu à l’al. 1 si la question de l’ouverture d’une procédure pénale administrative pour infractions douanières ou de leur remise n’est pas tranchée.
 
@@ -85,15 +85,15 @@ Le chef d’un arrondissement des douanes, le chef du Corps des gardes-frontièr
 
 <sup>1</sup>
 
-L’administration des douanes peut remettre les relevés dans des cas d’espèce:
+L’OFDF peut remettre les relevés dans des cas d’espèce:
 
 - a. en cas de franchissement illégal de la frontière par des personnes, à l’autorité fédérale compétente et aux autorités cantonales compétentes en matière de poursuite pénale;
 - b. en cas de risques pour la sécurité du trafic transfrontière et de surveillance de dépôts francs sous douane, aux autorités administratives fédérales ou cantonales chargées de l’exécution des actes législatifs de la Confédération autres que douaniers et aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale;
 - c. en cas de recherches de personnes, de véhicules et d’objets, aux autorités fédérales ou cantonales compétentes et aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale;
 - d. en cas de surveillance de locaux où sont gardées des valeurs, à l’autorité fédérale compétente et aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale;
-- e. en cas de surveillance de locaux où sont gardées des personnes conduites au poste de douane ou arrêtées provisoirement, aux autorités judiciaires et administratives fédérales ou cantonales habilitées à l’examen des réclamations en vertu de la loi du 14 mars 1958 sur la responsabilité[^3] et à la défense dans le cadre de procédures ouvertes contre le personnel de l’administration des douanes.
+- e. en cas de surveillance de locaux où sont gardées des personnes conduites au poste de douane ou arrêtées provisoirement, aux autorités judiciaires et administratives fédérales ou cantonales habilitées à l’examen des réclamations en vertu de la loi du 14 mars 1958 sur la responsabilité[^4] et à la défense dans le cadre de procédures ouvertes contre le personnel de l’administration des douanes.
 
-<sup>2</sup> Elle peut communiquer ou remettre des informations recueillies grâce à l’utilisation d’appareils ainsi que des relevés aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale en vue de l’élucidation de crimes et de délits (art. 112 et 114 LD).
+<sup>2</sup> Il peut communiquer ou remettre des informations recueillies grâce à l’utilisation d’appareils ainsi que des relevés aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale en vue de l’élucidation de crimes et de délits (art. 112 et 114 LD).
 
 ###### Art. 9 Compétences en matière de remise de relevés
 
@@ -107,7 +107,7 @@ Se prononcent sur la remise de relevés aux autorités fédérales ou cantonales
 
 <sup>2</sup> La Direction générale des douanes se prononce sur la remise aux autorités étrangères (art. 113 LD).
 
-###### Art. 9a[^4] Utilisation d’appareils fixes par les autorités policières
+###### Art. 9a[^5] Utilisation d’appareils fixes par les autorités policières
 
 <sup>1</sup> Les appareils visés à l’art. 2, al. 1, let. a, qui sont installés de manière fixe peuvent être utilisés par les autorités policières compétentes sur le territoire du canton concerné.
 
@@ -115,7 +115,7 @@ Se prononcent sur la remise de relevés aux autorités fédérales ou cantonales
 
 ###### Art. 10 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées par les relevés, en particulier le droit d’accès aux données et le droit à leur destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^5] et ses dispositions d’exécution.
+<sup>1</sup> Les droits des personnes concernées par les relevés, en particulier le droit d’accès aux données et le droit à leur destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^6] et ses dispositions d’exécution.
 
 <sup>2</sup> Les demandes doivent être présentées à la Direction générale des douanes.
 
@@ -125,15 +125,16 @@ Les relevés doivent être conservés en lieu sûr et être protégés contre to
 
 ###### Art. 12 Abrogation du droit en vigueur
 
-L’ordonnance du 26 octobre 1994 réglant la surveillance de la frontière verte au moyen d’appareils vidéo[^6] est abrogée.
+L’ordonnance du 26 octobre 1994 réglant la surveillance de la frontière verte au moyen d’appareils vidéo[^7] est abrogée.
 
 ###### Art. 13 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2007.
 
-[^1]: RS 631.0
-[^2]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
-[^3]: RS 170.32
-[^4]: Introduit par l’art. 16 de l’O du 23 août 2017 sur le traitement des données dans l’AFD, en vigueur depuis le 1er oct. 2017 (RO 2017 4891).
-[^5]: RS 235.1
-[^6]: [RO 1994 2471, 2005 1101]
+[^1]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^2]: RS 631.0
+[^3]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
+[^4]: RS 170.32
+[^5]: Introduit par l’art. 16 de l’O du 23 août 2017 sur le traitement des données dans l’AFD, en vigueur depuis le 1er oct. 2017 (RO 2017 4891).
+[^6]: RS 235.1
+[^7]: [RO 1994 2471; 2005 1101]
