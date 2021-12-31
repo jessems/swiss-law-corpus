@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Lescha federala dals 20 da december 2019 davart la protecziun da la populaziun e davart la protecziun civila (LPPCi)"
 short: "LPPCi"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-2020-887-20210101-rm-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2020-887-20220101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la protecziun da la populaziun e davart la protecziun 
 
 (LPPCi)
 
-dals 20 da december 2019 (versiun dal 1. da schaner 2021)
+dals 20 da december 2019 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1094,7 +1094,7 @@ Per organisar las instrucziuns elavura il UFPP las datas persunalas dals partici
 
 <sup>4</sup> Las datas tenor l’alinea 3 vegnan tegnidas en salv durant 5 onns suenter la relaschada da l’obligaziun da far servetsch da protecziun civila e vegnan lura destruidas.
 
-<sup>5</sup> Per ademplir lur incumbensas da controlla èn il UFPP ed ils chantuns autorisads da duvrar sistematicamain il numer d’assicuranza tenor l’artitgel 50*c* da la Lescha federala dals 20 da december 1946[^13] davart l’assicuranza per vegls e survivents da las persunas, da las qualas els elavuran datas.
+<sup>5</sup> …[^13]
 
 ###### Art. 94 Communicaziun da datas
 
@@ -1178,9 +1178,9 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^10]: SR 0.518.521
 [^11]: SR 220
 [^12]: SR 220
-[^13]: SR 831.10
+[^13]: Abolì tras la cifra 17 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
 [^14]: SR 833.1
 [^15]: AS 2003 4187
 [^16]: COCF dals 11 da nov. 2020
-[^17]: [AS 2003 4187 4327, 2005 2881 cifra II al. 1 lit. c, 2006 2197 agiunta cifra 47, 2009 6617 agiunta cifra 3, 2010 6015 agiunta cifra 4, 2011 5891, 2014 3545 art. 23, 2015 187, 2016 4277 agiunta cifra 7, 2018 5343 agiunta cifra 7]
+[^17]: [AS 2003 4187, 4327; 2005 2881 cifra II al. 1 lit. c; 2006 2197 agiunta cifra 47; 2009 6617 agiunta cifra 3; 2010 6015 agiunta cifra 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 agiunta cifra 7; 2018 5343 agiunta cifra 7]
 [^18]: Las midadas pon vegnir consultadas en la AS 2020 4995.

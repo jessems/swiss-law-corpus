@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Legge federale del 20 dicembre 2019 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-887-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-887-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione della popolazione<br>e sulla protezione civil
 
 (LPPC)
 
-del 20 dicembre 2019 (Stato 1° gennaio 2021)
+del 20 dicembre 2019 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1092,7 +1092,7 @@ Per organizzare i servizi d’istruzione, l’UFPP tratta i dati personali rigua
 
 <sup>4</sup> Dopo il proscioglimento dall’obbligo di prestare servizio di protezione civile, i dati di cui al capoverso 3 sono conservati per cinque anni e poi distrutti.
 
-<sup>5</sup> Per adempiere i loro compiti di controllo, l’UFPP e i Cantoni sono autorizzati a utilizzare sistematicamente il numero di assicurato di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^13] sull’assicurazione per la vecchiaia e per i superstiti delle persone di cui trattano i dati personali.
+<sup>5</sup> ...[^13]
 
 ###### Art. 94 Comunicazione di dati
 
@@ -1176,7 +1176,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^10]: RS 0.518.521
 [^11]: RS 220
 [^12]: RS 220
-[^13]: RS 831.10
+[^13]: Abrogato dall’all. n. 17 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^14]: RS 833.1
 [^15]: RU 2003 4187
 [^16]: DCF dell’11 nov. 2020.
