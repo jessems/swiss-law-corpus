@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043"
 title: "Bundesgesetz vom 19. Juni 1992 über die Militärversicherung (MVG)"
 short: "MVG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Militärversicherung
 
 (MVG)
 
-vom 19. Juni 1992 (Stand am 1. Januar 2021)
+vom 19. Juni 1992 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -755,9 +755,9 @@ Ehegatten- und Waisenrenten bei ungenügenden Vorsorgeleistungen nach Artikel 54
 
 <sup>2</sup> Der Bundesrat kann die Führung der Militärversicherung der Schweizerischen Unfallversicherungsanstalt (SUVA) übertragen.[^138]
 
-<sup>3</sup> Die an der Durchführung der Militärversicherung Beteiligten sind berechtigt, die Versichertennummer der AHV nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946[^139] über die Alters- und Hinterlassenenversicherung für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.[^140]
+<sup>3</sup> ...[^139]
 
-###### Art. 82[^141] Finanzierung
+###### Art. 82[^140] Finanzierung
 
 <sup>1</sup> Der Bund trägt die Kosten der Militärversicherung, soweit sie nicht durch Prämien von Versicherten und durch Regresseinnahmen gedeckt sind.
 
@@ -765,15 +765,15 @@ Ehegatten- und Waisenrenten bei ungenügenden Vorsorgeleistungen nach Artikel 54
 
 <sup>3</sup> Die Vergütung an die SUVA unterliegt nicht der Mehrwertsteuer.
 
-###### Art. 82a[^142] Haftung für Schäden
+###### Art. 82a[^141] Haftung für Schäden
 
-<sup>1</sup> Ersatzforderungen nach Artikel 78 ATSG[^143] sind bei der Militärversicherung geltend zu machen; diese entscheidet darüber durch Verfügung.
+<sup>1</sup> Ersatzforderungen nach Artikel 78 ATSG[^142] sind bei der Militärversicherung geltend zu machen; diese entscheidet darüber durch Verfügung.
 
-<sup>2</sup> Wird die Militärversicherung von der SUVA geführt, so sind Ersatzforderungen nach Artikel 78 ATSG bei der SUVA geltend zu machen; diese entscheidet darüber durch Verfügung.[^144]
+<sup>2</sup> Wird die Militärversicherung von der SUVA geführt, so sind Ersatzforderungen nach Artikel 78 ATSG bei der SUVA geltend zu machen; diese entscheidet darüber durch Verfügung.[^143]
 
-# 5. Kapitel: Besondere Bestimmungen zum Verfahren und zur Rechtspflege[^145]
+# 5. Kapitel: Besondere Bestimmungen zum Verfahren und zur Rechtspflege[^144]
 
-## 1. Abschnitt: Besondere Meldepflichten[^146]
+## 1. Abschnitt: Besondere Meldepflichten[^145]
 
 ###### Art. 83 Meldepflicht der Anspruchsberechtigten
 
@@ -781,84 +781,82 @@ Ehegatten- und Waisenrenten bei ungenügenden Vorsorgeleistungen nach Artikel 54
 
 <sup>2</sup> Der Versicherte hat nach dem Dienst jede mit diesem in Zusammenhang gebrachte Gesundheitsschädigung einem Arzt, Zahnarzt oder Chiropraktor zu melden. Solange diese Meldung aussteht, braucht die Militärversicherung auf ein Begehren nicht einzutreten.
 
-<sup>3</sup> ...[^147]
+<sup>3</sup> ...[^146]
 
-<sup>4</sup> Soweit der Militärversicherung durch vorsätzliche Verletzung von Meldepflichten des Leistungsansprechers nach den Absätzen 1 und 2 sowie nach Artikel 31 ATSG[^148] erhöhte Kosten erwachsen, können die Leistungen entsprechend gekürzt werden.[^149]
+<sup>4</sup> Soweit der Militärversicherung durch vorsätzliche Verletzung von Meldepflichten des Leistungsansprechers nach den Absätzen 1 und 2 sowie nach Artikel 31 ATSG[^147] erhöhte Kosten erwachsen, können die Leistungen entsprechend gekürzt werden.[^148]
 
 ###### Art. 84 Meldepflicht des Arztes, Zahnarztes oder Chiropraktors
 
 Kommt zwischen einer Gesundheitsschädigung und geleistetem Dienst ein Zusammenhang in Betracht, so ist der konsultierte Arzt, Zahnarzt oder Chiropraktor verpflichtet, den Fall sofort der Militärversicherung anzumelden. Er muss den Fall insbesondere anmelden, wenn der Patient oder seine Angehörigen es verlangen. Versäumt der Arzt, Zahnarzt oder Chiropraktor diese Meldepflicht, so haftet er für die Folgen.
 
-## 2. Abschnitt: Besonderheiten des Verfahrens[^150]
+## 2. Abschnitt: Besonderheiten des Verfahrens[^149]
 
-###### Art. 85–87[^151]
+###### Art. 85–87[^150]
 
-###### Art. 88[^152] Zeugeneinvernahme
+###### Art. 88[^151] Zeugeneinvernahme
 
-Auskunftspflichtige Dritte können von der Militärversicherung zur Ablegung eines förmlichen Zeugnisses verpflichtet werden. Dies gilt auch, wenn der Leistungsansprecher die Ermächtigung nach Artikel 28 Absatz 3 ATSG[^153] nicht erteilt hat.
+Auskunftspflichtige Dritte können von der Militärversicherung zur Ablegung eines förmlichen Zeugnisses verpflichtet werden. Dies gilt auch, wenn der Leistungsansprecher die Ermächtigung nach Artikel 28 Absatz 3 ATSG[^152] nicht erteilt hat.
 
-###### Art. 89–92[^154]
+###### Art. 89–92[^153]
 
-###### Art. 93[^155] Gutachten (Art. 44 ATSG[^156])
-
-Können sich die Militärversicherung und der Gesuchsteller oder seine Angehörigen über den Gutachter nicht einigen, so erlässt die Militärversicherung eine selbstständig anfechtbare Zwischenverfügung.
+###### Art. 93[^154]
 
 ###### Art. 94 Einstweilige Anordnungen
 
 Die Militärversicherung trifft bis zum Abschluss des Erhebungsverfahrens die notwendigen einstweiligen Anordnungen für die zweckmässige Behandlung, Beobachtung und Kontrolle des Gesuchstellers. Sie nimmt dabei auf die Wünsche des Gesuchstellers, gegebenenfalls seiner Angehörigen, sowie auf den Vorschlag des behandelnden Arztes angemessen Rücksicht.
 
-###### Art. 94a[^157] Bearbeiten von Personendaten
+###### Art. 94a[^155] Bearbeiten von Personendaten
 
-Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:[^158]
+Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:[^156]
 
 - a. Leistungsansprüche zu beurteilen sowie Leistungen zu berechnen, zu gewähren und mit Leistungen anderer Sozialversicherungen zu koordinieren;
 - b. Versicherungsbeiträge zu berechnen und zu erheben;
 - c. ein Rückgriffsrecht gegenüber einem haftpflichtigen Dritten geltend zu machen;
 - d. Statistiken zu führen;
-- e.[^159] die Versichertennummer der AHV zuzuweisen oder zu verifizieren.
+- e.[^157] die AHV-Nummer[^158] zuzuweisen oder zu verifizieren.
 
-###### Art. 94b[^160]
+###### Art. 94b[^159]
 
-###### Art. 95[^161]
+###### Art. 95[^160]
 
-###### Art. 95a[^162] Datenbekanntgabe
+###### Art. 95a[^161] Datenbekanntgabe
 
 <sup>1</sup>
 
-Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG[^163] bekannt geben:[^164]
+Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG[^162] bekannt geben:[^163]
 
 - a. Organen einer anderen Sozialversicherung, wenn sich in Abweichung von Artikel 32 Absatz 2 ATSG eine Pflicht zur Bekanntgabe aus einem Bundesgesetz ergibt;
-- a<sup>bis</sup>.[^165] Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
-- b. den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959[^166] über den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten Gesetzes;
-- c. den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^167];
+- a<sup>bis</sup>.[^164] Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der AHV-Nummer;
+- b. den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959[^165] über den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten Gesetzes;
+- c. den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^166];
 - d. der Untergruppe Sanität, wenn die Daten für die Erfüllung der Aufgaben der sanitärischen Untersuchungskommission erforderlich sind;
 - e. den Vertrauensärzten und -ärztinnen des Zivilschutzes und des Schweizerischen Korps für humanitäre Hilfe, wenn die Daten für die Beurteilung der Diensttauglichkeit einer Person erforderlich sind;
 - f. dem Ärztlichen Dienst der allgemeinen Bundesverwaltung und dem Fliegerärztlichen Institut, wenn die Daten für Abklärungen betreffend beruflich Versicherte (Art. 1*a* Abs. 1 Bst. b) oder Militärpiloten erforderlich sind;
 - g. Hilfeorganisationen für Angehörige der Armee und ihre Familie, wenn die Daten für die Beurteilung von Unterstützungsbegehren erforderlich sind;
 - h. den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung eines Verbrechens die Datenbekanntgabe erfordert;
-- [tab] h<sup>bis</sup>.[^168] dem NDB oder den Sicherheitsorganen der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015[^169] gegeben ist;
+- [tab] h<sup>bis</sup>.[^167] dem NDB oder den Sicherheitsorganen der Kantone zuhanden des NDB, wenn eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Artikel 19 Absatz 2 des Nachrichtendienstgesetzes vom 25. September 2015[^168] gegeben ist;
 - i.
   im Einzelfall und auf schriftlich begründetes Gesuch hin:
   - 1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
   - 2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder erbrechtlichen Streitfalles erforderlich sind,
   - 3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
-  - 4. Militärgerichten, nach Artikel 18 des Militärstrafprozesses vom 23. März 1979[^170],
-  - 5. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889[^171] über Schuldbetreibung und Konkurs,
+  - 4. Militärgerichten, nach Artikel 18 des Militärstrafprozesses vom 23. März 1979[^169],
+  - 5. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889[^170] über Schuldbetreibung und Konkurs,
   - 6. Steuerbehörden, wenn die Daten für die Anwendung der Steuergesetze erforderlich sind,
-  - 7.[^172] den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 des Zivilgesetzbuches[^173],
-  - 8.[^174] ...[^175]
+  - 7.[^171] den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 des Zivilgesetzbuches[^172],
+  - 8.[^173] ...[^174]
 
-<sup>2</sup> ...[^176]
+<sup>2</sup> ...[^175]
 
-<sup>3</sup> Daten dürfen in Abweichung von Artikel 33 ATSG auch der zuständigen Steuerbehörde im Rahmen des Meldeverfahrens nach Artikel 19 des Bundesgesetzes vom 13. Oktober 1965[^177] über die Verrechnungssteuer bekannt gegeben werden.[^178]
+<sup>3</sup> Daten dürfen in Abweichung von Artikel 33 ATSG auch der zuständigen Steuerbehörde im Rahmen des Meldeverfahrens nach Artikel 19 des Bundesgesetzes vom 13. Oktober 1965[^176] über die Verrechnungssteuer bekannt gegeben werden.[^177]
 
-<sup>4</sup> Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht werden. Die Anonymität der Versicherten muss gewahrt bleiben.[^179]
+<sup>4</sup> Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht werden. Die Anonymität der Versicherten muss gewahrt bleiben.[^178]
 
-<sup>5</sup> Personendaten, die sich auf während des Dienstes in Erscheinung getretene Schädigungen beziehen, können in Abweichung von Artikel 33 ATSG ausnahmsweise Dritten bekannt gegeben werden, wenn es die Abwendung einer Gefahr für Leben oder Gesundheit erfordert. Überwiegende Privatinteressen müssen gewahrt bleiben.[^180]
+<sup>5</sup> Personendaten, die sich auf während des Dienstes in Erscheinung getretene Schädigungen beziehen, können in Abweichung von Artikel 33 ATSG ausnahmsweise Dritten bekannt gegeben werden, wenn es die Abwendung einer Gefahr für Leben oder Gesundheit erfordert. Überwiegende Privatinteressen müssen gewahrt bleiben.[^179]
 
 <sup>6</sup>
 
-In den übrigen Fällen dürfen in Abweichung von Artikel 33 ATSG Daten an Dritte wie folgt bekannt gegeben werden:[^181]
+In den übrigen Fällen dürfen in Abweichung von Artikel 33 ATSG Daten an Dritte wie folgt bekannt gegeben werden:[^180]
 
 - a. nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
 - b. Personendaten, sofern die betroffene Person im Einzelfall schriftlich eingewilligt hat oder, wenn das Einholen der Einwilligung nicht möglich ist, diese nach den Umständen als im Interesse des Versicherten vorausgesetzt werden darf.
@@ -869,24 +867,24 @@ In den übrigen Fällen dürfen in Abweichung von Artikel 33 ATSG Daten an Dritt
 
 <sup>9</sup> Die Daten werden in der Regel schriftlich und kostenlos bekannt gegeben. Der Bundesrat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige Arbeiten erforderlich sind.
 
-###### Art. 95b[^182] Zugang durch Abrufverfahren
+###### Art. 95b[^181] Zugang durch Abrufverfahren
 
 Die Militärversicherung hat, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben notwendig ist, durch Abrufverfahren Zugang zu den Personendaten:
 
 - a. des Personalinformationssystems der Armee;
 - b. des Medizinischen Informationssystems der Armee.
 
-###### Art. 96–103[^183]
+###### Art. 96–103[^182]
 
-## 3. Abschnitt: ...[^184]
+## 3. Abschnitt: ...[^183]
 
-###### Art. 104[^185]
+###### Art. 104[^184]
 
-###### Art. 105[^186]
+###### Art. 105[^185]
 
-###### Art. 106[^187]
+###### Art. 106[^186]
 
-###### Art. 107[^188]
+###### Art. 107[^187]
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -906,13 +904,13 @@ Versicherungsfälle, die im Zeitpunkt des Inkrafttretens dieses Gesetzes noch h�
 
 War eine Gesundheitsschädigung nach altem Recht nicht versichert, so sind Spätfolgen und Rückfälle auch nach neuem Recht nicht versichert.
 
-###### Art. 111[^189]
+###### Art. 111[^188]
 
 ###### Art. 112 Altrechtliche Invalidenrenten
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Invalidenrenten werden weiterhin nach dem alten Recht ausgerichtet. Vorbehalten bleibt die Revision nach Artikel 17 ATSG[^190].[^191]
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Invalidenrenten werden weiterhin nach dem alten Recht ausgerichtet. Vorbehalten bleibt die Revision nach Artikel 17 ATSG[^189].[^190]
 
-<sup>2</sup> ...[^192]
+<sup>2</sup> ...[^191]
 
 ###### Art. 113 Altrechtliche Integritätsschadenrenten
 
@@ -924,15 +922,15 @@ War eine Gesundheitsschädigung nach altem Recht nicht versichert, so sind Spät
 
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Hinterlassenenrenten werden weiterhin nach dem alten Recht ausgerichtet.
 
-###### Art. 114a[^193]
+###### Art. 114a[^192]
 
-###### Art. 115[^194]
+###### Art. 115[^193]
 
 ###### Art. 116 Steuerfreiheit
 
-Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Invaliden- und Hinterlassenenrenten dürfen durch den Bund, die Kantone und die Gemeinden nicht mit einer direkten Steuer vom Einkommen und vom Vermögen belegt werden. Dies gilt auch für die zu diesem Zeitpunkt laufenden Invalidenrenten, welche in eine Altersrente umgewandelt werden[^195].
+Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Invaliden- und Hinterlassenenrenten dürfen durch den Bund, die Kantone und die Gemeinden nicht mit einer direkten Steuer vom Einkommen und vom Vermögen belegt werden. Dies gilt auch für die zu diesem Zeitpunkt laufenden Invalidenrenten, welche in eine Altersrente umgewandelt werden[^194].
 
-###### Art. 117–118[^196]
+###### Art. 117–118[^195]
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -942,9 +940,9 @@ Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Invaliden- und Hin
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1994[^197]
+Datum des Inkrafttretens: 1. Januar 1994[^196]
 
-# Schlussbestimmungen zur Änderung vom 17. Juni 2005<sup>[^198]</sup>
+# Schlussbestimmungen zur Änderung vom 17. Juni 2005<sup>[^197]</sup>
 
 <sup>1</sup> Invaliden-, Umschulungs- und Integritätsschadenrenten, über die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung noch nicht verfügt wurde, werden nach dem neuen Recht festgesetzt.
 
@@ -954,13 +952,13 @@ Anhang
 
 # Aufhebung und Änderung bisherigen Rechts
 
-## 1. Bundesgesetz vom 20. September 1949[^199] <br>über die Militärversicherung
+## 1. Bundesgesetz vom 20. September 1949[^198] <br>über die Militärversicherung
 
 Aufgehoben
 
 ## 2.–8.
 
-...[^200]
+...[^199]
 
 [^1]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 [^2]: [BS 1 3; AS 1959 912]. Diesen Bestimmungen entsprechen die Art. 59 Abs. 5, 60 Abs. 1 und 2, 61 Abs. 5, 68 Abs. 3 und 117 der BV vom 18. April 1999 (SR 101).
@@ -1100,65 +1098,64 @@ Aufgehoben
 [^136]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^137]: Amt aufgrund des Transfers der Militärversicherung an die SUVA heute aufgelöst.
 [^138]: Fassung gemäss Ziff. I 1 des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881; BBl 2004 2851).
-[^139]: SR 831.10
-[^140]: Eingefügt durch Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^141]: Fassung gemäss Ziff. I 1 des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881; BBl 2004 2851).
-[^142]: Eingefügt durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^143]: SR 830.1
-[^144]: Eingefügt durch Ziff. I 1 des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881; BBl 2004 2851).
+[^139]: Eingefügt durch Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer) (AS 2007 5259; BBl 2006 501). Aufgehoben durch Anhang Ziff. 33 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^140]: Fassung gemäss Ziff. I 1 des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881; BBl 2004 2851).
+[^141]: Eingefügt durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^142]: SR 830.1
+[^143]: Eingefügt durch Ziff. I 1 des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881; BBl 2004 2851).
+[^144]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^145]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^146]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^147]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^148]: SR 830.1
+[^146]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^147]: SR 830.1
+[^148]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 [^149]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^150]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^151]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^152]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^153]: SR 830.1
-[^154]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^155]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^156]: SR 830.1
-[^157]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2765; BBl 2000 255).
-[^158]: Fassung gemäss Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^159]: Eingefügt durch Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^160]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2765; BBl 2000 255). Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^161]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^162]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2765; BBl 2000 255).
-[^163]: SR 830.1
-[^164]: Fassung gemäss Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^165]: Eingefügt durch Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^166]: SR 661
-[^167]: SR 431.01
-[^168]: Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 19 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^169]: SR 121
-[^170]: SR 322.1
-[^171]: SR 281.1
-[^172]: Eingefügt durch Anhang Ziff. 30 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^173]: SR 210
-[^174]: Eingefügt durch Anhang Ziff. 13 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 19 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^175]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^176]: Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^177]: SR 642.21
+[^150]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^151]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^152]: SR 830.1
+[^153]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^154]: Aufgehoben durch Anhang Ziff. 6 des BG vom 19. Juni 2020 (Weiterentwicklung der IV), mit Wirkung seit 1. Jan. 2022 (AS 2021 705; BBl 2017 2535).
+[^155]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2765; BBl 2000 255).
+[^156]: Fassung gemäss Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^157]: Eingefügt durch Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^158]: Ausdruck gemäss Anhang Ziff. 33 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^159]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2765; BBl 2000 255). Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^160]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^161]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2765; BBl 2000 255).
+[^162]: SR 830.1
+[^163]: Fassung gemäss Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^164]: Eingefügt durch Anhang Ziff. 13 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^165]: SR 661
+[^166]: SR 431.01
+[^167]: Eingefügt durch Anhang Ziff. 11 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 19 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^168]: SR 121
+[^169]: SR 322.1
+[^170]: SR 281.1
+[^171]: Eingefügt durch Anhang Ziff. 30 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^172]: SR 210
+[^173]: Eingefügt durch Anhang Ziff. 13 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Aufgehoben durch Anhang Ziff. II 19 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^174]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^175]: Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
+[^176]: SR 642.21
+[^177]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
 [^178]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
 [^179]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
 [^180]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^181]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3453; BBl 2002 803).
-[^182]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2765; BBl 2000 255). Fassung gemäss Anhang Ziff. 4 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
-[^183]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^184]: Aufgehoben durch Anhang Ziff. 7 des BG vom 21. Juni 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^185]: Aufgehoben durch Anhang Ziff. 112 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^186]: Aufgehoben durch Anhang Ziff. 7 des BG vom 21. Juni 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^187]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^188]: Aufgehoben durch Anhang Ziff. 112 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^189]: Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^190]: SR 830.1
-[^191]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^192]: Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^193]: Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 (AS 1994 1390; BBl 1993 II 591). Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^194]: Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^195]: Fassung zweiter Satz gemäss Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^196]: Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^197]: BRB vom 11. Nov. 1993
-[^198]: AS 2005 5427; BBl 2005 759
-[^199]: [AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff. I, 1982 1676 Anhang Ziff. 5 2184 Art. 116, 1990 1882 Anhang Ziff. 9, 1991 362 Ziff. II 414]
-[^200]: Die Änderungen können unter AS 1993 3043 konsultiert werden.
+[^181]: Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2765; BBl 2000 255). Fassung gemäss Anhang Ziff. 4 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+[^182]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^183]: Aufgehoben durch Anhang Ziff. 7 des BG vom 21. Juni 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^184]: Aufgehoben durch Anhang Ziff. 112 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^185]: Aufgehoben durch Anhang Ziff. 7 des BG vom 21. Juni 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^186]: Aufgehoben durch Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^187]: Aufgehoben durch Anhang Ziff. 112 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^188]: Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^189]: SR 830.1
+[^190]: Fassung gemäss Anhang Ziff. 13 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^191]: Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^192]: Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 (AS 1994 1390; BBl 1993 II 591). Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^193]: Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^194]: Fassung zweiter Satz gemäss Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^195]: Aufgehoben durch Ziff. II 44 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^196]: BRB vom 11. Nov. 1993
+[^197]: AS 2005 5427; BBl 2005 759
+[^198]: [AS 1949 1671; 1956 759; 1959 303; 1964 253; 1968 563; 1972 897 Art. 15 Ziff. I; 1982 1676 Anhang Ziff. 5, 2184 Art. 116; 1990 1882 Anhang Ziff. 9; 1991 362 Ziff. II, 414]
+[^199]: Die Änderungen können unter AS 1993 3043 konsultiert werden.
