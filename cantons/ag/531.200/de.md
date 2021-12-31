@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207336/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Gewährleistung der öffentlichen Sicherheit
 (Polizeigesetz, PolG)
-Vom 6. Dezember 2005 (Stand 1. Juli 2021)
+Vom 6. Dezember 2005 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 27 und 89 Abs. 2 lit. a der Verfassung des Kantons Aargau vom
@@ -69,13 +69,10 @@ i)
 die Aufsicht über private Sicherheitsdienste,
 k) * die Antragstellung für Ausreisebeschränkungen gemäss Art. 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom
 21. März 1997 1),
-l) * die Bewilligungen und Massnahmen gemäss Art. 13 des Konkordats über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 2),
+l) * die Bewilligungen und Massnahmen gemäss Art. 13 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 2),
 m) * die Ergreifung von beratenden und präventiven Schutzmassnahmen im Rahmen
 des Bedrohungsmanagements.
-2 Die Kantonspolizei erfüllt im Rahmen von mehrjährigen Vereinbarungen gegen
-kostendeckende Entschädigung qualifizierte und definierte polizeiliche Aufgaben der
-Gemeinden.
+2 Die Kantonspolizei erfüllt im Rahmen von mehrjährigen Vereinbarungen gegen kostendeckende Entschädigung qualifizierte und definierte polizeiliche Aufgaben der Gemeinden.
 3 Der Regierungsrat regelt das Verfahren der Bewilligungen gemäss Absatz 1 lit. l
 durch Verordnung. *
 § 4
@@ -835,7 +832,7 @@ Sache verwertet und die Kosten vom Erlös in Abzug gebracht werden.
 20
 
 531.200
-§ 43a * Berichterstattung 1)
+§ 43a * Berichterstattung *
 1 Die Kantonspolizei und die Polizeikräfte der Gemeinden erstatten dem Regierungsrat regelmässig Bericht über die durch sie angeordneten polizeilichen Massnahmen.
 2 Der Regierungsrat regelt die Einzelheiten der Berichterstattung durch Verordnung.
 
@@ -859,10 +856,6 @@ b) * sie fliehen oder befreit werden, oder
 c) * sie sich selbst töten oder verletzen.
 2 Auf polizeilichen Transporten dürfen Personen, denen die Freiheit entzogen wurde,
 aus Sicherheitsgründen gefesselt werden. *
-
-1)
-
-Inkrafttreten: 1. Januar 2022
 
 21
 
@@ -901,20 +894,18 @@ von Reizstoffen oder Gummigeschossen.
 § 46a * Schutzmassnahmen
 1 Die Kantonspolizei ergreift bei Vorliegen einer Bedrohungslage die notwendigen
 beratenden und präventiven Massnahmen zum Schutz der bedrohten Personen.
-
-22
-
-531.200
 2 Sie erfüllt diese Aufgaben namentlich durch
-
 a)
-
 Einholen von Auskünften über strafrechtliche Verfolgungen und Sanktionen
 bei Gerichten und Strafverfolgungsbehörden, wenn ein hinreichender Verdacht
 bezüglich Gefährlichkeit der gewalttätigen oder drohenden Person besteht,
 b)
 Schlichten im Rahmen ihrer Aufgaben, wenn die Beteiligten vorgängig einwilligen,
+22
+
+531.200
 c)
+
 fallbezogenes Einbeziehen von Expertinnen und Experten vorwiegend aus den
 Bereichen Staatsanwaltschaft, Polizei, Justizvollzug, Psychiatrie und Medizin,
 wobei diese über die durch sie bearbeiteten besonders schützenswerten Personendaten Verschwiegenheit zu wahren haben,
@@ -927,16 +918,18 @@ erfolgt die Information gegenüber der direkt vorgesetzten Stelle, wobei diese
 § 46b * Gefährdungsmeldung
 1 Kantonale, regionale und kommunale Behördenmitglieder und Mitarbeitende dürfen
 der Polizei Gefährdungsmeldungen betreffend Personen erstatten, bei denen eine erhöhte, gegen Drittpersonen gerichtete Gewaltbereitschaft vorliegen könnte.
-2
-Das Melderecht gemäss Absatz 1 steht auch Personen zu, die gemäss § 19 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009 1) dem Berufsgeheimnis unterstehen.
+2 Das Melderecht gemäss Absatz 1 steht auch Personen zu, die gemäss § 19 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009 1) dem Berufsgeheimnis unterstehen.
 3 Die Polizei prüft die Meldungen gemäss den Absätzen 1 und 2 und ergreift die notwendigen Massnahmen.
 § 46c * Gefährderermahnung
 1 Geben Personen Anlass zur Annahme, dass sie eine schwere Straftat begehen werden, kann die Kantonspolizei sie auf ihr Verhalten ansprechen und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren. Zu diesem
 Zweck kann sie Personen unter Hinweis auf die Strafandrohung des Art. 292 des
 Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937 2) vorladen.
 2 Die Ermahnung kann auch schriftlich erfolgen.
-3
-Über die Gefährderermahnung wird ein Protokoll erstellt.
+3 Über die Gefährderermahnung wird ein Protokoll erstellt.
+§ 46d * Meldeauflage
+1 Muss bei einer Person aufgrund konkreter und aktueller Anhaltspunkte davon ausgegangen werden, dass sie eine schwere Straftat begehen wird, kann die Kantonspolizei sie verpflichten, sich für eine bestimmte Dauer, zu bestimmten Zeiten und bei
+einer bestimmten Behörde zu melden.
+2 Die Dauer der Massnahme ist auf sechs Monate begrenzt. Sie kann jeweils um maximal sechs Monate verlängert werden.
 
 1)
 2)
@@ -947,18 +940,17 @@ SR 311.0
 23
 
 531.200
-§ 46d * Meldeauflage
-1 Muss bei einer Person aufgrund konkreter und aktueller Anhaltspunkte davon ausgegangen werden, dass sie eine schwere Straftat begehen wird, kann die Kantonspolizei sie verpflichten, sich für eine bestimmte Dauer, zu bestimmten Zeiten und bei
-einer bestimmten Behörde zu melden.
-2 Die Dauer der Massnahme ist auf sechs Monate begrenzt. Sie kann jeweils um maximal sechs Monate verlängert werden.
-3 Kann die betroffene Person der Verpflichtung nicht nachkommen, hat sie die betreffende Behörde unverzüglich darüber zu informieren und unter Angabe der Gründe um
+3 Kann die betroffene Person der Verpflichtung nicht nachkommen, hat sie die betref-
+
+fende Behörde unverzüglich darüber zu informieren und unter Angabe der Gründe um
 eine Befreiung von der Meldepflicht zu ersuchen. Die betreffende Behörde gewährt
 die Befreiung nur, wenn wichtige und belegte Gründe vorliegen.
 § 46e * Personenschutz ausserhalb eines Strafverfahrens
 1 Die Kantonspolizei kann ausserhalb eines Strafverfahrens Massnahmen zum Schutz
 von Personen treffen.
 2 Sie kann schutzbedürftige Personen insbesondere mit einer Legende gemäss
-Art. 288 Absatz 1 StPO und den dafür notwendigen Urkunden ausstatten. Diese Massnahme bedarf einer Genehmigung durch das Zwangsmassnahmengericht.
+Art. 288 Absatz 1 StPO und den dafür notwendigen Urkunden ausstatten. Diese
+Massnahme bedarf einer Genehmigung durch das Zwangsmassnahmengericht.
 3 Ist die Schutzbedürftigkeit nicht mehr gegeben oder hält sich die gefährdete Person
 nicht an die ihr erteilten Auflagen, hebt die Kantonspolizei die Massnahme auf. Sie
 teilt dem Zwangsmassnahmengericht die Aufhebung einer Massnahme gemäss Absatz 2 mit.
@@ -976,9 +968,6 @@ bis Fr. 5'000.– bestraft. *
 sonstigen Menschenansammlungen einer polizeilichen Wegweisung oder Fernhaltung gemäss § 34 zuwiderhandelt, wird mit Busse bis Fr. 5'000.– bestraft.
 2 Für das Verfahren gelten die Bestimmungen des Strafprozessrechts.
 
-24
-
-531.200
 2.2.4. Rechtsschutz
 § 48
 Rechtsschutz; Allgemeines *
@@ -986,6 +975,10 @@ Rechtsschutz; Allgemeines *
 1bis Gegen Bewilligungsentscheide gemäss Art. 3a des Konkordats über Massnahmen
 gegen Gewalt anlässlich von Sportveranstaltungen können die betroffenen Klubs Beschwerde erheben. *
 2 Das Verfahren richtet sich nach den Bestimmungen des VRPG. *
+
+24
+
+531.200
 § 48a * Rechtsschutz; Beschwerde an das Verwaltungsgericht
 1 Betroffene Personen können bei der zuständigen Kammerpräsidentin oder dem zuständigen Kammerpräsidenten des Verwaltungsgerichts als einziger und letzter kantonaler Instanz Beschwerde gegen folgende polizeiliche Massnahmen erheben:
 a)
@@ -1021,9 +1014,7 @@ f)
 präventive verdeckte Ermittlung gemäss § 35d.
 2 Das Verfahren richtet sich sinngemäss nach den Art. 396 und 397 StPO.
 § 48bis * …
-25
 
-531.200
 2.3. Bearbeitung von Personendaten
 § 49
 Grundsatz
@@ -1031,7 +1022,15 @@ Grundsatz
 zur Erfüllung der gesetzlichen Aufgaben erforderlich ist. *
 2 Privaten, die polizeiliche Aufgaben wahrnehmen, darf der Zugriff auf besonders
 schützenswerte Personendaten nicht gewährt werden.
-3 Es gelten die Bestimmungen des eidgenössischen und kantonalen Datenschutzrechts.
+
+25
+
+531.200
+3 Es gelten
+
+die Bestimmungen des eidgenössischen und kantonalen Datenschutz-
+
+rechts.
 § 50
 Datenbearbeitungs- und Informationssysteme *
 1 Die Polizei kann zur Erfüllung ihrer Aufgaben Datenbearbeitungs- und Informationssysteme mit gemeinsamer Datenhaltung betreiben. *
@@ -1056,6 +1055,10 @@ der Aufgaben erforderlich ist.
 Behörden mitteilen, soweit diese zur Erfüllung ihrer Aufgaben auf diese Information
 angewiesen sind und die Information zum Schutz der gefährdeten Personen oder von
 Dritten erforderlich ist. *
+3 Die Bekanntgabe von polizeilichen Daten an Dritte ist zulässig, soweit dies der Erfüllung der Aufgabe dient und im erklärten oder, wenn eine Erklärung innert nützlicher Frist nicht eingeholt werden kann, vermuteten Interesse der betroffenen Personen
+ist.
+4 Für die Bekanntgabe von polizeilichen Daten an Dritte kann ein Entgelt verlangt
+werden.
 
 1)
 
@@ -1064,12 +1067,6 @@ Dritten erforderlich ist. *
 SAR 251.200
 
 531.200
-3 Die Bekanntgabe von polizeilichen Daten an Dritte ist zulässig, soweit dies der Er-
-
-füllung der Aufgabe dient und im erklärten oder, wenn eine Erklärung innert nützlicher Frist nicht eingeholt werden kann, vermuteten Interesse der betroffenen Personen
-ist.
-4 Für die Bekanntgabe von polizeilichen Daten an Dritte kann ein Entgelt verlangt
-werden.
 § 51a * Datenaustausch mit anderen Kantonen und Bundesbehörden
 1 Die Kantonspolizei kann zum Zweck der Verhinderung und Erkennung von Verbrechen und Vergehen zusammen mit Polizeiorganen anderer Kantone sowie mit Polizeiorganen des Bundes
 a)
@@ -1080,7 +1077,8 @@ polizeiliche Daten automatisch austauschen.
 2 Der Regierungsrat regelt die Grundsätze der Datenverarbeitung sowie die Zugriffsrechte durch Verordnung.
 § 52
 Auskunftsrecht
-1 Das Recht der Betroffenen auf Auskunft über die Bearbeitung persönlicher Daten ist
+1
+Das Recht der Betroffenen auf Auskunft über die Bearbeitung persönlicher Daten ist
 gewährleistet.
 2 Die Auskunft darf nur verweigert werden, wenn dies auf Grund eines überwiegenden
 öffentlichen oder privaten Interesses erforderlich ist und eine eingeschränkte Bekanntgabe nicht möglich oder nicht zumutbar ist.
@@ -1095,20 +1093,17 @@ Aufgaben sowie zu Sicherungs- und Beweiszwecken nicht mehr benötigt werden.
 3 Der Regierungsrat regelt durch Verordnung die Aufbewahrungsfristen der Daten. *
 § 54a * Datenschutzberatung
 1 Die Polizeiorgane benennen innerhalb ihrer Organisationseinheit eine für den Datenschutz zuständige Person.
-
-27
-
-531.200
 2 Die für den Datenschutz zuständige Person hat folgende Aufgaben:
-
 a)
-
 sie berät und unterstützt die Mitarbeitenden der Organisationseinheit bei der
 Bearbeitung von Personendaten hinsichtlich der Einhaltung der Datenschutzvorschriften und der Datensicherheit,
 b) * sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a IDAG vor,
 c)
 sie ist Ansprechperson der beauftragten Person für Öffentlichkeit und Datenschutz.
 
+27
+
+531.200
 2.4. Kostenersatz und Verantwortlichkeit
 § 55
 Abgeltung polizeilicher Leistungen
@@ -1124,8 +1119,7 @@ d)
 der Gesuchstellerin oder dem Gesuchsteller für den Schutz von überwiegend
 privaten Interessen.
 2 Der Umfang des Kostenersatzes entspricht in der Regel den Vollkosten des Aufwands. Der Regierungsrat legt die Ansätze für die kantonalen Gebühren durch Verordnung fest.
-3
-Für die kommunalen Gebühren erlassen die Gemeinden ein Reglement.
+3 Für die kommunalen Gebühren erlassen die Gemeinden ein Reglement.
 § 56
 Verantwortlichkeit
 4 Die Gemeinde haftet für Schädigungen durch Einsätze von beauftragten privaten
@@ -1134,9 +1128,6 @@ Gewährleistung der lokalen Sicherheit.
 5 Personen, die den Polizeiorganen Hilfe geleistet haben und dabei Schaden erleiden,
 können vom zuständigen Gemeinwesen für den erlittenen Schaden entschädigt werden.
 
-28
-
-531.200
 3. Private Sicherheitsdienste
 § 57
 Bewilligungs- und Meldepflicht
@@ -1151,19 +1142,22 @@ die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern und Werttransp
 d)
 die Wahrnehmung von Sicherheitsaufgaben im Auftrag des Kantons oder von
 Gemeinden.
-2
-Die Bewilligung ist erforderlich für Selbständigerwerbende, Personengesellschaften
+2 Die Bewilligung ist erforderlich für Selbständigerwerbende, Personengesellschaften
 und juristische Personen. Die Anstellung von Arbeitnehmerinnen und Arbeitnehmern
 mit Sicherheitsaufgaben unterliegt der Meldepflicht an die Aufsichtsstelle.
 3 Voraussetzungen für die Erteilung der Bewilligung sind die Handlungsfähigkeit und
 der gute Leumund der geschäftsführenden Person.
+
+28
+
+531.200
 4 Die Bewilligung wird durch das zuständige Departement für die Dauer von maximal
+
 vier Jahren mit der Auflage erteilt, dass die vom Kanton anerkannten Qualitätsstandards, insbesondere der Branchen-GAV, eingehalten werden.
 5 Gleichwertige nicht aargauische Bewilligungen werden anerkannt. Über die Anerkennung entscheidet das zuständige Departement.
 § 58
 Aufsicht und Entzug der Bewilligung
-1
-Die Tätigkeit der privaten Sicherheitsdienste unterliegt der Aufsicht der Kantonspolizei.
+1 Die Tätigkeit der privaten Sicherheitsdienste unterliegt der Aufsicht der Kantonspolizei.
 2 Die Bewilligung wird durch das zuständige Departement entzogen, wenn
 a)
 die Voraussetzungen, unter denen sie erteilt worden sind, nicht mehr erfüllt
@@ -1179,10 +1173,6 @@ Verhältnis zur Polizei
 1 Private Sicherheitskräfte verfügen vorbehältlich § 27 Abs. 3 über keine hoheitlichen
 Befugnisse. *
 2 Sie sind bei gemeinsamen Einsätzen zur zumutbaren Zusammenarbeit mit der Polizei verpflichtet.
-
-29
-
-531.200
 § 60
 Tragen von Waffen
 1 Das Tragen von Waffen ist nach Massgabe der Waffengesetzgebung des Bundes
@@ -1192,9 +1182,11 @@ Strafbestimmung
 1 Selbständigerwerbende, Personengesellschaften und juristische Personen werden
 mit Busse bis Fr. 20'000.– bestraft, wenn sie ohne Bewilligung eine der Bewilligungspflicht unterstehende Tätigkeit ausüben oder wenn sie gegen weitere gesetzliche Bestimmungen oder gegen die mit der Bewilligung verbundenen Auflagen und Bedingungen verstossen.
 2 Strafbar ist die vorsätzliche und fahrlässige Begehung.
-3
-Für das Verfahren gelten die Bestimmungen des Strafprozessrechts.
+3 Für das Verfahren gelten die Bestimmungen des Strafprozessrechts.
 
+29
+
+531.200
 3bis Minderheiten mit besonderen Schutzbedürfnissen *
 § 61a * Finanzielle Unterstützung von Minderheiten mit besonderen Schutzbedürfnissen
 1 Der Regierungsrat kann auf Gesuch hin zur Gewährleistung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen finanzielle Unterstützung für Massnahmen zur Verhinderung von Straftaten leisten.
@@ -1214,9 +1206,6 @@ Rechts erhalten, die nicht gewinnorientiert sind und deren regelmässige Aktivit
 im Kanton Aargau Schutz bedürfen.
 5 Im Rahmen der Gesuchstellung haben die Organisationen ihre Finanzen vollumfänglich offen zu legen. Ausgeschlossen sind finanzielle Unterstützungen für Organisationen, die unter massgeblichem Einfluss anderer Staaten, ausländischer Organisationen oder Personen stehen.
 
-30
-
-531.200
 4. Schlussbestimmungen *
 § 62
 Publikation und Inkrafttreten
@@ -1226,14 +1215,22 @@ nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierun
 Aufhebung bisherigen Rechts
 1 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der
 Kantonspolizei vom 8. März 1955 1) aufgehoben.
+
+1)
+
+30
+
+AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
+
+531.200
 § 64
 Änderung bisherigen Rechts
 1 Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember
-1978 2) wird wie folgt geändert:
+1978 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-2 Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958 3) wird wie folgt geändert:
+2 Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-3 Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997 4) wird
+3 Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997 3) wird
 wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 65 *
@@ -1247,31 +1244,24 @@ EICHENBERGER
 Protokollführer
 SCHMID
 
+Angenommen in der Volksabstimmung vom 21. Mai 2006 zusammen mit der Volksinitiative «Mehr Sicherheit für alle!»
+Inkrafttreten: 1. Januar 2007 4)
+
 1)
+
 2)
 
 3)
-
 4)
 
-AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
 AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000
 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
 AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361;
 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
 AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
+RRB vom 3. Mai 2006
 
 31
-
-531.200
-Angenommen in der Volksabstimmung vom 21. Mai 2006 zusammen mit der Volksinitiative «Mehr Sicherheit für alle!»
-Inkrafttreten: 1. Januar 2007 1)
-
-1)
-
-32
-
-RRB vom 3. Mai 2006
 
 531.200
 Änderungstabelle - Nach Beschluss
@@ -1341,6 +1331,8 @@ Beschluss
 08.12.2020
 08.12.2020
 
+32
+
 Inkrafttreten
 01.01.2009
 01.01.2009
@@ -1605,8 +1597,6 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 
-33
-
 531.200
 Beschluss
 08.12.2020
@@ -1677,8 +1667,6 @@ Beschluss
 08.12.2020
 08.12.2020
 
-34
-
 Inkrafttreten
 01.07.2021
 01.07.2021
@@ -1731,7 +1719,7 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
+01.01.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1800,6 +1788,7 @@ Element
 § 40 Abs. 1, lit. c)
 § 40 Abs. 1, lit. d)
 § 43a
+§ 43a
 § 45 Abs. 1
 § 45 Abs. 1, lit. a)
 § 45 Abs. 1, lit. b)
@@ -1815,7 +1804,6 @@ Titel 2.2.2bis
 § 47a
 § 48a
 § 48b
-§ 48bis
 
 Änderung
 geändert
@@ -1869,6 +1857,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -1884,7 +1873,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 
 AGS Fundstelle
 2021/07-03
@@ -1954,6 +1942,8 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 2021/07-03
+
+33
 
 531.200
 Beschluss
@@ -1971,6 +1961,9 @@ Beschluss
 08.12.2020
 08.12.2020
 08.12.2020
+08.12.2020
+
+34
 
 Inkrafttreten
 01.07.2021
@@ -1987,8 +1980,10 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
 
 Element
+§ 48bis
 § 50
 § 50 Abs. 1
 § 50 Abs. 1bis
@@ -2005,6 +2000,7 @@ Titel 4.
 § 65
 
 Änderung
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -2035,8 +2031,7 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 2021/07-03
-
-35
+2021/07-03
 
 531.200
 Änderungstabelle - Nach Paragraph
@@ -2106,8 +2101,6 @@ Titel 2.2.
 § 34 Abs. 1
 § 34 Abs. 1, lit. a)
 
-36
-
 Beschluss
 16.03.2010
 08.12.2020
@@ -2372,6 +2365,8 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 
+35
+
 531.200
 Element
 § 34 Abs. 1, lit. b)
@@ -2408,6 +2403,7 @@ Element
 § 40 Abs. 1, lit. c)
 § 40 Abs. 1, lit. d)
 § 43a
+§ 43a
 § 45 Abs. 1
 § 45 Abs. 1, lit. a)
 § 45 Abs. 1, lit. b)
@@ -2440,7 +2436,8 @@ Titel 2.2.2bis
 § 50 Abs. 3
 § 50a
 § 51 Abs. 2
-§ 51 Abs. 2
+
+36
 
 Beschluss
 08.12.2020
@@ -2459,6 +2456,7 @@ Beschluss
 08.12.2020
 16.03.2010
 16.03.2010
+08.12.2020
 08.12.2020
 08.12.2020
 08.12.2020
@@ -2509,7 +2507,6 @@ Beschluss
 08.12.2020
 09.01.2018
 09.01.2018
-08.12.2020
 
 Inkrafttreten
 01.07.2021
@@ -2546,6 +2543,7 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2578,7 +2576,6 @@ Inkrafttreten
 01.07.2021
 01.08.2018
 01.08.2018
-01.07.2021
 
 Änderung
 geändert
@@ -2615,6 +2612,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -2647,7 +2645,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-aufgehoben
 
 AGS Fundstelle
 2021/07-03
@@ -2666,6 +2663,7 @@ AGS Fundstelle
 2021/07-03
 2010/5-03
 2010/5-03
+2021/07-03
 2021/07-03
 2021/07-03
 2021/07-03
@@ -2716,12 +2714,10 @@ AGS Fundstelle
 2021/07-03
 2018/4-10
 2018/4-10
-2021/07-03
-
-37
 
 531.200
 Element
+§ 51 Abs. 2
 § 51 Abs. 2bis
 § 51 Abs. 2ter
 § 51a
@@ -2737,9 +2733,8 @@ Titel 3bis
 Titel 4.
 § 65
 
-38
-
 Beschluss
+08.12.2020
 08.01.2008
 08.12.2020
 08.12.2020
@@ -2756,6 +2751,7 @@ Beschluss
 08.12.2020
 
 Inkrafttreten
+01.07.2021
 01.07.2009
 01.07.2021
 01.07.2021
@@ -2772,6 +2768,7 @@ Inkrafttreten
 01.07.2021
 
 Änderung
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2788,6 +2785,7 @@ geändert
 aufgehoben
 
 AGS Fundstelle
+2021/07-03
 2009 S. 100
 2021/07-03
 2021/07-03
@@ -2802,3 +2800,5 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 2021/07-03
+
+37
