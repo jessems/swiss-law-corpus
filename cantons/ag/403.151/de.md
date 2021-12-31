@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/2752/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/3064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Schulgeld
 
-Vom 16.12.1985 (Stand 01.01.2020)
+Vom 16.12.1985 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -82,7 +82,7 @@ beschliesst:
 
 <sup>1</sup> Zuständig für die Festsetzung des Schulgeldes sowie für den Entscheid über die Erhebung oder Übernahme eines solchen ist der Gemeinderat.
 
-<sup>2</sup> Können sich die Beteiligten über die Tragung des Schulgelds, über dessen Höhe oder in Bezug auf den Anteil der Kosten für den Personalaufwand über die Berechnungsweise und den Stichtag nicht einigen, entscheidet hierüber in erster Instanz das Departement Bildung, Kultur und Sport. Dieser Entscheid ist an den Regierungsrat weiterziehbar. \*
+<sup>2</sup> Können sich die beteiligten Schulträger über die Tragung des Schulgelds, über dessen Höhe oder in Bezug auf den Anteil der Kosten für den Personalaufwand über die Berechnungsweise und den Stichtag nicht einigen, entscheidet hierüber in erster Instanz das Departement Bildung, Kultur und Sport. Dieser Entscheid ist an den Regierungsrat weiterziehbar. \*
 
 ###### § 7
 
@@ -135,6 +135,7 @@ Bd. 11 S. 651
 | 20.03.2019 | 01.01.2020 | § 1 Abs. 2 | geändert | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 5a Abs. 1 | geändert | 2019/6-01 |
+| 07.04.2021 | 01.01.2022 | § 6 Abs. 2 | geändert | 2021/12-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -169,6 +170,7 @@ Bd. 11 S. 651
 | § 5a Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 6 | 19.12.1988 | 01.01.1989 | totalrevidiert | Bd. 12 S. 731 |
 | § 6 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 463 |
+| § 6 Abs. 2 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 
 [^1]: SAR 401.100
 [^2]: SAR 617.113
