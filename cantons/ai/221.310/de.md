@@ -3,17 +3,19 @@ jurisdiction: "AI"
 number: "221.310"
 title: "Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/221.310/versions/1171/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/221.310/versions/1966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1459"
 format: "lexwork"
 ---
 
 221.310
 
-Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht
+Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht \*
 
-vom 25.11.1986 (Stand 01.12.2014)
+(VLP)
+
+vom 25.11.1986 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -32,7 +34,8 @@ beschliesst:
 - a) \* die Bewilligung einer verkürzten Pachtdauer (Art. 7 f. LPG);
 - b) die Bewilligung der parzellenweisen Verpachtung von landwirtschaftlichen Gewerben (Art. 30–32 LPG);
 - c) Entscheide gegen übermässige Zupacht und Fernpacht (Art. 33–35 LPG);
-- d) Feststellungsverfügungen (Art. 49 LPG).
+- d) \* Feststellungsverfügungen (Art. 49 LPG);
+- e) \* die Bewilligung neuer und geänderter Pachtverträge über Alpen und Alprechte (Art. 4a VLP).
 
 ###### Art. 3 Grundstückschätzungskommission
 
@@ -53,6 +56,18 @@ beschliesst:
 - b) die Bodenrechtskommission.
 
 <sup>2</sup> Die Standeskommission ist ermächtigt, allenfalls notwendige Verfahrensbestimmungen zu erlassen.
+
+###### Art. 4a \* Pachtverträge über Alpen und Alprechte
+
+<sup>1</sup> Neu abgeschlossene oder geänderte Pachtverträge über Alpen und Alprechte sind schriftlich zu fassen und unterliegen der Bewilligungspflicht.
+
+<sup>2</sup> Sie müssen
+
+- a) die für die Bewirtschaftung notwendigen Gebäude und Anlagen bezeichnen, insbesondere zur Unterbringung der Tiere und des Hofdüngers;
+- b) den betrieblich erforderlichen Wohnraum für die Bewirtschafter umfassen;
+- c) die Sömmerungsflächen oder die Bestossungsrechte angeben.
+
+<sup>3</sup> Die Bewilligung neuer oder geänderter Pachtverträge ist im Voraus einzuholen.
 
 ###### Art. 5 \* Rechtsmittel
 
@@ -85,17 +100,25 @@ cGS -
 | 31.10.2005 | 31.10.2005 | Art. 7 | Titel geändert | - |
 | 31.10.2005 | 31.10.2005 | Art. 7 Abs. 2 | aufgehoben | - |
 | 01.12.2014 | 01.12.2014 | Art. 6 | aufgehoben | - |
+| 25.10.2021 | 01.01.2022 | Erlasstitel | geändert | 2021-36 |
+| 25.10.2021 | 01.01.2022 | Art. 2 Abs. 1, d) | geändert | 2021-36 |
+| 25.10.2021 | 01.01.2022 | Art. 2 Abs. 1, e) | eingefügt | 2021-36 |
+| 25.10.2021 | 01.01.2022 | Art. 4a | eingefügt | 2021-36 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 25.11.1986 | 25.11.1986 | Erstfassung | - |
+| Erlasstitel | 25.10.2021 | 01.01.2022 | geändert | 2021-36 |
 | Ingress | 31.10.2005 | 31.10.2005 | geändert | - |
 | Art. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
 | Art. 2 Abs. 1, a) | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 2 Abs. 1, d) | 25.10.2021 | 01.01.2022 | geändert | 2021-36 |
+| Art. 2 Abs. 1, e) | 25.10.2021 | 01.01.2022 | eingefügt | 2021-36 |
 | Art. 3 Abs. 2 | 31.10.2005 | 31.10.2005 | geändert | - |
 | Art. 4 Abs. 1, a) | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 4a | 25.10.2021 | 01.01.2022 | eingefügt | 2021-36 |
 | Art. 5 | 31.10.2005 | 31.10.2005 | geändert | - |
 | Art. 6 | 31.10.2005 | 31.10.2005 | geändert | - |
 | Art. 6 | 01.12.2014 | 01.12.2014 | aufgehoben | - |
