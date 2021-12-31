@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/413"
 title: "Ordonnance du 12 juin 2015 sur les aides financières aux organisations de cautionnement en faveur des PME"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-413-20190701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-413-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les aides financières aux organisations de cautionnement en faveur des PME<sup>[^1]</sup>
 
-du 12 juin 2015 (Etat le 1<sup>er</sup> juillet 2019)
+du 12 juin 2015 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -167,9 +167,9 @@ Pour le calcul du montant de la contribution à la couverture des pertes, les é
 
 # Section 4 Financement
 
-###### Art. 16
+###### Art. 16[^21]
 
-L’ouverture de crédits dans les limites des crédits-cadres relève de la décision du DEFR, conformément à l’art. 8, al. 1, de la loi.
+L’ouverture de crédits dans les limites des crédits d’engagement relève de la décision du DEFR, conformément à l’art. 8, al. 1, de la loi.
 
 # Section 5 Contrôle et surveillance
 
@@ -183,7 +183,7 @@ Les organisations sont tenues aux obligations suivantes à l’égard du SECO:
 - b. lui présenter chaque année leur rapport de gestion vérifié et accompagné des comptes annuels;
 - c. lui présenter un rapport périodique sur le montant des pertes probables sur cautionnements.
 
-<sup>2</sup> Elles doivent soumettre leurs comptes annuels au contrôle d’un organe de révision répondant aux exigences de l’ordonnance du 22 août 2007 sur la surveillance de la révision[^21].
+<sup>2</sup> Elles doivent soumettre leurs comptes annuels au contrôle d’un organe de révision répondant aux exigences de l’ordonnance du 22 août 2007 sur la surveillance de la révision[^22].
 
 ###### Art. 18 Surveillance
 
@@ -195,17 +195,17 @@ Les organisations sont tenues aux obligations suivantes à l’égard du SECO:
 
 ###### Art. 19 Abrogation d’un autre acte
 
-L’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises[^22] est abrogée.
+L’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises[^23] est abrogée.
 
 ###### Art. 20 Dispositions transitoires
 
-<sup>1</sup> Les cautionnements octroyés avant l’entrée en vigueur de la présente ordonnance continuent d’être régis par les dispositions de l’ordonnance du 15 octobre 1998 concernant le remboursement des pertes sur cautionnements comportant des risques élevés[^23] ou de l’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises[^24].
+<sup>1</sup> Les cautionnements octroyés avant l’entrée en vigueur de la présente ordonnance continuent d’être régis par les dispositions de l’ordonnance du 15 octobre 1998 concernant le remboursement des pertes sur cautionnements comportant des risques élevés[^24] ou de l’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises[^25].
 
 <sup>2</sup> Les décisions de reconnaissance prises en vertu de l’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises restent applicables.
 
-###### Art. 20a[^25] Disposition transitoire relative à la modification du 22 mai 2019
+###### Art. 20a[^26] Disposition transitoire relative à la modification du 22 mai 2019
 
-Les contrats de cautionnement en cours à l’entrée en vigueur de la modification du 22 mai 2019 continuent d’être exécutés jusqu’à leur échéance conformément à l’ancien droit[^26].
+Les contrats de cautionnement en cours à l’entrée en vigueur de la modification du 22 mai 2019 continuent d’être exécutés jusqu’à leur échéance conformément à l’ancien droit[^27].
 
 ###### Art. 21 Entrée en vigueur
 
@@ -231,9 +231,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 [^18]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
 [^19]: RS 220
 [^20]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
-[^21]: RS 221.302.3
-[^22]: [RO 2007 699 3363]
-[^23]: RO 1998 2644
-[^24]: RO 2007 699 3363
-[^25]: Introduit par le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
-[^26]: RO 1998 2644, 2007 699 3363
+[^21]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^22]: RS 221.302.3
+[^23]: [RO 2007 699 3363]
+[^24]: RO 1998 2644
+[^25]: RO 2007 699 3363
+[^26]: Introduit par le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^27]: RO 1998 2644, 2007 699 3363

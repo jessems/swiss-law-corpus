@@ -4,16 +4,16 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/413"
 title: "Verordnung vom 12. Juni 2015 über die Finanzhilfen an Bürgschaftsorganisationen für KMU"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2015-413-20190701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-413-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 951.251
 
-Verordnung<br>über die Finanzhilfen an <br>Bürgschaftsorganisationen für KMU**<sup>[^1]</sup>**
+Verordnung<br>über die Finanzhilfen an <br>Bürgschaftsorganisationen für KMU<sup>[^1]</sup>
 
-vom 12. Juni 2015 (Stand am 1. Juli 2019)
+vom 12. Juni 2015 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -167,9 +167,9 @@ Massgebend für die Festsetzung des Verlustbeitrags sind:
 
 # 4. Abschnitt: Finanzierung
 
-###### Art. 16
+###### Art. 16[^20]
 
-Über Kreditfreigaben aus Rahmenkrediten nach Artikel 8 Absatz 1 des Gesetzes entscheidet das WBF.
+Über Kreditfreigaben aus Verpflichtungskrediten nach Artikel 8 Absatz 1 des Gesetzes entscheidet das WBF.
 
 # 5. Abschnitt: Kontrolle und Aufsicht
 
@@ -183,7 +183,7 @@ Die Organisationen sind verpflichtet, dem SECO:
 - b. jedes Jahr den geprüften Geschäftsbericht einschliesslich der Jahresrechnung vorzulegen;
 - c. periodisch Bericht über die Höhe der wahrscheinlichen Bürgschaftsverluste zu erstatten.
 
-<sup>2</sup> Sie müssen ihre Jahresrechnung durch eine Revisionsstelle prüfen lassen, welche die Anforderungen nach der Revisionsaufsichtsverordnung vom 22. August 2007[^20] erfüllt.
+<sup>2</sup> Sie müssen ihre Jahresrechnung durch eine Revisionsstelle prüfen lassen, welche die Anforderungen nach der Revisionsaufsichtsverordnung vom 22. August 2007[^21] erfüllt.
 
 ###### Art. 18 Aufsicht
 
@@ -195,17 +195,17 @@ Die Organisationen sind verpflichtet, dem SECO:
 
 ###### Art. 19 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Februar 2007[^21] über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen wird aufgehoben.
+Die Verordnung vom 28. Februar 2007[^22] über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen wird aufgehoben.
 
 ###### Art. 20 Übergangsbestimmungen
 
-<sup>1</sup> Bürgschaften, die vor dem Inkrafttreten dieser Verordnung gewährt wurden, werden weiterhin auf der Basis der Verordnung vom 15. Oktober 1998[^22] betreffend die Übernahme von Verlusten bei Bürgschaften mit erhöhtem Risiko oder der Verordnung vom 28. Februar 2007[^23] über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen behandelt.
+<sup>1</sup> Bürgschaften, die vor dem Inkrafttreten dieser Verordnung gewährt wurden, werden weiterhin auf der Basis der Verordnung vom 15. Oktober 1998[^23] betreffend die Übernahme von Verlusten bei Bürgschaften mit erhöhtem Risiko oder der Verordnung vom 28. Februar 2007[^24] über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen behandelt.
 
 <sup>2</sup> Entscheide über die Anerkennungen, die gestützt auf die Verordnung vom 28. Februar 2007 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen verfügt wurden, behalten ihre Gültigkeit.
 
-###### Art. 20a[^24] Übergangsbestimmung zur Änderung vom 22. Mai 2019
+###### Art. 20a[^25] Übergangsbestimmung zur Änderung vom 22. Mai 2019
 
-Bürgschaftsverträge, die bei Inkrafttreten der Änderung vom 22. Mai 2019 bestehen, werden nach bisherigem Recht[^25] bis zu ihrem ordentlichen Auslaufen weitergeführt.
+Bürgschaftsverträge, die bei Inkrafttreten der Änderung vom 22. Mai 2019 bestehen, werden nach bisherigem Recht[^26] bis zu ihrem ordentlichen Auslaufen weitergeführt.
 
 ###### Art. 21 Inkrafttreten
 
@@ -230,9 +230,10 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 [^17]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
 [^18]: SR 220
 [^19]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
-[^20]: SR 221.302.3
-[^21]: [AS 2007 699 3363]
-[^22]: AS 1998 2644
-[^23]: AS 2007 699 3363
-[^24]: Eingefügt durch Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
-[^25]: AS 1998 2644, 2007 699 3363
+[^20]: Fassung gemäss Anhang Ziff. 7 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^21]: SR 221.302.3
+[^22]: [AS 2007 699, 3363]
+[^23]: AS 1998 2644
+[^24]: AS 2007 699, 3363
+[^25]: Eingefügt durch Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^26]: AS 1998 2644; 2007 699, 3363
