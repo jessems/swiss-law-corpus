@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP)"
 short: "OPCNP"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20200701-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le plan de contrôle national pluriannuel de la chaîne agroal
 
 (OPCNP)
 
-du 27 mai 2020 (État le 1<sup>er</sup> juillet 2020)
+du 27 mai 2020 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -116,7 +116,7 @@ Le PCNP contient des informations générales sur la structure et l’organisati
 
 ###### Art. 6 Élaboration, approbation et révision du plan de contrôle national pluriannuel
 
-<sup>1</sup> L’Office fédéral de l’agriculture (OFAG) et l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) élaborent le PCNP en collaboration avec les autorités d’exécution cantonales compétentes et l’Administration fédérale des douanes (AFD) et, au besoin, d’autres offices fédéraux.
+<sup>1</sup> L’Office fédéral de l’agriculture (OFAG) et l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) élaborent le PCNP en collaboration avec les autorités d’exécution cantonales compétentes et l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^8] et, au besoin, d’autres offices fédéraux.
 
 <sup>2</sup> L’OFAG et l’OSAV tiennent compte pour ce faire des normes et recommandations internationales et des rapports établis selon les art. 19 et 20.
 
@@ -135,7 +135,7 @@ Il est adapté régulièrement aux domaines visés à l’art. 2 et révisé not
 - e. les cas échéant, les résultats des contrôles effectués par des autorités étrangères, et
 - f. les découvertes scientifiques.
 
-<sup>6</sup> L’OFAG et l’OSAV consultent les autorités cantonales compétentes et l’AFD avant de réviser le PCNP, si les modifications touchent leurs ressources de manière significative.
+<sup>6</sup> L’OFAG et l’OSAV consultent les autorités cantonales compétentes et l’OFDF avant de réviser le PCNP, si les modifications touchent leurs ressources de manière significative.
 
 <sup>7</sup> Les modifications sont soumises au DEFR et au DFI pour approbation.
 
@@ -149,7 +149,7 @@ Les entreprises suivantes doivent faire l’objet d’un contrôle de base au mo
 
 - a. les entreprises de la production primaire;
 - b. les entreprises dont le champ d’activités se situe immédiatement en amont ou immédiatement en aval de la production primaire, et
-- c. les entreprises soumises au devoir d’annonce prévu aux art. 20 et 62 de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^8] et mentionnées à l’annexe 1.
+- c. les entreprises soumises au devoir d’annonce prévu aux art. 20 et 62 de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^9] et mentionnées à l’annexe 1.
 
 <sup>2</sup> Les autres entreprises font l’objet de contrôles selon des critères définis par les autorités d’exécution cantonales et fédérales compétentes.
 
@@ -179,7 +179,7 @@ En plus des contrôles de base, des contrôles supplémentaires peuvent être ef
 
 <sup>1</sup> Si un autre organe de droit public que l’autorité d’exécution cantonale compétente, ou un organe de droit privé effectue les contrôles, la collaboration avec l’autorité d’exécution cantonale compétente doit être réglée dans un contrat écrit. L’autorité d’exécution cantonale doit veiller au respect des dispositions contractuelles et s’assurer que les prescriptions de la Confédération concernant la réalisation des contrôles sont respectées.
 
-<sup>2</sup> Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^9], les organes de droit privé doivent être accrédités selon la norme SN EN ISO/IEC 17020:2012 «Évaluation de la conformité – Exigences pour le fonctionnement de différents types d’organismes procédant à l´inspection»[^10].
+<sup>2</sup> Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^10], les organes de droit privé doivent être accrédités selon la norme SN EN ISO/IEC 17020:2012 «Évaluation de la conformité – Exigences pour le fonctionnement de différents types d’organismes procédant à l´inspection»[^11].
 
 # Section 4 Dispositions spécifiques à la production primaire
 
@@ -189,18 +189,18 @@ En plus des contrôles de base, des contrôles supplémentaires peuvent être ef
 
 Les dispositions des sections 3 et 4 s’appliquent aux contrôles dans la production primaire relevant des ordonnances suivantes:
 
-- a. ordonnance du 23 avril 2008 sur la protection des animaux[^11];
-- b. ordonnance du 18 août 2004 sur les médicaments vétérinaires[^12];
-- c. ordonnance du 23 novembre 2005 sur la production primaire[^13];
-- d. ordonnance du 20 octobre 2010 sur le contrôle du lait[^14];
-- e. ordonnance du 27 juin 1995 sur les épizooties[^15];
-- f. ordonnance du 26 octobre 2011 sur la BDTA[^16].
+- a. ordonnance du 23 avril 2008 sur la protection des animaux[^12];
+- b. ordonnance du 18 août 2004 sur les médicaments vétérinaires[^13];
+- c. ordonnance du 23 novembre 2005 sur la production primaire[^14];
+- d. ordonnance du 20 octobre 2010 sur le contrôle du lait[^15];
+- e. ordonnance du 27 juin 1995 sur les épizooties[^16];
+- f.[^17] ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^18].
 
 <sup>2</sup> Les domaines de contrôle concernés sont énumérés à l’annexe 2.
 
 ###### Art. 11 Coordination des contrôles
 
-<sup>1</sup> Les services de coordination des contrôles cantonaux au sens de l’art. 8 de l’ordonnance du 31 octobre 2018 sur la coordination des contrôles dans les exploitations agricoles (OCCEA)[^17] organisent les contrôles de base dont ils sont responsables de manière à ce que les entreprises ne fassent en principe pas l’objet de plus d’un contrôle de base par année civile.
+<sup>1</sup> Les services de coordination des contrôles cantonaux au sens de l’art. 8 de l’ordonnance du 31 octobre 2018 sur la coordination des contrôles dans les exploitations agricoles (OCCEA)[^19] organisent les contrôles de base dont ils sont responsables de manière à ce que les entreprises ne fassent en principe pas l’objet de plus d’un contrôle de base par année civile.
 
 <sup>2</sup> Ils coordonnent les contrôles de base relevant des ordonnances visées à l’art. 10, al. 1, avec les contrôles de base visés à l’art. 1, al. 2, OCCEA. Les contrôles administratifs au sens de l’art. 3, let. g, ne sont pas concernés par la coordination.
 
@@ -227,15 +227,15 @@ Dans le domaine de la protection des animaux, les contrôles effectués sans pr�
 
 ###### Art. 14 Saisie des données des contrôles
 
-<sup>1</sup> Les autorités cantonales chargées des contrôles de la production primaire relevant des ordonnances visées à l’art. 10, al. 1, veillent à ce que les données des contrôles visés aux art. 7 et 8 soient saisies ou transférées dans le système d’information pour les données de contrôle (Acontrol) visé à l’art. 6 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^18].
+<sup>1</sup> Les autorités cantonales chargées des contrôles de la production primaire relevant des ordonnances visées à l’art. 10, al. 1, veillent à ce que les données des contrôles visés aux art. 7 et 8 soient saisies ou transférées dans le système d’information pour les données de contrôle (Acontrol) visé à l’art. 6 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^20].
 
-<sup>2</sup> Le suivi des contrôles dans la production primaire animale est effectué dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé à l’art. 5 de l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^19].
+<sup>2</sup> Le suivi des contrôles dans la production primaire animale est effectué dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé à l’art. 5 de l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^21].
 
 <sup>3</sup> L’OFAG et l’OSAV définissent la nature et la portée des données qui doivent être saisies dans chaque système d’information.
 
 ###### Art. 15 Manquements aux prescriptions d’autres ordonnances
 
-Si une personne chargée d’un contrôle constate un manquement manifeste aux dispositions de l’une des ordonnances visées à l’art. 10, al. 1, de la présente ordonnance ou à l’art. 1, al. 2, OCCEA[^20], ce manquement doit être annoncé aux autorités d’exécution compétentes, même si cette personne n’avait pas pour mandat de contrôler le respect des dispositions concernées.
+Si une personne chargée d’un contrôle constate un manquement manifeste aux dispositions de l’une des ordonnances visées à l’art. 10, al. 1, de la présente ordonnance ou à l’art. 1, al. 2, OCCEA[^22], ce manquement doit être annoncé aux autorités d’exécution compétentes, même si cette personne n’avait pas pour mandat de contrôler le respect des dispositions concernées.
 
 ###### Art. 16 Programme prioritaire en protection des animaux
 
@@ -295,7 +295,7 @@ En se basant sur les contrôles effectués par les autorités d’exécution, l�
 
 ###### Art. 22 Abrogation d’un autre acte
 
-L’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels[^21] est abrogée.
+L’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels[^23] est abrogée.
 
 ###### Art. 23 Modification d’autres actes
 
@@ -337,15 +337,15 @@ Annexe 1
 | 2.7 | Station d’insémination et de monte pour les ongulés autres que les chevaux | 0,5 |
 | 2.8 | Centre de collecte de produits agricoles en vrac | 8 |
 | 2.9 | Centre de collecte de lait | 4 |
-| 2.10 | Abattoir, sauf abattoir à volailles, et établissement de faible capacité au sens de l’art. 3, let. m, de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^22] | 1 |
+| 2.10 | Abattoir, sauf abattoir à volailles, et établissement de faible capacité au sens de l’art. 3, let. m, de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^24] | 1 |
 | 2.11 | Abattoir à volailles; abattoirs où les volailles sont abattues, habillées et emballées | 1 |
-| 2.12 | Entreprise traitant des sous-produits animaux au sens de l’art. 5 de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^23] | 1 |
+| 2.12 | Entreprise traitant des sous-produits animaux au sens de l’art. 5 de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^25] | 1 |
 | 2.13 | Entreprise de transformation traitant des sous-produits animaux au sens de l’art. 6 OSPA | 1 |
 | 2.14 | Centre de collecte de sous-produits animaux; stockage intermédiaire | 2 |
 | 2.15 | Commerce de détail ou pharmacie vétérinaire privée qui remet des médicaments pour animaux de rente | 5 |
 | 2.16 | Commerce de détail ou pharmacie vétérinaire privée d’un cabinet vétérinaire pour animaux de compagnie qui ne remet pas des médicaments pour animaux de rente | 10 |
 
-## Liste 3<br>Entreprises soumises au devoir d’annonce selon les art. 20 et 62 <br>de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires <br>et les objets usuels[^24]
+## Liste 3<br>Entreprises soumises au devoir d’annonce selon les art. 20 et 62 <br>de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires <br>et les objets usuels[^26]
 
 | Code | Catégorie d’entreprise | Intervalle entre deux contrôles (nombre d’années au max.) |
 |---|---|---|
@@ -467,13 +467,13 @@ Annexe 2
 
 | Domaine | Ordonnance |
 |---|---|
-| 1.1 Hygiène dans la production primaire végétale | Ordonnance du 23 novembre 2005 <br>sur la production primaire[^25] |
+| 1.1 Hygiène dans la production primaire végétale | Ordonnance du 23 novembre 2005 <br>sur la production primaire[^27] |
 | 1.2 Hygiène dans la production primaire animale (sans production laitière) | Ordonnance du 23 novembre 2005 sur la production primaire |
-| 1.3 Hygiène dans la production laitière | Ordonnance du 23 novembre 2005 sur la production primaire Ordonnance du 20 octobre 2010 sur le contrôle du lait[^26] |
-| 1.4 Médicaments vétérinaires | Ordonnance du 18 août 2004 sur les médicaments vétérinaires[^27] |
-| 1.5 Santé animale et épizooties | Ordonnance du 27 juin 1995 sur les épizooties[^28] |
-| 1.6 Trafic des animaux | Ordonnance du 26 octobre 2011 sur la BDTA[^29] |
-| 1.7 Protection des animaux <br>(y c.en tant que partie des prestations écologiques requises et comme condition pour les contributions pour la préservation de la race des Franches-Montagnes) | Ordonnance du 23 avril 2008 sur la protection des animaux[^30] |
+| 1.3 Hygiène dans la production laitière | Ordonnance du 23 novembre 2005 sur la production primaire Ordonnance du 20 octobre 2010 sur le contrôle du lait[^28] |
+| 1.4 Médicaments vétérinaires | Ordonnance du 18 août 2004 sur les médicaments vétérinaires[^29] |
+| 1.5 Santé animale et épizooties | Ordonnance du 27 juin 1995 sur les épizooties[^30] |
+| 1.6 Trafic des animaux | Ordonnance du 26 octobre 2011 sur la BDTA[^31] |
+| 1.7 Protection des animaux <br>(y c.en tant que partie des prestations écologiques requises et comme condition pour les contributions pour la préservation de la race des Franches-Montagnes) | Ordonnance du 23 avril 2008 sur la protection des animaux[^32] |
 
 Annexe 3
 
@@ -495,7 +495,7 @@ Annexe 4
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^31]
+...[^33]
 
 [^1]: RS 455
 [^2]: RS 812.21
@@ -504,27 +504,29 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^5]: RS 916.40
 [^6]: RS 916.20
 [^7]: RS 916.140
-[^8]: RS 817.02
-[^9]: RS 946.512
-[^10]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^11]: RS 455.1
-[^12]: RS 812.212.27
-[^13]: RS 916.020
-[^14]: RS 916.351.0
-[^15]: RS 916.401
-[^16]: RS 916.404.1
-[^17]: RS 910.15
-[^18]: RS 919.117.71
-[^19]: RS 916.408
-[^20]: RS 910.15
-[^21]: [RO 2017 339, 2018 4171 annexe 2 ch. 2 4209 annexe 8 ch. 5]
-[^22]: RS 817.190
-[^23]: RS 916.441.22
-[^24]: RS 817.02
-[^25]: RS 916.020
-[^26]: RS 916.351.0
-[^27]: RS 812.212.27
-[^28]: RS 916.401
-[^29]: RS 916.404.1
-[^30]: RS 455.1
-[^31]: Les mod. peuvent être consultées au RO 2020 2441.
+[^8]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: RS 817.02
+[^10]: RS 946.512
+[^11]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^12]: RS 455.1
+[^13]: RS 812.212.27
+[^14]: RS 916.020
+[^15]: RS 916.351.0
+[^16]: RS 916.401
+[^17]: Nouvelle teneur selon l’annexe 3 ch. II 5 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^18]: RS 916.404.1
+[^19]: RS 910.15
+[^20]: RS 919.117.71
+[^21]: RS 916.408
+[^22]: RS 910.15
+[^23]: [RO 2017 339, 2018 4171 annexe 2 ch. 2 4209 annexe 8 ch. 5]
+[^24]: RS 817.190
+[^25]: RS 916.441.22
+[^26]: RS 817.02
+[^27]: RS 916.020
+[^28]: RS 916.351.0
+[^29]: RS 812.212.27
+[^30]: RS 916.401
+[^31]: RS 916.404.1
+[^32]: RS 455.1
+[^33]: Les mod. peuvent être consultées au RO 2020 2441.

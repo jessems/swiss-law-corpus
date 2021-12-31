@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordinanza del 27 maggio 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso (OPCNP)"
 short: "OPCNP"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20200701-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sul piano di controllo nazionale pluriennale della filiera agroalim
 
 (OPCNP)
 
-del 27 maggio 2020 (Stato 1° luglio 2020)
+del 27 maggio 2020 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 32 capoverso 2<sup>bis</sup> della legge federale del 16 dicembre 2005[^1] sulla protezione degli animali (LPAn);<br>visto l’articolo 82 della legge del 15 dicembre 2000[^2] sugli agenti terapeutici (LATer);<br>visti gli articoli 30 capoverso 5 lettera a e 42 capoverso 2 della legge del 20 giugno 2014[^3] sulle derrate alimentari (LDAl); <br>visto l’articolo 181 capoverso 1<sup>bis</sup> della legge del 29 aprile 1998[^4] sull’agricoltura (LAgr); <br>visto l’articolo 53 capoverso 3 della legge del 1° luglio 1966[^5] sulle epizoozie (LFE),
+visto l’articolo 32 capoverso 2<sup>bis</sup> della legge federale del 16 dicembre 2005[^1] sulla protezione degvli animali (LPAn);<br>visto l’articolo 82 della legge del 15 dicembre 2000[^2] sugli agenti terapeutici (LATer);<br>visti gli articoli 30 capoverso 5 lettera a e 42 capoverso 2 della legge del 20 giugno 2014[^3] sulle derrate alimentari (LDAl); <br>visto l’articolo 181 capoverso 1<sup>bis</sup> della legge del 29 aprile 1998[^4] sull’agricoltura (LAgr); <br>visto l’articolo 53 capoverso 3 della legge del 1° luglio 1966[^5] sulle epizoozie (LFE),
 
 ordina:
 
@@ -116,7 +116,7 @@ Il PCNP contiene informazioni generali in merito alla struttura e all’organizz
 
 ###### Art. 6 Elaborazione, approvazione e modifica del piano di controllo nazionale pluriennale
 
-<sup>1</sup> L’Ufficio federale dell’agricoltura (UFAG) e l’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) elaborano il PCNP in collaborazione con le competenti autorità cantonali d’esecuzione, l’Amministrazione federale delle dogane (AFD) e, se necessario, altri uffici federali.
+<sup>1</sup> L’Ufficio federale dell’agricoltura (UFAG) e l’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) elaborano il PCNP in collaborazione con le competenti autorità cantonali d’esecuzione, l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^8] e, se necessario, altri uffici federali.
 
 <sup>2</sup> L’UFAG e l’USAV tengono conto, a tal fine, delle norme e raccomandazioni internazionali e dei rapporti compilati ai sensi degli articoli 19 e 20.
 
@@ -135,7 +135,7 @@ Il PCNP è adattato regolarmente agli ambiti di cui all’articolo 2 e riveduto 
 - e. eventuali risultati dei controlli svolti da autorità estere; e
 - f. le scoperte scientifiche.
 
-<sup>6</sup> L’UFAG e l’USAV consultano le autorità cantonali competenti e l’AFD prima di revisionare il PCNP, se le modifiche incidono in maniera significativa sulle loro risorse.
+<sup>6</sup> L’UFAG e l’USAV consultano le autorità cantonali competenti e l’UDSC prima di revisionare il PCNP, se le modifiche incidono in maniera significativa sulle loro risorse.
 
 <sup>7</sup> Le modifiche vengono proposte per approvazione al DEFR e al DFI.
 
@@ -149,7 +149,7 @@ Le seguenti aziende devono essere sottoposte a un controllo di base almeno una v
 
 - a. aziende attive nella produzione primaria;
 - b. aziende con un ambito di attività a monte o direttamente a valle della produzione primaria; e
-- c. aziende soggette all’obbligo di notifica ai sensi degli articoli 20 e 62 dell’ordinanza del 16 dicembre 2016[^8] sulle derrate alimentari e gli oggetti d’uso e citate nell’allegato 1.
+- c. aziende soggette all’obbligo di notifica ai sensi degli articoli 20 e 62 dell’ordinanza del 16 dicembre 2016[^9] sulle derrate alimentari e gli oggetti d’uso e citate nell’allegato 1.
 
 <sup>2</sup> Le restanti aziende sono soggette a controlli secondo criteri definiti dalle competenti autorità cantonali e federali d’esecuzione.
 
@@ -179,7 +179,7 @@ Oltre ai controlli di base, si possono eseguire controlli supplementari, segnata
 
 <sup>1</sup> Se un organo di diritto pubblico diverso dalla competente autorità cantonale d’esecuzione o un organo di diritto privato svolge i controlli, la collaborazione con la competente autorità cantonale d’esecuzione va disciplinata in un contratto scritto. L’autorità cantonale d’esecuzione deve vigilare sull’osservanza delle disposizioni contrattuali e garantire che le prescrizioni federali sullo svolgimento dei controlli siano rispettate.
 
-<sup>2</sup> Gli organi di diritto privato devono essere accreditati ai sensi dell’ordinanza del 17 giugno 1996[^9] sull’accreditamento e sulla designazione in base alla norma «SN EN ISO/IEC 17020, 2012 Valutazione di conformità – Requisiti per il funzionamento di vari tipi di organismi che eseguono ispezioni»[^10].
+<sup>2</sup> Gli organi di diritto privato devono essere accreditati ai sensi dell’ordinanza del 17 giugno 1996[^10] sull’accreditamento e sulla designazione in base alla norma «SN EN ISO/IEC 17020, 2012 Valutazione di conformità – Requisiti per il funzionamento di vari tipi di organismi che eseguono ispezioni»[^11].
 
 # Sezione 4: Disposizioni specifiche per la produzione primaria
 
@@ -189,18 +189,18 @@ Oltre ai controlli di base, si possono eseguire controlli supplementari, segnata
 
 Le disposizioni delle sezioni 3 e 4 si applicano ai controlli nella produzione primaria secondo le seguenti ordinanze:
 
-- a. ordinanza del 23 aprile 2008[^11] sulla protezione degli animali;
-- b. ordinanza del 18 agosto 2004[^12] sui medicamenti per uso veterinario;
-- c. ordinanza del 23 novembre 2005[^13] concernente la produzione primaria;
-- d. ordinanza del 20 ottobre 2010[^14] sul controllo del latte;
-- e. ordinanza del 27 giugno 1995[^15] sulle epizoozie;
-- f. ordinanza BDTA del 26 ottobre 2011[^16].
+- a. ordinanza del 23 aprile 2008[^12] sulla protezione degli animali;
+- b. ordinanza del 18 agosto 2004[^13] sui medicamenti per uso veterinario;
+- c. ordinanza del 23 novembre 2005[^14] concernente la produzione primaria;
+- d. ordinanza del 20 ottobre 2010[^15] sul controllo del latte;
+- e. ordinanza del 27 giugno 1995[^16] sulle epizoozie;
+- f.[^17] ordinanza del 3 novembre 2021[^18] concernente Identitas AG e la banca dati sul traffico di animali.
 
 <sup>2</sup> Gli ambiti di controllo per la produzione primaria sono elencati nell’allegato 2.
 
 ###### Art. 11 Coordinamento dei controlli
 
-<sup>1</sup> Gli organi cantonali di coordinamento dei controlli di cui all’articolo 8 dellʼordinanza del 31 ottobre 2018[^17] sul coordinamento dei controlli delle aziende agricole (OCoC) organizzano i controlli di base in modo tale che, in linea di principio, le aziende non siano soggette a più di un controllo di base per anno civile.
+<sup>1</sup> Gli organi cantonali di coordinamento dei controlli di cui all’articolo 8 dellʼordinanza del 31 ottobre 2018[^19] sul coordinamento dei controlli delle aziende agricole (OCoC) organizzano i controlli di base in modo tale che, in linea di principio, le aziende non siano soggette a più di un controllo di base per anno civile.
 
 <sup>2</sup> Coordinano i controlli di base secondo le ordinanze di cui all’articolo 10 capoverso 1 con i controlli di base di cui all’articolo 1 capoverso 2 OCoC. I controlli amministrativi di cui allʼarticolo 3 lettera g sono esclusi dal coordinamento.
 
@@ -227,15 +227,15 @@ Nellʼambito della protezione degli animali, almeno la seguente percentuale dei 
 
 ###### Art. 14 Registrazione dei dati dei controlli
 
-<sup>1</sup> Le autorità cantonali incaricate dei controlli della produzione primaria secondo le ordinanze di cui all’articolo 10 capoverso 1 provvedono affinché i risultati dei controlli di cui agli articoli 7 e 8 siano registrati o trasferiti nel sistema d’informazione per i dati sui controlli (Acontrol) di cui all’articolo 6 dell’ordinanza del 23 ottobre 2013[^18] sui sistemi d’informazione nel campo dell’agricoltura.
+<sup>1</sup> Le autorità cantonali incaricate dei controlli della produzione primaria secondo le ordinanze di cui all’articolo 10 capoverso 1 provvedono affinché i risultati dei controlli di cui agli articoli 7 e 8 siano registrati o trasferiti nel sistema d’informazione per i dati sui controlli (Acontrol) di cui all’articolo 6 dell’ordinanza del 23 ottobre 2013[^20] sui sistemi d’informazione nel campo dell’agricoltura.
 
-<sup>2</sup> Il trattamento successivo dei controlli nella produzione primaria animale avviene nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN) secondo l’articolo 5 dell’ordinanza del 6 giugno 2014[^19] concernente i sistemi d’informazione per il servizio veterinario pubblico.
+<sup>2</sup> Il trattamento successivo dei controlli nella produzione primaria animale avviene nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN) secondo l’articolo 5 dell’ordinanza del 6 giugno 2014[^21] concernente i sistemi d’informazione per il servizio veterinario pubblico.
 
 <sup>3</sup> L’UFAG e l’USAV stabiliscono la tipo e l’ampiezza dei dati che devono essere registrati in ogni sistema d’informazione.
 
 ###### Art. 15 Inadempienze alle prescrizioni di altre ordinanze
 
-Una persona addetta al controllo che constata una palese violazione di una disposizione di un’ordinanza di cui all’articolo 10 capoverso 1 della presente ordinanza o di cui all’articolo 1 capoverso 2 OCoC[^20], deve segnalarla alle competenti autorità d’esecuzione anche se non aveva il compito di controllare l’osservanza di tale disposizione.
+Una persona addetta al controllo che constata una palese violazione di una disposizione di un’ordinanza di cui all’articolo 10 capoverso 1 della presente ordinanza o di cui all’articolo 1 capoverso 2 OCoC[^22], deve segnalarla alle competenti autorità d’esecuzione anche se non aveva il compito di controllare l’osservanza di tale disposizione.
 
 ###### Art. 16 Programmi prioritari nell’ambito della protezione degli animali
 
@@ -295,7 +295,7 @@ L’UFAG e l’USAV, nei propri ambiti di competenza, pubblicano in base ai cont
 
 ###### Art. 22 Abrogazione di un altro atto normativo
 
-È abrogata l’ordinanza del 16 dicembre 2016[^21] sul piano di controllo nazionale della catena alimentare e degli oggetti d’uso.
+È abrogata l’ordinanza del 16 dicembre 2016[^23] sul piano di controllo nazionale della catena alimentare e degli oggetti d’uso.
 
 ###### Art. 23 Modifica di altri atti normativi
 
@@ -337,15 +337,15 @@ Allegato 1
 | 2.7 | Stazione di monta e di inseminazione per gli ungulati diversi dai cavalli | 0,5 |
 | 2.8 | Centro di raccolta di prodotti agricoli sfusi | 8 |
 | 2.9 | Centro di raccolta del latte | 4 |
-| 2.10 | Macello, tranne macello per pollame, e azienda con un’esigua capacità produttiva di cui all’articolo 3 lettera m dell’ordinanza del 16 dicembre 2016[^22] concernente la macellazione e il controllo delle carni (OMCC) | 1 |
+| 2.10 | Macello, tranne macello per pollame, e azienda con un’esigua capacità produttiva di cui all’articolo 3 lettera m dell’ordinanza del 16 dicembre 2016[^24] concernente la macellazione e il controllo delle carni (OMCC) | 1 |
 | 2.11 | Macello per pollame; gestione di macelli in cui il pollame è abbattuto, preparato e imballato | 1 |
-| 2.12 | Azienda che trasforma sottoprodotti di origine animale di cui all’articolo 5 dell’ordinanza del 25 maggio 2011[^23] concernente i sottoprodotti di origine animale (OSOAn) | 1 |
+| 2.12 | Azienda che trasforma sottoprodotti di origine animale di cui all’articolo 5 dell’ordinanza del 25 maggio 2011[^25] concernente i sottoprodotti di origine animale (OSOAn) | 1 |
 | 2.13 | Impianto di trasformazione che tratta sottoprodotti di origine animale di cui all’articolo 6 OSOAn | 1 |
 | 2.14 | Centro di raccolta di sottoprodotti di origine animale; stoccaggio intermedio | 2 |
 | 2.15 | Commercio al dettaglio e farmacia veterinaria privata che dispensano medicamenti per animali da reddito | 5 |
 | 2.16 | Commercio al dettaglio e farmacia veterinaria privata di ambulatori veterinari per animali da compagnia che non dispensano medicamenti per animali da reddito | 10 |
 
-## Elenco 3<br>Aziende soggette all’obbligo di notifica di cui agli articoli 20 e 62 dell’ordinanza del 16 dicembre 2016<sup>[^24]</sup> sulle derrate alimentari e gli oggetti d’uso
+## Elenco 3<br>Aziende soggette all’obbligo di notifica di cui agli articoli 20 e 62 dell’ordinanza del 16 dicembre 2016<sup>[^26]</sup> sulle derrate alimentari e gli oggetti d’uso
 
 | Codice | Categoria d’azienda | Intervallo tra due controlli (n. max di anni) |
 |---|---|---|
@@ -467,13 +467,13 @@ Allegato 2
 
 | Ambito | Ordinanza |
 |---|---|
-| 1.1 Igiene nella produzione primaria vegetale | Ordinanza del 23 novembre 2005[^25] <br>concernente la produzione primaria |
+| 1.1 Igiene nella produzione primaria vegetale | Ordinanza del 23 novembre 2005[^27] <br>concernente la produzione primaria |
 | 1.2 Igiene nella produzione primaria animale (esclusa la produzione lattiera) | Ordinanza del 23 novembre 2005 concernente la produzione primaria |
-| 1.3 Igiene nella produzione lattiera | Ordinanza del 23 novembre 2005 concernente la produzione primaria Ordinanza del 20 ottobre 2010[^26] sul controllo del latte |
-| 1.4 Medicamenti veterinari | Ordinanza del 18 agosto 2004[^27] sui medicamenti per uso veterinario |
-| 1.5 Salute degli animali ed epizoozie | Ordinanza del 27 giugno 1995[^28] sulle epizoozie |
-| 1.6 Traffico di animali | Ordinanza BDTA del 26 ottobre 2011[^29] |
-| 1.7 Protezione degli animali <br>(anche come parte della prova che le esigenze ecologiche sono rispettate e come condizione relativa ai contributi per la conservazione della razza Franches-Montagnes) | Ordinanza del 23 aprile 2008[^30] sulla protezione degli animali |
+| 1.3 Igiene nella produzione lattiera | Ordinanza del 23 novembre 2005 concernente la produzione primaria Ordinanza del 20 ottobre 2010[^28] sul controllo del latte |
+| 1.4 Medicamenti veterinari | Ordinanza del 18 agosto 2004[^29] sui medicamenti per uso veterinario |
+| 1.5 Salute degli animali ed epizoozie | Ordinanza del 27 giugno 1995[^30] sulle epizoozie |
+| 1.6 Traffico di animali | Ordinanza BDTA del 26 ottobre 2011[^31] |
+| 1.7 Protezione degli animali <br>(anche come parte della prova che le esigenze ecologiche sono rispettate e come condizione relativa ai contributi per la conservazione della razza Franches-Montagnes) | Ordinanza del 23 aprile 2008[^32] sulla protezione degli animali |
 
 Allegato 3
 
@@ -495,7 +495,7 @@ Allegato 4
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^31]
+...[^33]
 
 [^1]: RS 455
 [^2]: RS 812.21
@@ -504,27 +504,29 @@ Le ordinanze qui appresso sono modificate come segue:
 [^5]: RS 916.40
 [^6]: RS 916.20
 [^7]: RS 916.140
-[^8]: RS 817.02
-[^9]: RS 946.512
-[^10]: Le norme citate possono essere consultate e ordinate a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
-[^11]: RS 455.1
-[^12]: RS 812.212.27
-[^13]: RS 916.020
-[^14]: RS 916.351.0
-[^15]: RS 916.401
-[^16]: RS 916.404.1
-[^17]: RS 910.15
-[^18]: RS 919.117.71
-[^19]: RS 916.408
-[^20]: RS 910.15
-[^21]: [RU 2017 339, 2018 4171 all. 2 n. 2 4209 all. 8 n. 5]
-[^22]: RS 817.190
-[^23]: RS 916.441.22
-[^24]: RS 817.02
-[^25]: RS 916.020
-[^26]: RS 916.351.0
-[^27]: RS 812.212.27
-[^28]: RS 916.401
-[^29]: RS 916.404.1
-[^30]: RS 455.1
-[^31]: Le mod. possono essere consultate alla RU 2020 2441.
+[^8]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modifica è tenuto conto in tutto il presente testo.
+[^9]: RS 817.02
+[^10]: RS 946.512
+[^11]: Le norme citate possono essere consultate e ordinate a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^12]: RS 455.1
+[^13]: RS 812.212.27
+[^14]: RS 916.020
+[^15]: RS 916.351.0
+[^16]: RS 916.401
+[^17]: Nuovo testo giusta l’all. 3 n. II 5 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^18]: RS 916.404.1
+[^19]: RS 910.15
+[^20]: RS 919.117.71
+[^21]: RS 916.408
+[^22]: RS 910.15
+[^23]: [RU 2017 339, 2018 4171 all. 2 n. 2 4209 all. 8 n. 5]
+[^24]: RS 817.190
+[^25]: RS 916.441.22
+[^26]: RS 817.02
+[^27]: RS 916.020
+[^28]: RS 916.351.0
+[^29]: RS 812.212.27
+[^30]: RS 916.401
+[^31]: RS 916.404.1
+[^32]: RS 455.1
+[^33]: Le mod. possono essere consultate alla RU 2020 2441.
