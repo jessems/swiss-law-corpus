@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "942.11"
 title: "Beschluss über die Preiskontrolle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/942.11/versions/6335/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/942.11/versions/6984/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5964"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté sur le contrôle des prix
 
-du 23.09.1996 (version entrée en vigueur le 01.01.2011)
+du 23.09.1996 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -67,7 +67,7 @@ Arrête:
 
 ###### Art. 5 Disposition pénale
 
-<sup>1</sup> La poursuite et le jugement des infractions pénales prévues par la législation fédérale ont lieu conformément à la loi sur la justice.
+<sup>1</sup> La poursuite et le jugement des infractions pénales prévues par la législation fédérale ont lieu conformément à la loi sur la justice. La législation sur les amendes d'ordre demeure réservée.
 
 ###### Art. 6 Abrogation
 
@@ -90,6 +90,7 @@ BL/AGS 1996 f 431 / d 435
 | 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
 | 30.11.2010 | Art. 5 | modifié | 01.01.2011 | 2010_153 |
+| 23.11.2021 | Art. 5 al. 1 | modifié | 01.01.2022 | 2021_148 |
 
 # Tableau des modifications – Par article
 
@@ -100,3 +101,4 @@ BL/AGS 1996 f 431 / d 435
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 5 al. 1 | modifié | 23.11.2021 | 01.01.2022 | 2021_148 |
