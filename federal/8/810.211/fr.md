@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20171115/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20171115-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la transplantation d’organes, de tissus et de cellules d’o
 
 (Ordonnance sur la transplantation)
 
-du 16 mars 2007 (Etat le 15 novembre 2017)
+du 16 mars 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -953,7 +953,7 @@ Pour ce qui est de l’assurance, les données suivantes doivent être communiqu
 
 - a. si l’assurance-maladie est compétente: le nom de l’assureur, le numéro de la carte européenne d’assurance maladie ou le numéro de la carte d’assurance du receveur pour l’assurance obligatoire des soins;
 - b. si l’assurance-accidents est compétente: le nom de l’assureur-accidents, le numéro de sinistre et le nom de l’employeur;
-- c. si l’assurance-invalidité est compétente: le numéro AVS selon l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants.[^69]
+- c. si l’assurance-invalidité est compétente: le numéro AVS.
 
 Annexe 3
 
@@ -1116,15 +1116,15 @@ Annexe 7
 
 # Modification du droit en vigueur
 
-…[^70]
+…[^69]
 
 [^1]: RS 810.21
 [^2]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^3]: Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
-[^4]: Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^3]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^4]: Nouvelle teneur selon l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
 [^6]: Nouvelle teneur selon le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
-[^7]: Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^7]: Nouvelle teneur selon l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
 [^9]: Introduite par le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
 [^10]: Introduite par le ch. I 1 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
@@ -1163,18 +1163,18 @@ Annexe 7
 [^43]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
 [^44]: Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4461).
 [^45]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^46]: Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^46]: Nouvelle teneur selon l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
 [^47]: RS 810.305
 [^48]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^49]: Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^49]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
 [^50]: RS 814.912
-[^51]: Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
-[^52]: Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
-[^53]: Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^51]: Nouvelle teneur selon l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+[^52]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
+[^53]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
 [^54]: RS 235.1
 [^55]: RS 235.11
 [^56]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^57]: RS 812.214.5
+[^57]: [RO 2012 705. RO 2018 3719 art. 15]. Voir actuellement l’O du 14 septembre 2018 de l’Institut suisse des produits thérapeutiques sur ses émoluments (RS 812.214.5).
 [^58]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
 [^59]: RS 810.212.4
 [^60]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
@@ -1186,5 +1186,4 @@ Annexe 7
 [^66]: Les tables de mortalité transversales pour la Suisse (1900–2150) selon l’année, le sexe et l’âge sont disponibles à l’adresse Internet suivante: www.bfs.admin.ch>Trouver des statistiques>Catalogues et banques de données>Données>Thème: Naissances et décès 01.04
 [^67]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Abrogé par ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
 [^68]: Ce texte peut être consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne. Il peut aussi être obtenu auprès de l’Académie Suisse des Sciences Médicales, Laupenstrasse 7, 3001 Berne, ou à l’adresse Internet www.samw.ch > Publications > Directives.
-[^69]: RS 831.10
-[^70]: Les mod. peuvent être consultées au RO 2007 1961.
+[^69]: Les mod. peuvent être consultées au RO 2007 1961.
