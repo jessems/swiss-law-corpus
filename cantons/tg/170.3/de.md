@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.3"
 title: "Gesetz über die Verantwortlichkeit"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/88743/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/237242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17950"
 format: "pdf"
 ---
@@ -13,21 +13,20 @@ format: "pdf"
 
 Gesetz über die Verantwortlichkeit *
 (Verantwortlichkeitsgesetz)
-vom 14. Februar 1979 (Stand 1. Juni 2004)
+vom 14. Februar 1979 (Stand 1. Januar 2022)
 
 1. Allgemeines
 § 1
 Geltungsbereich
-1 Den Bestimmungen dieses Gesetzes unterstehen der Staat, die Gemeinden, die Organisationen des kantonalen öffentlichen Rechtes mit eigener Rechtspersönlichkeit
-und die Personen, die mit öffentlichen Aufgaben dieser Gemeinwesen betraut sind,
-seien sie Behördemitglieder, Mitarbeitende, seien sie vollamtlich, nebenamtlich,
-ständig oder vorübergehend tätig. *
+1 Den Bestimmungen dieses Gesetzes unterstehen der Staat, die Gemeinden, die
+Organisationen des kantonalen öffentlichen Rechtes mit eigener Rechtspersönlichkeit und die Personen, die mit öffentlichen Aufgaben dieser Gemeinwesen betraut
+sind, seien sie Behördemitglieder, Mitarbeitende, seien sie vollamtlich, nebenamtlich, ständig oder vorübergehend tätig. *
 2 Für die Kantonalbank und das kantonale Elektrizitätswerk gelten die besonderen
-Bestimmungen ihrer Organisationsgesetze 1).
+Bestimmungen ihrer Organisationsgesetze1).
 § 2
 Begriffsbestimmungen
-1 In den nachfolgenden Bestimmungen werden unter Staat alle in § 1 Absatz 1 erwähnten Gemeinwesen und unter mit öffentlichen Aufgaben betraute Personen alle
-dort genannten Personen verstanden. *
+1 In den nachfolgenden Bestimmungen werden unter Staat alle in § 1 Abs. 1 erwähnten Gemeinwesen und unter mit öffentlichen Aufgaben betraute Personen alle dort
+genannten Personen verstanden. *
 § 3
 Vorbehalt anderer Bestimmungen
 1 … *
@@ -36,7 +35,7 @@ amtliche Verrichtungen kann durch den Grossen Rat in interkantonalen Vereinbarun
 
 1)
 
-951.1; 954.1
+RB 951.1; RB 954.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -44,7 +43,7 @@ amtliche Verrichtungen kann durch den Grossen Rat in interkantonalen Vereinbarun
 
 170.3
 
-Verantwortlichkeitsgesetz (VerantwG)
+Verantwortlichkeitsgesetz
 
 2. Die vermögensrechtliche Verantwortlichkeit
 2.1. Haftung des Staates gegenüber Dritten
@@ -65,7 +64,7 @@ oder die Entstehung oder Verschlimmerung des Schadens verursacht hat.
 § 6
 
 Schadenersatz und Genugtuung bei Verletzung in den persönlichen Verhältnissen
-1 Wer im Sinne von § 4 Absatz 1 in seinen persönlichen Verhältnissen verletzt wird,
+1 Wer im Sinne von § 4 Abs. 1 in seinen persönlichen Verhältnissen verletzt wird,
 hat bei Verschulden der fehlbaren Person dem Staat gegenüber Anspruch auf Schadenersatz und, wo die besondere Schwere der Verletzung und des Verschuldens es
 rechtfertigt, auf Genugtuung. *
 § 7
@@ -78,7 +77,7 @@ an der amtlichen Verrichtung.
 
 2
 
-Verantwortlichkeitsgesetz (VerantwG)
+Verantwortlichkeitsgesetz
 
 170.3
 
@@ -108,59 +107,62 @@ Verjährung
 1 Forderungen des Staates gegen die mit öffentlichen Aufgaben betraute Person verjähren nach einem Jahr seit der Anerkennung oder der gerichtlichen Feststellung der
 Haftpflicht, jedenfalls aber nach zehn Jahren. *
 
+2.3. Gemeinsame Bestimmungen
+§ 12
+Zuständigkeit und Verfahren
+1 Das Verwaltungsgericht beurteilt *
+1. * Ansprüche Dritter aus diesem Gesetz
+2. * Ansprüche des Staates gegen mit öffentlichen Aufgaben betraute Personen
+
 3
 
 170.3
 
-Verantwortlichkeitsgesetz (VerantwG)
+Verantwortlichkeitsgesetz
 
-2.3. Gemeinsame Bestimmungen
-§ 12
-Zuständigkeit und Verfahren
-1 Über Ansprüche Dritter aus diesem Gesetz sowie über Ansprüche des Staates ge gen mit öffentlichen Aufgaben betraute Personen oder mit öffentlichen Aufgaben
-betrauter Personen gegen den Staat entscheidet das Verwaltungsgericht im Verfahren
-der verwaltungsrechtlichen Klage. *
-2 Das Bundesgericht beurteilt Ansprüche Dritter gegen den Staat, die mit Verrichtungen des Regierungsrates, des Obergerichtes, des Kriminalgerichtes 1) oder des Kassationsgerichtes2) begründet werden, sowie Ansprüche des Staates gegen Mitglieder
-des Regierungsrates oder gegen Mitglieder und Angestellte der kantonalen Gerichte. *
-3 Die Gerichte dürfen rechtsmittelfähige rechtskräftige Verfügungen, Entscheide und
-Urteile nicht auf Rechtsverletzung überprüfen.
+3. *
+
+Ansprüche von mit öffentlichen Aufgaben betrauten Personen gegen den
+Staat.
+2 Das Obergericht beurteilt *
+1. * Ansprüche Dritter gegen den Staat, die mit Verrichtungen des Verwaltungsgerichtes begründet werden
+2. * Ansprüche des Staates gegen Mitglieder und Angestellte des Verwaltungsgerichtes.
+3 Für das Verfahren gelten die Bestimmungen über die verwaltungsrechtliche Klage. *
+4 Die Dispositive rechtskräftiger Verfügungen, Entscheide und Urteile sind für das
+Verwaltungs- und Obergericht bei der Beurteilung bindend. *
 § 13
 Ergänzendes Recht
 1 Soweit dieser Abschnitt keine eigene Regelung trifft, sind die Bestimmungen des
-Schweizerischen Obligationenrechtes 3) anwendbar.
+Schweizerischen Obligationenrechtes (OR)1) anwendbar.
 
 3. Die strafrechtliche Verantwortlichkeit
 § 14
 Grundsatz
-1 Für die strafrechtliche Verfolgung der mit öffentlichen Aufgaben betrauten Personen sind die Vorschriften des eidgenössischen sowie des kantonalen Straf- und Strafprozessrechtes massgebend. *
+1 Für die strafrechtliche Verfolgung der mit öffentlichen Aufgaben betrauten Personen sind die Vorschriften des eidgenössischen sowie des kantonalen Straf- und
+Strafprozessrechtes massgebend. *
 § 15
 Ausnahmen
-1 Die Strafverfolgung von Mitgliedern des Grossen Rates, des Regierungsrates und
-der kantonalen Gerichte gemäss § 12 Absatz 2 wegen strafbarer Handlungen, die
-sich auf ihre amtliche Tätigkeit bezieht, bedarf der Ermächtigung durch den Grossen
-Rat.
+1 Die Strafverfolgung von Mitgliedern des Grossen Rates, des Regierungsrates, des
+Obergerichtes und des Verwaltungsgerichtes wegen strafbarer Handlungen, die sich
+auf ihre amtliche Tätigkeit beziehen, bedarf der Ermächtigung durch den Grossen
+Rat. *
 2 Ohne Bewilligung des Grossen Rates darf aus den Ratssitzungen kein Mitglied verhaftet werden.
 
 1)
 
-Abgeschafft durch G vom 5. November 1991; gewährleistet durch BB am 22. Dezember
-1992, in Kraft gesetzt auf den 1. September 1994.
-2)
-Abgeschafft durch G vom 5. November 1991; gewährleistet durch BB am 22. Dezember
-1992, in Kraft gesetzt auf den 1. September 1994.
-3)
-SR 220
-
 4
 
-Verantwortlichkeitsgesetz (VerantwG)
+SR 220
+
+Verantwortlichkeitsgesetz
 
 170.3
 
 4. Die disziplinarische Verantwortlichkeit
 § 16 *
 Grundsatz
-1 Verletzen Personen, die vom Volk, vom Grossen Rat oder von einer anderen Behörde auf Amtsdauer gewählt sind, vorsätzlich oder fahrlässig ihre Dienstpflichten, werden sie disziplinarisch zur Verantwortung gezogen.
+1 Verletzen Personen, die vom Volk, vom Grossen Rat oder von einer anderen Be hörde auf Amtsdauer gewählt sind, vorsätzlich oder fahrlässig ihre Dienstpflichten,
+werden sie disziplinarisch zur Verantwortung gezogen.
 2 Die Gemeinden können für ihre auf Amtsdauer gewählten Personen abweichende
 Bestimmungen vorsehen.
 3 Die vermögensrechtliche und die strafrechtliche Verantwortlichkeit werden durch
@@ -168,7 +170,11 @@ eine disziplinarische Massnahme nicht berührt.
 § 17
 Zuständigkeit
 1 Disziplinarbehörde ist diejenige Behörde, der die Aufsicht über die betroffene Person zusteht. *
-2 Anstände über die Zuständigkeit entscheidet der Regierungsrat im Bereich der Verwaltung, das Obergericht im Bereich der Rechtspflege.
+2 Ist strittig, welche Behörde zuständig ist, entscheidet *
+1. * der Regierungsrat für die Verwaltung
+2. * das Obergericht für die Gerichte und Schlichtungsbehörden in der Zivil- und
+Strafrechtspflege sowie die Kindes- und Erwachsenenschutzbehörden
+3. * das Verwaltungsgericht für die Rekurskommissionen und die Enteignungskommission.
 § 18
 Disziplinarmassnahmen
 1 Disziplinarmassnahmen sind: *
@@ -187,22 +193,20 @@ Verfahren
 eigenes Begehren durchgeführt werden. Die Eröffnung erfolgt durch formellen Beschluss der Disziplinarbehörde; dieser ist dem Beamten mitzuteilen. In leichten Fällen kann auf die Einleitung eines Verfahrens verzichtet werden.
 2 Die Disziplinarbehörde oder deren Beauftragte haben den Tatbestand von Amtes
 wegen abzuklären und alle Beweise abzunehmen, die von Bedeutung sind.
-3 Dem Beamten ist von den gegen ihn erhobenen Vorwürfen Kenntnis zu geben und
-Gelegenheit zur Stellungnahme einzuräumen. Er darf einen Rechtsbeistand beiziehen.
 
 5
 
 170.3
 
-Verantwortlichkeitsgesetz (VerantwG)
+Verantwortlichkeitsgesetz
 
-Das Verfahren ist durch Beschluss der Disziplinarbehörde abzuschliessen. Derselbe
-ist schriftlich zu eröffnen. Er enthält den Sachverhalt, die Entscheidungsgründe, den
-Entscheid und die Rechtsmittelbelehrung. Die Kosten können ganz oder teilweise
-dem fehlbaren Beamten auferlegt werden.
+Dem Beamten ist von den gegen ihn erhobenen Vorwürfen Kenntnis zu geben und
+Gelegenheit zur Stellungnahme einzuräumen. Er darf einen Rechtsbeistand beiziehen.
+4 Das Verfahren ist durch Beschluss der Disziplinarbehörde abzuschliessen. Derselbe ist schriftlich zu eröffnen. Er enthält den Sachverhalt, die Entscheidungsgründe,
+den Entscheid und die Rechtsmittelbelehrung. Die Kosten können ganz oder teilweise dem fehlbaren Beamten auferlegt werden.
 5 Liegt kein Disziplinarfehler vor und hat der Beamte durch das Verfahren unverschuldet erhebliche Nachteile erlitten, steht ihm gegenüber dem Staat Anspruch auf
 Entschädigung und in besonders schweren Fällen auf Genugtuung zu.
-4
+3
 
 § 20
 Vorläufige Einstellung im Amt
@@ -214,7 +218,7 @@ Verjährung
 1 Disziplinarvergehen verjähren fünf Jahre nach ihrer Begehung. Sieht das Strafrecht
 eine längere Verjährungsfrist vor, gilt diese.
 2 Für Beginn, Ruhen und Unterbrechung der Verjährung sind die Bestimmungen des
-Schweizerischen Strafgesetzbuches 1) sinngemäss anwendbar.
+Schweizerischen Strafgesetzbuches (StGB)1) sinngemäss anwendbar.
 
 5. Übergangs- und Schlussbestimmungen
 § 22
@@ -229,7 +233,6 @@ Rückwirkung
 1 Vor dem Inkrafttreten dieses Gesetzes verursachte Schäden werden nach neuem
 Recht beurteilt, sofern sie nicht erledigt worden sind und das Schadensereignis nicht
 länger als fünf Jahre zurückliegt.
-
 1)
 2)
 3)
@@ -240,14 +243,14 @@ SR 311.0
 Aufhebung bisherigen Rechts, ABl. 1979, Seite 577.
 Änderung bisherigen Rechts, ABl. 1979, Seiten 577 und 578.
 
-Verantwortlichkeitsgesetz (VerantwG)
+Verantwortlichkeitsgesetz
 
 170.3
 
 § 25
 Inkrafttreten
 1 Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung von
-§ 12 Absatz 2 durch die Eidgenössischen Räte 1) auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft. 2)
+§ 12 Abs. 2 durch die Eidgenössischen Räte1) auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.2)
 
 1)
 2)
@@ -259,7 +262,7 @@ In Kraft gesetzt auf den 1. Januar 1981.
 
 170.3
 
-Verantwortlichkeitsgesetz (VerantwG)
+Verantwortlichkeitsgesetz
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -281,10 +284,24 @@ Titel 2.2.
 § 11 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 1, 1.
+§ 12 Abs. 1, 2.
+§ 12 Abs. 1, 3.
 § 12 Abs. 2
+§ 12 Abs. 2
+§ 12 Abs. 2, 1.
+§ 12 Abs. 2, 2.
+§ 12 Abs. 3
+§ 12 Abs. 4
 § 14 Abs. 1
+§ 15 Abs. 1
 § 16
 § 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 2, 1.
+§ 17 Abs. 2, 2.
+§ 17 Abs. 2, 3.
 § 18 Abs. 1
 § 20 Abs. 1
 
@@ -309,10 +326,24 @@ Beschluss
 20.12.2000
 18.08.1993
 20.12.2000
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+20.12.2000
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+20.12.2000
+24.03.2021
 20.12.2000
 20.12.2000
-20.12.2000
-20.12.2000
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
 20.12.2000
 20.12.2000
 
@@ -335,10 +366,24 @@ Inkrafttreten
 01.06.2004
 01.01.1994
 01.06.2004
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.06.2004
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.06.2004
+01.01.2022
 01.06.2004
 01.06.2004
-01.06.2004
-01.06.2004
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.06.2004
 01.06.2004
 
@@ -362,9 +407,23 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -387,9 +446,23 @@ keine Angabe
 1/2001
 34/1993
 1/2001
+13/2021
+13/2021
+13/2021
+13/2021
+1/2001
+13/2021
+13/2021
+13/2021
+13/2021
+13/2021
+1/2001
+13/2021
 1/2001
 1/2001
-1/2001
-1/2001
+13/2021
+13/2021
+13/2021
+13/2021
 1/2001
 1/2001
