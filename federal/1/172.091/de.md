@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/18"
 title: "Verordnung vom 8. Dezember 2006 über die Koordination der Politik des Bundes zugunsten der kleinen und mittleren Unternehmen (VKP-KMU)"
 short: "VKP-KMU"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-18-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-18-20220101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Koordination der Politik des Bundes <br>zugunsten der kl
 
 (VKP-KMU)
 
-vom 8. Dezember 2006 (Stand am 1. Januar 2013)
+vom 8. Dezember 2006 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -60,10 +60,10 @@ Das KP-KMU setzt sich aus dem Direktor, der Direktorin oder einem Mitglied der G
 - c. Bundesamt für Justiz (BJ);
 - d. Eidgenössisches Institut für Geistiges Eigentum (IGE);
 - e. Eidgenössische Steuerverwaltung (ESTV);
-- f. Eidgenössische Zollverwaltung (EZV);
+- f. Bundesamt für Zoll und Grenzsicherheit (BAZG)[^2];
 - g. SECO;
 - h. Bundesamt für Landwirtschaft (BLW);
-- i. Staatssekretariat für Bildung, Forschung und Innovation (SBFI)[^2];
+- i. Staatssekretariat für Bildung, Forschung und Innovation (SBFI)[^3];
 - j. Bundesamt für Umwelt (BAFU).
 
 ###### Art. 6 Sitzungen und Vorsitz
@@ -107,7 +107,7 @@ Das KMU-Forum setzt sich zusammen aus:
 - c. einem Vertreter oder einer Vertreterin der Konferenz der kantonalen Volkswirtschaftsdirektoren;
 - d. einem Vertreter oder einer Vertreterin der Gründerzentren für Unternehmen.
 
-<sup>2</sup> Der Bundesrat ernennt die Mitglieder des KMU-Forums und das Präsidium.[^3]
+<sup>2</sup> Der Bundesrat ernennt die Mitglieder des KMU-Forums und das Präsidium.[^4]
 
 ###### Art. 11 Sitzungen und Ko-Präsidium
 
@@ -141,7 +141,7 @@ Das KMU-Forum setzt sich zusammen aus:
 
 ###### Art. 15
 
-…[^4]
+…[^5]
 
 # 6. Abschnitt: Inkrafttreten
 
@@ -150,6 +150,7 @@ Das KMU-Forum setzt sich zusammen aus:
 Diese Verordnung tritt am 1. Februar 2007 in Kraft.
 
 [^1]: SR 172.010
-[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^3]: Fassung gemäss Ziff. I 6.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^4]: Die Änderung kann unter AS 2007 73 konsultiert werden.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^4]: Fassung gemäss Ziff. I 6.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^5]: Die Änderung kann unter AS 2007 73 konsultiert werden.
