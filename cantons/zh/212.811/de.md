@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.811"
 title: "Verordnung über die Organisation und den Geschäftsgang des Sozialversicherungsgerichts"
 lang: "de"
-version: "2011-07-01"
-source: "https://zh.odat.ch/cc/212.811-075.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/212.811-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23269"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -75,7 +75,7 @@ beschliesst:
 - b. die Überwachung der Pflichterfüllung der Kammerleitungen und der Generalsekretärin oder des Generalsekretärs,
 - c. die Sicherstellung der Koordination und der Qualität der Rechtsprechung am Gericht,
 - d. die Publikation von Entscheiden des Gerichts,
-- e. die Anstellung und Beförderung des Personals des Sekretariats und der Kanzlei auf Antrag der Kammern bzw. der Generalsekretärin oder des Generalsekretärs,
+- e. [^4] die Anstellung und Beförderung des juristischen und administrativen Personals auf Antrag der Kammern bzw. der Generalsekretärin oder des Generalsekretärs,
 - f. die Weiterbildung des Personals,
 - g. die Information der Mitarbeitenden des Gerichts.
 
@@ -125,13 +125,13 @@ beschliesst:
 
 <sup>1</sup> Das Sozialversicherungsgericht gliedert sich in mindestens zwei Kammern.
 
-<sup>2</sup> Jede Kammer besteht aus mindestens drei Mitgliedern, den ihr zugeteilten Ersatzmitgliedern, einer Kammersekretärin oder einem Kammersekretär und den Gerichtssekretärinnen und Gerichtssekretären.
+<sup>2</sup> Jede Kammer besteht aus mindestens drei Mitgliedern, den ihr zugeteilten Ersatzmitgliedern, einer Leitenden Gerichtsschreiberin oder einem Leitenden Gerichtsschreiber sowie den Gerichtsschreiberinnen und Gerichtsschreibern.[^4]
 
 <sup>3</sup> Bei Bedarf wirken Mitglieder und Ersatzmitglieder einer andern Kammer mit.
 
 ###### § 11 Kammerleitung
 
-<sup>1</sup> Die Kammerleitung besteht aus den voll- und teilamtlichen Mitgliedern. In der Regel wirken einzelne Ersatzmitglieder sowie die Kammersekretärin oder der Kammersekretär mit beratender Stimme mit.
+<sup>1</sup> Die Kammerleitung besteht aus den voll- und teilamtlichen Mitgliedern. In der Regel wirken einzelne Ersatzmitglieder sowie die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber mit beratender Stimme mit.[^4]
 
 <sup>2</sup> Die Kammerleitung plant und überwacht den Geschäftsgang in der Kammer.
 
@@ -139,13 +139,13 @@ beschliesst:
 
 <sup>4</sup> Sie kann dem Plenum die Behandlung eines Geschäfts beantragen.
 
-###### § 12 Vorsitz
+###### § 12[^4] Vorsitz
 
 <sup>1</sup> Jede Kammer wird von der Präsidentin, vom Präsidenten oder von einer Vizepräsidentin oder einem Vizepräsidenten des Gerichts geleitet.
 
-<sup>2</sup> Die oder der Kammervorsitzende überwacht innerhalb der Kammer die Pflichterfüllung der Mitglieder, der Ersatzmitglieder sowie der Mitarbeitenden des Sekretariats.
+<sup>2</sup> Die oder der Kammervorsitzende überwacht innerhalb der Kammer die Pflichterfüllung der Mitglieder, der Ersatzmitglieder sowie der Gerichtsschreiberinnen und Gerichtsschreiber.
 
-<sup>3</sup> Sie oder er ist unmittelbarer Vorgesetzter der Kammersekretärin oder des Kammersekretärs sowie der Gerichtssekretärinnen und der Gerichtssekretäre der Kammer.
+<sup>3</sup> Sie oder er ist unmittelbarer Vorgesetzter der Leitenden Gerichtsschreiberin oder des Leitenden Gerichtsschreibers sowie der Gerichtsschreiberinnen und der Gerichtsschreiber der Kammer.
 
 ###### § 13 Mitglieder und Ersatzmitglieder
 
@@ -155,15 +155,15 @@ beschliesst:
 
 <sup>3</sup> Die Mitglieder und Ersatzmitglieder sorgen für eine fachkundige sowie speditive Erledigung der ihnen zugeteilten Streitsachen.
 
-###### § 14 Kammersekretärin oder -sekretär
+###### § 14[^4] Leitende Gerichtsschreiberin oder Leitender Gerichtsschreiber
 
-<sup>1</sup> Die Kammersekretärin oder der Kammersekretär bereitet die Geschäfte der oder des Kammervorsitzenden vor und unterstützt diese oder diesen bei der Vorbereitung der Kammerleitungsgeschäfte.
+<sup>1</sup> Die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber bereitet die Geschäfte der oder des Kammervorsitzenden vor und unterstützt diese oder diesen bei der Vorbereitung der Kammerleitungsgeschäfte.
 
-<sup>2</sup> Sie oder er erfüllt die Aufgaben einer Gerichtssekretärin oder eines Gerichtssekretärs und die weiteren, im Stellenbeschrieb festgelegten Aufgaben.
+<sup>2</sup> Sie oder er erfüllt die Aufgaben einer Gerichtsschreiberin oder eines Gerichtsschreibers und die weiteren, im Stellenbeschrieb festgelegten Aufgaben.
 
-###### § 15 Gerichtssekretärinnen und -sekretäre
+###### § 15 Gerichtsschreiberinnen oder Gerichtsschreiber
 
-<sup>1</sup> Die Gerichtssekretärinnen und Gerichtssekretäre arbeiten Urteilsentwürfe aus.
+<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber arbeiten Urteilsentwürfe aus.[^4]
 
 <sup>2</sup> Sie wirken zudem bei der Prozessleitung mit, führen die Protokolle der Sitzungen und redigieren die Entscheide des Gerichts. Sie erfüllen weitere ihnen vom Gericht übertragene Aufgaben.
 
@@ -191,19 +191,20 @@ Die zentralen Dienste besorgen die nichtjuristischen Geschäfte des Gerichts, so
 
 <sup>2</sup> Den übrigen Parteien liegen die Akten im Gerichtsgebäude zur Einsicht auf.
 
-<sup>3</sup> ...[^4]
+<sup>3</sup> ...[^5]
 
 # H. Schlussbestimmung
 
 ###### § 18
 
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^5] auf den vom Sozialversicherungsgericht zu bestimmenden Zeitpunkt in Kraft[^6].
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^6] auf den vom Sozialversicherungsgericht zu bestimmenden Zeitpunkt in Kraft[^7].
 
 <sup>2</sup> Auf dieses Datum wird die Verordnung über die Organisation und den Geschäftsgang des Sozialversicherungsgerichts vom 6. Oktober 1994 aufgehoben.
 
 [^1]: OS 60, 145.
 [^2]: LS 212.81.
 [^3]: Fassung gemäss B vom 12. April 2011 (OS 66, 827; ABl 2011, 1424). In Kraft seit 1. Juli 2011.
-[^4]: Aufgehoben durch B vom 12. April 2011 (OS 66, 827; ABl 2011, 1424). In Kraft seit 1. Juli 2011.
-[^5]: Vom Kantonsrat genehmigt am 21. März 2005.
-[^6]: In Kraft seit 1. April 2005.
+[^4]: Fassung gemäss B vom 15. Dezember 2020 (OS 76, 548; ABl 2021-01-15). In Kraft seit 1. Januar 2022.
+[^5]: Aufgehoben durch B vom 12. April 2011 (OS 66, 827; ABl 2011, 1424). In Kraft seit 1. Juli 2011.
+[^6]: Vom Kantonsrat genehmigt am 21. März 2005.
+[^7]: In Kraft seit 1. April 2005.
