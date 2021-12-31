@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des WBF<br>über die biologische Landwirtschaft
 
-vom 22. September 1997 (Stand am 1. Januar 2021)
+vom 22. September 1997 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)*[^1]*,
 
@@ -68,23 +68,23 @@ Für die Herstellung, Zubereitung und Formulierung von biologischer Hefe dürfen
 
 ###### Art. 3b[^18] Verwendung von Erzeugnissen und Stoffen nach Artikel 16j Absatz 2 Buchstaben b und c der Bio-Verordnung bei der Herstellung von Wein
 
-Für die Herstellung von Wein dürfen nur Erzeugnisse und Stoffe nach Anhang VIII*a* zur Verordnung (EG) 889/2008[^19] verwendet werden.
+Für die Herstellung von Wein dürfen nur Erzeugnisse und Stoffe nach Anhang V Teil D der Durchführungsverordnung (EU) 2021/1165[^19] verwendet werden.
 
 ###### Art. 3c[^20] Önologische Verfahren und Behandlungen sowie ihre Einschränkungen
 
-Zulässig sind die önologischen Verfahren und Behandlungen nach Artikel 29*d* der Verordnung (EG) Nr. 889/2008[^21].
+Zulässig sind die önologischen Verfahren und Behandlungen nach Anhang II Teil VI Ziffer 3 der Verordnung (EU) 2018/848 in der Fassung gemäss Anhang 3*b*.
 
-###### Art. 4[^22]
+###### Art. 4[^21]
 
-###### Art. 4a[^23]
+###### Art. 4a[^22]
 
-###### Art. 4a<sup>bis</sup>[^24] Gattungsspezifische Anforderungen an die biologische <br>Nutztierhaltung
+###### Art. 4a<sup>bis</sup>[^23] Gattungsspezifische Anforderungen an die biologische <br>Nutztierhaltung
 
 <sup>1</sup> Bezüglich der gattungsspezifischen Anforderungen an die biologische Nutztierhaltung gelten die Bestimmungen nach Anhang 5.
 
 <sup>2</sup> Die Anforderungen an den Laufhof und den Aussenklimabereich sowie weitere Vorschriften für die Unterbringung bei den verschiedenen Tierarten sind in Anhang 6 festgelegt.
 
-###### Art. 4a<sup>ter</sup>[^25] Verbotene Futtermittelzusatzstoffe, -verarbeitungshilfstoffe<br>und Verarbeitungsmethoden
+###### Art. 4a<sup>ter</sup>[^24] Verbotene Futtermittelzusatzstoffe, -verarbeitungshilfstoffe<br>und Verarbeitungsmethoden
 
 <sup>1</sup>
 
@@ -101,7 +101,7 @@ Verboten sind folgende Futtermittelzusatzstoffe und -verarbeitungshilfsstoffe:
 
 <sup>3</sup> Die Extraktion mit organischen Lösemitteln mit Ausnahme von Ethanol, die Fetthärtung und die Raffination durch eine chemische Behandlung sind verboten.
 
-###### Art. 4b[^26] Verwendung von Futtermittel-Ausgangsprodukten und <br>Futtermittelzusatzstoffen
+###### Art. 4b[^25] Verwendung von Futtermittel-Ausgangsprodukten und <br>Futtermittelzusatzstoffen
 
 <sup>1</sup>
 
@@ -123,21 +123,21 @@ Bei der Verarbeitung von biologischen Futtermitteln und der Fütterung von Tiere
   - 3. die Verwendung von Fischproteinhydrolysat auf Jungtiere beschränkt ist;
 - g. Salz in Form von Meersalz oder rohem Steinsalz.
 
-<sup>2</sup> Die Bestimmungen der Futtermittel-Verordnung vom 26. Oktober 2011[^27] sind vorbehalten.
+<sup>2</sup> Die Bestimmungen der Futtermittel-Verordnung vom 26. Oktober 2011[^26] sind vorbehalten.
 
-###### Art. 4c[^28] Reinigungs- und Desinfektionsmittel
+###### Art. 4c[^27] Reinigungs- und Desinfektionsmittel
 
 Die Reinigungs- und Desinfektionsmittel nach Anhang 8 sind in der biologischen Nutztierhaltung zugelassen.
 
-###### Art. 4d[^29]
+###### Art. 4d[^28]
 
-###### Art. 4e[^30] Übermittlung der Daten durch die Zertifizierungsstellen
+###### Art. 4e[^29] Übermittlung der Daten durch die Zertifizierungsstellen
 
 <sup>1</sup> Die Daten über das vorangegangene Jahr sind dem Bundesamt für Landwirtschaft (BLW) jährlich bis zum 31. Januar zu übermitteln.
 
 <sup>2</sup> Für die Übermittlung der Daten des jährlichen Berichts nach Artikel 30*d* Absatz 3 der Bio-Verordnung müssen die Zertifizierungsstellen die Vorlagen nach Anhang 12 dieser Verordnung verwenden. Das zuständige Organ der kantonalen Lebensmittelkontrolle kann bei den Zertifizierungsstellen den jährlichen Bericht zu den Unternehmen aus ihrem Kanton anfordern.
 
-# 2. Abschnitt:[^31] Bestimmungen an die Bienenhaltung und Imkereierzeugnisse
+# 2. Abschnitt:[^30] Bestimmungen an die Bienenhaltung und Imkereierzeugnisse
 
 ###### Art. 5 Landwirtschaftliche Nutzfläche
 
@@ -161,21 +161,21 @@ Imkereibetriebe dürfen ihre Erzeugnisse auch dann als biologische Erzeugnisse k
 
 <sup>2</sup> Zur Erneuerung des Bestands können jährlich 10 Prozent der Königinnen und Schwärme, die dieser Verordnung nicht entsprechen, der biologischen Einheit zugesetzt werden, sofern die Königinnen und Schwärme in den Bienenstöcken auf Waben oder Wachsböden aus biologischen Einheiten gesetzt werden. In diesem Fall gilt der Umstellungszeitraum nicht.
 
-<sup>2bis</sup> Für Leistungsprüfungen nach Artikel 4 der Tierzuchtverordnung vom 14. November 2007[^32] können Bienen, die nicht aus Biobetrieben stammen, auf dem biologischen Betrieb gehalten werden, sofern sie in den Bienenstöcken auf Waben oder Wachsböden aus biologischen Einheiten gesetzt werden. In diesem Fall gilt der Umstellungszeitraum nicht.[^33]
+<sup>2bis</sup> Für Leistungsprüfungen nach Artikel 4 der Tierzuchtverordnung vom 14. November 2007[^31] können Bienen, die nicht aus Biobetrieben stammen, auf dem biologischen Betrieb gehalten werden, sofern sie in den Bienenstöcken auf Waben oder Wachsböden aus biologischen Einheiten gesetzt werden. In diesem Fall gilt der Umstellungszeitraum nicht.[^32]
 
-<sup>3</sup> Im Fall einer hohen Sterberate aus gesundheitlichen Gründen oder in Katastrophensituationen kann ein Bestand, nach vorgängiger schriftlicher Zustimmung durch die Zertifizierungsstelle, durch den Zukauf konventioneller Bienenvölker wiederaufgebaut werden, wenn Bienenvölker, die den Vorschriften dieser Verordnung entsprechen, nicht verfügbar sind; in diesem Fall gilt der Umstellungszeitraum von einem Jahr.[^34]
+<sup>3</sup> Im Fall einer hohen Sterberate aus gesundheitlichen Gründen oder in Katastrophensituationen kann ein Bestand, nach vorgängiger schriftlicher Zustimmung durch die Zertifizierungsstelle, durch den Zukauf konventioneller Bienenvölker wiederaufgebaut werden, wenn Bienenvölker, die den Vorschriften dieser Verordnung entsprechen, nicht verfügbar sind; in diesem Fall gilt der Umstellungszeitraum von einem Jahr.[^33]
 
 ###### Art. 9 Standort der Bienenstöcke
 
 Für den Standort der Bienenstöcke gilt:
 
 - a. In einem Umkreis von 3 km um den Bienenstock muss die Bienenweide im wesentlichen aus Pflanzen der biologischen Landwirtschaft und/oder Wildpflanzen nach Kapitel 2 der Bio-Verordnung sowie aus Kulturpflanzen bestehen, die den Vorschriften dieser Verordnung zwar nicht entsprechen, deren landwirtschaftliche Pflege jedoch den ökologischen Leistungsnachweis des Bundes erfüllen und welche die biologische Qualität der Imkereierzeugnisse nicht nennenswert beeinträchtigen.
-- b.[^35] Der Bienenstock muss sich in ausreichender Entfernung von Verschmutzungsquellen befinden, die die Imkereierzeugnisse kontaminieren oder die Gesundheit der Bienen beeinträchtigen können. Die Zertifizierungsstelle legt Massnahmen fest, welche die Einhaltung dieser Anforderung gewährleisten. Die Bestimmungen dieses Buchstabens gelten nicht für Gebiete, in denen keine Pflanzenblüte stattfindet, und nicht während der Ruhezeit der Bienenvölker.
+- b.[^34] Der Bienenstock muss sich in ausreichender Entfernung von Verschmutzungsquellen befinden, die die Imkereierzeugnisse kontaminieren oder die Gesundheit der Bienen beeinträchtigen können. Die Zertifizierungsstelle legt Massnahmen fest, welche die Einhaltung dieser Anforderung gewährleisten. Die Bestimmungen dieses Buchstabens gelten nicht für Gebiete, in denen keine Pflanzenblüte stattfindet, und nicht während der Ruhezeit der Bienenvölker.
 - c. Der Standort muss genug natürliche Quellen an Nektar, Honigtau und Pollen für die Bienen und Zugang zu Wasser bieten.
 
 ###### Art. 10 Standortverzeichnis
 
-<sup>1</sup> Der Betreiber hat der Zertifizierungsstelle eine Karte in einem geeigneten Massstab vorzulegen, auf welcher der Standort der Bienenstöcke mit Angabe des Ortes (Flur-, Grundstücksangabe), Tracht, Völkerzahl, Lagerplätze für Produkte, und gegebenenfalls der Orte, an denen bestimmte Verarbeitungs- und/oder Verpackungsvorgänge stattfinden, eingetragen sind. Werden durch das WBF keine Gebiete oder Regionen nach Artikel 16*h* Absatz 3 der Bio-Verordnung bezeichnet, so muss der Betreiber der Zertifizierungsstelle geeignete Unterlagen und Nachweise, gegebenenfalls mit geeigneten Analysen, vorlegen, aus denen hervorgeht, dass die seinen Bienenvölkern zugänglichen Gebiete die Bedingungen dieser Verordnung erfüllen.[^36]
+<sup>1</sup> Der Betreiber hat der Zertifizierungsstelle eine Karte in einem geeigneten Massstab vorzulegen, auf welcher der Standort der Bienenstöcke mit Angabe des Ortes (Flur-, Grundstücksangabe), Tracht, Völkerzahl, Lagerplätze für Produkte, und gegebenenfalls der Orte, an denen bestimmte Verarbeitungs- und/oder Verpackungsvorgänge stattfinden, eingetragen sind. Werden durch das WBF keine Gebiete oder Regionen nach Artikel 16*h* Absatz 3 der Bio-Verordnung bezeichnet, so muss der Betreiber der Zertifizierungsstelle geeignete Unterlagen und Nachweise, gegebenenfalls mit geeigneten Analysen, vorlegen, aus denen hervorgeht, dass die seinen Bienenvölkern zugänglichen Gebiete die Bedingungen dieser Verordnung erfüllen.[^35]
 
 <sup>2</sup> Die Zertifizierungsstelle muss binnen einer mit ihr vereinbarten Frist über die Versetzung der Bienenstöcke unterrichtet werden (z. B. Wanderverzeichnis).
 
@@ -184,7 +184,7 @@ Für den Standort der Bienenstöcke gilt:
 Zu jedem Bienenvolk hat der Betreiber ein Bienenvolkverzeichnis zu führen. Darin sind festzuhalten:
 
 - a. der Standort des Bienenstocks;
-- b. Angaben zur Identifizierung der Bienenvölker (gemäss Tierseuchenverordnung vom 27. Juni 1995[^37] – Bestandeskontrolle der Bienenvölker);
+- b. Angaben zur Identifizierung der Bienenvölker (gemäss Tierseuchenverordnung vom 27. Juni 1995[^36] – Bestandeskontrolle der Bienenvölker);
 - c. Angaben zur künstlichen Fütterung;
 - d. Entnahme der Honigwaben und Massnahmen der Honiggewinnung.
 
@@ -194,7 +194,7 @@ Zu jedem Bienenvolk hat der Betreiber ein Bienenvolkverzeichnis zu führen. Dari
 
 <sup>2</sup> Künstliche Fütterung des Bienenvolks ist zulässig, wenn die vom Volk eingelagerten Vorräte nicht ausreichen. Für die künstliche Fütterung ist biologisch erzeugter Honig, vorzugsweise aus derselben biologischen Bienenhaltungseinheit, zu verwenden.
 
-<sup>3</sup> Mit Zustimmung durch die Zertifizierungsstelle kann für die künstliche Fütterung anstelle von biologisch erzeugtem Honig biologisch erzeugter Zuckersirup oder biologisch erzeugter Futterteig verwendet werden, insbesondere wenn eine Kristallisierung des Honigs auf Grund der klimatischen Verhältnisse (z. B. infolge Bildung von Melizitosehonig) dies erfordert.[^38]
+<sup>3</sup> Mit Zustimmung durch die Zertifizierungsstelle kann für die künstliche Fütterung anstelle von biologisch erzeugtem Honig biologisch erzeugter Zuckersirup oder biologisch erzeugter Futterteig verwendet werden, insbesondere wenn eine Kristallisierung des Honigs auf Grund der klimatischen Verhältnisse (z. B. infolge Bildung von Melizitosehonig) dies erfordert.[^37]
 
 <sup>4</sup> Künstliche Fütterung ist nur zwischen der letzten Honigernte und 15 Tage vor dem Beginn der nächsten Nektar- oder Honigtautrachtzeit zulässig.
 
@@ -213,7 +213,7 @@ Die Krankheitsvorsorge in der Bienenhaltung beruht auf folgenden Grundsätzen:
 
 ###### Art. 14 Tierärztliche Behandlung
 
-<sup>1</sup> Erkrankte und infizierte Bienenvölker sind unverzüglich nach der Tierseuchenverordnung vom 27. Juni 1995[^39] zu behandeln; erforderlichenfalls sind sie in ein Isolierhaus zu überführen.
+<sup>1</sup> Erkrankte und infizierte Bienenvölker sind unverzüglich nach der Tierseuchenverordnung vom 27. Juni 1995[^38] zu behandeln; erforderlichenfalls sind sie in ein Isolierhaus zu überführen.
 
 <sup>2</sup> Es dürfen nur Tierarzneimittel verwendet werden, die vom Schweizerischen Heilmittelinstitut zugelassen sind. Ausgenommen davon sind Ameisensäure, Milchsäure, Essigsäure und Oxalsäure sowie die Substanzen Menthol, Thymol, Eukalyptol und Kampfer zur Bekämpfung der Varroatose.
 
@@ -231,9 +231,9 @@ Die Krankheitsvorsorge in der Bienenhaltung beruht auf folgenden Grundsätzen:
 
 <sup>1</sup> Die Vernichtung von Bienen in den Waben als Methode zur Ernte der Imkereierzeugnisse ist verboten.
 
-<sup>2</sup> Verstümmelungen wie das Beschneiden der Flügel der Königin sind verboten. Ausgenommen ist das Beschneiden der Flügel der Königin für Leistungsprüfungen nach Artikel 4 der Tierzuchtverordnung vom 14. November 2007[^40].[^41]
+<sup>2</sup> Verstümmelungen wie das Beschneiden der Flügel der Königin sind verboten. Ausgenommen ist das Beschneiden der Flügel der Königin für Leistungsprüfungen nach Artikel 4 der Tierzuchtverordnung vom 14. November 2007[^39].[^40]
 
-<sup>3</sup> Das Ersetzen der Königin durch Beseitigung der alten Königin ist zulässig. Natürliche Zucht- und Vermehrungsverfahren sind zu bevorzugen. Hierbei ist der Schwarmtrieb zu berücksichtigen. Die Verwendung gentechnisch veränderter Bienen ist nicht erlaubt.[^42]
+<sup>3</sup> Das Ersetzen der Königin durch Beseitigung der alten Königin ist zulässig. Natürliche Zucht- und Vermehrungsverfahren sind zu bevorzugen. Hierbei ist der Schwarmtrieb zu berücksichtigen. Die Verwendung gentechnisch veränderter Bienen ist nicht erlaubt.[^41]
 
 <sup>4</sup> Die Vernichtung der Drohnenbrut ist nur als Mittel zur Eindämmung der Varroatose zulässig.
 
@@ -259,22 +259,22 @@ Die Krankheitsvorsorge in der Bienenhaltung beruht auf folgenden Grundsätzen:
 
 <sup>7</sup> Zur Säuberung und Desinfizierung von Materialien, Gebäuden, Einrichtungen, Werkzeug und Erzeugnissen, die in der Bienenzucht verwendet werden, sind nur die in Anhang 8 genannten geeigneten Stoffe zulässig.
 
-# 2a. Abschnitt:[^43] Kontrollbescheinigung für Einfuhren
+# 2a. Abschnitt:[^42] Kontrollbescheinigung für Einfuhren
 
-###### Art. 16a[^44] Verwaltung der Zugangsrechte zu Traces
+###### Art. 16a[^43] Verwaltung der Zugangsrechte zu Traces
 
 <sup>1</sup> Das BLW informiert die zuständige Stelle der Europäischen Kommission, wem es die Zugangsrechte zu Traces erteilt hat und koordiniert mit dieser Stelle die Zusammenarbeit und die Kontakte in Bezug auf Traces.
 
 <sup>2</sup> Es aktualisiert die Zugangsrechte bei Änderungen.
 
-###### Art. 16b[^45] Ausstellung der Kontrollbescheinigung
+###### Art. 16b[^44] Ausstellung der Kontrollbescheinigung
 
 <sup>1</sup>
 
 Die Kontrollbescheinigung muss, bevor die Sendung das Ausfuhr- oder Ursprungsdrittland verlässt, ausgestellt werden:
 
 - a. von der Behörde oder Zertifizierungsstelle des Erzeugers oder Verarbeiters;
-- b. sofern nicht der Erzeuger oder Verarbeiter selbst, sondern ein anderes Unternehmen den letzten Arbeitsgang zur Aufbereitung ausführt: von der Behörde oder der Zertifizierungsstelle dieses Unternehmens.[^46]
+- b. sofern nicht der Erzeuger oder Verarbeiter selbst, sondern ein anderes Unternehmen den letzten Arbeitsgang zur Aufbereitung ausführt: von der Behörde oder der Zertifizierungsstelle dieses Unternehmens.[^45]
 
 <sup>2</sup>
 
@@ -297,11 +297,11 @@ Die Behörde oder Zertifizierungsstelle muss vor der Ausstellung der Kontrollbes
   - 2. sich vergewissern, dass das Erzeugnis durch eine nach Artikel 23 oder 23*a* der Bio-Verordnung dazu berechtigte Behörde oder Zertifizierungsstelle geprüft wurde, und
   - 3. gegebenenfalls aufgrund ihrer Risikobewertung eine Warenkontrolle durchführen.
 
-<sup>4</sup> Die Behörde oder Zertifizierungsstelle muss, bevor die Sendung das Ausfuhr- oder Ursprungsdrittland verlässt, mit der Erklärung in Feld 18 der Kontrollbescheinigung bestätigen, dass das betreffende Produkt gemäss den Bestimmungen der Bio-Verordnung oder der Verordnung (EG) Nr. 834/2007[^47] produziert worden ist.[^48]
+<sup>4</sup> Die Behörde oder Zertifizierungsstelle muss, bevor die Sendung das Ausfuhr- oder Ursprungsdrittland verlässt, mit der Erklärung in Feld 18 der Kontrollbescheinigung bestätigen, dass das betreffende Produkt gemäss den Bestimmungen der Bio-Verordnung oder der Verordnung (EG) Nr. 834/2007[^46] produziert worden ist.[^47]
 
 ###### Art. 16c Anforderungen an die Kontrollbescheinigung
 
-<sup>1</sup> Die Kontrollbescheinigung muss den Vorgaben nach Anhang 9 Teil A oder dem Muster in Anhang V der Verordnung (EG) Nr. 1235/2008[^49] entsprechen. Sie muss in Deutsch, Französisch, Italienisch oder Englisch erstellt sein.[^50]
+<sup>1</sup> Die Kontrollbescheinigung muss den Vorgaben nach Anhang 9 Teil A oder dem Muster in Anhang V der Verordnung (EG) Nr. 1235/2008[^48] entsprechen. Sie muss in Deutsch, Französisch, Italienisch oder Englisch erstellt sein.[^49]
 
 <sup>2</sup> Nachträgliche Änderungen müssen durch die ausstellende Behörde oder Zertifizierungsstelle beglaubigt werden.
 
@@ -312,14 +312,14 @@ Die Behörde oder Zertifizierungsstelle muss vor der Ausstellung der Kontrollbes
 Als Original der Kontrollbescheinigung gilt:
 
 - a. die ausgedruckte und von Hand unterzeichnete Kopie der in Traces ausgefüllten Bescheinigung; oder
-- b.[^51]
+- b.[^50]
   eine Kontrollbescheinigung, die versehen wurde mit:
-  - 1. einer fortgeschrittenen elektronischen Signatur nach Artikel 2 Buchstabe b des Bundesgesetzes vom 18. März 2016[^52] über die elektronische Signatur, oder
-  - 2. einem qualifizierten elektronischen Siegel nach Artikel 3 Nummer 27 der Verordnung (EU) Nr. 910/2014[^53].[^54]
+  - 1. einer fortgeschrittenen elektronischen Signatur nach Artikel 2 Buchstabe b des Bundesgesetzes vom 18. März 2016[^51] über die elektronische Signatur, oder
+  - 2. einem qualifizierten elektronischen Siegel nach Artikel 3 Nummer 27 der Verordnung (EU) Nr. 910/2014[^52].[^53]
 
-<sup>5</sup> Handelt es sich beim Original der Kontrollbescheinigung um eine ausgedruckte und von Hand unterzeichnete Kopie der in Traces ausgefüllten Bescheinigung, so prüfen die Behörde oder Zertifizierungsstelle im Drittland, die Zertifizierungsstelle im Rahmen der Prüfung nach Artikel 16*d* und der erste Empfänger in jeder Phase der Ausstellung und des Versehens der Kontrollbescheinigung mit einem Sichtvermerk und ihres Vorlegens, ob die unterzeichnete Kopie mit den Angaben in Traces übereinstimmt.[^55]
+<sup>5</sup> Handelt es sich beim Original der Kontrollbescheinigung um eine ausgedruckte und von Hand unterzeichnete Kopie der in Traces ausgefüllten Bescheinigung, so prüfen die Behörde oder Zertifizierungsstelle im Drittland, die Zertifizierungsstelle im Rahmen der Prüfung nach Artikel 16*d* und der erste Empfänger in jeder Phase der Ausstellung und des Versehens der Kontrollbescheinigung mit einem Sichtvermerk und ihres Vorlegens, ob die unterzeichnete Kopie mit den Angaben in Traces übereinstimmt.[^54]
 
-###### Art. 16d[^56] Prüfung der Kontrollbescheinigung und der Sendung
+###### Art. 16d[^55] Prüfung der Kontrollbescheinigung und der Sendung
 
 <sup>1</sup> Für jede Sendung muss der Importeur die Kontrollbescheinigung seiner Zertifizierungsstelle vorlegen. Er darf die Sendung erst vermarkten oder aufbereiten, wenn die Zertifizierungsstelle die Sendung geprüft und Feld 20 der Kontrollbescheinigung ausgefüllt hat. Die Prüfung der Sendung durch die Zertifizierungsstelle beinhaltet eine systematische Dokumentenprüfung, stichprobenartige Identitätskontrollen, ob die Angaben in den Begleitdokumenten mit der Sendung übereinstimmen, und Warenkontrollen aufgrund einer Risikobewertung.
 
@@ -327,7 +327,7 @@ Als Original der Kontrollbescheinigung gilt:
 
 <sup>3</sup> Nach Annahme der Sendung bestätigt der erste Empfänger mit der Erklärung in Feld 21 der Kontrollbescheinigung, dass er die Annahme der Sendung gemäss Anhang 1 Ziffer 8.5 der Bio-Verordnung vorgenommen hat. Anschliessend sendet er das Original an den in Feld 11 der Kontrollbescheinigung genannten Importeur. Der Importeur muss die Kontrollbescheinigung mindestens zwei Jahre lang aufbewahren.
 
-###### Art. 16e[^57] Aufbereitung einer Sendung vor der Verzollung
+###### Art. 16e[^56] Aufbereitung einer Sendung vor der Verzollung
 
 Soll eine Sendung vor der Verzollung einer oder mehreren Aufbereitungen im Sinne von Artikel 4 Buchstabe c der Bio-Verordnung unterworfen werden, so muss vor der ersten Aufbereitung das Verfahren nach Artikel 16*d* Absatz 1 abgeschlossen sein. Die Bezugsnummer der Zollanmeldung für das Zollager oder die aktive Veredelung ist in Feld 19 der Kontrollbescheinigung anzugeben.
 
@@ -335,19 +335,19 @@ Soll eine Sendung vor der Verzollung einer oder mehreren Aufbereitungen im Sinne
 
 <sup>1</sup> Soll eine Sendung vor der Verzollung in mehrere Partien aufgeteilt werden, so muss vor der Aufteilung das Verfahren nach Artikel 16*d* Absatz 1 abgeschlossen sein.
 
-<sup>2</sup> Für jede der Partien, die sich aus der Aufteilung ergeben, übermittelt der Importeur der Zertifizierungsstelle über Traces zusätzlich eine Teilkontrollbescheinigung.[^58]
+<sup>2</sup> Für jede der Partien, die sich aus der Aufteilung ergeben, übermittelt der Importeur der Zertifizierungsstelle über Traces zusätzlich eine Teilkontrollbescheinigung.[^57]
 
-<sup>3</sup> Die Teilkontrollbescheinigung muss den Vorgaben nach Anhang 9 Teil B entsprechen.[^59]
+<sup>3</sup> Die Teilkontrollbescheinigung muss den Vorgaben nach Anhang 9 Teil B entsprechen.[^58]
 
-<sup>4</sup> Die zuständige Zertifizierungsstelle des Importeurs bestätigt mit der Erklärung in Feld 13, dass sich die Teilkontrollbescheinigung auf die in Feld 3 genannte Kontrollbescheinigung bezieht.[^60]
+<sup>4</sup> Die zuständige Zertifizierungsstelle des Importeurs bestätigt mit der Erklärung in Feld 13, dass sich die Teilkontrollbescheinigung auf die in Feld 3 genannte Kontrollbescheinigung bezieht.[^59]
 
 <sup>5</sup> Eine Kopie jeder Teilkontrollbescheinigung wird zusammen mit dem Original der Kontrollbescheinigung vom Importeur aufbewahrt. Sie muss mit dem Aufdruck «KOPIE» oder «DUPLIKAT» versehen sein.
 
-<sup>6</sup> ...[^61]
+<sup>6</sup> …[^60]
 
-<sup>7</sup> Nach Annahme einer Partie bestätigt der Empfänger dieser Partie mit der Erklärung in Feld 14 der Teilkontrollbescheinigung, dass die Annahme der Lieferung gemäss Anhang 1 Ziffer 8.5 der Bio-Verordnung erfolgt ist. Er muss die Teilkontrollbescheinigung mindestens zwei Jahre lang aufbewahren.[^62]
+<sup>7</sup> Nach Annahme einer Partie bestätigt der Empfänger dieser Partie mit der Erklärung in Feld 14 der Teilkontrollbescheinigung, dass die Annahme der Lieferung gemäss Anhang 1 Ziffer 8.5 der Bio-Verordnung erfolgt ist. Er muss die Teilkontrollbescheinigung mindestens zwei Jahre lang aufbewahren.[^61]
 
-# 2b. Abschnitt:[^63] Informationssystem für biologisches Saatgut und vegetatives Vermehrungsmaterial
+# 2b. Abschnitt:[^62] Informationssystem für biologisches Saatgut und vegetatives Vermehrungsmaterial
 
 ###### Art. 16g Aufnahme in das Informationssystem
 
@@ -396,21 +396,21 @@ Zu jeder Art, die von einem Nachweisdokument gemäss Artikel 16*k* Absatz 1 betr
 - c. die Gesamtmenge an nicht biologischem Saatgut oder vegetativem Vermehrungsmaterial, das von den Bezügern von Nachweisdokumenten verwendet worden ist;
 - d. die chemische Behandlung aus Gründen der Pflanzengesundheit nach Artikel 13*a* Absatz 6 der Bio-Verordnung.
 
-# 3. Abschnitt:[^64] Schlussbestimmungen
+# 3. Abschnitt:[^63] Schlussbestimmungen
 
-###### Art. 17[^65]
+###### Art. 17[^64]
 
-###### Art. 18[^66] Inkrafttreten
+###### Art. 18[^65] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-# Übergangsbestimmungen der Änderung vom 2. November 2006[^67]
+# Übergangsbestimmungen der Änderung vom 2. November 2006[^66]
 
 Biologische Produkte dürfen noch bis zum 31. Dezember 2007 gemäss den bisherigen Bestimmungen von Anhang 3 Teil A und B hergestellt und abgegeben werden. Am 31. Dezember 2007 vorhandene Bestände dürfen noch bis zu ihrer Erschöpfung abgegeben werden.
 
-# Übergangsbestimmungen zur Änderung vom 1. Dezember 2011[^68]
+# Übergangsbestimmungen zur Änderung vom 1. Dezember 2011[^67]
 
-# Übergangsbestimmungen zur Änderung vom 31. Oktober 2012[^69]
+# Übergangsbestimmungen zur Änderung vom 31. Oktober 2012[^68]
 
 <sup>1</sup> Müssen für Nicht-Wiederkäuer zur Ergänzung der betriebseigenen Futtergrundlage Futtermittel zugekauft werden und sind biologische Futtermittel nicht in ausreichender Menge verfügbar, so dürfen in Absprache mit der Zertifizierungsstelle bis zum 31. Dezember 2015 nicht biologische Eiweissfuttermittel zugekauft werden. Der Anteil der Eiweissfuttermittel aus nicht biologischem Anbau darf, bezogen auf die Trockensubstanz, pro Jahr höchstens 5 Prozent des gesamten Futterverzehrs für Schweine und Geflügel betragen. Futtermittel-Ausgangsprodukte nach Anhang 7 Teil A Ziffer 2 gelten als Eiweissfuttermittel.
 
@@ -418,11 +418,13 @@ Biologische Produkte dürfen noch bis zum 31. Dezember 2007 gemäss den bisherig
 
 <sup>3</sup> Am 1. Januar 2015 vorhandene Lagerbestände von Futtermitteln, die nach bisherigem Recht hergestellt sind, können noch bis zur Erschöpfung der Bestände verkauft beziehungsweise bis zum Ablauf des Haltbarkeitsdatums verfüttert werden.
 
-<sup>4</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2018 verlängert.[^70]
+<sup>4</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2018 verlängert.[^69]
 
-<sup>5</sup> Die Frist nach Absatz 4 wird bis zum 31. Dezember 2020 verlängert.[^71]
+<sup>5</sup> Die Frist nach Absatz 4 wird bis zum 31. Dezember 2020 verlängert.[^70]
 
-<sup>6</sup> Die Frist nach Absatz 5 wird bis zum 31. Dezember 2022 verlängert.[^72]
+<sup>6</sup> Die Frist nach Absatz 5 wird bis zum 31. Dezember 2022 verlängert.[^71]
+
+<sup>7</sup> Die Frist nach Absatz 6 wird für Ferkel bis 35 kg und für Junggeflügel bis zum 31. Dezember 2025 verlängert.[^72]
 
 # Übergangsbestimmungen zur Änderung vom 1. September 2016[^73]
 
@@ -437,13 +439,23 @@ Biologische Produkte dürfen noch bis zum 31. Dezember 2007 gemäss den bisherig
 
 <sup>3</sup> Die Frist nach Absatz 1 wird für die Lebensmittelzusatzstoffe und Verarbeitungshilfsstoffe nach Absatz 1 Buchstaben b, c und d bis zum 31. Dezember 2019 verlängert.[^74]
 
+# Übergangsbestimmungen zur Änderung vom 3. November 2021[^75]
+
+<sup>1</sup> Bis zum 31. Dezember 2022 dürfen für die Herstellung von verarbeiteten Lebensmitteln verwendet werden:
+
+- a. Lecithin (E 322) und Carnaubawachs (E 903) nach Anhang 3 Teil A aus biologischen Rohstoffen;
+- b. Johannisbrotkernmehl (E 410), Guarkernmehl (E 412), Gummi Arabicum (E 414), Gellan (E 418) und Glycerin (E 422) nach Anhang 3 Teil A aus nicht biologischer Produktion;
+- c. Carnaubawachs für die Aufbereitung von Lebensmitteln pflanzlichen Ursprungs nach Anhang 3 Teil B Ziffer 1 aus biologischen Rohstoffen.
+
+<sup>2</sup> Biologische Produkte dürfen noch bis zum 31. Dezember 2023 gemäss den bisherigen Bestimmungen von Anhang 3 Teil C hergestellt und abgegeben werden. Am 31. Dezember 2023 vorhandene Bestände dürfen noch bis zu ihrer Erschöpfung abgegeben werden.
+
 Anhang 1
 
 (Art. 1 und 16 Abs. 5)
 
 # Zugelassene Pflanzenschutzmittel und Verwendungsvorschriften
 
-Sämtliche gelisteten Pflanzenschutzmittel unterliegen den Anwendungsvorschriften nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010[^75] (PSMV). Strengere Verwendungsvorschriften für die biologische Produktion sind in der zweiten Spalte jeder Tabelle angegeben.
+Sämtliche gelisteten Pflanzenschutzmittel unterliegen den Anwendungsvorschriften nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010[^76] (PSMV). Strengere Verwendungsvorschriften für die biologische Produktion sind in der zweiten Spalte jeder Tabelle angegeben.
 
 ## 1. Pflanzliche und tierische Substanzen
 
@@ -452,11 +464,11 @@ Sämtliche gelisteten Pflanzenschutzmittel unterliegen den Anwendungsvorschrifte
 | *Allium Sativum* (Knoblauchextrakt) |  |
 | Azadirachtin aus *Azadirachta indica* (Neembaum) |  |
 | Bienenwachs | Nur als Wundverschlussmittel |
-| Grundstoffe, die in Anhang 1 Teil D PSMV aufgelistet sind und die nach dem Lebensmittelgesetz vom 20. Juni 2014[^76] (LMG) als Lebensmittel gelten und tierischen oder pflanzlichen Ursprungs sind | Substanzen, die nicht zur Verwendung als Herbizide, sondern nur zur Bekämpfung von Schädlingen und Krankheiten bestimmt sind. |
+| Grundstoffe, die in Anhang 1 Teil D PSMV aufgelistet sind und die nach dem Lebensmittelgesetz vom 20. Juni 2014[^77] (LMG) als Lebensmittel gelten und tierischen oder pflanzlichen Ursprungs sind | Substanzen, die nicht zur Verwendung als Herbizide, sondern nur zur Bekämpfung von Schädlingen und Krankheiten bestimmt sind. |
 | Hydrolysiertes Eiweiss, ausser Gelatine | Nur als Lockmittel, in zugelassenen Anwendungen in Verbindung mit anderen geeigneten Erzeugnissen dieses Anhangs |
 | Laminarin | Nur zur Anregung der Immunabwehr bei Nutzpflanzen. Der Tang muss aus biologischer Produktion stammen oder nachhaltig geerntet werden. |
 | Lecithin | Keine gentechnisch veränderten Organismen |
-| Pheromone | Nur als Insektenabwehr mit Fallen oder Dispensern wie z. B. die Verwirrungstechnik und Markierungspheromone |
+| Pheromone und andere Semiochemikalien | Nur als Insektenabwehr mit Fallen oder Dispensern einschliesslich Aerosol‐Dosiersystemen wie z. B. die Verwirrungstechnik und Markierungspheromone |
 | Pflanzliche Öle wie Minzöl, Pinienöl, Kümmelöl, Rapsöl, Fenchelöl | Alle Anwendungen erlaubt ausser als Herbizid |
 | Pflanzliche Wachse | Nur als Wundverschlussmittel |
 | Pyrethrine | Nur pflanzlicher Herkunft |
@@ -471,7 +483,7 @@ Sämtliche gelisteten Pflanzenschutzmittel unterliegen den Anwendungsvorschrifte
 
 | Bezeichnung | Beschreibung, Anforderung an die Zusammensetzung, Verwendungsvorschriften |
 |---|---|
-| Cerevisan |  |
+| Cerevisane und andere auf Zellfragmenten von Mikroorganismen beruhende Produkte |  |
 | Natürliche Mikroorganismen einschliesslich Viren | Keine gentechnisch veränderten Organismen |
 | Spinosad |  |
 
@@ -511,7 +523,7 @@ Anhang 2
 
 Dünger und Präparate können als biologisch-dynamisch bezeichnet werden, wenn sie nach den Richtlinien der biologisch-dynamischen Landwirtschaft hergestellt werden.
 
-Die Bestimmungen der Dünger-Verordnung vom 10. Januar 2001[^77] und der Düngerbuch-Verordnung WBF vom 16. November 2007[^78] bleiben vorbehalten.
+Die Bestimmungen der Dünger-Verordnung vom 10. Januar 2001[^78] und der Düngerbuch-Verordnung WBF vom 16. November 2007[^79] bleiben vorbehalten.
 
 | Bezeichnung | Beschreibung; Anforderungen an die Zusammensetzung; Verwendungsvorschriften |
 |---|---|
@@ -569,7 +581,7 @@ Die Bestimmungen der Dünger-Verordnung vom 10. Januar 2001[^77] und der Dünger
 | – Kokosfasern, Kokospeat |  |
 | – Vinasse, Melasse |  |
 | – Trester |  |
-| Schlempe und Schlempeextrakt | Schweizer Herkunft, keine Ammoniakschlempe |
+| Schlempe und Schlempeextrakte | Keine Ammoniakschlempe |
 | Algen und Algenerzeugnisse* | Ausschliesslich und auf direktem Weg gewonnen durch: |
 |  | a. physikalische Behandlung, einschl. Trocknen, Gefrieren und Mahlen; |
 |  | b. Extraktion mit Wasser oder sauren und/oder alkalischen wässrigen Lösungen; oder |
@@ -585,7 +597,7 @@ Die Bestimmungen der Dünger-Verordnung vom 10. Januar 2001[^77] und der Dünger
 | Rindenkompost | Von Holz, das nicht chemisch behandelt wurde. |
 | Holzasche | Von Holz, das nicht chemisch behandelt wurde, sowie nur hofeigene Asche oder mit Bewilligung nach der Dünger-Verordnung*** |
 | Pflanzenkohle*** | Als Ausgangsmaterial für die Herstellung ist nur naturbelassenes Holz zulässig. |
-| Huminsäure, Fulvinsäure | Ausschliesslich gewonnen aus anorganischen Salzen/Lösungen ausser Ammoniumsalzen oder aus der Trinkwasseraufbereitung. |
+| Huminsäure, Fulvinsäure | Ausschliesslich gewonnen mithilfe anorganischer Salze/Lösungen ausser Ammoniumsalze oder aus der Trinkwasseraufbereitung. |
 | **2.3 Spurennährstoffe** |  |
 | Spurennährstoffe* |  |
 | **2.4. Kulturen von Mikroorganismen zur Behandlung von Böden** |  |
@@ -622,7 +634,7 @@ Anhang 3
 
 ## Teil A: Zulässige Lebensmittelzusatzstoffe, einschliesslich Träger
 
-Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusatzstoffverordnung vom 25. November 2013[^79].
+Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusatzstoffverordnung vom 25. November 2013[^80].
 
 | Code | Bezeichnung | Anwendungsbedingungen für die Aufbereitung von Lebensmitteln |  |
 |---|---|---|---|
@@ -640,7 +652,7 @@ Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusa
 | E 300 | Ascorbinsäure | zulässig | nur für Fleischerzeugnisse zulässig |
 | E 301 | Natriumascorbat | nicht zulässig | nur für Fleischerzeugnisse in Verbindung mit Nitrit oder Nitrat zulässig |
 | E 306* | stark tocopherolhaltige Extrakte | nur als Antioxidationsmittel zulässig | nur als Antioxidationsmittel zulässig |
-| E 322* | Lecithin | zulässig nur aus biologischen Rohstoffen | nur für Milcherzeugnisse nur aus biologischen Rohstoffen |
+| E 322* | Lecithin | zulässig nur aus biologischer Produktion | nur für Milcherzeugnisse nur aus biologischer Produktion |
 | E 325 | Natriumlactat | nicht zulässig | nur für Milch- und Fleischerzeugnisse zulässig |
 | E 330 | Zitronensäure | zulässig | zulässig |
 | E 331 | Natriumcitrat | zulässig | zulässig |
@@ -651,17 +663,17 @@ Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusa
 | E 341 (i) | Monocalciumphosphat | nur als Backtriebmittel zulässig | nicht zulässig |
 | E 392* | Extrakte aus Rosmarin | Nur aus biologischer Produktion | Nur aus biologischer Produktion |
 | E 400 | Alginsäure | zulässig | nur für Milcherzeugnisse zulässig |
-| E 401 | Natriumalginat | zulässig | nur für Milcherzeugnisse zulässig |
+| E 401 | Natriumalginat | zulässig | Nur für Milcherzeugnisse und Wurstwaren auf Fleischbasis zulässig |
 | E 402 | Kaliumalginat | zulässig | nur für Milcherzeugnisse zulässig |
 | E 406 | Agar-Agar | zulässig | nur für Milch- und Fleischerzeugnisse zulässig |
 | E 407 | Carrageen | zulässig | nur für Milcherzeugnisse zulässig |
-| E 410* | Johannisbrotkernmehl | zulässig | zulässig |
-| E 412* | Guarkernmehl | zulässig | zulässig |
-| E 414* | Gummi arabicum | zulässig | zulässig |
+| E 410* | Johannisbrotkernmehl | zulässig nur aus biologischer Produktion | zulässig nur aus biologischer Produktion |
+| E 412* | Guarkernmehl | zulässig nur aus biologischer Produktion | zulässig nur aus biologischer Produktion |
+| E 414* | Gummi arabicum | zulässig nur aus biologischer Produktion | zulässig nur aus biologischer Produktion |
 | E 415 | Xanthan | zulässig | zulässig |
-| E 417 | Tarakernmehl | nur als Verdickungsmittel zulässig | nur als Verdickungsmittel zulässig |
-| E 418 | Gellan | nur mit hohem <br>Acylanteil zulässig | nur mit hohem <br>Acylanteil zulässig |
-| E 422 | Glycerin | nur für Pflanzenextrakte und Aromastoffe zulässig; nur als Feuchthaltemittel in Gelatinekapseln und zur Beschichtung von Filmtabletten zulässig nur pflanzlichen Ursprungs | nur für Aromastoffe zulässig; nur als Feuchthaltemittel Gelatinekapseln und zur Beschichtung von Filmtabletten zulässig nur pflanzlichen Ursprungs |
+| E 417 | Tarakernmehl | nur als Verdickungsmittel zulässig nur aus biologischer Produktion | nur als Verdickungsmittel zulässig nur aus biologischer Produktion |
+| E 418 | Gellan | nur in der stark acylhaltigen Form zulässig nur aus biologischer Produktion | nur in der stark acylhaltigen Form zulässig nur aus biologischer Produktion |
+| E 422 | Glycerin | nur für Pflanzenextrakte und Aromastoffe zulässig; nur als Feuchthaltemittel in Gelatinekapseln und zur Beschichtung von Filmtabletten zulässig nur pflanzlichen<br>Ursprungs nur aus biologischer Produktion | nur für Aromastoffe zulässig; nur als Feuchthaltemittel in Gelatinekapseln und zur Beschichtung von Filmtabletten zulässig nur pflanzlichen Ursprungs nur aus biologischer Produktion |
 | E 440*(i) | Pektin | zulässig | nur für Milcherzeugnisse zulässig |
 | E 464 | Hydroxypropylmethylcellulose | nur für die Herstellung <br>von Kapselhüllen <br>zulässig | nur für die Herstellung von Kapselhüllen zulässig |
 | E 500 | Natriumcarbonate | zulässig | zulässig |
@@ -674,7 +686,7 @@ Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusa
 | E 551 | Siliciumdioxid | nur für getrocknete Kräuter und Gewürze in Pulverform sowie Aromastoffe zulässig | nur für Aromastoffe zulässig |
 | E 553b | Talkum | zulässig | nur als Überzugmittel für Fleischerzeugnisse zulässig |
 | E 901 | Bienenwachs | nur als Überzugsmittel bei Konditorei- und Zuckerwaren zulässig nur aus biologischer Bienenhaltung | nicht zulässig |
-| E 903 | Carnaubawachs | nur als Überzugsmittel bei Konditorei- und Zuckerwaren zulässig; nur zur konservierenden Beschichtung von Früchten zulässig, die im Zuge einer Quarantänemassnahme zum Schutz vor Schadorganismen einer Extremkältebehandlung unterzogen werden (gemäss Anhang 7 Ziff. 46 der Verordnung des WBF und des UVEK vom 14. Nov. 2019[^80] zur Pflanzengesundheitsverordnung) | nicht zulässig |
+| E 903<br> | Carnaubawachs <br> | nur als Überzugsmittel bei Konditorei- und Zuckerwaren zulässig; nur zur konservierenden Beschichtung von Früchten zulässig, die im Zuge einer Quarantänemassnahme zum Schutz vor Schadorganismen einer Extremkältebehandlung unterzogen werden (gemäss Anhang 7 Ziff. 46 der Verordnung des WBF und des UVEK vom 14. Nov. 2019[^81] zur Pflanzengesundheitsverordnung) nur aus biologischer Produktion | nicht zulässig |
 | E 938 | Argon | zulässig | zulässig |
 | E 939 | Helium | zulässig | zulässig |
 | E 941 | Stickstoff | zulässig | zulässig |
@@ -689,8 +701,8 @@ Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusa
 | Bezeichnung | Anwendungsbedingungen für die Aufbereitung von Lebensmitteln |  |
 |---|---|---|
 |  | pflanzlichen Ursprungs | tierischen Ursprungs |
-| Wasser | Trinkwasser im Sinne der Verordnung des EDI vom 16. Dezember 2016[^81] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen | Trinkwasser im Sinne der Verordnung des EDI vom 16. Dezember 2016 über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen |
-| Calciumchlorid | nur als Koagulationsmittel zulässig | nicht zulässig |
+| Wasser | Trinkwasser im Sinne der Verordnung des EDI vom 16. Dezember 2016[^82] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen | Trinkwasser im Sinne der Verordnung des EDI vom 16. Dezember 2016 über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen |
+| Calciumchlorid | nur als Koagulationsmittel zulässig | nur für die Herstellung von Wurstwaren auf Fleischbasis zulässig |
 | Calciumcarbonat | zulässig | nicht zulässig |
 | Calciumhydroxid | zulässig | nicht zulässig |
 | Calciumsulfat | nur als Koagulationsmittel zulässig | nicht zulässig |
@@ -719,7 +731,7 @@ Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusa
 | Hausenblase | zulässig | nicht zulässig |
 | Pflanzenöle | nur als Schmier- bzw. Trennmittel oder Schaumverhüter zulässig nur aus biologischer Produktion | nur als Schmier- bzw. Trennmittel oder Schaumverhüter zulässig nur aus biologischer Produktion |
 | Siliciumdioxid als Gel <br>oder kolloidale Lösung | zulässig | nicht zulässig |
-| Aktivkohle | zulässig | nicht zulässig |
+| Aktivkohle | zulässig | zulässig |
 | Talkum | nur in Einklang mit den spezifischen Reinheitsnormen für den Lebensmittelzusatzstoff E 553b zulässig | nicht zulässig |
 | Bentonit | zulässig | nur als Fermentationsregulierer für Met zulässig |
 | Cellulose | zulässig | nur für die Gelatineherstellung zulässig |
@@ -728,7 +740,7 @@ Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusa
 | Haselnussschalen | zulässig | nicht zulässig |
 | Reismehl | zulässig | nicht zulässig |
 | Bienenwachs | nur als Trennmittel <br>zulässig nur aus biologischer Bienenhaltung | nicht zulässig |
-| Carnaubawachs | nur als Trennmittel <br>zulässig nur aus biologischen Rohstoffen | nicht zulässig |
+| Carnaubawachs | nur als Trennmittel <br>zulässig nur aus biologischer Produktion | nicht zulässig |
 | Essigsäure/Essig | nicht zulässig | nur aus biologischer Produktion zulässig für Fischverarbeitung, nur aus biotechnologischer Quelle, nicht mit oder aus GVO hergestellt |
 | Thiaminhydrochlorid | nur für die Herstellung <br>von Obstweinen (einschl. Apfel und Birnenwein) zulässig | nur für die Herstellung von Met zulässig |
 | Diammoniumphosphat | nur für die Herstellung <br>von Obstweinen (einschl. Apfel und Birnenwein) zulässig | nur für die Herstellung von Met zulässig |
@@ -740,7 +752,7 @@ Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusa
 | Holz, Späne und Mehle von <br>unbehandelten Hölzern | Raucherzeugung zum Räuchern |
 |---|---|
 | Klebstoffe, natürlicher Herkunft | Anbringen von Etiketten auf Käselaiben |
-| Natürliche Farbstoffe nach Artikel 95 der Verordnung des EDI vom 16. Dezember 2016[^82] über Lebensmittel tierischer Herkunft | Färben von Eierschalen |
+| Natürliche Farbstoffe nach Artikel 95 der Verordnung des EDI vom 16. Dezember 2016[^83] über Lebensmittel tierischer Herkunft | Färben von Eierschalen |
 | Schellack | Überzugsmittel für Eier |
 | Ammoniumhydroxid | Hilfsstoff für Überzugsmittel für Eier |
 | Ca- und Mg-Silicat | Überzugsmittel für Eier |
@@ -750,87 +762,16 @@ Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen nach der Zusa
 
 ## Teil C: Nicht biologische Zutaten landwirtschaftlichen Ursprungs
 
-### 1. Unverarbeitete pflanzliche Erzeugnisse und daraus hergestellte <br>Verarbeitungserzeugnisse:
-
-#### 1.1. Essbare Früchte, Nüsse und Samen
-
-Eicheln *(Quercus spp.)*
-
-Kolanuss *(Cola acuminata)*
-
-Stachelbeeren *(Ribes crispa L.)*
-
-Maracuja *(*Passionsfrucht*, Passiflora edulis*)
-
-Getrocknete Himbeeren *(Rubus idaeus L.)*
-
-Getrocknete rote Johannisbeeren *(Ribes rubrum L.)*
-
-#### 1.2. Essbare Gewürze und Kräuter
-
-Rosa Pfeffer *(Schinus molle L.)*
-
-Meerrettichsamen *(Armoracia rusticana)*
-
-Galgant *(Alpinia officinarum)*
-
-Saflorblüten *(Cartamus tinctoris)*
-
-Brunnenkresse *(Nasturtium officinale)*
-
-#### 1.3. Verschiedenes
-
-Algen, einschliesslich Seegras, die für die Herstellung herkömmlicher nicht biologischer Lebensmittel verwendet werden dürfen.
-
-### 2. Pflanzliche Erzeugnisse
-
-#### 2.1. Fette und Öle, raffiniert oder nicht, jedoch nicht chemisch verändert, aus Pflanzen mit Ausnahme von:
-
-Kakao *(Theobroma cacao)*
-
-Kokosnuss *(Cocos nucifera)*
-
-Oliven *(Olea europea)*
-
-Sonnenblumen *(Helianthus annuus)*
-
-Palmen *(Elaeis guineensis)*
-
-Raps *(Brassica napus, rapa)*
-
-Saflor *(Carthamus tinctorius)*
-
-Sesam *(Sesamum indicum)*
-
-Soja *(Glycine max)*
-
-#### 2.2. Zucker, Stärke, sonstige Erzeugnisse aus Getreide und Knollen
-
-Fructose
-
-Reispapier
-
-Oblaten
-
-Reis- und Wachsmaisstärke, nicht chemisch verändert
-
-#### 2.3. Verschiedenes
-
-Erbsenprotein *(Pisum ssp.)*
-
-Rum: nur aus Rohrzuckersaft gewonnen
-
-Kirsch, hergestellt auf Basis von Früchten und Geschmackstoffen nach Artikel 3 Absatz 1 Buchstabe c
-
-### 3. Tierische Erzeugnisse
-
-Wassertiere, nicht aus Aquakultur, die für die Herstellung herkömmlicher nicht biologischer Lebensmittel verwendet werden dürfen
-
-Gelatine
-
-Molkenpulver
-
-Naturdärme
+| Zutat | Besondere Bedingungen und Einschränkungen |
+|---|---|
+| Arame-Algen (*Eisenia bicyclis*), sowohl unverarbeitet als auch als Erzeugnisse der ersten Verarbeitungsstufe, die mit diesen Algen in unmittelbarem Zusammenhang stehen |  |
+| Hijiki-Algen (*Hizikia fusiforme*), sowohl unverarbeitet als auch als Erzeugnisse der ersten Verarbeitungsstufe, die mit diesen Algen in unmittelbarem Zusammenhang stehen |  |
+| Rinde des Pau-d’Arco-Baums (*Handroanthus impetiginosus*) <br>(«lapacho») | Anwendung nur in Kombucha und Kräuterteemischungen |
+| Därme | Aus natürlichen Rohstoffen tierischen oder pflanzlichen Ursprungs gewonnen |
+| Gelatine | aus anderen Tierarten als Schwein gewonnen |
+| Zutat | Besondere Bedingungen und Einschränkungen |
+| Milchmineralien, pulverförmig oder flüssig | Nur bei Verwendung aufgrund seiner sensorischen Funktion, um Natriumchlorid ganz oder teilweise zu ersetzen |
+| Wildfisch und wild lebende Wassertiere, sowohl unverarbeitet als auch daraus hergestellte Verarbeitungserzeugnisse | Gewinnung nur aus nachhaltiger Fischerei Nur wenn aus der biologischen Aquakultur gemäss anerkannten internationalen Standards nicht verfügbar |
 
 Anhang 3a
 
@@ -853,6 +794,18 @@ Anhang 3a
 
 Anhang 3b
 
+(Art. 3*c*)
+
+# Erlasse der Europäischen Union betreffend <br>biologische Landwirtschaft
+
+Verordnung (EU) 2018/848 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen sowie zur Aufhebung der Verordnung (EG) Nr. 834/2007 des Rates, ABl. L 150 vom 14.6.2018, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1693, ABl. L 381 vom 13.11.2020, S. 1.
+
+Für die in der Verordnung (EU) 2018/848 angegebene Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 des Rates gilt die Fassung gemäss ABl. L 347 vom 20.12.2013, S. 671; zuletzt geändert durch Verordnung (EU) 2017/2393, ABl. L 350 vom 29.12.2017, S 15.
+
+Anstelle der in der Verordnung (EU) 2018/848 angegebenen Verordnung (EG) Nr. 606/2009 der Kommission vom 10. Juli 2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen gilt die delegierte Verordnung (EU) 2019/934 der Kommission vom 12. März 2019 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich der Anbauflächen, auf denen der Alkoholgehalt der Weine erhöht werden darf, der zugelassenen önologischen Verfahren und der Einschränkungen für die Erzeugung und Haltbarmachung von Weinbauerzeugnissen, des Mindestalkoholgehalts von Nebenerzeugnissen und deren Beseitigung sowie der Veröffentlichung von OIV-Dossiers, ABl. L 149 vom 7.6.2019, S. 1; zuletzt geändert durch Verordnung (EU) 2020/565, ABl. L 129 vom 24.4.2020, S 1.
+
+Anstelle der in der Verordnung (EU) 2018/848 angegebenen Verordnung (EG) Nr. 1234/2007 des Rates vom 22. Oktober 2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO) gilt die Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 des Rates, ABl. L 347 vom 20.12.2013, S. 671; zuletzt geändert durch Verordnung (EU) 2017/2393, ABl. L 350 vom 29.12.2017, S. 15.
+
 Anhang 4
 
 Anhang 4a
@@ -863,7 +816,7 @@ Anhang 5
 
 # Gattungsspezifische Anforderungen an die Nutztierhaltung
 
-Die Anforderungen für das RAUS-Programm der Direktzahlungsverordnung vom 23. Oktober 2013[^83] (DZV) sind einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73 Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
+Die Anforderungen für das RAUS-Programm der Direktzahlungsverordnung vom 23. Oktober 2013[^84] (DZV) sind einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73 Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
 
 ## 1 Ausläufe und Haltungsgebäude
 
@@ -896,7 +849,7 @@ Die Anforderungen für das RAUS-Programm der Direktzahlungsverordnung vom 23. Ok
 - 2. Die Besatzdichte im Stall beträgt bei Legehennen maximal 5 Tiere pro m<sup>2</sup> permanent zugängliche Fläche und bei Mastgeflügel in festen Ställen maximal 20 kg Lebendgewicht pro m<sup>2</sup>. Bei Truten beträgt die maximale Besatzdichte in der 1. bis 6. Lebenswoche 30 kg und danach 36,5 kg Lebendgewicht pro m<sup>2</sup>.
 - 3. Die Weidefläche beträgt pro Legehenne 5 m<sup>2</sup>, pro Trute 10 m<sup>2</sup> einschliesslich eines Schattenplatzes von mindestens 1/3 m<sup>2</sup> und pro Mastgeflügel 2 m<sup>2</sup>, gegebenenfalls unterteilt in mehrere Koppeln.
 - 4. Pro 5 Legehennen steht ein Einzelnest zur Verfügung, oder 100 cm<sup>2</sup> Nestfläche pro Tier bei Gruppennestern.
-- 5. ...
+- 5. …
 - 6. Ab 50 Tieren ist eine Bestandeskontrolle zu führen.
 - 7. Bei Legehennen kann zusätzlich zum natürlichen Licht Kunstlicht eingesetzt werden (kein Niederfrequenzlicht), um eine tägliche Beleuchtungsdauer von höchstens 16 Stunden zu gewährleisten, wobei eine ununterbrochene Nachtruhe ohne Kunstlicht von mindestens 8 Stunden eingehalten werden muss.
 - 8. Truten haben im Stall und im Auslauf die Möglichkeit zu Beschäftigungen wie «Zupfen».
@@ -921,13 +874,13 @@ Anhang 6
 
 ## 1. Laufhof für Tiere der Rindergattung und Wasserbüffel, Schafe und Ziegen (Milch- und Fleischproduktion)
 
-Die Anforderungen nach Anhang 6 Buchstabe E Ziffern 3, 4 und 5 DZV[^84] sind einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73 Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
+Die Anforderungen nach Anhang 6 Buchstabe E Ziffern 3, 4 und 5 DZV[^85] sind einzuhalten. Für Tiere der Ziegen- und der Schafgattung, die nicht unter Artikel 73 Buchstaben c und d DZV fallen, gelten die Anforderungen sinngemäss.
 
 ## 2. Gesamtfläche für Tiere der Schweinegattung
 
 Die Anforderungen an den Laufhof nach Anhang 6 Buchstabe E Ziffer 6 DZV sind einzuhalten.
 
-| Tiere | Gesamtfläche <br>(Stall und Laufhof) <br>mindestens ... m<sup>2</sup>/Tier |
+| Tiere | Gesamtfläche <br>(Stall und Laufhof) <br>mindestens … m<sup>2</sup>/Tier |
 |---|---|
 | Nicht säugende Zuchtsauen | 2,8 |
 | Zuchteber | 10 |
@@ -999,7 +952,7 @@ Erzeugnisse und Nebenerzeugnisse der Vergärung von Mikroorganismen, deren Zelle
 
 ## Teil B Futtermittelzusatzstoffe
 
-Sämtliche Zusatzstoffe unterliegen den Anforderungen der Futtermittel-Verordnung vom 26. Oktober 2011[^85]. Die Kategorien und Funktionsgruppen sind den Anhängen 2 und 6.1 der Futtermittelbuch-Verordnung vom 26. Oktober 2011[^86] entnommen.
+Sämtliche Zusatzstoffe unterliegen den Anforderungen der Futtermittel-Verordnung vom 26. Oktober 2011[^86]. Die Kategorien und Funktionsgruppen sind den Anhängen 2 und 6.1 der Futtermittelbuch-Verordnung vom 26. Oktober 2011[^87] entnommen.
 
 ### 1. Kategorie: Technologische Zusatzstoffe
 
@@ -1026,6 +979,7 @@ Funktionsgruppe: g) Bindemittel und i) Trennmittel:
 
 | Code | Kategorie/<br>Funktions-<br>gruppe | Stoff | Beschreibung, <br>Verwendungsbedingungen |
 |---|---|---|---|
+| E 412 | 1 | Guarkernmehl |  |
 | E 535 | 1 | Natriumferrocyanid | Höchstgehalt: 20 mg/kg NaCl (berechnet als Ferrocyanidanion) |
 | E 551b | 1 | Kolloidales Siliziumdioxid |  |
 | E 551c | 1 | Kieselgur (Diatomeenerde, <br>gereinigt) |  |
@@ -1042,7 +996,11 @@ Funktionsgruppe k) Silierzusatzstoffe:
 
 | Code | Kategorie/<br>Funktions-<br>gruppe | Stoff | Beschreibung, <br>Verwendungsbedingungen |
 |---|---|---|---|
-|  | 1k | Enzyme und Mikroorganismen | Für Silage nur dann zulässig, wenn eine angemessene Gärung aufgrund der Witterungsbedingungen nicht möglich ist |
+|  | 1k | Enzyme, Mikroorganismen | Für Silage nur dann zulässig, wenn eine angemessene Gärung aufgrund der Witterungsbedingungen nicht möglich ist |
+| E236 | 1k | Ameisensäure |  |
+| E237 | 1k | Natriumformat |  |
+| E280 | 1k | Propionsäure |  |
+| E281 | 1k | Natriumpropionat |  |
 
 ### 2. Kategorie: Sensorische Zusatzstoffe
 
@@ -1051,6 +1009,7 @@ Funktionsgruppe: b) Aromastoffe
 | Code | Kategorie/<br>Funktions-<br>gruppe | Stoff | Beschreibung, <br>Verwendungsbedingungen |
 |---|---|---|---|
 |  | 2b | Aromastoffe | Nur Extrakte aus landwirtschaftlichen Erzeugnissen |
+|  | *2b* | *Castanea sativa Mill.: Edelkastanienholzextrakt* |  |
 
 ### 3. Kategorie: Ernährungsphysiologische Zusatzstoffe
 
@@ -1059,6 +1018,7 @@ Funktionsgruppe: a) Vitamine, Provitamine und chemisch definierte Stoffe mit äh
 | Code | Kategorie/<br>Funktions-<br>gruppe | Stoff | Beschreibung, <br>Verwendungsbedingungen |
 |---|---|---|---|
 |  | 3a | Vitamine und Provitamine | – aus landwirtschaftlichen Erzeugnissen gewonnen– falls synthetisch gewonnen, dürfen für Monogastriden nur diejenigen verwendet werden, die mit aus landwirtschaftlichen Erzeugnissen gewonnenen Vitaminen identisch sind– falls synthetisch gewonnen, für Wiederkäuer nur Vitamine A, D und E, die mit aus landwirtschaftlichen Erzeugnissen gewonnenen Vitaminen identisch sind |
+|  | 3a | Betainanhydrat | Nur für Monogastriden Nur natürlichen Ursprungs wenn verfügbar biologischen Ursprungs |
 
 Funktionsgruppe: b) Spurenelemente
 
@@ -1123,7 +1083,7 @@ Anhang 8
 
 – Produkte auf Jodbasis als Zitzendesinfektionsmittel
 
-– Produkte für die Reinigung und Entkeimung von Melkgerätschaften, die in <br>der Liste der Biozidprodukte zur Reinigung und Entkeimung von Melkma<br>schinen zugelassen sind[^87].
+– Produkte für die Reinigung und Entkeimung von Melkgerätschaften, die in <br>der Liste der Biozidprodukte zur Reinigung und Entkeimung von Melkma<br>schinen zugelassen sind[^88].
 
 Anhang 9
 
@@ -1143,7 +1103,7 @@ Schweizerische Eidgenossenschaft Kontrollbescheinigung für die Einfuhr von Erze
 | 13. Beschreibung der Erzeugnisse Zolltarifnummer Verkehrsbezeichnung Anzahl Packstücke Losnummer Nettogewicht |  |  |
 | 14. Containernummer | 15. Nummer des Zollverschlusses | 16. Gesamtbruttogewicht<br> |
 | 17. Transportmittel zum Eingangsort in die Schweiz Verkehrsträger Kennzeichen Internationale Beförderungspapiere |  |  |
-| 18. Erklärung der in Feld 1 angegebenen Stelle oder Behörde Hiermit wird bestätigt, dass diese Bescheinigung auf der Grundlage der Kontrollen gemäss Artikel 16*d* Absatz 1 ausgestellt worden ist, und die Produkte gemäss den Bestimmungen der Bio-Verordnung oder der Verordnung (EG) Nr. 834/2007[^88] hergestellt wurden. Datum: Name und Unterschrift der bevollmächtigten Person Stempel der ausstellenden Stelle oder Behörde |  |  |
+| 18. Erklärung der in Feld 1 angegebenen Stelle oder Behörde Hiermit wird bestätigt, dass diese Bescheinigung auf der Grundlage der Kontrollen gemäss Artikel 16*d* Absatz 1 ausgestellt worden ist, und die Produkte gemäss den Bestimmungen der Bio-Verordnung oder der Verordnung (EG) Nr. 834/2007[^89] hergestellt wurden. Datum: Name und Unterschrift der bevollmächtigten Person Stempel der ausstellenden Stelle oder Behörde |  |  |
 | 19. Zollager □ aktive Veredelung □ Name und Adresse des Unternehmers Zertifizierungsstellen oder Behörde (Name, Adresse und Codenummer) Bezugsnummer der Zollanmeldung für das Zolllager oder die aktive Veredelung |  |  |
 | 20. Prüfung der Sendung durch die zuständige Zertifizierungsstelle der Schweiz Einfuhrregistrierung (Nummer der Zollquittung, Datum der Einfuhr und Zollstelle der Zollanmeldung) Datum: Name und Unterschrift der bevollmächtigten Person Stempel |  |  |
 | 21. Erklärung des ersten Empfängers Hiermit wird bestätigt, dass die Annahme der Waren gemäss Anhang 1 Ziffer 8.5 <br>der Bio-Verordnung erfolgt ist. |  |  |
@@ -1152,7 +1112,7 @@ Schweizerische Eidgenossenschaft Kontrollbescheinigung für die Einfuhr von Erze
 
 # Teil B: Teilkontrollbescheinigung
 
-Schweizerische Eidgenossenschaft <br>Teilkontrollbescheinigung Nr. ...
+Schweizerische Eidgenossenschaft <br>Teilkontrollbescheinigung Nr. …
 
 | 1. Zertifizierungsstelle oder Behörde, die die zu Grunde liegende Kontrollbescheinigung ausgestellt hat<br>(Name, Adresse und Codenummer) | 2. Einfuhr gemäss: <br>Bio-Verordnung, Artikel 23<br>(Länderliste) □<br>Bio-Verordnung, Artikel 23*a*<br>(Anerkennung von Zertifizierungsstellen<br>und Kontrollbehörden ausserhalb der Länderliste) □ |
 |---|---|
@@ -1224,74 +1184,75 @@ Anhang 12
 [^15]: Eingefügt durch Ziff. I der V des WBF vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6337).
 [^16]: Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6357).
 [^17]: Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6357).
-[^18]: Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung gemäss Ziff. I der V des WBF vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5461).
-[^19]: Verordnung (EG) Nr. 889/2008 der Kommission vom 5. Sept. 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates über die ökologische/ biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen hinsichtlich der ökologischen/biologischen Produktion, Kennzeichnung und Kontrolle, ABl. L 250 vom 18.9.2008, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) Nr. 2019/2164, ABl. L 328 vom 18.12.2019, S. 61.
-[^20]: Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung gemäss Ziff. I der V des WBF vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5461).
-[^21]: Siehe Fussnote zu Art. 3b.
-[^22]: Aufgehoben durch Ziff. I der V des WBF vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5461).
-[^23]: Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017 (AS 2017 6349). Aufgehoben durch Ziff. I der V des WBF vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5461).
-[^24]: Ursprünglich Art. 4a. Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2508).
-[^25]: Ursprünglich Art. 4abis. Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6357).
-[^26]: Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6357).
-[^27]: SR 916.307
-[^28]: Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2508).
-[^29]: Eingefügt durch Ziff. I der V des WBF vom 18. Nov. 2009 (AS 2009 6337). Aufgehoben durch Ziff. I der V des WBF vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5863).
-[^30]: Eingefügt durch Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3979).
-[^31]: Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
-[^32]: [AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297 Anhang 2 Ziff. 7. AS 2012 6407 Art. 38 Abs. 1]. Siehe heute: die Tierzuchtverordnung vom 31. Okt. 2012 (SR 916.310).
-[^33]: Eingefügt durch Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5863).
-[^34]: Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4895).
-[^35]: Fassung gemäss Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3979).
-[^36]: Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4895).
-[^37]: SR 916.401
-[^38]: Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4895).
-[^39]: SR 916.401
-[^40]: [AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297 Anhang 2 Ziff. 7. AS 2012 6407 Art. 38 Abs. 1]. Siehe heute: die Tierzuchtverordnung vom 31. Okt. 2012 (SR 916.310).
+[^18]: Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung gemäss Ziff. I der V des WBF vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 683).
+[^19]: Durchführungsverordnung (EU) 2021/1165 der Kommission vom 15. Juli 2021 über die Zulassung bestimmter Erzeugnisse und Stoffe zur Verwendung in der ökologischen/biologischen Produktion und zur Erstellung entsprechender Verzeichnisse, ABl. L 253 vom 16.7.2021, S. 45–47.
+[^20]: Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Fassung gemäss Ziff. I der V des WBF vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 683).
+[^21]: Aufgehoben durch Ziff. I der V des WBF vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5461).
+[^22]: Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017 (AS 2017 6349). Aufgehoben durch Ziff. I der V des WBF vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5461).
+[^23]: Ursprünglich Art. 4a. Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2508).
+[^24]: Ursprünglich Art. 4abis. Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6357).
+[^25]: Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung gemäss Ziff. I der V des WBF vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6357).
+[^26]: SR 916.307
+[^27]: Eingefügt durch Ziff. I der V des WBF vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2508).
+[^28]: Eingefügt durch Ziff. I der V des WBF vom 18. Nov. 2009 (AS 2009 6337). Aufgehoben durch Ziff. I der V des WBF vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5863).
+[^29]: Eingefügt durch Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3979).
+[^30]: Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
+[^31]: [AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297 Anhang 2 Ziff. 7. AS 2012 6407 Art. 38 Abs. 1]. Siehe heute: die Tierzuchtverordnung vom 31. Okt. 2012 (SR 916.310).
+[^32]: Eingefügt durch Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5863).
+[^33]: Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4895).
+[^34]: Fassung gemäss Ziff. I der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3979).
+[^35]: Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4895).
+[^36]: SR 916.401
+[^37]: Fassung gemäss Ziff. I der V des WBF vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4895).
+[^38]: SR 916.401
+[^39]: [AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297 Anhang 2 Ziff. 7. AS 2012 6407 Art. 38 Abs. 1]. Siehe heute: die Tierzuchtverordnung vom 31. Okt. 2012 (SR 916.310).
+[^40]: Fassung gemäss Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5863).
 [^41]: Fassung gemäss Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5863).
-[^42]: Fassung gemäss Ziff. I der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5863).
-[^43]: Eingefügt durch Ziff. I der V des WBF vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4292).
+[^42]: Eingefügt durch Ziff. I der V des WBF vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4292).
+[^43]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
 [^44]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
-[^45]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
-[^46]: Fassung gemäss Ziff. I der V des WBF vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5461).
-[^47]: Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/ biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom 20.7.2007, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
-[^48]: Fassung gemäss Ziff. I der V des WBF vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5461).
-[^49]: Verordnung (EG) Nr. 1235/2008 der Kommission vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. L 334 vom 12.12.2008, S. 25; zuletzt geändert durch Durchführungsverordnung (EU) 2017/1473, ABl. L 210 vom 15.8.2017, S. 4.
-[^50]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
-[^51]: Fassung gemäss Ziff. I der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3591).
-[^52]: SR 943.03
-[^53]: Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, Fassung gemäss ABl. L 257 vom 28.8.2014, S. 73.
+[^45]: Fassung gemäss Ziff. I der V des WBF vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5461).
+[^46]: Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/ biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom 20.7.2007, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
+[^47]: Fassung gemäss Ziff. I der V des WBF vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5461).
+[^48]: Verordnung (EG) Nr. 1235/2008 der Kommission vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. L 334 vom 12.12.2008, S. 25; zuletzt geändert durch Durchführungsverordnung (EU) 2017/1473, ABl. L 210 vom 15.8.2017, S. 4.
+[^49]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
+[^50]: Fassung gemäss Ziff. I der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3591).
+[^51]: SR 943.03
+[^52]: Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, Fassung gemäss ABl. L 257 vom 28.8.2014, S. 73.
+[^53]: Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
 [^54]: Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
-[^55]: Eingefügt durch Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
+[^55]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
 [^56]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
 [^57]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
 [^58]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
 [^59]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
-[^60]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
-[^61]: Aufgehoben durch Ziff. I der V des WBF vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6349).
-[^62]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
-[^63]: Eingefügt durch Ziff. I der V des WBF vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5357).
-[^64]: Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
-[^65]: Aufgehoben durch Ziff. V 16 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^66]: Ursprünglich Art. 5.
-[^67]: AS 2006 5165
-[^68]: AS 2011 5975. Aufgehoben durch Ziff. I der V des WBF vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6357).
-[^69]: AS 2012 6357
-[^70]: Eingefügt durch Ziff. I der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4519).
-[^71]: Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4367).
-[^72]: Eingefügt durch Ziff. I der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3591).
+[^60]: Aufgehoben durch Ziff. I der V des WBF vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6349).
+[^61]: Fassung gemäss Ziff. I der V des WBF vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6349).
+[^62]: Eingefügt durch Ziff. I der V des WBF vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5357).
+[^63]: Eingefügt durch Ziff. I der V des WBF vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
+[^64]: Aufgehoben durch Ziff. V 16 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^65]: Ursprünglich Art. 5.
+[^66]: AS 2006 5165
+[^67]: AS 2011 5975. Aufgehoben durch Ziff. I der V des WBF vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6357).
+[^68]: AS 2012 6357
+[^69]: Eingefügt durch Ziff. I der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4519).
+[^70]: Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4367).
+[^71]: Eingefügt durch Ziff. I der V des WBF vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3591).
+[^72]: Eingefügt durch Ziff. I der V des WBF vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 683).
 [^73]: AS 2016 3183
 [^74]: Eingefügt durch Ziff. I der V des WBF vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4367).
-[^75]: SR 916.161
-[^76]: SR 817.0
-[^77]: SR 916.171
-[^78]: SR 916.171.1
-[^79]: SR 817.022.31
-[^80]: SR 916.201
-[^81]: SR 817.022.11
-[^82]: SR 817.022.108
-[^83]: SR 910.13
+[^75]: AS 2021 683
+[^76]: SR 916.161
+[^77]: SR 817.0
+[^78]: SR 916.171
+[^79]: SR 916.171.1
+[^80]: SR 817.022.31
+[^81]: SR 916.201
+[^82]: SR 817.022.11
+[^83]: SR 817.022.108
 [^84]: SR 910.13
-[^85]: SR 916.307
-[^86]: SR 916.307.1
-[^87]: Die Liste der notifizierten Wirkstoffe kann bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechnung bezogen oder kostenlos unter der Internetadresse www.cheminfo.ch abgerufen werden.
-[^88]: Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom 20.7.2007, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
+[^85]: SR 910.13
+[^86]: SR 916.307
+[^87]: SR 916.307.1
+[^88]: Die Liste der notifizierten Wirkstoffe kann bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechnung bezogen oder kostenlos unter der Internetadresse www.cheminfo.ch abgerufen werden.
+[^89]: Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom 20.7.2007, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
