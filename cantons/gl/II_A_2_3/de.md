@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/2/3"
 title: "Landratsverordnung"
 lang: "de"
-version: "2021-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/2/3/versions/2244/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/2/3/versions/2260/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7042"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landratsverordnung \*
 
 (LRV)
 
-Vom 13.04.1994 (Stand 01.09.2021)
+Vom 13.04.1994 (Stand 01.01.2022)
 
 Der Landrat des Kantons Glarus,
 
@@ -146,7 +146,7 @@ beschliesst:
 
 <sup>2</sup> Die Aufzeichnungen öffentlicher Beratungen werden in Echtzeit über das Internet übertragen.
 
-<sup>3</sup> ...[^2]
+<sup>3</sup> Die Aufzeichnungen öffentlicher Beratungen bleiben in geeigneter Form im Internet zugänglich. \*
 
 <sup>4</sup> Das Büro regelt die Einzelheiten.
 
@@ -262,7 +262,7 @@ beschliesst:
 - o. \* die Überwachung der Jahresplanung des Regierungsrates;
 - p. \* die Berichtigung von durch den Landrat verabschiedeten Erlasstexten bei offensichtlichen Versehen oder in einfachen Fällen;
 - q. \* die Bedienung der elektronischen Abstimmungsanlage;
-- r. \* die Prüfung und Weiterleitung eines Auskunftsbegehrens nach Artikel 23 Absatz 3 des Kantonalbankgesetzes[^3] an die Kantonalbank oder ihre Revisionsstelle.
+- r. \* die Prüfung und Weiterleitung eines Auskunftsbegehrens nach Artikel 23 Absatz 3 des Kantonalbankgesetzes[^2] an die Kantonalbank oder ihre Revisionsstelle.
 
 <sup>1a</sup> Es kann Beschlüsse auf dem Zirkularweg fassen. \*
 
@@ -453,7 +453,7 @@ beschliesst:
 
 ###### Art. 44 Finanzaufsichtskommission \*
 
-<sup>1</sup> Die Finanzaufsichtskommission überwacht den gesamten kantonalen Finanzhaushalt gemäss den Grundsätzen der Haushaltführung im Finanzhaushaltgesetz[^4].
+<sup>1</sup> Die Finanzaufsichtskommission überwacht den gesamten kantonalen Finanzhaushalt gemäss den Grundsätzen der Haushaltführung im Finanzhaushaltgesetz[^3].
 
 <sup>2</sup> Sie berät insbesondere den Finanzplan, das Budget inkl. Steuerfuss und gestützt auf den Revisionsbericht die Jahresrechnung.
 
@@ -553,7 +553,7 @@ beschliesst:
 
 <sup>1</sup> Die Untersuchungskommission bestimmt die für ihre Ermittlungen erforderlichen verfahrensmässigen und personellen Vorkehrungen.
 
-<sup>2</sup> Für die Ermittlung des Sachverhaltes und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRG)[^5]. Anwendbar ist ebenfalls Artikel 292 des Schweizerischen Strafgesetzbuches.
+<sup>2</sup> Für die Ermittlung des Sachverhaltes und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRG)[^4]. Anwendbar ist ebenfalls Artikel 292 des Schweizerischen Strafgesetzbuches.
 
 <sup>3</sup> Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
@@ -1235,7 +1235,7 @@ beschliesst:
 
 ###### Art. 125 \* Mitwirkung Verwaltungskommission der Gerichte \*
 
-<sup>1</sup> Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Gerichtsorganisationsgesetz[^6].
+<sup>1</sup> Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Gerichtsorganisationsgesetz[^5].
 
 <sup>2</sup> Im Übrigen kann eine Vertretung der Verwaltungskommission der Gerichte bei der Behandlung von Anträgen und Berichten der Gerichte mit beratender Stimme an den Ratssitzungen teilnehmen.
 
@@ -1308,7 +1308,7 @@ beschliesst:
 
 ###### Art. 132 Veröffentlichung der Landratsbeschlüsse
 
-<sup>1</sup> Die Beschlüsse des Landrates werden im Amtsblatt nach den Vorschriften der Publikationsverordnung[^7] veröffentlicht.
+<sup>1</sup> Die Beschlüsse des Landrates werden im Amtsblatt nach den Vorschriften der Publikationsverordnung[^6] veröffentlicht.
 
 # 9. Entschädigungen
 
@@ -1322,7 +1322,7 @@ beschliesst:
 
 ###### Art. 138 Notrecht
 
-<sup>1</sup> Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die Zwecke des Notrechtsgesetzes[^8] erfordern, an die Vorschriften der Artikel 7 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
+<sup>1</sup> Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die Zwecke des Notrechtsgesetzes[^7] erfordern, an die Vorschriften der Artikel 7 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
 
 ###### Art. 139 \* …
 
@@ -1332,7 +1332,7 @@ beschliesst:
 
 ###### Art. 141 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt auf die konstituierende Sitzung des Landrates nach den Gesamterneuerungswahlen 1994 in Kraft.[^9]
+<sup>1</sup> Diese Verordnung tritt auf die konstituierende Sitzung des Landrates nach den Gesamterneuerungswahlen 1994 in Kraft.[^8]
 
 SBE V/7 367
 
@@ -1551,6 +1551,7 @@ SBE V/7 367
 | 04.12.2019 | 01.09.2021 | Art. 127 Abs. 4 | eingefügt | SBE 2021 19 |
 | 04.12.2019 | 01.09.2021 | Art. 127a | eingefügt | SBE 2021 19 |
 | 04.12.2019 | 01.09.2021 | Art. 128 | aufgehoben | SBE 2021 19 |
+| 04.12.2019 | 01.01.2022 | Art. 15a Abs. 3 | geändert | SBE 2021 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1567,6 +1568,7 @@ SBE V/7 367
 | Art. 11 Abs. 1 | 05.05.2010 | 30.06.2010 | geändert | SBE XI/6 423 |
 | Art. 11 Abs. 3 | 05.05.2010 | 30.06.2010 | geändert | SBE XI/6 423 |
 | Art. 15a | 04.12.2019 | 01.09.2021 | eingefügt | SBE 2021 19 |
+| Art. 15a Abs. 3 | 04.12.2019 | 01.01.2022 | geändert | SBE 2021 34 |
 | Art. 16 | 05.05.2010 | 30.06.2010 | totalrevidiert | SBE XI/6 423 |
 | Art. 16a | 05.05.2010 | 30.06.2010 | eingefügt | SBE XI/6 423 |
 | Art. 17 | 05.05.2010 | 30.06.2010 | totalrevidiert | SBE XI/6 423 |
@@ -1769,11 +1771,10 @@ SBE V/7 367
 | Art. 139 | 05.05.2010 | 30.06.2010 | aufgehoben | SBE XI/6 423 |
 
 [^1]: GS I A/1,
-[^2]: Tritt zu einem späteren Zeitpunkt in Kraft.
-[^3]: GS IX B/31/1
-[^4]: GS VI A/1/2
-[^5]: GS III G/1
-[^6]: GS III A/2
-[^7]: GS I D/24/3
-[^8]: GS V H/2
-[^9]: Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29. Juni 1994
+[^2]: GS IX B/31/1
+[^3]: GS VI A/1/2
+[^4]: GS III G/1
+[^5]: GS III A/2
+[^6]: GS I D/24/3
+[^7]: GS V H/2
+[^8]: Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29. Juni 1994
