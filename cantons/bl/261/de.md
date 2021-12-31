@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "261"
 title: "Gesetz über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/15982/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3726"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über den Vollzug von Strafen und Massnahmen
 (Strafvollzugsgesetz, StVG)
-Vom 21. April 2005 (Stand 1. November 2019)
+Vom 21. April 2005 (Stand 1. Januar 2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom
@@ -41,6 +41,15 @@ Ergänzende Bestimmungen
 1
 Der Regierungsrat erlässt ergänzende Bestimmungen über Zuständigkeiten,
 Verfahren und Vollzugsmodalitäten in Strafvollzugssachen.
+§ 2a *
+Datenschutzberatung
+1
+Das Amt für Justizvollzug bezeichnet eine Datenschutzberaterin oder einen
+Datenschutzberater.
+2
+Sie oder er:
+a.
+berät und unterstützt bei der Bearbeitung von Personendaten,
 
 1) GS 29.276, SGS 100
 
@@ -48,9 +57,18 @@ Verfahren und Vollzugsmodalitäten in Strafvollzugssachen.
 
 GS 35.1092
 
+2
+
 261
 
-2
+b.
+
+nimmt Datenschutz-Folgenabschätzungen vor (§ 11a Informations- und
+Datenschutzgesetz, IDG1)) und
+arbeitet mit der Aufsichtsstelle Datenschutz (§ 35 IDG) zusammen.
+
+c.
+
 2 Ausführung der Bestimmungen des Schweizerischen
 Strafgesetzbuches (StGB)2)
 § 3
@@ -89,10 +107,7 @@ zu unterziehen hat (Vollstreckungsbefehl).
 2
 Bei Ansetzung dieser Frist sind die Schwere der Tat, das Strafmass sowie die
 Lebens-, Verdienst- und Familienverhältnisse der verurteilten Person zu berücksichtigen. Eine Fristerstreckung ist nur ausnahmsweise und auf begründetes Gesuch hin zulässig.
-3
-Im Vollstreckungsbefehl wird auf die Möglichkeit besonderer Vollzugsformen
-hingewiesen, sofern solche in Frage kommen.
-
+1) SGS 162
 2) Die Reihenfolge der nachfolgenden Bestimmungen richtet sich nach der Systematik des StGB (SR 311.0).
 
 * Änderungstabellen am Schluss des Erlasses
@@ -103,6 +118,10 @@ GS 35.1092
 
 261
 
+3
+
+Im Vollstreckungsbefehl wird auf die Möglichkeit besonderer Vollzugsformen
+hingewiesen, sofern solche in Frage kommen.
 § 6
 Allgemeine Kompetenzen der Vollzugsbehörde
 1
@@ -118,7 +137,9 @@ die Bewilligung von Arbeit ausserhalb der Anstalt;
 c.
 die Verlegung in offenere Abteilungen innerhalb der Anstalt, in andere
 Anstalten sowie in das Arbeits- und Wohnexternat;
-d. * die bedingte Entlassung, vorbehältlich der Fälle von Art. 64 Abs. 3 und
+*
+d.
+die bedingte Entlassung, vorbehältlich der Fälle von Art. 64 Abs. 3 und
 64c Abs. 4–6 StGB1);
 e.
 die Anordnung von Weisungen;
@@ -130,7 +151,8 @@ Gewährung von Urlaub an die Strafanstalt delegieren.
 § 7
 Aufschiebende Wirkung *
 1
-... *
+*
+...
 2
 Anordnungen der Vollzugsbehörde sind unmittelbar vollstreckbar. Beschwerden dagegen kommt keine aufschiebende Wirkung zu, wenn nicht die Be schwerdeinstanz auf Gesuch hin diese verfügt.
 § 8
@@ -144,16 +166,8 @@ Gemeinnützige Arbeit (Art. 37–39, 107 und 375 StGB)
 4
 Die Vollzugsbehörde kann andere Kantone oder, wenn Gewähr für eine korrekte Durchführung gegeben ist, auch öffentliche oder private Organisationen
 mit dem Vollzug von gemeinnütziger Arbeit beauftragen.
-§ 9
-Stationäre Massnahmen (Art. 59–62d StGB)
-1
-Das Präsidium des Gerichts, welches das Sachurteil gefällt hat, entscheidet
-über Anträge der Vollzugsbehörde betreffend: *
-a. * die Verlängerung einer stationären therapeutischen Massnahme gemäss
-Art. 60 Abs. 4 StGB2);
 
 1) SR 311.0
-2) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -162,8 +176,16 @@ GS 35.1092
 261
 
 4
-b. *
 
+§ 9
+Stationäre Massnahmen (Art. 59–62d StGB)
+1
+Das Präsidium des Gerichts, welches das Sachurteil gefällt hat, entscheidet
+über Anträge der Vollzugsbehörde betreffend: *
+a. * die Verlängerung einer stationären therapeutischen Massnahme gemäss
+Art. 60 Abs. 4 StGB2);
+*
+b.
 die Abänderung einer stationären therapeutischen Massnahme gestützt
 auf Art. 62c Abs. 3 und 6 StGB2), ausgenommen in eine stationäre Massnahme nach Art. 59 StGB und in eine Verwahrung nach Art. 64 StGB.
 1bis
@@ -189,7 +211,9 @@ Das Präsidium des Gerichts, welches das Sachurteil gefällt hat, entscheidet
 a.
 die Verlängerung der ambulanten Massnahmen gemäss Art. 63 Abs. 4
 StGB;
-b. * die Abänderung einer ambulanten Massnahme gestützt auf
+*
+b.
+die Abänderung einer ambulanten Massnahme gestützt auf
 Art. 63b Abs. 5 StGB6), ausgenommen in eine stationäre Massnahme
 nach Art. 59 StGB;
 c.
@@ -200,14 +224,7 @@ Die Vollzugsbehörde stellt entsprechend Antrag.
 Die Dreierkammer des Gerichts, welches das Sachurteil gefällt hat, entscheidet über Anträge der Vollzugsbehörde betreffend die Abänderung einer
 ambulanten Massnahme gestützt auf Art. 63b Abs. 5 StGB7) in eine stationäre
 Massnahme nach Art. 59 StGB. *
-2
-Die Vollzugsbehörde ist zuständig für:
-a.
-eine vorübergehende stationäre Platzierung gemäss Art. 63 Abs. 3 StGB;
-b.
-für den Entscheid über den Vollzug der aufgeschobenen Freiheitsstrafe
-gemäss Art. 63b Abs. 1–3 StGB.
-
+2)
 2)
 3)
 4)
@@ -215,6 +232,7 @@ gemäss Art. 63b Abs. 1–3 StGB.
 6)
 7)
 
+SR 311.0
 SR 311.0
 SR 311.0
 SR 311.0
@@ -229,7 +247,14 @@ GS 35.1092
 261
 
 5
+2
 
+Die Vollzugsbehörde ist zuständig für:
+a.
+eine vorübergehende stationäre Platzierung gemäss Art. 63 Abs. 3 StGB;
+b.
+für den Entscheid über den Vollzug der aufgeschobenen Freiheitsstrafe
+gemäss Art. 63b Abs. 1–3 StGB.
 § 11
 Verwahrung (Art. 64–64b und 65 StGB)
 1
@@ -264,6 +289,15 @@ Die Fachkommission gibt auf Anfrage der Gerichte oder der Vollzugsbehörden Empf
 Im Verfahren gemäss Art. 363 ff. StPO sind die verurteilte Person und die
 Staatsanwaltschaft Partei. Die Vollzugsbehörde wird beigeladen und hat die
 Rechte und Pflichten einer Partei, ist aber nicht legitimiert, gegen einen Entscheid Rechtsmittel einzulegen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.1092
+
+6
+
+261
+
 § 13b *
 
 Sicherheitshaft in Verfahren betreffend nachträgliche Entscheide
@@ -279,16 +313,7 @@ die Inhaftierung zur Erfüllung des Massnahmenzwecks erforderlich ist,
 oder
 c.
 Fluchtgefahr vorliegt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.1092
-
-6
-
-261
-
 2
-
 Die Vollzugsbehörde führt in sinngemässer Anwendung von Art. 224 StPO
 ein Haftverfahren durch. Soll die inhaftierte Person in Haft bleiben, beantragt
 die Vollzugsbehörde dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Für das Verfahren vor dem Zwangsmassnahmengericht sind
@@ -311,6 +336,15 @@ Vollzugsplanung (Art. 75 StGB)
 1
 Die Vollzugsplanung erfolgt gemeinsam zwischen den Institutionen des Strafund Massnahmevollzugs und der Vollzugsbehörde. Die verurteilte Person wird
 in geeigneter Weise miteinbezogen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.1092
+
+261
+
+7
+
 § 16
 Elektronische Überwachung im Freiheitsentzug *
 1
@@ -325,18 +359,7 @@ Massnahme gemäss Art. 92 StGB ist die Vollzugsbehörde.
 Bewährungshilfe, Weisungen (Art. 95 StGB)
 1
 Zuständig für Entscheide gemäss Art. 95 Abs. 4 StGB1) sind bei bedingt aufgeschobenen Strafen das Präsidium des urteilenden Gerichts und bei bedingten Entlassungen die Vollzugsbehörde.
-
-1) SR 311.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.1092
-
-261
-
-7
 2
-
 Die Zuständigkeit (Präsidium, Dreier- oder Fünferkammer des Strafgerichts
 oder Dreier- oder Fünferkammer des Kantonsgerichts) für die Rückversetzung
 in den Straf- und Massnahmenvollzug im Sinne von Art. 95 Abs. 5 StGB2) richtet sich nach der Höhe der Reststrafe 3).
@@ -362,6 +385,18 @@ zwangsweise erfolgen.
 
 …
 
+1) SR 311.0
+2) SR 311.0
+3) GS 37.85, SGS 250
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.1092
+
+8
+
+261
+
 § 21a * Massnahmenindizierte Zwangsmedikation
 1
 Die Vollzugsbehörde kann gegenüber Personen, an denen eine richterlich
@@ -386,17 +421,6 @@ Art. 367 Abs. 1 Bst. e StGB. *
 
 gemäss
 
-2) SR 311.0
-3) GS 37.85, SGS 250
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.1092
-
-8
-
-261
-
 § 23
 Verfügung über Bussen usw. (Art. 374 StGB)
 1
@@ -420,6 +444,14 @@ so weit beschränkt werden, als es der Zweck des Freiheitsentzugs und die Aufrec
 4
 Für die Verpflegung und die Betreuung der Gefangenen können Kostenanteile erhoben werden. Der Regierungsrat regelt die Kostenansätze.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.1092
+
+9
+
+261
+
 D. Interkantonale Zusammenarbeit
 § 25
 Interkantonale Zusammenarbeit
@@ -437,17 +469,7 @@ Zuständigkeit für Begnadigungen
 Der Landrat ist die zuständige Behörde für Begnadigungen gemäss Art. 381 f.
 StGB und im Sinne von § 67 Abs. 1 Bst. g der Kantonsverfassung1) sowie für
 Urteile, die aufgrund kantonalen Rechts ergangen sind, vorbehältlich Abs. 2.
-1) GS 29.276, SGS 100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.1092
-
-261
-
-9
 2
-
 Begnadigungsgesuche betreffend Urteile, welche auf Grund des eidgenössischen oder kantonalen Rechts ergangen sind und auf eine Busse lauten, wer den durch die landrätliche Petitionskommission endgültig beurteilt.
 § 27
 Begnadigungsgesuche bei Busse
@@ -466,8 +488,19 @@ Die Art. 382 und 383 StGB finden auch bei Straftaten des kantonalen Übertretung
 § 29
 Aufhebung bisherigen Rechts
 1
-Die Verordnung (des Landrates) vom 11. Januar 1973 1) zum Schweizerischen
+Die Verordnung (des Landrates) vom 11. Januar 1973 2) zum Schweizerischen
 Strafgesetzbuch wird aufgehoben.
+1) GS 29.276, SGS 100
+2) GS 25.33, SGS 241.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.1092
+
+261
+
+10
+
 § 30
 Änderung bisherigen Rechts
 1
@@ -480,14 +513,12 @@ Inkrafttreten
 1
 Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 6).
 
-1)
 2)
 3)
 4)
 5)
 6)
 
-GS 25.33, SGS 241.1
 GS 18.592, SGS 241
 GS 35.1099
 GS 33.825, SGS 251
@@ -500,7 +531,7 @@ GS 35.1092
 
 261
 
-10
+11
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -899,7 +930,7 @@ GS 35.1092
 
 261
 
-11
+12
 Beschluss
 
 Inkraft seit
@@ -950,13 +981,33 @@ Inhalt geändert
 
 GS 2019.055
 
+14.01.2021
+
+01.01.2022
+
+§ 2a
+
+eingefügt
+
+GS 2021.106
+
+14.01.2021
+
+01.01.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.106
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.1092
 
 261
 
-12
+13
 
 Änderungstabelle - Nach Artikel
 Element
@@ -988,6 +1039,16 @@ GS 35.1092
 geändert
 
 GS 37.105
+
+§ 2a
+
+14.01.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.106
 
 § 4 Abs. 1
 
@@ -1339,23 +1400,13 @@ geändert
 
 GS 2018.052
 
-§ 24 Abs. 3
-
-17.05.2018
-
-01.09.2018
-
-geändert
-
-GS 2018.052
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.1092
 
 261
 
-13
+14
 Element
 
 Beschluss
@@ -1365,6 +1416,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 24 Abs. 3
+
+17.05.2018
+
+01.09.2018
+
+geändert
+
+GS 2018.052
 
 § 27 Abs. 1
 
@@ -1406,14 +1467,25 @@ Inhalt geändert
 
 GS 2019.055
 
+Anhang 1
+
+14.01.2021
+
+01.01.2022
+
+Inhalt geändert
+
+GS 2021.106
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.1092
 
+Vademecum SGS 261
+
 Erlasstitel
 
-Gesetz über den Vollzug von Strafen und Massnahmen
-(Strafvollzugsgesetz, StVG)
+Gesetz über den Vollzug von Strafen und Massnahmen (Strafvollzugsgesetz, StVG)
 
 SGS-Nr.
 
@@ -1423,68 +1495,65 @@ GS-Nr.
 
 35.1092
 
-Erlassdatum 21. April 2005 (LRV 2004-235)
+Erlassdatum
+
+21.04.2005 (2004/235, Rev. EG StGB / Erlass StVG)
+
 In Kraft seit
 
-1. Januar 2007
+01.01.2007
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+> Übersicht Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+14.01.2020
+
+2021.106
+
+01.01.2022 2020/477, Anpassung an europ. Datenschutzrecht
 
 06.06.2019
 
 2019.055
 
-01.11.2019
-
-LRV 2019/89, Motion 2017-059
+01.11.2019 2019/89, Motion 2017/059, stationäre Massnahmen vor 3er-Kammer Strafgericht
 
 17.05.2018
 
 2018.052
 
-01.09.2018
-
-LRV 2017-268
+01.09.2018 2017/268, diverse Anpassungen
 
 16.01.2014
 
 2014.045
 
-01.01.2015
-
-LRV 2012-227
+01.01.2015 2012/227, Revision PolG
 
 22.03.2012
 
 37.1007
 
-01.01.2013
-
-wg. Entlastungspaket
+01.01.2013 2011/296, Entlastungspaket 12/15
 
 08.03.2012
 
-37.893
+37.912
 
-01.01.2013
-
-wg. Kindesschutz; EG ZGB
+01.01.2013 2011/295, EG ZGB (Kindesschutz)
 
 12.03.2009
 
-37.85
+37.105
 
-01.01.2011
+01.01.2011 2008/148, Erlass EG StPO
 
-mit EG StPO
+1/1
