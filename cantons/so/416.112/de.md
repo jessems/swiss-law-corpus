@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4667/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/5143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsbildung
 
 (VBB)
 
-Vom 11.11.2008 (Stand 01.01.2018)
+Vom 11.11.2008 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -477,11 +477,14 @@ beschliesst:
 
 ###### § 48 Kosten
 
-<sup>1</sup> Die berufskundliche Information und Dokumentation sowie Einzelberatungen von Jugendlichen und Erwachsenen ohne abgeschlossene berufliche Grundbildung sind kostenlos.
+<sup>1</sup> Das kostenlose Grundangebot der Berufs-, Studien- und Laufbahnberatung umfasst:\*
+
+- a)\* Die berufskundliche Information und Dokumentation sowie
+- b)\* Einzelberatungen von Jugendlichen und Erwachsenen.
 
 <sup>2</sup> Kosten für besondere Abklärungen, die im Einverständnis mit dem oder der Ratsuchenden beziehungsweise den Erziehungsberechtigten vorgenommen werden, können ganz oder teilweise in Rechnung gestellt werden.
 
-<sup>3</sup> Einzelberatungen von Erwachsenen mit abgeschlossener beruflicher Grundbildung sowie weiterführende Dienstleistungen für Dritte sind kostenpflichtig.
+<sup>3</sup> Weiterführende Dienstleistungen für Dritte sind kostenpflichtig.\*
 
 <sup>4</sup> Die Beratungen der Fachstelle CM BB sind kostenlos.\*
 
@@ -637,6 +640,10 @@ GS 103, 136
 | 26.09.2017 | 01.01.2018 | § 45<sup>bis</sup> | eingefügt | GS 2017, 47 |
 | 26.09.2017 | 01.01.2018 | § 48 Abs. 4 | eingefügt | GS 2017, 47 |
 | 26.09.2017 | 01.01.2018 | § 56 Abs. 3 | aufgehoben | GS 2017, 47 |
+| 21.09.2021 | 01.01.2022 | § 48 Abs. 1 | geändert | GS 2021, 41 |
+| 21.09.2021 | 01.01.2022 | § 48 Abs. 1, a) | eingefügt | GS 2021, 41 |
+| 21.09.2021 | 01.01.2022 | § 48 Abs. 1, b) | eingefügt | GS 2021, 41 |
+| 21.09.2021 | 01.01.2022 | § 48 Abs. 3 | geändert | GS 2021, 41 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -661,6 +668,10 @@ GS 103, 136
 | § 45 Abs. 1, d) | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
 | § 45<sup>bis</sup> | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
 | § 47 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 48 Abs. 1 | 21.09.2021 | 01.01.2022 | geändert | GS 2021, 41 |
+| § 48 Abs. 1, a) | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 41 |
+| § 48 Abs. 1, b) | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 41 |
+| § 48 Abs. 3 | 21.09.2021 | 01.01.2022 | geändert | GS 2021, 41 |
 | § 48 Abs. 4 | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
 | § 53 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 54 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
