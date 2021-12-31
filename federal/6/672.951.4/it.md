@@ -4,26 +4,26 @@ sr: "672.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/647"
 title: "Ordinanza del DFF del 26 settembre 2017 concernente la compensazione secondo la Convenzione tra la Svizzera e il Liechtenstein per evitare le doppie imposizioni"
 lang: "it"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/647/20171201/it/xml/fedlex-data-admin-ch-eli-cc-2017-647-20171201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/647/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-647-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
 672.951.4
 
-Ordinanza del DFF<br>concernente la compensazione secondo la Convenzione tra la Svizzera e il Liechtenstein per evitare le doppie imposizioni
+Ordinanza del DFF <br>concernente la compensazione secondo la Convenzione tra la Svizzera e il Liechtenstein per evitare le doppie imposizioni
 
-del 26 settembre 2017 (Stato 1° dicembre 2017)
+del 26 settembre 2017 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale delle finanze (DFF),
 
-visto l’articolo 2*a* della legge federale del 22 giugno 1951[^1] concernente<br>l’esecuzione delle convenzioni internazionali concluse dalla Confederazione <br>per evitare i casi di doppia imposizione,
+visto l’articolo 35 capoverso 3 della legge federale del 18 giugno 2021[^1] concernente l’esecuzione delle convenzioni internazionali in ambito fiscale,[^2]
 
 ordina:
 
 ###### Art. 1
 
-<sup>1</sup> La ripartizione dei costi della compensazione da versare al Principato del Liechtenstein secondo il numero 6 del Protocollo della Convenzione del 10 luglio 2015[^2] tra la Confederazione Svizzera e il Principato del Liechtenstein per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (Convenzione) è calcolata in rapporto alle persone residenti nei Cantoni interessati che esercitano un’attività dipendente lucrativa nel Liechtenstein e sulla base della statistica dell’impiego del Principato del Liechtenstein per il 2015.
+<sup>1</sup> La ripartizione dei costi della compensazione da versare al Principato del Liechtenstein secondo il numero 5[^3] del Protocollo della Convenzione del 10 luglio 2015[^4] tra la Confederazione Svizzera e il Principato del Liechtenstein per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (Convenzione) è calcolata in rapporto alle persone residenti nei Cantoni interessati che esercitano un’attività dipendente lucrativa nel Liechtenstein e sulla base della statistica dell’impiego del Principato del Liechtenstein per il 2015.
 
 <sup>2</sup> La partecipazione dei Cantoni indicati corrisponde alle quote seguenti:
 
@@ -44,11 +44,14 @@ ordina:
 
 <sup>1</sup> L’Amministrazione federale delle contribuzioni addebita gli importi sui conti correnti dei Cantoni interessati detenuti presso l’Amministrazione federale delle finanze al termine dell’anno per cui è effettuata la compensazione.
 
-<sup>2</sup> Essa versa la compensazione all’ufficio designato dal Principato del Liechtenstein nella fattura di cui al numero 6 del Protocollo della Convenzione.
+<sup>2</sup> Essa versa la compensazione all’ufficio designato dal Principato del Liechtenstein nella fattura di cui al numero 5[^5] del Protocollo della Convenzione.
 
 ###### Art. 3
 
 La presente ordinanza entra in vigore il 1° dicembre 2017.
 
 [^1]: RS 672.2
-[^2]: RS 0.672.951.43
+[^2]: Nuovo testo giusta il n. II 12 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 704).
+[^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° dic. 2021.
+[^4]: RS 0.672.951.43
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° dic. 2021.
