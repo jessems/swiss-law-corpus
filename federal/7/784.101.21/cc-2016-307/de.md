@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210901-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über Fernmeldeanlagen
 
 (VFAV)
 
-vom 26. Mai 2016 (Stand am 1. September 2021)
+vom 26. Mai 2016 (Stand am 1. Januar 2022)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -147,20 +147,20 @@ Anhang 2
 | RIR0203 | Funkanwendungen für Programmerstellung und bei Veranstaltungen (PMSE) | 21 |
 | RIR0301 | Punkt-zu-Multipunkt-Richtfunkanlagen | 11 |
 | RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 27 |
-| RIR0501 | Digitale zellulare Telefonie | 17 |
+| RIR0501 | Digitale zellulare Telefonie | 18 |
 | RIR0503 | Drahtlose Telefone | 9 |
 | RIR0504 | Funkanlagen für Notfalldienste | 11 |
 | RIR0506 | Personensuchanlagen (Pager) | 9 |
 | RIR0507 | Betriebsfunkanlagen PMR/PAMR | 18 |
 | RIR0510 | Intelligente Transportsysteme (ITS) | 7 |
-| RIR0601 | Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem | 9 |
+| RIR0601 | Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem | 10 |
 | RIR0603 | Maritime Kommunikation | 9 |
 | RIR0604 | Maritime Radionavigation | 11 |
 | RIR0702 | Wettersonden | 7 |
 | RIR0703 | Wetterradar | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Terrestrische stationäre Satellitenfunkanlagen (FSS) | 15 |
-| RIR0808 | Terrestrische bewegliche Satellitenfunkanlagen (MSS) | 16 |
+| RIR0806 | Terrestrische stationäre Satellitenfunkanlagen (FSS) | 16 |
+| RIR0808 | Terrestrische bewegliche Satellitenfunkanlagen (MSS) | 17 |
 | RIR0809 | Satellitennavigationssysteme (RNSS) | 4 |
 | RIR1001 | Alarmanlagen | 12 |
 | RIR1002 | Eisenbahnanwendungen | 11 |
@@ -199,8 +199,8 @@ Anhang 4
 
 ## 1 Zulassungsgesuch
 
-- 1.1 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden, muss diese auf dem entsprechenden Formular[^17] unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
-- 1.2 Die Prüfberichte (Art. 14 Abs. 4 Bst. h FAV) müssen von einer anerkannten Prüfstelle nach Artikel 17 FAV ausgestellt werden.
+- 1.1 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden, muss dem BAKOM ein Gesuch mit dem entsprechenden Formular[^17] und den erforderlichen Unterlagen und Informationen einreichen.
+- 1.2 Die Prüfberichte (Art. 14 Abs. 4 Bst. h FAV) betreffend die Anforderungen an die elektromagnetische Verträglichkeit und die Nutzung des Frequenzspektrums (Art. 26 Abs. 3 FAV) müssen von einer anerkannten Prüfstelle nach Artikel 17 FAV ausgestellt werden.
 - 1.3 Gesuchstellerinnen und Gesuchsteller, die sich auf den Prüfbericht oder die Zulassung von Dritten stützen, müssen nachweisen, dass die Funkanlage mit der ursprünglich geprüften oder zugelassenen Funkanlage in allen Punkten übereinstimmt.
 
 ## 2 Zulassungsverfahren
@@ -238,9 +238,9 @@ Anhang 5
 | Nr. | Titel der technischen Anforderung | Ausgabe |
 |---|---|---|
 | TAV 5.1 (Art. 6) | Technische und administrative Vorschriften betreffend die leitungsgebundenen Fernmeldeanlagen mit Powerline-Communication-Technologie (PLC) | 5 |
-| TAV 5.2 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Fest installierte störende Anlagen | 3 |
-| TAV 5.3 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Mobile störende Anlagen | 3 |
-| TAV 5.4 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Ortungs- und Überwachungssysteme sowie Daten- und Sprechfunkanlagen | 2 |
+| TAV 5.2 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Fest installierte störende Anlagen | 4 |
+| TAV 5.3 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Mobile störende Anlagen | 4 |
+| TAV 5.4 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Ortungs- und Überwachungssysteme sowie Daten- und Sprechfunkanlagen | 3 |
 
 Anhang 6
 
