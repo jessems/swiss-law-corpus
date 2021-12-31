@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Ordonnance du DFI du 20 novembre 2012 sur les fichiers de données pour la transmission des données entre fournisseurs de prestations et assureurs"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-867-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-867-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les fichiers de données pour la transmission <br>des données entre fournisseurs de prestations et assureurs
 
-du 20 novembre 2012 (Etat le 1<sup>er</sup> janvier 2020)
+du 20 novembre 2012 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -71,13 +71,13 @@ Annexe
 | Date de naissance | 1.1.V02 | Indication de la date |
 | Âge à l’admission | 1.1.V03 | Âge exact |
 | Date et heure d’admission | 1.2.V01 |  |
-| Séjour avant l’admission | 1.2.V02 | 1 = domicile2 = domicile avec soins à domicile3 = établissement de santé non hospitalier médicalisé4 = établissement de santé non hospitalier non médicalisé5 = hôpital psychiatrique6 = autre institution hospitalière (soins aigus) ou maison de naissance8 = autre9 = inconnu |
+| Séjour avant l’admission | 1.2.V02 | 1 = domicile2 = domicile avec soins à domicile3 = établissement de santé non hospitalier médicalisé4 = établissement de santé non hospitalier non médicalisé5 = hôpital psychiatrique, autre établissement55 = division/clinique psychiatrique, même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance66 = division/clinique de soins aigus, même établissement7 = institution d’exécution des peines8 = autre83 = clinique de réadaptation, autre établissement84 = division/clinique de réadaptation, même établissement9 = inconnu |
 | Mode d’admission | 1.2.V03 | 1 = urgence (nécessité d’un traitement dans les 12 heures)2 = annoncé, planifié3 = naissance (enfant né intra-muros)4 = transfert interne5 = transfert dans les 24 heures8 = autre9 = inconnu |
 | Vacances, congés administratifs | 1.3.V04 | Heures révolues |
 | Centre de prise en charge <br>des coûts | 1.4.V01 | M000 = Disciplines médicales (en général) M050 = Soins intensifs M100 = Médecine interne M200 = Chirurgie M300 = Gynécologie et obstétrique M400 = Pédiatrie M500 = Psychiatrie et psychothérapie M600 = OphtalmologieM700 = Oto-rhino-laryngologie M800 = Dermatologie et vénérologieM850 = Radiologie médicaleM900 = GériatrieM950 = Médecine physique et réadaptation M960 = Centres d’urgenceM970 = Cabinet d’urgences des médecins M990 = Autres domaines d’activités |
 | Date et heure de sortie | 1.5.V01 |  |
 | Décision de sortie | 1.5.V02 | 1 = sur l’initiative du traitant2 = sur l’initiative du patient (contre l’avis du traitant)3 = sur l’initiative d’une tierce personne4 = transfert interne5 = décédé8 = autre9 = inconnu |
-| Séjour après la sortie | 1.5.V03 | 1 = domicile2 = établissement de santé non hospitalier médicalisé3 = établissement de santé non hospitalier non médicalisé4 = institution psychiatrique5 = institution de réadaptation6 = autre institution hospitalière (soins aigus) ou maison de naissance8 = autre9 = inconnu0 = décédé |
+| Séjour après la sortie | 1.5.V03 | 1 = domicile2 = établissement de santé non hospitalier médicalisé3 = établissement de santé non hospitalier non médicalisé4 = institution psychiatrique, autre établissement44 = division/clinique psychiatrique, même établissement5 = institution de réadaptation, autre établissement55 = division/clinique de réadaptation, même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance 66 = division/clinique de soins aigus, même établissement7 = institution d’exécution des peines8 = autre9 = inconnu0 = décédé |
 | 1<sup>re</sup> interruption, sortie | 4.7.V01 | Date (sans heure) |
 | 1<sup>re</sup> interruption, réadmission | 4.7.V02 | Date (sans heure) |
 | 2<sup>e</sup> à 4<sup>e</sup> interruptions, sortie | 4.7.V11, 4.7.V21 resp. 4.7.V31 | Date (sans heure) |
