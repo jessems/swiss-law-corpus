@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/6592/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/6941/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 06.10.2006 (Fassung in Kraft getreten am 01.07.2020)
+vom 06.10.2006 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -114,17 +114,17 @@ beschliesst:
 - a) die Polizeiübertretungen gemäss den Artikeln 11–14;
 - b) die Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht gemäss Spezialgesetzgebung.
 
-<sup>2</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Vorbehalten bleiben die Gesetze, die ein Ordnungsbussenverfahren vorsehen.
+<sup>2</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 <sup>3</sup> Lediglich die Übertretungen nach kantonalem Recht, die auf dem Kantonsgebiet begangen werden, werden nach Freiburger Recht geahndet.
 
 ###### Art. 10 Anwendbares Recht
 
-<sup>1</sup> Die Bestimmungen der Artikel 103–109 des Strafgesetzbuches finden auf die Widerhandlungen gegen das kantonale Recht Anwendung. Vorbehalten bleiben die Gesetze, die ein Ordnungsbussenverfahren vorsehen.
+<sup>1</sup> Die Bestimmungen der Artikel 103–109 und 79a des Strafgesetzbuches finden auf die Widerhandlungen gegen das kantonale Recht sinngemäss Anwendung. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 <sup>2</sup> Die Widerhandlungen gegen das kantonale Recht sind jedoch auch strafbar, wenn sie fahrlässig begangen wurden; anders lautende Bestimmungen bleiben vorbehalten.
 
-<sup>3</sup> Die Bestimmungen über die Strafbarkeit des Unternehmens (Art. 102 und 102a des Strafgesetzbuches) gelten sinngemäss.
+<sup>3</sup> Die Regeln des Strafgesetzbuchs über die Verantwortlichkeit des Unternehmens (Art. 102 StGB) gelten sinngemäss.
 
 <sup>4</sup> Der Mindestbetrag der Busse beträgt stets 50 Franken.
 
@@ -268,6 +268,9 @@ beschliesst:
 | 07.10.2016 | Art. 21 | aufgehoben | 01.01.2018 | 2016_127 |
 | 24.06.2020 | Art. 8a | eingefügt | 01.07.2020 | 2020_085 |
 | 24.06.2020 | Art. 8b | eingefügt | 01.07.2020 | 2020_085 |
+| 06.10.2021 | Art. 9 Abs. 2 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 10 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 10 Abs. 3 | geändert | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -284,7 +287,10 @@ beschliesst:
 | Art. 8b | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 9 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 9 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 9 Abs. 2 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 10 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 10 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 10 Abs. 3 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 12a | eingefügt | 11.09.2013 | 01.01.2014 | 2013_070 |
 | Art. 15 | aufgehoben | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 16 | aufgehoben | 07.10.2016 | 01.01.2018 | 2016_127 |

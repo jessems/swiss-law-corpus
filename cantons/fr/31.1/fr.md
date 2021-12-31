@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/6592/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/6941/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application du code pénal
 
 (LACP)
 
-du 06.10.2006 (version entrée en vigueur le 01.07.2020)
+du 06.10.2006 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -114,17 +114,17 @@ Décrète:
 - a) les contraventions de police prévues aux articles 11 à 14;
 - b) les infractions au droit cantonal administratif et de procédure prévues par la législation spéciale.
 
-<sup>2</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice. Les lois prévoyant une procédure d'amendes d'ordre sont réservées.
+<sup>2</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 
 <sup>3</sup> Seules les contraventions de droit cantonal commises sur le territoire du canton sont réprimées par le droit fribourgeois.
 
 ###### Art. 10 Droit applicable
 
-<sup>1</sup> Les dispositions des articles 103 à 109 du code pénal sont applicables par analogie aux infractions au droit cantonal. Les lois prévoyant une procédure d'amendes d'ordre sont réservées.
+<sup>1</sup> Les dispositions des articles 103 à 109 et 79a du code pénal sont applicables par analogie aux infractions au droit cantonal. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 
 <sup>2</sup> Toutefois, sauf disposition légale contraire, les infractions au droit cantonal sont punissables même quand elles ont été commises par négligence.
 
-<sup>3</sup> Les dispositions concernant la responsabilité de l'entreprise (art. 102 et 102a du code pénal) s'appliquent par analogie.
+<sup>3</sup> Les règles du code pénal concernant la responsabilité de l'entreprise (art. 102 CP) s'appliquent par analogie.
 
 <sup>4</sup> Le minimum de l'amende est toujours de 50 francs.
 
@@ -268,6 +268,9 @@ Décrète:
 | 07.10.2016 | Art. 21 | abrogé | 01.01.2018 | 2016_127 |
 | 24.06.2020 | Art. 8a | introduit | 01.07.2020 | 2020_085 |
 | 24.06.2020 | Art. 8b | introduit | 01.07.2020 | 2020_085 |
+| 06.10.2021 | Art. 9 al. 2 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 10 al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 10 al. 3 | modifié | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -284,7 +287,10 @@ Décrète:
 | Art. 8b | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 9 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 9 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 9 al. 2 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 10 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 10 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 10 al. 3 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 12a | introduit | 11.09.2013 | 01.01.2014 | 2013_070 |
 | Art. 15 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 16 | abrogé | 07.10.2016 | 01.01.2018 | 2016_127 |
