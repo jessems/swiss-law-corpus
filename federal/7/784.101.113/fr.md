@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l’OFCOM<br>sur les services de télécommunication et <br>les ressources d’adressage**[^1]**
 
-du 9 décembre 1997 (Etat le 1<sup>er</sup> janvier 2021)
+du 9 décembre 1997 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -68,7 +68,7 @@ Annexe 2
 - 9. *...*
 - 10. Prescriptions techniques et administratives concernant l’attribution de numéros individuels (9<sup>e</sup> édition)
 - 11. *...*
-- 12. Prescriptions techniques et administratives concernant les numéros courts des services de renseignements sur les annuaires (8<sup>e</sup> édition)
+- 12. Prescriptions techniques et administratives concernant les numéros courts des services de renseignements sur les annuaires (9<sup>e</sup> édition)
 - 13. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine «.ch» (8<sup>e</sup> édition)
 - 14. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine «.swiss» (3<sup>e</sup> édition)
 - 15. Prescriptions techniques et administratives concernant l’utilisation de ressources d’adressage sans attribution formelle (6<sup>e</sup> édition)
@@ -79,5 +79,5 @@ Annexe 2
 [^4]: RS 784.104
 [^5]: RS 784.104.2
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 12 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 19).
-[^7]: Le texte de ces prescriptions n’est pas publié au RO (RO 2001 3130, 2002 2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369, 2013 1095, 2014 535, 2017 19). Commmande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne; téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication.
+[^7]: Le texte de ces prescriptions n’est pas publié au RO (RO 2001 3130; 2002 2673, 4226; 2003 3246, 4769; 2005 673, 2327, 5033; 2007 989; 2009 715, 5831; 2012 369; 2013 1095; 2014 535; 2017 19). Commmande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne; téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication.
 [^8]: Le texte de ces plans et prescriptions n’est pas publié au RO. Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication.

@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFCOM<br>sui servizi di telecomunicazione e gli elementi d’indirizzo**[^1]**
 
-del 9 dicembre 1997 (Stato 1° gennaio 2021)
+del 9 dicembre 1997 (Stato 1° gennaio 2022)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -58,7 +58,7 @@ Allegato 2
 
 (art. 2)
 
-# Piani nazionali di numerazione e prescrizioni tecniche e amministrative relative agli elementi d’indirizzo<sup>[^8]</sup>
+# Piani nazionali di numerazione e prescrizioni tecniche e amministrative relative agli elementi d’indirizzo[^8]
 
 - 1. ...
 - 2. Prescrizioni tecniche e amministrative relative al piano di numerazione e alla ripartizione dei numeri E.164 (7<sup>a</sup> edizione)
@@ -71,7 +71,7 @@ Allegato 2
 - 9. ...
 - 10. Prescrizioni tecniche e amministrative relative all’attribuzione di numeri individuali (9<sup>a</sup> edizione)
 - 11. ...
-- 12. Prescrizioni tecniche e amministrative relative ai numeri brevi dei servizi d’informazione sugli elenchi (8<sup>a</sup> edizione)
+- 12. Prescrizioni tecniche e amministrative relative ai numeri brevi dei servizi d’informazione sugli elenchi (9<sup>a</sup> edizione)
 - 13. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione di nomi di dominio di secondo livello che dipendono dal dominio «.ch» (8<sup>a</sup> edizione)
 - 14. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione di nomi di dominio di secondo livello che dipendono dal dominio «.swiss» (3<sup>a</sup> edizione)
 - 15. Prescrizioni tecniche e amministrative relative all’utilizzo degli elementi d’indirizzo senza attribuzione formale (6<sup>a</sup> edizione)
@@ -83,4 +83,4 @@ Allegato 2
 [^5]: RS 784.104.2
 [^6]: Nuovo testo giusta il n. I dell’O dell’UFCOM del 12 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 19).
 [^7]: Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione.
-[^8]: I piani di numerazione e le prescrizioni tecniche e amministrative non sono pubblicati nella RU. Sono ottenibili presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabili all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione.
+[^8]: I piani di numerazione e le prescrizioni tecniche e amministrative non sono pubblicati nella RU. Sono ottenibili presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, Casella postale, 2501 Bienne o consultabili in Internet all’indirizzo www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione.
