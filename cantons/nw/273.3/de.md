@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "273.3"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2019-10-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/273.3/versions/578/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/273.3/versions/960/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Straf- und Massnahmenvollzug
 
 (Strafvollzugsgesetz, StVG)
 
-vom 25.10.2006 (Stand 01.10.2019)
+vom 25.10.2006 (Stand 01.01.2022)
 
 Der Landrat von Nidwalden,
 
@@ -49,7 +49,7 @@ beschliesst:
 - 2. ist die Aufsichtsbehörde über die Bewährungshilfe an Erwachsenen und Jugendlichen;
 - 3. kann privat geführten Vollzugsanstalten und ‑einrichtungen die Bewilligung gemäss Art. 379 Abs. 1 StGB[^6] erteilen.
 
-<sup>2</sup> Sie kann für die Vollzugsbereiche gemäss Art. 6 Abs. 2 Ziff. 2–5 Leistungsvereinbarungen mit Dritten abschliessen.
+<sup>2</sup> Sie kann für die Vollzugsbereiche gemäss Art. 6 Abs. 2 Ziff. 2–6 Leistungsvereinbarungen mit Dritten abschliessen. \*
 
 ###### Art. 5 \* …
 
@@ -64,6 +64,7 @@ beschliesst:
 - 3. die freiwillig in Anspruch genommene soziale Betreuung während der Dauer des Strafverfahrens und des Strafvollzuges gemäss Art. 96 StGB[^7];
 - 4. die Aufsicht gemäss Art. 12 JStG[^8] und die persönliche Betreuung gemäss Art. 13 JStG sowie deren vorsorgliche Durchführung nach Art. 5 JStG, sofern das Amt damit beauftragt wird;
 - 5. die Begleitung der Jugendlichen im Vollzug gemäss Art. 27 Abs. 5 JStG und während der Probezeit gemäss Art. 29 Abs. 3 JStG.
+- 6 \* die Anordnung von Lernprogrammen im Vollzugsverfahren sowie die Koordination und Überwachung von Lernprogrammen im Untersuchungs- oder Gerichtsverfahren, sofern das Amt damit beauftragt wird.
 
 <sup>3</sup> Das Amt kann mit dem Vollzug von Ersatzmassnahmen gemäss Art. 237 Strafprozessordnung (StPO)[^9] beauftragt werden.
 
@@ -314,6 +315,8 @@ A 2006, 1736, A 2007, 5
 | 26.06.2019 | 01.10.2019 | Art. 23 | aufgehoben | A 2019, 1108, 1579 |
 | 26.06.2019 | 01.10.2019 | Art. 24 Abs. 1 | geändert | A 2019, 1108, 1579 |
 | 26.06.2019 | 01.10.2019 | Art. 25 Abs. 1 | geändert | A 2019, 1108, 1579 |
+| 29.09.2021 | 01.01.2022 | Art. 4 Abs. 2 | geändert | A 2021, 1786, 2311 |
+| 29.09.2021 | 01.01.2022 | Art. 6 Abs. 2, 6 | eingefügt | A 2021, 1786, 2311 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -322,8 +325,10 @@ A 2006, 1736, A 2007, 5
 | Erlass | 25.10.2006 | 01.01.2007 | Erstfassung | A 2006, 1736, A 2007, 5 |
 | Art. 2 | 26.06.2019 | 01.10.2019 | totalrevidiert | A 2019, 1108, 1579 |
 | Art. 4 | 26.06.2019 | 01.10.2019 | totalrevidiert | A 2019, 1108, 1579 |
+| Art. 4 Abs. 2 | 29.09.2021 | 01.01.2022 | geändert | A 2021, 1786, 2311 |
 | Art. 5 | 26.06.2019 | 01.10.2019 | aufgehoben | A 2019, 1108, 1579 |
 | Art. 6 | 26.06.2019 | 01.10.2019 | totalrevidiert | A 2019, 1108, 1579 |
+| Art. 6 Abs. 2, 6 | 29.09.2021 | 01.01.2022 | eingefügt | A 2021, 1786, 2311 |
 | Art. 6a | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1031, 1575 |
 | Art. 6a | 26.06.2019 | 01.10.2019 | totalrevidiert | A 2019, 1108, 1579 |
 | Art. 7 | 26.06.2019 | 01.10.2019 | aufgehoben | A 2019, 1108, 1579 |
