@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.2"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "de"
-version: "2019-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.2/versions/6229/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.2/versions/7211/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5375"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Abfallbewirtschaftung
 
 (ABG)
 
-vom 13.11.1996 (Fassung in Kraft getreten am 01.05.2019)
+vom 13.11.1996 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -125,6 +125,8 @@ beschliesst:
 <sup>1</sup> Die Abfallentsorgung muss umweltverträglich erfolgen.
 
 <sup>2</sup> Die Abfälle müssen in den dafür vorgesehenen Anlagen entsorgt werden.
+
+<sup>3</sup> Kleine Mengen von Abfällen wie Verpackungen – einschliesslich Flaschen, Getränkedosen und Plastiksäcke –, Speisereste, Kaugummis, Papier oder Zigarettenstummel dürfen im öffentlichen Raum oder in dessen Nähe nicht weggeworfen oder liegengelassen werden, statt dass diese in den hierfür bereitgestellten und dafür bestimmten Installationen und Anlagen entsorgt werden.
 
 ###### Art. 13 Entsorgungspflicht – Pflichtige
 
@@ -274,7 +276,7 @@ beschliesst:
 
 ###### Art. 36 Strafbestimmungen
 
-<sup>1</sup> Mit Busse wird bestraft, wer absichtlich oder fahrlässig:
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
 - a) Abfälle ausserhalb der dafür vorgesehenen Anlagen entsorgt (Art. 12 Abs. 2 und 20 Abs. 2);
 - b) die aus einem Einzugsgebiet stammenden Abfälle nicht zur entsprechenden Anlage oder zu den entsprechenden Anlagen führt.
@@ -283,57 +285,27 @@ beschliesst:
 
 <sup>3</sup> …
 
-<sup>4</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Artikel 36a–36g über die Ordnungsbussen bleiben vorbehalten.
+<sup>3a</sup> Die Gemeinden können Abweichungen von Absatz 1 Bst. a für bewilligungspflichtige Veranstaltungen vorsehen, sofern sie die Veranstalter verpflichten, ein Abfallbewirtschaftungskonzept einzureichen.
 
-<sup>5</sup> Die Strafbestimmungen des Bundes bleiben vorbehalten.
+<sup>3b</sup> Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 
-###### Art. 36a Ordnungsbussen – Grundsätze
+<sup>4</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
-<sup>1</sup> Wer absichtlich oder fahrlässig im öffentlichen Raum oder in dessen Nähe kleine Mengen von Abfällen wie Verpackungen – einschliesslich Flaschen, Getränkedosen und Plastiksäcke –, Speisereste, Kaugummis, Papier oder Zigarettenstummel wegwirft oder liegenlässt, statt sie in den dafür vorgesehenen Anlagen zu entsorgen (Art. 12 Abs. 2), wird mit Ordnungsbusse bestraft. Die Bestimmungen über das Littering in der Spezialgesetzgebung bleiben vorbehalten.
+<sup>5</sup> Die Strafbestimmungen des Bundes sowie die Bestimmungen der Spezialgesetzgebung über das Littering bleiben vorbehalten.
 
-<sup>2</sup> Die Gemeinden können Abweichungen für bewilligungspflichtige Veranstaltungen vorsehen, sofern sie die Veranstalter verpflichten, ein Abfallbewirtschaftungskonzept einzureichen.
+###### Art. 36a …
 
-<sup>3</sup> Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen der Ordnungsbussengesetzgebung des Bundes.
+###### Art. 36b …
 
-<sup>4</sup> Der Staatsrat legt die Liste und die Pauschalbeträge der Ordnungsbussen fest.
+###### Art. 36c …
 
-###### Art. 36b Ordnungsbussen – Zuständige Organe
+###### Art. 36d …
 
-<sup>1</sup> Kantonspolizisten und das Aufsichtspersonal des Amts für Wald, Wild und Fischerei können Widerhandlungen feststellen und Bussen verhängen.
+###### Art. 36e …
 
-<sup>2</sup> Der Staatsrat kann Gemeinden auf deren Gesuch hin und gemäss den Voraussetzungen und den Anforderungen im Ausführungsreglement die Kompetenz zur Verhängung von Ordnungsbussen übertragen. Die Gemeinden können diese Kompetenz an Dritte übertragen, soweit dies in der kommunalen Gesetzgebung vorgesehen ist.
+###### Art. 36f …
 
-###### Art. 36c Ordnungsbussen – Befugnisse
-
-<sup>1</sup> Allein Kantonspolizisten sind befugt, Zwangsmassnahmen durchzuführen und Polizeigewalt anzuwenden. Vorbehalten bleiben die Sonderbefugnisse, die von der Spezialgesetzgebung ausdrücklich anderen Beamten zugewiesen werden.
-
-###### Art. 36d Verfahren – Feststellung
-
-<sup>1</sup> Das Ordnungsbussenverfahren ist anwendbar, wenn der Vertreter des zuständigen Organs die Widerhandlung in Ausübung seiner amtlichen Tätigkeit selbst festgestellt hat.
-
-<sup>2</sup> Diese Person verhängt Ordnungsbussen mit offiziellem Formular. Sie muss sich gegenüber der beschuldigten Person entsprechend ausweisen können.
-
-###### Art. 36e Verfahren – Mitteilung und Ablehnung des Verfahrens
-
-<sup>1</sup> Der Vertreter des zuständigen Organs muss der beschuldigten Person mitteilen, dass sie eine Widerhandlung begangen hat und dass sie das Ordnungsbussenverfahren ablehnen kann.
-
-<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so muss sie dem Vertreter des zuständigen Organs ihre Personalien angeben. Die Widerhandlung wird darauf der Oberamtsperson angezeigt; diese entscheidet gemäss dem Justizgesetz.
-
-###### Art. 36f Verfahren – Bezahlung oder Anzeige
-
-<sup>1</sup> Wird die beschuldigte Person anlässlich der Widerhandlung identifiziert, so kann sie die Busse sofort oder innerhalb einer Bedenkfrist von 30 Tagen bezahlen.
-
-<sup>2</sup> Bezahlt sie sofort, so wird eine Quittung ohne ihren Namen ausgestellt.
-
-<sup>3</sup> Bezahlt sie nicht sofort, so muss sie ihre Personalien angeben und erhält ein Bedenkfristformular und einen Einzahlungsschein. Der Vertreter des zuständigen Organs behält eine Kopie des Formulars zurück. Bezahlt die beschuldigte Person die Busse innerhalb der Frist, so wird die Kopie vernichtet.
-
-<sup>4</sup> Bezahlt die beschuldigte Person die Busse nicht innerhalb der Frist oder ist nicht bekannt, wer die Widerhandlung begangen hat, so wird ein ordentliches Strafverfahren durchgeführt. Die Widerhandlung wird der Oberamtsperson angezeigt; diese entscheidet gemäss dem Justizgesetz.
-
-###### Art. 36g Verfahren – Kosten und Inkasso
-
-<sup>1</sup> Im Ordnungsbussenverfahren werden keine Kosten erhoben.
-
-<sup>2</sup> Der Bussenertrag fällt dem Organ zu, das die Widerhandlung festgestellt und die Ordnungsbusse erhoben hat.
+###### Art. 36g …
 
 # 6 Übergangs- und Schlussbestimmungen
 
@@ -402,6 +374,19 @@ BL/AGS 1996 f 580 / d 585
 | 08.11.2018 | Art. 36e | eingefügt | 01.05.2019 | 2018_103 |
 | 08.11.2018 | Art. 36f | eingefügt | 01.05.2019 | 2018_103 |
 | 08.11.2018 | Art. 36g | eingefügt | 01.05.2019 | 2018_103 |
+| 06.10.2021 | Art. 12 Abs. 3 | eingefügt | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36 Abs. 3a | eingefügt | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36 Abs. 3b | eingefügt | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36 Abs. 4 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36 Abs. 5 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36a | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36b | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36c | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36d | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36e | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36f | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 36g | aufgehoben | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -413,6 +398,7 @@ BL/AGS 1996 f 580 / d 585
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 Abs. 3 | geändert | 08.11.2018 | 01.05.2019 | 2018_103 |
 | Art. 9 | aufgehoben | 07.09.2011 | 01.01.2012 | 2011_084 |
+| Art. 12 Abs. 3 | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 13 | geändert | 28.02.1997 | 01.10.1997 | FO/ABl 1997/10 (d) |
 | Art. 16 | geändert | 10.01.1997 | 01.10.1997 | FO/ABl 1997/3 (d) |
 | Art. 19 | geändert | 28.02.1997 | 01.10.1997 | FO/ABl 1997/10 (d) |
@@ -424,14 +410,26 @@ BL/AGS 1996 f 580 / d 585
 | Art. 35 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 36 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 36 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 36 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 36 Abs. 3a | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 36 Abs. 3b | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 36 Abs. 4 | geändert | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36 Abs. 4 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 36 Abs. 5 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 36a | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36a | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 36b | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36b | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 36c | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36c | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 36d | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36d | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 36e | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36e | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 36f | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36f | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 36g | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36g | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 
-[^1]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
+[^1]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 [^2]: Datum des Inkrafttretens: 1. Oktober 1997 (StRB 25.03.1997).
