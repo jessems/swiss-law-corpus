@@ -4,8 +4,8 @@ sr: "0.741.531.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/473"
 title: "Accord du 18 juin 2015 sur la circulation routière entre la Confédération suisse et la Principauté de Liechtenstein (avec Prot.)"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/473/20191001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-473-20191001-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/473/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-473-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduction
 
 Accord<br>sur la circulation routière entre la Confédération suisse et la Principauté de Liechtenstein
 
-Conclu le 18 juin 2015
+Conclu le 18 juin 2015<br>Entré en vigueur par échange de notes le 1<sup>er</sup> août 2015
 
-Entré en vigueur par échange de notes le 1<sup>er</sup> août 2015
-
-(Etat le 1<sup>er</sup> octobre 2019)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la Principauté de Liechtenstein
 
@@ -195,7 +193,7 @@ La délivrance des cartes de tachygraphe est du ressort de l’Office fédéral 
 
 ###### Art. 22 Homologation des ateliers, contrôle des ateliers, délivrance des cartes d’atelier
 
-L’Administration fédérale des douanes est chargée:
+L’Administration fédérale des douanes[^12] est chargée:
 
 - a) de l’homologation des ateliers pour le montage, le contrôle et la réparation des tachygraphes numériques et/ou analogiques, des dispositifs limiteurs de vitesse et des appareils de saisie RPLP;
 - b) des contrôles d’ateliers y relatives;
@@ -231,8 +229,8 @@ Les autorités compétentes des Parties contractantes s’accordent sur les moda
 
 Sont abrogés suite à l’entrée en vigueur du présent Accord:
 
-- a) l’Échange de notes du 15 décembre 1977 entre la Suisse et la Principauté de Liechtenstein sur la reconnaissance réciproque des permis de conduire et des permis de circulation ainsi que sur les mesures administratives[^12], et
-- b) l’Accord du 25 octobre 2006 sous forme d’échange de notes entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein relatif à la participation du Liechtenstein à la gestion et à l’exploitation des registres suisses automatisés dans le domaine de la circulation routière[^13].
+- a) l’Échange de notes du 15 décembre 1977 entre la Suisse et la Principauté de Liechtenstein sur la reconnaissance réciproque des permis de conduire et des permis de circulation ainsi que sur les mesures administratives[^13], et
+- b) l’Accord du 25 octobre 2006 sous forme d’échange de notes entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein relatif à la participation du Liechtenstein à la gestion et à l’exploitation des registres suisses automatisés dans le domaine de la circulation routière[^14].
 
 ###### Art. 28 Entrée en vigueur et durée de validité
 
@@ -265,12 +263,12 @@ Les autorités compétentes sont, pour la Suisse, le Contrôle des véhicules au
 
 La législation suisse applicable au SIAC comprend les actes et dispositions suivants, dans la version valable le jour de l’entrée en vigueur de l’Accord:
 
-- a) art. 104*a* à 104*d* de la loi fédérale du 19 décembre 1958 sur la circulation routière[^14];
-- b) ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers[^15];
-- c) ordonnance du 23 août 2000 sur le registre des autorisations de conduire[^16];
-- d) ordonnance du 18 octobre 2000 sur le registre ADMAS[^17];
-- e) ordonnance du 3 septembre 2003 sur le registre MOFIS[^18];
-- f) ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe[^19].
+- a) art. 104*a* à 104*d* de la loi fédérale du 19 décembre 1958 sur la circulation routière[^15];
+- b) ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers[^16];
+- c) ordonnance du 23 août 2000 sur le registre des autorisations de conduire[^17];
+- d) ordonnance du 18 octobre 2000 sur le registre ADMAS[^18];
+- e) ordonnance du 3 septembre 2003 sur le registre MOFIS[^19];
+- f) ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe[^20].
 
 # 3. Compétence pour le tachygraphe numérique <br>(art. 21 à 23 de l’Accord)
 
@@ -321,11 +319,12 @@ Berne, le 18 juin 2015, en deux originaux en langue allemande.
 [^9]: RS 235.1
 [^10]: LR 235.1
 [^11]: Nouvelle expression selon la Com. de la Principauté de Liechtenstein du 13 déc. 2019, en vigueur depuis le 1er oct. 2019 (RO 2020 143). Il a été tenu compte de cette mod. dans tout le texte.
-[^12]: [RO 1978 45]
-[^13]: [RO 2007 433]
-[^14]: RS 741.01
-[^15]: RS 741.511
-[^16]: [RO 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903. RO 2018 4997 annexe 4 ch. I 1]. Voir actuellement l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation (RS 741.58).
-[^17]: [RO 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655. RO 2018 4997 annexe 4 ch. I 2]
-[^18]: [RO 2003 3376, 2007 109, 2008 4943, 2010 1657. RO 2018 4997 annexe 4 ch. I 3]
-[^19]: [RO 2006 1703, 2011 3911. RO 2018 4997 annexe 4 ch. I 4]
+[^12]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^13]: [RO 1978 45]
+[^14]: [RO 2007 433]
+[^15]: RS 741.01
+[^16]: RS 741.511
+[^17]: [RO 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903. RO 2018 4997 annexe 4 ch. I 1]. Voir actuellement l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation (RS 741.58).
+[^18]: [RO 2000 2800; 2002 3320; 2004 2871, 5073; 2007 107, 5043; 2010 1655. RO 2018 4997 annexe 4 ch. I 2]
+[^19]: [RO 2003 3376; 2007 109; 2008 4943; 2010 1657. RO 2018 4997 annexe 4 ch. I 3]
+[^20]: [RO 2006 1703; 2011 3911. RO 2018 4997 annexe 4 ch. I 4]
