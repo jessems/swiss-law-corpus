@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique (OCEM)"
 short: "OCEM"
 lang: "fr"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210716/fr/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210716-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-18-20220101-fr-xml-10.xml"
 format: "akn"
 ---
 
 734.5
 
-Ordonnance<br>sur la compatibilité électromagnétique
+Ordonnance <br>sur la compatibilité électromagnétique
 
 (OCEM)
 
-du 25 novembre 2015 (Etat le 16 juillet 2021)
+du 25 novembre 2015 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 3, al. 2, let. d, de la loi du 24 juin 1902 sur les installations électriques[^1],<br>en exécution de la loi du 30 avril 1997 sur les télécommunications (LTC)[^2],<br>en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques <br>au commerce (LETC)[^3],
+vu l’art. 3, al. 2, let. d, de la loi du 24 juin 1902 sur les installations électriques[^1],<br>en exécution de la loi du 30 avril 1997 sur les télécommunications (LTC)[^2],<br>en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^3],
 
 arrête:
 
@@ -149,7 +149,8 @@ Le fabricant doit démontrer la conformité des appareils aux exigences essentie
 
 - a. le contrôle interne de la fabrication (annexe 2);
 - b. l’examen de type suivi par la conformité au type sur la base du contrôle interne de la fabrication (annexe 3).
-- [tab] <sup>2</sup> Le fabricant peut choisir de restreindre l’application de la procédure visée à l’al. 1, let. b, à certains aspects des exigences essentielles de la présente ordonnance, pour autant que, pour les autres aspects des exigences essentielles, la procédure visée à l’al. 1, let. a, soit appliquée.
+
+<sup>2</sup> Le fabricant peut choisir de restreindre l’application de la procédure visée à l’al. 1, let. b, à certains aspects des exigences essentielles de la présente ordonnance, pour autant que, pour les autres aspects des exigences essentielles, la procédure visée à l’al. 1, let. a, soit appliquée.
 
 ###### Art. 10 Documentation technique
 
@@ -175,7 +176,7 @@ La documentation technique doit comporter, le cas échéant, au moins les élém
 - e. les résultats des calculs de conception, des contrôles effectués, etc.;
 - f. les rapports d’essai.
 
-<sup>4</sup> Si la documentation technique n’est pas rédigée dans l’une des langues officielles de la Suisse ou en anglais, l’OFCOM peut en demander la traduction totale ou partielle dans l’une des langues précitées.
+<sup>5</sup> Si la documentation technique n’est pas rédigée dans l’une des langues officielles de la Suisse ou en anglais, l’OFCOM peut en demander la traduction totale ou partielle dans l’une des langues précitées.
 
 ###### Art. 11 Déclaration de conformité
 
@@ -313,7 +314,7 @@ Les importateurs et les distributeurs doivent s’assurer que, tant qu’un appa
 
 <sup>1</sup> Un équipement usagé ne peut être mis à disposition sur le marché que s’il respecte les dispositions en vigueur au moment de sa mise sur le marché.
 
-<sup>2</sup> Un équipement usagé dont des composantes importantes pour son fonctionnement ont été modifiées est soumis aux mêmes dispositions qu'un équipement neuf.
+<sup>2</sup> Un équipement usagé dont des composantes importantes pour son fonctionnement ont été modifiées est soumis aux mêmes dispositions qu’un équipement neuf.
 
 # Chapitre 7 Contrôle
 
@@ -325,9 +326,9 @@ Les importateurs et les distributeurs doivent s’assurer que, tant qu’un appa
 
 <sup>3</sup> Il peut accéder gratuitement aux locaux où se trouvent les équipements afin de s’assurer qu’ils respectent la présente ordonnance. Il peut demander que des appareils lui soient remis gratuitement.
 
-<sup>4</sup> Il peut demander à l’Administration fédérale des douanes (AFD) de lui fournir, pour une période déterminée, des renseignements sur les importations d’appareils.
+<sup>4</sup> Il peut demander à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^23] de lui fournir, pour une période déterminée, des renseignements sur les importations d’appareils.
 
-<sup>5</sup> Si l’AFD découvre dans le cadre de ses activités ordinaires des appareils qu’elle soupçonne, sur la base d’une liste de contrôle fournie par l’OFCOM, de ne pas être conformes à la présente ordonnance, elle en prélève un échantillon qu’elle transmet sans délai à l’OFCOM.
+<sup>5</sup> Si l’OFDF découvre dans le cadre de ses activités ordinaires des appareils qu’elle soupçonne, sur la base d’une liste de contrôle fournie par l’OFCOM, de ne pas être conformes à la présente ordonnance, elle en prélève un échantillon qu’elle transmet sans délai à l’OFCOM.
 
 ###### Art. 25 Compétences
 
@@ -346,7 +347,7 @@ Dans le cadre des contrôles, les exploitants et les utilisateurs sont tenus de 
 
 <sup>1</sup>
 
-L’OFCOM fait procéder à des essais sur un équipement par un laboratoire remplissant une des conditions mentionnées à l’art. 7, al. 1, let. a à c:[^23]
+L’OFCOM fait procéder à des essais sur un équipement par un laboratoire remplissant une des conditions mentionnées à l’art. 7, al. 1, let. a à c:[^24]
 
 - a. si les essais qu’il a lui-même effectués établissent que cet équipement ne respecte pas les exigences essentielles, et
 - b. si la demande en est faite par la personne responsable de la mise à disposition sur le marché de l’appareil ou par le propriétaire de l’installation fixe.
@@ -382,7 +383,7 @@ L’OFCOM peut informer la population de la non-conformité technique d’un app
 - d. des photographies de l’appareil et de son emballage;
 - e. la date de la décision de non-conformité.
 
-<sup>5</sup> Il peut participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 4.[^24]
+<sup>5</sup> Il peut participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 4.[^25]
 
 # Chapitre 8 Perturbations
 
@@ -413,15 +414,15 @@ L’OFCOM perçoit un émolument:
 
 <sup>3</sup> L’émolument perçu pour rechercher l’origine d’une perturbation se monte à 175 francs au minimum. Le temps nécessaire pour se rendre sur place n’est pas pris en considération.
 
-<sup>4</sup> Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^25] est applicable.
+<sup>4</sup> Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^26] est applicable.
 
 # Chapitre 10 Dispositions finales
 
 ###### Art. 30 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique[^26] est abrogée.
+<sup>1</sup> L’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique[^27] est abrogée.
 
-<sup>2</sup> et <sup>3</sup>…[^27]
+<sup>2 et <sup>3</sup></sup> …[^28]
 
 ###### Art. 31 Entrée en vigueur
 
@@ -435,20 +436,25 @@ Annexe 1
 
 ## 1. Marque de conformité suisse
 
-- 1.1. La marque de conformité suisse se compose des deux grandes lettres latines «C» et «H» accolées: «CH». Les lettres doivent être appliquées dans une forme elliptique, l’axe principal de l’ellipse étant horizontal.
+- 1.1 La marque de conformité suisse se compose des deux grandes lettres latines «C» et «H» accolées: «CH». Les lettres doivent être appliquées dans une forme elliptique, l’axe principal de l’ellipse étant horizontal.
 
-| [Bild] | Dimensions minimales: Hauteur de l’ellipse Largeur de l’ellipse Hauteur des lettres Largeur des lettres Épaisseur du trait | 7,2 mm 11 mm 5 mm 2,5 mm 0,6 mm |
+| [Bild] | Dimensions minimales: |  |
 |---|---|---|
+|  | Hauteur de l’ellipse | 7,2 mm |
+|  | Largeur de l’ellipse | 11 mm |
+|  | Hauteur des lettres | 5 mm |
+|  | Largeur des lettres | 2,5 mm |
+|  | Épaisseur du trait | 0,6 mm |
 
-- 1.2. En cas d’agrandissement de la marque de conformité, les proportions de celle-ci doivent être respectées.
+- 1.2 En cas d’agrandissement de la marque de conformité, les proportions de celle-ci doivent être respectées.
 
 ## 2. Marque de conformité étrangère
 
-- 2.1. Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^28]</sup>. L’illustration a un caractère informatif.
+- 2.1 Est admise la marque de conformité définie à l’annexe II du règlement (CE) n<sup>o</sup> 765/2008<sup>[^29]</sup>. L’illustration a un caractère informatif.
 
 [Bild]
 
-- 2.2. L’apposition de cette marque de conformité doit respecter les principes généraux définis à l’art. 30 du règlement (CE) n<sup>o</sup> 765/2008.
+- 2.2 L’apposition de cette marque de conformité doit respecter les principes généraux définis à l’art. 30 du règlement (CE) n<sup>o</sup> 765/2008.
 
 Annexe 2
 
@@ -535,13 +541,12 @@ Annexe 4
 - 5. L’objet de la déclaration décrit ci-dessus est conforme à la législation suisse applicable:
 - 6. Références des normes techniques pertinentes qui ont été appliquées, y compris leur date, ou des autres spécifications techniques, y compris leur date, par rapport auxquelles la conformité est déclarée:
 - 7. Le cas échéant, l’organisme d’évaluation de la conformité … (nom, numéro d’identification) a effectué … (description de l’intervention) et a établi le certificat:
-- 8.
-  Informations complémentaires:
-  - [tab] Signé par et au nom de:
-  - [tab] (date et lieu d’établissement):
-  - [tab] (nom, fonction) (signature):
+- 8. Informations complémentaires:
+- Signé par et au nom de:
+- (date et lieu d’établissement):
+- (nom, fonction) (signature):
 
-<sup>2</sup> La déclaration de conformité pour un appareil portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe IV de la directive 2014/30/UE<sup>[^29]</sup>.
+<sup>2</sup> La déclaration de conformité pour un appareil portant la marque de conformité étrangère selon l’annexe 1, ch. 2, doit être établie selon le modèle visé à l’annexe IV de la directive 2014/30/UE<sup>[^30]</sup>.
 
 [^1]: RS 734.0
 [^2]: RS 784.10
@@ -565,10 +570,11 @@ Annexe 4
 [^20]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
 [^21]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 16 juil. 2021 (RO 2020 6137).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
-[^24]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
-[^25]: RS 172.041.1
-[^26]: [RO 2009 6243, 2014 4159]
-[^27]: Les mod. peuvent être consultées au RO 2016 119.
-[^28]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
-[^29]: Directive 2014/30/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la compatibilité électromagnétique (refonte), version du JO L 96, du 26.02.2014, p. 79.
+[^23]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^24]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
+[^25]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6137).
+[^26]: RS 172.041.1
+[^27]: [RO 2009 6243, 2014 4159]
+[^28]: Les mod. peuvent être consultées au RO 2016 119.
+[^29]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil, version du JO L 218, du 13.08.2008, p. 30.
+[^30]: Directive 2014/30/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des États membres concernant la compatibilité électromagnétique (refonte), version du JO L 96, du 26.02.2014, p. 79.
