@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199225/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. Januar 2021)
+Vom 8. Juni 2000 (Stand 1. Januar 2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
@@ -3078,6 +3078,26 @@ Inhalt geändert
 
 GS 2020.122
 
+02.12.2021
+
+01.01.2022
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2022.011
+
+02.12.2021
+
+01.01.2022
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2022.011
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -4668,6 +4688,16 @@ Name und Inhalt geändert
 
 GS 2020.122
 
+Anhang 2
+
+02.12.2021
+
+01.01.2022
+
+Name und Inhalt geändert
+
+GS 2022.011
+
 Anhang 3
 
 17.06.2010
@@ -4748,16 +4778,6 @@ Inhalt geändert
 
 GS 2016.022
 
-Anhang 3
-
-08.09.2016
-
-01.08.2017
-
-Inhalt geändert
-
-GS 2016.042
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -4774,6 +4794,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+Anhang 3
+
+08.09.2016
+
+01.08.2017
+
+Inhalt geändert
+
+GS 2016.042
 
 Anhang 3
 
@@ -4834,6 +4864,16 @@ Anhang 3
 Inhalt geändert
 
 GS 2020.122
+
+Anhang 3
+
+02.12.2021
+
+01.01.2022
+
+Inhalt geändert
+
+GS 2022.011
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -5512,19 +5552,16 @@ LB von bis
 
 1
 
-Lohntabelle 2021
+Lohntabelle 2022
 Anhang II zum Personaldekret (SGS 150.1)
 
 Inhalt
 - Gewährter Teuerungsgleich und Berechnungsgrundlagen
-- Lohntabelle für die Lohnbänder 1–28
+- Lohntabellen für die Lohnbänder 1 bis 28
 - Familien- und Erziehungszulagen
 - Ansätze für Ausnahmen vom System der Lohnbänder
 
 Gewährter Teuerungsausgleich
-
-(theoretischer Lohnindex, 2015 = 100)
-
 2015
 2016
 2017
@@ -5532,22 +5569,27 @@ Gewährter Teuerungsausgleich
 2019
 2020
 2021
+2022
 
-100.0
-100.0
-100.0
-100.0
-101.4
-101.9
-101.2
+(interner Lohnindex, 2015 = 100)
 
-0.0%
-0.0%
-0.0%
-0.0%
-1.4%
-0.5%
-0.0%
+0.00%
+0.00%
+0.00%
+0.00%
+1.40%
+0.50%
+0.00%
+0.05%
+
+100.00
+100.00
+100.00
+100.00
+101.40
+101.91
+101.91
+101.96
 
 Berechnungsgrundlage
 Jahresstunden
@@ -5561,7 +5603,7 @@ x
 
 2'192.4 Stunden
 
-2'192.40 Jahresstunden
+2'192.4 Jahresstunden
 
 :
 
@@ -5581,9 +5623,9 @@ Stunden pro Woche
 
 Personalamt Kanton Basel-Landschaft
 
-Januar 2021
+Januar 2022
 
-Lohntabelle 2021
+Lohntabelle 2022
 
 (Jahreslohn inkl. 13. Monatslohn)
 
@@ -5598,283 +5640,283 @@ Erfahrungswert 27
 
 1
 
-172'028.35
+172'114.15
 
-195'817.05
+195'915.20
 
-264'602.00
+264'734.60
 
 2
 
-162'739.20
+162'820.45
 
-185'198.00
+185'290.30
 
-250'879.85
+251'005.30
 
 3
 
-153'445.50
+153'522.20
 
-174'578.95
+174'666.05
 
-237'162.25
+237'280.55
 
 4
 
-144'155.70
+144'227.85
 
-163'957.95
+164'039.85
 
-223'445.95
+223'557.75
 
 5
 
-134'858.10
+134'925.70
 
-153'336.30
+153'413.00
 
-209'728.35
+209'833.00
 
 6
 
-125'567.00
+125'630.05
 
-142'716.60
+142'788.10
 
-196'014.65
+196'112.80
 
 7
 
-116'174.50
+116'232.35
 
-132'097.55
+132'163.85
 
-182'290.55
+182'381.55
 
 8
 
-107'613.35
+107'667.30
 
-122'519.15
+122'580.25
 
-168'619.75
+168'704.25
 
 9
 
-99'979.10
+100'029.15
 
-113'831.90
+113'889.10
 
-156'280.15
+156'358.15
 
 10
 
-93'300.35
+93'347.15
 
-106'204.15
+106'257.45
 
-145'297.75
+145'370.55
 
 11
 
-87'107.15
+87'150.70
 
-99'129.55
+99'178.95
 
-135'684.90
+135'752.50
 
 12
 
-81'396.25
+81'437.20
 
-92'599.65
+92'645.80
 
-126'770.15
+126'833.85
 
 13
 
-76'133.85
+76'172.20
 
-86'587.80
+86'631.35
 
-118'490.45
+118'549.60
 
 14
 
-71'390.80
+71'426.55
 
-81'160.95
+81'201.25
 
-110'754.15
+110'809.40
 
 15
 
-67'091.70
+67'125.50
 
-76'246.30
+76'284.65
 
-103'753.00
+103'805.00
 
 16
 
-63'272.30
+63'304.15
 
-71'884.15
+71'919.90
 
-97'426.55
+97'475.30
 
 17
 
-59'925.45
+59'955.35
 
-68'071.25
+68'105.05
 
-91'822.25
+91'868.40
 
 18
 
-57'019.30
+57'047.90
 
-64'808.25
+64'840.75
 
-86'915.40
+86'958.95
 
 19
 
-54'454.40
+54'481.70
 
-61'947.60
+61'978.80
 
-82'721.60
+82'763.20
 
 20
 
-51'936.95
+51'962.95
 
-59'104.50
+59'133.75
 
-79'026.35
+79'066.00
 
 21
 
-49'729.55
+49'754.25
 
-56'638.40
+56'667.00
 
-75'414.30
+75'452.00
 
 22
 
-47'700.90
+47'724.95
 
-54'373.15
+54'400.45
 
-72'414.55
+72'450.95
 
 23
 
-45'852.95
+45'875.70
 
-52'308.10
+52'334.10
 
-69'658.55
+69'693.65
 
 24
 
-44'174.65
+44'196.75
 
-50'440.00
+50'465.35
 
-67'159.30
+67'193.10
 
 25
 
-42'669.90
+42'691.35
 
-48'771.45
+48'796.15
 
-64'907.05
+64'939.55
 
 26
 
-41'379.00
+41'399.80
 
-47'326.50
+47'349.90
 
-62'899.85
+62'931.05
 
 27
 
-40'188.20
+40'208.35
 
-46'031.05
+46'053.80
 
-61'144.20
+61'174.75
 
 28
 
-39'212.55
+39'232.05
 
-44'959.20
+44'981.95
 
-59'626.45
+59'656.35
 
 Erfahrungswert C
 
 Personalamt Kanton Basel-Landschaft
 
-Januar 2021
+Januar 2022
 
-Familien- und Erziehungszulagen 2021
+Familien- und Erziehungszulagen 2022
 
-in CHF
+in Fr.
 
 Erziehungszulage bei einer Vollzeitbeschäftigung, monatlich*
 a. bis
 
-5'870.90
+5'873.85
 
 =
 
-432.20
+432.40
 
 b. von
 
-5'870.95
+5'873.90
 
 bis
 
-7'281.15
+7'284.80
 
 =
 
-398.90
+399.10
 
 c. von
 
-7'281.20
+7'284.85
 
 bis
 
-8'691.30
+8'695.65
 
 =
 
-365.80
+366.00
 
-8'691.35
+8'695.70
 
 =
 
-332.35
+332.50
 
 d. über
 
-* Die Grenzbeträge beziehen sich auf den Monatslohn gemäss Lohntabelle bei einer 100-%-Beschäftigung.
+* Die Grenzbeträge beziehen sich auf den Monatslohn gemäss Lohntabelle bei einer 100%-Beschäftigung.
 Die Erziehungszulage wird im Verhältnis zum Beschäftigungsgrad ausgerichtet (§ 29 Abs. 4 Personaldekret).
-Wird der Jahreslohn in 12 Monatslöhnen und nicht in 13 Monatslöhnen ausgerichtet, beziehen sich
-die Grenzbeträge auf den Dreizehntel des Jahreslohns.
+Wird der Jahreslohn in zwölf Monatslöhnen und nicht in 13 Monatslöhnen ausgerichtet, beziehen sich
+die Grenzbeträge auf den Dreizehntel des Jahreslohnes.
 
 Familienzulagen (Kinder- und Ausbildungszulage)
 Die monatliche Kinderzulage beträgt pro Kind
@@ -5887,11 +5929,11 @@ Die monatliche Ausbildungszulage beträgt pro Kind
 
 Familien- und Erziehungszulagen
 
-Januar 2021
+Januar 2022
 
 Ausnahmen vom System der Lohnbänder
 
-(Ansätze mit Verweis auf Anhang II, Ziffer 2, alle Werte in CHF)
+(Ansätze mit Verweis auf Anhang II, Ziffer 2, alle Werte in Fr.)
 
 Gruppe A:
 Ansatz A 1
@@ -5905,20 +5947,20 @@ Ansatz B 1
 Ansatz B 2
 Ansatz B 3
 
-25'728.30
-24'591.20
-24'022.50
-22'901.30
-22'467.00
-22'032.60
+25'741.15
+24'603.50
+24'034.50
+22'912.75
+22'478.25
+22'043.60
 Minimallohn Maximallohn
-14'499.75
-22'779.45
-25'539.40
+14'507.00
+22'790.85
+25'552.15
 
-17'768.70
-26'296.55
-29'139.15
+17'777.60
+26'309.70
+29'153.70
 
 Gruppe C: (Sitzungsgelder und Pauschalentschädigungen)
 Ansatz C 2
@@ -5962,33 +6004,33 @@ Ansatz D 4
 Ansatz D 5
 Ansatz D 6
 
-15'526.65
-12'076.30
-15'133.20
-13'451.70
-11'770.30
-13'663.20
+15'534.40
+12'082.35
+15'140.75
+13'458.45
+11'776.20
+13'670.05
 
-18'114.40
-14'664.05
-17'445.20
-15'553.60
-13'872.10
-16'713.35
+18'123.45
+14'671.40
+17'453.90
+15'561.40
+13'879.05
+16'721.70
 
-19'667.10
-16'216.75
-18'832.40
-16'814.65
-15'133.20
-18'543.45
+19'676.95
+16'224.85
+18'841.80
+16'823.05
+15'140.75
+18'552.70
 
-20'702.20
-17'251.85
-19'757.25
-17'655.40
-15'973.90
-19'763.55
+20'712.55
+17'260.50
+19'767.15
+17'664.25
+15'981.90
+19'773.45
 
 Hinweise:
 Die Ansätze für die Ausbildungs- und Praktikalöhne sind in der Verordnung über die Vergütungen während der
@@ -6001,7 +6043,9 @@ Die Ansätze für die Vergütung von unselbständig Erwerbenden, die für den Ka
 Vergütung von Mandaten an unselbständig Erwerbende (SGS 153.18) festgelegt.
 Ausnahmen
 
-Januar 2021
+Januar 2022
+
+Vademecum SGS 150.1
 
 Erlasstitel
 
@@ -6023,7 +6067,7 @@ In Kraft seit
 
 01.01.2001
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
 weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
 den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
@@ -6034,55 +6078,94 @@ GS-Nr.
 
 In Kraft seit Bemerkungen
 
-03.12.2020 2020.122
+13.01.2022
+
+2022.010
+
+01.04.2022 2018/158, Änderung des Gesetzes über den
+Ombudsman – Einführung des JobsharingModells
+
+02.12.2021
+
+2022.011
+
+01.01.2022 2021/663, Teuerungsausgleich 2022
+
+03.12.2020
+
+2020.122
 
 01.01.2021 2020/561, Teuerungsausgleich 2021
 
-16.01.2020 2020.006
+16.01.2020
+
+2020.006
 
 01.01.2020 2019/545, Erstinstanzliche Gerichtspräsidien
 
-12.12.2019 2019.078
+12.12.2019
+
+2019.078
 
 01.01.2020 2019/712, Teuerungsausgleich 2020
 
-14.02.2019 2019.008
+14.02.2019
+
+2019.008
 
 01.01.2021 2018/811, Teilrevision Lohnsystem
 
-12.12.2018 2018.090
+12.12.2018
+
+2018.090
 
 01.01.2019 2018/898, Teuerungsausgleich 2019
 
-14.12.2016 2016.086
+14.12.2016
+
+2016.086
 
 01.01.2017 2016/373, Teuerungsausgleich 2017
 
-08.09.2016 2016.042
+08.09.2016
+
+2016.042
 
 01.08.2017 2015/429, Aufhebung Unterrichtsentlastung
 
-16.06.2016 2016.022
+16.06.2016
+
+2016.022
 
 01.01.2017 2016/085, Vergütung aus Abordnung etc.
 
-02.06.2016 2016.017
+02.06.2016
+
+2016.017
 
 01.08.2016 2015/430, Weiterführung Pensenerhöhung
 
-22.10.2015 2015.059
+22.10.2015
+
+2015.059
 
 01.01.2016 2015/355, Lohnanpassungen
 
-17.06.2010 2015.035
+17.06.2010
+
+2015.035
 
 01.08.2015 2009/351, Harmonisierung Bildungswesen
 
-10.12.2014 2014.127
+10.12.2014
+
+2014.127
 
 01.01.2015 2014/390, Teuerungsausgleich 2015
 
-16.01.2014 2014.048
+16.01.2014
+
+2014.048
 
 01.01.2015 2012/227, Revision Polizeigesetz
 
@@ -6091,6 +6174,9 @@ In Kraft seit Bemerkungen
 38.315
 
 01.01.2014 2013/291, Jahresarbeitszeit, Lohnwesen etc.
+1/3
+
+Vademecum SGS 150.1
 
 16.05.2013
 
@@ -6254,6 +6340,9 @@ durch BLPK
 35.168
 
 01.08.2004 2004-098, Landratsvorlage
+2/3
+
+Vademecum SGS 150.1
 
 05.02.2004
 
@@ -6284,3 +6373,5 @@ durch BLPK
 34.28
 
 01.01.2001 2001-001, Landratsvorlage
+
+3/3
