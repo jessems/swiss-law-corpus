@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2993_2993_2993"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sull'olio da riscaldamento «extra leggero» con un tenore di zolfo superiore allo 0,1 per cento (OHEL)"
 short: "OHEL"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2993_2993_2993/20090101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2993_2993_2993-20090101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2993_2993_2993/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2993_2993_2993-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 814.019
 
-Ordinanza<br>relativa alla tassa d’incentivazione sull’olio<br>da riscaldamento «extra leggero» con un tenore di zolfo<br>superiore allo 0,1 per cento
+Ordinanza <br>relativa alla tassa d’incentivazione sull’olio da riscaldamento «extra leggero» con un tenore di zolfo superiore allo 0,1 per cento
 
 (OHEL)
 
-del 12 novembre 1997 (Stato 1° gennaio 2009)
+del 12 novembre 1997 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -34,23 +34,23 @@ ordina:
 
 ###### Art. 2 Esecuzione
 
-<sup>1</sup> L’Amministrazione federale delle dogane esegue la presente ordinanza, fatta eccezione delle disposizioni sulla distribuzione del prodotto della tassa. L’Amministrazione federale delle dogane riceve il 2,5 per cento degli introiti complessivi (proventi lordi) a titolo di indennità per l’onere derivante dall’esecuzione dell’ordinanza.[^3]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^3] esegue la presente ordinanza, fatta eccezione delle disposizioni sulla distribuzione del prodotto della tassa. L’UDSC riceve il 2,5 per cento degli introiti complessivi (proventi lordi) a titolo di indennità per l’onere derivante dall’esecuzione dell’ordinanza.[^4]
 
-<sup>2</sup> L’Ufficio federale dell’ambiente[^4] (Ufficio federale) esegue le disposizioni sulla distribuzione del prodotto della tassa. Esamina l’effetto della tassa sulla qualità dell’ambiente e pubblica a intervalli regolari i risultati.
+<sup>2</sup> L’Ufficio federale dell’ambiente[^5] (Ufficio federale) esegue le disposizioni sulla distribuzione del prodotto della tassa. Esamina l’effetto della tassa sulla qualità dell’ambiente e pubblica a intervalli regolari i risultati.
 
 ###### Art. 3 Aliquota della tassa
 
-L’aliquota della tassa è di 12 franchi per ogni 1000 kg di HEL con un tenore di zolfo superiore allo 0,1 per cento (% massa). Detta aliquota corrisponde a franchi 10,14 per ogni 1000 litri alla temperatura di 15° C.
+L’aliquota della tassa è di 12 franchi per ogni 1000 kg di HEL con un tenore di zolfo superiore allo 0,1 per cento (% massa). Detta aliquota corrisponde a franchi 10.14 per ogni 1000 litri alla temperatura di 15 °C.
 
-###### Art. 3a[^5] Metodo di misurazione
+###### Art. 3a[^6] Metodo di misurazione
 
 <sup>1</sup> Il prelievo dei campioni avviene in conformità alle disposizioni contemplate dalla legislazione doganale.
 
-<sup>2</sup> Il tenore di zolfo viene rilevato applicando il metodo di analisi ASTM D 5453:2000[^6].
+<sup>2</sup> Il tenore di zolfo viene rilevato applicando il metodo di analisi ASTM D 5453:2000[^7].
 
-<sup>3</sup> I risultati delle singole misurazioni vengono valutati sulla base dei criteri contemplati nell’articolo 9 della norma ISO 4259:1992[^7].
+<sup>3</sup> I risultati delle singole misurazioni vengono valutati sulla base dei criteri contemplati nell’articolo 9 della norma ISO 4259:1992[^8].
 
-###### Art. 4[^8] Distribuzione del prodotto della tassa
+###### Art. 4[^9] Distribuzione del prodotto della tassa
 
 <sup>1</sup> Gli assicuratori distribuiscono, su incarico e sotto la vigilanza dell’Ufficio federale, il prodotto della tassa alla popolazione. Il prodotto della tassa è distribuito annualmente quale prodotto di un anno, costituito dall’ammontare delle entrate al 31 dicembre, compresi gli interessi. La distribuzione avviene due anni dopo (anno di distribuzione).
 
@@ -58,8 +58,8 @@ L’aliquota della tassa è di 12 franchi per ogni 1000 kg di HEL con un tenore 
 
 Per assicuratori si intendono:
 
-- a. gli assicuratori dell’assicurazione obbligatoria contro le malattie secondo la legge del 18 marzo 1994[^9] sull’assicurazione malattie (LAMal);
-- b. l’assicurazione militare secondo la legge federale del 19 giugno 1992[^10] sull’assicurazione militare (LAM).
+- a. gli assicuratori dell’assicurazione obbligatoria contro le malattie secondo la legge del 18 marzo 1994[^10] sull’assicurazione malattie (LAMal);
+- b. l’assicurazione militare secondo la legge federale del 19 giugno 1992[^11] sull’assicurazione militare (LAM).
 
 <sup>3</sup> Gli assicuratori distribuiscono il prodotto di un anno detraendolo dai premi degli assicurati esigibili nell’anno di distribuzione. Informano gli assicurati a tale riguardo in occasione della comunicazione dei nuovi premi per l’anno di distribuzione.
 
@@ -82,13 +82,14 @@ Gli assicuratori distribuiscono equamente il prodotto di un anno a tutte le pers
 
 <sup>2</sup> La tassa d’incentivazione viene riscossa per la prima volta il 1° luglio 1998.
 
-[^1]: RU 1997 2993 RS 814.01
+[^1]: RS 814.01
 [^2]: RS 641.61
-[^3]: Per. introdotto dal n. I dell’O del 15 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4063).
-[^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
-[^5]: Introdotto dal n. I dell’O del 15 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4065).
-[^6]: Fonte: Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^7]: Fonte: Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^8]: Nuovo testo giusta il n. 1 dell’all. 3 all’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^9]: RS 832.10
-[^10]: RS 833.1
+[^3]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^4]: Per. introdotto dal n. I dell’O del 15 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4063).
+[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
+[^6]: Introdotto dal n. I dell’O del 15 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4065).
+[^7]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^8]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^9]: Nuovo testo giusta il n. 1 dell’all. 3 all’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^10]: RS 832.10
+[^11]: RS 833.1
