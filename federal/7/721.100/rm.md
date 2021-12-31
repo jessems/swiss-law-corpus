@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Lescha federala dals 21 da zercladur 1991 davart la correcziun dals curs d'aua"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20210101-rm-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20220101-rm-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart la correcziun dals curs d’aua
 
-dals 21 da zercladur 1991 (versiun dal 1. da schaner 2021)
+dals 21 da zercladur 1991 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -96,7 +96,7 @@ Ella paja indemnisaziuns particularmain per:
 
 ###### Art. 10[^8] Metter a disposiziun ils meds finanzials
 
-<sup>1</sup> L’Assamblea federala permetta cun in conclus federal simpel in credit general per mintgamai 4 onns destinà a las mesiras da promoziun ordinarias.
+<sup>1</sup> L’Assamblea federala permetta cun in conclus federal simpel in credit d’impegn[^9] per mintgamai 4 onns destinà a las mesiras da promoziun ordinarias.
 
 <sup>2</sup> Ils meds finanzials per las contribuziuns a las mesiras extraordinarias da la protecziun cunter aua gronda, che daventan necessarias suenter eveniments da la natira, vegnan mess a disposiziun tras conclus da credit spezials.
 
@@ -143,19 +143,19 @@ Ils chantuns fan las ulteriuras retschertgas ch’èn necessarias per exequir qu
 
 ###### Art. 15 Repartiziun dals custs
 
-Ils custs da las retschertgas e da las lavurs da perscrutaziun ch’èn tant d’interess naziunal sco er d’interess da chantuns u da terzas persunas vegnan repartids tenor ils interess da questas instanzas. Sche las parts participadas na pon betg sa cunvegnir, decida il Departament federal per ambient, traffic, energia e communicaziun[^9] (Departament).
+Ils custs da las retschertgas e da las lavurs da perscrutaziun ch’èn tant d’interess naziunal sco er d’interess da chantuns u da terzas persunas vegnan repartids tenor ils interess da questas instanzas. Sche las parts participadas na pon betg sa cunvegnir, decida il Departament federal per ambient, traffic, energia e communicaziun[^10] (Departament).
 
 # 6. secziun Procedura
 
 ###### Art. 16 Protecziun giuridica
 
-La protecziun giuridica sa drizza tenor las disposiziuns generalas da la giurisdicziun federala.[^10]
+La protecziun giuridica sa drizza tenor las disposiziuns generalas da la giurisdicziun federala.[^11]
 
 ###### Art. 17 Expropriaziun
 
 <sup>1</sup> Sche l’execuziun da questa lescha pretenda quai, pon ils chantuns far valair il dretg d’expropriaziun necessari u al surdar a terzas persunas.
 
-<sup>2</sup> En lur prescripziuns executivas pon ils chantuns declerar che la Lescha federala dals 20 da zercladur 1930[^11] davart l’expropriaziun saja applitgabla. Els prevesan che la regenza chantunala decidia davart protestas ch’èn anc dispitaivlas.[^12]
+<sup>2</sup> En lur prescripziuns executivas pon ils chantuns declerar che la Lescha federala dals 20 da zercladur 1930[^12] davart l’expropriaziun saja applitgabla. Els prevesan che la regenza chantunala decidia davart protestas ch’èn anc dispitaivlas.[^13]
 
 <sup>3</sup> Per ovras cuminaivlas e per ovras ch’èn situadas en il territori da plirs chantuns vegn applitgà il dretg federal d’expropriaziun. Il Departament decida davart l’expropriaziun.
 
@@ -163,9 +163,9 @@ La protecziun giuridica sa drizza tenor las disposiziuns generalas da la giurisd
 
 ###### Art. 18 Aboliziun e midada dal dretg vertent
 
-...[^13]
+...[^14]
 
-###### Art. 19[^14]
+###### Art. 19[^15]
 
 ###### Art. 20 Referendum ed entrada en vigur
 
@@ -173,7 +173,7 @@ La protecziun giuridica sa drizza tenor las disposiziuns generalas da la giurisd
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 1993[^15]
+Data da l’entrada en vigur: 1. da schaner 1993[^16]
 
 [^1]: AS 1993 234 [BS 1 3; AS 1976 715]. A la disp. numnada correspunda oz l’art. 76 da la Cst. dals 18 d’avr. 1999 (SR 101).
 [^2]: BBl 1988 II 1333
@@ -183,10 +183,11 @@ Data da l’entrada en vigur: 1. da schaner 1993[^15]
 [^6]: Versiun tenor la cifra II 1 da la LF dals 11 da dec. 2009 (renatiralisaziun), en vigur dapi il 1. da schan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 [^7]: Versiun tenor la cifra II 14 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^8]: Versiun tenor la cifra II 14 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^9]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
-[^10]: Versiun tenor la cifra 66 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^11]: SR 711
-[^12]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^13]: Las midadas pon vegnir consultadas en la AS 1993 234.
-[^14]: Abolì tras la cifra II 29 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^15]: COCF dals 13 da schan. 1993.
+[^9]: Expressiun tenor la cifra 4 da l’agiunta da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2022 (AS 2021 662; BBl 2020 349).
+[^10]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
+[^11]: Versiun tenor la cifra 66 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^12]: SR 711
+[^13]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^14]: Las midadas pon vegnir consultadas en la AS 1993 234.
+[^15]: Abolì tras la cifra II 29 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^16]: COCF dals 13 da schan. 1993.

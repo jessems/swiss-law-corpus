@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Bundesgesetz vom 21. Juni 1991 über den Wasserbau"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesgesetz<br>über den Wasserbau
 
-vom 21. Juni 1991 (Stand am 1. Januar 2021)
+vom 21. Juni 1991 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -94,7 +94,7 @@ Er leistet Abgeltungen namentlich für:
 
 ###### Art. 10[^8] Bereitstellung der Mittel
 
-<sup>1</sup> Die Bundesversammlung bewilligt mit einem einfachen Bundesbeschluss einen Rahmenkredit für jeweils vier Jahre für die ordentlichen Fördermassnahmen.
+<sup>1</sup> Die Bundesversammlung bewilligt mit einem einfachen Bundesbeschluss einen Verpflichtungskredit[^9] für jeweils vier Jahre für die ordentlichen Fördermassnahmen.
 
 <sup>2</sup> Die Mittel für Beiträge an ausserordentliche Hochwasserschutzmassnahmen, die nach Naturereignissen nötig werden, werden durch besondere Kreditbeschlüsse bereitgestellt.
 
@@ -141,19 +141,19 @@ Die Kantone führen weitere Erhebungen durch, die für den Vollzug dieses Gesetz
 
 ###### Art. 15 Aufteilung der Kosten
 
-Die Kosten für Erhebungen und Forschungsarbeiten, die sowohl im gesamtschweizerischen Interesse als auch im Interesse von Kantonen oder Dritten liegen, werden nach der Interessenlage aufgeteilt. Können sich die Beteiligten nicht einigen, so entscheidet das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^9] (Departement).
+Die Kosten für Erhebungen und Forschungsarbeiten, die sowohl im gesamtschweizerischen Interesse als auch im Interesse von Kantonen oder Dritten liegen, werden nach der Interessenlage aufgeteilt. Können sich die Beteiligten nicht einigen, so entscheidet das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^10] (Departement).
 
 # 6. Abschnitt: Verfahren
 
 ###### Art. 16 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^10]
+Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^11]
 
 ###### Art. 17 Enteignung
 
 <sup>1</sup> Soweit der Vollzug dieses Gesetzes es erfordert, können die Kantone die notwendigen Rechte enteignen oder diese Befugnis Dritten übertragen.
 
-<sup>2</sup> Die Kantone können in ihren Ausführungsvorschriften das Bundesgesetz vom 20. Juni 1930[^11] über die Enteignung als anwendbar erklären. Sie sehen vor, dass die Kantonsregierung über streitig gebliebene Einsprachen entscheidet.[^12]
+<sup>2</sup> Die Kantone können in ihren Ausführungsvorschriften das Bundesgesetz vom 20. Juni 1930[^12] über die Enteignung als anwendbar erklären. Sie sehen vor, dass die Kantonsregierung über streitig gebliebene Einsprachen entscheidet.[^13]
 
 <sup>3</sup> Für Gemeinschaftswerke verschiedener Kantone und Werke, die das Gebiet mehrerer Kantone beanspruchen, ist das eidgenössische Enteignungsrecht anwendbar. Das Departement entscheidet über die Enteignung.
 
@@ -161,9 +161,9 @@ Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundes
 
 ###### Art. 18 Aufhebung und Änderung bisherigen Rechts
 
-...[^13]
+...[^14]
 
-###### Art. 19[^14]
+###### Art. 19[^15]
 
 ###### Art. 20 Referendum und Inkrafttreten
 
@@ -171,7 +171,7 @@ Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundes
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1993[^15]
+Datum des Inkrafttretens: 1. Januar 1993[^16]
 
 [^1]: AS 1993 234 [BS 1 3; AS 1976 715]. Den genannten Bestimmungen entspricht heute Art. 76 der BV vom 18. April 1999 (SR 101).
 [^2]: BBl 1988 II 1333
@@ -181,10 +181,11 @@ Datum des Inkrafttretens: 1. Januar 1993[^15]
 [^6]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 [^7]: Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^8]: Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Pu-blikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^10]: Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^11]: SR 711
-[^12]: Fassung gemäss Anhang Ziff. 7 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^13]: Die Änderungen können unter AS 1993 234 konsultiert werden.
-[^14]: Aufgehoben durch Ziff. II 29 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^15]: BRB vom 13. Jan. 1993
+[^9]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Pu-blikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^11]: Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^12]: SR 711
+[^13]: Fassung gemäss Anhang Ziff. 7 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^14]: Die Änderungen können unter AS 1993 234 konsultiert werden.
+[^15]: Aufgehoben durch Ziff. II 29 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^16]: BRB vom 13. Jan. 1993

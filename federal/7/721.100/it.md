@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Legge federale del 21 giugno 1991 sulla sistemazione dei corsi d'acqua"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale<br>sulla sistemazione dei corsi d’acqua
 
-del 21 giugno 1991 (Stato 1° gennaio 2011)
+del 21 giugno 1991 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -96,7 +96,7 @@ Essa accorda indennità segnatamente per:
 
 ###### Art. 10[^8] Stanziamento dei mezzi
 
-<sup>1</sup> L’Assemblea federale stanzia di volta in volta mediante decreto federale semplice un credito quadro quadriennale per i provvedimenti di promozione ordinari.
+<sup>1</sup> L’Assemblea federale stanzia di volta in volta mediante decreto federale semplice un credito d’impegno[^9] quadriennale per i provvedimenti di promozione ordinari.
 
 <sup>2</sup> I mezzi per contributi a provvedimenti straordinari di protezione contro le piene, necessari a causa di fenomeni naturali, sono stanziati mediante decreti specifici.
 
@@ -143,11 +143,11 @@ I Cantoni attuano gli altri rilevamenti necessari per l’esecuzione della prese
 
 ###### Art. 15 Ripartizione delle spese
 
-I costi derivanti dai rilevamenti e dalle ricerche effettuate sia nell’interesse nazionale che cantonale o di terzi sono ripartiti in funzione dell’interesse diretto per i singoli enti. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^9] (Dipartimento) decide in caso di disaccordo tra gli interessati.
+I costi derivanti dai rilevamenti e dalle ricerche effettuate sia nell’interesse nazionale che cantonale o di terzi sono ripartiti in funzione dell’interesse diretto per i singoli enti. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^10] (Dipartimento) decide in caso di disaccordo tra gli interessati.
 
 # Sezione 6: Procedura
 
-###### Art. 16[^10] Protezione giuridica
+###### Art. 16[^11] Protezione giuridica
 
 La protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -155,7 +155,7 @@ La protezione giuridica è retta dalle disposizioni generali sull’amministrazi
 
 <sup>1</sup> Se l’esecuzione della presente legge lo richiede, i Cantoni possono esercitare il diritto d’espropriazione o conferirlo a terzi.
 
-<sup>2</sup> Nelle loro disposizioni esecutive, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^11] sull’espropriazione. Essi prevedono che il Governo cantonale decide sulle opposizioni rimaste controverse.[^12]
+<sup>2</sup> Nelle loro disposizioni esecutive, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^12] sull’espropriazione. Essi prevedono che il Governo cantonale decide sulle opposizioni rimaste controverse.[^13]
 
 <sup>3</sup> La legislazione federale sull’espropriazione si applica alle opere eseguite da più Cantoni o situate sul territorio di più Cantoni. Il Dipartimento decide sulle espropriazioni.
 
@@ -163,9 +163,9 @@ La protezione giuridica è retta dalle disposizioni generali sull’amministrazi
 
 ###### Art. 18 Abrogazione e modificazione del diritto vigente
 
-### ...[^13]
+...[^14]
 
-###### Art. 19[^14]
+###### Art. 19[^15]
 
 ###### Art. 20 Referendum ed entrata in vigore
 
@@ -173,20 +173,21 @@ La protezione giuridica è retta dalle disposizioni generali sull’amministrazi
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1993[^15]
+Data dell’entrata in vigore: 1° gennaio 1993[^16]
 
 [^1]: [CS 1 3; RU 1976 715]. A queste disposizione corrisponde ora l’art. 76 della Cost. del 18 apr. 1999 (RS 101).
 [^2]: FF 1988 1149
-[^3]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^3]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033, 7069).
 [^4]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^5]: Abrogato dal n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), con effetto dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069
-[^6]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069
+[^5]: Abrogato dal n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), con effetto dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033, 7069
+[^6]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033, 7069
 [^7]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^8]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^10]: Nuovo testo giusta l’all. n. 66 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^11]: RS 711
-[^12]: Nuovo testo giusta l’all. n. 7 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^13]: Le mod. possono essere consultate alla RU 1993 234.
-[^14]: Abgrogato dal n. II 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^15]: DCF del 13 gen. 1993.
+[^9]: Nuova espr. giusta l’all. n. 4 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^11]: Nuovo testo giusta l’all. n. 66 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
+[^12]: RS 711
+[^13]: Nuovo testo giusta l’all. n. 7 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^14]: Le mod. possono essere consultate alla RU 1993 234.
+[^15]: Abrogato dal n. II 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^16]: DCF del 13 gen. 1993.
