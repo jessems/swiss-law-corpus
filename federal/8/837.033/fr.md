@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Ordonnance du 20 mars 2020 sur les mesures dans le domaine de l'assurance-chômage en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 assurance-chômage)"
 lang: "fr"
-version: "2021-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20211220/fr/xml/fedlex-data-admin-ch-eli-cc-2020-169-20211220-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-169-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures dans le domaine de l’assurance-chômage <br>en 
 
 (Ordonnance COVID-19 assurance-chômage)
 
-du 20 mars 2020 (Etat le 20 décembre 2021)
+du 20 mars 2020 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -27,11 +27,13 @@ arrête:
 
 ###### Art. 3[^4]
 
-###### Art. 4[^5]
+En dérogation aux art. 32, al. 2, et 37, let. b, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^5], aucun délai d’attente n’est déduit de la perte de travail à prendre en considération.
 
-<sup>1</sup> En dérogation à l’art. 33, al. 1, let. e, LACI[^6], une perte de travail est prise en considération lorsqu’elle touche des personnes qui ont un emploi d’une durée déterminée ou qui sont en apprentissage.
+###### Art. 4[^6]
 
-<sup>2</sup> Les personnes qui ont un emploi d’une durée déterminée ont droit à l’indemnité en cas de réduction de l’horaire de travail si l’entreprise, conformément à l’ordonnance COVID-19 du 23 juin 2021situation particulière[^7], doit limiter l’accès aux seules personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.
+<sup>1</sup> En dérogation à l’art. 33, al. 1, let. e, LACI[^7], une perte de travail est prise en considération lorsqu’elle touche des personnes qui ont un emploi d’une durée déterminée ou qui sont en apprentissage.
+
+<sup>2</sup> Les personnes qui ont un emploi d’une durée déterminée ont droit à l’indemnité en cas de réduction de l’horaire de travail si l’entreprise, conformément à l’ordonnance COVID-19 du 23 juin 2021situation particulière[^8], doit limiter l’accès aux seules personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.
 
 <sup>3</sup>
 
@@ -41,58 +43,58 @@ Les personnes qui sont en apprentissage ont droit à l’indemnité en cas de r�
 - b. l’entreprise, conformément à l’ordonnance COVID-19 situation particulière, doit limiter l’accès aux seules personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test, et que
 - c. l’entreprise ne reçoit aucun autre soutien financier pour couvrir le coût des salaires des apprentis.
 
-###### Art. 5[^8]
+###### Art. 5[^9]
 
-###### Art. 6[^9]
+###### Art. 6[^10]
 
-###### Art. 7
+###### Art. 7[^11]
 
-En dérogation à l’art. 38, al. 3, let. b et c, LACI[^10], l’employeur ne remet pas à la caisse de chômage le décompte des indemnités versées à ses travailleurs et l’attestation certifiant qu’il continue à payer les cotisations des assurances sociales.
+En dérogation à l’art. 38, al. 3, let. b et c, LACI[^12], l’employeur ne remet pas à la caisse de chômage le décompte des indemnités versées à ses travailleurs et l’attestation certifiant qu’il continue à payer les cotisations des assurances sociales.
 
-###### Art. 8[^11]
+###### Art. 8[^13]
 
-###### Art. 8a[^12]
+###### Art. 8a[^14]
 
-<sup>1</sup> ...[^13]
+<sup>1</sup> ...[^15]
 
-<sup>2</sup> Le délai-cadre d’indemnisation des assurés qui ont eu droit à 120 indemnités journalières au plus entre le 1<sup>er</sup> mars et le 31 août 2020 est prolongé de la durée pendant laquelle la personne assurée a eu droit aux indemnités journalières supplémentaires, mais de 6 mois au maximum.[^14]
+<sup>2</sup> Le délai-cadre d’indemnisation des assurés qui ont eu droit à 120 indemnités journalières au plus entre le 1<sup>er</sup> mars et le 31 août 2020 est prolongé de la durée pendant laquelle la personne assurée a eu droit aux indemnités journalières supplémentaires, mais de 6 mois au maximum.[^16]
 
-<sup>3</sup> La personne assurée, dont le délai-cadre d’indemnisation a été prolongé au sens de l’al. 2, a le droit, au besoin, à la prolongation du délai-cadre de cotisation si un nouveau délai-cadre d’indemnisation est ouvert. La durée de prolongation du délai-cadre de cotisation correspond à la durée de prolongation du délai-cadre d’indemnisation selon l’al. 2.[^15]
+<sup>3</sup> La personne assurée, dont le délai-cadre d’indemnisation a été prolongé au sens de l’al. 2, a le droit, au besoin, à la prolongation du délai-cadre de cotisation si un nouveau délai-cadre d’indemnisation est ouvert. La durée de prolongation du délai-cadre de cotisation correspond à la durée de prolongation du délai-cadre d’indemnisation selon l’al. 2.[^17]
 
-###### Art. 8b[^16]
+###### Art. 8b[^18]
 
-###### Art. 8c à 8e[^17]
+###### Art. 8c à 8e[^19]
 
-###### Art. 8f[^18]
+###### Art. 8f[^20]
 
 <sup>1</sup>
 
-En dérogation aux art. 31, al. 3, let. a, et 33, al. 1, let. b, LACI[^19], le travailleur sur appel dont le taux d’occupation est soumis à de fortes fluctuations (plus de 20 %) a aussi droit à la réduction de l’horaire de travail pour autant:
+En dérogation aux art. 31, al. 3, let. a, et 33, al. 1, let. b, LACI[^21], le travailleur sur appel dont le taux d’occupation est soumis à de fortes fluctuations (plus de 20 %) a aussi droit à la réduction de l’horaire de travail pour autant:
 
 - a. qu’il soit employé depuis au moins 6 mois pour une durée indéterminée dans l’entreprise demandant la réduction de l’horaire de travail, et
-- b. que l’entreprise, conformément à l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^20], doive limiter l’accès aux seules personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.
+- b. que l’entreprise, conformément à l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^22], doive limiter l’accès aux seules personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.
 
 <sup>2</sup> La perte de travail est déterminée sur la base des 6 ou 12 mois qui précèdent le début de la réduction de l’horaire de travail du travailleur sur appel concerné; la perte de travail la plus favorable au travailleur est prise en compte.
 
-<sup>3</sup> L’art. 57 de l’ordonnance du 31 août 1983 sur l’assurance-chômage[^21] n’est pas applicable aux travailleurs sur appel dont le taux d’occupation est soumis à de fortes fluctuations.
+<sup>3</sup> L’art. 57 de l’ordonnance du 31 août 1983 sur l’assurance-chômage[^23] n’est pas applicable aux travailleurs sur appel dont le taux d’occupation est soumis à de fortes fluctuations.
 
-###### Art. 8g[^22]
+###### Art. 8g[^24]
 
-<sup>1</sup> En dérogation à l’art. 35, al. 1<sup>bis</sup>, LACI[^23], la perte de travail supérieure à 85 % de l’horaire normal de l’entreprise peut excéder quatre périodes de décompte entre le 1<sup>er</sup> mars 2020 et le 31 mars 2021.
+<sup>1</sup> En dérogation à l’art. 35, al. 1<sup>bis</sup>, LACI[^25], la perte de travail supérieure à 85 % de l’horaire normal de l’entreprise peut excéder quatre périodes de décompte entre le 1<sup>er</sup> mars 2020 et le 31 mars 2021 et entre le 1<sup>er</sup> janvier 2022 et le 31 mars 2022.
 
-<sup>2</sup> Les périodes de décompte pour l’indemnité en cas de réduction de l’horaire de travail, pour lesquelles la perte de travail a été supérieure à 85 % de l’horaire normal de l’entreprise entre le 1<sup>er</sup> mars 2020 et le 31 mars 2021, ne sont pas prises en compte pour la détermination du droit à quatre périodes de décompte au sens de l’art. 35, al. 1<sup>bis</sup>, LACI à partir du 1<sup>er</sup> avril 2021.
+<sup>2</sup> Les périodes de décompte de l’indemnité en cas de réduction de l’horaire de travail pour lesquelles, entre le 1<sup>er</sup> mars 2020 et le 31 mars 2021 et entre le 1<sup>er</sup> janvier 2022 et le 31 mars 2022, la perte de travail a été supérieure à 85 % de l’horaire normal de l’entreprise, ne sont pas prises en considération pour le calcul du droit de quatre périodes de décompte au sens de l’art. 35, al. 1<sup>bis</sup>, LACI, du 1<sup>er</sup> avril 2021 au 31 décembre 2021 et à partir du 1<sup>er</sup> avril 2022.
 
-###### Art. 8h[^24]
+###### Art. 8h[^26]
 
-###### Art. 8i[^25]
+###### Art. 8i[^27]
 
-<sup>1</sup> En dérogation aux art. 34, al. 2, et 38, al. 3, let. b, LACI[^26], la perte de gain à prendre en considération est calculée en procédure sommaire et l’indemnité en cas de réduction de l’horaire de travail est versée sous la forme d’un forfait.[^27]
+<sup>1</sup> En dérogation aux art. 34, al. 2, et 38, al. 3, let. b, LACI[^28], la perte de gain prise en considération est calculée par le recours à la procédure de décompte sommaire, et l’indemnité en cas de réduction de l’horaire de travail est versée sous la forme d’un forfait.
 
-<sup>2</sup> La proportion de la perte de travail due à des raisons économiques est déterminée par le rapport entre la somme des heures perdues pour ces raisons par les personnes concernées par la réduction de l’horaire de travail et la somme des heures effectuées en temps normal par l’ensemble des personnes ayant droit à l’indemnité.
+<sup>2</sup> Le pourcentage des heures de travail perdues pour raisons économiques est déterminé par le rapport entre la somme des heures perdues pour raisons économiques par les personnes concernées par la réduction de l’horaire de travail et la somme des heures théoriques de toutes les personnes qui ont droit aux indemnités.
 
-<sup>3</sup> La perte de gain à prendre en considération correspond à la proportion de la perte de travail due à des raisons économiques rapportée à la somme des gains déterminants de toutes les personnes ayant droit à l’indemnité.
+<sup>3</sup> La perte de gain imputable correspond à la part des heures de travail perdues pour raisons économiques par rapport au total des revenus déterminants de toutes les personnes ayant droit aux indemnités.
 
-<sup>4</sup> Si l’entreprise indique des revenus modestes tels que ceux fixés à l’art. 17*a*, let. a, ch. 1 et 2, de la loi COVID-19 du 25 septembre 2020, la perte de gain à prendre en considération est calculée en procédure sommaire séparément pour chaque catégorie de revenu.[^28]
+<sup>4</sup> Si l’entreprise compte des personnes à revenu modeste au sens de l’art. 17*a*, let. a, ch. 1 et 2, de la loi COVID-19 du 25 septembre 2020, la perte de gain prise en considération dans la procédure de décompte sommaire est calculée séparément pour chacune des catégories de revenu.
 
 ###### Art. 8j[^29]
 
@@ -142,34 +144,38 @@ La durée maximale de l’indemnité en cas de réduction de l’horaire de trav
 
 <sup>8</sup> L’art. 8*k* a effet jusqu’au 28 février 2022.[^46]
 
+<sup>9</sup> La durée de validité visée à l’al. 8 est prolongée jusqu’au 30 juin 2022.[^47]
+
+<sup>10</sup> Les art. 3, 4, 7, 8*f* et 8*i* ont effet jusqu’au 31 mars 2022.[^48]
+
 [^1]: RS 818.102
 [^2]: Nouvelle teneur selon le ch. I 8 de l’O du 7 oct. 2020 inscrivant les ordonnances COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020 (RO 2020 3971).
 [^3]: Abrogés par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1777).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 1er sept. 2020 (RO 2021 16). Voir art. 9 al. 6 et 6bis.
-[^5]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 20 déc. 2021 (RO 2022 39).
-[^6]: RS 837.0
-[^7]: RS 818.101.26
-[^8]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1777).
-[^9]: Abrogé par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
-[^10]: RS 837.0
-[^11]: Abrogé par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
-[^12]: Introduit par le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020 (RO 2020 1075).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 1er janv. 2022 (RO 2022 39).
+[^5]: RS 837.0
+[^6]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 20 déc. 2021 (RO 2022 39).
+[^7]: RS 837.0
+[^8]: RS 818.101.26
+[^9]: Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1777).
+[^10]: Abrogé par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 1er janv. 2022 (RO 2022 39).
+[^12]: RS 837.0
 [^13]: Abrogé par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3569).
-[^15]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3569).
-[^16]: Introduit par le ch. I de l’O du 25 mars 2020 (RO 2020 1075). Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1777).
-[^17]: Introduits par le ch. I de l’O du 25 mars 2020 (RO 2020 1075). Abrogés par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
-[^18]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201). Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 20 déc. 2021 (RO 2022 39).
-[^19]: RS 837.0
-[^20]: RS 818.101.26
-[^21]: RS 837.02
-[^22]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201). Nouvelle teneur selon le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 1er sept. 2020 (RO 2021 16).
-[^23]: RS 837.0
-[^24]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201). Abrogé par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
-[^25]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur du 9 avr. au 31 déc. 2021 (RO 2020 1201, 3569, 6449; 2021 169, 382, 593).
-[^26]: RS 837.0
-[^27]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 21 janv. 2021 (RO 2021 16).
-[^28]: Introduit par le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 21 janv. 2021 (RO 2021 16).
+[^14]: Introduit par le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020 (RO 2020 1075).
+[^15]: Abrogé par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3569).
+[^17]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3569).
+[^18]: Introduit par le ch. I de l’O du 25 mars 2020 (RO 2020 1075). Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1777).
+[^19]: Introduits par le ch. I de l’O du 25 mars 2020 (RO 2020 1075). Abrogés par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
+[^20]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201). Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 20 déc. 2021 (RO 2022 39).
+[^21]: RS 837.0
+[^22]: RS 818.101.26
+[^23]: RS 837.02
+[^24]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201). Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 1er janv. 2022 (RO 2022 39).
+[^25]: RS 837.0
+[^26]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201). Abrogé par le ch. I de l’O du 12 août 2020, avec effet au 1er sept. 2020 (RO 2020 3569).
+[^27]: Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus (RO 2020 1201, 3569, 6449; 2021 169, 382, 593). Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 1er janv. 2022 (RO 2022 39).
+[^28]: RS 837.0
 [^29]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3569).
 [^30]: Introduit par le ch. I de l’O du 23 juin 2021 (Hausse de la durée maximale de perception de l’indemnité en cas de réduction de l’horaire de travail et prolongation de la durée de validité d’autres mesures), en vigueur depuis le 1er juil. 2021 (RO 2021 382).
 [^31]: Nouvelle teneur selon le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur depuis le 9 avr. 2020 (RO 2020 1201).
@@ -188,3 +194,5 @@ La durée maximale de l’indemnité en cas de réduction de l’horaire de trav
 [^44]: Introduit par le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 21 janv. 2021 (RO 2021 16).
 [^45]: Introduit par le ch. I de l’O du 23 juin 2021 (Hausse de la durée maximale de perception de l’indemnité en cas de réduction de l’horaire de travail et prolongation de la durée de validité d’autres mesures), en vigueur depuis le 1er juil. 2021 (RO 2021 382).
 [^46]: Introduit par le ch. I de l’O du 23 juin 2021 (Hausse de la durée maximale de perception de l’indemnité en cas de réduction de l’horaire de travail et prolongation de la durée de validité d’autres mesures), en vigueur depuis le 1er juil. 2021 (RO 2021 382).
+[^47]: Introduit par le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 1er janv. 2022 (RO 2022 39).
+[^48]: Introduit par le ch. I de l’O du 26 janv. 2022 (Prolongation de la procédure de décompte sommaire et reconduction d’autres mesures), en vigueur depuis le 1er janv. 2022 (RO 2022 39).
