@@ -4,8 +4,8 @@ sr: "0.360.214.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/709"
 title: "Abkommen vom 26. Januar 2018 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die polizeiliche Zusammenarbeit bei der Bekämpfung der Kriminalität"
 lang: "de"
-version: "2019-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/709/20191108/de/xml/fedlex-data-admin-ch-eli-cc-2019-709-20191108-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/709/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-709-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2019** 3923; BBl **2018** 4679
 
 Originaltext
 
-Abkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die polizeiliche Zusammenarbeit bei der Bekämpfung der Kriminalität
+Abkommen <br>zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die polizeiliche Zusammenarbeit bei der Bekämpfung der Kriminalität
 
 Abgeschlossen am 26. Januar 2018
 
@@ -23,9 +23,9 @@ Von der Bundesversammlung genehmigt am 21. Juni 2019[^1]
 
 In Kraft getreten durch Notenaustausch am 8. November 2019
 
-(Stand am 8. November 2019)
+(Stand am 1. Januar 2022)
 
-Der Schweizerische Bundesrat<br>und<br>die Regierung der Republik Bulgarien,
+Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik Bulgarien,
 
 nachfolgend die «Vertragsparteien» genannt,
 
@@ -61,7 +61,7 @@ Die Umsetzung dieses Abkommens nach innerstaatlichem Recht liegt jeweils in der 
   für den Schweizerischen Bundesrat:
   - – das Bundesamt für Polizei,
   - – die kantonalen Polizeikorps,
-  - – die Eidgenössische Zollverwaltung, vertreten durch
+  - – die Eidgenössische Zollverwaltung[^2], vertreten durch
   - – das Grenzwachtkorps und die Zollfahndung;
 - –
   für die Regierung der Republik Bulgarien:
@@ -202,7 +202,7 @@ Die zuständigen Behörden können bei Bedarf gemischte Kontroll-, Observations-
 
 ###### Art. 15 Verbindungsbeamtinnen und -beamte
 
-<sup>1.</sup> Die zuständigen Behörden der Vertragsparteien können Vereinbarungen über die befristete oder unbefristete Entsendung von Verbindungsbeamtinnen und -beamten zur anderen Vertragspartei treffen. Die Verbindungsbeamtinnen und -beamten haben den Status diplomatischer Vertreterinnen und Vertreter gemäss dem Wiener Übereinkommen vom 18. April 1961[^2] über diplomatische Beziehungen.
+<sup>1.</sup> Die zuständigen Behörden der Vertragsparteien können Vereinbarungen über die befristete oder unbefristete Entsendung von Verbindungsbeamtinnen und -beamten zur anderen Vertragspartei treffen. Die Verbindungsbeamtinnen und -beamten haben den Status diplomatischer Vertreterinnen und Vertreter gemäss dem Wiener Übereinkommen vom 18. April 1961[^3] über diplomatische Beziehungen.
 
 <sup>2.</sup> Die Entsendung von Verbindungsbeamtinnen und -beamten hat zum Ziel, die Zusammenarbeit zwischen den Vertragsparteien zu verbessern und zu beschleunigen, insbesondere durch die Unterstützung bei der Ausführung polizeilicher und justizieller Rechtshilfe in Strafsachen.
 
@@ -254,7 +254,7 @@ Bei Einsätzen werden die Beamtinnen und Beamten beider Vertragsparteien in Bezu
 
 Der Schutz der im Rahmen dieses Abkommens zwischen den Vertragsparteien übermittelten personenbezogenen Daten richtet sich unter Beachtung der für die Vertragsparteien jeweils geltenden innerstaatlichen Rechtsvorschriften und unter Berücksichtigung ihrer internationalen Verpflichtungen nach den folgenden Bestimmungen:
 
-- a. Sensitive Daten über Einzelpersonen und Persönlichkeitsprofile im Sinne von Artikel 6 des Europarats-Übereinkommens vom 28. Januar 1981[^3] zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten dürfen nur falls unbedingt erforderlich und in Verbindung mit weiteren polizeilichen Daten und nach Massgabe der in der innerstaatlichen Rechtsvorschriften der Vertragsparteien festgelegen Anforderungen übermittelt werden.
+- a. Sensitive Daten über Einzelpersonen und Persönlichkeitsprofile im Sinne von Artikel 6 des Europarats-Übereinkommens vom 28. Januar 1981[^4] zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten dürfen nur falls unbedingt erforderlich und in Verbindung mit weiteren polizeilichen Daten und nach Massgabe der in der innerstaatlichen Rechtsvorschriften der Vertragsparteien festgelegen Anforderungen übermittelt werden.
 - b. Die Verwendung der Daten durch die empfangende Vertragspartei ist nur zu den in diesem Abkommen aufgeführten Zwecken und unter den durch die übermittelnde Vertragspartei vorgegebenen Bedingungen zulässig. Die Daten dürfen nur mit vorgängiger schriftlicher Zustimmung der übermittelnden Vertragspartei und unter Beachtung der innerstaatlichen Rechtsvorschriften der empfangenden Vertragspartei für andere Zwecke verwendet werden.
 - c. Die empfangende Vertragspartei unterrichtet die übermittelnde Vertragspartei auf Ersuchen über die Verwendung der übermittelten Daten und über die dadurch erzielten Ergebnisse.
 - d. Daten dürfen von Justiz- oder Polizeibehörden oder einer anderen durch die Vertragsparteien bezeichneten Behörde zur Bekämpfung und Verhinderung der Kriminalität verwendet werden. Die Vertragsparteien übermitteln einander eine Liste mit den zuständigen Behörden. Die Weitergabe an andere Behörden oder an Dritte ist nur mit vorgängiger schriftlicher Zustimmung der übermittelnden Vertragspartei erlaubt.
@@ -301,9 +301,10 @@ Durch dieses Abkommen werden die Verpflichtungen der Vertragsparteien aus andere
 
 Geschehen zu Sofia am 26. Januar 2018, in zwei Urschriften in deutscher, bulgarischer und englischer Sprache, wobei alle Texte gleichermassen authentisch sind. Bei Unklarheiten hinsichtlich der Auslegung von Bestimmungen dieses Abkommens ist der englische Wortlaut massgebend.
 
-| Für den<br>Schweizerischen Bundesrat: Simonetta Sommaruga | Für die <br>Regierung der Republik Bulgarien: Valentin Radev |
+| Für den <br>Schweizerischen Bundesrat: Simonetta Sommaruga | Für die <br>Regierung der Republik Bulgarien: Valentin Radev |
 |---|---|
 
 [^1]: AS 2019 3921
-[^2]: SR 0.191.01
-[^3]: SR 0.235.1
+[^2]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^3]: SR 0.191.01
+[^4]: SR 0.235.1
