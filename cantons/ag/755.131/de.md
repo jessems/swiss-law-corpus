@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "755.131"
 title: "Verordnung über die zur Benutzung des Kantonsstrassenareals zu erhebenden Gebühren"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.131/versions/1370/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/755.131/versions/3130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/827"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die zur Benutzung des Kantonsstrassenareals zu erhebenden Gebühren \*
 
-Vom 18.11.1998 (Stand 01.01.2008)
+Vom 18.11.1998 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Für die bewilligungspflichtige Benutzung der Kantonsstrassen sind Gebühren zu entrichten. \*
 
-<sup>2</sup> Bei Gemeinden, Gemeindeverbänden, staatlichen Anstalten und anderen öffentlich-rechtlichen Trägern kann, sofern sie Gegenrecht halten, die Gebühr reduziert werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Bei ausserordentlichen Verhältnissen ist unter Berücksichtigung der tatsächlichen Inanspruchnahme des Strassenareals die Gebühr angemessen zu reduzieren oder zu erhöhen; auf die Erhebung kann auch ganz verzichtet werden.
 
@@ -125,6 +125,7 @@ Pfirter
 | 07.11.2007 | 01.01.2008 | Erlasstitel | geändert | 2007 S. 480 |
 | 07.11.2007 | 01.01.2008 | § 1 Abs. 1 | geändert | 2007 S. 480 |
 | 07.11.2007 | 01.01.2008 | § 5 Abs. 1 | geändert | 2007 S. 480 |
+| 10.11.2021 | 01.01.2022 | § 1 Abs. 2 | aufgehoben | 2021/18-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -133,6 +134,7 @@ Pfirter
 | Erlass | 18.11.1998 | 01.01.1999 | Erstfassung | 1998 S 323 |
 | Erlasstitel | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 480 |
 | § 1 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 480 |
+| § 1 Abs. 2 | 10.11.2021 | 01.01.2022 | aufgehoben | 2021/18-21 |
 | § 5 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 480 |
 | § 5 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
 
