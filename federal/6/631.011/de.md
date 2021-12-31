@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2007-251-20200701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-251-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zollverordnung des EFD
 
 (ZV-EFD)
 
-vom 4. April 2007 (Stand am 1. Juli 2020)
+vom 4. April 2007 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -43,7 +43,7 @@ Von der Wertfreigrenze nach Absatz 1 ausgenommen sind:
 
 ###### Art. 2[^4]
 
-###### Art. 3 ...[^5] (Art. 16 ZG; Art. 68 Abs. 3 ZV)
+###### Art. 3 …[^5] (Art. 16 ZG; Art. 68 Abs. 3 ZV)
 
 <sup>1</sup> Für zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach Anhang 1.
 
@@ -127,25 +127,25 @@ Das Tierverzeichnis muss folgende Angaben enthalten:
 
 ###### Art. 14[^6] Kontrollen (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-Die Eidgenössische Zollverwaltung (EZV) ist berechtigt, während der Dauer des Grenzweideganges das Viehregister zu überprüfen.
+Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^7] ist berechtigt, während der Dauer des Grenzweideganges das Viehregister zu überprüfen.
 
 # 4. Abschnitt: Zollschuld
 
-###### Art. 15[^7] Zahlungsweise (Art. 73 Abs. 2 ZG)
+###### Art. 15[^8] Zahlungsweise (Art. 73 Abs. 2 ZG)
 
 Die Zollschuld kann wie folgt bezahlt werden:
 
-- a. im Rahmen des zentralisierten Abrechnungsverfahrens der EZV (ZAZ): bargeldlos gegen Rechnung;
+- a. im Rahmen des zentralisierten Abrechnungsverfahrens des BAZG (ZAZ): bargeldlos gegen Rechnung;
 - b. bar in Schweizerfranken;
-- c. bar in von der EZV anerkannten ausländischen Währungen zu von dieser festgelegten Wechselkursen;
-- d. mittels von der EZV anerkannter Kredit- oder Debitkarten;
-- e. mittels von der EZV anerkannter Schecks.
+- c. bar in vom BAZG anerkannten ausländischen Währungen zu von dieser festgelegten Wechselkursen;
+- d. mittels vom BAZG anerkannter Kredit- oder Debitkarten;
+- e. mittels vom BAZG anerkannter Schecks.
 
 ###### Art. 16 Zahlungserleichterungen (Art. 73 Abs. 2 ZG)
 
 <sup>1</sup> Im Rahmen des ZAZ beträgt die Zahlungsfrist höchstens 60 Tage, sofern eine entsprechende Barhinterlage geleistet wird.
 
-<sup>2</sup> Die EZV[^8] kann auf Gesuch hin Ratenzahlungen bewilligen, wenn die Zahlung der gesamten Zollschuld aufgrund der Verhältnisse der Zollschuldnerin oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen würde.
+<sup>2</sup> Das BAZG kann auf Gesuch hin Ratenzahlungen bewilligen, wenn die Zahlung der gesamten Zollschuld aufgrund der Verhältnisse der Zollschuldnerin oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen würde.
 
 ###### Art. 17[^9] Verzugs- und Vergütungszins (Art. 74 Abs. 2 und 4 ZG; Art. 187 Abs. 1 und 188 Abs. 2 ZV)
 
@@ -157,11 +157,11 @@ Für die Höhe des Verzugs- und des Vergütungszinses sowie für die Ausnahme vo
 
 ###### Art. 19 Bekanntmachung der Versteigerung (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^12]
 
-<sup>1</sup> Die EZV macht die Versteigerung eines Zollpfands öffentlich bekannt.
+<sup>1</sup> Das BAZG macht die Versteigerung eines Zollpfands öffentlich bekannt.
 
 <sup>2</sup>
 
-Sie informiert mit eingeschriebenem Brief folgende Personen über die Verwertung, sofern diese der EZV bekannt sind und Wohnsitz oder ein Zustelldomizil in der Schweiz haben:[^13]
+Sie informiert mit eingeschriebenem Brief folgende Personen über die Verwertung, sofern diese dem BAZG bekannt sind und Wohnsitz oder ein Zustelldomizil in der Schweiz haben:[^13]
 
 - a. die Zollschuldnerin oder den Zollschuldner bzw. die Bürgin oder den Bürgen;
 - b. die Eigentümerin oder den Eigentümer des Zollpfands;
@@ -171,14 +171,14 @@ Sie informiert mit eingeschriebenem Brief folgende Personen über die Verwertung
 
 <sup>1</sup>
 
-Die EZV stellt vor der Versteigerung die Steigerungsbedingungen auf. Diese enthalten:
+Das BAZG stellt vor der Versteigerung die Steigerungsbedingungen auf. Diese enthalten:
 
 - a. die Art des Ausrufs der zu versteigernden Waren (einzeln oder partienweise);
 - b. den Mindestzuschlagspreis;
 - c. die Zahlungsweise; und
 - d. den Hinweis, dass keine Gewährleistung für die versteigerten Waren erfolgt (Art. 234 Abs. 3 des Obligationenrechts, OR[^15]).
 
-<sup>2</sup> Die EZV legt den Mindestzuschlagspreis so fest, dass er dem Betrag der Forderung entspricht, für die das Zollpfand haftet.
+<sup>2</sup> Das BAZG legt den Mindestzuschlagspreis so fest, dass er dem Betrag der Forderung entspricht, für die das Zollpfand haftet.
 
 ###### Art. 21 Verfahren (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^16]
 
@@ -186,9 +186,9 @@ Die EZV stellt vor der Versteigerung die Steigerungsbedingungen auf. Diese entha
 
 <sup>2</sup> Die Versteigerung darf frühestens zehn Tage nach der Bekanntmachung erfolgen.
 
-<sup>3</sup> Die für die Versteigerung zuständige Stelle erteilt den Zuschlag an die meistbietende Person, sofern deren Angebot den Mindestzuschlagspreis erreicht. Sie kann nach Rücksprache mit der EZV den Zuschlag auch zu einem niedrigeren Preis gestatten, sofern nach den Umständen in einer zweiten Versteigerung kein höheres Angebot zu erwarten ist.
+<sup>3</sup> Die für die Versteigerung zuständige Stelle erteilt den Zuschlag an die meistbietende Person, sofern deren Angebot den Mindestzuschlagspreis erreicht. Sie kann nach Rücksprache mit dem BAZG den Zuschlag auch zu einem niedrigeren Preis gestatten, sofern nach den Umständen in einer zweiten Versteigerung kein höheres Angebot zu erwarten ist.
 
-<sup>4</sup> Sie muss über die Versteigerung ein Protokoll führen und eine Kopie davon der EZV zustellen.
+<sup>4</sup> Sie muss über die Versteigerung ein Protokoll führen und eine Kopie davon dem BAZG zustellen.
 
 <sup>5</sup> Eine Anfechtung der Versteigerung nach Artikel 230 OR[^17] ist zulässig.
 
@@ -198,7 +198,7 @@ Die EZV stellt vor der Versteigerung die Steigerungsbedingungen auf. Diese entha
 
 <sup>2</sup> Die versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter Sicherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der Steigerin oder des Steigerers.
 
-<sup>3</sup> Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann die EZV entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit einleiten.
+<sup>3</sup> Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann das BAZG entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit einleiten.
 
 ###### Art. 23 Zweite Versteigerung (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^20]
 
@@ -214,22 +214,22 @@ Die EZV stellt vor der Versteigerung die Steigerungsbedingungen auf. Diese entha
 
 ###### Art. 26 Verkauf von Wertpapieren (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^22]
 
-<sup>1</sup> Die EZV setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur Bezahlung der Zollschuld.
+<sup>1</sup> Das BAZG setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur Bezahlung der Zollschuld.
 
 <sup>2</sup>
 
 Der Verkauf von Wertpapieren ist nur zulässig, wenn:
 
-- a. ein rechtskräftiger Entscheid der EZV vorliegt; und
+- a. ein rechtskräftiger Entscheid des BAZG vorliegt; und
 - b. die gesetzte Frist zur Bezahlung der Zollschuld nach Artikel 196 ZV unbenützt verstrichen ist.
 
-<sup>3</sup> Der Verkauf der Wertpapiere erfolgt auf Anordnung der EZV durch die Schweizerische Nationalbank.
+<sup>3</sup> Der Verkauf der Wertpapiere erfolgt auf Anordnung des BAZG durch die Schweizerische Nationalbank.
 
 <sup>4</sup> Im Übrigen gilt Artikel 25 sinngemäss.
 
-# 6. Abschnitt: Eidgenössische Zollverwaltung[^23]
+# 6. Abschnitt: BAZG[^23]
 
-###### Art. 27 Funktionen und Grade im Grenzwachtkorps (Art. 91 Abs. 1 ZG; Art. 221e Abs. 2 ZV)[^24]
+###### Art. 27 Funktionen und Grade im Grenzwachtkorps (Art. 91 Abs. 2 ZG; Art. 221e Abs. 3 ZV)[^24]
 
 <sup>1</sup> Die Funktionen der Angehörigen des Grenzwachtkorps und die den Funktionen zugeordneten Grade sind im Anhang 2 festgelegt.
 
@@ -298,19 +298,17 @@ Anhang 2
 
 | Funktionen | Grade |
 |---|---|
-| Chef/in Grenzwachtkorps<br>(Hauptabteilungschef/in bzw. Vizedirektor/in) | Brigadier im GWK |
-| Stv Chef/in Grenzwachtkorps | Oberst im GWK |
-| Grenzwachtkommandant/in | Oberst oder Oberstleutnant im GWK |
-| Chef/in Kommandobereich | Oberstleutnant oder Major im GWK |
-| Stv Grenzwachtkommandant/in <br>Stv Chef/in Kommandobereich | Major oder Hauptmann im GWK |
-| Chef/in Fachbereich<br>Einsatzoffizier/in<br>Chef/in Dienstbereich<br>Verbindungsoffizier/in<br>Offizier/in | Hauptmann im GWK |
-| Fachspezialist/in | Oberleutnant, Leutnant, Stabsadjutant, Adjutant oder Feldweibel im GWK |
-| Dienstchef/in | Adjutant im GWK |
-| Postenchef/in | Oberleutnant, Leutnant oder Adjutant im GWK |
-| Teamchef/in Sonderformation (SOFO) | Adjutant im GWK |
-| Stv Postenchef/in <br>Teamchef/in | Feldweibel im GWK |
-| Stv Teamchef/in <br>Chef/in Reiseverkehr | Feldweibel oder Wachtmeister im GWK |
-| Einsatzleiter/in <br>Operator/in <br>Sachbearbeiter/in | Wachtmeister im GWK |
+| Chef/in Grenzwachtkorps | Brigadier im GWK |
+| Chef/in Grenzwachtregion | Oberst im GWK |
+| Chef/in Stab Grenzwachtkorps | Oberstleutnant im GWK |
+| Chef/in Stab Grenzwachtregion<br>Chef/in Posten | Major im GWK |
+| Einsatzoffizier/in<br>Verbindungsleute | Hauptmann im GWK |
+| Fachspezialist/in | Oberleutnant, Leutnant, Stabsadjutant, Adjutant, Feldweibel oder Wachtmeister im GWK |
+| Chef/in Fachbereich<br>Chef/in Dienstbereich | Major, Hauptmann, Oberleutnant, Leutnant, Stabsadjutant, Adjutant, Feldweibel im GWK |
+| Chef/in Einheit | Oberleutnant im GWK |
+| Chef/in Gruppe | Feldweibel im GWK |
+| Technischer Leiter / technische Leiterin | Adjutant, Feldweibel oder Wachtmeister im GWK |
+| Equipenchef/in <br>Sachbearbeiter/in | Wachtmeister im GWK |
 | Grenzwächter/in <br>Sachbearbeiter/in | Korporal oder Gefreiter im GWK oder Grenzwächter |
 
 Anhang 3
@@ -332,12 +330,12 @@ Folgende Erlasse werden aufgehoben:
 
 [^1]: SR 631.0
 [^2]: SR 631.01
-[^3]: [AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181 Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute: die Organisationsverordnung für das eidgenössische Finanzdepartement vom 17. Febr. 2010 (SR 172.215.1).
+[^3]: [AS 2001 267; 2003 1801 Art. 19, 2122, 3687 Anhang Ziff. II 1; 2007 1409; 2008 2181 Ziff. II 1, 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute: die Organisationsverordnung für das eidgenössische Finanzdepartement vom 17. Febr. 2010 (SR 172.215.1).
 [^4]: Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit 1. Juli 2014 (AS 2014 983).
 [^5]: Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit 1. Juli 2014 (AS 2014 983).
 [^6]: Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681).
-[^7]: Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681).
-[^8]: Ausdruck gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681). Die Anpassung wurde im ganzen Text vorgenommen.
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^8]: Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681).
 [^9]: Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011 (AS 2011 1073).
 [^10]: SR 641.207.1
 [^11]: Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3845).
@@ -353,7 +351,7 @@ Folgende Erlasse werden aufgehoben:
 [^21]: Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3845).
 [^22]: Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3845).
 [^23]: Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681).
-[^24]: Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4329).
+[^24]: Fassung gemäss Ziff. I der V des EFD vom 8. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 858).
 [^25]: Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011 (AS 2011 1073).
 [^26]: Aufgehoben durch Ziff. I der V des EFD vom 19. Okt. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3681).
 [^27]: Fassung gemäss Ziff. I der V des EFD vom 25. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2135).
@@ -361,8 +359,8 @@ Folgende Erlasse werden aufgehoben:
 [^29]: [AS 1959 877]
 [^30]: [AS 1973 1389]
 [^31]: [AS 1968 355]
-[^32]: [AS 1965 37, 1987 2591]
+[^32]: [AS 1965 37; 1987 2591]
 [^33]: [AS 1972 729]
-[^34]: [AS 2002 335, 2007 35 37]
+[^34]: [AS 2002 335; 2007 35, 37]
 [^35]: [AS 2002 4206]
 [^36]: Sammelband des Militäramtsblatts (SMA) 88 970

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-251-20200701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-251-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les douanes
 
 (OD-DFF)
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> juillet 2020)
+du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral des finances (DFF),
 
@@ -127,25 +127,25 @@ La liste des animaux doit contenir les indications suivantes:
 
 ###### Art. 14[^7] Contrôles (art. 43, al. 1, let. a, LD; art. 119, al. 2, OD)
 
-L’Administration fédérale des douanes (AFD) est habilitée à contrôler le registre du bétail pendant la durée du pacage frontalier.
+L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^8] est habilité à contrôler le registre du bétail pendant la durée du pacage frontalier.
 
 # Section 4 Dette douanière
 
-###### Art. 15[^8] Modalités de paiement (art. 73, al. 2, LD)
+###### Art. 15[^9] Modalités de paiement (art. 73, al. 2, LD)
 
 La dette douanière peut être payée comme suit:
 
-- a. dans le cadre de la procédure centralisée de décompte de l’AFD (PCD): sans numéraire, contre facture;
+- a. dans le cadre de la procédure centralisée de décompte de l’OFDF (PCD): sans numéraire, contre facture;
 - b. en espèces, en francs suisses;
-- c. en espèces, en monnaies étrangères reconnues par l’AFD, aux taux de change fixés par celle-ci;
-- d. au moyen de cartes de crédit ou de débit reconnues par l’AFD;
-- e. au moyen de chèques reconnus par l’AFD.
+- c. en espèces, en monnaies étrangères reconnues par l’OFDF, aux taux de change fixés par celui-ci;
+- d. au moyen de cartes de crédit ou de débit reconnues par l’OFDF;
+- e. au moyen de chèques reconnus par l’OFDF.
 
 ###### Art. 16 Facilités de paiement (art. 73, al. 2, LD)
 
 <sup>1</sup> Dans le cadre de la PCD, le délai de paiement est de 60 jours au maximum pour autant qu’un dépôt d’espèces adéquat ait été effectué.
 
-<sup>2</sup> Sur demande, l’AFD[^9] peut autoriser le paiement par acomptes lorsque le paiement de la totalité de la dette douanière conduirait, compte tenu de la situation du débiteur, à des difficultés économiques ou sociales notables.
+<sup>2</sup> Sur demande, l’OFDF peut autoriser le paiement par acomptes lorsque le paiement de la totalité de la dette douanière conduirait, compte tenu de la situation du débiteur, à des difficultés économiques ou sociales notables.
 
 ###### Art. 17[^10] Intérêt moratoire et intérêt rémunératoire (art. 74, al. 2 et 4, LD; art. 187, al. 1, et 188, al. 2, OD)
 
@@ -157,11 +157,11 @@ Le taux de l’intérêt moratoire et de l’intérêt rémunératoire et les ex
 
 ###### Art. 19 Annonce de la vente aux enchères (art. 87, al. 3, LD; art. 221d OD)[^13]
 
-<sup>1</sup> L’AFD annonce publiquement la vente aux enchères d’un gage douanier.
+<sup>1</sup> L’OFDF annonce publiquement la vente aux enchères d’un gage douanier.
 
 <sup>2</sup>
 
-Elle communique cette information par lettre recommandée, s’ils sont connus de l’administration des douanes et s’ils sont domiciliés en Suisse ou y ont un domicile de notification:[^14]
+Il communique cette information par lettre recommandée, s’ils sont connus de l’OFDF et s’ils sont domiciliés en Suisse ou y ont un domicile de notification:[^14]
 
 - a. au débiteur de la dette douanière ou à la caution;
 - b. au propriétaire du gage douanier;
@@ -171,14 +171,14 @@ Elle communique cette information par lettre recommandée, s’ils sont connus d
 
 <sup>1</sup>
 
-L’AFD établit les conditions de la vente aux enchères avant le début de la vente. Ces conditions contiennent:
+L’OFDF établit les conditions de la vente aux enchères avant le début de la vente. Ces conditions contiennent:
 
 - a. le mode d’enchères des marchandises à vendre aux enchères (isolément ou par lots);
 - b. le prix minimal d’adjudication;
-- c. le mode de paiement; et
+- c. le mode de paiement, et
 - d. l’indication selon laquelle aucune garantie n’est donnée pour les marchandises misées (art. 234, al. 3, du code des obligations, CO[^16]).
 
-<sup>2</sup> L’AFD fixe le prix minimal d’adjudication de manière qu’il atteigne le montant de la créance garantie par le gage douanier.
+<sup>2</sup> L’OFDF fixe le prix minimal d’adjudication de manière qu’il atteigne le montant de la créance garantie par le gage douanier.
 
 ###### Art. 21 Procédure (art. 87, al. 3, LD; art. 221d OD)[^17]
 
@@ -186,9 +186,9 @@ L’AFD établit les conditions de la vente aux enchères avant le début de la 
 
 <sup>2</sup> La vente aux enchères peut se dérouler au plus tôt dix jours après la date de l’annonce.
 
-<sup>3</sup> Le service compétent pour organiser la vente aux enchères adjuge les marchandises au plus offrant si son offre atteint le prix minimal d’adjudication. Après concertation avec l’AFD, il peut autoriser l’enchère à un prix inférieur si, compte tenu des circonstances, il ne faut pas s’attendre à une offre plus élevée dans une seconde vente aux enchères.
+<sup>3</sup> Le service compétent pour organiser la vente aux enchères adjuge les marchandises au plus offrant si son offre atteint le prix minimal d’adjudication. Après concertation avec l’OFDF, il peut autoriser l’enchère à un prix inférieur si, compte tenu des circonstances, il ne faut pas s’attendre à une offre plus élevée dans une seconde vente aux enchères.
 
-<sup>4</sup> Le service compétent dresse un procès-verbal de la vente aux enchères et en remet une copie à l’AFD.
+<sup>4</sup> Le service compétent dresse un procès-verbal de la vente aux enchères et en remet une copie à l’OFDF.
 
 <sup>5</sup> La vente aux enchères peut faire l’objet d’une action en nullité au sens de l’art. 230 CO[^18].
 
@@ -198,7 +198,7 @@ L’AFD établit les conditions de la vente aux enchères avant le début de la 
 
 <sup>2</sup> La marchandise ou la chose vendue aux enchères n’est délivrée qu’après paiement ou fourniture de sûretés. La conservation a lieu aux frais et aux risques de l’enchérisseur.
 
-<sup>3</sup> Si l’enchérisseur ne tient pas ses engagements, l’AFD peut résilier le contrat de vente ou recouvrer le montant dû en mettant à contribution les sûretés.
+<sup>3</sup> Si l’enchérisseur ne tient pas ses engagements, l’OFDF peut résilier le contrat de vente ou recouvrer le montant dû en mettant à contribution les sûretés.
 
 ###### Art. 23 Seconde vente aux enchères (art. 87, al. 3, LD; art. 221d OD)[^21]
 
@@ -214,22 +214,22 @@ L’AFD établit les conditions de la vente aux enchères avant le début de la 
 
 ###### Art. 26 Vente de titres (art. 87, al. 3, LD; art. 221d OD)[^23]
 
-<sup>1</sup> Avant de procéder à la vente de titres déposés, l’AFD fixe un délai pour le paiement de la dette douanière.
+<sup>1</sup> Avant de procéder à la vente de titres déposés, l’OFDF fixe un délai pour le paiement de la dette douanière.
 
 <sup>2</sup>
 
 Le vente de titres n’est admissible que:
 
-- a. s’il existe une décision entrée en force de l’AFD, et
+- a. s’il existe une décision entrée en force de l’OFDF, et
 - b. si le délai imparti pour le paiement de la dette douanière conformément à l’art. 196 OD a expiré sans avoir été mis à profit.
 
-<sup>3</sup> La vente de titres est effectuée par la Banque nationale suisse sur ordre de l’AFD.
+<sup>3</sup> La vente de titres est effectuée par la Banque nationale suisse sur ordre de l’OFDF.
 
 <sup>4</sup> Au surplus, l’art. 25 est applicable par analogie.
 
-# Section 6 Administration fédérale des douanes[^24]
+# Section 6 Office fédéral de la douane et de la sécurité des frontières
 
-###### Art. 27 Fonctions et grades du Corps des gardes-frontière (art. 91, al. 1, LD; art. 221e, al. 3, OD)[^25]
+###### Art. 27 Fonctions et grades du Corps des gardes-frontière (art. 91, al. 2, LD; art. 221e, al. 3, OD)[^24]
 
 <sup>1</sup> Les fonctions des membres du Corps des gardes-frontière et les grades attribués aux fonctions sont fixés dans l’annexe 2.
 
@@ -237,11 +237,11 @@ Le vente de titres n’est admissible que:
 
 <sup>3</sup> En cas de transfert dans une fonction à laquelle un grade inférieur est attribué, le chef du Corps des gardes-frontière décide du maintien éventuel de l’ancien grade.
 
-<sup>4</sup> Le chef du Corps des gardes-frontière peut conférer temporairement un grade plus élevé aux membres du Corps des gardes-frontière qui remplissent une tâche particulièrement exigeante dans l’exercice de leur fonction.[^26]
+<sup>4</sup> Le chef du Corps des gardes-frontière peut conférer temporairement un grade plus élevé aux membres du Corps des gardes-frontière qui remplissent une tâche particulièrement exigeante dans l’exercice de leur fonction.[^25]
 
-###### Art. 28[^27]
+###### Art. 28[^26]
 
-###### Art. 29[^28] Arrondissements de douane et régions gardes-frontière (art. 91, al. 1 et 2, LD; art. 221e, al. 2, OD)
+###### Art. 29[^27] Arrondissements de douane et régions gardes-frontière (art. 91, al. 1 et 2, LD; art. 221e, al. 2, OD)
 
 <sup>1</sup>
 
@@ -256,7 +256,7 @@ Le territoire suisse est divisé en six arrondissements de douane, soit:
 
 <sup>2</sup> Le territoire suisse est divisé en six régions gardes-frontière. Elles correspondent aux arrondissements de douane visés à l’al. 1.
 
-###### Art. 29a[^29]
+###### Art. 29a[^28]
 
 # Section 7 Dispositions finales
 
@@ -298,20 +298,18 @@ Annexe 2
 
 | Fonctions | Grades |
 |---|---|
-| Chef du Corps des gardes-frontière (chef de division principale et vice-directeur) | Brigadier du Cgfr |
-| Suppléant du chef du Corps des gardes-frontière | Colonel du Cgfr |
-| Commandant du Corps des gardes-frontière | Colonel du Cgfr ou lieutenant-colonel du Cgfr |
-| Chef d’un domaine de commandement | Lieutenant-colonel du Cgfr ou major du Cgfr |
-| Suppléant du commandant du Corps des gardes-frontière Suppléant du chef d’un domaine de commandement | Major du Cgfr ou capitaine du Cgfr |
-| Chef d’un domaine spécialisé Officier d’engagement Chef d’un domaine de service Officier de liaison Officier | Capitaine du Cgfr |
-| Spécialiste | Premier-lieutenant du Cgfr, lieutenant du Cgfr, adjudant d’état-major du Cgfr, adjudant du Cgfr ou sergent-major du Cgfr |
-| Chef de service | Adjudant du Cgfr |
-| Chef de poste | Premier-lieutenant du Cgfr, lieutenant du Cgfr ou adjudant du Cgfr |
-| Chef d’équipe de la Formation spéciale (SOFO) | Adjudant du Cgfr |
-| Suppléant du chef de poste Chef d’équipe | Sergent-major du Cgfr |
-| Suppléant du chef d’équipe Chef du trafic touristique | Sergent-major du Cgfr ou sergent du Cgfr |
-| Chef d’engagement Opérateur Collaborateur spécialisé | Sergent du Cgfr |
-| Garde-frontière Collaborateur spécialisé | Caporal du Cgfr, appointé du Cgfr ou garde-frontière |
+| Chef du Corps des gardes-frontière | Brigadier du Cgfr |
+| Chef d’une région gardes-frontière | Colonel du Cgfr |
+| Chef d’état-major du Corps des gardes-frontière | Lieutenant-colonel du Cgfr |
+| Chef d’état-major d’une région gardes-frontière<br>Chef de poste | Major du Cgfr |
+| Officier d’engagement<br>Agents de liaison | Capitaine du Cgfr |
+| Spécialiste | Premier-lieutenant du Cgfr, lieutenant du Cgfr, adjudant d’état-major du Cgfr, adjudant du Cgfr, sergent-major du Cgfr ou sergent du Cgfr |
+| Chef d’un domaine spécialisé<br>Chef d’un domaine de service | Major du Cgfr, capitaine du Cgfr, premier-lieutenant du Cgfr, lieutenant du Cgfr, adjudant d’état-major du Cgfr, adjudant du Cgfr ou sergent-major du Cgfr |
+| Chef d’unité | Premier-lieutenant du Cgfr |
+| Chef de groupe | Sergent-major du Cgfr |
+| Chef technique | Adjudant du Cgfr, sergent-major du Cgfr ou sergent du Cgfr |
+| Chef d’équipe<br>Collaborateur spécialisé | Sergent du Cgfr |
+| Garde-frontière<br>Collaborateur spécialisé | Caporal du Cgfr ou appointé du Cgfr ou garde-frontière |
 
 Annexe 3
 
@@ -321,14 +319,14 @@ Annexe 3
 
 Sont abrogés:
 
-- 1. l’ordonnance du DFF du 5 octobre 1959 concernant la région de Samnaun et de Sampuoir exclue du territoire douanier suisse[^30];
-- 2. l’ordonnance du 24 août 1973 réglant les réductions douanières sur les véhicules à moteur faisant partie d’effets de déménagement[^31];
-- 3. l’ordonnance du DFF du 1<sup>er</sup> mars 1968 concernant l’entreposage en transit dans les ports rhénans[^32];
-- 4. l’ordonnance du DFF du 31 décembre 1964 concernant l’entreposage en transit, dans les ports rhénans, de céréales et de marchandises similaires de grande consommation[^33];
-- 5. l’ordonnance du 4 avril 1972 concernant le traitement douanier du bétail d’estivage et d’hivernage[^34];
-- 6. l’ordonnance du DFF du 1<sup>er</sup> février 2002 sur le tarif pour le trafic des voyageurs[^35];
-- 7. l’ordonnance du DFF du 10 décembre 2002 réglant les compétences de l’administration des douanes en matière pénale[^36];
-- 8. le règlement du 2 décembre 1971 concernant l’importation en franchise de matériel de guerre destiné à la Confédération[^37].
+- 1. l’ordonnance du DFF du 5 octobre 1959 concernant la région de Samnaun et de Sampuoir exclue du territoire douanier suisse[^29];
+- 2. l’ordonnance du 24 août 1973 réglant les réductions douanières sur les véhicules à moteur faisant partie d’effets de déménagement[^30];
+- 3. l’ordonnance du DFF du 1<sup>er</sup> mars 1968 concernant l’entreposage en transit dans les ports rhénans[^31];
+- 4. l’ordonnance du DFF du 31 décembre 1964 concernant l’entreposage en transit, dans les ports rhénans, de céréales et de marchandises similaires de grande consommation[^32];
+- 5. l’ordonnance du 4 avril 1972 concernant le traitement douanier du bétail d’estivage et d’hivernage[^33];
+- 6. l’ordonnance du DFF du 1<sup>er</sup> février 2002 sur le tarif pour le trafic des voyageurs[^34];
+- 7. l’ordonnance du DFF du 10 décembre 2002 réglant les compétences de l’administration des douanes en matière pénale[^35];
+- 8. le règlement du 2 décembre 1971 concernant l’importation en franchise de matériel de guerre destiné à la Confédération[^36].
 
 [^1]: RS 631.0
 [^2]: RS 631.01
@@ -337,8 +335,8 @@ Sont abrogés:
 [^5]: Abrogé par le ch. I de l’O du DFF du 2 avr.2014, avec effet au 1er juil. 2014 (RO 2014 983).
 [^6]: Abrogé par le ch. I de l’O du DFF du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 983).
 [^7]: Nouvelle teneur selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3681).
-[^8]: Nouvelle teneur selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3681).
-[^9]: Nouvelle expression selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3681). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3681).
 [^10]: Nouvelle teneur selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1073).
 [^11]: RS 641.207.1
 [^12]: Abrogé par le ch. I de l’O du DFF du 27 juin 2012, avec effet au 1er août 2012 (RO 2012 3845).
@@ -353,17 +351,16 @@ Sont abrogés:
 [^21]: Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3845).
 [^22]: Abrogés par le ch. I de l’O du DFF du 27 juin 2012, avec effet au 1er août 2012 (RO 2012 3845).
 [^23]: Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3845).
-[^24]: Nouvelle teneur selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3681).
-[^25]: Nouvelle teneur selon le ch. I de l’O du DFF du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4329).
-[^26]: Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1073).
-[^27]: Abrogé par le ch. I de l’O du DFF du 19 oct. 2016, avec effet au 1er janv. 2017 (RO 2016 3681).
-[^28]: Nouvelle teneur selon le ch. I de l’O du DFF du 25 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2135).
-[^29]: Introduit par le ch. I de l’O du DFF du 25 fév. 2011 (RO 2011 1073). Abrogé par le ch. I de l’O du DFF du 25 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2135).
-[^30]: [RO 1959 908]
-[^31]: [RO 1973 1389, 1988 1774]
-[^32]: [RO 1968 379]
-[^33]: [RO 1965 39, 1987 2591]
-[^34]: [RO 1972 737]
-[^35]: [RO 2002 335, 2007 35 37]
-[^36]: [RO 2002 4206]
-[^37]: Recueil de la Feuille officielle militaire (RFM) 88 982
+[^24]: Nouvelle teneur selon le ch. I de l’O du DFF du 8 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 858).
+[^25]: Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1073).
+[^26]: Abrogé par le ch. I de l’O du DFF du 19 oct. 2016, avec effet au 1er janv. 2017 (RO 2016 3681).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DFF du 25 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2135).
+[^28]: Introduit par le ch. I de l’O du DFF du 25 fév. 2011 (RO 2011 1073). Abrogé par le ch. I de l’O du DFF du 25 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2135).
+[^29]: [RO 1959 908]
+[^30]: [RO 1973 1389, 1988 1774]
+[^31]: [RO 1968 379]
+[^32]: [RO 1965 39, 1987 2591]
+[^33]: [RO 1972 737]
+[^34]: [RO 2002 335, 2007 35 37]
+[^35]: [RO 2002 4206]
+[^36]: Recueil de la Feuille officielle militaire (RFM) 88 982
