@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Loi fédérale du 11 décembre 2009 sur l'encouragement de la culture (Loi sur l'encouragement de la culture, LEC)"
 short: "LEC"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2011-854-20210201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-854-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’encouragement de la culture[^1]*
 
 (Loi sur l’encouragement de la culture, LEC)
 
-du 11 décembre 2009 (Etat le 1<sup>er</sup> février 2021)
+du 11 décembre 2009 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -225,11 +225,11 @@ Le Département fédéral de l’intérieur et le Département fédéral des aff
 
 ###### Art. 25 Aides financières et autres formes de soutien
 
-<sup>1</sup> Dans le cadre des crédits alloués, les aides financières sont versées sous la forme de contributions à fonds perdu, de garanties de déficit, de bonifications d’intérêts, de cautionnements, de prestations en nature ou de prêts remboursables sous condition.
+<sup>1</sup> Dans le cadre des crédits alloués, les aides financières sont versées sous la forme de contributions à fonds perdu, de garanties de déficit, de bonifications d’intérêts, de prestations en nature ou de prêts remboursables sous condition.[^27]
 
 <sup>2</sup> Un soutien peut aussi être accordé sous la forme de conseils, de recommandations, de patronages ou d’autres prestations non monétaires.
 
-<sup>3</sup> Les aides financières peuvent aussi être accordées en vertu d’un contrat de prestations conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions[^27].
+<sup>3</sup> Les aides financières peuvent aussi être accordées en vertu d’un contrat de prestations conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions[^28].
 
 ###### Art. 26 Dispositions procédurales
 
@@ -249,13 +249,13 @@ Le Département fédéral de l’intérieur et le Département fédéral des aff
 
 L’Assemblée fédérale approuve les plafonds de dépenses et les crédits d’engagement suivants:
 
-- a.[^28] le plafond de dépenses pour les mesures visées aux art. 9*a*, 10, 12 à 15, 16, al. 1 et 2, let. a, 17 et 18, d’une part, et aux art. 11, 16, al. 2, let. b, et 19 à 21, d’autre part;
+- a.[^29] le plafond de dépenses pour les mesures visées aux art. 9*a*, 10, 12 à 15, 16, al. 1 et 2, let. a, 17 et 18, d’une part, et aux art. 11, 16, al. 2, let. b, et 19 à 21, d’autre part;
 - b. les plafonds de dépenses pour les domaines régis par des lois spéciales;
-- c. le crédit-cadre visé à l’art. 16*a* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^29] pour le domaine de la protection du paysage et de la conservation des monuments historiques.
+- c. le crédit d’engagement[^30] visé à l’art. 16*a* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^31] pour le domaine de la protection du paysage et de la conservation des monuments historiques.
 
 ###### Art. 28 Régimes d’encouragement
 
-<sup>1</sup> Le Département fédéral de l’intérieur édicte des régimes d’encouragement pour les domaines visés aux art. 9*a*, 10, 12 à 15, 16, al. 1 et 2, let. a, 17 et 18.[^30]
+<sup>1</sup> Le Département fédéral de l’intérieur édicte des régimes d’encouragement pour les domaines visés aux art. 9*a*, 10, 12 à 15, 16, al. 1 et 2, let. a, 17 et 18.[^32]
 
 <sup>2</sup> Les régimes d’encouragement définissent les objectifs, les instruments et les critères déterminants pour l’octroi d’un soutien.
 
@@ -327,7 +327,7 @@ Le conseil de fondation exerce les tâches suivantes:
 - h. il fixe les conditions d’emploi, sous réserve de l’approbation du Conseil fédéral;
 - i. il édicte le règlement d’organisation et l’ordonnance sur les subventions de la fondation.
 
-<sup>6</sup> L’art. 6*a* de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^31] s’applique par analogie aux honoraires et aux autres conditions contractuelles convenues avec les membres du conseil de fondation.
+<sup>6</sup> L’art. 6*a* de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^33] s’applique par analogie aux honoraires et aux autres conditions contractuelles convenues avec les membres du conseil de fondation.
 
 ###### Art. 35 Direction
 
@@ -349,7 +349,7 @@ Le directeur préside la direction. Ses tâches sont les suivantes:
 
 <sup>1</sup> L’organe de révision est nommé par le Conseil fédéral.
 
-<sup>2</sup> Les art. 727 à 731*a* du code des obligations[^32] s’appliquent par analogie à la mission, à la position, aux qualifications, à l’indépendance, à la durée du mandat et au système de rapports de l’organe de révision, sous réserve de l’al. 3.
+<sup>2</sup> Les art. 727 à 731*a* du code des obligations[^34] s’appliquent par analogie à la mission, à la position, aux qualifications, à l’indépendance, à la durée du mandat et au système de rapports de l’organe de révision, sous réserve de l’al. 3.
 
 <sup>3</sup> L’organe de révision présente au conseil de fondation et au Conseil fédéral un rapport sur le résultat de sa vérification.
 
@@ -375,7 +375,7 @@ Le directeur préside la direction. Ses tâches sont les suivantes:
 
 <sup>1</sup> Le personnel de la fondation et les membres de la direction sont engagés sur la base de contrats de droit privé.
 
-<sup>2</sup> Dans sa politique du personnel, la fondation tient compte des art. 4 et 5 LPers[^33].
+<sup>2</sup> Dans sa politique du personnel, la fondation tient compte des art. 4 et 5 LPers[^35].
 
 <sup>3</sup> L’art. 6*a* LPers s’applique par analogie au salaire et aux autres conditions contractuelles convenues avec le directeur et les autres membres de la direction.
 
@@ -453,9 +453,9 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2012[^34]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2012[^36]
 
-Art. 9: 1<sup>er</sup> janvier 2013[^35]
+Art. 9: 1<sup>er</sup> janvier 2013[^37]
 
 Annexe
 
@@ -467,19 +467,19 @@ I
 
 Sont abrogés:
 
-- 1. la loi fédérale du 19 décembre 2003 sur l’octroi d’aides financières à la fondation Bibliomedia[^36];
-- 2. la loi fédérale du 20 mars 2008 sur l’octroi d’aides financières au Musée suisse des transports[^37];
-- 3. la loi fédérale du 16 décembre 2005 sur l’octroi d’aides financières à l’association Memoriav[^38];
-- 4. l’arrêté fédéral du 22 décembre 1887 concernant l’avancement et l’encouragement des arts en Suisse[^39];
-- 5. l’arrêté fédéral du 18 décembre 1917 concernant le développement des arts appliqués (arts décoratifs et industriels)[^40];
-- 6. la loi fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia[^41].
-- 7. la loi fédérale du 7 octobre 1994 concernant la fondation «Assurer l’avenir des gens du voyage suisses»[^42].
+- 1. la loi fédérale du 19 décembre 2003 sur l’octroi d’aides financières à la fondation Bibliomedia[^38];
+- 2. la loi fédérale du 20 mars 2008 sur l’octroi d’aides financières au Musée suisse des transports[^39];
+- 3. la loi fédérale du 16 décembre 2005 sur l’octroi d’aides financières à l’association Memoriav[^40];
+- 4. l’arrêté fédéral du 22 décembre 1887 concernant l’avancement et l’encouragement des arts en Suisse[^41];
+- 5. l’arrêté fédéral du 18 décembre 1917 concernant le développement des arts appliqués (arts décoratifs et industriels)[^42];
+- 6. la loi fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia[^43].
+- 7. la loi fédérale du 7 octobre 1994 concernant la fondation «Assurer l’avenir des gens du voyage suisses»[^44].
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^43]
+…[^45]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -507,20 +507,22 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^24]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 49; FF 2020 3037).
 [^25]: Abrogé par le ch. I de la LF du 25 sept. 2020, avec effet au 1er fév. 2021 (RO 2021 49; FF 2020 3037).
 [^26]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5587; FF 2015 461).
-[^27]: RS 616.1
-[^28]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5587; FF 2015 461).
-[^29]: RS 451
-[^30]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5587; FF 2015 461).
-[^31]: RS 172.220.1
-[^32]: RS 220
+[^27]: Nouvelle teneur selon le ch. I 1 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^28]: RS 616.1
+[^29]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5587; FF 2015 461).
+[^30]: Nouvelle expression selon l’annexe ch. 2 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^31]: RS 451
+[^32]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5587; FF 2015 461).
 [^33]: RS 172.220.1
-[^34]: ACF du 20 déc. 2011
-[^35]: ACF du 7 nov. 2012 (RO 2012 6077).
-[^36]: [RO 2004 2077, 2008 319]
-[^37]: [RO 2008 3517]
-[^38]: [RO 2006 1255]
-[^39]: [RS 4 208]
-[^40]: [RS 4 221; RO 1991 857 app. ch. 6]
-[^41]: [RO 1966 689, 1981 821, 1993 879 annexe 3 ch. 10, 2006 2197 annexe ch. 42]
-[^42]: [RO 1996 3040]
-[^43]: Les mod. peuvent être consultées au RO 2011 6127.
+[^34]: RS 220
+[^35]: RS 172.220.1
+[^36]: ACF du 20 déc. 2011
+[^37]: ACF du 7 nov. 2012 (RO 2012 6077).
+[^38]: [RO 2004 2077, 2008 319]
+[^39]: [RO 2008 3517]
+[^40]: [RO 2006 1255]
+[^41]: [RS 4 208]
+[^42]: [RS 4 221; RO 1991 857 app. ch. 6]
+[^43]: [RO 1966 689, 1981 821, 1993 879 annexe 3 ch. 10, 2006 2197 annexe ch. 42]
+[^44]: [RO 1996 3040]
+[^45]: Les mod. peuvent être consultées au RO 2011 6127.
