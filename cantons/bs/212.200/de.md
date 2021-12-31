@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.200"
 title: "Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.200/versions/2494/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.200/versions/5425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3869"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen
 
 (Alimentenbevorschussungsverordnung, ABVV)
 
-Vom 25. November 2008 (Stand 1. Januar 2013)
+Vom 25. November 2008 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 47 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EGzZGB) vom 27. April 1911[^1] und in Ausführung des Gesetzes über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008[^2],
+gestützt auf § 47 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 27. April 1911[^1] und in Ausführung des Gesetzes über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008[^2] und der Bundesverordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV) vom 6. Dezember 2019 [^3], \*
 
 beschliesst:
 
@@ -31,46 +31,52 @@ beschliesst:
 
 - a) \* minderjährigen Kindern;
 - a)<sup>bis</sup> \* volljährigen Kindern bis zum ordentlichen Abschluss der Erstausbildung, längstens aber bis zum zurückgelegten 25. Altersjahr;
-- b) \* volljährigen Kindern gemäss § 47 Ziff. 4 EGzZGB;
-- c) geschiedenen und getrennt lebenden Ehegattinnen bzw. Ehegatten.
+- b) \* …
+- c) \* geschiedenen oder getrenntlebenden Ehegattinnen und Ehegatten bzw. in aufgelöster oder getrennter Partnerschaft lebenden eingetragenen Partnerinnen und Partnern.
+
+<sup>1<sup>bis</sup></sup> Inkassohilfe wird geleistet für laufende Unterhaltsbeiträge ab dem Monat der Gesuchstellung sowie für maximal sechs Monate vor Gesuchstellung verfallene Unterhaltsbeiträge. \*
 
 <sup>2</sup> Die Inkassohilfe ist unentgeltlich. \*
 
-<sup>3</sup> Kosten und Auslagen aus der Inkassohilfe für minderjährige und volljährige Kinder werden durch den Kanton getragen. \*
+<sup>3</sup> Drittkosten und Auslagen aus der Inkassohilfe für minderjährige und volljährige Kinder werden vom Kanton bevorschusst; soweit diese Drittkosten und Auslagen nicht von der verpflichteten Person erhältlich gemacht werden können, werden sie durch den Kanton getragen. \*
 
-<sup>4</sup> Kosten und Auslagen aus der Inkassohilfe für geschiedene und getrennt lebende Ehegattinnen bzw. Ehegatten sind von der gesuchstellenden Person zu tragen, es sei denn, sie beziehe Prämienverbilligung gemäss § 17 des Gesetzes über die Krankenversicherung im Kanton Basel-Stadt (GKV), Ergänzungsleistungen zur AHV/IV oder Sozialhilfe. \*
+<sup>4</sup> Drittkosten und Auslagen aus der Inkassohilfe für geschiedene oder getrenntlebende Ehegattinnen und Ehegatten bzw. in aufgelöster oder getrennter Partnerschaft lebende eingetragene Partnerinnen und Partner werden vom Kanton bevorschusst. Soweit diese Drittkosten und Auslagen nicht von der verpflichteten Person erhältlich gemacht werden können, sind sie von der gesuchstellenden Person zu tragen, es sei denn, sie beziehe Prämienverbilligung gemäss § 17 des Gesetzes über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989, Ergänzungsleistungen zur AHV/IV oder Sozialhilfe. \*
 
 ###### § 2 Bevorschussung
 
-<sup>1</sup> Bevorschussung wird geleistet für Unterhaltsbeiträge von Kindern gemäss § 1 Abs. 1 lit. a, a<sup>bis</sup> und b dieser Verordnung. \*
+<sup>1</sup> Bevorschussung wird geleistet für Unterhaltsbeiträge von Kindern gemäss § 1 Abs. 1 lit. a und a<sup>bis</sup>. \*
 
 <sup>2</sup> Kinderzulagen werden nicht bevorschusst.
+
+<sup>3</sup> Bevorschussung wird geleistet für laufende, ab dem Monat der Gesuchstellung fällige Unterhaltsbeiträge. \*
 
 # II. Leistungsvoraussetzungen
 
 ###### § 3 Rechtstitel
 
-<sup>1</sup> Inkassohilfe und Bevorschussung werden nur für Unterhaltsbeiträge geleistet, die in einem der folgenden Rechtstitel festgelegt sind:
+<sup>1</sup> Bevorschussung wird nur für Unterhaltsbeiträge geleistet, die in einem der folgenden Rechtstitel festgelegt sind: \*
 
 - a) Rechtskräftige Scheidungs- und Trennungsurteile;
 - b) Vorsorgliche Verfügungen in Eheschutz- und Ehescheidungsverfahren;
 - c) Rechtskräftige Urteile in Unterhaltssachen gemäss Art. 279 Schweizerisches Zivilgesetzbuch (ZGB) vom 10. Dezember 1907 sowie vorsorgliche Verfügungen in solchen Prozessen;
 - d) \* Von der Kindes- und Erwachsenenschutzbehörde (KESB) genehmigte Vereinbarungen über die Unterhaltspflicht.
 
+<sup>2</sup> Inkassohilfe wird geleistet für Unterhaltstitel gemäss Art. 4 InkHV. \*
+
 ###### § 4 Gesuchstellung
 
 <sup>1</sup> Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen werden, sofern die gesetzlichen Voraussetzungen erfüllt sind, auf entsprechendes Gesuch hin gewährt.
 
-<sup>2</sup> Das Gesuch um Inkassohilfe und/oder Bevorschussung von Unterhaltsbeiträgen ist zu stellen:
+<sup>2</sup> Das Gesuch um Inkassohilfe und/oder Bevorschussung von Unterhaltsbeiträgen ist zu stellen: \*
 
 - a) bei minderjährigen Kindern vom obhutsberechtigten Elternteil;
-- b) bei volljährigen Kindern im Sinne von § 1 Abs. 1 lit. a<sup>bis</sup> dieser Verordnung vom bisher obhutsberechtigten Elternteil oder vom volljährigen Kind selbst;
-- c) bei volljährigen Kindern im Sinne von § 1 Abs. 1 lit. b dieser Verordnung vom bisher obhutsberechtigten Elternteil, sofern das volljährige Kind dem Elternteil eine entsprechende Vollmacht erteilt (§ 47 Ziff. 4 EGzZGB);
-- d) bei gemeinsamer elterlicher Sorge vom nicht leistungspflichtigen obhutsberechtigten Elternteil.
+- b) \* bei volljährigen Kindern im Sinne von § 1 Abs. 1 lit. a<sup>bis</sup> vom volljährigen Kind selbst;
+- c) \* …
+- d) \* bei minderjährigen Kindern unter gemeinsamer elterlicher Sorge vom nicht leistungspflichtigen obhutsberechtigten Elternteil.
 
 ###### § 5 Ermächtigungen und Erklärungen durch die gesuchstellende Person
 
-<sup>1</sup> Die antragstellende Person hat bei der Gesuchstellung folgende Ermächtigungen und Erklärungen abzugeben:[^3]
+<sup>1</sup> Die antragstellende Person hat bei der Gesuchstellung folgende Ermächtigungen und Erklärungen abzugeben:[^4]
 
 - a) Abtretungserklärung der Forderung auf Unterhaltsbeiträge gemäss dem in § 3 dieser Verordnung genannten Rechtstitel an den Kanton Basel-Stadt;
 - b) Ermächtigung des Kantons Basel-Stadt bzw. des Amtes für Sozialbeiträge zur Beantragung von richterlichen Massnahmen gemäss Art. 291 und 292 ZGB und zur Einreichung eines Strafantrags gemäss Art. 217 Schweizerisches Strafgesetzbuch (StGB) vom 21. Dezember 1937;
@@ -94,10 +100,12 @@ beschliesst:
 
 ###### § 9 Maximale Bevorschussung
 
-<sup>1</sup> Der Betrag der maximal möglichen Bevorschussung von Unterhaltsbeiträgen entspricht der Differenz zwischen dem gemäss § 8 dieser Verordnung berechneten Einkommen und
+<sup>1</sup> Der Betrag der maximal möglichen Bevorschussung von Unterhaltsbeiträgen entspricht der Differenz zwischen dem gemäss § 8 berechneten Einkommen und \*
 
-- a) für einen Zweipersonenhaushalt (erwachsene Person mit Kind) der Leistungsgrenze von CHF 45'000
+- a) \* für einen Zweipersonenhaushalt (erwachsene Person mit Kind) der Leistungsgrenze von Fr. 45'000;
 - b) für Haushalte mit mehr als zwei Personen den gemäss § 11 Abs. 2 SoHaV berechneten Leistungsgrenzen.
+
+<sup>2</sup> Bezieht eine oder beziehen mehrere Personen der massgeblichen wirtschaftlichen Haushaltseinheit gemäss § 5 SoHaG Leistungen der Sozialhilfe, so entspricht die Bevorschussung dem im Rechtstitel gemäss § 3 festgelegten Unterhaltsbeitrag, jedoch höchstens dem Betrag der einfachen maximalen Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946. \*
 
 ###### § 10 Individueller Anspruch auf Bevorschussung von Unterhaltsbeiträgen
 
@@ -109,7 +117,7 @@ beschliesst:
 
 ###### § 12 Erstmaliger Anspruch
 
-<sup>1</sup> Der Anspruch auf Bevorschussung von Unterhaltsbeiträgen entsteht erstmals für den Monat, in dem das Gesuch mit den erforderlichen Unterlagen eingereicht worden ist und die gesetzlichen Voraussetzungen für eine Ausrichtung von Unterhaltsbeiträgen erfüllt sind.
+<sup>1</sup> Der Anspruch auf Bevorschussung von Unterhaltsbeiträgen entsteht erstmals für den Monat, in dem das Gesuch eingereicht worden ist und die gesetzlichen Voraussetzungen erfüllt sind. \*
 
 ###### § 13 Auszahlungsmodalitäten
 
@@ -117,7 +125,7 @@ beschliesst:
 
 ###### § 14 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen betreffend die Bevorschussung von Unterhaltsbeiträgen sowie betreffend die Gebühr wegen Meldepflichtverletzung (§ 39 SoHaV) kann innert 10 Tagen nach Erhalt der Verfügung Rekurs an das Departement für Wirtschaft, Soziales und Umwelt erhoben werden. Innerhalb von 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist der Rekurs unter Angabe der Beweismittel schriftlich zu begründen.
+<sup>1</sup> Gegen Verfügungen betreffend die Inkassohilfe oder die Bevorschussung von Unterhaltsbeiträgen sowie betreffend die Gebühr wegen Meldepflichtverletzung (§ 39 SoHaV) kann innert 10 Tagen nach Erhalt der Verfügung Rekurs an das Departement für Wirtschaft, Soziales und Umwelt erhoben werden. Innerhalb von 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist der Rekurs unter Angabe der Beweismittel schriftlich zu begründen. \*
 
 # IV. Vollzug
 
@@ -148,27 +156,58 @@ KB 29.11.2008
 | 25.11.2008 | 01.01.2009 | Erlass | Erstfassung | KB 29.11.2008 |
 | 11.12.2012 | 01.01.2013 | § 1 Abs. 1, lit. a) | geändert | - |
 | 11.12.2012 | 01.01.2013 | § 1 Abs. 1, lit. a)<sup>bis</sup> | eingefügt | - |
-| 11.12.2012 | 01.01.2013 | § 1 Abs. 1, lit. b) | geändert | - |
 | 11.12.2012 | 01.01.2013 | § 1 Abs. 2 | geändert | - |
-| 11.12.2012 | 01.01.2013 | § 1 Abs. 3 | eingefügt | - |
-| 11.12.2012 | 01.01.2013 | § 1 Abs. 4 | eingefügt | - |
-| 11.12.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | - |
 | 11.12.2012 | 01.01.2013 | § 3 Abs. 1, lit. d) | geändert | - |
+| 11.01.2022 | 01.01.2022 | Ingress | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 1 Abs. 1, lit. b) | aufgehoben | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 1 Abs. 1, lit. c) | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 1 Abs. 1<sup>bis</sup> | eingefügt | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 1 Abs. 3 | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 1 Abs. 4 | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 2 Abs. 1 | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 2 Abs. 3 | eingefügt | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 3 Abs. 1 | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 3 Abs. 2 | eingefügt | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 4 Abs. 2 | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 4 Abs. 2, lit. b) | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 4 Abs. 2, lit. c) | aufgehoben | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 4 Abs. 2, lit. d) | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 9 Abs. 1 | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 9 Abs. 1, lit. a) | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 9 Abs. 2 | eingefügt | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 12 Abs. 1 | geändert | KB 15.01.2022 |
+| 11.01.2022 | 01.01.2022 | § 14 Abs. 1 | geändert | KB 15.01.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.11.2008 | 01.01.2009 | Erstfassung | KB 29.11.2008 |
+| Ingress | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
 | § 1 Abs. 1, lit. a) | 11.12.2012 | 01.01.2013 | geändert | - |
 | § 1 Abs. 1, lit. a)<sup>bis</sup> | 11.12.2012 | 01.01.2013 | eingefügt | - |
-| § 1 Abs. 1, lit. b) | 11.12.2012 | 01.01.2013 | geändert | - |
+| § 1 Abs. 1, lit. b) | 11.01.2022 | 01.01.2022 | aufgehoben | KB 15.01.2022 |
+| § 1 Abs. 1, lit. c) | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 1 Abs. 1<sup>bis</sup> | 11.01.2022 | 01.01.2022 | eingefügt | KB 15.01.2022 |
 | § 1 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | - |
-| § 1 Abs. 3 | 11.12.2012 | 01.01.2013 | eingefügt | - |
-| § 1 Abs. 4 | 11.12.2012 | 01.01.2013 | eingefügt | - |
-| § 2 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | - |
+| § 1 Abs. 3 | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 1 Abs. 4 | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 2 Abs. 1 | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 2 Abs. 3 | 11.01.2022 | 01.01.2022 | eingefügt | KB 15.01.2022 |
+| § 3 Abs. 1 | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
 | § 3 Abs. 1, lit. d) | 11.12.2012 | 01.01.2013 | geändert | - |
+| § 3 Abs. 2 | 11.01.2022 | 01.01.2022 | eingefügt | KB 15.01.2022 |
+| § 4 Abs. 2 | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 4 Abs. 2, lit. b) | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 4 Abs. 2, lit. c) | 11.01.2022 | 01.01.2022 | aufgehoben | KB 15.01.2022 |
+| § 4 Abs. 2, lit. d) | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 9 Abs. 1 | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 9 Abs. 1, lit. a) | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 9 Abs. 2 | 11.01.2022 | 01.01.2022 | eingefügt | KB 15.01.2022 |
+| § 12 Abs. 1 | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
+| § 14 Abs. 1 | 11.01.2022 | 01.01.2022 | geändert | KB 15.01.2022 |
 
-[^1]: SG 211.100.
-[^2]: SG 890.700.
-[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+[^1]: SG 211.100
+[^2]: SG 890.700
+[^3]: SR 211.214.32
+[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
