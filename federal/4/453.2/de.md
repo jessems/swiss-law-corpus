@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Verordnung vom 20. April 2016 über die Kontrolle der rechtmässigen Herkunft von eingeführten Erzeugnissen der Meeresfischerei"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2016-272-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-272-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Kontrolle der rechtmässigen Herkunft von<br>eingeführten Erzeugnissen der Meeresfischerei
 
-vom 20. April 2016 (Stand am 1. April 2021)
+vom 20. April 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -157,7 +157,7 @@ Für die Voranmeldung muss die verantwortliche Person folgende Dokumente als Sca
 
 ###### Art. 13 Kontrollorgane
 
-Das BLV und die Eidgenössische Zollverwaltung (EZV) sind als Kontrollorgane für den Vollzug dieser Verordnung zuständig.
+Das BLV und das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^5] sind als Kontrollorgane für den Vollzug dieser Verordnung zuständig.
 
 ###### Art. 14 Kontrollen
 
@@ -175,7 +175,7 @@ Die Kontrollorgane beanstanden Sendungen, die nicht aus Flaggenstaaten nach Anha
 
 ###### Art. 16 Massnahmen
 
-<sup>1</sup> Die EZV hält Sendungen bei der Zollstelle oder der Grenzkontrollstelle zurück, denen die Freigabenummer fehlt oder bei denen sie den Verdacht hat, dass die Einfuhrbedingungen nicht erfüllt sind. Sie informiert das BLV; dieses entscheidet über das weitere Vorgehen.
+<sup>1</sup> Das BAZG hält Sendungen bei der Zollstelle oder der Grenzkontrollstelle zurück, denen die Freigabenummer fehlt oder bei denen es den Verdacht hat, dass die Einfuhrbedingungen nicht erfüllt sind. Es informiert das BLV; dieses entscheidet über das weitere Vorgehen.
 
 <sup>2</sup> Das BLV verweigert bei beanstandeten Sendungen die Freigabe.
 
@@ -187,7 +187,7 @@ Widerhandlungen gegen die Artikel 4, 8, 11 und 12 sind strafbar nach Artikel 26 
 
 ###### Art. 18
 
-<sup>1</sup> Die Erhebung von Gebühren und die Inrechnungstellung von Auslagen richtet sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^5].
+<sup>1</sup> Die Erhebung von Gebühren und die Inrechnungstellung von Auslagen richtet sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^6].
 
 <sup>2</sup> Das BLV stellt der verantwortlichen Person für die Prüfung vorangemeldeter Sendungen eine Gebühr von 60 Franken pro Sendung in Rechnung.
 
@@ -195,7 +195,7 @@ Widerhandlungen gegen die Artikel 4, 8, 11 und 12 sind strafbar nach Artikel 26 
 
 ###### Art. 19 Informationsaustausch zwischen Kontrollorganen
 
-Das BLV und die EZV geben einander die Informationen weiter, die für die Erfüllung ihrer Aufgaben erforderlich sind.
+Das BLV und das BAZG geben einander die Informationen weiter, die für die Erfüllung ihrer Aufgaben erforderlich sind.
 
 ###### Art. 20 Daten des Informationssystems
 
@@ -225,7 +225,7 @@ Zu allen anderen Sendungen werden die folgenden Daten im Informationssystem erfa
 
 <sup>1</sup> Die verantwortlichen Personen geben die Daten nach Artikel 20 Absatz 1 Buchstaben a–f ins Informationssystem ein.
 
-<sup>2</sup> Daten nach Artikel 20 Absatz 1 Buchstaben a–c, die im tierärztlichen Informationssystem TRACES nach der Entscheidung 2004/292/EG[^6] bereits erfasst sind, werden automatisch ins Informationssystem übernommen.
+<sup>2</sup> Daten nach Artikel 20 Absatz 1 Buchstaben a–c, die im tierärztlichen Informationssystem TRACES nach der Entscheidung 2004/292/EG[^7] bereits erfasst sind, werden automatisch ins Informationssystem übernommen.
 
 <sup>3</sup> Haben die verantwortlichen Personen aus technischen Gründen keinen Zugriff auf das Informationssystem, so geben die Mitarbeiterinnen und Mitarbeiter des BLV die Daten nach Artikel 20 Absatz 1 Buchstaben a–f ins Informationssystem ein.
 
@@ -250,13 +250,13 @@ Bestehen Zweifel an der rechtmässigen Herkunft einer Sendung, so können die Sc
 - e. internationale Organisationen für Ernährung und Fischerei;
 - f. nationale und internationale Polizeiorgane.
 
-###### Art. 24[^7] Informatiksicherheit
+###### Art. 24[^8] Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^8].
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^9].
 
 ###### Art. 25 Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^9].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^10].
 
 <sup>2</sup> Die Daten werden nach spätestens 10 Jahren gelöscht.
 
@@ -647,8 +647,9 @@ Anhang 5
 [^2]: SR 631.0
 [^3]: Verordnung (EG) Nr. 282/2004 der Kommission vom 18. Februar 2004 zur Festlegung eines Dokuments für die Zollanmeldung und Veterinärkontrolle von aus Drittländern in die Gemeinschaft eingeführten Tieren, ABl. L 49 vom 19.2.2004, S. 11; zuletzt geändert durch Verordnung (EG) Nr. 585/2004, ABl. L 91 vom 30.3.2004, S. 17.
 [^4]: Verordnung (EG) Nr. 136/2004 der Kommission vom 22. Januar 2004 mit Verfahren für die Veterinärkontrollen von aus Drittländern eingeführten Erzeugnissen an den Grenzkontrollstellen der Gemeinschaft, ABl. L 21 vom 28.1.2004, S. 11; zuletzt geändert durch Durchführungsverordnung (EU) Nr. 494/2014, ABl. L 139 vom 14.5.2014, S. 11.
-[^5]: SR 916.472
-[^6]: Entscheidung 2004/292/EG der Kommission vom 30. März 2004 zur Einführung des TRACES-Systems und zur Änderung der Entscheidung 92/486/EWG, ABl. L 94 vom 31.3.2004, S. 63; zuletzt geändert durch Entscheidung 2005/515/EG, ABl. L 187 vom 19.7.2005, S. 29.
-[^7]: Fassung gemäss Anhang Ziff. 27 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^8]: SR 120.73
-[^9]: SR 152.1
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^6]: SR 916.472
+[^7]: Entscheidung 2004/292/EG der Kommission vom 30. März 2004 zur Einführung des TRACES-Systems und zur Änderung der Entscheidung 92/486/EWG, ABl. L 94 vom 31.3.2004, S. 63; zuletzt geändert durch Entscheidung 2005/515/EG, ABl. L 187 vom 19.7.2005, S. 29.
+[^8]: Fassung gemäss Anhang Ziff. 27 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^9]: SR 120.73
+[^10]: SR 152.1
