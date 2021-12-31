@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.31/versions/6299/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.31/versions/7426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Hundehaltung
 
 (HHR)
 
-vom 11.03.2008 (Fassung in Kraft getreten am 01.04.2019)
+vom 11.03.2008 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -179,8 +179,8 @@ beschliesst:
 
 <sup>1</sup> Es werden die folgenden Gebühren erhoben:
 
-- a) Haltungsbewilligung für Rassen oder Rassetypen nach Artikel 8 (Art. 19 Abs. 1 HHG): Fr. 300 bis 500
-- b) Haltungsbewilligung für mehrere Hunde unabhängig von ihrer Rasse (Art. 19 Abs. 2 HHG): Fr. 80 bis 250
+- a) Haltungsbewilligung für Rassen oder Rassetypen nach Artikel 8 (Art. 19 Abs. 1 HHG):
+- b) Haltungsbewilligung für mehrere Hunde unabhängig von ihrer Rasse (Art. 19 Abs. 2 HHG):
 
 ## 2.3 Meldung und Schutzmassnahmen
 
@@ -355,23 +355,11 @@ beschliesst:
 
 # 3a Sanktionen (Art. 44 ff. HHG)
 
-###### Art. 51a Ordnungsbussen (Art. 44a HHG)
+###### Art. 51a
 
-<sup>1</sup> Widerhandlungen gegen die Artikel 20 Abs. 2, 35 Abs. 2, 36 Abs. 1 und 38 Abs. 1 und 2 des Gesetzes vom 2. November 2006 über die Hundehaltung sowie gegen Artikel 49 Abs. 1 dieses Reglements werden mit einer Ordnungsbusse im Sinne von Artikel 44a HHG bestraft.
+<sup>1</sup> Die Widerhandlungen gegen dieses Reglement, die mit Ordnungsbusse bestraft werden, werden in der kantonalen Ordnungsbussengesetzgebung geregelt.
 
-###### Art. 51b Pauschalbetrag der Ordnungsbussen
-
-<sup>1</sup> Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
-
-| Nr. | Widerhandlungen | Pauschalbetrag |
-|---|---|---|
-| FR 101 | Verbringen von verbotenen, gesetzeswidrig gehaltenen Hunden (ohne Leine und/oder Maulkorb) in das Kantonsgebiet für einen längeren als den gesetzlich erlaubten Zeitraum (Art. 19 Abs. 1 / Art. 20 Abs. 2 HHG) | Fr. 300 |
-| FR 102 | Verbringen von verbotenen, gesetzeswidrig gehaltenen Hunden (ohne Leine und/oder Maulkorb) in das Kantonsgebiet bis zum Ablauf des gesetzlich erlaubten Zeitraums (Art. 19 Abs. 1 / Art. 20 Abs. 2 HHG) | Fr. 250 |
-| FR 103 | Verbringen von verbotenen, gesetzeskonform gehaltenen Hunden (mit Leine und/oder Maulkorb) in das Kantonsgebiet für einen längeren als den gesetzlich erlaubten Zeitraum (Art. 19 Abs. 1 / Art. 20 Abs. 2 HHG) | Fr. 200 |
-| FR 104 | Nicht unter der Kontrolle seiner Halterin oder seines Halters stehender Hund (Art. 35 Abs. 2 HHG) | Fr. 100 |
-| FR 105 | Anwendung verbotener Praktiken (Art. 36 Abs. 1 HHG) | Fr. 250 |
-| FR 106 | Hund, der landwirtschaftlichen Betrieben, der Natur oder anderen Tieren Schaden zufügt (Art. 38 Abs. 1 HHG) | Fr. 150 |
-| FR 107 | Verstoss gegen die Vorschriften über den eingeschränkten Zutritt (Art. 38 Abs. 2 HHG / Art. 49 Abs. 1 HHR) | Fr. 150 |
+###### Art. 51b …
 
 # 4 Gebühren (Art. 45 ff HHG)
 
@@ -557,6 +545,9 @@ beschliesst:
 | 31.10.2016 | Art. 5 | geändert | 01.01.2017 | 2016_135 + 2016_163 |
 | 02.04.2019 | Art. 48 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 56 Abs. 1, d) | geändert | 01.04.2019 | 2019_023 |
+| 23.11.2021 | Art. 51a | Titel geändert | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 51a Abs. 1 | geändert | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 51b | aufgehoben | 01.01.2022 | 2021_148 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -606,8 +597,11 @@ beschliesst:
 | Art. 49 | geändert | 19.08.2008 | 01.09.2008 | 2008_087 |
 | Abschnitt 3a | eingefügt | 30.06.2015 | 01.07.2015 | 2015_068 |
 | Art. 51a | eingefügt | 30.06.2015 | 01.07.2015 | 2015_068 |
+| Art. 51a | Titel geändert | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 51a Abs. 1 | geändert | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 51b | eingefügt | 30.06.2015 | 01.07.2015 | 2015_068 |
 | Art. 51b | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
+| Art. 51b | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 52 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 52 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 56 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
