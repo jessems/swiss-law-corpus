@@ -4,8 +4,8 @@ sr: "0.360.214.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/709"
 title: "Accord du 26 janvier 2018 entre le Conseil fédéral suisse et le Gouvernement de la République de Bulgarie sur la coopération policière en matière de lutte contre la criminalité"
 lang: "fr"
-version: "2019-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/709/20191108/fr/xml/fedlex-data-admin-ch-eli-cc-2019-709-20191108-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/709/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-709-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduction
 
 Accord<br>entre le Conseil fédéral suisse et le Gouvernement<br>de la République de Bulgarie sur la coopération policière en matière de lutte contre la criminalité
 
-Conclu le 26 janvier 2018
+Conclu le 26 janvier 2018<br>Approuvé par l’Assemblée fédérale le 21 juin 2019[^1]<br>Entré en vigueur par échange de notes le 8 novembre 2019
 
-Approuvé par l’Assemblée fédérale le 21 juin 2019[^1]
-
-Entré en vigueur par échange de notes le 8 novembre 2019
-
-(Etat le 8 novembre 2019)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République de Bulgarie,<br>ci-après dénommés les «Parties»,
 
@@ -59,7 +55,7 @@ La mise en œuvre du présent Accord conformément au droit interne de chaque Pa
   pour le Conseil fédéral suisse:
   - – l’Office fédéral de la police,
   - – les corps de police cantonaux,
-  - – l’Administration fédérale des douanes, représentée par
+  - – l’Administration fédérale des douanes[^2], représentée par
   - – le Corps des gardes-frontière et l’Office central antifraude douanière;
 - –
   pour le Gouvernement de la République de Bulgarie:
@@ -200,7 +196,7 @@ Les autorités compétentes peuvent, au besoin, former des équipes mixtes de co
 
 ###### Art. 15 Agents de liaison
 
-<sup>1.</sup> Les autorités compétentes des Parties peuvent conclure des accords particuliers permettant l’affectation d’agents de liaison auprès de l’autre Partie, pour une durée déterminée ou indéterminée. Ces agents de liaison bénéficient du statut d’agents diplomatiques au sens de la Convention de Vienne du 18 avril 1961 sur les relations diplomatiques[^2].
+<sup>1.</sup> Les autorités compétentes des Parties peuvent conclure des accords particuliers permettant l’affectation d’agents de liaison auprès de l’autre Partie, pour une durée déterminée ou indéterminée. Ces agents de liaison bénéficient du statut d’agents diplomatiques au sens de la Convention de Vienne du 18 avril 1961 sur les relations diplomatiques[^3].
 
 <sup>2.</sup> L’affectation d’agents de liaison a pour but d’améliorer et d’accélérer la coopération entre les Parties, notamment au travers du soutien à l’exécution de procédures d’entraide policière ou judicaire en matière pénale.
 
@@ -252,7 +248,7 @@ Au cours de leurs missions, les agents des deux Parties sont assimilés, en ce q
 
 La protection des données personnelles échangées par les Parties dans le cadre du présent Accord est régie, dans le respect des législations nationales des Parties et de leurs engagements internationaux, par les dispositions suivantes:
 
-- a. Les données personnelles sensibles au sens de l’art. 6 de la Convention du Conseil de l’Europe du 28 janvier 1981 pour la protection des personnes à l’égard du traitement automatisé des données à caractère personnel[^3] ne peuvent être échangées que si c’est absolument nécessaire et uniquement en relation avec d’autres données policières, dans le respect des dispositions afférentes à un niveau adéquat de protection des données que chaque Partie aura fixées dans sa législation nationale.
+- a. Les données personnelles sensibles au sens de l’art. 6 de la Convention du Conseil de l’Europe du 28 janvier 1981 pour la protection des personnes à l’égard du traitement automatisé des données à caractère personnel[^4] ne peuvent être échangées que si c’est absolument nécessaire et uniquement en relation avec d’autres données policières, dans le respect des dispositions afférentes à un niveau adéquat de protection des données que chaque Partie aura fixées dans sa législation nationale.
 - b. La Partie destinataire ne peut utiliser les données transmises qu’aux fins pour lesquelles le présent Accord prévoit leur transmission et aux conditions prescrites par la Partie expéditrice. L’utilisation de telles données à d’autres fins n’est possible qu’après autorisation préalable écrite de la Partie expéditrice et dans le respect de la législation de la Partie destinataire.
 - c. À la demande de la Partie expéditrice, la Partie destinataire renseigne cette dernière sur l’utilisation qu’elle a faite des données et sur les résultats ainsi obtenus.
 - d. Les données sont utilisées par les autorités judiciaires ou policières ou par une autre autorité chargée de prévenir ou de combattre la criminalité et désignée par les Parties. Celles-ci se communiquent la liste des autorités compétentes. La transmission des données à d’autres autorités ou à une partie tierce est subordonnée au consentement préalable écrit de la Partie expéditrice.
@@ -299,6 +295,10 @@ Le présent Accord n’affecte pas les droits et obligations des Parties découl
 
 Fait à Sofia, le 26 janvier 2018, en double exemplaire en langues allemande, bulgare et anglaise, les trois textes faisant également foi. En cas d’incertitude quant à l’interprétation des dispositions du présent Accord, c’est le texte anglais qui prévaut.
 
+| Pour le<br>Conseil fédéral suisse: Simonetta Sommaruga | Pour le <br>Governement de la République de Bulgarie: Valentin Radev |
+|---|---|
+
 [^1]: RO 2019 3921
-[^2]: RS 0.191.01
-[^3]: RS 0.235.1
+[^2]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^3]: RS 0.191.01
+[^4]: RS 0.235.1
