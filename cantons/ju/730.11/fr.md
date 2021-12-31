@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "730.11"
 title: "Ordonnance portant application de la loi sur l'énergie"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/202101/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213207/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8992"
 format: "pdf"
 ---
@@ -1155,58 +1155,67 @@ les effluents gazeux sont respectées, conformément aux dispositions de la
 présente ordonnance et de l’ordonnance fédérale sur la protection de l’air 3).
 Exécution des
 mesures
-a) Office de
-l'environnement
-
-Art. 62 1 L'Office de l'environnement procède lui-même aux mesures. II
-délègue une partie de ses tâches à des spécialistes reconnus, tels les
-contrôleurs officiels et les entreprises spécialisées.
-
-b) Contrôleurs
+a) Contrôleurs
 officiels
 
-2 Le contrôle officiel des installations de combustion incombe aux ramoneurs
+Art. 6212) 1 Le contrôle officiel des installations de combustion alimentées à
+l'huile de chauffage ou au gaz dont la puissance calorifique ne dépasse pas
+1 MW incombe aux ramoneurs. Il est régi par une convention conclue entre le
+Gouvernement et l’Association jurassienne des maîtres-ramoneurs.
+2 Les ramoneurs effectuent le test de combustion officiel. Le test porte sur
 
-et est régi par une convention passée entre l’Association jurassienne des
-maîtres-ramoneurs et le Gouvernement.
-3 Les tâches confiées aux contrôleurs officiels se limitent aux installations de
+l’ensemble des valeurs à mesurer et à relever lors du contrôle des paramètres
+de la combustion. Les résultats du test sont consignés dans un rapport
+adressé à l'Office de l'environnement.
+b) Entreprises
+spécialisées
+1. Grandes
+installations
 
-combustion dont la puissance calorifique n’excède pas 1 MW.
+3 Le contrôle officiel et le réglage des installations de combustion alimentées à
+
+2. Petites
+installations
+
 4
 
-Les contrôleurs officiels effectuent le test de combustion officiel. Le test
-porte sur l’ensemble des valeurs à mesurer et à relever lors du contrôle des
-paramètres de la combustion. Les résultats du test sont consignés dans un
-rapport adressé à l'Office de l'environnement.
-c) Entreprises
-spécialisées
-
-5 On entend par entreprise spécialisée une entreprise dont l’activité se situe
-
-dans le domaine du chauffage ou de la combustion et qui est qualifiée pour
-effectuer le réglage des installations de combustion et la mesure des
-paramètres de la combustion.
-6 L’entreprise spécialisée procède au réglage des installations de combustion
-
-et au test de combustion devant confirmer la bonne exécution de son
-intervention.
+l'huile de chauffage ou au gaz dont la puissance calorifique dépasse 1 MW,
+ainsi que celui des installations alimentées au bois dont la puissance
+calorifique dépasse 70 kW, incombent à des entreprises spécialisées qui
+répondent aux exigences de l'assurance qualité des mesures d'émissions de
+la Conférence des chefs des services de la protection de l'environnement.
+On entend par entreprise spécialisée pour les petites installations une
+entreprise dont l’activité se situe dans le domaine du chauffage ou de la
+combustion et qui est qualifiée pour effectuer le réglage et la mesure des
+paramètres de la combustion des installations de combustion alimentées à
+l'huile de chauffage ou au gaz, dont la puissance calorifique ne dépasse pas
+1 MW.
+L’entreprise spécialisée au sens de l'alinéa 4 procède au réglage des
+installations de combustion et au test de combustion devant confirmer la
+bonne exécution de son intervention.
+5
 
 22
 
 730.11
+6 Elle est reconnu lorsqu'elle remplit les conditions de reconnaissance fixées
 
-7 L’entreprise
+par l'Office de l'environnement et après avoir conclu une convention avec
+celui-ci.
+c) Office de
+l'environnement
 
-spécialisée est reconnue lorsqu’elle remplit les conditions de
-reconnaissance fixées par l'Office de l'environnement et après avoir signé une
-convention avec le Département de l'environnement.
+7 L'Office de l'environnement procède aux mesures des autres installations de
+
 Délai
 d’assainissement
 
 Art. 63 Lorsqu'un assainissement se révèle nécessaire, le délai pour y
 procéder est fixé par l'Office de l'environnement.
-CHAPITRE VII : Dispositions d'exécution, transitoires et finales
 
+combustion. II peut déléguer cette tâche à des spécialistes reconnus.
+
+CHAPITRE VII : Dispositions d'exécution, transitoires et finales
 Encouragement
 des investissements dans le
 domaine de
@@ -1249,16 +1258,17 @@ l'approbation du Département jusqu'au 30 juin 2022.8)11)
 
 Département en cas de circonstances particulières, telle qu'une fusion de
 communes par exemple.
+
+23
+
+730.11
+
 d) Gros
 consommateurs
 d'énergie
 
 Art. 688)11) Les obligations découlant des articles 52 à 56 doivent être mises
 en œuvre jusqu'au 31 décembre 2022.
-
-23
-
-730.11
 
 Abrogation
 
@@ -1583,7 +1593,7 @@ multipliée par le facteur de pondération (g).
 Dans le cas des grandes hauteurs de plafond (
 ) pour les catégories de
 bâtiment III à XII, les besoins de chaleur pour le chauffage (Q H,eff) peuvent
-être corrigés en considérant une hauteur d’étage de référence de hv = 3 m. La
+être corrigés en considérant une hauteur d’étage de référence de h v = 3 m. La
 partie de la surface de référence énergétique dont la hauteur d’étage dépasse
 trois mètres est prise en compte (
 ). Aucune correction n’a lieu pour
@@ -2005,10 +2015,12 @@ RS 814.318.142.1
 1er avril 2019
 9) Introduit par le ch. I de l'ordonnance du 25 septembre 2018, en vigueur depuis le 1 er avril
 2019
-10) Abrogés par le ch. I de l'ordonnance du 25 septembre 2018, en vigueur depuis le 1 er avril
+10) Abrogés par le ch. I de l'ordonnance du 25 septembre 2018, en vigueur depuis le 1er avril
 2019
 11) Nouvelle teneur selon le ch. I de l'ordonnance du 16 mars 2021, en vigueur depuis le
 1er avril 2021
+12) Nouvelle teneur selon le ch. I de l'ordonnance du 23 novembre 2021, en vigueur depuis le
+1er janvier 2022
 2)
 
 36
