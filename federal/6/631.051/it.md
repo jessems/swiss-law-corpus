@@ -4,8 +4,8 @@ sr: "631.051"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/256"
 title: "Ordinanza del 18 ottobre 2006 sulla Cassa di previdenza del personale delle dogane"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/256/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2007-256-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/256/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-256-20220101-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>sulla Cassa di previdenza del personale delle dogane
 
-del 18 ottobre 2006 (Stato 1° gennaio 2018)
+del 18 ottobre 2006 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -27,7 +27,7 @@ ordina:
 
 <sup>1</sup> La Cassa di previdenza del personale delle dogane (Cassa di previdenza) è un fondo speciale della Confederazione. Il suo patrimonio, a destinazione vincolata, è di proprietà della Confederazione Svizzera.
 
-<sup>2</sup> Lo scopo della Cassa di previdenza è di migliorare la situazione sociale degli impiegati dell’Amministrazione federale delle dogane (AFD) e delle loro famiglie, in particolare di alleviare le difficoltà finanziarie in cui sono incorsi senza grave colpa.[^2]
+<sup>2</sup> Lo scopo della Cassa di previdenza è di migliorare la situazione sociale degli impiegati dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^2] e delle loro famiglie, in particolare di alleviare le difficoltà finanziarie in cui sono incorsi senza grave colpa.[^3]
 
 ###### Art. 2 Prestazioni finanziarie
 
@@ -38,7 +38,7 @@ La Cassa di previdenza fornisce prestazioni finanziare sotto forma di:
 - c. contributi alle spese di malattia dei destinatari di prestazioni e dei loro familiari;
 - d. contributi per altri scopi che la commissione (art. 7 lett. a) reputa degni di essere sostenuti.
 
-###### Art. 3[^3] Abitazioni di vacanza
+###### Art. 3[^4] Abitazioni di vacanza
 
 La Cassa di previdenza può mettere a disposizione abitazioni di vacanza a condizioni favorevoli. L’esercizio delle abitazioni di vacanza deve coprire le spese.
 
@@ -48,11 +48,11 @@ La Cassa di previdenza può mettere a disposizione abitazioni di vacanza a condi
 
 Su domanda, possono beneficiare di prestazioni della Cassa di previdenza:
 
-- a.[^4] le persone impiegate a tempo indeterminato presso l’AFD con un grado d’occupazione di almeno il 50 per cento;
+- a.[^5] le persone impiegate a tempo indeterminato presso l’UDSC con un grado d’occupazione di almeno il 50 per cento;
 - b. in via eccezionale anche le persone impiegate a tempo determinato o con un grado d’occupazione inferiore al 50 per cento;
 - c. i pensionati, le vedove, i vedovi e gli orfani, sempre che le circostanze lo giustifichino.
 
-<sup>1bis</sup> Oltre alle persone di cui al capoverso 1, su richiesta possono beneficiare delle prestazioni di cui all’articolo 3 anche i collaboratori di autorità e organizzazioni che adempiono compiti di diritto pubblico e che garantiscono la reciprocità per le prestazioni di cui all’articolo 3.[^5]
+<sup>1bis</sup> Oltre alle persone di cui al capoverso 1, su richiesta possono beneficiare delle prestazioni di cui all’articolo 3 anche i collaboratori di autorità e organizzazioni che adempiono compiti di diritto pubblico e che garantiscono la reciprocità per le prestazioni di cui all’articolo 3.[^6]
 
 <sup>2</sup>
 
@@ -65,7 +65,7 @@ Le prestazioni finanziarie sono versate soltanto alle persone che:
 
 <sup>1</sup> La Cassa di previdenza fornisce le proprie prestazioni in funzione di criteri sociali, e provvede a un impiego efficace ed economico.
 
-<sup>2</sup> ...[^6]
+<sup>2</sup> ...[^7]
 
 ###### Art. 6 Provenienza dei fondi e tenuta dei conti
 
@@ -97,9 +97,9 @@ La commissione si compone:
 - b. di quattro membri;
 - c. di quattro membri supplenti.
 
-<sup>2</sup> Il direttore generale delle dogane nomina il presidente, due membri e due membri supplenti, e designa uno dei membri come vicepresidente.[^7]
+<sup>2</sup> Il direttore generale delle dogane nomina il presidente, due membri e due membri supplenti, e designa uno dei membri come vicepresidente.[^8]
 
-<sup>3</sup> I partner sociali designano due membri e due membri supplenti.[^8]
+<sup>3</sup> I partner sociali designano due membri e due membri supplenti.[^9]
 
 <sup>4</sup> I membri e i membri supplenti sono nominati per un periodo amministrativo di quattro anni. La durata della carica è limitata a dodici anni.
 
@@ -113,35 +113,35 @@ La Commissione:
 - b. decide in merito all’impiego dei fondi, per quanto non abbia delegato al segretariato tale competenza;
 - c. adotta un regolamento e altre disposizioni d’esecuzione;
 - d. elabora il preventivo, il rapporto di gestione e il conto annuale;
-- e.[^9] richiede annualmente al direttore generale delle dogane i fondi necessari per le prestazioni finanziarie di cui all’articolo 6 capoverso 1 lettera a.
+- e.[^10] richiede annualmente al direttore generale delle dogane i fondi necessari per le prestazioni finanziarie di cui all’articolo 6 capoverso 1 lettera a.
 
-<sup>2</sup> Dimostra, nel rapporto di gestione, la portata e il valore delle prestazioni fornite dalla Cassa di previdenza nell’anno in rassegna.[^10]
+<sup>2</sup> Dimostra, nel rapporto di gestione, la portata e il valore delle prestazioni fornite dalla Cassa di previdenza nell’anno in rassegna.[^11]
 
 <sup>3</sup> I richiedenti possono esigere che la loro domanda venga sottoposta alla Commissione per decisione, qualora essa non sia stata accolta dal Segretariato o lo sia stata solo parzialmente.
 
-<sup>4</sup> Il regolamento, il rapporto di gestione e il conto annuale sottostanno all’approvazione del Dipartimento federale delle finanze (DFF). Il preventivo sottostà all’approvazione del direttore generale delle dogane.[^11]
+<sup>4</sup> Il regolamento, il rapporto di gestione e il conto annuale sottostanno all’approvazione del Dipartimento federale delle finanze (DFF). Il preventivo sottostà all’approvazione del direttore generale delle dogane.[^12]
 
 ###### Art. 10 Compiti del Segretariato
 
 Il Segretariato gestisce gli affari della Cassa di previdenza su incarico della Commissione e conformemente al regolamento.
 
-###### Art. 11[^12] Spese amministrative e di personale
+###### Art. 11[^13] Spese amministrative e di personale
 
-<sup>1</sup> L’AFD mette gratuitamente a disposizione il personale necessario per l’adempimento dei compiti cui agli articoli 2 e 13 e si assume le spese amministrative che ne derivano.
+<sup>1</sup> L’UDSC mette gratuitamente a disposizione il personale necessario per l’adempimento dei compiti cui agli articoli 2 e 13 e si assume le spese amministrative che ne derivano.
 
 <sup>2</sup> Tutte le spese per l’adempimento dei compiti di cui all’articolo 3 sono coperte esclusivamente con le entrate provenienti dalla locazione dalle abitazioni di vacanza.
 
 ###### Art. 12 Gestione del patrimonio
 
-<sup>1</sup> Il patrimonio in contanti della Cassa di previdenza è gestito separatamente dall’Amministrazione federale delle finanze (art. 52 cpv. 2 della LF del 7 ott. 2005[^13] sulle finanze della Confederazione).
+<sup>1</sup> Il patrimonio in contanti della Cassa di previdenza è gestito separatamente dall’Amministrazione federale delle finanze (art. 52 cpv. 2 della LF del 7 ott. 2005[^14] sulle finanze della Confederazione).
 
-<sup>2</sup> La rimunerazione del patrimonio in contanti della Cassa di previdenza è retta dall’articolo 70 capoverso 2 dell’ordinanza del 5 aprile 2006[^14] sulle finanze della Confederazione.
+<sup>2</sup> La rimunerazione del patrimonio in contanti della Cassa di previdenza è retta dall’articolo 70 capoverso 2 dell’ordinanza del 5 aprile 2006[^15] sulle finanze della Confederazione.
 
 <sup>3</sup> Se vende immobili o abitazioni dati in locazione alla Cassa di previdenza, la Confederazione accredita a quest’ultima un’adeguata parte delle spese che questa ha assunto al posto della Confederazione per i grandi lavori di manutenzione e d’ampliamento.
 
 ###### Art. 13 Ufficio di revisione
 
-<sup>1</sup> L’ufficio di revisione è la sezione «Revisione interna» dell’AFD.[^15]
+<sup>1</sup> L’ufficio di revisione è la sezione «Revisione interna» dell’UDSC.[^16]
 
 <sup>2</sup>
 
@@ -149,7 +149,7 @@ L’ufficio di revisione:
 
 - a. verifica se la contabilità e il conto annuale sono conformi alle prescrizioni legali, al regolamento della Cassa di previdenza e alle altre disposizioni d’esecuzione;
 - b. può consultare tutta la documentazione necessaria e richiedere informazioni verbali e scritte agli organi della Cassa di previdenza;
-- c.[^16] riferisce alla Commissione, al direttore generale delle dogane e al DFF in merito ai risultati della verifica.
+- c.[^17] riferisce alla Commissione, al direttore dell’UDSC e al DFF in merito ai risultati della verifica.
 
 <sup>3</sup> È fatta salva la vigilanza finanziaria da parte del Controllo federale delle finanze.
 
@@ -164,13 +164,13 @@ All’entrata in vigore della presente ordinanza il patrimonio in contanti della
 - a. le prestazioni di cui all’articolo 6 capoverso 1 lettera a;
 - b. le prestazioni di cui all’articolo 6 capoverso 1 lettera b.
 
-<sup>2</sup> Il bilancio di apertura è presentato al DFF per approvazione.[^17]
+<sup>2</sup> Il bilancio di apertura è presentato al DFF per approvazione.[^18]
 
 ###### Art. 15 Abrogazione del diritto vigente
 
-L’ordinanza del 1° luglio 1992[^18] sulla Cassa di previdenza del personale delle dogane è abrogata.
+L’ordinanza del 1° luglio 1992[^19] sulla Cassa di previdenza del personale delle dogane è abrogata.
 
-###### Art. 15a[^19] Disposizione transitoria della modifica del 1° dicembre 2017
+###### Art. 15a[^20] Disposizione transitoria della modifica del 1° dicembre 2017
 
 I membri della Commissione che sono stati nominati o designati prima dell’entrata in vigore della modifica del 1° dicembre 2017 rimangono in funzione sino alla fine della durata del mandato.
 
@@ -179,21 +179,22 @@ I membri della Commissione che sono stati nominati o designati prima dell’entr
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
 [^1]: RS 631.0
-[^2]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
-[^4]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 20177531).
-[^5]: Introdotto dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
-[^6]: Abrogato n. I dell’O del 1° dic. 2017, con effetto dal 1° gen. 2018 (RU 2017 7531).
-[^7]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^4]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^5]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 20177531).
+[^6]: Introdotto dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^7]: Abrogato n. I dell’O del 1° dic. 2017, con effetto dal 1° gen. 2018 (RU 2017 7531).
 [^8]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
-[^9]: Introdotta dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
-[^10]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^9]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^10]: Introdotta dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
 [^11]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
 [^12]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
-[^13]: RS 611.0
-[^14]: RS 611.01
-[^15]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^13]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^14]: RS 611.0
+[^15]: RS 611.01
 [^16]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
 [^17]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
-[^18]: [RU 1992 1330]
-[^19]: Introdotto dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^18]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
+[^19]: [RU 1992 1330]
+[^20]: Introdotto dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7531).
