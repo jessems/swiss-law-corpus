@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2019-07-01"
-source: "https://zh.odat.ch/cc/181.402-105.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/181.402-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -339,7 +339,7 @@ Die Erteilung der Wählbarkeit gemäss Art. 129 Abs. 3 und 131 Abs. 2 KO setzt d
 
 Die ausserordentliche Zulassung zum Pfarramt können Personen beantragen,
 
-- a. die in einer Mitgliedskirche des Schweizerischen Evangelischen Kirchenbundes ordiniert und zum Pfarramt in dieser Kirche zugelassen wurden und über kein Wahlfähigkeitszeugnis gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst verfügen,
+- a. die in einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz[^11] ordiniert und zum Pfarramt in dieser Kirche zugelassen wurden und über kein Wahlfähigkeitszeugnis gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst verfügen,
 - b. die, soweit von dieser Kirche vorgesehen, über die Ordination in einer evangelischen Kirche im Ausland verfügen, die Mitglied der Gemeinschaft Evangelischer Kirchen in Europa GEKE oder der Weltgemeinschaft Reformierter Kirchen WRK ist, und zum Pfarramt in dieser Kirche zugelassen wurden,
 - c. die anstelle eines Studienabschlusses in Theologie an einer universitären Hochschule über eine theologisch-kirchliche Grundausbildung verfügen, die Grundlage für ergänzende Studienleistungen in Theologie an einer universitären Hochschule bilden kann.
 
@@ -363,9 +363,9 @@ Die ausserordentliche Zulassung zum Pfarramt können Personen beantragen,
 
 <sup>1</sup> Für Bewerberinnen und Bewerber gemäss § 31 lit. a und b gelten als Voraussetzungen für die Zulassungen zum Kolloquium:
 
-- a. Studienabschluss in Theologie an der Universität Basel, Bern oder Zürich oder an einer universitären Hochschule, deren Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] als gleichwertig anerkannt ist,
-- b. eine kirchliche Ausbildung, die den Anforderungen des Konkordats betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] entspricht und von diesem als gleichwertig anerkannt ist,
-- c. Ordination durch eine Mitgliedskirche des Schweizerischen Evangelischen Kirchenbundes oder durch eine evangelische Kirche im Ausland, die Mitglied der Gemeinschaft Evangelischer Kirchen in Europa GEKE oder der Weltgemeinschaft Reformierter Kirchen WRK ist, soweit von dieser Kirche eine solche vorgesehen ist,
+- a. Studienabschluss in Theologie an der Universität Basel, Bern oder Zürich oder an einer universitären Hochschule, deren Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^12] als gleichwertig anerkannt ist,
+- b. eine kirchliche Ausbildung, die den Anforderungen des Konkordats betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^12] entspricht und von diesem als gleichwertig anerkannt ist,
+- c. Ordination durch eine Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz[^11] oder durch eine evangelische Kirche im Ausland, die Mitglied der Gemeinschaft Evangelischer Kirchen in Europa GEKE oder der Weltgemeinschaft Reformierter Kirchen WRK ist, soweit von dieser Kirche eine solche vorgesehen ist,
 - d. Zulassung zum Pfarramt in einer Kirche gemäss lit. c,
 - e. Nachweis der persönlichen und fachlichen Eignung für die Ausübung des Pfarrberufs aufgrund einer Abklärung durch die Stelle gemäss § 32 Abs. 1.
 
@@ -384,7 +384,7 @@ Für Bewerberinnen und Bewerber gemäss § 31 lit. c gelten als Voraussetzungen 
 - c. theologisch-kirchliche Grundausbildung, die Grundlage für ergänzende Studienleistungen in Theologie an einer universitären Hochschule bilden kann,
 - d. Kenntnis der neutestamentlichen griechischen und der Grundbegriffe der hebräischen Sprache,
 - e. Studium der Theologie während mindestens vier Semestern an der Theologischen Fakultät der Universität Zürich,
-- f. Bestehen des Ekklesiologisch-praktischen Semesters gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] oder Nachweis von gleichwertigen Leistungen,
+- f. Bestehen des Ekklesiologisch-praktischen Semesters gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^12] oder Nachweis von gleichwertigen Leistungen,
 - g. Bestehen einer Eignungsabklärung.
 
 ###### § 35 Gesuch – a. Unterlagen
@@ -394,7 +394,7 @@ Für Bewerberinnen und Bewerber gemäss § 31 lit. c gelten als Voraussetzungen 
 <sup>2</sup> Dem Gesuch sind beizulegen:
 
 - a. [^7] ein Handlungsfähigkeitszeugnis sowie ein Privatauszug und ein Sonderprivatauszug aus dem Strafregister, alle nicht älter als drei Monate,
-- b. die Bestätigung der Mitgliedschaft in einer evangelischen Kirche, die dem Schweizerischen Evangelischen Kirchenbund, der Gemeinschaft Evangelischer Kirchen in Europa (GEKE) oder der Weltgemeinschaft Reformierter Kirchen (WRK) angehört,
+- b. die Bestätigung der Mitgliedschaft in einer evangelischen Kirche, die der Evangelisch-reformierten Kirche Schweiz[^11], der Gemeinschaft Evangelischer Kirchen in Europa (GEKE) oder der Weltgemeinschaft Reformierter Kirchen (WRK) angehört,
 - c. von Bewerberinnen und Bewerbern gemäss § 31 lit. a und b die Bestätigung des Studienabschlusses in Theologie an der Universität Basel, Bern oder Zürich oder an einer universitären Hochschule, die Bestätigung über die Zulassung zum Pfarramt in einer Kirche gemäss lit. b und die Ordinationsurkunde,
 - d. sämtliche Unterlagen, die geeignet sind, die Erfüllung der Zulassungsvoraussetzungen gemäss §§ 33 und 34 zu belegen,
 - e. ein Lebenslauf,
@@ -424,7 +424,7 @@ Für Bewerberinnen und Bewerber gemäss § 31 lit. c gelten als Voraussetzungen 
 
 ###### § 38 Erlass des Kolloquiums
 
-<sup>1</sup> Der Kirchenrat kann Bewerberinnen und Bewerbern gemäss § 31 lit. a das Kolloquium erlassen, wenn sie in einer Mitgliedskirche des Schweizerischen Evangelischen Kirchenbunds wenigstens sechs Jahre lang als Pfarrerin oder Pfarrer in einer Kirchgemeinde tätig waren. Vorbehalten bleiben Art. 129 Abs. 3 und 131 Abs. 2 KO.
+<sup>1</sup> Der Kirchenrat kann Bewerberinnen und Bewerbern gemäss § 31 lit. a das Kolloquium erlassen, wenn sie in einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz[^11] wenigstens sechs Jahre lang als Pfarrerin oder Pfarrer in einer Kirchgemeinde tätig waren. Vorbehalten bleiben Art. 129 Abs. 3 und 131 Abs. 2 KO.
 
 <sup>2</sup> Der Kirchenrat kann den Erlass des Kolloquiums von der Erfüllung von Auflagen und Bedingungen durch eine Bewerberin oder einen Bewerber abhängig machen, insbesondere eine Beratung oder Begleitung anordnen. Er legt Art, Gegenstand und Dauer einer solchen Beratung oder Begleitung fest.
 
@@ -462,7 +462,7 @@ Für Bewerberinnen und Bewerber gemäss § 31 lit. c gelten als Voraussetzungen 
 <sup>1</sup> Das Kolloquium von Bewerberinnen und Bewerbern gemäss § 31 lit. a und b hat zum Gegenstand:
 
 - a. zürcherische Kirchengeschichte,
-- b. Rechtskunde, insbesondere die Kirchenartikel der Kantonsverfassung[^12], das Kirchengesetz[^10], die Vollzugsverordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^13] sowie die Kirchenordnung,
+- b. Rechtskunde, insbesondere die Kirchenartikel der Kantonsverfassung[^13], das Kirchengesetz[^10], die Vollzugsverordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^14] sowie die Kirchenordnung,
 - c. Auftrag, Aufgaben und Ziele der Landeskirche,
 - d. [^7] Umsetzung des Auftrags der Landeskirche in den Handlungsfeldern gemäss Art. 29 Abs. 1 KO, insbesondere anhand der vom Kirchenrat bezeichneten Unterlagen.
 
@@ -484,7 +484,7 @@ Das Kolloquium von Bewerberinnen und Bewerbern gemäss § 31 lit. c hat zum Gege
 - e. Kirchen- und Theologiegeschichte in Auswahl sowie Konfessionskunde,
 - f. Homiletik,
 - g. zürcherische Kirchengeschichte,
-- h. Rechtskunde, insbesondere die Kirchenartikel der Kantonsverfassung[^12], das Kirchengesetz[^10], die Vollzugsverordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^13] sowie die Kirchenordnung,
+- h. Rechtskunde, insbesondere die Kirchenartikel der Kantonsverfassung[^13], das Kirchengesetz[^10], die Vollzugsverordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^14] sowie die Kirchenordnung,
 - i. Auftrag, Aufgaben und Ziele der Landeskirche,
 - j. [^7] Umsetzung des Auftrags der Landeskirche in den Handlungsfeldern gemäss Art. 29 Abs. 1 KO, insbesondere anhand der vom Kirchenrat bezeichneten Unterlagen.
 
@@ -506,11 +506,11 @@ Das Kolloquium von Bewerberinnen und Bewerbern gemäss § 31 lit. c hat zum Gege
 
 ###### § 46 Lernvikariat
 
-Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquium das Lernvikariat gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] zu bestehen.
+Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquium das Lernvikariat gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^12] zu bestehen.
 
 ###### § 47 Ordination
 
-<sup>1</sup> Bewerberinnen und Bewerber gemäss § 31 lit. a und b, die das Kolloquium bestanden haben und nicht bereits in einer Mitgliedskirche des Schweizerischen Evangelischen Kirchenbundes oder einer evangelischen Kirche im Ausland, die der Gemeinschaft Evangelischer Kirchen in Europa (GEKE) oder der Weltgemeinschaft Reformierter Kirchen (WRK) angehört, ordiniert worden sind, sowie Bewerberinnen und Bewerber gemäss § 31 lit. c, die das Lernvikariat bestanden haben, werden vom Kirchenrat gemäss Art. 108 KO ordiniert.
+<sup>1</sup> Bewerberinnen und Bewerber gemäss § 31 lit. a und b, die das Kolloquium bestanden haben und nicht bereits in einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz[^11] oder einer evangelischen Kirche im Ausland, die der Gemeinschaft Evangelischer Kirchen in Europa (GEKE) oder der Weltgemeinschaft Reformierter Kirchen (WRK) angehört, ordiniert worden sind, sowie Bewerberinnen und Bewerber gemäss § 31 lit. c, die das Lernvikariat bestanden haben, werden vom Kirchenrat gemäss Art. 108 KO ordiniert.
 
 <sup>2</sup> Der Kirchenrat bestimmt den Zeitpunkt der Ordination.
 
@@ -531,8 +531,8 @@ Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquiu
 <sup>2</sup> Voraussetzungen für die Zulassung als Aushilfe sind:
 
 - a. ein schriftliches Gesuch an den Kirchenrat unter Beilage der Nachweise betreffend die Erfüllung der Voraussetzungen gemäss lit. b–e,
-- b. ein Bachelor-Abschluss in Theologie an der Universität Zürich, Basel oder Bern oder an einer universitären Hochschule, deren Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] als gleichwertig anerkannt ist,
-- c. ein als bestanden bewertetes Ekklesiologisch-Praktisches Semester gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] oder Nachweis praktischer Erfahrung, die vom Konkordat als gleichwertig anerkannt ist,
+- b. ein Bachelor-Abschluss in Theologie an der Universität Zürich, Basel oder Bern oder an einer universitären Hochschule, deren Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^12] als gleichwertig anerkannt ist,
+- c. ein als bestanden bewertetes Ekklesiologisch-Praktisches Semester gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^12] oder Nachweis praktischer Erfahrung, die vom Konkordat als gleichwertig anerkannt ist,
 - d. die zur Wahrnehmung der pfarramtlichen Tätigkeit erforderliche persönliche Befähigung,
 - e. die Erfüllung von weiteren vom Kirchenrat im Einzelfall festgelegten Auflagen und Bedingungen.
 
@@ -552,7 +552,7 @@ Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquiu
 
 <sup>1</sup> Die Zuteilung der Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO erfolgt auf die Amtsdauer gemäss Art. 21 Abs. 1 KO.
 
-<sup>2</sup> Für die Zuteilung der Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO ist die Zahl der Mitglieder der Kirchgemeinden massgebend, wie sie die Erhebung der Wohnbevölkerung gemäss § 15 der Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^13] am 31. Dezember des Jahres ausweist, das dem Zuteilungsbeschluss des Kirchenrates vorangeht.
+<sup>2</sup> Für die Zuteilung der Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO ist die Zahl der Mitglieder der Kirchgemeinden massgebend, wie sie die Erhebung der Wohnbevölkerung gemäss § 15 der Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^14] am 31. Dezember des Jahres ausweist, das dem Zuteilungsbeschluss des Kirchenrates vorangeht.
 
 <sup>3</sup> Kirchgemeinden, die sich zwischen dem Zeitpunkt gemäss Abs. 2 und dem Beginn der nächsten Amtsdauer der Pfarrerinnen und Pfarrer zusammenschliessen, werden die Pfarrstellenprozente gemäss Art. 117 Abs. 1 und 2 KO entsprechend dem Anspruch jeder am Zusammenschluss beteiligten Kirchgemeinde im Zeitpunkt gemäss Abs. 2 zugeteilt.
 
@@ -719,7 +719,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 
 ###### § 76 Begriff
 
-<sup>1</sup> Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und §§ 88 Abs. 1, 88 a Abs. 1 und 2 sowie 157 a Abs. 1 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.[^14]
+<sup>1</sup> Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und §§ 88 Abs. 1, 88 a Abs. 1 und 2 sowie 157 a Abs. 1 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.[^15]
 
 <sup>2</sup> Die Einzelvertretung erfolgt als Übernahme eines einzelnen Gottesdienstes oder einer anderen pfarramtlichen Aufgabe im Einzelfall oder als Amtswochenvertretung.
 
@@ -732,7 +732,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 - e. Militär-, Bevölkerungsschutz- und Zivildienstleistung,
 - f. Krankheit und Unfall,
 - g. Bezug eines Freisonntags gemäss § 132 Abs. 1–3 VVO PVO,
-- h. [^14] Weiterbildung gemäss § 155 Abs. 1 VVO PVO,
+- h. [^15] Weiterbildung gemäss § 155 Abs. 1 VVO PVO,
 - i. Retraite des Pfarrkapitels,
 - j. Veranstaltungen der Kirchgemeinde.
 
@@ -746,7 +746,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 
 Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich, so erfolgt sie als Amtswochenvertretung.
 
-###### § 79[^14] Entschädigung
+###### § 79[^15] Entschädigung
 
 <sup>1</sup> Pfarrerinnen und Pfarrer, die eine Einzelvertretung leisten, erhalten eine Pauschalentschädigung.
 
@@ -758,7 +758,7 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 
 ###### § 80 Kostentragung
 
-<sup>1</sup> Die Landeskirche übernimmt die Kosten einer Einzelvertretung bei:[^14]
+<sup>1</sup> Die Landeskirche übernimmt die Kosten einer Einzelvertretung bei:[^15]
 
 - a. [^7] Ferien gemäss § 88 Abs. 3 VVO PVO, soweit es sich um eine Kirchgemeinde handelt, in deren Pfarramt nur eine Person oder zwei Personen tätig sind, die als Ehegatten, eingetragene Partnerinnen oder Partner oder in faktischer Lebensgemeinschaft zusammenleben,
 - b. [^7] bezahltem Urlaub gemäss § 69 Abs. 2 PVO und §§ 92–99 VVO PVO,
@@ -770,55 +770,51 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 - h. Dekaninnen und Dekanen im Rahmen der Entlastung gemäss § 123,
 - i. Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr Amt.
 
-<sup>2</sup> Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in Anspruch nimmt, die Kosten dieser Einzelvertretung.[^15]
+<sup>2</sup> Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in Anspruch nimmt, die Kosten dieser Einzelvertretung.[^16]
 
 # 12. Abschnitt: Lohn[^7]
 
 ## A. Festsetzung des Anfangslohns
 
-###### § 81 Grundsatz
+###### § 81[^11] Grundsatz
 
 <sup>1</sup> Der Anfangslohn von Pfarrerinnen und Pfarrern entspricht Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO.
 
-<sup>2</sup> Die Anrechnung von nutzbarer Erfahrung richtet sich nach §§ 82–85.
+<sup>2</sup> Die Anrechnung von nutzbarer Erfahrung richtet sich nach §§ 82– 85. Sie umfasst höchstens so viele Stufen, wie eine Pfarrerin oder ein Pfarrer im Einzelfall aufgrund der Lohnentwicklung gemäss § 93 erreichen kann.
 
-<sup>3</sup> Zur Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO werden die Stufen hinzugezählt, die gemäss Abs. 2 anrechenbar sind.
+<sup>3</sup> Soweit in einem Jahr keine individuelle Lohnerhöhung gemäss § 52 VVO PVO[^4] gewährt wurde, wird für das betreffende Jahr keine nutzbare Erfahrung angerechnet.
 
-<sup>4</sup> Anhand der Zahl der anrechenbaren Stufen gemäss Abs. 3 wird die Stufe innerhalb der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO bestimmt.
+<sup>4</sup> Zur Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO werden die Stufen hinzugezählt, die gemäss Abs. 2 anrechenbar sind.
 
-###### § 82 Nutzbare Erfahrung – a. Pfarramt und Gesamtkirchliche Dienste
+<sup>5</sup> Anhand der Zahl der anrechenbaren Stufen gemäss Abs. 3 wird die Stufe innerhalb der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO bestimmt.
 
-<sup>1</sup> Für jedes in einem Pfarramt oder in den Gesamtkirchlichen Diensten bis Ende 2011 geleistete Dienstjahr wird eine Stufe angerechnet, wenn die betreffende Tätigkeit im einzelnen Jahr mindestens sechs Monate dauerte.
+###### § 82[^11] Nutzbare Erfahrung – a. Pfarramt und kirchliche Dienste
 
-<sup>2</sup> Für jede ab dem Jahr 2012 in einem Pfarramt oder in den Gesamtkirchlichen Diensten geleistete Tätigkeit, soweit diese im einzelnen Jahr mindestens sechs Monate dauerte, werden jene Stufen angerechnet, die Pfarrerinnen und Pfarrern ab dem Jahr 2012 als individuelle Lohnerhöhung gemäss § 93 im jeweiligen Lohnentwicklungsbereich gewährt wurden.
+<sup>1</sup> Pfarrerinnen und Pfarrer erhalten für jede in einem Pfarramt, einer Kirchgemeinde oder einem anderen Dienst einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz oder in einer mit der Landeskirche verbundenen Institution geleistete Berufstätigkeit, die im einzelnen Jahr mindestens sechs Monate dauerte, jene Stufen angerechnet, die der Lohnentwicklung gemäss § 93 im jeweiligen Lohnentwicklungsbereich entsprechen.
 
-<sup>3</sup> Dienstjahre gemäss Abs. 1 und Tätigkeiten gemäss Abs. 2 mit einem durchschnittlichen Beschäftigungsgrad von 50% und mehr werden voll und bei einem durchschnittlichen Beschäftigungsgrad von weniger als 50% und mehr als 20% zur Hälfte angerechnet. Dienstjahre und Tätigkeiten mit einem durchschnittlichen Beschäftigungsgrad bis 20% werden nicht berücksichtigt.
+<sup>2</sup> ...[^17]
 
-###### § 83 b. Erfahrung in Haus-, Erziehungs- und Betreuungsarbeit
+<sup>3</sup> Berufstätigkeiten gemäss Abs. 1 mit einem durchschnittlichen Beschäftigungsgrad von 50% und mehr werden voll und bei einem durchschnittlichen Beschäftigungsgrad von weniger als 50% und mehr als 20% zur Hälfte angerechnet. Berufstätigkeiten mit einem durchschnittlichen Beschäftigungsgrad bis 20% werden nicht berücksichtigt.
 
-Haben Pfarrerinnen und Pfarrer ihre hauptberufliche Tätigkeit zugunsten von Haus-, Erziehungs- und Betreuungsarbeit während ununterbrochen mindestens eines Jahres aufgegeben, so wird ihnen für diese Zeit während längstens acht Jahren pro Jahr eine Stufe angerechnet.
+###### § 83[^11] b. Erziehungs- oder Betreuungsarbeit
 
-###### § 84 c. Allgemeine Berufserfahrung
+Haben Pfarrerinnen und Pfarrer neben einer beruflichen oder anderweitigen Tätigkeit von höchstens 50% nachweislich während ununterbrochen mindestens eines Jahres Erziehungs- oder Betreuungsarbeit im Umfang von mindestens 50% geleistet, wird ihnen für diese Zeit während längstens acht Jahren pro Jahr eine Stufe angerechnet.
 
-<sup>1</sup> Pfarrerinnen und Pfarrer, die eine nicht pfarramtliche Berufstätigkeit nachweisen, erhalten für diese angerechnet:
+###### § 84[^11] c. Berufserfahrung
 
-- a. zwei Stufen bei Berufstätigkeit von mindestens zwei Jahren mit oder mindestens vier Jahren ohne entsprechende Berufsausbildung,
-- b. vier Stufen bei Berufstätigkeit von mindestens sechs Jahren mit oder mindestens acht Jahren ohne entsprechende Berufsausbildung,
-- c. sechs Stufen bei Berufstätigkeit von mindestens acht Jahren mit oder mindestens zehn Jahren ohne entsprechende Berufsausbildung.
+<sup>1</sup> Pfarrerinnen und Pfarrer, die eine Berufstätigkeit nachweisen, die sie nicht in einem Pfarramt, einer Kirchgemeinde oder einem anderen Dienst einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz oder in einer mit der Landeskirche verbundenen Institution geleistet haben, erhalten für jedes volle Jahr einer solchen Berufstätigkeit eine Stufe angerechnet.
 
 <sup>2</sup> Eine Anrechnung gemäss Abs. 1 erfolgt, wenn das Gesamtpensum der einzelnen Anstellungen mindestens 50% erreichte und die einzelne Anstellung mindestens sechs Monate dauerte.
 
-<sup>3</sup> Nicht berücksichtigt werden Berufsausbildungen, das Lernvikariat gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11], Praktika und vergleichbare Tätigkeiten.
+<sup>3</sup> Die gemäss Abs. 1 und 2 anrechenbaren Berufstätigkeiten werden zusammengerechnet und auf den vollen Monat gerundet.
 
-<sup>4</sup> Sind die Voraussetzungen für die Anrechnung der nutzbaren Erfahrung sowohl gemäss dieser Bestimmung als auch gemäss § 83 erfüllt, so erfolgt die Einstufung nach jener Bestimmung, die für die Pfarrerin oder den Pfarrer günstiger ist.
+<sup>4</sup> Nicht berücksichtigt werden Berufsausbildungen, das Lernvikariat gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^12], Praktika und vergleichbare Tätigkeiten.
 
-###### § 85 d. Berufserfahrung in leitender Stellung
+###### § 85[^11] d. Anrechnungskonkurrenz
 
-Pfarrerinnen und Pfarrer, die eine Berufstätigkeit von mindestens sechs Jahren in leitender Stellung als mittleres oder oberes Kader nachweisen, erhalten zusätzlich zur Einstufung gemäss § 84 zwei Stufen angerechnet.
+Sind die Voraussetzungen gemäss §§ 82–84 für die Anrechnung der nutzbaren Erfahrung gleichzeitig erfüllt, erfolgt die Einstufung nach jener Bestimmung, die für die Pfarrerin oder den Pfarrer günstiger ist.
 
-###### § 86 Ausserordentliche Fälle
-
-In besonderen Fällen können zusätzlich zur Einstufung gemäss §§ 81–85 bis zu vier Stufen angerechnet werden.
+###### § 86[^17]
 
 ###### § 87 Pfarrerinnen und Pfarrer in Institutionen
 
@@ -846,7 +842,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 ###### § 91 Einstufung
 
-<sup>1</sup> Die Einreihung von Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 KO in der massgebenden Lohnklasse richtet sich nach §§ 81–86.
+<sup>1</sup> Die Einreihung von Stellvertreterinnen und Stellvertretern gemäss Art. 121 Abs. 1 KO[^2] in der massgebenden Lohnklasse richtet sich nach §§ 81–85.[^11]
 
 <sup>2</sup> Nehmen Pfarrerinnen und Pfarrer in einer Kirchgemeinde oder in einer Institution die Stellvertretung einer anderen Pfarrerin oder eines anderen Pfarrers dieser Kirchgemeinde oder Institution wahr, so wird diese Stellvertretung entsprechend der Einreihung der eigenen Tätigkeit entschädigt.
 
@@ -858,7 +854,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 <sup>1</sup> Der Lohn von Aushilfen gemäss § 49 beträgt 75% des Betrags von Lohnklasse 16 Stufe 1 gemäss Anhang 3 VVO PVO.[^7]
 
-<sup>2</sup> Eine Anrechnung von nutzbarer Erfahrung gemäss §§ 81–86 erfolgt nicht.
+<sup>2</sup> Eine Anrechnung von nutzbarer Erfahrung gemäss §§ 81–85 erfolgt nicht.[^11]
 
 <sup>3</sup> Eine individuelle Lohnerhöhung gemäss § 93 wird nicht gewährt.
 
@@ -948,7 +944,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 ###### § 100 Regelung
 
-<sup>1</sup> Die Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer, die in der Kirchgemeinde, in der sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in diesen Bestimmungen keine Regelung, so sind die Bestimmungen des Obligationenrechts[^16] über die Miete sinngemäss anwendbar.
+<sup>1</sup> Die Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer, die in der Kirchgemeinde, in der sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in diesen Bestimmungen keine Regelung, so sind die Bestimmungen des Obligationenrechts[^18] über die Miete sinngemäss anwendbar.
 
 <sup>2</sup> Über das Pfarrhaus oder die Pfarrwohnung einschliesslich Autoabstellplätze, Garten und Umgebung wird kein Mietvertag abgeschlossen, wenn
 
@@ -956,7 +952,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 - b. die Voraussetzungen gemäss § 171 Abs. 2 VVO PVO erfüllt sind,
 - c. eine Pfarrerin oder ein Pfarrer bis zum Stellenantritt im Wahlverhältnis oder nach Beendigung des Wahlverhältnisses im Pfarrhaus oder in der Pfarrwohnung der Kirchgemeinde wohnt, in der sie oder er als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 lit. a KO tätig ist.
 
-<sup>3</sup> Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag nach den Bestimmungen des Obligationenrechts[^16]. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen Eigenbedarfs an.
+<sup>3</sup> Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag nach den Bestimmungen des Obligationenrechts[^18]. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen Eigenbedarfs an.
 
 ###### § 101 Dauer
 
@@ -1264,7 +1260,7 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 137 Änderung bisherigen Rechts
 
-Die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011[^4] wird wie folgt geändert: . . .[^17]
+Die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011[^4] wird wie folgt geändert: . . .[^19]
 
 ###### § 138 Inkrafttreten
 
@@ -1286,6 +1282,16 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 - d. das Stellenpensum und der Zusatzdienst (§§ 70–72),
 - e. der Lohn für die Stellvertretung in einer aufgeteilten Pfarrstelle (§ 90 lit. a).
 
+# Übergangsbestimmung zur Änderung vom 14. Juli 2021
+
+(OS 76, 355)
+
+- I. §§ 81–85 sind auf die Festsetzung des Anfangslohns von Pfarrerinnen und Pfarrern gemäss § 4 PVO[^3] anwendbar, die ab dem Inkrafttreten dieser Änderung der Verordnung über das Pfarramt in der Landeskirche in den Dienst der Landeskirche treten.
+- II. Pfarrerinnen und Pfarrer gemäss § 4 PVO, die im Dienst der Landeskirche stehen und deren Anfangslohn nicht gemäss §§ 81–84 festgesetzt wurde, können binnen sechs Monaten ab dem Inkrafttreten dieser Änderung der Verordnung über das Pfarramt in der Landeskirche die Überprüfung ihres Anfangslohns gemäss §§ 81–84 verlangen. Sie legen die hierfür nötigen Nachweise vor.
+- III. Ergibt die Überprüfung des Anfangslohns gemäss Ziff. II eine höhere als die bestehende Einstufung, erfolgt die Anpassung des Lohns rückwirkend auf den Zeitpunkt des Inkrafttretens dieser Änderung der Verordnung über das Pfarramt in der Landeskirche.
+- IV. Ergibt die Überprüfung des Anfangslohns gemäss Ziff. II eine tiefere als die bestehende Einstufung, erfolgt keine Anpassung des Lohns. Individuelle Lohnerhöhungen gemäss § 93, die ab dem Inkrafttreten dieser Änderung der Verordnung über das Pfarramt in der Landeskirche gewährt werden, werden auf die bestehende Einstufung so lange angerechnet, bis diese ausgeglichen ist.
+- V. Ziff. I–IV sind nicht anwendbar auf Pfarrerinnen und Pfarrer, die über die Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 KO und § 26 Abs. 2 lit. b PVO hinaus in einem Pfarramt tätig sind oder Einzelvertretungen gemäss § 76 wahrnehmen.
+
 [^1]: OS 69, 410; Begründung siehe ABl 2014-09-19.
 [^2]: LS 181.10.
 [^3]: LS 181.40.
@@ -1296,13 +1302,15 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 [^8]: Aufgehoben durch B vom 10. April 2019 (OS 74, 264; ABl 2019-04-18). In Kraft seit 1. Juli 2019.
 [^9]: Eingefügt durch B vom 10. April 2019 (OS 74, 264; ABl 2019-04-18). In Kraft seit 1. Juli 2019.
 [^10]: LS 180.1.
-[^11]: LS 181.41.
-[^12]: LS 101.
-[^13]: LS 180.11.
-[^14]: Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
-[^15]: Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^16]: SR 220.
-[^17]: Text siehe OS 69, 451.
-[^18]: LS 161.
-[^19]: LS 181.421.
-[^20]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^11]: Fassung gemäss B vom 14. Juli 2021 (OS 76, 355; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^12]: LS 181.41.
+[^13]: LS 101.
+[^14]: LS 180.11.
+[^15]: Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
+[^16]: Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^17]: Aufgehoben durch B vom 14. Juli 2021 (OS 76, 355; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^18]: SR 220.
+[^19]: Text siehe OS 69, 451.
+[^20]: LS 161.
+[^21]: LS 181.421.
+[^22]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
