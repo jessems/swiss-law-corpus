@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "903.1"
 title: "Gesetz über die wirtschaftliche Landesversorgung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/31603/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/223605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6501"
 format: "pdf"
 ---
 
 903.1
 Gesetz über die wirtschaftliche Landesversorgung (WLG)
-vom 09.02.2012 (Fassung in Kraft getreten am 01.04.2019)
+vom 09.02.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche
@@ -48,7 +48,7 @@ Kantonales Organ für die wirtschaftliche Landesversorgung
 Es wird ein kantonales Organ für die wirtschaftliche Landesversorgung geschaffen (das kantonale Organ), das der für die Wirtschaft zuständigen Direktion 1) (die Direktion) angegliedert ist.
 1)
 
-Heute: Volkswirtschaftsdirektion.
+Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 
 1
 
@@ -85,9 +85,9 @@ a) Polizei;
 b) Feuerwehr;
 c) Amt für Gesundheit;
 d) Kantonsarztamt;
-e) Amt für Bevölkerungsschutz und Militär;
+e) Amt für zivile Sicherheit und Militär;
 f)
-Amt für Landwirtschaft;
+Grangeneuve;
 g) Amt für Wald und Natur;
 h) Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonstierärztin
 oder Kantonstierarzt;
@@ -226,51 +226,61 @@ Beschluss
 09.02.2012
 03.12.2012
 02.04.2019
+05.11.2021
 
 Berührtes Element
 Erlass
 Art. 6
 Art. 6 Abs. 1, g)
+Art. 6 Abs. 1, f)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.05.2012
 01.01.2013
 01.04.2019
+01.01.2022
 
 Quelle (ASF seit 2002)
 2012_015
 2012_115
 2019_023
+2021_144
 
 Inkrafttreten
 01.05.2012
 01.01.2013
+01.01.2022
 01.04.2019
 
 Quelle (ASF seit 2002)
 2012_015
 2012_115
+2021_144
 2019_023
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 6
+Art. 6 Abs. 1, f)
 Art. 6 Abs. 1, g)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
 
 Beschluss
 09.02.2012
 03.12.2012
+05.11.2021
 02.04.2019
 
 6

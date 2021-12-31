@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "903.1"
 title: "Gesetz über die wirtschaftliche Landesversorgung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/31603/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/223605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6501"
 format: "pdf"
 ---
 
 903.1
 Loi sur l'approvisionnement économique du pays (LAE)
-du 09.02.2012 (version entrée en vigueur le 01.04.2019)
+du 09.02.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du
@@ -49,7 +49,7 @@ l'organe cantonal), qui est rattaché à la Direction compétente en matière
 d'économie 1) (ci-après: la Direction).
 1)
 
-Actuellement: Direction de l'économie et de l'emploi.
+Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 
 1
 
@@ -86,9 +86,9 @@ a) la police;
 b) le corps des sapeurs-pompiers;
 c) le Service de la santé publique;
 d) le Service du médecin cantonal;
-e) le Service de la protection de la population et des affaires militaires;
+e) le Service de la sécurité civile et militaire;
 f)
-le Service de l'agriculture;
+Grangeneuve;
 g) le Service des forêts et de la nature;
 h) le Service de la sécurité alimentaire et des affaires vétérinaires, par le
 ou la vétérinaire cantonal-e;
@@ -234,14 +234,17 @@ Elément touché
 09.02.2012
 03.12.2012
 02.04.2019
+05.11.2021
 
 Acte
 Art. 6
 Art. 6 al. 1, g)
+Art. 6 al. 1, f)
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 
@@ -250,6 +253,7 @@ vigueur
 01.05.2012
 01.01.2013
 01.04.2019
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -257,6 +261,7 @@ Entrée en
 vigueur
 01.05.2012
 01.01.2013
+01.01.2022
 01.04.2019
 
 Source (ROF depuis 2002)
@@ -264,11 +269,13 @@ Source (ROF depuis 2002)
 2012_015
 2012_115
 2019_023
+2021_144
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 6
+Art. 6 al. 1, f)
 Art. 6 al. 1, g)
 
 Type de
@@ -276,14 +283,17 @@ modification
 acte de base
 modifié
 modifié
+modifié
 
 Adoption
 09.02.2012
 03.12.2012
+05.11.2021
 02.04.2019
 
 6
 
 2012_015
 2012_115
+2021_144
 2019_023
