@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.445"
 title: "Weisung des Regierungsrates betreffend Beschaffung und Abgabe von Geodaten sowie Nutzung des geografischen Informationssystems"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.445/versions/565/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.445/versions/2084/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Weisung des Regierungsrates betreffend Beschaffung und Abgabe von Geodaten sowie
 
 (Geoinformationsweisung)
 
-vom 30.03.2010 (Stand 01.01.2013)
+vom 30.03.2010 (Stand 01.01.2022)
 
 ###### § 1 Geltungsbereich
 
@@ -23,13 +23,13 @@ vom 30.03.2010 (Stand 01.01.2013)
 
 <sup>2</sup> Die Weisung gilt nicht für die Erhebung und Veröffentlichung von statistischen Daten.
 
-<sup>3</sup> Soweit diese Weisung keine besonderen Bestimmungen für Geoinformationsprojekte enthält, gilt das Reglement des Regierungsrates über den Einsatz der Informatik[^1], insbesondere bezüglich Beschaffung von Hard- und Software sowie Projektablauf.
+<sup>3</sup> Soweit diese Weisung keine besonderen Bestimmungen für Geoinformationsprojekte enthält, gilt die Informatikverordnung (ITV)[^1], insbesondere bezüglich Beschaffung von Hard- und Software sowie Projektablauf.
 
 ###### § 2 Begriffe
 
 <sup>1</sup> Die Bedeutung der in dieser Weisung verwendeten Begriffe entspricht den Definitionen des Bundesgesetzes über die Geoinformation[^2]. \*
 
-###### § 3 Zuständigkeit
+###### § 3 …
 
 ###### § 4 Zentrale Datenabgabestelle
 
@@ -37,9 +37,7 @@ vom 30.03.2010 (Stand 01.01.2013)
 
 <sup>2–3</sup> … \*
 
-###### § 5 Harmonisierung
-
-###### § 6 Geobasisdaten
+###### § 5–6 …
 
 ###### § 7 GIS-Fachstelle
 
@@ -49,75 +47,48 @@ vom 30.03.2010 (Stand 01.01.2013)
 
 <sup>3</sup> Die GIS-Fachstelle ist namentlich zuständig für:
 
-- 1. den Betrieb der Geodaten-Infrastruktur der kantonalen Verwaltung und die Durchführung entsprechender Projekte;
-- 2. die Unterstützung und Beratung der beteiligten Stellen bei Aufbau und Nutzung von Geodaten (Datenmodellierung, Datenerfassung, Beschaffung von Informatikwerkzeugen, Qualitätssicherung);
-- 3. die Bereitstellung eines bedarfsgerechten Ausbildungsangebotes im Bereich Geoinformation in Zusammenarbeit mit dem Personalamt;
-- 4. den regelmässigen Informationsaustausch zwischen dem Amt für Geoinformation und den betroffenen Amtsstellen.
+- 1. den Betrieb der Geodaten-Infrastruktur der kantonalen Verwaltung und die Durchführung entsprechender Projekte
+- 2. die Unterstützung und Beratung der beteiligten Stellen bei Aufbau und Nutzung von Geodaten (Datenmodellierung, Datenerfassung, Beschaffung von Informatikwerkzeugen, Qualitätssicherung)
+- 3. die Bereitstellung eines bedarfsgerechten Ausbildungsangebotes im Bereich Geoinformation in Zusammenarbeit mit dem Personalamt
+- 4. den regelmässigen Informationsaustausch zwischen dem Amt für Geoinformation und den betroffenen Amtsstellen
 
 ###### § 8 Übrige kantonale Stellen
 
 <sup>1</sup> Den Amtsstellen, die mit Geodaten arbeiten, obliegen insbesondere folgende Aufgaben und Pflichten:
 
-- 1. frühzeitige Information der GIS-Fachstelle über neue Projekte im Bereich Geoinformation;
-- 2. koordinierte Beschaffung und Bearbeitung von Geodaten gemäss Projektantrag;
-- 3. Einhaltung der festgelegten Normen und Standards für Geodaten;
-- 4. Sicherstellung der erforderlichen Aktualität und der fachlichen Richtigkeit der Geodaten;
-- 5. Erstellung von Umsetzungsplänen für Geoinformationsprojekte als Grundlage für Budgetierung und Beschaffungsplanung.
+- 1. frühzeitige Information der GIS-Fachstelle über neue Projekte im Bereich Geoinformation
+- 2. koordinierte Beschaffung und Bearbeitung von Geodaten gemäss Projektantrag
+- 3. Einhaltung der festgelegten Normen und Standards für Geodaten
+- 4. Sicherstellung der erforderlichen Aktualität und der fachlichen Richtigkeit der Geodaten
+- 5. Erstellung von Umsetzungsplänen für Geoinformationsprojekte als Grundlage für Budgetierung und Beschaffungsplanung
 
 <sup>2</sup> Jede Amtsstelle mit eigenen Geoinformationsprojekten bezeichnet einen GIS-Koordinator oder eine GIS-Koordinatorin als Anlaufstelle für die GIS-Fachstelle.
 
-###### § 9 Geoinformations-Kommission
-
-<sup>1</sup> Die Geoinformations-Kommission (GeoIK) ist organisatorisch dem Departement für Inneres und Volkswirtschaft angegliedert.
-
-<sup>2</sup> Der Kommission unter der Leitung des Chefs des Amtes für Geoinformation gehören der Chef des Amtes für Informatik sowie drei von der Informatik-Kommission delegierte Personen an.
-
-<sup>3</sup> Die Geoinformations-Kommission ist beratendes und antragstellendes Organ bei der Planung und Realisierung von Vorhaben im Bereich Geoinformation. Sie kann Anforderungen an Projektanträge stellen.
-
-<sup>4</sup> Daneben obliegen der Geoinformations-Kommission folgende Aufgaben:
-
-- 1. Erarbeitung und Überwachung der GIS-Strategie;
-- 2. Aufsicht über die Führung der Geodaten-Infrastruktur der kantonalen Verwaltung;
-- 3. Koordination mit der Informatik-Kommission;
-- 4. \* …
+###### § 9 \* …
 
 ###### § 10 Projektablauf
 
 <sup>1</sup> Geoinformationsprojekte werden von der Amtsstelle mit einem Antrag an die GIS-Fachstelle eingeleitet.
 
-<sup>2</sup> Die GIS-Fachstelle legt im Einzelfall das Projektverfahren fest und leitet den Antrag an die Geoinformations-Kommission weiter.
+<sup>2–3</sup> … \*
 
-<sup>3</sup> Die Geoinformations-Kommission stellt Antrag an die zuständige Entscheidungsinstanz.
-
-###### § 11 Entscheidungsinstanzen
-
-<sup>1</sup> Departementsübergreifende Projekte (Konzernprojekte) sowie Departements- oder Amtsprojekte über 200 000 Franken werden durch den Regierungsrat genehmigt.
-
-<sup>2</sup> Über Departementsprojekte bis 200 000 Franken sowie Amtsprojekte über 50 000 Franken bis 200 000 Franken entscheidet das zuständige Departement im Einvernehmen mit der Geoinformations-Kommission.
-
-<sup>3</sup> Über Amtsprojekte bis 50 000 Franken entscheidet das zuständige Amt im Einvernehmen mit dem Amt für Geoinformation.
-
-<sup>4</sup> Über Amtsprojekte bis 10 000 Franken ohne Koordinationsbedarf mit andern Amtsstellen entscheidet das zuständige Amt und informiert das Amt für Geoinformation.
-
-<sup>5</sup> Massgebend sind die Nettopreise für das Gesamtprojekt ohne Folgekosten.
-
-<sup>6</sup> Projektgenehmigungen erfolgen unter dem Vorbehalt der Budgetgenehmigung durch den Grossen Rat.
+###### § 11 \* …
 
 ###### § 12 Budgetierung
 
 <sup>1</sup> Vom Amt für Geoinformation wird zentral budgetiert:
 
-- 1. Beschaffung der Server-Infrastruktur für das kantonale Geoinformationssystem sowie Betrieb und Datensicherung;
-- 2. Beschaffung und Betrieb von GIS-Standardsoftware;
-- 3. Beschaffung und Betrieb von GIS-Konzernapplikationen;
-- 4. Qualitätsmanagement von Geobasisdaten und Georeferenzdaten gemäss kantonalem Geobasisdaten-Katalog;
-- 5. Koordinationsaufgaben und Projektleitung bei GIS-Konzernprojekten.
+- 1. Beschaffung der Server-Infrastruktur für das kantonale Geoinformationssystem sowie Betrieb und Datensicherung
+- 2. Beschaffung und Betrieb von GIS-Standardsoftware
+- 3. Beschaffung und Betrieb von GIS-Konzernapplikationen
+- 4. Qualitätsmanagement von Geobasisdaten und Georeferenzdaten gemäss kantonalem Geobasisdaten-Katalog
+- 5. Koordinationsaufgaben und Projektleitung bei GIS-Konzernprojekten
 
 <sup>2</sup> Von den zuständigen Ämtern und Dienststellen werden budgetiert:
 
-- 1. Beschaffung und Bereitstellung von Geobasisdaten und Georeferenzdaten im Fachbereich des Amtes gemäss kantonalem Geobasisdaten-Katalog;
-- 2. Nachführung von Geodaten im Fachbereich des Amtes;
-- 3. Fachapplikationen der Amtsstellen.
+- 1. Beschaffung und Bereitstellung von Geobasisdaten und Georeferenzdaten im Fachbereich des Amtes gemäss kantonalem Geobasisdaten-Katalog
+- 2. Nachführung von Geodaten im Fachbereich des Amtes
+- 3. Fachapplikationen der Amtsstellen
 
 ###### § 13 Beteiligung des Amtes für Geoinformation
 
@@ -127,9 +98,7 @@ vom 30.03.2010 (Stand 01.01.2013)
 
 ###### § 14 ...[^3]
 
-###### § 15 Inkrafttreten
-
-<sup>1</sup> Diese Weisung tritt mit der Publikation im Amtsblatt in Kraft.[^4]
+###### § 15 …
 
 ABl. 13/2010
 
@@ -150,10 +119,13 @@ ABl. 13/2010
 | § 5 Abs. 1 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
 | § 6 Abs. 1 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
 | § 6 Abs. 2 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 9 | 14.12.2021 | 01.01.2022 | aufgehoben | ABl. 50/2021 |
 | § 9 Abs. 4, 4. | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 10 Abs. 2 | 14.12.2021 | 01.01.2022 | aufgehoben | ABl. 50/2021 |
+| § 10 Abs. 3 | 14.12.2021 | 01.01.2022 | aufgehoben | ABl. 50/2021 |
+| § 11 | 14.12.2021 | 01.01.2022 | aufgehoben | ABl. 50/2021 |
 | § 13 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
 
-[^1]: 172.31
+[^1]: RB 172.31
 [^2]: SR 510.62
 [^3]: Aufhebung bisherigen Rechtes, ABl. 2010, Seite 847.
-[^4]: In Kraft getreten am 2. April 2010.
