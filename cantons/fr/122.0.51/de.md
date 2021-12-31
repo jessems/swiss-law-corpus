@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.51"
 title: "Verordnung über die Information über die Tätigkeit des Staatsrats und der Kantonsverwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.51/versions/5765/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.51/versions/7105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4338"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Information über die Tätigkeit des Staatsrats und der Kan
 
 (InfoV)
 
-vom 14.12.2010 (Fassung in Kraft getreten am 01.01.2011)
+vom 14.12.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -129,9 +129,9 @@ beschliesst:
 
 <sup>3</sup> Organisationsbestimmungen, die die Direktionen oder die administrativ zugewiesenen Einheiten in Anwendung von Artikel 71 Abs. 2 und 3 SVOG erlassen haben, bleiben vorbehalten.
 
-###### Art. 11 Behörde für Öffentlichkeit und Datenschutz
+###### Art. 11 Behörde für Öffentlichkeit, Datenschutz und Mediation
 
-<sup>1</sup> Die kantonale Behörde für Öffentlichkeit und Datenschutz stellt gemäss der entsprechenden Gesetzgebung die Aufsicht über den Schutz und die Sicherheit von Personendaten bei der Information der Öffentlichkeit sicher.
+<sup>1</sup> Die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation stellt gemäss der entsprechenden Gesetzgebung die Aufsicht über den Schutz und die Sicherheit von Personendaten bei der Information der Öffentlichkeit sicher.
 
 <sup>2</sup> Sie gibt bei Bedarf Weisungen zum Schutz der Personendaten auf Internet heraus.
 
@@ -304,7 +304,7 @@ beschliesst:
 
 ###### Art. 31 Vorbehalt
 
-<sup>1</sup> Die Bestimmungen dieses Abschnitts 2.4 gelten für die Kantonale Behörde für Öffentlichkeit und Datenschutz nur so weit, als sie mit deren unabhängigen Stellung vereinbar sind.
+<sup>1</sup> Die Bestimmungen dieses Abschnitts 2.4 gelten für die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation nur so weit, als sie mit deren unabhängigen Stellung vereinbar sind.
 
 # 3 Direkte Information
 
@@ -428,9 +428,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.12.2010 | Erlass | Grunderlass | 01.01.2011 | 2010_143 |
+| 31.01.2022 | Art. 11 | Titel geändert | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 11 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 31 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.12.2010 | 01.01.2011 | 2010_143 |
+| Art. 11 | Titel geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 11 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 31 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
