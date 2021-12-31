@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2002-703-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-703-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausdehnung der Selbsthilfemassnahmen <br>von Branchen- 
 
 (Verordnung über die Branchen- und <br>Produzentenorganisationen, VBPO**<sup>[^1]</sup>**)
 
-vom 30. Oktober 2002 (Stand am 1. Januar 2020)
+vom 30. Oktober 2002 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -134,7 +134,7 @@ In Anhang 1 sind festgelegt:
 - a. die Massnahmen zur Förderung der Qualität und des Absatzes sowie zur Anpassung der Produktion und des Angebotes an die Erfordernisse des Marktes;
 - b. die Dauer der Massnahmen.
 
-###### Art. 11 Beiträge von Nichtmitgliedern an Branchen- und<br>Produzentenorganisationen
+###### Art. 11 Beiträge von Nichtmitgliedern an Branchen- und <br>Produzentenorganisationen
 
 <sup>1</sup>
 
@@ -221,7 +221,7 @@ Die Administrationsstelle nach Artikel 12 der Milchpreisstützungsverordnung vom
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
 
 # B. Produzentenorganisation Schweizer Bauernverband
 
@@ -244,7 +244,7 @@ Das Bundesamt übermittelt dem SBV auf Anfrage die Adressen der Tierhalter sowie
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
 
 # C. Produzentenorganisation GalloSuisse
 
@@ -270,7 +270,7 @@ Das Bundesamt übermittelt dem GalloSuisse auf Anfrage folgende Daten:
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
 
 # D. Branchenorganisation Emmentaler Switzerland
 
@@ -302,7 +302,7 @@ Die Administrationsstelle nach Artikel 12 MSV übermittelt der ES auf Anfrage fo
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
 
 # E. Branchenorganisation Interprofession du Vacherin Fribourgeois
 
@@ -332,7 +332,7 @@ Die Administrationsstelle nach Artikel 12 MSV übermittelt der IPVF auf Anfrage 
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
 
 # F. Branchenverband Schweizer Reben und Weine
 
@@ -372,7 +372,7 @@ Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2022.
 [^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^8]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5581).
 [^9]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft vom 1. Jan. 2012 (AS 2011 5481)
-[^10]: [AS 1999 459, 2000 2239, 2001 3574]
+[^10]: [AS 1999 459; 2000 2239; 2001 3574]
 [^11]: SR 916.350.2
-[^12]: [AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695 Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
+[^12]: [AS 1998 3205; 2000 187 Art. 22 Abs. 1 Ziff. 23; 2002 4311; 2003 5415. AS 2006 2695 Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
 [^13]: SR 916.140
