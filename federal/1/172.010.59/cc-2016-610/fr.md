@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d'identification et les services d'annuaires de la Confédération (OIAM)"
 short: "OIAM"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-610-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes de gestion des données d’identification et le
 
 (OIAM)
 
-du 19 octobre 2016 (Etat le 1<sup>er</sup> janvier 2021)
+du 19 octobre 2016 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -378,7 +378,7 @@ Remarque préliminaire: pour la signification des astérisques (*), voir l’art
 | 1. Degré de contrôle |  | x |  |
 | 2. Date de la prochaine répétition du contrôle |  | x |  |
 | [tab] g. Données qui ne peuvent être traitées que dans le système IAM exploité par la Base d’aide au commandement de l’armée suisse (art. 5, al. 1, let. c) |  |  |  |
-| 1. Numéro d’assuré AVS (art. 2, al. 1, let. b, LSIA) |  | x | x |
+| 1. Numéro AVS (art. 2, al. 1, let. b, LSIA) |  | x | x |
 | 2. Caractéristiques biométriques personnelles particulières: scan de l’iris, scan des veines, empreinte digitale, empreinte de la main, caractéristiques de la forme du visage et profil de la voix (art. 2*a* LSIA) |  | x |  |
 
 [^1]: RS 172.010
