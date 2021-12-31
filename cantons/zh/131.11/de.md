@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.11"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193113/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24059"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ mung zu einem Geschäft die Abstimmungsfrage bekannt.
 der Gemeinde2 Die Stimmberechtigten erhalten einen vorgedruckten Stimmzetversammlung
 tel und Schreibzeug. Die Versammlungsleitung stellt die Anzahl ausgegebener Stimmzettel fest.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 1
 
@@ -127,7 +127,7 @@ jahres und mit der letzten Jahresrechnung.
 § 14. Verweigert das Budgetorgan die Aufnahme gebundener Aus- Prüfung gebungaben ins Budget, kann der Gemeindevorstand diesen Beschluss beim dener Ausgaben
 Bezirksrat aufsichtsrechtlich überprüfen lassen.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 3
 
@@ -215,7 +215,7 @@ d. der Gesamtbetrag die Wesentlichkeitsgrenze übersteigt.
 3 Die Bildung, Verwendung und Auflösung von Rückstellungen werden über die Aufwand- und Ausgabenkonten verbucht.
 4 Die Vorgänge gemäss Abs. 3 werden im Rückstellungsspiegel erläutert.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 5
 
@@ -309,7 +309,7 @@ ordnungsgemässen Buchführung und Aufbewahrung einzuhalten.
 formationsträger zulässig, namentlich Papier, Bildträger und Daten- a. Zulässigkeit
 träger.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 7
 
@@ -395,7 +395,7 @@ zerischen Prüfungsstandards der EXPERTsuisse*.
 
 *Bezugsquelle: www.expertsuisse.ch. Einsehbar beim Gemeindeamt des Kantons
 Zürich.
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 9
 
@@ -483,7 +483,7 @@ und
 b. die den beteiligten Gemeinden unter der Annahme ihres Zusammenschlusses auf der Grundlage eines rechnerischen Steuerfusses
 gemäss Abs. 2 in den vier Jahren vor dem Zusammenschluss durchschnittlich zugestanden hätten.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 11
 
@@ -561,7 +561,11 @@ seit 1. Januar 2020.
 Kraft seit 1. Januar 2021.
 13 Fassung gemäss RRB vom 26. August 2020 (OS 75, 549; ABl 2020-09-04). In
 Kraft seit 1. Januar 2021.
-1. 1. 21 - 111
+14 Eingefügt durch RRB vom 14. Juli 2021 (OS 76, 539; ABl 2021-07-23). In Kraft
+seit 1. Januar 2022.
+15 Fassung gemäss RRB vom 14. Juli 2021 (OS 76, 539; ABl 2021-07-23). In Kraft
+seit 1. Januar 2022.
+1. 1. 22 - 115
 
 13
 
@@ -710,7 +714,7 @@ Medien
 Film und Kino
 Massenmedien
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 15
 
@@ -803,11 +807,11 @@ Gemeindeverordnung (VGG)
 54
 543
 544
-5441
 545
 545113
 55
 552
+552514
 559
 56
 560
@@ -827,11 +831,11 @@ Leistungen an das Alter
 Familie und Jugend
 Alimentenbevorschussung und -inkasso
 Jugendschutz
-Kinder- und Jugendheime
 Leistungen an Familien
 Kindertagesstätten und Kinderhorte
 Arbeitslosigkeit
 Leistungen an Arbeitslose
+Überbrückungsleistungen für ältere Arbeitslose
 Arbeitslosigkeit, Übriges
 Sozialer Wohnungsbau
 Sozialer Wohnungsbau
@@ -872,7 +876,7 @@ Strassen, Übriges
 Regional- und Agglomerationsverkehr
 Öffentlicher Verkehr, Übriges
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 131.11
 
@@ -1028,7 +1032,7 @@ Fernwärmebetrieb nichtelektrische Energie (Gemeindebetrieb)
 8730
 8731
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 19
 
@@ -1147,7 +1151,7 @@ Sachgruppe Bezeichnung
 1043.2
 1044
 1045
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 Bilanz
 Aktiven
@@ -1198,12 +1202,12 @@ Aktive RA übriger betrieblicher Ertrag
 1072
 10769
 1079
-108
+10815
 1080
 1084
 1086
 1087
-1089
+108915
 109
 1091.013
 1091.077
@@ -1238,12 +1242,12 @@ Verzinsliche Anlagen
 Langfristige Forderungen
 Langfristige derivative Finanzinstrumente
 Übrige langfristige Finanzanlagen
-Sachanlagen Finanzvermögen
+Sach- und immaterielle Anlagen Finanzvermögen
 Grundstücke FV
 Gebäude FV
 Mobilien FV
 Anlagen im Bau FV
-Übrige Sachanlagen FV
+Übrige Sach- und immaterielle Anlagen FV
 Forderungen gegenüber Fonds im Fremdkapital
 Forderungen gegenüber Fonds im Fremdkapital
 Forderung gegenüber Fonds des überkommunalen
@@ -1303,7 +1307,7 @@ Gemeindeverordnung (VGG)
 1441.1–9
 1442
 1442.0
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 131.11
 
@@ -1478,7 +1482,7 @@ Investitionsbeiträge an private Haushalte
 Allgemeiner Haushalt
 Eigenwirtschaftsbetriebe
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 25
 
@@ -1623,7 +1627,7 @@ Gemeindeverordnung (VGG)
 2083
 2084
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 131.11
 
@@ -1699,7 +1703,9 @@ Garantieleistungen
 2910.1–97
 292
 2920
-
+293
+2930
+2930.0
 28
 
 Gemeindeverordnung (VGG)
@@ -1739,12 +1745,12 @@ Wohnraumfonds
 Liegenschaftenfonds
 Rücklagen der Globalbudgetbereiche
 Rücklagen der Globalbudgetbereiche
+Vorfinanzierungen
+Vorfinanzierungen
+Allgemeiner Haushalt
 
 Gemeindeverordnung (VGG)
 
-293
-2930
-2930.0
 2930.1
 2930.2
 2930.3
@@ -1775,14 +1781,13 @@ Gemeindeverordnung (VGG)
 305
 3050
 3052
-
-1. 1. 21 - 111
+3053
+3054
+3055
+1. 1. 22 - 115
 
 131.11
 
-Vorfinanzierungen
-Vorfinanzierungen
-Allgemeiner Haushalt
 Wasserwerk
 Abwasserbeseitigung
 Abfallwirtschaft
@@ -1815,13 +1820,12 @@ Wohnungszulagen
 Arbeitgeberbeiträge (AG)
 AG-Beiträge AHV, IV, EO, ALV, Verwaltungskosten
 AG-Beiträge an Pensionskassen
-
+AG-Beiträge an Unfall- und Personal-Haftpflichtversicherungen
+AG-Beiträge an Familienausgleichskasse
+AG-Beiträge an Krankentaggeldversicherungen
 29
 
 131.11
-3053
-3054
-3055
 3056
 3059
 306
@@ -1832,7 +1836,7 @@ AG-Beiträge an Pensionskassen
 3064
 3069
 309
-3090
+309015
 3091
 3099
 31
@@ -1854,14 +1858,14 @@ AG-Beiträge an Pensionskassen
 3116
 3118
 3119
-
+312
+3120
+313
+3130
 30
 
 Gemeindeverordnung (VGG)
 
-AG-Beiträge an Unfall- und Personal-Haftpflichtversicherungen
-AG-Beiträge an Familienausgleichskasse
-AG-Beiträge an Krankentaggeldversicherungen
 AG-Beiträge an Krankenkassenprämien
 Übrige AG-Beiträge
 Arbeitgeberleistungen
@@ -1872,7 +1876,7 @@ Unfallrenten und Rentenablösungen
 Überbrückungsrenten
 Übrige Arbeitgeberleistungen
 Übriger Personalaufwand
-Aus- und Weiterbildung des Personals
+Aus- und Weiterbildung des eigenen Personals
 Personalwerbung
 Übriger Personalaufwand
 Sach- und übriger Betriebsaufwand
@@ -1895,13 +1899,13 @@ Anschaffung Viehhabe
 Anschaffung medizinische Geräte und Instrumente
 Anschaffung immaterielle Anlagen
 Anschaffung übrige nicht aktivierbare Anlagen
+Ver- und Entsorgung Liegenschaften Verwaltungsvermögen
+Ver- und Entsorgung Liegenschaften VV
+Dienstleistungen und Honorare
+Dienstleistungen Dritter
 
 Gemeindeverordnung (VGG)
 
-312
-3120
-313
-3130
 3131
 3132
 3133
@@ -1934,14 +1938,14 @@ Gemeindeverordnung (VGG)
 317
 3170
 3171
-1. 1. 21 - 111
+318
+3180
+3181
+
+1. 1. 22 - 115
 
 131.11
 
-Ver- und Entsorgung Liegenschaften Verwaltungsvermögen
-Ver- und Entsorgung Liegenschaften VV
-Dienstleistungen und Honorare
-Dienstleistungen Dritter
 Planungen und Projektierungen Dritter
 Honorare externe Berater, Gutachter, Fachexperten usw.
 Informatik-Nutzungsaufwand
@@ -1974,15 +1978,81 @@ Raten für operatives Leasing
 Spesenentschädigungen
 Reisekosten und Spesen
 Exkursionen, Schulreisen und Lager
+Wertberichtigungen auf Forderungen
+Wertberichtigungen auf Forderungen
+Tatsächliche Forderungsverluste
+
 31
 
 131.11
-318
-3180
-3181
-3181.1
-3181.10
-3181.11
+
+Gemeindeverordnung (VGG)
+
+3181.115
+
+Prämienverbilligungen: Abschreibung und Erlass von
+Rückerstattungsforderungen
+Abschreibung von Rückerstattungsforderungen KVGPrämien an EL- und Beihilfeempfänger (zu Unrecht
+bezogene Leistungen)
+Erlass von Rückerstattungsforderungen KVG-Prämien
+an EL- und Beihilfeempfänger (zu Unrecht bezogene
+Leistungen)
+Abschreibung von Rückerstattungsforderungen KVGPrämien aus Nachlass an EL- und Beihilfeempfänger
+(rechtmässig bezogene Leistungen)
+Zusatzleistungen: Abschreibung und Erlass von Rückerstattungsforderungen
+Abschreibung von Rückerstattungsforderungen Ergänzungsleistungen (zu Unrecht bezogene Leistungen)
+Abschreibung von Rückerstattungsforderungen Ergänzungsleistungen (rechtmässig bezogene Leistungen aus
+Nachlass)
+Abschreibung von Rückerstattungsforderungen
+EL-Krankheits- und Behinderungskosten (zu Unrecht
+bezogene Leistungen)
+Abschreibung von Rückerstattungsforderungen
+EL-Krankheits- und Behinderungskosten (rechtmässig
+bezogene Leistungen aus Nachlass)
+Abschreibung und Erlass von Rückerstattungsforderungen
+Beihilfen
+Abschreibung und Erlass von Rückerstattungsforderungen
+kantonalrechtliche Zuschüsse
+Abschreibung und Erlass von Rückerstattungsforderungen
+Gemeindezuschüsse
+Erlass von Rückerstattungsforderungen Ergänzungsleistungen (zu Unrecht bezogene Leistungen)
+Erlass von Rückerstattungsforderungen EL-Krankheitsund Behinderungskosten (zu Unrecht bezogene
+Leistungen)
+Überbrückungsleistungen für ältere Arbeitslose: Abschreibung und Erlass von Rückerstattungsforderungen
+Abschreibung von Rückerstattungsforderungen Überbrückungsleistungen
+Abschreibung von Rückerstattungsforderungen
+ÜL-Krankheits- und Behinderungskosten
+
+3181.1015
+
+3181.1115
+
+3181.1314
+
+3181.214
+3181.2014
+3181.2114
+
+3181.2214
+
+3181.2314
+
+3181.2414
+3181.2514
+3181.2614
+3181.2814
+3181.2914
+
+3181.614
+3181.6014
+3181.6214
+
+32
+
+Gemeindeverordnung (VGG)
+
+3181.6814
+3181.6914
 31913
 3190
 3192
@@ -2011,18 +2081,15 @@ Exkursionen, Schulreisen und Lager
 332
 3320
 3320.0
+3320.1
+3320.9
+3321
+1. 1. 22 - 115
 
-32
+131.11
 
-Gemeindeverordnung (VGG)
-
-Wertberichtigungen auf Forderungen
-Wertberichtigungen auf Forderungen
-Tatsächliche Forderungsverluste
-Prämienverbilligungen, Zusatzleistungen: Abschreibung
-und Erlass von Rückerstattungsforderungen
-Abschreibung von Rückerstattungsforderungen
-Erlass von Rückerstattungsforderungen
+Erlass von Rückerstattungsforderungen Überbrückungsleistungen
+Erlass von Rückerstattungsforderungen ÜL-Krankheitsund Behinderungskosten
 Übriger Betriebsaufwand
 Schadenersatzleistungen
 Abgeltung von Rechten
@@ -2053,12 +2120,13 @@ Ausserplanmässige Abschreibungen übrige Sachanlagen VV
 Abschreibungen immaterielle Anlagen
 Planmässige Abschreibungen immaterielle Anlagen
 Planmässige Abschreibungen Software
+Planmässige Abschreibungen Lizenzen, Nutzungsrechte,
+Markenrechte
+Planmässige Abschreibungen übrige immaterielle Anlagen
+Ausserplanmässige Abschreibungen immaterielle Anlagen
+33
 
-Gemeindeverordnung (VGG)
-
-3320.1
-3320.9
-3321
+131.11
 3321.0
 3321.1
 3321.7
@@ -2073,12 +2141,12 @@ Gemeindeverordnung (VGG)
 3410.0
 3410.1
 3410.9
-3411
+341115
 3411.0
 3411.4
 3411.6
-3411.9
-3419
+3411.915
+341915
 342
 3420
 343
@@ -2090,14 +2158,12 @@ Gemeindeverordnung (VGG)
 3440.011
 3440.1
 3440.2
-1. 1. 21 - 111
+344115
+3441.0
+34
 
-131.11
+Gemeindeverordnung (VGG)
 
-Planmässige Abschreibungen Lizenzen, Nutzungsrechte,
-Markenrechte
-Planmässige Abschreibungen übrige immaterielle Anlagen
-Ausserplanmässige Abschreibungen immaterielle Anlagen
 Ausserplanmässige Abschreibungen Software
 Ausserplanmässige Abschreibungen Lizenzen, Nutzungsrechte, Markenrechte
 Ausserplanmässige Abschreibungen immaterielle Anlagen
@@ -2114,12 +2180,14 @@ Realisierte Verluste auf Finanzanlagen FV
 Realisierte Verluste auf Aktien und Anteilscheinen FV
 Realisierte Verluste auf verzinslichen Anlagen FV
 Realisierte Verluste auf übrigen Finanzanlagen
-Realisierte Verluste auf Sachanlagen FV
+Realisierte Verluste auf Sach- und immateriellen
+Anlagen FV
 Realisierte Verluste auf Grundstücken FV
 Realisierte Verluste auf Gebäuden FV
 Realisierte Verluste auf Mobilien FV
-Realisierte Verluste auf übrigen Sachanlagen FV
-Kursverluste Fremdwährungen
+Realisierte Verluste auf übrigen Sach- und immateriellen
+Anlagen FV
+Übrige realisierte Verluste aus Finanzvermögen
 Kapitalbeschaffungs- und -verwaltungskosten
 Kapitalbeschaffung und -verwaltung
 Liegenschaftenaufwand Finanzvermögen
@@ -2131,15 +2199,15 @@ Wertberichtigungen Finanzanlagen FV
 Wertberichtigungen übrige Finanzanlagen FV
 Wertberichtigungen Darlehen FV
 Wertberichtigungen Beteiligungen FV
-33
+Wertberichtigungen Sach- und immaterielle Anlagen FV
+Wertberichtigungen Grundstücke FV
 
-131.11
-3441
-3441.0
+Gemeindeverordnung (VGG)
+
 3441.4
 3441.6
 3441.7
-3441.9
+3441.915
 34913
 3499
 3499.1
@@ -2169,17 +2237,18 @@ Wertberichtigungen Beteiligungen FV
 3621.50
 3621.6
 3621.63
+3638
+3630
 
-34
+1. 1. 22 - 115
 
-Gemeindeverordnung (VGG)
+131.11
 
-Wertberichtigungen Sachanlagen FV
-Wertberichtigungen Grundstücke FV
 Wertberichtigungen Gebäude FV
 Wertberichtigungen Mobilien FV
 Wertberichtigungen Anlagen im Bau FV
-Wertberichtigungen übrige Sachanlagen FV
+Wertberichtigungen übrige Sach- und immaterielle
+Anlagen FV
 Übriger Finanzaufwand
 Übriger Finanzaufwand
 Vergütungszinsen auf Steuern
@@ -2209,11 +2278,12 @@ Finanzausgleichsbeiträge an Kanton
 Ressourcenausgleichsbeiträge
 Lastenausgleichsbeiträge an Kanton
 Rückerstattung individuelle Sonderlastenausgleichsbeiträge
+Beiträge an öffentliche Gemeinwesen und Dritte
+Beiträge an den Bund
 
-Gemeindeverordnung (VGG)
+35
 
-3638
-3630
+131.11
 3631
 3632
 3633
@@ -2240,16 +2310,15 @@ Gemeindeverordnung (VGG)
 3637.31
 3637.34
 3637.35
+3637.614
+3637.6014
+3637.6214
 3638
-364
-3640
-3640.0
-1. 1. 21 - 111
 
-131.11
+36
 
-Beiträge an öffentliche Gemeinwesen und Dritte
-Beiträge an den Bund
+Gemeindeverordnung (VGG)
+
 Beiträge an Kantone und Konkordate
 Beiträge an Gemeinden und Zweckverbände
 Beiträge an öffentliche Sozialversicherungen
@@ -2280,13 +2349,17 @@ Gesetzliche wirtschaftliche Hilfe an ausländische
 Staatsangehörige ohne Kostenersatz
 Gesetzliche wirtschaftliche Hilfe an ausländische
 Staatsangehörige mit vollem Kostenersatz
+Überbrückungsleistungen für ältere Arbeitslose: Beiträge
+an private Haushalte
+Überbrückungsleistungen
+ÜL-Krankheits- und Behinderungskosten
 Beiträge an das Ausland
-Wertberichtigungen Darlehen VV
-Wertberichtigungen Darlehen VV
-Wertberichtigungen Darlehen VV an den Bund
-35
 
-131.11
+Gemeindeverordnung (VGG)
+
+364
+3640
+3640.0
 3640.1
 3640.2
 3640.3
@@ -2307,15 +2380,16 @@ Wertberichtigungen Darlehen VV an den Bund
 3650.7
 3650.8
 366
-3660
+366015
 3660.0
-3660.1
-3660.2
 
-36
+1. 1. 22 - 115
 
-Gemeindeverordnung (VGG)
+131.11
 
+Wertberichtigungen Darlehen VV
+Wertberichtigungen Darlehen VV
+Wertberichtigungen Darlehen VV an den Bund
 Wertberichtigungen Darlehen VV an Kantone und
 Konkordate
 Wertberichtigungen Darlehen VV an Gemeinden und
@@ -2345,23 +2419,22 @@ Wertberichtigungen Beteiligungen VV an privaten
 Haushalten
 Wertberichtigungen Beteiligungen VV im Ausland
 Abschreibungen Investitionsbeiträge
-Planmässige Abschreibung Investitionsbeiträge
+Planmässige Abschreibungen Investitionsbeiträge
 Planmässige Abschreibungen Investitionsbeiträge an den
 Bund
-Planmässige Abschreibungen Investitionsbeiträge
-an Kantone und Konkordate
-Planmässige Abschreibungen Investitionsbeiträge
-an Gemeinden und Zweckverbände
 
-Gemeindeverordnung (VGG)
+37
 
+131.11
+3660.1
+3660.2
 3660.3
 3660.4
 3660.5
 3660.6
 3660.7
 3660.8
-3661
+366115
 3661.0
 3661.1
 3661.2
@@ -2375,14 +2448,14 @@ Gemeindeverordnung (VGG)
 36913
 3690
 37
-370
-3700
-3701
+38
 
-1. 1. 21 - 111
+Gemeindeverordnung (VGG)
 
-131.11
-
+Planmässige Abschreibungen Investitionsbeiträge
+an Kantone und Konkordate
+Planmässige Abschreibungen Investitionsbeiträge
+an Gemeinden und Zweckverbände
 Planmässige Abschreibungen Investitionsbeiträge
 an öffentliche Sozialversicherungen
 Planmässige Abschreibungen Investitionsbeiträge
@@ -2395,7 +2468,7 @@ Planmässige Abschreibungen Investitionsbeiträge
 an private Haushalte
 Planmässige Abschreibungen Investitionsbeiträge an das
 Ausland
-Ausserplanmässige Abschreibung Investitionsbeiträge
+Ausserplanmässige Abschreibungen Investitionsbeiträge
 Ausserplanmässige Abschreibungen Investitionsbeiträge
 an den Bund
 Ausserplanmässige Abschreibungen Investitionsbeiträge
@@ -2419,13 +2492,12 @@ an Anlagen im Bau
 Übriger Transferaufwand
 Übriger Transferaufwand
 Durchlaufende Beiträge
-Durchlaufende Beiträge
-Durchlaufende Beiträge an den Bund
-Durchlaufende Beiträge an Kantone und Konkordate
 
-37
+Gemeindeverordnung (VGG)
 
-131.11
+370
+3700
+3701
 3702
 3703
 3704
@@ -2454,13 +2526,13 @@ Durchlaufende Beiträge an Kantone und Konkordate
 3950
 398
 3980
-399
-3990
+1. 1. 22 - 115
 
-38
+131.11
 
-Gemeindeverordnung (VGG)
-
+Durchlaufende Beiträge
+Durchlaufende Beiträge an den Bund
+Durchlaufende Beiträge an Kantone und Konkordate
 Durchlaufende Beiträge an Gemeinden und Zweckverbände
 Durchlaufende Beiträge an öffentliche Sozialversicherungen
 Durchlaufende Beiträge an öffentliche Unternehmungen
@@ -2491,10 +2563,17 @@ Planmässige und ausserplanmässige Abschreibungen
 Interne Verrechnung von planmässigen und ausserplanmässigen Abschreibungen
 Übertragungen
 Interne Übertragungen
-Übrige interne Verrechnungen
-Übrige interne Verrechnungen
+39
+
+131.11
 
 Gemeindeverordnung (VGG)
+
+399
+3990
+
+Übrige interne Verrechnungen
+Übrige interne Verrechnungen
 
 4
 40
@@ -2504,32 +2583,6 @@ Gemeindeverordnung (VGG)
 4000.1
 4000.2
 4000.4
-4000.5
-4000.613
-4001
-4001.0
-4001.1
-4001.2
-4001.4
-4001.5
-4002
-4008
-4009
-401
-4010
-4010.0
-4010.1
-4010.2
-4010.4
-4010.5
-4010.613
-4011
-4011.0
-4011.1
-
-1. 1. 21 - 111
-
-131.11
 
 Ertrag
 Fiskalertrag
@@ -2566,13 +2619,34 @@ Passive Steuerausscheidungen Gewinnsteuern juristische
 Personen
 Anrechnung ausländischer Quellensteuern juristische
 Personen
-Kapitalsteuern juristische Personen
-Kapitalsteuern juristische Personen Rechnungsjahr
-Kapitalsteuern juristische Personen früherer Jahre
 
-39
+4000.5
+4000.613
+4001
+4001.0
+4001.1
+4001.2
+4001.4
+4001.5
+4002
+4008
+4009
+401
+4010
+4010.0
+4010.1
+4010.2
+4010.4
+4010.5
+4010.613
 
-131.11
+40
+
+Gemeindeverordnung (VGG)
+
+4011
+4011.0
+4011.1
 4011.2
 4011.4
 4011.5
@@ -2605,14 +2679,14 @@ Kapitalsteuern juristische Personen früherer Jahre
 4221
 423
 4230
-4231
-424
-4240
 
-40
+1. 1. 22 - 115
 
-Gemeindeverordnung (VGG)
+131.11
 
+Kapitalsteuern juristische Personen
+Kapitalsteuern juristische Personen Rechnungsjahr
+Kapitalsteuern juristische Personen früherer Jahre
 Nachsteuern Kapitalsteuern juristische Personen
 Aktive Steuerausscheidungen Kapitalsteuern juristische
 Personen
@@ -2647,12 +2721,13 @@ Taxen und Kostgelder
 Vergütung für besondere Leistungen
 Schul- und Kursgelder
 Schulgelder
-Kursgelder
-Benützungsgebühren und Dienstleistungen
-Benützungsgebühren und Dienstleistungen
 
-Gemeindeverordnung (VGG)
+41
 
+131.11
+4231
+424
+4240
 425
 4250
 426
@@ -2661,6 +2736,69 @@ Gemeindeverordnung (VGG)
 4270
 429
 4290
+4290.114
+4290.1114
+
+4290.1314
+
+4290.214
+4290.2014
+
+4290.2114
+
+4290.2214
+
+4290.2314
+
+4290.2414
+4290.2514
+
+42
+
+Gemeindeverordnung (VGG)
+
+Kursgelder
+Benützungsgebühren und Dienstleistungen
+Benützungsgebühren und Dienstleistungen
+Erlös aus Verkäufen
+Verkäufe
+Rückerstattungen
+Rückerstattungen und Kostenbeteiligungen Dritter
+Bussen
+Bussen
+Übrige Entgelte
+Übrige Entgelte
+Prämienverbilligungen: Eingang abgeschriebener Rückerstattungsforderungen
+Nachzahlung abgeschriebener Rückerstattungsforderungen KVG-Prämien von EL- und Beihilfeempfänger
+(zu Unrecht bezogene Leistungen)
+Nachzahlung abgeschriebener Rückerstattungsforderungen KVG-Prämien von EL-Empfänger (rechtmässig
+bezogene Leistungen aus Nachlass)
+Zusatzleistungen: Eingang abgeschriebener Rückerstattungsforderungen
+Nachzahlung abgeschriebener Rückerstattungsforderungen Ergänzungsleistungen (zu Unrecht bezogene
+Leistungen)
+Nachzahlung abgeschriebener Rückerstattungsforderungen Ergänzungsleistungen (rechtmässig bezogene
+Leistungen aus Nachlass)
+Nachzahlung abgeschriebener Rückerstattungsforderungen EL-Krankheits- und Behinderungskosten
+(zu Unrecht bezogene Leistungen)
+Nachzahlung abgeschriebener Rückerstattungsforderungen EL-Krankheits- und Behinderungskosten
+(rechtmässig bezogene Leistungen aus Nachlass)
+Nachzahlung abgeschriebener Rückerstattungsforderungen Beihilfen (zu Unrecht bezogene Leistungen)
+Nachzahlung abgeschriebener Rückerstattungsforderungen kantonalrechtliche Zuschüsse (zu Unrecht
+bezogene Leistungen)
+
+Gemeindeverordnung (VGG)
+
+4290.2614
+
+4290.2714
+
+4290.2814
+
+4290.2914
+
+4290.614
+4290.6014
+4290.6214
 4313
 43013
 4300
@@ -2681,26 +2819,22 @@ Gemeindeverordnung (VGG)
 4400
 4401
 4401.1
-4402
-4409
-441
-4410
-4410.0
-4410.1
-4410.9
-
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 131.11
 
-Erlös aus Verkäufen
-Verkäufe
-Rückerstattungen
-Rückerstattungen und Kostenbeteiligungen Dritter
-Bussen
-Bussen
-Übrige Entgelte
-Übrige Entgelte
+Nachzahlung abgeschriebener Rückerstattungsforderungen Gemeindezuschüsse (zu Unrecht bezogene
+Leistungen)
+Nachzahlung abgeschriebener Rückerstattungsforderungen Beihilfen (rechtmässig bezogene Leistungen aus
+Nachlass)
+Nachzahlung abgeschriebener Rückerstattungsforderungen kantonalrechtliche Zuschüsse (rechtmässig
+bezogene Leistungen aus Nachlass)
+Nachzahlung abgeschriebener Rückerstattungsforderungen Gemeindezuschüsse (rechtmässig bezogene
+Leistungen)
+Überbrückungsleistungen für ältere Arbeitslose: Eingang
+abgeschriebener Rückerstattungsforderungen
+Nachzahlung abgeschriebener Rückerstattungsforderungen Überbrückungsleistungen
+Nachzahlung abgeschriebener Rückerstattungsforderungen ÜL-Krankheits- und Behinderungskosten
 Übrige Erträge
 Übrige betriebliche Erträge
 Honorare privatärztlicher Tätigkeit
@@ -2722,23 +2856,21 @@ Zinsertrag
 Zinsen flüssige Mittel
 Zinsen Forderungen und Kontokorrente
 Zinsen auf Steuerforderungen
-Zinsen Finanzanlagen
-Übrige Zinsen von Finanzvermögen
-Realisierte Gewinne FV
-Gewinne aus Verkäufen von Finanzanlagen FV
-Gewinne aus Verkäufen von Aktien und Anteilscheinen
-FV
-Gewinne aus Verkäufen von verzinslichen Anlagen FV
-Gewinne aus Verkäufen von übrigen Finanzanlagen FV
-
-41
+43
 
 131.11
-4411
+4402
+4409
+441
+4410
+4410.0
+4410.1
+4410.9
+441115
 4411.0
 4411.4
 4411.6
-4411.9
+4411.915
 4419
 442
 4420
@@ -2755,27 +2887,29 @@ Gewinne aus Verkäufen von übrigen Finanzanlagen FV
 444311
 4443.011
 4443.411
-444911
+444915
 4449.611
-4449.911
+4449.915
 445
-4450
-4451
-446
-4460
-4461
-4462
-4463
-4468
-42
+
+44
 
 Gemeindeverordnung (VGG)
 
-Gewinne aus Verkäufen von Sachanlagen FV
+Zinsen Finanzanlagen
+Übrige Zinsen von Finanzvermögen
+Realisierte Gewinne FV
+Gewinne aus Verkäufen von Finanzanlagen FV
+Gewinne aus Verkäufen von Aktien und Anteilscheinen
+FV
+Gewinne aus Verkäufen von verzinslichen Anlagen FV
+Gewinne aus Verkäufen von übrigen Finanzanlagen FV
+Gewinne aus Verkäufen von Sach- und immateriellen
+Anlagen FV
 Gewinne aus Verkäufen von Grundstücken FV
 Gewinne aus Verkäufen von Gebäuden FV
 Gewinne aus Verkäufen von Mobilien FV
-Gewinne aus Verkäufen von übrigen Sachanlagen FV
+Gewinne aus Verkäufen von übrigen Sach- und immateriellen Anlagen FV
 Übrige realisierte Gewinne aus Finanzvermögen FV
 Beteiligungsertrag Finanzvermögen
 Dividenden
@@ -2792,24 +2926,24 @@ Wertberichtigungen Beteiligungen FV
 Wertberichtigungen Liegenschaften FV
 Wertberichtigungen Grundstücke FV
 Wertberichtigungen Gebäude FV
-Wertberichtigungen übrige Sachanlagen FV
+Wertberichtigungen übrige Sach- und immaterielle
+Anlagen FV
 Wertberichtigungen Mobilien FV
-Wertberichtigungen übrige Sachanlagen FV
+Wertberichtigungen übrige Sach- und immaterielle
+Anlagen FV
 Finanzertrag aus Darlehen und Beteiligungen des
 Verwaltungsvermögens
-Erträge aus Darlehen VV
-Erträge aus Beteiligungen VV ohne öffentliche Unternehmungen
-Finanzertrag von öffentlichen Unternehmungen (VV)
-Öffentliche Betriebe des Bundes
-Öffentliche Unternehmen der Kantone mit öffentlichrechtlicher Rechtsform, Konkordate
-Zweckverbände, selbstständige und unselbstständige
-Gemeindebetriebe
-Öffentliche Unternehmen als Aktiengesellschaft oder
-andere privatrechtliche Organisationsform
-Öffentliche Unternehmungen im Ausland
 
 Gemeindeverordnung (VGG)
 
+4450
+4451
+446
+4460
+4461
+4462
+4463
+4468
 4469
 447
 4470
@@ -2835,21 +2969,20 @@ Gemeindeverordnung (VGG)
 4600.5
 4601
 4601.0
-4601.1
-4601.2
-4601.9
-4602
-4603
-4604
-4618
-4610
-4611
-4612
-
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 131.11
 
+Erträge aus Darlehen VV
+Erträge aus Beteiligungen VV ohne öffentliche Unternehmungen
+Finanzertrag von öffentlichen Unternehmungen (VV)
+Öffentliche Betriebe des Bundes
+Öffentliche Unternehmen der Kantone mit öffentlichrechtlicher Rechtsform, Konkordate
+Zweckverbände, selbstständige und unselbstständige
+Gemeindebetriebe
+Öffentliche Unternehmen als Aktiengesellschaft oder
+andere privatrechtliche Organisationsform
+Öffentliche Unternehmungen im Ausland
 Übrige öffentliche Unternehmungen
 Liegenschaftenertrag Verwaltungsvermögen
 Pacht- und Mietzinse Liegenschaften VV
@@ -2876,23 +3009,19 @@ Anteil an Bundeserträgen
 Anteil am Ertrag eidg. Mineralölsteuer
 Anteil an Kantonserträgen und Konkordaten
 Anteil am Ertrag kantonaler Steuern
-Anteil am Ertrag kantonaler Regalien und Konzessionen
-Anteil an kantonalen Gebühren
-Anteil an übrigen kantonalen Erträgen
-Anteil an Erträgen von Gemeinden und Zweckverbänden
-Anteil an Erträgen öffentlicher Sozialversicherungsanstalten
-Anteil an Erträgen öffentlicher Unternehmungen
-Entschädigungen von öffentlichen Gemeinwesen
-Entschädigungen vom Bund
-Entschädigungen von Kantonen und Konkordaten
-Entschädigungen von Gemeinden und Zweckverbänden
-
-43
+45
 
 131.11
-
-Gemeindeverordnung (VGG)
-
+4601.1
+4601.2
+4601.9
+4602
+4603
+4604
+4618
+4610
+4611
+4612
 4613
 4614
 462
@@ -2908,7 +3037,27 @@ Gemeindeverordnung (VGG)
 4630
 4631
 4631.3
+4631.31
+4631.35
+4632
+4632.3
+4632.31
+4632.35
 
+46
+
+Gemeindeverordnung (VGG)
+
+Anteil am Ertrag kantonaler Regalien und Konzessionen
+Anteil an kantonalen Gebühren
+Anteil an übrigen kantonalen Erträgen
+Anteil an Erträgen von Gemeinden und Zweckverbänden
+Anteil an Erträgen öffentlicher Sozialversicherungsanstalten
+Anteil an Erträgen öffentlicher Unternehmungen
+Entschädigungen von öffentlichen Gemeinwesen
+Entschädigungen vom Bund
+Entschädigungen von Kantonen und Konkordaten
+Entschädigungen von Gemeinden und Zweckverbänden
 Entschädigungen von öffentlichen Sozialversicherungen
 Entschädigungen von öffentlichen Unternehmungen
 Finanz- und Lastenausgleich
@@ -2934,6 +3083,37 @@ Kostenerstattungen von Gemeinden für schweizerische
 Staatsangehörige mit vollem Kostenersatz
 Kostenerstattungen von Gemeinden für ausländische
 Staatsangehörige mit vollem Kostenersatz
+
+Gemeindeverordnung (VGG)
+
+4633
+4634
+4635
+4636
+4637
+4637.1
+4637.10
+4637.1115
+4637.1215
+4637.1314
+4637.2
+4637.2015
+4637.2115
+4637.2215
+4637.2315
+4637.2415
+4637.2515
+4637.2615
+4637.2714
+4637.2814
+4637.2914
+4637.3
+4637.30
+
+1. 1. 22 - 115
+
+131.11
+
 Beiträge von öffentlichen Sozialversicherungen
 Beiträge von öffentlichen Unternehmungen
 Beiträge von privaten Unternehmungen
@@ -2942,75 +3122,49 @@ Beiträge von privaten Haushalten
 Prämienverbilligungen: Rückerstattungen Dritter
 Durch Sozialhilfeempfänger rückerstattete Prämien; IPV,
 RDP und weitere nachträgliche Erträge
-Durch EL-Bezüger rückerstattete Prämien
-Durch BH-Bezüger rückerstattete Prämien
+Durch EL-Bezüger rückerstattete Prämien (zu Unrecht
+bezogene KVG-Prämien)
+Durch BH-Bezüger rückerstattete Prämien (zu Unrecht
+bezogene KVG-Prämien)
+Durch EL-Bezüger rückerstattete Prämien (rechtmässig
+bezogene KVG-Prämien aus Nachlass)
 Zusatzleistungen: Rückerstattungen Dritter
-
-4631.31
-4631.35
-4632
-4632.3
-4632.31
-4632.35
-4633
-4634
-4635
-4636
-4637
-4637.1
-4637.10
-4637.11
-4637.12
-4637.2
-44
-
-Gemeindeverordnung (VGG)
-
-4637.20
-4637.21
-4637.22
-4637.23
-4637.24
-4637.25
-4637.26
-4637.3
-4637.30
-4637.31
-4637.34
-4637.35
-4638
-46913
-4690
-4699
-4699.1
-47
-470
-4700
-4701
-4702
-4703
-4704
-4705
-4706
-4707
-4708
-1. 1. 21 - 111
-
-131.11
-
-Rückerstattungen Ergänzungsleistungen zur IV
-Rückerstattungen Ergänzungsleistungen zur AHV
-Rückerstattungen EL-Krankheits- und Behinderungskosten (zur IV)
-Rückerstattungen EL-Krankheits- und Behinderungskosten (zur AHV)
-Rückerstattungen Beihilfen
+Rückerstattungen Ergänzungsleistungen (zu Unrecht
+bezogene Leistungen)
+Rückerstattungen Ergänzungsleistungen
+(rechtmässig bezogene Leistungen aus Nachlass)
+Rückerstattungen EL-Krankheits- und Behinderungskosten (zu Unrecht bezogene Leistungen)
+Rückerstattungen EL-Krankheits- und Behinderungskosten (rechtmässig bezogene Leistungen aus Nachlass)
+Rückerstattungen Beihilfen (zu Unrecht bezogene
+Leistungen)
 Rückerstattungen kantonalrechtliche Zuschüsse
-Rückerstattungen Gemeindezuschüsse
+(zu Unrecht bezogene Leistungen)
+Rückerstattungen Gemeindezuschüsse (zu Unrecht
+bezogene Leistungen)
+Rückerstattungen Beihilfen (rechtmässig bezogene
+Leistungen aus Nachlass)
+Rückerstattungen kantonalrechtliche Zuschüsse
+(rechtmässig bezogene Leistungen aus Nachlass)
+Rückerstattungen Gemeindezuschüsse (rechtmässig
+bezogene Leistungen)
 Gesetzliche wirtschaftliche Hilfe: Rückerstattungen
 Dritter
 Rückerstattungen Dritter für schweizerische Staatsangehörige ohne Kostenersatz
+
+47
+
+131.11
+
+Gemeindeverordnung (VGG)
+
+4637.31
+
 Rückerstattungen Dritter für schweizerische Staatsangehörige mit vollem Kostenersatz
 Rückerstattungen Dritter für ausländische Staatsangehörige ohne Kostenersatz
 Rückerstattungen Dritter für ausländische Staatsangehörige mit vollem Kostenersatz
+Überbrückungsleistungen für ältere Arbeitslose: Rückerstattungen Dritter
+Rückerstattungen Überbrückungsleistungen
+Rückerstattungen ÜL-Krankheits- und Behinderungskosten
 Beiträge aus dem Ausland
 Übriger Transferertrag
 Übriger Transferertrag
@@ -3028,29 +3182,6 @@ Durchlaufende Beiträge von privaten Organisationen
 ohne Erwerbszweck
 Durchlaufende Beiträge von privaten Haushalten
 Durchlaufende Beiträge aus dem Ausland
-45
-
-131.11
-48
-489
-4892
-4893
-4894
-49
-490
-4900
-491
-4910
-492
-4920
-
-Gemeindeverordnung (VGG)
-
-498
-4980
-499
-4990
-
 Ausserordentlicher Ertrag
 Entnahmen aus dem Eigenkapital
 Entnahmen aus Rücklagen der Globalbudgetbereiche
@@ -3058,6 +3189,53 @@ Entnahmen aus Vorfinanzierungen des EK
 Entnahmen aus finanzpolitischer Reserve
 Interne Verrechnungen
 Material- und Warenbezüge
+
+4637.34
+4637.35
+4637.614
+4637.6014
+4637.6214
+4638
+46913
+4690
+4699
+4699.1
+47
+470
+4700
+4701
+4702
+4703
+4704
+4705
+4706
+4707
+4708
+48
+489
+4892
+4893
+4894
+49
+490
+
+48
+
+Gemeindeverordnung (VGG)
+
+4900
+491
+4910
+492
+4920
+
+131.11
+
+498
+4980
+499
+4990
+
 Interne Verrechnung von Material- und Warenbezügen
 Dienstleistungen
 Interne Verrechnung von Dienstleistungen
@@ -3084,6 +3262,13 @@ Interne Übertragungen
 502
 5020
 503
+5030
+504
+5040
+505
+5050
+506
+5060
 
 Investitionsrechnung Verwaltungsvermögen
 Investitionsausgaben
@@ -3095,6 +3280,13 @@ Strassen und Verkehrswege
 Wasserbau
 Wasserbau
 Übriger Tiefbau
+Übrige Tiefbauten
+Hochbauten
+Hochbauten
+Waldungen
+Waldungen
+Mobilien
+Mobilien
 
 493
 4930
@@ -3103,17 +3295,11 @@ Wasserbau
 495
 4950
 
-46
+1. 1. 22 - 115
 
-Gemeindeverordnung (VGG)
+49
 
-5030
-504
-5040
-505
-5050
-506
-5060
+131.11
 509
 5090
 5113
@@ -3140,17 +3326,17 @@ Gemeindeverordnung (VGG)
 521013
 529
 5290
-1. 1. 21 - 111
+54
+540
+5400
+541
+5410
+542
+5420
+50
 
-131.11
+Gemeindeverordnung (VGG)
 
-Übrige Tiefbauten
-Hochbauten
-Hochbauten
-Waldungen
-Waldungen
-Mobilien
-Mobilien
 Übrige Sachanlagen
 Übrige Sachanlagen
 Investitionsausgaben auf Rechnung Dritter
@@ -3182,20 +3368,20 @@ Lizenzen, Nutzungsrechte, Markenrechte
 Lizenzen, Nutzungsrechte, Markenrechte
 Übrige immaterielle Anlagen
 Übrige immaterielle Anlagen
-47
+Darlehen
+Bund
+Darlehen an den Bund
+Kantone und Konkordate
+Darlehen an Kantone und Konkordate
+Gemeinden und Zweckverbände
+Darlehen an Gemeinden und Zweckverbände
 
-131.11
-54
-540
-5400
-541
-5410
-542
-5420
+Gemeindeverordnung (VGG)
+
 543
 5430
 544
-5440
+544015
 545
 5450
 546
@@ -3221,21 +3407,21 @@ Lizenzen, Nutzungsrechte, Markenrechte
 5560
 557
 5570
-48
+558
+5580
+56
+560
+5600
+561
+5610
+1. 1. 22 - 115
 
-Gemeindeverordnung (VGG)
+131.11
 
-Darlehen
-Bund
-Darlehen an den Bund
-Kantone und Konkordate
-Darlehen an Kantone und Konkordate
-Gemeinden und Zweckverbände
-Darlehen an Gemeinden und Zweckverbände
 Öffentliche Sozialversicherungen
 Darlehen an öffentliche Sozialversicherungen
 Öffentliche Unternehmungen
-Darlehen an öffentlichen Unternehmungen
+Darlehen an öffentliche Unternehmungen
 Private Unternehmungen
 Darlehen an private Unternehmungen
 Private Organisationen ohne Erwerbszweck
@@ -3261,16 +3447,16 @@ Private Organisationen ohne Erwerbszweck
 Beteiligungen an privaten Organisationen ohne Erwerbszweck
 Private Haushalte
 Beteiligungen an privaten Haushalten
+Ausland
+Beteiligungen im Ausland
+Eigene Investitionsbeiträge
+Bund
+Investitionsbeiträge an den Bund
+Kantone und Konkordate
+Investitionsbeiträge an Kantone und Konkordate
+51
 
-Gemeindeverordnung (VGG)
-
-558
-5580
-56
-560
-5600
-561
-5610
+131.11
 562
 5620
 563
@@ -3296,18 +3482,16 @@ Gemeindeverordnung (VGG)
 5730
 574
 5740
+575
+5750
+576
+5760
+577
+5770
+52
 
-1. 1. 21 - 111
+Gemeindeverordnung (VGG)
 
-131.11
-
-Ausland
-Beteiligungen im Ausland
-Eigene Investitionsbeiträge
-Bund
-Investitionsbeiträge an den Bund
-Kantone und Konkordate
-Investitionsbeiträge an Kantone und Konkordate
 Gemeinden und Zweckverbände
 Investitionsbeiträge an Gemeinden und Zweckverbände
 Öffentliche Sozialversicherungen
@@ -3336,29 +3520,23 @@ und Zweckverbände
 Durchlaufende Investitionsbeiträge an öffentliche Sozialversicherungen
 Öffentliche Unternehmungen
 Durchlaufende Investitionsbeiträge an öffentliche Unternehmungen
-
-49
-
-131.11
-575
-5750
-
-Gemeindeverordnung (VGG)
-
-577
-5770
-578
-5780
-59
-590
-5900
-
 Private Unternehmungen
 Durchlaufende Investitionsbeiträge an private Unternehmungen
 Private Organisationen ohne Erwerbszweck
 Durchlaufende Investitionsbeiträge an private Organisationen ohne Erwerbszweck
 Private Haushalte
 Durchlaufende Investitionsbeiträge an private Haushalte
+
+Gemeindeverordnung (VGG)
+
+131.11
+
+578
+5780
+59
+590
+5900
+
 Ausland
 Durchlaufende Investitionsbeiträge an das Ausland
 Übertrag an Bilanz
@@ -3383,10 +3561,7 @@ Passivierte Einnahmen
 6060
 609
 6090
-61
-610
-6100
-61113
+6115
 
 Investitionseinnahmen
 Übertragung von Sachanlagen in das Finanzvermögen
@@ -3406,24 +3581,35 @@ Investitionseinnahmen
 Übertragung von Mobilien ins FV
 Übertragung übrige Sachanlagen
 Übertragung von übrigen Sachanlagen ins FV
-Rückerstattungen
+Rückerstattungen von Investitionsausgaben auf Rechnung
+Dritter
 Grundstücke
 Rückerstattungen Dritter für Investitionen in Grundstücke
 Strassen und Verkehrswege
+Rückerstattungen Dritter für Investitionen in Strassen
+und Verkehrswege
+Wasserbau
+Rückerstattungen Dritter für Investitionen in Wasserbau
+Übriger Tiefbau
+Rückerstattungen Dritter für Investitionen in übrigen
+Tiefbau
+Hochbauten
 
-576
-5760
-
-50
-
-Gemeindeverordnung (VGG)
-
+610
+6100
+61113
 611013
 612
 6120
 613
 6130
 614
+
+1. 1. 22 - 115
+
+53
+
+131.11
 6140
 615
 6150
@@ -3450,18 +3636,17 @@ Gemeindeverordnung (VGG)
 6330
 634
 6340
-1. 1. 21 - 111
+635
+6350
+636
+6360
+637
+6370
+6379
+54
 
-131.11
+Gemeindeverordnung (VGG)
 
-Rückerstattungen Dritter für Investitionen in Strassen
-und Verkehrswege
-Wasserbau
-Rückerstattungen Dritter für Investitionen in Wasserbau
-Übriger Tiefbau
-Rückerstattungen Dritter für Investitionen in übrigen
-Tiefbau
-Hochbauten
 Rückerstattungen Dritter für Investitionen in Hochbauten
 Waldungen
 Rückerstattungen Dritter für Investitionen in Waldungen
@@ -3490,16 +3675,17 @@ Investitionsbeiträge von Gemeinden und Zweckverbänden
 Investitionsbeiträge von öffentlichen Sozialversicherungen
 Öffentliche Unternehmungen
 Investitionsbeiträge von öffentlichen Unternehmungen
-51
+Private Unternehmungen
+Investitionsbeiträge von privaten Unternehmungen
+Private Organisationen ohne Erwerbszweck
+Investitionsbeiträge von privaten Organisationen ohne
+Erwerbszweck
+Private Haushalte
+Investitionsbeiträge von privaten Haushalten
+Entnahmen aus Fonds
 
-131.11
-635
-6350
-636
-6360
-637
-6370
-6379
+Gemeindeverordnung (VGG)
+
 638
 6380
 64
@@ -3525,19 +3711,16 @@ Investitionsbeiträge von öffentlichen Unternehmungen
 650
 6500
 651
+6510
+652
+6520
+653
+6530
+654
+1. 1. 22 - 115
 
-52
+131.11
 
-Gemeindeverordnung (VGG)
-
-Private Unternehmungen
-Investitionsbeiträge von privaten Unternehmungen
-Private Organisationen ohne Erwerbszweck
-Investitionsbeiträge von privaten Organisationen ohne
-Erwerbszweck
-Private Haushalte
-Investitionsbeiträge von privaten Haushalten
-Entnahmen aus Fonds
 Ausland
 Investitionsbeiträge aus dem Ausland
 Rückzahlung von Darlehen
@@ -3564,15 +3747,17 @@ Rückzahlung von Darlehen an das Ausland
 Bund
 Übertragung von Beteiligungen am Bund ins FV
 Kantone und Konkordate
+Übertragung von Beteiligungen an Kantonen und
+Konkordaten ins FV
+Gemeinden und Zweckverbände
+Übertragung von Beteiligungen an Gemeinden und
+Zweckverbänden ins FV
+Öffentliche Sozialversicherungen
+Übertragung von Beteiligungen an öffentlichen Sozialversicherungen ins FV
+Öffentliche Unternehmungen
+55
 
-Gemeindeverordnung (VGG)
-
-6510
-652
-6520
-653
-6530
-654
+131.11
 6540
 655
 6550
@@ -3594,19 +3779,17 @@ Gemeindeverordnung (VGG)
 664
 6640
 665
+6650
+666
+6660
+667
+6670
+668
+6680
+56
 
-1. 1. 21 - 111
+Gemeindeverordnung (VGG)
 
-131.11
-
-Übertragung von Beteiligungen an Kantonen und
-Konkordaten ins FV
-Gemeinden und Zweckverbände
-Übertragung von Beteiligungen an Gemeinden und
-Zweckverbänden ins FV
-Öffentliche Sozialversicherungen
-Übertragung von Beteiligungen an öffentlichen Sozialversicherungen ins FV
-Öffentliche Unternehmungen
 Übertragung von Beteiligungen an öffentlichen Unternehmungen ins FV
 Private Unternehmungen
 Übertragung von Beteiligungen an privaten Unternehmungen ins FV
@@ -3633,43 +3816,6 @@ Sozialversicherungen
 Rückzahlung von Investitionsbeiträgen an öffentliche
 Unternehmungen
 Private Unternehmungen
-
-53
-
-131.11
-6650
-666
-6660
-667
-6670
-668
-6680
-67
-670
-6700
-671
-6710
-672
-6720
-673
-6730
-674
-6740
-675
-6750
-676
-6760
-677
-6770
-678
-6780
-69
-690
-6900
-54
-
-Gemeindeverordnung (VGG)
-
 Rückzahlung von Investitionsbeiträgen an private Unternehmungen
 Private Organisationen ohne Erwerbszweck
 Rückzahlung von Investitionsbeiträgen an private Organisationen ohne Erwerbszweck
@@ -3677,6 +3823,23 @@ Private Haushalte
 Rückzahlung von Investitionsbeiträgen an private Haushalte
 Ausland
 Rückzahlung von Investitionsbeiträgen an das Ausland
+
+Gemeindeverordnung (VGG)
+
+67
+670
+6700
+671
+6710
+
+131.11
+
+678
+6780
+69
+690
+6900
+
 Durchlaufende Investitionsbeiträge
 Bund
 Durchlaufende Investitionsbeiträge vom Bund
@@ -3705,8 +3868,6 @@ Durchlaufende Investitionsbeiträge aus dem Ausland
 Aktivierungen
 Aktivierte Ausgaben
 
-Gemeindeverordnung (VGG)
-
 7
 70
 700
@@ -3714,6 +3875,34 @@ Gemeindeverordnung (VGG)
 704
 7040
 706
+
+Investitionsrechnung Finanzvermögen
+Ausgaben für Sachanlagen des Finanzvermögens
+Investitionen in Sachanlagen
+Grundstücke
+Investitionen in Grundstücke
+Gebäude
+Investitionen in Gebäude
+Mobilien
+
+672
+6720
+673
+6730
+674
+6740
+675
+6750
+676
+6760
+677
+6770
+
+1. 1. 22 - 115
+
+57
+
+131.11
 7060
 709
 7090
@@ -3735,19 +3924,18 @@ Gemeindeverordnung (VGG)
 7500
 754
 7540
+756
+7560
+759
+7590
+77
+770
+7700
 
-1. 1. 21 - 111
+58
 
-131.11
+Gemeindeverordnung (VGG)
 
-Investitionsrechnung Finanzvermögen
-Ausgaben für Sachanlagen des Finanzvermögens
-Investitionen in Sachanlagen
-Grundstücke
-Investitionen in Grundstücke
-Gebäude
-Investitionen in Gebäude
-Mobilien
 Investitionen in Mobilien
 Übrige Sachanlagen
 Investitionen in übrige Sachanlagen
@@ -3775,22 +3963,6 @@ Grundstücke
 Übertragung von Grundstücken aus dem VV
 Gebäude
 Übertragung von Gebäuden aus dem VV
-
-55
-
-131.11
-756
-7560
-759
-7590
-77
-
-Gemeindeverordnung (VGG)
-
-79
-799
-7990
-
 Mobilien
 Übertragung von Mobilien aus dem VV
 Übrige Sachanlagen
@@ -3800,6 +3972,18 @@ in die Erfolgsrechnung
 Grundstücke
 Übertragung von realisierten Gewinnen aus Grundstücken
 in die Erfolgsrechnung
+
+Gemeindeverordnung (VGG)
+
+774
+7740
+
+131.11
+
+79
+799
+7990
+
 Gebäude
 Übertragung von realisierten Gewinnen aus Gebäuden
 in die Erfolgsrechnung
@@ -3829,6 +4013,14 @@ Abgang Sachanlagen FV
 824
 8240
 826
+8260
+829
+8290
+85
+850
+8500
+854
+8540
 
 Einnahmen für Sachanlagen des Finanzvermögens
 Verkauf von Sachanlagen
@@ -3846,40 +4038,6 @@ Beiträge Dritter für Grundstücke
 Gebäude
 Beiträge Dritter für Gebäude
 Mobilien
-
-770
-7700
-774
-7740
-776
-7760
-779
-7790
-
-56
-
-Gemeindeverordnung (VGG)
-
-8260
-829
-8290
-85
-850
-8500
-854
-8540
-856
-8560
-859
-8590
-87
-
-131.11
-
-89
-899
-8990
-
 Beiträge Dritter für Mobilien
 Übrige Sachanlagen
 Beiträge Dritter für übrige Sachanlagen
@@ -3888,6 +4046,29 @@ Grundstücke
 Übertragung von Grundstücken ins VV
 Gebäude
 Übertragung von Gebäuden ins VV
+
+776
+7760
+779
+7790
+
+1. 1. 22 - 115
+
+59
+
+131.11
+856
+8560
+859
+8590
+87
+
+Gemeindeverordnung (VGG)
+
+89
+899
+8990
+
 Mobilien
 Übertragung von Mobilien ins VV
 Übrige Sachanlagen
@@ -3932,13 +4113,11 @@ Aufwandüberschuss
 879
 8790
 
-1. 1. 21 - 111
-
-57
-
-131.11
+60
 
 Gemeindeverordnung (VGG)
+
+131.11
 
 Anhang 2
 1. Bewertung Finanzvermögen
@@ -3973,11 +4152,13 @@ zum kapitalisierten Ertragswert.
 8.
 9.
 
-58
+1. 1. 22 - 115
 
-Gemeindeverordnung (VGG)
+61
 
 131.11
+
+Gemeindeverordnung (VGG)
 
 2. Steuerertrag und Kennzahlen zum Haushaltsgleichgewicht
 2.1 Massgebender Steuerertrag
@@ -4009,13 +4190,11 @@ Eigenkapitalquote (in %) =
 (299 + 294 + 2961) × 100
 2 – 209 – 290 – 291 – 292 – 293
 
-1. 1. 21 - 111
-
-59
-
-131.11
+62
 
 Gemeindeverordnung (VGG)
+
+131.11
 
 2.4 Investitionsanteil
 Investitionsanteil (in %) = Bruttoinvestitionen × 100
@@ -4045,7 +4224,9 @@ Zinsbelastungsanteil (in %) =
 (340 – 440) × 100
 40 + 41 + 42 + 43 + 44 + 45 + 46
 
-60
+1. 1. 22 - 115
+
+63
 
 131.11
 
@@ -4074,9 +4255,7 @@ Einwohnerbestand
 Der Einwohnerbestand richtet sich nach der Einwohnerzahl gemäss § 8 lit. e des Finanzausgleichsgesetzes vom 12. Juli 20104 und § 1
 FAV5.
 
-1. 1. 21 - 111
-
-61
+64
 
 131.11
 
@@ -4128,7 +4307,7 @@ Verkehrsanlagen
 27. Betriebseinrichtungen (Installationen, BKP-Nr. 3)
 28. Umgebung (BKP-Nr. 4)
 
-62
+1. 1. 22 - 115
 
 Nutzungsdauern
 Mindest- erweiterter
@@ -4167,10 +4346,14 @@ Standard
 20
 20
 
-Gemeindeverordnung (VGG)
-Anlagekategorien
+65
 
 131.11
+
+Gemeindeverordnung (VGG)
+
+Anlagekategorien
+
 Nutzungsdauern
 Mindest- erweiterter
 standard
@@ -4233,14 +4416,11 @@ BKP-Nr. 9)
 BKP = Baukostenplan
 WBFV = Wohnbauförderungsverordnung vom 1. Juni 2005
 
-1. 1. 21 - 111
-
-63
+66
 
 131.11
 
 Gemeindeverordnung (VGG)
-
 Anlagekategorien
 
 B.
@@ -4310,13 +4490,15 @@ gem. Anlage
 F. Investitionsbeiträge – Beiträge von Dritten (Einnahmen)
 Anschlussgebühren
 
-64
+1. 1. 22 - 115
 
 40
 
-Gemeindeverordnung (VGG)
+67
 
 131.11
+
+Gemeindeverordnung (VGG)
 
 4.2 Bereichsspezifische Anlagekategorien und Nutzungsdauern
 A. Branchenregelungen
@@ -4355,8 +4537,8 @@ Empfehlung zur Finanzierung der Wasserversorgung
 
 –
 
-Alters-, Kranken- und Pflegeheime, Alterswohnungen
-Koordinationsgruppe Langzeitpflege Schweiz, KGL
+Alters-, Kranken- und Pflegeheime, Alterswohnungen15
+CURAVIVA Schweiz
 Handbuch Anlagebuchhaltung für Alters- und Pflegeheime
 
 –
@@ -4366,18 +4548,26 @@ H+ Die Spitäler der Schweiz
 Betriebliches Rechnungswesen im Spital
 
 * Einsehbar beim Gemeindeamt des Kantons Zürich.
-1. 1. 21 - 111
 
-65
+68
 
 131.11
-–
 
 Gemeindeverordnung (VGG)
+
+–
 
 Ambulante Krankenpflege (Spitex)
 Spitex Verband Schweiz
 Finanzmanual, Das Handbuch zum Rechnungswesen
+
+–
+
+Sonderschulen14
+Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren
+(SODK)
+IVSE-Richtlinie zur Leistungsabgeltung und zur Kostenrechnung
+(IVSE-Richtlinie LAKORE)
 
 B. Nach kantonalem Recht
 Für die nachstehenden Aufgabenbereiche können die aufgeführten Anlagekategorien und Nutzungsdauern angewendet werden:
@@ -4417,6 +4607,7 @@ Abgestufter Entschuldungsbeitrag (in Fr.)
 
 (
 
-66
+1. 1. 22 - 115
 
 )
+69
