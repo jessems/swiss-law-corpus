@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren des Bundesamtes <br>für Lebensmittelsicherhei
 
 (Gebührenverordnung BLV)**<sup>[^1]</sup>**
 
-vom 30. Oktober 1985 (Stand am 1. Januar 2020)
+vom 30. Oktober 1985 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -29,13 +29,13 @@ verordnet:
 
 ###### Art. 1[^11] Geltungsbereich
 
-Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des Bundesamtes für Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^12] in den Bereichen Tiergesundheit, Lebensmittel, Tierschutz sowie im Verkehr mit Tieren und Pflanzen geschützter Arten.
+Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV) in den Bereichen Tiergesundheit, Lebensmittel, Tierschutz und Zulassung von Pflanzenschutzmitteln sowie im Verkehr mit Tieren und Pflanzen geschützter Arten.
 
-###### Art. 2[^13] Anwendbarkeit der Allgemeinen Gebührenverordnung
+###### Art. 2[^12] Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^14] (AllgGebV).
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^13] (AllgGebV).
 
-###### Art. 3[^15] Gebührenbemessung
+###### Art. 3[^14] Gebührenbemessung
 
 <sup>1</sup> Die Gebühr wird nach den Ansätzen im 2. Kapitel bemessen. Soweit ein Gebührenrahmen besteht, wird die Gebühr nach Zeitaufwand und unter Berücksichtigung des finanziellen Interesses der gebührenpflichtigen Person bemessen.
 
@@ -43,9 +43,9 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 <sup>3</sup> Für die Berechnung nach Zeitaufwand gilt ein Stundenansatz von 140 Franken.
 
-###### Art. 4[^16] Gebührenzuschlag
+###### Art. 4[^15] Gebührenzuschlag
 
-Das BLV kann für Verfügungen und Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit einen Zuschlag bis zu 50 Prozent der Gebühr erheben.
+Das BLV[^16] kann für Verfügungen und Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit einen Zuschlag bis zu 50 Prozent der Gebühr erheben.
 
 ###### Art. 5[^17] Auslagen
 
@@ -217,6 +217,8 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 | b. für leitende amtliche Tierärztinnen und Tierärzte | 2500.– |
 | c. für amtliche Fachexpertinnen und Fachexperten | 2500.– |
 | d.[^63] für amtliche Fachassistentinnen und Fachassistente Schlachttier- und Fleischuntersuchung | 1000.– |
+| [tab] |  |
+| [tab] |  |
 | e.[^64] für amtliche Fachassistentinnen und Fachassistenten <br>für weitere Aufgaben | 1000.– |
 
 <sup>2</sup> Es erhebt für die Prüfung folgende Gebühren:
@@ -246,18 +248,37 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 
 <sup>2</sup> Übernimmt das BLV die Aufgaben eines Kantons, der selbst nicht mit dem Informationssystem E-Tierversuche arbeitet, so beträgt die Gebühr das Zweifache des Betrages nach Absatz 1.
 
+## 10. Abschnitt:[^68] Zulassung von Pflanzenschutzmitteln
+
+###### Art. 24c
+
+Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010<sup>[^69]</sup> (PSMV) folgende Gebühren:
+
+|  | Fr. |
+|---|---|
+| a. Behandlung eines Gesuchs um Bewilligung eines Pflanzen-schutzmittels, für das Unterlagen nach den Anhängen 5 und 6 PSMV eingereicht werden müssen (Art. 21 Abs. 1–5 PSMV) | <br>2500.– |
+| b. Behandlung eines Gesuchs um Bewilligung eines Pflanzen-schutzmittels, für das sämtliche Unterlagen nach Anhang 6 PSMV eingereicht werden müssen (Art. 21 Abs. 1–4 PSMV) | <br>1400.– |
+| c. Behandlung eines Gesuchs um Bewilligung eines Pflanzen-schutzmittels, für das nur ein Teil der Unterlagen nach Anhang 6 PSMV eingereicht werden muss (Art. 21 Abs. 7 PSMV) | 400.– bis 1000.– |
+| d. Erteilung einer Bewilligung unter Verwendung von Daten einer früheren Gesuchstellerin für ein identisches Pflanzen-schutzmittel mit Zustimmung der früheren Gesuchstellerin (Art. 22 PSMV) | 400.– |
+| e. Versuche und Analysen im Rahmen der Prüfung eines Gesuchs (Art. 24 Abs. 3 PSMV): |  |
+| 1. chemische und physikalisch-chemische Analysen | 30.– bis 500.– |
+| 2. biologische Versuche | 1900.– bis 11 000.– |
+| f. Ausstellung von Zertifikaten (Art. 20 PSMV) | 60.– |
+| g. Erteilung einer Verkaufserlaubnis (Art. 43 PSMV) | 200.– |
+| h. Bearbeitung eines Zulassungsgesuches für im Ausland zugelassene Pflanzenschutzmittel, die in der Schweiz bewilligten Pflanzenschutzmitteln entsprechen (Art. 36 Abs. 3 PSMV) | 50.– |
+
 # 3. Kapitel: Schlussbestimmungen
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^68];
-- 2. der Gebührentarif vom 1. April 1972[^69] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
+- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^70];
+- 2. der Gebührentarif vom 1. April 1972[^71] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
 
 ###### Art. 26 Übergangsbestimmung
 
-Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^70].
+Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^72].
 
 ###### Art. 27 Inkrafttreten
 
@@ -275,12 +296,12 @@ Anhang
 [^8]: SR 0.916.026.81
 [^9]: SR 0.916.443.961.41
 [^10]: Fassung gemäss Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^11]: Fassung gemäss Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
-[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^13]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
-[^14]: SR 172.041.1
+[^11]: Fassung gemäss Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^12]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
+[^13]: SR 172.041.1
+[^14]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
 [^15]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
-[^16]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^17]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
 [^18]: SR 172.041.1
 [^19]: [AS 1997 167. AS 2009 6137 Ziff. II 2]. Siehe heute: die Art. 8l-8t der Regierungs- und Verwaltungsorganisationsverordnung vom vom 25. Nov. 1998 (SR 172.010.1).
@@ -315,7 +336,7 @@ Anhang
 [^48]: Fassung gemäss Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
 [^49]: SR 916.443.10
 [^50]: SR 916.443.11
-[^51]: [AS 1959 1103, 1962 279 1229, 1964 595, 1968 111 1615, 1971 70, 1973 133 320, 1974 1, 1976 2699, 1977 1413 Ziff. I und II 2155, 1979 1287, 1982 938, 1984 394 1285, 1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3, 1993 820 Anhang Ziff. 1 1565 Art. 13 Abs. 1 2812, 1994 2 269 364, 1995 3 3867 Anhang Ziff. 8 5067, 1997 230 299, 1998 726, 2000 419 Anhang Ziff. 1 2953. AS 2001 2197 Anhang Ziff. I 2]
+[^51]: [AS 1959 1103; 1962 279, 1229; 1964 595; 1968 111, 1615; 1971 70; 1973 133, 320; 1974 1; 1976 2699; 1977 1413 Ziff. I und II, 2155; 1979 1287; 1982 938; 1984 394, 1285; 1986 193, 2091; 1987 941; 1988 7; 1989 8, 1217; 1990 102, 1736; 1991 1075, 1078, 1145, 1380, 1642; 1992 3; 1993 820 Anhang Ziff. 1, 1565 Art. 13 Abs. 1, 2812; 1994 2, 269, 364; 1995 3, 3867 Anhang Ziff. 8, 5067; 1997 230, 299; 1998 726; 2000 419 Anhang Ziff. 1, 2953. AS 2001 2197 Anhang Ziff. I 2]
 [^52]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011 (AS 2010 3953).
 [^53]: SR 455.1
 [^54]: Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666). Aufgehoben durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, mit Wirkung seit 1. Jan. 2016 (AS 2015 5201).
@@ -332,6 +353,8 @@ Anhang
 [^65]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
 [^66]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
 [^67]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012 (AS 2010 3953).
-[^68]: [AS 1977 1230,1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2, 1986 1408 Art. 72 Ziff. 5]
-[^69]: [AS 1972 783]
-[^70]: [AS 1977 1230,1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2, 1986 1408 Art. 72 Ziff. 5]
+[^68]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^69]: SR 916.161
+[^70]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^71]: [AS 1972 783]
+[^72]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
