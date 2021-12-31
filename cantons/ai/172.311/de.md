@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193633/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zur
 Personalverordnung *
 (StKB PeV)
-vom 13. April 1999 (Stand 1. Januar 2021)
+vom 13. April 1999 (Stand 1. Januar 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November
 1998, *
@@ -3831,6 +3831,16 @@ eingefügt
 
 2020-56
 
+21.12.2021
+
+01.01.2022
+
+Anhang 2
+
+Inhalt geändert
+
+2021-54
+
 34
 
 172.311
@@ -6121,6 +6131,16 @@ eingefügt
 
 2020-56
 
+Anhang 2
+
+21.12.2021
+
+01.01.2022
+
+Inhalt geändert
+
+2021-54
+
 41
 
 172.311-A2
@@ -6128,7 +6148,7 @@ eingefügt
 Kanton Appenzell Innerrhoden
 
 Anhang: Funktionsstufen
-(Stand 15. September 2020)
+(Stand 1. Januar 2022)
 
 Lohnbänder der Funktionsstufen
 
@@ -6142,160 +6162,160 @@ Lohnmaximum
 
 Fr.
 
-48'000.--
+48'204.--
 
 Fr.
 
-67'200.--
+67'470.--
 
 2
 
 Fr.
 
-50'280.--
+50'492.--
 
 Fr.
 
-72'906.--
+73'203.--
 
 3
 
 Fr.
 
-53'045.--
+53'261.--
 
 Fr.
 
-79'568.--
+79'898.--
 
 4
 
 Fr.
 
-56'361.--
+56'589.--
 
 Fr.
 
-87'359.--
+87'711.--
 
 5
 
 Fr.
 
-60'306.--
+60'554.--
 
 Fr.
 
-96'490.--
+96'876.--
 
 6
 
 Fr.
 
-64'980.--
+65'247.--
 
 Fr.
 
-103'968.--
+104'390.--
 
 7
 
 Fr.
 
-70'503.--
+70'798.--
 
 Fr.
 
-112'805.--
+113'269.--
 
 8
 
 Fr.
 
-77'024.--
+77'337.--
 
 Fr.
 
-123'239.--
+123'734.--
 
 9
 
 Fr.
 
-83'572.--
+83'915.--
 
 Fr.
 
-133'715.--
+134'251.--
 
 10
 
 Fr.
 
-90'048.--
+90'415.--
 
 Fr.
 
-144'077.--
+144'664.--
 
 11
 
 Fr.
 
-96'352.--
+96'746.--
 
 Fr.
 
-154'163.--
+154'791.--
 
 12
 
 Fr.
 
-102'374.--
+102'791.--
 
 Fr.
 
-163'798.--
+164'463.--
 
 13
 
 Fr.
 
-108'004.--
+108'446.--
 
 Fr.
 
-172'807.--
+173’511.--
 
 14
 
 Fr.
 
-113'135.--
+113'594.--
 
 Fr.
 
-181'015.--
+181'740.--
 
 15
 
 Fr.
 
-118'508.--
+118'989.--
 
 Fr.
 
-189'613.--
+190'372.--
 
 16
 
 Fr.
 
-124'138.--
+124'644.--
 
 Fr.
 
-198'620.--
+199'420.--
 
 1
