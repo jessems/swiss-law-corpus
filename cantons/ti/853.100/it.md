@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.100"
 title: "Legge di applicazione della legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192958/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211324/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21434"
 format: "pdf"
 ---
@@ -879,10 +879,13 @@ Consiglio di Stato.
 B. Quota parte a carico del Cantone
 Art. 52123 La partecipazione del Cantone è pari all’importo non coperto dai Comuni ai sensi della
 presente legge.
-Art. 53-58 ...124
+Art. 53-58
 Art. 59
+Art. 60-62
+
+...124
 ...125
-Art. 60-62 ...126
+...126
 TITOLO V
 Pianificazione
 
@@ -985,82 +988,123 @@ mandato di prestazioni e nei casi d’urgenza.
 4Contro la violazione dell’obbligo di ammissione ai sensi dei cpv. 1 e 2 è data facoltà di segnalazione
 al Consiglio di Stato che decide i provvedimenti necessari, segnatamente le sanzioni di cui all’art.
 66r.
-G. Elaborazione135
-Art. 64136 Il Consiglio di Stato elabora la pianificazione in collaborazione con la Commissione della
-pianificazione sanitaria, nella quale sono rappresentati tutti gli ambienti interessati, consultando le
-Conferenze regionali della sanità, nelle quali sono rappresentati tutti gli ambienti interessati di ogni
-regione.
-H. Competenze del Gran Consiglio137
-Art. 65138 Il Consiglio di Stato trasmette con un messaggio la pianificazione al Gran Consiglio, il
-quale sulla base di un rapporto commissionale la approva o la respinge o la modifica sentito il parere
-scritto del Consiglio di Stato e della Commissione della gestione e delle finanze.
-I. Verifica e revisione139
-Art. 66140 1La revisione della pianificazione avviene secondo la periodicità richiesta dalla
-legislazione federale.
-2Il Consiglio di Stato verifica se è necessario un aggiornamento della pianificazione e se del caso
-applica la medesima procedura prevista per l’adozione.
-3Revisioni di minore entità sono di competenza del Consiglio di Stato.
-4Il Consiglio di Stato adegua l’elenco in caso di revoca del mandato di prestazioni ai sensi dell’art.
-66r cpv. 3.
-TITOLO Vbis141
-Finanziamento delle prestazioni di cura erogate negli ospedali (Art. 39 cpv. 1 LAMal)
-e nei reparti acuti di minore intensità (Art. 39 cpv. 3 LAMal)
-Capitolo I142
-In generale
-A. Principio
-Art. 66a143 1Il Cantone partecipa al finanziamento delle prestazioni di cura ospedaliera ai sensi
-dell’assicurazione obbligatoria delle cure medico-sanitarie dei fornitori di prestazioni autorizzati a
-esercitare a carico della LAMal e che figurano sull’elenco ai sensi dell’art. 39 cpv. 1 lett. e LAMal.
+G. Competenze del Consiglio di Stato
+Art. 64135 Il Consiglio di Stato:
+a. allestisce uno studio sul fabbisogno di cure ospedaliere della popolazione residente;
+b. elabora con un messaggio gli indirizzi strategici della pianificazione ospedaliera cantonale,
+fondandosi sulle risultanze dello studio sul fabbisogno, consultando la Commissione della
+pianificazione sanitaria, nella quale sono rappresentati tutti gli ambienti interessati;
+c. tenuto conto degli indirizzi dettati dal Gran Consiglio:
+– allestisce l’elenco degli istituti autorizzati ad esercitare a carico della LAMal, in base alla
+presenza dei requisiti richiesti nel bando di concorso e alla valutazione dell’economicità e
+della qualità ai sensi dei criteri stabiliti dalla LAMal e dall’OAMal;
+– trasmette per discussione con un messaggio l’elenco pianificatorio al Gran Consiglio.
+H. Competenze del Gran Consiglio
+I. In generale
+Art. 65136 Il Gran Consiglio sulla base di un messaggio trasmesso dal Consiglio di Stato:
+a. determina l’impostazione strategica della pianificazione ospedaliera cantonale tenendo conto
+del calcolo del fabbisogno;
+b. prende conoscenza del modulo di sollecitazione d’offerta, della suddivisione nei gruppi di
+prestazione e dei requisiti ad essi associati;
+c. decide l’eventuale aumento della quota parte minima a carico del Cantone nella remunerazione
+delle prestazioni ospedaliere ai sensi dell’art. 49a cpv. 2 ter LAMal;
+d. determina la partecipazione del Cantone ai costi delle prestazioni economicamente di interesse
+generale ai sensi dell’art. 49 cpv. 3 LAMal;
+e. approva il finanziamento di programmi sanitari specifici.
+II. Commissione di controllo
+Art. 65a137 1Il Gran Consiglio nomina per la durata della legislatura una Commissione di controllo,
+composta da un membro per ogni gruppo parlamentare, scelti fra i membri della Commissione sanità
+e sicurezza sociale.
+2I membri sono rieleggibili. La nomina decade se il deputato non fa più parte della Commissione
+sanità e sicurezza sociale.
+3La Commissione di controllo verifica il rispetto dei mandati pianificatori e dei contratti di prestazione
+stipulati dal Consiglio di Stato con gli istituti ospedalieri e allestisce un rapporto annuale
+all’attenzione della Commissione sanità e sicurezza sociale e del Gran Consiglio.
+4La Commissione di controllo esercita l’alta vigilanza sull’Ente ospedaliero cantonale nel rispetto
+dell’autonomia e allestisce uno specifico rapporto sui suoi conti consuntivi all’attenzione della
+Commissione sanità e sicurezza sociale e del Gran Consiglio.
+5Il Consiglio di Stato informa annualmente la Commissione di controllo sugli esiti della vigilanza
+diretta, come pure ogniqualvolta essa ne faccia esplicita richiesta. La Commissione può esigere in
+
 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
-modifica: BU 2001, 264.
-136 Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-137 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
-modifica: BU 2001, 264.
-138 Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-139 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
-modifica: BU 2001, 264.
-140 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2001,
-264.
-141 Titolo modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
-142 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-143 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
+Art. modificato dalla L 20.10.2021; in vigore dal 1.1.2022 - BU 2021, 411; precedente modifica: BU
+2001, 264.
+136 Art. modificato dalla L 20.10.2021; in vigore dal 1.1.2022 - BU 2021, 411; precedente modifica: BU
+2001, 264.
+137 Art. introdotto dalla L 20.10.2021; in vigore dal 1.1.2022 - BU 2021, 411.
 134
 135
 
 16
 
 853.100
+ogni tempo dal Consiglio di Stato e dall’Amministrazione cantonale i documenti e le spiegazioni
+necessarie per l’assolvimento dei suoi compiti.
+I. Verifica e revisione138
+Art. 66139 1La revisione della pianificazione avviene secondo la periodicità richiesta dalla
+legislazione federale.
+2Il Consiglio di Stato verifica se è necessario un aggiornamento della pianificazione e se del caso
+applica la medesima procedura prevista per l’adozione.
+3Revisioni di minore entità sono di competenza del Consiglio di Stato.
+4Il Consiglio di Stato adegua l’elenco in caso di revoca del mandato di prestazioni ai sensi dell’art.
+66r cpv. 3.
+TITOLO Vbis140
+Finanziamento delle prestazioni di cura erogate negli ospedali (Art. 39 cpv. 1 LAMal)
+e nei reparti acuti di minore intensità (Art. 39 cpv. 3 LAMal)
+Capitolo I141
+In generale
+A. Principio
+Art. 66a142 1Il Cantone partecipa al finanziamento delle prestazioni di cura ospedaliera ai sensi
+dell’assicurazione obbligatoria delle cure medico-sanitarie dei fornitori di prestazioni autorizzati a
+esercitare a carico della LAMal e che figurano sull’elenco ai sensi dell’art. 39 cpv. 1 lett. e LAMal.
 2Il Cantone partecipa al finanziamento delle prestazioni erogate nei reparti acuti di minore intensità
-
 autorizzati a esercitare a carico della LAMal e che figurano sull’elenco ai sensi dell’art. 39 cpv. 3
 LAMal.
 B. Fornitori di prestazioni
-Art. 66b144 Sono considerati fornitori di prestazioni:
+Art. 66b143 Sono considerati fornitori di prestazioni:
 a) gli ospedali e i rispettivi reparti adibiti alla cura ospedaliera di malattie somatiche acute,
 psichiatriche e di riabilitazione ai sensi dell’art. 39 cpv. 1 LAMal e;
 b) le case per partorienti;
-c) i reparti acuti di minore intensità.145
-Capitolo II146
+c) i reparti acuti di minore intensità.144
+Capitolo II145
 Fornitori di prestazioni con sede nel Cantone
 A. Principio
-Art. 66c147 1Il finanziamento delle prestazioni erogate dai fornitori di prestazioni con sede nel
+Art. 66c146 1Il finanziamento delle prestazioni erogate dai fornitori di prestazioni con sede nel
 Cantone indicati all’art. 66a è assunto dal Cantone tramite un contributo globale, dagli assicuratori
 LAMal e, per i reparti acuti di minore intensità, anche dai pazienti.
 2Il Cantone può finanziare i costi riconosciuti delle prestazioni economicamente di interesse
 generale ai sensi dell’art. 49 cpv. 3 LAMal.
 B. Contributo globale
-Art. 66d148 1Il Consiglio di Stato fissa annualmente per ogni fornitore di prestazioni un contributo
+Art. 66d147 1Il Consiglio di Stato fissa annualmente per ogni fornitore di prestazioni un contributo
 globale sulla base del mandato di prestazioni, della relativa attività e nel rispetto delle disposizioni
 legali e degli accordi vigenti in materia tariffale.
+Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
+modifica: BU 2001, 264.
+139 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2001,
+264.
+140 Titolo modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+141 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+142 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+143 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+144 Lett. introdotta dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
+145 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+146 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+147 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+138
+
+17
+
+853.100
 2Il Gran Consiglio approva a preventivo l’ammontare annuale del contributo complessivo, suddiviso nei
 singoli contributi globali per ogni fornitore di prestazioni e, a consuntivo, il resoconto dell’utilizzo dei
 contributi globali e del rispetto dei contratti di prestazione.
+
 C. Determinazione del contributo globale
 I. Prestazioni di cura ospedaliera
-Art. 66e149 1Il contributo globale copre parte dei costi delle prestazioni di cura ospedaliera ai sensi
+Art. 66e148 1Il contributo globale copre parte dei costi delle prestazioni di cura ospedaliera ai sensi
 dell’assicurazione obbligatoria delle cure medico-sanitarie.
 2Il Consiglio di Stato fissa entro il 31 marzo di ogni anno la quota parte, ai sensi dell’art. 49a LAMal,
 a carico del Cantone per l’anno successivo.
@@ -1069,7 +1113,7 @@ formazione non universitaria.
 4Sono considerati investimenti unicamente gli immobili e le attrezzature necessari all’adempimento
 dei mandati di prestazione attribuiti ai sensi dell’art. 39 cpv. 1 lett. e LAMal.
 II. Prestazioni erogate dai reparti acuti di minore intensità
-Art. 66e bis150 Il contributo globale è stabilito tenendo conto:
+Art. 66e bis149 Il contributo globale è stabilito tenendo conto:
 a) dei costi:
 –
 delle prestazioni di cura;
@@ -1089,45 +1133,46 @@ contributi a carico dei pazienti, stabiliti in CHF 30 a giornata per un massimo 
 altre partecipazioni assicurative;
 –
 altri ricavi d’esercizio.
-
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Lett. introdotta dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
-146 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-147 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
-148 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-149 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-150 Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
-144
-145
-
-17
-
-853.100
 III. Prestazioni economicamente di interesse generale
-Art. 66f151 Il Cantone può determinare l’ammontare del contributo relativo ai costi riconosciuti delle
+Art. 66f150 Il Cantone può determinare l’ammontare del contributo relativo ai costi riconosciuti delle
 prestazioni economicamente di interesse generale ai sensi dell’art. 49 cpv. 3 LAMal tenendo conto
 in particolare delle disposizioni federali e di altre norme applicabili.
 D. Contratto di prestazione
 I. Principio
-Art. 66g152 1Il Consiglio di Stato stipula con i fornitori di prestazioni dei contratti quadro e dei contratti
+Art. 66g151 1Il Consiglio di Stato stipula con i fornitori di prestazioni dei contratti quadro e dei contratti
 di prestazione annuali.
 2Nell’assunzione del personale, i fornitori di prestazioni, a parità di requisiti e qualifiche e
 salvaguardando gli obiettivi aziendali, danno la precedenza alle persone residenti, purché idonee a
 occupare il posto di lavoro offerto. Essi tengono in debita considerazione candidature di chi si trova
-in disoccupazione o al beneficio dell’assistenza.153
+in disoccupazione o al beneficio dell’assistenza.152
 3La sottoscrizione di un contratto di prestazione, nella misura in cui i rapporti di impiego non sono
 disciplinati da normative di diritto pubblico, è subordinata alla verifica del rispetto delle condizioni di
 lavoro usuali del settore da comprovare tramite l’attestazione di adesione a un contratto collettivo di
 lavoro (CCL) o, nel caso in cui l’istituto non ne avesse sottoscritto uno, la certificazione emanata
 dalla commissione paritetica del settore che, come da mandato conferito dal Consiglio di Stato,
-attesti la conformità dei contratti individuali.154
+attesti la conformità dei contratti individuali.153
 II. Contratto quadro
-Art. 66h155 1Il contratto quadro regola i principi generali e gli impegni tra il Cantone e i singoli fornitori
+Art. 66h154 1Il contratto quadro regola i principi generali e gli impegni tra il Cantone e i singoli fornitori
 di prestazioni relativi alle prestazioni finanziate dal Cantone.
 2Esso definisce in particolare:
 a) la tipologia di prestazioni;
-b) le modalità di contabilizzazione e di utilizzo della quota parte relativa agli investimenti
+
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
+150 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+151 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+152 Cpv. introdotto dalla L 24.6.2019; in vigore dal 1.7.2020 - BU 2020, 195.
+153 Cpv. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 103.
+154 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+148
+149
+
+18
+
+853.100
+b)
+
+le modalità di contabilizzazione e di utilizzo della quota parte relativa agli investimenti
 computabili nell’ambito dell’assicurazione obbligatoria;
 c) l’attività di formazione non universitaria, segnatamente il numero minimo di persone in
 formazione (apprendisti) e di posti di pratica per le formazioni del settore;
@@ -1139,7 +1184,7 @@ h) le disposizioni relative alla sua approvazione e al suo rinnovo, come pure a 
 aggiornamenti o revoca.
 3Esso è concluso di regola per una durata di quattro anni.
 III. Contratto di prestazione annuale
-Art. 66i156 1Il contratto di prestazione annuale regola nel dettaglio i diritti e i doveri dei fornitori di
+Art. 66i155 1Il contratto di prestazione annuale regola nel dettaglio i diritti e i doveri dei fornitori di
 prestazioni e del Cantone nei limiti dell’art. 66h.
 2Esso definisce in particolare:
 a) il volume delle prestazioni da fornire;
@@ -1147,51 +1192,50 @@ b) i criteri di qualità;
 c) la remunerazione delle prestazioni;
 d) l’ammontare del contributo globale e gli eventuali adeguamenti.
 IV. Assenza di contratto
-Art. 66l157 In caso di assenza del contratto il Consiglio di Stato stabilisce in una decisione gli obblighi
+Art. 66l156 In caso di assenza del contratto il Consiglio di Stato stabilisce in una decisione gli obblighi
 relativi alla fornitura delle prestazioni, in particolare il tipo, il volume delle prestazioni, i criteri di
 qualità e le modalità di remunerazione.
 E. Strumenti di gestione
 1I fornitori di prestazioni devono disporre di strumenti di gestione adeguati conformi
-Art. 66m158
+Art. 66m157
 alle disposizioni federali in materia, in particolare di:
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-153 Cpv. introdotto dalla L 24.6.2019; in vigore dal 1.7.2020 - BU 2020, 195.
-154 Cpv. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 103.
-155 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-156 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-157 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-158 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-151
-152
-
-18
-
-853.100
 a) una statistica delle prestazioni;
 b) una contabilità analitica;
 c) una contabilità degli investimenti.
 2Il Cantone e gli assicuratori LAMal possono consultare gli atti.
 F. Trasmissione dei dati
-Art. 66n159 1I fornitori di prestazioni devono trasmettere al Cantone le statistiche previste dalla
+Art. 66n158 1I fornitori di prestazioni devono trasmettere al Cantone le statistiche previste dalla
 legislazione federale e tutti i dati necessari alla verifica dell’esecuzione dei contratti di prestazione.
 2La natura dei dati, le modalità e la frequenza di trasmissione sono definiti nel contratto quadro.
 G. Costi di investimento
-Art. 66o160 1I fornitori di prestazioni devono contabilizzare separatamente la quota parte di tariffa
+Art. 66o159 1I fornitori di prestazioni devono contabilizzare separatamente la quota parte di tariffa
 inerente gli investimenti secondo i principi fissati nel contratto quadro.
 2L’utilizzo va documentato e deve essere conforme alle disposizioni della presente legge e del
 contratto di quadro.
 H. Formazione non universitaria
-Art. 66p161 1L’attività di formazione non universitaria è definita nel contratto quadro.
+Art. 66p160 1L’attività di formazione non universitaria è definita nel contratto quadro.
 2La sua esecuzione deve essere documentata e la sua remunerazione deve essere conforme alle
 disposizioni della presente legge e del contratto quadro.
 I. Controllo
 I. Competenza
-Art. 66q162 1Il Consiglio di Stato esercita il controllo sul corretto adempimento dei contratti di
+Art. 66q161 1Il Consiglio di Stato esercita il controllo sul corretto adempimento dei contratti di
 prestazione.
 2Esso può stabilire nel contratto quadro misure speciali di vigilanza.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+157 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+158 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+159 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+160 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+161 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+155
+156
+
+19
+
+853.100
 II. Violazioni del contratto
-Art. 66r163 1In caso di violazione delle disposizioni legali, del mandato pianificatorio e/o dei contratti
+Art. 66r162 1In caso di violazione delle disposizioni legali, del mandato pianificatorio e/o dei contratti
 di prestazione il Consiglio di Stato può pronunciare contro i fornitori di prestazioni le seguenti
 sanzioni:
 a. l’ammonimento;
@@ -1205,29 +1249,15 @@ ospedaliero ai sensi dell’art. 63c in caso di gravi e/o ripetute violazioni.
 3Per la restituzione del finanziamento si applicano per analogia gli art. 16 e segg. della legge sui
 sussidi cantonali del 22 giugno 1994.
 III. Modifica delle circostanze
-Art. 66s164 Il contratto di prestazione è modificato in caso di cambiamenti importanti e imprevedibili
+Art. 66s163 Il contratto di prestazione è modificato in caso di cambiamenti importanti e imprevedibili
 delle circostanze, in particolare nel caso di modifiche della legislazione.
-Capitolo III165
+Capitolo III164
 Ricoveri fuori Cantone
 A. Libera scelta
-Art. 66t166 In caso di cura ospedaliera ai sensi della LAMal l’assicurato ha la libera scelta tra gli
+Art. 66t165 In caso di cura ospedaliera ai sensi della LAMal l’assicurato ha la libera scelta tra gli
 ospedali del Cantone di domicilio o tra quelli di un altro Cantone purché figuranti sui rispettivi elenchi.
 B. Prestazione con indicazione medica
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-161 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-162 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-163 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-164 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-165 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-166 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-159
-160
-
-19
-
-853.100
-Art. 66u167 1In caso di cura ospedaliera per motivi di ordine medico, ai sensi dell’art. 41 cpv. 3bis
+Art. 66u166 1In caso di cura ospedaliera per motivi di ordine medico, ai sensi dell’art. 41 cpv. 3bis
 LAMal, in un ospedale non figurante nell’elenco del Cantone è necessaria un’autorizzazione del
 Cantone, salvo per i casi di urgenza.
 2In caso di cura ospedaliera urgente in un ospedale che non figura nell’elenco del Cantone è
@@ -1237,7 +1267,7 @@ l’ottenimento dell’autorizzazione e il rilascio delle garanzie finanziarie.
 4Il Cantone e l’assicuratore si assumono la tariffa dell’ospedale curante secondo la quotaparte
 rispettiva giusta l’art. 49a LAMal.
 C. Prestazione senza indicazione medica
-Art. 66v168 In caso di cura ospedaliera senza indicazione medica in un ospedale non figurante
+Art. 66v167 In caso di cura ospedaliera senza indicazione medica in un ospedale non figurante
 nell’elenco del Cantone, ma in quello di ubicazione dell’ospedale, il Cantone e l’assicuratore
 remunerano la loro quotaparte rispettiva giusta l’art. 49a LAMal al massimo secondo la tariffa più
 bassa applicata per la cura in questione in un ospedale figurante nell’elenco.
@@ -1253,16 +1283,28 @@ assicuratori, devono garantire un servizio sanitario efficiente in tutto il Cant
 disposizioni di legge e nel rispetto dei principi di equità e di economicità.
 2In particolare i fornitori di prestazioni e gli assicuratori prevedono nelle convenzioni tariffali norme
 destinate a garantire l’economicità delle prestazioni.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+164 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+165 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+166 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+167 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+162
+163
+
+20
+
+853.100
 A1. Convenzioni tariffali con gli ospedali
-Art. 67a169 1Le prestazioni di cura ospedaliera a carico della assicurazione obbligatoria delle cure
+Art. 67a168 1Le prestazioni di cura ospedaliera a carico della assicurazione obbligatoria delle cure
 medico-sanitarie sono remunerate secondo tariffe basate su strutture uniformi approvate a livello
 nazionale.
 2Ogni tariffa riferita alle prestazioni è identica per ogni assicurato LAMal indipendentemente dalla
 copertura assicurativa.
 3Essa è negoziata annualmente dai partner tariffali.
 4Il Cantone assiste alle negoziazioni tariffali.
-B. Approvazione e fissazione della tariffa170
-Art. 68171 1Le convenzioni tariffali concernenti il Cantone Ticino sono approvate dal Consiglio di
+B. Approvazione e fissazione della tariffa169
+Art. 68170 1Le convenzioni tariffali concernenti il Cantone Ticino sono approvate dal Consiglio di
 Stato.
 2In caso di assenza di convenzione tariffale il Consiglio di Stato, sentite le parti interessate, stabilisce
 la tariffa.
@@ -1278,17 +1320,6 @@ relative ordinanze.
 Capitolo II
 Ricusa
 Norme generali
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-169 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-170 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-171 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-167
-168
-
-20
-
-853.100
 1Il fornitore di prestazioni che rifiuta di fornire prestazioni conformemente alla LAMal o
 Art. 70
 alla presente legge deve dichiararlo all’istanza designata dal Consiglio di Stato.
@@ -1296,7 +1327,6 @@ alla presente legge deve dichiararlo all’istanza designata dal Consiglio di St
 3L’effetto della ricusa prende inizio dalla data indicata nel Foglio ufficiale.
 4Le ricuse pronunciate in virtù del previgente diritto mantengono la loro validità anche al momento
 dell’entrata in vigore della presente legge.
-
 Capitolo III
 Garanzia di qualità
 Norme generali
@@ -1313,12 +1343,23 @@ Disposizioni varie
 A. ...
 Art. 72
 
-...172
+...171
 
 B. Profarmacia
 Art. 73
 Per la dispensazione e la vendita al pubblico dei medicamenti fanno stato i disposti della
 legge sulla promozione della salute e il coordinamento sanitario (legge sanitaria).
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+170 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+171 Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2006,
+201.
+168
+169
+
+21
+
+853.100
 TITOLO VIII
 Contenzioso
 Capitolo I
@@ -1330,37 +1371,25 @@ diritti invocati dalle parti in virtù della LAMal, delle rispettive ordinanze o
 assicuratori, sono decise dal Tribunale cantonale delle assicurazioni.
 2È applicabile la legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni.
 B. Assicurazioni complementari (private)
-Art. 75173 Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti le
+Art. 75172 Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti le
 assicurazioni complementari all’assicurazione sociale contro le malattie o altri rami d’assicurazione
 sono decise dal Tribunale cantonale delle assicurazioni.
 C. Altre contestazioni
-Art. 76174 1Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo
+Art. 76173 1Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo
 all’organo amministrativo che le ha emesse entro 30 giorni dalla notificazione. È applicabile la legge
-sulla procedura amministrativa del 24 settembre 2013.175
+sulla procedura amministrativa del 24 settembre 2013.174
 2Contro le decisioni su reclamo di cui al cpv. 1, è data facoltà di ricorso al Tribunale cantonale delle
 assicurazioni entro 30 giorni dalla notificazione.
 3Contro le decisioni concernenti il rilascio dell’autorizzazione e la garanzia dell’assunzione dei costi
 per le ospedalizzazioni fuori Cantone non è dato reclamo e vi è la facoltà di ricorso diretto al
 Tribunale cantonale delle assicurazioni.
 4È riservato l’art. 76b.
-Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2006,
-201.
-173 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511; precedente modifica: BU 2010,
-326.
-174 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedenti modifiche: BU
-1999, 41; BU 2006, 201.
-175 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
-172
-
-21
-
-853.100
-Capitolo Ibis176
+Capitolo Ibis175
 Tribunale cantonale amministrativo
-Art. 76a177 Le controversie derivanti dall’applicazione dei contratti di prestazioni sono di competenza
+Art. 76a176 Le controversie derivanti dall’applicazione dei contratti di prestazioni sono di competenza
 del Tribunale cantonale amministrativo quale istanza unica ai sensi dell’articolo 91 lettera b) della
 legge sulla procedura amministrativa del 24 settembre 2013.
-Art. 76b178 Contro le decisioni del Consiglio di Stato in materia di finanziamento è dato ricorso al
+Art. 76b177 Contro le decisioni del Consiglio di Stato in materia di finanziamento è dato ricorso al
 Tribunale cantonale amministrativo.
 Capitolo II
 Tribunale arbitrale
@@ -1371,11 +1400,26 @@ arbitrale, con giurisdizione su tutto il Cantone.
 2Il Tribunale arbitrale si compone di un presidente neutrale e, in numero uguale, di una
 rappresentanza di ciascuno degli assicuratori e dei fornitori di prestazioni.
 3L’organizzazione e la procedura del Tribunale arbitrale sono regolate dal Consiglio di Stato; per le
-decisioni, oltre alle spese, è dovuta una tassa da 100.– a 10'000.– franchi.179
+decisioni, oltre alle spese, è dovuta una tassa da 100.– a 10'000.– franchi.178
 4Le convenzioni tariffali o relative al controllo della qualità delle prestazioni possono prevedere una
 Commissione cantonale paritetica per una procedura di conciliazione.
+
+172 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511; precedente modifica: BU 2010,
+326.
+173 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedenti modifiche: BU
+1999, 41; BU 2006, 201.
+174 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+175 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+176 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476; precedente modifica: BU 2011,
+301.
+177 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+178 Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
+
+22
+
+853.100
 In questo caso il Tribunale arbitrale può essere adito solo dopo aver esperito una procedura
-conciliativa, entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.180
+conciliativa, entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.179
 Capitolo III
 Sentenze dei Tribunali
 Trasmissione
@@ -1403,26 +1447,13 @@ anni dal giorno dell’atto punibile.
 TITOLO X
 Disposizioni transitorie
 A. Contratti stipulati secondo il previgente diritto
-Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476; precedente modifica: BU 2011,
-301.
-178 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-179 Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
-180 Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
-176
-177
-
-22
-
-853.100
 1I contratti assicurativi stipulati secondo il previgente diritto con assicuratori che non
 Art. 81
 fossero Casse malati riconosciute per rischi coperti dall’assicurazione medico-sanitaria obbligatoria
 secondo la LAMal, decadono all’entrata in vigore di quest’ultima.
 2I premi pagati per il periodo posteriore l’entrata in vigore della LAMal devono essere restituiti.
-
 A1. Nuovi diritti e limiti dal 2010
-Art. 81a181 1A partire dall’anno 2010, il sussidio minimo è garantito anche ai seguenti assicurati:
+Art. 81a180 1A partire dall’anno 2010, il sussidio minimo è garantito anche ai seguenti assicurati:
 a. le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 20'000.- e fr.
 22'000.-;
 b. le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 32'000.- e fr. 34'000.-;
@@ -1431,7 +1462,7 @@ c. le famiglie il cui reddito di riferimento (di cui all’art. 32 cpv. 2) è co
 d. le altre famiglie il cui reddito (di cui all’art. 46 cpv. 1) è compreso tra fr. 60'000.- e fr. 65'000.-.
 2In deroga all’art. 28 cpv. 2, l’istanza di sussidio per l’anno 2010 degli assicurati di cui al cpv. 1 può
 essere presentata entro il 31 marzo 2010.
-Art. 81b182 1Per l’anno 2011, il sussidio minimo è garantito anche ai seguenti assicurati:
+Art. 81b181 1Per l’anno 2011, il sussidio minimo è garantito anche ai seguenti assicurati:
 a. le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 22'000.- e fr.
 28'000.-;
 b. le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 34'000.- e fr. 40'000.-;
@@ -1441,10 +1472,19 @@ d. le altre famiglie il cui reddito (di cui all’art. 46 cpv. 1 e 48) è compre
 70'000.-.
 2In deroga all’art. 28 cpv. 2, l’istanza di sussidio per l’anno 2011 degli assicurati di cui al cpv. 1 è
 presentata entro il 30 aprile 2011.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
+Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
+181 Art. introdotto dalla L 13.12.2010; in vigore dal 1.1.2011 - BU 2011, 95.
+179
+180
+
+23
+
+853.100
 B. ...
 Art. 82
 
-...183
+...182
 
 C. Servizio medico nelle regioni di montagna
 1Il Cantone e i Comuni assumono gli oneri derivanti dall’applicazione delle convenzioni
@@ -1454,52 +1494,56 @@ scadenza delle stesse.
 2Le convenzioni in atto all’entrata in vigore della presente legge mantengono la loro validità nella
 forma e nella sostanza fino al termine di scadenza.
 D. Assicurati con sospensione di prestazioni LAMal o in mora con i pagamenti
-Art. 83a184 Per i crediti riferiti all’assicurazione obbligatoria delle cure medico-sanitarie maturati
+Art. 83a183 Per i crediti riferiti all’assicurazione obbligatoria delle cure medico-sanitarie maturati
 prima del 1. gennaio 2012 si applica il diritto previgente.
 E. Disposizione transitoria federale
-Art. 83b185 1Il Cantone non assume i premi e le partecipazioni ai costi in arretrato scaduti al
+Art. 83b184 1Il Cantone non assume i premi e le partecipazioni ai costi in arretrato scaduti al
 momento dell’entrata in vigore della modifica dell’art. 64a LAMal.
 2Si richiama il capoverso 2 delle Disposizioni transitorie della modifica del 19 marzo 2010
 riguardante l’art. 64a LAMal.
 F. Valutazione
-Art. 83c186 Trascorsi due anni dell’entrata in vigore della modifica del 12 dicembre 2011, il Consiglio
+Art. 83c185 Trascorsi due anni dell’entrata in vigore della modifica del 12 dicembre 2011, il Consiglio
 di Stato presenta al Gran Consiglio una valutazione dell’efficacia, delle conseguenze economiche e
 dell’impatto sui Comuni delle misure introdotte.
 La valutazione riguarda anche il ruolo svolto del Cantone, dai Comuni, dalle CTR e dagli assicuratori
 malattia, per prevenire, gestire e risolvere il problema degli assicurati morosi.
 G. Disposizione transitoria relativa alla competenza per le assicurazioni complementari (private)
-
-Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
-Art. introdotto dalla L 13.12.2010; in vigore dal 1.1.2011 - BU 2011, 95.
-183 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-184 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-185 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-186 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-181
-182
-
-23
-
-853.100
-Art. 83d187 Le procedure pendenti inoltrate dopo il 31 dicembre 2010 sono trasmesse d’ufficio al
+Art. 83d186 Le procedure pendenti inoltrate dopo il 31 dicembre 2010 sono trasmesse d’ufficio al
 Tribunale cantonale delle assicurazioni.
 TITOLO XI
 Disposizioni finali
-A. Valutazione della riduzione dei premi e del premio medio di riferimento188
-Art. 84189 1Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
+A. Valutazione della riduzione dei premi e del premio medio di riferimento187
+Art. 84188 1Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
 proposta con il messaggio 6264, il Consiglio di Stato presenterà al Gran Consiglio un rapporto di
 valutazione dei suoi effetti, se del caso corredato dai correttivi legislativi necessari.
 2Entro fine giugno 2015, con riferimento al messaggio n. 6982, il Consiglio di Stato presenterà al
 Gran Consiglio la valutazione degli effetti dovuti alla determinazione del premio medio di riferimento
 sulla sola base del modello assicurativo medico di famiglia (principi, formula e importo), corredata
-dalle modifiche legislative per una sua entrata in vigore dopo il 1° gennaio 2016.190
+dalle modifiche legislative per una sua entrata in vigore dopo il 1° gennaio 2016.189
 3Il Consiglio di Stato presenterà al Gran Consiglio entro fine marzo 2017 una modifica legislativa
 per calcolare il premio medio di riferimento sulla base delle assicurazioni con scelta limitata del
-fornitore di prestazioni meno care.191
+fornitore di prestazioni meno care.190
 B. Disposizione transitoria della modifica del 15.12.2015
-Art. 84a192 1Se non concordato diversamente tra le parti, per due anni dall’entrata in vigore della
+Art. 84a191 1Se non concordato diversamente tra le parti, per due anni dall’entrata in vigore della
 presente modifica di legge, i reparti acuti di minore intensità fatturano:
 a) le prestazioni di cura e assistenza in base ai criteri di cui agli art. 7 e segg. OPre;
+Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+184 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+185 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+186 Art. introdotto dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511.
+187 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
+modifica: BU 2010, 297.
+188 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+189 Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
+190 Cpv. introdotto dalla L 20.9.2016; in vigore dal 1.1.2018 - BU 2016, 447.
+191 Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
+182
+183
+
+24
+
+853.100
 b) le prestazioni mediche, diagnostiche e terapeutiche all’atto;
 c) i medicamenti e i mezzi ausiliari per singola fornitura.
 2Alla fine dei due anni i partner tariffali valuteranno i dati a disposizione per stabilire la
@@ -1516,14 +1560,4 @@ allegato di modifica di altre leggi, è pubblicata nel Bollettino ufficiale dell
 del Cantone Ticino ed entra in vigore con effetto retroattivo al 1° gennaio 1996.
 Pubblicata nel BU 1997, 379.
 
-Art. introdotto dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511.
-Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
-modifica: BU 2010, 297.
-189 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-190 Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
-191 Cpv. introdotto dalla L 20.9.2016; in vigore dal 1.1.2018 - BU 2016, 447.
-192 Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
-187
-188
-
-24
+25
