@@ -1,41 +1,44 @@
 ---
 jurisdiction: "GE"
 number: "E 2 05.52"
-title: "Règlement du pouvoir judiciaire sur l'information du public, l'accès aux documents et la protection des données personnelles"
+title: "Règlement du pouvoir judiciaire sur l'accès aux documents et aux données personnelles"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/201346/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/221394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32057"
 format: "pdf"
 ---
 
-rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'information du public, l'accès ...
+rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'accès aux documents et aux données ...
 
-Texte en vigueur
-Nouveau règlement
+Source SILGENEVE PUBLIC
+
+Refonte
 
 Règlement du pouvoir judiciaire
-sur l'information du public,
-l'accès aux documents et la
-protection des données
-personnelles
-(RIPAD-PJ)
+sur l'accès aux documents et aux
+données personnelles
+(RADPJ)
 
 E 2 05.52
 
-du 14 juin 2018
-(Entrée en vigueur : 1er juillet 2018)
+du 1er novembre 2021
+(Entrée en vigueur : 1er janvier 2022)
 
 La COMMISSION DE GESTION DU POUVOIR JUDICIAIRE de la République et canton de Genève,
-vu l'article 54 du code de procédure civile, du 19 décembre 2008;
-vu les articles 69 et 70 du code de procédure pénale suisse, du 5 octobre 2007;
+vu l'article 54 du code de procédure civile, du 19 décembre 2008 (CPC);
+vu les articles 69 et 70 du code de procédure pénale suisse, du 5 octobre 2007 (CPP);
+vu les articles 41, alinéa 1, lettre j, et 61 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (LOJ);
+vu les articles 25 et 44 de la loi sur la procédure administrative, du 12 septembre 1985 (LPA);
 vu la loi sur l'information du public, l'accès aux documents et la protection des données personnelles, du 5
 octobre 2001 (LIPAD);
 vu la loi sur les archives publiques, du 1er décembre 2000 (LArch);
-vu le règlement d'application de la loi sur les archives publiques, du 21 août 2001;
-vu les articles 41, alinéa 1, lettre j, et 61 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (LOJ);
+vu le règlement d'application de la loi sur les archives publiques, du 21 août 2001 (RArch);
+vu le règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des
+données personnelles, du 21 décembre 2011 (RIPAD);
+vu le règlement sur la communication du pouvoir judiciaire, du 12 janvier 2017 (RComPJ);
 vu le règlement sur l'organisation et la gouvernance des systèmes d'information et de communication, du 26
-juin 2013,
+juin 2013 (ROGSIC),
 arrête :
 
 Titre I
@@ -44,173 +47,318 @@ Dispositions générales
 
 Art. 1
 But et champ d'application
-1 Le présent règlement détermine les mesures d'organisation générales et les procédures nécessaires à
-l'application de la LIPAD et de la LArch au sein du pouvoir judiciaire, à l'exclusion du conseil supérieur de la
-magistrature et de la Cour d'appel du pouvoir judiciaire.
-2 Il ne régit pas l'accès aux documents et aux données personnelles dans le cadre d'une procédure judiciaire
-en cours.
+1 Le présent règlement détermine les mesures d'organisation générales et les procédures d'accès aux
+documents judiciaires ou administratifs et aux données personnelles traités par le pouvoir judiciaire.
+2 Le présent règlement n'est pas applicable au conseil supérieur de la magistrature et à la Cour d'appel du
+pouvoir judiciaire.
 Art. 2
-Responsable LIPAD central
-1 Le directeur du service des affaires juridiques du secrétariat général du pouvoir judiciaire ou un membre de
-ce service désigné par lui est le responsable LIPAD central du pouvoir judiciaire (ci-après : responsable LIPAD
-central). Il désigne un remplaçant.
-2 Le responsable LIPAD central traite les demandes adressées à la commission de gestion du pouvoir judiciaire,
-à la conférence des présidents de juridiction, au secrétariat général du pouvoir judiciaire et aux directions de
-support et greffes transversaux.
-3 Il fournit conseil et assistance aux responsables LIPAD de juridiction au sens de l'article 3.
-Art. 3
-Responsables LIPAD de juridiction
-1 Chaque juridiction désigne, au sein de sa direction administrative, un responsable du traitement des
-demandes d'accès aux documents judiciaires et administratifs et aux données personnelles (ci-après :
-responsable LIPAD de juridiction) dont l'identité est communiquée au responsable LIPAD central.
-2 Le responsable LIPAD de juridiction traite les demandes concernant sa juridiction.
-Art. 4
-Archiviste du pouvoir judiciaire
-L'archiviste du pouvoir judiciaire veille, en concertation avec le responsable LIPAD compétent à teneur des
-articles 2 et 3 (ci-après : responsable LIPAD compétent), à ce que les demandes d'accès à des documents
-versés aux Archives d'Etat de Genève (ci-après : Archives d'Etat) soient traitées de manière coordonnée avec
-ces dernières.
-silgeneve, 1
-
-rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'information du public, l'accès ...
-
-Art. 5
 
 Définitions
-Dossier archivé
-1 Un dossier est considéré comme archivé :
+Document judiciaire
+1 Par document judiciaire, on entend les décisions judiciaires et les autres documents d'une procédure judiciaire.
+Document administratif
+2 Par document administratif, on entend tout autre document traité par le pouvoir judiciaire.
+Droit de procédure
+3 Par droit de procédure, on entend les normes de procédure applicables à une procédure judiciaire déterminée.
+Archivage
+4 Un dossier est considéré comme archivé :
 a) s'il est de nature administrative, dès le dernier apport organique;
 b) s'il est de nature judiciaire, dès que la décision mettant fin à la procédure est définitive.
+5 Un document qui n'est pas versé à un dossier est considéré comme archivé au terme de son élaboration.
 Délais de protection
-2 Les délais de protection prévus par l'article 12, alinéas 3 et 4, LArch correspondent à la durée pendant laquelle
-la consultation des archives est en principe interdite. Ils courent dès l'archivage au sens de l'alinéa 1.
+6 Les délais de protection prévus par l'article 12, alinéas 3 et 4, LArch correspondent à la durée pendant laquelle
+la consultation des archives est en principe interdite. Le délai de protection prévu par l'article 12, alinéa 3, LArch
+court dès l'archivage au sens de l'alinéa 4.
+Source SILGENEVE PUBLIC, 1
+
+rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'accès aux documents et aux données ...
 Délais de conservation
-3 Les délais de conservation correspondent à la durée fixée par la commission de gestion du pouvoir judiciaire,
-cas échéant après consultation de l'archiviste du pouvoir judiciaire, des juridictions et des services, pendant
+7 Les délais de conservation correspondent à la durée fixée par la commission de gestion du pouvoir judiciaire,
+
+le cas échéant après consultation de l'archiviste du pouvoir judiciaire, des juridictions et des services, pendant
 laquelle les dossiers doivent être conservés dans leur intégralité, pour des raisons administratives ou légales,
-avant versement aux Archives d'Etat ou destruction. Ils courent dès l'archivage au sens de l'alinéa 1.
+avant versement aux Archives d'Etat ou destruction. Ils courent dès l'archivage au sens de l'alinéa 4.
+Art. 3
+
+Droit applicable
+Documents judiciaires
+1 L'accès aux documents judiciaires de procédures en cours est régi par le droit de procédure. Il est pour le
+surplus régi, s'agissant des décisions judiciaires, par le présent règlement.
+2 L'accès aux documents judiciaires de procédures archivées est régi par la LArch et le présent règlement.
+Documents administratifs
+3 L'accès aux documents administratifs non archivés est régi par la LIPAD et le présent règlement.
+4 L'accès aux documents administratifs archivés est régi par la LArch et le présent règlement.
+Données personnelles
+5 L'accès aux données personnelles contenues dans des procédures judiciaires est régi par le droit de
+procédure et le présent règlement.
+6 L'accès aux données personnelles qui ne sont pas contenues dans une procédure judiciaire est régi par la
+LArch et la LIPAD selon qu'elles sont archivées ou non, ainsi que par le présent règlement.
+Art. 4
+Responsable central·e en matière d'accès aux documents
+1 La directrice ou le directeur du service des affaires juridiques du secrétariat général du pouvoir judiciaire ou
+un membre de ce service est la ou le responsable central·e du pouvoir judiciaire en matière d'accès aux
+documents (ci-après : responsable central·e). Elle ou il désigne un·e remplaçant·e.
+2 La ou le responsable central·e traite les demandes adressées à la commission de gestion du pouvoir judiciaire,
+à la conférence des président·e·s de juridiction, au secrétariat général du pouvoir judiciaire et aux directions de
+support et greffes transversaux.
+3 Elle ou il traite également les demandes formées dans le cadre d'une recherche scientifique et les demandes
+d'accès aux données personnelles qui ne sont pas contenues dans une procédure judiciaire.
+4 Elle ou il fournit conseil et assistance aux responsables de juridiction en matière d'accès aux documents.
+5 Elle ou il coordonne le traitement de la demande lorsque la ou le requérant·e a saisi plusieurs juridictions ou
+services.
+6 La ou le responsable central·e assiste la ou le président·e de la commission de gestion du pouvoir judiciaire
+dans le traitement des dossiers qui relèvent de sa compétence.
+Art. 5
+Responsables de juridiction en matière d'accès aux documents
+1 Chaque juridiction désigne un·e responsable en matière d'accès aux documents (ci-après : responsable de
+juridiction) et un·e remplaçant·e.
+2 La Cour de justice peut désigner un·e remplacante·e par Cour.
+Art. 6
+Archiviste du pouvoir judiciaire
+L'archiviste du pouvoir judiciaire veille, avec la ou le responsable compétent·e, à ce que les demandes d'accès
+à des documents versés aux Archives d'Etat de Genève (ci-après : Archives d'Etat) soient traitées de manière
+coordonnée avec ces dernières.
 
 Titre II
 
-Information du public, accès aux documents et accès aux données
-personnelles de tiers
+Accès aux documents
 
 Chapitre I
 
-Publication de la jurisprudence et accès aux documents
+Dispositions communes
 
-Art. 6
-Publication de la jurisprudence
-1 Les arrêts de la Cour de justice sont publiés sur le site Internet du pouvoir judiciaire.
-2 Les décisions des autres juridictions sont publiées lorsqu'elles tranchent des questions de principe ou
-présentent un intérêt juridique particulier (art. 20, al. 5, LIPAD et art. 61 LOJ).
-3 Les décisions sont publiées après suppression des mentions soustraites au droit d'accès au sens de l'article
-8.
 Art. 7
-Procédure d'accès aux décisions judiciaires non publiées et aux autres documents
-1 La demande d'accès aux décisions judiciaires non publiées ou à d'autres documents doit être formulée par
-écrit.
-2 Elle n'a pas à être motivée, mais son contenu doit permettre d'identifier son objet. Le requérant est au besoin
-invité à préciser sa demande.
-3 Le requérant peut également être invité à fournir toute information utile à l'autorité compétente lorsque la loi
-pose par exception des conditions à l'accès aux documents.
-4 Le requérant peut être invité à justifier de son identité.
-Art. 8
 Mentions soustraites au droit d'accès
-1 Les données, notamment personnelles, susceptibles de permettre l'identification d'une partie ou d'un tiers sont
-soustraites à la publication et au droit d'accès.
-2 Les mentions soustraites au droit d'accès sont supprimées, même si le requérant connaît l'identité d'une partie
-ou d'un tiers mentionné dans la procédure.
-3 Il peut être renoncé à la suppression des mentions soustraites à la publication et au droit d'accès en l'absence
-d'intérêt digne de protection, notamment lorsque les données appartiennent au domaine public (art. 20, al. 4,
-LIPAD).
-Art. 9
-Recherches scientifiques
-1 Le requérant qui présente une demande dans le cadre d'une recherche scientifique doit justifier de son
-caractère académique.
-2 L'accès du requérant aux documents est subordonné à la signature d'une clause de confidentialité, dans la
-mesure où les mentions soustraites au droit d'accès ne sont pas supprimées.
-3 La consultation a lieu dans les locaux du pouvoir judiciaire.
-4 Le responsable LIPAD central coordonne le traitement de la demande lorsque le requérant a saisi plusieurs
-juridictions ou services.
-Art. 10
-Motifs de refus
-1 L'accès est refusé :
-a) s'il est susceptible de porter atteinte à un intérêt public ou privé prépondérant, nonobstant la suppression
-des mentions soustraites au droit d'accès (art. 26, al. 1 à 4, LIPAD et art. 12, al. 2, LArch);
-silgeneve, 2
+1 Les mentions comportant des données, notamment personnelles, susceptibles de permettre l'identification
+d'une partie ou d'un tiers sont soustraites au droit d'accès.
+2 Les mentions soustraites au droit d'accès sont supprimées, même si la ou le requérant·e connaît l'identité
+d'une partie ou d'un tiers mentionné dans la procédure.
+3 Il peut être renoncé à la suppression des mentions soustraites au droit d'accès en l'absence d'intérêt digne de
+protection, notamment lorsque la requête porte sur un document judiciaire récent et qu'elle émane d'une partie
+à la procédure ou d'un de ses ayants droit ou lorsque les données sont notoires.
+Art. 8
 
-rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'information du public, l'accès ...
-b) si le traitement de la demande entraîne un travail manifestement disproportionné (art. 26, al. 5, LIPAD et
-art. 12, al. 2, LArch).
-2 En sus des motifs de l'alinéa 1, l'accès à un document de nature administrative est refusé 5 ans après son
-archivage et jusqu'à l'échéance des délais de protection, sauf autorisation donnée par le président de la
-commission de gestion du pouvoir judiciaire, aux conditions posées par l'article 12, alinéa 5, LArch.
-3 En sus des motifs de l'alinéa 1, l'accès à un document de nature judiciaire, à l'exception des décisions, est
-refusé dès son archivage et jusqu'à l'échéance des délais de protection, sauf autorisation donnée par le
-président de la commission de gestion du pouvoir judiciaire, aux conditions posées par l'article 12, alinéa 5,
-LArch.
-4 Toute partie à une procédure judiciaire peut toutefois accéder au dossier, y compris aux données personnelles
-de tiers, pendant les 5 ans suivant son archivage, aux conditions posées par le droit de procédure, applicable
-par analogie (art. 12, al. 2, LArch, par analogie).
-5 Un accès partiel ou différé doit être préféré au simple refus.
-Art. 11
-Consultation préalable
-Le responsable LIPAD de juridiction consulte le responsable LIPAD central et le président de la juridiction
-lorsque le traitement de la demande pose une question de principe, présente des enjeux particuliers ou qu'il
-envisage de la préaviser défavorablement ou de la rejeter.
-Art. 12
-Préavis de refus
-1 Le responsable LIPAD compétent communique par courrier au requérant son intention de refuser la demande,
-en tout ou partie.
-2 Le courrier mentionne que le requérant peut solliciter une médiation gratuite, par une requête sommairement
-motivée adressée au préposé cantonal à la protection des données et à la transparence (ci-après : préposé
-cantonal) dans un délai de 10 jours.
-3 Le responsable LIPAD de juridiction communique son préavis de refus au responsable LIPAD central.
-Art. 13
-Médiation
-Le responsable LIPAD central participe aux séances de médiation, le cas échéant, avec le responsable LIPAD
-de juridiction et, s'il en décide ainsi, le président de la juridiction ou un magistrat désigné par lui.
-Art. 14
-Décision
-1 En cas de refus ou de refus partiel, le responsable LIPAD compétent notifie sa décision au requérant dans les
-10 jours qui suivent la réception de la recommandation du préposé cantonal, en mentionnant la voie de droit et
-le délai de recours.
-2 La décision est communiquée au préposé cantonal, pour information.
-3 Le responsable LIPAD de juridiction communique sa décision au responsable LIPAD central.
-Art. 15
-Procédure devant les tribunaux
-Le responsable LIPAD central, le cas échéant conjointement avec le responsable LIPAD de juridiction, et s'il en
-décide ainsi, le président de la juridiction ou un magistrat désigné par lui, rédige les actes de procédure et
-représente le pouvoir judiciaire lors des audiences des tribunaux.
-Art. 16
-Procédure devant le président de la commission de gestion du pouvoir judiciaire
-La procédure prévue aux articles 11 à 15 ne s'applique pas aux décisions du président de la commission de
-gestion du pouvoir judiciaire en application de l'article 12, alinéas 5 et 6, LArch.
+Conditions d'accès – Généralités
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'accès aux documents et aux données ...
+1 L'accès est refusé si le traitement de la demande entraînerait un travail manifestement disproportionné.
+2 Un accès partiel ou différé doit être préféré au simple refus.
 
 Chapitre II
 
-Accès aux données personnelles d'un tiers
+Publication de la jurisprudence
 
+Art. 9
+Publication de la jurisprudence
+1 Les arrêts de la Cour de justice sont publiés sur le site Internet du pouvoir judiciaire.
+2 Les autres juridictions publient les décisions qui tranchent des questions de principe ou présentent un intérêt
+juridique particulier. Elles peuvent publier d'autres décisions.
+3 Les décisions sont publiées après suppression des mentions soustraites au droit d'accès.
+
+Chapitre III
+
+Accès aux documents judiciaires
+
+Art. 10
+Procédure d'accès
+1 La demande d'accès aux décisions judiciaires non publiées ou aux autres documents judiciaires doit être
+formulée par courrier ou courrier électronique.
+2 La ou le requérant·e peut être invité·e à justifier de son identité et à fournir toute information utile.
+Art. 11
+Compétence de la ou du responsable de juridiction
+1 La ou le responsable de juridiction statue sur la demande d'accès :
+a) aux décisions judiciaires non publiées lorsque la procédure est archivée depuis moins de 5 ans;
+b) aux décisions judiciaires non publiées sur demande d'une partie à une procédure archivée ou d'un·e
+avocat·e inscrit·e à un registre cantonal qui fait la requête à titre de recherche de jurisprudence;
+c) aux autres documents judiciaires de procédures archivées depuis moins de 5 ans;
+d) à tout document judiciaire sur demande d'une autorité judiciaire ou administrative suisse, si la loi le prévoit.
+2 Toutefois, lorsqu'elle ou il n'entend pas donner une suite favorable à une demande d'accès fondée sur l'alinéa
+1, lettres b ou d, elle ou il transmet la demande à la ou au président·e de la commission de gestion, qui statue.
+3 La ou le responsable de la juridiction ayant mis fin à la procédure est compétent·e lorsque la demande porte
+sur une procédure traitée par plusieurs juridictions.
+4 Elle ou il se coordonne le cas échéant avec les responsables des autres juridictions concernées, qui apportent
+leur concours, en particulier en vue de la suppression des données soustraites au droit d'accès.
+5 Elle ou il consulte la ou le responsable central·e et la ou le président·e de la juridiction lorsque le traitement
+de la demande pose une question de principe, présente des enjeux particuliers ou qu'elle ou il envisage de la
+rejeter.
+Art. 12
+Compétence de la ou du président·e de la commission de gestion du pouvoir judiciaire
+1 Sauf si la ou le responsable de juridiction est compétent·e en vertu de l'article 11 du règlement, la ou le
+président·e de la commission de gestion du pouvoir judiciaire statue sur la demande d'accès :
+a) aux décisions judiciaires non publiées archivées depuis plus de 5 ans;
+b) aux autres documents judiciaires de procédures archivées depuis plus de 5 ans;
+c) dans le cadre d'une recherche scientifique.
+2 La ou le président·e de la commission de gestion du pouvoir judiciaire est compétent·e lorsque la demande
+relève pour partie de sa compétence et pour partie de celle de la ou du responsable de juridiction.
+3 La ou le président·e de la commission de gestion consulte la ou le responsable de juridiction.
+4 La ou le président·e de la commission de gestion du pouvoir judiciaire peut déléguer sa compétence.
+Art. 13
+Conditions d'accès – Décisions judiciaires de procédures en cours
+L'accès aux décisions judiciaires non publiées de procédures en cours est en principe exclu, sauf si :
+a) la ou le requérant·e fait valoir un intérêt particulier, et
+b) aucun intérêt public ou privé prépondérant digne de protection ne s'y oppose.
+Art. 14
+Conditions d'accès – Documents judiciaires de procédures archivées depuis moins de 5 ans
+1 L'accès aux documents judiciaires de procédures archivées depuis moins de 5 ans est autorisé aux conditions
+prévues par le droit de procédure, appliqué par analogie.
+2 Toutefois, l'accès aux décisions judiciaires non publiées de procédures archivées depuis moins de 5 ans est
+en principe autorisé, sauf si un intérêt public ou privé prépondérant digne de protection ne s'y oppose.
+Art. 15
+
+Conditions d'accès – Documents judiciaires de procédures archivées depuis plus de 5 ans
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'accès aux documents et aux données ...
+1 L'accès aux documents judiciaires de procédures archivées depuis plus de 5 ans est en principe interdit
+
+jusqu'à l'expiration des délais de protection, sauf si aucun intérêt public ou privé prépondérant digne de
+protection ne s’y oppose, en particulier :
+a) si la consultation est faite dans l’intérêt prépondérant de la personne touchée ou de tiers, ou
+b) si les documents sont nécessaires à l’exécution d’un projet déterminé de recherche scientifique à caractère
+académique, ou
+c) s'il s'agit d'une décision judiciaire non publiée.
+2 Il peut encore être refusé à l'expiration du délai de protection, en présence d'un intérêt public ou privé majeur
+et manifestement prépondérant.
+
+Chapitre IV
+
+Accès aux documents administratifs
+
+Art. 16
+Procédure d'accès aux documents administratifs
+1 La demande d'accès doit être formulée par courrier ou courrier électronique.
+2 La ou le requérant·e peut être invité·e à justifier de son identité et à fournir toute information utile.
 Art. 17
-Principe
-L'accès aux données personnelles d'un tiers est en principe interdit, sous réserve des cas visés par l'article 39
-LIPAD et des conditions posées par cette disposition.
-Art. 18
 Compétence
-1 La demande est traitée par le responsable LIPAD de juridiction lorsqu'elle émane soit d'une institution publique
-soumise à la LIPAD, soit d'une corporation, d'un établissement de droit public suisse ou d'une personne morale
-de droit privé suisse à laquelle le législateur a confié des prérogatives de droit public, non soumis à la LIPAD.
-2 Lorsque la demande émane d'une personne morale de droit public étranger ou d'une personne de droit privé
-non munie de prérogatives de droit public, le responsable LIPAD de juridiction consulte le président de juridiction
-et le responsable LIPAD central.
-silgeneve, 3
+1 La ou le responsable de juridiction statue sur les demandes d'accès aux documents administratifs de sa
+juridiction non archivés ou archivés depuis moins de 5 ans.
+2 La ou le secrétaire général·e statue sur les demandes d'accès aux autres documents administratifs non
+archivés ou archivés depuis moins de 5 ans.
+3 La ou le président·e de la commission de gestion du pouvoir judiciaire décide de l'accès aux documents
+administratifs archivés depuis plus de 5 ans.
+Art. 18
+Conditions d'accès
+1 L'accès aux documents administratifs non archivés et aux documents administratifs archivés depuis moins de
+5 ans est autorisé aux conditions prévues par la LIPAD.
+2 L'accès aux documents administratifs archivés depuis plus de 5 ans est en principe interdit jusqu'à l'expiration
+des délais de protection, sauf si aucun intérêt public ou privé prépondérant digne de protection ne s’y oppose,
+en particulier :
+a) si la consultation est faite dans l'intérêt prépondérant de la personne touchée ou de tiers, ou
+b) si les documents sont nécessaires à l'exécution d’un projet déterminé de recherche scientifique à caractère
+académique.
+3 Il peut encore être refusé à l'expiration des délais de protection, en présence d'un intérêt public ou privé majeur
+et manifestement prépondérant.
 
-rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'information du public, l'accès ...
-3 Le préposé cantonal est consulté dans les cas d'application de l'article 39, alinéa 8, LIPAD et son préavis est
+Chapitre V
 
-requis dans les cas d'application de l'article 39, alinéa 10, LIPAD.
+Recherches scientifiques à caractère académique
+
 Art. 19
+Modalités d'accès
+1 Le pouvoir judiciaire peut accorder un accès privilégié aux documents lorsque la demande est formée dans le
+cadre d'une recherche scientifique à caractère académique.
+2 L'accès de la ou du requérant·e aux documents est subordonné à la signature d'une clause de confidentialité.
+3 La consultation a lieu dans les locaux du pouvoir judiciaire ou des Archives d'Etat.
+4 Les chapitres III et IV du titre II du présent règlement sont applicables pour le surplus.
+
+Chapitre VI
+
+Procédure en cas de refus
+
+Art. 20
+Documents administratifs archivés depuis plus de 5 ans et documents judiciaires
+1 La ou le requérant·e est informé·e par courrier ou courrier électronique lorsqu'il est envisagé de lui refuser
+l'accès à un document administratif archivé depuis plus de 5 ans ou à un document judiciaire.
+2 Le refus d'accès fait, sur demande, l'objet d'une décision.
+3 La décision peut faire l'objet d'un recours, dans les 30 jours à compter de sa notification, auprès de la chambre
+administrative de la Cour de justice, ou, si la décision porte sur les archives de la Cour de justice, auprès de la
+Cour d’appel du pouvoir judiciaire.
+Art. 21
+Autres documents administratifs
+1 La ou le requérant·e est informé·e par courrier ou courrier électronique lorsqu'il est envisagé de lui refuser
+l'accès à un document administratif non archivé ou archivé depuis moins de 5 ans.
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'accès aux documents et aux données ...
+2 Le
+
+courrier mentionne que la ou le requérant·e peut solliciter une médiation gratuite, par une requête
+sommairement motivée adressée à la ou au préposé·e cantonal·e à la protection des données et à la
+transparence (ci-après : préposé·e cantonal·e) dans un délai de 10 jours.
+3 La ou le responsable de juridiction communique son préavis de refus à la ou au responsable central·e.
+4 La ou le responsable central·e participe aux séances de médiation, le cas échéant, avec la ou le responsable
+de juridiction et, si elle ou il en décide ainsi, la ou le président·e de la juridiction ou un·e magistrat·e désigné·e
+par elle ou lui.
+5 Dans les 10 jours qui suivent la réception de la recommandation de la ou du préposé·e cantonal·e, la ou le
+responsable compétent·e rend une décision, qui peut faire l'objet d'un recours, dans les 30 jours à compter de
+sa notification, auprès de la chambre administrative de la Cour de justice, ou, si la décision porte sur les archives
+de la Cour de justice, de la Cour d’appel du pouvoir judiciaire.
+6 La décision est communiquée à la ou au préposé·e cantonal·e pour information.
+Art. 22
+Contentieux
+1 La ou le responsable central·e, le cas échéant conjointement avec la ou le responsable de juridiction, et si elle
+ou il en décide ainsi, la ou le président·e de la juridiction ou un·e magistrat·e désigné·e par elle ou lui, rédige
+les actes de procédure et représente le pouvoir judiciaire lors des audiences des tribunaux.
+2 S'agissant des cas relevant de la compétence de la ou du secrétaire général·e, la ou le responsable central·e,
+et si elle ou il en décide ainsi, la ou le secrétaire général·e, rédige les actes de procédure et représente le
+pouvoir judiciaire lors des audiences des tribunaux.
+3 S'agissant des cas relevant de la compétence de la ou du président·e de la commission de gestion du pouvoir
+judiciaire, la ou le responsable central·e, et si elle ou il en décide ainsi, la ou le président·e de la commission
+de gestion du pouvoir judiciaire, rédige les actes de procédure et représente le pouvoir judiciaire lors des
+audiences des tribunaux.
+
+Chapitre VII
+
+Emoluments
+
+Art. 23
+Montant
+1 Lorsque les juridictions sont compétentes pour statuer sur les demandes d'accès aux documents, la délivrance
+de documents est soumise à un émolument déterminé par les règlements fixant le tarif des frais en matière
+civile, pénale et administrative, sous réserve de l'alinéa 3.
+2 Lorsque la ou le président·e de la commission de gestion ou la ou le secrétaire général·e est compétent·e
+pour statuer sur les demandes d'accès aux documents, la délivrance de documents est soumise à un
+émolument de 1 franc la page, peu importe le support.
+3 La première heure consacrée au traitement de la demande, en raison notamment du temps nécessaire à la
+suppression des mentions soustraites au droit d'accès, à la numérisation ou à l'identification du document, est
+gratuite. Il est perçu ensuite 50 francs par heure ou fraction d'heure supplémentaire.
+4 Il est en principe renoncé à tout émolument :
+a) lorsque la requête émane d'une autorité ou d'un·e journaliste accrédité·e;
+b) inférieur à 10 francs.
+Art. 24
+Recherches scientifiques à caractère académique
+1 L'émolument est réduit de moitié en cas de recherche scientifique à caractère académique.
+2 Les photocopies que la ou le requérant·e fait elle-même ou lui-même dans le cadre d'une recherche
+scientifique à caractère académique sont facturées 20 centimes la page.
+Art. 25
+Information de la ou du requérant·e et avance de frais
+1 La ou le responsable compétent·e attire au préalable l'attention de la ou du requérant·e sur le caractère
+onéreux de la prestation.
+2 Les documents ne sont en principe délivrés qu'après paiement de l'émolument ou d'une avance de frais
+correspondant à l'émolument estimé.
+
+Titre III
+
+Accès aux données personnelles
+
+Chapitre I
+
+Dispositions communes
+
+Art. 26
+
+Données personnelles contenues dans des procédures judiciaires ou des documents
+administratifs
+L'accès aux données personnelles contenues dans des procédures judiciaires ou des documents administratifs
+est régi par le titre II du présent règlement.
+Source SILGENEVE PUBLIC, 5
+
+rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'accès aux documents et aux données ...
+
+Art. 27
 Sous-traitance
 1 Le traitement de données personnelles peut être confié à un tiers pour autant qu'aucune obligation légale ou
 contractuelle de garder le secret ne l'interdise. Le pouvoir judiciaire demeure responsable des données
@@ -219,171 +367,152 @@ personnelles qu'il fait traiter au même titre que s'il les traitait lui-même.
 préalablement à respecter, pour chaque étape du traitement, les prescriptions de la loi et du présent règlement.
 3 La sous-traitance en cascade et le traitement des données personnelles à l'étranger sont interdits.
 
-Chapitre III
-
-Emolument
-
-Art. 20
-Montant
-1 La délivrance de documents en application de la LIPAD ou de la LArch est soumise à perception d'un
-émolument qui s'élève à 1 franc par page ou fraction de page, quels que soient le support et le mode de
-transmission utilisés (art. 28, al. 7, LIPAD et 11, al. 2, LArch).
-2 Lorsque la durée du traitement de la demande excède l'heure, en raison notamment du temps consacré à la
-suppression des mentions soustraites au droit d'accès, à la numérisation ou à l'identification du document, il est
-perçu en sus 50 francs par heure supplémentaire.
-Art. 21
-Recherches scientifiques
-1 L'émolument est réduit de moitié en cas de recherche scientifique.
-2 Les photocopies que le requérant fait lui-même dans le cadre d'une recherche scientifique sont facturées 20
-centimes la page.
-Art. 22
-Envoi postal
-L'envoi postal d'un document est facturé 10 francs ou au prix coûtant arrondi à la dizaine supérieure si les frais
-postaux dépassent 10 francs.
-Art. 23
-Données personnelles de tiers
-La transmission de données personnelles en application de l'article 39, alinéa 1, LIPAD est gratuite pour les
-institutions soumises à la LIPAD.
-Art. 24
-Information du requérant et avance de frais
-1 Le responsable LIPAD compétent attire au préalable l'attention du requérant sur le caractère onéreux de la
-prestation.
-2 Il peut demander une avance des frais réels ou calculés approximativement.
-
-Titre III
+Chapitre II
 
 Accès à ses données personnelles
 
-Art. 25
+Art. 28
 Principe
 Toute personne physique ou morale peut accéder à ses données personnelles selon les conditions et modalités
 définies par le présent règlement.
-Art. 26
-Procédure d'accès à ses données personnelles
-1 La demande d'accès à ses données personnelles doit être formulée par écrit.
-2 Elle n'a pas à être motivée mais son contenu doit permettre d'identifier son objet. Le requérant est au besoin
-invité à préciser sa demande.
-3 Le requérant doit justifier de son identité.
-Art. 27
-Motifs de refus
-1 L'accès à ses données personnelles est refusé, conformément à l'article 46 LIPAD, si un intérêt public ou privé
-prépondérant le justifie.
-2 Un accès partiel ou différé doit être préféré au simple refus.
-Art. 28
-Consultation préalable
-Le responsable LIPAD de juridiction consulte le responsable LIPAD central et le président de la juridiction
-lorsque le traitement de la demande pose une question de principe, présente des enjeux particuliers ou qu'il
-envisage de la préaviser défavorablement ou de la rejeter.
-silgeneve, 4
-
-rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'information du public, l'accès ...
-
 Art. 29
-Préavis de refus
-Lorsque le responsable LIPAD compétent entend refuser ou refuser partiellement l'accès au requérant, il
-transmet préalablement ses observations, la requête et les pièces utiles au préposé cantonal, en vue de sa
-recommandation.
+Procédure d'accès à ses données personnelles
+1 La demande d'accès à ses données personnelles doit être formulée par courrier ou courrier électronique.
+2 La ou le requérant·e peut être invité·e à justifier de son identité et à fournir toute information utile.
 Art. 30
-Décision
-1 En cas de refus ou de refus partiel, le responsable LIPAD compétent notifie sa décision au requérant dans les
-10 jours qui suivent la réception de la recommandation du préposé cantonal, en mentionnant la voie de droit et
-le délai de recours.
-2 La décision est aussi notifiée au préposé cantonal.
-3 Le responsable LIPAD de juridiction communique sa décision au responsable LIPAD central.
+Motifs de refus
+1 L'accès à ses données personnelles est refusé si un intérêt public ou privé prépondérant le justifie.
+2 Un accès partiel ou différé doit être préféré au simple refus.
 Art. 31
-Procédure devant les tribunaux
-Le responsable LIPAD central, cas échéant conjointement avec le responsable LIPAD de juridiction et, s'il en
-décide ainsi, le président de la juridiction ou un magistrat désigné par lui, rédige les actes de procédure et
-représente le pouvoir judiciaire lors des audiences des tribunaux.
+Préavis de refus
+Lorsque la ou le président·e de la commission de gestion du pouvoir judiciaire entend refuser l'accès à la ou au
+requérant·e, elle ou il transmet préalablement ses observations, la requête et les pièces utiles à la ou au
+préposé·e cantonal·e, en vue de sa recommandation.
 Art. 32
-Emolument
-1 La communication au requérant de ses données personnelles en application de la LIPAD est en principe
-gratuite.
-2 Les articles 19, alinéa 2, et 23 sont applicables.
+Décision
+1 En cas de refus, la ou le président·e de la commission de gestion du pouvoir judiciaire notifie sa décision à la
+ou au requérant·e dans les 10 jours qui suivent la réception de la recommandation de la ou du préposé·e
+cantonal·e, en mentionnant la voie de droit et le délai de recours.
+2 La décision est aussi notifiée à la ou au préposé·e cantonal·e.
+3 La ou le responsable de juridiction communique sa décision à la ou au responsable central·e.
+Art. 33
+Contentieux
+La ou le responsable central·e, et, si elle ou il en décide ainsi, la ou le président·e de la commission de gestion
+du pouvoir judiciaire, rédige les actes de procédure et représente le pouvoir judiciaire lors des audiences des
+tribunaux.
+
+Chapitre III
+
+Accès aux données personnelles d'un tiers
+
+Art. 34
+Principe
+L'accès aux données personnelles d'un tiers est en principe interdit.
+
+Chapitre IV
+
+Emoluments
+
+Art. 35
+Emoluments
+1 La communication à la ou au requérant·e de ses données personnelles est en principe gratuite.
+2 Il n'est en principe pas perçu d'émolument entre autorités.
+3 L’article 23, alinéa 3, est au surplus applicable par analogie.
 
 Titre IV
 
 Sort final des archives
 
-Art. 33
+Art. 36
 Versement aux Archives d'Etat
 1 L'archiviste du pouvoir judiciaire verse régulièrement les documents à valeur archivistique aux Archives d'Etat,
 à l'échéance des délais de conservation.
-2 Le responsable LIPAD compétent veille à ce que les services et les juridictions signalent à l'archiviste du
+
+Source SILGENEVE PUBLIC, 6
+
+rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'accès aux documents et aux données ...
+2 La ou le responsable compétent·e veille à ce que les services et les juridictions signalent à l'archiviste du
+
 pouvoir judiciaire les documents archivés présentant un intérêt particulier, par exemple en raison de leur valeur
 juridique ou de l'intérêt public qu'ils ont suscité.
-Art. 34
+Art. 37
 Destruction
 1 Les documents archivés qui n'ont pas été versés aux Archives d'Etat sont détruits à l'échéance des délais de
 conservation.
-2 La destruction est ordonnée par l'archiviste du pouvoir judiciaire, après consultation du responsable LIPAD
-compétent. Elle est en outre subordonnée à l'autorisation des Archives d'Etat.
+2 La destruction est ordonnée par l'archiviste du pouvoir judiciaire, après consultation de la ou du responsable
+compétent·e. Elle est en outre subordonnée à l'autorisation des Archives d'Etat.
 
 Titre V
 
 Vidéosurveillance
 
-Art. 35
+Art. 38
 Principe
 1 Le pouvoir judiciaire exploite un système de vidéosurveillance, nécessaire à :
-a) des fins de sécurité de ses magistrats, de ses collaborateurs et des usagers de la justice, en application
-de l'article 42 LIPAD;
-b) l'accomplissement, par les autorités judiciaires, de leurs tâches légales au sens de l'article 35 LIPAD, à
-savoir lorsqu'elles sont chargées d'instruire les procédures portant sur les plaintes formulées par les
-personnes arrêtées ou détenues contre les agents chargés de leur convoyage et de leur surveillance.
+a) des fins de sécurité de ses magistrat·e·s, des membres du personnel et des usagères et usagers de la
+justice;
+b) l'accomplissement, par les autorités judiciaires, de leurs tâches légales, à savoir d'assurer la protection
+des personnes arrêtées ou détenues contre les mauvais traitements et d'instruire les procédures y
+relatives.
 2 L'utilisation de la vidéosurveillance à d'autres fins, en particulier à celle de contrôler l'activité du personnel du
-pouvoir judiciaire, des agents de la force publique ou des agents de sécurité est interdite.
-Art. 36
+pouvoir judiciaire, des agent·e·s de la force publique ou des agent·e·s de sécurité est interdite.
+Art. 39
 Restrictions
-1 Les zones réservées aux magistrats et au personnel, y compris les couloirs et les autres locaux interdits
-d'accès au public, ne peuvent être dotés de caméras de surveillance.
-2 La vidéosurveillance portant le cas échéant sur un parloir doit respecter la confidentialité des échanges et le
-secret professionnel de l'avocat. Elle n'inclut pas de dispositif audio et ne doit pas permettre de reconnaître les
-documents examinés par les occupants.
-Art. 37
-
+1 Les zones réservées aux magistrat·e·s et au personnel, y compris les couloirs et les autres locaux interdits
+d'accès au public, ne peuvent être équipées de caméras de surveillance.
+2 Lorsque la vidéosurveillance porte sur un parloir, elle doit respecter la confidentialité des échanges et le secret
+professionnel de l'avocat·e. Elle ne permet pas d'écouter ou d'enregistrer les sons, ni de reconnaître les
+documents examinés par les occupant·e·s.
+Art. 40
 Emplacement et signalisation
-
-silgeneve, 5
-
-rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'information du public, l'accès ...
 1 La direction de la logistique du pouvoir judiciaire tient un inventaire et une cartographie des installations de
-
 vidéosurveillance.
 2 L'utilisation d'un dispositif de vidéosurveillance est clairement signalée.
-Art. 38
+Art. 41
 Visionnement, enregistrement et conservation des images
 1 Les images sont détruites après 100 jours, sous réserve d'une décision contraire d'une autorité compétente,
-dans les cas d'application de l'article 35, alinéa 1, lettre b.
+dans les cas d'application de l'article 38, alinéa 1, lettre b.
 2 Les images sont toutefois détruites après 7 jours, sous réserve d'une décision contraire d'une autorité
-compétente, dans les cas d'application de l'article 35, alinéa 1, lettre a.
+compétente, dans les cas d'application de l'article 38, alinéa 1, lettre a.
 3 Le visionnement des images, notamment aux fins d'enregistrement et de conservation, ne peut intervenir qu'à
-la demande d'une autorité compétente ou sur autorisation expresse du secrétaire général du pouvoir judiciaire,
-par un membre du personnel qualifié désigné par lui.
+la demande d'une autorité compétente ou sur autorisation expresse de la ou du secrétaire général·e du pouvoir
+judiciaire, par un membre du personnel désigné par elle ou lui.
 4 La direction de la logistique du pouvoir judiciaire conserve la trace des visionnements et des enregistrements
 effectués ainsi que des remises d'images aux autorités compétentes, en mentionnant la date, l'heure et l'identité
 des personnes ayant participé à ces opérations.
-Art. 39
+Art. 42
 Directives d'application
-Le secrétaire général du pouvoir judiciaire précise si nécessaire par voie de directive les mesures
-organisationnelles et techniques. Il veille ce faisant au respect du principe de la proportionnalité et à la protection
-des données personnelles.
+1 La ou le secrétaire général·e du pouvoir judiciaire précise si nécessaire par voie de directive les mesures
+organisationnelles et techniques. Elle ou il veille ce faisant au respect du principe de la proportionnalité et à la
+protection des données personnelles.
+2 Les directives sont, le cas échéant, communiquées à la ou au préposé·e cantonal·e pour information.
 
 Titre VI
 
 Dispositions finales et transitoires
 
-Art. 40
+Art. 43
+Clause abrogatoire
+Le règlement du pouvoir judicaire sur l'information du public, l'accès aux documents et la protection des données
+personnelles (RIPAD-PJ), du 14 juin 2018, est abrogé.
+Art. 44
+
+Disposition transitoire
+Source SILGENEVE PUBLIC, 7
+
+rsGE E 2 05.52: Règlement du pouvoir judiciaire sur l'accès aux documents et aux données ...
+Le présent règlement s'applique à toutes les demandes d'accès aux documents du pouvoir judiciaire en cours
+au moment de son entrée en vigueur.
+Art. 45
 Entrée en vigueur
-Le présent règlement entre en vigueur le 1er juillet 2018.
+Le présent règlement entre en vigueur le 1er janvier 2022.
 
 RSG
 
 Intitulé
 
 E 2 05.52 R du pouvoir judiciaire sur
-l’information du public, l’accès aux
-documents et la protection des
+l'accès aux documents et aux
 données personnelles
 Modification : néant
 
@@ -393,8 +522,8 @@ d'adoption
 Entrée en
 vigueur
 
-14.06.2018
+01.11.2021
 
-01.07.2018
+01.01.2022
 
-silgeneve, 6
+Source SILGENEVE PUBLIC, 8
