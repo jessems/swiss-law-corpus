@@ -4,20 +4,20 @@ sr: "672.911.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/146"
 title: "Verordnung vom 14. November 2007 zum schweizerisch-südafrikanischen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2009-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/146/20090127/de/xml/fedlex-data-admin-ch-eli-cc-2009-146-20090127-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/146/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-146-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
 672.911.81
 
-Verordnung <br>zum schweizerisch-südafrikanischen <br>Doppelbesteuerungsabkommen
+Verordnung <br>zum schweizerisch-südafrikanischen Doppelbesteuerungsabkommen
 
-vom 14. November 2007 (Stand am 27. Januar 2009)
+vom 14. November 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf den Bundesbeschluss vom 22. Juni 1951[^1] über die Durchführung <br>von zwischenstaatlichen Abkommen des Bundes zur Vermeidung <br>der Doppelbesteuerung, <br>in Ausführung des neuen Abkommens vom 8. Mai 2007[^2] zwischen der <br>Schweizerischen Eidgenossenschaft und Südafrika zur Vermeidung <br>der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen <br>(Abkommen),
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^1] über die Durchführung von internationalen Abkommen im Steuerbereich, <br>in Ausführung des neuen Abkommens vom 8. Mai 2007[^2] zwischen der Schweizerischen Eidgenossenschaft und Südafrika zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen (Abkommen),[^3]
 
 verordnet:
 
@@ -73,7 +73,7 @@ verordnet:
 
 <sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Austausch von Auskünften stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^3] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^4] über das Verwaltungsstrafrecht.
 
 ###### Art. 7 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -117,4 +117,5 @@ Diese Verordnung tritt am 27. Januar 2009 in Kraft.
 
 [^1]: SR 672.2
 [^2]: SR 0.672.911.82
-[^3]: SR 313.0
+[^3]: Fassung gemäss Ziff. II 3 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^4]: SR 313.0
