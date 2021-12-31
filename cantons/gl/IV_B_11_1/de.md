@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "IV B/11/1"
 title: "Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/1/versions/1764/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/1/versions/2267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7201"
 format: "lexwork"
 ---
 
 IV B/11/1
 
-Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit
+Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit \*
 
-(Schulgesundheits- und -zahnpflegeverordnung)
+(Schulgesundheits- und -zahnpflegeverordnung; SGZV)
 
-Vom 26.06.2012 (Stand 01.08.2015)
+Vom 26.06.2012 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
@@ -43,7 +43,9 @@ verordnet:
 
 ###### Art. 4 Schulbehörde
 
-<sup>1</sup> Die zuständige Schulbehörde ernennt zur selbstständigen Berufsausübung im Kanton zugelassene Haus- oder Kinderärztinnen und -ärzte zu Schulärztinnen oder Schulärzten und zugelassene Zahnärztinnen oder -ärzte zu Schulzahnärztinnen oder Schulzahnärzten.
+<sup>1</sup> Die zuständige Schulbehörde ernennt zur Berufsausübung in eigener fachlicher Verantwortung im Kanton zugelassene Haus- oder Kinderärztinnen und -ärzte zu Schulärztinnen oder Schulärzten und zugelassene Zahnärztinnen oder -ärzte zu Schulzahnärztinnen oder Schulzahnärzten. \*
+
+<sup>1a</sup> Die zuständige Schulbehörde kann die schulärztlichen Untersuchungen (Art. 8) auch Pflegefachfrauen oder -männern mit einer Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung im Kanton und einer nachgewiesenen praktischen Tätigkeit im Bereich Kinder und Jugendliche von fünf Jahren übertragen. \*
 
 <sup>2</sup> Sie meldet die Ernannten dem Departement.
 
@@ -59,6 +61,8 @@ verordnet:
 ###### Art. 6 Schulärztinnen und -ärzte; Schulzahnärztinnen und -ärzte
 
 <sup>1</sup> Die Schulärztinnen oder -ärzte führen die gesundheitspflegerischen Leistungen durch.
+
+<sup>1a</sup> Pflegefachfrauen oder -männer gemäss Artikel 4 Absatz 1a sind den Schulärztinnen oder -ärzten betreffend die schulärztlichen Untersuchungen (Art. 8) gleichgestellt. \*
 
 <sup>2–3</sup> … \*
 
@@ -158,14 +162,22 @@ SBE XII/4 312
 | 05.05.2015 | 01.08.2015 | Art. 14 Abs. 1 | geändert | SBE 2015 12 |
 | 05.05.2015 | 01.08.2015 | Art. 15 Abs. 2 | geändert | SBE 2015 12 |
 | 05.05.2015 | 01.08.2015 | Art. 15 Abs. 3 | eingefügt | SBE 2015 12 |
+| 21.12.2021 | 01.01.2022 | Erlasstitel | geändert | SBE 2021 43 |
+| 21.12.2021 | 01.01.2022 | Art. 4 Abs. 1 | geändert | SBE 2021 43 |
+| 21.12.2021 | 01.01.2022 | Art. 4 Abs. 1a | eingefügt | SBE 2021 43 |
+| 21.12.2021 | 01.01.2022 | Art. 6 Abs. 1a | eingefügt | SBE 2021 43 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2012 | 01.08.2012 | Erstfassung | SBE XII/4 312 |
+| Erlasstitel | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 43 |
 | Art. 2 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 4 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 43 |
+| Art. 4 Abs. 1a | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 43 |
 | Art. 5 Abs. 1, d. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 6 Abs. 1a | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 43 |
 | Art. 6 Abs. 2 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 6 Abs. 3 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
 | Art. 8 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
