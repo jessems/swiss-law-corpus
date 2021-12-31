@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.11"
 title: "Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190844/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6519"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.11
 Ausführungsverordnung zum Schweizerischen
 Zivilgesetzbuch (AVZGB)
-vom 11.12.2012 (Fassung in Kraft getreten am 01.09.2020)
+vom 11.12.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Einführungsgesetz vom 10. Februar 2012 zum Schweizerischen Zivilgesetzbuch (EGZGB);
@@ -62,23 +62,8 @@ Sie kontrolliert regelmässig, ob die Bedingungen nach Artikel 1 Abs. 3 erfüllt
 Die Anerkennung verleiht nicht von Amtes wegen Anrecht auf einen Beitrag.
 Art. 3
 
-Finanzielle Beteiligung an Therapien auf Antrag der Staatsanwaltschaft
-1
-Urheberinnen und Urheber von Gewalt, Drohungen oder Nachstellungen,
-die nicht in der Lage sind, die Kosten einer von der Staatsanwaltschaft angeordneten Therapie zu tragen, ohne die Mittel anzugreifen, die sie zur Deckung des Grundbedarfs für sich und ihre Familie brauchen, können vom
-Staat, im Rahmen des Staatsvoranschlags, eine Beteiligung an der Finanzierung ihrer Therapie erhalten.
-2
-Für die Behandlung der Gesuche um finanzielle Beteiligung ist die Staatsanwaltschaft zuständig.
-3
-Wer eine solche Unterstützung beanspruchen möchte, muss alle Angaben
-und Belege vorlegen, die zur Prüfung der finanziellen Situation erforderlich
-sind. Sie oder er ist verpflichtet, jegliche Änderung der persönlichen oder finanziellen Lage unmittelbar zu melden.
-4
-Gelangt die oder der Berechtigte später zu hinreichenden Mitteln oder wird
-nachgewiesen, dass ihre oder seine Bedürftigkeit nicht bestand, so kann der
-Staat die Rückerstattung der Leistungen verlangen. Der Anspruch muss innert zehn Jahren nach Gewährung der finanziellen Beteiligung geltend gemacht werden.
-5
-Das für die Beziehungen zur richterlichen Gewalt zuständige Amt entscheidet über die Rückerstattung der gewährten Leistungen.
+…
+
 Art. 3a
 
 Verfahren bei der sofortigen Wegweisung aus der gemeinsamen
@@ -90,16 +75,30 @@ ist, an drei Gesprächen bei einer anerkannten Organisation zur Betreuung von
 Urheberinnen und Urhebern von häuslicher Gewalt teilzunehmen, und gibt
 ihr oder ihm die Kontaktdaten der im Kanton Freiburg tätigen Organisation.
 Die Kantonspolizei leitet die sachdienlichen Personendaten an die Organisation weiter.
+2
+Wenn innert eines Jahres gegen dieselbe Person mehrere Wegweisungen
+verfügt werden, muss sie die drei obligatorischen Gespräche einmal absolvieren.
+Art. 3b
+Verfahren für den Vollzug der elektronischen Überwachung
+1
+Das Amt für Justizvollzug und Bewährungshilfe (JVBHA) kann jederzeit
+die Daten der elektronischen Überwachung von betroffenen Personen einsehen. Diese werden nur für den Vollzug des verfügten Verbots verwendet.
+2
+Wird festgestellt, dass das Verbot nicht eingehalten wird oder dass das Opfer oder die Gerichtspräsidentin bzw. der Gerichtspräsident aufgesucht wird,
+ist das JVBHA befugt, die Daten den zuständigen Gerichtsbehörden und der
+Polizei zu übermitteln.
+3
+Die gespeicherten Daten werden spätestens zwölf Monate nach dem Ende
+der Massnahme gelöscht.
+4
+Das JVBHA zieht die Kosten für den Vollzug der elektronischen Überwachung ein. Bei Bedarf delegiert es diese Kompetenz an einen anderen
+Kanton.
 
 2
 
 210.11
 
 Zivilgesetzbuch, Ausführungsverordnung
-
-Wenn innert eines Jahres gegen dieselbe Person mehrere Wegweisungen
-verfügt werden, muss sie die drei obligatorischen Gespräche einmal absolvieren.
-2
 
 1.2
 
@@ -137,13 +136,6 @@ der Website und unterstützt die Gemeinden bei deren Benützung.
 3
 Die finanziellen Kosten, die durch die Einrichtung und die Nutzung der
 Website entstehen, gehen zu Lasten des Staates.
-
-3
-
-210.11
-
-Zivilgesetzbuch, Ausführungsverordnung
-
 Art. 7
 Herausgabe
 1
@@ -152,10 +144,18 @@ nimmt die Identität der Person auf und trägt sie im Register ein, bevor sie di
 Fundsache herausgibt.
 2
 Die Gemeinde kann für die Rückgabe der Fundsachen eine Gebühr erheben.
+
 3
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
 Die Gebühr beträgt zwischen 10 und 200 Franken, je nach Wert der Fundsache und der erforderlichen Arbeit.
 4
 Die Kosten, namentlich die Aufbewahrungskosten, gehen zu Lasten der Person, die die Fundsache zurückverlangt.
+3
+
 Art. 8
 Öffentliche Versteigerungen
 1
@@ -182,13 +182,6 @@ oder des Finders oder der Eigentümerin oder des Eigentümers bleiben vorbehalte
 2
 Der Staat zahlt der Gemeinde die tatsächlichen Aufbewahrungskosten bis
 zur Höhe des Nettoerlöses aus der Versteigerung zurück.
-
-4
-
-210.11
-
-Zivilgesetzbuch, Ausführungsverordnung
-
 1.3
 
 Viehverpfändung (Art. 74 EGZGB)
@@ -201,6 +194,13 @@ Register über die Viehverpfändung.
 2
 Ausserdem übt sie oder er die Aufgaben aus, die das Bundesrecht in diesem
 Bereich der Viehinspektorin oder dem Viehinspektor überträgt.
+
+4
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
 Art. 10
 Gebühren
 1
@@ -232,22 +232,19 @@ sie nicht handlungsunfähig ist;
 d) Schweizer Staatsangehörige oder Angehörige eines Mitgliedsstaates der
 Europäischen Union oder der Europäischen Freihandelsassoziation ist
 oder, wenn sie eine andere Staatsangehörigkeit hat, im Besitz einer Niederlassungsbewilligung ist;
-
-5
-
-210.11
-
-Zivilgesetzbuch, Ausführungsverordnung
-
-e)
-
-eine Bestätigung vorlegt, aus der hervorgeht, dass die öffentliche Anstalt, die Gemeinde oder die gemeinnützige Unternehmung sie ermächtigt, die betreffende Tätigkeit zu führen oder zu leiten.
+e) eine Bestätigung vorlegt, aus der hervorgeht, dass die öffentliche Anstalt, die Gemeinde oder die gemeinnützige Unternehmung sie ermächtigt, die betreffende Tätigkeit zu führen oder zu leiten.
 2
 Die Bewilligung wird für die Dauer eines Jahres erteilt. Für die Erneuerung
 muss erneut geprüft werden, ob die Voraussetzungen erfüllt sind.
 3
 Für die Erteilung der Bewilligung wird eine Gebühr von 1000 Franken erhoben. Für jede Erneuerung der Bewilligung wird eine Gebühr von 250 Franken erhoben. Für die Verweigerung einer Bewilligung und für alle Aufsichtsmassnahmen in diesem Bereich wird je nach Umfang und Komplexität der
 geleisteten Arbeit eine Gebühr von 50 bis 500 Franken erhoben.
+5
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
 Art. 12
 Sicherheiten
 1
@@ -277,6 +274,15 @@ Zinssätze und eventuelle zusätzliche Kosten
 1
 Der Zinssatz, den die Kunden für das Darlehen entrichten, darf höchstens
 12 % pro Jahr betragen.
+2
+Es können zusätzlich zum maximalen Zinssatz Kosten für die Versicherung,
+Anlage beziehungsweise Aufbewahrung anfallen. Diese Kosten müssen im
+Darlehensvertrag mit genauer Angabe der verschiedenen Beträge einzeln aufgeführt werden.
+Art. 15
+Beaufsichtigung
+1
+Wer auf Kantonsgebiet das Pfandleihgewerbe ausüben will, muss sicherstellen, dass die Verpfänderinnen und Verpfänder über die Verfügungsbefugnis
+verfügen. Besondere Vorsicht ist angezeigt bei Waren, Werten und Gegenständen, die üblicherweise unter Eigentumsvorbehalt verkauft werden.
 
 6
 
@@ -284,16 +290,6 @@ Der Zinssatz, den die Kunden für das Darlehen entrichten, darf höchstens
 
 Zivilgesetzbuch, Ausführungsverordnung
 
-Es können zusätzlich zum maximalen Zinssatz Kosten für die Versicherung,
-Anlage beziehungsweise Aufbewahrung anfallen. Diese Kosten müssen im
-Darlehensvertrag mit genauer Angabe der verschiedenen Beträge einzeln aufgeführt werden.
-2
-
-Art. 15
-Beaufsichtigung
-1
-Wer auf Kantonsgebiet das Pfandleihgewerbe ausüben will, muss sicherstellen, dass die Verpfänderinnen und Verpfänder über die Verfügungsbefugnis
-verfügen. Besondere Vorsicht ist angezeigt bei Waren, Werten und Gegenständen, die üblicherweise unter Eigentumsvorbehalt verkauft werden.
 1.5
 
 Freiwillige öffentliche Versteigerungen (Art. 78 EGZGB)
@@ -325,13 +321,6 @@ Tarif
 1
 Die Entschädigung der Personen, die für den reibungslosen Ablauf der freiwilligen öffentlichen Versteigerungen sorgen, richtet sich nach dem Tarif des
 Betreibungsamtes für die öffentlichen Zwangsversteigerungen.
-
-7
-
-210.11
-
-Zivilgesetzbuch, Ausführungsverordnung
-
 2 Schlussbestimmungen
 Art. 18
 
@@ -340,6 +329,13 @@ Drohungen oder Nachstellungen betreuen
 1
 Organisationen, die Urheberinnen und Urheber oder Opfer von Gewalt,
 Drohungen oder Nachstellungen betreuen und die zum Zeitpunkt dieser Verordnung staatliche Unterstützung erhalten, verfügen über eine Frist von einem Jahr ab Inkrafttreten dieser Verordnung, um ein Gesuch um Anerkennung an die GSD zu stellen.
+
+7
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
 Art. 19
 
 Übergangsbestimmungen – Veröffentlichung der notwendigen
@@ -370,13 +366,6 @@ Art. 22
 Der Tarif vom 26. Oktober 2010 der festen Grundbuchgebühren (SGF
 214.5.16) wird wie folgt geändert:
 ...
-
-8
-
-210.11
-
-Zivilgesetzbuch, Ausführungsverordnung
-
 Art. 23
 
 Änderungen bisherigen Rechts – Honorare der patentierten Ingenieur-Geometer
@@ -389,6 +378,12 @@ Art. 24
 Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
 folgt geändert:
 ...
+8
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
 Art. 25
 Änderungen bisherigen Rechts – Steuerinventar im Todesfall
 1
@@ -419,12 +414,6 @@ Art. 29
 Die Verordnung vom 14. Dezember 2009 über das Pilzreservat La Chanéaz,
 Gemeinde Montagny, Staatswald La Chanéaz (SGF 721.1.52) wird wie folgt
 geändert:
-9
-
-210.11
-
-Zivilgesetzbuch, Ausführungsverordnung
-
 ...
 Art. 30
 Änderungen bisherigen Rechts – Pilzreservat Moosboden
@@ -439,6 +428,12 @@ Art. 31
 Das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet des
 Pérolles-Sees (SGF 721.2.31) wird wie folgt geändert:
 ...
+9
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
 Art. 32
 
 Änderungen bisherigen Rechts – Naturschutzgebiet des VanilNoir
@@ -468,19 +463,12 @@ Art. 35
 Das Landwirtschaftsreglement vom 27. März 2007 (SGF 910.11) wird wie
 folgt geändert:
 ...
-
-10
-
-210.11
-
-Zivilgesetzbuch, Ausführungsverordnung
-
 Art. 36
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-11
+10
 
 210.11
 
@@ -491,16 +479,22 @@ Beschluss
 30.11.2015
 30.11.2015
 25.08.2020
+25.08.2020
+25.08.2020
 
 Berührtes Element
 Erlass
 Art. 8
 Art. 8a
+Art. 3
 Art. 3a
+Art. 3b
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 
@@ -508,22 +502,30 @@ Inkrafttreten
 01.01.2013
 30.11.2015
 30.11.2015
+01.01.2022
 01.09.2020
+01.01.2022
 
 Quelle (ASF seit 2002)
 2012_122
 2015_121
 2015_121
 2020_099
+2020_099
+2020_099
 
 Inkrafttreten
 01.01.2013
+01.01.2022
 01.09.2020
+01.01.2022
 30.11.2015
 30.11.2015
 
 Quelle (ASF seit 2002)
 2012_122
+2020_099
+2020_099
 2020_099
 2015_121
 2015_121
@@ -531,12 +533,16 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3
 Art. 3a
+Art. 3b
 Art. 8
 Art. 8a
 
 Änderungstyp
 Grunderlass
+aufgehoben
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -544,7 +550,9 @@ eingefügt
 Beschluss
 11.12.2012
 25.08.2020
+25.08.2020
+25.08.2020
 30.11.2015
 30.11.2015
 
-12
+11

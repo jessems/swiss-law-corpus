@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "210.11"
 title: "Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190844/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6519"
 format: "pdf"
 ---
 
 210.11
 Ordonnance d'application du code civil suisse (OACC)
-du 11.12.2012 (version entrée en vigueur le 01.09.2020)
+du 11.12.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 10 février 2012 d'application du code civil suisse (LACC);
@@ -59,24 +59,8 @@ La reconnaissance n'ouvre pas d'office le droit à une contribution.
 
 Art. 3
 
-Participation financière pour thérapies suivies sur la proposition
-du Ministère public
-1
-Les auteur-e-s d'actes de violence, de menaces ou de harcèlement qui ne disposent pas des ressources suffisantes pour supporter les frais d'une thérapie
-suivie sur la proposition du Ministère public sans s'exposer à la privation des
-choses nécessaires à leur existence ou à celle de leur famille peuvent bénéficier d'une participation de l'Etat pour le financement de leur thérapie, dans les
-limites du budget de l'Etat.
-2
-Le Ministère public est compétent pour traiter ces demandes de participation financière.
-3
-Celui ou celle qui entend bénéficier d'un tel soutien doit fournir tous les renseignements et toutes les pièces justificatives nécessaires à l'examen de sa situation financière. Il ou elle est tenu-e de signaler immédiatement toute modification survenue dans sa situation personnelle et économique.
-4
-Si le ou la bénéficiaire revient à meilleure fortune ou s'il est démontré que
-son état d'indigence n'existait pas, l'Etat peut exiger de lui le remboursement
-de ses prestations. La prétention doit être invoquée dans les dix ans dès l'octroi de la participation financière.
-5
-Le service chargé des relations avec le Pouvoir judiciaire est compétent
-pour demander le remboursement des prestations accordées.
+…
+
 Art. 3a
 
 Procédure en cas d'expulsion immédiate du logement commun
@@ -89,13 +73,21 @@ prise en charge des auteur-e-s de violence domestique et lui transmet les coordo
 Si, pendant une période d'une année, plusieurs expulsions de domicile sont
 prononcées contre une même personne, celle-ci est astreinte à suivre une
 seule fois les trois entretiens obligatoires.
-
+Art. 3b
+Procédure d'exécution de la surveillance électronique
+1
+Le Service de l'exécution des sanctions pénales et de la probation (ci-après:
+le SESPP) peut en tout temps prendre connaissance des données relatives à la
+surveillance électronique des personnes concernées. Celles-là ne sont utilisées que pour l'exécution de l'interdiction prononcée.
 2
-
-210.11
-
-Code civil - O d'application
-
+En cas de constatation du non-respect de l'interdiction ou en cas de sollicitation de la victime ou du président ou de la présidente de tribunal, le SESPP
+est habilité à transmettre ces données aux autorités judiciaires compétentes et
+aux autorités de police.
+3
+Les données enregistrées sont effacées au plus tard douze mois après la fin
+de la mesure.
+4
+Le SESPP perçoit les frais d'exécution de la surveillance électronique. Il délègue sa compétence à un autre canton si nécessaire.
 1.2
 
 Choses trouvées (art. 69 LACC)
@@ -110,10 +102,17 @@ La commune numérote l'objet et le répertorie dans un registre dans lequel
 elle mentionne le numéro attribué, le lieu où la chose a été trouvée, la date à
 laquelle elle a été trouvée et, le cas échéant, l'identité de la personne qui l'a
 trouvée.
-3
+2
+
+210.11
+
+Code civil - O d'application
+
 La personne qui a trouvé la chose et qui entend en conserver la possession
 doit remettre une photographie de la chose trouvée ou laisser la commune ou
 la police en prendre.
+3
+
 Art. 5
 Droits de la personne qui a trouvé la chose
 1
@@ -145,19 +144,11 @@ chose trouvée.
 2
 La commune est autorisée à percevoir un émolument lors de la restitution
 des choses trouvées.
-
 3
-
-210.11
-
-Code civil - O d'application
-
 Le montant est compris entre 10 et 200 francs, selon la valeur de la chose
 trouvée et le travail nécessaire.
 4
 Les frais, notamment les frais de conservation, sont à la charge de la personne qui réclame la chose trouvée.
-3
-
 Art. 8
 Enchères publiques
 1
@@ -165,7 +156,13 @@ La commune remet à l'Office cantonal des faillites (ci-après: l'OFAIL) les
 choses à valeur marchande à réaliser aux enchères publiques (art. 721 CC).
 2
 L'OFAIL est compétent pour autoriser les enchères publiques.
+
 3
+
+210.11
+
+Code civil - O d'application
+
 La vente aux enchères n'est pas soumise aux dispositions des articles 17 et
 suivants de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
 faillite.
@@ -178,6 +175,8 @@ par l'OFAIL, aux frais de l'Etat.
 6
 La DSJ édicte des directives précisant la nature des choses trouvées à réaliser, les modalités de la remise de celles-ci par la commune à l'OFAIL ainsi
 que les conditions des ventes aux enchères.
+3
+
 Art. 8a
 Produit des enchères publiques
 1
@@ -199,13 +198,6 @@ prescriptions fédérales en la matière.
 2
 En outre, il ou elle effectue les tâches en ce domaine attribuées par le droit
 fédéral à l'inspecteur ou à l'inspectrice du bétail.
-
-4
-
-210.11
-
-Code civil - O d'application
-
 Art. 10
 Emoluments
 1
@@ -213,6 +205,13 @@ Un émolument est perçu en application, par analogie, des articles 7, 9 à 15
 et 42 de l'ordonnance fédérale du 23 septembre 1996 sur les émoluments perçus en application de la loi fédérale sur la poursuite pour dettes et la faillite
 pour les inscriptions, notifications, établissement de pièces, communications,
 renseignements, publications, déplacements et débours.
+
+4
+
+210.11
+
+Code civil - O d'application
+
 1.4
 
 Prêts sur gages (art. 75 LACC)
@@ -244,13 +243,6 @@ chaque renouvellement de l'autorisation, il est perçu un émolument de 250
 francs. En cas de refus de l'autorisation, de même que pour toutes les mesures
 de surveillance de ce secteur d'activité, il est perçu un émolument de 50 à 500
 francs, selon l'importance et la complexité du travail accompli.
-
-5
-
-210.11
-
-Code civil - O d'application
-
 Art. 12
 Sûretés
 1
@@ -259,7 +251,13 @@ intérêts revendiqués par les clients.
 2
 La DSJ fixe le montant des sûretés dans une fourchette comprise entre
 10'000 et 100'000 francs.
-3
+
+5
+
+210.11
+
+Code civil - O d'application
+
 Les sûretés peuvent être fournies sous la forme:
 a) d'un cautionnement ou d'une déclaration de garantie d'une banque ou
 d'un établissement d'assurance;
@@ -269,6 +267,8 @@ d) d'un dépôt en espèces.
 4
 Les revenus des obligations de caisse et du dépôt en espèces reviennent à la
 personne dépositaire.
+3
+
 Art. 13
 Obligation de renseigner
 1
@@ -291,13 +291,6 @@ Contrôle
 La personne qui entend exercer sur le territoire cantonal le prêt sur gages est
 tenue de s'assurer du droit de disposition de ses fournisseurs. Elle sera particulièrement circonspecte en présence de marchandises, de valeurs et d'objets
 usuellement vendus sous réserve de propriété.
-
-6
-
-210.11
-
-Code civil - O d'application
-
 1.5 Enchères publiques volontaires (art. 78 LACC)
 Art. 16
 Autorisation de la DSJ
@@ -306,7 +299,16 @@ La personne que la DSJ autorise à veiller au bon déroulement des enchères
 doit être âgée de 18 ans révolus et répondre aux conditions suivantes:
 a) établir, par la production d'un extrait de son casier judiciaire, qu'elle n'a
 pas fait l'objet, dans les deux ans précédant le dépôt de la requête d'autorisation, de condamnation incompatible avec l'exercice de l'activité;
-b) fournir une déclaration de l'office des poursuites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n'est pas sous le
+
+6
+
+210.11
+
+Code civil - O d'application
+
+b)
+
+fournir une déclaration de l'office des poursuites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n'est pas sous le
 coup d'un acte de défaut de biens, et fournir une déclaration de l'office
 des faillites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n'a pas fait l'objet d'une procédure de faillite;
 c) fournir une déclaration de la justice de paix attestant qu'elle n'est pas
@@ -340,6 +342,11 @@ Les organisations qui prennent en charge les auteur-e-s et/ou les victimes
 d'actes de violence, de menaces ou de harcèlement et qui bénéficient d'un
 soutien étatique au moment de l'entrée en vigueur de la présente ordonnance
 disposent d'un délai d'une année dès l'entrée en vigueur de la présente ordonnance pour adresser une demande de reconnaissance à la DSAS.
+Art. 19
+
+Dispositions transitoires – Publication sur Internet des indications nécessaires relatives à la chose trouvée
+1
+Les pratiques relatives à la collecte des choses trouvées actuellement en vigueur dans les communes sont maintenues jusqu'à ce que le système informatique désigné par le Conseil d'Etat soit opérationnel.
 
 7
 
@@ -347,11 +354,6 @@ disposent d'un délai d'une année dès l'entrée en vigueur de la présente ord
 
 Code civil - O d'application
 
-Art. 19
-
-Dispositions transitoires – Publication sur Internet des indications nécessaires relatives à la chose trouvée
-1
-Les pratiques relatives à la collecte des choses trouvées actuellement en vigueur dans les communes sont maintenues jusqu'à ce que le système informatique désigné par le Conseil d'Etat soit opérationnel.
 Art. 20
 Abrogations
 1
@@ -387,6 +389,12 @@ Modifications – Subventions
 Le règlement du 22 août 2000 sur les subventions (RSF 616.11) est modifié
 comme il suit:
 ...
+Art. 25
+Modifications – Inventaire fiscal au décès
+1
+L'arrêté du 20 mars 2001 sur l'inventaire fiscal au décès (RSF 631.38) est
+modifié comme il suit:
+...
 
 8
 
@@ -394,12 +402,6 @@ comme il suit:
 
 Code civil - O d'application
 
-Art. 25
-Modifications – Inventaire fiscal au décès
-1
-L'arrêté du 20 mars 2001 sur l'inventaire fiscal au décès (RSF 631.38) est
-modifié comme il suit:
-...
 Art. 26
 
 Modifications – Protection de la faune et de la flore fribourgeoises
@@ -438,6 +440,12 @@ Modifications – Réserve naturelle du lac de Pérolles
 1
 Le règlement du 31 mai 1983 concernant la réserve naturelle du lac de Pérolles (RSF 721.2.31) est modifié comme il suit:
 ...
+Art. 32
+Modifications – Protection de la réserve du Vanil-Noir
+1
+Le règlement du 11 janvier 1983 concernant la protection de la réserve du
+Vanil-Noir (RSF 721.2.51) est modifié comme il suit:
+...
 
 9
 
@@ -445,12 +453,6 @@ Le règlement du 31 mai 1983 concernant la réserve naturelle du lac de Pérolle
 
 Code civil - O d'application
 
-Art. 32
-Modifications – Protection de la réserve du Vanil-Noir
-1
-Le règlement du 11 janvier 1983 concernant la protection de la réserve du
-Vanil-Noir (RSF 721.2.51) est modifié comme il suit:
-...
 Art. 33
 
 Modifications – Réserve forestière des Vanils du Paradis et de la
@@ -489,17 +491,23 @@ Elément touché
 30.11.2015
 30.11.2015
 25.08.2020
+25.08.2020
+25.08.2020
 
 Acte
 Art. 8
 Art. 8a
+Art. 3
 Art. 3a
+Art. 3b
 
 Type de
 modification
 acte de base
 modifié
 introduit
+abrogé
+introduit
 introduit
 
 Entrée en
@@ -507,14 +515,18 @@ vigueur
 01.01.2013
 30.11.2015
 30.11.2015
+01.01.2022
 01.09.2020
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2013
+01.01.2022
 01.09.2020
+01.01.2022
 30.11.2015
 30.11.2015
 
@@ -524,17 +536,23 @@ Source (ROF depuis 2002)
 2015_121
 2015_121
 2020_099
+2020_099
+2020_099
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3
 Art. 3a
+Art. 3b
 Art. 8
 Art. 8a
 
 Type de
 modification
 acte de base
+abrogé
+introduit
 introduit
 modifié
 introduit
@@ -542,12 +560,16 @@ introduit
 Adoption
 11.12.2012
 25.08.2020
+25.08.2020
+25.08.2020
 30.11.2015
 30.11.2015
 
 11
 
 2012_122
+2020_099
+2020_099
 2020_099
 2015_121
 2015_121
