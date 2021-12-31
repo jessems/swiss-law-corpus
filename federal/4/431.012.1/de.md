@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20211201/de/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20211201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Durchführung von statistischen <br>Erhebungen des Bund
 
 (Statistikerhebungsverordnung)**[^1]**
 
-vom 30. Juni 1993 (Stand am 1. Dezember 2021)
+vom 30. Juni 1993 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -308,7 +308,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
 | Befragte: | Zivilstandsämter, Ärzte/Ärztinnen, Hebammen |
 | Auskunftspflicht: | Obligatorisch |
@@ -335,7 +335,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
 | Befragte: | Zivilstandsämter |
 | Auskunftspflicht: | Obligatorisch |
@@ -348,7 +348,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
 | Befragte: | Eidgenössisches Amt für das Zivilstandswesen |
 | Auskunftspflicht: | Obligatorisch |
@@ -361,7 +361,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
 | Befragte: | Zivilstandsämter |
 | Auskunftspflicht: | Obligatorisch |
@@ -374,7 +374,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
 | Befragte: | Zivilstandsämter |
 | Auskunftspflicht: | Obligatorisch |
@@ -387,7 +387,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
 | Befragte: | Zivilstandsämter |
 | Auskunftspflicht: | Obligatorisch |
@@ -400,7 +400,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
 | Befragte: | Zivilstandsämter |
 | Auskunftspflicht: | Obligatorisch |
@@ -413,7 +413,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Angaben in elektronischer Form via die zentrale Datenbank «Infostar» gemäss Dokument des BFS: Schweizerische Statistik der natürlichen Bevölkerungsbewegung (Liste der Merkmale der Statistikmeldungen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung; Verknüpfung von Daten aus folgenden Quellen: Statistik des Gesundheitszustands der Lebendgeborenen, Medizinische Statistik der Krankenhäuser |
 | Befragte: | Zivilstandsämter, Ärzte/Ärztinnen, Kantonale Krebsregister, Politische Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten |
 | Auskunftspflicht: | Obligatorisch |
@@ -467,7 +467,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Arbeitsmarktstatus, Indikatoren zur Erwerbssituation, Arbeitssuche, Weiterbildung, unbezahlte Arbeit, Migration, Altersvorsorge und weitere soziodemografische und ökonomische Merkmale zur Bestimmung der Lebenslage der Zielperson und der Haushaltsmitglieder; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Arbeitsmarktstatus, Indikatoren zur Erwerbssituation, Arbeitssuche, Weiterbildung, unbezahlte Arbeit, Migration, Altersvorsorge und weitere soziodemografische und ökonomische Merkmale zur Bestimmung der Lebenslage der Zielperson und der Haushaltsmitglieder; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe bestehend aus natürlichen Personen, einschliesslich einer Zusatzstichprobe aus Personen ausländischer Nationalität, CAWI (Online-Fragebogen) oder CATI (telefonische Befragung); Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR), Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS] und Staatssekretariat für Wirtschaft [SECO]), Statistik der Struktur und Demografie von Unternehmen (STATENT) |
 | Befragte: | Personen in Privathaushalten, ZAS und SECO |
 | Auskunftspflicht: | Freiwillig |
@@ -482,7 +482,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Arbeitsmarktstatus, Indikatoren zur Erwerbssituation, Arbeitssuche, Weiterbildung, unbezahlte Arbeit, Migration und weitere soziodemografische und ökonomische Merkmale zur Bestimmung der Lebenslage der Zielperson und Haushaltsmitglieder, AHV/IV‑pflichtige Einkommen, AHV/IV‑Renten und andere Leistungen der Sozialversicherungen; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Arbeitsmarktstatus, Indikatoren zur Erwerbssituation, Arbeitssuche, Weiterbildung, unbezahlte Arbeit, Migration und weitere soziodemografische und ökonomische Merkmale zur Bestimmung der Lebenslage der Zielperson und Haushaltsmitglieder, AHV/IV‑pflichtige Einkommen, AHV/IV‑Renten und andere Leistungen der Sozialversicherungen; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Verknüpfung von Daten aus folgenden Quellen: Schweizerische Arbeitskräfteerhebung (SAKE), Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS] und Staatssekretariat für Wirtschaft [SECO]) |
 | Befragte: | ZAS, SECO (Registererhebungen) |
 | Auskunftspflicht: | – |
@@ -534,7 +534,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Löhne, Arbeitszeit, personen- und arbeitsplatzbezogene Merkmale, AHV-Versichertennummer |
+| Erhebungsgegenstand: | Löhne, Arbeitszeit, personen- und arbeitsplatzbezogene Merkmale, AHV-Nummer |
 | Art der Erhebung und<br>Erhebungsmethode: | Repräsentative Stichprobe; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Statistik der Bevölkerung und der Haushalte (STATPOP), Zentrales Migrationsinformationssystem (ZEMIS) und kantonale Lehrlingsregister |
 | Aufstockungsmöglichkeit: | Kantonal möglich |
 | Befragte: | Unternehmen, Betriebe, öffentliche Verwaltungen, Betriebe des öffentlichen Rechts und andere öffentlich-rechtliche Körperschaften |
@@ -548,7 +548,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Anzahl Beschäftigte nach Arbeitsort, Beschäftigungsgrad, Vollzeitäquivalente (VZÄ), Geschlecht und Nationalität; Anzahl Lernende; Anzahl Grenzgänger/innen; Wirtschaftszweig; Auslandverflechtung, Aussenhandel; Rechtsform, Betriebszeit; Verbindung mit anderen Unternehmen, Umsatz, Jahr der Tätigkeitsaufnahme, andere Merkmale zur Beschreibung der Struktur, des Status, der Art der Unternehmensgründung sowie weiterer demografischer Ereignisse im Zusammenhang mit den Unternehmen oder Arbeitsstätten; auf Anfrage Individualdaten mit AHV-Versichertennummer |
+| Erhebungsgegenstand: | Anzahl Beschäftigte nach Arbeitsort, Beschäftigungsgrad, Vollzeitäquivalente (VZÄ), Geschlecht und Nationalität; Anzahl Lernende; Anzahl Grenzgänger/innen; Wirtschaftszweig; Auslandverflechtung, Aussenhandel; Rechtsform, Betriebszeit; Verbindung mit anderen Unternehmen, Umsatz, Jahr der Tätigkeitsaufnahme, andere Merkmale zur Beschreibung der Struktur, des Status, der Art der Unternehmensgründung sowie weiterer demografischer Ereignisse im Zusammenhang mit den Unternehmen oder Arbeitsstätten; auf Anfrage Individualdaten mit AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Teilerhebung |
 | Befragte: | Unternehmen und Arbeitsstätten des privaten und des öffentlichen Sektors aller Wirtschaftszweige |
 | Auskunftspflicht: | Obligatorisch |
@@ -562,12 +562,12 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Strukturmerkmale von Unternehmen und Arbeitsstätten (Beschäftigte, Art der wirtschaftlichen Aktivität, Standort, Auslandverflechtung, Rechtsform, Import / Export), demografische Merkmale der Unternehmen (Unternehmensgründungen, Überlebensraten neugegründeter Unternehmen, Bestand aktiver Unternehmen, wachstumsstarke Unternehmen, Aufgabe der Wirtschaftstätigkeit, Indikatoren für das Wirtschaftswachstum) |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Registererhebung; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister, Eidgenössisches Gebäude- und Wohnungsregister, administrativen Daten (AHV-Ausgleichskassen, Eidgenössische Steuerverwaltung, Eidgenössische Zollverwaltung) Aktualisierungserhebungen des BUR, landwirtschaftliche Strukturerhebung, Beschäftigungsstatistik, Schweizerische Forststatistik (Vollerhebung, FSv) |
-| Befragte: | Betriebs- und Unternehmensregister, Eidgenössisches Gebäude- und Wohnungsregister, AHV-Ausgleichskassen, Eidgenössische Steuerverwaltung, Eidgenössische Zollverwaltung. |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Registererhebung; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister, Eidgenössisches Gebäude- und Wohnungsregister, administrativen Daten (AHV-Ausgleichskassen, Eidgenössische Steuerverwaltung, Bundesamt für Zoll und Grenzsicherheit[^36]) Aktualisierungserhebungen des BUR, landwirtschaftliche Strukturerhebung, Beschäftigungsstatistik, Schweizerische Forststatistik (Vollerhebung, FSv) |
+| Befragte: | Betriebs- und Unternehmensregister, Eidgenössisches Gebäude- und Wohnungsregister, AHV-Ausgleichskassen, Eidgenössische Steuerverwaltung, Bundesamt für Zoll und Grenzsicherheit. |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
 | Periodizität: | Jährlich |
-| Mitwirkende bei der Durchführung: | AHV-Ausgleichskassen, Zentrale Ausgleichstelle (ZAS), Bundesamt für Sozialversicherungen, regionale Statistikämter, Eidgenössische Steuerverwaltung, Eidgenössische Zollverwaltung, Bundesamt für Landwirtschaft, Bundesamt für Umwelt, kantonale Ämter für Landwirtschaft |
+| Mitwirkende bei der Durchführung: | AHV-Ausgleichskassen, Zentrale Ausgleichstelle (ZAS), Bundesamt für Sozialversicherungen, regionale Statistikämter, Eidgenössische Steuerverwaltung, Bundesamt für Zoll und Grenzsicherheit, Bundesamt für Landwirtschaft, Bundesamt für Umwelt, kantonale Ämter für Landwirtschaft |
 | Besondere Bestimmungen: | Veröffentlicht werden können die Daten gemäss Artikel 10 Absatz 2 der Verordnung gegliedert nach Gemeinden, geografischen Regionen, Wirtschaftsbranchen, Grössenklassen und Rechtsformen, die die Unternehmen und Institutionen betreffen, sowie nach der Gesamtzahl der Beschäftigten und der Beschäftigung in Vollzeitäquivalenten. |
 
 ## 24. Betreibungs- und Konkursstatistik
@@ -588,7 +588,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Produzentenpreise von Waren und Dienstleistungen für den Binnenmarkt und für den Export; Importpreise; Rabatte, Strukturdaten (Mengen, Umsätze) |
-| Art der Erhebung und Erhebungsmethode: | Teilerhebung; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Eidgenössische Steuerverwaltung (ESTV) und Eidgenössischen Zollverwaltung (EZV) |
+| Art der Erhebung und Erhebungsmethode: | Teilerhebung; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Eidgenössische Steuerverwaltung (ESTV) und Bundesamt für Zoll und Grenzsicherheit (BAZG) |
 | Befragte: | Private und öffentliche Unternehmen und Betriebe, Organisationen der Wirtschaft, Verwaltungsstellen, Branchenorganisation |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -682,7 +682,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Einkommen und Ausgaben von Privathaushalten, Mengenverbrauch von ausgewählten Gütern, Strukturdaten von Haushalten und Personen, Konsum- und Sparverhalten, Sonderthemen; AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Einkommen und Ausgaben von Privathaushalten, Mengenverbrauch von ausgewählten Gütern, Strukturdaten von Haushalten und Personen, Konsum- und Sparverhalten, Sonderthemen; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von Privathaushalten, schriftliche und telefonische Befragung; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR), Gebäude- und Wohnungsstatistik (GWS) und Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS]) |
 | Befragte: | Privathaushalte und ZAS |
 | Auskunftspflicht: | Freiwillig |
@@ -695,7 +695,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Einkommen und Vermögen von Privathaushalten und ihren Mitgliedern, Indikatoren zu den Lebensbedingungen, zur Armut und zur sozialen Ausgrenzung, andere soziodemografische und sozioökonomische Merkmale zur Bewertung der Situation der Haushalte und ihrer Mitglieder, Sonderthemen; AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Einkommen und Vermögen von Privathaushalten und ihren Mitgliedern, Indikatoren zu den Lebensbedingungen, zur Armut und zur sozialen Ausgrenzung, andere soziodemografische und sozioökonomische Merkmale zur Bewertung der Situation der Haushalte und ihrer Mitglieder, Sonderthemen; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von Privathaushalten, telefonische Befragung, persönliche Befragung und schriftliche Ergänzungsbefragung; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR), Gebäude- und Wohnungsstatistik (GWS), Neurentenstatistik (NRS), Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS] und Staatssekretariat für Wirtschaft [SECO]), kantonale Steuerregister und Statistik der Sozialhilfeempfänger/innen |
 | Befragte: | Personen in Privathaushalten (Befragung), kantonale und kommunale Steuerbehörden, ZAS und SECO (Registererhebungen) |
 | Auskunftspflicht: | Freiwillig für Personen in Privathaushalten (Befragung) |
@@ -780,7 +780,7 @@ Anhang
 | Befragte: | Bauherren, Architekten, Amtsstellen und Unternehmen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
-| Periodizität: | Vierteljährlich in Übereinstimmung mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 2017[^36] über das eidgenössische Gebäude- und Wohnungsregister; jährlich für ausgewählte Erhebungsstellen |
+| Periodizität: | Vierteljährlich in Übereinstimmung mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 2017[^37] über das eidgenössische Gebäude- und Wohnungsregister; jährlich für ausgewählte Erhebungsstellen |
 | Mitwirkende bei der Durchführung: | Kantonale und kommunale Bauverwaltungen und registerführende Stellen von Bund, Kantonen und Gemeinden (im Rahmen der Nachführung des GWR) |
 | Besondere Bestimmungen: | Enthält auch Auskünfte gemäss Artikel 45 Absatz 2 der Raumplanungsverordnung vom <br>28. Juni 2000 (SR*700.1*). |
 
@@ -793,7 +793,7 @@ Anhang
 | Befragte: | Bauherren, Architekten |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
-| Periodizität: | Vierteljährlich in Übereinstimmung mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 2017[^37] über das eidgenössische Gebäude- und Wohnungsregister |
+| Periodizität: | Vierteljährlich in Übereinstimmung mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 2017[^38] über das eidgenössische Gebäude- und Wohnungsregister |
 | Mitwirkende bei der Durchführung: | Kantonale und kommunale Bauverwaltungen und registerführende Stellen von Bund, Kantonen und Gemeinden (im Rahmen der Nachführung des GWR) |
 | Besondere Bestimmungen: | – |
 
@@ -867,12 +867,12 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Schwere Sachentransportfahrzeuge mit Immatrikulation in der Schweiz, Leistungen (Kilometer), Gewicht (Tonnen) und Art der transportierten Güter, Frachtart, Art des Verkehrs, Auf- und Abladeorte, Leerfahrten |
-| Art der Erhebung und Erhebungsmethode: | Stichprobenerhebung auf dem Korrespondenzweg oder mittels Internet-Befragung; Verknüpfung von Daten aus folgenden Quellen: Informationssystem Verkehrszulassung (IVZ) des Bundesamts für Strassen, Daten zur Leistungsabhängigen Schwerverkehrsabgabe (LSVA) der Eidgenössischen Zollverwaltung |
+| Art der Erhebung und Erhebungsmethode: | Stichprobenerhebung auf dem Korrespondenzweg oder mittels Internet-Befragung; Verknüpfung von Daten aus folgenden Quellen: Informationssystem Verkehrszulassung (IVZ) des Bundesamts für Strassen, Daten zur Leistungsabhängigen Schwerverkehrsabgabe (LSVA) des Bundesamts für Zoll und Grenzsicherheit (BAZG) |
 | Befragte: | Halter/innen von schweren Sachentransportfahrzeugen mit Immatrikulation in der Schweiz |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | Referenzperioden über das Jahr verteilt |
 | Periodizität: | Laufend |
-| Mitwirkende bei der Durchführung: | Eidgenössische Zollverwaltung, Bundesamt für Strassen |
+| Mitwirkende bei der Durchführung: | Bundesamt für Zoll und Grenzsicherheit, Bundesamt für Strassen |
 | Besondere Bestimmungen: | – |
 
 ## 49. Grenzüberquerender Güterverkehr auf der Strasse
@@ -880,12 +880,12 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Sachentransportfahrzeuge mit ausländischer Immatrikulation beim Grenzübertritt; Leistungen (Kilometer), Gewicht (Tonnen) und Art der transportierten Güter, Frachtart, Art des Verkehrs, Auf- und Abladeorte |
-| Art der Erhebung und Erhebungsmethode: | Stichprobenerhebung mittels Interviews; Verknüpfung mit den LSVA-Daten der Eidgenössischen Zollverwaltung |
+| Art der Erhebung und Erhebungsmethode: | Stichprobenerhebung mittels Interviews; Verknüpfung mit den LSVA-Daten des Bundesamts für Zoll und Grenzsicherheit |
 | Befragte: | Führer/innen von Sachentransportfahrzeugen mit ausländischer Immatrikulation |
 | Auskunftspflicht: | Freiwillig |
 | Zeitpunkt der Durchführung: | Referenztage über das Jahr verteilt |
 | Periodizität: | Alle fünf Jahre |
-| Mitwirkende bei der Durchführung: | Eidgenössische Zollverwaltung, Bundesamt für Strassen, Bundesamt für Raumentwicklung, Bundesamt für Verkehr, private Auftragnehmer/innen |
+| Mitwirkende bei der Durchführung: | Bundesamt für Zoll und Grenzsicherheit, Bundesamt für Strassen, Bundesamt für Raumentwicklung, Bundesamt für Verkehr, private Auftragnehmer/innen |
 | Besondere Bestimmungen: | – |
 
 ## 50. Statistik der Strassenverkehrsunfälle
@@ -924,7 +924,7 @@ Anhang
 | Auskunftspflicht: | – |
 | Zeitpunkt der Durchführung: | – |
 | Periodizität: | Alle fünf Jahre |
-| Mitwirkende bei der Durchführung: | Eidgenössische Zollverwaltung |
+| Mitwirkende bei der Durchführung: | Bundesamt für Zoll und Grenzsicherheit |
 | Besondere Bestimmungen: | – |
 
 ## 53. Statistik des öffentlichen Verkehrs
@@ -952,7 +952,7 @@ Anhang
 | Auskunftspflicht: | Freiwillig |
 | Zeitpunkt der Durchführung: | – |
 | Periodizität: | Alle fünf Jahre |
-| Mitwirkende bei der Durchführung: | Bundesamt für Raumentwicklung, Bundesamt für Strassen, Bundesamt für Verkehr, Eidgenössische Zollverwaltung, Eisenbahnunternehmen, private Auftragnehmer |
+| Mitwirkende bei der Durchführung: | Bundesamt für Raumentwicklung, Bundesamt für Strassen, Bundesamt für Verkehr, Bundesamt für Zoll und Grenzsicherheit, Eisenbahnunternehmen, private Auftragnehmer |
 | Besondere Bestimmungen: | – |
 
 ## 56. Pensionskassenstatistik
@@ -972,7 +972,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Meldungen über Renten- und Kapitalbezüge der 2. und der 3. Säule, über Vorbezüge oder Rückzahlungen im Rahmen der Wohneigentumsförderung, über Rentenbezüge der 1. Säule; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Meldungen über Renten- und Kapitalbezüge der 2. und der 3. Säule, über Vorbezüge oder Rückzahlungen im Rahmen der Wohneigentumsförderung, über Rentenbezüge der 1. Säule; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung; Verknüpfung von Daten aus folgenden Quellen: Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS]), Meldungen von neuen Leistungen der 2. und der 3. Säule (ESTV) und Vorbezüge oder Rückzahlungen im Rahmen der Wohneigentumsförderung, Statistik der Bevölkerung und der Haushalte (STATPOP); Längsschnittanalyse des Übergangs in den Ruhestand |
 | Befragte: | Eidgenössische Steuerverwaltung (ESTV) und ZAS |
 | Auskunftspflicht: | Obligatorisch |
@@ -1051,7 +1051,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Gesundheitszustand, Lebensgewohnheiten und Gesundheitsverhalten, Prävention, Behinderungen und gesundheitliche Belastungen, Angebot und Inanspruchnahme von Dienstleistungen des Gesundheits- und Sozialwesens, Versicherungsverhältnisse und soziale Sicherheit; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Gesundheitszustand, Lebensgewohnheiten und Gesundheitsverhalten, Prävention, Behinderungen und gesundheitliche Belastungen, Angebot und Inanspruchnahme von Dienstleistungen des Gesundheits- und Sozialwesens, Versicherungsverhältnisse und soziale Sicherheit; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von ca. 10 000 Personen; telefonische computergestützte Befragung, kann ergänzt werden durch computergestützte persönliche Befragung und schriftliche Befragung; Verknüpfung der Erhebungsdaten mit der Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) |
 | Aufstockungsmöglichkeit: | Kantonal möglich |
 | Befragte: | Personen ab 15 Jahren in Privathaushalten; Gemeinden, Kantone und Bundesstellen |
@@ -1104,7 +1104,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Empfänger/innen kantonaler und kommunaler bedarfsabhängiger Leistungen; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Empfänger/innen kantonaler und kommunaler bedarfsabhängiger Leistungen; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung auf Jahresbasis; Verknüpfung von Daten aus folgenden Quellen: Zentrales Migrationsinformationssystem (ZEMIS), Statistik der Bevölkerung und der Haushalte (STATPOP), Staatssekretariat für Wirtschaft (SECO), Zentrales Versichertenregister (Unique Person Identification, UPI) |
 | Befragte: | Zuständige Dienststellen in den Kantonen und Gemeinden, betroffene Personen |
 | Auskunftspflicht: | Obligatorisch |
@@ -1117,7 +1117,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Personen des Flüchtlings- und des Asylbereichs, die Sozialhilfe beziehen; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Personen des Flüchtlings- und des Asylbereichs, die Sozialhilfe beziehen; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung und Stichprobe; Verknüpfung von Daten aus folgenden Quellen: Zentrales Migrationsinformationssystem (ZEMIS), Statistik der Bevölkerung und der Haushalte (STATPOP), Staatssekretariat für Wirtschaft (SECO), Zentrales Versichertenregister (Unique Person Identification, UPI) |
 | Befragte: | Von den Kantonen mit der Ausrichtung der Sozialhilfe beauftragte Organe |
 | Auskunftspflicht: | Obligatorisch |
@@ -1130,7 +1130,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Schüler/innen, Studierende, Klassen, Lehrverträge (nur Berufe nach dem Berufsbildungsgesetz vom 13. Dez. 2002, SR *412.10*), schulische, soziodemografische Merkmale; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Schüler/innen, Studierende, Klassen, Lehrverträge (nur Berufe nach dem Berufsbildungsgesetz vom 13. Dez. 2002, SR *412.10*), schulische, soziodemografische Merkmale; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS, Stipendien und Darlehen) |
 | Befragte: | Kantone, Bildungsinstitutionen, Verbände |
 | Auskunftspflicht: | Obligatorisch |
@@ -1143,7 +1143,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Abschlüsse auf der Sekundarstufe II (gymnasiale Maturitäten, Berufsmaturitäten, Fachmaturitäten, Abschlüsse der beruflichen Grundbildung, Abschlüsse an Handels- und Fachmittelschulen) sowie Abschlüsse der höheren Berufsbildung (Abschlüsse an höheren Fachschulen, höhere Fach- und Berufsprüfungen, vergleichbare Abschlüsse ohne eidgenössische Anerkennung), soziodemografische Merkmale der Kandidierenden und Diplomierten sowie Angaben zu den Bundesbeiträgen an Kurse zur Vorbereitung auf die eidgenössischen Prüfungen; AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Abschlüsse auf der Sekundarstufe II (gymnasiale Maturitäten, Berufsmaturitäten, Fachmaturitäten, Abschlüsse der beruflichen Grundbildung, Abschlüsse an Handels- und Fachmittelschulen) sowie Abschlüsse der höheren Berufsbildung (Abschlüsse an höheren Fachschulen, höhere Fach- und Berufsprüfungen, vergleichbare Abschlüsse ohne eidgenössische Anerkennung), soziodemografische Merkmale der Kandidierenden und Diplomierten sowie Angaben zu den Bundesbeiträgen an Kurse zur Vorbereitung auf die eidgenössischen Prüfungen; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen sowie des Bundes; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS) |
 | Befragte: | Kantone, Bildungsinstitutionen, Verbände, Staatssekretariat für Bildung, Forschung und Innovation (SBFI) für die Schweizerische Maturitätskommission (SMK), für die Eidgenössische Berufsmaturitätskommission (EBMK), für die eidgenössischen Prüfungen (Berufs- und höhere Fachprüfungen) und für das Informationssystem für Beiträge an Absolventinnen und Absolventen sowie für Anbieter von vorbereitenden Kursen |
 | Auskunftspflicht: | Obligatorisch |
@@ -1156,7 +1156,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Lehrkräfte, einschliesslich Schulleitung und sonderpädagogisches Personal (demografische Merkmale, Status, Ausbildung), und ihre Unterrichtsleistung (ohne Hochschulen); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Lehrkräfte, einschliesslich Schulleitung und sonderpädagogisches Personal (demografische Merkmale, Status, Ausbildung), und ihre Unterrichtsleistung (ohne Hochschulen); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen: Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Schulpersonal, Schweizerische Studierendendatei SHIS und schweizerische Hochschulpersonaldatei) |
 | Befragte: | Kantone, Bildungsinstitutionen |
 | Auskunftspflicht: | Obligatorisch |
@@ -1169,20 +1169,20 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Studienverlauf und ‑richtung sowie Prüfungen (ca. 20 Variablen) aller an schweizerischen Hochschulen immatrikulierten Personen und Prüfungen im Anschluss an Hochschulstudien vor einer extrauniversitären Instanz; AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Studienverlauf und ‑richtung sowie Prüfungen (ca. 20 Variablen) aller an schweizerischen Hochschulen immatrikulierten Personen und Prüfungen im Anschluss an Hochschulstudien vor einer extrauniversitären Instanz; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Hochschulen sowie der Prüfungsinstanzen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS) |
 | Befragte: | Schweizerische Hochschulen, universitäre und extrauniversitäre Prüfungsorgane, Bundesamt für Gesundheit (BAG) |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
 | Periodizität: | Semesterweise für die Studierenden, jährlich für die Prüfungen |
 | Mitwirkende bei der Durchführung: | Rektorenkonferenz der schweizerischen Hochschulen (swissuniversities), Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK), Staatssekretariat für Bildung, Forschung und Innovation (SBFI) |
-| Besondere Bestimmungen: | Mit Zustimmung der Betroffenen können gewisse Informationen zu bestimmten administrativen Zwecken verwendet werden. Gestützt auf Artikel 10 Absatz 3<sup>ter</sup> BStatG können die Kantone und die Hochschulen der schweizerischen Studierendendatei für jede immatrikulierte Person und das betreffende Semester folgende Informationen entnehmen: Matrikelnummer; AHV-Versichertennummer; Hochschule; Studiensemester; Studienkategorie, Studienstufe und Studiengang; Datum und Stufe der letzten bestandenen Prüfung sowie Studiengang, in dem sie abgelegt wurde; Angabe, ob es sich um den ersten oder den zweiten Bildungsweg handelt; Gesamtzahl in der Schweiz im gewählten Studiengang absolvierter Semester; Wohnort zum Zeitpunkt des Erwerbs des Studienberechtigungsausweises; Art, Ausstellungsort und Jahr des Erwerbs des Studienberechtigungsausweises; Geburtsjahr, Staatsangehörigkeit und Geschlecht der studierenden Person, Vollzeitäquivalente der Studierenden. Die Resultate werden pro Hochschule veröffentlicht. Die Daten dürfen länger als 30 Jahre in pseudonymisierter Form aufbewahrt werden. |
+| Besondere Bestimmungen: | Mit Zustimmung der Betroffenen können gewisse Informationen zu bestimmten administrativen Zwecken verwendet werden. Gestützt auf Artikel 10 Absatz 3<sup>ter</sup> BStatG können die Kantone und die Hochschulen der schweizerischen Studierendendatei für jede immatrikulierte Person und das betreffende Semester folgende Informationen entnehmen: Matrikelnummer; AHV-Nummer; Hochschule; Studiensemester; Studienkategorie, Studienstufe und Studiengang; Datum und Stufe der letzten bestandenen Prüfung sowie Studiengang, in dem sie abgelegt wurde; Angabe, ob es sich um den ersten oder den zweiten Bildungsweg handelt; Gesamtzahl in der Schweiz im gewählten Studiengang absolvierter Semester; Wohnort zum Zeitpunkt des Erwerbs des Studienberechtigungsausweises; Art, Ausstellungsort und Jahr des Erwerbs des Studienberechtigungsausweises; Geburtsjahr, Staatsangehörigkeit und Geschlecht der studierenden Person, Vollzeitäquivalente der Studierenden. Die Resultate werden pro Hochschule veröffentlicht. Die Daten dürfen länger als 30 Jahre in pseudonymisierter Form aufbewahrt werden. |
 
 ## 73. Erhebung bei den Hochschulabsolventinnen und Hochschulabsolventen
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Studium, Erwerbssuche nach Studienabschluss, weiterer Erwerbsverlauf unter besonderer Berücksichtigung der Erwerbssituation ein Jahr und fünf Jahre nach Abschluss, Weiterbildung und berufsbiografischer Werdegang; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Studium, Erwerbssuche nach Studienabschluss, weiterer Erwerbsverlauf unter besonderer Berücksichtigung der Erwerbssituation ein Jahr und fünf Jahre nach Abschluss, Weiterbildung und berufsbiografischer Werdegang; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Panel, Verknüpfung mit Daten der Schweizerischen Studierendendatei SHIS |
 | Befragte: | Absolventinnen und Absolventen der schweizerischen Hochschulen |
 | Auskunftspflicht: | Freiwillig |
@@ -1195,7 +1195,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Studium, Zeitbudget,, Erwerbstätigkeit, finanzielle Situation, Wohnsituation, Mobilität, Gesundheit, soziodemografische Merkmale; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Studium, Zeitbudget,, Erwerbstätigkeit, finanzielle Situation, Wohnsituation, Mobilität, Gesundheit, soziodemografische Merkmale; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von Studierenden, Verknüpfung mit Daten der Schweizerischen Studierendendatei SHIS |
 | Befragte: | Studierende der Hochschulen |
 | Auskunftspflicht: | Freiwillig |
@@ -1208,7 +1208,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Stipendien und Darlehen (Betrag und Art des Beitrages), Bezügerinnen und Bezüger der Stipendien und Darlehen (soziodemografische Merkmale sowie Merkmale der Ausbildung, die zum Bezug von Stipendien oder Darlehen berechtigt); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Stipendien und Darlehen (Betrag und Art des Beitrages), Bezügerinnen und Bezüger der Stipendien und Darlehen (soziodemografische Merkmale sowie Merkmale der Ausbildung, die zum Bezug von Stipendien oder Darlehen berechtigt); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone: Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Personen in Ausbildung und Stipendien und Darlehen |
 | Befragte: | Kantonale Stipendienstellen |
 | Auskunftspflicht: | Obligatorisch |
@@ -1221,7 +1221,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Hochschulpersonal (demografische Merkmale, Status, Ausbildung) und seine Leistungen (Lehre, Forschung usw.); AHV-Versichertennummer |
+| Erhebungsgegenstand: | Hochschulpersonal (demografische Merkmale, Status, Ausbildung) und seine Leistungen (Lehre, Forschung usw.); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Hochschulen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP) und Erhebungen im Bildungsbereich (Schulpersonal, Schweizerische Studierendendatei SHIS und Schweizerische Hochschulpersonaldatei) |
 | Befragte: | Schweizerische Hochschulen |
 | Auskunftspflicht: | Obligatorisch |
@@ -1472,7 +1472,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Merkmale nach Artikel 6 Absatz 2 Buchstabe a des Volkszählungsgesetzes vom 22. Juni 2007 (SR *431.112*) und des Erhebungsprogramms nach Artikel 9 der Volkszählungsverordnung vom 19. Dezember 2008 (SR *431.112.1*); AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Merkmale nach Artikel 6 Absatz 2 Buchstabe a des Volkszählungsgesetzes vom 22. Juni 2007 (SR *431.112*) und des Erhebungsprogramms nach Artikel 9 der Volkszählungsverordnung vom 19. Dezember 2008 (SR *431.112.1*); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von 200 000 Personen: schriftliche Befragung in Papier- und elektronischer Form; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), eidgenössisches Gebäude- und Wohnungsregister (GWR), Betriebs- und Unternehmensregister (BUR), AHV-Ausgleichskassen, Mitgliederliste der Christkatholischen Kirche. |
 | Aufstockungsmöglichkeit: | Nach den Artikeln 21 und 30 der Volkszählungsverordnung |
 | Befragte: | Personen ab 15 Jahren in Privathaushalten; Register bei Bund, Kantonen und Gemeinden, AHV-Ausgleichskassen, |
@@ -1486,7 +1486,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Merkmale nach Artikel 6 des Registerharmonisierungsgesetzes vom 23. Juni 2006 (RHG; SR *431.02*) und des Erhebungsprogramms nach Artikel 9 der Volkszählungsverordnung vom 19. Dezember 2008 (SR *431.112.1*) sowie ausgewählte Angaben aus Personenregistern über Bestand und Bewegungen (Geburten, Todesfälle, Zivilstandswechsel, Wanderungsbewegungen, Erwerb des Schweizer Bürgerrechts, Wechsel des Aufenthaltsstatus usw.) der ständigen schweizerischen und ausländischen Wohnbevölkerung, der nichtständigen ausländischen Wohnbevölkerung und der Wohnbevölkerung am Nebenwohnsitz, Gebäudekoordinaten; AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Merkmale nach Artikel 6 des Registerharmonisierungsgesetzes vom 23. Juni 2006 (RHG; SR *431.02*) und des Erhebungsprogramms nach Artikel 9 der Volkszählungsverordnung vom 19. Dezember 2008 (SR *431.112.1*) sowie ausgewählte Angaben aus Personenregistern über Bestand und Bewegungen (Geburten, Todesfälle, Zivilstandswechsel, Wanderungsbewegungen, Erwerb des Schweizer Bürgerrechts, Wechsel des Aufenthaltsstatus usw.) der ständigen schweizerischen und ausländischen Wohnbevölkerung, der nichtständigen ausländischen Wohnbevölkerung und der Wohnbevölkerung am Nebenwohnsitz, Gebäudekoordinaten; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Registererhebung; Verknüpfung von Daten aus folgenden Quellen: kantonale und kommunale Einwohnerregister, Informatisiertes Standesregister (Infostar), zentrales Migrationsinformationssystem (ZEMIS), Informationssystem Ordipro, Zentrales Versichertenregister (Unique Person Identification, UPI), eidgenössisches Gebäude- und Wohnungsregister (GWR). |
 | Aufstockungsmöglichkeit: | – |
 | Befragte: | Register bei Bund, Kantonen und Gemeinden; Kollektivhaushalte |
@@ -1514,7 +1514,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Bildungslaufbahnen, höchste abgeschlossene Ausbildung, Bildungsaktivitäten, Determinanten der Bildung, Wirkung von Aus- und Weiterbildung; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Bildungslaufbahnen, höchste abgeschlossene Ausbildung, Bildungsaktivitäten, Determinanten der Bildung, Wirkung von Aus- und Weiterbildung; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von ca. 10 000 Personen; Mixed-Mode-Methode CAWI (Online-Befragung) und CATI (telefonische Interviews); Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR), Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS] und Staatssekretariat für Wirtschaft [SECO]) |
 | Aufstockungsmöglichkeit: | Kantonal möglich |
 | Befragte: | Personen ab 15 Jahren |
@@ -1528,7 +1528,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Elternschaft,<br>Erwerbs- und Familienleben,<br>familiäres Netz und Leistungen<br>der Familien; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Elternschaft,<br>Erwerbs- und Familienleben,<br>familiäres Netz und Leistungen<br>der Familien; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von ca. 10 000 Personen; Mixed-Mode-Methode CAWI (Online-Befragung) und CATI (telefonische Interviews); Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS]) |
 | Aufstockungsmöglichkeit: | Kantonal möglich |
 | Befragte: | Personen ab 15 Jahren in Privathaushalten; Gemeinden, Kantone und Bundesstellen |
@@ -1542,7 +1542,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Sprachen und Sprachkompetenzen, religiöse Zugehörigkeit, Kultur- und Freizeitverhalten, politische und gesellschaftliche Partizipation; AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Sprachen und Sprachkompetenzen, religiöse Zugehörigkeit, Kultur- und Freizeitverhalten, politische und gesellschaftliche Partizipation; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von ca. 10 000 Personen; telefonische computergestützte Befragung, kann ergänzt werden durch computer-gestützte persönliche Befragung und schriftliche Befragung; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) |
 | Aufstockungsmöglichkeit: | Kantonal möglich |
 | Befragte: | Personen ab 15 Jahren in Privathaushalten; Gemeinden, Kantone und Bundesstellen |
@@ -1556,7 +1556,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Verfügbarkeit sowie Nutzung von Fahrzeugen und Abonnementen des öffentlichen Verkehrs, zurückgelegte Distanzen und Zeitaufwand, Fahrtzwecke, Wahl des Verkehrsmittels; AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, Verfügbarkeit sowie Nutzung von Fahrzeugen und Abonnementen des öffentlichen Verkehrs, zurückgelegte Distanzen und Zeitaufwand, Fahrtzwecke, Wahl des Verkehrsmittels; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von ca. 40 000 Personen; telefonische computergestützte Befragung, ergänzende schriftliche Befragung möglich; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Informationssystem Verkehrszulassung (IVZ), Betriebs- und Unternehmensregister (BUR), Gebäude- und Wohnungsregister (GWR), räumliche Daten (z. B. Distanzen). |
 | Aufstockungsmöglichkeit: | Kantonal oder regional möglich |
 | Befragte: | Personen ab 6 Jahren in Privathaushalten; Gemeinden, Kantone und Bundesstellen |
@@ -1570,7 +1570,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, jährlich wechselnde Themenbereiche; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Soziodemografische und ökonomische Merkmale, jährlich wechselnde Themenbereiche; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von 3000 Personen; Mixed-Mode CAWI (Online-Fragebogen) und CATI (telefonische Befragung) oder CAWI (Online-Fragebogen); Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) |
 | Befragte: | Personen ab 15 Jahren in Privathaushalten |
 | Auskunftspflicht: | Freiwillig |
@@ -1609,7 +1609,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Angaben über Bestand und Bewegungen: Aufenthaltsland, Geschlecht, Zivilstand, Alter, Mehrfachbürgerschaft sowie weitere soziodemografische Angaben von im Auslandschweizerregister geführten Auslandschweizern/Auslandschweizerinnen via das Informationssystem E‑VERA; AHV‑Versichertenummer. |
+| Erhebungsgegenstand: | Angaben über Bestand und Bewegungen: Aufenthaltsland, Geschlecht, Zivilstand, Alter, Mehrfachbürgerschaft sowie weitere soziodemografische Angaben von im Auslandschweizerregister geführten Auslandschweizern/Auslandschweizerinnen via das Informationssystem E‑VERA; AHV‑Nummer. |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Registererhebung; Verknüpfung mit Daten der Statistik der Bevölkerung und der Haushalte (STATPOP) |
 | Befragte: | Auslandschweizerregister via das Informationssystem E-VERA des Eidgenössischen Departements für auswärtige Angelegenheiten |
 | Auskunftspflicht: | Obligatorisch |
@@ -1992,7 +1992,7 @@ Anhang
 
 ## 142. Aussenhandelsstatistik
 
-| Erhebungsorgan: | Eidgenössische Zollverwaltung |
+| Erhebungsorgan: | Bundesamt für Zoll und Grenzsicherheit |
 |---|---|
 | Erhebungsgegenstand: | Importe und Exporte von Warenmengen und -werten nach Zolltarifpositionen, Ursprungs- und Bestimmungsländern, Daten zum Stromaussenhandel |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
@@ -2005,7 +2005,7 @@ Anhang
 
 ## 143. Transitstatistik
 
-| Erhebungsorgan: | Eidgenössische Zollverwaltung |
+| Erhebungsorgan: | Bundesamt für Zoll und Grenzsicherheit |
 |---|---|
 | Erhebungsgegenstand: | Transit der Waren nach Menge, aufgeschlüsselt nach Produktegruppen, Land, Verkehrszweigen und Übertrittszonen |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Auswertung von Transport- oder Transitdokumenten |
@@ -2018,7 +2018,7 @@ Anhang
 
 ## 144. Mineralölsteuerstatistik
 
-| Erhebungsorgan: | Eidgenössische Zollverwaltung |
+| Erhebungsorgan: | Bundesamt für Zoll und Grenzsicherheit |
 |---|---|
 | Erhebungsgegenstand: | Verkehr mit Waren, die dem Mineralölsteuergesetz vom 21. Juni 1996 (SR*641.61*) unterliegen, nach Art und Menge |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung |
@@ -2233,11 +2233,11 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Verkehr |
 |---|---|
 | Erhebungsgegenstand: | Anzahl schwere Strassengüterfahrzeuge und technische Merkmale; Herkunftsort, Bestimmungsort, Gewicht und Kategorie der Güter; Schienengüterverkehr nach Produktionsform (Wagenladungsverkehr, unbegleiteter kombinierter Verkehr, Rollende Landstrasse) |
-| Art der Erhebung und Erhebungsmethode: | Jährliche Erhebung: Vollerhebung auf Basis der automatischen Zählstationen des Bundesamtes für Strassen sowie der LSVA-Kontrollstationen der Eidgenössischen Zollverwaltung (EZV) und Auswertung der Achslast-Messstationen (Weight In Motion, WIM) des Bundesamtes für Strassen und der EZV; auf der Schiene transportierte Gütermengen gemäss Auswertung von Daten von SBB Infrastruktur; Haupterhebung: Kombination der Zählungen im Rahmen der jährlichen Erhebung und der Daten einer repräsentativen Stichprobe von schweren Strassengüterfahrzeugen (inklusive Rollende Landstrasse) während etwa 120 Tagen zu Herkunfts- / Bestimmungsort, Binnen- / Import- / Export- und Transitverkehr, technischen Fahrzeugmerkmalen und Angaben zu den transportierten Waren; auf der Schiene transportierte Waren gemäss Auswertung von Daten der Eisenbahnverkehrsunternehmen (EVU) und von SBB Infrastruktur sowie der Rollenden Landstrasse |
+| Art der Erhebung und Erhebungsmethode: | Jährliche Erhebung: Vollerhebung auf Basis der automatischen Zählstationen des Bundesamtes für Strassen sowie der LSVA-Kontrollstationen des Bundesamts für Zoll und Grenzsicherheit (BAZG) und Auswertung der Achslast-Messstationen (Weight In Motion, WIM) des Bundesamtes für Strassen und des BAZG; auf der Schiene transportierte Gütermengen gemäss Auswertung von Daten von SBB Infrastruktur; Haupterhebung: Kombination der Zählungen im Rahmen der jährlichen Erhebung und der Daten einer repräsentativen Stichprobe von schweren Strassengüterfahrzeugen (inklusive Rollende Landstrasse) während etwa 120 Tagen zu Herkunfts- / Bestimmungsort, Binnen- / Import- / Export- und Transitverkehr, technischen Fahrzeugmerkmalen und Angaben zu den transportierten Waren; auf der Schiene transportierte Waren gemäss Auswertung von Daten der Eisenbahnverkehrsunternehmen (EVU) und von SBB Infrastruktur sowie der Rollenden Landstrasse |
 | Befragte: | Fahrzeugführer/innen, Spediteure/Spediteurinnen, Eisenbahn-Operateure/-Operateurinnen |
 | Auskunftspflicht: | Freiwillig |
 | Zeitpunkt der Durchführung: | Erstmals 1979 |
-| Periodizität: | Jährlich (Vollerhebung auf Basis der LSVA-Kontrollanlagen der EZV sowie der automatischen Zählstationen des Bundesamtes für Strassen, Auswertung der EVU-Daten); alle fünf Jahre (Haupterhebung) |
+| Periodizität: | Jährlich (Vollerhebung auf Basis der LSVA-Kontrollanlagen des BAZG sowie der automatischen Zählstationen des Bundesamtes für Strassen, Auswertung der EVU-Daten); alle fünf Jahre (Haupterhebung) |
 | Mitwirkende bei der Durchführung: | Bundesamt für Strassen, Bundesamt für Raumentwicklung, BFS, schweizerische EVU, Kantone, private Auftragnehmer/innen |
 | Besondere Bestimmungen: | – |
 
@@ -2326,7 +2326,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Nominale Umsätze und Indikatoren zur Entwicklung des Geschäfts im Detailhandel nach Wirtschaftsaktivität und Produktegruppe |
-| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Eidgenössische Steuerverwaltung (MWST), Eidgenössische Zollverwaltung |
+| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Eidgenössische Steuerverwaltung (MWST), Bundesamt für Zoll und Grenzsicherheit (BAZG) |
 | Befragte: | Unternehmen, Wirtschaftsorganisationen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -2378,7 +2378,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Daten über Aufträge und Umsätze im Baugewerbe |
-| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Schweizerischer Baumeisterverband, Eidgenössische Steuerverwaltung (MWST), Eidgenössische Zollverwaltung |
+| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Schweizerischer Baumeisterverband, Eidgenössische Steuerverwaltung (MWST), Bundesamt für Zoll und Grenzsicherheit (BAZG) |
 | Befragte: | Unternehmen, Wirtschaftsorganisationen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -2391,7 +2391,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Daten über Aufträge und Umsätze in der Industrie |
-| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Bundesamt für Energie, Schweizerische Pflichtlagerorganisation für flüssige Treib- und Brennstoffe, Verband der Schweizerischen Gasindustrie, Eidgenössische Steuerverwaltung (MWST), Eidgenössische Zollverwaltung |
+| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Bundesamt für Energie, Schweizerische Pflichtlagerorganisation für flüssige Treib- und Brennstoffe, Verband der Schweizerischen Gasindustrie, Eidgenössische Steuerverwaltung (MWST), Bundesamt für Zoll und Grenzsicherheit (BAZG) |
 | Befragte: | Unternehmen, Wirtschaftsorganisationen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -2404,7 +2404,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Daten über die Umsätze oder Ersatzvariable für folgende Aktivitäten:– Handel und Instandhaltung und Reparatur von Motorfahrzeugen– Grosshandel ausser Motorfahrzeuge– Verkehr und Lagerei– Gastgewerbe/Beherbergung und Gastronomie– Information und Kommunikation– Grundstücks- und Wohnungswesen– Erbringung von freiberuflichen, wissenschaftlichen und technischen Dienstleistungen– Erbringung von sonstigen wirtschaftlichen Dienstleistungen |
-| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Eidgenössische Steuerverwaltung (MWST), Eidgenössische Zollverwaltung |
+| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Eidgenössische Steuerverwaltung (MWST), Bundesamt für Zoll und Grenzsicherheit (BAZG) |
 | Befragte: | Unternehmen, Wirtschaftsorganisationen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -2432,12 +2432,12 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Inländische leichte Sachentransportfahrzeuge (inklusive leichte Sattelschlepper); Fahrleistungen (Kilometer), Gewicht (Tonnen) und Art der transportierten Güter, Art des Verkehrs, Herkunfts- und Bestimmungsorte, Fahrtzwecke, Wirtschaftszweig |
-| Art der Erhebung und Erhebungsmethode: | Stichprobenerhebung auf dem Korrespondenzweg oder mittels Internet-Befragung; Verknüpfung von Daten aus folgenden Quellen: Informationssystem Verkehrszulassung (IVZ) des Bundesamts für Strassen, LSVA-Daten der Eidgenössischen Zollverwaltung (nur für leichte Sattelschlepper) |
+| Art der Erhebung und Erhebungsmethode: | Stichprobenerhebung auf dem Korrespondenzweg oder mittels Internet-Befragung; Verknüpfung von Daten aus folgenden Quellen: Informationssystem Verkehrszulassung (IVZ) des Bundesamts für Strassen, LSVA-Daten des Bundesamts für Zoll und Grenzsicherheit (nur für leichte Sattelschlepper) |
 | Befragte: | Halter/innen von inländischen leichten Sachentransportfahrzeugen |
 | Auskunftspflicht: | Obligatorisch für gewerbsmässig genutzte Fahrzeuge |
 | Zeitpunkt der Durchführung: | Referenzperioden über das Jahr verteilt |
 | Periodizität: | Alle zehn Jahre (erstmals 2013) |
-| Mitwirkende bei der Durchführung: | Eidgenössische Zollverwaltung, Bundesamt für Strassen |
+| Mitwirkende bei der Durchführung: | Bundesamt für Zoll und Grenzsicherheit, Bundesamt für Strassen |
 | Besondere Bestimmungen: | Erhebung freiwillig für Fahrzeuge, die ausschliesslich privat genutzt werden |
 
 ## 181. Arealstatistik
@@ -2514,7 +2514,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Daten zur Inzidenz und Prävalenz der Krebserkrankungen |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung der Krebserkrankungen durch die kantonalen Krebsregister und das Kinderkrebsregister |
-| Befragte: | Meldepflichtige Personen und Insti-tutionen nach Artikel 3 des Krebsre-gistrierungsgesetzes vom 18. März 2016[^38]. |
+| Befragte: | Meldepflichtige Personen und Insti-tutionen nach Artikel 3 des Krebsre-gistrierungsgesetzes vom 18. März 2016[^39]. |
 | Auskunftspflicht: | obligatorisch |
 | Zeitpunkt der Durchführung: | Ab 2020 |
 | Periodizität: | Laufend |
@@ -2618,7 +2618,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Rassismus, Fremdenfeindlichkeit, Feindschaft gegenüber muslimischen Personen, Feindschaft gegenüber Personen schwarzer Hautfarbe, Feindschaft gegenüber jüdischen Personen, Diskriminierung, soziodemografische und sozioökonomische Merkmale; AHV-Versichertennummer. |
+| Erhebungsgegenstand: | Rassismus, Fremdenfeindlichkeit, Feindschaft gegenüber muslimischen Personen, Feindschaft gegenüber Personen schwarzer Hautfarbe, Feindschaft gegenüber jüdischen Personen, Diskriminierung, soziodemografische und sozioökonomische Merkmale; AHV-Nummer. |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von 3000 Personen: Mixed-Mode CAWI (Online-Fragebogen) und CATI (telefonische Befragung); Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) |
 | Befragte: | Personen der ständigen Wohnbevölkerung ab 15 Jahren in Privathaushalten |
 | Auskunftspflicht: | Freiwillig |
@@ -2631,7 +2631,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Soziodemographische Merkmale der in der Schweiz tätigen, ausländischen Grenzgänger/innen (Geschlecht, Alter, Erwerbsstatus, Wirtschaftszweig, Nationalität, Arbeitsort, Wohnort, Ausbildungsniveau, Beschäftigungsgrad, berufliche Stellung); AHV‑Versichertennummer |
+| Erhebungsgegenstand: | Soziodemographische Merkmale der in der Schweiz tätigen, ausländischen Grenzgänger/innen (Geschlecht, Alter, Erwerbsstatus, Wirtschaftszweig, Nationalität, Arbeitsort, Wohnort, Ausbildungsniveau, Beschäftigungsgrad, berufliche Stellung); AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Zusammenstellung der Auswertungen basierend auf Unternehmensbefragungen (Beschäftigungsstatistik, Lohnstrukturerhebung); Verknüpfung von Daten aus folgenden Quellen: Zentrales Migrationsinformationssystem (ZEMIS), Statistik der Struktur und Demografie von Unternehmen (STATENT), Personen in Ausbildung |
 | Befragte: | – |
 | Auskunftspflicht: | – |
@@ -2683,7 +2683,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Ausbildung, Ausbildungszufriedenheit, Finanzierung der Ausbildung, Erwerbssuche nach der Ausbildung, weiterer Erwerbsverlauf unter besonderer Berücksichtigung der Erwerbssituation ein Jahr und fünf Jahre nach Abschluss der Ausbildung / Prüfung, Weiterbildung und berufsbiografischer Werdegang, soziodemographische Angaben; AHV-Versichertennummer |
+| Erhebungsgegenstand: | Ausbildung, Ausbildungszufriedenheit, Finanzierung der Ausbildung, Erwerbssuche nach der Ausbildung, weiterer Erwerbsverlauf unter besonderer Berücksichtigung der Erwerbssituation ein Jahr und fünf Jahre nach Abschluss der Ausbildung / Prüfung, Weiterbildung und berufsbiografischer Werdegang, soziodemographische Angaben; AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung, Panel, Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR), Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS, Stipendien und Darlehen), Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS]) |
 | Befragte: | Kandidaten/Kandidatinnen und Absolventen/Absolventinnen der eidgenössischen Prüfungen und der höheren Fachschulen |
 | Auskunftspflicht: | Freiwillig |
@@ -2813,7 +2813,7 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Grundkompetenzen (Lesen, Mathematik, Problemlösen), soziodemografische und ökonomische Merkmale, Aus- und Weiterbildung, aktueller Arbeitsmarktstatus und Erwerbsbiographie, Informationen zur aktuellen und zur letzten Arbeitsstelle, Nutzung von Kompetenzen im Arbeitskontext und im Alltag, non-economic Outcomes, soziale und emotionale Kompetenzen, AHV-Versichertennummer |
+| Erhebungsgegenstand: | Grundkompetenzen (Lesen, Mathematik, Problemlösen), soziodemografische und ökonomische Merkmale, Aus- und Weiterbildung, aktueller Arbeitsmarktstatus und Erwerbsbiographie, Informationen zur aktuellen und zur letzten Arbeitsstelle, Nutzung von Kompetenzen im Arbeitskontext und im Alltag, non-economic Outcomes, soziale und emotionale Kompetenzen, AHV-Nummer |
 | Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe; computergestützte persönliche Befragung; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR), Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS]) |
 | Befragte: | Wohnbevölkerung ab 15 Jahren |
 | Auskunftspflicht: | Freiwillig |
@@ -3161,6 +3161,7 @@ Inkrafttreten Art. 15
 [^33]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 10. Febr. 2008 (AS 2008 315).
 [^34]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
 [^35]: SR 818.33
-[^36]: SR 431.841
+[^36]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^37]: SR 431.841
-[^38]: SR 818.33
+[^38]: SR 431.841
+[^39]: SR 818.33

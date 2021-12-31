@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20211201/it/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20211201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’esecuzione di rilevazioni statistiche federali
 
 (Ordinanza sulle rilevazioni statistiche)**[^1]**
 
-del 30 giugno 1993 (Stato 1° dicembre 2021)
+del 30 giugno 1993 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -308,7 +308,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero di assicurato AVS |
+| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
 | Fonte dei dati: | Uffici dello stato civile, medici, ostetriche |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -334,7 +334,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero di assicurato AVS |
+| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
 | Fonte dei dati: | Uffici dello stato civile |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -347,7 +347,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero di assicurato AVS |
+| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
 | Fonte dei dati: | Ufficio federale dello stato civile |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -360,7 +360,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero di assicurato AVS |
+| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
 | Fonte dei dati: | Uffici dello stato civile |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -373,7 +373,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero di assicurato AVS |
+| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
 | Fonte dei dati: | Uffici dello stato civile |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -386,7 +386,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero di assicurato AVS |
+| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
 | Fonte dei dati: | Uffici dello stato civile |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -399,7 +399,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero di assicurato AVS |
+| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
 | Fonte dei dati: | Uffici dello stato civile |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -412,7 +412,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero di assicurato AVS |
+| Oggetto della rilevazione: | Dati in forma elettronica tramite la banca dati centrale «Infostar» secondo il documento dell’UST «Statistica svizzera del movimento naturale della popolazione (elenco delle variabili dei moduli di rilevazione statistica)»; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale; collegamento di dati provenienti dalle seguenti fonti: stato di salute dei nati vivi; statistica medica degli stabilimenti ospedalieri |
 | Fonte dei dati: | Uffici dello stato civile, medici, registri cantonali dei tumori, Direzione politica del Dipartimento federale degli affari esteri |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -466,7 +466,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Statuto sul mercato del lavoro, indicatori sulla situazione lavorativa, ricerca di lavoro, perfezionamento professionale, lavoro non remunerato, migrazione, previdenza per la vecchiaia e altre caratteristiche sociodemografiche ed economiche atte a determinare le condizioni di vita della persona interrogata e dei membri della sua economia domestica; numero di assicurato AVS |
+| Oggetto della rilevazione: | Statuto sul mercato del lavoro, indicatori sulla situazione lavorativa, ricerca di lavoro, perfezionamento professionale, lavoro non remunerato, migrazione, previdenza per la vecchiaia e altre caratteristiche sociodemografiche ed economiche atte a determinare le condizioni di vita della persona interrogata e dei membri della sua economia domestica; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di persone fisiche, compreso un campione supplementare di persone di nazionalità straniera, CAWI (questionario online) oppure CATI (intervista telefonica); collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), registro delle imprese e degli stabilimenti (RIS) e registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]), Statistica strutturale e demografica delle imprese (STATENT) |
 | Fonte dei dati: | Persone viventi in un’economia domestica privata, UCC e SECO |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -481,7 +481,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Statuto sul mercato del lavoro, indicatori sulla situazione lavorativa, ricerca di lavoro, perfezionamento professionale, lavoro non remunerato, migrazione e altre caratteristiche sociodemografiche ed economiche per la determinazione delle condizioni di vita della persona di riferimento e dei membri della sua economia domestica, redditi soggetti a contributi AVS/AI, rendite AVS/AI e altre prestazioni delle assicurazioni sociali; numero di assicurato AVS |
+| Oggetto della rilevazione: | Statuto sul mercato del lavoro, indicatori sulla situazione lavorativa, ricerca di lavoro, perfezionamento professionale, lavoro non remunerato, migrazione e altre caratteristiche sociodemografiche ed economiche per la determinazione delle condizioni di vita della persona di riferimento e dei membri della sua economia domestica, redditi soggetti a contributi AVS/AI, rendite AVS/AI e altre prestazioni delle assicurazioni sociali; numero AVS |
 | Tipo e metodo di rilevazione: | Collegamento di dati provenienti dalle seguenti fonti: rilevazione statistica della forza lavoro in Svizzera (RIFOS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]) |
 | Fonte dei dati: | UCC, SECO (rilevazioni dai registri) |
 | Obbligo d’informare: | – |
@@ -533,7 +533,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Salari, durata del lavoro, caratteristiche riguardanti le persone e i posti di lavoro; numero di assicurato AVS |
+| Oggetto della rilevazione: | Salari, durata del lavoro, caratteristiche riguardanti le persone e i posti di lavoro; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione campionaria rappresentativa; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS); statistica della popolazione e delle economie domestiche (STATPOP), sistema d’informazione centrale sulla migrazione (SIMIC) e Registri cantonali degli apprendisti |
 | Possibilità di ampliamento | A livello cantonale |
 | Fonte dei dati: | Imprese, stabilimenti; amministrazioni pubbliche, imprese e altre corporazioni di diritto pubblico |
@@ -561,12 +561,12 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Caratteristiche strutturali delle imprese e degli stabilimenti (addetti, attività economica, ubicazione, partecipazioni finanziarie dall’estero/all’estero, forma giuridica, importazioni/esportazioni), caratteristiche demografiche delle imprese (creazione d’imprese, tassi di sopravvivenza delle nuove imprese, popolazione d’imprese attive, imprese a forte crescita, cessazioni di attività, indicatori di crescita economica) |
-| Tipo e metodo di rilevazione: | Rilevazione totale; rilevazione basata sui registri; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Registro federale degli edifici e delle abitazioni (REA), dati amministrativi (casse di compensazione AVS, Amministrazione federale delle contribuzioni, Amministrazione federale delle dogane), rilevazione per l’aggiornamento del RIS, rilevazione delle strutture agricole, statistica dell’impiego, statistica forestale (rilevazione totale, SFt) |
-| Fonte dei dati: | Registro delle imprese e degli stabilimenti, Registro federale degli edifici e delle abitazioni, casse di compensazione AVS, Amministrazione federale delle contribuzioni, Amministrazione federale delle dogane |
+| Tipo e metodo di rilevazione: | Rilevazione totale; rilevazione basata sui registri; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Registro federale degli edifici e delle abitazioni (REA), dati amministrativi (casse di compensazione AVS, Amministrazione federale delle contribuzioni, Ufficio federale della dogana e della sicurezza dei confini[^37], rilevazione per l’aggiornamento del RIS, rilevazione delle strutture agricole, statistica dell’impiego, statistica forestale (rilevazione totale, SFt) |
+| Fonte dei dati: | Registro delle imprese e degli stabilimenti, Registro federale degli edifici e delle abitazioni, casse di compensazione AVS, Amministrazione federale delle contribuzioni, Ufficio federale della dogana e della sicurezza dei confini |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
 | Periodicità: | Annuale |
-| Partecipanti all’esecuzione: | Casse di compensazione AVS, Ufficio centrale di compensazione AVS, Ufficio federale delle assicurazioni sociali, uffici di statistica regionali, Amministrazione federale delle contribuzioni, Amministrazione federale delle dogane, Ufficio federale dell’agricoltura, Ufficio federale dell’ambiente, uffici cantonali dell’agricoltura |
+| Partecipanti all’esecuzione: | Casse di compensazione AVS, Ufficio centrale di compensazione AVS, Ufficio federale delle assicurazioni sociali, uffici di statistica regionali, Amministrazione federale delle contribuzioni, Ufficio federale della dogana e della sicurezza dei confini, Ufficio federale dell’agricoltura, Ufficio federale dell’ambiente, uffici cantonali dell’agricoltura |
 | Disposizioni speciali: | Conformemente all’articolo 10 capoverso 2 possono essere pubblicati dati sulle imprese, sugli stabilimenti, sul numero complessivo di addetti e sugli equivalenti a tempo pieno ripartiti per Comuni, aggregazioni territoriali, attività economiche, classi di grandezza delle aziende e forma giuridica. |
 
 ## 24. Statistica delle esecuzioni e dei fallimenti
@@ -587,7 +587,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Prezzi alla produzione di beni e servizi per il mercato interno e l’esportazione; prezzi all’importazione, sconti, dati strutturali (quantità, cifre d’affari). |
-| Tipo e metodo di rilevazione: | Rilevazione parziale, collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (AFC) e Amministrazione federale delle dogane (AFD) |
+| Tipo e metodo di rilevazione: | Rilevazione parziale, collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (AFC) e Ufficio federale della dogana e della sicurezza dei confini |
 | Fonte dei dati: | Imprese e aziende private e pubbliche, organizzazioni economiche, servizi dell’Amministrazione, organizzazioni mantello |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -681,7 +681,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Redditi e uscite delle economie domestiche private, consumo di prodotti scelti, dati strutturali concernenti le economie domestiche e le persone, comportamenti rispetto al consumo e al risparmio, temi speciali; numero di assicurato AVS |
+| Oggetto della rilevazione: | Redditi e uscite delle economie domestiche private, consumo di prodotti scelti, dati strutturali concernenti le economie domestiche e le persone, comportamenti rispetto al consumo e al risparmio, temi speciali; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di economie domestiche private, intervista scritta e telefonica; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Statistica degli edifici e delle abitazioni (SEA), Registro delle imprese e degli stabilimenti (RIS) e registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
 | Fonte dei dati: | Economie domestiche private e UCC |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -694,7 +694,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Redditi e sostanza delle economie domestiche private e dei loro membri, indicatori sulle condizioni di vita, sulla povertà e sull’esclusione sociale, altre caratteristiche sociodemografiche e socioeconomiche atte a determinare le condizioni di vita delle economie domestiche e dei loro membri, temi speciali; numero di assicurato AVS |
+| Oggetto della rilevazione: | Redditi e sostanza delle economie domestiche private e dei loro membri, indicatori sulle condizioni di vita, sulla povertà e sull’esclusione sociale, altre caratteristiche sociodemografiche e socioeconomiche atte a determinare le condizioni di vita delle economie domestiche e dei loro membri, temi speciali; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di economie domestiche private, intervista telefonica, intervista personale e intervista complementare per scritto; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS), Statistica degli edifici e delle abitazioni (SEA), statistica delle nuove rendite (NRS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]), registri fiscali cantonali e statistica dei beneficiari dell’aiuto sociale |
 | Fonte dei dati: | Persone viventi in un’economia domestica (intervista), autorità fiscali cantonali e comunali, UCC e SECO (rilevazioni dai registri) |
 | Obbligo d’informare: | Informazione facoltativa per le persone viventi in un’economia domestica privata (intervista) |
@@ -779,7 +779,7 @@ Allegato
 | Fonte dei dati: | Committenti, architetti, servizi e imprese |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
-| Periodicità: | Trimestrale conformemente all’articolo 10 capoverso 1 dell’ordinanza del 9 giugno 2017[^37] sul Registro federale degli edifici e delle abitazioni; annuale per i servizi di rilevazione selezionati |
+| Periodicità: | Trimestrale conformemente all’articolo 10 capoverso 1 dell’ordinanza del 9 giugno 2017[^38] sul Registro federale degli edifici e delle abitazioni; annuale per i servizi di rilevazione selezionati |
 | Partecipanti all’esecuzione: | Servizi comunali e cantonali delle costruzioni e uffici della Confederazione, dei Cantoni e dei Comuni che gestiscono registri (nel quadro dell’aggiornamento del REA) |
 | Disposizioni speciali: | Contiene anche informazioni secondo l’articolo 45 capoverso 2 dell’ordinanza del 28 giugno 2000 sulla pianificazione del territorio, OPT (RS *700.1*) |
 
@@ -792,7 +792,7 @@ Allegato
 | Fonte dei dati: | Committenti, architetti |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
-| Periodicità: | Trimestrale conformemente all’articolo 10 capoverso 1 dell’ordinanza del 9 giugno 2017[^38] sul Registro federale degli edifici e delle abitazioni |
+| Periodicità: | Trimestrale conformemente all’articolo 10 capoverso 1 dell’ordinanza del 9 giugno 2017[^39] sul Registro federale degli edifici e delle abitazioni |
 | Partecipanti all’esecuzione: | Servizi comunali e cantonali delle costruzioni e uffici della Confederazione, dei Cantoni e dei Comuni che gestiscono registri (nel quadro dell’aggiornamento del REA). |
 | Disposizioni speciali: | – |
 
@@ -866,12 +866,12 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Veicoli indigeni pesanti adibiti al trasporto di cose; prestazioni (chilometri); peso (tonnellate) e genere di merci trasportate, genere di carico, tipo di trasporto, luoghi di carico e scarico, viaggi a vuoto |
-| Tipo e metodo di rilevazione: | Rilevazione per campionatura (questionario cartaceo o elettronico); collegamento di dati provenienti dalle seguenti fonti: sistema d’informazione sull’ammissione alla circolazione (SIAC) dell’Ufficio federale delle strade, dati della TTPCP dell’Amministrazione federale delle dogane |
+| Tipo e metodo di rilevazione: | Rilevazione per campionatura (questionario cartaceo o elettronico); collegamento di dati provenienti dalle seguenti fonti: sistema d’informazione sull’ammissione alla circolazione (SIAC) dell’Ufficio federale delle strade, dati della TTPCP, dell’Ufficio federale della dogana e della sicurezza dei confini |
 | Fonte dei dati: | Detentori di veicoli indigeni adibiti al trasporto di cose |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | Periodi di riferimento distribuiti nell’arco dell’anno |
 | Periodicità: | Permanente |
-| Partecipanti all’esecuzione: | Amministrazione federale delle dogane, Ufficio federale delle strade |
+| Partecipanti all’esecuzione: | Ufficio federale della dogana e della sicurezza dei confini, Ufficio federale delle strade |
 | Disposizioni speciali: | – |
 
 ## 49. Trasporto transfrontaliero di merci su strada
@@ -879,12 +879,12 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Veicoli adibiti al trasporto di cose immatricolati all’estero al momento del passaggio della frontiera, prestazioni (chilometri), quantità trasportata (tonnellate) e natura delle merci, tipo di carico, genere di traffico, luogo di carico e scarico |
-| Tipo e metodo di rilevazione: | Rilevazione campionaria sotto forma di interviste; collegamento con dati della TTPCP dell’Amministrazione federale delle dogane |
+| Tipo e metodo di rilevazione: | Rilevazione campionaria sotto forma di interviste; collegamento con dati della TTPCP dell’Ufficio federale della dogana e della sicurezza dei confini |
 | Fonte dei dati: | Autisti di veicoli stranieri adibiti al trasporto di cose |
 | Obbligo d’informare: | Informazione facoltativa |
 | Data della rilevazione: | Giorni di riferimento distribuiti nell’arco dell’anno |
 | Periodicità: | Ogni cinque anni |
-| Partecipanti all’esecuzione: | Amministrazione federale delle dogane, Ufficio federale delle strade, Ufficio federale dello sviluppo territoriale, Ufficio federale dei trasporti, mandatari privati |
+| Partecipanti all’esecuzione: | Ufficio federale della dogana e della sicurezza dei confini, Ufficio federale delle strade, Ufficio federale dello sviluppo territoriale, Ufficio federale dei trasporti, mandatari privati |
 | Disposizioni speciali: | – |
 
 ## 50. Incidenti della circolazione stradale
@@ -923,7 +923,7 @@ Allegato
 | Obbligo d’informare: | – |
 | Data della rilevazione: | – |
 | Periodicità: | Ogni cinque anni |
-| Partecipanti all’esecuzione: | Amministrazione federale delle dogane |
+| Partecipanti all’esecuzione: | Ufficio federale della dogana e della sicurezza dei confini |
 | Disposizioni speciali: | – |
 
 ## 53. Statistica dei trasporti pubblici
@@ -951,7 +951,7 @@ Allegato
 | Obbligo d’informare: | Informazione facoltativa |
 | Data della rilevazione: | – |
 | Periodicità: | Ogni cinque anni |
-| Partecipanti all’esecuzione: | Ufficio federale dello sviluppo territoriale, Ufficio federale delle strade, Ufficio federale dei trasporti, Amministrazione federale delle dogane, imprese di trasporto ferroviario, mandatari privati |
+| Partecipanti all’esecuzione: | Ufficio federale dello sviluppo territoriale, Ufficio federale delle strade, Ufficio federale dei trasporti, Ufficio federale della dogana e della sicurezza dei confini, imprese di trasporto ferroviario, mandatari privati |
 | Disposizioni speciali: | – |
 
 ## 56. Statistica delle casse pensioni
@@ -971,7 +971,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Notifiche di prestazioni del 2° e 3° pilastro versate sotto forma di rendita o capitale, i prelievi o i rimborsi legati alla promozione della proprietà d’abitazioni, la rendita del 1° pilastro; numero di assicurato AVS |
+| Oggetto della rilevazione: | Notifiche di prestazioni del 2° e 3° pilastro versate sotto forma di rendita o capitale, i prelievi o i rimborsi legati alla promozione della proprietà d’abitazioni, la rendita del 1° pilastro; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale; collegamento di dati provenienti dalle seguenti fonti: registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]), notifiche di nuove prestazioni del 2° e 3° pilastro (Amministrazione federale delle contribuzioni [AFC]) e prelievi o rimborsi legati alla promozione della proprietà d’abitazioni, Statistica della popolazione e delle economie domestiche (STATPOP), monitoraggio longitudinale del pensionamento |
 | Fonte dei dati: | AFC e UCC |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1049,7 +1049,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, stato di salute, abitudini di vita e comportamento in materia di salute, prevenzione, handicap e disturbi della salute, offerta e ricorso alle prestazioni dei sistemi sanitario e sociale, condizioni assicurative e sicurezza sociale; numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, stato di salute, abitudini di vita e comportamento in materia di salute, prevenzione, handicap e disturbi della salute, offerta e ricorso alle prestazioni dei sistemi sanitario e sociale, condizioni assicurative e sicurezza sociale; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di circa 10 000 persone; intervista telefonica assistita da computer, completabile con un’intervista personale assistita da computer e un’indagine scritta; collegamento dei dati rilevati alla statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) |
 | Possibilità di ampliamento: | A livello cantonale |
 | Fonte dei dati: | Persone di 15 e più anni in un’economia domestica privata; Comuni, Cantoni e servizi federali |
@@ -1102,7 +1102,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Beneficiari di prestazioni cantonali e comunali nei casi di bisogno; numero di assicurato AVS |
+| Oggetto della rilevazione: | Beneficiari di prestazioni cantonali e comunali nei casi di bisogno; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale su base annua; collegamento di dati provenienti dalle seguenti fonti: sistema d’informazione centrale sulla migrazione (SIMIC), statistica della popolazione e delle economie domestiche (STATPOP) e Segreteria di Stato dell’economia (SECO), registro centrale degli assicurati (Unique Person Identification, UPI) |
 | Fonte dei dati: | Servizi competenti nei Cantoni e Comuni, persone interessate |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1115,7 +1115,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Persone richiedenti l’asilo o rifugiati che beneficiano di prestazioni d’aiuto sociale; numero di assicurato AVS |
+| Oggetto della rilevazione: | Persone richiedenti l’asilo o rifugiati che beneficiano di prestazioni d’aiuto sociale; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale e rilevazione per campionatura; collegamento di dati provenienti dalle seguenti fonti: sistema d’informazione centrale sulla migrazione (SIMIC), statistica della popolazione e delle economie domestiche (STATPOP) e Segreteria di Stato dell’economia (SECO), registro centrale degli assicurati (Unique Person Identification, UPI) |
 | Fonte dei dati: | Servizi cantonali incaricati del trattamento delle richieste d’aiuto sociale |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1128,7 +1128,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Allievi, studenti, classi, contratti di apprendistato (solo professioni disciplinate dalla legge federale del 13 dicembre 2002 sulla formazione professionale, LFPr; RS *412.10*), caratteristiche scolastiche e socio demografiche; numero di assicurato AVS |
+| Oggetto della rilevazione: | Allievi, studenti, classi, contratti di apprendistato (solo professioni disciplinate dalla legge federale del 13 dicembre 2002 sulla formazione professionale, LFPr; RS *412.10*), caratteristiche scolastiche e socio demografiche; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione di dati amministrativi dei Cantoni e degli istituti di formazione; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS, borse e prestiti di studio) |
 | Fonte dei dati: | Cantoni, istituti di formazione, associazioni |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1141,7 +1141,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Diplomi del grado secondario II (maturità liceali e professionali, maturità specializzate, diplomi di formazione professionale di base, diplomi di una scuola media di commercio o di una scuola specializzata), diplomi di formazione professionale superiore (diplomi di scuole professionali superiori, esami di professione, esami professionali superiori, diplomi simili senza riconoscimento federale), caratteristiche sociodemografiche dei diplomati e dei candidati nonché indicazioni sui contributi federali per corsi di preparazione agli esami federali; numero di assicurato AVS |
+| Oggetto della rilevazione: | Diplomi del grado secondario II (maturità liceali e professionali, maturità specializzate, diplomi di formazione professionale di base, diplomi di una scuola media di commercio o di una scuola specializzata), diplomi di formazione professionale superiore (diplomi di scuole professionali superiori, esami di professione, esami professionali superiori, diplomi simili senza riconoscimento federale), caratteristiche sociodemografiche dei diplomati e dei candidati nonché indicazioni sui contributi federali per corsi di preparazione agli esami federali; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione di dati amministrativi dei Cantoni e degli istituti di formazione, nonché della Confederazione; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS) |
 | Fonte dei dati: | Cantoni, istituti di formazione, associazioni, Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) per la Commissione svizzera di maturità (CSM), per la Commissione federale di maturità professionale (CFMP), per gli esami federali (esami di professione ed esami professionali superiori) nonché per il sistema d’informazione per i contributi alle persone che hanno seguito i corsi di preparazione e per i relativi fornitori |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1154,7 +1154,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Personale insegnante, compresa la direzione degli istituti e il personale specializzato in pedagogia speciale (caratteristiche demografiche, statuto, formazione) e le loro prestazioni d’insegnamento (senza le scuole universitarie); numero di assicurato AVS |
+| Oggetto della rilevazione: | Personale insegnante, compresa la direzione degli istituti e il personale specializzato in pedagogia speciale (caratteristiche demografiche, statuto, formazione) e le loro prestazioni d’insegnamento (senza le scuole universitarie); numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi dei Cantoni e degli istituti di formazione: collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (personale insegnante, studenti delle scuole universitarie in Svizzera SIUS e personale delle scuole universitarie in Svizzera) |
 | Fonte dei dati: | Cantoni, istituti di formazione |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1167,20 +1167,20 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Corso di studio, indirizzo ed esami (ca. 20 variabili) di tutte le persone immatricolate nelle scuole universitarie svizzere nonché esami a conclusione di studi universitari sostenuti davanti a un’istanza extrauniversitaria; numero di assicurato AVS |
+| Oggetto della rilevazione: | Corso di studio, indirizzo ed esami (ca. 20 variabili) di tutte le persone immatricolate nelle scuole universitarie svizzere nonché esami a conclusione di studi universitari sostenuti davanti a un’istanza extrauniversitaria; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi delle scuole universitarie e delle istanze di esame; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS) |
 | Fonte dei dati: | Scuole universitarie svizzere, organismi d’esame universitari ed extrauniversitari, Ufficio federale della sanità pubblica (UFSP) |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
 | Periodicità: | Semestrale per gli studenti, annuale per gli esami |
 | Partecipanti all’esecuzione: | Conferenza svizzera dei rettori delle scuole universitarie (swissuniversities), Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE), Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) |
-| Disposizioni speciali: | Con l’accordo degli interessati, alcune informazioni possono essere utilizzate per determinati scopi amministrativi. In virtù dell’articolo 10 capoverso 3<sup>ter</sup> LStat, i Cantoni e le scuole universitarie possono ottenere dal Registro svizzero degli studenti, per ogni persona immatricolata e per il semestre in questione, le informazioni seguenti: numero di matricola; numero di assicurato AVS; scuola universitaria; semestre di studio; categoria; livello e indirizzo degli studi; data, livello e indirizzo dell’ultimo esame superato; indicazione se si tratta del primo o del secondo studio; numero totale di semestri assolti in Svizzera nell’indirizzo di studi scelto; domicilio al momento dell’ottenimento del titolo di ammissione agli studi universitari; genere, luogo e anno di ottenimento del titolo di ammissione agli studi universitari; nazionalità, data di nascita e sesso dello studente, equivalenti a tempo pieno degli studenti. I risultati sono pubblicati per scuola universitaria. I dati possono essere conservati in forma pseudonimizzata per oltre 30 anni. |
+| Disposizioni speciali: | Con l’accordo degli interessati, alcune informazioni possono essere utilizzate per determinati scopi amministrativi. In virtù dell’articolo 10 capoverso 3<sup>ter</sup> LStat, i Cantoni e le scuole universitarie possono ottenere dal Registro svizzero degli studenti, per ogni persona immatricolata e per il semestre in questione, le informazioni seguenti: numero di matricola; numero AVS; scuola universitaria; semestre di studio; categoria; livello e indirizzo degli studi; data, livello e indirizzo dell’ultimo esame superato; indicazione se si tratta del primo o del secondo studio; numero totale di semestri assolti in Svizzera nell’indirizzo di studi scelto; domicilio al momento dell’ottenimento del titolo di ammissione agli studi universitari; genere, luogo e anno di ottenimento del titolo di ammissione agli studi universitari; nazionalità, data di nascita e sesso dello studente, equivalenti a tempo pieno degli studenti. I risultati sono pubblicati per scuola universitaria. I dati possono essere conservati in forma pseudonimizzata per oltre 30 anni. |
 
 ## 73. Rilevazione tra le persone diplomate delle scuole universitarie
 
 | <br>Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Studio, ricerca di un lavoro al termine degli studi, svolgimento dell’attività lavorativa sotto il profilo particolare della situazione professionale un anno e cinque anni dopo il conseguimento del diploma, perfezionamento e iter professionale; numero di assicurato AVS |
+| Oggetto della rilevazione: | Studio, ricerca di un lavoro al termine degli studi, svolgimento dell’attività lavorativa sotto il profilo particolare della situazione professionale un anno e cinque anni dopo il conseguimento del diploma, perfezionamento e iter professionale; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, panel, collegamento con i dati degli studenti delle scuole universitarie in Svizzera SIUS |
 | Fonte dei dati: | Diplomati delle scuole universitarie svizzere |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -1193,7 +1193,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Studi attuali, monte ore, attività professionale, situazione finanziaria, situazione abitativa, mobilità, salute, dati sociodemografici; numero di assicurato AVS |
+| Oggetto della rilevazione: | Studi attuali, monte ore, attività professionale, situazione finanziaria, situazione abitativa, mobilità, salute, dati sociodemografici; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di studenti, collegamento con i dati degli studenti delle scuole universitarie in Svizzera SIUS |
 | Fonte dei dati: | Studenti delle scuole universitarie |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -1206,7 +1206,7 @@ Allegato
 
 | <br>Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Borse e prestiti di studio (importo e tipo di sussidio), beneficiari (caratteristiche sociodemografiche, caratteristiche della formazione degli aventi diritto); numero di assicurato AVS |
+| Oggetto della rilevazione: | Borse e prestiti di studio (importo e tipo di sussidio), beneficiari (caratteristiche sociodemografiche, caratteristiche della formazione degli aventi diritto); numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi dei Cantoni; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), persone in formazione, borse di studio e prestiti |
 | Fonte dei dati: | Uffici cantonali delle borse di studio |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1219,7 +1219,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Personale delle scuole universitarie (caratteristiche demografiche, statuto, formazione) e loro prestazioni (insegnamento, ricerca, ecc.); numero di assicurato AVS |
+| Oggetto della rilevazione: | Personale delle scuole universitarie (caratteristiche demografiche, statuto, formazione) e loro prestazioni (insegnamento, ricerca, ecc.); numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi delle scuole universitarie; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP) e rilevazioni nel campo della formazione (personale degli istituti scolastici, studenti delle scuole universitarie in Svizzera SIUS e personale delle scuole universitarie in Svizzera) |
 | Fonte dei dati: | Scuole universitarie svizzere |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1470,7 +1470,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche di cui all’articolo 6 capoverso 2 lettera a della legge del 22 giugno 2007 sul censimento (RS *431.112*) e del programma di rilevazione di cui all’articolo 9 dell’ordinanza del 19 dicembre 2008 sul censimento (RS *431.112.1*); numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche di cui all’articolo 6 capoverso 2 lettera a della legge del 22 giugno 2007 sul censimento (RS *431.112*) e del programma di rilevazione di cui all’articolo 9 dell’ordinanza del 19 dicembre 2008 sul censimento (RS *431.112.1*); numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di 200 000 persone; indagine scritta in forma cartacea o elettronica; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro federale degli edifici e delle abitazioni (REA), Registro delle imprese e degli stabilimenti (RIS), casse di compensazione AVS, lista dei membri della Chiesa cattolico-cristiana |
 | Possibilità di ampliamento: | Conformemente agli articoli 21 e 30 dell’ordinanza sul censimento |
 | Fonte dei dati: | Persone di 15 e più anni viventi in un’economia domestica di tipo privato nonché registri federali, cantonali e comunali, casse di compensazione AVS |
@@ -1484,7 +1484,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche di cui all’articolo 6 della legge del 23 giugno 2006 sull’armonizzazione dei registri (LArRa; RS *431.02*) e del programma di rilevazione di cui all’articolo 9 dell’ordinanza del 19 dicembre 2008 sul censimento (RS *431.112.1*) nonché dati selezionati tratti dai registri di persone sull’effettivo e sui movimenti (nascite, decessi, cambiamenti di stato civile, movimenti migratori, acquisto della cittadinanza svizzera, cambiamento dello statuto di soggiorno, ecc.) della popolazione residente permanente di nazionalità svizzera e straniera, della popolazione residente non permanente di nazionalità straniera e della popolazione con un domicilio secondario, coordinate degli edifici; numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche di cui all’articolo 6 della legge del 23 giugno 2006 sull’armonizzazione dei registri (LArRa; RS *431.02*) e del programma di rilevazione di cui all’articolo 9 dell’ordinanza del 19 dicembre 2008 sul censimento (RS *431.112.1*) nonché dati selezionati tratti dai registri di persone sull’effettivo e sui movimenti (nascite, decessi, cambiamenti di stato civile, movimenti migratori, acquisto della cittadinanza svizzera, cambiamento dello statuto di soggiorno, ecc.) della popolazione residente permanente di nazionalità svizzera e straniera, della popolazione residente non permanente di nazionalità straniera e della popolazione con un domicilio secondario, coordinate degli edifici; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione basata sui registri; collegamento di dati provenienti dalle seguenti fonti: registri cantonali e comunali degli abitanti, Registro informatizzato dello stato civile (Infostar), sistema d’informazione centrale sulla migrazione (SIMIC); sistema di informazione Ordipro; registro centrale degli assicurati (Unique Person Identification, UPI), Registro federale degli edifici e delle abitazioni (REA) |
 | Possibilità di ampliamento: | – |
 | Fonte dei dati: | Registri federali, cantonali e comunali; collettività |
@@ -1512,7 +1512,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, percorsi formativi, formazione più elevata conclusa, attività formative, determinanti della formazione, effetti della formazione e del perfezionamento professionale; numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, percorsi formativi, formazione più elevata conclusa, attività formative, determinanti della formazione, effetti della formazione e del perfezionamento professionale; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di circa 10 000 persone; modalità mista CAWI (questionario online) e CATI (intervista telefonica); collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]) |
 | Possibilità di ampliamento: | A livello cantonale |
 | Fonte dei dati: | Persone dai 15 anni d’età |
@@ -1526,7 +1526,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, genitori, vita lavorativa e familiare, rete familiare e prestazioni delle famiglie; numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, genitori, vita lavorativa e familiare, rete familiare e prestazioni delle famiglie; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di circa 10 000 persone; modalità mista CAWI (questionario online) e CATI (intervista telefonica); collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
 | Possibilità di ampliamento: | A livello cantonale |
 | Fonte dei dati: | Persone di 15 e più anni viventi in un’economia domestica privata; Comuni, Cantoni e servizi federali |
@@ -1540,7 +1540,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, lingue e competenze linguistiche, appartenenza religiosa, attività culturali e del tempo libero, partecipazione politica e sociale; numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, lingue e competenze linguistiche, appartenenza religiosa, attività culturali e del tempo libero, partecipazione politica e sociale; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di circa 10 000 persone; intervista telefonica assistita da computer, completabile con un’intervista personale assistita da computer e un’indagine scritta; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) |
 | Possibilità di ampliamento: | A livello cantonale |
 | Fonte dei dati: | Persone di 15 e più anni viventi in un’economia domestica privata; Comuni, Cantoni e servizi federali |
@@ -1554,7 +1554,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, disponibilità e utilizzo di veicoli e abbonamenti dei trasporti pubblici, distanze percorse e tempo impiegato, scopi del viaggio, mezzi di trasporto utilizzati; numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, disponibilità e utilizzo di veicoli e abbonamenti dei trasporti pubblici, distanze percorse e tempo impiegato, scopi del viaggio, mezzi di trasporto utilizzati; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di circa 40 000 persone; intervista telefonica assistita da computer, completabile con un’indagine scritta; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), sistema d’informazione sull’ammissione alla circolazione (SIAC), Registro delle imprese e degli stabilimenti (RIS), Registro federale degli edifici e delle abitazioni (REA), dati spaziali (es. distanze) |
 | Possibilità di ampliamento: | A livello cantonale o regionale |
 | Fonte dei dati: | Persone di almeno sei anni viventi in un’economia domestica privata; Comuni, Cantoni e servizi federali |
@@ -1568,7 +1568,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, moduli tematici differenti ogni anno; numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, moduli tematici differenti ogni anno; numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di 3000 persone; modalità mista CAWI (questionario online) e CATI (intervista telefonica) oppure CAWI (questionario online); collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) |
 | Fonte dei dati: | Persone di almeno 15 anni viventi in un’economia domestica |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -1607,7 +1607,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Indicazioni sugli effettivi e sui movimenti: Paese di residenza, sesso, stato civile, età, pluricittadinanza nonché altri dati sociodemografici che figurano nel registro degli Svizzeri all’estero attraverso il sistema E‑VERA; numero di assicurato AVS |
+| Oggetto della rilevazione: | Indicazioni sugli effettivi e sui movimenti: Paese di residenza, sesso, stato civile, età, pluricittadinanza nonché altri dati sociodemografici che figurano nel registro degli Svizzeri all’estero attraverso il sistema E‑VERA; numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione basata su registri; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP) |
 | Fonte dei dati: | Registro degli Svizzeri all’estero attraverso il sistema E-VERA del Dipartimento federale degli affari esteri (DFAE) |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1990,7 +1990,7 @@ Allegato
 
 ## 142. Statistica del commercio con l’estero
 
-| Organo di rilevazione: | Amministrazione federale delle dogane |
+| Organo di rilevazione: | Ufficio federale della dogana e della sicurezza dei confini |
 |---|---|
 | Oggetto della rilevazione: | Importazione ed esportazione di quantità e valori di merci secondo le voci delle tariffe doganali, i Paesi di provenienza e di destinazione; dati sul commercio estero di energia elettrica |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
@@ -2003,7 +2003,7 @@ Allegato
 
 ## 143. Statistica del transito
 
-| Organo di rilevazione: | Amministrazione federale delle dogane |
+| Organo di rilevazione: | Ufficio federale della dogana e della sicurezza dei confini |
 |---|---|
 | Oggetto della rilevazione: | Transito delle merci per quantità, ripartito per gruppi di prodotti, Paesi, modi di trasporto e zone di transito |
 | Tipo e metodo di rilevazione: | Rilevazione totale, elaborazione di documenti di trasporto o di transito |
@@ -2016,7 +2016,7 @@ Allegato
 
 ## 144. Statistica dell’imposta sugli oli minerali
 
-| Organo di rilevazione: | Amministrazione federale delle dogane |
+| Organo di rilevazione: | Ufficio federale della dogana e della sicurezza dei confini |
 |---|---|
 | Oggetto della rilevazione: | traffico delle merci subordinate alla legge del 21 giugno 1996 sull’imposizione degli oli minerali (RS *641.61*), per genere e quantità |
 | Tipo e metodo di rilevazione: | rilevazione totale |
@@ -2231,11 +2231,11 @@ Allegato
 | Organo di rilevazione: | Ufficio federale dei trasporti |
 |---|---|
 | Oggetto della rilevazione: | Numero di veicoli pesanti per il trasporto merci su strada e dati tecnici; provenienza, destinazione, peso e categoria delle merci; trasporto merci su rotaia per tipologia (trasporto merci a carri completi, traffico combinato non accompagnato, strada viaggiante) |
-| Tipo e metodo di rilevazione: | Rilevazione annuale: rilevazione totale per mezzo dei contatori automatici dell’Ufficio federale delle strade (USTRA), delle stazioni di controllo della TTPCP dell’Amministrazione federale delle dogane (AFD) e analisi dei dati degli apparecchi dell’USTRA/AFD per il rilevamento del peso (Weight In Motion – WIM); volume di merci trasportate su rotaia secondo l’analisi dei dati di FFS Infrastruttura. Rilevazione principale: combinazione dei conteggi della rilevazione annuale e dei dati di un campione rappresentativo di veicoli pesanti per il trasporto merci su strada (incl. la strada viaggiante) per 120 giorni in merito a provenienza/destinazione, a traffico interno/d’importazione/di esportazione/di transito, alle caratteristiche tecniche dei veicoli e alle merci trasportate; analisi dei dati delle imprese di trasporto ferroviarie (ITF) e di FFS Infrastruttura nonché della strada viaggiante per le merci trasportate su rotaia. |
+| Tipo e metodo di rilevazione: | Rilevazione annuale: rilevazione totale per mezzo dei contatori automatici dell’Ufficio federale delle strade (USTRA), delle stazioni di controllo della TTPCP, dell’ Ufficio federale della dogana e della sicurezza dei confini (UDSC) e analisi dei dati degli apparecchi dell’USTRA/UDSC per il rilevamento del peso (Weight In Motion – WIM); volume di merci trasportate su rotaia secondo l’analisi dei dati di FFS Infrastruttura. Rilevazione principale: combinazione dei conteggi della rilevazione annuale e dei dati di un campione rappresentativo di veicoli pesanti per il trasporto merci su strada (incl. la strada viaggiante) per 120 giorni in merito a provenienza/destinazione, a traffico interno/d’importazione/di esportazione/di transito, alle caratteristiche tecniche dei veicoli e alle merci trasportate; analisi dei dati delle imprese di trasporto ferroviarie (ITF) e di FFS Infrastruttura nonché della strada viaggiante per le merci trasportate su rotaia. |
 | Fonte dei dati: | Autisti di veicoli pesanti, spedizionieri, operatori ferroviari |
 | Obbligo d’informare: | Informazione facoltativa |
 | Data della rilevazione: | La prima volta nel 1979 |
-| Periodicità: | Annuale (rilevazione totale per mezzo degli impianti di controllo della TTPCP dell’AFD nonché dei contatori automatici dell’USTRA, analisi dei dati ITF); quinquennale (rilevazione principale) |
+| Periodicità: | Annuale (rilevazione totale per mezzo degli impianti di controllo della TTPCP dell’UDSC nonché dei contatori automatici dell’USTRA, analisi dei dati ITF); quinquennale (rilevazione principale) |
 | Partecipanti all’esecuzione: | USTRA, Ufficio federale dello sviluppo territoriale, UST, ITF svizzere, Cantoni, mandatari privati |
 | Disposizioni speciali: | – |
 
@@ -2324,7 +2324,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Cifre d’affari nominali e indicatori dell’andamento degli affari del commercio al dettaglio secondo l’attività economica e il gruppo di prodotti |
-| Tipo e metodo di rilevazione: | Rilevazione campionaria, rilevazione totale presso le grandi imprese; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (IVA), Amministrazione federale delle dogane |
+| Tipo e metodo di rilevazione: | Rilevazione campionaria, rilevazione totale presso le grandi imprese; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (IVA), Ufficio federale della dogana e della sicurezza dei confini |
 | Fonte dei dati: | Imprese, organizzazioni economiche |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -2376,7 +2376,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Dati riguardanti le ordinazioni e le cifre d’affari nel settore delle costruzioni |
-| Tipo e metodo di rilevazione: | Rilevazione campionaria rappresentativa, rilevazione totale presso le grandi imprese; collegamenti di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Società svizzera degli impresari-costruttori, Amministrazione federale delle contribuzioni (IVA), Amministrazione federale delle dogane |
+| Tipo e metodo di rilevazione: | Rilevazione campionaria rappresentativa, rilevazione totale presso le grandi imprese; collegamenti di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Società svizzera degli impresari-costruttori, Amministrazione federale delle contribuzioni (IVA), Ufficio federale della dogana e della sicurezza dei confini (UDSC) |
 | Fonte dei dati: | Imprese, organizzazioni economiche |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -2389,7 +2389,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Dati riguardanti le ordinazioni e le cifre d’affari nell’industria |
-| Tipo e metodo di rilevazione: | Rilevazione campionaria rappresentativa, rilevazione totale presso le grandi imprese; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Ufficio federale dell’energia, Organizzazione svizzera di scorte obbligatorie per carburanti e combustibili liquidi, Associazione svizzera dell’industria del gas, Amministrazione federale delle contribuzioni (IVA), Amministrazione federale delle dogane |
+| Tipo e metodo di rilevazione: | Rilevazione campionaria rappresentativa, rilevazione totale presso le grandi imprese; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Ufficio federale dell’energia, Organizzazione svizzera di scorte obbligatorie per carburanti e combustibili liquidi, Associazione svizzera dell’industria del gas, Amministrazione federale delle contribuzioni (IVA), Ufficio federale della dogana e della sicurezza dei confini (UDSC) |
 | Fonte dei dati: | Imprese, organizzazioni economiche |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -2402,7 +2402,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Dati riguardanti le cifre d’affari o variabile alternativa delle seguenti attività:– commercio, manutenzione e riparazione di veicoli a motore– commercio all’ingrosso, escluso quello di veicoli a motore– trasporto e magazzinaggio– servizi di alloggio e ristorazione– servizi d’informazione e comunicazione– attività immobiliari– attività come libero professionista, scientifiche e tecniche– attività amministrative e di servizi di supporto |
-| Tipo e metodo di rilevazione: | Rilevazione campionaria, rilevazione totale presso le grandi imprese; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (IVA), Amministrazione federale delle dogane |
+| Tipo e metodo di rilevazione: | Rilevazione campionaria, rilevazione totale presso le grandi imprese; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (IVA), Ufficio federale della dogana e della sicurezza dei confini |
 | Fonte dei dati: | Imprese, organizzazioni economiche |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -2430,12 +2430,12 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Veicoli indigeni leggeri adibiti al trasporto di cose (inclusi trattori a sella leggeri); prestazioni (chilometri), peso (tonnellate) e genere di merci trasportate, tipo di trasporto, provenienza e destinazione, scopi del viaggio, ramo economico |
-| Tipo e metodo di rilevazione: | Rilevazione per campionatura (questionario cartaceo o elettronico); collegamento di dati provenienti dalle seguenti fonti: sistema d’informazione sull’ammissione alla circolazione (SIAC) dell’Ufficio federale delle strade, dati della TTPCP dell’Amministrazione federale delle dogane (solo per trattori a sella leggeri) |
+| Tipo e metodo di rilevazione: | Rilevazione per campionatura (questionario cartaceo o elettronico); collegamento di dati provenienti dalle seguenti fonti: sistema d’informazione sull’ammissione alla circolazione (SIAC) dell’Ufficio federale delle strade, dati della TTPCP dell’Ufficio federale della dogana e della sicurezza dei confini (solo per trattori a sella leggeri) |
 | Fonte dei dati: | Detentori di veicoli indigeni leggeri adibiti al trasporto di cose |
 | Obbligo d’informare: | Obbligatorio per veicoli ad uso commerciale |
 | Data della rilevazione: | Periodi di riferimento distribuiti nell’arco dell’anno |
 | Periodicità: | Ogni dieci anni (la prima volta nel 2013) |
-| Partecipanti all’esecuzione: | Amministrazione federale delle dogane, Ufficio federale delle strade |
+| Partecipanti all’esecuzione: | Ufficio federale della dogana e della sicurezza dei confini, Ufficio federale delle strade |
 | Disposizioni speciali: | La rilevazione è facoltativa per i veicoli ad uso esclusivamente privato. |
 
 ## 181. Statistica della superficie
@@ -2512,7 +2512,7 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Dati sull’incidenza e sulla prevalenza delle malattie tumorali |
 | Tipo e metodo di rilevazione: | Rilevazione totale delle malattie tumorali tramite i registri cantonali dei tumori e il registro dei tumori pediatrici |
-| Fonte dei dati: | Persone e istituzioni soggette all’obbligo di notifica secondo l’articolo 3 della legge federale del 18 marzo 2016[^39] sulla registrazione delle malattie tumorali |
+| Fonte dei dati: | Persone e istituzioni soggette all’obbligo di notifica secondo l’articolo 3 della legge federale del 18 marzo 2016[^40] sulla registrazione delle malattie tumorali |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | Dal 2020 |
 | Periodicità: | Permanente |
@@ -2616,7 +2616,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Razzismo, xenofobia, ostilità nei confronti delle persone musulmane, ostilità nei confronti delle persone di colore, ostilità nei confronti delle persone ebree, discriminazione, variabili sociodemografiche ed economiche, numero d’assicurato AVS |
+| Oggetto della rilevazione: | Razzismo, xenofobia, ostilità nei confronti delle persone musulmane, ostilità nei confronti delle persone di colore, ostilità nei confronti delle persone ebree, discriminazione, variabili sociodemografiche ed economiche, numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di 3000 persone; modalità mista CAWI (questionario elettronico) e CATI (intervista telefonica); collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) |
 | Fonte dei dati: | Persone a partire dai 15 anni facenti parte della popolazione residente permanente e viventi in un’economia domestica privata |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -2629,7 +2629,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Caratteristiche sociodemografiche dei frontalieri stranieri che lavorano in Svizzera (sesso, età, condizione professionale, attività economica, nazionalità, luogo di lavoro, luogo di domicilio, livello di formazione, grado di occupazione, posizione professionale), numero di assicurato AVS |
+| Oggetto della rilevazione: | Caratteristiche sociodemografiche dei frontalieri stranieri che lavorano in Svizzera (sesso, età, condizione professionale, attività economica, nazionalità, luogo di lavoro, luogo di domicilio, livello di formazione, grado di occupazione, posizione professionale), numero AVS |
 | Tipo e metodo di rilevazione: | Sintesi di dati basati di sondaggi presso le imprese (statistica dell’impiego, rilevazione della struttura dei salari) e collegamento di dati provenienti dalle seguenti fonti: Sistema d’informazione centrale sulla migrazione (SIMIC), Statistica strutturale e demografica delle imprese (STATENT), persone in formazione |
 | Fonte dei dati: | – |
 | Obbligo d’informare: | – |
@@ -2681,7 +2681,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Formazione, soddisfazione per la formazione, finanziamento della formazione, ricerca di un impiego al termine della formazione, iter professionale considerando in particolare la situazione a uno e a cinque anni dal termine della formazione / dal conseguimento del diploma, formazione continua e andamento della carriera professionale nel corso degli anni, dati sociodemografici, numero di assicurato AVS |
+| Oggetto della rilevazione: | Formazione, soddisfazione per la formazione, finanziamento della formazione, ricerca di un impiego al termine della formazione, iter professionale considerando in particolare la situazione a uno e a cinque anni dal termine della formazione / dal conseguimento del diploma, formazione continua e andamento della carriera professionale nel corso degli anni, dati sociodemografici, numero AVS |
 | Tipo e metodo di rilevazione: | Rilevazione totale, panel, collegamento con i dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle aziende e degli stabilimenti (RIS) e varie rilevazioni nell’ambito della formazione (persone in formazione, diplomate, file SIUS degli studenti delle scuole universitarie in Svizzera, borse e prestiti), registro delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
 | Fonte dei dati: | Persone candidate agli esami federali e delle scuole specializzate superiori (SSS) e persone diplomate |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -2811,7 +2811,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Competenze di base (lettura, matematica, risoluzione di problemi), caratteristiche sociodemografiche ed economiche, formazione e formazione continua, condizione lavorativa attuale e iter professionale, informazioni sull’ultimo posto di lavoro e su quello attuale, utilizzo di competenze in ambito professionale e nella vita quotidiana, non-economic outcomes, competenze sociali ed emozionali, numero d’assicurato AVS |
+| Oggetto della rilevazione: | Competenze di base (lettura, matematica, risoluzione di problemi), caratteristiche sociodemografiche ed economiche, formazione e formazione continua, condizione lavorativa attuale e iter professionale, informazioni sull’ultimo posto di lavoro e su quello attuale, utilizzo di competenze in ambito professionale e nella vita quotidiana, non-economic outcomes, competenze sociali ed emozionali, numero AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo; intervista personale assistita da computer; collegamento con dati dalle fonti seguenti: statistica della popolazione e delle economie domestiche (STATPOP), registro delle imprese e degli stabilimenti (RIS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
 | Fonte dei dati: | Persone residenti di almeno 15 anni |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -3120,7 +3120,7 @@ Entrata in vigore
 - 208. Statistica dei redditi AVS
 - 209. Statistiche delle professioni mediche
 - 210. Statistica svizzera dei monumenti
-- 211. Rilevazione «Valutazione delle competenze di base degli adulti (Programme for the International Assessment of Adult Competencies, PIAAC)»
+- [tab] 211. Rilevazione «Valutazione delle competenze di base degli adulti <br>(Programme for the International Assessment of Adult Competencies, PIAAC)»
 - 212. Set di dati per le analisi sul sistema della sicurezza sociale
 - 213. Statistica svizzera delle superfici per l’avvicendamento delle colture
 
@@ -3160,6 +3160,7 @@ Entrata in vigore
 [^34]: Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 [^35]: Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
 [^36]: RS 818.33
-[^37]: RS 431.841
+[^37]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^38]: RS 431.841
-[^39]: RS 818.33
+[^39]: RS 431.841
+[^40]: RS 818.33

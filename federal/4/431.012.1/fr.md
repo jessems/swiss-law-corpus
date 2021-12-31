@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20211201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l’exécution des relevés statistiques fédéraux
 
 (Ordonnance sur les relevés statistiques)**[^1]**
 
-du 30 juin 1993 (Etat le 1<sup>er</sup> décembre 2021)
+du 30 juin 1993 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -308,7 +308,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro d’assuré AVS |
+| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive |
 | Milieux interrogés: | offices de l’état civil, médecins/sages‑femmes |
 | Renseignement: | obligatoire |
@@ -335,7 +335,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro d’assuré AVS |
+| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive |
 | Milieux interrogés: | offices de l’état civil |
 | Renseignement: | obligatoire |
@@ -348,7 +348,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro d’assuré AVS |
+| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive |
 | Milieux interrogés: | Office fédéral de l’état civil |
 | Renseignement: | obligatoire |
@@ -361,7 +361,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro d’assuré AVS |
+| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive |
 | Milieux interrogés: | offices de l’état civil |
 | Renseignement: | obligatoire |
@@ -374,7 +374,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro d’assuré AVS |
+| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive |
 | Milieux interrogés: | offices de l’état civil |
 | Renseignement: | obligatoire |
@@ -387,7 +387,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro d’assuré AVS |
+| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive |
 | Milieux interrogés: | offices de l’état civil |
 | Renseignement: | obligatoire |
@@ -400,7 +400,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro d’assuré AVS |
+| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive |
 | Milieux interrogés: | offices de l’état civil |
 | Renseignement: | obligatoire |
@@ -413,7 +413,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro d’assuré AVS |
+| Objet de l’enquête: | données sous forme électronique via la banque de données centrale «Infostar», conformément au document de l’OFS «Statistique suisse du mouvement naturel de la population (liste des variables des annonces statistiques)»; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive; appariement de données provenant des sources suivantes: statistique de l’état de santé des enfants nés vivants, statistique médicale des hôpitaux |
 | Milieux interrogés: | offices de l’état civil, médecins, registres cantonaux des tumeurs, Direction politique du Département fédéral des affaires étrangères |
 | Renseignement: | obligatoire |
@@ -467,7 +467,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | statut sur le marché du travail, indicateurs de la population active, recherche d’emploi, formation continue, travail non rémunéré, migrations, prévoyance vieillesse, autres caractères socio-démographiques et économiques permettant de définir les conditions de vie d’une personne donnée et des membres de son ménage; numéro d’assuré AVS |
+| Objet de l’enquête: | statut sur le marché du travail, indicateurs de la population active, recherche d’emploi, formation continue, travail non rémunéré, migrations, prévoyance vieillesse, autres caractères socio-démographiques et économiques permettant de définir les conditions de vie d’une personne donnée et des membres de son ménage; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif de personnes physiques, y compris un échantillon supplémentaire de personnes de nationalité étrangère, CAWI (questionnaire en ligne) ou CATI (enquête téléphonique); appariements de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et registres des assurances sociales (Centrale de compensation [CdC] et Secrétariat d’État à l’économie [SECO]), Statistique structurelle et démographique des entreprises (STATENT) |
 | Milieux interrogés: | personnes vivant dans un ménage privé, CdC et SECO |
 | Renseignement: | facultatif |
@@ -482,7 +482,7 @@ Annexe
 
 | <br><br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | statut sur le marché du travail, indicateurs de la population active, recherche d’emploi, formation continue, travail non rémunéré, migrations et autres caractères socio-démographiques et économiques permettant de définir les conditions de vie d’une personne donnée et des membres de son ménage, revenus soumis à l’AVS/AI, rentes AVS/AI et autres prestations des assurances sociales; numéro d’assuré AVS |
+| Objet de l’enquête: | statut sur le marché du travail, indicateurs de la population active, recherche d’emploi, formation continue, travail non rémunéré, migrations et autres caractères socio-démographiques et économiques permettant de définir les conditions de vie d’une personne donnée et des membres de son ménage, revenus soumis à l’AVS/AI, rentes AVS/AI et autres prestations des assurances sociales; numéro AVS |
 | Type et méthode d’enquête: | appariement de données provenant des sources suivantes: enquête suisse sur la population active (ESPA), registres des assurances sociales (Centrale de compensation [CdC] et Secrétariat d’État à l’économie [SECO]), |
 | Milieux interrogés: | CdC, SECO (relevés fondés sur les registres) |
 | Renseignement: | – |
@@ -534,7 +534,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | salaires, durée du travail, différentes caractéristiques se rapportant aux personnes salariées et à leur place de travail; numéro d’assuré AVS |
+| Objet de l’enquête: | salaires, durée du travail, différentes caractéristiques se rapportant aux personnes salariées et à leur place de travail; numéro AVS |
 | Type et méthode d’enquête: | sondage représentatif; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), statistique de la population et des ménages (STATPOP), système d’information central sur la migration (SYMIC) et registres cantonaux des apprentissages |
 | Possibilité de densification: | autorisée au niveau cantonal |
 | Milieux interrogés: | entreprises, établissements; administrations publiques, entreprises de droit public et autres corporations de droit public |
@@ -548,7 +548,7 @@ Annexe
 
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | nombre d’emplois selon le lieu de travail, le taux d’occupation, les équivalents plein temps (EPT), le sexe et la nationalité; nombre d’apprentis; nombre de frontaliers; type d’activité économique; participation financière de/à l’étranger; commerce extérieur; forme juridique, durée de travail; lien d’interdépendance avec d’autres entreprises, chiffre d’affaires, année du début de l’activité, autres caractéristiques permettant de décrire la structure, le statut, la forme de la création de l’entreprise et les événements démographiques liés à l’entreprise ou à l’établissement; sur demande, données individuelles comprenant le numéro d’assuré AVS |
+| Objet de l’enquête: | nombre d’emplois selon le lieu de travail, le taux d’occupation, les équivalents plein temps (EPT), le sexe et la nationalité; nombre d’apprentis; nombre de frontaliers; type d’activité économique; participation financière de/à l’étranger; commerce extérieur; forme juridique, durée de travail; lien d’interdépendance avec d’autres entreprises, chiffre d’affaires, année du début de l’activité, autres caractéristiques permettant de décrire la structure, le statut, la forme de la création de l’entreprise et les événements démographiques liés à l’entreprise ou à l’établissement; sur demande, données individuelles comprenant le numéro AVS |
 | Type et méthode d’enquête: | enquête partielle |
 | Milieux interrogés: | entreprises et établissements privés ou publics travaillant dans tous les secteurs économiques |
 | Renseignement: | obligatoire |
@@ -562,12 +562,12 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | caractères structurels des entreprises et des établissements (emplois, activité économique, localisation, participations financières de/à l’étranger, forme juridique, import/ export), caractères démographiques des entreprises (créations d’entreprises, taux de survie des nouvelles entreprises, population d’entreprises actives, entreprises à forte croissance, cessations d’activité, indicateurs de croissance économique) |
-| Type et méthode d’enquête: | relevé exhaustif, relevé fondé sur les registres; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Registre fédéral des bâtiments et des logements (RegBL), données administratives (caisses de compensation AVS, Administration fédérale des contributions, Administration fédérale des douanes) enquêtes de mise à jour du REE, relevé des structures agricoles, statistique de l’emploi statistique forestière (relevé exhaustif, SFe) |
-| Milieux interrogés: | Registre des entreprises et des établissements, Registre fédéral des bâtiments et des logements, caisses de compensation AVS, Administration fédérale des contributions, Administration fédérale des douanes |
+| Type et méthode d’enquête: | relevé exhaustif, relevé fondé sur les registres; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Registre fédéral des bâtiments et des logements (RegBL), données administratives (caisses de compensation AVS, Administration fédérale des contributions, Office fédéral de la douane et de la sécurité des frontières[^35]) enquêtes de mise à jour du REE, relevé des structures agricoles, statistique de l’emploi statistique forestière (relevé exhaustif, SFe) |
+| Milieux interrogés: | Registre des entreprises et des établissements, Registre fédéral des bâtiments et des logements, caisses de compensation AVS, Administration fédérale des contributions, Office fédéral de la douane et de la sécurité des frontières |
 | Renseignement: | Obligatoire |
 | Date de l’enquête: | – |
 | Périodicité: | Annuelle |
-| Milieux participant à l’enquête: | caisses de compensation AVS, Centrale de compensation (CdC), Office fédéral des assurances sociales, offices régionaux de statistique, Administration fédérale des contributions, Administration fédérale des douanes, Office fédéral de l’agriculture, Office fédéral de l’environnement, offices cantonaux de l’agriculture |
+| Milieux participant à l’enquête: | caisses de compensation AVS, Centrale de compensation (CdC), Office fédéral des assurances sociales, offices régionaux de statistique, Administration fédérale des contributions, Office fédéral de l’agriculture, Office fédéral de la douane et de la sécurité des frontières, Office fédéral de l’environnement, offices cantonaux de l’agriculture |
 | Dispositions particulières: | Peuvent être publiées, conformément à l’art. 10, al. 2, de l’ordonnance, les données, ventilées par communes, par régions géographiques, par branches économiques, par classes de grandeur et par formes juridiques, qui concernent les entreprises et les établissements, le nombre total d’emplois et les emplois exprimés en équivalents plein temps. |
 
 ## 24. Statistique des poursuites et des faillites
@@ -588,7 +588,7 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | prix à la production des biens et services pour le marché intérieur et l’exportation; prix à l’importation, rabais, données structurelles (quantités, chiffres d’affaires) |
-| Type et méthode d’enquête: | enquête partielle; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Administration fédérale des contributions (AFC) et Administration fédérale des douanes (AFD) |
+| Type et méthode d’enquête: | enquête partielle; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Administration fédérale des contributions (AFC) et Office fédéral de la douane et de la sécurité des frontières (OFDF) |
 | Milieux interrogés: | entreprises et établissements privés et publics, organisations économiques, services administratifs, organisations faîtières |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -682,7 +682,7 @@ Annexe
 
 | <br><br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | revenus et dépenses des ménages privés, consommation de biens choisis, données structurelles concernant les ménages et les personnes, consommation et épargne, thèmes spéciaux; numéro d’assuré AVS |
+| Objet de l’enquête: | revenus et dépenses des ménages privés, consommation de biens choisis, données structurelles concernant les ménages et les personnes, consommation et épargne, thèmes spéciaux; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif de ménages privés, enquête écrite et téléphonique; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE), Statistique des bâtiments et des logements (StatBL) et registres des assurances sociales (Centrale de compensation, CdC) |
 | Milieux interrogés: | ménages privés et CdC |
 | Renseignement: | facultatif |
@@ -695,7 +695,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | revenus et fortune des ménages privés et de leurs membres, indicateurs des conditions de vie, de la pauvreté et de l’exclusion sociale, autres caractères socio-démographiques et socio-économiques permettant d’évaluer la situation des ménages et de leurs membres, thèmes spéciaux; numéro d’assuré AVS |
+| Objet de l’enquête: | revenus et fortune des ménages privés et de leurs membres, indicateurs des conditions de vie, de la pauvreté et de l’exclusion sociale, autres caractères socio-démographiques et socio-économiques permettant d’évaluer la situation des ménages et de leurs membres, thèmes spéciaux; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif de ménages privés, enquête téléphonique, enquête en face à face et enquête complémentaire écrite; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE), Statistique des bâtiments et des logements (StatBL), Statistique des nouvelles rentes (NRS), registres des assurances sociales (Centrale de compensation, [CdC] et Secrétariat d’État à l’économie [SECO]), registres fiscaux cantonaux et statistique des bénéficiaires de l’aide sociale |
 | Milieux interrogés: | personnes vivant dans un ménage privé (enquête), autorités fiscales cantonales et communales, CdC et SECO (relevés fondés sur les registres) |
 | Renseignement: | facultatif pour les personnes vivant dans un ménage privé (enquête) |
@@ -780,7 +780,7 @@ Annexe
 | Milieux interrogés: | maîtres d’ouvrage, architectes, services administratifs et entreprises |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
-| Périodicité: | trimestrielle en vertu de l’art. 10, al. 1, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^35]; annuelle pour certains services d’enquête |
+| Périodicité: | trimestrielle en vertu de l’art. 10, al. 1, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^36]; annuelle pour certains services d’enquête |
 | Milieux participant à l’enquête: | services cantonaux et communaux de la construction et services fédéraux, cantonaux et communaux chargés de tenir les registres (dans le cadre de la mise à jour du RegBL) |
 | Dispositions particulières: | La statistique comprend également les informations nécessaires conformément à l’art. 45, al. 2, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT; RS*700.1*). |
 
@@ -793,7 +793,7 @@ Annexe
 | Milieux interrogés: | maîtres d’ouvrage, architectes |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
-| Périodicité: | trimestrielle en vertu de l’art. 10, al. 1, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^36] |
+| Périodicité: | trimestrielle en vertu de l’art. 10, al. 1, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^37] |
 | Milieux participant à l’enquête: | services cantonaux et communaux de la construction et services fédéraux, cantonaux et communaux chargés de tenir les registres (dans le cadre de la mise à jour du RegBL) |
 | Dispositions particulières: | – |
 
@@ -867,12 +867,12 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | véhicules de transport de choses lourds immatriculés en Suisse, prestations (kilomètres), quantité transportée (tonnes) et nature des marchandises, type de fret, genre de trafic, lieux de chargement et de déchargement, courses à vide |
-| Type et méthode d’enquête: | enquête par échantillonnage (questionnaire papier ou électronique); appariement avec des données provenant des sources suivantes: système d’information relatif à l’admission à la circulation (SIAC) de l’Office fédéral des routes, données de la RPLP de l’Administration fédérale des douanes |
+| Type et méthode d’enquête: | enquête par échantillonnage (questionnaire papier ou électronique); appariement avec des données provenant des sources suivantes: système d’information relatif à l’admission à la circulation (SIAC) de l’Office fédéral des routes, données de la RPLP de l’Office fédéral de la douane et de la sécurité des frontières |
 | Milieux interrogés: | détenteurs de véhicules de transport de choses lourds immatriculés en Suisse |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | périodes de référence réparties sur l’année |
 | Périodicité: | permanente |
-| Milieux participant à l’enquête: | Administration fédérale des douanes, Office fédéral des routes |
+| Milieux participant à l’enquête: | Office fédéral de la douane et de la sécurité des frontières, Office fédéral des routes |
 | Dispositions particulières: | – |
 
 ## 49. Trafic transfrontalier de marchandises par la route
@@ -880,12 +880,12 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | véhicules de transport de choses immatriculés à l’étranger qui franchissent la frontière suisse, prestations (kilomètres), quantité transportée (tonnes) et nature des marchandises, type de fret, genre de trafic, lieux de chargement et de déchargement |
-| Type et méthode d’enquête: | enquête par échantillonnage sous forme d’interviews; appariement avec des données de la RPLP de l’Administration fédérale des douanes |
+| Type et méthode d’enquête: | enquête par échantillonnage sous forme d’interviews; appariement avec des données de la RPLP de l’Office fédéral de la douane et de la sécurité des frontières |
 | Milieux interrogés: | conducteurs de véhicules étrangers de transport de choses |
 | Renseignement: | facultatif |
 | Date de l’enquête: | jours de référence répartis sur l’année |
 | Périodicité: | tous les cinq ans |
-| Milieux participant à l’enquête: | Administration fédérale des douanes, Office fédéral des routes, Office fédéral du développement territorial, Office fédéral des transports, mandataires privés |
+| Milieux participant à l’enquête: | Office fédéral de la douane et de la sécurité des frontières, Office fédéral des routes, Office fédéral du développement territorial, Office fédéral des transports, mandataires privés |
 | Dispositions particulières: | – |
 
 ## 50. Statistique des accidents de la circulation routière
@@ -924,7 +924,7 @@ Annexe
 | Renseignement: | – |
 | Date de l’enquête: | – |
 | Périodicité: | tous les 5 ans |
-| Milieux participant à l’enquête: | Administration fédérale des douanes |
+| Milieux participant à l’enquête: | Office fédéral de la douane et de la sécurité des frontières |
 | Dispositions particulières: | – |
 
 ## 53. Statistique des transports publics
@@ -952,7 +952,7 @@ Annexe
 | Renseignement: | facultatif |
 | Date de l’enquête: | – |
 | Périodicité: | tous les cinq ans |
-| Milieux participant à l’enquête: | Office fédéral du développement territorial, Office fédéral des routes, Office fédéral des transports, Administration fédérale des douanes, entreprises de chemin de fer, mandataires privés |
+| Milieux participant à l’enquête: | Office fédéral du développement territorial, Office fédéral des routes, Office fédéral des transports, Office fédéral de la douane et de la sécurité des frontières, entreprises de chemin de fer, mandataires privés |
 | Dispositions particulières: | – |
 
 ## 56. Statistique des caisses de pensions
@@ -972,7 +972,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | déclarations concernant les prestations des 2<sup>e</sup> et 3<sup>e</sup> piliers versées sous forme de rentes et de capital, les versements ou remboursements liés à l’encouragement à la propriété du logement, les rentes du 1<sup>er</sup> pilier; numéro d’assuré AVS |
+| Objet de l’enquête: | déclarations concernant les prestations des 2<sup>e</sup> et 3<sup>e</sup> piliers versées sous forme de rentes et de capital, les versements ou remboursements liés à l’encouragement à la propriété du logement, les rentes du 1<sup>er</sup> pilier; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive; appariement de données provenant des sources suivantes: registres des assurances sociales (Centrale de compensation, CdC), annonces des nouvelles prestations du 2<sup>e</sup> ou 3<sup>e</sup> pilier (AFC) et versements ou remboursements liés à l’encouragement à la propriété du logement, Statistique de la population et des ménages (STATPOP); suivi longitudinal du passage à la retraite |
 | Milieux interrogés: | Administration fédérale des contributions (AFC) et CdC |
 | Renseignement: | obligatoire |
@@ -1050,7 +1050,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères socio-démographiques et économiques, état de santé, habitudes de vie et comportements ayant un impact sur la santé, prévention, handicaps et troubles de la santé, offre et utilisation des services de santé et des services sociaux, situation en matière d’assurances, sécurité sociale; numéro d’assuré AVS |
+| Objet de l’enquête: | caractères socio-démographiques et économiques, état de santé, habitudes de vie et comportements ayant un impact sur la santé, prévention, handicaps et troubles de la santé, offre et utilisation des services de santé et des services sociaux, situation en matière d’assurances, sécurité sociale; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif d’env. 10 000 personnes; enquête téléphonique assistée par ordinateur, éventuellement complétée par une enquête en face à face assistée par ordinateur et par une enquête écrite; appariement avec des données de la statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) |
 | Possibilité de densification: | autorisée au niveau cantonal |
 | Milieux interrogés: | personnes à partir de 15 ans vivant dans un ménage privé; communes, cantons et services fédéraux |
@@ -1103,7 +1103,7 @@ Annexe
 
 | Organe responsable de l’enquête: | **Office fédéral de la statistique** |
 |---|---|
-| Objet de l’enquête: | bénéficiaires de prestations liées aux besoins versées par les cantons ou les communes; numéro d’assuré AVS |
+| Objet de l’enquête: | bénéficiaires de prestations liées aux besoins versées par les cantons ou les communes; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive réalisée pendant une année; appariement de données provenant des sources suivantes: système d’information central sur la migration (SYMIC), Statistique de la population et des ménages (STATPOP), Secrétariat d’État à l’économie (SECO), Registre central des assurés (Unique Person Identification, UPI) |
 | Milieux interrogés: | services cantonaux et communaux responsables en la matière, personnes concernées |
 | Renseignement: | obligatoire |
@@ -1116,7 +1116,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | bénéficiaires de l’aide sociale dans le domaine des réfugiés et des requérants d’asile; numéro d’assuré AVS |
+| Objet de l’enquête: | bénéficiaires de l’aide sociale dans le domaine des réfugiés et des requérants d’asile; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive et enquête par échantillonnage; appariement de données provenant des sources suivantes: système d’information central sur la migration (SYMIC), Statistique de la population et des ménages (STATPOP), Secrétariat d’État à l’économie (SECO), Registre central des assurés (Unique Person Identification, UPI) |
 | Milieux interrogés: | services mandatés par les cantons pour le paiement de l’aide sociale |
 | Renseignement: | obligatoire |
@@ -1129,7 +1129,7 @@ Annexe
 
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | élèves, étudiants, classes, contrats d’apprentissage (seulement pour les professions réglementées par la LF du 13 décembre 2002 sur la formation professionnelle, LFPr; RS *412.10*), caractères socio-démographiques, caractéristiques de la formation scolaire; numéro d’assuré AVS |
+| Objet de l’enquête: | élèves, étudiants, classes, contrats d’apprentissage (seulement pour les professions réglementées par la LF du 13 décembre 2002 sur la formation professionnelle, LFPr; RS *412.10*), caractères socio-démographiques, caractéristiques de la formation scolaire; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des établissements de formation; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts) |
 | Milieux interrogés: | cantons, établissements de formation, associations |
 | Renseignement: | obligatoire |
@@ -1142,7 +1142,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | examens finals du degré secondaire II (maturités gymnasiales, maturités professionnelles, maturités spécialisées, examens finals dans le domaine de la formation professionnelle initiale, examens finals des écoles supérieures de commerce et des écoles de culture générale) et examens finals dans le domaine de la formation professionnelle supérieure (examens finals des écoles supérieures, examens professionnels et examens professionnels supérieurs ainsi que les examens finals similaires sans reconnaissance fédérale), caractères socio-démographiques des candidats et des diplômés, indications sur les subsides fédéraux accordés pour les cours de préparation aux examens fédéraux; numéro d’assuré AVS |
+| Objet de l’enquête: | examens finals du degré secondaire II (maturités gymnasiales, maturités professionnelles, maturités spécialisées, examens finals dans le domaine de la formation professionnelle initiale, examens finals des écoles supérieures de commerce et des écoles de culture générale) et examens finals dans le domaine de la formation professionnelle supérieure (examens finals des écoles supérieures, examens professionnels et examens professionnels supérieurs ainsi que les examens finals similaires sans reconnaissance fédérale), caractères socio-démographiques des candidats et des diplômés, indications sur les subsides fédéraux accordés pour les cours de préparation aux examens fédéraux; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons, des établissements de formation et de la Confédération; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS) |
 | Milieux interrogés: | cantons, établissements de formation, associations, Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) pour la Commission suisse de maturité (CSM) et la Commission fédérale de maturité professionnelle (CFMP) ainsi que pour les examens fédéraux (examens professionnels et examens professionnels supérieurs) et pour le système d’information sur les subventions versées aux personnes ayant suivi des cours préparatoires ainsi que sur les prestataires de ces derniers |
 | Renseignement: | obligatoire |
@@ -1155,7 +1155,7 @@ Annexe
 
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | personnel enseignant, y compris les membres de la direction des établissements et le personnel de la pédagogie spécialisée (caractéristiques démographiques, statut, formation) et prestations d’enseignement (sans les hautes écoles); numéro d’assuré AVS |
+| Objet de l’enquête: | personnel enseignant, y compris les membres de la direction des établissements et le personnel de la pédagogie spécialisée (caractéristiques démographiques, statut, formation) et prestations d’enseignement (sans les hautes écoles); numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des établissements de formation; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnel des écoles, fichier suisse des étudiants du SIUS et fichier suisse du personnel des hautes écoles) |
 | Milieux interrogés: | cantons, établissements de formation |
 | Renseignement: | obligatoire |
@@ -1168,7 +1168,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | études et examens (environ 20 variables) des personnes immatriculées dans une haute école suisse ou passant un examen sanctionnant les études universitaires devant un organe extra-universitaire; numéro d’assuré AVS |
+| Objet de l’enquête: | études et examens (environ 20 variables) des personnes immatriculées dans une haute école suisse ou passant un examen sanctionnant les études universitaires devant un organe extra-universitaire; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons et des instances chargées des examens; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS) |
 | Milieux interrogés: | hautes écoles suisses, organes d’examen universitaires et extra-universitaires, Office fédéral de la santé publique (OFSP) |
 | Renseignement: | obligatoire |
@@ -1176,13 +1176,13 @@ Annexe
 | Périodicité: | semestrielle pour les étudiants, annuelle pour les examens |
 | Milieux participant à l’enquête: | Conférence des recteurs des hautes écoles suisses (swissuniversities), Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP), Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) |
 | Dispositions particulières: | Avec l’accord des intéressés, il est possible d’utiliser certaines informations dans certains buts administratifs. En vertu de l’art. 10, al. 3<sup>ter</sup>, LSF, les cantons et les hautes écoles peuvent obtenir à partir du Fichier suisse des étudiants, pour chaque personne immatriculée, pour le semestre concerné, les informations suivantes: |
-|  | numéro matricule suisse; numéro d’assuré AVS; haute école; semestre d’études; catégorie, niveau et filière d’études; date, niveau et filière du dernier examen réussi; indication de la voie d’études (première ou deuxième); nombre total de semestres d’études en Suisse dans la filière d’études choisie; domicile au moment de l’obtention du titre donnant accès aux études universitaires; type, lieu et date d’obtention du titre donnant accès aux études universitaires; nationalité, date de naissance et sexe de l’étudiant, équivalents plein-temps des étudiants Les résultats sont publiés par haute école. Les données peuvent être conservées pendant plus de 30 ans sous une forme pseudonymisée. |
+|  | numéro matricule suisse; numéro AVS; haute école; semestre d’études; catégorie, niveau et filière d’études; date, niveau et filière du dernier examen réussi; indication de la voie d’études (première ou deuxième); nombre total de semestres d’études en Suisse dans la filière d’études choisie; domicile au moment de l’obtention du titre donnant accès aux études universitaires; type, lieu et date d’obtention du titre donnant accès aux études universitaires; nationalité, date de naissance et sexe de l’étudiant, équivalents plein-temps des étudiants Les résultats sont publiés par haute école. Les données peuvent être conservées pendant plus de 30 ans sous une forme pseudonymisée. |
 
 ## 73. Enquête auprès des diplômés des hautes écoles
 
 | <br><br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | études, recherche d’un emploi à la fin des études, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin des études, formation continue et évolution de la carrière professionnelle au cours des années; numéro d’assuré AVS |
+| Objet de l’enquête: | études, recherche d’un emploi à la fin des études, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin des études, formation continue et évolution de la carrière professionnelle au cours des années; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec des données du fichier suisse des étudiants du SIUS |
 | Milieux interrogés: | diplômés des hautes écoles suisses |
 | Renseignement: | facultatif |
@@ -1195,7 +1195,7 @@ Annexe
 
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | études actuelles, budget-temps, activités rémunérées, situation financière, logement, mobilité, santé, caractères socio-démographiques; numéro d’assuré AVS |
+| Objet de l’enquête: | études actuelles, budget-temps, activités rémunérées, situation financière, logement, mobilité, santé, caractères socio-démographiques; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif d’étudiants, appariement avec des données du fichier suisse des étudiants du SIUS |
 | Milieux interrogés: | étudiants des hautes écoles |
 | Renseignement: | facultatif |
@@ -1208,7 +1208,7 @@ Annexe
 
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | bourses et prêts d’études (montant et type des allocations octroyées); bénéficiaires des bourses et des prêts d’études (caractères socio-démographiques, caractéristiques de la formation donnant droit à une bourse ou à un prêt); numéro d’assuré AVS |
+| Objet de l’enquête: | bourses et prêts d’études (montant et type des allocations octroyées); bénéficiaires des bourses et des prêts d’études (caractères socio-démographiques, caractéristiques de la formation donnant droit à une bourse ou à un prêt); numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des cantons; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), personnes en cours de formation, bourses et prêts |
 | Milieux interrogés: | offices cantonaux des bourses d’études |
 | Renseignement: | obligatoire |
@@ -1221,7 +1221,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | personnes employées dans les hautes écoles suisses (caractéristiques démographiques, statut, formation) et prestations qu’elles fournissent (enseignement, recherche, etc.); numéro d’assuré AVS |
+| Objet de l’enquête: | personnes employées dans les hautes écoles suisses (caractéristiques démographiques, statut, formation) et prestations qu’elles fournissent (enseignement, recherche, etc.); numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, relevé de données administratives des hautes écoles; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP) et divers relevés dans le domaine de la formation (personnel des écoles, fichier suisse des étudiants du SIUS et fichier suisse du personnel des hautes écoles) |
 | Milieux interrogés: | hautes écoles suisses |
 | Renseignement: | obligatoire |
@@ -1470,7 +1470,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères visés à l’art. 6, al. 2, let. a, de la loi du 22 juin 2007 sur le recensement (RS *431.112*) et dans le programme de relevés au sens de l’art. 9 de l’ordonnance du 19 décembre 2008 sur le recensement (RS *431.112.1*); numéro d’assuré AVS |
+| Objet de l’enquête: | caractères visés à l’art. 6, al. 2, let. a, de la loi du 22 juin 2007 sur le recensement (RS *431.112*) et dans le programme de relevés au sens de l’art. 9 de l’ordonnance du 19 décembre 2008 sur le recensement (RS *431.112.1*); numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif de 200 000 personnes: enquête écrite réalisée à l’aide d’un questionnaire imprimé ou électronique; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre fédéral des bâtiments et des logements (RegBL), Registre des entreprises et des établissements (REE), caisses de compensation AVS, liste des membres de l’Église catholique-chrétienne |
 | Possibilité de densification: | conformément aux art. 21 et 30 de l’ordonnance sur le recensement |
 | Milieux interrogés: | personnes de 15 ans au moins vivant dans un ménage privé; registres fédéraux, cantonaux et communaux, caisses de compensation AVS |
@@ -1484,7 +1484,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères visés à l’art. 6 de la loi du 23 juin 2006 sur l’harmonisation des registres (LHR; RS *431.02*) et dans le programme de relevés au sens de l’art. 9 de l’ordonnance du 19 décembre 2008 sur le recensement (RS *431.112.1*); données sélectionnées dans les registres de personnes sur l’état et les mouvements (naissances, décès, changement d’état civil, mouvements migratoires, acquisition de la nationalité suisse, changement de statut de séjour, etc.) de la population résidante permanente suisse et étrangère, de la population résidante non permanente étrangère et de la population résidante au domicile secondaire; coordonnées des bâtiments; numéro d’assuré AVS |
+| Objet de l’enquête: | caractères visés à l’art. 6 de la loi du 23 juin 2006 sur l’harmonisation des registres (LHR; RS *431.02*) et dans le programme de relevés au sens de l’art. 9 de l’ordonnance du 19 décembre 2008 sur le recensement (RS *431.112.1*); données sélectionnées dans les registres de personnes sur l’état et les mouvements (naissances, décès, changement d’état civil, mouvements migratoires, acquisition de la nationalité suisse, changement de statut de séjour, etc.) de la population résidante permanente suisse et étrangère, de la population résidante non permanente étrangère et de la population résidante au domicile secondaire; coordonnées des bâtiments; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, relevé fondé sur les registres; appariement de données provenant des sources suivantes: registres cantonaux et communaux des habitants, Registre informatisé de l’état civil (Infostar), système d’information central sur la migration (SYMIC), système d’information Ordipro, Registre central des assurés (Unique Person Identification, UPI), Registre fédéral des bâtiments et des logements (RegBL) |
 | Possibilité de densification: | – |
 | Milieux interrogés: | registres fédéraux, cantonaux et communaux; ménages collectifs |
@@ -1512,7 +1512,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères socio-démographiques et économiques, parcours de formation, formation complète la plus élevée, activités de formation, déterminants de la formation, efficacité des formations de base et des formations continues; numéro d’assuré AVS |
+| Objet de l’enquête: | caractères socio-démographiques et économiques, parcours de formation, formation complète la plus élevée, activités de formation, déterminants de la formation, efficacité des formations de base et des formations continues; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif d’env. 10 000 personnes; mixed-mode CAWI (questionnaire en ligne) et CATI (enquête téléphonique); appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE), registres des assurances sociales (Centrale de compensation [CdC] et Secrétariat d’État à l’économie [SECO]) |
 | Possibilité de densification: | autorisée au niveau cantonal |
 | Milieux interrogés: | personnes à partir de 15 ans |
@@ -1526,7 +1526,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères socio-démographiques et économiques, parentalité, vie professionnelle et familiale, réseau familial et prestations des familles; numéro d’assuré AVS |
+| Objet de l’enquête: | caractères socio-démographiques et économiques, parentalité, vie professionnelle et familiale, réseau familial et prestations des familles; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif d’env. 10 000 personnes; mixed-mode CAWI (questionnaire en ligne) et CATI (enquête téléphonique); appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et registres des assurances sociales (Centrale de compensation [CdC]) |
 | Possibilité de densification: | autorisée au niveau cantonal |
 | Milieux interrogés: | personnes à partir de 15 ans vivant dans un ménage privé; communes, cantons et services fédéraux |
@@ -1540,7 +1540,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères socio-démographiques et économiques, langues et compétences linguistiques, appartenance religieuse, pratiques culturelles et de loisirs, participation à la vie politique et sociale; numéro d’assuré AVS |
+| Objet de l’enquête: | caractères socio-démographiques et économiques, langues et compétences linguistiques, appartenance religieuse, pratiques culturelles et de loisirs, participation à la vie politique et sociale; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif d’environ 10 000 personnes; enquête téléphonique assistée par ordinateur, éventuellement complétée par une enquête en face à face assistée par ordinateur et par une enquête écrite; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) |
 | Possibilité de densification: | autorisée au niveau cantonal |
 | Milieux interrogés: | personnes à partir de 15 ans vivant dans un ménage privé; communes, cantons et services fédéraux |
@@ -1554,7 +1554,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères socio-démographiques et économiques, disponibilité et utilisation de véhicules et d’abonnements des transports publics, distances parcourues et temps de déplacement, motifs des déplacements, moyens de transport utilisés; numéro d’assuré AVS |
+| Objet de l’enquête: | caractères socio-démographiques et économiques, disponibilité et utilisation de véhicules et d’abonnements des transports publics, distances parcourues et temps de déplacement, motifs des déplacements, moyens de transport utilisés; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif d’environ 40 000 personnes; enquête téléphonique assistée par ordinateur, éventuellement complétée par une enquête écrite; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), système d’information relatif à l’admission à la circulation (SIAC), Registre des entreprises et des établissements (REE), Registre fédéral des bâtiments et des logements (RegBL), données spatiales (p. ex. distances) |
 | Possibilité de densification: | autorisée au niveau cantonal ou régional |
 | Milieux interrogés: | personnes à partir de 6 ans vivant dans un ménage privé; communes, cantons et services fédéraux |
@@ -1568,7 +1568,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères socio-démographiques et économiques, modules thématiques variables d’une année à l’autre; numéro d’assuré AVS |
+| Objet de l’enquête: | caractères socio-démographiques et économiques, modules thématiques variables d’une année à l’autre; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif de 3000 personnes; mixed-mode CAWI (questionnaire en ligne) et CATI (enquête téléphonique) ou CAWI (questionnaire en ligne); appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) |
 | Milieux interrogés: | personnes à partir de 15 ans vivant dans un ménage privé |
 | Renseignement: | facultatif |
@@ -1607,7 +1607,7 @@ Annexe
 
 | Organe chargé de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | indications sur l’effectif et sur les mouvements, pays de résidence, sexe, état civil, âge, citoyenneté multiple et autres données socio-démographiques figurant dans le registre des Suisses de l’étranger via le système d’information E-VERA; numéro d’assuré AVS |
+| Objet de l’enquête: | indications sur l’effectif et sur les mouvements, pays de résidence, sexe, état civil, âge, citoyenneté multiple et autres données socio-démographiques figurant dans le registre des Suisses de l’étranger via le système d’information E-VERA; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, relevé fondé sur les registres; appariement avec des données de la Statistique de la population et des ménages (STATPOP) |
 | Milieux interrogés: | Registre des Suisses de l’étranger via le système d’information E-VERA du Département fédéral des affaires étrangères |
 | Renseignement: | obligatoire |
@@ -1992,7 +1992,7 @@ Annexe
 
 ## 142. Statistique du commerce extérieur
 
-| <br>Organe responsable de l’enquête: | Administration fédérale des douanes |
+| <br>Organe responsable de l’enquête: | Office fédéral de la douane et de la sécurité des frontières |
 |---|---|
 | Objet de l’enquête: | importations et exportations en quantité et en valeur d’après les positions du tarif des douanes suisses, ventilées par pays d’origine et par pays de destination; données du commerce extérieur de courant électrique |
 | Type et méthode d’enquête: | enquête exhaustive |
@@ -2005,7 +2005,7 @@ Annexe
 
 ## 143. Statistique du transit
 
-| <br>Organe responsable de l’enquête: | Administration fédérale des douanes |
+| <br>Organe responsable de l’enquête: | Office fédéral de la douane et de la sécurité des frontières |
 |---|---|
 | Objet de l’enquête: | transit des marchandises en quantité, ventilé par groupe de produits, pays, mode de transport et zone de passage |
 | Type et méthode d’enquête: | enquête exhaustive; exploitation des titres de transport ou de transit |
@@ -2018,7 +2018,7 @@ Annexe
 
 ## 144. Statistique de l’impôt sur les huiles minérales
 
-| <br>Organe responsable de l’enquête: | Administration fédérale des douanes |
+| <br>Organe responsable de l’enquête: | Office fédéral de la douane et de la sécurité des frontières, |
 |---|---|
 | Objet de l’enquête: | trafic des marchandises soumises à la loi du 21 juin 1996 sur l’imposition des huiles minérales (RS *641.61*), par genre et quantité |
 | Type et méthode d’enquête: | enquête exhaustive |
@@ -2233,11 +2233,11 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral des transports |
 |---|---|
 | Objet de l’enquête: | nombre de poids lourds et caractéristiques techniques; origine, destination, poids et catégorie des marchandises; transport de marchandises par le rail selon le type de transport (trafic par wagons complets, transport combiné non accompagné, chaussée roulante) |
-| Type et méthode d’enquête: | enquête annuelle: relevé exhaustif au moyen des postes de comptage automatique de l’Office fédéral des routes et des postes de contrôle de la RPLP de l’Administration fédérale des douanes (AFD), exploitation des données des appareils de pesage en mouvement (Weight In Motion – WIM) de l’Office fédéral des routes/AFD; pour les volumes de marchandises transportées par le rail, exploitation des données des CFF Infrastructure; enquête principale: combinaison entre les comptages de l’enquête annuelle et les données d’un relevé représentatif auprès d’un échantillon de poids lourds (y c. chaussée roulante) d’une durée d’environ 120 jours, portant sur l’origine/la destination, le transport intérieur/d’importation/d’exportation/de transit, les caractéristiques techniques des véhicules et les marchandises transportées; pour les marchandises transportées par le rail, exploitation des données des entreprises de transport ferroviaire (ETF), des CFF Infrastructure et de la chaussée roulante. |
+| Type et méthode d’enquête: | enquête annuelle: relevé exhaustif au moyen des postes de comptage automatique de l’Office fédéral des routes et des postes de contrôle de la RPLP de l’Office fédéral de la douane et de la sécurité des frontières (OFDF), exploitation des données des appareils de pesage en mouvement (Weight In Motion – WIM) de l’Office fédéral des routes/OFDF; pour les volumes de marchandises transportées par le rail, exploitation des données des CFF Infrastructure; enquête principale: combinaison entre les comptages de l’enquête annuelle et les données d’un relevé représentatif auprès d’un échantillon de poids lourds (y c. chaussée roulante) d’une durée d’environ 120 jours, portant sur l’origine/la destination, le transport intérieur/d’importation/d’exportation/de transit, les caractéristiques techniques des véhicules et les marchandises transportées; pour les marchandises transportées par le rail, exploitation des données des entreprises de transport ferroviaire (ETF), des CFF Infrastructure et de la chaussée roulante. |
 | Milieux interrogés: | chauffeurs de poids lourds, expéditeurs, opérateurs ferroviaires |
 | Renseignement: | facultatif |
 | Date de l’enquête: | pour la première fois en 1979 |
-| Périodicité: | annuelle (relevé exhaustif au moyen des installations de contrôle de la RPLP de l’AFD et des compteurs automatiques de l’Office fédéral des routes, exploitation des données des ETF); tous les cinq ans (enquête principale) |
+| Périodicité: | annuelle (relevé exhaustif au moyen des installations de contrôle de la RPLP de l’OFDF et des compteurs automatiques de l’Office fédéral des routes, exploitation des données des ETF); tous les cinq ans (enquête principale) |
 | Milieux participant à l’enquête: | Office fédéral des routes, Office fédéral du développement territorial, OFS, ETF suisses, cantons, mandataires privés |
 | Dispositions particulières: | – |
 
@@ -2326,7 +2326,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | chiffres d’affaires nominaux et indicateurs de l’évolution des affaires dans le commerce de détail selon l’activité économique et le groupe de produits |
-| Type et méthode de l’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Administration fédérale des contributions (AFC) pour la TVA, Administration fédérale des douanes (AFD) |
+| Type et méthode de l’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Administration fédérale des contributions (AFC) pour la TVA, Office fédéral de la douane et de la sécurité des frontières (OFDF) |
 | Milieux interrogés: | entreprises, organisations économiques |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -2378,7 +2378,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | données sur les commandes et les chiffres d’affaires de la construction |
-| Type et méthode d’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Société suisse des entrepreneurs, Administration fédérale des contributions (AFC) pour la TVA, Administration fédérale des douanes (AFD) |
+| Type et méthode d’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Société suisse des entrepreneurs, Administration fédérale des contributions (AFC) pour la TVA, Office fédéral de la douane et de la sécurité des frontières (OFDF) |
 | Milieux interrogés: | entreprises, organisations économiques |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -2391,7 +2391,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | données sur les commandes et les chiffres d’affaires de l’industrie |
-| Type et méthode d’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE); Office fédéral de l’énergie (OFEN), Schweizerische Pflichtlagerorganisation für flüssige Treib- und Brennstoffe, Association suisse de l’industrie gazière, Administration fédérale des contributions (AFC) pour la TVA, Administration fédérale des douanes (AFD) |
+| Type et méthode d’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE); Office fédéral de l’énergie (OFEN), Schweizerische Pflichtlagerorganisation für flüssige Treib- und Brennstoffe, Association suisse de l’industrie gazière, Administration fédérale des contributions (AFC) pour la TVA, Office fédéral de la douane et de la sécurité des frontières (OFDF) |
 | Milieux interrogés: | entreprises, organisations économiques |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
@@ -2403,12 +2403,12 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | données sur les chiffres d’affaires ou variable de remplacement des activités suivantes:– commerce et réparation de véhicules automobiles et de motocycles– commerce de gros à l’exception des véhicules automobiles et des motocycles– transports et entreposage– hébergement et restauration– information et communication– activités spécialisées, scientifiques et techniques |
-| Type et méthode d’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Administration fédérale des contributions (AFC) pour la TVA, Administration fédérale des douanes (AFD) |
+| Objet de l’enquête: | données sur les chiffres d’affaires ou variable de remplacement des activités suivantes:– commerce et réparation de véhicules automobiles et de motocycles– commerce de gros à l’exception des véhicules automobiles et des motocycles– transports et entreposage– hébergement et restauration– information et communication– activités immobilières– activités spécialisées, scientifiques et techniques– activités de services administratifs et de soutien |
+| Type et méthode d’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Administration fédérale des contributions (AFC) pour la TVA, Office fédéral de la douane et de la sécurité des frontières (OFDF) |
 | Milieux interrogés: | entreprises, organisations économiques |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
-| Périodicité: | trimestrielle |
+| Périodicité: | mensuelle |
 | Milieux participant à l’enquête: | organisations économiques |
 | Dispositions particulières: | – |
 
@@ -2432,12 +2432,12 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | véhicules de transport de choses légers immatriculés en Suisse (y compris tracteurs à sellette légers), prestations (kilomètres), poids (tonnes) et nature des marchandises transportées, genre de trafic, lieux d’origine et de destination, motifs des parcours, branche de l’entreprise |
-| Type et méthode d’enquête: | enquête par échantillonnage (questionnaire papier ou électronique); appariement de données provenant des sources suivantes: système d’information relatif à l’admission à la circulation (SIAC) de l’Office fédéral des routes, données de la RPLP de l’Administration fédérale des douanes (uniquement pour les tracteurs à sellette légers) |
+| Type et méthode d’enquête: | enquête par échantillonnage (questionnaire papier ou électronique); appariement de données provenant des sources suivantes: système d’information relatif à l’admission à la circulation (SIAC) de l’Office fédéral des routes, données de la RPLP de l’Office fédéral de la douane et de la sécurité des frontières (uniquement pour les tracteurs à sellette légers) |
 | Milieux interrogés: | détenteurs de véhicules de transport de choses légers immatriculés en Suisse |
 | Renseignement: | obligatoire pour les véhicules utilisés à titre professionnel |
 | Date de l’enquête: | périodes de référence réparties sur l’année |
 | Périodicité: | tous les dix ans (la première fois en 2013) |
-| Milieux participant à l’enquête: | Administration fédérale des douanes, Office fédéral des routes |
+| Milieux participant à l’enquête: | Office fédéral de la douane et de la sécurité des frontières, Office fédéral des routes |
 | Dispositions particulières: | enquête facultative pour les véhicules utilisés uniquement à titre privé |
 
 ## 181. Statistique de la superficie
@@ -2514,7 +2514,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | données sur l’incidence et la prévalence des maladies oncologiques |
 | Type et méthode d’enquête: | enquête exhaustive sur les cas de cancers par les registres cantonaux des tumeurs et le registre du cancer de l’enfant |
-| Milieux interrogés: | personnes et institutions soumises à l’obligation de déclarer les maladies oncologiques conformément à l’art. 3 de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques[^37] |
+| Milieux interrogés: | personnes et institutions soumises à l’obligation de déclarer les maladies oncologiques conformément à l’art. 3 de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques[^38] |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | à partir de 2020 |
 | Périodicité: | en permanence |
@@ -2618,7 +2618,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | racisme, xénophobie, hostilité à l’égard des personnes musulmanes, hostilité à l’égard des personnes noires, hostilité à l’égard des personnes juives, discrimination, variables socio-démographiques et économiques; numéro d’assuré AVS |
+| Objet de l’enquête: | racisme, xénophobie, hostilité à l’égard des personnes musulmanes, hostilité à l’égard des personnes noires, hostilité à l’égard des personnes juives, discrimination, variables socio-démographiques et économiques; numéro AVS |
 | Type et méthode d’enquête: | échantillon représentatif de 3000 personnes; mixed-mode CAWI (questionnaire en ligne) et CATI (enquête téléphonique); appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) |
 | Milieux interrogés: | population résidente permanente à partir de 15 ans vivant dans des ménages privés |
 | Renseignement: | facultatif |
@@ -2631,7 +2631,7 @@ Annexe
 
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | caractères socio-démographiques des frontaliers étrangers (sexe, âge, statut d’activité, activité économique, nationalité, lieu de travail, lieu de domicile, niveau de formation, taux d’occupation, position professionnelle); numéro d’assuré AVS |
+| Objet de l’enquête: | caractères socio-démographiques des frontaliers étrangers (sexe, âge, statut d’activité, activité économique, nationalité, lieu de travail, lieu de domicile, niveau de formation, taux d’occupation, position professionnelle); numéro AVS |
 | Type et méthode d’enquête: | synthèse de données basée sur des sondages auprès des entreprises (statistique de l’emploi, enquête sur la structure des salaires) et un appariement de données provenant des sources suivantes: système d’information central sur la migration (SYMIC), Statistique structurelle et démographique des entreprises (STATENT), personnes en cours de formation |
 | Milieux interrogés: | – |
 | Renseignement: | – |
@@ -2683,7 +2683,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | formation, satisfaction avec la formation, financement de la formation, recherche d’un emploi à la fin de la formation, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin de la formation / l’obtention du diplôme, formation continue et évolution de la carrière professionnelle au cours des années, données socio-démographiques, numéro d’assuré AVS |
+| Objet de l’enquête: | formation, satisfaction avec la formation, financement de la formation, recherche d’un emploi à la fin de la formation, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin de la formation / l’obtention du diplôme, formation continue et évolution de la carrière professionnelle au cours des années, données socio-démographiques, numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec les données des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts), registre des assurances sociales (Centrale de compensation [CdC]) |
 | Milieux interrogés: | personnes candidates et personnes diplômées des examens fédéraux et des écoles supérieures (ES) |
 | Renseignement: | facultatif |
@@ -2813,7 +2813,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | compétences (lecture, mathématique, résolution de problèmes), caractéristiques socio-démographiques et économiques, formation et formation continue, statut actuel sur le marché du travail et parcours professionnel, informations sur le poste de travail actuel et sur le poste de travail occupé en dernier, utilisation de compétences dans le contexte du travail et dans la vie quotidienne, résultats non économiques, compétences sociales et émotionnelles, numéro d’assuré AVS |
+| Objet de l’enquête: | compétences (lecture, mathématique, résolution de problèmes), caractéristiques socio-démographiques et économiques, formation et formation continue, statut actuel sur le marché du travail et parcours professionnel, informations sur le poste de travail actuel et sur le poste de travail occupé en dernier, utilisation de compétences dans le contexte du travail et dans la vie quotidienne, résultats non économiques, compétences sociales et émotionnelles, numéro AVS |
 | Type et méthode d’enquête: | enquête représentative par échantillonnage; enquête individuelle assistée par ordinateur; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), registre des entreprises et des établissements (REE), registre des assurances sociales (Centrale de compensation [CdC]) |
 | Milieux interrogés: | population résidante de 15 ans et plus |
 | Renseignement: | facultatif |
@@ -3082,7 +3082,7 @@ Entrée en vigueur Art. 15
 - 168. *Abrogée*
 - 169. *Abrogée*
 - 170. Enquêtes sur les investissements, l’innovation et la conjoncture
-- 171. Statistique des chiffres d’affaires du commerce de détail
+- 171. Chiffres d’affaires du commerce de détail, relevé conjoncturel
 - 172. Enquête sur les relations de l’homme avec l’espace, le paysage et la nature
 - 173. Statistiques sur le financement de la culture
 - 174. Élections communales
@@ -3160,6 +3160,7 @@ Entrée en vigueur Art. 15
 [^32]: RS 431.09
 [^33]: Introduit par le ch. I de l’O du 16 janv. 2008, en vigueur depuis le 10 fév. 2008 (RO 2008 315).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 15 janv. 2014 (RO 2013 5399).
-[^35]: RS 431.841
+[^35]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
 [^36]: RS 431.841
-[^37]: RS 818.33
+[^37]: RS 431.841
+[^38]: RS 818.33
