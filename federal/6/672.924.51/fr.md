@@ -4,24 +4,24 @@ sr: "672.924.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/314"
 title: "Ordonnance du 29 octobre 2008 relative à la convention contre les doubles impositions conclue entre la Suisse et le Chili"
 lang: "fr"
-version: "2010-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/314/20100505/fr/xml/fedlex-data-admin-ch-eli-cc-2010-314-20100505-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/314/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-314-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
 672.924.51
 
-Ordonnance<br>relative à la convention contre les doubles impositions conclue entre la Suisse et le Chili
+Ordonnance <br>relative à la convention contre les doubles impositions conclue entre la Suisse et le Chili
 
-du 29 octobre 2008 (Etat le 5 mai 2010)
+du 29 octobre 2008 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^1], <br>en application de la convention du 2 avril 2008 conclue entre la Confédération suisse et la République du Chili en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (convention)[^2],
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^1], <br>en application de la Convention du 2 avril 2008 conclue entre la Confédération suisse et la République du Chili en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (Convention)[^2],[^3]
 
 arrête:
 
-# Section 1 Echange de renseignements en général
+# Section 1 Échange de renseignements en général
 
 ###### Art. 1
 
@@ -31,7 +31,7 @@ arrête:
 
 <sup>3</sup> Le recours contre la décision de l’AFC est régi par les dispositions générales de la procédure fédérale.
 
-# Section 2 Echange de renseignements en cas de fraude fiscale
+# Section 2 Échange de renseignements en cas de fraude fiscale
 
 ###### Art. 2 Examen préliminaire des demandes chiliennes
 
@@ -73,7 +73,7 @@ arrête:
 
 <sup>1</sup> Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les objets, documents ou pièces en relation avec la demande d’échange de renseignements s’y trouvent.
 
-<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^3].
+<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^4].
 
 ###### Art. 7 Saisie d’objets, de documents et de pièces
 
@@ -117,4 +117,5 @@ La présente ordonnance entre en vigueur le 5 mai 2010.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.924.51
-[^3]: RS 313.0
+[^3]: Nouvelle teneur selon le ch. II 5 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^4]: RS 313.0
