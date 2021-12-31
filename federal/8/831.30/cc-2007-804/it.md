@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2007-804-20210101-it-xml-7.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-804-20220101-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle prestazioni complementari all’assicurazione <br>per la
 
 (LPC)
 
-del 6 ottobre 2006 (Stato 1° gennaio 2021)
+del 6 ottobre 2006 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -473,22 +473,21 @@ Si applicano per analogia le seguenti disposizioni della LAVS[^81], incluse le e
 
 - a. il trattamento di dati personali (art. 49*a* LAVS[^83]);
 - b. la comunicazione di dati (art. 50*a* LAVS);
-- c. il numero d’assicurato (art. 50*c* LAVS);
-- d. l’utilizzazione sistematica del numero d’assicurato quale numero d’assicurazione sociale (art. 50*d* LAVS);
-- e. la comunicazione del numero d’assicurato nell’ambito dell’esecuzione del diritto cantonale (art. 50*f* LAVS);
-- f. le misure di sicurezza (art. 50*g* LAVS).
+- c.[^84] il numero AVS (art. 50*c* LAVS);
+- d.[^85] l’utilizzazione sistematica del numero AVS (art. 153*b*–153*i* LAVS);
+- [tab] e. ed f.[^86] ...
 
 <sup>2</sup> Gli organi di cui all’articolo 21 capoverso 2 possono accedere mediante procedura di richiamo al registro centrale delle prestazioni correnti dell’Ufficio centrale di compensazione (art. 50*b* LAVS).
 
-###### Art. 26a[^84] Comunicazione di dati alle autorità di migrazione
+###### Art. 26a[^87] Comunicazione di dati alle autorità di migrazione
 
-Ai fini della verifica delle condizioni per il ricongiungimento familiare e dell’accertamento del diritto di soggiorno, gli organi competenti per la determinazione e il versamento delle prestazioni complementari comunicano spontaneamente alle autorità competenti in materia di migrazione, conformemente all’articolo 97 capoverso 3 lettera d<sup>ter</sup> della legge federale del 16 dicembre 2005[^85] sugli stranieri e la loro integrazione e in deroga all’articolo 33 LPGA[^86], il versamento a cittadini stranieri di una prestazione complementare annua secondo l’articolo 3 capoverso 1 lettera a. Se sono rimborsate solamente le spese di malattia e d’invalidità di cui all’articolo 3 capoverso 1 lettera b, comunicano alle autorità competenti in materia di migrazione i casi di rimborsi di una certa entità.
+Ai fini della verifica delle condizioni per il ricongiungimento familiare e dell’accertamento del diritto di soggiorno, gli organi competenti per la determinazione e il versamento delle prestazioni complementari comunicano spontaneamente alle autorità competenti in materia di migrazione, conformemente all’articolo 97 capoverso 3 lettera d<sup>ter</sup> della legge federale del 16 dicembre 2005[^88] sugli stranieri e la loro integrazione e in deroga all’articolo 33 LPGA[^89], il versamento a cittadini stranieri di una prestazione complementare annua secondo l’articolo 3 capoverso 1 lettera a. Se sono rimborsate solamente le spese di malattia e d’invalidità di cui all’articolo 3 capoverso 1 lettera b, comunicano alle autorità competenti in materia di migrazione i casi di rimborsi di una certa entità.
 
-###### Art. 26b[^87] Sistema d’informazione sulle PC
+###### Art. 26b[^90] Sistema d’informazione sulle PC
 
-L’Ufficio centrale di compensazione di cui all’articolo 71 LAVS[^88] gestisce un sistema d’informazione per il trattamento di dati concernenti le prestazioni complementari (sistema d’informazione sulle PC), in particolare per garantire la trasparenza riguardo alle prestazioni complementari versate e sostenere gli organi di cui all’articolo 21 capoverso 2 nell’esecuzione della presente legge.
+L’Ufficio centrale di compensazione di cui all’articolo 71 LAVS[^91] gestisce un sistema d’informazione per il trattamento di dati concernenti le prestazioni complementari (sistema d’informazione sulle PC), in particolare per garantire la trasparenza riguardo alle prestazioni complementari versate e sostenere gli organi di cui all’articolo 21 capoverso 2 nell’esecuzione della presente legge.
 
-###### Art. 26c[^89] Accesso mediante procedura di richiamo
+###### Art. 26c[^92] Accesso mediante procedura di richiamo
 
 <sup>1</sup>
 
@@ -500,7 +499,7 @@ Possono accedere mediante procedura di richiamo al sistema d’informazione sull
 
 <sup>2</sup> Per adempiere i compiti di cui all’articolo 18, la Fondazione svizzera Pro Senectute, l’Associazione svizzera Pro Infirmis e la Fondazione svizzera Pro Juventute possono accertare, accedendo alle informazioni mediante procedura di richiamo, se una persona percepisce una prestazione complementare annua o è compresa nel calcolo della stessa e quale organo la versa.
 
-###### Art. 27[^90]
+###### Art. 27[^93]
 
 ###### Art. 28 Vigilanza della Confederazione
 
@@ -516,18 +515,18 @@ Possono accedere mediante procedura di richiamo al sistema d’informazione sull
 
 ###### Art. 30 Esclusione del regresso
 
-Gli articoli 72–75 LPGA[^91] non sono applicabili*.*
+Gli articoli 72–75 LPGA[^94] non sono applicabili*.*
 
 ###### Art. 31 Disposizioni penali
 
 <sup>1</sup>
 
-È punito con una pena pecuniaria fino a 180 aliquote giornaliere, sempre che non sia dato un crimine o un delitto per cui il Codice penale[^92] commina una pena più grave, chiunque:
+È punito con una pena pecuniaria fino a 180 aliquote giornaliere, sempre che non sia dato un crimine o un delitto per cui il Codice penale[^95] commina una pena più grave, chiunque:
 
 - a. mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene indebitamente da un Cantone o da una istituzione di utilità pubblica, per sé o per altri, una prestazione in virtù della presente legge;
 - b. mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene illecitamente un sussidio in virtù della presente legge;
 - c. viola l’obbligo del segreto oppure, nell’applicazione della presente legge, abusa della sua posizione ufficiale o professionale, a danno di terzi o a suo vantaggio;
-- d.[^93] non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1 LPGA[^94]).
+- d.[^96] non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1 LPGA[^97]).
 
 <sup>2</sup>
 
@@ -536,24 +535,24 @@ Gli articoli 72–75 LPGA[^91] non sono applicabili*.*
 - a. violando l’obbligo che gli incombe, fornisce scientemente informazioni inesatte o rifiuta di dare informazioni,
 - b. si oppone a un controllo ordinato dall’autorità competente o in qualsiasi modo lo impedisce.
 
-<sup>3</sup> L’articolo 90 LAVS[^95] è applicabile.
+<sup>3</sup> L’articolo 90 LAVS[^98] è applicabile.
 
 # Capitolo 5: Rapporto con il diritto europeo
 
-###### Art. 32[^96]
+###### Art. 32[^99]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^97] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^100] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^98];
-- b. regolamento (CE) n. 987/2009[^99];
-- c. regolamento (CEE) n. 1408/71[^100];
-- d. regolamento (CEE) n. 574/72[^101].
+- a. regolamento (CE) n. 883/2004[^101];
+- b. regolamento (CE) n. 987/2009[^102];
+- c. regolamento (CEE) n. 1408/71[^103];
+- d. regolamento (CEE) n. 574/72[^104].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^102] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^105] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -572,19 +571,19 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 ###### Art. 34 Disposizione transitoria
 
-Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 1997[^103] sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 2006[^104] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma per una durata massima di tre anni a contare dall’entrata in vigore della presente legge.
+Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 1997[^106] sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 2006[^107] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma per una durata massima di tre anni a contare dall’entrata in vigore della presente legge.
 
 ###### Art. 35 Diritto previgente: abrogazione
 
-La legge federale del 19 marzo 1965[^105] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
+La legge federale del 19 marzo 1965[^108] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
 
-Data dell’entrata in vigore: 1° gennaio 2008[^106]
+Data dell’entrata in vigore: 1° gennaio 2008[^109]
 
-# Disposizione transitoria della modifica del 19 marzo 2010[^107]
+# Disposizione transitoria della modifica del 19 marzo 2010[^110]
 
-I Cantoni sono autorizzati ad applicare l’articolo 21*a* soltanto a partire dall’entrata in vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal[^108].
+I Cantoni sono autorizzati ad applicare l’articolo 21*a* soltanto a partire dall’entrata in vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal[^111].
 
-# Disposizioni transitorie della modifica del 22 marzo 2019 (Riforma delle PC)[^109]
+# Disposizioni transitorie della modifica del 22 marzo 2019 (Riforma delle PC)[^112]
 
 <sup>1</sup> Il diritto anteriore si applica per tre anni a partire dall’entrata in vigore della presente modifica ai beneficiari di prestazioni complementari per i quali la riforma delle PC comporta complessivamente una diminuzione della prestazione complementare annua o la perdita del diritto alla prestazione complementare annua.
 
@@ -592,7 +591,7 @@ I Cantoni sono autorizzati ad applicare l’articolo 21*a* soltanto a partire da
 
 <sup>3</sup> L’articolo 11*a* capoversi 3 e 4 si applica soltanto alla sostanza spesa dopo l’entrata in vigore della presente modifica.
 
-## Disposizione transitoria della modifica del 20 dicembre 2019[^110]
+# Disposizione transitoria della modifica del 20 dicembre 2019[^113]
 
 Ai beneficiari di prestazioni complementari che al momento dell’entrata in vigore della modifica del 22 marzo 2019 (Riforma delle PC) percepivano già una prestazione complementare annua si applica l’articolo 10 capoverso 1<sup>ter</sup> LPC, trascorso il termine di tre anni previsto dalle disposizioni transitorie della modifica del 22 marzo 2019.
 
@@ -679,30 +678,33 @@ Ai beneficiari di prestazioni complementari che al momento dell’entrata in vig
 [^81]: RS 831.10
 [^82]: RS 830.1
 [^83]: Attualmente art. 49b.
-[^84]: Introdotto dall’all. n. 1 della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione) (RU 2018 733; FF 2016 2621).
-[^85]: RS 142.20
-[^86]: RS 830.1
-[^87]: Originario art. 26a. Introdotto dall’all. n. 3 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione) (RU 2011 4745; FF 2011 497). Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^88]: RS 831.10
-[^89]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^90]: Abrogato dall’all. n. 3 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^91]: RS 830.1
-[^92]: RS 311.0
-[^93]: Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^84]: Nuovo testo giusta l’all. n. 28 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^85]: Nuovo testo giusta l’all. n. 28 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^86]: Abbrogati dall’all. n. 28 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^87]: Introdotto dall’all. n. 1 della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione) (RU 2018 733; FF 2016 2621).
+[^88]: RS 142.20
+[^89]: RS 830.1
+[^90]: Originario art. 26a. Introdotto dall’all. n. 3 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione) (RU 2011 4745; FF 2011 497). Nuovo testo giusta il n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^91]: RS 831.10
+[^92]: Introdotto dal n. I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^93]: Abrogato dall’all. n. 3 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^94]: RS 830.1
-[^95]: RS 831.10
-[^96]: Nuovo testo giusta l’all. n. 3 del DF del 17 giu. 2016 (estensione alla Croazia dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^97]: RS 0.142.112.681
-[^98]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^99]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^100]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^101]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^102]: RS 0.632.31
-[^103]: [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
-[^104]: RU 2007 5779
-[^105]: [RU 1965 535,1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699, 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
-[^106]: DCF del 7 nov. 2007.
-[^107]: RU 2011 3523; FF 2009 5757 5771
-[^108]: RS 832.10
-[^109]: RU 2020 585; FF 2016 6705
-[^110]: RU 2020 4525; FF 2019 3381
+[^95]: RS 311.0
+[^96]: Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^97]: RS 830.1
+[^98]: RS 831.10
+[^99]: Nuovo testo giusta l’all. n. 3 del DF del 17 giu. 2016 (estensione alla Croazia dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^100]: RS 0.142.112.681
+[^101]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^102]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^103]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^104]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^105]: RS 0.632.31
+[^106]: [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
+[^107]: RU 2007 5779
+[^108]: [RU 1965 535,1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699, 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
+[^109]: DCF del 7 nov. 2007.
+[^110]: RU 2011 3523; FF 2009 5757 5771
+[^111]: RS 832.10
+[^112]: RU 2020 585; FF 2016 6705
+[^113]: RU 2020 4525; FF 2019 3381
