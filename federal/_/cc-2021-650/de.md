@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/650"
 title: "Bundesgesetz vom 18. Dezember 2020 über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/650/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2021-650-20211201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/650/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-650-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
 235.2
 
-Bundesgesetz<br>über die Bearbeitung von Personendaten<br>durch das Eidgenössische Departement<br>für auswärtige Angelegenheiten
+Bundesgesetz<br>über die Bearbeitung von Personendaten <br>durch das Eidgenössische Departement <br>für auswärtige Angelegenheiten
 
-vom 18. Dezember 2020 (Stand am 1. Dezember 2021)
+vom 18. Dezember 2020 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -48,7 +48,7 @@ Das EDA kann im Rahmen des konsularischen Schutzes und weiterer konsularischer D
 - b. Daten über administrative oder strafrechtliche Verfolgungen und Sanktionen;
 - c. Daten über Massnahmen der sozialen Hilfe.
 
-<sup>2</sup> Für den elektronischen Datenaustausch zwischen amtlichen Personenregistern wird die Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung (AHVG) verwendet.
+<sup>2</sup> Für den elektronischen Datenaustausch zwischen amtlichen Personenregistern wird die AHV-Nummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung (AHVG) verwendet.[^5]
 
 ###### Art. 4 Bekanntgabe von Daten
 
@@ -61,15 +61,15 @@ Das EDA kann Daten ausnahmsweise Dritten bekanntgeben:
 
 ###### Art. 5 Zweck und Personen
 
-Das EDA bearbeitet von Eigentümerinnen und Eigentümern, Reederinnen und Reedern sowie Seeleuten von schweizerischen Seeschiffen diejenigen Daten, die zur Erfüllung seiner Aufgaben nach dem Seeschifffahrtsgesetz vom 23. September 1953[^5] erforderlich sind.
+Das EDA bearbeitet von Eigentümerinnen und Eigentümern, Reederinnen und Reedern sowie Seeleuten von schweizerischen Seeschiffen diejenigen Daten, die zur Erfüllung seiner Aufgaben nach dem Seeschifffahrtsgesetz vom 23. September 1953[^6] erforderlich sind.
 
 ###### Art. 6 Daten
 
 Das EDA kann folgende besonders schützenswerte Daten bearbeiten:
 
-- a. Daten über die Mitgliedschaft in einer Gewerkschaft, sofern die betroffene Person ihre Zustimmung gegeben hat, um im Sinne des Seearbeitsübereinkommens vom 23. Februar 2006[^6] zwischen Seefrau oder Seemann und Reederin oder Reeder vermitteln zu können;
+- a. Daten über die Mitgliedschaft in einer Gewerkschaft, sofern die betroffene Person ihre Zustimmung gegeben hat, um im Sinne des Seearbeitsübereinkommens vom 23. Februar 2006[^7] zwischen Seefrau oder Seemann und Reederin oder Reeder vermitteln zu können;
 - b. Daten über die Gesundheit der Seeleute, um die für die Seefahrt erforderlichen Dokumente ausstellen zu können;
-- c. Daten über administrative oder strafrechtliche Verfolgungen und Sanktionen im Rahmen von Bussen, die aufgrund des Seeschifffahrtsgesetzes vom 23. September 1953[^7] verhängt werden;
+- c. Daten über administrative oder strafrechtliche Verfolgungen und Sanktionen im Rahmen von Bussen, die aufgrund des Seeschifffahrtsgesetzes vom 23. September 1953[^8] verhängt werden;
 - d. Daten über Massnahmen der sozialen Hilfe an Seeleute von schweizerischen Seeschiffen oder Seeleute, die auf einem schweizerischen Seeschiff tätig waren.
 
 ###### Art. 7 Bekanntgabe von Daten
@@ -82,7 +82,7 @@ Das EDA kann folgende besonders schützenswerte Daten bearbeiten:
 
 ###### Art. 8 Zweck und Personen
 
-Zusätzlich zu den Daten von Bundesangestellten gemäss Bundespersonalgesetz vom 24. März 2000[^8] bearbeitet das EDA von seinen im Ausland eingesetzten oder einzusetzenden Mitarbeitenden und deren Angehörigen diejenigen Daten, die zur Erfüllung seiner Aufgaben als Arbeitgeber erforderlich sind, insbesondere für:
+Zusätzlich zu den Daten von Bundesangestellten gemäss Bundespersonalgesetz vom 24. März 2000[^9] bearbeitet das EDA von seinen im Ausland eingesetzten oder einzusetzenden Mitarbeitenden und deren Angehörigen diejenigen Daten, die zur Erfüllung seiner Aufgaben als Arbeitgeber erforderlich sind, insbesondere für:
 
 - a. die Beurteilung eines möglichen Auslandeinsatzes einer angestellten Person in Begleitung ihrer Angehörigen;
 - b. die Gewährleistung der Sicherheit der betroffenen Personen;
@@ -212,7 +212,7 @@ Das EDA darf die notwendigen Daten von Expertinnen und Experten, einschliesslich
 
 ###### Art. 21 Zweck und Personen
 
-Das EDA bearbeitet von begünstigten Personen im Sinne von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007[^9] (GSG) diejenigen Daten, die zur Erfüllung seiner Aufgaben nach dem GSG erforderlich sind.
+Das EDA bearbeitet von begünstigten Personen im Sinne von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007[^10] (GSG) diejenigen Daten, die zur Erfüllung seiner Aufgaben nach dem GSG erforderlich sind.
 
 ###### Art. 22 Daten
 
@@ -223,11 +223,11 @@ Das EDA kann folgende besonders schützenswerte Daten bearbeiten:
 - a. Daten über administrative oder strafrechtliche Verfolgungen und Sanktionen, um zur Beilegung von Streitigkeiten beitragen zu können, an denen begünstigte Personen beteiligt sind;
 - b. Daten über Massnahmen der sozialen Hilfe zwecks Anwendung des Sozialversicherungsrechts und der Ausstellung sowie Verwaltung von Legitimationskarten.
 
-<sup>2</sup> Für den elektronischen Datenaustausch zwischen amtlichen Personenregistern wird die Versichertennummer nach Artikel 50*c* AHVG[^10] verwendet.
+<sup>2</sup> Für den elektronischen Datenaustausch zwischen amtlichen Personenregistern wird die AHV-Nummer nach Artikel 50*c* AHVG[^11] verwendet.[^12]
 
 ###### Art. 23 Bekanntgabe von Daten
 
-<sup>1</sup> Das EDA kann die Daten Behörden des Bundes, der Kantone und der Gemeinden bekanntgeben, sofern diese sie zur Erfüllung ihrer Aufgaben benötigen oder die Daten zur Beilegung von Streitigkeiten beitragen können, an denen Personen nach Artikel 21 des vorliegenden Gesetzes oder institutionelle Begünstigte im Sinne von Artikel 2 Absatz 1 GSG[^11] beteiligt sind.
+<sup>1</sup> Das EDA kann die Daten Behörden des Bundes, der Kantone und der Gemeinden bekanntgeben, sofern diese sie zur Erfüllung ihrer Aufgaben benötigen oder die Daten zur Beilegung von Streitigkeiten beitragen können, an denen Personen nach Artikel 21 des vorliegenden Gesetzes oder institutionelle Begünstigte im Sinne von Artikel 2 Absatz 1 GSG[^13] beteiligt sind.
 
 <sup>2</sup> Es kann den institutionellen Begünstigten Daten von ihren Angestellten und deren Begleitpersonen bekanntgeben.
 
@@ -252,7 +252,7 @@ Die betroffenen Personen können online auf ihre eigenen Daten zugreifen, sie ei
 
 ###### Art. 27 Zweck und Personen
 
-Das EDA bearbeitet von Personen, die im Bereich der im Ausland erbrachten privaten Sicherheitsdienstleistungen tätig sind, diejenigen Daten, die zur Erfüllung seiner Aufgaben nach dem Bundesgesetz vom 27. September 2013[^12] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen erforderlich sind.
+Das EDA bearbeitet von Personen, die im Bereich der im Ausland erbrachten privaten Sicherheitsdienstleistungen tätig sind, diejenigen Daten, die zur Erfüllung seiner Aufgaben nach dem Bundesgesetz vom 27. September 2013[^14] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen erforderlich sind.
 
 ###### Art. 28 Daten
 
@@ -283,7 +283,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Dezember 2021[^13]
+Datum des Inkrafttretens: 1. Dezember 2021[^15]
 
 Anhang
 
@@ -293,26 +293,28 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 24. März 2000[^14] über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten wird aufgehoben.
+Das Bundesgesetz vom 24. März 2000[^16] über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-[^15]
+…[^17]
 
 [^1]: SR 101
 [^2]: BBl 2020 1349
 [^3]: SR 195.1
 [^4]: SR 831.10
-[^5]: SR 747.30
-[^6]: SR 0.822.81
-[^7]: SR 747.30
-[^8]: SR 172.220.1
-[^9]: SR 192.12
-[^10]: SR 831.10
-[^11]: SR 192.12
-[^12]: SR 935.41
-[^13]: BRB vom 28. Okt. 2021
-[^14]: [AS 2000 1915; 2005 2881 Ziff. II Abs. 1 Bst. a;2006 4165 Anhang Ziff. 3;2008 3437 Ziff. II 16;2015 3857 Anhang Ziff. III 2; 2018 4017 Ziff. II]
-[^15]: Die Änderungen können unter AS 2021 650 konsultiert werden.
+[^5]: Fassung gemäss Anhang Ziff. 6 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^6]: SR 747.30
+[^7]: SR 0.822.81
+[^8]: SR 747.30
+[^9]: SR 172.220.1
+[^10]: SR 192.12
+[^11]: SR 831.10
+[^12]: Fassung gemäss Anhang Ziff. 6 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^13]: SR 192.12
+[^14]: SR 935.41
+[^15]: BRB vom 28. Okt. 2021
+[^16]: [AS 2000 1915; 2005 2881 Ziff. II Abs. 1 Bst. a;2006 4165 Anhang Ziff. 3;2008 3437 Ziff. II 16;2015 3857 Anhang Ziff. III 2; 2018 4017 Ziff. II]
+[^17]: Die Änderungen können unter AS 2021 650 konsultiert werden.
