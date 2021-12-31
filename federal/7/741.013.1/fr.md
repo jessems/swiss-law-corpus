@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordonnance de l'OFROU du 22 mai 2008 concernant l'ordonnance sur le contrôle de la circulation routière (OOCCR-OFROU)"
 short: "OOCCR-OFROU"
 lang: "fr"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20200301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-352-20200301-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-352-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
 741.013.1
 
-Ordonnance de l’OFROU<br>concernant l’ordonnance sur le contrôle de <br>la circulation routière
+Ordonnance de l’OFROU <br>concernant l’ordonnance sur le contrôle de la circulation routière
 
 (OOCCR-OFROU)
 
-du 22 mai 2008 (Etat le 1<sup>er</sup> mars 2020)
+du 22 mai 2008 (État le 1<sup>er</sup> janvier 2022)
 
-L’Office fédéral des routes (OFROU),<br>en accord avec l’Administration fédérale des douanes, l’Institut fédéral <br>de métrologie et l’Office fédéral des transports,
+L’Office fédéral des routes (OFROU),<br>en accord avec l’Office fédéral de la douane et de la sécurité des frontières[^1], l’Institut fédéral de métrologie et l’Office fédéral des transports,
 
-vu les art. 4, al. 5, 9, al. 2 et 3, 11, al. 3, 13, al. 3, 15, al. 1, 18, 24, al. 4, 26, al. 5, 44, al. 2, et 45, al. 3, de l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière (OCCR)[^1],[^2]
+vu les art. 4, al. 5, 9, al. 2 et 3, 11, al. 3, 13, al. 3, 15, al. 1, 18, 24, al. 4, 26, al. 5, 44, al. 2, et 45, al. 3, de l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière (OCCR)[^2],[^3]
 
 arrête:
 
@@ -45,19 +45,19 @@ Le personnel chargé des contrôles et de l’évaluation doit:
 
 ###### Art. 3 Méthodes et systèmes de mesure
 
-<sup>1</sup> Les exigences posées aux méthodes de mesure, aux systèmes de mesure et aux appareils complémentaires utilisés dans le cadre des contrôles de la circulation routière pour la constatation officielle de faits matériels, la mise sur le marché de tels systèmes et appareils ainsi que le contrôle subséquent sont régis par l’ordonnance du 15 février 2006 sur les instruments de mesure[^3] ainsi que, le cas échéant, les ordonnances spécifiques sur les instruments de mesure.
+<sup>1</sup> Les exigences posées aux méthodes de mesure, aux systèmes de mesure et aux appareils complémentaires utilisés dans le cadre des contrôles de la circulation routière pour la constatation officielle de faits matériels, la mise sur le marché de tels systèmes et appareils ainsi que le contrôle subséquent sont régis par l’ordonnance du 15 février 2006 sur les instruments de mesure[^4] ainsi que, le cas échéant, les ordonnances spécifiques sur les instruments de mesure.
 
 <sup>2</sup> La personne qui utilise un système de mesure doit faire en sorte que ce dernier réponde aux exigences légales et que les procédures de maintien de la stabilité de mesure prévues soient effectuées. Sont notamment concernées les prescriptions relatives à l’approbation, à la vérification et au marquage des systèmes de mesure.
 
 <sup>3</sup> Il convient de respecter l’utilisation prévue, les conditions de fonctionnement et les restrictions imposées dans le cadre de l’approbation ainsi que la notice d’emploi du fabricant.
 
-<sup>4</sup> …[^4]
+<sup>4</sup> …[^5]
 
 ###### Art. 4 Infractions constatées par des systèmes de mesure
 
 <sup>1</sup> Toute infraction constatée par un système de mesure doit être saisie de manière à ce que les valeurs mesurées puissent être affectées sans le moindre doute à un véhicule ou à un conducteur spécifique.
 
-<sup>2</sup> Est considérée comme constatation d’une contravention au moyen d’installations automatiques de surveillance au sens de l’art. 2, let. b, de la loi du 24 juin 1970 sur les amendes d’ordre[^5] celle qui est fondée sur un cliché ou un film pris par un système de mesure automatique.
+<sup>2</sup> Est considérée comme constatation d’une contravention au moyen d’installations automatiques de surveillance au sens de l’art. 2, let. b, de la loi du 24 juin 1970 sur les amendes d’ordre[^6] celle qui est fondée sur un cliché ou un film pris par un système de mesure automatique.
 
 ###### Art. 5 Transmission de données
 
@@ -122,14 +122,14 @@ Les valeurs suivantes doivent être déduites de la vitesse mesurée, après que
   - 1. 5 km/h pour une valeur mesurée inférieure ou égale à 100 km/h,
   - 2. 6 km/h pour une valeur mesurée de 101 à 150 km/h,
   - 3. 7 km/h pour une valeur mesurée à partir de 151 km/h;
-- g.[^6] en cas de contrôles par véhicule-suiveur avec un cinémomètre vidéo autorisé à cet effet et d’évaluation automatique de la mesure au moyen d’un logiciel approuvé: marge de sécurité automatique, non influençable par le personnel chargé des contrôles et de l’évaluation, conformément au certificat d’approbation de l’Institut fédéral de métrologie;
-- h.[^7] en cas de contrôles par véhicule-suiveur autres que ceux définis à la let. g: valeurs indiquées au tableau de l’annexe 1;
-- i.[^8]
+- g.[^7] en cas de contrôles par véhicule-suiveur avec un cinémomètre vidéo autorisé à cet effet et d’évaluation automatique de la mesure au moyen d’un logiciel approuvé: marge de sécurité automatique, non influençable par le personnel chargé des contrôles et de l’évaluation, conformément au certificat d’approbation de l’Institut fédéral de métrologie;
+- h.[^8] en cas de contrôles par véhicule-suiveur autres que ceux définis à la let. g: valeurs indiquées au tableau de l’annexe 1;
+- i.[^9]
   en cas de mesures de vitesse effectuées au moyen d’un véhicule-suiveur sans système calibré, les marges de sécurité suivantes:
   - 1. 15 km/h pour une valeur mesurée inférieure ou égale à 100 km/h,
   - 2. 15 % pour une valeur mesurée à partir de 101 km/h, ou
   - 3. une marge fixée par l’Institut fédéral de métrologie dans des cas particuliers;
-- j.[^9]
+- j.[^10]
   en cas de calculs de vitesse sur la base d’un procédé approuvé de mesures de distance entre les véhicules:
   - 1. 5 km/h pour une valeur mesurée inférieure ou égale à 100 km/h,
   - 2. 6 km/h pour une valeur mesurée de 101 à 150 km/h,
@@ -139,8 +139,8 @@ Les valeurs suivantes doivent être déduites de la vitesse mesurée, après que
 
 Pour les enregistrements de tachygraphes et d’enregistreurs de fin de parcours ainsi que d’enregistreurs de données, il convient de déduire de la vitesse enregistrée:
 
-- a.[^10] 10 km/h, s’il s’agit de tachygraphes analogiques (art. 100, al. 4, de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV[^11]) et d’enregistreurs de fin de parcours analogiques;
-- b.[^12] 6 km/h, s’il s’agit de tachygraphes numériques (art. 100, al. 2 et 3, OETV) et d’enregistreurs de fin de parcours numériques;
+- a.[^11] 10 km/h, s’il s’agit de tachygraphes analogiques (art. 100, al. 4, de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV[^12]) et d’enregistreurs de fin de parcours analogiques;
+- b.[^13] 6 km/h, s’il s’agit de tachygraphes numériques (art. 100, al. 2 et 3, OETV) et d’enregistreurs de fin de parcours numériques;
 - c. 14 km/h, s’il s’agit d’enregistreurs de données (art. 102 OETV).
 
 <sup>3</sup>
@@ -185,13 +185,13 @@ Le logiciel de contrôle utilisé pour le contrôle de la durée du travail, de 
 
 Avant la mesure proprement dite, les systèmes de mesure utilisés doivent être soumis à un contrôle de fonctionnement. Pour les mesures à l’aide de deux instruments de pesage indiquant la charge par roue, il convient en outre de vérifier la concordance de la précision de mesure des deux instruments.
 
-###### Art. 13[^13] Marge de sécurité
+###### Art. 13[^14] Marge de sécurité
 
 <sup>1</sup> Lorsqu’un certain poids ne peut être dépassé, une marge de sécurité de 3 % doit être déduite de la charge par essieu, du poids effectif ou de la charge du timon qui ont été calculés. Si cette marge de sécurité est inférieure au double de l’échelon de vérification de l’instrument de pesage, exprimé en kg, c’est ce dernier qu’il convient de déduire en tant que marge de sécurité.
 
 <sup>2</sup> Lorsqu’un certain poids doit obligatoirement être atteint, soit le poids d’adhérence minimal, une marge de sécurité de 3 % doit être ajoutée aux charges par essieu calculées ou aux poids effectifs calculés. Si cette marge de sécurité est inférieure au double de l’échelon de vérification de l’instrument de pesage, exprimé en kg, c’est ce dernier qu’il convient d’ajouter en tant que marge de sécurité.
 
-###### Art. 14[^14]
+###### Art. 14[^15]
 
 # Chapitre 5 Contrôle des dimensions de véhicules au moyen d’installations de mesure de profils
 
@@ -211,19 +211,19 @@ Il convient de déduire les valeurs ci-après des dimensions des véhicules et d
 
 ## Section 1 Mesures du taux d’alcool dans l’haleine
 
-###### Art. 17 et 18[^15]
+###### Art. 17 et 18[^16]
 
-###### Art. 19[^16] Notice d’emploi
+###### Art. 19[^17] Notice d’emploi
 
 Les éthylotests et les éthylomètres doivent être utilisés conformément à la notice d’emploi du fabricant.
 
-###### Art. 20[^17] Marge de sécurité
+###### Art. 20[^18] Marge de sécurité
 
 Aucune déduction ne sera appliquée aux valeurs affichées par des éthylotests et des éthylomètres.
 
-###### Art. 21[^18] Dysfonctionnement de l’appareil
+###### Art. 21[^19] Dysfonctionnement de l’appareil
 
-En cas de dysfonctionnement de l’appareil ou de doutes quant à la précision des mesures, les éthylotests et les éthylomètres ne peuvent être réutilisés qu’après avoir subi la procédure suivante de maintien de la stabilité de mesure conformément à l’ordonnance du DFJP du 30 janvier 2015 sur les instruments de mesure d’alcool dans l’air expiré (OIAA)[^19]:
+En cas de dysfonctionnement de l’appareil ou de doutes quant à la précision des mesures, les éthylotests et les éthylomètres ne peuvent être réutilisés qu’après avoir subi la procédure suivante de maintien de la stabilité de mesure conformément à l’ordonnance du DFJP du 30 janvier 2015 sur les instruments de mesure d’alcool dans l’air expiré (OIAA)[^20]:
 
 - a. un entretien au sens de l’art. 6, let. b, OIAA et un ajustage au sens de l’art. 6, let. c, OIAA pour les éthylotests;
 - b. une vérification ultérieure au sens de l’art. 10, let. a, OIAA, un entretien au sens de l’art. 10, let. b, OIAA et un ajustage au sens de l’art. 10, let. c, OIAA pour les éthylomètres.
@@ -273,7 +273,7 @@ Le laboratoire doit:
 
 <sup>1</sup> Le déroulement du contrôle au moyen de l’éthylotest, la récolte des urines, les constatations de l’autorité de contrôle, la reconnaissance du résultat dudit contrôle ainsi que le mandat de procéder à un prélèvement de sang et à la récolte des urines, ou la confirmation du mandat (art. 13, al. 3, OCCR) doivent être consignés dans le rapport visé à l’annexe 2.
 
-<sup>1bis</sup> En cas de contrôle au moyen d’un éthylomètre, il faut veiller à ce que la mesure puisse être attribuée à la personne contrôlée.[^20]
+<sup>1bis</sup> En cas de contrôle au moyen d’un éthylomètre, il faut veiller à ce que la mesure puisse être attribuée à la personne contrôlée.[^21]
 
 <sup>2</sup> Si la personne contrôlée fait valoir qu’elle a consommé de l’alcool après l’événement critique, elle doit être interrogée en détail sur la nature des boissons, la quantité et le moment de leur consommation. Les moyens de preuve éventuels doivent être mis en sûreté.
 
@@ -315,7 +315,7 @@ L’OFROU peut retirer la reconnaissance définitive, notamment lorsque le labor
 
 ###### Art. 31 Reconnaissance de la direction d’un laboratoire
 
-<sup>1</sup> L’OFROU reconnaît comme directeur d’un laboratoire ou comme suppléant du directeur les personnes qui possèdent une formation de haute école complète sanctionnée par un diplôme, de préférence en chimie, en biochimie ou en pharmacie, et une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).[^21]
+<sup>1</sup> L’OFROU reconnaît comme directeur d’un laboratoire ou comme suppléant du directeur les personnes qui possèdent une formation de haute école complète sanctionnée par un diplôme, de préférence en chimie, en biochimie ou en pharmacie, et une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).[^22]
 
 <sup>2</sup> La demande de reconnaissance doit être accompagnée d’un curriculum vitae et des références sur le parcours professionnel de l’intéressé.
 
@@ -337,13 +337,13 @@ L’OFROU peut retirer la reconnaissance définitive, notamment lorsque le labor
 
 <sup>3</sup> Les laboratoires doivent donner aux responsables des audits un libre accès aux locaux, aux appareils, aux dossiers et aux journaux et leur fournir des renseignements sur les méthodes, les appareils et les mesures internes prises en matière de qualité.
 
-<sup>4</sup> Si un laboratoire est accrédité par le service d’accréditation suisse prévu à l’art. 5 de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^22], il n’est pas procédé aux audits au sens de l’al. 1. Le laboratoire doit cependant déposer après chaque audit une liste de vérification conforme aux instructions de l’OFROU. Les audits organisés par l’OFROU en cas d’indices d’irrégularités demeurent réservés.
+<sup>4</sup> Si un laboratoire est accrédité par le service d’accréditation suisse prévu à l’art. 5 de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^23], il n’est pas procédé aux audits au sens de l’al. 1. Le laboratoire doit cependant déposer après chaque audit une liste de vérification conforme aux instructions de l’OFROU. Les audits organisés par l’OFROU en cas d’indices d’irrégularités demeurent réservés.
 
 ## Section 6 Preuve de la présence de stupéfiants dans le sang
 
 ###### Art. 34
 
-La présence de stupéfiants au sens de l’art. 2, al. 2, de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière[^23] est considérée comme prouvée lorsque leur quantité dans le sang atteint ou dépasse les valeurs suivantes:
+La présence de stupéfiants au sens de l’art. 2, al. 2, de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière[^24] est considérée comme prouvée lorsque leur quantité dans le sang atteint ou dépasse les valeurs suivantes:
 
 - a. THC 1,5 µg/L
 - b. morphine libre 15 µg/L
@@ -384,13 +384,13 @@ Les cantons transmettent à la banque de données centralisée de l’OFROU (art
 
 En cas d’infraction aux dispositions concernant le transport de personnes et la licence des entreprises de transport, les communications doivent être transmises au moyen des formulaires mis à disposition par l’Office fédéral des transports. Dans les autres cas, il convient de remettre à cet office une copie du rapport de dénonciation destiné à l’autorité d’enquête.
 
-# Chapitre 9[^24] Dispositions finales[^25]
+# Chapitre 9[^25] Dispositions finales[^26]
 
-###### Art. 38a[^26] Disposition transitoire de la modification du 7 novembre 2011
+###### Art. 38a[^27] Disposition transitoire de la modification du 7 novembre 2011
 
-Les éthylotests qui peuvent être mis sur le marché selon l’ancien droit jusqu’au 31 décembre 2012 conformément à l’OIAA[^27] doivent satisfaire aux exigences de l’art. 17, al. 2 et 3, de l’ancien droit[^28].
+Les éthylotests qui peuvent être mis sur le marché selon l’ancien droit jusqu’au 31 décembre 2012 conformément à l’OIAA[^28] doivent satisfaire aux exigences de l’art. 17, al. 2 et 3, de l’ancien droit[^29].
 
-###### Art. 39 Entrée en vigueur[^29]
+###### Art. 39 Entrée en vigueur[^30]
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2008.
 
@@ -421,21 +421,21 @@ Annexe 2
 |  | Nom: | Prénom: | Date de naissance: |  |  |  |  |
 |  | Sexe: | masculin | féminin |  |  |  |  |
 |  | Adresse: |  |  |  |  |  |  |
-| 2 | L’intéressé(e) était : |  |  |  |  |  |  |
+| 2 | L’intéressé(e) était: |  |  |  |  |  |  |
 |  | Automobiliste | Motocycliste | Cyclomotoriste |  |  |  |  |
 |  | Cycliste | Piéton |  |  |  |  |  |
 | 3 | Faits (motif de l’enquête) |  |  |  |  |  |  |
 |  | Accident | Contrôle de circ. | Autre: |  |  |  |  |
 |  | Date de l’événement: | Heure: |  |  |  |  |  |
 |  | Brève description (que s’est-il passé?): |  |  |  |  |  |  |
-| 4 | Déclarations de l’intéressé(e) concernant sa consommation d’alcool,<br>de stupéfiants, de médicaments |  |  |  |  |  |  |
+| 4 | Déclarations de l’intéressé(e) concernant sa consommation d’alcool, de stupéfiants, de médicaments |  |  |  |  |  |  |
 | 41 | Avant l’événement |  |  |  |  |  |  |
 |  | Quoi/quantité? |  |  |  |  |  |  |
-|  | Comment? (pour les stupéfiants/médicaments) | <br>de | <br>à |  |  |  |  |
+|  | Comment? (pour les <br>stupéfiants/médicaments) | <br>de | <br>à |  |  |  |  |
 |  | Quand? | de | à | Fin de la consommation d’alcool |  |  |  |
 | 42 | Après l’événement |  |  |  |  |  |  |
 |  | Quoi/quantité? |  |  |  |  |  |  |
-|  | Comment? (pour les stupéfiants/médicaments) | <br>de | <br>à |  |  |  |  |
+|  | Comment? (pour les <br>stupéfiants/médicaments) | <br>de | <br>à |  |  |  |  |
 |  | Quand? | de | à | Fin de la consommation d’alcool |  |  |  |
 | 43 | Déclarations de l’intéressé(e) quant à une éventuelle consommation ultérieure d’alcool |  |  |  |  |  |  |
 | 5 | Déclarations de l’intéressé(e) quant au sommeil |  |  |  |  |  |  |
@@ -443,7 +443,7 @@ Annexe 2
 | 7 | Observations faites sur l’intéressé(e) |  |  |  |  |  |  |
 |  | (symptômes d’alcoolémie, déficiences, etc.) |  |  |  |  |  |  |
 | 6 | Déclarations de l’intéressé(e) quant à la dernière ingestion d’aliments (type, quantité, heure) |  |  |  |  |  |  |
-| 8 | L’intéressé(e) était en possession de : |  |  |  |  |  |  |
+| 8 | L’intéressé(e) était en possession de: |  |  |  |  |  |  |
 |  | (stupéfiants, accessoires de toxicomane, alcool, médicaments, etc.) |  |  |  |  |  |  |
 | 9 | Test préliminaire de l’air expiré |  |  |  |  |  |  |
 |  | positif | négatif | Heure: |  |  |  |  |
@@ -467,7 +467,7 @@ Annexe 2
 |  | Mesure:………………… | mg/l | Date et heure:………………………… |  |  |  |  |
 | 11 | Stupéfiants, test préliminaire |  |  |  |  |  |  |
 |  | non | oui | Heure: |  |  |  |  |
-|  | Motifs de l’opération : |  |  |  |  |  |  |
+|  | Motifs de l’opération: |  |  |  |  |  |  |
 |  |  | Urine | Salive | Sueur |  |  |  |
 |  |  | positif | négatif | positif | négatif | positif | négatif |
 |  | THC/cannabis: |  |  |  |  |  |  |
@@ -477,12 +477,12 @@ Annexe 2
 |  | Méthadone: |  |  |  |  |  |  |
 | 12 | Médicaments, test préliminaire |  |  |  |  |  |  |
 |  | non | oui | Heure: |  |  |  |  |
-|  | Motifs de l’opération : |  |  |  |  |  |  |
+|  | Motifs de l’opération: |  |  |  |  |  |  |
 |  |  | Urine |  |  |  |  |  |
 |  |  | positif | négatif |  |  |  |  |
 |  | Benzodiazépine |  |  |  |  |  |  |
 |  | Barbituriques |  |  |  |  |  |  |
-|  | Date: | Signature de la personne chargée du procès-verbal <br>(autorité de contrôle) : |  |  |  |  |  |
+|  | Date: | Signature de la personne chargée du procès-verbal <br>(autorité de contrôle): |  |  |  |  |  |
 | 13 | Confirmation/délivrance du mandat pour le prélèvement et l’analyse du sang/des urines concernant: |  |  |  |  |  |  |
 |  | Détermination de l’alcoolémie |  |  |  |  |  |  |
 |  | Consommation de stupéfiants |  |  |  |  |  |  |
@@ -509,7 +509,7 @@ Annexe 3
 
 (art. 22, al. 3, et 26, al. 3)
 
-# Rapport de l’examen médical sur la consommation d’alcool,<br>de stupéfiants ou de médicaments
+# Rapport de l’examen médical sur la consommation d’alcool, de stupéfiants ou de médicaments
 
 | 1 | Identité |  |  |  |  |
 |---|---|---|---|---|---|
@@ -522,13 +522,13 @@ Annexe 3
 |  | Cycliste | Piéton |  |  |  |
 | 21 | Date et heure de l’événement: |  |  |  |  |
 |  |  |  | le: | à: | heures |
-| 22 | Date et heure du prélèvement de sang : |  |  |  |  |
+| 22 | Date et heure du prélèvement de sang: |  |  |  |  |
 |  | 10 ml | 20 ml | le: | à: | heures |
-| 23 | Date et heure de la récolte des urines : |  |  |  |  |
+| 23 | Date et heure de la récolte des urines: |  |  |  |  |
 |  |  | (env. 100 ml) | le: | à: | heures |
 | 3 | Antécédents médicaux: |  |  |  |  |
-| 4 | Traitement médical (médicaments prescrits en cas d’urgence): | <br>non | <br>oui, lesquels? |  |  |
-| 5 | Déclarations de l’intéressé(e) concernant sa consommation d’alcool,<br>de stupéfiants, de médicaments |  |  |  |  |
+| 4 | Traitement médical (médicaments prescrits<br>en cas d’urgence): | <br>non | <br>oui, lesquels? |  |  |
+| 5 | Déclarations de l’intéressé(e) concernant sa consommation d’alcool, de stupéfiants, de médicaments |  |  |  |  |
 |  | Habitudes de consommation: |  |  |  |  |
 |  | Programme de méthadone: |  |  | oui | non |
 | 51 | Avant l’événement: |  |  |  |  |
@@ -537,9 +537,9 @@ Annexe 3
 |  | Quand? | de | à | Fin de la consommation d’alcool |  |
 | 52 | Après l’événement: |  |  |  |  |
 |  | Quoi/quelle quantité? |  |  |  |  |
-|  | Comment? (pour les stupéfiants/médicaments) | <br>de | <br>à |  |  |
+|  | Comment? (pour les <br>stupéfiants/médicaments) | <br>de | <br>à |  |  |
 |  | Quand? | de | à | Fin de la consommation d’alcool |  |
-| 53 | Déclarations de l’intéressé(e) quant à une éventuelle consommation<br>ultérieure d’alcool |  |  |  |  |
+| 53 | Déclarations de l’intéressé(e) quant à une éventuelle consommation ultérieure d’alcool |  |  |  |  |
 | 6 | Déclarations de l’intéressé(e) quant au sommeil |  |  |  |  |
 |  | A dormi pour la dernière fois le: | date: | de: | à: |  |
 | 7 | Déclarations de l’intéressé(e) quant à la dernière ingestion d’aliments (type, quantité, heure) |  |  |  |  |
@@ -549,8 +549,8 @@ Annexe 3
 |  | normale | confuse |  |  |  |
 |  | Amnésie quant à l’événement: |  |  |  |  |
 |  | oui | non |  |  |  |
-| 82 | Peau : |  |  |  |  |
-|  | Traces d’injection récente | Traces d’injection<br>ancienne | Cicatrices d’injections multiples |  |  |
+| 82 | Peau: |  |  |  |  |
+|  | Traces d’injection récente | Traces d’injection ancienne | Cicatrices d’injections multiples |  |  |
 | 83 | Cloison nasale: |  |  |  |  |
 |  | sans particularité | rouge | perforée |  |  |
 | 84 | Bouche: |  |  |  |  |
@@ -570,7 +570,7 @@ Annexe 3
 |  | Évaluation du temps écoulé: |  | …… secondes estimées à 30 secondes |  |  |
 | 92 | Test des doigts dans un ordre complexe <br>(séquence gauche-droite, gauche-droite, droite-gauche) |  |  |  |  |
 |  | Bout du nez | touché | manqué |  |  |
-|  | Déroulement du<br>mouvement |  |  |  |  |
+|  | Déroulement du mouvement |  |  |  |  |
 |  | normal | en zigzag | tremblement intentionnel |  |  |
 |  | Séquence (gauche-droite, gauche-droite, droite-gauche): |  |  |  |  |
 |  | correcte | incorrecte |  |  |  |
@@ -584,7 +584,7 @@ Annexe 3
 |  | normale | triste | euphorique |  |  |
 | 12 | Expression orale |  |  |  |  |
 |  | normale | imprécise | inintelligible |  |  |
-| **13** | **Compréhension verbale** |  |  |  |  |
+| 13 | Compréhension verbale |  |  |  |  |
 |  | sans problèmes |  | problématique, motif: |  |  |
 | 14 | Coopération |  |  |  |  |
 |  | bonne | à contrecœur | refusée |  |  |
@@ -619,27 +619,17 @@ Annexe 4
 | 4*a*. | Signe distinctif de nationalité et plaque de contrôle de la remorque/<br>semi-remorque: |  |  |  |  |  |  |
 | 5. | Numéro du châssis: |  |  |  |  |  |  |
 | 6. | Catégorie de véhicule: |  |  |  |  |  |  |
-|  | a) | ◻ | Camion<sup>[^30]1</sup> et tracteur à sellette lourd<sup>2</sup> jusqu’à 12 t |  | e) | ◻ | Camion et tracteur à sellette lourd de plus de 12 t |
+|  | a) | ◻ | Camion<sup>[^31]1</sup> et tracteur à sellette lourd<sup>2</sup> jusqu’à 12 t |  | e) | ◻ | Camion et tracteur à sellette lourd de plus de 12 t |
 |  | b) | ◻ | Remorque<sup>3</sup> |  | f) | ◻ | Semi-remorque<sup>4</sup> |
 |  | c) | ◻ | Train routier<sup>5</sup> |  | g) | ◻ | Véhicule articulé<sup>6</sup> |
 |  | d) | ◻ | Autocar<sup>7</sup> |  |  |  |  |
-| <sup>1</sup> | Les «camions» sont des véhicules à moteur lourds affectés au transport de marchandises (plus de 3,50 t) (catégories N<sub>2</sub> ou N<sub>3</sub>). |  |  |  |  |  |  |
-| <sup>2</sup> | Les «tracteurs à sellette lourds» sont des véhicules à moteur construits pour la traction de remorques et ayant un poids garanti supérieur à 3,50 t (catégories N<sub>2</sub> ou N<sub>3</sub>). |  |  |  |  |  |  |
-| <sup>3</sup> | Les «remorques» sont des véhicules sans propulsion propre, construits pour être attelés<br>à d’autres véhicules à moteur et qui sont reliés à eux par un dispositif pivotant approprié (les chariots de dépannage ne sont pas considérés comme des remorques). Les<br>«remorques destinées au transport de marchandises» sont des remorques dotées de ponts, de citernes ou d’autres espaces de chargement pour le transport de marchandises. Elles sont subdivisées dans les catégories suivantes: |  |  |  |  |  |  |
-|  | a. | «Catégorie O1»: remorques d’un poids garanti ne dépassant pas 0,75 t; |  |  |  |  |  |
-|  | b. | «Catégorie O2»: remorques d’un poids garanti allant de plus de 0,75 t à 3,50t au maximum; |  |  |  |  |  |
-|  | c. | «Catégorie O3»: remorques d’un poids garanti allant de plus de 3,50 t à 10,00 t au maximum; |  |  |  |  |  |
-|  | d. | «Catégorie O4»: remorques d’un poids garanti supérieur à 10,00 t. |  |  |  |  |  |
-| <sup>4</sup> | Les «semi-remorques» sont des remorques qui sont attelées à un véhicule à moteur<br>(tracteurs à sellette) de manière à être partiellement posées sur celui-ci. Une part<br>importante du poids de la remorque et de son chargement est supportée par le véhicule tracteur. |  |  |  |  |  |  |
-| <sup>5</sup> | Combinaison d’un véhicule tracteur et d’une remorque |  |  |  |  |  |  |
-| <sup>6</sup> | Un «véhicule articulé» est la combinaison d’un tracteur à sellette et d’un semi-remorque. |  |  |  |  |  |  |
-| <sup>7</sup> | Les «autocars» sont des véhicules à moteur lourds affectés au transport de personnes et comportant, outre le siège du conducteur, plus de huit places assises (catégorie M<sub>2</sub> plus de 3,50 t ou M<sub>3</sub>). |  |  |  |  |  |  |
+| <sup>1</sup> Les «camions» sont des véhicules à moteur lourds affectés au transport de marchandises (plus de 3,50 t) (catégories N<sub>2</sub> ou N<sub>3</sub>).<sup>2</sup> Les «tracteurs à sellette lourds» sont des véhicules à moteur construits pour la traction de remorques et ayant un poids garanti supérieur à 3,50 t (catégories N<sub>2</sub> ou N<sub>3</sub>).<sup>3</sup> Les «remorques» sont des véhicules sans propulsion propre, construits pour être attelés à d’autres véhicules à moteur et qui sont reliés à eux par un dispositif pivotant approprié (les chariots de dépannage ne sont pas considérés comme des remorques). Les «remorques destinées au transport de marchandises» sont des remorques dotées de ponts, de citernes ou d’autres espaces de chargement pour le transport de marchandises. Elles sont subdivisées dans les catégories suivantes:a. «Catégorie O1»: remorques d’un poids garanti ne dépassant pas 0,75 t;b. «Catégorie O2»: remorques d’un poids garanti allant de plus de 0,75 t à 3,50 t au maximum;c. «Catégorie O3»: remorques d’un poids garanti allant de plus de 3,50 t à 10,00 t au maximum;d. «Catégorie O4»: remorques d’un poids garanti supérieur à 10,00 t.<sup>4</sup> Les «semi-remorques» sont des remorques qui sont attelées à un véhicule à moteur (tracteurs à sellette) de manière à être partiellement posées sur celui-ci. Une part importante du poids de la remorque et de son chargement est supportée par le véhicule tracteur.<sup>5</sup> Combinaison d’un véhicule tracteur et d’une remorque<sup>6</sup> Un «véhicule articulé» est la combinaison d’un tracteur à sellette et d’un semi-remorque.<sup>7</sup> Les «autocars» sont des véhicules à moteur lourds affectés au transport de personnes et comportant, outre le siège du conducteur, plus de huit places assises (catégorie M<sub>2</sub> plus de 3,50 t ou M<sub>3</sub>). |  |  |  |  |  |  |  |
 | 7. | Entreprise de transport/adresse: |  |  |  |  |  |  |
 | 7*a*. | Numéro de la licence de transport: |  |  |  |  |  |  |
 | 8. | Nationalité: |  |  |  |  |  |  |
 | 9. | Conducteur: |  |  |  |  |  |  |
 | 10. | Points contrôlés | contrôlés | non <br>contrôlés | non conformes |  |  |  |
-|  | a) | Dispositif de freinage et<br>éléments du dispositif de<br>freinage | ◻ | ◻ | ◻ |  |  |
+|  | a) | Dispositif de freinage et éléments du dispositif de freinage | ◻ | ◻ | ◻ |  |  |
 |  | b) | Dispositif d’échappement | ◻ | ◻ | ◻ |  |  |
 |  | c) | Opacité de la fumée (diesel) | ◻ | ◻ | ◻ |  |  |
 |  | d) | Emissions gazeuses (essence, gaz naturel ou gaz de pétrole liquéfié) | ◻ | ◻ | ◻ |  |  |
@@ -650,7 +640,7 @@ Annexe 4
 |  | i) | Châssis (défectuosités visibles) | ◻ | ◻ | ◻ |  |  |
 |  | j) | Tachygraphe (installation) | ◻ | ◻ | ◻ |  |  |
 |  | k) | Limiteur de vitesse<br>(installation et fonctionnement) | ◻ | ◻ | ◻ |  |  |
-|  | l) | Fuites de carburant et/ou<br>d’huile | ◻ | ◻ | ◻ |  |  |
+|  | l) | Fuites de carburant et/ou d’huile | ◻ | ◻ | ◻ |  |  |
 | 11. | Résultats du contrôle |  |  |  |  |  |  |
 |  | Le véhicule présente des défauts graves; son utilisation est<br>provisoirement interdite | <br>◻ |  |  |  |  |  |
 | 12. | Divers/observations |  |  |  |  |  |  |
@@ -661,7 +651,7 @@ Annexe 5
 
 (art. 36)
 
-# Rapport d’inspection pour le contrôle du transport routier <br>de marchandises dangereuses
+# Rapport d’inspection pour le contrôle du transport routier de marchandises dangereuses
 
 | 1. | Lieu de contrôle: |  |  |  |  |
 |---|---|---|---|---|---|
@@ -688,13 +678,13 @@ Annexe 5
 | 20. | Marchandises autorisées en vrac, en colis, en citerne: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 21. | Interdiction de chargement en commun: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 22. | Chargement/arrimage de la charge<sup>3</sup>: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
-| 23. | Fuite de marchandises ou<br>endommagement de colis<sup>3</sup>: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
+| 23. | Fuite de marchandises ou endommagement de colis<sup>3</sup>: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 24. | Vérification/codage du colis ou de la citerne<sup>2, 3</sup>: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 25. | Numéro ONU et étiquette de danger sur le colis: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 26. | Placardage des citernes/<br>véhicules | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 27. | Marquage de l’unité de transport (panneau orange/température élevée): | ◻ contrôlé | ◻ OAO | ◻ dénonciation | ◻ sans objet |
 | Équipements à bord |  |  |  |  |  |
-| 28. | Équipements divers <br>(partie 8 ADR): | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
+| 28. | Équipements divers (partie 8 ADR): | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 29. | Équipements supplémentaires selon prescription spéciale: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 30. | Équipements indiqués dans les consignes écrites: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | 31. | Extincteurs d’incendie: | ◻ contrôlé | ◻ OAO | ◻ dénonciation | ◻ sans objet |
@@ -704,42 +694,41 @@ Annexe 5
 | 34. | Circulation sur la voie de gauche dans un tunnel désigné par le signal «tunnel»: | ◻ contrôlé |  | ◻ dénonciation | ◻ sans objet |
 | Indications supplémentaires |  |  |  |  |  |
 | 35. | Le cas échéant, catégorie du risque le plus grave de l’infraction relevée: | ◻ cat. I | ◻ cat. II | ◻ cat. III |  |
-| 36. | Sanction infligée pour les infractions constatées: | ◻ avertissement | ◻ amende<br> (OAO) | ◻ autres<br> (dénonciation) |  |
+| 36. | Sanction infligée pour les infractions constatées: | ◻ avertissement | ◻ amende (OAO) | ◻ autres (dénonciation) |  |
 | 37. | Mise à l’arrêt: |  | ◻ oui | ◻ non |  |
 | 38. | Remarques: |  |  |  |  |
 | 39. | Heure/fin du contrôle: |  |  |  |  |
 | 40. | Autorité de contrôle/agent chargé du contrôle:<br>(sceau, signature + paraphe) |  |  |  |  |
-| <sup>1</sup> | Ne remplir que s’il y a un rapport avec une infraction |  |  |  |  |
-| <sup>2</sup> | À mentionner sous «remarques» pour les opérations de groupage de transports |  |  |  |  |
-| <sup>3</sup> | Contrôle des infractions apparentes |  |  |  |  |
+| <sup>1</sup> Ne remplir que s’il y a un rapport avec une infraction<sup>2</sup> À mentionner sous «remarques» pour les opérations de groupage de transports<sup>3</sup> Contrôle des infractions apparentes |  |  |  |  |  |
 
-[^1]: RS 741.013
-[^2]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 241).
-[^3]: RS 941.210
-[^4]: Abrogé par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5645).
-[^5]: [RO 1972 742, 1996 1075, 2006 3545 art. 44 ch. 4, 2012 6291 ch. II, 2013 4669. RO 2017 6559 annexe ch. I]. Voir actuellement l’art. 3, al. 2, de la L du 18 mars 2016 (RS 314.1).
-[^6]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4675).
-[^7]: Introduite par le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4675).
+[^1]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^2]: RS 741.013
+[^3]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 241).
+[^4]: RS 941.210
+[^5]: Abrogé par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5645).
+[^6]: [RO 1972 742; 1996 1075; 2006 3545 art. 44 ch. 4; 2012 6291 ch. II; 2013 4669. RO 2017 6559 annexe ch. I]. Voir actuellement l’art. 3, al. 2, de la L du 18 mars 2016 (RS 314.1).
+[^7]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4675).
 [^8]: Introduite par le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4675).
 [^9]: Introduite par le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4675).
-[^10]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 241).
-[^11]: RS 741.41
-[^12]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 241).
-[^13]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 16 oct. 2019, en vigueur depuis le 1er mars 2020 (RO 2019 3357).
-[^14]: Abrogé par le ch. I de l’O de l’OFROU du 16 oct. 2019, avec effet au 1er mars 2020 (RO 2019 3357).
-[^15]: Abrogés par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5645).
-[^16]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2591).
+[^10]: Introduite par le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4675).
+[^11]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 241).
+[^12]: RS 741.41
+[^13]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 241).
+[^14]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 16 oct. 2019, en vigueur depuis le 1er mars 2020 (RO 2019 3357).
+[^15]: Abrogé par le ch. I de l’O de l’OFROU du 16 oct. 2019, avec effet au 1er mars 2020 (RO 2019 3357).
+[^16]: Abrogés par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5645).
 [^17]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2591).
 [^18]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2591).
-[^19]: RS 941.210.4
-[^20]: Introduit par le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2591).
-[^21]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
-[^22]: RS 946.512
-[^23]: RS 741.11
-[^24]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
+[^19]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2591).
+[^20]: RS 941.210.4
+[^21]: Introduit par le ch. I de l’O de l’OFROU du 30 juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2591).
+[^22]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
+[^23]: RS 946.512
+[^24]: RS 741.11
 [^25]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
-[^26]: Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
-[^27]: RS 941.210.4
-[^28]: RO 2008 2447
-[^29]: Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
-[^30]:
+[^26]: Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
+[^27]: Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
+[^28]: RS 941.210.4
+[^29]: RO 2008 2447
+[^30]: Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5645).
+[^31]:

@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordinanza dell'USTRA del 22 maggio 2008 concernente l'ordinanza sul controllo della circolazione stradale (OOCCS-USTRA)"
 short: "OOCCS-USTR"
 lang: "it"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20200301/it/xml/fedlex-data-admin-ch-eli-cc-2008-352-20200301-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-352-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 741.013.1
 
-Ordinanza dell’USTRA <br>concernente l’ordinanza sul controllo <br>della circolazione stradale
+Ordinanza dell’USTRA <br>concernente l’ordinanza sul controllo della circolazione stradale
 
 (OOCCS-USTRA)
 
-del 22 maggio 2008 (Stato 1° marzo 2020)
+del 22 maggio 2008 (Stato 1° gennaio 2022)
 
-L’Ufficio federale delle strade (USTRA), <br>d’intesa con l’Amministrazione federale delle dogane, l’Istituto federale di metrologia e l’Ufficio federale dei trasporti,
+L’Ufficio federale delle strade (USTRA), <br>d’intesa con l’Ufficio federale della dogana e della sicurezza dei confini[^1], l’Istituto federale di metrologia e l’Ufficio federale dei trasporti,
 
-visti gli articoli 4 capoverso 5, 9 capoversi 2 e 3, 11 capoverso 3, 13 capoverso 3, <br>15 capoverso 1, 18, 24 capoverso 4, 26 capoverso 5, 44 capoverso 2 e <br>45 capoverso 3 dell’ordinanza del 28 marzo 2007[^1] sul controllo della circolazione stradale (OCCS),[^2]
+visti gli articoli 4 capoverso 5, 9 capoversi 2 e 3, 11 capoverso 3, 13 capoverso 3, 15 capoverso 1, 18, 24 capoverso 4, 26 capoverso 5, 44 capoverso 2 e 45 capoverso 3 dell’ordinanza del 28 marzo 2007[^2] sul controllo della circolazione stradale (OCCS),[^3]
 
 ordina:
 
@@ -45,19 +45,19 @@ Il personale incaricato del controllo e della valutazione dei dati deve:
 
 ###### Art. 3 Procedure e sistemi di misurazione
 
-<sup>1</sup> Le esigenze in materia di procedure e sistemi di misurazione e di apparecchi accessori cui viene fatto ricorso nel quadro di controlli della circolazione stradale per l’accertamento ufficiale di fatti, l’immissione sul mercato di detti sistemi e apparecchi, nonché i controlli seguenti sono retti dall’ordinanza del 15 febbraio 2006[^3] sugli strumenti di misurazione e in eventuali ordinanze concernenti lo strumento di misurazione specifico.
+<sup>1</sup> Le esigenze in materia di procedure e sistemi di misurazione e di apparecchi accessori cui viene fatto ricorso nel quadro di controlli della circolazione stradale per l’accertamento ufficiale di fatti, l’immissione sul mercato di detti sistemi e apparecchi, nonché i controlli seguenti sono retti dall’ordinanza del 15 febbraio 2006[^4] sugli strumenti di misurazione e in eventuali ordinanze concernenti lo strumento di misurazione specifico.
 
 <sup>2</sup> Chi utilizza un sistema di misurazione deve garantire che lo stesso sia conforme ai requisiti legali e che siano eseguite le procedure per il mantenimento della stabilità della misurazione. Questo concerne in particolare eventuali norme relative all’approvazione, alla verificazione e alla marcatura di sistemi di misurazione.
 
 <sup>3</sup> Vanno osservati gli impieghi previsti, le condizioni di funzionamento e gli oneri stabiliti nel quadro dell’approvazione, nonché le istruzioni del produttore.
 
-<sup>4</sup> …[^4]
+<sup>4</sup> …[^5]
 
 ###### Art. 4 Infrazioni constatate mediante sistemi di misurazione
 
 <sup>1</sup> Ogni infrazione constatata mediante un sistema di misurazione deve essere rilevata in modo tale che i valori misurati possano essere attribuiti inequivocabilmente a un solo veicolo o conducente.
 
-<sup>2</sup> È considerato un accertamento di contravvenzioni mediante impianti di sorveglianza automatici ai sensi dell’articolo 2 lettera b della legge del 24 giugno 1970[^5] sulle multe disciplinari l’accertamento fatto sulla scorta di materiale fotografico o filmico prodotto da un sistema di misurazione automatica.
+<sup>2</sup> È considerato un accertamento di contravvenzioni mediante impianti di sorveglianza automatici ai sensi dell’articolo 2 lettera b della legge del 24 giugno 1970[^6] sulle multe disciplinari l’accertamento fatto sulla scorta di materiale fotografico o filmico prodotto da un sistema di misurazione automatica.
 
 ###### Art. 5 Trasmissione di dati
 
@@ -81,7 +81,7 @@ Per i controlli della velocità vanno adottati anzitutto i seguenti tipi di misu
 
 ###### Art. 7 Altre constatazioni del superamento dei limiti di velocità
 
-<sup>1</sup> Il superamento dei limiti di velocità può essere constatato durante un controllo della durata di lavoro, di guida e di riposo o in sede di chiarimento di un incidente sulla scorta di registrazioni prodotte da tachigrafi[^6] e registratori di fine percorso e da apparecchi di registrazioni dei dati.
+<sup>1</sup> Il superamento dei limiti di velocità può essere constatato durante un controllo della durata di lavoro, di guida e di riposo o in sede di chiarimento di un incidente sulla scorta di registrazioni prodotte da tachigrafi[^7] e registratori di fine percorso e da apparecchi di registrazioni dei dati.
 
 <sup>2</sup> Se, sulla scorta di queste constatazioni, si procede al ritiro dei dischi per l’adozione di misure, al conducente del veicolo è rilasciata una conferma scritta del ritiro dei dischi e lo si invita a consegnarla al datore di lavoro.
 
@@ -122,14 +122,14 @@ Dalla velocità misurata arrotondata per difetto alla cifra intera più vicina d
   - 1. 5 km/h per velocità fino a 100 km/h,
   - 2. 6 km/h per velocità comprese tra 101 e 150 km/h,
   - 3. 7 km/h per velocità superiori o uguali a 151 km/h;
-- g.[^7] per controlli effettuati da un veicolo inseguitore tramite sistema approvato di rilevamento della velocità a video e analisi automatica dei dati misurati mediante software autorizzato: i margini di sicurezza automatici, non influenzabili dal personale incaricato del controllo e della valutazione, conformemente al certificato di autorizzazione dell’Istituto federale di metrologia;
-- h.[^8] per controlli effettuati da un veicolo inseguitore che non rientrano nel campo d’applicazione della lettera g: i margini di sicurezza definiti nella tabella dell’allegato 1;
-- i.[^9]
+- g.[^8] per controlli effettuati da un veicolo inseguitore tramite sistema approvato di rilevamento della velocità a video e analisi automatica dei dati misurati mediante software autorizzato: i margini di sicurezza automatici, non influenzabili dal personale incaricato del controllo e della valutazione, conformemente al certificato di autorizzazione dell’Istituto federale di metrologia;
+- h.[^9] per controlli effettuati da un veicolo inseguitore che non rientrano nel campo d’applicazione della lettera g: i margini di sicurezza definiti nella tabella dell’allegato 1;
+- i.[^10]
   per misurazioni tramite veicolo inseguitore senza dispositivo di misurazione calibrato:
   - 1. 15 km/h per velocità fino a 100 km/h,
   - 2. 15 per cento per velocità superiori o uguali a 101 km/h,
   - 3. o un margine definito per il caso specifico dall’Istituto federale di me-trologia;
-- j.[^10]
+- j.[^11]
   per rilevamenti della velocità sulla base di una procedura di misurazione delle distanze autorizzata:
   - 1. 5 km/h per velocità fino a 100 km/h,
   - 2. 6 km/h per velocità comprese tra 101 e 150 km/h,
@@ -137,10 +137,10 @@ Dalla velocità misurata arrotondata per difetto alla cifra intera più vicina d
 
 <sup>2</sup>
 
-In caso di registrazioni prodotte da tachigrafi o registratori di fine percorso e da apparecchi di registrazione dei dati, dalla velocità rilevata devono essere dedotti:[^11]
+In caso di registrazioni prodotte da tachigrafi o registratori di fine percorso e da apparecchi di registrazione dei dati, dalla velocità rilevata devono essere dedotti:[^12]
 
-- a.[^12] 10 km/h per tachigrafi analogici (art. 100 cpv. 4 dell’ordinanza del 19 giugno 1995[^13] concernente le esigenze tecniche per i veicoli stradali, OETV) e per registratori di fine percorso analogici;
-- b.[^14] 6 km/h per tachigrafi digitali (art. 100 cpv. 2 e 3 OETV) e per registratori di fine percorso digitali;
+- a.[^13] 10 km/h per tachigrafi analogici (art. 100 cpv. 4 dell’ordinanza del 19 giugno 1995[^14] concernente le esigenze tecniche per i veicoli stradali, OETV) e per registratori di fine percorso analogici;
+- b.[^15] 6 km/h per tachigrafi digitali (art. 100 cpv. 2 e 3 OETV) e per registratori di fine percorso digitali;
 - c. 14 km/h per apparecchi di registrazione dei dati (art. 102 OETV).
 
 <sup>3</sup>
@@ -185,15 +185,15 @@ Il software impiegato per il controllo della durata del lavoro, della guida e de
 
 Prima del loro impiego, è necessario controllare il funzionamento dei sistemi di misurazione. Nel caso di bilance pesaruote va verificato inoltre che la precisione della misurazione dei due strumenti coincida.
 
-###### Art. 13[^15] Margine di sicurezza
+###### Art. 13[^16] Margine di sicurezza
 
 <sup>1</sup> Dove non può essere superata la soglia di un determinato peso, dal carico degli assi rilevato, dal peso effettivo rilevato o dal carico del dispositivo d’appoggio rilevato va dedotto un margine di sicurezza del 3 per cento. Se detto margine è inferiore al doppio della divisione di verifica della bilancia in kg, va dedotto quest’ultimo valore come margine di sicurezza.
 
 <sup>2</sup> Dove non si può andare sotto la soglia di un determinato peso, segnatamente del peso minimo d’aderenza, ai carichi degli assi rilevati o ai pesi effettivi rilevati va aggiunto un margine di sicurezza del 3 per cento. Se detto margine è inferiore al doppio della divisione di verifica della bilancia in kg, va aggiunto quest’ultimo valore come margine di sicurezza.
 
-###### Art. 14[^16]
+###### Art. 14[^17]
 
-# Capitolo 5: Controllo delle dimensioni dei veicoli con impianti di misurazione<br>della sagoma
+# Capitolo 5: Controllo delle dimensioni dei veicoli con impianti di misurazione della sagoma
 
 ###### Art. 15 Definizione
 
@@ -209,21 +209,21 @@ Dai valori misurati tramite impianti di misurazione della sagoma, arrotondati pe
 
 # Capitolo 6: Controllo dell’abilità alla guida
 
-## Sezione 1: Misurazione etilometrica[^17]
+## Sezione 1: Misurazione etilometrica[^18]
 
-###### Art. 17 e 18[^18]
+###### Art. 17 e 18[^19]
 
-###### Art. 19[^19] Istruzioni per l’uso
+###### Art. 19[^20] Istruzioni per l’uso
 
 Gli etilometri precursori e gli etilometri probatori devono essere impiegati in conformità con le istruzioni per l’uso fornite dal produttore.
 
-###### Art. 20[^20] Margine di sicurezza
+###### Art. 20[^21] Margine di sicurezza
 
 Non è consentito effettuare alcuna detrazione dai valori indicati dagli etilometri precursori e dagli etilometri probatori.
 
-###### Art. 21[^21] Malfunzionamento degli strumenti
+###### Art. 21[^22] Malfunzionamento degli strumenti
 
-In caso di malfunzionamento o di dubbi circa la precisione della misurazione, gli etilometri precursori e gli etilometri probatori possono essere nuovamente impiegati soltanto dopo essere stati sottoposti alle seguenti procedure di verifica di conformità secondo l’ordinanza del DFGP del 30 gennaio 2015[^22] sugli strumenti di misurazione dell’alcol nell’aria espirata (OMAA):
+In caso di malfunzionamento o di dubbi circa la precisione della misurazione, gli etilometri precursori e gli etilometri probatori possono essere nuovamente impiegati soltanto dopo essere stati sottoposti alle seguenti procedure di verifica di conformità secondo l’ordinanza del DFGP del 30 gennaio 2015[^23] sugli strumenti di misurazione dell’alcol nell’aria espirata (OMAA):
 
 - a. gli etilometri precursori, a una manutenzione di cui all’articolo 6 lettera b OMAA e a una regolazione di cui all’articolo 6 lettera c OMAA;
 - b. gli etilometri probatori, a una nuova taratura di cui all’articolo 10 lettera a OMAA, a una manutenzione di cui all’articolo 10 lettera b OMAA e a una regolazione di cui all’articolo 10 lettera c OMAA.
@@ -271,9 +271,9 @@ Il laboratorio deve:
 
 ###### Art. 26
 
-<sup>1</sup> L’esecuzione dell’accertamento etilometrico[^23], il prelievo delle urine, gli accertamenti dell’autorità di controllo, il riconoscimento dei risultati delle misurazioni etilometrica e l’ordine di prelievo del sangue e delle urine o la conferma di tale ordine (art. 13 cpv. 3 OCCS) devono essere accertati in un rapporto secondo l’allegato 2.
+<sup>1</sup> L’esecuzione dell’accertamento etilometrico[^24], il prelievo delle urine, gli accertamenti dell’autorità di controllo, il riconoscimento dei risultati delle misurazioni etilometrica e l’ordine di prelievo del sangue e delle urine o la conferma di tale ordine (art. 13 cpv. 3 OCCS) devono essere accertati in un rapporto secondo l’allegato 2.
 
-<sup>1bis</sup> Nel caso di accertamento con etilometro probatorio, si deve assicurare che la misurazione venga attribuita alla persona controllata.[^24]
+<sup>1bis</sup> Nel caso di accertamento con etilometro probatorio, si deve assicurare che la misurazione venga attribuita alla persona controllata.[^25]
 
 <sup>2</sup> Se la persona controllata dichiara di aver consumato alcol dopo l’evento (consumo di alcol tra l’evento e il prelievo di sangue), bisogna interrogarla in merito al tipo di bevanda, alla quantità e al momento del consumo. Eventuali prove devono essere raccolte.
 
@@ -315,7 +315,7 @@ L’USTRA può revocare il riconoscimento definitivo di un laboratorio segnatame
 
 ###### Art. 31 Riconoscimento quale capo di laboratorio
 
-<sup>1</sup> L’USTRA riconosce quale capo di laboratorio e quale suo sostituto chi è titolare di un diploma di una scuola universitaria o di una scuola universitaria professionale segnatamente in chimica, biochimica o farmacia, e vanta una particolare esperienza nel corrispondente campo specifico (analisi dell’alcolemia, tossicologia forense).[^25]
+<sup>1</sup> L’USTRA riconosce quale capo di laboratorio e quale suo sostituto chi è titolare di un diploma di una scuola universitaria o di una scuola universitaria professionale segnatamente in chimica, biochimica o farmacia, e vanta una particolare esperienza nel corrispondente campo specifico (analisi dell’alcolemia, tossicologia forense).[^26]
 
 <sup>2</sup> La domanda di riconoscimento deve essere corredata di un curriculum vitae e da una documentazione sulle attività professionali svolte.
 
@@ -337,13 +337,13 @@ L’USTRA può revocare il riconoscimento definitivo di un laboratorio segnatame
 
 <sup>3</sup> I laboratori devono garantire agli ispettori il libero accesso a locali, apparecchi, documenti e registri, nonché fornire informazioni su metodi, apparecchi e misure interne volte a incrementare la qualità.
 
-<sup>4</sup> Se un laboratorio è accreditato dal servizio d’accreditamento svizzero di cui all’articolo 5 dell’ordinanza del 17 giugno 1996[^26] sull’accreditamento e sulla designazione, non vengono effettuati audit ai sensi del capoverso 1. Il laboratorio deve tuttavia presentare una lista di controllo dopo ogni audit conformemente alle istruzioni dell’USTRA. Sono fatti salvi gli audit supplementari organizzati dall’USTRA in caso di indizi di irregolarità.
+<sup>4</sup> Se un laboratorio è accreditato dal servizio d’accreditamento svizzero di cui all’articolo 5 dell’ordinanza del 17 giugno 1996[^27] sull’accreditamento e sulla designazione, non vengono effettuati audit ai sensi del capoverso 1. Il laboratorio deve tuttavia presentare una lista di controllo dopo ogni audit conformemente alle istruzioni dell’USTRA. Sono fatti salvi gli audit supplementari organizzati dall’USTRA in caso di indizi di irregolarità.
 
 ## Sezione 6: Prova della presenza di sostanze stupefacenti
 
 ###### Art. 34
 
-La presenza delle sostanze stupefacenti di cui all’articolo 2 capoverso 2 dell’ordinanza del 13 novembre 1962[^27] sulle norme della circolazione stradale è provata se i valori nel sangue raggiungono o superano i seguenti limiti:
+La presenza delle sostanze stupefacenti di cui all’articolo 2 capoverso 2 dell’ordinanza del 13 novembre 1962[^28] sulle norme della circolazione stradale è provata se i valori nel sangue raggiungono o superano i seguenti limiti:
 
 - a. THC 1,5 µg/L
 - b. morfina libera 15 µg/L
@@ -384,13 +384,13 @@ I Cantoni trasmettono alla banca dati centrale dell’USTRA (art. 47 cpv. 1 OCCS
 
 In caso di infrazione alle norme sul trasporto di persone e sull’omologazione come impresa di trasporto stradale, le notifiche sono fatte mediante i moduli rilasciati dall’Ufficio federale dei trasporti. Nei casi restanti, all’Ufficio federale dei trasporti è trasmessa una copia del rapporto di denuncia presentato all’autorità istruttoria.
 
-# Capitolo 9: Disposizioni finali[^28]
+# Capitolo 9: Disposizioni finali[^29]
 
-###### Art. 38a[^29] Disposizione transitoria della modifica del 7 novembre 2011
+###### Art. 38a[^30] Disposizione transitoria della modifica del 7 novembre 2011
 
-Gli apparecchi di rilevazione dell’alcolemia che, secondo l’OMAA[^30], possono essere immessi sul mercato secondo il diritto previgente fino al 31 dicembre 2012 devono soddisfare i requisiti di cui all’articolo 17 capoversi 2 e 3 del diritto previgente[^31].
+Gli apparecchi di rilevazione dell’alcolemia che, secondo l’OMAA[^31], possono essere immessi sul mercato secondo il diritto previgente fino al 31 dicembre 2012 devono soddisfare i requisiti di cui all’articolo 17 capoversi 2 e 3 del diritto previgente[^32].
 
-###### Art. 39 Entrata in vigore[^32]
+###### Art. 39 Entrata in vigore[^33]
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
 
@@ -398,15 +398,15 @@ Allegato 1
 
 (art. 8 cpv. 1 lett. h)
 
-# Margine di sicurezza per controlli effettuati <br>da un veicolo inseguitore
+# Margine di sicurezza per controlli effettuati da un veicolo inseguitore
 
 | Metodo di misurazione |  |  | Margine di sicurezza* per un tratto di misurazione di almeno: |  |  |  |
 |---|---|---|---|---|---|---|
 |  |  |  | 200 m | 500 m | 1000m | 2000 m |
-| Indicatore di velocità con<br>calcolatore | Distanza costante | Valore medio su tutta la lunghezza del tratto di misurazione o finestra di misurazione in linea per stabilire il percorso più rapido su tutta la lunghezza del tratto. | – | 15 | 10 | 8 |
-|  | Distanza<br>libera | Valore medio su tutta la lunghezza del tratto di misurazione. Distanza variabile, maggiore alla fine rispetto all’inizio della misurazione. | – | – | 8 | 6 |
-| Indicatore di velocità con calcolatore e<br>video | Distanza costante | Valore medio su tutta la lunghezza del tratto di misurazione o finestra di misurazione in linea per stabilire il percorso più rapido su tutta la lunghezza del tratto. | 15 | 10 | 8 | 6 |
-|  | Distanza<br>libera | Valore medio su tutta la lunghezza del tratto di misurazione. Distanza variabile, maggiore alla fine rispetto all’inizio della misurazione. | 15 | 10 | 8 | 6 |
+| Indicatore di velocità con calcolatore | Distanza costante | Valore medio su tutta la lunghezza del tratto di misurazione o finestra di misurazione in linea per stabilire il percorso più rapido su tutta la lunghezza del tratto. | – | 15 | 10 | 8 |
+|  | Distanza libera | Valore medio su tutta la lunghezza del tratto di misurazione. Distanza variabile, maggiore alla fine rispetto all’inizio della misurazione. | – | – | 8 | 6 |
+| Indicatore di velocità con calcolatore e video | Distanza costante | Valore medio su tutta la lunghezza del tratto di misurazione o finestra di misurazione in linea per stabilire il percorso più rapido su tutta la lunghezza del tratto. | 15 | 10 | 8 | 6 |
+|  | Distanza libera | Valore medio su tutta la lunghezza del tratto di misurazione. Distanza variabile, maggiore alla fine rispetto all’inizio della misurazione. | 15 | 10 | 8 | 6 |
 |  | Secondo i punti fissi | Cronometraggio del percorso. Valore medio su tutta la lunghezza del tratto di misurazione. Distanza variabile. | – | 10 | 8 | 6 |
 | * In caso di velocità rilevata inferiore o uguale a 100 km/h, la deduzione del margine di sicurezza è effettuata in km/h; in caso di velocità rilevata superiore a 100 km/h la deduzione del margine di sicurezza è effettuata in percentuale. |  |  |  |  |  |  |
 
@@ -414,7 +414,7 @@ Allegato 2
 
 (art. 22 cpv. 1 e 26 cpv. 1)
 
-# Rapporto in caso di sospetta inabilità alla guida<br>(in particolare per assunzione di alcol, stupefacenti o medicinali o per spossatezza) e conferma dell’ordine di prelievo<br>del sangue/delle urine
+# Rapporto in caso di sospetta inabilità alla guida (in particolare per assunzione di alcol, stupefacenti o medicinali o per spossatezza) e conferma dell’ordine di prelievo del sangue/delle urine
 
 | 1 | Generalità |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
@@ -456,14 +456,14 @@ Allegato 2
 |  | 1<sup>a</sup> misurazione: ……....... | mg/l | Ora: ……………………………… |  |  |  |  |
 |  | 2<sup>a</sup> misurazione: ……....... | mg/l | Ora: ………………………… |  |  |  |  |
 |  | Riconoscimento dell’accertamento etilometrico |  |  |  |  |  |  |
-|  | [tab]*Nota:*[tab]Il sottoscritto può riconoscere il valore più basso delle misurazioni etilometriche nei seguenti casi:a. se era alla guida di un veicolo a motore: per valori pari o superiori a 0,25 ma inferiori a 0,40 mg/l;b. se è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2*a* capoverso 1 ONC: per valori pari o superiori a 0,05 ma inferiori a 0,40 mg/l;c. se era alla guida di un veicolo senza motore o di un ciclomotore: per valori pari o superiori a 0,25 ma inferiori a 0,55 mg/l. |  |  |  |  |  |  |
-|  | Informazione sulle conseguenze del riconoscimento dei risultati:[tab]Il riconoscimento del valore più basso misurato ha valenza probatoria. Il rilevamento della presenza di alcol nell’aria espirata comporta l’avvio di un procedimento amministrativo (revoca della licenza, ammonimento o divieto di guidare) e penale (multa). |  |  |  |  |  |  |
+|  | Nota: Il sottoscritto può riconoscere il valore più basso delle misurazioni etilometriche nei seguenti casi:a. se era alla guida di un veicolo a motore: per valori pari o superiori a 0,25 ma inferiori a 0,40 mg/l;b. se è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2*a* capoverso 1 ONC: per valori pari o superiori a 0,05 ma inferiori a 0,40 mg/l;c. se era alla guida di un veicolo senza motore o di un ciclomotore: per valori pari o superiori a 0,25 ma inferiori a 0,55 mg/l. |  |  |  |  |  |  |
+|  | Informazione sulle conseguenze del riconoscimento dei risultati: Il riconoscimento del valore più basso misurato ha valenza probatoria. Il rilevamento della presenza di alcol nell’aria espirata comporta l’avvio di un procedimento amministrativo (revoca della licenza, ammonimento o divieto di guidare) e penale (multa). |  |  |  |  |  |  |
 |  | Riconoscimento |  |  |  |  |  |  |
 |  | Misurazione riconosciuta | si □ | no □ |  |  |  |  |
 |  | Luogo, data: | Firma: |  |  |  |  |  |
 |  | ………………………… | ………………………………………………… |  |  |  |  |  |
 | 10.2 | Accertamento con etilometro probatorio |  |  |  |  |  |  |
-|  | Numero di serie dello strumento:…………………………………………… |  |  |  |  |  |  |
+|  | Numero di serie dello strumento: …………………………………………… |  |  |  |  |  |  |
 |  | Misurazione:…………… | mg/l | Data e ora:…...……………………… |  |  |  |  |
 | 11 | Stupefacenti, analisi preliminare |  |  |  |  |  |  |
 |  | no | si | Ora: |  |  |  |  |
@@ -509,7 +509,7 @@ Allegato 3
 
 (art. 22 cpv. 3 e 26 cpv. 3)
 
-# Rapporto sull’esame medico relativo all’assunzione di alcol,<br>stupefacenti o medicamenti
+# Rapporto sull’esame medico relativo all’assunzione di alcol, stupefacenti o medicamenti
 
 | 1 | Generalità |  |  |  |  |
 |---|---|---|---|---|---|
@@ -555,7 +555,7 @@ Allegato 3
 |  | nessuna anomalia | arrossato | perforato |  |  |
 | 84 | Bocca: |  |  |  |  |
 |  | Odore di alcol | odore di cannabis |  |  |  |
-| 85 | Sintomi di crisi<br>d’astinenza: |  |  |  |  |
+| 85 | Sintomi di crisi d’astinenza: |  |  |  |  |
 |  | no | sì, quali? |  |  |  |
 | 86 | Occhi: |  |  |  |  |
 |  | movimenti normali | sì | no |  |  |
@@ -599,9 +599,11 @@ Allegato 3
 
 Va a:
 
-- [tab] Originale all’autorità penale
-- [tab] Copia all’autorità incaricata delle misure amministrative
-- [tab] Copia al laboratorio incaricato di effettuare le analisi del sangue e delle urine
+Originale all’autorità penale
+
+Copia all’autorità incaricata delle misure amministrative
+
+Copia al laboratorio incaricato di effettuare le analisi del sangue e delle urine
 
 Allegato 4
 
@@ -625,18 +627,12 @@ Allegato 4
 | 7*a*. | Numero della licenza di trasporto: |  |  |  |  |  |
 | 8. | Nazionalità: |  |  |  |  |  |
 | 9. | Conducente: |  |  |  |  |  |
-| <sup>1</sup>Gli «autocarri» sono autoveicoli pesanti (oltre 3,50 t) per il trasporto di cose (classi N<sub>2</sub> o N<sub>3</sub>). |  |  |  |  |  |  |
-| <sup>2</sup>I «trattori a sella pesanti» sono autoveicoli costruiti per trainare semirimorchi con un peso garantito superiore a 3,50 t (classi N<sub>2</sub> e N<sub>3</sub>). |  |  |  |  |  |  |
-| <sup>3</sup> I «rimorchi» sono veicoli senza dispositivo di propulsione proprio, costruiti per essere trainati da altri veicoli, ai quali sono accoppiati in modo snodato mediante un idoneo dispositivo di agganciamento (i carrelli di sostegno non sono considerati rimorchi). I «rimorchi per il trasporto di cose» sono rimorchi muniti di ponte di carico, di cisterne o di altri spazi destinati al trasporto di cose. Essi sono suddivisi nelle classi seguenti:a. «classe O1» Rimorchi con un peso garantito di al massimo 0,75 t;b. ««classe O2» Rimorchi con un peso garantito di oltre 0,75 t fino al massimo 3,50 t;c. «classe O3» Rimorchi con un peso garantito di oltre 3,50 t fino al massimo 10 t;d. «classe O4» Rimorchi con un peso garantito di oltre 10 t. |  |  |  |  |  |  |
-| <sup>4</sup>I «semirimorchi» sono rimorchi agganciati a un veicolo a motore (trattore a sella) in modo tale che poggiano parzialmente su quest’ultimo. Una parte essenziale del peso del rimorchio e del suo carico grava sul veicolo trattore |  |  |  |  |  |  |
-| <sup>5</sup> Combinazione di un autoveicolo di trasporto e un rimorchio |  |  |  |  |  |  |
-| <sup>6</sup>L’«autoarticolato» è la combinazione di un trattore a sella e di un semirimorchio. |  |  |  |  |  |  |
-| <sup>7</sup>Gli «autobus» sono autoveicoli pesanti per il trasporto di persone con oltre nove posti a sedere, compreso quello del conducente (classe M<sub>2</sub> oltre 3,50 t o M<sub>3</sub>). |  |  |  |  |  |  |
+| <sup>1</sup> Gli «autocarri» sono autoveicoli pesanti (oltre 3,50 t) per il trasporto di cose (classi N<sub>2</sub> o N<sub>3</sub>).<sup>2</sup> I «trattori a sella pesanti» sono autoveicoli costruiti per trainare semirimorchi con un peso garantito superiore a 3,50 t (classi N<sub>2</sub> e N<sub>3</sub>).<sup>3</sup> I «rimorchi» sono veicoli senza dispositivo di propulsione proprio, costruiti per essere trainati da altri veicoli, ai quali sono accoppiati in modo snodato mediante un idoneo dispositivo di agganciamento (i carrelli di sostegno non sono considerati rimorchi). I «rimorchi per il trasporto di cose» sono rimorchi muniti di ponte di carico, di cisterne o di altri spazi destinati al trasporto di cose. Essi sono suddivisi nelle classi seguenti:a. «classe O1» Rimorchi con un peso garantito di al massimo 0,75 t;b. ««classe O2» Rimorchi con un peso garantito di oltre 0,75 t fino al massimo 3,50 t;c. «classe O3» Rimorchi con un peso garantito di oltre 3,50 t fino al massimo 10 t;d. «classe O4» Rimorchi con un peso garantito di oltre 10 t.<sup>4</sup> I «semirimorchi» sono rimorchi agganciati a un veicolo a motore (trattore a sella) in modo tale che poggiano parzialmente su quest’ultimo. Una parte essenziale del peso del rimorchio e del suo carico grava sul veicolo trattore<sup>5</sup> Combinazione di un autoveicolo di trasporto e un rimorchio<sup>6</sup> L’«autoarticolato» è la combinazione di un trattore a sella e di un semirimorchio.<sup>7</sup> Gli «autobus» sono autoveicoli pesanti per il trasporto di persone con oltre nove posti a sedere, compreso quello del conducente (classe M<sub>2</sub> oltre 3,50 t o M<sub>3</sub>). |  |  |  |  |  |  |
 | 10. | Punti controllati | controllato | non<br>controllato | non<br>conforme |  |  |
-|  | a) | Impianto di frenatura e suoi<br>componenti | ◻ | ◻ | ◻ |  |
+|  | a) | Impianto di frenatura e suoi componenti | ◻ | ◻ | ◻ |  |
 |  | b) | Impianto di scarico | ◻ | ◻ | ◻ |  |
 |  | c) | Opacità dei fumi (diesel) | ◻ | ◻ | ◻ |  |
-|  | d) | Emissioni gassose (benzina,<br>gas naturale o gas di petrolio liquefatto) | ◻ | ◻ | ◻ |  |
+|  | d) | Emissioni gassose (benzina, gas naturale o gas di petrolio liquefatto) | ◻ | ◻ | ◻ |  |
 |  | e) | Sistema di sterzo | ◻ | ◻ | ◻ |  |
 |  | f) | Luci e dispositivi di illuminazione e di segnalazione | ◻ | ◻ | ◻ |  |
 |  | g) | Ruote/pneumatici | ◻ | ◻ | ◻ |  |
@@ -646,7 +642,7 @@ Allegato 4
 |  | k) | Limitatore di velocità<br>(montaggio e funzione) | ◻ | ◻ | ◻ |  |
 |  | l) | Perdita di carburante e/o olio | ◻ | ◻ | ◻ |  |
 | 11. | Esito del controllo |  |  |  |  |  |
-|  | Sospensione dell’uso del veicolo che presenta difetti gravi; l’utilizzazione del veicolo è provvisoriamente vietata | ◻ |  |  |  |  |
+|  | Sospensione dell’uso del veicolo che presenta difetti gravi; <br>l’utilizzazione del veicolo è provvisoriamente vietata | <br>◻ |  |  |  |  |
 | 12. | Varie, osservazioni |  |  |  |  |  |
 | 13. | Autorità, agente o ispettore addetto al controllo |  |  |  |  |  |
 | Firma dell’autorità, dell’agente o dell’ispettore addetto al controllo. |  |  |  |  |  |  |
@@ -673,22 +669,22 @@ Allegato 5
 | Documenti di bordo |  |  |  |  |  |
 | 13. | Documento di trasporto: | ◻ controllato | ◻ OMD | ◻ notifica | ◻ non applicabile |
 | 14. | Istruzioni scritte: | ◻ controllato | ◻ OMD | ◻ notifica | ◻ non applicabile |
-| 15. | Accordo bilaterale/multilaterale,<br>autorizzazione nazionale: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
+| 15. | Accordo bilaterale/multilaterale, autorizzazione nazionale: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 16. | Certificato di omologazione dei veicoli: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 17. | Certificato di formazione del conducente: | ◻ controllato | ◻ OMD | ◻ notifica | ◻ non applicabile |
 | Operazione di trasporto |  |  |  |  |  |
-| 18. | Merce autorizzata per il<br>trasporto: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
-| 19. | Veicolo autorizzato per il<br>trasporto: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
-| 20. | Merce autorizzata alla rinfusa, <br>in imballaggio, in cisterna: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
+| 18. | Merce autorizzata per il trasporto: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
+| 19. | Veicolo autorizzato per il trasporto: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
+| 20. | Merce autorizzata alla rinfusa, in imballaggio, in cisterna: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 21. | Divieto di carico misto: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 22. | Carico/fissaggio del carico<sup>3</sup>: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 23. | Fuga di materia o danneggiamento dei colli<sup>3</sup>: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
-| 24. | Imballaggio/cisterna <br>verificato/codificato<sup>2 3</sup>: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
+| 24. | Imballaggio/cisterna verificato/codificato<sup>2 3</sup>: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 25. | N. ONU e etichette di pericolo sull’imballaggio: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 26. | Etichetta sulla cisterna/sul veicolo: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 27. | Marcatura dell’unità di trasporto (targa arancione/temperatura elevata): | ◻ controllato | ◻ OMD | ◻ notifica | ◻ non applicabile |
 | Equipaggiamento |  |  |  |  |  |
-| 28. | Restante attrezzatura <br>(Parte 8 ADR): | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
+| 28. | Restante attrezzatura (Parte 8 ADR): | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 29. | Attrezzatura supplementare secondo prescrizione speciale: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 30. | Attrezzatura secondo istruzioni scritte: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 31. | Estintori: | ◻ controllato | ◻ OMD | ◻ notifica | ◻ non applicabile |
@@ -697,45 +693,44 @@ Allegato 5
 | 33. | Responsabilità civile aumentata: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | 34. | Guida sulla corsia di sinistra in una galleria indicata con il segnale «galleria»: | ◻ controllato |  | ◻ notifica | ◻ non applicabile |
 | Indicazioni supplementari |  |  |  |  |  |
-| 35. | Se del caso, categoria di rischio più rilevante in<br>relazione alle infrazioni constatate: | ◻ Cat. I | ◻ Cat. II | ◻ Cat. III |  |
-| 36. | Sanzione per infrazioni<br>constatate: | ◻ ammonimento | ◻) multa (OMD) | ◻ altro (denuncia) |  |
+| 35. | Se del caso, categoria di rischio più rilevante in relazione alle infrazioni constatate: | ◻ Cat. I | ◻ Cat. II | ◻ Cat. III |  |
+| 36. | Sanzione per infrazioni constatate: | ◻ ammonimento | ◻ multa (OMD) | ◻ altro (denuncia) |  |
 | 37. | Fermato: |  | ◻ Sì | ◻ No |  |
 | 38. | Osservazioni: |  |  |  |  |
 | 39. | Ora/fine del controllo: |  |  |  |  |
 | 40. | Autorità di controllo/ispettore:<br>(timbro, firma + sigla) |  |  |  |  |
-| <sup>1</sup> Da compilare solo se pertinente ai fini di un’infrazione |  |  |  |  |  |
-| <sup>2</sup> Da inserire alla voce «osservazioni» nel caso di servizi di trasporto groupage |  |  |  |  |  |
-| <sup>3</sup>Verifica delle infrazioni visibili |  |  |  |  |  |
+| <sup>1</sup> Da compilare solo se pertinente ai fini di un’infrazione<sup>2</sup> Da inserire alla voce «osservazioni» nel caso di servizi di trasporto groupage<sup>3</sup> Verifica delle infrazioni visibili |  |  |  |  |  |
 
-[^1]: RS 741.013
-[^2]: Nuovo testo giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241).
-[^3]: RS 941.210
-[^4]: Abrogato dal n. I dell’O dell’USTRA del 7 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5645).
-[^5]: [RU 1972 734, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291 n. II, 2013 4669. RU 2017 6559 all. n. I]. Vedi ora: art. 3 cpv. 2 della L del 18 marzo 2016 sulle multe disciplinari (RS 314.1).
-[^6]: Nuova espr. giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241)). Di detta mod. é tenuto conto in tutto il presente testo
-[^7]: Nuovo testo giusta il n. I dell’O dell’USTRA del 3 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 4675).
-[^8]: Introdotta dal n. I dell’O dell’USTRA del 3 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 4675).
+[^1]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^2]: RS 741.013
+[^3]: Nuovo testo giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241).
+[^4]: RS 941.210
+[^5]: Abrogato dal n. I dell’O dell’USTRA del 7 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5645).
+[^6]: [RU 1972 734; 1996 1075; 2006 3545 art. 44 n. 4; 2012 6291 n. II; 2013 4669. RU 2017 6559 all. n. I]. Vedi ora: art. 3 cpv. 2 della L del 18 marzo 2016 sulle multe disciplinari (RS 314.1).
+[^7]: Nuova espr. giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241)). Di detta mod. é tenuto conto in tutto il presente testo
+[^8]: Nuovo testo giusta il n. I dell’O dell’USTRA del 3 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 4675).
 [^9]: Introdotta dal n. I dell’O dell’USTRA del 3 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 4675).
 [^10]: Introdotta dal n. I dell’O dell’USTRA del 3 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 4675).
-[^11]: Nuovo testo giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241).
+[^11]: Introdotta dal n. I dell’O dell’USTRA del 3 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 4675).
 [^12]: Nuovo testo giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241).
-[^13]: RS 741.41
-[^14]: Nuovo testo giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241).
-[^15]: Nuovo testo giusta il n. I dell’O dell’USTRA del 16 ott. 2019, in vigore dal 1° mar. 2020 (RU 2019 3357).
-[^16]: Abrogato dal n. I dell’O dell’USTRA del 16 ott. 2019, con effetto dal 1° mar. 2020 (RU 2019 3357).
-[^17]: Nuova espr. giusta il n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591). Di detta mod. é tenuto conto in tutto il presente testo.
-[^18]: Abrogati dal n. I dell’O dell’USTRA del 7 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5645).
-[^19]: Nuovo testo giusta il n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591).
+[^13]: Nuovo testo giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241).
+[^14]: RS 741.41
+[^15]: Nuovo testo giusta il n. I dell’O dell’USTRA del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 241).
+[^16]: Nuovo testo giusta il n. I dell’O dell’USTRA del 16 ott. 2019, in vigore dal 1° mar. 2020 (RU 2019 3357).
+[^17]: Abrogato dal n. I dell’O dell’USTRA del 16 ott. 2019, con effetto dal 1° mar. 2020 (RU 2019 3357).
+[^18]: Nuova espr. giusta il n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591). Di detta mod. é tenuto conto in tutto il presente testo.
+[^19]: Abrogati dal n. I dell’O dell’USTRA del 7 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5645).
 [^20]: Nuovo testo giusta il n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591).
 [^21]: Nuovo testo giusta il n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591).
-[^22]: RS 941.210.4
-[^23]: Nuova espressione giusta il n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591).
-[^24]: Introdotto dal n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591).
-[^25]: Nuovo testo giusta il n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5645).
-[^26]: RS 946.512
-[^27]: RS 741.11
-[^28]: Nuovo testo giusta il n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5645).
-[^29]: Introdotto dal n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5645).
-[^30]: RS 941.210.4
-[^31]: RU 2008 2447
-[^32]: Introdotto dal n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5645).
+[^22]: Nuovo testo giusta il n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591).
+[^23]: RS 941.210.4
+[^24]: Nuova espressione giusta il n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591).
+[^25]: Introdotto dal n. I dell’O dell’USTRA del 30 lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2591).
+[^26]: Nuovo testo giusta il n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5645).
+[^27]: RS 946.512
+[^28]: RS 741.11
+[^29]: Nuovo testo giusta il n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5645).
+[^30]: Introdotto dal n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5645).
+[^31]: RS 941.210.4
+[^32]: RU 2008 2447
+[^33]: Introdotto dal n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5645).
