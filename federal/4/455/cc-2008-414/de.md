@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20170501/de/xml/fedlex-data-admin-ch-eli-cc-2008-414-20170501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-414-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Tierschutzgesetz
 
 (TSchG)
 
-vom 16. Dezember 2005 (Stand am 1. Mai 2017)
+vom 16. Dezember 2005 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -338,7 +338,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 ###### Art. 27[^35] Widerhandlungen im Verkehr mit Tieren und Tierprodukten
 
-<sup>1</sup> …[^36]
+<sup>1</sup> ...[^36]
 
 <sup>2</sup> Mit Busse bis zu 20 000 Franken wird bestraft, wer im Verkehr mit Tieren und Tierprodukten Bedingungen, Einschränkungen oder Verbote nach Artikel 14 vorsätzlich missachtet. Versuch, Gehilfenschaft und Anstiftung sind strafbar. Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse.
 
@@ -374,11 +374,11 @@ Artikel 6 des Bundesgesetzes vom 22. März 1974[^42] über das Verwaltungsstrafr
 
 <sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^44] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^45] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+<sup>2</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^44] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^45] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit (BAZG) die Widerhandlungen.[^46]
 
-<sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+<sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt das BAZG die Widerhandlungen.[^47]
 
-<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^46] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^47], das Tierseuchengesetz vom 1. Juli 1966[^48], das Jagdgesetz vom 20. Juni 1986[^49] oder das Bundesgesetz vom 21. Juni 1991[^50] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^51]
+<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^48] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^49], das Tierseuchengesetz vom 1. Juli 1966[^50], das Jagdgesetz vom 20. Juni 1986[^51] oder das Bundesgesetz vom 21. Juni 1991[^52] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^53]
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -386,23 +386,23 @@ Artikel 6 des Bundesgesetzes vom 22. März 1974[^42] über das Verwaltungsstrafr
 
 ###### Art. 32 Vollzug durch Bund und Kantone
 
-<sup>1</sup> Der Bundesrat erlässt die Vollzugsvorschriften. Er kann das BLV ermächtigen, Ausführungsvorschriften technischer Art zu erlassen.[^52]
+<sup>1</sup> Der Bundesrat erlässt die Vollzugsvorschriften. Er kann das BLV ermächtigen, Ausführungsvorschriften technischer Art zu erlassen.[^54]
 
 <sup>2</sup> Der Vollzug obliegt den Kantonen, sofern das Gesetz nichts anderes vorsieht. Sie können den Vollzug regionalisieren.
 
-<sup>2bis</sup> Der Bundesrat kann die Kantone verpflichten, den Bund über Vollzugsmassnahmen und über Kontroll- und Untersuchungsergebnisse zu informieren.[^53]
+<sup>2bis</sup> Der Bundesrat kann die Kantone verpflichten, den Bund über Vollzugsmassnahmen und über Kontroll- und Untersuchungsergebnisse zu informieren.[^55]
 
 <sup>3</sup> Der Bundesrat bestimmt, in welchem Umfang die Tierhaltungen kontrolliert werden müssen, und wie die Durchführung der Tierversuche überwacht werden muss. Die Kontrolle der Tierhaltungsbetriebe und die entsprechenden Datenerhebungen müssen mit den Kontrollen koordiniert werden, welche in der Gesetzgebung über Landwirtschaft, Tierseuchen und Lebensmittel verlangt werden.
 
-<sup>4</sup> Der Bundesrat regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.[^54]
+<sup>4</sup> Der Bundesrat regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.[^56]
 
-<sup>5</sup> Die Durchführung des Bewilligungsverfahrens nach Artikel 7 Absatz 2 und die Überwachung der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen sind Sache des Bundes.[^55]
+<sup>5</sup> Die Durchführung des Bewilligungsverfahrens nach Artikel 7 Absatz 2 und die Überwachung der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen sind Sache des Bundes.[^57]
 
-###### Art. 32a[^56] Internationale Zusammenarbeit
+###### Art. 32a[^58] Internationale Zusammenarbeit
 
 Der Bundesrat kann völkerrechtliche Verträge abschliessen über die Ausbildung, die Durchführung von Kontrollen und den Informationsaustausch im Bereich des Tierschutzes.
 
-###### Art. 32b[^57] Einsprache
+###### Art. 32b[^59] Einsprache
 
 <sup>1</sup> Verfügungen des BLV können mit Einsprache angefochten werden.
 
@@ -422,11 +422,11 @@ Die Kantone errichten je eine Fachstelle unter der Verantwortung der Kantonstier
 
 ###### Art. 35 Eidgenössische Kommission für Tierversuche
 
-<sup>1</sup> Der Bundesrat bestellt eine aus Fachleuten zusammengesetzte Kommission für Tierversuche. Diese berät das BLV und steht den Kantonen für Grundsatzfragen und für umstrittene Fälle zur Verfügung.[^58]
+<sup>1</sup> Der Bundesrat bestellt eine aus Fachleuten zusammengesetzte Kommission für Tierversuche. Diese berät das BLV und steht den Kantonen für Grundsatzfragen und für umstrittene Fälle zur Verfügung.[^60]
 
 <sup>2</sup> Die Eidgenössische Kommission für Tierversuche arbeitet mit der Eidgenössischen Ethikkommission für die Biotechnologie im Ausserhumanbereich zusammen.
 
-###### Art. 35a[^59] Prüfungskommissionen
+###### Art. 35a[^61] Prüfungskommissionen
 
 <sup>1</sup> Der Bundesrat kann Prüfungskommissionen ernennen, die Prüfungen durchführen von Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.
 
@@ -436,7 +436,7 @@ Die Kantone errichten je eine Fachstelle unter der Verantwortung der Kantonstier
 
 ###### Art. 36 Tierversuchsstatistik
 
-Das BLV veröffentlicht jährlich eine Statistik über sämtliche in der Schweiz durchgeführten Tierversuche.[^60] Sie informiert die Öffentlichkeit über Fragen betreffend Tierversuche und über gentechnische Veränderungen an Tieren.
+Das BLV veröffentlicht jährlich eine Statistik über sämtliche in der Schweiz durchgeführten Tierversuche.[^62] Sie informiert die Öffentlichkeit über Fragen betreffend Tierversuche und über gentechnische Veränderungen an Tieren.
 
 ###### Art. 37 Zielvereinbarung
 
@@ -456,7 +456,7 @@ Die mit dem Vollzug dieses Gesetzes beauftragten Behörden haben Zutritt zu den 
 
 ###### Art. 40 Oberaufsicht des Bundes
 
-Die Oberaufsicht des Bundes über den Vollzug dieses Gesetzes durch die Kantone obliegt dem Eidgenössischen Departement des Innern[^61].
+Die Oberaufsicht des Bundes über den Vollzug dieses Gesetzes durch die Kantone obliegt dem Eidgenössischen Departement des Innern[^63].
 
 ###### Art. 41 Gebühren
 
@@ -482,7 +482,7 @@ Die Kantone sind ermächtigt, Gebühren zu erheben für:
 
 ###### Art. 43 Aufhebung bisherigen Rechts
 
-Das Tierschutzgesetz vom 9. März 1978[^62] wird aufgehoben.
+Das Tierschutzgesetz vom 9. März 1978[^64] wird aufgehoben.
 
 ###### Art. 44 Übergangsbestimmung zu Art. 16
 
@@ -490,13 +490,13 @@ Die chirurgische Kastration von Ferkeln ohne Schmerzausschaltung ist ab 1. Janua
 
 ###### Art. 45 Übergangsbestimmung zum Rechtsschutz
 
-Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^63] wird der Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt: Die Rekurskommission EVD beurteilt Beschwerden gegen Verfügungen des BLV.
+Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^65] wird der Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt: Die Rekurskommission EVD beurteilt Beschwerden gegen Verfügungen des BLV.
 
-###### Art. 45a[^64] Koordinationsbestimmung
+###### Art. 45a[^66] Koordinationsbestimmung
 
-Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^65] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 15. Juni 2012 des TSchG zuerst in Kraft tritt, werden die Artikel 27 Absatz 1, 31 sowie 32 Absatz 5 TSchG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
+Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^67] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 15. Juni 2012 des TSchG zuerst in Kraft tritt, werden die Artikel 27 Absatz 1, 31 sowie 32 Absatz 5 TSchG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
 
-…*[^66]*
+...*[^68]*
 
 ## 3. Abschnitt: Referendum und Inkrafttreten
 
@@ -504,11 +504,11 @@ Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^65] über den Verkehr
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es wird im Bundesblatt veröffentlicht, erst wenn die Volksinitiative «für einen zeitgemässen Tierschutz (Tierschutz-Ja!)» zurückgezogen oder abgelehnt wird[^67].
+<sup>2</sup> Es wird im Bundesblatt veröffentlicht, erst wenn die Volksinitiative «für einen zeitgemässen Tierschutz (Tierschutz-Ja!)» zurückgezogen oder abgelehnt wird[^69].
 
 <sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. September 2008[^68]
+Datum des Inkrafttretens: 1. September 2008[^70]
 
 [^1]: SR 101
 [^2]: BBl 2003 657
@@ -555,26 +555,28 @@ Datum des Inkrafttretens: 1. September 2008[^68]
 [^43]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Okt. 2013 (AS 2012 6279; BBl 2011 7055). Siehe auch Art. 45a hiernach.
 [^44]: SR 631.0
 [^45]: SR 641.20
-[^46]: SR 453
-[^47]: SR 817.0
-[^48]: SR 916.40
-[^49]: SR 922.0
-[^50]: SR 923.0
-[^51]: Fassung gemäss Anhang Ziff. II 2 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^52]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^53]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^54]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^55]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Okt. 2013 (AS 2012 6279; BBl 2011 7055). Siehe auch Art. 45a hiernach.
-[^56]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^57]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^58]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^46]: Fassung gemäss Ziff. I 11 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^47]: Fassung gemäss Ziff. I 11 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^48]: SR 453
+[^49]: SR 817.0
+[^50]: SR 916.40
+[^51]: SR 922.0
+[^52]: SR 923.0
+[^53]: Fassung gemäss Anhang Ziff. II 2 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^54]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^55]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^56]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^57]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Okt. 2013 (AS 2012 6279; BBl 2011 7055). Siehe auch Art. 45a hiernach.
+[^58]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^59]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^60]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^61]: Ausdruck gemäss Ziff. I 14 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^62]: [AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3, 2006 2197 Anhang Ziff. 45]
-[^63]: SR 173.32. Dieses Gesetz ist am 1. Jan. 2007 in Kraft getreten.
-[^64]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^65]: BBl 2012 3465
-[^66]: Die Änd. können unter AS 2012 6279 konsultiert werden.
-[^67]: Die Volksinitiative wurde zurückgezogen (siehe BBl 2006 355).
-[^68]: BRB vom 23. April 2008
+[^61]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^62]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^63]: Ausdruck gemäss Ziff. I 14 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^64]: [AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3, 2006 2197 Anhang Ziff. 45]
+[^65]: SR 173.32. Dieses Gesetz ist am 1. Jan. 2007 in Kraft getreten.
+[^66]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^67]: BBl 2012 3465
+[^68]: Die Änd. können unter AS 2012 6279 konsultiert werden.
+[^69]: Die Volksinitiative wurde zurückgezogen (siehe BBl 2006 355).
+[^70]: BRB vom 23. April 2008
