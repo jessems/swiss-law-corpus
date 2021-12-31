@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)"
 short: "StG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Stempelabgaben
 
 (StG)
 
-vom 27. Juni 1973 (Stand am 1. Januar 2020)
+vom 27. Juni 1973 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -475,29 +475,29 @@ Auf Abgabebeträgen, die nach Ablauf der in den Artikeln 11, 20 und 26 geregelte
 
 ### I. Eidgenössische Steuerverwaltung
 
-###### Art. 31
+###### Art. 31[^118]
 
-Die Eidgenössische Steuerverwaltung erlässt für die Erhebung der Stempelabgaben alle Weisungen, Verfügungen und Entscheide, die nicht ausdrücklich einer andern Behörde vorbehalten sind.
+Die Eidgenössische Steuerverwaltung (ESTV) erlässt für die Erhebung der Stempelabgaben alle Weisungen, Verfügungen und Entscheide, die nicht ausdrücklich einer anderen Behörde vorbehalten sind.
 
 ### II. Amtshilfe
 
 ###### Art. 32
 
-<sup>1</sup> Die Steuerbehörden der Kantone, Bezirke, Kreise und Gemeinden und die Eidgenössische Steuerverwaltung unterstützen sich gegenseitig in der Erfüllung ihrer Aufgabe; sie haben sich kostenlos die zweckdienlichen Meldungen zu erstatten, die benötigten Auskünfte zu erteilen und in amtliche Akten Einsicht zu gewähren.
+<sup>1</sup> Die Steuerbehörden der Kantone, Bezirke, Kreise und Gemeinden und die ESTV[^119] unterstützen sich gegenseitig in der Erfüllung ihrer Aufgabe; sie haben sich kostenlos die zweckdienlichen Meldungen zu erstatten, die benötigten Auskünfte zu erteilen und in amtliche Akten Einsicht zu gewähren.
 
 <sup>2</sup> Die Verwaltungsbehörden des Bundes und die andern als die in Absatz 1 genannten Behörden der Kantone, Bezirke, Kreise und Gemeinden sind gegenüber der Eidgenössischen Steuerverwaltung auskunftspflichtig, sofern die verlangten Auskünfte für die Durchführung dieses Gesetzes von Bedeutung sein können. Eine Auskunft darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen, insbesondere die innere oder äussere Sicherheit des Bundes oder der Kantone entgegenstehen, oder die Auskunft die angegangene Behörde in der Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde. Das Post‑, Telefon- und Telegrafengeheimnis ist zu wahren.
 
-<sup>3</sup> Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes entscheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der <br>Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^118]).[^119]
+<sup>3</sup> Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes entscheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der <br>Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^120]).[^121]
 
 <sup>4</sup> Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen sind im Rahmen dieser Aufgaben gleich den Behörden zur Auskunft verpflichtet; Absatz 3 findet sinngemässe Anwendung.
 
-### IIa.[^120] Datenbearbeitung
+### IIa.[^122] Datenbearbeitung
 
 ###### Art. 32a
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung betreibt zur Erfüllung der Aufgaben nach diesem Gesetz ein Informationssystem. Dieses kann besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen enthalten, die steuerrechtlich wesentlich sind.
+<sup>1</sup> Die ESTV betreibt zur Erfüllung der Aufgaben nach diesem Gesetz ein Informationssystem. Dieses kann besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen enthalten, die steuerrechtlich wesentlich sind.
 
-<sup>2</sup> Die Eidgenössische Steuerverwaltung und die Behörden nach Artikel 32 Absatz 1 geben einander die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können. Die Behörden nach Artikel 32 Absätze 2 und 4 geben der Eidgenössischen Steuerverwaltung die Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können.
+<sup>2</sup> Die ESTV und die Behörden nach Artikel 32 Absatz 1 geben einander die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können. Die Behörden nach Artikel 32 Absätze 2 und 4 geben der ESTV die Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können.
 
 <sup>3</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden. Diese Amtshilfe ist kostenlos.
 
@@ -516,7 +516,7 @@ Die Eidgenössische Steuerverwaltung erlässt für die Erhebung der Stempelabgab
 Keine Geheimhaltungspflicht besteht:
 
 - a. bei Leistung von Amtshilfe nach Artikel 32 Absatz 1 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen;
-- b. gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement[^121] im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind.
+- b. gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement[^123] im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind.
 
 ## B. Verfahren
 
@@ -524,70 +524,70 @@ Keine Geheimhaltungspflicht besteht:
 
 ###### Art. 34 Anmeldung als Abgabepflichtiger; Selbstveranlagung
 
-<sup>1</sup> Wer auf Grund dieses Gesetzes abgabepflichtig wird, hat sich unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden.
+<sup>1</sup> Wer auf Grund dieses Gesetzes abgabepflichtig wird, hat sich unaufgefordert bei der ESTV anzumelden.
 
-<sup>2</sup> Der Abgabepflichtige hat der Eidgenössischen Steuerverwaltung bei Fälligkeit der Abgabe (Art. 11, 20, 26) unaufgefordert die vorgeschriebene Abrechnung mit den Belegen einzureichen und gleichzeitig die Abgabe zu entrichten.
+<sup>2</sup> Der Abgabepflichtige hat der ESTV bei Fälligkeit der Abgabe (Art. 11, 20, 26) unaufgefordert die vorgeschriebene Abrechnung mit den Belegen einzureichen und gleichzeitig die Abgabe zu entrichten.
 
-<sup>3</sup> ...[^122]
+<sup>3</sup> ...[^124]
 
 ###### Art. 35 Auskunft des Abgabepflichtigen
 
 <sup>1</sup>
 
-Der Abgabepflichtige hat der Eidgenössischen Steuerverwaltung über alle Tatsachen, die für die Abgabepflicht oder für die Abgabebemessung von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen; er hat insbesondere:
+Der Abgabepflichtige hat der ESTV über alle Tatsachen, die für die Abgabepflicht oder für die Abgabebemessung von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen; er hat insbesondere:
 
 - a. Steuerabrechnungen, Steuererklärungen und Fragebogen vollständig und genau auszufüllen;
 - b. seine Geschäftsbücher ordnungsgemäss zu führen und sie, die Belege und andere Urkunden auf Verlangen beizubringen.
 
 <sup>2</sup> Die Bestreitung der Abgabepflicht entbindet nicht von der Auskunftspflicht.
 
-<sup>3</sup> Wird die Auskunftspflicht bestritten, so trifft die Eidgenössische Steuerverwaltung eine Verfügung.[^123]
+<sup>3</sup> Wird die Auskunftspflicht bestritten, so trifft die ESTV eine Verfügung.[^125]
 
 ###### Art. 36 Auskunft Dritter
 
-<sup>1</sup> Die bei der Gründung oder Kapitalerhöhung einer Gesellschaft oder Genossenschaft mitwirkenden Personen (insbesondere Banken, Notare und Treuhänder) haben der Eidgenössischen Steuerverwaltung auf Verlangen über alle Tatsachen, die für die Abgabepflicht oder für die Bemessung der Emissionsabgabe von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen.
+<sup>1</sup> Die bei der Gründung oder Kapitalerhöhung einer Gesellschaft oder Genossenschaft mitwirkenden Personen (insbesondere Banken, Notare und Treuhänder) haben der ESTV auf Verlangen über alle Tatsachen, die für die Abgabepflicht oder für die Bemessung der Emissionsabgabe von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen.
 
 <sup>2</sup> Wird die Auskunftspflicht bestritten, so findet Artikel 35 Absatz 3 Anwendung.
 
 ###### Art. 37 Überprüfung
 
-<sup>1</sup> Die Erfüllung der Pflicht zur Anmeldung als Abgabepflichtiger sowie die Steuerabrechnungen und -ablieferungen werden von der Eidgenössischen Steuerverwaltung überprüft.
+<sup>1</sup> Die Erfüllung der Pflicht zur Anmeldung als Abgabepflichtiger sowie die Steuerabrechnungen und -ablieferungen werden von der ESTV überprüft.
 
-<sup>2</sup> Die Eidgenössische Steuerverwaltung kann zur Abklärung des Sachverhalts die Geschäftsbücher, die Belege und andere Urkunden des Abgabepflichtigen an Ort und Stelle prüfen.
+<sup>2</sup> Die ESTV kann zur Abklärung des Sachverhalts die Geschäftsbücher, die Belege und andere Urkunden des Abgabepflichtigen an Ort und Stelle prüfen.
 
 <sup>3</sup> Ergibt sich, dass der Abgabepflichtige seinen gesetzlichen Pflichten nicht nachgekommen ist, so ist ihm Gelegenheit zu geben, zu den erhobenen Aussetzungen Stellung zu nehmen.
 
-<sup>4</sup> Lässt sich der Anstand nicht erledigen, so trifft die Eidgenössische Steuerverwaltung einen Entscheid.
+<sup>4</sup> Lässt sich der Anstand nicht erledigen, so trifft die ESTV einen Entscheid.
 
-<sup>5</sup> Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934[^124], bei der Schweizerischen Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen ausschliesslich für die Durchführung der Stempelabgaben verwendet werden. Das Bankgeheimnis ist zu wahren.
+<sup>5</sup> Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934[^126], bei der Schweizerischen Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen ausschliesslich für die Durchführung der Stempelabgaben verwendet werden. Das Bankgeheimnis ist zu wahren.
 
-### II. Entscheide der Eidgenössischen Steuerverwaltung
+### II. Entscheide der ESTV
 
 ###### Art. 38
 
-Die Eidgenössische Steuerverwaltung trifft alle Verfügungen und Entscheide, welche die Abgabeerhebung notwendig macht; sie trifft einen Entscheid insbesondere dann, wenn
+Die ESTV trifft alle Verfügungen und Entscheide, welche die Abgabeerhebung notwendig macht; sie trifft einen Entscheid insbesondere dann, wenn
 
 - a. die Abgabeforderung oder die Mithaftung bestritten wird;
 - b. für einen bestimmten Fall vorsorglich die amtliche Feststellung der Abgabepflicht, der Grundlagen der Abgabebemessung oder der Mithaftung beantragt wird;
 - c. der Abgabepflichtige oder Mithaftende die gemäss Abrechnung geschuldete Abgabe nicht entrichtet.
 
-### III. Einsprache[^125]
+### III. Einsprache[^127]
 
-###### Art. 39 ...[^126]
+###### Art. 39 ...[^128]
 
-<sup>1</sup> Verfügungen und Entscheide der Eidgenössischen Steuerverwaltung können innert 30 Tagen nach der Eröffnung mit Einsprache angefochten werden.
+<sup>1</sup> Verfügungen und Entscheide der ESTV können innert 30 Tagen nach der Eröffnung mit Einsprache angefochten werden.
 
-<sup>2</sup> Die Einsprache ist schriftlich bei der Eidgenössischen Steuerverwaltung einzureichen; sie hat einen bestimmten Antrag zu enthalten und die zu seiner Begründung dienenden Tatsachen anzugeben.
+<sup>2</sup> Die Einsprache ist schriftlich bei der ESTV einzureichen; sie hat einen bestimmten Antrag zu enthalten und die zu seiner Begründung dienenden Tatsachen anzugeben.
 
-<sup>3</sup> Ist gültig Einsprache erhoben worden, so hat die Eidgenössische Steuerverwaltung die Verfügung oder den Entscheid ohne Bindung an die gestellten Anträge zu überprüfen.
+<sup>3</sup> Ist gültig Einsprache erhoben worden, so hat die ESTV die Verfügung oder den Entscheid ohne Bindung an die gestellten Anträge zu überprüfen.
 
 <sup>4</sup> Das Einspracheverfahren ist trotz Rückzug der Einsprache weiterzuführen, wenn Anhaltspunkte dafür vorliegen, dass die Verfügung oder der Entscheid dem Gesetz nicht entspricht.
 
 <sup>5</sup> Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittelbelehrung zu enthalten.
 
-###### Art. 39a[^127]
+###### Art. 39a[^129]
 
-###### Art. 40[^128]
+###### Art. 40[^130]
 
 ### IV. Kosten
 
@@ -596,6 +596,16 @@ Die Eidgenössische Steuerverwaltung trifft alle Verfügungen und Entscheide, we
 <sup>1</sup> Im Veranlagungs- und im Einspracheverfahren werden in der Regel keine Kosten berechnet.
 
 <sup>2</sup> Ohne Rücksicht auf den Ausgang des Verfahrens können die Kosten von Untersuchungsmassnahmen demjenigen auferlegt werden, der sie schuldhaft verursacht hat.
+
+### IVa.[^131] Elektronische Verfahren
+
+###### Art. 41a
+
+<sup>1</sup> Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung.
+
+<sup>2</sup> Die ESTV stellt bei der elektronischen Durchführung von Verfahren die Authentizität und Integrität der übermittelten Daten sicher.
+
+<sup>3</sup> Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die abgabepflichtige Person anerkennen.
 
 ### V. Zwangsvollstreckung
 
@@ -607,39 +617,39 @@ Die Eidgenössische Steuerverwaltung trifft alle Verfügungen und Entscheide, we
 
 ###### Art. 43 Sicherstellung
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung kann Abgaben, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn
+<sup>1</sup> Die ESTV kann Abgaben, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn
 
 - a*.* der Bezug als gefährdet erscheint;
 - b. der Zahlungspflichtige keinen Wohnsitz in der Schweiz hat oder Anstalten trifft, den Wohnsitz in der Schweiz aufzugeben oder sich im Handelsregister löschen zu lassen;
 - c. der Zahlungspflichtige mit der Zahlung der Abgabe in Verzug ist oder wiederholt in Verzug war.
 
-<sup>2</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstaben a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^129]; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.[^130]
+<sup>2</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstaben a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^132]; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.[^133]
 
-<sup>3</sup> Gegen Sicherstellungsverfügungen der Eidgenössischen Steuerverwaltung kann beim Bundesverwaltungsgericht Beschwerde geführt werden.[^131]
+<sup>3</sup> Gegen Sicherstellungsverfügungen der ESTV kann beim Bundesverwaltungsgericht Beschwerde geführt werden.[^134]
 
-<sup>4</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.[^132]
+<sup>4</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.[^135]
 
-<sup>5</sup> ...[^133]
+<sup>5</sup> ...[^136]
 
 ## C. Revision und Erläuterung von Entscheiden
 
 ###### Art. 44
 
-<sup>1</sup> Auf die Revision und die Erläuterung von Entscheiden der Eidgenössischen Steuerverwaltung werden die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^134] sinngemäss angewandt.
+<sup>1</sup> Auf die Revision und die Erläuterung von Entscheiden der ESTV werden die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^137] sinngemäss angewandt.
 
-<sup>2</sup> ...[^135]
+<sup>2</sup> ...[^138]
 
 # Sechster Abschnitt: Strafbestimmungen
 
 ## A. Widerhandlungen
 
-### I. Hinterziehung[^136]
+### I. Hinterziehung[^139]
 
 ###### Art. 45
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines andern, dem Bunde Stempelabgaben vorenthält oder sich oder einem andern auf andere Weise einen unrechtmässigen Abgabevorteil verschafft, wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^137] zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Abgabe oder des unrechtmässigen Vorteils bestraft.[^138]
+<sup>1</sup> Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines andern, dem Bunde Stempelabgaben vorenthält oder sich oder einem andern auf andere Weise einen unrechtmässigen Abgabevorteil verschafft, wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^140] zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Abgabe oder des unrechtmässigen Vorteils bestraft.[^141]
 
-<sup>2–4</sup> ...[^139]
+<sup>2–4</sup> ...[^142]
 
 ### II. Abgabegefährdung
 
@@ -649,14 +659,14 @@ Die Eidgenössische Steuerverwaltung trifft alle Verfügungen und Entscheide, we
 
 - a. der Pflicht zur Anmeldung als Abgabepflichtiger, zur Einreichung von Steuererklärungen, Aufstellungen und Abrechnungen, zur Erteilung von Auskünften und zur Vorlage von Geschäftsbüchern, Registern und Belegen nicht nachkommt;
 - b. in einer Steuererklärung, Aufstellung oder Abrechnung, in einem Antrag auf Befreiung, Rückerstattung, Stundung oder Erlass von Abgaben unwahre Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre Belege über erhebliche Tatsachen vorlegt;
-- c.[^140] als Abgabepflichtiger oder auskunftspflichtiger Dritter unrichtige Auskünfte erteilt;
+- c.[^143] als Abgabepflichtiger oder auskunftspflichtiger Dritter unrichtige Auskünfte erteilt;
 - d. der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher, Register und Belege zuwiderhandelt;
 - e. die ordnungsgemässe Durchführung einer Buchprüfung oder andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht oder
 - f. wahrheitswidrig erklärt, Effektenhändler zu sein oder nach Streichung im Register der Effektenhändler die abgegebenen Erklärungen nicht widerruft,
 
-wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^141] zutrifft, mit Busse bis zu 20 000 Franken bestraft.[^142]
+wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^144] zutrifft, mit Busse bis zu 20 000 Franken bestraft.[^145]
 
-<sup>2</sup> Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe *e* bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches[^143] vorbehalten.
+<sup>2</sup> Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe *e* bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches[^146] vorbehalten.
 
 ### III. Ordnungswidrigkeiten
 
@@ -672,27 +682,27 @@ wird mit Busse bis zu 5000 Franken bestraft.
 
 ### IV. Allgemeine Bestimmungen
 
-###### Art. 48–49[^144]
+###### Art. 48–49[^147]
 
-## B. Verhältnis zum Verwaltungsstrafrechtsgesetz[^145]
+## B. Verhältnis zum Verwaltungsstrafrechtsgesetz[^148]
 
 ###### Art. 50
 
-<sup>1</sup> Das Verwaltungsstrafrechtsgesetz vom 22. März 1974[^146] findet Anwendung; verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die Eidgenössische Steuerverwaltung.[^147]
+<sup>1</sup> Das Verwaltungsstrafrechtsgesetz vom 22. März 1974[^149] findet Anwendung; verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die ESTV.[^150]
 
-<sup>2</sup> ...[^148]
+<sup>2</sup> ...[^151]
 
 # Siebenter Abschnitt: Schluss- und Übergangsbestimmungen
 
 ## I. Anrechnung bezahlter Emissionsabgaben
 
-###### Art. 51[^149]
+###### Art. 51[^152]
 
 ## II. Änderung des Verrechnungssteuergesetzes
 
 ###### Art. 52
 
-...[^150]
+...[^153]
 
 ## III. Aufhebung bisherigen Rechts
 
@@ -702,9 +712,9 @@ wird mit Busse bis zu 5000 Franken bestraft.
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a. das Bundesgesetz vom 4. Oktober 1917[^151] über die Stempelabgaben;
-- b. das Bundesgesetz vom 15. Februar 1921[^152] betreffend Erlass und Stundung von Stempelabgaben;
-- c. das Bundesgesetz vom 24. Juni 1937[^153] über Ergänzung und Abänderung der eidgenössischen Stempelgesetzgebung.
+- a. das Bundesgesetz vom 4. Oktober 1917[^154] über die Stempelabgaben;
+- b. das Bundesgesetz vom 15. Februar 1921[^155] betreffend Erlass und Stundung von Stempelabgaben;
+- c. das Bundesgesetz vom 24. Juni 1937[^156] über Ergänzung und Abänderung der eidgenössischen Stempelgesetzgebung.
 
 <sup>2</sup> Die ausser Kraft gesetzten Bestimmungen bleiben in Bezug auf Abgabeforderungen, Tatsachen und Rechtsverhältnisse, die vor dem Inkrafttreten dieses Gesetzes entstanden oder eingetreten sind, auch nach diesem Zeitpunkt anwendbar.
 
@@ -720,7 +730,7 @@ Der Bundesrat erlässt die für den Vollzug erforderlichen Vorschriften.
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Juli 1974[^154] <br>Art. 21-26: 1. Januar 1975
+Datum des Inkrafttretens: 1. Juli 1974[^157] <br>Art. 21-26: 1. Januar 1975
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. März 2018 (AS 2018 705; BBl 2017 1511).
@@ -839,40 +849,43 @@ Datum des Inkrafttretens: 1. Juli 1974[^154] <br>Art. 21-26: 1. Januar 1975
 [^115]: Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669; BBl 1997 II 1164).
 [^116]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4259; BBl 1995 I 89).
 [^117]: Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051)].
-[^118]: SR 173.110
-[^119]: Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^120]: Eingefügt durch Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^121]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[^122]: Aufgehoben durch Ziff. II 1 des Unternehmenssteuerreformgesetzes II vom 23. März 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
-[^123]: Fassung gemäss Ziff. II 26 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^124]: SR 952.0
-[^125]: Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^126]: Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^127]: Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^118]: Fassung gemäss Ziff. I 1 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^119]: Ausdruck gemäss Ziff. I 1 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^120]: SR 173.110
+[^121]: Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^122]: Eingefügt durch Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^123]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+[^124]: Aufgehoben durch Ziff. II 1 des Unternehmenssteuerreformgesetzes II vom 23. März 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
+[^125]: Fassung gemäss Ziff. II 26 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^126]: SR 952.0
+[^127]: Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 [^128]: Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^129]: SR 281.1
-[^130]: Fassung gemäss Anhang Ziff. 10 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
-[^131]: Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^132]: Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^133]: Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^134]: SR 172.021
-[^135]: Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^136]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^137]: SR 313.0
-[^138]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^139]: Aufgehoben durch Ziff. 8 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^140]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^141]: SR 313.0
-[^142]: Fassung des letzten Satzes gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^143]: SR 311.0
-[^144]: Aufgehoben durch Ziff. 8 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^145]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^146]: SR 313.0
-[^147]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^148]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1986 (AS 1985 1963; BBl 1981 III 737).
-[^149]: Aufgehoben durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1.April 1998 (AS 1998 669; BBl 1997 II 1164).
-[^150]: Die Änderungen können unter AS 1974 11 konsultiert werden.
-[^151]: [BS 6 101; AS 1966 371 Art. 68 Ziff. I]
-[^152]: [BS 6 126]
-[^153]: [BS 6 165; AS 1966 371 Art. 68 Ziff. II]
-[^154]: BRB vom 30. Okt. 1973
+[^129]: Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^130]: Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^131]: Eingefügt durch Ziff. I 1 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^132]: SR 281.1
+[^133]: Fassung gemäss Anhang Ziff. 10 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
+[^134]: Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^135]: Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^136]: Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^137]: SR 172.021
+[^138]: Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^139]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^140]: SR 313.0
+[^141]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^142]: Aufgehoben durch Ziff. 8 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^143]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^144]: SR 313.0
+[^145]: Fassung des letzten Satzes gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^146]: SR 311.0
+[^147]: Aufgehoben durch Ziff. 8 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^148]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^149]: SR 313.0
+[^150]: Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^151]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1986 (AS 1985 1963; BBl 1981 III 737).
+[^152]: Aufgehoben durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, mit Wirkung seit 1.April 1998 (AS 1998 669; BBl 1997 II 1164).
+[^153]: Die Änderungen können unter AS 1974 11 konsultiert werden.
+[^154]: [BS 6 101; AS 1966 371 Art. 68 Ziff. I]
+[^155]: [BS 6 126]
+[^156]: [BS 6 165; AS 1966 371 Art. 68 Ziff. II]
+[^157]: BRB vom 30. Okt. 1973

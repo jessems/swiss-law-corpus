@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Legge federale del 27 giugno 1973 sulle tasse di bollo (LTB)"
 short: "LTB"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle tasse di bollo
 
 (LTB)
 
-del 27 giugno 1973 (Stato 1° gennaio 2020)
+del 27 giugno 1973 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -475,29 +475,29 @@ Sulle tasse di bollo non ancora pagate dopo la scadenza dei termini di cui agli 
 
 ### I. Amministrazione federale delle contribuzioni
 
-###### Art. 31
+###### Art. 31[^116]
 
-L’Amministrazione federale delle contribuzioni emana tutte le istruzioni e prende tutte le decisioni in materia di riscossione della tassa di bollo che non sono espressamente riservate ad altra autorità.
+L’Amministrazione federale delle contribuzioni (AFC) emana tutte le istruzioni e prende tutte le decisioni in materia di riscossione della tassa di bollo che non sono espressamente riservate ad altra autorità.
 
 ### II. Assistenza fra le autorità
 
 ###### Art. 32
 
-<sup>1</sup> Le autorità fiscali dei Cantoni, distretti, circoli, Comuni e l’Amministrazione federale delle contribuzioni si prestano reciproca assistenza nello svolgimento dei loro compiti; esse devono farsi le notificazioni opportune, comunicarsi le informazioni necessarie e concedersi la consultazione degli atti ufficiali, a titolo gratuito.
+<sup>1</sup> Le autorità fiscali dei Cantoni, distretti, circoli, Comuni e l’AFC[^117] si prestano reciproca assistenza nello svolgimento dei loro compiti; esse devono farsi le notificazioni opportune, comunicarsi le informazioni necessarie e concedersi la consultazione degli atti ufficiali, a titolo gratuito.
 
-<sup>2</sup> Le autorità amministrative della Confederazione e le autorità dei Cantoni, distretti, circoli e Comuni, diverse da quelle menzionate al capoverso 1, hanno l’obbligo di fornire informazioni all’Amministrazione federale delle contribuzioni, qualora le informazioni domandate possano essere di qualche momento nell’applicazione della presente legge. Un’informazione può essere ricusata soltanto se vi ostano interessi pubblici importanti, in particolare la sicurezza interna od esterna della Confederazione o dei Cantoni, oppure se l’informazione intralcia in misura notevole lo svolgimento dei compiti dell’autorità sollecitata. Il segreto postale, telefonico o telegrafico deve essere rispettato.
+<sup>2</sup> Le autorità amministrative della Confederazione e le autorità dei Cantoni, distretti, circoli e Comuni, diverse da quelle menzionate al capoverso 1, hanno l’obbligo di fornire informazioni all’AFC, qualora le informazioni domandate possano essere di qualche momento nell’applicazione della presente legge. Un’informazione può essere ricusata soltanto se vi ostano interessi pubblici importanti, in particolare la sicurezza interna od esterna della Confederazione o dei Cantoni, oppure se l’informazione intralcia in misura notevole lo svolgimento dei compiti dell’autorità sollecitata. Il segreto postale, telefonico o telegrafico deve essere rispettato.
 
-<sup>3</sup> Le controversie sull’obbligo delle autorità amministrative federali di fornire informazioni sono giudicate dal Consiglio federale; quelle sul medesimo obbligo delle autorità dei Cantoni, distretti, circoli e Comuni sono giudicate dal Tribunale federale, se il Governo cantonale ha respinto la domanda d’informazioni (art. 120 della L del 17 giu. 2005[^116] sul Tribunale federale).[^117]
+<sup>3</sup> Le controversie sull’obbligo delle autorità amministrative federali di fornire informazioni sono giudicate dal Consiglio federale; quelle sul medesimo obbligo delle autorità dei Cantoni, distretti, circoli e Comuni sono giudicate dal Tribunale federale, se il Governo cantonale ha respinto la domanda d’informazioni (art. 120 della L del 17 giu. 2005[^118] sul Tribunale federale).[^119]
 
 <sup>4</sup> Gli organismi cui sono affidati compiti di diritto pubblico sono, nei limiti di questi compiti, tenuti a fornire informazioni come le autorità. Il capoverso 3 è applicabile per analogia.
 
-### IIa.[^118] Trattamento dei dati
+### IIa.[^120] Trattamento dei dati
 
 ###### Art. 32a
 
-<sup>1</sup> L’Amministrazione federale delle contribuzioni gestisce, per l’adempimento dei compiti in virtù della presente legge, un sistema d’informazione. Quest’ultimo può contenere dati personali degni di particolare protezione riguardanti sanzioni amministrative e penali rilevanti in materia fiscale.
+<sup>1</sup> L’AFC gestisce, per l’adempimento dei compiti in virtù della presente legge, un sistema d’informazione. Quest’ultimo può contenere dati personali degni di particolare protezione riguardanti sanzioni amministrative e penali rilevanti in materia fiscale.
 
-<sup>2</sup> L’Amministrazione federale delle contribuzioni e le autorità di cui all’articolo 32 capoverso 1 si trasmettono i dati che possono essere utili per l’adempimento dei loro compiti. Le autorità di cui all’articolo 32 capoversi 2 e 4 trasmettono all’Amministrazione federale delle contribuzioni i dati che possono essere importanti per l’esecuzione della presente legge.
+<sup>2</sup> L’AFC e le autorità di cui all’articolo 32 capoverso 1 si trasmettono i dati che possono essere utili per l’adempimento dei loro compiti. Le autorità di cui all’articolo 32 capoversi 2 e 4 trasmettono all’AFC i dati che possono essere importanti per l’esecuzione della presente legge.
 
 <sup>3</sup> I dati sono trasmessi singolarmente, mediante liste o su supporti elettronici di dati. Possono essere resi accessibili anche mediante una procedura di richiamo. L’assistenza amministrativa è gratuita.
 
@@ -516,7 +516,7 @@ L’Amministrazione federale delle contribuzioni emana tutte le istruzioni e pre
 Non vi è obbligo di osservare il segreto d’ufficio:
 
 - a. nel caso di assistenza fra le autorità conformemente all’articolo 32 capoverso 1 di denuncia obbligatoria di reati;
-- b. nei confronti degli organi giudiziari o amministrativi autorizzati dal Consiglio federale, in genere, o dal Dipartimento federale delle finanze[^119], in casi particolari, a domandare informazioni ufficiali alle autorità incaricate di applicare la presente legge.
+- b. nei confronti degli organi giudiziari o amministrativi autorizzati dal Consiglio federale, in genere, o dal Dipartimento federale delle finanze[^121], in casi particolari, a domandare informazioni ufficiali alle autorità incaricate di applicare la presente legge.
 
 ## B. Procedura
 
@@ -524,70 +524,70 @@ Non vi è obbligo di osservare il segreto d’ufficio:
 
 ###### Art. 34 Iscrizione come contribuente; autoaccertamento
 
-<sup>1</sup> Chiunque diviene soggetto alla tassa di bollo in base alla presente legge ha l’obbligo di annunciarsi come contribuente presso l’Amministrazione federale delle contribuzioni, senza esservi sollecitato.
+<sup>1</sup> Chiunque diviene soggetto alla tassa di bollo in base alla presente legge ha l’obbligo di annunciarsi come contribuente presso l’AFC, senza esservi sollecitato.
 
-<sup>2</sup> Il contribuente, alla scadenza della tassa (art. 11, 20 e 26), è tenuto a presentare all’Amministrazione federale delle contribuzioni, senza esservi sollecitato, il rendiconto prescritto, corredato dei documenti giustificativi, e a pagare in pari tempo la tassa.
+<sup>2</sup> Il contribuente, alla scadenza della tassa (art. 11, 20 e 26), è tenuto a presentare all’AFC, senza esservi sollecitato, il rendiconto prescritto, corredato dei documenti giustificativi, e a pagare in pari tempo la tassa.
 
-<sup>3</sup> ...[^120]
+<sup>3</sup> ...[^122]
 
 ###### Art. 35 Informazioni del contribuente
 
 <sup>1</sup>
 
-Il contribuente deve indicare coscienziosamente all’Amministrazione federale delle contribuzioni tutti i fatti che possono essere rilevanti per l’accertamento dell’obbligo fiscale e il calcolo della tassa; egli è tenuto in particolare a:
+Il contribuente deve indicare coscienziosamente all’AFC tutti i fatti che possono essere rilevanti per l’accertamento dell’obbligo fiscale e il calcolo della tassa; egli è tenuto in particolare a:
 
 - a. compilare in tutte le loro parti ed esattamente i moduli dei rendiconti e delle dichiarazioni d’imposta e dei questionari;
 - b. tenere regolarmente i libri di commercio e, su richiesta dell’autorità, presentarli corredati dei giustificativi e di altri documenti.
 
 <sup>2</sup> La contestazione dell’obbligo di pagare la tassa non dispensa dall’obbligo di fornire informazioni.
 
-<sup>3</sup> Se l’obbligo di fornire informazioni è contestato, l’Amministrazione federale delle contribuzioni prende una decisione.[^121]
+<sup>3</sup> Se l’obbligo di fornire informazioni è contestato, l’AFC prende una decisione.[^123]
 
 ###### Art. 36 Informazioni di terzi
 
-<sup>1</sup> Le persone (in particolare le banche, i notai e i fiduciari) che concorrono alla costituzione o all’aumento di capitale di una società devono indicare coscienziosamente all’Amministrazione federale delle contribuzioni, a sua richiesta, tutti i fatti che possono essere rilevanti per l’accertamento dell’obbligo fiscale e il calcolo delle tassa d’emissione.
+<sup>1</sup> Le persone (in particolare le banche, i notai e i fiduciari) che concorrono alla costituzione o all’aumento di capitale di una società devono indicare coscienziosamente all’AFC, a sua richiesta, tutti i fatti che possono essere rilevanti per l’accertamento dell’obbligo fiscale e il calcolo delle tassa d’emissione.
 
 <sup>2</sup> Se l’obbligo di fornire informazioni è contestato, l’articolo 35 capoverso 3 si applica per analogia.
 
 ###### Art. 37 Verifica
 
-<sup>1</sup> L’Amministrazione federale delle contribuzioni controlla se viene soddisfatto l’obbligo di annunciarsi come contribuente e verifica i rendiconti e i versamenti della tassa.
+<sup>1</sup> L’AFC controlla se viene soddisfatto l’obbligo di annunciarsi come contribuente e verifica i rendiconti e i versamenti della tassa.
 
-<sup>2</sup> L’Amministrazione federale delle contribuzioni, per chiarire la fattispecie, può verificare sul posto i libri di commercio, i giustificativi e gli altri documenti del contribuente.
+<sup>2</sup> L’AFC, per chiarire la fattispecie, può verificare sul posto i libri di commercio, i giustificativi e gli altri documenti del contribuente.
 
 <sup>3</sup> Se risulta che il contribuente non ha soddisfatto agli obblighi di legge, deve essergli data la possibilità di spiegarsi in merito ai fatti contestatigli.
 
-<sup>4</sup> Se la controversia non può essere composta, l’Amministrazione federale delle contribuzioni prende una decisione.
+<sup>4</sup> Se la controversia non può essere composta, l’AFC prende una decisione.
 
-<sup>5</sup> Le constatazioni fatte in occasione di un controllo secondo il capoverso 1 o 2 presso una banca o una cassa di risparmio ai sensi della legge federale dell’8 novembre 1934[^122] su le banche e le casse di risparmio, o presso la Banca nazionale svizzera oppure presso una centrale d’emissione di obbligazioni fondiarie possono essere utilizzate soltanto per l’applicazione delle tasse di bollo. Il segreto bancario va rispettato.
+<sup>5</sup> Le constatazioni fatte in occasione di un controllo secondo il capoverso 1 o 2 presso una banca o una cassa di risparmio ai sensi della legge federale dell’8 novembre 1934[^124] su le banche e le casse di risparmio, o presso la Banca nazionale svizzera oppure presso una centrale d’emissione di obbligazioni fondiarie possono essere utilizzate soltanto per l’applicazione delle tasse di bollo. Il segreto bancario va rispettato.
 
-### II. Decisioni dell’Amministrazione federale delle contribuzioni
+### II. Decisioni dell’AFC
 
 ###### Art. 38
 
-L’Amministrazione federale delle contribuzioni prende tutte le decisioni necessarie per la riscossione della tassa, in particolare quando:
+L’AFC prende tutte le decisioni necessarie per la riscossione della tassa, in particolare quando:
 
 - a. il credito fiscale o la responsabilità solidale sono contestati;
 - b. in un caso determinato, essa è richiesta di stabilire d’ufficio, a titolo preventivo, l’obbligo fiscale, le basi di calcolo della tassa o la responsabilità solidale;
 - c. il contribuente o la persona responsabile in solido non paga la tassa dovuta secondo il rendiconto.
 
-### III. Reclamo[^123]
+### III. Reclamo[^125]
 
-###### Art. 39 ...[^124]
+###### Art. 39 ...[^126]
 
-<sup>1</sup> Le decisioni dell’Amministrazione federale delle contribuzioni possono essere impugnate con reclamo nel termine di 30 giorni dalla notificazione.
+<sup>1</sup> Le decisioni dell’AFC possono essere impugnate con reclamo nel termine di 30 giorni dalla notificazione.
 
-<sup>2</sup> Il reclamo deve essere presentato per scritto all’Amministrazione federale delle contribuzioni; esso deve contenere conclusioni precise e indicare i fatti sui quali è fondato.
+<sup>2</sup> Il reclamo deve essere presentato per scritto all’AFC; esso deve contenere conclusioni precise e indicare i fatti sui quali è fondato.
 
-<sup>3</sup> Se il reclamo è ammissibile, l’Amministrazione federale delle contribuzioni riesamina la decisione senza essere vincolata dalle conclusioni presentate.
+<sup>3</sup> Se il reclamo è ammissibile, l’AFC riesamina la decisione senza essere vincolata dalle conclusioni presentate.
 
 <sup>4</sup> La procedura di reclamo è continuata, anche se il reclamo è ritirato, quando vi sono indizi che la decisione impugnata non è conforme alla legge.
 
 <sup>5</sup> La decisione su reclamo deve essere motivata e indicare i rimedi giuridici.
 
-###### Art. 39a[^125]
+###### Art. 39a[^127]
 
-###### Art. 40[^126]
+###### Art. 40[^128]
 
 ### IV. Spese
 
@@ -596,6 +596,16 @@ L’Amministrazione federale delle contribuzioni prende tutte le decisioni neces
 <sup>1</sup> Le procedure di riscossione e di reclamo sono, di regola, gratuite.
 
 <sup>2</sup> Qualunque sia il risultato della procedura, le spese delle indagini possono essere addossate a chi le abbia cagionate per colpa propria.
+
+### IVa.[^129] Procedure elettroniche
+
+###### Art. 41a
+
+<sup>1</sup> Il Consiglio federale può prescrivere lo svolgimento per via elettronica delle procedure previste dalla presente legge. Ne disciplina le modalità.
+
+<sup>2</sup> In caso di svolgimento di procedure per via elettronica, l’AFC garantisce l’autenticità e l’integrità dei dati trasmessi.
+
+<sup>3</sup> In caso di presentazione per via elettronica di atti scritti per i quali la legge prescrive la firma, l’AFC può riconoscere, invece della firma elettronica qualificata, un’altra modalità di conferma dei dati per via elettronica da parte del contribuente.
 
 ### V. Esecuzione forzata
 
@@ -609,39 +619,39 @@ L’Amministrazione federale delle contribuzioni prende tutte le decisioni neces
 
 <sup>1</sup>
 
-L’Amministrazione federale delle contribuzioni può esigere garanzie per le tasse, gli interessi e le spese, anche se non siano ancora accertati con decisione passata in giudicato, né scaduti, quando:
+L’AFC può esigere garanzie per le tasse, gli interessi e le spese, anche se non siano ancora accertati con decisione passata in giudicato, né scaduti, quando:
 
 - a. l’esazione appare in pericolo;
 - b. il debitore della tassa non ha domicilio in Svizzera o si appresta ad abbandonare il domicilio in Svizzera o prende disposizioni per farsi radiare dal registro di commercio;
 - c. il debitore è in mora con il pagamento della tassa o lo è stato a più riprese.
 
-<sup>2</sup> La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire e l’ufficio incaricato di riceverle. Se la richiesta di garanzie si fonda sul capoverso 1 lettere a o b, essa vale come decreto di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile 1889[^127] sulla esecuzione e sul fallimento. L’opposizione al decreto di sequestro non è ammessa.[^128]
+<sup>2</sup> La richiesta di garanzie deve indicarne la causa giuridica, l’ammontare da garantire e l’ufficio incaricato di riceverle. Se la richiesta di garanzie si fonda sul capoverso 1 lettere a o b, essa vale come decreto di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile 1889[^130] sulla esecuzione e sul fallimento. L’opposizione al decreto di sequestro non è ammessa.[^131]
 
-<sup>3</sup> Le richieste di garanzia dell’Amministrazione federale delle contribuzioni possono essere impugnate mediante ricorso al Tribunale amministrativo federale.[^129]
+<sup>3</sup> Le richieste di garanzia dell’AFC possono essere impugnate mediante ricorso al Tribunale amministrativo federale.[^132]
 
-<sup>4</sup> Il ricorso contro la richiesta di garanzia non ha effetto sospensivo.[^130]
+<sup>4</sup> Il ricorso contro la richiesta di garanzia non ha effetto sospensivo.[^133]
 
-<sup>5</sup> ...[^131]
+<sup>5</sup> ...[^134]
 
 ## C. Revisione e interpretazione delle decisioni
 
 ###### Art. 44
 
-<sup>1</sup> Gli articoli 66 a 69 della legge federale del 20 dicembre 1968[^132] sulla procedura amministrativa sono applicabili per analogia alla revisione e all’interpretazione delle decisioni dell’Amministrazione federale delle contribuzioni.
+<sup>1</sup> Gli articoli 66 a 69 della legge federale del 20 dicembre 1968[^135] sulla procedura amministrativa sono applicabili per analogia alla revisione e all’interpretazione delle decisioni dell’AFC.
 
-<sup>2</sup> ...[^133]
+<sup>2</sup> ...[^136]
 
 # Capo sesto: Disposizioni penali
 
 ## A. Infrazioni
 
-### I. Sottrazione d’imposta[^134]
+### I. Sottrazione d’imposta[^137]
 
 ###### Art. 45
 
-<sup>1</sup> Chiunque, intenzionalmente o per negligenza, al fine di procacciare un profitto a sé o a un terzo, sottrae le tasse di bollo alla Confederazione od ottiene in altro modo, per sé o per un terzo, un profitto fiscale illecito, è, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^135] sul diritto penale amministrativo, punito a titolo di sottrazione d’imposta con la multa fino a 30 000 franchi o fino al triplo della tassa sottratta o del profitto illecito, se tale triplo supera 30 000 franchi.[^136]
+<sup>1</sup> Chiunque, intenzionalmente o per negligenza, al fine di procacciare un profitto a sé o a un terzo, sottrae le tasse di bollo alla Confederazione od ottiene in altro modo, per sé o per un terzo, un profitto fiscale illecito, è, in quanto non si applichi l’articolo 14 della legge federale del 22 marzo 1974[^138] sul diritto penale amministrativo, punito a titolo di sottrazione d’imposta con la multa fino a 30 000 franchi o fino al triplo della tassa sottratta o del profitto illecito, se tale triplo supera 30 000 franchi.[^139]
 
-<sup>2</sup> a <sup>4</sup> ...[^137]
+<sup>2</sup> a <sup>4</sup> ...[^140]
 
 ### II. Messa in pericolo della tassa
 
@@ -653,14 +663,14 @@ Chiunque, intenzionalmente o per negligenza, compromette la riscossione legale d
 
 - a. non assolve l’obbligo di annunciarsi come contribuente, di presentare le notifiche, le distinte e i rendiconti, di fornire le informazioni, di presentare i libri di commercio, i registri e i documenti giustificativi;
 - b. fornisce dati falsi o tace fatti rilevanti in una notifica, in una distinta o in rendiconto, in un’istanza di esenzione, di rimborso, di proroga della riscossione o di condono di tasse, o presenta a tale occasione documenti inesatti su fatti rilevanti;
-- c.[^138] fornisce informazioni inesatte come contribuente o terza persona tenuta a dare informazioni;
+- c.[^141] fornisce informazioni inesatte come contribuente o terza persona tenuta a dare informazioni;
 - d. contravviene all’obbligo di tenere regolarmente e di conservate i libri di commercio, i registri e i documenti giustificativi;
 - e. intralcia, impedisce o rende impossibile l’esecuzione normale di una verifica contabile o di altri controlli ufficiali;
 - f. si dichiara, contrariamente alla verità, negoziatore di titoli o omette di revocare la notifica dopo essere stato cancellato dal registro dei negoziatori di titoli
 
-è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16 della legge federale del 22 marzo 1974[^139] sul diritto penale amministrativo, con la multa fino a 20 000 franchi.[^140]
+è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16 della legge federale del 22 marzo 1974[^142] sul diritto penale amministrativo, con la multa fino a 20 000 franchi.[^143]
 
-<sup>2</sup> È riservata l’azione penale conformemente all’articolo 285 del Codice penale svizzero[^141], quando trattasi di un’infrazione nel senso del capoverso 1 lettera e.
+<sup>2</sup> È riservata l’azione penale conformemente all’articolo 285 del Codice penale svizzero[^144], quando trattasi di un’infrazione nel senso del capoverso 1 lettera e.
 
 ### III. Inosservanza di prescrizioni d’ordine
 
@@ -676,27 +686,27 @@ chiunque contravviene a una prescrizione della presente legge o di un’ordinanz
 
 ### IV. Disposizioni generali
 
-###### Art. 48 e 49[^142]
+###### Art. 48 e 49[^145]
 
-## B. Rapporto con la legge federale sul diritto penale amministrativo[^143]
+## B. Rapporto con la legge federale sul diritto penale amministrativo[^146]
 
 ###### Art. 50
 
-<sup>1</sup> La legge federale del 22 marzo 1974[^144] sul diritto penale amministrativo è applicabile; l’autorità amministrativa incaricata del procedimento e del giudizio a tenore di quella legge è l’Amministrazione federale delle contribuzioni.[^145]
+<sup>1</sup> La legge federale del 22 marzo 1974[^147] sul diritto penale amministrativo è applicabile; l’autorità amministrativa incaricata del procedimento e del giudizio a tenore di quella legge è l’AFC.[^148]
 
-<sup>2</sup> ...[^146]
+<sup>2</sup> ...[^149]
 
 # Capo settimo: Disposizioni finali e transitorie
 
 ## I. Computo delle tasse d’emissione pagate
 
-###### Art. 51[^147]
+###### Art. 51[^150]
 
 ## II. Modificazione della legge federale su l’imposta preventiva
 
 ###### Art. 52
 
-...[^148]
+...[^151]
 
 ## III. Abrogazione del diritto anteriore
 
@@ -706,9 +716,9 @@ chiunque contravviene a una prescrizione della presente legge o di un’ordinanz
 
 Con l’entrata in vigore della presente legge sono abrogate:
 
-- a. la legge federale del 4 ottobre 1917[^149] sulle tasse di bollo;
-- b. la legge federale del 15 febbraio 1921[^150] concernente il condono della tassa di bollo e la proroga alla riscossione della tassa;
-- c. la legge federale del 24 giugno 1937[^151] che completa e modifica la legislazione federale sulle tassa di bollo.
+- a. la legge federale del 4 ottobre 1917[^152] sulle tasse di bollo;
+- b. la legge federale del 15 febbraio 1921[^153] concernente il condono della tassa di bollo e la proroga alla riscossione della tassa;
+- c. la legge federale del 24 giugno 1937[^154] che completa e modifica la legislazione federale sulle tassa di bollo.
 
 <sup>2</sup> Le disposizioni abrogate rimangono applicabili, anche dopo l’entrata in vigore della presente legge, ai crediti fiscali, fatti e rapporti giuridici insorti anteriormente.
 
@@ -724,23 +734,23 @@ Il Consiglio federale emana le disposizioni di esecuzione.
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore:[^152] 1° luglio 1974 <br>Art. 21 a 26: 1° gennaio 1975
+Data dell’entrata in vigore:[^155] 1° luglio 1974 <br>Art. 21 a 26: 1° gennaio 1975
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 29 set. 2017, in vigore dal 1° mar. 2018 (RU 2018 705; FF 2017 1319).
 [^3]: FF 1972 II 1068
 [^4]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^5]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^6]: Abrogate dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^6]: Abrogate dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 [^7]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^8]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^9]: Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^9]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 [^10]: RS 951.31
 [^11]: Abrogato dal n. I della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 1963; FF 1981 III 677).
 [^12]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
 [^13]: Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 322; FF 1999 6784).
 [^14]: RS 951.31
-[^15]: Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^15]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 [^16]: RS 210
 [^17]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^18]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
@@ -751,7 +761,7 @@ Data dell’entrata in vigore:[^152] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^23]: Abrogata dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^24]: Nuovo testo giusta l’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^25]: Abrogata dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^26]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogato dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^26]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogato dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 [^27]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^28]: Nuovo testo giusta il n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
 [^29]: Nuovo testo giusta il n. II 9 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
@@ -759,18 +769,18 @@ Data dell’entrata in vigore:[^152] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^31]: Introdotta dall’art. 24 della LF del 20 dic. 1985 sulla costituzione di riserve di crisi beneficianti di sgravi fiscali (RU 1988 1420; FF 1984 I 908). Abrogata dal n. II della LF del 28 set. 2018, con effetto dal 1° gen. 2019 (RU 2019 433; FF 2018 1951).
 [^32]: Introdotta dall’art. 7 n. 1 disp. fin. tit. XXVI CO (RU 1992 733; FF 1983 II 713). Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^33]: Introdotta dal n. I della LF del 24 mar. 1995 (RU 1995 4259; FF 1995 I 65). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^34]: Introdotta n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^34]: Introdotta dall’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 [^35]: RS 951.31
 [^36]: Introdotta dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
 [^37]: Introdotta dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
-[^38]: Introdotta dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario) (RU 2012 811; FF 2011 4211). Nuovo testo giusta il n. II della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451; FF 2015 5795).
+[^38]: Introdotta dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario) (RU 2012 811; FF 2011 4211). Nuovo testo giusta il n. II della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451; FF 2015 5795).
 [^39]: RS 952.0
 [^40]: Introdotta dal n. II della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451; FF 2015 5795).
 [^41]: Mod. introdotta dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
 [^42]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^43]: Introdotta dall’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^44]: Abrogata dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, con effetto dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
-[^45]: Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogata dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^45]: Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogata dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 [^46]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^47]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^48]: Nuovo testo giusta il n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
@@ -779,20 +789,20 @@ Data dell’entrata in vigore:[^152] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^51]: Abrogata dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, con effetto dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
 [^52]: Abrogata dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^53]: Nuovo testo giusta l’art. 7 n. 1 disp. fin. tit. XXVI CO, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^54]: Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione (RU 2004 2617; FF 2000 3765). Nuovo testo giusta il n. 6 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^55]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogato dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^54]: Introdotta dall’all. n. 6 della L del 3 ott. 2003 sulla fusione (RU 2004 2617; FF 2000 3765). Nuovo testo giusta l’all. n. 6 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^55]: Introdotto dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogato dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 [^56]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^57]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^58]: Introdotti dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogati dal n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^58]: Introdotti dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Abrogati dall’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), con effetto dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 [^59]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^60]: Nuovo testo giusta il n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, in vigore dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
-[^61]: Nuovo testo giusta il n. 2 dell’all. alla LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+[^61]: Nuovo testo giusta l’all. n. 2 della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 [^62]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
 [^63]: Nuovo testo giusta l’all. n. II 7 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^64]: Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^64]: Nuovo testo giusta l’all. n.II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 [^65]: RS 951.31
 [^66]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
-[^67]: Nuovo testo giusta il n. 5 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^67]: Nuovo testo giusta il’all. n. 5 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^68]: RS 952.0
 [^69]: RS 958.1
 [^70]: Abrogata dal n. I della LF del 18 mar. 2005, con effetto dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
@@ -813,8 +823,8 @@ Data dell’entrata in vigore:[^152] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^85]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^86]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^87]: Introdotta dal n. I della LF del 4 ott. 1991 (RU 1993 222; FF 1991 IV 425 434). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^88]: Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
-[^89]: Introdotta dal n. 6 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^88]: Introdotta dall’all. n. 6 della L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^89]: Introdotta dall’all. n. 6 della L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 [^90]: RS 642.11
 [^91]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1 apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^92]: Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
@@ -824,13 +834,13 @@ Data dell’entrata in vigore:[^152] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^96]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
 [^97]: Introdotto dal n. I del DAF del 19 mar. 1999 concernente misure urgenti nell’ambito della tassa di negoziazione (RU 1999 1287; FF 1999 853). Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° lug. 2010 (RU 2010 3317; FF 2009 7617 7625).
 [^98]: Introdotto dal n. I della LF del 15 dic. 2000 concernente nuove misure urgenti nell’ambito della tassa di negoziazione (RU 2000 2991; FF 2000 5098). Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
-[^99]: Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^99]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 [^100]: RS 951.31
-[^101]: Nuovo testo giusta il n. II 4 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^101]: Nuovo testo giusta l’all. n. II 4 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 [^102]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° apr. 1993 (RU 1993 222; FF 1991 IV 425 434).
 [^103]: Nuovo testo giusta il n. I della LF del 18 mar. 2005, in vigore dal 1° gen. 2006 (RU 2005 3577; FF 2004 4329).
 [^104]: RS 958.1
-[^105]: Nuovo testo giusta il n. 5 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^105]: Nuovo testo giusta l’all. n. 5 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^106]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° lug. 2010 (RU 2010 3317; FF 2009 7617 7625).
 [^107]: Introdotto dal n. I della LF del 29 set. 2017, in vigore dal 1° mar. 2018 (RU 2018 705; FF 2017 1319).
 [^108]: Nuovo testo giusta il n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
@@ -841,40 +851,43 @@ Data dell’entrata in vigore:[^152] 1° luglio 1974 <br>Art. 21 a 26: 1° genna
 [^113]: Nuovo testo giusta il n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° apr. 1998 (RU 1998 669; FF 1997 II 963).
 [^114]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1995 4259; FF 1995 I 65).
 [^115]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-[^116]: RS 173.110
-[^117]: Nuovo testo giusta il n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^118]: Introdotto dal n. VI 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
-[^119]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-[^120]: Abrogato dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, con effetto dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
-[^121]: Nuovo testo giusta il n. II 26 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^122]: RS 952.0
-[^123]: Nuovo testo giusta il n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^124]: Abrogata dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^125]: Introdotto dal n. 26 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^126]: Nuovo testo giusta il n. 26 dell’all. alla LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Abrogato dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^127]: RS 281.1
-[^128]: Nuovo testo giusta il n. 10 dell’all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
-[^129]: Nuovo testo giusta il n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^130]: Introdotto dal n. 26 dell’all. alla LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Nuovo testo giusta il n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^131]: Introdotto dal n. 26 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^132]: RS 172.021
-[^133]: Abrogato dal n. 51 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^134]: Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^135]: RS 313.0
-[^136]: Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^137]: Abrogati dal n. 8 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^138]: Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^139]: RS 313.0
-[^140]: Nuovo testo dell’ultimo comma giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^141]: RS 311.0
-[^142]: Abrogati dal n. 8 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^143]: Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^144]: RS 313.0
-[^145]: Nuovo testo giusta il n. 8 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^146]: Abrogato dal n. I della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 1963; FF 1981 III 677).
-[^147]: Abrogato dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
-[^148]: La mod. può essere consultata alla RU 1974 11.
-[^149]: [CS 6 105; RU 1966 384 art. 68 n. I]
-[^150]: [CS 6 130]
-[^151]: [CS 6 170; RU 1966 384 art. 68 n. II]
-[^152]: DCF del 30 ott. 1973.
+[^116]: Nuovo testo giusta il n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^117]: Nuova espressione giusta il n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215). Di detta mod. é tenuto conto in tutto il presente testo.
+[^118]: RS 173.110
+[^119]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^120]: Introdotto dal n. VI 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
+[^121]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+[^122]: Abrogato dal n. II 1 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle imprese, con effetto dal 1 gen. 2009 (RU 2008 2893; FF 2005 4241).
+[^123]: Nuovo testo giusta il n. II 26 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^124]: RS 952.0
+[^125]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^126]: Abrogata dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^127]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^128]: Nuovo testo giusta l’all. n. 26 della LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^129]: Introdotto dal n. I 1 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^130]: RS 281.1
+[^131]: Nuovo testo giusta l’all. n. 10 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227 1307; FF 1991 III 1).
+[^132]: Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^133]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413). Nuovo testo giusta l’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^134]: Introdotto dall’all. n. 26 della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^135]: RS 172.021
+[^136]: Abrogato dall’all. n. 51 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^137]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^138]: RS 313.0
+[^139]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^140]: Abrogati dall’all. n. 8 del DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^141]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^142]: RS 313.0
+[^143]: Nuovo testo dell’ultimo comma giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^144]: RS 311.0
+[^145]: Abrogati dall’all. n. 8 del DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^146]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^147]: RS 313.0
+[^148]: Nuovo testo giusta l’all. n. 8 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^149]: Abrogato dal n. I della LF del 5 ott. 1984, con effetto dal 1° gen. 1986 (RU 1985 1963; FF 1981 III 677).
+[^150]: Abrogato dal n. I 3 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
+[^151]: La mod. può essere consultata alla RU 1974 11.
+[^152]: [CS 6 105; RU 1966 384 art. 68 n. I]
+[^153]: [CS 6 130]
+[^154]: [CS 6 170; RU 1966 384 art. 68 n. II]
+[^155]: DCF del 30 ott. 1973.

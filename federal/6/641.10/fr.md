@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Loi fédérale du 27 juin 1973 sur les droits de timbre (LT)"
 short: "LT"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les droits de timbre
 
 (LT)
 
-du 27 juin 1973 (Etat le 1<sup>er</sup> janvier 2020)
+du 27 juin 1973 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -472,29 +472,29 @@ Un intérêt moratoire est dû, sans sommation, sur le montant du droit dès que
 
 ### I. Administration fédérale des contributions
 
-###### Art. 31
+###### Art. 31[^117]
 
-Pour l’exécution de la présente loi, l’Administration fédérale des contributions arrête toutes les instructions et prend toutes les décisions nécessaires qui ne sont pas réservées expressément à une autre autorité.
+Pour l’exécution de la présente loi, l’Administration fédérale des contributions (AFC) arrête toutes les instructions et prend toutes les décisions nécessaires qui ne sont pas réservées expressément à une autre autorité.
 
 ### II. Entraide administrative
 
 ###### Art. 32
 
-<sup>1</sup> Les autorités fiscales des cantons, districts, cercles et communes et l’Administration fédérale des contributions se prêtent assistance dans l’accomplissement de leur tâche; elles doivent, gratuitement, se faire les communications appropriées, se donner les renseignements nécessaires et se permettre mutuellement la consultation de pièces officielles.
+<sup>1</sup> Les autorités fiscales des cantons, districts, cercles et communes et l’AFC[^118] se prêtent assistance dans l’accomplissement de leur tâche; elles doivent, gratuitement, se faire les communications appropriées, se donner les renseignements nécessaires et se permettre mutuellement la consultation de pièces officielles.
 
-<sup>2</sup> Les autorités administratives de la Confédération, ainsi que les autorités des cantons, districts, cercles et communes autres que celles qui sont mentionnées à l’al. 1 ont l’obligation de renseigner l’Administration fédérale des contributions, si les renseignements demandés peuvent être importants pour l’exécution de la présente loi. Un renseignement ne peut être refusé que si des intérêts publics importants s’y opposent, en particulier la sécurité intérieure ou extérieure de la Confédération ou des cantons, ou si le renseignement devait gêner notablement l’autorité sollicitée dans l’accomplissement de sa tâche. Le secret des postes, téléphones et télégraphes doit être sauvegardé.
+<sup>2</sup> Les autorités administratives de la Confédération, ainsi que les autorités des cantons, districts, cercles et communes autres que celles qui sont mentionnées à l’al. 1 ont l’obligation de renseigner l’AFC, si les renseignements demandés peuvent être importants pour l’exécution de la présente loi. Un renseignement ne peut être refusé que si des intérêts publics importants s’y opposent, en particulier la sécurité intérieure ou extérieure de la Confédération ou des cantons, ou si le renseignement devait gêner notablement l’autorité sollicitée dans l’accomplissement de sa tâche. Le secret des postes, téléphones et télégraphes doit être sauvegardé.
 
-<sup>3</sup> Les contestations portant sur l’obligation de renseigner qui incombe aux autorités administratives de la Confédération sont tranchées par le Conseil fédéral; les contestations portant sur l’obligation de renseigner qui incombe aux autorités des cantons, des districts, des cercles et des communes sont jugées par le Tribunal fédéral si le gouvernement cantonal a rejeté la demande de renseignements (art. 120 de la loi du 17 juin 2005 sur le Tribunal fédéral[^117]).[^118]
+<sup>3</sup> Les contestations portant sur l’obligation de renseigner qui incombe aux autorités administratives de la Confédération sont tranchées par le Conseil fédéral; les contestations portant sur l’obligation de renseigner qui incombe aux autorités des cantons, des districts, des cercles et des communes sont jugées par le Tribunal fédéral si le gouvernement cantonal a rejeté la demande de renseignements (art. 120 de la loi du 17 juin 2005 sur le Tribunal fédéral[^119]).[^120]
 
 <sup>4</sup> Les organisations auxquelles ont été confiées des tâches relevant de l’administration publique sont, dans les limites de ces tâches, astreintes en matière de renseignements aux mêmes obligations que les autorités. L’al. 3 est applicable par analogie.
 
-### IIa.[^119] Traitement des données
+### IIa.[^121] Traitement des données
 
 ###### Art. 32a
 
-<sup>1</sup> L’Administration fédérale des contributions gère, pour l’accomplissement des tâches qui lui incombent en vertu de la présente loi, un système d’information. Celui-ci peut contenir des données sensibles portant sur des sanctions administratives ou pénales importantes en matière fiscale.
+<sup>1</sup> L’AFC gère, pour l’accomplissement des tâches qui lui incombent en vertu de la présente loi, un système d’information. Celui-ci peut contenir des données sensibles portant sur des sanctions administratives ou pénales importantes en matière fiscale.
 
-<sup>2</sup> L’Administration fédérale des contributions et les autorités citées à l’art. 32, al. 1, échangent les données qui peuvent être utiles à l’accomplissement de leurs tâches. Les autorités citées à l’art. 32, al. 2 et 4, communiquent à l’Administration fédérale des contributions les données qui peuvent être importantes pour l’exécution de la présente loi.
+<sup>2</sup> L’AFC et les autorités citées à l’art. 32, al. 1, échangent les données qui peuvent être utiles à l’accomplissement de leurs tâches. Les autorités citées à l’art. 32, al. 2 et 4, communiquent à l’AFC les données qui peuvent être importantes pour l’exécution de la présente loi.
 
 <sup>3</sup> Les données sont communiquées dans des cas d’espèce ou sous forme de listes ou encore sur des supports de données électroniques. Elles peuvent également être rendues accessibles au moyen d’une procédure d’appel. Cette assistance administrative est gratuite.
 
@@ -513,7 +513,7 @@ Pour l’exécution de la présente loi, l’Administration fédérale des contr
 L’obligation du secret n’existe pas:
 
 - a. s’il s’agit de prêter l’assistance prévue à l’art. 32, al. 1, ou de satisfaire à l’obligation de dénoncer des actes punissables;
-- b. à l’égard des organes judiciaires ou administratifs qui ont été autorisés par le Conseil fédéral d’une manière générale ou par le Département fédéral des finances[^120] dans un cas particulier, à demander des renseignements officiels aux autorités chargées de l’exécution de la présente loi.
+- b. à l’égard des organes judiciaires ou administratifs qui ont été autorisés par le Conseil fédéral d’une manière générale ou par le Département fédéral des finances[^122] dans un cas particulier, à demander des renseignements officiels aux autorités chargées de l’exécution de la présente loi.
 
 ## B. Procédure
 
@@ -521,70 +521,70 @@ L’obligation du secret n’existe pas:
 
 ###### Art. 34 Inscription comme contribuable; taxation par le contribuable lui‑même
 
-<sup>1</sup> Celui qui est assujetti aux droits de timbre, conformément à la présente loi, est tenu de s’inscrire auprès de l’Administration fédérale des contributions sans attendre d’y être invité.
+<sup>1</sup> Celui qui est assujetti aux droits de timbre, conformément à la présente loi, est tenu de s’inscrire auprès de l’AFC sans attendre d’y être invité.
 
-<sup>2</sup> Le contribuable doit, à l’échéance du droit (art. 11, 20, 26), remettre à l’Administration fédérale des contributions, sans attendre d’y être invité, le relevé prescrit accompagné des pièces justificatives, et en même temps payer le montant du droit.
+<sup>2</sup> Le contribuable doit, à l’échéance du droit (art. 11, 20, 26), remettre à l’AFC, sans attendre d’y être invité, le relevé prescrit accompagné des pièces justificatives, et en même temps payer le montant du droit.
 
-<sup>3</sup> ...[^121]
+<sup>3</sup> ...[^123]
 
 ###### Art. 35 Renseignements du contribuable
 
 <sup>1</sup>
 
-Le contribuable doit renseigner en conscience l’Administration fédérale des contributions sur tous les faits qui peuvent avoir de l’importance pour déterminer l’assujettissement ou les bases de calcul du droit; il doit en particulier:
+Le contribuable doit renseigner en conscience l’AFC sur tous les faits qui peuvent avoir de l’importance pour déterminer l’assujettissement ou les bases de calcul du droit; il doit en particulier:
 
 - a. remplir complètement et exactement les relevés et déclarations d’impôt, ainsi que les questionnaires;
 - b. tenir ses livres avec soin et les produire, à la requête de l’autorité, avec la pièces justificatives et autres documents.
 
 <sup>2</sup> La contestation de l’assujettissement ne libère pas de l’obligation de donner des renseignements.
 
-<sup>3</sup> Si l’obligation de donner des renseignements est contestée, l’Administration fédérale des contributions rend une décision.[^122]
+<sup>3</sup> Si l’obligation de donner des renseignements est contestée, l’AFC rend une décision.[^124]
 
 ###### Art. 36 Renseignements de tiers
 
-<sup>1</sup> Les personnes (spécialement les banques, notaires et fiduciaires) qui coopèrent à la fondation ou à l’augmentation de capital d’une société doivent renseigner en conscience l’Administration fédérale des contributions, à sa demande, sur tous les faits qui peuvent avoir de l’importance pour déterminer l’assujettissement ou calculer le droit d’émission.
+<sup>1</sup> Les personnes (spécialement les banques, notaires et fiduciaires) qui coopèrent à la fondation ou à l’augmentation de capital d’une société doivent renseigner en conscience l’AFC, à sa demande, sur tous les faits qui peuvent avoir de l’importance pour déterminer l’assujettissement ou calculer le droit d’émission.
 
 <sup>2</sup> Si l’obligation de donner des renseignements est contestée, l’art. 35, al. 3, est applicable.
 
 ###### Art. 37 Contrôle
 
-<sup>1</sup> L’Administration fédérale des contributions contrôle l’accomplissement de l’obligation de s’inscrire comme contribuable; elle contrôle également les relevés et paiements des droits.
+<sup>1</sup> L’AFC contrôle l’accomplissement de l’obligation de s’inscrire comme contribuable; elle contrôle également les relevés et paiements des droits.
 
-<sup>2</sup> L’Administration fédérale des contributions peut, pour élucider les faits, examiner sur place les livres du contribuable, les pièces justificatives et autres documents.
+<sup>2</sup> L’AFC peut, pour élucider les faits, examiner sur place les livres du contribuable, les pièces justificatives et autres documents.
 
 <sup>3</sup> S’il se révèle que le contribuable n’a pas rempli ses obligations légales, l’occasion doit lui être donnée de s’expliquer sur les manquements constatés.
 
-<sup>4</sup> Si le différend ne peut être vidé, l’Administration fédérale des contributions rend une décision.
+<sup>4</sup> Si le différend ne peut être vidé, l’AFC rend une décision.
 
-<sup>5</sup> Les constatations faites à l’occasion d’un contrôle selon l’al. 1 ou 2 auprès d’une banque ou caisse d’épargne au sens de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^123], auprès de la Banque nationale suisse ou auprès d’une centrale des lettres de gage ne doivent être utilisées que pour l’application des droits de timbre. Le secret bancaire doit être respecté.
+<sup>5</sup> Les constatations faites à l’occasion d’un contrôle selon l’al. 1 ou 2 auprès d’une banque ou caisse d’épargne au sens de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^125], auprès de la Banque nationale suisse ou auprès d’une centrale des lettres de gage ne doivent être utilisées que pour l’application des droits de timbre. Le secret bancaire doit être respecté.
 
-### II. Décisions de l’Administration fédérale des contributions
+### II. Décisions de l’AFC
 
 ###### Art. 38
 
-L’Administration fédérale des contributions rend toutes les décisions qui sont nécessaires pour la perception des droits de timbre; elle rend une décision, en particulier:
+L’AFC rend toutes les décisions qui sont nécessaires pour la perception des droits de timbre; elle rend une décision, en particulier:
 
 - a. lorsque la créance fiscale ou la responsabilité solidaire est contestée;
 - b. lorsque, dans un cas déterminé, il lui est demandé, à titre provisionnel, de fixer officiellement l’assujettissement, les bases du calcul du droit ou la responsabilité solidaire;
 - c. lorsque le contribuable ou la personne solidairement responsable ne paie pas le droit dû selon le relevé.
 
-### III. Réclamation[^124]
+### III. Réclamation[^126]
 
-###### Art. 39 ...[^125]
+###### Art. 39 ...[^127]
 
-<sup>1</sup> Les décisions de l’Administration fédérale des contributions peuvent faire l’objet d’une réclamation dans les trente jours suivant leur notification.
+<sup>1</sup> Les décisions de l’AFC peuvent faire l’objet d’une réclamation dans les trente jours suivant leur notification.
 
-<sup>2</sup> La réclamation doit être adressée par écrit à l’Administration fédérale des contributions; elle doit contenir des conclusions précises et indiquer les faits qui la motivent.
+<sup>2</sup> La réclamation doit être adressée par écrit à l’AFC; elle doit contenir des conclusions précises et indiquer les faits qui la motivent.
 
-<sup>3</sup> Si la réclamation a été valablement formée, l’Administration fédérale des contributions revoit sa décision sans être liée par les conclusions présentées.
+<sup>3</sup> Si la réclamation a été valablement formée, l’AFC revoit sa décision sans être liée par les conclusions présentées.
 
 <sup>4</sup> La procédure de réclamation est poursuivie, nonobstant le retrait de la réclamation, s’il y a des indices que la décision attaquée n’est pas conforme à la loi.
 
 <sup>5</sup> La décision sur réclamation doit être motivée et indiquer la voie de recours.
 
-###### Art. 39a[^126]
+###### Art. 39a[^128]
 
-###### Art. 40[^127]
+###### Art. 40[^129]
 
 ### IV. Frais
 
@@ -593,6 +593,16 @@ L’Administration fédérale des contributions rend toutes les décisions qui s
 <sup>1</sup> En règle générale, la procédure de perception et de réclamation est gratuite.
 
 <sup>2</sup> Quelle que soit l’issue de la procédure, les frais des enquêtes peuvent être mis à la charge de celui qui les a occasionnés par sa faute.
+
+### IVa.[^130] Procédures électroniques
+
+###### Art. 41a
+
+<sup>1</sup> Le Conseil fédéral peut prescrire l’exécution par voie électronique des procédures prévues par la présente loi. Il arrête les modalités de cette exécution.
+
+<sup>2</sup> Lorsqu’une procédure est exécutée par voie électronique, l’AFC assure l’authenticité et l’intégrité des données transmises.
+
+<sup>3</sup> Lorsqu’un écrit dont la signature est prescrite par la loi est déposé par voie électronique, l’AFC peut reconnaître, en lieu et place de la signature électronique qualifiée, une autre forme de confirmation électronique des données par le contribuable.
 
 ### V. Exécution forcée
 
@@ -606,39 +616,39 @@ L’Administration fédérale des contributions rend toutes les décisions qui s
 
 <sup>1</sup>
 
-L’Administration fédérale des contributions peut demander des sûretés pour les droits, intérêts et frais, même s’ils ne sont pas encore fixés par une décision passée en force ou ne sont pas encore échus:
+L’AFC peut demander des sûretés pour les droits, intérêts et frais, même s’ils ne sont pas encore fixés par une décision passée en force ou ne sont pas encore échus:
 
 - a. lorsque le recouvrement paraît menacé;
 - b. lorsque le débiteur du droit n’a pas de domicile en Suisse, ou qu’il prend des dispositions pour abandonner son domicile en Suisse ou se faire radier du registre du commerce;
 - c. lorsque le débiteur du droit est en demeure ou qu’il a été en demeure à plusieurs reprises pour le paiement.
 
-<sup>2</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à garantir, ainsi que l’office qui reçoit les sûretés. Si la demande de sûretés se fonde sur le l’al. 1, let. a ou b, elle vaut ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^128]; l’opposition à l’ordonnance de séquestre est exclue.[^129]
+<sup>2</sup> La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à garantir, ainsi que l’office qui reçoit les sûretés. Si la demande de sûretés se fonde sur le l’al. 1, let. a ou b, elle vaut ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^131]; l’opposition à l’ordonnance de séquestre est exclue.[^132]
 
-<sup>3</sup> Les demandes de sûretés de l’Administration fédérale des contributions peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^130]
+<sup>3</sup> Les demandes de sûretés de l’AFC peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^133]
 
-<sup>4</sup> Le recours contre les demandes de sûretés n’a pas d’effet suspensif.[^131]
+<sup>4</sup> Le recours contre les demandes de sûretés n’a pas d’effet suspensif.[^134]
 
-<sup>5</sup> ...[^132]
+<sup>5</sup> ...[^135]
 
 ## C. Révision et interprétation de décisions
 
 ###### Art. 44
 
-<sup>1</sup> Les art. 66 à 69 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^133] sont applicables par analogie à la révision et à l’interprétation des décisions de l’Administration fédérale des contributions.
+<sup>1</sup> Les art. 66 à 69 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^136] sont applicables par analogie à la révision et à l’interprétation des décisions de l’AFC.
 
-<sup>2</sup> ...[^134]
+<sup>2</sup> ...[^137]
 
 # Chapitre 6 Dispositions pénales
 
 ## A. Infractions
 
-### I. Soustraction d’impôt[^135]
+### I. Soustraction d’impôt[^138]
 
 ###### Art. 45
 
-<sup>1</sup> Celui qui, intentionnellement ou par négligence, à son propre avantage ou à celui d’un tiers, soustrait des droits de timbre à la Confédération ou obtient d’une autre manière, pour lui-même ou pour un tiers, un avantage fiscal illicite, encourt pour soustraction d’impôt, si la disposition pénale de l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^136] n’est pas applicable, une amende pouvant aller jusqu’à 30 000 francs ou jusqu’au triple du droit soustrait ou de l’avantage illicite, si ce triple dépasse 30 000 francs.[^137]
+<sup>1</sup> Celui qui, intentionnellement ou par négligence, à son propre avantage ou à celui d’un tiers, soustrait des droits de timbre à la Confédération ou obtient d’une autre manière, pour lui-même ou pour un tiers, un avantage fiscal illicite, encourt pour soustraction d’impôt, si la disposition pénale de l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^139] n’est pas applicable, une amende pouvant aller jusqu’à 30 000 francs ou jusqu’au triple du droit soustrait ou de l’avantage illicite, si ce triple dépasse 30 000 francs.[^140]
 
-<sup>2</sup> à <sup>4</sup> ...[^138]
+<sup>2</sup> à <sup>4</sup> ...[^141]
 
 ### II. Mise en péril des droits de timbre
 
@@ -650,13 +660,13 @@ Celui qui, intentionnellement ou par négligence, aura mis en péril la percepti
 
 - a. en ne satisfaisant pas à l’obligation de s’annoncer comme contribuable, de remettre des déclarations, états et relevés, de donner des renseignements et de produire des livres, registres et pièces justificatives;
 - b. en donnant des indications inexactes ou en celant des faits importants dans une déclaration, un état ou relevé, dans une demande d’exonération, de restitution, de sursis à la perception ou de remise de droits, ou en présentant des pièces justificatives inexactes à l’appui de faits importants;
-- [tab] c.[^139] en donnant des renseignements inexacts en qualité de contribuable ou de tiers astreint à donner des renseignements;
+- [tab] c.[^142] en donnant des renseignements inexacts en qualité de contribuable ou de tiers astreint à donner des renseignements;
 - d. en contrevenant à l’obligation de tenir régulièrement et de conserver des livres, registres et pièces justificatives;
 - e. en rendant plus difficile, en empêchant ou en rendant impossible l’exécution régulière d’un examen des livres ou d’autres contrôles officiels, ou
 - f. en déclarant, contrairement à la vérité, qu’il est un commerçant de titres ou en omettant de retirer sa déclaration après avoir été radié du registre des commerçants de titres,
-- encourt une amende pouvant aller jusqu’à 20 000 francs, si l’une des dispositions pénales des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^140] n’est pas applicable.[^141]
+- encourt une amende pouvant aller jusqu’à 20 000 francs, si l’une des dispositions pénales des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^143] n’est pas applicable.[^144]
 
-<sup>2</sup> Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. e, la poursuite pénale selon l’art. 285 du code pénal suisse[^142] est réservée.
+<sup>2</sup> Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. e, la poursuite pénale selon l’art. 285 du code pénal suisse[^145] est réservée.
 
 ### III. Inobservation de prescriptions d’ordre
 
@@ -672,27 +682,27 @@ encourt une amende pouvant aller jusqu’à 5000 francs.
 
 ### IV. Dispositions générales
 
-###### Art. 48 et 49[^143]
+###### Art. 48 et 49[^146]
 
-## B. Relation avec la loi sur le droit pénal administratif[^144]
+## B. Relation avec la loi sur le droit pénal administratif[^147]
 
 ###### Art. 50
 
-<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^145] est applicable; l’Administration fédérale des contributions est l’autorité administrative compétente pour poursuivre et juger.[^146]
+<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^148] est applicable; l’AFC est l’autorité administrative compétente pour poursuivre et juger.[^149]
 
-<sup>2</sup> ...[^147]
+<sup>2</sup> ...[^150]
 
 # Chapitre 7 Dispositions finales et transitoires
 
 ## I. Imputation des droits d’émission acquittés
 
-###### Art. 51[^148]
+###### Art. 51[^151]
 
 ## II. Modification de la loi sur l’impôt anticipé
 
 ###### Art. 52
 
-...[^149]
+...[^152]
 
 ## III. Abrogation du droit ancien
 
@@ -702,9 +712,9 @@ encourt une amende pouvant aller jusqu’à 5000 francs.
 
 Sont abrogées, dès l’entrée en vigueur de la présente loi:
 
-- a. la loi fédérale du 4 octobre 1917 sur les droits de timbre[^150];
-- b. la loi fédérale du 15 février 1921 concernant la remise de droits de timbre et le sursis à leur perception[^151];
-- c. la loi fédérale du 24 juin 1937 complétant et modifiant la législation fédérale sur les droits de timbre[^152].
+- a. la loi fédérale du 4 octobre 1917 sur les droits de timbre[^153];
+- b. la loi fédérale du 15 février 1921 concernant la remise de droits de timbre et le sursis à leur perception[^154];
+- c. la loi fédérale du 24 juin 1937 complétant et modifiant la législation fédérale sur les droits de timbre[^155].
 
 <sup>2</sup> Les dispositions qui ont cessé d’être en vigueur restent applicables, même après l’entrée en vigueur de la présente loi, aux créances qui ont pris naissance, aux faits qui se sont produits et aux rapports juridiques qui se sont formés avant cette date.
 
@@ -720,7 +730,7 @@ Le Conseil fédéral édicte les dispositions d’exécution nécessaires.
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur:[^153] 1<sup>er</sup> juillet 1974 <br>Art. 21 à 26: 1<sup>er</sup> janvier 1975
+Date de l’entrée en vigueur:[^156] 1<sup>er</sup> juillet 1974 <br>Art. 21 à 26: 1<sup>er</sup> janvier 1975
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2017, en vigueur depuis le 1er mars 2018 (RO 2018 705; FF 2017 1395).
@@ -838,40 +848,43 @@ Date de l’entrée en vigueur:[^153] 1<sup>er</sup> juillet 1974 <br>Art. 21 à
 [^114]: Nouvelle teneur selon le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, en vigueur depuis le 1er avr. 1998 (RO 1998 669; FF 1997 II 1058).
 [^115]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4259; FF 1995 I 85).
 [^116]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^117]: RS 173.110
-[^118]: Nouvelle teneur selon l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^119]: Introduit par le ch. VI 1 de la LF du 24 mars 2000 (Traitement de données personnelles), en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
-[^120]: Nouvelle désignation selon l’art. 1 de l’ACF du 19 déc. 1997 (non publié).
-[^121]: Abrogé par le ch. II 1 de la LF du 23 mars 2007 sur la réforme de l’imposition des entreprises II, avec effet au 1er janv. 2009 (RO 2008 2893; FF 2005 4469).
-[^122]: Nouvelle teneur selon le ch. II 26 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^123]: RS 952.0
-[^124]: Nouvelle teneur selon l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^125]: Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^126]: Introduit par l’annexe ch. 26 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^117]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^118]: Nouvelle expression selon le ch. I 1 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579). Il a été tenu compte de cette mod. dans tout le texte.
+[^119]: RS 173.110
+[^120]: Nouvelle teneur selon l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^121]: Introduit par le ch. VI 1 de la LF du 24 mars 2000 (Traitement de données personnelles), en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+[^122]: Nouvelle désignation selon l’art. 1 de l’ACF du 19 déc. 1997 (non publié).
+[^123]: Abrogé par le ch. II 1 de la LF du 23 mars 2007 sur la réforme de l’imposition des entreprises II, avec effet au 1er janv. 2009 (RO 2008 2893; FF 2005 4469).
+[^124]: Nouvelle teneur selon le ch. II 26 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^125]: RS 952.0
+[^126]: Nouvelle teneur selon l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 [^127]: Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^128]: RS 281.1
-[^129]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^130]: Nouvelle teneur selon l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^131]: Introduit par l’annexe ch. 26 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Nouvelle teneur selon l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^132]: Introduit par l’annexe ch. 26 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^133]: RS 172.021
-[^134]: Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^135]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^136]: RS 313.0
-[^137]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^138]: Abrogés par l’annexe ch. 8 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^139]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^140]: RS 313.0
-[^141]: Nouvelle teneur de la dernière phrase selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^142]: RS 311.0
-[^143]: Abrogés par l’annexe ch. 8 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^144]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^145]: RS 313.0
-[^146]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^147]: Abrogé par le ch. I de la LF du 5 oct. 1984, avec effet au 1er janv. 1986 (RO 1985 1963; FF 1981 III 705).
-[^148]: Abrogé par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, avec effet au 1er avr. 1998 (RO 1998 669; FF 1997 II 1058).
-[^149]: La mod. peut être consultée au RO 1974 11.
-[^150]: [RS 6 103; RO 1966 385 art. 68 ch. I]
-[^151]: [RS 6 128]
-[^152]: [RS 6 168; RO 1966 385 art. 68 ch. II]
-[^153]: ACF du 30 oct. 1973
+[^128]: Introduit par l’annexe ch. 26 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^129]: Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^130]: Introduit par le ch. I 1 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^131]: RS 281.1
+[^132]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^133]: Nouvelle teneur selon l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^134]: Introduit par l’annexe ch. 26 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Nouvelle teneur selon l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^135]: Introduit par l’annexe ch. 26 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^136]: RS 172.021
+[^137]: Abrogé par l’annexe ch. 51 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^138]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^139]: RS 313.0
+[^140]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^141]: Abrogés par l’annexe ch. 8 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^142]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^143]: RS 313.0
+[^144]: Nouvelle teneur de la dernière phrase selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^145]: RS 311.0
+[^146]: Abrogés par l’annexe ch. 8 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^147]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^148]: RS 313.0
+[^149]: Nouvelle teneur selon l’annexe ch. 8 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^150]: Abrogé par le ch. I de la LF du 5 oct. 1984, avec effet au 1er janv. 1986 (RO 1985 1963; FF 1981 III 705).
+[^151]: Abrogé par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, avec effet au 1er avr. 1998 (RO 1998 669; FF 1997 II 1058).
+[^152]: La mod. peut être consultée au RO 1974 11.
+[^153]: [RS 6 103; RO 1966 385 art. 68 ch. I]
+[^154]: [RS 6 128]
+[^155]: [RS 6 168; RO 1966 385 art. 68 ch. II]
+[^156]: ACF du 30 oct. 1973
