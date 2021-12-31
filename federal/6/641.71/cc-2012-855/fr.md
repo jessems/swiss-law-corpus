@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/855"
 title: "Loi fédérale du 23 décembre 2011 sur la réduction des émissions de CO<sub>2</sub> (Loi sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/855/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-855-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/855/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-855-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur la réduction des émissions de CO<sub>2</sub><sup>*</sup>
 
 (Loi sur le CO<sub>2</sub>)
 
-du 23 décembre 2011 (Etat le 1<sup>er</sup> janvier 2021)
+du 23 décembre 2011 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -39,21 +39,25 @@ arrête:
 
 <sup>3</sup> Les droits d’émission sont des droits négociables qui autorisent l’émission de gaz à effet de serre; ils sont attribués gratuitement ou vendus aux enchères par la Confédération ou par des États ou des communautés d’États disposant de systèmes d’échange de quotas d’émission (SEQE) reconnus par le Conseil fédéral.[^5]
 
-<sup>4</sup> Les certificats de réduction des émissions sont des attestations négociables, reconnues sur le plan international, portant sur des réductions d’émissions réalisées à l’étranger.
+<sup>4</sup> Les certificats de réduction des émissions sont des attestations négociables, reconnues sur le plan international, portant sur des réductions d’émissions réalisées à l’étranger au sens du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques[^6].[^7]
 
-<sup>5</sup> Les installations sont des unités techniques fixes, sises sur un même site.[^6]
+<sup>4bis</sup> Les attestations internationales sont des attestations portant sur des réductions d’émissions de gaz à effet de serre vérifiables réalisées à l’étranger au sens de l’Accord du 12 décembre 2015 sur le climat[^8].[^9]
+
+<sup>5</sup> Les installations sont des unités techniques fixes, sises sur un même site.[^10]
 
 ###### Art. 3 Objectif de réduction des gaz à effet de serre
 
 <sup>1</sup> D’ici à 2020, les émissions de gaz à effet de serre réalisées en Suisse doivent être globalement réduites de 20 % par rapport à 1990. Le Conseil fédéral peut fixer des objectifs sectoriels intermédiaires.
 
-<sup>1bis</sup> En 2021, les émissions de gaz à effet de serre réalisées en Suisse doivent être réduites de 1,5 % supplémentaire par rapport à 1990. Le Conseil fédéral peut fixer des objectifs sectoriels intermédiaires.[^7]
+<sup>1bis</sup> Les émissions de gaz à effet de serre doivent être réduites jusqu’en 2024 chaque année de 1,5 % supplémentaire par rapport à 1990. Le Conseil fédéral peut fixer des objectifs sectoriels intermédiaires.[^11]
 
-<sup>2</sup> Le Conseil fédéral peut fixer ces réductions de gaz à effet de serre à 40 % au plus conformément aux conventions internationales. De cette réduction supplémentaire, 75 % au plus peuvent être réalisées par des mesures prises à l’étranger.
+<sup>1ter</sup> La réduction des émissions de gaz à effet de serre selon l’al. 1<sup>bis</sup> doit être réalisée à 75 % au moins par des mesures prises en Suisse.[^12]
+
+<sup>2</sup> ...[^13]
 
 <sup>3</sup> La quantité totale des émissions de gaz à effet de serre est calculée sur la base des rejets de ces gaz en Suisse. Les émissions issues des carburants d’aviation utilisés pour les vols internationaux ne sont pas prises en compte.
 
-<sup>3bis</sup> Le Conseil fédéral détermine dans quelle mesure les droits d’émission d’États ou de communautés d’États dont il reconnaît les SEQE sont pris en considération pour atteindre les objectifs de réduction fixés à l’al. 1.[^8]
+<sup>3bis</sup> Le Conseil fédéral détermine dans quelle mesure les droits d’émission d’États ou de communautés d’États dont il reconnaît les SEQE sont pris en considération pour atteindre les objectifs de réduction fixés à l’al. 1.[^14]
 
 <sup>4</sup> Le Conseil fédéral peut, d’entente avec les milieux concernés, fixer des objectifs particuliers pour certains secteurs économiques.
 
@@ -106,7 +110,7 @@ Les exigences de qualité doivent notamment répondre aux critères suivants:
 
 <sup>2</sup> Les cantons font chaque année rapport à la Confédération sur les mesures qu’ils ont prises.
 
-## Section 2[^9] Mesures s’appliquant aux voitures de tourisme, aux voitures de livraison et aux tracteurs à sellette légers
+## Section 2[^15] Mesures s’appliquant aux voitures de tourisme, aux voitures de livraison et aux tracteurs à sellette légers
 
 ###### Art. 10 Principe
 
@@ -116,7 +120,7 @@ Les exigences de qualité doivent notamment répondre aux critères suivants:
 
 <sup>3</sup> Afin d’atteindre ces buts, chaque importateur et chaque constructeur de véhicules visés aux al. 1 et 2 (ci-après: véhicules) est tenu de réduire, conformément à sa valeur cible spécifique (art. 11), les émissions moyennes de CO<sub>2</sub> des véhicules qu’il a importés ou construits en Suisse et qui ont été mis en circulation pour la première fois au cours de l’année considérée.
 
-<sup>4</sup> Les valeurs cibles visées aux al. 1 et 2 se basent sur les méthodes de mesure utilisées jusqu’ici. En cas de changement de méthode, le Conseil fédéral fixe dans les dispositions d’exécution les valeurs cibles correspondant à celles visées dans ces alinéas. Il désigne les méthodes de mesure à utiliser et tient compte des réglementations de l’Union européenne.[^10]
+<sup>4</sup> Les valeurs cibles visées aux al. 1 et 2 se basent sur les méthodes de mesure utilisées jusqu’ici. En cas de changement de méthode, le Conseil fédéral fixe dans les dispositions d’exécution les valeurs cibles correspondant à celles visées dans ces alinéas. Il désigne les méthodes de mesure à utiliser et tient compte des réglementations de l’Union européenne.[^16]
 
 ###### Art. 10a Objectifs intermédiaires, allègements et dérogations
 
@@ -182,7 +186,7 @@ Si les émissions moyennes de CO<sub>2</sub> du parc de véhicules neufs d’un 
 
 <sup>4</sup> Les membres d’un même groupement d’émission répondent solidairement de la sanction.
 
-<sup>5</sup> Pour le reste, les art. 10 et 11 de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^11] s’appliquent par analogie.
+<sup>5</sup> Pour le reste, les art. 10 et 11 de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^17] s’appliquent par analogie.
 
 <sup>6</sup> Le Conseil fédéral peut prévoir l’obligation d’indiquer dans les documents de vente de chaque véhicule le montant qui devrait être payé à titre de sanction en vertu des al. 1 à 3 si le calcul se fondait sur les émissions de ce seul véhicule.
 
@@ -196,11 +200,11 @@ Le bois utilisé dans la construction peut être pris en compte comme puits de c
 
 ## Section 1 Système d’échange de quotas d’émission
 
-###### Art. 15[^12] Participation sur demande
+###### Art. 15[^18] Participation sur demande
 
 <sup>1</sup> Les exploitants d’installations appartenant à une certaine catégorie et dont le taux d’émission de gaz à effet de serre est élevé ou moyen peuvent participer sur demande au SEQE.
 
-<sup>2</sup> Ils doivent remettre chaque année à la Confédération des droits d’émission à hauteur des émissions générées par ces installations.[^13]
+<sup>2</sup> Ils doivent remettre chaque année à la Confédération des droits d’émission à hauteur des émissions générées par ces installations.[^19]
 
 <sup>3</sup>
 
@@ -209,15 +213,15 @@ Le Conseil fédéral détermine les catégories d’installations en tenant comp
 - a. la relation entre la charge constituée par la taxe sur le CO<sub>2</sub> et la valeur ajoutée des installations de la catégorie concernée;
 - b. l’importance de l’entrave constituée par la taxe sur le CO<sub>2</sub> pour la compétitivité internationale des installations de la catégorie concernée.
 
-###### Art. 16[^14] Participation obligatoire: exploitants d’installations
+###### Art. 16[^20] Participation obligatoire: exploitants d’installations
 
 <sup>1</sup> Les exploitants d’installations appartenant à une certaine catégorie et dont le taux d’émission de gaz à effet de serre est élevé sont tenus de participer au SEQE.
 
-<sup>2</sup> Ils doivent remettre chaque année à la Confédération des droits d’émission à hauteur des émissions générées par ces installations.[^15]
+<sup>2</sup> Ils doivent remettre chaque année à la Confédération des droits d’émission à hauteur des émissions générées par ces installations.[^21]
 
 <sup>3</sup> Le Conseil fédéral détermine les catégories d’installations.
 
-###### Art. 16a[^16] Participation obligatoire: exploitants d’aéronefs
+###### Art. 16a[^22] Participation obligatoire: exploitants d’aéronefs
 
 <sup>1</sup> Les exploitants des aéronefs qui décollent de Suisse ou y atterrissent sont tenus de participer au SEQE dans les limites fixées par les traités internationaux.
 
@@ -228,25 +232,25 @@ Le Conseil fédéral règle:
 - a. les exemptions pour les vols recensés par un SEQE reconnu par le Conseil fédéral;
 - b. les exemptions pour les vols qui ne sont ni en provenance ni à destination de l’Espace économique européen (EEE), et les autres exemptions, en tenant compte des réglementations de l’Union européenne.
 
-<sup>3</sup> Les exploitants doivent remettre chaque année à la Confédération des droits d’émission à hauteur des émissions générées par ces aéronefs.[^17]
+<sup>3</sup> Les exploitants doivent remettre chaque année à la Confédération des droits d’émission à hauteur des émissions générées par ces aéronefs.[^23]
 
 <sup>4</sup> Lorsqu’il existe, en vertu de traités internationaux, plusieurs systèmes de réduction des émissions de gaz à effet de serre pour les aéronefs, le Conseil fédéral veille à ce que les exploitants d’aéronefs ne soient pas soumis de manière cumulative à ces systèmes en ce qui concerne les émissions de gaz à effet de serre générées par les vols.
 
-###### Art. 17[^18] Remboursement de la taxe sur le CO<sub>2</sub>
+###### Art. 17[^24] Remboursement de la taxe sur le CO<sub>2</sub>
 
 <sup>1</sup> La taxe sur le CO<sub>2</sub> perçue sur les combustibles est remboursée sur demande aux exploitants d’installations qui participent au SEQE.
 
 <sup>2</sup> Dans le cas de centrales thermiques à combustibles fossiles, le remboursement n’est effectué que dans la mesure où le prix du CO<sub>2</sub> dépasse un montant minimal. Ce dernier se fonde sur la valeur moyenne des coûts externes moins les coûts de l’enchère pour les droits d’émission remis.
 
-###### Art. 18[^19] Détermination de la quantité disponible de droits d’émission
+###### Art. 18[^25] Détermination de la quantité disponible de droits d’émission
 
-<sup>1</sup> Le Conseil fédéral détermine à l’avance pour chaque année la quantité totale disponible de droits d’émission pour installations et de droits d’émission pour aéronefs; il tient compte de l’objectif fixé à l’art. 3 ainsi que des réglementations internationales comparables.[^20]
+<sup>1</sup> Le Conseil fédéral détermine à l’avance pour chaque année la quantité totale disponible de droits d’émission pour installations et de droits d’émission pour aéronefs; il tient compte de l’objectif fixé à l’art. 3 ainsi que des réglementations internationales comparables.[^26]
 
 <sup>2</sup> Il peut adapter la quantité disponible de droits d’émission lorsqu’il désigne de nouvelles catégories d’installations au sens de l’art. 16, al. 3, lorsqu’il exempte a posteriori certaines catégories d’installations de l’obligation de participer au SEQE ou lorsque des réglementations internationales comparables sont modifiées.
 
 <sup>3</sup> Il garde en réserve chaque année un nombre approprié de droits d’émission pour installations et de droits d’émission pour aéronefs afin de permettre aux futurs participants au SEQE et aux participants au SEQE en forte croissance d’avoir accès à ces droits.
 
-###### Art. 19[^21] Attribution et mise aux enchères de droits d’émission pour installations
+###### Art. 19[^27] Attribution et mise aux enchères de droits d’émission pour installations
 
 <sup>1</sup> Les droits d’émission pour installations sont attribués ou mis aux enchères chaque année.
 
@@ -260,7 +264,7 @@ Le Conseil fédéral règle:
 
 <sup>6</sup> Le Conseil fédéral règle les modalités en tenant compte des réglementations internationales comparables.
 
-###### Art. 19a[^22] Attribution et mise aux enchères de droits d’émission pour aéronefs
+###### Art. 19a[^28] Attribution et mise aux enchères de droits d’émission pour aéronefs
 
 <sup>1</sup> Les droits d’émission pour aéronefs sont attribués ou mis aux enchères chaque année.
 
@@ -270,11 +274,11 @@ Le Conseil fédéral règle:
 
 <sup>4</sup> Le Conseil fédéral règle les modalités en tenant compte des réglementations de l’Union européenne.
 
-###### Art. 20[^23] Rapport
+###### Art. 20[^29] Rapport
 
 Les exploitants d’installations et les exploitants d’aéronefs sont tenus de faire rapport chaque année à la Confédération sur leurs émissions de gaz à effet de serre.
 
-###### Art. 21[^24] Sanction en cas de non-remise des droits d’émission
+###### Art. 21[^30] Sanction en cas de non-remise des droits d’émission
 
 <sup>1</sup> Les exploitants d’installations et les exploitants d’aéronefs doivent verser à la Confédération un montant de 125 francs par tonne d’équivalent-CO<sub>2</sub> (éq.-CO<sub>2</sub>) pour les émissions qui ne sont pas couvertes par des droits d’émission.
 
@@ -282,31 +286,36 @@ Les exploitants d’installations et les exploitants d’aéronefs sont tenus de
 
 ## Section 2 ...
 
-###### Art. 22 à 25[^25]
+###### Art. 22 à 25[^31]
 
 ## Section 3 Compensation s’appliquant aux carburants
 
 ###### Art. 26 Principe
 
-<sup>1</sup> Quiconque met des carburants à la consommation au sens de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^26] doit compenser une partie des émissions de CO<sub>2</sub> que génère leur utilisation énergétique.
+<sup>1</sup> Quiconque met des carburants à la consommation au sens de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^32] doit compenser une partie des émissions de CO<sub>2</sub> que génère leur utilisation énergétique.
 
-<sup>2</sup> Le Conseil fédéral, après consultation de la branche, détermine un taux de compensation entre 5 et 40 % en fonction du degré de réalisation des objectifs fixés en vertu de l’art. 3 et détermine la part des mesures de compensation devant être effectuées en Suisse.
+<sup>2</sup> Le Conseil fédéral, après consultation de la branche, détermine un taux de compensation entre 5 et 40 % en fonction du degré de réalisation des objectifs fixés en vertu de l’art. 3 ou de l’évolution des émissions de CO<sub>2</sub> des transports et détermine la part des mesures de compensation devant être effectuées en Suisse.[^33]
 
-3 La majoration s’appliquant aux carburants s’élève à 5 centimes au plus par litre.
+<sup>3</sup> La majoration s’appliquant aux carburants s’élève à 5 centimes au plus par litre.
 
 <sup>4</sup> Le Conseil fédéral peut soustraire la mise à la consommation de faibles quantités de carburants à l’obligation de compenser les émissions.
 
 ###### Art. 27 Compensation obligatoire
 
-Les personnes assujetties à l’impôt en vertu de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^27] sont tenues de compenser les émissions. Ces personnes peuvent s’associer au sein de groupements de compensation.
+Les personnes assujetties à l’impôt en vertu de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^34] sont tenues de compenser les émissions. Ces personnes peuvent s’associer au sein de groupements de compensation.
 
 ###### Art. 28 Sanction en cas de non-compensation
 
 <sup>1</sup> Quiconque ne remplit pas son obligation en matière de compensation doit verser à la Confédération un montant de 160 francs par tonne de CO<sub>2</sub> non compensée.
 
-<sup>2</sup> Les certificats de réduction des émissions manquants doivent être remis à la Confédération l’année civile suivante.
+<sup>2</sup>
 
-## Section 3a[^28] Registre des échanges de quotas d’émission
+Il remet en outre à la Confédération, l’année civile suivante, en quantité correspondant à la part non compensée:
+
+- a. pour l’année 2021: des certificats de réduction des émissions;
+- b. à partir de 2022: des droits d’émission ou des attestations internationales.[^35]
+
+## Section 3a[^36] Registre des échanges de quotas d’émission
 
 ###### Art. 28a
 
@@ -318,7 +327,7 @@ Les personnes assujetties à l’impôt en vertu de la loi du 21 juin 1996 sur l
 
 # Chapitre 5 Taxe sur le CO<sub>2</sub>
 
-## Section 1 Perception de la taxe[^29]
+## Section 1 Perception de la taxe[^37]
 
 ###### Art. 29 Taxe sur le CO<sub>2</sub> prélevée sur les combustibles
 
@@ -330,16 +339,20 @@ Les personnes assujetties à l’impôt en vertu de la loi du 21 juin 1996 sur l
 
 Sont assujetties à la taxe:
 
-- a. pour la taxe sur le charbon: les personnes assujetties à l’obligation de déclarer lors de l’importation en vertu de la loi du 18 mars 2005 sur les douanes[^30] ainsi que les fabricants et les producteurs exerçant leur activité en Suisse;
-- b. pour la taxe sur les autres agents énergétiques fossiles: les personnes assujetties à l’impôt en vertu de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^31].
+- a. pour la taxe sur le charbon: les personnes assujetties à l’obligation de déclarer lors de l’importation en vertu de la loi du 18 mars 2005 sur les douanes[^38] ainsi que les fabricants et les producteurs exerçant leur activité en Suisse;
+- b. pour la taxe sur les autres agents énergétiques fossiles: les personnes assujetties à l’impôt en vertu de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^39].
 
-## Section 2 Remboursement de la taxe sur le CO<sub>2</sub> aux exploitants[^32] s’engageant à limiter leurs émissions de gaz à effet de serre[^33]
+## Section 2 Remboursement de la taxe sur le CO<sub>2</sub> aux exploitants[^40] s’engageant à limiter leurs émissions de gaz à effet de serre[^41]
 
-###### Art. 31 Engagement à réduire les émissions de gaz à effet de serre[^34]
+###### Art. 31 Engagement à réduire les émissions de gaz à effet de serre[^42]
 
-<sup>1</sup> La taxe sur le CO<sub>2</sub> est remboursée sur demande aux exploitants d’installations[^35] de certains secteurs économiques pour autant qu’ils s’engagent envers la Confédération à limiter leurs émissions de gaz à effet de serre dans une proportion donnée d’ici à 2020 (engagement de réduction) et qu’ils fassent rapport chaque année sur les efforts consentis.[^36]
+<sup>1</sup> La taxe sur le CO<sub>2</sub> est remboursée sur demande aux exploitants d’installations[^43] de certains secteurs économiques pour autant qu’ils s’engagent envers la Confédération à limiter leurs émissions de gaz à effet de serre dans une proportion donnée d’ici à 2020 (engagement de réduction) et qu’ils fassent rapport chaque année sur les efforts consentis.[^44]
 
-<sup>1bis</sup> Les engagements de réduction au sens de l’al. 1 peuvent être prolongés jusqu’à fin 2021 à condition que la réduction suive une trajectoire linéaire de même ampleur et qu’une demande en ce sens ait été déposée au plus tard le 31 mai 2021.[^37]
+<sup>1bis</sup> Les engagements de réduction au sens de l’al. 1 peuvent être prolongés jusqu’à fin 2021 à condition que la réduction suive une trajectoire linéaire de même ampleur et qu’une demande en ce sens ait été déposée au plus tard le 31 mai 2021.[^45]
+
+<sup>1ter</sup> Les engagements de réduction au sens de l’al. 1<sup>bis</sup> peuvent être prolongés jusqu’à fin 2024 à condition que les exploitants s’engagent à réaliser une réduction supplémentaire, par rapport à ce qui est prévu aux al. 1 et 1<sup>bis</sup>, dans une proportion donnée et qu’une demande en ce sens ait été déposée avant la date fixée par le Conseil fédéral.[^46]
+
+<sup>1quater</sup> Les exploitants visés à l’al. 1 qui n’ont pas encore pris d’engagement de réduction peuvent également s’engager à réduire, d’ici à fin 2024, leurs émissions de gaz à effet de serre dans une proportion donnée.[^47]
 
 <sup>2</sup>
 
@@ -350,27 +363,32 @@ Le Conseil fédéral désigne les secteurs économiques en tenant compte des él
 
 <sup>3</sup>
 
-L’étendue de l’engagement de réduction est déterminée notamment en fonction des éléments suivants:[^38]
+L’étendue de l’engagement de réduction est déterminée notamment en fonction des éléments suivants:[^48]
 
 - a. émissions de gaz à effet de serre convenues en moyenne pour la période allant de 2008 à 2012;
 - b. objectif fixé à l’art. 3.
 
-<sup>4</sup> Le Conseil fédéral détermine dans quelle mesure les exploitants peuvent remplir leur engagement de réduction par la remise de certificats de réduction des émissions.[^39]
+<sup>4</sup>
+
+Le Conseil fédéral détermine dans quelle mesure les exploitants peuvent remplir leur engagement de réduction:
+
+- a. jusqu’en 2021: par la remise de certificats de réduction des émissions;
+- b. à partir de 2022: par la remise de droits d’émission.[^49]
 
 <sup>5</sup> Sur demande d’un exploitant, la Confédération peut également tenir compte des réductions d’émissions réalisées hors de ses unités de production grâce à l’amélioration de produits.
 
 <sup>6</sup> Le Conseil fédéral peut exclure le remboursement si celui-ci entraîne des frais disproportionnés par rapport au montant considéré.
 
-###### Art. 31a[^40] Exploitants d’installations CCF ayant pris un engagement de réduction[^41]
+###### Art. 31a[^50] Exploitants d’installations CCF ayant pris un engagement de réduction[^51]
 
 <sup>1</sup>
 
 L’engagement de réduction est adapté sur demande pour les exploitants:
 
 - a. qui exploitent une installation CCF répondant aux exigences visées à l’art. 32*a*, et
-- b. qui produisent, dans une mesure déterminée par le Conseil fédéral, des quantités d’électricité supplémentaires par rapport à l’année de référence 2012, utilisées à l’extérieur de l’installation[^42].
+- b. qui produisent, dans une mesure déterminée par le Conseil fédéral, des quantités d’électricité supplémentaires par rapport à l’année de référence 2012, utilisées à l’extérieur de l’installation[^52].
 
-<sup>2</sup> 40 % de la taxe sur le CO<sub>2</sub> perçue sur les combustibles dont il est avéré qu’ils sont utilisés pour produire de l’électricité conformément à l’al. 1 sont uniquement remboursés si l’entreprise peut fournir à la Confédération la preuve qu’elle a pris des mesures d’un montant correspondant à ces moyens, destinées à augmenter sa propre efficacité énergétique ou l’efficacité énergétique d’installations[^43] auxquelles l’installation CCF fournit de l’électricité ou de la chaleur.
+<sup>2</sup> 40 % de la taxe sur le CO<sub>2</sub> perçue sur les combustibles dont il est avéré qu’ils sont utilisés pour produire de l’électricité conformément à l’al. 1 sont uniquement remboursés si l’entreprise peut fournir à la Confédération la preuve qu’elle a pris des mesures d’un montant correspondant à ces moyens, destinées à augmenter sa propre efficacité énergétique ou l’efficacité énergétique d’installations[^53] auxquelles l’installation CCF fournit de l’électricité ou de la chaleur.
 
 <sup>3</sup>
 
@@ -384,11 +402,11 @@ Le Conseil fédéral règle les modalités, notamment:
 
 ###### Art. 32 Sanction en cas de non-respect des engagements
 
-<sup>1</sup> Les exploitants d’installations visés à l’art. 31 qui ne respectent pas leurs engagements de réduction envers la Confédération lui versent un montant de 125 francs par tonne d’éq.-CO<sub>2</sub> supplémentaire émise.[^44]
+<sup>1</sup> Les exploitants d’installations visés à l’art. 31 qui ne respectent pas leurs engagements de réduction envers la Confédération lui versent un montant de 125 francs par tonne d’éq.-CO<sub>2</sub> supplémentaire émise.[^54]
 
-<sup>2</sup> Des certificats de réduction des émissions correspondant aux tonnes d’éq.-CO<sub>2</sub> émises en excédent doivent être remis à la Confédération l’année civile suivante.
+<sup>2</sup> Des droits d’émission correspondant aux tonnes d’éq.-CO<sub>2</sub> émises en excédent doivent être remis à la Confédération l’année civile suivante.[^55]
 
-## Section 3[^45] Remboursement de la taxe sur le CO<sub>2</sub> aux exploitants d’installations CCF ne participant pas au SEQE et n’ayant pas pris d’engagement de réduction
+## Section 3[^56] Remboursement de la taxe sur le CO<sub>2</sub> aux exploitants d’installations CCF ne participant pas au SEQE et n’ayant pas pris d’engagement de réduction
 
 ###### Art. 32a Exploitants d’installations CCF ayant droit au remboursement
 
@@ -409,15 +427,15 @@ La taxe sur le CO<sub>2</sub>est partiellement remboursée, conformément à l�
 
 <sup>3</sup> Le Conseil fédéral règle les modalités par analogie à l’art. 31*a*, al. 3. L’art. 31*a*, al. 4, s’applique au produit de la taxe ne pouvant être remboursé.
 
-## Section 4[^46] Remboursement de la taxe sur le CO<sub>2</sub> en cas d’utilisation à des fins non énergétiques
+## Section 4[^57] Remboursement de la taxe sur le CO<sub>2</sub> en cas d’utilisation à des fins non énergétiques
 
 ###### Art. 32c
 
 La taxe sur le CO<sub>2</sub> prélevée sur les combustibles est remboursée sur demande aux personnes qui apportent la preuve qu’elles n’ont pas utilisé ces combustibles à des fins énergétiques.
 
-## Section 5 Procédure[^47]
+## Section 5 Procédure[^58]
 
-###### Art. 33 ... [^48]
+###### Art. 33 ... [^59]
 
 <sup>1</sup> Les dispositions de procédure de la législation sur l’imposition des huiles minérales s’appliquent à la perception et au remboursement de la taxe sur le CO<sub>2</sub>. L’al. 2 est réservé.
 
@@ -425,9 +443,9 @@ La taxe sur le CO<sub>2</sub> prélevée sur les combustibles est remboursée su
 
 # Chapitre 6 Utilisation des produits
 
-###### Art. 34[^49] Réduction des émissions de CO<sub>2</sub> des bâtiments
+###### Art. 34[^60] Réduction des émissions de CO<sub>2</sub> des bâtiments
 
-<sup>1</sup> Un tiers du produit de la taxe sur le CO<sub>2</sub>, mais au plus 450 millions de francs par an, est affecté au financement des mesures de réduction à long terme des émissions de CO<sub>2</sub> des bâtiments, y compris les mesures de diminution de la consommation d’électricité durant les mois d’hiver. À cet effet, la Confédération accorde aux cantons des contributions globales destinées aux mesures d’encouragement visées aux art. 47, 48 et 50, de la loi du 30 septembre 2016 sur l’énergie (LEne)[^50].
+<sup>1</sup> Un tiers du produit de la taxe sur le CO<sub>2</sub>, mais au plus 450 millions de francs par an, est affecté au financement des mesures de réduction à long terme des émissions de CO<sub>2</sub> des bâtiments, y compris les mesures de diminution de la consommation d’électricité durant les mois d’hiver. À cet effet, la Confédération accorde aux cantons des contributions globales destinées aux mesures d’encouragement visées aux art. 47, 48 et 50, de la loi du 30 septembre 2016 sur l’énergie (LEne)[^61].
 
 <sup>2</sup> Afin de réduire à long terme les émissions de CO<sub>2</sub> des bâtiments, la Confédération soutient les projets d’utilisation directe de la géothermie pour la production de chaleur. Elle y consacre une petite partie des moyens prévus à l’al. 1, mais au maximum 30 millions de francs. Le Conseil fédéral fixe les critères et les modalités du soutien ainsi qu’un plafond annuel aux contributions financières.
 
@@ -462,9 +480,9 @@ Il permet à la Confédération de cautionner des prêts à des entreprises afin
 
 <sup>2</sup> La part revenant à la population est répartie de façon égale entre toutes les personnes physiques. Le Conseil fédéral règle les modalités et la procédure de répartition. Il peut charger les cantons, des corporations de droit public ou des particuliers de procéder à la répartition, en les indemnisant en conséquence.
 
-<sup>3</sup> La part revenant aux milieux économiques est versée aux employeurs, par l’intermédiaire des caisses de compensation AVS, proportionnellement au salaire déterminant versé aux employés (art. 5 de la LF du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^51]). Les caisses de compensation AVS sont indemnisées en conséquence.
+<sup>3</sup> La part revenant aux milieux économiques est versée aux employeurs, par l’intermédiaire des caisses de compensation AVS, proportionnellement au salaire déterminant versé aux employés (art. 5 de la LF du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^62]). Les caisses de compensation AVS sont indemnisées en conséquence.
 
-###### Art. 37[^52] Attribution du produit de la sanction
+###### Art. 37[^63] Attribution du produit de la sanction
 
 Le produit de la sanction prévue à l’art. 13 est versé au fonds pour les routes nationales et le trafic d’agglomération.
 
@@ -472,7 +490,7 @@ Le produit de la sanction prévue à l’art. 13 est versé au fonds pour les ro
 
 Les produits se composent des recettes, y compris les intérêts, déduction faite des frais d’exécution.
 
-# Chapitre 7 Exécution et encouragement
+# Chapitre 7 Exécution, procédure et encouragement[^64]
 
 ###### Art. 39 Exécution
 
@@ -483,15 +501,15 @@ Les produits se composent des recettes, y compris les intérêts, déduction fai
 Dans le cadre de l’exécution des traités internationaux relatifs au couplage des SEQE, le Conseil fédéral peut:
 
 - a. édicter des prescriptions sur les modalités d’exécution de tâches déléguées à la Suisse;
-- b. déléguer certaines tâches à des autorités étrangères ou internationales.[^53]
+- b. déléguer certaines tâches à des autorités étrangères ou internationales.[^65]
 
 <sup>2</sup> Il peut confier certaines tâches aux cantons ou à des organisations privées.
 
 <sup>3</sup> Il règle la procédure d’exécution des sanctions.
 
-<sup>4</sup> L’Office fédéral de l’environnement statue sur les questions portant sur la protection du climat.
+<sup>4</sup> L’Office fédéral de l’environnement (OFEV) statue sur les questions portant sur la protection du climat.[^66]
 
-<sup>5</sup> Il édicte des prescriptions sur la forme que doivent revêtir les demandes, les notifications et les rapports. Il peut ordonner que les données soient traitées de manière électronique. Dans ce cas, il précise notamment les exigences applicables en matière d’interopérabilité des systèmes informatiques et de sécurité des données.[^54]
+<sup>5</sup> Il édicte des prescriptions sur la forme que doivent revêtir les demandes, les notifications et les rapports. Il peut ordonner que les données soient traitées de manière électronique. Dans ce cas, il précise notamment les exigences applicables en matière d’interopérabilité des systèmes informatiques et de sécurité des données.[^67]
 
 ###### Art. 40 Évaluation
 
@@ -508,7 +526,7 @@ Le Conseil fédéral évalue périodiquement:
 
 <sup>4</sup> Il présente à intervalles réguliers un rapport à l’Assemblée fédérale.
 
-###### Art. 40a[^55] Obligation de renseigner
+###### Art. 40a[^68] Obligation de renseigner
 
 <sup>1</sup> Les renseignements nécessaires à l’exécution de la présente loi doivent être fournis aux autorités fédérales.
 
@@ -525,13 +543,37 @@ Sont notamment tenus de fournir des renseignements:
 
 <sup>3</sup> Les documents nécessaires doivent être mis gratuitement à la disposition des autorités fédérales et l’accès aux locaux des entreprises doit être garanti pendant les heures de travail ordinaires.
 
-###### Art. 40b[^56] Traitement des données personnelles
+###### Art. 40b[^69] Traitement des données personnelles
 
 <sup>1</sup> Les autorités fédérales compétentes peuvent traiter des données personnelles, y compris des données sensibles concernant des poursuites ou sanctions pénales ou administratives, dans le cadre défini par la présente loi.
 
 <sup>2</sup> Elles peuvent conserver ces données sous forme électronique.
 
 <sup>3</sup> Le Conseil fédéral détermine les catégories de données personnelles dont le traitement est autorisé ainsi que la durée de leur conservation.
+
+###### Art. 40c[^70] Systèmes d’information et de documentation
+
+<sup>1</sup> L’OFEV exploite des systèmes d’information et de documentation pour exécuter électroniquement les procédures prévues par la présente loi. Le Conseil fédéral désigne les procédures qui sont traitées électroniquement.
+
+<sup>2</sup> L’OFEV garantit l’authenticité et l’intégrité des données transmises dans le cadre de l’exécution électronique des procédures.
+
+<sup>3</sup> Lorsque des données dont la signature est prescrite par la loi sont déposées par voie électronique, les autorités fédérales compétentes peuvent reconnaître, en lieu et place de la signature électronique qualifiée, une autre forme de confirmation électronique des données par la personne concernée par la procédure correspondante.
+
+<sup>4</sup>
+
+L’OFEV peut accorder aux organes et personnes suivants l’accès aux systèmes d’information et de documentation:
+
+- a. Office fédéral de l’énergie;
+- b. Office fédéral des assurances sociales;
+- c. Office fédéral de l’aviation civile;
+- d. Office fédéral de la douane et de la sécurité des frontières (OFDF);
+- e. organisations privées visées à l’art. 39, al. 2;
+- f. requérants, personnes assujetties à l’obligation de déclarer et exploitants au sens de la présente loi;
+- g. organismes de validation et de vérification agréés;
+- h. organismes de contrôle mandatés par lui;
+- i. autres organes et personnes désignés par le Conseil fédéral, pour autant que cela soit nécessaire à l’accomplissement des tâches et au respect des obligations prévues par la présente loi.
+
+<sup>5</sup> Les organes et personnes visés à l’al. 4 peuvent consulter et traiter les données personnelles enregistrées dans les systèmes d’information et de documentation, y compris les données sensibles relatives à des poursuites ou des sanctions pénales et administratives, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches et au respect des obligations prévues par la présente loi.
 
 ###### Art. 41 Formation et formation continue
 
@@ -564,7 +606,7 @@ Sont notamment tenus de fournir des renseignements:
 
 <sup>2</sup> Dans les cas graves ou en cas de récidive, une amende pouvant atteindre 30 000 francs ou la valeur de la taxe mise en péril peut être prononcée, pour autant qu’il en résulte un montant plus élevé.
 
-###### Art. 44 Fausses déclarations concernant les véhicules[^57]
+###### Art. 44 Fausses déclarations concernant les véhicules[^71]
 
 <sup>1</sup> Quiconque fournit intentionnellement de fausses indications pour les calculs définis à l’art. 12 est puni d’une amende de 30 000 francs au plus.
 
@@ -572,21 +614,21 @@ Sont notamment tenus de fournir des renseignements:
 
 ###### Art. 45 Relation avec la loi fédérale sur le droit pénal administratif
 
-<sup>1</sup> Les infractions sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^58].
+<sup>1</sup> Les infractions sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^72].
 
-<sup>2</sup> La poursuite et le jugement incombent à l’Administration fédérale des douanes.
+<sup>2</sup> La poursuite et le jugement incombent à l’OFDF.[^73]
 
-<sup>3</sup> Si l’acte constitue à la fois une infraction visée à l’art. 42 ou 43 et une infraction à la législation douanière ou à d’autres actes législatifs fédéraux régissant les taxes que l’Administration fédérale des douanes est chargée de poursuivre, la peine applicable est celle prévue pour l’infraction la plus grave, augmentée de manière appropriée.
+<sup>3</sup> Si l’acte constitue à la fois une infraction visée à l’art. 42 ou 43 et une infraction à la législation douanière ou à d’autres actes législatifs fédéraux régissant les taxes que l’OFDF est chargé de poursuivre, la peine applicable est celle prévue pour l’infraction la plus grave, augmentée de manière appropriée.[^74]
 
 # Chapitre 9 Dispositions finales
 
 ###### Art. 46 Abrogation du droit en vigueur
 
-La loi du 8 octobre 1999 sur le CO<sub>2</sub>[^59] est abrogée.
+La loi du 8 octobre 1999 sur le CO<sub>2</sub>[^75] est abrogée.
 
 ###### Art. 47 Modification du droit en vigueur
 
-... [^60]
+... [^76]
 
 ###### Art. 48 Report des droits d’émission et des certificats de réduction des émissions non utilisés
 
@@ -594,11 +636,19 @@ La loi du 8 octobre 1999 sur le CO<sub>2</sub>[^59] est abrogée.
 
 <sup>2</sup> Les certificats de réduction des émissions qui n’ont pas été utilisés au cours de la période allant de 2008 à 2012 ne peuvent être reportés qu’en volume limité sur la période allant de 2013 à 2020. Le Conseil fédéral règle les modalités.
 
-###### Art. 48a[^61] Report des droits d’émission et des certificats de réduction des émissions non utilisés durant la période allant de 2013 à 2020
+###### Art. 48a[^77] Report des droits d’émission et des certificats de réduction des émissions non utilisés durant la période allant de 2013 à 2020
 
 <sup>1</sup> Les droits d’émission qui n’ont pas été utilisés au cours de la période allant de 2013 à 2020 peuvent être reportés sans limitation sur l’année 2021.
 
 <sup>2</sup> Les certificats de réduction des émissions qui n’ont pas été utilisés au cours de la période allant de 2013 à 2020 ne peuvent être reportés qu’en volume limité sur l’année 2021. Le Conseil fédéral règle les modalités.
+
+###### Art. 48b[^78] Report des droits d’émission, des certificats de réduction des émissions et des attestations non utilisés en 2021
+
+<sup>1</sup> Les droits d’émission qui n’ont pas été utilisés en 2021 peuvent être reportés sans limitation sur la période allant de 2022 à 2024.
+
+<sup>2</sup> Les certificats de réduction des émissions qui n’ont pas été utilisés en 2021 peuvent être reportés sans limitation sur la période allant de 2022 à 2024.
+
+<sup>3</sup> Les attestations obtenues pour des réductions d’émissions réalisées en Suisse au cours de la période allant de 2013 à 2021 qui n’ont pas été utilisées peuvent être reportées sans limitation sur la période allant de 2022 à 2024.
 
 ###### Art. 49 Disposition transitoire pour la perception et le remboursement de la taxe sur le CO<sub>2</sub> et pour la distribution du produit
 
@@ -606,11 +656,11 @@ La loi du 8 octobre 1999 sur le CO<sub>2</sub>[^59] est abrogée.
 
 <sup>2</sup> Le produit de la taxe sur le CO<sub>2</sub> prélevée avant l’entrée en vigueur de la présente loi est distribué à la population et aux milieux économiques selon l’ancien droit.
 
-###### Art. 49a[^62] Dispositions transitoires relatives à la modification du 30 septembre 2016
+###### Art. 49a[^79] Dispositions transitoires relatives à la modification du 30 septembre 2016
 
 <sup>1</sup> Pour les voitures de livraison et les tracteurs à sellette légers, un rapport au sens de l’art. 10*b*, al. 1, est établi pour la première fois en 2019.
 
-<sup>2</sup> Le produit soumis à affectation visé à l’art. 34 dans sa version du 23 décembre 2011[^63] issu de la taxe sur le CO<sub>2</sub> prélevée, mais non utilisée, jusqu’à l’entrée en vigueur de modification du 30 septembre 2016 est utilisé conformément au nouveau droit.
+<sup>2</sup> Le produit soumis à affectation visé à l’art. 34 dans sa version du 23 décembre 2011[^80] issu de la taxe sur le CO<sub>2</sub> prélevée, mais non utilisée, jusqu’à l’entrée en vigueur de modification du 30 septembre 2016 est utilisé conformément au nouveau droit.
 
 <sup>3</sup> Le produit soumis à affectation visé à l’art. 34 réalisé en 2017 peut être employé jusqu’à concurrence de 100 millions de francs dans le cadre de l’art. 34, al. 3, let. a, dans sa version du 23 décembre 2011. De plus, il est possible de rembourser aux cantons les coûts d’exécution qui résultent du remplacement anticipé des conventions-programmes par les contributions globales.
 
@@ -620,69 +670,86 @@ La loi du 8 octobre 1999 sur le CO<sub>2</sub>[^59] est abrogée.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2013[^64]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2013[^81]
 
 [^1]: RS 101
 [^2]: FF 2009 6723
 [^3]: FF 2010 885
 [^4]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
 [^5]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^6]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^7]: Introduit par le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
-[^8]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^9]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^10]: Introduit par le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
-[^11]: RS 641.61
-[^12]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^13]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
-[^14]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^15]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
-[^16]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^17]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
+[^6]: RS 0.814.011
+[^7]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^8]: RS 0.814.012
+[^9]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^10]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^11]: Introduit par le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2 (RO 2020 1269; FF 2019 5451, 5575). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^12]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^13]: Abrogé par le ch. I de la LF du 17 déc. 2021, avec effet au 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^14]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^15]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^16]: Introduit par le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451, 5575).
+[^17]: RS 641.61
 [^18]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^19]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^20]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
-[^21]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^19]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451, 5575).
+[^20]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^21]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451, 5575).
 [^22]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^23]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^24]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
-[^25]: Abrogés par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, avec effet au 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^26]: RS 641.61
-[^27]: RS 641.61
-[^28]: Introduite par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^29]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^30]: RS 631.0
-[^31]: RS 641.61
-[^32]: Nouvelle expression selon l’annexe al. 2 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399). Il n’a été tenu compte de cette mod. que dans les dispositions mentionnées au RO.
-[^33]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^34]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^35]: Nouvelle expression selon l’annexe al. 1 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399). Il a été tenu compte de cette mod. dans tout le texte.
-[^36]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^37]: Introduit par le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
-[^38]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^39]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^40]: Introduit par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^41]: Nouvelle teneur selon l’annexe al. 3 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^42]: Nouvelle expression selon l’annexe al. 4 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^43]: Nouvelle expression selon l’annexe al. 5 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399). Il n’a été tenu compte de cette mod. que dans les dispositions mentionnées au RO.
+[^23]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451, 5575).
+[^24]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^25]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^26]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451, 5575).
+[^27]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^28]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^29]: Nouvelle teneur selon l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^30]: Nouvelle teneur selon le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451, 5575).
+[^31]: Abrogés par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, avec effet au 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^32]: RS 641.61
+[^33]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^34]: RS 641.61
+[^35]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^36]: Introduite par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^37]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^38]: RS 631.0
+[^39]: RS 641.61
+[^40]: Nouvelle expression selon l’annexe al. 2 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399). Il n’a été tenu compte de cette mod. que dans les dispositions mentionnées au RO.
+[^41]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^42]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^43]: Nouvelle expression selon l’annexe al. 1 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399). Il a été tenu compte de cette mod. dans tout le texte.
 [^44]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^45]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^46]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^47]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^48]: Abrogé par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^49]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^50]: RS 730.0
-[^51]: RS 831.10
-[^52]: Nouvelle teneur selon l’annexe ch. II 2 de la L sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
-[^53]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^54]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^55]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^56]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
-[^57]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^58]: RS 313.0
-[^59]: [RO 2000 979, 2007 1411 annexe ch. 10, 2009 5043 art. 10, 2010 951, 2011 13, 2012 351]
-[^60]: La mod. peut être consultée au RO 2012 6989.
-[^61]: Introduit par le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451 5575).
-[^62]: Introduit par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^63]: RO 2012 6989
-[^64]: ACF du 30 nov. 2012
+[^45]: Introduit par le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451, 5575).
+[^46]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^47]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^48]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^49]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^50]: Introduit par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^51]: Nouvelle teneur selon l’annexe al. 3 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^52]: Nouvelle expression selon l’annexe al. 4 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^53]: Nouvelle expression selon l’annexe al. 5 de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399). Il n’a été tenu compte de cette mod. que dans les dispositions mentionnées au RO.
+[^54]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^55]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^56]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^57]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^58]: Introduite par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^59]: Abrogé par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^60]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^61]: RS 730.0
+[^62]: RS 831.10
+[^63]: Nouvelle teneur selon l’annexe ch. II 2 de la L sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
+[^64]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^65]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^66]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^67]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^68]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^69]: Introduit par l’annexe de l’AF du 22 mars 2019 portant approbation et mise en œuvre de l’Accord conclu entre la Suisse et l’Union européenne sur le couplage de leurs systèmes d’échange de quotas d’émission, en vigueur depuis le 1er janv. 2020 (RO 2019 4327; FF 2018 399).
+[^70]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^71]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^72]: RS 313.0
+[^73]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^74]: Nouvelle teneur selon le ch. I 23 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^75]: [RO 2000 979, 2007 1411 annexe ch. 10, 2009 5043 art. 10, 2010 951, 2011 13, 2012 351]
+[^76]: La mod. peut être consultée au RO 2012 6989.
+[^77]: Introduit par le ch. I 2 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur depuis le 1er janv. 2021 (RO 2020 1269; FF 2019 5451, 5575).
+[^78]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2022 262; FF 2021 2252, 2254).
+[^79]: Introduit par l’annexe ch. II 2 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^80]: RO 2012 6989
+[^81]: ACF du 30 nov. 2012
