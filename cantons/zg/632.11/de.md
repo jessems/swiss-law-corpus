@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/2148/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/2286/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Steuergesetz
 
-Vom 30. Januar 2001 (Stand 1. Januar 2021)
+Vom 30. Januar 2001 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -83,9 +83,11 @@ beschliesst:
 
 <sup>2</sup> Der Anspruch auf Reduktion des Marktmietwertes setzt kumulativ voraus:
 
-- a) Mindestgrösse der Wohnung: 5 Zimmer;
-- b) Verzicht auf jegliche Nutzung der entsprechenden Zimmer (auch nicht als Lagerräume);
+- a) \* Mindestgrösse der Wohnung: 5 Zimmer, wobei Zimmer über 30 m² als zwei Zimmer angerechnet werden;
+- b) \* Verzicht auf Nutzung der entsprechenden Zimmer (auch nicht als Lagerräume; das Stehenlassen der vorhandenen Möbel gilt nicht als Nutzung);
 - c) Verminderung der bisherigen Wohnbedürfnisse.
+
+<sup>2a</sup> Für die Berechnung der Unternutzung werden Zimmer über 30 m² als zwei Zimmer angerechnet. Küche, Badezimmer, WC und Nebenräume (Entrée, Estrich, Keller, Garage etc.) werden zusammen zwei Zimmern gleichgesetzt. \*
 
 <sup>3</sup> In der Regel wird kein Unternutzungsabzug gewährt, wenn die Liegenschaftsrechnung (steuerbarer Eigenmietwert abzüglich Schuldzinsen und Unterhalt) ein negatives Ergebnis ergibt.
 
@@ -211,7 +213,7 @@ beschliesst:
 
 <sup>2</sup> Auf ein Gesuch kann nicht eingetreten werden,
 
-- a) wenn eine Besteuerung als Holding- oder Verwaltungsgesellschaft erfolgt;
+- a) \* …
 - b) wenn einem Unternehmen bereits andernorts Steuererleichterungen gewährt wurden. Vorbehalten bleiben Ausnahmefälle.
 
 <sup>3</sup> Steuererleichterungen können bei besonderen Voraussetzungen gewährt werden wie insbesondere
@@ -431,11 +433,11 @@ nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende Steuer
 
 <sup>2</sup> Die Verrechnungssteuer wird in der Regel mit den vom Kanton und den Gemeinden zu erhebenden Einkommens- und Vermögenssteuern verrechnet. In Ausnahmefällen kann eine Rückerstattung in bar erfolgen.
 
-## 9.3. Pauschale Steueranrechnung
+## 9.3. Anrechnung ausländischer Quellensteuern \*
 
 ###### § 52 Zuständigkeit
 
-<sup>1</sup> Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben die Verordnung über die pauschale Steueranrechnung vom 22. August 1967[^6] und trifft die entsprechenden Entscheide.
+<sup>1</sup> Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben die Verordnung über die Anrechnung ausländischer Quellensteuern vom 22. August 1967[^6] und trifft die entsprechenden Entscheide. \*
 
 ###### § 53 Verfahren
 
@@ -445,19 +447,17 @@ nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende Steuer
 
 <sup>1</sup> Der Antrag auf Anrechnung ist zusammen mit der Steuererklärung einzureichen.
 
-<sup>2</sup> Der Betrag der pauschalen Steueranrechnung wird mit den Steuern des Bundes, des Kantons und der Gemeinden verrechnet oder den Begünstigten ausbezahlt.
+<sup>2</sup> Der Betrag der Steueranrechnung wird mit den Steuern des Bundes, des Kantons und der Gemeinden verrechnet oder den Begünstigten ausbezahlt. \*
 
 ###### § 55 Belastung von Kanton und Gemeinden
 
-<sup>1</sup> Der dem Bund gemäss Art. 20 der Bundesverordnung nicht zu belastende Teil der Beträge der pauschalen Steueranrechnung wird vom Kanton und den steuerberechtigten Gemeinden anteilsmässig entsprechend dem effektiven Steuerertrag aus der Veranlagung der anspruchsberechtigten Person getragen.
+<sup>1</sup> Der dem Bund gemäss Art. 20 der Bundesverordnung nicht zu belastende Teil der Beträge der Steueranrechnung wird vom Kanton und den steuerberechtigten Gemeinden anteilsmässig entsprechend dem effektiven Steuerertrag aus der Veranlagung der anspruchsberechtigten Person getragen. \*
 
 # 10. Schlussbestimmungen
 
 ###### § 56 \* …
 
-###### § 57 Wechsel der zeitlichen Bemessung bei der direkten Bundessteuer
-
-<sup>1</sup> Der Abzug der ausserordentlichen Aufwendungen erfolgt für die direkte Bundessteuer nach dem für die Kantons- und Gemeindesteuern massgebenden Revisionsverfahren (Art. 218 Abs. 4 Bst. a DBG).
+###### § 57 \* …
 
 ###### § 58 Inkrafttreten und Aufhebung bisherigen Rechts
 
@@ -534,6 +534,15 @@ GS 27, 1
 | 20.10.2020 | 01.01.2021 | § 29 Abs. 2 | eingefügt | GS 2020/061 |
 | 20.10.2020 | 01.01.2021 | § 30 | aufgehoben | GS 2020/061 |
 | 20.10.2020 | 01.01.2021 | § 32 Abs. 3 | geändert | GS 2020/061 |
+| 04.05.2021 | 01.01.2022 | § 7 Abs. 2, a) | geändert | GS 2021/068 |
+| 04.05.2021 | 01.01.2022 | § 7 Abs. 2, b) | geändert | GS 2021/068 |
+| 04.05.2021 | 01.01.2022 | § 7 Abs. 2a | eingefügt | GS 2021/068 |
+| 04.05.2021 | 01.01.2022 | § 24 Abs. 2, a) | aufgehoben | GS 2021/068 |
+| 04.05.2021 | 01.01.2022 | Titel 9.3. | geändert | GS 2021/068 |
+| 04.05.2021 | 01.01.2022 | § 52 Abs. 1 | geändert | GS 2021/068 |
+| 04.05.2021 | 01.01.2022 | § 54 Abs. 2 | geändert | GS 2021/068 |
+| 04.05.2021 | 01.01.2022 | § 55 Abs. 1 | geändert | GS 2021/068 |
+| 04.05.2021 | 01.01.2022 | § 57 | aufgehoben | GS 2021/068 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -549,6 +558,9 @@ GS 27, 1
 | § 4 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/070 |
 | § 4 Abs. 3 | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
 | § 6 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/070 |
+| § 7 Abs. 2, a) | 04.05.2021 | 01.01.2022 | geändert | GS 2021/068 |
+| § 7 Abs. 2, b) | 04.05.2021 | 01.01.2022 | geändert | GS 2021/068 |
+| § 7 Abs. 2a | 04.05.2021 | 01.01.2022 | eingefügt | GS 2021/068 |
 | § 9 Abs. 2 | 19.08.2014 | 01.01.2015 | eingefügt | GS 2014/045 |
 | § 9 Abs. 2 | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
 | § 11 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
@@ -573,6 +585,7 @@ GS 27, 1
 | § 19<sup>bis</sup> | 02.10.2012 | 01.01.2013 | eingefügt | GS 31, 631 |
 | § 19<sup>bis</sup> | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
 | § 22 | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
+| § 24 Abs. 2, a) | 04.05.2021 | 01.01.2022 | aufgehoben | GS 2021/068 |
 | § 26 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 29 | 20.10.2020 | 01.01.2021 | Titel geändert | GS 2020/061 |
 | § 29 Abs. 1 | 20.10.2020 | 01.01.2021 | geändert | GS 2020/061 |
@@ -587,9 +600,14 @@ GS 27, 1
 | § 36 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/069 |
 | § 37 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/069 |
 | § 47<sup>bis</sup> | 09.12.2008 | 01.01.2009 | eingefügt | GS 29, 1029 |
+| Titel 9.3. | 04.05.2021 | 01.01.2022 | geändert | GS 2021/068 |
+| § 52 Abs. 1 | 04.05.2021 | 01.01.2022 | geändert | GS 2021/068 |
+| § 54 Abs. 2 | 04.05.2021 | 01.01.2022 | geändert | GS 2021/068 |
+| § 55 Abs. 1 | 04.05.2021 | 01.01.2022 | geändert | GS 2021/068 |
 | § 56 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 56 | 07.12.2010 | 01.01.2011 | wieder in Kraft | GS 30, 791 |
 | § 56 | 02.10.2012 | 01.01.2013 | aufgehoben | GS 31, 631 |
+| § 57 | 04.05.2021 | 01.01.2022 | aufgehoben | GS 2021/068 |
 
 [^1]: BGS 632.1
 [^2]: SR 823.11
