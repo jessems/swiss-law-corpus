@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/67151/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches
-vom 30. April 1911 (Stand 1. Juni 2017)
+vom 30. April 1911 (Stand 1. Januar 2022)
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 in Vollziehung von Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches1),
 erlässt folgendes Gesetz:
@@ -137,7 +137,8 @@ Veröffentlichung und Entscheid
 
 1
 
-Das Kantonsgerichtspräsidium erlässt die notwendigen Veröffentlichungen und fällt den Entscheid. Dem Gesuchsteller ist hievon schriftlich Mitteilung zu machen. Wird die Verschollenheitserklärung oder die Feststellung des Todes ausgesprochen, so wird gleichzeitig der Beginn ihrer Wirksamkeit festgesetzt. Es erfolgt alsdann die Veröffentlichung des Entscheides und die Mitteilung an das Zivilstandsamt. *
+Das Kantonsgerichtspräsidium erlässt die notwendigen Veröffentlichungen und fällt den Entscheid. Dem Gesuchsteller ist hievon schriftlich Mitteilung zu machen. Wird die Verschollenheitserklärung oder die Feststellung des Todes ausgesprochen, so wird gleichzeitig der Beginn ihrer
+Wirksamkeit festgesetzt. Es erfolgt alsdann die Veröffentlichung des Entscheides und die Mitteilung an das Zivilstandsamt. *
 Art. 20
 
 Verschollenheit und Eheauflösung
@@ -184,7 +185,7 @@ Findelkind
 
 1
 
-Wer ein Kind von unbekannter Abkunft findet (46), hat den Einwohnergemeindepräsidenten des Fundortes sofort zu benachrichtigen.
+Wer ein Kind von unbekannter Abkunft findet (46), hat den Einwohner gemeindepräsidenten des Fundortes sofort zu benachrichtigen.
 2.1.2. Juristische Personen
 Art. 25
 
@@ -235,7 +236,7 @@ Verwaltung
 
 1
 
-Auf die Verwaltung von Stiftungen finden die Vorschriften über die Ver waltung des Gemeinde- oder Staatsvermögens entsprechende Anwendung. Bei kirchlichen Stiftungen bleibt das kantonale öffentliche Recht
+Auf die Verwaltung von Stiftungen finden die Vorschriften über die Verwaltung des Gemeinde- oder Staatsvermögens entsprechende Anwendung. Bei kirchlichen Stiftungen bleibt das kantonale öffentliche Recht
 vorbehalten (87).
 Art. 29
 
@@ -433,7 +434,7 @@ Das Verwaltungsgericht ist die gerichtliche Beschwerdeinstanz (450).
 2
 
 Das zuständige Gericht im Bereich der fürsorgerischen Unterbringung
-(439) wird durch das Gerichtsorganisationsgesetz4) bestimmt.
+(439) wird durch das Gerichtsorganisationsgesetz 4) bestimmt.
 Art. 61 *
 1
 
@@ -569,7 +570,7 @@ Letztwillige Verfügungen, Aufbewahrung
 
 Die letztwilligen Verfügungen können im Archiv der Wohnsitzgemeinde
 des Erblassers zur Aufbewahrung übergeben werden (505). Über die Aufbewahrung weiterer Dokumente, insbesondere des Vorsorgeauftrags
-(361) und der Patientenverfügung (371) sowie über die Art der Aufbewah rung kann der Regierungsrat Ausführungsbestimmungen erlassen.
+(361) und der Patientenverfügung (371) sowie über die Art der Aufbewahrung kann der Regierungsrat Ausführungsbestimmungen erlassen.
 Art. 77 *
 
 Niederlegung
@@ -959,7 +960,7 @@ Vieh und Räderfuhrwerke entsprechende Anwendung.
 4
 
 Neue Wege dieser Art sollen übrigens nur dann bewilligt werden, wenn
-der Gesuchsteller auf andere Weise sich nicht oder nur allzuschwierig behelfen kann.
+der Gesuchsteller auf andere Weise sich nicht oder nur allzuschwierig be helfen kann.
 5
 
 Wenn solche früher wegen Nichtgebrauch eingegangene Wege wieder
@@ -1066,7 +1067,7 @@ Die Statuten, sowie Plan und Kostenvoranschlag sind während wenigstens 14 Tagen
 2
 
 Die Auflage ist öffentlich bekannt zu machen mit der Aufforderung, allfällige Einsprachen während der Auflagefrist der Gemeindekanzlei schriftlich
-einzureichen. Wer nicht Einspruch erhebt, hat den Statuten und der vor geschlagenen Ausführung des Unternehmens zugestimmt.
+einzureichen. Wer nicht Einspruch erhebt, hat den Statuten und der vorgeschlagenen Ausführung des Unternehmens zugestimmt.
 Art. 119
 
 Genehmigung von Statuten, Plan und Kostenvoranschlag,
@@ -1225,8 +1226,9 @@ Ableitung in öffentliche Gewässer
 
 1
 
-Der Regierungsrat kann das Einführen von privaten oder öffentlichen Abwasserleitungen und Kanalisationen in die öffentlichen Gewässer gestatten. Sofern jedoch dadurch Wasserbezugs- und Tränkrechte benachteiligt
-werden sollten, sind diese Nachteile zu vergüten und die daherigen Entschädigungen im Nichteinigungsfalle auf dem Enteignungswege festzustellen.
+Der Regierungsrat kann das Einführen von privaten oder öffentlichen
+Abwasserleitungen und Kanalisationen in die öffentlichen Gewässer gestatten. Sofern jedoch dadurch Wasserbezugs- und Tränkrechte benachteiligt werden sollten, sind diese Nachteile zu vergüten und die daherigen
+Entschädigungen im Nichteinigungsfalle auf dem Enteignungswege festzustellen.
 2.4.8. Jagd und Fischerei
 Art. 131
 
@@ -1234,7 +1236,7 @@ Betreten von Wald, Weide- und Wiesland
 
 1
 
-Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Ausübung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden ist zu ersetzen.
+Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Aus übung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden ist zu ersetzen.
 2
 
 Wiesland an Privatgewässern darf zur Ausübung der Fischerei nur mit
@@ -1299,7 +1301,7 @@ Anbringen von Bezeichnungstafeln
 Die Gemeinde- und Ortsgemeindebehörden sind berechtigt, auf Privatgrundstücken oder an Privatbauten Tafeln mit Strassennamen, Höhenbezeichnungen, Vermessungs-Versicherungspunkte, Angaben betreffend
 Wasser- und Lichtleitungen, sowie öffentliche Beleuchtungsvorrichtungen
 und dgl. anzubringen, ohne dass dafür Entschädigung verlangt werden
-kann. Billige Wünsche der betreffenden Eigentümer über die Art und Weise der Anbringung derartiger Einrichtungen sind tunlichst zu berücksichtigen. In Streitfällen entscheidet der Regierungsrat.
+kann. Billige Wünsche der betreffenden Eigentümer über die Art und Wei se der Anbringung derartiger Einrichtungen sind tunlichst zu berücksichtigen. In Streitfällen entscheidet der Regierungsrat.
 Art. 137
 
 Befugnisse der Gemeinden betreffend Bauten, Strassen,
@@ -1455,7 +1457,7 @@ Die Ermächtigung an Geldinstitute und Genossenschaften zur
 Abschliessung solcher Geschäfte wird durch den Regierungsrat erteilt.
 3
 
-Wird verpfändetes Vieh aus der Gemeinde, in deren Protokoll es ver schrieben ist, in eine andere Gemeinde gebracht, so ist dem Betreibungsbeamten der letzteren Gemeinde durch denjenigen der erstern hievon
+Wird verpfändetes Vieh aus der Gemeinde, in deren Protokoll es verschrieben ist, in eine andere Gemeinde gebracht, so ist dem Betreibungsbeamten der letzteren Gemeinde durch denjenigen der erstern hievon
 Kenntnis zu geben.
 10)
 
@@ -1552,12 +1554,13 @@ elektronischen Fassung im Internet, den Erwerb von Grundstücken.
 4
 
 Die Mitarbeiter des Grundbuchamts und der Grundbuchbereinigung sind
-gegenüber dem Kanton für den Schaden verantwortlich, der durch ihr Verschulden in der Grundbuchführung entsteht.
+gegenüber dem Kanton für den Schaden verantwortlich, der durch ihr
+Verschulden in der Grundbuchführung entsteht.
 Art. 168c * Regierungsrat
 1
 
-Der Regierungsrat ist die Aufsichtsbehörde.
-
+Der Regierungsrat ist die Aufsichtsbehörde (949d Abs. 2, 953 Abs. 1
+und 956 Abs. 1). *
 2
 
 Er veranlasst regelmässige Inspektionen, wobei er die unmittelbare Aufsicht über die Führung des Grundbuches einem Grundbuchinspektor
@@ -1584,7 +1587,7 @@ Art. 168e * Kantonsgerichtspräsidium
 
 Das Kantonsgerichtspräsidium ist zuständig:
 a.
-für die Eintragung des Eigentums an einem nicht im Grundbuch auf genommenen Grundstück (662);
+für die Eintragung des Eigentums an einem nicht im Grundbuch aufgenommenen Grundstück (662);
 b.
 für die Massnahmen bei Unauffindbarkeit des Grundeigentümers,
 des Dienstbarkeitsberechtigten, des Grundpfandgläubigers sowie
@@ -1816,8 +1819,8 @@ Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
 2
 
-Alle entgegenstehenden Gesetzes- und Verordnungsbestimmungen sind
-dadurch aufgehoben.
+Alle entgegenstehenden Gesetzes- und Verordnungsbestimmungen
+sind dadurch aufgehoben.
 3
 
 Der Regierungsrat ist mit der Bekanntmachung und Vollziehung dieses
@@ -1847,8 +1850,7 @@ seit 1. Januar 1974 (OGS 1973, 5),
 - das Gesetz über die Jugendhilfe vom 2. Dezember 1973, in Kraft seit 2.
 Dezember 1973 (OGS 1974, 87),
 - die Ausführungsbestimmungen zum Kindes- und Adoptionsrecht vom 6.
-Dezember 1977, in Kraft seit 1. Januar 1978 (OGS 1978, 26); es wird zudem festgestellt, dass die Art. 40 bis 43 und 46 bis 54 durch die Änderung
-des ZGB materiell aufgehoben sind,
+Dezember 1977, in Kraft seit 1. Januar 1978 (OGS 1978, 26); es wird zudem festgestellt, dass die Art. 40 bis 43 und 46 bis 54 durch die Änderung des ZGB materiell aufgehoben sind,
 - das Gesetz über die öffentliche Beurkundung (Beurkundungsgesetz)
 vom 30. November 1980, in Kraft seit 1. März 1981 (OGS 1980, 59),
 - das Sozialhilfegesetz vom 23. Oktober 1983, in Kraft seit 1. Januar 1985
@@ -1895,7 +1897,10 @@ und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
 und 44),
 - Nachtrag vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen
 Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft
-seit 1. Juni 2017 (OGS 2017, 26)
+seit 1. Juni 2017 (OGS 2017, 26),
+- Nachtrag vom 28. Oktober 2021 (OGS 2021, 37), Botschaft und Vorlage
+des Regierungsrats vom 1. Juli 2021, Kantonsratssitzungen vom 9. September und 28. Oktober 2021 (22.21.03), in Kraft seit 1. Januar 2022
+(OGS 2021, 42)
 
 36
 
@@ -2800,6 +2805,7 @@ Fundstelle
 01.12.2016
 01.12.2016
 01.12.2016
+28.10.2021
 
 01.06.2017
 01.06.2017
@@ -2810,6 +2816,7 @@ Fundstelle
 01.06.2017
 01.06.2017
 01.06.2017
+01.01.2022
 
 Art. 171
 Art. 172
@@ -2820,6 +2827,8 @@ Art. 176
 Art. 177
 Art. 181a
 Art. 182a
+Art. 168c Abs.
+1
 
 aufgehoben
 aufgehoben
@@ -2830,6 +2839,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 OGS 2016, 79
 OGS 2016, 79
@@ -2840,6 +2850,7 @@ OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
+OGS 2021, 37
 
 41
 
@@ -3537,6 +3548,8 @@ Art. 168 Abs. 1
 Art. 168a
 Art. 168b
 Art. 168c
+Art. 168c Abs.
+1
 Art. 168d
 Art. 168e
 Art. 168f
@@ -3551,8 +3564,6 @@ Art. 171
 Art. 172
 Art. 173
 Art. 174
-Art. 174
-Art. 175
 
 08.06.1986
 08.06.1986
@@ -3579,22 +3590,7 @@ Art. 175
 01.12.2016
 01.12.2016
 01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-01.12.2016
-26.04.1914
-01.12.2016
-21.05.2010
+28.10.2021
 
 01.01.1989
 01.01.1989
@@ -3621,22 +3617,7 @@ Art. 175
 01.06.2017
 01.06.2017
 01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-26.04.1914
-01.06.2017
-01.01.2011
+01.01.2022
 
 aufgehoben
 aufgehoben
@@ -3663,22 +3644,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
+geändert
 
 OGS 1986, 117
 OGS 1986, 117
@@ -3705,6 +3671,53 @@ OGS 1973, 5
 OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
+OGS 2021, 37
+
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+26.04.1914
+
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+26.04.1914
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+
 OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
@@ -3719,8 +3732,6 @@ OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
 OGS 1922, 36
-OGS 2016, 79
-OGS 2010, 33
 45
 
 210.1
@@ -3735,6 +3746,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 174
+Art. 175
 Art. 175
 Art. 176
 Art. 177
@@ -3746,6 +3759,8 @@ Art. 182
 Art. 182a
 
 01.12.2016
+21.05.2010
+01.12.2016
 01.12.2016
 01.12.2016
 08.06.1986
@@ -3755,6 +3770,8 @@ Art. 182a
 26.10.2006
 01.12.2016
 
+01.06.2017
+01.01.2011
 01.06.2017
 01.06.2017
 01.06.2017
@@ -3766,6 +3783,8 @@ Art. 182a
 01.06.2017
 
 aufgehoben
+totalrevidiert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3775,6 +3794,8 @@ eingefügt
 aufgehoben
 eingefügt
 
+OGS 2016, 79
+OGS 2010, 33
 OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
