@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 lang: "fr"
-version: "2020-12-31"
-source: "https://www.lexfind.ch/tolv/194343/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214828/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les finances de l'Etat et des communes (LFinEC)
 
 Etat au
-31 décembre 2020
+1er janvier 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat du 28 août 2013,
@@ -1267,7 +1267,7 @@ administratif, sa valeur nominale sera réévaluée.
 
 16
 
-Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019
+Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1 er janvier 2019
 
 601
 CHAPITRE 3
@@ -1275,53 +1275,28 @@ Consolidation
 Périmètre de
 consolidation
 
-Art. 57 1Les autorités et organes visés à l'article 2, alinéa 1, font d’office partie
-du périmètre de consolidation.
+Art. 5715) 1L’Etat et les communes doivent présenter en annexe de leurs
+comptes les bilans et comptes de résultats condensés des institutions
+indépendantes ainsi que des autres autorités ou organismes (ci-après:
+organisations) dans lesquelles ils détiennent au moins 20% du capital.
 2
 
-Sont par ailleurs consolidés les institutions indépendantes ainsi que les autres
-autorités et organismes (ci-après: organisations) dont la prise en compte permet,
-de manière déterminante, une meilleure compréhension de la situation
-financière de la collectivité, et qui présentent au moins une des caractéristiques
-suivantes:
-a) les organisations sont régies par le droit public;
-b) la collectivité est détentrice ou détient une participation importante dans ces
-organisations;
-c) la collectivité détermine le comportement financier et opérationnel de ces
-organisations;
-d) la collectivité contribue de manière déterminante aux frais d'exploitation de
-ces organisations.
+Ils ont la possibilité de consolider dans leurs comptes ceux des organisations
+dans lesquelles ils détiennent au moins 20% du capital.
 3
 
-Ne donnent pas lieu à une consolidation dans les comptes de la collectivité, les
-institutions intercantonales ou internationales auxquelles elle participe, ou les
-institutions dans lesquelles la collectivité détient moins de 20% du capital.
+Sont par ailleurs mentionnées toutes les institutions indépendantes dont la prise
+en compte permet une meilleure évaluation de la situation financière de la
+collectivité.
 4
 
-Les entités consolidées transmettent leurs comptes aux services compétents
-de la collectivité, dans les délais qui leur sont prescrits.
-L’exécutif règle les modalités.
+Abrogé.
 
 5
 
-Méthodes de
-consolidation
+Abrogé.
 
-Art. 58 1Les autorités visées à l'article 2, alinéa 1, seront intégrées dans les
-comptes selon la méthode de la consolidation globale.
-Les institutions remplissant les critères de l’article 57, alinéa 2, seront intégrées
-dans les comptes selon la méthode:
-2
-
-a) de la consolidation globale pour les participations dans des organismes de
-droit public ou privé pouvant juridiquement être rattachés à la collectivité ou
-dans lesquels la collectivité détient une participation de plus de 50% au
-capital, des droits de vote ou de la part aux frais d'exploitation;
-b) de mise en équivalence pour les participations dans des organismes de droit
-public ou privé dans lesquels la collectivité détient entre 20% et 50% du
-capital, des droits de vote ou de la part aux frais d'exploitation;
-c) de l'intégration proportionnelle pour les organismes exploités en commun,
-tels que les syndicats intercommunaux.
+Art. 5816)
 
 TITRE V
 Règles de gestion
@@ -1333,10 +1308,6 @@ gestion
 Art. 59 1Le contrôle de gestion comprend en principe la fixation d’objectifs, la
 planification des mesures à prendre, la gestion et le contrôle des actions de la
 collectivité.
-
-17
-
-601
 2
 
 Les unités administratives sont responsables du contrôle de gestion dans leurs
@@ -1371,6 +1342,15 @@ en bonne et due forme et que les rapports sont fiables.
 
 Il tient compte des risques encourus et du rapport coût-utilité.
 
+15)
+16)
+
+Teneur selon L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+
+17
+
+601
 4
 
 Les responsables des unités administratives sont responsables de
@@ -1416,10 +1396,6 @@ comptabilité analytique. Celle-ci doit être adaptée à leurs besoins.
 
 Le Conseil d'Etat prend les mesures nécessaires pour favoriser une
 harmonisation des comptabilités analytiques.
-
-18
-
-601
 Facturation interne Art. 66
 
 1
@@ -1453,6 +1429,10 @@ Le contrôle de gestion est obligatoire pour les unités administratives GEM.
 
 Une comptabilité analytique par groupe de prestations et prestation est
 obligatoire pour les unités administratives GEM.
+
+18
+
+601
 Compétences et
 procédures
 
@@ -1501,10 +1481,6 @@ dans le temps.
 Elle doit être conforme aux directives de la statistique des finances de la
 Confédération et permettre une comparaison entre collectivités publiques de
 même niveau et entre collectivités publiques de niveaux différents.
-
-19
-
-601
 Coopération avec
 l’Administration
 fédérale des
@@ -1529,6 +1505,10 @@ c) de l’ouverture de crédits d’engagement dans les limites de ses compéten
 d) de l'engagement des dépenses dans le cadre des crédits budgétaires
 alloués;
 e) de l’autorisation de dépassements de crédit compensés;
+
+19
+
+601
 f) des attributions et prélèvements aux réserves;
 g) de l'acquisition d'immeubles destinés au patrimoine financier ou l'aliénation
 d'immeubles faisant partie de celui-ci, sous réserve des alinéas 3 et 4 ciaprès;
@@ -1562,9 +1542,6 @@ Le Conseil d’Etat édicte les dispositions d’exécution régissant la gestio
 budgétaire et financière de l’Etat et des communes.
 5
 
-20
-
-601
 Département ou
 dicastère en
 charge des
@@ -1586,6 +1563,10 @@ chargés;
 g) préparer la conclusion d'emprunts à long terme;
 h) conclure des emprunts à vue ou à court terme destinés à couvrir les besoins
 de la trésorerie;
+
+20
+
+601
 i) gérer et placer le patrimoine financier à des conditions judicieuses de sécurité
 et de rapport sous réserve de la compétence d'une autre autorité. Les
 capitaux disponibles seront placés en valeurs de tout repos;
@@ -1594,7 +1575,6 @@ la collectivité lorsqu'un autre département ou dicastère ne peut les recouvre
 autrement;
 k) s’agissant du département cantonal en charges des finances, élaborer la
 statistique financière.
-
 Départements ou
 dicastères
 
@@ -1620,9 +1600,6 @@ f) assurer le contrôle de gestion et l’élaboration de tableaux de bord
 périodiques;
 g) assurer la mise en place d’un système de contrôle interne;
 h) coordonner les travaux de clôture et de présentation des comptes;
-21
-
-601
 i) appuyer les unités administratives dans leur gestion courante.
 Unités
 administratives
@@ -1640,6 +1617,10 @@ e) tenir à la disposition du Département ou du Dicastère des finances tous le
 documents nécessaires à la gestion financière;
 f) avertir immédiatement l’organe de révision interne et l’exécutif lors de la
 découverte d'une irrégularité;
+
+21
+
+601
 g) faire valoir leurs prétentions financières envers les tiers, sous réserve des
 compétences du département cantonal ou du dicastère communal en charge
 des finances.
@@ -1666,7 +1647,7 @@ données administratives, y compris les données fiscales, dans la mesure où
 celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les
 données fiscales portées à sa connaissance sont protégées par le secret de
 fonction selon l'article 20 de la loi sur le statut de la fonction publique, du 28 juin
-199515).
+199517).
 3
 
 Le Conseil d'Etat édicte pour le surplus les règles concernant les procédures
@@ -1681,13 +1662,6 @@ rationnelle des créances de l'Etat.
 Le Conseil communal fixe les dispositions applicables en matière de
 recouvrement pour la commune.
 
-15)
-
-22
-
-RSN 152.510
-
-601
 TITRE IX
 Dispositions transitoires
 Présentation et
@@ -1695,7 +1669,7 @@ clôture des
 comptes selon
 l’ancien régime
 
-Art. 7716) 1Les données des états financiers sont établies, présentées et
+Art. 7718) 1Les données des états financiers sont établies, présentées et
 évaluées selon les nouvelles dispositions et les normes du MCH2 au plus tard
 avec l'exercice 2018.
 2
@@ -1705,10 +1679,23 @@ principe de continuité.
 Retraitement du
 bilan
 
-Art. 7817) 1Un retraitement du patrimoine financier, du patrimoine administratif,
+Art. 7819) 1Un retraitement du patrimoine financier, du patrimoine administratif,
 des provisions et des comptes de régularisation est effectué selon les
 dispositions de la présente loi et les normes MCH2, au plus tard avec état au 1er
 janvier 2018.
+
+17)
+
+RSN 152.510
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+19) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 25
+juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes
+de l’exercice 2019)
+18)
+
+22
+
+601
 2
 
 Les bénéfices de retraitement sont portés à la réserve liée au retraitement du
@@ -1747,14 +1734,25 @@ d'un déficit
 constaté dans les
 comptes de l'Etat
 
-Art. 79a18) L'article 30, alinéa 4bis, n'est applicable qu'aux déficits constatés
+Art. 79a20) L'article 30, alinéa 4bis, n'est applicable qu'aux déficits constatés
 dans les comptes des exercices 2020 et suivants.
 
 Report du volume
 d’investissements
 
-Art. 79b19) L’article 30, alinéa 3, lettre c, ne s’applique pas au volume net
+Art. 79b21) L’article 30, alinéa 3, lettre c, ne s’applique pas au volume net
 d’investissements comptabilisés avant les comptes 2020.
+
+Equilibre
+budgétaire et
+degré
+d'autofinancement
+
+Art. 8022) 1Pour les exercices budgétaires 2016 à 2019 et en dérogation à
+l'article 30, alinéas 1, 3 et 4, le budget d'une année ne peut présenter un
+excédent de charges supérieur à 1% des revenus hors subventions à
+redistribuer et imputations internes; il ne peut pas non plus présenter un degré
+d'autofinancement des investissements inférieur à 70%.
 
 2
 
@@ -1764,59 +1762,36 @@ passage aux normes du MCH2, selon l'article 77. En cas de découvert important
 d'une commune, le Conseil d'Etat peut autoriser de l'amortir à un taux inférieur,
 mais de 10% au moins.
 
-16)
-
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 25
-juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes
-de l’exercice 2019)
-18) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
-pas aux comptes de l’exercice 2019)
-19) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
-pas aux comptes de l’exercice 2019)
-17)
-
-23
-
-601
-Equilibre
-budgétaire et
-degré
-d'autofinancement
-
-Art. 8020) 1Pour les exercices budgétaires 2016 à 2019 et en dérogation à
-l'article 30, alinéas 1, 3 et 4, le budget d'une année ne peut présenter un
-excédent de charges supérieur à 1% des revenus hors subventions à
-redistribuer et imputations internes; il ne peut pas non plus présenter un degré
-d'autofinancement des investissements inférieur à 70%.
 Pour l’exercice budgétaire 2019 et en dérogation à l’article 31, alinéa 2, les
 augmentations du découvert résultant des déficits antérieurs liés au non-respect
 du mécanisme du frein à l’endettement ne sont pas amorties.
 2
 
-Etablissement des
-comptes
-consolidés
-
-Art. 8121) 1Les comptes des entités correspondant aux critères de l'article 57
-font l’objet d’une consolidation au plus tard avec les comptes 2022.
-2
-
-Dès l'entrée en vigueur de la présente loi et jusqu'à leur consolidation, les
-comptes des entités répondant aux critères de consolidation sont joints en
-annexe des comptes de la collectivité.
-Autres dispositions Art. 8222) Le Conseil d'Etat, sur préavis de la commission des finances, peut
+Art. 8123)
+Autres dispositions Art. 8224) Le Conseil d'Etat, sur préavis de la commission des finances, peut
 pouvant être
 reporter au plus tard au 1er janvier 2018 l'application d'autres dispositions, pour
 différées
 
 des questions techniques ou organisationnelles.
 
+Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+pas aux comptes de l’exercice 2019)
+21) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
+pas aux comptes de l’exercice 2019)
+22) Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019
+23) Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+24) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+20)
+
+23
+
+601
 Mise en œuvre du
 mécanisme de
 lissage
 
-Art. 82a23) Cinq ans après l'entrée en vigueur du mécanisme de correction des
+Art. 82a25) Cinq ans après l'entrée en vigueur du mécanisme de correction des
 pics conjoncturels par lissage statistique, le Conseil d’Etat adresse au Grand
 Conseil un rapport dans lequel il dresse un bilan de la mise en œuvre de ce
 mécanisme.
@@ -1825,7 +1800,7 @@ Réserve pour
 investissements
 futurs
 
-Art. 82b24) 1Jusqu'en 2032, le Conseil d’Etat attribue à une réserve pour
+Art. 82b26) 1Jusqu'en 2032, le Conseil d’Etat attribue à une réserve pour
 investissements futurs, lors de la clôture des comptes d’une année, en principe
 la moitié des revenus extraordinaires de la BNS, excédant la part ordinaire du
 bénéfice allouée au canton selon convention conclue entre le Département
@@ -1839,29 +1814,12 @@ La réserve peut être utilisée pour financer des crédits d’investissement j
 concurrence de 50% de ceux-ci.
 3
 
-Art. 82c25) Pour les exercices 2020 et 2021, en dérogation à l’article 50,
+Art. 82c27) Pour les exercices 2020 et 2021, en dérogation à l’article 50,
 alinéa1, lettre b, et à l’article 82a, alinéa1, les revenus extraordinaires de la
 Banque nationale suisse (BNS), excédant la part ordinaire du bénéfice allouée
 au canton selon convention conclue entre le Département fédéral des finances
 et la BNS, ne sont attribués à aucune réserve.
 
-20)
-
-Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 23
-juin 2020 (FO 2020 N° 28) avec effet au 1er septembre 2020
-22) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
-23) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
-pas aux comptes de l’exercice 2019)
-24) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
-pas aux comptes de l’exercice 2019)
-25) Introduit par L du 1er décembre 2020 (FO 2020 N° 51) avec effet rétroactif au 31 décembre
-2020
-21)
-
-24
-
-601
 TITRE X
 Dispositions finales
 Abrogation du droit Art. 83
@@ -1869,11 +1827,11 @@ en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) loi sur les finances, du 21 octobre 198026);
+a) loi sur les finances, du 21 octobre 198028);
 b) loi concernant l'affectation des crédits inscrits au budget des investissements,
-du 8 décembre 201027);
+du 8 décembre 201029);
 c) décret concernant l'amortissement des différents postes de l'actif des bilans
-de l'Etat et des communes, du 23 mars 197128).
+de l'Etat et des communes, du 23 mars 197130).
 
 Modification du
 droit en vigueur
@@ -1897,9 +1855,23 @@ Le Conseil d’Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécu
 
 2
 
+Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+pas aux comptes de l’exercice 2019)
+26) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+pas aux comptes de l’exercice 2019)
+27) Introduit par L du 1er décembre 2020 (FO 2020 N° 51) avec effet rétroactif au 31 décembre
+2020
+28) RLN VII 843
+29) FO 2010 N° 50
+30) RLN IV 567
+25)
+
+24
+
+601
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
-Modification temporaire du 26 mai 202029)
+Modification temporaire du 26 mai 202031)
 En vue de mettre en œuvre au niveau cantonal les mesures prises par la
 Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est
 dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet
@@ -1907,23 +1879,26 @@ les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le
 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30
 septembre 2020.
 
-Modification temporaire du 29 septembre 202030)
+Modification temporaire du 29 septembre 202032)
 En vue de mettre en œuvre des mesures urgentes dans le cadre de la gestion
 de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière
 suivante. Le Conseil d’Etat soumet les dépenses engagées selon l’alinéa 1,
 entre le 11 août 2020 et le 15 novembre 2020, à l’accord du Grand Conseil, dans
 le cadre d’un rapport financier Covid-19 en décembre 2020.
 
-26)
+Modification temporaire du 7 décembre 202133)
+Pour l’exercice 2022, en raison des effets (coûts et baisses de recettes)
+engendrés par la crise sanitaire liée à la Covid-19, le prélèvement à la réserve
+de politique conjoncturelle peut déroger aux règles relatives au prélèvement
+figurant à l’article 50. Le prélèvement ne peut servir qu’à compenser des effets
+identifiés comme relatifs à la Covid-19 sur l’exercice 2022.
 
-RLN VII 843
-FO 2010 N° 50
-28) RLN IV 567
-29) Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
+Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
 2020
-30) Teneur selon L du 29 septembre 2020 (FO 2020 N° 43) avec effet immédiat et jusqu’au 31
+32) Teneur selon L du 29 septembre 2020 (FO 2020 N° 43) avec effet immédiat et jusqu’au 31
 décembre 2020
-27)
+33) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+31)
 
 25
 
@@ -1933,28 +1908,25 @@ ANNEXE
 Les actes législatifs suivants sont modifiés comme suit:
 1. Loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012 (RSN
 151.10)
-Art. 105, let. d31)
-Art. 112, al. 1 et 332)
-Art. 113, al. 1 à 333)
-Art. 114, al. 1 et 234)
-Art. 11535)
+Art. 105, let. d34)
+Art. 112, al. 1 et 335)
+Art. 113, al. 1 à 336)
+Art. 114, al. 1 et 237)
+Art. 11538)
 2. Loi instituant une Caisse de pensions unique pour la fonction publique
 du canton de Neuchâtel (LCPFPub), du 24 juin 2008 (RSN 152.550)
-Art. 9, al. 336)
+Art. 9, al. 339)
 3. Loi sur les communes (LCo), du 21 décembre 1964 (RSN 171.1)
-Art. 13, al. 137)
-Art. 25, ch. 5, let. g38)
-Art. 3539)
-Art. 42 à 4840)
-Chapitre 4 (art. 57 et 58) 41)
-Chapitre 5 (art. 59 et 60) 42)
-31)
+Art. 13, al. 140)
+Art. 25, ch. 5, let. g41)
+Art. 3542)
+Art. 42 à 4843)
+Chapitre 4 (art. 57 et 58) 44)
+Chapitre 5 (art. 59 et 60) 45)
+34)
 
 Texte inséré dans ladite loi
 Texte inséré dans ladite loi
-33) Texte inséré dans ladite loi
-34) Texte inséré dans ladite loi
-35) Texte inséré dans ladite loi
 36) Texte inséré dans ladite loi
 37) Texte inséré dans ladite loi
 38) Texte inséré dans ladite loi
@@ -1962,34 +1934,37 @@ Texte inséré dans ladite loi
 40) Texte inséré dans ladite loi
 41) Texte inséré dans ladite loi
 42) Texte inséré dans ladite loi
-32)
+43) Texte inséré dans ladite loi
+44) Texte inséré dans ladite loi
+45) Texte inséré dans ladite loi
+35)
 
 26
 
 601
-Art. 8243)
+Art. 8246)
 4. Loi sur le contrôle des finances (LCCF), du 3 octobre 2006 (RSN 601.3)
-Art. 13, al. 1, let. a44)
+Art. 13, al. 1, let. a47)
 Rapports de
 contrôle d'audit
 interne
 
-Art. 21, note marginale45)
+Art. 21, note marginale48)
 
 Rapport d'audit sur
 les comptes
 annuels de l'Etat
 
-Art. 21a (nouveau) 46)
-Art. 24, al. 147)
+Art. 21a (nouveau) 49)
+Art. 24, al. 150)
 
-43)
+46)
 
 Texte inséré dans ladite loi
 Texte inséré dans ladite loi
-45) Texte inséré dans ladite loi
-46) Texte inséré dans ladite loi
-47) Texte inséré dans ladite loi
-44)
+48) Texte inséré dans ladite loi
+49) Texte inséré dans ladite loi
+50) Texte inséré dans ladite loi
+47)
 
 27
