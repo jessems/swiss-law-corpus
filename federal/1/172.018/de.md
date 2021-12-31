@@ -4,26 +4,26 @@ sr: "172.018"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856"
 title: "Verordnung vom 14. August 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern"
 lang: "de"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856/19990701/de/xml/fedlex-data-admin-ch-eli-cc-1991-1856_1856_1856-19990701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1991-1856_1856_1856-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
 172.018
 
-Verordnung<br>über die Durchführung von Umweltprogrammen<br>und -projekten von globaler Bedeutung<br>in Entwicklungsländern
+Verordnung <br>über die Durchführung von Umweltprogrammen <br>und -projekten von globaler Bedeutung <br>in Entwicklungsländern
 
-vom 14. August 1991 (Stand am 1. Juli 1999)
+vom 14. August 1991 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 102 Ziffer 5 der Bundesverfassung[^1]<sup><br></sup>und Artikel 61 Absatz 2 des Verwaltungsorganisationsgesetzes[^2],
+gestützt auf Artikel 102 Ziffer 5 der Bundesverfassung[^1] <sup><br></sup>und Artikel 61 Absatz 2 des Verwaltungsorganisationsgesetzes[^2],
 
 verordnet:
 
-###### Art. 1 Gegenstand
+###### Art. 1[^3] Gegenstand
 
-Diese Verordnung regelt die Durchführung der Massnahmen, die aufgrund der Rahmenkredite zur Finanzierung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern vorgesehen sind. Sie bestimmt insbesondere die Entscheidungs- und Finanzkompetenzen, soweit diese nicht in andern Erlassen geregelt sind.
+Diese Verordnung regelt die Durchführung der Massnahmen, die aufgrund der Verpflichtungskredite zur Finanzierung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern vorgesehen sind. Sie bestimmt insbesondere die Entscheidungs- und Finanzkompetenzen, soweit diese nicht in andern Erlassen geregelt sind.
 
 ###### Art. 2 Zuständigkeit der einzelnen Bundesstellen
 
@@ -34,7 +34,7 @@ Zuständig für die Planung und Durchführung der Massnahmen sind:
 - a. die Direktion für Entwicklungszusammenarbeit und humanitäre Hilfe (DEH) für bilaterale und multi-bilaterale Aktionen, eingeschlossen Beiträge an international koordinierte, aber regional begrenzte Programme sowie für Massnahmen zugunsten der Teilnahme von Entwicklungsländern an internationalen Konferenzen und Vertragsverhandlungen;
 - b. das Bundesamt für Umwelt, Wald und Landschaft (BUWAL) für Beiträge an multilaterale Fonds, eingeschlossen die Globale Umweltfazilität der Weltbank.
 
-<sup>2</sup> Für die Vertragsverhandlungen für Beiträge an Fonds der Weltbank und der regionalen Entwicklungsbanken im globalen Umweltbereich ist das Staatssekretariat für Wirtschaft (seco)[^3] zuständig.
+<sup>2</sup> Für die Vertragsverhandlungen für Beiträge an Fonds der Weltbank und der regionalen Entwicklungsbanken im globalen Umweltbereich ist das Staatssekretariat für Wirtschaft (seco)[^4] zuständig.
 
 ###### Art. 3 Zusammenarbeit der verschiedenen Bundesstellen
 
@@ -58,17 +58,17 @@ Die Gesamtkonzeption des schweizerischen Beitrages an die internationale Zusamme
 
 <sup>1</sup> Die jährlichen Zahlungskredite für die Finanzierung der bilateralen und multi-bilateralen Massnahmen werden in den Voranschlag der DEH und diejenigen für die Finanzierung der Beiträge an multilaterale Fonds in den Voranschlag des BUWAL eingestellt.
 
-<sup>2</sup> Jede zuständige Bundesstelle führt die Kontrolle der ihr zugeteilten Beträge des Rahmenkredites selbst.
+<sup>2</sup> Jede zuständige Bundesstelle führt die Kontrolle der ihr zugeteilten Beträge des Verpflichtungskredits selbst durch.[^5]
 
-<sup>3</sup> Die DEH erarbeitet halbjährlich eine konsolidierte Zusammenstellung der Verpflichtungen und Ausgaben für den gesamten Rahmenkredit. Das BUWAL liefert zu diesem Zweck die notwendigen Angaben über die von ihm verwalteten Mittel.
+<sup>3</sup> Die DEH erarbeitet halbjährlich eine konsolidierte Zusammenstellung der Verpflichtungen und Ausgaben für den gesamten Verpflichtungskredit. Das BUWAL liefert zu diesem Zweck die notwendigen Angaben über die von ihm verwalteten Mittel.[^6]
 
 ###### Art. 6 Finanzkompetenzen
 
-<sup>1</sup> Der Bundesrat beschliesst Massnahmen, die mehr als 20 Millionen Franken kosten.[^4]
+<sup>1</sup> Der Bundesrat beschliesst Massnahmen, die mehr als 20 Millionen Franken kosten.[^7]
 
-<sup>2</sup> Über Massnahmen, die mehr als 5 Millionen Franken bis 20 Millionen Franken kosten, entscheidet das Departement der zuständigen Bundesstelle im Einvernehmen mit dem Eidgenössischen Finanzdepartement.[^5]
+<sup>2</sup> Über Massnahmen, die mehr als 5 Millionen Franken bis 20 Millionen Franken kosten, entscheidet das Departement der zuständigen Bundesstelle im Einvernehmen mit dem Eidgenössischen Finanzdepartement.[^8]
 
-<sup>3</sup> Massnahmen bis 5 Millionen Franken können von der zuständigen Bundesstelle beschlossen werden.[^6]
+<sup>3</sup> Massnahmen bis 5 Millionen Franken können von der zuständigen Bundesstelle beschlossen werden.[^9]
 
 <sup>4</sup> Vorbehalten bleiben die Kompetenzen anderer Bundesstellen gemäss Artikel 3.
 
@@ -94,7 +94,7 @@ Die zuständigen Departementsvorsteher oder Direktoren werden im Rahmen ihrer Fi
 
 <sup>2</sup> Unter dem Vorbehalt der Kreditbewilligung können die zuständigen Bundesstellen privat- oder öffentlichrechtliche Vereinbarungen über die Durchführung von Massnahmen treffen.
 
-<sup>3</sup> Das für die Durchführung notwendige Personal kann zu Lasten des Rahmenkredites angestellt und die entsprechende Arbeitsinfrastruktur angeschafft werden.
+<sup>3</sup> …[^10]
 
 ###### Art. 12 Kontrolle der Verwendung der Mittel
 
@@ -107,8 +107,12 @@ Die zuständigen Departementsvorsteher oder Direktoren werden im Rahmen ihrer Fi
 Diese Verordnung tritt am 15. August 1991 in Kraft.
 
 [^1]: [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 182 der BV vom 18. April 1999 (SR 101).
-[^2]: [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art. 15050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz (SR 172.010).
-[^3]: Ausdruck gemäss Art. 21 Ziff. 1 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^4]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-[^5]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-[^6]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^2]: [AS 1979 114; 1983 170, 931 Art. 59 Ziff. 2; 1985 699; 1987 226 Ziff. II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 Ziff. II 1, 1587 Art. 1; 1991 362 Ziff. I; 1992 2 Art. 1, 288 Anhang Ziff. 2, 510, 581 Anhang Ziff. 2; 1993 1770; 1995 978, 4093 Anhang Ziff. 2, 4362 Art. 1,5050 Anhang Ziff. 1; 1996 546 Anhang Ziff. 1, 1486, 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]. Siehe heute: das Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010).
+[^3]: Fassung gemäss Anhang Ziff. 3 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^4]: Ausdruck gemäss Art. 21 Ziff. 1 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^5]: Fassung gemäss Anhang Ziff. 3 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^6]: Fassung gemäss Anhang Ziff. 3 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^7]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^8]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^9]: Fassung gemäss Ziff. I 12 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^10]: Aufgehoben durch Anhang Ziff. 3 der V vom 10. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 807).
