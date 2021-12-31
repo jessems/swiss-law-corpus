@@ -1,19 +1,21 @@
 ---
 jurisdiction: "VS"
 number: "642.200"
-title: "Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die pauschale Steueranrechnung"
+title: "Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2012-07-20"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.200/versions/3189/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.200/versions/3190/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19043"
 format: "lexwork"
 ---
 
 642.200
 
-Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die pauschale Steueranrechnung
+Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern \*
 
-vom 26.11.2003 (Stand 20.07.2012)
+(AusVVStG)
+
+vom 26.11.2003 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -23,9 +25,9 @@ eingesehen die Vollziehungsverordnung zum Bundesgesetz über die Verrechnungsste
 
 eingesehen die eidgenössische Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996;
 
-eingesehen die eidgenössische Verordnung über die pauschale Steueranrechnung vom 22. August 1967 (VPS);
+eingesehen die eidgenössische Verordnung über die Anrechnung ausländischer Quellensteuern vom 22. August 1967;
 
-auf Antrag des Departements für Finanzen, Landwirtschaft und äussere Angelegenheiten,
+auf Antrag des für die Finanzen zuständigen Departements, \*
 
 verordnet:
 
@@ -82,41 +84,47 @@ verordnet:
 
 <sup>1</sup> Die Verrechnungssteuer auf die angefallenen Lottogewinne kann, nach Abzug der geschuldeten Kantons- und Gemeindesteuern, auf rückständige Kantonssteuern und auf Verlustscheine alter Steuerforderungen angerechnet oder der berechtigten Person ausbezahlt werden. \*
 
-<sup>2</sup> Vom Bruttogewinn werden die Einsätze, maximal jedoch in der Höhe von fünf Prozent, in Abzug gebracht. \*
+<sup>2</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Artikel 24 Buchstabe i<sup>bis</sup> des Bundesgesetzes über die direkte Bundessteuer (DBG) steuerfrei sind, werden 5 Prozent, jedoch höchstens 5'000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Artikel 24 Buchstabe i<sup>bis</sup> DBG werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25'000 Franken, abgezogen. \*
 
 <sup>3</sup> Die Verrechnungssteuer kann frühestens nach Ablauf des Kalenderjahres, in dem die steuerbare Leistung fällig geworden ist, angerechnet werden (Art. 29 Abs. 2 VStG). \*
 
 <sup>4</sup> Der Antrag auf Rückerstattung der Verrechnungssteuer muss zusammen mit der ordentlichen Steuererklärung und auf amtlichem Formular eingereicht werden. Artikel 3 wird analog angewandt. \*
 
-###### Art. 7 Rückerstattung des zusätzlichen Steuerrückbehalts USA
+###### Art. 7 Rückerstattung des zusätzlichen Steuerrückbehalts USA \*
 
-<sup>1</sup> Zuständig für die Rückerstattung des zusätzlichen Steuerrückbehalts auf amerikanische Dividenden und Zinsen ist das kantonale Verrechnungssteueramt.
+<sup>1</sup> Zuständig für die Rückerstattung des zusätzlichen Steuerrückbehalts USA auf amerikanische Dividenden und Zinsen ist das kantonale Verrechnungssteueramt. \*
 
-<sup>2</sup> Der Antrag auf Rückerstattung ist auf einem besonderen Formular (Ergänzungsblatt USA), das vom kantonalen Verrechnungssteueramt ausgehändigt wird, mit der Steuererklärung einzureichen.
+<sup>2</sup> Der Antrag auf Rückerstattung ist auf einem besonderen Formular einzureichen. \*
 
 <sup>3</sup> Er kann frühestens nach Ablauf des Kalenderjahres, in dem die amerikanischen Einkünfte fällig geworden sind, gestellt werden.
 
 <sup>4</sup> Der zusätzliche Steuerrückbehalt auf die amerikanischen Dividenden und Zinsen wird mit den Kantonssteuern auf das Einkommen und Vermögen verrechnet. Der Überschuss kann auf rückständige Kantonssteuern und auf Verlustscheine alter Steuerforderungen angerechnet oder der berechtigten Person in bar ausbezahlt werden.
 
-###### Art. 8 Pauschale Steueranrechnung
+###### Art. 8 Anrechnung ausländischer Quellensteuern \*
 
-<sup>1</sup> Zuständig für die Durchführung der pauschalen Steueranrechnung ist das kantonale Verrechnungssteueramt.
+<sup>1</sup> Zuständig für die Durchführung der Anrechnung ausländischer Quellensteuern ist das kantonale Verrechnungssteueramt. \*
 
-<sup>2</sup> Der Antrag auf pauschale Steueranrechnung ist auf einem besonderen Formular, das vom kantonalen Verrechnungssteueramt ausgehändigt wird, mit der Steuererklärung und den entsprechenden Belegen bei der kantonalen Steuerverwaltung einzureichen.
+<sup>2</sup> Der Antrag auf Anrechnung ausländischer Quellensteuern ist auf einem besonderen Formular mit der Steuererklärung und den entsprechenden Belegen bei der kantonalen Steuerverwaltung einzureichen. \*
 
 <sup>3</sup> Er kann frühestens nach Ablauf des Kalenderjahres, in dem die Erträgnisse fällig geworden sind, gestellt werden.
 
 ###### Art. 9 Anrechnung und Aufteilung
 
-<sup>1</sup> Für natürliche Personen wird der Betrag der pauschalen Steueranrechnung mit den geschuldeten Kantonssteuern auf das Einkommen und Vermögen verrechnet. Der Überschuss kann auf rückständige Kantonssteuern und auf Verlustscheine alter Steuerforderungen angerechnet oder der berechtigten Person in bar ausbezahlt werden.
+<sup>1</sup> Ausser in den in der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern vorgesehenen Fällen wird der Betrag der anrechenbaren ausländischen Quellensteuern zwischen dem Bund einerseits sowie den Kantonen und Gemeinden andererseits wie folgt verteilt: \*
 
-<sup>2</sup> Für juristische Personen erfolgt die Rückerstattung in bar.
+- a) \* bei natürlichen Personen gemäss den Steuersätzen nach Artikel 9 Absatz 1 der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern, und
+- b) \* bei juristischen Personen im Verhältnis der Steuern auf dem Gewinn nach Artikel 10 Absatz 1 der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern.
 
-<sup>3</sup> Der Teil der pauschalen Steueranrechnung, der nicht dem Bund zu belasten ist, wird im Verhältnis von je 50 Prozent zwischen dem Kanton und der Wohnortgemeinde oder dem Sitz des Gesuchstellers aufgeteilt.
+<sup>2</sup> Der dem Bund nicht zu belastende Anteil der ausländischen Quellensteuern wird am Ende der Steuerperiode, in der die Einnahmen fällig werden, zwischen dem Kanton und den Gemeinden wie folgt verteilt: \*
 
-<sup>4</sup> Übersteigt der Betrag, welcher der Gemeinde zu belasten ist, 1000 Franken, wird er vom kantonalen Verrechnungssteueramt unter allen beteiligten Gemeinden aufgeteilt.
+- a) \* im Verhältnis zum Einkommenssteuersatz des Kantons und der Gemeinde für die natürlichen Personen, und
+- b) \* im Verhältnis zu der vom Kanton und der Gemeinde erhobenen Gewinnsteuer für die juristischen Personen.
 
-<sup>5</sup> Beträge unter 100 Franken gehen zu Lasten der Wohnortgemeinde.
+<sup>3</sup> Für natürliche Personen wird der Betrag der Anrechnung ausländischer Quellensteuern mit den geschuldeten Kantonssteuern auf das Einkommen und Vermögen verrechnet. Der Überschuss kann auf rückständige Kantonssteuern und auf Verlustscheine alter Steuerforderungen angerechnet oder der berechtigten Person in bar ausbezahlt werden. \*
+
+<sup>4</sup> Für juristische Personen erfolgt die Rückerstattung in bar. \*
+
+<sup>5</sup> … \*
 
 ###### Art. 10 Rechtsmittel
 
@@ -151,15 +159,51 @@ CSW BO/AGS 2004 f 181 | d 189
 | 13.02.2008 | 01.01.2007 | Art. 6 Abs. 4 | eingefügt | BO/Abl. 24/2008 |
 | 16.05.2012 | 20.07.2012 | Art. 5 Abs. 1 | geändert | BO/Abl. 29/2012 |
 | 16.05.2012 | 20.07.2012 | Art. 6 Abs. 1 | geändert | BO/Abl. 29/2012 |
+| 26.10.2022 | 01.01.2022 | Erlasstitel | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Ingress | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 6 Abs. 2 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 7 | Titel geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 7 Abs. 1 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 7 Abs. 2 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 8 | Titel geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 8 Abs. 1 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 8 Abs. 2 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 1 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 1, a) | eingefügt | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 1, b) | eingefügt | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 2 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 2, a) | eingefügt | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 2, b) | eingefügt | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 3 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 4 | geändert | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 Abs. 5 | aufgehoben | RO/AGS 2022-079 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 26.11.2003 | 01.01.2003 | Erstfassung | BO/AGS 2004 f 181 \| d 189 |
+| Erlasstitel | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Ingress | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
 | Art. 5 Abs. 1 | 16.05.2012 | 20.07.2012 | geändert | BO/Abl. 29/2012 |
 | Art. 6 Abs. 1 | 13.02.2008 | 01.01.2007 | geändert | BO/Abl. 24/2008 |
 | Art. 6 Abs. 1 | 16.05.2012 | 20.07.2012 | geändert | BO/Abl. 29/2012 |
 | Art. 6 Abs. 2 | 13.02.2008 | 01.01.2007 | geändert | BO/Abl. 24/2008 |
+| Art. 6 Abs. 2 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
 | Art. 6 Abs. 3 | 13.02.2008 | 01.01.2007 | eingefügt | BO/Abl. 24/2008 |
 | Art. 6 Abs. 4 | 13.02.2008 | 01.01.2007 | eingefügt | BO/Abl. 24/2008 |
+| Art. 7 | 26.10.2022 | 01.01.2022 | Titel geändert | RO/AGS 2022-079 |
+| Art. 7 Abs. 1 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Art. 7 Abs. 2 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Art. 8 | 26.10.2022 | 01.01.2022 | Titel geändert | RO/AGS 2022-079 |
+| Art. 8 Abs. 1 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Art. 8 Abs. 2 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Art. 9 Abs. 1 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Art. 9 Abs. 1, a) | 26.10.2022 | 01.01.2022 | eingefügt | RO/AGS 2022-079 |
+| Art. 9 Abs. 1, b) | 26.10.2022 | 01.01.2022 | eingefügt | RO/AGS 2022-079 |
+| Art. 9 Abs. 2 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Art. 9 Abs. 2, a) | 26.10.2022 | 01.01.2022 | eingefügt | RO/AGS 2022-079 |
+| Art. 9 Abs. 2, b) | 26.10.2022 | 01.01.2022 | eingefügt | RO/AGS 2022-079 |
+| Art. 9 Abs. 3 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Art. 9 Abs. 4 | 26.10.2022 | 01.01.2022 | geändert | RO/AGS 2022-079 |
+| Art. 9 Abs. 5 | 26.10.2022 | 01.01.2022 | aufgehoben | RO/AGS 2022-079 |

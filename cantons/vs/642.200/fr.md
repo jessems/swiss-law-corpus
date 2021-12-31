@@ -1,19 +1,21 @@
 ---
 jurisdiction: "VS"
 number: "642.200"
-title: "Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die pauschale Steueranrechnung"
+title: "Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "fr"
-version: "2012-07-20"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.200/versions/3189/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.200/versions/3190/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19043"
 format: "lexwork"
 ---
 
 642.200
 
-Ordonnance<br>d'application de la loi fédérale sur l'impôt anticipé et de l'ordonnance fédérale relative à l'imputation forfaitaire d'impôt
+Ordonnance<br>d'application de la loi fédérale sur l'impôt anticipé et de l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à la source \*
 
-du 26.11.2003 (état 20.07.2012)
+(OALIA)
+
+du 26.11.2003 (état 01.01.2022)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -23,9 +25,9 @@ vu l'ordonnance d'exécution de la loi fédérale sur l'impôt anticipé du 19 d
 
 vu l'ordonnance fédérale du 15 juin 1998 concernant la convention de double imposition américano-suisse du 2 octobre 1996;
 
-vu l'ordonnance fédérale relative à l'imputation forfaitaire d'impôt du 22 août 1967 (OIF);
+vu l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à la source du 22 août 1967;
 
-sur la proposition du Département des finances, de l'agriculture et des affaires extérieures,
+sur la proposition du département en charge des finances, \*
 
 ordonne:
 
@@ -82,41 +84,47 @@ ordonne:
 
 <sup>1</sup> L’impôt anticipé sur les gains de loterie peut, après déduction de l’impôt cantonal et de l’impôt communal dus, être imputé sur des éventuels arriérés d’impôts cantonaux et des actes de défaut de biens relatifs à d’anciennes créances fiscales ou est remboursé aux intéressés. \*
 
-<sup>2</sup> Des gains bruts, les mises seront déduites jusqu'à concurrence de 5 pour cent. \*
+<sup>2</sup> Sont déduits des gains unitaires provenant des jeux d'argent non exonérés de l'impôt selon l'article 24 lettre i<sup>bis</sup> de la loi sur l'impôt fédéral direct (LIFD), 5 pour cent à titre de mise, mais au plus 5'000 francs. Sont déduits des gains unitaires provenant de la participation en ligne à des jeux de casinos visés à l'article 24 lettre i<sup>bis</sup> LIFD les mises prélevées du compte en ligne du joueur au cours de l'année fiscale, mais au plus 25'000 francs. \*
 
 <sup>3</sup> L'impôt anticipé est imputé au plus tôt après l'expiration de l'année civile au cours de laquelle la prestation imposable est échue (art. 29 al. 2 LIA). \*
 
 <sup>4</sup> La demande en remboursement de l'impôt anticipé doit être présentée sur formule officielle, simultanément avec la déclaration d'impôt ordinaire. L'article 3 est applicable par analogie. \*
 
-###### Art. 7 Remboursement de la retenue supplémentaire US
+###### Art. 7 Remboursement de la retenue supplémentaire d'impôt USA \*
 
-<sup>1</sup> Le remboursement de la retenue supplémentaire d'impôt sur les dividendes et les intérêts américains est confié à l'Office cantonal de l'impôt anticipé.
+<sup>1</sup> Le remboursement de la retenue supplémentaire d'impôt USA sur les dividendes et les intérêts américains est confié à l'Office cantonal de l'impôt anticipé. \*
 
-<sup>2</sup> La demande de remboursement doit être établie sur un formulaire spécial (feuille complémentaire US) délivré par l'Office cantonal de l'impôt anticipé et est déposée avec la déclaration d'impôt.
+<sup>2</sup> La demande de remboursement doit être établie sur un formulaire spécial. \*
 
 <sup>3</sup> Elle peut être présentée au plus tôt après l'expiration de l'année civile au cours de laquelle les revenus américains sont échus.
 
 <sup>4</sup> La retenue supplémentaire d'impôt sur les dividendes et les intérêts américains est imputée sur les impôts cantonaux sur le revenu et la fortune. Le surplus peut être imputé sur des éventuels arriérés d'impôts cantonaux et des actes de défaut de biens relatifs à d'anciennes créances fiscales ou est remboursé en espèces aux intéressés.
 
-###### Art. 8 Imputation forfaitaire d'impôt
+###### Art. 8 Imputation d'impôts étrangers prélevés à la source \*
 
-<sup>1</sup> L'imputation forfaitaire d'impôt est confiée à l'Office cantonal de l'impôt anticipé.
+<sup>1</sup> L'imputation d'impôts étrangers prélevés à la source est confiée à l'Office cantonal de l'impôt anticipé. \*
 
-<sup>2</sup> La demande d'imputation forfaitaire d'impôt doit être établie sur un formulaire spécial délivré par l'Office cantonal de l'impôt anticipé et est déposée au Service cantonal des contributions avec la déclaration d'impôts, munie des pièces justificatives.
+<sup>2</sup> La demande d'imputation d'impôts prélevés à la source doit être établie sur un formulaire spécial et être déposée au Service cantonal des contributions avec la déclaration d'impôts, munie des pièces justificatives. \*
 
 <sup>3</sup> Elle peut être présentée au plus tôt après l'expiration de l'année civile au cours de laquelle les revenus sont échus.
 
 ###### Art. 9 Mode d'imputation et répartition
 
-<sup>1</sup> Pour les personnes physiques, le montant de l'imputation forfaitaire est imputé sur l'impôt cantonal dû sur le revenu et la fortune. Le surplus peut être imputé sur des éventuels arriérés d'impôts cantonaux et des actes de défaut de biens relatifs à d'anciennes créances fiscales ou est versé en espèces aux intéressés.
+<sup>1</sup> Sous réserve des cas prévus dans l'ordonnance fédérale relative à l’imputation d’impôts étrangers prélevés à la source, le montant des impôts étrangers prélevés à la source et imputables est réparti entre la Confédération, d'une part, et le canton et les communes, d'autre part: \*
 
-<sup>2</sup> Pour les personnes morales, le remboursement a lieu en espèces.
+- a) \* en fonction des taux définis à l'article 9 alinéa 1 de l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à la source pour les personnes physiques, et
+- b) \* proportionnellement au montant de l'impôt sur le bénéfice visé à l'article 10 alinéa 1 de l'ordonnance fédérale relative à l’imputation d’impôts étrangers prélevés à la source pour les personnes morales.
 
-<sup>3</sup> La part de l'imputation forfaitaire qui n'est pas à la charge de la Confédération est répartie entre le canton et la commune de domicile ou du siège du requérant à raison de 50 pour cent.
+<sup>2</sup> Le montant de l'imputation d'impôts étrangers prélevés à la source qui n'est pas à la charge de la Confédération est réparti, entre le canton et les communes, à la fin de la période fiscale de l'année de l'échéance des revenus: \*
 
-<sup>4</sup> Si le montant à la charge de la commune dépasse 1'000 francs, l'Office cantonal de l'impôt anticipé peut le répartir entre toutes les communes intéressées.
+- a) \* proportionnellement au taux de l'impôt sur le revenu perçu par le canton et les communes pour les personnes physiques, et
+- b) \* proportionnellement au montant de l'impôt sur le bénéfice perçu par le canton et les communes pour les personnes morales.
 
-<sup>5</sup> Les fractions inférieures à 100 francs restent à la charge de la commune de domicile ou du siège.
+<sup>3</sup> Pour les personnes physiques, le montant de l'imputation d’impôts étrangers prélevés à la source est imputé sur l'impôt cantonal dû sur le revenu et la fortune. Le surplus peut être imputé sur des éventuels arriérés d'impôts cantonaux et des actes de défaut de biens relatifs à d'anciennes créances fiscales ou est versé en espèces aux intéressés. \*
+
+<sup>4</sup> Pour les personnes morales, le remboursement a lieu en espèces. \*
+
+<sup>5</sup> … \*
 
 ###### Art. 10 Voies de droit
 
@@ -151,15 +159,51 @@ RCV BO/AGS 2004 f 181 | d 189
 | 13.02.2008 | 01.01.2007 | Art. 6 al. 4 | introduit | BO/Abl. 24/2008 |
 | 16.05.2012 | 20.07.2012 | Art. 5 al. 1 | modifié | BO/Abl. 29/2012 |
 | 16.05.2012 | 20.07.2012 | Art. 6 al. 1 | modifié | BO/Abl. 29/2012 |
+| 26.10.2022 | 01.01.2022 | Titre de l'acte législatif | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Préambule | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 6 al. 2 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 7 | titre modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 7 al. 1 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 7 al. 2 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 8 | titre modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 8 al. 1 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 8 al. 2 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 1 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 1, a) | introduit | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 1, b) | introduit | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 2 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 2, a) | introduit | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 2, b) | introduit | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 3 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 4 | modifié | RO/AGS 2022-079 |
+| 26.10.2022 | 01.01.2022 | Art. 9 al. 5 | abrogé | RO/AGS 2022-079 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 26.11.2003 | 01.01.2003 | première version | BO/AGS 2004 f 181 \| d 189 |
+| Titre de l'acte législatif | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Préambule | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
 | Art. 5 al. 1 | 16.05.2012 | 20.07.2012 | modifié | BO/Abl. 29/2012 |
 | Art. 6 al. 1 | 13.02.2008 | 01.01.2007 | modifié | BO/Abl. 24/2008 |
 | Art. 6 al. 1 | 16.05.2012 | 20.07.2012 | modifié | BO/Abl. 29/2012 |
 | Art. 6 al. 2 | 13.02.2008 | 01.01.2007 | modifié | BO/Abl. 24/2008 |
+| Art. 6 al. 2 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
 | Art. 6 al. 3 | 13.02.2008 | 01.01.2007 | introduit | BO/Abl. 24/2008 |
 | Art. 6 al. 4 | 13.02.2008 | 01.01.2007 | introduit | BO/Abl. 24/2008 |
+| Art. 7 | 26.10.2022 | 01.01.2022 | titre modifié | RO/AGS 2022-079 |
+| Art. 7 al. 1 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Art. 7 al. 2 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Art. 8 | 26.10.2022 | 01.01.2022 | titre modifié | RO/AGS 2022-079 |
+| Art. 8 al. 1 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Art. 8 al. 2 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Art. 9 al. 1 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Art. 9 al. 1, a) | 26.10.2022 | 01.01.2022 | introduit | RO/AGS 2022-079 |
+| Art. 9 al. 1, b) | 26.10.2022 | 01.01.2022 | introduit | RO/AGS 2022-079 |
+| Art. 9 al. 2 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Art. 9 al. 2, a) | 26.10.2022 | 01.01.2022 | introduit | RO/AGS 2022-079 |
+| Art. 9 al. 2, b) | 26.10.2022 | 01.01.2022 | introduit | RO/AGS 2022-079 |
+| Art. 9 al. 3 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Art. 9 al. 4 | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
+| Art. 9 al. 5 | 26.10.2022 | 01.01.2022 | abrogé | RO/AGS 2022-079 |
