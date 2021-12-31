@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201871/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 20. Juni 2017 (Stand 1. Januar 2021)
+vom 20. Juni 2017 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -61,12 +61,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 
 Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 
@@ -89,6 +93,7 @@ Vollzugsbeginn
 2019-079
 2020-014
 2021-023
+2021-076
 2019-023
 2021-023
 
@@ -96,6 +101,7 @@ Vollzugsbeginn
 20.08.2019
 31.03.2020
 15.12.2020
+07.09.2021
 18.12.2018
 15.12.2020
 
@@ -103,8 +109,15 @@ Vollzugsbeginn
 01.07.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2019
 01.01.2021
+
+2021-076
+
+07.09.2021
+
+01.01.2022
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -143,6 +156,15 @@ Anhang 1
 Anhang 1
 Anhang 2
 
+07.09.2021
+07.09.2021
+
+01.01.2022
+01.01.2022
+
+Anhang 1
+Anhang 2
+
 2
 
 Änderungstyp
@@ -155,6 +177,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
@@ -166,8 +190,8 @@ nGS-Fundstelle
 2020-014
 2021-023
 2021-023
-
-1
+2021-076
+2021-076
 
 Dermatologische Onkologie
 
@@ -197,8 +221,6 @@ HNO1.1
 HNO1.1.1
 
 HNO1.2
-
-Fassung gemäss VI. Nachtrag vom 15. Dezember 2020, nGS 2021-023.
 
 Cochlea Implantate (IVHSM)
 
@@ -270,7 +292,7 @@ Leistungsbereich
 
 331.41
 
-Anhang 11
+Anhang 1
 
 Spitalliste Akutsomatik für den Kanton St.Gallen
 Hôpitaux Universitaires
@@ -1410,7 +1432,7 @@ sind auf der Homepage der Schweizerischen Konferenz der kantonalen Gesundheitsdi
 
 Legende zur Tabelle
 Leistungsauftrag gültig bis Ende 2018
-Leistungsauftrag gültig bis Mitte 2022
+Leistungsauftrag gültig bis 31. Dezember 2023
 a)	Leistungsauftrag beschränkt auf Fälle, die keine Intensivpflegestation benötigen. Eine temporäre Beatmung durch die
 Überwachungsstation muss gewährleistet werden können.
 b)
@@ -1459,7 +1481,9 @@ Geburtshaus St.Gallen GmbH
 Thurklinik
 Rosenklinik
 
-St.Gallen, Flawil und Rorschach
+1
+
+St.Gallen1
 Altstätten, Grabs und Walenstadt
 Uznach
 Wil und Wattwil
@@ -1470,12 +1494,14 @@ St.Gallen
 Niederuzwil
 Rapperswil
 
+Geändert durch VII. Nachtrag vom 7. September 2021, nGS 2021-076.
+
 331.41
 Anhang 2
 
 Spezifikationen zur Spitalliste Akutsomatik für den Kanton St.Gallen
 Leistungsaufträge
-1.	Die Leistungsaufträge werden befristet erteilt. Die Dauer beträgt fünf Jahre.
+1.	Die Leistungsaufträge werden befristet erteilt.1
 2.	Die Leistungserbringer können die Leistungsaufträge mit einer Kündigungsfrist von
 sechs Monaten auf Ende Juni oder Dezember auflösen. Die Kündigung ist dem Gesundheitsdepartement schriftlich mitzuteilen. Die Aufnahme neuer Leistungen kann
 dem Gesundheitsdepartement jederzeit beantragt werden.
@@ -1495,7 +1521,7 @@ besteht eine dringliche Beistandspflicht.
 
  ie Überprüfung der Einhaltung der Aufnahmepflicht erfolgt über die Festlegung eines
 D
-Mindestanteils an Patientinnen und Patienten aus dem Kanton1, für deren stationäre
+Mindestanteils an Patientinnen und Patienten aus dem Kanton2, für deren stationäre
 Behandlungen keine Zusatzleistungen in Rechnung gestellt werden. Für die Berechnung des Mindestanteils werden gesunde Neugeborene nicht mitgezählt.
 
 7.
@@ -1511,7 +1537,8 @@ wenn der Leistungsauftrag nicht mehr vollumfänglich erbracht werden kann.
 D
 Akademie für medizinische Wissenschaften (SAMW).
 
-1	Der Mindestanteil an Patientinnen und Patienten aus dem Kanton, für deren stationäre Behandlung
+1	Geändert durch VII. Nachtrag vom 7. September 2021, nGS 2021-076.
+2	Der Mindestanteil an Patientinnen und Patienten aus dem Kanton, für deren stationäre Behandlung
 keine Zusatzleistungen in Rechnung gestellt werden (Mindestanteil Allgemeinversicherter) entspricht der Differenz zwischen 100 Prozent und dem doppelten Anteil an Pa­tientinnen und Patienten
 im Kanton, die über eine Zusatzversicherung verfügen (ohne gesunde Neugeborene).
 
@@ -1520,7 +1547,7 @@ Gemeinwirtschaftliche Leistungen (nur für innerkantonale Spitäler)
 9.	Die gemeinwirtschaftlichen Leistungen umfassen insbesondere die universitäre Lehre
 und die Forschung.
 10.	Die universitäre Lehre wird auf der Basis der Anzahl durchschnittlich besetzter
-100-Prozent-Stellen von Assistenzärztinnen und Assistenzärzten in Weiterbildung sowie Unterassistenzärztinnen und Unterassistenzärzten vergütet.2
+100-Prozent-Stellen von Assistenzärztinnen und Assistenzärzten in Weiterbildung sowie Unterassistenzärztinnen und Unterassistenzärzten vergütet.3
 11.	Ein Beitrag zur anwendungsorientierten medizinischen, pflegerischen und therapeutischen Forschung (Forschungsauftrag) kann für Projekte erteilt werden, welche zur
 Gewinnung wissenschaftlicher Erkenntnisse sowie zur Verbesserung der Prävention,
 der Diagnostik und Behandlung von Krankheiten ausgeführt werden.
@@ -1531,11 +1558,11 @@ Betriebsgrösse und kantonalem Bedarf angemessenen Zahl an Aus- und Weiterbildun
 14.	Das Listenspital meldet dem Gesundheitsdepartement jeweils per Ende Jahr seine Anzahl an Aus- und Weiterbildungsstellen.
 15.	Werden durch das Listenspital in einem Jahr weniger Aus- und Weiterbildungswochen
 für Fachleute in den Berufen des Gesundheitswesens bereitgestellt, als vom Gesundheitsdepartement als SOLL im Leistungsvertrag definiert, ist eine Zahlung in einen
-Ausgleichsfonds zu leisten (Fr. 750.– je fehlende Ausbildungswoche).3
+Ausgleichsfonds zu leisten (Fr. 750.– je fehlende Ausbildungswoche).4
 
-2
+3
 Der Kantonsbeitrag wird jährlich durch das Gesundheitsdepartement festgelegt.
-3	Beträge aus Entschädigungszahlungen können vom Gesundheitsdepartement im gleichen Jahr Listenspitälern ausgesprochen werden, welche die Ausbildungsvorgaben übertroffen haben.
+4	Beträge aus Entschädigungszahlungen können vom Gesundheitsdepartement im gleichen Jahr Listenspitälern ausgesprochen werden, welche die Ausbildungsvorgaben übertroffen haben.
 
 331.41
 Qualitätssicherung
@@ -1548,7 +1575,7 @@ werden. Bei auffälligen Resultaten ist das Listenspital verpflichtet, die Daten
 19.	Das Listenspital führt regelmässig vergleichbare Patienten- und Zuweiserbefragungen
 durch. Die Resultate sind in geeigneter Form zu veröffentlichen.
 20.	Das Listenspital hält Vorgaben im Bereich Spitalhygiene/Infektiologie ein.
-21.4	Das innerkantonale Listenspital stellt das Vorhandensein einer funktionierenden Infektionsprävention sicher. Diese beinhaltet:
+21.5	Das innerkantonale Listenspital stellt das Vorhandensein einer funktionierenden Infektionsprävention sicher. Diese beinhaltet:
 a)	Präsenz vor Ort von ausgebildeten Fachpersonen für Infektionsprävention mit
 adäquatem Pensum (Stellenpensum abhängig von Grösse und Angebot der Einrichtung). Dazu gehört zudem die Bereitstellung von ausreichend Personal, damit
 infektpräventive Massnahmen auch umgesetzt werden können;
@@ -1568,7 +1595,7 @@ Wundinfekte, Harnwegsinfekte, katheterassoziierte Bakteriämien und Pneumonien, 
 Desinfektionsmittel- bzw. Antibiotikaverbrauchs);
 f)	Vorhandensein von adäquaten Richtlinien zu infektpräventiven Massnahmen mit
 garantierter periodischer Überprüfung und Anpassung bei Bedarf;
-4	Geändert durch II. Nachtrag vom 18. Dezember 2018, nGS 2019-023.
+5	Geändert durch II. Nachtrag vom 18. Dezember 2018, nGS 2019-023.
 
 331.41
 g)	Vorhandensein von Interventionsprogrammen zu infektpräventiven Massnahmen
@@ -1595,12 +1622,12 @@ Lage sein, seinen Betrieb in einer Strom-Mangellage für wenigstens 2 Wochen zu
 80 Prozent zu gewährleisten, wobei der Dieselnachschub vertraglich gesichert sein
 muss. Für Spitalunternehmen mit Basispaket elektiv reduziert sich die sicherzustellende Betriebszeit bei Strom-Mangellage auf 5 Tage.
 25.	Das Listenspital muss Vorkehrungen getroffen haben für einen funktionierenden ITBetrieb im Spital während einer Strom-Mangellage.
-26.5	…
+26.6	…
 
-5	Aufgehoben durch VI. Nachtrag vom 15. Dezember 2020, nGS 2021-023.
+6	Aufgehoben durch VI. Nachtrag vom 15. Dezember 2020, nGS 2021-023.
 
 331.41
-27.6	Das Spitalunternehmen muss über Mindestvorräte an Schutzmasken, Handschuhen,
+27.7	Das Spitalunternehmen muss über Mindestvorräte an Schutzmasken, Handschuhen,
 Überschürzen, Desinfektionsmitteln und Medikamenten gemäss nachfolgender Auflistung verfügen. Der Mindestvorrat ist definiert als Bedarf der jeweiligen Spitalunternehmung an diesen Utensilien für einen Monat im Regelbetrieb.
 Mindestvorrat
 Schutzmasken
@@ -1638,7 +1665,7 @@ die Durchführung der Kodierrevision unter SwissDRG».
 Das Listenspital ist verpflichtet, die für die Weiterentwicklung der Tarifstruktur notwen33.	
 digen Leistungs- und Kostendaten an die SwissDRG AG zu liefern (Netzwerkspital).
 
-6	Geändert durch VI. Nachtrag vom 15. Dezember 2020, nGS 2021-023.
+7	Geändert durch VI. Nachtrag vom 15. Dezember 2020, nGS 2021-023.
 
 331.41
 34.	Das Listenspital verfügt bis spätestens Ende des Jahres 2018 über die REKOLE-Zertifizierung von H+ Die Spitäler der Schweiz. Zusätzlich muss die Jahresrechnung des
