@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45779/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 500.100
 
 Verordnung über die Gebühren im Gesundheitsbereich
-Vom 12. April 2011 (Stand 1. Januar 2018)
+Vom 12. April 2011 (Stand 1. Januar 2022)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 75 Abs. 3 des Verwaltungsrechtspflegegesetzes 2) *
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 75 Abs. 3 des Verwaltungsrechtspflegegesetzes2) *
 von der Regierung erlassen am 12. April 2011
 Art. 1
 Geltungsbereich
@@ -25,7 +25,8 @@ Art. 2
 Berufsausübungsbewilligungen
 1
 Die Gebühr für die Prüfung eines Gesuches um Erteilung der Bewilligung zur
-selbstständigen Ausübung eines Berufes des Gesundheitswesens beträgt je nach Aufwand 500 bis 1500 Franken. *
+selbstständigen Ausübung eines Berufes des Gesundheitswesens beträgt je nach
+Aufwand 500 bis 1500 Franken. *
 2
 Die Gebühr für die Prüfung des bezirksärztlichen Zeugnisses betreffend die weitere
 Ausübung des Berufes nach Vollendung des 70. Altersjahres und die Mitteilung des
@@ -62,8 +63,8 @@ a)
 Betrieb von öffentlichen und privaten Spitälern und Kliniken: Fr. 3000.– bis
 Fr. 10 000.–
 b)
-Betrieb von privaten Laboratorien und medizinischen Instituten: Fr. 1000.– bis
-Fr. 2000.–
+Betrieb von privaten Laboratorien und medizinischen Instituten: Fr. 1000.–
+bis Fr. 2000.–
 c)
 Betrieb von Angeboten zur stationären Pflege und Betreuung von Langzeitpatienten und von betagten Personen: Fr. 3000.– bis Fr. 10 000.–
 d)
@@ -88,6 +89,31 @@ Anerkennung von Einrichtungen des betreuten Wohnens
 1
 Die Gebühr für die Erteilung der kantonalen Anerkennung an Einrichtungen des
 betreuten Wohnens beträgt je nach Aufwand 500 bis 2000 Franken.
+Art. 3b *
+
+Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+1
+Die Gebühr für das Prüfen eines Gesuchs um Erteilung einer Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung beträgt je nach Aufwand für Einzelpersonen wie auch für Organisationen 500 bis 1500 Franken.
+2
+Muss eine Gesuchstellerin oder ein Gesuchsteller wiederholt zum Einreichen von
+Unterlagen aufgefordert werden, wird mit der zweiten Aufforderung zusätzlich zur
+Gebühr für die Erteilung der Zulassung eine Gebühr von 50 Franken erhoben.
+3
+Wird ein Gesuch zurückgezogen, wird eine Gebühr von 200 Franken erhoben.
+4
+Zusätzlich wird für Inspektionen sowie für deren Vor- und Nachbereitung eine Gebühr nach Zeitaufwand von 220 Franken pro Stunde erhoben. Müssen dafür Dritte
+beigezogen werden, wird deren Arbeitsaufwand in Rechnung gestellt.
+
+2
+
+500.100
+5
+
+Zusätzlich zu den Gebühren nach Absatz 4 werden folgende Spesen der beigezogenen Dritten in Rechnung gestellt:
+a)
+für ordentliche Inspektionen eine Pauschale von 150 Franken;
+b)
+für ausserordentliche Inspektionen die effektiven Kosten.
 Art. 4
 Heilmittelgesetzgebung
 1
@@ -101,12 +127,7 @@ Arzneimitteln: Fr. 50.– bis Fr. 200.–
 e) * Lagerung von Blut und Blutprodukten: Fr. 200.– bis Fr. 600.–
 f) * Versandhandel mit Arzneimitteln: Fr. 300.– bis Fr. 1000.–
 g) * Abgabe von Arzneimitteln in Ausstellungen: Fr. 100.– bis Fr. 300.–
-
 2
-
-500.100
-2
-
 Zusätzlich zur Gebühr nach Absatz 1 wird für Inspektionen sowie für deren Vorund Nachbereitung eine Gebühr nach Zeitaufwand von 220 Franken pro Stunde erhoben. Müssen dafür Dritte beigezogen werden, wird deren Arbeitsaufwand in
 Rechnung gestellt. *
 3
@@ -119,8 +140,8 @@ für ausserordentliche Inspektionen die effektiven Kosten.
 Art. 5
 Betäubungsmittelgesetzgebung
 1
-Für das Prüfen eines Gesuches um Erteilung beziehungsweise Erneuerung der Bewilligung zum Bezug, zur Lagerung und Verwendung von Betäubungsmitteln in Spitälern, Kliniken, Pflegeheimen und wissenschaftlichen Instituten wird eine Gebühr
-von 200 Franken erhoben. *
+Für das Prüfen eines Gesuches um Erteilung beziehungsweise Erneuerung der Bewilligung zum Bezug, zur Lagerung und Verwendung von Betäubungsmitteln in
+Spitälern, Kliniken, Pflegeheimen und wissenschaftlichen Instituten wird eine Gebühr von 200 Franken erhoben. *
 2
 Zusätzlich zur Gebühr nach Absatz 1 wird für Inspektionen sowie für deren Vorund Nachbereitung eine Gebühr nach Zeitaufwand von 220 Franken pro Stunde erhoben. Müssen dafür Dritte beigezogen werden, wird deren Aufwand in Rechnung
 gestellt. *
@@ -136,7 +157,9 @@ c)
 Art. 6 *
 
 …
+3
 
+500.100
 Art. 7
 Klinische Versuche
 1
@@ -154,22 +177,10 @@ Anpassung von Bewilligungen *
 1
 Für die Anpassung bestehender Bewilligungen wird in folgenden Fällen eine Gebühr von 80 bis 300 Franken erhoben: *
 a) * Übernahme durch eine neue Trägerschaft oder Institution;
-1)
-
-www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
-
-3
-
-500.100
-b) *
-c) *
-d) *
-e) *
-
-Namensänderung der Trägerschaft oder Institution;
-Änderung der Trägerschaft oder Institution;
-neue Inhaberin beziehungsweise neuer Inhaber;
-Namensänderung der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers;
+b) * Namensänderung der Trägerschaft oder Institution;
+c) * Änderung der Trägerschaft oder Institution;
+d) * neue Inhaberin beziehungsweise neuer Inhaber;
+e) * Namensänderung der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers;
 f) * Wechsel der verantwortlichen oder leitenden Person oder der Konsiliarapothekerin beziehungsweise des Konsiliarapothekers;
 g) * neuer Standort oder Adressänderung.
 Art. 9
@@ -190,19 +201,28 @@ Art. 12
 Inkrafttreten, Aufhebung bisherigen Rechts
 1
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
-2
-Die Verordnung über die Gebühren im Gesundheitsbereich vom 1. Dezember
-19984) wird aufgehoben.
 
+1)
 2)
 3)
-4)
 
 4
 
+www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
 BR 370.100
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+500.100
+2
+
+Die Verordnung über die Gebühren im Gesundheitsbereich vom 1. Dezember
+19984) wird aufgehoben.
+
+4)
+
 AGS 1998, 4405
+
+5
 
 500.100
 
@@ -247,6 +267,9 @@ Beschluss
 21.03.2017
 21.03.2017
 20.06.2017
+21.12.2021
+
+6
 
 Inkrafttreten
 01.05.2011
@@ -288,6 +311,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.01.2018
+01.01.2022
 
 Element
 Erlass
@@ -329,6 +353,7 @@ Art. 8 Abs. 1, e)
 Art. 8 Abs. 1, f)
 Art. 8 Abs. 1, g)
 Art. 6
+Art. 3b
 
 Änderung
 Erstfassung
@@ -370,6 +395,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 
 AGS Fundstelle
 2016-012
@@ -392,8 +418,7 @@ AGS Fundstelle
 2017-013
 2017-013
 2017-024
-
-5
+2021-048
 
 500.100
 
@@ -413,6 +438,7 @@ Art. 3 Abs. 1, g)
 Art. 3 Abs. 1, h)
 Art. 3 Abs. 2
 Art. 3a
+Art. 3b
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, c)
@@ -439,8 +465,6 @@ Art. 8 Abs. 1, f)
 Art. 8 Abs. 1, g)
 Art. 11
 
-6
-
 Beschluss
 12.04.2011
 21.03.2017
@@ -456,6 +480,7 @@ Beschluss
 01.07.2014
 01.07.2014
 13.06.2016
+21.12.2021
 21.03.2017
 21.03.2017
 21.03.2017
@@ -497,6 +522,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.01.2017
+01.01.2022
 01.04.2017
 01.04.2017
 01.04.2017
@@ -538,6 +564,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -567,6 +594,7 @@ totalrevidiert
 AGS Fundstelle
 2017-013
 2016-012
+2021-048
 2017-013
 2017-013
 2017-013
@@ -586,3 +614,5 @@ AGS Fundstelle
 2017-013
 2017-013
 -
+
+7

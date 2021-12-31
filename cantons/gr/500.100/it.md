@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45779/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211701/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 500.100
 
 Ordinanza sulle tasse in campo sanitario
-del 12 aprile 2011 (stato 1 gennaio 2018)
+del 12 aprile 2011 (stato 1 gennaio 2022)
 
 emanata dal Governo il 12 aprile 2011
-visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 75 cpv. 3 della legge sulla
-giustizia amministrativa 2) *
+visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 75 cpv. 3 della legge sulla
+giustizia amministrativa2) *
 Art. 1
 Campo d'applicazione
 1
@@ -65,7 +65,7 @@ l'esercizio di ospedali e cliniche pubblici e privati: da fr. 3000.– a fr. 10 
 b)
 l'esercizio di laboratori e istituti medici privati: da fr. 1000.– a fr. 2000.–
 c)
-l'esercizio di offerte per la cura e l'assistenza stazionarie a pazienti lungode genti e persone anziane: da fr. 3000.– a fr. 10 000.–
+l'esercizio di offerte per la cura e l'assistenza stazionarie a pazienti lungodegenti e persone anziane: da fr. 3000.– a fr. 10 000.–
 d)
 l'esercizio di offerte di cura e assistenza a domicilio: da fr. 2000.– a fr. 7000.–
 e)
@@ -87,6 +87,34 @@ Riconoscimento di strutture con appartamenti protetti
 1
 La tassa per il rilascio del riconoscimento cantonale a strutture con appartamenti
 protetti ammonta a un importo compreso tra 500 e 2000 franchi, a seconda dell'onere.
+Art. 3b *
+
+Autorizzazione a esercitare a carico dell'assicurazione obbligatoria
+delle cure medico-sanitarie
+1
+La tassa per l'esame di una domanda di rilascio di un'autorizzazione a esercitare a
+carico dell'assicurazione obbligatoria delle cure medico-sanitarie ammonta, a seconda dell'onere, a un importo tra i 500 e i 1500 franchi.
+2
+Se un richiedente deve essere ripetutamente invitato a inoltrare della documentazione, a partire dal secondo invito viene riscossa una tassa di 50 franchi, in aggiunta
+alla tassa per il rilascio dell'autorizzazione.
+3
+Se una domanda viene ritirata, viene riscossa una tassa di 200 franchi.
+4
+In aggiunta, per ispezioni nonché per la relativa preparazione e post-elaborazione,
+viene riscossa una tassa di 220 franchi all'ora, secondo il tempo impiegato. Se per
+questo è necessario ricorrere a terzi, viene fatturato il loro onere lavorativo.
+
+2
+
+500.100
+5
+
+In aggiunta alle tasse secondo il capoverso 4, vengono fatturate le spese seguenti di
+terzi ai quali si è fatto ricorso:
+a)
+per ispezioni ordinarie una forfetaria di 150 franchi;
+b)
+per ispezioni straordinarie le spese effettive.
 Art. 4
 Legislazione sugli agenti terapeutici
 1
@@ -100,12 +128,7 @@ e) * immagazzinamento di sangue e di suoi derivati: da fr. 200.– a fr. 600.–
 f) * vendita per corrispondenza di medicamenti: da fr. 300.– a fr. 1000.–
 g) * dispensazione di medicamenti durante delle esposizioni: da fr. 100.– a
 fr. 300.–
-
 2
-
-500.100
-2
-
 In aggiunta alla tassa secondo il capoverso 1, per ispezioni, nonché per la relativa
 preparazione e post-elaborazione, viene riscossa una tassa di 220 franchi all'ora, secondo il tempo impiegato. Se per questo è necessario ricorrere a terzi, viene fatturato
 il loro onere. *
@@ -137,11 +160,14 @@ Art. 6 *
 
 …
 
+3
+
+500.100
 Art. 7
 Esperimenti clinici
 1
 La Commissione etica cantonale riscuote per la sua attività una tassa da 500 a
-30 000 franchi. L'ammontare della tassa dipende dal dispendio per l'esame e la perizia.
+30 000 franchi. L'ammontare della tassa dipende dal dispendio per l'esame e la peri zia.
 2
 Per studi che rientrano nell'interesse dei pazienti e che non godono del sostegno di
 alcuno sponsor, le tasse possono essere ridotte o condonate.
@@ -156,13 +182,6 @@ a) * rilevamento da parte di un nuovo ente responsabile o di una nuova istituzio
 b) * cambiamento del nome dell'ente responsabile o dell'istituzione;
 c) * cambiamento dell'ente responsabile o dell'istituzione;
 d) * nuovo proprietario;
-1)
-
-www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
-
-3
-
-500.100
 e) * cambiamento del nome del titolare dell'autorizzazione;
 f) * cambiamento della persona responsabile o del direttore oppure del farmacista
 consulente;
@@ -187,12 +206,14 @@ La presente ordinanza entra in vigore il 1° maggio 2011.
 2
 L'ordinanza sulle tasse in campo sanitario del 1° dicembre 1998 4) è abrogata.
 
+1)
 2)
 3)
 4)
 
 4
 
+www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
 CSC 370.100
 Le modifiche del diritto previgente non vengono indicate.
 AGS 1998, 4405
@@ -240,6 +261,7 @@ Decisione
 21.03.2017
 21.03.2017
 20.06.2017
+21.12.2021
 
 Entrata in vigore
 01.05.2011
@@ -281,6 +303,7 @@ Entrata in vigore
 01.04.2017
 01.04.2017
 01.01.2018
+01.01.2022
 
 Elemento
 atto normativo
@@ -322,6 +345,7 @@ Art. 8 cpv. 1, e)
 Art. 8 cpv. 1, f)
 Art. 8 cpv. 1, g)
 Art. 6
+Art. 3b
 
 Cambiamento
 prima versione
@@ -363,6 +387,7 @@ introduzione
 introduzione
 introduzione
 abrogazione
+introduzione
 
 Rimando AGS
 2016-012
@@ -385,6 +410,7 @@ Rimando AGS
 2017-013
 2017-013
 2017-024
+2021-048
 
 5
 
@@ -406,6 +432,7 @@ Art. 3 cpv. 1, g)
 Art. 3 cpv. 1, h)
 Art. 3 cpv. 2
 Art. 3a
+Art. 3b
 Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, c)
@@ -449,6 +476,7 @@ Decisione
 01.07.2014
 01.07.2014
 13.06.2016
+21.12.2021
 21.03.2017
 21.03.2017
 21.03.2017
@@ -490,6 +518,7 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.01.2017
+01.01.2022
 01.04.2017
 01.04.2017
 01.04.2017
@@ -531,6 +560,7 @@ modifica
 introduzione
 modifica
 introduzione
+introduzione
 modifica
 modifica
 modifica
@@ -560,6 +590,7 @@ revisione totale
 Rimando AGS
 2017-013
 2016-012
+2021-048
 2017-013
 2017-013
 2017-013

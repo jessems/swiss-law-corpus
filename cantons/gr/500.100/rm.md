@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45779/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211701/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 500.100
 
 Ordinaziun davart las taxas per il sectur da sanadad
-dals 12-04-2011 (versiun dals 01-01-2018)
+dals 12-04-2011 (versiun dals 01-01-2022)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 75 al. 3 da la
-lescha davart la giurisdicziun administrativa 2), *
+lescha davart la giurisdicziun administrativa2), *
 relaschada da la regenza ils 12 d'avrigl 2011
 Art. 1
 Champ d'applicaziun
@@ -103,6 +103,37 @@ Renconuschientscha d'instituziuns da l'abitar assistì
 1
 La taxa per conceder ina renconuschientscha chantunala ad instituziuns da l'abitar
 assistì importa – tut tenor la lavur ch'ella chaschuna – 500 fin 2000 francs.
+Art. 3b *
+
+Admissiun a l'activitad a quint da l'assicuranza obligatorica per la
+tgira da malsauns
+1
+La taxa per examinar ina dumonda da conceder l'admissiun a l'activitad a quint da
+l'assicuranza obligatorica per la tgira da malsauns importa tut tenor la lavur
+impundida 500 fin 1500 francs, tant per persunas singulas sco er per organisaziuns.
+
+2
+
+500.100
+2
+
+Sch'ina petenta u in petent sto vegnir intimà repetidamain d'inoltrar documents,
+vegn incassada – cun la segunda intimaziun – ina taxa da 50 francs
+supplementarmain a la taxa per conceder l'admissiun.
+3
+Sch'ina dumonda vegn retratga, vegn incassada ina taxa da 200 francs.
+4
+Ultra da quai vegn incassada ina taxa da 220 francs per ura tenor il temp impundì
+per inspecziuns sco er per la preparaziun e per l'elavuraziun posteriura da talas. Sche
+terzas persunas ston vegnir engaschadas per quest intent, vegn messa a quint lur
+lavur impundida.
+5
+Supplementarmain a las taxas tenor l'alinea 4 vegnan messas a quint las suandantas
+spesas da las persunas engaschadas:
+a)
+per inspecziuns ordinarias: ina pauschala da 150 francs;
+b)
+per inspecziuns extraordinarias: ils custs effectivs.
 Art. 4
 Legislaziun davart ils products terapeutics
 1
@@ -111,9 +142,6 @@ la legislaziun davart ils products terapeutics vegnan incassadas las suandantas 
 a) * per la gestiun d'ina apoteca publica: fr. 200.– fin fr. 600.–
 b) * per la gestiun d'ina apoteca privata en ina pratica da medi u da dentist, en in
 ospital, en ina clinica, en ina chasa da tgira: fr. 100.– fin fr. 500.–
-2
-
-500.100
 c) * per la gestiun d'ina drogaria: fr. 200.– fin fr. 600.–
 d) * per la conferma per metter en circulaziun medicaments ch'èn vegnids
 producids tenor in'atgna furmla: fr. 50.– fin fr. 200.–
@@ -144,6 +172,10 @@ Ultra da la taxa tenor l'alinea 1 vegn incassada ina taxa tenor il temp impundì
 posteriura da talas. Sch'i ston vegnir engaschadas per quai terzas persunas, vegnan
 messas a quint las indemnisaziuns ch'ellas han da bun. *
 3
+
+500.100
+3
+
 Per consegnar formulars da recept che servan ad ordinar ils narcotics vegnan
 incassadas las suandantas taxas : *
 a)
@@ -168,14 +200,6 @@ sustegnids d'in sponsur pon las taxas vegnir reducidas u relaschadas.
 3
 La taxa che sto vegnir pajada per l'expertisa etica-medicinala sa drizza tenor il
 reglament da la cumissiun chantunala d'etica da Turitg 1). *
-
-1)
-
-www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
-
-3
-
-500.100
 Art. 8
 Adattaziun da permissiuns *
 1
@@ -200,6 +224,16 @@ Per permissiuns che n'èn betg numnadas explicitamain en ils artitgels 1 fin 9 d
 questa ordinaziun, per disposiziuns, per controllas sco er per autras activitads e per
 auters scleriments sa drizzan ils custs da procedura tenor la lescha davart la
 giurisdicziun administrativa2).
+
+1)
+2)
+
+4
+
+www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
+DG 370.100
+
+500.100
 Art. 11 *
 
 Midada da relaschs3)
@@ -209,18 +243,16 @@ Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur il 1. da matg 2011.
 2
-L'ordinaziun davart las taxas per il sectur da sanadad dal 1. da december 1998 4)
+L'ordinaziun davart las taxas per il sectur da sanadad dal 1. da december 1998 3)
 vegn abolida.
 
-2)
 3)
-4)
+3)
 
-4
-
-DG 370.100
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 CUL 1998, 4405
+
+5
 
 500.100
 
@@ -265,6 +297,9 @@ Conclus
 21-03-2017
 21-03-2017
 20-06-2017
+21-12-2021
+
+6
 
 Entrada en vigur
 01-05-2011
@@ -306,6 +341,7 @@ Entrada en vigur
 01-04-2017
 01-04-2017
 01-01-2018
+01-01-2022
 
 Element
 relasch
@@ -347,6 +383,7 @@ Art. 8 al. 1, e)
 Art. 8 al. 1, f)
 Art. 8 al. 1, g)
 Art. 6
+Art. 3b
 
 Modificaziun
 emprima versiun
@@ -388,6 +425,7 @@ integraziun
 integraziun
 integraziun
 aboliziun
+integraziun
 
 Publicaziun en la CUL
 2016-012
@@ -410,8 +448,7 @@ Publicaziun en la CUL
 2017-013
 2017-013
 2017-024
-
-5
+2021-048
 
 500.100
 
@@ -431,6 +468,7 @@ Art. 3 al. 1, g)
 Art. 3 al. 1, h)
 Art. 3 al. 2
 Art. 3a
+Art. 3b
 Art. 4 al. 1, a)
 Art. 4 al. 1, b)
 Art. 4 al. 1, c)
@@ -457,8 +495,6 @@ Art. 8 al. 1, f)
 Art. 8 al. 1, g)
 Art. 11
 
-6
-
 Conclus
 12-04-2011
 21-03-2017
@@ -474,6 +510,7 @@ Conclus
 01-07-2014
 01-07-2014
 13-06-2016
+21-12-2021
 21-03-2017
 21-03-2017
 21-03-2017
@@ -515,6 +552,7 @@ Entrada en vigur
 01-08-2014
 01-08-2014
 01-01-2017
+01-01-2022
 01-04-2017
 01-04-2017
 01-04-2017
@@ -556,6 +594,7 @@ midada
 integraziun
 midada
 integraziun
+integraziun
 midada
 midada
 midada
@@ -585,6 +624,7 @@ revisiun totala
 Publicaziun en la CUL
 2017-013
 2016-012
+2021-048
 2017-013
 2017-013
 2017-013
@@ -604,3 +644,5 @@ Publicaziun en la CUL
 2017-013
 2017-013
 -
+
+7
