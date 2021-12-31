@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.115"
 title: "LOI sur l'organisation du Conseil d'Etat"
 lang: "fr"
-version: "2018-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/eea5f79d-37f5-4718-ad5a-dacac43fabf2/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.115?id=b63d64be-09d4-46f7-8454-c0dbbd3a5c48"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21232"
 format: "portal-html"
 ---
@@ -544,21 +544,11 @@ décrète
 
 # Chapitre VIII Dispositions transitoires et finales
 
-###### Art. 79[^70]
+###### Art. 79 ...[^70]
 
-<sup>1</sup> La loi sur l'exercice des droits politiques du 17 novembre 1948[^71] est modifiée comme il suit :
+...
 
-- a. A la réception des procès-verbaux des assemblées de commune, le Conseil d'Etat fait procéder à leur récapitulation dont le chancelier dresse le procès-verbal.
-- b. Le procès-verbal étant signé, le chancelier le lit intégralement et publiquement. Il proclame quels sont les candidats élus.
-- c. Le Conseil d'Etat communique les résultats de l'élection:
-  - a. au Grand Conseil pour l'élection des membres du Conseil d'Etat et du Conseil des Etats ;
-  - b. aux autorités que cela concerne, conformément aux lois fédérales et cantonales, pour les autres élections.
-- d. Ces résultats sont communiqués ultérieurement dans la "Feuille des avis officiels".
-- e. - Les réclamations au sujet de la régularité ou de la validité d'une élection ou d'une votation doivent être adressées au préfet, par mémoire motivé, dans un délai de six jours à compter:
-  - a. de la proclamation du résultat prévue aux articles 41, 96, 98 et 99, s'il s'agit d'une élection au Grand Conseil, au Conseil d'Etat ou au Conseil des Etats, d'une votation ou d'une élection communale ;
-  - b. de la publication de l'arrêté du Conseil d'Etat prévue à l'article 43, s'il s'agit d'une votation cantonale ou fédérale.
-
-###### Art. 80 …[^72]
+###### Art. 80 …[^71]
 
 ###### Art. 81
 
@@ -572,17 +562,17 @@ décrète
 
 # Chapitre IX Dispositions transitoires de la loi du 17 juin 1997
 
-###### Art. 83[^73]
+###### Art. 83[^72]
 
 <sup>1</sup> Le Conseil d'Etat adoptera et publiera le règlement prévu à l'article 61, alinéa 2, ci-dessus dès l'échéance du délai référendaire.
 
-###### Art. 84[^74]
+###### Art. 84[^73]
 
 <sup>1</sup> Le budget pour l'année 1998 sera présenté et adopté par le Grand Conseil selon l'organisation actuelle des départements. Il sera converti selon l'organisation découlant de la présente loi et du règlement qui sera communiqué au Grand Conseil pour la session d'avril 1998.
 
 <sup>2</sup> Les coûts provoqués par les modifications d'organisation seront portés soit au budget 1998 selon la procédure applicable aux crédits supplémentaires, soit au budget ordinaire des exercices suivants, selon leur date de comptabilisation.
 
-###### Art. 85[^75]
+###### Art. 85[^74]
 
 <sup>1</sup> Dès l'adoption de la présente loi, les départements proposent (art. 65) les adaptations législatives et réglementaires nécessitées par la présente loi. Ces adaptations seront effectuées par le Conseil d'Etat, cas échéant proposées à la délibération du Grand Conseil, dès le 30 mars 1998 et dans tous les cas avant fin juin 1999.
 
@@ -660,8 +650,8 @@ décrète
 [^68]: Historique: Modif. 9 du 11.12.1995 (Modification Al. 1 ch.7; entrée en vigueur au 01.03.1996) / Modif. 10 du 12.12.1995 (Modification Al. 1 ch.4; entrée en vigueur au 01.03.1996; Introduction Al. 1 ch.1bis; entrée en vigueur au 01.03.1996) / Modif. 11 du 17.12.1996 (Abrogation Al. 1 ch.2; entrée en vigueur au 01.01.1997) / Modif. 13 du 17.06.1997 (Abrogation Art. 77; entrée en vigueur au 30.03.1998)
 [^69]: Historique: Modif. 13 du 17.06.1997 (Abrogation Art. 78; entrée en vigueur au 30.03.1998)
 [^70]: Historique: Modif. 21 du 28.09.2021 (Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1; entrée en vigueur au 01.01.2022)
-[^71]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-[^72]: Historique: Modif. 13 du 17.06.1997 (Abrogation Art. 80; entrée en vigueur au 30.03.1998)
-[^73]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 83; entrée en vigueur au 30.03.1998)
-[^74]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 84; entrée en vigueur au 30.03.1998)
-[^75]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 85; entrée en vigueur au 30.03.1998)
+[^71]: Historique: Modif. 13 du 17.06.1997 (Abrogation Art. 80; entrée en vigueur au 30.03.1998)
+[^72]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 83; entrée en vigueur au 30.03.1998)
+[^73]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 84; entrée en vigueur au 30.03.1998)
+[^74]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 85; entrée en vigueur au 30.03.1998)
+[^75]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
