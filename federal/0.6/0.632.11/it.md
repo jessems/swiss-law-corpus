@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (con all.)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione internazionale <br>sul Sistema armonizzato di designazione <br>e di codificazione delle merci
 
-Conclusa a Bruxelles il 14 giugno 1983
+Conclusa a Bruxelles il 14 giugno 1983<br>Approvata dall’Assemblea federale il 10 giugno 1986[^1]<br>Strumenti di ratificazione depositati dalla Svizzera il 22 settembre 1987<br>Entrata in vigore per la Svizzera il 1° gennaio 1988
 
-Approvata dall’Assemblea federale il 10 giugno 1986[^1]
-
-Strumenti di ratificazione depositati dalla Svizzera il 22 settembre 1987
-
-Entrata in vigore per la Svizzera il 1° gennaio 1988
-
-(Stato 1° gennaio 2021)
+(Stato 1° gennaio 2022)
 
 *Preambolo*
 
@@ -274,7 +268,7 @@ Allegato
 
 # Nomenclatura del Sistema armonizzato[^7]
 
-Gli emendamenti dell’allegato sono stati notificati dal Segretario generale dell’Organizzazione mondiale delle dogane (OMD) a Bruxelles come segue:
+Gli emendamenti dell’allegato sono stati notificati dal segretario generale dell’Organizzazione mondiale delle dogane (OMD) a Bruxelles come segue:
 
 - 19 luglio 1989 entrata in vigore 1.1.1992
 - 15 luglio 1993 entrata in vigore 1.1.1996
@@ -283,6 +277,9 @@ Gli emendamenti dell’allegato sono stati notificati dal Segretario generale de
 - 8 luglio 2009 entrata in vigore 1.1.2012
 - 3 luglio 2014 entrata in vigore 1.1.2017
 - 22 giugno 2015 entrata in vigore 1.1.2018 (alle Parti contraenti è stato chiesto di dare seguito alle modifiche per l’1.1.2017)
+- 4 luglio 2019 entrata in vigore 1° gennaio 2022
+- 3 luglio 2020 entrata in vigore 1° gennaio 2023 (alle Parti contraenti è stato chiesto di dare seguito alle modifiche per l’1.1.2022)
+- 9 luglio 2021 entrata in vigore 1° gennaio 2024 (alle Parti contraenti è stato chiesto di dare seguito alle modifiche per l’1.1.2022)
 
 Campo d’applicazione il 21 gennaio 2020
 
@@ -456,4 +453,4 @@ Campo d’applicazione il 21 gennaio 2020
 [^4]: Nuovo testo giusta l’emendamento adottato dal segretario generale dell’Organizzazione mondiale delle dogane l’11 lug. 2018, in vigore dal 1° gen. 2021 (RU 2021 225).
 [^5]: Nuovo testo giusta l’art. 1 del Prot. d’emendamento del 24 giu. 1986, in vigore per la Svizzera dal 1° gen. 1988 (RU 1987 2699).
 [^6]: RS 0.120
-[^7]: L’all. non è pubblicato nella RU (RU 2016 3861). Esso è ripreso nell’all. alla L sulla tariffa delle dogane del 9 ott. 1986 (RS 632.10), Tariffa generale, pubblicata in Internet all’indirizzo www.dogana.admin.ch, e parimenti nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane, consultabile in Internet all’indirizzo www.tares.ch.
+[^7]: Giusta l’art. 5 cpv. 1 della legge del 18 giugno 2004 (RS 170.512) questo allegato non è pubblicato nella RU; esso è ripreso nell’allegato alla legge sulla tariffa delle dogane del 9 ottobre 1986 (RS 632.10), Tariffa generale, pubblicata in Internet all’indirizzo www.bazg.admin.ch, e parimenti nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della legge del 9 ottobre 1986 sulla tariffa delle dogane, consultabile in Internet all’indirizzo www.tares.ch.

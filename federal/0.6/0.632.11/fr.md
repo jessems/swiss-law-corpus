@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (avec annexe)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 22 septembre 1987
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1988
 
-(Etat le 1<sup>er</sup> janvier 2021)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 *Préambule*
 
@@ -270,9 +270,9 @@ Fait à Bruxelles, le 14 juin 1983, en langues française et anglaise, les deux 
 
 Annexe
 
-# Nomenclature du Système harmonisé
+# Nomenclature du Système harmonisé[^7]
 
-Les modifications de l’annexe ont été notifiées de la manière suivante par le secrétaire général de l’Organisation mondiale des douanes (OMD) à Bruxelles:
+Les modifications de l’annexe ont été notifiées de la manière suivante par le Secrétaire Général de l’Organisation mondiale des douanes (OMD) à Bruxelles:
 
 - 19 juillet 1989 Entrée en vigueur le 1<sup>er</sup> janvier 1992
 - 15 juillet 1993 Entrée en vigueur le 1<sup>er</sup> janvier 1996
@@ -280,7 +280,10 @@ Les modifications de l’annexe ont été notifiées de la manière suivante par
 - 12 juillet 2004 Entrée en vigueur le 1<sup>er</sup> janvier 2007
 - 8 juillet 2009 Entrée en vigueur le 1<sup>er</sup> janvier 2012
 - 3 juillet 2014 Entrée en vigueur le 1<sup>er</sup> janvier 2017
-- 22 juin 2015 Entrée en vigueur le 1<sup>er</sup> janvier 2018 (les Parties contractantes sont invitées à mettre en œuvre les modifications au 1<sup>er</sup> janvier 2017)
+- 22 juin 2015 Entrée en vigueur le 1<sup>er</sup> janvier 2018 (les Parties contractante sont invitées à mettre en œuvre les modifications au 1<sup>er</sup> janvier 2017)
+- 4 juillet 2019 Entrée en vigueur le 1<sup>er</sup> janvier 2022
+- 3 juillet 2020 Entrée en vigueur le 1<sup>er</sup> janvier 2023 (les Parties contractantes sont invitées à mettre en œuvre les modifications au 1<sup>er</sup> janvier 2022)
+- 9 juillet 2021 Entrée en vigueur le 1<sup>er</sup> janvier 2024 (les Parties contractantes sont invitées à mettre en œuvre les modifications au 1<sup>er</sup> janvier 2022)
 
 Champ d’application le 21 janvier 2020
 
@@ -454,3 +457,4 @@ Champ d’application le 21 janvier 2020
 [^4]: Nouvelle teneur selon l'amendement adopté par le secrétaire général de l’Organisation mondiale des douanes du 11 juil. 2018, en vigueur le 1er janv. 2021 (RO 2021 225)
 [^5]: Nouvelle teneur selon l’art. 1er du Prot. d’amendement du 24 juin 1986, en vigueur pour la Suisse depuis le 1er janv. 1988 (RO 1987 2699).
 [^6]: RS 0.120
+[^7]: Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), la présente annexe n’est pas publiée au RO; elle est reprise dans l’annexe «Tarif des douanes suisses» à la L du 9 oct. 1986 sur le tarif des douanes (RS 632.10), qui est publiée sur Internet à l’adresse www.bazg.admin.ch. Elle est également insérée dans le tarif des douanes, publié en vertu de l’art. 15, al. 2, de la L du 9 oct. 1986 sur le tarif des douanes et qui peut être consulté sur Internet à l’adresse www.tares.ch.
