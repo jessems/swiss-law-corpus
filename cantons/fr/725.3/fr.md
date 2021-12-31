@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.3/versions/6406/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.3/versions/7126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la détention des chiens
 
 (LDCh)
 
-du 02.11.2006 (version entrée en vigueur le 01.01.2017)
+du 02.11.2006 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -365,37 +365,21 @@ Décrète:
 
 <sup>1</sup> Est passible de l'amende la personne qui contrevient intentionnellement aux dispositions des articles 16, 19 al. 1 à 3, 20 al. 1, 21 al. 1, 25 al. 1, 26 al. 3, 31, 34 al. 1, 35 al. 1 et 39.
 
-<sup>2</sup> Les contraventions sujettes à la procédure d'amendes d'ordre demeurent réservées.
+<sup>2</sup> Les infractions aux dispositions de la présente loi et à celles de sa réglementation d'exécution que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
 
-###### Art. 44a Amendes d'ordre – Principes
+###### Art. 44a …
 
-<sup>1</sup> Le Conseil d'Etat fixe les cas dans lesquels des contraventions de peu d'importance peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces amendes.
+###### Art. 44b …
 
-<sup>2</sup> La limite supérieure du montant des amendes d'ordre correspond à celle qui est prévue par la loi fédérale sur les amendes d'ordre.
+###### Art. 44c …
 
-###### Art. 44b Amendes d'ordre – Concours de plusieurs contraventions
-
-<sup>1</sup> En cas de contraventions à une ou plusieurs dispositions réprimées par plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende globale.
-
-###### Art. 44c Amendes d'ordre – Compétence et mode de sanction
-
-<sup>1</sup> Outre les membres de la Police cantonale, le ou la vétérinaire cantonal-e, les vétérinaires officiels ainsi que le personnel de surveillance du service chargé des forêts et de la faune[^6] constatent les contraventions.
-
-<sup>2</sup> Le cas échéant, ces personnes infligent les amendes d'ordre au moyen de formules officielles.
-
-###### Art. 44d Amendes d'ordre – Paiement ou dénonciation
-
-<sup>1</sup> Le contrevenant ou la contrevenante peut payer l'amende d'ordre immédiatement ou dans les trente jours.
-
-<sup>2</sup> En cas de paiement immédiat, une quittance est établie.
-
-<sup>3</sup> A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au préfet, qui statue conformément à la loi sur la justice.
+###### Art. 44d …
 
 ###### Art. 44e Procédure et infractions aux dispositions d'exécution
 
-<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la présente loi et à la loi sur la justice.
+<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 
-<sup>2</sup> Le Conseil d'Etat est autorisé à prévoir la répression d'infractions aux dispositions d'exécution de la présente loi.
+<sup>2</sup> …
 
 # 7 Redevances
 
@@ -489,7 +473,7 @@ Décrète:
 
 ###### Art. 61 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^7]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^6]
 
 2006_141
 
@@ -519,6 +503,13 @@ Décrète:
 | 16.06.2016 | Art. 46 | abrogé | 01.01.2017 | 2016_082 |
 | 16.06.2016 | Art. 47 | modifié | 01.01.2017 | 2016_082 |
 | 16.06.2016 | Art. 51 | abrogé | 01.01.2017 | 2016_082 |
+| 06.10.2021 | Art. 44 al. 2 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44a | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44b | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44c | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44d | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44e al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44e al. 2 | abrogé | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -537,11 +528,18 @@ Décrète:
 | Art. 34 | modifié | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 44 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 44 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44 al. 2 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44a | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44b | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44b | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44c | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44c | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44d | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44d | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44e | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44e al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 44e al. 2 | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 46 | abrogé | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 47 | modifié | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 51 | abrogé | 16.06.2016 | 01.01.2017 | 2016_082 |
@@ -551,6 +549,5 @@ Décrète:
 [^2]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
 [^3]: Actuellement: Direction des finances.
 [^4]: Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
-[^5]: Actuellement: Direction de l'instruction publique, de la culture et du sport.
-[^6]: Actuellement: Service des forêts et de la nature.
-[^7]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2007 (ACE 27.02.2007).
+[^5]: Actuellement: Direction de la formation et des affaires culturelles.
+[^6]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2007 (ACE 27.02.2007).
