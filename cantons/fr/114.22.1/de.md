@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/6077/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/7170/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5725"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und
 
 (AGAIG)
 
-vom 13.11.2007 (Fassung in Kraft getreten am 01.07.2019)
+vom 13.11.2007 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -82,7 +82,7 @@ beschliesst:
 
 ###### Art. 8 Verfahren – Strafverfahren
 
-<sup>1</sup> Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 ###### Art. 9 Aufhebung bisherigen Rechts
 
@@ -108,6 +108,7 @@ beschliesst:
 | 26.06.2019 | Erlasstitel | geändert | 01.07.2019 | 2019_055 |
 | 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
 | 26.06.2019 | Art. 2 Abs. 1 | geändert | 01.07.2019 | 2019_055 |
+| 06.10.2021 | Art. 8 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -121,7 +122,8 @@ beschliesst:
 | Art. 4 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 7 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 8 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 8 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Heute: Amt für Bevölkerung und Migration.
 [^3]: Datum des Inkrafttretens: 1. Januar 2008 (StRB 08.01.2008).

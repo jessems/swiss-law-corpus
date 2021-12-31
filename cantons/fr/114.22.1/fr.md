@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/6077/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/7170/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5725"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la loi fédérale sur les étrangers
 
 (LALEI)
 
-du 13.11.2007 (version entrée en vigueur le 01.07.2019)
+du 13.11.2007 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -82,7 +82,7 @@ Décrète:
 
 ###### Art. 8 Procédure – Infractions pénales
 
-<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice.
+<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 
 ###### Art. 9 Abrogation
 
@@ -108,6 +108,7 @@ Décrète:
 | 26.06.2019 | Titre de l'acte | modifié | 01.07.2019 | 2019_055 |
 | 26.06.2019 | Préambule | modifié | 01.07.2019 | 2019_055 |
 | 26.06.2019 | Art. 2 al. 1 | modifié | 01.07.2019 | 2019_055 |
+| 06.10.2021 | Art. 8 al. 1 | modifié | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -121,7 +122,8 @@ Décrète:
 | Art. 4 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 7 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 8 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^2]: Actuellement: Service de la population et des migrants.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2008 (ACE 08.01.2008).
