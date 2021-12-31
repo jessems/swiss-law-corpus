@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/183"
 title: "Ordonnance du 27 février 2019 relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (O-LRNIS)"
 short: "O-LRNIS"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20190601/fr/xml/fedlex-data-admin-ch-eli-cc-2019-183-20190601-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi fédérale sur la protection<br>contre les dang
 
 (O-LRNIS)
 
-du 27 février 2019 (Etat le 1<sup>er</sup> juin 2019)
+du 27 février 2019 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -270,9 +270,9 @@ L’OFSP exécute la section 3 sur les manifestations avec rayonnement laser com
 
 <sup>2</sup> Il met des aides à l’exécution à la disposition de la Confédération et des cantons.
 
-###### Art. 25 Tâches de l’Administration fédérale des douanes
+###### Art. 25 Tâches de l’OFDF
 
-L’Administration fédérale des douanes exécute l’interdiction d’importation et de transit prévue à l’art. 23, al. 1.
+L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^5] exécute l’interdiction d’importation et de transit prévue à l’art. 23, al. 1.
 
 ###### Art. 26 Émoluments
 
@@ -280,7 +280,7 @@ L’Administration fédérale des douanes exécute l’interdiction d’importat
 
 <sup>2</sup> Aucun émolument n’est perçu pour les contrôles qui ne révèlent aucune irrégularité.
 
-<sup>3</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^5] s’appliquent par ailleurs.
+<sup>3</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^6] s’appliquent par ailleurs.
 
 ###### Art. 27 Contrôle des organes d’exécution et obligation de collaborer
 
@@ -294,9 +294,9 @@ L’Administration fédérale des douanes exécute l’interdiction d’importat
 
 ###### Art. 28 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance son et laser du 28 février 2007[^6] est abrogée.
+<sup>1</sup> L’ordonnance son et laser du 28 février 2007[^7] est abrogée.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> …[^8]
 
 ###### Art. 29 Dispositions transitoires
 
@@ -307,9 +307,9 @@ Les exploitants d’un solarium doivent:
 - a. l’avoir aménagé et l’exploiter selon les dispositions de la présente ordonnance un an au plus tard après son entrée en vigueur;
 - b. l’avoir aménagé le 1<sup>er</sup> janvier 2022 au plus tard, et l’exploiter à compter de cette date de telle sorte que les personnes de moins de 18 ans ne puissent pas l’utiliser.
 
-<sup>2</sup> Les traitements visés à l’annexe 2, ch. 1, peuvent encore être réalisés sans attestation de compétences au sens de l’art. 5 pendant cinq ans à compter de l’entrée en vigueur de la présente ordonnance. Dans ce cadre, l’utilisation de lasers de classe 4 et de sources de lumière pulsées et non cohérentes de forte puissance qui sont commercialisées en tant que dispositifs médicaux est soumise à l’annexe 6, ch. 1, let. b et c, et ch. 2, let. b et c, de l’ODim[^8], dans sa version du 24 mars 2010[^9].
+<sup>2</sup> Les traitements visés à l’annexe 2, ch. 1, peuvent encore être réalisés sans attestation de compétences au sens de l’art. 5 pendant cinq ans à compter de l’entrée en vigueur de la présente ordonnance. Dans ce cadre, l’utilisation de lasers de classe 4 et de sources de lumière pulsées et non cohérentes de forte puissance qui sont commercialisées en tant que dispositifs médicaux est soumise à l’annexe 6, ch. 1, let. b et c, et ch. 2, let. b et c, de l’ODim[^9], dans sa version du 24 mars 2010[^10].
 
-<sup>3</sup> Les manifestations avec rayonnement laser peuvent encore être mises en œuvre selon l’ordonnance son et laser du 28 février 2007[^10], pendant 18 mois à compter de suivant l’entrée en vigueur de la présente ordonnance.
+<sup>3</sup> Les manifestations avec rayonnement laser peuvent encore être mises en œuvre selon l’ordonnance son et laser du 28 février 2007[^11], pendant 18 mois à compter de suivant l’entrée en vigueur de la présente ordonnance.
 
 <sup>4</sup> Les pointeurs laser des classes 1M, 2M, 3R, 3B et 4 doivent être éliminés en bonne et due forme dans un délai d’un an à compter de l’entrée en vigueur de la présente ordonnance. Jusqu’à cette date, leur possession est autorisée, mais non leur utilisation.
 
@@ -339,7 +339,7 @@ Annexe 1
 
 Les indications suivantes doivent être concrétisées dans le plan d’irradiation en fonction des appareils et pouvoir être facilement appliquées sur les appareils par les utilisateurs:
 
-| Série de séances | Séance | Durée d’irradiation | Quantité de rayonnement<sup>[^11]</sup> | Temps d’attente jusqu’aux traitements suivants | Contribution à la dose annuelle maximale<sup>[^12]</sup> |
+| Série de séances | Séance | Durée d’irradiation | Quantité de rayonnement<sup>[^12]</sup> | Temps d’attente jusqu’aux traitements suivants | Contribution à la dose annuelle maximale<sup>[^13]</sup> |
 |---|---|---|---|---|---|
 | 1 | 1<sup>re</sup> séance en cas de peau sans bronzage | Indication de l’exploitant | Max. 100 J/m<sup>2</sup> | 48 heures | Indication de l’exploitant |
 |  | 2<sup>e</sup> séance en cas de peau sans bronzage | Indication de l’exploitant, min. 10 minutes | Max. 250 J/m<sup>2</sup> | 48 heures | Indication de l’exploitant |
@@ -508,7 +508,7 @@ Annexe 3
 
 - 1.2.1
   Que la manifestation se déroule comme prévu ou non, le rayon laser ne doit pas dépasser, dans la zone réservée au public:
-  - a. l’intensité maximale de rayonnement admissible (IMRA) au sens de la norme SN EN 60825-1:2014[^13], «Sécurité des appareils à laser – Partie 1: Classification des matériels et exigences», pour la cornée;
+  - a. l’intensité maximale de rayonnement admissible (IMRA) au sens de la norme SN EN 60825-1:2014[^14], «Sécurité des appareils à laser – Partie 1: Classification des matériels et exigences», pour la cornée;
   - b. la valeur de 0,02 x IMRA pour la cornée, sauf si l’organisateur peut s’assurer que le public n’utilise aucun moyen auxiliaire tel que des jumelles.
 - 1.2.2 Le rayon laser ne doit pas entrer en contact de façon incontrôlée avec des surfaces ou des objets réfléchissants.
 - 1.2.3 Les installations laser, les miroirs et les cibles doivent être solidement installés et protégés contre les secousses, les vibrations et les influences du vent.
@@ -608,7 +608,7 @@ Quiconque organise des manifestations avec des sons amplifiés par électroacous
 
 - 2.1 de limiter les émissions sonores de manière à ce que les immissions ne dépassent pas le niveau sonore moyen de 96 dB(A);
 - 2.2 d’avertir le public de manière clairement visible dans la zone d’entrée de la manifestation du risque de lésion de l’ouïe par des niveaux sonores élevés;
-- 2.3 de mettre gratuitement à la disposition du public des protections pour les oreilles conformes à la norme SN EN 352-2:2002[^14], «Protecteurs contre le bruit – Exigences de sécurité et essais – Partie 2: Bouchons d’oreilles»;
+- 2.3 de mettre gratuitement à la disposition du public des protections pour les oreilles conformes à la norme SN EN 352-2:2002[^15], «Protecteurs contre le bruit – Exigences de sécurité et essais – Partie 2: Bouchons d’oreilles»;
 - 2.4 de surveiller le niveau sonore moyen pendant la manifestation au moyen d’un appareil de mesure du niveau sonore conforme au ch. 5.2;
 - 2.5 de régler les appareils de mesures selon le ch. 5.4.
 
@@ -632,7 +632,7 @@ Quiconque organise des manifestations avec des sons amplifiés par électroacous
   de mettre à la disposition du public une ou plusieurs zones de récupération auditive:
   - a. dans lesquelles le niveau sonore moyen de 85 dB(A) ne doit pas être dépassé,
   - b. qui comprennent au moins 10 % de la surface de la manifestation destinée au public,
-  - c. qui doivent être signalées au public de manière bien visible et doivent être accessibles librement pendant toute la durée de la manifestation et, compte tenu de l’ordonnance du 28 octobre 2009 sur la protection contre le tabagisme passif[^15], comprendre une zone non-fumeurs suffisamment grande.
+  - c. qui doivent être signalées au public de manière bien visible et doivent être accessibles librement pendant toute la durée de la manifestation et, compte tenu de l’ordonnance du 28 octobre 2009 sur la protection contre le tabagisme passif[^16], comprendre une zone non-fumeurs suffisamment grande.
 
 ## 4 Manifestations sans sons amplifiés par électroacoustique
 
@@ -649,13 +649,13 @@ Quiconque organise des manifestations avec des sons qui ne sont pas amplifiés p
 - 5.1.2 La valeur limite applicable à la manifestation est réputée respectée lors des mesures au lieu de détermination si la valeur de mesure est inférieure ou égale à la valeur limite.
 - 5.1.3
   Si le lieu de mesure diffère du lieu de détermination, les immissions doivent être calculées par rapport à ce dernier. On notera:
-  - a. que la différence de niveau sonore entre le lieu de mesure et le lieu de détermination est calculée à l’aide d’un signal défini à bande large (bruit rose/simulation de bruit à l’aide d’un programme selon la norme IEC‑60268-1:1985[^16], «Équipements pour systèmes électroacoustiques – Partie 1: Généralités») ou d’une autre méthode de calcul équivalente;
+  - a. que la différence de niveau sonore entre le lieu de mesure et le lieu de détermination est calculée à l’aide d’un signal défini à bande large (bruit rose/simulation de bruit à l’aide d’un programme selon la norme IEC‑60268-1:1985[^17], «Équipements pour systèmes électroacoustiques – Partie 1: Généralités») ou d’une autre méthode de calcul équivalente;
   - b. que le lieu de détermination et la différence de niveau sonore, de même que la méthode, doivent être fixés par écrit;
   - c. que la valeur limite applicable à la manifestation est réputée respectée lors des mesures au lieu de détermination si la valeur de mesure au lieu de mesure majorée de la différence de niveau sonore est inférieure ou égale à la valeur limite.
 
 ### 5.2 Instruments de mesure
 
-- 5.2.1 Les exigences relatives aux instruments de mesure et aux classes de précision des sonomètres pour les organes cantonaux d’exécution se basent sur l’ordonnance du DFJP du 24 septembre 2010 sur les instruments de mesure des émissions sonores[^17].
+- 5.2.1 Les exigences relatives aux instruments de mesure et aux classes de précision des sonomètres pour les organes cantonaux d’exécution se basent sur l’ordonnance du DFJP du 24 septembre 2010 sur les instruments de mesure des émissions sonores[^18].
 - 5.2.2
   Les appareils de mesure des organisateurs doivent permettre:
   - a. de mesurer le niveau acoustique LA pondéré A;
@@ -680,16 +680,17 @@ Les instruments servant à mesurer le niveau sonore doivent comporter les régla
 [^2]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^3]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^4]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^5]: RS 172.041.1
-[^6]: [RO 2007 1307, 2010 4489 ch. I 2, 2012 793]
-[^7]: Les mod. peuvent être consultées au RO 2019 999.
-[^8]: RS 812.213
-[^9]: RO 2004 4037, 2010 1215
-[^10]: RO 2007 1307, 2010 4489, 2012 793
-[^11]: Pondérée d’après le spectre d’action pour l’érythème selon la norme SN EN 60335-2-27:2013, «Sécurité des appareils électrodomestiques et analogues – Partie 2-27: Règles particulières pour les appareils d’exposition de la peau aux rayonnements ultraviolets et infrarouges».
-[^12]: Pondérée d’après le spectre d’action pour le cancer de la peau non mélanocytaire selon la norme SN EN 60335-2-27:2013, «Sécurité des appareils électrodomestiques et analogues – Partie 2-27: Règles particulières pour les appareils d’exposition de la peau aux rayonnements ultraviolets et infrarouges».
-[^13]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: RS 172.041.1
+[^7]: [RO 2007 1307, 2010 4489 ch. I 2, 2012 793]
+[^8]: Les mod. peuvent être consultées au RO 2019 999.
+[^9]: RS 812.213
+[^10]: RO 2004 4037, 2010 1215
+[^11]: RO 2007 1307, 2010 4489, 2012 793
+[^12]: Pondérée d’après le spectre d’action pour l’érythème selon la norme SN EN 60335-2-27:2013, «Sécurité des appareils électrodomestiques et analogues – Partie 2-27: Règles particulières pour les appareils d’exposition de la peau aux rayonnements ultraviolets et infrarouges».
+[^13]: Pondérée d’après le spectre d’action pour le cancer de la peau non mélanocytaire selon la norme SN EN 60335-2-27:2013, «Sécurité des appareils électrodomestiques et analogues – Partie 2-27: Règles particulières pour les appareils d’exposition de la peau aux rayonnements ultraviolets et infrarouges».
 [^14]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^15]: RS 818.311
-[^16]: Cette norme n’est disponible qu’en français et en anglais et peut être obtenue contre paiement auprès d’electrosuisse, Luppmenstrasse 1, 8320 Fehraltorf, www.electrosuisse.ch, ou consultée gratuitement à l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3097 Liebefeld.
-[^17]: RS 941.210.1
+[^15]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^16]: RS 818.311
+[^17]: Cette norme n’est disponible qu’en français et en anglais et peut être obtenue contre paiement auprès d’electrosuisse, Luppmenstrasse 1, 8320 Fehraltorf, www.electrosuisse.ch, ou consultée gratuitement à l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3097 Liebefeld.
+[^18]: RS 941.210.1
