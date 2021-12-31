@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.100"
 title: "Feuerwehrgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.100/versions/1663/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.100/versions/3751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/106"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Feuerwehrgesetz \*
 
 (FwG)
 
-Vom 23.03.1971 (Stand 01.01.2013)
+Vom 23.03.1971 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat ist für den guten Stand des Feuerwehrwesens verantwortlich.
 
-<sup>2</sup> Er wählt eine Feuerwehrkommission, bestehend aus dem Feuerwehrkommandanten, einem Mitglied des Gemeinderates, dem Ortschef bzw. dem Kommandanten der Kriegsfeuerwehr und einem bis sieben weiteren Mitgliedern. Der Gemeinderat bestimmt den Präsidenten.
+<sup>2</sup> Er wählt eine Feuerwehrkommission, bestehend aus dem Feuerwehrkommandanten, einem Mitglied des Gemeinderates und einem bis sieben weiteren Mitgliedern. Der Gemeinderat bestimmt den Präsidenten. \*
 
 <sup>3</sup> Er bestimmt die Höhe des Soldes und allfälliger Entschädigungen und entscheidet über die ihm von der Kommission gemäss § 6 Ziff. 5 gestellten Anträge.
 
@@ -80,9 +80,9 @@ beschliesst:
   -  Sold und allfällige Entschädigungen,
   -  Aufstellung des Feuerwehrbudgets,
   -  Versicherung der Feuerwehr,
-  -  Ernennung von Chargierten,
+  -  Beförderungen,
   -  Besuch von Kursen,
-  -  jährliche schriftliche Orientierung der Bevölkerung über die Feuermeldeorganisation.
+  -  …
 
 ###### § 6a \* Kostentragung
 
@@ -157,9 +157,9 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 <sup>2</sup> Jeder Dienstleistende ist verpflichtet, den ihm aufgetragenen Dienst und die ihm überbundene Charge zu übernehmen sowie die vorgeschriebenen Kurse zu besuchen.
 
-###### § 12 Krankheit und Unfall, Versicherung
+###### § 12 Krankheit und Unfall, Versicherungswesen \*
 
-<sup>1</sup> Die Gemeinden haben alle, die aktiven Dienst leisten, bei der Hilfskasse des Schweizerischen Feuerwehrverbandes oder mit Zustimmung der Aargauischen Gebäudeversicherung bei einem andern Versicherer gegen die Folgen von Krankheit und Unfall zu versichern, wobei die Aargauische Gebäudeversicherung die nähern Bedingungen festsetzt und den Gemeinden an die Prämien einen Beitrag von 50 % gewährt. \*
+<sup>1</sup> Die Gemeinden haben alle, die aktiv Dienst leisten, gemäss den Vorgaben der Aargauischen Gebäudeversicherung über die obligatorischen Versicherungen hinaus zu versichern. Im Umfang der verlangten Zusatzdeckungen leistet die Aargauische Gebäudeversicherung den Gemeinden an die Prämien einen Beitrag von 50 %. \*
 
 <sup>2</sup> Die Aargauische Gebäudeversicherung versichert auf ihre Kosten gegen Unfall die nichtdienstpflichtigen Personen, welche bei Brandfällen, Elementarereignissen und Feuerwehrübungen Hilfe leisten. \*
 
@@ -173,7 +173,7 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 - d) die Ausrüstung,
 - e) das Alarmwesen,
 - f) die Dienstbereitschaft,
-- g) den Übungs- und Branddienst,
+- g) \* den Übungs- und Einsatzdienst,
 - h) das Rapport- und Kontrollwesen,
 - i) die Versicherung der Feuerwehren,
 - k) die Ordnungsbussen.
@@ -208,7 +208,7 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 <sup>1</sup> Das Material und die Einrichtungen sind stets einsatzbereit zu halten und in jederzeit zugänglichen und zweckmässigen Räumen unterzubringen.
 
-<sup>2</sup> Durch die Organisation von Piketten mit besonderen Gruppenalarmeinrichtungen ist der rasche Einsatz sicherzustellen. Soweit möglich sind mehrere Gemeinden in einer Alarmstelle zusammenzufassen.
+<sup>2</sup> Durch die Organisation von Gruppenalarmeinrichtungen ist der rasche Einsatz sicherzustellen. Soweit möglich sind mehrere Gemeinden in einer Alarmstelle zusammenzufassen. \*
 
 <sup>3</sup> Die Funktionsfähigkeit der Löscheinrichtungen, insbesondere der Löschreserve und der Alarmeinrichtungen, ist periodisch zu kontrollieren.
 
@@ -220,17 +220,17 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 <sup>3</sup> Zu deren Handhabung ist das nötige Bedienungspersonal zu bestellen und auszubilden.
 
-###### § 20 Betriebsfeuerwehren und Löschgruppen
+###### § 20 Betriebsfeuerwehren und Betriebslöschgruppen \*
 
-<sup>1</sup> Wo es die Aargauische Gebäudeversicherung als notwendig erachtet, sind besondere Betriebsfeuerwehren oder Löschgruppen zu organisieren. Für diese sind Reglemente zu erlassen, welche der Genehmigung durch die Aargauische Gebäudeversicherung bedürfen. \*
+<sup>1</sup> Wo es die Aargauische Gebäudeversicherung als notwendig erachtet, sind besondere Betriebsfeuerwehren oder Betriebslöschgruppen zu organisieren. Für diese sind Reglemente zu erlassen, die der Genehmigung durch die Aargauische Gebäudeversicherung bedürfen. \*
 
-<sup>2</sup> Alle Einrichtungen dieser Art sowie die Übungen der Betriebsfeuerwehren und Löschgruppen unterstehen der Aufsicht und Kontrolle des zuständigen Feuerwehrkommandos.
+<sup>2</sup> Alle Einrichtungen dieser Art sowie die Übungen der Betriebsfeuerwehren und Betriebslöschgruppen unterstehen der Aufsicht und Kontrolle des zuständigen Feuerwehrkommandos. \*
 
 <sup>3</sup> Die Betriebsfeuerwehren sind den Gemeindefeuerwehren gleichgestellt. Der Dienst in einer Betriebsfeuerwehr gilt als aktiver Dienst im Sinne von § 7 Abs. 3[^1].
 
 <sup>4</sup> Die Rekrutierung der Mannschaft der Betriebsfeuerwehr wird von der Leitung des Betriebes im Einvernehmen mit der zuständigen Feuerwehrkommission der Gemeinde vorgenommen. Im Falle von Differenzen über die Zuteilung entscheidet die Aargauische Gebäudeversicherung endgültig. \*
 
-<sup>5</sup> Löschgruppen werden dort gebildet, wo der Feuerwehreinsatz der Betriebsangehörigen lediglich während der ordentlichen Arbeitszeit sichergestellt ist. Der Dienst in einer Löschgruppe entbindet nicht von der Feuerwehrpflicht in der Wohngemeinde gemäss § 7 Abs. 1.
+<sup>5</sup> Betriebslöschgruppen werden dort gebildet, wo der Feuerwehreinsatz der Betriebsangehörigen lediglich während der ordentlichen Arbeitszeit sichergestellt ist. Der Dienst in einer Betriebslöschgruppe entbindet nicht von der Feuerwehrpflicht in der Wohngemeinde gemäss § 7 Abs. 1. \*
 
 ## 2.5. Ausbildung der Feuerwehren
 
@@ -238,11 +238,11 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 <sup>1</sup> Für die Ausbildung der Feuerwehr sind die von der Aargauischen Gebäudeversicherung als anwendbar erklärten Reglemente massgebend. \*
 
-###### § 22 Ausbildung der Chargierten und Spezialisten
+###### § 22 Ausbildung der Angehörigen der Feuerwehr \*
 
-<sup>1</sup> Die Aargauische Gebäudeversicherung führt Kurse durch zur Ausbildung von Feuerwehrinstruktoren, Chargierten und mit einer Spezialaufgabe betrauten Feuerwehrpflichtigen. Sie kann hiefür Fachverbände zur Mithilfe beiziehen. \*
+<sup>1</sup> Die Aargauische Gebäudeversicherung führt Kurse durch zur Ausbildung von Feuerwehrinstruktoren und Angehörigen der Feuerwehr. Sie kann hiefür Fachverbände zur Mithilfe beiziehen. \*
 
-<sup>2</sup> Den Kursteilnehmern wird auf Kosten der Aargauischen Gebäudeversicherung ein Sold ausgerichtet, dessen Höhe vom Verwaltungsrat festgesetzt wird. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Gemeinden haben eine angemessene Verdienstausfallentschädigung zu entrichten. Der Regierungsrat erlässt hiefür Richtlinien.
 
@@ -254,14 +254,14 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 <sup>1</sup> Die Ausbildung in der Gemeinde obliegt dem Feuerwehrkommandanten und den Chargierten.
 
-<sup>2</sup> Die Feuerwehrkommission hat zu Beginn des Jahres einen Übungsplan aufzustellen. Jährlich sind mindestens folgende Übungen durchzuführen:
+<sup>2</sup> Die Feuerwehrkommission hat zu Beginn des Jahres einen Übungsplan aufzustellen. Die Aargauische Gebäudeversicherung legt das Minimum an Übungen fest. \*
 
-- a) vier Instruktionsübungen mit der Mannschaft,
-- b) eine Hauptübung mit dem Korps, verbunden mit einer Inspektion der Geräte und der persönlichen Ausrüstung,
-- c) die für das Kader und die Spezialisten notwendigen Instruktionen,
-- d) periodische Alarmübungen nach Anordnung des Kommandanten,
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-<sup>3</sup> Die Übungen sind auf das ganze Jahr zu verteilen. Auf die Arbeitszeit der Feuerwehrpflichtigen ist nach Möglichkeit Rücksicht zu nehmen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Besuch sämtlicher von den zuständigen Organen angeordneten Übungen ist obligatorisch.
 
@@ -269,7 +269,7 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 <sup>1</sup> Die Feuerwehr ist berechtigt, unter möglichster Schonung des Eigentums private und öffentliche Liegenschaften zu betreten.
 
-## 2.6. Brand- und Wehrdienste
+## 2.6. Einsatzdienst \*
 
 ###### § 26 Alarmierung
 
@@ -307,19 +307,19 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 ###### § 32 Rapporte
 
-<sup>1</sup> Über den Brandfall hat der Feuerwehrkommandant dem Gemeinderat zuhanden der Aargauischen Gebäudeversicherung einen Rapport auf vorgeschriebenem Formular zu erstatten. \*
+<sup>1</sup> Über den Einsatz ist der Aargauischen Gebäudeversicherung in der von ihr vorgeschriebenen Form zu rapportieren. \*
 
-<sup>2</sup> Er meldet der Aargauischen Gebäudeversicherung nach Formular die Ereignisse, die zum Einsatz der Feuerwehr Anlass gegeben haben. \*
+<sup>2</sup> … \*
 
 ###### § 33 \* …
 
 ###### § 34 Nachbarliche Hilfeleistung
 
-<sup>1</sup> Jede Gemeinde hat bei Wehrdiensten, die nicht weiter als 6 km von ihrer Grenze nötig werden, auf Verlangen mit ihrer Feuerwehr unentgeltliche Hilfe zu leisten.
+<sup>1</sup> Jede Gemeinde hat bei Einsatzdiensten, die nicht weiter als 6 km von ihrer Grenze nötig werden, auf Verlangen mit ihrer Feuerwehr unentgeltliche Hilfe zu leisten. \*
 
 <sup>2</sup> Ihr Kommandant unterstellt sich dem Feuerwehrkommandanten der vom Schaden betroffenen Gemeinde. Er darf mit seiner Mannschaft nur im Einverständnis mit dem Feuerwehrkommandanten der betroffenen Gemeinde den Schadenplatz verlassen.
 
-<sup>3</sup> Die Aargauische Gebäudeversicherung kann Feuerwehren, welche bei Wehrdiensten durch besonders raschen Einsatz einer anderen Gemeinde Hilfe geleistet haben, eine Prämie bezahlen. \*
+<sup>3</sup> Die Aargauische Gebäudeversicherung kann Feuerwehren, die bei Einsatzdiensten durch besonders raschen Einsatz einer anderen Gemeinde Hilfe geleistet haben, eine Prämie bezahlen. \*
 
 ###### § 35 Stützpunktfeuerwehren für regionalen Einsatz
 
@@ -335,7 +335,7 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 <sup>1</sup> Für den Transport der Feuerwehrgeräte haben die Gemeinden geeignete Motorfahrzeuge anzuschaffen, wenn die Gemeinde nicht durch die Aargauische Gebäudeversicherung aus triftigen Gründen hievon befristet entbunden wird. \*
 
-<sup>2</sup> Im Notfall ist das Feuerwehrkommando berechtigt, die nötigen Transportmittel gegen Entschädigung zu requirieren. Für allfälligen Schaden haftet die Gemeinde (§ 16).
+<sup>2</sup> Im Notfall ist das Feuerwehrkommando berechtigt, die nötigen Transportmittel gegen Entschädigung zu requirieren. \*
 
 # 3. Beschwerdeverfahren
 
@@ -346,8 +346,8 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 <sup>2</sup> Die Beschwerden sind innert 30 Tagen, von der Zustellung an gerechnet, einzureichen, und zwar gegen Verfügungen und Entscheide: \*
 
 - a) der Feuerwehrkommission beim Gemeinderat,
-- b) des Gemeinderates beim Amt,
-- c) des Amtes beim Regierungsrat.
+- b) \* des Gemeinderates bei der Aargauischen Gebäudeversicherung,
+- c) \* der Aargauischen Gebäudeversicherung beim Regierungsrat.
 
 # 4. Straf- und Vollzugsbestimmungen
 
@@ -429,6 +429,34 @@ Bd. 8 S. 383
 | 24.03.2009 | 01.03.2010 | § 16 | aufgehoben | 2010 S. 18 |
 | 16.03.2010 | 01.01.2013 | § 9 Abs. 1, lit. a) | geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 38 Abs. 3 | aufgehoben | 2010/5-03 |
+| 08.12.2020 | 01.01.2022 | § 5 Abs. 2 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 6 Abs. 1, lit. 5., e) | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 6 Abs. 1, lit. 5., g) | aufgehoben | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 12 | Titel geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 12 Abs. 1 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 13 Abs. 1, lit. g) | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 18 Abs. 2 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 20 | Titel geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 20 Abs. 1 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 20 Abs. 2 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 20 Abs. 5 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 22 | Titel geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 22 Abs. 1 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 22 Abs. 2 | aufgehoben | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 24 Abs. 2 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 24 Abs. 2, lit. a) | aufgehoben | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 24 Abs. 2, lit. b) | aufgehoben | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 24 Abs. 2, lit. c) | aufgehoben | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 24 Abs. 2, lit. d) | aufgehoben | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 24 Abs. 3 | aufgehoben | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | Titel 2.6. | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 32 Abs. 1 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 32 Abs. 2 | aufgehoben | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 34 Abs. 1 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 34 Abs. 3 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 36 Abs. 2 | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 37 Abs. 2, lit. b) | geändert | 2021/12-05 |
+| 08.12.2020 | 01.01.2022 | § 37 Abs. 2, lit. c) | geändert | 2021/12-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -444,7 +472,10 @@ Bd. 8 S. 383
 | § 4 Abs. 2 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
 | § 4 Abs. 3 | 05.03.1996 | 01.01.1997 | aufgehoben | 1996 S. 322 |
 | § 4a | 19.09.2006 | 01.01.2008 | aufgehoben | 2007 S. 173 |
+| § 5 Abs. 2 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 6 Abs. 1, lit. 4. | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 6 Abs. 1, lit. 5., e) | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
+| § 6 Abs. 1, lit. 5., g) | 08.12.2020 | 01.01.2022 | aufgehoben | 2021/12-05 |
 | § 6a | 05.03.1996 | 01.01.1997 | eingefügt | 1996 S. 322 |
 | § 7 | 05.03.1996 | 01.01.1997 | totalrevidiert | 1996 S. 322 |
 | § 8 | 05.03.1996 | 01.01.1997 | totalrevidiert | 1996 S. 322 |
@@ -454,27 +485,52 @@ Bd. 8 S. 383
 | § 10 Abs. 2 | 05.03.1996 | 01.01.1997 | geändert | 1996 S. 322 |
 | § 10 Abs. 3 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 328 |
 | § 10 Abs. 4 | 05.03.1996 | 01.01.1997 | aufgehoben | 1996 S. 322 |
+| § 12 | 08.12.2020 | 01.01.2022 | Titel geändert | 2021/12-05 |
 | § 12 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 12 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 12 Abs. 2 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 13 Abs. 1, lit. g) | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 13 Abs. 2 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
 | § 16 | 24.03.2009 | 01.03.2010 | aufgehoben | 2010 S. 18 |
 | § 17 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
 | § 17 Abs. 2 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 18 Abs. 2 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 19 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 20 | 08.12.2020 | 01.01.2022 | Titel geändert | 2021/12-05 |
 | § 20 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 20 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
+| § 20 Abs. 2 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 20 Abs. 4 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 20 Abs. 5 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 21 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 22 | 08.12.2020 | 01.01.2022 | Titel geändert | 2021/12-05 |
 | § 22 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 22 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 22 Abs. 2 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 22 Abs. 2 | 08.12.2020 | 01.01.2022 | aufgehoben | 2021/12-05 |
 | § 23 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 24 Abs. 2 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
+| § 24 Abs. 2, lit. a) | 08.12.2020 | 01.01.2022 | aufgehoben | 2021/12-05 |
+| § 24 Abs. 2, lit. b) | 08.12.2020 | 01.01.2022 | aufgehoben | 2021/12-05 |
+| § 24 Abs. 2, lit. c) | 08.12.2020 | 01.01.2022 | aufgehoben | 2021/12-05 |
+| § 24 Abs. 2, lit. d) | 08.12.2020 | 01.01.2022 | aufgehoben | 2021/12-05 |
+| § 24 Abs. 3 | 08.12.2020 | 01.01.2022 | aufgehoben | 2021/12-05 |
+| Titel 2.6. | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 32 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 32 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 32 Abs. 2 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 32 Abs. 2 | 08.12.2020 | 01.01.2022 | aufgehoben | 2021/12-05 |
 | § 33 | 19.09.2006 | 01.01.2008 | aufgehoben | 2007 S. 173 |
+| § 34 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 34 Abs. 3 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 34 Abs. 3 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 35 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
 | § 35 Abs. 3 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
 | § 36 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
+| § 36 Abs. 2 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 37 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
+| § 37 Abs. 2, lit. b) | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
+| § 37 Abs. 2, lit. c) | 08.12.2020 | 01.01.2022 | geändert | 2021/12-05 |
 | § 38 Abs. 3 | 16.03.2010 | 01.01.2011 | aufgehoben | 2010/5-03 |
 
 [^1]: Heute: § 7 Abs. 4
