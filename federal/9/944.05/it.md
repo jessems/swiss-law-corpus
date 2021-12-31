@@ -4,16 +4,16 @@ sr: "944.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/914_914_914"
 title: "Ordinanza del 1<sup>o</sup> aprile 1992 sugli aiuti finanziari alle organizzazioni di consumatori"
 lang: "it"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/914_914_914/20151101/it/xml/fedlex-data-admin-ch-eli-cc-1992-914_914_914-20151101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/914_914_914/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1992-914_914_914-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 944.05
 
-Ordinanza <br>sugli aiuti finanziari alle organizzazioni <br>di consumatori
+Ordinanza <br>sugli aiuti finanziari alle organizzazioni di consumatori
 
-del 1° aprile 1992 (Stato 1° novembre 2015) (Stato 1° novembre 2015)
+del 1° aprile 1992 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -27,10 +27,10 @@ ordina:
 
 Possono essere concessi aiuti finanziari alle seguenti organizzazioni di consumatori:
 
-- a. Associazione consumatrici della Svizzera italiana (ACSI);
-- b. Fédération romande des consommatrices (FRC);
-- c. Konsumentinnenforum Schweiz (KF);
-- d. Stiftung für Konsumentenschutz (SKS).
+- a. Associazione consumatrici e consumatori della Svizzera italiana (ACSI);
+- b. Fédération romande des consommateurs (FRC);
+- c. Schweizerisches Konsumentenforum (kf);
+- d. Stiftung für Konsumentenschutz (SKS).[^2]
 
 <sup>2</sup> Altre organizzazioni che rivendicano aiuti finanziari ai sensi dell’articolo 5 capoverso 1 LIC devono inoltrarne domanda all’Ufficio federale del consumo (UFDC) e provare che adempiono alle esigenze fissate nella LIC.
 
@@ -46,23 +46,19 @@ Le organizzazioni che rivendicano aiuti finanziari per la loro attività di info
 
 <sup>3</sup> Nella fase di negoziazione di accordi sulle dichiarazioni sono computabili, oltre alle spese di cui al capoverso 1, le spese per le indagini preliminari, di elaborazione, di perizia e di negoziazione.
 
-###### Art. 4[^2] Importo degli aiuti finanziari
+###### Art. 4[^3] Importo degli aiuti finanziari
 
 <sup>1</sup> Gli aiuti finanziari non superano il 50 per cento delle spese computabili.
 
 <sup>2</sup> Eventuali entrate delle organizzazioni non sono dedotte dalle spese lorde computabili.
 
-###### Art. 4a[^3] Condizioni per l’ottenimento degli aiuti finanziari applicabili alle organizzazioni di consumatori di cui all’articolo 1 capoverso 1
+###### Art. 4a[^4] Riduzione degli aiuti finanziari concessi alle organizzazioni di consumatori di cui all’articolo 1 capoverso 1
 
-<sup>1</sup>
+<sup>1</sup> Se dai conti annuali dell’anno precedente risulta che il capitale proprio delle organizzazioni di consumatori di cui all’articolo 1 capoverso 1, comprese le riserve libere e le riserve vincolate, ammonta a più del 50 per cento delle spese annuali dell’anno precedente, dagli aiuti finanziari viene dedotto l’importo che supera tale percentuale massima.
 
-Gli aiuti finanziari alle organizzazioni di consumatori di cui all’articolo 1 capoverso 1 sono interamente versati se sono soddisfatte le seguenti condizioni:
+<sup>2</sup> Se il superamento dell’importo massimo di cui al capoverso 1 è da ricondurre a circostanze occasionali, in casi motivati la riduzione degli aiuti finanziari può non essere applicata.
 
-- a. l’utile dell’anno precedente non supera il 10 per cento dei fondi propri dell’organizzazione, o 10 000 franchi per le organizzazioni più piccole;
-- b. le riserve non superano il 50 per cento delle entrate dell’organizzazione dell’anno precedente.
-- [tab] <sup>2</sup> Se le condizioni di cui al capoverso 1 non sono soddisfatte o lo sono solo in parte, dagli aiuti finanziari viene dedotto l’importo che supera le aliquote di cui al capoverso 1.
-
-###### Art. 5[^4] Ripartizione degli aiuti finanziari
+###### Art. 5[^5] Ripartizione degli aiuti finanziari
 
 <sup>1</sup>
 
@@ -119,6 +115,7 @@ Il produttore, importatore o fornitore è legittimato a consultare la documentaz
 <sup>2</sup> La presente ordinanza entra in vigore il 1° maggio 1992.
 
 [^1]: RS 944.0
-[^2]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° ott. 2015 (RU 2015 3957).
-[^3]: Introdotto giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° ott. 2015 (RU 2015 3957).
-[^4]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° ott. 2015 (RU 2015 3957).
+[^2]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 796).
+[^3]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° ott. 2015 (RU 2015 3957).
+[^4]: Introdotto giusta il n. I dell’O del 7 ott. 2015 (RU 2015 3957). Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 796).
+[^5]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° ott. 2015 (RU 2015 3957).

@@ -4,8 +4,8 @@ sr: "944.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/914_914_914"
 title: "Verordnung vom 1. April 1992 über Finanzhilfen an Konsumentenorganisationen"
 lang: "de"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/914_914_914/20151101/de/xml/fedlex-data-admin-ch-eli-cc-1992-914_914_914-20151101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/914_914_914/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1992-914_914_914-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Finanzhilfen an Konsumentenorganisationen
 
-vom 1. April 1992 (Stand am 1. November 2015)
+vom 1. April 1992 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -27,10 +27,10 @@ verordnet:
 
 Folgenden Konsumentenorganisationen können Finanzhilfen ausgerichtet werden:
 
-- a. Associazione consumatrici della Svizzera italiana (ACSI);
-- b. Fédération romande des consommatrices (FRC);
-- c. Konsumentinnenforum Schweiz (KF);
-- d. Stiftung für Konsumentenschutz (SKS).
+- a. Associazione consumatrici e consumatori della Svizzera italiana (ACSI);
+- b. Fédération romande des consommateurs (FRC);
+- c. Schweizerisches Konsumentenforum (kf);
+- d. Stiftung für Konsumentenschutz (SKS).[^2]
 
 <sup>2</sup> Weitere Organisationen, die Finanzhilfen nach Artikel 5 Absatz 1 KIG beanspruchen, haben mit dem Gesuch an das Eidgenössische Büro für Konsumentenfragen (BFK) nachzuweisen, dass sie die im KIG festgelegten Anforderungen erfüllen.
 
@@ -46,24 +46,19 @@ Organisationen, die Finanzhilfen für ihre Konsumenteninformation beanspruchen, 
 
 <sup>3</sup> Beim Aushandeln von Vereinbarungen über Deklarationen sind zusätzlich zu den in Absatz 1 genannten Kosten diejenigen für Vorabklärungen, Bearbeitung, Experten und Verhandlungen anrechenbar.
 
-###### Art. 4[^2] Umfang der Finanzhilfen
+###### Art. 4[^3] Umfang der Finanzhilfen
 
 <sup>1</sup> An die anrechenbaren Kosten können Finanzhilfen von höchstens 50 Prozent gewährt werden.
 
 <sup>2</sup> Allfällige Einnahmen der Organisationen werden von den anrechenbaren Bruttokosten nicht abgezogen.
 
-###### Art. 4a[^3] Voraussetzungen für die Gewährung von Finanzhilfen an Konsumentenorganisationen nach Artikel 1 Absatz 1
+###### Art. 4a[^4] Kürzung der Finanzhilfen an Konsumentenorganisationen nach Artikel 1 Absatz 1
 
-<sup>1</sup>
+<sup>1</sup> Beträgt bei Konsumentenorganisationen nach Artikel 1 Absatz 1 das Eigenkapital einschliesslich freier und gebundener Reserven gemäss Jahresrechnung des Vorjahres insgesamt mehr als 50 Prozent des Jahresaufwands des Vorjahres, so wird die Finanzhilfe um den Betrag gekürzt, um den die Höchstgrenze von 50 Prozent des Jahresaufwands überschritten wird.
 
-Die Finanzhilfen an Konsumentenorganisationen nach Artikel 1 Absatz 1 werden in voller Höhe ausgerichtet, wenn folgende Voraussetzungen erfüllt sind:
+<sup>2</sup> Ist die Überschreitung des Höchstbetrags nach Absatz 1 auf einmalige Effekte zurückzuführen, so kann in begründeten Fällen auf eine Kürzung der Finanzhilfe verzichtet werden.
 
-- a. Der letztjährige Gewinn beträgt höchstens 10 Prozent der Eigenmittel der Organisation, bei kleinen Organisationen höchstens 10 000 Franken.
-- b. Die Reserven betragen höchstens 50 Prozent der letztjährigen Einnahmen der Organisation.
-
-<sup>2</sup> Sind die Voraussetzungen nach Absatz 1 nicht oder nur teilweise erfüllt, so wird die Finanzhilfe um den Betrag gekürzt, um den die Ansätze nach Absatz 1 überschritten werden.
-
-###### Art. 5[^4] Verteilung der Finanzhilfen
+###### Art. 5[^5] Verteilung der Finanzhilfen
 
 <sup>1</sup>
 
@@ -120,6 +115,7 @@ Der jeweilige Hersteller, Importeur oder Anbieter ist berechtigt, nach der Testp
 <sup>2</sup> Diese Verordnung tritt am 1. Mai 1992 in Kraft.
 
 [^1]: SR 944.0
-[^2]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3957).
-[^3]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3957).
-[^4]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3957).
+[^2]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 796).
+[^3]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3957).
+[^4]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015 (AS 2015 3957). Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 796).
+[^5]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3957).
