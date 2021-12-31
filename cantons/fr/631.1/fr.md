@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200685/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "pdf"
 ---
 
 631.1
 Loi sur les impôts cantonaux directs (LICD)
-du 06.06.2000 (version entrée en vigueur le 01.01.2021)
+du 06.06.2000 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 15 de la Constitution du canton de Fribourg du 7 mai 1857;
@@ -797,22 +797,42 @@ d) les intérêts des dettes commerciales ainsi que les intérêts versés sur l
 participations visées à l'article 19 al. 2;
 e) les frais de formation et de perfectionnement à des fins professionnelles
 du personnel de l'entreprise, frais de reconversion compris.
+f)
+les sanctions visant à réduire le bénéfice, dans la mesure où elles n'ont
+pas de caractère pénal.
 3
-Les commissions occultes, au sens du droit pénal suisse, versées à des
-agents publics suisses ou étrangers ne sont pas déductibles.
+Ne sont notamment pas déductibles:
+a) les versements de commissions occultes au sens du droit pénal suisse;
+b) les dépenses qui permettent la commission d'infractions ou qui constituent la contrepartie à la commission d'infractions;
+c) les amendes et les peines pécuniaires;
+d) les sanctions financières administratives, dans la mesure où elles ont un
+caractère pénal.
+4
+Des sanctions au sens de l'alinéa 3 let. c et d prononcées par une autorité pénale ou administrative étrangère sont déductibles:
+a) si la sanction est contraire à l'ordre public suisse; ou
+b) si le contribuable peut démontrer de manière crédible qu'il a entrepris
+tout ce qui est raisonnablement exigible pour se comporter conformément au droit.
 Art. 29
 Activité lucrative indépendante – Amortissements
 1
 Les amortissements des actifs justifiés par l'usage commercial sont autorisés, à condition que ceux-ci soient comptabilisés ou, en cas de tenue d'une
 comptabilité simplifiée en vertu de l'article 957 al. 2 du code des obligations,
 qu'ils apparaissent dans un plan spécial d'amortissements.
-2
+
+19
+
+631.1
+
+Impôts cantonaux directs – L
+
 En général, les amortissements sont calculés sur la base de la valeur effective des différents éléments de fortune ou doivent être répartis en fonction de
 la durée probable d'utilisation de chacun de ces éléments.
 3
 Les amortissements opérés sur des actifs qui ont été réévalués afin de compenser des pertes ne sont admis que si les réévaluations étaient autorisées par
 le droit commercial et si les pertes pouvaient être déduites conformément à
 l'article 32 al. 1, au moment de l'amortissement.
+2
+
 Art. 30
 Activité lucrative indépendante – Provisions
 1
@@ -821,16 +841,7 @@ pour:
 a) les engagements de l'exercice dont le montant est encore indéterminé;
 b) les risques de pertes sur des actifs circulants, notamment sur les marchandises et les débiteurs;
 c) les autres risques de pertes imminentes durant l'exercice;
-
-19
-
-631.1
-
-Impôts cantonaux directs – L
-
-d)
-
-les futurs mandats de recherche et de développement confiés à des tiers,
+d) les futurs mandats de recherche et de développement confiés à des tiers,
 jusqu'à 10 % au plus du bénéfice commercial imposable, mais au total
 jusqu'à 1 million de francs au maximum.
 2
@@ -851,6 +862,13 @@ Seuls les biens immobilisés qui servent directement à l'exploitation sont
 considérés comme nécessaires à celle-ci; n'en font pas partie, notamment, les
 biens qui ne sont utiles à l'entreprise que par leur valeur de placement ou leur
 rendement.
+
+20
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 32
 Activité lucrative indépendante – Déduction des pertes
 1
@@ -869,13 +887,6 @@ Art. 32a
 Activité lucrative indépendante – Déduction des dépenses de recherche et de développement
 1
 L'article 101a s'applique par analogie à la déduction des dépenses de recherche et de développement en cas d'activité lucrative indépendante.
-
-20
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 33
 Déductions liées à la fortune
 1
@@ -898,11 +909,19 @@ part non couverte par des subventions.
 4
 Au lieu du montant effectif des frais et primes se rapportant aux immeubles
 privés, le contribuable peut faire valoir une déduction forfaitaire.
-5
+
+21
+
+631.1
+
+Impôts cantonaux directs – L
+
 Les dispositions d'exécution du Conseil fédéral, du Département fédéral des
 finances et de l'Administration fédérale des contributions sont applicables par
 analogie aux alinéas 2 à 4. La Direction en charge des finances 3) compile ces
 dispositions et fixe, par voie d'ordonnance, les taux et les modalités de la déduction forfaitaire.
+5
+
 Art. 34
 Déductions générales
 1
@@ -913,44 +932,33 @@ fortune au sens des articles 21, 21a et 22, augmenté d'un montant de
 des liens étroits ou qui détient une part importante de son capital à des
 conditions nettement plus avantageuses que celles qui sont habituellement proposées aux tiers;
 b) les charges durables et 40 % des rentes viagères versées par le débirentier;
-3)
-
-Actuellement: Direction des finances.
-
-21
-
-631.1
-
-Impôts cantonaux directs – L
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-la pension alimentaire versée au conjoint divorcé, séparé judiciairement
+c) la pension alimentaire versée au conjoint divorcé, séparé judiciairement
 ou de fait ainsi que les contributions d'entretien versées à l'un des parents pour les enfants sur lesquels il a l'autorité parentale, à l'exclusion
 toutefois des prestations versées en exécution d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille;
-les primes, cotisations et montants légaux, statutaires ou réglementaires
+d) les primes, cotisations et montants légaux, statutaires ou réglementaires
 versés à l'assurance-vieillesse et survivants, à l'assurance-invalidité et à
 des institutions de la prévoyance professionnelle;
-les primes, cotisations et montants versés en vue de l'acquisition de
+e) les primes, cotisations et montants versés en vue de l'acquisition de
 droits contractuels dans des formes reconnues de la prévoyance individuelle liée, jusqu'à concurrence des montants fixés par le Conseil fédéral en application de la législation fédérale sur la prévoyance professionnelle;
+f)
 les primes et cotisations versées en vertu de la réglementation sur les allocations pour perte de gain, des dispositions sur l'assurance-chômage
 et l'assurance-accidents obligatoire;
-les versements, cotisations et primes d'assurances-vie, d'assurances-maladie et d'assurances-accidents qui ne tombent pas sous le coup de la
+g) les versements, cotisations et primes d'assurances-vie, d'assurances-maladie et d'assurances-accidents qui ne tombent pas sous le coup de la
 lettre f ainsi que les intérêts des capitaux d'épargne du contribuable et
 des personnes à l'entretien desquelles il pourvoit.
 1.
 Le Conseil d'Etat arrête pour chaque période fiscale le montant
 maximal déductible, à l'intérieur duquel sont admis au maximum:
+3)
+
+Actuellement: Direction des finances.
+
+22
+
+631.1
+
+Impôts cantonaux directs – L
+
 1.1. les primes de base pour l'assurance-maladie et accidents, fixées
 forfaitairement par le Conseil d'Etat pour chaque catégorie d'assurés, sous déduction des réductions de primes communiquées au
 Service cantonal des contributions par l'Etablissement cantonal
@@ -963,16 +971,10 @@ pour les personnes mariées vivant en ménage commun et de
 et de 150 francs pour les autres contribuables.
 2.
 Aucune compensation n'est possible entre les diverses déductions;
-les frais provoqués par la maladie et les accidents du contribuable ou
+h) les frais provoqués par la maladie et les accidents du contribuable ou
 d'une personne à l'entretien de laquelle il subvient, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent 5 % des revenus imposables diminués des déductions prévues aux articles 27 à 34;
-
-22
-
-631.1
-
-Impôts cantonaux directs – L
-
-hbis) les frais liés au handicap du contribuable ou d'une personne à l'entretien
+bis
+h ) les frais liés au handicap du contribuable ou d'une personne à l'entretien
 de laquelle il subvient, lorsque le contribuable ou cette personne est
 handicapé au sens de la loi fédérale du 13 décembre 2002 sur l'égalité
 pour les handicapés et que le contribuable supporte lui-même les frais;
@@ -1000,7 +1002,12 @@ Lorsque les époux vivent en ménage commun, un montant de 500 francs est
 déduit du produit du travail qu'obtient l'un des conjoints pour une activité indépendante de la profession, du commerce ou de l'entreprise de l'autre; une
 déduction analogue est accordée lorsque l'un des conjoints fournit un travail
 important pour seconder l'autre dans sa profession, son commerce ou son entreprise.
-3
+23
+
+631.1
+
+Impôts cantonaux directs – L
+
 Un montant de 12'000 francs au plus par enfant dont la garde est assurée par
 un tiers est déduit du revenu si l'enfant a moins de 14 ans et vit dans le même
 ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la formation
@@ -1009,12 +1016,7 @@ ou l'incapacité de gain du contribuable.
 Sont déduits des gains unitaires provenant des jeux d'argent non exonérés de
 l'impôt, selon l'article 25 al. 1 let. i à j, 5 % à titre de mise, mais au plus
 5000 francs.
-
-23
-
-631.1
-
-Impôts cantonaux directs – L
+3
 
 Art. 34a Dons
 1
@@ -1038,6 +1040,13 @@ d) les frais d'acquisition, de production ou d'amélioration d'éléments de
 fortune;
 e) les impôts de la Confédération, des cantons, des communes et des paroisses sur le revenu, sur les gains immobiliers et sur la fortune ainsi
 que les impôts étrangers analogues.
+
+24
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 36
 Déductions sociales
 1
@@ -1050,16 +1059,7 @@ revenu net n'excède pas la limite déterminante; la déduction est portée à
 compris le troisième enfant. La limite de revenu déterminante est de
 62'000 francs pour le premier enfant; elle est augmentée de 10'000
 francs pour chaque enfant supplémentaire;
-
-24
-
-631.1
-
-Impôts cantonaux directs – L
-
-b)
-
-8500 francs du revenu de l'orphelin de père et mère, s'il est mineur, aux
+b) 8500 francs du revenu de l'orphelin de père et mère, s'il est mineur, aux
 études ou en apprentissage et que son revenu net n'excède pas 62'000
 francs. La déduction est réduite de 100 francs pour chaque tranche de
 1000 francs de revenu en plus. La déduction ne peut toutefois être inférieure à 7000 francs;
@@ -1084,7 +1084,14 @@ complémentaires, et
 le contribuable a une fortune nette dont le total ne dépasse pas le
 montant limite non pris en compte pour une personne seule en
 vertu de la législation fédérale sur les prestations complémentaires;
+25
+
+631.1
+
+Impôts cantonaux directs – L
+
 j)
+
 le montant effectivement reçu à titre d'indemnités forfaitaires en matière d'aide et de soins à domicile, au maximum 9000 francs par an.
 2
 Sont en outre déductibles:
@@ -1092,24 +1099,17 @@ a) un montant de 4000 francs pour tout contribuable n'ayant pas de charge
 d'entretien, à l'exclusion des bénéficiaires de prestations AVS/AI, dont
 le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède pas 20'000 francs. La déduction est réduite de 200 francs pour
 chaque tranche de 1000 francs de revenu en plus;
-
-25
-
-631.1
-
-Impôts cantonaux directs – L
-
-b)
-
-un montant de 5000 francs pour tout contribuable ayant charge d'entretien, à l'exclusion des bénéficiaires de prestations AVS/AI, dont le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède
+b) un montant de 5000 francs pour tout contribuable ayant charge d'entretien, à l'exclusion des bénéficiaires de prestations AVS/AI, dont le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède
 pas 24'000 francs. La déduction est réduite de 200 francs pour chaque
 tranche de 1000 francs de revenu en plus;
 c) un montant de 9000 francs pour tout bénéficiaire de prestations AVS/AI
 n'ayant pas de charge d'entretien, dont le revenu, après déduction des
 montants selon l'alinéa 1 ci-dessus, n'excède pas 24'000 francs. La déduction est réduite de 300 francs pour chaque tranche de 1000 francs de
 revenu en plus;
-d) un montant de 11'000 francs pour tout bénéficiaire de prestations AVS/
-AI ayant charge d'entretien, dont le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède pas 30'000 francs. La déduction est réduite de 400 francs pour chaque tranche de 1000 francs de revenu en plus.
+d) un montant de 11'000 francs pour tout bénéficiaire de prestations
+AVS/AI ayant charge d'entretien, dont le revenu, après déduction des
+montants selon l'alinéa 1 ci-dessus, n'excède pas 30'000 francs. La déduction est réduite de 400 francs pour chaque tranche de 1000 francs de
+revenu en plus.
 3
 Le montant de la déduction pour enfants et personnes à charge est réparti
 proportionnellement lorsque la charge est assumée par plusieurs contribuables.
@@ -1131,6 +1131,14 @@ Fr.
 de 1,0000 à 4,1581
 
 de 5100 à 17'299
+26
+
+631.1
+
+Impôts cantonaux directs – L
+%
+
+Fr.
 
 de 4,1730 à 6,1994
 
@@ -1160,15 +1168,6 @@ de 11,7247 à 12,5317
 
 de 127'200 à 154'199
 
-26
-
-631.1
-
-Impôts cantonaux directs – L
-%
-
-Fr.
-
 de 12,5340 à 13,0998
 
 de 154'200 à 178'899
@@ -1195,7 +1194,10 @@ l'article 36 al. 1 let. i.
 Lorsque des immeubles sont transférés dans la fortune privée, un abattement
 de 50 % est accordé sur la part de l'impôt afférent auxdits immeubles si leur
 aliénation n'intervient pas dans les cinq ans. Dans le cas contraire, l'impôt est
-rappelé en application des articles 192 et suivants. Le présent alinéa ne s'applique pas en cas d'application de l'article 38b.
+rappelé en application des articles 192 et suivants. L'abattement de 50 % est
+également accordé en cas de transfert à titre gratuit aux enfants, suite au
+transfert dans la fortune privée. Le présent alinéa ne s'applique pas en cas
+d'application de l'article 38b.
 2
 3
 
@@ -1206,6 +1208,13 @@ Cas particuliers – Versements de capitaux remplaçant des revenus périodiques
 Lorsque le revenu comprend des versements de capitaux remplaçant des
 prestations périodiques, le calcul de l'impôt est effectué compte tenu des
 autres revenus, au taux qui serait applicable si une prestation annuelle correspondante était versée en lieu et place de la prestation unique.
+
+27
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 38a Cas particuliers – Procédure simplifiée
 1
 Pour les petites rémunérations provenant d'une activité lucrative salariée,
@@ -1217,12 +1226,7 @@ articles 2 et 3 de la loi fédérale du 17 juin 2005 sur le travail au noir. Les
 L'article 76 al. 1 let. b est applicable par analogie.
 3
 Le débiteur de la prestation imposable a l'obligation de verser périodiquement les impôts à la caisse de compensation AVS compétente.
-27
-
-631.1
-
-Impôts cantonaux directs – L
-
+4
 La caisse de compensation AVS remet au contribuable un relevé ou une attestation indiquant le montant de l'impôt retenu. Elle verse à l'autorité fiscale
 compétente les impôts encaissés.
 5
@@ -1230,8 +1234,6 @@ Le droit à une commission de perception selon l'article 76 al. 4 est transfér�
 à la caisse de compensation AVS compétente.
 6
 Le Conseil d'Etat règle les modalités en tenant compte des articles 76 et 77.
-4
-
 Art. 38b Cas particuliers – Bénéfices de liquidation
 1
 Le total des réserves latentes réalisées au cours des deux derniers exercices
@@ -1242,6 +1244,13 @@ l'article 39, sur la part des réserves latentes réalisées correspondant au mo
 2
 L'alinéa 1 s'applique également au conjoint survivant, aux autres héritiers et
 aux légataires, pour autant qu'ils ne poursuivent pas l'exploitation de l'entreprise qu'ils ont reprise; le décompte fiscal a lieu au plus tard cinq années civiles après la fin de l'année civile dans laquelle le contribuable est décédé.
+
+28
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 39
 
 Cas particuliers – Prestations en capital provenant de la prévoyance
@@ -1256,13 +1265,7 @@ b) 3 % pour les prochains 40'000 francs;
 c) 4 % pour les prochains 50'000 francs;
 d) 5 % pour les prochains 60'000 francs;
 e) 6 % pour tous les autres montants.
-
-28
-
-631.1
-
-Impôts cantonaux directs – L
-
+2bis
 Une déduction de 5000 francs est accordée sur les prestations en capital
 versées à des personnes mariées vivant en ménage commun ou à des contribuables veufs, séparés, divorcés ou célibataires qui font ménage commun
 avec des enfants ou des personnes nécessiteuses et dont ils assurent pour l'essentiel l'entretien.
@@ -1274,8 +1277,6 @@ additionnées. Les prestations en capital dont le total annuel net est inférieu
 5000 francs sont exonérées d'impôt.
 5
 Une déduction de 50 % est accordée sur la part de l'impôt afférent aux prestations en capital versées pour perte de gain en cas d'invalidité.
-2bis
-
 Art. 40
 Compensation des effets de la progression à froid
 1
@@ -1289,6 +1290,13 @@ suisse des prix à la consommation a augmenté d'au moins 5 % depuis le 1er
 janvier qui précède l'entrée en vigueur de la présente loi ou depuis la dernière
 adaptation. Est déterminant l'indice en vigueur une année avant le début de la
 période fiscale.
+
+29
+
+631.1
+
+Impôts cantonaux directs – L
+
 2.3
 
 Impôt sur les gains immobiliers
@@ -1307,12 +1315,7 @@ Aliénations donnant lieu à imposition
 1
 Toute aliénation qui a pour effet de transférer la propriété d'un immeuble est
 imposable.
-29
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 Sont assimilés à l'aliénation d'un immeuble:
 a) les actes juridiques qui ont les mêmes effets économiques qu'une aliénation sur le pouvoir de disposer d'un immeuble;
 b) le transfert de tout ou partie d'un immeuble de la fortune privée du
@@ -1323,8 +1326,6 @@ durable et essentielle et qu'elles donnent lieu à une indemnité;
 d) l'échange;
 e) le transfert d'un chalet de vacances ou autre construction similaire sur le
 fonds d'autrui.
-2
-
 Art. 43
 Aliénations dont l'imposition est différée
 1
@@ -1334,21 +1335,28 @@ partage successoral, legs), avancement d'hoirie ou donation;
 b) en cas de transfert de propriété entre époux en rapport avec le régime
 matrimonial ou en cas de dédommagement de contributions extraordinaires d'un époux à l'entretien de la famille (art. 165 CC) ou de prétentions découlant du droit du divorce, pour autant que les deux époux
 soient d'accord;
-c) en cas de remembrement opéré soit en vue d'un remaniement parcellaire, de l'établissement d'un plan de quartier, de rectification de limites
-ou d'arrondissement d'une aire agricole, soit dans le cadre d'une procédure d'expropriation ou en raison d'une expropriation imminente;
-d) en cas d'aliénation totale ou partielle d'un immeuble agricole ou sylvicole, à condition que le produit de l'aliénation soit utilisé dans un délai
-raisonnable pour l'acquisition d'un immeuble de remplacement exploité
-par le contribuable lui-même ou pour l'amélioration d'immeubles agricoles ou sylvicoles appartenant au contribuable et exploités par luimême;
-e) en cas d'aliénation de l'habitation (maison ou appartement) ayant durablement et exclusivement servi au propre usage de l'aliénateur, dans la
-mesure où le produit ainsi obtenu est affecté, dans un délai de deux ans
-avant ou après l'aliénation, à l'acquisition ou à la construction en Suisse
-d'une habitation servant au même usage.
 
 30
 
 631.1
 
 Impôts cantonaux directs – L
+
+c)
+
+d)
+
+e)
+
+en cas de remembrement opéré soit en vue d'un remaniement parcellaire, de l'établissement d'un plan de quartier, de rectification de limites
+ou d'arrondissement d'une aire agricole, soit dans le cadre d'une procédure d'expropriation ou en raison d'une expropriation imminente;
+en cas d'aliénation totale ou partielle d'un immeuble agricole ou sylvicole, à condition que le produit de l'aliénation soit utilisé dans un délai
+raisonnable pour l'acquisition d'un immeuble de remplacement exploité
+par le contribuable lui-même ou pour l'amélioration d'immeubles agricoles ou sylvicoles appartenant au contribuable et exploités par luimême;
+en cas d'aliénation de l'habitation (maison ou appartement) ayant durablement et exclusivement servi au propre usage de l'aliénateur, dans la
+mesure où le produit ainsi obtenu est affecté, dans un délai de deux ans
+avant ou après l'aliénation, à l'acquisition ou à la construction en Suisse
+d'une habitation servant au même usage.
 
 Art. 44
 Contribuable
@@ -1376,10 +1384,18 @@ d'investissements.
 Si, lors de l'acquisition, l'imposition a été différée selon l'article 43 let. c à e,
 l'acquisition de l'immeuble cédé lors de l'aliénation dont l'imposition a été
 différée est déterminante pour fixer les dépenses d'investissements.
-4
+
+31
+
+631.1
+
+Impôts cantonaux directs – L
+
 L'impôt sur les gains immobiliers n'est pas perçu en cas de revente d'un immeuble que le créancier ou la caution d'une créance hypothécaire avait dû acquérir dans une vente forcée, pour autant que le gain n'excède pas la perte sur
 la créance; lorsque le gain est supérieur à la perte sur la créance, la différence
 est seule imposable.
+4
+
 Art. 47
 Matière imposable – Produit de l'aliénation
 1
@@ -1392,13 +1408,6 @@ d'en déterminer le prix.
 3
 En cas de transfert de tout ou partie d'un immeuble de la fortune privée dans
 la fortune commerciale, le produit de l'aliénation correspond à la valeur à laquelle ce bien est porté à l'actif du bilan de l'entreprise.
-
-31
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 48
 
 Matière imposable – Dépenses d'investissements / Prix d'acquisition
@@ -1424,7 +1433,16 @@ d'améliorations foncières, d'établissement de conduites et de correction
 des eaux;
 c) les frais et contributions qui sont liés à l'acquisition et à l'aliénation de
 l'immeuble, y compris les commissions et frais de courtage usuels;
-d) la taxe sur la plus-value versée en vertu de la loi cantonale sur l'aménagement du territoire et les constructions.
+
+32
+
+631.1
+
+Impôts cantonaux directs – L
+
+d)
+
+la taxe sur la plus-value versée en vertu de la loi cantonale sur l'aménagement du territoire et les constructions.
 2
 Les impenses qui ont été déduites au titre de l'impôt sur le revenu et la valeur du travail du propriétaire sur son propre immeuble, qui n'a pas été soumise à l'impôt sur le revenu, ne peuvent pas être invoquées.
 3
@@ -1434,13 +1452,6 @@ réinvestit ou ne rembourse pas, sont déduites des dépenses d'investissements.
 4
 Lors de l'aliénation d'un immeuble dont l'acquisition ou l'amélioration a
 donné lieu à une imposition différée selon l'article 43 let. c à e, le gain réinvesti est déduit des dépenses d'investissements.
-
-32
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 50
 Déduction des pertes
 1
@@ -1472,6 +1483,12 @@ Les gains immobiliers inférieurs à 6000 francs pour l'ensemble des opérations
 déterminant pour le calcul de cette somme le bénéfice global, quels que
 soient la forme sous laquelle s'exerçait la propriété de l'immeuble et le
 nombre de bénéficiaires.
+33
+
+631.1
+
+Impôts cantonaux directs – L
+
 2.4
 
 Impôt sur la fortune
@@ -1483,13 +1500,6 @@ Objet de l'impôt
 Art. 52
 1
 L'impôt sur la fortune a pour objet l'ensemble de la fortune nette.
-
-33
-
-631.1
-
-Impôts cantonaux directs – L
-
 2.4.2
 
 Actifs
@@ -1528,12 +1538,6 @@ Les biens mobiliers qui font partie de la fortune commerciale du contribuable so
 2
 Le mobilier de ménage usuel et les objets personnels d'usage courant ne
 sont pas imposables.
-Art. 57
-
-Créances, participations et parts à des fonds de placement immobiliers
-1
-La valeur vénale des créances et des participations cotées correspond à leur
-valeur boursière.
 
 34
 
@@ -1541,6 +1545,13 @@ valeur boursière.
 
 Impôts cantonaux directs – L
 
+Art. 57
+
+Créances, participations et parts à des fonds de placement immobiliers
+1
+La valeur vénale des créances et des participations cotées correspond à leur
+valeur boursière.
+2
 La valeur vénale des créances et des participations qui ne sont pas cotées
 fait l'objet d'une estimation; lors de l'évaluation des droits de participations, il
 est tenu compte, de façon appropriée, de la valeur de rendement et de la va leur intrinsèque de l'entreprise.
@@ -1551,8 +1562,6 @@ compte du degré de probabilité de leur recouvrement.
 Les parts de fonds de placement au sens de l'article 90 al. 2 sont imposables,
 pour la différence entre la valeur de l'ensemble des actifs du fonds et celle des
 immeubles en propriété directe.
-2
-
 Art. 58
 Biens immatériels
 1
@@ -1575,6 +1584,13 @@ Les participations de collaborateur au sens de l'article 18b al. 1 sont évalué
 2
 Les participations de collaborateur au sens des articles 18b al. 3 et 18c sont
 déclarées sans valeur fiscale au moment de l'attribution.
+
+35
+
+631.1
+
+Impôts cantonaux directs – L
+
 2.4.3
 
 Passifs
@@ -1585,12 +1601,6 @@ Défalcation des dettes
 Les dettes dont le contribuable est seul débiteur sont prises en considération
 pour leur montant total; les autres dettes, découlant notamment de la solidarité et du cautionnement, ne le sont que dans la mesure où le contribuable doit
 effectivement en répondre.
-35
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 61
 Déductions sociales
 1
@@ -1608,9 +1618,7 @@ pour chaque tranche de 25'000 francs de fortune nette en plus.
 …
 2.4.4 Calcul de l'impôt
 Art. 62
-1
 …
-1a
 L'impôt sur la fortune est calculé d'après l'échelle suivante, laquelle fixe le
 taux selon la grandeur de la fortune imposable:
 a) pour les 50'000 premiers francs de fortune:
@@ -1631,13 +1639,9 @@ f)
 pour la tranche de fortune comprise entre 700'001 et
 1'000'000 de francs:
 3,5 ‰
-g) pour la tranche de fortune comprise entre 1'000'000 et
-1'200'000 francs:
-3,7 ‰
-h) pour les montants supérieurs à 1'200'000 francs:
-2,9 ‰
-2
-Les fractions de fortune sont arrondies au millier inférieur.
+1
+
+1a
 
 36
 
@@ -1645,6 +1649,20 @@ Les fractions de fortune sont arrondies au millier inférieur.
 
 Impôts cantonaux directs – L
 
+g)
+
+pour la tranche de fortune comprise entre 1'000'000 et
+1'200'000 francs:
+3,7 ‰
+h) pour les montants supérieurs à 1'200'000 francs:
+2,9 ‰
+2
+Les fractions de fortune sont arrondies au millier inférieur.
+3
+Le taux d'impôt moyen déterminé conformément à l'alinéa 1a est réduit de
+40 % pour la part de la fortune privée afférant aux droits de participation du
+capital-actions ou du capital social d'une société de capitaux ou d'une société
+coopérative suisse et dont les titres ne sont pas cotés en bourse ou régulière ment négociés hors bourse.
 Art. 62a Compensation des effets de la progression à froid
 1
 Les effets de la progression à froid sur l'impôt frappant la fortune des personnes physiques doivent être compensés périodiquement, mais au moins
@@ -1676,7 +1694,15 @@ caractère non périodique sont soumis à un impôt annuel entier mais ne sont
 en revanche pas convertis en un revenu annuel pour le calcul du taux. L'article 39 concernant les prestations en capital provenant de la prévoyance est
 réservé.
 4
+
 L'alinéa 3 s'applique par analogie pour les déductions.
+
+37
+
+631.1
+
+Impôts cantonaux directs – L
+
 2.5.2
 
 Détermination du revenu
@@ -1687,13 +1713,7 @@ Période de calcul
 Le revenu imposable se détermine d'après les revenus acquis pendant la période fiscale.
 2
 Le produit de l'activité lucrative indépendante se détermine d'après le résultat des comptes clos pendant la période fiscale.
-
-37
-
-631.1
-
-Impôts cantonaux directs – L
-
+3
 Cette disposition s'applique également en cas de début ou de cessation de
 l'activité lucrative ou lorsque, la date de clôture de l'exercice commercial
 ayant été modifiée, celui-ci comprend un nombre de mois supérieur ou inférieur à douze.
@@ -1712,8 +1732,6 @@ sont pas convertis pour le calcul du taux, même si l'assujettissement est infé
 7
 Les éléments extraordinaires (notamment les bénéfices en capital et les réévaluations comptables) ne subissent jamais de conversion pour le calcul du
 taux.
-3
-
 Art. 65
 
 Obligation du contribuable exerçant une activité lucrative indépendante
@@ -1725,16 +1743,6 @@ dernier trimestre de la période fiscale.
 2
 De plus, la clôture de l'exercice doit être remise en cas de cessation de l'assujettissement fondé sur un rattachement personnel ou économique, mais,
 dans tous les cas, lorsque le contribuable arrête son activité lucrative indépendante.
-3
-En cas de cessation complète ou partielle de l'assujettissement ou lorsque le
-contribuable renonce à l'exercice de son activité lucrative indépendante,
-toutes les réserves latentes touchées par cet état de fait, qui n'ont pas été soumises à l'impôt jusque-là, doivent être imposées avec le bénéfice net obtenu
-au cours de l'exercice commercial correspondant.
-Art. 66
-Epoux; enfants sous autorité parentale
-1
-Les revenus des époux qui vivent en ménage commun sont additionnés,
-quel que soit le régime matrimonial.
 
 38
 
@@ -1742,6 +1750,18 @@ quel que soit le régime matrimonial.
 
 Impôts cantonaux directs – L
 
+En cas de cessation complète ou partielle de l'assujettissement ou lorsque le
+contribuable renonce à l'exercice de son activité lucrative indépendante,
+toutes les réserves latentes touchées par cet état de fait, qui n'ont pas été soumises à l'impôt jusque-là, doivent être imposées avec le bénéfice net obtenu
+au cours de l'exercice commercial correspondant.
+3
+
+Art. 66
+Epoux; enfants sous autorité parentale
+1
+Les revenus des époux qui vivent en ménage commun sont additionnés,
+quel que soit le régime matrimonial.
+2
 En cas de mariage, les époux sont imposés ensemble pour toute la période
 fiscale.
 3
@@ -1755,8 +1775,6 @@ imposé séparément pour l'ensemble de la période fiscale.
 Le revenu et la fortune des enfants sous autorité parentale sont ajoutés à
 ceux du détenteur de l'autorité parentale jusqu'à la fin de l'année précédant
 celle au cours de laquelle ces enfants deviennent majeurs. Est toutefois réservé le revenu de l'activité lucrative sur lequel l'enfant mineur est imposé séparément.
-2
-
 2.5.3
 
 Détermination de la fortune
@@ -1778,16 +1796,6 @@ jour ouvrable précédant la fin de l'assujettissement.
 Pour les contribuables qui exercent une activité indépendante et dont l'exercice commercial ne coïncide pas avec l'année civile, la fortune commerciale
 imposable se détermine d'après le capital propre existant à la fin de l'exercice
 commercial clos pendant la période fiscale.
-3
-En cas de dévolution successorale au cours de la période fiscale, ou en cas
-de fin d'assujettissement à raison d'un rattachement économique durant la période fiscale, l'article 67 al. 2 s'applique par analogie.
-2.5.4 Taux d'imposition et taxation des gains immobiliers
-Art. 69
-
-Taux d'imposition
-
-Sont applicables pour les impôts sur le revenu et sur la fortune les taux d'imposition à la fin de la période fiscale.
-1
 
 39
 
@@ -1795,6 +1803,15 @@ Sont applicables pour les impôts sur le revenu et sur la fortune les taux d'imp
 
 Impôts cantonaux directs – L
 
+En cas de dévolution successorale au cours de la période fiscale, ou en cas
+de fin d'assujettissement à raison d'un rattachement économique durant la période fiscale, l'article 67 al. 2 s'applique par analogie.
+3
+
+2.5.4 Taux d'imposition et taxation des gains immobiliers
+Art. 69
+Taux d'imposition
+1
+Sont applicables pour les impôts sur le revenu et sur la fortune les taux d'imposition à la fin de la période fiscale.
 Art. 70
 Taxation des gains immobiliers
 1
@@ -1831,6 +1848,12 @@ l'article 18 al. 1bis;
 b) les revenus acquis en compensation.
 3
 …
+40
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 73
 Retenue de l'impôt à la source
 1
@@ -1839,13 +1862,7 @@ Les retenues d'impôt à la source sont fixées sur la base des barèmes de l'im
 Les impôts communaux et ecclésiastiques correspondent à la charge fiscale
 moyenne des communes et paroisses du canton; le même barème s'applique
 dans tout le canton.
-
-40
-
-631.1
-
-Impôts cantonaux directs – L
-
+3
 Lorsque des époux vivant en ménage commun exercent tous deux une activité lucrative, les retenues de l'impôt à la source sont calculées selon des barèmes qui tiennent compte du cumul des revenus des conjoints.
 4
 Les dépenses professionnelles, les primes d'assurances, les déductions pour
@@ -1856,8 +1873,6 @@ des contributions publie le montant des différents forfaits.
 Le Conseil d'Etat fixe les barèmes pour l'impôt à la source en tenant compte
 des alinéas 1 à 4. Il définit en outre les prescriptions nécessaires, dans le respect des règles édictées par l'Administration fédérale des contributions en
 vertu de l'article 33 al. 4 de la loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes.
-3
-
 Art. 73a Taxation ordinaire ultérieure obligatoire
 1
 Les personnes imposées à la source en vertu de l'article 71 sont soumises à
@@ -1881,6 +1896,13 @@ La taxation ordinaire ultérieure s'applique jusqu'à la fin de l'assujettisseme
 à la source.
 6
 Le montant de l'impôt perçu à la source est imputé sans intérêts.
+
+41
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 73b Taxation ordinaire ultérieure sur demande
 1
 Les personnes imposées à la source en vertu de l'article 71 qui ne remplissent aucune des conditions fixées à l'article 73a al. 1 peuvent, si elles en
@@ -1889,12 +1911,7 @@ ordinaire.
 2
 La demande s'étend également au conjoint qui vit en ménage commun avec
 la personne qui a demandé une taxation ordinaire ultérieure.
-41
-
-631.1
-
-Impôts cantonaux directs – L
-
+3
 La demande doit avoir été déposée au plus tard le 31 mars de l'année suivant
 l'année fiscale concernée. Les personnes qui quittent la Suisse doivent avoir
 demandé la taxation ordinaire ultérieure au moment du dépôt de la déclaration de départ.
@@ -1904,8 +1921,6 @@ se substitue aux impôts cantonaux, communaux et ecclésiastiques ainsi qu'à
 l'impôt fédéral direct sur le revenu de l'activité lucrative perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n'est accordée.
 5
 L'article 73a al. 5 et 6 est applicable.
-3
-
 Art. 73c Compétence territoriale
 1
 Le Service cantonal des contributions est compétent pour traiter les taxations ordinaires ultérieures si le contribuable était domicilié ou en séjour dans
@@ -1930,11 +1945,6 @@ compte d'éventuelles défenses de payer ou cessions de salaire et, pour
 les autres prestations (notamment les prestations en nature et les pourboires), de le réclamer au contribuable;
 c) d'effectuer périodiquement à l'intention du Service cantonal des contributions le décompte de l'imposition à la source des personnes assujetties et de verser dans les délais prescrits les impôts prélevés. Le Conseil
 d'Etat fixe des délais de paiement;
-d) d'établir pour le contribuable un certificat de salaire, un relevé ou une
-attestation comprenant le montant de la retenue de l'impôt et de lui donner toutes les informations qu'il demande ou qui lui sont nécessaires;
-e) …
-2
-Il doit également retenir l'impôt à la source lorsque le contribuable est assujetti à l'impôt dans un autre canton.
 
 42
 
@@ -1942,6 +1952,14 @@ Il doit également retenir l'impôt à la source lorsque le contribuable est ass
 
 Impôts cantonaux directs – L
 
+d)
+
+d'établir pour le contribuable un certificat de salaire, un relevé ou une
+attestation comprenant le montant de la retenue de l'impôt et de lui donner toutes les informations qu'il demande ou qui lui sont nécessaires;
+e) …
+2
+Il doit également retenir l'impôt à la source lorsque le contribuable est assujetti à l'impôt dans un autre canton.
+3
 Le débiteur de la prestation imposable est responsable du paiement de l'impôt à la source.
 4
 Le débiteur de la prestation imposable reçoit, pour sa collaboration, une
@@ -1955,8 +1973,6 @@ des contributions peut réduire le montant de la commission de perception. Si,
 à défaut de la remise d'un décompte, le Service cantonal des contributions
 doit procéder à une taxation par estimation, la commission de perception est
 supprimée.
-3
-
 Art. 77
 
 …
@@ -1982,17 +1998,18 @@ Les frontaliers qui exercent une activité lucrative dépendante dans le canton
 ainsi que les personnes, travaillant en Suisse, domiciliées à l'étranger et qui
 résident à la semaine ou pour une courte durée dans le canton sont soumis à
 l'impôt à la source sur le revenu de cette activité, de même que sur les reve nus acquis en compensation, conformément aux articles 71 et 72. En sont exclus les revenus soumis à l'imposition selon la procédure simplifiée de l'article 38a.
-2
-Sont également soumises à l'impôt à la source selon les articles 71 et 72 les
-personnes domiciliées à l'étranger qui travaillent dans le trafic international, à
-bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers et reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège
-ou un établissement stable dans le canton; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt.
 
 43
 
 631.1
 
 Impôts cantonaux directs – L
+
+Sont également soumises à l'impôt à la source selon les articles 71 et 72 les
+personnes domiciliées à l'étranger qui travaillent dans le trafic international, à
+bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers et reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège
+ou un établissement stable dans le canton; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt.
+2
 
 Art. 81
 Artistes, sportifs et conférenciers
@@ -2024,7 +2041,16 @@ Les personnes domiciliées à l'étranger qui sont membres de l'administration
 ou de la direction:
 a) de personnes morales ayant leur siège ou leur administration effective
 dans le canton,
-b) d'entreprises étrangères qui ont des établissements stables dans le canton
+
+44
+
+631.1
+
+Impôts cantonaux directs – L
+
+b)
+
+d'entreprises étrangères qui ont des établissements stables dans le canton
 sont soumises à l'impôt à la source sur les tantièmes, les jetons de présence,
 les indemnités fixes, les participations de collaborateur et autres rémunérations qui leur sont versés. Il en va de même si ces rémunérations sont versées
 à un tiers.
@@ -2034,13 +2060,6 @@ les revenus accessoires. En font aussi partie les indemnités qui ne sont pas
 versées directement au contribuable mais à un tiers.
 3
 Le taux de l'impôt s'élève à 20 % du revenu imposable.
-
-44
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 83
 Créanciers hypothécaires
 1
@@ -2074,24 +2093,28 @@ a) 4 % pour les premiers 40'000 francs;
 b) 6 % pour les prochains 40'000 francs;
 c) 8 % pour les prochains 50'000 francs;
 d) 10 % pour les prochains 60'000 francs;
-e) 12 % pour tous les autres montants.
-3bis
-) Une déduction de 5000 francs est accordée sur les prestations en capital
-versées à des personnes mariées vivant en ménage commun ou à des contribuables veufs, séparés, divorcés ou célibataires qui font ménage commun
-avec des enfants ou des personnes nécessiteuses et dont ils assurent pour l'essentiel l'entretien.
-4
-Le Conseil d'Etat arrête les conditions de restitution de l'impôt lorsqu'une
-convention de double imposition attribue la compétence d'imposer à l'Etat de
-résidence des personnes visées à l'alinéa 1.
-Art. 85
-
-…
 
 45
 
 631.1
 
 Impôts cantonaux directs – L
+
+e)
+
+12 % pour tous les autres montants.
+Une déduction de 5000 francs est accordée sur les prestations en capital
+versées à des personnes mariées vivant en ménage commun ou à des contribuables veufs, séparés, divorcés ou célibataires qui font ménage commun
+avec des enfants ou des personnes nécessiteuses et dont ils assurent pour l'essentiel l'entretien.
+4
+Le Conseil d'Etat arrête les conditions de restitution de l'impôt lorsqu'une
+convention de double imposition attribue la compétence d'imposer à l'Etat de
+résidence des personnes visées à l'alinéa 1.
+3bis
+
+Art. 85
+
+…
 
 Art. 86
 Courtiers en immeubles
@@ -2116,6 +2139,13 @@ L'impôt à la source se substitue aux impôts cantonaux, communaux et ecclésia
 …
 3
 Pour les couples mariés à deux revenus, il est possible de prévoir une correction du revenu déterminant pour le taux d'imposition du conjoint.
+
+46
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 87a Taxation ordinaire ultérieure sur demande
 1
 Les personnes imposées à la source en vertu de l'article 80 peuvent demander, au plus tard le 31 mars de l'année suivant l'année fiscale concernée, une
@@ -2130,15 +2160,7 @@ impositions.
 Le Service cantonal des contributions est compétent pour traiter les demandes de taxations ordinaires ultérieures:
 a) pour les travailleurs domiciliés à l'étranger, si le contribuable avait son
 activité dans le canton à la fin de la période fiscale ou de l'assujettissement;
-46
-
-631.1
-
-Impôts cantonaux directs – L
-
-b)
-
-pour les travailleurs qui résident à la semaine, si le travailleur avait son
+b) pour les travailleurs qui résident à la semaine, si le travailleur avait son
 lieu de séjour à la semaine dans le canton à la fin de la période fiscale
 ou de l'assujettissement.
 3
@@ -2160,6 +2182,12 @@ Le débiteur des prestations imposables a les obligations prévues à l'article
 Il a en outre l'obligation de verser la part proportionnelle de l'impôt sur les
 options de collaborateur exercées à l'étranger. L'employeur doit la part proportionnelle de l'impôt, même si l'avantage appréciable en argent est versé
 par une société du groupe à l'étranger.
+47
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 89
 4
 4.1
@@ -2177,16 +2205,7 @@ Les personnes morales soumises à l'impôt sont:
 a) les sociétés de capitaux (sociétés anonymes, sociétés en commandite
 par actions, sociétés à responsabilité limitée) et les sociétés coopératives;
 b) les associations, fondations et autres personnes morales;
-
-47
-
-631.1
-
-Impôts cantonaux directs – L
-
-c)
-
-les personnes morales de droit public qui exercent une activité bancaire,
+c) les personnes morales de droit public qui exercent une activité bancaire,
 notamment la Banque cantonale et les caisses d'épargne communales.
 Elles sont soumises à l'impôt selon le régime applicable aux sociétés de
 capitaux.
@@ -2212,7 +2231,16 @@ Les personnes morales qui n'ont ni leur siège ni leur administration effective
 dans le canton sont assujetties à l'impôt à raison de leur rattachement économique lorsqu'elles:
 a) sont associées à une entreprise établie dans le canton;
 b) exploitent un établissement stable dans le canton;
-c) sont propriétaires d'un immeuble sis dans le canton ou ont sur un tel immeuble des droits de jouissance réels ou des droits personnels assimilables économiquement à des droits de jouissance réels;
+
+48
+
+631.1
+
+Impôts cantonaux directs – L
+
+c)
+
+sont propriétaires d'un immeuble sis dans le canton ou ont sur un tel immeuble des droits de jouissance réels ou des droits personnels assimilables économiquement à des droits de jouissance réels;
 d) font le commerce d'immeubles sis dans le canton.
 2
 Les personnes morales qui ont leur siège et leur administration effective à
@@ -2224,20 +2252,13 @@ c) reçoivent des tantièmes, jetons de présence, indemnités fixes ou autres
 rémunérations en qualité de membres de l'administration, d'organes de
 direction ou de contrôle de personnes morales ayant leur siège dans le
 canton.
-48
-
-631.1
-
-Impôts cantonaux directs – L
-
+3
 Par établissement stable on entend toute installation fixe dans laquelle
 s'exerce tout ou partie de l'activité de l'entreprise. Sont notamment considérés
 comme établissements stables les succursales, usines, ateliers, comptoirs de
 vente, représentations permanentes, mines et autres lieux d'exploitation de
 ressources naturelles ainsi que les chantiers de construction ou de montage
 d'une durée d'au moins douze mois.
-3
-
 Art. 93
 Etendue de l'assujettissement
 1
@@ -2254,6 +2275,12 @@ l'impôt sera récupéré pendant ces exercices dans la mesure où les reports d
 pertes sont compensés dans l'Etat où il est sis. Les pertes portant sur des im meubles à l'étranger ne seront prises en considération que si un établissement
 stable est exploité dans le pays concerné. Les dispositions prévues dans les
 conventions de double imposition sont réservées.
+49
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 94
 Calcul de l'impôt en cas d'assujettissement partiel
 1
@@ -2263,13 +2290,6 @@ sur une partie de leur bénéfice et de leur capital doivent l'impôt sur les é
 Les contribuables qui ont leur siège et leur administration effective à l'étranger et qui sont imposables en raison d'une entreprise, d'un établissement
 stable ou d'un immeuble sis dans le canton doivent l'impôt au moins au taux
 correspondant au bénéfice réalisé dans le canton et au capital qui y est investi.
-
-49
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 95
 Début et fin d'assujettissement
 1
@@ -2299,18 +2319,19 @@ a) de la liquidation d'une entreprise ou d'un établissement stable dans le
 canton;
 b) de l'aliénation ou de la réalisation d'un immeuble sis dans le canton ou
 des créances garanties par un tel immeuble.
-3
-Lorsqu'une personne morale qui n'a ni son siège ni son administration effective en Suisse sert d'intermédiaire dans une opération portant sur un immeuble sis dans le canton, les acheteurs et vendeurs de l'immeuble sont solidairement responsables, jusqu'à concurrence de 20 % de la commission, des
-impôts dus par cette personne morale en raison de son activité d'intermédiaire.
-4
-Les membres de sociétés commerciales et d'autres communautés de personnes de droit étranger sans personnalité juridique répondent solidairement
-des impôts dus par ces sociétés et communautés.
 
 50
 
 631.1
 
 Impôts cantonaux directs – L
+
+Lorsqu'une personne morale qui n'a ni son siège ni son administration effective en Suisse sert d'intermédiaire dans une opération portant sur un immeuble sis dans le canton, les acheteurs et vendeurs de l'immeuble sont solidairement responsables, jusqu'à concurrence de 20 % de la commission, des
+impôts dus par cette personne morale en raison de son activité d'intermédiaire.
+4
+Les membres de sociétés commerciales et d'autres communautés de personnes de droit étranger sans personnalité juridique répondent solidairement
+des impôts dus par ces sociétés et communautés.
+3
 
 Art. 97
 Exonérations
@@ -2332,14 +2353,6 @@ faveur du personnel;
 f)
 les caisses suisses d'assurances sociales et de compensation, notamment
 les caisses d'assurance-chômage, d'assurance-maladie, d'assurancevieillesse, invalidité et survivants, à l'exception des sociétés d'assurances concessionnaires;
-g) les personnes morales qui poursuivent des buts de service public ou
-d'utilité publique, sur le bénéfice et le capital exclusivement et irrévocablement affectés à ces buts. Des buts économiques ne peuvent être
-considérés en principe comme étant d'intérêt public. L'acquisition et
-l'administration de participations en capital importantes à des entreprises ont un caractère d'utilité publique lorsque l'intérêt au maintien de
-l'entreprise occupe une position subalterne par rapport au but d'utilité
-publique et que des activités dirigeantes ne sont pas exercées;
-h) les personnes morales qui visent des buts cultuels dans le canton ou sur
-le plan suisse, sur le bénéfice et le capital exclusivement et irrévocablement affectés à ces buts;
 
 51
 
@@ -2347,8 +2360,17 @@ le plan suisse, sur le bénéfice et le capital exclusivement et irrévocablemen
 
 Impôts cantonaux directs – L
 
-i)
+g)
 
+les personnes morales qui poursuivent des buts de service public ou
+d'utilité publique, sur le bénéfice et le capital exclusivement et irrévocablement affectés à ces buts. Des buts économiques ne peuvent être
+considérés en principe comme étant d'intérêt public. L'acquisition et
+l'administration de participations en capital importantes à des entreprises ont un caractère d'utilité publique lorsque l'intérêt au maintien de
+l'entreprise occupe une position subalterne par rapport au but d'utilité
+publique et que des activités dirigeantes ne sont pas exercées;
+h) les personnes morales qui visent des buts cultuels dans le canton ou sur
+le plan suisse, sur le bénéfice et le capital exclusivement et irrévocablement affectés à ces buts;
+i)
 les Etats étrangers, sur leurs immeubles suisses affectés exclusivement
 à l'usage direct de leurs représentations diplomatiques et consulaires,
 ainsi que les bénéficiaires institutionnels d'exemptions fiscales visés à
@@ -2382,6 +2404,12 @@ Art. 99
 Principe
 1
 L'impôt sur le bénéfice a pour objet le bénéfice net.
+52
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 100 Détermination du bénéfice net – En général
 1
 Le bénéfice net imposable comprend:
@@ -2389,16 +2417,8 @@ a) le solde du compte de résultats, compte tenu du solde reporté de l'exercice
 b) tous les prélèvements opérés sur le résultat commercial avant le calcul
 du solde du compte de résultats, qui ne servent pas à couvrir les dépenses justifiées par l'usage commercial, tels que
 1.
-
 les frais d'acquisition, de production ou d'amélioration d'actifs immobilisés;
-52
-
-631.1
-
-Impôts cantonaux directs – L
-
 2.
-
 les amortissements et les provisions qui ne sont pas justifiés par
 l'usage commercial;
 3.
@@ -2428,7 +2448,16 @@ a) les impôts fédéraux, cantonaux, communaux et ecclésiastiques, à l'exclus
 b) les versements à des institutions de prévoyance en faveur du personnel
 de l'entreprise, à condition que toute utilisation contraire à leur but soit
 exclue;
-c) les dons en espèces et sous forme d'autres valeurs patrimoniales, jusqu'à
+
+53
+
+631.1
+
+Impôts cantonaux directs – L
+
+c)
+
+les dons en espèces et sous forme d'autres valeurs patrimoniales, jusqu'à
 concurrence de 20 % du bénéfice net, en faveur de personnes morales
 qui ont leur siège en Suisse et sont exonérées de l'impôt en raison de
 leurs buts de service public ou d'utilité publique ou en faveur de la
@@ -2439,18 +2468,21 @@ d) les rabais, escomptes, bonifications et ristournes accordés sur la contreval
 compagnies d'assurances destinées à être réparties entre les assurés;
 e) les frais de formation et de perfectionnement à des fins professionnelles
 du personnel de l'entreprise, frais de reconversion compris.
-
-53
-
-631.1
-
-Impôts cantonaux directs – L
-
-Les commissions occultes, au sens du droit pénal suisse, versées à des
-agents publics suisses ou étrangers ne font pas partie des charges justifiées
-par l'usage commercial.
+f)
+les sanctions visant à réduire le bénéfice, dans la mesure où elles n'ont
+pas de caractère pénal.
 2
-
+Ne font notamment pas partie des charges justifiées par l'usage commercial:
+a) les versements de commissions occultes au sens du droit pénal suisse;
+b) les dépenses qui permettent la commission d'infractions ou qui constituent la contrepartie à la commission d'infractions;
+c) les amendes;
+d) les sanctions financières administratives, dans la mesure où elles ont un
+caractère pénal.
+3
+Des sanctions au sens de l'alinéa 2 let. c et d prononcées par une autorité pénale ou administrative étrangère sont déductibles:
+a) si la sanction est contraire à l'ordre public suisse; ou
+b) si le contribuable peut démontrer de manière crédible qu'il a entrepris
+tout ce qui est raisonnablement exigible pour se comporter conformément au droit.
 Art. 101a Détermination du bénéfice net – Déduction supplémentaire des
 dépenses de recherche et de développement
 1
@@ -2460,7 +2492,13 @@ recherche et de développement justifiées par l'usage commercial.
 2
 Sont réputées recherche et développement la recherche scientifique et l'innovation fondée sur la science au sens de l'article 2 de la loi fédérale du 14
 décembre 2012 sur l'encouragement de la recherche et de l'innovation.
-3
+
+54
+
+631.1
+
+Impôts cantonaux directs – L
+
 Une déduction augmentée est admissible pour:
 a) les dépenses de personnel directement imputables à la recherche et au
 développement, plus un supplément équivalant à 35 % de ces dépenses,
@@ -2470,6 +2508,8 @@ facturés par des tiers.
 4
 Si le mandant des travaux de recherche et de développement est habilité à
 effectuer la déduction, le mandataire n'a droit à aucune déduction à ce titre.
+3
+
 Art. 102
 
 Détermination du bénéfice net – Eléments sans influence sur le
@@ -2481,13 +2521,6 @@ b) les réserves latentes existant lors du transfert du siège, de l'administrat
 à condition qu'il n'y ait ni aliénation ni réévaluation comptable;
 c) les augmentations de fortune provenant d'une succession, d'un legs ou
 d'une donation.
-
-54
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 103 Détermination du bénéfice net – Restructurations
 1
 Les réserves latentes d'une personne morale ne sont pas imposées lors de restructurations, notamment lors d'une fusion, d'une scission ou d'une transformation, pour autant que la personne morale reste assujettie à l'impôt en
@@ -2499,7 +2532,16 @@ b) en cas de division ou séparation d'une personne morale à condition que
 ce transfert ait pour objet une ou plusieurs exploitations ou parties distinctes d'exploitation et pour autant que les personnes morales existantes après la scission poursuivent une exploitation ou une partie distincte d'exploitation;
 c) en cas d'échange de droits de participation ou de droits de sociétariat
 suite à une restructuration ou à une concentration équivalant économiquement à une fusion;
-d) en cas de transfert à une société fille suisse d'exploitations ou de parties
+
+55
+
+631.1
+
+Impôts cantonaux directs – L
+
+d)
+
+en cas de transfert à une société fille suisse d'exploitations ou de parties
 distinctes d'exploitation ainsi que d'éléments qui font partie des biens
 immobilisés de l'exploitation; on entend par société fille une société de
 capitaux ou une société coopérative dont la société de capitaux ou la société coopérative qui opère le transfert possède au moins 20 % du capital-actions ou du capital social.
@@ -2514,13 +2556,7 @@ latentes transférées sont imposées ultérieurement conformément à la procé
 suivent la restructuration, les valeurs transférées ou les droits de participation
 ou les droits de sociétariat à la société fille sont aliénés; dans ce cas, la socié té fille peut faire valoir les réserves latentes correspondantes imposées
 comme bénéfice.
-
-55
-
-631.1
-
-Impôts cantonaux directs – L
-
+4
 Des participations directes ou indirectes de 20 % au moins du capital-actions ou du capital social d'une autre société de capitaux ou d'une société coopérative, mais aussi des exploitations ou des parties distinctes d'exploitation
 ainsi que des éléments qui font partie des biens immobilisés de l'exploitation,
 peuvent être transférées, à leur dernière valeur déterminante pour l'impôt sur
@@ -2536,10 +2572,16 @@ durant cette période, les réserves latentes transférées sont imposées ulté
 correspondantes imposées comme bénéfice. Les sociétés de capitaux et les
 sociétés coopératives suisses réunies sous direction unique au moment de la
 violation du délai de blocage répondent solidairement du rappel d'impôt.
-6
+
+56
+
+631.1
+
+Impôts cantonaux directs – L
+
 La société qui, ensuite de la reprise des actifs et passifs d'une société de capitaux ou d'une société coopérative, subit une perte comptable sur la participation qu'elle détient dans cette société ne peut déduire cette perte sur le plan
 fiscal; tout bénéfice comptable sur la participation est imposable.
-4
+6
 
 Art. 103a Détermination du bénéfice net – Brevets et droits comparables:
 définition
@@ -2555,25 +2597,13 @@ a) les certificats complémentaires de protection, au sens de la loi fédérale
 du 25 juin 1954 sur les brevets, et la prolongation de leur durée;
 b) les topographies protégées en vertu de la loi fédérale du 9 octobre 1992
 sur les topographies;
-
-56
-
-631.1
-
-Impôts cantonaux directs – L
-
-c)
-d)
-e)
-f)
-
-les variétés végétales protégées en vertu de la loi fédérale du 20 mars
+c) les variétés végétales protégées en vertu de la loi fédérale du 20 mars
 1975 sur la protection des obtentions végétales;
-les données protégées en vertu de la loi fédérale du 15 décembre 2000
+d) les données protégées en vertu de la loi fédérale du 15 décembre 2000
 sur les produits thérapeutiques;
-les rapports protégés en vertu d'une disposition d'exécution de la loi fédérale du 29 avril 1998 sur l'agriculture;
+e) les rapports protégés en vertu d'une disposition d'exécution de la loi fédérale du 29 avril 1998 sur l'agriculture;
+f)
 les droits étrangers correspondant aux droits visés aux lettres a à e.
-
 Art. 103b Détermination du bénéfice net – Brevets et droits comparables:
 imposition
 1
@@ -2584,7 +2614,13 @@ ou droit comparable (quotient Nexus) avec une réduction de 90 %.
 2
 Le bénéfice net provenant de brevets et de droits comparables qui sont inclus dans les produits est déterminé en soustrayant du bénéfice net de chacun
 de ces produits 6 % des coût attribués à ces produits ainsi que la rémunération de la marque.
-3
+
+57
+
+631.1
+
+Impôts cantonaux directs – L
+
 Lorsque le bénéfice net provenant de brevets et de droits comparables est
 imposé pour la première fois de façon réduite, les dépenses de recherche et de
 développement qui ont déjà été prises en compte lors de périodes fiscales antérieures, ainsi qu'une éventuelle déduction au sens de l'article 101a, sont
@@ -2596,12 +2632,7 @@ réduite (notamment le quotient Nexus), à l'application de la réglementation
 aux produits qui ne présentent que de faibles différences entre eux et se
 fondent sur les mêmes brevets et droits comparables, aux obligations en matière de documentation, au début et à la fin de l'imposition réduite ainsi qu'au
 traitement des pertes provenant de brevets et de droits comparables sont applicables.
-
-57
-
-631.1
-
-Impôts cantonaux directs – L
+3
 
 Art. 103c Détermination du bénéfice net – Déclaration des réserves latentes
 au début de l'assujettissement
@@ -2628,12 +2659,20 @@ Art. 103d Détermination du bénéfice net – Imposition des réserves latentes
 Lorsque l'assujettissement à l'impôt prend fin, les réserves latentes qui n'ont
 pas été imposées et qui existent alors, y compris la plus-value créée par le
 contribuable lui-même, sont imposées.
-2
+
+58
+
+631.1
+
+Impôts cantonaux directs – L
+
 Sont considérés comme la fin de l'assujettissement à l'impôt le transfert de
 valeurs patrimoniales, d'exploitations, de parties distinctes d'exploitation ou
 de fonctions de Suisse à une entreprise ou un établissement stable situé à
 l'étranger, le passage à une exonération prévue à l'article 97 et le transfert à
 l'étranger du siège ou de l'administration effective.
+2
+
 Art. 103e Détermination du bénéfice net – Limitation de la réduction fiscale
 1
 La réduction fiscale totale fondée sur les articles 101a, 103a et 103b ne doit
@@ -2643,13 +2682,6 @@ avant déduction des réductions susdites.
 2
 Ni les réductions fondées sur les articles 101a et 103b ni la réduction fiscale
 totale ne doivent entraîner de reports de pertes.
-
-58
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 104 Détermination du bénéfice net – Amortissements
 1
 Les amortissements des actifs justifiés par l'usage commercial sont autorisés, à condition que ceux-ci soient comptabilisés ou, en cas de tenue d'une
@@ -2673,14 +2705,6 @@ pour:
 a) les engagements de l'exercice dont le montant est encore indéterminé;
 b) les risques de pertes sur des actifs circulants, notamment sur les marchandises et les débiteurs;
 c) les autres risques de pertes imminentes de l'exercice;
-d) les futurs mandats de recherche et de développement confiés à des tiers,
-jusqu'à 10 % au plus du bénéfice imposable, mais au total jusqu'à 1 million de francs au maximum.
-2
-Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
-Art. 106 Détermination du bénéfice net – Remploi
-1
-Lorsque des biens immobilisés nécessaires à l'exploitation sont remplacés,
-les réserves latentes de ces biens peuvent être reportées sur les biens immobilisés acquis en remploi, si ces biens sont également nécessaires à l'exploitation et se trouvent en Suisse. L'imposition en cas de remplacement d'immeubles par des biens mobiliers est réservée.
 
 59
 
@@ -2688,6 +2712,17 @@ les réserves latentes de ces biens peuvent être reportées sur les biens immob
 
 Impôts cantonaux directs – L
 
+d)
+
+les futurs mandats de recherche et de développement confiés à des tiers,
+jusqu'à 10 % au plus du bénéfice imposable, mais au total jusqu'à 1 million de francs au maximum.
+2
+Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
+Art. 106 Détermination du bénéfice net – Remploi
+1
+Lorsque des biens immobilisés nécessaires à l'exploitation sont remplacés,
+les réserves latentes de ces biens peuvent être reportées sur les biens immobilisés acquis en remploi, si ces biens sont également nécessaires à l'exploitation et se trouvent en Suisse. L'imposition en cas de remplacement d'immeubles par des biens mobiliers est réservée.
+1bis
 En cas de remplacement de participations, les réserves latentes peuvent
 être reportées sur une nouvelle participation si la participation aliénée était
 égale à 10 % au moins du capital-actions ou du capital social ou à 10 % au
@@ -2703,8 +2738,6 @@ Seuls les biens immobilisés qui servent directement à l'exploitation sont
 considérés comme nécessaires à celle-ci; n'en font pas partie, notamment, les
 biens qui ne sont utiles à l'entreprise que par leur valeur de placement ou leur
 rendement.
-1bis
-
 Art. 107
 
 Détermination du bénéfice net – Intérêts sur le capital propre dissimulé
@@ -2723,22 +2756,22 @@ Les dépenses liées à l'acquisition des recettes imposables des associations
 peuvent être entièrement déduites de ces recettes; les autres dépenses ne
 peuvent l'être que dans la mesure où elles excèdent les cotisations des
 membres.
-3
-Les placements collectifs qui possèdent des immeubles en propriété directe
-sont soumis à l'impôt sur le bénéfice pour le rendement de leurs immeubles
-en propriété directe.
-Art. 108a Détermination du bénéfice net – Personnes morales poursuivant
-des buts idéaux
-1
-Sont exonérés de l'impôt les bénéfices des personnes morales qui poursuivent des buts idéaux, à condition qu'ils n'excèdent pas 20'000 francs et
-qu'ils soient affectés exclusivement et irrévocablement à ces buts.
-
 60
 
 631.1
 
 Impôts cantonaux directs – L
 
+Les placements collectifs qui possèdent des immeubles en propriété directe
+sont soumis à l'impôt sur le bénéfice pour le rendement de leurs immeubles
+en propriété directe.
+3
+
+Art. 108a Détermination du bénéfice net – Personnes morales poursuivant
+des buts idéaux
+1
+Sont exonérés de l'impôt les bénéfices des personnes morales qui poursuivent des buts idéaux, à condition qu'ils n'excèdent pas 20'000 francs et
+qu'ils soient affectés exclusivement et irrévocablement à ces buts.
 Art. 109 Détermination du bénéfice net – Déduction des pertes
 1
 Les pertes des sept exercices précédant la période fiscale peuvent être déduites du bénéfice net de cette période, à condition qu'elles n'aient pas pu être
@@ -2764,6 +2797,13 @@ moins du capital-actions ou du capital social d'une autre société ou participe
 pour 10 % au moins au bénéfice et aux réserves d'une autre société ou possède une participation représentant une valeur vénale d'au moins 1 million de
 francs, l'impôt sur le bénéfice est réduit proportionnellement au rapport entre
 le rendement net des participations et le bénéfice net total.
+
+61
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 112 Réduction pour participations – Rendement net des participations
 1
 Le rendement net des participations correspond au revenu de ces participations diminué des frais de financement y relatifs et d'une contribution de 5 %
@@ -2773,13 +2813,7 @@ sont économiquement assimilables à des intérêts passifs.
 2
 Font également partie du revenu des participations les bénéfices en capital
 provenant de participations ainsi que le produit de la vente de droits de souscription y relatifs. L'article 244 est réservé.
-
-61
-
-631.1
-
-Impôts cantonaux directs – L
-
+3
 Ne font pas partie du rendement des participations:
 a) les recettes qui représentent des charges justifiées par l'usage commercial pour la société de capitaux ou la société coopérative qui les verse;
 b) les bénéfices de réévaluation provenant de participations.
@@ -2801,7 +2835,13 @@ de francs au moins.
 Les transactions qui se traduisent au sein du groupe par une économie d'impôt injustifiée entraînent une rectification du bénéfice imposable ou une diminution de la réduction. L'économie d'impôt est injustifiée lorsque les bénéfices en capital et les pertes en capital ou les amortissements relatifs à des
 participations au sens des articles 104, 111 et 112 sont en relation de cause à
 effet.
-7
+
+62
+
+631.1
+
+Impôts cantonaux directs – L
+
 En ce qui concerne les sociétés mères de banques d'importance systémique
 au sens de l'article 7 de la loi fédérale du 8 novembre 1934 sur les banques
 (LB), ne sont pas pris en compte pour le calcul du rendement net au sens de
@@ -2812,27 +2852,19 @@ a) les emprunts à conversion obligatoire et les emprunts assortis d'un
 abandon de créances visés à l'article 11 al. 4 LB, et
 b) les instruments de dette destinés à absorber les pertes en présence de
 mesures en cas d'insolvabilité au sens des articles 28 à 32 LB.
-3
+7
 
 Art. 113 Associations, fondations et autres personnes morales
 1
 L'impôt sur le bénéfice des associations, fondations et autres personnes morales est de 4 % du bénéfice net.
-
-62
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 …
+3
 Le bénéfice n'est pas imposé lorsqu'il n'atteint pas 5000 francs.
 4
 Le bénéfice qui a été réalisé lors de l'organisation occasionnelle d'une manifestation par une association sportive ou culturelle à but idéal est imposé au
 taux de 1 %. En outre, un amortissement extraordinaire ou une provision pour
 amortissement extraordinaire peut être admis.
-2
-3
-
 Art. 114 Placements collectifs de capitaux
 1
 L'impôt sur le bénéfice des placements collectifs qui possèdent des immeubles en propriété directe est de 4 % du bénéfice net.
@@ -2857,6 +2889,11 @@ Est imposable au moins le capital-actions ou le capital social libéré.
 Art. 117
 
 …
+63
+
+631.1
+
+Impôts cantonaux directs – L
 
 Art. 118 Sociétés de capitaux et coopératives – Capital propre dissimulé
 1
@@ -2870,13 +2907,6 @@ fortune nette.
 2
 La fortune nette est déterminée conformément aux dispositions applicables
 aux personnes physiques.
-
-63
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 120 Associations, fondations et autres personnes morales
 1
 Le capital propre imposable des associations, fondations et autres personnes
@@ -2901,9 +2931,17 @@ Art. 122 Associations, fondations et autres personnes morales
 L'impôt sur le capital des associations, fondations et autres personnes morales est calculé au taux de 1 ‰.
 2
 Le capital propre n'est pas imposé lorsqu'il n'atteint pas 100'000 francs.
-3
+
+64
+
+631.1
+
+Impôts cantonaux directs – L
+
 L'impôt sur le bénéfice dû par les associations, fondations et autres personnes morales est imputé à l'impôt sur le capital, au maximum jusqu'à
 concurrence de ce dernier.
+3
+
 4.4
 
 Impôt minimal
@@ -2912,28 +2950,17 @@ Art. 123 Objet de l'impôt
 1
 Les sociétés de capitaux et les sociétés coopératives qui exploitent une entreprise paient un impôt minimal sur leurs recettes brutes, lorsqu'il est plus
 élevé que l'impôt ordinaire sur le bénéfice et le capital (art. 90, 99ss et 115ss).
-Art. 124
-
-Conditions
-
+Art. 124 Conditions
+1
 Les sociétés nouvellement constituées qui ne résultent pas de transformations sont dispensées de l'impôt minimal pendant l'année de fondation et les
 deux années suivantes.
-1
-
-64
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 Les sociétés de capitaux et les sociétés coopératives peuvent déduire de
 l'impôt minimal de la période fiscale les impôts ordinaires de la période précédente, pour la part qui dépasse le montant d'impôt qui aurait été dû si l'impôt minimal avait été calculé. Mais elles acquittent en tout cas l'impôt ordinaire sur le bénéfice et le capital.
 3
 Si elles se trouvent dans de sérieuses difficultés financières, ces sociétés
 sont dispensées de l'impôt minimal mais paient en tout cas l'impôt ordinaire
 sur le bénéfice et le capital.
-2
-
 Art. 125 Recettes brutes imposables
 1
 Les recettes brutes imposables comprennent le total des recettes qui proviennent de l'activité de l'entreprise, y compris le produit des capitaux, diminuées des escomptes, rabais, ristournes et impôts sur le chiffre d'affaires.
@@ -2950,9 +2977,16 @@ Art. 126 Taux d'imposition
 1
 L'impôt minimal se calcule au taux de 0,25 ‰ sur les recettes brutes provenant du commerce en gros et des entreprises de fabrication et de 0,7 ‰ sur
 les autres recettes brutes.
-2
+65
+
+631.1
+
+Impôts cantonaux directs – L
+
 Pour le calcul de l'impôt minimal, les recettes brutes n'interviennent que
 pour le montant dépassant 500'000 francs par an.
+2
+
 4.5
 
 …
@@ -2972,12 +3006,6 @@ Art. 129
 Art. 130
 
 …
-
-65
-
-631.1
-
-Impôts cantonaux directs – L
 
 4.6
 
@@ -3008,18 +3036,6 @@ Art. 133 Détermination du capital propre
 1
 L'impôt sur le capital propre est calculé sur la base du capital propre existant
 à la fin de la période fiscale.
-Art. 134 Taux
-1
-Sont applicables les taux d'imposition en vigueur à la fin de la période fiscale.
-5
-5.1
-
-Procédure
-Autorités fiscales
-
-Art. 135 Autorités de surveillance
-1
-Le Conseil d'Etat exerce la haute surveillance en matière fiscale.
 
 66
 
@@ -3027,10 +3043,23 @@ Le Conseil d'Etat exerce la haute surveillance en matière fiscale.
 
 Impôts cantonaux directs – L
 
+Art. 134 Taux
+1
+Sont applicables les taux d'imposition en vigueur à la fin de la période fiscale.
+5
+
+Procédure
+
+5.1
+
+Autorités fiscales
+
+Art. 135 Autorités de surveillance
+1
+Le Conseil d'Etat exerce la haute surveillance en matière fiscale.
+2
 La Direction 4) pourvoit à l'organisation de l'administration fiscale cantonale
 dans le cadre de la loi et donne les instructions nécessaires aux organes administratifs chargés d'appliquer la loi.
-2
-
 Art. 136 Autorité de taxation – Désignation
 1
 Le Service cantonal des contributions est l'autorité de taxation des impôts
@@ -3050,6 +3079,17 @@ des contributions interconnecte les données provenant du registre du contrôle
 des habitants avec les données de son registre des contribuables par procédure d'appel, par le biais de la plate-forme informatique cantonale prévue à
 l'article 16 de la loi du 23 mai 1986 sur le contrôle des habitants. Cet appariement peut être effectué à des fins de vérification de l'exhaustivité du registre
 des contribuables ainsi qu'à des fins d'investigation fiscale.
+
+4)
+
+Actuellement: Direction des finances.
+
+67
+
+631.1
+
+Impôts cantonaux directs – L
+
 5.2
 5.2.1
 
@@ -3064,25 +3104,13 @@ Art. 139 Secret fiscal
 1
 Les personnes chargées de l'application de la présente loi ou qui y collaborent doivent garder le secret sur les faits dont elles ont connaissance dans
 l'exercice de leur fonction ainsi que sur les délibérations des autorités et refuser aux tiers la consultation des dossiers fiscaux.
-
-4)
-
-Actuellement: Direction des finances.
-
-67
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 Des renseignements peuvent être communiqués à des tiers uniquement si:
 a) le contribuable délivre une autorisation écrite; pour les époux vivant en
 ménage commun, l'autorisation doit être donnée par les deux conjoints;
 b) une disposition légale fédérale ou cantonale le prévoit;
 c) une autorité pénale le demande;
 d) un intérêt public prépondérant, reconnu par la Direction, le commande.
-2
-
 Art. 140 Publicité des registres de l'impôt
 1
 Les registres de l'impôt ordinaire contenant la mention de la cote d'impôt sur
@@ -3100,10 +3128,18 @@ Les communes tiennent un registre public des personnes ayant consulté le
 registre de l'impôt sur le revenu et la fortune.
 6
 Le Conseil d'Etat arrête les autres modalités de la consultation et fixe l'émolument perçu.
-7
+
+68
+
+631.1
+
+Impôts cantonaux directs – L
+
 Le Service cantonal des contributions publie une liste des personnes morales qui ont leur siège dans le canton de Fribourg et qui sont exonérées de
 l'impôt en raison de leurs buts de service public ou d'utilité publique (art. 97
 al. 1 let. g). Toute personne morale concernée peut demander à ne pas y figurer en adressant un courrier au Service cantonal des contributions
+7
+
 Art. 141 Collaboration entre les autorités fiscales
 1
 Les autorités fiscales chargées de l'application de la présente loi se prêtent
@@ -3114,18 +3150,11 @@ la présente disposition sont protégés par le secret fiscal, conformément à 
 Lorsqu'il ressort de la déclaration d'impôt d'un contribuable ayant son domicile ou son siège dans le canton qu'il est aussi assujetti à l'impôt dans un autre
 canton, l'autorité de taxation porte le contenu de sa déclaration et sa taxation
 à la connaissance des autorités fiscales de l'autre canton.
-68
-
-631.1
-
-Impôts cantonaux directs – L
-
+3
 Les autorités chargées de l'application de la présente loi communiquent, sur
 demande des autorités compétentes, les informations nécessaires à la mise en
 œuvre d'autres dispositions fiscales cantonales. Elles peuvent également signaler spontanément les cas qui pourraient avoir fait l'objet d'une imposition
 incomplète.
-3
-
 Art. 142 Collaboration d'autres autorités
 1
 Les autorités administratives et judiciaires de l'Etat et des communes communiquent sur demande et gratuitement, sous réserve du secret professionnel,
@@ -3138,6 +3167,13 @@ concerne le devoir de collaborer, aux autorités mentionnées à l'alinéa 1.
 Les organes de La Poste Suisse et des établissements publics de crédit sont
 libérés de l'obligation de donner des renseignements et des informations
 concernant les faits sur lesquels ils doivent garder le secret en vertu de dispositions légales spéciales.
+
+69
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 143 Traitement des données
 1
 Le Service cantonal des contributions gère, pour l'accomplissement des
@@ -3158,12 +3194,6 @@ la taxation et à la perception des impôts, notamment:
 a) l'identité;
 b) l'état civil, le lieu de domicile ou de séjour, l'autorisation de séjour et
 l'activité lucrative;
-69
-
-631.1
-
-Impôts cantonaux directs – L
-
 c) les opérations juridiques.
 5
 Les données personnelles communiquées et les équipements utilisés tels que
@@ -3182,6 +3212,12 @@ Les documents conservés sur support numérique ont la même valeur probante que
 3
 Le Conseil d'Etat règle les modalités, particulièrement l'accès aux données,
 la durée de conservation des données et l'archivage des données.
+70
+
+631.1
+
+Impôts cantonaux directs – L
+
 5.2.2
 
 Situation des époux dans la procédure
@@ -3205,19 +3241,14 @@ mariés qui vivent en ménage commun est adressée aux époux conjointement.
 5
 Les époux séparés ou divorcés conservent les droits et obligations des époux
 vivant en ménage commun pour les périodes fiscales antérieures à la séparation ou au divorce.
-
-70
-
-631.1
-
-Impôts cantonaux directs – L
-
 5.2.3
 
 Droits du contribuable
 
-Art. 145 Consultation du dossier
-1
+Art. 145
+
+Consultation du dossier
+
 Le contribuable a le droit de consulter les pièces du dossier qu'il a produites
 ou signées. Les époux qui doivent être taxés conjointement ont un droit de
 consultation réciproque.
@@ -3235,6 +3266,14 @@ et d'apporter ses propres moyens de preuve.
 L'autorité qui refuse au contribuable le droit de consulter son dossier
 confirme, à la demande de celui-ci, son refus par une décision susceptible de
 recours.
+1
+
+71
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 146
 
 Offre de preuves; enregistrements sur des supports de données
@@ -3252,18 +3291,13 @@ individuelle, le Service cantonal des contributions peut autoriser une autre
 forme de signature en lieu et place de la signature autographe.
 Art. 147 Notification
 1
-Les décisions de taxation et les amendes d'ordre sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés. La notification se fait par courrier normal.
+Les décisions de taxation et les amendes sont notifiées au contribuable par
+écrit et indiquent les voies de droit. Les autres décisions et prononcés
+doivent, en outre, être motivés. La notification se fait par courrier normal.
 2
 Lorsque le contribuable n'a pas de domicile connu ou qu'il se trouve à
 l'étranger, sans avoir de représentant en Suisse, les décisions et prononcés lui
 sont notifiés valablement par publication dans la Feuille officielle.
-
-71
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 148 Représentation contractuelle
 1
 Le contribuable peut se faire représenter contractuellement devant les autorités chargées de l'application de la présente loi, dans la mesure où sa collaboration personnelle n'est pas nécessaire.
@@ -3280,6 +3314,13 @@ recevoir le courrier, toute notification doit être adressée aux deux époux
 conjointement.
 5
 Les notifications doivent être adressées à chaque époux lorsqu'ils vivent séparés de fait ou de droit.
+
+72
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 149 Obligation d'être représenté et subrogations
 1
 Les autorités fiscales peuvent exiger que le contribuable qui a son domicile
@@ -3303,13 +3344,7 @@ Les délais impartis par l'autorité peuvent être prolongés s'il existe des mo
 sérieux et que la demande de prolongation soit présentée avant l'expiration de
 ces délais. Les délais ne peuvent être prolongés plus de deux fois. L'article
 157 al. 3bis et 4 est applicable pour la prolongation du délai de dépôt de la déclaration d'impôt.
-
-72
-
-631.1
-
-Impôts cantonaux directs – L
-
+3
 Un délai inobservé est restitué si le contribuable exécute l'acte omis dans les
 trente jours qui suivent la disparition de l'empêchement et prouve qu'il a été
 empêché d'agir en temps utile par suite de service militaire, de service civil,
@@ -3318,8 +3353,6 @@ de maladie, de décès, d'absence du pays, ou pour d'autres motifs sérieux.
 Les délais fixés dans la présente loi ou par l'autorité ne sont pas suspendus
 pendant les périodes de féries au sens de l'article 30 du code du 23 mai 1991
 de procédure et de juridiction administrative (CPJA).
-3
-
 4.2.5
 
 Prescription
@@ -3333,7 +3366,16 @@ La prescription ne court pas ou est suspendue:
 a) pendant les procédures de réclamation, de recours ou de révision;
 b) aussi longtemps que la créance d'impôt est garantie par des sûretés ou
 que le recouvrement est ajourné;
-c) aussi longtemps que le contribuable ou une personne solidairement responsable avec lui du paiement de l'impôt n'a pas de domicile en Suisse
+
+73
+
+631.1
+
+Impôts cantonaux directs – L
+
+c)
+
+aussi longtemps que le contribuable ou une personne solidairement responsable avec lui du paiement de l'impôt n'a pas de domicile en Suisse
 ou n'y est pas en séjour.
 3
 Un nouveau délai de prescription commence à courir:
@@ -3353,17 +3395,9 @@ force de la taxation.
 2
 Pour la suspension et l'interruption de la prescription, l'article 151 al. 2 et 3
 s'applique par analogie.
-
-73
-
-631.1
-
-Impôts cantonaux directs – L
-
+3
 La prescription est acquise, dans tous les cas, dix ans à compter de la fin de
 l'année au cours de laquelle la taxation est entrée en force.
-3
-
 5.3
 
 Procédure de taxation ordinaire
@@ -3381,11 +3415,19 @@ Lorsque l'assujettissement à l'impôt dans le canton est fondé sur un rattache
 les conditions de l'assujettissement. Si tel est le cas dans plusieurs communes,
 la commune compétente est celle où se trouve la majeure partie des éléments
 imposables.
-4
+
+74
+
+631.1
+
+Impôts cantonaux directs – L
+
 La situation prévalant à la fin de la période fiscale ou de l'assujettissement
 est déterminante.
 5
 En cas de doute, le Service cantonal des contributions détermine la commune compétente. Sa décision peut être contestée par les voies de droit ordinaires.
+4
+
 5.3.2
 
 Obligations de procédure
@@ -3408,12 +3450,6 @@ d'impôt.
 2
 Au moins trente jours avant cette date, une formule officielle de déclaration
 est remise à tout contribuable présumé devoir l'impôt.
-74
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 157 Collaboration du contribuable – Déclaration d'impôt
 1
 Les contribuables sont invités, par envoi de la formule ou par publication
@@ -3432,7 +3468,13 @@ par voie d'ordonnance les conditions et modalités du dépôt par voie électron
 Le contribuable qui omet de déposer la formule de déclaration d'impôt ou
 qui dépose une formule incomplète est invité à remédier à l'omission dans un
 délai raisonnable.
-3bis
+
+75
+
+631.1
+
+Impôts cantonaux directs – L
+
 Le délai imparti pour le dépôt de la déclaration d'impôt peut être prolongé
 contre paiement d'un émolument, aux conditions fixées à l'article 150 al. 2, 1 re
 phr. Le contribuable peut également, contre paiement d'un émolument, obtenir jusqu'à quatre prolongations de délai. Dans ce cas, le montant de l'émolument est fixé en fonction du nombre de délais demandés.
@@ -3441,6 +3483,8 @@ Le contribuable qui dépasse le délai imparti pour remettre sa formule de décl
 est excusé s'il établit que, par suite de service militaire, de service civil, d'ab sence du pays, de maladie ou pour d'autres motifs sérieux, il a été empêché de
 remplir cette obligation en temps utile et qu'il s'en est acquitté dans les trente
 jours après la fin de l'empêchement.
+3bis
+
 Art. 158 Collaboration du contribuable – Annexes
 1
 Les personnes physiques doivent joindre à leur déclaration déposée par
@@ -3452,13 +3496,7 @@ personne morale;
 c) l'état complet des titres et des créances ainsi que celui des dettes.
 1bis
 Les contribuables qui déposent leur déclaration par voie électronique envoient les pièces demandées par le Service cantonal des contributions.
-
-75
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration les extraits de comptes signés (bilan, comptes de résultat) de la période fiscale ou,
 en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957 al. 2 du
 code des obligations, un relevé des recettes et des dépenses, de l'état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale. Les personnes morales doivent en outre indiquer, à la fin de la période
@@ -3468,7 +3506,12 @@ bénéfices imposés ainsi que la part des fonds étrangers qui est économiquem
 3
 Les sociétés immobilières complètent en outre la rubrique concernant la
 composition et les éventuelles modifications de leur actionnariat.
-2
+
+76
+
+631.1
+
+Impôts cantonaux directs – L
 
 Art. 159 Collaboration du contribuable – Collaboration ultérieure
 1
@@ -3491,16 +3534,7 @@ b) les créanciers et les débiteurs, sur l'état, le montant, les intérêts de
 dettes et créances ainsi que sur les sûretés dont elles sont assorties;
 c) les assureurs, sur la valeur de rachat des assurances et sur les prestations
 payées ou dues en vertu de contrats d'assurance;
-
-76
-
-631.1
-
-Impôts cantonaux directs – L
-
-d)
-
-les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et
+d) les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et
 autres personnes qui ont ou avaient la possession ou l'administration de
 la fortune du contribuable, sur cette fortune et ses revenus;
 e) les personnes qui sont ou étaient en relations d'affaires avec le contribuable, sur leurs prétentions et prestations réciproques.
@@ -3514,6 +3548,13 @@ Art. 161 Renseignements de tiers
 1
 Les associés, les copropriétaires et les propriétaires communs doivent donner, à la demande des autorités fiscales, des renseignements sur leurs rapports
 de droit avec le contribuable, notamment sur sa part, ses droits et ses revenus.
+
+77
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 162 Informations de tiers
 1
 Doivent produire une attestation au Service cantonal des contributions pour
@@ -3532,12 +3573,6 @@ Un double de l'attestation doit être adressé au contribuable.
 3
 Les placements collectifs qui possèdent des immeubles en propriété directe
 doivent remettre aux autorités fiscales, pour chaque période fiscale, une attestation portant sur tous les éléments déterminants pour l'imposition de ces immeubles.
-77
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 163 Collaboration des communes
 1
 Le conseil communal peut demander au Service cantonal des contributions
@@ -3550,7 +3585,13 @@ trente jours.
 3
 Le conseil communal peut entendre les contribuables, demander des pièces
 manquantes et procéder, à leur demande, à des visites locales pour l'estimation des immeubles.
-4
+
+78
+
+631.1
+
+Impôts cantonaux directs – L
+
 Le conseil communal communique en tout temps et à bref délai au Service
 cantonal des contributions toute information utile à la taxation et à la tenue du
 registre des contribuables.
@@ -3559,6 +3600,8 @@ Le conseil communal peut déléguer ses compétences relatives au préavis
 communal à une commission d'impôt. Il peut aussi lui demander un préavis
 dans le cadre d'une procédure de réclamation ou de recours concernant un
 chapitre fiscal communal.
+4
+
 5.3.3 Taxation
 Art. 164 Exécution
 1
@@ -3577,19 +3620,11 @@ Art. 165 Notification
 Le Service cantonal des contributions fixe, dans la décision de taxation, les
 éléments imposables (revenu et fortune imposables, bénéfice net et capital
 propre imposables), le montant de l'impôt et les voies de droit.
-
-78
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 Il communique au contribuable les modifications apportées à sa déclaration
 d'impôt au plus tard lors de la notification de la décision de taxation.
 3
 La décision de taxation est notifiée au contribuable et à la commune compétente.
-2
-
 5.4
 
 Procédure de taxation de l'impôt sur les gains immobiliers
@@ -3599,6 +3634,13 @@ Art. 166 Collaboration d'autres autorités
 Toutes les autorités et tous les fonctionnaires, en particulier les conservateurs du registre foncier, annoncent par écrit, dans les trente jours, au Service
 cantonal des contributions tout fait parvenu à leur connaissance qui pourrait
 donner lieu à l'imposition d'un gain immobilier.
+
+79
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 167 Obligations du contribuable
 1
 Dans les trente jours dès l'aliénation, le contribuable doit annoncer au Service cantonal des contributions toute aliénation non inscrite au registre foncier susceptible d'être imposée, au sens de l'article 42 al. 2, en y joignant les
@@ -3621,13 +3663,6 @@ est communiquée au contribuable et à la commune concernée.
 Le droit de taxer s'éteint cinq ans après l'inscription de l'acte au registre foncier ou dès le jour où l'aliénation a déployé ses effets juridiques.
 3
 La taxation est révisée lorsqu'une perte doit être mise en compte après coup.
-
-79
-
-631.1
-
-Impôts cantonaux directs – L
-
 5.5
 
 Procédure en cas de perception de l'impôt à la source
@@ -3641,7 +3676,13 @@ les documents et lui communiquer sur demande tous les renseignements, oralement 
 Les institutions de prévoyance professionnelle et de prévoyance individuelle
 liée ont l'obligation d'annoncer au Service cantonal des contributions les prestations en faveur de preneurs de prévoyance ou de bénéficiaires, au plus tard
 trente jours avant le versement.
-3
+
+80
+
+631.1
+
+Impôts cantonaux directs – L
+
 Le contribuable doit communiquer au Service cantonal des contributions
 ainsi qu'au débiteur de la prestation imposable, oralement ou par écrit, tous
 les renseignements sur les éléments déterminants pour le prélèvement des impôts à la source.
@@ -3653,6 +3694,8 @@ ultérieure auprès du débiteur de la prestation imposable est impossible.
 5
 Les règles relatives aux obligations de l'autorité de taxation et à l'obligation
 de renseigner sont applicables par analogie.
+3
+
 Art. 170a Obligation d'être représenté
 1
 Les autorités fiscales peuvent exiger que le contribuable qui a son domicile
@@ -3669,12 +3712,6 @@ Le Service cantonal des contributions établit chaque année le décompte des
 parts respectives de la Confédération, des cantons, des communes et des paroisses.
 2
 Il répartit le montant payé par le débiteur de la prestation imposable au canton, à la commune et à la paroisse, après déduction de l'impôt fédéral direct.
-80
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 171 Décision
 1
 Le contribuable peut, jusqu'au 31 mars de l'année fiscale qui suit l'échéance
@@ -3684,11 +3721,19 @@ a) s'il conteste l'impôt à la source indiqué sur l'attestation mentionnée au
 articles 76 al. 1 let. d ou 88 al. 1, ou
 b) si l'employeur ne lui a pas remis l'attestation mentionnée aux articles 76
 al. 1 let. d ou 88 al. 1.
-2
+
+81
+
+631.1
+
+Impôts cantonaux directs – L
+
 Le débiteur de la prestation imposable peut, jusqu'au 31 mars de l'année fiscale qui suit l'échéance de la prestation, exiger que le Service cantonal des
 contributions rende une décision relative à l'existence et l'étendue de l'assujettissement.
 3
 Il est tenu d'opérer la retenue de l'impôt jusqu'à l'entrée en force de la décision.
+2
+
 Art. 172 Paiement complémentaire et restitution d'impôt
 1
 Si le débiteur de la prestation imposable n'a pas opéré la retenue d'impôt ou
@@ -3707,13 +3752,6 @@ Le contribuable ou le débiteur de la prestation imposable peut déposer une
 réclamation contre une décision en matière d'impôt à la source.
 2
 La décision sur réclamation peut faire l'objet d'un recours au Tribunal cantonal conformément aux articles 180 et suivants.
-
-81
-
-631.1
-
-Impôts cantonaux directs – L
-
 5.6
 
 Réclamation
@@ -3726,6 +3764,13 @@ Le Service cantonal des contributions est l'autorité de réclamation.
 3
 Le contribuable et le conseil communal concerné ont qualité pour former
 une réclamation.
+
+82
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 175 Conditions générales / Délais
 1
 Le contribuable peut adresser au Service cantonal des contributions une réclamation écrite, dans les trente jours à compter de la notification de la déci sion de taxation. La réclamation déposée contre une autre décision doit en
@@ -3754,13 +3799,6 @@ Art. 177 Réclamation contre une décision de taxation – Effet suspensif
 1
 La réclamation du contribuable suspend l'exigibilité de la créance mais non
 le cours des intérêts.
-
-82
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 178
 
 Réclamation contre une décision de taxation – Procédure de réclamation
@@ -3775,6 +3813,12 @@ Lorsque le Service cantonal des contributions envisage une modification de
 la décision au détriment du contribuable, il l'en avise et lui fixe un délai pour
 présenter ses observations et produire éventuellement de nouveaux moyens
 de preuve.
+83
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 179 Décision
 1
 Le Service cantonal des contributions prend, après enquête, une décision sur
@@ -3786,7 +3830,8 @@ dernier.
 3
 La décision, brièvement motivée avec indication des voies de droit, est notifiée par écrit au contribuable et au conseil communal concerné.
 4
-La procédure de réclamation est gratuite. Toutefois, l'article 155 al. 2 est applicable par analogie.
+La procédure de réclamation est gratuite. Toutefois, l'article 218a al. 2 est
+applicable par analogie.
 5.7
 
 Procédure de recours
@@ -3808,24 +3853,24 @@ des motifs de recours.
 Art. 181 Recours du conseil communal
 1
 Le conseil communal a qualité pour former recours au Tribunal cantonal.
-83
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 Le recours écrit contre la décision sur réclamation doit être déposé dans les
 trente jours à compter de la notification de la décision au contribuable. Les
 conditions formelles contenues à l'article 180 al. 2 sont applicables par analogie au recours déposé par le conseil communal.
 3
 Une copie du mémoire de recours est communiquée au contribuable, auquel
 un délai est fixé pour présenter ses observations.
-2
-
 Art. 182 Procédure
 1
 La procédure de recours est régie par le code de procédure et de juridiction
 administrative, sous réserve des dispositions qui suivent.
+
+84
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 183 Effet suspensif
 1
 Le recours du contribuable suspend l'exigibilité de la créance mais non le
@@ -3854,13 +3899,6 @@ dont l'amende contestée est inférieure ou égale à 600 francs.
 Art. 187 Notification
 1
 La décision sur recours du Tribunal cantonal motivée par écrit est communiquée au contribuable, à l'autorité de taxation et au conseil communal recourant.
-
-84
-
-631.1
-
-Impôts cantonaux directs – L
-
 5.8
 5.8.1
 
@@ -3872,7 +3910,16 @@ Art. 188 Motifs
 Une décision entrée en force peut être révisée en faveur du contribuable, sur
 sa demande ou d'office:
 a) lorsque des faits importants ou des preuves concluantes sont découverts;
-b) lorsque l'autorité qui a statué n'a pas tenu compte de faits importants ou
+
+85
+
+631.1
+
+Impôts cantonaux directs – L
+
+b)
+
+lorsque l'autorité qui a statué n'a pas tenu compte de faits importants ou
 de preuves concluantes qu'elle connaissait ou devait connaître ou qu'elle
 a violé de quelque autre manière l'une des règles essentielles de la procédure;
 c) lorsqu'un crime ou un délit a influé sur la décision.
@@ -3898,13 +3945,6 @@ Au surplus, les dispositions relatives à la procédure suivie lors de la décis
 5
 La décision sur révision a force obligatoire dans la même mesure pour les
 impôts communaux et ecclésiastiques.
-
-85
-
-631.1
-
-Impôts cantonaux directs – L
-
 5.8.2 Correction d'erreurs de calcul et de transcription
 Art. 191
 1
@@ -3914,6 +3954,13 @@ suivent la notification par l'autorité qui les a commises.
 2
 La correction de l'erreur ou le refus d'y procéder peuvent être attaqués par
 les mêmes voies de droit que la décision.
+
+86
+
+631.1
+
+Impôts cantonaux directs – L
+
 5.8.3
 
 Rappel d'impôt
@@ -3945,13 +3992,7 @@ Art. 194 Procédure de rappel d'impôt
 1
 Le contribuable est avisé par écrit de l'ouverture d'une procédure en rappel
 d'impôt.
-
-86
-
-631.1
-
-Impôts cantonaux directs – L
-
+1bis
 Si, au moment de l'ouverture de la procédure en rappel d'impôt, aucune
 procédure pénale pour soustraction d'impôt n'est ouverte ni pendante ni ne
 peut être exclue d'emblée, le contribuable sera avisé qu'une procédure pénale
@@ -3964,9 +4005,15 @@ Les frais de mesures d'instruction peuvent être mis à la charge du contribuabl
 4
 Au surplus, les dispositions concernant les principes généraux de procédure,
 les procédures de taxation et de recours s'appliquent par analogie.
-5
+
+87
+
+631.1
+
+Impôts cantonaux directs – L
+
 La décision a force obligatoire dans la même mesure pour les impôts communaux et ecclésiastiques.
-1bis
+5
 
 Art. 194a Rappel d'impôt simplifié pour les héritiers
 1
@@ -3996,13 +4043,6 @@ Un inventaire officiel est établi dans les deux semaines qui suivent le décès
 du contribuable.
 2
 Aucun inventaire n'est établi lorsque les circonstances permettent de présumer que le défunt n'a pas laissé de fortune.
-
-87
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 196 Objet de l'inventaire
 1
 L'inventaire comprend la fortune du défunt, celle de son conjoint vivant en
@@ -4014,8 +4054,15 @@ Art. 197 Procédure – Mesures conservatoires
 1
 Les héritiers et les personnes qui administrent ou ont la garde des biens successoraux ne peuvent pas en disposer avant l'inventaire sans l'assentiment de
 l'autorité compétente.
-2
+88
+
+631.1
+
+Impôts cantonaux directs – L
+
 Afin d'assurer l'exactitude de l'inventaire, l'autorité compétente peut ordonner l'apposition immédiate de scellés.
+2
+
 Art. 198 Procédure – Obligations de collaborer
 1
 Les héritiers, les représentants légaux d'héritiers, l'administrateur de la succession et l'exécuteur testamentaire doivent:
@@ -4035,13 +4082,6 @@ informer l'autorité compétente dans les dix jours.
 4
 Au moins un des héritiers ayant l'exercice des droits civils et le représentant
 légal des héritiers mineurs ou sous curatelle de portée générale ou le mandataire pour cause d'inaptitude doivent assister à l'inventaire.
-
-88
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 199
 
 Procédure – Obligations de renseigner et de délivrer des attestations
@@ -4061,7 +4101,12 @@ Art. 200 Autorités
 L'inventaire est établi et les scellés apposés par l'autorité compétente du lieu
 où, au regard du droit fiscal, le défunt avait son dernier domicile ou se trouvait en séjour au moment de son décès ou du lieu où il possédait des éléments
 imposables.
-2
+89
+
+631.1
+
+Impôts cantonaux directs – L
+
 Lorsque l'inventaire est ordonné par l'autorité de protection de l'adulte ou le
 juge, une copie doit en être communiquée à l'autorité compétente. Celle-ci
 peut reprendre cet inventaire tel quel ou, s'il y a lieu, ordonner qu'il soit com plété.
@@ -4073,10 +4118,14 @@ dernier domicile ou se trouvait en séjour au moment de son décès.
 Le Conseil d'Etat arrête les dispositions d'exécution de la présente section,
 relatives notamment à l'autorité compétente pour dresser l'inventaire, la procédure d'établissement de l'inventaire ainsi que les rapports entre l'inventaire
 fiscal et l'inventaire prévu par le droit civil.
+2
+
 5.10
-5.10.1
 
 Perception de l'impôt et garantie
+
+5.10.1
+
 Echéance
 
 Art. 201 Termes
@@ -4086,13 +4135,7 @@ des acomptes de l'impôt sur le revenu, la fortune, le bénéfice et le capital.
 peut déléguer au Service cantonal des contributions la compétence de fixer
 certaines échéances. Le terme général d'échéance n'est pas subordonné à une
 facturation.
-
-89
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 Sont notamment échus dès la notification de la décision de taxation:
 a) l'impôt sur les prestations en capital provenant de la prévoyance;
 b) l'impôt sur les gains immobiliers;
@@ -4105,15 +4148,23 @@ des dispositions en vue de son départ;
 b) lors de la réquisition de la radiation du registre du commerce d'une personne morale assujettie à l'impôt;
 c) dès qu'un contribuable sans domicile en Suisse cesse d'avoir une entreprise ou une participation à une entreprise sise dans le canton, un établissement stable situé dans le canton, un immeuble sis dans le canton
 ou une créance garantie par un immeuble sis dans le canton;
-d) lors de l'ouverture de la faillite du contribuable;
-e) au décès du contribuable.
-4
+d)
+e)
+
+lors de l'ouverture de la faillite du contribuable;
+au décès du contribuable.
+90
+
+631.1
+
+Impôts cantonaux directs – L
+
 Les termes d'échéance prévus sont maintenus, même si le contribuable n'a
 reçu qu'un calcul provisoire de l'impôt ou qu'il ait déposé une réclamation ou
 un recours contre la taxation ou le décompte final.
 5
 Le Conseil d'Etat arrête les dispositions d'exécution de la présente section.
-2
+4
 
 Art. 202 Portée de l'échéance
 1
@@ -4132,13 +4183,6 @@ Art. 203 Autorité de perception
 1
 Le Service cantonal des contributions pourvoit à l'encaissement de tous les
 impôts cantonaux, des amendes et des frais perçus en application de la présente loi.
-
-90
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 204
 
 Perception des impôts périodiques – Obligation de payer des
@@ -4162,6 +4206,13 @@ en faveur de l'Etat.
 6
 Sur les acomptes payés de manière anticipée, un intérêt rémunératoire est
 bonifié au contribuable.
+
+91
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 205 Perception des impôts périodiques – Décompte final
 1
 Lorsque la taxation est effectuée, un décompte final est notifié au contribuable.
@@ -4184,16 +4235,7 @@ La Direction fixe les taux des intérêts suivants:
 a) intérêts rémunératoires sur les acomptes payés de manière anticipée;
 b) intérêts moratoires sur les acomptes impayés ou payés tardivement;
 c) intérêts rémunératoires sur les montants payés en trop;
-
-91
-
-631.1
-
-Impôts cantonaux directs – L
-
-d)
-
-intérêts compensatoires sur les impôts non payés au terme général
+d) intérêts compensatoires sur les impôts non payés au terme général
 d'échéance de l'impôt;
 e) intérêts moratoires sur le décompte final acquitté tardivement.
 2
@@ -4212,6 +4254,13 @@ Les montants qui ne sont pas acquittés dans les délais portent intérêts mora
 Les montants payés qui ne sont toutefois pas dus d'après une taxation ou
 une décision exécutoire sont remboursés au contribuable avec bonification
 d'un intérêt conformément aux conditions fixées par la Direction.
+
+92
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 208 Perception de l'impôt à la source
 1
 L'impôt à la source est échu aux termes fixés par le Conseil d'Etat.
@@ -4231,13 +4280,6 @@ doivent être remboursés à des époux vivant en ménage commun, chaque
 Lorsque des montants d'impôt perçus auprès de contribuables mariés vivant
 en ménage commun doivent être remboursés après leur divorce ou leur séparation de droit ou de fait, le remboursement intervient par moitié à chacun des
 époux.
-
-92
-
-631.1
-
-Impôts cantonaux directs – L
-
 5.10.3
 
 Recouvrement de l'impôt
@@ -4261,12 +4303,20 @@ Si le paiement, dans le délai prescrit, de l'impôt, des intérêts et des frai
 conséquences très dures pour le débiteur, l'autorité de perception peut prolonger le délai de paiement ou autoriser un paiement échelonné.
 2
 Les facilités de paiement peuvent être subordonnées à l'obtention de garanties appropriées.
-3
+
+93
+
+631.1
+
+Impôts cantonaux directs – L
+
 Les facilités de paiement qui ont été accordées sont révoquées lorsque les
 circonstances qui justifiaient leur octroi n'existent plus ou que les conditions
 auxquelles elles sont subordonnées ne sont plus remplies.
 4
 Les décisions concernant les facilités de paiement ne peuvent être contestées au moyen des voies de droit ordinaires.
+3
+
 Art. 212
 
 …
@@ -4282,13 +4332,6 @@ La demande de restitution doit être adressée au Service cantonal des contribut
 paiement a eu lieu. Le rejet de la demande de restitution ouvre les mêmes
 voies de droit qu'une décision de taxation. Le droit à la restitution s'éteint dix
 ans après la fin de l'année au cours de laquelle a eu lieu le paiement.
-
-93
-
-631.1
-
-Impôts cantonaux directs – L
-
 5.10.3a
 
 Remise de l'impôt
@@ -4309,6 +4352,13 @@ L'autorité de remise n'entre en matière que sur les demandes en remise dépos�
 fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite).
 5
 Dans les cas d'imposition à la source, seul le contribuable ou un représentant contractuel désigné par lui peut déposer une demande en remise.
+
+94
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 213b Autorité de remise et contenu de la demande
 1
 La Direction est l'autorité compétente pour les demandes de remise en matière d'impôt fédéral direct, d'impôts cantonaux, communaux et ecclésiastiques. Elle statue sur le préavis de l'autorité communale.
@@ -4328,13 +4378,6 @@ communal concerné peuvent s'opposer aux décisions rendues en matière de
 remise en adressant, dans les trente jours à compter de la notification de la
 décision attaquée, un recours au Tribunal cantonal. Les articles 180 à 187
 sont applicables par analogie.
-
-94
-
-631.1
-
-Impôts cantonaux directs – L
-
 5.10.4
 
 Garanties
@@ -4351,6 +4394,13 @@ La demande de sûretés est notifiée au contribuable par lettre recommandée.
 Elle est sujette à recours devant le Tribunal cantonal.
 4
 Le recours ne suspend pas l'exécution de la demande de sûretés.
+
+95
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 215 Séquestre
 1
 La demande de sûretés est assimilée à l'ordonnance de séquestre, au sens de
@@ -4368,13 +4418,6 @@ Art. 217 Hypothèque légale
 Les immeubles imposables sont grevés d'une hypothèque légale (art. 73
 LACC) qui garantit le paiement de l'impôt sur les gains immobiliers et les bénéfices immobiliers réalisés dans un délai de trois ans depuis le jour où l'aliénation a déployé ses effets juridiques. Cette hypothèque garantit également le
 paiement de l'impôt sur le revenu, la fortune et le bénéfice afférent aux immeubles de l'année courante et des deux années précédentes.
-
-95
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 218
 
 Sûretés en cas d'activité d'intermédiaire dans le commerce d'immeubles
@@ -4392,6 +4435,12 @@ frais.
 Le contribuable, ou toute autre personne astreinte à fournir des renseignements, supporte également les frais:
 a) qu'il a provoqués par un comportement téméraire, abusif, coupable ou
 inutile;
+96
+
+631.1
+
+Impôts cantonaux directs – L
+
 b) qui excèdent le cadre ordinaire de la procédure.
 3
 Le Service cantonal des contributions perçoit en outre un émolument lorsqu'il perçoit des impôts pour les communes et les paroisses.
@@ -4416,15 +4465,7 @@ Sera puni de l'amende celui qui, malgré sommation, enfreint intentionnellement 
 loi ou d'une mesure prise en application de celle-ci, notamment:
 a) en ne déposant pas une déclaration d'impôt ou les annexes qui doivent
 l'accompagner;
-96
-
-631.1
-
-Impôts cantonaux directs – L
-
-b)
-
-en ne fournissant pas les attestations, renseignements ou informations
+b) en ne fournissant pas les attestations, renseignements ou informations
 qu'il est tenu de donner;
 c) en ne s'acquittant pas des obligations qui lui incombent dans une procédure d'inventaire, en qualité d'héritier ou de tiers.
 2
@@ -4438,6 +4479,13 @@ Le contribuable qui n'a pas respecté une sommation et qui a été frappé de
 l'amende est à nouveau passible d'une amende, conformément à l'alinéa 1,
 lorsqu'il ne donne pas suite à la nouvelle sommation qui lui est faite. Les
 amendes cumulées ne peuvent pas dépasser 10'000 francs par période fiscale.
+
+97
+
+631.1
+
+Impôts cantonaux directs – L
+
 6.1.2
 
 Soustraction d'impôt
@@ -4463,12 +4511,6 @@ montant du rappel d'impôt;
 c) qu'il s'efforce d'acquitter le rappel d'impôt dû.
 4
 Pour toute dénonciation spontanée ultérieure, l'amende est réduite au cinquième de l'impôt soustrait si les conditions prévues à l'alinéa 3 sont remplies.
-97
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 221 Tentative de soustraction
 1
 Celui qui tente de se soustraire à l'impôt sera puni d'une amende.
@@ -4482,10 +4524,17 @@ le contribuable; en outre, il répond solidairement de l'impôt soustrait.
 2
 L'amende est de 10'000 francs au plus; elle est de 50'000 francs au plus dans
 les cas graves ou en cas de récidive.
-3
+98
+
+631.1
+
+Impôts cantonaux directs – L
+
 Lorsqu'une personne au sens de l'alinéa 1 se dénonce spontanément et pour
 la première fois et que les conditions prévues à l'article 220 al. 3 let. a et b
 sont remplies, il est renoncé à la poursuite pénale, et la responsabilité solidaire est supprimée.
+3
+
 Art. 223
 
 Dissimulation ou distraction de biens successoraux dans une procédure d'inventaire
@@ -4507,13 +4556,6 @@ spontanée non punissable), à condition:
 a) qu'aucune autorité fiscale n'ait connaissance de l'infraction;
 b) que la personne concernée collabore sans réserve avec l'administration
 pour corriger l'inventaire.
-
-98
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 224 Responsabilité des héritiers
 1
 Les héritiers répondent solidairement, jusqu'à concurrence de leurs parts héréditaires, des rappels d'impôt et des impôts soustraits dus par le défunt.
@@ -4522,6 +4564,13 @@ Art. 225 Responsabilité des époux en cas de soustraction
 Le contribuable marié qui vit en ménage commun avec son conjoint ne répond que de la soustraction des éléments imposables qui lui sont propres.
 L'article 222 est réservé. Le seul fait de contresigner la déclaration d'impôt
 commune n'est pas constitutif d'une infraction au sens de l'article 222.
+
+99
+
+631.1
+
+Impôts cantonaux directs – L
+
 6.1.3
 
 Personnes morales
@@ -4554,16 +4603,7 @@ c) qu'elle s'efforce d'acquitter le rappel d'impôt dû.
 La dénonciation spontanée non punissable peut également être déposée:
 a) après une modification de la raison sociale ou un déplacement du siège
 à l'intérieur du territoire suisse;
-
-99
-
-631.1
-
-Impôts cantonaux directs – L
-
-b)
-
-après une transformation au sens des articles 53 à 68 de la loi fédérale
+b) après une transformation au sens des articles 53 à 68 de la loi fédérale
 du 3 octobre 2003 sur la fusion (LFus), par la nouvelle personne morale, en ce qui concerne les soustractions d'impôt commises avant la
 transformation;
 c) après une absorption (art. 3 al. 1 let. a LFus) ou une scission (art. 29 let.
@@ -4574,7 +4614,13 @@ La dénonciation spontanée non punissable doit être déposée par les organes
 ou les représentants de la personne morale. La responsabilité solidaire de ces
 organes ou de ces représentants est supprimée et il est renoncé à la poursuite
 pénale.
-4
+
+100
+
+631.1
+
+Impôts cantonaux directs – L
+
 Lorsque d'anciens membres des organes ou d'anciens représentants de la
 personne morale dénoncent pour la première fois une soustraction d'impôt
 dont aucune autorité fiscale n'a connaissance, il est renoncé à la poursuite pénale de la personne morale ainsi que de tous les membres et représentants anciens ou actuels. Leur responsabilité solidaire est supprimée.
@@ -4584,6 +4630,8 @@ remplies.
 6
 Lorsqu'une personne morale cesse d'être assujettie à l'impôt en Suisse, elle
 ne peut plus déposer de dénonciation spontanée.
+4
+
 6.1.4
 
 Procédure
@@ -4598,13 +4646,7 @@ Art. 228 En cas de soustraction d'impôt
 1
 L'ouverture d'une procédure pénale pour soustraction d'impôt est communiquée par écrit à la personne concernée. Celle-ci est invitée à s'exprimer sur
 les griefs retenus à son encontre et informée de son droit de refuser de déposer et de collaborer.
-
-100
-
-631.1
-
-Impôts cantonaux directs – L
-
+1bis
 Les moyens de preuve rassemblés dans le cadre de la procédure en rappel
 d'impôt ne peuvent être utilisés dans la procédure pénale pour soustraction
 d'impôt que s'ils n'ont été rassemblés ni sous la menace d'une taxation d'office
@@ -4617,7 +4659,12 @@ comptable, rapports d'experts, etc.) sont, en principe, à la charge de la perso
 mis à la charge de la personne qui a obtenu un non-lieu lorsque, en raison de
 son comportement fautif, elle a amené l'autorité fiscale à entreprendre la
 poursuite pénale ou qu'elle a considérablement compliqué ou ralenti l'instruction.
-1bis
+
+101
+
+631.1
+
+Impôts cantonaux directs – L
 
 6.1.5
 
@@ -4643,16 +4690,9 @@ La prescription ne court plus si une décision a été rendue par l'autorité ca
 Perception et prescription des amendes et des frais
 
 Art. 230
-1
 Les amendes et les frais résultant de la procédure pénale sont perçus selon
 les dispositions des articles 207 et 210 à 217.
-
-101
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 La perception des amendes et des frais se prescrit par cinq ans à compter de
 l'entrée en force de la taxation.
 3
@@ -4661,7 +4701,13 @@ al. 2 et 3.
 4
 La prescription est acquise dans tous les cas dix ans après la fin de l'année
 au cours de laquelle les impôts ont été fixés définitivement.
-2
+1
+
+102
+
+631.1
+
+Impôts cantonaux directs – L
 
 6.2
 
@@ -4697,13 +4743,6 @@ Art. 233 Procédure
 1
 La poursuite et le jugement des délits fiscaux ont lieu conformément à la loi
 sur la justice.
-
-102
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 234 Prescription de la poursuite pénale
 1
 La poursuite pénale des délits fiscaux se prescrit par quinze ans à compter
@@ -4713,9 +4752,16 @@ La prescription ne court plus si un jugement de première instance a été ren d
 Art. 235 Code pénal suisse
 1
 Les dispositions générales du code pénal suisse sont applicables, sous réserve des prescriptions contraires de la présente loi.
-2
+103
+
+631.1
+
+Impôts cantonaux directs – L
+
 L'article 49 du code pénal suisse n'est applicable qu'aux peines privatives de
 liberté.
+2
+
 7
 
 Relations intercantonales
@@ -4743,13 +4789,6 @@ Passage à la taxation annuelle des personnes physiques – Contribuables concer
 Les règles relatives au passage à la taxation annuelle des personnes physiques visent les contribuables qui sont assujettis à l'impôt dans le canton au
 début de l'année 2001 et qui ont également été assujettis à l'impôt lors de la
 période fiscale 1999/2000.
-
-103
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 239
 
 Passage à la taxation annuelle des personnes physiques – Impôts
@@ -4767,7 +4806,12 @@ Les revenus extraordinaires réalisés durant les années 1999 et 2000 ou lors
 d'un exercice clos au cours de cette période sont soumis à un impôt annuel
 entier, au taux applicable à ces seuls revenus, pour l'année fiscale où ils ont
 été acquis.
-2
+104
+
+631.1
+
+Impôts cantonaux directs – L
+
 Sont en particulier considérés comme des revenus extraordinaires les revenus non périodiques de fortune tels que les revenus provenant de l'aliénation
 ou du remboursement d'obligations à intérêt unique prédominant et les dividendes de substance, les gains de loterie, les prestations en capital soumises à
 l'impôt ordinaire et les revenus extraordinaires provenant de l'activité lucrative indépendante tels que les bénéfices en capital réalisés, les réévaluations
@@ -4779,6 +4823,8 @@ L'imposition distincte, selon l'article 46 de l'ancienne loi sur les impôts can
 4
 Ne sont pas imposés les revenus extraordinaires qui étaient exemptés selon
 l'ancien droit.
+2
+
 Art. 241
 
 Passage à la taxation annuelle des personnes physiques – Procédure de taxation des revenus extraordinaires
@@ -4793,18 +4839,10 @@ personnelle déterminante est celle du 1er janvier de chacune des années respec
 Les déductions sociales ne sont pas autorisées. Les charges extraordinaires
 ne sont pas portées en déduction des revenus extraordinaires. Seules les
 charges qui sont en rapport immédiat avec l'acquisition des revenus extraordinaires peuvent être déduites.
-
-104
-
-631.1
-
-Impôts cantonaux directs – L
-
+4
 En cas de taxation intermédiaire ou de début d'assujettissement en 1999 ou
 2000, les revenus extraordinaires sont imposés conformément à l'article 240.
 Les charges extraordinaires sont en revanche déduites conformément à l'article 242.
-4
-
 Art. 242
 
 Passage à la taxation annuelle des personnes physiques –
@@ -4816,7 +4854,13 @@ cas d'assujettissement dans le canton au 1er janvier 2001; les taxations déjà
 entrées en force sont révisées en faveur du contribuable conformément aux
 articles 188 et suivants. Le dépôt de la déclaration d'impôt vaut demande en
 révision.
-2
+
+105
+
+631.1
+
+Impôts cantonaux directs – L
+
 Sont considérés comme des charges extraordinaires:
 a) les frais d'entretien d'immeubles, dans la mesure où ils excèdent chaque
 année le montant de la déduction forfaitaire;
@@ -4826,6 +4870,8 @@ reconversion professionnels, dans la mesure où ils dépassent les frais
 déjà pris en compte.
 3
 Les déductions sont accordées sur la base de la date du paiement.
+2
+
 Art. 243
 
 Passage à la taxation annuelle des personnes physiques – Déclaration d'impôt
@@ -4840,13 +4886,6 @@ A cette occasion, le contribuable doit déclarer ses revenus extraordinaires.
 3
 En règle générale, la formule de déclaration d'impôt pour la période fiscale
 de l'année de passage à la taxation annuelle (2001) doit être déposée en 2002.
-
-105
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 244 Bénéfices en capital des sociétés de participation
 1
 Les bénéfices en capital provenant de participations, le produit de la vente
@@ -4856,7 +4895,13 @@ rendement net au sens de l'article 112 al. 1 si la société de capitaux ou la s
 2
 Pour les participations détenues avant le 1er janvier 2000, les valeurs déterminantes pour l'impôt sur le bénéfice, au début de l'exercice commercial qui
 est clos pendant l'année civile 2000, sont considérées comme coût d'investissement (art. 104 al. 4 et 112 al. 5 let. a).
-3
+
+106
+
+631.1
+
+Impôts cantonaux directs – L
+
 Si une société de capitaux ou une société coopérative transfère une participation qu'elle détenait avant le 1er janvier 2000 à une société du même
 groupe sise à l'étranger et que cette participation soit égale à 20 % au moins
 du capital-actions ou du capital social d'une autre société, la différence entre
@@ -4876,17 +4921,14 @@ vote dans la société étrangère.
 5
 Si l'exercice commercial se termine après l'entrée en vigueur de la présente
 loi, l'impôt sur le bénéfice est fixé pour cet exercice commercial selon le nouveau droit.
+3
+
 Art. 245 Liquidation de sociétés immobilières
 1
 L'impôt sur le bénéfice en capital réalisé lors du transfert d'un immeuble à
 l'actionnaire par une société immobilière fondée avant le 1er janvier 1995 est
 réduit de 75 % si la société est dissoute.
-106
-
-631.1
-
-Impôts cantonaux directs – L
-
+2
 L'impôt sur l'excédent de liquidation obtenu par l'actionnaire, lors du transfert d'un immeuble provenant d'une société immobilière fondée avant le 1er
 janvier 1995, est réduit de 75 % si la société est dissoute.
 3
@@ -4894,7 +4936,12 @@ La liquidation et la radiation de la société immobilière doivent intervenir a
 plus tard le 31 décembre 2003.
 4
 Si l'immeuble est revendu dans les deux ans qui suivent son transfert à l'actionnaire, la réduction accordée en vertu de l'alinéa 2 est rappelée en application des articles 192 et suivants.
-2
+
+107
+
+631.1
+
+Impôts cantonaux directs – L
 
 Art. 246 Réciprocité intercantonale
 1
@@ -4925,13 +4972,6 @@ Art. 248b Disposition transitoire relative à la modification du 8 octobre
 1
 Pour les personnes physiques qui sont imposées d'après la dépense au moment de l'entrée en vigueur de la modification du 8 octobre 2013, l'ancienne
 teneur de l'article 14 est encore applicable jusqu'au 31 décembre 2020.
-
-107
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 248c Disposition transitoire relative à la modification du 15 décembre
 2015
 1
@@ -4940,6 +4980,13 @@ au moment de l'entrée en vigueur de la modification du 20 juin 2014 de la loi
 fédérale du 14 décembre 1990 sur l'impôt fédéral direct, sont pendantes devant la Commission fédérale de remise de l'impôt fédéral direct ou devant
 l'autorité cantonale compétente qui les transmet à cette Commission avec sa
 proposition.
+
+108
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 248d Disposition transitoire relative à la modification du 9 septembre
 2016
 1
@@ -4968,13 +5015,6 @@ Art. 250 Modifications – Loi sur les communes
 La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée
 comme il suit:
 ...
-
-108
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 251
 
 Modifications – Loi concernant les rapports entre les Eglises et
@@ -4988,6 +5028,12 @@ Art. 252 Modifications – Loi sur le registre foncier
 La loi du 28 février 1986 sur le registre foncier (RSF 214.5.1) est modifiée
 comme il suit:
 ...
+109
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 253 Modifications – Loi sur la mensuration cadastrale
 1
 La loi du 2 février 1988 sur la mensuration cadastrale (RSF 214.6.1) est modifiée comme il suit:
@@ -5017,12 +5063,6 @@ appartenant aux sociétés, associations et fondations
 La loi du 23 mai 1957 portant imposition spéciale des immeubles appartenant aux sociétés, associations et fondations (RSF 635.3.1) est modifiée
 comme il suit:
 ...
-109
-
-631.1
-
-Impôts cantonaux directs – L
-
 Art. 258 Modifications – Loi sur l'imposition des bateaux
 1
 La loi du 25 septembre 1974 sur l'imposition des bateaux (RSF 635.4.2) est
@@ -5035,6 +5075,12 @@ Modifications – Loi sur l'impôt destiné à compenser la diminution de l'aire
 La loi du 28 septembre 1993 sur l'impôt destiné à compenser la diminution
 de l'aire agricole (RSF 635.6.1) est modifiée comme il suit:
 ...
+110
+
+631.1
+
+Impôts cantonaux directs – L
+
 Art. 260 Modifications – Loi sur les allocations familiales
 1
 La loi du 26 septembre 1990 sur les allocations familiales (RSF 836.1) est
@@ -5051,10 +5097,10 @@ Art. 262 Exécution et entrée en vigueur
 Le Conseil d'Etat est chargé de l'exécution de la présente loi qui entre en vigueur le 1er janvier 2001.
 
 Approbation
-La modification du 08.09.2011 a été approuvée par le Département fédéral
-de justice et police le 21.12.2011.
+La modification du 08.09.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
-110
+111
 
 631.1
 
@@ -5066,6 +5112,10 @@ Elément touché
 
 06.06.2000
 22.08.2000
+22.08.2000
+22.08.2000
+12.06.2002
+12.06.2002
 12.06.2002
 14.11.2002
 14.11.2002
@@ -5078,6 +5128,24 @@ Elément touché
 14.11.2002
 14.11.2002
 14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
 11.09.2003
 11.09.2003
 11.09.2003
@@ -5085,84 +5153,62 @@ Elément touché
 11.09.2003
 11.09.2003
 11.09.2003
-05.11.2003
-18.11.2004
-18.11.2004
-18.11.2004
-18.11.2004
-18.11.2004
-21.06.2005
-21.06.2005
-15.11.2005
-26.06.2006
-26.06.2006
-06.10.2006
-06.10.2006
-06.10.2006
-03.11.2006
-03.11.2006
-03.11.2006
-03.11.2006
-03.11.2006
-03.11.2006
-03.11.2006
-03.11.2006
-03.11.2006
-14.11.2007
-14.11.2007
-14.11.2007
-14.11.2007
-14.11.2007
+11.09.2003
+11.09.2003
+11.09.2003
+11.09.2003
+11.09.2003
+11.09.2003
 
 Acte
 Art. 62
+Art. 62
+Art. 62
+Art. 37
+Art. 37
 Art. 37
 Art. 27
+Art. 27
+Art. 27
+Art. 33
+Art. 33
 Art. 33
 Art. 139
+Art. 139
+Art. 139
+Art. 206
+Art. 206
 Art. 206
 Art. 207
+Art. 207
+Art. 207
+Art. 208
+Art. 208
 Art. 208
 Art. 212
+Art. 212
+Art. 212
+Art. 213
+Art. 213
 Art. 213
 Art. 216
 Art. 216
+Art. 216
+Art. 216
 Art. 135
 Art. 34
+Art. 34
+Art. 34
 Art. 36
+Art. 36
+Art. 36
+Art. 37
+Art. 37
 Art. 37
 Art. 59
+Art. 59
+Art. 59
 Art. 62a
-Art. 68
-Art. 90
-Art. 135
-Art. 20
-Art. 34
-Art. 101
-Art. 103
-Art. 106
-Art. 36
-Art. 37
-Art. 37
-Art. 2a
-Art. 12
-Art. 231
-Art. 232
-Art. 235
-Art. 21
-Art. 21a
-Art. 34
-Art. 34a
-Art. 36
-Art. 97
-Art. 101
-Art. 150
-Art. 97
-Art. 173
-Art. 176
-Art. 180
-Art. 181
-Art. 187
 
 Type de
 modification
@@ -5184,281 +5230,11 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-111
-
-Entrée en
-vigueur
-01.01.2001
-01.01.2001
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2003
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-Source (ROF depuis 2002)
-BL/AGS 2000 f 267 / d 259
-FO/ABl 2000/34
-2002_050
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120 (f)
-2002_120 + 2003_156
-2003_112
-2003_112
-2003_112
-2003_112
-2003_112
-2003_112
-2003_112
-2003_156
-2004_140
-2004_140
-2004_140
-2004_140
-2004_140
-2005_066
-2005_066
-2005_115
-2006_058
-2006_058
-2006_120
-2006_120
-2006_120
-2006_138
-2006_138
-2006_138
-2006_138
-2006_138
-2006_138
-2006_138
-2006_138
-2006_138 (f)
-2007_107 + 2008_001
-2007_107 + 2008_001
-2007_107 + 2008_001
-2007_107 + 2008_001
-2007_107 + 2008_001
-
-631.1
-
-Impôts cantonaux directs – L
-Adoption
-
-Elément touché
-
-14.11.2007
-14.11.2007
-14.11.2007
-14.11.2007
-14.11.2007
-14.11.2007
-14.11.2007
-08.01.2008
-08.01.2008
-08.01.2008
-08.01.2008
-08.01.2008
-08.01.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-05.09.2008
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-06.10.2009
-
-Art. 214
-Art. 173
-Art. 176
-Art. 180
-Art. 181
-Art. 187
-Art. 214
-Art. 173
-Art. 176
-Art. 180
-Art. 181
-Art. 187
-Art. 214
-Art. 10
-Art. 16
-Art. 19
-Art. 19a
-Art. 19b
-Art. 20
-Art. 21
-Art. 34
-Art. 36
-Art. 37
-Art. 38a
-Art. 38b
-Art. 39
-Art. 41
-Art. 43
-Art. 61
-Art. 62
-Art. 71
-Art. 90
-Art. 97
-Art. 108
-Art. 114
-Art. 162
-Art. 194
-Art. 225
-Art. 228
-Art. 33
-Art. 36
-Art. 39
-Art. 84
-Art. 110
-Art. 113
-Art. 114
-Art. 121
-Art. 122
-Art. 130
-Art. 192
-Art. 194a
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
 modifié
 modifié
 modifié
@@ -5490,6 +5266,574 @@ introduit
 
 Entrée en
 vigueur
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+Source (ROF depuis 2002)
+BL/AGS 2000 f 267 / d 259
+FO/ABl 2000/34
+FO/ABl 2000/34
+FO/ABl 2000/34
+2002_050
+2002_050
+2002_050
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120 (f)
+2002_120 + 2003_156
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+
+631.1
+
+Impôts cantonaux directs – L
+Adoption
+
+Elément touché
+
+11.09.2003
+11.09.2003
+11.09.2003
+11.09.2003
+11.09.2003
+11.09.2003
+11.09.2003
+11.09.2003
+05.11.2003
+05.11.2003
+05.11.2003
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+18.11.2004
+21.06.2005
+21.06.2005
+21.06.2005
+21.06.2005
+21.06.2005
+21.06.2005
+15.11.2005
+15.11.2005
+15.11.2005
+26.06.2006
+26.06.2006
+26.06.2006
+26.06.2006
+26.06.2006
+26.06.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+03.11.2006
+
+Art. 62a
+Art. 62a
+Art. 68
+Art. 68
+Art. 68
+Art. 90
+Art. 90
+Art. 90
+Art. 135
+Art. 135
+Art. 135
+Art. 20
+Art. 20
+Art. 20
+Art. 34
+Art. 34
+Art. 34
+Art. 101
+Art. 101
+Art. 101
+Art. 103
+Art. 103
+Art. 103
+Art. 106
+Art. 106
+Art. 106
+Art. 36
+Art. 36
+Art. 36
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 2a
+Art. 2a
+Art. 2a
+Art. 12
+Art. 12
+Art. 12
+Art. 231
+Art. 231
+Art. 231
+Art. 232
+Art. 232
+Art. 232
+Art. 235
+Art. 235
+Art. 235
+Art. 21
+
+Type de
+modification
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+113
+
+Entrée en
+vigueur
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+
+Source (ROF depuis 2002)
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_112
+2003_156
+2003_156
+2003_156
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2004_140
+2005_066
+2005_066
+2005_066
+2005_066
+2005_066
+2005_066
+2005_115
+2005_115
+2005_115
+2006_058
+2006_058
+2006_058
+2006_058
+2006_058
+2006_058
+2006_120
+2006_120
+2006_120
+2006_120
+2006_120
+2006_120
+2006_120
+2006_120
+2006_120
+2006_138
+
+631.1
+
+Impôts cantonaux directs – L
+Adoption
+
+Elément touché
+
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+14.11.2007
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+08.01.2008
+
+Art. 21
+Art. 21
+Art. 21a
+Art. 21a
+Art. 21a
+Art. 34
+Art. 34
+Art. 34
+Art. 34a
+Art. 34a
+Art. 34a
+Art. 36
+Art. 36
+Art. 36
+Art. 97
+Art. 97
+Art. 97
+Art. 101
+Art. 101
+Art. 101
+Art. 150
+Art. 150
+Art. 150
+Art. 97
+Art. 173
+Art. 176
+Art. 180
+Art. 181
+Art. 187
+Art. 214
+Art. 173
+Art. 176
+Art. 180
+Art. 181
+Art. 187
+Art. 214
+Art. 173
+Art. 173
+Art. 173
+Art. 176
+Art. 176
+Art. 176
+Art. 180
+Art. 180
+Art. 180
+Art. 181
+Art. 181
+Art. 181
+Art. 187
+Art. 187
+Art. 187
+
+Type de
+modification
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+114
+
+Entrée en
+vigueur
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
 01.01.2008
 01.01.2008
 01.01.2008
@@ -5503,6 +5847,246 @@ vigueur
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+Source (ROF depuis 2002)
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138
+2006_138 (f)
+2007_107 + 2008_001
+2007_107 + 2008_001
+2007_107 + 2008_001
+2007_107 + 2008_001
+2007_107 + 2008_001
+2007_107 + 2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+
+631.1
+
+Impôts cantonaux directs – L
+Adoption
+
+Elément touché
+
+08.01.2008
+08.01.2008
+08.01.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+
+Art. 214
+Art. 214
+Art. 214
+Art. 10
+Art. 10
+Art. 10
+Art. 16
+Art. 16
+Art. 16
+Art. 19
+Art. 19
+Art. 19
+Art. 19a
+Art. 19a
+Art. 19a
+Art. 19b
+Art. 19b
+Art. 19b
+Art. 20
+Art. 20
+Art. 20
+Art. 21
+Art. 21
+Art. 21
+Art. 34
+Art. 34
+Art. 34
+Art. 36
+Art. 36
+Art. 36
+Art. 37
+Art. 37
+Art. 37
+Art. 38a
+Art. 38a
+Art. 38a
+Art. 38b
+Art. 38b
+Art. 38b
+Art. 39
+Art. 39
+Art. 39
+Art. 41
+Art. 41
+Art. 41
+Art. 43
+Art. 43
+Art. 43
+Art. 61
+Art. 61
+Art. 61
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+115
+
+Entrée en
+vigueur
+01.01.2008
+01.01.2008
+01.01.2008
 01.01.2009
 01.01.2009
 01.01.2009
@@ -5529,6 +6113,290 @@ vigueur
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+
+Source (ROF depuis 2002)
+2008_001
+2008_001
+2008_001
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+
+631.1
+
+Impôts cantonaux directs – L
+Adoption
+
+Elément touché
+
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+
+Art. 62
+Art. 62
+Art. 62
+Art. 71
+Art. 71
+Art. 71
+Art. 90
+Art. 90
+Art. 90
+Art. 97
+Art. 97
+Art. 97
+Art. 108
+Art. 108
+Art. 108
+Art. 114
+Art. 114
+Art. 114
+Art. 162
+Art. 162
+Art. 162
+Art. 194
+Art. 194
+Art. 194
+Art. 225
+Art. 225
+Art. 225
+Art. 228
+Art. 228
+Art. 228
+Art. 33
+Art. 33
+Art. 33
+Art. 36
+Art. 36
+Art. 36
+Art. 39
+Art. 39
+Art. 39
+Art. 84
+Art. 84
+Art. 84
+Art. 110
+Art. 110
+Art. 110
+Art. 113
+Art. 113
+Art. 113
+Art. 114
+Art. 114
+Art. 114
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+116
+
+Entrée en
+vigueur
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
@@ -5543,19 +6411,6 @@ vigueur
 01.01.2010
 
 Source (ROF depuis 2002)
-2007_107 + 2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
-2008_001
 2008_101
 2008_101
 2008_101
@@ -5582,6 +6437,19 @@ Source (ROF depuis 2002)
 2008_101
 2008_101
 2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
 2009_110
 2009_110
 2009_110
@@ -5610,6 +6478,41 @@ Elément touché
 06.10.2009
 06.10.2009
 06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+31.05.2010
+31.05.2010
+31.05.2010
+31.05.2010
 31.05.2010
 31.05.2010
 09.11.2010
@@ -5618,93 +6521,58 @@ Elément touché
 09.11.2010
 09.11.2010
 09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-09.11.2010
-16.11.2010
-08.09.2011
-10.02.2012
-15.06.2012
-15.06.2012
-15.06.2012
-15.06.2012
-15.06.2012
-06.07.2012
-06.07.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
 
-Art. 220
-Art. 222
-Art. 223
-Art. 226
-Art. 226a
-Art. 231
-Art. 232
-Art. 248a
-Art. 210
-Art. 233
-Art. 21
-Art. 31
-Art. 34
-Art. 36
-Art. 37
-Art. 40
-Art. 62
-Art. 62a
-Art. 97
-Art. 104
-Art. 106
-Art. 110
-Art. 111
-Art. 112
-Art. 113
-Art. 114
+Art. 121
+Art. 121
 Art. 121
 Art. 122
+Art. 122
+Art. 122
 Art. 130
-Art. 137
-Art. 217
-Art. 217
-Art. 66
-Art. 149
-Art. 198
-Art. 200
-Art. 66
-Art. 198
-Art. 198
-Art. 5
-Art. 18
-Art. 18a
-Art. 18b
-Art. 18c
-Art. 18d
-Art. 25
-Art. 59a
-Art. 72
-Art. 82
-Art. 86a
-Art. 88
+Art. 130
+Art. 130
+Art. 192
+Art. 192
+Art. 192
+Art. 194a
+Art. 194a
+Art. 194a
+Art. 220
+Art. 220
+Art. 220
+Art. 222
+Art. 222
+Art. 222
+Art. 223
+Art. 223
+Art. 223
+Art. 226
+Art. 226
+Art. 226
+Art. 226a
+Art. 226a
+Art. 226a
+Art. 231
+Art. 231
+Art. 231
+Art. 232
+Art. 232
+Art. 232
+Art. 248a
+Art. 248a
+Art. 248a
+Art. 210
+Art. 210
+Art. 210
+Art. 233
+Art. 233
+Art. 233
+Art. 21
+Art. 21
+Art. 21
+Art. 31
+Art. 31
+Art. 31
 
 Type de
 modification
@@ -5712,31 +6580,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
-modifié
-modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 modifié
@@ -5752,15 +6606,29 @@ modifié
 introduit
 introduit
 introduit
-introduit
-modifié
-introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
-113
+117
 
 Entrée en
 vigueur
@@ -5772,6 +6640,272 @@ vigueur
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Source (ROF depuis 2002)
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2010_066
+2010_066
+2010_066
+2010_066
+2010_066
+2010_066
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+
+631.1
+
+Impôts cantonaux directs – L
+Adoption
+
+Elément touché
+
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+
+Art. 34
+Art. 34
+Art. 34
+Art. 36
+Art. 36
+Art. 36
+Art. 37
+Art. 37
+Art. 37
+Art. 40
+Art. 40
+Art. 40
+Art. 62
+Art. 62
+Art. 62
+Art. 62a
+Art. 62a
+Art. 62a
+Art. 97
+Art. 97
+Art. 97
+Art. 104
+Art. 104
+Art. 104
+Art. 106
+Art. 106
+Art. 106
+Art. 110
+Art. 110
+Art. 110
+Art. 111
+Art. 111
+Art. 111
+Art. 112
+Art. 112
+Art. 112
+Art. 113
+Art. 113
+Art. 113
+Art. 114
+Art. 114
+Art. 114
+Art. 121
+Art. 121
+Art. 121
+Art. 122
+Art. 122
+Art. 122
+Art. 130
+Art. 130
+Art. 130
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+118
+
+Entrée en
+vigueur
 01.01.2011
 01.01.2011
 01.01.2011
@@ -5793,7 +6927,264 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Source (ROF depuis 2002)
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+2010_120
+
+631.1
+
+Impôts cantonaux directs – L
+Adoption
+
+Elément touché
+
+16.11.2010
+16.11.2010
+16.11.2010
+08.09.2011
+08.09.2011
+08.09.2011
+10.02.2012
+10.02.2012
+10.02.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+06.07.2012
+06.07.2012
+06.07.2012
+06.07.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+
+Art. 137
+Art. 137
+Art. 137
+Art. 217
+Art. 217
+Art. 217
+Art. 217
+Art. 217
+Art. 217
+Art. 66
+Art. 66
+Art. 66
+Art. 149
+Art. 149
+Art. 149
+Art. 198
+Art. 198
+Art. 198
+Art. 200
+Art. 200
+Art. 200
+Art. 66
+Art. 198
+Art. 198
+Art. 198
+Art. 198
+Art. 5
+Art. 5
+Art. 5
+Art. 18
+Art. 18
+Art. 18
+Art. 18a
+Art. 18a
+Art. 18a
+Art. 18b
+Art. 18b
+Art. 18b
+Art. 18c
+Art. 18c
+Art. 18c
+Art. 18d
+Art. 18d
+Art. 18d
+Art. 25
+Art. 25
+Art. 25
+Art. 59a
+Art. 59a
+Art. 59a
+Art. 72
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+
+119
+
+Entrée en
+vigueur
 01.07.2010
+01.07.2010
+01.07.2010
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2013
 01.01.2013
@@ -5815,47 +7206,72 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Source (ROF depuis 2002)
-2009_110
-2009_110
-2009_110
-2009_110
-2009_110
-2009_110
-2009_110
-2009_110
-2010_066
-2010_066
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
-2010_120
+2009_121
+2009_121
 2009_121
 2011_107
+2011_107
+2011_107
 2012_016
+2012_016
+2012_016
+2012_052
+2012_052
+2012_052
+2012_052
+2012_052
+2012_052
+2012_052
+2012_052
 2012_052
 2012_052
 2012_052
 2012_052
 2012_052 (d)
 2012_052a
+2012_052a
+2012_052a
 2012_052a (f)
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
 2012_105
 2012_105
 2012_105
@@ -5877,6 +7293,25 @@ Adoption
 Elément touché
 
 08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.10.2013
+08.10.2013
+08.10.2013
+08.10.2013
+08.10.2013
+08.10.2013
 08.10.2013
 08.10.2013
 08.10.2013
@@ -5885,6 +7320,22 @@ Elément touché
 14.11.2013
 14.11.2013
 14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+14.11.2013
+19.11.2014
+19.11.2014
+19.11.2014
+19.11.2014
+19.11.2014
+19.11.2014
 19.11.2014
 19.11.2014
 19.11.2014
@@ -5892,99 +7343,68 @@ Elément touché
 15.12.2015
 15.12.2015
 15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.03.2016
-15.03.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-11.10.2017
-11.10.2017
-11.10.2017
-11.10.2017
-11.10.2017
-11.10.2017
-11.10.2017
-11.10.2017
-11.10.2017
-11.10.2017
-22.03.2018
-22.03.2018
-22.03.2018
 
+Art. 72
+Art. 72
+Art. 82
+Art. 82
+Art. 82
+Art. 86a
+Art. 86a
+Art. 86a
+Art. 88
+Art. 88
+Art. 88
+Art. 162
+Art. 162
 Art. 162
 Art. 14
+Art. 14
+Art. 14
+Art. 37
+Art. 37
 Art. 37
 Art. 248b
+Art. 248b
+Art. 248b
+Art. 24
+Art. 24
 Art. 24
 Art. 25
+Art. 25
+Art. 25
+Art. 34
+Art. 34
 Art. 34
 Art. 41
+Art. 41
+Art. 41
+Art. 97
+Art. 97
 Art. 97
 Art. 25
+Art. 25
+Art. 25
 Art. 157
+Art. 157
+Art. 157
+Art. 158
+Art. 158
 Art. 158
 Art. 18
+Art. 18
+Art. 18
 Art. 27
-Art. 28
-Art. 29
-Art. 34
-Art. 35
-Art. 36
-Art. 101
-Art. 104
-Art. 158
-Art. 159
-Art. 212
-Section 5.10.3a
-Art. 213a
-Art. 213b
-Art. 213c
-Art. 213d
-Art. 248c
-Art. 48
-Art. 49
-Art. 229
-Art. 230
-Art. 231
-Art. 232
-Art. 234
-Art. 248d
-Art. 75
-Art. 87
-Art. 108a
-Art. 120a
-Art. 137
-Art. 150
-Art. 155
-Art. 157
-Section 5.11
-Art. 218a
-Art. 35 al. 1, e)
-Art. 190 al. 5
-Art. 194 al. 5
 
 Type de
 modification
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
 introduit
 modifié
 modifié
@@ -5998,17 +7418,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -6019,25 +7428,45 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 modifié
-introduit
-introduit
 modifié
 modifié
-abrogé
 modifié
-introduit
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 
-114
+120
 
 Entrée en
 vigueur
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2014
 01.01.2014
@@ -6047,6 +7476,28 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -6054,47 +7505,41 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2018
-01.01.2018
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2021
-01.01.2021
-01.01.2021
 
 Source (ROF depuis 2002)
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
 2012_105
 2013_083
 2013_083
 2013_083
+2013_083
+2013_083
+2013_083
+2013_083
+2013_083
+2013_083
+2013_111
+2013_111
+2013_111
+2013_111
+2013_111
+2013_111
+2013_111
+2013_111
+2013_111
+2013_111
 2013_111
 2013_111
 2013_111
@@ -6103,45 +7548,16 @@ Source (ROF depuis 2002)
 2014_084
 2014_084
 2014_084
+2014_084
+2014_084
+2014_084
+2014_084
+2014_084
+2014_084
 2015_147
 2015_147
 2015_147
 2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2015_147
-2016_050
-2016_050
-2016_119
-2016_119
-2016_119
-2016_119
-2016_119
-2016_119
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2017_085
-2018_021
-2018_021
-2018_021
 
 631.1
 
@@ -6150,6 +7566,559 @@ Adoption
 
 Elément touché
 
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.03.2016
+
+Art. 27
+Art. 27
+Art. 28
+Art. 28
+Art. 28
+Art. 29
+Art. 29
+Art. 29
+Art. 34
+Art. 34
+Art. 34
+Art. 35
+Art. 35
+Art. 35
+Art. 36
+Art. 36
+Art. 36
+Art. 101
+Art. 101
+Art. 101
+Art. 104
+Art. 104
+Art. 104
+Art. 158
+Art. 158
+Art. 158
+Art. 159
+Art. 159
+Art. 159
+Art. 212
+Art. 212
+Art. 212
+Section 5.10.3a
+Section 5.10.3a
+Section 5.10.3a
+Art. 213a
+Art. 213a
+Art. 213a
+Art. 213b
+Art. 213b
+Art. 213b
+Art. 213c
+Art. 213c
+Art. 213c
+Art. 213d
+Art. 213d
+Art. 213d
+Art. 248c
+Art. 248c
+Art. 248c
+Art. 48
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+
+121
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2018
+
+Source (ROF depuis 2002)
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2016_050
+
+631.1
+
+Impôts cantonaux directs – L
+Adoption
+
+Elément touché
+
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+
+Art. 48
+Art. 48
+Art. 49
+Art. 49
+Art. 49
+Art. 229
+Art. 229
+Art. 229
+Art. 230
+Art. 230
+Art. 230
+Art. 231
+Art. 231
+Art. 231
+Art. 232
+Art. 232
+Art. 232
+Art. 234
+Art. 234
+Art. 234
+Art. 248d
+Art. 248d
+Art. 248d
+Art. 75
+Art. 75
+Art. 75
+Art. 87
+Art. 87
+Art. 87
+Art. 108a
+Art. 108a
+Art. 108a
+Art. 120a
+Art. 120a
+Art. 120a
+Art. 137
+Art. 137
+Art. 137
+Art. 150
+Art. 150
+Art. 150
+Art. 155
+Art. 155
+Art. 155
+Art. 157
+Art. 157
+Art. 157
+Section 5.11
+Section 5.11
+Section 5.11
+Art. 218a
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+
+122
+
+Entrée en
+vigueur
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Source (ROF depuis 2002)
+2016_050
+2016_050
+2016_050
+2016_050
+2016_050
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2016_119
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+
+631.1
+
+Impôts cantonaux directs – L
+Adoption
+
+Elément touché
+
+11.10.2017
+11.10.2017
+22.03.2018
+22.03.2018
+22.03.2018
 22.03.2018
 07.11.2018
 07.11.2018
@@ -6196,12 +8165,12 @@ Elément touché
 13.12.2018
 13.12.2018
 13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
 
+Art. 218a
+Art. 218a
+Art. 35 al. 1, e)
+Art. 190 al. 5
+Art. 194 al. 5
 Art. 213b al. 1
 Art. 4 al. 1, d)
 Art. 5 al. 1, g)
@@ -6248,14 +8217,14 @@ Art. 114 al. 1
 Art. 117
 Art. 121 al. 1
 Art. 121 al. 2
-Art. 121 al. 3
-Art. 122 al. 1
-Art. 122 al. 3
-Art. 126 al. 1
-Section 4.5
 
 Type de
 modification
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -6302,16 +8271,16 @@ modifié
 abrogé
 modifié
 introduit
-introduit
-modifié
-introduit
-modifié
-abrogé
 
-115
+123
 
 Entrée en
 vigueur
+01.01.2018
+01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2021
 01.01.2019
 01.01.2019
@@ -6358,13 +8327,13 @@ vigueur
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
 
 Source (ROF depuis 2002)
+2017_085
+2017_085
+2018_021
+2018_021
+2018_021
 2018_021
 2018_099
 2018_099
@@ -6411,11 +8380,6 @@ Source (ROF depuis 2002)
 2018_124
 2018_124
 2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
 
 631.1
 
@@ -6430,17 +8394,17 @@ Elément touché
 13.12.2018
 13.12.2018
 13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
 21.11.2019
 21.11.2019
 21.11.2019
 21.11.2019
 21.11.2019
 21.11.2019
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
 16.10.2020
 16.10.2020
 16.10.2020
@@ -6476,6 +8440,11 @@ Elément touché
 16.10.2020
 16.10.2020
 
+Art. 121 al. 3
+Art. 122 al. 1
+Art. 122 al. 3
+Art. 126 al. 1
+Section 4.5
 Art. 127
 Art. 128
 Art. 129
@@ -6495,6 +8464,7 @@ Art. 61 al. 2
 Art. 62 al. 1
 Art. 62 al. 1a
 Art. 62 al. 2
+Art. 62 al. 3
 Art. 71
 Art. 71 al. 1
 Art. 71 al. 2
@@ -6521,15 +8491,14 @@ Section 3.2
 Art. 79
 Art. 80
 Art. 80 al. 1
-Art. 80 al. 2
-Art. 81 al. 3
-Art. 81 al. 3, a)
-Art. 81 al. 3, b)
-Art. 82 al. 1
-Art. 85
 
 Type de
 modification
+introduit
+modifié
+introduit
+modifié
+abrogé
 abrogé
 abrogé
 abrogé
@@ -6549,6 +8518,7 @@ modifié
 abrogé
 introduit
 modifié
+introduit
 titre modifié
 modifié
 modifié
@@ -6575,14 +8545,8 @@ modifié
 abrogé
 titre modifié
 modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-abrogé
 
-116
+124
 
 Entrée en
 vigueur
@@ -6598,6 +8562,11 @@ vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2021
 01.01.2021
 01.01.2021
@@ -6605,12 +8574,7 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+01.01.2022
 01.01.2021
 01.01.2021
 01.01.2021
@@ -6645,17 +8609,17 @@ Source (ROF depuis 2002)
 2018_124
 2018_124
 2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
 2019_091
 2019_091
 2019_091
 2019_091
 2019_091
 2019_091
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
 2020_140
 2020_140
 2020_140
@@ -6698,6 +8662,12 @@ Adoption
 
 Elément touché
 
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
 16.10.2020
 16.10.2020
 16.10.2020
@@ -6716,7 +8686,30 @@ Elément touché
 16.10.2020
 16.10.2020
 12.03.2021
+06.10.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
 
+Art. 80 al. 2
+Art. 81 al. 3
+Art. 81 al. 3, a)
+Art. 81 al. 3, b)
+Art. 82 al. 1
+Art. 85
 Art. 87 al. 1
 Art. 87 al. 2
 Art. 87 al. 3
@@ -6735,9 +8728,32 @@ Art. 171 al. 3
 Art. 172 al. 3
 Art. 158 al. 3
 Art. 61 al. 3
+Art. 147 al. 1
+Art. 28 al. 2, f)
+Art. 28 al. 3
+Art. 28 al. 3, a)
+Art. 28 al. 3, b)
+Art. 28 al. 3, c)
+Art. 28 al. 3, d)
+Art. 28 al. 4
+Art. 37 al. 6
+Art. 101 al. 1, f)
+Art. 101 al. 2
+Art. 101 al. 2, a)
+Art. 101 al. 2, b)
+Art. 101 al. 2, c)
+Art. 101 al. 2, d)
+Art. 101 al. 3
+Art. 179 al. 4
 
 Type de
 modification
+introduit
+modifié
+introduit
+introduit
+modifié
+abrogé
 modifié
 abrogé
 introduit
@@ -6756,6 +8772,23 @@ introduit
 introduit
 introduit
 abrogé
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
 
 Entrée en
 vigueur
@@ -6777,6 +8810,29 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -6784,32 +8840,15 @@ Entrée en
 vigueur
 01.01.2001
 01.01.2007
-01.01.2019
-01.01.2013
-01.01.2019
-01.01.2009
-01.01.2007
-01.01.2014
-01.01.2009
-01.01.2013
-01.01.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2020
-01.01.2005
-01.01.2009
-01.01.2020
-01.01.2007
-01.01.2009
-01.01.2011
 
 Source (ROF depuis 2002)
 
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
 2020_140
 2020_140
 2020_140
@@ -6828,122 +8867,331 @@ Source (ROF depuis 2002)
 2020_140
 2020_141
 2021_036
+2021_120
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2a
+
+Type de
+modification
+acte de base
+introduit
+
+Adoption
+06.06.2000
+26.06.2006
+
+125
+
+BL/AGS 2000 f 267 / d 259
+2006_058
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
+Art. 2a
+Art. 2a
 Art. 4 al. 1, d)
+Art. 5
+Art. 5
 Art. 5
 Art. 5 al. 1, g)
 Art. 10
+Art. 10
+Art. 10
+Art. 12
+Art. 12
 Art. 12
 Art. 14
+Art. 14
+Art. 14
+Art. 16
+Art. 16
 Art. 16
 Art. 18
 Art. 18
+Art. 18
+Art. 18
+Art. 18
+Art. 18
+Art. 18a
+Art. 18a
 Art. 18a
 Art. 18b
+Art. 18b
+Art. 18b
+Art. 18c
+Art. 18c
 Art. 18c
 Art. 18d
+Art. 18d
+Art. 18d
+Art. 19
+Art. 19
 Art. 19
 Art. 19a
+Art. 19a
+Art. 19a
+Art. 19b
+Art. 19b
 Art. 19b
 Art. 19b al. 1
+Art. 20
+Art. 20
+Art. 20
+Art. 20
+
+Type de
+modification
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+26.06.2006
+26.06.2006
+07.11.2018
+08.11.2012
+08.11.2012
+08.11.2012
+07.11.2018
+05.09.2008
+05.09.2008
+05.09.2008
+26.06.2006
+26.06.2006
+26.06.2006
+08.10.2013
+08.10.2013
+08.10.2013
+05.09.2008
+05.09.2008
+05.09.2008
+08.11.2012
+08.11.2012
+08.11.2012
+15.12.2015
+15.12.2015
+15.12.2015
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+08.11.2012
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+13.12.2018
+18.11.2004
+18.11.2004
+18.11.2004
+05.09.2008
+
+126
+
+Entrée en
+vigueur
+01.01.2007
+01.01.2007
+01.01.2019
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2019
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2020
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2009
+
+Source (ROF depuis 2002)
+2006_058
+2006_058
+2018_099
+2012_105
+2012_105
+2012_105
+2018_099
+2008_101
+2008_101
+2008_101
+2006_058
+2006_058
+2006_058
+2013_083
+2013_083
+2013_083
+2008_101
+2008_101
+2008_101
+2012_105
+2012_105
+2012_105
+2015_147
+2015_147
+2015_147
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2012_105
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+2018_124
+2004_140
+2004_140
+2004_140
+2008_101
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
 Art. 20
 Art. 20
 Art. 20a
 Art. 21
 Art. 21
 Art. 21
-
-Type de
-modification
-acte de base
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-
-Adoption
-06.06.2000
-26.06.2006
-07.11.2018
-08.11.2012
-07.11.2018
-05.09.2008
-26.06.2006
-08.10.2013
-05.09.2008
-08.11.2012
-15.12.2015
-08.11.2012
-08.11.2012
-08.11.2012
-08.11.2012
-05.09.2008
-05.09.2008
-05.09.2008
-13.12.2018
-18.11.2004
-05.09.2008
-13.12.2018
-03.11.2006
-05.09.2008
-09.11.2010
-
-117
-
-BL/AGS 2000 f 267 / d 259
-2006_058
-2018_099
-2012_105
-2018_099
-2008_101
-2006_058
-2013_083
-2008_101
-2012_105
-2015_147
-2012_105
-2012_105
-2012_105
-2012_105
-2008_101
-2008_101
-2008_101
-2018_124
-2004_140
-2008_101
-2018_124
-2006_138
-2008_101
-2010_120
-
-631.1
-
-Impôts cantonaux directs – L
-Elément touché
+Art. 21
+Art. 21
+Art. 21
+Art. 21
+Art. 21
+Art. 21
 Art. 21 al. 1bis
 Art. 21 al. 3
 Art. 21 al. 4
@@ -6951,9 +9199,19 @@ Art. 21 al. 5
 Art. 21 al. 6
 Art. 21 al. 7
 Art. 21a
+Art. 21a
+Art. 21a
 Art. 21a al. 1, b)
 Art. 24
+Art. 24
+Art. 24
 Art. 24 al. 1, e)
+Art. 25
+Art. 25
+Art. 25
+Art. 25
+Art. 25
+Art. 25
 Art. 25
 Art. 25
 Art. 25
@@ -6964,16 +9222,272 @@ Art. 25 al. 1, iter)
 Art. 25 al. 1, j)
 Art. 27
 Art. 27
+Art. 27
+Art. 27
+Art. 27
+Art. 27
 Art. 28
+Art. 28
+Art. 28
+Art. 28 al. 2, f)
+Art. 28 al. 3
+
+Type de
+modification
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+
+Adoption
+05.09.2008
+05.09.2008
+13.12.2018
+03.11.2006
+03.11.2006
+03.11.2006
+05.09.2008
+05.09.2008
+05.09.2008
+09.11.2010
+09.11.2010
+09.11.2010
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+03.11.2006
+03.11.2006
+03.11.2006
+13.12.2018
+14.11.2013
+14.11.2013
+14.11.2013
+07.11.2018
+08.11.2012
+08.11.2012
+08.11.2012
+14.11.2013
+14.11.2013
+14.11.2013
+19.11.2014
+19.11.2014
+19.11.2014
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+14.11.2002
+14.11.2002
+14.11.2002
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+03.11.2021
+03.11.2021
+
+127
+
+Entrée en
+vigueur
+01.01.2009
+01.01.2009
+01.01.2020
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2019
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
+2008_101
+2008_101
+2018_124
+2006_138
+2006_138
+2006_138
+2008_101
+2008_101
+2008_101
+2010_120
+2010_120
+2010_120
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2006_138
+2006_138
+2006_138
+2018_124
+2013_111
+2013_111
+2013_111
+2018_099
+2012_105
+2012_105
+2012_105
+2013_111
+2013_111
+2013_111
+2014_084
+2014_084
+2014_084
+2018_099
+2018_099
+2018_099
+2018_099
+2018_099
+2002_120
+2002_120
+2002_120
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2021_142
+2021_142
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
+Art. 28 al. 3, a)
+Art. 28 al. 3, b)
+Art. 28 al. 3, c)
+Art. 28 al. 3, d)
+Art. 28 al. 4
+Art. 29
+Art. 29
 Art. 29
 Art. 31
+Art. 31
+Art. 31
 Art. 32a
+Art. 33
+Art. 33
+Art. 33
+Art. 33
 Art. 33
 Art. 33
 Art. 33 al. 2
 Art. 33 al. 2a
 Art. 33 al. 4
 Art. 33 al. 5
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
+Art. 34
 Art. 34
 Art. 34
 Art. 34
@@ -6984,8 +9498,247 @@ Art. 34
 Art. 34 al. 3
 Art. 34 al. 4
 Art. 34a
+Art. 34a
+Art. 34a
 Art. 35
+Art. 35
+Art. 35
+
+Type de
+modification
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+
+Adoption
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+15.12.2015
+15.12.2015
+15.12.2015
+09.11.2010
+09.11.2010
+09.11.2010
+13.12.2018
+14.11.2002
+14.11.2002
+14.11.2002
+06.10.2009
+06.10.2009
+06.10.2009
+21.11.2019
+21.11.2019
+21.11.2019
+21.11.2019
+11.09.2003
+11.09.2003
+11.09.2003
+18.11.2004
+18.11.2004
+18.11.2004
+03.11.2006
+03.11.2006
+03.11.2006
+05.09.2008
+05.09.2008
+05.09.2008
+09.11.2010
+09.11.2010
+09.11.2010
+14.11.2013
+14.11.2013
+14.11.2013
+15.12.2015
+15.12.2015
+15.12.2015
+16.10.2020
+07.11.2018
+03.11.2006
+03.11.2006
+03.11.2006
+15.12.2015
+15.12.2015
+15.12.2015
+
+128
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2021
+01.01.2019
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+
+Source (ROF depuis 2002)
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2015_147
+2015_147
+2015_147
+2010_120
+2010_120
+2010_120
+2018_124
+2002_120
+2002_120
+2002_120
+2009_110
+2009_110
+2009_110
+2019_091
+2019_091
+2019_091
+2019_091
+2003_112
+2003_112
+2003_112
+2004_140
+2004_140
+2004_140
+2006_138
+2006_138
+2006_138
+2008_101
+2008_101
+2008_101
+2010_120
+2010_120
+2010_120
+2013_111
+2013_111
+2013_111
+2015_147
+2015_147
+2015_147
+2020_140
+2018_099
+2006_138
+2006_138
+2006_138
+2015_147
+2015_147
+2015_147
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
 Art. 35 al. 1, e)
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
+Art. 36
 Art. 36
 Art. 36
 Art. 36
@@ -6995,16 +9748,342 @@ Art. 36
 Art. 36
 Art. 36 al. 1, d)
 Art. 36 al. 2, a)
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37 al. 6
+Art. 38a
+Art. 38a
+Art. 38a
+Art. 38b
+Art. 38b
 
 Type de
 modification
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
 introduit
 introduit
+
+Adoption
+22.03.2018
+11.09.2003
+11.09.2003
+11.09.2003
+21.06.2005
+21.06.2005
+21.06.2005
+03.11.2006
+03.11.2006
+03.11.2006
+05.09.2008
+05.09.2008
+05.09.2008
+06.10.2009
+06.10.2009
+06.10.2009
+09.11.2010
+09.11.2010
+09.11.2010
+15.12.2015
+15.12.2015
+15.12.2015
+21.11.2019
+16.10.2020
+12.06.2002
+12.06.2002
+12.06.2002
+11.09.2003
+11.09.2003
+11.09.2003
+21.06.2005
+21.06.2005
+21.06.2005
+15.11.2005
+15.11.2005
+15.11.2005
+05.09.2008
+05.09.2008
+05.09.2008
+09.11.2010
+09.11.2010
+09.11.2010
+08.10.2013
+08.10.2013
+08.10.2013
+03.11.2021
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+
+129
+
+Entrée en
+vigueur
+01.01.2021
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2020
+01.01.2021
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2022
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+
+Source (ROF depuis 2002)
+2018_021
+2003_112
+2003_112
+2003_112
+2005_066
+2005_066
+2005_066
+2006_138
+2006_138
+2006_138
+2008_101
+2008_101
+2008_101
+2009_110
+2009_110
+2009_110
+2010_120
+2010_120
+2010_120
+2015_147
+2015_147
+2015_147
+2019_091
+2020_140
+2002_050
+2002_050
+2002_050
+2003_112
+2003_112
+2003_112
+2005_066
+2005_066
+2005_066
+2005_115
+2005_115
+2005_115
+2008_101
+2008_101
+2008_101
+2010_120
+2010_120
+2010_120
+2013_083
+2013_083
+2013_083
+2021_142
+2008_101
+2008_101
+2008_101
+2008_101
+2008_101
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
+Art. 38b
+Art. 39
+Art. 39
+Art. 39
+Art. 39
+Art. 39
+Art. 39
+Art. 40
+Art. 40
+Art. 40
+Art. 41
+Art. 41
+Art. 41
+Art. 41
+Art. 41
+Art. 41
+Art. 43
+Art. 43
+Art. 43
+Art. 48
+Art. 48
+Art. 48
+Art. 49
+Art. 49
+Art. 49
+Art. 59
+Art. 59
+Art. 59
+Art. 59a
+Art. 59a
+Art. 59a
+Art. 61
+Art. 61
+Art. 61
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 61 al. 3
+Art. 62
+Art. 62
+Art. 62
+Art. 62
+Art. 62
+Art. 62
+Art. 62
+Art. 62
+Art. 62
+Art. 62 al. 1
+Art. 62 al. 1a
+Art. 62 al. 2
+Art. 62 al. 3
+Art. 62a
+
+Type de
+modification
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -7013,247 +10092,202 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
+abrogé
 introduit
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Adoption
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-03.11.2006
-13.12.2018
+05.09.2008
+05.09.2008
+05.09.2008
+05.09.2008
+06.10.2009
+06.10.2009
+06.10.2009
+09.11.2010
+09.11.2010
+09.11.2010
+05.09.2008
+05.09.2008
+05.09.2008
 14.11.2013
-07.11.2018
+14.11.2013
+14.11.2013
+05.09.2008
+05.09.2008
+05.09.2008
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
+11.09.2003
+11.09.2003
+11.09.2003
 08.11.2012
-14.11.2013
-19.11.2014
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-14.11.2002
-15.12.2015
-15.12.2015
-15.12.2015
-09.11.2010
-13.12.2018
-14.11.2002
-06.10.2009
-21.11.2019
-21.11.2019
-21.11.2019
-21.11.2019
-11.09.2003
-18.11.2004
-03.11.2006
+08.11.2012
+08.11.2012
+05.09.2008
+05.09.2008
+05.09.2008
+16.10.2020
+16.10.2020
+12.03.2021
+22.08.2000
+22.08.2000
+22.08.2000
+05.09.2008
+05.09.2008
 05.09.2008
 09.11.2010
-14.11.2013
-15.12.2015
-16.10.2020
-07.11.2018
-03.11.2006
-15.12.2015
-22.03.2018
-11.09.2003
-21.06.2005
-03.11.2006
-05.09.2008
-06.10.2009
 09.11.2010
-15.12.2015
-21.11.2019
+09.11.2010
 16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+11.09.2003
 
-118
+130
 
 Entrée en
 vigueur
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2020
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2014
-01.01.2019
+01.01.2014
+01.01.2014
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.2013
-01.01.2014
-01.01.2015
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2003
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2011
-01.01.2020
-01.01.2003
-01.01.2010
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2004
-01.01.2005
-01.01.2007
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2011
-01.01.2014
-01.01.2016
-01.01.2021
-01.01.2019
-01.01.2007
-01.01.2016
-01.01.2021
-01.01.2004
-01.01.2006
-01.01.2007
-01.01.2009
-01.01.2010
 01.01.2011
-01.01.2016
-01.01.2020
+01.01.2011
 01.01.2021
+01.01.2021
+01.01.2021
+01.01.2022
+01.01.2004
 
 Source (ROF depuis 2002)
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2006_138
-2018_124
+2008_101
+2008_101
+2008_101
+2008_101
+2009_110
+2009_110
+2009_110
+2010_120
+2010_120
+2010_120
+2008_101
+2008_101
+2008_101
 2013_111
-2018_099
+2013_111
+2013_111
+2008_101
+2008_101
+2008_101
+2016_050
+2016_050
+2016_050
+2016_050
+2016_050
+2016_050
+2003_112
+2003_112
+2003_112
 2012_105
-2013_111
-2014_084
-2018_099
-2018_099
-2018_099
-2018_099
-2018_099
-2002_120
-2015_147
-2015_147
-2015_147
-2010_120
-2018_124
-2002_120
-2009_110
-2019_091
-2019_091
-2019_091
-2019_091
-2003_112
-2004_140
-2006_138
+2012_105
+2012_105
+2008_101
+2008_101
+2008_101
+2020_140
+2020_140
+2021_036
+FO/ABl 2000/34
+FO/ABl 2000/34
+FO/ABl 2000/34
+2008_101
+2008_101
 2008_101
 2010_120
-2013_111
-2015_147
-2020_140
-2018_099
-2006_138
-2015_147
-2018_021
-2003_112
-2005_066
-2006_138
-2008_101
-2009_110
 2010_120
-2015_147
-2019_091
+2010_120
 2020_140
+2020_140
+2020_140
+2020_140
+2003_112
 
 631.1
 
 Impôts cantonaux directs – L
 Elément touché
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 38a
-Art. 38b
-Art. 39
-Art. 39
-Art. 40
-Art. 41
-Art. 41
-Art. 43
-Art. 48
-Art. 49
-Art. 59
-Art. 59a
-Art. 61
-Art. 61 al. 1
-Art. 61 al. 2
-Art. 61 al. 3
-Art. 62
-Art. 62
-Art. 62
-Art. 62 al. 1
-Art. 62 al. 1a
-Art. 62 al. 2
 Art. 62a
 Art. 62a
+Art. 62a
+Art. 62a
+Art. 62a
+Art. 66
+Art. 66
 Art. 66
 Art. 66
 Art. 68
+Art. 68
+Art. 68
+Art. 71
+Art. 71
 Art. 71
 Art. 71
 Art. 71 al. 1
 Art. 71 al. 2
+Art. 72
+Art. 72
 Art. 72
 Art. 72 al. 2, a)
 Art. 72 al. 2, b)
@@ -7267,228 +10301,9 @@ Art. 73 al. 5
 Art. 73a
 Art. 73b
 Art. 73c
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-
-Adoption
-12.06.2002
-11.09.2003
-21.06.2005
-15.11.2005
-05.09.2008
-09.11.2010
-08.10.2013
-05.09.2008
-05.09.2008
-05.09.2008
-06.10.2009
-09.11.2010
-05.09.2008
-14.11.2013
-05.09.2008
-15.03.2016
-15.03.2016
-11.09.2003
-08.11.2012
-05.09.2008
-16.10.2020
-16.10.2020
-12.03.2021
-22.08.2000
-05.09.2008
-09.11.2010
-16.10.2020
-16.10.2020
-16.10.2020
-11.09.2003
-09.11.2010
-15.06.2012
-15.06.2012
-11.09.2003
-05.09.2008
-16.10.2020
-16.10.2020
-16.10.2020
-08.11.2012
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-
-119
-
-Entrée en
-vigueur
-01.01.2003
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2009
-01.01.2011
-01.01.2014
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2011
-01.01.2009
-01.01.2014
-01.01.2009
-01.01.2018
-01.01.2018
-01.01.2004
-01.01.2013
-01.01.2009
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2001
-01.01.2009
-01.01.2011
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2004
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2004
-01.01.2009
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2013
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Source (ROF depuis 2002)
-2002_050
-2003_112
-2005_066
-2005_115
-2008_101
-2010_120
-2013_083
-2008_101
-2008_101
-2008_101
-2009_110
-2010_120
-2008_101
-2013_111
-2008_101
-2016_050
-2016_050
-2003_112
-2012_105
-2008_101
-2020_140
-2020_140
-2021_036
-FO/ABl 2000/34
-2008_101
-2010_120
-2020_140
-2020_140
-2020_140
-2003_112
-2010_120
-2012_052
-2012_052 (d)
-2003_112
-2008_101
-2020_140
-2020_140
-2020_140
-2012_105
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-
-631.1
-
-Impôts cantonaux directs – L
-Elément touché
 Art. 74
+Art. 75
+Art. 75
 Art. 75
 Art. 75
 Art. 76 al. 1, e)
@@ -7504,45 +10319,45 @@ Art. 80 al. 2
 Art. 81 al. 3
 Art. 81 al. 3, a)
 Art. 81 al. 3, b)
-Art. 82
-Art. 82 al. 1
-Art. 84
-Art. 85
-Art. 86a
-Art. 87
-Art. 87 al. 1
-Art. 87 al. 2
-Art. 87 al. 3
-Art. 87a
-Art. 87b
-Art. 88
-Art. 88 al. 1
-Art. 88 al. 2
-Art. 89
-Art. 90
-Art. 90
-Art. 97
-Art. 97
-Art. 97
-Art. 97
-Art. 97
-Art. 100 al. 1, c)
-Art. 101
-Art. 101
-Art. 101
-Art. 101a
-Art. 103
-Art. 103 al. 2
-Art. 103 al. 4, b)
-Art. 103a
-Art. 103b
-Art. 103c
-Art. 103d
-Art. 103e
 
 Type de
 modification
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
 modifié
 abrogé
 abrogé
@@ -7558,221 +10373,724 @@ introduit
 modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
 
 Adoption
-16.10.2020
-11.10.2017
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-08.11.2012
-16.10.2020
-06.10.2009
-16.10.2020
-08.11.2012
-11.10.2017
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
-08.11.2012
-16.10.2020
-16.10.2020
-16.10.2020
+11.09.2003
+11.09.2003
+09.11.2010
+09.11.2010
+09.11.2010
+15.06.2012
+15.06.2012
+15.06.2012
+15.06.2012
+11.09.2003
+11.09.2003
 11.09.2003
 05.09.2008
-03.11.2006
-03.11.2006
 05.09.2008
-09.11.2010
-14.11.2013
-13.12.2018
-18.11.2004
-03.11.2006
-15.12.2015
-13.12.2018
-18.11.2004
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
+05.09.2008
+16.10.2020
+16.10.2020
+16.10.2020
+08.11.2012
+08.11.2012
+08.11.2012
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+11.10.2017
+11.10.2017
+11.10.2017
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
 
-120
+131
 
 Entrée en
 vigueur
-01.01.2021
-01.01.2018
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+01.01.2004
+01.01.2004
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2013
-01.01.2021
-01.01.2010
-01.01.2021
 01.01.2013
-01.01.2018
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 01.01.2013
-01.01.2021
-01.01.2021
-01.01.2021
+01.01.2013
+01.01.2004
+01.01.2004
 01.01.2004
 01.01.2009
-01.01.2007
-01.01.2007
 01.01.2009
-01.01.2011
-01.01.2014
-01.01.2020
-01.01.2005
-01.01.2007
-01.01.2016
-01.01.2020
-01.01.2005
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
-2020_140
-2017_085
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2012_105
-2020_140
-2009_110
-2020_140
-2012_105
-2017_085
-2020_140
-2020_140
-2020_140
-2020_140
-2020_140
-2012_105
-2020_140
-2020_140
-2020_140
+2003_112
+2003_112
+2010_120
+2010_120
+2010_120
+2012_052
+2012_052
+2012_052
+2012_052 (d)
+2003_112
+2003_112
 2003_112
 2008_101
-2006_138
-2006_138 (f)
 2008_101
-2010_120
-2013_111
-2018_124
-2004_140
-2006_138
-2015_147
-2018_124
-2004_140
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
+2008_101
+2020_140
+2020_140
+2020_140
+2012_105
+2012_105
+2012_105
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2017_085
+2017_085
+2017_085
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
 
 631.1
 
 Impôts cantonaux directs – L
 Elément touché
+Art. 82
+Art. 82
+Art. 82
+Art. 82 al. 1
+Art. 84
+Art. 84
+Art. 84
+Art. 85
+Art. 86a
+Art. 86a
+Art. 86a
+Art. 87
+Art. 87
+Art. 87
+Art. 87 al. 1
+Art. 87 al. 2
+Art. 87 al. 3
+Art. 87a
+Art. 87b
+Art. 88
+Art. 88
+Art. 88
+Art. 88 al. 1
+Art. 88 al. 2
+Art. 89
+Art. 90
+Art. 90
+Art. 90
+Art. 90
+Art. 90
+Art. 90
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 97
+Art. 100 al. 1, c)
+Art. 101
+Art. 101
+Art. 101
+Art. 101
+Art. 101
+Art. 101
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+08.11.2012
+08.11.2012
+08.11.2012
+16.10.2020
+06.10.2009
+06.10.2009
+06.10.2009
+16.10.2020
+08.11.2012
+08.11.2012
+08.11.2012
+11.10.2017
+11.10.2017
+11.10.2017
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+08.11.2012
+08.11.2012
+08.11.2012
+16.10.2020
+16.10.2020
+16.10.2020
+11.09.2003
+11.09.2003
+11.09.2003
+05.09.2008
+05.09.2008
+05.09.2008
+03.11.2006
+03.11.2006
+03.11.2006
+03.11.2006
+05.09.2008
+05.09.2008
+05.09.2008
+09.11.2010
+09.11.2010
+09.11.2010
+14.11.2013
+14.11.2013
+14.11.2013
+13.12.2018
+18.11.2004
+18.11.2004
+18.11.2004
+03.11.2006
+03.11.2006
+03.11.2006
+
+132
+
+Entrée en
+vigueur
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2021
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2021
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.01.2007
+
+Source (ROF depuis 2002)
+2012_105
+2012_105
+2012_105
+2020_140
+2009_110
+2009_110
+2009_110
+2020_140
+2012_105
+2012_105
+2012_105
+2017_085
+2017_085
+2017_085
+2020_140
+2020_140
+2020_140
+2020_140
+2020_140
+2012_105
+2012_105
+2012_105
+2020_140
+2020_140
+2020_140
+2003_112
+2003_112
+2003_112
+2008_101
+2008_101
+2008_101
+2006_138
+2006_138
+2006_138
+2006_138 (f)
+2008_101
+2008_101
+2008_101
+2010_120
+2010_120
+2010_120
+2013_111
+2013_111
+2013_111
+2018_124
+2004_140
+2004_140
+2004_140
+2006_138
+2006_138
+2006_138
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
+Art. 101
+Art. 101
+Art. 101
+Art. 101 al. 1, f)
+Art. 101 al. 2
+Art. 101 al. 2, a)
+Art. 101 al. 2, b)
+Art. 101 al. 2, c)
+Art. 101 al. 2, d)
+Art. 101 al. 3
+Art. 101a
+Art. 103
+Art. 103
+Art. 103
+Art. 103 al. 2
+Art. 103 al. 4, b)
+Art. 103a
+Art. 103b
+Art. 103c
+Art. 103d
+Art. 103e
 Art. 104
 Art. 104
+Art. 104
+Art. 104
+Art. 104
+Art. 104
+Art. 106
+Art. 106
+Art. 106
+Art. 106
 Art. 106
 Art. 106
 Art. 108
+Art. 108
+Art. 108
 Art. 108a
+Art. 108a
+Art. 108a
+Art. 110
+Art. 110
+Art. 110
+Art. 110
 Art. 110
 Art. 110
 Art. 110 al. 1
 Art. 110 al. 2
 Art. 111
+Art. 111
+Art. 111
+Art. 112
+
+Type de
+modification
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+15.12.2015
+15.12.2015
+15.12.2015
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+13.12.2018
+18.11.2004
+18.11.2004
+18.11.2004
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+09.11.2010
+09.11.2010
+09.11.2010
+15.12.2015
+15.12.2015
+15.12.2015
+18.11.2004
+18.11.2004
+18.11.2004
+09.11.2010
+09.11.2010
+09.11.2010
+05.09.2008
+05.09.2008
+05.09.2008
+11.10.2017
+11.10.2017
+11.10.2017
+06.10.2009
+06.10.2009
+06.10.2009
+09.11.2010
+09.11.2010
+09.11.2010
+13.12.2018
+13.12.2018
+09.11.2010
+09.11.2010
+09.11.2010
+09.11.2010
+
+133
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2020
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Source (ROF depuis 2002)
+2015_147
+2015_147
+2015_147
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2021_142
+2018_124
+2004_140
+2004_140
+2004_140
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2010_120
+2010_120
+2010_120
+2015_147
+2015_147
+2015_147
+2004_140
+2004_140
+2004_140
+2010_120
+2010_120
+2010_120
+2008_101
+2008_101
+2008_101
+2017_085
+2017_085
+2017_085
+2009_110
+2009_110
+2009_110
+2010_120
+2010_120
+2010_120
+2018_124
+2018_124
+2010_120
+2010_120
+2010_120
+2010_120
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
+Art. 112
 Art. 112
 Art. 112 al. 7
+Art. 113
+Art. 113
+Art. 113
+Art. 113
 Art. 113
 Art. 113
 Art. 113 al. 1
@@ -7780,14 +11098,30 @@ Art. 113 al. 2
 Art. 114
 Art. 114
 Art. 114
+Art. 114
+Art. 114
+Art. 114
+Art. 114
+Art. 114
+Art. 114
 Art. 114 al. 1
 Art. 117
 Art. 120a
+Art. 120a
+Art. 120a
+Art. 121
+Art. 121
+Art. 121
+Art. 121
 Art. 121
 Art. 121
 Art. 121 al. 1
 Art. 121 al. 2
 Art. 121 al. 3
+Art. 122
+Art. 122
+Art. 122
+Art. 122
 Art. 122
 Art. 122
 Art. 122 al. 1
@@ -7800,10 +11134,243 @@ Art. 129
 Art. 130
 Art. 130
 Art. 130
+Art. 130
+
+Type de
+modification
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+09.11.2010
+09.11.2010
+21.11.2019
+06.10.2009
+06.10.2009
+06.10.2009
+09.11.2010
+09.11.2010
+09.11.2010
+13.12.2018
+13.12.2018
+05.09.2008
+05.09.2008
+05.09.2008
+06.10.2009
+06.10.2009
+06.10.2009
+09.11.2010
+09.11.2010
+09.11.2010
+13.12.2018
+13.12.2018
+11.10.2017
+11.10.2017
+11.10.2017
+06.10.2009
+06.10.2009
+06.10.2009
+09.11.2010
+09.11.2010
+09.11.2010
+13.12.2018
+13.12.2018
+13.12.2018
+06.10.2009
+06.10.2009
+06.10.2009
+09.11.2010
+09.11.2010
+09.11.2010
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+13.12.2018
+06.10.2009
+06.10.2009
+06.10.2009
+09.11.2010
+
+134
+
+Entrée en
+vigueur
+01.01.2011
+01.01.2011
+01.01.2020
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+
+Source (ROF depuis 2002)
+2010_120
+2010_120
+2019_091
+2009_110
+2009_110
+2009_110
+2010_120
+2010_120
+2010_120
+2018_124
+2018_124
+2008_101
+2008_101
+2008_101
+2009_110
+2009_110
+2009_110
+2010_120
+2010_120
+2010_120
+2018_124
+2018_124
+2017_085
+2017_085
+2017_085
+2009_110
+2009_110
+2009_110
+2010_120
+2010_120
+2010_120
+2018_124
+2018_124
+2018_124
+2009_110
+2009_110
+2009_110
+2010_120
+2010_120
+2010_120
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2018_124
+2009_110
+2009_110
+2009_110
+2010_120
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
+Art. 130
+Art. 130
+Art. 130
+Art. 135
+Art. 135
 Art. 135
 Art. 135
 Art. 137
 Art. 137
+Art. 137
+Art. 137
+Art. 137
+Art. 137
+Art. 139
+Art. 139
 Art. 139
 Art. 140 al. 7
 Art. 143
@@ -7811,49 +11378,49 @@ Art. 143 al. 1
 Art. 143 al. 2
 Art. 143 al. 3
 Art. 143 al. 4
+Art. 143 al. 5
+Art. 143 al. 6
+Art. 143a
+Art. 147 al. 1
+Art. 149
+Art. 149
+Art. 149
+Art. 150
+Art. 150
+Art. 150
+Art. 150
+Art. 150
+Art. 150
+Art. 155
+Art. 155
+Art. 155
+Art. 157
+Art. 157
+Art. 157
+Art. 157
+Art. 157
+Art. 157
+Art. 158
+Art. 158
+Art. 158
+Art. 158
+Art. 158
+Art. 158
+Art. 158 al. 2
 
 Type de
 modification
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
 abrogé
 modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
 modifié
 modifié
 modifié
@@ -7865,52 +11432,52 @@ modifié
 modifié
 introduit
 introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 09.11.2010
-15.12.2015
-18.11.2004
-09.11.2010
-05.09.2008
-11.10.2017
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-09.11.2010
-09.11.2010
-21.11.2019
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-05.09.2008
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-11.10.2017
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-13.12.2018
-06.10.2009
-09.11.2010
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-13.12.2018
-06.10.2009
 09.11.2010
 13.12.2018
 14.11.2002
 05.11.2003
+05.11.2003
+05.11.2003
+16.11.2010
+16.11.2010
 16.11.2010
 11.10.2017
+11.10.2017
+11.10.2017
+14.11.2002
+14.11.2002
 14.11.2002
 07.11.2018
 07.11.2018
@@ -7918,55 +11485,55 @@ Adoption
 07.11.2018
 07.11.2018
 07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+06.10.2021
+15.06.2012
+15.06.2012
+15.06.2012
+03.11.2006
+03.11.2006
+03.11.2006
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+19.11.2014
+19.11.2014
+19.11.2014
+11.10.2017
+11.10.2017
+11.10.2017
+19.11.2014
+19.11.2014
+19.11.2014
+15.12.2015
+15.12.2015
+15.12.2015
+13.12.2018
 
-121
+135
 
 Entrée en
 vigueur
 01.01.2011
-01.01.2016
-01.01.2005
-01.01.2011
-01.01.2009
-01.01.2018
-01.01.2010
 01.01.2011
 01.01.2020
-01.01.2020
-01.01.2011
-01.01.2011
-01.01.2020
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2009
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2018
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2010
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2010
-01.01.2011
-01.01.2020
+01.01.2003
+01.01.2003
 01.01.2003
 01.01.2003
 01.07.2010
+01.07.2010
+01.07.2010
 01.01.2018
+01.01.2018
+01.01.2018
+01.01.2003
+01.01.2003
 01.01.2003
 01.01.2019
 01.01.2019
@@ -7974,52 +11541,52 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2022
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2020
 
 Source (ROF depuis 2002)
 2010_120
-2015_147
-2004_140
-2010_120
-2008_101
-2017_085
-2009_110
-2010_120
-2018_124
-2018_124
-2010_120
-2010_120
-2019_091
-2009_110
-2010_120
-2018_124
-2018_124
-2008_101
-2009_110
-2010_120
-2018_124
-2018_124
-2017_085
-2009_110
-2010_120
-2018_124
-2018_124
-2018_124
-2009_110
-2010_120
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2018_124
-2009_110
 2010_120
 2018_124
 2002_120 + 2003_156
 2003_156
+2003_156
+2003_156
+2009_121
+2009_121
 2009_121
 2017_085
+2017_085
+2017_085
+2002_120
+2002_120
 2002_120
 2018_099
 2018_099
@@ -8027,25 +11594,48 @@ Source (ROF depuis 2002)
 2018_099
 2018_099
 2018_099
+2018_099
+2018_099
+2018_099
+2021_120
+2012_052
+2012_052
+2012_052
+2006_138
+2006_138
+2006_138
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2014_084
+2014_084
+2014_084
+2017_085
+2017_085
+2017_085
+2014_084
+2014_084
+2014_084
+2015_147
+2015_147
+2015_147
+2018_124
 
 631.1
 
 Impôts cantonaux directs – L
 Elément touché
-Art. 143 al. 5
-Art. 143 al. 6
-Art. 143a
-Art. 149
-Art. 150
-Art. 150
-Art. 155
-Art. 157
-Art. 157
-Art. 158
-Art. 158
-Art. 158 al. 2
 Art. 158 al. 3
 Art. 159
+Art. 159
+Art. 159
+Art. 162
+Art. 162
+Art. 162
+Art. 162
 Art. 162
 Art. 162
 Art. 170a
@@ -8059,46 +11649,46 @@ Art. 172 al. 3
 Art. 173
 Art. 173
 Art. 173
+Art. 173
+Art. 173
 Art. 176
 Art. 176
 Art. 176
+Art. 176
+Art. 176
+Art. 179 al. 4
+Art. 180
+Art. 180
 Art. 180
 Art. 180
 Art. 180
 Art. 181
 Art. 181
 Art. 181
+Art. 181
+Art. 181
+Art. 187
+Art. 187
 Art. 187
 Art. 187
 Art. 187
 Art. 190 al. 5
 Art. 192
+Art. 192
+Art. 192
 Art. 194
-Art. 194 al. 5
-Art. 194a
-Art. 198
-Art. 198
-Art. 198
-Art. 200
-Art. 206
-Art. 207
-Art. 208
+Art. 194
+Art. 194
 
 Type de
 modification
 introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 modifié
 modifié
 modifié
-introduit
+modifié
 modifié
 modifié
 modifié
@@ -8129,7 +11719,13 @@ modifié
 modifié
 modifié
 modifié
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -8139,21 +11735,15 @@ modifié
 modifié
 
 Adoption
-07.11.2018
-07.11.2018
-07.11.2018
-15.06.2012
-03.11.2006
-11.10.2017
-11.10.2017
-19.11.2014
-11.10.2017
-19.11.2014
-15.12.2015
-13.12.2018
 16.10.2020
 15.12.2015
+15.12.2015
+15.12.2015
 05.09.2008
+05.09.2008
+05.09.2008
+08.11.2012
+08.11.2012
 08.11.2012
 16.10.2020
 16.10.2020
@@ -8166,50 +11756,50 @@ Adoption
 14.11.2007
 14.11.2007
 08.01.2008
-14.11.2007
-14.11.2007
+08.01.2008
 08.01.2008
 14.11.2007
 14.11.2007
 08.01.2008
+08.01.2008
+08.01.2008
+03.11.2021
 14.11.2007
 14.11.2007
 08.01.2008
+08.01.2008
+08.01.2008
 14.11.2007
 14.11.2007
+08.01.2008
+08.01.2008
+08.01.2008
+14.11.2007
+14.11.2007
+08.01.2008
+08.01.2008
 08.01.2008
 22.03.2018
+06.10.2009
+06.10.2009
 06.10.2009
 05.09.2008
-22.03.2018
-06.10.2009
-15.06.2012
-06.07.2012
-06.07.2012
-15.06.2012
-14.11.2002
-14.11.2002
-14.11.2002
+05.09.2008
+05.09.2008
 
-122
+136
 
 Entrée en
 vigueur
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2013
-01.01.2007
-01.01.2018
-01.01.2018
-01.01.2015
-01.01.2018
-01.01.2015
-01.01.2016
-01.01.2020
 01.01.2021
+01.01.2016
+01.01.2016
 01.01.2016
 01.01.2009
+01.01.2009
+01.01.2009
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2021
 01.01.2021
@@ -8219,6 +11809,17 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2022
 01.01.2008
 01.01.2008
 01.01.2008
@@ -8236,33 +11837,22 @@ vigueur
 01.01.2008
 01.01.2021
 01.01.2010
-01.01.2009
-01.01.2021
 01.01.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2003
-01.01.2003
-01.01.2003
+01.01.2010
+01.01.2009
+01.01.2009
+01.01.2009
 
 Source (ROF depuis 2002)
-2018_099
-2018_099
-2018_099
-2012_052
-2006_138
-2017_085
-2017_085
-2014_084
-2017_085
-2014_084
-2015_147
-2018_124
 2020_141
 2015_147
+2015_147
+2015_147
 2008_101
+2008_101
+2008_101
+2012_105
+2012_105
 2012_105
 2020_140
 2020_140
@@ -8275,117 +11865,141 @@ Source (ROF depuis 2002)
 2007_107 + 2008_001
 2008_001
 2008_001
-2007_107 + 2008_001
 2008_001
 2008_001
 2007_107 + 2008_001
 2008_001
 2008_001
+2008_001
+2008_001
+2021_142
 2007_107 + 2008_001
 2008_001
 2008_001
+2008_001
+2008_001
 2007_107 + 2008_001
+2008_001
+2008_001
+2008_001
+2008_001
+2007_107 + 2008_001
+2008_001
+2008_001
 2008_001
 2008_001
 2018_021
+2009_110
+2009_110
 2009_110
 2008_101
-2018_021
-2009_110
-2012_052
-2012_052a
-2012_052a (f)
-2012_052
-2002_120
-2002_120
-2002_120
+2008_101
+2008_101
 
 631.1
 
 Impôts cantonaux directs – L
 Elément touché
+Art. 194 al. 5
+Art. 194a
+Art. 194a
+Art. 194a
+Art. 198
+Art. 198
+Art. 198
+Art. 198
+Art. 198
+Art. 198
+Art. 198
+Art. 200
+Art. 200
+Art. 200
+Art. 206
+Art. 206
+Art. 206
+Art. 207
+Art. 207
+Art. 207
+Art. 208
+Art. 208
+Art. 208
+Art. 210
+Art. 210
 Art. 210
 Art. 212
 Art. 212
+Art. 212
+Art. 212
+Art. 212
+Art. 212
+Art. 213
+Art. 213
 Art. 213
 Section 5.10.3a
+Section 5.10.3a
+Section 5.10.3a
 Art. 213a
+Art. 213a
+Art. 213a
+Art. 213b
+Art. 213b
 Art. 213b
 Art. 213b al. 1
 Art. 213c
+Art. 213c
+Art. 213c
 Art. 213d
-Art. 214
-Art. 214
-Art. 214
-Art. 216
-Art. 216
-Art. 217
-Art. 217
-Section 5.11
-Art. 218a
-Art. 220
-Art. 222
-Art. 223
-Art. 225
-Art. 226
-Art. 226a
-Art. 228
-Art. 229
-Art. 230
-Art. 231
-Art. 231
-Art. 231
-Art. 232
-Art. 232
-Art. 232
-Art. 233
-Art. 234
-Art. 235
-Art. 248a
-Art. 248b
-Art. 248c
-Art. 248d
-Art. 248e
+Art. 213d
+Art. 213d
 
 Type de
 modification
 modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
+abrogé
+abrogé
 modifié
 modifié
 modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 introduit
 introduit
 introduit
@@ -8393,136 +12007,637 @@ introduit
 introduit
 
 Adoption
+22.03.2018
+06.10.2009
+06.10.2009
+06.10.2009
+15.06.2012
+15.06.2012
+15.06.2012
+06.07.2012
+06.07.2012
+06.07.2012
+06.07.2012
+15.06.2012
+15.06.2012
+15.06.2012
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+31.05.2010
+31.05.2010
 31.05.2010
 14.11.2002
+14.11.2002
+14.11.2002
+15.12.2015
+15.12.2015
 15.12.2015
 14.11.2002
+14.11.2002
+14.11.2002
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 15.12.2015
 15.12.2015
 15.12.2015
 22.03.2018
 15.12.2015
 15.12.2015
-14.11.2007
-14.11.2007
-08.01.2008
-14.11.2002
-14.11.2002
-08.09.2011
-10.02.2012
-11.10.2017
-11.10.2017
-06.10.2009
-06.10.2009
-06.10.2009
-05.09.2008
-06.10.2009
-06.10.2009
-05.09.2008
-09.09.2016
-09.09.2016
-06.10.2006
-06.10.2009
-09.09.2016
-06.10.2006
-06.10.2009
-09.09.2016
-31.05.2010
-09.09.2016
-06.10.2006
-06.10.2009
-08.10.2013
 15.12.2015
-09.09.2016
-13.12.2018
+15.12.2015
+15.12.2015
+15.12.2015
 
-123
+137
 
 Entrée en
 vigueur
+01.01.2021
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2003
+01.01.2003
+01.01.2003
+01.01.2016
+01.01.2016
 01.01.2016
 01.01.2003
+01.01.2003
+01.01.2003
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2021
 01.01.2016
 01.01.2016
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2003
-01.01.2003
-01.01.2012
-01.01.2013
-01.01.2018
-01.01.2018
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2009
-01.01.2010
-01.01.2010
-01.01.2009
-01.01.2017
-01.01.2017
-01.01.2007
-01.01.2010
-01.01.2017
-01.01.2007
-01.01.2010
-01.01.2017
-01.01.2011
-01.01.2017
-01.01.2007
-01.01.2010
-01.01.2014
 01.01.2016
-01.01.2017
-01.01.2020
+01.01.2016
+01.01.2016
+01.01.2016
 
 Source (ROF depuis 2002)
+2018_021
+2009_110
+2009_110
+2009_110
+2012_052
+2012_052
+2012_052
+2012_052a
+2012_052a
+2012_052a
+2012_052a (f)
+2012_052
+2012_052
+2012_052
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2010_066
+2010_066
 2010_066
 2002_120
+2002_120
+2002_120
+2015_147
+2015_147
 2015_147
 2002_120
+2002_120
+2002_120
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+2015_147
 2015_147
 2015_147
 2015_147
 2018_021
 2015_147
 2015_147
+2015_147
+2015_147
+2015_147
+2015_147
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
+Art. 214
+Art. 214
+Art. 214
+Art. 214
+Art. 214
+Art. 216
+Art. 216
+Art. 216
+Art. 216
+Art. 217
+Art. 217
+Art. 217
+Art. 217
+Art. 217
+Art. 217
+Section 5.11
+Section 5.11
+Section 5.11
+Art. 218a
+Art. 218a
+Art. 218a
+Art. 220
+Art. 220
+Art. 220
+Art. 222
+Art. 222
+Art. 222
+Art. 223
+Art. 223
+Art. 223
+Art. 225
+Art. 225
+Art. 225
+Art. 226
+Art. 226
+Art. 226
+Art. 226a
+Art. 226a
+Art. 226a
+Art. 228
+Art. 228
+Art. 228
+Art. 229
+Art. 229
+Art. 229
+Art. 230
+Art. 230
+Art. 230
+Art. 231
+Art. 231
+Art. 231
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+14.11.2007
+14.11.2007
+08.01.2008
+08.01.2008
+08.01.2008
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+08.09.2011
+08.09.2011
+08.09.2011
+10.02.2012
+10.02.2012
+10.02.2012
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+11.10.2017
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+05.09.2008
+05.09.2008
+05.09.2008
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+06.10.2009
+05.09.2008
+05.09.2008
+05.09.2008
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+09.09.2016
+06.10.2006
+06.10.2006
+06.10.2006
+
+138
+
+Entrée en
+vigueur
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2007
+01.01.2007
+01.01.2007
+
+Source (ROF depuis 2002)
 2007_107 + 2008_001
 2008_001
 2008_001
+2008_001
+2008_001
+2002_120
+2002_120
 2002_120
 2002_120 (f)
 2011_107
+2011_107
+2011_107
+2012_016
+2012_016
 2012_016
 2017_085
 2017_085
+2017_085
+2017_085
+2017_085
+2017_085
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
+2009_110
 2009_110
 2009_110
 2009_110
 2008_101
+2008_101
+2008_101
+2009_110
+2009_110
+2009_110
+2009_110
 2009_110
 2009_110
 2008_101
+2008_101
+2008_101
+2016_119
+2016_119
+2016_119
+2016_119
 2016_119
 2016_119
 2006_120
+2006_120
+2006_120
+
+631.1
+
+Impôts cantonaux directs – L
+Elément touché
+Art. 231
+Art. 231
+Art. 231
+Art. 231
+Art. 231
+Art. 231
+Art. 232
+Art. 232
+Art. 232
+Art. 232
+Art. 232
+Art. 232
+Art. 232
+Art. 232
+Art. 232
+Art. 233
+Art. 233
+Art. 233
+Art. 234
+Art. 234
+Art. 234
+Art. 235
+Art. 235
+Art. 235
+Art. 248a
+Art. 248a
+Art. 248a
+Art. 248b
+Art. 248b
+Art. 248b
+Art. 248c
+Art. 248c
+Art. 248c
+Art. 248d
+Art. 248d
+Art. 248d
+Art. 248e
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+Adoption
+06.10.2009
+06.10.2009
+06.10.2009
+09.09.2016
+09.09.2016
+09.09.2016
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2009
+06.10.2009
+06.10.2009
+09.09.2016
+09.09.2016
+09.09.2016
+31.05.2010
+31.05.2010
+31.05.2010
+09.09.2016
+09.09.2016
+09.09.2016
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2009
+06.10.2009
+06.10.2009
+08.10.2013
+08.10.2013
+08.10.2013
+15.12.2015
+15.12.2015
+15.12.2015
+09.09.2016
+09.09.2016
+09.09.2016
+13.12.2018
+
+139
+
+Entrée en
+vigueur
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2020
+
+Source (ROF depuis 2002)
+2009_110
+2009_110
 2009_110
 2016_119
+2016_119
+2016_119
+2006_120
+2006_120
 2006_120
 2009_110
+2009_110
+2009_110
+2016_119
+2016_119
 2016_119
 2010_066
+2010_066
+2010_066
+2016_119
+2016_119
 2016_119
 2006_120
+2006_120
+2006_120
+2009_110
+2009_110
 2009_110
 2013_083
+2013_083
+2013_083
 2015_147
+2015_147
+2015_147
+2016_119
+2016_119
 2016_119
 2018_124
