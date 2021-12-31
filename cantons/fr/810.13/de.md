@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.13"
 title: "Chemikalienverordnung"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.13/versions/5983/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.13/versions/7036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Chemikalienverordnung
 
 (KChemV)
 
-vom 21.11.2017 (Fassung in Kraft getreten am 01.04.2019)
+vom 21.11.2017 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -46,7 +46,7 @@ beschliesst:
 - a) das Amt für Umwelt;
 - b) das Amt für Lebensmittelsicherheit und Veterinärwesen;
 - c) das Amt für Wald und Natur;
-- d) das Landwirtschaftliche Institut des Kantons Freiburg;
+- d) Grangeneuve;
 - e) das Amt für den Arbeitsmarkt oder das zuständige Vollzugsorgan nach dem Gesetz über die Unfallversicherung;
 - f) das Kantonsarztamt;
 - g) das Amt für Gesundheit;
@@ -68,9 +68,9 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Wald und Natur stellt sicher, dass alle Bestimmungen in Zusammenhang mit der Verwendung von Chemikalien im Wald angewendet werden.
 
-###### Art. 6 Landwirtschaftliches Institut des Kantons Freiburg
+###### Art. 6 Grangeneuve
 
-<sup>1</sup> Das Landwirtschaftliche Institut des Kantons Freiburg stellt sicher, dass alle Bestimmungen über die Verwendung von Chemikalien und den Umgang mit Düngern und Pflanzenschutzmitteln in Zusammenhang mit der Landwirtschaft angewendet werden.
+<sup>1</sup> Grangeneuve stellt sicher, dass alle Bestimmungen über die Verwendung von Chemikalien und den Umgang mit Düngern und Pflanzenschutzmitteln in Zusammenhang mit der Landwirtschaft angewendet werden.
 
 ###### Art. 7 Amt für den Arbeitsmarkt
 
@@ -145,6 +145,9 @@ beschliesst:
 | 02.04.2019 | Art. 2 Abs. 1, c) | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 5 | Titel geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 5 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 2 Abs. 1, d) | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 6 | Titel geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 6 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -152,5 +155,8 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.11.2017 | 01.01.2018 | 2017_093 |
 | Art. 2 Abs. 1, c) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 1, d) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 5 | Titel geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 6 | Titel geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 6 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |

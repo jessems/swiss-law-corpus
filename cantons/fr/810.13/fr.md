@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.13"
 title: "Chemikalienverordnung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.13/versions/5983/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.13/versions/7036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les produits chimiques
 
 (OCChim)
 
-du 21.11.2017 (version entrée en vigueur le 01.04.2019)
+du 21.11.2017 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -46,7 +46,7 @@ Arrête:
 - a) le Service de l'environnement;
 - b) le Service de la sécurité alimentaire et des affaires vétérinaires;
 - c) le Service des forêts et de la nature;
-- d) l'Institut agricole de l'Etat de Fribourg;
+- d) Grangeneuve;
 - e) le Service public de l'emploi ou l'organe d'exécution compétent au sens de la loi sur l'assurance-accidents;
 - f) le Service du médecin cantonal;
 - g) le Service de la santé publique;
@@ -68,9 +68,9 @@ Arrête:
 
 <sup>1</sup> Le Service des forêts et de la nature assure l'application de toutes les dispositions en lien avec l'emploi de produits chimiques dans les forêts.
 
-###### Art. 6 Institut agricole de l'Etat de Fribourg
+###### Art. 6 Grangeneuve
 
-<sup>1</sup> L'Institut agricole de l'Etat de Fribourg assure l'application de toutes les dispositions concernant l'emploi de produits chimiques et l'utilisation d'engrais et de produits phytosanitaires en lien avec l'agriculture.
+<sup>1</sup> Grangeneuve assure l'application de toutes les dispositions concernant l'emploi de produits chimiques et l'utilisation d'engrais et de produits phytosanitaires en lien avec l'agriculture.
 
 ###### Art. 7 Service public de l'emploi
 
@@ -145,6 +145,9 @@ Arrête:
 | 02.04.2019 | Art. 2 al. 1, c) | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 5 | titre modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 5 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 2 al. 1, d) | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 6 | titre modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 6 al. 1 | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
@@ -152,5 +155,8 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 21.11.2017 | 01.01.2018 | 2017_093 |
 | Art. 2 al. 1, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 1, d) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 5 | titre modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 6 | titre modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 6 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
