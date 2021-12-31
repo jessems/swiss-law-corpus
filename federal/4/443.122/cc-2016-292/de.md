@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Verordnung des EDI vom 21. April 2016 über die Förderung der internationalen Präsenz des Schweizer Filmschaffens und die MEDIA-Ersatz-Massnahmen (IPFiV)"
 short: "IPFiV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-292-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-292-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
 443.122
 
-Verordnung des EDI über die Förderung der internationalen Präsenz<br>des Schweizer Filmschaffens und<br>die MEDIA-Ersatz-Massnahmen
+Verordnung des EDI über die Förderung der internationalen Präsenz <br>des Schweizer Filmschaffens und <br>die MEDIA-Ersatz-Massnahmen
 
 (IPFiV)
 
-vom 21. April 2016 (Stand am 1. Januar 2021)
+vom 21. April 2016 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -437,20 +437,21 @@ Anrechenbar sind die voraussichtlichen Kosten der Projektentwicklung ab Gesuchse
 
 Für die Einzelprojektförderung im Rahmen der MEDIA-Ersatz-Massnahme «Entwicklung von audiovisuellen Werken mit europäischem Potenzial» gelten folgende Höchstbeiträge:
 
-- a. für Animationsfilme: 66 000 Franken;
-- b.[^42] für Dokumentarfilme: 28 000 Franken;
+- a. für Animationsfilme: 60 000 Franken;
+- b. für Dokumentarfilme: 33 000 Franken;
 - c.
   für Spielfilme:
   - 1. bei Produktionsbudgets bis 1,65 Millionen Franken: 33 000 Franken,
-  - 2. bei Produktionsbudgets über 1,65 Millionen Franken: 55 000 Franken.
+  - 2. bei Produktionsbudgets über 1,65 Millionen Franken: 55 000 Franken;
+- d. für Serien: 60 000 Franken.[^42]
 
 ###### Art. 35 Auszahlungsmodalitäten
 
-<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung gesichert und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent.
+<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung gesichert ist und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 70 Prozent.[^43]
 
 <sup>2</sup> Die zweite Rate wird ausbezahlt, nachdem die Projektabrechnung und ein kurzer Projektbericht über den Stand und das weitere Vorgehen vorgelegt wurden.
 
-<sup>3</sup> Wird die Projektabrechnung nicht innerhalb von 18 Monaten nach Auszahlung der ersten Rate vorgelegt, so ist unaufgefordert ein Zwischenbericht mit einer Zwischenabrechnung einzureichen. Eine Verlängerung um 6 Monate ist in begründeten Fällen möglich.[^43]
+<sup>3</sup> Wird die Projektabrechnung nicht innerhalb von 18 Monaten nach Auszahlung der ersten Rate vorgelegt, so ist unaufgefordert ein Zwischenbericht mit einer Zwischenabrechnung einzureichen. Eine Verlängerung um 6 Monate ist in begründeten Fällen möglich.[^44]
 
 ## 3. Abschnitt: Entwicklung von audiovisuellen Werken mit europäischem Potenzial: Paketförderung
 
@@ -473,13 +474,13 @@ Ein Gesuch um Finanzhilfen der selektiven Filmförderung in Form der Paketförde
 
 <sup>2</sup> Die Projekte müssen voraussichtlich als Schweizer Filme oder als schweizerisch-ausländische Koproduktionen anerkannt werden können.
 
-<sup>3</sup> Die Mehrzahl der Projekte muss gemeinsam mit einer oder mehreren Produktionsfirmen aus Ländern, die das Europäische Übereinkommen vom 2. Oktober 1992[^44] über die Gemeinschaftsproduktion von Kinofilmen oder das Übereinkommen des Europarats vom 30. Januar 2017[^45] über die Gemeinschaftsproduktion von Kinofilmen ratifiziert haben, konzipiert und entwickelt werden.[^46]
+<sup>3</sup> Die Mehrzahl der Projekte muss gemeinsam mit einer oder mehreren Produktionsfirmen aus Ländern, die das Europäische Übereinkommen vom 2. Oktober 1992[^45] über die Gemeinschaftsproduktion von Kinofilmen oder das Übereinkommen des Europarats vom 30. Januar 2017[^46] über die Gemeinschaftsproduktion von Kinofilmen ratifiziert haben, konzipiert und entwickelt werden.[^47]
 
 ###### Art. 38 Förderbare Projekte
 
 Die Projekte, aus denen das Paket zusammengesetzt ist, müssen nach Artikel 30 förderbar sein.
 
-###### Art. 39[^47] Anrechenbare Kosten
+###### Art. 39[^48] Anrechenbare Kosten
 
 Anrechenbar sind die voraussichtlichen Kosten der Projektentwicklung ab Gesuchseinreichung bis Drehbeginn für die Budgetposten nach Artikel 32.
 
@@ -494,7 +495,7 @@ Anrechenbar sind die voraussichtlichen Kosten der Projektentwicklung ab Gesuchse
 | Qualität der Herangehensweise, das Projektpaket auf europäischer und internationaler Ebene zu entwickeln, sowie Innovationsfähigkeit der Produktionsfirma | 30 |
 | Inhaltliche Qualität des Projektpakets, Kohärenz der Entwicklungsstrategie | 15 |
 | Auswertungspotenzial auf europäischer und internationaler Ebene und Qualität der Vertriebs- und Marketingstrategie | 35 |
-| Machbarkeit des Pakets sowie Qualität und europäische Dimension der Finanzierungsstrategie | 20.[^48] |
+| Machbarkeit des Pakets sowie Qualität und europäische Dimension der Finanzierungsstrategie | 20.[^49] |
 
 <sup>3</sup> Förderbar sind Projektpakete, die mindestens 70 Punkte erreichen.
 
@@ -512,15 +513,15 @@ In Aussicht gestellte Finanzhilfen für das Paket oder für die darin enthaltene
 
 ###### Art. 43 Auszahlungsmodalitäten
 
-<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung aller Projekte gesichert und deren Finanzierung nachgewiesen ist. Die erste Rate beträgt höchstens 60 Prozent.
+<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung aller Projekte gesichert ist und deren Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 65 Prozent.[^50]
 
-<sup>2</sup> Eine zweite Rate von höchstens 30 Prozent kann frühestens nach 12 Monaten ausbezahlt werden, wenn aufgrund eines Zwischenberichts mit Zwischenabrechnung nachgewiesen ist, dass entsprechende Kosten unmittelbar bevorstehen.
+<sup>2</sup> Eine zweite Rate kann frühestens nach 12 Monaten ausbezahlt werden, wenn aufgrund eines Zwischenberichts mit Zwischenabrechnung nachgewiesen ist, dass entsprechende Kosten unmittelbar bevorstehen. Sie beträgt höchstens 25 Prozent.[^51]
 
-<sup>3</sup> Ist das Paket innerhalb von 30 Monaten nach Auszahlung der ersten Rate nicht abgerechnet, so ist unaufgefordert ein Zwischenbericht mit einer Zwischenabrechnung einzureichen. Eine Verlängerung um 6 Monate ist in begründeten Fällen möglich.[^49]
+<sup>3</sup> Ist das Paket innerhalb von 30 Monaten nach Auszahlung der ersten Rate nicht abgerechnet, so ist unaufgefordert ein Zwischenbericht mit einer Zwischenabrechnung einzureichen. Eine Verlängerung um 6 Monate ist in begründeten Fällen möglich.[^52]
 
 <sup>4</sup> Können nicht alle Projekte, wie im Auszahlungsgesuch angegeben, entwickelt werden, so ist das BAK unverzüglich zu informieren.
 
-<sup>5</sup> Die letzte Rate wird nach Vorliegen der Abrechnung über das Paket ausbezahlt. Die Abrechnung muss von einer nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^50] zugelassenen Person oder Treuhandfirma geprüft sein.
+<sup>5</sup> Die letzte Rate wird nach Vorliegen der Abrechnung über das Paket ausbezahlt. Die Abrechnung muss von einer nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^53] zugelassenen Person oder Treuhandfirma geprüft sein.
 
 ## 4. Abschnitt: Finanzhilfen der selektiven Filmförderung für den Verleih von europäischen Filmen in der Schweiz
 
@@ -537,7 +538,7 @@ Finanzhilfen können für lange Spiel-, Dokumentar- und Animationsfilme gewährt
 - a. die überwiegend von einer Produktionsfirma aus einem MEDIA-Land hergestellt wurden;
 - b. an deren Herstellung zu einem wesentlichen Teil künstlerische und technische Mitarbeiterinnen und Mitarbeiter beteiligt waren, die aus MEDIA-Ländern stammen;
 - c. die in den drei der Gesuchseinreichung vorangehenden Kalenderjahren fertiggestellt wurden;
-- d.[^51] die nachweislich in mindestens sechs MEDIA-Ländern zur Kinovorführung verkauft wurden, darunter in mindestens zwei Ländern mit mittlerer oder hoher Produktionskapazität wie Frankreich, Deutschland, Grossbritannien, Italien, Spanien, Österreich, Belgien, Polen oder die Niederlande, und in mindestens zwei Ländern mit geringer Produktionskapazität; und
+- d.[^54] die nachweislich in mindestens sechs MEDIA-Ländern zur Kinovorführung verkauft wurden, darunter in mindestens zwei Ländern mit mittlerer oder hoher Produktionskapazität wie Frankreich, Deutschland, Grossbritannien, Italien, Spanien, Österreich, Belgien, Polen oder die Niederlande, und in mindestens zwei Ländern mit geringer Produktionskapazität; und
 - e. für die eine Verleihförderung nach dieser Verordnung höchstens einmal abgelehnt wurde.
 
 <sup>2</sup> Der Anteil der Mitarbeiterinnen und Mitarbeiter nach Absatz 1 Buchstabe b gilt als wesentlich, wenn mehr als die Hälfte der möglichen Punkte gemäss folgender Tabelle erreicht werden:
@@ -561,14 +562,14 @@ Finanzhilfen können für lange Spiel-, Dokumentar- und Animationsfilme gewährt
 
 Keine Finanzhilfen werden gewährt für:
 
-- a.[^52] Schweizer Filme und anerkannte schweizerisch-ausländische Koproduktionen mit Schweizer Regie;
-- b.[^53] Filme aus MEDIA-Ländern, deren Herstellungskosten 16 Millionen Franken übersteigen;
+- a.[^55] Schweizer Filme und anerkannte schweizerisch-ausländische Koproduktionen mit Schweizer Regie;
+- b.[^56] Filme aus MEDIA-Ländern, deren Herstellungskosten 16 Millionen Franken übersteigen;
 - c. Filme, deren Schweizer Kinostart bereits mehr als zwei Monate vor Gesuchseinreichung stattfand oder erst nach dem nächsten Eingabetermin stattfinden soll;
 - d. Live-Aufnahmen oder Aufzeichnungen von Aufführungen von Werken wie Opern und Konzerte;
 - e. Filme mit Auftrags- oder Werbecharakter, Filme mit vorwiegend didaktischer Zielsetzung und Filme, die die Menschenwürde verletzen, diskriminierend sind, Gewalt verherrlichen oder verharmlosen oder die pornografisch sind (Art. 16 FiG);
-- f.[^54] Filme, für die Gutschriften der erfolgsabhängigen Verleihförderung nach dieser Verordnung in die Promotionstätigkeit oder in den Ankauf von Kopien reinvestiert werden, es sei denn, es handelt sich um Reinvestitionen in Form von Minimumgarantien oder Koproduktionsbeiträgen;
-- g.[^55] ...
-- h.[^56] Filme, deren Verleih aus dem Filmförderungsfonds des Europarats «EURIMAGES»[^57] gefördert wurde, wenn der Finanzierungsanteil des Bundes zusammen mit dem Finanzierungsanteil aus dem Filmförderungsfond «EURIMAGES» 50 Prozent der Verleihkosten übersteigt;
+- f.[^57] Filme, für die Gutschriften der erfolgsabhängigen Verleihförderung nach dieser Verordnung in die Promotionstätigkeit oder in den Ankauf von Kopien reinvestiert werden, es sei denn, es handelt sich um Reinvestitionen in Form von Minimumgarantien oder Koproduktionsbeiträgen;
+- g.[^58] …
+- h.[^59] Filme, deren Verleih aus dem Filmförderungsfonds des Europarats «EURIMAGES»[^60] gefördert wurde, wenn der Finanzierungsanteil des Bundes zusammen mit dem Finanzierungsanteil aus dem Filmförderungsfond «EURIMAGES» 50 Prozent der Verleihkosten übersteigt;
 - i. Filme, deren Verleihförderung nach dieser Verordnung zweimal abgelehnt wurden.
 
 ###### Art. 46 Anrechenbare Kosten
@@ -578,10 +579,10 @@ Anrechenbar sind die Kosten für folgende Budgetposten:
 - a. Promotionsmaterial;
 - b. Ankauf von Werbeflächen;
 - c. weitere Promotionskosten;
-- d.[^58] Materialkosten wie Kopien, Digital Cinema Package (DCP) und Encodierung;
-- e.[^59] Synchronisation, Untertitelung und Audiodeskription.
+- d.[^61] Materialkosten wie Kopien, Digital Cinema Package (DCP) und Encodierung;
+- e.[^62] Synchronisation, Untertitelung und Audiodeskription.
 
-###### Art. 47[^60] Förderungskriterien und ihre Gewichtung
+###### Art. 47[^63] Förderungskriterien und ihre Gewichtung
 
 <sup>1</sup>
 
@@ -615,17 +616,17 @@ Filme werden nach Massgabe ihrer Herstellungskosten in folgende Kategorien einge
 | 15–24 | 25 000 |
 | 25–39 | 30 000 |
 | 40–59 | 40 000 |
-| 60–99 | 60 000.[^61] |
+| 60–99 | 60 000.[^64] |
 
 <sup>3</sup> Pro Kino wird nur eine Leinwand gezählt.
 
-<sup>4</sup> Der Film muss mindestens vier Vorstellungen pro Woche und Leinwand aufweisen. Angerechnet werden nur Vorstellungen mit normalen Eintrittspreisen in registrierten Kinos.[^62]
+<sup>4</sup> Der Film muss mindestens vier Vorstellungen pro Woche und Leinwand aufweisen. Angerechnet werden nur Vorstellungen mit normalen Eintrittspreisen in registrierten Kinos.[^65]
 
 <sup>5</sup> Massgebend für die Beitragsberechnung ist die Anzahl Leinwände in der Woche, in der am meisten Leinwände bespielt werden. Erfolgt der Kinostart in mehreren Sprachregionen der Schweiz innerhalb von zwölf Monaten, so werden die Wochen mit den meisten Leinwänden für jede Sprachregion separat eruiert und anschliessend zusammengezählt.
 
 ###### Art. 49 Auszahlungsmodalitäten
 
-<sup>1</sup> Die erste Rate wird bei bestätigtem Kinostart ausbezahlt, sofern die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent.[^63]
+<sup>1</sup> Die erste Rate wird bei bestätigtem Kinostart ausbezahlt, sofern die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent.[^66]
 
 <sup>2</sup> Wird der Kinostart auf einen Zeitpunkt nach dem nächsten Eingabetermin verschoben, so verfällt die in Aussicht gestellte Finanzhilfe. Auf den nächsten Eingabetermin kann ein neues Gesuch eingereicht werden.
 
@@ -651,11 +652,11 @@ Zur erfolgsabhängigen Verleihförderung zugelassen sind lange Spiel-, Dokumenta
 
 <sup>3</sup>
 
-Nicht zur erfolgsabhängigen Verleihförderung zugelassen sind:[^64]
+Nicht zur erfolgsabhängigen Verleihförderung zugelassen sind:[^67]
 
 - a. Live-Aufnahmen oder Aufzeichnungen von Vorführungen von Werken wie Opern und Konzerte;
 - b. Filme mit Auftrags- oder Werbecharakter, Filme mit vorwiegend didaktischer Zielsetzung und Filme, die die Menschenwürde verletzten, diskriminierend sind, Gewalt verherrlichen oder verharmlosen oder die pornografisch sind (Art. 16 FiG);
-- c.[^65] Schweizer Filme und anerkannte schweizerisch-ausländische Koproduktionen mit Schweizer Regie.
+- c.[^68] Schweizer Filme und anerkannte schweizerisch-ausländische Koproduktionen mit Schweizer Regie.
 
 ###### Art. 52 Berechnung der Gutschriften
 
@@ -669,9 +670,9 @@ Nicht zur erfolgsabhängigen Verleihförderung zugelassen sind:[^64]
 
 | Herkunftsland | Grundbetrag pro Eintritt (in Franken) | 1–25 000 Eintritte (150 % des Grundbetrags, in Franken) | 25 001–100 000 Eintritte (100 % des Grundbetrags, in Franken) | 100 001–200 000 Eintritte (35 % des Grundbetrags, in Franken) |
 |---|---|---|---|---|
-| Frankreich, Grossbritannien | 0.40 | 0.60 | 0.40 | 0.14 |
-| Deutschland, Italien, Spanien | 0.55 | 0.82 | 0.55 | 0.20 |
-| Andere MEDIA-Länder | 0.80 | 1.20 | 0.80 | 0.28.[^66] |
+| Frankreich, Grossbritannien | 0.50 | 0.75 | 0.50 | 0.17 |
+| Deutschland, Italien, Spanien | 0.65 | 0.98 | 0.65 | 0.22 |
+| Andere MEDIA-Länder | 0.90 | 1.35 | 0.90 | 0.31.[^69] |
 
 <sup>5</sup> Übersteigt der Gesamtbetrag aller Gutschriften eines Kalenderjahrs die zur Verfügung stehenden Mittel, so werden die Gutschriften proportional gekürzt.
 
@@ -689,7 +690,7 @@ Gutschriften aus der erfolgsabhängigen Verleihförderung nach dieser Verordnung
 - b. Optionen auf Filmrechte oder den Ankauf von Filmrechten an ausländischen Filmen aus MEDIA-Ländern (Minimumgarantien);
 - c. die Promotionskosten von ausländischen Filmen aus MEDIA-Ländern.
 
-<sup>2</sup> Ausgeschlossen ist die Reinvestition in die Promotion von Filmen, deren Verleih vom BAK mit selektiver Verleihförderung nach dieser Verordnung oder nach den Artikeln 7 Absatz 2 Buchstabe e oder 14*a* Buchstaben a und b FiFV[^67] gefördert wird.[^68]
+<sup>2</sup> Ausgeschlossen ist die Reinvestition in die Promotion von Filmen, deren Verleih vom BAK mit selektiver Verleihförderung nach dieser Verordnung oder nach den Artikeln 7 Absatz 2 Buchstabe e oder 14*a* Buchstaben a und b FiFV[^70] gefördert wird.[^71]
 
 <sup>3</sup>
 
@@ -698,13 +699,13 @@ Anrechenbar für die Reinvestition sind:
 - a. Kosten, die den Betrag von 5000 Franken übersteigen und die nach Ablauf des für die Gutschriftenberechnung massgeblichen Kalenderjahrs bezahlt wurden; und
 - b. Verpflichtungen, die den Betrag von 5000 Franken übersteigen und die nach Ablauf des für die Gutschriftenberechnung massgeblichen Kalenderjahrs eingegangen wurden.
 
-<sup>4</sup> Die Gutschrift muss innerhalb der zwölfmonatigen Frist, die in der Mitteilung über die Höhe der Gutschrift genannt wird, reinvestiert werden.[^69]
+<sup>4</sup> Die Gutschrift muss innerhalb der zwölfmonatigen Frist, die in der Mitteilung über die Höhe der Gutschrift genannt wird, reinvestiert werden.[^72]
 
-###### Art. 54[^70] Zulässiger Anteil der Reinvestition an den anrechenbaren Kosten
+###### Art. 54[^73] Zulässiger Anteil der Reinvestition an den anrechenbaren Kosten
 
 Die Reinvestition der Gutschriften darf 60 Prozent der anrechenbaren Kosten nicht überschreiten.
 
-###### Art. 55[^71] Auszahlungsmodalitäten und Verfall der Gutschrift
+###### Art. 55[^74] Auszahlungsmodalitäten und Verfall der Gutschrift
 
 <sup>1</sup> Trifft das Reinvestitionsgesuch nicht innerhalb der Reinvestitionsfrist beim BAK ein, so verfällt die Gutschrift.
 
@@ -726,8 +727,8 @@ Ein Gesuch um Finanzhilfen für Weiterbildungsprojekte mit europäischer beziehu
 
 Finanzhilfen können gewährt werden für:
 
-- a.[^72] Weiterbildungsprojekte, die dazu beitragen, dass die teilnehmenden Filmschaffenden bei ihrer Arbeit einen europäischen oder internationalen Ansatz verfolgen;
-- b.[^73]
+- a.[^75] Weiterbildungsprojekte, die dazu beitragen, dass die teilnehmenden Filmschaffenden bei ihrer Arbeit einen europäischen oder internationalen Ansatz verfolgen;
+- b.[^76]
   Weiterbildungsprojekte in folgenden Bereichen:
   - 1. Publikumsgewinnung, Drehbuchschreiben, innovative Erzählformen, Marketing, Verleih, Vertrieb und Auswertung,
   - 2. finanzielles und wirtschaftliches Management mit einem besonderen Schwerpunkt «Erleichterung des Zugangs zu Finanzierungen»,
@@ -750,7 +751,7 @@ Finanzhilfen können gewährt werden für:
 
 ###### Art. 58 Besondere Anforderungen bei Kumulierung von Förderinstrumenten
 
-Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV[^74] gefördert, so ist zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan einzureichen.
+Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV[^77] gefördert, so ist zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan einzureichen.
 
 ###### Art. 59 Anrechenbare Kosten
 
@@ -765,7 +766,7 @@ Anrechenbar sind folgende Kosten:
 
 <sup>2</sup> Für jedes Projekt, für das um Finanzhilfe ersucht wird, muss ein separates Budget eingereicht werden.
 
-###### Art. 60[^75] Förderungskriterien und ihre Gewichtung
+###### Art. 60[^78] Förderungskriterien und ihre Gewichtung
 
 <sup>1</sup> Im Gesuch sind die einzelnen Förderungskriterien aufzuführen und Angaben dazu zu machen.
 
@@ -788,9 +789,9 @@ Anrechenbar sind folgende Kosten:
 
 <sup>2</sup> Insgesamt darf der Bundesanteil höchstens 80 Prozent der anrechenbaren Kosten betragen.
 
-###### Art. 62[^76] Auszahlungsmodalitäten
+###### Art. 62[^79] Auszahlungsmodalitäten
 
-<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung sichergestellt und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent; bei Projekten, die sich über mehr als ein Jahr erstrecken, sind die 60 Prozent entsprechend dem Finanzierungsbedarf auf mehrere Raten aufzuteilen.
+<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung gesichert ist und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 70 Prozent; bei Projekten, die sich über mehr als ein Jahr erstrecken, sind die 70 Prozent entsprechend dem Finanzierungsbedarf auf mehrere Raten aufzuteilen.[^80]
 
 <sup>2</sup> Die letzte Rate wird ausbezahlt, nachdem die Abrechnung und ein Abschlussbericht vorgelegt wurden.
 
@@ -803,7 +804,7 @@ Ein Gesuch um Finanzhilfen zur Erleichterung des Marktzugangs kann eine im audio
 - a. die mehrheitlich im Besitz von Personen mit Wohnsitz in der Schweiz ist; und
 - b. deren leitende Angestellte ihren Wohnsitz in der Schweiz haben.
 
-###### Art. 64[^77] Förderbare Projekte und Massnahmen
+###### Art. 64[^81] Förderbare Projekte und Massnahmen
 
 <sup>1</sup>
 
@@ -823,13 +824,13 @@ Keine Finanzhilfen können gewährt werden:
 
 ###### Art. 65 Besondere Anforderungen bei einer Kumulierung <br>von Förderungsinstrumenten
 
-Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV[^78] gefördert, so ist zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan einzureichen.
+Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV[^82] gefördert, so ist zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan einzureichen.
 
 ###### Art. 66 Anrechenbare Kosten
 
 <sup>1</sup>
 
-Anrechenbar sind folgende Kosten:[^79]
+Anrechenbar sind folgende Kosten:[^83]
 
 - a. höchstens 40 Prozent der Gesamtkosten für Personalkosten des Projekts;
 - b. Kosten für die Auftragsvergabe an Dritte;
@@ -837,7 +838,7 @@ Anrechenbar sind folgende Kosten:[^79]
 
 <sup>2</sup> Für jedes Projekt, für das um Finanzhilfe ersucht wird, muss ein separates Budget eingereicht werden.
 
-###### Art. 67[^80] Förderungskriterien und ihre Gewichtung
+###### Art. 67[^84] Förderungskriterien und ihre Gewichtung
 
 <sup>1</sup> Im Gesuch sind die einzelnen Förderungskriterien aufzuführen und Angaben dazu zu machen.
 
@@ -872,9 +873,9 @@ Anrechenbar sind folgende Kosten:[^79]
 
 Die Finanzhilfe darf höchstens 60 Prozent der anrechenbaren Kosten betragen.
 
-###### Art. 69[^81] Auszahlungsmodalitäten
+###### Art. 69[^85] Auszahlungsmodalitäten
 
-<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung gesichert und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent; bei Projekten, die sich über mehr als ein Jahr erstrecken, sind die 60 Prozent entsprechend dem Finanzierungsbedarf auf mehrere Raten aufzuteilen.
+<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung gesichert ist und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 70 Prozent; bei Projekten, die sich über mehr als ein Jahr erstrecken, sind die 70 Prozent entsprechend dem Finanzierungsbedarf auf mehrere Raten aufzuteilen.[^86]
 
 <sup>2</sup> Die letzte Rate wird ausbezahlt, nachdem die Projektabrechnung und ein Abschlussbericht vorgelegt wurden.
 
@@ -887,13 +888,13 @@ Ein Gesuch um Finanzhilfen der Programmations- und Promotionsförderung kann ein
 - a. die mehrheitlich im Besitz von Personen mit Wohnsitz in der Schweiz ist; und
 - b. deren leitende Angestellte ihren Wohnsitz in der Schweiz haben.
 
-###### Art. 71[^82] Förderbare Massnahmen und Projekte
+###### Art. 71[^87] Förderbare Massnahmen und Projekte
 
 <sup>1</sup>
 
 Finanzhilfen können gewährt werden für Filmfestivals, deren Programmation folgende Anforderungen erfüllt:
 
-- a. Mindestens 70 Prozent der am Festival im Programmkatalog genannten Filme oder mindestens 100 Langfilme beziehungsweise mindestens 400 Kurzfilme stammen aus MEDIA-Ländern oder der Schweiz.
+- a.[^88] Mindestens 50 Prozent der im Programmkatalog genannten Filme oder mindestens 100 Langfilme beziehungsweise mindestens 400 Kurzfilme stammen aus MEDIA-Ländern oder der Schweiz;
 - b. Höchstens 50 Prozent der Filme nach Buchstabe a wurden überwiegend von einer Produktionsfirma aus der Schweiz hergestellt.
 - c. Die im Programmkatalog genannten Filme stammen aus mindestens 14 MEDIA-Ländern und der Schweiz.
 
@@ -906,7 +907,7 @@ Keine Finanzhilfen können gewährt werden für Festivals, die:
 
 ###### Art. 72 Besondere Anforderungen bei einer Kumulation <br>von Förderungsinstrumenten
 
-Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV[^83] gefördert, so ist zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan einzureichen.
+Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV[^89] gefördert, so ist zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan einzureichen.
 
 ###### Art. 73 Anrechenbare Kosten
 
@@ -941,7 +942,7 @@ Nicht anrechenbar sind:
 
 <sup>4</sup> Für jedes Projekt, für das um Finanzhilfe ersucht wird, muss ein separates Budget eingereicht werden.
 
-###### Art. 74[^84] Förderungskriterien und ihre Gewichtung
+###### Art. 74[^90] Förderungskriterien und ihre Gewichtung
 
 <sup>1</sup> Im Gesuch sind die einzelnen Förderungskriterien aufzuführen und Angaben dazu zu machen.
 
@@ -958,7 +959,7 @@ Nicht anrechenbar sind:
 
 <sup>4</sup> Übersteigen die förderbaren Projekte die für einen Eingabetermin verfügbaren Kredite, so werden die Projekte mit der höchsten Punktzahl gefördert.
 
-###### Art. 75[^85] Bemessung der Finanzhilfe
+###### Art. 75[^91] Bemessung der Finanzhilfe
 
 <sup>1</sup> Die Finanzhilfe darf höchstens 60 Prozent der anrechenbaren Kosten betragen. Es gelten folgende Höchstbeiträge pro Festivalausgabe:
 
@@ -984,11 +985,11 @@ Nicht anrechenbar sind:
 
 ###### Art. 76 Auszahlungsmodalitäten
 
-<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung sichergestellt und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent.
+<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung gesichert ist und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 70 Prozent.[^92]
 
 <sup>2</sup> Die zweite Rate wird ausbezahlt, nachdem die Abrechnung und ein Abschlussbericht vorgelegt wurden.
 
-## 9. Abschnitt:[^86] Förderung der europäischen Zusammenarbeit in der Filmvermittlung
+## 9. Abschnitt:[^93] Förderung der europäischen Zusammenarbeit in der Filmvermittlung
 
 ###### Art. 76a Anforderungen an die gesuchstellende Organisation
 
@@ -1031,7 +1032,7 @@ Keine Finanzhilfen werden gewährt für:
 
 ###### Art. 76c Besondere Anforderungen bei einer Kumulation von Förderungsinstrumenten
 
-Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach dieser Verordnung oder nach der FiFV[^87] gefördert, so sind zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan einzureichen.
+Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach dieser Verordnung oder nach der FiFV[^94] gefördert, so sind zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan einzureichen.
 
 ###### Art. 76d Anrechenbare Kosten
 
@@ -1070,19 +1071,19 @@ Anrechenbar sind folgende Kosten:
 
 ###### Art. 76g Auszahlungsmodalitäten
 
-<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung sichergestellt ist, namentlich wenn eine allfällige Finanzierung durch das Filmförderungsprogramm MEDIA der Europäischen Union bestätigt und die Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent; bei Projekten, die sich über mehr als zwei Jahre erstrecken, sind die 60 Prozent entsprechend dem Finanzierungsbedarf auf mehrere Raten aufzuteilen.
+<sup>1</sup> Die erste Rate wird ausbezahlt, wenn die Durchführung gesichert ist, namentlich wenn eine allfällige Finanzierung durch das Filmförderungsprogramm MEDIA der Europäischen Union bestätigt und die Restfinanzierung nachgewiesen sind. Sie beträgt höchstens 70 Prozent; bei Projekten, die sich über mehr als zwei Jahre erstrecken, sind die 70 Prozent entsprechend dem Finanzierungsbedarf auf mehrere Raten aufzuteilen.[^95]
 
 <sup>2</sup> Die letzte Rate wird ausbezahlt, nachdem die Abrechnung und ein Abschlussbericht vorgelegt wurden.
 
 # 4. Kapitel: Schlussbestimmungen
 
-###### Art. 77[^88] Übergangsbestimmung
+###### Art. 77[^96] Übergangsbestimmung
 
 Die Berechnung der Gutschriften der erfolgsabhängigen Verleihförderung (Art. 52 Abs. 4) für das Kalenderjahr 2018 erfolgt nach den Ansätzen des bisherigen Rechts.
 
-###### Art. 77a[^89] Übergangsbestimmung zur Änderung vom 18. November 2020 <br>(Verleihförderungen im Zusammenhang mit Covid-19)
+###### Art. 77a[^97] Übergangsbestimmung zur Änderung vom 18. November 2020 <br>(Verleihförderungen im Zusammenhang mit Covid-19)
 
-<sup>1</sup> Wird ein Gesuch um selektive Filmförderung für den Verleih von europäischen Filmen nach den Artikeln 44–49 im Jahr 2021 eingereicht, so darf die Finanzhilfe nach Artikel 48 Absatz 1 höchstens 70 Prozent der anrechenbaren Kosten betragen.
+<sup>1</sup> Wird ein Gesuch um selektive Filmförderung für den Verleih von europäischen Filmen nach den Artikeln 44–49 im Jahr 2021 oder 2022 eingereicht, so darf die Finanzhilfe in Abweichung von Artikel 48 Absatz 1 höchstens 70 Prozent der anrechenbaren Kosten betragen.[^98]
 
 <sup>2</sup> Die Berechnung der Gutschriften der erfolgsabhängigen Filmförderung für den Verleih von europäischen Filmen nach Artikel 52 für die Kalenderjahre 2020 und 2021 erfolgt anhand der tatsächlich erzielten Eintritte.
 
@@ -1090,15 +1091,19 @@ Die Berechnung der Gutschriften der erfolgsabhängigen Verleihförderung (Art. 5
 
 <sup>4</sup> Übersteigen die Gutschriften nach den Absätzen 2 und 3 die verfügbaren Mittel, so werden zuerst die Gutschriften nach Absatz 3 anteilsmässig gekürzt.
 
-<sup>5</sup> Auf die Reinvestition von Gutschriften nach den Artikeln 53–55 ist das im Zeitpunkt der Gesuchstellung geltende Recht anwendbar. Für Reinvestitionsgesuche, die im Jahr 2021 eingereicht werden, gilt ein Anteil von 70 Prozent an den anrechenbaren Kosten (Art. 54).
+<sup>5</sup> Auf die Reinvestition von Gutschriften nach den Artikeln 53–55 ist das im Zeitpunkt der Gesuchstellung geltende Recht anwendbar. Für Reinvestitionsgesuche, die im Jahr 2021 oder 2022 eingereicht werden, gilt in Abweichung von Artikel 54 ein Anteil von 70 Prozent an den anrechenbaren Kosten.[^99]
+
+###### Art. 77b[^100] Übergangsbestimmungen zur Änderung vom 18. Februar 2022
+
+Die Berechnung der Gutschriften der erfolgsabhängigen Verleihförderung (Art. 52 Abs. 4) für das Kalenderjahr 2021 erfolgt nach den neuen Ansätzen.
 
 ###### Art. 78 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt auf den 1. Juli 2016 in Kraft.
 
-<sup>2</sup> ...[^90]
+<sup>2</sup> …[^101]
 
-<sup>3</sup> Die Anhänge gelten bis zum 31. Dezember 2024.[^91]
+<sup>3</sup> Die Anhänge gelten bis zum 31. Dezember 2024.[^102]
 
 Anhang 1
 
@@ -1274,53 +1279,64 @@ Anhang 3
 [^39]: SR 0.443.2
 [^40]: SR 0.443.3
 [^41]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^42]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^43]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2018 (AS 2018 2353). Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^44]: SR 0.443.2
-[^45]: SR 0.443.3
-[^46]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^42]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^43]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^44]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2018 (AS 2018 2353). Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^45]: SR 0.443.2
+[^46]: SR 0.443.3
 [^47]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^48]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^49]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^50]: SR 221.302
-[^51]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^50]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^51]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
 [^52]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^53]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^53]: SR 221.302
 [^54]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^55]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5985).
-[^56]: Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018 (AS 2018 2353).
-[^57]: Règles 2017–2018 – Programme de soutien à la distribution vom 13. März 2017, kann im Internet kostenlos abgerufen werden unter: www.coe.int/ > FR > Démocratie > Eurimages > Programmes > Distribution > Réglementation en vigueur
-[^58]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^59]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^60]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^55]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^56]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^57]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^58]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5985).
+[^59]: Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018 (AS 2018 2353).
+[^60]: Règles 2017–2018 – Programme de soutien à la distribution vom 13. März 2017, kann im Internet kostenlos abgerufen werden unter: www.coe.int/ > FR > Démocratie > Eurimages > Programmes > Distribution > Réglementation en vigueur
 [^61]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^62]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^63]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^64]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^65]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^66]: Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018 (AS 2018 2353).
-[^67]: SR 443.113
+[^66]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^67]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^68]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^69]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^70]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^69]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^70]: SR 443.113
 [^71]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^72]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^72]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^73]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^74]: SR 443.113
+[^74]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^75]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^76]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^77]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^78]: SR 443.113
+[^77]: SR 443.113
+[^78]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^79]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^80]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^80]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
 [^81]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^82]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^83]: SR 443.113
+[^82]: SR 443.113
+[^83]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^84]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
 [^85]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^86]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^87]: SR 443.113
-[^88]: Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018 (AS 2018 2353).
-[^89]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
-[^90]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5985).
-[^91]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^86]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^87]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^88]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^89]: SR 443.113
+[^90]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^91]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^92]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^93]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^94]: SR 443.113
+[^95]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^96]: Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018 (AS 2018 2353).
+[^97]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^98]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^99]: Fassung gemäss Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^100]: Eingefügt durch Ziff. I der V des EDI vom 18. Febr. 2022, in Kraft seit 1. Jan. 2022 (AS 2022 136).
+[^101]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5985).
+[^102]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
