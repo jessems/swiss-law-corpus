@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Ordonnance du 30 novembre 2018 sur le système d'information relatif à l'admission à la circulation (OSIAC)"
 short: "OSIAC"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-783-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-783-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le système d’information relatif à l’admission <br>à l
 
 (OSIAC)
 
-du 30 novembre 2018 (Etat le 1<sup>er</sup> janvier 2020)
+du 30 novembre 2018 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -69,11 +69,11 @@ Le sous-système SIAC-Véhicules contient les données ci-après relatives aux v
 
 <sup>3</sup> Les organes de police et les organes douaniers chargés des tâches de police routière transmettent au SIAC les données du système de recherches informatisées de police (RIPOL) relatives à l’interdiction et à la levée d’interdiction des véhicules et des plaques de contrôle dont l’avis de recherche est publié, conformément à l’ordonnance RIPOL du 26 octobre 2016[^3].
 
-<sup>4</sup> L’Administration fédérale des douanes (AFD) transmet au SIAC les données nécessaires au contrôle du dédouanement et à l’imposition selon la loi fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles (Limpauto)[^4]. Elle peut également confier cette tâche aux autorités chargées de délivrer et de retirer les permis de circulation.
+<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^4] transmet au SIAC les données nécessaires au contrôle du dédouanement et à l’imposition selon la loi fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles (Limpauto)[^5]. Il peut également confier cette tâche aux autorités chargées de délivrer et de retirer les permis de circulation.
 
 <sup>5</sup> L’autorité compétente au sein du Département fédéral de la défense, de la protection de la population et des sports transmet au SIAC les données nécessaires au rationnement des carburants, à la réquisition et à la location de véhicules pour l’armée, la protection civile et l’approvisionnement économique du pays.
 
-<sup>6</sup> Les assureurs transmettent au SIAC les données visées à l’annexe 1, let. A, ch. 2, de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^5] et les données sur la suspension ou la cessation de l’assurance.
+<sup>6</sup> Les assureurs transmettent au SIAC les données visées à l’annexe 1, let. A, ch. 2, de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^6] et les données sur la suspension ou la cessation de l’assurance.
 
 # Section 3 Sous-système SIAC-Personnes
 
@@ -103,9 +103,9 @@ Le sous-système SIAC-Personnes contient les données:
 
 <sup>1</sup> L’OFROU saisit dans le SIAC les données relatives aux cartes de conducteur et aux cartes d’entreprise visées à l’annexe 2, ch. 21 et 23, et toute modification de ces données.
 
-<sup>2</sup> Les autorités cantonales compétentes (art. 23, al. 1, de l’ordonnance du 19 juin 1995 sur les chauffeurs [OTR 1][^6]) transmettent au SIAC les données relatives aux cartes de contrôle visées à l’annexe 2, ch. 24 et toute modification de ces données.
+<sup>2</sup> Les autorités cantonales compétentes (art. 23, al. 1, de l’ordonnance du 19 juin 1995 sur les chauffeurs [OTR 1][^7]) transmettent au SIAC les données relatives aux cartes de contrôle visées à l’annexe 2, ch. 24 et toute modification de ces données.
 
-<sup>3</sup> L’AFD transmet au SIAC les données relatives aux cartes d’atelier visées à l’annexe 2, ch. 22 et toute modification de ces données.
+<sup>3</sup> L’OFDF transmet au SIAC les données relatives aux cartes d’atelier visées à l’annexe 2, ch. 22 et toute modification de ces données.
 
 # Section 4 Sous-système SIAC-Mesures
 
@@ -146,7 +146,7 @@ Aux fins prévues à l’art. 89*b*, let. h et i, LCR, l’OFROU peut:
 - b. apparier les données contenues dans le sous-système SIAC-Analyse avec des données issues du système d’analyse du système d’information relatif aux accidents de la route et les analyser;
 - c. apparier les données contenues dans le sous-système SIAC-Analyse avec d’autres données techniques et les analyser.
 
-<sup>2</sup> L’art. 14*a* de la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^7] régit les appariements avec les données de l’Office fédéral de la statistique (OFS) ou les données qui ont été recueillies dans le cadre de la LSF.
+<sup>2</sup> L’art. 14*a* de la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^8] régit les appariements avec les données de l’Office fédéral de la statistique (OFS) ou les données qui ont été recueillies dans le cadre de la LSF.
 
 # Section 6 Dispositions communes
 
@@ -164,10 +164,10 @@ Les données doivent être transmises au SIAC via les interfaces et selon les pr
 
 <sup>1</sup>
 
-Outre les autorités visées à l’art. 89*d* LCR, l’AFD peut traiter les données nécessaires:
+Outre les autorités visées à l’art. 89*d* LCR, l’OFDF peut traiter les données nécessaires:
 
-- a. au contrôle du dédouanement et de l’imposition selon la Limpauto[^8];
-- b. à la perception de la redevance sur le trafic des poids lourds liée aux prestations selon la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds[^9].
+- a. au contrôle du dédouanement et de l’imposition selon la Limpauto[^9];
+- b. à la perception de la redevance sur le trafic des poids lourds liée aux prestations selon la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds[^10].
 
 <sup>2</sup> Les services pouvant accéder en ligne aux données du SIAC conformément à l’art. 89*e* LCR désignent les personnes habilitées à consulter les données.
 
@@ -180,9 +180,9 @@ L’OFROU publie chaque année:
 - a. une statistique concernant les autorisations de conduire;
 - b. une statistique sur les mesures administratives.
 
-<sup>2</sup> Il établit chaque année une liste des ateliers agréés et des cartes d’atelier correspondantes. Sont mentionnés dans la liste les ateliers agréés pour l’installation, le contrôle subséquent et la réparation de tachygraphes conformément à l’art. 101 de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers[^10].
+<sup>2</sup> Il établit chaque année une liste des ateliers agréés et des cartes d’atelier correspondantes. Sont mentionnés dans la liste les ateliers agréés pour l’installation, le contrôle subséquent et la réparation de tachygraphes conformément à l’art. 101 de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers[^11].
 
-<sup>3</sup> L’OFS publie la statistique des véhicules conformément à l’art. 127 de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^11].
+<sup>3</sup> L’OFS publie la statistique des véhicules conformément à l’art. 127 de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^12].
 
 ###### Art. 18 Communication des données
 
@@ -194,13 +194,13 @@ L’OFROU publie chaque année:
 
 <sup>4</sup> L’OFROU peut également mettre à la disposition du public des données anonymisées ou des données techniques.
 
-<sup>5</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^12], la LSF[^13] et l’ordonnance du 30 juin 1993 sur les relevés statistiques[^14].
+<sup>5</sup> La communication de données à des fins de statistique ou de recherche est régie par la LPD, l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^13], la LSF[^14] et l’ordonnance du 30 juin 1993 sur les relevés statistiques[^15].
 
 ###### Art. 19 Échange de données avec des autorités étrangères
 
 <sup>1</sup> Des données du SIAC peuvent être communiquées à des autorités étrangères pour autant qu’un traité international le prévoie.
 
-<sup>2</sup> L’échange de données avec les autorités étrangères compétentes est autorisé pour vérifier le caractère unique de la carte de conducteur selon l’art. 13*b*, al. 4, OTR 1[^15].
+<sup>2</sup> L’échange de données avec les autorités étrangères compétentes est autorisé pour vérifier le caractère unique de la carte de conducteur selon l’art. 13*b*, al. 4, OTR 1[^16].
 
 ###### Art. 20 Sécurité des données
 
@@ -283,7 +283,7 @@ Annexe 1
 ### 16 Autres données destinées à un usage précis (art. 89b LCR)
 
 - – Données relatives au blocage
-- – Données relatives au contrôle du dédouanement et de l’imposition selon la Limpauto[^16]
+- – Données relatives au contrôle du dédouanement et de l’imposition selon la Limpauto[^17]
 - – Données relatives à la perception de la redevance sur le trafic des poids lourds liée aux prestations
 - – Données relatives au rationnement des carburants, à la réquisition et à la location de véhicules pour l’armée, la protection civile et l’approvisionnement économique du pays
 
@@ -539,35 +539,36 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 23 août 2000 sur le registre des autorisations de conduire[^17];
-- 2. l’ordonnance du 18 octobre 2000 sur le registre ADMAS[^18];
-- 3. l’ordonnance du 3 septembre 2003 sur le registre MOFIS[^19];
-- 4. l’ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe[^20].
+- 1. l’ordonnance du 23 août 2000 sur le registre des autorisations de conduire[^18];
+- 2. l’ordonnance du 18 octobre 2000 sur le registre ADMAS[^19];
+- 3. l’ordonnance du 3 septembre 2003 sur le registre MOFIS[^20];
+- 4. l’ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe[^21].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^21]
+…[^22]
 
 [^1]: RS 741.01
 [^2]: RS 235.1
 [^3]: RS 361.0
-[^4]: RS 641.51
-[^5]: RS 741.31
-[^6]: RS 822.221
-[^7]: RS 431.01
-[^8]: RS 641.51
-[^9]: RS 641.81
-[^10]: RS 741.41
-[^11]: RS 741.51
-[^12]: RS 235.11
-[^13]: RS 431.01
-[^14]: RS 431.012.1
-[^15]: RS 822.221
-[^16]: RS 641.51
-[^17]: [RO 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903]
-[^18]: [RO 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655]
-[^19]: [RO 2003 3376, 2007 109, 2008 4943 ch. I 18, 2010 1657]
-[^20]: [RO 2006 1703, 2011 3911]
-[^21]: Les mod. peuvent être consultées au RO 2018 4997.
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: RS 641.51
+[^6]: RS 741.31
+[^7]: RS 822.221
+[^8]: RS 431.01
+[^9]: RS 641.51
+[^10]: RS 641.81
+[^11]: RS 741.41
+[^12]: RS 741.51
+[^13]: RS 235.11
+[^14]: RS 431.01
+[^15]: RS 431.012.1
+[^16]: RS 822.221
+[^17]: RS 641.51
+[^18]: [RO 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
+[^19]: [RO 2000 2800; 2002 3320; 2004 2871, 5073, 2007 107, 5043; 2010 1655]
+[^20]: [RO 2003 3376; 2007 109; 2008 4943 ch. I 18; 2010 1657]
+[^21]: [RO 2006 1703; 2011 3911]
+[^22]: Les mod. peuvent être consultées au RO 2018 4997.

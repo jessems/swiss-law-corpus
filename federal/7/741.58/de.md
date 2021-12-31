@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Verordnung vom 30. November 2018 über das Informationssystem Verkehrszulassung (IVZV)"
 short: "IVZV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2018-783-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-783-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Informationssystem Verkehrszulassung
 
 (IVZV)
 
-vom 30. November 2018 (Stand am 1. Januar 2020)
+vom 30. November 2018 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -69,11 +69,11 @@ Das Subsystem IVZ-Fahrzeuge enthält folgende Daten zu den von schweizerischen B
 
 <sup>3</sup> Die Polizeiorgane sowie die mit verkehrspolizeilichen Aufgaben betrauten Zollorgane übermitteln dem IVZ die Daten zur Sperrung und Entsperrung von Fahrzeugen und Kontrollschildern, die zur Fahndung ausgeschrieben sind, aus dem automatisierten Polizeifahndungssystem (RIPOL) nach der RIPOL-Verordnung vom 26. Oktober 2016[^3].
 
-<sup>4</sup> Die Eidgenössische Zollverwaltung (EZV) übermittelt dem IVZ die für die Kontrolle der Verzollung und Versteuerung nach dem Automobilsteuergesetz vom 21. Juni 1996[^4] (AstG) erforderlichen Daten. Sie kann auch die für die Erteilung und den Entzug der Fahrzeugausweise zuständigen Behörden damit beauftragen.
+<sup>4</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^4] übermittelt dem IVZ die für die Kontrolle der Verzollung und Versteuerung nach dem Automobilsteuergesetz vom 21. Juni 1996[^5] (AstG) erforderlichen Daten. Es kann auch die für die Erteilung und den Entzug der Fahrzeugausweise zuständigen Behörden damit beauftragen.
 
 <sup>5</sup> Die zuständige Behörde im Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport übermittelt dem IVZ die für die Treibstoffrationierung sowie die Belegung und Einmietung von Fahrzeugen für die Armee, den Zivilschutz und die wirtschaftliche Landesversorgung erforderlichen Daten.
 
-<sup>6</sup> Die Versicherer übermitteln dem IVZ die Daten nach Anhang 1 Kapitel A Ziffer 2 der Verkehrsversicherungsverordnung vom 20. November 1959[^5] sowie die Daten über das Aussetzen oder Aufhören der Versicherung.
+<sup>6</sup> Die Versicherer übermitteln dem IVZ die Daten nach Anhang 1 Kapitel A Ziffer 2 der Verkehrsversicherungsverordnung vom 20. November 1959[^6] sowie die Daten über das Aussetzen oder Aufhören der Versicherung.
 
 # 3. Abschnitt: Subsystem IVZ-Personen
 
@@ -103,9 +103,9 @@ Das Subsystem IVZ-Personen enthält folgende Daten:
 
 <sup>1</sup> Das ASTRA erfasst die Daten zu den Fahrerkarten und zu den Unternehmenskarten nach Anhang 2 Ziffern 21 und 23 sowie Änderungen dieser Daten im IVZ.
 
-<sup>2</sup> Die kantonal zuständigen Behörden (Art. 23 Abs. 1 der Chauffeurverordnung vom 19. Juni 1995[^6], ARV 1) übermitteln dem IVZ die Daten zu den Kontrollkarten nach Anhang 2 Ziffer 24 sowie Änderungen dieser Daten.
+<sup>2</sup> Die kantonal zuständigen Behörden (Art. 23 Abs. 1 der Chauffeurverordnung vom 19. Juni 1995[^7], ARV 1) übermitteln dem IVZ die Daten zu den Kontrollkarten nach Anhang 2 Ziffer 24 sowie Änderungen dieser Daten.
 
-<sup>3</sup> Die EZV übermittelt dem IVZ die Daten zu den Werkstattkarten nach Anhang 2 Ziffer 22 sowie Änderungen dieser Daten.
+<sup>3</sup> Das BAZG übermittelt dem IVZ die Daten zu den Werkstattkarten nach Anhang 2 Ziffer 22 sowie Änderungen dieser Daten.
 
 # 4. Abschnitt: Subsystem IVZ-Massnahmen
 
@@ -146,7 +146,7 @@ Das ASTRA kann zu den Zwecken nach Artikel 89*b* Buchstaben h und i SVG:
 - b. die Daten im IVZ-Auswertung mit Daten aus dem Auswertungssystem des Informationssystems Strassenverkehrsunfälle verknüpfen und auswerten;
 - c. die Daten im IVZ-Auswertung mit Sachdaten aus anderen Datenquellen verknüpfen und auswerten.
 
-<sup>2</sup> Für Verknüpfungen mit Daten des Bundesamtes für Statistik (BFS) oder mit Daten, die im Rahmen des Bundesstatistikgesetzes vom 9. Oktober 1992[^7] (BStatG) erhoben worden sind, gilt Artikel 14*a* BStatG.
+<sup>2</sup> Für Verknüpfungen mit Daten des Bundesamtes für Statistik (BFS) oder mit Daten, die im Rahmen des Bundesstatistikgesetzes vom 9. Oktober 1992[^8] (BStatG) erhoben worden sind, gilt Artikel 14*a* BStatG.
 
 # 6. Abschnitt: Gemeinsame Bestimmungen
 
@@ -164,10 +164,10 @@ Die Übermittlung von Daten ans IVZ muss über die vom ASTRA definierten Schnitt
 
 <sup>1</sup>
 
-Die EZV kann neben den Behörden nach Artikel 89*d* SVG die Daten bearbeiten, die erforderlich sind für:
+Das BAZG kann neben den Behörden nach Artikel 89*d* SVG die Daten bearbeiten, die erforderlich sind für:
 
-- a. die Kontrolle der Verzollung und Versteuerung nach dem AstG[^8];
-- b. die Erhebung der leistungsabhängigen Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^9].
+- a. die Kontrolle der Verzollung und Versteuerung nach dem AstG[^9];
+- b. die Erhebung der leistungsabhängigen Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^10].
 
 <sup>2</sup> Die Stellen, die nach Artikel 89*e* SVG durch ein Abrufverfahren Einsicht in Daten des IVZ nehmen können, bezeichnen die Personen, die zur Einsicht berechtigt sind.
 
@@ -180,9 +180,9 @@ Das ASTRA veröffentlicht jährlich:
 - a. eine Statistik über die Fahrberechtigungen;
 - b. eine Statistik über die Administrativmassnahmen.
 
-<sup>2</sup> Es erstellt jährlich ein Verzeichnis der bewilligten Werkstätten und der zugehörigen Werkstattkarten. Im Verzeichnis aufgeführt sind die zum Einbau, zur Nachprüfung und zur Reparatur von Fahrtschreibern zugelassenen Werkstätten nach Artikel 101 der Verordnung vom 19. Juni 1995[^10] über die technischen Anforderungen an Strassenfahrzeuge.
+<sup>2</sup> Es erstellt jährlich ein Verzeichnis der bewilligten Werkstätten und der zugehörigen Werkstattkarten. Im Verzeichnis aufgeführt sind die zum Einbau, zur Nachprüfung und zur Reparatur von Fahrtschreibern zugelassenen Werkstätten nach Artikel 101 der Verordnung vom 19. Juni 1995[^11] über die technischen Anforderungen an Strassenfahrzeuge.
 
-<sup>3</sup> Das BFS veröffentlicht die Fahrzeugstatistik nach Artikel 127 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^11].
+<sup>3</sup> Das BFS veröffentlicht die Fahrzeugstatistik nach Artikel 127 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^12].
 
 ###### Art. 18 Datenbekanntgabe
 
@@ -194,13 +194,13 @@ Das ASTRA veröffentlicht jährlich:
 
 <sup>4</sup> Das ASTRA kann anonymisierte Daten oder Sachdaten auch der Öffentlichkeit zugänglich machen.
 
-<sup>5</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Verordnung vom 14. Juni 1993[^12] zum Bundesgesetz über den Datenschutz sowie nach dem BStatG[^13] und der Statistikerhebungsverordnung vom 30. Juni 1993[^14].
+<sup>5</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Verordnung vom 14. Juni 1993[^13] zum Bundesgesetz über den Datenschutz sowie nach dem BStatG[^14] und der Statistikerhebungsverordnung vom 30. Juni 1993[^15].
 
 ###### Art. 19 Datenaustausch mit ausländischen Behörden
 
 <sup>1</sup> An ausländische Behörden dürfen Daten aus dem IVZ bekannt gegeben werden, soweit ein völkerrechtlicher Vertrag dies vorsieht.
 
-<sup>2</sup> Zur Prüfung der Einmaligkeit der Fahrerkarte nach Artikel 13*b*Absatz 4 ARV 1[^15] ist der Datenaustausch mit den entsprechenden ausländischen Behörden zulässig.
+<sup>2</sup> Zur Prüfung der Einmaligkeit der Fahrerkarte nach Artikel 13*b*Absatz 4 ARV 1[^16] ist der Datenaustausch mit den entsprechenden ausländischen Behörden zulässig.
 
 ###### Art. 20 Datensicherheit
 
@@ -283,7 +283,7 @@ Anhang 1
 ### 16 Weitere zweckgebundene Daten (Art. 89b SVG)
 
 - – Sperrdaten
-- – Daten zur Kontrolle der Verzollung und Versteuerung nach dem AstG[^16]
+- – Daten zur Kontrolle der Verzollung und Versteuerung nach dem AstG[^17]
 - – Daten zur Erhebung der leistungsabhängigen Schwerverkehrsabgabe
 - – Daten zur Treibstoffrationierung sowie zur Belegung oder Einmietung von Fahrzeugen für Armee, Zivilschutz und wirtschaftliche Landesversorgung
 
@@ -539,35 +539,36 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 23. August 2000[^17] über das Fahrberechtigungsregister;
-- 2. ADMAS-Register-Verordnung vom 18. Oktober 2000[^18];
-- 3. MOFIS-Register-Verordnung vom 3. September 2003[^19];
-- 4. Verordnung vom 29. März 2006[^20] über das Fahrtschreiberkartenregister.
+- 1. Verordnung vom 23. August 2000[^18] über das Fahrberechtigungsregister;
+- 2. ADMAS-Register-Verordnung vom 18. Oktober 2000[^19];
+- 3. MOFIS-Register-Verordnung vom 3. September 2003[^20];
+- 4. Verordnung vom 29. März 2006[^21] über das Fahrtschreiberkartenregister.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^21]
+…[^22]
 
 [^1]: SR 741.01
 [^2]: SR 235.1
 [^3]: SR 361.0
-[^4]: SR 641.51
-[^5]: SR 741.31
-[^6]: SR 822.221
-[^7]: SR 431.01
-[^8]: SR 641.51
-[^9]: SR 641.81
-[^10]: SR 741.41
-[^11]: SR 741.51
-[^12]: SR 235.11
-[^13]: SR 431.01
-[^14]: SR 431.012.1
-[^15]: SR 822.221
-[^16]: SR 641.51
-[^17]: [AS 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903]
-[^18]: [AS 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655]
-[^19]: [AS 2003 3376, 2007 109, 2008 4943 Ziff. I 18, 2010 1657]
-[^20]: [AS 2006 1703, 2011 3911]
-[^21]: Die Änderungen können unter AS 2018 4997 konsultiert werden.
+[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^5]: SR 641.51
+[^6]: SR 741.31
+[^7]: SR 822.221
+[^8]: SR 431.01
+[^9]: SR 641.51
+[^10]: SR 641.81
+[^11]: SR 741.41
+[^12]: SR 741.51
+[^13]: SR 235.11
+[^14]: SR 431.01
+[^15]: SR 431.012.1
+[^16]: SR 822.221
+[^17]: SR 641.51
+[^18]: [AS 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903]
+[^19]: [AS 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655]
+[^20]: [AS 2003 3376, 2007 109, 2008 4943 Ziff. I 18, 2010 1657]
+[^21]: [AS 2006 1703, 2011 3911]
+[^22]: Die Änderungen können unter AS 2018 4997 konsultiert werden.
