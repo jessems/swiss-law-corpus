@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Legge federale del 13 dicembre 1996 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Legge sul controllo dei beni a duplice impiego, LBDI)"
 short: "LBDI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul controllo dei beni utilizzabili a fini civili e militari,<
 
 (Legge sul controllo dei beni a duplice impiego, LBDI)
 
-del 13 dicembre 1996 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 13 dicembre 1996 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -120,7 +120,7 @@ Il Consiglio federale può prevedere agevolazioni o eccezioni a misure di contro
 
 <sup>1</sup> Gli organi di controllo sono autorizzati ad accedere durante le ore normali di lavoro e senza preavviso, nei locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a prendere atto di tutti i fascicoli e documenti utili. Sequestrano il materiale a carico. Sono fatte salve le prescrizioni più severe che si applicano se vi è sospetto di reato.
 
-<sup>2</sup> Per i controlli, essi possono farsi assistere dalle polizie cantonali e comunali, nonché dagli organi d’inchiesta dell’Amministrazione delle dogane.[^16] Se vi sono indizi di infrazioni alla presente legge, possono fare intervenire il Servizio delle attività informative della Confederazione e gli organi di polizia federali competenti.[^17]
+<sup>2</sup> Per i controlli, essi possono farsi assistere dalle polizie cantonali e comunali, nonché dagli organi d’inchiesta dell’Ufficio federale della dogana e della sicurezza dei confini. Se vi sono indizi di infrazioni alla presente legge, possono fare intervenire il Servizio delle attività informative della Confederazione e gli organi di polizia federali competenti.[^16]
 
 <sup>3</sup> Gli organi di controllo possono, nel quadro degli obiettivi della presente legge, trattare dati personali. Tra i dati personali degni di particolare protezione, possono essere trattati soltanto quelli concernenti procedimenti e sanzioni amministrative o penali. Possono essere trattati ulteriori dati personali degni di particolare protezione, se indispensabili per la trattazione del singolo caso.
 
@@ -132,7 +132,7 @@ Il Consiglio federale può prevedere agevolazioni o eccezioni a misure di contro
 
 Il Consiglio federale designa i servizi competenti e disciplina i dettagli della procedura. Il controllo alla frontiera compete agli organi di dogana.
 
-###### Art. 12[^18] Rimedi giuridici
+###### Art. 12[^17] Rimedi giuridici
 
 La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle disposizioni generali della procedura amministrativa federale.
 
@@ -140,7 +140,7 @@ La procedura di ricorso contro decisioni fondate sulla presente legge è retta d
 
 Il Consiglio federale informa l’Assemblea federale sull’applicazione della presente legge nei rapporti sulla politica economica esterna.
 
-# Sezione 5: Disposizioni penali[^19]
+# Sezione 5: Disposizioni penali[^18]
 
 ###### Art. 14 Crimini e delitti
 
@@ -151,7 +151,7 @@ Chiunque, intenzionalmente:
 - a. senza autorizzazione, o contravvenendo alle condizioni o oneri stabiliti in un’autorizzazione, fabbrica, deposita, trasferisce, utilizza, importa, esporta o fa transitare merci ai sensi della presente legge o ne fa mediazione;
 - b. senza autorizzazione, o contravvenendo alle condizioni e oneri stabiliti in un’autorizzazione, trasferisce tecnologie o software ai sensi della presente legge o ne fa mediazione per destinatari all’estero;
 - c. in una domanda, fornisce indicazioni inesatte o incomplete, determinanti per il rilascio di un’autorizzazione, oppure fa uso di una siffatta domanda allestita da un terzo;
-- d.[^20] non dichiara o non dichiara correttamente merci per l’importazione, l’esportazione o il transito oppure merci destinate alla mediazione;
+- d.[^19] non dichiara o non dichiara correttamente merci per l’importazione, l’esportazione o il transito oppure merci destinate alla mediazione;
 - e. esercita o fa esercitare la mediazione di beni, li fornisce o li fa fornire, li trasferisce o li fa trasferire a un destinatario finale o verso un luogo di destinazione diverso da quello che figura nell’autorizzazione;
 - f. procura a un terzo beni, sapendo o potendo presumere che saranno deviati direttamente o indirettamente verso un destinatario finale al quale non potrebbero essere forniti,
 
@@ -178,7 +178,7 @@ Chiunque, intenzionalmente:
 
 <sup>4</sup> L’azione penale si prescrive in cinque anni. In caso d’interruzione, il termine ordinario della prescrizione non può essere superato di più della metà.
 
-###### Art. 15a[^21] Inosservanza di prescrizioni d’ordine
+###### Art. 15a[^20] Inosservanza di prescrizioni d’ordine
 
 <sup>1</sup>
 
@@ -191,17 +191,17 @@ Chiunque, intenzionalmente:
 
 ###### Art. 16 Infrazioni commesse nell’ambito della conduzione aziendale
 
-Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo.
+Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^21] sul diritto penale amministrativo.
 
-###### Art. 17[^23] Confisca di materiale
+###### Art. 17[^22] Confisca di materiale
 
-Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca del materiale in causa se e nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Il materiale confiscato nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione fatta salva l’applicazione della legge federale del 19 marzo 2004[^24] sulla ripartizione dei valori patrimoniali confiscati.
+Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca del materiale in causa se e nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Il materiale confiscato nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione fatta salva l’applicazione della legge federale del 19 marzo 2004[^23] sulla ripartizione dei valori patrimoniali confiscati.
 
 ###### Art. 18 Giurisdizione, obbligo di denuncia
 
-<sup>1</sup> Il perseguimento e il giudizio delle infrazioni ai sensi degli articoli 14 e 15 sottostanno alla giurisdizione penale federale.[^25]
+<sup>1</sup> Il perseguimento e il giudizio delle infrazioni ai sensi degli articoli 14 e 15 sottostanno alla giurisdizione penale federale.[^24]
 
-<sup>1bis</sup> Le infrazioni di cui all’articolo 15*a* sono perseguite e giudicate secondo la legge federale del 22 marzo 1974[^26] sul diritto penale amministrativo.[^27]
+<sup>1bis</sup> Le infrazioni di cui all’articolo 15*a* sono perseguite e giudicate secondo la legge federale del 22 marzo 1974[^25] sul diritto penale amministrativo.[^26]
 
 <sup>2</sup> Le autorità preposte al rilascio delle autorizzazioni e al controllo, gli organi di polizia cantonali e comunali nonché le autorità doganali sono tenuti a denunciare al Ministero pubblico della Confederazione le infrazioni alla presente legge che hanno accertato o di cui hanno avuto notizia nell’esercizio delle loro funzioni.
 
@@ -239,7 +239,7 @@ Se lo Stato estero accorda la reciprocità, le autorità federali di cui al capo
 
 <sup>5</sup> Sono salve le disposizioni sull’assistenza giudiziaria internazionale in materia penale.
 
-###### Art. 21[^28] Servizio d’informazione
+###### Art. 21[^27] Servizio d’informazione
 
 Il servizio d’informazione procura, elabora e trasmette dati, per quanto siano necessari all’esecuzione della presente legge, alla prevenzione dei reati e al perseguimento penale.
 
@@ -249,7 +249,7 @@ Il servizio d’informazione procura, elabora e trasmette dati, per quanto siano
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca può tenere a giorno gli elenchi stabiliti dal Consiglio federale in applicazione degli articoli 2 capoversi 1–2<sup>bis</sup> e 8 capoverso 2 lettera b.[^29]
+<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca può tenere a giorno gli elenchi stabiliti dal Consiglio federale in applicazione degli articoli 2 capoversi 1–2<sup>bis</sup> e 8 capoverso 2 lettera b.[^28]
 
 ###### Art. 23 Referendum ed entrata in vigore
 
@@ -257,7 +257,7 @@ Il servizio d’informazione procura, elabora e trasmette dati, per quanto siano
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1997[^30]
+Data dell’entrata in vigore: 1° ottobre 1997[^29]
 
 [^1]: Nuovo testo giusta l’art. 2 del DF del 26 set. 2016 che approva e traspone nel diritto svizzero l’Accordo di cooperazione tra la Svizzera e l’Unione europea e i suoi Stati membri sui programmi europei di navigazione satellitare, in vigore dal 1° lug. 2016 (RU 2016 2191; FF 2014 331).
 [^2]: A questa attribuzione di competenza corrisponde l’art. 54 cpv. 1 della Cost. del 18 apr. 1999 (RS 101).
@@ -274,18 +274,17 @@ Data dell’entrata in vigore: 1° ottobre 1997[^30]
 [^13]: Nuovo testo giusta l’art. 17 n. 2 della legge sugli embarghi del 22 mar. 2002, in vigore dal 1° gen. 2003 (RU 2002 3673; FF 2001 1247).
 [^14]: Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari (RU 2002 248, FF 2000 2971). Nuovo testo giusta l’art. 2 del DF del 26 set. 2016 che approva e traspone nel diritto svizzero l’Accordo di cooperazione tra la Svizzera e l’Unione europea e i suoi Stati membri sui programmi europei di navigazione satellitare, in vigore dal 1° lug. 2016 (RU 2016 2191; FF 2014 331).
 [^15]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 6349; FF 2018 3877).
-[^16]: Nuovo testo giusta il n. I 8 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^17]: Nuovo testo del per. giusta il n. I 9 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921).
-[^18]: Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
-[^19]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^20]: Nuovo testo giusta l’all. n. 21 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^21]: Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
-[^22]: RS 313.0
-[^23]: Nuovo testo giusta l’all. n. 6 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
-[^24]: RS 312.4
-[^25]: Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
-[^26]: RS 313.0
-[^27]: Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
-[^28]: Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
-[^29]: Nuovo testo giusta l’art. 2 del DF del 26 set. 2016 che approva e traspone nel diritto svizzero l’Accordo di cooperazione tra la Svizzera e l’Unione europea e i suoi Stati membri sui programmi europei di navigazione satellitare, in vigore dal 1° lug. 2016 (RU 2016 2191; FF 2014 331).
-[^30]: DCF del 25 giu. 1997.
+[^16]: Nuovo testo giusta il n. I 38 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^17]: Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
+[^18]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+[^19]: Nuovo testo giusta il n. 21 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^20]: Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
+[^21]: RS 313.0
+[^22]: Nuovo testo giusta il n. 6 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^23]: RS 312.4
+[^24]: Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
+[^25]: RS 313.0
+[^26]: Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
+[^27]: Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000 2971).
+[^28]: Nuovo testo giusta l’art. 2 del DF del 26 set. 2016 che approva e traspone nel diritto svizzero l’Accordo di cooperazione tra la Svizzera e l’Unione europea e i suoi Stati membri sui programmi europei di navigazione satellitare, in vigore dal 1° lug. 2016 (RU 2016 2191; FF 2014 331).
+[^29]: DCF del 25 giu. 1997.
