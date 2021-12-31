@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2020-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/6603/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Wald und den Schutz vor Naturereignissen
 
 (WSR)
 
-vom 11.12.2001 (Fassung in Kraft getreten am 01.10.2020)
+vom 11.12.2001 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -541,7 +541,7 @@ beschliesst:
 
 ###### Art. 55 Berufsbildung (Art. 61 WSG)
 
-<sup>1</sup> Für die Durchführung der Kurse arbeitet das Amt mit dem Landwirtschaftlichen Institut des Kantons Freiburg und den Berufsverbänden und -organisationen zusammen. Es nutzt dabei soweit wie möglich die Infrastrukturen des Instituts.
+<sup>1</sup> Für die Durchführung der Kurse arbeitet das Amt mit Grangeneuve und den Berufsverbänden und -organisationen zusammen. Es nutzt dabei so weit wie möglich die Infrastrukturen von Grangeneuve.
 
 <sup>2</sup> Die Kurse zur Sensibilisierung über die Gefahren von forstlichen Arbeiten sind obligatorisch für Personen, die in der Holzgewinnung oder mit der Motorsäge für Dritte oder öffentliche Körperschaften arbeiten. Das Amt regelt die Durchführung mit der Lehraufsichtskommission der Forstberufe.
 
@@ -629,21 +629,11 @@ beschliesst:
 
 <sup>1</sup> Zuwiderhandlungen gegen Artikel 32 dieses Reglements sind Übertretungen im Sinne von Artikel 77 Abs. 1 Bst. b des Gesetzes.
 
-###### Art. 68a Ordnungsbussen (Art. 77a WSG)
+<sup>2</sup> Zuwiderhandlungen gegen dieses Reglement, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 
-<sup>1</sup> Zuwiderhandlungen gegen die Artikel 30, 32 Abs. 1, 33 Abs. 1 und 44 Abs. 2 des Gesetzes sowie Artikel 33 Abs. 2 dieses Reglements werden mit einer Ordnungsbusse im Sinne von Artikel 77a des Gesetzes bestraft.
+###### Art. 68a …
 
-###### Art. 68b Pauschalbetrag der Ordnungsbussen
-
-<sup>1</sup> Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
-
-| Nr. | Zuwiderhandlung | Pauschalbetrag |
-|---|---|---|
-| FR 601 | Verkehr – Fahrräder, andere Fahrzeuge, Reiter abseits der Fahrwege und gekennzeichneten Strecken (Art. 30 WSG / Art. 77a WSG) | Fr. 100 |
-| FR 602 | Feuer im Wald – Verletzung des Verbots (Art. 32 Abs. 1 WSG / Art. 77a WSG) | Fr. 300 |
-| FR 603 | Feuer im Wald – Vernünftiger Abstand (Art. 33 Abs. 2 WSR / Art. 77a WSG) | Fr. 100 |
-| FR 604 | Sauberkeit des Waldes (Art. 33 Abs. 1 WSG / Art. 77a WSG) | Fr. 300 |
-| FR 605 | Illegale Gewinnung von forstlichem Gut (Art. 44 Abs. 2 WSG / Art. 77a WSG) | Fr. 300 |
+###### Art. 68b …
 
 ###### Art. 68c Vom Bundesrecht vorgesehene Ordnungsbussen
 
@@ -1114,6 +1104,10 @@ Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009 vom ei
 | 22.09.2020 | Abschnitt A1.7 | eingefügt | 01.10.2020 | 2020_114 |
 | 22.09.2020 | Art. A1-11 | eingefügt | 01.10.2020 | 2020_114 |
 | 22.09.2020 | Anhang 2 | aufgehoben | 01.10.2020 | 2020_114 |
+| 23.11.2021 | Art. 68 Abs. 2 | eingefügt | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 68a | aufgehoben | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 68b | aufgehoben | 01.01.2022 | 2021_148 |
+| 14.12.2021 | Art. 55 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1260,6 +1254,7 @@ Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009 vom ei
 | Art. 55 | geändert | 29.06.2010 | 01.09.2010 | 2010_077 |
 | Art. 55 | Titel geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 55 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 55 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 55 Abs. 2 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 55 Abs. 3 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 55 Abs. 4 | aufgehoben | 22.09.2020 | 01.10.2020 | 2020_114 |
@@ -1273,8 +1268,11 @@ Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009 vom ei
 | Art. 66 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 67 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 68 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 68 Abs. 2 | eingefügt | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 68a | eingefügt | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 68a | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 68b | eingefügt | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 68b | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 68c | eingefügt | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 69 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 69 Abs. 1 | geändert | 22.09.2020 | 01.10.2020 | 2020_114 |
