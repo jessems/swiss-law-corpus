@@ -3,375 +3,199 @@ jurisdiction: "AG"
 number: "759.111"
 title: "Kantonale Verordnung über Fuss- und Wanderwege"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/193747/de"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/759.111/versions/3131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/365"
-format: "pdf"
+format: "lexwork"
 ---
 
 759.111
 
-Kantonale Verordnung über Fuss- und Wanderwege *
+Kantonale Verordnung über Fuss- und Wanderwege \*
+
 (VFW-AG)
-Vom 3. April 1989 (Stand 1. April 2018)
+
+Vom 03.04.1989 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 4 Abs. 2, Art. 7 Abs. 3, Art. 13 und Art. 16 des Bundesgesetzes über
-Fuss- und Wanderwege (FWG) vom 4. Oktober 1985 1) und § 164a des Gesetzes
-über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 2), *
+
+gestützt auf die Art. 4 Abs. 2, 7 Abs. 3, 13 und 16 des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985[^1], § 91 Abs. 2 der Kantonsverfassung und § 20 des Gesetzes über das kantonale Strassenwesen (Strassengesetz, StrG) vom 15. Juni 2021[^2], \*
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
-Zweck
-1
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985 3) sowie der bundesrätlichen Verordnung über
-Fuss- und Wanderwege (FWV) vom 26. November 1986 4).
-§ 2
-Grundsätze
-1
-Kanton und Gemeinden nehmen bei der Erfüllung ihrer Aufgaben Rücksicht auf
-die Anliegen der Fuss- und Wanderweggesetzgebung.
-2
-Die Fuss- und Wanderwege sind frei begehbar; soweit notwendig sind für die Benutzung von Wegen, die über privaten Grund führen, entsprechende Rechte zu erwerben.
-3
-Das Fusswegnetz hat die Verbindungen zwischen Wohngebiet, Schulen, Haltestellen des öffentlichen Verkehrs und zentralen öffentlichen und privaten Einrichtungen
-mit Publikumsverkehr aufzunehmen.
+# 1. Allgemeine Bestimmungen
 
-1)
-2)
-3)
-4)
+###### § 1 Zweck
 
-SR 704
-SAR 713.100
-SR 704
-SR 704.1
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über Fuss- und Wanderwege, der bundesrätlichen Verordnung über Fuss- und Wanderwege (FWV) vom 26. November 1986[^3] sowie von § 20 des Gesetzes über das kantonale Strassenwesen. \*
 
-* Änderungstabellen am Schluss des Erlasses
-Bd. 13 S. 45
+###### § 2 Grundsätze
 
-1
+<sup>1</sup> Kanton und Gemeinden nehmen bei der Erfüllung ihrer Aufgaben Rücksicht auf die Anliegen der Fuss- und Wanderweggesetzgebung.
 
-759.111
-4
+<sup>2</sup> Die Fuss- und Wanderwege sind frei begehbar; soweit notwendig sind für die Benutzung von Wegen, die über privaten Grund führen, entsprechende Rechte zu erwerben.
 
-Das Wanderwegnetz dient der Erholung im Freien. Es führt unter Einbezug von naturkundlichen und historischen Sehenswürdigkeiten durch die Landschaft des ganzen Kantonsgebietes.
-5
-Beim Vollzug der Fuss- und Wanderweggesetzgebung ist auf die Bedürfnisse von
-Natur und Landschaft sowie Land- und Forstwirtschaft Rücksicht zu nehmen.
-§ 3
-Beschaffenheit
-1
-Die Wanderwege sind ausserhalb des Baugebietes auf Naturwegen anzulegen. In
-Ausnahmefällen kann das Departement Bau, Verkehr und Umwelt das Einbringen
-von Hartbelägen bewilligen. Bestehende Wanderwege auf Festbelagsstrecken sind
-nach Möglichkeit durch Verlegen auf Naturwege zu verbessern. *
-2
-Im Interesse der Sicherheit der Fussgänger und Wanderer sowie zur Erhaltung der
-Wege werden wo nötig entsprechende Fahr- und Reitverbote erlassen. Zuständig für
-den Erlass solcher Verbote ist bei Wanderwegen, die nur diesem Zwecke dienen, das
-Departement Bau, Verkehr und Umwelt, in allen übrigen Fällen der Gemeinderat.
-Für das Verfahren gelten die Vorschriften des Gesetzes über den Vollzug des
-Strassenverkehrsrechtes vom 6. März 1984 1) und der dazugehörigen Verordnung
-vom 12. November 1984 2). *
-3
-Die Kennzeichnung für Fuss- und Wanderwege auf privatem Grund ist zu dulden.
-Die Eigentümer sind vorher anzuhören.
+<sup>3</sup> Das Fusswegnetz hat die Verbindungen zwischen Wohngebiet, Schulen, Haltestellen des öffentlichen Verkehrs und zentralen öffentlichen und privaten Einrichtungen mit Publikumsverkehr aufzunehmen.
 
-2. Aufgabenverteilung und Mitwirkung
-§ 4
-Fusswege
-1
-Den Gemeinden obliegen Planung, Anlage und Kennzeichnung der Fusswege.
-§ 5*
-Wanderwege
-1
-Dem Departement Bau, Verkehr und Umwelt obliegen Planung, Anlage und Kennzeichnung der Wanderwege.
-§ 6
-Vereinigung Aargauer Wanderwege
-1
-Das Departement Bau, Verkehr und Umwelt arbeitet beim Vollzug der Gesetzgebung über Fuss- und Wanderwege mit der Vereinigung Aargauer Wanderwege zusammen. *
-2
-Das Departement Bau, Verkehr und Umwelt kann die Durchführung bestimmter
-Aufgaben, so namentlich die Planung des Wanderwegnetzes und der Wegführung,
-die Kennzeichnung der Wanderwege und die Information der Bevölkerung über
-Wanderwege, durch Vertrag der Vereinigung Aargauer Wanderwege übertragen. *
-1)
-2)
+<sup>4</sup> Das Wanderwegnetz dient der Erholung im Freien. Es führt unter Einbezug von naturkundlichen und historischen Sehenswürdigkeiten durch die Landschaft des ganzen Kantonsgebietes.
 
-2
+<sup>5</sup> Beim Vollzug der Fuss- und Wanderweggesetzgebung ist auf die Bedürfnisse von Natur und Landschaft sowie Land- und Forstwirtschaft Rücksicht zu nehmen.
 
-SAR 991.100
-SAR 991.111
+###### § 3 Beschaffenheit
 
-759.111
-3
+<sup>1</sup> Die Wanderwege sind ausserhalb des Baugebietes auf Naturwegen anzulegen. In Ausnahmefällen kann das Departement Bau, Verkehr und Umwelt das Einbringen von Hartbelägen bewilligen. Bestehende Wanderwege auf Festbelagsstrecken sind nach Möglichkeit durch Verlegen auf Naturwege zu verbessern. \*
 
-Der Kanton leistet für diese Mitwirkung jährliche Beiträge.
+<sup>2</sup> Im Interesse der Sicherheit der Fussgänger und Wanderer sowie zur Erhaltung der Wege werden wo nötig entsprechende Fahr- und Reitverbote erlassen. Zuständig für den Erlass solcher Verbote ist bei Wanderwegen, die nur diesem Zwecke dienen, das Departement Bau, Verkehr und Umwelt, in allen übrigen Fällen der Gemeinderat. Für das Verfahren gelten die Vorschriften des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^4] und der dazugehörigen Verordnung vom 12. November 1984[^5]. \*
 
-§ 7*
-Kantonale Fachstelle
-1
-Fachstelle für Fuss- und Wanderwege ist die Abteilung Verkehr des Departements
-Bau, Verkehr und Umwelt. *
-§ 8*
-Koordination
-1
-Das Departement Bau, Verkehr und Umwelt erarbeitet Grundlagen und Richtlinien
-für die Fuss- und Wanderwegplanung, übernimmt die Koordination mit Nachbarkantonen und Bundesstellen und überprüft die Zweckmässigkeit der Fuss- und Wanderwegplanung.
-2
-Bei Meinungsverschiedenheiten der Vereinigung Aargauer Wanderwege mit
-Gemeinden oder Grundeigentümern über Wegführung, Ersatzmassnahmen oder
-Kennzeichnung entscheidet das Departement Bau, Verkehr und Umwelt.
+<sup>3</sup> Die Kennzeichnung für Fuss- und Wanderwege auf privatem Grund ist zu dulden. Die Eigentümer sind vorher anzuhören.
 
-3. Planung
-§ 9
-Planung Fusswegnetz
-1
-Die Gemeinden können das Fusswegnetz in einem kommunalen Richtplan festlegen.
-2
-Trassen der Fusswege können mit den kommunalen Nutzungsplänen freigehalten
-und in diesem Verfahren genehmigt werden.
-3
-Das Departement Bau, Verkehr und Umwelt führt ein Verzeichnis der bestehenden
-und geplanten Fusswege der Gemeinden und bringt dieses dem zuständigen Bundesamt zur Kenntnis. *
-§ 10
-Planung Wanderwegnetz
-1
-Das Wanderwegnetz wird in seiner grundsätzlichen Lage in der kantonalen Richt planung (Gesamtplan Kulturland 1:50'000) vom Grossen Rat festgesetzt und periodisch nachgeführt.
-2
-Die detaillierte Wegführung wird in einer Übersichtskarte festgehalten.
-3
-Änderungen in der Wegführung bedürfen der Zustimmung des Departements Bau,
-Verkehr und Umwelt und werden dem zuständigen Bundesamt zur Kenntnis gebracht. *
+# 2. Aufgabenverteilung und Mitwirkung
 
-3
+###### § 4 Fusswege
 
-759.111
-4. Unterhalt
-§ 11
-Unterhalt
-1
-Der Unterhalt von Fusswegen, die keinem anderen Zweck dienen, ist Sache der
-Gemeinden, derjenige von Wanderwegen ist Sache des Kantons.
-2
-Der Unterhalt von Wegen und Strassen, die als Fuss- und Wanderwege mitbenutzt
-werden, ist Sache der Eigentümer.
-3
-An den Ausbau und den Unterhalt von Privatwegen, die als Fuss- oder Wanderwege mitbenutzt werden, und für Ersatzmassnahmen können Beiträge geleistet werden.
-Zuständig für die Fusswege ist der Gemeinderat, für die Wanderwege das Departement Bau, Verkehr und Umwelt. *
-§ 12 * Ersatzpflicht, Ersatzvornahme
-1
-Fusswege dürfen nur mit Zustimmung des Gemeinderates, Wanderwege nur mit
-Zustimmung des Departements Bau, Verkehr und Umwelt aufgehoben werden. Die
-Aufhebung setzt den gleichwertigen Ersatz voraus. Der Verursacher hat den Ersatz
-anzubieten oder die Kosten für den Ersatz zu leisten.
-2
-Wird die Ersatzleistung nicht erbracht, der Unterhalt vernachlässigt oder die freie
-und gefahrlose Begehung in Frage gestellt, kann das Departement Bau, Verkehr und
-Umwelt nach erfolgloser Ansetzung einer angemessenen Frist auf Kosten des Pflichtigen Ersatzmassnahmen treffen.
-§ 13
-Haftpflicht
-1
-Die Haftpflicht für Wanderwege, die über private Grundstücke führen, trägt der
-Kanton, soweit es sich nicht um mangelhaften Unterhalt handelt.
+<sup>1</sup> Den Gemeinden obliegen Planung, Anlage und Kennzeichnung der Fusswege.
 
-5. Schlussbestimmungen
-§ 14
-Aufhebung bisherigen Rechts
-1
-Die §§ 3 und 4 der Vollziehungsverordnung zum Baugesetz des Kantons Aargau
-vom 17. April 1972 1) sind aufgehoben.
-§ 15
-Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli
-1989 in Kraft.
+###### § 5 \* Wanderwege
 
-1)
+<sup>1</sup> Dem Departement Bau, Verkehr und Umwelt obliegen Planung, Anlage und Kennzeichnung der Wanderwege.
 
-4
+###### § 6 Verein Aargauer Wanderwege \*
 
-AGS Bd. 8 S. 213; aufgehoben (AGS Bd. 14 S. 588).
+<sup>1</sup> Das Departement Bau, Verkehr und Umwelt arbeitet beim Vollzug der Gesetzgebung über Fuss- und Wanderwege mit dem Verein Aargauer Wanderwege zusammen. \*
 
-759.111
+<sup>2</sup> Das Departement Bau, Verkehr und Umwelt kann die Durchführung bestimmter Aufgaben, namentlich die Planung des Wanderwegnetzes und der Wegführung, die Kennzeichnung der Wanderwege und die Information der Bevölkerung über Wanderwege, durch Vertrag dem Verein Aargauer Wanderwege übertragen. \*
+
+<sup>3</sup> Der Kanton leistet für diese Mitwirkung jährliche Beiträge.
+
+###### § 7 \* Kantonale Fachstelle
+
+<sup>1</sup> Fachstelle für Fuss- und Wanderwege ist die Abteilung Verkehr des Departements Bau, Verkehr und Umwelt. \*
+
+###### § 8 \* Koordination
+
+<sup>1</sup> Das Departement Bau, Verkehr und Umwelt erarbeitet Grundlagen und Richtlinien für die Fuss- und Wanderwegplanung, übernimmt die Koordination mit Nachbarkantonen und Bundesstellen und überprüft die Zweckmässigkeit der Fuss- und Wanderwegplanung.
+
+<sup>2</sup> Bei Meinungsverschiedenheiten des Vereins Aargauer Wanderwege mit Gemeinden oder Grundeigentümern über Wegführung, Ersatzmassnahmen oder Kennzeichnung entscheidet das Departement Bau, Verkehr und Umwelt. \*
+
+# 3. Planung
+
+###### § 9 Planung Fusswegnetz
+
+<sup>1</sup> Die Gemeinden können das Fusswegnetz in einem kommunalen Richtplan festlegen.
+
+<sup>2</sup> Trassen der Fusswege können mit den kommunalen Nutzungsplänen freigehalten und in diesem Verfahren genehmigt werden.
+
+<sup>3</sup> Das Departement Bau, Verkehr und Umwelt führt ein Verzeichnis der bestehenden und geplanten Fusswege der Gemeinden und bringt dieses dem zuständigen Bundesamt zur Kenntnis. \*
+
+###### § 10 Planung Wanderwegnetz
+
+<sup>1</sup> … \*
+
+<sup>2</sup> Die detaillierte Wegführung wird in einer Übersichtskarte festgehalten.
+
+<sup>3</sup> Änderungen in der Wegführung bedürfen der Zustimmung des Departements Bau, Verkehr und Umwelt und werden dem zuständigen Bundesamt zur Kenntnis gebracht. \*
+
+# 4. Unterhalt
+
+###### § 11 Unterhalt
+
+<sup>1</sup> Der Unterhalt von Fusswegen, die keinem anderen Zweck dienen, ist Sache der Gemeinden, derjenige von Wanderwegen ist Sache des Kantons.
+
+<sup>2</sup> Der Unterhalt von Wegen und Strassen, die als Fuss- und Wanderwege mitbenutzt werden, ist Sache der Eigentümer.
+
+<sup>3</sup> An den Ausbau und den Unterhalt von Privatwegen, die als Fuss- oder Wanderwege mitbenutzt werden, und für Ersatzmassnahmen können Beiträge geleistet werden. Zuständig für die Fusswege ist der Gemeinderat, für die Wanderwege das Departement Bau, Verkehr und Umwelt. \*
+
+###### § 12 \* Ersatzpflicht, Ersatzvornahme
+
+<sup>1</sup> Fusswege dürfen nur mit Zustimmung des Gemeinderates, Wanderwege nur mit Zustimmung des Departements Bau, Verkehr und Umwelt aufgehoben werden. Die Aufhebung setzt den gleichwertigen Ersatz voraus. Der Verursacher hat den Ersatz anzubieten oder die Kosten für den Ersatz zu leisten.
+
+<sup>2</sup> Wird die Ersatzleistung nicht erbracht, der Unterhalt vernachlässigt oder die freie und gefahrlose Begehung in Frage gestellt, kann das Departement Bau, Verkehr und Umwelt nach erfolgloser Ansetzung einer angemessenen Frist auf Kosten des Pflichtigen Ersatzmassnahmen treffen.
+
+###### § 13 Haftpflicht
+
+<sup>1</sup> Die Haftpflicht für Wanderwege, die über private Grundstücke führen, trägt der Kanton, soweit es sich nicht um mangelhaften Unterhalt handelt.
+
+# 5. Schlussbestimmungen
+
+###### § 14 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die §§ 3 und 4 der Vollziehungsverordnung zum Baugesetz des Kantons Aargau vom 17. April 1972[^6] sind aufgehoben.
+
+###### § 15 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli 1989 in Kraft.
+
 Aarau, den 3. April 1989
 
 Regierungsrat Aargau
+
 Landammann
-RICKENBACH
+
+Rickenbach
+
 Staatsschreiber
-SIEBER
 
-5
+Sieber
 
-759.111
+Bd. 13 S. 45
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-25.05.2011
-13.12.2017
-13.12.2017
+# Änderungstabelle - Nach Beschluss
 
-6
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 03.04.1989 | 01.07.1989 | Erlass | Erstfassung | Bd. 13 S. 45 |
+| 10.08.2005 | 01.09.2005 | § 3 Abs. 1 | geändert | 2005 S. 430 |
+| 10.08.2005 | 01.09.2005 | § 3 Abs. 2 | geändert | 2005 S. 430 |
+| 10.08.2005 | 01.09.2005 | § 5 | totalrevidiert | 2005 S. 430 |
+| 10.08.2005 | 01.09.2005 | § 6 Abs. 1 | geändert | 2005 S. 431 |
+| 10.08.2005 | 01.09.2005 | § 6 Abs. 2 | geändert | 2005 S. 431 |
+| 10.08.2005 | 01.09.2005 | § 7 | totalrevidiert | 2005 S. 431 |
+| 10.08.2005 | 01.09.2005 | § 8 | totalrevidiert | 2005 S. 431 |
+| 10.08.2005 | 01.09.2005 | § 9 Abs. 3 | geändert | 2005 S. 431 |
+| 10.08.2005 | 01.09.2005 | § 10 Abs. 3 | geändert | 2005 S. 431 |
+| 10.08.2005 | 01.09.2005 | § 11 Abs. 3 | geändert | 2005 S. 431 |
+| 10.08.2005 | 01.09.2005 | § 12 | totalrevidiert | 2005 S. 432 |
+| 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
+| 13.12.2017 | 01.04.2018 | Erlasstitel | geändert | 2018/1-10 |
+| 13.12.2017 | 01.04.2018 | § 7 Abs. 1 | geändert | 2018/1-10 |
+| 10.11.2021 | 01.01.2022 | Ingress | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 1 Abs. 1 | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 6 | Titel geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 6 Abs. 1 | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 6 Abs. 2 | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 8 Abs. 2 | geändert | 2021/18-21 |
+| 10.11.2021 | 01.01.2022 | § 10 Abs. 1 | aufgehoben | 2021/18-21 |
 
-Inkrafttreten
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2011
-01.04.2018
-01.04.2018
+# Änderungstabelle - Nach Paragraph
 
-Element
-§ 3 Abs. 1
-§ 3 Abs. 2
-§5
-§ 6 Abs. 1
-§ 6 Abs. 2
-§7
-§8
-§ 9 Abs. 3
-§ 10 Abs. 3
-§ 11 Abs. 3
-§ 12
-Ingress
-Erlasstitel
-§ 7 Abs. 1
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.04.1989 | 01.07.1989 | Erstfassung | Bd. 13 S. 45 |
+| Erlasstitel | 13.12.2017 | 01.04.2018 | geändert | 2018/1-10 |
+| Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| Ingress | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
+| § 1 Abs. 1 | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
+| § 3 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
+| § 3 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
+| § 5 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 430 |
+| § 6 | 10.11.2021 | 01.01.2022 | Titel geändert | 2021/18-21 |
+| § 6 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
+| § 6 Abs. 1 | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
+| § 6 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
+| § 6 Abs. 2 | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
+| § 7 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 431 |
+| § 7 Abs. 1 | 13.12.2017 | 01.04.2018 | geändert | 2018/1-10 |
+| § 8 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 431 |
+| § 8 Abs. 2 | 10.11.2021 | 01.01.2022 | geändert | 2021/18-21 |
+| § 9 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
+| § 10 Abs. 1 | 10.11.2021 | 01.01.2022 | aufgehoben | 2021/18-21 |
+| § 10 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
+| § 11 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 431 |
+| § 12 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 432 |
 
-Änderung
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2005 S. 430
-2005 S. 430
-2005 S. 430
-2005 S. 431
-2005 S. 431
-2005 S. 431
-2005 S. 431
-2005 S. 431
-2005 S. 431
-2005 S. 431
-2005 S. 432
-2011/4-02
-2018/1-10
-2018/1-10
-
-759.111
-
-Änderungstabelle - Nach Paragraph
-Element
-Erlasstitel
-Ingress
-§ 3 Abs. 1
-§ 3 Abs. 2
-§5
-§ 6 Abs. 1
-§ 6 Abs. 2
-§7
-§ 7 Abs. 1
-§8
-§ 9 Abs. 3
-§ 10 Abs. 3
-§ 11 Abs. 3
-§ 12
-
-Beschluss
-13.12.2017
-25.05.2011
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-13.12.2017
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-10.08.2005
-
-Inkrafttreten
-01.04.2018
-01.09.2011
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.04.2018
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-
-AGS Fundstelle
-2018/1-10
-2011/4-02
-2005 S. 430
-2005 S. 430
-2005 S. 430
-2005 S. 431
-2005 S. 431
-2005 S. 431
-2018/1-10
-2005 S. 431
-2005 S. 431
-2005 S. 431
-2005 S. 431
-2005 S. 432
-
-7
+[^1]: SR 704
+[^2]: SAR 751.200
+[^3]: SR 704.1
+[^4]: SAR 991.100
+[^5]: SAR 991.111
+[^6]: AGS Bd. 8 S. 213; aufgehoben (AGS Bd. 14 S. 588).
