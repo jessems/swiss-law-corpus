@@ -4,8 +4,8 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Verordnung vom 5. Dezember 2014 über das Finanz- und Rechnungswesen des ETH-Bereichs"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2014-770-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-770-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über das Finanz- und Rechnungswesen des ETH-Bereichs
 
-vom 5. Dezember 2014 (Stand am 1. Januar 2021)
+vom 5. Dezember 2014 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -48,7 +48,11 @@ Drittmittel sind alle Mittel, die nicht aus den direkten Finanzierungsbeiträgen
 
 Lässt sich bei Erbschaften, Vermächtnissen und Schenkungen (Zuwendungen), die mit Auflagen verbunden sind, die Zweckbestimmung nicht mehr verwirklichen, so entscheidet die für die Verwaltung zuständige Stelle über die Verwendung der Mittel.
 
-###### Art. 2b[^4]
+###### Art. 2b[^4] Erträge aus Energieverkauf
+
+<sup>1</sup> Wenn die ETH oder die Forschungsanstalten nicht selbst benötigte Energie verkaufen, sind 90 Prozent der Bruttoerträge der allgemeinen Bundeskasse abzuliefern.
+
+<sup>2</sup> Der ETH-Rat budgetiert und begründet im Rahmen des Voranschlags die erwarteten Erträge aus dem Energieverkauf.
 
 # 2. Kapitel: Rechnungslegung
 
@@ -60,7 +64,7 @@ Für die Rechnungslegung gelten folgende Grundsätze:
 
 - a. *Wesentlichkeit:* Es sind sämtliche Informationen offenzulegen, die für eine rasche und umfassende Beurteilung der Vermögens-, der Finanz- und der Ertragslage notwendig sind und Entscheide der beschliessenden Behörde beeinflussen können.
 - b. *Vollständigkeit:* Es sind alle Aufwände und Erträge sowie Investitionsausgaben und Investitionseinnahmen aufzuführen.
-- c. *Verstän**d**lichkeit:* Die Informationen müssen klar und nachvollziehbar sein.
+- c. *Verständlichkeit:* Die Informationen müssen klar und nachvollziehbar sein.
 - d. *Stetigkeit:* Die Grundsätze der Rechnungslegung und der Buchführung sollen so weit als möglich über einen längeren Zeitraum unverändert bleiben und die Vergleichbarkeit ermöglichen.
 - e. *Bruttodarstellung:* Aufwände und Erträge sowie Investitionsausgaben und Investitionseinnahmen sind getrennt voneinander ohne gegenseitige Verrechnung in voller Höhe auszuweisen.
 
@@ -463,7 +467,7 @@ Die Verordnung des ETH-Rates vom 5. Februar 2004[^10] über das Rechnungswesen d
 
 ###### Art. 39 Änderung anderer Erlasse
 
-...[^11]
+…[^11]
 
 ###### Art. 40 Übergangsbestimmung
 
@@ -508,7 +512,7 @@ Anhang 2
 [^1]: SR 414.110
 [^2]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4987).
 [^3]: Eingefügt durch Ziff. I der V vom 7. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3227).
-[^4]: Eingefügt durch Ziff. II der V vom 5. April 2017 (AS 2017 2555). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4987).
+[^4]: Eingefügt durch Ziff. II der V vom 5. April 2017 (AS 2017 2555). Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 605).
 [^5]: www.ifac.org/public-sector
 [^6]: Ausdruck gemäss Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2555). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^7]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4987).

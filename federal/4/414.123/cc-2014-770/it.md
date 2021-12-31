@@ -4,8 +4,8 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Ordinanza del 5 dicembre 2014 sulle finanze e sulla contabilità nel settore dei PF"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2014-770-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-770-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza<br>sulle finanze e sulla contabilità nel settore dei PF
 
-del 5 dicembre 2014 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 5 dicembre 2014 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 35*a* capoverso 5, 35*b* e 39 capoverso 2 della legge del 4 ottobre 1991[^1] sui PF,[^2]
+visti gli articoli 35*a* capoverso 5, 35*b* e 39 capoverso 2 della legge <br>del 4 ottobre 1991[^1] sui PF,[^2]
 
 ordina:
 
@@ -48,7 +48,11 @@ I mezzi di terzi sono tutti i mezzi che non provengono da contributi finanziari 
 
 Se la destinazione di una liberalità (eredità, legato o donazione) vincolata a condizioni non può più essere realizzata, il servizio competente per l’amministrazione dei mezzi decide sul loro impiego.
 
-###### Art. 2b[^4]
+###### Art. 2b[^4] Ricavi della vendita di energia
+
+<sup>1</sup> Se i PF o gli istituti di ricerca vendono l’energia che non utilizzano, il 90 per cento dei ricavi lordi è versato alla Cassa federale.
+
+<sup>2</sup> Il Consiglio dei PF iscrive e motiva nel preventivo i previsti ricavi derivanti dalla vendita di energia.
 
 # Capitolo 2: Presentazione dei conti
 
@@ -463,7 +467,7 @@ L’ordinanza del Consiglio dei PF del 5 febbraio 2004[^10] sulla contabilità n
 
 ###### Art. 39 Modifica di altri atti normativi
 
-...*[^11]*
+...[^11]
 
 ###### Art. 40 Disposizione transitoria
 
@@ -508,7 +512,7 @@ Allegato 2
 [^1]: RS 414.110
 [^2]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 4987).
 [^3]: Introdotto dal n. I dell’O del 7 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3227).
-[^4]: Introdotto dal n. II dell’O del 5 apr. 2017 (RU 2017 2555). Abrogato dal n. dal n. I dell’O del 4 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 4987).
+[^4]: Introdotto dal n. II dell’O del 5 apr. 2017 (RU 2017 2555). Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 605).
 [^5]: www.ifac.org/public-sector
 [^6]: Nuova espr. giusta il n. II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555). Di detta mod. é tenuto conto in tutto il presente testo.
 [^7]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 4987).
