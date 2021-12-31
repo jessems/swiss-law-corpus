@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192736/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung zum Gesetz über die Gebäudeversicherung im
 Kanton Graubünden (Verordnung zum
 Gebäudeversicherungsgesetz, VOzGebVG)
-Vom 26. Oktober 2010 (Stand 1. Januar 2021)
+Vom 26. Oktober 2010 (Stand 1. Januar 2022)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -269,33 +269,21 @@ Vereinigung kantonaler Gebäudeversicherungen.
 Der Beitragssatz beträgt 25 Prozent der anrechenbaren Kosten.
 
 5. Finanzierung
-Art. 16
+Art. 16 *
 
-Gebäudeklassen
-1. Einteilung
-1
-Die Gebäude werden im Rahmen der amtlichen Bewertung hinsichtlich des Schadenrisikos in die Gebäudeklassen A oder B eingeteilt. *
-a) * …
-b) * …
+…
+
+Art. 17 *
+
+…*
+
+Art. 18 *
+
+…*
+
 5
 
 830.110
-c) * …
-2
-…*
-3
-…*
-Art. 17
-2. Gebäudeklasse A *
-1
-Zur Gebäudeklasse A gehören alle Gebäude, deren tragende Umfassungswände zu
-maximal einem Drittel brennbar sind. *
-Art. 18
-3. Gebäudeklasse B *
-1
-Zur Gebäudeklasse B gehören alle übrigen Gebäude. *
-2
-…*
 Art. 19 *
 
 …
@@ -318,16 +306,12 @@ Für jedes Gebäude wird eine Prämie einschliesslich der Präventionsabgabe ber
 Art. 22
 2. Grundprämie
 1
-Die Grundprämie beträgt je tausend Franken Versicherungssumme:
-a) * für die Gebäudeklasse A: 28 Rappen
-b) * für die Gebäudeklasse B: 48 Rappen
+Die Grundprämie beträgt 26 Rappen je tausend Franken Versicherungssumme. *
+a) * …
+b) * …
 c) * …
 2
 In der Grundprämie ist eine Präventionsabgabe von neun Rappen je tausend Franken Versicherungssumme enthalten. *
-
-6
-
-830.110
 Art. 23
 3. Zuschlagsprämie
 1
@@ -349,6 +333,9 @@ Art. 25 *
 
 …
 
+6
+
+830.110
 Art. 26
 Prämiennachbelastung und -rückerstattung *
 1
@@ -375,16 +362,10 @@ für das Bestimmen des Neu- und Zeitwertes für das sich im Bau befindende Gebä
 4
 …*
 Art. 29
+Prämienschuldnerin beziehungsweise Prämienschuldner *
 1
 …*
-
-Prämienschuldnerin beziehungsweise Prämienschuldner *
-
-7
-
-830.110
 2
-
 Gehört das Gebäude mehreren Personen, bezeichnen diese eine für die Rechnungsstellung zuständige Vertretung. Bei Unterlassung bezeichnet die Gebäudeversicherung die Vertretung. *
 3
 …*
@@ -396,7 +377,12 @@ Ermittlung des Schadens
 Ist ein Gebäude zu mindestens der Hälfte beschädigt, wird der Schaden anhand der
 brauchbaren Überreste ermittelt. Bei der Bewertung der brauchbaren Überreste ist
 massgebend, inwieweit die Überreste für den Wiederaufbau eines gleichartigen Gebäudes verwendet werden könnten.
+
+7
+
+830.110
 2
+
 Das Amt für Immobilienbewertung unterstützt die Gebäudeversicherung bei mittleren und grossen Schadenereignissen. Es nimmt Meldungen von versicherten Schäden von der Gebäudeversicherung entgegen, ermittelt diese und bearbeitet die Schadenfälle. Die Entschädigung richtet sich nach den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte. Die Entschädigung für den von der
 Gebäudeversicherung organisierten oder bewilligten ersten Aus- oder Weiterbildungstag der Mitarbeitenden des Amts für Immobilienbewertung beträgt 350 Franken. Jeder weitere Aus- oder Weiterbildungstag wird nach den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte entschädigt. *
 Art. 31
@@ -422,15 +408,18 @@ Die Verzinsung wird vom Tage der Schadenmeldung der Eigentümerin oder des
 Eigentümers an bis zur Auszahlung der Entschädigung maximal jedoch für drei Jahre geleistet. *
 3
 Der Zinsfuss entspricht dem Referenzzinssatz des Bundesamtes für das Wohnungswesen.
-8
 
-830.110
 7. Schlussbestimmungen
 Art. 34
 Übergangsrecht
 1
-Die auf Grund der bisherigen Ausführungsbestimmungen erfolgte Einteilung der
-Gebäude in Gebäudeklassen und die Belegung der Gebäude mit einer Elementarrisikoprämie gelten bis zu einer Risikoneubeurteilung durch die Gebäudeversicherung. *
+Die auf Grund der bisherigen Ausführungsbestimmungen erfolgte Belegung der
+Gebäude mit einer Elementarrisikoprämie gilt bis zu einer Risikoneubeurteilung
+durch die Gebäudeversicherung. *
+
+8
+
+830.110
 Art. 34a *
 Übergangsbestimmung zur Teilrevision vom 25. November 2014
 1
@@ -818,6 +807,13 @@ Beschluss
 10.03.2020
 10.03.2020
 10.03.2020
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
 
 Inkrafttreten
 01.01.2018
@@ -855,6 +851,13 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. 13
@@ -892,6 +895,13 @@ Art. 15a Abs. 1
 Art. 22 Abs. 1, a)
 Art. 22 Abs. 1, b)
 Art. 22 Abs. 2
+Art. 16
+Art. 17
+Art. 18
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 34 Abs. 1
 
 Änderung
 Titel geändert
@@ -928,6 +938,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 geändert
 
 AGS Fundstelle
@@ -966,6 +983,13 @@ AGS Fundstelle
 2020-006
 2020-006
 2020-006
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
 
 11
 
@@ -1009,6 +1033,7 @@ Art. 15a
 Art. 15a Abs. 1
 Art. 15b
 Art. 15c
+Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 1, a)
@@ -1017,7 +1042,9 @@ Art. 16 Abs. 1, c)
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 17
+Art. 17
 Art. 17 Abs. 1
+Art. 18
 Art. 18
 Art. 18 Abs. 1
 Art. 18 Abs. 2
@@ -1029,11 +1056,8 @@ Art. 20 Abs. 1, b)
 Art. 20 Abs. 1, c)
 Art. 20 Abs. 2
 Art. 21 Abs. 1
+Art. 22 Abs. 1
 Art. 22 Abs. 1, a)
-Art. 22 Abs. 1, a)
-Art. 22 Abs. 1, b)
-Art. 22 Abs. 1, b)
-Art. 22 Abs. 1, c)
 
 12
 
@@ -1074,6 +1098,7 @@ Beschluss
 10.03.2020
 26.09.2017
 26.09.2017
+22.06.2021
 25.11.2014
 26.09.2017
 25.11.2014
@@ -1082,6 +1107,10 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
+22.06.2021
+25.11.2014
+25.11.2014
+22.06.2021
 25.11.2014
 25.11.2014
 25.11.2014
@@ -1092,12 +1121,7 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
-25.11.2014
-25.11.2014
-25.11.2014
-10.03.2020
-25.11.2014
-10.03.2020
+22.06.2021
 25.11.2014
 
 Inkrafttreten
@@ -1137,6 +1161,7 @@ Inkrafttreten
 01.01.2021
 01.01.2018
 01.01.2018
+01.01.2022
 01.01.2015
 01.01.2018
 01.01.2015
@@ -1145,6 +1170,10 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2022
+01.01.2015
+01.01.2015
+01.01.2022
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1155,12 +1184,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2021
-01.01.2015
-01.01.2021
+01.01.2022
 01.01.2015
 
 Änderung
@@ -1200,6 +1224,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1208,23 +1233,22 @@ aufgehoben
 aufgehoben
 aufgehoben
 Titel geändert
+aufgehoben
 geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 Titel geändert
 geändert
 aufgehoben
 aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 
 AGS Fundstelle
 2017-033
@@ -1262,6 +1286,7 @@ AGS Fundstelle
 2020-006
 2017-033
 2017-033
+2021-022
 2014-032
 2017-033
 2014-032
@@ -1270,6 +1295,10 @@ AGS Fundstelle
 2014-032
 2014-032
 2014-032
+2021-022
+2014-032
+2014-032
+2021-022
 2014-032
 2014-032
 2014-032
@@ -1280,16 +1309,17 @@ AGS Fundstelle
 2014-032
 2014-032
 2014-032
-2014-032
-2014-032
-2014-032
-2020-006
-2014-032
-2020-006
+2021-022
 2014-032
 
 830.110
 Element
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 22 Abs. 1, b)
+Art. 22 Abs. 1, b)
+Art. 22 Abs. 1, c)
 Art. 22 Abs. 2
 Art. 23 Abs. 1
 Art. 23 Abs. 1, a)
@@ -1321,12 +1351,19 @@ Art. 33 Abs. 1
 Art. 33 Abs. 2
 Art. 34 Abs. 1
 Art. 34 Abs. 1
+Art. 34 Abs. 1
 Art. 34a
 Art. 34b
 Art. 34b Abs. 1
 Art. 35 Abs. 2
 
 Beschluss
+10.03.2020
+22.06.2021
+25.11.2014
+10.03.2020
+22.06.2021
+25.11.2014
 10.03.2020
 25.11.2014
 25.11.2014
@@ -1358,12 +1395,19 @@ Beschluss
 26.09.2017
 30.06.2015
 26.09.2017
+22.06.2021
 25.11.2014
 30.06.2015
 26.09.2017
 26.09.2017
 
 Inkrafttreten
+01.01.2021
+01.01.2022
+01.01.2015
+01.01.2021
+01.01.2022
+01.01.2015
 01.01.2021
 01.01.2015
 01.01.2015
@@ -1395,6 +1439,7 @@ Inkrafttreten
 01.01.2018
 01.01.2016
 01.01.2018
+01.01.2022
 01.01.2015
 01.01.2016
 01.01.2018
@@ -1402,6 +1447,12 @@ Inkrafttreten
 
 Änderung
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1425,6 +1476,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1438,6 +1490,12 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2020-006
+2021-022
+2014-032
+2020-006
+2021-022
+2014-032
 2020-006
 2014-032
 2014-032
@@ -1469,6 +1527,7 @@ AGS Fundstelle
 2017-033
 2015-020
 2017-033
+2021-022
 2014-032
 2015-020
 2017-033

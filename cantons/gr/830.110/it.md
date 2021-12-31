@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192736/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211702/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza relativa alla legge concernente l'Assicurazione
 fabbricati nel Cantone dei Grigioni (O relativa alla legge
 sull'Assicurazione fabbricati, OLAFab)
-del 26 ottobre 2010 (stato 1 gennaio 2021)
+del 26 ottobre 2010 (stato 1 gennaio 2022)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -276,30 +276,18 @@ dell'associazione delle Assicurazioni fabbricati cantonali.
 L'aliquota di contributo ammonta al 25 per cento dei costi computabili.
 
 5. Finanziamento
-Art. 16
+Art. 16 *
 
-Classi dei fabbricati
-1. suddivisione
-1
-Per quanto riguarda il rischio di danni, nell'ambito della valutazione ufficiale i fabbricati vengono attribuiti alla classe A o B. *
-a) * …
-b) * …
-c) * …
-2
+…
+
+Art. 17 *
+
 …*
-3
+
+Art. 18 *
+
 …*
-Art. 17
-2. classe dei fabbricati A *
-1
-Fanno parte della classe A tutti i fabbricati le cui pareti perimetrali portanti sono
-combustibili per al massimo un terzo. *
-Art. 18
-3. classe dei fabbricati B *
-1
-Nella classe B rientrano tutti gli altri fabbricati. *
-2
-…*
+
 Art. 19 *
 
 …
@@ -315,10 +303,6 @@ c) * …
 2
 L'Assicurazione fabbricati indica nelle disposizioni complementari all'ordinanza i
 fabbricati gravati da un premio per il rischio elementare. *
-
-6
-
-830.110
 Art. 21
 
 Premi
@@ -329,13 +313,16 @@ Per ogni fabbricato viene calcolato un premio, inclusa la tassa di prevenzione. 
 Art. 22
 2. premio base
 1
-Il premio base ammonta per ogni mille franchi di somma assicurata:
-a) * per la classe dei fabbricati A: a 28 centesimi
-b) * per la classe dei fabbricati B: a 48 centesimi
+Il premio base ammonta a 26 centesimi per ogni mille franchi di somma assicurata. *
+a) * …
+b) * …
 c) * …
 2
 Nel premio base è contenuta una tassa di prevenzione di nove centesimi ogni mille
 franchi di somma assicurata. *
+6
+
+830.110
 Art. 23
 3. premio addizionale
 1
@@ -370,10 +357,6 @@ Scadenza
 Il premio deve essere corrisposto entro 30 giorni a decorrere dalla data di emissione della fattura, compresa la tassa di prevenzione.
 2
 In caso di ritardo nel pagamento l'Assicurazione fabbricati può addebitare un interesse di mora, nonché tasse di sollecito e di incasso conformemente alle aliquote stabilite dal Dipartimento delle finanze e dei comuni. *
-
-7
-
-830.110
 Art. 28
 Premio per l'assicurazione di fabbricati in costruzione
 1
@@ -388,10 +371,16 @@ valore attuale per il fabbricato in costruzione. *
 4
 …*
 Art. 29
-Debitore del premio *
 1
 …*
+
+Debitore del premio *
+
+7
+
+830.110
 2
+
 Se il fabbricato è di proprietà di più persone, queste ultime nominano un rappresentante competente per la fatturazione. In caso di omissione sarà l'Assicurazione fabbricati a nominare un rappresentante. *
 3
 …*
@@ -415,11 +404,7 @@ Art. 31
 Mancato ripristino e modifica della destinazione
 1
 In caso di sinistro, l'Assicurazione fabbricati può adeguare il valore attuale del fabbricato al deprezzamento, se l'ultima valutazione ufficiale risale a più di tre anni prima. *
-8
-
-830.110
 2
-
 Un fabbricato è considerato ricostruito all'incirca nelle stesse dimensioni se vengono ricostruiti almeno i tre quarti della cubatura.
 Art. 32
 Franchigia generale
@@ -436,14 +421,15 @@ proprietario fino al versamento del risarcimento, al massimo tuttavia per tre an
 3
 Il tasso d'interesse corrisponde al tasso di riferimento dell'Ufficio federale delle
 abitazioni.
+8
 
+830.110
 7. Disposizioni finali
 Art. 34
 Diritto transitorio
 1
-La suddivisione dei fabbricati in classi di fabbricati avvenuta sulla base delle di sposizioni esecutive di diritto previgente e l'attribuzione di un premio per il rischio
-elementare ai fabbricati rimangono valide fino a nuova valutazione del rischio da
-parte dell'Assicurazione fabbricati. *
+L'attribuzione di un premio per il rischio elementare ai fabbricati avvenuta sulla
+base delle disposizioni esecutive di diritto previgente rimane valida fino a nuova valutazione del rischio da parte dell'Assicurazione fabbricati. *
 Art. 34a *
 
 Regolamentazione transitoria relativa alla revisione parziale del 25
@@ -469,9 +455,6 @@ c)
 dalla prossima stima di revisione.
 2
 
-9
-
-830.110
 Art. 35
 Abrogazione del diritto previgente
 1
@@ -481,9 +464,9 @@ La presente ordinanza entra in vigore insieme alla legge concernente l'assicuraz
 
 1)
 
-10
-
 CSC 830.100; 1° gennaio 2011
+
+9
 
 830.110
 
@@ -551,6 +534,8 @@ Decisione
 26.09.2017
 26.09.2017
 
+10
+
 Entrata in vigore
 01.01.2011
 01.01.2015
@@ -802,8 +787,6 @@ Rimando AGS
 2017-033
 2017-033
 
-11
-
 830.110
 Decisione
 26.09.2017
@@ -841,8 +824,13 @@ Decisione
 10.03.2020
 10.03.2020
 10.03.2020
-
-12
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
 
 Entrata in vigore
 01.01.2018
@@ -880,6 +868,13 @@ Entrata in vigore
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elemento
 Art. 13
@@ -917,6 +912,13 @@ Art. 15a cpv. 1
 Art. 22 cpv. 1, a)
 Art. 22 cpv. 1, b)
 Art. 22 cpv. 2
+Art. 16
+Art. 17
+Art. 18
+Art. 22 cpv. 1
+Art. 22 cpv. 1, a)
+Art. 22 cpv. 1, b)
+Art. 34 cpv. 1
 
 Cambiamento
 modifica titolo
@@ -953,6 +955,13 @@ modifica
 modifica
 modifica
 modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+abrogazione
+abrogazione
 modifica
 
 Rimando AGS
@@ -991,6 +1000,15 @@ Rimando AGS
 2020-006
 2020-006
 2020-006
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
+
+11
 
 830.110
 
@@ -1032,6 +1050,7 @@ Art. 15a
 Art. 15a cpv. 1
 Art. 15b
 Art. 15c
+Art. 16
 Art. 16 cpv. 1
 Art. 16 cpv. 1
 Art. 16 cpv. 1, a)
@@ -1040,7 +1059,9 @@ Art. 16 cpv. 1, c)
 Art. 16 cpv. 2
 Art. 16 cpv. 3
 Art. 17
+Art. 17
 Art. 17 cpv. 1
+Art. 18
 Art. 18
 Art. 18 cpv. 1
 Art. 18 cpv. 2
@@ -1052,11 +1073,10 @@ Art. 20 cpv. 1, b)
 Art. 20 cpv. 1, c)
 Art. 20 cpv. 2
 Art. 21 cpv. 1
+Art. 22 cpv. 1
 Art. 22 cpv. 1, a)
-Art. 22 cpv. 1, a)
-Art. 22 cpv. 1, b)
-Art. 22 cpv. 1, b)
-Art. 22 cpv. 1, c)
+
+12
 
 Decisione
 26.10.2010
@@ -1095,6 +1115,7 @@ Decisione
 10.03.2020
 26.09.2017
 26.09.2017
+22.06.2021
 25.11.2014
 26.09.2017
 25.11.2014
@@ -1103,6 +1124,10 @@ Decisione
 25.11.2014
 25.11.2014
 25.11.2014
+22.06.2021
+25.11.2014
+25.11.2014
+22.06.2021
 25.11.2014
 25.11.2014
 25.11.2014
@@ -1113,12 +1138,7 @@ Decisione
 25.11.2014
 25.11.2014
 25.11.2014
-25.11.2014
-25.11.2014
-25.11.2014
-10.03.2020
-25.11.2014
-10.03.2020
+22.06.2021
 25.11.2014
 
 Entrata in vigore
@@ -1158,6 +1178,7 @@ Entrata in vigore
 01.01.2021
 01.01.2018
 01.01.2018
+01.01.2022
 01.01.2015
 01.01.2018
 01.01.2015
@@ -1166,6 +1187,10 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2022
+01.01.2015
+01.01.2015
+01.01.2022
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1176,12 +1201,7 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2021
-01.01.2015
-01.01.2021
+01.01.2022
 01.01.2015
 
 Cambiamento
@@ -1221,6 +1241,7 @@ introduzione
 modifica
 introduzione
 introduzione
+abrogazione
 modifica
 modifica
 abrogazione
@@ -1229,23 +1250,22 @@ abrogazione
 abrogazione
 abrogazione
 modifica titolo
+abrogazione
 modifica
+modifica titolo
+abrogazione
+modifica
+abrogazione
+abrogazione
 modifica titolo
 modifica
 abrogazione
 abrogazione
-modifica titolo
-modifica
-abrogazione
-abrogazione
 abrogazione
 modifica
 modifica
 modifica
 modifica
-modifica
-modifica
-abrogazione
 
 Rimando AGS
 2017-033
@@ -1283,6 +1303,7 @@ Rimando AGS
 2020-006
 2017-033
 2017-033
+2021-022
 2014-032
 2017-033
 2014-032
@@ -1291,6 +1312,10 @@ Rimando AGS
 2014-032
 2014-032
 2014-032
+2021-022
+2014-032
+2014-032
+2021-022
 2014-032
 2014-032
 2014-032
@@ -1301,18 +1326,17 @@ Rimando AGS
 2014-032
 2014-032
 2014-032
+2021-022
 2014-032
-2014-032
-2014-032
-2020-006
-2014-032
-2020-006
-2014-032
-
-13
 
 830.110
 Elemento
+Art. 22 cpv. 1, a)
+Art. 22 cpv. 1, a)
+Art. 22 cpv. 1, b)
+Art. 22 cpv. 1, b)
+Art. 22 cpv. 1, b)
+Art. 22 cpv. 1, c)
 Art. 22 cpv. 2
 Art. 23 cpv. 1
 Art. 23 cpv. 1, a)
@@ -1344,14 +1368,19 @@ Art. 33 cpv. 1
 Art. 33 cpv. 2
 Art. 34 cpv. 1
 Art. 34 cpv. 1
+Art. 34 cpv. 1
 Art. 34a
 Art. 34b
 Art. 34b cpv. 1
 Art. 35 cpv. 2
 
-14
-
 Decisione
+10.03.2020
+22.06.2021
+25.11.2014
+10.03.2020
+22.06.2021
+25.11.2014
 10.03.2020
 25.11.2014
 25.11.2014
@@ -1383,12 +1412,19 @@ Decisione
 26.09.2017
 30.06.2015
 26.09.2017
+22.06.2021
 25.11.2014
 30.06.2015
 26.09.2017
 26.09.2017
 
 Entrata in vigore
+01.01.2021
+01.01.2022
+01.01.2015
+01.01.2021
+01.01.2022
+01.01.2015
 01.01.2021
 01.01.2015
 01.01.2015
@@ -1420,6 +1456,7 @@ Entrata in vigore
 01.01.2018
 01.01.2016
 01.01.2018
+01.01.2022
 01.01.2015
 01.01.2016
 01.01.2018
@@ -1427,6 +1464,12 @@ Entrata in vigore
 
 Cambiamento
 modifica
+abrogazione
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
 modifica
 abrogazione
 abrogazione
@@ -1450,6 +1493,7 @@ modifica
 introduzione
 abrogazione
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -1463,6 +1507,12 @@ abrogazione
 abrogazione
 
 Rimando AGS
+2020-006
+2021-022
+2014-032
+2020-006
+2021-022
+2014-032
 2020-006
 2014-032
 2014-032
@@ -1494,7 +1544,10 @@ Rimando AGS
 2017-033
 2015-020
 2017-033
+2021-022
 2014-032
 2015-020
 2017-033
 2017-033
+
+13
