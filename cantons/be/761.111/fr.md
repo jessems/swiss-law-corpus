@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202001/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la circulation routière (OCCR)
-du 20.10.2004 (état au 01.04.2021)
+du 20.10.2004 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 3, 11, alinéa 5 et 19 de la loi cantonale du
@@ -124,8 +124,8 @@ de conduite ou les courses de contrôle. *
 Art. 10
 Examen théorique de conduite
 1
-L’examen théorique de conduite a lieu en principe sur ordinateur ou par écrit.
-L’autorité compétente en matière de circulation routière peut, tout à fait exceptionnellement, prévoir un examen oral.
+L’examen théorique de conduite a lieu en principe par écrit, sur support papier ou électronique. L’autorité compétente en matière de circulation routière
+peut, tout à fait exceptionnellement, prévoir un examen oral. *
 2
 
 L’autorité compétente en matière de circulation routière détermine les langues
@@ -271,7 +271,7 @@ La demande d'autorisation d'enseigner la conduite doit être présentée à l'au
 
 L'autorité compétente en matière de circulation routière examine si le requérant ou la requérante remplit les conditions requises selon l'ordonnance fédérale du 28 septembre 2007 sur l'admission des moniteurs de conduite et sur
 l'exercice de leur profession (ordonnance sur les moniteurs de conduite,
-OMCo)1). Une décision est prononcée si les conditions requises ne sont pas
+OMCo)2). Une décision est prononcée si les conditions requises ne sont pas
 remplies.
 3
 
@@ -288,7 +288,7 @@ L’organisation des cours de théorie de la circulation et de l’instruction p
 de base par les écoles de conduite et par les moniteurs et monitrices de
 conduite est soumise à la surveillance régulière de l’autorité compétente en
 matière de circulation routière ou des tiers qu’elle aura désignés. *
-1)
+2)
 
 RS 741.522
 
@@ -305,7 +305,7 @@ Avant de commencer ou de cesser leurs activités professionnelles, les moniteurs
 Berne sont tenus de s'annoncer auprès de l'autorité compétente en matière de
 circulation routière. Le transfert d'un lieu à un autre des locaux d'une école de
 conduite existante ou l'engagement d'un moniteur ou d'une monitrice de
-conduite doit être signalé sans délai.1)
+conduite doit être signalé sans délai.2)
 Art. 14a * Collaboration
 1
 Les détenteurs et détentrices d’écoles de conduite ainsi que les moniteurs et
@@ -316,8 +316,13 @@ planification et de l’organisation des mesures de contrôle.
 2
 
 Ils sont tenus d’annoncer à l’autorité compétente en matière de circulation
-routière les changements survenant à court terme dans leur offre. L’annonce se
-fait selon les exigences de l’autorité compétente en matière de circulation routière.
+routière les changements survenant à court terme dans leur offre. L’annonce
+se fait selon les exigences de l’autorité compétente en matière de circulation
+routière. *
+2a
+
+L'autorité compétente en matière de circulation routière peut rendre obligatoire l'utilisation d'une plate-forme électronique pour les annonces et les communications effectuées dans le cadre de l'obligation de collaborer et pour
+l'échange d'informations. *
 3
 
 Les coûts et émoluments liés à la surveillance et aux contrôles sont également dus lorsque les détenteurs et détentrices d’écoles de conduite ou les moniteurs et monitrices de conduite n’ont pas, ou pas de manière suffisante, rempli leurs obligations d’annonce et de collaboration.
@@ -328,7 +333,7 @@ L'autorité compétente en matière de circulation routière établit la liste d
 transmises aux organisateurs et organisatrices de cours afin qu'ils puissent
 communiquer leurs offres de cours de formation continue.
 
-1)
+2)
 
 Ancien alinéa 3
 
@@ -420,7 +425,7 @@ Permis et autorisations
 L’autorité compétente en matière de circulation routière délivre et retire les
 permis d’élèves conducteurs, les permis de conduire et de circulation ainsi que
 les autres permis et autorisations prévus selon les dispositions fédérales et
-cantonales dans le domaine de la circulation routière, à moins qu'un autre organe n’en soit mandaté de manière générale de par la loi ou dans des cas individuels pour des motifs particuliers. L’autorité compétente en matière de circu lation routière peut, dans l’intérêt des tâches à accomplir, mandater des tiers
+cantonales dans le domaine de la circulation routière, à moins qu'un autre organe n’en soit mandaté de manière générale de par la loi ou dans des cas individuels pour des motifs particuliers. L’autorité compétente en matière de circulation routière peut, dans l’intérêt des tâches à accomplir, mandater des tiers
 dans des cas particuliers.
 
 761.111
@@ -472,19 +477,21 @@ Art. 26
 2. Procédure d’attribution d’un numéro d’immatriculation déterminé
 1
 Le détenteur ou la détentrice d’un véhicule peut demander que lui soient attribuées des plaques de contrôle portant un numéro d’immatriculation déterminé.
-La demande doit être adressée, par écrit et à l’aide du formulaire officiel, à l’autorité compétente en matière de circulation routière. Les formulaires qui ne sont
-pas remplis correctement ou qui ne sont pas annexés des documents nécessaires ne sont pas admis.
+La demande doit être adressée à l’autorité compétente en matière de circulation routière par écrit à l’aide du formulaire prévu à cet effet, au format papier
+ou électronique. Les formulaires qui ne sont pas remplis correctement ou qui
+ne sont pas accompagnés des documents requis ne sont pas admis. *
 2
 
 En cas d’attribution d’un numéro d’immatriculation déterminé, une taxe supplémentaire est perçue pour une attribution particulière au sens de l’article 11,
 alinéa 3 LCCR1), outre l’émolument prévu pour la délivrance d’un permis de circulation et des plaques de contrôle. *
 3
 
-Par l’apposition de sa signature sur le formulaire de demande ou l’acceptation
-des conditions de la procédure de vente aux enchères, le requérant ou la requérante déclare accepter la perception de l’émolument ordinaire ainsi que de
-la taxe supplémentaire prévue à l’alinéa 2. *
+Le requérant ou la requérante déclare accepter la perception de l’émolument
+ordinaire et de la taxe supplémentaire prévue à l’alinéa 2 *
+a * en apposant sa signature sur le formulaire,
+b * en envoyant les documents requis par voie électronique ou
+c * en acceptant les conditions de la procédure de vente aux enchères.
 4
-
 Un nouveau numéro d’immatriculation est attribué lorsque des plaques de
 contrôle ont été déposées ou demeurent retirées durant plus d’une année. Le
 numéro d’immatriculation devenu libre peut être attribué à un nouveau détenteur ou à une nouvelle détentrice de véhicule. *
@@ -507,14 +514,15 @@ Automobiles
 2. Immatriculation par nombre à deux chiffres: CHF 20'000 à 60'000
 3. Immatriculation par nombre à trois chiffres: CHF 10'000 à 30'000
 4. Immatriculation par nombre à quatre chiffres: CHF 1000 à 10'000
-5. * Immatriculation par nombre à cinq chiffres: CHF 200 à 3000
 RSB 761.11
 
 761.111
 
 12
 
+5. * Immatriculation par nombre à cinq chiffres: CHF 200 à 3000
 6. Immatriculation par nombre à six chiffres: CHF 100 à 3000
+b
 Motocycles
 1. Immatriculation par nombre à un chiffre: CHF 1000 à 5000
 2. Immatriculation par nombre à deux chiffres: CHF 400 à 4000
@@ -526,8 +534,6 @@ c
 Autres véhicules: CHF 100 à 1000
 2
 L’attribution au plus offrant par vente aux enchères au sens de l’article 25, alinéa 4 est réservée.
-b
-
 Art. 26b *
 
 4. Retrait d’un numéro d’immatriculation pour nouvelle attribution
@@ -537,8 +543,7 @@ L’autorité compétente en matière de circulation routière peut retirer des
 plaques de contrôle pour effectuer une nouvelle attribution illimitée et échanger
 gratuitement ces plaques contre des plaques portant un autre numéro. Le retrait de plaques de contrôle pour nouvelle attribution peut être indemnisé par
 un montant maximal de 2000 francs. La condition en est qu’il y ait entente sur
-les conditions du retrait et que le détenteur ou la détentrice renonce à ses
-plaques par écrit.
+les conditions du retrait et que le détenteur ou la détentrice remette une déclaration de renonciation par écrit, au format papier ou électronique. *
 Art. 27
 
 Transfert de plaques de contrôle
@@ -577,9 +582,10 @@ taxe supplémentaire prévue à l’article 26a.
 Art. 29
 3. Procédure
 1
-La déclaration de renonciation doit être présentée, par écrit et à l’aide du formulaire officiel, à l’autorité compétente en matière de circulation routière. Les
-formulaires qui ne sont pas remplis correctement ou qui ne sont pas annexés
-de tous les documents nécessaires ne sont pas admis.
+La déclaration de renonciation doit être présentée à l’autorité compétente en
+matière de circulation routière par écrit à l’aide du formulaire prévu à cet effet,
+au format papier ou électronique. Les formulaires qui ne sont pas remplis correctement ou qui ne sont pas accompagnés de tous les documents requis ne
+sont pas admis. *
 2
 
 Le transfert peut avoir lieu sitôt qu’il a été autorisé.
@@ -592,8 +598,10 @@ de l’ancien détenteur ou de l’ancienne détentrice.
 4
 
 En plus des émoluments ordinaires dus pour l’établissement du permis de circulation, la remise des plaques de contrôle et le transfert administratif du numéro d’immatriculation, une taxe supplémentaire est perçue selon l’article 29a
-pour le transfert d’un numéro d’immatriculation particulier. Par l’apposition de
-sa signature sur le formulaire de demande, le requérant ou la requérante déclare accepter la perception de l’émolument ordinaire ainsi que de la taxe supplémentaire. *
+pour le transfert d’un numéro d’immatriculation particulier. Le requérant ou la
+requérante déclare accepter la perception de l’émolument ordinaire et de la
+taxe supplémentaire en apposant sa signature sur le formulaire ou en envoyant
+les documents requis par voie électronique. *
 
 761.111
 
@@ -642,7 +650,7 @@ nouveau détenteur ou la nouvelle détentrice peut reprendre les plaques profess
 plaques soient remplies.
 Art. 31a * Autorisation pour véhicules de remplacement
 1
-L'admission d'un véhicule de remplacement pendant 72 heures peut être autorisée par voie électronique aux détenteurs et détentrices de plaques professionnelles.
+L'admission d'un véhicule de remplacement pendant 72 heures peut être autorisée par voie électronique aux détenteurs et détentrices de plaques professionnelles. *
 
 15
 
@@ -653,12 +661,17 @@ L'admission d'un véhicule de remplacement pendant 72 heures peut être autoris�
 La demande doit être déposée impérativement sur la plate-forme informatique
 mise à disposition par l'autorité compétente en matière de circulation routière,
 accompagnée de l'ensemble des données nécessaires à l'autorisation.
+3
+
+L'autorité compétente en matière de circulation routière peut renoncer à exiger la remise du permis de circulation du véhicule à remplacer et la restitution
+de l'autorisation. L'autorisation délivrée par voie électronique doit être emportée lors de chaque course à des fins de contrôle. *
 
 9. Cyclomoteurs *
 Art. 32
 Assurance-responsabilité civile
 1
-Le canton contracte une assurance-responsabilité civile collective pour les cyclomoteurs. *
+Le canton contracte une assurance-responsabilité civile collective pour les cyclomoteurs. L'autorité compétente en matière de circulation routière veille à
+l'exécution des prescriptions fédérales et règle la remise des vignettes d'assurance. *
 2
 
 Toute personne peut adhérer à l’assurance-responsabilité civile collective
@@ -671,44 +684,9 @@ qu’elle a occasionnés.
 
 La totalité de la prime d’assurance, des émoluments et des autres taxes doit
 être payée pour les véhicules qui sont mis en circulation après le 31 mai.
-Art. 33
-Distribution des marques de contrôle pour cyclomoteurs *
-1
-L’autorité compétente en matière de circulation routière peut conclure des
-contrats avec des tiers pour l’exécution des prescriptions fédérales, notamment
-en ce qui concerne l’organisation de la distribution à grande échelle des
-marques de contrôle pour cyclomoteurs. *
-2
+Art. 33–36 *
 
-La commune propose les points de distribution prévus sur son territoire pour
-la délivrance des marques de contrôle pour cyclomoteurs.
-3
-
-L’autorité compétente en matière de circulation routière désigne les points de
-distribution des marques de contrôle pour cyclomoteurs.
-4
-
-Les points de distribution doivent être en mesure d’assurer la sécurité de l’argent et des marques de contrôle pour cyclomoteurs qui leur sont confiés. L’autorité compétente en matière de circulation routière peut faire dépendre la désignation ou le maintien d’un point de distribution de garanties appropriées, du
-versement de sûretés et d’un système de décompte ordonné.
-5
-
-Il n’existe aucun droit à la désignation ou au maintien d’un point de distribution.
-Art. 34
-Indemnisation
-1
-Une indemnité est allouée aux points de distribution chargés de la délivrance
-des marques de contrôle pour cyclomoteurs ainsi que du décompte. *
-
-761.111
-
-16
-
-2
-
-L’autorité compétente en matière de circulation routière fixe le montant de l’indemnité.
-Art. 35–36 *
-
-…
+…*
 
 10 Traitement et transmission des données
 Art. 37
@@ -718,7 +696,12 @@ Le traitement des données dans les registres relatifs à la circulation routiè
 et la transmission de celles-ci à des tiers relèvent des prescriptions fédérales
 sur la circulation routière et de la législation cantonale sur la protection des
 données. La transmission des données à des fins commerciales, notamment
-publicitaires, est exclue.
+publicitaires, est exclue. *
+
+761.111
+
+16
+
 Art. 38
 Communication des données à la police
 1
@@ -742,11 +725,6 @@ Les offices des poursuites et des faillites du canton de Berne peuvent consulter
 compétente en matière de circulation routière concernant les véhicules, afin
 d’établir la valeur des biens réalisables des créanciers ou créancières dans le
 cadre d’une procédure de poursuite et de faillite.
-
-17
-
-761.111
-
 Art. 38c * Communication de données à l'Intendance des impôts
 1
 Afin de mener les procédures de taxation prévues par le droit fiscal, l'Intendance des impôts du canton de Berne peut consulter par une procédure d'appel informatisée les données dont dispose l'autorité compétente en matière de
@@ -767,6 +745,10 @@ Art. 40–42 *
 
 …
 
+17
+
+761.111
+
 10a Parrainage et publicité *
 Art. 42a * Directives
 1
@@ -784,7 +766,7 @@ e
 f
 g
 h
-1)
+i
 
 compatibilité avec les objectifs et les lignes politiques,
 compatibilité avec les tâches et les objectifs de l’autorité compétente,
@@ -794,13 +776,6 @@ création de rapports de dépendance,
 risque de corruption ou de favoritisme,
 neutralité lors de l’adjudication,
 relation contraignante avec un produit ou avec des acquisitions ultérieures,
-RSB 761.11
-
-761.111
-i
-
-18
-
 frais consécutifs.
 
 Art. 42c * Contenu du contrat
@@ -827,6 +802,14 @@ Art. 42d * Information
 1
 Le concept et les contrats doivent être transmis à l’autorité de surveillance
 pour information.
+1)
+
+RSB 761.11
+
+761.111
+
+18
+
 2
 
 Les contrats portant sur un grand volume de prestations doivent être commentés en conséquence dans le rapport de gestion. L’autorité de surveillance
@@ -841,8 +824,7 @@ Les véhicules tractés par un seul animal doivent être pourvus d’un brancard
 Ceux tractés par plusieurs animaux doivent être équipés d’un timon.
 2
 
-Les animaux qui compromettent la sécurité routière ne peuvent pas être affectés à la traction de véhicules. Les animaux qui mordent doivent porter une
-muselière ou un autre dispositif du même genre.
+Les animaux qui compromettent la sécurité routière ne peuvent pas être affectés à la traction de véhicules. *
 3
 
 La conduite d’un véhicule tracté par un seul animal est effectuée à l’aide
@@ -851,13 +833,7 @@ animaux. Une longe suffit pour conduire un véhicule tracté par deux animaux
 s'il s’agit de routes à faible trafic et si les animaux sont habitués à l’attelage.
 4
 
-Lorsque la voie est enneigée, le harnais doit être muni de clochettes ou de
-grelots.
-
-19
-
-761.111
-
+Lorsque la voie est enneigée, le harnais des traîneaux doit être muni de clochettes ou de grelots. *
 Art. 44
 Protection des animaux
 1
@@ -881,6 +857,10 @@ une période d’attelage de six heures au maximum. Les aires de repos doivent
 être ombragées et pourvues d’un abreuvoir, ou un abreuvoir doit se trouver à
 proximité.
 
+19
+
+761.111
+
 12 Manifestations sportives
 Art. 45
 Autorisation
@@ -889,7 +869,11 @@ Les manifestations de sport motorisé et de sport cycliste sont soumises à auto
 pied ou de marche si elles ont lieu sur la voie publique.
 2
 
-Les autorisations sont délivrées par l’autorité compétente en matière de circulation routière qui détermine aussi les conditions et les charges après consultation d’autres autorités intéressées.
+Les autorisations sont délivrées par l’autorité compétente en matière de circulation routière, qui détermine aussi les conditions et les charges après consultation d’autres autorités intéressées. *
+2a
+
+Les requérants et requérantes peuvent être tenus d'utiliser la voie électronique pour échanger les documents requis et des informations complémentaires avec l'autorité compétente en matière de circulation routière en vue de
+l'octroi de l'autorisation. *
 3
 
 L’approbation des communes concernées est requise lorsque les manifestations ou compétitions sportives se déroulent sur des routes communales.
@@ -902,11 +886,6 @@ requises sur la base de prescriptions légales particulières, est réservé.
 Il n’existe aucun droit à l’octroi d’une autorisation pour des manifestations ou
 compétitions sportives ou d'autres manifestations similaires qui ont lieu sur la
 voie publique ou hors de la voie publique.
-
-761.111
-
-20
-
 Art. 45a * Concept de circulation
 1
 Si la manifestation entraîne une importante concentration de trafic, l’organisateur doit remettre lors du dépôt de sa demande d’autorisation un concept montrant les mesures prises pour garantir la circulation, les déviations requises, le
@@ -921,6 +900,11 @@ classement est établie (courses, rallyes, concours de consommation, courses
 de fiabilité, d’orientation, de ralliement, d’adresse, pour lesquels une liste de
 classement est établie en fonction de l’octroi de points de tolérance, ainsi que
 pour les courses de trial, de tracteurs, etc.).
+
+761.111
+
+20
+
 2
 
 Les manifestations ci-après sont aussi considérées comme manifestations
@@ -943,39 +927,20 @@ Critères d’appréciation et procédure d’autorisation
 1
 L’autorité délivrant les autorisations tient compte, outre les conditions prévues
 à l’article 52, alinéa 3 de la loi fédérale du 19 décembre 1958 sur la circulation
-routière (LCR)1), notamment des intérêts de la protection de la nature, de l’environnement, du patrimoine et de la santé publique.
+routière (LCR)1), notamment des intérêts de la protection de la nature, de l’environnement, du patrimoine et de la santé publique. *
 2
 
 La procédure d’autorisation pour les manifestations de sport motorisé, cyclistes, de course à pied ou de marche est régie par l’article 95 de l’ordonnance
-du 13 novembre 1962 sur les règles de la circulation routière (OCR) 2) et les directives intercantonales.
-
-1)
-2)
-
-RS 741.01
-RS 741.11
-
-21
-
-761.111
-
-Art. 48
-Manifestations de sport motorisé
-1
-Une manifestation de sport motorisé ne peut être autorisée que si elle présente un caractère traditionnel ou si elle a pour objet la sécurité ou l’éducation
-routières.
-2
-
-Une manifestation présente un caractère traditionnel lorsqu’elle a été organisée régulièrement sur plusieurs années.
+fédérale du 13 novembre 1962 sur les règles de la circulation routière
+(OCR)2). *
 3
 
-Si, une année, une manifestation à caractère traditionnel n’est pas organisée,
-une autre manifestation peut être autorisée à sa place si la durée de celle-ci
-est comparable à celle de la manifestation qu'elle remplace.
-4
+Les manifestations présentant un risque démesuré ou un caractère destructif
+ne sont pas autorisées. *
+Art. 48 *
 
-Les manifestations à grand risque ou qui présentent un caractère destructif
-ne sont pas autorisées.
+…
+
 Art. 49
 Licence sportive
 1
@@ -992,6 +957,16 @@ que les conditions requises sont remplies.
 L’organisateur ou l’organisatrice d’une manifestation doit présenter toutes les
 indications relatives à la licence requise pour les catégories autorisées et
 concernant l’âge minimal exigé de la part des participants et participantes.
+1)
+2)
+
+RS 741.01
+RS 741.11
+
+21
+
+761.111
+
 Art. 50
 Manifestations de karts
 1
@@ -1007,17 +982,14 @@ Les conducteurs et conductrices de karts non licenciés doivent être âgés d�
 moins dix ans. Ils doivent être capables, physiquement et psychiquement, de
 piloter ces véhicules avec assurance. Les exploitants et les exploitantes des
 pistes de karts sont tenus de vérifier si ces conditions sont remplies.
-
-761.111
-
-22
-
 4
 
 Les conducteurs et conductrices de karts doivent porter l’équipement de sécurité nécessaire. Les débutants et débutantes doivent être soigneusement initiés à la conduite des véhicules et aux règles de conduite et de comportement.
 5
 
-Ne sont admis aux courses que les conducteurs et conductrices de karts titulaires d’une licence valable, établie par l’association sportive responsable. L’aptitude à la course doit préalablement être examinée par une personne compétente en la matière lorsqu’il s’agit de licences à court terme.
+Ne sont admis aux courses que les conducteurs et conductrices de karts titulaires d’une licence valable, établie par l’association sportive responsable.
+L’aptitude à la course doit préalablement être examinée par une personne
+compétente en la matière lorsqu’il s’agit de licences à court terme.
 Art. 51
 Courses d’entraînement
 1
@@ -1038,6 +1010,11 @@ Manifestations de course à pied et de marche
 L’autorité compétente en matière de circulation routière délivre l’autorisation
 requise pour les manifestations de course à pied et de marche qui se déroulent
 sur les routes cantonales. Si d’autres routes sont également empruntées, l’au torisation des communes concernées doit être annexée à la demande.
+
+761.111
+
+22
+
 2
 
 Pour toutes les autres manifestations de course à pied et de marche qui ont
@@ -1050,10 +1027,6 @@ Manifestations sportives avec des engins assimilés à des véhicules
 1
 Pour les manifestations sportives disputées avec des engins assimilés à des
 véhicules les compétences sont régies par l’article 53 qui s'applique par analogie.
-
-23
-
-761.111
 
 13 Autorisations spéciales pour les véhicules participant à des
 cortèges
@@ -1085,6 +1058,10 @@ ne doit pas dépasser, à partir du sol, 110 pour cent de la distance comprise e
 3
 L’autorité compétente en matière de circulation routière délivre les autorisations spéciales pour les véhicules qui participent à des cortèges.
 
+23
+
+761.111
+
 14 Utilisation de véhicules hors de la voie publique ou sur des
 routes qui ne sont pas destinées à la circulation routière
 Art. 56
@@ -1092,11 +1069,6 @@ Droit applicable
 1
 La LCR et les ordonnances y relatives s’appliquent par analogie à l’utilisation
 hors de la voie publique des véhicules considérés dans ce chapitre, pour autant que la présente ordonnance ne prévoie pas d’exceptions ou de prescriptions complémentaires.
-
-761.111
-
-24
-
 Art. 57
 Conditions
 1
@@ -1130,6 +1102,11 @@ Préparation des pistes
 Les véhicules à moteur destinés à la préparation des pistes de ski alpin et de
 ski de fond ne peuvent circuler que s’ils répondent aux exigences de l’article
 57, alinéa 2.
+
+761.111
+
+24
+
 2
 
 Les véhicules à moteur considérés ne peuvent circuler que s’il y a suffisamment de neige.
@@ -1139,11 +1116,6 @@ Motoneiges et véhicules qui leur sont assimilés
 L’autorité compétente en matière de circulation routière peut fixer des critères
 d’autorisation restrictifs pour les motoneiges et les véhicules qui leur sont assimilés (quadricycles, etc.) qui peuvent porter atteinte de manière sensible à la
 nature et à l’environnement (émission de bruit, de gaz d’échappement, etc.).
-
-25
-
-761.111
-
 Art. 61
 Cycles et véhicules qui leur sont assimilés
 1
@@ -1177,6 +1149,11 @@ Mobilité réduite
 1
 L’autorité compétente en matière de circulation routière facilite sur demande
 le stationnement des personnes à mobilité réduite ou de celles qui les trans portent fréquemment.
+
+25
+
+761.111
+
 2
 
 Les autorités compétentes des communes de domicile soutiennent l’autorité
@@ -1186,11 +1163,6 @@ concernées.
 
 L’autorité compétente en matière de circulation routière règle les détails et
 édicte les directives qui s’imposent.
-
-761.111
-
-26
-
 Art. 64b * 2. Autorisation
 1
 Les prescriptions fédérales s'appliquent au stationnement facilité pour ce qui
@@ -1205,7 +1177,7 @@ La durée de validité de l’autorisation est fixée au cas par cas.
 
 Art. 64c * 3. Traitement des demandes
 1
-L’autorité qui délivre l’autorisation peut, dans le cadre du traitement de la demande ou de la procédure de contrôle, demander d’autres informations aux requérants ainsi qu’à d’autres personnes concernées et exiger des documents
+L’autorité qui délivre l’autorisation peut, dans le cadre du traitement de la de mande ou de la procédure de contrôle, demander d’autres informations aux requérants ainsi qu’à d’autres personnes concernées et exiger des documents
 complémentaires.
 2
 
@@ -1227,17 +1199,16 @@ faire l’objet d’une élucidation par le ou la titulaire de l’autorisation.
 
 Il n’existe pas de droit au stationnement facilité pour dispenser des soins médicaux au domicile des patients.
 
+761.111
+
+26
+
 16 Utilisation des routes au-delà de l’usage commun
 Art. 65
 Prescriptions de police
 1
 Les communes peuvent édicter des prescriptions de police relatives à l’usage
 commun accru des routes et places publiques.
-
-27
-
-761.111
-
 Art. 66
 Autorisation
 1
@@ -1247,7 +1218,7 @@ dépassent le cadre de l’usage commun est soumise à autorisation.
 
 La Police cantonale délivre les autorisations requises pour l’utilisation des
 routes cantonales, en accord avec d’autres autorités intéressées. Est réservée
-la délivrance d’autorisations par l’Office cantonal des ponts et chaussées, propriétaire de ces routes. Les autorisations pour les autres routes sont délivrées
+la délivrance d’autorisations par l’Office cantonal des ponts et chaussées, pro priétaire de ces routes. Les autorisations pour les autres routes sont délivrées
 par les communes concernées.
 3
 
@@ -1273,6 +1244,10 @@ Usage en matière de construction
 L’usage particulier des routes pour des installations, des objets ou autres
 aménagements, de même que pour le dépôt de matériel ou les travaux de terrassement, est soumis à la loi sur la construction.
 
+27
+
+761.111
+
 17 Voies de droit
 Art. 69
 Voies de droit
@@ -1281,14 +1256,6 @@ Une opposition peut être formée contre les décisions rendues par l’autorit�
 compétente en matière de circulation routière. La procédure d’opposition est
 régie par la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 (LPJA)1).
-1)
-
-RSB 155.21
-
-761.111
-
-28
-
 2
 
 Aucune opposition ne peut être formée contre le retrait d’un permis de
@@ -1311,9 +1278,9 @@ Les actes législatifs suivants sont modifiés:
 2.
 
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (OEmo)1):
+cantonale (OEmo)2):
 Ordonnance du 28 octobre 1998 sur l’imposition des véhicules routiers
-(OIV)2):
+(OIV)3):
 
 Art. 72
 Abrogation d’actes législatifs
@@ -1323,12 +1290,24 @@ Les actes législatifs suivants sont abrogés:
 2.
 3.
 
+1)
+2)
+3)
+
 ordonnance du 11 janvier 1978 sur la police des routes et la signalisation
 routière (ordonnance sur la police des routes) (RSB 761.151),
 ordonnance du 12 juin 1991 sur les manifestations relevant de la circulation routière et sur l’utilisation de véhicules hors de la voie publique
 (OMUV) (RSB 761.171),
 ordonnance du 29 novembre 1989 sur l’assurance-responsabilité civile
 des cycles et des véhicules qui leur sont assimilés (RSB 761.421.1).
+
+RSB 155.21
+RSB 154.21
+RSB 761.611.1
+
+761.111
+
+28
 
 Art. 73
 Entrée en vigueur
@@ -1340,16 +1319,6 @@ T1 Disposition transitoire et entrée en vigueur de la modication du
 Art. T1-1 *
 1
 Les rapports de médecins-conseils déjà établis sont maintenus. Le renouvellement est soumis à l'article 12c, alinéa 2.
-1)
-2)
-
-RSB 154.21
-RSB 761.611.1
-
-29
-
-761.111
-
 2
 
 les dispositions suivantes entrent en vigueur le 1 er août 2006: les articles 4a,
@@ -1366,9 +1335,9 @@ Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 
-761.111
+29
 
-30
+761.111
 
 Tableau des modifications par date de décision
 Décision
@@ -1589,10 +1558,10 @@ modifié
 07-107
 07-107
 
-31
+761.111
 Décision
 
-761.111
+30
 
 17.10.2007
 18.06.2008
@@ -1826,7 +1795,7 @@ modifié
 16-027
 16-027
 
-761.111
+31
 Décision
 16.03.2016
 16.03.2016
@@ -1849,8 +1818,31 @@ Décision
 24.02.2021
 24.02.2021
 24.02.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 
-32
+761.111
 Entrée en vigueur
 01.07.2016
 01.07.2016
@@ -1873,6 +1865,29 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -1901,6 +1916,29 @@ Art. 64d al. 2
 Préambule
 Art. 3 al. 3
 Art. 4a al. 1
+Art. 10 al. 1
+Art. 14a al. 2
+Art. 14a al. 2a
+Art. 26 al. 1
+Art. 26 al. 3
+Art. 26 al. 3, a
+Art. 26 al. 3, b
+Art. 26 al. 3, c
+Art. 26b al. 1
+Art. 29 al. 1
+Art. 29 al. 4
+Art. 31a al. 1
+Art. 31a al. 3
+Art. 32 al. 1
+Art. 33
+Art. 34
+Art. 37 al. 1
+Art. 43 al. 2
+Art. 43 al. 4
+Art. 45 al. 2
+Art. 45 al. 2a
+Art. 47 al. 1
+Art. 47 al. 2
 
 modifié
 modifié
@@ -1923,6 +1961,29 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 
 16-027
 16-027
@@ -1945,6 +2006,54 @@ modifié
 21-021
 21-021
 21-021
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+
+761.111
+Décision
+24.11.2021
+24.11.2021
+
+32
+Entrée en vigueur
+01.01.2022
+01.01.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 47 al. 3
+Art. 48
+
+introduit
+abrogé
+
+21-117
+21-117
 
 33
 
@@ -1965,6 +2074,7 @@ Art. 7 al. 1
 Art. 7 al. 2
 Art. 8 al. 1
 Art. 9 al. 3
+Art. 10 al. 1
 Art. 11 al. 3
 Titre 4
 Art. 12
@@ -1995,7 +2105,6 @@ Art. 12g al. 1
 Art. 12g al. 2
 Art. 12h
 Art. 12i
-Art. 12i
 
 20.10.2004
 04.04.2007
@@ -2007,6 +2116,7 @@ Art. 12i
 17.10.2007
 17.10.2007
 16.03.2016
+24.11.2021
 16.03.2016
 16.03.2016
 17.05.2006
@@ -2037,7 +2147,6 @@ Art. 12i
 16.03.2016
 17.05.2006
 17.05.2006
-16.03.2016
 
 Entrée en vigueur
 01.01.2005
@@ -2050,6 +2159,7 @@ Entrée en vigueur
 01.01.2008
 01.01.2008
 01.07.2016
+01.01.2022
 01.07.2016
 01.07.2016
 01.08.2006
@@ -2080,7 +2190,6 @@ Entrée en vigueur
 01.07.2016
 01.08.2006
 01.08.2006
-01.07.2016
 
 Modification
 
@@ -2098,6 +2207,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
 titre modifié
 modifié
@@ -2126,7 +2236,6 @@ modifié
 abrogé
 introduit
 introduit
-abrogé
 
 04-84
 07-44
@@ -2138,6 +2247,7 @@ abrogé
 07-107
 07-107
 16-027
+21-117
 16-027
 16-027
 06-66
@@ -2168,7 +2278,6 @@ abrogé
 16-027
 06-66
 06-66
-16-027
 
 761.111
 
@@ -2182,6 +2291,7 @@ Modification
 
 Référence ROB
 
+16.03.2016
 21.09.2011
 16.03.2016
 16.03.2016
@@ -2191,6 +2301,8 @@ Référence ROB
 21.09.2011
 21.09.2011
 21.09.2011
+24.11.2021
+24.11.2021
 18.06.2008
 18.06.2008
 16.03.2016
@@ -2198,8 +2310,13 @@ Référence ROB
 18.06.2008
 16.03.2016
 17.05.2006
+24.11.2021
 17.05.2006
 17.05.2006
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 17.05.2006
 17.05.2006
 17.05.2006
@@ -2207,6 +2324,7 @@ Référence ROB
 21.09.2011
 
 Entrée en vigueur
+01.07.2016
 01.01.2012
 01.07.2016
 01.07.2016
@@ -2216,6 +2334,8 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2022
+01.01.2022
 01.09.2008
 01.09.2008
 01.07.2016
@@ -2223,14 +2343,20 @@ Entrée en vigueur
 01.09.2008
 01.07.2016
 01.08.2006
+01.01.2022
 01.01.2007
 01.01.2007
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2012
 01.01.2012
 
+Art. 12i
 Art. 12k
 Art. 12k al. 1
 Art. 12k al. 2
@@ -2240,6 +2366,8 @@ Art. 14 al. 1
 Art. 14 al. 2
 Art. 14 al. 3
 Art. 14a
+Art. 14a al. 2
+Art. 14a al. 2a
 Art. 15
 Art. 16
 Art. 16 al. 1
@@ -2247,8 +2375,13 @@ Art. 16 al. 2
 Art. 17a
 Art. 17a
 Art. 25 al. 3
+Art. 26 al. 1
 Art. 26 al. 2
 Art. 26 al. 3
+Art. 26 al. 3
+Art. 26 al. 3, a
+Art. 26 al. 3, b
+Art. 26 al. 3, c
 Art. 26 al. 4
 Art. 26 al. 5
 Art. 26a
@@ -2260,22 +2393,15 @@ Art. 26a al. 1, b,
 Art. 26a al. 1, b,
 6.
 Art. 26b
+Art. 26b al. 1
 Art. 28
+Art. 29 al. 1
+Art. 29 al. 4
 Art. 29 al. 4
 Art. 29a
 Art. 31a
-Titre 9.
-Art. 32 al. 1
-Art. 32 al. 2
-Art. 33
-Art. 33 al. 1
-Art. 34 al. 1
-Art. 35
-Art. 36
-Art. 38 al. 1
-Art. 38a
-Art. 38b
 
+abrogé
 introduit
 modifié
 introduit
@@ -2283,6 +2409,8 @@ introduit
 modifié
 modifié
 modifié
+modifié
+introduit
 modifié
 introduit
 modifié
@@ -2294,12 +2422,18 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
 modifié
 modifié
 
+16-027
 11-109
 16-027
 16-027
@@ -2309,6 +2443,8 @@ modifié
 11-109
 11-109
 11-109
+21-117
+21-117
 08-77
 08-77
 16-027
@@ -2316,8 +2452,13 @@ modifié
 08-77
 16-027
 06-66
+21-117
 06-66
 06-66
+21-117
+21-117
+21-117
+21-117
 06-66
 06-66
 06-66
@@ -2341,72 +2482,40 @@ introduit
 11-109
 
 04.04.2007
+24.11.2021
 17.05.2006
+24.11.2021
 17.05.2006
+24.11.2021
 17.05.2006
 16.03.2016
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-04.04.2007
-18.06.2008
-21.09.2011
 
 01.07.2007
+01.01.2022
 01.01.2007
+01.01.2022
 01.01.2007
+01.01.2022
 01.01.2007
 01.07.2016
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.07.2007
-01.09.2008
-01.01.2012
 
 introduit
 modifié
 modifié
-introduit
-introduit
 modifié
 modifié
-modifié
-titre modifié
-modifié
-modifié
-abrogé
-abrogé
 modifié
 introduit
 introduit
 
 07-44
+21-117
 06-66
+21-117
 06-66
+21-117
 06-66
 16-027
-11-109
-11-109
-11-109
-11-109
-11-109
-11-109
-11-109
-11-109
-07-44
-08-77
-11-109
 
 35
 
@@ -2416,6 +2525,23 @@ Elément
 
 Décision
 
+Art. 31a al. 1
+Art. 31a al. 3
+Titre 9.
+Art. 32 al. 1
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 33
+Art. 33
+Art. 33 al. 1
+Art. 34
+Art. 34 al. 1
+Art. 35
+Art. 36
+Art. 37 al. 1
+Art. 38 al. 1
+Art. 38a
+Art. 38b
 Art. 38c
 Art. 40
 Art. 41
@@ -2425,7 +2551,15 @@ Art. 42a
 Art. 42b
 Art. 42c
 Art. 42d
+Art. 43 al. 2
+Art. 43 al. 4
+Art. 45 al. 2
+Art. 45 al. 2a
 Art. 45a
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 47 al. 3
+Art. 48
 Art. 58a
 Titre 15a
 Art. 64a
@@ -2435,9 +2569,24 @@ Art. 64b al. 2
 Art. 64c
 Art. 64d
 Art. 64d al. 2
-Titre T1
-Art. T1-1
 
+24.11.2021
+24.11.2021
+21.09.2011
+21.09.2011
+24.11.2021
+21.09.2011
+21.09.2011
+24.11.2021
+21.09.2011
+24.11.2021
+21.09.2011
+21.09.2011
+21.09.2011
+24.11.2021
+04.04.2007
+18.06.2008
+21.09.2011
 16.03.2016
 21.09.2011
 21.09.2011
@@ -2447,7 +2596,15 @@ Art. T1-1
 17.05.2006
 17.05.2006
 17.05.2006
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 17.05.2006
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 17.05.2006
 17.05.2006
 17.05.2006
@@ -2457,10 +2614,25 @@ Art. T1-1
 17.05.2006
 17.05.2006
 16.03.2016
-17.05.2006
-17.05.2006
 
 Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2022
+01.07.2007
+01.09.2008
+01.01.2012
 01.05.2016
 01.01.2012
 01.01.2012
@@ -2470,7 +2642,15 @@ Entrée en vigueur
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2006
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2006
 01.08.2006
 01.08.2006
@@ -2480,6 +2660,116 @@ Entrée en vigueur
 01.08.2006
 01.08.2006
 01.07.2016
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
+
+21-117
+21-117
+11-109
+11-109
+21-117
+11-109
+11-109
+21-117
+11-109
+21-117
+11-109
+11-109
+11-109
+21-117
+07-44
+08-77
+11-109
+16-027
+11-109
+11-109
+11-109
+06-66
+06-66
+06-66
+06-66
+06-66
+21-117
+21-117
+21-117
+21-117
+06-66
+21-117
+21-117
+21-117
+21-117
+06-66
+06-66
+06-66
+06-66
+16-027
+16-027
+06-66
+06-66
+16-027
+
+761.111
+
+36
+
+Elément
+
+Décision
+
+Titre T1
+Art. T1-1
+
+17.05.2006
+17.05.2006
+
+Entrée en vigueur
 01.08.2006
 01.08.2006
 
@@ -2488,45 +2778,7 @@ Modification
 Référence ROB
 
 introduit
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-abrogé
-introduit
 introduit
 
-16-027
-11-109
-11-109
-11-109
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-06-66
-16-027
-16-027
-06-66
-06-66
-16-027
 06-66
 06-66
