@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "60.1113"
 title: "KANTONALES LANDWIRTSCHAFTSREGLEMENT"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/90133/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18163"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 60.1113
 KANTONALES LANDWIRTSCHAFTSREGLEMENT
 (KLWR)
-(vom 22. Oktober 20021; Stand am 1. Januar 2015)
+(vom 22. Oktober 20021; Stand am 1. Januar 2022)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 34 der Kantonalen Landwirtschaftsverordnung 2,
@@ -131,22 +131,65 @@ darauf ausgerichtete Investitionen getätigt werden.
 Beiträge an besonders umwelt- und tiergerechte
 Bewirtschaftungsmethoden
 
-Artikel 6
+Artikel 69
 
-Voraussetzung
+Flächenbezogene Umstellungsbeiträge
 
-1 Der Kanton kann Bewirtschaftern und Bewirtschafterinnen, die bereit sind,
+1 Der Kanton kann Bewirtschafterinnen und Bewirtschaftern, die bereit sind,
 
 ihren Betrieb ganz oder teilweise auf Biolandbau umzustellen, flächenbezogene Umstellungsbeiträge gewähren.
-2 Vorausgesetzt ist, dass die Bewirtschafter und Bewirtschafterinnen die
 
-Bedingungen nach Artikel 57 Absatz 1 der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV)9 erfüllen.
-Artikel 710
-Die Umstellungsbeiträge betragen je Hektare landwirtschaftliche Nutzfläche
-jährlich 300 Franken. Sie werden für zwei aufeinanderfolgende Umstellungsjahre gewährt.
-Übergangsbestimmung
-Biobetriebe erhalten in den Jahren 2012, 2013 und 2014 eine jährliche Prämie von
-500 Franken je Betrieb.
+2 Für Umstellungsbeiträge wird vorausgesetzt, dass die Bewirtschafterinnen
+
+und Bewirtschafter Beiträge für die biologische Landwirtschaft nach der
+Direktzahlungsverordnung10 erhalten.
+
+3 Die Umstellungsbeiträge betragen 300 Franken pro Jahr und pro Hektare
+
+landwirtschaftliche Nutzfläche. Sie werden für zwei aufeinanderfolgende
+Umstellungsjahre gewährt.
+Artikel 711
+
+Beiträge für emissionsmindernde Ausbringung
+
+1 Der Kanton kann Bewirtschafterinnen und Bewirtschaftern, die auf ihrem
+
+Betrieb emissionsmindernde und klimaschonende Produktionsverfahren
+einsetzen, Beiträge gewähren.
+
+2 Die Beiträge werden ausgerichtet, wenn die Anforderungen des ökologi-
+
+schen Leistungs-nachweises (ÖLN) gemäss der Direktzahlungsverordnung12 eingehalten werden.
+3 Beitragsberechtigt sind Güllegaben in einem geeigneten Verfahren
+
+gemäss Ziffer 552 des Anhangs 2 zur Luftreinhalte-Verordnung13.
+
+4 Pro Fläche berechtigen maximal vier Güllegaben pro Jahr zu Beiträgen.
+
+Berücksichtigt wird der Zeitraum vom 1. September des Vorjahrs bis zum
+31. August des Beitragsjahrs.
+
+Fassung gemäss RRB vom 19. Oktober 2021, in Kraft gesetzt auf den 1. Januar 2022
+(AB vom 24. Dezember 2021).
+10
+SR 910.13
+11
+Fassung gemäss RRB vom 19. Oktober 2021, in Kraft gesetzt auf den 1. Januar 2022
+(AB vom 24. Dezember 2021).
+12
+SR 910.13
+13
+SR 814.318.142.1
+9
+
+3
+
+60.1113
+5 Für Güllegaben zwischen dem 15. November und dem 15. Februar
+
+werden keine Beiträge gewährt.
+
+6 Der Beitrag beträgt 25 Franken pro Hektare und Güllegabe.
 
 3. Abschnitt:
 
@@ -162,24 +205,13 @@ nisieren, einen Beitrag gewähren. Hiefür schliesst die Volkswirtschaftsdirekti
 2 Das Amt für Landwirtschaft kann Teilaufgaben im Zusammenhang mit den
 
 kantonalen Viehausstellungen übernehmen.
-
-SR 910.13
-Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-9
-
-10
-
-3
-
-60.1113
 Artikel 9
 
 Andere Viehschauen
 
 Der Kanton kann weitere Viehschauen, Leistungsschauen, Tierausstellungen, Ausstellungsmärkte und ähnliche Veranstaltungen mit einem
 Beitrag unterstützen.
-Artikel 1011
+Artikel 1014
 Artikel 11
 
 Andere Förderungsmassnahmen
@@ -191,7 +223,7 @@ nicht selbsttragend durchgeführt werden können.
 
 Qualitätsförderung
 
-Artikel 1212
+Artikel 1215
 
 Milchwirtschaftliche Beratung
 
@@ -200,6 +232,16 @@ Milchwirtschaftliche Beratung
 milch und Milchprodukte die Beratungstätigkeit von Berufsverbänden
 finanziell unterstützen.
 
+Aufgehoben durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
+vom 9. März 2012).
+15
+Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
+vom 9. März 2012).
+14
+
+4
+
+60.1113
 2 Der Kanton kann weitere Qualitätssicherungsdienste finanziell unter-
 
 stützen, wenn das sachlich begründet ist.
@@ -210,18 +252,7 @@ Weitere Massnahmen
 Der Kanton kann Bestrebungen zum Schutz der Bezeichnungen von Urner
 Qualitätsprodukten, insbesondere Ursprungsbezeichnungen und regionale
 Herkunftsbezeichnungen, unterstützen.
-
-Aufgehoben durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-12
-Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-11
-
-4
-
-60.1113
-4a. Abschnitt: Biodiversität- und Landschaftsqualität13
+4a. Abschnitt: Biodiversität- und Landschaftsqualität16
 Artikel 13a
 
 Biodiversitätsbeiträge
@@ -229,72 +260,70 @@ a) Grundsatz
 
 1 Die Voraussetzungen zur Ausrichtung von Biodiversitätsbeiträgen richten
 
-sich nach den Bestimmungen der Direktzahlungsverordnung 14, soweit
+sich nach den Bestimmungen der Direktzahlungsverordnung 17, soweit
 dieses Reglement nichts anderes bestimmt.
 
 2 Das Amt für Landwirtschaft kann im Einvernehmen mit der Fachstelle für
 
 Natur- und Landschaftsschutz unter der Voraussetzung von Artikel 59
-Absatz 3 der Direktzahlungsverordnung15 andere Grundlagen für die Bewertung der botanischen Qualität und der für die Biodiversität förderlichen
+Absatz 3 der Direktzahlungsverordnung18 andere Grundlagen für die Bewertung der botanischen Qualität und der für die Biodiversität förderlichen
 Strukturen festlegen.
 3 Das Amt für Landwirtschaft erlässt nach Anhörung der kantonalen Fach-
 
 stelle für Natur- und Landschaftsschutz entsprechende Richtlinien.
 
-4 Anforderungen an die Qualität, die über die Direktzahlungsverordnung 16
+4 Anforderungen an die Qualität, die über die Direktzahlungsverordnung 19
 
 hinausgehen, werden im Rahmen der Verordnung über Beiträge für den
-landwirtschaftlichen Naturschutz17 abgegolten.
+landwirtschaftlichen Naturschutz20 abgegolten.
 Artikel 13b
 
 b) Vernetzungsbeiträge
 
 1 Vernetzungsbeiträge werden ausgerichtet, wenn die Voraussetzungen von
 
-Artikel 61und 62 der Direktzahlungsverordnung18 erfüllt sind.
+Artikel 61und 62 der Direktzahlungsverordnung21 erfüllt sind.
 
 2 Die Höhe der Beiträge bemisst sich nach den Ansätzen gemäss Anhang 7
 
-Ziffer 3.2.1 der Direktzahlungsverordnung19.
+Ziffer 3.2.1 der Direktzahlungsverordnung22.
+
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+17
+SR 910.13
+18
+SR 910.13
+19
+SR 910.13
+20
+RB 10.5105
+21
+SR 910.13
+22
+SR 910.13
+16
+
+5
+
+60.1113
 Artikel 13c
 
 Landschaftsqualitätsbeiträge
 
 1 Die Voraussetzungen zur Ausrichtung von Landschaftsqualitätsbeiträgen
 
-richten sich nach Artikel 63 und 64 der Direktzahlungsverordnung20 sowie
+richten sich nach Artikel 63 und 64 der Direktzahlungsverordnung23 sowie
 der Richtlinie für Landschaftsqualitätsbeiträge des Bundesamts für Landwirtschaft.
-
-Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-14
-SR 910.13
-15
-SR 910.13
-16
-SR 910.13
-17
-RB 10.5105
-18
-SR 910.13
-19
-SR 910.13
-20
-SR 910.13
-13
-
-5
-
-60.1113
 2 Die Fachstelle für Natur- und Landschaftsschutz unterstützt das Amt für
 
 Landwirtschaft bei der Entwicklung und Umsetzung von kantonalen Landschaftsqualitätsprojekten.
 3 Die Höhe der Beiträge bemisst sich nach den Ansätzen gemäss Anhang 7
 
-Ziffer 4.1 der Direktzahlungsverordnung21.
+Ziffer 4.1 der Direktzahlungsverordnung24.
 
 Übergangsbestimmung
-Während der Dauer der Übergangsbestimmung von Artikel 115 Absatz 10 der Direktzahlungsverordnung22 gelten deren Ansätze.
+Während der Dauer der Übergangsbestimmung von Artikel 115 Absatz 10 der Direktzahlungsverordnung25 gelten deren Ansätze.
 
 Artikel 13d
 
@@ -318,8 +347,21 @@ Artikel 13e
 Kontrollen und Verwaltungssanktionen
 
 Die Kontrolle der Anforderungen der Biodiversitäts- und der Landschaftsqualitätsbeiträge sowie allfällige Sanktionen richten sich nach Artikel 101 bis
-107 der Direktzahlungsverordnung23 und nach den Vorgaben in den vom
+107 der Direktzahlungsverordnung26 und nach den Vorgaben in den vom
 Bundesamt für Landwirtschaft bzw. vom Kanton genehmigten Vernetzungsprojekten und Landschaftsqualitätsprojekten.
+
+SR 910.13
+SR 910.13
+SR 910.13
+26
+SR 910.13
+23
+24
+25
+
+6
+
+60.1113
 5. Abschnitt:
 
 Absatzförderung
@@ -330,29 +372,17 @@ Absatzveranstaltungen
 
 1 Die Volkswirtschaftsdirektion kann im Rahmen der Schlachtviehverord-
 
-nung24 für Schlachtvieh periodisch Schlachtviehmärkte durchführen.
+nung27 für Schlachtvieh periodisch Schlachtviehmärkte durchführen.
 
 2 Der Kanton kann weitere Absatzveranstaltungen, die der Förderung der
 
 Viehwirtschaft dienen, personell oder finanziell unterstützen.
-SR 910.13
-SR 910.13
-SR 910.13
-24
-SR 916.341
-21
-22
-23
-
-6
-
-60.1113
 Artikel 15
 
 Weitere Massnahmen
 
 Der Kanton kann:
-a) Beiträge nach der Verordnung über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte25 gewähren;
+a) Beiträge nach der Verordnung über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte28 gewähren;
 b) weitere Projekte und Massnahmen für den Absatz regionaler Produkte
 unterstützen.
 6. Abschnitt:
@@ -362,7 +392,7 @@ Tiergesundheitsdienste
 Artikel 16
 1 Der Kanton kann Beiträge gewähren an die vom Bund anerkannten Tier-
 
-gesundheitsdienste26.
+gesundheitsdienste29.
 
 2 Er kann Projekte von Organisationen unterstützen mit dem Ziel, die Tier-
 
@@ -377,7 +407,7 @@ Fachstelle
 
 1 Der landwirtschaftliche Beratungsdienst ist die Fachstelle für Pflanzen-
 
-schutz27.
+schutz30.
 
 2 Die Fachstelle erfüllt alle Aufgaben, die das Bundesrecht dem Pflanzen-
 
@@ -385,19 +415,20 @@ schutzdienst überträgt. Sie hat insbesondere:
 a) das Auftreten und die Verbreitung von gemeingefährlichen Krankheiten
 und Schädlinge zu überwachen und den zuständigen Bundesstellen zu
 melden;
-b) die notwendigen Massnahmen anzuordnen und zu vollziehen;
-c) die Anwendung von Erkenntnissen des umweltfreundlichen und biologischen Pflanzenschutzes zu fördern.
-
+SR 916.341
 SR 916.010
 SR 916.314.1916.405.4
-27
+30
 SR 910.1 Art. 150
-25
-26
+27
+28
+29
 
 7
 
 60.1113
+b) die notwendigen Massnahmen anzuordnen und zu vollziehen;
+c) die Anwendung von Erkenntnissen des umweltfreundlichen und biologischen Pflanzenschutzes zu fördern.
 8. Abschnitt:
 
 Bewirtschaftung und Pflege von Brachland
@@ -408,7 +439,7 @@ Duldungspflicht
 
 1 Wer Brachland im Sinne von Artikel 71 des Bundesgesetzes über die
 
-Landwirtschaft28 bewirtschaften oder pflegen will, hat das dem Amt für Landwirtschaft zu beantragen.
+Landwirtschaft31 bewirtschaften oder pflegen will, hat das dem Amt für Landwirtschaft zu beantragen.
 2 Das Amt für Landwirtschaft hört den Gemeinderat am Ort der gelegenen
 
 Sache und die Eigentümerin oder den Eigentümer der betroffenen Fläche
@@ -432,7 +463,7 @@ Aufgaben
 schaft und der bäuerlichen Hauswirtschaft Beschäftigten, damit sie ihre
 berufsbezogenen Probleme lösen und sich den ändernden Verhältnissen
 anpassen können.
-2 Er ist in folgenden Bereichen tätig29:
+2 Er ist in folgenden Bereichen tätig32:
 
 a) Erhaltung der natürlichen Lebensgrundlagen;
 b) Entwicklung des ländlichen Raums;
@@ -440,23 +471,20 @@ c) Begleitung des Strukturwandels;
 d) Nachhaltige Produktion;
 e) Betriebswirtschaft, Hauswirtschaft und Ausrichtung auf den Markt;
 f) Berufsbezogene Persönlichkeitsentwicklung und Unternehmensschulung.
-3 Er arbeitet in folgenden Leistungskategorien 30:
-
-a) Beschaffung von Grundlagen und Daten;
-b) Information und Dokumentation;
 
 SR 910.1
 Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
 vom 9. März 2012).
-30
-Eingefügt durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-28
-29
+31
+32
 
 8
 
 60.1113
+3 Er arbeitet in folgenden Leistungskategorien 33:
+
+a) Beschaffung von Grundlagen und Daten;
+b) Information und Dokumentation;
 c) Weiterbildungs- und Informationsveranstaltungen;
 d) Einzelberatung und Kleingruppenmoderation;
 e) Unterstützung bei der Durchführung von Projekten und Prozessen.
@@ -490,6 +518,14 @@ Artikel 23
 Kantonsbeiträge an weitere Beratungsinstitutionen
 
 Der Kanton kann weitere Beratungsinstitutionen unterstützen.
+
+Eingefügt durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
+vom 9. März 2012).
+33
+
+9
+
+60.1113
 3. Kapitel:
 
 STRUKTURVERBESSERUNGSMASSNAHMEN
@@ -504,10 +540,6 @@ Strukturleitbild
 
 Artikel 24
 Das Strukturleitbild ist die Grundlage, um Investitionshilfen zur Verbesserung der landwirtschaftlichen Strukturen zu gewähren.
-
-9
-
-60.1113
 2. Unterabschnitt:
 Artikel 25
 
@@ -547,17 +579,16 @@ tigten Kosten, höchstens aber 60 000 Franken im Einzelfall.
 3 Massgeblich sind die finanziellen Verhältnisse der Bauherrschaft. Allfällige
 
 Beiträge der Korporationen sind zu berücksichtigen. Die Landwirtschaftskommission kann für einzelne Massnahmenarten pauschale Ansätze festlegen.
+10
+
+60.1113
 Artikel 28
 
 c) Darlehen
 
 Für die Zusicherung von kantonalen Darlehen sind die Bestimmungen, die
 für Darlehen des Bundes gelten, sinngemäss anwendbar.
-
-10
-
-60.1113
-Artikel 2931
+Artikel 2934
 
 Eigenmittel und Mindesthöhe einer Investition
 
@@ -573,7 +604,7 @@ b) gemeinschaftliche Massnahmen mit mindestens 10 Prozent der Investitionssumme.
 3 Es werden keine Investitionshilfen für Investitionen mit Kosten unter
 
 30 000 Franken gewährt.
-Artikel 3032
+Artikel 3035
 
 Konzepte und Planungsgrundlagen
 
@@ -600,27 +631,26 @@ Projekt beginnt.
 
 a) vollständige Angaben auf dem offiziellen Gesuchsformular;
 b) Planstudien, Skizzen oder Vorprojekt;
-c) Projektbeschrieb;
-d) Kostenschätzung;
-e) Betriebsvoranschlag bei einer Investition ab 200 000 Franken sowie bei
-angespannten finanziellen Verhältnissen;
-
 Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 9. Januar 2015).
-32
+35
 Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
 vom 9. März 2012).
-31
+34
 
 11
 
 60.1113
+c) Projektbeschrieb;
+d) Kostenschätzung;
+e) Betriebsvoranschlag bei einer Investition ab 200 000 Franken sowie bei
+angespannten finanziellen Verhältnissen;
 f) weitere Unterlagen, die für die Beurteilung des Gesuchs von besonderer
 Bedeutung sind.
 3 Der Betriebsvoranschlag gemäss Absatz 2 Buchstabe e muss mit einer
 
 betriebswirtschaftlich aussagekräftigen Buchhaltung der letzten drei Jahre
-berechnet sein.33
+berechnet sein.36
 4 Das Amt für Landwirtschaft leitet das Gesuch dem Bund, den Korpora-
 
 tionen, den Gemeinden und Dritten weiter, sofern diese das Vorhaben
@@ -654,17 +684,17 @@ a) das Projekt genehmigt ist;
 b) die Investitionshilfen rechtskräftig zugesichert sind;
 c) die Finanzierung und Tragbarkeit der Massnahme sichergestellt und
 d) die Baubewilligung rechtskräftig ist.
-2 Das Amt für Landwirtschaft kann ausnahmsweise den vorzeitigen Baube-
-
-ginn bewilligen, wenn besondere Gründe vorliegen.
 
 Eingefügt durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
 vom 9. März 2012).
-33
+36
 
 12
 
 60.1113
+2 Das Amt für Landwirtschaft kann ausnahmsweise den vorzeitigen Baube-
+
+ginn bewilligen, wenn besondere Gründe vorliegen.
 Artikel 34
 
 Projektänderungen
@@ -714,13 +744,12 @@ Artikel 38
 
 bend. Die Betriebshilfe kann für längerfristig existenzfähige Betriebe zur
 Schuldablösung eingesetzt werden. Die Umschuldung muss tragbar sein.
-2 Die Gewährung der Betriebshilfe setzt eine betriebswirtschaftliche Buch-
-
-haltung voraus.
-
 13
 
 60.1113
+2 Die Gewährung der Betriebshilfe setzt eine betriebswirtschaftliche Buch-
+
+haltung voraus.
 3. Abschnitt:
 
 Landwirtschaftliche Kreditkasse
@@ -740,17 +769,17 @@ Artikel 40
 Rechtsgrundlage
 
 Die Bestimmungen dieses Kapitels vollziehen das Bundesgesetz über das
-bäuerliche Bodenrecht (BGBB)34.
+bäuerliche Bodenrecht (BGBB)37.
 Artikel 41
 
 Zuständigkeiten
 
 1 Das Amt für Landwirtschaft ist die kantonale Fachstelle für das bäuerliche
 
-Bodenrecht. Gesuche nach dem BGBB35 sind dieser Amtsstelle zu unterbreiten.
+Bodenrecht. Gesuche nach dem BGBB38 sind dieser Amtsstelle zu unterbreiten.
 2 Die Volkswirtschaftsdirektion ist die Bewilligungsbehörde im Sinne des
 
-BGBB36. Sie hat insbesondere:
+BGBB39. Sie hat insbesondere:
 a) Ausnahmen vom Realteilungs- und Zerstückelungsverbot zu erteilen
 (Art. 60 BGBB);
 b) Erwerbsbewilligungen zu erteilen (Art. 61 bis 65 BGBB);
@@ -762,30 +791,28 @@ BGBB).
 
 gungsbehörde anfechten kann (Art. 83 Abs. 3 BGBB).
 
-4 Die Zivilschätzungskommission im Sinne von Artikel 104 EG/ZGB37 führt
-
-die Schätzungen des Ertragswertes durch und genehmigt sie (Art. 87
-BGBB).
-
 SR 211.412.11
 SR 211.412.11
+39
 SR 211.412.11
 37
-RB 9.2111
-34
-35
-36
+38
 
 14
 
 60.1113
+4 Die Zivilschätzungskommission im Sinne von Artikel 104 EG/ZGB40 führt
+
+die Schätzungen des Ertragswertes durch und genehmigt sie (Art. 87
+BGBB).
+
 5 Die Abteilung Liegenschaftsschätzungen nimmt im Auftrag des Amtes für
 
 Landwirtschaft vorläufige Schätzungen im Sinne von Artikel 87 Absatz 2
-BGBB38 vor.
+BGBB41 vor.
 6 Das Obergericht ist die kantonale Beschwerdebehörde (Art. 88 Abs. 1
 
-BGBB39).
+BGBB42).
 
 5. Kapitel:
 
@@ -824,12 +851,12 @@ Rechtsanspruch
 
 Soweit das übergeordnete Recht nichts anderes bestimmt, hat niemand
 einen Rechtsanspruch auf Beiträge oder Darlehen nach diesem Reglement.
-
-38
-39
-
+RB 9.2111
 SR 211.412.11
+42
 SR 211.412.11
+40
+41
 
 15
 
@@ -839,7 +866,7 @@ Artikel 46
 Gebühren
 
 Die Gebühren für Amtshandlungen nach diesem Reglement richten sich
-nach der Gebührenverordnung40 und dem Gebührenreglement41.
+nach der Gebührenverordnung43 und dem Gebührenreglement44.
 Artikel 47
 
 Verfahren
@@ -852,7 +879,7 @@ Verwirklichung der Massnahme getroffen werden.
 2 Im Übrigen und soweit das übergeordnete Recht oder dieses Reglement
 
 nichts anderes bestimmt, richtet sich das Verfahren nach der Verordnung
-über die Verwaltungsrechtspflege42.
+über die Verwaltungsrechtspflege45.
 6. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -863,38 +890,38 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a) das Reglement vom 23. Dezember 1991 über das landwirtschaftliche
-Beitragswesen43;
+Beitragswesen46;
 b) das Reglement vom 18. August 1969 über die landwirtschaftliche
-Betriebsberatung44;
-c) das Reglement vom 24. Oktober 1983 über die Förderung der Viehwirtschaft45;
+Betriebsberatung47;
+c) das Reglement vom 24. Oktober 1983 über die Förderung der Viehwirtschaft48;
 d) das Reglement vom 31. Januar 1983 über die Beitragsleistungen des
-Kantons an Alp- und Bodenverbesserungen46;
+Kantons an Alp- und Bodenverbesserungen49;
 e) das Reglement vom 30. August 1993 zum Bundesgesetz über das
-bäuerliche Bodenrecht47.
+bäuerliche Bodenrecht50.
 Artikel 49
 
 Änderung bisherigen Rechts
 
-...48
+...51
 
 RB 3.2512
 RB 3.2521
 RB 2.2345
-43
-RB 60.1321
-44
-RB 60.1231
-45
-RB 60.2315
 46
-RB 40.1315
+RB 60.1321
 47
-RB 9.5101
+RB 60.1231
 48
+RB 60.2315
+49
+RB 40.1315
+50
+RB 9.5101
+51
 Die Änderung wurde in den entsprechenden Erlass eingefügt.
-40
-41
-42
+43
+44
+45
 
 16
 
