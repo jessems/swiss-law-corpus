@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2021-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210708/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210708-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 8 luglio 2021) (Stato 8 luglio 2021)
+del 25 novembre 1998 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -270,7 +270,7 @@ Un conflitto d’interesse può sussistere in particolare se:
 
 <sup>6</sup> Le indennità percepite indebitamente durante il periodo di attesa devono essere restituite.
 
-###### Art. 8f[^30] Indicazione delle relazioni d’interesse
+###### Art. 8f [^30] Indicazione delle relazioni d’interesse
 
 <sup>1</sup>
 
@@ -468,7 +468,7 @@ I membri delle commissioni extraparlamentari possono essere indennizzati soltant
 
 ## Sezione 2: ...
 
-###### Art. 9 a 10c[^61]
+###### Art. 9 a 10c [^61]
 
 # Capitolo 3: Direzione dell’attività del Governo e dell’Amministrazione
 
@@ -973,7 +973,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  | 2.1.1 | Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB) Préposé fédéral à la protection des données et à la transparence (PFPDT) Incaricato federale della protezione dei dati e della trasparenza (IFPDT) Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) |
 |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  | Nessuno |  |
-|  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della****Conf****e****derazione****:** |  |
+|  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Conf****e****derazione:** |  |
 |  |  |  | Nessuna |  |
 | B. | Departemente <br>Départements <br>Dipartimenti <br>Departaments |  |  |  |
 |  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) Département fédéral des affaires étrangères (DFAE)<br>Dipartimento federale degli affari esteri (DFAE)<br>Departament federal d'affars exteriurs (DFAE) |  |  |
@@ -1060,9 +1060,10 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  | 1.3 | Eidgenössische Finanzverwaltung (EFV) Administration fédérale des finances (AFF) Amministrazione federale delle finanze (AFF) Administraziun federala da finanzas (AFF) |  |
 |  |  |  | 1.4 | Eidgenössisches Personalamt (EPA) Office fédéral du personnel (OFPER) Ufficio federale del personale (UFPER) Uffizi federal da persunal (UFPER) |  |
 |  |  |  | 1.5 | Eidgenössische Steuerverwaltung (ESTV) Administration fédérale des contributions (AFC) Amministrazione federale delle contribuzioni (AFC) Administraziun federala da taglia (AFT) |  |
-|  |  |  | 1.6 | Eidgenössische Zollverwaltung (EZV) Administration fédérale des douanes (AFD) Amministrazione federale delle dogane (AFD) Administraziun federala da duana (AFD) |  |
+|  |  |  | 1.6 | Bundesamt für Zoll und Grenzsicherheit (BAZG) Office fédéral de la douane et de la sécurité des frontières (OFDF) Ufficio federale della dogana e della sicurezza dei confini (UDSC) Uffizi federal de la duana e de la segirezza dals cunfins (UDSC) |  |
 |  |  |  | 1.7 | Bundesamt für Informatik und Telekommunikation (BIT) Office fédéral de l’informatique et de la télécommunication (OFIT) Ufficio federale dell’informatica e della telecomunicazione (UFIT) Uffizi federal d’informatica e da telecommunicaziun (UFIT) |  |
 |  |  |  | 1.8 | Bundesamt für Bauten und Logistik (BBL) Office fédéral des constructions et de la logistique (OFCL) Ufficio federale delle costruzioni e della logistica (UFCL) Uffizi federal per edifizis e logistica (UFEL) |  |
+|  |  |  | 1.9 | *Abrogato* |  |
 |  |  | **2.** | **Unità amministrative dell’Amministrazione federale<br>**decentralizzata**:** |  |  |
 |  |  |  | **2.1** | **Unità amministrative senza personalità giuridica autonome sul piano organizzativo:** |  |
 |  |  |  |  | 2.1.1 | Eidgenössische Finanzkontrolle (EFK) Contrôle fédéral des finances (CDF) Controllo federale delle finanze (CDF) Controlla federala da finanzas (CDF) |
@@ -1090,7 +1091,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4[^108] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4<br>[^108] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1149,7 +1150,7 @@ Allegato 2
 | Dipartimento competente | Commissione extraparlamentare |
 |---|---|
 | DFAE | Commissione delle indennità estere |
-| DFI | Commissione federale di coordinamento per la sicurezza sul lavoro Commissione d’esame in chiropratica Commissione d’esame in farmacia Commissione d’esame in medicina umana Commissione d’esame in medicina veterinaria Commissione d’esame in odontoiatria Commissione d’esame per il controllo ufficiale delle derrate <br>alimentari |
+| DFI | Commissione federale di coordinamento per la sicurezza sul lavoro Commissione federale per la garanzia della qualità delle perizie mediche Commissione d’esame in chiropratica Commissione d’esame in farmacia Commissione d’esame in medicina umana Commissione d’esame in medicina veterinaria Commissione d’esame in odontoiatria Commissione d’esame per il controllo ufficiale delle derrate <br>alimentari |
 | DATEC | Commissione federale del Parco nazionale |
 | DDPS | Commissione federale degli ingegneri geometri |
 

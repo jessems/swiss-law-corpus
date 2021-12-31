@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2021-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210708/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210708-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 8. Juli 2021)
+vom 25. November 1998 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -233,9 +233,9 @@ Eine Überschreitung ist insbesondere dann gerechtfertigt, wenn:
 Die Einsetzungsverfügung hat insbesondere folgenden Inhalt:
 
 - a. Sie begründet die Notwendigkeit der Kommission und umschreibt detailliert ihre Aufgaben.
-- b.[^22] ...
+- b.[^22] …
 - c.[^23] Sie nennt die Mitgliederzahl und gegebenenfalls die Gründe für eine Überschreitung der gesetzlichen Höchstzahl an Mitgliedern.
-- d.[^24] ...
+- d.[^24] …
 - e. Sie regelt die Organisation.
 - f. Sie regelt die Berichterstattung und die Information der Öffentlichkeit.
 - g. Sie regelt die Schweigepflicht.
@@ -369,7 +369,7 @@ Das Verzeichnis enthält über die Personen nach Absatz 1 folgende Angaben:
 - f.[^49] Interessenbindungen;
 - g.[^50] Kanton gemäss Korrespondenzadresse.
 
-<sup>3</sup> ...[^51]
+<sup>3</sup> …[^51]
 
 <sup>4</sup> Die Daten sind nach erfolgter Wahl bis zum Ausscheiden der Person abrufbar.
 
@@ -466,7 +466,7 @@ Die marktorientierten Kommissionen werden in Bezug auf die Entschädigung ihrer 
 
 Mitglieder ausserparlamentarischer Kommissionen können nur aufgrund der für ihre Kommission geltenden Ansätze entschädigt werden. Eine zusätzliche Entschädigung für Tätigkeiten, die im Zusammenhang mit dem Auftrag der Kommission stehen, ist ausgeschlossen.
 
-## 2. Abschnitt: ...
+## 2. Abschnitt: …
 
 ###### Art. 9–10c[^63]
 
@@ -899,7 +899,7 @@ Die Departemente und die Bundeskanzlei erlassen für sich Geschäftsordnungen. D
 Die Weisungen und Arbeitshilfen regeln insbesondere:
 
 - a. die Vorbereitung von Bundesratsgeschäften;
-- b.[^96] ...
+- b.[^96] …
 - c. die Gestaltung von Botschaften und Berichten des Bundesrates an die eidgenössischen Räte;
 - d. die Ausarbeitung und Gestaltung von Erlassen des Bundes;
 - e. die Grundsätze für eine stufengerechte Zuordnung von Zuständigkeiten;
@@ -924,11 +924,11 @@ Die Weisungen und Arbeitshilfen regeln insbesondere:
 
 <sup>3</sup> Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departementen zuzustellen.[^102]
 
-## 3. Abschnitt: ...
+## 3. Abschnitt: …
 
 ###### Art. 32[^103]
 
-## 4. Abschnitt: ...
+## 4. Abschnitt: …
 
 ###### Art. 33[^104]
 
@@ -989,7 +989,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 
 |  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) <br>Département fédéral des affaires étrangères (DFAE) <br>Dipartimento federale degli affari esteri (DFAE) <br>Departament federal d’affars exteriurs (DFAE) |  |  |
 |---|---|---|---|---|
-|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwa****l****tung:** |  |
+|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bunde****sverwa****l****tung:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) |
 |  |  |  | 1.2 | Staatssekretariat EDA Secrétariat d’Etat du DFAE Segreteria di Stato del DFAE Secretariat da stadi dal DFAE |
 |  |  |  | 1.3 | *Aufgehoben* |
@@ -1014,25 +1014,25 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.8 | Bundesamt für Sozialversicherungen (BSV) Office fédéral des assurances sociales (OFAS) Ufficio federale delle assicurazioni sociali (UFAS) Uffizi federal d’assicuranzas socialas (UFAS) |  |
 |  |  |  | 1.9 | Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) Office fédéral de la sécurité alimentaire et des affaires <br>vétérinaires (OSAV) Ufficio federale della sicurezza alimentare e di veterinaria (USAV) Uffizi federal da segirezza alimentara e fatgs veterinars (USAV) |  |
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
-|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
+|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspers****önlichkeit:** |  |
 |  |  |  |  |  | Keine |
 |  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
 |  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
 |  |  |  |  | 2.2.4 | Compenswiss (Ausgleichsfonds AHV/IV/EO) compenswiss (Fonds de compensation AVS/AI/APG) compenswiss (Fondi die compensazione AVS/AI/IPG) Compenswiss (Fonds da cumpensaziun AVS/AI/UCG) |
-|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bu****n****des:** |  |
+|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheits****beteiligung des Bu****n****des:** |  |
 |  |  |  |  |  | Keine |
 
 |  | III. | Eidgenössisches Justiz- und Polizeidepartement (EJPD) <br>Département fédéral de justice et police (DFJP) <br>Dipartimento federale di giustizia e polizia (DFGP) <br>Departament federal da giustia e polizia (DFGP) |  |  |  |
 |---|---|---|---|---|---|
-|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
+|  |  | **1.** | **V****erwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EJPD) Secrétariat général (SG-DFJP) Segreteria generale (SG-DFGP) Secretariat general (SG-DFGP) |  |
 |  |  |  | 1.2 | Bundesamt für Justiz (BJ) Office fédéral de la justice (OFJ) Ufficio federale di giustizia (UFG) Uffizi federal da giustia (UFG) |  |
 |  |  |  | 1.3 | Bundesamt für Polizei (fedpol) Office fédéral de la police (fedpol) Ufficio federale di polizia (fedpol) Uffizi federal da polizia (fedpol) |  |
 |  |  |  | 1.4 | Staatssekretariat für Migration (SEM) Secrétariat d’Etat aux migrations (SEM) Segreteria di Stato della migrazione (SEM) Secretariat da stadi per migraziun (SEM) |  |
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
-|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersö****n****lichkeit:** |  |
+|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rech****tspersö****n****lichkeit:** |  |
 |  |  |  |  | 2.1.1 | *Aufgehoben* |
 |  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e <br>del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
@@ -1072,9 +1072,10 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.3 | Eidgenössische Finanzverwaltung (EFV) Administration fédérale des finances (AFF) Amministrazione federale delle finanze (AFF) Administraziun federala da finanzas (AFF) |  |
 |  |  |  | 1.4 | Eidgenössisches Personalamt (EPA) Office fédéral du personnel (OFPER) Ufficio federale del personale (UFPER) Uffizi federal da persunal (UFPER) |  |
 |  |  |  | 1.5 | Eidgenössische Steuerverwaltung (ESTV) Administration fédérale des contributions (AFC) Amministrazione federale delle contribuzioni (AFC) Administraziun federala da taglia (AFT) |  |
-|  |  |  | 1.6 | Eidgenössische Zollverwaltung (EZV) Administration fédérale des douanes (AFD) Amministrazione federale delle dogane (AFD) Administraziun federala da duana (AFD) |  |
+|  |  |  | 1.6 | Bundesamt für Zoll und Grenzsicherheit (BAZG) Office fédéral de la douane et de la sécurité des frontières (OFDF) Ufficio federale della dogana e della sicurezza dei confini (UDSC) Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) |  |
 |  |  |  | 1.7 | Bundesamt für Informatik und Telekommunikation (BIT) Office fédéral de l’informatique et de la télécommunication (OFIT) Ufficio federale dell’informatica e della telecomunicazione (UFIT) Uffizi federal d’informatica e da telecommunicaziun (UFIT) |  |
 |  |  |  | 1.8 | Bundesamt für Bauten und Logistik (BBL) Office fédéral des constructions et de la logistique (OFCL) Ufficio federale delle costruzioni e della logistica (UFCL) Uffizi federal per edifizis e logistica (UFEL) |  |
+|  |  |  | 1.9 | *Aufgehoben* |  |
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
 |  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersö****n****lichkeit:** |  |
 |  |  |  |  | 2.1.1 | Eidgenössische Finanzkontrolle (EFK) Contrôle fédéral des finances (CDF) Controllo federale delle finanze (CDF) Controlla federala da finanzas (CDF) |
@@ -1087,7 +1088,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 
 |  | VI. | Eidgenössisches Departement für Wirtschaft, <br>Bildung und Forschung (WBF) <br>Département fédéral de l’économie, de la formation et <br>de la recherche (DEFR) <br>Dipartimento federale dell’economia, della formazione e <br>della ricerca (DEFR) <br>Departament federal d’economia, furmaziun e retschertga (DEFR) |  |  |  |
 |---|---|---|---|---|---|
-|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
+|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundes****verwaltung:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-WBF) Secrétariat général (SG-DEFR) Segreteria generale (SG-DEFR) Secretariat general (SG-DEFR) |  |
 |  |  |  | 1.2 | Preisüberwachung (PUE) Surveillance des prix (SPR) Sorveglianza dei prezzi (SPR) Surveglianza dals pretschs (SPR) |  |
 |  |  |  | 1.3 | Staatssekretariat für Wirtschaft (SECO) Secrétariat d’Etat à l’économie (SECO) Segreteria di Stato dell’economia (SECO) Secretariat da stadi per l’economia (SECO) |  |
@@ -1104,7 +1105,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | [tab]2.2.4 [^110] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4<br>[^110] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1117,7 +1118,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 
 |  | VII. | Eidgenössisches Departement für Umwelt, Verkehr, Energie <br>und Kommunikation (UVEK) <br>Département fédéral de l’environnement, des transports, de l’énergie <br>et de la communication (DETEC) <br>Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC) <br>Departament federal per ambient, traffic, energia e communicaziun (DATEC) |  |  |  |
 |---|---|---|---|---|---|
-|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
+|  |  | **1.** | **Ve****rwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-UVEK) Secrétariat général (SG-DETEC) Segreteria generale (SG-DATEC) Secretariat general (SG-DATEC) |  |
 |  |  |  | 1.2 | Bundesamt für Verkehr (BAV) Office fédéral des transports (OFT) Ufficio federale dei trasporti (UFT) Uffizi federal da traffic (UFT) |  |
 |  |  |  | 1.3 | Bundesamt für Zivilluftfahrt (BAZL) Office fédéral de l’aviation civile (OFAC) Ufficio federale dell’aviazione civile (UFAC) Uffizi federal d’aviatica civila (UFAC) |  |
@@ -1160,7 +1161,7 @@ Anhang 2
 | Zuständiges <br>Departement | Ausserparlamentarische Kommission |
 |---|---|
 | EDA | Kommission für ausländische Entschädigungen |
-| EDI | Eidgenössische Koordinationskommission für Arbeitssicherheit Prüfungskommission für Chiropraktik Prüfungskommission für die amtliche Lebensmittelkontrolle Prüfungskommission für Humanmedizin Prüfungskommission für Pharmazie Prüfungskommission für Veterinärmedizin Prüfungskommission für Zahnmedizin |
+| EDI | Eidgenössische Kommission für Qualitätssicherung in der medizinischen Begutachtung Eidgenössische Koordinationskommission für Arbeitssicherheit Prüfungskommission für Chiropraktik Prüfungskommission für die amtliche Lebensmittelkontrolle Prüfungskommission für Humanmedizin Prüfungskommission für Pharmazie Prüfungskommission für Veterinärmedizin Prüfungskommission für Zahnmedizin |
 | UVEK | Eidgenössische Nationalparkkommission |
 | VBS | Eidgenössische Kommission für Ingenieur-Geometerinnen <br>und -Geometer |
 
