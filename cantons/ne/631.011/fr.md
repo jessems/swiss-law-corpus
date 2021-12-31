@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.011"
 title: "Règlement concernant le traitement des demandes en remise des impôts directs cantonal et communal"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60331/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11414"
 format: "pdf"
 ---
@@ -19,13 +19,12 @@ concernant le traitement des demandes
 en remise des impôts directs cantonal et communal
 
 Etat au
-er
-1 août 2013
+1er janvier 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 CHAPITRE PREMIER
@@ -34,14 +33,14 @@ But de la
 procédure de
 remise
 
-Article premier 1La procédure de remise a pour but de contribuer
-durablement à l'assainissement de la situation économique du contribuable par
-la renonciation à titre exceptionnel, de tout ou partie de la créance d'impôt. La
+Article premier 1La procédure de remise a pour but de contribuer durablement
+à l'assainissement de la situation économique du contribuable par la
+renonciation à titre exceptionnel, de tout ou partie de la créance d'impôt. La
 remise doit profiter au contribuable lui-même, et non à ses créanciers.
 2
 
-La procédure de remise ne remplace pas les voies de droit existantes ni ne
-peut modifier les taxations entrées en force.
+La procédure de remise ne remplace pas les voies de droit existantes ni ne peut
+modifier les taxations entrées en force.
 Liberté
 d'appréciation
 
@@ -54,17 +53,16 @@ décision de remise
 1
 
 L'autorité de remise fonde sa décision sur l'examen de la situation
-économique du contribuable, considérée dans son ensemble. Est
-déterminante à cet égard la situation du contribuable au moment où la décision
-est prise.
+économique du contribuable, considérée dans son ensemble. Est déterminante
+à cet égard la situation du contribuable au moment où la décision est prise.
 2
 
 L'autorité examine en outre si des restrictions du train de vie du contribuable
 sont indiquées et si elles peuvent ou auraient pu être exigées. De telles
 restrictions sont en principe considérées comme raisonnables si les dépenses
-en question dépassent les frais d'entretien déterminés selon les normes pour
-le calcul de l'aide matérielle au sens de la législation cantonale en matière
-d'action sociale.
+en question dépassent les frais d'entretien déterminés selon les normes pour le
+calcul de l'aide matérielle au sens de la législation cantonale en matière d'action
+sociale.
 3
 
 Si le contribuable était en mesure, au moment de l'échéance, de s'acquitter de
@@ -72,26 +70,21 @@ la somme due dans un délai convenable, l'autorité de remise en tient compte.
 Département
 compétent
 
-Art. 42) 1Le Département des finances et de la santé (ci-après: le
-département) est compétent pour statuer sur les demandes en remise.
-o
-
-FO 2000 N 85
-1)
-RSN 631.0
-2)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-
-1
-
-631.011
+Art. 42) 1Le Département des finances et de la santé (ci-après: le département)
+est compétent pour statuer sur les demandes en remise.
 2
 
 Sa décision porte sur les remises d'impôts, cantonal et communal.
 
+FO 2000 No 85
+1) RSN 631.0
+2) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+
+1
+
+631.011
 3
 
 Il consulte, au préalable, la commune, l'office de perception de l'Etat, cas
@@ -144,8 +137,8 @@ Le dénuement est le motif de la remise.
 2
 
 Il y a dénuement lorsque le paiement partiel ou complet du montant dû
-représenterait pour le contribuable un sacrifice disproportionné par rapport à
-sa capacité financière.
+représenterait pour le contribuable un sacrifice disproportionné par rapport à sa
+capacité financière.
 3
 
 Il y a disproportion lorsque la dette fiscale ne peut pas être payée dans un
@@ -159,31 +152,30 @@ sources du revenu
 ou d'éléments de
 la fortune
 
-Art. 9 1Les simples fluctuations du revenu du contribuable sont
-périodiquement prises en compte lors de la taxation et ne constituent pas un
-motif de remise.
+Art. 9 1Les simples fluctuations du revenu du contribuable sont périodiquement
+prises en compte lors de la taxation et ne constituent pas un motif de remise.
 2
 
 Lorsque le contribuable a volontairement cédé des sources de son revenu ou
-des éléments de sa fortune, la diminution du revenu ou de la fortune ne sera
-pas prise en considération lors de l'examen de la demande en remise.
+des éléments de sa fortune, la diminution du revenu ou de la fortune ne sera pas
+prise en considération lors de l'examen de la demande en remise.
 
-3)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
-N° 22) avec effet immédiat
-
-631.011
 CHAPITRE 4
 Remise dans les procédures de liquidation et d'exécution forcée
 Remise au stade
 de la poursuite
 
-Art. 10 L'autorité de remise n'entre pas en matière sur une demande en
-remise déposée après l'envoi de la réquisition de poursuite.
+Art. 10 L'autorité de remise n'entre pas en matière sur une demande en remise
+déposée après l'envoi de la réquisition de poursuite.
 
+3)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013 N°
+22) avec effet immédiat
+
+631.011
 Faillite, concordat,
 liquidation
 
@@ -196,32 +188,31 @@ Si le requérant se trouve en liquidation, sa demande est rejetée.
 Rachat d'actes de
 défaut de biens
 
-Art. 12 Les principes de la remise ne sont pas applicables en matière de
-rachat d'actes de défaut de biens.
+Art. 12 Les principes de la remise ne sont pas applicables en matière de rachat
+d'actes de défaut de biens.
 
 Remise en
 présence d'actes
 de défaut de biens
 
-Art. 13 Si les collectivités publiques détiennent un ou plusieurs actes de
-défaut de biens à l'encontre du contribuable, la remise est conditionnée au
-rachat du ou des actes de défaut de biens.
+Art. 13 Si les collectivités publiques détiennent un ou plusieurs actes de défaut
+de biens à l'encontre du contribuable, la remise est conditionnée au rachat du
+ou des actes de défaut de biens.
 
 CHAPITRE 5
 Cas particuliers
 Taxation d'office
 
-Art. 14 L'autorité de remise n'entre pas en matière sur une demande en
-remise déposée après le prononcé d'une taxation d'office.
+Art. 14 L'autorité de remise n'entre pas en matière sur une demande en remise
+déposée après le prononcé d'une taxation d'office.
 
 Remise sur
-Art. 15 Lorsque la demande émane du fonds de désendettement, l'autorité
-demande du fonds accorde une remise au moins équivalente à l'abattement octroyé par les autres
+Art. 154)
+demande du fonds
 de
-créanciers.
 désendettement
-
 CHAPITRE 6
+
 Décès du requérant
 Art. 16
 
@@ -242,8 +233,8 @@ Art. 17 1Le requérant est tenu de renseigner de manière exhaustive l'autorité
 de remise sur sa situation économique.
 2
 
-Si le requérant néglige de collaborer, l'autorité de remise n'entre pas en
-matière sur sa demande.
+Si le requérant néglige de collaborer, l'autorité de remise n'entre pas en matière
+sur sa demande.
 Moyens d'enquête
 de l'autorité de
 remise
@@ -251,19 +242,24 @@ remise
 Art. 18 L'autorité de remise dispose de tous les moyens d'enquête prévus par
 la loi.
 
-3
-
-631.011
 CHAPITRE 8
 Décision
 Décision
 
-Art. 19 1L'autorité de remise admet la demande en remise, soit totalement,
-soit partiellement ou la rejette, ou la déclare irrecevable.
+Art. 19 1L'autorité de remise admet la demande en remise, soit totalement, soit
+partiellement ou la rejette, ou la déclare irrecevable.
 2
 
 Si, en procédure de remise, il est possible de tenir compte de la situation du
 requérant par le biais de facilités de paiements (art. 240 LCdir) plutôt que par
+4)
+
+Abrogé par A du 1er décembre 2021 (RSN 831.30; FO 2021 N° 48) avec effet au 1er janvier
+2022
+
+3
+
+631.011
 une remise, l'autorité de remise rejettera, totalement ou partiellement, la
 demande et recommandera à l'autorité de perception compétente d'accorder
 des facilités de paiements.
@@ -282,16 +278,16 @@ Le dépôt d'une demande en remise ne suspend pas la perception de
 
 2
 
-Lorsqu'un montant d'impôt est remis entièrement ou partiellement, la
-collectivité publique renonce définitivement, dans cette mesure, à sa créance,
-à l'intérêt et aux frais de sommations.
+Lorsqu'un montant d'impôt est remis entièrement ou partiellement, la collectivité
+publique renonce définitivement, dans cette mesure, à sa créance, à l'intérêt et
+aux frais de sommations.
 
 CHAPITRE 10
 Dispositions finales
 Entrée en vigueur
 et exécution
 
-Art. 224)
+Art. 225)
 
 1
 
@@ -303,7 +299,7 @@ Le département est chargé de veiller à l'exécution du présent règlement qu
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
+5)
 
 4
 
