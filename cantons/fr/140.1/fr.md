@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/209118/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
 
 140.1
 Loi sur les communes (LCo)
-du 25.09.1980 (version entrée en vigueur le 01.09.2021)
+du 25.09.1980 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -1307,6 +1307,14 @@ Moyens de contrainte
 1
 Pour assurer l'exécution de ses décisions, l'autorité communale recourt aux
 moyens prévus par le code de procédure et de juridiction administrative.
+Art. 85a
+
+Sanctions communales – Amendes d'ordre et autres sanctions pénales
+1
+Les communes peuvent percevoir des amendes d'ordre conformément à la
+législation sur les amendes d'ordre de droit cantonal et de droit fédéral.
+2
+Les autres sanctions pénales sont régies par les articles y relatifs de la présente loi et au surplus par la législation spéciale.
 Art. 86
 Procédure pénale – Peines et mesures
 1
@@ -1315,12 +1323,25 @@ amendes de droit communal, les peines privatives de liberté de substitution
 et, le cas échéant, l'exécution d'un travail d'intérêt général. Il ne peut déléguer
 ce pouvoir qu'à ses membres. L'ordonnance pénale contient les éléments
 mentionnés à l'article 353 du code de procédure pénale.
+1a
+En cas d'échec de la procédure de l'amende d'ordre pour des amendes
+d'ordre pouvant être infligées par la commune, le conseil communal prononce
+également en la forme de l'ordonnance pénale, selon les modalités prévues à
+l'alinéa 1, les amendes d'ordre, les peines privatives de liberté de substitution
+et, le cas échéant, l'exécution d'un travail d'intérêt général.
 2
 Le condamné peut faire opposition par écrit auprès du conseil communal,
 dans les dix jours dès la notification de l'ordonnance pénale. Le Ministère public ne peut pas faire opposition.
-3
+26
+
+140.1
+
+Communes – L
+
 En cas d'opposition, le dossier est transmis au juge de police. L'article 356
 du code de procédure pénale est applicable par analogie.
+3
+
 Art. 86a Procédure pénale – Produits des amendes et frais
 1
 Le produit des amendes appartient à la commune. En cas d'acquittement, les
@@ -1329,21 +1350,13 @@ tierce personne.
 2
 Les frais d'exécution du jugement sont à la charge de la commune. Le
 condamné y participe conformément aux dispositions du droit fédéral.
-
-26
-
-140.1
-
-Communes – L
-
+3
 Les créances de frais de la commune sont soumises à la prescription décennale et productives d'intérêts. Les dispositions du code des obligations sont
 applicables par analogie.
 4
 Le conseil communal peut remettre tout ou partie des frais si le paiement de
 ces frais constitue une charge excessive pour le débiteur. La remise peut se
 faire sous réserve d'un recouvrement ultérieur pour le cas où le débiteur reviendrait à meilleure fortune.
-3
-
 Art. 86b Procédure pénale – Exécution du travail d'intérêt général
 1
 La commune édicte les dispositions nécessaires concernant l'exécution du
@@ -1387,6 +1400,11 @@ Art. 93
 Art. 94
 
 …
+27
+
+140.1
+
+Communes – L
 
 Art. 95
 
@@ -1407,12 +1425,6 @@ Art. 97
 Art. 97bis
 
 …
-
-27
-
-140.1
-
-Communes – L
 
 Art. 98
 
@@ -1463,6 +1475,12 @@ Art. 102
 
 …
 
+28
+
+140.1
+
+Communes – L
+
 Art. 103 Archives
 1
 Les communes veillent à la gestion de leurs archives courantes et intermédiaires ainsi qu'à la conservation de leurs archives historiques selon les principes de la législation sur l'archivage et les Archives de l'Etat. Elles peuvent
@@ -1475,19 +1493,12 @@ professionnel.
 Lors d'une fusion de communes, le fonds d'archives historiques de chaque
 commune est maintenu dans son intégrité, même si l'ensemble des archives
 historiques des communes fusionnées est groupé dans un même local.
-28
-
-140.1
-
-Communes – L
-
+4
 Les archives historiques communales peuvent être déposées aux Archives
 de l'Etat. Le dépôt fait l'objet d'une convention qui en fixe les charges et
 conditions.
 5
 Le règlement d'exécution précise le contenu des archives historiques communales.
-4
-
 Art. 103bis Droit de consultation
 1
 L'accès du public aux procès-verbaux des assemblées communales et des
@@ -1511,6 +1522,13 @@ aux documents.
 4
 L'accès aux archives historiques des communes est régi par la législation sur
 l'archivage et les Archives de l'Etat.
+
+29
+
+140.1
+
+Communes – L
+
 5
 
 Affaires bourgeoisiales
@@ -1524,17 +1542,9 @@ Art. 104bis Assemblée bourgeoisiale – Composition
 Dans une commune qui a des biens bourgeoisiaux, il existe une assemblée
 bourgeoisiale composée des citoyens actifs bourgeois qui ont leur domicile
 dans la commune.
-
-29
-
-140.1
-
-Communes – L
-
+2
 Toutefois, s'il y a moins de dix bourgeois citoyens actifs, l'alinéa 1 n'est pas
 applicable et la décision relève de l'assemblée communale ou du conseil général.
-2
-
 Art. 105
 
 …
@@ -1563,6 +1573,13 @@ sont applicables. En matière financière, la législation sur les finances comm
 3
 Les conseillers communaux non bourgeois ne font pas partie du bureau; ils
 n'ont pas le droit de vote ni celui d'élection.
+
+30
+
+140.1
+
+Communes – L
+
 6
 
 Collaboration intercommunale
@@ -1579,12 +1596,6 @@ A cet effet, elles participent à une conférence régionale, concluent une ente
 …
 4
 Sont réservées les dispositions de la législation spéciale.
-30
-
-140.1
-
-Communes – L
-
 Art. 107bis Conférence régionale
 1
 La conférence régionale a pour but de coordonner les activités de plusieurs
@@ -1605,6 +1616,13 @@ communes convoquées sont représentées. Elle prend ses décisions à la majori
 6
 Les frais découlant du fonctionnement de la conférence régionale ou des décisions qu'elle prend sont pris en charge par toutes les communes convoquées
 proportionnellement à leur population légale. Toutefois, la conférence régionale peut, à l'unanimité des membres présents, prévoir une autre clé de répar tition.
+
+31
+
+140.1
+
+Communes – L
+
 Art. 108 Entente intercommunale
 1
 L'entente intercommunale fait l'objet d'une convention écrite qui détermine
@@ -1621,12 +1639,6 @@ au préfet.
 Le Conseil d'Etat peut contraindre une ou plusieurs communes à participer à
 une entente ou à en conclure une, aux mêmes conditions et selon la même
 procédure que celles qui sont prévues à l'article 110.
-31
-
-140.1
-
-Communes – L
-
 Art. 109 Association de communes – Principe
 1
 Lorsque la collaboration comporte un engagement important et durable, les
@@ -1656,6 +1668,13 @@ A défaut d'entente sur les conditions d'association ou d'adhésion, le Conseil
 d'Etat décide.
 4
 Dans tous les cas, il entend les intéressés et prend l'avis du préfet.
+
+32
+
+140.1
+
+Communes – L
+
 Art. 111
 
 Association de communes – Statuts
@@ -1671,13 +1690,8 @@ f)
 la composition du comité de direction;
 g) les ressources de l'association;
 h) le mode de répartition des charges financières entre les communes associées;
-32
-
-140.1
-
-Communes – L
-
-hbis) les montants respectifs à partir desquels les dépenses nouvelles sont
+bis
+h ) les montants respectifs à partir desquels les dépenses nouvelles sont
 soumises au referendum obligatoire et au referendum facultatif;
 i)
 les conditions de sortie d'une commune, y compris les règles déterminant les droits et les obligations de la commune sortante;
@@ -1707,8 +1721,16 @@ trait aux articles 111, 112, 114 al. 2, 116 al. 1 et 121 al. 2.
 1bis
 Toutefois, l'unanimité est requise pour la reprise d'une nouvelle tâche par
 l'association. L'article 110 demeure réservé.
-2
+
+33
+
+140.1
+
+Communes – L
+
 La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes 2).
+2
+
 Art. 114 Association de communes – Organes de l'association
 1
 Les organes de l'association sont:
@@ -1717,17 +1739,6 @@ b) le comité de direction;
 c) …
 2
 Les statuts peuvent prévoir d'autres organes.
-
-2)
-
-Actuellement: Direction des institutions, de l'agriculture et des forêts.
-
-33
-
-140.1
-
-Communes – L
-
 Art. 115
 
 Association de communes – Assemblée des délégués
@@ -1758,6 +1769,17 @@ Les membres de l'assemblée qui sont élus au comité de direction perdent
 leur qualité de délégué.
 6
 Le président de l'assemblée des délégués peut aussi être le président du comité de direction si les statuts le prévoient.
+
+2)
+
+Actuellement: Direction des institutions, de l'agriculture et des forêts.
+
+34
+
+140.1
+
+Communes – L
+
 Art. 116
 
 Association de communes – Assemblée des délégués
@@ -1771,12 +1793,6 @@ b) elle exerce en matière financière et sous réserve de dispositions statutai
 2018 sur les finances communales, hormis celles qui ont trait aux impôts;
 c) …
 d) …
-34
-
-140.1
-
-Communes – L
-
 e) elle adopte les règlements;
 ebis) elle approuve les contrats conclus conformément à l'article 112 al. 2;
 f)
@@ -1804,6 +1820,13 @@ procès-verbal (art. 22) de l'assemblée communale ainsi que les règles concern
 3
 Les membres du comité de direction assistent aux séances de l'assemblée
 des délégués avec voix consultative.
+
+35
+
+140.1
+
+Communes – L
+
 Art. 118
 
 Association de communes – Comité de direction
@@ -1825,13 +1848,7 @@ Il prépare les objets à soumettre à l'assemblée des délégués et exécute 
 décisions.
 3
 Il engage le personnel de l'association et surveille son activité.
-
-35
-
-140.1
-
-Communes – L
-
+3bis
 En matière financière, il exerce les compétences attribuées au conseil
 communal selon la loi sur les finances communales.
 4
@@ -1840,8 +1857,6 @@ qui ne sont pas déférées à un autre organe.
 5
 Il ne peut déléguer des pouvoirs de décision que si les statuts le prévoient.
 La loi sur les finances communales demeure réservée.
-3bis
-
 Art. 120
 
 Association de communes – Comité de direction
@@ -1861,6 +1876,12 @@ Art. 122
 
 …
 
+36
+
+140.1
+
+Communes – L
+
 Art. 122a Association de communes – Règles financières
 1
 La législation sur les finances communales s'applique par analogie à l'association, notamment en ce qui concerne la gestion financière, le budget et les
@@ -1877,13 +1898,6 @@ a) une dépense supérieure au montant fixé pour le referendum facultatif ou
 une garantie pouvant entraîner une telle dépense;
 b) …
 c) l'adoption, l'abrogation ou la modification d'un règlement de portée générale;
-
-36
-
-140.1
-
-Communes – L
-
 d) …
 e) une modification des statuts.
 2
@@ -1904,10 +1918,18 @@ Le scrutin doit se dérouler simultanément dans toutes les communes
 membres.
 2
 L'initiative est acceptée si elle est approuvée par la double majorité des citoyens votants et des communes.
-3
+
+37
+
+140.1
+
+Communes – L
+
 Pour le surplus, les règles de la loi sur l'exercice des droits politiques sont
 applicables par analogie. Les tâches attribuées par celle-ci au conseil communal sont exercées par le comité de direction, et celles qui sont confiées au
 conseil général sont exercées par l'assemblée des délégués.
+3
+
 Art. 123d Association de communes – Referendum
 a) Facultatif
 1
@@ -1920,13 +1942,7 @@ statuts pour le referendum facultatif ou une garantie pouvant entraîner
 une telle dépense;
 b) …
 c) l'adoption, l'abrogation ou la modification d'un règlement de portée générale.
-
-37
-
-140.1
-
-Communes – L
-
+1bis
 Les statuts peuvent abaisser le seuil du dixième prévu à l'alinéa 1 du présent article.
 2
 La demande de referendum est déposée auprès du secrétariat communal du
@@ -1937,8 +1953,6 @@ Dans le cas du referendum populaire, les listes de signatures sont transmises
 aux communes concernées pour vérification. Celles-ci les renvoient dans les
 vingt jours, munies de l'attestation prévue en matière cantonale, au secrétariat
 communal qui les a transmises, pour dénombrement des signatures.
-1bis
-
 Art. 123e Association de communes – Referendum
 b) Obligatoire
 1
@@ -1953,12 +1967,20 @@ c) Règles communes
 1
 Le scrutin doit se dérouler simultanément dans toutes les communes
 membres.
-2
+
+38
+
+140.1
+
+Communes – L
+
 La décision soumise au vote est acceptée si elle est approuvée par la double
 majorité des citoyens votants et des communes.
 3
 Pour le surplus, les règles de la loi sur l'exercice des droits politiques sont
 applicables par analogie. Les tâches attribuées par celle-ci au conseil communal sont exercées par le comité de direction.
+2
+
 Art. 124
 
 …
@@ -1972,21 +1994,13 @@ Art. 125a Association de communes – Information et consultation de la populati
 Les assemblées communales ou conseils généraux des communes membres
 sont régulièrement informés des activités de l'association par les conseils
 communaux.
-
-38
-
-140.1
-
-Communes – L
-
+2
 L'information du public et des médias sur ces activités est assurée en priorité par le comité de direction; les conseils communaux des communes
 membres sont toutefois également compétents pour assurer l'information de
 la population.
 3
 Les citoyens actifs des communes membres peuvent être invités par le
 conseil communal ou le comité de direction à lui adresser, dans un délai déterminé, leur avis en relation avec ces activités.
-2
-
 Art. 126 Association de communes – Autres règles
 1
 Les dispositions de la présente loi relatives au personnel communal (art. 69
@@ -1998,6 +2012,13 @@ Une commune peut sortir de l'association conformément aux dispositions
 statutaires.
 2
 Toutefois, l'article 110 est applicable par analogie.
+
+39
+
+140.1
+
+Communes – L
+
 Art. 128
 
 Association de communes – Dissolution
@@ -2021,17 +2042,8 @@ L'association cesse d'exister avec l'approbation, par le Conseil d'Etat, de la
 reprise ou de la liquidation. L'arrêté d'approbation est publié dans la Feuille
 officielle.
 Art. 130
-3)
 
 …
-
-Actuellement: Direction des institutions, de l'agriculture et des forêts.
-
-39
-
-140.1
-
-Communes – L
 
 Art. 131 Association de communes – Voies de droit
 1
@@ -2054,6 +2066,17 @@ Art. 133 En général
 Plusieurs communes peuvent se réunir en une seule commune.
 2
 L'Etat encourage les fusions de communes.
+
+3)
+
+Actuellement: Direction des institutions, de l'agriculture et des forêts.
+
+40
+
+140.1
+
+Communes – L
+
 Art. 133a Initiative
 1
 La fusion avec une ou plusieurs communes peut être demandée par l'Etat,
@@ -2075,21 +2098,13 @@ général
 Lorsque la fusion est demandée par l'assemblée communale ou le conseil
 général, le conseil communal a mandat d'entamer des négociations avec la ou
 les communes concernées.
-
-40
-
-140.1
-
-Communes – L
-
+2
 L'assemblée communale ou le conseil général de la ou des communes
 concernées se prononce sur le principe de la fusion.
 3
 Si le principe de la fusion est accepté par toutes les communes concernées,
 les conseils communaux établissent une convention de fusion. S'ils ne parviennent pas à l'établir dans les douze mois qui suivent le vote le plus récent
 sur la question de principe, le Conseil d'Etat en arrête le texte.
-2
-
 Art. 134b Procédure – Initiative du conseil communal
 1
 Lorsque la fusion est demandée par le conseil communal, le vote porte directement sur la convention de fusion passée entre les communes concernées.
@@ -2101,7 +2116,13 @@ trait à la transmission et à la validation de l'initiative.
 Art. 134d Procédure – Règles communes
 1
 Toute proposition de fusion doit désigner le périmètre de la fusion.
-2
+
+41
+
+140.1
+
+Communes – L
+
 Au cas où la fusion concerne plus de deux communes et que seule une partie des communes consultées en accepte le principe, le processus de fusion
 est interrompu.
 3
@@ -2119,12 +2140,7 @@ analogie.
 6
 Une fois acceptée, la convention de fusion est transmise au Grand Conseil
 pour approbation.
-
-41
-
-140.1
-
-Communes – L
+2
 
 Art. 135
 
@@ -2144,6 +2160,13 @@ Lorsque la fusion a lieu en cours de législature, les conseillers communaux
 des communes qui fusionnent peuvent entrer sans élection au conseil communal de la nouvelle commune. Sous réserve de l'article 136a al. 4, des élections
 n'ont lieu que dans les communes où le nombre de conseillers communaux
 qui acceptent d'entrer au conseil communal de la nouvelle commune ne correspond pas à celui des sièges à repourvoir.
+
+42
+
+140.1
+
+Communes – L
+
 Art. 135a Régime de transition – Conseil communal
 b) Défaut de candidats ou de personnes élues prêtes à accepter
 l'élection
@@ -2165,26 +2188,24 @@ Lorsque la convention de fusion déroge au nombre de conseillers généraux déc
 2
 Pour cette élection, les communes forment chacune un cercle électoral. Les
 sièges sont répartis entre elles proportionnellement au chiffre de leur population, chaque commune ayant droit au moins à un siège.
-
-42
-
-140.1
-
-Communes – L
-
+3
 Lorsqu'une des communes qui fusionnent a un conseil général et que la fusion prend effet en cours de législature, le conseil général de transition est
 constitué, sous réserve de l'alinéa 1bis, par le conseil général existant, complété par des conseillers généraux des autres communes. Le nombre de ces
 conseillers supplémentaires est déterminé sur la base du rapport entre le
 chiffre de la population de la commune qui a un conseil général et l'effectif
 de celui-ci, chaque commune ayant droit au moins à un siège.
-3
-
 Art. 136a Régime de transition – Clauses dérogatoires de la convention de
 fusion
 1
 Le nombre des sièges au conseil communal peut, si la convention le prévoit,
 déroger à celui qui résulte de l'article 54 al. 1. Il ne peut toutefois être supérieur à onze ni dépasser l'effectif total des conseils communaux des communes qui fusionnent.
-2
+
+43
+
+140.1
+
+Communes – L
+
 En dérogation à l'article 135 al. 1, la convention de fusion peut prévoir que
 plusieurs communes se groupent pour avoir droit ensemble à au moins un
 siège au conseil communal; ces communes forment alors ensemble un cercle
@@ -2207,32 +2228,33 @@ commune conserve son siège ou peut être proclamée élue.
 En dérogation à l'article 135 al. 3, la convention peut prévoir que l'entrée en
 vigueur de la fusion doit dans tous les cas être précédée d'élections dans
 chaque cercle.
+2
+
 Art. 136b Régime de transition – Elections générales anticipées
 1
 Lorsqu'une fusion entre en vigueur le 1 er janvier d'une année durant laquelle
 a lieu le renouvellement intégral des autorités communales du canton de Fribourg, les élections générales sont, pour ces communes, remplacées par des
 élections anticipées intervenant à une date antérieure à l'entrée en vigueur de
 la fusion.
-43
-
-140.1
-
-Communes – L
-
+2
 Le Conseil d'Etat convoque les corps électoraux des communes concernées.
+3
 Les autorités communales élues de manière anticipée entrent en fonction à
 la date de l'entrée en vigueur de la fusion et demeurent en fonction jusqu'à la
 fin de la législature concernée.
-2
-3
-
 Art. 136c Régime de transition – Elections générales reportées
 1
 Lorsqu'une fusion entrant en vigueur le 1 er janvier de l'année suivant le renouvellement intégral des autorités communales est promulguée au plus tard
 le 30 novembre de l'année qui précède ce renouvellement, la législature se
 prolonge pour ces communes, et leurs élus restent en fonction jusqu'à l'entrée
 en vigueur de la fusion.
-2
+
+44
+
+140.1
+
+Communes – L
+
 Pour ces communes, les élections générales sont remplacées par l'élection
 de leurs représentants au sein des autorités de la nouvelle commune, qui a
 lieu préalablement à l'entrée en vigueur de la fusion. Le Conseil d'Etat
@@ -2241,6 +2263,8 @@ convoque les corps électoraux des communes concernées.
 Les autorités communales élues en vertu de l'alinéa 2 du présent article
 entrent en fonction à la date de l'entrée en vigueur de la fusion et demeurent
 en fonction jusqu'à la fin de la législature concernée.
+2
+
 Art. 137 Régime de transition – Prolongation
 1
 La convention de fusion peut prolonger le régime de transition jusqu'à la fin
@@ -2262,12 +2286,6 @@ l'état civil.
 Art. 140 Effets de la fusion – Patrimoine
 1
 L'actif et le passif des communes qui fusionnent passent à la nouvelle commune.
-44
-
-140.1
-
-Communes – L
-
 Art. 141 Effets de la fusion – Règlements communaux
 1
 La nouvelle commune procède à l'unification des règlements des communes
@@ -2279,9 +2297,16 @@ leur unification.
 Toutefois, le règlement communal des finances doit être unifié avec effet à
 la date d'entrée en vigueur de la fusion. A défaut, c'est le règlement des finances de la commune la plus grande en termes de population qui s'applique
 dans l'intermédiaire.
-4
+45
+
+140.1
+
+Communes – L
+
 En dérogation à l'alinéa 2, la convention de fusion peut prévoir des dispositions spécifiques. L'application de la législation spéciale concrétisée dans les
 règlements communaux d'urbanisme demeure toutefois réservée.
+4
+
 Art. 142 Effets de la fusion – Rattachement au district administratif
 1
 La convention de fusion indique, sous réserve de son approbation par le
@@ -2312,15 +2337,9 @@ contributions publiques est prise à la majorité des suffrages valables.
 4
 La décision du conseil général concernant l'abrogation d'une obligation
 conventionnelle n'est pas soumise au referendum facultatif.
-45
-
-140.1
-
-Communes – L
-
+5
 L'abrogation d'une obligation n'est pas soumise à approbation. La commune
 transmet la nouvelle teneur de la convention au Service ainsi qu'au préfet.
-5
 
 46
 
@@ -5278,6 +5297,8 @@ Elément touché
 21.08.2020
 21.08.2020
 20.05.2021
+06.10.2021
+06.10.2021
 
 Art. 105
 Art. 105a
@@ -5297,6 +5318,8 @@ Art. 141 al. 4
 Art. 107 al. 2bis
 Art. 107bis al. 1
 Art. 60 al. 3, h)
+Art. 85a
+Art. 86 al. 1a
 
 Type de
 modification
@@ -5318,6 +5341,8 @@ introduit
 abrogé
 modifié
 modifié
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -5339,6 +5364,8 @@ vigueur
 01.01.2021
 01.01.2021
 01.09.2021
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -5367,8 +5394,6 @@ vigueur
 01.11.1995
 01.07.1997
 01.01.2000
-01.02.2004
-01.10.2006
 
 Source (ROF depuis 2002)
 
@@ -5390,6 +5415,8 @@ Source (ROF depuis 2002)
 2020_098
 2020_098
 2021_053
+2021_120
+2021_120
 
 Tableau des modifications – Par article
 Elément touché
@@ -5409,8 +5436,6 @@ Art. 7b
 Art. 7b
 Art. 9bis
 Art. 9bis
-Art. 10
-Art. 10
 Art. 10
 Art. 10
 Art. 10
@@ -5444,8 +5469,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
 Adoption
 25.09.1980
@@ -5471,8 +5494,6 @@ Adoption
 04.05.1995
 15.11.1996
 27.09.1999
-07.11.2003
-16.03.2006
 
 66
 
@@ -5499,13 +5520,13 @@ BL/AGS 1989 f 423 / d 429
 BL/AGS 1995 f 173 / d 177
 BL/AGS 1996 f 666 / d 675
 BL/AGS 1999 f 326 / d 331
-2003_161
-2006_021
 
 140.1
 
 Communes – L
 Elément touché
+Art. 10
+Art. 10
 Art. 10
 Art. 10
 Art. 10
@@ -5555,8 +5576,6 @@ Art. 29
 Art. 29
 Art. 29a
 Art. 30
-Art. 31
-Art. 32
 
 Type de
 modification
@@ -5564,6 +5583,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 introduit
 introduit
@@ -5608,11 +5629,11 @@ modifié
 modifié
 modifié
 introduit
-modifié
-abrogé
 modifié
 
 Adoption
+07.11.2003
+16.03.2006
 09.05.2007
 11.02.2009
 09.12.2010
@@ -5662,13 +5683,13 @@ Adoption
 11.02.2009
 16.03.2006
 22.09.1989
-22.09.1989
-22.09.1989
 
 67
 
 Entrée en
 vigueur
+01.02.2004
+01.10.2006
 01.07.2008
 01.07.2009
 01.01.2012
@@ -5718,10 +5739,10 @@ vigueur
 01.07.2009
 01.10.2006
 01.02.1990
-01.02.1990
-01.02.1990
 
 Source (ROF depuis 2002)
+2003_161
+2006_021
 2007_055
 2009_018
 2010_150
@@ -5771,13 +5792,13 @@ BL/AGS 2001 f 138 / d 141
 2009_018
 2006_021
 BL/AGS 1989 f 327 / d 330
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1989 f 327 / d 330
 
 140.1
 
 Communes – L
 Elément touché
+Art. 31
+Art. 32
 Art. 32
 Art. 33
 Art. 33
@@ -5827,11 +5848,11 @@ Art. 52
 Art. 52
 Art. 52 al. 1, a)
 Art. 52 al. 1, b)
-Art. 53
-Art. 53
 
 Type de
 modification
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -5867,8 +5888,6 @@ introduit
 modifié
 modifié
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -5885,6 +5904,8 @@ modifié
 modifié
 
 Adoption
+22.09.1989
+22.09.1989
 11.02.2009
 22.09.1989
 11.02.2009
@@ -5934,13 +5955,13 @@ Adoption
 03.11.2016
 22.03.2018
 22.03.2020
-22.09.1989
-06.04.2001
 
 68
 
 Entrée en
 vigueur
+01.02.1990
+01.02.1990
 01.07.2009
 01.02.1990
 01.07.2009
@@ -5990,10 +6011,10 @@ vigueur
 01.01.2017
 01.01.2021
 01.01.2021
-01.02.1990
-01.08.2001
 
 Source (ROF depuis 2002)
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1989 f 327 / d 330
 2009_018
 BL/AGS 1989 f 327 / d 330
 2009_018
@@ -6043,13 +6064,13 @@ BL/AGS 2001 f 138 / d 141
 2016_143
 2018_021
 2018_021 + 2020_153
-BL/AGS 1989 f 327 / d 330
-BL/AGS 2001 f 138 / d 141
 
 140.1
 
 Communes – L
 Elément touché
+Art. 53
+Art. 53
 Art. 53
 Art. 53
 Art. 54
@@ -6099,8 +6120,6 @@ Art. 70
 Art. 71
 Art. 72
 Art. 73
-Art. 73
-Art. 73
 
 Type de
 modification
@@ -6121,6 +6140,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -6153,10 +6174,10 @@ modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
 
 Adoption
+22.09.1989
+06.04.2001
 11.02.2009
 07.10.2014
 27.09.1999
@@ -6206,13 +6227,13 @@ Adoption
 11.12.2002
 11.12.2002
 22.09.1989
-11.12.2002
-26.06.2006
 
 69
 
 Entrée en
 vigueur
+01.02.1990
+01.08.2001
 01.07.2009
 01.07.2015
 01.01.2000
@@ -6262,10 +6283,10 @@ vigueur
 01.01.2003
 01.01.2003
 01.02.1990
-01.01.2003
-01.01.2007
 
 Source (ROF depuis 2002)
+BL/AGS 1989 f 327 / d 330
+BL/AGS 2001 f 138 / d 141
 2009_018
 2014_077
 BL/AGS 1999 f 326 / d 331
@@ -6315,13 +6336,13 @@ BL/AGS 1989 f 327 / d 330
 2002_149
 2002_149
 BL/AGS 1989 f 327 / d 330
-2002_149
-2006_058
 
 140.1
 
 Communes – L
 Elément touché
+Art. 73
+Art. 73
 Art. 74
 Art. 75
 Art. 75bis
@@ -6351,9 +6372,11 @@ Art. 84
 Art. 84bis
 Art. 84bis
 Art. 85
+Art. 85a
 Art. 86
 Art. 86
 Art. 86
+Art. 86 al. 1a
 Art. 86a
 Art. 86b
 Art. 86c
@@ -6369,13 +6392,11 @@ Art. 88
 Art. 88
 Art. 89
 Art. 89
-Art. 90
-Art. 90
-Art. 91
-Art. 91
 
 Type de
 modification
+modifié
+modifié
 abrogé
 abrogé
 introduit
@@ -6405,12 +6426,14 @@ modifié
 introduit
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
 introduit
 introduit
 introduit
+introduit
 modifié
 abrogé
 introduit
@@ -6423,12 +6446,10 @@ modifié
 abrogé
 modifié
 abrogé
-modifié
-abrogé
-modifié
-modifié
 
 Adoption
+11.12.2002
+26.06.2006
 22.09.1989
 11.12.2002
 25.11.1994
@@ -6458,9 +6479,11 @@ Adoption
 04.05.1995
 09.09.2009
 25.09.1991
+06.10.2021
 18.09.1997
 06.10.2006
 31.05.2010
+06.10.2021
 06.10.2006
 06.10.2006
 16.03.2006
@@ -6476,15 +6499,13 @@ Adoption
 22.03.2018
 22.09.1989
 22.03.2018
-22.09.1989
-22.03.2018
-22.09.1989
-04.05.1995
 
 70
 
 Entrée en
 vigueur
+01.01.2003
+01.01.2007
 01.02.1990
 01.01.2003
 01.07.1995
@@ -6514,9 +6535,11 @@ vigueur
 01.11.1995
 01.01.2011
 01.01.1992
+01.01.2022
 01.12.1998
 01.01.2007
 01.01.2011
+01.01.2022
 01.01.2007
 01.01.2007
 01.10.2006
@@ -6532,12 +6555,10 @@ vigueur
 01.01.2021
 01.02.1990
 01.01.2021
-01.02.1990
-01.01.2021
-01.02.1990
-01.11.1995
 
 Source (ROF depuis 2002)
+2002_149
+2006_058
 BL/AGS 1989 f 327 / d 330
 2002_149
 BL/AGS 1994 f 599 / d 604
@@ -6567,9 +6588,11 @@ BL/AGS 1989 f 327 / d 330
 BL/AGS 1995 f 173 / d 177
 2009_096
 BL/AGS 1991 f 448 / d 455
+2021_120
 BL/AGS 1997 f 376 / d 383
 2006_120
 2010_066
+2021_120
 2006_120
 2006_120
 2006_021
@@ -6585,15 +6608,15 @@ BL/AGS 1989 f 327 / d 330
 2018_021
 BL/AGS 1989 f 327 / d 330
 2018_021
-BL/AGS 1989 f 327 / d 330
-2018_021
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1995 f 173 / d 177
 
 140.1
 
 Communes – L
 Elément touché
+Art. 90
+Art. 90
+Art. 91
+Art. 91
 Art. 91
 Art. 92
 Art. 92
@@ -6641,13 +6664,13 @@ Art. 101
 Art. 102
 Art. 102
 Art. 103
-Art. 103bis
-Art. 103bis
-Art. 103bis
-Art. 104
 
 Type de
 modification
+modifié
+abrogé
+modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -6694,13 +6717,13 @@ modifié
 abrogé
 modifié
 abrogé
-modifié
-introduit
-modifié
-modifié
 modifié
 
 Adoption
+22.09.1989
+22.03.2018
+22.09.1989
+04.05.1995
 22.03.2018
 22.09.1989
 22.03.2018
@@ -6748,15 +6771,15 @@ Adoption
 16.09.1986
 22.09.1989
 10.09.2015
-22.09.1989
-09.09.2009
-10.09.2015
-22.09.1989
 
 71
 
 Entrée en
 vigueur
+01.02.1990
+01.01.2021
+01.02.1990
+01.11.1995
 01.01.2021
 01.02.1990
 01.01.2021
@@ -6804,12 +6827,12 @@ vigueur
 01.01.1987
 01.02.1990
 01.01.2016
-01.02.1990
-01.01.2011
-01.01.2016
-01.02.1990
 
 Source (ROF depuis 2002)
+BL/AGS 1989 f 327 / d 330
+2018_021
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1995 f 173 / d 177
 2018_021
 BL/AGS 1989 f 327 / d 330
 2018_021
@@ -6857,15 +6880,15 @@ BL/AGS 1987 f 62 / d 63
 BL/AGS 1986 f 252 / d 258
 BL/AGS 1989 f 327 / d 330
 2015_088
-BL/AGS 1989 f 327 / d 330
-2009_096
-2015_088
-BL/AGS 1989 f 327 / d 330
 
 140.1
 
 Communes – L
 Elément touché
+Art. 103bis
+Art. 103bis
+Art. 103bis
+Art. 104
 Art. 104
 Art. 104bis
 Art. 105
@@ -6913,13 +6936,13 @@ Art. 116 al. 2, g)
 Art. 117
 Art. 117
 Art. 117
-Art. 117
-Art. 117
-Art. 117
-Art. 118
 
 Type de
 modification
+introduit
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -6964,15 +6987,15 @@ modifié
 abrogé
 abrogé
 abrogé
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 
 Adoption
+22.09.1989
+09.09.2009
+10.09.2015
+22.09.1989
 15.12.2015
 22.09.1989
 22.09.1989
@@ -7020,15 +7043,15 @@ Adoption
 22.09.1989
 04.05.1995
 10.02.2004
-09.09.2009
-07.10.2014
-19.11.2015
-04.05.1995
 
 72
 
 Entrée en
 vigueur
+01.02.1990
+01.01.2011
+01.01.2016
+01.02.1990
 01.01.2017
 01.02.1990
 01.02.1990
@@ -7076,12 +7099,12 @@ vigueur
 01.02.1990
 01.11.1995
 01.07.2004
-01.01.2011
-01.07.2015
-01.07.2016
-01.11.1995
 
 Source (ROF depuis 2002)
+BL/AGS 1989 f 327 / d 330
+2009_096
+2015_088
+BL/AGS 1989 f 327 / d 330
 2015_145
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
@@ -7129,15 +7152,15 @@ BL/AGS 1995 f 173 / d 177
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1995 f 173 / d 177
 2004_019
-2009_096
-2014_077
-2015_117
-BL/AGS 1995 f 173 / d 177
 
 140.1
 
 Communes – L
 Elément touché
+Art. 117
+Art. 117
+Art. 117
+Art. 118
 Art. 118
 Art. 119
 Art. 119 al. 3bis
@@ -7185,15 +7208,15 @@ Art. 130
 Art. 130
 Art. 131
 Art. 131
-Art. 131
-Art. 132
-Art. 133a
-Art. 134
 
 Type de
 modification
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -7238,13 +7261,13 @@ modifié
 modifié
 abrogé
 modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 
 Adoption
+09.09.2009
+07.10.2014
+19.11.2015
+04.05.1995
 11.02.2009
 04.05.1995
 22.03.2018
@@ -7292,15 +7315,15 @@ Adoption
 16.03.2006
 22.09.1989
 14.11.2002
-10.02.2004
-04.05.1995
-16.03.2006
-16.03.2006
 
 73
 
 Entrée en
 vigueur
+01.01.2011
+01.07.2015
+01.07.2016
+01.11.1995
 01.07.2009
 01.11.1995
 01.01.2021
@@ -7348,12 +7371,12 @@ vigueur
 01.10.2006
 01.02.1990
 01.01.2003
-01.07.2004
-01.11.1995
-01.10.2006
-01.10.2006
 
 Source (ROF depuis 2002)
+2009_096
+2014_077
+2015_117
+BL/AGS 1995 f 173 / d 177
 2009_018
 BL/AGS 1995 f 173 / d 177
 2018_021
@@ -7401,15 +7424,15 @@ BL/AGS 1995 f 173 / d 177
 2006_021
 BL/AGS 1989 f 327 / d 330
 2002_120
-2004_019
-BL/AGS 1995 f 173 / d 177
-2006_021
-2006_021
 
 140.1
 
 Communes – L
 Elément touché
+Art. 131
+Art. 132
+Art. 133a
+Art. 134
 Art. 134a
 Art. 134b
 Art. 134c
@@ -7457,33 +7480,17 @@ Art. 146
 Art. 146
 Art. 147
 Art. 148
-Art. 148
-Art. 148 al. 1
-Art. 148 al. 3
-Art. 149
 
 Type de
 modification
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 introduit
 modifié
 introduit
 introduit
-modifié
 introduit
-modifié
+introduit
 modifié
 modifié
 modifié
@@ -7491,6 +7498,22 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
 introduit
@@ -7509,14 +7532,14 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 
 Adoption
+10.02.2004
+04.05.1995
+16.03.2006
+16.03.2006
 16.03.2006
 16.03.2006
 16.03.2006
@@ -7564,15 +7587,15 @@ Adoption
 11.02.2009
 16.03.2006
 04.05.1995
-16.03.2006
-22.03.2018
-22.03.2018
-22.09.1989
 
 74
 
 Entrée en
 vigueur
+01.07.2004
+01.11.1995
+01.10.2006
+01.10.2006
 01.10.2006
 01.10.2006
 01.10.2006
@@ -7620,12 +7643,12 @@ vigueur
 01.07.2009
 01.10.2006
 01.11.1995
-01.10.2006
-01.01.2021
-01.01.2021
-01.02.1990
 
 Source (ROF depuis 2002)
+2004_019
+BL/AGS 1995 f 173 / d 177
+2006_021
+2006_021
 2006_021
 2006_021
 2006_021
@@ -7673,15 +7696,15 @@ BL/AGS 1991 f 448 / d 455
 2009_018
 2006_021
 BL/AGS 1995 f 173 / d 177
-2006_021
-2018_021
-2018_021
-BL/AGS 1989 f 327 / d 330
 
 140.1
 
 Communes – L
 Elément touché
+Art. 148
+Art. 148 al. 1
+Art. 148 al. 3
+Art. 149
 Art. 149
 Art. 149
 Section 8.2
@@ -7728,6 +7751,10 @@ Art. 168
 Type de
 modification
 modifié
+abrogé
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -7771,6 +7798,10 @@ abrogé
 modifié
 
 Adoption
+16.03.2006
+22.03.2018
+22.03.2018
+22.09.1989
 14.11.2002
 16.03.2006
 16.03.2006
@@ -7818,6 +7849,10 @@ Adoption
 
 Entrée en
 vigueur
+01.10.2006
+01.01.2021
+01.01.2021
+01.02.1990
 01.01.2003
 01.10.2006
 01.10.2006
@@ -7862,6 +7897,10 @@ vigueur
 01.07.1995
 
 Source (ROF depuis 2002)
+2006_021
+2018_021
+2018_021
+BL/AGS 1989 f 327 / d 330
 2002_120
 2006_021
 2006_021
