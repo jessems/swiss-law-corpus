@@ -4,8 +4,8 @@ sr: "0.632.316.821.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/606"
 title: "Landwirtschaftsabkommen vom 17. Dezember 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien (mit Anhängen)"
 lang: "de"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/606/20170201/de/xml/fedlex-data-admin-ch-eli-cc-2010-606-20170201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/606/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-606-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,29 +13,29 @@ format: "akn"
 
 AS **2010** 4159; BBl **2010** 479
 
-Übersetzung*[^1]*
+Übersetzung
 
 Landwirtschaftsabkommen <br>zwischen der Schweizerischen Eidgenossenschaft und <br>der Republik Serbien
 
-Abgeschlossen am 17. Dezember 2009 <br>Von der Bundesversammlung genehmigt am 15. März 2010[^2] <br>In Kraft getreten am 1. Oktober 2010
+Abgeschlossen am 17. Dezember 2009 <br>Von der Bundesversammlung genehmigt am 15. März 2010[^1] <br>In Kraft getreten am 1. Oktober 2010
 
-(Stand am 1. Februar 2017)
+(Stand am 1. Januar 2022)
 
 ###### Art. 1 Anwendungs- und Geltungsbereich
 
-<sup>1.</sup> Dieses Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft (nachfolgend als «Schweiz» bezeichnet) und der Republik Serbien (nachfolgend als «Serbien» bezeichnet) wird abgeschlossen im Anschluss an das am 17. Dezember 2009[^3] unterzeichnete Freihandelsabkommen zwischen den EFTA-Staaten und Serbien (nachfolgend als «das Freihandelsabkommen» bezeichnet), insbesondere nach Artikel 6 Absatz 2 des Freihandelsabkommens.
+<sup>1.</sup> Dieses Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft (nachfolgend als «Schweiz» bezeichnet) und der Republik Serbien (nachfolgend als «Serbien» bezeichnet) wird abgeschlossen im Anschluss an das am 17. Dezember 2009[^2] unterzeichnete Freihandelsabkommen zwischen den EFTA-Staaten und Serbien (nachfolgend als «das Freihandelsabkommen» bezeichnet), insbesondere nach Artikel 6 Absatz 2 des Freihandelsabkommens.
 
-<sup>2.</sup> Dieses Abkommen gilt ebenso für das Fürstentum Liechtenstein, so lange der Zollunionsvertrag vom 29. März 1923[^4] zwischen der Schweiz und dem Fürstentum Liechtenstein in Kraft ist.
+<sup>2.</sup> Dieses Abkommen gilt ebenso für das Fürstentum Liechtenstein, so lange der Zollunionsvertrag vom 29. März 1923[^3] zwischen der Schweiz und dem Fürstentum Liechtenstein in Kraft ist.
 
 ###### Art. 2 Zollkonzessionen
 
 Serbien gewährt Zollkonzessionen auf landwirtschaftliche Erzeugnisse schweizerischen Ursprungs nach Anhang 1. Die Schweiz gewährt Zollkonzessionen auf landwirtschaftliche Erzeugnisse serbischen Ursprungs nach Anhang 2.
 
-###### Art. 3 Ursprungsregeln und Zollverfahren
+###### Art. 3[^4] Ursprungsregeln und administrative Zusammenarbeit
 
-<sup>1.</sup> Die Ursprungsregeln und die Bestimmungen zur Zusammenarbeit in Zollangelegenheiten in Protokoll B des Freihandelsabkommens gelten für dieses Abkommen unter Vorbehalt der Ausnahme nach Absatz 2. Jeder Verweis auf «EFTA-Staaten» in diesem Protokoll ist als Verweis auf die Schweiz zu verstehen.
+<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf die Ursprungsregeln und die administrative Zusammenarbeit zwischen den Zollbehörden der Vertragsparteien richten sich nach Protokoll B des Freihandelsabkommens[^5].
 
-<sup>2.</sup> Für den Zweck dieses Abkommens gelten Artikel 3 und 4 von Protokoll B des Freihandelsabkommens nicht für unter dieses Abkommen fallende Erzeugnisse, die von einem EFTA-Staat in einen anderen ausgeführt werden.
+<sup>2.</sup> Jeder Verweis auf «EFTA-Staaten» im Protokoll B ist als Verweis auf die Schweiz zu verstehen.
 
 ###### Art. 4 Dialog
 
@@ -47,11 +47,11 @@ Die Vertragsparteien verpflichten sich, ihre Bemühungen zur Erreichung einer we
 
 ###### Art. 6 WTO-Übereinkommen über die Landwirtschaft
 
-Die Vertragsparteien bekräftigen ihre Rechte und Pflichten aus dem WTO-Übereinkommen über die Landwirtschaft[^5].
+Die Vertragsparteien bekräftigen ihre Rechte und Pflichten aus dem WTO-Übereinkommen über die Landwirtschaft[^6].
 
 ###### Art. 7 Bestimmungen des Freihandelsabkommens
 
-Die Bestimmungen zum territorialen Anwendungsbereich (Art. 3), zu zentralen, regionalen und lokalen Regierungen (Art. 4), mengenmässige Beschränkungen (Art. 10), gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen (Art. 12), technischen Vorschriften (Art. 13), Antidumping (Art. 18) und bilateralen Schutzmassnahmen (Art. 21) des Freihandelsabkommens gelten ebenso wie dessen Kapitel 8[^6] über die Streitbeilegung *mutatis mutandis* zwischen den Vertragsparteien dieses Abkommens.
+Die Bestimmungen zum territorialen Anwendungsbereich (Art. 3), zu zentralen, regionalen und lokalen Regierungen (Art. 4), mengenmässige Beschränkungen (Art. 10), gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen (Art. 12), technischen Vorschriften (Art. 13), Antidumping (Art. 18) und bilateralen Schutzmassnahmen (Art. 21) des Freihandelsabkommens gelten ebenso wie dessen Kapitel 8[^7] über die Streitbeilegung *mutatis mutandis* zwischen den Vertragsparteien dieses Abkommens.
 
 ###### Art. 8 Inkrafttreten und Verhältnis zwischen diesem Abkommen und <br>dem Freihandelsabkommen
 
@@ -61,9 +61,8 @@ Dieses Abkommen tritt zum selben Zeitpunkt in Kraft oder wird zum selben Zeitpun
 
 Geschehen zu Genf, am 17. Dezember 2009, in zwei Originalausfertigungen.
 
-| Für die <br>Schweizerische Eidgenossenschaft: | Für die <br>Republik Serbien: |
+| Für die <br>Schweizerische Eidgenossenschaft: Doris Leuthard | Für die <br>Republik Serbien: Mladan Dinkić |
 |---|---|
-| Doris Leuthard | Mladan Dinkić |
 
 Anhang 1
 
@@ -1551,9 +1550,10 @@ Anhang 2
 |  | – – andere: |  |  |  |
 | 2403.9930 | – – – Tabaklauge | 0.00 |  |  |
 
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: Art. 1 Abs. 1 Bst. b des BB vom 15. März 2010 (AS 2010 4135).
-[^3]: SR 0.632.316.821
-[^4]: SR 0.631.112.514
-[^5]: SR 0.632.20, Anhang 1A.3
-[^6]: Verweis gemäss Art. 6 des Prot. vom 20. Mai 2015, von der BVers genehmigt am 17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453; BBl 2016 951).
+[^1]: Art. 1 Abs. 1 Bst. b des BB vom 15. März 2010 (AS 2010 4135).
+[^2]: SR 0.632.316.821
+[^3]: SR 0.631.112.514
+[^4]: Fassung gemäss Änd. vom 28. Mai 2021, in Kraft getreten für die Schweiz am 1. Jan. 2022 (AS 2022 25).
+[^5]: SR 0.632.316.821
+[^6]: SR 0.632.20, Anhang 1A.3
+[^7]: Verweis gemäss Art. 6 des Prot. vom 20. Mai 2015, von der BVers genehmigt am 17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453; BBl 2016 951).
