@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 3 08.06"
 title: "Règlement fixant le montant maximal de la déduction pour les frais de déplacement"
 lang: "fr"
-version: "2018-08-29"
-source: "https://www.lexfind.ch/tolv/201273/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32058"
 format: "pdf"
 ---
 
 rsGE D 3 08.06: Règlement fixant le montant maximal de la déduction pour les frais ...
 
-Texte en vigueur
-Nouveau règlement
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Règlement fixant le montant
 maximal de la déduction pour les
@@ -47,17 +48,17 @@ au 1er janvier 2017, le montant maximal de la déduction pour les frais de dépl
 1, lettre a, de la loi s'élève à 500 francs.
 Art. 3
 
-Dès la période fiscale 2018
+Adaptation 2022(1)
 Indice de renchérissement
-1 L'indice de renchérissement est, pour la période fiscale 2018 (année t), de 103,0.
+1 L'indice de renchérissement est, pour la période fiscale 2022 (année t), de 104,1. (1)
 Coefficient d'indexation
 2 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence.
 L'indice pour l'année de référence est celui pour l'année 2017 de 102,7.
 Arrondi
 3 Le montant adapté est arrondi au franc le plus proche.
 Montant maximal
-4 Dès la période fiscale 2018, le montant maximal de la déduction pour les frais de déplacement prévu à l'article
-29, alinéa 1, lettre a, de la loi s'élève à 501 francs.
+4 Dès la période fiscale 2022, le montant maximal de la déduction pour les frais de déplacement prévu à l'article
+29, alinéa 1, lettre a, de la loi s'élève à 507 francs.(1)
 
 Chapitre II
 
@@ -71,10 +72,9 @@ RSG
 
 Intitulé
 
-D 3 08.06 R fixant le montant maximal de la
-déduction pour les frais de
+D 3 08.06 R fixant le montant maximal de
+la déduction pour les frais de
 déplacement
-Modification : néant
 
 Date
 d'adoption
@@ -86,8 +86,14 @@ vigueur
 
 29.08.2018
 
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE D 3 08.06: Règlement fixant le montant maximal de la déduction pour les frais ...
+Modifications :
+1. n.t. : 3 (note), 3/1, 3/4
 
-silgeneve, 2
+13.10.2021
+
+01.01.2022
+
+Source SILGENEVE PUBLIC, 2
