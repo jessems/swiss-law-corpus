@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/20512/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
 
 114.1.11
 Reglement über das freiburgische Bürgerrecht (BRR)
-vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2019)
+vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG);
@@ -24,14 +24,13 @@ Art. 1
 Gegenstand
 1
 In diesem Reglement werden die Bürgerrechtsbestimmungen des Bundes
-und die Bestimmungen des Gesetzes über das freiburgische Bürgerrecht
-ausgeführt.
+und die Bestimmungen des Gesetzes über das freiburgische Bürgerrecht ausgeführt.
 Art. 2
 
 Einreichung des Gesuchs – Personen ausländischer Nationalität
 (Art. 4–9 BüV; Art. 12, 13 und 15 Abs. 1 BRG)
 1
-Eine Person, die in der Schweiz eingebürgert werden möchte, reicht ihr in dividuelles oder gemeinsames Gesuch auf dem Formular für die eidgenössische Einbürgerungsbewilligung beim Amt für institutionelle Angelegenhei ten, Einbürgerungen und Zivilstandswesen (das Amt) ein; sie legt dem Gesuch folgende Unterlagen bei:
+Eine Person, die in der Schweiz eingebürgert werden möchte, reicht ihr individuelles oder gemeinsames Gesuch auf dem Formular für die eidgenössische Einbürgerungsbewilligung beim Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (das Amt) ein; sie legt dem Gesuch folgende Unterlagen bei:
 a) die Mitteilung über die Registrierung ihrer Personendaten im schweizerischen Zivilstandsregister (Infostar);
 b) ein Schreiben, in dem die Person darlegt, weshalb sie das Schweizer
 Bürgerrecht erwerben möchte;
@@ -49,16 +48,15 @@ wenn der Nachweis für die Sprachkompetenzen nicht als erbracht im
 Sinne von Artikel 6 Abs. 2 BüV gilt:
 1.
 einen offiziellen Sprachnachweis (z. B. Sprachtests, welche die
-internationalen Kriterien der «Association of Language Testers
-in Europe ALTE» erfüllen, wie FIDE) im Sinne von Artikel 6
-Abs. 1 BüV;
+internationalen Kriterien der «Association of Language Testers in
+Europe ALTE» erfüllen, wie FIDE) im Sinne von Artikel 6 Abs. 1
+BüV;
 2.
 gegebenenfalls eine Bescheinigung eines Analphabetismus oder
 Illettrismus im Sinne von Artikel 6 dieses Reglements;
-e) eine Wohnsitzbestätigung der Gemeinde;
+e) eine Wohnsitzbestätigung der Gemeinde, auf der das Datum der Niederlassung in der Gemeinde angegeben ist;
 f)
-eine Bescheinigung der zuständigen Migrationsbehörden über ihre
-Aufenthalte in der Schweiz;
+eine Bescheinigung der zuständigen Migrationsbehörden über ihre Aufenthalte in der Schweiz;
 g) einen aktuellen Originalauszug aus dem Betreibungsregister ihres
 Wohnorts für die fünf Jahre vor der Einreichung des Gesuchs;
 h) die Veranlagungsanzeige der letzten Steuerperiode; ist keine solche
@@ -66,33 +64,37 @@ Veranlagungsanzeige verfügbar, so reicht ein Beleg der Kantonalen
 Steuerverwaltung aus, namentlich bei Personen, die erst seit Kurzem
 steuerpflichtig sind;
 i)
-eine Kopie ihrer Niederlassungsbewilligung und ihres Passes oder ihrer Identitätskarte;
+eine Kopie ihrer Niederlassungsbewilligung und ihres Passes oder ihrer
+Identitätskarte;
 j)
-wenn möglich einen Auszug aus dem Strafregister oder aus einem
-gleichwertigen Dokument der zuständigen Behörden ihres Herkunftslands oder der Länder, in denen sie vorher gelebt hat;
+wenn möglich einen Auszug aus dem Strafregister oder ein gleichwertiges Dokument der zuständigen Behörden ihres Herkunftslands oder der
+Länder, in denen sie vorher gelebt hat;
 k) für Personen, die in der Schweiz zur Schule gingen, eine Kopie ihrer
 Schulzeugnisse oder eine Kopie der Schulbesuchs- oder Studienbestätigungen der zuständigen Behörde;
 l)
 den Lebenslauf.
 2
-Reicht eine Bewerberin oder ein Bewerber, die oder der verheiratet ist
-oder in eingetragener Partnerschaft lebt, alleine ein Gesuch ein, so muss sie
-oder er zusätzlich die folgenden Unterlagen einreichen:
+Reicht eine Bewerberin oder ein Bewerber, die oder der verheiratet ist oder
+in eingetragener Partnerschaft lebt, alleine ein Gesuch ein, so muss sie oder
+er zusätzlich die folgenden Unterlagen einreichen:
 a) einen Originalauszug im Sinne von Absatz 1 Bst. g zur Situation der
-Ehefrau oder des Ehemannes bzw. der eingetragenen Partnerin oder
-des eingetragenen Partners;
+Ehefrau oder des Ehemannes bzw. der eingetragenen Partnerin oder des
+eingetragenen Partners;
 b) eine von der Ehefrau oder vom Ehemann oder von der eingetragenen
-Partnerin oder vom eingetragenen Partner unterzeichnete Erklärung,
-die das Amt ermächtigt, allfällige Auskünfte zu ihrer oder seiner Person einzuholen.
-3
-Minderjährige müssen die Unterlagen gemäss Absatz 1 Bst. g und h nicht
-einreichen. Die Unterlagen sind jedoch erforderlich, falls die Person im
-Laufe des Verfahrens volljährig wird.
+Partnerin oder vom eingetragenen Partner unterzeichnete Erklärung, die
+das Amt ermächtigt, allfällige Auskünfte zu ihrer oder seiner Person
+einzuholen.
+
 2
 
 114.1.11
 
 Freiburgisches Bürgerrecht – R
+
+Minderjährige müssen die Unterlagen gemäss Absatz 1 Bst. g und h nicht
+einreichen. Die Unterlagen sind jedoch erforderlich, falls die Person im Laufe
+des Verfahrens volljährig wird.
+3
 
 Art. 3
 
@@ -113,19 +115,24 @@ Wohnorts für die fünf Jahre vor der Einreichung des Gesuchs;
 d) den Lebenslauf.
 2
 Minderjährige müssen die Unterlagen gemäss Absatz 1 Bst. b und c nicht
-einreichen. Die Unterlagen sind jedoch erforderlich, falls die Person im
-Laufe des Verfahrens volljährig wird.
+einreichen. Die Unterlagen sind jedoch erforderlich, falls die Person im Laufe
+des Verfahrens volljährig wird.
 Art. 4
 Einreichung des Gesuchs – Gemeinsame Bestimmung
 1
-Urkunden, die nicht in einer freiburgischen Amtssprache verfasst sind,
-können zurückgewiesen werden, wenn sie nicht von einer beglaubigten
-deutschen oder französischen Übersetzung begleitet sind.
+Urkunden, die nicht in einer freiburgischen Amtssprache verfasst sind, können zurückgewiesen werden, wenn sie nicht von einer beglaubigten deutschen oder französischen Übersetzung begleitet sind.
 2
 Falls nötig verlangt das Amt weitere Beweismittel, die es den Behörden ermöglichen, den Sachverhalt festzustellen.
 3
 Ein Einbürgerungsgesuch gilt als beim Amt eingereicht, wenn die zur Verfahrensführung bzw. zur Entscheidungsfindung erforderlichen Unterlagen
 vorliegen.
+
+3
+
+114.1.11
+
+Freiburgisches Bürgerrecht – R
+
 Art. 5
 
 Ausnahmen von den Einbürgerungsvoraussetzungen aufgrund
@@ -137,15 +144,7 @@ berufen und eine besondere Berücksichtigung ihrer oder seiner Situation begrün
 a) ein ärztliches Zeugnis, das eine körperliche, geistige oder psychische
 Behinderung bestätigt;
 b) ein ärztliches Zeugnis, das eine schwere oder lang andauernde Krankheit bestätigt;
-3
-
-114.1.11
-
-Freiburgisches Bürgerrecht – R
-
-c)
-
-hinreichende Informationen zum Stand ihrer oder seiner Einnahmen
+c) hinreichende Informationen zum Stand ihrer oder seiner Einnahmen
 und Ausgaben:
 1.
 wenn sie oder er trotz Erwerbstätigkeit in Armut lebt oder
@@ -153,18 +152,16 @@ wenn sie oder er trotz Erwerbstätigkeit in Armut lebt oder
 umfassende Betreuungsaufgaben wahrnimmt oder
 3.
 von Sozialhilfe abhängig ist.
-
 Art. 6
 
 Ausnahmen von den Einbürgerungsvoraussetzungen aufgrund
 von persönlichen Verhältnissen (Art. 12 Abs. 2 BüG; Art. 9
 BüV; Art. 8 Abs. 4 BRG) – Analphabetismus und Illettrismus
 1
-Bei Fällen von Analphabetismus und Illettrismus kann der Verband «Lire
-et Ecrire» oder jede andere Sondereinrichtung, die über die erforderliche
-Sachkenntnis auf dem Gebiet verfügt und deren statutarischer Hauptzweck
-im Wesentlichen darin besteht, eine Antwort auf diese spezifischen Fragen
-zu finden, eine Bescheinigung ausstellen.
+Bei Fällen von Analphabetismus und Illettrismus kann der Verband «Lire et
+Ecrire» oder jede andere Sondereinrichtung, die über die erforderliche Sachkenntnis auf dem Gebiet verfügt und deren statutarischer Hauptzweck im
+Wesentlichen darin besteht, eine Antwort auf diese spezifischen Fragen zu
+finden, eine Bescheinigung ausstellen.
 2
 Eine solche Bescheinigung kann nur ausgestellt werden, wenn die betroffene Person regelmässig einen Sprachkurs von einer Mindestdauer von drei
 Monaten besucht und am Ende dieses Kurses festgestellt werden kann, dass
@@ -174,22 +171,13 @@ Art. 7
 Mit den Erhebungen betraute Personen (Art. 34 BüG; Art. 15
 BRG)
 1
-Die mit den Erhebungen betrauten Mitarbeiterinnen und Mitarbeiter leisten vor der Vorsteherin oder dem Vorsteher der Direktion der Institutionen
-und der Land- und Forstwirtschaft ihren Eid oder ihr Gelübde.
+Die mit den Erhebungen betrauten Mitarbeiterinnen und Mitarbeiter leisten
+vor der Vorsteherin oder dem Vorsteher der Direktion der Institutionen und
+der Land- und Forstwirtschaft ihren Eid oder ihr Gelübde.
 2
 Das Amt sorgt dafür, dass die mit den Erhebungen betrauten Personen über
 die erforderlichen Kompetenzen verfügen, insbesondere um die Gespräche
 mit Kindern und Erwachsenen durchzuführen.
-Art. 8
-
-Erhebungsbericht (Art. 34 BüG; Art. 15 BRG) – Im Allgemeinen
-1
-Im vom Amt erstellten Erhebungsbericht werden die in der eidgenössischen und der kantonalen Gesetzgebung vorgesehenen formellen und materiellen Voraussetzungen und Integrationskriterien behandelt.
-2
-Zeugen können nur innerhalb des Rahmens nach Artikel 46 Abs. 2 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege befragt werden.
-3
-Falls die Bewerberin oder der Bewerber während des laufenden Verfahrens
-heiratet oder eine eingetragene Partnerschaft eingeht, muss der Erhebungsbericht im Sinne von Artikel 8 Abs. 2 Bst. f BRG ergänzt werden.
 
 4
 
@@ -197,18 +185,46 @@ heiratet oder eine eingetragene Partnerschaft eingeht, muss der Erhebungsbericht
 
 Freiburgisches Bürgerrecht – R
 
+Art. 8
+Erhebungsbericht (Art. 34 BüG; Art. 15 BRG) – Im Allgemeinen
+1
+Im vom Amt erstellten Erhebungsbericht werden die in der eidgenössischen
+und der kantonalen Gesetzgebung vorgesehenen formellen und materiellen
+Voraussetzungen und Integrationskriterien behandelt.
+2
+Zeugen können nur innerhalb des Rahmens nach Artikel 46 Abs. 2 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege befragt werden.
+3
+Falls die Bewerberin oder der Bewerber während des laufenden Verfahrens
+heiratet oder eine eingetragene Partnerschaft eingeht, muss der Erhebungsbericht im Sinne von Artikel 8 Abs. 2 Bst. f BRG ergänzt werden.
+Art. 8a
+
+Erhebungsbericht (Art. 34 BüG;Art. 15 BRG) – Individuelles
+Gespräch
+1
+Der Erhebungsbericht wird aufgrund eines individuellen Gesprächs mit den
+Bewerberinnen und Bewerbern erstellt.
+2
+Das Amt kann die individuellen Gespräche anhand eines Videokonferenzsystems durchführen, wenn:
+a) die Sicherheit der Daten und der Kommunikationen gewährleistet ist;
+b) die Beweiskraft der Handlung angemessen sichergestellt wird;
+c) die Bewerberin oder der Bewerber ihr oder sein Einverständnis gegeben
+hat.
+3
+Wird das Gespräch gefilmt und digital gespeichert, so wird die Aufnahme
+innerhalb eines Jahres nach Abschluss des Verfahrens vernichtet.
 Art. 9
 
 Erhebungsbericht (Art. 34 BüG; Art. 15 BRG) – Individuelles
-Gespräch mit Kindern über 12 Jahren (Art. 30 BüG; Art. 17
-Abs. 4 und 19 Abs. 4 BüV)
+Gespräch mit Kindern über 12 Jahren (Art. 30 BüG; Art. 17 Abs.
+4 und 19 Abs. 4 BüV)
 1
-Das Amt prüft, ob die Integrationsvoraussetzungen und -kriterien eines
-über zwölfjährigen Kindes erfüllt sind, indem es mit ihm grundsätzlich ein
-individuelles Gespräch führt. Die Modalitäten des Gesprächs werden an das
-Alter und die Reife des Kindes angepasst.
+Das Amt prüft, ob die Integrationsvoraussetzungen und -kriterien eines über
+zwölfjährigen Kindes erfüllt sind, indem es mit ihm grundsätzlich ein individuelles Gespräch führt. Die Modalitäten des Gesprächs werden an das Alter
+und die Reife des Kindes angepasst.
 2
-Das Gespräch mit dem Kind wird gefilmt und digital gespeichert. Die Aufnahme wird innerhalb eines Jahres nach Abschluss des Verfahrens vernichtet.
+Das Gespräch mit dem Kind kann gefilmt und digital gespeichert werden.
+Die Aufnahme wird innerhalb eines Jahres nach Abschluss des Verfahrens
+vernichtet.
 Art. 10
 
 Unzulässigkeits- oder Nichteintretensentscheid (Art. 16 Abs. 1
@@ -217,6 +233,12 @@ und 2 BRG)
 Das Amt erklärt ein Gesuch als unzulässig, wenn die Bewerberin oder der
 Bewerber zum Zeitpunkt der Einreichung des Gesuchs:
 a) keine Niederlassungsbewilligung besitzt (Ausweis C);
+5
+
+114.1.11
+
+Freiburgisches Bürgerrecht – R
+
 b) die Anforderungen an den Wohnsitz nicht erfüllt.
 2
 Die Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) fällt einen Nichteintretensentscheid, wenn sich spätestens vor der
@@ -227,26 +249,20 @@ wurde;
 b) die öffentliche Sicherheit und Ordnung im Sinne von Artikel 4 Abs. 1
 BüV offensichtlich nicht beachtet;
 c) deren oder dessen Nachweis für die Sprachkompetenzen nicht als erbracht im Sinne von Artikel 6 Abs. 2 BüV gilt, weder einen offiziellen
-Sprachnachweis (z. B. Sprachtests, welche die internationalen Kriteri en der «Association of Language Testers in Europe ALTE» erfüllen,
-wie FIDE) im Sinne von Artikel 6 Abs. 1 BüV noch eine Bescheini gung eines Analphabetismus oder Illettrismus im Sinne von Artikel 6
-dieses Reglements vorweist.
-
-5
-
-114.1.11
-
-Freiburgisches Bürgerrecht – R
-
+Sprachnachweis (z. B. Sprachtests, welche die internationalen Kriterien
+der «Association of Language Testers in Europe ALTE» erfüllen, wie
+FIDE) im Sinne von Artikel 6 Abs. 1 BüV noch eine Bescheinigung eines Analphabetismus oder Illettrismus im Sinne von Artikel 6 dieses
+Reglements vorweist.
 Art. 11
 
 Gegenseitigkeitsvereinbarung über die kantonalen Bedingungen
-für die Einbürgerung junger Ausländerinnen und Ausländer
-(Art. 10 Abs. 1 BRG)
+für die Einbürgerung junger Ausländerinnen und Ausländer (Art.
+10 Abs. 1 BRG)
 1
 In Anwendung der Gegenseitigkeitsvereinbarung vom 16. Dezember 1994
-über die kantonalen Bedingungen für die Einbürgerung junger Ausländer
-der zweiten Generation werden die in den folgenden Kantonen verbrachten
-Jahre im Kanton Freiburg anerkannt:
+über die kantonalen Bedingungen für die Einbürgerung junger Ausländer der
+zweiten Generation werden die in den folgenden Kantonen verbrachten Jahre
+im Kanton Freiburg anerkannt:
 a) Bern
 b) Waadt
 c) Neuenburg
@@ -259,24 +275,6 @@ Art. 11a
 Interkommunale Gegenseitigkeitsvereinbarungen für die Anforderungen an den Wohnsitz (Art. 10 Abs. 2 BRG)
 1
 Die zuständige Gemeindebehörde für den Abschluss von Gegenseitigkeitsvereinbarungen nach Artikel 10 Abs. 2 BRG ist der Gemeinderat.
-Art. 12
-
-Erwerb des Bürgerrechts (Art. 17 und 41 ff. BRG) durch Personen ohne freiburgisches Bürgerrecht
-1
-Das der Gemeinde überwiesene Einbürgerungsdossier für das Verfahren
-zur Erteilung des Gemeindebürgerrechts an Personen ausländischer Nationalität enthält folgende Unterlagen:
-a) das Formular für die eidgenössische Einbürgerungsbewilligung mit
-Vollmacht;
-b) ein Schreiben, in dem die Person darlegt, weshalb sie das Schweizer
-Bürgerrecht erwerben möchte, mit einem aktuellen Foto im Passfotoformat;
-c) eine Kopie ihrer Niederlassungsbewilligung und ihres Passes oder ihrer Identitätskarte;
-d) für die Bewerberin oder den Bewerber, deren oder dessen Nachweis
-für die Sprachkompetenzen nicht als erbracht im Sinne von Artikel 6
-Abs. 2 BüV gilt, einen offiziellen Sprachnachweis (z. B. Sprachtests,
-die die internationalen Kriterien der «Association of Language Testers
-in Europe ALTE» erfüllen, wie FIDE) im Sinne von Artikel 6 Abs. 1
-BüV oder eine Bescheinigung eines Analphabetismus oder Illettrismus
-im Sinne von Artikel 6 dieses Reglements;
 
 6
 
@@ -284,9 +282,26 @@ im Sinne von Artikel 6 dieses Reglements;
 
 Freiburgisches Bürgerrecht – R
 
-e)
+Art. 12
 
-eine Kopie des Erhebungsberichts mit Polizeifiche und allfälligen Beilagen;
+Erwerb des Bürgerrechts (Art. 17 und 41 ff. BRG) durch Personen ohne freiburgisches Bürgerrecht
+1
+Das der Gemeinde überwiesene Einbürgerungsdossier für das Verfahren zur
+Erteilung des Gemeindebürgerrechts an Personen ausländischer Nationalität
+enthält folgende Unterlagen:
+a) das Formular für die eidgenössische Einbürgerungsbewilligung mit
+Vollmacht;
+b) ein Schreiben, in dem die Person darlegt, weshalb sie das Schweizer
+Bürgerrecht erwerben möchte, mit einem aktuellen Foto im Passfotoformat;
+c) eine Kopie ihrer Niederlassungsbewilligung und ihres Passes oder ihrer
+Identitätskarte;
+d) für die Bewerberin oder den Bewerber, deren oder dessen Nachweis für
+die Sprachkompetenzen nicht als erbracht im Sinne von Artikel 6 Abs.
+2 BüV gilt, einen offiziellen Sprachnachweis (z. B. Sprachtests, die die
+internationalen Kriterien der «Association of Language Testers in Europe ALTE» erfüllen, wie FIDE) im Sinne von Artikel 6 Abs. 1 BüV oder
+eine Bescheinigung eines Analphabetismus oder Illettrismus im Sinne
+von Artikel 6 dieses Reglements;
+e) eine Kopie des Erhebungsberichts mit Polizeifiche und allfälligen Beilagen;
 f)
 eine Wohnsitzbestätigung der Gemeinde und eine Bescheinigung der
 zuständigen Migrationsbehörden über ihre Aufenthalte in der Schweiz;
@@ -301,17 +316,22 @@ k) den Lebenslauf;
 l)
 allenfalls weitere Unterlagen.
 2
-Das der Gemeinde überwiesene Einbürgerungsdossier für das Verfahren
-zur Erteilung des Gemeindebürgerrechts an Schweizerinnen und Schweizer
-enthält folgende Unterlagen:
+Das der Gemeinde überwiesene Einbürgerungsdossier für das Verfahren zur
+Erteilung des Gemeindebürgerrechts an Schweizerinnen und Schweizer enthält folgende Unterlagen:
 a) das Gesuchsformular um Einbürgerung;
 b) eine Kopie des Passes oder der Identitätskarte;
 c) die Veranlagungsanzeige oder eine Steuerbescheinigung;
+7
+
+114.1.11
+
+Freiburgisches Bürgerrecht – R
+
 d) einen Betreibungsregisterauszug;
 e) den Lebenslauf.
 3
-Eine Kopie des Entscheids über die Erteilung des Gemeindebürgerrechts
-an eine Person ausländischer Nationalität wird dem Amt zusammen mit folgenden Unterlagen zugestellt:
+Eine Kopie des Entscheids über die Erteilung des Gemeindebürgerrechts an
+eine Person ausländischer Nationalität wird dem Amt zusammen mit folgenden Unterlagen zugestellt:
 a) dem vom Amt überwiesenen Dossier;
 b) einer Kopie des Protokolls der Anhörung der Bewerberin oder des Bewerbers durch die Einbürgerungskommission der Gemeinde.
 Art. 13
@@ -319,78 +339,65 @@ Art. 13
 Erwerb des Bürgerrechts (Art. 17 und 41 ff. BRG) durch eine
 Freiburgerin oder einen Freiburger
 1
-Eine Kopie des Entscheids über die Erteilung des Gemeindebürgerrechts
-an eine bereits in einer Freiburger Gemeinde heimatberechtigte Person wird
-dem Amt zugestellt; dieses nimmt im informatisierten Zivilstandsregister
-die nötigen Nachführungen vor.
-
-7
-
-114.1.11
-
-Freiburgisches Bürgerrecht – R
-
+Eine Kopie des Entscheids über die Erteilung des Gemeindebürgerrechts an
+eine bereits in einer Freiburger Gemeinde heimatberechtigte Person wird dem
+Amt zugestellt; dieses nimmt im informatisierten Zivilstandsregister die nötigen Nachführungen vor.
 Art. 14
-
-Überweisung des Dossiers an den Staatsrat (Art. 19 Abs. 1
-BRG)
+Überweisung des Dossiers an den Staatsrat (Art. 19 Abs. 1 BRG)
 1
-Bevor das Amt dem Staatsrat ein Dossier zur Prüfung unterbreitet, aktualisiert es den Sachverhalt zu den Einbürgerungsvoraussetzungen sowie die
-Personalien der Bewerberin oder des Bewerbers.
+Bevor das Amt dem Staatsrat ein Dossier zur Prüfung unterbreitet, aktualisiert es den Sachverhalt zu den Einbürgerungsvoraussetzungen sowie die Personalien der Bewerberin oder des Bewerbers.
 2
 Die Bewerberin oder der Bewerber kann zur Mitwirkung aufgefordert werden. Zudem muss sie oder er die zuständige Behörde über alle Änderungen
 ihrer oder seiner persönlichen Situation in Kenntnis setzen.
 Art. 15
 
-Anhörung durch die Einbürgerungskommission des Grossen Rates (Art. 20 Abs. 1 und 42 Abs. 4 BRG)
-1
-Die Einbürgerungskommission des Grossen Rates kann darauf verzichten,
-die Bewerberin oder den Bewerber anzuhören, wenn aus dem Protokoll der
-Anhörung durch die Gemeindebehörden hervorgeht, dass sie oder er vollkommen integriert ist.
+…
+
 Art. 16
 Einbürgerungsgebühren (Art. 27 BRG)
 1
-Die Gebühren für das kantonale Einbürgerungsverfahren sind in der Tabelle im Anhang zu diesem Reglement aufgeführt.
+Die Gebühren für das kantonale Einbürgerungsverfahren sind in der Tabelle
+im Anhang zu diesem Reglement aufgeführt.
 2
-Beim Einreichen des Einbürgerungsgesuchs muss ein Kostenvorschuss
-entrichtet werden. Wird das Gesuch zurückgezogen, ausgesetzt oder abgewiesen, so bleibt die Gebühr für die bereits durchgeführten Verfahrensschritte geschuldet.
+Beim Einreichen des Einbürgerungsgesuchs muss ein Kostenvorschuss entrichtet werden. Wird das Gesuch zurückgezogen, ausgesetzt oder abgewiesen, so bleibt die Gebühr für die bereits durchgeführten Verfahrensschritte
+geschuldet.
 3
 Das Amt kann insbesondere bei mittellosen Bewerberinnen und Bewerbern
 auf die Erhebung einer Gebühr verzichten oder diese herabsetzen.
 4
 Die Gemeinden können Gebühren nach einem Tarif erheben, der in einem
-allgemein verbindlichen Gemeindereglement festgelegt wird. In diesem
-Rahmen respektieren sie die Prinzipien der Äquivalenz und der Kostende ckung.
-Art. 17
-Offizieller Empfang (Art. 26 BRG)
-1
-Die offiziellen Empfänge werden mindestens zweimal im Jahr durchge führt.
-2
-Vor jedem offiziellen Empfang bezeichnet der Staatsrat auf Antrag der Direktion seine Vertreterin oder seinen Vertreter.
-3
-Das Amt organisiert die offiziellen Empfänge. Insbesondere sorgt es dafür,
-dass sie regelmässig in verschiedenen Regionen des Kantons stattfinden.
-4
-Neue Bürgerinnen und Bürger sind verpflichtet, am Empfang teilzuneh men.
+allgemein verbindlichen Gemeindereglement festgelegt wird. In diesem Rahmen respektieren sie die Prinzipien der Äquivalenz und der Kostendeckung.
+
 8
 
 114.1.11
 
 Freiburgisches Bürgerrecht – R
 
+Art. 17
+Offizieller Empfang (Art. 26 BRG)
+1
+Die offiziellen Empfänge werden mindestens zweimal im Jahr durchgeführt.
+2
+Vor jedem offiziellen Empfang bezeichnet der Staatsrat auf Antrag der Direktion seine Vertreterin oder seinen Vertreter.
+3
+Das Amt organisiert die offiziellen Empfänge. Insbesondere sorgt es dafür,
+dass sie regelmässig in verschiedenen Regionen des Kantons stattfinden.
+4
+Neue Bürgerinnen und Bürger sind verpflichtet, am Empfang teilzunehmen.
 Art. 18
 
-Überweisung der Einbürgerungsdossiers an den Staatsrat (Art.
-19 BRG)
+Überweisung der Einbürgerungsdossiers an den Staatsrat (Art. 19
+BRG)
 1
 Das Amt übermittelt die Einbürgerungsdossiers durch die Direktion dem
 Staatsrat. Gleichzeitig übermittelt es einen Dekretsentwurf und ein Einbürgerungsblatt.
 2
-Im Dekretsentwurf wird die Erteilung oder die Ablehnung des Bürgerrechts empfohlen.
+Im Dekretsentwurf wird die Erteilung oder die Ablehnung des Bürgerrechts
+empfohlen.
 3
 Das Einbürgerungsblatt der Bewerberin oder des Bewerbers enthält folgende Angaben:
-a) ihre oder seine Personalien und die Personalien des Vaters und der
-Mutter;
+a) ihre oder seine Personalien und die Personalien des Vaters und der Mutter;
 b) das Geburtsdatum und den Geburtsort;
 c) die Staatsangehörigkeit;
 d) den Zivilstand;
@@ -408,18 +415,22 @@ k) die Verwaltungsgebühren.
 Der Dekretsentwurf enthält für jede Bewerberin und jeden Bewerber folgende Angaben:
 a) die Personalien;
 b) die Staatsangehörigkeit;
-c) den Wohnsitz;
-d) das Geburtsdatum und den Geburtsort;
-e) den Zivilstand;
-f)
-das Gemeindebürgerrecht;
-g) die Namen der in das Einbürgerungsgesuch einbezogenen Personen.
-
+c) die Wohnsitzgemeinde;
 9
 
 114.1.11
 
 Freiburgisches Bürgerrecht – R
+
+d)
+e)
+f)
+g)
+
+das Geburtsdatum und das Land, in dem die Bewerberin oder der Bewerber geboren wurde;
+den Zivilstand;
+das Gemeindebürgerrecht;
+die Namen der in das Einbürgerungsgesuch einbezogenen Personen.
 
 Art. 19
 Einbürgerungsdokument (Art. 25 BRG)
@@ -436,13 +447,13 @@ Art. 20
 Wiederaufnahme von Schweizerinnen und Schweizern in das
 freiburgische Bürgerrecht (Art. 29 ff. BRG)
 1
-Schweizerinnen und Schweizer, die um Wiederaufnahme in das freiburgische Bürgerrecht ersuchen, reichen ihr Gesuch grundsätzlich auf dem ent sprechenden amtlichen Formular ein und legen ihm folgende Unterlagen
-bei:
+Schweizerinnen und Schweizer, die um Wiederaufnahme in das freiburgische Bürgerrecht ersuchen, reichen ihr Gesuch grundsätzlich auf dem entsprechenden amtlichen Formular ein und legen ihm folgende Unterlagen bei:
 a) eine Zivilstandsurkunde, die das frühere freiburgische Bürgerrecht und
 das heutige Schweizer Bürgerrecht belegt (Geburtsschein, Eheschein,
 Personenstandsausweis oder Familienausweis);
 b) eine Kopie des Passes oder der Identitätskarte;
-c) ein Schreiben, in dem sie die Beweggründe für die Wiedereinbürgerung darlegen.
+c) ein Schreiben, in dem sie die Beweggründe für die Wiedereinbürgerung
+darlegen.
 Art. 21
 Entlassung aus dem freiburgischen Bürgerrecht (Art. 37 BRG)
 1
@@ -455,17 +466,16 @@ eine Zivilstandsurkunde, die ihr freiburgisches und ihr Schweizer Bürgerrecht b
 Art. 22
 Entlassung aus dem Gemeindebürgerrecht (Art. 46 ff. BRG)
 1
-Wer aus einem oder mehreren Bürgerrechten freiburgischer Gemeinden
-entlassen werden möchte, reicht die Verzichtserklärung grundsätzlich auf
-dem entsprechenden amtlichen Formular ein.
-2
-Der Verzichtserklärung muss ein Familienausweis oder ein Personenstandsausweis beigelegt werden.
-
+Wer aus einem oder mehreren Bürgerrechten freiburgischer Gemeinden entlassen werden möchte, reicht die Verzichtserklärung grundsätzlich auf dem
+entsprechenden amtlichen Formular ein.
 10
 
 114.1.11
 
 Freiburgisches Bürgerrecht – R
+
+Der Verzichtserklärung muss ein Familienausweis oder ein Personenstandsausweis beigelegt werden.
+2
 
 Art. 23
 Mitteilungen
@@ -477,9 +487,8 @@ b) dem Amt für Bevölkerung und Migration;
 c) der Wohnsitzgemeinde;
 d) den zuständigen Zivilstandsbehörden.
 2
-Die Entscheide der Gemeindebehörde über die Aufnahme in das Gemein debürgerrecht oder die Entlassung aus dem Gemeindebürgerrecht werden
-dem Amt mitgeteilt; dieses nimmt im informatisierten Zivilstandsregister
-die nötigen Nachführungen vor.
+Die Entscheide der Gemeindebehörde über die Aufnahme in das Gemeindebürgerrecht oder die Entlassung aus dem Gemeindebürgerrecht werden dem
+Amt mitgeteilt; dieses nimmt im informatisierten Zivilstandsregister die nötigen Nachführungen vor.
 3
 Erhält das Amt einen Entscheid der Bundesbehörde über eine erleichterte
 Einbürgerung, eine Wiedereinbürgerung, eine Aufhebung oder einen Entzug
@@ -497,19 +506,6 @@ Art. 25
 Inkrafttreten
 1
 Dieses Reglement wird rückwirkend auf 1. Januar 2018 in Kraft gesetzt.
-A1
-
-ANHANG 1 – Tarif der Gebühren (Art. 16)
-
-Art. A1-1
-1
-Gemäss Artikel 16 BRR werden in Anwendung des Gesetzes über das frei burgische Bürgerrecht folgende Verwaltungsgebühren erhoben:
-a) Ordentliche Einbürgerung von Ausländerinnen und Ausländern und
-Schweizerinnen und Schweizern
-1.
-Einreichung des Gesuchs, Vorprüfung und Erstellung des Dossiers: Fr. 100–250
-2.
-Unzulässigkeitsentscheid: Fr. 50
 
 11
 
@@ -517,61 +513,73 @@ Unzulässigkeitsentscheid: Fr. 50
 
 Freiburgisches Bürgerrecht – R
 
+A1
+
+ANHANG 1 – Tarif der Gebühren (Art. 16)
+
+Art. A1-1
+1
+In Anwendung des Gesetzes über das freiburgische Bürgerrecht werden folgende Verwaltungsgebühren erhoben:
+a) Ordentliche Einbürgerung von Ausländerinnen und Ausländern und
+Schweizerinnen und Schweizern
+1.
+Einreichung des Gesuchs, Vorprüfung und Erstellung des Dossiers: Fr. 100–250
+2.
+Unzulässigkeitsentscheid: Fr. 50
 3.
-4.
-5.
-6.
-7.
-8.
-
-b)
-c)
-d)
-e)
-f)
-
 Nichteintretensentscheid: Fr. 80–150
-Erstellung des Erhebungsberichts: Fr. 150–250
-Zusätzliche Erhebung: Fr. 50–200
-Überprüfung der Zivilstandsangaben: Fr. 50–150
-Überweisung des Dossiers an die Gemeinde: Fr. 50–100
-Stellungnahme des Kantons und Überweisung des Dossiers an
-das Staatssekretariat für Migration: Fr. 100–200
+4.
+Erstellung des Erhebungsberichts: Fr. 150–200 pro Person
+5.
+Zusätzliche Erhebung: Fr. 50–200 pro Person
+6.
+Überprüfung der Zivilstandsangaben im Sinne von Anhang 2 Ziff.
+8 ZStGV: Fr. 75 pro halbe Stunde
+7.
+Überweisung des Dossiers an die Gemeinde: Fr. 60
+8.
+Stellungnahme des Kantons und Überweisung des Dossiers an das
+Staatssekretariat für Migration: Fr. 100–200
 9.
 Dekretsentwurf und damit verbundene Arbeiten, Erstellung des
 Dossiers für die Überweisung an den Staatsrat und an die Einbürgerungskommission des Grossen Rates: Fr. 50
-10. Prüfung des Dossiers und Anhörung durch die Einbürgerungskommission des Grossen Rates: Fr. 100–200
-11. Abschluss des Einbürgerungsverfahrens, Registrierung in der Datenbank Infostar, Ausstellung des Einbürgerungsdokuments:
-Fr. 80–100
-12. Pauschalbetrag für Postsendungen, Telefonanrufe, Faxe, Nichterscheinen auf eine Vorladung ohne vorgängige Benachrichtigung
-usw.: Fr. 20–50
+10. Prüfung des Dossiers durch die Einbürgerungskommission des
+Grossen Rates: Fr. 100–200 pro Person
+11. Abschluss des Einbürgerungsverfahrens, Registrierung in der Datenbank Infostar, Ausstellung des Einbürgerungsdokuments: Fr.
+100
+12. Pauschalbetrag für Postsendungen, Telefonanrufe, Telefaxe,
+Nichterscheinen auf eine Vorladung ohne vorgängige Benachrichtigung usw.: Fr. 30
 13. vom Amt für institutionelle Angelegenheiten, Einbürgerungen
 und Zivilstandswesen durchgeführter Staatskundekurs: Fr. 30–50
-14. Anhörung, Feststellung eines besonderen Sachverhalts, besondere juristische Analyse: Fr. 150/Stunde
-Wiederaufnahme von Schweizerinnen und Schweizern in das freiburgische Bürgerrecht: Fr. 100–200
-Entlassung aus dem freiburgischen Bürgerrecht in Verbindung mit der
+14. Anhörung, Feststellung eines besonderen Sachverhalts, besondere
+juristische Analyse: Fr. 150 pro angebrochene Stunde
+b) Wiederaufnahme von Schweizerinnen und Schweizern in das freiburgische Bürgerrecht: Fr. 100–200
+c) Entlassung aus dem freiburgischen Bürgerrecht in Verbindung mit der
 Entlassung aus dem Schweizer Bürgerrecht: Fr. 100–250
-Entlassung von Schweizerinnen und Schweizern aus dem freiburgischen Bürgerrecht: Fr. 50–100
-Feststellungsverfahren: Fr. 100–300
-Erklärungen und Verschiedenes
-1.
-Ausstellung einer Bestätigung des Bürgerrechts, einer Bestätigung über eine laufende Einbürgerung usw.: Fr. 10–25
-2.
-Ausfertigung von beglaubigten Abschriften und von Auszügen
-aus dem Protokoll: Fr. 3–5
-3.
-Fotokopie, pro A4-Seite: Fr. 0.50
-
 12
 
 114.1.11
 
 Freiburgisches Bürgerrecht – R
 
-4.
+d)
+e)
+f)
 
+Entlassung von Schweizerinnen und Schweizern aus dem freiburgischen Bürgerrecht: Fr. 50–100
+Feststellungsverfahren: Fr. 100–300
+Erklärungen und Verschiedenes
+1.
+Ausstellung einer Bestätigung des Bürgerrechts, einer Bestätigung
+über eine laufende Einbürgerung usw.: Fr. 10–25
+2.
+Ausfertigung von beglaubigten Abschriften und von Auszügen
+aus dem Protokoll: Fr. 3–5
+3.
+Fotokopie, pro A4-Seite: Fr. 0.50
+4.
 Massnahmen des Amts für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen zugunsten von Privaten und
-Rechtsgutachten: Fr. 150/Stunde
+Rechtsgutachten: Fr. 150 pro angebrochene Stunde
 
 13
 
@@ -582,38 +590,295 @@ Freiburgisches Bürgerrecht – R
 Beschluss
 19.03.2018
 10.12.2018
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
 
 Berührtes Element
 Erlass
 Art. 11a
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, j)
+Art. 8a
+Art. 9 Abs. 2
+Art. 15
+Art. 18 Abs. 4, c)
+Art. 18 Abs. 4, d)
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1, a),
+4.
+Art. A1-1 Abs. 1, a),
+5.
+Art. A1-1 Abs. 1, a),
+6.
+Art. A1-1 Abs. 1, a),
+7.
+Art. A1-1 Abs. 1, a),
+10.
+Art. A1-1 Abs. 1, a),
+11.
+Art. A1-1 Abs. 1, a),
+12.
+Art. A1-1 Abs. 1, a),
+14.
+Art. A1-1 Abs. 1, f),
+4.
 
 Änderungstyp
 Grunderlass
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2018
-2018_018
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2018_018
 2018_114
+2021_135
+2021_135
+2021_135
+2021_135
+2021_135
+2021_135
+2021_135
+2021_135
+2021_135
+
+geändert
+
+01.01.2022
+
+2021_135
+
+geändert
+
+01.01.2022
+
+2021_135
+
+geändert
+
+01.01.2022
+
+2021_135
+
+geändert
+
+01.01.2022
+
+2021_135
+
+geändert
+
+01.01.2022
+
+2021_135
+
+geändert
+
+01.01.2022
+
+2021_135
+
+geändert
+
+01.01.2022
+
+2021_135
+
+geändert
+
+01.01.2022
+
+2021_135
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, j)
+Art. 8a
+Art. 9 Abs. 2
 Art. 11a
+Art. 15
+Art. 18 Abs. 4, c)
+Art. 18 Abs. 4, d)
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1, a),
+4.
+Art. A1-1 Abs. 1, a),
+5.
+Art. A1-1 Abs. 1, a),
+6.
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 19.03.2018
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
 10.12.2018
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+03.11.2021
+
+Inkrafttreten
+01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2018_018
+2021_135
+2021_135
+2021_135
+2021_135
+2018_114
+2021_135
+2021_135
+2021_135
+2021_135
+2021_135
+
+geändert
+
+03.11.2021
+
+01.01.2022
+
+2021_135
+
+geändert
+
+03.11.2021
+
+01.01.2022
+
+2021_135
 
 14
 
+114.1.11
+
+Freiburgisches Bürgerrecht – R
+Berührtes Element
+Art. A1-1 Abs. 1, a),
+7.
+Art. A1-1 Abs. 1, a),
+10.
+Art. A1-1 Abs. 1, a),
+11.
+Art. A1-1 Abs. 1, a),
+12.
+Art. A1-1 Abs. 1, a),
+14.
+Art. A1-1 Abs. 1, f),
+4.
+
+Änderungstyp
+geändert
+
+Beschluss
+03.11.2021
+
 Inkrafttreten Quelle (ASF seit 2002)
-01.01.2018
-2018_018
-01.01.2019
-2018_114
+01.01.2022
+2021_135
+
+geändert
+
+03.11.2021
+
+01.01.2022
+
+2021_135
+
+geändert
+
+03.11.2021
+
+01.01.2022
+
+2021_135
+
+geändert
+
+03.11.2021
+
+01.01.2022
+
+2021_135
+
+geändert
+
+03.11.2021
+
+01.01.2022
+
+2021_135
+
+geändert
+
+03.11.2021
+
+01.01.2022
+
+2021_135
+
+15
