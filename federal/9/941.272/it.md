@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Ordinanza del 21 novembre 2012 sull'Istituto federale di metrologia (OIFM)"
 short: "OIFM"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2012-832-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-832-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’Istituto federale di metrologia
 
 (OIFM)
 
-del 21 novembre 2012 (Stato 1° gennaio 2021)
+del 21 novembre 2012 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -50,11 +50,11 @@ L’Istituto federale di metrologia (METAS) è iscritto nel registro di commerci
 Il METAS svolge i seguenti compiti conferitigli dietro compenso:[^5]
 
 - a. effettua la manutenzione della Rete di misurazione idrologica della Svizzera per l’Ufficio federale dell’ambiente;
-- b. fornisce prestazioni tecnico-scientifiche per l’Amministrazione federale delle dogane; effettua in particolare analisi chimiche;
-- c.[^6] fornisce prestazioni tecnico-scientifiche per l’Ufficio federale della sicurezza alimentare e di veterinaria; fatto salvo l’articolo 60 dell’ordinanza del 27 maggio 2020[^7] sull’esecuzione della legislazione sulle derrate alimentari, funge in particolare da laboratorio nazionale di riferimento secondo l’articolo 43 della legge del 20 giugno 2014[^8] sulle derrate alimentari;
+- b. fornisce prestazioni tecnico-scientifiche per l’Ufficio federale della dogana e della sicurezza dei confini[^6]; effettua in particolare analisi chimiche;
+- c.[^7] fornisce prestazioni tecnico-scientifiche per l’Ufficio federale della sicurezza alimentare e di veterinaria; fatto salvo l’articolo 60 dell’ordinanza del 27 maggio 2020[^8] sull’esecuzione della legislazione sulle derrate alimentari, funge in particolare da laboratorio nazionale di riferimento secondo l’articolo 43 della legge del 20 giugno 2014[^9] sulle derrate alimentari;
 - d. fornisce prestazioni tecnico-scientifiche per l’Ufficio federale della sanità pubblica; effettua in particolare analisi chimiche;
-- e.[^9] mette esperti a disposizione del Servizio di accreditamento svizzero della Segreteria di Stato dell’economia;
-- f.[^10] fornisce servizi scientifici e tecnici all’Ufficio federale delle strade; svolge in particolare attività di ricerca e sviluppo per metodi di misurazione di applicazione pratica nella circolazione stradale.
+- e.[^10] mette esperti a disposizione del Servizio di accreditamento svizzero della Segreteria di Stato dell’economia;
+- f.[^11] fornisce servizi scientifici e tecnici all’Ufficio federale delle strade; svolge in particolare attività di ricerca e sviluppo per metodi di misurazione di applicazione pratica nella circolazione stradale.
 
 <sup>2</sup> La collaborazione è disciplinata in contratti di diritto pubblico.
 
@@ -62,7 +62,7 @@ Il METAS svolge i seguenti compiti conferitigli dietro compenso:[^5]
 
 <sup>1</sup> Dopo aver consultato il Consiglio dell’Istituto, il METAS può incaricare persone di diritto pubblico o privato (istituti designati) di adempiere i compiti di cui all’articolo 3 capoverso 2 lettere a–d LIFM.
 
-<sup>2</sup> L’istituto designato deve garantire il perfetto adempimento dei compiti. In merito ai compiti previsti nell’articolo 3 capoverso 2 lettere a e b LIFM deve in particolare soddisfare i requisiti dell’«Arrangement de reconnaissance mutuelle des étalons nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires nationaux de métrologie» del 14 ottobre 1999, riveduto nell’ottobre 2003[^11].
+<sup>2</sup> L’istituto designato deve garantire il perfetto adempimento dei compiti. In merito ai compiti previsti nell’articolo 3 capoverso 2 lettere a e b LIFM deve in particolare soddisfare i requisiti dell’«Arrangement de reconnaissance mutuelle des étalons nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires nationaux de métrologie» del 14 ottobre 1999, riveduto nell’ottobre 2003[^12].
 
 <sup>3</sup>
 
@@ -95,7 +95,7 @@ Le indennità dei membri del Consiglio dell’Istituto ammontano a:
 
 ###### Art. 6 Rapporti di lavoro del direttore
 
-<sup>1</sup> Il contratto di lavoro concluso con il direttore del METAS prevede che la cessazione della collaborazione proficua con il capo del Dipartimento federale di giustizia e polizia costituisce motivo di disdetta ordinaria per il venir meno di una condizione di assunzione legale o contrattuale conformemente alla legge del 24 marzo 2000[^12] sul personale federale (LPers).
+<sup>1</sup> Il contratto di lavoro concluso con il direttore del METAS prevede che la cessazione della collaborazione proficua con il capo del Dipartimento federale di giustizia e polizia costituisce motivo di disdetta ordinaria per il venir meno di una condizione di assunzione legale o contrattuale conformemente alla legge del 24 marzo 2000[^13] sul personale federale (LPers).
 
 <sup>2</sup> In caso di disdetta secondo il capoverso 1, il direttore ha diritto a un’indennità corrispondente a un anno di stipendio.
 
@@ -109,7 +109,7 @@ Non viene versata alcuna indennità al direttore che:
 
 <sup>4</sup> Il direttore che è assunto da uno dei datori di lavoro giusta l’articolo 3 LPers entro un anno dalla risoluzione del rapporto di lavoro con il METAS deve restituire l’indennità al METAS in proporzione al numero di mesi di assunzione nell’anno in questione presso il nuovo datore di lavoro.
 
-###### Art. 6a[^13] Rapporto di lavoro a tempo determinato
+###### Art. 6a[^14] Rapporto di lavoro a tempo determinato
 
 Con i collaboratori impiegati in progetti finanziati con mezzi limitati nel tempo può essere concluso un rapporto di lavoro a tempo determinato la cui durata non supera cinque anni.
 
@@ -131,19 +131,20 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^14]
+...[^15]
 
 [^1]: RS 941.27
 [^2]: RS 0.941.291
 [^3]: RS 0.941.290
 [^4]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5877).
 [^5]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6347).
-[^6]: Nuovo testo giusta l’art. 117 n. 1 dell’O del 27 mag. 2020 sull’esecuzione della legislazione sulle derrate alimentari, in vigore dal 1° lug. 2020 (RU 2020 2465).
-[^7]: RS 817.042
-[^8]: RS 817.0
-[^9]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6347).
+[^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^7]: Nuovo testo giusta l’art. 117 n. 1 dell’O del 27 mag. 2020 sull’esecuzione della legislazione sulle derrate alimentari, in vigore dal 1° lug. 2020 (RU 2020 2465).
+[^8]: RS 817.042
+[^9]: RS 817.0
 [^10]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6347).
-[^11]: Il testo dell’Arrangement è consultabile in francese e in inglese presso l’Istituto federale di metrologia, Lindenweg 50, 3003 Berna -Wabern oppure sul sito Internet www.bipm.org.
-[^12]: RS 172.220.1
-[^13]: Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2143).
-[^14]: Le mod. possono essere consultate alla RU 2012 6887.
+[^11]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6347).
+[^12]: Il testo dell’Arrangement è consultabile in francese e in inglese presso l’Istituto federale di metrologia, Lindenweg 50, 3003 Berna -Wabern oppure sul sito Internet www.bipm.org.
+[^13]: RS 172.220.1
+[^14]: Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2143).
+[^15]: Le mod. possono essere consultate alla RU 2012 6887.
