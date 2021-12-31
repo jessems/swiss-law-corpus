@@ -4,8 +4,8 @@ sr: "531.215.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/315"
 title: "Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di gas naturale"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/315/20170601/it/xml/fedlex-data-admin-ch-eli-cc-2017-315-20170601-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/315/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-315-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza<br>concernente la costituzione di scorte obbligatorie<br>di gas naturale
 
-del 10 maggio 2017 (Stato 1° giugno 2017)
+del 10 maggio 2017 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 7 capoverso 1, 8 capoverso 2, 57 capoverso 1 e 60 capoverso 2 <br>della legge del 17 giugno 2016<sup>[^1]</sup> sull’approvvigionamento del Paese (LAP),
+visti gli articoli 7 capoverso 1, 8 capoverso 2, 57 capoverso 1 e 60 capoverso 2 <br>della legge del 17 giugno 2016[^1] sull’approvvigionamento del Paese (LAP),
 
 ordina:
 
@@ -64,7 +64,7 @@ Dopo aver consultato le cerchie economiche interessate, il Dipartimento federale
 
 ###### Art. 6 Collaborazione tra le autorità
 
-L’Amministrazione federale delle dogane informa l’UFAE in maniera adeguata sulla prima immissione in commercio di gas naturale.
+L’Ufficio federale della dogana e della sicurezza dei confini[^3] informa l’UFAE in maniera adeguata sulla prima immissione in commercio di gas naturale.
 
 ###### Art. 7 Controlli
 
@@ -88,7 +88,7 @@ In caso di controversie l’UFAE stabilisce mediante decisione, fondandosi sulle
 
 ###### Art. 10 Abrogazione di un altro atto normativo
 
-L’ordinanza del 20 maggio 2015[^3] concernente la costituzione di scorte obbligatorie di gas naturale è abrogata.
+L’ordinanza del 20 maggio 2015[^4] concernente la costituzione di scorte obbligatorie di gas naturale è abrogata.
 
 ###### Art. 11 Entrata in vigore
 
@@ -102,7 +102,7 @@ Allegato
 
 ## 1. Tipi di gas naturale che sottostanno all’obbligo di costituire scorte
 
-| Voce di tariffa doganale<sup>[^4]</sup> | Designazione della merce |
+| Voce di tariffa doganale<sup>[^5]</sup> | Designazione della merce |
 |---|---|
 | 2711.1190 | Gas naturale liquefatto |
 | 2711.2190 | Gas naturale allo stato gassoso |
@@ -115,5 +115,6 @@ Allegato
 
 [^1]: RS 531
 [^2]: RS 641.61
-[^3]: [RU 2015 1635]
-[^4]: RS 632.10, allegato
+[^3]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^4]: [RU 2015 1635]
+[^5]: RS 632.10, allegato
