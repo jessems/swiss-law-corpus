@@ -4,8 +4,8 @@ sr: "360.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/333"
 title: "Convention du 2 avril 2014 relative à l'exploitation nationale des centres communs de coopération policière et douanière (CCPD) de Genève et de Chiasso"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/333/20140801/fr/xml/fedlex-data-admin-ch-eli-cc-2014-333-20140801-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/333/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-333-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,9 @@ Approuvée par l’assemblée plénière de la Conférence des directrices et <b
 
 Adoptée par le Conseil fédéral le 2 avril 2014
 
-(Etat le 1<sup>er</sup> août 2014)
+(État le 1<sup>er</sup> janvier 2022)
 
-Le Conseil fédéral suisse<br>et<br>la Conférence des directrices et directeurs des départements cantonaux de justice <br>et police (CCDJP)
+Le Conseil fédéral suisse <br>et <br>la Conférence des directrices et directeurs des départements cantonaux de justice <br>et police (CCDJP)
 
 ci-après dénommés les Parties,
 
@@ -46,12 +46,12 @@ La présente convention règle l’organisation de la partie nationale des CCPD 
 
 <sup>1</sup>
 
-Les autorités de la Confédération et des cantons qui participent aux Services suisses à Genève et à Chiasso et y détachent des collaborateurs (unité chargée du détachement) sont:
+Les autorités de la Confédération et des cantons qui participent aux Services suisses à Genève et à Chiasso et y détachent des collaborateurs (unité chargée du détachement) sont[^6]:
 
 - a. l’Office fédéral de la police (fedpol);
-- b. le Secrétariat d’Etat aux migrations[^6];
+- b. le Secrétariat d’Etat aux migrations[^7];
 - c. l’Administration fédérale des douanes, représentée par le Corps des gardes-frontière (Cgfr);
-- d. les polices cantonales[^7].
+- d. les polices cantonales[^8].
 
 <sup>2</sup> Les Services suisses sont dépourvus de personnalité juridique.
 
@@ -87,12 +87,12 @@ Les personnes suivantes siègent dans chaque comité directeur:
 
 Le comité directeur est responsable de la conduite stratégique des Services suisses. Il assume les tâches suivantes:
 
-- a. représenter la Suisse au sein de l’organe binational (Suisse-France ou Suisse-Italie) conformément aux protocoles additionnels[^8] et garantir une position uniforme de la Suisse;
+- a. représenter la Suisse au sein de l’organe binational (Suisse-France ou Suisse-Italie) conformément aux protocoles additionnels[^9] et garantir une position uniforme de la Suisse;
 - b. informer de manière exhaustive et rapide les autorités concernées sur les événements ou les décisions politiques sensibles en lien avec les CCPD ou les Services suisses;
 - c. concrétiser les objectifs, effectuer les tâches et gérer l’organisation des Services suisses;
 - d. désigner le coordinateur suisse de concert avec l’unité chargée de son détachement;
 - e. valider le cahier des charges du coordinateur suisse et ses instructions de service;
-- f. approuver les règlements internes des CCPD[^9] et autoriser le coordinateur suisse à les signer;
+- f. approuver les règlements internes des CCPD[^10] et autoriser le coordinateur suisse à les signer;
 - g. approuver le rapport annuel du coordinateur suisse sur le fonctionnement du Service suisse à l’intention des autorités concernées;
 - h. servir d’intermédiaire entre le Service suisse et les autorités concernées pour les questions stratégiques;
 - i. transmettre à la Direction de fedpol une proposition de budget du CCPD;
@@ -230,7 +230,7 @@ Les rapports de travail entre l’unité chargée du détachement et le collabor
 
 ###### Art. 21 Acquisitions
 
-<sup>1</sup> Conformément à l’art. 2*c* de l’ordonnance du 11 décembre 1995 sur les marchés publics (OMP)[^10] et à la répartition des frais entre la Confédération et les cantons définie à l’art. 10, al. 1, le droit fédéral des marchés publics s’applique.
+<sup>1</sup> Conformément à l’art. 2*c* de l’ordonnance du 11 décembre 1995 sur les marchés publics (OMP)[^11] et à la répartition des frais entre la Confédération et les cantons définie à l’art. 10, al. 1, le droit fédéral des marchés publics s’applique.
 
 <sup>2</sup> Les processus et les procédures de fedpol sont déterminants en matière d’acquisition. Le Commissariat CCPD coordonne les demandes d’acquisition.
 
@@ -252,7 +252,7 @@ Les parties règlent les éventuelles divergences d’opinion sur l’exécution
 
 ###### Art. 25 Entrée en vigueur
 
-La présente convention est passée entre le Conseil fédéral et la CCDJP. Elle entre en vigueur le premier jour du deuxième mois suivant la réception de la dernière signature, mais au plus tôt avec l’entrée en vigueur de l’art. 6*a* de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^11].
+La présente convention est passée entre le Conseil fédéral et la CCDJP. Elle entre en vigueur le premier jour du deuxième mois suivant la réception de la dernière signature, mais au plus tôt avec l’entrée en vigueur de l’art. 6*a* de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^12].
 
 ###### Art. 26 Durée et dénonciation
 
@@ -263,16 +263,17 @@ La présente convention est passée entre le Conseil fédéral et la CCDJP. Elle
 | Berne, le 10 avril 2014 | Berne, le 10 avril 2014 |
 |---|---|
 | Au nom du Conseil fédéral suisse: | Conférence des directrices et directeurs des départements cantonaux <br>de justice et police: |
-| Simonetta Sommaruga,<br>Conseillère fédérale<br>Cheffe du Département fédéral <br>de justice et police | Hans-Jürg Käser,<br>Président |
+| Simonetta Sommaruga, <br>Conseillère fédérale <br>Cheffe du Département fédéral <br>de justice et police | Hans-Jürg Käser, <br>Président |
 
 [^1]: RS 0.360.349.1
 [^2]: RS 0.360.349.11
-[^3]: RS 0.360.454.1
+[^3]: [RO 2001 1525. RO 2016 3603 art. 43 ch.3] Voir actuellement: l'accord du 14 oct. 2013 (RS 0.360.454.1).
 [^4]: RS 0.360.454.11
 [^5]: RS 360
-[^6]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^7]: Cf. art. 1 de l’Ac. du 9 oct. 2007 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à la coopération transfrontalière en matière judiciaire, policière et douanière (RS 0.360.349.1) et art. 3, let. b, de l’Ac. du 10 sept. 1998 entre la Confédération suisse et la République italienne relatif à la coopération entre les autorités de police et de douane (RS 0.360.454.1).
-[^8]: Cf. art. 8, al. 2, du Prot. add. du 28 janv. 2002 à l’Ac. du 11 mai 1998 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à la coopération transfrontalière en matière judiciaire, policière et douanière (RS 0.360.349.11, ci-après PA France) et art. 7, al. 1, du Prot. du 17 sept. 2002 entre la Confédération suisse et la République italienne relatif à l’implantation de centres de coopération policière et douanière (RS 0.360.454.11, ci-après Protocole Italie).
-[^9]: Cf. art. 2, al. 5, PA France et art. 3, al. 3, Protocole Italie.
-[^10]: RS 172.056.11
-[^11]: RS 360
+[^6]: Cf. art. 1 du Prot. add. du 28 janv. 2002 à l’Ac. du 11 mai 1998 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à la coopération transfrontalière en matière judiciaire, policière et douanière (RS 0.360.349.11, ci-après PA France) et art. 2, al. 1, du Prot. du 17 sept. 2002 entre la Confédération suisse et la République italienne relatif à l’implantation de centres de coopération policière et douanière (RS 0.360.454.1, ci-après Protocole Italie).
+[^7]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Cf. art. 1 de l’Ac. du 9 oct. 2007 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à la coopération transfrontalière en matière judiciaire, policière et douanière (RS 0.360.349.1) et art. 3, let. b, de l’Ac. du 10 sept. 1998 entre la Confédération suisse et la République italienne relatif à la coopération entre les autorités de police et de douane (RS 0.360.454.1).
+[^9]: Cf. art. 8, al. 2, du PA France et art. 7, al. 1 Protocole Italie.
+[^10]: Cf. art. 2, al. 5, PA France et art. 3, al. 3, Protocole Italie.
+[^11]: RS 172.056.11
+[^12]: RS 360
