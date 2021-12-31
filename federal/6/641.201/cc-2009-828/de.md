@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 short: "MWSTV"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210301-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mehrwertsteuerverordnung
 
 (MWSTV)
 
-vom 27. November 2009 (Stand am 1. März 2021)
+vom 27. November 2009 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -40,7 +40,7 @@ Schweizerische Hochseeschiffe gelten nicht als schweizerisches Staatsgebiet im S
 
 ###### Art. 3 Unterstellungserklärung bei Einfuhr eines Gegenstands (Art. 7 Abs. 3 Bst. a MWSTG)[^2]
 
-<sup>1</sup> ...[^3]
+<sup>1</sup> …[^3]
 
 <sup>2</sup> Wird die Einfuhr aufgrund der Unterstellungserklärung im eigenen Namen vorgenommen, so gelten bei Reihengeschäften die vorangehenden Lieferungen als im Ausland und die nachfolgenden als im Inland ausgeführt.
 
@@ -191,7 +191,7 @@ Als unternehmerisch und damit steuerbar gelten Leistungen eines Gemeinwesens, di
 - 3. Beförderung von Gegenständen und Personen;
 - 4. Dienstleistungen in Häfen und auf Flughäfen;
 - 5. Lieferung von zum Verkauf bestimmten neuen Fertigwaren;
-- 6.[^16] ...
+- 6.[^16] …
 - 7. Veranstaltung von Messen und Ausstellungen mit gewerblichem Charakter;
 - 8. Betrieb von Sportanlagen wie Badeanstalten und Kunsteisbahnen;
 - 9. Lagerhaltung;
@@ -218,7 +218,7 @@ Eine einheitliche Leitung liegt vor, wenn durch Stimmenmehrheit, Vertrag oder au
 
 <sup>2</sup> Versicherungsvertreter und Versicherungsvertreterinnen können Mitglieder einer Gruppe sein.
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> …[^18]
 
 ###### Art. 17 Gruppenbildung (Art. 13 MWSTG)
 
@@ -398,7 +398,7 @@ Als Angehörige von Heil- und Pflegeberufen im Sinn von Artikel 21 Absatz 2 Ziff
 
 ###### Art. 36 Kulturelle Leistungen (Art. 21 Abs. 2 Ziff. 14 und 16 MWSTG)
 
-<sup>1</sup> ...[^27]
+<sup>1</sup> …[^27]
 
 <sup>2</sup> Als Urheber und Urheberinnen im Sinn von Artikel 21 Absatz 2 Ziffer 16 MWSTG gelten Urheber und Urheberinnen von Werken nach den Artikeln 2 und 3 URG, soweit sie kulturelle Dienstleistungen und Lieferungen erbringen.
 
@@ -1055,7 +1055,7 @@ Wird ein unbeweglicher Gegenstand nicht mehr im Rahmen der unternehmerischen Tä
 
 Leistungen an eng verbundene Personen sind, unter Vorbehalt von Artikel 93, bei der Abrechnung mit Saldosteuersätzen wie folgt zu behandeln:
 
-- a. und b.[^76] ...
+- a. und b.[^76] …
 - c.[^77] Gegenstände und Dienstleistungen sind zum bezahlten Entgelt, mindestens aber zum Wert, der unter unabhängigen Dritten vereinbart würde, mit dem bewilligten Saldosteuersatz abzurechnen.
 - d. Wird mit zwei Saldosteuersätzen abgerechnet und kann die Leistung nicht einer Tätigkeit zugeordnet werden, so kommt der höhere Satz zur Anwendung.
 
@@ -1213,13 +1213,13 @@ Aus der Kostenkalkulation müssen ersichtlich sein:
 
 <sup>3</sup> Kostenbestandteile, die den einzelnen Leistungen nicht vollständig zugeordnet werden können, wie Gemeinkosten, Gewinn oder Beförderungskosten, sind wertanteilig auf die einzelnen Leistungen aufzuteilen.
 
-<sup>4</sup> Die Eidgenössische Zollverwaltung (EZV) kann im Einzelfall zur Überprüfung der Kalkulation weitere Unterlagen einfordern.
+<sup>4</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^89] kann im Einzelfall zur Überprüfung der Kalkulation weitere Unterlagen einfordern.
 
 ###### Art. 113 Befreiung von der Einfuhrsteuer (Art. 53 Abs. 2 und 107 Abs. 2 MWSTG)
 
 Von der Einfuhrsteuer sind befreit:
 
-- a. Gegenstände für Staatsoberhäupter sowie für diplomatische, konsularische und internationale Stellen und deren Mitglieder, die nach Artikel 6 der Zollverordnung vom 1. November 2006[^89] (ZV) zollfrei sind;
+- a. Gegenstände für Staatsoberhäupter sowie für diplomatische, konsularische und internationale Stellen und deren Mitglieder, die nach Artikel 6 der Zollverordnung vom 1. November 2006[^90] (ZV) zollfrei sind;
 - b. Särge, Urnen und Trauerschmuck, die nach Artikel 7 ZV zollfrei sind;
 - c. Ehrenpreise, Erinnerungszeichen und Ehrengaben, die nach Artikel 8 ZV zollfrei sind;
 - d. Speisewagenvorräte, die nach Artikel 10 ZV zollfrei sind;
@@ -1229,9 +1229,9 @@ Von der Einfuhrsteuer sind befreit:
 
 ## 2. Kapitel: Bestimmung und Sicherstellung der Einfuhrsteuerschuld
 
-###### Art. 114 Sicherheit bei Bezahlung der Steuer über das zentralisierte <br>Abrechnungsverfahren der EZV (Art. 56 Abs. 3 MWSTG)
+###### Art. 114 Sicherheit bei Bezahlung der Steuer über das zentralisierte <br>Abrechnungsverfahren des BAZG (Art. 56 Abs. 3 MWSTG)
 
-Wird die Steuer über das zentralisierte Abrechnungsverfahren (ZAZ) bezahlt, so kann die EZV aufgrund ihrer Risikobeurteilung eine pauschale Sicherheit verlangen. Diese berechnet sich wie folgt:
+Wird die Steuer über das zentralisierte Abrechnungsverfahren (ZAZ) bezahlt, so kann das BAZG aufgrund seiner Risikobeurteilung eine pauschale Sicherheit verlangen. Diese berechnet sich wie folgt:
 
 - a. mindestens 20 Prozent der innerhalb einer Periode von 60 Tagen aufgelaufenen Steuer, sofern der Importeur oder die Importeurin bei der ESTV als steuerpflichtige Person eingetragen ist und die Bedingungen des ZAZ eingehalten werden;
 - b. 100 Prozent der innerhalb einer Periode von 60 Tagen aufgelaufenen Steuer, sofern der Importeur oder die Importeurin bei der ESTV nicht als steuerpflichtige Person eingetragen ist oder die Bedingungen des ZAZ nicht eingehalten werden.
@@ -1240,10 +1240,10 @@ Wird die Steuer über das zentralisierte Abrechnungsverfahren (ZAZ) bezahlt, so 
 
 <sup>1</sup>
 
-Die Höhe der Sicherheit beträgt bei bedingt entstandenen Steuerforderungen oder in Fällen, in denen Zahlungserleichterungen nach Artikel 76 Absatz 1 ZG[^90] gewährt werden:
+Die Höhe der Sicherheit beträgt bei bedingt entstandenen Steuerforderungen oder in Fällen, in denen Zahlungserleichterungen nach Artikel 76 Absatz 1 ZG[^91] gewährt werden:
 
 - a. 100 Prozent bei der Lagerung von Massengütern;
-- a<sup>bis</sup>.[^91] höchstens 10 Prozent für den nach Artikel 42*a* ZG zugelassenen Wirtschaftsbeteiligten («Authorised Economic Operator», AEO);
+- a<sup>bis</sup>.[^92] höchstens 10 Prozent für den nach Artikel 42*a* ZG zugelassenen Wirtschaftsbeteiligten («Authorised Economic Operator», AEO);
 - b. mindestens 25 Prozent in den übrigen Fällen.
 
 <sup>2</sup> Bei internationalen Transiten richtet sich die Höhe der Sicherheit nach den völkerrechtlichen Verträgen.
@@ -1261,7 +1261,7 @@ Die Meldung einer nachträglichen Anpassung der Entgelte muss folgende Informati
 
 <sup>2</sup> Für die Ermittlung der Entgeltsanpassung herangezogene Preis- oder Wertangaben in ausländischer Währung sind nach dem durchschnittlichen Devisenkurs (Verkauf) der Periode in Schweizerfranken umzurechnen.
 
-<sup>3</sup> Die EZV kann im Einzelfall zur Bestimmung der Einfuhrsteuerschuld weitere Unterlagen einfordern.
+<sup>3</sup> Das BAZG kann im Einzelfall zur Bestimmung der Einfuhrsteuerschuld weitere Unterlagen einfordern.
 
 ## 3. Kapitel: Verlagerung der Steuerentrichtung
 
@@ -1269,11 +1269,11 @@ Die Meldung einer nachträglichen Anpassung der Entgelte muss folgende Informati
 
 <sup>1</sup> Wer Steuern im Verlagerungsverfahren entrichten will, bedarf einer Bewilligung der ESTV.
 
-<sup>2</sup> Bestehen Zweifel darüber, ob die Voraussetzungen für die Verlagerung der Einfuhrsteuer erfüllt sind, so erhebt die EZV die Steuer.
+<sup>2</sup> Bestehen Zweifel darüber, ob die Voraussetzungen für die Verlagerung der Einfuhrsteuer erfüllt sind, so erhebt das BAZG die Steuer.
 
 <sup>3</sup> Die Verjährung der verlagerten Einfuhrsteuerschuld richtet sich nach Artikel 42 MWSTG.
 
-<sup>4</sup> Die ESTV regelt den Vollzug im Einvernehmen mit der EZV.
+<sup>4</sup> Die ESTV regelt den Vollzug im Einvernehmen mit dem BAZG.
 
 ###### Art. 118 Bewilligungsvoraussetzungen (Art. 63 MWSTG)
 
@@ -1284,7 +1284,7 @@ Die Bewilligung wird erteilt, wenn die steuerpflichtige Person:
 - a. die Mehrwertsteuer nach der effektiven Methode abrechnet;
 - b. im Rahmen ihrer unternehmerischen Tätigkeit regelmässig Gegenstände importiert und exportiert;
 - c. über diese Gegenstände eine detaillierte Einfuhr-, Lager- und Ausfuhrkontrolle führt;
-- d.[^92] in ihren periodischen Steuerabrechnungen mit der ESTV regelmässig Vorsteuerüberschüsse aus Ein- und Ausfuhren von Gegenständen nach Buchstabe b von mehr als 10 000 Franken pro Jahr ausweist, die aus der Entrichtung der Einfuhrsteuer an die EZV herrühren; und
+- d.[^93] in ihren periodischen Steuerabrechnungen mit der ESTV regelmässig Vorsteuerüberschüsse aus Ein- und Ausfuhren von Gegenständen nach Buchstabe b von mehr als 10 000 Franken pro Jahr ausweist, die aus der Entrichtung der Einfuhrsteuer an das BAZG herrühren; und
 - e. Gewähr bietet für einen ordnungsgemässen Ablauf des Verfahrens.
 
 <sup>2</sup> Die Erteilung oder Aufrechterhaltung der Bewilligung kann von der Leistung von Sicherheiten in Höhe der mutmasslichen Ansprüche abhängig gemacht werden.
@@ -1305,19 +1305,19 @@ Für die Bewilligung nach Artikel 63 Absatz 2 MWSTG gelten die Artikel 118–120
 
 ## 1. Kapitel: Rechte und Pflichten der steuerpflichtigen Person
 
-### 1. Abschnitt:[^93] Verzicht auf die Anmeldung als steuerpflichtige Person (Art. 66 Abs. 1 MWSTG)
+### 1. Abschnitt:[^94] Verzicht auf die Anmeldung als steuerpflichtige Person (Art. 66 Abs. 1 MWSTG)
 
 ###### Art. 121a
 
 Unternehmen, die im Inland ausschliesslich von der Steuer ausgenommene Leistungen erbringen, können auf die Anmeldung bei der ESTV als steuerpflichtige Person verzichten. Bei Unternehmen ohne Sitz, Wohnsitz oder Betriebsstätte im Inland gilt dies auch, wenn sie zudem Leistungen erbringen, für die sie nach Artikel 10 Absatz 2 Buchstabe b MWSTG von der Steuerpflicht befreit sind.
 
-### 1a. Abschnitt: Papierlose Belege (Art. 70 Abs. 4 MWSTG)[^94]
+### 1a. Abschnitt: Papierlose Belege (Art. 70 Abs. 4 MWSTG)[^95]
 
-###### Art. 122[^95]
+###### Art. 122[^96]
 
-Für die Übermittlung und Aufbewahrung papierloser Belege gelten die Artikel 957–958*f* des Obligationenrechts[^96] und die Geschäftsbücherverordnung vom 24. April 2002[^97].
+Für die Übermittlung und Aufbewahrung papierloser Belege gelten die Artikel 957–958*f* des Obligationenrechts[^97] und die Geschäftsbücherverordnung vom 24. April 2002[^98].
 
-###### Art. 123–125[^98]
+###### Art. 123–125[^99]
 
 ### 2. Abschnitt: Abrechnung
 
@@ -1332,7 +1332,7 @@ Bei der effektiven Abrechnungsmethode muss die steuerpflichtige Person für die 
   - 1. besteuerte Leistungen, aufgeteilt nach Steuersätzen,
   - 2. Leistungen, die nach Artikel 22 MWSTG freiwillig versteuert werden (Option),
   - 3. Leistungen, die nach Artikel 23 MWSTG von der Steuer befreit sind,
-  - 4. Leistungen an Begünstigte nach Artikel 2 GSG[^99], die nach Artikel 143 dieser Verordnung von der Mehrwertsteuer befreit sind,
+  - 4. Leistungen an Begünstigte nach Artikel 2 GSG[^100], die nach Artikel 143 dieser Verordnung von der Mehrwertsteuer befreit sind,
   - 5. Leistungen, für die das Meldeverfahren nach Artikel 38 MWSTG angewendet wurde,
   - 6. Leistungen, die nach Artikel 21 MWSTG von der Steuer ausgenommen sind;
 - b. Minderungen des Entgelts bei Abrechnung nach vereinbarten Entgelten, soweit sie nicht in einer anderen Position berücksichtigt sind;
@@ -1366,7 +1366,7 @@ Bei der Saldosteuersatz- und der Pauschalsteuersatzmethode muss die steuerpflich
   das Total aller der Inlandsteuer unterliegenden Entgelte; dieses umfasst namentlich die Entgelte für:
   - 1. besteuerte Leistungen, aufgeteilt nach Saldosteuersätzen beziehungsweise Pauschalsteuersätzen,
   - 2. Leistungen, die nach Artikel 23 MWSTG von der Steuer befreit sind,
-  - 3. Leistungen an Begünstigte nach Artikel 2 GSG[^100], die nach Artikel 143 dieser Verordnung von der Mehrwertsteuer befreit sind,
+  - 3. Leistungen an Begünstigte nach Artikel 2 GSG[^101], die nach Artikel 143 dieser Verordnung von der Mehrwertsteuer befreit sind,
   - 4. Leistungen, für die das Meldeverfahren nach Artikel 38 MWSTG angewendet wurde,
   - 5. Leistungen, die nach Artikel 21 MWSTG von der Steuer ausgenommen sind;
 - b. Minderungen des Entgelts bei Abrechnung nach vereinbarten Entgelten, soweit sie nicht in einer anderen Position berücksichtigt sind;
@@ -1428,9 +1428,9 @@ Die Auskunftspflicht von Drittpersonen nach Artikel 73 Absatz 2 Buchstabe c MWST
 
 ## 3. Kapitel: Rechte und Pflichten der Behörden
 
-### 1. Abschnitt: Datenschutz[^101]
+### 1. Abschnitt: Datenschutz[^102]
 
-###### Art. 131[^102] Datenschutzberatung (Art. 76 Abs. 1 MWSTG)
+###### Art. 131[^103] Datenschutzberatung (Art. 76 Abs. 1 MWSTG)
 
 <sup>1</sup> Die ESTV bezeichnet eine für die Datenschutz- und Datensicherheitsberatung verantwortliche Person.
 
@@ -1438,62 +1438,62 @@ Die Auskunftspflicht von Drittpersonen nach Artikel 73 Absatz 2 Buchstabe c MWST
 
 <sup>3</sup> Sie sorgt ausserdem dafür, dass regelmässige Kontrollen betreffend die Richtigkeit und die vollständige Übertragung der erhobenen Daten auf Datenträger stattfinden.
 
-###### Art. 132 Datenbearbeitung (Art. 76 Abs. 1 und 76a Abs. 1 und 2 MWSTG)[^103]
+###### Art. 132 Datenbearbeitung (Art. 76 Abs. 1 und 76a Abs. 1 und 2 MWSTG)[^104]
 
 <sup>1</sup> Die Bearbeitung von Daten erfolgt im Rahmen der Erfüllung der gesetzlich vorgeschriebenen Aufgaben ausschliesslich durch Mitarbeitende der ESTV oder durch von der ESTV kontrolliertes Fachpersonal.
 
-<sup>2</sup> Die ESTV kann Daten, die sie selbst erhebt oder zusammenstellt oder von Verfahrensbeteiligten, Drittpersonen oder Behörden erhält, in elektronischer oder anderer Form bearbeiten.[^104]
+<sup>2</sup> Die ESTV kann Daten, die sie selbst erhebt oder zusammenstellt oder von Verfahrensbeteiligten, Drittpersonen oder Behörden erhält, in elektronischer oder anderer Form bearbeiten.[^105]
 
-<sup>3</sup> ...[^105]
+<sup>3</sup> …[^106]
 
-###### Art. 133[^106] Verantwortlichkeit für das Informationssystem (Art. 76a Abs. 1 und 76d Bst. a MWSTG)
+###### Art. 133[^107] Verantwortlichkeit für das Informationssystem (Art. 76a Abs. 1 und 76d Bst. a MWSTG)
 
 Die ESTV ist verantwortlich für den sicheren Betrieb und den Unterhalt des Informationssystems und die Rechtmässigkeit der Datenbearbeitung.
 
-###### Art. 134[^107] Datenkategorien (Art. 76a Abs. 1 und 3 sowie 76d Bst. b und c MWSTG)
+###### Art. 134[^108] Datenkategorien (Art. 76a Abs. 1 und 3 sowie 76d Bst. b und c MWSTG)
 
 Die Daten, welche die ESTV nach Artikel 76*a* Absatz 3 MWSTG bearbeiten kann, sind die folgenden:
 
-- a. Angaben über die Identität von Personen: insbesondere Namen, Rechtsform, Handelsregistereintrag, Geburtsdatum oder Gründungszeitpunkt, Adresse, Wohn- und Geschäftssitz, Telekommunikationsnummern, E-Mail-Adresse, Heimatort, Bankverbindung, rechtlicher Vertreter oder rechtliche Vertreterin, AHV-Versichertennummer;
+- a. Angaben über die Identität von Personen: insbesondere Namen, Rechtsform, Handelsregistereintrag, Geburtsdatum oder Gründungszeitpunkt, Adresse, Wohn- und Geschäftssitz, Telekommunikationsnummern, E-Mail-Adresse, Heimatort, Bankverbindung, rechtlicher Vertreter oder rechtliche Vertreterin, AHV-Nummer[^109];
 - b. Angaben über die wirtschaftlichen Tätigkeiten: Art der Geschäftstätigkeit, erzielte oder voraussichtliche Umsätze, Eintragungs- und Löschungszeitpunkt, Ort der Leistungserbringung sowie für die Erhebung der Mehrwertsteuer erforderliche Angaben über das Verbringen sowie die Ein- und Ausfuhr von Waren;
 - c. Angaben über die Einkommens- und Vermögensverhältnisse: insbesondere Angaben aus Geschäftsbüchern, betriebswirtschaftliche Zahlen, Liegenschaften, Barschaft, Post- und Bankkonten, Wertpapiere und sonstige bewegliche Wertsachen sowie unverteilte Erbschaften;
 - d. Angaben über die Steuerverhältnisse: Steuerabrechnungen;
 - e. Angaben über Schuldverhältnisse und Forderungszessionen: Dauer und Umfang von Forderungszessionen, Höhe steuerbarer zedierter Forderungen;
 - f. Angaben über Betreibungs-, Konkurs- und Arrestverfahren: Betreibungs-, Konkurs-, Nachlass- und Arrestverfahren, gerichtliche und aussergerichtliche auf den Bezug von Forderungen gerichtete Handlungen;
 - g. Angaben über die Befolgung von steuerrechtlichen Pflichten: Befolgung steuerrechtlicher Mitwirkungspflichten, fristgerechte Entrichtung geschuldeter Abgaben, Buchführungspflichten, Feststellungen, die im Rahmen einer Kontrolle gemacht wurden, sowie Angaben, die für das Sicherstellen des Bezugs der geschuldeten Steuern bei den steuerpflichtigen und mithaftenden Personen benötigt werden;
-- h. Angaben über den Verdacht auf Widerhandlungen, über Straftaten, beschlagnahmte Gegenstände und Beweismittel sowie über Strafverfahren: begründeter Verdacht auf Widerhandlungen, beschlagnahmte Gegenstände und Beweismittel, Straftaten sowie die daraus resultierenden Sanktionen und Nachforderungen nach Artikel 12 des Bundesgesetzes vom 22. März 1974[^108] über das Verwaltungsstrafrecht;
+- h. Angaben über den Verdacht auf Widerhandlungen, über Straftaten, beschlagnahmte Gegenstände und Beweismittel sowie über Strafverfahren: begründeter Verdacht auf Widerhandlungen, beschlagnahmte Gegenstände und Beweismittel, Straftaten sowie die daraus resultierenden Sanktionen und Nachforderungen nach Artikel 12 des Bundesgesetzes vom 22. März 1974[^110] über das Verwaltungsstrafrecht;
 - i. Angaben über Administrativverfahren: Daten über Verwaltungs- und Steuerjustizverfahren, die für das Ausstellen von Einschätzungsmitteilungen sowie für die Beurteilung von Steuerrückerstattungsansprüchen und Gesuchen um Steuererlass erforderlich sind;
 - j. Angaben über Amts- und Rechtshilfeverfahren: ersuchende Behörde, Datum und Gegenstand des Ersuchens, betroffene Personen, Verlauf des Verfahrens sowie Art der Massnahmen.
 
-###### Art. 135[^109] Statistiken (Art. 76a Abs. 2 Bst. j MWSTG)
+###### Art. 135[^111] Statistiken (Art. 76a Abs. 2 Bst. j MWSTG)
 
 <sup>1</sup> Die ESTV erstellt und führt Statistiken, soweit es zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
 
-<sup>2</sup> Sie kann den Behörden des Bundes und der Kantone sowie weiteren interessierten Personen Daten zu statistischen Zwecken abgeben, sofern diese anonymisiert sind und keine Rückschlüsse auf die betroffenen Personen erlauben. Artikel 10 Absätze 4 und 5 des Bundesstatistikgesetzes vom 9. Oktober 1992[^110] bleibt vorbehalten.
+<sup>2</sup> Sie kann den Behörden des Bundes und der Kantone sowie weiteren interessierten Personen Daten zu statistischen Zwecken abgeben, sofern diese anonymisiert sind und keine Rückschlüsse auf die betroffenen Personen erlauben. Artikel 10 Absätze 4 und 5 des Bundesstatistikgesetzes vom 9. Oktober 1992[^112] bleibt vorbehalten.
 
 <sup>3</sup> Nicht anonymisierte Daten dürfen für interne Geschäftskontrollen und für die interne Geschäftsplanung verwendet werden.
 
-###### Art. 135a[^111] Bekanntgabe von Daten an das Bundesamt für Statistik (Art. 76b und 76d Bst. d MWSTG)
+###### Art. 135a[^113] Bekanntgabe von Daten an das Bundesamt für Statistik (Art. 76b und 76d Bst. d MWSTG)
 
 Die ESTV darf dem Bundesamt für Statistik (BFS) zur Durchführung von statistischen Erhebungen die Mehrwertsteuerabrechnungen im Abrufverfahren zugänglich machen, sofern die steuerpflichtige Person gegenüber dem BFS ihr Einverständnis erklärt hat, dass dieses sich die Daten bei der ESTV beschafft.
 
-###### Art. 136[^112] Bekanntgabe von Daten an die EZV (Art. 76b Abs. 2 MWSTG)
+###### Art. 136[^114] Bekanntgabe von Daten an das BAZG (Art. 76b Abs. 2 MWSTG)
 
-Die ESTV macht den in der EZV mit der Erhebung und dem Einzug der Mehrwertsteuer betrauten Personen die Daten nach Artikel 134 in einem Abrufverfahren zugänglich, soweit diese Daten für die korrekte und vollständige Veranlagung der Einfuhrsteuer oder für die Durchführung von Straf- oder Administrativverfahren erforderlich sind.
+Die ESTV macht den im BAZG mit der Erhebung und dem Einzug der Mehrwertsteuer betrauten Personen die Daten nach Artikel 134 in einem Abrufverfahren zugänglich, soweit diese Daten für die korrekte und vollständige Veranlagung der Einfuhrsteuer oder für die Durchführung von Straf- oder Administrativverfahren erforderlich sind.
 
-###### Art. 137[^113] Aufbewahrungsdauer, Vernichtung und Archivierung der Daten (Art. 76c Abs. 1 und 76d Bst. e und f MWSTG)
+###### Art. 137[^115] Aufbewahrungsdauer, Vernichtung und Archivierung der Daten (Art. 76c Abs. 1 und 76d Bst. e und f MWSTG)
 
 <sup>1</sup> Die ESTV vernichtet die Daten spätestens nach Ablauf der in Artikel 70 Absätze 2 und 3 MWSTG beziehungsweise der in Artikel 105 MWSTG festgesetzten Fristen. Ausgenommen sind Daten, die für die Erhebung der Mehrwertsteuer immer wieder benötigt werden.
 
-<sup>2</sup> Vor der Vernichtung werden die Daten dem Bundesarchiv nach dem Archivierungsgesetz vom 26. Juni 1998[^114] zur Archivierung angeboten.
+<sup>2</sup> Vor der Vernichtung werden die Daten dem Bundesarchiv nach dem Archivierungsgesetz vom 26. Juni 1998[^116] zur Archivierung angeboten.
 
-###### Art. 138[^115] Auswertung des Internetangebots der ESTV (Art. 76d MWSTG)
+###### Art. 138[^117] Auswertung des Internetangebots der ESTV (Art. 76d MWSTG)
 
 <sup>1</sup> Zur Auswertung ihres Internetangebots kann die ESTV die Daten von Personen bearbeiten, die von diesem Angebot Gebrauch machen (Logfiles).
 
 <sup>2</sup> Die Daten dürfen nur für diese Auswertung und nur so lange wie nötig bearbeitet werden. Sie sind nach der Auswertung zu vernichten oder zu anonymisieren.
 
-###### Art. 139[^116]
+###### Art. 139[^118]
 
 ### 2. Abschnitt: Kontrolle
 
@@ -1507,7 +1507,7 @@ Ein Einfordern von umfassenden Unterlagen liegt vor, wenn die Geschäftsbücher 
 
 ###### Art. 141 Beschwerdeverfahren (Art. 81 MWSTG)
 
-Die ESTV ist im Sinn von Artikel 89 Absatz 2 Buchstabe a des Bundesgerichtsgesetzes vom 17. Juni 2005[^117] zur Beschwerde an das Bundesgericht berechtigt.
+Die ESTV ist im Sinn von Artikel 89 Absatz 2 Buchstabe a des Bundesgerichtsgesetzes vom 17. Juni 2005[^119] zur Beschwerde an das Bundesgericht berechtigt.
 
 ###### Art. 142 Betreibungskosten (Art. 86 MWSTG)
 
@@ -1523,7 +1523,7 @@ Wird die Betreibung nach Artikel 86 Absatz 9 MWSTG zurückgezogen, so trägt die
 
 Als institutionelle Begünstigte gelten:
 
-- a. Begünstigte nach Artikel 2 Absatz 1 GSG[^118], die aufgrund des Völkerrechts, einer mit dem Bundesrat abgeschlossenen Vereinbarung über die Befreiung von den indirekten Steuern oder eines Entscheids des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) nach Artikel 26 Absatz 3 GSG von den indirekten Steuern befreit sind;
+- a. Begünstigte nach Artikel 2 Absatz 1 GSG[^120], die aufgrund des Völkerrechts, einer mit dem Bundesrat abgeschlossenen Vereinbarung über die Befreiung von den indirekten Steuern oder eines Entscheids des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) nach Artikel 26 Absatz 3 GSG von den indirekten Steuern befreit sind;
 - b. Begünstigte nach Artikel 2 Absatz 1 GSG mit Sitz im Ausland, sofern sie durch die Gründungsakte, ein Protokoll über die Vorrechte und Immunitäten oder sonstige völkerrechtliche Vereinbarungen von den indirekten Steuern befreit sind.
 
 <sup>3</sup>
@@ -1547,7 +1547,7 @@ Als begünstigte Personen gelten:
 Von der Steuer befreit sind:
 
 - a. die Lieferungen von Gegenständen und die Dienstleistungen im Inland durch steuerpflichtige Personen an institutionelle Begünstigte und begünstigte Personen;
-- b.[^119] der Bezug von Leistungen von Unternehmen mit Sitz im Ausland durch institutionelle Begünstigte und begünstigte Personen.
+- b.[^121] der Bezug von Leistungen von Unternehmen mit Sitz im Ausland durch institutionelle Begünstigte und begünstigte Personen.
 
 <sup>2</sup>
 
@@ -1564,7 +1564,7 @@ Die Steuerbefreiung gilt nur für Lieferungen und Dienstleistungen:
 
 <sup>3</sup> Die Steuerbefreiung nach Artikel 144 Absatz 1 Buchstabe a kann nur in Anspruch genommen werden, wenn der effektive Bezugspreis der in der Rechnung oder einem gleichwertigen Dokument ausgewiesenen Leistungen insgesamt mindestens 100 Franken einschliesslich Steuer beträgt. Dieser Mindestbetrag gilt nicht für Telekommunikations- und elektronische Dienstleistungen nach Artikel 10 sowie für Lieferungen von Wasser in Leitungen, Gas und Elektrizität durch Versorgungsbetriebe.
 
-<sup>4</sup> Die Voraussetzungen nach den Absätzen 1–3 für die Beanspruchung einer Steuerbefreiung gelten nicht für Bezüge von Treibstoff, für die der institutionelle Begünstigte oder die begünstigte Person auf Grund der Artikel 26–28 der Mineralölsteuerverordnung vom 20. November 1996[^120], der Artikel 30 und 31 der Verordnung vom 23. August 1989[^121] über Zollvorrechte der diplomatischen Missionen in Bern und der konsularischen Posten in der Schweiz sowie der Artikel 28 und 29 der Verordnung vom 13. November 1985[^122] über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten die Befreiung von der Mineralölsteuer beanspruchen kann. In diesem Fall muss der Leistungserbringer oder die Leistungserbringerin nachweisen können, dass die EZV die Mineralölsteuer nicht erhoben oder rückvergütet hat.
+<sup>4</sup> Die Voraussetzungen nach den Absätzen 1–3 für die Beanspruchung einer Steuerbefreiung gelten nicht für Bezüge von Treibstoff, für die der institutionelle Begünstigte oder die begünstigte Person auf Grund der Artikel 26–28 der Mineralölsteuerverordnung vom 20. November 1996[^122], der Artikel 30 und 31 der Verordnung vom 23. August 1989[^123] über Zollvorrechte der diplomatischen Missionen in Bern und der konsularischen Posten in der Schweiz sowie der Artikel 28 und 29 der Verordnung vom 13. November 1985[^124] über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten die Befreiung von der Mineralölsteuer beanspruchen kann. In diesem Fall muss der Leistungserbringer oder die Leistungserbringerin nachweisen können, dass das BAZG die Mineralölsteuer nicht erhoben oder rückvergütet hat.
 
 ###### Art. 146 Steuerrückerstattung (Art. 107 Abs. 1 Bst. a MWSTG)
 
@@ -1580,7 +1580,7 @@ Die Steuerbefreiung gilt nur für Lieferungen und Dienstleistungen:
 
 ###### Art. 147 Aufbewahrungspflicht (Art. 107 Abs. 1 Bst. a MWSTG)
 
-Die steuerpflichtige Person muss die verwendeten amtlichen Formulare im Original zusammen mit den übrigen Belegen vollständig nach Artikel 70 Absatz 2 MWSTG aufbewahren. Bezüglich elektronisch übermittelter und aufbewahrter amtlicher Formulare gilt Artikel 122[^123] sinngemäss.
+Die steuerpflichtige Person muss die verwendeten amtlichen Formulare im Original zusammen mit den übrigen Belegen vollständig nach Artikel 70 Absatz 2 MWSTG aufbewahren. Bezüglich elektronisch übermittelter und aufbewahrter amtlicher Formulare gilt Artikel 122[^125] sinngemäss.
 
 ###### Art. 148 Vorsteuerabzug (Art. 107 Abs. 1 Bst. a MWSTG)
 
@@ -1590,7 +1590,7 @@ Die Steuer auf den Lieferungen und den Einfuhren von Gegenständen sowie den Die
 
 <sup>1</sup> Sind die Voraussetzungen der Steuerbefreiung nach den Artikeln 144 und 145 nicht gegeben oder entfallen sie nachträglich, so ist in Fällen der Steuerbefreiung nach Artikel 144 Absatz 1 Buchstabe a der institutionelle Begünstigte oder die begünstigte Person verpflichtet, der steuerpflichtigen Person den auf die Steuer entfallenden Betrag zu bezahlen. Wird dieser Betrag nicht bezahlt, so wird er von der steuerpflichtigen Person geschuldet, sofern diese ein Verschulden trifft. Beim Bezug von Dienstleistungen von Unternehmen mit Sitz im Ausland sind die institutionellen Begünstigten und begünstigten Personen verpflichtet, die Steuer nachzuentrichten.
 
-<sup>2</sup> Die Bestimmungen der Wiener Übereinkommen vom 18. April 1961[^124] über diplomatische Beziehungen und vom 24. April 1963[^125] über konsularische Beziehungen sowie der Sitzabkommen bleiben vorbehalten.
+<sup>2</sup> Die Bestimmungen der Wiener Übereinkommen vom 18. April 1961[^126] über diplomatische Beziehungen und vom 24. April 1963[^127] über konsularische Beziehungen sowie der Sitzabkommen bleiben vorbehalten.
 
 ###### Art. 150 Freiwillige Versteuerung von ausgenommenen Leistungen (Art. 107 Abs. 1 Bst. a MWSTG)
 
@@ -1602,14 +1602,14 @@ Die ESTV kann die freiwillige Versteuerung der in Artikel 21 Absatz 2 Ziffern 20
 
 <sup>1</sup>
 
-Anspruch auf Vergütung der angefallenen Steuern nach Artikel 28 Absatz 1 Buchstaben a und c MWSTG hat, wer Gegenstände einführt oder sich in der Schweiz Leistungen gegen Entgelt erbringen lässt und zudem:[^126]
+Anspruch auf Vergütung der angefallenen Steuern nach Artikel 28 Absatz 1 Buchstaben a und c MWSTG hat, wer Gegenstände einführt oder sich in der Schweiz Leistungen gegen Entgelt erbringen lässt und zudem:[^128]
 
 - a. Wohnsitz, Geschäftssitz oder Betriebsstätte im Ausland hat;
 - b. im Inland nicht steuerpflichtige Person ist;
 - c. unter Vorbehalt von Absatz 2 im Inland keine Leistungen erbringt; und
 - d. seine oder ihre Unternehmereigenschaft im Land des Wohnsitzes, des Geschäftssitzes oder der Betriebsstätte gegenüber der ESTV nachweist.
 
-<sup>2</sup> Der Anspruch auf Steuervergütung bleibt gewahrt, wenn die Person nach Artikel 10 Absatz 2 Buchstabe b MWSTG von der Steuerpflicht befreit ist und nicht auf diese Befreiung verzichtet.[^127]
+<sup>2</sup> Der Anspruch auf Steuervergütung bleibt gewahrt, wenn die Person nach Artikel 10 Absatz 2 Buchstabe b MWSTG von der Steuerpflicht befreit ist und nicht auf diese Befreiung verzichtet.[^129]
 
 <sup>3</sup> Die Steuervergütung setzt voraus, dass der Staat des Wohn- oder Geschäftssitzes beziehungsweise der Betriebsstätte des antragstellenden ausländischen Unternehmens ein entsprechendes Gegenrecht gewährt.
 
@@ -1627,13 +1627,13 @@ Gegenrecht gilt als gewährt, wenn:
 
 ###### Art. 153 Umfang der Steuervergütung (Art. 107 Abs. 1 Bst. b MWSTG)
 
-<sup>1</sup> Die Steuervergütung entspricht bezüglich Umfang und Einschränkungen dem Vorsteuerabzugsrecht nach den Artikeln 28–30 und 33 Absatz 2 MWSTG. Eine Vergütung erfolgt höchstens in der Höhe des für die Leistung gesetzlich vorgesehenen Steuersatzes. Bezahlte Mehrwertsteuer auf Leistungen, die nach dem MWSTG nicht der Mehrwertsteuer unterliegen oder davon befreit sind, wird nicht vergütet.[^128]
+<sup>1</sup> Die Steuervergütung entspricht bezüglich Umfang und Einschränkungen dem Vorsteuerabzugsrecht nach den Artikeln 28–30 und 33 Absatz 2 MWSTG. Eine Vergütung erfolgt höchstens in der Höhe des für die Leistung gesetzlich vorgesehenen Steuersatzes. Bezahlte Mehrwertsteuer auf Leistungen, die nach dem MWSTG nicht der Mehrwertsteuer unterliegen oder davon befreit sind, wird nicht vergütet.[^130]
 
-<sup>2</sup> Reisebüros und Organisatoren von Veranstaltungen mit Sitz im Ausland haben keinen Anspruch auf Vergütung der Steuern, die ihnen in der Schweiz beim Bezug von Lieferungen und Dienstleistungen, die sie den Kunden und Kundinnen weiterfakturieren, in Rechnung gestellt worden sind.[^129]
+<sup>2</sup> Reisebüros und Organisatoren von Veranstaltungen mit Sitz im Ausland haben keinen Anspruch auf Vergütung der Steuern, die ihnen in der Schweiz beim Bezug von Lieferungen und Dienstleistungen, die sie den Kunden und Kundinnen weiterfakturieren, in Rechnung gestellt worden sind.[^131]
 
 <sup>3</sup> Rückzahlbare Steuern werden nur vergütet, wenn deren Betrag in einem Kalenderjahr mindestens 500 Franken erreicht.
 
-###### Art. 154[^130] Vergütungsperiode (Art. 107 Abs. 1 Bst. b MWSTG)
+###### Art. 154[^132] Vergütungsperiode (Art. 107 Abs. 1 Bst. b MWSTG)
 
 <sup>1</sup> Die Vergütungsperiode entspricht dem Kalenderjahr. Der Antrag auf Vergütung ist innerhalb von sechs Monaten nach Ablauf des Kalenderjahrs zu stellen, in dem die Leistung in Rechnung gestellt wurde.
 
@@ -1641,7 +1641,7 @@ Gegenrecht gilt als gewährt, wenn:
 
 ###### Art. 155 Verfahren (Art. 107 Abs. 1 Bst. b MWSTG)
 
-<sup>1</sup> Der Antrag auf Steuervergütung ist mit den Originalrechnungen der Leistungserbringer und Leistungserbringerinnen beziehungsweise mit den Veranlagungsverfügungen der EZV an die ESTV zu richten. Die Originalrechnungen müssen die Anforderungen nach Artikel 26 Absatz 2 MWSTG erfüllen und auf den Namen des Antragstellers oder der Antragstellerin lauten.
+<sup>1</sup> Der Antrag auf Steuervergütung ist mit den Originalrechnungen der Leistungserbringer und Leistungserbringerinnen beziehungsweise mit den Veranlagungsverfügungen des BAZG an die ESTV zu richten. Die Originalrechnungen müssen die Anforderungen nach Artikel 26 Absatz 2 MWSTG erfüllen und auf den Namen des Antragstellers oder der Antragstellerin lauten.
 
 <sup>2</sup> Für den Antrag ist das Formular der ESTV zu verwenden.
 
@@ -1655,13 +1655,13 @@ Gegenrecht gilt als gewährt, wenn:
 
 Wird die Steuervergütung später als 180 Tage nach Eintreffen des vollständigen Antrags bei der ESTV ausgezahlt, so wird für die Zeit vom 181. Tag bis zur Auszahlung ein vom EFD festzusetzender Vergütungszins ausgerichtet, sofern der entsprechende Staat Gegenrecht gewährt.
 
-# 8. Titel: Mehrwertsteuer-Konsultativgremium[^131]
+# 8. Titel: Mehrwertsteuer-Konsultativgremium[^133]
 
-###### Art. 157[^132] Stellung (Art. 109 MWSTG)
+###### Art. 157[^134] Stellung (Art. 109 MWSTG)
 
-Das Mehrwertsteuer-Konsultativgremium (Konsultativgremium) ist eine ausserparlamentarische Kommission nach Artikel 57*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^133].
+Das Mehrwertsteuer-Konsultativgremium (Konsultativgremium) ist eine ausserparlamentarische Kommission nach Artikel 57*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^135].
 
-###### Art. 158[^134] Zusammensetzung des Konsultativgremiums (Art. 109 MWSTG)
+###### Art. 158[^136] Zusammensetzung des Konsultativgremiums (Art. 109 MWSTG)
 
 Das Konsultativgremium setzt sich aus vierzehn ständigen Mitgliedern zusammen.
 
@@ -1669,11 +1669,11 @@ Das Konsultativgremium setzt sich aus vierzehn ständigen Mitgliedern zusammen.
 
 <sup>1</sup> Das Konsultativgremium tagt nach Bedarf. Die Einladung erfolgt durch den Vorsitzenden oder die Vorsitzende.
 
-<sup>1bis</sup> Die ESTV nimmt beratend an den Sitzungen des Konsultativgremiums teil.[^135]
+<sup>1bis</sup> Die ESTV nimmt beratend an den Sitzungen des Konsultativgremiums teil.[^137]
 
-<sup>2</sup> Die ESTV übernimmt die administrativen Sekretariatsaufgaben und führt das Protokoll; dieses enthält die Empfehlungen des Konsultativgremiums und allfällige Mehrheits- und Minderheitsmeinungen.[^136]
+<sup>2</sup> Die ESTV übernimmt die administrativen Sekretariatsaufgaben und führt das Protokoll; dieses enthält die Empfehlungen des Konsultativgremiums und allfällige Mehrheits- und Minderheitsmeinungen.[^138]
 
-###### Art. 160[^137] Stellungnahmen und Empfehlungen (Art. 109 MWSTG)
+###### Art. 160[^139] Stellungnahmen und Empfehlungen (Art. 109 MWSTG)
 
 Das Konsultativgremium richtet seine Stellungnahmen und Empfehlungen an das EFD. Es kann darin die Mehrheits- und Minderheitsmeinungen kenntlich machen.
 
@@ -1681,11 +1681,11 @@ Das Konsultativgremium richtet seine Stellungnahmen und Empfehlungen an das EFD.
 
 <sup>1</sup> Das Konsultativgremium hat keine Entscheidkompetenz.
 
-<sup>2</sup> Der Entscheid über die Festlegung der Praxis liegt bei der ESTV.[^138]
+<sup>2</sup> Der Entscheid über die Festlegung der Praxis liegt bei der ESTV.[^140]
 
-###### Art. 162[^139] Information der Öffentlichkeit
+###### Art. 162[^141] Information der Öffentlichkeit
 
-<sup>1</sup> Die Beratungen sowie die Dokumente, die dem Konsultativgremium vorgelegt oder von ihm erstellt werden, sind vertraulich. Davon ausgenommen sind Entwürfe von Praxisfestlegungen der ESTV; diese werden gleichzeitig mit dem Versand der Einladung zur Sitzung des Konsultativgremiums, an der sie voraussichtlich behandelt werden, auf der Website der ESTV[^140] veröffentlicht.
+<sup>1</sup> Die Beratungen sowie die Dokumente, die dem Konsultativgremium vorgelegt oder von ihm erstellt werden, sind vertraulich. Davon ausgenommen sind Entwürfe von Praxisfestlegungen der ESTV; diese werden gleichzeitig mit dem Versand der Einladung zur Sitzung des Konsultativgremiums, an der sie voraussichtlich behandelt werden, auf der Website der ESTV[^142] veröffentlicht.
 
 <sup>2</sup> Mit Zustimmung der ESTV darf das Konsultativgremium über seine Geschäfte öffentlich informieren.
 
@@ -1695,7 +1695,7 @@ Das Konsultativgremium richtet seine Stellungnahmen und Empfehlungen an das EFD.
 
 ###### Art. 163
 
-Die Verordnung vom 29. März 2000[^141] zum Bundesgesetz über die Mehrwertsteuer wird aufgehoben.
+Die Verordnung vom 29. März 2000[^143] zum Bundesgesetz über die Mehrwertsteuer wird aufgehoben.
 
 ## 2. Kapitel: Übergangsbestimmungen
 
@@ -1707,8 +1707,8 @@ Der Zessionar oder die Zessionarin haftet nur für die Mehrwertsteuer auf Forder
 
 Die Bestimmungen über die Einlageentsteuerung sind nicht anwendbar bei:
 
-- a.[^142] nicht als Entgelt geltenden Mittelflüssen (Art. 18 Abs. 2 MWSTG), die mit Inkrafttreten des neuen Rechts nach Artikel 33 Absatz 1 MWSTG nicht mehr zu einer Kürzung des Vorsteuerabzugs führen;
-- b. im Rahmen des Baueigenverbrauchs nach Artikel 9 Absatz 2 des Mehrwertsteuergesetzes vom 2. September 1999[^143] besteuerten Eigenleistungen.
+- a.[^144] nicht als Entgelt geltenden Mittelflüssen (Art. 18 Abs. 2 MWSTG), die mit Inkrafttreten des neuen Rechts nach Artikel 33 Absatz 1 MWSTG nicht mehr zu einer Kürzung des Vorsteuerabzugs führen;
+- b. im Rahmen des Baueigenverbrauchs nach Artikel 9 Absatz 2 des Mehrwertsteuergesetzes vom 2. September 1999[^145] besteuerten Eigenleistungen.
 
 ###### Art. 166 Wahlmöglichkeiten (Art. 37 und 114 MWSTG)
 
@@ -1716,13 +1716,13 @@ Die Bestimmungen über die Einlageentsteuerung sind nicht anwendbar bei:
 
 <sup>2</sup> Mit dem Inkrafttreten des MWSTG beginnen die Fristen nach Artikel 98 Absatz 2 dieser Verordnung für die Wechsel von der effektiven Abrechnungsmethode zur Pauschalsteuersatzmethode und umgekehrt neu zu laufen.
 
-<sup>3</sup> Für Fälle, in denen Artikel 114 Absatz 2 MWSTG eine Frist von 90 Tagen vorsieht, geht diese Frist der 60-Tage-Frist nach den Artikeln 79, 81 und 98 dieser Verordnung vor.[^144]
+<sup>3</sup> Für Fälle, in denen Artikel 114 Absatz 2 MWSTG eine Frist von 90 Tagen vorsieht, geht diese Frist der 60-Tage-Frist nach den Artikeln 79, 81 und 98 dieser Verordnung vor.[^146]
 
-###### Art. 166a[^145] Übergangsbestimmung zur Änderung vom 18. Oktober 2017 (Art. 10 Abs. 1 Bst. a MWSTG)
+###### Art. 166a[^147] Übergangsbestimmung zur Änderung vom 18. Oktober 2017 (Art. 10 Abs. 1 Bst. a MWSTG)
 
 Für ausländische Unternehmen ohne Betriebsstätte im Inland, die in den zwölf Monaten vor Inkrafttreten dieser Verordnung steuerbare Leistungen im Inland erbracht haben, endet die Befreiung von der Steuerpflicht nach Artikel 9*a* mit Inkrafttreten dieser Verordnung, wenn sie in diesen zwölf Monaten die Umsatzgrenze nach Artikel 10 Absatz 2 Buchstabe a oder c MWSTG aus nicht von der Steuer ausgenommenen Leistungen im In- oder Ausland erreicht haben und anzunehmen ist, dass sie auch in den zwölf Monaten ab Inkrafttreten steuerbare Leistungen im Inland erbringen werden. Wurden die Leistungen nicht während der gesamten zwölf Monate vor Inkrafttreten erbracht, so ist der Umsatz auf ein volles Jahr umzurechnen.
 
-###### Art. 166b[^146] Übergangsbestimmung zur Änderung vom 15. August 2018 (Art. 7 Abs. 3 Bst. b MWSTG)
+###### Art. 166b[^148] Übergangsbestimmung zur Änderung vom 15. August 2018 (Art. 7 Abs. 3 Bst. b MWSTG)
 
 Werden Gegenstände aus dem Ausland ins Inland geliefert, die aufgrund des geringfügigen Steuerbetrags von der Einfuhrsteuer befreit sind, so beginnt die Steuerpflicht des Leistungserbringers oder der Leistungserbringerin mit Inkrafttreten der Änderung vom 15. August 2018, wenn er oder sie in den vorangegangenen zwölf Monaten mit der Lieferung solcher Gegenstände einen Umsatz von mindestens 100 000 Franken erzielt hat und anzunehmen ist, dass er oder sie auch in den zwölf Monaten ab Inkrafttreten solche Lieferungen ausführen wird.
 
@@ -1757,9 +1757,9 @@ Werden Gegenstände aus dem Ausland ins Inland geliefert, die aufgrund des gerin
 [^21]: SR 616.1
 [^22]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^23]: Eingefügt durch Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3839).
-[^24]: Eingefügt durch Ziff. II der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. II 1 der V vom 12. März 2021, in Kraft vom 28. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 145).
+[^24]: Eingefügt durch Ziff. II der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 891).
 [^25]: SR 818.101.24
-[^26]: Eingefügt durch Ziff. II der V vom 27. Jan. 2021, in Kraft vom 1. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 53). Die Berichtigung vom 1. März 2021 betrifft nur den italienischen Text (AS 2021 122).
+[^26]: Eingefügt durch Ziff. II der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 825).
 [^27]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
 [^28]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
 [^29]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
@@ -1822,61 +1822,63 @@ Werden Gegenstände aus dem Ausland ins Inland geliefert, die aufgrund des gerin
 [^86]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^87]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^88]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
-[^89]: SR 631.01
-[^90]: SR 631.0
-[^91]: Eingefügt durch Anhang Ziff. 2 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
-[^92]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^89]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^90]: SR 631.01
+[^91]: SR 631.0
+[^92]: Eingefügt durch Anhang Ziff. 2 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 [^93]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^94]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^95]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^96]: SR 220
-[^97]: SR 221.431
-[^98]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
-[^99]: SR 192.12
+[^94]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^95]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^96]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^97]: SR 220
+[^98]: SR 221.431
+[^99]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
 [^100]: SR 192.12
-[^101]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^101]: SR 192.12
 [^102]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^103]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^104]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^105]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
-[^106]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^105]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^106]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
 [^107]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^108]: SR 313.0
-[^109]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^110]: SR 431.01
-[^111]: Eingefügt durch Ziff. I der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
-[^112]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^113]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^114]: SR 152.1
+[^108]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^109]: Ausdruck gemäss Anhang Ziff. II 24 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^110]: SR 313.0
+[^111]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^112]: SR 431.01
+[^113]: Eingefügt durch Ziff. I der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
+[^114]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^115]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^116]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
-[^117]: SR 173.110
-[^118]: SR 192.12
-[^119]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^120]: SR 641.611
-[^121]: SR 631.144.0
-[^122]: SR 631.145.0
-[^123]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst
-[^124]: SR 0.191.01
-[^125]: SR 0.191.02
-[^126]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^127]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^116]: SR 152.1
+[^117]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^118]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
+[^119]: SR 173.110
+[^120]: SR 192.12
+[^121]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^122]: SR 641.611
+[^123]: SR 631.144.0
+[^124]: SR 631.145.0
+[^125]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst
+[^126]: SR 0.191.01
+[^127]: SR 0.191.02
 [^128]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^129]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^130]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3143).
-[^131]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4739).
-[^132]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4739).
-[^133]: SR 172.010
-[^134]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^135]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^130]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^131]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^132]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3143).
+[^133]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4739).
+[^134]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4739).
+[^135]: SR 172.010
 [^136]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^137]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^137]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^138]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^139]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^140]: www.estv.admin.ch > Mehrwertsteuer > Fachinformationen > Konsultativgremium.
-[^141]: [AS 2000 1347, 2001 3294 Ziff. II 4, 2004 5387, 2006 23534705 Ziff. II 45, 2007 1469 Anhang 4 Ziff. 24 6657 Anhang Ziff. 9]
-[^142]: Fassung gemäss Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2010 (AS 2010 2833).
-[^143]: [AS 2000 1300]
-[^144]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3839).
-[^145]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
-[^146]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3143).
+[^140]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^141]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^142]: www.estv.admin.ch > Mehrwertsteuer > Fachinformationen > Konsultativgremium.
+[^143]: [AS 2000 1347, 2001 3294 Ziff. II 4, 2004 5387, 2006 23534705 Ziff. II 45, 2007 1469 Anhang 4 Ziff. 24 6657 Anhang Ziff. 9]
+[^144]: Fassung gemäss Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2010 (AS 2010 2833).
+[^145]: [AS 2000 1300]
+[^146]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3839).
+[^147]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
+[^148]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3143).
