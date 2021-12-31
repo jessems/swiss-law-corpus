@@ -3,25 +3,25 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung ILFD über die Reben und den Wein"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185714/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "pdf"
 ---
 
 912.4.111
 Verordnung ILFD über die Reben und den Wein
-vom 01.10.2009 (Fassung in Kraft getreten am 01.04.2020)
+vom 01.10.2009 (Fassung in Kraft getreten am 01.01.2022)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
 (LwG) und die eidgenössische Verordnung vom 14. November 2007 über
 den Rebbau und die Einfuhr von Wein (Weinverordnung);
-gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
-Gebrauchsgegenstände (LMG) und die Verordnung des EDI vom 23. November 2005 über alkoholische Getränke;
+gestützt auf das Bundesgesetz vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände (LMG) und die Verordnung des EDI vom 16. Dezember
+2016 über Getränke;
 gestützt auf das Landwirtschaftsgesetz vom 3. Oktober 2006 (LandwG);
-gestützt auf das Ausführungsgesetz vom 9. Mai 1995 zum Bundesgesetz über
-Lebensmittel und Gebrauchsgegenstände;
+gestützt auf das Gesetz über die Lebensmittelsicherheit vom 13. Juni 2007
+(LMSG);
 gestützt auf das Landwirtschaftsreglement vom 27. März 2007 (LandwR);
 gestützt auf die Stellungnahme der Weinbaukommission,
 
@@ -91,8 +91,7 @@ Art. 6
 Rebbaukataster – Gültigkeitserklärung der Daten
 1
 Die erforderlichen Daten werden im Rebbaukataster erst eingetragen oder
-erfasst, nachdem sie vom Amt für Landwirtschaft (das Amt) für gültig erklärt
-worden sind.
+erfasst, nachdem sie von Grangeneuve für gültig erklärt worden sind.
 
 2
 
@@ -108,9 +107,8 @@ Art. 8
 
 Pflichten der Eigentümerinnen und Eigentümer und der Bewirtschafterinnen und Bewirtschafter
 1
-Die Eigentümerinnen und Eigentümer oder Bewirtschafterinnen und Bewirtschafter der Rebgrundstücke müssen dem Amt laufend, spätestens jedoch
-bis zum 30. Juni jedes Jahres, jede Änderung von Angaben nach Artikel 5
-melden.
+Die Eigentümerinnen und Eigentümer oder Bewirtschafterinnen und Bewirtschafter der Rebgrundstücke müssen Grangeneuve laufend, spätestens jedoch bis zum 30. Juni jedes Jahres, jede Änderung von Angaben nach Artikel
+5 melden.
 Art. 9
 Pflanzungen
 1
@@ -132,9 +130,11 @@ oder bewirtschaftet.
 Art. 10
 Erneuerung von Rebflächen
 1
-Jede Erneuerung von Rebflächen im Sinne von Artikel 3 der Weinverordnung des Bundes innerhalb der Rebbauzone muss dem Amt gemeldet werden, damit sie im Rebbaukataster eingetragen werden kann.
+Jede Erneuerung von Rebflächen im Sinne von Artikel 3 der Weinverordnung des Bundes innerhalb der Rebbauzone muss Grangeneuve gemeldet
+werden, damit sie im Rebbaukataster eingetragen werden kann.
 2
-Das Amt erstellt die entsprechenden Musterformulare, die die für die Registrierung im Rebbaukataster wesentlichen Daten enthalten.
+Grangeneuve erstellt die entsprechenden Musterformulare, welche die für
+die Registrierung im Rebbaukataster wesentlichen Daten enthalten.
 Art. 11
 Anbaumethoden
 1
@@ -154,8 +154,9 @@ c) die notwendigen Massnahmen zu treffen, um schädliche Pflanzen sowie
 Pflanzen, die eine gesundheitliche Gefahr für benachbarte Parzellen
 darstellen, zu vernichten.
 3
-Werden diese Anforderungen nicht erfüllt, so kann das Amt anordnen, dass
-die nötigen Arbeiten auf Kosten der betreffenden Personen von Dritten ausgeführt werden.
+Werden diese Anforderungen nicht erfüllt, so kann Grangeneuve anordnen,
+dass die nötigen Arbeiten auf Kosten der betreffenden Personen von Dritten
+ausgeführt werden.
 2
 
 Art. 12
@@ -186,7 +187,6 @@ Nur Weine aus Reben, die gemäss den gesetzlichen Vorschriften und den
 technischen Weisungen angebaut werden, können die kontrollierte Ursprungsbezeichnung erhalten.
 2
 Sie müssen ausserdem die Anforderungen der Artikel 16–19 erfüllen.
-
 4
 
 912.4.111
@@ -214,10 +214,14 @@ die jedes Jahr von der Direktion nach Artikel 10 LandwR festgelegt werden,
 müssen eingehalten werden.
 2
 Für den Rebberg Vully gelten folgende natürliche Mindestzuckergehalte:
-a) Chasselas: 64° Oechsle
-b) Übrige weisse Trauben: 70° Oechsle
-c) Pinot noir: 75° Oechsle
-d) Übrige rote Trauben: 70° Oechsle
+a) Chasselas:
+64° Oechsle
+b) Übrige weisse Trauben:
+70° Oechsle
+c) Pinot noir:
+75° Oechsle
+d) Übrige rote Trauben:
+70° Oechsle
 Art. 18
 
 Kontrollierte Ursprungsbezeichnung (KUB/AOC) – Weinbereitung
@@ -337,9 +341,9 @@ Reben und Wein – V
 Art. 27
 Qualitative und quantitative Weinlesekontrolle – Traubenpass
 1
-Vor jeder Weinlese stellt das Amt, gestützt auf die Daten im Rebbaukataster, der Bewirtschafterin oder dem Bewirtschafter eine Bescheinigung aus,
-welche die Traubenhöchstmengen festlegt, die für die Produktion von Wein
-verwendet werden dürfen (Art. 24b der Weinverordnung des Bundes).
+Vor jeder Weinlese stellt Grangeneuve, gestützt auf die Daten im Rebbaukataster, der Bewirtschafterin oder dem Bewirtschafter eine Bescheinigung
+aus, welche die Traubenhöchstmengen festlegt, die für die Produktion von
+Wein verwendet werden dürfen (Art. 24b der Weinverordnung des Bundes).
 2
 Der Traubenpass muss der Einkellerin oder dem Einkellerer für jeden Traubenposten vorgelegt werden.
 Art. 28
@@ -353,29 +357,30 @@ Qualitative und quantitative Weinlesekontrolle – Pflichten der
 Einkellerin oder des Einkellerers
 1
 Für die einzelnen Traubenposten muss die Einkellerin oder der Einkellerer
-in dem vom Amt zur Verfügung gestellten Informatiktool die Daten nach Artikel 29 der Weinverordnung des Bundes erfassen.
+in dem von Grangeneuve zur Verfügung gestellten Informatiktool die Daten
+nach Artikel 29 der Weinverordnung des Bundes erfassen.
 2
-Die erfassten Daten müssen dem Amt bis spätestens 30. November des Weinjahrgangs übermittelt werden. Für Weine aus Spätlese endet die Frist am
-31. Dezember.
+Die erfassten Daten müssen Grangeneuve bis spätestens 30. November des
+Weinjahrgangs übermittelt werden. Für Weine aus Spätlese endet die Frist
+am 31. Dezember.
 Art. 29a
 
 Qualitative und quantitative Weinlesekontrolle – Überwachung
 der Eigenkontrolle
 1
-Das Amt wird mit der Überwachung der Eigenkontrolle der Einkellerin oder
-des Einkellerers auf der Grundlage einer Risikoanalyse beauftragt.
+Grangeneuve wird mit der Überwachung der Eigenkontrolle der Einkellerin
+oder des Einkellerers auf der Grundlage einer Risikoanalyse beauftragt.
 2
 Es verfügt dazu über Weinbaukommissärinnen und Weinbaukommissäre
 und kann für spezielle Kontrollen die Unterstützung des Amts für Lebensmittelsicherheit und Veterinärwesen anfordern.
 3
-Das Amt erstellt für jede Einkellerin und jeden Einkellerer, die Traubengut
-entsprechend den vom Amt ausgestellten Traubenpässen einkellern, ein Kellerblatt.
+Grangeneuve erstellt für jede Einkellerin und jeden Einkellerer, die Traubengut entsprechend den vom Grangeneuve ausgestellten Traubenpässen einkellern, ein Kellerblatt.
 Art. 29b
 
 Qualitative und quantitative Weinlesekontrolle – Ergebnisse der
 Kontrolle und Statistiken
 1
-Das Amt ist zuständig für die Meldung der Ergebnisse der Weinlesekontrolle und der Statistiken nach Artikel 30b der Weinverordnung des Bundes.
+Grangeneuve ist zuständig für die Meldung der Ergebnisse der Weinlesekontrolle und der Statistiken nach Artikel 30b der Weinverordnung des Bundes.
 
 8
 
@@ -406,8 +411,8 @@ Die Einzelheiten zur Organisation der Degustationen sind in einer getrennten Ver
 Art. 32
 Degustation – Regelmässigkeit
 1
-Das Amt sorgt dafür, dass die Produktion jedes Kellers im Durchschnitt alle
-drei Jahre einer Degustation unterzogen wird.
+Grangeneuve sorgt dafür, dass die Produktion jedes Kellers im Durchschnitt
+alle drei Jahre einer Degustation unterzogen wird.
 Art. 33
 Finanzierung
 1
@@ -421,8 +426,7 @@ Art. 34
 Art. 35
 Nachführung des Rebbaukatasters
 1
-Die Nachführung des Rebbaukatasters durch das Amt erfolgt bis spätestens
-Ende 2015.
+Die Nachführung des Rebbaukatasters ist am 31. Dezember 2015 erfolgt.
 2
 Rebflächen ausserhalb der Rebbauzone, denen keine Bewilligung erteilt
 werden kann, müssen beseitigt werden.
@@ -658,6 +662,18 @@ Beschluss
 27.03.2020
 27.03.2020
 27.03.2020
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
 
 Berührtes Element
 Erlass
@@ -698,6 +714,18 @@ Art. A2-3
 Art. A2-4
 Anhang 1
 Anhang 2
+Ingress
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 11 Abs. 3
+Art. 27 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29a Abs. 1
+Art. 29a Abs. 3
+Art. 29b Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -738,6 +766,20 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+15
 
 Inkrafttreten
 01.10.2009
@@ -778,6 +820,18 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2009_113
@@ -818,49 +872,53 @@ Quelle (ASF seit 2002)
 2020_036
 2020_036
 2020_036
-
-Inkrafttreten
-01.10.2009
-01.04.2020
-01.10.2009
-01.07.2015
-01.07.2011
-
-Quelle (ASF seit 2002)
-2009_113
-2020_036
-2010_040
-2015_071
-2011_060
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 12 Abs. 1
-Art. 13
-Art. 14
-Art. 15
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-01.10.2009
-27.03.2020
-11.03.2010
-01.07.2015
-01.07.2011
-
-15
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
 
 912.4.111
 
 Reben und Wein – V
+Beschluss
+26.11.2021
+26.11.2021
+
 Berührtes Element
+Art. 32 Abs. 1
+Art. 35 Abs. 1
+
+Änderungstyp
+geändert
+geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2022
+2021_161
+01.01.2022
+2021_161
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Ingress
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 13
+Art. 14
+Art. 15
 Art. 16
 Art. 16
 Art. 17
@@ -872,12 +930,20 @@ Art. 20a
 Art. 25a
 Art. 25b
 Art. 27
+Art. 27 Abs. 1
 Art. 28
 Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
 Art. 29a
+Art. 29a Abs. 1
+Art. 29a Abs. 3
 Art. 29b
+Art. 29b Abs. 1
+Art. 32 Abs. 1
 Art. 33
 Art. 34
+Art. 35 Abs. 1
 Art. 35a
 Art. 35b
 Abschnitt A1
@@ -885,6 +951,193 @@ Art. A1-1
 Art. A1-2
 Abschnitt A2
 Art. A2-1
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Beschluss
+01.10.2009
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+27.03.2020
+11.03.2010
+01.07.2015
+01.07.2011
+01.07.2011
+25.04.2018
+01.07.2011
+11.03.2010
+01.07.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+25.04.2018
+26.11.2021
+25.04.2018
+25.04.2018
+26.11.2021
+26.11.2021
+25.04.2018
+26.11.2021
+26.11.2021
+25.04.2018
+26.11.2021
+26.11.2021
+25.04.2018
+25.04.2018
+26.11.2021
+11.03.2010
+01.07.2015
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+27.03.2020
+
+16
+
+Inkrafttreten
+01.10.2009
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2020
+01.10.2009
+01.07.2015
+01.07.2011
+01.07.2011
+01.07.2018
+01.07.2011
+01.10.2009
+01.07.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2018
+01.01.2022
+01.07.2018
+01.07.2015
+01.01.2022
+01.01.2022
+01.07.2018
+01.01.2022
+01.01.2022
+01.07.2018
+01.01.2022
+01.01.2022
+01.07.2018
+01.07.2018
+01.01.2022
+01.10.2009
+01.07.2015
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+
+Quelle (ASF seit 2002)
+2009_113
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2020_036
+2010_040
+2015_071
+2011_060
+2011_060
+2018_028
+2011_060
+2010_040
+2011_060
+2015_071
+2015_071
+2015_071
+2015_071
+2015_071
+2018_028
+2021_161
+2018_028
+2018_028
+2021_161
+2021_161
+2018_028
+2021_161
+2021_161
+2018_028
+2021_161
+2021_161
+2018_028
+2018_028
+2021_161
+2010_040
+2015_071
+2020_036
+2020_036
+2020_036
+2020_036
+2020_036
+
+912.4.111
+
+Reben und Wein – V
+Berührtes Element
 Art. A2-2
 Art. A2-3
 Art. A2-4
@@ -896,30 +1149,6 @@ Anhang 2
 Anhang 2
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -931,30 +1160,6 @@ eingefügt
 aufgehoben
 
 Beschluss
-01.07.2011
-25.04.2018
-01.07.2011
-11.03.2010
-01.07.2011
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-25.04.2018
-25.04.2018
-25.04.2018
-25.04.2018
-25.04.2018
-25.04.2018
-25.04.2018
-11.03.2010
-01.07.2015
-27.03.2020
-27.03.2020
-27.03.2020
-27.03.2020
-27.03.2020
 27.03.2020
 27.03.2020
 27.03.2020
@@ -965,33 +1170,9 @@ Beschluss
 01.07.2015
 27.03.2020
 
-16
+17
 
 Inkrafttreten
-01.07.2011
-01.07.2018
-01.07.2011
-01.10.2009
-01.07.2011
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2018
-01.07.2018
-01.07.2015
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.10.2009
-01.07.2015
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
@@ -1003,30 +1184,6 @@ Inkrafttreten
 01.04.2020
 
 Quelle (ASF seit 2002)
-2011_060
-2018_028
-2011_060
-2010_040
-2011_060
-2015_071
-2015_071
-2015_071
-2015_071
-2015_071
-2018_028
-2018_028
-2018_028
-2018_028
-2018_028
-2018_028
-2018_028
-2010_040
-2015_071
-2020_036
-2020_036
-2020_036
-2020_036
-2020_036
 2020_036
 2020_036
 2020_036

@@ -3,23 +3,22 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung ILFD über die Reben und den Wein"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185714/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "pdf"
 ---
 
 912.4.111
 Ordonnance DIAF sur la vigne et le vin
-du 01.10.2009 (version entrée en vigueur le 01.04.2020)
+du 01.10.2009 (version entrée en vigueur le 01.01.2022)
 
 La Direction des institutions, de l'agriculture et des forêts
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr) et l'ordonnance fédérale du 14 novembre 2007 sur la viticulture et l'importation de vin (ordonnance sur le vin);
-Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets
-usuels (LDAl) et l'ordonnance du DFI du 23 novembre 2005 sur les boissons
-alcooliques;
+Vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets
+usuels (LDAl) et l'ordonnance du DFI du 16 décembre 2016 sur les boissons;
 Vu la loi du 3 octobre 2006 sur l'agriculture (LAgri);
-Vu la loi du 9 mai 1995 d'application de la loi fédérale sur les denrées alimentaires et les objets usuels;
+Vu la loi du 13 juin 2007 sur la sécurité alimentaire (LSAl);
 Vu le règlement du 27 mars 2007 sur l'agriculture (RAgri);
 Sur le préavis de la Commission de viticulture,
 
@@ -40,8 +39,8 @@ denrées alimentaires.
 Art. 2
 But
 1
-Les dispositions ainsi édictées visent à promouvoir la qualité et l'authenticité du raisin et du vin, à assurer la pérennité du secteur vitivinicole et à favoriser la commercialisation des vins issus des vignobles du Vully et de Cheyres/
-Font.
+Les dispositions ainsi édictées visent à promouvoir la qualité et l'authenticité du raisin et du vin, à assurer la pérennité du secteur vitivinicole et à favoriser la commercialisation des vins issus des vignobles du Vully et de
+Cheyres/Font.
 
 1
 
@@ -86,22 +85,22 @@ Art. 6
 Cadastre viticole – Validation des données
 1
 Les inscriptions ou les enregistrements des données requises ne sont portés
-au cadastre viticole qu'après leur validation par le Service de l'agriculture (ciaprès: le Service).
-
+au cadastre viticole qu'après leur validation par Grangeneuve.
+Art. 7
+Cadastre viticole – Publicité
+1
+Quiconque justifie d'un intérêt peut consulter le cadastre viticole.
 2
 
 912.4.111
 
 Vigne et vin – O
 
-Art. 7
-Cadastre viticole – Publicité
-1
-Quiconque justifie d'un intérêt peut consulter le cadastre viticole.
 Art. 8
 Obligations des propriétaires et des exploitants
 1
-Les propriétaires ou les exploitants des biens-fonds viticoles doivent annoncer au Service au fur et à mesure, mais au plus tard le 30 juin de chaque année, toutes les modifications qui se rapportent aux mentions figurant à l'article 5.
+Les propriétaires ou les exploitants des biens-fonds viticoles doivent annoncer à Grangeneuve au fur et à mesure, mais au plus tard le 30 juin de chaque
+année, toutes les modifications qui se rapportent aux mentions figurant à l'article 5.
 Art. 9
 Plantation
 1
@@ -119,10 +118,10 @@ surface de 100 m² au maximum, dont les produits sont exclusivement destinés au
 Art. 10
 Reconstitution
 1
-Toute reconstitution de surfaces viticoles, au sens de l'article 3 de l'ordonnance fédérale sur le vin, doit être obligatoirement notifiée au Service en vue
-de son enregistrement au cadastre viticole.
+Toute reconstitution de surfaces viticoles, au sens de l'article 3 de l'ordonnance fédérale sur le vin, doit être obligatoirement notifiée à Grangeneuve en
+vue de son enregistrement au cadastre viticole.
 2
-Le Service établit à cet égard les formules types qui comprennent les données essentielles pour l'enregistrement au cadastre viticole.
+Grangeneuve établit à cet égard les formules types qui comprennent les données essentielles pour l'enregistrement au cadastre viticole.
 Art. 11
 Méthode de plantation et de culture de la vigne
 1
@@ -132,21 +131,19 @@ que les méthodes de culture sont régies par les prescriptions fédérales en v
 En particulier, chaque exploitant et, à défaut, le propriétaire est tenu:
 a) de cultiver et d'entretenir les surfaces sises en zone vinicole en vigne
 productive;
-
+b) de procéder en temps utile à des traitements appropriés contre les parasites;
+c) de prendre les mesures nécessaires pour détruire les végétaux nuisibles
+qui constituent un danger sanitaire pour les parcelles voisines.
 3
 
 912.4.111
 
 Vigne et vin – O
 
-b)
-
-de procéder en temps utile à des traitements appropriés contre les parasites;
-c) de prendre les mesures nécessaires pour détruire les végétaux nuisibles
-qui constituent un danger sanitaire pour les parcelles voisines.
-3
-En cas de carence, le Service peut ordonner que les travaux nécessaires
+En cas de carence, Grangeneuve peut ordonner que les travaux nécessaires
 soient exécutés par des tiers à charge des personnes concernées.
+3
+
 Art. 12
 Encépagement
 1
@@ -185,17 +182,16 @@ Appellation d'origine contrôlée (AOC) – Aires de production
 1
 Peuvent bénéficier des appellations définies à l'article 13 les vins issus des
 aires de production de raisins, respectivement du vignoble du Vully et du vignoble de Cheyres/Font.
+2
+Le vignoble du Vully comprend les aires de production de raisins sises sur
+la commune fribourgeoise de Mont-Vully et sur la commune vaudoise de
+Vully-les-Lacs.
 
 4
 
 912.4.111
 
 Vigne et vin – O
-
-Le vignoble du Vully comprend les aires de production de raisins sises sur
-la commune fribourgeoise de Mont-Vully et sur la commune vaudoise de
-Vully-les-Lacs.
-2
 
 Art. 17
 
@@ -207,10 +203,14 @@ doivent être respectées.
 2
 Pour le vignoble du Vully, les teneurs naturelles minimales en sucre sont les
 suivantes:
-a) Chasselas: 64° Oechslé
-b) Autres blancs: 70° Oechslé
-c) Pinot noir: 75° Oechslé
-d) Autres rouges: 70° Oechslé
+a) Chasselas:
+64° Oechslé
+b) Autres blancs:
+70° Oechslé
+c) Pinot noir:
+75° Oechslé
+d) Autres rouges:
+70° Oechslé
 Art. 18
 Appellation d'origine contrôlée (AOC) – Vinification
 1
@@ -236,18 +236,18 @@ Conditions générales
 Les dénominations prévues aux articles 20a à 25b ne sont applicables que
 pour les apports de vendange répondant aux critères AOC définis aux articles
 13 à 19.
-
+Art. 20a Désignation des cépages blancs
+1
+Pour les vins blancs issus d'un seul cépage autre que le chasselas, la dési gnation de ce cépage est obligatoire.
 5
 
 912.4.111
 
 Vigne et vin – O
 
-Art. 20a Désignation des cépages blancs
-1
-Pour les vins blancs issus d'un seul cépage autre que le chasselas, la dési gnation de ce cépage est obligatoire.
-2
 Pour les vins blancs issus d'un assemblage de cépages dont les noms ne figurent pas sur l'étiquette, la mention «Assemblage de cépages» est obligatoire.
+2
+
 Art. 21
 Dénomination de cru
 1
@@ -283,20 +283,20 @@ Clos
 La dénomination de «clos» s'applique à la récolte d'une ou de plusieurs parcelles qui sont cadastrées comme telles.
 2
 L'appellation est suivie du nom cadastral associé au mot «clos».
-
+Art. 25a Vendanges tardives
+1
+La mention «Vendanges tardives» est réservée aux vins issus de raisins récoltés au moins quatorze jours après la date usuelle des vendanges de l'appellation et du cépage considérés.
 6
 
 912.4.111
 
 Vigne et vin – O
-
-Art. 25a Vendanges tardives
-1
-La mention «Vendanges tardives» est réservée aux vins issus de raisins récoltés au moins quatorze jours après la date usuelle des vendanges de l'appellation et du cépage considérés.
 2
-La richesse naturelle en sucre doit être supérieure à la moyenne de l'année.
 3
+
+La richesse naturelle en sucre doit être supérieure à la moyenne de l'année.
 Les opérations d'enrichissement ou de concentration du moût sont interdites.
+
 Art. 25b Sélection de grains nobles
 1
 La mention «Sélection de grains nobles» est réservée aux vins élaborés avec
@@ -319,7 +319,7 @@ table.
 Art. 27
 Contrôle qualitatif et quantitatif de la vendange – Acquit
 1
-Avant le début de chaque vendange, sur la base des données du cadastre viticole, le Service délivre à l'exploitant un certificat fixant la quantité maximale de raisin pouvant être utilisée pour la production de vin (art. 24b de l'ordonnance fédérale sur le vin).
+Avant le début de chaque vendange, sur la base des données du cadastre viticole, Grangeneuve délivre à l'exploitant un certificat fixant la quantité maximale de raisin pouvant être utilisée pour la production de vin (art. 24b de l'ordonnance fédérale sur le vin).
 2
 Lors de chaque apport de vendange, l'acquit doit être présenté à l'encaveur
 Art. 28
@@ -336,38 +336,39 @@ Contrôle qualitatif et quantitatif de la vendange – Obligations de
 l'encaveur
 1
 Pour chaque lot de vendange, l'encaveur doit saisir les données prévues à
-l'article 29 de l'ordonnance fédérale sur le vin, au moyen de l'outil informatique mis à sa disposition par le Service.
+l'article 29 de l'ordonnance fédérale sur le vin, au moyen de l'outil informatique mis à sa disposition par Grangeneuve.
+2
+Les données saisies doivent être transmises à Grangeneuve au plus tard le
+30 novembre de l'année du millésime, sauf pour les vendanges tardives pour
+lesquelles le délai est reporté au 31 décembre.
+
 7
 
 912.4.111
 
 Vigne et vin – O
 
-Les données saisies doivent être transmises au Service au plus tard le 30 novembre de l'année du millésime, sauf pour les vendanges tardives pour lesquelles le délai est reporté au 31 décembre.
-2
-
 Art. 29a
 
 Contrôle qualitatif et quantitatif de la vendange – Surveillance de
 l'autocontrôle
 1
-Le Service est chargé de la surveillance de l'autocontrôle de l'encaveur sur
-la base d'une analyse des risques.
+Grangeneuve est chargé de la surveillance de l'autocontrôle de l'encaveur
+sur la base d'une analyse des risques.
 2
 A cet effet, il dispose des commissaires viticoles et peut requérir l'appui du
 Service de la sécurité alimentaire et des affaires vétérinaires pour assurer
 l'exécution de contrôles spécialisés.
 3
-Le Service établit une fiche de cave pour chaque encaveur qui a encavé des
-raisins au titre des acquits délivrés par le Service.
+Grangeneuve établit une fiche de cave pour chaque encaveur qui a encavé
+des raisins au titre des acquits délivrés par Grangeneuve.
 Art. 29b
 
 Contrôle qualitatif et quantitatif de la vendange – Résultats du
 contrôle et statistiques
 1
-Le Service est responsable de la communication des résultats du contrôle de
-la vendange et des statistiques prévus à l'article 30b de l'ordonnance fédérale
-sur le vin.
+Grangeneuve est responsable de la communication des résultats du contrôle
+de la vendange et des statistiques prévus à l'article 30b de l'ordonnance fédérale sur le vin.
 Art. 30
 Contrôle du commerce des vins
 1
@@ -390,8 +391,9 @@ Les modalités et l'organisation des dégustations font l'objet d'une ordonnance
 Art. 32
 Dégustation – Périodicité
 1
-Le Service veille à ce que la production de chaque cave fasse l'objet d'une
+Grangeneuve veille à ce que la production de chaque cave fasse l'objet d'une
 dégustation officielle en moyenne tous les trois ans.
+
 8
 
 912.4.111
@@ -413,8 +415,7 @@ Dispositions finales
 Art. 35
 Mise à jour du cadastre viticole
 1
-Le Service procède à la mise à jour du cadastre viticole au plus tard jusqu'à
-la fin de l'année 2015.
+Le cadastre viticole a été mis à jour le 31 décembre 2015.
 2
 Les surfaces de vigne situées hors de la zone vinicole qui ne peuvent être
 mises au bénéfice d'une autorisation doivent être arrachées.
@@ -445,13 +446,13 @@ La liste des cépages blancs autorisés est la suivante:
 Aligoté
 Altesse
 Amigne
+Arvine (petite)
 9
 
 912.4.111
 
 Vigne et vin – O
 
-Arvine (petite)
 Auxerrois
 Bouvier
 Cabernet blanc
@@ -483,13 +484,13 @@ Sauvignon blanc
 Sauvignon Gris
 Sauvignon Soyhières
 Savagnin blanc
+Sémillon
 10
 
 912.4.111
 
 Vigne et vin – O
 
-Sémillon
 Seyval blanc
 Solaris
 Souvignier gris
@@ -522,13 +523,13 @@ Garanoir
 Humagne rouge
 Léon Millot
 Malbec
+Mara
 11
 
 912.4.111
 
 Vigne et vin – O
 
-Mara
 Maréchal Foch
 Merello
 Merlot
@@ -550,9 +551,10 @@ Art. A2-1 Edulcoration
 1
 L'édulcoration à l'aide de moût de raisins, de moût de raisins concentré, de
 moût de raisins concentré rectifié ou de tout autre produit similaire est interdite.
-2
 Pour les vins mousseux, l'utilisation de moût concentré rectifié est admise
 pour l'élaboration de liqueur de tirage ou d'expédition.
+2
+
 Art. A2-2 Enrichissement
 1
 Les opérations d'enrichissement peuvent porter le titre alcoométrique total
@@ -562,21 +564,21 @@ b) pour le vin rouge et le vin rosé, jusqu'à 15 % vol.
 2
 L'augmentation du titre alcoométrique volumique naturel ne peut dépasser
 2,5 % vol.
-
+Art. A2-3 Teneur en anhydride sulfureux
+1
+La teneur totale en anhydride sulfureux peut être portée jusqu'à 400 mg/l
+pour les vins de types vins doux, vendanges tardives et sélection de grains
+nobles.
 12
 
 912.4.111
 
 Vigne et vin – O
 
-Art. A2-3 Teneur en anhydride sulfureux
-1
-La teneur totale en anhydride sulfureux peut être portée jusqu'à 400 mg/l
-pour les vins de types vins doux, vendanges tardives et sélection de grains
-nobles.
-2
 Par vins doux, on entend les vins qui ont une teneur en sucre exprimée par
 la somme glucose et fructose égale ou supérieure à 45 g/l.
+2
+
 Art. A2-4 Teneur en acidité volatile
 1
 Les vins qui ont un titre alcoométrique volumique total égal ou supérieur à
@@ -646,6 +648,17 @@ Elément touché
 27.03.2020
 27.03.2020
 27.03.2020
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
 
 Acte
 Art. 13
@@ -685,6 +698,17 @@ Art. A2-3
 Art. A2-4
 Annexe 1
 Annexe 2
+Préambule
+Art. 6 al. 1
+Art. 8 al. 1
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 11 al. 3
+Art. 27 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29a al. 1
+Art. 29a al. 3
 
 Type de
 modification
@@ -726,6 +750,19 @@ introduit
 introduit
 abrogé
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+14
 
 Entrée en
 vigueur
@@ -767,17 +804,19 @@ vigueur
 01.04.2020
 01.04.2020
 01.04.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.10.2009
-01.04.2020
-01.10.2009
-
-Source (ROF depuis 2002)
-
 2009_113
 2010_040
 2010_040
@@ -816,34 +855,107 @@ Source (ROF depuis 2002)
 2020_036
 2020_036
 2020_036
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 12 al. 1
-Art. 13
-
-Type de
-modification
-acte de base
-modifié
-modifié
-
-Adoption
-01.10.2009
-27.03.2020
-11.03.2010
-
-14
-
-2009_113
-2020_036
-2010_040
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
 
 912.4.111
 
 Vigne et vin – O
+Adoption
+
 Elément touché
+
+26.11.2021
+26.11.2021
+26.11.2021
+
+Art. 29b al. 1
+Art. 32 al. 1
+Art. 35 al. 1
+
+Type de
+modification
+modifié
+modifié
+modifié
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.10.2009
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2020
+01.10.2009
+01.07.2015
+01.07.2011
+01.07.2011
+01.07.2018
+01.07.2011
+01.10.2009
+01.07.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2018
+01.01.2022
+01.07.2018
+01.07.2015
+01.01.2022
+01.01.2022
+01.07.2018
+01.01.2022
+01.01.2022
+01.07.2018
+01.01.2022
+01.01.2022
+01.07.2018
+01.07.2018
+01.01.2022
+01.10.2009
+01.07.2015
+01.04.2020
+01.04.2020
+
+Source (ROF depuis 2002)
+
+2021_161
+2021_161
+2021_161
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Préambule
+Art. 6 al. 1
+Art. 8 al. 1
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 13
 Art. 14
 Art. 15
 Art. 16
@@ -857,16 +969,157 @@ Art. 20a
 Art. 25a
 Art. 25b
 Art. 27
+Art. 27 al. 1
 Art. 28
 Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
 Art. 29a
+Art. 29a al. 1
+Art. 29a al. 3
 Art. 29b
+Art. 29b al. 1
+Art. 32 al. 1
 Art. 33
 Art. 34
+Art. 35 al. 1
 Art. 35a
 Art. 35b
 Section A1
 Art. A1-1
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+
+Adoption
+01.10.2009
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+26.11.2021
+27.03.2020
+11.03.2010
+01.07.2015
+01.07.2011
+01.07.2011
+25.04.2018
+01.07.2011
+11.03.2010
+01.07.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+25.04.2018
+26.11.2021
+25.04.2018
+25.04.2018
+26.11.2021
+26.11.2021
+25.04.2018
+26.11.2021
+26.11.2021
+25.04.2018
+26.11.2021
+26.11.2021
+25.04.2018
+25.04.2018
+26.11.2021
+11.03.2010
+01.07.2015
+27.03.2020
+27.03.2020
+
+15
+
+2009_113
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2021_161
+2020_036
+2010_040
+2015_071
+2011_060
+2011_060
+2018_028
+2011_060
+2010_040
+2011_060
+2015_071
+2015_071
+2015_071
+2015_071
+2015_071
+2018_028
+2021_161
+2018_028
+2018_028
+2021_161
+2021_161
+2018_028
+2021_161
+2021_161
+2018_028
+2021_161
+2021_161
+2018_028
+2018_028
+2021_161
+2010_040
+2015_071
+2020_036
+2020_036
+
+912.4.111
+
+Vigne et vin – O
+Elément touché
 Art. A1-2
 Section A2
 Art. A2-1
@@ -882,29 +1135,6 @@ Annexe 2
 
 Type de
 modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -919,29 +1149,6 @@ introduit
 abrogé
 
 Adoption
-01.07.2015
-01.07.2011
-01.07.2011
-25.04.2018
-01.07.2011
-11.03.2010
-01.07.2011
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-25.04.2018
-25.04.2018
-25.04.2018
-25.04.2018
-25.04.2018
-25.04.2018
-25.04.2018
-11.03.2010
-01.07.2015
-27.03.2020
-27.03.2020
 27.03.2020
 27.03.2020
 27.03.2020
@@ -955,33 +1162,10 @@ Adoption
 01.07.2015
 27.03.2020
 
-15
+16
 
 Entrée en
 vigueur
-01.07.2015
-01.07.2011
-01.07.2011
-01.07.2018
-01.07.2011
-01.10.2009
-01.07.2011
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2018
-01.07.2018
-01.07.2015
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.10.2009
-01.07.2015
-01.04.2020
-01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
@@ -996,29 +1180,6 @@ vigueur
 01.04.2020
 
 Source (ROF depuis 2002)
-2015_071
-2011_060
-2011_060
-2018_028
-2011_060
-2010_040
-2011_060
-2015_071
-2015_071
-2015_071
-2015_071
-2015_071
-2018_028
-2018_028
-2018_028
-2018_028
-2018_028
-2018_028
-2018_028
-2010_040
-2015_071
-2020_036
-2020_036
 2020_036
 2020_036
 2020_036
