@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/599"
 title: "Verordnung vom 15. Oktober 2003 über die Lenkungsabgabe auf Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (BDSV)"
 short: "BDSV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/599/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2003-599-20090101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/599/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-599-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
 814.020
 
-Verordnung<br>über die Lenkungsabgabe auf Benzin und Dieselöl <br>mit einem Schwefelgehalt von mehr als 0,001 Prozent
+Verordnung <br>über die Lenkungsabgabe auf Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent
 
 (BDSV)
 
-vom 15. Oktober 2003
+vom 15. Oktober 2003 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 35*b*<sup>bis</sup> Absätze 4–6 des Umweltschutzgesetzes vom <br>7. Oktober 1983[^1],
+gestützt auf Artikel 35*b*<sup>bis</sup> Absätze 4–6 des Umweltschutzgesetzes vom 7. Oktober 1983[^1],
 
 verordnet:
 
@@ -34,28 +34,28 @@ verordnet:
 
 ###### Art. 2 Vollzug
 
-<sup>1</sup> Die Eidgenössische Zollverwaltung vollzieht diese Verordnung mit Ausnahme der Bestimmungen über die Verteilung des Abgabeertrages. Die Zollverwaltung erhält 2,5 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für ihren Aufwand.
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^3] vollzieht diese Verordnung mit Ausnahme der Bestimmungen über die Verteilung des Abgabeertrages. Das BAZG erhält 2,5 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für seinen Aufwand.
 
-<sup>2</sup> Das Bundesamt für Umwelt[^3] (Bundesamt) vollzieht die Bestimmungen über die Verteilung des Abgabeertrages. Es untersucht die Wirkung der Abgabe auf die Umweltqualität und veröffentlicht die Ergebnisse regelmässig.
+<sup>2</sup> Das Bundesamt für Umwelt[^4] (Bundesamt) vollzieht die Bestimmungen über die Verteilung des Abgabeertrages. Es untersucht die Wirkung der Abgabe auf die Umweltqualität und veröffentlicht die Ergebnisse regelmässig.
 
 ###### Art. 3 Abgabesatz
 
-Der Abgabesatz für Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (% Masse) beträgt 3 Rappen je Liter bei 15 ºC.
+Der Abgabesatz für Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (% Masse) beträgt 3 Rappen je Liter bei 15 °C.
 
 ###### Art. 4 Messverfahren
 
-- [tab] <sup>1</sup> Die Probenerhebung erfolgt nach den Bestimmungen der Zollgesetzgebung.
+<sup>1</sup> Die Probenerhebung erfolgt nach den Bestimmungen der Zollgesetzgebung.
 
 <sup>2</sup>
 
 Der Schwefelgehalt wird nach einer der folgenden Analysemethoden ermittelt:
 
-- a. PrEN ISO/DIS 20846:2002[^4];
-- b. PrEN ISO/DIS 20884:2002[^5].
+- a. PrEN ISO/DIS 20846:2002[^5];
+- b. PrEN ISO/DIS 20884:2002[^6].
 
-<sup>3</sup> Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der Kriterien ausgewertet, die in der Norm ISO 4259:1992[^6] Artikel 9 beschrieben sind.
+<sup>3</sup> Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der Kriterien ausgewertet, die in der Norm ISO 4259:1992[^7] Artikel 9 beschrieben sind.
 
-###### Art. 5[^7] Verteilung des Abgabeertrages
+###### Art. 5[^8] Verteilung des Abgabeertrages
 
 <sup>1</sup> Die Versicherer verteilen im Auftrag und unter Aufsicht des Bundesamts den Abgabeertrag an die Bevölkerung. Der Abgabeertrag wird jährlich als Jahresertrag im Umfang der Einnahmen per 31. Dezember einschliesslich Zinsen verteilt. Die Verteilung erfolgt jeweils im übernächsten Jahr (Verteilungsjahr).
 
@@ -63,8 +63,8 @@ Der Schwefelgehalt wird nach einer der folgenden Analysemethoden ermittelt:
 
 Als Versicherer gelten:
 
-- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^8] über die Krankenversicherung (KVG);
-- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^9] über die Militärversicherung (MVG).
+- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^9] über die Krankenversicherung (KVG);
+- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^10] über die Militärversicherung (MVG).
 
 <sup>3</sup> Die Versicherer verteilen den Jahresertrag, indem sie ihn mit den im Verteilungsjahr fälligen Prämienrechnungen der Versicherten verrechnen. Sie informieren die Versicherten darüber anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr.
 
@@ -89,10 +89,11 @@ Sie verteilen den Jahresertrag gleichmässig auf alle Personen, die am 1. Januar
 
 [^1]: SR 814.01
 [^2]: SR 641.61
-[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^4]: Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^5]: Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^6]: Bezugsquelle: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^7]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
-[^8]: SR 832.10
-[^9]: SR 833.1
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^5]: Die Methode kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerische Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^6]: Die Methode kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerische Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^7]: Die Methode kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerische Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^8]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^9]: SR 832.10
+[^10]: SR 833.1

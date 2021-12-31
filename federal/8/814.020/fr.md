@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/599"
 title: "Ordonnance du 15 octobre 2003 sur la taxe d'incitation sur l'essence et l'huile diesel d'une teneur en soufre supérieure à 0,001 % (OEDS)"
 short: "OEDS"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/599/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-599-20090101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/599/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-599-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
 814.020
 
-Ordonnance<br>sur la taxe d’incitation sur l’essence et l’huile diesel d’une teneur en soufre supérieure à 0,001 %
+Ordonnance <br>sur la taxe d’incitation sur l’essence et l’huile diesel d’une teneur en soufre supérieure à 0,001 %
 
 (OEDS)
 
-du 15 octobre 2003 (Etat le 1<sup>er</sup> janvier 2009)
+du 15 octobre 2003 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -34,13 +34,13 @@ arrête:
 
 ###### Art. 2 Exécution
 
-<sup>1</sup> L’Administration fédérale des douanes est chargée de l’exécution, à l’exception des dispositions concernant la répartition du produit de la taxe. L’Administration des douanes prélève 2,5 % des recettes totales (produit brut) à titre de dédommagement pour son travail.
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^3] est chargé de l’exécution, à l’exception des dispositions concernant la répartition du produit de la taxe. L’OFDF prélève 2,5 % des recettes totales (produit brut) à titre de dédommagement pour son travail.
 
-<sup>2</sup> L’Office fédéral de l’environnement[^3] (office) exécute les dispositions concernant la répartition du produit de la taxe. Il examine l’effet de la taxe sur la qualité de l’air et publie régulièrement les résultats obtenus.
+<sup>2</sup> L’Office fédéral de l’environnement[^4] (office) exécute les dispositions concernant la répartition du produit de la taxe. Il examine l’effet de la taxe sur la qualité de l’air et publie régulièrement les résultats obtenus.
 
 ###### Art. 3 Taux de la taxe
 
-Le taux de la taxe est fixé à 3 centimes par litre d’essence et d’huile diesel d’une teneur en soufre supérieure à 0,001 % (% masse) à 15 ºC.
+Le taux de la taxe est fixé à 3 centimes par litre d’essence et d’huile diesel d’une teneur en soufre supérieure à 0,001 % (% masse) à 15 °C.
 
 ###### Art. 4 Méthode de mesure
 
@@ -50,12 +50,12 @@ Le taux de la taxe est fixé à 3 centimes par litre d’essence et d’huile di
 
 La teneur en soufre est déterminée selon l’une des méthodes d’analyse suivantes:
 
-- a. prEN ISO/DIS 20846:2002[^4];
-- b. prEN ISO/DIS 20884:2002[^5].
+- a. prEN ISO/DIS 20846:2002[^5];
+- b. prEN ISO/DIS 20884:2002[^6].
 
-<sup>3</sup> Les résultats de mesure sont évalués selon les critères définis à l’art. 9 de la norme ISO 4259:1992[^6].
+<sup>3</sup> Les résultats de mesure sont évalués selon les critères définis à l’art. 9 de la norme ISO 4259:1992[^7].
 
-###### Art. 5[^7] Répartition du produit de la taxe
+###### Art. 5[^8] Répartition du produit de la taxe
 
 <sup>1</sup> Les assureurs redistribuent le produit de la taxe à la population sur mandat et sous surveillance de l’office. Le produit de la taxe est redistribué chaque année comme produit annuel correspondant aux recettes au 31 décembre, intérêts compris. La redistribution a lieu deux ans après (année de redistribution).
 
@@ -63,8 +63,8 @@ La teneur en soufre est déterminée selon l’une des méthodes d’analyse sui
 
 On entend par assureurs:
 
-- a. les assureurs qui pratiquent l’assurance-maladie obligatoire au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^8];
-- b. l’assurance militaire au sens de la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)[^9].
+- a. les assureurs qui pratiquent l’assurance-maladie obligatoire au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^9];
+- b. l’assurance militaire au sens de la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)[^10].
 
 <sup>3</sup> Les assureurs redistribuent le produit annuel en le déduisant de la prime des assurés exigible durant l’année de redistribution. Ils en informent les assurés en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution.
 
@@ -89,10 +89,11 @@ Ils redistribuent le produit annuel de manière égale entre toutes les personne
 
 [^1]: RS 814.01
 [^2]: RS 641.61
-[^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^4]: Commande : Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^5]: Commande : Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^6]: Commande : Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^7]: Nouvelle teneur selon le ch. 2 de l’annexe de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
-[^8]: RS 832.10
-[^9]: RS 833.1
+[^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^5]: Cette méthode peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^6]: Cette méthode peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^7]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^8]: Nouvelle teneur selon le ch. 2 de l’annexe de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
+[^9]: RS 832.10
+[^10]: RS 833.1
