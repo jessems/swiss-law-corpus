@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/120054/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/215173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Macht beruhen auf dem Grundsatz der Gewaltenteilung.
 ausüben.
 Art. 4 Der Kanton arbeitet mit den Gemeinden, den anderen ZusammenKantonen, dem Bund und, in seinem Zuständigkeitsbereich, mit dem arbeit
 Ausland zusammen.
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 1
 
@@ -149,7 +149,7 @@ mit Rechtsmittelbelehrung.
 Art. 19 1 Die Sozialziele der Bundesverfassung4 sind auch Sozial- Sozialziele
 ziele des Kantons und der Gemeinden.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 3
 
@@ -231,7 +231,7 @@ allgemeine Anregung behandelt.
 4 Hat sie die Form der allgemeinen Anregung, so bestimmt der
 Kantonsrat, in welcher Rechtsform sie umgesetzt wird.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 5
 
@@ -318,8 +318,8 @@ b. interkantonale und internationale Verträge, deren Inhalt Gesetzesrang hat;
 c. Beschlüsse des Kantonsrates, die durch Gesetz dem Referendum
 unterstellt sind;
 d. Beschlüsse des Kantonsrates über:
-1. neue einmalige Ausgaben von mehr als 6 Millionen Franken,
-2. neue wiederkehrende Ausgaben von jährlich mehr als 600 000
+1.8 neue einmalige Ausgaben von mehr als 4 Millionen Franken,
+2.8 neue wiederkehrende Ausgaben von jährlich mehr als 400 000
 Franken;
 e. Beschlüsse des Kantonsrates von grundlegender Bedeutung, die
 langfristige Auswirkungen auf die allgemeinen Lebensgrundlagen
@@ -332,7 +332,7 @@ a. 3000 Stimmberechtigte (Volksreferendum);
 b. 12 politische Gemeinden, die Stadt Zürich oder die Stadt Winterthur (Gemeindereferendum);
 c. 45 Mitglieder des Kantonsrates (Kantonsratsreferendum).
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 7
 
@@ -420,7 +420,7 @@ Art. 41 1 Die Amtsdauer der Behördenmitglieder beträgt vier Amtsdauer
 Jahre.
 2 Für die Richterinnen und Richter beträgt sie sechs Jahre.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 9
 
@@ -527,14 +527,14 @@ b.
 c.
 d.
 
-Art. 56 1 Der Kantonsrat beschliesst mit einfachem Mehr über: Finanzbefugnisse
+Art. 568 1 Der Kantonsrat beschliesst mit einfachem Mehr über: Finanzbefugnisse
 das Budget;
 den Steuerfuss für die Staatssteuer;
 die Genehmigung der Staatsrechnung;
-die Veräusserung von Vermögenswerten über 3 Millionen Franken,
+die Veräusserung von Vermögenswerten über 4 Millionen Franken,
 die öffentlichen Zwecken dienen.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 11
 
@@ -545,9 +545,8 @@ Kantonsverfassung
 2
 
 Der Zustimmung der Mehrheit aller Mitglieder bedürfen:
-a. neue einmalige Ausgaben von mehr als 3 Millionen Franken;
-b. neue wiederkehrende Ausgaben von jährlich mehr als 300 000
-Franken;
+a. neue einmalige Ausgaben von mehr als 4 Millionen Franken;
+b. neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 c. Beschlüsse im Rahmen der Budgetberatung, die zu einer höheren
 Belastung des Kantons gegenüber dem Entwurf des Regierungsrates führen;
 d. Bestimmungen, die Staatsbeiträge oder Finanzausgleichsbeträge
@@ -625,10 +624,10 @@ Art. 67 1 Der Regierungsrat leitet in der Regel das Vorverfahren Aufgaben bei
 der Rechtsetzung. Er weist in seinen Berichten auf die langfristigen der Rechtsetzung
 ökologischen, wirtschaftlichen und sozialen Auswirkungen hin.
 2 Er kann Verordnungen über den Vollzug von Gesetzen erlassen.
-Art. 68 1 Der Regierungsrat erarbeitet den Budgetentwurf und Finanzbefugnisse
+Art. 688 1 Der Regierungsrat erarbeitet den Budgetentwurf und Finanzbefugnisse
 die Staatsrechnung.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 13
 
@@ -639,11 +638,11 @@ Kantonsverfassung
 2
 
 Er beschliesst im Rahmen des Budgets über:
-a. neue einmalige Ausgaben bis 3 Millionen Franken;
-b. neue wiederkehrende Ausgaben bis jährlich 300 000 Franken;
+a. neue einmalige Ausgaben bis 4 Millionen Franken;
+b. neue wiederkehrende Ausgaben bis jährlich 400 000 Franken;
 c. gebundene Ausgaben.
 3 Er beschliesst über die Veräusserung von Vermögenswerten bis
-3 Millionen Franken, die öffentlichen Zwecken dienen.
+4 Millionen Franken, die öffentlichen Zwecken dienen.
 Interkantonale
 und internationale Zusammenarbeit
 
@@ -726,7 +725,7 @@ sieht in begründeten Fällen Ausnahmen vor.
 2 In besonderen Fällen kann das Gesetz vorsehen, dass öffentlichrechtliche Ansprüche in einem gerichtlichen Verfahren geltend gemacht
 werden müssen.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 15
 
@@ -816,7 +815,7 @@ Art. 86 1 Das Gesetz regelt die Volksrechte in der Gemeinde. Es Volksrechte in
 sieht insbesondere ein Initiativrecht, ein Referendumsrecht und ein der Gemeinde
 Anfragerecht vor.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 17
 
@@ -910,7 +909,7 @@ Art. 96 1 Zur dezentralen Erfüllung kantonaler Aufgaben ist der Dezentrale Aufg
 Kanton in Bezirke eingeteilt. Das Gesetz bezeichnet ihre Gebiete.
 2 Das Gesetz kann aus wichtigen Gründen für einzelne Aufgaben
 eine andere Gebietseinteilung vorsehen.
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 19
 
@@ -998,7 +997,7 @@ eine ausreichende, umweltschonende, wirtschaftliche und sichere Energieversorgun
 2 Er schafft Anreize für die Nutzung einheimischer und erneuerbarer Energie und für den rationellen Energieverbrauch.
 3 Er sorgt für eine sichere und wirtschaftliche Elektrizitätsversorgung.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 21
 
@@ -1110,7 +1109,7 @@ Transparenz, Vergleichbarkeit und Öffentlichkeit.
 Staatsbeiträgen wird der Förderung von umweltgerechtem Verhalten
 besondere Beachtung geschenkt.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 23
 
@@ -1204,7 +1203,7 @@ Körperschaft und die christkatholische Kirchgemeinde sind im Rahmen des kantona
 a. das Stimm- und Wahlrecht in ihren eigenen Angelegenheiten nach
 rechtsstaatlichen und demokratischen Grundsätzen in einem Erlass, welcher dem obligatorischen Referendum untersteht;
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 25
 
@@ -1299,7 +1298,7 @@ Inkrafttreten dieser Verfassung eingetreten ist.
 Art. 142 1 Mitglieder von Behörden bleiben bis zum Ablauf der Behörden
 Amtsdauer nach bisherigem Recht im Amt.
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 27
 
@@ -1344,8 +1343,8 @@ Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005
 3 LS 131.1.
 4 SR 101.
 5 Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In
-Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss
-vom 29. September 2011 (BBl 2011, 7619).
+Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom
+29. September 2011 (BBl 2011, 7619).
 2
 
 28
@@ -1362,6 +1361,9 @@ vom 24. September 2014 (BBl 2014, 7859).
 7 Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In
 Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss
 vom 17. September 2018 (BBl 2018, 6287).
-1. 1. 19 - 103
+8 Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03).
+In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss
+vom 16. März 2022 (BBl 2022, 780).
+1. 1. 22 - 115
 
 29
