@@ -4,20 +4,20 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/413"
 title: "Ordinanza del 12 giugno 2015 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20190701/it/xml/fedlex-data-admin-ch-eli-cc-2015-413-20190701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-413-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 951.251
 
-Ordinanza<br>sugli aiuti finanziari alle organizzazioni <br>che concedono fideiussioni alle piccole e medie imprese
+Ordinanza<br>sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese
 
-del 12 giugno 2015 (Stato 1° luglio 2019)
+del 12 giugno 2015 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 12 capoverso 1 della legge federale del 6 ottobre 2006[^1] <br>sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole <br>e medie imprese (legge),
+visto l’articolo 12 capoverso 1 della legge federale del 6 ottobre 2006[^1] <br>sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese (legge),
 
 ordina:
 
@@ -167,9 +167,9 @@ Gli elementi determinanti per il calcolo del contributo per la copertura delle p
 
 # Sezione 4: Finanziamento
 
-###### Art. 16
+###### Art. 16[^16]
 
-Il DEFR decide in merito alla liberazione di crediti entro i limiti dei crediti quadro conformemente all’articolo 8 capoverso 1 della legge.
+Il DEFR decide in merito alla liberazione di crediti entro i limiti dei crediti d’impegno conformemente all’articolo 8 capoverso 1 della legge.
 
 # Sezione 5: Controllo e sorveglianza
 
@@ -183,7 +183,7 @@ Le organizzazioni sono tenute a:
 - b. presentarle ogni anno il loro rapporto di gestione riveduto insieme ai conti annuali;
 - c. fornirle periodicamente indicazioni sul probabile importo delle loro perdite da fideiussioni.
 
-<sup>2</sup> Esse devono far esaminare i loro conti annuali da un organo di revisione che soddisfi i requisiti dell’ordinanza del 22 agosto 2007[^16] sui revisori.
+<sup>2</sup> Esse devono far esaminare i loro conti annuali da un organo di revisione che soddisfi i requisiti dell’ordinanza del 22 agosto 2007[^17] sui revisori.
 
 ###### Art. 18 Sorveglianza
 
@@ -195,17 +195,17 @@ Le organizzazioni sono tenute a:
 
 ###### Art. 19 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 febbraio 2007[^17] sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese è abrogata.
+L’ordinanza del 28 febbraio 2007[^18] sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese è abrogata.
 
 ###### Art. 20 Disposizioni transitorie
 
-<sup>1</sup> Le fideiussioni concesse prima dell’entrata in vigore della presente ordinanza sono ancora rette dalle disposizioni dell’ordinanza del 15 ottobre 1998[^18] concernente l’assunzione delle perdite su fideiussioni con rischio elevato o dell’ordinanza del 28 febbraio 2007[^19] sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese.
+<sup>1</sup> Le fideiussioni concesse prima dell’entrata in vigore della presente ordinanza sono ancora rette dalle disposizioni dell’ordinanza del 15 ottobre 1998[^19] concernente l’assunzione delle perdite su fideiussioni con rischio elevato o dell’ordinanza del 28 febbraio 2007[^20] sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese.
 
 <sup>2</sup> Le decisioni relative ai riconoscimenti basate sull’ordinanza del 28 febbraio 2007 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese rimangono valide.
 
-###### Art. 20a[^20] Disposizione transitoria della modifica del 22 maggio 2019
+###### Art. 20a[^21] Disposizione transitoria della modifica del 22 maggio 2019
 
-I contratti di fideiussione in corso all’entrata in vigore della modifica del 22 maggio 2019 rimangono in essere conformemente al diritto anteriore[^21] fino alla loro scadenza ordinaria.
+I contratti di fideiussione in corso all’entrata in vigore della modifica del 22 maggio 2019 rimangono in essere conformemente al diritto anteriore[^22] fino alla loro scadenza ordinaria.
 
 ###### Art. 21 Entrata in vigore
 
@@ -226,9 +226,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2016.
 [^13]: Nuovo testo giusta il n. I dell’O del 22 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1785).
 [^14]: RS 220
 [^15]: Nuovo testo giusta il n. I dell’O del 22 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1785).
-[^16]: RS 221.302.3
-[^17]: [RU 2007 699 3363]
-[^18]: RU 1998 2644
-[^19]: RU 2007 699 3363
-[^20]: Introdotto dal n. I dell’O del 22 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1785).
-[^21]: RU 1998 2644, 2007 699 3363
+[^16]: Nuovo testo giusta l’all. n. 7 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^17]: RS 221.302.3
+[^18]: [RU 2007 699 3363]
+[^19]: RU 1998 2644
+[^20]: RU 2007 699 3363
+[^21]: Introdotto dal n. I dell’O del 22 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1785).
+[^22]: RU 1998 2644, 2007 699 3363
