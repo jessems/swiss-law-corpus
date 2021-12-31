@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/6719/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/7067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 16.11.1965 (Fassung in Kraft getreten am 01.01.2021)
+vom 16.11.1965 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -143,7 +143,7 @@ beschliesst:
 
 ###### Art. 22 Übergangsbestimmung
 
-<sup>1</sup> Bis 31. Dezember 2021 übernimmt der Staat 100 % des Beitrags nach Artikel 14 Abs. 1 Bst. b.
+<sup>1</sup> Bis zum Inkrafttreten des ersten Pakets der Aufgabenentflechtung zwischen Staat und Gemeinden (DETTEC) übernimmt der Staat 100 % des Beitrags nach Artikel 14 Abs. 1 Bst. b.
 
 <sup>2</sup> In dieser Zeit wird der Artikel 15 nicht angewendet.
 
@@ -222,6 +222,7 @@ BL/AGS 1965 f 192 / d 195
 | 18.09.2020 | Art. 2 Abs. 2 | eingefügt | 01.01.2021 | 2020_122 |
 | 18.09.2020 | Art. 12a | eingefügt | 01.01.2021 | 2020_122 |
 | 18.09.2020 | Art. 13 Abs. 2<sup>bis</sup> | geändert | 01.01.2021 | 2020_122 |
+| 02.11.2021 | Art. 22 Abs. 1 | geändert | 01.01.2022 | 2021_137 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -280,5 +281,6 @@ BL/AGS 1965 f 192 / d 195
 | Art. 22 | geändert | 11.11.2010 | 01.01.2011 | 2010_123 |
 | Art. 22 | geändert | 17.11.2015 | 01.01.2016 | 2015_113 |
 | Art. 22 Abs. 1 | geändert | 13.12.2018 | 01.01.2019 | 2018_123 |
+| Art. 22 Abs. 1 | geändert | 02.11.2021 | 01.01.2022 | 2021_137 |
 
 [^1]: Heute: Direktion für Gesundheit und Soziales.
