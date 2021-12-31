@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2021-08-16"
-source: "https://www.lexfind.ch/tolv/208711/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
 
 Etat au
-16 août 2021
+1er janvier 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -1131,29 +1131,32 @@ b) en cas de décès du conjoint ou de la conjointe, d'un-e partenaire enregistr
 c) en cas de décès d'un-e parent-e ou allié-e du deuxième degré: 1 à 3 jours;
 d) abrogée;
 e) en cas de déménagement: 1 jour;
-f) en cas de garde d’un enfant malade: 1 à 3 jours.
+f) en cas de garde d’un enfant malade: 1 à 3 jours;
+g) en cas de prise en charge d’un membre de sa famille ou du partenaire atteint
+dans sa santé: jusqu’à 10 jours par an.
 Si l'un de ces événements se produit pendant les vacances de la personne
 concernée ou un jour férié, aucun congé compensatoire n'est accordé.
 3
-
-2. de 6 jours à 1
-mois
 
 41)
 
 Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013
 Teneur selon A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
 43) Introduit par A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
-44) Teneur selon A du 30 mai 2012 (FO 2012 N° 22) avec effet au 1 er juin 2012, A du 8 janvier
-2019 (FO 2019 N° 2) avec effet au 1er janvier 2019 et A du 10 avril 2019 (FO 2019 N° 15) avec
-effet au 1er mai 2019
+44) Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1 er janvier 2019, A du 10 avril
+2019 (FO 2019 N° 15) avec effet au 1er mai 2019 et A du 15 décembre 2021 (FO 2021 N° 50)
+avec effet au 1er janvier 2022
 42)
 
 14
 
 152.513
+2. de 6 jours à 1
+mois
+
 Art. 5145) Des congés payés ou non payés de six jours à un mois peuvent
 exceptionnellement être accordés par l'autorité.
+
 Congés de longue
 durée
 
@@ -1250,9 +1253,40 @@ mois au maximum.
 Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra être
 partagé avec le père pour autant que la mère y consente et que la part de son
 propre congé soit d'au moins 8 semaines.
+Congé pour la
+prise en charge
+d’un enfant
+gravement atteint
+dans sa santé en
+raison d’une
+maladie ou d’un
+accident
+
+Art. 52d51) 1Si le membre du personnel enseignant ou de direction a droit à une
+allocation de prise en charge au sens des articles 16i à 16m LAPG, il a droit à
+un congé de prise en charge de 14 semaines au plus.
+2
+
+Le congé de prise en charge doit être pris dans un délai-cadre de 18 mois. Le
+délai-cadre commence à courir le jour pour lequel la première indemnité
+journalière est versée.
+Lorsque les deux parents travaillent, ils ne peuvent prétendre qu’à un seul
+congé de prise en charge de 14 semaines qu’ils peuvent, cas échéant, se
+partager à leur convenance.
+3
+
+4
+
+Le congé peut être pris en une fois ou sous forme de journées.
+
+La directrice ou le directeur de l’établissement est informé-e sans délai des
+modalités selon lesquelles le congé est pris et de tout changement. L’organe de
+gestion administrative et salariale reçoit communication des données y relatives.
+5
+
 Congé d'adoption
 
-Art. 5351) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+Art. 5352) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 vacances scolaires et les jours fériés qui y sont liés, débute dès la prise en
 charge effective de l'enfant.
 2
@@ -1262,7 +1296,7 @@ Il est ininterrompu et ne peut en principe être échelonné.
 Congés
 sabbatiques
 
-Art. 5452) 1L'autorité de nomination est compétente pour accorder des congés
+Art. 5453) 1L'autorité de nomination est compétente pour accorder des congés
 sabbatiques aux conditions prévues à l'article 75a de la loi sur le statut de la
 fonction publique, du 28 juin 1995 (ci-après: la loi).
 2
@@ -1279,6 +1313,18 @@ L'autorité et la personne concernée en fixent les modalités par convention.
 Le département élabore la documentation nécessaire à la préparation et à la
 mise en œuvre des congés, en collaboration avec les représentants des
 associations professionnelles et les services de l'Etat concernés.
+
+50)
+
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Introduit par A du 15 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
+52) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+53) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+51)
+
+16
+
+152.513
 Communication
 
 Art. 55 L'autorité communique au service concerné du département les congés
@@ -1303,17 +1349,6 @@ taux de l'activité subsistante.
 
 Le passage d'un degré d'activité réduite à un autre est subordonné à toutes les
 conditions prévues par le présent article.
-
-50)
-
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-52) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-51)
-
-16
-
-152.513
 Mise à la retraite
 différée des
 femmes
@@ -1327,11 +1362,11 @@ La demande précise la durée prévisible du prolongement d'activité.
 
 CHAPITRE 11
 Suppression de poste, priorité à l'engagement, démission et
-renvoi53)
+renvoi54)
 Suppression de
 poste
 
-Art. 5854) 1Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux
+Art. 5855) 1Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux
 rapports de service de la personne qui en a la charge conformément à l'article
 44 de la loi.
 2
@@ -1351,9 +1386,8 @@ des délais légaux.
 La même règle est applicable lors d'une réduction de poste.
 
 Priorité à
-Art. 58a55) 1Dans les établissements d'enseignement public créés par une ou
-l'engagement dans
-plusieurs communes ou par d'autres personnes morales et reconnus par l'Etat,
+Art. 58a56) 1Dans les établissements d'enseignement public créés par une ou
+l'engagement dans plusieurs communes ou par d'autres personnes morales et reconnus par l'Etat,
 la scolarité
 les membres du personnel enseignant ou de direction nommés et dont le poste
 obligatoire
@@ -1364,6 +1398,17 @@ a été supprimé, bénéficient d'une priorité à l'engagement.
 Elle leur permet d'être engagés prioritairement à un poste d'enseignant vacant
 correspondant à leur profil tout en conservant leur statut de titulaire de fonction
 publique nommé.
+
+54)
+
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+56) Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+55)
+
+17
+
+152.513
 3
 
 La priorité à l'engagement ne donne pas droit au maintien du taux d'activité
@@ -1387,17 +1432,6 @@ Réinsertion
 Art. 59 1Le département s'efforce d'assurer aux personnes dont le poste est
 supprimé un autre poste équivalent dans une école du canton ou, à défaut, dans
 le canton.
-
-53)
-
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-55) Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-54)
-
-17
-
-152.513
 2
 
 En cas de nécessité, il peut publier des offres publiques d'emploi auxquelles
@@ -1406,7 +1440,7 @@ Démission dans la
 scolarité
 obligatoire
 
-Art. 59a56) 1En cas de démission, les membres du personnel enseignant ou de
+Art. 59a57) 1En cas de démission, les membres du personnel enseignant ou de
 direction avertissent par écrit leur autorité d'engagement dans le délai prescrit
 par l'article 43 LSt.
 2
@@ -1417,7 +1451,7 @@ Renvoi dans la
 scolarité
 obligatoire
 
-Art. 59b57) 1Les procédures de renvoi pour justes motifs ou raison grave sont
+Art. 59b58) 1Les procédures de renvoi pour justes motifs ou raison grave sont
 du ressort de l'autorité d'engagement ou, par délégation, de la direction d'école
 conformément aux articles 46 et 80 LSt.
 2
@@ -1430,7 +1464,7 @@ Informatique scolaire
 Informatique
 1. Principes
 
-Art. 6058) 1Les utilisateurs de l'informatique scolaire respectent les dispositions
+Art. 6059) 1Les utilisateurs de l'informatique scolaire respectent les dispositions
 légales et réglementaires en vigueur, ainsi que les codes de déontologie ou
 chartes régissant l'usage de l'informatique dans le ou les établissements qui les
 emploient. Il respecte notamment les règles de protection et de sécurité des
@@ -1444,6 +1478,16 @@ b) le traitement non autorisé de données d'autres utilisateurs;
 c) l'atteinte à leur personnalité et à leur sensibilité, notamment par le biais de
 messages, textes ou images provocants, immoraux ou attentatoires à
 l'honneur;
+57)
+
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+59) Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
+58)
+
+18
+
+152.513
 d) le traitement de données illégales, par consultation, téléchargement,
 stockage ou diffusion;
 e) l'utilisation ou la copie non autorisée de logiciels;
@@ -1452,25 +1496,13 @@ protégées par la loi fédérale du 9 octobre 1992 sur le droit d'auteur et les
 droits voisins.
 2. Journal
 
-Art. 6159) 1Les traitements de données effectués sur les ordinateurs connectés
+Art. 6160) 1Les traitements de données effectués sur les ordinateurs connectés
 au réseau pédagogique neuchâtelois peuvent être journalisés, afin de permettre
 à l'office de l'informatique scolaire et de l'organisation (ci-après: l'office) de
 vérifier a posteriori que les données ont été traitées conformément à la
 réglementation régissant l'utilisation de l'informatique scolaire. Sur demande de
 l'autorité hiérarchique concernée et s'il existe des indices de violation, la
 vérification peut cibler un utilisateur particulier.
-
-56)
-
-Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-58) Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
-59) Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
-57)
-
-18
-
-152.513
 2
 
 Lorsque la vérification met en lumière des irrégularités ponctuelles et de peu de
@@ -1479,7 +1511,7 @@ réitérées ou qu'elles sont graves, l'office en avise directement l'autorité
 hiérarchique dont l'utilisateur dépend.
 3. Sanctions
 
-Art. 6260) Tout contrevenant aux règles qui précèdent s'expose à l'exclusion du
+Art. 6261) Tout contrevenant aux règles qui précèdent s'expose à l'exclusion du
 réseau. Sont réservées les autres sanctions, administratives, pénales, ainsi que
 les mesures relevant de la compétence de l'employeur.
 
@@ -1489,7 +1521,7 @@ Liste des
 enseignants
 1. Principe
 
-Art. 6361) 1Le département tient une liste des enseignants destitués du droit
+Art. 6362) 1Le département tient une liste des enseignants destitués du droit
 d'enseigner dans les écoles publiques du canton par décision ayant force
 exécutoire.
 2
@@ -1518,9 +1550,18 @@ inexactes.
 Art. 65 Le département radie d'office les données de la liste:
 a) si le droit d'enseigner a été restitué par l'autorité compétente;
 b) à l'échéance de la période pour laquelle le droit d'enseigner a été retiré;
+60)
+
+Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
+Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
+62) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+61)
+
+19
+
+152.513
 c) lorsque la personne concernée est à la retraite;
 d) en cas de décès de cette dernière.
-
 4. Communication
 de données
 
@@ -1535,18 +1576,9 @@ concernant des cas précis aux autorités et établissements scolaires
 neuchâtelois, lorsque cette communication est nécessaire à l'exécution de leur
 tâche.
 
-60)
-61)
-
-Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-
-19
-
-152.513
 CHAPITRE 14
 Dispositions finales
-Art. 6762)
+Art. 6763)
 Art. 6, note marginale, al. 1, première phrase, et 2
 1
 
@@ -1565,7 +1597,7 @@ concernant l’art.
 21 (décharge
 d’âge)
 
-Art. 67a63) 1La nouvelle grille concernant les décharges d’âge entre en vigueur
+Art. 67a64) 1La nouvelle grille concernant les décharges d’âge entre en vigueur
 dès la rentrée de l’année scolaire 2017-2018.
 2
 
@@ -1586,43 +1618,39 @@ Disposition
 transitoire relative
 à l’art. 18
 
-Art. 67b64) Le délai prévu à l’article 18, alinéa 3 du présent règlement est
+Art. 67b65) Le délai prévu à l’article 18, alinéa 3 du présent règlement est
 prolongé jusqu’au 15 février 2019 pour l’année scolaire 2019-2020.
 
 Abrogation
 
 Art. 68 Sont abrogés:
-a) le règlement des enseignants, du 3 juillet 199665);
+a) le règlement des enseignants, du 3 juillet 199666);
 b) l'arrêté concernant le statut du personnel enseignant nommé exerçant une
-activité partielle dans les écoles publiques, du 19 décembre 198366);
-c) l'arrêté concernant les obligations des membres de la direction des écoles
-primaires et secondaires du degré inférieur, du 7 décembre 198767);
-d) l'arrêté concernant l'enseignement à temps partiel dans les écoles enfantines
-publiques, du 11 décembre 198968);
-e) l'arrêté relatif aux indemnités de présence et aux rétributions par mandat
-d'auteur servies aux membres du personnel enseignant des écoles
-cantonales et communales, du 17 février 199369);
-f) l'article 4 et les articles 30, alinéa 2, et 32, alinéa 5, du règlement général
-d'application de la loi sur le statut de la fonction publique, du 9 mars 200570);
+activité partielle dans les écoles publiques, du 19 décembre 198367);
 
-62)
+63)
 
 Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
 Introduit par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017
-64) Introduit par A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1 er janvier 2019
-65) FO 1996 N° 50
-66) RLN X 74
-67) RLN XIII 141
-68) RLN XIV 389
-69) FO 1993 N° 30
-70) RSN 152.511
-63)
+65) Introduit par A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1 er janvier 2019
+66) FO 1996 N° 50
+67) RLN X 74
+64)
 
 20
 
 152.513
+c) l'arrêté concernant les obligations des membres de la direction des écoles
+primaires et secondaires du degré inférieur, du 7 décembre 198768);
+d) l'arrêté concernant l'enseignement à temps partiel dans les écoles enfantines
+publiques, du 11 décembre 198969);
+e) l'arrêté relatif aux indemnités de présence et aux rétributions par mandat
+d'auteur servies aux membres du personnel enseignant des écoles
+cantonales et communales, du 17 février 199370);
+f) l'article 4 et les articles 30, alinéa 2, et 32, alinéa 5, du règlement général
+d'application de la loi sur le statut de la fonction publique, du 9 mars 200571);
 g) les articles 9 à 12 et 20-21 du règlement concernant les indemnités versées
-aux titulaires de fonctions publiques, du 20 décembre 200271).
+aux titulaires de fonctions publiques, du 20 décembre 200272).
 Entrée en vigueur
 et publication
 
@@ -1637,15 +1665,20 @@ Le présent règlement entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-71)
+68)
 
-RSN 152.511.2
+RLN XIII 141
+RLN XIV 389
+70) FO 1993 N° 30
+71) RSN 152.511
+72) RSN 152.511.2
+69)
 
 21
 
 152.513
 
-Annexe72)
+Annexe73)
 (RSten, art. 4, al. 2)
 Liste récapitulant le partage de compétences entre la direction
 d’établissement et le SRHE
@@ -1792,7 +1825,7 @@ Formalités
 
 26
 
-72)
+73)
 
 Décharge pour raison
 d’âge
