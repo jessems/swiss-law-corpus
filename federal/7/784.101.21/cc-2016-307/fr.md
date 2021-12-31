@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210901-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (Etat le 1<sup>er</sup> septembre 2021)
+du 26 mai 2016 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -147,20 +147,20 @@ Annexe 2
 | RIR0203 | Services pour réalisation de programmes et d’événements spéciaux (PMSE) | 21 |
 | RIR0301 | Faisceaux hertziens point à multipoint | 11 |
 | RIR0302 | Faisceaux hertziens point à point | 27 |
-| RIR0501 | Téléphonie digitale cellulaire | 17 |
+| RIR0501 | Téléphonie digitale cellulaire | 18 |
 | RIR0503 | Téléphones sans fil | 9 |
 | RIR0504 | Équipements radio pour services d’urgence | 11 |
 | RIR0506 | Installations de recherche de personnes (pager) | 9 |
 | RIR0507 | Installations de radiocommunication PMR/PAMR | 18 |
 | RIR0510 | Systèmes intelligents de transport (ITS) | 7 |
-| RIR0601 | Terminaux pour le système global de détresse et de sûreté maritime | 9 |
+| RIR0601 | Terminaux pour le système global de détresse et de sûreté maritime | 10 |
 | RIR0603 | Communication maritime | 9 |
 | RIR0604 | Radionavigation maritime | 11 |
 | RIR0702 | Sondes météorologiques | 7 |
 | RIR0703 | Radars météorologiques | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Stations terriennes fixes de communication par satellite (FSS) | 15 |
-| RIR0808 | Stations terriennes mobiles de communication par satellite (MSS) | 16 |
+| RIR0806 | Stations terriennes fixes de communication par satellite (FSS) | 16 |
+| RIR0808 | Stations terriennes mobiles de communication par satellite (MSS) | 17 |
 | RIR0809 | Systèmes de radionavigation par satellite (RNSS) | 4 |
 | RIR1001 | Systèmes d’alarme | 12 |
 | RIR1002 | Applications ferroviaires | 11 |
@@ -199,8 +199,8 @@ Annexe 4
 
 ## 1 Demande d’homologation
 
-- 1.1 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc[^17], accompagnée de la documentation technique prévue à l’art. 14 OIT.
-- 1.2 Les rapports d’essais (art. 14, al. 4, let. h, OIT) doivent être établis par un laboratoire d’essai reconnu conformément à l’art. 17 OIT.
+- 1.1 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc[^17], accompagnée des documents et informations nécessaires à l’homologation.
+- 1.2 Les rapports d’essais (art. 14, al. 4, let. h, OIT) concernant les exigences en matière de compatibilité électromagnétique et d’utilisation du spectre des fréquences (art. 26, al. 3, OIT) doivent être établis par un laboratoire d’essai reconnu conformément à l’art. 17 OIT.
 - 1.3 Si le requérant se fonde sur un rapport d’essai ou un certificat d’homologation établi pour un tiers, il doit fournir la preuve que son installation de radiocommunication est en tous points identique à celle qui a été essayée ou homologuée initialement.
 
 ## 2 Homologation
@@ -238,9 +238,9 @@ Annexe 5
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
 | PTA 5.1 (art. 6) | Prescriptions techniques et administratives concernant les installations de télécommunication filaires utilisant la technologie des courants porteurs en ligne (CPL) | 5 |
-| PTA 5.2 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices fixes | 3 |
-| PTA 5.3 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices mobiles | 3 |
-| PTA 5.4 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations de localisation, de surveillance et de communication | 2 |
+| PTA 5.2 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices fixes | 4 |
+| PTA 5.3 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices mobiles | 4 |
+| PTA 5.4 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations de localisation, de surveillance et de communication | 3 |
 
 Annexe 6
 
