@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/114"
 title: "Ordonnance du 7 décembre 2012 sur la déclaration des fourrures et des produits de la pelleterie (Ordonnance sur la déclaration des fourrures)"
 short: "ODFou"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-114-20200401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-114-20220101-fr-xml-8.xml"
 format: "akn"
 ---
 
 944.022
 
-Ordonnance<br>sur la déclaration des fourrures et des produits de la pelleterie
+Ordonnance <br>sur la déclaration des fourrures et des produits de la pelleterie
 
 (Ordonnance sur la déclaration des fourrures)
 
-du 7 décembre 2012 (Etat le 1<sup>er</sup> avril 2020)
+du 7 décembre 2012 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 4 de la loi du 5 octobre 1990 sur l’information des consommatrices et des consommateurs[^1], <br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],
+vu l’art. 4 de la loi du 5 octobre 1990 sur l’information des consommatrices <br>et des consommateurs[^1], <br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement <br>et de l’administration[^2],
 
 arrête:
 
@@ -36,8 +36,8 @@ Dans la présente ordonnance, on entend par:
 
 - a.
   *fourrure*: peau munie de son poil de mammifères, à l’exception de celle:
-  - 1. des animaux domestiqués de l’espèce équine, bovine, porcine, ovine et caprine ;
-  - 2. des lamas et des alpagas.
+  - 1. des animaux domestiqués de l’espèce équine, bovine, porcine, ovine et caprine,
+  - 2. des lamas et des alpagas;
 - b. *produit de la pelleterie*: article fabriqué avec de la fourrure ou qui en contient.
 
 # Section 2 Déclarations obligatoires
@@ -97,7 +97,7 @@ Si le produit se compose de plus de trois peaux d’espèce animale, de provenan
 
 <sup>2</sup> Il peut faire appel à des entités de droit public ou de droit privé pour l’exécution des contrôles.
 
-<sup>3</sup> Il peut exiger de l’Administration fédérale des douanes la communication de données sur des fourrures et des produits de la pelleterie précis importés au cours d’une période déterminée.
+<sup>3</sup> Il peut exiger de l’Office fédéral de la douane et de la sécurité des frontières[^11] la communication de données sur des fourrures et des produits de la pelleterie précis importés au cours d’une période déterminée.
 
 ###### Art. 10 Exécution des contrôles
 
@@ -112,7 +112,7 @@ Les contrôles de l’OSAV sont effectués:
 
 <sup>3</sup> Si le contrôle révèle que la déclaration est irrégulière, l’OSAV informe la personne qui cède des fourrures ou des produits de la pelleterie aux consommateurs du résultat du contrôle et lui donne la possibilité de s’exprimer par écrit sur ce résultat.
 
-<sup>4</sup> Si la correction de la déclaration n’a pas été effectuée dans le délai imparti par l’OSAV, ce dernier l’exige au moyen d’une décision administrative.[^11]
+<sup>4</sup> Si la correction de la déclaration n’a pas été effectuée dans le délai imparti par l’OSAV, ce dernier l’exige au moyen d’une décision administrative.[^12]
 
 ###### Art. 11 Émoluments
 
@@ -122,11 +122,11 @@ Les contrôles de l’OSAV sont effectués:
 
 <sup>3</sup> Le tarif horaire est de 200 francs.
 
-<sup>4</sup> Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^12] sont applicables.
+<sup>4</sup> Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^13] sont applicables.
 
 # Section 4 Sanctions pénales
 
-###### Art. 12[^13]
+###### Art. 12[^14]
 
 Quiconque enfreint les dispositions des art. 2*a* à 7 est puni conformément à l’art. 11 de la loi du 5 octobre 1990 sur l’information des consommatrices et des consommateurs.
 
@@ -134,13 +134,13 @@ Quiconque enfreint les dispositions des art. 2*a* à 7 est puni conformément à
 
 ###### Art. 13 Modification du droit en vigueur
 
-...[^14]
+...[^15]
 
 ###### Art. 14 Disposition transitoire
 
 Les fourrures et les produits de la pelleterie qui ne respectent pas les dispositions de la présente ordonnance peuvent encore être cédés aux consommateurs jusqu’au 28 février 2014.
 
-###### Art. 14a[^15] Disposition transitoire de la modification du 19 février 2020
+###### Art. 14a[^16] Disposition transitoire de la modification du 19 février 2020
 
 Les fourrures et les produits de la pelleterie qui ne sont pas conformes à la modification du 19 février 2020 peuvent encore être déclarés selon l’ancien droit jusqu’au 31 août 2020 et remis aux consommateurs jusqu’à épuisement des stocks.
 
@@ -150,16 +150,17 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2013.
 
 [^1]: RS 944.0
 [^2]: RS 172.010
-[^3]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^5]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^10]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^11]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^12]: RS 172.041.1
-[^13]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^14]: La mod. peut être consultée au RO 2013 579.
-[^15]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
+[^3]: Introduit par le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^5]: Introduit par le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^10]: La désignation de l’unité administrative a été adaptée au 1er janvier 2014 en application de l’art. 16 al. 3 de l’O du 17 novembre 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 octobre 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janvier 2022 (RO 2021 589).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^13]: RS 172.041.1
+[^14]: Nouvelle teneur selon le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).
+[^15]: La mod. peut être consultée au RO 2013 579.
+[^16]: Introduit par le ch. I de l’O du 19 février 2020, en vigueur depuis le 1er avril 2020 (RO 2020 611).

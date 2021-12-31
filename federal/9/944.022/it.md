@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/114"
 title: "Ordinanza del 7 dicembre 2012 sulla dichiarazione delle pellicce e dei prodotti di pellicceria (Ordinanza sulla dichiarazione delle pellicce)"
 short: "ODPell"
 lang: "it"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20200401/it/xml/fedlex-data-admin-ch-eli-cc-2013-114-20200401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-114-20220101-it-xml-8.xml"
 format: "akn"
 ---
 
 944.022
 
-Ordinanza<br>sulla dichiarazione delle pellicce e dei prodotti di pellicceria
+Ordinanza <br>sulla dichiarazione delle pellicce e dei prodotti <br>di pellicceria
 
 (Ordinanza sulla dichiarazione delle pellicce)
 
-del 7 dicembre 2012 (Stato 1° aprile 2020)
+del 7 dicembre 2012 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -40,11 +40,11 @@ Nella presente ordinanza si intende per:
   - 2. i lama e gli alpaca;
 - b. *prodotto di pellicceria*: prodotto in pelliccia o che contiene pelliccia.
 
+# Sezione 2: Obblighi di dichiarazione
+
 ###### Art. 2a[^3] Dichiarazione dell’autenticità della pelliccia
 
 Chi fornisce pellicce o prodotti di pellicceria ai consumatori deve apporvi la dichiarazione «vera pelliccia».
-
-# Sezione 2: Obblighi di dichiarazione
 
 ###### Art. 3 Dichiarazione della specie animale
 
@@ -97,7 +97,7 @@ In caso di prodotti composti da più di tre pelami di specie animale, Paesi d’
 
 <sup>2</sup> Per lo svolgimento dei controlli può ricorrere a enti privati o pubblici.
 
-<sup>3</sup> Può chiedere all’Amministrazione federale delle dogane di comunicare per un periodo stabilito dati concernenti la dichiarazione doganale relativa all’importazione di pellicce o prodotti di pellicceria ben definiti.
+<sup>3</sup> Può chiedere all’Ufficio federale della dogana e della sicurezza dei confini[^11] di comunicare per un periodo stabilito dati concernenti la dichiarazione doganale relativa all’importazione di pellicce o prodotti di pellicceria ben definiti.
 
 ###### Art. 10 Svolgimento dei controlli
 
@@ -112,7 +112,7 @@ I controlli dell’USAV avvengono:
 
 <sup>3</sup> Se dai controlli risulta che la dichiarazione non è conforme alle prescrizioni della presente ordinanza, l’USAV informa chi fornisce pellicce o prodotti di pellicceria ai consumatori in merito all’esito dei controlli dando all’interessato la possibilità di pronunciarsi.
 
-<sup>4</sup> Se la dichiarazione non è rettificata entro il termine stabilito dall’USAV, esso dispone la rettifica della dichiarazione.[^11]
+<sup>4</sup> Se la dichiarazione non è rettificata entro il termine stabilito dall’USAV, esso dispone la rettifica della dichiarazione.[^12]
 
 ###### Art. 11 Emolumenti
 
@@ -122,11 +122,11 @@ I controlli dell’USAV avvengono:
 
 <sup>3</sup> La tariffa oraria ammonta a 200 franchi.
 
-<sup>4</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^12] sugli emolumenti.
+<sup>4</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^13] sugli emolumenti.
 
 # Sezione 4: Sanzioni penali
 
-###### Art. 12[^13]
+###### Art. 12[^14]
 
 Chiunque viola le disposizioni relative alla dichiarazione di cui agli articoli 2*a*–7 è punito secondo l’articolo 11 della legge del 5 ottobre 1990 sull’informazione dei consumatori.
 
@@ -134,13 +134,13 @@ Chiunque viola le disposizioni relative alla dichiarazione di cui agli articoli 
 
 ###### Art. 13 Modifica del diritto vigente
 
-...[^14]
+...[^15]
 
 ###### Art. 14 Disposizione transitoria
 
 Le pellicce e i prodotti di pellicceria non conformi alle disposizioni della presente ordinanza possono ancora essere forniti ai consumatori fino al 28 febbraio 2014.
 
-###### Art. 14a[^15] Disposizione transitoria della modifica del 19 febbraio 2020
+###### Art. 14a[^16] Disposizione transitoria della modifica del 19 febbraio 2020
 
 Le pellicce e i prodotti di pellicceria che non corrispondono alle disposizioni della modifica del 19 febbraio 2020 possono ancora essere dichiarati entro il 31 agosto 2020 secondo il diritto anteriore e dopo tale data possono ancora essere consegnati ai consumatori fino a esaurimento delle scorte.
 
@@ -150,16 +150,17 @@ La presente ordinanza entra in vigore il 1° marzo 2013.
 
 [^1]: RS 944.0
 [^2]: RS 172.010
-[^3]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^4]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^5]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^6]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^7]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^8]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^9]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^12]: RS 172.041.1
-[^13]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^14]: La mod. può essere consultata alla RU 2013 579.
-[^15]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^3]: Introdotto dal n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^4]: Nuovo testo giusta il n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^5]: Introdotto dal n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^6]: Nuovo testo giusta il n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^7]: Nuovo testo giusta il n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^8]: Nuovo testo giusta il n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^9]: Nuovo testo giusta il n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 novembre 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gennaio 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ottobre 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gennaio 2022 (RU 2021 589).
+[^12]: Nuovo testo giusta il n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^13]: RS 172.041.1
+[^14]: Nuovo testo giusta il n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
+[^15]: La mod. può essere consultata alla RU 2013 579.
+[^16]: Introdotto dal n. I dell’O del 19 febbraio 2020, in vigore dal 1° aprile 2020 (RU 2020 611).
