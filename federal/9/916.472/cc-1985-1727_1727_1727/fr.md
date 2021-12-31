@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant les émoluments perçus <br>par l’Office fédéral de
 
 (Ordonnance sur les émoluments de l’OSAV, OEmol-OSAV)**[^1]**
 
-du 30 octobre 1985 (Etat le 1<sup>er</sup> janvier 2020)
+du 30 octobre 1985 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -27,13 +27,13 @@ arrête:
 
 ###### Art. 1[^11] Champ d’application
 
-La présente ordonnance régit les émoluments pour les décisions et les prestations de l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^12] touchant la santé animale, les denrées alimentaires, la protection des animaux et la circulation des espèces de faune et de flore protégées.
+La présente ordonnance régit les émoluments pour les décisions et les prestations de l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) touchant la santé animale, les denrées alimentaires, la protection des animaux, l’homologation des produits phytosanitaires et la circulation des espèces de faune et de flore protégées.
 
-###### Art. 2[^13] Applicabilité de l’ordonnance générale sur les émoluments
+###### Art. 2[^12] Applicabilité de l’ordonnance générale sur les émoluments
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^14] s’applique, sauf disposition particulière de la présente ordonnance.
+L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^13] s’applique, sauf disposition particulière de la présente ordonnance.
 
-###### Art. 3[^15] Calcul des émoluments
+###### Art. 3[^14] Calcul des émoluments
 
 <sup>1</sup> Les émoluments sont calculés selon les tarifs figurant au chap. 2. Lorsqu’une fourchette tarifaire est donnée, les émoluments sont calculés en fonction du temps consacré et compte tenu de l’intérêt financier de la personne assujettie.
 
@@ -41,9 +41,9 @@ L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^14] 
 
 <sup>3</sup> Le tarif horaire pour les émoluments calculés selon le temps consacré est de 140 francs.
 
-###### Art. 4[^16] Supplément
+###### Art. 4[^15] Supplément
 
-L’OSAV peut percevoir un supplément pouvant aller jusqu’à 50 % des émoluments ordinaires pour les décisions et prestations d’une ampleur extraordinaire, présentant des difficultés particulières ou ayant un caractère urgent.
+L’OSAV[^16] peut percevoir un supplément pouvant aller jusqu’à 50 % des émoluments ordinaires pour les décisions et prestations d’une ampleur extraordinaire, présentant des difficultés particulières ou ayant un caractère urgent.
 
 ###### Art. 5[^17] Débours
 
@@ -245,18 +245,37 @@ Pour l’agrément d’un laboratoire de diagnostic, de même que pour la révoc
 
 <sup>2</sup> Si l’OSAV assume des tâches d’un canton qui ne travaille pas avec le système informatique e-expérimentation animale, l’émolument est deux fois supérieur au montant fixé à l’al. 1.
 
+## Section 10[^66] Homologation des produits phytosanitaires
+
+###### Art. 24c
+
+L’OSAV prélève les émoluments suivants pour les examens et contrôles visés dans l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^67]:
+
+|  | Fr. |
+|---|---|
+| a. Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle les documents visés aux annexes 5 et 6 OPPh doivent être produits (art. 21, al. 1 à 5, OPPh) | <br>2500.– |
+| b. Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle tous les documents visés à l’annexe 6 OPPh doivent être produits (art. 21, al. 1 à 4, OPPh) | <br>1400.– |
+| c. Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle seulement une partie des documents visés à l’annexe 6 OPPh doit être produite (art. 21, al. 7, OPPh) | 400.– à 1000.– |
+| d. Octroi d’une autorisation pour laquelle des informations concernant un produit phytosanitaire identique, provenant d’un précédent requérant, ont été utilisées avec son consentement (art. 22 OPPh) | 400.– |
+| e. Essais et analyses dans le cadre de l’examen d’une demande (art. 24, al. 3, OPPh): |  |
+| 1. analyses chimiques et physico-chimiques | 30.– à 500.– |
+| 2. essais biologiques | 1900.– à 11 000.– |
+| f. Établissement de certificats (art. 20 OPPh) | 60.– |
+| g. Octroi d’une permission de vente (art. 43 OPPh) | 200.– |
+| h. Traitement d’une demande d’homologation de produits phytosanitaires homologués à l’étranger qui correspondent à des produits phytosanitaires autorisés en Suisse (art. 36, al. 3, OPPh) | 50.– |
+
 # Chapitre 3 Dispositions finales
 
 ###### Art. 25 Abrogation du droit en vigueur
 
 Sont abrogés:
 
-- 1. l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral[^66];
-- 2. le tarif des taxes du 1<sup>er</sup> avril 1972 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement en République fédérale d’Allemagne ou en Autriche[^67].
+- 1. l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral[^68];
+- 2. le tarif des taxes du 1<sup>er</sup> avril 1972 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement en République fédérale d’Allemagne ou en Autriche[^69].
 
 ###### Art. 26 Disposition transitoire
 
-L’ordonnance du 13 juin 1977[^68] reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du 13 juin 1977[^70] reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 27 Entrée en vigueur
 
@@ -274,12 +293,12 @@ Annexe
 [^8]: RS 0.916.026.81
 [^9]: RS 0.916.443.961.41
 [^10]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-[^11]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 4 sept. 2013 sur la circulation des espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-[^12]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^13]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2709).
-[^14]: RS 172.041.1
+[^11]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2709).
+[^13]: RS 172.041.1
+[^14]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2709).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2709).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2709).
+[^16]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^17]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2709).
 [^18]: RS 172.041.1
 [^19]: [RO 1997 167. RO 2009 6137 ch. II 2]. Voir actuellement l’O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
@@ -298,7 +317,7 @@ Annexe
 [^32]: Introduit par l’annexe ch. II 4 de l’O du 4 sept. 2013 sur la circulation des espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
 [^33]: Introduit par l’annexe ch. II 4 de l’O du 4 sept. 2013 sur la circulation des espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
 [^34]: RS 916.20
-[^35]: Introduit par l’annexe ch. II 4 de l’O du 4 sept. 2013 (RO 2013 3111). Nouvelle teneur selon le ch. 6 de l’annexe 8 à l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
+[^35]: Introduit par l’annexe ch. II 4 de l’O du 4 sept. 2013 (RO 2013 3111). Nouvelle teneur selon l’annexe 8 ch. 6 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
 [^36]: Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 4193). Nouvelle teneur selon l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
 [^37]: RS 916.443.10
 [^38]: Introduit par l’annexe ch. II 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
@@ -316,7 +335,7 @@ Annexe
 [^50]: RS 455.1
 [^51]: Introduite par l’annexe 3 ch. 5 de l’O du 1er mars 1995 sur l’hygiène des viandes (RO 1995 1666). Abrogé par l’annexe ch. 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
 [^52]: Abrogé par le ch. I de l’O du 18 avr. 2007, avec effet au 1er juil. 2007 (RO 2007 2785).
-[^53]: Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux (RO 1988 800). Abrogé par le ch. 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
+[^53]: Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux (RO 1988 800). Abrogé par l’annexe ch. 5 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1422).
 [^55]: Nouvelle teneur par l’annexe ch. 3 de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4255).
 [^56]: Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1422).
@@ -329,6 +348,8 @@ Annexe
 [^63]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
 [^64]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
 [^65]: Introduite par l’annexe 2 ch. 2 de l’O du 1er sept. 2010 sur le système informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2012 (RO 2010 3953).
-[^66]: [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
-[^67]: [RO 1972 791]
-[^68]: [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
+[^66]: Introduite par l’annexe ch. 4 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^67]: RS 916.161
+[^68]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
+[^69]: [RO 1972 791]
+[^70]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
