@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>contre la concurrence déloyale
 
 (LCD)
 
-du 19 décembre 1986 (Etat le 1<sup>er</sup> janvier 2021)
+du 19 décembre 1986 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -81,23 +81,35 @@ Agit de façon déloyale celui qui, notamment:
 
 <sup>2</sup> L’al. 1, let. s, ne s’applique pas à la téléphonie vocale et aux contrats conclus uniquement par l’échange de courriers électroniques ou de moyens de communication analogues.[^18]
 
+###### Art. 3a[^19] Discrimination en matière de vente à distance
+
+<sup>1</sup>
+
+Agit de façon déloyale envers un client en Suisse celui qui, notamment, en matière de vente à distance, sans motifs objectifs, pour des raisons liées à la nationalité de ce client, à son domicile, à son lieu d’établissement, au siège de son prestataire de service de paiement ou au lieu d’émission de son instrument de paiement:
+
+- a. applique des tarifs ou conditions de paiement discriminatoires;
+- b. lui bloque ou limite l’accès à une interface en ligne, ou
+- c. le redirige sans son consentement vers une version différente de l’interface en ligne à laquelle le client a voulu initialement accéder.
+
+<sup>2</sup> La présente disposition ne s’applique pas aux services d’intérêt général non économiques, aux services du secteur financier, aux services relatifs aux communications électroniques, aux services dans le domaine des transports publics, aux services des agences de travail intérimaires, aux services de soin de santé, aux activités de jeux d’argent impliquant des mises ayant une valeur monétaire dans les jeux de hasard, y compris les loteries, les casinos et les transactions portant sur des paris, aux services relatifs aux services de sécurité privée, aux services relatifs aux services sociaux de toute nature, aux services liés à l’exercice de l’autorité publique, aux services fournis par les notaires et les huissiers de justices, nommés par les pouvoirs publics, aux services audiovisuels.
+
 ###### Art. 4 Incitation à violer ou à résilier un contrat
 
 Agit de façon déloyale celui qui, notamment:
 
 - a. incite un client à rompre un contrat en vue d’en conclure un autre avec lui;
-- b.[^19] …
+- b.[^20] …
 - c. incite des travailleurs, mandataires ou auxiliaires à trahir ou à surprendre des secrets de fabrication ou d’affaires de leur employeur ou mandant;
-- d.[^20] incite un consommateur qui a conclu un contrat de crédit à la consommation à révoquer ce contrat pour conclure lui-même un tel contrat avec lui.
+- d.[^21] incite un consommateur qui a conclu un contrat de crédit à la consommation à révoquer ce contrat pour conclure lui-même un tel contrat avec lui.
 
-###### Art. 4a[^21] Corruption active et passive
+###### Art. 4a[^22] Corruption active et passive
 
 <sup>1</sup>
 
 Agit de façon déloyale celui qui:
 
 - a. aura offert, promis ou octroyé un avantage indu à un employé, un associé, un mandataire ou un autre auxiliaire d’un tiers du secteur privé, en faveur de cette personne ou en faveur d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation;
-- b.[^22] en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant qu’autre auxiliaire d’un tiers du secteur privé, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation.
+- b.[^23] en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant qu’autre auxiliaire d’un tiers du secteur privé, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation.
 
 <sup>2</sup> Ne constituent pas des avantages indus ceux qui sont convenus par contrat de même que ceux qui, de faible importance, sont conformes aux usages sociaux.
 
@@ -117,13 +129,13 @@ Agit de façon déloyale celui qui, notamment, exploite ou divulgue des secrets 
 
 Agit de façon déloyale celui qui, notamment, n’observe pas les conditions de travail légales ou contractuelles qui sont également imposées à la concurrence ou qui sont conformes aux usages professionnels ou locaux.
 
-###### Art. 8[^23] Utilisation de conditions commerciales abusives
+###### Art. 8[^24] Utilisation de conditions commerciales abusives
 
 Agit de façon déloyale celui qui, notamment, utilise des conditions générales qui, en contradiction avec les règles de la bonne foi prévoient, au détriment du consommateur, une disproportion notable et injustifiée entre les droits et les obligations découlant du contrat.
 
-## Section 2 Dispositions de procédure[^24]
+## Section 2 Dispositions de procédure[^25]
 
-###### Art. 9 Qualité pour agir[^25]
+###### Art. 9 Qualité pour agir[^26]
 
 <sup>1</sup>
 
@@ -135,9 +147,9 @@ Celui qui, par un acte de concurrence déloyale, subit une atteinte dans sa clie
 
 <sup>2</sup> Il peut en particulier demander qu’une rectification ou que le jugement soit communiqué à des tiers ou publié.
 
-<sup>3</sup> Il peut en outre, conformément au code des obligations[^26], intenter des actions en dommages-intérêts et en réparation du tort moral, ainsi qu’exiger la remise du gain selon les dispositions sur la gestion d’affaires.
+<sup>3</sup> Il peut en outre, conformément au code des obligations[^27], intenter des actions en dommages-intérêts et en réparation du tort moral, ainsi qu’exiger la remise du gain selon les dispositions sur la gestion d’affaires.
 
-###### Art. 10 Qualité pour agir des clients, des organisations et de la Confédération[^27]
+###### Art. 10 Qualité pour agir des clients, des organisations et de la Confédération[^28]
 
 <sup>1</sup> Les actions prévues à l’art. 9 peuvent aussi être intentées par les clients dont les intérêts économiques sont menacés ou lésés par un acte de concurrence déloyale.
 
@@ -147,44 +159,44 @@ Les actions prévues à l’art. 9, al. 1 et 2, peuvent en outre être intentée
 
 - a. les associations professionnelles et les associations économiques que leurs statuts autorisent à défendre les intérêts économiques de leurs membres;
 - b. les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs;
-- c.[^28] …
+- c.[^29] …
 
 <sup>3</sup>
 
 Les actions prévues à l’art. 9, al. 1 et 2, peuvent également être intentées par la Confédération si elle le juge nécessaire à la protection de l’intérêt public, notamment dans les cas suivants:
 
 - a. la réputation de la Suisse à l’étranger est menacée ou subit une atteinte et les personnes dont les intérêts économiques sont touchés résident à l’étranger;
-- b. les intérêts de plusieurs personnes, les intérêts d’un groupe de personnes appartenant à un secteur économique ou d’autres intérêts collectifs sont menacés ou subissent une atteinte.[^29]
+- b. les intérêts de plusieurs personnes, les intérêts d’un groupe de personnes appartenant à un secteur économique ou d’autres intérêts collectifs sont menacés ou subissent une atteinte.[^30]
 
-<sup>4</sup> Lorsque la protection de l’intérêt public l’exige, le Conseil fédéral peut informer le public des pratiques déloyales d’une entreprise en la citant nommément. Lorsque il n’y a plus d’intérêt public, les communications en questions sont supprimées.[^30]
+<sup>4</sup> Lorsque la protection de l’intérêt public l’exige, le Conseil fédéral peut informer le public des pratiques déloyales d’une entreprise en la citant nommément. Lorsque il n’y a plus d’intérêt public, les communications en questions sont supprimées.[^31]
 
-<sup>5</sup> Lorsqu’une action est intentée par la Confédération, la présente loi est applicable de manière impérative conformément à l’art. 18 de la loi fédérale du 18 décembre 1987 sur le droit international privé[^31].[^32]
+<sup>5</sup> Lorsqu’une action est intentée par la Confédération, la présente loi est applicable de manière impérative conformément à l’art. 18 de la loi fédérale du 18 décembre 1987 sur le droit international privé[^32].[^33]
 
 ###### Art. 11 Actions contre l’employeur
 
 Lorsque l’acte de concurrence déloyale a été commis par un travailleur ou par un autre auxiliaire dans l’accomplissement de son travail, les actions prévues à l’art. 9, al. 1 et 2, peuvent également être intentées contre l’employeur.
 
-###### Art. 12 et 13[^33]
+###### Art. 12 et 13[^34]
 
-###### Art. 13a[^34] Renversement du fardeau de la preuve
+###### Art. 13a[^35] Renversement du fardeau de la preuve
 
 <sup>1</sup> Le juge peut exiger que l’annonceur apporte des preuves concernant l’exactitude matérielle des données de fait contenues dans la publicité si, compte tenu des intérêts légitimes de l’annonceur et de toute autre partie à la procédure, une telle exigence paraît appropriée en l’espèce.
 
-<sup>2</sup> ...[^35]
+<sup>2</sup> ...[^36]
 
-###### Art. 14 et 15[^36]
+###### Art. 14 et 15[^37]
 
-# Chapitre 3 Dispositions de droit administratif[^37]
+# Chapitre 3 Dispositions de droit administratif[^38]
 
 ###### Art. 16 Obligation d’indiquer les prix
 
-<sup>1</sup> Sauf exception prévue par le Conseil fédéral, le prix à payer effectivement pour les marchandises offertes au consommateur doit être indiqué.[^38] Des exceptions sont notamment admissibles pour des raisons techniques ou de sécurité. La même obligation s’applique aux prestations de services désignées par le Conseil fédéral.
+<sup>1</sup> Sauf exception prévue par le Conseil fédéral, le prix à payer effectivement pour les marchandises offertes au consommateur doit être indiqué.[^39] Des exceptions sont notamment admissibles pour des raisons techniques ou de sécurité. La même obligation s’applique aux prestations de services désignées par le Conseil fédéral.
 
 <sup>2</sup> Le Conseil fédéral règle l’indication des prix et des pourboires.
 
-<sup>3</sup> ...[^39]
+<sup>3</sup> ...[^40]
 
-###### Art. 16a[^40] Indication du prix unitaire pour les marchandises et les services mesurables
+###### Art. 16a[^41] Indication du prix unitaire pour les marchandises et les services mesurables
 
 <sup>1</sup> La quantité et le prix doivent être indiqués pour les marchandises et les services mesurables offerts au consommateur, ainsi que le prix unitaire afin de permettre la comparaison.
 
@@ -215,9 +227,9 @@ Sont soumises à l’obligation de renseigner:
 - c. les organisations de l’économie;
 - d. les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs.
 
-<sup>3</sup> L’obligation de renseigner est levée si les déclarations peuvent être refusées en vertu de l’art. 42 de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^41].
+<sup>3</sup> L’obligation de renseigner est levée si les déclarations peuvent être refusées en vertu de l’art. 42 de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^42].
 
-<sup>4</sup> Les dispositions du code de procédure pénale du 5 octobre 2007[^42] ainsi que les dispositions cantonales sur la procédure administrative sont réservées.[^43]
+<sup>4</sup> Les dispositions du code de procédure pénale du 5 octobre 2007[^43] ainsi que les dispositions cantonales sur la procédure administrative sont réservées.[^44]
 
 ###### Art. 20 Exécution
 
@@ -225,9 +237,9 @@ Sont soumises à l’obligation de renseigner:
 
 <sup>2</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
-# Chapitre 3a Collaboration avec les autorités de surveillance étrangères[^44]
+# Chapitre 3a Collaboration avec les autorités de surveillance étrangères[^45]
 
-###### Art. 21[^45] Collaboration
+###### Art. 21[^46] Collaboration
 
 <sup>1</sup>
 
@@ -238,7 +250,7 @@ Les autorités fédérales compétentes pour l’exécution de la présente loi 
 
 <sup>2</sup> Le Conseil fédéral peut conclure des traités internationaux de collaboration avec les autorités de surveillance étrangères afin de lutter contre les pratiques commerciales déloyales.
 
-###### Art. 22[^46] Communication de données
+###### Art. 22[^47] Communication de données
 
 <sup>1</sup>
 
@@ -249,19 +261,19 @@ Les autorités fédérales compétentes pour l’exécution de la présente loi 
 - c. les modalités financières de l’opération;
 - d. la fermeture de cases postales.
 
-<sup>2</sup> Elles peuvent communiquer les données si les destinataires garantissent qu’ils accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. L’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données[^47] est réservé.
+<sup>2</sup> Elles peuvent communiquer les données si les destinataires garantissent qu’ils accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. L’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données[^48] est réservé.
 
 <sup>3</sup> Lorsque le destinataire des données est une organisation ou un organisme international, les données peuvent lui être communiquées même s’il n’accorde pas la réciprocité.
 
 # Chapitre 4 Dispositions pénales
 
-###### Art. 23[^48] Concurrence déloyale
+###### Art. 23[^49] Concurrence déloyale
 
-<sup>1</sup> Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens des art. 3, 4, 5 ou 6 est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^49]
+<sup>1</sup> Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens des art. 3, 4, 5 ou 6 est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^50]
 
 <sup>2</sup> Peut porter plainte celui qui a qualité pour intenter une action civile selon les art. 9 et 10.
 
-<sup>3</sup> Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.[^50]
+<sup>3</sup> Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.[^51]
 
 ###### Art. 24 Violation de l’obligation d’indiquer les prix au consommateur
 
@@ -269,23 +281,23 @@ Les autorités fédérales compétentes pour l’exécution de la présente loi 
 
 Quiconque, intentionnellement:
 
-- a.[^51] viole l’obligation d’indiquer les prix (art. 16) et le prix unitaire (art. 16*a*);
+- a.[^52] viole l’obligation d’indiquer les prix (art. 16) et le prix unitaire (art. 16*a*);
 - b. contrevient aux prescriptions sur l’indication des prix dans la publicité (art. 17);
 - c. indique des prix de manière fallacieuse (art. 18);
 - d. ne satisfait pas à l’obligation de renseigner en vue de l’établissement des faits (art. 19);
-- e.[^52] contrevient aux dispositions d’exécution du Conseil fédéral relatives à l’indication du prix et à l’indication du prix unitaire (art. 16, 16*a* et 20);
+- e.[^53] contrevient aux dispositions d’exécution du Conseil fédéral relatives à l’indication du prix et à l’indication du prix unitaire (art. 16, 16*a* et 20);
 
-est puni de l’amende jusqu’à 20 000 francs.[^53]
+est puni de l’amende jusqu’à 20 000 francs.[^54]
 
 <sup>2</sup> Si l’auteur a agi par négligence, la peine sera l’amende.
 
-###### Art. 25[^54]
+###### Art. 25[^55]
 
 ###### Art. 26 Infractions commises dans une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^55] s’appliquent aux infractions commises dans une entreprise, par un mandataire, etc.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^56] s’appliquent aux infractions commises dans une entreprise, par un mandataire, etc.
 
-###### Art. 26a[^56] Révocation et blocage de noms de domaine et de numéros de téléphone
+###### Art. 26a[^57] Révocation et blocage de noms de domaine et de numéros de téléphone
 
 <sup>1</sup> Si un nom de domaine ou un numéro de téléphone a été utilisé pour commettre un acte punissable en vertu de l’art. 23 en relation avec l’art. 3 ou en vertu de l’art. 24 et
 
@@ -300,13 +312,13 @@ que cela est nécessaire pour empêcher de nouvelles infractions, le ministère 
 
 <sup>1</sup> La poursuite pénale incombe aux cantons.
 
-<sup>2</sup> Les autorités cantonales communiquent en expédition intégrale, immédiatement et sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu au Ministère public de la Confédération et au Département fédéral de l’économie, de la formation et de la recherche[^57].[^58]
+<sup>2</sup> Les autorités cantonales communiquent en expédition intégrale, immédiatement et sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu au Ministère public de la Confédération et au Département fédéral de l’économie, de la formation et de la recherche[^58].[^59]
 
 # Chapitre 5 Dispositions finales
 
 ###### Art. 28 Abrogation du droit fédéral
 
-La loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^59] est abrogée.
+La loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^60] est abrogée.
 
 ###### Art. 29 Référendum et entrée en vigueur
 
@@ -314,7 +326,7 @@ La loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^59] est abr
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mars 1988[^60]
+Date de l’entrée en vigueur: 1<sup>er</sup> mars 1988[^61]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
@@ -334,45 +346,46 @@ Date de l’entrée en vigueur: 1<sup>er</sup> mars 1988[^60]
 [^16]: Introduite par l’annexe ch. 2 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^17]: Introduite par l’annexe ch. 2 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^18]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^19]: Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., avec effet au 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
-[^20]: Nouvelle teneur selon le ch. II de la LF du 13 déc. 2013 (Abrogation des dispositions sur la vente avec paiements préalables), en vigueur depuis le 1er juil. 2014 (RO 2014 869; FF 2013 4139 5221).
-[^21]: Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
-[^22]: L’Erratum de la CdR de l’Ass. féd. du 10 déc. 2015, publié le 31 déc. 2015 ne concerne que le texte italien (RO 2015 5999).
-[^23]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 4909; FF 2009 5539).
-[^24]: Nouvelle teneur selon l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^19]: Introduit par le ch. II de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 576; FF 2019 4665).
+[^20]: Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., avec effet au 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+[^21]: Nouvelle teneur selon le ch. II de la LF du 13 déc. 2013 (Abrogation des dispositions sur la vente avec paiements préalables), en vigueur depuis le 1er juil. 2014 (RO 2014 869; FF 2013 4139 5221).
+[^22]: Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+[^23]: L’Erratum de la CdR de l’Ass. féd. du 10 déc. 2015, publié le 31 déc. 2015 ne concerne que le texte italien (RO 2015 5999).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 4909; FF 2009 5539).
 [^25]: Nouvelle teneur selon l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^26]: RS 220
-[^27]: Nouvelle teneur selon l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^28]: Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339). Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^29]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^26]: Nouvelle teneur selon l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^27]: RS 220
+[^28]: Nouvelle teneur selon l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^29]: Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339). Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^30]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^31]: RS 291
-[^32]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^33]: Abrogés par l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^34]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avr. 1994 (RO 1994 375; FF 1993 I 757).
-[^35]: Abrogé par l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^36]: Abrogés par l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^37]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^38]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
-[^39]: Abrogé par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, avec effet au 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
-[^40]: Introduit par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
-[^41]: RS 273
-[^42]: RS 312.0
-[^43]: Nouvelle teneur selon l’annexe 1 ch. II 7 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^44]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^31]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^32]: RS 291
+[^33]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^34]: Abrogés par l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^35]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avr. 1994 (RO 1994 375; FF 1993 I 757).
+[^36]: Abrogé par l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^37]: Abrogés par l’annexe 1 ch. II 15 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^38]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^39]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^40]: Abrogé par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, avec effet au 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^41]: Introduit par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^42]: RS 273
+[^43]: RS 312.0
+[^44]: Nouvelle teneur selon l’annexe 1 ch. II 7 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^45]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^46]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^47]: RS 235.1
-[^48]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
-[^49]: Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
-[^50]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^51]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^48]: RS 235.1
+[^49]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+[^50]: Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
+[^51]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^52]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
-[^53]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^54]: Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er nov. 1995 (RO 1995 4086; FF 1994 III 449).
-[^55]: RS 313.0
-[^56]: Introduit par l’annexe ch. 2 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^57]: Nouvelle expression selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^58]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^59]: [RS 2 945; RO 1962 1082 art. 2, 1970 308, 1978 2057]
-[^60]: ACF du 14 déc. 1987
+[^53]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^54]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^55]: Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er nov. 1995 (RO 1995 4086; FF 1994 III 449).
+[^56]: RS 313.0
+[^57]: Introduit par l’annexe ch. 2 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^58]: Nouvelle expression selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^59]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^60]: [RS 2 945; RO 1962 1082 art. 2, 1970 308, 1978 2057]
+[^61]: ACF du 14 déc. 1987
