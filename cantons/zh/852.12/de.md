@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.12"
 title: "Verordnung über die sonderpädagogischen Massnahmen im Vor- und Nachschulbereich"
 lang: "de"
-version: "2019-07-01"
-source: "https://zh.odat.ch/cc/852.12-110.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/852.12-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23847"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -136,6 +136,8 @@ Ist der Befund bei einer logopädischen Abklärung nicht eindeutig, kann die Abk
 
 <sup>3</sup> Abklärungsstellen können nicht mit der Durchführung von sonderpädagogischen Massnahmen beauftragt werden.
 
+<sup>4</sup> Die Leistungsanbieterinnen und -anbieter können die Durchführung der heilpädagogischen Früherziehung mit Schwerpunkt Hörbehinderung im Umfang von höchstens 15 Stunden pro Massnahme mit dem Einverständnis der Eltern an eine in Gebärdensprache ausgebildete Person delegieren, wenn die Anleitung der Eltern in Gebärdensprache im Rahmen der Massnahme zweckmässig ist. Als ausgebildet gelten Personen mit einem Abschluss als Gebärdensprachausbildnerin oder Gebärdensprachausbildner, als Fachperson Gebärdensprache oder als Gebärdensprachlehrerin oder Gebärdensprachlehrer. Die Leistungsanbieterinnen und -anbieter entschädigen die in Gebärdensprache ausgebildete Person gemäss § 22 Abs. 1.[^7]
+
 ###### § 19 b. Standortbestimmung
 
 <sup>1</sup> Die Leistungsanbieterinnen und -anbieter führen mindestens einmal pro Jahr mit den Eltern eine Standortbestimmung nach den Vorgaben des Amtes durch.
@@ -154,7 +156,7 @@ Ist der Befund bei einer logopädischen Abklärung nicht eindeutig, kann die Abk
 
 <sup>2</sup> Gespräche mit den Eltern und Vertretungen der Volksschule im Zusammenhang mit dem Übertritt in die Volksschule führen sie bis spätestens Ende Dezember des Jahres, in dem ein Kind in die Volksschule eintritt.[^5]
 
-###### § 22[^7] Entschädigung
+###### § 22[^8] Entschädigung
 
 <sup>1</sup> Das Amt entschädigt die Leistungsanbieterinnen und -anbieter mit
 
@@ -168,11 +170,11 @@ Ist der Befund bei einer logopädischen Abklärung nicht eindeutig, kann die Abk
 
 <sup>3</sup> Wegpauschalen gemäss Abs. 2 sind vom Amt im Voraus zu bewilligen.
 
-<sup>4</sup> Die Entschädigungen beruhen auf dem Landesindex der Konsumentenpreise, Stand September 2011. Verändert sich der Landesindex seit der letzten Anpassung um mindestens 1%, passt das Amt die Entschädigungen auf den 1. Januar des folgenden Jahres der Teuerung an. Massgebend ist der Indexstand von Ende September.[^8]
+<sup>4</sup> Die Entschädigungen beruhen auf dem Landesindex der Konsumentenpreise, Stand September 2011. Verändert sich der Landesindex seit der letzten Anpassung um mindestens 1%, passt das Amt die Entschädigungen auf den 1. Januar des folgenden Jahres der Teuerung an. Massgebend ist der Indexstand von Ende September.[^9]
 
 <sup>5</sup> Ausserkantonale Leistungsanbieterinnen und -anbieter dürfen höchstens zu diesen Tarifen abrechnen.
 
-###### § 22a[^9] Dolmetscherbeizug
+###### § 22a[^10] Dolmetscherbeizug
 
 <sup>1</sup> Das Amt entschädigt die Leistungsanbieterinnen und -anbieter für den Beizug von Dolmetscherinnen und Dolmetschern, wenn diese
 
@@ -180,10 +182,12 @@ Ist der Befund bei einer logopädischen Abklärung nicht eindeutig, kann die Abk
 - b. einen vom Staatssekretariat für Bildung, Forschung und Innovation verliehenen eidgenössischen Fachausweis für interkulturelle Übersetzerinnen und Übersetzer besitzen oder
 - c. sich in der Ausbildung zu einem Abschluss gemäss Abs. 1 lit. a oder b befinden.
 
-<sup>2</sup> Es werden gemäss der Sprachdienstleistungsverordnung vom 19. Dezember 2018 / 7. Januar 2019[^10] entschädigt:[^3]
+<sup>2</sup> Es werden gemäss der Sprachdienstleistungsverordnung vom 19. Dezember 2018 / 7. Januar 2019[^11] entschädigt:[^3]
 
 - a. eine Stunde pro Erstberatung gemäss § 13 zuzüglich Wegpauschale,
 - b. höchstens drei Stunden pro Massnahme gemäss § 17 zuzüglich Wegpauschale.
+
+<sup>3</sup> Das Amt entschädigt Dolmetscherinnen und Dolmetscher in Gebärdensprache nach Vereinbarung.[^7]
 
 ###### § 23 Transportkosten
 
@@ -248,7 +252,7 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 
 # Übergangsbestimmung zur Änderung vom 3. Dezember 2014
 
-(OS 69, 603)[^11]
+(OS 69, 603)[^12]
 
 <sup>1</sup> Tarif und Wegpauschale gemäss § 22 Abs. 1 und 2 sind anwendbar
 
@@ -263,7 +267,7 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 
 Empfehlungen und Entscheide gemäss § 15 bzw. § 17, die vor Inkrafttreten dieser Änderung ausgestellt bzw. getroffen wurden, behalten ihre Gültigkeit.
 
-# Anhang[^11]
+# Anhang[^12]
 
 # Entschädigung (§ 22)
 
@@ -279,10 +283,11 @@ Empfehlungen und Entscheide gemäss § 15 bzw. § 17, die vor Inkrafttreten dies
 [^4]: LS 852.1.
 [^5]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 384; ABl 2020-06-05). In Kraft seit 1. August 2020.
 [^6]: Aufgehoben durch RRB vom 27. Mai 2020 (OS 75, 384; ABl 2020-06-05). In Kraft seit 1. August 2020.
-[^7]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
-[^8]: Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09). In Kraft seit 1. Januar 2012.
-[^9]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
-[^10]: LS 211.17.
-[^11]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
-[^12]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
-[^13]: Fassung gemäss RRB vom 19. Dezember 2018 (OS 74, 187; ABl 2019-02-01). In Kraft seit 1. Juli 2019.
+[^7]: Eingefügt durch RRB vom 6. Oktober 2021 (OS 76, 656; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^8]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
+[^9]: Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09). In Kraft seit 1. Januar 2012.
+[^10]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
+[^11]: LS 211.17.
+[^12]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
+[^13]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
+[^14]: Fassung gemäss RRB vom 19. Dezember 2018 (OS 74, 187; ABl 2019-02-01). In Kraft seit 1. Juli 2019.
