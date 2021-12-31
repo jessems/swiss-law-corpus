@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF)"
 short: "OPersTF"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2001-487-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-487-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul personale del Tribunale federale
 
 (OPersTF)
 
-del 27 agosto 2001 (Stato 1° gennaio 2021)
+del 27 agosto 2001 (Stato 1° gennaio 2022)
 
 Il Tribunale federale svizzero,
 
@@ -644,7 +644,7 @@ Il datore di lavoro può partecipare al riscatto regolamentare finanziandolo med
 
 <sup>3</sup> Se la riduzione dello stipendio assicurato è effettuata nell’interesse del datore di lavoro, questo può finanziare a carico dei crediti per il personale i contributi di risparmio e il premio di rischio per la continuazione della previdenza, al massimo in ragione del 50 per cento. La partecipazione ai costi può essere limitata nel tempo.
 
-###### Art. 52d<sup>ter</sup>[^75] Continuazione della previdenza dopo il compimento del 65° anno d’età
+###### Art. 52d <sup>t</sup><sup>er</sup>[^75]Continuazione della previdenza dopo il compimento del 65° anno d’età
 
 Se il datore di lavoro e l’impiegato convengono il proseguimento del rapporto di lavoro oltre il 65° anno d’età, l’impiegato può richiedere la continuazione della previdenza per la vecchiaia fino alla cessazione dell’attività lucrativa, ma al massimo fino al compimento del 70° anno d’età (art. 33*b* LPP[^76]). In questo caso il datore di lavoro finanzia i contributi di risparmio del datore di lavoro.
 
@@ -1000,23 +1000,78 @@ L’incaricato della protezione dei dati del Tribunale federale è:
 
 <sup>3</sup> Gli impiegati del Tribunale federale possono in ogni momento ricorrere alla consulenza dell’incaricato della protezione dei dati del Tribunale federale.
 
+###### Art. 80f[^133] Bollettino del segretariato generale
+
+<sup>1</sup> Il bollettino del segretariato generale è un bollettino d'informazione del Tribunale federale.
+
+<sup>2</sup>
+
+I destinatari del bollettino del segretariato generale sono:
+
+- a. i membri e gli impiegati del Tribunale federale;
+- b. su richiesta: gli ex membri del Tribunale federale;
+- c. su richiesta: gli ex impiegati del Tribunale federale che lavoravano al Tribunale federale al momento del pensionamento.
+
+<sup>3</sup>
+
+Il bollettino del segretariato generale è volto in particolare a informare i destinatari di cui al capoverso 2:
+
+- a. sui progetti in corso al Tribunale federale;
+- b. su questioni organizzative riguardanti il Tribunale federale;
+- c. sull'elezione di nuovi membri e sull'assunzione di nuovi collaboratori del Tribunale federale;
+- d. su eventi particolari come compleanni, anzianità di servizio, promozioni, nascite, matrimoni deli attuali ed ex membri e impiegati del Tribunale federale.
+
+<sup>4</sup> Il bollettino del segretariato generale può contenere, nei limiti previsti al capoverso 3 lettere a-d, dati personali concernenti gli attuali, futuri ed ex membri e impiegati del Tribunale federale. Non contiene dati personali degni di particolare protezione.
+
+<sup>5</sup>
+
+I dati personali di cui al capoverso 4 comprendono in particolare:
+
+- a. cognomi e nomi;
+- b. titolo;
+- c. data di nascita;
+- d. funzione;
+- e. corte o servizio;
+- f. numero di telefono;
+- g. dati concernenti un cambiamento d'ufficio;
+- h. dati concernenti un cambiamento di corte;
+- i. dati concernenti la partenza dal Tribunale federale.
+
+<sup>6</sup>
+
+La pubblicazione dei seguenti dati personali nel bollettino del segretariato generale necessita il consenso della persona interessata:
+
+- a.
+  i futuri impiegati del Tribunale federale:
+  - 1. ritratto fotografico,
+  - 2. dati concernenti l'impiego precedente;
+- b. dati concernenti una promozione;
+- c. dati concernenti l'anzianità di servizio;
+- d. dati concernenti il matrimonio (data, nome del coniuge);
+- e. dati concernenti le nascite (data, nome del figlio);
+- f. compleanno tondo e semitondo degli ex impiegati del Tribunale federale.
+
+<sup>7</sup> Il contenuto del bollettino del segretariato generale viene trattato in modo confidenziale dai destinatari di cui al capoverso 2.
+
+<sup>8</sup> Il contenuto del bollettino del segretariato generale può essere messo a disposizione dei destinatari di cui al capoverso 2 mediante una procedura di richiamo protetta da password.
+
 # Sezione 16: ...
 
-###### Art. 81[^133]
+###### Art. 81[^134]
 
 # Sezione 17: Competenze
 
-###### Art. 82[^134] Corte plenaria
+###### Art. 82[^135] Corte plenaria
 
 La Corte plenaria è competente per la conclusione, la modifica e la rescissione dei rapporti di lavoro del segretario generale e del suo sostituto.
 
-###### Art. 83[^135]
+###### Art. 83[^136]
 
 ###### Art. 84 Commissione amministrativa
 
 <sup>1</sup>
 
-La Commissione amministrativa è competente per le questioni concernenti i cancellieri e i collaboratori scientifici direttamente sottoposti al segretario generale.[^136] Decide in particolare in materia di:
+La Commissione amministrativa è competente per le questioni concernenti i cancellieri e i collaboratori scientifici direttamente sottoposti al segretario generale.[^137] Decide in particolare in materia di:
 
 - a. assunzione (art. 13);
 - b. modifica o risoluzione dei rapporti di lavoro (art. 17 e 18);
@@ -1043,17 +1098,17 @@ Il segretario generale è competente per le questioni concernenti gli altri impi
 Nelle questioni concernenti il personale dispongono di un diritto di proposta:
 
 - a. la Commissione amministrativa per la nomina del segretario generale e del suo sostituto;
-- b.[^137] …
-- c.[^138] le Corti per l’assunzione e l’attribuzione dei loro cancellieri;
+- b.[^138] …
+- c.[^139] le Corti per l’assunzione e l’attribuzione dei loro cancellieri;
 - d. i presidenti delle Corti per i propri collaboratori;
-- e.[^139] …
+- e.[^140] …
 - f. i responsabili dei servizi per i propri collaboratori.
 
-<sup>2</sup> …[^140]
+<sup>2</sup> …[^141]
 
 ###### Art. 87 Disposizioni d’esecuzione
 
-<sup>1</sup> La Commissione amministrativa emana le direttive concernenti le condizioni di assunzione, lo stipendio iniziale e la carriera dei cancellieri (art. 21 e 23).[^141]
+<sup>1</sup> La Commissione amministrativa emana le direttive concernenti le condizioni di assunzione, lo stipendio iniziale e la carriera dei cancellieri (art. 21 e 23).[^142]
 
 <sup>2</sup>
 
@@ -1074,11 +1129,11 @@ La Commissione amministrativa e il segretario generale emanano, nei rispettivi s
 
 ###### Art. 88 Modifica del diritto previgente
 
-…[^142]
+…[^143]
 
 ###### Art. 89 Disposizioni introduttive e transitorie
 
-<sup>1</sup> I rapporti di servizio vigenti sono convertiti in rapporti di lavoro sottoposti al nuovo diritto dal 1° gennaio 2002, conformemente all’ordinanza di conversione OFLPers del 3 luglio 2001[^143], applicabile per analogia.
+<sup>1</sup> I rapporti di servizio vigenti sono convertiti in rapporti di lavoro sottoposti al nuovo diritto dal 1° gennaio 2002, conformemente all’ordinanza di conversione OFLPers del 3 luglio 2001[^144], applicabile per analogia.
 
 <sup>2</sup> È fatto salvo il periodo amministrativo del segretario generale e dei cancellieri nominati funzionari. Queste persone rimangono sottoposte fino al termine dell’anno 2002 alle disposizioni precedenti concernenti la cessazione del rapporto di servizio. La conversione di questi rapporti di servizio interverrà il 1° gennaio 2003, si sensi dell’articolo 2 capoversi 2 e 3 dell’ordinanza di conversione OF-LPers.
 
@@ -1086,7 +1141,7 @@ La Commissione amministrativa e il segretario generale emanano, nei rispettivi s
 
 <sup>4</sup> Se la classe di stipendio è modificata unicamente in seguito al passaggio dal vecchio al nuovo sistema salariale, è garantito lo stipendio attuale aumentato della compensazione del rincaro.
 
-###### Art. 89a[^144] Disposizioni transitorie della modifica del 24 giugno 2013
+###### Art. 89a[^145] Disposizioni transitorie della modifica del 24 giugno 2013
 
 <sup>1</sup> I contratti di lavoro dei cancellieri conclusi secondo l’articolo 15 capoverso 2 per una durata di cinque anni sono mantenuti per una durata massima di un anno a partire dall’entrata in vigore della modifica del 24 giugno 2013. I cancellieri che non ottengono un contratto di durata indeterminata possono esigere che il contratto di lavoro di cinque anni duri fino al suo termine.
 
@@ -1098,7 +1153,7 @@ La Commissione amministrativa e il segretario generale emanano, nei rispettivi s
 
 <sup>5</sup> Se l’impiegato riprende il lavoro almeno a metà tempo durante un minimo di tre mesi secondo l’articolo 67 capoverso 5 del diritto anteriore soltanto dopo l’entrata in vigore della modifica del 24 giugno 2013, l’impedimento al lavoro non è interrotto.
 
-###### Art. 89b[^145] Disposizione transitoria della modifica del 29 giugno 2015
+###### Art. 89b[^146] Disposizione transitoria della modifica del 29 giugno 2015
 
 La partecipazione del datore di lavoro al finanziamento della rendita transitoria degli impiegati che hanno compiuto il 59° anno d’età al momento dell’entrata in vigore della modifica del 29 giugno 2015 e che saranno pensionati anticipatamente al più tardi entro il 31 luglio 2017 è retta dal diritto anteriore.
 
@@ -1238,16 +1293,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 [^130]: RS 172.010.442
 [^131]: RS 235.1
 [^132]: RS 235.11
-[^133]: Abrogato dal n. I dell’O del TF del 24 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 2453).
-[^134]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
-[^135]: Abrogato dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
-[^136]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
-[^137]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
-[^138]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
-[^139]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
+[^133]: Introdotto dal n. I dell’O del TF del 30 ago. 2021, in vigore dal 1° gen. 2022 (RU 2021 798).
+[^134]: Abrogato dal n. I dell’O del TF del 24 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 2453).
+[^135]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
+[^136]: Abrogato dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
+[^137]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
+[^138]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
+[^139]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
 [^140]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
-[^141]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
-[^142]: Le mod. possono essere consultate alla RU 2001 3258.
-[^143]: [RU 2001 1846. RU 2007 4477 n. I 7]
-[^144]: Introdotto dal n. I dell’O del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2453).
-[^145]: Introdotto dal n. I dell’O del TF del 29 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2339).
+[^141]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
+[^142]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
+[^143]: Le mod. possono essere consultate alla RU 2001 3258.
+[^144]: [RU 2001 1846. RU 2007 4477 n. I 7]
+[^145]: Introdotto dal n. I dell’O del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2453).
+[^146]: Introdotto dal n. I dell’O del TF del 29 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2339).

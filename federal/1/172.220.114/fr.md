@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral (OPersTF)"
 short: "OPersTF"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-487-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-487-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le personnel du Tribunal fédéral
 
 (OPersTF)
 
-du 27 août 2001 (Etat le 1<sup>er</sup> janvier 2021)
+du 27 août 2001 (État le 1<sup>er</sup> janvier 2022)
 
 Le Tribunal fédéral suisse,
 
@@ -997,23 +997,78 @@ Le préposé à la protection des données du Tribunal fédéral est:
 
 <sup>3</sup> Les employés du Tribunal fédéral peuvent demander conseil à tout moment au préposé à la protection des données du Tribunal fédéral.
 
+###### Art. 80f[^134] Bulletin du Secrétariat général
+
+<sup>1</sup> Le Bulletin du Secrétariat général est un bulletin d’information du Tribunal fédéral.
+
+<sup>2</sup>
+
+Les destinataires du Bulletin du Secrétariat général sont:
+
+- a. les membres et les employés du Tribunal fédéral;
+- b. à leur demande: les anciens membres du Tribunal fédéral;
+- c. à leur demande: les anciens employés du Tribunal fédéral qui travaillaient au Tribunal fédéral au moment de leur retraite.
+
+<sup>3</sup>
+
+Le Bulletin du Secrétariat général vise notamment à informer les destinataires mentionnés à l’al. 2:
+
+- a. des projets en cours au Tribunal fédéral;
+- b. de questions organisationnelles concernant le Tribunal fédéral;
+- c. de l’élection de nouveaux membres et de l’engagement de nouveaux employés du Tribunal fédéral;
+- d. d’événements particuliers, tels que des anniversaires, anciennetés de service, promotions, naissances, mariages; concernant les membres et les employés actuels et anciens du Tribunal fédéral.
+
+<sup>4</sup> Il peut contenir des données personnelles au sens de l’al. 3, let. a à d concernant les membres et les employés actuels, futurs et anciens du Tribunal fédéral. Il ne contient pas de données sensibles.
+
+<sup>5</sup>
+
+Font notamment parties des données personnelles visées à l’al. 4:
+
+- a. noms et prénoms;
+- b. titre;
+- c. date de naissance;
+- d. fonction;
+- e. cour ou service;
+- f. numéro de téléphone;
+- g. données concernant un changement de bureau;
+- h. données concernant un changement de cour;
+- i. données concernant le départ du Tribunal fédéral;
+
+<sup>6</sup>
+
+La publication des données personnelles suivantes dans le Bulletin du Secrétariat général nécessite le consentement de la personne concernée:
+
+- a.
+  les futurs employés du Tribunal fédéral:
+  - 1. photo portrait.
+  - 2. donnés concernant l’emploi précédent;
+- b. données concernant une promotion;
+- c. données concernant l’ancienneté de service;
+- d. données concernant le mariage (date, nom du conjoint);
+- e. données concernant les naissances (date, nom de l’enfant);
+- f. anniversaire décennal et semi-décennal des anciens employés du Tribunal fédéral.
+
+<sup>7</sup> Le contenu du Bulletin du Secrétariat général est traité de manière confidentielle par les destinataires mentionnés à l’al. 2.
+
+<sup>8</sup> Il peut être mis à la disposition des destinataires mentionnés à l’al. 2 au moyen d’une procédure d’appel protégée par un mot de passe.
+
 # Section 16 …
 
-###### Art. 81[^134]
+###### Art. 81[^135]
 
 # Section 17 Compétences
 
-###### Art. 82[^135] Cour plénière
+###### Art. 82[^136] Cour plénière
 
 La Cour plénière est compétente pour la création, la modification et la cessation des rapports de travail du Secrétaire général et de son remplaçant.
 
-###### Art. 83[^136]
+###### Art. 83[^137]
 
 ###### Art. 84 Commission administrative
 
 <sup>1</sup>
 
-La Commission administrative est compétente pour les affaires concernant les greffiers et les collaborateurs scientifiques subordonnés directement au Secrétaire général.[^137] Sa compétence porte notamment sur:
+La Commission administrative est compétente pour les affaires concernant les greffiers et les collaborateurs scientifiques subordonnés directement au Secrétaire général.[^138] Sa compétence porte notamment sur:
 
 - a. l’engagement (art. 13);
 - b. la modification et la cessation des rapports de travail (art. 17, 18);
@@ -1040,17 +1095,17 @@ Le Secrétaire général est compétent pour les affaires concernant les autres 
 Pour les affaires concernant le personnel, le droit de proposition appartient:
 
 - a. à la Commission administrative, pour la nomination du Secrétaire général et de son remplaçant;
-- b.[^138] …
-- c.[^139] à chaque cour pour l’engagement et l’attribution de ses greffiers;
+- b.[^139] …
+- c.[^140] à chaque cour pour l’engagement et l’attribution de ses greffiers;
 - d. aux présidents de cours, pour leurs collaborateurs;
-- e.[^140] …
+- e.[^141] …
 - f. aux chefs de service, pour leurs collaborateurs.
 
-<sup>2</sup> …[^141]
+<sup>2</sup> …[^142]
 
 ###### Art. 87 Prescriptions d’exécution
 
-<sup>1</sup> La Commission administrative édicte les directives relatives aux conditions d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).[^142]
+<sup>1</sup> La Commission administrative édicte les directives relatives aux conditions d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).[^143]
 
 <sup>2</sup>
 
@@ -1071,11 +1126,11 @@ La Commission administrative et le Secrétaire général adoptent, dans leurs do
 
 ###### Art. 88 Modification du droit en vigueur
 
-…[^143]
+…[^144]
 
 ###### Art. 89 Dispositions introductives et transitoires
 
-<sup>1</sup> Les rapports de service antérieurs sont convertis en rapports de travail soumis au nouveau droit dès le 1<sup>er</sup> janvier 2002, conformément à l’ordonnance du 3 juillet 2001 sur la conversion des rapports de service fondés sur le statut des fonctionnaires en rapports de travail fondés sur la loi sur le personnel de la Confédération[^144], appliquée par analogie.
+<sup>1</sup> Les rapports de service antérieurs sont convertis en rapports de travail soumis au nouveau droit dès le 1<sup>er</sup> janvier 2002, conformément à l’ordonnance du 3 juillet 2001 sur la conversion des rapports de service fondés sur le statut des fonctionnaires en rapports de travail fondés sur la loi sur le personnel de la Confédération[^145], appliquée par analogie.
 
 <sup>2</sup> La période administrative du Secrétaire général et des greffiers nommés fonctionnaires est réservée. Ces personnes demeurent soumises, jusqu’à fin 2002, aux dispositions antérieures sur la cessation des rapports de service. La conversion de leur statut, au sens de l’art. 2, al. 2 et 3 de l’ordonnance précitée, interviendra au 1<sup>er</sup> janvier 2003.
 
@@ -1083,7 +1138,7 @@ La Commission administrative et le Secrétaire général adoptent, dans leurs do
 
 <sup>4</sup> Au cas où l’employé change de classe de salaire uniquement en raison du passage de l’ancien au nouveau système salarial, le maintien du salaire actuel, augmenté de la compensation du renchérissement, est garanti.
 
-###### Art. 89a[^145] Dispositions transitoires de la modification du 24 juin 2013
+###### Art. 89a[^146] Dispositions transitoires de la modification du 24 juin 2013
 
 <sup>1</sup> Les contrats de travail de greffiers conclus selon l’art. 15, al. 2, pour une durée de cinq ans sont maintenus pour une durée maximale d’un an dès l’entrée en vigueur de la modification du 24 juin 2013. Les greffiers qui n’obtiennent pas de contrat de durée indéterminée peuvent demander que le contrat de travail d’une durée de cinq ans soit mené jusqu’à son terme.
 
@@ -1095,7 +1150,7 @@ La Commission administrative et le Secrétaire général adoptent, dans leurs do
 
 <sup>5</sup> Si l’employé n’atteint qu’après l’entrée en vigueur de la modification du 24 juin 2013 la période de trois mois pendant laquelle il a repris le travail à raison d’au moins 50 %, selon l’art. 67, al. 5, de l’ancien droit, l’incapacité de travailler n’est pas interrompue.
 
-###### Art. 89b[^146] Disposition transitoire relative à la modification du 29 juin 2015
+###### Art. 89b[^147] Disposition transitoire relative à la modification du 29 juin 2015
 
 La participation de l’employeur au financement de la rente transitoire des employés qui ont atteint l’âge de 59 ans révolus avant l’entrée en vigueur de la modification du 29 juin 2015 et qui prendront une retraite anticipée au plus tard au 31 juillet 2017 est réglée par l’ancien droit.
 
@@ -1236,16 +1291,17 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002.
 [^131]: RS 172.010.442
 [^132]: RS 235.1
 [^133]: RS 235.11
-[^134]: Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013 (RO 2013 2453).
-[^135]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
-[^136]: Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
-[^137]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
-[^138]: Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
-[^139]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
-[^140]: Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
-[^141]: Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
-[^142]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
-[^143]: Les mod. peuvent être consultées au RO 2001 3258.
-[^144]: [RO 2001 1846. RO 2007 4477 ch. I 7]
-[^145]: Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2453).
-[^146]: Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2339).
+[^134]: Introduit par le ch. I de l’O du TF du 30 août 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 798).
+[^135]: Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013 (RO 2013 2453).
+[^136]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
+[^137]: Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
+[^138]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
+[^139]: Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
+[^140]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
+[^141]: Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
+[^142]: Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
+[^143]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
+[^144]: Les mod. peuvent être consultées au RO 2001 3258.
+[^145]: [RO 2001 1846. RO 2007 4477 ch. I 7]
+[^146]: Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2453).
+[^147]: Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2339).
