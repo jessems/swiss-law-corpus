@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2020-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2682/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur le notariat
 
 (RLN)
 
-du 07.09.2005 (état 01.07.2020)
+du 07.09.2005 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -38,7 +38,7 @@ arrête:
 <sup>2</sup> Il s'effectue:
 
 - a) pendant six mois au moins en l'étude d'un ou, successivement, de plusieurs notaires du canton;
-- b) sans rémunération, pendant un mois au plus dans un office du registre du commerce et deux mois au plus dans un office du registre foncier.
+- b) \* sans rémunération, pendant 2 semaines au moins et 1 mois au plus dans un office du registre du commerce et 2 semaines au moins et 2 mois au plus dans un office du registre foncier.
 
 <sup>3</sup> Le stage s'effectue en principe à plein temps. Le département dont relèvent les notaires (département) peut autoriser une réduction du temps de travail pour de justes motifs. Cette réduction ne doit pas excéder 20 pour cent. En cas de réduction du temps de travail, la durée minimum du stage est prolongée en proportion.
 
@@ -49,6 +49,8 @@ arrête:
 ###### Art. 2 Formation durant le stage a) En général
 
 <sup>1</sup> Les maîtres de stage du service public et les notaires maîtres de stage se concertent entre eux afin de coordonner au mieux l'engagement et la formation des stagiaires.
+
+<sup>1<sup>bis</sup></sup> Sont habilités à former des stagiaires les notaires autorisés à exercer depuis 2 années consécutives. \*
 
 <sup>2</sup> Le notaire maître de stage ne peut se charger, simultanément, que de la formation de deux stagiaires au maximum.
 
@@ -104,12 +106,17 @@ arrête:
 
 <sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages au sens de l'article 4 et versement de l'émolument suivant: \*
 
-- a) \* 900 francs pour les épreuves écrites;
-- b) \* 900 francs pour les épreuves orales.
+- a) \* 800 francs pour les épreuves écrites;
+- b) \* 800 francs pour les épreuves orales.
 
 ###### Art. 9 Commission des examens de notaire a) Composition
 
-<sup>1</sup> La commission d'examen est nommée pour une période de quatre ans par le Conseil d'Etat, sur proposition de l'Association pour les représentants de la profession. Elle comprend un président et 14 membres. \*
+<sup>1</sup> La commission d'examen est nommée pour une période de 4 ans par le Conseil d'Etat, sur proposition: \*
+
+- a) \* de l'Association pour les représentants de la profession;
+- b) \* de l'administration cantonale, pour les représentants des services ayant des activités en rapport direct avec l'activité ministérielle du notaire.
+
+<sup>1<sup>bis</sup></sup> Elle comprend un président et 14 membres. \*
 
 <sup>2</sup> Les deux langues officielles doivent être représentées. Les membres de la commission qui font passer et qui corrigent les examens doivent parler la même langue officielle que le candidat. \*
 
@@ -216,7 +223,7 @@ arrête:
 
 ###### Art. 21 Délivrance du brevet
 
-<sup>1</sup> La délivrance du brevet donne droit à la perception d'un émolument de 160 francs. \*
+<sup>1</sup> L’émolument d’examen au sens de l’article 8 alinéa 3 comprend la délivrance du brevet. \*
 
 # 2 De la Chambre de surveillance
 
@@ -468,6 +475,12 @@ Le notaire dit au déclarant: "Vous jurez (ou vous promettez) que la déclaratio
 
 <sup>1</sup> Le présent acte législatif produit ses effets la première fois pour tous les candidats inscrits à la session d'examen du printemps 2020.
 
+# T2 Disposition transitoire de la modification du 1<sup>er</sup> décembre 2021 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Les notaires qui, au 1<sup>er</sup> janvier 2022, forment des stagiaires, peuvent en achever la formation même s’ils ne remplissent pas la condition prévue par l'article 2 alinéa 1<sup>bis</sup> relative à la durée de pratique.
+
 RCV BO/Abl. 46/2005
 
 # Tableau des modifications par date de décision
@@ -492,26 +505,48 @@ RCV BO/Abl. 46/2005
 | 16.10.2019 | 01.12.2019 | Titre T1 | introduit | RO/AGS 2019-088 |
 | 16.10.2019 | 01.12.2019 | Art. T1-1 | introduit | RO/AGS 2019-088 |
 | 06.07.2020 | 01.07.2020 | Art. 43 al. 4 | abrogé | RO/AGS 2020-052 |
+| 13.10.2021 | 01.01.2022 | Art. 8 al. 3, a) | modifié | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 8 al. 3, b) | modifié | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 9 al. 1 | modifié | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 9 al. 1, a) | introduit | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 9 al. 1, b) | introduit | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 9 al. 1<sup>bis</sup> | introduit | RO/AGS 2021-131 |
+| 01.12.2021 | 01.01.2022 | Art. 1 al. 2, b) | modifié | RO/AGS 2021-164 |
+| 01.12.2021 | 01.01.2022 | Art. 2 al. 1<sup>bis</sup> | introduit | RO/AGS 2021-164 |
+| 01.12.2021 | 01.01.2022 | Art. 21 al. 1 | modifié | RO/AGS 2021-164 |
+| 01.12.2021 | 01.01.2022 | Titre T2 | introduit | RO/AGS 2021-164 |
+| 01.12.2021 | 01.01.2022 | Art. T2-1 | introduit | RO/AGS 2021-164 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 07.09.2005 | 01.01.2006 | première version | BO/Abl. 46/2005 |
+| Art. 1 al. 2, b) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-164 |
 | Art. 1 al. 5 | 01.06.2011 | 17.06.2011 | introduit | BO/Abl. 24/2011 |
+| Art. 2 al. 1<sup>bis</sup> | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-164 |
 | Art. 7 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
 | Art. 8 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
 | Art. 8 al. 3 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 8 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
 | Art. 8 al. 3, a) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
+| Art. 8 al. 3, a) | 13.10.2021 | 01.01.2022 | modifié | RO/AGS 2021-131 |
 | Art. 8 al. 3, b) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
+| Art. 8 al. 3, b) | 13.10.2021 | 01.01.2022 | modifié | RO/AGS 2021-131 |
 | Art. 9 al. 1 | 22.06.2016 | 01.01.2017 | modifié | BO/Abl. 27/2016 |
+| Art. 9 al. 1 | 13.10.2021 | 01.01.2022 | modifié | RO/AGS 2021-131 |
+| Art. 9 al. 1, a) | 13.10.2021 | 01.01.2022 | introduit | RO/AGS 2021-131 |
+| Art. 9 al. 1, b) | 13.10.2021 | 01.01.2022 | introduit | RO/AGS 2021-131 |
+| Art. 9 al. 1<sup>bis</sup> | 13.10.2021 | 01.01.2022 | introduit | RO/AGS 2021-131 |
 | Art. 9 al. 2 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 14 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
 | Art. 14 al. 4 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
 | Art. 20 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 20 al. 2 | 10.12.2007 | 01.01.2008 | abrogé | BO/Abl. 50/2007 |
 | Art. 21 al. 1 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 21 al. 1 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-164 |
 | Art. 43 al. 4 | 06.07.2020 | 01.07.2020 | abrogé | RO/AGS 2020-052 |
 | Titre T1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
 | Art. T1-1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
+| Titre T2 | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-164 |
+| Art. T2-1 | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-164 |
