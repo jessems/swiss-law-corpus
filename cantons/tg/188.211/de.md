@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "188.211"
 title: "Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/184294/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18141"
 format: "pdf"
 ---
@@ -14,10 +14,7 @@ format: "pdf"
 Verordnung der Katholischen Synode betreffend die
 Besoldungen, Taggelder und Entschädigungen
 (Besoldungsverordnung)
-vom 13. Dezember 2001 (Stand 1. August 2016)
-
-Die Katholische Synode, gestützt auf § 21 Ziffer 11 KOG1),
-beschliesst:
+vom 13. Dezember 2001 (Stand 1. Januar 2022)
 
 1. Grundlagen
 § 1
@@ -39,7 +36,7 @@ Anhang 3: Die Reisespesen
 4.
 Anhang 4: Die Taggelder und Entschädigungen der Synode
 5.
-Anhang 5: Die Besoldungen, Sitzungsgelder und Entschädigung des Katholischen Kirchenrates sowie der Kapitelsdekane.
+Anhang 5: Die Besoldungen, Sitzungsgelder und Entschädigung des Katholischen Kirchenrates sowie der Kapitelsdekane
 § 3
 Regelungen auf kantonaler Ebene
 1 Auf kantonaler Ebene werden geregelt:
@@ -47,23 +44,10 @@ Regelungen auf kantonaler Ebene
 Von der Synode
 1.1.
 die Anhänge 1, 3, 4 und 5 gemäss § 2
-1)
-
-188.21
-
-* Änderungstabelle am Schluss des Erlasses
-
-1
-
-188.211
-
-V der Katholischen Synode - Besoldungsverordnung
-
 1.2.
+der allgemeine Stufenanstieg, sofern eine Änderung gegenüber § 10
+bis § 13 nötig wird
 2.
-
-der allgemeine Stufenanstieg, sofern eine Änderung gegenüber §§ 10
-bis 13 nötig wird.
 Vom Kirchenrat
 2.1.
 der Anhang 2 gemäss § 2
@@ -73,15 +57,25 @@ die Besoldung des bischöflichen Kommissars und Regionaldekans
 Thurgauischer Domherr
 2.4.
 die Entschädigungen der vom Kirchenrat eingesetzten Kommissionen
+
+* Änderungstabelle am Schluss des Erlasses
+
+1
+
+188.211
+
+Besoldungsverordnung
+
 2.5.
-die Besoldung der landeskirchlichen Angestellten und Beauftragten
 2.6.
-die Besoldung der Seelsorgebeauftragten im Haupt- oder Nebenamt
 2.7.
-die Entschädigung der Pfarreiblatt- und der Redaktionskommission
 2.8.
+
+die Besoldung der landeskirchlichen Angestellten und Beauftragten
+die Besoldung der Seelsorgebeauftragten im Haupt- oder Nebenamt
+die Entschädigung der Pfarreiblatt- und der Redaktionskommission
 die Entschädigung der Mitglieder der Verwaltungskommission der
-Pensionskasse der Katholischen Landeskirche.
+Pensionskasse der Katholischen Landeskirche
 
 § 4
 Regelungen auf Gemeindeebene
@@ -89,14 +83,14 @@ Regelungen auf Gemeindeebene
 1.
 die Sitzungsgelder und Entschädigungen der Kirchenvorsteherschaft
 2.
-der allgemeine Stufenanstieg, sofern eine Änderung gegenüber §§ 10 bis 13
-nötig wird.
+der allgemeine Stufenanstieg, sofern eine Änderung gegenüber § 10 bis § 13
+nötig wird
 2 Von der Kirchenvorsteherschaft sind zu regeln:
 1.
 die Besoldungen und Entschädigungen des Pflegers, der Revisoren und der
 Urnenoffizianten sowie des Personals der Kirchgemeinden
 2.
-die allfälligen besonderen Regelungen im Sinne von § 48 der Besoldungsverordnung in den Arbeitsverträgen, soweit nicht zwingende Bestimmungen entgegenstehen.
+die allfälligen besonderen Regelungen im Sinne von § 48 der Besoldungsverordnung in den Arbeitsverträgen, soweit nicht zwingende Bestimmungen entgegenstehen
 
 2. Besoldungen des Personals
 2.1. Besoldung
@@ -110,74 +104,74 @@ der Teuerungszulage
 3.
 den Sozialzulagen
 4.
-den Zulagen gemäss §§ 23 und 24.
-
-2
-
-V der Katholischen Synode - Besoldungsverordnung
-
+den Zulagen gemäss § 23 und § 24
 § 6
-
-188.211
-
 Einreihungsplan
-
-Der Einreihungsplan enthält die nach Funktionsbereichen und Besoldungsklassen
+1 Der Einreihungsplan enthält die nach Funktionsbereichen und Besoldungsklassen
 geordneten Richtpositionen.
 2 Jede Stelle wird, entsprechend ihrem Schwierigkeitsgrad, einer oder mehreren Besoldungsklassen zugeordnet.
 3 Der Schwierigkeitsgrad wird bestimmt durch die verlangte Ausbildung und Erfahrung, die mit der Stelle verbundenen Anforderungen, die zu tragende Verantwortung
 sowie die psychische und körperliche Belastung.
-1
+
+2
+
+Besoldungsverordnung
 
 § 7
+
+188.211
+
 Zuordnung
-1 Für die Zuordnung der einzelnen Stellen gemäss Einreihungsplan ist auf landeskirchlicher Ebene der Kirchenrat zuständig.
+
+Für die Zuordnung der einzelnen Stellen gemäss Einreihungsplan ist auf landeskirchlicher Ebene der Kirchenrat zuständig.
 2 Für die Zuordnung auf Kirchgemeindeebene liegt die Zuständigkeit bei der Kirchenvorsteherschaft.
+1
+
 § 8
 Neuzuordnung bestehender Stellen
 1 Hat sich der Schwierigkeitsgrad einer Stelle derart verändert, dass sich eine Neuzuordnung rechtfertigt, so nimmt die Exekutive (der Kirchenrat beziehungsweise die
-Kirchenvorsteherschaft) diese nach § 6 Absätze 2 und 3 vor.
+Kirchenvorsteherschaft) diese nach § 6 Abs. 2 und Abs. 3 vor.
 § 9
 Besoldungsklassen
 1 Es bestehen 22 Besoldungsklassen.
 2 Für jede Besoldungklasse sind ein Minimum, ein erstes und ein zweites Maximum
 festgesetzt. Das erste Maximum beträgt 118 %, das zweite 136 % des Minimums.
-§ 3 Ziffer 1.2 und § 4 Ziffer 1.2 bleiben vorbehalten.
+§ 3 Ziff. 1.2 und § 4 Ziff. 1.2 bleiben vorbehalten.
 3 Die Besoldungsansätze für die einzelnen Besoldungsklassen werden in der Lohntabelle festgelegt, die einen Bestandteil der Besoldungsverordnung (Anhang 1) bildet.
 § 10
 Stufenanstieg allgemein: 1. Normalstufen
 1 Das erste Maximum jeder Besoldungsklasse wird über 12 Normalstufen von je
 1.5 % des Minimums erreicht, wobei in der Regel für jedes Dienstjahr eine Erhöhung um eine Stufe erfolgt.
 2 Die Dienstjahre werden nach Kalenderjahren berechnet. Beginnt ein Dienstverhältnis vor dem 1. Oktober, so ist das betreffende Kalenderjahr zu berücksichtigen.
-
-3
-
-188.211
 § 11
-
-V der Katholischen Synode - Besoldungsverordnung
-
 2. Erfahrungsstufen zweites Maximum
-
-Das zweite Maximum wird nach dem ersten Maximum in 12 Erfahrungsstufen von
+1 Das zweite Maximum wird nach dem ersten Maximum in 12 Erfahrungsstufen von
 je 1.5 % des Klassenminimums erreicht, wobei in der Regel für jedes Dienstjahr die
 Erhöhung um eine Stufe erfolgt.
 2 Der Aufstieg vom ersten Maximum in die Erfahrungsstufen erfordert einen Qualifikationsbeschluss der Exekutive.
-1
-
 § 12
 3. Anlaufstufen
 1 Für die Zeit der Einarbeitung stehen pro Besoldungsklasse zwei Anlaufstufen zur
 Verfügung, die je 1 ½ % unter dem Minimum der betreffenden Besoldungsklasse
 liegen.
+
+3
+
+188.211
 § 13
+
+Besoldungsverordnung
+
 4. Qualifikationsstufen
-1 Ergibt die Qualifikation eines Stelleninhabers, der das zweite Maximum erreicht
+
+Ergibt die Qualifikation eines Stelleninhabers, der das zweite Maximum erreicht
 hat, lang andauernde, sehr gute Leistungen, so kann die Exekutive einen weiteren
 Anstieg um höchstens zwei gleichgrosse Stufen bis auf 139 % des Minimums der
 Besoldungsklasse gewähren.
 2 Der Aufstieg in die erste Qualifikationsstufe kann frühestens zwei Jahre nach dem
 Erreichen des zweiten Maximums erfolgen, derjenige in die zweite Qualifikationsstufe frühestens zwei Jahre nach dem Erreichen der ersten.
+1
+
 § 14
 Einweisung durch die Exekutive
 1 Die Exekutive entscheidet darüber, in welche Stufe jemand eingewiesen wird. Dabei stellt sie ab auf Fähigkeiten, Kenntnisse, bisherige Tätigkeit und Alter.
@@ -187,32 +181,34 @@ Beförderung: 1. Stufenanstieg
 sehr guter Leistungen beschleunigt werden.
 2 Die Beschleunigung des Aufstieges erfordert einen Qualifikationsbeschluss der
 Exekutive.
-3 Als Beförderung gilt auch der normale Aufstieg in die Erfahrungs- und Qualifikationsstufen (§§ 11 und 13).
+3 Als Beförderung gilt auch der normale Aufstieg in die Erfahrungs- und Qualifikationsstufen (§ 11 und § 13).
 § 16
 2. Änderung der Funktion
 1 Die Beförderung durch Wechsel in eine höhere Funktion wird durch die Exekutive
 beschlossen. Sie bestimmt unter Anwendung von § 14 auch die Stufe, in die der Beförderte eingewiesen wird.
-
-4
-
-V der Katholischen Synode - Besoldungsverordnung
-
-188.211
-
-Als Beförderung gilt auch die Höherzuordnung einer bestehenden und besetzten
+2 Als Beförderung gilt auch die Höherzuordnung einer bestehenden und besetzten
 Stelle (§ 8).
-2
-
 § 17
 3. Voraussetzung
-1 Beförderungen im Sinne von §§ 15 und 16 setzen in der Regel eine sehr gute Qualifikation voraus.
+1 Beförderungen im Sinne von § 15 und § 16 setzen in der Regel eine sehr gute Qualifikation voraus.
 § 18
 Ungenügende Leistungen
 1 Bei ungenügenden Leistungen können Beförderungen sistiert oder es kann ein
 Leistungsabzug bis zu 8 % der Grundbesoldung (§ 19) vorgenommen werden.
+
+4
+
+Besoldungsverordnung
+
 § 19
+
+188.211
+
 Grundbesoldung
-1 Als Grundbesoldung gilt die nach Besoldungsklasse und Stufe ausgerichtete Besoldung.
+
+Als Grundbesoldung gilt die nach Besoldungsklasse und Stufe ausgerichtete Besoldung.
+1
+
 § 20
 Sozialzulagen: 1. Familienzulage
 1 Die Familienzulage richtet sich nach der jeweiligen Regelung für das Staatspersonal (Besoldungsverordnung1)).
@@ -223,40 +219,43 @@ Gesetz über die Kinder- und Ausbildungszulagen2).
 § 22
 Teuerungszulage
 1 Der Teuerungsausgleich auf den Grundbesoldungen und den Zulagen nach den
-§§ 23 und 24 wird von der Exekutive im Rahmen des genehmigten Budgets festge legt.
+§ 23 und § 24 wird von der Exekutive im Rahmen des genehmigten Budgets festgelegt.
 § 23
 Leistungsprämien
 1 Für ausserordentliche Leistungen kann die Exekutive eine Leistungsprämie bis zu
 8 % auf der Grundbesoldung gewähren.
 § 24
 Übrige Zulagen
-1 Die Exekutive regelt die Ausrichtung von
+1 Die Exekutive regelt die Ausrichtung von:
 1.
-Zulagen für lang andauernde Stellvertretungen;
-1)
-2)
-
-177.22
-836.1
-
-5
-
-188.211
-
-V der Katholischen Synode - Besoldungsverordnung
-
+Zulagen für lang andauernde Stellvertretungen
 2.
-Büro- und Bürogehilfenzulagen für Teilzeit- und auswärts Beschäftigte;
+Büro- und Bürogehilfenzulagen für Teilzeit- und auswärts Beschäftigte
 3.
 Zulagen für Sachausgaben
-2 Zulagen nach Absatz 1 werden nur unter der Voraussetzung gewährt, wenn die entsprechenden Gegebenheiten in der Grundbesoldung noch nicht berücksichtigt sind.
+2 Zulagen nach Abs. 1 werden nur unter der Voraussetzung gewährt, wenn die entsprechenden Gegebenheiten in der Grundbesoldung noch nicht berücksichtigt sind.
 
 2.2. Bestimmungen zur Rechtsstellung
 § 25
 Beginn und Ende des Besoldungsanspruches
 1 Der Anspruch auf die Besoldung beginnt mit dem vereinbarten Anfang des Dienstverhältnisses und endet mit dem Tage der Beendigung desselben.
-2 Das Dienstverhältnis erlischt in jedem Fall mit Eintritt der AHV-Berechtigung.
+
+1)
+2)
+
+RB 177.22
+RB 836.1
+
+5
+
+188.211
+
+Besoldungsverordnung
+
+Das Dienstverhältnis erlischt in jedem Fall mit Eintritt der AHV-Berechtigung.
 Wird es über diesen Zeitpunkt verlängert, ist eine Neuregelung auf Zeit vorzunehmen.
+2
+
 § 26
 Auszahlung der Besoldung
 1 Ein Dreizehntel der jährlichen Besoldung (ausgenommen Sozialzulagen) wird monatlich ausbezahlt, ein Dreizehntel als 13. Monatslohn.
@@ -272,28 +271,30 @@ Existenzminimum nicht unterschritten werden darf.
 Dienstwohnung, Amtsräume
 1 Wem eine Dienstwohnung überlassen wird, hat hiefür einen marktgerechten Mietzins zu entrichten. Beeinträchtigungen der Wohnqualität sind angemessen zu berücksichtigen.
 2 Die Amtsräume sind vom Arbeitgeber unentgeltlich zur Verfügung zu stellen.
-
-6
-
-V der Katholischen Synode - Besoldungsverordnung
-
 § 29
-
-188.211
-
 Gebührenablieferung
-
-Gebühren und Entschädigungen aus amtlicher Tätigkeit während der Arbeitszeit
+1 Gebühren und Entschädigungen aus amtlicher Tätigkeit während der Arbeitszeit
 sowie Besoldungsbeiträge von Dritten fallen an den Arbeitgeber.
-1
-
 § 30
 Treueprämien
 1 Bei der Erfüllung des 10. und danach aller weiteren fünf Dienstjahre erhalten die
 Angestellten bis zur Erreichung des Rentenalters gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung1) eine Treueprämie. Diese entspricht der Abgeltung einer halben, für das 25. Dienstjahr einer vollen Monatsgrundbesoldung.
 2 Zulagen gemäss § 24 werden dabei nicht berücksichtigt.
-3 Auf schriftliches Gesuch hin kann die Exekutive Treueprämien ganz oder teilweise
+
+1)
+
+6
+
+SR 831.10
+
+Besoldungsverordnung
+
+188.211
+
+Auf schriftliches Gesuch hin kann die Exekutive Treueprämien ganz oder teilweise
 in Ferien umwandeln.
+3
+
 § 31
 Besoldung bei Militärdienst
 1 Die Angestellten haben Anspruch auf die volle Besoldung während des obligatorischen Militärdienstes. Die Exekutive kann Fälle besonders regeln, in denen die Dau er der Abwesenheit im Vergleich zur Dauer des Dienstverhältnisses unverhältnismässig wird.
@@ -311,28 +312,21 @@ Besoldungsnachgenuss
 1 Beim Tode eines Angestellten bei bestehendem Dienstverhältnis wird an die Hinterbliebenen, deren Versorger der Verstorbene war, die Besoldung bis zum Ende des
 dritten Monats, der dem Sterbemonat folgt, weiter ausbezahlt, aber nicht länger als
 bis zum gesetzlichen Pensionsalter.
-
-1)
-
-SR 831.10
-
-7
-
-188.211
 § 35
-
-V der Katholischen Synode - Besoldungsverordnung
-
 Probezeit, Kündigung
-
-Die Probezeit dauert einen Monat. Während dieser Zeit kann das Arbeitsverhältnis
+1 Die Probezeit dauert einen Monat. Während dieser Zeit kann das Arbeitsverhältnis
 unter Einhaltung einer Kündigungsfrist von einer Woche aufgelöst werden.
 2 Nach Ablauf der Probezeit ist das Arbeitsverhältnis von jeder Seite im ersten Jahr
 jeweils auf Ende eines Monats unter Wahrung einer Kündigungsfrist von einem Monat kündbar. Im zweiten Dienstjahr gilt eine Kündigungsfrist von zwei Monaten und
 ab drittem Dienstjahr eine solche von drei Monaten.
 3 Katecheten und Personen, die im Schuldienst eingesetzt werden, haben jeweils auf
 Ende des Schulsemesters zu kündigen, wenn nicht besondere Umstände eine Ausnahme rechtfertigen.
-1
+
+7
+
+188.211
+
+Besoldungsverordnung
 
 2.3. Arbeitszeit, Ferien, Urlaub
 § 36
@@ -352,22 +346,9 @@ Ruhetage
 § 39
 Freie Tage
 1 Zuständig für die Bewilligung von Freitagen oder Urlaub sowie Kompensationstagen ist die Exekutive.
-
-1)
-
-8
-
-177.112
-
-V der Katholischen Synode - Besoldungsverordnung
-
 § 40
-
-188.211
-
 Ferien, unbezahlter Urlaub
-
-Den Mitarbeiterinnen und Mitarbeitern steht pro Kalenderjahr folgender Ferienanspruch zu: *
+1 Den Mitarbeiterinnen und Mitarbeitern steht pro Kalenderjahr folgender Ferienanspruch zu: *
 1.
 23 Arbeitstage bis zum Kalenderjahr, in welchem das 49. Altersjahr vollendet
 wird;
@@ -380,15 +361,28 @@ entsprechender Umstände, dass die Ferien noch später bezogen werden können.
 Exekutive den Ferienanspruch angemessen reduzieren.
 4 Gesuche um unbezahlten Urlaub sind an die Exekutive zu richten, die darüber nach
 freiem Ermessen unter Wahrung der Rechtsgleichheit entscheidet.
-1
+
+1)
+
+8
+
+RB 177.112
+
+Besoldungsverordnung
 
 § 41
+
+188.211
+
 Fortbildung
-1 Die Arbeitnehmer haben sich regelmässig fortzubilden.
-2 Die Kosten für obligatorische Fortbildungskurse trägt der Arbeitgeber.
+
+Die Arbeitnehmer haben sich regelmässig fortzubilden.
+Die Kosten für obligatorische Fortbildungskurse trägt der Arbeitgeber.
 3 Die Fortbildung dient der Erweiterung der Fachkenntnisse.
 4 An Weiterbildungskosten, die keinen direkten Bezug zur Aufgabe oder zum
 Arbeitsbereich haben, kann sich der Arbeitgeber nach freiem Ermessen beteiligen.
+1
+2
 
 2.4. Leistungen bei Unfall und Krankheit
 § 42
@@ -398,6 +392,20 @@ des Arbeitnehmers (Krankenkasse).
 § 43
 Unfallversicherung
 1 Der Arbeitgeber versichert die Arbeitnehmer gegen Unfall gemäss den Vorschriften des Bundesgesetzes über die Unfallversicherung 1). Die Prämien für die NBUVersicherung werden zur Hälfte vom Arbeitgeber übernommen.
+§ 44
+Besoldung bei Krankheit und Unfall im ersten Jahr
+1 Bei Arbeitsunfähigkeit infolge Krankheit oder Unfall wird dem Arbeitnehmer vor
+Erreichen des 65. Altersjahres die volle Besoldung während längstens 12 Monaten
+weiter ausgerichtet. Nach Erreichen des 65. Altersjahres bis zum Erreichen des
+70. Altersjahres dauert die Lohnfortzahlung 180 Tage. Nach dem 70. Altersjahr reduziert sich der Anspruch auf 30 Tage.
+2 Der Kirchenrat schliesst für die Landeskirche und die Kirchgemeinden eine Krankentaggeldversicherung ab, die Leistungen von Taggeldern ab dem 91. bis zum
+720. Tage in der Höhe von 80 % der Bruttolohnsumme vorsieht. Solange der Arbeitgeber den Lohn gemäss Abs. 1 ausrichtet, gehen die Versicherungsleistungen an den
+Arbeitgeber, danach an den Arbeitnehmer. Die Arbeitnehmer haben sich an den
+Kosten der Prämien zu beteiligen.
+3 Geldleistungen der Unfallversicherung und der Eidgenössischen Invalidenversicherung fallen bis zur Höhe des Besoldungsanspruches in die Kasse des Arbeitgebers,
+ebenso diejenigen von anderen Versicherungen, soweit der Arbeitgeber die Prämien
+bezahlt hat. Der Besoldungsanspruch wird ausserdem um allfällige Leistungen der
+Militärversicherung gekürzt.
 
 1)
 
@@ -406,58 +414,33 @@ SR 832.20
 9
 
 188.211
-§ 44
 
-V der Katholischen Synode - Besoldungsverordnung
+Besoldungsverordnung
 
-Besoldung bei Krankheit und Unfall im ersten Jahr
-
-Bei Arbeitsunfähigkeit infolge Krankheit oder Unfall wird dem Arbeitnehmer vor
-Erreichen des 65. Altersjahres die volle Besoldung während längstens 12 Monaten
-weiter ausgerichtet. Nach Erreichen des 65. Altersjahres bis zum Erreichen des
-70. Altersjahres dauert die Lohnfortzahlung 180 Tage. Nach dem 70. Altersjahr reduziert sich der Anspruch auf 30 Tage.
-2 Der Kirchenrat schliesst für die Landeskirche und die Kirchgemeinden eine Krankentaggeldversicherung ab, die Leistungen von Taggeldern ab dem 91. bis zum
-720. Tage in der Höhe von 80 % der Bruttolohnsumme vorsieht. Solange der Arbeitgeber den Lohn gemäss Absatz 1 ausrichtet, gehen die Versicherungsleistungen an
-den Arbeitgeber, danach an den Arbeitnehmer. Die Arbeitnehmer haben sich an den
-Kosten der Prämien zu beteiligen.
-3 Geldleistungen der Unfallversicherung und der Eidgenössischen Invalidenversicherung fallen bis zur Höhe des Besoldungsanspruches in die Kasse des Arbeitgebers,
-ebenso diejenigen von anderen Versicherungen, soweit der Arbeitgeber die Prämien
-bezahlt hat. Der Besoldungsanspruch wird ausserdem um allfällige Leistungen der
-Militärversicherung gekürzt.
-4 Ist ein Dritter für die Krankheit oder den Unfall schadenersatzpflichtig, gehen die
+Ist ein Dritter für die Krankheit oder den Unfall schadenersatzpflichtig, gehen die
 Schadenersatzansprüche der Geschädigten an den Arbeitgeber über, soweit dieser
-gestützt auf Absatz 1 Leistungen erbringt.
+gestützt auf Abs. 1 Leistungen erbringt.
 5 Die Exekutive kann den Besoldungsanspruch angemessen kürzen, sofern der
 Arbeitnehmer die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat und der Arbeitgeber zu Schaden kommt.
-1
+4
 
 § 45
 Anspruch im 2. Jahr
 1 Dauert die Arbeitsaussetzung wegen Krankheit oder Unfall länger als ein Jahr, ist
 die Exekutive frei, die Stelle neu zu besetzen.
-2 Dem Arbeitnehmer stehen die Ansprüche nach § 44 Absatz 2 zu. Die Exekutive
-vertritt den Arbeitnehmer gegenüber der Taggeldversicherung.
+2 Dem Arbeitnehmer stehen die Ansprüche nach § 44 Abs. 2 zu. Die Exekutive vertritt den Arbeitnehmer gegenüber der Taggeldversicherung.
 3 Die im 2. Jahr zu leistenden Pensionskassenbeiträge werden, wie schon diejenigen
 im 7. bis 12. Monat der Dienstaussetzung, von der Pensionskasse getragen.
 4 Ist der Arbeitnehmer nicht mehr obligatorisch gegen Unfall versichert, so hat er die
 Prämien für seine Unfallversicherung (Krankenkasse) selbst zu tragen.
 5 Der Arbeitnehmer ist verpflichtet, sich mit der Leitung der Pensionskasse und der
 Eidgenössischen Invalidenversicherung in Verbindung zu setzen, um dort seine Ansprüche anzumelden.
-6 Nach Ablauf des 720. Tages der Dienstaussetzung, beziehungsweise bei über 65Jährigen nach Ablauf der Lohnfortzahlungspflicht gemäss § 44 Absatz 1, endet das
+6 Nach Ablauf des 720. Tages der Dienstaussetzung, beziehungsweise bei über 65Jährigen nach Ablauf der Lohnfortzahlungspflicht gemäss § 44 Abs. 1, endet das
 Arbeitsverhältnis von selbst. Der Arbeitnehmer ist verpflichtet, rechtzeitig bei der
 Krankenkasse oder einer andern Versicherung das Unfallrisiko zu versichern.
-
-10
-
-V der Katholischen Synode - Besoldungsverordnung
-
 § 46
-
-188.211
-
 Arbeitsanpassung verlängerter Urlaub
-
-Bei Schwangerschaft und Niederkunft besteht Anspruch auf die Besoldung während der Dauer von 16 Wochen Arbeitsunterbruch, sofern das Arbeitsverhältnis nach
+1 Bei Schwangerschaft und Niederkunft besteht Anspruch auf die Besoldung während der Dauer von 16 Wochen Arbeitsunterbruch, sofern das Arbeitsverhältnis nach
 der Niederkunft noch während mindestens 6 Monaten weitergeführt wird.
 2 Erfordern gesundheitliche Komplikationen bei Schwangerschaft oder Niederkunft
 einen längeren als in § 22 der Besoldungsverordnung vorgesehenen Urlaub, gelten
@@ -467,14 +450,22 @@ gewährt.
 4 Es besteht ein Anspruch auf unbezahlten Urlaub bis maximal sechs Monate nach
 der Niederkunft.
 5 Endet das Arbeitsverhältnis auf den Zeitpunkt der Niederkunft, so besteht Anspruch auf höchstens 8 Wochen bezahlten Schwangerschaftsurlaub.
-1
+
+10
+
+Besoldungsverordnung
 
 § 47
+
+188.211
+
 Wiederherstellung, Härtefälle
-1 Bewirkt ein Rückfall im Zusammenhang mit einer Krankheit oder einem Unfall erneut eine Arbeitsunfähigkeit, wird der Anspruch auf Lohnfortzahlung anteilsmässig
+
+Bewirkt ein Rückfall im Zusammenhang mit einer Krankheit oder einem Unfall erneut eine Arbeitsunfähigkeit, wird der Anspruch auf Lohnfortzahlung anteilsmässig
 wiederhergestellt, wenn die volle Arbeitsleistung während mindestens eines Monates erfolgt ist.
 2 Bei einer teilweisen Wiederaufnahme der Arbeit findet eine anteilsmässige Wiederherstellung statt, wenn die Arbeitsleistung während mindestens sechs Monaten
 zusammenhängend und mit gleich bleibender oder steigender Arbeitsfähigkeit erfolgt.
+1
 
 3. Zwingende und nichtzwingende Bestimmungen
 § 48
@@ -487,32 +478,38 @@ Zwingende Bestimmungen, Ausnahmen
 Kantonale Ebene
 1 Die Angestellten der Landeskirche sind befugt, abgelehnte Wiedererwägungsentscheide des Kirchenrates mit Beschwerde beim Verwaltungsgericht anzufechten.
 Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsgerichtsbarkeit.
-
-11
-
-188.211
 § 50
-
-V der Katholischen Synode - Besoldungsverordnung
-
 Kirchgemeinden
-
-Angestellte von Kirchgemeinden sind befugt, Entscheide der Kirchenvorsteherschaft mit Beschwerde beim Kirchenrat anzufechten. Massgebend sind §§ 48 ff.
+1 Angestellte von Kirchgemeinden sind befugt, Entscheide der Kirchenvorsteherschaft mit Beschwerde beim Kirchenrat anzufechten. Massgebend sind § 48 ff.
 KOG1).
-1
 
 5. Schluss- und Übergangsbestimmungen
 § 51
 BVG
 1 Die berufliche Vorsorge ist in der Verordnung der Synode über die Pensionskasse
 der Katholischen Landeskirche2) sowie dem Pensionskassenreglement geregelt.
+1)
+2)
+
+RB 188.21
+RB 188.26
+
+11
+
+188.211
 § 52
+
+Besoldungsverordnung
+
 Lohnfortzahlung im Krankheitsfall
-1 Die Verwaltungskommission der Pensionskasse der Katholischen Landeskirche
+
+Die Verwaltungskommission der Pensionskasse der Katholischen Landeskirche
 überprüft jährlich im Rahmen der Besoldungsmeldungen, ob die Kirchgemeinden im
-Sinne von §§ 44 ff. für die Lohnfortzahlung im Krankheitsfalle versichert sind und
+Sinne von § 44 ff. für die Lohnfortzahlung im Krankheitsfalle versichert sind und
 bei welcher Versicherung. Sie ist befugt, wenn nötig entsprechende Weisungen zu
 erlassen oder den Kirchenrat zu orientieren.
+1
+
 § 53
 Neuzuordnung Besitzstandwahrung
 1 Die Exekutiven nehmen die Neuzuordnung aller bestehenden Stellen vor sowie die
@@ -528,22 +525,17 @@ Zweckverbänden etc. sind gehalten, die Anstellungsverhältnisse längstens inne
 Jahresfrist neu zu ordnen, insbesondere die Zuordnungen der betreffenden Stellen
 vorzunehmen und die Einweisungen der Angestellten in die Besoldungspläne. Desgleichen sind besondere Regelungen im Sinne von § 48 vorzunehmen oder zu erneuern.
 
-1)
-2)
-
 12
 
-188.21
-188.26
-
-V der Katholischen Synode - Besoldungsverordnung
-
 188.211
+
+Besoldungsverordnung
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 § 40 Abs. 1
+Anhang 4
 Anhang 4
 Anhang 6
 
@@ -551,12 +543,14 @@ Beschluss
 13.12.2001
 30.06.2008
 28.10.2015
+25.11.2021
 28.10.2015
 
 Inkrafttreten
 01.01.2002
 01.01.2009
 01.08.2016
+01.01.2022
 01.08.2016
 
 Änderung
@@ -564,15 +558,19 @@ Erstfassung
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
 3/2002
 29/2008
----
+-50/2021
+--
 
 13
 
 188.211
+
+Besoldungsverordnung
 
 Anhang 1
 Lohntabelle Stand 1. Januar 2002
@@ -603,80 +601,85 @@ Lohnklasse
 
 100 %
 Normalstufen
-97 929
-91 607
-85 779
-80 410
-75 471
-70 929
-66 784
-63 115
-59 748
-56 652
-53 840
-51 299
-48 933
-46 805
-44 962
-43 263
-41 722
-40 357
-39 149
-38 085
-37 164
-36 402
 
 118 %
 1. Maximum
-115 556
-108 097
-101 219
-94 884
-89 056
-83 696
-78 805
-74 476
-70 503
-66 849
-63 532
-60 533
-57 741
-55 230
-53 055
-51 050
-49 232
-47 621
-46 196
-44 940
-43 853
-42 954
 
 136 %
 2. Maximum
-133 184
-124 586
-116 660
-109 358
-102 640
-96 464
-90 826
-85 837
-81 258
-77 046
-73 223
-69 767
-66 549
-63 655
-61 149
-58 838
-56 742
-54 885
-53 243
-51 795
-50 543
-49 506
+
+Fr. 97'929
+Fr. 91'607
+Fr. 85'779
+Fr. 80'410
+Fr. 75'471
+Fr. 70'929
+Fr. 66'784
+Fr. 63'115
+Fr. 59'748
+Fr. 56'652
+Fr. 53'840
+Fr. 51'299
+Fr. 48'933
+Fr. 46'805
+Fr. 44'962
+Fr. 43'263
+Fr. 41'722
+Fr. 40'357
+Fr. 39'149
+Fr. 38'085
+Fr. 37'164
+Fr. 36'402
+
+Fr. 115'556
+Fr. 108'097
+Fr. 101'219
+Fr. 94'884
+Fr. 89'056
+Fr. 83'696
+Fr. 78'805
+Fr. 74'476
+Fr. 70'503
+Fr. 66'849
+Fr. 63'532
+Fr. 60'533
+Fr. 57'741
+Fr. 55'230
+Fr. 53'055
+Fr. 51'050
+Fr. 49'232
+Fr. 47'621
+Fr. 46'196
+Fr. 44'940
+Fr. 43'853
+Fr. 42'954
+
+Fr. 133'184
+Fr. 124'586
+Fr. 116'660
+Fr. 109'358
+Fr. 102'640
+Fr. 96'464
+Fr. 90'826
+Fr. 85'837
+Fr. 81'258
+Fr. 77'046
+Fr. 73'223
+Fr. 69'767
+Fr. 66'549
+Fr. 63'655
+Fr. 61'149
+Fr. 58'838
+Fr. 56'742
+Fr. 54'885
+Fr. 53'243
+Fr. 51'795
+Fr. 50'543
+Fr. 49'506
 
 1
+
+Besoldungsverordnung
 
 188.211
 
@@ -732,6 +735,10 @@ Stabsmitarbeiterin / Stabsmitarbeiter m.b.A.
 
 2
 
+Besoldungsverordnung
+
+Besoldungsverordnung
+
 188.211
 
 Anhang 3
@@ -757,73 +764,90 @@ Anspruchsberechtigung für Fahrten in 1. Klasse sowie die PW-Benützung regelt d
 Exekutive.
 § 2
 Auswärtige Tätigkeit
-1
-Für auswärtige Tätigkeit wird eine Spesenentschädigung von Fr. 11.– für den halben und Fr. 22.– für den ganzen Tag ausgerichtet.
+Für auswärtige Tätigkeit wird eine Spesenentschädigung von Fr. 11 für den halben
+und Fr. 22 für den ganzen Tag ausgerichtet.
 2
 Allfällige Kosten für Übernachtungen werden gesondert vergütet.
+1
 
 1
 
 188.211
 
+Besoldungsverordnung
+
 Anhang 4
 Taggelder und Entschädigungen für die Mitglieder der
-Synode (Stand 1. Juni 2014)
+Synode (Stand 1. Januar 2022)
 § 1
 1
 Den Mitgliedern der Synode werden folgende Sitzungsgelder und Entschädigungen
 ausgerichtet:
 1.
 
+2.
+
 Sitzungsgelder
 a.
-
-b.
-
-2.
 
 Für Sitzungen der Synode pro Halbtag
 - Präsident/-in:
 - Mitglieder:
 
-Fr. 240.–
-Fr. 120.–
+b.
 
-Für Büro- und Kommissionssitzungen pro Halbtag
-- Sitzungsleiter/-in (i. d. R. Präsident/-in):
-Fr. 240.–
+Für Sitzungen des Synodenbüros, der Kommissionen
+und des Wahlvorbereitungsausschusses pro Halbtag
+- Sitzungsleiter/-in (i.d.R. Präsident/-in):
+Fr. 240
 - Mitglieder:
-Fr. 160.–
+Fr. 160
+
+c.
+
+Für Wahlkreisversammlungen pro Anlass inkl. Reisespesen
+- Sitzungsleiter/in
+(i.d.R. Wahlkreisvorsitzende/-r):
+Fr. 160
+- Mitglieder:
+Fr. 80
+
+Fr. 240
+Fr. 120
 
 Entschädigungen
 a.
 
-Für Protokolle der Sitzungen der Synode
-
-Fr. 400.–
-
-b.
-
 Für Protokolle von Büro- und Kommissionssitzungen
 
-Fr. 120.–
+Fr. 120
 
-c.
+b.
 
 Für Kommissionsreferate an der Synode
 (je nach Aufwand)
 
-Fr. 150.– bis 250.–
+Fr. 150 bis Fr. 250
+
+c.
+
+Für die Vorbereitung der Wahlkreisvorschlagslisten durch die Wahlkreisvorsitzenden,
+pro Wahlkreis pauschal
+
+Fr. 400
 
 § 2
 1
-In ausserordentlichen Fällen kann vom Büro oder von der betreffenden Kommission eine zusätzliche Entschädigung festgesetzt werden.
+In ausserordentlichen Fällen kann vom Büro oder von der betreffenden Kommission
+eine zusätzliche Entschädigung festgesetzt werden.
 § 3
-1
 Die Taggelder und Entschädigungen sind von der Synode jeweils am Ende einer
 Amtsperiode nach Massgabe der eingetretenen Teuerung neu festzusetzen.
+1
 
 1
+
+Besoldungsverordnung
 
 188.211
 
@@ -843,23 +867,23 @@ vom zweiten Maximum der obersten Besoldungsklasse auszugehen, wobei die Basisbes
 und für den Aktuar des Kirchenrates 110 % des zweiten Maximums der obersten
 Besoldung beträgt.
 3
-Die Besoldungen für die Quästoren und Revisoren gemäss § 26 KOG1) werden
+Die Besoldungen für die Quästoren und Revisoren gemäss § 26 KOG 1) werden
 vom Kirchenrat festgelegt.
 4
-Die Bestimmungen der §§ 20 bis 50 gelten sinngemäss.
+Die Bestimmungen der § 20 bis § 50 gelten sinngemäss.
 § 2
 Sitzungsgelder
 1
 Die Sitzungsgelder des Kirchenrates für die zusätzlichen Belastungen betragen:
 1.
 pro Stunde
-Fr. 55.–
+Fr. 55
 2.
 halber Tag
-Fr. 220.–
+Fr. 220
 3.
 ganzer Tag
-Fr. 330.–
+Fr. 330
 § 3
 Übrige Funktionäre
 1
@@ -869,10 +893,10 @@ Mitglieder der Prüfungskommission für Theologen
 halber Tag
 ganzer Tag
 
-Fr. 160.–
-Fr. 220.–
+Fr. 160
+Fr. 220
 
-1) 188.21
+1) RB 188.21
 
 1
 
@@ -881,12 +905,16 @@ Fr. 220.–
 
 2
 
+Besoldungsverordnung
+
 Kapitelsdekane
 für Verrichtungen in ihrer Funktion als Dekan und für Verrichtungen im Auftrage des Kirchenrates, insbesondere bei Amtsübergaben
 halber Tag
-Fr. 220.–
+Fr. 220
 ganzer Tag
-Fr. 330.–
+Fr. 330
+
+Besoldungsverordnung
 
 188.211
 
@@ -899,86 +927,93 @@ Geltungsbereich
 Die vorliegenden Besoldungsrichtlinien haben Gültigkeit für Personen, die Katechese im Nebenamt erteilen.
 2
 Für Katechetinnen und Katecheten ist ein festes teilzeitliches Anstellungsverhältnis
-zu begründen (unter Angabe einer Bandbreite mit minimalem und maximalem
-Beschäftigungsgrad), wobei die definitive Stundenzahl jährlich durch die Kirchenvorsteherschaft festgelegt wird.
+zu begründen (unter Angabe einer Bandbreite mit minimalem und maximalem Beschäftigungsgrad), wobei die definitive Stundenzahl jährlich durch die Kirchenvorsteherschaft festgelegt wird.
 3
 Für alle übergeordneten und in diesen Besoldungsrichtlinien für Katechetinnen und
-Katecheten nicht geregelten Bereiche gilt die Besoldungsverordnung der katholischen Landeskirche Thurgau (BVO)1).
+Katecheten nicht geregelten Bereiche gilt die Besoldungsverordnung der katholischen
+Landeskirche Thurgau (BVO) 1).
 § 2
 Jahrespauschale, Ferien
-1
 Die Besoldung wird in einer Jahresstunde festgelegt, welche monatlich ausbezahlt
 wird. In der Jahresstunde sind der 13. Monatslohn und die Ferien abgegolten.
 2
-Wird die Besoldung nach Massgabe der erteilten Lektionen ausgerichtet oder ist
-die Abrechnung pro rata temporis vorzunehmen, ist die Jahresstunde durch 40 zu
-teilen. Bei entschuldigtem Ausfall einer Lektion erfolgt kein Abzug.
+Wird die Besoldung nach Massgabe der erteilten Lektionen ausgerichtet oder ist die
+Abrechnung pro rata temporis vorzunehmen, ist die Jahresstunde durch 40 zu teilen.
+Bei entschuldigtem Ausfall einer Lektion erfolgt kein Abzug.
+1
+
 § 3
 Besoldungsansatz, Einreihungsplan, Stufeneinreihung, Umrechnungssatz
 1
-Die Besoldungsansätze pro Jahresstunde richten sich nach der Lohntabelle der
-Besoldungsverordnung der Katholischen Landeskirche gemäss Anhang 1.
+Die Besoldungsansätze pro Jahresstunde richten sich nach der Lohntabelle der Besoldungsverordnung der Katholischen Landeskirche gemäss Anhang 1.
 2
 Es gilt folgender Einreihungsplan:
 1. Katechetinnen und Katecheten im Nebenamt für die Primarstufe: Lohnklasse 14
-2. Katechetinnen und Katecheten im Nebenamt für die Sekundarstufe I:
-Lohnklasse 15
+2. Katechetinnen und Katecheten im Nebenamt für die Sekundarstufe I: Lohnklasse 15
 3. Katechetinnen und Katecheten mit einem Diplom einer katechetischen
 Fachhochschule (Religionspädagogisches Institut Luzern RPI) oder ähnliches: Lohnklassen 16 bis 17
 3
 Die Stufeneinreihung erfolgt aufgrund der Erfahrung.
-4
-Die Jahresstunde beträgt 4,5 % des Jahreslohns der entsprechenden Lohnklasse und
-Lohnstufe, bei Parallellektionen (gleicher Unterrichtsstoff in mehreren Klassen)
-beträgt sie 4 % des Jahreslohnes.
-1) 188.211
+
+1) RB 188.211
 
 1
 
 188.211
-5
 
-Für Unterrichtende ohne Fähigkeitsausweis beträgt die Jahresstunde 85 % des
-ordentlichen Besoldungsansatzes.
+Besoldungsverordnung
+
+Die Jahresstunde beträgt 4,5 % des Jahreslohns der entsprechenden Lohnklasse und
+Lohnstufe, bei Parallellektionen (gleicher Unterrichtsstoff in mehreren Klassen) beträgt sie 4 % des Jahreslohnes.
+5
+Für Unterrichtende ohne Fähigkeitsausweis beträgt die Jahresstunde 85 % des ordentlichen Besoldungsansatzes.
+4
+
 § 4
 Berufsauftrag
-1
 Über den Unterricht (inkl. Vor- und Nachbereitung) hinaus gehören zum Auftrag
 insbesondere die Gestaltung von Elternabenden, die Gespräche mit Eltern, Behörden
-oder Schulleitungen, die Mitwirkung in der Liturgie (im Kontext des Religionsunterrichts), die Weiterbildung sowie die Zusammenarbeit mit anderen Katechetinnen
-und Katecheten, dem Seelsorgeteam und der Kirchenvorsteherschaft. Die Details
-werden in der Anstellung geregelt.
+oder Schulleitungen, die Mitwirkung in der Liturgie (im Kontext des Religionsunterrichts), die Weiterbildung sowie die Zusammenarbeit mit anderen Katechetinnen und
+Katecheten, dem Seelsorgeteam und der Kirchenvorsteherschaft. Die Details werden
+in der Anstellung geregelt.
 2
 Die über den Unterricht hinausgehenden Aufgaben dürfen 15 bis 20 % der Anstellung nicht überschreiten.
+1
+
 § 5
 Zusätzliche Aufgaben
 1
 Zusätzliche Aufgaben wie Sakramentenkatechese, Intensivtage, Liturgien, Ausflüge, Projekte etc. werden nach Aufwand entschädigt. Für die Berechnung des Stundenlohnes gilt die Einstufung der Katechetin oder des Katecheten, bzw. die Entschädigung von Überstunden als Basis, d. h. Jahreslohn geteilt durch die Bruttojahresarbeitszeit.
 2
-Für die Begleitung eines entsprechenden Angebotes gilt der Faktor 1, für die
-Mitleitung wird mit Faktor 1,5 multipliziert, für die Hauptleitung mit Faktor 2; darin
-sind Vor- und Nachbereitung eingeschlossen.
+Für die Begleitung eines entsprechenden Angebotes gilt der Faktor 1, für die Mitleitung wird mit Faktor 1,5 multipliziert, für die Hauptleitung mit Faktor 2; darin sind
+Vor- und Nachbereitung eingeschlossen.
 3
 Im Einvernehmen zwischen der Katechetin bzw. dem Katecheten und der Kirchenvorsteherschaft kann auch eine Pauschalentschädigung vereinbart werden.
-Entschädigung = Präsenzstunden * (
+𝐽𝐽𝐽𝐽ℎ𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟ℎ𝑛𝑛
 
-) * Faktor
+Entschädigung = Präsenzstunden * (𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵ℎ𝑟𝑟𝑟𝑟𝑠𝑠𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎𝑎) * Faktor
 
 § 6
 Stufenanstieg
 1
-Beförderungen und Stufenanstiege erfolgen gemäss §§ 9 ff. Besoldungsverordnung.
+Beförderungen und Stufenanstiege erfolgen gemäss § 9 ff. Besoldungsverordnung.
 § 7
 Gültigkeit
 1
-Die revidierten Besoldungsrichtlinien treten per 1. August 2016 (Schuljahr
-2016/17) in Kraft. Sie ersetzen die Richtlinien vom 6. Februar 2009.
+Die revidierten Besoldungsrichtlinien treten per 1. August 2016 (Schuljahr 2016/17)
+in Kraft. Sie ersetzen die Richtlinien vom 6. Februar 2009.
 § 8
 Übergangsbestimmung
 1
-Die Neueinreihung von Katechetinnen und Katecheten in laufenden Anstellungsverhältnissen in die höhere Lohnklasse gemäss § 3 ist bis spätestens 1. August 2017
-vorzunehmen.
+Die Neueinreihung von Katechetinnen und Katecheten in laufenden Anstellungsverhältnissen in die höhere Lohnklasse gemäss § 3 ist bis spätestens 1. August 2017 vorzunehmen.
 2
-Bei der Besoldungsanpassung kann im Jahr, in dem der Lohnklassenwechsel
-erfolgt, der Stufenanstieg gemäss § 10 BVO ausgesetzt werden.
+
+Besoldungsverordnung
+
+188.211
+
+Bei der Besoldungsanpassung kann im Jahr, in dem der Lohnklassenwechsel erfolgt,
+der Stufenanstieg gemäss § 10 BVO ausgesetzt werden.
 2
+
+3
