@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.430"
 title: "Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/206868/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3495"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gebührentarif der IWB Industrielle Werke Basel für die elektrische
 Energie
 1)
 
-Vom 4. Juli 2011 (Stand 1. Januar 2019)
+Vom 4. Juli 2011 (Stand 1. Januar 2022)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -311,8 +311,10 @@ Die IWB können dieser Endverbraucherin, resp. diesem Endverbraucher eine vertra
 
 Tarif
 
-Der Tarif für die Ersatzbelieferung orientiert sich am Tarif small zuzüglich einem Zuschlag von 20%
-zur Deckung der Bearbeitungskosten. 11)
+Der Tarif für die Ersatzbelieferung entspricht dem Tarif small zuzüglich eines Zuschlags von 20 %
+zur Deckung der Bearbeitungskosten, fällt jedoch niemals unter den Mindesttarif für die Ersatzbelieferung. Der Mindesttarif für die Ersatzbelieferung basiert auf dem Preis für CH Base Monatskontrakte
+[EUR/MWh, umgerechnet in Rp./kWh] des Terminmarktberichts der Eidgenössischen Elektrizitätskommission (ElCom), zuzüglich eines Zuschlags von 30 % zur Bearbeitungskosten- und Risikodeckung. Einschlägig für die Preisbestimmung der CH Base Monatskontrakte ist jeweils der im dritten
+Terminmarktbericht desjenigen Monats, welcher der monatlichen Ersatzbelieferung vorangeht, publizierte Preis für den nächstfolgenden Monat (Frontmonat). Es gilt der Wechselkurs der Schweizeri schen Nationalbank am Publikationstag des anwendbaren Terminmarktberichts. 11)
 1
 
 III. Übergangs- und Schlussbestimmungen
@@ -333,7 +335,7 @@ aufgehoben.
 
 11)
 
-Fassung vom 20. Juni 2018, in Kraft seit 1. Januar 2019 (KB 25.08.2018; Übergangsbestimmung siehe Anhang.)
+Fassung vom 22. Oktober 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
 
 4
 
