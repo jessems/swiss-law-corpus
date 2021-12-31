@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/81229/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 151.2
 
 Gemeindegesetz
-vom 21. April 2009 (Stand 1. Juni 2019)
+vom 21. April 2009 (Stand 1. Januar 2022)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 11. März 2008 1 Kenntnis genommen
@@ -2297,6 +2297,31 @@ Er legt Form, Umfang und Methode der Konsolidierung fest und erstattet der
 Bürgerschaft Bericht.
 2
 
+2bis. Veröffentlichung der Besoldung der von der Bürgerschaft gewählten
+Behördemitglieder*
+(6.2bis.)
+Art. 123b* Form und Inhalt der Veröffentlichung
+Der Rat veröffentlicht die Besoldung der von der Bürgerschaft gewählten Behördemitglieder nach Ablauf des Rechnungsjahrs im Geschäftsbericht, soweit die Bürgerschaft nicht auf andere geeignete Weise informiert wird.
+1
+
+Je Behördemitglied werden wenigstens veröffentlicht:
+a) Name;
+b) Funktion in der Behörde;
+c) Pensum in Prozent bei Personen, die für die Behördentätigkeit einen Monatslohn beziehen;
+d) Bruttolohn für die Behördentätigkeit;
+e) Spesenvergütungen für die Behördentätigkeit;
+2
+
+37
+
+151.2
+f)
+
+Entschädigungen über Fr. 500.–, die ein Behördemitglied für seine Tätigkeit
+in Organen juristischer Personen des öffentlichen oder privaten Rechts erhält,
+in die es von der Gemeinde direkt oder indirekt abgeordnet wurde, sofern die
+Entschädigung dem Behördemitglied und nicht der Gemeinde zufliesst.
+
 3. Wirkungsorientierte Verwaltungsführung
 Art. 124
 
@@ -2317,9 +2342,6 @@ Die Gemeindeordnung kann von den Bestimmungen dieses Erlasses abweichen,
 soweit dies für die Instrumente der wirkungsorientierten Verwaltungsführung erforderlich ist.
 3
 
-37
-
-151.2
 4. Ergänzende Vorschriften*
 
 (6.3ter.)
@@ -2338,6 +2360,10 @@ Das zuständige Departement erlässt Weisungen über:
 a) den Kontenrahmen;
 b) die Berechnung der Finanzkennzahlen.
 2
+
+38
+
+151.2
 
 VII. Aufgabenerfüllung durch öffentlich-rechtliche Unternehmen und
 Private
@@ -2370,9 +2396,6 @@ a) sich zur Erfüllung öffentlicher Aufgaben an einer privatrechtlichen Körper
 b) mit Leistungsvereinbarung öffentliche Aufgaben Privaten übertragen.
 1
 
-38
-
-151.2
 Überträgt die Gemeinde hoheitliche Befugnisse, erlässt sie hierfür ein Reglement.
 Sie kann im Reglement vorsehen, dass Private unter Beachtung des Kostendeckungs- und Äquivalenzprinzips Gebühren und Beiträge erheben können. Sie regelt den Rechtsschutz im Reglement.
 2
@@ -2395,6 +2418,9 @@ Die Gemeindeordnung bestimmt die Zuständigkeiten von Rat, Parlament und
 Bürgerschaft.
 2
 
+39
+
+151.2
 Art. 128
 
 Haushalt
@@ -2427,9 +2453,6 @@ Aufwandüberschüsse werden vom Unternehmen und, soweit dies nicht möglich
 ist, vom allgemeinen Gemeindehaushalt gedeckt.
 2
 
-39
-
-151.2
 3. Selbständige öffentlich-rechtliche Unternehmen
 Art. 131
 
@@ -2463,6 +2486,9 @@ angewendet.
 
 Für Verbindlichkeiten gegenüber Dritten haftet die Gemeinde subsidiär.
 
+40
+
+151.2
 Art. 133
 
 Auflösung
@@ -2495,9 +2521,6 @@ Sie hat insbesondere anderen öffentlichen Verwaltungen im Kanton Rechtshilfe
 zu leisten.
 2
 
-40
-
-151.2
 Die Gemeinde arbeitet mit anderen Gemeinwesen zusammen, wenn ein
 wirtschaftlicher Mitteleinsatz oder eine wirksame Aufgabenerfüllung dies gebieten.
 3
@@ -2523,6 +2546,9 @@ gemeinsame Einrichtungen schaffen;
 c) Gemeindeverbände und Zweckverbände gründen.
 1
 
+41
+
+151.2
 Art. 137
 
 b) Vereinbarung mit ausserkantonalen Gemeinwesen
@@ -2556,9 +2582,6 @@ Die Gemeinde kann privatrechtliche Verträge schliessen, soweit dadurch nicht
 Rechte und Pflichten allgemein verbindlich geordnet werden.
 1
 
-41
-
-151.2
 2. Zweckverband
 Art. 140
 
@@ -2584,11 +2607,14 @@ Die Vereinbarung bestimmt wenigstens:
 a) Name, Mitglieder, Zweck und Sitz;
 b) Bezeichnung, Zusammensetzung und Einberufung der Verbandsorgane;
 c) die Zuständigkeit des Verbandes und seiner Organe;
+1
+
+42
+
+151.2
 d) Finanzierungsgrundsätze;
 e) Voraussetzungen und Verfahren für Beitritt und Austritt;
 f) das Auflösungsverfahren.
-1
-
 Art. 142
 
 Organe
@@ -2620,9 +2646,6 @@ a) Grundsatz
 
 Der Zweckverband führt einen eigenen Haushalt.
 
-42
-
-151.2
 Die Vorschriften dieses Erlasses über den Gemeindehaushalt und seine Kontrolle
 werden sachgemäss angewendet.
 2
@@ -2646,6 +2669,9 @@ Jahresrechnung und Budget werden so rechtzeitig erstellt, dass die Verbandsgemei
 des folgenden Jahres aufnehmen können.*
 3
 
+43
+
+151.2
 Art. 146
 
 Haftung der Mitglieder
@@ -2684,9 +2710,6 @@ Eintritt und Austritt
 Von neuen Mitgliedern kann eine angemessene Einkaufssumme verlangt werden.
 1
 
-43
-
-151.2
 Austretende Mitglieder haben keinen Anspruch auf Entschädigung, wenn die
 Vereinbarung nichts anderes vorsieht. Sie haften für Verbindlichkeiten des Verbandes, die während der Dauer ihrer Mitgliedschaft entstanden sind.
 2
@@ -2715,6 +2738,9 @@ Der Gemeindeverband organisiert sich durch die Verbandsvereinbarung als
 Gemeindeverband mit Bürgerversammlung oder als Gemeindeverband mit Parlament.
 1
 
+44
+
+151.2
 Art. 152
 
 b) Verbandsbürgerschaft
@@ -2746,9 +2772,6 @@ e) Voraussetzungen und Verfahren für Beitritt und Austritt;
 f) das Auflösungsverfahren.
 1
 
-44
-
-151.2
 Art. 154
 
 Ergänzende Vorschriften
@@ -2780,6 +2803,9 @@ Der Staatsaufsicht unterliegen die Beschlüsse der Bürgerschaft und die Tätigk
 der Behörden.
 3
 
+45
+
+151.2
 Die Staatsaufsicht beschränkt sich im Bereich der Gemeindeautonomie auf die
 Überprüfung der Rechtmässigkeit.
 4
@@ -2816,9 +2842,6 @@ c) Genehmigungen;
 d) Aufhebung von Verfügungen.
 1
 
-45
-
-151.2
 Art. 159
 
 b) Massnahmen
@@ -2840,6 +2863,9 @@ f) eine Ersatzverwaltung einsetzen, wenn:
 4. die Gemeinde durch ihr Finanzverhalten die Zahlungsfähigkeit gefährdet.
 2
 
+46
+
+151.2
 Art. 160*
 
 …
@@ -2868,9 +2894,6 @@ Die Aufsichtsbehörde stellt der anzeigenden Person eine schriftliche Stellungna
 Ist die Anzeige offensichtlich unbegründet, kann die anzeigende Person zur Zahlung einer Gebühr und zum Ersatz der entstandenen Kosten verpflichtet werden.
 3
 
-46
-
-151.2
 Art. 163*
 
 Abstimmungsbeschwerde
@@ -2898,6 +2921,9 @@ b) wegen Verfahrensmängeln
 Vorbereitung und Durchführung von Abstimmungen können von Stimmberechtigten wegen Verfahrensmängeln angefochten werden.
 1
 
+47
+
+151.2
 Verfahrensmängel in der Bürgerversammlung gelten als Beschwerdegründe nur,
 wenn sie in der Versammlung gerügt worden sind oder wenn die Beschwerdeführerin oder der Beschwerdeführer nachweist, dass es ihm oder ihr trotz zumutbarer
 Sorgfalt unmöglich war, die Verfahrensmängel wahrzunehmen oder zu rügen.
@@ -2915,14 +2941,6 @@ c) ergänzende Vorschriften
 
 Soweit dieser Erlass nichts anderes bestimmt, richtet sich die Abstimmungsbeschwerde sachgemäss nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196517 über die Erhebung von Rekursen.
 1
-
-17
-
-sGS 951.1.
-
-47
-
-151.2
 
 X. Schlussbestimmungen
 Art. 166
@@ -2967,6 +2985,17 @@ a) Neubewertung Finanzvermögen
 Mit Vollzugsbeginn dieses Erlasses erfolgt eine Neubewertung des Finanzvermögens.
 1
 
+17
+18
+19
+
+48
+
+sGS 951.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+151.2
 Die Differenz aus der Neubewertung des Finanzvermögens wird der Neubewertungsreserve Finanzvermögen im Eigenkapital zugewiesen. Die Neubewertungsreserve Finanzvermögen wird im Rechnungsjahr des Vollzugsbeginns dieses Erlasses
 erfolgsneutral überführt in eine oder mehrere der folgenden Eigenkapitalpositionen:
 a) den Bilanzüberschuss oder -fehlbetrag;
@@ -2981,15 +3010,6 @@ anteilmässig auf. Massgebend ist die Zahl der Schülerinnen und Schüler im
 Durchschnitt der fünf Jahre vor Vollzugsbeginn dieses Erlasses.
 3
 
-18
-19
-
-48
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-151.2
 Art. 174*
 
 b) Neubewertung Verwaltungsvermögen und Rückstellungen
@@ -3019,6 +3039,9 @@ Schulgemeinden sprechen die Bilanzanpassungen mit den betroffenen politischen Ge
 der Bilanzanpassungen der Schulgemeinden vom zuständigen Departement überprüfen lassen. Das zuständige Departement entscheidet endgültig.
 1
 
+49
+
+151.2
 Art. 176*
 
 d) Bilanzanpassungsbericht
@@ -3046,9 +3069,6 @@ den Bestimmungen des Gemeindegesetzes in der Fassung vom 18. November 2014
 abweichen.
 1
 
-49
-
-151.2
 Das Amt für Gemeinden vereinbart mit einzelnen Gemeinden die Teilnahme an
 den Pilotversuchen.
 2
@@ -3557,10 +3577,10 @@ Art. 120, Abs. 2
 Art. 122, Abs. 1
 Art. 122, Abs. 3
 Art. 123a
+Gliederungstitel 6.2bis.
+Art. 123b
 Gliederungstitel 6.3ter.
 Art. 124a
-Art. 128, Abs. 2
-Art. 130, Abs. 1
 
 Änderungstyp
 eingefügt
@@ -3604,8 +3624,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
-geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2018-099
@@ -3698,8 +3718,8 @@ Vollzugsbeginn
 2018-099
 2018-099
 2018-099
-2018-099
-2018-099
+2021-018
+2021-018
 2018-099
 2018-099
 
@@ -3719,8 +3739,8 @@ Vollzugsbeginn
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
-28.06.2016
+02.02.2021
+02.02.2021
 28.06.2016
 28.06.2016
 
@@ -3740,8 +3760,8 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
+01.01.2022
+01.01.2022
 01.01.2019
 01.01.2019
 
@@ -3749,6 +3769,8 @@ Vollzugsbeginn
 
 151.2
 Bestimmung
+Art. 128, Abs. 2
+Art. 130, Abs. 1
 Art. 131, Abs. 3
 Art. 144, Abs. 3
 Art. 145, Abs. 3
@@ -3769,6 +3791,8 @@ Art. 179
 Anhang 1
 
 Änderungstyp
+aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
@@ -3794,6 +3818,8 @@ nGS-Fundstelle
 2018-099
 2018-099
 2018-099
+2018-099
+2018-099
 45–81
 2018-099
 2018-099
@@ -3814,6 +3840,8 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
+28.06.2016
 03.08.2010
 28.06.2016
 28.06.2016
@@ -3829,6 +3857,8 @@ Erlassdatum
 28.01.2014
 
 Vollzugsbeginn
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3866,8 +3896,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
 44-102
@@ -3922,14 +3950,10 @@ Anhang 1
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
-28.06.2016
 
 18.11.2014
 18.11.2014
 18.11.2014
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3944,8 +3968,6 @@ Art. 22, Abs. 3, c)
 Art. 26, Abs. 4
 Art. 28, Abs. 1
 Art. 28, Abs. 2
-Art. 30, Abs. 1, b)
-Art. 43, Abs. 3
 
 54
 
@@ -3957,17 +3979,26 @@ Art. 43, Abs. 3
 2018-099
 2018-099
 2018-099
-2018-099
-2018-099
 
 151.2
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+
+Vollzugsbeginn
 01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Bestimmung
+Art. 30, Abs. 1, b)
+Art. 43, Abs. 3
 Art. 43, Abs. 4
-28.06.2016
-01.01.2019
 Art. 44
+
 28.06.2016
 28.06.2016
 28.06.2016
@@ -4062,11 +4093,7 @@ Art. 107
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
-28.06.2016
 
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4094,10 +4121,10 @@ Art. 110a
 Art. 110b
 Art. 110c
 Art. 110d
-Art. 110e
-Art. 110f
 
 Änderungstyp
+geändert
+aufgehoben
 aufgehoben
 Artikeltitel geändert
 geändert
@@ -4132,8 +4159,6 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4202,6 +4227,8 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
+28.06.2016
 
 Vollzugsbeginn
 01.01.2019
@@ -4221,8 +4248,12 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
+01.01.2019
 
 Bestimmung
+Art. 110e
+Art. 110f
 Art. 110g
 Art. 110h
 Art. 110i
@@ -4265,11 +4296,7 @@ Art. 113
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
-28.06.2016
 
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4319,12 +4346,12 @@ Art. 144, Abs. 3
 Art. 145, Abs. 3
 Art. 159, Abs. 2, d)
 Art. 160
-Art. 168
-Art. 169
 
 56
 
 Änderungstyp
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4365,8 +4392,6 @@ geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 
 nGS-Fundstelle
@@ -4425,6 +4450,8 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
+28.06.2016
 14.08.2018
 14.08.2018
 14.08.2018
@@ -4433,6 +4460,8 @@ Erlassdatum
 05.12.2018
 
 Vollzugsbeginn
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4450,6 +4479,8 @@ Vollzugsbeginn
 01.01.2019
 
 Bestimmung
+Art. 168
+Art. 169
 Art. 170
 Art. 171
 Art. 173
@@ -4527,20 +4558,28 @@ Art. 86
 05.12.2018
 05.12.2018
 05.12.2018
+02.02.2021
+02.02.2021
 
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2022
+01.01.2022
 
 Art. 86, Abs. 1
 Art. 86, Abs. 2
 Art. 86, Abs. 3
 Art. 86, Abs. 4
+Gliederungstitel 6.2bis.
+Art. 123b
 
 Änderungstyp
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -4575,8 +4614,12 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 
 nGS-Fundstelle
+2018-099
+2018-099
 2018-099
 2018-099
 2018-099
@@ -4613,8 +4656,14 @@ nGS-Fundstelle
 2019-001
 2019-001
 2019-001
+2021-018
+2021-018
 
 57
+
+151.2
+
+58
 
 151.2
 Anhang1
