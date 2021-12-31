@@ -4,8 +4,8 @@ sr: "0.360.514.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/151"
 title: "Accordo quadro del 3 dicembre 2008 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla cooperazione in materia di rilascio del visto, di entrata e di soggiorno nonché sulla cooperazione di polizia nell'area di confine"
 lang: "it"
-version: "2011-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/151/20111219/it/xml/fedlex-data-admin-ch-eli-cc-2009-151-20111219-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/151/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-151-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo quadro<br>tra la Confederazione Svizzera e il Principato del Liechtenstein <br>sulla cooperazione in materia di rilascio del visto, di entrata e <br>di soggiorno nonché sulla cooperazione di polizia nell’area di confine
 
-Concluso il 3 dicembre 2008
+Concluso il 3 dicembre 2008<br>Approvato dall’Assemblea federale il 12 giugno 2009[^1]<br>Dall’entrata in vigore della normativa di Schengen per la Svizzera, il 12 dicembre 2008,<br>gli articoli 13, 14, 16, 17 paragrafi 1 e 2 nonché 18 erano applicati provvisoriamente[^2]<br>Entrato in vigore il 19 dicembre 2011[^3]
 
-Approvato dall’Assemblea federale il 12 giugno 2009[^1]
-
-Dall’entrata in vigore della normativa di Schengen per la Svizzera, il 12 dicembre 2008,<br>gli articoli 13, 14, 16, 17 paragrafi 1 e 2 nonché 18 erano applicati provvisoriamente[^2]
-
-Entrato in vigore il 19 dicembre 2011[^3]
-
-(Stato 19 dicembre 2011)
+(Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 La Confederazione Svizzera
 
@@ -144,7 +138,7 @@ I dettagli in materia di soggiorno sono disciplinati in un accordo secondo l’a
 
 ###### Art. 13 Principio
 
-<sup>1.</sup> Conformemente alla presente sezione, il Liechtenstein attribuisce all’Amministrazione federale delle dogane, competente per il suo territorio in virtù dell’accordo doganale, le mansioni e i poteri di polizia alla frontiera interna tra il Liechtenstein e l’Austria e nell’area di confine.
+<sup>1.</sup> Conformemente alla presente sezione, il Liechtenstein attribuisce all’Amministrazione federale delle dogane[^11], competente per il suo territorio in virtù dell’accordo doganale, le mansioni e i poteri di polizia alla frontiera interna tra il Liechtenstein e l’Austria e nell’area di confine.
 
 <sup>2.</sup> È considerata area di confine la striscia di terreno che fiancheggia la frontiera doganale. Questa comprende, nel fondovalle, il territorio dei Comuni confinanti con l’Austria (Mauren, Schellenberg e Ruggell) nonché la linea ferroviaria che attraversa il territorio del Liechtenstein.
 
@@ -152,13 +146,13 @@ I dettagli in materia di soggiorno sono disciplinati in un accordo secondo l’a
 
 ###### Art. 14 Competenze e provvedimenti di polizia
 
-<sup>1.</sup> Fino al trasferimento, per quanto possibile tempestivo, del caso alle autorità del Liechtenstein, le mansioni e le competenze dell’Amministrazione federale delle dogane si limitano alle misure di polizia indifferibili (prevenzione delle minacce, competenze in materia di ricerca, di accertamento, di fermo e di sicurezza). In casi semplici può essere delegata anche la competenza d’indagine e la competenza per la decisione finale, purché non sia necessario un rapporto giudiziario.
+<sup>1.</sup> Fino al trasferimento, per quanto possibile tempestivo, del caso alle autorità del Liechtenstein, le mansioni e le competenze dell’Amministrazione federale delle dogane[^12] si limitano alle misure di polizia indifferibili (prevenzione delle minacce, competenze in materia di ricerca, di accertamento, di fermo e di sicurezza). In casi semplici può essere delegata anche la competenza d’indagine e la competenza per la decisione finale, purché non sia necessario un rapporto giudiziario.
 
 <sup>2.</sup> Il paragrafo 1 si applica anche in presenza di un sospetto sorto in occasione del controllo doganale alla frontiera interna tra il Liechtenstein e l’Austria.
 
-<sup>3.</sup> Nelle regioni di montagna, l’Amministrazione federale delle dogane può effettuare i necessari accertamenti per valutare la situazione in un’ottica di polizia e allestire i rapporti del caso. Agli interventi di polizia di carattere preventivo effettuati al di fuori dell’area di confine con l’Austria si applica il paragrafo 4.
+<sup>3.</sup> Nelle regioni di montagna, l’Amministrazione federale delle dogane[^13] può effettuare i necessari accertamenti per valutare la situazione in un’ottica di polizia e allestire i rapporti del caso. Agli interventi di polizia di carattere preventivo effettuati al di fuori dell’area di confine con l’Austria si applica il paragrafo 4.
 
-<sup>4.</sup> Le autorità di polizia del Liechtenstein e l’Amministrazione federale delle dogane svolgono inoltre controlli comuni dentro e fuori l’area di confine, sotto la responsabilità della polizia nazionale del Liechtenstein.
+<sup>4.</sup> Le autorità di polizia del Liechtenstein e l’Amministrazione federale delle dogane[^14] svolgono inoltre controlli comuni dentro e fuori l’area di confine, sotto la responsabilità della polizia nazionale del Liechtenstein.
 
 <sup>5.</sup> I controlli comuni sono eseguiti in funzione della situazione specifica e delle risorse disponibili. In tale contesto è tenuto conto degli interessi della Svizzera.
 
@@ -199,13 +193,13 @@ I dettagli in materia di cooperazione di polizia nell’area di confine sono sta
 
 Con il presente accordo quadro sono abrogati i seguenti trattati:
 
-- 1. Accordo del 6 novembre 1963[^11] tra la Svizzera e il Principato del Liechtenstein sullo stato giuridico dei cittadini di ciascuno di essi nell’altro Stato per quanto concerne la polizia degli stranieri;
-- 2. Accordo del 6 novembre 1963[^12] tra la Svizzera e il Principato del Liechtenstein sul trattamento dei cittadini di un terzo Stato nel Principato del Liechtenstein per quanto concerne la polizia degli stranieri e sulla collaborazione nell’ambito di quest’ultima;
-- 3. Accordo del 2 novembre 1994[^13] tra la Svizzera e il Principato del Liechtenstein che completa l’Accordo del 6 novembre 1963 tra la Svizzera e il Principato del Liechtenstein sullo stato giuridico dei cittadini di ciascuno di essi nell’altro Stato per quanto concerne la polizia degli stranieri;
-- 4. Accordo del 2 novembre 1994[^14] tra la Svizzera e il Principato del Liechtenstein che completa l’Accordo del 6 novembre 1963 tra la Svizzera e il Principato del Liechtenstein sul trattamento dei cittadini di un terzo Stato nel Principato del Liechtenstein per quanto concerne la polizia degli stranieri e sulla collaborazione nell’ambito di quest’ultima;
-- 5. Scambio di note del 1°/8 febbraio 2000[^15] tra la Confederazione Svizzera e il Principato del Liechtenstein relativo alla parità di trattamento nei settori dell’accesso alla professione di fiduciario e della promozione della costruzione di abitazioni;
-- 6. Scambio di note del 30 maggio 2003[^16] tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sull’applicazione del Protocollo concernente la libera circolazione delle persone firmato nell’ambito dell’Accordo di emendamento della Convenzione AELS;
-- 7. Secondo Scambio di note del 21 dicembre 2004[^17] tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sull’applicazione del Protocollo concernente la libera circolazione delle persone firmato nell’ambito dell’Accordo di emendamento della Convenzione AELS.
+- 1. Accordo del 6 novembre 1963[^15] tra la Svizzera e il Principato del Liechtenstein sullo stato giuridico dei cittadini di ciascuno di essi nell’altro Stato per quanto concerne la polizia degli stranieri;
+- 2. Accordo del 6 novembre 1963[^16] tra la Svizzera e il Principato del Liechtenstein sul trattamento dei cittadini di un terzo Stato nel Principato del Liechtenstein per quanto concerne la polizia degli stranieri e sulla collaborazione nell’ambito di quest’ultima;
+- 3. Accordo del 2 novembre 1994[^17] tra la Svizzera e il Principato del Liechtenstein che completa l’Accordo del 6 novembre 1963 tra la Svizzera e il Principato del Liechtenstein sullo stato giuridico dei cittadini di ciascuno di essi nell’altro Stato per quanto concerne la polizia degli stranieri;
+- 4. Accordo del 2 novembre 1994[^18] tra la Svizzera e il Principato del Liechtenstein che completa l’Accordo del 6 novembre 1963 tra la Svizzera e il Principato del Liechtenstein sul trattamento dei cittadini di un terzo Stato nel Principato del Liechtenstein per quanto concerne la polizia degli stranieri e sulla collaborazione nell’ambito di quest’ultima;
+- 5. Scambio di note del 1°/8 febbraio 2000[^19] tra la Confederazione Svizzera e il Principato del Liechtenstein relativo alla parità di trattamento nei settori dell’accesso alla professione di fiduciario e della promozione della costruzione di abitazioni;
+- 6. Scambio di note del 30 maggio 2003[^20] tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sull’applicazione del Protocollo concernente la libera circolazione delle persone firmato nell’ambito dell’Accordo di emendamento della Convenzione AELS;
+- 7. Secondo Scambio di note del 21 dicembre 2004[^21] tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sull’applicazione del Protocollo concernente la libera circolazione delle persone firmato nell’ambito dell’Accordo di emendamento della Convenzione AELS.
 
 ###### Art. 20 Riserva di altri impegni derivanti da trattati internazionali
 
@@ -247,10 +241,14 @@ Fatto a Berna, in due esemplari in lingua tedesca, il 3 dicembre 2008.
 [^8]: RS 0.632.31
 [^9]: RU 2003 2685 all. XX
 [^10]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31), e Prot. del 28 feb. 2008 tra l’Unione europea, la Comunità europea, la Confederazione svizzera e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione svizzera riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.311).
-[^11]: [RU 1964 1, 1995 3815, 1998 2315, 2003 900, 2005 327]
-[^12]: [RU 1964 5, 1995 3818, 1998 2594]
-[^13]: RU 1995 3815
-[^14]: [RU 1995 3818]
-[^15]: [RU 2003 900]
-[^16]: [RU 2004 1287]
-[^17]: [RU 2005 327]
+[^11]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^12]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^13]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^14]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^15]: [RU 1964 1, 1995 3815, 1998 2315, 2003 900, 2005 327]
+[^16]: [RU 1964 5, 1995 3818, 1998 2594]
+[^17]: RU 1995 3815
+[^18]: [RU 1995 3818]
+[^19]: [RU 2003 900]
+[^20]: [RU 2004 1287]
+[^21]: [RU 2005 327]
