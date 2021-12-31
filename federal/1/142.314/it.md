@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1999-361-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1999-361-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 3 sull’asilo<br>relativa al trattamento di dati personali
 
 (Ordinanza 3 sull’asilo, OAsi 3)
 
-dell’11 agosto 1999 (Stato 1° aprile 2021)
+dell’11 agosto 1999 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -75,27 +75,27 @@ La SEM può rendere accessibili le informazioni registrate in Kompass alle segue
 
 <sup>1</sup> Nella banca dati Finasi sono registrati i dati necessari per il versamento delle somme forfettarie giusta gli articoli 20, 22-24*a*, 26-29 e 31 dell’ordinanza 2 dell’11 agosto 1999[^22] sull’asilo (OAsi 2) e l’articolo 15 dell’ordinanza del 15 agosto 2018[^23] sull’integrazione degli stranieri (OIntS) nonché per le analisi statistiche concernenti tali somme.
 
-<sup>2</sup> La banca dati Finasi contiene i seguenti dati personali di richiedenti l’asilo, persone ammesse provvisoriamente, rifugiati e apolidi: cognome, nome, data di nascita, sesso, cittadinanza e attività lucrativa, data dell’ultima entrata in Svizzera, data dell’ultima domanda d’asilo, data del passaggio in giudicato delle decisioni nella procedura d’asilo, data e motivo della partenza, data dell’ultimo indirizzo nel Cantone e attività lucrativa, numero personale e numero d’assicurato AVS, codice Finasi, Cantone, numero di avviamento postale e numero UST del Comune di domicilio.
+<sup>2</sup> La banca dati Finasi contiene i seguenti dati personali di richiedenti l’asilo, persone ammesse provvisoriamente, rifugiati e apolidi: cognome, nome, data di nascita, sesso, cittadinanza e attività lucrativa, data dell’ultima entrata in Svizzera, data dell’ultima domanda d’asilo, data del passaggio in giudicato delle decisioni nella procedura d’asilo, data e motivo della partenza, data dell’ultimo indirizzo nel Cantone e attività lucrativa, numero personale e numero AVS[^24], codice Finasi, Cantone, numero di avviamento postale e numero UST del Comune di domicilio.
 
 <sup>3</sup> Hanno accesso ai dati i collaboratori della SEM che si occupano del versamento delle somme forfettarie e delle relative analisi statistiche.
 
 <sup>4</sup> I collaboratori del Cantone incaricati dell’attuazione di questo sussidio hanno un accesso in modalità lettura ai dati relativi al loro Cantone limitato agli ultimi quattro anni civili.
 
-###### Art. 1f[^24] Banca dati sui casi medici
+###### Art. 1f[^25] Banca dati sui casi medici
 
 <sup>1</sup> La banca dati sui casi medici contiene fatti e decisioni relativi ai casi medici. Essa è intesa ad agevolare una prassi unitaria riguardo ai casi medici.
 
 <sup>2</sup> Hanno accesso ai dati i collaboratori della SEM che si occupano dei casi medici.
 
-###### Art. 1g[^25] Banca dati Aiuto individuale al ritorno
+###### Art. 1g[^26] Banca dati Aiuto individuale al ritorno
 
 <sup>1</sup> Nella banca dati Aiuto individuale al ritorno sono registrati i conteggi degli aiuti individuali al ritorno versati ai richiedenti l’asilo.
 
 <sup>2</sup> Hanno accesso alla banca dati i collaboratori della SEM che si occupano del controllo e della valutazione dell’aiuto individuale al ritorno.
 
-###### Art. 1h[^26]
+###### Art. 1h[^27]
 
-###### Art. 1i[^27] Sistema d’informazione MIDES (art. 99a cpv. 3, 99b, 99c e 99d cpv. 1 LAsi)
+###### Art. 1i[^28] Sistema d’informazione MIDES (art. 99a cpv. 3, 99b, 99c e 99d cpv. 1 LAsi)
 
 <sup>1</sup> MIDES serve al trattamento dei dati personali relativi ai richiedenti l’asilo e alle persone bisognose di protezione.
 
@@ -103,11 +103,11 @@ La SEM può rendere accessibili le informazioni registrate in Kompass alle segue
 
 <sup>3</sup> La SEM stabilisce in un apposito regolamento in particolare le misure organizzative e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati e disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei dati.
 
-###### Art. 1j[^28] Banca dati DOPO
+###### Art. 1j[^29] Banca dati DOPO
 
 <sup>1</sup>
 
-Nella banca dati DOPO sono registrati i dati relativi alle persone indispensabili per la pianificazione e l’attuazione delle audizioni, segnatamente:[^29]
+Nella banca dati DOPO sono registrati i dati relativi alle persone indispensabili per la pianificazione e l’attuazione delle audizioni, segnatamente:[^30]
 
 - a. generalità;
 - b. piani d’impiego; e
@@ -118,8 +118,8 @@ Nella banca dati DOPO sono registrati i dati relativi alle persone indispensabil
   - 3. specialista in materia di provenienza,
   - 4. esperto LINGUA,
   - 5. intervistatore LINGUA,
-  - 6.[^30] valutatore di prestazioni d’interpretariato,
-  - 7.[^31] incaricato dell’audizione nel pool degli auditori.
+  - 6.[^31] valutatore di prestazioni d’interpretariato,
+  - 7.[^32] incaricato dell’audizione nel pool degli auditori.
 
 <sup>2</sup> Hanno accesso a questi dati i collaboratori della SEM che si occupano della pianificazione e dell’attuazione delle audizioni nonché della retribuzione secondo il capoverso 1 lettera c.
 
@@ -130,7 +130,7 @@ I fornitori di prestazioni incaricati della consulenza e della rappresentanza le
 - a. diritto d’accesso al piano d’impiego dei rappresentanti legali della loro organizzazione e della loro regione, contenente i colloqui previsti e le disponibilità;
 - b. diritto di lettura dei colloqui previsti;
 - c. diritto di registrare e di modificare nel loro piano d’impiego personale le disponibilità dei rappresentanti legali della loro organizzazione e della loro regione;
-- d. diritto di lettura del piano d’impiego della loro regione.[^32]
+- d. diritto di lettura del piano d’impiego della loro regione.[^33]
 
 <sup>3</sup>
 
@@ -141,9 +141,9 @@ Le persone seguenti hanno accesso esclusivamente ai propri piani d’impiego:
 - c. specialista in materia di provenienza;
 - d. esperto LINGUA;
 - e. intervistatore LINGUA;
-- f.[^33] valutatore di prestazioni d’interpretariato;
-- g.[^34] incaricato dell’audizione nel pool degli auditori;
-- h.[^35] rappresentante legale.
+- f.[^34] valutatore di prestazioni d’interpretariato;
+- g.[^35] incaricato dell’audizione nel pool degli auditori;
+- h.[^36] rappresentante legale.
 
 <sup>4</sup>
 
@@ -152,7 +152,7 @@ La banca dati DOPO presenta le seguenti interfacce:
 - a. con il sistema SIMIC, per consultare i dati dei richiedenti l’asilo necessari per la pianificazione dell’audizione, in particolare i numeri di riferimento, la nazionalità, la lingua nonché la data e il luogo in cui è stata depositata la domanda d’asilo;
 - b. con il sistema di gestione del personale BV PLUS, per trasferire i dati rilevanti per la retribuzione secondo il capoverso 1 lettera c.
 
-###### Art. 1k[^36] Tool FM
+###### Art. 1k[^37] Tool FM
 
 <sup>1</sup> Il tool FM presenta interfacce con i sistemi SIMIC, MIDES e DOPO per la visualizzazione centralizzata dei dati pertinenti indispensabili alla procedura d’asilo.
 
@@ -164,7 +164,7 @@ La banca dati DOPO presenta le seguenti interfacce:
 
 <sup>5</sup> La SEM stabilisce in un apposito regolamento in particolare le misure organizzative e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati e disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei dati.
 
-###### Art. 2[^37] Divieto di comunicare i dati (art. 97 cpv. 1 e 2 LAsi)
+###### Art. 2[^38] Divieto di comunicare i dati (art. 97 cpv. 1 e 2 LAsi)
 
 Le autorità federali e cantonali che intendono comunicare al Paese d’origine o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano in Svizzera devono dapprima accertarsi presso la SEM che in primo grado la domanda d’asilo è stata respinta o è stata emanata una decisione di non entrata nel merito o che con la comunicazione non mettono in pericolo né le persone interessate né i loro congiunti.
 
@@ -172,11 +172,11 @@ Le autorità federali e cantonali che intendono comunicare al Paese d’origine 
 
 Se per l’esecuzione di un allontanamento è necessario trasmettere al Paese d’origine o di provenienza le impronte digitali della persona interessata, da tale trasmissione non deve trasparire che la persona interessata ha presentato una domanda d’asilo in Svizzera.
 
-###### Art. 4[^38] Collaborazione con le autorità preposte al perseguimento penale (art. 98a LAsi)
+###### Art. 4[^39] Collaborazione con le autorità preposte al perseguimento penale (art. 98a LAsi)
 
-La SEM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 1951[^39] sullo statuto dei rifugiati.
+La SEM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 1951[^40] sullo statuto dei rifugiati.
 
-###### Art. 5[^40] Dati biometrici (art. 98b LAsi)
+###### Art. 5[^41] Dati biometrici (art. 98b LAsi)
 
 <sup>1</sup>
 
@@ -185,9 +185,9 @@ Per accertare l’identità di richiedenti l’asilo e persone bisognose di prot
 - a. impronte digitali;
 - b. fotografie.
 
-<sup>2</sup> L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del 12 aprile 2006[^41] concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non contiene dati personali relativi agli interessati.
+<sup>2</sup> L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del 12 aprile 2006[^42] concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non contiene dati personali relativi agli interessati.
 
-###### Art. 6[^42] Esame dei dati biometrici (art. 99 LAsi e art. 13 cpv. 2 LSISA<sup>[^43]</sup>)
+###### Art. 6[^43] Esame dei dati biometrici (art. 99 LAsi e art. 13 cpv. 2 LSISA<sup>[^44]</sup>)
 
 <sup>1</sup> Non sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni accompagnati da un genitore.
 
@@ -203,7 +203,7 @@ Per accertare l’identità di richiedenti l’asilo e persone bisognose di prot
 
 <sup>7</sup> Se dati biometrici di uffici di polizia esteri (INTERPOL) concordano con quelli della SEM, quest’ultima decide, giusta l’articolo 97 capoverso 1 della LAsi, circa l’ammissibilità della trasmissione del risultato alle autorità estere.
 
-###### Art. 6a[^44] Comunicazione di dati personali a uno Stato non vincolato da nessuno degli Accordi di associazione alla normativa di Dublino (art. 102c cpv. 3 e 4 LAsi)
+###### Art. 6a[^45] Comunicazione di dati personali a uno Stato non vincolato da nessuno degli Accordi di associazione alla normativa di Dublino (art. 102c cpv. 3 e 4 LAsi)
 
 È data una protezione adeguata della persona interessata ai sensi dell’articolo 102*c* capoverso 3 LAsi se sono fornite garanzie sufficienti, risultanti segnatamente dalle clausole contrattuali, sui punti seguenti:
 
@@ -220,20 +220,20 @@ Per accertare l’identità di richiedenti l’asilo e persone bisognose di prot
 
 k. la persona interessata ha il diritto di fare appello a un’autorità indipendente se ritiene che il trattamento dei suoi dati sia illecito.
 
-###### Art. 6b[^45] Comunicazione di dati a uno Stato Dublino
+###### Art. 6b[^46] Comunicazione di dati a uno Stato Dublino
 
 <sup>1</sup>
 
-Nel quadro dell’applicazione degli Accordi d’associazione alla normativa di Dublino[^46], prima del trasferimento di un richiedente l’asilo nel competente Stato vincolato da un accordo di associazione alla normativa di Dublino (Stato Dublino), la SEM deve comunicare a detto Stato i seguenti dati:
+Nel quadro dell’applicazione degli Accordi d’associazione alla normativa di Dublino[^47], prima del trasferimento di un richiedente l’asilo nel competente Stato vincolato da un accordo di associazione alla normativa di Dublino (Stato Dublino), la SEM deve comunicare a detto Stato i seguenti dati:
 
-- a. i dati personali di cui all’allegato VI del regolamento (CE) 1560/2003[^47]; e
+- a. i dati personali di cui all’allegato VI del regolamento (CE) 1560/2003[^48]; e
 - b. le informazioni riguardanti lo stato di salute fisica e mentale della persona interessata, di cui all’allegato IX del regolamento (CE) 1560/2003, laddove siano necessarie ai fini dell’assistenza medica e del trattamento medico.
 
 <sup>2</sup> Le informazioni di cui al capoverso 1 lettera b possono essere trasmesse soltanto tra professionisti sanitari o tra persone soggette a un corrispondente segreto professionale e soltanto con il consenso esplicito della persona interessata o del suo rappresentante. Se, per motivi fisici o giuridici, la persona interessata non è in grado di dare il proprio consenso, le informazioni possono essere comunicate eccezionalmente senza consenso esplicito qualora la tutela di interessi vitali della persona interessata o di una terza persona lo richieda.
 
-<sup>3</sup> La procedura è retta dagli articoli 31 e 32 del regolamento (UE) 604/2013[^48] e dagli articoli 8 paragrafo 3 e 15*a* del regolamento (UE) 1560/2003.
+<sup>3</sup> La procedura è retta dagli articoli 31 e 32 del regolamento (UE) 604/2013[^49] e dagli articoli 8 paragrafo 3 e 15*a* del regolamento (UE) 1560/2003.
 
-###### Art. 7 e 8[^49]
+###### Art. 7 e 8[^50]
 
 ###### Art. 9 Comunicazione in singoli casi
 
@@ -247,7 +247,7 @@ Nel quadro dell’applicazione degli Accordi d’associazione alla normativa di 
 
 <sup>2</sup> La consegna di liste con dati personali a privati è vietata.
 
-###### Art. 11[^50] Esperto in dattiloscopia (art. 102a<sup>ter</sup> LAsi)
+###### Art. 11[^51] Esperto in dattiloscopia (art. 102a<sup>ter</sup> LAsi)
 
 <sup>1</sup> La verifica dei risultati delle consultazioni Eurodac è affidata a un esperto in dattiloscopia dei Servizi AFIS DNA dell’Ufficio federale di polizia (fedpol).
 
@@ -264,7 +264,7 @@ I Servizi AFIS DNA devono parimenti esaminare le impronte digitali, se:
 - a. dopo la concessione della protezione internazionale a una persona da parte di uno Stato Dublino e dopo il corrispondente contrassegno dei dati in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per apposizione del contrassegno; oppure
 - b. al momento della cancellazione anticipata dei dati di una persona in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per cancellazione.
 
-###### Art. 11a[^51] Diritto d’accesso e diritto di rettifica o di cancellazione dei dati Eurodac
+###### Art. 11a[^52] Diritto d’accesso e diritto di rettifica o di cancellazione dei dati Eurodac
 
 <sup>1</sup> Chiunque fa valere il proprio diritto d’accesso, il proprio diritto di rettifica o il proprio diritto di cancellazione dei dati Eurodac deve fornire tutte le indicazioni necessarie alla propria identificazione, comprese le impronte digitali, e presentare una domanda scritta alla SEM.
 
@@ -280,23 +280,23 @@ I Servizi AFIS DNA devono parimenti esaminare le impronte digitali, se:
 
 <sup>7</sup> Le indicazioni necessarie per l’identificazione di cui al capoverso 1, comprese le impronte digitali, sono cancellate senza indugio dopo il trattamento della domanda.
 
-###### Art. 11b[^52] Responsabilità in relazione con la gestione di Eurodac
+###### Art. 11b[^53] Responsabilità in relazione con la gestione di Eurodac
 
-La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta dalla legge del 14 marzo 1958[^53] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
+La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta dalla legge del 14 marzo 1958[^54] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
 
-###### Art. 11c[^54] Vigilanza sul trattamento dei dati Eurodac
+###### Art. 11c[^55] Vigilanza sul trattamento dei dati Eurodac
 
 <sup>1</sup> Nell’esercizio delle proprie funzioni, l’IFPDT coopera con il Garante europeo della protezione dei dati; per quest’ultimo funge da referente nazionale.
 
-<sup>2</sup> L’IFPDT è l’autorità nazionale secondo gli articoli 29 paragrafi 11–13 e 30 del regolamento (UE) 603/2013[^55]. Gli incombono i compiti definiti in tali articoli.
+<sup>2</sup> L’IFPDT è l’autorità nazionale secondo gli articoli 29 paragrafi 11–13 e 30 del regolamento (UE) 603/2013[^56]. Gli incombono i compiti definiti in tali articoli.
 
-###### Art. 12[^56] Sicurezza dei dati
+###### Art. 12[^57] Sicurezza dei dati
 
 La sicurezza dei dati è retta:
 
-- a. dall’ordinanza del 14 giugno 1993[^57] relativa alla legge federale sulla protezione dei dati;
-- b.[^58] dall’ordinanza del 27 maggio 2020[^59] sui ciber-rischi;
-- c.[^60] *...*
+- a. dall’ordinanza del 14 giugno 1993[^58] relativa alla legge federale sulla protezione dei dati;
+- b.[^59] dall’ordinanza del 27 maggio 2020[^60] sui ciber-rischi;
+- c.[^61] *...*
 
 ###### Art. 13 Archiviazione
 
@@ -304,7 +304,7 @@ I dati che non sono più necessari vanno archiviati o distrutti. L’archiviazio
 
 ###### Art. 14 Statistica, pianificazione e ricerca
 
-<sup>1</sup> …[^61]
+<sup>1</sup> …[^62]
 
 <sup>2</sup> A scopo di ricerca o di pianificazione, la SEM può comunicare dati personali ad autorità, a università e a loro istituti nonché a organizzazioni private. I dati devono essere anonimizzati nella misura in cui lo scopo del trattamento lo consenta. I risultati vanno pubblicati in modo tale che le persone interessate non possano essere determinate. L’ulteriore trasmissione di tali dati è lecita unicamente con il consenso della SEM.
 
@@ -318,7 +318,7 @@ Allegato 3
 
 # Modifica del diritto vigente
 
-…[^62]
+…[^63]
 
 Allegato 4
 
@@ -328,10 +328,10 @@ Allegato 4
 
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^63] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^64] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^65] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^66] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^64] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
+- b. Accordo del 17 dicembre 2004[^65] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^66] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^67] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
 
 Allegato 5
 
@@ -611,46 +611,47 @@ Allegato 6
 [^21]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta il n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
 [^22]: RS 142.312
 [^23]: RS 142.205
-[^24]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^24]: Nuova espr. giusta l’all. n. II 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^25]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^26]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dal n. I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
-[^27]: Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
-[^28]: Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
-[^29]: Nuovo testo giusta il n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^30]: Introdotto dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^31]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^32]: Introdotto dal n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^33]: Introdotta dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^34]: Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^26]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^27]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dal n. I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
+[^28]: Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+[^29]: Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
+[^30]: Nuovo testo giusta il n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+[^31]: Introdotto dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+[^32]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^33]: Introdotto dal n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
+[^34]: Introdotta dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
 [^35]: Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^36]: Introdotto dal n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^37]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^36]: Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^37]: Introdotto dal n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
 [^38]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
-[^39]: RS 0.142.30
-[^40]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
-[^41]: RS 142.513
-[^42]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
-[^43]: RS 142.51
-[^44]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^45]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^46]: Gli Acc. di associazione alla normativa di Dublino sono menzionati nell’all. 4.
-[^47]: Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo, GU L 222 del 5.9.2003, pag. 3; modificato da ultimo dal regolamento di esecuzione (UE) 118/2014, GU L 39 dell’8.2.2014, pag. 1.
-[^48]: Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 31.
-[^49]: Abrogati dell’all. 3 n. 5 all’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-[^50]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^51]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+[^39]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^40]: RS 0.142.30
+[^41]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^42]: RS 142.513
+[^43]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^44]: RS 142.51
+[^45]: Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^46]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^47]: Gli Acc. di associazione alla normativa di Dublino sono menzionati nell’all. 4.
+[^48]: Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo, GU L 222 del 5.9.2003, pag. 3; modificato da ultimo dal regolamento di esecuzione (UE) 118/2014, GU L 39 dell’8.2.2014, pag. 1.
+[^49]: Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 31.
+[^50]: Abrogati dell’all. 3 n. 5 all’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
+[^51]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
 [^52]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
-[^53]: RS 170.32
-[^54]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
-[^55]: Regolamento (UE) 603/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che istituisce l’«Eurodac» per il confronto delle impronte digitali per l’efficace applicazione del regolamento (UE) 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, e che modifica il regolamento (UE) 1077/2011 che istituisce un’agenzia europea per la gestione operativa dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 1.
-[^56]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^57]: RS 235.11
-[^58]: Nuovo testo giusta l’all. n. 3 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^59]: RS 120.73
-[^60]: Abrogata dall’all. n. 3 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^61]: Abrogato dell’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-[^62]: Le mod. possono essere consultate alla RU 1999 2351.
-[^63]: RS 0.142.392.68
-[^64]: RS 0.362.32
-[^65]: RS 0.142.393.141
-[^66]: RS 0.142.395.141
+[^53]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+[^54]: RS 170.32
+[^55]: Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+[^56]: Regolamento (UE) 603/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che istituisce l’«Eurodac» per il confronto delle impronte digitali per l’efficace applicazione del regolamento (UE) 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, e che modifica il regolamento (UE) 1077/2011 che istituisce un’agenzia europea per la gestione operativa dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 1.
+[^57]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
+[^58]: RS 235.11
+[^59]: Nuovo testo giusta l’all. n. 3 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^60]: RS 120.73
+[^61]: Abrogata dall’all. n. 3 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^62]: Abrogato dell’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
+[^63]: Le mod. possono essere consultate alla RU 1999 2351.
+[^64]: RS 0.142.392.68
+[^65]: RS 0.362.32
+[^66]: RS 0.142.393.141
+[^67]: RS 0.142.395.141
