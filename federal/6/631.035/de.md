@@ -2,38 +2,38 @@
 jurisdiction: "CH"
 sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
-title: "Verordnung vom 4. April 2007 über die Gebühren des Bundesamt für Zoll und Grenzsicherheit"
+title: "Verordnung vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20180501/de/xml/fedlex-data-admin-ch-eli-cc-2007-255-20180501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-255-20220101-de-xml-4.xml"
 format: "akn"
 ---
 
 631.035
 
-Verordnung <br>über die Gebühren der Zollverwaltung
+Verordnung <br>über die Gebühren des Bundesamts für Zoll und Grenzsicherheit[^1]
 
-vom 4. April 2007 (Stand am 1. Mai 2018)
+vom 4. April 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 89 Absätze 2 und 3 des Zollgesetzes vom 18. März 2005[^1] (ZG),
+gestützt auf Artikel 89 Absätze 2 und 3 des Zollgesetzes vom 18. März 2005[^2] (ZG),
 
 verordnet:
 
 ###### Art. 1 Grundsatz
 
-<sup>1</sup> Die Eidgenössische Zollverwaltung (EZV) erhebt keine Gebühren für Verfügungen und Dienstleistungen im Rahmen ihrer ordentlichen Tätigkeit.
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) erhebt keine Gebühren für Verfügungen und Dienstleistungen im Rahmen seiner ordentlichen Tätigkeit.
 
-<sup>2</sup> Sie erhebt die im Anhang aufgeführten Gebühren für besondere Verfügungen und Dienstleistungen.
+<sup>2</sup> Es erhebt die im Anhang aufgeführten Gebühren für besondere Verfügungen und Dienstleistungen.
 
 ###### Art. 2 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^2] (AllgGebV).
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^3] (AllgGebV).
 
 ###### Art. 3 Nichtbezahlung eines Vorschusses
 
-Wird der Vorschuss oder die Sicherheit, der beziehungsweise die nach Artikel 10 AllgGebV[^3] zu leisten ist, nicht geleistet, so erbringt die EZV die entsprechende Dienstleistung nicht.
+Wird der Vorschuss oder die Sicherheit, der beziehungsweise die nach Artikel 10 AllgGebV[^4] zu leisten ist, nicht geleistet, so erbringt das BAZG die entsprechende Dienstleistung nicht.
 
 ###### Art. 4 Pauschalgebühr
 
@@ -45,7 +45,7 @@ Die Zollstellen können die Gebühr im Einverständnis mit der Oberzolldirektion
 
 ###### Art. 6 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. August 1984[^4] über die Gebühren der Zollverwaltung wird aufgehoben.
+Die Verordnung vom 22. August 1984[^5] über die Gebühren der Zollverwaltung wird aufgehoben.
 
 ###### Art. 7 Inkrafttreten
 
@@ -61,7 +61,7 @@ Anhang
 |---|---|
 | 1 Gebühren, die nach Stundenansätzen festgelegt werden |  |
 | 1.1 Eine Gebühr wird erhoben für: |  |
-| – Amtshandlungen ausserhalb des Amtsplatzes– Begleitungen, Überwachungen und Kontrollen– das Erstellen oder Nachführen von Kontrollen, die der anmeldepflichtigen Person obliegen, von dieser aber nicht oder nicht ordnungsgemäss ausgeführt worden sind– Korrekturen und Annullationen (inkl. mit e-dec-Import-System und Neuem Computerisiertem Transit-System NCTS)– chemisch-technische Untersuchungen– die Hilfeleistung der EZV im Bereich des Immaterialgüterrechts (Ziff. 12) |  |
+| – Amtshandlungen ausserhalb des Amtsplatzes– Begleitungen, Überwachungen und Kontrollen– das Erstellen oder Nachführen von Kontrollen, die der anmeldepflichtigen Person obliegen, von dieser aber nicht oder nicht ordnungsgemäss ausgeführt worden sind– Korrekturen und Annullationen (inkl. mit e-dec-Import-System und Neuem Computerisiertem Transit-System NCTS)– chemisch-technische Untersuchungen– die Hilfeleistung des BAZG im Bereich des Immaterialgüterrechts (Ziff. 12) |  |
 | je Viertelstunde und für jeden Angestellten: |  |
 | a. während der Öffnungszeiten der Zollstelle | Fr. 22.– |
 | b. ausserhalb der Öffnungszeiten der Zollstelle | Fr. 27.– |
@@ -75,12 +75,13 @@ Anhang
 | je Viertelstunde und für jeden Angestellten: |  |
 | a. während der Öffnungszeiten der Zollstelle | Fr. 11.– |
 | b. ausserhalb der Öffnungszeiten der Zollstelle | Fr. 13.50 |
-| 1.23 für das Anbringen – durch die EZV, zur Gewährleistung der Zollsicherheit oder der Identität der Waren – von Zollverschlüssen und Zollzeichen, wenn die gesamte Anzahl 20 Stück je Sendung übersteigt |  |
+| 1.23 für das Anbringen – durch das BAZG, zur Gewährleistung der Zollsicherheit oder der Identität der Waren – von Zollverschlüssen und Zollzeichen, wenn die gesamte Anzahl 20 Stück je Sendung übersteigt |  |
 | je Viertelstunde und für jeden Angestellten: |  |
 | a. während der Öffnungszeiten der Zollstelle | Fr. 11.– |
 | b. ausserhalb der Öffnungszeiten der Zollstelle | Fr. 13.50 |
+| [tab] |  |
 | 1.3 Keine Gebühr wird erhoben: |  |
-| 1.31 für Amtshandlungen, die wegen eines Fehlers der EZV notwendig sind |  |
+| 1.31 für Amtshandlungen, die wegen eines Fehlers des BAZG notwendig sind |  |
 | 1.32 für die Veranlagung mit e-dec-Import-System |  |
 | 1.321 für die Berichtigung von Zollanmeldungen, die als «gesperrt» oder «frei/mit» selektioniert wurden, vor deren formeller Überprüfung |  |
 | 1.322 für die Umwandlung provisorischer Veranlagungen in definitive Veranlagungen nach Fristablauf, die durch das e-dec-Import-System automatisch erledigt werden |  |
@@ -91,14 +92,14 @@ Anhang
 | 1.334 für die Bearbeitung sämtlicher internationalen Pendenzenlisten sowie der nationalen Pendenzenlisten «Nicht erledigte Transiteingänge» |  |
 | 1.34 für die Beschau ausserhalb des Amtsplatzes und für Betriebskontrollen und Kontrollen bei zugelassenenVersendern/Empfängern oder in offenen Zolllagern auf Anordnung der Zollstelle |  |
 | 1.35 für Veranlagungen während der Öffnungszeiten bei Messezollstellen |  |
-| 1.36 für das Anbringen einzelner Zollverschlüsse oder Zollzeichen durch die EZV gemäss Ziffer 1.23 (d.h. unter<br>20 Stück je Sendung) |  |
-| 1.37 im Bahnverkehr, sofern nicht zusätzliche Mitarbeiterinnen und Mitarbeiter der EZV zur Verfügung gestellt werden müssen, für: |  |
+| 1.36 für das Anbringen einzelner Zollverschlüsse oder Zollzeichen durch das BAZG gemäss Ziffer 1.23 (d.h. unter<br>20 Stück je Sendung) |  |
+| 1.37 im Bahnverkehr, sofern nicht zusätzliche Mitarbeiterinnen und Mitarbeiter des BAZG zur Verfügung gestellt werden müssen, für: |  |
 | – die Zugsabnahme |  |
 | – die Zugskontrolle |  |
 | – die Verladekontrolle |  |
 | 1.38 im Luftverkehr: |  |
 | – für Amtshandlungen in unmittelbarem Zusammenhang mit der Reparatur von im Einsatz stehenden Luftfahrzeugen |  |
-| 1.39 für chemisch-technische Untersuchungen, die von der EZV angeordnet werden |  |
+| 1.39 für chemisch-technische Untersuchungen, die vom BAZG angeordnet werden |  |
 | 2 Veranlagungen ausserhalb der Öffnungszeiten der Zollstelle |  |
 | 2.1 Eine Gebühr wird erhoben: für Veranlagungen ausserhalb der Öffnungszeiten der Zollstelle | Fr. 30.– je Veranlagung |
 | 2.2 Keine Gebühr wird erhoben: |  |
@@ -118,7 +119,7 @@ Anhang
 | 2.284 für Transit wegen Flugsperre |  |
 | 2.285 für rasch verderbliche Waren |  |
 | 2.29 im Grenzzonenverkehr und im Freizonenverkehr mit Hochsavoyen und der Landschaft Gex |  |
-| 3 Benützung von Waagen, Kranen und anderen Einrichtungen der EZV |  |
+| 3 Benützung von Waagen, Kranen und anderen Einrichtungen des BAZG |  |
 | 3.1 Eine Gebühr wird erhoben für: |  |
 | 3.11 Abwiegungen auf Brückenwaagen und Radlastwaagen | Fr. 30.– je Abwiegung |
 | 3.12 Abwiegungen auf anderen Waagen | Fr. 2.– je 100 kg oder Bruchteile davon, höchstens Fr. 25.- je Sendung |
@@ -129,9 +130,10 @@ Anhang
 | 3.22 Voll- und Leerabwiegungen auf Brücken- und Radlastwaagen für von der Zollstelle oder polizeilich angeordnete Gewichtsnachprüfungen, sofern das festgestellte Gewicht nicht beanstandet wird |  |
 | 3.23 Abwiegungen auf Hallen- und Rampenwaagen: |  |
 | – durch die anmeldepflichtige Person auf eigene Verantwortung (ohne Zollüberwachung)– im Verkehr mit öffentlichen Transportanstalten– für Kontrollabwiegungen, wenn die Differenz 3 % des angemeldeten Gewichts nicht übersteigt– im nationalen Transitverfahren– im Verfahren der vorübergehenden Verwendung– für Waren im Reise- und Grenzzonenverkehr |  |
+| [tab] |  |
 | 3.24 die Benützung von Kranen u. dgl.: |  |
 | – bei der Gestellung– auf Anordnung der Zollstelle |  |
-| 4 Benützung von Amtsräumen und ‑plätzen der EZV für das Abstellen von Waren oder Fahrzeugen |  |
+| 4 Benützung von Amtsräumen und ‑plätzen des BAZG für das Abstellen von Waren oder Fahrzeugen |  |
 | 4.1 Eine Gebühr wird erhoben für: |  |
 | 4.11 das Abstellen von Waren, je Tag und je 100 kg oder Bruchteile davon | Fr. 2.–, mindestens Fr. 7.– |
 | 4.12 das Abstellen von Fahrzeugen oder Fahrzeugkombinationen, beladen oder leer, je Tag: |  |
@@ -145,7 +147,7 @@ Anhang
 | 4.24 Waren, die zur Nettoveranlagung, Besichtigung, Bemusterung oder Abwiegung auf die Zollrampe oder in die Zollhalle genommen und wieder auf das Ankunftsfahrzeug verladen werden |  |
 | 4.25 Waren, auf die die anmeldepflichtige Person verzichtet |  |
 | 4.26 zurückgelassene Waren des Reiseverkehrs |  |
-| 4.27 beschlagnahmte Waren; die normale Gebühr ist jedoch geschuldet für beschlagnahmte Waren im Rahmen der Hilfeleistung der EZV im Bereich des Immaterialgüterrechts |  |
+| 4.27 beschlagnahmte Waren; die normale Gebühr ist jedoch geschuldet für beschlagnahmte Waren im Rahmen der Hilfeleistung des BAZG im Bereich des Immaterialgüterrechts |  |
 | 5 Erteilung von Bewilligungen sowie Fristverlängerungen |  |
 | 5.1 Eine Gebühr wird erhoben für: |  |
 | 5.11 Bewilligungen: je nach Sachlage, Bedeutung und Zeitaufwand | Fr. 20.– bis Fr. 1000**.–** |
@@ -163,7 +165,7 @@ Anhang
 | 5.341 bei Waren des Reiseverkehrs und Vormerkscheinen für Pferde (Form. 13.01) |  |
 | 5.342 bei Sendungen für Diplomaten |  |
 | 5.343 bei Nichteinhaltung der Frist zur Zollanmeldung wegen eines Fehlers einer öffentlichen Transportanstalt |  |
-| 5.35 für die Gewährung von Nachfristen nach Artikel 52 und 53 des Bundesgesetzes vom 20. Dezember 1968[^5] über das Verwaltungsverfahren sowie Artikel 61 und 68 des Bundesgesetzes vom 22. März 1974[^6] über das Verwaltungsstrafrecht |  |
+| 5.35 für die Gewährung von Nachfristen nach Artikel 52 und 53 des Bundesgesetzes vom 20. Dezember 1968[^6] über das Verwaltungsverfahren sowie Artikel 61 und 68 des Bundesgesetzes vom 22. März 1974[^7] über das Verwaltungsstrafrecht |  |
 | 6 Bürgschaften |  |
 | 6.1 Eine Gebühr wird erhoben für: die Annahme von Bürgschaften | Fr. 30.– je Bürgschaft |
 | 6.2 Eine ermässigte Gebühr wird erhoben für: |  |
@@ -178,8 +180,11 @@ Anhang
 | 7.12 die Entgegennahme einer Verwendungsverpflichtung oder einer besonderen Verpflichtung aufgrund der Mineralölsteuergesetzgebung | Fr. 100.– |
 | 7.13 die Bearbeitung von Gesuchen betreffend Steuererleichterungen von biogenen Treibstoffen nach der Mineralölsteuergesetzgebung |  |
 | a. Gesuche für Treibstoffe nach Artikel 12*b* Absatz 2 des Mineralölsteuergesetzes: |  |
-| – Gesuche für Treibstoffe, die ausschliesslich aus Rohstoffen, die der Positivliste der Oberzolldirektion[^7] entsprechen, hergestellt werden– andere Gesuche | Fr. 100.– |
-| [tab] | Fr. 300.– |
+| [tab] |  |
+| [tab] |  |
+| [tab] |  |
+| – Gesuche für Treibstoffe, die ausschliesslich aus Rohstoffen, die der Positivliste der Oberzolldirektion[^8] entsprechen, hergestellt werden | Fr. 100.– |
+| – andere Gesuche | Fr. 300.– |
 | b. Gesuche für andere Treibstoffe | Fr. 1000.– |
 | 7.2 Keine Gebühr wird erhoben für: |  |
 | 7.21 zollerleichtert veranlagte Waren, die gegen Verwendungsbezeichnung in der Einfuhrzollanmeldung veranlagt werden |  |
@@ -203,13 +208,13 @@ Anhang
 | 8.331 von Abgaben, die im nationalen Transitverfahren oder im Verfahren der vorübergehenden Verwendung sichergestellt wurden |  |
 | 8.332 bei denen im nationalen Transitverfahren nicht die sichergestellten Abgaben verbucht oder verrechnet werden, sondern die definitive Veranlagung nach der Tarifnummer/Tarifgruppe erfolgt, die dafür in Betracht kommt |  |
 | 8.333 von sichergestellten Abgaben für provisorisch veranlagte Waren in Fällen, in denen die provisorische Veranlagung ausdrücklich vorgeschrieben ist oder wegen der Mehrwertsteuer erfolgte |  |
-| 8.34 bei Rückerstattungen, die auf Fehler der EZV zurückzuführen sind |  |
+| 8.34 bei Rückerstattungen, die auf Fehler des BAZG zurückzuführen sind |  |
 | 8.35 beim Erlass der Zollabgaben nach Artikel 86 ZG |  |
-| 8.36 bei Rückerstattungen der Automobilsteuer nach Artikel 19 Absatz 2 des Automobilsteuergesetzes vom 21. Juni 1996[^8] (inkl. Rückerstattungen bei nachträglicher Herabsetzung des Entgelts) und Rückerstattungen der bei der Einfuhr erhobenen Automobilsteuer (inländische Rückwaren) |  |
+| 8.36 bei Rückerstattungen der Automobilsteuer nach Artikel 19 Absatz 2 des Automobilsteuergesetzes vom 21. Juni 1996[^9] (inkl. Rückerstattungen bei nachträglicher Herabsetzung des Entgelts) und Rückerstattungen der bei der Einfuhr erhobenen Automobilsteuer (inländische Rückwaren) |  |
 | 8.37 bei Rückerstattung bzw. Erlass der Mehrwertsteuer: |  |
-| – nach Artikel 54 Absatz 2 des Mehrwertsteuergesetzes vom 12. Juni 2009[^9] (MWSTG) wegen Änderung des Entgelts– wegen Berichtigung der auf Ersatzlieferungen erhobenen Steuer– wegen zu hoher Schätzung der Steuerbemessungsgrundlage durch die EZV– nach Artikel 53 Absatz 1 Buchstabe f MWSTG[^10] bei inländischen Rückgegenständen– nach Artikel 64 MWSTG[^11] (Steuererlass) |  |
+| – nach Artikel 54 Absatz 2 des Mehrwertsteuergesetzes vom 12. Juni 2009[^10] (MWSTG) wegen Änderung des Entgelts– wegen Berichtigung der auf Ersatzlieferungen erhobenen Steuer– wegen zu hoher Schätzung der Steuerbemessungsgrundlage durch das BAZG– nach Artikel 53 Absatz 1 Buchstabe f MWSTG[^11] bei inländischen Rückgegenständen– nach Artikel 64 MWSTG[^12] (Steuererlass) |  |
 | 8.38 für Mineralölsteuer-Rückerstattungen im Zusammenhang mit: |  |
-| – der Rückgewinnung gasförmiger Kohlenwasserstoffe in zugelassenen Lagern oder der Rücküberführung von Waren in zugelassene Lager nach Artikel 18 Absatz 1 Buchstaben a und b des Mineralölsteuergesetzes vom 21. Juni 1996[^12] (MinöStG), sofern der Antrag in der periodischen Steueranmeldung gestellt wird– einem Erlass der Steuer nach Artikel 26 MinöStG– einer nachträglichen Korrektur der periodischen Steueranmeldung– einer Umwandlung eines Pflichtlagers ausserhalb zugelassener Lager in ein zugelassenes Lager– einem Spülvorgang mit versteuertem Treibstoff |  |
+| – der Rückgewinnung gasförmiger Kohlenwasserstoffe in zugelassenen Lagern oder der Rücküberführung von Waren in zugelassene Lager nach Artikel 18 Absatz 1 Buchstaben a und b des Mineralölsteuergesetzes vom 21. Juni 1996[^13] (MinöStG), sofern der Antrag in der periodischen Steueranmeldung gestellt wird– einem Erlass der Steuer nach Artikel 26 MinöStG– einer nachträglichen Korrektur der periodischen Steueranmeldung– einer Umwandlung eines Pflichtlagers ausserhalb zugelassener Lager in ein zugelassenes Lager– einem Spülvorgang mit versteuertem Treibstoff |  |
 | 9 Bescheinigungen, Beglaubigungen, Duplikate, Fotokopien oder Fotografien |  |
 | 9.1 Eine Gebühr wird erhoben für: |  |
 | 9.11 das Ausstellen von Zulassungsbescheinigungen (Verschlussanerkenntnis) für Fahrzeuge und Behälter | Fr. 40.– je Dokument |
@@ -231,7 +236,7 @@ Anhang
 | 9.33 Bescheinigungen, Beglaubigungen sowie Duplikate oder die Wiedergabe von Schriftstücken, die zuhanden einer schweizerischen oder ausländischen Behörde ausgestellt werden |  |
 | 9.34 mit e-dec-Import-System im Rahmen der Erstübermittlung beantragte EU-Veranlagungsbescheinigungen |  |
 | 10 Anwendung internationaler Abkommen |  |
-| 10.1 Übereinkommen vom 20. Mai 1987**[^13]** über<br>ein gemeinsames Versandverfahren |  |
+| 10.1 Übereinkommen vom 20. Mai 1987[^14] über<br>ein gemeinsames Versandverfahren |  |
 | 10.11 Eine Gebühr wird erhoben für: |  |
 | 10.111 die nachträgliche Beglaubigung von T2L‑Dokumenten | Fr. 30.– |
 | 10.112 die Beglaubigung von Duplikaten von:– Versandbegleitdokumenten (VBD) im NCTS | Fr. 25.– je Dokument |
@@ -241,9 +246,9 @@ Anhang
 | – Versandbegleitdokumenten (Ausdruck + Stempel der Zollstelle) |  |
 | 10.113 die Aufteilung von VBD im NCTS und in T2L‑Dokumenten | Fr. 10.– je neues Dokument |
 | 10.114 den nachträglichen Abschluss von VBD im NCTS bei Verfahrens- oder Fristversäumnissen | nach Ziffer 1 |
-| 10.2 ATA-Abkommen vom 6. Dezember 1961**[^14]**; Übereinkommen vom 26. Juni 1990**[^15]** über die vorübergehende Verwendung |  |
+| 10.2 ATA-Abkommen vom 6. Dezember 1961[^15]; Übereinkommen vom 26. Juni 1990[^16] über die vorübergehende Verwendung |  |
 | 10.21 Eine Gebühr wird erhoben für: die Bereinigung von Carnets ATA | 5 % der Eingangsabgaben, mindestens Fr. 20.–, höchstens Fr. 100.– |
-| 10.3 Freihandelsabkommen: Verordnung vom 23. Mai 2012**[^16]** über das Ausstellen von Ursprungsnachweisen |  |
+| 10.3 Freihandelsabkommen: Verordnung vom 23. Mai 2012[^17] über das Ausstellen von Ursprungsnachweisen |  |
 | 10.31 Eine Gebühr wird erhoben für: |  |
 | 10.311 die Vorprüfung der Warenverkehrsbescheinigung (WVB) | Fr. 40.– |
 | 10.312 die Nachprüfung bei Unrichtigkeit | nach Ziffer 1, mindestens Fr. 40.– |
@@ -251,7 +256,7 @@ Anhang
 | 10.313 die nachträgliche Ausstellung von WVB | Fr. 40.– je WVB |
 | 10.314 die Aufteilung von WVB | Fr. 25.– je neue WVB |
 | 10.315 die Ausstellung von Duplikaten von WVB | Fr. 25.– je Duplikat |
-| 10.4 Allgemeines Präferenzsystem (APS): Ursprungsregelnverordnung vom 30. März 2011**[^17]** |  |
+| 10.4 Allgemeines Präferenzsystem (APS): Ursprungsregelnverordnung vom 30. März 2011[^18] |  |
 | 10.41 Eine Gebühr wird erhoben für: |  |
 | 10.411 die nachträgliche Ausstellung von Ursprungszeugnissen (UZ) | Fr. 40.– je UZ |
 | 10.412 die Aufteilung von UZ | Fr. 25.– je neues Formular |
@@ -263,7 +268,7 @@ Anhang
 | 11.112 – von Duplikaten von Dokumenten im Zusammenhang mit der Erhebung der LSVA und der PSVA | Fr. 20.– je Dokument |
 | 11.12 andere Tätigkeiten im Zusammenhang mit der Erhebung der LSVA und der PSVA für: |  |
 | 11.121 – die Korrektur von Deklarationen und Veranlagungen wegen Versäumnissen der abgabepflichtigen Person | nach Ziff. 1 |
-| 11.122 – die Annahme von Generalbürgschaften als Sicherheit eines LSVA-Kontos bzw. eines Zollkontos im zentralisierten Abrechnungsverfahren der Zollverwaltung | nach Ziff. 6 |
+| 11.122 – die Annahme von Generalbürgschaften als Sicherheit eines LSVA-Kontos bzw. eines Zollkontos im zentralisierten Abrechnungsverfahren des BAZG | nach Ziff. 6 |
 | 11.123 – das Ausstellen der Konformitätsausweise durch die Montagestellen | Fr. 20.– je Ausweis |
 | 11.13 Rückerstattungen | nach Ziff. 8.13, unter Berücksichtigung von Ziff. 8.34 |
 | 11.14 Nacherhebung der PSVA im Linienverkehr: Mehraufwand infolge verspätet eingereichter Deklaration | nach Ziff. 1 |
@@ -275,10 +280,10 @@ Anhang
 | 11.25 das Ausstellen von Mahnungen bei Nichteinhaltung der Deklarationsfrist oder der Zahlungsfrist |  |
 | 11.26 Rückerstattungen für Fahrten im UKV und für Rohholztransporte |  |
 | 11.27 Rückerstattungen der PSVA für Auslandfahrten sowie für Fahrzeuge, die für die Armee oder den Zivilschutz gemietet werden |  |
-| 12 Hilfeleistung der EZV im Bereich des Immaterialgüterrechts (Urheberrechts-, Topographien-, Markenschutz-, Design- und Patentgesetz) |  |
+| 12 Hilfeleistung des BAZG im Bereich des Immaterialgüterrechts (Urheberrechts-, Topographien-, Markenschutz-, Design- und Patentgesetz) |  |
 | 12.1 Eine Gebühr wird bei der Antragstellerin oder beim Antragsteller auf Hilfeleistung erhoben für: |  |
-| 12.11 die Behandlung von Anträgen auf Hilfeleistung der EZV | nach Ziffer 1.1, mindestens Fr. 1500.–, höchstens Fr. 3000.– |
-| 12.12 jede Erneuerung von Anträgen auf Hilfeleistung der EZV | nach Ziffer 1.1, mindestens Fr. 500.–, höchstens Fr. 1500.– |
+| 12.11 die Behandlung von Anträgen auf Hilfeleistung des BAZG | nach Ziffer 1.1, mindestens Fr. 1500.–, höchstens Fr. 3000.– |
+| 12.12 jede Erneuerung von Anträgen auf Hilfeleistung des BAZG | nach Ziffer 1.1, mindestens Fr. 500.–, höchstens Fr. 1500.– |
 | 12.13 die Ausweitung von Anträgen auf Hilfeleistung auf zusätzliche Werke, Topographien, Marken, Designs oder Erfindungen | nach Ziffer 1.1, mindestens Fr. 750.–, höchstens Fr. 3000.– |
 | 12.14 jede Meldung an die Antragstellerin oder den Antragsteller, inkl. das Zurückbehalten verdächtiger Sendungen | nach Ziffer 1.1, mindestens Fr. 50.– |
 | 12.15 die Verlängerung der Frist für das Zurückbehalten verdächtiger Sendungen | Fr. 30.– je Verlängerung |
@@ -297,20 +302,21 @@ Anhang
 | 12.41 Meldungen an Rechtsinhaberinnen oder an Rechtsinhaber ohne Antrag auf Hilfeleistung |  |
 | 12.42 die Annahme einer Haftungserklärung |  |
 
-[^1]: SR 631.0
-[^2]: SR 172.041.1
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 631.0
 [^3]: SR 172.041.1
-[^4]: [AS 1984 960, 2003 1126]
-[^5]: SR 172.021
-[^6]: SR 313.0
-[^7]: Die Positivliste der Oberzolldirektion kann im Internet bei der Eidgenössischen Zollverwaltung unter www.ezv.admin.ch > Information Firmen > Steuern und Abgaben > Einfuhr in die Schweiz oder Inland > Mineralölsteuer > Biogene Treibstoffe > Ökologische und soziale Nachweise kostenlos abgerufen werden.
-[^8]: SR 641.51
-[^9]: SR 641.20. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^4]: SR 172.041.1
+[^5]: [AS 1984 960; 2003 1126]
+[^6]: SR 172.021
+[^7]: SR 313.0
+[^8]: Die Positivliste der Oberzolldirektion kann im Internet beim BAZG unter www.bazg.admin.ch > Information Firmen > Steuern und Abgaben > Einfuhr in die Schweiz oder Inland > Mineralölsteuer > Biogene Treibstoffe > Ökologische und soziale Nachweise kostenlos abgerufen werden.
+[^9]: SR 641.51
+[^10]: SR 641.20. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
 [^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^12]: SR 641.61
-[^13]: SR 0.631.242.04
-[^14]: SR 0.631.244.57
-[^15]: SR 0.631.24
-[^16]: SR 632.411.3
-[^17]: SR 946.39
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^13]: SR 641.61
+[^14]: SR 0.631.242.04
+[^15]: SR 0.631.244.57
+[^16]: SR 0.631.24
+[^17]: SR 632.411.3
+[^18]: SR 946.39
