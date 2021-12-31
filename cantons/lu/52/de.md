@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208374/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. September 2021)
+vom 24. September 2002 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -287,13 +287,11 @@ nach den Vorgaben der Dienststelle Personal ein Arbeitszeitreglement.
 
 Nr. 52
 
-§ 11b *
-
-Gleitzeit und Jahresarbeitszeit
-Bei Gleitzeit sind die Arbeitszeitsalden gemäss § 14 Absätze 2 und 3 jeweils am Ende
-eines Monats einzuhalten.
+§ 11b * Gleitzeit und Jahresarbeitszeit
 1
 
+Bei Gleitzeit sind die Arbeitszeitsalden gemäss § 14 Absätze 2 und 3 jeweils am Ende
+eines Monats einzuhalten.
 2
 
 Bei Jahresarbeitszeit sind die Arbeitszeitsalden gemäss § 14 Absätze 2 und 3 einmal im
@@ -311,13 +309,11 @@ c.
 aufgrund ihres Leistungsauftrags darauf angewiesen ist.
 1
 
-§ 11d *
-
-Vertrauensarbeitszeit
-Für die Angestellten der Funktionsgruppe Ia gemäss § 2 der Besoldungsordnung für
-das Staatspersonal vom 12. September 20115 gilt Vertrauensarbeitszeit.
+§ 11d * Vertrauensarbeitszeit
 1
 
+Für die Angestellten der Funktionsgruppe Ia gemäss § 2 der Besoldungsordnung für
+das Staatspersonal vom 12. September 20115 gilt Vertrauensarbeitszeit.
 2
 
 Angestellte ab Lohnklasse 14 gemäss § 1 der Besoldungsordnung für das Staatspersonal und zuständige Behörden können einvernehmlich Vertrauensarbeitszeit vereinbaren.
@@ -1004,7 +1000,8 @@ für das gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt 
 
 § 46a *
 
-Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes
+Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich
+schwer beeinträchtigten Kindes
 1
 Hat die oder der Angestellte Anspruch auf eine Betreuungsentschädigung nach den Artikeln 16n–16s des Erwerbsersatzgesetzes7, weil ihr oder sein Kind wegen Krankheit
 oder Unfall gesundheitlich schwer beeinträchtigt ist, besteht Anspruch auf einen besoldeten Betreuungsurlaub von höchstens 14 Wochen.
@@ -1035,12 +1032,10 @@ sowie über Änderungen jeweils unverzüglich zu informieren. Auf Verlangen ist 
 Beeinträchtigung sowie die Notwendigkeit der Begleitung, Betreuung oder Pflege des
 Kindes durch mindestens einen Elternteil bestätigt.
 
-§ 46b *
-
-Anrechnung und Abtretung der Entschädigungen gemäss Erwerbsersatzgesetz
-1
+§ 46b * Anrechnung und Abtretung der Entschädigungen gemäss Erwerbsersatzgesetz
 Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der
 Mutterschafts-, der Vaterschafts- und der Betreuungsentschädigung gemäss Erwerbsersatzgesetz8 § 33 dieser Verordnung.
+1
 
 8 Nebenbeschäftigung
 § 47
@@ -1272,9 +1267,10 @@ allen Stellen direkt.
 § 58
 
 Mitwirkung der Dienststelle Personal bei der Einstellung von Angestellten
-1
 Die Dienststelle Personal unterstützt die zuständigen Behörden bei der Suche und bei
 der Einstellung geeigneter Mitarbeiterinnen und Mitarbeiter.
+1
+
 2
 
 Sie führt die öffentlichen Ausschreibungen durch, begleitet in der Regel die Anstellungsgespräche und bereitet die Wahlurkunden und die öffentlich-rechtlichen Verträge
@@ -1370,13 +1366,11 @@ einhält oder die Geschäftstätigkeit einstellt.
 
 Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
-§ 61b *
-
-b. Pflichten des Auftragnehmers
-Dem Auftragnehmer einschliesslich dessen Mitarbeitenden und Hilfspersonen sind die
-Amts-, Berufs- und besonderen Geheimhaltungspflichten sowie die Pflichten zum Datenschutz und zur Informatiksicherheit zu übertragen, an welche die Dienststelle Personal gebunden ist.
+§ 61b * b. Pflichten des Auftragnehmers
 1
 
+Dem Auftragnehmer einschliesslich dessen Mitarbeitenden und Hilfspersonen sind die
+Amts-, Berufs- und besonderen Geheimhaltungspflichten sowie die Pflichten zum Datenschutz und zur Informatiksicherheit zu übertragen, an welche die Dienststelle Personal gebunden ist.
 11
 
 SRL Nr. 39
@@ -1480,10 +1474,11 @@ Die Vorsteherinnen und Vorsteher von Departementen und Dienststellen sowie die G
 § 66
 
 Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung
-1
 Der Regierungsrat ist im Sinn von § 66 Unterabsatz a des Personalgesetzes für die
 Wahl, die Beendigung und die Umgestaltung der Arbeitsverhältnisse der Angestellten
 der Funktionsgruppe Ia zuständig. *
+1
+
 2
 
 Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen
@@ -1884,12 +1879,11 @@ Vertrauensarbeitszeit vereinbaren. § 11d findet sinngemäss Anwendung.
 
 Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
 
-§ 83b *
+§ 83b * Berechnung des Pensums der Schulleitung
+1
 
-Berechnung des Pensums der Schulleitung
 Das Pensum der Schulleitung einer Volksschule und einer Musikschule berechnet sich
 gemäss Anhang 2 dieser Verordnung. *
-1
 
 16.2 Sonderbestimmungen für die Angestellten in
 landwirtschaftlichen Betrieben und Haushalten
@@ -1921,9 +1915,10 @@ Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeite
 § 86
 
 Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen
-1
+
 Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199920
 wird gemäss Anhang21 geändert.
+1
 
 § 87
 
@@ -2678,6 +2673,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 
 04.12.2012
 24.05.2016
@@ -2686,6 +2682,7 @@ Anhang 2
 03.09.2019
 04.02.2020
 10.03.2020
+20.10.2020
 
 01.08.2015
 01.08.2016
@@ -2694,6 +2691,7 @@ Anhang 2
 01.01.2020
 01.08.2020
 01.08.2020
+01.01.2022
 
 Inhalt geändert
 Inhalt geändert
@@ -2702,6 +2700,7 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2017-037
@@ -2723,6 +2722,7 @@ G 2019-003
 G 2019-039
 G 2020-011
 G 2020-017
+G 2020-077
 
 Nr. 52
 
@@ -3415,6 +3415,7 @@ geändert
 Inhalt geändert
 
 20.10.2020
+20.10.2020
 24.11.2020
 24.11.2020
 24.11.2020
@@ -3429,6 +3430,7 @@ Inhalt geändert
 23.08.2021
 
 01.01.2021
+01.01.2022
 01.01.2021
 01.01.2021
 01.01.2021
@@ -3443,6 +3445,7 @@ Inhalt geändert
 01.09.2021
 
 § 83a Abs. 2
+Anhang 2
 § 41 Abs. 2, e.
 § 44 Abs. 8
 § 45 Abs. 1
@@ -3457,6 +3460,7 @@ Ingress
 § 61c Abs. 2
 
 geändert
+Inhalt geändert
 geändert
 geändert
 geändert
@@ -3477,6 +3481,7 @@ G 2020-031
 G 2020-031
 G 2020-031
 G 2020-051 | G 2020051k
+G 2020-077
 G 2020-077
 G 2020-093
 G 2020-093
@@ -3701,7 +3706,7 @@ Nr. 52-A2
 
 1
 Anhang 2
-(Stand 01.08.2020)
+(Stand 01.01.2022)
 
 Entlastungen und Berechnung Schulleitungspensen
 A. Entlastungen (§ 80)
@@ -3844,7 +3849,7 @@ Entlastung Sonderfunktionen (Schulpool)
 
 pro Klasse
 
-7/8
+1
 
 Lektion
 
