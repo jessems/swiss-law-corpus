@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/373"
 title: "Loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés (LPtra)"
 short: "LPtra"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-373-20210701-fr-xml-5.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-373-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur les prestations transitoires pour les chômeurs âgés
 
 (LPtra)
 
-du 19 juin 2020 (Etat le 1<sup>er</sup> juillet 2021)
+du 19 juin 2020 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -379,7 +379,7 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>1</sup> Les personnes qui sont arrivées en fin de droit dans l’assurance-chômage avant l’entrée en vigueur de la présente loi n’ont pas droit aux prestations transitoires.
 
-<sup>1bis</sup> En dérogation à l’al. 1, les personnes qui arrivent en fin de droit entre le 1<sup>er</sup> janvier 2021 et l’entrée en vigueur de la présente loi ont droit aux prestations transitoires au sens de la présente loi, pour autant qu’elles remplissent les conditions d’octroi fixées à l’art. 5.[^40]
+<sup>1bis</sup> ...[^40]
 
 <sup>2</sup> L’art. 10, al. 1, let. c, 3<sup>e</sup> partie de la phrase, s’applique également aux contributions de solidarité versées avant l’entrée en vigueur de la présente loi.
 
