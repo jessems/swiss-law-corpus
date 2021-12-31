@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Verordnung vom 3. Juli 2001 über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen (VPVKEU)"
 short: "VPVKEU"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2002-164-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-164-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
 832.112.5
 
-Verordnung<br>über die Prämienverbilligung in der Krankenversicherung <br>für Rentner und Rentnerinnen, die in einem Mitgliedstaat <br>der Europäischen Union, in Island oder Norwegen wohnen**[^1]**
+Verordnung<br>über die Prämienverbilligung in der Krankenversicherung <br>für Rentner und Rentnerinnen, die in einem Mitgliedstaat <br>der Europäischen Union, in Island oder Norwegen wohnen[^1]
 
 (VPVKEU)
 
-vom 3. Juli 2001 (Stand am 1. Januar 2020)
+vom 3. Juli 2001 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -67,15 +67,15 @@ Als anrechenbares Einkommen gelten die folgenden Einkünfte:
 
 ###### Art. 5[^11] Umrechnungskurse
 
-<sup>Das Reinvermögen gemäss Artikel 3 Absatz 3 und das anrechenbare Einkommen gemäss Artikel 4 werden zum Umrechnungskurs der Eidgenössischen Zollverwaltung, der zum Zeitpunkt der Antragstellung gilt, in Schweizer Franken umgerechnet.</sup>
+Das Reinvermögen gemäss Artikel 3 Absatz 3 und das anrechenbare Einkommen gemäss Artikel 4 werden zum Umrechnungskurs des Bundesamts für Zoll und Grenzsicherheit[^12], der zum Zeitpunkt der Antragstellung gilt, in Schweizer Franken umgerechnet.
 
 ###### Art. 6 Massgebendes Einkommen
 
 <sup>1</sup> Für die Festsetzung des massgebenden Einkommens wird das anrechenbare Einkommen nach Artikel 4 im Verhältnis des Kaufkraftunterschiedes zwischen der Schweiz und dem Wohnland des Rentners oder der Rentnerin auf die Kaufkraft im Wohnland umgerechnet.
 
-<sup>2</sup> Das Eidgenössische Departement des Innern (Departement) bestimmt jährlich den Umrechnungsfaktor pro Mitgliedstaat der Europäischen Union sowie für Island und Norwegen gestützt auf die entsprechenden Statistiken von internationalen Organisationen.[^12]
+<sup>2</sup> Das Eidgenössische Departement des Innern (Departement) bestimmt jährlich den Umrechnungsfaktor pro Mitgliedstaat der Europäischen Union sowie für Island und Norwegen gestützt auf die entsprechenden Statistiken von internationalen Organisationen.[^13]
 
-###### Art. 7[^13] Durchschnittsprämien
+###### Art. 7[^14] Durchschnittsprämien
 
 Massgebend für die Ermittlung des Anspruchs auf Prämienverbilligungen sind die vom Departement jährlich festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung, welche für Rentner und Rentnerinnen sowie für ihre versicherten Familienangehörigen pro Mitgliedstaat der Europäischen Union sowie in Bezug auf Island und Norwegen gelten.
 
@@ -85,7 +85,7 @@ Massgebend für die Ermittlung des Anspruchs auf Prämienverbilligungen sind die
 
 <sup>2</sup> Das Formular für die Antragstellung ist bei der gemeinsamen Einrichtung oder bei den zuständigen Auslandsvertretungen zu beziehen.
 
-###### Art. 9[^14] Beginn und Erneuerung des Anspruchs
+###### Art. 9[^15] Beginn und Erneuerung des Anspruchs
 
 <sup>1</sup> Prämienverbilligungsanträge können nur für das laufende Jahr und höchstens für drei Monate rückwirkend gestellt werden. Massgebend für den Zeitpunkt der Antragstellung ist das Datum der Postaufgabe des Formulars.
 
@@ -111,7 +111,7 @@ Massgebend für die Ermittlung des Anspruchs auf Prämienverbilligungen sind die
 
 Die gemeinsame Einrichtung beurteilt den Anspruch auf Prämienverbilligungen während des Jahres neu, wenn sich die familiären Verhältnisse oder das Wohnland des Rentners oder der Rentnerin geändert oder die finanziellen Verhältnisse dauerhaft verändert haben.
 
-###### Art. 13[^15] Erlöschen des Anspruchs auf Prämienverbilligungen
+###### Art. 13[^16] Erlöschen des Anspruchs auf Prämienverbilligungen
 
 Der Anspruch auf Prämienverbilligungen endet am Tag, an dem die Voraussetzungen für den Anspruch auf Prämienverbilligungen nicht mehr erfüllt sind. Die gemeinsame Einrichtung berechnet den Betrag der Prämienverbilligung bis zu diesem Tag und teilt ihn dem Versicherer und der versicherten Person mit.
 
@@ -119,39 +119,39 @@ Der Anspruch auf Prämienverbilligungen endet am Tag, an dem die Voraussetzungen
 
 <sup>1</sup> Die gemeinsame Einrichtung zahlt den jährlichen Betrag der Prämienverbilligungen für jeden Rentner und jede Rentnerin an den Versicherer aus.
 
-<sup>2</sup> Auf die Auszahlung der Prämienverbilligungen sind die Artikel 106*b*–106*e* der Verordnung vom 27. Juni 1995[^16] über die Krankenversicherung sinngemäss anwendbar.[^17]
+<sup>2</sup> Auf die Auszahlung der Prämienverbilligungen sind die Artikel 106*b*–106*e* der Verordnung vom 27. Juni 1995[^17] über die Krankenversicherung sinngemäss anwendbar.[^18]
 
 <sup>3</sup> Beträge unter 50 Franken pro Familie und pro Kalenderjahr werden nicht ausgerichtet.
 
-<sup>4</sup> …[^18]
+<sup>4</sup> …[^19]
 
-###### Art. 15[^19] Rückerstattung
+###### Art. 15[^20] Rückerstattung
 
 Erlöscht der Anspruch auf Prämienverbilligungen, so erhebt der Versicherer den Prämienunterschied bei der versicherten Person. Er erstattet der gemeinsamen Einrichtung die Prämienverbilligung, welche die versicherte Person unrechtmässig bezogen hat.
 
 ###### Art. 16 Auszahlung der Bundesbeiträge
 
-<sup>1</sup> Auf Antrag der gemeinsamen Einrichtung werden die für die Prämienverbilligung benötigten Bundesbeiträge im Rahmen der bewilligten Kredite durch das BAG[^20] ausbezahlt.
+<sup>1</sup> Auf Antrag der gemeinsamen Einrichtung werden die für die Prämienverbilligung benötigten Bundesbeiträge im Rahmen der bewilligten Kredite durch das BAG[^21] ausbezahlt.
 
 <sup>2</sup> Im laufenden Jahr nicht benötigte Bundesbeiträge sind mit den Bundesbeiträgen des Folgejahres zu verrechnen.
 
 ###### Art. 17 Abrechnung und Kontrolle der Verwendung der Bundesbeiträge
 
-<sup>1</sup> Artikel 5 Absätze 1 und 2 sowie Artikel 6 der Verordnung vom 7. November 2007[^21] über den Beitrag des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK) sind in Bezug auf die Abrechnung und Kontrolle der Verwendung der Bundesbeiträge sinngemäss anwendbar.[^22]
+<sup>1</sup> Artikel 5 Absätze 1 und 2 sowie Artikel 6 der Verordnung vom 7. November 2007[^22] über den Beitrag des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK) sind in Bezug auf die Abrechnung und Kontrolle der Verwendung der Bundesbeiträge sinngemäss anwendbar.[^23]
 
-<sup>2</sup> Die Angaben auf dem Formular, welches für die Abrechnung benötigt wird, sind nach den Mitgliedstaaten der Europäischen Union, nach Island und Norwegen und nach den Versicherern zu differenzieren.[^23]
+<sup>2</sup> Die Angaben auf dem Formular, welches für die Abrechnung benötigt wird, sind nach den Mitgliedstaaten der Europäischen Union, nach Island und Norwegen und nach den Versicherern zu differenzieren.[^24]
 
 ###### Art. 18 Vollzug
 
 Das Departement kann zum Vollzug dieser Verordnung nähere Bestimmungen erlassen.
 
-###### Art. 19[^24]
+###### Art. 19[^25]
 
 ###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
-# Schlussbestimmungen zur Änderung vom 9. November 2005[^25]
+# Schlussbestimmungen zur Änderung vom 9. November 2005[^26]
 
 Anhang
 
@@ -163,9 +163,9 @@ v = u * r(a) / r(p)
 
 - v = Prozentsatz der Kapitalabfindung
 - a = Alter der versicherten Person beim Kapitalbezug
-- p = ordentliches Alter für den Anspruch auf die Altersrente nach Artikel 21 des Bundesgesetzes vom 20. Dezember 1946[^26] über die Alters- und Hinterlassenenversicherung
-- u = Mindestumwandlungssatz nach Artikel 14 Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^27] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-- r = Jahresrente gemäss dem Rentenalter nach der «Tabelle zur Umrechnung von Kapitalleistungen in lebenslängliche Renten» vom Februar 2006 der Eidgenössischen Steuerverwaltung.[^28]
+- p = ordentliches Alter für den Anspruch auf die Altersrente nach Artikel 21 des Bundesgesetzes vom 20. Dezember 1946[^27] über die Alters- und Hinterlassenenversicherung
+- u = Mindestumwandlungssatz nach Artikel 14 Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^28] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+- r = Jahresrente gemäss dem Rentenalter nach der «Tabelle zur Umrechnung von Kapitalleistungen in lebenslängliche Renten» vom Februar 2006 der Eidgenössischen Steuerverwaltung.[^29]
 
 [^1]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
 [^2]: SR 832.10
@@ -178,20 +178,21 @@ v = u * r(a) / r(p)
 [^9]: SR 831.40
 [^10]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
 [^11]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^12]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^13]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
-[^14]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
+[^14]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
 [^15]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^16]: SR 832.102
-[^17]: Fassung gemäss Ziff. II 2 der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
-[^18]: Aufgehoben durch Ziff. II 2 der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 3527).
-[^19]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
-[^20]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^21]: SR 832.112.4
-[^22]: Fassung gemäss Art. 9 Abs. 2 der V vom 7. Nov. 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2008 (AS 2007 6071).
-[^23]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
-[^24]: Aufgehoben durch Ziff. IV 53 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^25]: AS 2005 6645. Aufgehoben durch Ziff. I der V vom 20. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3901).
-[^26]: SR 831.10
-[^27]: SR 831.40
-[^28]: Das Dokument eingesehen werden unter: www.bag.admin.ch/ref.
+[^16]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
+[^17]: SR 832.102
+[^18]: Fassung gemäss Ziff. II 2 der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3527).
+[^19]: Aufgehoben durch Ziff. II 2 der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 3527).
+[^20]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3901).
+[^21]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^22]: SR 832.112.4
+[^23]: Fassung gemäss Art. 9 Abs. 2 der V vom 7. Nov. 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2008 (AS 2007 6071).
+[^24]: Fassung gemäss Ziff. I der V vom 22. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1641).
+[^25]: Aufgehoben durch Ziff. IV 53 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^26]: AS 2005 6645. Aufgehoben durch Ziff. I der V vom 20. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3901).
+[^27]: SR 831.10
+[^28]: SR 831.40
+[^29]: Das Dokument eingesehen werden unter: www.bag.admin.ch/ref.
