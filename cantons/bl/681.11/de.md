@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2021-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/3061/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/3192/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.07.2021)
+Vom 17.03.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 3 Lernortübergreifende Qualitätssicherung und -entwicklung
 
-<sup>1</sup> Das Amt für Berufsbildung und Berufsberatung entwickelt unter Einbezug von Vertretungen der Berufsfachschulen und der Organisationen der Arbeitswelt ein Konzept für die lernortübergreifende Qualitätssicherung und entwicklung für die berufliche Grundbildung und sorgt für dessen Umsetzung.
+<sup>1</sup> Die Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) entwickelt unter Einbezug von Vertretungen der Berufsfachschulen und der Organisationen der Arbeitswelt ein Konzept für die lernortübergreifende Qualitätssicherung und Qualitätsentwicklung für die berufliche Grundbildung und sorgt für dessen Umsetzung. \*
 
 # 1<sup>bis</sup> Ausbildung in Brückenangeboten \*
 
@@ -101,17 +101,17 @@ beschliesst:
 
 ###### § 4 Betriebliche Voraussetzungen
 
-<sup>1</sup> Betriebe, welche eine berufliche Grundbildung anbieten, erhalten vom Amt für Berufsbildung und Berufsberatung die dafür notwendige Bildungsbewilligung, wenn die bundesrechtlichen Voraussetzungen erfüllt sind.
+<sup>1</sup> Betriebe, welche eine berufliche Grundbildung anbieten, erhalten von der Hauptabteilung Berufsbildung der Dienststelle BMH die dafür notwendige Bildungsbewilligung, wenn die bundesrechtlichen Voraussetzungen erfüllt sind. \*
 
 <sup>2</sup> Mehrere Betriebe können sich zu einem Lehrbetriebsverbund zusammenschliessen.
 
-<sup>3</sup> Plant ein Betrieb, mehr Ausbildungsverhältnisse anzubieten als in den Verordnungen über die berufliche Grundbildung vorgesehen sind, so ist dafür vorgängig eine Ausnahmebewilligung des Amtes für Berufsbildung und Berufsberatung einzuholen.
+<sup>3</sup> Plant ein Betrieb, mehr Ausbildungsverhältnisse anzubieten als in den Verordnungen über die berufliche Grundbildung vorgesehen sind, so ist dafür vorgängig eine Ausnahmebewilligung der Hauptabteilung Berufsbildung der Dienststelle BMH einzuholen. \*
 
 <sup>4</sup> Die Bildungsbewilligung kann entzogen, sistiert oder mit Auflagen verbunden werden.
 
 ###### § 5 Lehrvertrag
 
-<sup>1</sup> Vor Beginn des Ausbildungsverhältnisses schliessen die Lernenden, wenn sie noch nicht volljährig sind, gemeinsam mit den Erziehungsberechtigten, und der Lehrbetrieb einen Lehrvertrag ab, welcher dem Amt für Berufsbildung und Berufsberatung zur Genehmigung vorzulegen ist.
+<sup>1</sup> Vor Beginn des Ausbildungsverhältnisses schliessen die Lernenden, wenn sie noch nicht volljährig sind, gemeinsam mit den Erziehungsberechtigten, und der Lehrbetrieb einen Lehrvertrag ab, welcher der Hauptabteilung Berufsbildung der Dienststelle BMH zur Genehmigung vorzulegen ist. \*
 
 <sup>2</sup> Die Genehmigung kann bei Wegfall der Genehmigungsvoraussetzungen widerrufen werden.
 
@@ -132,13 +132,13 @@ beschliesst:
 
 ###### § 7 Änderungen der Probe- und Lehrzeit
 
-<sup>1</sup> Die Verlängerung der Probezeit zu Beginn der beruflichen Grundbildung über 3 Monate hinaus sowie die Verlängerung oder Verkürzung der Lehrzeit bedürfen der Genehmigung des Amtes für Berufsbildung und Berufsberatung.
+<sup>1</sup> Die Verlängerung der Probezeit zu Beginn der beruflichen Grundbildung über 3 Monate hinaus sowie die Verlängerung oder Verkürzung der Lehrzeit bedürfen der Genehmigung der Hauptabteilung Berufsbildung der Dienststelle BMH. \*
 
 ###### § 8 Auflösung des Lehrvertrages
 
-<sup>1</sup> Beabsichtigt eine Vertragspartei, den Lehrvertrag einseitig aufzulösen, versucht das Amt für Berufsbildung und Berufsberatung zu vermitteln.
+<sup>1</sup> Beabsichtigt eine Vertragspartei, den Lehrvertrag einseitig aufzulösen, versucht die Hauptabteilung Berufsbildung der Dienststelle BMH zu vermitteln. \*
 
-<sup>2</sup> Scheitert die Vermittlung, ist das Amt für Berufsbildung und Berufsberatung verpflichtet, bei der Suche nach einer Folgelösung behilflich zu sein.
+<sup>2</sup> Scheitert die Vermittlung, ist die Hauptabteilung Berufsbildung der Dienststelle BMH verpflichtet, bei der Suche nach einer Folgelösung behilflich zu sein. \*
 
 ###### § 9 Ferien der Lernenden und Urlaub für ausserschulische Jugendarbeit
 
@@ -172,7 +172,7 @@ beschliesst:
 
 <sup>1</sup> In der Regel führen die Organisationen der Arbeitswelt für die Lernenden überbetriebliche Kurse durch.
 
-<sup>2</sup> Das Amt für Berufsbildung und Berufsberatung unterstützt sie dabei, indem es:
+<sup>2</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH unterstützt sie dabei, indem sie: \*
 
 - a. die überbetrieblichen Kurse ins Konzept einer lernortübergreifenden Qualitätssicherung und entwicklung einbezieht;
 - b. überbetriebliche Kurse mit anderen Kantonen koordiniert;
@@ -192,7 +192,7 @@ beschliesst:
 - b. \* an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen für die Überbetrieblichen Kurse: maximal 40 % der durch schriftliche Abrechnung und Rechnungsbelege nachgewiesenen Kosten;
 - c. \* an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung dienen: maximal 40 % der schriftlich belegten Kosten.
 
-<sup>3</sup> Anträge betreffend Kostenbeiträge nach Abs. 2 sind vorgängig ans Amt für Berufsbildung und Berufsberatung zu richten. \*
+<sup>3</sup> Anträge betreffend Kostenbeiträge nach Abs. 2 sind vorgängig an die Hauptabteilung Berufsbildung der Dienststelle BMH zu richten. \*
 
 ## 2.4 Beurteilung und Qualifikationsverfahren
 
@@ -204,7 +204,7 @@ beschliesst:
 
 ###### § 14 Standortbestimmungen
 
-<sup>1</sup> Das Amt für Berufsbildung und Berufsberatung kann in einzelnen Branchen oder Berufen für die Lernenden Standortbestimmungen zur Feststellung des betrieblichen Ausbildungsstandes anordnen.
+<sup>1</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH kann in einzelnen Branchen oder Berufen für die Lernenden Standortbestimmungen zur Feststellung des betrieblichen Ausbildungsstandes anordnen. \*
 
 <sup>2</sup> Eine Standortbestimmung findet ausserdem statt, wenn:
 
@@ -213,13 +213,13 @@ beschliesst:
 
 <sup>3</sup> Die Standortbestimmungen sind für die Lehrvertragsparteien kostenlos.
 
-<sup>4</sup> Die Festlegung der Form und des Umfangs sowie die Organisation und die Durchführung der Standortbestimmung obliegen dem Amt für Berufsbildung und Berufsberatung.
+<sup>4</sup> Die Festlegung der Form und des Umfangs sowie die Organisation und die Durchführung der Standortbestimmung obliegen der Hauptabteilung Berufsbildung der Dienststelle BMH. \*
 
 ###### § 15 Übertragung von Qualifikationsverfahren
 
-<sup>1</sup> Das Amt für Berufsbildung und Berufsberatung ist verantwortlich für die Organisation und Durchführung von Qualifikationsverfahren.
+<sup>1</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH ist verantwortlich für die Organisation und Durchführung von Qualifikationsverfahren. \*
 
-<sup>2</sup> Es kann diese Aufgaben ganz oder teilweise kantonalen Berufsfachschulen oder privatrechtlichen Organisationen übertragen.
+<sup>2</sup> Sie kann diese Aufgaben ganz oder teilweise kantonalen Berufsfachschulen oder privatrechtlichen Organisationen übertragen. \*
 
 ###### § 16 \* …
 
@@ -229,9 +229,9 @@ beschliesst:
 
 <sup>1</sup> Berufsbildnerinnen und Berufsbildner verfügen nebst einer qualifizierten fachlichen Bildung über eine berufspädagogische Qualifikation im Äquivalent von 100 Lernstunden oder über den Nachweis eines Ausbildungskurses für Berufsbildnerinnen und Berufsbildner im Umfang von 40 Kursstunden.
 
-<sup>2</sup> Für Berufsbildnerinnen und Berufsbildner, welche in ihrem Betrieb erstmals für berufliche Grundbildungen zuständig sind und noch über keine berufspädagogische Qualifikation nach Abs. 1 verfügen, führt das Amt für Berufsbildung und Berufsberatung obligatorische Ausbildungskurse durch. Der Ausbildungskurs ist in der Regel vor Einstellung der oder des ersten Lernenden, spätestens aber im 1. Jahr als Berufsbildnerin oder Berufsbildner zu absolvieren.
+<sup>2</sup> Für Berufsbildnerinnen und Berufsbildner, welche in ihrem Betrieb erstmals für berufliche Grundbildungen zuständig sind und noch über keine berufspädagogische Qualifikation nach Abs. 1 verfügen, führt die Hauptabteilung Berufsbildung der Dienststelle BMH obligatorische Ausbildungskurse durch. Der Ausbildungskurs ist in der Regel vor Einstellung der oder des ersten Lernenden, spätestens aber im 1. Jahr als Berufsbildnerin oder Berufsbildner zu absolvieren. \*
 
-<sup>3</sup> Das Amt für Berufsbildung und Berufsberatung kann Dritte mit der Durchführung von Ausbildungskursen für Berufsbildnerinnen und Berufsbildner beauftragen.
+<sup>3</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH kann Dritte mit der Durchführung von Ausbildungskursen für Berufsbildnerinnen und Berufsbildner beauftragen. \*
 
 <sup>4</sup> Das Amt für Berufsbildung und Berufsberatung kann ausserdem branchen- und berufsbezogene Fortbildungskurse für Berufsbildnerinnen und Berufsbildner für obligatorisch erklären.
 
@@ -249,13 +249,13 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann die Führung des beruflichen Unterrichts sowie die Bildungsbewilligung zur Vermittlung der praktischen Bildung und zu deren Durchführung mittels Praktikumsverträgen mit den Anbietenden von Betriebspraktika der Wirtschaftsmittelschule durch Vertrag privatrechtlichen Organisationen übertragen. \*
 
-<sup>3</sup> Das Amt für Berufsbildung und Berufsberatung ist zuständig für den Vollzug der Bundesvorschriften, für die Koordination der Berufsfachschulen und ist Ansprechpartner für die Schulräte und Schulleitungen der Berufsfachschulen und Höheren Fachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind.
+<sup>3</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH ist zuständig für den Vollzug der Bundesvorschriften, für die Koordination der Berufsfachschulen und ist Ansprechstelle für die Schulräte und Schulleitungen der Berufsfachschulen und Höheren Fachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind. \*
 
 ###### § 19 Schultermine
 
 <sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion legt Beginn und Dauer des Schuljahres sowie die Schulferien fest, soweit deren Festlegung nicht privatrechtlichen Organisationen mit einem Bildungsauftrag des Kantons übertragen wurde.
 
-<sup>2</sup> Das Amt für Berufsbildung und Berufsberatung legt insbesondere folgende Termine fest:
+<sup>2</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH legt insbesondere folgende Termine fest: \*
 
 - a. den frühesten und spätesten Beginn einer Berufsausbildung;
 - b. die Termine der Standortbestimmungen, der Teil- und der Lehrabschlussprüfungen.
@@ -319,7 +319,7 @@ beschliesst:
   -  kombiniertes Profil: 14;
   -  integratives Profil: 14.
 
-<sup>3</sup> Über Ausnahmen entscheidet das Amt für Berufsbildung und Berufsberatung auf Antrag der Schulleitung.
+<sup>3</sup> Über Ausnahmen entscheidet die Hauptabteilung Berufsbildung der Dienststelle BMH auf Antrag der Schulleitung. \*
 
 <sup>4</sup> Die Schulleitungen können zur Förderung von neuen Unterrichtsformen und für Projekte pro Lehrzeit 40 Wochenstunden für Abteilungsunterricht bewilligen.
 
@@ -400,17 +400,17 @@ beschliesst:
 
 <sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche. Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
 
-<sup>2</sup> Das Amt für Berufsbildung und Berufsberatung erteilt den Auftrag an die mit der externen Evaluation beauftragten Organisation.
+<sup>2</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH erteilt den Auftrag an die mit der externen Evaluation beauftragte Organisation. \*
 
 <sup>3</sup> Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der externen Evaluation fest.
 
-<sup>4</sup> Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrates, der Schulleitung und des Amtes für Berufsbildung und Berufsberatung einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Das Amt für Berufsbildung und Berufsberatung und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
+<sup>4</sup> Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrates, der Schulleitung und der Hauptabteilung Berufsbildung der Dienststelle BMH einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die Hauptabteilung Berufsbildung der Dienststelle BMH und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule. \*
 
 ## 3.6 Lernortübergreifende Qualitätssicherung und -entwicklung
 
 ###### § 33 Lernortübergreifende Qualitätssicherung und -entwicklung
 
-<sup>1</sup> Die Berufsfachschulen, die Verantwortlichen für die Überbetrieblichen Kurse und die Organisationen der Arbeitswelt arbeiten am Qualitätssicherungs- und entwicklungskonzept des Amts für Berufsbildung und Berufsberatung aktiv mit.
+<sup>1</sup> Die Berufsfachschulen, die Verantwortlichen für die Überbetrieblichen Kurse und die Organisationen der Arbeitswelt arbeiten am Qualitätssicherungs- und entwicklungskonzept der Hauptabteilung Berufsbildung der Dienststelle BMH aktiv mit. \*
 
 ## 3.7 Erweitertes Bildungsangebot
 
@@ -422,13 +422,13 @@ beschliesst:
 
 <sup>3</sup> Ihr Umfang darf während der Arbeitszeit durchschnittlich einen halben Tag pro Woche nicht übersteigen.
 
-<sup>4</sup> Über Ausnahmen entscheidet das Amt für Berufsbildung und Berufsberatung in Absprache mit dem Lehrbetrieb.
+<sup>4</sup> Über Ausnahmen entscheidet die Hauptabteilung Berufsbildung der Dienststelle BMH in Absprache mit dem Lehrbetrieb. \*
 
 ###### § 35 Stützangebote
 
 <sup>1</sup> Die Berufsfachschulen bieten Lernenden der dualen beruflichen Grundbildung mit ungenügenden schulischen Leistungen Stützkurse an. Stützkurse sind so anzusetzen, dass der Besuch ohne wesentliche Beeinträchtigung der Bildung in beruflicher Praxis möglich ist. Ihr Umfang darf während der Arbeitszeit durchschnittlich einen halben Tag pro Woche nicht übersteigen. \*
 
-<sup>2</sup> Auf Antrag einer Lehrvertragspartei oder der Schulleitung kann das Amt für Berufsbildung und Berufsberatung im Einzelfall Stützkurse für obligatorisch erklären.
+<sup>2</sup> Auf Antrag einer Lehrvertragspartei oder der Schulleitung kann die Hauptabteilung Berufsbildung der Dienststelle BMH im Einzelfall Stützkurse für obligatorisch erklären. \*
 
 <sup>3</sup> Die Notwendigkeit des Besuchs von Stützkursen wird periodisch überprüft.
 
@@ -467,7 +467,7 @@ beschliesst:
 
 <sup>2</sup> Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten oder der volljährigen Lernenden.
 
-<sup>3</sup> Das Amt für Berufsbildung und Berufsberatung kann Lernende auf schriftliches Gesuch der Erziehungsberechtigten bzw. der volljährigen Lernenden von Teilen der Qualifikationsverfahren dispensieren.
+<sup>3</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH kann Lernende auf schriftliches Gesuch der Erziehungsberechtigten bzw. der volljährigen Lernenden von Teilen der Qualifikationsverfahren dispensieren. \*
 
 ###### § 39 Informationspflicht
 
@@ -585,11 +585,11 @@ beschliesst:
 
 ###### § 51 Konferenz der Schulleitungen der berufsbildenden Schulen
 
-<sup>1</sup> Die Rektorinnen und Rektoren der kantonalen Berufsfachschulen und der Berufsfachschulen von privatrechtlichen Organisationen bilden zusammen mit einer Vertretung des Amtes für Berufsbildung und Berufsberatung die Konferenz der Schulleitungen der berufsbildenden Schulen (Konferenz).
+<sup>1</sup> Die Rektorinnen und Rektoren der kantonalen Berufsfachschulen und der Berufsfachschulen von privatrechtlichen Organisationen bilden zusammen mit einer Vertretung der Hauptabteilung Berufsbildung der Dienststelle BMH die Konferenz der Schulleitungen der berufsbildenden Schulen (Konferenz). \*
 
 <sup>2</sup> Die Konferenz hat insbesondere folgende Aufgaben:
 
-- a. Sie berät das Amt für Berufsbildung und Berufsberatung in allen wichtigen Fragen.
+- a. \* Sie berät die Hauptabteilung Berufsbildung der Dienststelle BMH in allen wichtigen Fragen.
 - b. Sie koordiniert alle schulübergreifenden Geschäfte.
 - c. Sie dient der gegenseitigen Orientierung der Schulleitungen über geplante und laufende Aktivitäten an den einzelnen Berufsfachschulen.
 
@@ -620,7 +620,7 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat besteht aus 5–12 stimmberechtigten Mitgliedern. Vorbehalten bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind. \*
 
-<sup>2</sup> Der Schulrat setzt sich in der Regel aus paritätischen Vertretungen der Arbeitgeber- und Arbeitnehmerschaft, einer Vertretung des Amts für Berufsbildung und Berufsberatung und einer Vertretung einer abnehmenden Schule zusammen.
+<sup>2</sup> Der Schulrat setzt sich in der Regel aus paritätischen Vertretungen der Arbeitgeber- und Arbeitnehmerschaft, einer Vertretung der Hauptabteilung Berufsbildung der Dienststelle BMH und einer Vertretung einer abnehmenden Schule zusammen. \*
 
 <sup>3</sup> Die Berufsorganisationen der Arbeitgeber- und Arbeitnehmerschaft können dem Regierungsrat Vorschläge für ihre Vertretung unterbreiten.
 
@@ -632,7 +632,7 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
 
-- a. Er verabschiedet das Budget und die Abrechnung der Schule zuhanden des Amtes für Berufsbildung und Berufsberatung.
+- a. \* Er verabschiedet das Budget und die Abrechnung der Schule zuhanden der Hauptabteilung Berufsbildung der Dienststelle BMH.
 - b. Er legt auf Antrag der Schulleitung deren Organisation fest.
 - c. Er unterstützt die Lehrkräfte in ihrem Auftrag.
 
@@ -658,22 +658,22 @@ beschliesst:
 
 ###### § 58 Allgemeines
 
-<sup>1</sup> Das Amt für Berufsbildung und Berufsberatung leitet und koordiniert die Berufsbildung und Berufsberatung sowie die Ausrichtung von Ausbildungsbeiträgen des Kantons.
+<sup>1</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH leitet und koordiniert die Berufsbildung und Berufsberatung sowie die Ausrichtung von Ausbildungsbeiträgen des Kantons. \*
 
 ###### § 59 Aufgaben in der Berufsbildung
 
-<sup>1</sup> Das Amt für Berufsbildung und Berufsberatung hat in der Berufsbildung insbesondere folgende Aufgaben:
+<sup>1</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH hat in der Berufsbildung insbesondere folgende Aufgaben: \*
 
-- a. Es entwickelt Strategien und Konzepte zur nachhaltigen Sicherung des Lehrstellenangebots in Zusammenarbeit mit Organisationen der Wirtschaft.
-- b. Es unterstützt und beaufsichtigt die Berufsfachschulen und Lehrwerkstätten.
-- c. Es berät und beaufsichtigt die Lehrbetriebe und zieht dafür bei Bedarf Fachexpertinnen und Fachexperten bei.
-- d. Es ist verantwortlich für die Koordination zwischen den an der beruflichen Grundbildung Beteiligten und für die lernortübergreifende Qualitätssicherung und entwicklung.
-- e. Es sorgt für die Ausbildung der Berufsbildnerinnen und Berufsbildner und kann Weiterbildungskurse für sie anbieten.
-- f. Es arbeitet mit den Arbeitgeber- und Arbeitnehmerorganisationen zusammen.
-- g. Es organisiert und führt die Standortbestimmungen und Qualifikationsverfahren der beruflichen Grundbildung durch, soweit diese nicht kantonalen Berufsfachschulen oder privatrechtlichen Organisationen übertragen sind.
-- h. Es ist zuständig für die berufsvorbereitenden Angebote für Jugendliche.
-- i. Es ist zuständig für die Realisierung der fachkundigen individuellen Begleitung im Rahmen der Attestausbildung.
-- j. Es unterstützt alle Bestrebungen zur Gleichstellung der Geschlechter.
+- a. \* Sie entwickelt Strategien und Konzepte zur nachhaltigen Sicherung des Lehrstellenangebots in Zusammenarbeit mit Organisationen der Wirtschaft.
+- b. \* Sie unterstützt und beaufsichtigt die Berufsfachschulen und Lehrwerkstätten.
+- c. \* Sie berät und beaufsichtigt die Lehrbetriebe und zieht dafür bei Bedarf Fachexpertinnen und Fachexperten bei.
+- d. \* Sie ist verantwortlich für die Koordination zwischen den an der beruflichen Grundbildung Beteiligten und für die lernortübergreifende Qualitätssicherung und entwicklung.
+- e. \* Sie sorgt für die Ausbildung der Berufsbildnerinnen und Berufsbildner und kann Weiterbildungskurse für diese anbieten.
+- f. \* Sie arbeitet mit den Arbeitgeber- und Arbeitnehmerorganisationen zusammen.
+- g. \* Sie organisiert und führt die Standortbestimmungen und Qualifikationsverfahren der beruflichen Grundbildung durch, soweit diese nicht kantonalen Berufsfachschulen oder privatrechtlichen Organisationen übertragen sind.
+- h. \* Sie ist zuständig für die berufsvorbereitenden Angebote für Jugendliche.
+- i. \* Sie ist zuständig für die Realisierung der fachkundigen individuellen Begleitung im Rahmen der Attestausbildung.
+- j. \* Sie unterstützt alle Bestrebungen zur Gleichstellung der Geschlechter.
 
 ###### § 60 \* …
 
@@ -705,14 +705,14 @@ beschliesst:
 
 - a. zusätzliche Arbeit in der schulfreien Zeit;
 - b. befristeter Ausschluss von einzelnen Schulfächern oder Schulausschluss bis zu 10 Schultagen mit Mitteilung an den Lehrbetrieb und die zuständige Ausbildungsberaterin oder den zuständigen Ausbildungsberater sowie bei nicht volljährigen Lernenden an die Erziehungsberechtigten;
-- c. Antrag an das Amt für Berufsbildung und Berufsberatung, die Lernende oder den Lernenden in eine andere Berufsfachschule zu versetzen, mit Mitteilung an den Lehrbetrieb sowie bei nicht volljährigen Auszubildenden an die Erziehungsberechtigten;
+- c. \* Antrag an die Hauptabteilung Berufsbildung der Dienststelle BMH , die Lernende oder den Lernenden in eine andere Berufsfachschule zu versetzen, mit Mitteilung an den Lehrbetrieb sowie bei nicht volljährigen Auszubildenden an die Erziehungsberechtigten;
 - d. Versetzung in eine andere Klasse oder die Freistellung zur Arbeit im Lehrbetrieb, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Ansicht gelangt, dass eine solche gerechtfertigt ist;
 - e. Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8 Wochen;
-- f. Antrag an den Lehrbetrieb und das Amt für Berufsbildung und Berufsberatung auf Auflösung des Lehrvertrages mit Mitteilung an die Erziehungsberechtigten bei nicht volljährigen Lernenden.
+- f. \* Antrag an den Lehrbetrieb und die Hauptabteilung Berufsbildung der Dienststelle BMH auf Auflösung des Lehrvertrages mit Mitteilung an die Erziehungsberechtigten bei nicht volljährigen Lernenden.
 
 ###### § 64 Massnahmen des Schulrats
 
-<sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung und nach Rücksprache mit dem Lehrbetrieb und dem Amt für Berufsbildung und Berufsberatung zusätzlich einen befristeten Schulausschluss von bis zu 8 Wochen oder einen unbefristeten Schulausschluss anordnen.
+<sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung und nach Rücksprache mit dem Lehrbetrieb und der Hauptabteilung Berufsbildung der Dienststelle BMH zusätzlich einen befristeten Schulausschluss von bis zu 8 Wochen oder einen unbefristeten Schulausschluss anordnen. \*
 
 ###### § 65 Verhältnismässigkeit
 
@@ -734,7 +734,7 @@ beschliesst:
 
 ###### § 69 Lernende mit Behinderungen
 
-<sup>1</sup> Bei Lernenden mit Behinderungen, die das vorgeschriebene Ausbildungsprogramm nicht vollständig erfüllen können, entscheidet das Amt für Berufsbildung und Berufsberatung, ob sie in eine berufliche Grundbildung eintreten können.
+<sup>1</sup> Bei Lernenden mit Behinderungen, die das vorgeschriebene Ausbildungsprogramm nicht vollständig erfüllen können, entscheidet die Hauptabteilung Berufsbildung die Dienststelle BMH, ob sie in eine berufliche Grundbildung eintreten können. \*
 
 <sup>2</sup> Der Kanton kann entsprechende Ausbildungsverhältnisse und Stützmassnahmen finanziell unterstützen.
 
@@ -757,7 +757,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton richtet Beiträge an Firmen und private Organisationen für Veranstaltungen der berufsorientierten Weiterbildung aus.
 
-<sup>2</sup> Private Anbieter dürfen gegenüber staatlichen nicht benachteiligt werden. 3 Beitragsgesuche sind dem Amt für Berufsbildung und Berufsberatung einschliesslich Kursprogramm einzureichen.
+<sup>2</sup> Private Anbieter dürfen gegenüber staatlichen nicht benachteiligt werden. 3 Beitragsgesuche sind der Hauptabteilung Berufsbildung der Dienststelle BMH einschliesslich Kursprogramm einzureichen. \*
 
 ###### § 73 Kostenberechnung für Angebote des Kantons
 
@@ -828,6 +828,51 @@ GS 36.1022
 | 29.06.2021 | 01.07.2021 | § 5 Abs. 4 | eingefügt | GS 2021.065 |
 | 29.06.2021 | 01.07.2021 | § 61 | aufgehoben | GS 2021.065 |
 | 29.06.2021 | 01.07.2021 | § 60 | aufgehoben | GS 2021.066 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 4 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 4 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 5 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 8 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 8 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 11 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 12 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 14 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 14 Abs. 4 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 15 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 15 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 17 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 17 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 18 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 19 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 25 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 32 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 32 Abs. 4 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 33 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 34 Abs. 4 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 35 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 38 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 51 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 51 Abs. 2, Bst. a. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 52 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 53 Abs. 1, Bst. a. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 58 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. a. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. b. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. c. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. d. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. e. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. f. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. g. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. h. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. i. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 59 Abs. 1, Bst. j. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 63 Abs. 1, Bst. c. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 63 Abs. 1, Bst. f. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 64 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 69 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 72 Abs. 2 | geändert | GS 2021.118 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -835,16 +880,24 @@ GS 36.1022
 |---|---|---|---|---|
 | Erlass | 17.03.2009 | 01.01.2009 | Erstfassung | GS 36.1022 |
 | § 1 Abs. 1, Bst. d. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.033 |
+| § 3 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | Titel 1<sup>bis</sup> | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.035 |
 | § 3a | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.035 |
 | Titel 1<sup>ter</sup> | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
 | § 3b | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
 | § 3c | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
+| § 4 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 4 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 5 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 5 Abs. 3 | 29.06.2021 | 01.07.2021 | eingefügt | GS 2021.065 |
 | § 5 Abs. 4 | 29.06.2021 | 01.07.2021 | eingefügt | GS 2021.065 |
+| § 7 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 8 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 8 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | Titel 2.2 | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 10a | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 10b | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
+| § 11 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 11 Abs. 2, Bst. d. | 10.11.2015 | 01.08.2015 | geändert | GS 2015.067 |
 | § 12 Abs. 1, Bst. a. | 10.11.2015 | 01.08.2015 | geändert | GS 2015.067 |
 | § 12 Abs. 1, Bst. b. | 10.11.2015 | 01.08.2015 | aufgehoben | GS 2015.067 |
@@ -852,9 +905,18 @@ GS 36.1022
 | § 12 Abs. 2, Bst. b. | 23.10.2018 | 01.01.2019 | geändert | GS 2018.068 |
 | § 12 Abs. 2, Bst. c. | 23.10.2018 | 01.01.2019 | geändert | GS 2018.068 |
 | § 12 Abs. 3 | 23.10.2018 | 01.01.2019 | geändert | GS 2018.068 |
+| § 12 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 14 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 14 Abs. 4 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 15 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 15 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 16 | 30.06.2015 | 01.01.2016 | aufgehoben | GS 2015.041 |
+| § 17 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 17 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 18 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 18 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
+| § 18 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 19 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 21a | 13.03.2012 | 01.08.2012 | eingefügt | GS 37.858 |
 | § 22 | 07.06.2011 | 01.08.2011 | totalrevidiert | GS 37.557 |
 | § 23 | 01.03.2016 | 01.08.2016 | aufgehoben | GS 2016.006 |
@@ -863,25 +925,53 @@ GS 36.1022
 | § 25 Abs. 2, Bst. d., 1. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 2, Bst. d., 2. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
 | § 25 Abs. 2, Bst. d., 3. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.035 |
+| § 25 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 26 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.094 |
 | § 26 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.094 |
 | § 26 Abs. 2, Bst. l. | 18.06.2019 | 01.01.2020 | geändert | GS 2019.033 |
 | § 26 Abs. 2, Bst. m. | 18.06.2019 | 01.01.2020 | eingefügt | GS 2019.033 |
+| § 32 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 32 Abs. 4 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 33 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 34 Abs. 4 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 35 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
+| § 35 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 36 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 37 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 38 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
+| § 38 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 41a | 18.06.2019 | 01.08.2019 | eingefügt | GS 2019.031 |
 | § 49 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
+| § 51 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 51 Abs. 2, Bst. a. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | Titel 4.1a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 51a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 52 Abs. 1 | 03.12.2019 | 01.08.2020 | geändert | GS 2019.073 |
+| § 52 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 52 Abs. 5 | 03.12.2019 | 01.08.2020 | eingefügt | GS 2019.073 |
+| § 53 Abs. 1, Bst. a. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 58 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. a. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. b. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. c. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. d. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. e. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. f. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. g. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. h. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. i. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 59 Abs. 1, Bst. j. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 60 | 29.06.2021 | 01.07.2021 | aufgehoben | GS 2021.066 |
 | § 61 | 29.06.2021 | 01.07.2021 | aufgehoben | GS 2021.065 |
 | § 62 Abs. 1, Bst. g. | 11.06.2013 | 01.08.2014 | aufgehoben | wg. GS 38.147 |
+| § 63 Abs. 1, Bst. c. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 63 Abs. 1, Bst. f. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 64 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 67 | 18.06.2019 | 01.01.2020 | aufgehoben | GS 2019.035 |
 | § 68 | 18.06.2019 | 01.01.2020 | aufgehoben | GS 2019.035 |
+| § 69 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 72 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 
 [^1]: SGS 100
 [^2]: SGS 640
