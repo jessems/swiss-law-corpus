@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "721.0.11"
 title: "Reglement über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/23586/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5347"
 format: "pdf"
 ---
 
 721.0.11
 Reglement über den Natur- und Landschaftsschutz (NatR)
-vom 27.05.2014 (Fassung in Kraft getreten am 01.04.2019)
+vom 27.05.2014 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 12. September 2012 über den Natur- und Landschaftsschutz (NatG);
@@ -55,9 +55,9 @@ und erledigt die Aufgaben, die ihm in diesem Reglement und in der Spezialgesetzg
 2
 Es ist der Direktion unterstellt und erledigt für sie die Vor- und Nachberei tung der Geschäfte, für die letztere zuständig ist.
 3
-Es arbeitet eng zusammen mit den anderen in seinem Bereich tätigen Verwaltungseinheiten, insbesondere mit dem Bau- und Raumplanungsamt, dem
-Amt für Landwirtschaft und dem landwirtschaftlichen Institut, dem Tiefbauamt, dem Amt für Umwelt und dem Naturhistorischen Museum; bei Unklarheiten zu den Kompetenzen gelten die Artikel 18 ff. des Gesetzes vom
-23. Mai 1991 über die Verwaltungsrechtspflege (VRG).
+Es arbeitet eng zusammen mit den anderen in seinem Bereich tätigen Verwaltungseinheiten, insbesondere mit dem Bau- und Raumplanungsamt, Grangeneuve, dem Tiefbauamt, dem Amt für Umwelt und dem Naturhistorischen
+Museum; bei Unklarheiten zu den Kompetenzen gelten die Artikel 18 ff. des
+Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG).
 Art. 4
 Amt für Wald und Natur – Unterstützung der Gemeinden
 1
@@ -85,6 +85,7 @@ Rohrleitungsanlagen und Seilbahnen sowie Anlagen zur Produktion und
 zum Transport aller Arten von Energie und Energieträgern;
 f)
 land- und forstwirtschaftliche Bodenverbesserungsprojekte sowie Rodungen;
+
 2
 
 721.0.11
@@ -971,6 +972,7 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -987,6 +989,7 @@ Art. 4
 Art. 5
 Art. 6 Abs. 3
 Art. 49 Abs. 1
+Art. 3 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -1003,6 +1006,7 @@ Titel geändert
 Titel geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.07.2014
@@ -1019,6 +1023,7 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
 
 Quelle (ASF seit 2002)
 2014_052
@@ -1035,6 +1040,7 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2021_186
 
 Inkrafttreten
 01.07.2014
@@ -1042,6 +1048,7 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
 01.04.2019
 01.04.2019
 01.04.2019
@@ -1058,6 +1065,7 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2021_186
 2019_023
 2019_023
 2019_023
@@ -1075,6 +1083,7 @@ Art. 1 Abs. 1
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 3
+Art. 3 Abs. 3
 Art. 4
 Art. 5
 Art. 6 Abs. 3
@@ -1089,6 +1098,7 @@ Anhang 1
 Grunderlass
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 Titel geändert
@@ -1107,6 +1117,7 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+14.12.2021
 02.04.2019
 02.04.2019
 02.04.2019

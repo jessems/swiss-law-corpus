@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.11"
 title: "Reglement über den Natur- und Landschaftsschutz"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/23586/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5347"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.0.11
 Règlement sur la protection de la nature et du paysage
 (RPNat)
-du 27.05.2014 (version entrée en vigueur le 01.04.2019)
+du 27.05.2014 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 12 septembre 2012 sur la protection de la nature et du paysage
@@ -64,10 +64,8 @@ Le Service des forêts et de la nature (ci-après: le Service) est le service sp
 Il est subordonné à la Direction, prépare à son intention les dossiers relevant
 de son domaine d'activité et assure leur suivi.
 3
-Il collabore avec les autres unités de l'administration concernées par son domaine d'activité, en particulier le Service des constructions et de l'aménagement, le Service de l'agriculture et l'Institut agricole de l'Etat de Fribourg, le
-Service des ponts et chaussées, le Service de l'environnement et le Musée
-d'histoire naturelle; en cas de conflit de compétence, les articles 18 et suivants du code du 23 mai 1991 de procédure et de juridiction administrative
-(CPJA) sont applicables.
+Il collabore avec les autres unités de l'administration concernées par son domaine d'activité, en particulier le Service des constructions et de l'aménagement, Grangeneuve, le Service des ponts et chaussées, le Service de l'environnement et le Musée d'histoire naturelle; en cas de conflit de compétence,
+les articles 18 et suivants du code du 23 mai 1991 de procédure et de juridiction administrative (CPJA) sont applicables.
 Art. 4
 Service des forêts et de la nature – Assistance aux communes
 1
@@ -1002,8 +1000,8 @@ ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 Annexe 2:
 
-Biotopes d’importance cantonale (art. 11)
-Espèces protégées à l’échelon cantonal (art. 22)
+Biotopes d'importance cantonale (art. 11)
+Espèces protégées à l'échelon cantonal (art. 22)
 
 21
 
@@ -1040,6 +1038,7 @@ Elément touché
 02.04.2019
 02.04.2019
 02.04.2019
+14.12.2021
 
 Acte
 Art. 11a
@@ -1055,6 +1054,7 @@ Art. 4
 Art. 5
 Art. 6 al. 3
 Art. 49 al. 1
+Art. 3 al. 3
 
 Type de
 modification
@@ -1072,6 +1072,7 @@ titre modifié
 titre modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -1089,6 +1090,7 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1099,6 +1101,7 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
 01.04.2019
 01.04.2019
 01.04.2019
@@ -1125,6 +1128,7 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
@@ -1132,6 +1136,7 @@ Acte
 Art. 1 al. 1
 Art. 3
 Art. 3 al. 1
+Art. 3 al. 3
 Art. 3 al. 3
 Art. 4
 Art. 5
@@ -1148,6 +1153,7 @@ modification
 acte de base
 modifié
 titre modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -1166,6 +1172,7 @@ Adoption
 02.04.2019
 02.04.2019
 02.04.2019
+14.12.2021
 02.04.2019
 02.04.2019
 02.04.2019
@@ -1183,6 +1190,7 @@ Adoption
 2019_023
 2019_023
 2019_023
+2021_186
 2019_023
 2019_023
 2019_023
