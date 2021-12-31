@@ -1,664 +1,303 @@
 ---
 jurisdiction: "VS"
 number: "850.60"
-title: "Verordnung betreffend die Anwendung des Gesetzes über die Eingliederung behinderter Menschen"
+title: "Verordnung über die Rechte und die Inklusion von Menschen mit Behinderungen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/97996/fr"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.60/versions/3594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19220"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.60
 
-Ordonnance
-concernant l'application de la loi sur
-l'intégration des personnes handicapées
-du 24.06.1992 (état 01.01.2008)
+Ordonnance<br>sur les droits et l'inclusion des personnes en situation de handicap
 
-Le Grand Conseil du canton du Valais
-vu la loi sur l'intégration des personnes handicapées du 31 janvier 1991;
-sur la proposition du Conseil d'Etat,
+(ODIPH)
+
+du 01.12.2021 (état 01.01.2022)
+
+Le Conseil d'Etat du canton du Valais
+
+vu l'article 57 de la Constitution cantonale;
+
+vu la loi sur les droits et l'inclusion des personnes en situation de handicap du 31 janvier 1991 (LDIPH) et sa modification du 6 mai 2021, notamment l'article 40;
+
+sur la proposition du département en charge des affaires sociales,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-Personnes handicapées
+###### Art. 1 Objectif
 
-La loi s'applique aux personnes handicapées qui entrent dans la tranche
-d'âge prévue par l'AI-AVS et qui ne sont pas hospitalisées dans un établissement reconnu par le Département de la santé publique.
-1
+<sup>1</sup> Le Conseil d’Etat règle l’application de la loi par la présente ordonnance.
 
-Art. 2
+<sup>2</sup> Les dispositions suivantes visent à garantir les droits des personnes en situation de handicap, à éviter les discriminations et à encourager l’inclusion.
 
-Département compétent
+<sup>3</sup> L’action de l’Etat en matière de surveillance, de coordination et de financement est également précisée.
 
-Le Département des affaires sociales (ci-après: département), est l'organe compétent pour l'application de la loi sauf pour le chapitre 3 Education
-et instruction qui est traité par le Département de l'instruction publique en
-collaboration avec celui des affaires sociales.
-1
+# 2 Prévention
 
-2
+###### Art. 2 Collaboration
 
-Il veille à ce que les mesures prévues soient réalisées.
+<sup>1</sup> En complément à la prévention exercée par le secteur de la médecine, le département entreprend, en collaboration avec les institutions concernées ou en cas de nécessité de façon indépendante, des actions de prévention dans les domaines de l'action sociale.
 
-Art. 2a *
+###### Art. 3 Actions de prévention
 
-Réserve de la loi sur les subventions
+<sup>1</sup> Les actions de prévention sont menées notamment dans les domaines de l'information, du conseil, de la documentation, de l'animation.
 
-Les dispositions de la loi cantonale sur les subventions du 13 novembre
-1995 sont applicables directement et dans leur intégralité aux subventions
-prévues par le présent texte légal. Les dispositions de ce dernier demeurent applicables dans la mesure où elles ne sont pas contraires à la loi
-sur les subventions.
-1
+# 3 Education et instruction
 
-* Tableaux des modifications à la fin du document
+###### Art. 4 Compétence
 
-1
+<sup>1</sup> Est compétent dans ce domaine le département en charge de l’éducation en collaboration avec le département en charge des affaires sociales.
 
-850.60
-2 Prévention
-Art. 3
+# 4 Inclusion professionnelle, sociale et culturelle
 
-Collaboration
+## 4.1 Inclusion professionnelle
 
-En complément à la prévention exercée par le secteur de la médecine, le
-département entreprend, en collaboration avec les institutions concernées
-ou en cas de nécessité de façon indépendante, des actions de prévention
-dans les domaines de l'action sociale.
-1
+### 4.1.1 Inclusion dans les collectivités et les institutions subventionnées
 
-Art. 4
+###### Art. 5 Collectivités et institutions subventionnées
 
-Actions de prévention
+<sup>1</sup> Les collectivités et les institutions subventionnées participent activement à l’inclusion des personnes en situation de handicap. Par collectivités, il faut entendre l'administration cantonale, les établissements cantonaux et les administrations communales. Par institutions subventionnées, il faut entendre les institutions subventionnées par l’Etat dans le cadre de leurs activités.
 
-Les actions de prévention sont menées notamment dans les domaines de
-la recherche, de l'information, du conseil, de la documentation, de l'animation.
-1
+###### Art. 6 Suppression des barrières architecturales
 
-Art. 5
+<sup>1</sup> Les responsables des collectivités et des institutions subventionnées ordonnent la suppression des barrières architecturales de leurs bâtiments et installations existants. Ils tiennent compte de la préservation des ensembles de valeur dans les vieilles villes et les vieux villages ou des frais disproportionnés qui peuvent être engendrés.
 
-Crédit budgétaire
+###### Art. 7 Sensibilisation
 
-Un crédit budgétaire est prévu pour couvrir les frais liés aux actions de
-prévention.
-1
+<sup>1</sup> Les collectivités et des institutions subventionnées sont sensibilisées aux besoins spécifiques des personnes en situation de handicap et en particulier à ceux inhérents à leur inclusion professionnelle.
 
-3 Intégration des personnes handicapées
-Art. 6
+###### Art. 8 Reclassement
 
-Collectivités
+<sup>1</sup> Le reclassement du personnel des collectivités et des institutions subventionnées qui pour cause de maladie ou d'accident est dans l'impossibilité de reprendre l'emploi doit être entrepris le plus tôt possible, si nécessaire en collaboration avec l'AI. La réintégration est en priorité à effectuer dans la même collectivité, respectivement dans la même institution subventionnée.
 
-Par collectivités, il faut entendre l'administration cantonale, les établissements cantonaux, les administrations communales et les institutions subventionnées par l'Etat dans le cadre de leurs activités.
-1
+###### Art. 9 Engagement
 
-Art. 7
+<sup>1</sup> Lors de l'engagement du personnel, les collectivités et les institutions subventionnées donnent aux personnes en situation de handicap des chances équivalentes à celles des autres candidats.
 
-Suppression des barrières architecturales
+###### Art. 10 Poste de travail
 
-Les responsables des collectivités ordonnent la suppression des barrières
-architecturales de leurs bâtiments et installations existants. Ils tiennent
-compte de la préservation des ensembles de valeur dans les vieilles villes
-et les vieux villages ou des frais disproportionnés qui peuvent être engendrés.
-1
+<sup>1</sup> Au besoin, le poste de travail de la personne en situation de handicap est adapté à ses besoins.
 
-Art. 8
+###### Art. 11 Statut
 
-Sensibilisation
+<sup>1</sup> Les dispositions réglementaires sur l'engagement du personnel doivent permettre aux personnes en situation de handicap de bénéficier des mêmes statuts que les autres employés.
 
-Le personnel des collectivités est sensibilisé aux problèmes des personnes handicapées et en particulier à ceux inhérents à leur intégration
-professionnelle.
-1
+###### Art. 12 Engagement des personnes en situation de handicap
 
-2
+<sup>1</sup> L'engagement des personnes en situation de handicap doit favoriser leur inclusion professionnelle.
 
-850.60
-Art. 9
+<sup>2</sup> A cet effet, les collectivités et les institutions subventionnées engagent temporairement des personnes en situation de handicap en vue de leur inclusion. Il s'agit notamment d'apprentis, de stagiaires et de personnes en réadaptation.
 
-Reclassement
+<sup>3</sup> Elles engagent des personnes en situation de handicap en emploi semi-protégé pour une année. Chaque collectivité et chaque institution subventionnée détermine, de cas en cas, la durée de temps d'essai qui, si les intéressés sont satisfaits, débouche sur un engagement d'une année. L'engagement peut se renouveler d'année en année lorsque les conditions prévues à l'article 14 de la présente ordonnance sont remplies et qu'aucune autre possibilité d'emploi n'a pu être trouvée.
 
-Le reclassement du personnel des collectivités qui pour cause de maladie
-ou d'accident est dans l'impossibilité de reprendre l'emploi doit être entrepris le plus tôt possible, si nécessaire en collaboration avec l'AI. La réintégration est en priorité à effectuer dans la même collectivité.
-1
+###### Art. 13 Conditions
 
-Art. 10
+<sup>1</sup> L'engagement des personnes en situation de handicap est soumis aux conditions suivantes:
 
-Engagement
+- a) preuve de la nécessité de l'emploi;
+- b) travaux utiles et conformes aux capacités de la personne;
+- c) prise de position positive d'un service spécialisé reconnu.
 
-Lors de l'engagement du personnel, les collectivités donnent aux personnes handicapées, à condition que le handicap ne soit pas un inconvénient pour l'activité prévue, des chances équivalentes à celles des autres
-candidats.
-1
+<sup>2</sup> Le département examine, pour l'administration cantonale et les établissements cantonaux, si les conditions sont remplies.
 
-Art. 11
+###### Art. 14 Attribution des travaux
 
-Poste de travail
+<sup>1</sup> Les collectivités et les institutions subventionnées encouragent les ateliers pour personnes en situation de handicap en leur attribuant des travaux.
 
-Au besoin, le poste de travail est adapté à la personne handicapée avec
-l'aide éventuelle de l'AI.
-1
+<sup>2</sup> A des conditions égales, les travaux des collectivités et des institutions subventionnées sont en priorité attribuées à ces ateliers.
 
-Art. 12
+### 4.1.2 Inclusion dans le secteur privé
 
-Statut
+###### Art. 15 Secteur privé
 
-Les dispositions réglementaires sur l'engagement du personnel doivent
-permettre aux personnes handicapées de bénéficier des mêmes statuts
-que les autres employés.
-1
+<sup>1</sup> Le secteur privé contribue à l'inclusion des personnes en situation de handicap. Le département apporte conseils et aide financière.
 
-Art. 13
+## 4.2 Inclusion sociale et culturelle
 
-Engagement des personnes handicapées
+###### Art. 16 Construction adaptée aux personnes en situation de handicap
 
-L'engagement des personnes handicapées doit favoriser leur intégration
-professionnelle.
-1
+<sup>1</sup> La norme publiée par la société suisse des ingénieurs et des architectes (SIA 500) est applicable:
 
-A cet effet, les collectivités engagent temporairement des personnes handicapées en vue de leur intégration. Il s'agit notamment d'apprentis, de stagiaires et de personnes en réadaptation.
-2
+- a) catégorie de bâtiments A: article 22 alinéas 1 et 2 de la loi;
+- b) catégorie de bâtiments B: article 22 alinéa 3 de la loi.
 
-Elles engagent des personnes handicapées en emploi semi-protégé pour
-une année. Chaque collectivité détermine, de cas en cas, la durée de
-temps d'essai qui, si les intéressés sont satisfaits, débouche sur un engagement d'une année. L'engagement peut se renouveler d'année en année
-lorsque les conditions prévues à l'article 14 de la présente ordonnance sont
-remplies et qu'aucune autre possibilité d'emploi n'a pu être trouvée.
-3
+<sup>2</sup> Les constructions spéciales devant satisfaire à des exigences plus élevées, par exemple les constructions destinées aux soins et à l'hébergement des personnes, telles que les hôpitaux, établissement médico-sociaux et de réhabilitation ainsi que les logements pour personnes en situation de handicap ou personnes âgées doivent répondre à des prescriptions qui vont en partie au-delà des qualités que requiert la norme SIA 500. Pour ces constructions prévalent les exigences spécifiques à chacune de ces fonctions.
 
-3
+<sup>3</sup> L'organe de conseil et de consultation informe les collectivités, les institutions spécialisées et les privés sur les dispositions à prendre en ce qui concerne la construction adaptée aux personnes en situation de handicap. Il apporte son appui dans les études de construction et de transformation de bâtiments.
 
-850.60
-Art. 14
+<sup>4</sup> Un organe responsable de la construction adaptée aux personnes en situation de handicap au niveau de l'administration cantonale est désigné par le département. Les communes nomment également leur organe et le signalent à l'office de coordination pour les questions dans le domaine du handicap du service en charge de l'action sociale qui est chargé d'assumer la coordination.
 
-Conditions
+###### Art. 17 Immeuble d'habitation collective
 
-L'engagement des personnes handicapées est soumis aux conditions suivantes:
-1
+<sup>1</sup> Un bâtiment d'habitation de 4 logements et plus est considéré comme immeuble d'habitation collective au sens de l'article 22 alinéa 3 de la loi.
 
-a)
-b)
-c)
+###### Art. 18 Institution spécialisée
 
-preuve de la nécessité de l'emploi;
-travaux utiles et conformes aux capacités du candidat;
-prise de position positive d'un service spécialisé reconnu.
+<sup>1</sup> Les institutions spécialisées offrent des logements ou des locaux de travail conformes aux besoins des personnes en situation de handicap.
 
-Le département examine, pour l'administration cantonale et les établissements cantonaux, si les conditions sont remplies.
-2
+<sup>2</sup> L'implantation de l'institution et la conception doivent être choisis de manière à faciliter la réalisation des mesures d'inclusion des personnes en situation de handicap.
 
-Art. 15
+<sup>3</sup> Le travail et l'occupation des personnes en situation de handicap tiennent compte, en plus d'un éventuel rendement économique, de l'épanouissement des personnes et du genre de leur handicap.
 
-Cahier des charges
+<sup>4</sup> Les degrés d'autonomie des personnes en situation de handicap déterminent les formes de logement et le personnel nécessaire.
 
-Le cahier des charges précise notamment les tâches attribuées, l'horaire
-et la durée hebdomadaire du travail des personnes handicapées en tenant
-compte de leur handicap.
-1
+<sup>5</sup> Les institutions spécialisées sont soumises pour ce qui a trait aux soumissions et adjudications des travaux et de fournitures aux dispositions sur les marchés publics.
 
-Art. 16
+###### Art. 19 Placement dans une institution
 
-Rémunération
+<sup>1</sup> Les placements dans les institutions se font par l’intermédiaire du Centre d'indication et de suivi (CIS), qui est composé d'un représentant du service en charge des affaires sociales, des institutions et des services psychiatriques du Valais. Le CIS relève de la compétence de l'office de coordination pour les questions dans le domaine du handicap, qui assure également la direction du CIS.
 
-La rémunération des personnes handicapées correspond aux exigences
-de la fonction, compte tenu des prestations fournies.
-1
+<sup>2</sup> Les demandes de placement sont soumises pour évaluation au CIS par les centres de conseil reconnus. Les centres de conseil reconnus analysent la situation, font une proposition au CIS et accompagnent la personne en situation de handicap en collaboration avec les institutions concernées.
 
-Art. 17
+<sup>3</sup> L’office de coordination pour les questions dans le domaine du handicap rend une décision sujette à recours et charge une institution de la mise en œuvre.
 
-Rubrique budgétaire
+<sup>4</sup> Les placements doivent être évalués régulièrement par les centres de conseil en collaboration avec la personne concernée et l'institution.
 
-Les collectivités instituent une rubrique budgétaire permettant de rémunérer les personnes handicapées.
-1
+# 5 Subventionnement des institutions spécialisées et aides financières
 
-Art. 18
+## 5.1 Subventionnement des institutions spécialisées
 
-Attribution des travaux
+###### Art. 20 Convention
 
-Les collectivités encouragent les ateliers pour personnes handicapées en
-leur attribuant des travaux.
-1
+<sup>1</sup> Les conventions prévues à l'article 25 lettre b de la loi (contrat cadre et mandat de prestation), liant à l'Etat les institutions spécialisées reconnues d'utilité publique, prévoient notamment leur champ d'activité et leurs prestations ainsi que les prestations de l'Etat. Les détails sont réglés dans une directive du département.
 
-A des conditions égales, les travaux des collectivités sont en priorité attribuées à ces ateliers.
-2
+###### Art. 21 Subvention aux investissements
 
-Art. 19
+<sup>1</sup> Les demandes de subvention pour l'achat, la construction, l'agrandissement, la rénovation, l'adaptation, la transformation et l'équipement des établissements sont adressées à l’office de coordination pour les questions dans le domaine du handicap du service en charge de l’action sociale.
 
-Recherche d'emploi
+<sup>2</sup> Le Conseil d'Etat édicte un règlement concernant l'octroi de subventions aux investissements.
 
-Une liste des personnes handicapées à la recherche d'un emploi doit être
-tenue à jour par le département ou un organe désigné par lui avec la collaboration des services spécialisés.
-1
+###### Art. 22 Subvention à l'exploitation
 
-4
+<sup>1</sup> Les subventions aux frais d'exploitation sont versées selon les modalités fixées dans les mandats de prestations.
 
-850.60
-Art. 20
+<sup>2</sup> Pour les institutions sans mandat de prestations, les subventions aux frais d'exploitation sont calculées en fonction du déficit reconnu par l'Etat. Le département approuve annuellement les budgets de ces institutions.
 
-Recherche de mandats et de travail
+<sup>3</sup> L'attribution de subventions aux frais d'exploitation des institutions spécialisées est réglée dans des directives du département.
 
-Le département désigne un organe chargé de rechercher des mandats et
-du travail pour les personnes handicapées, de répartir ces activités dans
-les différents ateliers et à domicile. Cet organe tient également à jour et à
-disposition des intéressés le catalogue des différentes productions des ateliers protégés et d'occupation.
-1
+###### Art. 23 Avances
 
-Art. 21
+<sup>1</sup> Des avances n'excédant pas le 80 pour cent du montant de la subvention prévue peuvent être accordées aux institutions sans mandat de prestations sur la base des budgets approuvés par le département, en fonction des besoins de trésorerie.
 
-Secteur privé
+###### Art. 24 Fonds de roulement et de réserves
 
-Le secteur privé contribue à l'intégration des personnes handicapées. Le
-département apporte conseils et aide financière.
-1
+<sup>1</sup> L'institution dispose de fonds de roulement et de réserves dont la constitution et le montant sont fixés d'entente avec le département sur la base de l'article 32 alinéa 1 de la loi.
 
-Art. 22
+###### Art. 25 Contrôle des comptes
 
-Construction adaptée aux personnes handicapées
+<sup>1</sup> Les institutions spécialisées subventionnées sont soumises au contrôle de la gestion financière et administrative conformément à la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF).
 
-La norme publiée par le Centre suisse d'études pour la rationalisation de
-la construction (SN 521 500) est applicable:
-1
+###### Art. 26 Contribution
 
-a)
-b)
+<sup>1</sup> Le département notifie annuellement aux communes leur contribution calculée selon les dispositions prévues à l'article 35 de la loi.
 
-catégorie de bâtiments A: article 22 alinéas 1 et 2 de la loi;
-catégorie de bâtiments B: article 22 alinéa 3 de la loi.
+## 5.2 Aides financières
 
-Les constructions spéciales devant satisfaire à des exigences plus élevées, par exemple logement pour personnes gravement handicapées, maison d'accueil réservée aux personnes handicapées ou âgées, hôpitaux,
-doivent répondre à des prescriptions qui vont en partie au-delà des qualités
-que requiert la norme SN 521 500.
-2
+###### Art. 27 Aides financières dans le domaine de l’inclusion professionnelle
 
-L'organe de conseil et de consultation informe les collectivités et les privés
-sur les dispositions à prendre en ce qui concerne la construction adaptée
-aux personnes handicapées. Il apporte son appui dans les études de
-construction et de transformation de bâtiments.
-3
+<sup>1</sup> L'aide financière prévue dans le cadre de l'inclusion professionnelle, notamment de la formation, de la réadaptation, de l'emploi dans le secteur privé, du perfectionnement, de la formation continue des personnes en situation de handicap est examinée sur demande de cas en cas par l’office de coordination pour les questions dans le domaine du handicap. Le département émet une directive y relative.
 
-Un organe responsable de la construction adaptée aux personnes handicapées au niveau de l'administration cantonale est désigné par le département. Les communes nomment également leur organe et le signalent au
-Service de l'action sociale, office en faveur des personnes handicapées de
-l'Etat du Valais qui est chargé d'assumer la coordination.
-4
+###### Art. 28 Aides financières aux organisations dans le domaine de la prévention et des mesures d'inclusion
 
-Art. 23
+<sup>1</sup> L'aide financière destinée aux organisations s'occupant de prévention, de mesures d'inclusion et d'entraide est accordée sur demande par l’office de coordination pour les questions dans le domaine du handicap.
 
-Immeuble d'habitation collective
+.
 
-Un bâtiment d'habitation de quatre logements et plus est considéré
-comme immeuble d'habitation collective au sens de l'article 22 alinéa 3 de
-la loi.
-1
+<sup>2</sup> Le montant des aides financières n'excède pas le 80 pour cent des coûts pris en considération.
 
-5
+###### Art. 29 Aides financières pour l’adaptation des logements
 
-850.60
-Art. 24
+<sup>1</sup> Les aides financières concernant l’adaptation des logements pour personnes en situation de handicap selon l'article 19 de la loi ne sont accordées que pour les cas auxquels la loi sur le logement n'est pas applicable.
 
-Institution spécialisée
+<sup>2</sup> Elles sont examinées de cas en cas sur demande par le centre de conseil reconnu par le département et accordée par l’office de coordination pour les questions dans le domaine du handicap.
 
-Les institutions spécialisées offrent des logements ou des locaux de travail conformes aux besoins des personnes handicapées.
-1
+###### Art. 30 Aides financières pour l'hébergement et encadrement à domicile
 
-L'implantation et l'agencement doivent être choisis de manière à faciliter
-l'application des mesures de réadaptation des personnes handicapées,
-l'exercice de leur profession ou leur occupation et permettre une organisation judicieuse de leurs loisirs.
-2
+<sup>1</sup> La demande d'aide pour l'hébergement dans une famille et pour l'encadrement d'une personne en situation de handicap selon l’article 20 de la loi est examinée par l’office de coordination pour des questions dans le domaine du handicap en collaboration avec le service social mandaté par le département. L'aide doit tenir compte des possibilités financières de la personne intéressée. Le montant n’excède pas le 80 pour cent des frais pris en considération. Les détails sont réglés dans une directive du département.
 
-Le travail et l'occupation des personnes handicapées tiennent compte, en
-plus d'un éventuel rendement économique, de l'épanouissement des personnes et du genre de leur handicap.
-3
+###### Art. 31 Aide financière pour l’adaptation des constructions existantes
 
-Les degrés d'autonomie des personnes handicapées déterminent les
-formes de logement et le personnel nécessaire.
-4
+<sup>1</sup> Des aides financières peuvent être accordées pour la suppression des barrières architecturales dans les constructions qui existaient avant le 1<sup>er</sup> janvier 1993.
 
-Les institutions spécialisées sont soumises pour ce qui a trait aux soumissions et adjudications des travaux et de fournitures aux dispositions prévues pour les constructions scolaires.
-5
+<sup>2</sup> Les demandes d’aides financières doivent être adressées à l’office de coordination pour les questions dans le domaine du handicap.
 
-Art. 25 *
+<sup>3</sup> Seuls sont pris en considération les dépenses spéciales occasionnées par la suppression des barrières architecturales pour les mesures inévitables prévues par la norme publiée par la société suisse des ingénieurs et des architectes (SIA 500). Les frais pris en considération sont déterminés par le service en charge de l’immobilier.
 
-…
+<sup>4</sup> Pour les constructions privées, la contribution s’élève à 50 pour cent des frais pris en considération. L’aide accordée aux communes pour la suppression des barrières architecturales est fixée à 30 pour cent des frais pris en considération.
 
-4 Subventions et aides financières
-4.1 Subventions
-Art. 26
+# 6 Droits subjectifs des personnes en situation de handicap
 
-Convention
+###### Art. 32 Aménagements raisonnables
 
-Les conventions prévues à l'article 25 lettre b de la loi, liant à l'Etat les ins titutions spécialisées reconnues d'utilité publique, prévoient notamment leur
-champ d'activité, leurs prestations, celles des personnes handicapées,
-celles de l'Etat et le statut du personnel occupé.
-1
+<sup>1</sup> Le canton, les communes et les organes assumant des tâches publiques cantonales ou communales doivent prendre des aménagements raisonnables pour prévenir les discriminations. Si des aménagements raisonnables apparaissent disproportionnés après examen selon l'article 35d de la loi, ils doivent en tout cas prendre des mesures de substitution appropriées.
 
-Art. 27
+<sup>2</sup> Des prestataires privés de services accessibles au public doivent prendre des aménagements raisonnables dans la mesure du possible. Il faut tenir compte à la fois des dépenses financières par rapport à la taille de l'entreprise du prestataire concerné et de la taille du public cible. Si des aménagements raisonnables apparaissent disproportionnés après examen selon l'article 35d de la loi, ils doivent prendre des mesures de substitution appropriées au cas par cas.
 
-Subvention aux investissements
+###### Art. 33 E-accessibilité et communication
 
-Les demandes de subvention pour l'achat, la construction, l'agrandissement, la rénovation, l'adaptation, la transformation et l'équipement des établissements sont adressées au département.
-1
+<sup>1</sup> Le canton, les communes et les organes assumant des tâches publiques cantonales et communales aménagent conformément aux standards informatiques nationaux et internationaux régissant l'accessibilité des pages Internet, reconnus par la Confédération pour ses propres sites. Ils doivent atteindre le niveau de conformité "AA" requis par ces standards.
 
-Le Conseil d'Etat édicte des directives concernant l'octroi de subventions
-aux investissements. *
-2
+###### Art. 34 Procédure de mise en oeuvre des droits subjectifs
 
-6
+<sup>1</sup> La procédure applicable et la compétence de l'autorité administrative ou du tribunal résulte de la législation spéciale applicable.
 
-850.60
-Art. 28
+###### Art. 35 Droit d’action et de recours des organisations de personnes en situation de handicap
 
-Subvention à l'exploitation
+<sup>1</sup> Les organisations qualifiées pour agir ou pour recourir selon la LHand sont qualifiées pour la mise en œuvre des droits subjectifs basés sur la loi ou la législation spéciale.
 
-En principe, les subventions aux frais d'exploitation sont versées selon les
-modalités fixées dans les mandats de prestations. *
-1
+# 7 Procédure et organisation de l'exécution
 
-Pour les institutions sans mandat de prestations, les subventions aux frais
-d'exploitation sont calculées en fonction du déficit reconnu par l'Etat. Le département approuve annuellement les budgets de ces institutions. *
-2
+###### Art. 36 Bureau pour les droits des personnes en situation de handicap
 
-Art. 29
+<sup>1</sup> Le bureau est l’organe spécialisé en matière des droits des personnes en situation de handicap. Il agit comme un service de conseil et de contact pour toute l’administration et tous les organismes s’occupant du droit à l’égalité des personnes en situation de handicap, ainsi que pour les personnes en situation de handicap et leurs organisations.
 
-Directives
+<sup>2</sup> Le bureau est le point de contact pour toutes les questions et préoccupations concernant l'application de la loi pour tous les destinataires au sens de l'article 35a de la loi, c'est-à-dire notamment pour tous les services de l'administration cantonale, les communes mais aussi les prestataires privés de services accessibles au public tels que les restaurants, les cinémas, les installations de loisirs, les salons de coiffure, les magasins, etc.
 
-Le Conseil d'Etat règle par directives l'attribution de subventions aux frais
-d'exploitation des institutions spécialisées. *
-1
+<sup>3</sup> Dans ses recommandations, le bureau prend en compte la mise en œuvre des droits subjectifs des personnes en situation de handicap, notamment en terme de proportionnalité.
 
-Art. 30
+<sup>4</sup> Le rapport d'activité du bureau à l'attention du département est établi annuellement.
 
-Avances
+###### Art. 37 Commission consultative pour les questions dans le domaine du handicap
 
-Des avances n'excédant pas le 80 pour cent du montant de la subvention
-prévue peuvent être accordées aux institutions sans mandat de prestations
-sur la base des budgets approuvés par le département, en fonction des besoins de trésorerie. *
-1
+<sup>1</sup> Le Conseil d'État détermine pour chaque législature la composition de la commission. Les membres de la commission sont nommés par décision du Conseil d'État.
 
-Art. 31
+<sup>2</sup> Le rapport d'activités de la commission à l’attention du département respectivement du Conseil d'Etat est établi au moins tous les 4 ans à la fin de la législature.
 
-Fonds de roulement et de réserves
+###### Art. 38 Surveillance des institutions du domaine des addictions
 
-L'institution dispose de fonds de roulement et de réserves dont la constitution et le montant sont fixés d'entente avec le département sur la base de
-l'article 32 alinéa 1 de la loi. *
-1
+<sup>1</sup> Le département est également compétent pour les prestations d’hébergement et d’occupation pour les personnes adultes confrontées à un problème d’addictions ainsi que pour la lutte contre la dépendance aux jeux d’argent et aux autres addictions sans substance.
 
-Art. 32
+<sup>2</sup> A cet effet, il conclut des contrats (contrat-cadre et mandats de prestations) avec la fondation "Addiction Valais/Sucht Wallis".
 
-Contrôle des comptes
+<sup>3</sup> La fondation "Addiction Valais/Sucht Wallis" est également chargée de la coordination des différentes institutions engagées dans le canton en matière d’addictions.
 
-Les institutions spécialisées subventionnées sont soumises au contrôle de
-la gestion financière et administrative conformément à la loi sur la gestion
-et le contrôle administratifs et financiers du canton du 24 juin 1980.
-1
+<sup>4</sup> Les institutions du domaine des addictions actives dans les domaines de l’hébergement et de l’occupation sont soumises à la surveillance du département. Les dispositions de la loi et de la présente ordonnance sont également applicables aux institutions du domaine des addictions.
 
-Art. 33
+###### Art. 39 Autorisation d'exploiter
 
-Contribution
+<sup>1</sup> Le département règle dans une directive les détails relatifs à l’octroi d’une autorisation d’exploiter aux institutions d’hébergement et d’occupation des personnes adultes en situation de handicap ou d’addiction, qui sont soumises à la surveillance du département.
 
-Le département notifiera annuellement aux communes leur contribution
-calculée selon les dispositions prévues à l'article 35 de la loi.
-1
+###### Art. 40 Information et coordination
 
-2
+<sup>1</sup> Le département, par le service en charge de l'action sociale et l'office de coordination pour des questions dans le domaine du handicap, est l'organe officiel cantonal d'information et de coordination en matière d'inclusion des personnes en situation de handicap.
 
-…*
+<sup>2</sup> Il collabore pour cela avec les services, offices et institutions concernées.
 
-7
+RCV RO/AGS 2021-159
 
-850.60
-4.2 Aides financières
-Art. 34
+# Tableau des modifications par date de décision
 
-Intégration professionnelle
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 01.12.2021 | 01.01.2022 | Acte législatif | première version | RO/AGS 2021-159 |
 
-L'aide financière prévue notamment dans le cadre de la formation, de la
-réadaptation, de l'emploi dans le secteur privé, du perfectionnement, de la
-formation continue des personnes handicapées est examinée de cas en
-cas.
-1
+# Tableau des modifications par disposition
 
-Art. 35
-
-Prévention et mesures d'intégration
-
-L'aide financière destinée aux organisations s'occupant de prévention, de
-mesures d'intégration et d'entraide est accordée sur demande accompagnée d'un rapport circonstancié.
-1
-
-2
-
-L'aide accordée tiendra compte de la situation financière de l'organisation.
-
-Art. 36
-
-Logement
-
-Les aides financières concernant le logement pour personnes handicapées ne sont accordées que pour les cas auxquels la loi sur le logement du
-30 juin 1988 n'est pas applicable.
-1
-
-Elles sont examinées de cas en cas sur demande préavisée par un service social.
-2
-
-Art. 37
-
-Hébergement et encadrement
-
-La demande d'aide pour l'hébergement dans une famille et pour l'encadrement d'une personne handicapée est examinée par le département en collaboration avec un organe spécialisé. L'aide doit tenir compte de la participation de la personne intéressée.
-1
-
-Art. 38
-
-Adaptation des constructions existantes
-
-Pour les constructions existantes l'aide est prévue pour les mesures indispensables prises selon la norme publiée par le Centre suisse d'études pour
-la rationalisation de la construction (SN 521 500).
-1
-
-L'aide peut être réduite lorsque l'aménagement augmente la valeur de
-rendement de l'immeuble concerné. Elle n'est pas accordée aux sociétés
-organismes dont on peut admettre qu'ils disposent des moyens financiers
-nécessaires.
-2
-
-8
-
-850.60
-Art. 39
-
-Aides financières
-
-Le montant des aides financières n'excède pas le 80 pour cent des frais
-pris en considération et sera fixé par le département.
-1
-
-L'aide aux organisations d'intérêt général, par exemple l'organe de conseil
-et de consultation privé pour la construction adaptée aux personnes handicapées, peut couvrir, si nécessaire, la totalité du déficit.
-2
-
-L'aide apportée aux communes pour la suppression des barrières architecturales est fixée comme suit: taux de base 30 pour cent, taux différentiel
-selon la force financière des communes 30 pour cent.
-3
-
-5 Dispositions finales
-Art. 40
-
-Information et coordination
-
-Le département, par le Service de l'action sociale et l'Office en faveur des
-personnes handicapées, est l'organe officiel cantonal d'information et de
-coordination en matière d'intégration des personnes handicapées.
-1
-
-2
-
-Il collabore pour cela avec les services, offices et institutions concernées.
-
-Art. 41
-
-Entrée en vigueur
-
-La présente ordonnance étant établie par voie de délégation n'est pas
-soumise à la votation populaire. Le Conseil d'Etat en fixe l'entrée en vigueur et prend à cet effet les arrêtés nécessaires.
-1
-
-9
-
-850.60
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-24.06.1992
-
-Entrée en
-vigueur
-01.01.1993
-
-Acte législatif
-
-13.11.1995
-
-01.05.1996
-
-Art. 2a
-
-première
-version
-introduit
-
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-Art. 25
-Art. 27 al. 2
-Art. 28 al. 1
-Art. 28 al. 2
-Art. 29 al. 1
-Art. 30 al. 1
-Art. 31 al. 1
-Art. 33 al. 2
-
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-
-RO/AGS 1992 f 221 | d
-228, 1992 f 356 | d 358
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-
-10
-
-850.60
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-24.06.1992
-
-Entrée en
-vigueur
-01.01.1993
-
-Modification
-
-Source publication
-
-01.05.1996
-
-première
-version
-introduit
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-
-RO/AGS 1992 f 221 | d
-228, 1992 f 356 | d 358
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-BO/Abl. 23/2008
-
-Art. 2a
-
-13.11.1995
-
-Art. 25
-Art. 27 al. 2
-Art. 28 al. 1
-Art. 28 al. 2
-Art. 29 al. 1
-Art. 30 al. 1
-Art. 31 al. 1
-Art. 33 al. 2
-
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-05.03.2008
-
-11
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 01.12.2021 | 01.01.2022 | première version | RO/AGS 2021-159 |
