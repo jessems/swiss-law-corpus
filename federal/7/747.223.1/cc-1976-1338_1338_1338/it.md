@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338"
 title: "Ordinanza del 17 marzo 1976 concernente la navigazione sul lago di Costanza (Regolamento della Navigazione sul lago di Costanza, RNC)"
 short: "RNC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20140101/it/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20140101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 Ordinanza <br>concernente la navigazione sul lago di Costanza
 
-(Regolamento della Navigazione sul lago di Costanza, RNC)**[^1]**
+(Regolamento della Navigazione sul lago di Costanza, RNC)[^1]
 
-del 17 marzo 1976[^2] (Stato 1° gennaio 2014)
+del 17 marzo 1976[^2] (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
 visto l’articolo 56 della legge federale del 3 ottobre 1975[^3] sulla navigazione interna; <br>visto l’articolo 5 della Convenzione del 1° giugno 1973[^4] per la navigazione <br>sul Lago di Costanza; <br>approvando il Regolamento della Navigazione sul lago di Costanza adottato <br>il 13 gennaio 1976 dalla Commissione internazionale della navigazione,
 
-ordina:*[^5]*
+ordina:[^5]
 
 # Parte prima: Norme generali
 
@@ -710,11 +710,11 @@ Il titolare di una licenza di condurre deve:
 
 - a.[^71] aver raggiunto l’età di:
 
-|  | per la licenza della | categoria A: | 18 anni, |
-|---|---|---|---|
-|  |  | categoria B: | 21 anni, |
-|  |  | categoria C: | 21 anni, |
-|  |  | categoria D: | 14 anni. |
+| [tab]per la licenza della | categoria A: | 18 anni, |
+|---|---|---|
+|  | categoria B: | 21 anni, |
+|  | categoria C: | 21 anni, |
+|  | categoria D: | 14 anni; |
 
 - b. essere idoneo a condurre una nave;
 - c. aver superato gli esami prescritti (art. 12.05).
@@ -1110,35 +1110,35 @@ L’ammissione alla prova e al trasferimento può essere usata soltanto:
 
 ###### Art. 16.01 Diritti speciali
 
-Le navi utilizzate a fine statale o per l’idrologia o l’idrografia come anche le navi di salvataggio sono dispensate dall’applicazione delle prescrizioni dei capitoli V a VII, X, XI e XIII a XV nella misura in cui l’adempimento dei loro compiti lo richiede assolutamente. Le navi della polizia, dell’amministrazione delle dogane, della vigilanza della pesca non sono inoltre tenute, nelle condizioni summenzionate, ad applicare le prescrizioni dell’articolo 3.06 purché non ne risulti pregiudizio per la sicurezza della navigazione.
+Le navi utilizzate a fine statale o per l’idrologia o l’idrografia come anche le navi di salvataggio sono dispensate dall’applicazione delle prescrizioni dei capitoli V a VII, X, XI e XIII a XV nella misura in cui l’adempimento dei loro compiti lo richiede assolutamente. Le navi della polizia, dell’Ufficio federale della dogana e della sicurezza dei confini[^122], della vigilanza della pesca non sono inoltre tenute, nelle condizioni summenzionate, ad applicare le prescrizioni dell’articolo 3.06 purché non ne risulti pregiudizio per la sicurezza della navigazione.
 
 ###### Art. 16.02 Eccezioni
 
-<sup>1</sup> L’autorità competente può autorizzare, in singoli casi, deroghe alle prescrizioni degli articoli 3.06, 5.02 capoversi 1, 2, 4 e 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03 capoverso 1 lettera a, 12.04, 13.03 ultima parte del periodo, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 e 14.08, se non ne risulta pregiudizio alla sicurezza e alla fluidità della navigazione e se non vi sono da temere pericoli o intralci che potrebbero essere causati dalla navigazione.[^122]
+<sup>1</sup> L’autorità competente può autorizzare, in singoli casi, deroghe alle prescrizioni degli articoli 3.06, 5.02 capoversi 1, 2, 4 e 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03 capoverso 1 lettera a, 12.04, 13.03 ultima parte del periodo, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 e 14.08, se non ne risulta pregiudizio alla sicurezza e alla fluidità della navigazione e se non vi sono da temere pericoli o intralci che potrebbero essere causati dalla navigazione.[^123]
 
 <sup>2</sup> Se manifestazioni giusta l’articolo 11.05 come anche prove e controlli di novità tecniche nel campo della navigazione sono autorizzate, l’autorità competente può, secondo le condizioni previste al capoverso 1, autorizzare altre eccezioni a prescrizioni della presente ordinanza.
 
-<sup>3</sup> L’autorità competente può, secondo le condizioni del capoverso 1, autorizzare eccezioni alle prescrizioni dell’articolo 13.17 nei casi di navi a motore fuoribordo, di navi il cui numero ammissibile dei passeggeri non superi le 12 persone e di navi passeggeri dotate di nuove tecnologie di propulsione.[^123]
+<sup>3</sup> L’autorità competente può, secondo le condizioni del capoverso 1, autorizzare eccezioni alle prescrizioni dell’articolo 13.17 nei casi di navi a motore fuoribordo, di navi il cui numero ammissibile dei passeggeri non superi le 12 persone e di navi passeggeri dotate di nuove tecnologie di propulsione.[^124]
 
 <sup>4</sup> L’autorità competente può autorizzare eccezioni all’articolo 13.20 se la nave presenta, in ragione della costruzione, una galleggiabilità sufficiente in caso d’avaria.
 
-<sup>5</sup> L’autorità competente può autorizzare, in determinate zone presso la riva, alle condizioni del capoverso 1, l’impiego di natanti da diporto che non soddisfano le prescrizioni del capo XIII, quali le tavole a vela o le tavole ad aquilone.[^124]
+<sup>5</sup> L’autorità competente può autorizzare, in determinate zone presso la riva, alle condizioni del capoverso 1, l’impiego di natanti da diporto che non soddisfano le prescrizioni del capo XIII, quali le tavole a vela o le tavole ad aquilone.[^125]
 
-<sup>6</sup> L’autorità competente può, alle condizioni di cui al capoverso 1, autorizzare eccezioni al divieto di cui all’articolo 8.01 capoverso 1. Prima che tali eccezioni siano autorizzate occorre stabilire, d’intesa con le autorità competenti degli altri Stati rivieraschi del Lago di Costanza, pari condizioni per il trasporto di sostanze o merci pericolose. Questo vale anche se il trasporto è effettuato sul territorio di un unico Stato rivierasco.[^125]
+<sup>6</sup> L’autorità competente può, alle condizioni di cui al capoverso 1, autorizzare eccezioni al divieto di cui all’articolo 8.01 capoverso 1. Prima che tali eccezioni siano autorizzate occorre stabilire, d’intesa con le autorità competenti degli altri Stati rivieraschi del Lago di Costanza, pari condizioni per il trasporto di sostanze o merci pericolose. Questo vale anche se il trasporto è effettuato sul territorio di un unico Stato rivierasco.[^126]
 
 ###### Art. 16.03 Disposizioni transitorie
 
 <sup>1</sup> Le licenze di condurre rilasciate prima dell’entrata in vigore della presente ordinanza permangono valide.
 
-<sup>2</sup> a <sup>6</sup> ... [^126]
+<sup>2</sup> a <sup>6</sup> ... [^127]
 
-###### Art. 16.03a[^127] Disposizioni transitorie concernenti la modifica del 23 ottobre 2013.
+###### Art. 16.03a[^128] Disposizioni transitorie concernenti la modifica del 23 ottobre 2013.
 
 <sup>1</sup> Per l’ottenimento di una licenza ufficiale per la navigazione a mezzo radar o di una licenza equivalente (art. 6.12 cpv. 1 lett. a) si applica un termine transitorio di due anni dall’entrata in vigore della modifica del 23 ottobre 2013.
 
 <sup>2</sup>
 
-In virtù dell’articolo 61 paragrafo 4 comma 2 del regolamento (CE) n. 1272/2008[^128], le miscele[^129] trasportate secondo gli articoli 8.02 e 8.03 e classificate, contrassegnate e imballate in conformità alla direttiva 1999/45/CE[^130] possono essere:
+In virtù dell’articolo 61 paragrafo 4 comma 2 del regolamento (CE) n. 1272/2008[^129], le miscele[^130] trasportate secondo gli articoli 8.02 e 8.03 e classificate, contrassegnate e imballate in conformità alla direttiva 1999/45/CE[^131] possono essere:
 
 - a. immesse sul mercato fino al 1° giugno 2015; e
 - <sup>b.</sup> <sup>trasportate fino al 1° giugno 2017.</sup>
@@ -1160,11 +1160,11 @@ In deroga al capoverso 1, entrano in vigore per le navi che il 31 marzo 1976 era
 - c. gli articoli 13.10 e 13.17, il 1° aprile 1979;
 - d. l’articolo 13.11 seconda frase, il 1° aprile 1981.
 
-# Disposizione finale della modificazione del 4 giugno 1991[^131]
+# Disposizione finale della modificazione del 4 giugno 1991[^132]
 
 La presente modificazione si applica ai veicoli muniti di motori di nave che sono ammessi, per la prima volta, dopo il 1° gennaio 1993 in virtù dell’ordinanza per la navigazione sul lago di Costanza.
 
-# Disposizione finale della modificazione del 23 giugno 1995[^132]
+# Disposizione finale della modificazione del 23 giugno 1995[^133]
 
 I requisiti contenuti nell’articolo 13.20 capoversi 3 e 6 relativi alla spinta idrostatica degli attrezzi di salvataggio si applicano unicamente agli attrezzi di salvataggio su navi ammesse per la prima volta dopo l’entrata in vigore della presente modifica.
 
@@ -1192,7 +1192,7 @@ Allegato A
 
 Allegato B
 
-# Segnaletica dell’idrovia<sup>[^133]</sup>
+# Segnaletica dell’idrovia<sup>[^134]</sup>
 
 Generalità
 
@@ -1416,15 +1416,16 @@ Allegato C
 [^119]: Nuovo testo giusta l’O della Commissione internazionale della navigazione del 16 giu. 2005, approvata dal CF il 2 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5739 6681).
 [^120]: Introdotto dall’O della Commissione internazionale della navigazione del 16 giu. 2005, approvata dal CF il 2 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5739 6681).
 [^121]: Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu. 1995, approvata dal CF il 29 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996 976 984).
-[^122]: Nuovo testo giusta l’O della Commissione internazionale della navigazione del 16 giu. 2005, approvata dal CF il 2 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5739 6681).
-[^123]: Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del 27 giu. 2001, approvata dal CF il 21 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 284 283).
-[^124]: Nuovo testo giusta l’O della Commissione internazionale della navigazione del 16 giu. 2005, approvata dal CF il 2 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5739 6681).
-[^125]: Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 ott. 2003, approvata dal CF il 24 mar. 2004v 1° mag. 2004 (RU 2004 2081 2079).
-[^126]: Abrogati dall’O della Commissione internazionale della navigazione del 16 giu. 2005, approvata dal CF il 2 dic. 2005, con effetto dal 1° gen. 2006 (RU 2005 5739 6681).
-[^127]: Introdotto dalla Dec. della Commissione internazionale della navigazione del 18 apr. 2013, approvata dal CF il 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3659).
-[^128]: Cfr. nota a piè pagina relativa all’art. 0.02 lett. q n. 1.
-[^129]: In Svizzera corrisponde a «preparati».
-[^130]: Cfr. nota a piè pagina relativa all’art. 0.02 lett. q n. 2.
-[^131]: RU 1992 83
-[^132]: RU 1996 976
-[^133]: Per legenda dei colori vedi alla fine del presente all.
+[^122]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^123]: Nuovo testo giusta l’O della Commissione internazionale della navigazione del 16 giu. 2005, approvata dal CF il 2 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5739 6681).
+[^124]: Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del 27 giu. 2001, approvata dal CF il 21 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 284 283).
+[^125]: Nuovo testo giusta l’O della Commissione internazionale della navigazione del 16 giu. 2005, approvata dal CF il 2 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5739 6681).
+[^126]: Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 ott. 2003, approvata dal CF il 24 mar. 2004v 1° mag. 2004 (RU 2004 2081 2079).
+[^127]: Abrogati dall’O della Commissione internazionale della navigazione del 16 giu. 2005, approvata dal CF il 2 dic. 2005, con effetto dal 1° gen. 2006 (RU 2005 5739 6681).
+[^128]: Introdotto dalla Dec. della Commissione internazionale della navigazione del 18 apr. 2013, approvata dal CF il 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3659).
+[^129]: Cfr. nota a piè pagina relativa all’art. 0.02 lett. q n. 1.
+[^130]: In Svizzera corrisponde a «preparati».
+[^131]: Cfr. nota a piè pagina relativa all’art. 0.02 lett. q n. 2.
+[^132]: RU 1992 83
+[^133]: RU 1996 976
+[^134]: Per legenda dei colori vedi alla fine del presente all.

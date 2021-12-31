@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338"
 title: "Ordonnance du 17 mars 1976 concernant la navigation sur le lac de Constance (Règlement de la Navigation sur le lac de Constance, RNC)"
 short: "RNC"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20140101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 Ordonnance <br>concernant la navigation sur le lac de Constance
 
-(Règlement de la Navigation sur le lac de Constance, RNC)**[^1]**
+(Règlement de la Navigation sur le lac de Constance, RNC)[^1]
 
-du 17 mars 1976[^2] (Etat le 1<sup>er</sup> janvier 2014)
+du 17 mars 1976[^2] (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
 vu l’art. 56 de la loi fédérale du 3 octobre 1975 sur la navigation intérieure[^3], <br>vu l’art. 5 de la Convention du 1<sup>er</sup> juin 1973 relative à la navigation sur le lac <br>de Constance[^4], <br>et approuvant le Règlement de la navigation sur le Lac de Constance adopté <br>le 13 janvier 1976 par la Commission internationale de la navigation sur le Lac <br>de Constance,
 
-arrête:*[^5]*
+arrête:[^5]
 
 # Première partie: Prescriptions générales
 
@@ -79,7 +79,7 @@ Dans la présente ordonnance:
 
 <sup>2</sup> Sans préjudice des prescriptions concernant le permis de conduire, le conducteur d’un bâtiment motorisé doit être âgé de 14 ans au moins.
 
-<sup>3</sup> Lorsque le bateau est en route, le conducteur doit être à bord. Il est responsable de l’observation des prescriptions de la présente ordonnance à bord de son bâtiment. A bord des engins flottants en travail, le maître de l’engin peut remplacer le conducteur. Le maître de l’engin n’est pas tenu d’être titulaire d’un permis de conduire.
+<sup>3</sup> Lorsque le bateau est en route, le conducteur doit être à bord. Il est responsable de l’observation des prescriptions de la présente ordonnance à bord de son bâtiment. Àbord des engins flottants en travail, le maître de l’engin peut remplacer le conducteur. Le maître de l’engin n’est pas tenu d’être titulaire d’un permis de conduire.
 
 <sup>4</sup> Les bâtiments remorqués ou menés à couple ne doivent être placés sous l’autorité d’un conducteur que lorsque le conducteur du bâtiment assurant la propulsion du convoi ou de l’ensemble l’exige. Dans le cas contraire, il doit en même temps assumer les devoirs du conducteur manquant.
 
@@ -316,7 +316,7 @@ Sous réserve des autres signaux sonores, prescrits par la présente ordonnance,
 
 Par temps bouché, les ports et débarcadères peuvent émettre les signaux sonores suivants:
 
-- a. deux sons brefs, répétés trois fois par minute par un avertisseur sonore approprié; ou
+- a. deux sons brefs, répétés trois fois par minute par un avertisseur sonore approprié, ou
 - b. des volées continues de cloches.
 
 ###### Art. 4.04 Signaux sonores interdits
@@ -429,7 +429,7 @@ Les bâtiments qui doivent s’écarter d’autres bâtiments doivent leur laiss
 
 <sup>1</sup> Les bâtiments motorisés, à l’exception de ceux qui sont propulsés électriquement avec une puissance ne dépassant pas 2 kW, ne doivent naviguer à moins de 300 m des rives ou des roseaux s’étendant devant les rives (zone côtière) que pour accoster, partir ou stationner.[^44] En pareil cas, ils doivent, sauf s’il s’agit de bâtiments prioritaires et de convois remorqués, choisir la route la plus courte et naviguer à une vitesse ne dépassant pas 10 km/h. Lorsque, dans des passages étroits, les zones côtières se touchent ou chevauchent, les bâtiments visés à la première phrase ci-dessus peuvent naviguer au milieu de la voie navigable à une vitesse ne dépassant pas 10 km/h; si des hauts-fonds ne permettent pas d’observer cette prescription, ils doivent se tenir à la plus grande distance possible de la rive.
 
-<sup>2</sup> A l’exception de la limitation de vitesse, les dispositions du al. 1 ne s’appliquent pas aux bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1.
+<sup>2</sup> Àl’exception de la limitation de vitesse, les dispositions du al. 1 ne s’appliquent pas aux bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1.
 
 <sup>3</sup> Il est interdit de naviguer dans les champs de végétation aquatique tels que roseaux, nénuphars ou joncs. Si les circonstances locales ne s’y opposent pas (p. ex. entrées de ports ou passages étroits), il faut observer une distance minimale de 25 m.[^45] Cette disposition ne s’applique pas aux bâtiments de pêche professionnelle.[^46]
 
@@ -439,7 +439,7 @@ Les bâtiments qui doivent s’écarter d’autres bâtiments doivent leur laiss
 
 Le radar peut être utilisé comme moyen auxiliaire de navigation lorsque:
 
-- a. le conducteur est en possession d’un permis officiel de naviguer au radar ou d’un permis équivalent établi par un Etat riverain du lac de Constance;
+- a. le conducteur est en possession d’un permis officiel de naviguer au radar ou d’un permis équivalent établi par un État riverain du lac de Constance;
 - b. une deuxième personne se trouve à la timonerie et que cette personne est suffisamment familière de la navigation au radar, et que
 - c. le bâtiment est équipé d’un dispositif de radio téléphonie conformément à l’art. 13.21.
 
@@ -514,7 +514,7 @@ L’art. 8.01 ne s’applique pas à l’acheminement de substances pouvant poll
 
 ###### Art. 8.03[^57] Exceptions pour l’acheminement de marchandises dangereuses<br>à ne pas traiter comme substances pouvant polluer les eaux
 
-A condition qu’il ne s’agisse pas de substances pouvant polluer les aux et que leur acheminement se fasse par des véhicules automoteurs sur un ferry-boat admis à cet effet, l’art. 8.01 ne s’applique pas à l’acheminement des marchandises dangereuses au sens des sous-sections:
+Àcondition qu’il ne s’agisse pas de substances pouvant polluer les aux et que leur acheminement se fasse par des véhicules automoteurs sur un ferry-boat admis à cet effet, l’art. 8.01 ne s’applique pas à l’acheminement des marchandises dangereuses au sens des sous-sections:
 
 - a. 1.1.3.1, let. b, c et e, annexe A, ADR[^58];
 - b. 1.1.3.2, let. a, b, d, e et f, annexe A, ADR; et
@@ -716,7 +716,7 @@ Le titulaire d’un permis de conduire doit:
 |  | 21 ans révolus pour les bâtiments de la catégorie C |
 |  | 14 ans révolus pour les bâtiments de la catégorie D; |
 
-- b. Etre apte à conduire un bâtiment;
+- b. Être apte à conduire un bâtiment;
 - c. Avoir subi les examens prescrits (art. 12.05).
 
 <sup>2</sup> Les conditions d’aptitude requises selon l’al. 1, let. b, sont remplies lorsque le candidat a des aptitudes physiques et psychiques suffisantes et que son comportement antérieur permet de présumer qu’il observera les prescriptions et qu’il aura égard aux autres navigateurs. Si des doutes subsistent quant à son aptitude physique ou psychique, il est possible de demander un certificat médical. Les candidats au permis B doivent présente un certificat médical.[^72]
@@ -747,7 +747,7 @@ Le requérant d’un permis de conduire doit prouver son aptitude par un examen 
 - c. habileté à conduire un bâtiment;
 - d. connaissance de la voie navigable pour les requérants d’un permis des catégories B et C.
 
-<sup>2</sup> Les titulaires d’un certificat de capacité officiel établi par un Etat riverain du lac de Constance sont dispensés de l’examen pratique visé à l’al. 1, let. c, pour les permis de conduire visés à l’art. 12.02.[^73]
+<sup>2</sup> Les titulaires d’un certificat de capacité officiel établi par un État riverain du lac de Constance sont dispensés de l’examen pratique visé à l’al. 1, let. c, pour les permis de conduire visés à l’art. 12.02.[^73]
 
 ###### Art. 12.06 Contenu du permis de conduire
 
@@ -765,7 +765,7 @@ Le permis de conduire doit contenir au moins les indications suivantes:
 
 ###### Art. 12.07[^75] Changement de résidence habituelle
 
-Lorsque le titulaire d’un permis de conduire change de résidence habituelle pour aller d’un Etat riverain du lac de Constance dans un autre Etat riverain ou d’un Etat non riverain dans un Etat riverain autre que celui qui a délivré le permis de conduire, il doit faire actualiser son permis de conduire auprès de l’autorité compétente, selon le droit national.
+Lorsque le titulaire d’un permis de conduire change de résidence habituelle pour aller d’un État riverain du lac de Constance dans un autre État riverain ou d’un État non riverain dans un État riverain autre que celui qui a délivré le permis de conduire, il doit faire actualiser son permis de conduire auprès de l’autorité compétente, selon le droit national.
 
 ###### Art. 12.08[^76] Retrait et limitation du permis de conduire
 
@@ -773,7 +773,7 @@ Le permis de conduire peut être retiré ou limité si les conditions d’octroi
 
 ###### Art. 12.09[^77] Reconnaissance d’autres permis de conduire
 
-Si le conducteur d’un bateau de plaisance est titulaire d’un certificat de capacité officiel établi dans un Etat riverain du lac de Constance mais non valable pour ce lac, ou du certificat international visé dans la Résolution ECE N<sup>o</sup> 40 TRANS/SC.3/147[^78], le certificat de capacité et le certificat international sont néanmoins reconnus comme permis de conduire au sens de l’art. 12.02 pour 30 jours au total pendant une période d’une année civile. Les jours pour lesquels la reconnaissance est valable doivent être certifiés par une attestation de l’autorité compétente.
+Si le conducteur d’un bateau de plaisance est titulaire d’un certificat de capacité officiel établi dans un État riverain du lac de Constance mais non valable pour ce lac, ou du certificat international visé dans la Résolution ECE N<sup>o</sup> 40 TRANS/SC.3/147[^78], le certificat de capacité et le certificat international sont néanmoins reconnus comme permis de conduire au sens de l’art. 12.02 pour 30 jours au total pendant une période d’une année civile. Les jours pour lesquels la reconnaissance est valable doivent être certifiés par une attestation de l’autorité compétente.
 
 ###### Art. 12.10 Permis de conduire pour le Rhin
 
@@ -843,7 +843,7 @@ Les appareils radar doivent être d’un type admis par l’autorité compétent
 
 Les moteurs utilisant un mélange de carburant et de lubrifiant ne doivent être mis en service que lorsque le carburant ne contient pas plus de 2 pour cent d’huile (mélange 1:50) …[^87]
 
-###### Art. 13.11a[^88] Emissions de gaz d’échappement
+###### Art. 13.11a[^88] Émissions de gaz d’échappement
 
 <sup>1</sup> L’annexe C de la présente ordonnance contient les prescriptions sur les gaz d’échappement des moteurs de bateaux.
 
@@ -855,11 +855,11 @@ Les moteurs utilisant un mélange de carburant et de lubrifiant ne doivent être
 
 <sup>5</sup> Lors de l’admission selon l’article 14.01, il faut démontrer que les prescriptions de l’annexe C relatives à la construction et les valeurs-limites sont respectées. Cette preuve sera fournie par la présentation d’un certificat d’expertise de type concernant les gaz d’échappement, délivré selon l’annexe C par l’autorité compétente et indiquant le moteur considéré et elle prendra la forme d’une attestation du titulaire dudit certificat.[^89] Ce certificat est octroyé sur la base d’un contrôle des gaz d’échappement selon ladite annexe. Les prescriptions relatives à la construction, à l’exploitation, aux gaz d’échappement et aux contrôles ultérieurs, ainsi que les appareils de contrôle, découlant d’autres dispositions, limitant de manière au moins aussi sévère ou mesurant avec au moins autant de précision les émissions de gaz et de vapeurs, assurant un même niveau de protection et permettant d’atteindre les mêmes objectifs, peuvent également être reconnus par le Service d’homologation.
 
-<sup>6</sup> Les expertises de type conformes à la Directive 1999/96/CE du Parlement européen et du Conseil du 13 décembre 1999, concernant le rapprochement des dispositions législatives, réglementaires et administratives des Etats membres relatives aux mesures contre l’émission de substances polluantes à l’état gazeux et de particules polluantes provenant de moteurs à allumage commandé au gaz naturel ou au gaz liquéfié et concernant la modification de la directive 88/77/CE du Conseil sont reconnues. Les expertises de type pour les moteurs diesel conformément à la directive 2003/44/CE du Parlement européen et du Conseil du 16 juin 2003 modifiant la directive 94/25/CE concernant le rapprochement des dispositions législatives, réglementaires et administratives des Etats membres relatives aux bateaux de plaisance sont reconnues, compte tenu des émissions de masses absolues (annexe C, n° 3.2.2 et 3.3.2). Les autres expertises de type équivalentes sont reconnues. Si un moteur a déjà passé une expertise de ce genre, les dispositions des règlements servant de base à ces expertises de type s’appliquent pour la demande, le marquage du moteur, le certificat d’expertise de type de gaz d’échappement et la procédure d’examen de la production.[^90]
+<sup>6</sup> Les expertises de type conformes à la Directive 1999/96/CE du Parlement européen et du Conseil du 13 décembre 1999, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives aux mesures contre l’émission de substances polluantes à l’état gazeux et de particules polluantes provenant de moteurs à allumage commandé au gaz naturel ou au gaz liquéfié et concernant la modification de la directive 88/77/CE du Conseil sont reconnues. Les expertises de type pour les moteurs diesel conformément à la directive 2003/44/CE du Parlement européen et du Conseil du 16 juin 2003 modifiant la directive 94/25/CE concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives aux bateaux de plaisance sont reconnues, compte tenu des émissions de masses absolues (annexe C, n° 3.2.2 et 3.3.2). Les autres expertises de type équivalentes sont reconnues. Si un moteur a déjà passé une expertise de ce genre, les dispositions des règlements servant de base à ces expertises de type s’appliquent pour la demande, le marquage du moteur, le certificat d’expertise de type de gaz d’échappement et la procédure d’examen de la production.[^90]
 
 <sup>7</sup> Lors du contrôle subséquent ou périodique, du contrôle spécial ou du contrôle d’office visés par l’annexe C, les moteurs à allumage commandé et les moteurs à allumage par compression doivent être soumis à un examen externe; pour les moteurs à allumage commandé, il faudra en outre mesurer, à l’aide d’appareils certifiés et étalonnés, les concentrations de monoxyde de carbone, d’hydrocarbures et de dioxyde de carbone contenues dans les gaz d’échappement, ainsi que le régime du moteur. La mesure doit être effectuée sur le véhicule arrêté, moteur chaud tournant au ralenti. Les valeurs de référence inscrites sur le certificat d’expertise de type ne doivent pas être dépassées lors du contrôle périodique, spécial ou d’office prévu par l’annexe C. La vérification de tous les systèmes présentant de l’importance pour les gaz d’échappement peut être exigée pour les moteurs à allumage commandé et les moteurs à allumage par compression. Lorsque des éléments de construction pertinents pour ces gaz sont plombés et qu’on dispose d’une attestation certifiant que les travaux d’entretien nécessaires ont été effectués, il est possible de renoncer à contrôler ces éléments de construction. Le résultat du contrôle doit être confirmé par écrit à l’autorité.[^91]
 
-###### Art. 13.11b[^92] Echange des moteurs
+###### Art. 13.11b[^92] Échange des moteurs
 
 <sup>1</sup> Les véhicules selon l’art. 13.11*a*, al. 2, ne peuvent désormais être équipés que de moteurs (moteurs de remplacement) qui atteignent au moins les valeurs limites du degré 1 des prescriptions sur les gaz d’échappement.
 
@@ -878,14 +878,14 @@ Les bâtiments à moteur à allumage commandé ou diesel qui ont été mis en ci
 Sont considérés comme moyens adéquats pour limiter l’émission de particules:
 
 - a. un système pour lequel il a été prouvé selon le programme de l’UN/ECE concernant la mesure de particules (PMP)[^95] dans les cycles déterminants pour les bateaux conformément à la norme EN ISO 8178-4:1996 (Moteurs alternatifs à combustion interne – Mesurage des émissions de gaz d’échappement – Partie 4: Cycles d’essai en régime permanent pour différentes applications des moteurs)[^96] que la valeur-limite du nombre de particules solides d’un diamètre de 23 m, et plus, à savoir 1×10<sup>12</sup> kWh<sup>-1</sup>, est respecté;
-- b. un système de filtres à particules satisfaisant à la liste des filtres à particules de la société autrichienne d’assurance accidents (AUVA), de la coopérative allemande de professionnels de la construction (BGBau), de l’Office fédéral suisse de l’environnement et de la SUVA[^97]; ou
+- b. un système de filtres à particules satisfaisant à la liste des filtres à particules de la société autrichienne d’assurance accidents (AUVA), de la coopérative allemande de professionnels de la construction (BGBau), de l’Office fédéral suisse de l’environnement et de la SUVA[^97], ou
 - c. des filtres équivalents en ce qui concerne les émissions de particules.
 
 <sup>3</sup>
 
 Les al. 1 et 2 sont applicables aux bâtiments:
 
-- a. mis en circulation après le 1<sup>er</sup> janvier 2015 dans le champ d’application (art. 0.01) de la présente ordonnance; ou
+- a. mis en circulation après le 1<sup>er</sup> janvier 2015 dans le champ d’application (art. 0.01) de la présente ordonnance, ou
 - b. admis avant le 1<sup>er</sup> janvier 2014 dans le champ d’application (art. 0.01) de la présente ordonnance (art. 0.01) et équipés après le 1<sup>er</sup> janvier 2015 d’un ou de plusieurs moteurs à allumage par compression neufs destinés à la propulsion (remotorisation), à condition que ces mesures de limitation des émissions de particules soient réalisables techniquement et supportables économiquement lors d’une remotorisation.
 
 ###### Art. 13.12 Tuyaux d’échappement
@@ -922,7 +922,7 @@ Les moteurs qui utilisent du carburant ayant un point d’éclair jusqu’à 55�
 
 La puissance totale des moteurs des bâtiments de plaisance doit correspondre à la construction de ceux-ci.
 
-###### Art. 13.19[^101] Equipement minimum des bâtiments
+###### Art. 13.19[^101] Équipement minimum des bâtiments
 
 <sup>1</sup> Les bâtiments doivent être pourvus des appareils optiques et acoustiques nécessaires à l’émission des signaux prescrits dans la deuxième partie de la présente ordonnance.
 
@@ -934,7 +934,7 @@ Doivent être munis d’extincteurs ou d’installations de protection contre l�
 - b. les bâtiments ayant des moteurs intérieurs dont la puissance dépasse 4,4 kW, et
 - c. les bâtiments ayant des moteurs hors-bord dont la puissance dépasse 7,4 kW.[^102]
 
-<sup>3</sup> A l’exception des bateaux à rames et des bateaux à voile sans ballast fixe et dont la puissance du moteur n’excède pas 4,4 kW, tout bâtiment doit être équipé d’un dispositif d’ancrage d’une tenue suffisante.[^103]
+<sup>3</sup> Àl’exception des bateaux à rames et des bateaux à voile sans ballast fixe et dont la puissance du moteur n’excède pas 4,4 kW, tout bâtiment doit être équipé d’un dispositif d’ancrage d’une tenue suffisante.[^103]
 
 <sup>4</sup>
 
@@ -954,7 +954,7 @@ Les bâtiments à passagers et les bâtiments à marchandises motorisés doivent
 
 <sup>1</sup> L’autorité compétente fixe le genre et le nombre des engins de sauvetage dont doivent disposer les bâtiments à passagers.[^104]
 
-<sup>2</sup> A bord des bâtiments à passagers et à marchandises et des engins flottants, une bouée de sauvetage au moins doit être disponible en un endroit approprié et aisément accessible. A bord des bâtiments pouvant recevoir plus de 100 passagers, il doit y avoir au moins une bouée de sauvetage de plus pour chaque groupe de 100 personnes.
+<sup>2</sup> Àbord des bâtiments à passagers et à marchandises et des engins flottants, une bouée de sauvetage au moins doit être disponible en un endroit approprié et aisément accessible. Àbord des bâtiments pouvant recevoir plus de 100 passagers, il doit y avoir au moins une bouée de sauvetage de plus pour chaque groupe de 100 personnes.
 
 <sup>3</sup>
 
@@ -987,7 +987,7 @@ Les bâtiments suivants doivent être équipés d’un dispositif de radiotélé
 - a. bâtiments à passagers admis au transport de plus de 12 passagers;
 - b. bâtiments à marchandises d’une longueur de plus de 20 m;
 - c. bâtiments équipés d’un radar (art. 6.12);
-- d. bâtiments utilisés pour des fins de l’Etat ou les besoins de l’hydrologie;
+- d. bâtiments utilisés pour des fins de l’État ou les besoins de l’hydrologie;
 - e. bâtiments destinés au sauvetage.
 
 <sup>2</sup> Les exigences auxquelles doivent satisfaire les installations radio visées à l’al. 1 et l’utilisation du spectre des fréquences sont définies selon les prescriptions nationales.
@@ -1013,7 +1013,7 @@ Les bâtiments suivants doivent être équipés d’un dispositif de radiotélé
 Les bâtiments suivants ne sont pas admis:
 
 - a. bâtiments qui, par leur construction, leur mode d’exploitation et leur aménagement, sont essentiellement destinés à l’habitation (par ex. bateaux-maisons ou bateaux d’habitation);
-- b. bâtiments amphibie; et
+- b. bâtiments amphibie, et
 - c. bâtiments motorisés dont la coque selon la norme EN ISO 8666:2002[^113] mesure moins de 2,5 m.[^114]
 
 ###### Art. 14.02 Contenu du document d’admission
@@ -1070,7 +1070,7 @@ L’autorité compétente peut retirer le document d’admission lorsque le bât
 
 <sup>1</sup> Le propriétaire ou les personnes pouvant disposer du bâtiment doivent annoncer dans les deux semaines à l’autorité qui a délivré le document d’admission tout fait exigeant une modification de celui-ci.
 
-<sup>2</sup> Lorsque le lieu de stationnement habituel d’un bâtiment ou, si le bâtiment n’a pas de lieu de stationnement habituel dans un Etat riverain du lac de Constance, lorsque la résidence habituelle du propriétaire ou des personnes pouvant disposer du bâtiment, est déplacé dans la circonscription d’une autre autorité compétente, la demande d’établissement d’un nouveau document doit être présentée à cette autorité dans un délai de deux mois, en même temps que l’ancien document d’admission. Le document d’admission peut alors être délivré sans inspection du bâtiment. Il faut en l’occurrence fixer le moment de la prochaine inspection périodique.
+<sup>2</sup> Lorsque le lieu de stationnement habituel d’un bâtiment ou, si le bâtiment n’a pas de lieu de stationnement habituel dans un État riverain du lac de Constance, lorsque la résidence habituelle du propriétaire ou des personnes pouvant disposer du bâtiment, est déplacé dans la circonscription d’une autre autorité compétente, la demande d’établissement d’un nouveau document doit être présentée à cette autorité dans un délai de deux mois, en même temps que l’ancien document d’admission. Le document d’admission peut alors être délivré sans inspection du bâtiment. Il faut en l’occurrence fixer le moment de la prochaine inspection périodique.
 
 <sup>3</sup> Lorsqu’un bâtiment est vendu, le vendeur doit annoncer, dans un délai de deux semaines, l’adresse de l’acheteur et le futur lieu de stationnement habituel du bâtiment à l’autorité qui a établi le document d’admission.
 
@@ -1098,9 +1098,9 @@ L’admission à l’essai et au transfert ne doit être utilisée que:
 
 <sup>4</sup> Le titulaire du document d’admission doit tenir suffisamment compte des dangers accrus liés aux courses d’essai et de transfert.
 
-## Chapitre XV: Equipage
+## Chapitre XV: Équipage
 
-###### Art. 15.01 Equipage
+###### Art. 15.01 Équipage
 
 <sup>1</sup> L’équipage de tout bâtiment doit être suffisamment nombreux et qualifié pour assurer la sécurité des personnes se trouvant à bord, de la navigation en général et des autres usagers de la voie navigable.
 
@@ -1110,37 +1110,37 @@ L’admission à l’essai et au transfert ne doit être utilisée que:
 
 ###### Art. 16.01 Droits particuliers
 
-Les bâtiments utilisés pour des fins de l’Etat ou les besoins de l’hydrologie et de l’hydrographie, ainsi que les bâtiments de sauvetage sont dispensés d’appliquer les prescriptions de chap. V à VII, X, XI et XIII à XV dans la mesure où l’accomplissement de leurs tâches l’exige absolument. Les bâtiments de la police, de l’administration des douanes et de la surveillance de la pêche ne sont, en outre, pas tenus, dans les conditions mentionnées ci-dessus, d’appliquer les prescriptions de l’art. 3.06 à condition qu’il n’en résulte pas une atteinte à la sécurité de la navigation.
+Les bâtiments utilisés pour des fins de l’État ou les besoins de l’hydrologie et de l’hydrographie, ainsi que les bâtiments de sauvetage sont dispensés d’appliquer les prescriptions de chap. V à VII, X, XI et XIII à XV dans la mesure où l’accomplissement de leurs tâches l’exige absolument. Les bâtiments de la police, de l’Office fédéral de la douane et de la sécurité des frontières[^122] et de la surveillance de la pêche ne sont, en outre, pas tenus, dans les conditions mentionnées ci-dessus, d’appliquer les prescriptions de l’art. 3.06 à condition qu’il n’en résulte pas une atteinte à la sécurité de la navigation.
 
 ###### Art. 16.02 Exceptions
 
-<sup>1</sup> L’autorité compétente peut, dans des cas particuliers, autoriser des dérogations aux prescriptions des art. 3.06, 5.02, al. 1, 2, 4 et 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03, al. 1, let. a, 12.04, 13.03, dernière phrase, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 et 14.08 s’il n’en résulte aucune atteinte à la sécurité et à la fluidité de la navigation et qu’il n’y a pas lieu de craindre des dangers ou des désavantages qui pourraient être dus à la navigation.[^122]
+<sup>1</sup> L’autorité compétente peut, dans des cas particuliers, autoriser des dérogations aux prescriptions des art. 3.06, 5.02, al. 1, 2, 4 et 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03, al. 1, let. a, 12.04, 13.03, dernière phrase, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 et 14.08 s’il n’en résulte aucune atteinte à la sécurité et à la fluidité de la navigation et qu’il n’y a pas lieu de craindre des dangers ou des désavantages qui pourraient être dus à la navigation.[^123]
 
 <sup>2</sup> Lorsque des manifestations selon l’art. 11.05, ainsi que des essais et contrôles de nouveautés techniques dans le domaine de la navigation sont autorisés, l’autorité compétente peut, sous les conditions prévues au al. 1, autoriser d’autres exceptions à des prescriptions de la présente ordonnance.
 
-<sup>3</sup> L’autorité compétente peut autoriser des dérogations aux prescriptions de l’art. 13.17, sous les conditions prévues à l’al. 1, pour les bâtiments à moteur hors-bord, pour les bâtiments autorisés à transporter 12 passagers au plus et pour les bateaux à passagers dotés de nouvelles technologies de propulsion.[^123]
+<sup>3</sup> L’autorité compétente peut autoriser des dérogations aux prescriptions de l’art. 13.17, sous les conditions prévues à l’al. 1, pour les bâtiments à moteur hors-bord, pour les bâtiments autorisés à transporter 12 passagers au plus et pour les bateaux à passagers dotés de nouvelles technologies de propulsion.[^124]
 
 <sup>4</sup> L’autorité compétente peut autoriser des exceptions à l’art. 13.20 lorsque le bâtiment présente, en raison de sa construction, une flottabilité suffisante en cas d’avarie.
 
-<sup>5</sup> L’autorité compétente peut autoriser, dans certaines zones situées près de la rive, aux conditions prévues à l’al. 1, utilisation de bâtiments de plaisance, tels que les planches à voile ou les kitesurfs, qui ne répondent pas aux prescriptions du chap. XIII.[^124]
+<sup>5</sup> L’autorité compétente peut autoriser, dans certaines zones situées près de la rive, aux conditions prévues à l’al. 1, utilisation de bâtiments de plaisance, tels que les planches à voile ou les kitesurfs, qui ne répondent pas aux prescriptions du chap. XIII.[^125]
 
-<sup>6</sup> Si les conditions mentionnées à l’al. 1 sont réalisées, l’autorité compétente peut autoriser des exceptions à l’interdiction de l’art. 8.01 al. 1. Avant de le faire, elle doit en informer les autres Etats riverains du lac de Constance et fixer, en accord avec les autorités compétentes des autres Etats riverains du lac de Constance, les mêmes conditions pour le transport des substances ou des marchandises, ceci même si le transport n’a lieu que dans un seul Etat riverain.[^125]
+<sup>6</sup> Si les conditions mentionnées à l’al. 1 sont réalisées, l’autorité compétente peut autoriser des exceptions à l’interdiction de l’art. 8.01 al. 1. Avant de le faire, elle doit en informer les autres États riverains du lac de Constance et fixer, en accord avec les autorités compétentes des autres États riverains du lac de Constance, les mêmes conditions pour le transport des substances ou des marchandises, ceci même si le transport n’a lieu que dans un seul État riverain.[^126]
 
 ###### Art. 16.03 Dispositions transitoires
 
 <sup>1</sup> Les permis de conduire délivrés avant l’entrée en vigueur de la présente ordonnance restent valables.
 
-<sup>2</sup> à <sup>6</sup> …[^126]
+<sup>2</sup> à <sup>6</sup> …[^127]
 
-###### Art. 16.03a[^127] Dispositions transitoires de la modification du 23 octobre 2013
+###### Art. 16.03a[^128] Dispositions transitoires de la modification du 23 octobre 2013
 
 <sup>1</sup> Un délai de transition de deux ans est fixé à partir de l’entrée en vigueur de la présente modification pour l’obtention du permis officiel de naviguer au radar ou d’un permis équivalent (art. 6.12, al. 1, let. a).
 
 <sup>2</sup>
 
-Vu l’art. 61, par. 4, al. 2, du règlement (CE) n<sup>o</sup> 1272/2008[^128], les mélanges[^129] à acheminer conformément aux art. 8.02 et 8.03 et qui sont classés, marqués et emballés conformément à la directive 1999/45/CE[^130] peuvent être:
+Vu l’art. 61, par. 4, al. 2, du règlement (CE) n<sup>o</sup> 1272/2008[^129], les mélanges[^130] à acheminer conformément aux art. 8.02 et 8.03 et qui sont classés, marqués et emballés conformément à la directive 1999/45/CE[^131] peuvent être:
 
-- a. mis sur le marché jusqu’au 1<sup>er</sup> juin 2015; et
+- a. mis sur le marché jusqu’au 1<sup>er</sup> juin 2015, et
 - b. acheminés jusqu’au 1<sup>er</sup> juin 2017.
 
 <sup>3</sup> Un délai de transition de trois ans à partir de l’entrée en vigueur de la présente modification est fixé en vue du remplacement des engins de sauvetage qui ne satisfont pas aux dispositions de l’art. 13.20 dans la version modifiée.
@@ -1160,11 +1160,11 @@ En dérogation au al. 1, entrent en vigueur, pour les bâtiments qui, le 31 mars
 - c. les art. 13.10 et 13.17, le 1<sup>er</sup> avril 1979;
 - d. l’art. 3.11 , 2<sup>e</sup> phrase, le 1<sup>er</sup> avril 1981.
 
-# Disposition finale de la modification du 4 juin 1991[^131]
+# Disposition finale de la modification du 4 juin 1991[^132]
 
 La présente modification s’applique aux véhicules munis de moteurs de bateaux qui, pour la première fois, sont admis après le 1<sup>er</sup> janvier 1993 en vertu de l’ordonnance concernant la navigation sur le lac de Constance.
 
-# Disposition finale de la modification du 23 juin 1995[^132]
+# Disposition finale de la modification du 23 juin 1995[^133]
 
 L’exigence concernant la poussée hydrostatique des engins de sauvetage, qui figure à l’art. 13.20, al. 3 et 6, ne s’applique qu’aux engins de sauvetage et aux véhicules qui sont immatriculés pour la première fois après l’entrée en vigueur de la présente modification.
 
@@ -1192,11 +1192,11 @@ Annexe A
 
 Annexe B
 
-# Signalisation de la voie navigable<sup>[^133]</sup>
+# Signalisation de la voie navigable<sup>[^134]</sup>
 
 Généralités
 
-- 1. A l’exception des bouées jaunes selon lettre G, les signaux doivent être constitués de manière à présenter la forme prévue à l’annexe. Leurs dimensions doivent être telles que la longueur du côté le plus petit, respectivement leur diamètre soit de 0,80 m au moins.
+- 1. Àl’exception des bouées jaunes selon lettre G, les signaux doivent être constitués de manière à présenter la forme prévue à l’annexe. Leurs dimensions doivent être telles que la longueur du côté le plus petit, respectivement leur diamètre soit de 0,80 m au moins.
 - 2. Lorsque le revers d’un signal ne porte pas d’indication, il est peint en couleur blanche.
 - 3. Les signaux peuvent être éclairés de nuit.
 
@@ -1217,7 +1217,7 @@ Généralités
 | A.9 | Interdiction de naviguer en dehors des <br>limites indiquées | [Bild] |
 | A.10 | [tab]Interdiction du ski nautique | [Bild] |
 | A.11 | [tab]Interdiction des planches à voile | [Bild] |
-| A.12 | Interdiction des voiliers | [Bild] |
+| A.12 | [tab]Interdiction des voiliers | [Bild] |
 
 ## B. Signaux d’obligation
 
@@ -1300,7 +1300,7 @@ Les signaux principaux peuvent être complétés par des panneaux, cartouches ou
 
 Annexe C
 
-# Prescriptions sur les gaz d’échappement[^134]
+# Prescriptions sur les gaz d’échappement[^135]
 
 [^1]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
 [^2]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
@@ -1423,16 +1423,17 @@ Annexe C
 [^119]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
 [^120]: Introduit par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
 [^121]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^122]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^123]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
-[^124]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^125]: Introduite par la D de la Commission internationale de la navigation sur le lac de Constance du 23 oct. 2003, approuvée par le CF le 24 mars 2004, en vigueur depuis le 1er mai 2004 (RO 2004 2081 2079).
-[^126]: Abrogés par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, avec effet au 1er janv. 2006 (RO 2005 5739 6681).
-[^127]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^128]: Cf. note ad art. 0.02, let. q, ch. 1
-[^129]: En Suisse: préparations.
-[^130]: Cf. note ad art. 0.02, let. q, ch. 2
-[^131]: RO 1992 83
-[^132]: RO 1996 976
-[^133]: Pour la légende des couleurs, voir à la fin de l’annexe.
-[^134]: Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 1992 83, 1996 976, 2002 284, 2005 5739). Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
+[^122]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^123]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^124]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
+[^125]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^126]: Introduite par la D de la Commission internationale de la navigation sur le lac de Constance du 23 oct. 2003, approuvée par le CF le 24 mars 2004, en vigueur depuis le 1er mai 2004 (RO 2004 2081 2079).
+[^127]: Abrogés par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, avec effet au 1er janv. 2006 (RO 2005 5739 6681).
+[^128]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^129]: Cf. note ad art. 0.02, let. q, ch. 1
+[^130]: En Suisse: préparations.
+[^131]: Cf. note ad art. 0.02, let. q, ch. 2
+[^132]: RO 1992 83
+[^133]: RO 1996 976
+[^134]: Pour la légende des couleurs, voir à la fin de l’annexe.
+[^135]: Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 1992 83, 1996 976, 2002 284, 2005 5739). Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
