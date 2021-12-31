@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/786"
 title: "Ordinance of 23 November 2016 on the International Automatic Exchange of Information in Tax Matters (AEOI Ordinance)"
 short: "AEOI Ordinance"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2016-786-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2016-786-20220101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance <br>on the International Automatic Exchange <br>of Information in Tax Matters
+Ordinance <br>on the International Automatic Exchange of Information in Tax Matters
 
 (AEOI Ordinance)
 
-of 23 November 2016 (Status as of 1 January 2021)
+of 23 November 2016 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
-based on the Federal Act of 18 December 2015[^1] on the International Automatic Exchange of Information in Tax Matters (AEOIA),
+based on the Federal Act of 18 December 2015[^1] <br>on the International Automatic Exchange of Information in Tax Matters (AEOIA),
 
 ordains:
 
@@ -48,7 +48,7 @@ The following collective investment vehicles are treated as non-reporting financ
 
 ###### Art. 3 Entities active in asset management or investment advice
 
-Entities active in asset management or investment advice which, based on a customer's power of attorney or as the body of a company or a foundation, exclusively manage assets held in the name of the customer, company or foundation with a financial institution in Switzerland or abroad are treated as non-reporting financial institutions under Article 3 paragraph 11 AEOIA.
+Entities active in asset management or investment advice which, based on a customer’s power of attorney or as the body of a company or a foundation, exclusively manage assets held in the name of the customer, company or foundation with a financial institution in Switzerland or abroad are treated as non-reporting financial institutions under Article 3 paragraph 11 AEOIA.
 
 ###### Art. 4 Central securities depositories
 
@@ -112,13 +112,13 @@ Reporting Swiss financial institutions may treat dormant accounts in accordance 
 
 ###### Art. 15[^12]
 
-###### Art. 16 E- money accounts
+###### Art. 16 E-money accounts
 
 <sup>1</sup>
 
 Reporting Swiss financial institutions may treat e-money accounts as excluded accounts in accordance with Article 4 paragraph 3 of the AEOIA, provided:
 
-- a. the accounts are used exclusively as a means of payment in the form of e-money for cashless payments for goods and services, for cash withdrawals or for cashless payment transactions between individuals for which an electronically stored balance is a requirement for the transaction;
+- a. the accounts are used exclusively as a means of payment in the form of e‑money for cashless payments for goods and services, for cash withdrawals or for cashless payment transactions between individuals for which an electronically stored balance is a requirement for the transaction;
 - b. a contractually agreed balance of no more than 10,000 Swiss francs, US dollars or euros applies;
 - c. each overpayment of more than 10,000 Swiss francs, US dollars or euros is refunded to the account holder within 60 days; and
 - d. no interest is credited to the accounts.
@@ -127,7 +127,7 @@ Reporting Swiss financial institutions may treat e-money accounts as excluded ac
 
 ###### Art. 17 Accounts of deceased persons
 
-Reporting Swiss financial institutions may treat deceased persons' accounts as accounts held exclusively by an estate with its own legal personality, and thus as excluded accounts, until the community of heirs is dissolved, provided the deceased’s death was notified to them by an opened will, a death certificate or in another appropriate form.
+Reporting Swiss financial institutions may treat deceased persons’ accounts as accounts held exclusively by an estate with its own legal personality, and thus as excluded accounts, until the community of heirs is dissolved, provided the deceased’s death was notified to them by an opened will, a death certificate or in another appropriate form.
 
 # Section 4 Residence of Financial Institutions in Switzerland
 
@@ -140,13 +140,13 @@ The following are treated as resident in Switzerland in accordance with Article 
 
 ###### Art. 19 Trusts regulated abroad
 
-Trusts that are regulated abroad as collective investments vehicles are not treated as resident in Switzerland irrespective of the trustees' domicile.
+Trusts that are regulated abroad as collective investments vehicles are not treated as resident in Switzerland irrespective of the trustees’ domicile.
 
 ###### Art. 20 Place of management
 
 The place of management in accordance with Article 5 paragraph 2 letter b of the AEOIA is the place of effective administration in Switzerland.
 
-# Section 5 <br>Alternative Provisions of the OECD Commentary on the CRS
+# Section 5 Alternative Provisions of the OECD Commentary on the CRS
 
 ###### Art. 21
 
@@ -261,7 +261,7 @@ Before fulfilling the claim, the reporting Swiss financial institution must have
 
 ###### Art. 30[^16]
 
-# Section 8 <br>Registration Duty for Reporting Swiss Financial Institutions
+# Section 8 Registration Duty for Reporting Swiss Financial Institutions
 
 ###### Art. 31
 
@@ -281,7 +281,7 @@ Before fulfilling the claim, the reporting Swiss financial institution must have
 
 The cantons shall report the following to the FTA within two months after the end of each calendar year:
 
-- a. the OASI insurance number of the individuals with unlimited tax liability in the canton;
+- a. the OASI number[^18] of the individuals with unlimited tax liability in the canton;
 - b. the business identification number of the entities with unlimited tax liability in the canton.
 
 <sup>2</sup> The FTA shall assign the information transmitted automatically from abroad on the basis of these reports and if need be on the basis of further details required for identification pursuant to the applicable agreement to the cantons.
@@ -294,11 +294,11 @@ The cantons shall report the following to the FTA within two months after the en
 
 ###### Art. 33 Organisation and management of the information system
 
-<sup>1</sup> The FTA's information system is operated as an independent information system on the platform of the Federal Office of Information Technology, Systems and Telecommunication on behalf of the FTA.
+<sup>1</sup> The FTA’s information system is operated as an independent information system on the platform of the Federal Office of Information Technology, Systems and Telecommunication on behalf of the FTA.
 
 <sup>2</sup> If the same data of various FTA organisational units is processed, the corresponding information systems can be networked to exchange master data, insofar as this is necessary for efficient data processing.
 
-<sup>3</sup> The FDF may specify detailed rules for the organisation and operation of the FTA's information system.
+<sup>3</sup> The FDF may specify detailed rules for the organisation and operation of the FTA’s information system.
 
 ###### Art. 34 Categories of personal data processed
 
@@ -308,13 +308,13 @@ The FTA may process the personal data transmitted to it pursuant to the applicab
 
 The FTA shall destroy the data no later than 20 years after the end of the calendar year in which it received it.
 
-# Section 11 Final Provisions[^18]
+# Section 11 Final Provisions[^19]
 
-###### Art. 35a[^19] Transitional provision to the Amendment of 11 November 2020
+###### Art. 35a[^20] Transitional provision to the Amendment of 11 November 2020
 
-In relation to accounts that are being operated on the day before the Amendment of 11 November 2020 comes into force and in respect of which the reporting Swiss financial institution has a self-certification that does not carry a tax identification number, the rules set out in Section I, Subsection C of the Annex to the Multilateral Competent Authority Agreement of 29 October 2014[^20] on the Automatic Exchange of Financial Account Information apply.
+In relation to accounts that are being operated on the day before the Amendment of 11 November 2020 comes into force and in respect of which the reporting Swiss financial institution has a self-certification that does not carry a tax identification number, the rules set out in Section I, Subsection C of the Annex to the Multilateral Competent Authority Agreement of 29 October 2014[^21] on the Automatic Exchange of Financial Account Information apply.
 
-###### Art. 36 Commencement[^21]
+###### Art. 36 Commencement[^22]
 
 This Ordinance comes into force on 1 January 2017.
 
@@ -326,9 +326,9 @@ Annex
 
 - 1. In addition to the alternative procedure set out in the CRS or in an applicable agreement for financial accounts of individuals who are beneficiaries of a cash value insurance contract or annuity contract, the following provisions apply:
 -
-  *«A reporting financial institution may treat a financial account that is a member's interest in a group cash value insurance contract or group annuity contract as a financial account that is not a reportable account until the date on which an amount is payable to the employee/certificate holder or beneficiary, if the financial account that is a member's interest in a group cash value insurance contract or group annuity contract meets the following requirements:*
+  *«A reporting financial institution may treat a financial account that is a member’s interest in a group cash value insurance contract or group annuity contract as a financial account that is not a reportable account until the date on which an amount is payable to the employee/certificate holder or beneficiary, if the financial account that is a member’s interest in a group cash value insurance contract or group annuity contract meets the following requirements:*
   - *a)* *the group cash value insurance contract or group annuity insurance contract is issued to an employer and covers 25 or more employees/certificate holders;*
-  - *b)* *the employees/certificate holders are entitled to receive any contract value related to their interest and to name beneficiaries for the benefit payable upon the employee's death; and*
+  - *b)* *the employees/certificate holders are entitled to receive any contract value related to their interest and to name beneficiaries for the benefit payable upon the employee’s death; and*
   - *c)* *the aggregate amount payable to any employee/certificate holder or beneficiary does not exceed USD 1,000,000.*
 - *The term «group cash value insurance contract» means a cash value insurance contract that (i) provides cover for individuals who are affiliated through an employer, trade association, labour union or other association or group, and (ii) charges a premium for each member of the group (or member of a class within the group) that is determined without regard to the individual health characteristics other than age, gender and smoking habits of the member (or class of members) of the group.*
 - *The term «group annuity insurance contract» means an annuity insurance contract under which the obligees are individuals who are affiliated through an employer, trade association, labour union, or other association or group.»*
@@ -340,7 +340,7 @@ Annex
     *any financial account of an account holder, regardless of the date such financial account was opened, if:*
     - *i.* *the account holder also holds with the reporting financial institution (or with a related entity within the same jurisdiction as the reporting financial institution) a financial account that is a preexisting account under subparagraph C(9)(a),*
     - *ii.* *the reporting financial institution (and, as applicable, the related entity within the same jurisdiction as the reporting financial institution) treats both of the aforementioned financial accounts, and any other financial accounts of the account holder that are treated as preexisting accounts under letter b, as a single financial account for the purposes of satisfying the standards of knowledge requirements set forth in paragraph A of Section VII and for the purposes of determining the balance or value of any of the financial accounts when applying any of the account thresholds,*
-    - *iii.* *with respect to a financial account that is subject to AML/KYC procedures, the reporting financial institution is permitted to satisfy such AML/KYC procedures for the financial account by relying upon the AML/KYC procedures performed for the preexisting account described in subparagraph C(9)(a), and*
+    - *iii.* *with respect to a financial account that is subject to AML/KYC procedures, the reporting financial institution is permitted to satisfy such AML/KYC procedures for the financial account by relying upon the AML/KYC procedures performed for the**preexisting account descr**ibed in subparagraph C(9)(a), and*
     - *iv.* *the opening of the financial account does not require the provision of new, additional or amended client information by the account holder other than for purposes of the common reporting standard.»*
 - 3. Instead of the definition given for «related entity» in the CRS or in an applicable agreement, the following applies:
 - *«An entity is a «related entity» of another entity if (a) either entity controls the other entity; (b) the two entities are under common control; or (c) the two entities are investment entities as described in subparagraph A(6)(b), are under common management, and such management fulfils the due diligence obligations of such investment entities. For this purpose, control includes direct or indirect ownership of more than 50% of the votes and value in an entity.»*
@@ -362,7 +362,8 @@ Annex
 [^15]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5251).
 [^16]: Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5251).
 [^17]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5251).
-[^18]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5251).
-[^19]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5251).
-[^20]: SR 0.653.1
-[^21]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5251).
+[^18]: Term in accordance with Annex No II 25 of the O of 17 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 800).
+[^19]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5251).
+[^20]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5251).
+[^21]: SR 0.653.1
+[^22]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5251).
