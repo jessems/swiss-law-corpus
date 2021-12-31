@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/23150/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
 
 122.70.11
 Règlement du personnel de l'Etat (RPers)
-du 17.12.2002 (version entrée en vigueur le 01.07.2019)
+du 17.12.2002 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
@@ -57,18 +57,20 @@ i)
 j)
 k)
 l)
+m)
 2
 2.1
 
 ...
-l'Institut agricole de l'Etat de Fribourg;
+Grangeneuve;
 l'Etablissement d'assurance des animaux de rente;
 l'hôpital fribourgeois;
 le Réseau fribourgeois de soins en santé mentale;
 l'Etablissement cantonal des assurances sociales;
 la Caisse de prévoyance du personnel de l'Etat;
 la Haute Ecole spécialisée de Suisse occidentale//Fribourg;
-la Haute Ecole pédagogique Fribourg.
+la Haute Ecole pédagogique Fribourg;
+l'Etablissement cantonal de promotion foncière.
 Régime général des attributions
 Autorités
 
@@ -79,24 +81,22 @@ Sont des autorités d'engagement au sens du présent règlement:
 a) le Conseil d'Etat pour le chancelier ou la chancelière d'Etat, le vicechancelier ou la vice-chancelière d'Etat, les directeurs et directrices
 d'établissements personnalisés (ci-après: établissements) et les chefs et
 cheffes des services centraux;
-b) le Tribunal cantonal pour le personnel du greffe;
+b)
 c)
-
 d)
-
 e)
-
 f)
-
 g)
 
+le Tribunal cantonal pour le personnel du greffe;
 les Directions, les établissements, la Chancellerie d'Etat et le Secrétariat
 du Grand Conseil pour les autres catégories de personnel, sous réserve
 des lettres suivantes;
-le chef ou la cheffe du Service des bâtiments (architecte cantonal-e)
-pour le personnel engagé pour une durée inférieure à deux ans, exécutant des travaux de nettoyage;
-le chef ou la cheffe du Service des ponts et chaussées (ingénieur-e cantonal-e) pour le personnel engagé pour une durée inférieure à deux ans,
-exécutant des travaux d'entretien des routes;
+le chef ou la cheffe du Service des bâtiments pour le personnel engagé
+pour une durée inférieure à deux ans, exécutant des travaux de nettoyage;
+le chef ou la cheffe du Service des ponts et chaussées pour le personnel
+engagé pour une durée inférieure à deux ans, exécutant des travaux
+d'entretien des routes;
 le chef ou la cheffe du Service des forêts et de la nature pour le personnel engagé pour une durée inférieure à deux ans, rattaché à l'exploitation des forêts;
 l'administrateur ou l'administratrice des vignes pour le personnel d'exploitation des domaines viticoles;
 
@@ -139,17 +139,17 @@ Sont des cadres supérieurs, au sens de l'article 8 let. c et d LPers, les cadre
 dirigeants de l'Etat, soit:
 a) les directeurs et directrices d'établissements personnalisés;
 b) les chef-fe-s des unités administratives subordonnées ou rattachées administrativement.
-2
-Sur la base de directives édictées par le Service du personnel et d'organisation et approuvées par le Conseil d'Etat, les Directions et les établissements
-désignent leurs propres cadres supérieurs. Ils se fondent sur la nature et le degré de la responsabilité assumée ainsi que sur la compétence décisionnelle
-des collaborateurs et collaboratrices dans:
-a) la direction d'un établissement, d'une unité administrative ou d'une entité organisationnelle importante;
+
 3
 
 122.70.11
 
 Personnel de l'Etat – R
 
+Sur la base de directives édictées par le Service du personnel et d'organisation et approuvées par le Conseil d'Etat, les Directions et les établissements
+désignent leurs propres cadres supérieurs et en informent le Service du personnel et d'organisation. Ils se fondent sur la nature et le degré de la responsabilité assumée ainsi que sur la compétence décisionnelle des collaborateurs
+et collaboratrices dans:
+a) la direction d'un établissement, d'une unité administrative ou d'une entité organisationnelle importante;
 b) la conduite d'une entité spécialisée au sein de leurs états-majors;
 c) la direction d'un projet stratégique important.
 En principe, les cadres ainsi désignés sont classés au moins dans la classe 28
@@ -161,6 +161,8 @@ consultés sur les objets de leur compétence. Ils sont soumis à des formations
 spécifiques relatives à la conduite et au management. Selon les sujets traités,
 ils peuvent être réunis en conférence, dans leur ensemble ou partiellement,
 par le Conseil d'Etat, une Direction ou un établissement.
+2
+
 Art. 6
 Entités de gestion (art. 13 LPers) – Organisation et tâches
 1
@@ -183,12 +185,6 @@ responsables des entités de gestion.
 La Conférence des entités de gestion a pour objectifs:
 a) de coordonner les activités sur les plans organisationnel, informatique
 et financier;
-b) de collaborer au développement des instruments de gestion et à l'élaboration de manuels de gestion;
-c) de collaborer à l'élaboration des rapports, préavis et propositions du
-Service du personnel et d'organisation au Conseil d'Etat, lorsqu'ils présentent un intérêt commun.
-3
-La participation des responsables des entités de gestion à la Conférence est
-obligatoire.
 
 4
 
@@ -196,6 +192,14 @@ obligatoire.
 
 Personnel de l'Etat – R
 
+b)
+
+de collaborer au développement des instruments de gestion et à l'élaboration de manuels de gestion;
+c) de collaborer à l'élaboration des rapports, préavis et propositions du
+Service du personnel et d'organisation au Conseil d'Etat, lorsqu'ils présentent un intérêt commun.
+3
+La participation des responsables des entités de gestion à la Conférence est
+obligatoire.
 2.2 Tâches générales
 Art. 8
 Dispositions réglementaires (art. 9 et 12 LPers)
@@ -207,11 +211,7 @@ Toutefois, lorsque ces dispositions ne concernent que le personnel d'une
 unité administrative ou que des catégories spécifiques de personnel, leur élaboration incombe à la Direction ou à l'établissement concerné sur la proposition de l'entité de gestion, en collaboration avec le Service du personnel et
 d'organisation.
 3
-La Commission consultative permanente pour les questions de personnel est
-associée à l'élaboration des dispositions concernant l'ensemble du personnel.
-Toutefois, elle peut être requise par le Conseil d'Etat de participer à l'élaboration de dispositions spécifiques à une catégorie de personnel, si le nombre de
-collaborateurs et collaboratrices concernés et l'importance des dispositions le
-justifient.
+…
 4
 Le personnel est consulté conformément aux articles 123 et 128 LPers.
 Art. 9
@@ -230,6 +230,13 @@ La compétence d'édicter des directives de gestion du personnel appartient au
 Service du personnel et d'organisation. Toutefois, les entités de gestion
 peuvent édicter des directives de gestion concernant le personnel qu'elles sont
 appelées à gérer, sous réserve du préavis du Service du personnel et d'organisation et de l'approbation de la Direction ou de l'établissement.
+
+5
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 11
 Préavis (art. 12 et 13 LPers)
 1
@@ -237,12 +244,7 @@ Le Service du personnel et d'organisation préavise les décisions prises à
 l'égard d'un collaborateur ou d'une collaboratrice par les autorités d'engagement, ainsi que dans tous les cas expressément prévus par le présent règlement.
 2
 Une copie des décisions est communiquée au Service du personnel et d'organisation.
-5
-
-122.70.11
-
-Personnel de l'Etat – R
-
+3
 La convention passée en vertu de l'article 6, notamment avec une entité de
 gestion dépendant d'un établissement, peut prévoir une délégation partielle de
 la compétence de préavis, telle qu'elle est définie à l'alinéa 1. En ce cas, la
@@ -250,8 +252,6 @@ convention précise dans quelles situations la copie des décisions doit être
 communiquée au Service du personnel et d'organisation.
 4
 Lorsque la décision n'est pas conforme au préavis ou aux directives du Service du personnel et d'organisation, celui-ci avise le Conseil d'Etat.
-3
-
 Art. 12
 Information au personnel (art. 123 LPers)
 1
@@ -273,6 +273,13 @@ cessation des rapports de service.
 3
 Sont en outre réservées l'ordonnance relative au harcèlement et aux difficultés relationnelles sur le lieu de travail ainsi que les dispositions relatives au
 fonds d'entraide sociale.
+
+6
+
+122.70.11
+
+Personnel de l'Etat – R
+
 3
 
 Procédure d'engagement
@@ -285,18 +292,11 @@ que si le poste à pourvoir figure au budget ou est garanti, tant sous l'angle d
 la couverture financière que sous l'angle de l'effectif, conformément à l'ordonnance sur la gestion des postes de travail.
 2
 Toutefois, en cas d'absence du ou de la titulaire d'un poste pour cause de
-maladie ou d'accident, l'engagement du remplaçant ou de la remplaçante peut
-être effectué même si la couverture financière ou en effectif n'est pas garantie. En principe, un délai de vacance de deux mois est respecté.
-6
-
-122.70.11
-
-Personnel de l'Etat – R
-
+maladie ou d'accident, de congé de maternité, de congé paternité ou de congé
+d'adoption, l'engagement du remplaçant ou de la remplaçante peut être effectué même si la couverture financière ou en effectif n'est pas garantie. En principe, un délai de vacance de deux mois est respecté.
+3
 Les dispositions spéciales relatives au personnel enseignant et au personnel
 soignant sont réservées.
-3
-
 Art. 15
 Mise au concours (art. 25 LPers) – En général
 1
@@ -321,8 +321,15 @@ Lorsqu'une autorité d'engagement veut recourir aux services d'une entreprise
 de placement, elle requiert le préavis du Service du personnel et d'organisation. Toutefois, une simple information à celui-ci suffit en cas de recours régulier, déjà préavisé, à la même entreprise de placement.
 3
 Pour des fonctions spécifiques, les autorités d'engagement concernées établissent elles-mêmes la liste des entreprises et traitent elles-mêmes des conditions. Elles communiquent ces listes au Service du personnel et d'organisation.
-4
+7
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Les frais supplémentaires sont à la charge du budget de l'autorité d'engagement.
+4
+
 Art. 17
 Mise au concours (art. 25 LPers) – Ouverture
 1
@@ -332,30 +339,17 @@ le poste est vacant.
 Elle se fait sous la forme d'une annonce mentionnant notamment le poste à
 pourvoir, les exigences du poste et le délai d'inscription. Le Service du personnel et d'organisation émet des directives de gestion concernant le texte de
 l'annonce.
-
-7
-
-122.70.11
-
-Personnel de l'Etat – R
-
+3
 Sous réserve de dispositions spéciales relatives aux établissements et à certaines catégories de personnel, l'autorité d'engagement adresse l'annonce au
 Service du personnel et d'organisation qui vérifie si le poste figure au budget,
 conformément à l'article 14.
-3
-
 Art. 18
 Mise au concours (art. 25 LPers) – Publication
 1
-La mise au concours externe est publiée par voie d'Internet sur le site du
-Service du personnel et d'organisation ou sur le site de l'établissement ou de
-l'unité administrative concernée et par voie d'annonces groupées dans la
-Feuille officielle. Toutefois, la mise au concours externe peut être limitée à la
-voie d'Internet lorsqu'il s'agit de fonctions qui font l'objet d'annonces régulières et répétitives ou lorsque, en raison de la spécificité de la fonction, la
-voie de la Feuille officielle n'est pas propre à susciter des offres de service.
+La mise au concours externe est publiée par voie d'Internet sur le site de
+l'Etat de Fribourg. Elle peut également être publiée sur le site de l'établissement ou de l'unité administrative concernée ou sur d'autres sites professionnels ou médias électroniques en fonction de la nature du poste à pourvoir.
 2
-La mise au concours externe peut être étendue à d'autres journaux ou à des
-revues spécialisées en fonction de la nature du poste à pourvoir et de la situation du marché du travail. Le choix des journaux est opéré en tenant compte
+La mise au concours externe peut être publiée dans des journaux ou des revues spécialisées en fonction de la nature du poste à pourvoir et de la situation du marché du travail. Le choix des journaux est opéré en tenant compte
 de leur couverture géographique, du cercle des lecteurs et lectrices, de la périodicité de la parution et du coût.
 3
 La mise au concours interne destinée à l'ensemble du personnel est publiée
@@ -373,11 +367,6 @@ Les offres de service transmises par le biais d'Internet/Intranet sont prises en
 considération dans la mesure où le texte de la mise au concours le spécifie.
 Dans tous les cas, les risques inhérents à l'envoi par courrier électronique sont
 supportés par l'expéditeur ou l'expéditrice.
-Art. 20
-Examen des candidatures – En général (art. 26 LPers)
-1
-L'autorité d'engagement procède ou fait procéder par le chef ou la cheffe de
-service à l'examen des candidatures.
 
 8
 
@@ -385,6 +374,12 @@ service à l'examen des candidatures.
 
 Personnel de l'Etat – R
 
+Art. 20
+Examen des candidatures – En général (art. 26 LPers)
+1
+L'autorité d'engagement procède ou fait procéder par le chef ou la cheffe de
+service à l'examen des candidatures.
+2
 Le Service du personnel et d'organisation émet des directives sur la manière
 de traiter les offres de service et d'évaluer les aptitudes des candidats ou candidates. Les directives tiennent compte des principes de politique du personnel relatifs à la promotion de l'égalité des chances entre hommes et femmes et
 à la promotion du bilinguisme. Le Service du personnel et d'organisation
@@ -398,8 +393,6 @@ donnent leur préavis.
 4
 L'article 16 est applicable par analogie aux cas de recours à des entreprises
 spécialisées dans la sélection de candidats ou candidates.
-2
-
 Art. 21
 
 Examen des candidatures – Cadres supérieurs et fonctions particulières (art. 26 LPers)
@@ -512,14 +505,14 @@ Examen médical (art. 28 LPers) – Questionnaire
 L'examen médical est obligatoire dès lors que le candidat ou la candidate est
 engagé-e pour une durée d'un an au moins.
 2
-Il se fait sur la base d'un questionnaire établi par la Caisse de prévoyance du
-personnel de l'Etat (ci-après: la Caisse de prévoyance) et délivré au plus tard
-avec le contrat d'engagement.
+Il se fait sur la base d'un questionnaire délivré au plus tard avec le contrat
+d'engagement.
 Art. 26
 Examen médical (art. 28 LPers) – Modalités
 1
 La personne engagée remplit elle-même le questionnaire et le renvoie au
 médecin-conseil de l'Etat.
+
 11
 
 122.70.11
@@ -527,7 +520,7 @@ médecin-conseil de l'Etat.
 Personnel de l'Etat – R
 
 Celui-ci détermine, dans un délai d'un mois dès réception du questionnaire,
-si un examen médical complémentaire est nécessaire et si la personne engagée est apte à exercer l'activité prévue. Il transmet son appréciation à l'autorité d'engagement, à la Caisse de prévoyance et à la personne engagée.
+si un examen médical complémentaire est nécessaire et si la personne engagée est apte à exercer l'activité prévue. Il transmet son appréciation à l'autorité d'engagement et à la personne engagée.
 3
 L'examen médical complémentaire éventuel a lieu auprès du médecin généraliste, interniste ou chirurgien du choix de la personne engagée, autorisé à
 pratiquer dans le canton de Fribourg.
@@ -546,24 +539,30 @@ la personne engagée est déjà entrée en fonction, dès la fin de la semaine s
 4
 Une déclaration fausse relative à l'état de santé constitue un juste motif de
 renvoi au sens des articles 44 LPers et 32 du présent règlement.
-4 Statut
+4
+
+Fin des rapports de service
+
 Art. 28
 
-Reconnaissance officielle de la qualité d'agent ou agente des services publics (art. 32 LPers)
+…
+
+Art. 29
+Licenciement ordinaire (art. 37 à 41 LPers) – Procédure
 1
-La reconnaissance officielle de la qualité d'agent ou agente des services publics revêt une forme écrite adoptée par le Conseil d'Etat, sur le préavis du
-Service du personnel et d'organisation.
+La procédure de licenciement ne peut être introduite qu'après qu'une lettre
+d'avertissement ait été adressée au collaborateur ou à la collaboratrice, donnée par le chef ou la cheffe de service.
 2
-L'autorité d'engagement remet cette reconnaissance officielle aux personnes
-concernées selon la procédure qu'elle décide.
+La lettre d'avertissement indique les carences constatées ainsi que les attentes d'amélioration et fixe un délai raisonnable pour y remédier.
+2bis
+Le collaborateur ou la collaboratrice peut présenter à l'autorité d'engagement, par écrit, dans un délai de dix jours, une demande de réexamen motivée
+contre la lettre d'avertissement. L'autorité d'engagement notifie par écrit sa
+détermination, en la motivant sommairement.
 3
-Le personnel engagé pour une période inférieure à deux ans ou payé à
-l'heure ne fait pas l'objet de la reconnaissance officielle.
-4
-Le personnel classé en classe inférieure n'a pas un droit à la reconnaissance
-officielle. Il peut toutefois en bénéficier après trois années de service au
-moins si ses prestations répondent aux exigences du poste et qu'il ne lui soit
-pas imposé une formation complémentaire.
+Au terme du délai fixé dans la lettre d'avertissement, si les insuffisances
+constatées persistent, l'autorité d'engagement ou la personne désignée par elle
+ouvre la procédure de licenciement et, le cas échéant, procède aux mesures
+d'instruction nécessaires en vue de compléter le dossier.
 
 12
 
@@ -571,34 +570,21 @@ pas imposé une formation complémentaire.
 
 Personnel de l'Etat – R
 
-Art. 29
-Licenciement ordinaire (art. 37 à 41 LPers) – Procédure
-1
-La procédure de licenciement ne peut être introduite qu'après que le collaborateur ou la collaboratrice a fait l'objet d'une évaluation des prestations au
-sens de l'article 22 LPers, qui atteste d'une insuffisance sur l'un des critères
-essentiels figurant sur la feuille d'évaluation.
-2
-A la suite de cette évaluation ou, le cas échéant, à la suite du réexamen de
-celle-ci, le collaborateur ou la collaboratrice fait l'objet d'un avertissement.
-Celui-ci peut être donné par le chef ou la cheffe de service ou encore par l'autorité d'engagement. L'avertissement indique clairement où se situent les carences constatées et donne un délai raisonnable pour y remédier. Si des mesures d'accompagnement ou de formation du collaborateur ou de la collaboratrice ont été mises en place à la suite de l'entretien d'évaluation, la lettre
-d'avertissement en fait mention.
-3
-Au terme du délai fixé dans la lettre d'avertissement, il est procédé à une
-nouvelle évaluation. Si celle-ci démontre que les insuffisances constatées persistent, l'autorité d'engagement ouvre la procédure de licenciement.
-4
-L'autorité d'engagement ou la personne désignée conformément à l'article
-40 al. 2 LPers entend oralement le collaborateur ou la collaboratrice concerné-e. Elle peut procéder à d'autres opérations en vue de compléter le dossier.
+Avant de rendre sa décision, l'autorité d'engagement ou la personne désignée par elle entend, en principe oralement, le collaborateur ou la collaboratrice concerné-e et lui impartit un délai pour consulter le dossier et faire ses
+remarques par écrit, conformément au droit d'être entendu.
 5
-Après l'entretien oral et, le cas échéant, les autres opérations, l'autorité d'engagement ou la personne désignée par elle impartit un délai au collaborateur
-ou à la collaboratrice concerné-e pour consulter le dossier et faire ses remarques.
-Art. 30
-Licenciement ordinaire (art. 37 à 41 LPers) – Décision
-1
 Au terme de la consultation du dossier, l'autorité d'engagement rend sa décision. Celle-ci peut consister:
-a) dans une résiliation trois mois d'avance pour la fin d'un mois, conformément à l'article 37 LPers;
+a) dans une résiliation avec trois mois d'avance pour la fin d'un mois,
+conformément à l'article 37 LPers;
 b) dans un transfert au sens de l'article 34 al. 1 let. d LPers;
-c) dans l'envoi d'un nouvel avertissement;
+c) dans l'envoi d'une nouvelle lettre d'avertissement;
 d) dans la renonciation à la prise d'une mesure.
+4
+
+Art. 30
+
+…
+
 Art. 31
 
 Licenciement ordinaire (art. 37 à 41 LPers) – Cas particuliers
@@ -606,6 +592,25 @@ Licenciement ordinaire (art. 37 à 41 LPers) – Cas particuliers
 1
 Les rapports de service du personnel engagé pour une période limitée
 prennent fin de plein droit au terme du contrat.
+2
+Lorsque le contrat prévoit la possibilité d'une résiliation avant le terme et
+que le contrat est prévu pour une durée inférieure à deux ans, les rapports de
+service peuvent être résiliés librement par l'employeur dans le délai d'une semaine pour la fin d'une semaine durant les deux premiers mois, dans le délai
+d'un mois pour la fin d'un mois dès le troisième mois.
+3
+Lorsque le contrat est conclu pour une durée égale ou supérieure à deux ans,
+le licenciement ordinaire avant le terme n'est possible que si le contrat l'a prévu expressément et selon l'article 29.
+4
+Les rapports de service du personnel payé à l'heure prennent fin automatiquement au terme fixé dans le contrat. Lorsque, exceptionnellement, le
+contrat est de durée indéterminée conformément à l'article 1 al. 3 in fine, les
+rapports de service peuvent être résiliés librement dans les termes fixés à l'alinéa 2. Dès la dixième année, le délai est de trois mois d'avance pour la fin
+d'un mois.
+5
+…
+Art. 32
+Procédure de renvoi pour de justes motifs (art. 44 LPers)
+1
+La procédure de renvoi peut être introduite dès qu'il existe des indices sérieux d'un motif de renvoi.
 
 13
 
@@ -613,48 +618,22 @@ prennent fin de plein droit au terme du contrat.
 
 Personnel de l'Etat – R
 
-Lorsque le contrat prévoit la possibilité d'une résiliation avant le terme et
-que le contrat est prévu pour une durée inférieure à deux ans, les rapports de
-service peuvent être résiliés librement par l'employeur dans le délai d'une semaine pour la fin d'une semaine durant les trois premiers mois, dans le délai
-d'un mois pour la fin d'un mois jusqu'au terme de la première année de service et dans le délai de deux mois pour la fin d'un mois l'année suivante.
+Selon la nature du motif supposé et si le lien de confiance avec le collaborateur ou la collaboratrice n'est pas définitivement rompu, l'autorité d'engagement envoie une lettre d'avertissement au collaborateur ou à la collaboratrice
+concerné-e.
 3
-Lorsque le contrat est conclu pour une durée égale ou supérieure à deux ans,
-le licenciement ordinaire avant le terme n'est possible que si le contrat l'a prévu expressément et selon les articles 29 et 30.
+Avant de rendre sa décision, l'autorité d'engagement ou la personne désignée par elle entend, en principe oralement, le collaborateur ou la collaboratrice concerné-e et lui impartit un délai pour consulter le dossier et faire ses
+remarques par écrit, conformément au droit d'être entendu.
 4
-Les rapports de service du personnel payé à l'heure prennent fin automatiquement au terme fixé dans le contrat. Lorsque, exceptionnellement, le
-contrat est de durée indéterminée conformément à l'article 1 al. 3 in fine, les
-rapports de service peuvent être résiliés librement dans les termes fixés à l'alinéa 2. Dès la dixième année, le délai est de trois mois d'avance pour la fin
-d'un mois.
+Au terme du délai, l'autorité d'engagement rend sa décision qui peut consister en une résiliation immédiate des rapports de service ou le prononcé d'une
+autre mesure adéquate, notamment un transfert ou la renonciation de la prise
+d'une mesure.
 5
-Les rapports de service du personnel engagé pour une durée indéterminée et
-classé en classe inférieure peuvent être résiliés librement dans les termes
-fixés à l'alinéa 2. Reste réservé le cas où le collaborateur ou la collaboratrice
-a fait l'objet d'une reconnaissance officielle, conformément à l'article 28 al. 4,
-2e phr.
-2
-
-Art. 32
-Procédure de renvoi pour de justes motifs (art. 44 LPers)
-1
-La procédure de renvoi peut être introduite dès qu'il existe des indices sérieux d'un motif de renvoi.
-2
-Selon la nature du motif supposé et si le lien de confiance avec le collaborateur ou la collaboratrice n'est pas définitivement rompu, l'autorité d'engagement envoie un avertissement au collaborateur ou à la collaboratrice concerné-e, conformément à l'article 29 al. 2. Dans ce cas, la suite de la procédure
-se déroule conformément à l'article 29 al. 3 à 5.
-3
-Lorsque le motif supposé est particulièrement grave et de nature à porter atteinte définitivement aux liens de confiance, l'autorité d'engagement procède
-directement selon l'article 29 al. 4 et 5.
-4
-Lorsque le motif au sens de l'alinéa 3 est d'emblée prouvé (en cas de flagrant délit par exemple) ou qu'il est admis par le collaborateur ou la collaboratrice, l'autorité d'engagement rend la décision de renvoi immédiatement
-après avoir entendu oralement le collaborateur ou la collaboratrice.
-5
+Lorsque le motif est d'emblée prouvé (en cas de flagrant délit par exemple)
+ou qu'il est admis par le collaborateur ou la collaboratrice, l'autorité d'engagement rend la décision de renvoi immédiatement après avoir entendu oralement le collaborateur ou la collaboratrice.
+6
 La décision de renvoi prend effet dès sa réception par le collaborateur ou la
 collaboratrice.
-
-14
-
-122.70.11
-
-Personnel de l'Etat – R
+2
 
 Art. 33
 Suppression de poste (art. 47 LPers)
@@ -675,7 +654,12 @@ pendant sept années scolaires consécutives.
 Au plus tard lorsque la suppression d'un poste est décidée, l'autorité d'engagement transmet le dossier de la personne concernée à l'entité de gestion et, si
 nécessaire, au Service du personnel et d'organisation aux fins de circulation,
 en vue d'un nouvel engagement.
-3
+14
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Six mois avant la date de suppression effective du poste, si aucun nouvel
 engagement ne peut déjà, à cette date, être assuré à la personne concernée, les
 rapports de service sont résiliés conditionnellement.
@@ -688,6 +672,8 @@ En cas de suppression partielle de poste, la résiliation ne porte que sur la
 partie du poste supprimée.
 6
 Les prescriptions particulières applicables au personnel enseignant, notamment en cas d'engagement à temps partiel, sont réservées.
+3
+
 Art. 34
 
 Indemnité de suppression de poste (art. 47 LPers) – Contrat de
@@ -697,16 +683,7 @@ L'indemnité de suppression de poste en cas de licenciement est égale à:
 a) une semaine de traitement (treizième salaire compris) lorsqu'au moment
 de la suppression de son poste le collaborateur ou la collaboratrice est
 âgé-e de moins de 30 ans ou compte moins de trois années de service;
-
-15
-
-122.70.11
-
-Personnel de l'Etat – R
-
-b)
-
-au triple du traitement mensuel (treizième salaire compris) lorsqu'au
+b) au triple du traitement mensuel (treizième salaire compris) lorsqu'au
 moment de la suppression de son poste le collaborateur ou la collaboratrice est âgé-e de plus de 30 ans mais de moins de 40 ans révolus;
 c) au quintuple du traitement mensuel (treizième salaire compris) lorsqu'au moment de la suppression de son poste le collaborateur ou la collaboratrice est âgé-e de plus de 40 ans mais de moins de 50 ans révolus;
 d) au sextuple du traitement mensuel (treizième salaire compris) lorsqu'au
@@ -719,6 +696,39 @@ collaboratrice a droit à une indemnité calculée en fonction des alinéas 1 et
 sur la base de la différence entre l'ancien traitement et le nouveau traitement.
 4
 L'article 38 est réservé.
+Art. 34a Indemnité de situation acquise
+1
+En cas d'affectation dans une fonction d'une classe inférieure, l'Etat garantit
+la rémunération pour les collaborateurs et collaboratrices âgés de 55 ans révolus, en leur octroyant une indemnité de situation acquise jusqu'à la résiliation de leurs rapports de service.
+15
+
+122.70.11
+
+Personnel de l'Etat – R
+
+La fonction proposée au collaborateur ou à la collaboratrice doit être raisonnablement acceptable. Cette condition est remplie pour autant que la classe
+salariale qui lui est attribuée ne soit pas inférieure de quatre classes au maximum par rapport à la précédente.
+3
+Cette indemnité de situation acquise correspond à la différence entre l'ancien traitement annuel, majoré du treizième salaire, et le nouveau traitement
+annuel, majoré du treizième salaire.
+4
+L'indemnité est versée mensuellement, à raison d'un douzième du montant
+calculé selon l'alinéa 3.
+5
+L'indemnité n'est pas indexée au renchérissement.
+6
+Elle est assurée auprès de la Caisse de prévoyance du personnel de l'Etat.
+7
+En cas de promotion ou de changement de poste ultérieur, l'indemnité de situation acquise est supprimée. Il n'est pas tenu compte de cette indemnité lors
+de la fixation du nouveau traitement qui se fait conformément aux articles
+107 à 109. Toutefois, en cas de promotion, si le nouveau traitement ne couvre
+pas l'ancien traitement majoré de l'indemnité de situation acquise, celle-ci est
+maintenue jusqu'à concurrence de la différence.
+8
+Le Service du personnel et d'organisation donne son préavis sur l'octroi de
+l'indemnité.
+2
+
 Art. 35
 
 Indemnité de suppression de poste (art. 47 LPers) – Contrat de
@@ -737,18 +747,20 @@ En cas d'incapacité durable de travail due à une maladie ou à un accident,
 l'entité de gestion avise le collaborateur ou la collaboratrice de la cessation de
 plein droit des rapports de service deux mois avant l'écoulement de 365 jours
 complets ou partiels d'incapacité. L'article 84 est en outre réservé.
-Art. 37
-Retraite volontaire (art. 50 LPers) – Principe
-1
-Avec l'accord de l'autorité d'engagement, le collaborateur ou la collaboratrice peut prendre une retraite partielle à la condition que l'activité résiduelle
-au service de l'Etat reste d'au moins 40 %. La retraite partielle peut être prise
-en deux étapes, le taux d'activité résiduel précité devant toutefois être conservé. Dans l'intérêt de l'employeur, il peut être prévu, avec l'accord du collaborateur ou de la collaboratrice, un taux d'activité résiduel inférieur à 40 %.
+
 16
 
 122.70.11
 
 Personnel de l'Etat – R
 
+Art. 37
+Retraite volontaire (art. 50 LPers) – Principe
+1
+Avec l'accord de l'autorité d'engagement, le collaborateur ou la collaboratrice peut prendre une retraite partielle à la condition que l'activité résiduelle
+au service de l'Etat reste d'au moins 40 %. La retraite partielle peut être prise
+en deux étapes, le taux d'activité résiduel précité devant toutefois être conservé. Dans l'intérêt de l'employeur, il peut être prévu, avec l'accord du collaborateur ou de la collaboratrice, un taux d'activité résiduel inférieur à 40 %.
+2
 L'Etat participe au remboursement de l'avance AVS consentie par la Caisse
 de prévoyance du personnel de l'Etat en cas de retraite totale ou de retraite
 partielle autorisée par l'employeur, dans la mesure où le collaborateur ou la
@@ -758,8 +770,6 @@ poste.
 3
 Les années d'activité accomplies au service de l'Etat avant une interruption
 d'activité de plus de dix ans ne sont pas prises en compte.
-2
-
 Art. 37a
 
 Retraite volontaire (art. 50 LPers) – Montant et calcul de la participation de l'Etat
@@ -783,6 +793,13 @@ collaboratrice au service de l'Etat. Toutefois, il est tenu compte des treize de
 6
 Les modalités du paiement à la Caisse de prévoyance du personnel de l'Etat
 de la participation au remboursement de l'avance AVS sont fixées par la législation sur la Caisse de prévoyance du personnel de l'Etat.
+
+17
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 37b Retraite volontaire (art. 50 LPers) – Réengagement
 1
 Dans l'intérêt de l'employeur, notamment en cas de pénurie de personnel, le
@@ -791,13 +808,6 @@ ou partielle, avec son accord, pour des durées limitées.
 2
 Lorsque la reprise de l'activité dépasse un mois à plein temps par année civile ou scolaire, le montant du salaire du collaborateur ou de la collaboratrice
 est en principe réduit du montant de la participation de l'Etat au rembourse ment de l'avance AVS, telle qu'elle était prévue avant le réengagement.
-
-17
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 38
 Age limite de la retraite (art. 51 LPers)
 1
@@ -827,9 +837,16 @@ En cas de mise à la retraite consécutive à une suppression de poste, les pres
 Toutefois, la prise en charge du remboursement de l'avance AVS correspond
 à 100 % de la rente maximale AVS, pour une activité à plein temps. Ces
 prestations remplacent l'indemnité prévue à l'article 34.
-5
+18
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Les prestations de l'Etat sont proportionnellement adaptées au pourcentage
 correspondant à la mise à la retraite partielle.
+5
+
 5
 5.1
 
@@ -839,15 +856,8 @@ Durée du travail (art. 58 LPers)
 Art. 40
 1
 La durée du travail est de 42 heures par semaine.
-18
-
-122.70.11
-
-Personnel de l'Etat – R
-
-Sont réservées les dispositions du règlement sur l'horaire, relatives aux modèles de temps de travail, ainsi que les dispositions spéciales relatives à cer taines catégories de personnel.
 2
-
+Sont réservées les dispositions du règlement sur l'horaire, relatives aux modèles de temps de travail, ainsi que les dispositions spéciales relatives à cer taines catégories de personnel.
 5.2
 
 Horaire ordinaire
@@ -878,6 +888,13 @@ les après-midi du 1er mai et du 24 décembre.
 Lorsque Noël et le Nouvel-An tombent un mardi ou un samedi, le jour précédant ces deux fêtes est chômé.
 3
 La veille des jours fériés, le travail se termine à 16 heures.
+
+19
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 44
 Jours chômés (art. 58 LPers) – Travail durant les jours chômés
 1
@@ -890,23 +907,12 @@ Horaire journalier (art. 58 LPers) – Horaire libre
 1
 Les unités administratives mettent en place des installations électroniques
 ou mécaniques de contrôle.
-19
-
-122.70.11
-
-Personnel de l'Etat – R
-
-L'horaire de travail comprend un temps de présence obligatoire et un temps
-de présence déterminé par le collaborateur ou la collaboratrice. Le temps de
-présence déterminé par le collaborateur ou la collaboratrice peut varier journellement (horaire mobile).
-3
-Dans les unités administratives qui ne disposent pas encore des installations
-électroniques ou mécaniques de contrôle, le temps de présence déterminé par
-le collaborateur ou la collaboratrice doit être choisi pour une période prolongée et de manière à faciliter le contrôle (horaire fixe).
-4
-Les modalités de l'horaire mobile et de l'horaire fixe font l'objet d'un règlement particulier.
 2
-
+L'horaire libre, l'horaire partiellement imposé et l'horaire entièrement imposé sont les modèles d'horaire appliqués au sein de l'administration.
+3
+…
+4
+Les modalités de ces horaires font l'objet d'un règlement particulier.
 Art. 46
 Jours chômés (art. 58 LPers) – Horaire imposé
 1
@@ -930,6 +936,13 @@ Art. 47a Compensation du travail de nuit (art. 58 LPers)
 1
 Le travail accompli la nuit est compensé à raison de 115 % entre 23 heures
 et 6 heures.
+
+20
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 48
 
 Indemnité pour le travail accompli la nuit, le dimanche ou un
@@ -940,13 +953,6 @@ indemnités dont le montant figure en annexe 3 du présent règlement.
 2
 Les indemnités sont cumulées pour les heures accomplies la nuit précédant
 un dimanche ou un jour chômé.
-
-20
-
-122.70.11
-
-Personnel de l'Etat – R
-
 5.3
 
 Heures supplémentaires
@@ -984,6 +990,13 @@ Les heures supplémentaires accomplies la nuit, le dimanche ou un jour chômé d
 4
 Les prescriptions spéciales applicables à certaines catégories de personnel
 sont réservées.
+
+21
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 52
 
 Compensation et rémunération (art. 59 et 91 LPers) – Cadres supérieurs
@@ -994,13 +1007,7 @@ classification se situe en classe 28 et plus n'est due que pour les heures suppl
 Le paiement des heures supplémentaires nécessite l'approbation de l'autorité
 hiérarchique. Il entraîne la remise à zéro du décompte de l'ensemble des
 heures supplémentaires.
-
-21
-
-122.70.11
-
-Personnel de l'Etat – R
-
+3
 En cas de non-paiement des heures supplémentaires, les cadres supérieurs
 peuvent compenser leurs heures supplémentaires dans l'année en cours. Ils
 peuvent également les reporter sur l'année suivante. Toutefois, ce report nécessite l'accord de l'autorité hiérarchique lorsque le nombre d'heures reportées
@@ -1018,8 +1025,6 @@ L'article 51 al. 3 n'est pas applicable.
 7
 La compensation et la rémunération des heures supplémentaires des directeurs et directrices des établissements personnalisés peuvent faire l'objet
 d'une convention qui fixe des règles plus restrictives que celles qui sont prévues aux alinéas précédents.
-3
-
 Art. 53
 
 Compensation et rémunération (art. 59 et 91 LPers) – Personnel
@@ -1031,6 +1036,13 @@ majoré du treizième salaire et du droit aux vacances. Elles sont assurées aup
 2
 Au-delà de 100 % d'une activité complète, les heures supplémentaires sont
 traitées conformément aux articles 50 à 52.
+
+22
+
+122.70.11
+
+Personnel de l'Etat – R
+
 5.4 Services spéciaux (art. 59 LPers)
 Art. 54
 Définition – Service de piquet
@@ -1040,13 +1052,6 @@ Lorsque sa fonction l'exige et que son cahier des charges le prévoit, le collab
 Durant celui-ci, il ou elle est disponible pour intervenir en cas de besoin. A
 cet effet, le collaborateur ou la collaboratrice doit être atteignable et pouvoir
 rejoindre son lieu de travail sans délai.
-
-22
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 55
 Définition – Service de garde
 1
@@ -1076,6 +1081,13 @@ dans l'évaluation de la fonction par Evalfri, l'accomplissement d'un service de
 piquet donne droit à une indemnité de piquet dont le montant figure en annexe 3 du présent règlement.
 2
 L'article 138 est réservé.
+
+23
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 58
 Compensation du service de garde et indemnité
 1
@@ -1092,13 +1104,6 @@ règlement. Ces indemnités sont cumulées pour les heures de garde accomplies l
 4
 Les prescriptions spéciales applicables à certaines catégories de personnel
 sont réservées.
-
-23
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 59
 Intervention
 1
@@ -1129,6 +1134,12 @@ quitte en cours d'année, la durée des vacances est proportionnée à la durée
 d'activité.
 2
 Elle se calcule selon le barème figurant en annexe 1 du présent règlement.
+24
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 62
 Durée – Modalités
 1
@@ -1145,12 +1156,7 @@ Réduction
 1
 La durée des vacances est réduite si, au cours de l'année, le collaborateur ou
 la collaboratrice a été empêché-e de travailler durant plus de deux mois au total. Dans ce cas, les deux premiers mois d'absence ne sont pas pris en considération pour le calcul de la réduction.
-24
-
-122.70.11
-
-Personnel de l'Etat – R
-
+2
 Toutefois, en cas d'absence due à un accident ou à une maladie professionnels, ou à l'accomplissement de service militaire obligatoire, y compris de
 service d'avancement effectué en accord avec l'autorité d'engagement, la réduction de la durée des vacances n'a lieu qu'après trois mois. Dans ce cas, les
 trois premiers mois d'absence ne sont pas pris en considération pour le calcul
@@ -1162,8 +1168,6 @@ considération pour le calcul de la réduction.
 4
 La réduction de la durée des vacances s'opère proportionnellement à celle
 des absences, conformément au barème figurant en annexe 1 du présent règlement. Toutefois, en cas d'absence continue durant douze mois, le collaborateur ou la collaboratrice n'a pas droit à des vacances.
-2
-
 Art. 64
 Date
 1
@@ -1175,7 +1179,13 @@ Les vacances peuvent être fractionnées mais doivent comprendre au moins
 deux semaines consécutives. En outre, elles peuvent partiellement être prises
 sous forme d'heures, conformément au règlement sur le temps de travail du
 personnel de l'Etat.
-3
+
+25
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Le collaborateur ou la collaboratrice peut, avec l'autorisation du chef ou de
 la cheffe de service, reporter à l'année suivante la moitié au plus de ses vacances annuelles. Dans tous les cas, le report ne peut excéder quatre semaines.
 4
@@ -1186,23 +1196,17 @@ argent au terme des rapports de service, conformément à l'article 65.
 L'autorisation de report au-delà de la moitié des vacances doit être préalable
 et donnée par écrit, sur le préavis de l'entité de gestion.
 6
-Les conventions de flexibilisation du temps de travail restent réservées en ce
-qui concerne l'application des alinéas 3, 4 et 5.
+…
+3
+
 Art. 65
 Remplacement en argent
 1
 Tant que durent les rapports de service, les vacances ne peuvent être remplacées par des prestations en argent ou d'autres avantages.
-25
-
-122.70.11
-
-Personnel de l'Etat – R
-
+2
 Lorsque ces rapports cessent en cours d'année, les vacances qui n'ont pas été
 prises sont compensées par un supplément de traitement correspondant à la
 durée de ces vacances; celles qui ont été prises au-delà de la durée réglementaire donnent lieu à une réduction correspondante de traitement.
-2
-
 5.6
 
 Congés
@@ -1211,8 +1215,7 @@ Art. 66
 Principe
 1
 L'interruption du travail pour d'autres motifs que les vacances, la maladie,
-un accident, une grossesse ou une maternité ou le service militaire nécessite
-l'octroi d'un congé.
+un accident, une grossesse ou une maternité, la paternité, l'adoption ou le service militaire nécessite l'octroi d'un congé.
 Art. 67
 Congés payés de courte durée (art. 118 LPers) – Cas ordinaires
 1
@@ -1224,20 +1227,6 @@ b) mariage ou enregistrement du partenariat d'un enfant, du frère, de la
 sœur, du père ou de la mère du collaborateur ou de la collaboratrice: 1
 jour;
 c) …
-d) décès du conjoint, du ou de la partenaire enregistré-e, d'un enfant ou
-d'une personne faisant ménage commun avec le collaborateur ou la collaboratrice: 5 jours;
-e) décès du père ou de la mère du collaborateur ou de la collaboratrice: 3
-jours;
-f)
-décès du frère ou de la sœur du collaborateur ou de la collaboratrice: 2
-jours;
-g) funérailles d'un autre membre de la parenté, d'un ou une collègue de travail ou d'une autre personne avec laquelle le collaborateur ou la collaboratrice a eu d'étroites relations, suivant l'éloignement: ½ à 1 jour;
-h) sur présentation d'un certificat médical attestant de la nécessité de la
-présence du collaborateur ou de la collaboratrice, maladie d'un enfant
-du collaborateur ou de la collaboratrice: jusqu'à 5 jours par an;
-i)
-maladie grave d'un membre du ménage du collaborateur ou de la collaboratrice, manquant subitement de l'assistance nécessaire: jusqu'à 3
-jours par an;
 
 26
 
@@ -1245,8 +1234,24 @@ jours par an;
 
 Personnel de l'Etat – R
 
-j)
+d)
 
+décès du conjoint, du ou de la partenaire enregistré-e, d'un enfant ou
+d'une personne faisant ménage commun avec le collaborateur ou la collaboratrice: 5 jours;
+e) décès du père ou de la mère du collaborateur ou de la collaboratrice: 3
+jours;
+f)
+décès du frère ou de la sœur du collaborateur ou de la collaboratrice: 2
+jours;
+g) funérailles d'un autre membre de la parenté, d'un ou une collègue de travail ou d'une autre personne avec laquelle le collaborateur ou la collaboratrice a eu d'étroites relations, suivant l'éloignement: ½ à 1 jour;
+h) maladie ou accident d'un enfant du collaborateur ou de la collaboratrice:
+jusqu'à 5 jours par an et par enfant;
+i)
+pour la prise en charge d'un membre de la famille (hors art. 67 al. 1 let.
+h) ou du partenaire atteint dans sa santé; le congé est limité au temps
+nécessaire à la prise en charge, mais ne dépassera pas 3 jours par cas et
+10 jours par an au total;
+j)
 déménagement: 1 jour; si le changement de domicile est imposé par
 l'Etat ou s'il est dû à un transfert au sens de l'article 34 al. 1 let. b LPers:
 2 jours;
@@ -1260,6 +1265,21 @@ cheffe de service.
 3
 Hormis le cas du mariage ou de l'enregistrement du partenariat du collaborateur ou de la collaboratrice, le congé ne peut être pris que lors de l'événement
 qui le justifie et les jours qui le suivent.
+Art. 67a Congé pour tâches d'assistance
+1
+Si le collaborateur ou la collaboratrice a droit à une allocation de prise en
+charge parce que son enfant est gravement atteint dans sa santé en raison
+d'une maladie ou d'un accident, il a droit à un congé payé de quatorze semaines au plus.
+2
+Le congé doit être pris dans un délai-cadre de 18 mois. Le délai-cadre commence à courir le jour pour lequel la première indemnité journalière est versée.
+3
+Le congé peut être pris en une fois ou sous la forme de journées.
+27
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 68
 Congés payés de courte durée (art. 118 LPers) – Autres cas
 1
@@ -1281,12 +1301,6 @@ Art. 69
 
 …
 
-27
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 70
 Congés non payés (art. 120 LPers)
 1
@@ -1304,6 +1318,13 @@ Avis préalable
 1
 Le collaborateur ou la collaboratrice qui va interrompre son travail en vertu
 d'un congé en informe assez tôt son supérieur ou sa supérieure hiérarchique.
+
+28
+
+122.70.11
+
+Personnel de l'Etat – R
+
 5.7
 
 Charge publique (art. 119 LPers)
@@ -1334,13 +1355,6 @@ Avis préalable
 Le collaborateur ou la collaboratrice informe assez tôt son supérieur ou sa
 supérieure hiérarchique de chaque absence nécessitée par l'exercice de sa
 charge.
-
-28
-
-122.70.11
-
-Personnel de l'Etat – R
-
 5.8
 
 Années de service (art. 47 al. 4 LPers)
@@ -1353,6 +1367,13 @@ perçu pour cette activité un traitement mensualisé.
 2
 Toutefois, en cas d'interruption d'activité de plus de deux ans, les années
 d'activité précédant cette interruption ne comptent pas comme années de service. Les dispositions transitoires sont réservées.
+
+29
+
+122.70.11
+
+Personnel de l'Etat – R
+
 5.9
 
 Grève (art. 68 et 68a LPers)
@@ -1380,13 +1401,7 @@ supplémentaires ou une autre forme de compensation n'est pas possible.
 Art. 75c Grève (art. 68 LPers) – Service minimal
 1
 Sur le préavis des Directions et des établissements, le Conseil d'Etat détermine les secteurs d'activité soumis à un service minimal.
-
-29
-
-122.70.11
-
-Personnel de l'Etat – R
-
+2
 Pour assurer le service minimal, les collaborateurs et collaboratrices s'annoncent, préalablement à la grève, à leur supérieur-e et s'organisent, sous la
 responsabilité de leur chef ou cheffe de service, ou du ou de la responsable de
 l'organe désigné par la direction de l'établissement. En cas de désaccord, celui-ci ou celle-ci choisit les collaborateurs et collaboratrices chargés d'assurer
@@ -1394,7 +1409,12 @@ le service minimal.
 3
 La loi sur la responsabilité civile des collectivités publiques et de leurs
 agents est réservée.
-2
+
+30
+
+122.70.11
+
+Personnel de l'Etat – R
 
 6
 6.1
@@ -1412,27 +1432,20 @@ Lors d'une absence de longue durée, ou en cas d'absences répétées de courte
 durée, la Direction, l'établissement ou le Service du personnel et d'organisation peuvent en tout temps exiger un certificat médical ou demander que le
 collaborateur ou la collaboratrice soit examiné-e par le médecin-conseil de
 l'Etat.
+3
 Le versement du traitement est suspendu si, malgré un rappel, le certificat
 médical n'est pas produit ou l'examen demandé pas subi.
-3
-
 Art. 77
 
 Constatation de la maladie non professionnelle en cas de difficultés éprouvées dans l'exercice de la fonction
 1
 Lorsque le collaborateur ou la collaboratrice paraît éprouver, pour des raisons de santé, des difficultés dans l'exercice de sa fonction, l'autorité d'engagement peut exiger qu'il ou elle se soumette à un examen médical, dont le résultat est communiqué au médecin-conseil de l'Etat.
-2
 Le médecin-conseil de l'Etat peut, au besoin, faire procéder ou procéder luimême à un nouvel examen.
 3
 Le médecin-conseil de l'Etat détermine, si nécessaire, la date à partir de laquelle le collaborateur ou la collaboratrice est considéré-e comme étant en incapacité totale ou partielle de travail au sens de l'ordonnance du 16 septembre
 2003 sur la garantie de la rémunération en cas de maladie ou d'accident du
 personnel de l'Etat.
-
-30
-
-122.70.11
-
-Personnel de l'Etat – R
+2
 
 Art. 78
 Prime d'assurance-accidents obligatoire (LAA)
@@ -1443,12 +1456,19 @@ Constatation de l'accident et de la maladie professionnelle
 1
 La constatation d'un accident et d'une maladie professionnelle d'un collaborateur ou d'une collaboratrice est régie par les articles 53 à 60 de l'ordonnance
 fédérale sur l'assurance-accidents (OLAA).
-2
+31
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Le collaborateur ou la collaboratrice fait immédiatement parvenir à son chef
 ou à sa cheffe de service, au moyen de la formule établie à cet effet, les renseignements exigés par l'article 53 al. 1 OLAA, concernant:
 a) le moment, le lieu, les circonstances et les suites de l'accident;
 b) le médecin traitant ou l'établissement hospitalier;
 c) les responsables et les assurances intéressés.
+2
+
 Art. 80
 Garantie de la rémunération
 1
@@ -1470,13 +1490,6 @@ femmes dès le sixième mois de grossesse;
 c) l'interdiction du travail de nuit durant les huit semaines qui précèdent
 l'accouchement;
 d) la possibilité offerte d'un travail de jour aux femmes enceintes qui, durant leur grossesse, ne veulent pas travailler la nuit ou, à défaut, le paiement du traitement à raison de 80 %.
-
-31
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 82
 
 Congé de maternité – Personnel engagé pour une durée indéterminée
@@ -1484,30 +1497,36 @@ Congé de maternité – Personnel engagé pour une durée indéterminée
 Sous réserve de l'alinéa 2, le congé de maternité peut être pris en partie
 avant et en totalité ou en partie après l'accouchement. La part du congé de
 maternité prise après l'accouchement n'est pas fractionnable.
-2
+
+32
+
+122.70.11
+
+Personnel de l'Etat – R
+
 La collaboratrice peut prendre jusqu'à deux semaines de son congé payé de
 maternité avant la date présumée de l'accouchement. Si le solde du congé
 payé de maternité n'est pas suffisant pour couvrir les seize semaines qui
 suivent l'accouchement, les semaines non couvertes sont, sur requête de la
 collaboratrice, considérées comme congé non payé. Dans tous les cas, la collaboratrice ne peut revenir travailler dans les huit semaines qui suivent l'accouchement.
 3
-En application de l'article 113 al. 2 LPers, la réduction du congé payé durant
-la première année de service est maintenue si, au terme du congé payé de
-douze semaines, la collaboratrice prend un congé non payé d'une durée supérieure à six mois.
+…
 4
-Lorsque, en raison de sa grossesse, une collaboratrice ne paraît plus apte à
-remplir sa fonction, le chef ou la cheffe de service peut, en accord avec l'entité de gestion, l'obliger à prendre jusqu'à six semaines du congé payé de maternité avant la date présumée de l'accouchement. Si la collaboratrice conteste
-son inaptitude, elle est soumise à un examen du médecin-conseil de l'Etat.
+…
+2
+
 Art. 83
 
 Congé de maternité – Personnel engagé pour une durée déterminée
 1
 Le congé de maternité prend fin au plus tard au terme du contrat.
 2
-Lorsque la collaboratrice a été engagée pour une durée inférieure à un an, la
-durée du congé payé de maternité est de huit semaines. Toutefois, lorsque la
-collaboratrice était déjà enceinte lors de l'engagement, la durée du congé payé
-de maternité est de quatre semaines. L'alinéa 1 reste réservé.
+…
+Art. 83a Congé de maternité – En cas d'hospitalisation du nouveau-né
+1
+En cas d'hospitalisation du nouveau-né, la durée du congé de maternité est
+prolongée conformément aux dispositions de la loi fédérale sur les allocations
+pour perte de gain.
 Art. 84
 
 Durée du travail en cas de grossesse et de maternité et allaitement
@@ -1520,18 +1539,8 @@ Les mères qui allaitent peuvent disposer des temps nécessaires pour allaiter
 ou tirer leur lait. Au cours de la première année de la vie de l'enfant, le temps
 pris pour allaiter ou tirer le lait est comptabilisé comme temps de travail rémunéré dans les limites suivantes:
 a) pour une journée de travail jusqu'à 4 heures: 30 minutes;
-32
-
-122.70.11
-
-Personnel de l'Etat – R
-
-b)
-c)
-
-pour une journée de travail de plus de 4 heures: 60 minutes;
-pour une journée de travail de plus de 7 heures: 90 minutes.
-
+b) pour une journée de travail de plus de 4 heures: 60 minutes;
+c) pour une journée de travail de plus de 7 heures: 90 minutes.
 Art. 85
 
 Résiliation des rapports de service au terme du congé de maternité
@@ -1539,13 +1548,21 @@ Résiliation des rapports de service au terme du congé de maternité
 Lorsqu'une collaboratrice enceinte résilie ses rapports de service pour la
 date de l'accouchement, les effets de la résiliation sont reportés à la fin de la
 période de congé payé prévue par l'article 113 LPers.
-2
+
+33
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Lorsqu'une collaboratrice désire diminuer son taux d'activité après son
 congé de maternité, elle en fait la demande avant le début de son congé. Si la
 requête est agréée, le contrat est modifié par un avenant fixant le nouveau
 taux d'activité. Si la requête est refusée, pour des motifs liés au fonctionnement du service, soit la collaboratrice reprend son activité au taux d'activité
 initialement prévu, soit elle démissionne. Dans tous les cas, la collaboratrice
 n'a pas un droit à une modification de son taux d'activité.
+2
+
 Art. 86
 Cotisation à la Caisse de prévoyance
 1
@@ -1557,10 +1574,10 @@ Congé de paternité (art. 114a LPers)
 
 Art. 86a Congé de paternité
 1
-Sur présentation de l'acte de naissance ou d'une pièce officielle, le collaborateur a droit à un congé payé de paternité de cinq jours ouvrables.
+Sur présentation de l'acte de naissance ou d'une pièce officielle, le collaborateur a droit à un congé payé de paternité de quinze jours ouvrables.
 2
 Le congé peut être pris en une fois ou fractionné. Il doit être pris au plus
-tard dans l'année qui suit la naissance. L'article 71 est applicable.
+tard dans les six mois qui suivent la naissance. L'article 71 est applicable.
 6.3 Service militaire, service civil ou de protection civile (art. 111
 LPers)
 Art. 87
@@ -1573,18 +1590,19 @@ obligatoires, la durée du droit au traitement entier peut être prolongée sur
 deux mois au plus. Si le collaborateur ou la collaboratrice quitte l'Etat l'année
 suivante, il ou elle est alors tenu-e de rembourser pro rata temporis la part de
 traitement versée en trop.
-33
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 88
 Avis préalable
 1
 Le collaborateur ou la collaboratrice qui doit interrompre son travail pour
 cause de service militaire, de service civil ou de protection civile en informe
 assez tôt son supérieur ou sa supérieure hiérarchique.
+
+34
+
+122.70.11
+
+Personnel de l'Etat – R
+
 7 Système salarial
 7.1 Echelles et barèmes particuliers
 Art. 89
@@ -1612,11 +1630,12 @@ Le Conseil d'Etat rend chaque année une décision relative à l'adaptation des
 2
 Pour calculer le renchérissement, le Conseil d'Etat se fonde sur l'indice
 suisse des prix à la consommation du mois de novembre.
-3
 La première fois avec effet au 1er janvier 2007, le Conseil d'Etat procède
 obligatoirement à une adaptation des échelles et des barèmes particuliers,
 conformément à l'article 81 al. 3 LPers. L'adaptation porte au plus sur la différence entre l'indice suisse des prix à la consommation de novembre 2006 et
 l'indice effectivement appliqué aux échelles à cette date.
+3
+
 Art. 92
 
 Adaptation à l'évolution des salaires réels – En général (art. 81
@@ -1624,18 +1643,18 @@ LPers)
 1
 Le Conseil d'Etat rend chaque année une décision relative à l'adaptation des
 échelles et des barèmes particuliers à l'évolution des salaires réels.
+2
+Pour établir l'évolution servant de référence, l'Etat se réfère aux statistiques
+fédérales des salaires fournies par l'Office fédéral de la statistique, notamment par son Service de centralisation des statistiques de l'assurance-accidents. L'Etat participe en outre à des enquêtes salariales. Sur ces bases, et
+après consultation du personnel, le Conseil d'Etat détermine le taux servant
+de référence (taux de référence de l'évolution des salaires réels).
 
-34
+35
 
 122.70.11
 
 Personnel de l'Etat – R
 
-Pour établir l'évolution servant de référence, l'Etat se réfère aux statistiques
-fédérales des salaires fournies par l'Office fédéral de la statistique, notamment par son Service de centralisation des statistiques de l'assurance-accidents. L'Etat participe en outre à des enquêtes salariales. Sur ces bases, et
-après consultation du personnel, le Conseil d'Etat détermine le taux servant
-de référence (taux de référence de l'évolution des salaires réels).
-3
 L'évolution des traitements du personnel de l'Etat est établie sur la base de
 la différence de la masse salariale d'une année à l'autre, à effectif et renchérissement constants (taux d'évolution des traitements réels du personnel de
 l'Etat). Toutefois, les revalorisations consécutives à Evalfri, les primes individuelles et d'équipe ainsi que les avancements et promotions ne sont pas pris
@@ -1645,7 +1664,7 @@ La première fois en 2006 avec effet au 1 er janvier 2007, le Conseil d'Etat est
 tenu de procéder à une adaptation des échelles et des barèmes particuliers,
 conformément à l'article 81 al. 4 LPers. L'adaptation porte au plus sur la différence entre la référence établie selon l'alinéa 2 (taux de référence de l'évolution des salaires réels) et l'évolution des traitements réels établie selon l'alinéa
 3 (taux d'évolution des traitements réels du personnel de l'Etat).
-2
+3
 
 Art. 93
 7.2
@@ -1669,13 +1688,6 @@ Art. 96
 1
 Le treizième salaire est versé chaque année à raison de 50 % en juin et de
 50 % en décembre.
-
-35
-
-122.70.11
-
-Personnel de l'Etat – R
-
 7.4
 
 Prestation liée au marché du travail
@@ -1686,8 +1698,17 @@ Octroi individuel – Principe (art. 84 LPers)
 La prestation liée au marché du travail peut être individuellement octroyée
 lorsque les conditions cumulatives suivantes sont remplies:
 a) les règles ordinaires applicables en matière de rémunération ne permettent pas d'engager ou de conserver le collaborateur ou la collaboratrice;
-b) le collaborateur ou la collaboratrice possède des compétences particulières qui sont nécessaires à l'accomplissement des tâches qui lui seront
+36
+
+122.70.11
+
+Personnel de l'Etat – R
+
+b)
+
+le collaborateur ou la collaboratrice possède des compétences particulières qui sont nécessaires à l'accomplissement des tâches qui lui seront
 ou sont confiées.
+
 Art. 98
 
 Octroi individuel – Octroi sous forme de paliers avancés (art. 84
@@ -1707,22 +1728,17 @@ Art. 99
 
 Octroi individuel – Octroi sous forme de supplément de traitement (art. 84 LPers)
 1
-La prestation peut consister dans l'octroi d'un supplément de traitement égal
-au plus à 20 % du traitement de base maximal prévu pour la fonction, treizième salaire compris.
+Le Conseil d'Etat décide de l'octroi d'un supplément de traitement égal au
+plus à 20 % du traitement de base maximal prévu pour la fonction, treizième
+salaire compris.
 2
-Le Conseil d'Etat décide de l'octroi et du montant de la prestation, sur la
-proposition de l'autorité d'engagement munie du préavis du Service du personnel et d'organisation.
+Dans des cas exceptionnels, le Conseil d'Etat peut allouer une prestation allant au-delà de la limite des 20 % prévue.
 3
+Le préavis du Service du personnel et d'organisation est requis.
+4
 Le maintien, la réduction ou la suppression de la prestation fait l'objet d'un
 rapport périodique adressé au Conseil d'Etat par l'autorité d'engagement. Le
 Service du personnel et d'organisation donne son préavis.
-
-36
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 100 Octroi à une catégorie de personnel (art. 84 LPers)
 1
 La prestation liée au marché du travail peut être octroyée à un ensemble de
@@ -1735,6 +1751,12 @@ Le Conseil d'Etat décide de l'octroi et du montant de la prestation sur le pré
 3
 A la suite d'une analyse du marché du travail et sur la base d'enquêtes salariales, le Service du personnel et d'organisation propose périodiquement au
 Conseil d'Etat le maintien, la réduction ou la suppression de la prestation.
+37
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Art. 101 Disposition commune (art. 84 LPers)
 1
 La prestation est soumise au renchérissement ainsi qu'aux cotisations légales
@@ -1763,41 +1785,39 @@ Art. 103 Montant et date d'octroi (art. 88 LPers)
 1
 L'augmentation annuelle déterminante pour les traitements classés dans les
 échelles de traitements est égale à la valeur d'un palier.
+2
+L'augmentation annuelle est octroyée chaque année, au début de l'année civile. Toutefois, la première augmentation annuelle est octroyée au terme des
+douze premiers mois d'activité, à moins que le contrat d'engagement n'ait prévu une autre date.
+3
+L'augmentation annuelle déterminante pour les traitements fixés dans les barèmes particuliers, ainsi que la date d'octroi, est réglée dans les dispositions
+spécifiques aux catégories de personnel concernées.
+Art. 104 Octroi d'une augmentation extraordinaire (art. 88 LPers)
+1
+L'autorité d'engagement peut octroyer au début de l'année civile une augmentation annuelle dépassant la valeur d'un palier mais au plus de deux paliers lorsque, sur la base d'une appréciation globale du comportement, des aptitudes et de la qualité des prestations, le collaborateur ou la collaboratrice dépasse les exigences de la fonction et du poste de travail.
 
-37
+38
 
 122.70.11
 
 Personnel de l'Etat – R
 
-L'augmentation annuelle est octroyée chaque année, au début de l'année civile. Toutefois, la première augmentation annuelle est octroyée au terme de la
-période probatoire, à moins que le contrat d'engagement n'ait prévu une autre
-date.
-3
-L'augmentation annuelle déterminante pour les traitements fixés dans les barèmes particuliers, ainsi que la date d'octroi, est réglée dans les dispositions
-spécifiques aux catégories de personnel concernées.
-2
-
-Art. 104 Octroi d'une augmentation extraordinaire (art. 88 LPers)
-1
-L'autorité d'engagement peut octroyer au début de l'année civile une augmentation annuelle dépassant la valeur d'un palier mais au plus de deux paliers au collaborateur ou à la collaboratrice dont l'évaluation des prestations
-se situe au degré le plus élevé d'appréciation.
 Art. 105
 
 Refus ou report en cas d'insuffisance des prestations (art. 89
 LPers)
 1
-Le refus ou le report de l'augmentation annuelle ne peut être décidé qu'à la
-suite d'une évaluation des prestations. Celle-ci doit démontrer une insuffisance par rapport aux exigences du poste.
+Le refus ou le report de l'augmentation annuelle ne peut être décidé que sur
+la base d'une appréciation globale du comportement, des aptitudes et de la
+qualité des prestations du collaborateur ou de la collaboratrice. Celle-ci doit
+démontrer une insuffisance par rapport aux exigences du poste.
 2
 En cas d'insuffisance partielle liée aux aptitudes, l'augmentation annuelle est
 partielle et correspond à un demi-palier. La seconde partie du palier peut être
-octroyée avec effet au 1er juillet si une nouvelle évaluation démontre que les
-prestations se sont améliorées et correspondent totalement aux exigences du
-poste.
+octroyée avec effet au 1er juillet si une nouvelle appréciation globale démontre que les prestations se sont améliorées et correspondent totalement aux
+exigences du poste.
 3
 Reste réservée l'éventuelle procédure de résiliation des rapports de service
-prévue aux articles 26 et 27.
+prévue aux articles 29 et 30.
 Art. 106 Non-octroi pour d'autres motifs (art. 88 et 89 LPers)
 1
 L'augmentation annuelle n'est pas octroyée dans les cas suivants:
@@ -1808,20 +1828,12 @@ sont dues aux vacances, à la maladie ou à l'accident professionnels ou
 encore au congé de maternité, ont dépassé six mois;
 d) le contrat prévoit un traitement fixe en raison d'un engagement temporaire d'une durée inférieure à deux ans;
 e) le contrat a été négocié sur la base d'un traitement fixe pendant une durée déterminée, pour des raisons liées au marché du travail.
-
-38
-
-122.70.11
-
-Personnel de l'Etat – R
-
+2
 Lorsque le traitement reste fixé durablement en classe inférieure, le droit à
 l'augmentation annuelle peut être octroyé, sur décision de l'autorité d'engagement.
 3
 Les conditions contractuelles relatives au droit et à la périodicité de l'augmentation annuelle des collaborateurs et des collaboratrices dont le traitement
 est classé dans l'échelle spéciale sont réservées.
-2
-
 7.7
 
 Promotion et changement de poste
@@ -1832,18 +1844,24 @@ Constitue une promotion sans changement de fonction le passage d'une
 classe de traitement à une autre sans changement de la fonction de référence,
 conformément au tableau de classification des fonctions arrêté par le Conseil
 d'Etat.
-2
+39
+
+122.70.11
+
+Personnel de l'Etat – R
+
 La promotion est décidée par l'autorité d'engagement, en accord avec le Service du personnel et d'organisation, dans le cadre budgétaire prévu et aux
 conditions alternatives suivantes:
 a) en cas de modification des exigences liées au poste de travail;
 b) pour des motifs liés à la formation ou à l'expérience accrue du collaborateur ou de la collaboratrice.
 3
-Dans tous les cas, la promotion n'a lieu que lorsqu'une évaluation formelle
-des prestations a démontré que le collaborateur ou la collaboratrice répond
-pleinement aux exigences du poste.
+Dans tous les cas, la promotion n'a lieu que lorsqu'une appréciation globale
+du comportement, des aptitudes et de la qualité des prestations du collaborateur ou de la collaboratrice a démontré que ce dernier ou cette dernière répond pleinement aux exigences du poste.
 4
 Le nouveau traitement est au moins égal à l'ancien traitement majoré de la
 valeur d'un palier de la nouvelle classe.
+2
+
 Art. 108 Promotion avec changement de fonction
 1
 Constitue une promotion avec changement de fonction le transfert à un
@@ -1855,31 +1873,32 @@ conditions alternatives suivantes:
 a) en cas de repourvue d'un poste vacant;
 b) en cas de modification de la définition du poste de travail entraînant le
 rattachement de celui-ci à une nouvelle fonction de référence.
-
-39
-
-122.70.11
-
-Personnel de l'Etat – R
-
-Dans tous les cas, la promotion n'a lieu qu'après une évaluation formelle des
-prestations démontrant que le collaborateur ou la collaboratrice dépasse sur
-tous les points les exigences minimales prévues pour le poste occupé avant la
-décision de promotion.
+3
+Dans tous les cas, la promotion n'a lieu que lorsqu'une appréciation globale
+du comportement, des aptitudes et de la qualité des prestations du collaborateur ou la collaboratrice a démontré que ce dernier ou cette dernière dépasse
+les exigences minimales prévues pour le poste occupé avant la décision de
+promotion.
 4
 Le nouveau traitement est fixé conformément à l'article 87 LPers. Il est au
 moins égal à l'ancien traitement majoré de la valeur d'un palier de la nouvelle
 classe.
 5
 Sont réservés les cas soumis aux articles 34 et 35 LPers.
-3
-
 Art. 109 Changement de poste
 1
 Constitue un changement de poste le transfert à un nouveau poste à la suite
 de:
 a) l'occupation d'un autre poste correspondant à la même fonction de référence;
-b) l'occupation d'une fonction de référence qui n'est hiérarchiquement pas
+
+40
+
+122.70.11
+
+Personnel de l'Etat – R
+
+b)
+
+l'occupation d'une fonction de référence qui n'est hiérarchiquement pas
 supérieure à celle qui était précédemment exercée.
 2
 Le nouveau traitement est fixé conformément à l'article 87 LPers. L'ancien
@@ -1907,12 +1926,6 @@ L'allocation est versée dès et y compris le mois au cours duquel les condition
 Le droit à l'allocation doit être invoqué par le collaborateur ou la collaboratrice. Il n'est pas octroyé avec un effet rétroactif de plus de deux ans lorsque
 le collaborateur ou la collaboratrice a négligé de faire valoir son droit en
 temps utile.
-40
-
-122.70.11
-
-Personnel de l'Etat – R
-
 Art. 112 Répartition de l'allocation
 1
 Lorsque deux personnes peuvent prétendre à l'octroi d'une allocation pour le
@@ -1923,10 +1936,18 @@ la moitié de l'allocation.
 Lorsque les deux personnes travaillent à temps partiel, elle est versée en
 proportion du taux d'activité de chacune, mais ne peut dépasser au total une
 allocation complète; le cas échéant, le montant versé est réduit proportionnellement.
-3
+
+41
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Lorsque l'une des personnes travaille au service de l'Etat et l'autre au service
 d'une institution subventionnée, l'allocation versée par l'Etat est fixée en proportion du taux d'activité au service de l'Etat. L'allocation versée par l'institution subventionnée est fixée en complément de celle de l'Etat, jusqu'à concurrence d'une allocation complète, en proportion du taux d'activité au service de
 l'institution subventionnée.
+3
+
 7.9
 
 Gratification d'ancienneté (art. 98 LPers)
@@ -1953,28 +1974,29 @@ Art. 115 Modalités de la prise du congé payé
 Le congé payé peut être pris en une fois ou fractionné. La date de la prise de
 congé est fixée en fonction des besoins du service par le chef ou la cheffe de
 service, sur la proposition du collaborateur ou de la collaboratrice.
-
-41
-
-122.70.11
-
-Personnel de l'Etat – R
-
+2
 Le collaborateur ou la collaboratrice peut prendre tout ou partie du congé
 payé juste avant la retraite.
 3
 En cas de cessation d'activité, les congés échus et non pris sont payés sur la
 base du dernier traitement mensuel, en proportion de celui-ci.
-2
+
+42
+
+122.70.11
+
+Personnel de l'Etat – R
 
 Art. 116 Report de la gratification
 1
-Lorsque le collaborateur ou la collaboratrice ne répond pas pleinement aux
-exigences du poste, l'autorité d'engagement peut, sur la base d'une évaluation
-des prestations, reporter d'une année l'octroi de la gratification d'ancienneté.
-L'octroi de la gratification l'année suivante est subordonné à une nouvelle
-évaluation des prestations qui démontre que le collaborateur ou la collaboratrice répond pleinement aux exigences du poste. Les articles 26 et 27 sont en
-outre réservés.
+Lorsqu'une appréciation globale du comportement, des aptitudes et de la
+qualité des prestations du collaborateur ou de la collaboratrice démontre que
+ce dernier ou cette dernière ne répond pas pleinement aux exigences du poste,
+l'autorité d'engagement peut reporter d'une année l'octroi de la gratification
+d'ancienneté. L'octroi de la gratification l'année suivante est subordonné à une
+nouvelle appréciation qui démontre que le collaborateur ou la collaboratrice
+répond pleinement aux exigences du poste. Les articles 29 et 30 sont en outre
+réservés.
 8
 8.1
 
@@ -1984,11 +2006,10 @@ Indemnité de remplacement (art. 99 LPers)
 Art. 117
 1
 L'indemnité de remplacement n'est due que pour les remplacements d'une
-durée minimale de trois mois.
+durée minimale de deux mois.
 2
-L'indemnité correspond à la moitié de la différence entre le traitement auquel le collaborateur ou la collaboratrice aurait pu prétendre à la suite d'une
-promotion dans cette fonction selon l'article 108 et le traitement qu'il ou elle
-touche dans sa fonction d'origine. Elle est au moins égale à la valeur d'un palier.
+L'indemnité de remplacement correspond au traitement auquel le collaborateur ou la collaboratrice aurait pu prétendre à la suite d'une promotion dans
+cette fonction selon l'article 108.
 3
 L'octroi de l'indemnité est décidé par l'autorité d'engagement, sur le préavis
 du Service du personnel et d'organisation.
@@ -2004,7 +2025,7 @@ Les frais de transport sont à la charge de l'Etat.
 3
 Les frais d'installation sont indemnisés par le versement d'un montant qui figure dans l'annexe 3 du présent règlement.
 
-42
+43
 
 122.70.11
 
@@ -2053,7 +2074,7 @@ même si le parcours est interrompu pour raison de service.
 4
 Le collaborateur ou la collaboratrice au bénéfice d'une autorisation d'utiliser
 un véhicule privé peut être tenu-e de transporter gratuitement d'autres collaborateurs ou collaboratrices, des tiers et du matériel.
-43
+44
 
 122.70.11
 
@@ -2101,7 +2122,7 @@ le collaborateur ou la collaboratrice qui a acquis un abonnement demi-tarif
 facture le prix entier de chaque voyage jusqu'à ce que les frais d'abonnement
 soient couverts. Un décompte est établi.
 
-44
+45
 
 122.70.11
 
@@ -2146,7 +2167,7 @@ a) de 6 heures à 9 heures;
 b) de 11 h 30 à 14 heures;
 c) de 18 h 30 à 21 heures.
 
-45
+46
 
 122.70.11
 
@@ -2175,8 +2196,8 @@ Lorsque le collaborateur ou la collaboratrice ne peut rentrer à son domicile
 pour y prendre son repas en raison d'un lieu de travail mobile (p. ex. chantier), il ou elle a droit à une indemnité de repas dont le montant est fixé dans
 l'annexe 3 du présent règlement.
 2
-La pause minimale de trois quarts d'heure, destinée à la consommation du
-repas, ne compte pas comme temps de travail.
+La pause minimale d'une demi-heure, destinée à la consommation du repas,
+ne compte pas comme temps de travail.
 Art. 129b Indemnités durant le travail de nuit
 1
 Le personnel tenu de travailler entre 20 et 6 heures a droit à des indemnités
@@ -2195,7 +2216,7 @@ Les indemnités de collation et de repas ne sont pas cumulables.
 5
 Lorsque le service ou l'établissement fournit des prestations en nature couvrant adéquatement les besoins du personnel travaillant la nuit, les indemnités de collation et de repas soit sont remplacées par ces prestations, soit correspondent au plus au prix d'acquisition de celles-ci.
 
-46
+47
 
 122.70.11
 
@@ -2251,7 +2272,7 @@ repas, de nuitées et de matériel liées à l'exercice du mandat) lui demeurent
 toutefois acquis.
 2
 
-47
+48
 
 122.70.11
 
@@ -2295,7 +2316,7 @@ du marché et compte tenu d'éventuels avantages ou inconvénients de service.
 2
 Il est adapté tous les deux ans à l'évolution du prix du marché.
 
-48
+49
 
 122.70.11
 
@@ -2336,7 +2357,7 @@ Art. 138 Personnel soignant et médico-technique
 La Direction ou l'établissement auquel est rattachée une catégorie de personnel soignant peut octroyer à celle-ci une heure de congé pour cinq heures
 de piquet en lieu et place de l'indemnité de piquet prévue à l'article 57.
 
-49
+50
 
 122.70.11
 
@@ -2377,7 +2398,7 @@ une décision de première instance portant sur les rapports de service de droit
 public et comprenant une discrimination au sens de la loi fédérale du 24 mars
 1995 sur l'égalité entre femmes et hommes invoquée par la partie recourante.
 
-50
+51
 
 122.70.11
 
@@ -2435,7 +2456,7 @@ an est considéré-e au 1er janvier 2003 comme étant en période probatoire au
 sens de l'article 31 LPers.
 1
 
-51
+52
 
 122.70.11
 
@@ -2479,7 +2500,7 @@ Au terme d'une année d'activité depuis son entrée au service de l'Etat, mais
 au plus tôt le 1er juillet 2003, le collaborateur ou la collaboratrice bénéficie de
 la reconnaissance officielle d'agent ou agente des services publics, aux conditions de l'article 32 LPers.
 
-52
+53
 
 122.70.11
 
@@ -2527,7 +2548,7 @@ Art. 150
 1
 La garantie de poste au sens de l'article 33 correspond au taux d'activité figurant dans l'acte de nomination.
 
-53
+54
 
 122.70.11
 
@@ -2582,7 +2603,7 @@ c)
 lorsque l'ancien traitement était fixé en classe inférieure, le nouveau
 traitement est fixé dans la nouvelle échelle à la classe correspondante,
 au niveau du palier supérieur le plus proche de l'ancien traitement.
-54
+55
 
 122.70.11
 
@@ -2630,7 +2651,7 @@ niveau acquis par le collaborateur ou la collaboratrice.
 Ce montant est versé chaque année au mois de décembre, en fonction du
 taux moyen d'activité sur l'année.
 
-55
+56
 
 122.70.11
 
@@ -2648,7 +2669,7 @@ Dispositions finales
 Art. 156 Abrogations
 1
 Le règlement du 10 juillet 1985 du personnel de l'Etat (RPE; RSF
-122.70.11) est abrogé, sous réserve des articles 135 à 145 qui restent applicables jusqu'à l'entrée en vigueur de l'ordonnance relative à la formation
+122.70.11) est abrogé, sous réserve des articles 135 à 144 qui restent applicables jusqu'à l'entrée en vigueur de l'ordonnance relative à la formation
 continue et à l'introduction d'un système d'encouragement des inventions et
 suggestions du personnel. 1)
 2
@@ -2676,12 +2697,12 @@ Barème pour le calcul de la durée des vacances (art. 61 al. 2)
 Barème pour le calcul de l'indemnité kilométrique (art. 126)
 Indemnités diverses
 Dispositions du règlement du 10 juillet 1985 du personnel de
-l’Etat relatives aux inventions et suggestions (art. 156 al. 1)
+l'Etat relatives aux inventions et suggestions (art. 156 al. 1)
 
 Voir art. 32 al. 2 de l'ordonnance du 30.05.2012 relative à la formation continue du personnel
 de l'Etat (RSF 122.70.13).
 
-56
+57
 
 122.70.11
 
@@ -2843,7 +2864,7 @@ modifié
 modifié
 introduit
 
-57
+58
 
 Entrée en
 vigueur
@@ -3112,280 +3133,6 @@ introduit
 introduit
 introduit
 introduit
-
-58
-
-Entrée en
-vigueur
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-
-Source (ROF depuis 2002)
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-
-122.70.11
-
-Personnel de l'Etat – R
-Adoption
-
-Elément touché
-
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-16.12.2003
-16.12.2003
-17.02.2004
-27.02.2004
-13.05.2005
-18.05.2005
-25.04.2006
-07.11.2006
-07.11.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-12.12.2006
-03.07.2007
-18.12.2007
-08.01.2008
-08.07.2008
-09.12.2008
-09.12.2008
-09.12.2008
-09.12.2008
-09.12.2008
-14.12.2009
-14.12.2009
-14.12.2009
-22.12.2009
-22.12.2009
-22.12.2009
-30.11.2010
-30.11.2010
-14.12.2010
-
-Art. 146
-Art. 147
-Art. 148
-Section 10.2
-Art. 149
-Section 10.3
-Art. 150
-Section 10.4
-Art. 151
-Section 10.5
-Art. 152
-Art. 153
-Art. 154
-Art. 155
-Section 11
-Art. 156
-Art. 157
-Art. 137
-Annexe 3
-Art. 137
-Art. 128
-Art. 57
-Art. 3
-Art. 82
-Art. 67
-Annexe 3
-Section 8.3a
-Art. 129a
-Art. 129b
-Art. 132
-Art. 136
-Annexe 3
-Annexe 3
-Art. 136
-Annexe 3
-Art. 3
-Annexe 2
-Art. 60
-Art. 60
-Art. 62
-Art. 64
-Annexe 1
-Art. 67
-Section 6.2a
-Art. 86a
-Art. 47
-Art. 47a
-Art. 58
-Section 9a
-Art. 141a
-Annexe 2
-
-Type de
-modification
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-contenu modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-contenu modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-contenu modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-modifié
-modifié
-modifié
-contenu modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-contenu modifié
 
 59
 
@@ -3412,6 +3159,280 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+Source (ROF depuis 2002)
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+
+122.70.11
+
+Personnel de l'Etat – R
+Adoption
+
+Elément touché
+
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+16.12.2003
+16.12.2003
+17.02.2004
+27.02.2004
+13.05.2005
+18.05.2005
+25.04.2006
+07.11.2006
+07.11.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+12.12.2006
+03.07.2007
+18.12.2007
+08.01.2008
+08.07.2008
+09.12.2008
+09.12.2008
+09.12.2008
+09.12.2008
+09.12.2008
+14.12.2009
+14.12.2009
+14.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+30.11.2010
+30.11.2010
+14.12.2010
+
+Art. 146
+Art. 147
+Art. 148
+Section 10.2
+Art. 149
+Section 10.3
+Art. 150
+Section 10.4
+Art. 151
+Section 10.5
+Art. 152
+Art. 153
+Art. 154
+Art. 155
+Section 11
+Art. 156
+Art. 157
+Art. 137
+Annexe 3
+Art. 137
+Art. 128
+Art. 57
+Art. 3
+Art. 82
+Art. 67
+Annexe 3
+Section 8.3a
+Art. 129a
+Art. 129b
+Art. 132
+Annexe 3
+Art. 136
+Annexe 3
+Art. 136
+Annexe 3
+Art. 3
+Annexe 2
+Art. 60
+Art. 60
+Art. 62
+Art. 64
+Annexe 1
+Art. 67
+Section 6.2a
+Art. 86a
+Art. 47
+Art. 47a
+Art. 58
+Section 9a
+Art. 141a
+Annexe 2
+
+Type de
+modification
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+contenu modifié
+introduit
+introduit
+introduit
+modifié
+contenu modifié
+modifié
+contenu modifié
+modifié
+contenu modifié
+modifié
+contenu modifié
+modifié
+modifié
+modifié
+modifié
+contenu modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+contenu modifié
+
+60
+
+Entrée en
+vigueur
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.2003
 01.06.2005
 01.05.2006
@@ -3421,9 +3442,9 @@ vigueur
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
-01.01.2007
 01.01.2017
+01.01.2007
+01.01.2007
 01.07.2007
 01.01.2008
 01.01.2008
@@ -3474,9 +3495,9 @@ Source (ROF depuis 2002)
 2006_166
 2006_166
 2006_166
-2007_022
-2007_022
 2006_166
+2007_022
+2007_022
 2007_072
 2007_145
 2008_001
@@ -3536,6 +3557,24 @@ Elément touché
 12.06.2019
 12.06.2019
 12.06.2019
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
 
 Art. 37
 Art. 37a
@@ -3554,8 +3593,8 @@ Art. 47
 Art. 47a
 Art. 10
 Art. 2
-Art. 13
 Annexe 3
+Art. 13
 Art. 3
 Section 8.4a
 Art. 131a
@@ -3570,6 +3609,24 @@ Section 5.9
 Art. 75a
 Art. 75b
 Art. 75c
+Art. 2 al. 1, m)
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
+Art. 5 al. 2
+Art. 8 al. 3
+Art. 14 al. 2
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 25 al. 2
+Art. 26 al. 2
+Section 4
+Art. 28
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 2bis
+Art. 29 al. 3
+Art. 29 al. 4
+Art. 29 al. 5
 
 Type de
 modification
@@ -3590,9 +3647,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
 contenu modifié
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -3606,6 +3663,26 @@ introduit
 introduit
 introduit
 introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+
+61
 
 Entrée en
 vigueur
@@ -3626,8 +3703,8 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2015
-01.07.2016
 01.01.2016
+01.07.2016
 01.03.2016
 01.07.2017
 01.07.2017
@@ -3642,24 +3719,26 @@ vigueur
 01.07.2019
 01.07.2019
 01.07.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2003
-01.01.2012
-01.01.2015
-01.01.2018
-01.07.2018
-01.06.2005
-01.01.2008
-01.03.2016
-01.04.2019
-01.07.2012
-
-Source (ROF depuis 2002)
-
 2011_065
 2011_065
 2011_065
@@ -3677,8 +3756,8 @@ Source (ROF depuis 2002)
 2012_126a
 2013_119
 2014_080
-2015_140
 2015_139
+2015_140
 2016_036
 2017_021
 2017_021
@@ -3693,7 +3772,282 @@ Source (ROF depuis 2002)
 2019_049
 2019_049
 2019_049
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
 
+122.70.11
+
+Personnel de l'Etat – R
+Adoption
+
+Elément touché
+
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+
+Art. 29 al. 5, a)
+Art. 29 al. 5, b)
+Art. 29 al. 5, c)
+Art. 29 al. 5, d)
+Art. 30
+Art. 31 al. 2
+Art. 31 al. 3
+Art. 31 al. 5
+Art. 32 al. 2
+Art. 32 al. 3
+Art. 32 al. 4
+Art. 32 al. 5
+Art. 32 al. 6
+Art. 34a
+Art. 45 al. 2
+Art. 45 al. 3
+Art. 45 al. 4
+Art. 64 al. 6
+Art. 66 al. 1
+Art. 67 al. 1, h)
+Art. 67 al. 1, i)
+Art. 67a
+Art. 82 al. 3
+Art. 82 al. 4
+Art. 83 al. 2
+Art. 83a
+Art. 86a al. 1
+Art. 86a al. 2
+Art. 99 al. 1
+Art. 99 al. 2
+Art. 99 al. 3
+Art. 99 al. 4
+Art. 103 al. 2
+Art. 104 al. 1
+Art. 105 al. 1
+Art. 105 al. 2
+Art. 105 al. 3
+Art. 107 al. 3
+Art. 108 al. 3
+Art. 116 al. 1
+Art. 117 al. 1
+Art. 117 al. 2
+Art. 129a al. 2
+Art. 156 al. 1
+Annexe 4
+
+14.12.2021
+
+Art. 2 al. 1, e)
+
+Type de
+modification
+introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre et contenu modifiés
+modifié
+
+62
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
+
+01.01.2022
+
+2021_186
+
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+
+122.70.11
+
+Personnel de l'Etat – R
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -3701,11 +4055,50 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2 al. 1, e)
+Art. 2 al. 1, m)
 Art. 3
 Art. 3
 Art. 3
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
 Art. 3 al. 1, f)
 Art. 5
+Art. 5 al. 2
+Art. 8 al. 3
+Art. 10
+Art. 13
+Art. 14 al. 2
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 25 al. 2
+Art. 26 al. 2
+Section 4
+Art. 28
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 2bis
+Art. 29 al. 3
+Art. 29 al. 4
+Art. 29 al. 5
+Art. 29 al. 5, a)
+Art. 29 al. 5, b)
+Art. 29 al. 5, c)
+Art. 29 al. 5, d)
+Art. 30
+Art. 31 al. 2
+Art. 31 al. 3
+Art. 31 al. 5
+Art. 32 al. 2
+Art. 32 al. 3
+Art. 32 al. 4
+Art. 32 al. 5
+Art. 32 al. 6
+Art. 34a
+Art. 36
+Art. 37
+Art. 37a
+Art. 37b
 
 Type de
 modification
@@ -3715,10 +4108,49 @@ modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
 
 Adoption
 17.12.2002
@@ -3726,37 +4158,165 @@ Adoption
 04.11.2014
 05.12.2017
 08.05.2018
+14.12.2021
+12.10.2021
 18.05.2005
 08.01.2008
 14.03.2016
+12.10.2021
+12.10.2021
 02.04.2019
 07.07.2012
+12.10.2021
+12.10.2021
+03.12.2013
+14.12.2015
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+11.11.2003
+28.06.2011
+28.06.2011
+28.06.2011
 
-60
+63
 
+Entrée en
+vigueur
+01.01.2003
+01.01.2012
+01.01.2015
+01.01.2018
+01.07.2018
+01.01.2022
+01.01.2022
+01.06.2005
+01.01.2008
+01.03.2016
+01.01.2022
+01.01.2022
+01.04.2019
+01.07.2012
+01.01.2022
+01.01.2022
+01.01.2014
+01.07.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2004
+01.01.2012
+01.01.2012
+01.01.2012
+
+Source (ROF depuis 2002)
 2003_008
 2011_096
 2014_080
 2017_107
 2018_029
+2021_186
+2021_133
 2005_049
 2008_001
 2016_036
+2021_133
+2021_133
 2019_023
 2012_060
+2021_133
+2021_133
+2013_119
+2015_140
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2021_133
+2003_162
+2011_065
+2011_065
+2011_065
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
-Art. 10
-Art. 13
-Art. 36
-Art. 37
-Art. 37a
-Art. 37b
 Art. 38
 Art. 39
+Art. 45 al. 2
+Art. 45 al. 3
+Art. 45 al. 4
 Art. 47
 Art. 47
 Art. 47
@@ -3770,9 +4330,14 @@ Art. 60
 Art. 60
 Art. 62
 Art. 64
+Art. 64 al. 6
+Art. 66 al. 1
 Art. 67
 Art. 67
 Art. 67
+Art. 67 al. 1, h)
+Art. 67 al. 1, i)
+Art. 67a
 Art. 68
 Art. 69
 Section 5.9
@@ -3790,26 +4355,21 @@ Section 6.2
 Art. 81
 Art. 82
 Art. 82
+Art. 82 al. 3
+Art. 82 al. 4
 Art. 83
+Art. 83 al. 2
+Art. 83a
 Art. 84
 Art. 84
 Art. 85
-Art. 86
-Section 6.2a
-Art. 86a
-Section 6.3
-Art. 87
-Art. 88
 
 Type de
 modification
 modifié
 modifié
 modifié
-modifié
-introduit
-introduit
-modifié
+abrogé
 modifié
 modifié
 modifié
@@ -3824,9 +4384,14 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 abrogé
 introduit
@@ -3844,26 +4409,21 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
 modifié
-modifié
-modifié
-modifié
-modifié
-introduit
+abrogé
 introduit
 modifié
 modifié
 modifié
 
 Adoption
-03.12.2013
-14.12.2015
-11.11.2003
 28.06.2011
 28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
+12.10.2021
+12.10.2021
+12.10.2021
 22.12.2009
 11.12.2012
 15.01.2013
@@ -3877,9 +4437,14 @@ Adoption
 09.12.2008
 09.12.2008
 09.12.2008
+12.10.2021
+12.10.2021
 07.11.2006
 14.12.2009
 08.05.2018
+12.10.2021
+12.10.2021
+12.10.2021
 30.05.2012
 30.05.2012
 12.06.2019
@@ -3897,29 +4462,24 @@ Adoption
 11.11.2003
 11.11.2003
 25.04.2006
+12.10.2021
+12.10.2021
 11.11.2003
+12.10.2021
+12.10.2021
 11.11.2003
 08.05.2018
 11.11.2003
-11.11.2003
-14.12.2009
-14.12.2009
-11.11.2003
-11.11.2003
-11.11.2003
 
-61
+64
 
 Entrée en
 vigueur
-01.01.2014
-01.07.2016
-01.01.2004
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2010
 01.01.2013
 01.01.2013
@@ -3933,9 +4493,14 @@ vigueur
 01.01.2011
 01.01.2009
 01.01.2009
+01.01.2022
+01.01.2022
 01.01.2007
 01.01.2010
 01.07.2018
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2013
 01.01.2013
 01.07.2019
@@ -3953,26 +4518,21 @@ vigueur
 01.01.2004
 01.01.2004
 01.05.2006
+01.01.2022
+01.01.2022
 01.01.2004
+01.01.2022
+01.01.2022
 01.01.2004
 01.07.2018
 01.01.2004
-01.01.2004
-01.01.2010
-01.01.2010
-01.01.2004
-01.01.2004
-01.01.2004
 
 Source (ROF depuis 2002)
-2013_119
-2015_140
-2003_162
 2011_065
 2011_065
-2011_065
-2011_065
-2011_065
+2021_133
+2021_133
+2021_133
 2009_148
 2012_126
 2012_126a
@@ -3986,9 +4546,14 @@ Source (ROF depuis 2002)
 2008_155
 2008_155
 2008_155
+2021_133
+2021_133
 2006_140
 2009_141
 2018_029
+2021_133
+2021_133
+2021_133
 2012_047
 2012_047
 2019_049
@@ -4006,21 +4571,27 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2006_032
+2021_133
+2021_133
 2003_162
+2021_133
+2021_133
 2003_162
 2018_029
-2003_162
-2003_162
-2009_141
-2009_141
-2003_162
-2003_162
 2003_162
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Art. 86
+Section 6.2a
+Art. 86a
+Art. 86a al. 1
+Art. 86a al. 2
+Section 6.3
+Art. 87
+Art. 88
 Section 7
 Section 7.1
 Art. 89
@@ -4038,43 +4609,43 @@ Section 7.4
 Art. 97
 Art. 98
 Art. 99
+Art. 99 al. 1
+Art. 99 al. 2
+Art. 99 al. 3
+Art. 99 al. 4
 Art. 100
 Art. 101
 Section 7.5
 Art. 102
 Section 7.6
 Art. 103
+Art. 103 al. 2
 Art. 104
+Art. 104 al. 1
 Art. 105
+Art. 105 al. 1
+Art. 105 al. 2
+Art. 105 al. 3
 Art. 106
 Section 7.7
 Art. 107
+Art. 107 al. 3
 Art. 108
+Art. 108 al. 3
 Art. 109
 Section 7.8
 Art. 110
-Art. 111
-Art. 112
-Section 7.9
-Art. 113
-Art. 114
-Art. 115
-Art. 116
-Section 8
-Section 8.1
-Art. 117
-Section 8.2
-Art. 118
-Section 8.3
-Section 8.3.1
-Art. 119
-Art. 120
-Art. 121
-Section 8.3.2
-Art. 122
 
 Type de
 modification
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -4094,6 +4665,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 introduit
@@ -4101,33 +4676,29 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 modifié
-introduit
-modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 
 Adoption
+11.11.2003
+14.12.2009
+14.12.2009
+12.10.2021
+12.10.2021
+11.11.2003
+11.11.2003
+11.11.2003
 11.11.2003
 11.11.2003
 11.11.2003
@@ -4145,45 +4716,45 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
 11.11.2003
 11.11.2003
 11.11.2003
 11.11.2003
 11.11.2003
 11.11.2003
+12.10.2021
+11.11.2003
+12.10.2021
+11.11.2003
+12.10.2021
+12.10.2021
+12.10.2021
 11.11.2003
 11.11.2003
 11.11.2003
+12.10.2021
 11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
+12.10.2021
 11.11.2003
 11.11.2003
 11.11.2003
 
-62
+65
 
 Entrée en
 vigueur
+01.01.2004
+01.01.2010
+01.01.2010
+01.01.2022
+01.01.2022
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
@@ -4201,42 +4772,42 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2022
+01.01.2004
+01.01.2022
+01.01.2004
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2022
 01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
+01.01.2022
 01.01.2004
 01.01.2004
 01.01.2004
 
 Source (ROF depuis 2002)
+2003_162
+2009_141
+2009_141
+2021_133
+2021_133
+2003_162
+2003_162
+2003_162
 2003_162
 2003_162
 2003_162
@@ -4254,37 +4825,29 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
+2021_133
+2021_133
+2021_133
+2021_133
 2003_162
 2003_162
 2003_162
 2003_162
 2003_162
 2003_162
+2021_133
+2003_162
+2021_133
+2003_162
+2021_133
+2021_133
+2021_133
 2003_162
 2003_162
 2003_162
+2021_133
 2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
+2021_133
 2003_162
 2003_162
 2003_162
@@ -4293,6 +4856,28 @@ Source (ROF depuis 2002)
 
 Personnel de l'Etat – R
 Elément touché
+Art. 111
+Art. 112
+Section 7.9
+Art. 113
+Art. 114
+Art. 115
+Art. 116
+Art. 116 al. 1
+Section 8
+Section 8.1
+Art. 117
+Art. 117 al. 1
+Art. 117 al. 2
+Section 8.2
+Art. 118
+Section 8.3
+Section 8.3.1
+Art. 119
+Art. 120
+Art. 121
+Section 8.3.2
+Art. 122
 Art. 123
 Art. 124
 Art. 125
@@ -4304,6 +4889,7 @@ Art. 128
 Art. 129
 Section 8.3a
 Art. 129a
+Art. 129a al. 2
 Art. 129b
 Section 8.4
 Art. 130
@@ -4321,6 +4907,227 @@ Section 9
 Art. 135
 Art. 136
 Art. 136
+
+Type de
+modification
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+
+Adoption
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+12.10.2021
+11.11.2003
+11.11.2003
+11.11.2003
+12.10.2021
+12.10.2021
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+27.02.2004
+11.11.2003
+12.12.2006
+12.12.2006
+12.10.2021
+12.12.2006
+11.11.2003
+11.11.2003
+11.11.2003
+07.03.2017
+07.03.2017
+11.11.2003
+11.11.2003
+12.12.2006
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+12.12.2006
+
+66
+
+Entrée en
+vigueur
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2022
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2022
+01.01.2022
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2007
+01.01.2007
+01.01.2022
+01.01.2007
+01.01.2004
+01.01.2004
+01.01.2004
+01.07.2017
+01.07.2017
+01.01.2004
+01.01.2004
+01.01.2007
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2007
+
+Source (ROF depuis 2002)
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2021_133
+2003_162
+2003_162
+2003_162
+2021_133
+2021_133
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162a1
+2003_162
+2006_166
+2006_166
+2021_133
+2006_166
+2003_162
+2003_162
+2003_162
+2017_021
+2017_021
+2003_162
+2003_162
+2006_166
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2007_022
+
+122.70.11
+
+Personnel de l'Etat – R
+Elément touché
 Art. 136
 Art. 137
 Art. 137
@@ -4344,37 +5151,32 @@ Art. 148
 Section 10.2
 Art. 149
 Section 10.3
+Art. 150
+Section 10.4
+Art. 151
+Section 10.5
+Art. 152
+Art. 153
+Art. 154
+Art. 155
+Section 11
+Art. 156
+Art. 156 al. 1
+Art. 157
+Annexe 1
+Annexe 2
+Annexe 2
+Annexe 3
+Annexe 3
+Annexe 3
+Annexe 3
+Annexe 3
+Annexe 3
+Annexe 4
+Annexe 4
 
 Type de
 modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
 modifié
 introduit
 modifié
@@ -4398,36 +5200,31 @@ introduit
 modifié
 introduit
 modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+titre et contenu modifiés
 
 Adoption
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-27.02.2004
-11.11.2003
-12.12.2006
-12.12.2006
-12.12.2006
-11.11.2003
-11.11.2003
-11.11.2003
-07.03.2017
-07.03.2017
-11.11.2003
-11.11.2003
-12.12.2006
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-12.12.2006
 03.07.2007
 11.11.2003
 16.12.2003
@@ -4451,39 +5248,34 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+12.10.2021
+11.11.2003
+09.12.2008
+08.07.2008
+14.12.2010
+16.12.2003
+07.11.2006
+12.12.2006
+12.12.2006
+18.12.2007
+14.12.2015
+30.05.2012
+12.10.2021
 
-63
+67
 
 Entrée en
 vigueur
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2004
-01.01.2004
-01.01.2004
-01.07.2017
-01.07.2017
-01.01.2004
-01.01.2004
-01.01.2007
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2007
 01.07.2007
 01.01.2004
 01.01.2004
@@ -4507,36 +5299,31 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2022
+01.01.2004
+01.01.2009
+01.07.2008
+01.01.2011
+01.01.2004
+01.01.2007
+01.01.2017
+01.01.2007
+01.01.2008
+01.01.2016
+01.01.2013
+01.01.2022
 
 Source (ROF depuis 2002)
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162a1
-2003_162
-2006_166
-2006_166
-2006_166
-2003_162
-2003_162
-2003_162
-2017_021
-2017_021
-2003_162
-2003_162
-2006_166
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2007_022
 2007_072
 2003_162
 2003_188
@@ -4560,107 +5347,6 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
-
-122.70.11
-
-Personnel de l'Etat – R
-Elément touché
-Art. 150
-Section 10.4
-Art. 151
-Section 10.5
-Art. 152
-Art. 153
-Art. 154
-Art. 155
-Section 11
-Art. 156
-Art. 157
-Annexe 1
-Annexe 2
-Annexe 2
-Annexe 3
-Annexe 3
-Annexe 3
-Annexe 3
-Annexe 3
-Annexe 3
-Annexe 4
-
-Type de
-modification
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-
-Adoption
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-09.12.2008
-08.07.2008
-14.12.2010
-16.12.2003
-07.11.2006
-12.12.2006
-12.12.2006
-18.12.2007
-14.12.2015
-30.05.2012
-
-64
-
-Entrée en
-vigueur
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2009
-01.07.2008
-01.01.2011
-01.01.2004
-01.01.2007
-01.01.2007
-01.01.2017
-01.01.2008
-01.01.2016
-01.01.2013
-
-Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
@@ -4671,17 +5357,19 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
+2021_133
 2003_162
 2008_155
 2008_085
 2010_142
 2003_188
 2006_140
-2007_022
 2006_166
+2007_022
 2007_145
 2015_139
 2012_047
+2021_133
 
 122.70.11
 
@@ -4970,30 +5658,26 @@ Dispositions diverses]
 Art. 135 à 142
 …
 7. Inventions et suggestions
-Art. 143
-
-Inventions
-
-L’article 332 du code des obligations s’applique par analogie aux
+Art. 143 Inventions
+1 L’article 332 du code des obligations s’applique par analogie aux
 inventions du collaborateur.
 2 Au surplus, lorsqu’une invention au sens de l’article 332 al. 1 du code des
+
 obligations présente une valeur économique notable pour l’Etat, le Conseil
 d’Etat alloue une récompense équitable à l’auteur.
-1
-
 Art. 144
 
 Suggestions
 
 1 Lorsqu’un collaborateur formule une suggestion propre à améliorer les
 
-méthodes ou les moyens de travail de manière durablement avantageuse
-pour un service, une rétribution équitable peut lui être octroyée.
-2 La compétence d’allouer la rétribution et d’en arrêter le montant
-appartient au Conseil d’Etat.
-Art. 145 Préavis et proposition
-Les décisions fondées sur les articles 143 et 144 sont prises sur préavis de
-la Commission consultative permanente pour les questions de personnel et
-sur proposition de la Direction intéressée.
+méthodes ou les moyens de travail de manière durablement avantageuse pour
+un service, une rétribution équitable peut lui être octroyée.
+
+2 La compétence d’allouer la rétribution et d’en arrêter le montant appartient
+
+au Conseil d’Etat.
+Art. 145
+…
 
 1
