@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.100"
 title: "Personalordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.100/versions/2843/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.100/versions/5399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4857"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 162.100
 
 Personalordnung
 
-Vom 24. April 2002 (Stand 1. Januar 2014)
+Vom 24. April 2002 (Stand 1. Januar 2022)
 
 Der Einwohnerrat Riehen
 
@@ -39,7 +39,7 @@ erlässt, auf Antrag des Gemeinderats und gestützt auf § 9 Abs. 1 Ziff. 6 des 
 - d) der Lehrverhältnisse
 - e) der Sozialversicherungen.
 
-<sup>2</sup> Subsidiär gelten für das Arbeitsverhältnis die Art. 319–362 des schweizerischen Obligationenrechts als kommunales öffentliches Recht.
+<sup>2</sup> Subsidiär gelten für das Arbeitsverhältnis die Art. 319 - 362 des Schweizerischen Obligationenrechts (OR) vom 30. März 1911 als kommunales öffentliches Recht.
 
 ###### § 3 Personalpolitik
 
@@ -219,9 +219,9 @@ erlässt, auf Antrag des Gemeinderats und gestützt auf § 9 Abs. 1 Ziff. 6 des 
 
 <sup>4</sup> Auf ihren Wunsch beschränkt sich das Zeugnis auf Angaben über die Art und Dauer des Arbeitsverhältnisses.
 
-###### § 24 \* Beratung
+###### § 24 Beratung
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können sich von der Leitung Personelles in dienstlichen und persönlichen Angelegenheiten beraten und Hilfe vermitteln lassen. Die Vertraulichkeit bleibt vollumfänglich gewahrt.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können sich von den von der Arbeitgeberin bezeichneten Stellen in dienstlichen und persönlichen Angelegenheiten beraten und Hilfe vermitteln lassen. Die Vertraulichkeit bleibt vollumfänglich gewahrt. \*
 
 ###### § 25 Rechtsschutz
 
@@ -312,7 +312,7 @@ erlässt, auf Antrag des Gemeinderats und gestützt auf § 9 Abs. 1 Ziff. 6 des 
 - a) während 365 Tagen bei unverschuldeter Arbeitsverhinderung wegen Krankheit oder Unfall
 - b) während der Schwangerschaft und in den 16 Wochen nach der Niederkunft.
 
-<sup>3</sup> Im Übrigen finden die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit nach Ablauf der Probezeit sinngemäss Anwendung.
+<sup>3</sup> Im Übrigen finden die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit nach Ablauf der Probezeit und des Bundesgesetzes über die Gleichstellung von Frau und Mann (Gleichstellungsgesetzes, GlG) vom 24. März 1995 sinngemäss Anwendung. \*
 
 ###### § 35 Folgen einer unzulässigen Kündigung
 
@@ -394,13 +394,13 @@ erlässt, auf Antrag des Gemeinderats und gestützt auf § 9 Abs. 1 Ziff. 6 des 
 
 ###### § 45 Rekursrecht
 
-<sup>1</sup> Gegen Verfügungen der Verwaltung oder Entscheide der Vorgesetzten gemäss § 44 Abs. 3 können die betroffenen Mitarbeiterinnen und Mitarbeiter Rekurs an den Gemeinderat ergreifen. Dieser entscheidet unter Vorbehalt von § 48 endgültig.
+<sup>1</sup> Gegen Verfügungen, welche sich auf diese Ordnung stützen, können die Mitarbeiterinnen und Mitarbeiter Rekurs beim Gemeinderat erheben. Erlässt der Gemeinderat als Anstellungsinstanz selber eine Verfügung, so kann mittels Einsprache eine erneute Beurteilung durch den Gemeinderat verlangt werden. \*
 
 <sup>2</sup> Der Rekurs ist innert 10 Tagen nach der Eröffnung der Verfügung oder des Entscheids schriftlich anzumelden. Binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist eine schriftliche Rekursbegründung einzureichen.
 
 <sup>3</sup> Diese Fristen sind nicht erstreckbar. Werden sie aus nicht entschuldbaren Gründen versäumt, fällt der Rekurs dahin.
 
-<sup>4</sup> Diskriminierungsstreitigkeiten, die das Geschlecht betreffen, sind vor Einleitung eines Rekursverfahrens der kantonalen Schlichtungsstelle für Diskriminierungsfragen zu unterbreiten.
+<sup>4</sup> Diskriminierungsstreitigkeiten, die das Geschlecht betreffen, sind vor Einleitung eines Rekursverfahrens der kantonalen Schlichtungsstelle für Diskriminierungsfragen zu unterbreiten, sofern die Diskriminierung nicht als Nebenpunkt des Rechtsstreits geltend gemacht wird. \*
 
 ###### § 46 Aufschiebende Wirkung
 
@@ -412,11 +412,11 @@ erlässt, auf Antrag des Gemeinderats und gestützt auf § 9 Abs. 1 Ziff. 6 des 
 
 ###### § 47 Rekursbehandlung
 
-<sup>1</sup> Es gilt der Grundsatz eines raschen und einfachen Verfahrens. Es soll innert der ordentlichen Kündigungsfrist abgeschlossen werden. Es ist kostenlos, ausser bei Mutwilligkeit.
+<sup>1</sup> Es gilt der Grundsatz eines raschen und einfachen Verfahrens. Es soll in der Regel innert der ordentlichen Kündigungsfrist abgeschlossen werden. Es ist kostenlos. \*
 
-<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter kann persönlich zur Verhandlung erscheinen, sich von einer Person ihres oder seines Vertrauens begleiten oder sich vertreten lassen. Bei Abwesenheit wird aufgrund der Aktenlage entschieden.
+<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter kann eine Anhörung vor dem Gemeinderat verlangen und sich von einer Person ihres oder seines Vertrauens begleiten oder sich vertreten lassen. \*
 
-<sup>3</sup> Der Gemeinderat fällt den Entscheid unmittelbar nach der mündlichen Verhandlung in geheimer Beratung. Der Entscheid wird den Parteien sogleich mitgeteilt. Der schriftlich begründete Entscheid wird innert längstens 10 Tagen eröffnet.
+<sup>3</sup> Der Rekursentscheid des Gemeinderats wird schriftlich eröffnet. \*
 
 ###### § 48 Weiterzug
 
@@ -435,7 +435,7 @@ erlässt, auf Antrag des Gemeinderats und gestützt auf § 9 Abs. 1 Ziff. 6 des 
 - a) die Anstellungsvoraussetzungen
 - b) das Verfahren und die Zuständigkeit für die Begründung und Gestaltung und Beendigung des Arbeitsverhältnisses
 - c) die Anhörung und Mitsprache der Mitarbeiterinnen und Mitarbeiter und die Rechte der Personalverbände
-- d) das interne Beschwerdewesen
+- d) \* die Beratung der Mitarbeiterinnen und Mitarbeiter, den Schutz der persönlichen Integrität und das interne Beschwerdewesen
 - e) den Rechtsschutz
 - f) die Lohnfortzahlung
 - g) die Arbeitszeit, deren Einteilung sowie die Ruhe- und Freizeit
@@ -483,7 +483,6 @@ KB 04.05.2002
 | 24.09.2008 | 01.01.2009 | § 15 Abs. 2 | geändert | - |
 | 24.09.2008 | 01.01.2009 | § 15 Abs. 3 | eingefügt | - |
 | 24.09.2008 | 01.01.2009 | § 16 Abs. 3 | geändert | - |
-| 24.09.2008 | 01.01.2009 | § 24 | totalrevidiert | - |
 | 24.09.2008 | 01.01.2009 | § 26 | totalrevidiert | - |
 | 24.09.2008 | 01.01.2009 | § 27 Abs. 2, lit. b) | eingefügt | - |
 | 24.09.2008 | 01.01.2009 | § 39 | totalrevidiert | - |
@@ -497,6 +496,14 @@ KB 04.05.2002
 | 24.09.2008 | 01.01.2009 | § 52 | aufgehoben | - |
 | 25.09.2013 | 01.01.2014 | § 13 Abs. 1 | geändert | - |
 | 25.09.2013 | 01.01.2014 | § 13 Abs. 2 | aufgehoben | - |
+| 24.03.2021 | 01.01.2022 | § 24 Abs. 1 | geändert | KB 27.03.2021 |
+| 24.03.2021 | 01.01.2022 | § 34 Abs. 3 | geändert | KB 27.03.2021 |
+| 24.03.2021 | 01.01.2022 | § 45 Abs. 1 | geändert | KB 27.03.2021 |
+| 24.03.2021 | 01.01.2022 | § 45 Abs. 4 | geändert | KB 27.03.2021 |
+| 24.03.2021 | 01.01.2022 | § 47 Abs. 1 | geändert | KB 27.03.2021 |
+| 24.03.2021 | 01.01.2022 | § 47 Abs. 2 | geändert | KB 27.03.2021 |
+| 24.03.2021 | 01.01.2022 | § 47 Abs. 3 | geändert | KB 27.03.2021 |
+| 24.03.2021 | 01.01.2022 | § 49 Abs. 2, lit. d) | geändert | KB 27.03.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -516,13 +523,20 @@ KB 04.05.2002
 | § 15 Abs. 2 | 24.09.2008 | 01.01.2009 | geändert | - |
 | § 15 Abs. 3 | 24.09.2008 | 01.01.2009 | eingefügt | - |
 | § 16 Abs. 3 | 24.09.2008 | 01.01.2009 | geändert | - |
-| § 24 | 24.09.2008 | 01.01.2009 | totalrevidiert | - |
+| § 24 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | KB 27.03.2021 |
 | § 26 | 24.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 27 Abs. 2, lit. b) | 24.09.2008 | 01.01.2009 | eingefügt | - |
+| § 34 Abs. 3 | 24.03.2021 | 01.01.2022 | geändert | KB 27.03.2021 |
 | § 39 | 24.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 39a | 24.09.2008 | 01.01.2009 | eingefügt | - |
 | § 42 Abs. 2 | 24.09.2008 | 01.01.2009 | geändert | - |
 | § 42 Abs. 3 | 24.09.2008 | 01.01.2009 | eingefügt | - |
+| § 45 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | KB 27.03.2021 |
+| § 45 Abs. 4 | 24.03.2021 | 01.01.2022 | geändert | KB 27.03.2021 |
+| § 47 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | KB 27.03.2021 |
+| § 47 Abs. 2 | 24.03.2021 | 01.01.2022 | geändert | KB 27.03.2021 |
+| § 47 Abs. 3 | 24.03.2021 | 01.01.2022 | geändert | KB 27.03.2021 |
+| § 49 Abs. 2, lit. d) | 24.03.2021 | 01.01.2022 | geändert | KB 27.03.2021 |
 | § 49 Abs. 2, lit. h) | 24.09.2008 | 01.01.2009 | geändert | - |
 | § 49 Abs. 2, lit. m) | 24.09.2008 | 01.01.2009 | geändert | - |
 | § 49 Abs. 2, lit. n) | 24.09.2008 | 01.01.2009 | eingefügt | - |
