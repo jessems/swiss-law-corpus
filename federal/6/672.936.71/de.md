@@ -4,20 +4,20 @@ sr: "672.936.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/137"
 title: "Verordnung vom 15. Oktober 2008 zum schweizerisch-britischen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2008-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/137/20081222/de/xml/fedlex-data-admin-ch-eli-cc-2009-137-20081222-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/137/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-137-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
 672.936.71
 
-Verordnung <br>zum schweizerisch-britischen <br>Doppelbesteuerungsabkommen
+Verordnung <br>zum schweizerisch-britischen Doppelbesteuerungsabkommen
 
-vom 15. Oktober 2008 (Stand am 22. Dezember 2008)
+vom 15. Oktober 2008 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf den Bundesbeschluss vom 22. Juni 1951[^1] über die Durchführung <br>von zwischenstaatlichen Abkommen des Bundes zur Vermeidung <br>der Doppelbesteuerung, <br>in Ausführung des Abkommens vom 8. Dezember 1977[^2] zwischen der <br>Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von <br>Grossbritannien und Nordirland zur Vermeidung der Doppelbesteuerung <br>auf dem Gebiet der Steuern vom Einkommen (Abkommen),
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^1] über die Durchführung von internationalen Abkommen im Steuerbereich, <br>in Ausführung des Abkommens vom 8. Dezember 1977[^2] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (Abkommen),[^3]
 
 verordnet:
 
@@ -73,7 +73,7 @@ verordnet:
 
 <sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Austausch von Auskünften stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^3] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^4] über das Verwaltungsstrafrecht.
 
 ###### Art. 7 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -113,7 +113,7 @@ verordnet:
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. April 1975[^4] zum schweizerisch-britischen Doppelbesteuerungsabkommen wird aufgehoben.
+Die Verordnung vom 23. April 1975[^5] zum schweizerisch-britischen Doppelbesteuerungsabkommen wird aufgehoben.
 
 ###### Art. 12 Inkrafttreten
 
@@ -121,5 +121,6 @@ Diese Verordnung tritt am 22. Dezember 2008 in Kraft.
 
 [^1]: SR 672.2
 [^2]: SR 0.672.936.712
-[^3]: SR 313.0
-[^4]: [AS 1975 851, 1978 1554, 2006 4705 Ziff. II 54]
+[^3]: Fassung gemäss Ziff. II 11 der V vom 10. November 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Januar 2022 (AS 2021 704).
+[^4]: SR 313.0
+[^5]: [AS 1975 851; 1978 1554; 2006 4705 Ziff. II 54]
