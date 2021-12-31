@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/31198/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "pdf"
 ---
 
 124.21
 Verordnung über das Amtsblatt
-vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2019)
+vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 9 Abs. 3 des Gesetzes vom 16. Oktober 2001 über die
@@ -31,7 +31,8 @@ Inhalt
 1
 Im Amtsblatt werden Entscheide und Mitteilungen der Kantonsbehörden
 und Erlasse und Mitteilungen weiterer Behörden veröffentlicht, soweit dies
-vom Gesetz vorgeschrieben oder durch ein genügendes allgemeines Interesse gerechtfertigt ist; es enthält auch Werbung.
+vom Gesetz vorgeschrieben oder durch ein genügendes allgemeines Interesse
+gerechtfertigt ist; es enthält auch Werbung.
 2
 Die Veröffentlichung in elektronischer Form und die Papierversion sind
 identisch; Einschränkungen gemäss der Gesetzgebung über den Datenschutz
@@ -50,8 +51,9 @@ c) gegen die Sitten, den Anstand und die öffentliche Ordnung verstossen.
 Art. 4
 Aufsicht
 1
-Die Staatskanzlei übt die Aufsicht über die Herausgabe des Amtsblattes
-aus und entscheidet bei Schwierigkeiten im Zusammenhang mit Veröffentlichungen. Sie kann amtliche und andere Veröffentlichungen, die ihr unange bracht scheinen, abweisen.
+Die Staatskanzlei übt die Aufsicht über die Herausgabe des Amtsblattes aus
+und entscheidet bei Schwierigkeiten im Zusammenhang mit Veröffentlichungen. Sie kann amtliche und andere Veröffentlichungen, die ihr unangebracht
+scheinen, abweisen.
 Art. 4a
 Erscheinungsweise
 1
@@ -76,7 +78,7 @@ Unentgeltlichkeit
 1
 Ein Gratisabonnement des Amtsblatts erhalten von Amts wegen:
 a) die Gemeinden des Kantons und der Freiburger Gemeindeverband;
-b) die Oberämter und die Behörde für Öffentlichkeit und Datenschutz;
+b) die Oberämter und die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation;
 c) die Gerichtsbehörden des Kantons.
 2
 Ein Gratisabonnement des Amtsblatts erhalten auf Verlangen:
@@ -88,14 +90,13 @@ e) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten
 Bundesämter;
 f)
 die schweizerischen Universitäten.
-
 2
 
 124.21
-3
-
 Die Direktionen und ihre Verwaltungseinheiten erhalten auf Verlangen ein
 kostenloses digitales Jahresabonnement.
+3
+
 Art. 5
 Änderung bisherigen Rechts
 1
@@ -115,42 +116,49 @@ Beschluss
 30.11.2015
 27.11.2018
 27.11.2018
+31.01.2022
 
 Berührtes Element
 Erlass
 Art. 4a
 Art. 4b
 Art. 4c
+Art. 4c Abs. 1, b)
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Inkrafttreten
 01.01.2011
 01.01.2016
 01.01.2019
 01.01.2019
+01.01.2022
 
 Quelle (ASF seit 2002)
 2010_163
 2015_124
 2018_110
 2018_110
+2022_010
 
 Inkrafttreten
 01.01.2011
 01.01.2016
 01.01.2019
 01.01.2019
+01.01.2022
 
 Quelle (ASF seit 2002)
 2010_163
 2015_124
 2018_110
 2018_110
+2022_010
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -158,17 +166,20 @@ Erlass
 Art. 4a
 Art. 4b
 Art. 4c
+Art. 4c Abs. 1, b)
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Beschluss
 21.12.2010
 30.11.2015
 27.11.2018
 27.11.2018
+31.01.2022
 
 4
