@@ -4,8 +4,8 @@ sr: "0.362.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/181"
 title: "Accordo del 24 settembre 2004 tra la Confederazione svizzera e l'Ufficio europeo di polizia (con all.)"
 lang: "it"
-version: "2011-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/181/20110629/it/xml/fedlex-data-admin-ch-eli-cc-2006-181-20110629-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/181/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-181-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Accordo<br>tra la Confederazione svizzera e l’Ufficio europeo di polizia
 
-Concluso il 24 settembre 2004
+Concluso il 24 settembre 2004<br>Approvato dall’Assemblea federale il 7 ottobre 2005[^1]<br>Entrato in vigore con scambio di note il 1° marzo 2006
 
-Approvato dall’Assemblea federale il 7 ottobre 2005[^1]
-
-Entrato in vigore con scambio di note il 1° marzo 2006
-
-(Stato 29 giugno 2011)
+(Stato 1° gennaio 2022)
 
 *Preambolo*
 
@@ -323,8 +319,8 @@ Le autorità della Svizzera preposte, secondo la legislazione nazionale, alla pr
 
 - – le autorità di polizia, quelle preposte al perseguimento penale nonché le autorità competenti in materia degli stranieri della Confederazione Svizzera;
 - – le autorità di polizia, quelle preposte al perseguimento penale nonché le autorità competenti in materia degli stranieri dei Cantoni svizzeri;
-- – l’amministrazione doganale svizzera;
-- – le unità amministrative[^10] del Servizio delle attività informative della Confederazione (SIC) che svolgono le funzioni precedentemente assegnate al Servizio di analisi e prevenzione (SAP).
+- – l’amministrazione doganale svizzera[^10];
+- – le unità amministrative[^11] del Servizio delle attività informative della Confederazione (SIC) che svolgono le funzioni precedentemente assegnate al Servizio di analisi e prevenzione (SAP).
 
 Allegato III
 
@@ -375,4 +371,5 @@ L’ufficiale di collegamento ha il compito di sostenere e coordinare la coopera
 [^7]: RS 0.732.031
 [^8]: RS 0.311.51
 [^9]: RS 0.311.53
-[^10]: Ricerca interno (NDBB-I), Settore di direzione Analisi (NDBA), Settore di direzione Coordinazione e Situazione (NDBS), Servizio degli stranieri, compreso OIC MELANI (NDBI).
+[^10]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^11]: Ricerca interno (NDBB-I), Settore di direzione Analisi (NDBA), Settore di direzione Coordinazione e Situazione (NDBS), Servizio degli stranieri, compreso OIC MELANI (NDBI).
