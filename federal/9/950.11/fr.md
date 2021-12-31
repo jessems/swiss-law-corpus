@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/759"
 title: "Ordonnance du 6 novembre 2019 sur les services financiers (OSFin)"
 short: "OSFin"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-759-20210801-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-759-20220101-fr-xml-9.xml"
 format: "akn"
 ---
 
 950.11
 
-Ordonnance<br>sur les services financiers
+Ordonnance <br>sur les services financiers
 
 (OSFin)
 
-du 6 novembre 2019 (Etat le 1<sup>er</sup> août 2021)
+du 6 novembre 2019 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1269,16 +1269,16 @@ Dans l’intervalle, si aucun prospectus conforme à la LSFin n’est établi, l
 
 ###### Art. 110 Feuille d’information de base pour les fonds immobiliers, les fonds en valeurs mobilières et les autres fonds en investissements traditionnels (art. 95 LSFin)
 
-Pendant deux ans à compter de l’entrée en vigueur de la LSFin, il est possible de continuer à établir et à publier:
+Jusqu’au 31 décembre 2022, il est possible de continuer à établir et à publier:[^33]
 
-- a. pour les fonds immobiliers qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin: un prospectus simplifié conforme à l’annexe 2 de l’ordonnance du 22 novembre 2006 sur les placements collectifs (OPCC)[^33] dans sa teneur du 1<sup>er</sup> mars 2013[^34] au lieu d’une feuille d’information de base conforme à l’annexe 9;
-- b. pour les fonds en valeurs mobilières et les autres fonds en investissements traditionnels qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin: un prospectus simplifié (informations clés pour l’investisseur) conforme à l’annexe 3 OPCC dans sa teneur du 15 juillet 2011[^35] au lieu d’une feuille d’information de base conforme à l’annexe 9.
+- a. pour les fonds immobiliers qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin: un prospectus simplifié conforme à l’annexe 2 de l’ordonnance du 22 novembre 2006 sur les placements collectifs (OPCC)[^34] dans sa teneur du 1<sup>er</sup> mars 2013[^35] au lieu d’une feuille d’information de base conforme à l’annexe 9;
+- b. pour les fonds en valeurs mobilières et les autres fonds en investissements traditionnels qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin: un prospectus simplifié (informations clés pour l’investisseur) conforme à l’annexe 3 OPCC dans sa teneur du 15 juillet 2011[^36] au lieu d’une feuille d’information de base conforme à l’annexe 9.
 
-###### Art. 111 Feuille d’information de base pour les produits structurés et les autres instruments financiers (art. 95 LSFin)
+###### Art. 111[^37] Feuille d’information de base pour les produits structurés et les autres instruments financiers (art. 95 LSFin)
 
-<sup>1</sup> Pendant deux ans à compter de l’entrée en vigueur de la LSFin, il est possible de continuer à établir et à publier, pour les produits structurés qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin, un prospectus simplifié conforme à l’art. 5, al. 2, LPCC[^36], dans sa teneur du 1<sup>er</sup> mars 2013[^37], au lieu d’une feuille d’information de base conforme à l’annexe 9.
+<sup>1</sup> Jusqu’au 31 décembre 2022, il est possible de continuer à établir et à publier, pour les produits structurés qui sont proposés à des clients privés après l’entrée en vigueur de la LSFin, un prospectus simplifié conforme à l’art. 5, al. 2, LPCC[^38], dans sa teneur du 1<sup>er</sup> mars 2013[^39], au lieu d’une feuille d’information de base conforme à l’annexe 9.
 
-<sup>2</sup> L’obligation d’établir une feuille d’information de base s’applique aux autres instruments financiers proposés après l’entrée en vigueur de la LSFin dans un délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
+<sup>2</sup> L’obligation d’établir une feuille d’information de base s’applique aux autres instruments financiers proposés après l’entrée en vigueur de la LSFin à compter du 1<sup>er</sup> janvier 2023.
 
 ## Chapitre 3 Entrée en vigueur
 
@@ -1369,10 +1369,10 @@ Annexe 1
   - b. indications relatives aux restrictions du droit d’aliénation pour les personnes mentionnées au ch. 2.3.1;
   - c. le cas échéant, remarque précisant que la date de référence de ces indications ne correspond pas à la date du prospectus;
   - d. toute modification importante de ces indications postérieure à la date de référence.
-- 2.3.5 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^38]
+- 2.3.5 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^40]
   - a. raison sociale et adresse de l’organe de révision légalement agréé;
   - b. nom de l’autorité de surveillance en matière de révision compétente pour l’organe de révision;
-  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties et de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^39] et à l’annexe 2 de l’ordonnance sur la surveillance de la révision du 22 août 2007 (OSRev)[^40] [×];
+  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties et de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^41] et à l’annexe 2 de l’ordonnance sur la surveillance de la révision du 22 août 2007 (OSRev)[^42] [×];
   - d. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - e. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
 
@@ -1441,7 +1441,7 @@ Annexe 1
 - 2.6.9 Propres titres de participation [◊][#]
 - Nombre de propres titres de participation détenus par l’émetteur lui-même ou par ses mandataires, y compris les titres détenus par une autre société dont l’émetteur détient la majorité des parts.
 - 2.6.10 Actionnaires importants
-- Indications conformes aux art. 120 et 121 LIMF[^41] et aux dispositions d’exécution correspondantes de l’ordonnance de la FINMA du 3 décembre 2015 sur l’infrastructure des marchés financiers (OIMF-FINMA)[^42], pour autant que l’émetteur en ait connaissance.
+- Indications conformes aux art. 120 et 121 LIMF[^43] et aux dispositions d’exécution correspondantes de l’ordonnance de la FINMA du 3 décembre 2015 sur l’infrastructure des marchés financiers (OIMF-FINMA)[^44], pour autant que l’émetteur en ait connaissance.
 - 2.6.11 Participations croisées
 - Participations croisées, dans la mesure où les participations de part et d’autre dépassent 5 % du capital ou des voix.
 - 2.6.12 Offres publiques d’acquisition
@@ -1593,7 +1593,7 @@ Annexe 2
 - 1.1.4 Raison sociale de l’émetteur et des éventuels donneurs de garanties ou de sûretés
 - 1.1.5 Siège de l’émetteur et des éventuels donneurs de garanties ou de sûretés
 - 1.1.6 Forme juridique de l’émetteur et des éventuels donneurs de garanties ou de sûretés
-- 1.1.7 Le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^43] et à l’art. 2 de l’ordonnance ASR du 23 août 2017 sur la notification[^44] [×]
+- 1.1.7 Le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^45] et à l’art. 2 de l’ordonnance ASR du 23 août 2017 sur la notification[^46] [×]
 - 1.1.8 Type de titres de créance
 - 1.1.9 Si disponible: code d’identification des valeurs mobilières tel que numéro de valeur ou ISIN
 - 1.1.10 En cas d’offre au public: principales indications relatives à l’offre
@@ -1641,10 +1641,10 @@ Annexe 2
   - d. éventuels associés personnellement responsables, notamment pour les sociétés en commandite par actions;
   - e. fondateur pour les sociétés créées moins de cinq ans auparavant.
 - 2.3.2
-  Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^45]:
+  Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^47]:
   - a. raison sociale et adresse de l’organe de révision légalement agréé;
   - b. nom de l’autorité de surveillance en matière de révision compétente pour l’organe de révision;
-  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR et à et à l’annexe 2 OSRev[^46];
+  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR et à et à l’annexe 2 OSRev[^48];
   - d. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - e. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
 - 2.3.3 Si l’émetteur ou les éventuels donneurs de garanties ou de sûretés sont un État, une commune ou une autre corporation de droit public, les indications doivent être données par analogie.
@@ -1898,7 +1898,7 @@ Annexe 3
 - 1.1.4 Raison sociale de l’émetteur et des éventuels donneurs de garanties ou de sûretés
 - 1.1.5 Siège de l’émetteur et des éventuels donneurs de garanties ou de sûretés
 - 1.1.6 Forme juridique de l’émetteur et des éventuels donneurs de garanties ou de sûretés
-- 1.1.7 Le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^47] et à l’annexe 2 OSRev[^48] [×]
+- 1.1.7 Le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^49] et à l’annexe 2 OSRev[^50] [×]
 - 1.1.8 Type de valeurs mobilières
 - 1.1.9 Si disponible: code d’identification des valeurs mobilières tel que numéro de valeur ou ISIN
 - 1.1.10 En cas d’offre au public: principales indications relatives à l’offre
@@ -1945,7 +1945,7 @@ Annexe 3
   - c. éventuels autres organes, y compris leur composition;
   - d. éventuels associés personnellement responsables, notamment pour les sociétés en commandite par actions;
   - e. fondateur pour les sociétés créées moins de cinq ans auparavant.
-- 2.3.2 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^49]
+- 2.3.2 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^51]
   - a. nom ou raison sociale et adresse de l’organe de révision légalement agréé;
   - b. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - c. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
@@ -2251,10 +2251,10 @@ Annexe 4
   - b. indications relatives aux restrictions du droit d’aliénation pour les personnes mentionnées au ch. 2.3.1;
   - c. le cas échéant, remarque précisant que la date de référence de ces indications ne correspond pas à la date du prospectus;
   - d. toute modification importante de ces indications postérieure à la date de référence.
-- 2.3.7 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^50]
+- 2.3.7 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^52]
   - a. raison sociale et adresse de l’organe de révision légalement agréé;
   - b. nom de l’autorité de surveillance en matière de révision compétente pour l’organe de révision;
-  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^51] et à l’annexe 2 OSRev[^52] [×];
+  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^53] et à l’annexe 2 OSRev[^54] [×];
   - d. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - e. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
 
@@ -2363,7 +2363,7 @@ Annexe 4
 - 2.6.9 Propres droits de participation [◊][#]
 - Nombre de propres droits de participation détenus par l’émetteur lui-même ou par ses mandataires, y compris les droits détenus par une autre société dont l’émetteur détient la majorité des parts.
 - 2.6.10 Actionnaires importants
-- Indications conformes aux art. 120 et 121 LIMF[^53] et aux dispositions d’exécution correspondantes de l’OIMF-FINMA[^54], pour autant que l’émetteur en ait connaissance.
+- Indications conformes aux art. 120 et 121 LIMF[^55] et aux dispositions d’exécution correspondantes de l’OIMF-FINMA[^56], pour autant que l’émetteur en ait connaissance.
 - 2.6.11 Participations croisées
 - Participations croisées, dans la mesure où les participations de part et d’autre dépassent 5 % du capital ou des voix.
 - 2.6.12 Offres publiques d’acquisition [×]
@@ -2578,10 +2578,10 @@ Annexe 5
   - b. indications relatives aux restrictions du droit d’aliénation pour les personnes mentionnées au ch. 2.3.1;
   - c. le cas échéant, remarque précisant que la date de référence de ces indications ne correspond pas à la date du prospectus;
   - d. toute modification importante de ces indications postérieure à la date de référence.
-- 2.3.6 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^55]
+- 2.3.6 Organe de révision ou remarque précisant que l’émetteur a renoncé au contrôle restreint en application de l’art. 727*a*, al. 2, CO[^57]
   - a. nom ou raison sociale et adresse de l’organe de révision légalement agréé;
   - b. nom de l’autorité de surveillance en matière de révision compétente pour l’organe de révision;
-  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^56] et à l’annexe 2 OSRev[^57] [×];
+  - c. le cas échéant, remarque mise en évidence précisant que l’entreprise de révision de l’émetteur ou des éventuels donneurs de garanties ou de sûretés n’est pas placée sous la surveillance d’une autorité étrangère reconnue par le Conseil fédéral conformément à l’art. 8 LSR[^58] et à l’annexe 2 OSRev[^59] [×];
   - d. si un autre organe de révision a été désigné pour l’exercice en cours: indication le signalant;
   - e. si, pendant la période couverte par les comptes annuels publiés dans le prospectus, l’organe de révision a été destitué ou révoqué ou n’a pas été réélu, ou encore s’est retiré de lui-même: indication des motifs du remplacement.
 - 2.3.7 Administrateurs de l’émetteur
@@ -2671,7 +2671,7 @@ Annexe 5
 - 2.7.9 Propres droits de participation [◊][#]
 - Nombre de propres droits de participation détenus par l’émetteur lui-même ou par ses mandataires, y compris les droits détenus par une autre société dont l’émetteur détient la majorité des parts.
 - 2.7.10 Actionnaires importants
-- Indications conformes aux art. 120 et 121 LIMF[^58] et aux dispositions d’exécution correspondantes de l’OIMF-FINMA[^59], pour autant que l’émetteur en ait connaissance.
+- Indications conformes aux art. 120 et 121 LIMF[^60] et aux dispositions d’exécution correspondantes de l’OIMF-FINMA[^61], pour autant que l’émetteur en ait connaissance.
 - 2.7.11 Participations croisées
 - Participations croisées, dans la mesure où les participations de part et d’autre dépassent 5 % du capital ou des voix.
 - 2.7.12 Offres publiques d’acquisition [×]
@@ -2821,7 +2821,7 @@ Annexe 6
 ## 1 Informations sur le placement collectif
 
 - 1.1 Date de constitution et pays dans lequel le placement collectif a été constitué
-- 1.2 Durée du placement collectif, s’il est de durée déterminée (art. 43 LPCC[^60])
+- 1.2 Durée du placement collectif, s’il est de durée déterminée (art. 43 LPCC[^62])
 - 1.3 Indications relatives au régime fiscal applicable pour le placement collectif, y compris les déductions opérées au titre de l’impôt anticipé
 - 1.4 Exercice annuel
 - 1.5 Nom de la société d’audit
@@ -2832,7 +2832,7 @@ Annexe 6
 - 1.10 Description des objectifs de placement, de la politique de placement, des placements autorisés, des techniques de placement utilisées, des restrictions d’investissement et des autres règles applicables en matière de gestion des risques
 - 1.11 Indications relatives aux règles applicables au calcul de la valeur nette d’inventaire
 - 1.12 Indications relatives aux rémunérations, aux frais et aux émoluments
-  - a. indications relatives au calcul et au montant des rémunérations à la charge du placement collectif versées à la direction de fonds, à la banque dépositaire, au gestionnaire de placements collectifs et aux prestataires de services financiers chargés de l’offre conformément à l’art. 37 OPCC[^61];
+  - a. indications relatives au calcul et au montant des rémunérations à la charge du placement collectif versées à la direction de fonds, à la banque dépositaire, au gestionnaire de placements collectifs et aux prestataires de services financiers chargés de l’offre conformément à l’art. 37 OPCC[^63];
   - b. indications relatives aux frais accessoires et au coefficient de la totalité des coûts grevant régulièrement la fortune du fonds (*total expense ratio*, TER);
   - c. le cas échéant, indications relatives aux rétrocessions et autres avantages patrimoniaux;
   - d. indications relatives au calcul et au montant des rémunérations à la charge des investisseurs conformément à l’art. 38 OPCC;
@@ -2939,18 +2939,18 @@ Annexe 9
 
 ## 2 Modèle
 
-| **Feuille d’information de base** |
+| Feuille d’information de base |
 |---|
-| **But** «La présente feuille d’information de base met à votre[^62] disposition des informations importantes concernant l’instrument financier (le «produit»). Il ne s’agit pas de matériel publicitaire, mais d’informations dont la fourniture est prescrite par la loi. Ces informations visent à vous aider à comprendre de quel type de produit il s’agit et quels risques, coûts, gains et pertes potentiels y sont associés et à vous permettre de le comparer à d’autres produits.» |
-| **Produit** **Nom du produit**: *[nom du produit émis par le producteur et, le cas échéant, code international d’identification des valeurs mobilières ou identifiant unique de l’instrument financier]* **Nom du producteur**: *[raison sociale et siège du producteur]* **Nom de l’émetteur**: *[si l’émetteur et le producteur diffèrent: raison sociale et siège de l’émetteur]* **Nom du garant**: *[si le garant et le producteur diffèrent: raison sociale et siège du garant]* **Autorité de surveillance:***[**remarque**précisant si le producteur, l’émetteur et le garant sont soumis à une surveillance prudentielle et, le cas échéant, indication de l’autorité de surveillance**]* **Approbation / autorisation du produit:** *[remarque concernant une éventuelle obligation d’obtenir une approbation ou une autorisation pour le produit]* **Site Internet et numéro de téléphone du producteur** **Date d’établissement de la feuille d’information de base**: *[date d’établissement ou, le cas échéant, de la dernière révision de la feuille d’information de base]* |
+| But «La présente feuille d’information de base met à votre[^64] disposition des informations importantes concernant l’instrument financier (le «produit»). Il ne s’agit pas de matériel publicitaire, mais d’informations dont la fourniture est prescrite par la loi. Ces informations visent à vous aider à comprendre de quel type de produit il s’agit et quels risques, coûts, gains et pertes potentiels y sont associés et à vous permettre de le comparer à d’autres produits.» |
+| Produit **Nom du produit**: *[nom du produit émis par le producteur et, le cas échéant, code international d’identification des valeurs mobilières ou identifiant unique de l’instrument financier]* **Nom du producteur**: *[raison sociale et siège du producteur]* **Nom de l’émetteur**: *[si l’émetteur et le producteur diffèrent: raison sociale et siège de l’émetteur]* **Nom du garant**: *[si le garant et le producteur diffèrent: raison sociale et siège du garant]* **Autorité de surveillance:***[**remarque**précisant si le producteur, l’émetteur et le garant sont soumis à une surveillance prudentielle et, le cas échéant, indication de l’autorité de surveillance**]* **Approbation / autorisation du produit:** *[remarque concernant une éventuelle obligation d’obtenir une approbation ou une autorisation pour le produit]* **Site Internet et numéro de téléphone du producteur** **Date d’établissement de la feuille d’information de base**: *[date d’établissement ou, le cas échéant, de la dernière révision de la feuille d’information de base]* |
 | ***Mise en garde:****«Vous êtes sur le point d’acquérir un produit complexe qui peut être difficile à comprendre.»* |
-| **De quel type de produit s’agit-il?** *[Indications visées au ch. 3]* |
-| **Quels sont les risques et que puis-je obtenir en contrepartie?** *[Indications visées au ch. 4]* |
-| **Que se passe-t-il si*****[nom de l’émetteur]*****n’est pas en mesure d’effectuer les versements?** *[Indications précisant si le client privé peut subir une perte financière en cas de défaillance de l’émetteur ou du garant et, dans l’affirmative, s’il existe une protection des investisseurs ou une garantie; le cas échéant, indication des conditions et des restrictions s’appliquant à cette protection ou garantie]* |
-| **Quels sont les coûts?** *[**Indications visées au**ch. 5]* |
-| **Combien de temps dois-je garder le placement et puis-je retirer de l’argent de façon anticipée?** *[Indications visées au ch. 6]* |
-| **Comment puis-je formuler une réclamation?** *[**Remarque précisant comment et où le client privé peut faire une réclamation sur le produit ou sur le comportement du producteur ou de la personne chargée du conseil ou de la vente du produit, avec (i) mise à disposition d’un lien vers le site Internet et (ii) indication d’une adresse postale et d’une adresse électronique valables, où déposer de telles réclamations**]* |
-| **Autres indications utiles** *[Autres indications utiles facultatives, en particulier:**–**renvoi aux documents supplémentaires contenant des informations;**–**informations sur l’imposition du produit;**–**le cas échéant, remarque* *précisant clairement* *que* *la société de révision de l’émetteur n’est pas soumise à la surveillance d’une autorité étrangère de surveillance en matière de révision reconnue par le Conseil fédéral.]* |
+| De quel type de produit s’agit-il? *[Indications visées au ch. 3]* |
+| Quels sont les risques et que puis-je obtenir en contrepartie? *[Indications visées au ch. 4]* |
+| Que se passe-t-il si *[nom de l’émetteur]* n’est pas en mesure d’effectuer les versements? *[Indications précisant si le client privé peut subir une perte financière en cas de défaillance de l’émetteur ou du garant et, dans l’affirmative, s’il existe une protection des investisseurs ou une garantie; le cas échéant, indication des conditions et des restrictions s’appliquant à cette protection ou garantie]* |
+| Quels sont les coûts? *[**Indications visées au**ch. 5]* |
+| Combien de temps dois-je garder le placement et puis-je retirer de l’argent de façon anticipée? *[Indications visées au ch. 6]* |
+| Comment puis-je formuler une réclamation? *[**Remarque précisant comment et où le client privé peut faire une réclamation sur le produit ou sur le comportement du producteur ou de la personne chargée du conseil ou de la vente du produit, avec (i) mise à disposition d’un lien vers le site Internet et (ii) indication d’une adresse postale et d’une adresse électronique valables, où déposer de telles réclamations**]* |
+| Autres indications utiles *[Autres indications utiles facultatives, en particulier:**–* *renvoi aux documents supplémentaires contenant des informations;**–* *informations sur l’imposition du produit;**–* *le cas échéant, remarque* *précisant clairement* *que* *la société de révision de l’émetteur n’est pas soumise à la surveillance d’une autorité étrangère de surveillance en matière de révision reconnue par le Conseil fédéral.]* |
 
 ## 3 Indications relatives au type de produit
 
@@ -3131,7 +3131,7 @@ Annexe 9
 - 6.1.2
   La durée de détention recommandée à indiquer est la suivante:
   - a. produits de placement avec durée fixe: «jusqu’à l’échéance»;
-  - a. produits de placement sans durée fixe: «cinq ans»;
+  - b. produits de placement sans durée fixe: «cinq ans»;
   - c. produits à effet de levier: «jusqu’à […]».
 - 6.1.3 Pour les produits à effet de levier, la durée de détention recommandée qu’il faut indiquer peut varier d’un jour à quelques semaines; pour les produits à effet de levier avec durée fixe, elle peut aller jusqu’à l’échéance.
 
@@ -3146,7 +3146,7 @@ Annexe 9
 
 ### 6.3 Négociabilité
 
-- Les indications relatives à la négociabilité incluent en particulier des indications relatives à la cotation auprès d’une plate-forme de négociation ou d'un système de négociation fondé sur la TRD ou à une éventuelle tenue de marché (*market making*) garantie pour le produit.
+- Les indications relatives à la négociabilité incluent en particulier des indications relatives à la cotation auprès d’une plate-forme de négociation ou d’un système de négociation fondé sur la TRD ou à une éventuelle tenue de marché (*market making*) garantie pour le produit.
 
 Annexe 10
 
@@ -3154,7 +3154,7 @@ Annexe 10
 
 # Documents conformes à une législation étrangère, reconnus comme équivalents à la feuille d’information de base
 
-- 1. Documents d’informations clés conformes au règlement (UE) n<sup>o</sup> 1286/2014[^63] et au règlement délégué (UE) 2017/653[^64]
+- 1. Documents d’informations clés conformes au règlement (UE) n<sup>o</sup> 1286/2014[^65] et au règlement délégué (UE) 2017/653[^66]
 - 2. …
 - 3. …
 - 4. …
@@ -3165,7 +3165,7 @@ Annexe 11
 
 # Modification d’autres actes
 
-...[^65]
+...[^67]
 
 [^1]: RS 950.1
 [^2]: RS 952.0
@@ -3175,7 +3175,7 @@ Annexe 11
 [^6]: RS 172.041.1
 [^7]: RS 958.1
 [^8]: Nouvelle teneur selon le ch. I 4 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
-[^9]: Nouvelle expression selon le ch. I 4 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400). Il a été tenu compte de la modification dans tout le texte.
+[^9]: Nouvelle expression selon le ch. I 4 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1re août 2021 (RO 2021 400). Il a été tenu compte de cette mod. dans tout le texte.
 [^10]: RS 956.122
 [^11]: RS 172.041.1
 [^12]: RS 958.1
@@ -3199,36 +3199,38 @@ Annexe 11
 [^30]: RS 220
 [^31]: RO 2007 4791
 [^32]: RO 27 317
-[^33]: RS 951.311
-[^34]: RO 2013 607
-[^35]: RO 2011 3177
-[^36]: RS 951.31
-[^37]: RO 2013 585
-[^38]: RS 220
-[^39]: RS 221.302
-[^40]: RS 221.302.3
-[^41]: RS 958.1
-[^42]: RS 958.111
-[^43]: RS 221.302
-[^44]: RS 221.302.34
-[^45]: RS 220
-[^46]: RS 221.302.3
-[^47]: RS 221.302
+[^33]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
+[^34]: RS 951.311
+[^35]: RO 2013 607
+[^36]: RO 2011 3177
+[^37]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
+[^38]: RS 951.31
+[^39]: RO 2013 585
+[^40]: RS 220
+[^41]: RS 221.302
+[^42]: RS 221.302.3
+[^43]: RS 958.1
+[^44]: RS 958.111
+[^45]: RS 221.302
+[^46]: RS 221.302.34
+[^47]: RS 220
 [^48]: RS 221.302.3
-[^49]: RS 220
-[^50]: RS 220
-[^51]: RS 221.302
-[^52]: RS 221.302.3
-[^53]: RS 958.1
-[^54]: RS 958.111
-[^55]: RS 220
-[^56]: RS 221.302
-[^57]: RS 221.302.3
-[^58]: RS 958.1
-[^59]: RS 958.111
-[^60]: RS 951.31
-[^61]: RS 951.311
-[^62]: Au lieu de s’adresser à une personne, il est également possible d’utiliser dans toute la feuille d’information de base les termes «investisseur» ou «client privé».
-[^63]: Règlement (UE) no 1286/2014 du Parlement européen et du Conseil du 26 novembre 2014 sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance, JO L 352/1 du 9.12.2014.
-[^64]: Règlement délégué (UE) 2017/653 de la Commission du 8 mars 2017 complétant le règlement (UE) no 1286/2014 du Parlement européen et du Conseil sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance (PRIIP) par des normes techniques de réglementation concernant la présentation, le contenu, le réexamen et la révision des documents d’informations clés et les conditions à remplir pour répondre à l’obligation de fournir ces documents, JO L 100/1 du 12.4.2017.
-[^65]: Les mod. peuvent être consultées au RO 2019 4459.
+[^49]: RS 221.302
+[^50]: RS 221.302.3
+[^51]: RS 220
+[^52]: RS 220
+[^53]: RS 221.302
+[^54]: RS 221.302.3
+[^55]: RS 958.1
+[^56]: RS 958.111
+[^57]: RS 220
+[^58]: RS 221.302
+[^59]: RS 221.302.3
+[^60]: RS 958.1
+[^61]: RS 958.111
+[^62]: RS 951.31
+[^63]: RS 951.311
+[^64]: Au lieu de s’adresser à une personne, il est également possible d’utiliser dans toute la feuille d’information de base les termes «investisseur» ou «client privé».
+[^65]: Règlement (UE) no 1286/2014 du Parlement européen et du Conseil du 26 novembre 2014 sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance, JO L 352/1 du 9.12.2014.
+[^66]: Règlement délégué (UE) 2017/653 de la Commission du 8 mars 2017 complétant le règlement (UE) no 1286/2014 du Parlement européen et du Conseil sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance (PRIIP) par des normes techniques de réglementation concernant la présentation, le contenu, le réexamen et la révision des documents d’informations clés et les conditions à remplir pour répondre à l’obligation de fournir ces documents, JO L 100/1 du 12.4.2017.
+[^67]: Les mod. peuvent être consultées au RO 2019 4459.
