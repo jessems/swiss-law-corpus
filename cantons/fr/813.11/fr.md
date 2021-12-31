@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "813.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/19689/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4553"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 813.11
 Arrêté d'exécution de dispositions fédérales sur la protection
 de l'air
-du 23.06.1992 (version entrée en vigueur le 01.04.2019)
+du 23.06.1992 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement
@@ -33,7 +33,7 @@ b) la Direction de l'aménagement, de l'environnement et des constructions
 (ci-après: la Direction),
 c) le Service de l'environnement (ci-après: le Service),
 cbis ) le Service des forêts et de la nature,
-cter ) l'Institut agricole de l´Etat de Fribourg (IAG),
+cter ) Grangeneuve,
 d) les communes.
 2
 Sont réservées les compétences des organes d'exécution prévues par l'arrêté
@@ -81,7 +81,8 @@ Art. 4b
 Le Service des forêts et de la nature est compétent pour ce qui a trait à l'incinération de déchets naturels provenant des forêts. Il en assure le contrôle et
 peut délivrer des autorisations au sens de l'article 26b OPair.
 2
-L'IAG, qui fait office de service phytosanitaire cantonal au sens de la législation fédérale, ordonne l'incinération de déchets naturels provenant des
+Grangeneuve, qui fait office de service phytosanitaire cantonal au sens de la
+législation fédérale, ordonne l'incinération de déchets naturels provenant des
 champs et jardins lorsque aucun autre mode d'élimination n'est admissible
 d'un point de vue phytosanitaire (art. 26b al. 2 OPair).
 Art. 5
@@ -99,6 +100,8 @@ Art. 6
 1
 Les décisions prises en application du présent arrêté sont sujettes à recours,
 conformément au code de procédure et de juridiction administrative.
+2
+Les voies de recours prévues par la législation spéciale, dont la loi sur Grangeneuve, demeurent réservées.
 Art. 7
 
 …
@@ -140,6 +143,9 @@ Elément touché
 30.09.2008
 02.04.2019
 02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
 
 Acte
 Préambule
@@ -158,6 +164,9 @@ Art. 4a
 Art. 4b
 Art. 1 al. 1, cbis )
 Art. 4b al. 1
+Art. 1 al. 1, cter )
+Art. 4b al. 2
+Art. 6 al. 2
 
 Type de
 modification
@@ -178,6 +187,9 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -198,6 +210,9 @@ vigueur
 01.01.2009
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -210,6 +225,7 @@ vigueur
 01.01.2003
 01.01.2009
 01.04.2019
+01.01.2022
 01.01.2003
 01.01.2009
 01.05.1998
@@ -219,6 +235,8 @@ vigueur
 01.01.2009
 01.01.2009
 01.04.2019
+01.01.2022
+01.01.2022
 01.05.1998
 
 Source (ROF depuis 2002)
@@ -240,6 +258,9 @@ BL/AGS 1998 f 218 / d 218
 2008_104
 2019_023
 2019_023
+2021_186
+2021_186
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
@@ -250,6 +271,7 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1 al. 1, cbis )
+Art. 1 al. 1, cter )
 Art. 3
 Art. 3
 Art. 4
@@ -259,6 +281,8 @@ Art. 4a
 Art. 4a
 Art. 4b
 Art. 4b al. 1
+Art. 4b al. 2
+Art. 6 al. 2
 Art. 7
 
 Type de
@@ -274,11 +298,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 modifié
 introduit
-modifié
 abrogé
 
 Adoption
@@ -289,6 +316,7 @@ Adoption
 14.11.2002
 30.09.2008
 02.04.2019
+14.12.2021
 14.11.2002
 30.09.2008
 28.04.1998
@@ -298,6 +326,8 @@ Adoption
 30.09.2008
 30.09.2008
 02.04.2019
+14.12.2021
+14.12.2021
 28.04.1998
 
 4
@@ -309,6 +339,7 @@ BL/AGS 1998 f 218 / d 218
 2002_120
 2008_104
 2019_023
+2021_186
 2002_120
 2008_104
 BL/AGS 1998 f 218 / d 218
@@ -318,4 +349,6 @@ BL/AGS 1998 f 218 / d 218
 2008_104
 2008_104
 2019_023
+2021_186
+2021_186
 BL/AGS 1998 f 218 / d 218

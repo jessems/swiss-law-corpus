@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "813.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/19689/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4553"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 813.11
 Ausführungsbeschluss zur Bundesgesetzgebung über die
 Luftreinhaltung
-vom 23.06.1992 (Fassung in Kraft getreten am 01.04.2019)
+vom 23.06.1992 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
@@ -31,7 +31,7 @@ a) der Staatsrat,
 b) die Raumplanungs-, Umwelt- und Baudirektion (die Direktion),
 c) das Amt für Umwelt (das Amt),
 cbis ) das Amt für Wald und Natur,
-cter ) das Landwirtschaftliche Institut des Kantons Freiburg (LIG),
+cter ) Grangeneuve,
 d) die Gemeinden.
 2
 Der Vollzug durch die im Beschluss betreffend die obligatorische Kontrolle
@@ -76,9 +76,9 @@ Das Amt für Wald und Natur ist die zuständige Behörde für das Verbrennen
 von Waldabfällen. Es stellt die entsprechenden Kontrollen sicher und kann
 im Einzelfall Bewilligungen nach Artikel 26b LRV erteilen.
 2
-Als kantonaler Pflanzenschutzdienst im Sinne der Bundesgesetzgebung ordnet das LIG die Verbrennung von Feld- und Gartenabfällen an, wenn diese
-Abfälle aus Sicht des Pflanzenschutzes nicht anders beseitigt werden können
-(Art. 26b Abs. 2 LRV).
+Als kantonaler Pflanzenschutzdienst im Sinne der Bundesgesetzgebung ordnet Grangeneuve die Verbrennung von Feld- und Gartenabfällen an, wenn
+diese Abfälle aus Sicht des Pflanzenschutzes nicht anders beseitigt werden
+können (Art. 26b Abs. 2 LRV).
 Art. 5
 1
 Die LRV wird bei neuen stationären Anlagen sowie bei Verkehrsanlagen im
@@ -94,6 +94,8 @@ Luftreinhaltung – B
 Art. 6
 1
 Die in Anwendung dieses Beschlusses getroffenen Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
+2
+Die in der Spezialgesetzgebung, unter anderem dem Gesetz über Grangeneuve, vorgesehenen Rechtsmittel bleiben vorbehalten.
 Art. 7
 
 …
@@ -134,6 +136,9 @@ Beschluss
 30.09.2008
 02.04.2019
 02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -153,6 +158,9 @@ Art. 4a
 Art. 4b
 Art. 1 Abs. 1, cbis )
 Art. 4b Abs. 1
+Art. 1 Abs. 1, cter )
+Art. 4b Abs. 2
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -172,6 +180,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.07.1992
@@ -191,6 +202,9 @@ Inkrafttreten
 01.01.2009
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 263 / d 263
@@ -210,6 +224,9 @@ BL/AGS 1998 f 218 / d 218
 2008_104
 2019_023
 2019_023
+2021_186
+2021_186
+2021_186
 
 Inkrafttreten
 01.07.1992
@@ -219,6 +236,7 @@ Inkrafttreten
 01.01.2003
 01.01.2009
 01.04.2019
+01.01.2022
 01.01.2003
 01.01.2009
 01.05.1998
@@ -228,6 +246,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.04.2019
+01.01.2022
+01.01.2022
 01.05.1998
 
 Quelle (ASF seit 2002)
@@ -238,6 +258,7 @@ BL/AGS 1998 f 218 / d 218
 2002_120
 2008_104
 2019_023
+2021_186
 2002_120
 2008_104
 BL/AGS 1998 f 218 / d 218
@@ -247,6 +268,8 @@ BL/AGS 1998 f 218 / d 218
 2008_104
 2008_104
 2019_023
+2021_186
+2021_186
 BL/AGS 1998 f 218 / d 218
 
 Änderungstabelle – Nach Artikel
@@ -258,6 +281,7 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1 Abs. 1, cbis )
+Art. 1 Abs. 1, cter )
 Art. 3
 Art. 3
 Art. 4
@@ -267,6 +291,8 @@ Art. 4a
 Art. 4a
 Art. 4b
 Art. 4b Abs. 1
+Art. 4b Abs. 2
+Art. 6 Abs. 2
 Art. 7
 
 Änderungstyp
@@ -281,11 +307,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
-geändert
 aufgehoben
 
 Beschluss
@@ -296,6 +325,7 @@ Beschluss
 14.11.2002
 30.09.2008
 02.04.2019
+14.12.2021
 14.11.2002
 30.09.2008
 28.04.1998
@@ -305,6 +335,8 @@ Beschluss
 30.09.2008
 30.09.2008
 02.04.2019
+14.12.2021
+14.12.2021
 28.04.1998
 
 4
