@@ -3,276 +3,956 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2021-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/7079/show_as_json"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/215288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
-format: "lexwork"
+format: "pdf"
 ---
 
 834.2.41
-
-Verordnung über die Liste der Pflegeheime des Kantons Freiburg
-
-vom 30.01.2018 (Fassung in Kraft getreten am 01.11.2021)
+Verordnung über die Liste der Pflegeheime des Kantons
+Freiburg
+vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
-
-gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung;
-
-gestützt auf Artikel 2 des Ausführungsgesetzes vom 24. November 1995 zum Bundesgesetz über die Krankenversicherung;
-
+gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die
+Krankenversicherung;
+gestützt auf Artikel 2 des Ausführungsgesetzes vom 24. November 1995 zum
+Bundesgesetz über die Krankenversicherung;
 gestützt auf das Gesetz vom 12. Mai 2016 über die sozialmedizinischen Leistungen;
-
 in Erwägung:
-
-Die Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) zugelassen sind, können eine Anerkennung des Staates erhalten, die den Anspruch auf eine Beitragsleistung der öffentlichen Hand für die Betreuung begründet. Die Anerkennung bezieht sich auf einen Teil oder die Gesamtheit der vom Heim angebotenen Leistungen. Man unterscheidet daher zwischen anerkannten Pflegeheimbetten und OKP-Pflegeheimbetten.
-
+Die Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) zugelassen sind, können eine Anerkennung des Staates erhalten, die den Anspruch auf eine Beitragsleistung der öffentlichen
+Hand für die Betreuung begründet. Die Anerkennung bezieht sich auf einen
+Teil oder die Gesamtheit der vom Heim angebotenen Leistungen. Man unterscheidet daher zwischen anerkannten Pflegeheimbetten und OKP-Pflegeheimbetten.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
+Art. 1
+Pflegeheime des Saanebezirks
+1
+Liste der Pflegeheime des Saanebezirks:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+1.
+Home médicalisé de la Sarine, 1752 Villars-surGlâne:
+2.
+EMS La Providence, 1700 Freiburg:
+3.
+Résidence des Chênes, 1700 Freiburg:
+4.
+Les Bonnesfontaines, Résidence bourgeoisiale,
+1700 Freiburg:
+5.
+…
+1
 
-###### Art. 1 Pflegeheime des Saanebezirks
+142 Betten
+92 Betten
+83 Betten
+87 Betten
 
-<sup>1</sup> Liste der Pflegeheime des Saanebezirks:
+834.2.41
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 142 Betten;
-  -  EMS La Providence, 1700 Freiburg: 92 Betten;
-  -  Résidence des Chênes, 1700 Freiburg: 83 Betten;
-  -  Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg: 87 Betten;
-  -  …
-  -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 Betten;
-  -  Résidence Les Epinettes, 1723 Marly: 51 Betten;
-  -  Résidence Saint-Martin, 1741 Cottens: 102 Betten;
-  -  Home du Gibloux, 1726 Farvagny: 71 Betten;
-  -  Résidence Le Manoir, 1762 Givisiez: 95 Betten;
-  -  Villa Beausite, 1700 Freiburg: 80 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
-  -  Résidence Les Epinettes, 1723 Marly: 1 Bett;
-  -  Home du Gibloux, 1726 Farvagny: 3 Betten;
-  -  Foyer Les Peupliers, 1724 Le Mouret: 17 Betten;
-- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 4 Betten;
-  -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 3 Betten;
-  -  Résidence Saint-Martin, 1741 Cottens: 2 Betten;
-  -  Villa Beausite, 1700 Freiburg; 5 Betten.
-- d) Betreuungsplätze im Tagesheim
-  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 8 Plätze;
-  -  Home du Gibloux, 1726 Farvagny: 8 Plätze.
+Liste der Pflegeheime – V
 
-###### Art. 2 Pflegeheime des Sensebezirks
+6.
 
-<sup>1</sup> Liste der Pflegeheime des Sensebezirks:
+b)
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  Pflegeheim Maggenberg, 1712 Tafers: 90 Betten;
-  -  Pflegeheim Aergera, 1735 Giffers: 34 Betten;
-  -  Pflegeheim Bachmatte, 1716 Oberschrot: 45 Betten;
-  -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 46 Betten;
-  -  Stiftung St. Wolfgang, 3186 Düdingen: 160 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
-  -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 2 Betten.
-- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  Pflegeheim Maggenberg, 1712 Tafers: 2 Betten;
-  -  Pflegeheim Aergera, 1735 Giffers: 1 Bett;
-  -  Pflegeheim Bachmatte, 1716 Oberschrot: 2 Betten;
-  -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 3 Betten;
-  -  Stiftung St. Wolfgang, 3186 Düdingen: 6 Betten.
-- d) Betreuungsplätze im Tagesheim
-  -  Stiftung St. Wolfgang, 3186 Düdingen: 15 Plätze.
+c)
 
-###### Art. 3 Pflegeheime des Greyerzbezirks
+d)
 
-<sup>1</sup> Liste der Pflegeheime des Greyerzbezirks:
+Résidence Les Martinets, 1752 Villars-sur-Glâne:
+7.
+Résidence Les Epinettes, 1723 Marly:
+8.
+Résidence Saint-Martin, 1741 Cottens:
+9.
+Home du Gibloux, 1726 Farvagny:
+10. Résidence Le Manoir, 1762 Givisiez:
+11. Villa Beausite, 1700 Freiburg:
+OKP-Pflegeheimbetten für Langzeitaufenthalte
+1.
+Résidence Les Epinettes, 1723 Marly:
+2.
+Home du Gibloux, 1726 Farvagny:
+3.
+Foyer Les Peupliers, 1724 Le Mouret:
+Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+Home médicalisé de la Sarine, 1752 Villars-surGlâne:
+2.
+Résidence Les Martinets, 1752 Villars-sur-Glâne:
+3.
+Résidence Saint-Martin, 1741 Cottens:
+4.
+Villa Beausite, 1700 Freiburg:
+Betreuungsplätze im Tagesheim
+1.
+Home médicalisé de la Sarine, 1752 Villars-surGlâne:
+2.
+Home du Gibloux, 1726 Farvagny:
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  EMS d'Humilimont, 1633 Marsens: 33 Betten;
-  -  Foyers de la Ville de Bulle, 1630 Bulle: 132 Betten;
-  -  Home Vallée de la Jogne, 1637 Charmey: 48 Betten;
-  -  Foyer La Rose des Vents, 1636 Broc: 44 Betten;
-  -  Foyer Saint-Joseph, 1634 La Roche: 47 Betten;
-  -  Home de la Vallée de l'Intyamon, 1666 Villars- sous-Mont: 44 Betten;
-  -  EMS de la Sionge, 1628 Vuadens: 71 Betten;
-  -  Foyer Saint-Germain, 1663 Gruyères: 31 Betten;
-  -  …
-  -  Foyer Saint-Joseph, 1642 Sorens: 25 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
-  -  Foyer Saint-Germain, 1663 Gruyères: 5 Betten;
-  -  Foyer Saint-Joseph, 1642 Sorens: 15 Betten;
-  -  Foyer Saint-Joseph, 1638 Morlon: 26 Betten.
-- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  Home Vallée de la Jogne, 1637 Charmey: 2 Betten;
-  -  EMS de la Sionge, 1628 Vuadens: 3 Betten.
-- d) Betreuungsplätze im Tagesheim
-  -  Home Vallée de la Jogne, 1637 Charmey: 7 Plätze.
+Art. 2
+Pflegeheime des Sensebezirks
+1
+Liste der Pflegeheime des Sensebezirks:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+1.
+Pflegeheim Maggenberg, 1712 Tafers:
+2.
+Pflegeheim Aergera, 1735 Giffers:
+3.
+Pflegeheim Bachmatte, 1716 Oberschrot:
+4.
+Alters- und Pflegeheim St. Martin, 1712 Tafers:
+5.
+Stiftung St. Wolfgang, 3186 Düdingen:
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+1.
+Alters- und Pflegeheim St. Martin, 1712 Tafers:
 
-###### Art. 4 Pflegeheime des Seebezirks
+2
 
-<sup>1</sup> Liste der Pflegeheime des Seebezirks:
+100 Betten
+51 Betten
+102 Betten
+71 Betten
+95 Betten
+80 Betten
+1 Bett
+3 Betten
+17 Betten
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
-  -  Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
-  -  Home médicalisé Saint-François, 1784 Courtepin: 45 Betten;
-  -  Home du Vully, 1786 Sugiez: 36 Betten;
-  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 38 Betten;
-  -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 Betten;
-  -  Stiftung Résidence Beaulieu, 3280 Murten: 20 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
-  -  …
-  -  …
-  -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 10 Betten.
-- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  Pflegeheim des Seebezirks, 3280 Murten: 3 Betten;
-  -  Pflegeheim Jeuss, 1793 Jeuss: 3 Betten.
-- d) Betreuungsplätze im Tagesheim
-  -  Pflegeheim Jeuss, 1793 Jeuss: 8 Plätze.
+4 Betten
+3 Betten
+2 Betten
+5 Betten
 
-###### Art. 5 Pflegeheime des Glanebezirks
+8 Plätze
+8 Plätze
 
-<sup>1</sup> Liste der Pflegeheime des Glanebezirks:
+84 Betten
+34 Betten
+46 Betten
+48 Betten
+163 Betten
+2 Betten
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  Réseau Santé Glâne, 1681 Billens: 206 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
-  -  Réseau Santé Glâne, 1681 Billens: 5 Betten.
-- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  Réseau Santé Glâne, 1681 Billens: 5 Betten.
-- d) Betreuungsplätze im Tagesheim: Kein Platz.
+834.2.41
 
-###### Art. 6 Pflegeheime des Broyebezirks
+Liste der Pflegeheime – V
 
-<sup>1</sup> Liste der Pflegeheime des Broyebezirks:
+c)
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte:
-  -  EMS Les Grèves du Lac, 1544 Gletterens: 37 Betten;
-  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 173 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte:
-  -  EMS Les Grèves du Lac, 1544 Gletterens: 3 Betten;
-  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 4 Betten.
-- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 Betten.
-- d) Betreuungsplätze im Tagesheim
-  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 5 Plätze.
+d)
 
-###### Art. 7 Pflegeheime des Vivisbachbezirks
+Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+Pflegeheim Maggenberg, 1712 Tafers:
+2.
+Pflegeheim Aergera, 1735 Giffers:
+3.
+Pflegeheim Bachmatte, 1716 Oberschrot:
+4.
+Alters- und Pflegeheim St. Martin, 1712 Tafers:
+5.
+Stiftung St. Wolfgang, 3186 Düdingen:
+Betreuungsplätze im Tagesheim
+1.
+Stiftung St. Wolfgang, 3186 Düdingen:
 
-<sup>1</sup> Liste der Pflegeheime des Vivisbachbezirks:
+Art. 3
+Pflegeheime des Greyerzbezirks
+1
+Liste der Pflegeheime des Greyerzbezirks:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+1.
+EMS d'Humilimont, 1633 Marsens:
+2.
+Foyers de la Ville de Bulle, 1630 Bulle:
+3.
+Home Vallée de la Jogne, 1637 Charmey:
+4.
+Foyer La Rose des Vents, 1636 Broc:
+5.
+Foyer Saint-Joseph, 1634 La Roche:
+6.
+Home de la Vallée de l'Intyamon, 1666 Villarssous-Mont:
+7.
+EMS de la Sionge, 1628 Vuadens:
+8.
+Foyer Saint-Germain, 1663 Gruyères:
+9.
+…
+10. Foyer Saint-Joseph, 1642 Sorens:
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+1.
+Foyer Saint-Germain, 1663 Gruyères:
+2.
+Foyer Saint-Joseph, 1642 Sorens:
+3.
+Foyer Saint-Joseph, 1638 Morlon:
+c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+Home Vallée de la Jogne, 1637 Charmey:
+2.
+EMS de la Sionge, 1628 Vuadens:
+d) Betreuungsplätze im Tagesheim
+1.
+Home Vallée de la Jogne, 1637 Charmey:
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 81 Betten;
-  -  EMS Le Châtelet, 1616 Attalens: 68 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
-- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 3 Betten;
-  -  EMS Le Châtelet, 1616 Attalens: 1 Bett.
-- d) Betreuungsplätze im Tagesheim
-  -  Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 10 Plätze.
+3
 
-###### Art. 8 Pflegeheime mit kantonalem Auftrag
+8 Betten
+1 Bett
+1 Bett
+1 Bett
+3 Betten
+15 Plätze
 
-<sup>1</sup> Liste der Pflegeheime des Kantons Freiburg mit einem kantonalen Auftrag:
+33 Betten
+132 Betten
+48 Betten
+44 Betten
+47 Betten
+44 Betten
+71 Betten
+31 Betten
+30 Betten
+5 Betten
+10 Betten
+26 Betten
+2 Betten
+3 Betten
+7 Plätze
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  EMS Les Camélias, 1633 Marsens: 15 Betten.
-  -  …
-  -  EMS Les Grèves du Lac, 1544 Gletterens: 10 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
-  -  Institution de santé pour religieux de Fribourg, 1700 Freiburg: 70 Betten.
-  -  Pflegeheimabteilung HFR, 1752 Villars-sur-Glâne: 17 Betten.
-- c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  La Famille au Jardin, 1717 St. Ursen: 2 Betten;
-  -  EMS La Providence, 1700 Freiburg: 19 Betten.
-  -  Pflegeheimabteilung HFR, Palliativhospiz, 1752 Villars-sur-Glâne: 6 Betten.
-- d) Betreuungsplätze im Tagesheim
-  -  La Famille au Jardin, 1717 St. Ursen: 11 Plätze.
+834.2.41
 
-###### Art. 9 Aufhebung bisherigen Rechts
+Liste der Pflegeheime – V
 
-<sup>1</sup> Die Verordnung vom 3. Juli 2007 über die Liste der Pflegeheime des Kantons Freiburg (SGF 834.2.41) wird aufgehoben.
+Art. 4
+Pflegeheime des Seebezirks
+1
+Liste der Pflegeheime des Seebezirks:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+1.
+Pflegeheim des Seebezirks, 3280 Murten:
+2.
+Pflegeheim Jeuss, 1793 Jeuss:
+3.
+Home médicalisé Saint-François, 1784 Courtepin:
+4.
+Home du Vully, 1786 Sugiez:
+5.
+Alters- und Pflegeheim Kerzers, 3210 Kerzers:
+6.
+Alters- und Pflegeheim Ulmiz, 3214 Ulmiz:
+7.
+Stiftung Résidence Beaulieu, 3280 Murten:
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+1.
+…
+2.
+…
+3.
+Alters- und Pflegeheim Ulmiz, 3214 Ulmiz:
+c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+Pflegeheim des Seebezirks, 3280 Murten:
+2.
+Pflegeheim Jeuss, 1793 Jeuss:
+d) Betreuungsplätze im Tagesheim
+1.
+Pflegeheim Jeuss, 1793 Jeuss:
+Art. 5
+Pflegeheime des Glanebezirks
+1
+Liste der Pflegeheime des Glanebezirks:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+1.
+Réseau Santé Glâne, 1681 Billens:
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte:
+1.
+…
+c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+Réseau Santé Glâne, 1681 Billens:
+d) Betreuungsplätze im Tagesheim:
 
-###### Art. 10 Inkrafttreten
+4
 
-<sup>1</sup> Diese Verordnung wird rückwirkend auf 1. Januar 2018 in Kraft gesetzt.
+65 Betten
+46 Betten
+45 Betten
+36 Betten
+38 Betten
+18 Betten
+20 Betten
 
-<sup>2</sup> Sie kann innert 30 Tagen nach ihrer Veröffentlichung mit Beschwerde beim Bundesverwaltungsgericht angefochten werden.
+10 Betten
+3 Betten
+3 Betten
+8 Plätze
 
+223 Betten
+Kein Bett
+
+5 Betten
+Kein Platz
+
+834.2.41
+
+Liste der Pflegeheime – V
+
+Art. 6
+Pflegeheime des Broyebezirks
+1
+Liste der Pflegeheime des Broyebezirks:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte:
+1.
+EMS Les Grèves du Lac, 1544 Gletterens:
+2.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte:
+1.
+EMS Les Grèves du Lac, 1544 Gletterens:
+2.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
+c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
+d) Betreuungsplätze im Tagesheim
+1.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
+Art. 7
+Pflegeheime des Vivisbachbezirks
+1
+Liste der Pflegeheime des Vivisbachbezirks:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+1.
+Maison Saint-Joseph, 1618 Châtel-Saint-Denis:
+2.
+EMS Le Châtelet, 1616 Attalens:
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte:
+c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+Maison Saint-Joseph, 1618 Châtel-Saint-Denis:
+2.
+EMS Le Châtelet, 1616 Attalens:
+d) Betreuungsplätze im Tagesheim
+1.
+Maison Saint-Joseph, 1618 Châtel-Saint-Denis:
+
+37 Betten
+173 Betten
+3 Betten
+4 Betten
+
+11 Betten
+
+6 Plätze
+
+81 Betten
+68 Betten
+Kein Bett
+3 Betten
+1 Bett
+10 Plätze
+
+Art. 8
+Pflegeheime mit kantonalem Auftrag
+1
+Liste der Pflegeheime des Kantons Freiburg mit einem kantonalen Auftrag:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+1.
+EMS Les Camélias, 1633 Marsens:
+15 Betten
+2.
+…
+5
+
+834.2.41
+
+Liste der Pflegeheime – V
+
+b)
+
+c)
+
+d)
+
+3.
+EMS Les Grèves du Lac, 1544 Gletterens:
+OKP-Pflegeheimbetten für Langzeitaufenthalte
+1.
+Institution de santé pour religieux de Fribourg,
+1700 Freiburg:
+2.
+Pflegeheimabteilung HFR, 1752 Villars-surGlâne:
+3.
+Pflegeheimabteilung HIB, 1470 Estavayer-leLac:
+Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+La Famille au Jardin, 1717 St. Ursen:
+2.
+EMS La Providence, 1700 Freiburg:
+3.
+Pflegeheimabteilung HFR, Palliativhospiz, 1752
+Villars-sur-Glâne:
+Betreuungsplätze im Tagesheim
+1.
+La Famille au Jardin, 1717 St. Ursen:
+
+10 Betten
+
+70 Betten
+17 Betten
+5 Betten
+2 Betten
+19 Betten
+6 Betten
+11 Plätze
+
+Art. 9
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 3. Juli 2007 über die Liste der Pflegeheime des
+Kantons Freiburg (SGF 834.2.41) wird aufgehoben.
+Art. 10
+Inkrafttreten
+1
+Diese Verordnung wird rückwirkend auf 1. Januar 2018 in Kraft gesetzt.
+2
+Sie kann innert 30 Tagen nach ihrer Veröffentlichung mit Beschwerde beim
+Bundesverwaltungsgericht angefochten werden.
+
+6
+
+834.2.41
+
+Liste der Pflegeheime – V
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+30.01.2018
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+13.03.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+
+Berührtes Element
+Erlass
+Art. 1 Abs. 1, a), 7.
+Art. 1 Abs. 1, a), 10.
+Art. 1 Abs. 1, b), 1.
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, b), 1.
+Art. 4 Abs. 1, a), 4.
+Art. 4 Abs. 1, a), 5.
+Art. 4 Abs. 1, b), 1.
+Art. 4 Abs. 1, b), 2.
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, b), 1.
+Art. 4 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 3.
+Art. 1 Abs. 1, a), 5.
+Art. 1 Abs. 1, c), 1.
+Art. 3 Abs. 1, a), 7.
+Art. 3 Abs. 1, a), 9.
+Art. 3 Abs. 1, c), 2.
+Art. 4 Abs. 1, a), 1.
+Art. 6 Abs. 1, a), 1.
+Art. 8 Abs. 1, a), 2.
+Art. 4 Abs. 1, a), 3.
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, a), 1.
+Art. 6 Abs. 1, a), 2.
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, b), 1.
+Art. 6 Abs. 1, b), 2.
+Art. 8 Abs. 1, a), 2.
+Art. 8 Abs. 1, a), 3.
+Art. 8 Abs. 1, b), 2.
+Art. 8 Abs. 1, c), 3.
+Art. 2 Abs. 1, a), 1.
+Art. 2 Abs. 1, a), 3.
+Art. 2 Abs. 1, a), 4.
+Art. 2 Abs. 1, a), 5.
+Art. 2 Abs. 1, c), 1.
+Art. 2 Abs. 1, c), 3.
+Art. 2 Abs. 1, c), 4.
+Art. 2 Abs. 1, c), 5.
+Art. 3 Abs. 1, a), 10.
+Art. 3 Abs. 1, b), 2.
+Art. 5 Abs. 1, a), 1.
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, b), 1.
+Art. 6 Abs. 1, d), 1.
+Art. 8 Abs. 1, b), 3.
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+
+7
+
+Inkrafttreten
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+16.03.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
 2018_007
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2020_027
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
+2022_033
 
-# Änderungstabelle – Nach Beschlussdatum
+834.2.41
 
-| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
-|---|---|---|---|---|
-| 30.01.2018 | Erlass | Grunderlass | 01.01.2018 | 2018_007 |
-| 12.02.2019 | Art. 1 Abs. 1, a), 7. | geändert | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 1 Abs. 1, a), 10. | geändert | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 1 Abs. 1, b), 1. | geändert | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 2 Abs. 1, b) | geändert | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 2 Abs. 1, b), 1. | eingefügt | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 4 Abs. 1, a), 4. | geändert | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 4 Abs. 1, a), 5. | geändert | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 4 Abs. 1, b), 1. | aufgehoben | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 4 Abs. 1, b), 2. | aufgehoben | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 5 Abs. 1, b) | geändert | 01.01.2019 | 2019_011 |
-| 12.02.2019 | Art. 5 Abs. 1, b), 1. | eingefügt | 01.01.2019 | 2019_011 |
-| 13.03.2020 | Art. 4 Abs. 1, a), 1. | geändert | 16.03.2020 | 2020_027 |
-| 12.10.2020 | Art. 1 Abs. 1, a), 1. | geändert | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 1 Abs. 1, a), 3. | geändert | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 1 Abs. 1, a), 5. | aufgehoben | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 1 Abs. 1, c), 1. | geändert | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 3 Abs. 1, a), 7. | geändert | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 3 Abs. 1, a), 9. | aufgehoben | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 3 Abs. 1, c), 2. | geändert | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 4 Abs. 1, a), 1. | geändert | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 6 Abs. 1, a), 1. | geändert | 01.11.2020 | 2020_131 |
-| 12.10.2020 | Art. 8 Abs. 1, a), 2. | eingefügt | 01.11.2020 | 2020_131 |
-| 21.12.2021 | Art. 4 Abs. 1, a), 3. | geändert | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 6 Abs. 1, a) | geändert | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 6 Abs. 1, a), 1. | geändert | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 6 Abs. 1, a), 2. | geändert | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 6 Abs. 1, b) | geändert | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 6 Abs. 1, b), 1. | eingefügt | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 6 Abs. 1, b), 2. | eingefügt | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 8 Abs. 1, a), 2. | aufgehoben | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 8 Abs. 1, a), 3. | eingefügt | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 8 Abs. 1, b), 2. | eingefügt | 01.11.2021 | 2021_188 |
-| 21.12.2021 | Art. 8 Abs. 1, c), 3. | eingefügt | 01.11.2021 | 2021_188 |
+Liste der Pflegeheime – V
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 1 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 3.
+Art. 1 Abs. 1, a), 5.
+Art. 1 Abs. 1, a), 7.
+Art. 1 Abs. 1, a), 10.
+Art. 1 Abs. 1, b), 1.
+Art. 1 Abs. 1, c), 1.
+Art. 2 Abs. 1, a), 1.
+Art. 2 Abs. 1, a), 3.
+Art. 2 Abs. 1, a), 4.
+Art. 2 Abs. 1, a), 5.
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, b), 1.
+Art. 2 Abs. 1, c), 1.
+Art. 2 Abs. 1, c), 3.
+Art. 2 Abs. 1, c), 4.
+Art. 2 Abs. 1, c), 5.
+Art. 3 Abs. 1, a), 7.
+Art. 3 Abs. 1, a), 9.
+Art. 3 Abs. 1, a), 10.
+Art. 3 Abs. 1, b), 2.
+Art. 3 Abs. 1, c), 2.
+Art. 4 Abs. 1, a), 1.
+Art. 4 Abs. 1, a), 1.
+Art. 4 Abs. 1, a), 3.
+Art. 4 Abs. 1, a), 4.
+Art. 4 Abs. 1, a), 5.
+Art. 4 Abs. 1, b), 1.
+Art. 4 Abs. 1, b), 2.
+Art. 5 Abs. 1, a), 1.
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, b), 1.
+Art. 5 Abs. 1, b), 1.
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, a), 1.
+Art. 6 Abs. 1, a), 1.
+Art. 6 Abs. 1, a), 2.
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, b), 1.
+Art. 6 Abs. 1, b), 2.
+Art. 6 Abs. 1, d), 1.
+Art. 8 Abs. 1, a), 2.
+Art. 8 Abs. 1, a), 2.
+Art. 8 Abs. 1, a), 3.
+Art. 8 Abs. 1, b), 2.
+Art. 8 Abs. 1, b), 3.
+Art. 8 Abs. 1, c), 3.
 
-# Änderungstabelle – Nach Artikel
+Änderungstyp
+Grunderlass
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
-| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
-|---|---|---|---|---|
-| Erlass | Grunderlass | 30.01.2018 | 01.01.2018 | 2018_007 |
-| Art. 1 Abs. 1, a), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 1 Abs. 1, a), 3. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 1 Abs. 1, a), 5. | aufgehoben | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 1 Abs. 1, a), 7. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 1 Abs. 1, a), 10. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 1 Abs. 1, b), 1. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 1 Abs. 1, c), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 2 Abs. 1, b) | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 2 Abs. 1, b), 1. | eingefügt | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 3 Abs. 1, a), 7. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 3 Abs. 1, a), 9. | aufgehoben | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 3 Abs. 1, c), 2. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 4 Abs. 1, a), 1. | geändert | 13.03.2020 | 16.03.2020 | 2020_027 |
-| Art. 4 Abs. 1, a), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 4 Abs. 1, a), 3. | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 4 Abs. 1, a), 4. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 4 Abs. 1, a), 5. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 4 Abs. 1, b), 1. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 4 Abs. 1, b), 2. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 5 Abs. 1, b) | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 5 Abs. 1, b), 1. | eingefügt | 12.02.2019 | 01.01.2019 | 2019_011 |
-| Art. 6 Abs. 1, a) | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 6 Abs. 1, a), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 6 Abs. 1, a), 1. | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 6 Abs. 1, a), 2. | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 6 Abs. 1, b) | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 6 Abs. 1, b), 1. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 6 Abs. 1, b), 2. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 8 Abs. 1, a), 2. | eingefügt | 12.10.2020 | 01.11.2020 | 2020_131 |
-| Art. 8 Abs. 1, a), 2. | aufgehoben | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 8 Abs. 1, a), 3. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 8 Abs. 1, b), 2. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
-| Art. 8 Abs. 1, c), 3. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
+Beschluss
+30.01.2018
+12.10.2020
+12.10.2020
+12.10.2020
+12.02.2019
+12.02.2019
+12.02.2019
+12.10.2020
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+12.02.2019
+12.02.2019
+21.03.2022
+21.03.2022
+21.03.2022
+21.03.2022
+12.10.2020
+12.10.2020
+21.03.2022
+21.03.2022
+12.10.2020
+13.03.2020
+12.10.2020
+21.12.2021
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+21.03.2022
+12.02.2019
+21.03.2022
+12.02.2019
+21.03.2022
+21.12.2021
+12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.03.2022
+12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.03.2022
+21.12.2021
+
+8
+
+Inkrafttreten
+01.01.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2019
+01.01.2019
+01.01.2019
+01.11.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2019
+01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.11.2020
+01.11.2020
+01.01.2022
+01.01.2022
+01.11.2020
+16.03.2020
+01.11.2020
+01.11.2021
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2022
+01.01.2019
+01.01.2022
+01.01.2019
+01.01.2022
+01.11.2021
+01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.01.2022
+01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.01.2022
+01.11.2021
+
+Quelle (ASF seit 2002)
+2018_007
+2020_131
+2020_131
+2020_131
+2019_011
+2019_011
+2019_011
+2020_131
+2022_033
+2022_033
+2022_033
+2022_033
+2019_011
+2019_011
+2022_033
+2022_033
+2022_033
+2022_033
+2020_131
+2020_131
+2022_033
+2022_033
+2020_131
+2020_027
+2020_131
+2021_188
+2019_011
+2019_011
+2019_011
+2019_011
+2022_033
+2019_011
+2022_033
+2019_011
+2022_033
+2021_188
+2020_131
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2022_033
+2020_131
+2021_188
+2021_188
+2021_188
+2022_033
+2021_188
+
+834.2.41
+
+Liste der Pflegeheime – V
+
+9
