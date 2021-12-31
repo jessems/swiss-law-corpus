@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 111.100"
 title: "Gemeindeordnung der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2010-07-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20111.100/versions/4871/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20111.100/versions/5374/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4907"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 111.100
 
 Gemeindeordnung der Einwohnergemeinde Riehen[^1]
 
-Vom 27. Februar 2002 (Stand 19. Juli 2010)
+Vom 27. Februar 2002 (Stand 1. Januar 2022)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -178,7 +178,7 @@ folgende Gemeindeordnung:
 
 <sup>1</sup> Die Gemeindebehörden werden, sofern nichts anderes bestimmt ist, jeweils auf eine Amtsdauer von vier Jahren gewählt.
 
-<sup>2</sup> Die Amtsdauer beginnt am 1. Mai und endet am 30. April des vierten darauf folgenden Jahres.
+<sup>2</sup> Die Amtsdauer beginnt am 1. Februar und endet am 31. Januar des vierten darauf folgenden Jahres. \*
 
 ###### § 17 Wählbarkeit
 
@@ -425,6 +425,10 @@ folgende Gemeindeordnung:
 
 <sup>2</sup> Der Gemeinderat wird ermächtigt, im Hinblick auf die Neuregelung der Führungsinstrumente und des Gemeindehaushalts sowie der Organisation von Gemeinderat und Verwaltung einzelne Bestimmungen der Abschnitte III. bis V. dieser Ordnung bereits zu einem früheren Zeitpunkt für anwendbar zu erklären.[^3]
 
+###### § 43 \* Übergangsbestimmungen zur Änderung vom 28. April 2021
+
+<sup>1</sup> Der neue Beginn der Amtsperiode wird erstmals für die Amtsperiode vom 1. Februar 2026 bis 31. Januar 2030 angewandt. Die Amtsperiode, welche am 1. Mai 2022 beginnt, verkürzt sich damit um 3 Monate und endet am 31. Januar 2026.
+
 KB 04.04.2002
 
 # Änderungstabelle - Nach Beschluss
@@ -451,6 +455,8 @@ KB 04.04.2002
 | 28.04.2010 | 19.07.2010 | § 35 Abs. 3 | geändert | - |
 | 28.04.2010 | 19.07.2010 | § 37 Abs. 1, lit. e) | geändert | - |
 | 28.04.2010 | 19.07.2010 | § 39 Abs. 2 | geändert | - |
+| 28.04.2021 | 01.01.2022 | § 16 Abs. 2 | geändert | KB 05.05.2021 |
+| 28.04.2021 | 01.01.2022 | § 43 | eingefügt | KB 05.05.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -463,6 +469,7 @@ KB 04.04.2002
 | § 12 Abs. 1 | 28.04.2010 | 19.07.2010 | geändert | - |
 | § 14 Abs. 3 | 28.04.2010 | 19.07.2010 | eingefügt | - |
 | § 14 Abs. 4 | 28.04.2010 | 19.07.2010 | geändert | - |
+| § 16 Abs. 2 | 28.04.2021 | 01.01.2022 | geändert | KB 05.05.2021 |
 | § 18 Abs. 4 | 28.04.2010 | 19.07.2010 | eingefügt | - |
 | § 21 Abs. 3, lit. b) | 28.04.2010 | 19.07.2010 | geändert | - |
 | § 21 Abs. 3, lit. m) | 28.04.2010 | 19.07.2010 | eingefügt | - |
@@ -476,7 +483,8 @@ KB 04.04.2002
 | § 35 Abs. 3 | 28.04.2010 | 19.07.2010 | geändert | - |
 | § 37 Abs. 1, lit. e) | 28.04.2010 | 19.07.2010 | geändert | - |
 | § 39 Abs. 2 | 28.04.2010 | 19.07.2010 | geändert | - |
+| § 43 | 28.04.2021 | 01.01.2022 | eingefügt | KB 05.05.2021 |
 
-[^1]: Vom RR genehmigt am 26. 3. 2002.
+[^1]: Vom Regierungsrat genehmigt am 26. 3. 2002.
 [^2]: SG 170.100.
 [^3]: §§ 23, 24 sowie 27–29 wirksam seit 7. 5. 2002
