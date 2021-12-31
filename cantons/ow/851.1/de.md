@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.1"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/65245/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/236917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12621"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 851.1
 Einführungsgesetz
 zum Krankenversicherungsgesetz
-vom 28. Januar 1999 (Stand 1. Januar 2020)
+(EG KVG)
+vom 28. Januar 1999 (Stand 1. Januar 2022)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes über die Krankenversicherung (KVG)
 vom 18. März 19941),
@@ -43,7 +44,7 @@ Anspruch und Finanzierung der Prämienverbilligung *
 
 Ein Anspruch auf Prämienverbilligung besteht, soweit die kantonalen
 Richtprämien der obligatorischen Krankenpflegegrundversicherung den
-Selbstbehalt gemäss Absatz 2 übersteigen und die Voraussetzungen gemäss Art. 7 der Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz (V zum EG KVG) 3) erfüllt sind. *
+Selbstbehalt gemäss Absatz 2 übersteigen und die Voraussetzungen gemäss Art. 7 der Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz (V zum EG KVG)3) erfüllt sind. *
 
 1)
 2)
@@ -93,17 +94,27 @@ Zuweisung
 
 Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen,
 werden von der Einwohnergemeinde unverzüglich einem Versicherer zugewiesen.
-3. Rechtsschutz
-Art. 5
+2a. Spital- und Pflegeheimplanung *
+Art. 4a *
 1
 
-Zuständige Gerichtsbehörden
+Spital- und Pflegeheimplanung
 
-Kantonales Versicherungsgericht im Regelungsbereich der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung ist das Verwaltungsgericht.
-
+Der Kanton gewährleistet eine bedarfsgerechte, wirksame und
+wirtschaftliche Versorgung der Kantonseinwohner und -einwohnerinnen in
+Spitälern, Geburtshäusern und Pflegeheimen innerhalb und ausserhalb
+des Kantons.
 2
 
 851.1
+3. Rechtsschutz
+Art. 5
+
+Zuständige Gerichtsbehörden
+
+1
+
+Kantonales Versicherungsgericht im Regelungsbereich der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung ist das Verwaltungsgericht.
 2
 
 Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2
@@ -138,6 +149,17 @@ Vollzug
 Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 Vorschriften durch Verordnung. Insbesondere regelt er Anspruchsberechtigung, Verfahren und Zuständigkeiten der Prämienverbilligung in der
 Krankenversicherung.
+
+4)
+5)
+6)
+
+SR 832.10
+GDB 134.1
+SR 832.10
+3
+
+851.1
 Art. 8
 
 Inkrafttreten
@@ -146,16 +168,11 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 7) Es unterliegt dem fakultativen Referendum.
 
-4)
-5)
-6)
 7)
 
-SR 832.10
-GDB 134.1
-SR 832.10
+4
+
 Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
-3
 
 851.1
 Informationen zum Erlass
@@ -188,14 +205,21 @@ Jugendstrafrechts(Einführungsgesetz zum AT StGB) vom 14. Oktober
 2011(OGS 2011, 10 und 17)
 - Nachtrag vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013,
 27 und 32),
-- Nachtrag vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des
-Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und
-28. Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 39)
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage
+des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai
+und 28. Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019,
+39),
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23),
+Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar
+2022 (OGS 2021, 41)
 Der Nachtrag vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und
+5
+
+851.1
 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS
 2016, 15, 52, 53 und 54) abgelehnt.
 
-4
+6
 
 851.1
 
@@ -229,6 +253,8 @@ Fundstelle
 25.04.2013
 28.06.2019
 28.06.2019
+25.06.2021
+25.06.2021
 
 01.01.1999
 01.01.2000
@@ -249,6 +275,8 @@ Fundstelle
 01.01.2014
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
 
 Erlass
 Art. 2
@@ -269,6 +297,8 @@ Art. 2 Abs. 1
 Art. 2 Abs. 3
 Art. 2 Abs. 3
 Art. 2 Abs. 5
+Titel 2a.
+Art. 4a
 
 Erstfassung
 totalrevidiert
@@ -288,6 +318,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 
 OGS 1999, 64
@@ -309,8 +341,10 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 2019, 28
 OGS 2019, 28
+OGS 2021, 23
+OGS 2021, 23
 
-5
+7
 
 851.1
 
@@ -341,6 +375,8 @@ Art. 2 Abs. 3
 Art. 2 Abs. 3
 Art. 2 Abs. 4
 Art. 2 Abs. 5
+Titel 2a.
+Art. 4a
 Art. 5 Abs. 2
 Art. 5 Abs. 3
 Art. 6 Abs. 1
@@ -361,6 +397,8 @@ Art. 6 Abs. 1
 28.06.2019
 27.01.2011
 28.06.2019
+25.06.2021
+25.06.2021
 21.05.2010
 21.05.2010
 14.10.2005
@@ -381,6 +419,8 @@ Art. 6 Abs. 1
 01.01.2020
 01.01.2011
 01.01.2020
+01.01.2022
+01.01.2022
 01.01.2011
 01.01.2011
 01.01.2007
@@ -400,6 +440,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -421,8 +463,10 @@ OGS 2013, 27
 OGS 2019, 28
 OGS 2011, 10
 OGS 2019, 28
+OGS 2021, 23
+OGS 2021, 23
 OGS 2010, 33
 OGS 2010, 33
 OGS 2005, 61
 
-6
+8
