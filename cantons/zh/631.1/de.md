@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207301/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23108"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ wenn ihr das Bundesrecht hier einen besonderen gesetzlichen Wohnsitz zuweist.
 Steuergesetz für weibliche und männliche Personen, ausser wenn sich aus der
 Natur der Sache ergibt, dass ein Begriff ausschliesslich auf Angehörige eines
 bestimmten Geschlechts ausgelegt werden kann.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 1
 
@@ -132,7 +132,7 @@ in diesem Gesetz derjenigen von Ehegatten. Dies gilt auch bezüglich
 der Unterhaltsbeiträge während des Bestehens der eingetragenen Partnerschaft sowie bezüglich der Unterhaltsbeiträge und der vermögensrechtlichen Auseinandersetzung bei Getrenntleben und Auflösung einer
 eingetragenen Partnerschaft.43
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 3
 
@@ -220,7 +220,7 @@ Betrag des auf sie entfallenden Anteils an der Gesamtsteuer,
 b. die in der Schweiz wohnenden Teilhaber an einer einfachen Gesellschaft, Kollektiv- oder Kommanditgesellschaft bis zum Betrag
 ihrer Gesellschaftsanteile für die Steuern der im Ausland wohnenden Teilhaber,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 5
 
@@ -312,7 +312,7 @@ gen sind im Zeitpunkt ihres Zuflusses steuerbar.
 
 Mitarbeiterbeteiligungen
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 7
 
@@ -403,7 +403,7 @@ die Auszahlung der Versicherungsleistung ab dem vollendeten
 b. Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung (globalverzinsliche
 Obligationen, Diskont-Obligationen), die dem Inhaber anfallen,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 9
 
@@ -477,7 +477,7 @@ verkauft werden; ausgeschüttete Substanz wird beim Verkäufer
 gegebenenfalls im Verfahren nach den §§ 160 Abs. 1, 161 und 162
 nachträglich besteuert,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 11
 
@@ -570,7 +570,7 @@ die Unterstützungen aus öffentlichen oder privaten Mitteln,
 die Leistungen in Erfüllung familienrechtlicher Verpflichtungen,
 ausgenommen die Unterhaltsbeiträge gemäss § 23 lit. f,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 13
 
@@ -658,7 +658,7 @@ statt, kann im Umfang der stillen Reserven eine Rückstellung gebildet
 werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zugunsten der
 Erfolgsrechnung aufzulösen.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 15
 
@@ -745,7 +745,7 @@ Parteien, die
 sind,
 a.77
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 17
 
@@ -829,7 +829,7 @@ als Unterstützungsabzug:
 für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt der Steuerpflichtige mindestens in der Höhe des Abzugs
 beiträgt,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 je Fr. 2700
 
@@ -926,8 +926,8 @@ Leistungen
 jährliche Leistung ausgerichtet würde.
 § 37. 1 Kapitalleistungen gemäss § 22 sowie Zahlungen bei Tod b. Kapitalund für bleibende körperliche oder gesundheitliche Nachteile werden leistungen
 gesondert zu dem Steuersatz berechnet, der sich ergäbe, wenn anstelle aus Vorsorge
-der einmaligen eine jährliche Leistung von einem Zehntel der Kapitalleistung ausgerichtet würde; die einfache Staatssteuer beträgt jedoch
-mindestens 2 Prozent. Es wird stets eine volle Jahressteuer erhoben.
+der einmaligen eine jährliche Leistung von einem Zwanzigstel der Kapitalleistung ausgerichtet würde; die einfache Staatssteuer beträgt jedoch
+mindestens 2 Prozent. Es wird stets eine volle Jahressteuer erhoben.106
 2 Die Sozialabzüge gemäss § 34 werden nicht gewährt.
 § 37 a.48 1 Für kleine Arbeitsentgelte aus unselbstständiger Er- VI. Vereinwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Ein- fachtes Abrechkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von nungsverfahren
 4,5 Prozent zu erheben. Voraussetzung ist, dass Arbeitgeberinnen und
@@ -939,7 +939,7 @@ kantonalen Steueramt die einkassierten Steuerzahlungen. Die AHVAusgleichskasse e
 3 Der Regierungsrat regelt die Verteilung der Steuerbeträge auf
 Kanton und Gemeinden.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 21
 
@@ -1020,7 +1020,7 @@ a.
 § 43. 1 Die ergänzende Vermögenssteuer wird entsprechend der 3. SteuerBesitzesdauer, jedoch höchstens für 20 Jahre, erhoben. Ist die Veran- berechnung
 lagung aufgeschoben worden, gilt § 219 Abs. 2–5 sinngemäss.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 23
 
@@ -1128,7 +1128,7 @@ fliessende Einkünfte nach dem auf zwölf Monate berechneten Einkommen; nicht re
 § 50. 1 Das steuerbare Einkommen bemisst sich nach den Ein- II. Bemessungsperiode
 künften in der Steuerperiode.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 25
 
@@ -1218,7 +1218,7 @@ b.98 im Kanton gelegene Grundstücke vermitteln.
 schränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebs- Steuerpflicht
 stätten und Grundstücke ausserhalb des Kantons.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 27
 
@@ -1306,7 +1306,7 @@ f.
 die inländischen Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, mit Ausnahme
 der konzessionierten Versicherungsgesellschaften,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 29
 
@@ -1391,7 +1391,7 @@ tober 197328 in seiner revidierten Fassung vom 29. November 2000
 mit Benennung Schweiz,
 b. Patente nach dem Patentgesetz vom 25. Juni 195414,
 c. ausländische Patente, die den Patenten nach lit. a oder b entsprechen.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 31
 
@@ -1472,7 +1472,7 @@ einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte,
 des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
 3 Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 33
 
@@ -1553,7 +1553,7 @@ Beteiligungen nach §§ 72 und 72 a oder Ausschüttungen stammen.
 4 Der kalkulatorische Zinssatz auf dem Sicherheitseigenkapital richtet sich nach der Rendite von zehnjährigen Bundesobligationen. Soweit
 dieses anteilmässig auf Forderungen aller Art gegenüber Nahestehenden entfällt, kann ein dem Drittvergleich entsprechender Zinssatz geltend gemacht werden; Abs. 3 lit. e bleibt vorbehalten.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 35
 
@@ -1637,7 +1637,7 @@ ein Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht
 abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird
 besteuert.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 37
 
@@ -1734,7 +1734,7 @@ anderen Gesellschaft begründete. Fällt die Beteiligungsquote infolge
 Teilveräusserung unter 10 Prozent, kann die Ermässigung für jeden
 folgenden Veräusserungsgewinn nur beansprucht werden, wenn die
 Beteiligung am Ende der Steuerperiode vor dem Verkauf einen Verkehrswert von mindestens 1 Million Franken hatte.77
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 39
 
@@ -1830,7 +1830,7 @@ den für jede Steuerperiode festgesetzt und erhoben.
 ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden. Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung
 des Sitzes, der Verwaltung, eines Geschäftsbetriebs oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 41
 
@@ -1931,7 +1931,7 @@ den Steuerabzug auszustellen,
 c. die Steuern periodisch dem kantonalen Steueramt abzuliefern, mit
 ihm darüber abzurechnen und ihm zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 43
 
@@ -2020,7 +2020,7 @@ licher Verwaltung im Kanton sind für die ihnen ausgerichteten Tantiemen, Sitzun
 und ähnlichen Vergütungen steuerpflichtig. Dies gilt auch, wenn diese
 Vergütungen einem Dritten zufliessen.101
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 45
 
@@ -2128,7 +2128,7 @@ a.
 zu zwei Fünfteln an den Kanton und zu drei Fünfteln an die politische der Steuer
 Gemeinde.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 47
 
@@ -2215,7 +2215,7 @@ a. die Steuerpflichtigen, für welche die Gemeinde als Einschätzungs- 1. Kommun
 gemeinde zuständig ist;
 Steuerregister
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 49
 
@@ -2299,7 +2299,7 @@ Zürich stimmberechtigt ist.
 4 Das Steuerrekursgericht kann den Beschäftigungsgrad einzelner
 Mitglieder des Steuerrekursgerichts mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden
 eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.105
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 51
 
@@ -2396,7 +2396,7 @@ den Steuerbehörden auf Verlangen aus ihren Akten Auskunft zu ertei- Verwaltungs
 len; sie haben von sich aus den Steuerbehörden Mitteilung zu machen, Gerichten
 wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit die Wahrscheinlichkeit einer unvollständigen Versteuerung besteht.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 53
 
@@ -2485,7 +2485,7 @@ werden, auch wenn er einen Vertreter bestimmt hat.
 gen mit Wohnsitz oder Sitz im Ausland verlangen, dass er einen Ver- Vertretung
 treter oder einen Zustellungsbevollmächtigten in der Schweiz bezeichnet.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 55
 
@@ -2578,7 +2578,7 @@ b. bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR11: Aufstellungen über
 Mitwirkungsund richtige Einschätzung zu ermöglichen.
 pflichten
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 57
 
@@ -2658,7 +2658,7 @@ kantonalen Steueramt mündlich zu vertreten.
 nach den Umständen anzunehmen ist, dass die Einschätzung unrichtig
 war, oder wenn die Gemeinde Anträge gestellt hat.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 59
 
@@ -2744,7 +2744,7 @@ sichtlich als unzulässig erweist, den Rekursgegnern zur Beantwortung
 zuzustellen. Dem Rekurrenten wird auf Verlangen ein Doppel der
 Rekursantwort zugestellt.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 61
 
@@ -2831,7 +2831,7 @@ Amtes wegen zugunsten des Steuerpflichtigen revidiert werden,
 1. Gründe
 a. wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werden,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 63
 
@@ -2918,7 +2918,7 @@ bemühen.
 2 Die Nachsteuer wird für die letzten drei vor dem Todesjahr abgelaufenen Steuerperioden nach den Vorschriften über die ordentliche
 Veranlagung berechnet und samt Zins nachgefordert.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 65
 
@@ -3002,7 +3002,7 @@ Steueramt einzureichen.
 § 171. 1 Bei Abweisung eines Gesuchs um Steuerbefreiung kön- II. Verfahren
 nen Kosten auferlegt werden.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 67
 
@@ -3095,7 +3095,7 @@ b. oder je zur Hälfte mit provisorischen Rechnungen oder mit Schlussrechnungen 
 3 Im Übrigen bleibt vorbehalten, dass die Ehegatten von sich aus
 dem zuständigen Steueramt eine anderweitige Vereinbarung bekanntgegeben haben.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 69
 
@@ -3186,7 +3186,7 @@ kommt die Steuerhoheit für die laufende Steuerperiode der Zuzugs- des
 oder Sitzes
 gemeinde zu.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 71
 
@@ -3297,7 +3297,7 @@ gemeinden
 Personen, welche den einzelnen Kirchgemeinden angehören.
 3 Besteht zwischen Kirchgemeinden ein Zweckverband zur Vereinheitlichung des Steuerfusses, erfolgt die Ausscheidung nach dem gleichen Grundsatz im Gebiet des Zweckverbandes.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 73
 
@@ -3393,7 +3393,7 @@ wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert des Gr
 3 Die Grundstückgewinnsteuer wird aufgeschoben bei:
 a. Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung,
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 75
 
@@ -3464,7 +3464,7 @@ weiteren Leistungen des Erwerbers.
 zwanzig Jahren in Anrechnung bringen.
 3 Hat der Steuerpflichtige das Grundstück im Zwangsverwertungsverfahren erworben und ist er dabei als Pfandgläubiger oder Pfandbürge zu Verlust gekommen, darf er als Erwerbspreis den Verkehrswert im Zeitpunkt des Erwerbs in Anrechnung bringen.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 77
 
@@ -3574,7 +3574,7 @@ vollen 18 Jahren um
 vollen 19 Jahren um
 vollen 20 Jahren und mehr um
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 5%
 8%
@@ -3679,7 +3679,7 @@ b. zu einer solchen Handlung anstiftet oder dazu Hilfe leistet.
 Wiederholungsfall bis zu Fr. 50 000.
 3 Der Versuch einer Verheimlichung oder Beiseiteschaffung von
 Nachlasswerten ist strafbar.
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 81
 
@@ -3765,7 +3765,7 @@ b. des Kalenderjahres, in dem eine unrechtmässige Rückerstattung
 oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft
 wurden.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 83
 
@@ -3859,7 +3859,7 @@ eine Begründung enthalten.
 3 Im Bereich der Grundsteuern steht das Recht, Einsprache zu
 erheben, dem Angeschuldigten zu; die Einsprache ist beim Gemeindesteueramt einzureichen.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 85
 
@@ -3953,7 +3953,7 @@ betreffenden Gemeinde zu.
 3 Die Bestimmungen über den Steuerbezug und den Steuererlass
 für die Staatssteuern gelten sinngemäss.54
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 87
 
@@ -4050,7 +4050,7 @@ oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am der berufl
 Betrags besteuert, wenn sie teilweise, mindestens aber zu 20 Prozent
 aus eigenen Mitteln erworben worden sind.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 89
 
@@ -4147,7 +4147,7 @@ wie Kapital- und Aufwertungsgewinne, die Auflösung von Rückstellungen und die 
 3 Für den Satz der Jahressteuer ist auf die Gesamtrendite abzustellen, die sich nach dem alten Steuergesetz in der Ende 1998 massgeblichen Fassung ergibt.
 4 Im Übrigen gelten jedoch die §§ 71, 76 und 82.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 91
 
@@ -4239,7 +4239,7 @@ kommissionen
 2 Der Lohn und die übrigen Anstellungsbedingungen richten sich
 nach bisherigem Recht.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 93
 
@@ -4312,7 +4312,7 @@ Aufteilung der gesamten Unterstützungsleistung auf die besonders betroffenen Ge
 6 Der Kanton überweist die Unterstützungsleistung den besonders
 betroffenen Gemeinden per Ende November des betreffenden Jahres.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 95
 
@@ -4410,7 +4410,7 @@ seit 1. Januar 2008.
 49 Fassung gemäss G vom 5. November 2007 (OS 63, 65; ABl 2007, 14). In Kraft
 seit 1. Januar 2008.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 97
 
@@ -4510,7 +4510,7 @@ seit 1. Januar 2018.
 90 Eingefügt durch G vom 23. Oktober 2017 (OS 73, 583; ABl 2015-01-09). In
 Kraft seit 1. Januar 2019.
 
-1. 7. 21 - 113
+1. 1. 22 - 115
 
 99
 
@@ -4549,5 +4549,7 @@ In Kraft seit 1. Januar 2021.
 ABl 2018-02-16). In Kraft seit 1. Januar 2021.
 105 Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In
 Kraft seit 1. Juli 2021.
+106 Fassung gemäss G vom 14. Dezember 2020 (OS 76, 189; ABl 2020-05-15). In
+Kraft seit 1. Januar 2022.
 
 100
