@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Lescha federala dals 17 da zercladur 2011 davart la promoziun dal sport e da l'activitad fisica (Lescha per promover il sport, LPSpo)"
 short: "LPSpo"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-2012-460-20210101-rm-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2012-460-20220101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la promoziun dal sport e da l’activitad fisica
 
 (Lescha per promover il sport, LPSpo)
 
-dals 17 da zercladur 2011 (versiun dal 1. da schaner 2021)
+dals 17 da zercladur 2011 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -219,9 +219,9 @@ Per quest intent prenda ella particularmain las suandantas mesiras:
 
 <sup>1</sup> Las unitads administrativas da la Confederaziun, l’Institut svizzer per products terapeutics, ils posts chantunals cumpetents sco er il post cumpetent per mesiras cunter doping tenor l’artitgel 19 collavuran per restrenscher la disponibladad da products e da metodas da doping.
 
-<sup>2</sup> L’Administraziun da duana annunzia a las autoritads chantunalas da persecuziun penala las constataziuns che l’inciteschan da suspectar cuntravenziuns cunter questa lescha.
+<sup>2</sup> L’Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) annunzia a las autoritads chantunalas da persecuziun penala las constataziuns che l’inciteschan da suspectar cuntravenziuns cunter questa lescha.[^4]
 
-<sup>3</sup> L’Administraziun da duana ha il dretg, sch’ella suspectescha ina cuntravenziun cunter questa lescha, da retegnair products da doping al cunfin u en ils deposits da duana e da consultar il post cumpetent per mesiras cunter doping tenor l’artitgel 19. Quest post fa ils ulteriurs scleriments e prenda las mesiras necessarias.
+<sup>3</sup> Il UDSC ha il dretg, sch’el suspectescha ina cuntravenziun cunter questa lescha, da retegnair products da doping al cunfin u en ils deposits da duana e da consultar il post cumpetent per mesiras cunter doping tenor l’artitgel 19. Quest post fa ils ulteriurs scleriments e prenda las mesiras necessarias.[^5]
 
 <sup>4</sup> Independentamain d’ina eventuala procedura penala po il post cumpetent per mesiras cunter doping tenor l’artitgel 19 disponer da confiscar e da destruir products da doping u objects che servan directamain a sviluppar ed ad applitgar metodas da doping.
 
@@ -248,7 +248,7 @@ Las autoritads da controlla da doping tenor l’alinea 2 han il dretg d’elavur
 
 ###### Art. 22 Disposiziuns penalas
 
-<sup>1</sup> Tgi che – per intents da doping – producescha, acquista, importa, exporta, transferescha, intermediescha, distribuescha, perscriva, metta en circulaziun, consegna u posseda products tenor l’artitgel 19 alinea 3 u applitgescha envers terzs metodas tenor l’artitgel 19 alinea 3, vegn chastià cun in chasti da detenziun fin 3 onns u cun in chasti pecuniar.
+<sup>1</sup> Tgi che producescha, acquista, importa, exporta, transferescha, intermediescha, distribuescha, perscriva, metta en circulaziun, consegna u posseda – per intents da doping – products tenor l’artitgel 19 alinea 3 u applitgescha envers terzs metodas tenor l’artitgel 19 alinea 3, vegn chastià cun in chasti da detenziun fin 3 onns u cun in chasti pecuniar.
 
 <sup>2</sup> En cas grevs è il chasti in chasti da detenziun fin 5 onns; ensemen cun il chasti da detenziun vegn pronunzià in chasti pecuniar.
 
@@ -265,13 +265,13 @@ In cas grev è avant maun en spezial, sch’il delinquent:
 
 ###### Art. 23 Persecuziun penala
 
-<sup>1</sup> La persecuziun penala è chaussa dals chantuns. Per l’inquisiziun pon las autoritads chantunalas da persecuziun penala consultar il post cumpetent per mesiras cunter doping tenor l’artitgel 19 e l’Administraziun da duana.
+<sup>1</sup> La persecuziun penala è chaussa dals chantuns. Per l’inquisiziun pon las autoritads chantunalas da persecuziun penala consultar il post cumpetent per mesiras cunter doping tenor l’artitgel 19 ed il UDSC.[^6]
 
 <sup>2</sup> Sch’ina controlla da doping cumprova products u metodas tenor l’artitgel 19 alinea 3, infurmescha l’organ che ha fatg la controlla las autoritads cumpetentas da persecuziun penala e transmetta tut ils documents a quellas.
 
 <sup>3</sup>
 
-Tenor l’artitgel 104 alinea 2 dal Cudesch da procedura penala[^4] ha il post cumpetent per mesiras cunter doping tenor l’artitgel 19 ils suandants dretgs da partida:
+Tenor l’artitgel 104 alinea 2 dal Cudesch da procedura penala[^7] ha il post cumpetent per mesiras cunter doping tenor l’artitgel 19 ils suandants dretgs da partida:
 
 - a. far recurs cunter disposiziuns da betg avrir l’inquisiziun penala e cunter disposiziuns da sistida;
 - b. far protesta cunter mandats penals;
@@ -302,7 +302,7 @@ En ils cas tenor l’alinea 1 litera b dastgan vegnir communitgadas mo las suand
 
 <sup>4</sup> Il post cumpetent per mesiras cunter doping tenor l’artitgel 19 sto procurar che las datas ch’el ha communitgà na vegnian betg dadas vinavant a terzs betg autorisads. El refusa da communitgar las datas, sch’i smanatscha ina violaziun dals dretgs persunals, particularmain sch’il post che survegn las datas na po betg garantir ina protecziun adequata da quellas.
 
-## 3. secziun[^5] Mesiras cunter la manipulaziun da concurrenzas
+## 3. secziun[^8] Mesiras cunter la manipulaziun da concurrenzas
 
 ###### Art. 25a Disposiziun penala
 
@@ -319,7 +319,7 @@ En cas grevs è il chastì in chasti da detenziun fin 5 onns u in chasti pecunia
 
 ###### Art. 25b Persecuziun penala
 
-<sup>1</sup> Per l’inquisiziun pon las autoritads da persecuziun penala cumpetentas engaschar l’autoritad interchantunala da surveglianza e d’execuziun tenor l’artitgel 105 da la Lescha da gieus per daners dals 29 da settember 2017[^6] (LGD).
+<sup>1</sup> Per l’inquisiziun pon las autoritads da persecuziun penala cumpetentas engaschar l’autoritad interchantunala da surveglianza e d’execuziun tenor l’artitgel 105 da la Lescha da gieus per daners dals 29 da settember 2017[^9] (LGD).
 
 <sup>2</sup> En cas ch’i vegn suspectada ina manipulaziun d’ina concurrenza da sport, a la quala vegnan purschidas scumessas da sport, infurmescha l’autoritad interchantunala da surveglianza e d’execuziun tenor l’artitgel 105 LGD las autoritads da persecuziun penala cumpetentas e trametta a quellas tut ils documents.
 
@@ -333,7 +333,7 @@ L’autoritad interchantunala da surveglianza e d’execuziun designada tenor l�
 
 ###### Art. 25c Infurmaziuns
 
-<sup>1</sup> Las autoritads da persecuziun penala e las autoritads giudizialas cumpetentas infurmeschan l’autoritad interchantunala da surveglianza e d’execuziun tenor l’artitgel 105 LGD[^7] davart proceduras penalas instradadas pervia da cuntravenziuns tenor l’artitgel 25*a* sco er davart lur decisiuns.
+<sup>1</sup> Las autoritads da persecuziun penala e las autoritads giudizialas cumpetentas infurmeschan l’autoritad interchantunala da surveglianza e d’execuziun tenor l’artitgel 105 LGD[^10] davart proceduras penalas instradadas pervia da cuntravenziuns tenor l’artitgel 25*a* sco er davart lur decisiuns.
 
 <sup>2</sup> Il Cussegl federal fixescha, tge infurmaziuns che vegnan communitgadas.
 
@@ -345,7 +345,7 @@ L’autoritad interchantunala da surveglianza e d’execuziun designada tenor l�
 
 <sup>1</sup> Il UFSPO ademplescha las incumbensas che resultan per la Confederaziun or da questa lescha, nun che auters servetschs federals s’occupian da quellas.
 
-<sup>2</sup> Tenor la Lescha federala dals 17 da zercladur 2011[^8] davart ils sistems d’infurmaziun da la Confederaziun en il champ dal sport è el responsabel per ils sistems d’infurmaziun.
+<sup>2</sup> Tenor la Lescha federala dals 17 da zercladur 2011[^11] davart ils sistems d’infurmaziun da la Confederaziun en il champ dal sport è el responsabel per ils sistems d’infurmaziun.
 
 <sup>3</sup> El maina la Scola auta federala da sport sco er ils dus centers da curs e da scolaziun a Magglingen ed a Tenero.
 
@@ -417,17 +417,17 @@ La Confederaziun po refusar u dumandar la restituziun d’agids finanzials, sche
 
 <sup>2</sup> Las organisaziuns falliblas pon vegnir exclusas da l’ulteriura promoziun.
 
-<sup>3</sup> Ils artitgels 37–39 da la Lescha da subvenziuns dals 5 d’october 1990[^9] na vegnan betg applitgads per cas tenor l’alinea 1 litera c.
+<sup>3</sup> Ils artitgels 37–39 da la Lescha da subvenziuns dals 5 d’october 1990[^12] na vegnan betg applitgads per cas tenor l’alinea 1 litera c.
 
 # 8. chapitel Disposiziuns finalas
 
 ###### Art. 33 Aboliziun dal dretg vertent
 
-La Lescha federala dals 17 da mars 1972[^10] davart la promoziun da gimnastica e sport vegn abolida.
+La Lescha federala dals 17 da mars 1972[^13] davart la promoziun da gimnastica e sport vegn abolida.
 
 ###### Art. 34 Midada dal dretg vertent
 
-…[^11]
+…[^14]
 
 ###### Art. 35 Disposiziuns transitoricas
 
@@ -438,7 +438,7 @@ Fin a l’entrada en vigur da la legislaziun davart l’agid a las scolas autas 
 
 ###### Art. 36 Coordinaziun da l’artitgel 367 alinea 2<sup>quinquies</sup> Cudesch penal cun la midada dals 19 da mars 2010 da la Lescha militara
 
-Independentamain dal fatg, sche la midada dals 19 da mars 2010[^12] da la Lescha militara dals 3 da favrer 1995[^13] u la midada qua avant maun entra en vigur sco emprima, daventa – cun l’entrada en vigur da la lescha ch’entra en vigur pli tard sco er en cas ch’ellas entran en vigur il medem mument – l’artitgel 367 alinea 2<sup>quinquies</sup> dal Cudesch penal (CP)[^14] l’artitgel 367 alinea 2<sup>sexies</sup>CP.
+Independentamain dal fatg, sche la midada dals 19 da mars 2010[^15] da la Lescha militara dals 3 da favrer 1995[^16] u la midada qua avant maun entra en vigur sco emprima, daventa – cun l’entrada en vigur da la lescha ch’entra en vigur pli tard sco er en cas ch’ellas entran en vigur il medem mument – l’artitgel 367 alinea 2<sup>quinquies</sup> dal Cudesch penal (CP)[^17] l’artitgel 367 alinea 2<sup>sexies</sup>CP.
 
 ###### Art. 37 Referendum ed entrada en vigur
 
@@ -446,20 +446,23 @@ Independentamain dal fatg, sche la midada dals 19 da mars 2010[^12] da la Lescha
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’october 2012[^15]
+Data da l’entrada en vigur: 1. d’october 2012[^18]
 
 [^1]: SR 101
 [^2]: BBl 2009 8189
 [^3]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 20 da dec. 2019 davart la protecziun da la populaziun e davart la protecziun civila, en vigur dapi il 1. da schan. 2021 (AS 2020 4995; BBl 2019 8687).
-[^4]: SR 312.0
-[^5]: Integrà tras la cifra II 3 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^6]: SR 935.51
-[^7]: SR 935.51
-[^8]: [AS 2012 4639. AS 2016 3541 art. 37]. Guardar oz: LF dals 19 da zer. 2015 (SR 415.1).
-[^9]: SR 616.1
-[^10]: [AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 cifra V 2, 2001 2790 agiunta cifra 1, 2007 5779 cifra II 6]
-[^11]: Las midadas pon vegnir consultadas en la AS 2012 3953.
-[^12]: AS 2010 6015 e 2011 487
-[^13]: SR 510.10
-[^14]: SR 311.0
-[^15]: COCF dals 23 da matg 2012.
+[^4]: Versiun tenor la cifra I 9 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^5]: Versiun tenor la cifra I 9 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^6]: Versiun tenor la cifra I 9 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^7]: SR 312.0
+[^8]: Integrà tras la cifra II 3 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^9]: SR 935.51
+[^10]: SR 935.51
+[^11]: [AS 2012 4639. AS 2016 3541 art. 37]. Guardar oz: LF dals 19 da zer. 2015 (SR 415.1).
+[^12]: SR 616.1
+[^13]: [AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 cifra V 2, 2001 2790 agiunta cifra 1, 2007 5779 cifra II 6]
+[^14]: Las midadas pon vegnir consultadas en la AS 2012 3953.
+[^15]: AS 2010 6015 e 2011 487
+[^16]: SR 510.10
+[^17]: SR 311.0
+[^18]: COCF dals 23 da matg 2012.
