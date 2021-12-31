@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.812"
 title: "Verordnung über die Gebühren, Kosten und Entschädigungen vor dem Sozialversicherungsgericht"
 lang: "de"
-version: "2011-07-01"
-source: "https://zh.odat.ch/cc/212.812-075.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/212.812-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22327"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -52,7 +52,7 @@ Diese Verordnung regelt die vom Sozialversicherungsgericht festzusetzenden Gebü
 
 <sup>2</sup> Die Entschädigung von Zeuginnen und Zeugen, Auskunftspersonen und Sachverständigen richtet sich nach der Entschädigungsverordnung der obersten kantonalen Gerichte vom 11. Juni 2002[^4].
 
-<sup>3</sup> Die Entschädigung der Übersetzerinnen und Übersetzer richtet sich nach der Dolmetscherverordnung vom 26./27. November 2003[^5].
+<sup>3</sup> Die Entschädigung der Übersetzerinnen und Übersetzer richtet sich nach der Sprachdienstleistungsverordnung vom 19. Dezember 2018 / 7. Januar 2019[^5].[^6]
 
 ###### § 5 b. Ausserhalb hängiger Verfahren
 
@@ -95,3 +95,4 @@ Die Verordnung über die Gebühren, Kosten und Entschädigungen vor dem Sozialve
 [^3]: LS 212.81.
 [^4]: LS 211.12.
 [^5]: LS 211.17.
+[^6]: Fassung gemäss B vom 15. Dezember 2020 (OS 76, 551; ABl 2021-01-15). In Kraft seit 1. Januar 2022.
