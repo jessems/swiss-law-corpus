@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.11"
 title: "Arbeitsmarktgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202056/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19984"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 836.11
 
 Arbeitsmarktgesetz (AMG)
-vom 23.06.2003 (Stand 01.04.2021)
+vom 23.06.2003 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 In Ausführung von Artikel 30 Absatz 1 Buchstabe a und Artikel 39 der Kantonsverfassung1), gestützt auf Artikel 7 Absatz 1 Buchstabe d des Bundesgesetzes
@@ -36,8 +36,7 @@ Art. 1
 Dieses Gesetz regelt die Durchführung der Bundesgesetzgebung über *
 a
 
-die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte
-Arbeitnehmerinnen und Arbeitnehmer und die flankierenden Massnahmen,
+die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und die flankierenden Massnahmen,
 b–c *
 …
 1)
@@ -114,23 +113,20 @@ Sie erfüllt die bundesrechtlich festgelegten Aufgaben der tripartiten Kommissio
 3
 
 Sie nimmt Stellung zu grundsätzlichen Fragen betreffend die Sanktionen, die
-bundesrechtlich im Zusammenhang mit den in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmern und in Fällen festgestellter Schwarzarbeit vorgesehen sind.
+bundesrechtlich im Zusammenhang mit den in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmern und in Fällen festgestellter Schwarzarbeit
+vorgesehen sind.
 Art. 4
 Übertragung von Aufgaben
 1
 Die KAMKO kann zur zeitgerechten und effizienten Erfüllung ihrer Aufgaben
-a*
+a* …
 b
-c
-d*
-
-…
 zur Prüfung von Fällen mit Bezug zu Branchen oder Regionen ständige
 oder besondere Ausschüsse bilden,
+c
 Expertinnen und Experten beiziehen,
-die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion mit
+d * die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion mit
 Abklärungen und der Vorbereitung von Entscheiden beauftragen.
-
 Art. 5
 Zusammensetzung und Organisation
 1
@@ -221,18 +217,16 @@ zuständigen Aufsichts-, Kontroll- und Vollzugsstellen zur Erfüllung ihrer Aufg
 
 Diese Daten dürfen den folgenden mit der Durchführung gesetzlicher oder gesamtarbeitsvertraglicher Bestimmungen zur Bekämpfung der Schwarzarbeit
 befassten Behörden und Organen bekannt gegeben werden:
-a*
+a * den mit der Anwendung des Gesetzes vom 11. Juni 2002 über das öffentliche Beschaffungswesen (ÖBG)1) betrauten Verwaltungsstellen,
 b
-c
-d
-e
-f
-
-den mit der Anwendung des Gesetzes vom 11. Juni 2002 über das öffentliche Beschaffungswesen (ÖBG)1) betrauten Verwaltungsstellen,
 Asyl- und Ausländerbehörden,
+c
 Steuer- und Sozialhilfebehörden,
+d
 Organen der Sozialversicherungen,
+e
 den Mitgliedern der KAMKO und den von der KAMKO beauftragten Personen und Stellen,
+f
 den nach Gesamtarbeitsvertrag zuständigen Kontrollstellen.
 
 2.8 Arbeitsmarktbeobachtung
@@ -269,18 +263,19 @@ Datenbearbeitung und -bekanntgabe *
 Die folgenden Institutionen dürfen Personendaten, einschliesslich besonders
 schützenswerter Personendaten, die sie im Einzelfall für die Abklärung von geeigneten Wiedereingliederungsmassnahmen oder von Leistungsansprüchen
 benötigen, bearbeiten lassen und einander bekannt geben: *
-a*
-
-die zur Ausrichtung von wirtschaftlicher Sozialhilfe zuständigen Stellen gemäss der Sozialhilfegesetzgebung,
+a * die zur Ausrichtung von wirtschaftlicher Sozialhilfe zuständigen Stellen
+gemäss der Sozialhilfegesetzgebung,
 b * die Anbieter von Angeboten zur Beschäftigung, Arbeitsvermittlung und
-beruflichen Wiedereingliederung gemäss der Sozialhilfegesetzgebung,
+beruflichen Wiedereingliederung gemäss der Gesetzgebung über die
+sozialen Leistungsangebote,
 c * die Regionale Arbeitsvermittlung und die Arbeitslosenkassen gemäss der
 Gesetzgebung über die Arbeitslosenversicherung und die Insolvenzentschädigung,
 d * die Schulbehörden gemäss der Volksschul- und der Mittelschulgesetzgebung sowie der Gesetzgebung über die Berufsbildung, die Weiterbildung
 und die Berufsberatung,
 e * die Berufs-, Studien- und Laufbahnberatungen gemäss der Gesetzgebung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung,
-f * die zuständigen Stellen gemäss der Gesetzgebung im Ausländerund Asylbereich,
+f * die zuständigen Stellen gemäss der Gesetzgebung im Ausländerund
+Asylbereich,
 g * die IV-Stellen gemäss der Gesetzgebung über die Invalidenversicherung,
 h * die Versicherer gemäss der Gesetzgebung über die Unfallversicherung.
 2
@@ -348,8 +343,7 @@ zur Sicherstellung des Abschlusses einer nach AVIG eingeleiteten Massnahme,
 b
 
 für einmalige Massnahmen, mit denen drohende Arbeitslosigkeit vermieden werden kann oder die der Eingliederung dienen und für die keine
-oder nur unzureichende Leistungen der Arbeitslosenversicherung erbracht
-werden,
+oder nur unzureichende Leistungen der Arbeitslosenversicherung erbracht werden,
 c
 zur Förderung der selbstständigen Erwerbstätigkeit von Arbeitslosen oder
 von Arbeitslosigkeit bedrohten Personen,
@@ -373,11 +367,9 @@ Beiträge an die Kosten für Kurse zur Umschulung, Weiterbildung und Eingliederu
 b
 Einarbeitungs- und Ausbildungszuschüsse,
 c
-Pendlerkostenbeiträge und Beiträge an Wochenaufenthalterinnen und
--aufenthalter.
+Pendlerkostenbeiträge und Beiträge an Wochenaufenthalterinnen und aufenthalter.
 2
-Der Regierungsrat legt die Voraussetzungen und das Verfahren sowie weitere
-Einzelheiten über berechtigte Personengruppen, anrechenbare Kosten, Auflagen und Bedingungen durch Verordnung fest.
+Der Regierungsrat legt die Voraussetzungen und das Verfahren sowie weitere Einzelheiten über berechtigte Personengruppen, anrechenbare Kosten, Auflagen und Bedingungen durch Verordnung fest.
 3
 
 Die Art und die Höhe der Leistungen sollen soweit als möglich mit denjenigen
@@ -456,13 +448,9 @@ Der Regierungsrat erlässt die Ausführungsbestimmungen.
 Er regelt insbesondere
 
 a
-b*
-c*
-
 Aufgaben und Zusammensetzung der KAMKO,
-die Datenbearbeitung und -bekanntgabe in der IIZ,
-die Entschädigung der KAMKO.
-
+b * die Datenbearbeitung und -bekanntgabe in der IIZ,
+c * die Entschädigung der KAMKO.
 Art. 32
 Zusammenarbeit
 1
@@ -832,6 +820,7 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+09.03.2021
 
 14
 Inkrafttreten
@@ -864,6 +853,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
 
 Element
 Art. 17
@@ -895,6 +885,7 @@ Art. 34 Abs. 2
 Art. 35 Abs. 1
 Art. 36 Abs. 1
 Art. 36 Abs. 2
+Art. 14 Abs. 1, b
 
 Änderung
 aufgehoben
@@ -909,6 +900,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -957,6 +949,7 @@ BAG-Fundstelle
 21-016
 21-016
 21-016
+21-121
 
 15
 
@@ -999,13 +992,13 @@ Art. 14
 Art. 14 Abs. 1
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, e
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, g
 Art. 14 Abs. 1, h
-Art. 14 Abs. 2
 
 Beschluss
 23.06.2003
@@ -1043,7 +1036,7 @@ Beschluss
 19.11.2015
 19.11.2015
 19.11.2015
-19.11.2015
+09.03.2021
 19.11.2015
 19.11.2015
 19.11.2015
@@ -1087,7 +1080,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
+01.01.2022
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1131,13 +1124,13 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 03-117
@@ -1175,7 +1168,7 @@ BAG-Fundstelle
 16-068
 16-068
 16-068
-16-068
+21-121
 16-068
 16-068
 16-068
@@ -1185,6 +1178,7 @@ BAG-Fundstelle
 
 836.11
 Element
+Art. 14 Abs. 2
 Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 1
@@ -1219,6 +1213,7 @@ Art. 36 Abs. 2
 Beschluss
 19.11.2015
 19.11.2015
+19.11.2015
 17.02.2021
 19.11.2015
 19.11.2015
@@ -1250,6 +1245,7 @@ Beschluss
 Inkrafttreten
 01.01.2017
 01.01.2017
+01.01.2017
 01.04.2021
 01.01.2017
 01.01.2017
@@ -1279,6 +1275,7 @@ Inkrafttreten
 01.04.2021
 
 Änderung
+geändert
 Titel geändert
 geändert
 geändert
@@ -1310,6 +1307,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+16-068
 16-068
 16-068
 21-016
