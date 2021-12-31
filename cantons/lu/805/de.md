@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Medizinalberufeverordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3753/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Medizinalberufeverordnung \*
 
 (MbV)
 
-vom 28.04.2009 (Stand 01.07.2021)
+vom 28.04.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,6 +38,8 @@ beschliesst:
 
 <sup>2</sup> Die Einzelheiten der Betriebsbewilligung für öffentliche Apotheken, den Versandhandel mit Arzneimitteln, Privatapotheken, Spitalapotheken und Apotheken in Heimen, für Drogerien sowie für Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^2] geregelt.
 
+<sup>3</sup> Die Zulassung von Berufsleuten und Betrieben nach dieser Verordnung zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung nach dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^3] richtet sich nach der Kantonalen Zulassungsverordnung vom 30. November 2021[^4]. \*
+
 ###### § 2 Universitäre Medizinalberufe
 
 <sup>1</sup> Universitäre Medizinalberufe sind Arzt oder Ärztin, Zahnarzt oder Zahnärztin, Chiropraktor oder Chiropraktorin, Apotheker oder Apothekerin sowie Tierarzt oder Tierärztin.
@@ -46,12 +48,14 @@ beschliesst:
 
 <sup>1</sup> Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter-, der Assistenten- und einer allfälligen Betriebsbewilligung sind zuständig \*
 
-- a. die Dienststelle Gesundheit und Sport[^3] bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren,
-- b. der Veterinärdienst[^4] bei Tierärztinnen und ‑ärzten.
+- a. die Dienststelle Gesundheit und Sport[^5] bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren,
+- b. der Veterinärdienst[^6] bei Tierärztinnen und ‑ärzten.
 
-<sup>2</sup> Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^5] zuständig. Sie meldet dem Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur fachlich eigenverantwortlichen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen. \*
+<sup>2</sup> Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^7] zuständig. Sie meldet dem Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur fachlich eigenverantwortlichen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen. \*
 
-<sup>3</sup> Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^6] ist die Dienststelle Gesundheit und Sport zuständig. \*
+<sup>3</sup> Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^8] ist die Dienststelle Gesundheit und Sport zuständig. \*
+
+<sup>4</sup> Die Dienststelle Gesundheit und Sport ist kantonale Bewilligungsbehörde im Sinn des Fortpflanzungsmedizingesetzes vom 18. Dezember 1998[^9]. \*
 
 ###### § 4 Bewilligungsgesuch
 
@@ -74,17 +78,17 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 5 Kantonale Aufsichtsbehörden
 
-<sup>1</sup> Die zuständige Dienststelle[^7] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben, sowie bewilligungspflichtige Einrichtungen mit solchen Berufsleuten. \*
+<sup>1</sup> Die zuständige Dienststelle[^10] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben, sowie bewilligungspflichtige Einrichtungen mit solchen Berufsleuten. \*
 
 ###### § 6 Berufsbezeichnungen, Titel und Bekanntmachungen \*
 
-<sup>1</sup> Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007[^8].
+<sup>1</sup> Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007[^11].
 
 <sup>2</sup> Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden. \*
 
 <sup>3</sup> Hinweise auf besondere Fachkenntnisse setzen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Fachbereich voraus. \*
 
-<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei bewilligungspflichtigen Einrichtungen ist zusätzlich auch der Inhaber oder die Inhaberin anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^9] über die Bezeichnung von öffentlichen Apotheken. \*
+<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei bewilligungspflichtigen Einrichtungen ist zusätzlich auch der Inhaber oder die Inhaberin anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^12] über die Bezeichnung von öffentlichen Apotheken. \*
 
 ###### § 7 \* Meldepflichten
 
@@ -92,7 +96,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>2</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, die ihren universitären Medizinalberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. \*
 
-<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^10] festgelegt ist. \*
+<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^13] festgelegt ist. \*
 
 <sup>4</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 3 Absatz 1 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der universitären Medizinalberufe ein.
 
@@ -148,7 +152,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 <sup>2</sup> Sie dürfen
 
 - a. Röntgenbilder des Bewegungsapparates anfertigen,
-- b. \* im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit und Sport bezeichnet werden, sowie Arzneimittel nach Artikel 4 Unterabsatz b der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV) vom 29. September 1995[^11] verordnen.
+- b. \* im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit und Sport bezeichnet werden, sowie Arzneimittel nach Artikel 4 Unterabsatz b der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV) vom 29. September 1995[^14] verordnen.
 
 <sup>3</sup> Sie dürfen keine Arzneimittel der Abgabekategorien A bis D abgeben. Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin zuzuweisen, wenn Krankheiten vorliegen, die nicht durch chiropraktische Massnahmen behandelt werden können. \*
 
@@ -206,7 +210,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 <sup>3</sup> Die Bewilligung ist befristet: \*
 
 - a. \* bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
-- b. \* bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^12] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin,
+- b. \* bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 Unterabsatz b der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^15] erforderliche dreijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin,
 - c. \* bei Tierärztinnen und Tierärzten für eine praktische Weiterbildung nach Erwerb des Diploms von maximal zwei Jahren.
 
 <sup>4</sup> Die Bewilligung ist für jeden Assistenten und für jede Assistentin einzeln zu beantragen. Bei einem Vollzeitpensum des Bewilligungsinhabers oder der -inhaberin werden Assistentinnen und Assistenten im Umfang von gesamthaft höchstens 200 Stellenprozenten bewilligt. Die zuständige Dienststelle gemäss § 3 Absatz 1 kann in begründeten Fällen Ausnahmen bewilligen. \*
@@ -215,13 +219,11 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 17a \* Praktikantinnen und Praktikanten
 
-<sup>1</sup> Personen, die sich in einem universitären Medizinalberuf ausbilden lassen, dürfen von einer universitären Medizinalperson mit Berufsausübungsbewilligung während längstens zwölf Monaten ohne Bewilligung als fachlich kontrolliert tätige Praktikantinnen oder Praktikanten beschäftigt werden, wenn sie
+<sup>1</sup> Personen, die sich in einem universitären Medizinalberuf ausbilden lassen, dürfen von einer universitären Medizinalperson mit Berufsausübungsbewilligung während längstens zwölf Monaten ohne Bewilligung als fachlich kontrolliert tätige Praktikantinnen oder Praktikanten beschäftigt werden, wenn sie \*
 
 - a. an einer eidgenössischen oder einer gleichwertigen ausländischen Hochschule einen entsprechenden Bachelorabschluss erlangt haben,
 - b. für den betreffenden Masterstudiengang immatrikuliert sind und
 - c. seit der Immatrikulation für den Masterstudiengang die gemäss geltender Studienordnung erforderliche Anzahl Kreditpunkte geleistet haben.
-
-Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 Absatz 1 zu melden.
 
 <sup>2</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Praktikanten oder der Praktikantin angemessene fachliche Kontrolle. Er oder sie hat anwesend zu sein.
 
@@ -231,7 +233,7 @@ Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 A
 
 <sup>1</sup> Eine Betriebsbewilligung der Dienststelle Gesundheit und Sport benötigen ambulante ärztliche, zahnärztliche und chiropraktische Praxen,
 
-- a. in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen) oder
+- a. \* in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen), insbesondere solche, die nach dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^16] für eine Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung eine Zulassung als Organisation benötigen, oder
 - b. \* die wirtschaftlich nicht der Medizinalperson oder den Medizinalpersonen persönlich gehören, die für die Praxis fachlich eigenverantwortlich tätig sind.
 
 <sup>2</sup> Nicht bewilligungspflichtig sind
@@ -280,7 +282,7 @@ Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 A
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^13] für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde. \*
+<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^17] für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde. \*
 
 # 5 Schlussbestimmungen
 
@@ -294,7 +296,7 @@ Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 A
 
 ###### § 22 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^14] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^18] wird aufgehoben.
 
 ###### § 23 Inkrafttreten
 
@@ -310,11 +312,13 @@ G 2009 89
 | Erlasstitel | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 1 Abs. 1, a. | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 1 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 1 Abs. 3 | 30.11.2021 | 01.01.2022 | eingefügt | G 2021-084 |
 | § 3 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 3 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 3 Abs. 2 | 29.10.2013 | 01.12.2013 | geändert | G 2013 570 |
 | § 3 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 3 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
+| § 3 Abs. 4 | 30.11.2021 | 01.01.2022 | eingefügt | G 2021-084 |
 | § 4 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 4 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 4 Abs. 2 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
@@ -368,12 +372,15 @@ G 2009 89
 | § 17 Abs. 3 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17 Abs. 3, a. | 15.10.2019 | 01.11.2019 | geändert | G 2019-047 |
 | § 17 Abs. 3, b. | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
+| § 17 Abs. 3, b. | 30.11.2021 | 01.01.2022 | geändert | G 2021-084 |
 | § 17 Abs. 3, c. | 15.06.2021 | 01.07.2021 | eingefügt | G 2021-040 |
 | § 17 Abs. 4 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17 Abs. 5 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 17a | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 17a Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | G 2021-084 |
 | Titel 3a | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 17b | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 17b Abs. 1, a. | 30.11.2021 | 01.01.2022 | geändert | G 2021-084 |
 | § 17b Abs. 1, b. | 15.06.2021 | 01.07.2021 | geändert | G 2021-040 |
 | § 17c | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 17d | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
@@ -477,18 +484,27 @@ G 2009 89
 | 15.06.2021 | 01.07.2021 | § 17 Abs. 3, b. | geändert | G 2021-040 |
 | 15.06.2021 | 01.07.2021 | § 17 Abs. 3, c. | eingefügt | G 2021-040 |
 | 15.06.2021 | 01.07.2021 | § 17b Abs. 1, b. | geändert | G 2021-040 |
+| 30.11.2021 | 01.01.2022 | § 1 Abs. 3 | eingefügt | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 3 Abs. 4 | eingefügt | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 17 Abs. 3, b. | geändert | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 17a Abs. 1 | geändert | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 17b Abs. 1, a. | geändert | G 2021-084 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 830 (G 2009 113)
-[^3]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 3, 4 und 13 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
-[^4]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 3 und 4 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
-[^5]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^6]: SR 311.0
-[^7]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt.
-[^8]: SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^9]: SRL Nr. 830. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^10]: SR 935.01
-[^11]: SR 832.112.31
-[^12]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^13]: SR 810.21
-[^14]: G 1985 192 (SRL Nr. 805)
+[^3]: SR 832.10
+[^4]: SRL Nr. 865c
+[^5]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 3, 4 und 13 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
+[^6]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 3 und 4 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
+[^7]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^8]: SR 311.0
+[^9]: SR 810.11
+[^10]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt.
+[^11]: SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^12]: SRL Nr. 830. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^13]: SR 935.01
+[^14]: SR 832.112.31
+[^15]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^16]: SR 832.10
+[^17]: SR 810.21
+[^18]: G 1985 192 (SRL Nr. 805)
