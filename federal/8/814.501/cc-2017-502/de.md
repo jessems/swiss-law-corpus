@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Strahlenschutzverordnung vom 26. April 2017 (StSV)"
 short: "StSV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-502-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-502-20220101-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Strahlenschutzverordnung
 
 (StSV)
 
-vom 26. April 2017 (Stand am 1. Januar 2021)
+vom 26. April 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Strahlenschutzgesetz vom 22. März 1991[^1] (StSG) <br>und auf Artikel 83 des Bundesgesetzes vom 20. März 1981[^2] über die Unfallversicherung,
+gestützt auf das Strahlenschutzgesetz vom 22. März 1991[^1] (StSG) <br>und auf Artikel 83 des Bundesgesetzes vom 20. März 1981[^2] <br>über die Unfallversicherung,
 
 verordnet:
 
@@ -986,7 +986,7 @@ Im zentralen Dosisregister werden die folgenden Daten beruflich strahlenexponier
 
 - a. Namen, Vornamen und frühere Namen;
 - b. Geburtsdatum;
-- c. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^31] über die Alters- und Hinterlassenenversicherung;
+- c.[^31] AHV-Nummer;
 - d. Geschlecht;
 - e. Name, Adresse und UID des Betriebs;
 - f. im In- und im Ausland ermittelte Dosiswerte;
@@ -1925,7 +1925,7 @@ Die Stelle nimmt insbesondere folgende Aufgaben wahr:
 
 - a. Sie gibt regelmässig Empfehlungen zu den Schutzmassnahmen ab und unterstützt die Kantone bei der Umsetzung.
 - b. Sie publiziert in Absprache mit den Kantonen die Radonkarte.
-- c. Sie informiert und berät die Kantone, die Gebäudeeigentümerinnen und -eigentümer, die Mieterinnen und Mieter, die Baufachleute und weitere interessierte Kreise.
+- c. Sie informiert und berät die Kantone, die Gebäudeeigentümerinnen und <br> -eigentümer, die Mieterinnen und Mieter, die Baufachleute und weitere interessierte Kreise.
 - d. Sie berät die betroffenen Personen und interessierten Stellen über die geeigneten Schutzmassnahmen.
 - e. Sie erarbeitet regelmässig zu Handen der Kantone einen Überblick über die gemessenen Gebäude.
 - f. Sie anerkennt und beaufsichtigt Radonmessstellen nach Artikel 159.
@@ -2364,7 +2364,7 @@ Das BAG kann Dritte mit den Kontrollen beauftragen, insbesondere:
 
 <sup>6</sup> Die Oberzolldirektion erlässt im Einvernehmen mit den Bewilligungsbehörden interne Weisungen für die Kontrolle der Ein-, Aus- und Durchfuhr von radioaktivem Material.
 
-<sup>7</sup> Die Eidgenössische Zollverwaltung kann auf Anfrage die Daten aus den Zollanmeldungen an die Bewilligungs- und die Aufsichtsbehörden weitergeben.
+<sup>7</sup> Das Bundesamt für Zoll und Grenzsicherheit[^61] kann auf Anfrage die Daten aus den Zollanmeldungen an die Bewilligungs- und die Aufsichtsbehörden weitergeben.
 
 ### 2. Abschnitt: Überwachung der ionisierenden Strahlung und der Radioaktivität in der Umwelt
 
@@ -2404,7 +2404,7 @@ Das BAG kann Dritte mit den Kontrollen beauftragen, insbesondere:
 
 <sup>1</sup> Das ENSI, die Suva, die NAZ, die Kantone sowie die beteiligten Laboratorien stellen dem BAG die aus der Überwachung anfallenden Daten interpretiert zur Verfügung.
 
-<sup>2</sup> Basierend auf den Resultaten des Probenahme- und Messprogramms nach Artikel 193 beurteilt das BAG die radiologische Lage. Es berechnet und überprüft die von der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der VBSTB[^61].
+<sup>2</sup> Basierend auf den Resultaten des Probenahme- und Messprogramms nach Artikel 193 beurteilt das BAG die radiologische Lage. Es berechnet und überprüft die von der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der VBSTB[^62].
 
 <sup>3</sup> Das BAG ermittelt die Strahlenexposition der Bevölkerung nach den Anhängen <br>3–6.
 
@@ -2432,7 +2432,7 @@ Das BAZL beaufsichtigt die Luftfahrzeugbetreiberinnen und -betreiber hinsichtlic
 
 ###### Art. 198
 
-<sup>1</sup> Die KSR ist eine ständige Verwaltungskommission im Sinne von Artikel 8*a* Absatz 2 RVOV[^62].
+<sup>1</sup> Die KSR ist eine ständige Verwaltungskommission im Sinne von Artikel 8*a* Absatz 2 RVOV[^63].
 
 <sup>2</sup>
 
@@ -2444,7 +2444,7 @@ Sie berät den Bundesrat, das EDI, das UVEK, das VBS, das ENSI, die interessiert
   - 1. Auslegung und Auswertung internationaler Empfehlungen auf dem Gebiet des Strahlenschutzes im Hinblick auf ihre Anwendung in der Schweiz;
   - 2. Erarbeitung und Weiterentwicklung einheitlicher Grundsätze für die Anwendung der Strahlenschutzvorschriften;
   - 3. Radioaktivität in der Umwelt, Ergebnisse der Überwachung, Interpretation der Ergebnisse und daraus für die Bevölkerung resultierende Strahlendosen.
-- c. Sie erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung von diagnostischen oder therapeutischen Verfahren nach Artikel 28 Absätze 1 und 2 und veröffentlicht diese.[^63]
+- c. Sie erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung von diagnostischen oder therapeutischen Verfahren nach Artikel 28 Absätze 1 und 2 und veröffentlicht diese.[^64]
 - d Sie erarbeitet im Auftrag des Bundesrates oder der Aufsichtsbehörden Berichte und Stellungnahmen.
 
 <sup>3</sup> Sie besteht aus Fachleuten der Wissenschaft und der Industrie.
@@ -2473,7 +2473,7 @@ Nach Artikel 44 Absatz 1 Buchstabe f StSG wird bestraft, wer:
 
 ###### Art. 200 Aufhebung eines anderen Erlasses
 
-Die Strahlenschutzverordnung vom 22. Juni 1994[^64] wird aufgehoben.
+Die Strahlenschutzverordnung vom 22. Juni 1994[^65] wird aufgehoben.
 
 ###### Art. 201 Änderung anderer Erlasse
 
@@ -2586,7 +2586,6 @@ NORM-Befreiungsgrenzen für natürlich vorkommende Radionuklide in Feststoffen, 
 - – Natürliche Radionuklide der U-238-Reihe 1 000 Bq/kg
 - – Natürliche Radionuklide der Th-232-Reihe 1 000 Bq/kg
 - – K-40 10 000 Bq/kg
-- [tab]
 
 Anhang 3
 
@@ -2596,9 +2595,9 @@ Anhang 3
 
 Die Erläuterungen zu den einzelnen Spalten und eine Zusammenstellung der Fussnoten finden sich nach der Tabelle.
 
-|  |  |  | Beurteilungsgrössen |  |  |  |  | Befreiungsgrenze |  | Bewilligungsgrenze | Richtwerte |  |  |  |
+|  |  |  | Beurteilungsgrössen | Befreiungs-<br>grenze | Bewilligungs-<br>grenze | Richtwerte |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Radionuklid | Halbwertszeit | Zerfallsart/<br>Strahlung | ***e*****<sub>inh</sub>**<br>Sv/Bq | ***e*****<sub>ing</sub>**<br>Sv/Bq | ***h*****<sub>10</sub>**<br>(mSv/h)/ GBq in 1 m Abstand | ***h*****<sub>0,07</sub>**<br>(mSv/h)/ GBq in 10 cm Abstand | ***h*****<sub>c,0,07</sub>**<br>(mSv/h)/ (kBq/cm<sup>2</sup>) | **LL**<br>Bq/g |  | **LA**<br>Bq | **CA**<br>Bq/m<sup>3</sup> |  | **CS**<br>Bq/ cm<sup>2</sup> | Instabiles Tochternuklid |
+| Radionuklid | Halbwertszeit | Zerfallsart/<br>Strahlung | ***e*****<sub>inh</sub>**<br>Sv/Bq | ***e*****<sub>ing</sub>**<br>Sv/Bq | ***h*****<sub>10</sub>**<br>(mSv/h)/ <br>GBq <br>in 1 m <br>Abstand | ***h*****<sub>0,07</sub>**<br>(mSv/h)/ <br>GBq <br>in 10 cm <br>Abstand | ***h*****<sub>c,0,07</sub>**<br>(mSv/h)/ <br>(kBq/cm<sup>2</sup>) | **LL**<br>Bq/g |  | **LA**<br>Bq | **CA**<br>Bq/m<sup>3</sup> |  | **CS**<br>Bq/ cm<sup>2</sup> | Instabiles Tochternuklid |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |  | 10 | 11 |  | 12 | 13 |
 | H-3, OBT | 12.32 a | β<sup>−</sup> | 4.10 E-11 | 4.20 E-11 | <0.001 | <1 | <0.1 | 1.E+02 |  | 1.00 E+08 | 2.00 E+05 |  | 1000 |  |
 | H-3, HTO |  | β<sup>−</sup> | 1.80 E-11 | 1.80 E-11 | <0.001 | <1 | <0.1 | 1.E+02 |  | 3.00 E+08 | 5.00 E+05 |  | 1000 |  |
@@ -3399,9 +3398,9 @@ Die Erläuterungen zu den einzelnen Spalten und eine Zusammenstellung der Fussno
 - 1 Radionuklid; m: metastabil. Ein Tochternuklid mit einer Halbwertszeit von weniger als 10 Minuten ist nach dem Schrägstrich angegeben.
 - 2 Halbwertszeit: s: Sekunde; min: Minute; h: Stunde; d: Tag; a: Jahr; E: Exponentialdarstellung. Quelle: International Commission on Radiological Protection, ICRP 107. Dort nicht aufgeführte, einzelne Nuklide: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August 2011; Table III-2A.
 - 3 Zerfallsart/Strahlung: α: Alphastrahlung; β+, β-: Betastrahlung; ec: Elektroneneinfang; it: isomeric transition; fs: spontane Spaltung. Für «/Strahlung» ist bei jedem Radionuklid «/ph» angegeben, wenn der Zerfall unter Emission von Photonenstrahlung (γ oder Röntgen) mit einer Energie von mehr als 10<sup>-4</sup> MeV pro Zerfall erfolgt.
-- **4, 5** **Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation (Einatmen) bzw. einer Ingestion (Essen, Trinken) eines Radionuklids für Erwachsene [Quelle: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August 2011;****Tabelle III-2A Spalte e(g)5 µm für Inhalation und Spalte e(g) für Ingestion****Dort nicht aufgeführte, einzelne Nuklide: International Commission on Radiological Protection,****«****ICRP Database of Dose Coefficients: Workers and Members of the Public», unter der Rubrik «Free Educational CD Downloads» du site http://www.icrp.org/.**
+- **4, 5** **Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation (Einatmen) bzw. einer Ingestion (Essen, Trinken) eines Radionuklids für Erwachsene [Quelle: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August 2011;****Tabelle III-2A Spalte e(g)****<sub>5 µm</sub>****für Inhalation und Spalte e(g) für Ingestion****Dort nicht aufgeführte, einzelne Nuklide: International Commission on Radiological Protection,****«****ICRP Database of Dose Coefficients: Workers and Members of the Public», unter der Rubrik «Free Educational CD Downloads» du site http://www.icrp.org/.**
 - 4 Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation eines Radionuklids. Die Inhalation von 1 Bq führt höchstens zur angegebenen effektiven Folgedosis in Sv. Der angegebene Wert entspricht dem Maximalwert für die verschiedenen Aufnahmearten (oder -geschwindigkeiten) von den Lungen ins Blut (F, M oder S), mit einem AMAD von 5 µm
-- Anmerkung: Für 12 Radionuklide [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] sind die *e*<sub>inh</sub>-Werte weder in den IAEA BSS noch auf der CD1 ICRP aufgeführt. Die Werte für diese Radionuklide waren für die StSV vom 22. Juni 1994[^65] dem Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht mehr aktuell ist und diese Radionuklide nur von geringer Bedeutung sind, wird in dieser Verordnung auf die Angabe der Dosiskoeffizienten für diese zwölf Radionuklide verzichtet.
+- Anmerkung: Für 12 Radionuklide [Nb-91, Nb-91m, Nb-92m, Te-119m, <br> Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] sind die *e*<sub>inh</sub>-Werte weder in den IAEA BSS noch auf der CD1 ICRP aufgeführt. Die Werte für diese Radionuklide waren für die StSV vom 22. Juni 1994[^66] dem Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht mehr aktuell ist und diese Radionuklide nur von geringer Bedeutung sind, wird in dieser Verordnung auf die Angabe der Dosiskoeffizienten für diese zwölf Radionuklide verzichtet.
 - 5 Dosiskoeffizient für die effektive Folgedosis infolge einer Ingestion eines Radionuklids. Die Ingestion von 1 Bq führt höchstens zur angegebenen effektiven Folgedosis in Sv.
 - Anmerkung: Für 12 Radionuklide (wie bei *e*<sub>inh</sub>) sind die *e*<sub>ing</sub>-Werte weder in den IAEA BSS der noch auf der CD1 ICRP aufgeführt. Die Werte für diese Radionuklide waren für die StSV vom 22. Juni 1994 dem Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht mehr aktuell ist und diese Radionuklide nur von geringer Bedeutung sind, wird in dieser Verordnung auf die Angabe der Dosiskoeffizienten für diese zwölf Radionuklide verzichtet.
 - **6–8** **Dosiskoeffizient für externe Bestrahlung [Quelle: Petoussi et al., GSF-Bericht 7/93, Forschungszentrum für Umwelt und Gesundheit GmbH, Neuherberg]. Falls das Tochternuklid eine Halbwertszeit von weniger als 10 Minuten hat, ist die Summe der Dosiskoeffizienten von Mutter und Tochter angegeben.**
@@ -3412,7 +3411,7 @@ Die Erläuterungen zu den einzelnen Spalten und eine Zusammenstellung der Fussno
 - 9 Befreiungsgrenze für die spezifische Aktivität in Bq/g (LL). [Quellen: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 Aug. 2011; Tabelle I-2; Brenk Systemplanung, Berechnung von Freigrenzen und Freigabewerten für Nuklide, für die keine Werte in den IAEA-BSS vorliegen Endbericht, Aachen, 2012.] Für Radionuklide mit kurzer Halbwertszeit liegen die im Bericht von Brenk Systemplanung errechneten Freigrenzen häufig über den Freigrenzen der bei geringen Materialmengen geltenden spezifischen Aktivität, die in den IAEA BSS festgelegt sind. In diesem Fall sowie bei den wenigen Radionukliden, für die von Brenk Systemplanung kein Wert errechnet wurde, werden in der vorliegenden Verordnung die Werte für geringe Materialmengen aus den IAEA BSS verwendet [Quelle: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15. Aug. 2011; Tabelle I-1 Spalte «Activity Concentration»]. Radionuklide, bei denen die in den IAEA BSS für geringe Materialmengen aufgeführten Freigrenzen verwendet werden, sind in Spalte 9 der Tabelle mit der Angabe [1] gekennzeichnet.
 - Radionuklide, für die der Beitrag von Tochternukliden bei der Bestimmung des LL-Werts berücksichtigt ist, sind in Spalte 9 der Tabelle mit der Angabe [2] gekennzeichnet. In der untenstehenden Tabelle ist bei jedem Radionuklid, für das ein Tochternuklid berücksichtigt wurde, das letzte Radionuklid der Zerfallskette angegeben, das zusammen mit der Mutter für die Berechnung des LL-Werts herangezogen wurde.
 - Beispiel: Ra-226 -> Po-214 bedeutet, dass die Tochternuklide von Ra-226 bis Po-214 (d.h. Rn-222, Po-218, Pb-214, Bi-214 und Po-214) zusammen mit der Mutter zur Berechnung von LL berücksichtigt wurden.
-- Für H-3 und S-35, die in verschiedenen chemischen Formen vorliegen können, erfolgte die Berechnung von LL im Bericht von Brenk mit den pessimistischeren Dosiskoeffizienten für jeden Expositionsweg (z.B. für S-35 mit *e*<sub>ing</sub> von S-35 org und *e*<sub>inh</sub> von S-35 inorg). Die auf diese Weise festgelegten LL-Werte wurden auf alle chemischen Formen des Radionuklids angewendet.
+- Für H-3 und S-35, die in verschiedenen chemischen Formen vorliegen können, erfolgte die Berechnung von LL im Bericht von Brenk mit den pessimistischeren Dosiskoeffizienten für jeden Expositionsweg (z.B. für S-35 mit *e*<sub>ing</sub> von S-35 org und *e*<sub>inh</sub> von S-35 inorg). Die auf diese Weise festgelegten <br> LL-Werte wurden auf alle chemischen Formen des Radionuklids angewendet.
 - 10 Bewilligungsgrenze (LA). Die Werte für die Bewilligungsgrenzen sind aus Spalte 4 abgeleitet, da beim Umgang mit Radionukliden im Labor die Inhalationsgefahr dominiert. Die einmalige Inhalation einer Aktivität LA führt zu einer effektiven Folgedosis von 5 mSv.
 - Für Edelgase, C-11, N-13, O-15, F-18 und Cl-38 entspricht die Bewilligungsgrenze der Aktivität eines Raums von 1000 m<sup>3</sup> Inhalt und einer Konzentration CA nach Spalte 11.
 - 11 Richtwert für Daueraktivität in der Luft für beruflich strahlenexponierte Personen (CA). Der Aufenthalt in Luft mit einer Aktivitätskonzentration CA während 40 Stunden pro Woche und 50 Wochen pro Jahr führt zu einer effektiven Folgedosis von 20 mSv.
@@ -3520,7 +3519,7 @@ wobei *D*<sub>T.R</sub> die mittlere Energiedosis durch die Strahlung R in einem
 
 ### 1.4 Strahlungs-Wichtungsfaktor
 
-| **Strahlenart und Energiebereich** |  | **Wichtungsfaktoren der Strahlung*****w*****<sub>R</sub>** |
+| **Strahlenart und Energiebereich** |  | **Wichtungsfaktoren****<br>der Strahlung*****w*****<sub>R</sub>** |
 |---|---|---|
 | Photonen, alle Energien |  | 1 |
 | Elektronen und Müonen, alle Energien |  | 1 |
@@ -3643,8 +3642,6 @@ Wird in dieser Verordnung die Ortsdosis limitiert, so gilt als Ortsdosis:
 
 - a. die Grösse *H**(10) (Umgebungs-Äquivalentdosis) bei durchdringungsfähiger Strahlung;
 - b. die Grösse *H’*(0,07) (Richtungs-Äquivalentdosis) bei Strahlung geringer Eindringtiefe.
-- [tab]
-- [tab]
 
 Anhang 5
 
@@ -3654,7 +3651,7 @@ Anhang 5
 
 ## 1. Inhalation
 
-| Nuklid | Absorptionsklasse | Kleinkind (1a) |  |  | Kind (10 a) |  |  | Erwachsene |  |  |
+| Nuklid | Absorptionsklasse | Kleinkind (1a) | Kind (10 a) | Erwachsene |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | **Typ** | ***e*****<sub>inh</sub>**<br>Sv/Bq | ***h*****<sub>inh, Organ</sub>**<sub><br></sub>Sv/Bq | **Organ** | ***e*****<sub>inh</sub>**<br>Sv/Bq | ***h*****<sub>inh, Organ</sub>**<sub><br></sub>Sv/Bq | **Organ** | ***e*****<sub>inh</sub>**<sub><br></sub>Sv/Bq | ***h*****<sub>inh, Organ</sub>**<sub><br></sub>Sv/Bq | **Organ** |
 | H-3, HTO [1] | V | 4.8 E-11 | 4.8 E-11 | GK | 2.3 E-11 | 2.3 E-11 | GK | 1.8 E-11 | 1.8 E-11 | GK |
@@ -3832,7 +3829,7 @@ Anhang 6
 
 # Dosisfaktoren für Wolken- und Bodenstrahlung
 
-| Nuklid | Externe Bestrahlung aus Wolkenstrahlung | Externe Bestrahlung aus Bodenstrahlung |
+| Nuklid | Externe Bestrahlung <br>aus Wolkenstrahlung | Externe Bestrahlung <br>aus Bodenstrahlung |
 |---|---|---|
 |  | ***e*****<sub>imm</sub>**<br>(mSv/h)/(Bq/m<sup>3</sup>) | ***e*****<sub>sol</sub>**<br>(mSv/h)/(Bq/m<sup>2</sup>) |
 | H-3 | 0.0E+00 | 0.0E+00 |
@@ -3961,7 +3958,7 @@ Immissionsgrenzwerte für die Luft (IG<sub>Lf</sub>):
 |---|---|---|---|---|
 |  | Erw. | 10 j | KK | **Minimum** |
 | HTO | 2,2E+03 | 2,3E+03 | 3,1E+03 | 2,2E+03 |
-| C-14 (org[^66]) | 6,8E+01 | 6,7E+01 | 9,3E+01 | 6,7E+01 |
+| C-14 (org[^67]) | 6,8E+01 | 6,7E+01 | 9,3E+01 | 6,7E+01 |
 | Na-22 | 2,7E+01 | 2,0E+01 | 1,9E+01 | 1,9E+01 |
 | Na-24 | 6,4E+01 | 5,1E+01 | 4,8E+01 | 4,8E+01 |
 | Mn-54 | 2,5E+01 | 2,1E+01 | 2,3E+01 | 2,1E+01 |
@@ -3970,7 +3967,7 @@ Immissionsgrenzwerte für die Luft (IG<sub>Lf</sub>):
 | Br-82 | 4,7E+01 | 3,8E+01 | 3,9E+01 | 3,8E+01 |
 | Sr-90/Y-90 | 1,1E+00 | 1,0E+00 | 1,3E+00 | 1,0E+00 |
 | Tc-99m | 1,4E+03 | 1,2E+03 | 1,1E+03 | 1,1E+03 |
-| I-131 (el[^67]) | 2,0E+00 | 1,1E+00 | 9,3E-01 | 9,3E-01 |
+| I-131 (el[^68]) | 2,0E+00 | 1,1E+00 | 9,3E-01 | 9,3E-01 |
 | Cs-137/Ba-137m | 8,5E+00 | 1,4E+01 | 2,7E+01 | 8,5E+00 |
 | Pu-239 | 7,9E-04 | 1,2E-03 | 1,9E-03 | 7,9E-04 |
 
@@ -4080,7 +4077,7 @@ Anhang 9
 
 # Aktivitätswerte zur Definition geschlossener hoch radioaktiver Quellen
 
-Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (D-Werte)) (EPR-D-VALUES 2006)[^68].
+Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (D-Werte)) (EPR-D-VALUES 2006)[^69].
 
 | Radionuklid | Aktivitätswert (TBq) |
 |---|---|
@@ -4094,7 +4091,7 @@ Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Akt
 | Ir-192 | 8×10<sup>-2</sup> |
 | Pm-147 | 4×10<sup>1</sup> |
 | Pu-238 | 6×10<sup>-2</sup> |
-| Pu-239/Be[^69] | 6×10<sup>-2</sup> |
+| Pu-239/Be[^70] | 6×10<sup>-2</sup> |
 | Ra-226 | 4×10<sup>-2</sup> |
 | Se-75 | 2×10<sup>-1</sup> |
 | Sr-90 (Y-90) | 1×10<sup>0</sup> |
@@ -4111,7 +4108,7 @@ Anhang 10
 
 | Zonentyp | Oberflächenkontamination *K*<sub>O</sub> | Luftkontamination *K*<sub>L</sub> |
 |---|---|---|
-| 0 | *K*<sub>O</sub> < 1<sup>.</sup>CS[^70] | *K*<sub>L</sub> < 0,05<sup>.</sup>CA[^71] |
+| 0 | *K*<sub>O</sub> < 1<sup>.</sup>CS[^71] | *K*<sub>L</sub> < 0,05<sup>.</sup>CA[^72] |
 | I | *K*<sub>O</sub> < 1<sup>.</sup>CS | 0,05<sup>.</sup>CA ≤ *K*<sub>L</sub> < 0,1<sup>.</sup>CA |
 | II | 1.CS ≤ *K*<sub>O</sub> < 10.CS | 0,05.CA ≤ *K*<sub>L</sub> < 0,1.CA |
 | III | 10.CS ≤ *K*<sub>O</sub> < 100.CS | 0,1.CA ≤ *K*<sub>L</sub> < 10.CA |
@@ -4137,7 +4134,7 @@ Anhang 11
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^72]
+...[^73]
 
 [^1]: SR 814.50
 [^2]: SR 832.20
@@ -4169,45 +4166,46 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^28]: SR 812.212.21
 [^29]: Fassung gemäss Anhang 6 Ziff. II 4 der Arzneimittelverordnung vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3577).
 [^30]: SR 832.30
-[^31]: SR 831.10
+[^31]: Fassung gemäss Anhang Ziff. II 31 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^32]: SR 810.30
 [^33]: SR 941.210
 [^34]: ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe – Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^35]: ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe – Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden. Sie können gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^36]: Bq = Becquerel
-[^37]: [AS 1994 1947, 1995 4959 Ziff. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44 5651, 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5 7157, 2013 3041 Ziff. I 5 3407 Anhang 6 Ziff. 3]
+[^37]: [AS 1994 1947; 1995 4959 Ziff. II 2; 1996 2129; 2000 107, 934, 2894; 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3, 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44, 5651, 2008 3153 Art. 10 Ziff. 2, 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4, 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7; 2012 7065 Ziff. I 5, 7157, 2013 3041 Ziff. I 5, 3407 Anhang 6 Ziff. 3]
 [^38]: SR 814.600
 [^39]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
 [^40]: Die Bewertungsskala kann eingesehen werden auf der Website des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI) unter: www.ensi.ch > Notfallschutz INES-Stufen.
 [^41]: SR 520.17
 [^42]: Fassung gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
 [^43]: Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^44]: [AS 2007 4953, 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2. AS 2020 5087 Anhang 3 Ziff. I 3]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
+[^44]: [AS 2007 4953; 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2. AS 2020 5087 Anhang 3 Ziff. I 3]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
 [^45]: SR 520.17. Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^46]: [AS 2010 5191, 2018 4335. AS 2018 4953 Anhang 5 Ziff. I]. Siehe heute: die V vom 14. Nov. 2018 (SR 732.33).
-[^47]: [AS 2010 5179 5191 Art. 20 Ziff. 2, 2013 4475, 2017 605, 2018 4953 Anhang 5 Ziff. II 1. AS 2020 5087 Anhang 3 Ziff. I 1]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
+[^46]: [AS 2010 5191; 2018 4335. AS 2018 4953 Anhang 5 Ziff. I]. Siehe heute: die V vom 14. Nov. 2018 (SR 732.33).
+[^47]: [AS 2010 5179, 5191 Art. 20 Ziff. 2; 2013 4475; 2017 605; 2018 4953 Anhang 5 Ziff. II 1. AS 2020 5087 Anhang 3 Ziff. I 1]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
 [^48]: SR 0.818.103
-[^49]: [AS 2010 5179 5191 Art. 20 Ziff. 2, 2013 4475, 2017 605, 2018 4953 Anhang 5 Ziff. II 1. AS 2020 5087 Anhang 3 Ziff. I 1]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
+[^49]: SR 520.12
 [^50]: Fassung gemäss Anhang 3 Ziff. II 8 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
 [^51]: SR 520.17
-[^52]: [AS 2007 4953, 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2. AS 2020 5087 Anhang 3 Ziff. I 3]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
+[^52]: [AS 2007 4953; 2010 5395 Anhang 2 Ziff. II 2, 2018 1093 Anhang 2 Ziff. II 2 4953 Anhang 5 Ziff. II 2. AS 2020 5087 Anhang 3 Ziff. I 3]. Siehe heute: die V vom 11. November 2020 über den Bevölkerungsschutz (SR 520.12).
 [^53]: SR 833.1
 [^54]: Die Liste kann auf der Internetseite des BAG gratis eingesehen werden unter: www.ch-radon.ch > Beratung durch Radonfachpersonen.
-[^55]: [AS 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 Anhang Ziff. 7, 2012 4707. AS 2017 3459 Anhang 2 Ziff. I]. Siehe heute: die V vom 9. Juni 2017 (SR 431.841).
+[^55]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Anhang Ziff. 7, 2012 4707. AS 2017 3459 Anhang 2 Ziff. I]. Siehe heute: die V vom 9. Juni 2017 (SR 431.841).
 [^56]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
 [^57]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
 [^58]: SR 732.1
 [^59]: Eingefügt durch Ziff. II der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 183).
 [^60]: SR 152.1
-[^61]: SR 520.17
-[^62]: SR 172.010.1
-[^63]: www.ksr-cpr.ch
-[^64]: [AS 1994 1947, 1995 4959 Ziff. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44 5651, 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5 7157, 2013 3041 Ziff. I 5 3407 Anhang 6 Ziff. 3]
-[^65]: [AS 1994 1947, 1995 4959 Ziff. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44 5651, 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5 7157, 2013 3041 Ziff. I 5 3407 Anhang 6 Ziff. 3]
-[^66]: org = organisch
-[^67]: el = elementar
-[^68]: Die in dieser Verordnung genannten Veröffentlichungen der IAEO können in englischer Sprache kostenlos abgerufen werden auf den Internetseiten der IAEO unter www.iaea.org > Publications.
-[^69]: Angegeben ist die Aktivität des alphastrahlenden Radionuklids.
-[^70]: Richtwert (Bq/cm2) für Oberflächenkontamination nach Anhang 3 Spalte 12; gemittelt über 100 cm2.
-[^71]: Richtwert (Bq/m3) für Daueraktivität in der Luft nach Anhang 3 Spalte 11.
-[^72]: Die Änderungen können unter AS 2017 4261 konsultiert werden.
+[^61]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^62]: SR 520.17
+[^63]: SR 172.010.1
+[^64]: www.ksr-cpr.ch
+[^65]: [AS 1994 1947; 1995 4959 Ziff. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 Ziff. II 7, 2005 601 Anhang 7 Ziff. 3, 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44, 5651, 2008 3153 Art. 10 Ziff. 2, 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4, 5395 Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5, 7157, 2013 3041 Ziff. I 5, 3407 Anhang 6 Ziff. 3]
+[^66]: [AS 1994 1947; 1995 4959 Ziff. II 2; 1996 2129; 2000 107, 934 2894; 2001 3294 Ziff. II 7; 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44 5651; 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22; 2010 5191 Art. 20 Ziff. 4 5395 Anhang 2 Ziff. II 3; 2011 5227 Ziff. I 2.7; 2012 7065 Ziff. I 5 7157; 2013 3041 Ziff. I 5 3407 Anhang 6 Ziff. 3]
+[^67]: org = organisch
+[^68]: el = elementar
+[^69]: Die in dieser Verordnung genannten Veröffentlichungen der IAEO können in englischer Sprache kostenlos abgerufen werden auf den Internetseiten der IAEO unter www.iaea.org > Publications.
+[^70]: Angegeben ist die Aktivität des alphastrahlenden Radionuklids.
+[^71]: Richtwert (Bq/cm2) für Oberflächenkontamination nach Anhang 3 Spalte 12; gemittelt über 100 cm2.
+[^72]: Richtwert (Bq/m3) für Daueraktivität in der Luft nach Anhang 3 Spalte 11.
+[^73]: Die Änderungen können unter AS 2017 4261 konsultiert werden.
