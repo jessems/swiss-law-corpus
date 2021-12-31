@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Verordnung des UVEK vom 11. Juni 2010 über die Inkraftsetzung der Verordnung über das Schiffspersonal auf dem Rhein"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2010-467-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-467-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des UVEK <br>über die Inkraftsetzung der Verordnung<br>über das Schiffspersonal auf dem Rhein
 
-vom 11. Juni 2010 (Stand am 1. Januar 2020)
+vom 11. Juni 2010 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK),
 
@@ -44,7 +44,7 @@ Die Patentverordnung Rhein vom 31. Mai 2007[^3] die Verordnung des UVEK vom 19. 
 Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 
 [^1]: SR 747.201
-[^2]: Der Text dieser Verordnung wird nicht in der AS veröffentlicht (AS 2011 3655, 2012 703 7155, 2013 743, 2015 367 2361 2363, 2016 525 2599, 2017 669 699, 2018 2681, 2019 1127 1129 und 2677). Er kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen kostenlos eingesehen oder im Internet unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Verordnung über das Schiffspersonal auf dem Rhein oder www.ccr-zkr.org > Dokumente > ZKR Verordnungen > Verordnung über das Schiffspersonal auf dem Rhein (in deutscher und französischer Sprache) abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
+[^2]: Der Text dieser Verordnung wird nicht in der AS veröffentlicht (AS 2011 3655; 2012 703, 7155; 2013 743; 2015 367, 2361, 2363; 2016 525, 2599; 2017 669, 699; 2018 2681; 2019 1127, 1129, 2677; 2021 850). Er kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen kostenlos eingesehen oder im Internet unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Verordnung über das Schiffspersonal auf dem Rhein oder www.ccr-zkr.org > Dokumente > ZKR Verordnungen > Verordnung über das Schiffspersonal auf dem Rhein (in deutscher und französischer Sprache) abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
 [^3]: [AS 2007 5045, 2008 4083, 2009 3561, 2010 589]
 [^4]: [AS 2007 5045]
 [^5]: [AS 2005 1829]
