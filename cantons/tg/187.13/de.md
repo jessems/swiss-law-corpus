@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.13"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.13/versions/1443/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.13/versions/2420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18436"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche
 
-vom 23.06.2003 (Stand 01.10.2017)
+vom 23.06.2003 (Stand 01.01.2022)
 
 # 1. Geltungsbereich und Begriffe
 
@@ -23,13 +23,13 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 <sup>1</sup> Diese Verordnung regelt:
 
-- 1. das Verfahren vor dem Kirchenrat;
-- 2. das Verfahren vor der Rekurs- und Beschwerdekommission;
-- 3. das Aufsichtsbeschwerdeverfahren vor der Kirchenvorsteherschaft oder der Aufsichtskommission der Kirchgemeinden.
+- 1. das Verfahren vor dem Kirchenrat
+- 2. das Verfahren vor der Rekurs- und Beschwerdekommission
+- 3. das Aufsichtsbeschwerdeverfahren vor der Kirchenvorsteherschaft oder der Aufsichtskommission der Kirchgemeinden
 
 ###### § 2 Verwaltungsrechtspflegegesetz
 
-<sup>1</sup> Für das Verfahren vor kirchlichen Behörden gilt das Gesetz über die Verwaltungsrechtspflege des Kantons Thurgau vom 23. Februar 1981 (Verwaltungsrechtspflegegesetz)[^1], soweit diese Verordnung nichts anderes regelt.
+<sup>1</sup> Für das Verfahren vor kirchlichen Behörden gilt das Gesetz über die Verwaltungsrechtspflege des Kantons Thurgau (VRG)[^1], soweit diese Verordnung nichts anderes regelt.
 
 ## 1.2. Begriffe
 
@@ -41,9 +41,9 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 <sup>1</sup> Entscheide sind Anordnungen von Behörden im Einzelfall, die sich auf das Recht der evangelischen Landeskirche des Kantons Thurgau oder das öffentliche Recht stützen und zum Gegenstand haben:
 
-- 1. die Begründung, Änderung oder Aufhebung von Rechten oder Pflichten;
-- 2. die Feststellung des Bestehens, Nichtbestehens oder des Umfanges von Rechten oder Pflichten;
-- 3. die Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten oder Pflichten sowie das Nichteintreten auf solche Begehren.
+- 1. die Begründung, Änderung oder Aufhebung von Rechten oder Pflichten
+- 2. die Feststellung des Bestehens, Nichtbestehens oder des Umfanges von Rechten oder Pflichten
+- 3. die Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten oder Pflichten sowie das Nichteintreten auf solche Begehren
 
 <sup>2</sup> Als Entscheide gelten auch Vollstreckungs- und Zwischenverfügungen.
 
@@ -51,7 +51,7 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 ###### § 5 Ausstand
 
-<sup>1</sup> Es gilt die Ausstandsregel gemäss Verwaltungsrechtspflegegesetz[^2]. Ein Mitglied der Rekurs- und Beschwerdekommission hat überdies in Angelegenheiten der eigenen Kirchgemeinde den Ausstand zu wahren.
+<sup>1</sup> Es gilt die Ausstandsregel gemäss VRG. Ein Mitglied der Rekurs- und Beschwerdekommission hat überdies in Angelegenheiten der eigenen Kirchgemeinde den Ausstand zu wahren.
 
 ###### § 6 Rechtliches Gehör
 
@@ -79,14 +79,14 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 <sup>1</sup> Ein Entscheid muss enthalten:
 
-- 1. die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt,
-- 2. die Bezeichnung der entscheidenden Behörde und bei Organen der Verwaltungsrechtspflege deren Zusammensetzung,
-- 3. das Erkenntnis,
-- 4. die Kostenregelung,
-- 5. den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe von Frist und Instanz,
-- 6. die Adressaten,
-- 7. die Daten des Entscheides und des Versandes,
-- 8. die erforderlichen Unterschriften.
+- 1. die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt
+- 2. die Bezeichnung der entscheidenden Behörde und bei Organen der Verwaltungsrechtspflege deren Zusammensetzung
+- 3. das Erkenntnis
+- 4. die Kostenregelung
+- 5. den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe von Frist und Instanz
+- 6. die Adressaten
+- 7. die Daten des Entscheides und des Versandes
+- 8. die erforderlichen Unterschriften
 
 ###### § 11 Zustellung
 
@@ -100,7 +100,7 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 ###### § 13 Fristen
 
-<sup>1</sup> Die Bestimmungen des Verwaltungsrechtspflegegesetzes[^3] über die Wahrung der Fristen, die Fristerstreckung, sowie die Wiederherstellung der Fristen gelten auch für das Rekurs- und Beschwerdeverfahren vor dem Kirchenrat und der Rekurs- und Beschwerdekommission.
+<sup>1</sup> Die Bestimmungen des VRG über die Wahrung der Fristen, die Fristerstreckung, sowie die Wiederherstellung der Fristen gelten auch für das Rekurs- und Beschwerdeverfahren vor dem Kirchenrat und der Rekurs- und Beschwerdekommission.
 
 <sup>2</sup> Fällt der Ablauf der Frist zur Einreichung eines Rekurses oder einer Beschwerde in die Gerichtsferien, gilt sie bis zum siebenten Tag nach deren Ende als verlängert.
 
@@ -130,7 +130,7 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 ###### § 16 Zusammensetzung
 
-<sup>1</sup> Die Rekurs- und Beschwerdekommission gemäss § 74 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau[^4] entscheidet sowohl im Rekurs- wie auch im Beschwerdeverfahren in Fünferbesetzung, welcher zwei Geistliche und mindestens eine juristische Fachperson angehören. Jedes Kommissionsmitglied ist dabei zur Stimmabgabe verpflichtet. \*
+<sup>1</sup> Die Rekurs- und Beschwerdekommission gemäss § 74 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau[^2] entscheidet sowohl im Rekurs- wie auch im Beschwerdeverfahren in Fünferbesetzung, welcher zwei Geistliche und mindestens eine juristische Fachperson angehören. Jedes Kommissionsmitglied ist dabei zur Stimmabgabe verpflichtet. \*
 
 <sup>2</sup> In Siebenerbesetzung wählt sie den Vizepräsidenten oder die Vizepräsidentin sowie den Aktuar oder die Aktuarin.
 
@@ -170,7 +170,7 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 ###### § 22 Organisation
 
-<sup>1</sup> Die Synode erlässt eine Verordnung über die Organisation der Aufsichtskommission der Kirchgemeinde[^5]. \*
+<sup>1</sup> Die Synode erlässt eine Verordnung über die Organisation der Aufsichtskommission der Kirchgemeinde[^3]. \*
 
 <sup>2</sup> … \*
 
@@ -194,12 +194,12 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 <sup>1</sup> Rekursinstanzen sind:
 
-- 1. Der Kirchenrat für Entscheide der Kirchenvorsteherschaften und für Beschlüsse der Kirchgemeinden;
-- 2. die Rekurs- und Beschwerdekommission für erstinstanzliche Entscheide des Kirchenrates und Entscheide der Aufsichtskommissionen.
+- 1. der Kirchenrat für Entscheide der Kirchenvorsteherschaften und für Beschlüsse der Kirchgemeinden
+- 2. die Rekurs- und Beschwerdekommission für erstinstanzliche Entscheide des Kirchenrates und Entscheide der Aufsichtskommissionen
 
 ###### § 27 Frist und Form
 
-<sup>1</sup> Die Rekursschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Rekursinstanz unterzeichnet und im Doppel schriftlich einzureichen. Der Rekurs muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen.
+<sup>1</sup> Die Rekursschrift ist innert 30 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Rekursinstanz unterzeichnet und im Doppel schriftlich einzureichen. Der Rekurs muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. \*
 
 <sup>2</sup> Bei mangelhaften Rekurseingaben setzt das Präsidium der rekursführenden Person eine Frist zur Ergänzung und teilt ihr gleichzeitig mit, dass nach Ablauf der unbenützten Frist aufgrund der Akten entschieden oder, wenn Antrag, Begründung oder Unterschrift fehlt, auf den Rekurs nicht eingetreten werde.
 
@@ -237,8 +237,8 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 <sup>1</sup> Beschwerdeinstanzen sind:
 
-- 1. Die Rekurs- und Beschwerdekommission der Landeskirche bei Beschwerden gegen Rekursentscheide des Kirchenrates,
-- 2. das Verwaltungsgericht bei Beschwerden gegen Rekursentscheide der Rekurs- und Beschwerdekommission der Landeskirche.
+- 1. Die Rekurs- und Beschwerdekommission der Landeskirche bei Beschwerden gegen Rekursentscheide des Kirchenrates
+- 2. das Verwaltungsgericht bei Beschwerden gegen Rekursentscheide der Rekurs- und Beschwerdekommission der Landeskirche
 
 ###### § 33 Beschwerdegründe
 
@@ -246,14 +246,14 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 <sup>2</sup> Als Rechtsverletzungen gelten insbesondere:
 
-- 1. die unrichtige Anwendung oder die Nichtanwendung eines Rechtssatzes oder eines allgemeinen anerkannten Rechtsgrundsatzes,
-- 2. die unrichtige rechtliche Beurteilung einer Tatsache,
-- 3. die Ermessensüberschreitung und der Ermessensmissbrauch,
-- 4. die Missachtung wesentlicher Verfahrensvorschriften.
+- 1. die unrichtige Anwendung oder die Nichtanwendung eines Rechtssatzes oder eines allgemeinen anerkannten Rechtsgrundsatzes
+- 2. die unrichtige rechtliche Beurteilung einer Tatsache
+- 3. die Ermessensüberschreitung und der Ermessensmissbrauch
+- 4. die Missachtung wesentlicher Verfahrensvorschriften
 
 ###### § 34 Frist und Form
 
-<sup>1</sup> Die Beschwerdeschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Beschwerdeinstanz unterzeichnet und im Doppel einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen.
+<sup>1</sup> Die Beschwerdeschrift ist innert 30 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Beschwerdeinstanz unterzeichnet und im Doppel einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. \*
 
 ###### § 35 Neue Vorbringen
 
@@ -339,9 +339,9 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 ###### § 46 Gebührenhöhe
 
-<sup>1</sup> Für das Rekursverfahren erhebt der Kirchenrat eine Verfahrensgebühr von Fr. 100.– bis 500.–.
+<sup>1</sup> Für das Rekursverfahren erhebt der Kirchenrat eine Verfahrensgebühr von Fr. 100 bis Fr. 500.
 
-<sup>2</sup> Die Rekurs- und Beschwerdekommission erhebt für das Rekurs- und Beschwerdeverfahren eine Verfahrensgebühr von Fr. 100.– bis Fr. 5 000.–.
+<sup>2</sup> Die Rekurs- und Beschwerdekommission erhebt für das Rekurs- und Beschwerdeverfahren eine Verfahrensgebühr von Fr. 100 bis Fr. 5'000.
 
 ###### § 47 Barauslagen
 
@@ -355,11 +355,9 @@ vom 23.06.2003 (Stand 01.10.2017)
 
 ###### § 48 Hängige Verfahren
 
-<sup>1</sup> Verfahren welche vor der Inkraftsetzung dieser Verordnung anhängig gemacht worden sind, werden nach bisherigem Recht zu Ende geführt.
+<sup>1</sup> Die neuen Rechtsmittelfristen gemäss § 27 und § 34 sind ab Publikation im Amtsblatt für alle Verfahren gültig. \*
 
-###### § 49 Inkraftsetzung
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. Juni 2004 in Kraft.
+###### § 49 \* …
 
 keine Angabe
 
@@ -373,12 +371,14 @@ keine Angabe
 | § 18 Abs. 2 | 26.06.2017 | 01.10.2017 | eingefügt | 33/2017 |
 | § 22 Abs. 1 | 15.03.2004 | 01.06.2004 | geändert | - |
 | § 22 Abs. 2 | 15.03.2004 | 01.06.2004 | aufgehoben | - |
+| § 27 Abs. 1 | 05.07.2021 | 01.01.2022 | geändert | 51/2021 |
+| § 34 Abs. 1 | 05.07.2021 | 01.01.2022 | geändert | 51/2021 |
 | Titel 4.3. | 15.03.2004 | 01.06.2004 | geändert | - |
 | § 38 Abs. 5 | 15.03.2004 | 01.06.2004 |  | - |
 | § 40 Abs. 1 | 15.03.2004 | 01.06.2004 | geändert | - |
+| § 48 Abs. 1 | 05.07.2021 | 01.01.2022 | geändert | 51/2021 |
+| § 49 | 05.07.2021 | 01.01.2022 | aufgehoben | 51/2021 |
 
-[^1]: 170.1
-[^2]: 170.1
-[^3]: 170.1
-[^4]: 187.11
-[^5]: 187.131
+[^1]: RB 170.1
+[^2]: RB 187.11
+[^3]: RB 187.131
