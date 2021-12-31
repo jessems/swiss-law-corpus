@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2017-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4626/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/5194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 01.10.2017)
+Vom 24.09.1989 (Stand 01.01.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -79,13 +79,17 @@ beschliesst:
 
 ###### § 8 1. Präsidium
 
-<sup>1</sup> Der Kantonsrat wählt einen Präsidenten und zwei Vizepräsidenten auf die Dauer eines Kalenderjahres.
+<sup>1</sup> Der Kantonsrat wählt einen Präsidenten und zwei Vizepräsidenten auf die Dauer eines Kalenderjahres. Der Präsident und die Vizepräsidenten bilden zusammen das Kantonsratspräsidium.\*
 
 <sup>2</sup> Der Präsident leitet die Verhandlungen, wacht über die Einhaltung der Geschäftsordnung und sorgt für Ruhe und Ordnung im Ratssaal.
 
 <sup>3</sup> Er bestimmt die Sessionsgeschäfte und ihre Reihenfolge.
 
 <sup>4</sup> Er sorgt dafür, dass Geschäfte, die dem Regierungsrat oder einer Kommission überwiesen worden sind, beförderlich behandelt werden.
+
+<sup>5</sup> Das Kantonsratspräsidium ist für die personelle Führung des Ratssekretärs gemäss § 11 und strategische Führung der Parlamentsdienste verantwortlich.\*
+
+<sup>6</sup> Der Präsident konsultiert seine beiden Vizepräsidenten bei allen wichtigen Präsidialentscheiden. Der 1. Vizepräsident übernimmt den Vorsitz der Sitzungen der Ratsleitung.\*
 
 ###### § 9 2. Ratsleitung[^1] Zusammensetzung
 
@@ -109,17 +113,19 @@ beschliesst:
 
 ###### § 11 3. Ratsdienste a) Ratssekretär, Stellung
 
-<sup>1</sup> Der Kantonsrat wählt einen Ratssekretär. Dieser ist dem Staatsschreiber unterstellt und leitet die Kantonsratsdienste der Staatskanzlei.
+<sup>1</sup> Der Kantonsrat wählt einen Ratssekretär. Dieser ist dem Kantonsratspräsidium unterstellt und leitet die Parlamentsdienste.\*
 
-<sup>2</sup> Der Ratssekretär erhält seine Aufträge vom Kantonsrat und seinen Organen.
+<sup>2</sup> Der Ratssekretär erhält seine Aufträge vom Kantonsratspräsidium.\*
 
-<sup>3</sup> Ist der Ratssekretär verhindert, wird er vom Staatsschreiber vertreten.
+<sup>3</sup> Das Kantonsratspräsidium regelt im Pflichtenheft eine parlamentsdienstinterne Stellvertretung des Ratssekretärs.\*
 
 ###### § 12 Aufgaben
 
-<sup>1</sup> Der Ratssekretär leitet das Sekretariat des Rates, der Ratsleitung und der Kommissionen.
+<sup>1</sup> Der Ratssekretär leitet die Parlamentsdienste.\*
 
-<sup>2</sup> Er unterstützt und berät den Ratspräsidenten, die Ratsleitung, die Kommissionen, die einzelnen Ratsmitglieder und die Fraktionen in ihrer parlamentarischen Arbeit.
+<sup>2</sup> Die Parlamentsdienste unterstützen und beraten den Ratspräsidenten, die Ratsleitung, die Kommissionen, die einzelnen Ratsmitglieder und die Fraktionen in ihrer parlamentarischen Arbeit.\*
+
+<sup>3</sup> Das Kantonsratspräsidium legt Einzelheiten im Pflichtenheft des Ratssekretärs sowie im Leistungsauftrag der Parlamentsdienste fest.\*
 
 ###### § 13 b) Übrige Dienste
 
@@ -707,6 +713,15 @@ GS 91, 464
 | 11.05.2016 | 01.01.2017 | § 40 Abs. 2 | eingefügt | GS 2016, 17 |
 | 09.05.2017 | 01.10.2017 | § 46 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 47 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 19 |
+| 15.12.2021 | 01.01.2022 | § 8 Abs. 1 | geändert | GS 2021, 66 |
+| 15.12.2021 | 01.01.2022 | § 8 Abs. 5 | eingefügt | GS 2021, 66 |
+| 15.12.2021 | 01.01.2022 | § 8 Abs. 6 | eingefügt | GS 2021, 66 |
+| 15.12.2021 | 01.01.2022 | § 11 Abs. 1 | geändert | GS 2021, 66 |
+| 15.12.2021 | 01.01.2022 | § 11 Abs. 2 | geändert | GS 2021, 66 |
+| 15.12.2021 | 01.01.2022 | § 11 Abs. 3 | geändert | GS 2021, 66 |
+| 15.12.2021 | 01.01.2022 | § 12 Abs. 1 | geändert | GS 2021, 66 |
+| 15.12.2021 | 01.01.2022 | § 12 Abs. 2 | geändert | GS 2021, 66 |
+| 15.12.2021 | 01.01.2022 | § 12 Abs. 3 | eingefügt | GS 2021, 66 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -720,10 +735,19 @@ GS 91, 464
 | § 7 Abs. 1 | 12.12.2012 | 12.12.2012 | geändert | GS 2012, 83 |
 | § 7 Abs. 2 | 12.12.2012 | 12.12.2012 | geändert | GS 2012, 83 |
 | § 7<sup>bis</sup> | 12.12.2012 | 12.12.2012 | eingefügt | GS 2012, 83 |
+| § 8 Abs. 1 | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 66 |
+| § 8 Abs. 5 | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 66 |
+| § 8 Abs. 6 | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 66 |
 | § 10 Abs. 1, b) | 19.06.2002 | 03.05.2005 | geändert | - |
 | § 10 Abs. 1, h) | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
 | § 10 Abs. 1, i) | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 10 Abs. 2 | 24.01.2012 | 18.05.2012 | geändert | GS 2012, 6 |
+| § 11 Abs. 1 | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 66 |
+| § 11 Abs. 2 | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 66 |
+| § 11 Abs. 3 | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 66 |
+| § 12 Abs. 1 | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 66 |
+| § 12 Abs. 2 | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 66 |
+| § 12 Abs. 3 | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 66 |
 | § 13 Abs. 1, d) | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 13 Abs. 1, e) | 12.12.2012 | 07.05.2013 | eingefügt | GS 2012, 83 |
 | § 17 Abs. 2 | 21.02.2001 | 01.01.2003 | geändert | - |
