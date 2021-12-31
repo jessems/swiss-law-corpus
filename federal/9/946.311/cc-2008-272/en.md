@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/272"
 title: "Ordinance of the FDEA of 9 April 2008 on the Certification of the Non-Preferential Origin of Goods (OCG-FDEA)"
 short: "OCG-FDEA"
 lang: "en"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/272/20130101/en/xml/fedlex-data-admin-ch-eli-cc-2008-272-20130101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/272/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2008-272-20220101-en-xml-10.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ EAER Ordinance<br>on the Certification of the Non-Preferential Origin of Goods
 
 (OCG-EAER)
 
-of 9 April 2008 (Status as on 1 January 2013)
+of 9 April 2008 (Status as on 1 January 2022)
 
-The Federal Department of Economic Affairs, Education and Research (EAER) *[^1]*
+The Federal Department of Economic Affairs, Education and Research (EAER)[^1]
 
-based on Article 6 paragraph 1, 11 paragraphs 2 and 3, 19 paragraph 3, 20 paragraph 1, 24 paragraph 2, and 25 paragraph 1 of the Ordinance of 9 April 2008[^2] on the Certification of the Non-Preferential Origin of Goods (OCG),
+based on Articles 6 paragraph 1, 11 paragraphs 2 and 3, 19 paragraph 3, 20 paragraph 1, 24 paragraph 2 and 25 paragraph 1 of the Ordinance of 9 April 2008[^2] on the Certification of the Non-Preferential Origin of Goods (OCG),
 
 ordains:
 
@@ -42,7 +42,7 @@ The chambers of commerce listed in Annex 1 shall be authorised to act as certifi
 
 Materials that are not of Swiss origin may be used in the manufacture of a product if:
 
-- a. their total value does not exceed 10% of the ex-works price of the product; and
+- a. their total value does not exceed 10 % of the ex-works price of the product; and
 - b. the application of this Article does not result in the maximum permitted percentages for certain materials without originating status stipulated in column 3 of the lists in Annex 2 being exceeded.
 
 ###### Art. 4 Accessories, spare parts and tools
@@ -150,49 +150,49 @@ This Ordinance comes into force on 1 May 2008.
 
 Annex 1
 
-(art. 1)
+(Art. 1)
 
 # Certification Offices
 
 | Name | Geographical Competence |
 |---|---|
 | Aargauische Industrie- und Handelskammer, Aarau | Canton of Aargau |
-| Handelskammer beider Basel, Basel | Cantons of Basel-Stadt and Basel-Land |
-| Handels- und Industrieverein des Kantons Bern – Berner Handelskammer, Union du Commerce et de l’Industrie du Canton de Berne – Chambre de Commerce bernoise, Bern | Canton of Bern |
-| Handelskammer und Arbeitgeberverband Graubünden, Camera di commercio e Associazione degli imprenditori dei Grigioni, Chambra da commerzi ed associaziun dals patruns dal Grischun, Chur | Canton of Graubünden |
-| Chambre de commerce Fribourg, Handelskammer Freiburg, Fribourg | Canton of Fribourg |
+| Handelskammer beider Basel, Basel | Cantons of Basel-Stadt and Basel‑Land |
+| Handels- und Industrieverein <br>des Kantons Bern – Berner Handelskammer, <br>Union du Commerce et de l’Industrie du Canton de Berne – Chambre de Commerce bernoise, Bern | Canton of Bern |
+| Handelskammer und Arbeitgeberverband Graubünden, <br>Camera di commercio e Associazione degli imprenditori dei Grigioni, <br>Chambra da commerzi ed associaziun dals patruns dal Grischun, Chur | Canton of Graubünden |
+| Chambre de commerce Fribourg,<br>Handelskammer Freiburg, Fribourg | Canton of Fribourg |
 | Chambre de commerce, d’industrie et des services de Genève, Genève | Canton of Geneva |
 | Glarner Handelskammer, Glarus | Canton of Glarus |
 | Chambre vaudoise du commerce et de l’industrie, Lausanne | Canton of Vaud |
 | Camera di commercio, dell’industria e dell’artigianato del Cantone Ticino, Lugano | Canton of Ticino |
-| Zentralschweizerische Handelskammer, Luzern | Cantons of Lucerne, Uri, Schwyz, Obwalden and Nidwalden |
+| Zentralschweizerische Handelskammer, <br>Luzern | Cantons of Lucerne, Uri, Schwyz, Obwalden and Nidwalden |
 | Chambre neuchâteloise du commerce et de l’industrie, Neuchâtel | Canton of Neuchâtel |
 | Chambre de commerce et d’industrie du Jura, Delémont | Canton of Jura |
-| Industrie- und Handelskammer St. Gallen–Appenzell, St. Gallen | Cantons of St. Gallen, Appenzell Ausserrhoden and Appenzell Innerrhoden |
-| Chambre Valaisanne de Commerce et d’Industrie Walliser Industrie- und Handelskammer, Sion | Canton of Valais |
+| Industrie- und Handelskammer <br>St. Gallen–Appenzell, <br>St. Gallen | Cantons of St. Gallen, Appenzell Ausserrhoden and Appenzell Innerrhoden |
+| Chambre Valaisanne de Commerce <br>et d’Industrie<br>Walliser Industrie- und Handelskammer, Sion | Canton of Valais |
 | Solothurner Handelskammer, Solothurn | Canton of Solothurn |
 | Industrie- und Handelskammer Thurgau, Weinfelden | Canton of Thurgau |
-| Handelskammer und Arbeitgebervereinigung Winterthur, Winterthur | Canton of Zurich: District of Winterthur |
+| Handelskammer und Arbeitgebervereinigung Winterthur, Winterthur | Canton of Zurich: <br>District of Winterthur |
 | Zürcher Handelskammer, Zürich | Cantons of Zurich (excluding District of Winterthur), Schaffhausen and Zug, as well as the German commune of Büsingen am Hochrhein |
 | Liechtensteinische Industrie- und Handelskammer, Vaduz | Principality of Liechtenstein |
 
 Annex 2
 
-(art. 2 para. 1)
+(Art. 2 para. 1)
 
 Table 1
 
-List of working or processing that must be carried out on materials not originating in Switzerland to confer Swiss originating status on the resulting products
+**List of working or processing that must be carried out on materials****not originating****in Switzerland to confer Swiss originating status****on the resulting****products**
 
-| Finished good |  | Materials of foreign origin used |
+| **Finished good** |  | **Materials of foreign origin used** |
 |---|---|---|
-| Tariff no.[^8] | Description of goods | Working or processing, carried out on non-originating materials, which confers originating status |
-| Chapter 28–39 | Products of the chemical and allied industries | Chemical transformations ; other working or processing resulting in a qualitatively new product (see Observations letter a) |
+| Tariff no.[^8] | Description of goods | Working or processing, carried out on non‑originating materials, <br>which confers originating status |
+| Chapter 28–39 | Products of the chemical and allied industries | Chemical transformations; other working or processing resulting in a qualitatively new product (see Observations letter a) |
 | 3105 | Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods listed in this chapter in tablet or similar forms or in packages of a gross weight not exceeding 10 kg | Manufacture in which the value of the materials used does not exceed 50% of the ex-works price of the finished product. |
 | 3808 | Insecticides, rodenticides, fungicides, herbicides, anti-sprouting products and plant‑growth regulators, disinfectants and similar products, put up in forms or packaging for retail sale or as preparations or articles (for example, sulphur-treated bands, wicks and candles and fly-papers). | Manufacture in which the value of the materials used does not exceed 60% of the ex-works price of the finished product. |
 | 3809 | Dressing and finishing agents, dye carriers to accelerate the dyeing or fixing of dyestuffs and other products and preparations (for example, dressings and mordants), of a kind used in the textile, paper, leather and similar industries, not elsewhere specified or included. | Manufacture in which the value of the materials used does not exceed 50% of the ex-works price of the finished product. |
-| ex 3824 | Prepared binders for foundry moulds or cores; chemical products and preparations of the chemical or allied industries (including those consisting of mixtures of natural products), not elsewhere specified or included, excluding:– prepared binders for foundry moulds or cores based on natural resins– Fusel oil and Dippel’s oil;– naphthenic acids and their non‑water‑soluble salts;– esters of naphthenic acids; sulpho‑aphthenic acids and their non‑water‑soluble salts; esters of sulphonaphthenic acids;– petroleum sulphonates, excluding petroleum sulphonates of ammonium, alkali metals or ethanolamines;– thiophenated sulphonic acids of oils obtained from bituminous materials and their salts;– ion exchangers;– getters for vacuum tubes;– sorbitol, other than that under heading no. 2905;– mixtures of salts with different anions;– gelatine-based copier pastes, also with paper or textile bases;– zeolite, artificial (molecular sieves), pure or mixed with silica gel. | Manufacture in which the value of the materials used does not exceed 50% of the ex-works price of the finished product. |
-| ex 3825 | Residual products of the chemical or allied industries, not elsewhere specified or included; municipal waste; sewage sludge; other waste specified in note 6 to this chapter, excluding:– gas purification material;– ammonia water or pure ammonia, produced during the purification of coal gas or coke oven gas. | Manufacture in which the value of the materials used does not exceed 50% of the ex-works price of the finished product. |
+| ex 3824 | Prepared binders for foundry moulds or cores; chemical products and preparations of the chemical or allied industries (including those consisting of mixtures of natural products), not elsewhere specified or included, excluding:– prepared binders for foundry moulds or cores based on natural resins– Fusel oil and Dippel’s oil;– naphthenic acids and their non‑water‑soluble salts;– esters of naphthenic acids; sulpho‑aphthenic acids and their non‑water‑soluble salts; esters of sulphonaphthenic acids;– petroleum sulphonates, excluding petroleum sulphonates of ammonium, alkali metals or ethanolamines;– thiophenated sulphonic acids of oils obtained from bituminous materials and their salts;– ion exchangers;– getters for vacuum tubes;– sorbitol, other than that under heading no. 2905;– mixtures of salts with different anions;– gelatine-based copier pastes, also with paper or textile bases;– zeolite, artificial (molecular sieves), pure or mixed with silica gel. | Manufacture in which the value of the materials used does not exceed 50 % of the ex-works price of the finished product. |
+| ex 3825 | Residual products of the chemical or allied industries, not elsewhere specified or included; municipal waste; sewage sludge; other waste specified in note 6 to this chapter, excluding:– gas purification material;– ammonia water or pure ammonia, produced during the purification of coal gas or coke oven gas. | Manufacture in which the value of the materials used does not exceed 50 % of the ex-works price of the finished product. |
 | ex 5003 ex 5105 ex 5203 ex 5301 ex 5302 ex 5303 ex 5305 ex 5506 ex 5507 | Combed rovings | Bleaching, dyeing or printing of combed rovings (see reservation contained in Observations letter b) |
 | ex 5004 ex 5005 ex 5006 ex 5106 ex 5107 ex 5108 ex 5109 ex 5110 5204 ex 5205 ex 5206 ex 5207 ex 5306 ex 5307 ex 5308 5401 ex 5402 ex 5403 ex 5404 ex 5405 ex 5406 5508 ex 5509 ex 5510 ex 5511 ex 5604 ex 5605 ex 5606 | Twisted yarns, gimped or cabled yarns | Twisting, gimping or cabling of yarns |
 | ex 5007 | Degummed natural silk fabric | Degumming and refinement of natural silk fabrics |
@@ -211,30 +211,29 @@ List of working or processing that must be carried out on materials not originat
 | ex 7301 | Sheet piling of iron or steel, whether or not drilled, punched or made from assembled elements, cold-formed or cold-finished | Cross-section-changing and/or reducing, cold forming, such as cold drawing, cold rolling, rolling (roll-forming, bending) |
 | ex 7601 | Unwrought aluminium | Manufacture of non-alloy aluminium by thermal or electrolytic treatment |
 | 7606 | Aluminium plates, sheets and strips, of a thickness exceeding 0.2 mm | Manufacture from roughed strip of aluminium |
-| 8444 | Machines for extruding, drawing, texturing or cutting man-made textile materials | Manufacture in which the value of all the materials used does not exceed 60% of the ex-works price of the finished product |
-| 8445 | Machines for preparing textile fibres; spinning, doubling or twisting machines and other machinery for producing textile yarns; textile reeling or winding (including weft‑winding) machines and machines for preparing textile yarns for use on machines under heading 8446 or 8447. | Manufacture in which the value of all the materials used does not exceed 60% of the ex-works price of the finished product |
-| 8446 | Weaving machines (looms) | Manufacture in which the value of all the materials used does not exceed 60% of the ex-works price of the finished product |
-| 8447 | Knitting machines, stitch-bonding machines and machines for making gimped yarn, tulle, lace, embroidery, trimmings, braid or net and machines for tufting | Manufacture in which the value of all the materials used does not exceed 60% of the ex-works price of the finished product |
-| 8448 | Auxiliary machinery for use with machines under heading 8444, 8445, 8446 or 8447 (for example dobbies, Jacquards, automatic stop motions, shuttle changing mechanisms); parts and accessories suitable for use solely or principally | Manufacture in which the value of all the materials used does not exceed 60% of the ex-works price of the finished product |
-|  | with the machines of this heading or of heading 8444, 8445, 8446 or 8447 (for example, spindles and spindle flyers, card clothing, combs, extruding nipples, shuttles, healds and heald-frames, hosiery needles) |  |
+| 8444 | Machines for extruding, drawing, texturing or cutting man-made textile materials | Manufacture in which the value of all the materials used does not exceed 60 % of the ex-works price of the finished product |
+| 8445 | Machines for preparing textile fibres; spinning, doubling or twisting machines and other machinery for producing textile yarns; textile reeling or winding (including weft‑winding) machines and machines for preparing textile yarns for use on machines under heading 8446 or 8447. | Manufacture in which the value of all the materials used does not exceed 60 % of the ex-works price of the finished product |
+| 8446 | Weaving machines (looms) | Manufacture in which the value of all the materials used does not exceed 60 % of the ex-works price of the finished product |
+| 8447 | Knitting machines, stitch-bonding machines and machines for making gimped yarn, tulle, lace, embroidery, trimmings, braid or net and machines for tufting | Manufacture in which the value of all the materials used does not exceed 60 % of the ex-works price of the finished product |
+| 8448 | Auxiliary machinery for use with machines under heading 8444, 8445, 8446 or 8447 (for example dobbies, Jacquards, automatic stop motions, shuttle changing mechanisms); parts and accessories suitable for use solely or principally with the machines of this heading or of heading 8444, 8445, 8446 or 8447 (for example, spindles and spindle flyers, card clothing, combs, extruding nipples, shuttles, healds and heald-frames, hosiery needles) | Manufacture in which the value of all the materials used does not exceed 60 % of the ex-works price of the finished product |
 | ex 8482 | Ball or roller bearings, fitted | Heat treatment (hardening) and grinding of the inner and outer rings, as well as fitting of the ball or roller bearings |
 | ex 8545 | Graphite electrodes for electric furnaces, welding apparatus or electrolysis plant | Conversion of amorphous coal into graphite by electrothermal process |
 
-Observations a) Products of the chemical or allied industries are considered to have been sufficiently worked or processed if:– the working process brings about a chemical transformation; or– the resulting product displays qualitative characteristics different from those of the materials it contains.To prove chemical transformation, it is sufficient to demonstrate or establish by chemical formula that molecules of the underlying substance introduced or its equivalent are found in the chemical structure of the product obtained through transformation .The following guidelines shall be applied when interpreting the term «qualitatively new»:– The product obtained has new features or properties or facilitates new applications through its specific nature.– A standard of qualitative change is also an exceptional entrepreneurial effort (nature, extent and complexity of the working processes, the amount of work necessary, one's own intellectual input and skills, as well as the technical plant involved in manufacture).Special cases that lead to difficulties in the application of these guidelines shall be decided by the customs administration.b) Superficial working, such as rapid bleaching, elution, tinting, etc., shall not be considered sufficient to confer originating status. Annex 2(art. 2 para. 2)Table 2List of special working or processing for certain goods in Chapter 91 that must be carried out on materials not originating in Switzerland to confer Swiss originating status on the resulting productsFinished goodMaterials of foreign origin usedTariff no.<sup>[^9]</sup>Description of goodsWorking or processing, carried out on non-originating materials, which confers originating statusex Chapter 91Clocks and watches, except for articles under headings 9101, 9102, 9106, 9107 and 9108Manufacture in which the total value of the materials used does not exceed 50% of the ex-works price of the finished product9101Wristwatches, pocket-watches and other watches (including stopwatches), with case of precious metal or of metal plated with precious metalManufacture using movements under heading 9108 and assembled in Switzerland in which the value of all the materials used does not exceed 50% of the value of the movement parts9102Wristwatches, pocket-watches and other watches (including stopwatches), other than those under heading 9101Manufacture using movements under heading 9108 and assembled in Switzerland in which the value of all the materials used does not exceed 50% of the value of the movement parts9108Watch movements, complete and assembledManufacture in which the value of all the materials used does not exceed 50% of the value of the movement parts
+Observationsa) Products of the chemical or allied industries are considered to have been sufficiently worked or processed if:– the working process brings about a chemical transformation; or– the resulting product displays qualitative characteristics different from those of the materials it contains.To prove chemical transformation, it is sufficient to demonstrate or establish by chemical formula that molecules of the underlying substance introduced or its equivalent are found in the chemical structure of the product obtained through transformation .The following guidelines shall be applied when interpreting the term «qualitatively new»:– The product obtained has new features or properties or facilitates new applications through its specific nature.– A standard of qualitative change is also an exceptional entrepreneurial effort (nature, extent and complexity of the working processes, the amount of work necessary, one’s own intellectual input and skills, as well as the technical plant involved in manufacture).Special cases that lead to difficulties in the application of these guidelines shall be decided by the Federal Office for Customs and Border Security[^9].b) Superficial working, such as rapid bleaching, elution, tinting, etc., shall not be considered sufficient to confer originating status. Table 2**List of special working or processing for certain goods in Chapter 91 that must be carried out on materials not originating in Switzerland to confer Swiss originating status on the resulting products****Finished good****Materials of foreign origin used**Tariff no.<sup>[^10]</sup>Description of goodsWorking or processing, carried out on non‑originating materials, <br>which confers originating statusex Chapter 91Clocks and watches, except for articles under headings 9101, 9102, 9106, 9107 and 9108Manufacture in which the total value of the materials used does not exceed 50 % of the ex-works price of the finished product9101Wristwatches, pocket-watches and other watches (including stopwatches), with case of precious metal or of metal plated with precious metalManufacture using movements under heading 9108 and assembled in Switzerland in which the value of all the materials used does not exceed 50 % of the value of the movement parts9102Wristwatches, pocket-watches and other watches (including stopwatches), other than those under heading 9101Manufacture using movements under heading 9108 and assembled in Switzerland in which the value of all the materials used does not exceed 50 % of the value of the movement parts9108Watch movements, complete and assembledManufacture in which the value of all the materials used does not exceed 50 % of the value of the movement parts
 
 Annex 3
 
-(art. 5 para. 1)
+(Art. 5 para. 1)
 
 | **Exporter/Consignor**<br>(Applicant’s name and address) |  | No. |  |  |
 |---|---|---|---|---|
 |  | **CERTIFICATION APPLICATION** |  |  |  |
 | **Consignee** | Application is made for a certification of origin as defined in the Ordinance on the Certification of the Non-Preferential Origin of Goods (OCG) for the good indicated below from: |  |  |  |
 |  | **Country of origin:** |  |  |  |
-| **Particulars of transport<br>(optional declaration)** | **Observations** |  |  |  |
-| **Marks, numbers, number and kind of packages; d****e****scription of the goods** | Swiss customs tariff no. | ***** | Net weight (kg, l, m<sup>3</sup> etc.) | Value in SFr. |
+| **Particulars of transport****<br>(optional declaration)** | **Observations** |  |  |  |
+| **Marks, numbers, number and kind of packages; description of the goods** | Swiss customs tariff no. | ***** | Net weight (kg, l, m<sup>3</sup> etc.) | Value in SFr. |
 |  |  |  | Gross weight | Invoice total SFr. |
-| * Origin criteria (enter appropriate letters) <br>(see reverse for legal bases) **1. Self-produced goods** **A** Wholly produced goods (Art. 10 of the OCG) **B** 50 % value-added criterion (Art. 11 para. 1 let. a of the OCG) **C** HS code change (tariff change) (Art. 11 para. 1 let. b of the OCG) **D** List rules (Art. 11 paras. 1 let. c and 2 of the OCG; Art. 2 and Annex 2 of the OCG-EAER) **E** Other verifiable facts in relation to origin (Art. 4 of the OCG) (details in «Observations» section) **F** Outward processing (Art. 16 of the OCG) **2. Not self-produced goods** **G** Merchandise (Arts. 5 and 17 of the OCG) (applicant to provide additional details under no. 2, reverse) **3. Accessories, spare parts and tools for goods of Chapters 84<br> to 92 of the Swiss Customs Working Tariff** **H** Supply together with goods of Chapters 84-92 (Art. 4 para. 1 of the OCG-EAER) **I** Supply for previously supplied goods of Chapters 84-92 (Art. 4 para. 2 of the OCG-EAER) (applicant to provide additional details and declaration under no. 3, reverse) | The applicant hereby confirms that it has full knowledge of the declarations made on the reverse. It also declares that it has completed these details as required. Place and date: _______________________ Ref.: _______________________ |  |  |  |
+| * Origin criteria (enter appropriate letters) <br>(see reverse for legal bases) **1.****Self-produced goods** **A** Wholly produced goods (Art. 10 of the OCG) **B** 50 % value-added criterion (Art. 11 para. 1 let. a of the OCG) **C** HS code change (tariff change) (Art. 11 para. 1 let. b of the OCG) **D** List rules (Art. 11 paras. 1 let. c and 2 of the OCG; Art. 2 and Annex 2 of the OCG-EAER) **E** Other verifiable facts in relation to origin (Art. 4 of the OCG) (details in «Observations» section) **F** Outward processing (Art. 16 of the OCG) **2.****Not self-produced goods** **G** Merchandise (Arts. 5 and 17 of the OCG) (applicant to provide additional details under no. 2, reverse) **3.****Accessories, spare parts and tools for goods of Chapters 84****<br>to 92 of the Swiss Customs Working Tariff** **H** Supply together with goods of Chapters 84-92 (Art. 4 para. 1 of the OCG-EAER) **I** Supply for previously supplied goods of Chapters 84-92 (Art. 4 para. 2 of the OCG-EAER) (applicant to provide additional details and declaration under no. 3, reverse) | The applicant hereby confirms that it has full knowledge of the declarations made on the reverse. It also declares that it has completed these details as required. Place and date: _______________________ Ref.: _______________________ |  |  |  |
 |  | Applicant’s stamp and signature: – |  |  |  |
 
 Annex 3
@@ -243,8 +242,8 @@ Annex 3
 
 **Declaration by Applicant**
 
-- **1.** Self-produced goods: <br> The applicant hereby confirms that the goods have been wholly obtained or produced or sufficiently worked or processed by it. The provisions contained in the Ordinance of 9 April 2008 on the Certification of the Non-Preferential Origin of Goods (OCG) and the Ordinance of the EAER of 9 April 2008 on the Certification of the Non-Preferential Origin of Goods (OCG-EAER ) have been satisfied in accordance with the criteria set forth in the «Origin criteria» (*) column.
-- **2.** **Not self-produced goods****:** The applicant hereby declares that the goods are the same as those listed in the following invoices/certificates of origin or declarations of origin:
+- **1.** **Self-produced goods:** <br> The applicant hereby confirms that the goods have been wholly obtained or produced or sufficiently worked or processed by it. The provisions contained in the Ordinance of 9 April 2008 on the Certification of the Non-Preferential Origin of Goods (OCG) and the Ordinance of the EAER of 9 April 2008 on the Certification of the Non-Preferential Origin of Goods (OCG-EAER ) have been satisfied in accordance with the criteria set forth in the «Origin criteria» (*) column.
+- **2.** **Not self-produced goods****:** **<br>** The applicant hereby declares that the goods are the same as those listed in the following invoices/certificates of origin or declarations of origin:
 
 | Manufacturer or supplier: | Date of invoices<br>certificates/ <br>declarations of origin | Certified or issued by: |
 |---|---|---|
@@ -258,25 +257,26 @@ Annex 3
 | _________________________ | _________________________ | _________________________ |
 
 - [tab] If the certification application relates only to a part of the goods listed in a submitted proof of origin, the applicant shall make a note of this on such proof of origin.
-- **3.** **Special declarations and details for previously supplied goods in Chapters****84 to 92 (Art. 4 para. 2 of the OCG-EAER):** «The aforementioned goods are important spare parts needed for the repair and maintenance of <br> (give the closest possible description of the instruments previously supplied) in accordance with invoice no. ____________ certificate of origin no. ________________________ issued by ______________________________________________ on __________________».
-- **4.** The undersigned applicant, in acknowledgment of the Federal requirements, particularly the provisions on criminal offences, hereby certifies that the above information is true and correct. It **undertakes**to supply all additional documentation as may be required by the Federal Customs Administration or the respective chamber of commerce in relation to the certification of origin issued and, if necessary, to permit inspection of the corresponding business and manufacturing documents relating to the certified good.<br> It further declares that it has not already sought to obtain a similar document for the goods and undertakes to return certified documents that may not be required for whatever reason.
+- **3.** **Special declarations and details for previously supplied goods in Chapters****84 to 92 (Art. 4 para. 2 of the OCG-EAER):** **<br>** «The aforementioned goods are important spare parts needed for the repair and maintenance of <br> (give the closest possible description of the instruments previously supplied) in accordance with invoice no. ____________ certificate of origin no. ________________________ issued by ______________________________________________ on __________________».
+- **4.** The undersigned applicant, in acknowledgment of the Federal requirements, particularly the provisions on criminal offences, hereby certifies that the above information is true and correct. It **undertakes**to supply all additional documentation as may be required by the Federal Office for Customs and Border Security or the respective chamber of commerce in relation to the certification of origin issued and, if necessary, to permit inspection of the corresponding business and manufacturing documents relating to the certified good.
+- It further declares that it has not already sought to obtain a similar document for the goods and undertakes to return certified documents that may not be required for whatever reason.
 
 Annex 4
 
-(art. 5 para. 2)
+(Art. 5 para. 2)
 
 | **Exporteur** Exportateur Esportatore Exporter |  | Nr. N<sup>o</sup> |
 |---|---|---|
 |  | **URSPRUNGSZEUGNIS** **CERTIFICAT D’ORIGINE** **CERTIFICATO D’ORIGINE** **CERTIFICATE OF ORIGIN** **[Bild]** |  |
 | **Empfänger** Destinataire Destinatario Consignee |  |  |
 |  | **Ursprungsland** Pays d’origine Paese d’origine Country of origin |  |
-| **Angaben über die B****e****förderung <br>(Ausfüllung freigestellt)**<br>Informations relatives au transport <br>(mention facultative)<br>Informazioni riguardanti il trasporto <br>(indicazione facoltativa)<br>Particulars of transport (optional declaration) | **Bemerkungen** Observations Osservazioni Observations |  |
-| **Zeichen, Nummern, Anzahl und Art der Packstücke; Warenb****e****zeichnung** Marques, numéros, nombre et nature des colis; désignation des marchandises Marche, numeri, numero e natura dei colli; designazione delle merci Marks, numbers, number and kind of packages; description of the goods | **Nettogewicht** Poids net Peso netto Net weight kg, l, m<sup>3</sup> usw./etc./ecc. <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>**Bruttogewicht** Poids brut Peso lordo Gross weight |  |
-| **Die unterzeichnete Handelskammer bescheinigt den Ursprung oben b****e****zeichneter Waren** La chambre de commerce soussignée certifie l’origine des marchandises désignées ci-dessus La sottoscritta Camera di commercio certifica l’origine delle merci summenzionate The undersigned chamber of commerce certifies the origin of the above mentioned goods |  |  |
+| **Angaben über die Beförderung****<br>(Ausfüllung freigestellt)**<br>Informations relatives au transport <br>(mention facultative)<br>Informazioni riguardanti il trasporto <br>(indicazione facoltativa)<br>Particulars of transport (optional declaration) | **Bemerkungen** Observations Osservazioni Observations |  |
+| **Zeichen, Nummern, Anzahl und Art der Packstücke; Warenbezeichnung** Marques, numéros, nombre et nature des colis; désignation des marchandises Marche, numeri, numero e natura dei colli; designazione delle merci Marks, numbers, number and kind of packages; description of the goods | **Nettogewicht** Poids net Peso netto Net weight kg, l, m<sup>3</sup> usw./etc./ecc. <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>**Bruttogewicht** Poids brut Peso lordo Gross weight |  |
+| **Die unterzeichnete Handelskammer bescheinigt den Ursprung oben bezeichneter Waren** La chambre de commerce soussignée certifie l’origine des marchandises désignées ci-dessus La sottoscritta Camera di commercio certifica l’origine delle merci summenzionate The undersigned chamber of commerce certifies the origin of the above mentioned goods |  |  |
 
 Annex 5
 
-(art. 6)
+(Art. 6)
 
 # Wording of the declaration of origin valid only within the territory
 
@@ -290,7 +290,7 @@ German version
 |---|---|---|
 |  |  | Die Ware wurde hergestellt bei (Firma, Adresse, Ort): |
 
-Die Ausstellerin/Der Aussteller dieser Ursprungsdeklaration hat davon Kenntnis genommen, dass eine unrichtige Ursprungsangabe im Sinne der Artikel 9 ff. VUB und der Artikel 2 ff. VUB-EVD verwaltungsrechtliche Massnahmen zur Folge hat und strafrechtlich geahndet wird.
+Die Ausstellerin / Der Aussteller dieser Ursprungsdeklaration hat davon Kenntnis genommen, dass eine unrichtige Ursprungsangabe im Sinne der Artikel 9 ff. VUB und der Artikel 2 ff. VUB-EVD verwaltungsrechtliche Massnahmen zur Folge hat und strafrechtlich geahndet wird.
 
 Ort, Datum, Firma, Unterschrift
 
@@ -342,24 +342,9 @@ Lieu, data, firma, suttascripziun
 | » |
 |---|
 
-English Translation:
-
-«The goods to which this commercial document relates are of Swiss origin in accordance with the provisions of Articles 9–16 of the Ordinance of 9 April 2008 on the Certification of the Non-Preferential Origin of Goods (OCG) and the Ordinance of the EAER of 9 April 2008 on the Certification of the Non-Preferential Origin of Goods (OCG-EAER).
-
-|  |  | The goods were manufactured in our own plant |
-|---|---|---|
-|  |  | The goods were manufactured by (company, address, place) |
-
-The individual or business making this declaration of origin is aware that improper indication of origin within the meaning of Articles 9 et seq. of the OCG and Articles 2 et seq. of the OCG-EAER may lead to administrative sanctions and prosecution.
-
-Place, date, company, signature
-
-| » |
-|---|
-
 Annex 6
 
-(art. 10 para. 2)
+(Art. 10 para. 2)
 
 # Certifications of origin for public procurement contracts
 
@@ -367,32 +352,27 @@ The certification application, as well as the certificate of origin or the comme
 
 German version
 
-«Dieses Ursprungszeugnis/Diese Ursprungsbescheinigung dient ausschliesslich zur Eingabe eines Angebots im öffentlichen Beschaffungswesen und bezieht sich nicht auf eine tatsächliche Warenlieferung.»
+«Dieses Ursprungszeugnis / Diese Ursprungsbescheinigung dient ausschliesslich zur Eingabe eines Angebots im öffentlichen Beschaffungswesen und bezieht sich nicht auf eine tatsächliche Warenlieferung.»
 
 French version
 
-«Le présent certificat d’origine/La présente attestation d’origine est exclusivement destiné(e) à la soumission d’une offre de marchés publics et ne se rapporte pas à une livraison de marchandises effective.»
+«Le présent certificat d’origine / La présente attestation d’origine est exclusivement destiné(e) à la soumission d’une offre de marchés publics et ne se rapporte pas à une livraison de marchandises effective.»
 
 Italian version
 
-«Il presente certificato d’origine/La presente attestazione d’origine vale unicamente per la formulazione di un’offerta nell’ambito di una gara d’appalto pubblico e non è stato/a emesso/a per un’effettiva consegna di merci.»
+«Il presente certificato d’origine / La presente attestazione d’origine vale unicamente per la formulazione di un’offerta nell’ambito di una gara d’appalto pubblico e non è stato/a emesso/a per un’effettiva consegna di merci.»
 
 Romansh version
 
-«Quest certificat d’origin/Questa attestaziun d’origin serva unicamain ad inoltrar in’offerta en il rom da las acquisiziuns publicas e na sa referescha betg ad ina furniziun effectiva da rauba.»
-
-English Translation:
-
-«This certificate/attestation of origin is intended solely for the submission of a bid for a public procurement contract and does not relate to an actual delivery of goods.»
-
-The statement may in addition be added in another language as well.
+«Quest certificat d’origin / Questa attestaziun d’origin serva unicamain ad inoltrar in’offerta en il rom da las acquisiziuns publicas e na sa referescha betg ad ina furniziun effectiva da rauba.»
 
 [^1]: The name of this administrative unit was modified pursuant to Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. This modification has been made throughout the text.
 [^2]: SR 946.31
-[^3]: SR 632.10 Annex
-[^4]: [AS 2002 1158, 2004 4599 4971, 2005 569, 2006 867 Annex No. 3 2901 2995 Annex 4 No. II 8 4659; 2007 1469 Annex 4 No. 22 2273 3417. AS 2008 3519 art. 7]. See now the Free Trade O 1 of 18 June 2008 (SR 632.421.0).
+[^3]: SR 632.10,Annex
+[^4]: [AS 2002 1158; 2004 4599, 4971; 2005 569; 2006 867 Annex No 3, 2901, 2995 Annex 4 No II 8, 4659; 2007 1469 Annex 4 No 22, 2273, 3417. AS 2008 3519 art. 7]. See now the Free Trade O 1 of 18 June 2008 (SR 632.421.0).
 [^5]: SR 632.319
-[^6]: [AS 1996 1540, 1998 2035, 2004 1451, 2008 1833 Annex No. 4. AS 2011 1415 art. 48]. See now the O of 30 May 2011 (SR 946.39).
-[^7]: [AS 1984 936, 1988 159]
-[^8]: SR 632.10 Annex
-[^9]: SR 632.10 Annex
+[^6]: [AS 1996 1540; 1998 2035; 2004 1451; 2008 1833 Annex No 4. AS 2011 1415 art. 48]. See now the O of 30 May 2011 (SR 946.39).
+[^7]: [AS 1984 936; 1988 159]
+[^8]: SR 632.10, Annex
+[^9]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^10]: SR 632.10, Annex
