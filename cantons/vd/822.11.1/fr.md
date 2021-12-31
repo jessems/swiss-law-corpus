@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/211040/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/226557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 30.11.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 28.02.2023 (Passée)
+Document généré le : 07.03.2023
 
 RÈGLEMENT
 d'application de la loi du 5 juillet 2005 sur l'emploi
@@ -428,6 +428,100 @@ cet effet.
 
 [B] Voir l'organigramme de l'Etat de Vaud
 
+Section Ibis
+Art. 6f
+
+Caisse cantonale de chômage (CCh) 14
+
+Statut (Art. 16 LEmp) 14
+
+1 Le canton de Vaud, en tant que fondateur, gère sous le nom de Caisse cantonale de chômage (ci-
+
+après : CCh) une caisse de chômage publique au sens de la loi fédérale sur l'assurance-chômage
+obligatoire et l'indemnité en cas d'insolvabilité (ci-après : LACI).
+2 La CCh est une entité du SDE.
+
+3 La CCh n'est pas dotée de la personnalité juridique. Elle traite cependant à l'extérieur en son propre
+
+nom et a qualité pour agir en justice conformément à l'article 79, alinéa 2, LACI.
+
+4 La comptabilité de la CCh est soumise aux instructions du Secrétariat d'Etat à l'économie (ci-après :
+
+SECO).
+
+Art. 6g
+
+Organisation et compétences (Art. 16 LEmp) 14
+
+1 Des offices de paiement peuvent être créés dans les districts ou par régions.
+2 La CCh est engagée par la signature collective à deux du chef de caisse et de l'un des collaborateurs
+
+qu'il désigne.
+
+3 Les collaborateurs de la CCh sont soumis à la loi sur le personnel de l'Etat de Vaud (LPers). L'autorité
+
+d'engagement est le chef du Service de l'emploi.
+
+Art. 6h
+
+Champ d'activité et tâches (Art. 16 LEmp) 14
+
+1 La CCh est accessible à :
+
+a.
+
+tous les assurés en principe domiciliés dans le Canton ;
+
+b.
+
+tous les frontaliers assurés ;
+
+c.
+
+toutes les entreprises sises dans le Canton.
+
+2 La CCh a notamment pour tâches de :
+
+a.
+
+11
+14
+
+verser les indemnités prévues par la LACI et la LEmp en faveur des assurés ;
+
+Modifié par le règlement du 21.11.2018 entré en vigueur le 01.01.2019
+Modifié par le règlement du 24.11.2021 entré en vigueur le 01.01.2022
+
+6
+
+b.
+
+verser les prestations prévues par la LACI en faveur des employeurs ;
+
+c.
+
+verser l'indemnité en cas d'insolvabilité aux travailleurs dépendant d'employeurs insolvables qui ont
+leur siège dans le canton ;
+
+d.
+
+gérer pour le compte du SDE, l'assurance cantonale perte de gain en cas de maladie pour les
+bénéficiaires d'indemnités de chômage domiciliés sur le territoire cantonal (art. 19a LEmp et
+suivants).
+
+Art. 6i
+
+Gestion et responsabilité (Art. 16 LEmp) 14
+
+1 Le contrôle de la gestion, la révision des paiements et la surveillance sont effectués conformément
+
+aux articles 83, alinéa 1, lettres c à h et 110 LACI.
+
+2 La responsabilité de la CCh envers les assurés et les tiers est régie par l'article 82a LACI. En cas de
+
+collaboration avec d'autres fondateurs de caisses de chômage, chaque fondateur répond du dommage
+selon les articles 82 et 82a LACI.
+
 Section II
 Art. 7
 
@@ -467,6 +561,12 @@ organisations respectives, en veillant à une répartition géographique équita
 
 la fonction justifiant la nomination entraîne la démission du membre.
 
+14
+
+Modifié par le règlement du 24.11.2021 entré en vigueur le 01.01.2022
+
+7
+
 Art. 9
 
 Organisation (Art. 17 LEmp)
@@ -476,13 +576,6 @@ Organisation (Art. 17 LEmp)
 à la demande de quatre de ses membres ou de son président.
 
 2 Le chef de chaque ORP, ou son remplaçant, assiste aux séances de la commission.
-
-11
-
-Modifié par le règlement du 21.11.2018 entré en vigueur le 01.01.2019
-
-6
-
 3 Les procès-verbaux des séances sont établis par un représentant du SDE. Les convocations, avec
 
 l'ordre du jour et le procès-verbal, sont adressées par le président de la commission au moins dix jours
@@ -541,6 +634,12 @@ sont au moins égales, en durée et en montant, aux prestations prévues par l'A
 
 4 Le SDE est compétent pour dispenser les assurés de l'obligation de s'affilier à l'APGM.
 
+6
+
+Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
+
+8
+
 Art. 10c
 
 Délai-cadre d'indemnisation (Art. 19d LEmp) 6
@@ -548,12 +647,6 @@ Délai-cadre d'indemnisation (Art. 19d LEmp) 6
 1 Le délai-cadre d'indemnisation prévu par l'article 19d LEmp[A] est défini par la LACI.
 
 [A] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-
-6
-
-Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
-
-7
 
 Section II
 Art. 10d
@@ -609,6 +702,12 @@ solde d'une période de suspension du droit aux indemnités de chômage, il a dr
 au versement des prestations qui avait été suspendu en application de l'article 19i, alinéa 3 LEmp[A].
 [A] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
+6
+
+Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
+
+9
+
 Section III
 Art. 10i
 
@@ -620,19 +719,13 @@ Rétrocession des cotisations prélevées par les caisses de chômage (Art. 19m,
 
 fin de chaque trimestre de l'année civile.
 
-6
-
-Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
-
-8
-
 Art. 10j
 
-Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8, 10, 12
+Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8, 10, 12, 13
 
 1 Le taux de cotisation prélevé sur les indemnités de chômage, ainsi que sur les prestations versées au
 
-titre de l'APGM, est fixé à 2%.
+titre de l'APGM, est fixé à 1.8%.
 
 Art. 10k
 
@@ -679,6 +772,18 @@ LEmp) 6
 
 de gain.
 
+Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
+Modifié par le règlement du 19.06.2013 entré en vigueur le 01.08.2013
+8
+Modifié par le règlement du 28.10.2015 entré en vigueur le 01.01.2016
+10 Modifié par le règlement du 08.03.2017 entré en vigueur le 01.04.2017
+12 Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+13 Modifié par le règlement du 10.11.2021 entré en vigueur le 01.01.2022
+6
+7
+
+10
+
 Section IV
 Art. 10m
 
@@ -688,17 +793,6 @@ Remise (Art. 19r, al. 2 LEmp) 6
 1 Est déterminant, pour apprécier s'il y a une situation financière difficile, le moment où la décision de
 
 restitution est exécutoire.
-
-Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
-Modifié par le règlement du 19.06.2013 entré en vigueur le 01.08.2013
-8
-Modifié par le règlement du 28.10.2015 entré en vigueur le 01.01.2016
-10 Modifié par le règlement du 08.03.2017 entré en vigueur le 01.04.2017
-12 Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
-6
-7
-
-9
 
 2 La demande de remise doit être présentée par écrit et déposée au plus tard 30 jours à compter de
 
@@ -755,6 +849,14 @@ personnel.
 SDE décident de la composition et définissent les modalités de fonctionnement et de décision du
 Comité de direction.
 
+6
+4
+
+Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+
+11
+
 Section Ibis
 Art. 12a
 
@@ -769,12 +871,6 @@ l'exception de l'alinéa 2, lettre i.
 [C] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 
 d’insolvabilité (RS 837.0)
-
-4
-
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-
-10
 
 Art. 12b
 
@@ -832,6 +928,12 @@ l'article 59d LACI[C] , peuvent bénéficier des mesures cantonales d'insertion 
 
 d’insolvabilité (RS 837.0)
 
+4
+
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+
+12
+
 Art. 14
 
 Mesures cantonales d'insertion professionnelle (Art. 26 LEmp) 5
@@ -848,14 +950,6 @@ marché du travail.
 3 Les mesures cantonales d'insertion professionnelle visées à l'article 26, lettres a) et b) de la loi font
 
 l'objet d'une demande déposée à l'ORP au plus tard 10 jours avant le début de la mesure.
-4
-5
-
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-
-11
-
 [A] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Art. 15
@@ -895,6 +989,12 @@ du 20 mars 1911 (ci-après : CO) [F] .
 notamment le contrat de travail et le plan de formation.
 [F] Code des obligations du 30 mars 1911, RS 220
 
+5
+
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+
+13
+
 Art. 17
 
 Montant des allocations (Art. 29 LEmp) 3
@@ -911,14 +1011,6 @@ Prestations cantonales de formation (Art. 30 LEmp)
 1 Le SDE fixe les critères qualitatifs et financiers auxquels doivent répondre les prestations cantonales
 
 de formation.
-
-5
-3
-
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.02.2008
-
-12
 
 Art. 19
 
@@ -963,6 +1055,11 @@ Taux d'occupation des emplois d'insertion (Art. 34, al. 2, lettre d) LEmp) 5
 
 1 L'emploi d'insertion peut consister en un emploi à temps partiel pour :
 
+3
+2
+4
+5
+
 a.
 
 les personnes justifiant d'une activité professionnelle à temps partiel;
@@ -970,6 +1067,13 @@ les personnes justifiant d'une activité professionnelle à temps partiel;
 b.
 
 les demandeurs d'emploi de plus de 50 ans;
+
+Modifié par le règlement du 06.02.2008 entré en vigueur le 01.02.2008
+Modifié par le règlement du 14.02.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+
+14
 
 c.
 
@@ -984,16 +1088,6 @@ Formation (Art. 34, al. 2, lettre e) LEmp) 5
 déployées et avec le projet professionnel du bénéficiaire. Elle a pour objectif de servir directement à
 l'insertion professionnelle de ce dernier. La formation pratique est généralement dispensée sur le lieu
 de déroulement de l'activité.
-
-2
-4
-5
-
-Modifié par le règlement du 14.02.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-
-13
 
 Art. 25
 
@@ -1040,6 +1134,12 @@ nécessaires et déposée au plus tard 30 jours à compter de l'entrée en force
 restitution.
 3 La remise fait l'objet d'une décision.
 
+5
+
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+
+15
+
 Section IV
 Art. 28a
 
@@ -1058,11 +1158,6 @@ prestations ainsi que la manière dont ce coût est établi.
 4 Le SDE peut émettre des directives destinées à préciser, compléter et adapter les modalités d'octroi
 
 des subventions.
-5
-
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-
-14
 
 Art. 28b
 
@@ -1103,6 +1198,12 @@ trouvant sur son territoire.
 [H] Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 [I] Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)
 
+5
+
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+
+16
+
 Art. 30
 
 Approbation des plans (Art. 49 LEmp)
@@ -1113,12 +1214,6 @@ caractéristiques d'une entreprise industrielle ou assimilée au sens de la LTr[
 entreprise susceptible de se développer et de devenir dans un avenir prévisible une entreprise
 industrielle ou assimilée au sens de la LTr, doit soumettre ses plans au SDE pour approbation.
 [G] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-
-5
-
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-
-15
 
 Chapitre II
 
@@ -1181,6 +1276,10 @@ d.
 elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi
 que 360b, alinéa 3 CO [F] et de l'article 1a LECCT [J] ;
 
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+
+17
+
 e.
 
 elle examine les cas individuels et recherche un accord avec l'employeur concerné, conformément à
@@ -1191,10 +1290,6 @@ f.
 elle élabore des propositions aux autorités cantonales, respectivement fédérales, quant à l'adoption
 d'un contrat-type de travail ou l'extension d'une convention collective de travail ainsi que quant à la
 modification ou l'abrogation de tels actes ;
-
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-
-16
 
 g.
 
@@ -1260,6 +1355,8 @@ correspondant à une législature.
 
 2 Ils peuvent être proposés et désignés successivement pour plusieurs périodes.
 
+18
+
 Art. 35
 
 Présidence (Art. 68 LEmp)
@@ -1267,8 +1364,6 @@ Présidence (Art. 68 LEmp)
 1 Le président et les deux vice-présidents représentent les trois délégations respectives (Etat,
 
 employeurs, syndicats), chacune d'entre elles assumant la présidence à tour de rôle.
-
-17
 
 2 Ils sont désignés par la commission pour deux ans, sur proposition de leurs délégations respectives,
 
@@ -1336,11 +1431,11 @@ Assistance et mandat à des tiers (Art. 68 LEmp)
 
 l'administration cantonale ou communale et confier des mandats ou faire appel à des experts.
 
+19
+
 2 Elle peut créer des groupes ou des sous-commissions qu'elle chargera de l'examen de domaines
 
 particuliers.
-
-18
 
 Art. 42
 
@@ -1393,18 +1488,18 @@ Dispositions abrogées
 
 1 Sont abrogés :
 
-a.
-
 4
 9
-
-le règlement d'application de la loi du 25 septembre 1996 sur l'emploi et l'aide aux chômeurs
-(RLEACh);
 
 Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
 Modifié par le règlement du 02.11.2016 entré en vigueur le 01.01.2017
 
-19
+20
+
+a.
+
+le règlement d'application de la loi du 25 septembre 1996 sur l'emploi et l'aide aux chômeurs
+(RLEACh);
 
 b.
 
@@ -1433,4 +1528,4 @@ Entrée en vigueur
 
 1er janvier 2006.
 
-20
+21
