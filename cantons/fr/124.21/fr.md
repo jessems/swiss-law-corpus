@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/5843/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la Feuille officielle
 
-du 21.12.2010 (version entrée en vigueur le 01.01.2019)
+du 21.12.2010 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -71,7 +71,7 @@ Arrête:
 <sup>1</sup> Obtiennent d'office un abonnement gratuit à la Feuille officielle:
 
 - a) les communes du canton ainsi que l'Association des communes fribourgeoises;
-- b) les préfectures et l'Autorité cantonale de la transparence et de la protection des données;
+- b) les préfectures et l'Autorité cantonale de la transparence, de la protection des données et de la médiation;
 - c) les autorités judiciaires du canton.
 
 <sup>2</sup> Obtiennent, sur demande, un abonnement gratuit à la Feuille officielle:
@@ -105,6 +105,7 @@ Arrête:
 | 30.11.2015 | Art. 4a | introduit | 01.01.2016 | 2015_124 |
 | 27.11.2018 | Art. 4b | introduit | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 4c | introduit | 01.01.2019 | 2018_110 |
+| 31.01.2022 | Art. 4c al. 1, b) | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
@@ -114,3 +115,4 @@ Arrête:
 | Art. 4a | introduit | 30.11.2015 | 01.01.2016 | 2015_124 |
 | Art. 4b | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 4c | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 4c al. 1, b) | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |

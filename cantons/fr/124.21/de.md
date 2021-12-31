@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/5843/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Amtsblatt
 
-vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2019)
+vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -71,7 +71,7 @@ beschliesst:
 <sup>1</sup> Ein Gratisabonnement des Amtsblatts erhalten von Amts wegen:
 
 - a) die Gemeinden des Kantons und der Freiburger Gemeindeverband;
-- b) die Oberämter und die Behörde für Öffentlichkeit und Datenschutz;
+- b) die Oberämter und die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation;
 - c) die Gerichtsbehörden des Kantons.
 
 <sup>2</sup> Ein Gratisabonnement des Amtsblatts erhalten auf Verlangen:
@@ -105,6 +105,7 @@ beschliesst:
 | 30.11.2015 | Art. 4a | eingefügt | 01.01.2016 | 2015_124 |
 | 27.11.2018 | Art. 4b | eingefügt | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 4c | eingefügt | 01.01.2019 | 2018_110 |
+| 31.01.2022 | Art. 4c Abs. 1, b) | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -114,3 +115,4 @@ beschliesst:
 | Art. 4a | eingefügt | 30.11.2015 | 01.01.2016 | 2015_124 |
 | Art. 4b | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 4c | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 4c Abs. 1, b) | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
