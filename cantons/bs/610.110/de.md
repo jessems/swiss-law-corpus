@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206867/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/222945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 
 Verordnung zum Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltverordnung)
-Vom 22. Mai 2012 (Stand 1. Januar 2021)
+Vom 22. Mai 2012 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März
 2012 1),
@@ -561,6 +561,7 @@ d)
 e)
 f) 3)
 g) 4)
+h) 5)
 
 § 33
 
@@ -573,7 +574,8 @@ Rechnung,
 die Art der Offenlegung der erhaltenen Investitionsbeiträge,
 die Nichtanwendung des Komponentenansatzes im Bereich Tiefbau,
 die Bildung von Rückstellungen für wesentliche, zusätzliche künftige NFA-Zahlungen
-aufgrund ausserordentlicher, einmaliger Steuererträge.
+aufgrund ausserordentlicher, einmaliger Steuererträge,
+die Bewertung aller Positionen des Finanzvermögens zu Verkehrswerten und aller Positionen des Verwaltungsvermögens zu Anschaffungswerten gemäss § 44 des Finanzhaushaltgesetzes.
 Handbuch für Rechnungslegung
 
 Das Handbuch regelt die Umsetzung der Rechnungslegungsstandards für den Kanton.
@@ -620,32 +622,39 @@ um die nicht geldwirksamen Transaktionen bereinigt und um die Zu- und Abgänge v
 Finanzvermögen ergänzt.
 1
 
-3)
-4)
-
-Fassung vom 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
-Eingefügt am 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
-
-8
-
-Finanzhaushaltverordnung
-
 § 37
-
-610.110
 
 Aktivierungsgrenzen
 
 In der Regel werden Anlagen aktiviert, wenn die jeweiligen Bedingungen für eine Aktivierung gegeben sind und folgende Aktivierungsgrenzen überschritten werden:
 a)
 Mobilien 50'000 Franken,
-b) 5)
+6)
+b)
 Hoch- und Tiefbauten 50'000 Franken,
-c)
-Immaterielle Anlagen 50'000 Franken,
-d)
-Investitionsbeiträge 50'000 Franken.
 1
+
+3)
+4)
+5)
+6)
+
+Fassung vom 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
+Eingefügt am 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
+Eingefügt am 1. Februar 2022, in Kraft seit 1. Januar 2022 (KB 05.02.2022)
+§ 37 Abs. 1 lit. b in der Fassung des RRB vom 4. 11. 2014 (wirksam seit 9. 11. 2014).
+
+8
+
+Finanzhaushaltverordnung
+
+c)
+d)
+
+610.110
+
+Immaterielle Anlagen 50'000 Franken,
+Investitionsbeiträge 50'000 Franken.
 
 In besonderen Fällen können tiefere Aktivierungsgrenzen festgelegt werden.
 Im Handbuch für Rechnungslegung wird festgelegt, wie der für die Aktivierung massgebende Betrag
@@ -718,21 +727,10 @@ Eventualforderungen und -verbindlichkeiten
 
 Die Departemente sind verantwortlich für das Registrieren und Überwachen aller in ihrem Bereich
 bestehenden Eventualforderungen und -verbindlichkeiten.
-1
-
-5)
-
-§ 37 Abs. 1 lit. b in der Fassung des RRB vom 4. 11. 2014 (wirksam seit 9. 11. 2014).
-
-9
-
-Finanzhaushaltverordnung
-
-610.110
-
+2
 Sie melden dem Finanzdepartement ihre Eventualforderungen und -verbindlichkeiten im Rahmen der
 Erstellung des Jahresberichts.
-2
+1
 
 § 43
 1
@@ -744,25 +742,30 @@ a)
 Änderungen von Bilanzierungs- und Bewertungsgrundsätzen und deren Auswirkungen,
 b)
 wesentliche Annahmen und Schätzungen,
-c)
-Angaben über das finanzielle Risikomanagement,
-d)
-Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
-e)
-Anlage- und Beteiligungsspiegel,
-f)
-Eventualforderungen und Eventualverbindlichkeiten,
-g)
-finanzielle Zusicherungen,
-h)
-wesentliche Ereignisse nach dem Bilanzstichtag,
-i)
-Informationen zu Nahestehenden und
-j)
-Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
+9
 
+Finanzhaushaltverordnung
+
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
 § 44
 
+610.110
+
+Angaben über das finanzielle Risikomanagement,
+Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
+Anlage- und Beteiligungsspiegel,
+Eventualforderungen und Eventualverbindlichkeiten,
+finanzielle Zusicherungen,
+wesentliche Ereignisse nach dem Bilanzstichtag,
+Informationen zu Nahestehenden und
+Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
 Treuhänderisch verwaltete Fonds
 
 Treuhänderisch verwaltete Fonds, die 25'000 Franken nicht überschreiten und maximal acht Jahre be stehen, werden nicht bilanziert.
@@ -816,12 +819,6 @@ Die übrigen Beteiligungen werden zu Anschaffungskosten bewertet.
 1
 2
 
-10
-
-Finanzhaushaltverordnung
-
-610.110
-
 (IV.) 4. Abschnitt: Rechnungsführung
 § 49
 
@@ -830,15 +827,22 @@ Buchführungsgrundsätze
 Die buchungspflichtigen Vorgänge werden lückenlos und periodengerecht erfasst. Die Jahresrechnung und die konsolidierte Rechnung enthalten alle erfassungspflichtigen Sachverhalte.
 2
 In der Buchhaltung werden die Vorgänge und Sachverhalte willkürfrei und unverfälscht erfasst.
-3
+1
+
+10
+
+Finanzhaushaltverordnung
+
+610.110
+
 Die Buchhaltung ist aktuell zu halten.
-4
 Die Vorgänge werden chronologisch verbucht.
 5
 Die Sachverhalte werden in der Buchhaltung klar und verständlich erfasst. Korrekturen werden ge kennzeichnet.
 6
 Jede Buchung erfordert einen gültigen Beleg, aus dem der wirtschaftliche Sachverhalt hervorgeht.
-1
+3
+4
 
 § 50
 
@@ -897,16 +901,19 @@ a)
 Vertretung der Eigentümerschaft im Immobilienbereich und insbesondere bei Bauprojekten sowie Betreuung von immobilien- und bodenpolitischen Fragen,
 b)
 Erarbeitung und regelmässige Überarbeitung der strategischen Portfolioplanung,
+c)
+Durchführung und Begleitung von Projektentwicklungen auf bebauten und unbebauten
+Parzellen,
+d)
+Verhandlungen und Vertragsabschlüsse bei Transaktionen (insbesondere bei Käufen und
+Verkäufen),
 2
 
 11
 
 Finanzhaushaltverordnung
 
-c)
-d)
 e)
-
 f)
 g)
 h)
@@ -914,10 +921,6 @@ i)
 
 610.110
 
-Durchführung und Begleitung von Projektentwicklungen auf bebauten und unbebauten
-Parzellen,
-Verhandlungen und Vertragsabschlüsse bei Transaktionen (insbesondere bei Käufen und
-Verkäufen),
 Raumbewirtschaftung und Vermietung der Immobilien des Verwaltungsvermögens sowie
 Zumiete und Vermietung der für den Verwaltungsgebrauch eigengenutzten Räume und
 Flächen (Fremdmieten),
@@ -982,17 +985,17 @@ Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer gem
 150b Abs. 2 der Verordnung zum Gesetz über die direkten Steuern (Steuerverordnung)
 vom 14. November 2000.
 
-12
-
-Finanzhaushaltverordnung
-
-610.110
-
 Die Finanzverwaltung ist berechtigt, Beratungsaufträge und Aufträge zur Vermögensverwaltung von
 Institutionen und Organisationen mit öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung mindestens der Vollkosten zu übernehmen.
 2
 
+12
+
+Finanzhaushaltverordnung
+
 § 56
+
+610.110
 
 Geld- und Kapitalmarktgeschäfte
 
@@ -1029,11 +1032,11 @@ Staatsrechnung 2012 durch den Grossen Rat im 2013.
 
 Publikation und Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) wirksam. 6) Auf den gleichen Zeitpunkt wird die Verordnung zum
+Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) wirksam. 7) Auf den gleichen Zeitpunkt wird die Verordnung zum
 Gesetz über den kantonalen Finanzhaushalt vom 2. November 1999 aufgehoben.
 1
 
-6)
+7)
 
 Wirksam seit 1. 4. 2012 (publiziert am 13. 6. 2012).
 
@@ -1061,8 +1064,9 @@ Presentation of Financial Statements
 
 2017
 
-Generelle Abweichung: Die konsolidierte Rechnung des Kantons Basel-Stadt ist Für die politischen Gremien ist die Stammhausnach den Grundsätzen der IPSAS erstellt, rechnung die „Hauptrechnung“, daher wird
-enthält im Anhang jedoch nur eine Aus- diese mit einem vollständigen Anhang erstellt.
+Generelle Abweichung: Die konsolidierte
+Rechnung des Kantons Basel-Stadt ist Für die politischen Gremien ist die Stammhausnach den Grundsätzen der IPSAS erstellt, rechnung die „Hauptrechnung“, daher wird diese
+enthält im Anhang jedoch nur eine Aus- mit einem vollständigen Anhang erstellt.
 wahl der verlangten Offenlegungen.
 
 IPSAS 2
@@ -1075,9 +1079,7 @@ keine
 
 IPSAS 3
 
-Accounting Policies, Changes in
-Accounting Estimates and Errors
-(Bilanzierungs- und Bewertungsmethoden, Änderungen der Schätzgrundlagen und wesentliche Fehler)
+Accounting Policies, Changes in Accounting Estimates and Errors (Bilanzierungs- und Bewertungsmethoden, Änderungen der Schätzgrundlagen und wesentliche Fehler)
 
 2016
 
@@ -1111,28 +1113,19 @@ Statements (Konzern- und Einzelabschlüsse)
 keine
 
 IPSAS 6 wurde ersetzt durch IPSAS 34,
-IPSAS 35 und IPSAS 38. IPSAS 6 ist nicht
-mehr anwendbar und wurde entfernt.
-
-IPSAS 7
-
-Investments in Associates (Anteile
-an assoziierten Einheiten)
-
-2010
-
-keine
-
-IPSAS 7 wurde ersetzt durch IPSAS 36 und
-IPSAS 38. IPSAS 7 ist nicht mehr anwendbar
+IPSAS 35 und IPSAS 38. IPSAS 6 ist nicht mehr
+anwendbar und wurde entfernt.
 
 1)
 
-Anhang in der Fassung des RRB vom 8. 12. 2020 (in Kraft seit 1. 1. 2021, publiziert am 12. 12. 2020).
-Die Bezeichnungen werden in der englischen Originalsprache geführt, da keine offizielle deutsche Übersetzung besteht. Die Standards können unter www.ipsasb.org eingesehen werden.
-3)
-Die in der Spalte aufgeführten Jahreszahlen entsprechen dem gegenwärtigen Stand der Umsetzung der einzelnen IPSAS im Kanton Basel-Stadt. Sie entsprechen zum Zeitpunkt der Überarbeitung dem letzten Publikationsdatum („Effective Date“).
+Fassung vom 1. Februar 2022, in Kraft seit 1. Januar 2022 (KB 05.02.2022)
+
 2)
+
+Die Bezeichnungen werden in der englischen Originalsprache geführt, da keine offizielle deutsche Übersetzung besteht. Die Standards können unter www.ipsasb.org eingesehen werden.
+Die in der Spalte aufgeführten Jahreszahlen entsprechen dem gegenwärtigen Stand der Umsetzung der einzelnen IPSAS im Kanton Basel-Stadt. Sie entsprechen zum Zeitpunkt der Überarbeitung dem letzten Publikationsdatum („Effective Date“).
+
+3)
 
 1
 
@@ -1149,6 +1142,18 @@ Stand 3)
 Abweichung
 
 Erklärung
+
+IPSAS 7
+
+Investments in Associates (Anteile
+an assoziierten Einheiten)
+
+2010
+
+keine
+
+IPSAS 7 wurde ersetzt durch IPSAS 36 und
+IPSAS 38. IPSAS 7 ist nicht mehr anwendbar
 und wurde entfernt.
 
 IPSAS 8
@@ -1162,11 +1167,14 @@ Gemeinschaftsunternehmen
 
 keine
 
+IPSAS 8 wurde ersetzt durch IPSAS 36 bis 38.
+IPSAS 8 ist nicht mehr anwendbar und wurde
+entfernt.
+
 IPSAS 9
 
-Revenue from Exchange Transactions (Ertrag aus Transaktionen
-mit zurechenbarer Gegenleistung
-[Lieferungen und Leistungen])
+Revenue from Exchange Transactions (Ertrag aus Transaktionen mit
+zurechenbarer Gegenleistung [Lieferungen und Leistungen])
 
 2016
 
@@ -1174,7 +1182,8 @@ keine
 
 IPSAS 10
 
-Financial Reporting in Hyperinflationary Economies (Rechnungslegung in hyperinflationären Volkswirtschaften)
+Financial Reporting in Hyperinflationary Economies (Rechnungslegung
+in hyperinflationären Volkswirtschaften)
 
 2017
 
@@ -1207,8 +1216,7 @@ keine
 
 IPSAS 14
 
-Events after the Reporting Date
-(Ereignisse nach dem Bilanzstichtag)
+Events after the Reporting Date (Ereignisse nach dem Bilanzstichtag)
 
 2017
 
@@ -1223,23 +1231,6 @@ and Presentation (Finanzinstrumente: Offenlegung und Darstellung)
 
 keine
 
-2017
-
-Abweichung zu IPSAS 16.27 und 16.42:
-Ein Ausweis als Passivposition würde sich auf
-Die Verbuchung der erhaltenen Investitidie Schuldenbremse auswirken; eine Anpassung
-onsbeiträge als Minusaktivposition bei
-der Schuldenbremse wäre notwendig.
-den entsprechenden Sachanlagen ist
-
-IPSAS 16
-
-Investment Property (Renditeliegenschaften)
-
-IPSAS 8 wurde ersetzt durch IPSAS 36 bis 38.
-IPSAS 8 ist nicht mehr anwendbar und wurde
-entfernt.
-
 IPSAS 15 wurde ersetzt durch IPSAS 28 bis 30.
 IPSAS 15 ist nicht mehr anwendbar und wurde
 entfernt.
@@ -1252,82 +1243,72 @@ Finanzhaushaltverordnung
 
 Standard
 
+IPSAS 16
+
 Bezeichnung 2)
 
 Stand 3)
 
-Abweichung
-
-Erklärung
-
-nicht IPSAS-konform.
-
-2017
-
-Abweichung zu IPSAS 17.59 f: Bei den
-Tiefbauten wird der Komponentenansatz
-nicht angewendet.
-Abweichung zu IPSAS 17.26 f: Die Verbuchung der erhaltenen Investitionsbeiträge als Minusaktivposition bei den
-entsprechenden Sachanlagen ist nicht
-IPSAS-konform.
-
-2017
-
-keine
-
-IPSAS 19
-
-Provisions, Contingent Liabilities
-and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten
-und Eventualaktiven)
-
-2017
-
-Abweichung zu IPSAS 19.22
-(a): Für ausserordentliche, einmalige
-Steuererträge, die vergangene Steuerjahre betreffen und massgebliche Auswirkungen auf das Ressourcenpotenzial zur
-Festlegung der Zahlungen in den Nationalen Finanzausgleich (NFA) haben,
-werden für die künftig daraus resultierenden zusätzlichen NFA-Zahlungen
-Rückstellungen gebildet, sofern deren
-Umfang wesentlich ist und zuverlässig
-geschätzt werden kann.
-
-IPSAS 20
-
-Related Party Disclosures (Nahe
-stehende Personen und Einheiten)
-
-2016
-
-keine
-
-IPSAS 21
-
-Impairment of Non-Cash-Generating Assets (Dauernde Wertminde-
-
-2017
-
-keine
+Investment Property (Renditeliegenschaften)
 
 IPSAS 17
 
 Property, Plant
 (Sachanlagen)
 
-and
-
 IPSAS 18
 
 Segment Reporting
 richterstattung)
 
+IPSAS 19
+
+and
+
 Equipment
 
 (Segmentbe-
 
-Der Komponentenansatz wird nicht angewendet, weil der Verzicht keinen wesentlichen Einfluss auf die Bewertung der Tiefbauten hat, der
-Aufwand für die Umsetzung jedoch sehr hoch
-wäre.
+Provisions, Contingent Liabilities
+and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und
+Eventualaktiven)
+
+Abweichung
+
+Erklärung
+
+2017
+
+Abweichung zu IPSAS 16.27 und 16.42:
+Die Verbuchung der erhaltenen Investiti- Ein Ausweis als Passivposition würde sich auf
+onsbeiträge als Minusaktivposition bei die Schuldenbremse auswirken; eine Anpassung
+den entsprechenden Sachanlagen ist nicht der Schuldenbremse wäre notwendig.
+IPSAS-konform.
+
+2017
+
+Abweichung zu IPSAS 17.59 f: Bei den
+Tiefbauten wird der Komponentenansatz
+nicht angewendet.
+Abweichung zu IPSAS 17.26 f: Die Verbuchung der erhaltenen Investitionsbeiträge als Minusaktivposition bei den entsprechenden Sachanlagen ist nicht
+IPSAS-konform.
+
+2017
+
+keine
+
+2017
+
+Abweichung zu IPSAS 19.22
+(a): Für ausserordentliche, einmalige
+Steuererträge, die vergangene Steuerjahre
+betreffen und massgebliche Auswirkungen auf das Ressourcenpotenzial zur Festlegung der Zahlungen in den Nationalen
+Finanzausgleich (NFA) haben, werden
+für die künftig daraus resultierenden zusätzlichen NFA-Zahlungen Rückstellungen gebildet, sofern deren Umfang wesentlich ist und zuverlässig geschätzt werden kann.
+
+Der Komponentenansatz wird nicht angewendet,
+weil der Verzicht keinen wesentlichen Einfluss
+auf die Bewertung der Tiefbauten hat, der Aufwand für die Umsetzung jedoch sehr hoch wäre.
 
 3
 
@@ -1341,11 +1322,24 @@ Bezeichnung 2)
 
 Stand 3)
 
-Abweichung
+IPSAS 20
 
-Erklärung
+Related Party Disclosures (Nahe stehende Personen und Einheiten)
 
-rung von nicht Einnahmen generierenden Vermögenswerten)
+2016
+
+keine
+
+IPSAS 21
+
+Impairment of Non-Cash-Generating Assets (Dauernde Wertminderung von nicht Einnahmen generierenden Vermögenswerten)
+
+2017
+
+keine
+
+IPSAS 22
+
 Disclosure of Financial Information
 about the General Government Sector (Ausweis von Finanzinformationen über den allgemeinen Regierungssektor)
 
@@ -1364,17 +1358,14 @@ Transferzahlungen])
 
 2017
 
-Die periodischen Steuererträge werden nach
-Fälligkeit verbucht, d.h. erst im dem Steuerjahr
-folgenden Jahr. Bei Basel-Stadt fallen Veranlagungs- und Bezugsperiode ins Jahr nach Eintritt
-des steuerbaren Ereignisses (Steuerperiode).
-Abweichung zu IPSAS 23.22: Der SteuAus diesem Grund werden die Steuererträge
+Die periodischen Steuererträge werden nach Fälligkeit verbucht, d.h. erst im dem Steuerjahr folgenden Jahr. Bei Basel-Stadt fallen Veranlagungs- und Bezugsperiode ins Jahr nach Eintritt
+des steuerbaren Ereignisses (Steuerperiode). Aus
+Abweichung zu IPSAS 23.22: Der Steudiesem Grund werden die Steuererträge erst im
 erertrag wird nicht gemäss dem Eintritt
-erst im dem Steuerjahr folgenden Jahr fällig.
-des steuerbaren Ereignisses verbucht.
-Diese Methode wird konsequent auf alle periodischen Steuern angewandt. Die im Rahmen der
-Abgrenzungen geschätzten Beträge basieren auf
-objektiven Faktoren. Der Schätzungsalgorithmus ist dokumentiert.
+dem Steuerjahr folgenden Jahr fällig. Diese Medes steuerbaren Ereignisses verbucht.
+thode wird konsequent auf alle periodischen
+Steuern angewandt. Die im Rahmen der Abgrenzungen geschätzten Beträge basieren auf objektiven Faktoren. Der Schätzungsalgorithmus ist
+dokumentiert.
 
 IPSAS 24
 
@@ -1386,29 +1377,9 @@ von Budget Informationen in Jahresabschlüssen)
 
 keine
 
-IPSAS 25
+Abweichung
 
-Employee Benefits (Leistungen an
-Arbeitnehmer)
-
-2010
-
-keine
-
-IPSAS 26
-
-Impairment of Cash-Generating
-Assets (Wertminderung zahlungs-
-
-2017
-
-keine
-
-IPSAS 22
-
-IPSAS 25 wurde ersetzt durch IPSAS 39.
-IPSAS 25 ist nicht mehr anwendbar und wurde
-entfernt.
+Erklärung
 
 4
 
@@ -1420,13 +1391,33 @@ Standard
 
 Bezeichnung 2)
 
+IPSAS 25
+
+Employee Benefits (Leistungen an
+Arbeitnehmer)
+
+IPSAS 26
+
 Stand 3)
 
 Abweichung
 
 Erklärung
 
-mittelgenerierender Vermögenswerte)
+2010
+
+keine
+
+IPSAS 25 wurde ersetzt durch IPSAS 39.
+IPSAS 25 ist nicht mehr anwendbar und wurde
+entfernt.
+
+Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte)
+
+2017
+
+keine
+
 IPSAS 27
 
 Agriculture (Landwirtschaft)
@@ -1456,6 +1447,7 @@ and Measurement (Finanzinstrumente: Bilanzierung und Bewertung)
 keine
 
 IPSAS 28 bis 30 haben IPSAS 15 ersetzt.
+IPSAS 29 wurde ersetzt durch IPSAS 41.
 
 IPSAS 30
 
@@ -1470,8 +1462,7 @@ IPSAS 28 bis 30 haben IPSAS 15 ersetzt.
 
 IPSAS 31
 
-Intangible Assets
-Vermögenswerte)
+Intangible Assets (immaterielle Vermögenswerte)
 
 2017
 
@@ -1488,8 +1479,10 @@ keine
 
 IPSAS 33
 
-First-time Adoption of Accrual Basis IPSASs (erstmalige Anwendung
-der auf periodengerechter Abgrenzung basierenden IPSAS)
+First-time Adoption of Accrual Basis
+IPSASs (erstmalige Anwendung der
+auf periodengerechter Abgrenzung
+basierenden IPSAS)
 
 2017
 
@@ -1502,19 +1495,6 @@ Separate Financial Statements (Einzelabschlüsse)
 2016
 
 keine
-
-IPSAS 35
-
-Consolidated Financial Statements
-(Konzernabschlüsse)
-
-2017
-
-Abweichung zu IPSAS 35.20: Die zu IPSAS 35 hat IPSAS 6 teilweise ersetzt.
-konsolidierenden Einheiten werden nach Ein Ausschluss von der Konsolidierung kann
-dem Control-Principle gemäss IPSAS beispielsweise angezeigt sein, wenn der Einbe-
-
-(immaterielle
 
 IPSAS 34 hat IPSAS 6 teilweise ersetzt.
 
@@ -1533,17 +1513,31 @@ Stand 3)
 Abweichung
 
 Erklärung
-
-festgelegt, der Regierungsrat kann aber zug infolge immenser Grössenunterschiede die
-einzelne Einheiten von der Konsolidie- Transparenz der konsolidierten Rechnung in
-rung ausschliessen.
+IPSAS 35 hat IPSAS 6 teilweise ersetzt.
+Ein Ausschluss von der Konsolidierung kann
+beispielsweise angezeigt sein, wenn der Einbezug infolge immenser Grössenunterschiede die
+Transparenz der konsolidierten Rechnung in
 Frage stellen würde (mögliches Beispiel: Basler
 Kantonalbank).
 
+IPSAS 35
+
+Consolidated Financial Statements
+(Konzernabschlüsse)
+
+2017
+
+Abweichung zu IPSAS 35.20: Die zu
+konsolidierenden Einheiten werden nach
+dem Control-Principle gemäss IPSAS
+festgelegt, der Regierungsrat kann aber
+einzelne Einheiten von der Konsolidierung ausschliessen.
+
 IPSAS 36
 
-Investements in Associates and
-Joint Ventures (Anteile an assoziierten Unternehmen und Gemeinschaftsunternehmen [Joint Ventures])
+Investements in Associates and Joint
+Ventures (Anteile an assoziierten
+Unternehmen und Gemeinschaftsunternehmen [Joint Ventures])
 
 2017
 
@@ -1565,21 +1559,18 @@ IPSAS 37 hat IPSAS 8 teilweise ersetzt.
 
 IPSAS 38
 
-Disclosure of Interests in Other
-Entities (Angaben zu Beteiligungen
-an anderen Unternehmungen)
+Disclosure of Interests in Other Entities (Angaben zu Beteiligungen an
+anderen Unternehmungen)
 
 2016
 
 keine
 
 IPSAS 38 hat IPSAS 6 bis 8 teilweise ersetzt.
-IPSAS 39 hat IPSAS 25 ersetzt. Die Pensionskasse (PKBS) legt eine Swiss GAAP FERkonforme Rechnung vor. Die Zahlen in der
-Bilanz des Kantons stimmen somit mit den
-Zahlen der Pensionskasse überein, da beide in
-diesem Bereich Swiss GAAP FER anwenden
-(die gleiche Über- oder Unterdeckung wird
-kommuniziert).
+IPSAS 39 hat IPSAS 25 ersetzt. Die Pensionskasse (PKBS) legt eine Swiss GAAP FER-konforme Rechnung vor. Die Zahlen in der Bilanz
+des Kantons stimmen somit mit den Zahlen der
+Pensionskasse überein, da beide in diesem Bereich Swiss GAAP FER anwenden (die gleiche
+Über- oder Unterdeckung wird kommuniziert).
 Es werden keine Rückstellungen auf Basis von
 dynamischen Berechnungen vorgenommen, da
 der Aufwand den Nutzen nicht rechtfertigt.
@@ -1592,13 +1583,13 @@ Arbeitnehmer)
 2016
 
 IPSAS 39 wird nicht angewendet. Die
-Abbildung der Personalvorsorgeverpflichtungen erfolgt gemäss Swiss GAAP FER 16. Die anwartschaftlichen
+Abbildung der Personalvorsorgeverpflichtungen erfolgt gemäss Swiss
+GAAP FER 16. Die anwartschaftlichen
 Dienstaltersgeschenke werden nach statischer Methode ermittelt.
 
 IPSAS 40
 
-Public Sector Combinations (Zusammenschlüsse im öffentlichen
-Sektor)
+Public Sector Combinations (Zusammenschlüsse im öffentlichen Sektor)
 
 2017
 
@@ -1614,17 +1605,33 @@ Standard
 
 Bezeichnung 2)
 
-Swiss GAAP FER 16
-
-Vorsorgeverpflichtungen
-
 Stand 3)
-2010
 
 Abweichung
 
 Erklärung
+IPSAS 41 hat IPSAS 29 ersetzt.
 
+IPSAS 41
+
+Financial Instruments (Finanzinstrumente)
+
+2021
+
+Swiss
+GAAP FER
+16
+
+Vorsorgeverpflichtungen
+
+2010
+
+Die unter IPSAS 41 fallenden Bilanzpositionen
+des Finanzvermögens werden zum VerkehrsAbweichung zu IPSAS 41: Die Bewer- wert, diejenigen des Verwaltungsvermögens
+tungsgrundsätze richten sich nach dem Fi- zum Anschaffungswert abzüglich Abschreibunnanzhaushaltgesetz.
+gen oder – wenn tiefer liegend – zum Verkehrswert bewertet. Bei einigen Bilanzpositionen gibt
+IPSAS 41 eine andere Bewertungsmethode vor,
+was zu Abweichungen zum Finanzhaushaltgesetz führen würde.
 keine
 
 7
