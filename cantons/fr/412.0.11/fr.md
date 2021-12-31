@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "fr"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/6840/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/7113/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'enseignement secondaire supérieur
 
 (RESS)
 
-du 26.05.2021 (version entrée en vigueur le 01.08.2021)
+du 26.05.2021 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -634,7 +634,7 @@ Arrête:
 
 <sup>2</sup> D'autres données personnelles des élèves peuvent être traitées, avec l'accord de la DICS, à des fins statistiques ou de recherches scientifiques. Ces données sont rendues anonymes.
 
-<sup>3</sup> Le catalogue des données est soumis pour ratification à l'Autorité cantonale de la transparence et de la protection des données.
+<sup>3</sup> Le catalogue des données est soumis pour ratification à l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 
 ###### Art. 69 Responsables du traitement des données
 
@@ -1167,9 +1167,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 26.05.2021 | Acte | acte de base | 01.08.2021 | 2021_056 |
+| 31.01.2022 | Art. 68 al. 3 | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 68 al. 3 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
