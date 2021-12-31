@@ -1,29 +1,29 @@
 ---
 jurisdiction: "TG"
 number: "836.41"
-title: "Verordnung des Regierungsrates zum Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten"
+title: "Alimentenhilfeverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.41/versions/606/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.41/versions/2288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18484"
 format: "lexwork"
 ---
 
 836.41
 
-Verordnung des Regierungsrates zum Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten
+Alimentenhilfeverordnung \*
 
-(Alimentenhilfeverordnung, AliV)
+(AliV)
 
-vom 18.09.2007 (Stand 01.01.2013)
+vom 18.09.2007 (Stand 01.01.2022)
 
 # 1. Allgemeines
 
 ###### § 1 Organisation
 
-<sup>1</sup> Die Politischen Gemeinden weisen die funktionelle Zuständigkeit für die Alimentenhilfe in einem Gemeindeerlass einer bestimmten Verwaltungsabteilung zu.
+<sup>1</sup> Die Politischen Gemeinden weisen die Zuständigkeit für die Alimentenhilfe in einem Gemeindeerlass einer Fachstelle zu. \*
 
-<sup>2</sup> Sie können auch private Organisationen mit der Durchführung betrauen. Die Entscheidkompetenz bleibt bei der Gemeinde.
+<sup>2</sup> Sie können private Organisationen mit der Durchführung betrauen. Die Entscheidkompetenz bleibt bei der Gemeinde. \*
 
 ###### § 2 Mitwirkung
 
@@ -39,38 +39,34 @@ vom 18.09.2007 (Stand 01.01.2013)
 
 # 2. Inkassohilfe
 
-###### § 4 Gesuch um Inkassohilfe
+###### § 4 Inkassohilfe \*
 
-<sup>1</sup> Inkassohilfe können Personen, denen gerichtlich oder vertraglich festgesetzte familienrechtliche Unterhaltsbeiträge zustehen, bei der Wohnsitzgemeinde geltend machen.
+<sup>1</sup> Zur Geltendmachung von Unterhaltsansprüchen ist bei der Wohnsitzgemeinde ein Gesuch einzureichen. \*
 
-<sup>2</sup> Dem Gesuch um Inkassohilfe sind beizulegen:
+<sup>2</sup> Zur Geltendmachung von Unterhaltsansprüchen im Ausland ist von der zuständigen Gemeinde das bei ihr eingegangene, vollständige Gesuch beim Departement für Finanzen und Soziales einzureichen. \*
 
-- 1. Unterhaltstitel;
-- 2. Vollmacht;
-- 3. Adresse der unterhaltsverpflichteten Person und ihres Arbeitgebers, soweit bekannt;
-- 4. Aufstellung über die ausstehenden Unterhaltsbeiträge.
+<sup>3</sup> Es finden die Bestimmungen der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (InkHV)[^1] Anwendung. \*
 
-###### § 5 Schuldner im Ausland
-
-<sup>1</sup> Zur Geltendmachung von Unterhaltsansprüchen im Ausland ist beim Departement für Finanzen und Soziales ein Gesuch einzureichen.
+###### § 5 \* …
 
 # 3. Alimentenbevorschussung
 
-###### § 6 \* Gegenstand
-
-<sup>1</sup> Für Unterhaltsbeiträge, die nicht rechtzeitig eingehen, kann zu Gunsten minderjähriger Kinder bei der Gemeinde ein Gesuch um Bevorschussung gestellt werden.
+###### § 6 \* …
 
 ###### § 7 Gesuch um Bevorschussung
 
 <sup>1</sup> Dem Gesuch um Bevorschussung von Kinderalimenten sind beizulegen:
 
-- 1. Unterhaltstitel;
-- 2. Adresse der unterhaltsverpflichteten Person und ihres Arbeitgebers, soweit bekannt;
-- 3. Aufstellung über die ausstehenden Unterhaltsbeiträge;
-- 4. Ausweis über Einkommen und Vermögen des anspruchsberechtigten Kindes, des Elternteils, bei dem das Kind wohnt, sowie des Stiefelternteils oder des Lebenspartners oder der Lebenspartnerin in Wohngemeinschaft;
-- 5. Erklärung des Gesuchstellers oder der Gesuchstellerin, wonach er oder sie den Anspruch auf Kinderalimente in Höhe der ausgerichteten Vorschüsse an die zuständige Behörde abtritt;
-- 6. Ermächtigung, richterliche Massnahmen nach Artikel 291/292 des Schweizerischen Zivilgesetzbuches (ZGB)[^1] zu beantragen;
-- 7. Erklärung des Gesuchstellers oder der Gesuchstellerin, eine Veränderung der finanziellen Verhältnisse umgehend zu melden.
+- 1. \* die Personalien der berechtigten Person
+- 2. \* der Unterhaltstitel
+- 3. \* eine Aufstellung der ausstehenden Unterhaltsbeiträge
+- 4. \* die Personalien der verpflichteten Person
+- 5. \* die Adresse der verpflichteten Person und ihres Arbeitgebers
+- 6. \* Ausweis über Einkommen und Vermögen des anspruchsberechtigten Kindes, des Elternteils, bei dem das Kind wohnt, sowie des Stiefelternteils oder des Lebenspartners oder der Lebenspartnerin in Wohngemeinschaft
+- 7. \* Erklärung des Gesuchstellers oder der Gesuchstellerin, wonach er oder sie den Anspruch auf Kinderalimente in Höhe der ausgerichteten Vorschüsse an die zuständige Behörde abtritt
+- 8 \* Ermächtigung, richterliche Massnahmen nach Art. 291 und Art. 292 des Schweizerischen Zivilgesetzbuches (ZGB)[^2] zu beantragen
+- 9 \* Erklärung des Gesuchstellers oder der Gesuchstellerin, eine Veränderung der finanziellen Verhältnisse umgehend zu melden
+- 10 \* Datum und Unterschrift
 
 ###### § 8 Anrechenbare Einnahmen
 
@@ -78,9 +74,9 @@ vom 18.09.2007 (Stand 01.01.2013)
 
 <sup>2</sup> Als Einnahmen sind anzurechnen:
 
-- 1. Erwerbseinkünfte in Geld und Naturalien abzüglich eines Freibetrages von monatlich Fr. 400.– beziehungsweise Fr. 4 800.– pro Jahr und Haushalt;
+- 1. \* Erwerbseinkünfte in Geld und Naturalien abzüglich eines Freibetrages von monatlich Fr. 400 pro Haushalt;
 - 2. Einkünfte aus beweglichem oder unbeweglichem Vermögen;
-- 3. 1/15 des Reinvermögens, soweit es bei Alleinstehenden Fr. 25 000.–, bei Ehepaaren Fr. 40 000.– und bei Kindern Fr. 15 000.– übersteigt. Gehört dem Bezüger oder der Bezügerin oder einer Person, die in die Berechnung der Bevorschussung eingeschlossen ist, eine Liegenschaft, die mindestens von einem von ihnen bewohnt wird, so ist nur der Fr. 112 500.– übersteigende Wert der Liegenschaft beim Vermögen zu berücksichtigen.
+- 3. \* 1/15 des Reinvermögens, soweit es bei Alleinstehenden Fr. 25'000, bei Ehepaaren Fr. 40'000 und bei Kindern Fr. 15'000 übersteigt. Gehört dem Bezüger oder der Bezügerin oder einer Person, die in die Berechnung der Bevorschussung eingeschlossen ist, eine Liegenschaft, die mindestens von einem von ihnen bewohnt wird, so ist nur der Fr. 112'500 übersteigende Wert der Liegenschaft beim Vermögen zu berücksichtigen.
 - 4. Renten, Pensionen und andere wiederkehrende Leistungen, einschliesslich der Renten der AHV sowie der IV;
 - 5. Leistungen aus Verpfründungsvertrag und ähnlichen Vereinbarungen;
 - 6. Familienzulagen;
@@ -90,7 +86,7 @@ vom 18.09.2007 (Stand 01.01.2013)
 
 ###### § 9 Anerkannte Ausgaben
 
-<sup>1</sup> Massgebend für die Berechnung der anerkannten Ausgaben ist der Stand im Zeitpunkt der Einreichung des Gesuchs. Enthält diese Verordnung oder das Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^2] sowie dessen Ausführungsbestimmungen keine Regelung betreffend Höhe der anerkannten Ausgaben, so gelten die Richtwerte gemäss Wegleitung zur Steuererklärung des Kantons Thurgau.
+<sup>1</sup> Massgebend für die Berechnung der anerkannten Ausgaben ist der Stand im Zeitpunkt der Einreichung des Gesuchs. Enthält diese Verordnung oder das Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^3] sowie dessen Ausführungsbestimmungen keine Regelung betreffend Höhe der anerkannten Ausgaben, so gelten die Richtwerte gemäss Wegleitung zur Steuererklärung des Kantons Thurgau.
 
 <sup>2</sup> Als Ausgaben werden anerkannt:
 
@@ -114,7 +110,7 @@ vom 18.09.2007 (Stand 01.01.2013)
 
 <sup>1</sup> Lebt der nicht finanziell unterhaltsverpflichtete Elternteil länger als ein Jahr mit einem Partner oder einer Partnerin in Wohngemeinschaft, wird eine Lebensgemeinschaft vermutet und Einkommens- und Vermögensverhältnisse des Partners oder der Partnerin werden bei der Anspruchsberechnung mitberücksichtigt.
 
-<sup>2</sup> Die Vermutung gemäss Absatz 1 fällt weg, wenn geeignete Nachweise für das Nichtbestehen der Lebensgemeinschaft beigebracht werden können.
+<sup>2</sup> Die Vermutung gemäss Abs. 1 fällt weg, wenn geeignete Nachweise für das Nichtbestehen der Lebensgemeinschaft beigebracht werden können.
 
 ###### § 12 Auszahlung
 
@@ -126,29 +122,11 @@ vom 18.09.2007 (Stand 01.01.2013)
 
 <sup>1</sup> Erfolgt der Wohnsitzwechsel nach dem 15. des Monats, so bevorschusst die bisher zuständige Gemeinde den Unterhaltsbeitrag für den nächsten Monat.
 
-###### § 14 Ausschluss der Bevorschussung
+###### § 14–15 \* …
 
-<sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn
+# 4. … \*
 
-- 1. die anrechenbaren Einnahmen beziehungsweise der Anteil aus dem Reinvermögen des Kindes seine anerkannten Ausgaben decken;
-- 2. der Unterhalt des Kindes anderweitig vertraglich oder durch Urteil gesichert ist;
-- 3. infolge dauernder Fremdplatzierung des Kindes beide Elternteile gerichtlich oder vertraglich zu Unterhaltsbeiträgen verpflichtet sind.
-
-###### § 15 Rückerstattung
-
-<sup>1</sup> Beerbt das Kind den Alimentenschuldner oder die Alimentenschuldnerin, so hat es im Rahmen der Begünstigung die Vorschüsse zurückzuerstatten, auch wenn die Alimentenforderung verjährt ist.
-
-<sup>2</sup> Zu Unrecht bezogene Bevorschussungen sind samt 4 % Zins zurückzuerstatten, auch wenn der unberechtigte Bezug nicht absichtlich geschehen ist.
-
-# 4. Übergangs- und Schlussbestimmungen
-
-###### § 16 Aufhebung bisherigen Rechtes
-
-<sup>1</sup> Die §§ 14 bis 19 der Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe (Sozialhilfeverordnung) vom 15. Oktober 1985 werden aufgehoben.
-
-###### § 17 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2008 in Kraft.
+###### § 16–17 \* …
 
 ABl. 38/2007
 
@@ -157,7 +135,38 @@ ABl. 38/2007
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 18.09.2007 | 01.01.2008 | Erstfassung | ABl. 38/2007 |
+| Erlasstitel | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 1 Abs. 1 | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 1 Abs. 2 | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 4 | 09.11.2021 | 01.01.2022 | Titel geändert | 45/2021 |
+| § 4 Abs. 1 | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 4 Abs. 2 | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 4 Abs. 2, 1. | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| § 4 Abs. 2, 2. | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| § 4 Abs. 2, 3. | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| § 4 Abs. 2, 4. | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| § 4 Abs. 3 | 09.11.2021 | 01.01.2022 | eingefügt | 45/2021 |
+| § 5 | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
 | § 6 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 6 | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| § 7 Abs. 1, 1. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 7 Abs. 1, 2. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 7 Abs. 1, 3. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 7 Abs. 1, 4. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 7 Abs. 1, 5. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 7 Abs. 1, 6. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 7 Abs. 1, 7. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 7 Abs. 1, 8 | 09.11.2021 | 01.01.2022 | eingefügt | 45/2021 |
+| § 7 Abs. 1, 9 | 09.11.2021 | 01.01.2022 | eingefügt | 45/2021 |
+| § 7 Abs. 1, 10 | 09.11.2021 | 01.01.2022 | eingefügt | 45/2021 |
+| § 8 Abs. 2, 1. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 8 Abs. 2, 3. | 09.11.2021 | 01.01.2022 | geändert | 45/2021 |
+| § 14 | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| § 15 | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| Titel 4. | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| § 16 | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
+| § 17 | 09.11.2021 | 01.01.2022 | aufgehoben | 45/2021 |
 
-[^1]: SR 210
-[^2]: SR 831.30
+[^1]: SR 211.214.32
+[^2]: SR 210
+[^3]: SR 831.30
