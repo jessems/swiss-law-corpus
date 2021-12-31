@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Direktion für Inneres und Justiz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/202057/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22724"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Direktion für Inneres und
 Justiz * (DelDV DIJ)
-vom 31.03.2006 (Stand 01.01.2020)
+vom 31.03.2006 (Stand 01.01.2022)
 
 Die Justiz-, Gemeinde- und Kirchendirektion des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
@@ -36,17 +36,16 @@ Art. 2
 
 Begründung, Beendigung der Arbeitsverhältnisse in der Zentralverwaltung
 1
-Für die Begründung und die Beendigung der Arbeitsverhältnisse von Mitarbeiterinnen und Mitarbeitern des Generalsekretariats und der Ämter der Zentralverwaltung sind unter Vorbehalt von Absatz 2 die Generalsekretärin oder der
-Generalsekretär bzw. die jeweilige Amtsvorsteherin oder der jeweilige Amtsvorsteher zuständig. *
+Für die Begründung und die Beendigung der Arbeitsverhältnisse von Mitarbeiterinnen und Mitarbeitern des Generalsekretariats (GS DIJ) und der Ämter der
+Zentralverwaltung sind unter Vorbehalt von Absatz 2 die Generalsekretärin
+oder der Generalsekretär bzw. die jeweilige Amtsvorsteherin oder der jeweilige Amtsvorsteher zuständig. *
 2
 
 Für die Begründung und die Beendigung der Arbeitsverhältnisse von folgenden Mitarbeiterinnen und Mitarbeitern muss vorgängig die Zustimmung der Direktorin oder des Direktors eingeholt werden:
-a*
+a * stellvertretende Generalsekretärinnen und Generalsekretäre,
 b
-1)
-
-stellvertretende Generalsekretärinnen und Generalsekretäre,
 Amtsvorsteher-Stellvertreterinnen und -Stellvertreter,
+1)
 
 BSG 153.01
 BSG 153.011.1
@@ -65,7 +64,8 @@ Abteilungsvorsteherinnen und Abteilungsvorsteher,
 d–f * …
 3
 Die Festlegung des Anfangsgehalts gemäss Artikel 38 Absatz 1 PV erfolgt im
-Einvernehmen mit dem Amt für Dienstleistungen und Ressourcen. Bei Meinungsverschiedenheiten entscheidet die Direktorin oder der Direktor endgültig. *
+Einvernehmen mit dem GS DIJ. Bei Meinungsverschiedenheiten entscheidet
+die Direktorin oder der Direktor endgültig. *
 Art. 3 *
 
 …
@@ -76,9 +76,7 @@ Personalrechtliche Bewilligungen
 Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen
 folgt der Zuständigkeit für die Begründung und die Beendigung von Arbeitsverhältnissen gemäss Artikel 2, jedoch bei den in Artikel 2 Absatz 2 genannten
 Personen ohne vorgängige Zustimmung der Direktorin oder des Direktors: *
-a*
-
-Festlegung des Orts der tatsächlichen Erbringung der Arbeitsleistung (Art.
+a * Festlegung des Orts der tatsächlichen Erbringung der Arbeitsleistung (Art.
 8 Abs. 2 PV),
 b* …
 c
@@ -94,11 +92,10 @@ Besuch von externen Weiterbildungsveranstaltungen.
 2–5
 …*
 Art. 5
-Mitwirkung der Finanzdirektion und des Personalamtes
+Mitwirkung der Finanzdirektion und des Personalamts *
 1
 Wo die Mitwirkung der Finanzdirektion oder des Personalamts erforderlich ist,
-stellt das Amt für Dienstleistungen und Ressourcen den Verkehr mit diesen
-Stellen sicher. *
+stellt das GS DIJ den Verkehr mit diesen Stellen sicher. *
 
 3 Ausgabenbefugnisse
 Art. 6
@@ -106,24 +103,21 @@ Ausgabenbefugnisse in der Zentralverwaltung
 1
 Die Generalsekretärin oder der Generalsekretär bzw. die Vorsteherinnen und
 Vorsteher der Ämter der Zentralverwaltung haben im Einzelfall folgende Ausgabenbefugnisse: *
-a*
-
-neue einmalige Ausgaben bis 200 000 Franken,
+a * neue einmalige Ausgaben bis 200 000 Franken,
+b
+neue wiederkehrende Ausgaben bis 50 000 Franken,
+c * gebundene einmalige Ausgaben bis 500 000 Franken,
 
 3
 
 152.221.131.1
 
-b
-c*
 d
-
-neue wiederkehrende Ausgaben bis 50 000 Franken,
-gebundene einmalige Ausgaben bis 500 000 Franken,
-gebundene wiederkehrende Ausgaben bis 100 000 Franken.
 2–3
-…*
 4
+
+gebundene wiederkehrende Ausgaben bis 100 000 Franken.
+…*
 
 Im Übrigen gelten die Bestimmungen von Artikel 140 Absatz 1 FLV.
 
@@ -133,10 +127,10 @@ Art. 7 *
 
 Art. 8
 
-Ausgabenbefugnisse in der kantonalen Beobachtungsstation Bolligen
+Ausgabenbefugnisse in der Kantonalen Beobachtungsstation Bolligen *
 1
-Die Direktorin bzw. der Direktor der kantonalen Beobachtungsstation Bolligen
-hat folgende Ausgabenbefugnisse:
+Die Direktorin bzw. der Direktor der Kantonalen Beobachtungsstation Bolligen
+hat folgende Ausgabenbefugnisse: *
 a
 b
 
@@ -207,6 +201,12 @@ Beschluss
 20.11.2019
 20.11.2019
 20.11.2019
+09.12.2021
+09.12.2021
+09.12.2021
+09.12.2021
+09.12.2021
+09.12.2021
 
 Inkrafttreten
 01.07.2006
@@ -244,6 +244,12 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -281,6 +287,12 @@ Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1, a
 Art. 6 Abs. 1, c
+Art. 2 Abs. 1
+Art. 2 Abs. 3
+Art. 5
+Art. 5 Abs. 1
+Art. 8
+Art. 8 Abs. 1
 
 Änderung
 Erstfassung
@@ -317,6 +329,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -355,6 +373,12 @@ BAG-Fundstelle
 19-075
 19-075
 19-075
+21-120
+21-120
+21-120
+21-120
+21-120
+21-120
 
 5
 
@@ -369,10 +393,12 @@ Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 2 Abs. 1
+Art. 2 Abs. 1
 Art. 2 Abs. 2, a
 Art. 2 Abs. 2, d
 Art. 2 Abs. 2, e
 Art. 2 Abs. 2, f
+Art. 2 Abs. 3
 Art. 2 Abs. 3
 Art. 3
 Art. 4 Abs. 1
@@ -389,6 +415,8 @@ Art. 4 Abs. 2
 Art. 4 Abs. 3
 Art. 4 Abs. 4
 Art. 4 Abs. 5
+Art. 5
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1, a
@@ -396,6 +424,8 @@ Art. 6 Abs. 1, c
 Art. 6 Abs. 2
 Art. 6 Abs. 3
 Art. 7
+Art. 8
+Art. 8 Abs. 1
 Art. 9 Abs. 1
 
 Beschluss
@@ -406,11 +436,13 @@ Beschluss
 12.10.2011
 20.11.2019
 20.11.2019
+09.12.2021
 28.11.2011
 12.12.2017
 28.11.2011
 28.11.2011
 20.11.2019
+09.12.2021
 12.10.2011
 06.10.2009
 12.10.2011
@@ -426,13 +458,17 @@ Beschluss
 12.10.2011
 06.10.2009
 12.10.2011
+09.12.2021
 20.11.2019
+09.12.2021
 20.11.2019
 20.11.2019
 20.11.2019
 12.12.2017
 03.12.2014
 12.10.2011
+09.12.2021
+09.12.2021
 12.12.2017
 
 Inkrafttreten
@@ -443,11 +479,13 @@ Inkrafttreten
 01.01.2012
 01.01.2020
 01.01.2020
+01.01.2022
 01.01.2012
 01.01.2018
 01.01.2012
 01.01.2012
 01.01.2020
+01.01.2022
 01.01.2012
 01.01.2010
 01.01.2012
@@ -463,13 +501,17 @@ Inkrafttreten
 01.01.2012
 01.01.2010
 01.01.2012
+01.01.2022
 01.01.2020
+01.01.2022
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2018
 01.01.2015
 01.01.2012
+01.01.2022
+01.01.2022
 01.01.2018
 
 Änderung
@@ -481,13 +523,10 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -495,18 +534,27 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -517,11 +565,13 @@ BAG-Fundstelle
 11-112
 19-075
 19-075
+21-120
 12-4
 17-074
 12-4
 12-4
 19-075
+21-120
 11-112
 09-114
 11-112
@@ -537,11 +587,19 @@ BAG-Fundstelle
 11-112
 09-114
 11-112
+21-120
 19-075
+21-120
 19-075
 19-075
 19-075
 17-074
 15-3
 11-112
+21-120
+21-120
 17-074
+
+152.221.131.1
+
+6
