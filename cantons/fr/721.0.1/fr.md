@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "721.0.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/31854/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6541"
 format: "pdf"
 ---
 
 721.0.1
 Loi sur la protection de la nature et du paysage (LPNat)
-du 12.09.2012 (version entrée en vigueur le 01.07.2015)
+du 12.09.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 78 de la Constitution fédérale du 18 avril 1999;
@@ -424,7 +424,6 @@ Compensation écologique sur les surfaces agricoles
 1
 La compensation écologique sur les surfaces agricoles complète les mesures
 prises en vue de l'obtention des paiements directs et des contributions écologiques prévus par la législation sur l'agriculture.
-
 9
 
 721.0.1
@@ -948,13 +947,13 @@ l'article 24a let. b LPN.
 3
 Le Conseil d'Etat définit les contraventions cantonales dans les domaines
 qui ne sont pas déjà visés par le droit fédéral.
+4
+Les infractions aux dispositions de la présente loi et à celles de sa réglementation d'exécution que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
 Art. 58
 Procédure et exécution
 1
 La poursuite et le jugement des infractions en matière de protection de la
-nature et du paysage ont lieu conformément à la loi sur la justice. Toutefois,
-pour les contraventions définies par le Conseil d'Etat, les dispositions des articles 54a et suivants de la loi du 14 novembre 1996 sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes relatifs à la
-procédure d'amendes d'ordre s'appliquent par analogie.
+nature et du paysage ont lieu conformément à la loi sur la justice. La législa tion cantonale et fédérale sur les amendes d'ordre demeure réservée.
 20
 
 721.0.1
@@ -1049,15 +1048,21 @@ Elément touché
 12.09.2012
 19.12.2014
 30.03.2018
+06.10.2021
+06.10.2021
 
 Acte
 Art. 58
 Art. 20
+Art. 57 al. 4
+Art. 58 al. 1
 
 Type de
 modification
 acte de base
 modifié
+modifié
+introduit
 modifié
 
 Entrée en
@@ -1065,6 +1070,8 @@ vigueur
 01.01.2014
 01.07.2015
 01.01.2014
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1072,33 +1079,45 @@ Entrée en
 vigueur
 01.01.2014
 01.01.2014
+01.01.2022
 01.07.2015
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2012_084 / 2012_084a
 2014_103
 2012_084a
+2021_120
+2021_120
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 20
+Art. 57 al. 4
 Art. 58
+Art. 58 al. 1
 
 Type de
 modification
 acte de base
+modifié
+introduit
 modifié
 modifié
 
 Adoption
 12.09.2012
 30.03.2018
+06.10.2021
 19.12.2014
+06.10.2021
 
 23
 
 2012_084 / 2012_084a
 2012_084a
+2021_120
 2014_103
+2021_120

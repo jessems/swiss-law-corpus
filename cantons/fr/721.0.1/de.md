@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "721.0.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/31854/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6541"
 format: "pdf"
 ---
 
 721.0.1
 Gesetz über den Natur- und Landschaftsschutz (NatG)
-vom 12.09.2012 (Fassung in Kraft getreten am 01.07.2015)
+vom 12.09.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 78 der Bundesverfassung vom 18. April 1999;
@@ -42,7 +42,6 @@ c) das heimatliche Landschaftsbild zu schonen und die Geotope zu bewahren;
 d) die Bestrebungen von Privatpersonen sowie von interessierten Kreisen
 und Organisationen im Bereich des Natur- und Landschaftsschutzes zu
 unterstützen;
-
 1
 
 721.0.1
@@ -926,12 +925,13 @@ und zum Artenschutz gestützt auf Artikel 24a Bst. b NHG als strafbar erklärt
 wird.
 3
 Der Staatsrat definiert auf kantonaler Ebene Rechtsverletzungen für Bereiche, die vom Bundesrecht nicht abgedeckt werden.
+4
+Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 Art. 58
 Verfahren und Vollstreckung
 1
 Zuwiderhandlungen im Bereich des Natur- und Landschaftsschutzes werden
-nach dem Justizgesetz verfolgt und beurteilt. Für die vom Staatsrat bestimmten Übertretungen gelten hingegen die Bestimmungen von Artikel 54a ff. des
-Gesetzes vom 14. November 1996 über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume über das Ordnungsbussenverfahren sinngemäss.
+nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 2
 Die vollstreckbaren Entscheide werden von Amtes wegen der kantonalen
 oder kommunalen Behörde mitgeteilt, die die Schutzmassnahme verfügt hat;
@@ -1006,51 +1006,71 @@ Beschluss
 12.09.2012
 19.12.2014
 30.03.2018
+06.10.2021
+06.10.2021
 
 Berührtes Element
 Erlass
 Art. 58
 Art. 20
+Art. 57 Abs. 4
+Art. 58 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+eingefügt
+geändert
 
 Inkrafttreten
 01.01.2014
 01.07.2015
 01.01.2014
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2012_084 / 2012_084a
 2014_103
 2012_084a
+2021_120
+2021_120
 
 Inkrafttreten
 01.01.2014
 01.01.2014
+01.01.2022
 01.07.2015
+01.01.2022
 
 Quelle (ASF seit 2002)
 2012_084 / 2012_084a
 2012_084a
+2021_120
 2014_103
+2021_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 20
+Art. 57 Abs. 4
 Art. 58
+Art. 58 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 geändert
 geändert
 
 Beschluss
 12.09.2012
 30.03.2018
+06.10.2021
 19.12.2014
+06.10.2021
 
 23
