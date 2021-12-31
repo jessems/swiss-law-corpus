@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.31"
 title: "Verordnung über Massnahmen zur Eindämmung der Ausbreitung des Coronavirus an den Schulen"
 lang: "de"
-version: "2021-08-17"
-source: "https://www.lexfind.ch/tolv/208220/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33573"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 821.40.31
 Verordnung über Massnahmen zur Eindämmung der
 Ausbreitung des Coronavirus an den Schulen
-vom 17.08.2021 (Fassung in Kraft getreten am 17.08.2021)
+vom 17.08.2021 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
 gestützt auf die Verordnung des Bundes vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie (COVID-19-Verordnung besondere Lage);
 gestützt auf das Gesundheitsgesetz vom 16. November 1999 (GesG);
-In Erwägung:
+in Erwägung:
 Um einer erneuten Welle von Coronavirus-Infektionen in den kommenden
 Monaten vorzugreifen und den Präsenzunterricht weitestgehend aufrechtzuerhalten, damit die Schülerinnen und Schüler erfolgreich lernen können, werden an den Schulen präventive Massnahmen ergriffen. Insbesondere sollen
 auf Anregung des Bundesamtes für Gesundheit wiederholte Massentests
@@ -29,9 +29,11 @@ beschliesst:
 Art. 1
 Ziel und Gegenstand
 1
-Diese Verordnung legt Massnahmen zum Schutz der Gesundheit sowie organisatorische Massnahmen für die Schulen der obligatorischen Schule und
-der allgemeinbildenden und berufsbildenden Schulen der Sekundarstufe 2
-fest, um eine Ausbreitung des Coronavirus zu verhindern und den Präsenzunterricht sowie die kulturellen und sportlichen Aktivitäten weitestgehend aufrechtzuerhalten.
+Diese Verordnung legt sanitarische und organisatorische Massnahmen für
+die Schulen der obligatorischen Schule und der allgemeinbildenden und
+berufsbildenden Schulen der Sekundarstufe 2 (die Schulen) fest, um einer
+Ausbreitung des Coronavirus vorzubeugen und den Präsenzunterricht sowie
+die kulturellen und sportlichen Präsenzaktivitäten weitestgehend aufrechtzuerhalten.
 
 1
 
@@ -39,21 +41,21 @@ fest, um eine Ausbreitung des Coronavirus zu verhindern und den Präsenzunterric
 Art. 2
 Wiederholtes und präventives Testen
 1
-An den Orientierungsschulen werden zur Prävention repetitive Tests durchgeführt. Die Massnahme richtet sich an Schülerinnen und Schüler, an Lehrpersonen, an das pädagogisch-therapeutische Fachpersonal, an das
-administrative, technische und Hauswartungspersonal sowie an alle Personen, die regelmässig an der Schule tätig sind.
+In Absprache mit der Gesundheitsbehörde und auf Beschluss der zuständigen Direktion (EKSD, VWD oder ILFD) können an den Schulen zur Prävention repetitive Tests durchgeführt werden, sofern genügend Material, personelle Ressourcen und Laborkapazitäten vorhanden sind und die damit verbundenen Kosten durch den Bund rückerstattet werden. Wird diese Massnahme ergriffen, so wird sie für die Schülerinnen und Schüler, die Lehrpersonen,
+das pädagogisch-therapeutische Fachpersonal, das administrative, technische
+und Hauswartungspersonal sowie alle Personen, die regelmässig an der Schule tätig sind, durchgeführt. Die Teilnahme an den Tests ist zwar freiwillig,
+wird aber dringend empfohlen, um die Wirksamkeit des Testens zu
+gewährleisten.
 2
-Die wiederholten Tests werden grundsätzlich vom 30. August bis zum 15.
-Oktober 2021 durchgeführt. Sie finden einmal wöchentlich statt. Wenn es die
-sanitarische Situation rechtfertigt, können sie in Absprache mit der Gesundheitsbehörde und auf Beschluss der zuständigen Direktion häufiger erfolgen,
-zeitlich verlängert oder auf andere Schulstufen ausgedehnt werden.
+…
 3
-Bei Schullagern und Studienreisen werden auf allen Schulstufen präventive
-Tests durchgeführt. Die Massnahme gilt für die Schülerinnen und Schüler
-und alle anderen während des Aufenthalts anwesenden Personen. Wird der
-Test verweigert, so wird die Teilnahme am Schullager oder an der Studienreise nicht gestattet.
+Vor kulturellen oder sportlichen Aktivitäten sowie anlässlich von Schullagern und Studienreisen können präventive Tests durchgeführt werden. Die
+Massnahme gilt für die Schülerinnen und Schüler und alle anderen bei der
+Aktivität oder während des Aufenthalts anwesenden Personen. Wird der Test
+verweigert, so wird die Teilnahme am Schullager, an der Studienreise oder an
+der Aktivität nicht gestattet. Die Bestimmungen des Bundes bleiben vorbehalten.
 4
-Obwohl die Tests freiwillig sind, wird dringend empfohlen, wiederholt und
-präventiv zu testen, um die Wirksamkeit der Strategie zu gewährleisten. Vollständig geimpfte Personen oder von der Krankheit Genesene, deren Ansteckungsbestätigung nicht mehr als 190 Tage alt ist, nehmen nicht an den wiederholten und präventiven Tests teil.
+…
 5
 Die zuständige Direktion ist in Zusammenarbeit mit der Gesundheitsbehörde für die Durchführung der wiederholten und präventiven Tests in den Schulen verantwortlich. Der Staatsrat genehmigt das Verfahren, das die Vertraulichkeit und den Schutz der personenbezogenen Daten gewährleisten muss.
 6
@@ -62,27 +64,63 @@ dem Staatsrat einen Zusatzkredit gemäss der Gesetzgebung über den Finanzhausha
 Art. 3
 Tests bei Ausbrüchen
 1
-Bei Infektionen in einer obligatorischen Schule oder in einer allgemeinbildenden und berufsbildenden Schule der Sekundarstufe 2 kann die Gesundheitsbehörde Massentests veranlassen (Kontrolle von Ausbrüchen). Wird der
-Test verweigert oder kann er nicht durchgeführt werden, so kann die Gesundheitsbehörde Quarantänemassnahmen anordnen oder die Pflicht zum Tragen
-einer Gesichtsmaske auf dem Schulgelände beschliessen. Die zuständige Direktion kann ausserdem für die betreffenden Personen für eine Dauer von
-höchstens 10 Tagen Fernunterricht anordnen.
+Bei Infektionen in einer Schule kann die Gesundheitsbehörde Massentests
+veranlassen (Kontrolle von Ausbrüchen). Wenn der Test nicht durchgeführt
+werden kann oder als Ergänzung zum Test, kann die Gesundheitsbehörde
+Quarantänemassnahmen anordnen oder die Pflicht zum Tragen einer Gesichtsmaske auf dem Schulgelände beschliessen.
 
 2
 
 821.40.31
+Wird der Test von einer Schülerin oder einem Schüler bzw. von den Eltern
+verweigert, so kann die Schuldirektion die Schülerin oder den Schüler mit
+dringender Schutzmassnahme für höchstens zehn Tage von der Schule wegweisen. Die minderjährige Schülerin oder der minderjährige Schüler steht in
+diesem Fall unter der Verantwortung ihrer oder seiner Eltern. Die Schülerin
+oder der Schüler kann die Schule wieder besuchen, wenn sie oder er der
+Schuldirektion im Verlauf der zehn Tage ein negatives Testergebnis (PCR
+oder Antigen) vorlegt.
+3
+Mitarbeitende, die sich weigern, sich testen zu lassen, müssen mit Sanktionen rechnen (Verwarnung, Lohnrückbehalt usw.); die Sanktionen müssen
+verhältnismässig sein.
+2
+
 Art. 4
 Gesichtsmaske
 1
 Jede Person, die nicht regelmässig an der Schule tätig ist, muss eine Gesichtsmaske tragen. Die Massnahme gilt auch für geimpfte oder immunisierte
-Personen. Die Schülerinnen und Schüler, die Lernenden und das regulär an
-der Schule tätige Personal sind von dieser Pflicht nicht betroffen.
+Personen.
 2
-Wenn es die sanitarische Situation rechtfertigt, können die zuständigen Direktionen in Absprache mit der Gesundheitsbehörde das Tragen einer Gesichtsmaske in den obligatorischen Schulen und in den Schulen der allgemeinbildenden und beruflichen Sekundarstufe 2 beschliessen. Die Massnahme kann für eine oder mehrere Klassen, eine oder mehrere Schulen, eine Region oder den ganzen Kanton angeordnet werden. Sie kann für die Schülerinnen und Schüler, die Lernenden, das gesamte Personal und alle Mitwirkenden
-gelten, einschliesslich der geimpften oder immunisierten Personen.
+Wenn die sanitarische Situation es rechtfertigt, kann die zuständige Direktion in Absprache mit der Gesundheitsbehörde beschliessen, dass in den Schulen für die erforderliche Dauer eine Gesichtsmaske getragen werden muss.
+Die Massnahme kann für eine oder mehrere Klassen, eine oder mehrere
+Schulen, eine Region oder den ganzen Kanton angeordnet werden. Sie kann
+für die Schülerinnen und Schüler ab der 5H, das gesamte Personal und alle
+Mitwirkenden gelten, einschliesslich der geimpften oder immunisierten Personen. Die Bestimmungen des Bundes bleiben vorbehalten.
 3
+Wird das Tragen einer Gesichtsmaske von einer Schülerin oder einem Schüler bzw. von den Eltern verweigert, so kann die Schuldirektion die Schülerin
+oder den Schüler mit dringender Schutzmassnahme für höchstens zehn Tage
+von der Schule wegweisen. Die minderjährige Schülerin oder der minderjährige Schüler steht in diesem Fall unter der Verantwortung ihrer oder seiner
+Eltern. Nach Ablauf der zehn Tage kann die Schülerin oder der Schüler den
+Unterricht wieder besuchen, wenn sie oder er der Schuldirektion jede Woche
+ein negatives Testergebnis (PCR oder Antigen) vorlegt, solange die Pflicht
+zum Tragen einer Maske in der Schule besteht. Die Beschaffung des negativen Testergebnisses liegt in der Verantwortung der Schülerin bzw. des Schülers bzw. ihrer oder seiner Eltern.
+4
+Wenn die Schülerin oder der Schüler der obligatorischen Schule bzw. ihre
+oder seine Eltern das Tragen der Gesichtsmaske und die Vorlage eines Testergebnisses verweigern, ordnet die zuständige Direktion für die Dauer der
+Maskentragpflicht in der Schule einen verhältnismässigen Fernunterricht an,
+dessen Modalitäten vom zuständigen Unterrichtsamt festgelegt wird.
+
+3
+
+821.40.31
+Mitarbeitende, die sich weigern, eine Gesichtsmaske zu tragen, müssen mit
+Sanktionen rechnen (Verwarnung, Lohnrückbehalt usw.); die Sanktionen
+müssen verhältnismässig sein.
+6
 Bei den von den Gemeinden organisierten Schülertransporten ist das Tragen
 einer Gesichtsmaske für Schülerinnen und Schüler ab 12 Jahren obligatorisch. Den Umständen entsprechend können die Gemeinden das Tragen einer
 Gesichtsmaske auch für jüngere Schülerinnen und Schüler obligatorisch erklären.
+5
+
 Art. 5
 Weitere Massnahmen
 1
@@ -92,70 +130,324 @@ von Artikel 4 der COVID-19-Verordnung besondere Lage des Bundes besteht.
 Die spezifischen Schutzmassnahmen für jede Schulstufe werden in Schutzkonzepten festgelegt, die von den zuständigen Direktionen nach Konsultation
 der Gesundheitsbehörde erarbeitet und verabschiedet werden. In diesen Konzepten werden auch die Verfahren beschrieben, die bei Verdacht auf eine Ansteckung oder bei Diagnose einer Erkrankung zu durchlaufen sind.
 3
-Wenn es die sanitarische Situation erfordert, können die zuständigen Direktionen den Unterricht in einer anderen Form organisieren, beispielsweise indem Klassen aufgeteilt werden, die Vermischung von Gruppen beschränkt
-wird oder auf teilweisen oder vollständigen Fernunterricht umgestellt wird.
-Die Massnahme kann für eine oder mehrere Klassen, eine oder mehrere
-Schulen, eine Region oder den ganzen Kanton angeordnet werden.
+Wenn es die sanitarische Situation erfordert, können die zuständigen Direktionen den Unterricht in einer anderen Form organisieren, beispielsweise indem Klassen aufgeteilt werden, die Durchmischung der Klassen begrenzt
+oder auf teilweisen oder vollständigen Fernunterricht umgestellt wird. Die
+Massnahme kann für eine oder mehrere Klassen, eine oder mehrere Schulen,
+eine Region oder den ganzen Kanton angeordnet werden. Im Falle von Fernunterricht wird ein Notbetreuungsangebot organisiert.
 4
-Die zuständigen Direktionen können auch Schullager und Studienreisen sowie ähnliche Aktivitäten mit Übernachtung verbieten.
+Die zuständigen Direktionen können zudem Schullager und Studienreisen
+sowie ähnliche Aktivitäten mit Übernachtung verbieten.
 Art. 6
 Bereitstellung von Gesichtsmasken und Kostenübernahme
 1
-Die Schülerinnen und Schüler oder ihre Eltern und die Lernenden beschaffen sich die Gesichtsmasken, die als persönliche Gegenstände gelten, auf
-eigene Kosten.
-3
-
-821.40.31
+Die Schülerinnen und Schüler oder ihre Eltern beschaffen sich die Gesichtsmasken, die als persönliche Gegenstände gelten, auf eigene Kosten.
+2
 Ausgenommen davon sind bestimmte besondere Unterrichtssituationen (z.
-B. für Labor- und Werkstattarbeiten), für welche die Gesichtsmasken oder
-anderes Schutzmaterial von der Schule bereitgestellt werden.
+B. Labor- und Werkstattarbeiten), für welche die Gesichtsmasken oder anderes Schutzmaterial von der Schule bereitgestellt werden.
 3
 Werden Gesichtsmasken vorgeschrieben, so werden sie dem Lehrpersonal,
 dem pädagogisch-therapeutischem Personal sowie dem technischen und
 Hauswartungspersonal kostenlos zur Verfügung gestellt.
+
 4
+
+821.40.31
 Die betreffenden Direktionen oder das Amt für Berufsbildung sind dafür
 verantwortlich, die Gesichtsmasken und gegebenenfalls alles andere Schutzmaterial für das Personal und für die besonderen Unterrichtssituationen nach
-Absatz 2 bei den ihnen zugewiesenen Lieferfirmen zu bestellen. Reicht ihr
-Budgetbetrag dafür nicht aus, so beantragen sie dem Staatsrat einen Zusatzkredit gemäss der Gesetzgebung über den Finanzhaushalt des Staates.
-2
+Absatz 2 bei den zugewiesenen Lieferfirmen zu bestellen. Reicht ihr Budgetbetrag dafür nicht aus, so beantragen sie dem Staatsrat einen Zusatzkredit gemäss der Gesetzgebung über den Finanzhaushalt des Staates.
+4
 
 Art. 7
 Geltungsdauer
 1
-Diese Massnahmen gelten bis 31. Dezember 2021. Je nach sanitarischer Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer
-verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben
-vorbehalten.
+Diese Massnahmen gelten bis 30. Juni 2022. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige bundesrechtliche Massnahmen bleiben vorbehalten.
 
-4
+5
 
 821.40.31
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 17.08.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
 
 Berührtes Element
 Erlass
+Ingress
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 2 Abs. 4
+Art. 2 Abs. 5
+Art. 2 Abs. 6
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 4 Abs. 5
+Art. 4 Abs. 6
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 4
+Art. 7 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 17.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
 2021_092
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+
+Inkrafttreten
+17.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_092
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Ingress
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 2 Abs. 4
+Art. 2 Abs. 5
+Art. 2 Abs. 6
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 4 Abs. 5
+Art. 4 Abs. 6
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 17.08.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
 
-5
+6
 
-Inkrafttreten Quelle (ASF seit 2002)
-17.08.2021
-2021_092
+821.40.31
+Berührtes Element
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 4
+Art. 7 Abs. 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+
+7
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
+2021_189
