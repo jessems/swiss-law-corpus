@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "fr"
-version: "2021-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/6826/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/7041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance pour le soutien à la relance du commerce local
 
-du 16.11.2020 (version entrée en vigueur le 01.05.2021)
+du 16.11.2020 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -86,7 +86,7 @@ Arrête:
 
 <sup>1</sup> La gestion et l'exploitation de la plate-forme en ligne utilisée pour la vente des bons d'achat est confiée à un tiers par le biais d'un mandat de prestation.
 
-<sup>2</sup> Sa surveillance relève conjointement du Service de l'agriculture et de la PromFR.
+<sup>2</sup> Sa surveillance relève conjointement de la Direction des institutions, de l'agriculture et des forêts et de la PromFR.
 
 ###### Art. 7 Traitement et transmission des données
 
@@ -110,6 +110,7 @@ Arrête:
 | 20.04.2021 | Art. 5 al. 1 | modifié | 01.05.2021 | 2021_047 |
 | 20.04.2021 | Art. 5 al. 3 | abrogé | 01.05.2021 | 2021_047 |
 | 20.04.2021 | Art. 8 al. 1 | modifié | 01.05.2021 | 2021_047 |
+| 14.12.2021 | Art. 6 al. 2 | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
@@ -118,4 +119,5 @@ Arrête:
 | Acte | acte de base | 16.11.2020 | 24.11.2020 | 2020_158 |
 | Art. 5 al. 1 | modifié | 20.04.2021 | 01.05.2021 | 2021_047 |
 | Art. 5 al. 3 | abrogé | 20.04.2021 | 01.05.2021 | 2021_047 |
+| Art. 6 al. 2 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 8 al. 1 | modifié | 20.04.2021 | 01.05.2021 | 2021_047 |

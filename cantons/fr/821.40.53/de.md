@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "de"
-version: "2021-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/6826/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/7041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels
 
-vom 16.11.2020 (Fassung in Kraft getreten am 01.05.2021)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -86,7 +86,7 @@ beschliesst:
 
 <sup>1</sup> Die Verwaltung und der Betrieb der für den Verkauf der Gutscheine genutzten Online-Plattform werden anhand eines Leistungsauftrags einem Dritten übertragen.
 
-<sup>2</sup> Das Amt für Landwirtschaft und die WIF nehmen gemeinsam die Aufsicht wahr.
+<sup>2</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft und die WIF nehmen gemeinsam die Aufsicht wahr.
 
 ###### Art. 7 Datenbearbeitung und ‑übermittlung
 
@@ -110,6 +110,7 @@ beschliesst:
 | 20.04.2021 | Art. 5 Abs. 1 | geändert | 01.05.2021 | 2021_047 |
 | 20.04.2021 | Art. 5 Abs. 3 | aufgehoben | 01.05.2021 | 2021_047 |
 | 20.04.2021 | Art. 8 Abs. 1 | geändert | 01.05.2021 | 2021_047 |
+| 14.12.2021 | Art. 6 Abs. 2 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -118,4 +119,5 @@ beschliesst:
 | Erlass | Grunderlass | 16.11.2020 | 24.11.2020 | 2020_158 |
 | Art. 5 Abs. 1 | geändert | 20.04.2021 | 01.05.2021 | 2021_047 |
 | Art. 5 Abs. 3 | aufgehoben | 20.04.2021 | 01.05.2021 | 2021_047 |
+| Art. 6 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 8 Abs. 1 | geändert | 20.04.2021 | 01.05.2021 | 2021_047 |
