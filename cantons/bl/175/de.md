@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2012-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175/versions/3066/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175/versions/3900/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verwaltungsverfahrensgesetz Basel-Landschaft \*
 
 (VwVG BL)
 
-Vom 13.06.1988 (Stand 01.01.2012)
+Vom 13.06.1988 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -84,6 +84,8 @@ beschliesst:[^2]
 <sup>4</sup> Gelangt eine Partei rechtzeitig an eine unzuständige Behörde, so gilt die Frist als gewahrt.
 
 <sup>5</sup> Ist eine Partei unverschuldet verhindert gewesen, fristgemäss zu handeln, kann sie innert 10 Tagen seit Wegfall des Hindernisses die Wiederherstellung der Frist verlangen.
+
+<sup>6</sup> Bei elektronischer Einreichung einer Eingabe sowie bei elektronischer Eröffnung einer Verfügung ist für die Wahrung einer Frist der Zeitpunkt massgebend, in dem die Online-Service-Plattform oder eine vom Kanton anerkannte Zustellplattform den Empfang bestätigt. \*
 
 ## 2.2 Pflichten der Behörden vor Erlass einer Verfügung
 
@@ -174,7 +176,21 @@ zu schaffen oder zu erhalten.
 
 <sup>1</sup> Eingaben der Parteien mit rechtlichen Begehren sind schriftlich einzureichen und müssen ein klar umschriebenes Begehren, die Angabe der Tatsachen und Beweismittel, eine Begründung sowie die Unterschrift der Parteien oder ihres Vertreters enthalten.
 
+<sup>1<sup>bis</sup></sup> Solche Eingaben können elektronisch eingereicht werden, wenn die Behörde dies im betreffenden Verfahren anbietet. \*
+
 <sup>2</sup> Die Behörde weist unklare oder unvollständige Eingaben zur Verbesserung zurück. Sie setzt eine kurze Nachfrist und verbindet diese mit der Androhung, nach unbenütztem Fristablauf aufgrund der Akten zu entscheiden oder, falls Begehren, Begründung, Unterschrift oder Vollmacht fehlen, auf die Eingabe nicht einzutreten. \*
+
+###### § 15a \* Modalitäten der elektronischen Eingabe
+
+<sup>1</sup> Elektronische Eingaben im Sinn von § 15 Absatz 1<sup>bis</sup> können unter Verwendung einer elektronischen Signatur über eine vom Kanton anerkannte Zustellplattform eingereicht werden.
+
+<sup>2</sup> Die Behörde kann verlangen, dass die elektronisch eingereichte Eingabe samt zugehörigen Dokumenten vollumfänglich oder teilweise in Papierform nachgereicht wird.
+
+<sup>3</sup> Der Regierungsrat regelt die Anforderungen an die elektronische Eingabe, insbesondere:
+
+- a die elektronische Signatur;
+- b die zulässigen Dokumententypen und Kommunikationskanäle;
+- c die Voraussetzungen, unter denen die Behörde ausnahmsweise verlangen kann, dass eine elektronisch eingereichte Eingabe in Papierform nachzureichen ist.
 
 ###### § 16 Mitwirkung der Parteien
 
@@ -200,9 +216,13 @@ zu schaffen oder zu erhalten.
 
 <sup>1</sup> Verfügungen werden den Parteien bzw. deren Vertretungen und der Vorinstanz schriftlich eröffnet. \*
 
+<sup>1<sup>bis</sup></sup> Die Eröffnung von Verfügungen kann auf elektronischem Weg erfolgen, wenn die Partei damit einverstanden ist. Der Regierungsrat regelt die Anforderungen an die elektronische Eröffnung von Verfügungen. \*
+
 <sup>2</sup> Verfügungen werden durch Publikation im kantonalen Amtsblatt eröffnet, wenn eine Partei nicht erreichbar ist oder wenn es sich um eine Verfügung handelt, die sich an eine grosse Zahl von Parteien richtet.
 
 <sup>3</sup> Bei beschwerdeberechtigten Dritten, die der Behörde nicht bekannt sind, wird die Entdeckung des durch die Verfügung geregelten Sachverhalts der Eröffnung der Verfügung gleichgestellt.
+
+<sup>4</sup> Parteien mit Wohnsitz oder Sitz im Ausland haben auf Verlangen der Behörde ein Zustellungsdomizil oder eine Vertretung in der Schweiz zu bezeichnen. Kommt eine Partei der Aufforderung nicht nach, kann die Zustellung durch Publikation im kantonalen Amtsblatt ersetzt werden. \*
 
 ## 2.5 Kosten
 
@@ -674,7 +694,7 @@ GS 29.677
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/10222)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11529)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -729,6 +749,12 @@ GS 29.677
 | 26.11.2009 | 01.07.2010 | § 20a Abs. 5, Bst. a. | geändert | GS 37.64 |
 | 11.02.2010 | 01.08.2010 | § 46b | eingefügt | GS 37.172 |
 | 22.09.2011 | 01.01.2012 | § 2 Abs. 3, Bst. f. | geändert | GS 37.758 |
+| 10.09.2020 | 01.01.2022 | § 5 Abs. 6 | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | § 15 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | § 15a | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | § 19 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | § 19 Abs. 4 | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | GS 2021.115 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -743,6 +769,7 @@ GS 29.677
 | § 3 Abs. 2 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 4 Abs. 2 | 10.06.2004 | 01.01.2005 | geändert | GS 35.295 |
 | § 5 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.103 |
+| § 5 Abs. 6 | 10.09.2020 | 01.01.2022 | eingefügt | GS 2021.115 |
 | § 6 Abs. 3 | 10.06.2004 | 01.01.2005 | geändert | GS 35.295 |
 | § 8 Abs. 1, Bst. b. | 02.11.2006 | 01.01.2007 | geändert | GS 36.5 |
 | § 8a | 24.01.2008 | 01.08.2008 | eingefügt | GS 36.682 |
@@ -750,9 +777,13 @@ GS 29.677
 | § 10 | 27.11.1997 | 01.07.1998 | Titel geändert | GS 33.96 |
 | § 10 Abs. 2 | 27.11.1997 | 01.07.1998 | geändert | GS 33.96 |
 | § 12 Abs. 1 | 10.06.2004 | 01.01.2005 | geändert | GS 35.295 |
+| § 15 Abs. 1<sup>bis</sup> | 10.09.2020 | 01.01.2022 | eingefügt | GS 2021.115 |
 | § 15 Abs. 2 | 10.06.2004 | 01.01.2005 | geändert | GS 35.295 |
+| § 15a | 10.09.2020 | 01.01.2022 | eingefügt | GS 2021.115 |
 | § 18 Abs. 1 <sup>bis</sup> | 24.01.2008 | 01.05.2008 | eingefügt | GS 36.579 |
 | § 19 Abs. 1 | 10.06.2004 | 01.01.2005 | geändert | GS 35.295 |
+| § 19 Abs. 1<sup>bis</sup> | 10.09.2020 | 01.01.2022 | eingefügt | GS 2021.115 |
+| § 19 Abs. 4 | 10.09.2020 | 01.01.2022 | eingefügt | GS 2021.115 |
 | § 20 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
 | § 20a | 10.06.2004 | 01.01.2005 | eingefügt | GS 35.295 |
 | § 20a Abs. 5, Bst. a. | 26.11.2009 | 01.07.2010 | geändert | GS 37.64 |
@@ -783,6 +814,7 @@ GS 29.677
 | § 46b | 11.02.2010 | 01.08.2010 | eingefügt | GS 37.172 |
 | § 47 | 10.06.2004 | 01.01.2005 | totalrevidiert | GS 35.295 |
 | § 51 | 08.01.1998 | 01.01.1999 | aufgehoben | GS 33.331 |
+| Anhang 1 | 10.09.2020 | 01.01.2022 | Name und Inhalt geändert | GS 2021.115 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 25. September 1988 angenommen.
