@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato delle uova (Ordinanza sulle uova, OU)"
 short: "OU"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20170501/it/xml/fedlex-data-admin-ch-eli-cc-2003-735-20170501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-735-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il mercato delle uova
 
 (Ordinanza sulle uova, OU)
 
-del 26 novembre 2003 (Stato 1° maggio 2017) (Stato 1° maggio 2017)
+del 26 novembre 2003 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -48,21 +48,21 @@ La ripartizione dei contingenti doganali n. 10 (prodotti di uova essiccati) e 11
 
 <sup>2</sup> Le uova destinate al consumo provenienti dalle zone franche dell’Alta Savoia e del Paese di Gex, che conformemente al lodo di Territet sono esenti da dazi, possono essere importate senza PGI e senza computo sul quantitativo del contingente doganale parziale da assegnare.
 
-<sup>3</sup> L’Amministrazione federale delle dogane esegue le presenti disposizioni.
+<sup>3</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^9] esegue le presenti disposizioni.
 
-###### Art. 5[^9] Disposizioni per uova di trasformazione secondo l’impiego
+###### Art. 5[^10] Disposizioni per uova di trasformazione secondo l’impiego
 
-Le uova di trasformazione importate ADC devono essere trasformate in prodotti di uova; la trasformazione deve essere documentata. Alle importazioni si applicano per analogia le disposizioni dell’articolo 14 della legge del 18 marzo 2005[^10] sulle dogane e degli articoli 50 e seguenti dell’ordinanza del 1° novembre 2006[^11] sulle dogane.
+Le uova di trasformazione importate ADC devono essere trasformate in prodotti di uova; la trasformazione deve essere documentata. Alle importazioni si applicano per analogia le disposizioni dell’articolo 14 della legge del 18 marzo 2005[^11] sulle dogane e degli articoli 50 e seguenti dell’ordinanza del 1° novembre 2006[^12] sulle dogane.
 
 # Sezione 3: Stampigliatura delle uova di galline Gallus domesticus
 
 ###### Art. 6
 
-<sup>1</sup> Le uova indigene devono essere stampigliate singolarmente prima della messa in commercio, quelle estere prima della loro importazione. Fanno eccezione le uova da cova e le uova vendute dai produttori direttamente ai consumatori e le uova completamente colorate.[^12]
+<sup>1</sup> Le uova indigene devono essere stampigliate singolarmente prima della messa in commercio, quelle estere prima della loro importazione. Fanno eccezione le uova da cova e le uova vendute dai produttori direttamente ai consumatori e le uova completamente colorate.[^13]
 
-<sup>2</sup> La stampigliatura deve indicare, in caratteri latini alti almeno 2 mm, il nome del Paese di produzione, in tutte lettere oppure in forma abbreviata e comprensibile. Come abbreviazione è ammesso esclusivamente il codice ISO 2 secondo l’elenco dei Paesi stilato per la statistica del commercio estero nella tariffa d’uso[^13] nella versione del 1° gennaio 2015.[^14]
+<sup>2</sup> La stampigliatura deve indicare, in caratteri latini alti almeno 2 mm, il nome del Paese di produzione, in tutte lettere oppure in forma abbreviata e comprensibile. Come abbreviazione è ammesso esclusivamente il codice ISO 2 secondo l’elenco dei Paesi stilato per la statistica del commercio estero nella tariffa d’uso[^14] nella versione del 1° gennaio 2015.[^15]
 
-<sup>3</sup> L’esecuzione delle presenti disposizioni è disciplinata dalla legislazione in materia di derrate alimentari. L’Amministrazione federale delle dogane le applica nell’ambito dell’imposizione doganale, le autorità cantonali preposte al controllo delle derrate alimentari negli altri casi.[^15]
+<sup>3</sup> L’esecuzione delle presenti disposizioni è disciplinata dalla legislazione in materia di derrate alimentari. L’ UDSC le applica nell’ambito dell’imposizione doganale, le autorità cantonali preposte al controllo delle derrate alimentari negli altri casi.[^16]
 
 # Sezione 4: Contributi
 
@@ -76,7 +76,7 @@ Le uova di trasformazione importate ADC devono essere trasformate in prodotti di
 
 <sup>4</sup> I contributi non devono superare un terzo del valore di mercato del prodotto agricolo all’inizio dell’azione.
 
-###### Art. 8[^16]
+###### Art. 8[^17]
 
 # Sezione 5: Disposizioni finali
 
@@ -84,11 +84,11 @@ Le uova di trasformazione importate ADC devono essere trasformate in prodotti di
 
 L’Ufficio federale esegue la presente ordinanza, in quanto essa non preveda altrimenti.
 
-###### Art. 10[^17]
+###### Art. 10[^18]
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 1998[^18] concernente il mercato delle uova è abrogata.
+L’ordinanza del 7 dicembre 1998[^19] concernente il mercato delle uova è abrogata.
 
 ###### Art. 12 Entrata in vigore
 
@@ -98,19 +98,20 @@ Allegato
 
 [^1]: RS 910.1
 [^2]: RS 817.0
-[^3]: Nuovo testo giusta il n. 5 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-[^4]: Nuovo testo giusta il n. 9 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^3]: Nuovo testo giusta l’all. n. 5 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^4]: Nuovo testo giusta l’all. 7 n. 9 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
 [^5]: RS 916.01
-[^6]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^7]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^8]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^9]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^10]: RS 631.0
-[^11]: RS 631.01
-[^12]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3061).
-[^13]: La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle dogane, Monbijoustrasse 40, 3003 Berna.
-[^14]: Nuovo testo giusta il n. 5 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-[^15]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^16]: Abrogato dal n. 13 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, con effetto dal 1° gen. 2014 (RU 2013 4145).
-[^17]: Abrogato dal n. IV 73 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^18]: [RU 1999 126, 2001 2513, 2002 2841]
+[^6]: Nuovo testo giusta l’all. 4 n. 58 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^7]: Nuovo testo giusta l’all. 4 n. 58 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^8]: Nuovo testo giusta l’all. 4 n. 58 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^9]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^10]: Nuovo testo giusta l’all. 4 n. 58 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^11]: RS 631.0
+[^12]: RS 631.01
+[^13]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3061).
+[^14]: La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle dogane, Monbijoustrasse 40, 3003 Berna.
+[^15]: Nuovo testo giusta l’all. n. 5 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^16]: Nuovo testo giusta l’all. 4 n. 58 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^17]: Abrogato dall’all. 9 n. 13 dell’O del 23 ott. 2013 sui pagamenti diretti, con effetto dal 1° gen. 2014 (RU 2013 4145).
+[^18]: Abrogato dal n. IV 73 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^19]: [RU 1999 126, 2001 2513, 2002 2841]
