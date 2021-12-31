@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/412.31-111.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/412.31-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,15 +22,15 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1[^3] Geltungsbereich
 
-<sup>1</sup> Diesem Gesetz unterstehen die an der Volksschule tätigen Lehrpersonen, die im Lehrplan vorgesehene Fächer unterrichten. Sie werden von den Gemeinden gemäss kantonalem Recht beschäftigt.[^3]
+<sup>1</sup> Diesem Gesetz unterstehen die an der Volksschule tätigen Lehrpersonen, die im Lehrplan vorgesehene Fächer unterrichten. Sie werden von den Gemeinden gemäss kantonalem Recht beschäftigt.[^4]
 
-<sup>2</sup> Die Bestimmungen dieses Gesetzes gelten auch für die Schulleiterinnen und Schulleiter mit Ausnahme der §§ 3 Abs. 1–3, 6, 7 Abs. 3 und 4, 8 Abs. 3, 11 b, 18, 19, 21 Abs. 1, 23 Abs. 3, 25–27.[^4]
+<sup>2</sup> Die Bestimmungen dieses Gesetzes gelten auch für die Schulleiterinnen und Schulleiter mit Ausnahme der §§ 3 Abs. 1–3, 6, 7 Abs. 3 und 4, 8 Abs. 3, 11 b, 18, 19, 21 Abs. 1, 23 Abs. 3, 25–27.[^5]
 
-<sup>3</sup> §§ 24, 24 a und 24 b gelten auch für weitere Lehrpersonen, die eine Lehrtätigkeit im Rahmen der Volksschulgesetzgebung ausüben.[^5]
+<sup>3</sup> §§ 24, 24 a, 24 b und 24 c gelten auch für weitere Lehrpersonen, die eine Lehrtätigkeit im Rahmen der Volksschulgesetzgebung ausüben.
 
-<sup>4</sup> §§ 24 a und 24 b gelten für alle Lehrpersonen mit einem Lehrdiplom, das zu einer Lehrtätigkeit im Rahmen der Volksschulgesetzgebung berechtigt.[^5]
+<sup>4</sup> §§ 24 a, 24 b und 24 c gelten für alle Lehrpersonen mit einem Lehrdiplom, das zu einer Lehrtätigkeit im Rahmen der Volksschulgesetzgebung berechtigt.
 
 ###### § 1a[^6] Bearbeitung von Personendaten
 
@@ -48,7 +48,7 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 <sup>3</sup> Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Gemeinde[^7] angepasst werden.
 
-<sup>4</sup> Die Direktion teilt den Gemeinden[^7] aufgrund der Anzahl der Lehrerstellen die zusätzlichen Vollzeiteinheiten für die Schulleitungen zu.[^4]
+<sup>4</sup> Die Direktion teilt den Gemeinden[^7] aufgrund der Anzahl der Lehrerstellen die zusätzlichen Vollzeiteinheiten für die Schulleitungen zu.[^5]
 
 ###### § 4[^9] Verwendung der Vollzeiteinheiten
 
@@ -66,7 +66,7 @@ Die Aufgaben der Lehrpersonen gemäss §§ 18–18 c sowie die Aufgaben der Schu
 
 <sup>2</sup> Ihr Arbeitspensum besteht mindestens zu 60% aus Unterricht.
 
-###### § 7[^3] Anstellung
+###### § 7[^4] Anstellung
 
 <sup>1</sup> Die Gemeinde[^7] stellt die Lehrpersonen und die Schulleitung an.
 
@@ -115,13 +115,13 @@ Die Aufgaben der Lehrpersonen gemäss §§ 18–18 c sowie die Aufgaben der Schu
 
 <sup>2</sup> Sie ist befugt, anstelle der Gemeinden[^7] zu handeln, wenn diese ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
 
-###### § 11a[^4] Mitteilungspflichten
+###### § 11a[^5] Mitteilungspflichten
 
 <sup>1</sup> Gemeinden[^7], Strafverfolgungsbehörden und Gerichte melden der für das Bildungswesen zuständigen Direktion die Eröffnung und den Abschluss von Strafuntersuchungen, die Anordnung von Untersuchungshaft sowie Strafurteile betreffend Verbrechen oder Vergehen, wenn durch das der Lehrperson, der Schulleiterin oder dem Schulleiter vorgeworfene Verhalten eine Auswirkung auf die Schule, insbesondere auch auf die Vertrauenswürdigkeit der Lehrperson, der Schulleiterin oder des Schulleiters nicht ausgeschlossen werden kann.
 
 <sup>2</sup> Die Direktion informiert die für die Anstellung zuständige Gemeinde[^7], wenn die Prüfung von personalrechtlichen Massnahmen angezeigt erscheint.
 
-###### § 11b[^4] Verweis
+###### § 11b[^5] Verweis
 
 Wird einer Lehrperson ein Verweis gemäss § 30 des Personalgesetzes[^15] erteilt, ist innert Jahresfrist eine Mitarbeiterbeurteilung oder ein gleichwertiges Verfahren durchzuführen.
 
@@ -256,7 +256,7 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>4</sup> Wird während der Freistellung die Besoldung ausgerichtet, kann sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint. Letzteres gilt insbesondere bei Verurteilungen zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens gegen die sexuelle Integrität von Kindern oder Abhängigen.[^25]
 
-###### § 24a[^5] Beschäftigungsverbot
+###### § 24a[^26] Beschäftigungsverbot
 
 <sup>1</sup> Die für das Bildungswesen zuständige Direktion kann ein Beschäftigungsverbot für längstens drei Jahre aussprechen, wenn
 
@@ -265,7 +265,7 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>2</sup> Eine Wiederbeschäftigung kann befristet oder unbefristet erfolgen. Sie kann mit Auflagen wie Supervision, Therapie, Begutachtung oder Verhaltensanweisungen verbunden werden.
 
-###### § 24b[^5] Entzug des Lehrdiploms
+###### § 24b[^26] Entzug des Lehrdiploms
 
 <sup>1</sup> Die für das Bildungswesen zuständige Direktion kann ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint, insbesondere wegen Verurteilung zu einer Freiheits- oder Geldstrafe infolge eines Verbrechens oder Vergehens.
 
@@ -277,7 +277,11 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>5</sup> Die Direktion meldet die Verweigerung oder den Entzug der Zulassung zum Schuldienst der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und jener Instanz, die das Lehrdiplom ausstellte. Den Entzug des Lehrdiploms meldet sie der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
 
-<sup>6</sup> Die Direktion regelt das Administrativverfahren.
+<sup>6</sup> ...[^27]
+
+###### § 24c[^28] Massnahmen während einer Administrativuntersuchung
+
+Während einer Administrativuntersuchung trifft die für das Bildungswesen zuständige Direktion die im Interesse der Schule notwendigen vorsorglichen Massnahmen.
 
 # III. Besondere Bestimmungen für Vikariate
 
@@ -311,7 +315,7 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>2</sup> Bestimmungen in Ausführung von § 13 Abs. 1 und §§ 19 a–19 c bedürfen der Genehmigung durch den Kantonsrat.[^12]
 
-###### § 29[^26] Überführung ins Angestelltenverhältnis
+###### § 29[^29] Überführung ins Angestelltenverhältnis
 
 <sup>1</sup> Die bei Inkrafttreten des Gesetzes gewählten Lehrpersonen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
 
@@ -323,11 +327,11 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. das Wahlgesetz vom 4. September 1983: . . .[^26][^27]
-- b. das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^26][^27]
-- c. das Volksschulgesetz vom 11. Juni 1899: . . .[^27]
-- d. das Schulleistungsgesetz vom 2. Februar 1919: . . .[^27]
-- e. das Lehrerbildungsgesetz vom 24. September 1978: . . .[^27]
+- a. das Wahlgesetz vom 4. September 1983: . . .[^29][^30]
+- b. das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^29][^30]
+- c. das Volksschulgesetz vom 11. Juni 1899: . . .[^30]
+- d. das Schulleistungsgesetz vom 2. Februar 1919: . . .[^30]
+- e. das Lehrerbildungsgesetz vom 24. September 1978: . . .[^30]
 
 ###### § 31 Aufhebung bisherigen Rechts
 
@@ -335,9 +339,9 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Jul
 
 [^1]: Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. Januar 2014.
 [^2]: OS 56, 34. In Kraft seit 1. Oktober 2000 (OS 56, 216).
-[^3]: Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. August 2015.
-[^4]: Eingefügt durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. Januar 2014.
-[^5]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+[^3]: Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^4]: Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. August 2015.
+[^5]: Eingefügt durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. Januar 2014.
 [^6]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
 [^7]: Fassung gemäss G vom 20. April 2020 (OS 75, 563; ABl 2018-12-14). In Kraft seit 1. Januar 2021.
 [^8]: Fassung gemäss G vom 23. Januar 2017 (OS 73, 68; ABl 2016-07-08). In Kraft seit 1. August 2018.
@@ -358,9 +362,12 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Jul
 [^23]: Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
 [^24]: Eingefügt durch G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
 [^25]: Fassung gemäss G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
-[^26]: In Kraft seit 1. Februar 2000 (OS 56, 53).
-[^27]: Text siehe OS 56, 39.
-[^28]: Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
-[^29]: Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
-[^30]: Fassung gemäss G vom 5. November 2007 (OS 63, 493; ABl 2006, 449). In Kraft seit 16. August 2009.
-[^31]: Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft seit 1. Januar 2016.
+[^26]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+[^27]: Aufgehoben durch G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^28]: Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^29]: In Kraft seit 1. Februar 2000 (OS 56, 53).
+[^30]: Text siehe OS 56, 39.
+[^31]: Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
+[^32]: Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
+[^33]: Fassung gemäss G vom 5. November 2007 (OS 63, 493; ABl 2006, 449). In Kraft seit 16. August 2009.
+[^34]: Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft seit 1. Januar 2016.
