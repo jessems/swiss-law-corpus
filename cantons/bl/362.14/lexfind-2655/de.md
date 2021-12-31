@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192594/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/221696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. Januar 2021)
-
+Vom 22. Februar 2011 (Stand 1. Januar 2022)
 Der Regierungsrat des Kanton Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und §§ 15bbis und 15c des Einführungsgesetzes vom
@@ -26,24 +25,24 @@ beschliesst:
 Anrechenbare Normkosten für Alters- und Pflegeheime
 1
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für Pflegeleistungen in Alters- und Pflegeheimen pro Tag:
-a. * in der Pflegebedarfsstufe 1 CHF 25.95,
-b. * in der Pflegebedarfsstufe 2 CHF 38.95,
-c. * in der Pflegebedarfsstufe 3 CHF 64.90,
-d. * in der Pflegebedarfsstufe 4 CHF 90.85,
-e. * in der Pflegebedarfsstufe 5 CHF 116.80,
-f. * in der Pflegebedarfsstufe 6 CHF 142.75,
-g. * in der Pflegebedarfsstufe 7 CHF 168.70,
-h. * in der Pflegebedarfsstufe 8 CHF 194.65,
-i. * in der Pflegebedarfsstufe 9 CHF 220.60,
-j. * in der Pflegebedarfsstufe 10 CHF 246.55,
-k. * in der Pflegebedarfsstufe 11 CHF 272.50,
-l. * in der Pflegebedarfsstufe 12 CHF 298.45.
+a. * in der Pflegebedarfsstufe 1 CHF 25.45,
+b. * in der Pflegebedarfsstufe 2 CHF 38.20,
+c. * in der Pflegebedarfsstufe 3 CHF 63.65,
+d. * in der Pflegebedarfsstufe 4 CHF 89.10,
+e. * in der Pflegebedarfsstufe 5 CHF 114.55,
+f. * in der Pflegebedarfsstufe 6 CHF 140.00,
+g. * in der Pflegebedarfsstufe 7 CHF 165.45,
+h. * in der Pflegebedarfsstufe 8 CHF 190.90,
+i. * in der Pflegebedarfsstufe 9 CHF 216.35,
+j. * in der Pflegebedarfsstufe 10 CHF 241.80,
+k. * in der Pflegebedarfsstufe 11 CHF 267.25,
+l. * in der Pflegebedarfsstufe 12 CHF 292.70.
 § 1bis *
 Erhöhter Pflegebedarf
 1
 Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und
 Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit
-CHF 77.85 pro Stunde abgegolten. Zusätzlich werden die Kosten für Produkte
+CHF 76.35 pro Stunde abgegolten. Zusätzlich werden die Kosten für Produkte
 der Mittel- und Gegenständeliste3) übernommen, welche sich aus dem erhöhten Pflegebedarf ergeben. *
 1) SGS 100
 2) SGS 362
@@ -56,7 +55,6 @@ GS 37.0396
 362.14
 
 2
-2
 
 Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
 des Krankenversicherers und der versicherten Person. *
@@ -64,6 +62,8 @@ des Krankenversicherers und der versicherten Person. *
 Der Pflegebedarf sowie die benötigten Produkte der Mittel- und Gegenständeliste sind vorgängig durch das Amt für Gesundheit überprüfen zu lassen. *
 4
 …*
+2
+
 § 1ter *
 Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen
 1
@@ -118,8 +118,8 @@ GS 37.0396
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -516,7 +516,7 @@ GS 37.0396
 362.14
 
 4
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -826,6 +826,116 @@ eingefügt
 
 GS 2020.091
 
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. a.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. b.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. d.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. e.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. f.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. g.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. h.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. i.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. j.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. k.
+
+geändert
+
+GS 2021.082
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -833,11 +943,48 @@ GS 37.0396
 362.14
 
 5
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+28.09.2021
+
+01.01.2022
+
+§ 1 Abs. 1, lit. l.
+
+geändert
+
+GS 2021.082
+
+28.09.2021
+
+01.01.2022
+
+§ 1bis Abs. 1
+
+geändert
+
+GS 2021.082
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0396
+
+362.14
+
+6
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -925,6 +1072,16 @@ geändert
 
 GS 2018.072
 
+§ 1 Abs. 1, lit. a.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
+
 § 1 Abs. 1, lit. b.
 
 01.12.2015
@@ -954,6 +1111,16 @@ GS 2018.035
 geändert
 
 GS 2018.072
+
+§ 1 Abs. 1, lit. b.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
 
 § 1 Abs. 1, lit. c.
 
@@ -985,6 +1152,16 @@ geändert
 
 GS 2018.072
 
+§ 1 Abs. 1, lit. c.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
+
 § 1 Abs. 1, lit. d.
 
 01.12.2015
@@ -1014,6 +1191,16 @@ GS 2018.035
 geändert
 
 GS 2018.072
+
+§ 1 Abs. 1, lit. d.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
 
 § 1 Abs. 1, lit. e.
 
@@ -1045,6 +1232,16 @@ geändert
 
 GS 2018.072
 
+§ 1 Abs. 1, lit. e.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
+
 § 1 Abs. 1, lit. f.
 
 01.12.2015
@@ -1074,6 +1271,16 @@ GS 2018.035
 geändert
 
 GS 2018.072
+
+§ 1 Abs. 1, lit. f.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
 
 § 1 Abs. 1, lit. g.
 
@@ -1105,6 +1312,16 @@ geändert
 
 GS 2018.072
 
+§ 1 Abs. 1, lit. g.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
+
 § 1 Abs. 1, lit. h.
 
 01.12.2015
@@ -1135,6 +1352,16 @@ geändert
 
 GS 2018.072
 
+§ 1 Abs. 1, lit. h.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
+
 § 1 Abs. 1, lit. i.
 
 01.12.2015
@@ -1144,86 +1371,6 @@ GS 2018.072
 geändert
 
 GS 2015.077
-
-§ 1 Abs. 1, lit. i.
-
-22.05.2018
-
-01.01.2018
-
-geändert
-
-GS 2018.035
-
-§ 1 Abs. 1, lit. i.
-
-13.11.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.072
-
-§ 1 Abs. 1, lit. j.
-
-01.12.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.077
-
-§ 1 Abs. 1, lit. j.
-
-22.05.2018
-
-01.01.2018
-
-geändert
-
-GS 2018.035
-
-§ 1 Abs. 1, lit. j.
-
-13.11.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.072
-
-§ 1 Abs. 1, lit. k.
-
-01.12.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.077
-
-§ 1 Abs. 1, lit. k.
-
-22.05.2018
-
-01.01.2018
-
-geändert
-
-GS 2018.035
-
-§ 1 Abs. 1, lit. k.
-
-13.11.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.072
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1231,16 +1378,126 @@ GS 37.0396
 
 362.14
 
-6
+7
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 1 Abs. 1, lit. i.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
+§ 1 Abs. 1, lit. i.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
+§ 1 Abs. 1, lit. i.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
+
+§ 1 Abs. 1, lit. j.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. j.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
+§ 1 Abs. 1, lit. j.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
+§ 1 Abs. 1, lit. j.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
+
+§ 1 Abs. 1, lit. k.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. k.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
+§ 1 Abs. 1, lit. k.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
+§ 1 Abs. 1, lit. k.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
 
 § 1 Abs. 1, lit. l.
 
@@ -1271,6 +1528,16 @@ GS 2018.035
 geändert
 
 GS 2018.072
+
+§ 1 Abs. 1, lit. l.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
 
 § 1bis
 
@@ -1331,6 +1598,16 @@ GS 2019.013
 geändert
 
 2019.062
+
+§ 1bis Abs. 1
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
 
 § 1bis Abs. 2
 
@@ -1521,6 +1798,23 @@ GS 2019.062
 geändert
 
 GS 2019.062
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0396
+
+362.14
+
+8
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 2 Abs. 1, lit. c.
 
