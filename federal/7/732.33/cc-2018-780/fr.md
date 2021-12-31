@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/780"
 title: "Ordonnance du 14 novembre 2018 sur la protection en cas d'urgence au voisinage des installations nucléaires (Ordonnance sur la protection d'urgence, OPU)"
 short: "OPU"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-780-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-780-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection en cas d’urgence au voisinage<br>des installat
 
 (Ordonnance sur la protection d’urgence, OPU)
 
-du 14 novembre 2018 (Etat le 1<sup>er</sup> janvier 2021)
+du 14 novembre 2018 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -331,9 +331,7 @@ Désignation des centrales nucléaires (CN):
 | Auenstein | Brugg | AG | G |  | X | X |  |  |  |  |
 | Avenches | La Broye-Vully | VD | M |  |  |  | X | X |  |  |
 | Bachs | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
-| Bad Zurzach | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Baden | Baden | AG | B/L |  |  | X | X |  |  |  |
-| Baldingen | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Bargen (BE) | Seeland | BE | M |  |  |  |  | X | X | X |
 | Belfaux (seulement Cutterwil) | La Sarine | FR | M |  |  |  | X | X |  |  |
 | Bellmund | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
@@ -348,7 +346,6 @@ Désignation des centrales nucléaires (CN):
 | Birr | Brugg | AG | G |  | X | X |  |  |  |  |
 | Birrhard | Brugg | AG | B/L |  |  | X | X |  |  |  |
 | Birrwil | Kulm | AG | G |  | X | X |  |  |  |  |
-| Böbikon | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Böckten | Sissach | BL | G |  |  |  |  |  | X | X |
 | Bolligen | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Boningen | Olten | SO | G |  |  |  |  | X | X |  |
@@ -359,11 +356,11 @@ Désignation des centrales nucléaires (CN):
 | Bözberg | Brugg | AG | G |  | X |  |  |  |  | X |
 | Bottenwil | Zofingen / Zofingue | AG | G |  |  | X | X |  |  |  |
 | Böttstein | Zurzach | AG | B/L | X |  |  |  |  |  |  |
-| Bözen | Brugg | AG | B/L |  |  |  | X | X |  |  |
-| Bözen | Brugg | AG | G |  | X |  |  |  |  | X |
+| Böztal[^11] | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
+| Böztal[^12] | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Bremgarten bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Brittnau | Zofingen / Zofingue | AG | G |  |  | X | X | X |  |  |
-| Brugg[^11] | Brugg | AG | B/L |  |  | X | X<sup>2</sup> | X<sup>2</sup> |  |  |
+| Brugg[^13] | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Brugg (seulement l’anc. comm. de Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
 | Brügg | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Brunegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
@@ -376,7 +373,6 @@ Désignation des centrales nucléaires (CN):
 | Bühl | Seeland | BE | M |  |  |  |  |  | X | X |
 | Büron | Sursee | LU | G |  |  | X | X |  |  |  |
 | Buus | Sissach | BL | G |  |  |  |  |  | X | X |
-| Clavaleyres | Bern-Mittelland | BE | M |  |  |  | X | X |  |  |
 | Cornaux | Littoral | NE | M |  |  |  |  | X | X |  |
 | Courgevaux | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Courtepin | See / du Lac | FR | M |  |  |  | X | X |  |  |
@@ -398,15 +394,11 @@ Désignation des centrales nucléaires (CN):
 | Düdingen/Guin | Sense/Singine | FR | M |  |  | X | X |  |  |  |
 | Dulliken | Olten | SO | G | X |  |  |  |  |  |  |
 | Dürrenäsch | Kulm | AG | G |  | X | X |  |  |  |  |
-| Effingen | Brugg | AG | B/L |  |  |  | X | X |  |  |
-| Effingen | Brugg | AG | G |  | X |  |  |  |  | X |
 | Egerkingen | Gäu | SO | G |  |  |  |  | X | X |  |
 | Egliswil | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Ehrendingen | Baden | AG | B/L |  | X | X | X |  |  |  |
 | Eiken | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Eiken | Laufenburg | AG | G |  | X |  |  |  |  | X |
-| Elfingen | Brugg | AG | B/L |  |  |  | X | X |  |  |
-| Elfingen | Brugg | AG | G |  | X |  |  |  |  | X |
 | Endingen | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Ennetbaden | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Eppenberg-Wöschnau | Olten | SO | G |  | X | X | X |  |  | X |
@@ -431,13 +423,11 @@ Désignation des centrales nucléaires (CN):
 | Frick | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Fulenbach | Olten | SO | G |  |  |  |  | X | X |  |
 | Full-Reuenthal | Zurzach | AG | B/L | X |  |  |  |  |  |  |
-| Charmey/Galmiz | du Lac/See | FR | M |  |  |  | X | X |  |  |
 | Gals/Chules | Seeland | BE | M |  |  |  |  | X | X |  |
 | Gampelen/Champion | Seeland | BE | M |  |  |  |  | X | X |  |
 | Gansingen | Laufenburg | AG | B/L |  |  |  | X | X | X |  |
 | Gebenstorf | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Gelterkinden | Sissach | BL | G |  |  |  |  |  | X | X |
-| Gempenach/Champagny | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Gipf-Oberfrick | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Gipf-Oberfrick | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Gontenschwil | Kulm | AG | G |  |  | X | X |  |  |  |
@@ -472,8 +462,6 @@ Désignation des centrales nucléaires (CN):
 | Holderbank (SO) | Thal | SO | G |  |  |  |  | X | X |  |
 | Hölstein | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Holziken | Kulm | AG | G |  | X | X | X |  |  |  |
-| Hornussen | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Hornussen | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Hunzenschwil | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Iffwil | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Ins/Anet | Seeland | BE | M |  |  |  |  | X | X |  |
@@ -482,11 +470,10 @@ Désignation des centrales nucléaires (CN):
 | Ittigen | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Jegenstorf (seulement l’anc. comm. de Ballmoos et Scheunen) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Jens | Seeland | BE | M |  |  |  |  |  | X | X |
-| Kaiserstuhl | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Kaisten | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Kaisten | Laufenburg | AG | G |  | X |  |  |  |  | X |
-| Kallnach <br>(seulement l’anc. <br>comm. de Kallnach) | Seeland | BE | M |  |  |  |  | X | X | X |
-| Kallnach <br>(seulement l’anc. <br>comm. de Golaten) Seeland BE M X X X | Seeland | BE | M | X |  |  |  |  |  |  |
+| Kallnach (seulement l’anc. comm. de Kallnach) | Seeland | BE | M |  |  |  |  | X | X | X |
+| Kallnach (seulement l’anc. comm. de Golaten) | Seeland | BE | M | X |  |  |  |  |  |  |
 | Känerkinden | Sissach | BL | G |  |  |  |  | X | X | X |
 | Kappel (SO) | Olten | SO | G |  |  |  |  | X | X |  |
 | Kappelen/Chapelle | Seeland | BE | M |  |  |  |  |  | X | X |
@@ -552,7 +539,7 @@ Désignation des centrales nucléaires (CN):
 | Möriken-Wildegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
 | Möriken-Wildegg | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Muhen | Aarau | AG | G |  | X | X | X |  |  |  |
-| Mühleberg (au nord de la ligne ferroviaire) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Mühleberg (au nord <br>de la ligne ferroviaire) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
 | Mühleberg (au sud de la ligne ferroviaire) | Bern-Mittelland | BE | M |  | X | X | X | X |  |  |
 | Mülligen | Brugg | AG | B/L |  |  | X | X |  |  |  |
 | Münchenbuchsee | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
@@ -563,7 +550,7 @@ Désignation des centrales nucléaires (CN):
 | Müntschemier/<br>Monsmier | Seeland | BE | M |  |  |  |  | X | X |  |
 | Murgenthal | Zofingen / Zofingue | AG | G |  |  |  | X | X |  |  |
 | Muri bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
-| Murten/Morat | See / du Lac | FR | M |  |  |  | X | X |  |  |
+| Murten/Morat[^14] | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Nebikon | Willisau | LU | G |  |  | X | X |  |  |  |
 | Neerach | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
 | Neuendorf | Gäu | SO | G |  |  |  |  | X | X |  |
@@ -603,7 +590,7 @@ Désignation des centrales nucléaires (CN):
 | Othmarsingen | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
 | Othmarsingen | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Pfaffnau | Willisau | LU | G |  |  |  | X | X |  |  |
-| Plateau de Diesse (seulement l’anc. comm. de Prêles) | Jura bernois | BE | M |  |  |  |  | X | X |  |
+| Plateau de Diesse <br>(seulement l’anc. comm. de Prêles) | Jura bernois | BE | M |  |  |  |  | X | X |  |
 | Port | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Radelfingen (seulement Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M | X |  |  |  |  |  |  |
 | Radelfingen (sans Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M |  | X |  |  | X | X | X |
@@ -612,12 +599,10 @@ Désignation des centrales nucléaires (CN):
 | Regensberg | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
 | Reiden | Willisau | LU | G |  |  | X | X |  |  |  |
 | Reitnau | Zofingen / Zofingue | AG | G |  |  | X | X |  |  |  |
-| Rekingen (AG) | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Remigen | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Rickenbach (BL) | Sissach | BL | G |  |  |  |  |  | X | X |
 | Rickenbach (SO) | Olten | SO | G |  |  |  |  | X | X |  |
 | Ried bei Kerzers | See / du Lac | FR | M |  |  |  | X | X | X |  |
-| Rietheim | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Riniken | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Roggliswil | Willisau | LU | G |  |  |  | X | X |  |  |
 | Roggwil (BE) | Oberaargau | BE | G |  |  |  | X | X |  |  |
@@ -625,7 +610,6 @@ Désignation des centrales nucléaires (CN):
 | Rothrist | Zofingen / Zofingue | AG | G |  |  |  | X | X |  |  |
 | Rüeggisberg | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Rüfenach | Brugg | AG | B/L |  |  | X | X | X |  |  |
-| Rümikon | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Rümlingen | Sissach | BL | G |  |  |  |  |  | X | X |
 | Rünenberg | Sissach | BL | G |  |  |  |  |  | X | X |
 | Rupperswil | Lenzburg | AG | B/L |  |  |  | X | X |  |  |
@@ -671,10 +655,10 @@ Désignation des centrales nucléaires (CN):
 | Stettlen | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Strengelbach | Zofingen / Zofingue | AG | G |  |  | X | X | X |  |  |
 | Studen (BE) | Seeland | BE | M |  |  |  |  |  | X | X |
-| Stüsslingen[^12] | Gösgen | SO | G | X |  |  |  |  |  |  |
+| Stüsslingen | Gösgen | SO | G | X |  |  |  |  |  |  |
 | Suhr | Aarau | AG | G |  | X | X |  |  |  | X |
 | Sutz-Lattrigen | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
-| Tafers/Tavel[^13] | Sense/Singine | FR | M |  |  | X | X |  |  |  |
+| Tafers/Tavel | Sense/Singine | FR | M |  |  | X | X |  |  |  |
 | Täuffelen | Seeland | BE | M |  |  |  |  |  | X | X |
 | Tecknau | Sissach | BL | G |  |  |  |  |  | X | X |
 | Tegerfelden | Zurzach | AG | B/L |  | X | X | X |  |  |  |
@@ -725,12 +709,11 @@ Désignation des centrales nucléaires (CN):
 | Wintersingen | Sissach | BL | G |  |  |  |  |  | X | X |
 | Winznau | Gösgen | SO | G | X |  |  |  |  |  |  |
 | Wisen (SO) | Gösgen | SO | G |  |  |  |  | X | X | X |
-| Wislikofen | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Wittinsburg | Sissach | BL | G |  |  |  |  |  | X | X |
 | Wittnau | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Wittnau | Laufenburg | AG | G |  | X |  |  |  | X | X |
-| Wohlen bei Bern (en partie)[^14] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
-| Wohlen bei Bern (en partie)[^15] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
+| Wohlen bei Bern (en partie)[^15] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Wohlen bei Bern (en partie)[^16] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Wohlenschwil | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Wölflinswil | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
 | Wölflinswil | Laufenburg | AG | G |  | X |  |  |  |  | X |
@@ -747,6 +730,7 @@ Désignation des centrales nucléaires (CN):
 | Zofingen/Zofingue | Zofingen / Zofingue | AG | G |  |  | X | X | X |  |  |
 | Zollikofen | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Zunzgen | Sissach | BL | G |  |  |  |  |  | X | X |
+| Zurzach[^17] | Zurzach | AG | B/L |  | X[^18] | X[^19] | X |  |  |  |
 | Zuzgen | Rheinfelden | AG | G |  |  |  |  |  | X | X |
 | Zuzwil (BE) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 
@@ -758,7 +742,7 @@ L’assignation des communes aux zones et aux secteurs peut être consultée sur
 
 <sup>1</sup> La zone spécifique de danger de l’IPS/SCSI couvre les communes de Döttingen au sud de la Surb, de Böttstein sans Kleindöttingen et Burlen, l’aire de Siggenthal-Station d’Untersiggenthal, de Villigen et de Würenlingen.
 
-<sup>2</sup> Ces territoires sont recensés, mis à jour et administrés par l’IFSN conformément à l’ordonnance du 21 mai 2008 sur la géoinformation[^16].
+<sup>2</sup> Ces territoires sont recensés, mis à jour et administrés par l’IFSN conformément à l’ordonnance du 21 mai 2008 sur la géoinformation[^20].
 
 Note:
 
@@ -770,8 +754,8 @@ Annexe 4
 
 # Zones de planification
 
-- 1. La zone de planification pour la distribution de comprimés d’iode comprend l’ensemble de la Suisse. La distribution, le stockage, la remise et les contrôles se fondent sur les art. 3 à 9 de l’ordonnance du 22 janvier 2014 sur les comprimés d’iode[^17]30.
-- 2. La décision d’ordonner la prise de comprimés d’iode se fonde sur le plan des mesures à prendre en fonction des doses visé dans l’annexe 2 de l’ordonnance du 11 novembre 2020 sur la protection de la population[^18]31.
+- 1. La zone de planification pour la distribution de comprimés d’iode comprend l’ensemble de la Suisse. La distribution, le stockage, la remise et les contrôles se fondent sur les art. 3 à 9 de l’ordonnance du 22 janvier 2014 sur les comprimés d’iode[^21]30.
+- 2. La décision d’ordonner la prise de comprimés d’iode se fonde sur le plan des mesures à prendre en fonction des doses visé dans l’annexe 2 de l’ordonnance du 11 novembre 2020 sur la protection de la population[^22]31.
 
 Annexe 5
 
@@ -781,13 +765,13 @@ Annexe 5
 
 I
 
-L’ordonnance du 20 octobre 2010 sur la protection d’urgence[^19] est abrogée.
+L’ordonnance du 20 octobre 2010 sur la protection d’urgence[^23] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^20]
+...[^24]
 
 [^1]: RS 732.1
 [^2]: [RO 2003 4187 4327, 2005 2881 ch. I al. 1 let. c, 2006 2197 annexe ch. 47, 2009 6617 annexe ch. 3, 2010 6015 annexe ch. 4, 2011 5891, 2012 335, 2014 3545 art. 23, 2015 187, 2016 4277 annexe ch. 7, 2018 5343 annexe ch. 7. RO 2020 4995 annexe ch. I]. Voir actuellement la LF du 20 déc. 2019 (RS 520.1).
@@ -799,13 +783,17 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^8]: RS 520.17
 [^9]: RS 520.12
 [^10]: Nouvelle teneur selon l’annexe 3 ch. II 6 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
-[^11]: L’ancienne commune de Schinznach-Bad n’est assignée qu’aux secteurs 3 et 4
-[^12]: Fusion des communes de Rohr et Stüsslingen
-[^13]: Fusion des communes de Alterswil, St. Antoni et Tafers
-[^14]: seulement Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
-[^15]: sans Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
-[^16]: RS 510.620
-[^17]: 30 RS 814.52
-[^18]: 31 RS 520.12
-[^19]: [RO 2010 5191, 2018 4335]
-[^20]: Les mod. peuvent être consultées au RO 2018 4953.
+[^11]: Fusion des communes de Bözen, Effingen, Elfingen et Hornussen.
+[^12]: Fusion des communes de Bözen, Effingen, Elfingen et Hornussen.
+[^13]: L’ancienne commune de Schinznach-Bad n’est assignée qu’aux secteurs 3 et 4.
+[^14]: Fusion des communes de Clavaleyres, Galmiz, Gempenach et Murten.
+[^15]: Seulement Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^16]: Sans Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^17]: Fusion des communes de Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon, Wislikofen et Bad Zurzach.
+[^18]: Les anciennes communes de Kaiserstuhl, Rekingen, Rümikon et Wislikofen ne sont assignées qu’aux secteurs 1 et 2.
+[^19]: Les anciennes communes de Kaiserstuhl, Rekingen, Rümikon et Wislikofen ne sont assignées qu’aux secteurs 1 et 2.
+[^20]: RS 510.620
+[^21]: 30 RS 814.52
+[^22]: 31 RS 520.12
+[^23]: [RO 2010 5191, 2018 4335]
+[^24]: Les mod. peuvent être consultées au RO 2018 4953.
