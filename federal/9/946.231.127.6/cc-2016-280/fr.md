@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordonnance du 18 mai 2016 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20200825/fr/xml/fedlex-data-admin-ch-eli-cc-2016-280-20200825-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-280-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre de la République populaire démocratique de Corée
 
-du 18 mai 2016 (Etat le 25 août 2020)
+du 18 mai 2016 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -350,15 +350,15 @@ Il est interdit:
 
 <sup>2</sup> Le SEM surveille l’exécution des mesures prévues aux art. 2, 2*a* et 2*b*.[^56]
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes (AFD).
+<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^57].
 
 <sup>4</sup> Sur instructions du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, telles que la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé d’articles de luxe.
 
 ###### Art. 17 Contrôle de l’importation, de l’exportation et du transit
 
-<sup>1</sup> L’AFD contrôle physiquement l’importation, l’exportation et le transit des biens en provenance et à destination de la République populaire démocratique de Corée. En cas de doute, elle procède au blocage des biens et en informe le SECO. Celui-ci décide de la suite à donner. Il peut saisir ou confisquer les biens bloqués.[^57]
+<sup>1</sup> L’OFDF contrôle physiquement l’importation, l’exportation et le transit des biens en provenance et à destination de la République populaire démocratique de Corée. En cas de doute, il procède au blocage des biens et en informe le SECO. Celui-ci décide de la suite à donner. Il peut saisir ou confisquer les biens bloqués.[^58]
 
-<sup>2</sup> La personne assujettie à l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les douanes[^58] déclare par écrit au SECO les biens à exporter vers la République populaire démocratique de Corée au moins cinq jours ouvrés avant l’exportation prévue. Elle amène les biens pour contrôle à un bureau de douane conformément aux directives du SECO.
+<sup>2</sup> La personne assujettie à l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les douanes[^59] déclare par écrit au SECO les biens à exporter vers la République populaire démocratique de Corée au moins cinq jours ouvrés avant l’exportation prévue. Elle amène les biens pour contrôle à un bureau de douane conformément aux directives du SECO.
 
 <sup>3</sup> Les biens en transit en provenance ou à destination de la République populaire démocratique de Corée doivent aussi être déclarés selon les modalités prévues à l’al. 2.
 
@@ -366,15 +366,15 @@ Il est interdit:
 
 <sup>1</sup> Les personnes physiques, entreprises et entités qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 9, al. 1 et 2, doivent les déclarer sans délai au SECO.
 
-<sup>1bis</sup> Les banques sont tenues de communiquer sans délai au SECO l’ensemble des comptes qu’elles gèrent pour les représentations diplomatiques et consulaires de la République populaire démocratique de Corée et leurs collaborateurs.[^59]
+<sup>1bis</sup> Les banques sont tenues de communiquer sans délai au SECO l’ensemble des comptes qu’elles gèrent pour les représentations diplomatiques et consulaires de la République populaire démocratique de Corée et leurs collaborateurs.[^60]
 
 <sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
 
 ###### Art. 19 Dispositions pénales
 
-<sup>1</sup> Quiconque viole les dispositions des art. 2 à 15*a* ou 22, al. 1 à 5, est puni conformément à l’art. 9 LEmb.[^60]
+<sup>1</sup> Quiconque viole les dispositions des art. 2 à 15*a* ou 22, al. 1 à 5, est puni conformément à l’art. 9 LEmb.[^61]
 
-<sup>2</sup> Quiconque viole les dispositions des art. 17, al. 2 ou 3, 18 ou 22, al. 6, est puni conformément à l’art. 10 LEmb.[^61]
+<sup>2</sup> Quiconque viole les dispositions des art. 17, al. 2 ou 3, 18 ou 22, al. 6, est puni conformément à l’art. 10 LEmb.[^62]
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
@@ -390,7 +390,7 @@ Il est interdit:
 
 ###### Art. 21 Abrogation d’un autre acte
 
-L’ordonnance du 25 octobre 2006 instituant des mesures à l’encontre de la République populaire démocratique de Corée[^62] est abrogée.
+L’ordonnance du 25 octobre 2006 instituant des mesures à l’encontre de la République populaire démocratique de Corée[^63] est abrogée.
 
 ###### Art. 22 Dispositions transitoires
 
@@ -398,15 +398,15 @@ L’ordonnance du 25 octobre 2006 instituant des mesures à l’encontre de la R
 
 <sup>2</sup> Il doit être mis fin aux prises de part de capital et aux relations visées à l’art. 11, al. 2, d’ici au 2 juin 2016.
 
-<sup>3</sup> …[^63]
+<sup>3</sup> …[^64]
 
-<sup>4</sup> Les succursales, les filiales, les représentations et les comptes bancaires ouverts par des banques suisses en République populaire démocratique de Corée doivent être fermés d’ici au 31 mars 2017.[^64]
+<sup>4</sup> Les succursales, les filiales, les représentations et les comptes bancaires ouverts par des banques suisses en République populaire démocratique de Corée doivent être fermés d’ici au 31 mars 2017.[^65]
 
-<sup>5</sup> Les comptes bancaires surnuméraires selon l’art. 10*a*, al. 1 et 2, doivent être clos d’ici au 31 mars 2017.[^65]
+<sup>5</sup> Les comptes bancaires surnuméraires selon l’art. 10*a*, al. 1 et 2, doivent être clos d’ici au 31 mars 2017.[^66]
 
-<sup>6</sup> La fermeture des relations commerciales visées aux al. 1 à 5 doit être signalée sans délai au SECO.[^66]
+<sup>6</sup> La fermeture des relations commerciales visées aux al. 1 à 5 doit être signalée sans délai au SECO.[^67]
 
-###### Art. 22a[^67] Dispositions transitoires relatives à la modification du 18 octobre 2017
+###### Art. 22a[^68] Dispositions transitoires relatives à la modification du 18 octobre 2017
 
 <sup>1</sup>
 
@@ -435,9 +435,9 @@ Annexe 1
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité de l’ONU ou par son comité compétent*[^68]*.
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité de l’ONU ou par son comité compétent[^69].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies*[^69]*.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^70].
 
 Annexe 2
 
@@ -445,8 +445,8 @@ Annexe 2
 
 # Biens d’équipement militaires et biens liés à des armes de destruction massive
 
-- 1. Biens visés à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre[^70].
-- 2. Biens visés à l’annexe 2, partie 1, de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^71].
+- 1. Biens visés à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre[^71].
+- 2. Biens visés à l’annexe 2, partie 1, de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^72].
 - 3. Biens visés à l’annexe 2, partie 2, OCB.
 - 4. Biens visés à l’annexe 3 OCB.
 - 5. Autres biens, ne figurant pas parmi les biens visés aux ch. 1 et 4, qui peuvent être utilisés en relation avec des activités militaires, du matériel de guerre ou des biens militaires spécifiques.
@@ -569,9 +569,9 @@ Annexe 6
 
 ## Remarque
 
-1. La présente annexe correspond à la liste des navires désignés par le Conseil de sécurité de l’ONU ou par son comité compétent*[^72]*.
+1. La présente annexe correspond à la liste des navires désignés par le Conseil de sécurité de l’ONU ou par son comité compétent[^73].
 
-2. En règle générale, cette liste est saisie par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit sa communication par les Nations Unies*[^73]*.
+2. En règle générale, cette liste est saisie par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit sa communication par les Nations Unies[^74].
 
 Annexe 7
 
@@ -656,20 +656,21 @@ Annexe 8
 [^54]: Introduit par le ch. I de l’O du 22 fév. 2017 (RO 2017 653). Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h00 (RO 2018 1661).
 [^55]: Introduit par le ch. I de l’O du 22 fév. 2017 (RO 2017 653). Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h00 (RO 2018 1661).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h00 (RO 2018 1661).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
-[^58]: RS 631.0
-[^59]: Introduit par le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h00 (RO 2018 1661).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
-[^62]: [RO 2006 4237, 2009 3179, 2013 255 ch. I 11 2357, 2015 3119, 2016 671 ch. I 9]
-[^63]: Abrogé par le ch. I de l’O du 22 fév. 2017, avec effet au 22 fév. 2017 à 18h00 (RO 2017 653).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
-[^65]: Introduit par le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
+[^57]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^58]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
+[^59]: RS 631.0
+[^60]: Introduit par le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h00 (RO 2018 1661).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
+[^63]: [RO 2006 4237, 2009 3179, 2013 255 ch. I 11 2357, 2015 3119, 2016 671 ch. I 9]
+[^64]: Abrogé par le ch. I de l’O du 22 fév. 2017, avec effet au 22 fév. 2017 à 18h00 (RO 2017 653).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
 [^66]: Introduit par le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
-[^67]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 18 oct. 2017 à 18h00 (RO 2017 5249).
-[^68]: La liste peut être consultée sur www.un.org/en/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 (RPDC) > Matériaux relatifs à la liste de sanctions.
-[^69]: La banque de données SESAM est librement accessible sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions/Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^70]: RS 514.511
-[^71]: RS 946.202.1
-[^72]: La liste peut être consultée sur www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
-[^73]: La banque de données SESAM est librement accessible sur www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions/Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^67]: Introduit par le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à 18h00 (RO 2017 653).
+[^68]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 18 oct. 2017 à 18h00 (RO 2017 5249).
+[^69]: La liste peut être consultée sur www.un.org/en/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 (RPDC) > Matériaux relatifs à la liste de sanctions.
+[^70]: La banque de données SESAM est librement accessible sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions/Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^71]: RS 514.511
+[^72]: RS 946.202.1
+[^73]: La liste peut être consultée sur www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
+[^74]: La banque de données SESAM est librement accessible sur www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions/Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
