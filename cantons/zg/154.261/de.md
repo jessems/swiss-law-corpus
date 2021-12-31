@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.261"
 title: "Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.261/versions/2152/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.261/versions/2268/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21235"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal
 
-Vom 22. Oktober 2013 (Stand 1. Januar 2021)
+Vom 22. Oktober 2013 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Im 2021 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsverhältnis des Staatspersonals vom 1. September 1994[^4] eine gegenüber dem Vorjahr unveränderte Teuerungszulage ausgerichtet. \*
+<sup>1</sup> Im 2022 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsverhältnis des Staatspersonals vom 1. September 1994[^4] eine gegenüber dem Vorjahr unveränderte Teuerungszulage ausgerichtet. \*
 
 GS 2013/060
 
@@ -39,6 +39,7 @@ GS 2013/060
 | 30.10.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | GS 2018/034 |
 | 05.11.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | GS 2019/058 |
 | 03.11.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | GS 2020/068 |
+| 26.10.2021 | 01.01.2022 | § 1 Abs. 1 | geändert | GS 2021/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -52,6 +53,7 @@ GS 2013/060
 | § 1 Abs. 1 | 30.10.2018 | 01.01.2019 | geändert | GS 2018/034 |
 | § 1 Abs. 1 | 05.11.2019 | 01.01.2020 | geändert | GS 2019/058 |
 | § 1 Abs. 1 | 03.11.2020 | 01.01.2021 | geändert | GS 2020/068 |
+| § 1 Abs. 1 | 26.10.2021 | 01.01.2022 | geändert | GS 2021/052 |
 
 [^1]: BGS 151.2
 [^2]: BGS 154.21
