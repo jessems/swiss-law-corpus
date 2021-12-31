@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "645.31"
 title: "Verordnung über den Schulsozialdienst auf der Sekundarstufe I und II"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/7165/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/232765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1983"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Schulsozialdienst auf der Sekundarstufe I und II
-Vom 16. März 2004 (Stand 1. August 2018)
-
+Vom 16. März 2004 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -25,32 +24,32 @@ Aufgaben
 1
 Dem Schulsozialdienst obliegen insbesondere folgende Aufgaben:
 a.
-Er ist ein niederschwelliges Beratungsangebot, in erster Linie für Kinder
-und Jugendliche;
+Er ist ein niederschwelliges Beratungsangebot, in 1. Linie für Kinder und
+Jugendliche.
 b.
-er begleitet Kinder und Jugendliche kollektiv und individuell in ihrer persönlichen, sozialen und schulischen Entwicklung;
+Er begleitet Kinder und Jugendliche kollektiv und individuell in ihrer persönlichen, sozialen und schulischen Entwicklung.
 c.
-er unterstützt Kinder und Jugendliche in der Bewältigung ihres Lebens
+Er unterstützt Kinder und Jugendliche in der Bewältigung ihres Lebens
 und fördert ihre Kompetenzen zur Lösung von persönlichen und sozialen
-Problemen;
+Problemen.
 d.
-er vermittelt die Kinder und Jugendlichen bei Bedarf an weitere Stellen;
+Er vermittelt die Kinder und Jugendlichen bei Bedarf an weitere Stellen.
 e.
-er unterstützt die Lehrer und Lehrerinnen in sozialpädagogischen und
-disziplinarischen Fragen;
+Er unterstützt die Lehrer und Lehrerinnen in sozialpädagogischen und
+disziplinarischen Fragen.
 f.
-er unterstützt die Erziehungsberechtigten und die Behörden in schulischen, pädagogischen und disziplinarischen Fragen;
+Er unterstützt die Erziehungsberechtigten und die Behörden in schulischen, pädagogischen und disziplinarischen Fragen.
 g.
-er leistet einen Beitrag zur Förderung des Klimas in den Klassen und in
-der Schule;
+Er leistet einen Beitrag zur Förderung des Klimas in den Klassen und in
+der Schule.
 h.
-er handelt nach den Grundsätzen der Chancengleichheit und der geschlechterdifferenzierten Pädagogik.
+Er handelt nach den Grundsätzen der Chancengleichheit und der geschlechterdifferenzierten Pädagogik.
 § 2
 Beanspruchung und Erreichbarkeit
 1
 Der Schulsozialdienst kann von Kindern und Jugendlichen auch ohne Voranmeldung in Anspruch genommen werden.
 2
-Der Schulrat, die Schulleitung und die Lehrer und Lehrerinnen können minderjährige Schüler und Schülerinnen zu einem Erstgespräch zuweisen. *
+Der Schulrat, die Schulleitung und die Lehrer und Lehrerinnen können min derjährige Schüler und Schülerinnen zu einem Erstgespräch zuweisen. *
 3
 Eine weiterführende Beratung bedarf der Zustimmung der Schülerin oder des
 Schülers.
@@ -104,17 +103,17 @@ c.
 pro Standort mit 2 Schulanlagen
 weitere 20 Stellenprozente.
 2
-Für die Abdeckung eines erhöhten Bedarfs an Schulsozialarbeit an den
-Schulen der Sekundarstufe I, insbesondere aufgrund besonderer Anforderungen der Schüler und Schülerinnen und des Standortes, sowie für Konzept- und
-Entwicklungsarbeiten stehen zusätzlich maximal 120 Stellenprozente zur Verfügung. Das Amt entscheidet über die Zuteilung.
+Für die Abdeckung eines erhöhten Bedarfs an Schulsozialarbeit an den Schulen der Sekundarstufe I, insbesondere aufgrund besonderer Anforderungen der
+Schüler und Schülerinnen und des Standortes, sowie für Konzept- und Entwicklungsarbeiten stehen zusätzlich maximal 120 Stellenprozente zur Verfügung. Das Amt entscheidet über die Zuteilung.
 3
-Für die Zuteilung der Pensen an die Schulen der Sekundarstufe II gelten ma ximal folgende Pauschalansätze:
+Für die Zuteilung der Pensen an die Schulen der Sekundarstufe II gelten maximal folgende Pauschalansätze:
 a.
 Gymnasien
 20 Stellenprozente;
 b.
 Berufsfachschulen
 30 Stellenprozente.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0051
@@ -122,12 +121,13 @@ GS 35.0051
 645.31
 
 3
-4
 
 Das Amt prüft anhand der Schüler- und Schülerinnenzahlen die Zuteilung der
-Pensen der Schulsozialarbeitenden an die Schulen und passt sie bei langjährig bestätigter Veränderung der Schüler- und Schülerinnenzahlen an.
+Pensen der Schulsozialarbeitenden an die Schulen und passt sie bei langjährig
+bestätigter Veränderung der Schüler- und Schülerinnenzahlen an.
 5
 In speziellen Fällen kann das Amt das Überschreiten der erwähnten Zuteilungsmaxima gestatten.
+4
 
 2 Anstellung auf der Sekundarstufe I *
 § 5
@@ -136,7 +136,8 @@ Anstellung und Organisation *
 Die Schulsozialarbeiter und Schulsozialarbeiterinnen werden durch das Amt
 angestellt. *
 2
-Die Anstellung erfolgt in Zusammenarbeit mit der Schulleitung der betroffenen Schule. *
+Die Anstellung erfolgt in Zusammenarbeit mit der Schulleitung der betroffenen
+Schule. *
 3
 Die Schulsozialarbeiter und Schulsozialarbeiterinnen sind dem Amt in personeller und fachlicher Hinsicht unterstellt. *
 4
@@ -144,7 +145,7 @@ Die Schulsozialarbeiter und Schulsozialarbeiterinnen sind dem Amt in personeller
 5
 …*
 6
-Die Personaladministration erfolgt durch den Stab Personal der BKSD. *
+Die Personaladministration erfolgt durch die Abteilung Personal der BKSD. *
 7
 Anstellungsvoraussetzung für die Schulsozialarbeiter und Schulsozialarbeiterinnen ist eine Grundausbildung in Sozialarbeit, Sozialpädagogik oder soziokultureller Animation, in Verbindung mit einer Nachdiplomausbildung in Schulsozialarbeit.
 § 5a *
@@ -161,12 +162,12 @@ Aufgaben des Amts für Kind, Jugend und Behindertenangebote
 1
 Das Amt hat insbesondere folgende Aufgaben:
 a.
-Es ist auf allen Schulstufen bezüglich der Schulsozialarbeiter und Schulsozialarbeiterinnen zuständig;
+Es ist auf allen Schulstufen bezüglich der Schulsozialarbeiter und Schulsozialarbeiterinnen zuständig.
 b. * …
 c.
-es erlässt Rahmenrichtlinien für die Schulsozialarbeiter und Schulsozialarbeiterinnen;
+Es erlässt Rahmenrichtlinien für die Schulsozialarbeiter und Schulsozialarbeiterinnen.
 d.
-es wählt auf Vorschlag der Schulsozialarbeiter und Schulsozialarbeiterinnen die Fachkommission Schulsozialdienst;
+Es wählt auf Vorschlag der Schulsozialarbeiter und Schulsozialarbeiterinnen die Fachkommission Schulsozialdienst.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0051
@@ -178,10 +179,10 @@ e. *
 f. *
 g. *
 
-es überprüft die Pensen der Schulsozialarbeitenden und teilt diese den
-Schulen zu;
-es leitet den Schulsozialdienst der Sekundarstufe I;
-es bezieht die Schulleitung der betroffenen Schule bei der Planung der
+Es überprüft die Pensen der Schulsozialarbeitenden und teilt diese den
+Schulen zu.
+Es leitet den Schulsozialdienst der Sekundarstufe I.
+Es bezieht die Schulleitung der betroffenen Schule bei der Planung der
 Arbeitsschwerpunkte und der Arbeitsorganisation ein.
 
 § 7a *
@@ -191,35 +192,35 @@ Die Fachkommission Schulsozialdienst (kurz: Kommission) vertritt die Schulsozial
 Aufgaben.
 2
 Die Kommission besteht aus maximal 5 Mitgliedern. Das Amt gehört ihr von
-Amtes wegen an.
+Amts wegen an.
 3
 Die Kommission hat insbesondere folgende Aufgaben:
 a.
 Sie unterstützt die Schulsozialarbeiter und Schulsozialarbeiterinnen in
-Konzept- und Fachfragen;
+Konzept- und Fachfragen.
 b.
-sie trägt zur Qualitätsentwicklung der Schulsozialarbeit bei;
+Sie trägt zur Qualitätsentwicklung der Schulsozialarbeit bei.
 c.
-sie unterstützt die Organisation der Supervision der Schulsozialarbeiter
-und Schulsozialarbeiterinnen;
+Sie unterstützt die Organisation der Supervision der Schulsozialarbeiter
+und Schulsozialarbeiterinnen.
 d.
-sie fördert die Zusammenarbeit, den Informationstransfer und den Austausch unter den Schulsozialarbeiterinnen und Schulsozialarbeitern und
+Sie fördert die Zusammenarbeit, den Informationstransfer und den Austausch unter den Schulsozialarbeiterinnen und Schulsozialarbeitern und
 mit den Sozialarbeiterinnen und Sozialarbeitern der Gemeinden.
 § 7b *
 Aufgaben der Schulleitung
 1
 Die Schulleitung hat insbesondere folgende Aufgaben:
 a. * Sie arbeitet mit dem Amt bei der Anstellung der Schulsozialarbeiter und
-Schulsozialarbeiterinnen zusammen;
-b. * sie arbeitet mit dem Amt bei der Planung der Arbeitsschwerpunkte und
-der Arbeitsorganisation zusammen;
-c. * sie bindet die Schulsozialarbeiter und Schulsozialarbeiterinnen in alle relevanten Prozesse der Schule ein und lässt ihnen alle relevanten Schulinformationen zukommen;
-d. * sie bildet die Ziele und Aufgaben der Schulsozialarbeit sowie die Kooperation zwischen Schule und Schulsozialarbeit im Schulprogramm ab;
+Schulsozialarbeiterinnen zusammen.
+b. * Sie arbeitet mit dem Amt bei der Planung der Arbeitsschwerpunkte und
+der Arbeitsorganisation zusammen.
+c. * Sie bindet die Schulsozialarbeiter und Schulsozialarbeiterinnen in alle relevanten Prozesse der Schule ein und lässt ihnen alle relevanten Schulinformationen zukommen.
+d. * Sie bildet die Ziele und Aufgaben der Schulsozialarbeit sowie die Kooperation zwischen Schule und Schulsozialarbeit im Schulprogramm ab.
 e.
-sie gewährleistet die Kooperation zwischen Schule und Schulsozialarbeit
-am Schulstandort;
+Sie gewährleistet die Kooperation zwischen Schule und Schulsozialarbeit
+am Schulstandort.
 f.
-sie stellt den Schulsozialarbeiterinnen und Schulsozialarbeitern die notwendigen Räumlichkeiten samt Infrastruktur zur Verfügung.
+Sie stellt den Schulsozialarbeiterinnen und Schulsozialarbeitern die notwendigen Räumlichkeiten samt Infrastruktur zur Verfügung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -238,7 +239,7 @@ GS 35.0051
 …
 
 § 9
-In-Kraft-Treten
+Inkrafttreten
 1
 Diese Verordnung tritt am 1. April 2004 in Kraft.
 
@@ -868,6 +869,16 @@ aufgehoben
 
 GS 2018.032
 
+14.12.2021
+
+01.01.2022
+
+§ 5 Abs. 6
+
+geändert
+
+GS 2021.118
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0051
@@ -1097,6 +1108,16 @@ geändert
 
 GS 2015.032
 
+§ 5 Abs. 6
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 5a
 
 05.05.2015
@@ -1257,16 +1278,6 @@ eingefügt
 
 GS 2015.032
 
-§ 6 Abs. 4
-
-05.05.2015
-
-01.08.2015
-
-geändert
-
-GS 2015.032
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0051
@@ -1283,6 +1294,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 6 Abs. 4
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.032
 
 § 6 Abs. 5
 
