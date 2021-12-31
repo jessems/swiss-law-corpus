@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.110/versions/2782/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.110/versions/2995/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les établissements médico-sociaux et les lits d’attente hospitaliers
 
-du 02.12.2020 (état 01.01.2021)
+du 01.12.2021 (état 01.01.2022)
 
 Le Conseil d’Etat du canton du Valais
 
@@ -38,7 +38,7 @@ arrête:
 - a) les coûts facturables pour les prestations de soins au sens de l’article 21 alinéa 2 de l’ordonnance sur la planification et le financement des soins de longue durée, et
 - b) les contributions résiduelles des pouvoirs publics aux coûts des soins pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3 et 4 de l’ordonnance sur la planification et le financement des soins de longue durée.
 
-###### Art. 2 Coûts facturables 2021
+###### Art. 2 Coûts facturables 2022
 
 <sup>1</sup> Pour les établissements médico-sociaux et les lits d’attente hospitaliers, les coûts facturables pour les prestations de soins s’élèvent, par jour, à:
 
@@ -55,7 +55,7 @@ arrête:
 - k) de 201 à 220 minutes de soins requis:
 - l) plus de 220 minutes de soins requis:
 
-###### Art. 3 Contributions résiduelles 2021
+###### Art. 3 Contributions résiduelles 2022
 
 <sup>1</sup> Pour les établissements médico-sociaux et les lits d’attente hospitaliers, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
 
@@ -116,16 +116,16 @@ arrête:
 
 <sup>1</sup> Le département en charge de la santé est chargé de l’exécution du présent arrêté.
 
-RCV RO/AGS 2020-125
+RCV RO/AGS 2021-167
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 02.12.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-125 |
+| 01.12.2021 | 01.01.2022 | Acte législatif | première version | RO/AGS 2021-167 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 02.12.2020 | 01.01.2021 | première version | RO/AGS 2020-125 |
+| Acte législatif | 01.12.2021 | 01.01.2022 | première version | RO/AGS 2021-167 |

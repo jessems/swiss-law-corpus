@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.110/versions/2782/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.110/versions/2995/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern
 
-vom 02.12.2020 (Stand 01.01.2021)
+vom 01.12.2021 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,7 +38,7 @@ beschliesst:
 - a) die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21 Absatz 2 der Verordnung über die Planung und die Finanzierung der Langzeitpflege, und
 - b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
-###### Art. 2 Fakturierbare Kosten 2021
+###### Art. 2 Fakturierbare Kosten 2022
 
 <sup>1</sup> Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 
@@ -55,7 +55,7 @@ beschliesst:
 - k) bei einem Pflegebedarf von 201 bis 220 Minuten:
 - l) bei einem Pflegebedarf von mehr als 220 Minuten:
 
-###### Art. 3 Restbeitrag 2021
+###### Art. 3 Restbeitrag 2022
 
 <sup>1</sup> Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
 
@@ -116,16 +116,16 @@ beschliesst:
 
 <sup>1</sup> Das für die Gesundheit zuständigen Departements wird mit der Ausführung dieses Beschlusses beauftragt.
 
-CSW RO/AGS 2020-125
+CSW RO/AGS 2021-167
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 02.12.2020 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2020-125 |
+| 01.12.2021 | 01.01.2022 | Erlass | Erstfassung | RO/AGS 2021-167 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 02.12.2020 | 01.01.2021 | Erstfassung | RO/AGS 2020-125 |
+| Erlass | 01.12.2021 | 01.01.2022 | Erstfassung | RO/AGS 2021-167 |
