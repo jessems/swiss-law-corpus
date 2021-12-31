@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/6304/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/7038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la protection des sols
 
-du 20.08.2002 (version entrée en vigueur le 01.04.2019)
+du 20.08.2002 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -36,8 +36,8 @@ Arrête:
 - a) la Direction de l'aménagement, de l'environnement et des constructions;
 - b) la Direction des institutions, de l'agriculture et des forêts;
 - c) le Service de l'environnement (SEn);
-- d) le Service de l'agriculture (SAgri);
-- e) l'Institut agricole de l'Etat de Fribourg, à Grangeneuve (IAG);
+- d) …
+- e) Grangeneuve;
 - f) le Service des forêts et de la nature (SFN);
 - g) …
 - h) le Service des constructions et de l'aménagement (SeCa).
@@ -60,7 +60,7 @@ Arrête:
 
 <sup>1</sup> La Direction des institutions, de l'agriculture et des forêts prend les décisions prévues à l'article 6 al. 2, à l'article 8 al. 3 et 4, à l'article 9 al. 2 et à l'article 10 OSol pour les sols forestiers; elle fait de même pour les sols agricoles lors d'atteintes physiques ou d'atteintes chimiques d'origine agricole.
 
-<sup>2</sup> Elle peut déléguer certaines décisions au SAgri ou au SFN pour les cas cités à l'alinéa 1.
+<sup>2</sup> Elle peut déléguer certaines décisions à Grangeneuve ou au SFN pour les cas cités à l'alinéa 1.
 
 ###### Art. 5 Tâches du SEn
 
@@ -70,23 +70,21 @@ Arrête:
 
 <sup>3</sup> Il assure la coordination avec le cadastre des sites pollués.
 
-###### Art. 6 Tâches du SAgri
+###### Art. 6 …
 
-<sup>1</sup> Le SAgri participe à l'exécution de l'article 4 al. 1 et 3, de l'article 5, de l'article 8 al. 1 et 2 et de l'article 9 al. 1 OSol pour les sols agricoles, par les contrôles effectués dans le cadre des prestations écologiques requises.
+###### Art. 7 Tâches de Grangeneuve
 
-<sup>2</sup> Il veille à l'application de l'OSol pour les sols modifiés lors de chantiers en zone agricole. Il peut imposer à cet effet au maître d'ouvrage un suivi pédologique du chantier par une instance spécialisée.
+<sup>1</sup> Grangeneuve assume les tâches de prévention en matière de lutte contre les atteintes physiques des sols agricoles (techniques culturales, mesures actives, etc.) et contre les pollutions d'origine agricole.
 
-<sup>2<sup>bis</sup></sup> Il vérifie que les mesures actives de protection des sols contre l'érosion ont été intégrées dans les projets d'améliorations foncières, notamment de remaniements parcellaires, avant leur approbation par la Direction des institutions, de l'agriculture et des forêts.
-
-<sup>3</sup> Il est l'organe de préavis lors des demandes de permis de construire d'installations d'élevage d'animaux de rente.
-
-###### Art. 7 Tâches de l'IAG
-
-<sup>1</sup> L'IAG assume les tâches de prévention en matière de lutte contre les atteintes physiques des sols agricoles (techniques culturales, mesures actives, etc.) et contre les pollutions d'origine agricole.
-
-<sup>2</sup> Il est l'organe d'exécution de l'article 4 al. 1 et 3, de l'article 5, de l'article 8 al. 1 et 2 et de l'article 9 al. 1 OSol pour les sols agricoles, à l'exception du contrôle des mesures de protection des sols prévues dans les prestations écologiques requises.
+<sup>2</sup> Il est l'organe d'exécution de l'article 4 al. 1 et 3, de l'article 5, de l'article 8 al. 1 et 2 et de l'article 9 al. 1 OSol pour les sols agricoles.
 
 <sup>3</sup> Il contrôle les bilans de fumure pour les surfaces nécessaires à l'épandage des engrais provenant de matières organiques recyclées, notamment dans le cadre des demandes de permis de construire pour les installations d'élevage d'animaux de rente.
+
+<sup>4</sup> Il veille à l'application de l'OSol pour les sols modifiés lors de chantiers en zone agricole. Il peut imposer à cet effet au maître d'ouvrage un suivi pédologique du chantier par une instance spécialisée.
+
+<sup>5</sup> Il vérifie que les mesures actives de protection des sols contre l'érosion ont été intégrées dans les projets d'améliorations foncières, notamment de remaniements parcellaires, avant leur approbation par la Direction des institutions, de l'agriculture et des forêts.
+
+<sup>6</sup> Il est l'organe de préavis lors des demandes de permis de construire d'installations d'élevage d'animaux de rente.
 
 ###### Art. 8 Tâches du SFN
 
@@ -102,7 +100,7 @@ Arrête:
 
 ###### Art. 11 Coordination
 
-<sup>1</sup> Le groupe de coordination pour le sol est composé de représentants du SEn, de l'IAG, du SAgri, du SeCA et du SFN. Il établit le concept cantonal de protection des sols, selon les buts et principes fixés dans le plan directeur cantonal et selon les résultats du réseau de surveillance.
+<sup>1</sup> Le groupe de coordination pour le sol est composé de représentants du SEn, de Grangeneuve, du SeCA et du SFN. Il établit le concept cantonal de protection des sols, selon les buts et principes fixés dans le plan directeur cantonal et selon les résultats du réseau de surveillance.
 
 <sup>2</sup> Le coordinateur Sol, rattaché au SEn, est chargé de la coordination générale en matière de protection qualitative et quantitative des sols, qui prend en compte les relations nécessaires avec les autres cantons et les instances fédérales.
 
@@ -142,6 +140,17 @@ Arrête:
 | 02.04.2019 | Art. 8 | titre modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 8 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 11 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 1 al. 1, d) | abrogé | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 1 al. 1, e) | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 4 al. 2 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 6 | abrogé | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 7 | titre modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 7 al. 1 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 7 al. 2 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 7 al. 4 | introduit | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 7 al. 5 | introduit | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 7 al. 6 | introduit | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 11 al. 1 | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
@@ -151,16 +160,26 @@ Arrête:
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 1 al. 1, d) | abrogé | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 1 al. 1, e) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 1 al. 1, f) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 4 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 4 al. 2 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 6 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 6 | abrogé | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 | titre modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 7 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 7 al. 2 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 7 al. 4 | introduit | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 7 al. 5 | introduit | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 7 al. 6 | introduit | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | titre modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
@@ -171,3 +190,4 @@ Arrête:
 | Art. 11 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 11 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 11 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 11 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
