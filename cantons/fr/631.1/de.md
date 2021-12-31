@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6809/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/7058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die direkten Kantonssteuern
 
 (DStG)
 
-vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2021)
+vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -410,8 +410,19 @@ beschliesst:
 - c) die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - d) Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Artikel 19 Abs. 2 entfallen;
 - e) die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
+- f) gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 
-<sup>3</sup> Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
+<sup>3</sup> Nicht abziehbar sind insbesondere:
+
+- a) Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
+- b) Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+- c) Bussen und Geldstrafen;
+- d) finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+
+<sup>4</sup> Sind Sanktionen nach Abs. 3 Bst. c und d von einer ausländischen Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn:
+
+- a) die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+- b) die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
 
 ###### Art. 29 Selbstständige Erwerbstätigkeit – Abschreibungen
 
@@ -570,7 +581,7 @@ beschliesst:
 
 <sup>5</sup> Die steuerpflichtige Person, die infolge der Abzüge nach Artikel 36 von der Einkommenssteuer nicht betroffen wird, muss eine Mindeststeuer von 50 Franken entrichten. Diese Bestimmung gilt nicht für die steuerpflichtige Person, der der Abzug gemäss Artikel 36 Abs. 1 Bst. i gewährt wird.
 
-<sup>6</sup> Wenn Grundstücke in das Privatvermögen übergeführt werden, werden die auf diese Grundstücke entfallenden Steuern um 50 % herabgesetzt, wenn sie nicht innert 5 Jahren veräussert werden. Andernfalls wird eine Nachsteuer im Sinne der Artikel 192 ff. erhoben. Dieser Absatz gilt nicht, wenn Artikel 38b zur Anwendung kommt.
+<sup>6</sup> Wenn Grundstücke in das Privatvermögen überführt werden, werden die auf diese Grundstücke entfallenden Steuern um 50 % herabgesetzt, wenn sie nicht innert 5 Jahren veräussert werden. Andernfalls wird eine Nachsteuer im Sinne der Artikel 192 ff. erhoben. Die Steuern werden auch um 50 % herabgesetzt, wenn Grundstücke nach der Überführung ins Privatvermögen unentgeltlich an die Kinder übertragen werden. Dieser Absatz gilt nicht, wenn Artikel 38b zur Anwendung kommt.
 
 ###### Art. 38 Sonderfälle – Kapitalabfindungen für wiederkehrende Leistungen
 
@@ -827,6 +838,8 @@ beschliesst:
 - h) für die Vermögensbeträge über 1'200'000 Franken:
 
 <sup>2</sup> Vermögensbruchteile werden auf den nächst tieferen Betrag von 1000 Franken abgerundet.
+
+<sup>3</sup> Der nach Absatz 1a ermittelte mittlere Steuersatz wird um 40 % herabgesetzt für den Anteil am Privatvermögen entsprechend den Beteiligungsrechten am Aktien- oder Gesellschaftskapital einer Schweizer Kapitalgesellschaft oder Genossenschaft, deren Wertschriften nicht börsenkotiert sind und nicht regelmässig ausserbörslich gehandelt werden.
 
 ###### Art. 62a Ausgleich der Folgen der kalten Progression
 
@@ -1252,8 +1265,19 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 - c) die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 % des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind, sowie an Bund, Kantone, Gemeinden und deren Anstalten. Besteht ein erhebliches öffentliches Interesse, so kann der Staatsrat einen höheren Abzug bewilligen; sein Entscheid ist endgültig;
 - d) die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an die Versicherten bestimmte Überschüsse von Versicherungsgesellschaften;
 - e) die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
+- f) gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 
-<sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
+<sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören insbesondere:
+
+- a) Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
+- b) Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+- c) Bussen und Geldstrafen;
+- d) finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+
+<sup>3</sup> Sind Sanktionen nach Abs. 2, Bst. c und d von einer ausländischen Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn:
+
+- a) die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+- b) die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
 
 ###### Art. 101a Berechnung des Reingewinns – Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
 
@@ -1706,7 +1730,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 147 Eröffnung
 
-<sup>1</sup> Veranlagungsverfügungen und Ordnungsbussen werden der steuerpflichtigen Person schriftlich eröffnet; sie enthalten eine Rechtsmittelbelehrung. Die übrigen Verfügungen und Entscheide müssen zudem eine Begründung enthalten. Die Eröffnung erfolgt mit gewöhnlicher Postzustellung.
+<sup>1</sup> Veranlagungsverfügungen und Bussen werden der steuerpflichtigen Person schriftlich eröffnet; sie enthalten eine Rechtsmittelbelehrung. Die übrigen Verfügungen und Entscheide müssen zudem eine Begründung enthalten. Die Eröffnung erfolgt mit gewöhnlicher Postzustellung.
 
 <sup>2</sup> Ist der Aufenthalt einer steuerpflichtigen Person unbekannt oder befindet sie sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so wird ihr eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im Amtsblatt eröffnet.
 
@@ -2022,7 +2046,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>3</sup> Der Entscheid wird kurz begründet und mit einer Rechtsmittelbelehrung der steuerpflichtigen Person und dem betroffenen Gemeinderat schriftlich eröffnet.
 
-<sup>4</sup> Das Einspracheverfahren ist kostenfrei. Artikel 155 Abs. 2 gilt sinngemäss.
+<sup>4</sup> Das Einspracheverfahren ist kostenfrei. Artikel 218a Abs. 2 gilt sinngemäss.
 
 ## 5.7 Beschwerdeverfahren
 
@@ -3084,6 +3108,7 @@ BL/AGS 2000 f 267 / d 259
 | 16.10.2020 | Art. 62 Abs. 1 | aufgehoben | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 62 Abs. 1a | eingefügt | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 62 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 62 Abs. 3 | eingefügt | 01.01.2022 | 2020_140 |
 | 16.10.2020 | Art. 71 | Titel geändert | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 71 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 71 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
@@ -3134,6 +3159,23 @@ BL/AGS 2000 f 267 / d 259
 | 16.10.2020 | Art. 172 Abs. 3 | eingefügt | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 158 Abs. 3 | eingefügt | 01.01.2021 | 2020_141 |
 | 12.03.2021 | Art. 61 Abs. 3 | aufgehoben | 01.01.2021 | 2021_036 |
+| 06.10.2021 | Art. 147 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 03.11.2021 | Art. 28 Abs. 2, f) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 Abs. 3 | geändert | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 Abs. 3, a) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 Abs. 3, b) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 Abs. 3, c) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 Abs. 3, d) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 Abs. 4 | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 37 Abs. 6 | geändert | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 Abs. 1, f) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 Abs. 2 | geändert | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 Abs. 2, a) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 Abs. 2, b) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 Abs. 2, c) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 Abs. 2, d) | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 Abs. 3 | eingefügt | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 179 Abs. 4 | geändert | 01.01.2022 | 2021_142 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -3185,6 +3227,13 @@ BL/AGS 2000 f 267 / d 259
 | Art. 27 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 27 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 28 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 28 Abs. 2, f) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 Abs. 3 | geändert | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 Abs. 3, a) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 Abs. 3, b) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 Abs. 3, c) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 Abs. 3, d) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 Abs. 4 | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 29 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 31 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 32a | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
@@ -3222,6 +3271,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 37 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 37 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 37 | geändert | 08.10.2013 | 01.01.2014 | 2013_083 |
+| Art. 37 Abs. 6 | geändert | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 38a | eingefügt | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 38b | eingefügt | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 39 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
@@ -3244,6 +3294,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 62 Abs. 1 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62 Abs. 1a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 62 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2022 | 2020_140 |
 | Art. 62a | eingefügt | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 62a | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 66 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
@@ -3308,6 +3359,13 @@ BL/AGS 2000 f 267 / d 259
 | Art. 101 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 101 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 101 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 101 Abs. 1, f) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 Abs. 2 | geändert | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 Abs. 2, a) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 Abs. 2, b) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 Abs. 2, c) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 Abs. 2, d) | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 Abs. 3 | eingefügt | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 101a | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 103 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 103 Abs. 2 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
@@ -3371,6 +3429,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 143 Abs. 5 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143 Abs. 6 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143a | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 147 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 149 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 150 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 150 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |
@@ -3398,6 +3457,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 176 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
 | Art. 176 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
 | Art. 176 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 179 Abs. 4 | geändert | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 180 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
 | Art. 180 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
 | Art. 180 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
