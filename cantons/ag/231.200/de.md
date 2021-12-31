@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.200"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2020-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/2815/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.200/versions/3051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/95"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-Vom 22.02.2005 (Stand 01.04.2020)
+Vom 22.02.2005 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -170,7 +170,9 @@ beschliesst:
 
 <sup>1</sup> Beschwerden und Gesuche sind schriftlich einzureichen.
 
-<sup>2</sup> Das Verfahren richtet sich nach den einschlägigen Vorschriften des Bundesrechts über das Schuldbetreibungs- und Konkurswesen sowie über die Bundesrechtspflege. Die Aufsichtsbehörde holt die Vernehmlassung der Amtsstelle, gegen die sich die Eingabe wendet, und nötigenfalls Berichte der Gegenpartei oder Drittbeteiligter ein. Sie nimmt die ihr zur Abklärung des Sachverhalts angezeigt erscheinenden Erhebungen vor.
+<sup>2</sup> Soweit das SchKG keine abweichenden Bestimmungen enthält, sind für das Verfahren vor der unteren kantonalen Aufsichtsbehörde über die Betreibungsämter gemäss § 14 und vor der Aufsichtsbehörde über das Konkursamt gemäss § 17a die Bestimmungen des summarischen Verfahrens gemäss Art. 248 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^2] und für das Verfahren vor der oberen kantonalen Aufsichtsbehörde über die Betreibungsämter gemäss § 16 die Bestimmungen des Beschwerdeverfahrens gemäss Art. 319 ff. ZPO sinngemäss anwendbar. \*
+
+<sup>3</sup> Die Aufsichtsbehörde holt die Vernehmlassung der Amtsstelle, gegen die sich die Eingabe wendet, und nötigenfalls Berichte der Gegenpartei oder Drittbeteiligter ein. Sie nimmt die ihr zur Abklärung des Sachverhalts angezeigt erscheinenden Erhebungen vor. \*
 
 ###### § 23 2. Gerichtsverfahren
 
@@ -190,7 +192,7 @@ beschliesst:
 
 ###### § 26 1. Feiertage
 
-<sup>1</sup> Als staatlich anerkannter Feiertag im Sinne des Art. 31 Abs. 3 SchKG gilt:
+<sup>1</sup> Als staatlich anerkannte Feiertage gelten: \*
 
 - a) Neujahr
 - b) Berchtoldstag
@@ -209,11 +211,11 @@ beschliesst:
 
 ###### § 27 2. Depositenanstalten
 
-<sup>1</sup> Depositenanstalten im Sinne von Art. 24 SchKG sind neben der Aargauischen Kantonalbank die übrigen dem Bundesgesetz über die Banken und Sparkassen (Bankengesetz, BankG) vom 8. November 1934[^2] unterstellten Institute.
+<sup>1</sup> Depositenanstalten im Sinne von Art. 24 SchKG sind neben der Aargauischen Kantonalbank die übrigen dem Bundesgesetz über die Banken und Sparkassen (Bankengesetz, BankG) vom 8. November 1934[^3] unterstellten Institute.
 
 ###### § 28 3. Nach Art. 230a Abs. 3 SchKG zuständige Behörde
 
-<sup>1</sup> Das Finanzdepartement[^3] ist die nach Art. 230a Abs. 3 SchKG zuständige kantonale Behörde.
+<sup>1</sup> Das Finanzdepartement[^4] ist die nach Art. 230a Abs. 3 SchKG zuständige kantonale Behörde.
 
 # 4. Schluss- und Übergangsbestimmungen
 
@@ -228,13 +230,13 @@ beschliesst:
 
 ###### § 30 2. Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Ausführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (AGScHKG) vom 13. Oktober 1964[^4] ist aufgehoben.
+<sup>1</sup> Das Ausführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (AGScHKG) vom 13. Oktober 1964[^5] ist aufgehoben.
 
-<sup>2</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^5] wird wie folgt geändert:
+<sup>2</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^6] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht (EG OR) vom 27. Dezember 1911[^6] wird wie folgt geändert:
+<sup>3</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht (EG OR) vom 27. Dezember 1911[^7] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.* \*
 
@@ -258,7 +260,7 @@ Dr. Grünenfelder
 
 *Vom Bund genehmigt am: 28. November 2005*
 
-*Inkrafttreten: 1. Januar 2006*[^7]
+*Inkrafttreten: 1. Januar 2006*[^8]
 
 2005 S. 554
 
@@ -284,6 +286,9 @@ Dr. Grünenfelder
 | 17.09.2019 | 01.04.2020 | § 16 | Titel geändert | 2020/1-06 |
 | 17.09.2019 | 01.04.2020 | § 16 Abs. 1 | geändert | 2020/1-06 |
 | 17.09.2019 | 01.04.2020 | § 17a | eingefügt | 2020/1-06 |
+| 23.03.2021 | 01.01.2022 | § 22 Abs. 2 | geändert | 2021/12-14 |
+| 23.03.2021 | 01.01.2022 | § 22 Abs. 3 | eingefügt | 2021/12-14 |
+| 23.03.2021 | 01.01.2022 | § 26 Abs. 1 | geändert | 2021/12-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -303,15 +308,19 @@ Dr. Grünenfelder
 | § 20 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 20 Abs. 2 | 27.06.2017 | 01.01.2018 | geändert | 2017/9-09 |
 | § 21 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 22 Abs. 2 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-14 |
+| § 22 Abs. 3 | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-14 |
 | § 23 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 23 Abs. 2 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 24 | 24.03.2009 | 01.03.2010 | aufgehoben | 2010 S. 17 |
+| § 26 Abs. 1 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-14 |
 | § 30 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 
 [^1]: SR 281.1
-[^2]: SR 952.0
-[^3]: Heute: Departement Finanzen und Ressourcen
-[^4]: AGS Bd. 6 S. 269; Bd. 8 S. 779; Bd. 12 S. 394; 1997 S. 363; 2002 S. 387
-[^5]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378; 2003 S. 170; 2005 S. 174 (SAR 221.100)
-[^6]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387; 2003 S. 171 (SAR 210.200)
-[^7]: RRB vom 10. August 2005 (AGS 2005 S. 564)
+[^2]: SR 272
+[^3]: SR 952.0
+[^4]: Heute: Departement Finanzen und Ressourcen
+[^5]: AGS Bd. 6 S. 269; Bd. 8 S. 779; Bd. 12 S. 394; 1997 S. 363; 2002 S. 387
+[^6]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378; 2003 S. 170; 2005 S. 174 (SAR 221.100)
+[^7]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387; 2003 S. 171 (SAR 210.200)
+[^8]: RRB vom 10. August 2005 (AGS 2005 S. 564)
