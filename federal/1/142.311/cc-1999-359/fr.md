@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (Etat le 1<sup>er</sup> mai 2021)
+du 11 août 1999 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -699,7 +699,7 @@ Annexe 2
 
 (art. 2)
 
-# Etats d’origine ou de provenance exempts de persécutions
+# États d’origine ou de provenance exempts de persécutions
 
 | Albanie | Macédoine du Nord |
 |---|---|
@@ -738,17 +738,17 @@ Annexe 3
 
 |  | En pourcentage |  | En pourcentage |
 |---|---|---|---|
-| Argovie | 8,0 | Nidwald | 0,5 |
+| Argovie | 8,0 | Nidwalden | 0,5 |
 | Appenzell Rhodes-Extérieures | 0,6 | Obwald | 0,4 |
 | Appenzell Rhodes-Intérieures | 0,2 | Schaffhouse | 1,0 |
 | Bâle-Campagne | 3,4 | Schwyz | 1,9 |
 | Bâle-Ville | 2,3 | Soleure | 3,2 |
-| Berne | 12,1 | Saint-Gall | 5,9 |
-| Fribourg | 3,7 | Tessin | 4,1 |
-| Genève | 5,9 | Thurgovie | 3,2 |
+| Berne | 12,0 | Saint-Gall | 5,9 |
+| Fribourg | 3,8 | Tessin | 4,0 |
+| Genève | 5,8 | Thurgovie | 3,3 |
 | Glaris | 0,5 | Uri | 0,4 |
 | Grisons | 2,3 | Vaud | 9,4 |
-| Jura | 0,8 | Valais | 4,0 |
+| Jura | 0,9 | Valais | 4,0 |
 | Lucerne | 4,8 | Zoug | 1,5 |
 | Neuchâtel | 2,0 | Zurich | 17,9 |
 

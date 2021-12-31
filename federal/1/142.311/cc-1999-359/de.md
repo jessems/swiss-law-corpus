@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210501/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1*<br>*über Verfahrensfragen
 
 (Asylverordnung 1, AsylV 1)
 
-vom 11. August 1999 (Stand am 1. Mai 2021)
+vom 11. August 1999 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -745,12 +745,12 @@ Anhang 3
 | Appenzell IR | 0,2 | Schaffhausen | 1,0 |
 | Basel-Landschaft | 3,4 | Schwyz | 1,9 |
 | Basel-Stadt | 2,3 | Solothurn | 3,2 |
-| Bern | 12,1 | St. Gallen | 5,9 |
-| Freiburg | 3,7 | Tessin | 4,1 |
-| Genf | 5,9 | Thurgau | 3,2 |
+| Bern | 12,0 | St. Gallen | 5,9 |
+| Freiburg | 3,8 | Tessin | 4,0 |
+| Genf | 5,8 | Thurgau | 3,3 |
 | Glarus | 0,5 | Uri | 0,4 |
 | Graubünden | 2,3 | Waadt | 9,4 |
-| Jura | 0,8 | Wallis | 4,0 |
+| Jura | 0,9 | Wallis | 4,0 |
 | Luzern | 4,8 | Zug | 1,5 |
 | Neuenburg | 2,0 | Zürich | 17,9 |
 
@@ -880,7 +880,7 @@ Anhang 3
 [^124]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^125]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^126]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
-[^127]: [AS 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+[^127]: [AS 1991 1138; 1992 1618; 1995 5043; 1997 2775]
 [^128]: Eingefügt durch Ziff. I der V vom 4. Sept. 2013 (AS 2013 3065). Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^129]: AS 2008 5421
 [^130]: Eingefügt durch Anhang Ziff. 3 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
