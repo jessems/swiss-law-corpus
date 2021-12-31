@@ -4,16 +4,16 @@ sr: "641.202.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/186"
 title: "Ordonnance du DFF du 24 mars 2011 régissant l'exonération fiscale de livraisons de biens sur le territoire suisse en vue de l'exportation dans le trafic touristique"
 lang: "fr"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/186/20200801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-186-20200801-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/186/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-186-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
 641.202.2
 
-Ordonnance du DFF<br>régissant l’exonération fiscale de livraisons de biens sur le territoire suisse en vue de l’exportation dans le trafic touristique
+Ordonnance du DFF <br>régissant l’exonération fiscale de livraisons de biens sur le territoire suisse en vue de l’exportation dans le trafic touristique
 
-du 24 mars 2011 (Etat le 1<sup>er</sup> août 2020)
+du 24 mars 2011 (État le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral des finances (DFF),
 
@@ -43,6 +43,8 @@ Les conditions fixées à l’art. 1 sont considérées remplies si le fournisse
 
 ###### Art. 3 Document d’exportation
 
+<sup>1</sup>
+
 Le document d’exportation doit contenir:
 
 - a. la mention «Document d’exportation dans le cadre du trafic touristique»;
@@ -55,7 +57,7 @@ Le document d’exportation doit contenir:
 
 <sup>2</sup> Au moyen de leur signature, le fournisseur et l’acquéreur doivent attester qu’ils connaissent les conditions requises pour l’exonération fiscale et que les indications figurant sur le document sont correctes.
 
-###### Art. 4 Attestation de l’Administration fédérale des douanes<br>lors de l’exportation
+###### Art. 4 Attestation de l’Office fédéral de la douane et de la sécurité des frontières[^3] lors de l’exportation
 
 <sup>1</sup> Si les biens indiqués sur le document d’exportation sont acheminés vers le territoire douanier étranger par un bureau de douane occupé, l’acquéreur doit les déclarer verbalement auprès du bureau de douane tout en présentant le document d’exportation.
 
@@ -96,9 +98,9 @@ Les livraisons de biens sur le territoire suisse à des participants à des voya
 
 ###### Art. 8 Abrogation du droit en vigueur
 
-L’ordonnance du DFF du 11 décembre 2009 régissant l’exonération fiscale de livraisons de biens sur le territoire suisse en vue de l’exportation dans le trafic touristique[^3] est abrogée.
+L’ordonnance du DFF du 11 décembre 2009 régissant l’exonération fiscale de livraisons de biens sur le territoire suisse en vue de l’exportation dans le trafic touristique[^4] est abrogée.
 
-###### Art. 8a[^4] Disposition transitoire relative à la modification du 8 juin 2020
+###### Art. 8a[^5] Disposition transitoire relative à la modification du 8 juin 2020
 
 Si la remise à l’acheteur a lieu avant le 1<sup>er</sup> août 2020, les biens doivent être acheminés vers le territoire douanier étranger dans les 30 jours qui suivent leur remise à l’acheteur.
 
@@ -108,5 +110,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2011.
 
 [^1]: RS 641.20
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFF du 8 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2853).
-[^3]: [RO 2009 6813]
-[^4]: Introduit par le ch. I de l’O du DFF du 8 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2853).
+[^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^4]: [RO 2009 6813]
+[^5]: Introduit par le ch. I de l’O du DFF du 8 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2853).

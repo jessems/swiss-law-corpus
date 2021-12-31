@@ -4,16 +4,16 @@ sr: "641.202.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/186"
 title: "Ordinanza del DFF del 24 marzo 2011 concernente l'esenzione fiscale per forniture di beni sul territorio svizzero in vista dell'esportazione nel traffico turistico"
 lang: "it"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/186/20200801/it/xml/fedlex-data-admin-ch-eli-cc-2011-186-20200801-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/186/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-186-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
 641.202.2
 
-Ordinanza del DFF<br>concernente l’esenzione fiscale per forniture<br>di beni sul territorio svizzero in vista dell’esportazione<br>nel traffico turistico
+Ordinanza del DFF <br>concernente l’esenzione fiscale per forniture di beni sul territorio svizzero in vista dell’esportazione nel traffico turistico
 
-del 24 marzo 2011 (Stato 1° agosto 2020) (Stato 1° agosto 2020)
+del 24 marzo 2011 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -57,7 +57,7 @@ Il documento d’esportazione deve contenere:
 
 <sup>2</sup> Il fornitore e l’acquirente devono attestare con la loro firma di essere a conoscenza delle condizioni per l’esenzione fiscale e che le indicazioni figuranti sul documento sono esatte.
 
-###### Art. 4 Attestazione dell’Amministrazione federale<br>delle dogane all’atto dell’esportazione
+###### Art. 4 Attestazione dell’Ufficio federale della dogana e della sicurezza dei confini[^3] all’atto dell’esportazione
 
 <sup>1</sup> Se i beni elencati nel documento d’esportazione vengono trasferiti nel territorio doganale estero via un ufficio doganale occupato, l’acquirente deve notificarli oralmente presentando il documento d’esportazione.
 
@@ -98,9 +98,9 @@ Le forniture di beni sul territorio svizzero a gruppi di turisti sono esenti dal
 
 ###### Art. 8 Diritto previgente: abrogazione
 
-L’ordinanza del DFF dell’11 dicembre 2009[^3] concernente l’esenzione fiscale per forniture di beni sul territorio svizzero in vista dell’esportazione nel traffico turistico è abrogata.
+L’ordinanza del DFF dell’11 dicembre 2009[^4] concernente l’esenzione fiscale per forniture di beni sul territorio svizzero in vista dell’esportazione nel traffico turistico è abrogata.
 
-###### Art. 8a[^4] Disposizione transitoria della modifica dell’8 giugno 2020
+###### Art. 8a[^5] Disposizione transitoria della modifica dell’8 giugno 2020
 
 Se la consegna avviene prima del 1° agosto 2020, i beni devono essere trasferiti in territorio doganale estero entro 30 giorni dalla loro consegna all’acquirente.
 
@@ -110,5 +110,6 @@ La presente ordinanza entra in vigore il 1° maggio 2011.
 
 [^1]: RS 641.20
 [^2]: Nuovo testo giusta il n. I dell’O del DFF dell’8 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2853).
-[^3]: [RU 2009 6813, 2010 1473]
-[^4]: Introdotto dal n. I dell’O del DFF dell’8 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2853).
+[^3]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^4]: [RU 2009 6813, 2010 1473]
+[^5]: Introdotto dal n. I dell’O del DFF dell’8 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2853).

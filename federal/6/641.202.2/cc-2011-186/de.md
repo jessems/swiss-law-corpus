@@ -4,16 +4,16 @@ sr: "641.202.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/186"
 title: "Verordnung des EFD vom 24. März 2011 über die Steuerbefreiung von Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr"
 lang: "de"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/186/20200801/de/xml/fedlex-data-admin-ch-eli-cc-2011-186-20200801-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/186/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-186-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
 641.202.2
 
-Verordnung des EFD<br>über die Steuerbefreiung von Inlandlieferungen<br>von Gegenständen zwecks Ausfuhr im Reiseverkehr
+Verordnung des EFD <br>über die Steuerbefreiung von Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr
 
-vom 24. März 2011 (Stand am 1. August 2020)
+vom 24. März 2011 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -57,7 +57,7 @@ Das Ausfuhrdokument muss enthalten:
 
 <sup>2</sup> Der Lieferant oder die Lieferantin sowie der Abnehmer oder die Abnehmerin müssen mit ihrer Unterschrift bestätigen, dass sie die Voraussetzungen für eine Steuerbefreiung kennen und dass die Angaben auf dem Dokument richtig sind.
 
-###### Art. 4 Bestätigung durch die Eidgenössische Zollverwaltung<br>bei der Ausfuhr
+###### Art. 4 Bestätigung durch das Bundesamt für Zoll und Grenzsicherheit[^3] bei der Ausfuhr
 
 <sup>1</sup> Werden die im Ausfuhrdokument aufgeführten Gegenstände über eine besetzte Zollstelle ins Zollausland verbracht, so muss der Abnehmer oder die Abnehmerin sie unter Vorlage des Ausfuhrdokuments bei der Zollstelle mündlich anmelden.
 
@@ -98,9 +98,9 @@ Inlandlieferungen an Teilnehmende von geführten Gruppenreisen sind von der Mehr
 
 ###### Art. 8 Aufhebung bisherigen Rechts
 
-Die Verordnung des EFD vom 11. Dezember 2009[^3] über die Steuerbefreiung von Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr wird aufgehoben.
+Die Verordnung des EFD vom 11. Dezember 2009[^4] über die Steuerbefreiung von Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr wird aufgehoben.
 
-###### Art. 8a[^4] Übergangsbestimmung zur Änderung vom 8. Juni 2020
+###### Art. 8a[^5] Übergangsbestimmung zur Änderung vom 8. Juni 2020
 
 Findet die Übergabe vor dem 1. August 2020 statt, so müssen die Gegenstände innert 30 Tagen nach ihrer Übergabe an den Abnehmer oder die Abnehmerin ins Zollausland verbracht werden.
 
@@ -110,5 +110,6 @@ Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 
 [^1]: SR 641.20
 [^2]: Fassung gemäss Ziff. I der V des EFD vom 8. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2853).
-[^3]: [AS 2009 6813]
-[^4]: Eingefügt durch Ziff. I der V des EFD vom 8. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2853).
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^4]: [AS 2009 6813]
+[^5]: Eingefügt durch Ziff. I der V des EFD vom 8. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2853).
