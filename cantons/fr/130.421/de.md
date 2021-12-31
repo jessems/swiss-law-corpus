@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.421"
 title: "Richtlinien des Kantonsgerichts über die Vorarchivierung von Gerichtsakten und deren Ablieferung an das Staatsarchiv"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.421/versions/5075/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.421/versions/8401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6446"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Richtlinien des Kantonsgerichts über die Vorarchivierung von Gerichtsakten und deren Ablieferung an das Staatsarchiv
 
-vom 25.09.2000 (Fassung in Kraft getreten am 01.01.2011)
+vom 25.09.2000 (Fassung in Kraft getreten am 01.01.2022)
 
 Das Kantonsgericht des Staates Freiburg[^1]
 
@@ -35,11 +35,11 @@ beschliesst:
 
 <sup>1</sup> Diese Richtlinien richten sich an die Organe der Justiz, die der Aufsicht des Kantonsgerichts unterstellt sind.
 
-<sup>2</sup> Sie finden auf die Vorarchivierung von Dokumenten Anwendung, die gerichtliche Aktenhefte im Sinne der Artikel 14 ZPO und 52 StPO darstellen, nachdem den Parteien die von ihnen eingereichten Beweisurkunden zurückerstattet worden sind.
+<sup>2</sup> Sie finden auf die Vorarchivierung von Dokumenten Anwendung, die gerichtliche Aktenhefte im Sinne der Artikel 14 ZPO[^2] und 52 StPO[^3] darstellen, nachdem den Parteien die von ihnen eingereichten Beweisurkunden zurückerstattet worden sind.
 
 <sup>3</sup> Sie finden keine Anwendung auf Sammlungen von Urteilen, Entscheiden, Protokollen, Karteien und Register, die von der Behörde, von der sie herrühren, für unbeschränkte Zeit gebunden oder anderweitig fixiert aufbewahrt werden (abweichende gesetzliche Bestimmungen vorbehalten).
 
-<sup>4</sup> Besondere Bestimmungen des Bundes oder des Kantons, insbesondere jene des Reglements über die Sicherheit der Personendaten (DSR; SGF 17.15), bleiben vorbehalten.
+<sup>4</sup> Besondere Bestimmungen des Bundes oder des Kantons, insbesondere jene des Reglements über die Sicherheit der Personendaten (DSR; SGF 17.15)[^4], bleiben vorbehalten.
 
 # 2 Modalitäten der Vorarchivierung
 
@@ -55,7 +55,7 @@ beschliesst:
 
 ###### Art. 5 Aufbewahrung und Zugang
 
-<sup>1</sup> Die Aktenhefte werden in einem geeigneten, abgeschlossenen und ausreichend gegen Feuer und Feuchtigkeit geschützten Raum sorgfältig aufbewahrt. Die Sicherheit der Personendaten in den Vorarchivierungsdossiers muss sichergestellt werden (Art. 13 Abs. 1 DSR).
+<sup>1</sup> Die Aktenhefte werden in einem geeigneten, abgeschlossenen und ausreichend gegen Feuer und Feuchtigkeit geschützten Raum sorgfältig aufbewahrt. Die Sicherheit der Personendaten in den Vorarchivierungsdossiers muss sichergestellt werden (Art. 13 Abs. 1 DSR[^5]).
 
 <sup>2</sup> Die vorarchivierten Akten sind der Öffentlichkeit nicht zugänglich. Zum Zweck der wissenschaftlichen Forschung kann die betroffene Behörde mit Einwilligung des Kantonsgerichts Ausnahmen gewähren.
 
@@ -96,13 +96,13 @@ Davon abweichend beträgt die Aufbewahrungsdauer:
 - b) auf Persönlichkeiten oder Orte von besonderem Interesse beziehen;
 - c) auf Angelegenheiten beziehen, die wertvolle kulturelle Hinweise enthalten (soziale Bedingungen, Epochen, Entwicklungsfaktoren).
 
-<sup>2</sup> Die Stellungnahme der Kantonalen Behörde für Öffentlichkeit und Datenschutz wird vorgängig eingeholt.
+<sup>2</sup> Die Stellungnahme der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation wird vorgängig eingeholt.
 
 ###### Art. 9 Vernichtung
 
 <sup>1</sup> Akten, deren Archivierung gemäss Artikel 8 nicht vorgeschrieben ist, werden mit Einwilligung des Kantonsgerichts und mit Zustimmung des Staatsarchivs vernichtet.
 
-<sup>2</sup> Die Vernichtung muss auf geeignete Weise durchgeführt werden, um jede Möglichkeit einer Wiederherstellung auszuschliessen (Art. 13 Abs. 2 DSR).
+<sup>2</sup> Die Vernichtung muss auf geeignete Weise durchgeführt werden, um jede Möglichkeit einer Wiederherstellung auszuschliessen (Art. 13 Abs. 2 DSR[^6]).
 
 # 4 Schlussbestimmungen
 
@@ -120,6 +120,7 @@ BL/AGS 2000 f 567 / 544
 |---|---|---|---|---|
 | 25.09.2000 | Erlass | Grunderlass | 01.01.2001 | BL/AGS 2000 f 567 / 544 |
 | 14.12.2010 | Art. 8 | geändert | 01.01.2011 | 2010_144 |
+| 31.01.2022 | Art. 8 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -127,5 +128,11 @@ BL/AGS 2000 f 567 / 544
 |---|---|---|---|---|
 | Erlass | Grunderlass | 25.09.2000 | 01.01.2001 | BL/AGS 2000 f 567 / 544 |
 | Art. 8 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 8 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 
 [^1]: Erlass bis 31.12.2010 unter 131.0.421 eingeordnet.
+[^2]: SR 272
+[^3]: SR 312.0
+[^4]: SGF 17.15
+[^5]: SGF 17.15
+[^6]: SGF 17.15
