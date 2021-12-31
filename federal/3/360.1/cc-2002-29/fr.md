@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordonnance du 30 novembre 2001 concernant l'exécution de tâches de police judiciaire au sein de l'Office fédéral de la police"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20170901/fr/xml/fedlex-data-admin-ch-eli-cc-2002-29-20170901-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>concernant l’exécution de tâches de police judiciaire au sein de l’Office fédéral de la police
 
-du 30 novembre 2001 (Etat le 1<sup>er</sup> septembre 2017)
+du 30 novembre 2001 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -103,14 +103,14 @@ Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin e
 
 - a. les autres services de fedpol;
 - b. les autorités compétentes en matière de correspondance téléphonique, télégraphique et postale, pour ordonner et exécuter des mesures de surveillance;
-- c. les autorités d’autres Etats exerçant des fonctions de poursuite pénale et de police, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
+- c. les autorités d’autres États exerçant des fonctions de poursuite pénale et de police, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - d. les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment EUROPOL et INTERPOL), dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - e. les autorités financières de la Confédération et des cantons;
 - f. l’Administration fédérale des finances;
 - g. l’Autorité fédérale de surveillance des marchés financiers[^15];
 - h. la Commission fédérale des maisons de jeu;
 - i. l’Autorité fédérale de surveillance des marchés financiers[^16];
-- j. le Secrétariat d’Etat à l’économie;
+- j. le Secrétariat d’État à l’économie;
 - k. les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 4, let. c et d, LMSI[^17];
 - l. l’Office fédéral de l’aviation civile;
 - m. les autorités compétentes en matière d’acquisition de terrains par des personnes résidant à l’étranger;
@@ -122,7 +122,7 @@ Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin e
 Afin de les assister dans l’accomplissement de leurs tâches légales, la Police judiciaire fédérale peut en outre communiquer spontanément des données personnelles aux autorités suivantes:
 
 - a. les autres services de fedpol;
-- b. les autorités d’autres Etats exerçant des fonctions de poursuite pénale, pour leurs enquêtes de police judiciaire, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
+- b. les autorités d’autres États exerçant des fonctions de poursuite pénale, pour leurs enquêtes de police judiciaire, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - c. les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment EUROPOL et INTERPOL), pour le traitement d’affaires déterminées, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - d. les autorités financières de la Confédération et des cantons, pour leurs enquêtes de police judiciaire dans le domaine fiscal;
 - e. l’Administration fédérale des finances, dans le cadre des procédures pénales administratives qu’elle mène;
@@ -137,7 +137,7 @@ Afin de les assister dans l’accomplissement de leurs tâches légales, la Poli
 
 ###### Art. 7 Restrictions de communication de données
 
-<sup>1</sup> Lors de la communication de données, les interdictions portant sur l’utilisation doivent être respectées. La Police judiciaire fédérale ne peut communiquer à des Etats étrangers des données concernant des demandeurs d’asile, des réfugiés, des personnes à protéger ou des personnes provisoirement admises qu’après consultation de l’office fédéral compétent.
+<sup>1</sup> Lors de la communication de données, les interdictions portant sur l’utilisation doivent être respectées. La Police judiciaire fédérale ne peut communiquer à des États étrangers des données concernant des demandeurs d’asile, des réfugiés, des personnes à protéger ou des personnes provisoirement admises qu’après consultation de l’office fédéral compétent.
 
 <sup>2</sup> La Police judiciaire fédérale refuse ou restreint la communication de données si des intérêts prépondérants publics ou privés s’y opposent.
 
@@ -147,24 +147,24 @@ Afin de les assister dans l’accomplissement de leurs tâches légales, la Poli
 
 ###### Art. 8 Agents de liaison
 
-<sup>1</sup> Les agents de liaison sont déclarés comme attachés diplomatiques de l’Ambassade de Suisse dans l’Etat d’accueil. Ils sont placés sous la conduite de la division principale Coopération policière internationale.[^23]
+<sup>1</sup> Les agents de liaison sont déclarés comme attachés diplomatiques de l’Ambassade de Suisse dans l’État d’accueil. Ils sont placés sous la conduite de la division principale Coopération policière internationale.[^23]
 
 <sup>2</sup>
 
 Ils sont chargés en particulier des tâches suivantes:
 
-- a. défendre tous les intérêts des autorités de poursuite pénale suisses dans l’Etat d’accueil, dans les domaines de la criminalité organisée, dans d’autres affaires importantes de police judiciaire susceptibles de donner lieu à une entraide judiciaire et, de manière subsidiaire, dans le domaine de la criminalité économique;
-- b. assister les autorités de poursuite pénale de l’Etat d’accueil dans des affaires importantes de police judiciaire susceptibles de donner lieu à une entraide judiciaire;
+- a. défendre tous les intérêts des autorités de poursuite pénale suisses dans l’État d’accueil, dans les domaines de la criminalité organisée, dans d’autres affaires importantes de police judiciaire susceptibles de donner lieu à une entraide judiciaire et, de manière subsidiaire, dans le domaine de la criminalité économique;
+- b. assister les autorités de poursuite pénale de l’État d’accueil dans des affaires importantes de police judiciaire susceptibles de donner lieu à une entraide judiciaire;
 - c. rassembler et échanger des informations dans les domaines relevant de la compétence de la Police judiciaire fédérale, notamment concernant l’analyse de formes nouvelles de criminalité;
-- d. conseiller les autorités de poursuite pénale de l’Etat d’accueil dans les domaines relevant de la compétence de la Police judiciaire fédérale;
+- d. conseiller les autorités de poursuite pénale de l’État d’accueil dans les domaines relevant de la compétence de la Police judiciaire fédérale;
 - e. participer à des conférences et congrès organisés dans la région de stationnement sur des thèmes relevant de la compétence de la Police judiciaire fédérale;
 - f. coopérer avec les autorités suisses sur toutes les questions relatives à l’entraide judiciaire et à l’extradition.
 
 <sup>3</sup> Pour remplir leurs tâches, ils coopèrent avec les autorités étrangères, dans le cadre de l’art. 13, al. 2, LOC et de l’art. 6, al. 2, let. a et b, de la présente ordonnance. La coopération avec les autorités nationales est régie par les art. 4 à 7.
 
-<sup>3bis</sup> D’entente avec l’Administration fédérale des douanes (AFD), fedpol peut déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’AFD. Dans le cadre des tâches confiées par fedpol, les agents de liaison de l’AFD possèdent les mêmes droits que les agents de liaison de fedpol quant à l’accès aux systèmes d’information et au traitement des données, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches.[^24]
+<sup>3bis</sup> D’entente avec l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^24], fedpol peut déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’OFDF. Dans le cadre des tâches confiées par fedpol, les agents de liaison de l’OFDF possèdent les mêmes droits que les agents de liaison de fedpol quant à l’accès aux systèmes d’information et au traitement des données, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches.[^25]
 
-<sup>4</sup> Le Département fédéral de justice et police est habilité à conclure avec les Etats étrangers des accords portant sur le stationnement d’agents de liaison de fedpol.[^25]
+<sup>4</sup> Le Département fédéral de justice et police est habilité à conclure avec les États étrangers des accords portant sur le stationnement d’agents de liaison de fedpol.[^26]
 
 ###### Art. 9 Obligation d’informer dans le domaine du crime organisé
 
@@ -183,11 +183,11 @@ Ces autorités doivent fournir des renseignements sur l’ouverture et la suspen
 
 ###### Art. 10 Obligation d’informer dans le domaine du trafic illicite de stupéfiants
 
-<sup>1</sup> Sont soumis à l’obligation d’informer conformément à l’art. 10 LOC les autorités de poursuite pénale, notamment les ministères publics, les juges d’instruction, les autorités d’entraide judiciaire et les organes de la police judiciaire des cantons, qui sont chargées de réprimer les infractions à la LStup[^26].
+<sup>1</sup> Sont soumis à l’obligation d’informer conformément à l’art. 10 LOC les autorités de poursuite pénale, notamment les ministères publics, les juges d’instruction, les autorités d’entraide judiciaire et les organes de la police judiciaire des cantons, qui sont chargées de réprimer les infractions à la LStup[^27].
 
 <sup>2</sup> Ces autorités doivent signaler conformément à l’art. 10 LOC toutes les enquêtes ouvertes sur une infraction à la LStup, ainsi que les mesures techniques de surveillance en rapport avec ces enquêtes. Si l’infraction concerne exclusivement la consommation ou le commerce de petites quantités de stupéfiants, le service soumis à l’obligation d’informer est autorisé, tout en invoquant ces circonstances, à ne fournir que de brèves informations.
 
-###### Art. 10a[^27] Aide financière allouée à l’Institut suisse de police
+###### Art. 10a[^28] Aide financière allouée à l’Institut suisse de police
 
 <sup>1</sup> Les prestations de l’Institut suisse de police (ISP) donnant droit à une aide financière de la Confédération sont notamment les cours de formation et de formation continue qui ont trait à la sûreté intérieure et qui sont organisés en faveur des collaborateurs de la Confédération ou des organes de sûreté cantonaux. L’aide financière est fixée forfaitairement sur la base du programme annuel de l’ISP.
 
@@ -195,9 +195,9 @@ Ces autorités doivent fournir des renseignements sur l’ouverture et la suspen
 
 ###### Art. 11 Abrogation du droit en vigueur
 
-L’ordonnance du 19 novembre 1997 sur les Offices centraux de police criminelle près l’Office fédéral de la police[^28] est abrogée.
+L’ordonnance du 19 novembre 1997 sur les Offices centraux de police criminelle près l’Office fédéral de la police[^29] est abrogée.
 
-###### Art. 12[^29] Entrée en vigueur
+###### Art. 12[^30] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002.
 
@@ -224,9 +224,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002.
 [^21]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^22]: RS 152.1
 [^23]: Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^24]: Introduit par le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^25]: Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^26]: RS 812.121
-[^27]: Introduit par le ch. II 5 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^28]: [RO 1998 34, 2000 766 art. 125 ch. 1]
-[^29]: Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^24]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^25]: Introduit par le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+[^26]: Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+[^27]: RS 812.121
+[^28]: Introduit par le ch. II 5 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^29]: [RO 1998 34, 2000 766 art. 125 ch. 1]
+[^30]: Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
