@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192514/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Januar 2021)
+vom 31. Mai 2005 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -123,11 +123,10 @@ Die Kantonskanzlei besorgt den Weibeldienst.
 
 Ausserrhodische Gesetzessammlung
 
-142.121
-
 III. Vorbereitung der Geschäfte
 Art. 7
 
+142.121
 (1.3.)
 
 Zuweisung
@@ -275,8 +274,8 @@ Bei Investitionen sind zudem die wiederkehrenden Kosten wie Betriebsund Unterhal
 4
 
 Bei Geschäften, die zusätzlich organisatorische Veränderungen bedingen,
-sind die Auswirkungen auf die Ablauforganisation, die Aufgabenerfüllung und
-die Stellenbesetzung zu beschreiben.
+sind die Auswirkungen auf die Ablauforganisation, die Aufgabenerfüllung
+und die Stellenbesetzung zu beschreiben.
 5
 
 Der Antrag ist dem Departement Finanzen mindestens zwei Wochen vor
@@ -533,7 +532,7 @@ Ist ein Geschäft unbestritten, gilt der Antrag ohne Abstimmung als angenommen.
 2
 
 Bestrittene Geschäfte werden zur Abstimmung gebracht. Die Abstimmungen erfolgen offen und durch Handzeichen. Die Reihenfolge richtet sich
-sinngemäss nach den entsprechenden Bestimmungen der Geschäftsordnung des Kantonsrates1).
+sinngemäss nach den entsprechenden Bestimmungen der Geschäftsordnung des Kantonsrates2).
 Art. 27
 1
 
@@ -563,7 +562,7 @@ Geschäfte, die Beschlüsse sowie allfällige Bemerkungen zu den Verhandlungen e
 
 Nichteintretensentscheide, der Rückzug von Geschäften und Rückweisungen einschliesslich allfälliger Handlungsanweisungen werden im Sitzungsjournal vermerkt.
 
-1)
+2)
 
 bGS 141.2
 
@@ -780,7 +779,8 @@ Ist der Einsitz externer Fachpersonen in einer Kommission notwendig,
 kann der Regierungsrat für diese Personen höhere Taggelder bewilligen. *
 3
 
-Wer ein Präsidium bekleidet und Anspruch auf Taggelder hat, erhält pro Sitzung eine Zulage von Fr. 50.–.
+Wer ein Präsidium bekleidet und Anspruch auf Taggelder hat, erhält pro
+Sitzung eine Zulage von Fr. 50.–.
 4
 
 Die Entschädigung von Spesen richtet sich nach dem Reglement über die
@@ -1010,8 +1010,8 @@ Koordination und Festlegung der Informatikplanung;
 Steuerung von wichtigen departementsübergreifenden Informatikanwendungen;
 gegenseitiger Informationsaustausch zu departementsübergreifenden
 Themen;
-Erarbeitung von Richtlinien und Arbeitshilfen in organisatorischen und
-administrativen Belangen, soweit keine anderen Stellen dafür zuständig sind;
+Erarbeitung von Richtlinien und Arbeitshilfen in organisatorischen
+und administrativen Belangen, soweit keine anderen Stellen dafür zuständig sind;
 Beratung von Geschäften, welche die Mitglieder einbringen.
 
 2
@@ -1109,9 +1109,8 @@ Der Regierungsrat informiert die in eine Administrativuntersuchung einbezogenen 
 die Folgen der Administrativuntersuchung.
 4
 
-Die Ergebnisse einer Administrativuntersuchung können zum Anlass für die
-Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen
-werden.
+Die Ergebnisse einer Administrativuntersuchung können zum Anlass für
+die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
 
 5. Abschnitt: Schlussbestimmung
 Art. 46
@@ -1987,6 +1986,8 @@ Beschluss
 23.06.2020
 25.08.2020
 08.12.2020
+01.06.2021
+21.12.2021
 
 Inkrafttreten
 01.01.2016
@@ -2009,6 +2010,8 @@ Inkrafttreten
 01.08.2020
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
 
 Element
 Art. 45 Abs. 1, f)
@@ -2031,6 +2034,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2048,6 +2053,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2076,6 +2083,8 @@ Lf. Nr. / Abl.
 1404 / 2020, S. 804
 1405 / 28.08.2020
 1415 / 11.12.2020
+1431 / 04.06.2021
+1447 / 24.12.2021
 
 23
 
@@ -2931,6 +2940,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -2953,6 +2964,8 @@ Beschluss
 23.06.2020
 25.08.2020
 08.12.2020
+01.06.2021
+21.12.2021
 
 Inkrafttreten
 01.01.2016
@@ -2975,6 +2988,8 @@ Inkrafttreten
 01.08.2020
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
 
 Änderung
 eingefügt
@@ -2992,6 +3007,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3020,6 +3037,8 @@ Lf. Nr. / Abl.
 1404 / 2020, S. 804
 1405 / 28.08.2020
 1415 / 11.12.2020
+1431 / 04.06.2021
+1447 / 24.12.2021
 
 27
 
@@ -3035,10 +3054,10 @@ Aufgaben
 1 Kantonskanzlei (KK)
 1000 Kanzleidienste (KD)
 
-Sekretariat von Regierungsrat und Kantonsrat; politische Planung für
-Regierungsrat und Kantonsrat; Regierungsprogramm; Verbindung und
-Koordination zwischen Regierungsrat und Kantonsrat; Koordination
-der Aussenbeziehungen; Amtliche Publikationen; Wahlen und Abstimmungen; Parlamentsdienst inkl. Weibeldienst
+Sekretariat Regierungsrat; politische Planung; Regierungsprogramm;
+Verbindung und Koordination zwischen Regierungsrat und Kantonsrat;
+Koordination der Aussenbeziehungen; Amtliche Publikationen; Wahlen
+und Abstimmungen; Weibeldienst für Regierungsrat
 
 1001 Passbüro (PB)
 
@@ -3062,6 +3081,11 @@ Gesamtauftritts (CD/CI, Internet); Radio- und Fernsehwesen
 1300 Staatsarchiv (StAAR)
 
 Vollzug der Archivgesetzgebung; Archäologie; Paläontologie
+
+1400 Parlamentsdienst (PD)
+
+Vorbereitung der Ratssitzungen; Aktuariate des Büros und der Kommissionen; Protokollführung im Rat; Information und Dokumentation
+des Rates und seiner Organe
 
 Anhang zur Organisationsverordnung
 
@@ -3324,16 +3348,14 @@ Forstwesen; gravitative Naturgefahren; Staatswald
 
 Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 
-5300 Amt für Umwelt (AfU)
-
-Überwachung des Umweltzustandes; Umwelt-Schadendienst; Umweltverträglichkeitsprüfung
-
 Anhang zur Organisationsverordnung
+
+5300 Amt für Umwelt (AfU)
+5301 Abteilung Wasser und Stoffe
 
 142.121
 
-5301 Abteilung Wasser und Stoffe
-
+Überwachung des Umweltzustandes; Umwelt-Schadendienst; Umweltverträglichkeitsprüfung
 Gewässerschutz; Gewässernutzung; Fischerei; Nutzung des Untergrundes; Chemikalien; Störfallwesen; Abfälle und Altlasten; Lageranlagen; Deponien; Neobiota; Koordinationsstelle Wasser; Strahlenschutz
 
 5302 Abteilung Energie
@@ -3368,13 +3390,13 @@ Eich- und Messwesen
 Führen des Handelsregisters; Grundstückerwerb durch Personen im
 Ausland
 
-Anhang zur Organisationsverordnung
-
 5500 Amt für Landwirtschaft (ALW)
 
-142.121
-
 Strukturverbesserung; Landwirtschaftliche Kreditkasse; landwirtschaftlicher Inspektionsdienst
+
+Anhang zur Organisationsverordnung
+
+142.121
 
 5501 Abteilung Direktzahlung und Tierzucht
 
@@ -3392,20 +3414,17 @@ Arbeitslosenversicherung und öffentliche Arbeitsvermittlung
 6 Departement Inneres und Sicherheit (DIS)
 6000 Departementssekretariat (DS DIS)
 
-6001 Justizsekretariat (JS)
+Rechtsdienst, Aufsicht über Gemeinden und andere Körperschaften
+des öffentlichen Rechts; Spiel- und Lotteriewesen; Datenschutz;
+Grundbuch- und Beurkundungsinspektorat; Stiftungsaufsicht; Schuldbetreibungs- und Konkurswesen; Aufsicht berufsmässige Ehe- oder
+Partnerschaftsvermittlung von Personen oder an Personen aus dem
+Ausland; geistiges Eigentum; unlauterer Wettbewerb; Gesetzgebung
+über das Zivilrecht und die Zivilrechtspflege; Statistik (Organisation
+und Verbindungstelle)
+
 6100 Amt für Inneres (AfI)
 
-Aufsicht über Gemeinden und andere Körperschaften des öffentlichen
-Rechts; Spiel- und Lotteriewesen; Datenschutz; Grundbuch- und
-Beurkundungsinspektorat; Stiftungsaufsicht; Schuldbetreibungs- und
-Konkurswesen; Aufsicht berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland; geistiges Eigentum; unlauterer Wettbewerb; Gesetzgebung über das
-Zivilrecht und die Zivilrechtspflege; Statistik (Organisation und Verbindungstelle)
-Straf- und Massnahmenvollzug; Strafregister; Bewährungshilfe
 Ausländer- und Asylrecht; Bürgerrecht und Zivilstand
-
-Anhang zur Organisationsverordnung
-
-142.121
 
 6101 Abteilung Bürgerrecht und Zivilstand (ABZ)
 
@@ -3414,6 +3433,8 @@ Einbürgerungen; Aufsicht über die Zivilstandsämter; Namensänderungen; Prüfu
 6102 Abteilung Migration (MIA)
 
 Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche Zwangsmassnahmen
+
+Anhang zur Organisationsverordnung
 
 6200 Strassenverkehrsamt (STVA)
 
@@ -3428,6 +3449,8 @@ Motorfahrzeugsteuern; Administrativmassnahmen
 Führerprüfungen; Fahrzeugprüfungen
 
 6300 Amt für Militär und Bevölkerungsschutz (MBS)
+
+142.121
 
 Kantonaler Führungsstab
 
@@ -3462,15 +3485,18 @@ Fahndung und Ermittlung; Jugendkontakt; Sicherheitsberatung
 Verkehr; Intervention bei Häuslicher Gewalt und Stalking; Bewilligung
 von Veranstaltungen und Anlässen
 
-Anhang zur Organisationsverordnung
-
 6405 Sicherheitspolizei (Sipo)
-
-6500 Staatsanwaltschaft (LeiSta)
 
 Ordnungsdienst; Vollzug der Waffengesetzgebung; Bewilligungen für
 private Sicherheitsdienste; Feuerwerksverkaufsbewilligungen;
 Sprengmittelerwerbsscheine
+
+Anhang zur Organisationsverordnung
+
+6500 Staatsanwaltschaft (LeiSta)
+
+142.121
+
 Rechtshilfe
 
 6501 Abteilung Erwachsenenstrafrecht (STA)
@@ -3481,10 +3507,14 @@ Strafverfolgung
 
 Strafverfolgung; Prävention
 
-6600 Strafanstalt Gmünden (STAG)
-Assekuranz (AAR)
+6550 Amt für Justizvollzug (AfJV)
 
-142.121
+Straf- und Massnahmenvollzug, Gefängnisse, Strafregister, Bewährungshilfe
+
+6600 Strafanstalt Gmünden (STAG)
 
 Strafvollzug; Vollzug Ausschaffungshaft; Vollzug Untersuchungshaft
+
+Assekuranz (AAR)
+
 Feuerschutz
