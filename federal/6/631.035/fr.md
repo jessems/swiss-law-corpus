@@ -4,38 +4,38 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20180501/fr/xml/fedlex-data-admin-ch-eli-cc-2007-255-20180501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-255-20220101-fr-xml-4.xml"
 format: "akn"
 ---
 
 631.035
 
-Ordonnance<br>sur les émoluments de l’Administration fédérale<br>des douanes
+Ordonnance<br>sur les émoluments de l’Office fédéral<br>de la douane et de la sécurité des frontières[^1]
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> mai 2018)
+du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 89, al. 2 et 3, de la loi du 18 mars 2005 sur les douanes (LD)[^1],
+vu l’art. 89, al. 2 et 3, de la loi du 18 mars 2005 sur les douanes (LD)[^2],
 
 arrête:
 
 ###### Art. 1 Principe
 
-<sup>1</sup> L’Administration fédérale des douanes (administration des douanes) ne perçoit aucun émolument pour les décisions qu’elle rend et les prestations qu’elle fournit dans le cadre de son activité ordinaire.
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) ne perçoit aucun émolument pour les décisions qu’il rend et les prestations qu’il fournit dans le cadre de son activité ordinaire.
 
-<sup>2</sup> Elle perçoit les émoluments mentionnés dans l’annexe pour ses décisions et prestations particulières.
+<sup>2</sup> Il perçoit les émoluments mentionnés dans l’annexe pour ses décisions et prestations particulières.
 
 ###### Art. 2 Applicabilité de l’OGEmol
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^2] s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de réglementation particulière.
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^3] s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de réglementation particulière.
 
 ###### Art. 3 Non-versement de l’avance
 
-Si l’avance ou la garantie requise en vertu de l’art. 10 OGEmol[^3] n’est pas versée, l’administration des douanes ne fournit pas sa prestation.
+Si l’avance ou la garantie requise en vertu de l’art. 10 OGEmol[^4] n’est pas versée, l’OFDF ne fournit pas sa prestation.
 
-###### Art. 4 Emolument forfaitaire
+###### Art. 4 Émolument forfaitaire
 
 En accord avec l’assujetti, les directions d’arrondissement peuvent percevoir un émolument forfaitaire pour des opérations officielles similaires à caractère répétitif.
 
@@ -45,7 +45,7 @@ Les bureaux de douane peuvent, pour de justes motifs, renoncer à percevoir tout
 
 ###### Art. 6 Abrogation du droit en vigueur
 
-L’ordonnance du 22 août 1984 sur les taxes de l’administration des douanes[^4] est abrogée.
+L’ordonnance du 22 août 1984 sur les taxes de l’administration des douanes[^5] est abrogée.
 
 ###### Art. 7 Entrée en vigueur
 
@@ -57,11 +57,11 @@ Annexe
 
 # Tarif des émoluments
 
-| Chiffre | Emolument |
+| Chiffre | Émolument |
 |---|---|
-| 1 Emoluments calculés selon le tarif horaire |  |
+| 1 Émoluments calculés selon le tarif horaire |  |
 | 1.1 Un émolument est perçu: |  |
-| – pour les opérations officielles exécutées hors de l’emplacement officiel;– pour les escortes, surveillances et contrôles;– pour la mise en place ou la tenue de contrôles incombant à l’assujetti, mais que celui-ci n’a pas exécutés ou qu’il a exécutés de manière non conforme aux prescriptions;– pour les rectifications et des annulations, y compris dans les procédures avec le système e-dec import (e-dec) ou avec le nouveau système de transit informatisé (NCTS);– pour les analyses chimico-techniques;– pour l’intervention de l’administration des douanes en matière de propriété intellectuelle (ch. 12) |  |
+| – pour les opérations officielles exécutées hors de l’emplacement officiel;– pour les escortes, surveillances et contrôles;– pour la mise en place ou la tenue de contrôles incombant à l’assujetti, mais que celui-ci n’a pas exécutés ou qu’il a exécutés de manière non conforme aux prescriptions;– pour les rectifications et des annulations, y compris dans les procédures avec le système e-dec import (e-dec) ou avec le nouveau système de transit informatisé (NCTS);– pour les analyses chimico-techniques;– pour l’intervention de l’OFDF en matière de propriété intellectuelle (ch. 12) |  |
 | par quart d’heure et par employé: | [tab] |
 | a. durant les heures d’ouverture | 22 fr. |
 | b. en dehors des heures d’ouverture | 27 fr. |
@@ -80,7 +80,7 @@ Annexe
 | a. durant les heures d’ouverture | 11 fr. |
 | b. en dehors des heures d’ouverture | 13.50 fr. |
 | 1.3 Aucun émolument n’est perçu: |  |
-| 1.31 pour les opérations officielles imputables à une erreur de l’administration des douanes; |  |
+| 1.31 pour les opérations officielles imputables à une erreur de l’OFDF; |  |
 | 1.32 dans la procédure e-dec: |  |
 | 1.321 pour les corrections de déclarations en douane sélectionnées (bloqué ou libre/avec) avant l’examen formel de déclaration en douane; |  |
 | 1.322 pour la transformation après l’échéance, de taxations provisoires en taxations définitives apurées automatiquement par e-dec; |  |
@@ -91,10 +91,10 @@ Annexe
 | 1.334 pour le traitement des listes internationales et de la liste nationale des cas en suspens *«E**n**trées en transit non liquidées»*; |  |
 | 1.34 pour les vérifications hors de l’emplacement officiel et les contrôles d’entreprises ainsi que les contrôles chez des expéditeurs/destinataires agréés ou dans des entrepôts douaniers ouverts sur ordre du bureau de douane; |  |
 | 1.35 pour la taxation durant les heures d’ouverture des bureaux de douane d’expositions; |  |
-| 1.36 pour l’apposition, par l’administration des douanes, de scellés et de marques douanières, selon ch. 1.23 (dont le nombre n’excède pas 20 pièces par envoi); |  |
-| 1.37 dans le trafic par chemin de fer, pour autant que du personnel de l’administration des douanes ne doive pas y être affecté:– pour la prise en charge du train;– pour le contrôle du train;– pour le contrôle du chargement; |  |
+| 1.36 pour l’apposition, par l’OFDF, de scellés et de marques douanières, selon ch. 1.23 (dont le nombre n’excède pas 20 pièces par envoi); |  |
+| 1.37 dans le trafic par chemin de fer, pour autant que du personnel de l’OFDF ne doive pas y être affecté:– pour la prise en charge du train;– pour le contrôle du train;– pour le contrôle du chargement; |  |
 | 1.38 dans le trafic aérien: pour les opérations officielles en relation directe avec la réparation d’aéronefs en service; |  |
-| 1.39 pour les analyses chimico-techniques ordonnées par l’administration des douanes. |  |
+| 1.39 pour les analyses chimico-techniques ordonnées par l’OFDF. |  |
 | 2 Taxation en dehors des heures d’ouverture du bureau de douane |  |
 | 2.1 Un émolument est perçu: pour la taxation en dehors des heures d’ouverture du bureau de douane | 30 fr. par taxation |
 | 2.2 Aucun émolument n’est perçu: |  |
@@ -114,7 +114,7 @@ Annexe
 | 2.284 pour le transit en cas de fermeture passagère d’un aéroport; |  |
 | 2.285 pour les marchandises sujettes à prompte détérioration; |  |
 | 2.29 dans le trafic de la zone frontière et dans le trafic des zones franches de la Haute-Savoie et du Pays de Gex. |  |
-| 3 Utilisation de balances, de grues et d’autres engins de l’administration des douanes: |  |
+| 3 Utilisation de balances, de grues et d’autres engins de l’OFDF: |  |
 | 3.1 Un émolument est perçu: |  |
 | 3.11 pour les pesages sur ponts-bascules et sur balances à pesage par roues | 30 fr. par pesage |
 | 3.12 pour les pesages sur d’autres balances | 2 fr. par 100 kg ou fraction de cette quantité max. 25 fr. par envoi |
@@ -125,7 +125,7 @@ Annexe
 | 3.22 pour les pesages/tarages sur ponts-bascules et sur balances à pesage par roues lors de pesages de contrôle ordonnés par la douane ou par la police, pour autant que le poids constaté ne soit pas contesté; |  |
 | 3.23 pour les pesages sur des balances placées dans les halles ou sur les quais:– effectués par l’assujetti sous sa responsabilité (sans surveillance de la douane);– dans le trafic avec les entreprises publiques de transport;– pour les pesages de contrôle, lorsque la différence de poids n’excède pas 3 % du poids annoncé;– dans le régime du transit national ou de l’admission temporaire;– pour les marchandises dans le trafic touristique et le trafic de frontière; |  |
 | 3.24 pour l’utilisation de grues et d’engins similaires:– lors de la présentation en douane;– sur ordre du bureau de douane. |  |
-| 4 Utilisation de locaux et d’emplacements officiels de l’administration des douanes en vue du dépôt de marchandises ou du stationnement de véhicules: |  |
+| 4 Utilisation de locaux et d’emplacements officiels de l’OFDF en vue du dépôt de marchandises ou du stationnement de véhicules: |  |
 | 4.1 Un émolument est perçu: |  |
 | 4.11 pour le dépôt de marchandises, par jour et par 100 kg ou fraction de cette quantité | 2 fr. min. 7 fr. |
 | 4.12 pour le stationnement de véhicules chargés ou vides, par jour et par véhicule ou combinaison de véhicules d’un poids total |  |
@@ -139,7 +139,7 @@ Annexe
 | 4.24 pour les marchandises déchargées sur un quai ou dans une halle douanière en vue de la taxation sur la base du poids net, d’un examen, d’un prélèvement d’échantillons ou pour le pesage, qui sont ensuite rechargées sur le véhicule d’arrivée; |  |
 | 4.25 pour les marchandises auxquelles l’assujetti à l’obligation de déclarer renonce; |  |
 | 4.26 pour les marchandises du trafic touristique laissées en dépôt; |  |
-| 4.27 pour les marchandises séquestrées, en tant qu’elles ne sont pas retenues dans le cadre de la collaboration de l’administration des douanes, en vertu de la législation applicable en matière de propriété intellectuelle. |  |
+| 4.27 pour les marchandises séquestrées, en tant qu’elles ne sont pas retenues dans le cadre de la collaboration de l’OFDF, en vertu de la législation applicable en matière de propriété intellectuelle. |  |
 | 5 Octroi d’autorisations et prolongation de délais: |  |
 | 5.1 Un émolument est perçu: |  |
 | 5.11 pour l’octroi d’autorisations: selon les circonstances, l’importance et le temps consacré | 20 fr. à 1000 fr. |
@@ -153,7 +153,7 @@ Annexe
 | 5.32 dans le trafic de perfectionnement actif ou passif: pour les autorisations accordées par les bureaux de douane; |  |
 | 5.33 pour les autorisations de franchissement de la frontière dans le terrain:– dans le trafic de la zone frontière;– dans le trafic de pacage frontalier;– pour des franchissements isolés de la frontière; |  |
 | 5.34 pour la prolongation de délais:5.341 – pour les marchandises du trafic touristique et les certificats de prise en note pour chevaux (form. 13.01);5.342 – pour les envois destinés aux diplomates;5.343 – lorsque le délai de déclaration n’a pas pu être observé en raison d’une erreur d’une entreprise publique de transports; |  |
-| 5.35 pour l’octroi de délais supplémentaires en vertu des art. 52 et 53 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^5] et des art. 61 et 68 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif [^6]. |  |
+| 5.35 pour l’octroi de délais supplémentaires en vertu des art. 52 et 53 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^6] et des art. 61 et 68 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif [^7]. |  |
 | 6 Cautionnements |  |
 | 6.1 Un émolument est perçu: pour l’acceptation de cautionnements | 30 fr. par cautionnement |
 | 6.2 Un émolument réduit est perçu: |  |
@@ -167,7 +167,7 @@ Annexe
 | 7.11 pour le contrôle lors de taxations effectuées sur la base d’un engagement d’emploi | 15 ct. par 100 kg brut, min 7 fr. par envoi |
 | 7.12 pour l’approbation d’une déclaration de garantie ou d’une déclaration particulière en vertu de la législation sur l’imposition des huiles minérales | 100 fr. |
 | 7.13 pour le traitement de demandes concernant l’octroi d’allégements fiscaux fondés sur la législation sur l’imposition des huiles minérales aux biocarburants:a. demandes pour carburants fondées sur l’art. 12*b*, al. 2, de la loi sur l’imposition des huiles minérales: | [tab] |
-| – demandes pour carburants qui sont fabriqués exclusivement à partir de de matières premières qui figurent dans la liste positive[^7] de la Direction générale des douanes | [tab]100 fr. |
+| – demandes pour carburants qui sont fabriqués exclusivement à partir de de matières premières qui figurent dans la liste positive[^8] de la Direction générale des douanes | [tab]100 fr. |
 | – autres demandes | [tab]300 fr. |
 | b. demandes pour autres carburants | [tab]1000 fr. |
 | 7.2 Aucun émolument n’est perçu: |  |
@@ -191,11 +191,11 @@ Annexe
 | 8.331 de redevances garanties dans le régime du transit national ou dans le régime de l’admission temporaire; |  |
 | 8.332 dans le régime du transit national, lorsque la taxation définitive n’a pas lieu par mise en compte des redevances garanties mais par application du numéro ou groupe tarifaire entrant réellement en ligne de compte; |  |
 | 8.333 de redevances garanties pour des marchandises taxées provisoirement dans les cas où la taxation provisoire est expressément prescrite ou qu’elle a été effectuée en raison de la TVA; |  |
-| 8.34 lors de remboursements imputables à une erreur de l’administration des douanes; |  |
+| 8.34 lors de remboursements imputables à une erreur de l’OFDF; |  |
 | 8.35 lors de remises de droits selon l’art. 86 LD; |  |
-| 8.36 lors de remboursements de l’impôt sur les véhicules automobiles en vertu de l’art. 19, al. 2, de la loi fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles[^8] (y compris les remboursements en cas de réduction subséquente de la contre-prestation) et de remboursements de l’impôt sur les véhicules automobiles perçu lors de la réimportation (marchandises indigènes en retour); |  |
-| 8.37 lors de remboursements et remises de la TVA:– liés à une modification de la contre-prestation, au sens de l’art. 54, al. 2, de la loi du 12 juin 2009 sur la TVA (LTVA)[^9];– liés à l’adaptation de l’impôt perçu sur des livraisons de remplacement;– effectués parce que l’administration des douanes a surévalué la base de calcul de l’impôt;– liés à des biens en retour d’origine suisse, en vertu de l’art. 53, al. 1, let. f, LTVA[^10];– liés à des remises d’impôt, en vertu de l’art. 64 LTVA[^11] (remise de l’impôt). |  |
-| 8.38 lors de remboursements de l’impôt sur les huiles minérales:– liés à la récupération des vapeurs d’hydrocarbures en entrepôt agréé ou aux marchandises réacheminées vers un entrepôt agréé, en vertu de l’art. 18, al. 1, let. a et b, de la loi du 21 juin 1996 sur l’imposition des huiles minérales (Limpmin)[^12] pour autant que la mise en compte ait lieu avec la déclaration fiscale périodique;– liés à des remises de l’impôt, en vertu de l’art. 26 Limpmin;– liés à la rectification subséquente d’une déclaration fiscale périodique;– liés à la transformation d’un entrepôt de réserves obligatoires en un entrepôt agréé;– liés à un rinçage effectué avec du carburant imposé. |  |
+| 8.36 lors de remboursements de l’impôt sur les véhicules automobiles en vertu de l’art. 19, al. 2, de la loi fédérale du 21 juin 1996 sur l’imposition des véhicules automobiles[^9] (y compris les remboursements en cas de réduction subséquente de la contre-prestation) et de remboursements de l’impôt sur les véhicules automobiles perçu lors de la réimportation (marchandises indigènes en retour); |  |
+| 8.37 lors de remboursements et remises de la TVA:– liés à une modification de la contre-prestation, au sens de l’art. 54, al. 2, de la loi du 12 juin 2009 sur la TVA (LTVA)[^10];– liés à l’adaptation de l’impôt perçu sur des livraisons de remplacement;– effectués parce que l’OFDF a surévalué la base de calcul de l’impôt;– liés à des biens en retour d’origine suisse, en vertu de l’art. 53, al. 1, let. f, LTVA[^11];– liés à des remises d’impôt, en vertu de l’art. 64 LTVA[^12] (remise de l’impôt). |  |
+| 8.38 lors de remboursements de l’impôt sur les huiles minérales:– liés à la récupération des vapeurs d’hydrocarbures en entrepôt agréé ou aux marchandises réacheminées vers un entrepôt agréé, en vertu de l’art. 18, al. 1, let. a et b, de la loi du 21 juin 1996 sur l’imposition des huiles minérales (Limpmin)[^13] pour autant que la mise en compte ait lieu avec la déclaration fiscale périodique;– liés à des remises de l’impôt, en vertu de l’art. 26 Limpmin;– liés à la rectification subséquente d’une déclaration fiscale périodique;– liés à la transformation d’un entrepôt de réserves obligatoires en un entrepôt agréé;– liés à un rinçage effectué avec du carburant imposé. |  |
 | 9 Attestations, authentifications, duplicata, photocopies et photographies |  |
 | 9.1 Un émolument est perçu: |  |
 | 9.11 pour l’établissement de certificats d’agrément (reconnaissance des scellements) concernant des véhicules et des conteneurs | 40 fr. par certificat |
@@ -217,22 +217,22 @@ Annexe
 | 9.33 pour les attestations, les authentifications et les duplicata ou la reproduction de documents établis à l’intention d’autorités suisses ou étrangères; |  |
 | 9.34 pour les attestations de taxation-UE lors de la première transmission par e-dec. |  |
 | 10 Application d’accords internationaux: |  |
-| 10.1 Convention du 20 mai 1987 relative à un régime de transit commun**[^13]** |  |
+| 10.1 Convention du 20 mai 1987 relative à un régime de transit commun**[^14]** |  |
 | 10.11 Un émolument est perçu pour: |  |
 | 10.111 l’authentification subséquente de documents T2L | 30 fr. |
 | 10.112 pour l’authentification de duplicata de:– documents d’accompagnement (DDA) dans le NCTS;– documents T2L;– listes de chargement;– récépissés;– DDA à titre de duplicata; (impression + timbre du bureau de douane); | 25 fr. par document |
 | 10.113 pour la répartition de DDA dans le NCTS et les documents T2L | 10 fr. par nouveau document |
 | 10.114 pour la décharge subséquente de DDA dans le NCTS en cas d’inobservation de la procédure ou du délai | émolument selon ch. 1 |
-| 10.2 Convention ATA du 6 décembre 1961**[^14]**; Convention du 26 juin 1990 relative à l’admission temporaire**[^15]** |  |
+| 10.2 Convention ATA du 6 décembre 1961**[^15]**; Convention du 26 juin 1990 relative à l’admission temporaire**[^16]** |  |
 | 10.21 Un émolument est perçu pour la régularisation des carnets ATA | 5 % des redevances d’entrée min. 20 fr. max. 100 fr. |
-| 10.3 Accords de libre-échange: ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine**[^16]** |  |
+| 10.3 Accords de libre-échange: ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine**[^17]** |  |
 | 10.31 Un émolument est perçu: |  |
 | 10.311 pour l’examen préalable du certificat de circulation des marchandises (CCM) | 40 fr. |
 | 10.312 pour le contrôle a posteriori, lorsque la preuve d’origine n’est pas conforme | émolument selon ch. 1 min. 40 fr. |
 | 10.313 pour l’établissement subséquent de CCM | 40 fr. par CCM |
 | 10.314 pour la répartition de CCM | 25 fr. par nouveau CCM |
 | 10.315 pour l’établissement de duplicata de CCM | 25 fr. par duplicata |
-| 10.4 Système généralisé de préférences (SGP): ordonnance du 30 mars 2011 relative aux règles d’origine**[^17]** |  |
+| 10.4 Système généralisé de préférences (SGP): ordonnance du 30 mars 2011 relative aux règles d’origine**[^18]** |  |
 | 10.41 Un émolument est perçu: |  |
 | 10.411 pour l’établissement subséquent de CO | 40 fr. par CO |
 | 10.412 pour la répartition de CO | 25 fr.par nouvelle form. |
@@ -244,7 +244,7 @@ Annexe
 | 11.112 – de duplicata de documents en rapport avec la perception de la RPLP ou de la RPLF | 20 fr. par document |
 | 11.12 pour d’autres activités en rapport avec la perception de la RPLP ou de la RPLF: |  |
 | 11.121 – correction de déclarations et de taxations en raison de manquements de la personne assujettie à la redevance | émolument selon ch. 1 |
-| 11.122 – acceptation de cautionnements généraux en tant que sûreté d’un compte RPLP ou d’un compte en douane dans la procédure centralisée de décompte de l’administration des douanes | émolument selon ch. 6 |
+| 11.122 – acceptation de cautionnements généraux en tant que sûreté d’un compte RPLP ou d’un compte en douane dans la procédure centralisée de décompte de l’OFDF | émolument selon ch. 6 |
 | 11.123 – établissement de certificats de conformité par les stations de montage | 20 fr. par justificatif |
 | 11.13 Remboursements | émolument selon ch. 8.13, compte tenu du ch. 8.34 |
 | 11.14 Perception subséquente de la RPLF dans le trafic de ligne: surcroît de travail dû à la présentation tardive de la déclaration | émolument selon ch. 1 |
@@ -256,10 +256,10 @@ Annexe
 | 11.25 pour l’établissement de rappels en cas d’inobservation du délai de déclaration ou du délai de paiement; |  |
 | 11.26 pour des remboursements en rapport avec des courses en TCNA et pour les transports de bois brut; |  |
 | 11.27 pour les remboursements de la RPLF pour les courses à l’étranger ainsi que pour les véhicules pris en location pour l’armée ou la protection civile. |  |
-| 12 Intervention de l’administration des douanes en matière de propriété intellectuelle (lois sur le droit d’auteur, sur les topographies, sur la protection des marques, sur les designs et sur les brevets) |  |
+| 12 Intervention de l’OFDF en matière de propriété intellectuelle (lois sur le droit d’auteur, sur les topographies, sur la protection des marques, sur les designs et sur les brevets) |  |
 | 12.1 Le requérant de l’intervention est tenu de s’acquitter d’un émolument: |  |
-| 12.11 pour le traitement d’une demande d’intervention de l’administration des douanes | selon ch. 1.1, au min. 1500 fr., au max. 3000 fr. |
-| 12.12 pour chaque renouvellement d’une demande d’intervention de l’administration des douanes | selon ch. 1.1, au min. 500 fr., au max. 1500 fr. |
+| 12.11 pour le traitement d’une demande d’intervention de l’OFDF | selon ch. 1.1, au min. 1500 fr., au max. 3000 fr. |
+| 12.12 pour chaque renouvellement d’une demande d’intervention de l’OFDF | selon ch. 1.1, au min. 500 fr., au max. 1500 fr. |
 | 12.13 pour l’extension d’une demande d’intervention à des œuvres, topographies, marques, designs ou inventions additionnels | selon ch. 1.1, au min. 750 fr., au max. 3000 fr. |
 | 12.14 pour chaque communication au requérant, y compris la rétention d’envois suspects | selon ch. 1.1, au min. 50 fr. |
 | 12.15 pour la prolongation du délai de rétention d’envois suspects | 30 fr. par prolongation |
@@ -277,20 +277,21 @@ Annexe
 | 12.41 pour les communications aux titulaires sans demande d’intervention |  |
 | 12.42 pour l’acceptation d’une déclaration de responsabilité |  |
 
-[^1]: RS 631.0
-[^2]: RS 172.041.1
+[^1]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^2]: RS 631.0
 [^3]: RS 172.041.1
-[^4]: [RO 1984 960, 2003 1126]
-[^5]: RS 172.021
-[^6]: RS 313.0
-[^7]: La liste positive de la Direction générale des douanes peut être téléchargée gratuitement sur Internet à l’adresse suivante: www.ezv.admin.ch > Infos pour entreprises > Impôts et redevances > Importation en Suisse > Impôt sur les huiles minérales > Biocarburants > Preuves écologiques et sociales.
-[^8]: RS 641.51
-[^9]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52, 2006 2673 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5 6827. RO 2009 5203 art. 110]. Voir actuellement la LF du 12 juin 2009 régissant la taxe sur la valeur ajoutée, en vigueur depuis le 1er janv. 2010 (RS 641.20).
-[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^4]: RS 172.041.1
+[^5]: [RO 1984 960, 2003 1126]
+[^6]: RS 172.021
+[^7]: RS 313.0
+[^8]: La liste positive de la Direction générale des douanes peut être téléchargée gratuitement sur Internet à l’adresse suivante: www.bazg.admin.ch > Infos pour entreprises > Impôts et redevances > Importation en Suisse > Impôt sur les huiles minérales > Biocarburants > Preuves écologiques et sociales.
+[^9]: RS 641.51
+[^10]: [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545 annexe ch. 2, 2006 2197 annexe ch. 52, 2006 2673 5379 annexe ch. II 5, 2007 1411 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5 6827. RO 2009 5203 art. 110]. Voir actuellement la LF du 12 juin 2009 régissant la taxe sur la valeur ajoutée, en vigueur depuis le 1er janv. 2010 (RS 641.20).
 [^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^12]: RS 641.61
-[^13]: RS 0.631.242.04
-[^14]: RS 0.631.244.57
-[^15]: RS 0.631.24
-[^16]: RS 632.411.3
-[^17]: RS 946.39
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^13]: RS 641.61
+[^14]: RS 0.631.242.04
+[^15]: RS 0.631.244.57
+[^16]: RS 0.631.24
+[^17]: RS 632.411.3
+[^18]: RS 946.39

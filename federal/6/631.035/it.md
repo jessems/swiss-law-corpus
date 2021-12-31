@@ -4,16 +4,16 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordinanza del 4 aprile 2007 sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20180501/it/xml/fedlex-data-admin-ch-eli-cc-2007-255-20180501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-255-20220101-it-xml-4.xml"
 format: "akn"
 ---
 
 631.035
 
-Ordinanza<br>sugli emolumenti dell’Amministrazione federale<br>delle dogane
+Ordinanza<br>sugli emolumenti dell’Ufficio federale <br>della dogana e della sicurezza dei confini
 
-del 4 aprile 2007 (Stato 1° maggio 2018)
+del 4 aprile 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -23,17 +23,17 @@ ordina:
 
 ###### Art. 1 Principio
 
-<sup>1</sup> L’Amministrazione federale delle dogane (Amministrazione delle dogane) non riscuote alcun emolumento per le decisioni e le prestazioni che fornisce nell’ambito della sua attività ordinaria.
+<sup>1</sup> L’ Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^2] non riscuote alcun emolumento per le decisioni e le prestazioni che fornisce nell’ambito della sua attività ordinaria.
 
-<sup>2</sup> L’Amministrazione delle dogane riscuote gli emolumenti menzionati nell’appendice per le sue decisioni e prestazioni particolari.
+<sup>2</sup> L’UDSC riscuote gli emolumenti menzionati nell’appendice per le sue decisioni e prestazioni particolari.
 
 ###### Art. 2 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^2] sugli emolumenti (OgeEm).
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^3] sugli emolumenti (OgeEm).
 
 ###### Art. 3 Mancato versamento dell’anticipo
 
-Se non si versa l’anticipo o la garanzia richiesta in virtù dell’articolo 10 OgeEm[^3], l’Amministrazione delle dogane non fornisce alcuna prestazione.
+Se non si versa l’anticipo o la garanzia richiesta in virtù dell’articolo 10 OgeEm[^4], l’UDSC non fornisce alcuna prestazione.
 
 ###### Art. 4 Emolumenti forfetari
 
@@ -45,7 +45,7 @@ Gli uffici doganali possono rinunciare per motivi validi alla riscossione totale
 
 ###### Art. 6 Diritto previgente: abrogazione
 
-L’ordinanza del 22 agosto 1984[^4] sulle tasse dell’Amministrazione delle dogane è abrogata.
+L’ordinanza del 22 agosto 1984[^5] sulle tasse dell’Amministrazione delle dogane è abrogata.
 
 ###### Art. 7 Entrata in vigore
 
@@ -61,7 +61,7 @@ Appendice
 |---|---|---|
 | 1 Emolumenti calcolati secondo la tariffa oraria |  |  |
 | 1.1 Un emolumento è riscosso per: |  |  |
-| – operazioni ufficiali fuori dell’area ufficiale,– scorte doganali, sorveglianze e controlli,– la predisposizione o la tenuta di controlli che spettano al contribuente ma che questi non ha eseguito o ha eseguito in modo non conforme alle prescrizioni– rettificazioni e annullamenti, anche nelle procedure con il sistema e-dec Importazione (e-dec) o con il nuovo sistema di transito informatizzato (NCTS),– analisi chimico-tecniche,– domande d’intervento dell’Amministrazione delle dogane in materia di proprietà intellettuale (cifra 12) | [tab] |  |
+| – operazioni ufficiali fuori dell’area ufficiale,– scorte doganali, sorveglianze e controlli,– la predisposizione o la tenuta di controlli che spettano al contribuente ma che questi non ha eseguito o ha eseguito in modo non conforme alle prescrizioni– rettificazioni e annullamenti, anche nelle procedure con il sistema e-dec Importazione (e-dec) o con il nuovo sistema di transito informatizzato (NCTS),– analisi chimico-tecniche,– domande d’intervento dell’UDSC in materia di proprietà intellettuale (cifra 12) | [tab] |  |
 |  | per ogni impiegato e per quarto d’ora: |  |
 |  | a. durante l’orario d’apertura degli uffici | fr. 22.– |
 |  | b. fuori dell’orario d’apertura degli uffici | fr. 27.– |
@@ -77,7 +77,7 @@ Appendice
 |  | a. durante l’orario d’apertura degli uffici | fr. 11.– |
 |  | b. fuori dell’orario d’apertura degli uffici | fr. 13.50 |
 | 1.3 | Non è riscosso alcun emolumento: |  |
-| 1.31 | per operazioni ufficiali necessarie a cagione di un errore dell’Amministrazione delle dogane; |  |
+| 1.31 | per operazioni ufficiali necessarie a cagione di un errore dell’UDSC; |  |
 | 1.32 | nella procedura doganale con e-dec per: |  |
 | 1.321 | per correzioni di dichiarazioni doganali effettuate prima dell’esame formale delle dichiarazioni doganali selezionate (bloccate o libere/con); |  |
 | 1.322 | per la trasformazione, dopo la scadenza, di imposizioni provvisorie in imposizioni definitive appurate automaticamente dal sistema e-dec; |  |
@@ -89,10 +89,10 @@ Appendice
 | 1.34 | per visite fuori dell’area ufficiale, controlli aziendali e controlli presso speditori/destinatari autorizzati o in depositi doganali aperti su ordine dell’ufficio doganale; |  |
 | 1.35 | per l’imposizione durante gli orari d’apertura degli uffici doganali d’esposizione; |  |
 | 1.36 | per l’apposizione da parte della dogana di piombi e di contrassegni doganali, secondo la cifra 1.23 (al massimo 20 pezzi per invio); |  |
-| 1.37 | nel traffico ferroviario, sempre che non si debba impiegare del personale dell’AFD:– per l’accettazione di treni,– per il controllo di treni,– per il controllo di caricamenti; |  |
+| 1.37 | nel traffico ferroviario, sempre che non si debba impiegare del personale dell’UDSC:– per l’accettazione di treni,– per il controllo di treni,– per il controllo di caricamenti; |  |
 | 1.38 | nel traffico aereo: per operazioni ufficiali in correlazione diretta: |  |
 |  | – con la riparazione di aeromobili in servizio; |  |
-| 1.39 | per analisi chimico-tecniche ordinate dall’Amministrazione delle dogane. |  |
+| 1.39 | per analisi chimico-tecniche ordinate dall’UDSC. |  |
 | 2 | Imposizione fuori dell’orario d’apertura degli uffici doganali: per imposizione |  |
 | 2.1 | **Un emolumento è riscosso per: l’imposizione fuori dell’orario d’apertura degli uffici doganali** | fr. 30.–<br>per imposizione |
 | 2.2 | Nessun emolumento è riscosso: |  |
@@ -112,7 +112,7 @@ Appendice
 | 2.284 | per il transito in caso di chiusura momentanea di un aeroporto, |  |
 | 2.285 | per merci soggette a rapido deterioramento; |  |
 | 2.29 | nel traffico della zona di frontiera e nel traffico delle zone franche dell’Alta Savoia e del Paese di Gex. |  |
-| 3 | Uso di bilance, gru e altri congegni appartenenti all’Amministrazione delle dogane |  |
+| 3 | Uso di bilance, gru e altri congegni appartenenti all’UDSC |  |
 | 3.1 | Un emolumento è riscosso per: |  |
 | 3.11 | pesature su bilance a ponte e bilance pesaruote | fr. 30.–<br>per pesatura |
 | 3.12 | pesature su altre bilance | fr. 2.–: per 100 kg o frazione di essi al massimo<br>fr. 25.– per invio |
@@ -123,7 +123,7 @@ Appendice
 | 3.22 | pesature/tarature su bilance a ponte e bilance pesaruote, per verificazioni del peso ordinate dalla dogana o dalla polizia, sempre che il peso accertato non sia contestato; |  |
 | 3.23 | pesature su bilance site in magazzini o su rampe:– effettuate dal contribuente, a suo rischio e pericolo (senza accertamento da parte della dogana),– nel traffico con imprese pubbliche di trasporto,– per pesature di controllo, allorquando la differenza di peso non supera il 3 per cento del peso annunciato,– nel regime di transito nazionale o d’ammissione temporanea,– per merci nel traffico turistico e nel traffico di confine; |  |
 | 3.24 | l’uso di gru e simili:– all’atto della presentazione in dogana,– per ordine dell’ufficio doganale. |  |
-| 4 | Uso di locali e aree ufficiali dell’Amministrazione delle dogane in vista del deposito di merci o per la sosta di veicoli |  |
+| 4 | Uso di locali e aree ufficiali dell’UDSC in vista del deposito di merci o per la sosta di veicoli |  |
 | 4.1 | Un emolumento è riscosso per: |  |
 | 4.11 | il deposito di merci, per 100 kg o frazione di essi, per giorno | fr. 2.–,<br>al minimo,<br>fr. 7.– |
 | 4.12 | la sosta di veicoli carichi o vuoti per giorno e per veicolo o convoglio d’un peso totale: |  |
@@ -137,7 +137,7 @@ Appendice
 | 4.24 | merci scaricate sulla rampa o nel magazzino doganale ai fini dell’imposizione secondo il peso netto, di un esame, di un prelevamento di campioni o di una pesatura e successivamente ricaricate sullo stesso veicolo; |  |
 | 4.25 | merci alle quali la persona soggetta all’obbligo di dichiarazione rinuncia; |  |
 | 4.26 | merci del traffico turistico lasciate in custodia della dogana; |  |
-| 4.27 | merci sequestrate, sempre che non siano trattenute nell’ambito della collaborazione dell’AFD, in virtù della legislazione applicabile in materia di proprietà intellettuale. |  |
+| 4.27 | merci sequestrate, sempre che non siano trattenute nell’ambito della collaborazione dell’UDSC, in virtù della legislazione applicabile in materia di proprietà intellettuale. |  |
 | 5 | Rilascio di autorizzazioni e proroghe di termini |  |
 | 5.1 | Un emolumento è riscosso per: |  |
 | 5.11 | il rilascio di autorizzazioni: secondo le circostanze, l’importanza e il tempo investito | da fr. 20.–<br>a fr. 1000.– |
@@ -154,7 +154,7 @@ Appendice
 | 5.341 | – per merci del traffico turistico e i certificati d’annotazione per cavalli (mod. 13.01), |  |
 | 5.342 | – per invii destinati al corpo diplomatico, |  |
 | 5.343 | – allorquando il termine di dichiarazione non ha potuto essere osservato a causa di un errore di un’impresa pubblica di trasporto; |  |
-| 5.35 | per la concessione di termini suppletivi giusta gli articoli 52 e 53 della legge federale del 20 dicembre 1968[^5] sulla procedura amministrativa nonché gli articoli 61 e 68 della legge federale del 22 marzo 1974[^6] sul diritto penale amministrativo. |  |
+| 5.35 | per la concessione di termini suppletivi giusta gli articoli 52 e 53 della legge federale del 20 dicembre 1968[^6] sulla procedura amministrativa nonché gli articoli 61 e 68 della legge federale del 22 marzo 1974[^7] sul diritto penale amministrativo. |  |
 | 6 | Fideiussioni |  |
 | 6.1 | Un emolumento è riscosso per: l’accettazione <br>di fideiussioni | fr. 30.–<br>per fideiussione |
 | 6.2 | Un emolumento ridotto è riscosso per: |  |
@@ -169,7 +169,7 @@ Appendice
 | 7.12 | l’accettazione di una dichiarazione di garanzia o di una dichiarazione particolare in virtù della legislazione sull’imposizione degli oli minerali | fr. 100.– |
 | 7.13 | Il trattamento di domande relative alle agevolazioni fiscali per biocarburanti secondo la legislazione sull’imposizione degli oli minerali: |  |
 | [tab] | a. domande concernenti carburanti secondo l’articolo 12*b* capoverso 2 dell’ordinanza sull’imposizione degli oli minerali: | [tab] |
-| [tab] | – domande per carburanti prodotti esclusivamente a partire da materie prime che figurano nella lista positiva della Direzione generale delle dogane[^7] | fr. 100.– |
+| [tab] | – domande per carburanti prodotti esclusivamente a partire da materie prime che figurano nella lista positiva della Direzione generale delle dogane[^8] | fr. 100.– |
 | [tab] | – altre domande | fr. 300.– |
 | [tab] | b. domande concernenti altri carburanti | fr. 1000.– |
 | 7.2 | Nessun emolumento è riscosso per: |  |
@@ -184,7 +184,7 @@ Appendice
 | 8.13 | altre restituzioni | 5 % dell’importo da restituire o dell’importo da cui è sgravata la fideiussione al minimo fr. 30.– al massimo<br>fr. 500.– |
 | 8.2 | Un emolumento ridotto è riscosso: |  |
 | 8.21 | per le restituzioni sui carburanti impiegati nell’agricoltura, nella silvicoltura, nell’estrazione della pietra naturale o nella pesca professionale | 3 % dell’importo<br>da restituire al<br>minimo fr. 25.–<br>al massimo<br>fr. 500.– |
-| 8.22 | nel traffico postale, in caso di riesportazione di prodotti lasciati in custodia della Posta o dell’impresa concessionaria, per la restituzione di tributi d’entrata addebitati sul conto PCD (procedura accentrata di conteggio dell’AFD), della Posta o dell’impresa concessionaria | fr. 1.– per invio,<br>al minimo ½ ora per domanda<br>(mod. 25.74) |
+| 8.22 | nel traffico postale, in caso di riesportazione di prodotti lasciati in custodia della Posta o dell’impresa concessionaria, per la restituzione di tributi d’entrata addebitati sul conto PCD (procedura accentrata di conteggio dell’UDSC), della Posta o dell’impresa concessionaria | fr. 1.– per invio,<br>al minimo ½ ora per domanda<br>(mod. 25.74) |
 | 8.23 | per l’ammissione posticipata in franchigia di masserizie di trasloco, di corredi nuziali e di oggetti ereditati | 5 % dell’importo da restituire,<br>al minimo fr. 25.– al massimo<br>fr. 150.– |
 | 8.3 | Nessun emolumento è riscosso: |  |
 | 8.31 | in caso di restituzioni di imposizioni nel traffico turistico e in quello di confine; |  |
@@ -193,11 +193,11 @@ Appendice
 | 8.331 | di tributi garantiti nel regime di transito nazionale o nel regime di ammissione temporanea, |  |
 | 8.332 | nel regime di transito nazionale, allorquando i tributi garantiti non sono allibrati/conteggiati ma si procede all’imposizione definitiva secondo la voce o il gruppo di tariffa entrante in considerazione nel caso specifico, |  |
 | 8.333 | di tributi garantiti per merci imposte provvisoriamente allorquando l’imposizione provvisoria è espressamente prescritta o è stata effettuata a causa dell’IVA; |  |
-| 8.34 | trattandosi di restituzioni risultanti da errori commessi dall’Amministrazione delle dogane; |  |
+| 8.34 | trattandosi di restituzioni risultanti da errori commessi dall’UDSC; |  |
 | 8.35 | trattandosi di condono di tributi secondo l’articolo 86 della legge sulle dogane (LD); |  |
-| 8.36 | trattandosi di restituzioni dell’imposta sugli autoveicoli in virtù dell’articolo 19 capoverso 2 della legge federale del 21 giugno 1996[^8] sull’imposizione degli autoveicoli (incluse le restituzioni in caso di riduzione posticipata della controprestazione) e di restituzioni di tale imposta riscossa all’atto della reimportazione (merci indigene di ritorno); |  |
-| 8.37 | in caso di restituzioni e condoni dell’IVA:– vincolati a una modifica della controprestazione secondo l’articolo 54 capoverso 2 della legge federale del 12 giugno 2009[^9] concernente l’imposta sul valore aggiunto (LIVA),– vincolati all’adeguamento dell’imposta riscossa sulle forniture di restituzione,– in seguito alla stima troppo alta della base di calcolo dell’imposta effettuata dall’Amministrazione delle dogane,– vincolati a beni di ritorno di origine svizzera secondo l’articolo 53 capoverso 1 lettera f LIVA[^10],– vincolati a condono dell’imposta secondo l’articolo 64 LIVA[^11]; |  |
-| 8.38 | in caso di restituzioni dell’imposta sugli oli minerali:– vincolate al recupero di vapori di idrocarburi in depositi autorizzati o alla reimmissione di merci in un deposito autorizzato secondo l’articolo 18 capoverso 1 lettere a e b della legge del 21 giugno 1996[^12] sull’imposizione degli oli minerali (LIOm), sempre che il computo avvenga con la dichiarazione fiscale periodica,– vincolate a condoni dell’imposta secondo l’articolo 26 LIOm,– vincolate alla rettificazione posticipata di una dichiarazione fiscale periodica,– vincolate alla trasformazione di un deposito di scorte obbligatorie in un deposito autorizzato,– vincolate ad un risciacquo con carburante imposto. |  |
+| 8.36 | trattandosi di restituzioni dell’imposta sugli autoveicoli in virtù dell’articolo 19 capoverso 2 della legge federale del 21 giugno 1996[^9] sull’imposizione degli autoveicoli (incluse le restituzioni in caso di riduzione posticipata della controprestazione) e di restituzioni di tale imposta riscossa all’atto della reimportazione (merci indigene di ritorno); |  |
+| 8.37 | in caso di restituzioni e condoni dell’IVA:– vincolati a una modifica della controprestazione secondo l’articolo 54 capoverso 2 della legge federale del 12 giugno 2009[^10] concernente l’imposta sul valore aggiunto (LIVA),– vincolati all’adeguamento dell’imposta riscossa sulle forniture di restituzione,– in seguito alla stima troppo alta della base di calcolo dell’imposta effettuata dall’UDSC,– vincolati a beni di ritorno di origine svizzera secondo l’articolo 53 capoverso 1 lettera f LIVA[^11],– vincolati a condono dell’imposta secondo l’articolo 64 LIVA[^12]; |  |
+| 8.38 | in caso di restituzioni dell’imposta sugli oli minerali:– vincolate al recupero di vapori di idrocarburi in depositi autorizzati o alla reimmissione di merci in un deposito autorizzato secondo l’articolo 18 capoverso 1 lettere a e b della legge del 21 giugno 1996[^13] sull’imposizione degli oli minerali (LIOm), sempre che il computo avvenga con la dichiarazione fiscale periodica,– vincolate a condoni dell’imposta secondo l’articolo 26 LIOm,– vincolate alla rettificazione posticipata di una dichiarazione fiscale periodica,– vincolate alla trasformazione di un deposito di scorte obbligatorie in un deposito autorizzato,– vincolate ad un risciacquo con carburante imposto. |  |
 | 9 | Attestazioni, autenticazioni, duplicati, fotocopie e fotografie |  |
 | 9.1 | Un emolumento è riscosso per: |  |
 | 9.11 | la stesura di certificati d’ammissione (riconoscimento di chiusure) concernente veicoli e contenitori | fr. 40.–<br>per certificato |
@@ -219,22 +219,22 @@ Appendice
 | 9.33 | le attestazioni, autenticazioni nonché per i duplicati o la riproduzione di documenti allestiti per autorità svizzere o estere; |  |
 | 9.34 | attestazioni d’imposizione UE nell’ambito della prima trasmissione via e-dec Importazione. |  |
 | 10 | Applicazione di accordi internazionali |  |
-| 10.1 | Convenzione del 20 maggio 1987**[^13]** relativa ad un regime comune di transito |  |
+| 10.1 | Convenzione del 20 maggio 1987[^14] relativa ad un regime comune di transito |  |
 | 10.11 | Un emolumento è riscosso per: |  |
 | 10.111 | l’autenticazione posticipata di documenti T2L; | fr. 30.– |
 | 10.112 | l’autenticazione di duplicati di:– documenti di accompagnamento nel NCTS,– documenti T2L,– liste di carico,– ricevute,– documenti di accompagnamento a titolo di duplicato (stampa + timbro dell’ufficio doganale); | fr. 25.–<br>per documento |
 | 10.113 | la ripartizione di documenti d’accompagnamento nel NCTS e di documenti T2L | fr. 10.– per ogni nuovo documento |
 | 10.114 | lo scarico posticipato di documenti T in caso d’inosservanza della procedura o del termine | emolumento secondo la cifra 1 |
-| 10.2 | Convenzione A.T.A. del 6 dicembre 1961**[^14]**; Convenzione del 26 giugno 1990**[^15]** relativa all’ammissione temporanea |  |
+| 10.2 | Convenzione A.T.A. del 6 dicembre 1961[^15]; Convenzione del 26 giugno 1990[^16] relativa all’ammissione temporanea |  |
 | 10.21 | Un emolumento è riscosso per la regolarizzazione di libretti A.T.A dei tributi d’entrata | 5 % dei tributi d’entrata<br>al minimo fr. 20.–al massimo<br>fr. 100.– |
-| 10.3 | Accordi di libero scambio: ordinanza del 23 maggio 2012**[^16]** sul rilascio di prove dell’origine |  |
+| 10.3 | Accordi di libero scambio: ordinanza del 23 maggio 2012[^17] sul rilascio di prove dell’origine |  |
 | 10.31 | Un emolumento è riscosso per: |  |
 | 10.311 | l’esame preliminare dei certificati di circolazione delle merci (CCM), | fr. 40.– |
 | 10.312 | l’esame posticipato, se la prova d’origine non è in ordine | emolumento secondo la cifra 1 al minimo fr. 40.– |
 | 10.313 | il rilascio posticipato di CCM | fr. 40.– per CCM |
 | 10.314 | la ripartizione di CCM | fr. 25.– per ogni nuovo CCM |
 | 10.315 | il rilascio di duplicati di CCM | fr. 25.–<br>per duplicato |
-| 10.4 | Sistema generale di preferenze (SGP): ordinanza del 30 marzo 2011**[^17]** sulle regole d’origine |  |
+| 10.4 | Sistema generale di preferenze (SGP): ordinanza del <br>30 marzo 2011[^18] sulle regole d’origine |  |
 | 10.41 | Un emolumento è riscosso per: |  |
 | 10.411 | il rilascio posticipato di CO | fr. 40.– per CO |
 | 10.412 | la ripartizione di CO | fr. 25.– per ogni nuovo mod. |
@@ -246,7 +246,7 @@ Appendice
 | 11.112 – di duplicati di documenti in correlazione con la riscossione della TTPCP e della TFTP | fr. 20.– per documento |  |
 | 11.12 altre attività in correlazione con la riscossione della TTPCP o della TFTP per: |  |  |
 | 11.121 – la correzione di dichiarazioni e tassazioni a causa di dimenticanze della persona assoggettata al pagamento della tassa | emolumento secondo la cifra 1 |  |
-| 11.122 – l’accettazione di fideiussioni generali a titolo di garanzia di un conto TTPCP o di un conto doganale nella procedura accentrata di conteggio dell’Amministrazione delle dogane | emolumento secondo la cifra 6 |  |
+| 11.122 – l’accettazione di fideiussioni generali a titolo di garanzia di un conto TTPCP o di un conto doganale nella procedura accentrata di conteggio dell’UDSC | emolumento secondo la cifra 6 |  |
 | 11.123 – il rilascio delle attestazioni di conformità da parte delle officine di montaggio | fr. 20. – per attestazione |  |
 | 11.13 le restituzioni | emolumento secondo la cifra 8.13, tenuto conto della cifra 8.34 |  |
 | 11.14 la riscossione posticipata della TFTP nel traffico di linea: onere supplementare a causa della presentazione in ritardo della dichiarazione | emolumento secondo la cifra 1 |  |
@@ -258,10 +258,10 @@ Appendice
 | 11.25 il rilascio di diffide in caso di mancata osservanza del termine di dichiarazione o di pagamento |  |  |
 | 11.26 le restituzioni in correlazione con corse nel TCNA o per trasporti di legname greggio |  |  |
 | 11.27 le restituzioni della TFTP per le corse all’estero e per i veicoli noleggiati per l’Esercito o la protezione civile |  |  |
-| 12 Intervento dell’Amministrazione delle dogane in materia di proprietà intellettuale (legge sul diritto d’autore, sulle topografie, sulla protezione dei marchi, sul design e sui brevetti) |  |  |
+| 12 Intervento dell’UDSC in materia di proprietà intellettuale (legge sul diritto d’autore, sulle topografie, sulla protezione dei marchi, sul design e sui brevetti) |  |  |
 | 12.1 Un emolumento è riscosso presso il richiedente di un intervento per: |  |  |
-| 12.11 trattazione di domande d’intervento dell’Amministrazione delle dogane | secondo la cifra 1.1 almeno<br>fr. 1500.–, al massimo fr. 3000.– |  |
-| 12.12 ogni rinnovo di domande d’intervento dell’Amministrazione delle dogane | secondo la<br> cifra 1.1 almeno<br>fr. 500.–, al<br>massimo fr. 1500.– |  |
+| 12.11 trattazione di domande d’intervento dell’UDSC | secondo la cifra 1.1 almeno<br>fr. 1500.–, al massimo fr. 3000.– |  |
+| 12.12 ogni rinnovo di domande d’intervento dell’UDSC | secondo la<br> cifra 1.1 almeno<br>fr. 500.–, al<br>massimo fr. 1500.– |  |
 | 12.13 estensione delle domande d’intervento a merci, topografie, marchi, design o invenzioni supplementari | secondo la<br>cifra 1.1 almeno<br>fr. 750.–, al<br>massimo fr. 3000.– |  |
 | 12.14 ogni comunicazione al richiedente, incl. la ritenzione di invii sospetti | secondo la<br>cifra 1.1 almeno<br>fr. 50.– |  |
 | 12.15 proroga del termine per la ritenzione degli invii sospetti | fr. 30.– per<br>proroga |  |
@@ -280,19 +280,20 @@ Appendice
 | 12.42 l’accettazione di una dichiarazione di responsabilità | [tab] |  |
 
 [^1]: RS 631.0
-[^2]: RS 172.041.1
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: RS 172.041.1
-[^4]: [RU 1984 960, 2003 1126]
-[^5]: RS 172.021
-[^6]: RS 313.0
-[^7]: La lista positiva della Direzione generale delle dogane può essere scaricata gratuitamente dal sito dell’AFD: www.ezv.admin.ch > Informazioni per ditte / Imposte e tributi / Importazione in Svizzera oppure Territorio svizzero > Imposta sugli oli minerali > Carburanti provenienti da materie prime rinnovabili > Prova delle esigenze ecologiche e sociali minime.
-[^8]: RS 641.51
-[^9]: RS 641.20.Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^10]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^4]: RS 172.041.1
+[^5]: [RU 1984 960, 2003 1126]
+[^6]: RS 172.021
+[^7]: RS 313.0
+[^8]: La lista positiva della Direzione generale delle dogane può essere scaricata gratuitamente dal sito dall’UDSC: www.ezv.admin.ch > Informazioni per ditte / Imposte e tributi / Importazione in Svizzera oppure Territorio svizzero > Imposta sugli oli minerali > Carburanti provenienti da materie prime rinnovabili > Prova delle esigenze ecologiche e sociali minime.
+[^9]: RS 641.51
+[^10]: RS 641.20.Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 [^11]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^12]: RS 641.61
-[^13]: RS 0.631.242.04
-[^14]: RS 0.631.244.57
-[^15]: RS 0.631.24
-[^16]: RS 632.411.3
-[^17]: RS 946.39
+[^12]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^13]: RS 641.61
+[^14]: RS 0.631.242.04
+[^15]: RS 0.631.244.57
+[^16]: RS 0.631.24
+[^17]: RS 632.411.3
+[^18]: RS 946.39
