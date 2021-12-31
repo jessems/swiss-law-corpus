@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Federal Act of 8 October 1982 on the National Economic Supply (National Economic Supply Act, NESA)"
 short: "NESA"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20200101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on National Economic Supply
 
 (National Economic Supply Act, NESA)
 
-of 17 June 2016 (Status as of 1 January 2020)
+of 17 June 2016 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -532,9 +532,9 @@ Any person who in times of impending threat or existing severe shortages knowing
 
 <sup>1</sup> The cantons prosecute and judge offences under this Act.
 
-<sup>2</sup> Offences against the provisions of this Act relating to authorisation requirements for the import of goods (Art. 7 para. 3) and on restricting exports (Art. 31 para. 2 let. i) are prosecuted and judged by the Federal Customs Administration (FCA).
+<sup>2</sup> Offences against the provisions of this Act relating to authorisation requirements for the import of goods (Art. 7 para. 3) and on restricting exports (Art. 31 para. 2 let. i) are prosecuted and judged by the Federal Office for Customs and Border Security (FOCBS).[^11]
 
-<sup>3</sup> If an offence both contravenes paragraph 2 and constitutes an offence prosecuted by the FCA, the penalty for the more serious offence applies. The FCA may increase the penalty appropriately.
+<sup>3</sup> If an offence both contravenes paragraph 2 and constitutes an offence prosecuted by the FOCBS, the penalty for the more serious offence applies. The FOCBS may increase the penalty appropriately.[^12]
 
 ###### Art. 56 FONES legal status
 
@@ -608,9 +608,9 @@ Any person involved in the implementation of this Act is required to preserve pr
 
 <sup>1</sup> Everyone must provide the competent authorities and the private sector organisations involved with all the information required for the implementation of this Act, make the required documents available and permit access to their premises and land.
 
-<sup>2</sup> Article 169 of the Criminal Procedure Code[^11] applies by analogy.
+<sup>2</sup> Article 169 of the Criminal Procedure Code[^13] applies by analogy.
 
-<sup>3</sup> Irrespective of any duty of confidentiality, the FCA shall provide the FONES, the specialist divisions, the private entities managing the guarantee funds and the private-sector organisations with receipts and data, insofar as these are essential for the implementation of the Act.
+<sup>3</sup> Irrespective of any duty of confidentiality, the FOCBS shall provide the FONES, the specialist divisions, the private entities managing the guarantee funds and the private-sector organisations with receipts and data, insofar as these are essential for the implementation of the Act.[^14]
 
 # Chapter 9 Final provisions
 
@@ -624,7 +624,7 @@ The repeal and amendment of other legislation is regulated in Annex 2.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 June 2017[^12]
+Commencement date: 1 June 2017[^15]
 
 Annex 1
 
@@ -634,7 +634,7 @@ Annex 1
 
 The Federal Council may declare the following provisions to be temporarily inapplicable:
 
-- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^13].
+- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^16].
 
 Annex 2
 
@@ -644,13 +644,13 @@ Annex 2
 
 I
 
-The National Economic Supply Act of 8 October 1982[^14] is repealed.
+The National Economic Supply Act of 8 October 1982[^17] is repealed.
 
 II
 
 The following legislation is amended as follows:
 
-…[^15]
+…[^18]
 
 [^1]: SR 101
 [^2]: BBl 2014 7119
@@ -662,8 +662,11 @@ The following legislation is amended as follows:
 [^8]: SR 311.0
 [^9]: Amended by Annex No 8 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^10]: SR 313.0
-[^11]: SR 312.0
-[^12]: FCD of 10 May 2017.
-[^13]: SR 741.01
-[^14]: [AS 1983 931, 1992 288 Annex No 24, 1995 1018 1794, 1996 3371 Annex 2 No 1, 2001 1439, 2006 2197 Annex No 48, 2010 1881 Annex 1 No II 18, 2012 3655 No I 15]
-[^15]: The amendment may be consulted under AS 2017 3097.
+[^11]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^12]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^13]: SR 312.0
+[^14]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^15]: FCD of 10 May 2017.
+[^16]: SR 741.01
+[^17]: [AS 1983 931, 1992 288 Annex No 24, 1995 1018 1794, 1996 3371 Annex 2 No 1, 2001 1439, 2006 2197 Annex No 48, 2010 1881 Annex 1 No II 18, 2012 3655 No I 15]
+[^18]: The amendment may be consulted under AS 2017 3097.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’approvvigionamento economico del Paese
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 1° gennaio 2020)
+del 17 giugno 2016 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -529,9 +529,9 @@ Chiunque, in una situazione di grave penuria già sopraggiunta o imminente, espr
 
 <sup>1</sup> I Cantoni perseguono e giudicano le infrazioni alla presente legge.
 
-<sup>2</sup> L’Amministrazione federale delle dogane (AFD) persegue e giudica le infrazioni alle prescrizioni della presente legge concernenti l’obbligo di autorizzazione per l’importazione (art. 7 cpv. 3) e la limitazione delle importazioni (art. 31 cpv. 2 lett. i).
+<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) persegue e giudica le infrazioni alle prescrizioni della presente legge concernenti l’obbligo di autorizzazione per l’importazione (art. 7 cpv. 3) e la limitazione delle importazioni (art. 31 cpv. 2 lett. i).[^11]
 
-<sup>3</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2 e un’infrazione perseguibile dall’AFD, si applica la pena comminata per l’infrazione più grave. L’AFD può aumentare adeguatamente la pena.
+<sup>3</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2 e un’infrazione perseguibile dall’UDSC, si applica la pena comminata per l’infrazione più grave. L’UDSC può aumentare adeguatamente la pena.[^12]
 
 ###### Art. 56 Qualità di parte dell’UFAE
 
@@ -605,9 +605,9 @@ Chi collabora all’esecuzione della presente legge è tenuto al segreto.
 
 <sup>1</sup> Ognuno è tenuto a fornire alle autorità competenti e alle organizzazioni dell’eco-nomia tutte le informazioni necessarie per l’esecuzione della presente legge, a mettere a loro disposizione i documenti necessari e a permettere loro l’accesso ai propri locali e fondi.
 
-<sup>2</sup> L’articolo 169 del Codice di procedura penale[^11] si applica per analogia.
+<sup>2</sup> L’articolo 169 del Codice di procedura penale[^13] si applica per analogia.
 
-<sup>3</sup> Nonostante l’obbligo del segreto, l’AFD mette gli atti e i dati a disposizione dell’UFAE, dei settori specializzati, degli enti incaricati di amministrare i fondi di garanzia e delle organizzazioni dell’economia, nella misura indispensabile per l’esecuzione della presente legge.
+<sup>3</sup> Nonostante l’obbligo del segreto, l’UDSC mette gli atti e i dati a disposizione dell’UFAE, dei settori specializzati, degli enti incaricati di amministrare i fondi di garanzia e delle organizzazioni dell’economia, nella misura indispensabile per l’esecuzione della presente legge.[^14]
 
 # Capitolo 9: Disposizioni finali
 
@@ -621,7 +621,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° giugno 2017[^12]
+Data dell’entrata in vigore: 1° giugno 2017[^15]
 
 Allegato 1
 
@@ -631,7 +631,7 @@ Allegato 1
 
 Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti disposizioni:
 
-- 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^13] sulla circolazione stradale.
+- 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^16] sulla circolazione stradale.
 
 Allegato 2
 
@@ -641,13 +641,13 @@ Allegato 2
 
 I
 
-La legge dell’8 ottobre 1982[^14] sull’approvvigionamento del Paese è abrogata.
+La legge dell’8 ottobre 1982[^17] sull’approvvigionamento del Paese è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## ...[^15]
+## ...[^18]
 
 [^1]: RS 101
 [^2]: FF 2014 6105
@@ -659,8 +659,11 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^8]: RS 311.0
 [^9]: Nuovo testo giusta il n. 8 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^10]: RS 313.0
-[^11]: RS 312.0
-[^12]: DCF del 10 mag. 2017.
-[^13]: RS 741.01
-[^14]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
-[^15]: Le mod. possono essere consultate alla RU 2017 3097.
+[^11]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^12]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^13]: RS 312.0
+[^14]: Nuovo testo giusta il n. I 14 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^15]: DCF del 10 mag. 2017.
+[^16]: RS 741.01
+[^17]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
+[^18]: Le mod. possono essere consultate alla RU 2017 3097.
