@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/5853/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/6935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung FIND über den Bezug der Steuerforderungen
 
-vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2019)
+vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2022)
 
 Die Finanzdirektion
 
@@ -51,7 +51,7 @@ verordnet:
 
 ###### Art. 4 Ausgleichszins
 
-<sup>1</sup> Der Zinssatz des Ausgleichszinses beträgt 1,5 %.
+<sup>1</sup> Der Zinssatz des Ausgleichszinses beträgt 0 %.
 
 ###### Art. 5 Zeitliche Begrenzung
 
@@ -85,6 +85,7 @@ verordnet:
 | 14.12.2016 | Art. 2 | geändert | 01.01.2017 | 2016_168 |
 | 15.12.2017 | Art. 2 | geändert | 01.01.2018 | 2017_115 |
 | 12.12.2018 | Art. 2 Abs. 1 | geändert | 01.01.2019 | 2018_120 |
+| 20.10.2021 | Art. 4 Abs. 1 | geändert | 01.01.2022 | 2021_130 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -94,3 +95,4 @@ verordnet:
 | Art. 2 | geändert | 14.12.2016 | 01.01.2017 | 2016_168 |
 | Art. 2 | geändert | 15.12.2017 | 01.01.2018 | 2017_115 |
 | Art. 2 Abs. 1 | geändert | 12.12.2018 | 01.01.2019 | 2018_120 |
+| Art. 4 Abs. 1 | geändert | 20.10.2021 | 01.01.2022 | 2021_130 |
