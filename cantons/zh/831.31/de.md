@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193155/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "pdf"
 ---
@@ -16,29 +16,25 @@ Zusatzleistungsverordnung (ZLV)
 Zusatzleistungsverordnung (ZLV)
 (vom 5. März 2008)1
 Der Regierungsrat,
-gestützt auf §§ 9 Abs. 3, 19 a Abs. 2 und 42 Abs. 2 des Zusatzleistungsgesetzes vom 7. Februar 1971 (ZLG)5,
+gestützt auf §§ 9 Abs. 3, 19 a Abs. 2 und 42 Abs. 2 des Zusatzleistungsgesetzes vom 7. Februar 1971 (ZLG)4,
 beschliesst:
 
 A. Jährliche Ergänzungsleistung
 § 1. Anerkannte Heime im Kanton Zürich im Sinne von Art. 25 a Anerkannte
 Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Heime
 Hinterlassenen- und Invalidenversicherung vom 15. Januar 1971 (ELV)13
-sind:
-a.20 Einrichtungen, die auf der Spitalliste nach § 7 des Spitalplanungsund -finanzierungsgesetzes vom 2. Mai 20114 oder der Pflegeheimliste nach § 4 des Pflegegesetzes vom 27. September 20108 aufgeführt sind,
+sind:23
+a.20 Einrichtungen, die auf der Spitalliste nach § 7 des Spitalplanungsund -finanzierungsgesetzes vom 2. Mai 20113 oder der Pflegeheimliste nach § 4 des Pflegegesetzes vom 27. September 20108 aufgeführt sind,
 b. Einrichtungen mit Betriebsbewilligung nach § 6 des Gesetzes über
 die Invalideneinrichtungen für erwachsene Personen vom 1. Oktober 20079,
-c. Schulheime mit Bewilligung gemäss § 36 Abs. 4 des Volksschulgesetzes vom 7. Februar 20052,
-d. Jugendheime oder heimähnliche Einrichtungen nach § 2 der Verordnung über die Jugendheime vom 4. Oktober 19626,
-e. Pflegefamilien mit Bewilligung gemäss § 5 der Verordnung über
-die Pflegekinderfürsorge vom 11. September 19697,
-f.
-weitere vom Kantonalen Sozialamt als anerkannte Heime bezeichnete Einrichtungen.
+c. Heim- und Familienpflegeangebote gemäss §§ 8 und 9 des Kinderund Jugendheimgesetzes vom 27. November 20175,
+d. weitere vom Kantonalen Sozialamt als anerkannte Heime bezeichnete Einrichtungen.
 § 2. Der Betrag für persönliche Auslagen wird nach den persön- Betrag für
 lichen Bedürfnissen der anspruchsberechtigten Person bemessen und persönliche
 beträgt mindestens einen Drittel des Höchstbetrages nach § 11 Abs. 2 Auslagen
 ZLG.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 1
 
@@ -134,7 +130,7 @@ b. ärztlich verordnete Badekuren, wenn die versicherte Person während des Kura
 2 Von den Kosten wird ein angemessener Betrag für den Lebensunterhalt abgezogen.
 3 Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG gilt sinngemäss.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 3
 
@@ -196,7 +192,7 @@ Zusatzleistungsverordnung (ZLV)
 § 13 a.21 1 Die Kosten für vorübergehende Heim- und Spitalaufent- d. Vorüberhalte werden den Bezügerinnen und Bezügern einer jährlichen Ergän- gehende Heimaufenthalte
 zungsleistung für die Dauer von längstens drei Monaten vergütet.
 2 Von den Kosten wird ein angemessener Betrag für den Lebensunterhalt abgezogen.
-3 Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG5 gilt sinngemäss.
+3 Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG4 gilt sinngemäss.
 § 14. 1 Kosten für Hilfe, Pflege und Betreuung von Behinderten Behinderte in
 in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen Tagesstrukturen
 werden vergütet, wenn
@@ -223,7 +219,7 @@ a. Im
 2 Stehen Hilfsmittel leihweise zur Verfügung, besteht in der Regel Allgemeinen
 kein Anspruch auf ein neues Gerät.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 5
 
@@ -309,7 +305,7 @@ Abs. 2 und 34 ZLG fest und richtet sie aus.20
 Abs. 2 ELG12 gekürzt, stellt das Kantonale Sozialamt den Kürzungsbetrag nach Massgabe der Pflichtwidrigkeit denjenigen Gemeinden in
 Rechnung, welche die Kürzung verursacht haben.21
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 7
 
@@ -327,11 +323,11 @@ in Kraft.
 
 OS 63, 108; Begründung siehe ABl 2008, 424.
 LS 412.100.
-3 Obsolet.
-4 LS 813.20.
-5 LS 831.3.
+3 LS 813.20.
+4 LS 831.3.
+5 LS 852.2.
 6 LS 852.21.
-7 LS 852.22.
+7 Obsolet.
 8 LS 855.1.
 9 LS 855.2.
 10 SR 831.135.1.
@@ -353,6 +349,8 @@ In Kraft seit 1. Januar 2014.
 21 Eingefügt durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09).
 In Kraft seit 1. Januar 2021.
 22 Aufgehoben durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-1009). In Kraft seit 1. Januar 2021.
+23 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 655; ABl 2021-10-29). In
+Kraft seit 1. Januar 2022.
 2
 
 8
