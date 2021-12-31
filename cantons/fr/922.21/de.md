@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.21"
 title: "Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.21/versions/6330/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.21/versions/6982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jag
 
 (AufsV)
 
-vom 16.12.2003 (Fassung in Kraft getreten am 01.04.2019)
+vom 16.12.2003 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -179,6 +179,8 @@ beschliesst:
 
 <sup>2</sup> Das Amt sorgt für die Ausbildung der übrigen Beamten der Wildhut.
 
+<sup>3</sup> Die kantonale Gesetzgebung über die Ordnungsbussen bleibt vorbehalten.
+
 ###### Art. 23 Amtsgeheimnis
 
 <sup>1</sup> Die Wildhüter-Fischereiaufseher und die Aufseher in den Naturschutzgebieten unterstehen dem Amtsgeheimnis im Sinne der Gesetzgebung über das Staatspersonal.
@@ -209,7 +211,7 @@ beschliesst:
 
 <sup>1</sup> Der Wildhüter-Fischereiaufseher hat folgende Aufgaben:
 
-- a) Er sorgt für die Einhaltung der Gesetzgebung über die Jagd sowie den Schutz wild lebender Säugetiere und Vögel und ihrer Lebensräume und der Gesetzgebung über die Fischerei und den Naturschutz.
+- a) Er sorgt für die Einhaltung der Gesetzgebung über die Jagd sowie den Schutz wild lebender Säugetiere und Vögel und ihrer Lebensräume, der Gesetzgebung über die Fischerei und den Naturschutz und der kantonalen Gesetzgebung über die Ordnungsbussen.
 - b) Er führt die Weisungen des Amtes aus.
 - c) Er nimmt die ihm durch die Gesetzgebung nach Buchstabe a übertragenen Aufgaben wahr und wirkt beim Vollzug der Gesetzgebung über den Wald, den Gewässerschutz, die Tierseuchen, den Tierschutz und denVerkehr mit.
 - d) Er trägt zur Information der Öffentlichkeit über seine Tätigkeitsbereiche bei.
@@ -251,7 +253,7 @@ beschliesst:
 
 <sup>1</sup> Der Aufseher in den Naturschutzgebieten hat folgende Aufgaben:
 
-- a) Er sorgt für die Einhaltung der Gesetzgebung über den Natur- und Landschaftsschutz.
+- a) Er sorgt für die Einhaltung der Gesetzgebung über den Natur- und Landschaftsschutz und der kantonalen Gesetzgebung über die Ordnungsbussen.
 - b) Er führt die Weisungen des Amtes aus.
 - c) Er nimmt die Aufgaben, die ihm durch die Gesetzgebung nach Buchstabe a übertragen werden, wahr; Er wirkt beim Vollzug der Gesetzgebung über den Wald, die Jagd und den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume, die Fischerei, den Gewässerschutz, die Tierseuchen, den Tierschutz und den Verkehr mit.
 - d) Er trägt zur Information der Öffentlichkeit über seine Tätigkeitsbereiche bei.
@@ -670,6 +672,9 @@ beschliesst:
 | 02.04.2019 | Art. 34 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 38 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 61 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 23.11.2021 | Art. 22 Abs. 3 | eingefügt | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 27 Abs. 1, a) | geändert | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 30a Abs. 1, a) | geändert | 01.01.2022 | 2021_148 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -696,6 +701,7 @@ beschliesst:
 | Art. 21 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 22 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 22 | geändert | 21.06.2016 | 01.07.2016 | 2016_088 |
+| Art. 22 Abs. 3 | eingefügt | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 23 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 24 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 24 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
@@ -704,12 +710,14 @@ beschliesst:
 | Abschnitt 4 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 26 | aufgehoben | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 27 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 27 Abs. 1, a) | geändert | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 28 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 28 | geändert | 06.06.2016 | 01.07.2016 | 2016_085 |
 | Art. 29 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 29 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 30 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 30a | eingefügt | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 30a Abs. 1, a) | geändert | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 30b | eingefügt | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 31 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 31 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |

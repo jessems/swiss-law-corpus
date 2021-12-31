@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.21"
 title: "Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.21/versions/6330/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.21/versions/6982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la surveillance de la faune et de la flore, de la chasse et de la
 
 (OSurv)
 
-du 16.12.2003 (version entrée en vigueur le 01.04.2019)
+du 16.12.2003 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -179,6 +179,8 @@ Arrête:
 
 <sup>2</sup> Le Service pourvoit à la formation des autres agents de la police de la faune.
 
+<sup>3</sup> La législation cantonale sur les amendes d'ordre est réservée.
+
 ###### Art. 23 Secret de fonction
 
 <sup>1</sup> Le garde-faune et le surveillant sont soumis au secret de fonction au sens de la législation sur le personnel de l'Etat.
@@ -209,7 +211,7 @@ Arrête:
 
 <sup>1</sup> Le garde-faune assume les tâches suivantes:
 
-- a) il veille au respect de la législation sur la chasse, la protection des mammifères, des oiseaux sauvages et de leurs biotopes, la pêche et la protection de la nature;
+- a) il veille au respect de la législation sur la chasse, la protection des mammifères, des oiseaux sauvages et de leurs biotopes, la pêche et la protection de la nature, ainsi que de la législation cantonale sur les amendes d'ordre;
 - b) il exécute les directives du Service;
 - c) il exécute les tâches qui lui sont confiées par la législation mentionnée sous la lettre a; il collabore à l'exécution de la législation sur les forêts, la protection des eaux, les épizooties, la protection des animaux et la circulation;
 - d) il contribue à l'information du public dans ses domaines d'activités;
@@ -251,7 +253,7 @@ Arrête:
 
 <sup>1</sup> Le surveillant assume les tâches suivantes:
 
-- a) il veille au respect de la législation sur la protection de la nature et du paysage;
+- a) il veille au respect de la législation sur la protection de la nature et du paysage, ainsi que de la législation cantonale sur les amendes d'ordre;
 - b) il exécute les directives du Service;
 - c) il exécute les tâches qui lui sont confiées par la législation mentionnée sous la lettre a; il collabore à l'exécution de la législation sur les forêts, sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes, sur la pêche, sur la protection des eaux, sur les épizooties, sur la protection des animaux et sur la circulation;
 - d) il contribue à l'information du public dans ses domaines d'activité;
@@ -670,6 +672,9 @@ Arrête:
 | 02.04.2019 | Art. 34 al. 2 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 38 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 61 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 23.11.2021 | Art. 22 al. 3 | introduit | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 27 al. 1, a) | modifié | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 30a al. 1, a) | modifié | 01.01.2022 | 2021_148 |
 
 # Tableau des modifications – Par article
 
@@ -696,6 +701,7 @@ Arrête:
 | Art. 21 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 22 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 22 | modifié | 21.06.2016 | 01.07.2016 | 2016_088 |
+| Art. 22 al. 3 | introduit | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 23 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 24 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 24 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
@@ -704,12 +710,14 @@ Arrête:
 | Section 4 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 26 | abrogé | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 27 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 27 al. 1, a) | modifié | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 28 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 28 | modifié | 06.06.2016 | 01.07.2016 | 2016_085 |
 | Art. 29 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 29 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 30 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 30a | introduit | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 30a al. 1, a) | modifié | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 30b | introduit | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 31 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 31 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
