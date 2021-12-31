@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordonnance du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)"
 short: "OIDE"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-2011-81-20200201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-81-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le numéro d’identification des entreprises
 
 (OIDE)
 
-du 26 janvier 2011 (Etat le 1<sup>er</sup> février 2020)
+du 26 janvier 2011 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -30,7 +30,7 @@ arrête:
 
 <sup>1</sup> Seules les personnes physiques enregistrées auprès d’un service IDE au moins sont des entités IDE au sens de l’art. 3, al. 1, let. c, ch. 3, LIDE.
 
-<sup>2</sup> Les bénéficiaires institutionnels énumérés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Etat hôte[^2] ne sont pas des entités IDE au sens de l’art. 3, al. 1, let. c, ch. 5, LIDE.
+<sup>2</sup> Les bénéficiaires institutionnels énumérés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^2] ne sont pas des entités IDE au sens de l’art. 3, al. 1, let. c, ch. 5, LIDE.
 
 <sup>3</sup> Les personnes physiques qui détiennent des animaux et qui ne sont pas visées par les art. 7, 18*a* et 21 de l’ordonnance du 27 juin 1995 sur les épizooties[^3] ne sont pas des entités IDE au sens de l’art. 3, al. 1, let. c, ch. 6, LIDE.[^4]
 
@@ -47,7 +47,7 @@ Les services IDE au sens des art. 5, al. 1, et 9, al. 1, LIDE sont prioritaires,
 - a. registre du commerce: registres cantonaux du commerce, registre central de l’Office fédéral du registre du commerce;
 - b.[^5] registres de branches économiques: registres cantonaux de l’agriculture, fichiers de données des services vétérinaires cantonaux, fichiers de données des chimistes cantonaux ou laboratoires cantonaux, registre de l’Office fédéral de l’agriculture, registre des professions médicales (MedReg), registre des professions de la santé (GesReg), registre national des professions de la santé (NAREG), registres cantonaux des avocats, registres cantonaux des notaires;
 - c. registres des caisses de compensation AVS, registres fiscaux cantonaux, registre des assujettis à la TVA;
-- d.[^6] autres registres: Registre des entreprises et des établissements de l’OFS, fichiers de données de l’Administration fédérale des douanes concernant les entreprises enregistrées sous l’appellation importatrices ou exportatrices, système d’information central sur la migration (SYMIC), registres de la caisse nationale d’assurance (Suva) et des assureurs au sens de l’art. 68 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^7], registre des entreprises de la Principauté du Liechtenstein.
+- d.[^6] autres registres: Registre des entreprises et des établissements de l’OFS, fichiers de données de l’Office fédéral de la douane et de la sécurité des frontières[^7] concernant les entreprises enregistrées sous l’appellation importatrices ou exportatrices, système d’information central sur la migration (SYMIC), registres de la caisse nationale d’assurance (Suva) et des assureurs au sens de l’art. 68 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^8], registre des entreprises de la Principauté du Liechtenstein.
 
 <sup>2</sup> Les autres services IDE peuvent annoncer des entités IDE. Leur annonce est prise en compte pour autant qu’aucune annonce n’ait déjà été faite par un service IDE selon l’al. 1.
 
@@ -63,7 +63,7 @@ Les services IDE au sens des art. 5, al. 1, et 9, al. 1, LIDE sont prioritaires,
 
 <sup>3</sup> L’OFS vérifie si les données sont complètes et non redondantes. S’il y a doublon, l’OFS communique l’IDE existant aux services IDE concernés.
 
-<sup>4</sup> Il peut traiter des données concernant des mutations dans les registres au sens de l’art. 3, al. 1, si cela est nécessaire pour une identification sans équivoque d’entités IDE. Les données du registre des assujettis à la TVA sont accessibles en ligne. Les données qui ne sont pas mentionnées à l’art. 9 ne sont pas reprises dans le registre IDE.[^8]
+<sup>4</sup> Il peut traiter des données concernant des mutations dans les registres au sens de l’art. 3, al. 1, si cela est nécessaire pour une identification sans équivoque d’entités IDE. Les données du registre des assujettis à la TVA sont accessibles en ligne. Les données qui ne sont pas mentionnées à l’art. 9 ne sont pas reprises dans le registre IDE.[^9]
 
 # Section 2 IDE et ajout IDE
 
@@ -79,7 +79,7 @@ L’IDE se compose:
 
 <sup>1</sup> L’OFS attribue l’IDE sans délai à la nouvelle entité IDE.
 
-<sup>2</sup> L’OFS ou un service IDE désigné par lui communique à l’entité IDE l’IDE qui lui a été attribué et l’informe de la signification de ce dernier et des droits et devoirs qui y sont attachés.[^9]
+<sup>2</sup> L’OFS ou un service IDE désigné par lui communique à l’entité IDE l’IDE qui lui a été attribué et l’informe de la signification de ce dernier et des droits et devoirs qui y sont attachés.[^10]
 
 ###### Art. 7 Continuité de l’IDE (art. 4, al. 2, LIDE)
 
@@ -113,7 +113,7 @@ L’ajout IDE pour le registre des assujettis à la TVA est:
 
 <sup>5</sup> L’utilisation de l’ajout IDE par les entités IDE est facultative, sous réserve de dispositions légales spécifiques.
 
-# Section 2a[^10] Numéro d’identification international unique
+# Section 2a[^11] Numéro d’identification international unique
 
 ###### Art. 8a Structure du numéro d’identification international unique (art. 2, let. d, LIDE)
 
@@ -154,7 +154,7 @@ Les caractères additionnels suivants sont gérés dans le registre IDE:
 - a. date de naissance, dans la mesure où elle est nécessaire à une identification univoque;
 - b. activité économique selon la Nomenclature générale des activités économiques (NOGA);
 - c. catégorie d’entité IDE;
-- d.[^11]
+- d.[^12]
   numéros d’identification suivants:
   - 1. Authorised Economic Operator (AEO),
   - 2. Data Universal Numbering System (numéro D-U-N-S),
@@ -262,7 +262,7 @@ L’OFS saisit, modifie ou radie les données d’entités administratives à la
 
 <sup>1</sup> Les services IDE peuvent accéder aux caractères clés et aux caractères additionnels de toutes les entités IDE.
 
-<sup>2</sup> Le service IDE de la Principauté du Liechtenstein ne peut accéder qu’aux données des entités IDE établies sur son territoire.[^12]
+<sup>2</sup> Le service IDE de la Principauté du Liechtenstein ne peut accéder qu’aux données des entités IDE établies sur son territoire.[^13]
 
 ###### Art. 20 Communication de l’IDE dans le cadre de requêtes par lots (art. 11, al. 2, LIDE)
 
@@ -274,7 +274,7 @@ L’OFS saisit, modifie ou radie les données d’entités administratives à la
 
 <sup>4</sup> Seuls les IDE accessibles au public peuvent être communiqués à des particuliers dans le cadre de requêtes par lots.
 
-<sup>5</sup> Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^13].
+<sup>5</sup> Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^14].
 
 ###### Art. 21 Protection des données (art. 13 LIDE)
 
@@ -341,7 +341,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^14]
+…[^15]
 
 [^1]: RS 431.03
 [^2]: RS 192.12
@@ -349,11 +349,12 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^4]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4255).
 [^5]: Nouvelle teneur selon l’art. 21 de l’O du 13 déc. 2019 concernant le registre LPSan, en vigueur depuis le 1er fév. 2020 (RO 2020 111).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
-[^7]: RS 832.20
-[^8]: Introduit par le ch. II 1 de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 911).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6651).
-[^10]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6651).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
-[^12]: Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
-[^13]: RS 431.09
-[^14]: Les mod. peuvent être consultées au RO 2011 533.
+[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^8]: RS 832.20
+[^9]: Introduit par le ch. II 1 de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 911).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6651).
+[^11]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6651).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
+[^13]: Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3675).
+[^14]: RS 431.09
+[^15]: Les mod. peuvent être consultées au RO 2011 533.
