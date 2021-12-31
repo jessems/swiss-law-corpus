@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.3/versions/6406/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.3/versions/7126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Hundehaltung
 
 (HHG)
 
-vom 02.11.2006 (Fassung in Kraft getreten am 01.01.2017)
+vom 02.11.2006 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -365,37 +365,21 @@ beschliesst:
 
 <sup>1</sup> Wer absichtlich gegen die Bestimmungen der Artikel 16, 19 Abs. 1–3, 20 Abs. 1, 21 Abs. 1, 25 Abs. 1, 26 Abs. 3, 31, 34 Abs. 1, 35 Abs. 1 und 39 verstösst, wird mit Busse bestraft.
 
-<sup>2</sup> Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben vorbehalten.
+<sup>2</sup> Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 
-###### Art. 44a Ordnungsbussen – Grundsatz
+###### Art. 44a …
 
-<sup>1</sup> Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
+###### Art. 44b …
 
-<sup>2</sup> Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
+###### Art. 44c …
 
-###### Art. 44b Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
-
-<sup>1</sup> Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt, und es wird eine Gesamtbusse auferlegt.
-
-###### Art. 44c Ordnungsbussen – Zuständigkeit und Art der Strafe
-
-<sup>1</sup> Neben den Mitgliedern der Kantonspolizei stellen die Kantonstierärztin oder der Kantonstierarzt, die amtlichen Tierärztinnen und Tierärzte und das Aufsichtspersonal des für Wald, Wild und Fischerei zuständigen Amts[^6] die Übertretungen fest.
-
-<sup>2</sup> Gegebenenfalls verhängen diese Personen Ordnungsbussen mit offiziellem Formular.
-
-###### Art. 44d Ordnungsbussen – Bezahlung oder Anzeige
-
-<sup>1</sup> Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse sofort oder innert 30 Tagen bezahlen.
-
-<sup>2</sup> Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
-
-<sup>3</sup> Wird die Busse weder sofort noch während den folgenden 30 Tagen bezahlt, so wird die Widerhandlung der Oberamtsperson angezeigt, die gemäss dem Justizgesetz entscheidet.
+###### Art. 44d …
 
 ###### Art. 44e Verfahren und Widerhandlungen gegen Ausführungsbestimmungen
 
-<sup>1</sup> Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
-<sup>2</sup> Der Staatsrat kann die strafrechtliche Verfolgung von Widerhandlungen gegen Ausführungsbestimmungen dieses Gesetzes vorsehen.
+<sup>2</sup> …
 
 # 7 Gebühren
 
@@ -489,7 +473,7 @@ beschliesst:
 
 ###### Art. 61 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^7]
+<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^6]
 
 2006_141
 
@@ -519,6 +503,13 @@ beschliesst:
 | 16.06.2016 | Art. 46 | aufgehoben | 01.01.2017 | 2016_082 |
 | 16.06.2016 | Art. 47 | geändert | 01.01.2017 | 2016_082 |
 | 16.06.2016 | Art. 51 | aufgehoben | 01.01.2017 | 2016_082 |
+| 06.10.2021 | Art. 44 Abs. 2 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44a | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44b | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44c | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44d | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44e Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 44e Abs. 2 | aufgehoben | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -537,11 +528,18 @@ beschliesst:
 | Art. 34 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 44 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 44 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44 Abs. 2 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44a | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44b | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44b | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44c | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44c | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44d | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44d | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44e | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44e Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 44e Abs. 2 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 46 | aufgehoben | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 47 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 51 | aufgehoben | 16.06.2016 | 01.01.2017 | 2016_082 |
@@ -551,6 +549,5 @@ beschliesst:
 [^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 [^3]: Heute: Finanzdirektion.
 [^4]: Heute: Amt für Lebensmittelsicherheit und Veterinärwesen
-[^5]: Heute: Direktion für Erziehung, Kultur und Sport.
-[^6]: Heute: Amt für Wald und Natur.
-[^7]: Datum des Inkrafttretens: 1. Juli 2007 (StRB 27.02.2007).
+[^5]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
+[^6]: Datum des Inkrafttretens: 1. Juli 2007 (StRB 27.02.2007).
