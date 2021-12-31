@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione e l’esportazione <br>di verdura, fru
 
 (OIEVFF)
 
-del 7 dicembre 1998 (Stato 1° gennaio 2021)
+del 7 dicembre 1998 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -244,8 +244,8 @@ Le norme di commercializzazione comunitarie per le merci di seguito elencate son
 | 0706 | Carote, navoni, barbabietole da insalata, salsefrica o barba <br>di becco, sedani-rapa, ravanelli e simili radici commestibili, freschi o refrigerati |
 | 0707 | Cetrioli e cetriolini, freschi o refrigerati |
 | 0708 | Legumi da granella, anche sgranati, freschi o refrigerati |
-| ex 0709 | Altri ortaggi, freschi o refrigerati, esclusi i funghi non coltivati della voce 0709.5900, i pimenti del genere *Caps**i**cum* o del genere *Pimenta* della voce 0709.6090, le olive della voce 0709.9200, il mais dolce e i capperi della voce 0709.9999 nonché i germogli commestibili ottenuti dalla germinazione di semi della voce 0709. |
-| ex 0802 | Altra frutta a guscio, fresca o secca, anche sgusciata o decorticata, escluse le mandorle amare della voce 0802.1100, le mandorle sgusciate della voce 0802.1200, le nocciole sgusciate della voce 0802.22, le noci comuni sgusciate della voce 0802.32, i pistacchi delle voci 0802.51 e 0802.52, le noci macadamia delle voci 0802.61 e 0802.62, noci di cola (Cola spp.) della voce 0802.7000, noci di arec (o di betel) della voce 0802.8000 e altra frutta a guscio della voce 0802.90 |
+| ex 0709 | Altri ortaggi, freschi o refrigerati, esclusi i funghi non coltivati delle voci 0709.5200/5900, i pimenti del genere *Caps**i**cum* o del genere *Pimenta* della voce 0709.6090, le olive della voce 0709.9200, il mais dolce e i capperi della voce 0709.9999 nonché i germogli commestibili ottenuti dalla germinazione di semi della voce 0709. |
+| ex 0802 | Altra frutta a guscio, fresca o secca, anche sgusciata o decorticata, escluse le mandorle amare della voce 0802.1100, le mandorle sgusciate della voce 0802.1200, le nocciole sgusciate della voce 0802.22, le noci comuni sgusciate della voce 0802.32, i pistacchi delle voci 0802.51 e 0802.52, le noci macadamia delle voci 0802.61 e 0802.62, noci di cola (Cola spp.) della voce 0802.7000, noci di arec (o di betel) della voce 0802.8000, pinoli delle voci 0802.9100 a 0802.9200 e altra frutta a guscio della voce 0802.9900 |
 | ex 0803.1000 | Banane da cuocere, fresche |
 | 0804.2010 | Fichi, freschi |
 | 0804.3000 | Ananassi |
@@ -297,7 +297,7 @@ Allegato 2
 [^22]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
 [^23]: Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 936).
 [^24]: Nuovo testo giusta l’all. 4 n. 51 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^25]: RS 916.121.100
+[^25]: [RU 2000 394, 2001 452, 2004 4393, 2006 3313, 2010 4593, 2011 5403. RU 2016 331 art. 5]. Vedi ora l’O dell’UFAG del 16 set. 2016 (RS 916.121.100).
 [^26]: RS 631.01
 [^27]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6265).
 [^28]: Introdotto dall’all. 4 n. 51 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
