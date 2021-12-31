@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2021-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20210818/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20210818-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der <br>Islamischen Republik Iran
 
-vom 11. November 2015 (Stand am 18. August 2021)
+vom 11. November 2015 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -200,7 +200,7 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 
 <sup>1</sup> Das SECO vollzieht die Artikel 2–9 und 11.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^20].
 
 <sup>3</sup> Das SEM vollzieht Artikel 10.
 
@@ -216,17 +216,17 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 
 # 7. Abschnitt: Veröffentlichung und Inkrafttreten
 
-###### Art. 14[^20] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 14[^21] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang 5), werden automatisch übernommen.
 
-###### Art. 14a[^21] Veröffentlichung
+###### Art. 14a[^22] Veröffentlichung
 
 Die Einträge nach den Anhängen 5–7 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
 ###### Art. 15 Aufhebung anderer Erlasse
 
-Die Verordnung vom 19. Januar 2011[^22] über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
+Die Verordnung vom 19. Januar 2011[^23] über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
 
 ###### Art. 16 Inkrafttreten
 
@@ -241,8 +241,8 @@ Anhang 1
 ## Güter, Technologie und Software
 
 - 1. Vollständige Raketen- und unbemannte Luftfahrzeugsysteme, einschliesslich vollständiger Subsysteme hierfür.
-- 2. Güter nach Anhang 2 Teil 2 der GKV[^23] mit den Kontrollregime-Codes 101‑199.
-- 3. Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten Luftfahrzeugsystemen verwendet werden können und die von Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^24] (KMV) erfasst werden.
+- 2. Güter nach Anhang 2 Teil 2 der GKV[^24] mit den Kontrollregime-Codes 101‑199.
+- 3. Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten Luftfahrzeugsystemen verwendet werden können und die von Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^25] (KMV) erfasst werden.
 
 Anhang 2
 
@@ -252,8 +252,8 @@ Anhang 2
 
 ## A. Güter, Technologie und Software
 
-- 1. Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 2004[^25].
-- 2. Güter, Technologie und Software nach Anhang 2 Teil 1 GKV[^26].
+- 1. Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 2004[^26].
+- 2. Güter, Technologie und Software nach Anhang 2 Teil 1 GKV[^27].
 - 3. Güter, Technologie und Software nach Anhang 2 GKV mit den Kontrollregime-Codes Nummern 201‑299.
 
 ## B. Sonstige Güter
@@ -372,7 +372,7 @@ Anhang 3
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 KMV[^27] und nicht von Anhang 3 GKV[^28] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 KMV[^28] und nicht von Anhang 3 GKV[^29] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -478,21 +478,21 @@ Anhang 5
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^29]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^30]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^30]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^31]
 
 Anhang 6
 
 (Art. 7 Abs. 1, 10 Abs. 1 und 3 sowie 11 Bst. b)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^31]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^32]
 
 Anhang 7
 
 (Art. 7 Abs. 1 und 11 Bst. b)
 
-# Natürliche Personen, gegen die sich <br>die Finanzsanktionen richten[^32]
+# Natürliche Personen, gegen die sich <br>die Finanzsanktionen richten[^33]
 
 [^1]: SR 946.231
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
@@ -513,16 +513,17 @@ Anhang 7
 [^17]: Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolution 2231 (2015) enthalten. Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen ist im Internet unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace and Security > Security Council > Documents > Resolutions
 [^18]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
 [^19]: [AS 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^20]: Fassung gemäss Ziff. I 12 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^21]: Eingefügt durch Ziff. I 12 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^22]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^23]: SR 946.202.1
-[^24]: SR 514.511
-[^25]: SR 732.11
-[^26]: SR 946.202.1
-[^27]: SR 514.511
-[^28]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^29]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
-[^30]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
-[^31]: Dieser Anhang wird in der AS nicht veröffentlicht. Er kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^32]: Dieser Anhang wird in der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^20]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^21]: Fassung gemäss Ziff. I 12 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^22]: Eingefügt durch Ziff. I 12 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^23]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^24]: SR 946.202.1
+[^25]: SR 514.511
+[^26]: SR 732.11
+[^27]: SR 946.202.1
+[^28]: SR 514.511
+[^29]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^30]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
+[^31]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^32]: Dieser Anhang wird in der AS nicht veröffentlicht. Er kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^33]: Dieser Anhang wird in der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
