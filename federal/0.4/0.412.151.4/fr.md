@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-16-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 30 octobre 2014
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2015
 
-(Etat le 1<sup>er</sup> janvier 2021)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse<br>et<br>le gouvernement de la Principauté du Liechtenstein,
 
@@ -186,12 +186,17 @@ Annexe
 | 70610 | Assistant en pharmacie CFC/<br>Assistant en pharmacie CC | Assistante en pharmacie CFC/<br>Assistante en pharmacie CC |  |
 | 82116 | Assistant en podologie CFC/<br>Assistant en podologie CC | Assistante en podologie CFC/<br>Assistante en podologie CC |  |
 | 82117 | Assistant en podologie CFC/ Assistant en podologie CC | Assistante en podologie CFC/ Assistante en podologie CC |  |
+| 82118 | Assistant en podologie CFC / <br>Assistant en podologie CC | Assistante en podologie CFC / <br>Assistante en podologie CC |  |
 | 85701 | Assistant en promotion <br>de l’activité physique et <br>de la santé CFC/Assistant <br>en promotion de l’activité <br>physique et de la santé CC | Assistante en promotion <br>de l’activité physique et <br>de la santé CFC/Assistante <br>en promotion de l’activité <br>physique et de la santé CC |  |
 | 94303 | Assistant socio-éducatif CFC/<br>Assistant socio-éducatif CC | Assistante socio-éducative CFC/<br>Assistante socio-éducatif CC |  |
 | 94304 | Assistant socio-éducatif CFC/<br>Assistant socio-éducatif CC | Assistante socio-éducative CFC/<br>Assistante socio-éducatif CC | Accompagnement des personnes handicapées |
 | 94305 | Assistant socio-éducatif CFC/<br>Assistant socio-éducatif CC | Assistante socio-éducative CFC/<br>Assistante socio-éducatif CC | Accompagnement des personnes âgées |
 | 94306 | Assistant socio-éducatif CFC/<br>Assistant socio-éducatif CC | Assistante socio-éducative CFC/<br>Assistante socio-éducatif CC | Accompagnement des enfants |
 | 94307 | Assistant socio-éducatif CFC/<br>Assistant socio-éducatif CC | Assistante socio-éducative CFC/<br>Assistante socio-éducatif CC | Variante généraliste |
+| 94308 | Assistant socio-éducatif CFC / Assistant socio-éducatif CC | Assistante socio-éducative CFC / Assistante socio-éducative CC |  |
+| 94309 | Assistant socio-éducatif CFC / Assistant socio-éducatif CC | Assistante socio-éducative CFC / Assistante socio-éducative CC | Enfants |
+| 94310 | Assistant socio-éducatif CFC / Assistant socio-éducatif CC | Assistante socio-éducative CFC / Assistante socio-éducative CC | Personnes <br>en situation de handicap |
+| 94311 | Assistant socio-éducatif CFC / Assistant socio-éducatif CC | Assistante socio-éducative CFC / Assistante socio-éducative CC | Personnes âgées |
 | 86911 | Assistant en soins et santé communautaire CFC/Assistant en soins et santé communautaire CC | Assistante en soins et santé communautaire CFC/Assistante en soins et santé communautaire CC |  |
 | 86914 | Assistant en soins et santé communautaire CFC/ Assistant en soins et santé communautaire CC | Assistante en soins et santé communautaire CFC/ Assistante en soins et santé communautaire CC |  |
 | 45305 | Assistant vernisseur AFP/<br>Assistant vernisseur AP | Assistante vernisseuse AFP/<br>Assistante vernisseur AP |  |
@@ -405,6 +410,10 @@ Annexe
 | 17014 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Plantes vivaces |
 | 17015 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC | Floriculture |
 | 17000 | Horticulteur CFC/<br>Horticulteur CC | Horticultrice CFC/<br>Horticultrice CC |  |
+| 88607 | Informaticien du bâtiment CFC / Informaticien du bâtiment CC | Informaticienne du bâtiment CFC / Informaticienne du bâtiment CC |  |
+| 88608 | Informaticien du bâtiment CFC / Informaticien du bâtiment CC | Informaticienne du bâtiment CFC / Informaticienne du bâtiment CC | Planification |
+| 88609 | Informaticien du bâtiment CFC / Informaticien du bâtiment CC | Informaticienne du bâtiment CFC / Informaticienne du bâtiment CC | Automatisation du bâtiment |
+| 88610 | Informaticien du bâtiment CFC / Informaticien du bâtiment CC | Informaticienne du bâtiment CFC / Informaticienne du bâtiment CC | Communication et multimédia |
 | 47110 | Informaticien CFC/<br>Informaticien CC | Informaticienne CFC/<br>Informaticienne CC |  |
 | 88600 | Informaticien CFC/<br>Informaticien CC | Informaticienne CFC/<br>Informaticienne CC |  |
 | 47112 | Informaticien CFC/<br>Informaticien CC | Informaticienne CFC/<br>Informaticienne CC | Option généraliste |
@@ -414,6 +423,9 @@ Annexe
 | 88602 | Informaticien CFC/<br>Informaticien CC | Informaticienne CFC/<br>Informaticienne CC | Informatique d’entreprise |
 | 47115 | Informaticien CFC/<br>Informaticien CC | Informaticienne CFC/<br>Informaticienne CC | Orientation «technique systèmes» |
 | 88603 | Informaticien CFC/<br>Informaticien CC | Informaticienne CFC/<br>Informaticienne CC | Technique des systèmes |
+| 88611 | Informaticien CFC / <br>Informaticien CC | Informaticienne CFC / <br>Informaticienne CC |  |
+| 88612 | Informaticien CFC / <br>Informaticien CC | Informaticienne CFC / <br>Informaticienne CC | Exploitation et infrastructure |
+| 88613 | Informaticien CFC / <br>Informaticien CC | Informaticienne CFC / <br>Informaticienne CC | Développement d’applications |
 | 47604 | Installateur en chauffage CFC/<br>Installateur en chauffage CC | Installatrice en chauffage CFC/<br>Installatrice en chauffage CC |  |
 | 47605 | Installateur en chauffage CFC / Installateur en chauffage CC | Installatrice en chauffage CFC / Installatrice en chauffage CC |  |
 | 47413 | Installateur-électricien CFC/<br>Installateur-électricien CC | Installatrice-électricienne CFC/<br>Installatrice-électricienne CC |  |
