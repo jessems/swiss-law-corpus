@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/26769/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.1
 Gesetz über den Wald und den Schutz vor Naturereignissen
 (WSG)
-vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2019)
+vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald (WaG)
@@ -1082,9 +1082,8 @@ Art. 77
 Übertretungen des kantonalen Rechts
 1
 Mit einer Busse bis zu 20'000 Franken und in schweren Fällen bis zu 50'000
-Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen:
-a) die Bestimmungen der Artikel 26, 27 Abs. 2, 28 Abs. 1 und 58 Abs. 3
-dieses Gesetzes verstösst;
+Franken wird bestraft, wer gegen:
+a) die Bestimmungen der Artikel 26 und 58 Abs. 3 dieses Gesetzes verstösst;
 b) die Vollzugsbestimmungen verstösst.
 2
 Fällt jedoch der fragliche Sachverhalt unter die Strafbestimmungen des
@@ -1092,30 +1091,41 @@ Bundesgesetzes, so sind nur diese anwendbar.
 3
 Als Strafverschärfungsgrund gilt insbesondere jede Beeinträchtigung eines
 Waldes mit einer wichtigen Schutzfunktion oder eines wertvollen Lebensraums.
+3a
+Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit
+Ordnungsbusse bestraft werden, bleiben vorbehalten.
 4
-Versuch und Gehilfenschaft sind strafbar.
+Versuch und Gehilfenschaft sind strafbar; ausgenommen sind Widerhandlungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden.
 5
 …
 6
-Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben
-vorbehalten.
-Art. 77a Ordnungsbussen – Grundsatz
+…
+Art. 77a
+
+…
+
+Art. 77b
+
+…
+
+Art. 77c
+
+…
+
+Art. 77d
+
+…
+
+Art. 78
+Verfahren
 1
-Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit
-Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
+Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die
+Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 2
-Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
-Art. 77b Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
-1
-Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt und es wird eine
-Gesamtbusse auferlegt.
-Art. 77c Ordnungsbussen – Zuständigkeit und Art der Strafe
-1
-Neben den Beamtinnen und Beamten der Kantonspolizei stellt das Aufsichtspersonal des Amts, das in einer speziellen Verordnung bezeichnet wird,
-die Übertretungen fest.
-2
-Gegebenenfalls verhängen diese Personen Ordnungsbussen mit offiziellem
-Formular.
+Auf Verlangen der Strafbehörde nimmt das Amt Stellung.
+3
+Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes oder
+seiner Vollzugsbestimmungen erlässt, muss dem Amt von Amtes wegen mitgeteilt werden.
 
 24
 
@@ -1123,26 +1133,6 @@ Formular.
 
 Wald und Schutz vor Naturereignissen – G
 
-Art. 77d Ordnungsbussen – Bezahlung oder Anzeige
-1
-Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse
-sofort oder innert 30 Tagen bezahlen.
-2
-Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
-3
-Wird die Busse weder sofort noch während der folgenden 30 Tage bezahlt,
-so wird die Widerhandlung der Oberamtsperson angezeigt, die gemäss dem
-Justizgesetz entscheidet.
-Art. 78
-Verfahren
-1
-Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz
-verfolgt und beurteilt.
-2
-Auf Verlangen der Strafbehörde nimmt das Amt Stellung.
-3
-Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes oder
-seiner Vollzugsbestimmungen erlässt, muss dem Amt von Amtes wegen mitgeteilt werden.
 Art. 79
 Ermittlung und Anzeige von Widerhandlungen
 1
@@ -1161,20 +1151,12 @@ Wird die Übertretung des kantonalen Rechts im Geschäftsbetrieb einer juristisc
 Betrieb einer Körperschaft oder Anstalt des öffentlichen Rechts begangen, so
 sind die Strafbestimmungen auf diejenige natürliche Person anwendbar, die
 in ihrem Namen gehandelt hat oder hätte handeln müssen.
-
-25
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-
+2
 Die juristische Person, die Gesellschaft, die Körperschaft oder die öffentlich-rechtliche Anstalt und die Eigentümerin oder der Eigentümer des Unternehmens haften solidarisch für die Busse und die Kosten, sofern sie nicht
 nachweisen, dass sie alle zweckdienlichen Massnahmen ergriffen haben, um
 eine gesetzes- und vorschriftsmässige Geschäftsführung zu gewährleisten.
 3
 Das Strafurteil setzt den Umfang dieser Haftung fest.
-2
-
 10 Schlussbestimmungen
 Art. 81
 Übergangsbestimmungen – Hängige Verfahren
@@ -1188,6 +1170,13 @@ Art. 82
 1
 Die Aktiven des kantonalen Aufforstungsfonds für Ausgleichsaufforstungen, des Reservefonds der Staatswälder und des Fonds für forstliche Investitionskredite werden für die in diesem Gesetz vorgesehenen Zielsetzungen
 verwendet. Der Staatsrat regelt die Einzelheiten.
+
+25
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
 Art. 83
 Übergangsbestimmungen – Fristen
 1
@@ -1206,18 +1195,10 @@ Kantonen
 Beitragsleistungen, die der Staat vor dem Inkrafttreten der neuen Aufgabenteilung zwischen Bund und Kantonen rechtskräftig zugesichert hat, sind nur
 noch geschuldet, wenn die Schlussabrechnung für das realisierte Vorhaben
 bis zum 31. Dezember 2010 unterbreitet wird.
-
-26
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-
+2
 Beitragsleistungen, die der Staat im Rahmen der Schaffung von Waldreservaten zugesichert hat, werden entsprechend den verfügbaren Mitteln kapitalisiert und im Jahr nach dem Inkrafttreten des Gesetzes vom 1. Juli 2008 zur
 Änderung des Gesetzes über den Wald und den Schutz vor Naturkatastrophen
 ausgerichtet.
-2
-
 Art. 84
 Aufhebung bisherigen Rechts
 1
@@ -1237,6 +1218,13 @@ Art. 86
 Das Einführungsgesetz vom 19. September 1985 zum Bundesgesetz über
 die Berufsbildung (SGF 420.1) wird wie folgt geändert:
 ...
+
+26
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
 Art. 87
 Änderung bisherigen Rechts – Gesetz über die Kantonssteuern
 1
@@ -1255,13 +1243,6 @@ Art. 89
 Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie
 folgt geändert:
 ...
-
-27
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-
 Art. 90
 Änderung bisherigen Rechts – trassengesetz
 1
@@ -1288,6 +1269,13 @@ Art. 93
 Das Gesetz vom 30. Mai 1990 über die Bodenverbesserungen (SGF 917.1)
 wird wie folgt geändert:
 ...
+
+27
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
 Art. 94
 Vollzug und Inkrafttreten
 1
@@ -1888,6 +1876,16 @@ Beschluss
 12.09.2018
 12.09.2018
 12.09.2018
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
 
 Berührtes Element
 Art. 55
@@ -1928,6 +1926,16 @@ Art. 79
 Art. 79 Abs. 1
 Art. 79 Abs. 2
 Art. 79a
+Art. 77 Abs. 1
+Art. 77 Abs. 1, a)
+Art. 77 Abs. 3a
+Art. 77 Abs. 4
+Art. 77 Abs. 6
+Art. 77a
+Art. 77b
+Art. 77c
+Art. 77d
+Art. 78 Abs. 1
 
 Änderungstyp
 Titel geändert
@@ -1968,6 +1976,18 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+31
 
 Inkrafttreten
 01.01.2019
@@ -2008,6 +2028,16 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2018_074
@@ -2048,25 +2078,20 @@ Quelle (ASF seit 2002)
 2018_074
 2018_074
 2018_074
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
 
-Inkrafttreten
-01.11.1999
-01.01.2019
-01.01.2003
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
+921.1
 
-Quelle (ASF seit 2002)
-BL/AGS 1999 f 58 / d 59
-2018_074
-2002_120
-2018_074
-2018_074
-2018_074
-2018_074
-
+Wald und Schutz vor Naturereignissen – G
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -2076,31 +2101,6 @@ Art. 6 Abs. 1
 Art. 6a
 Art. 9 Abs. 2
 Art. 9 Abs. 3
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-
-Beschluss
-02.03.1999
-12.09.2018
-14.11.2002
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-
-31
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-Berührtes Element
 Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 2
@@ -2144,17 +2144,15 @@ Art. 36 Abs. 1
 Art. 37 Abs. 1
 Art. 37 Abs. 2
 Art. 38
-Art. 38 Abs. 2
-Art. 38 Abs. 3
-Art. 38 Abs. 4
-Art. 38 Abs. 5
-Art. 38 Abs. 6
-Art. 43 Abs. 3
-Art. 46 Abs. 2, b)
-Art. 46 Abs. 2, c)
-Art. 47 Abs. 1
 
 Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -2192,15 +2190,6 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 geändert
@@ -2209,6 +2198,13 @@ geändert
 geändert
 
 Beschluss
+02.03.1999
+12.09.2018
+14.11.2002
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
 12.09.2018
 12.09.2018
 12.09.2018
@@ -2252,19 +2248,17 @@ Beschluss
 12.09.2018
 12.09.2018
 14.11.2002
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
 
 32
 
 Inkrafttreten
+01.11.1999
+01.01.2019
+01.01.2003
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2308,17 +2302,15 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2003
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 Quelle (ASF seit 2002)
+BL/AGS 1999 f 58 / d 59
+2018_074
+2002_120
+2018_074
+2018_074
+2018_074
+2018_074
 2018_074
 2018_074
 2018_074
@@ -2362,20 +2354,20 @@ Quelle (ASF seit 2002)
 2018_074
 2018_074
 2002_120
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 Berührtes Element
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 6
+Art. 43 Abs. 3
+Art. 46 Abs. 2, b)
+Art. 46 Abs. 2, c)
+Art. 47 Abs. 1
 Art. 48
 Art. 48 Abs. 1
 Art. 48 Abs. 2
@@ -2419,17 +2411,17 @@ Art. 61 Abs. 2
 Art. 61 Abs. 4
 Art. 63
 Abschnitt 6.2.1
-Art. 64
-Art. 64 Abs. 1, d)
-Art. 64 Abs. 1, f)
-Art. 64a
-Art. 64a Abs. 1
-Art. 64b
-Art. 64c
-Art. 64d
-Art. 64e
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -2472,15 +2464,6 @@ geändert
 geändert
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 
 Beschluss
@@ -2525,16 +2508,16 @@ Beschluss
 12.09.2018
 12.09.2018
 12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
 14.11.2002
-01.07.2008
-01.07.2008
-12.09.2018
-12.09.2018
-01.07.2008
-12.09.2018
-01.07.2008
-01.07.2008
-01.07.2008
 01.07.2008
 
 33
@@ -2581,19 +2564,28 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2003
-01.01.2008
-01.01.2008
-01.01.2019
-01.01.2019
-01.01.2008
-01.01.2019
-01.01.2008
-01.01.2008
-01.01.2008
 01.01.2008
 
 Quelle (ASF seit 2002)
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
 2018_074
 2018_074
 2018_074
@@ -2637,20 +2629,20 @@ Quelle (ASF seit 2002)
 2018_074
 2002_120
 2008_079
-2008_079
-2018_074
-2018_074
-2008_079
-2018_074
-2008_079
-2008_079
-2008_079
-2008_079
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 Berührtes Element
+Art. 64
+Art. 64 Abs. 1, d)
+Art. 64 Abs. 1, f)
+Art. 64a
+Art. 64a Abs. 1
+Art. 64b
+Art. 64c
+Art. 64d
+Art. 64e
 Art. 64e Abs. 1, b)
 Art. 64f
 Art. 65
@@ -2665,13 +2657,23 @@ Art. 76
 Art. 76
 Art. 76 Abs. 1bis
 Art. 77
+Art. 77 Abs. 1
 Art. 77 Abs. 1, a)
+Art. 77 Abs. 1, a)
+Art. 77 Abs. 3a
+Art. 77 Abs. 4
+Art. 77 Abs. 6
 Art. 77 Abs. 6
 Art. 77a
+Art. 77a
+Art. 77b
 Art. 77b
 Art. 77c
+Art. 77c
+Art. 77d
 Art. 77d
 Art. 78
+Art. 78 Abs. 1
 Art. 78 Abs. 1
 Art. 78 Abs. 2
 Art. 79
@@ -2682,6 +2684,15 @@ Art. 79a
 Art. 83a
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2697,11 +2708,21 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2713,6 +2734,15 @@ eingefügt
 eingefügt
 
 Beschluss
+01.07.2008
+12.09.2018
+12.09.2018
+01.07.2008
+12.09.2018
+01.07.2008
+01.07.2008
+01.07.2008
+01.07.2008
 12.09.2018
 12.09.2018
 01.07.2008
@@ -2727,14 +2757,24 @@ Beschluss
 02.12.2008
 12.09.2018
 06.10.2006
+06.10.2021
 12.09.2018
+06.10.2021
+06.10.2021
+06.10.2021
 12.09.2018
+06.10.2021
 12.09.2018
+06.10.2021
 12.09.2018
+06.10.2021
 12.09.2018
+06.10.2021
 12.09.2018
+06.10.2021
 31.05.2010
 12.09.2018
+06.10.2021
 12.09.2018
 31.05.2010
 12.09.2018
@@ -2746,6 +2786,15 @@ Beschluss
 34
 
 Inkrafttreten
+01.01.2008
+01.01.2019
+01.01.2019
+01.01.2008
+01.01.2019
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
 01.01.2019
 01.01.2019
 01.01.2008
@@ -2760,14 +2809,24 @@ Inkrafttreten
 01.01.2010
 01.01.2019
 01.01.2007
+01.01.2022
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2011
 01.01.2019
+01.01.2022
 01.01.2019
 01.01.2011
 01.01.2019
@@ -2777,6 +2836,15 @@ Inkrafttreten
 01.01.2008
 
 Quelle (ASF seit 2002)
+2008_079
+2018_074
+2018_074
+2008_079
+2018_074
+2008_079
+2008_079
+2008_079
+2008_079
 2018_074
 2018_074
 2008_079
@@ -2791,14 +2859,24 @@ Quelle (ASF seit 2002)
 2008_154
 2018_074
 2006_120
+2021_120
 2018_074
+2021_120
+2021_120
+2021_120
 2018_074
+2021_120
 2018_074
+2021_120
 2018_074
+2021_120
 2018_074
+2021_120
 2018_074
+2021_120
 2010_066
 2018_074
+2021_120
 2018_074
 2010_066
 2018_074

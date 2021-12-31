@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/26769/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.1
 Loi sur les forêts et la protection contre les catastrophes
 naturelles (LFCN)
-du 02.03.1999 (version entrée en vigueur le 01.01.2019)
+du 02.03.1999 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 4 octobre 1991 sur les forêts (LFo) et son ordonnance
@@ -1127,9 +1127,8 @@ Art. 77
 Contraventions cantonales
 1
 Est passible d'une amende de 20'000 francs au plus et, dans les cas graves,
-de 50'000 francs au plus la personne qui aura enfreint intentionnellement ou
-par négligence:
-a) les dispositions des articles 26, 27 al. 2, 28 al. 1 et 58 al. 3 de la présente loi;
+de 50'000 francs au plus la personne qui aura enfreint:
+a) les dispositions des articles 26 et 58 al. 3 de la présente loi;
 b) les dispositions énumérées par la réglementation d'exécution.
 2
 Toutefois, si les faits reprochés tombent sous le coup des dispositions pénales de la loi fédérale, celles-ci sont seules applicables.
@@ -1137,30 +1136,43 @@ Toutefois, si les faits reprochés tombent sous le coup des dispositions pénale
 Toute atteinte à l'intégrité d'une forêt qui remplit une fonction de protection
 importante ou à un biotope précieux est considérée, notamment, comme une
 circonstance aggravante.
+3a
+Les infractions aux dispositions de la présente loi et à celles de sa réglementation d'exécution que la législation cantonale sur les amendes d'ordre
+sanctionne par l'amende d'ordre demeurent réservées.
 4
-La tentative et la complicité sont punissables.
+La tentative et la complicité sont punissables, excepté pour les infractions
+que la législation cantonale sur les amendes d'ordre sanctionne par l'amende
+d'ordre.
 5
 …
 6
-Les contraventions sujettes à la procédure d'amendes d'ordre demeurent réservées.
-Art. 77a Amendes d'ordre – Principes
+…
+Art. 77a
+
+…
+
+Art. 77b
+
+…
+
+Art. 77c
+
+…
+
+Art. 77d
+
+…
+
+Art. 78
+Procédure
 1
-Le Conseil d'Etat fixe les cas dans lesquels des contraventions de peu d'importance peuvent être sanctionnées par des amendes d'ordre et détermine le
-montant forfaitaire de ces amendes.
+La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 2
-La limite supérieure du montant des amendes d'ordre correspond à celle qui
-est prévue par la loi fédérale sur les amendes d'ordre.
-Art. 77b Amendes d'ordre – Concours de plusieurs contraventions
-1
-En cas de contraventions à une ou plusieurs dispositions réprimées par plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende
-globale.
-Art. 77c Amendes d'ordre – Compétence et mode de sanction
-1
-Outre les agents et agentes de la Police cantonale, le personnel de surveillance du Service, désigné dans une ordonnance particulière, constate les
-contraventions.
-2
-Le cas échéant, ces personnes infligent les amendes d'ordre au moyen de
-formules officielles.
+Sur demande de l'autorité pénale, le Service donne son préavis.
+3
+Toute décision prise par une autorité pénale en application de la présente loi
+ou de ses dispositions d'exécution doit être communiquée d'office au Service.
 
 23
 
@@ -1168,22 +1180,6 @@ Forêts et protection contre les catastrophes naturelles – L
 
 921.1
 
-Art. 77d Amendes d'ordre – Paiement ou dénonciation
-1
-Le contrevenant ou la contrevenante peut payer l'amende d'ordre immédiatement ou dans les trente jours.
-2
-En cas de paiement immédiat, une quittance est établie.
-3
-A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au préfet, qui statue conformément à la loi sur la justice.
-Art. 78
-Procédure
-1
-La poursuite et le jugement des infractions ont lieu conformément à la présente loi et à la loi sur la justice.
-2
-Sur demande de l'autorité pénale, le Service donne son préavis.
-3
-Toute décision prise par une autorité pénale en application de la présente loi
-ou de ses dispositions d'exécution doit être communiquée d'office au Service.
 Art. 79
 Recherche et dénonciation des infractions
 1
@@ -1209,13 +1205,7 @@ mesures utiles pour assurer une gestion conforme aux prescriptions légales et
 réglementaires.
 3
 Le jugement pénal fixe l'étendue de cette responsabilité.
-24
-
-Forêts et protection contre les catastrophes naturelles – L
-
 10
-
-921.1
 
 Dispositions finales
 
@@ -1231,6 +1221,13 @@ Dispositions transitoires – Fonds
 1
 L'actif des anciens fonds cantonaux de reboisement de compensation, de réserve des forêts domaniales et d'investissement forestier est affecté aux buts
 prévus par la présente loi. Le Conseil d'Etat règle les détails.
+
+24
+
+Forêts et protection contre les catastrophes naturelles – L
+
+921.1
+
 Art. 83
 Dispositions transitoires – Délais
 1
@@ -1258,13 +1255,6 @@ Abrogation
 1
 Le code forestier du 5 mai 1954 du canton de Fribourg (RSF 921.1) est
 abrogé.
-
-25
-
-Forêts et protection contre les catastrophes naturelles – L
-
-921.1
-
 Art. 85
 
 Modifications – Loi d'application de la loi fédérale sur le droit
@@ -1279,6 +1269,13 @@ Modifications – Loi d'application de la loi fédérale sur la formation profes
 La loi du 19 septembre 1985 d'application de la loi fédérale sur la formation
 professionnelle (RSF 420.1) est modifiée comme il suit:
 ...
+
+25
+
+Forêts et protection contre les catastrophes naturelles – L
+
+921.1
+
 Art. 87
 Modifications – Loi sur les impôts cantonaux
 1
@@ -1311,13 +1308,6 @@ Modifications – Loi sur le domaine public
 La loi du 4 février 1972 sur le domaine public (RSF 750.1) est modifiée
 comme il suit:
 ...
-
-26
-
-Forêts et protection contre les catastrophes naturelles – L
-
-921.1
-
 Art. 92
 Modifications – Loi sur l'Institut agricole de Grangeneuve
 1
@@ -1329,6 +1319,13 @@ Modifications – Loi sur les améliorations foncières
 1
 La loi du 30 mai 1990 sur les améliorations foncières (RSF 917.1) est modifiée comme il suit:
 ...
+
+26
+
+Forêts et protection contre les catastrophes naturelles – L
+
+921.1
+
 Art. 94
 Exécution et entrée en vigueur
 1
@@ -1339,8 +1336,8 @@ Approbation
 Les articles 26, 31, 39, 40, 41 al. 1 et 2 et 46 à 57 ont été approuvés par le
 Département fédéral de l'environnement, des transports, de l'énergie et de la
 communication le 13.07.1999.
-La modification du 08.09.2011 a été approuvée par le Département fédéral
-de justice et police le 21.12.2011.
+La modification du 08.09.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 3)
 
@@ -1934,6 +1931,16 @@ Elément touché
 12.09.2018
 12.09.2018
 12.09.2018
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
 
 Art. 54 al. 3
 Art. 54 al. 4
@@ -1975,6 +1982,16 @@ Art. 79
 Art. 79 al. 1
 Art. 79 al. 2
 Art. 79a
+Art. 77 al. 1
+Art. 77 al. 1, a)
+Art. 77 al. 3a
+Art. 77 al. 4
+Art. 77 al. 6
+Art. 77a
+Art. 77b
+Art. 77c
+Art. 77d
+Art. 78 al. 1
 
 Type de
 modification
@@ -2018,6 +2035,18 @@ titre modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+
+30
 
 Entrée en
 vigueur
@@ -2061,85 +2090,77 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
 
-Entrée en
-vigueur
-01.11.1999
-01.01.2019
-01.01.2003
+921.1
 
-Source (ROF depuis 2002)
-
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-
+Forêts et protection contre les catastrophes naturelles – L
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 2, a)
 Art. 6
-
-Type de
-modification
-acte de base
-modifié
-modifié
-
-Adoption
-02.03.1999
-12.09.2018
-14.11.2002
-
-30
-
-BL/AGS 1999 f 58 / d 59
-2018_074
-2002_120
-
-921.1
-
-Forêts et protection contre les catastrophes naturelles – L
-Elément touché
 Art. 6 al. 1
 Art. 6a
 Art. 9 al. 2
@@ -2186,14 +2207,12 @@ Art. 30a
 Art. 36 al. 1
 Art. 37 al. 1
 Art. 37 al. 2
-Art. 38
-Art. 38 al. 2
-Art. 38 al. 3
-Art. 38 al. 4
-Art. 38 al. 5
 
 Type de
 modification
+acte de base
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -2240,13 +2259,11 @@ introduit
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
-introduit
 
 Adoption
+02.03.1999
+12.09.2018
+14.11.2002
 12.09.2018
 12.09.2018
 12.09.2018
@@ -2293,16 +2310,14 @@ Adoption
 12.09.2018
 12.09.2018
 12.09.2018
-14.11.2002
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
 
 31
 
 Entrée en
 vigueur
+01.11.1999
+01.01.2019
+01.01.2003
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2349,13 +2364,11 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2003
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 Source (ROF depuis 2002)
+BL/AGS 1999 f 58 / d 59
+2018_074
+2002_120
 2018_074
 2018_074
 2018_074
@@ -2402,16 +2415,16 @@ Source (ROF depuis 2002)
 2018_074
 2018_074
 2018_074
-2002_120
-2018_074
-2018_074
-2018_074
-2018_074
 
 921.1
 
 Forêts et protection contre les catastrophes naturelles – L
 Elément touché
+Art. 38
+Art. 38 al. 2
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 38 al. 5
 Art. 38 al. 6
 Art. 43 al. 3
 Art. 46 al. 2, b)
@@ -2458,14 +2471,14 @@ Art. 58a
 Art. 61 al. 1
 Art. 61 al. 2
 Art. 61 al. 4
-Art. 63
-Section 6.2.1
-Art. 64
-Art. 64 al. 1, d)
-Art. 64 al. 1, f)
 
 Type de
 modification
+modifié
+modifié
+introduit
+introduit
+introduit
 introduit
 modifié
 modifié
@@ -2512,62 +2525,57 @@ introduit
 modifié
 modifié
 abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
 
 Adoption
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
-12.09.2018
 14.11.2002
-01.07.2008
-01.07.2008
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
 12.09.2018
 12.09.2018
 
@@ -2575,108 +2583,108 @@ Adoption
 
 Entrée en
 vigueur
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 01.01.2003
-01.01.2008
-01.01.2008
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 
 Source (ROF depuis 2002)
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
-2018_074
 2002_120
-2008_079
-2008_079
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
 2018_074
 2018_074
 
@@ -2684,6 +2692,11 @@ Source (ROF depuis 2002)
 
 Forêts et protection contre les catastrophes naturelles – L
 Elément touché
+Art. 63
+Section 6.2.1
+Art. 64
+Art. 64 al. 1, d)
+Art. 64 al. 1, f)
 Art. 64a
 Art. 64a al. 1
 Art. 64b
@@ -2704,13 +2717,23 @@ Art. 76
 Art. 76
 Art. 76 al. 1bis
 Art. 77
+Art. 77 al. 1
 Art. 77 al. 1, a)
+Art. 77 al. 1, a)
+Art. 77 al. 3a
+Art. 77 al. 4
+Art. 77 al. 6
 Art. 77 al. 6
 Art. 77a
+Art. 77a
+Art. 77b
 Art. 77b
 Art. 77c
+Art. 77c
+Art. 77d
 Art. 77d
 Art. 78
+Art. 78 al. 1
 Art. 78 al. 1
 Art. 78 al. 2
 Art. 79
@@ -2722,6 +2745,11 @@ Art. 83a
 
 Type de
 modification
+modifié
+introduit
+modifié
+modifié
+modifié
 introduit
 modifié
 introduit
@@ -2743,11 +2771,21 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
 introduit
+modifié
 introduit
+abrogé
 introduit
+abrogé
 introduit
+abrogé
 introduit
+abrogé
+introduit
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -2759,6 +2797,11 @@ introduit
 introduit
 
 Adoption
+14.11.2002
+01.07.2008
+01.07.2008
+12.09.2018
+12.09.2018
 01.07.2008
 12.09.2018
 01.07.2008
@@ -2779,14 +2822,24 @@ Adoption
 02.12.2008
 12.09.2018
 06.10.2006
+06.10.2021
 12.09.2018
+06.10.2021
+06.10.2021
+06.10.2021
 12.09.2018
+06.10.2021
 12.09.2018
+06.10.2021
 12.09.2018
+06.10.2021
 12.09.2018
+06.10.2021
 12.09.2018
+06.10.2021
 31.05.2010
 12.09.2018
+06.10.2021
 12.09.2018
 31.05.2010
 12.09.2018
@@ -2799,6 +2852,11 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2003
+01.01.2008
+01.01.2008
+01.01.2019
+01.01.2019
 01.01.2008
 01.01.2019
 01.01.2008
@@ -2819,14 +2877,24 @@ vigueur
 01.01.2010
 01.01.2019
 01.01.2007
+01.01.2022
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2019
+01.01.2022
 01.01.2011
 01.01.2019
+01.01.2022
 01.01.2019
 01.01.2011
 01.01.2019
@@ -2836,6 +2904,11 @@ vigueur
 01.01.2008
 
 Source (ROF depuis 2002)
+2002_120
+2008_079
+2008_079
+2018_074
+2018_074
 2008_079
 2018_074
 2008_079
@@ -2856,14 +2929,24 @@ Source (ROF depuis 2002)
 2008_154
 2018_074
 2006_120
+2021_120
 2018_074
+2021_120
+2021_120
+2021_120
 2018_074
+2021_120
 2018_074
+2021_120
 2018_074
+2021_120
 2018_074
+2021_120
 2018_074
+2021_120
 2010_066
 2018_074
+2021_120
 2018_074
 2010_066
 2018_074
