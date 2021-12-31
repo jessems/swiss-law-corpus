@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2010-350-20200701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-350-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Inverkehrbringen von nach ausländischen technischen Vo
 
 (Verordnung über das Inverkehrbringen von Produkten <br>nach ausländischen Vorschriften, VIPaV)
 
-vom 19. Mai 2010 (Stand am 1. Juli 2020)
+vom 19. Mai 2010 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -76,34 +76,28 @@ Vom Grundsatz nach Artikel 16*a* Absatz 1 THG ausgenommen sind:
     - – Elektrizitätsgesetz vom 24. Juni 1902[^27]
     - – Verordnung vom 5. Dezember 1994[^28] über elektrische Anlagen von Bahnen
     - – Ausführungsbestimmungen zu den in dieser Ziffer genannten Erlassen,
-  - 3.[^29]
-    die folgenden Geräte bis 350 kW Feuerungswärmeleistung, sofern sie die Anforderungen nach Anhang 4 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^30] (LRV) nicht erfüllen, sie nicht von einer bezeichneten harmonisierten technischen Norm nach Artikel 12 des Bauproduktegesetzes vom 21. März 2014[^31] (BauPG) erfasst werden und für sie keine Europäische Technische Bewertung nach Artikel 13 BauPG ausgestellt wurde:
-    - –[^32] ...
-    - –[^33] ...
-    - –[^34] ...
-    - –[^35] ...
-    - – Feuerungsanlagen für Holz und Kohle; für diese Anlagen gelten die beiden letztgenannten Voraussetzungen des Einleitungssatzes nicht, sofern Mitgliedstaaten des Europäischen Wirtschaftsraumes von der Verordnung (EU) Nr. 2015/1185[^36] abweichende länderspezifische Emissions- und Wirkungsgradvorschriften erlassen dürfen,
-  - 4. dem Edelmetallkontrollgesetz vom 20. Juni 1933[^37] unterstellte Waren, welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
-  - 5.[^38]
-    die folgenden Geräte, welche die technischen Vorschriften gemäss den Artikeln 3–8 sowie den Anhängen 1.1, 1.3, 1.15, 1.21, 2.4 und 3.2 der Energieeffizienzverordnung vom 1. November 2017<sup>[^39]</sup> nicht einhalten:
+  - 3.[^29] ...
+  - 4. dem Edelmetallkontrollgesetz vom 20. Juni 1933[^30] unterstellte Waren, welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
+  - 5.[^31]
+    die folgenden Geräte, welche die technischen Vorschriften gemäss den Artikeln 3–8 sowie den Anhängen 1.1, 1.3, 1.15, 1.21, 2.4 und 3.2 der Energieeffizienzverordnung vom 1. November 2017<sup>[^32]</sup> nicht einhalten:
     - – netzbetriebene Kühl-, Tiefkühl- und Gefriergeräte sowie deren Kombinationen
     - – netzbetriebene Haushaltswäschetrockner
     - – Warmwasserspeicher mit einem Speichervolumen von ≤ 500 Litern
     - – netzbetriebene Getränkekühler mit Direktverkaufsfunktion, vertikale und kombinierte Kühlschränke für Supermärkte sowie vertikale und kombinierte Gefrierschränke für Supermärkte
     - – netzbetriebene komplexe Set-Top-Boxen
     - – netzbetriebene Haushaltskaffeemaschinen,
-  - 6.[^40] der Verordnung vom 4. Juni 2010[^41] über die Deklaration von Holz und Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
-  - 7.[^42] Baumaschinen nach Artikel 19*a* der LRV, sofern sie die Anforderungen nach Anhang 4 Ziffer 3 LRV nicht erfüllen,
-  - 8.[^43] der Pelzdeklarationsverordnung vom 7. Dezember 2012[^44] unterstellte Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2*a*–7 der genannten Verordnung nicht erfüllen,
-  - 9.[^45] andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 2006[^46] Bestimmungen erlassen hat, insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
-  - 10.[^47] naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen nach Anhang 5 Ziffer 32 LRV nicht erfüllen.
+  - 6.[^33] der Verordnung vom 4. Juni 2010[^34] über die Deklaration von Holz und Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
+  - 7.[^35] Baumaschinen nach Artikel 19*a* der Luftreinhalte-Verordnung vom 16. Dezember 1985[^36] (LRV), sofern sie die Anforderungen nach Anhang 4 Ziffer 3 LRV nicht erfüllen,
+  - 8.[^37] der Pelzdeklarationsverordnung vom 7. Dezember 2012[^38] unterstellte Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2*a*–7 der genannten Verordnung nicht erfüllen,
+  - 9.[^39] andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 2006[^40] Bestimmungen erlassen hat, insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
+  - 10.[^41] naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen nach Anhang 5 Ziffer 32 LRV nicht erfüllen.
 
 ###### Art. 3 Überprüfung der Ausnahmen gemäss Artikel 2
 
 Die Ausnahmen in Artikel 2 werden überprüft:
 
 - a. von demjenigen Departement, in dessen Zuständigkeit die entsprechende schweizerische technische Vorschrift fällt, wenn die Europäische Union (EU) in den in Artikel 2 genannten Bereichen neue harmonisierte Vorschriften erlässt oder bestehende harmonisierte Vorschriften ändert;
-- b. vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^48] alle fünf Jahre.
+- b. vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^42] alle fünf Jahre.
 
 # 3. Abschnitt: Lebensmittel
 
@@ -131,7 +125,7 @@ Das Gesuch muss enthalten:
 
 <sup>3</sup> Als Nachweis nach Absatz 2 Buchstabe e gilt eine Erklärung der Gesuchstellerin oder des Gesuchstellers, dass das Lebensmittel den massgebenden technischen Vorschriften nach Artikel 16*a* Absatz 1 Buchstabe a THG entspricht; die entsprechenden Rechtserlasse sind mit der amtlichen Fundstelle anzugeben.
 
-<sup>4</sup> Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^49] kann von den massgebenden technischen Vorschriften eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
+<sup>4</sup> Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^43] kann von den massgebenden technischen Vorschriften eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
 
 ###### Art. 5 Prüfung auf Vollständigkeit
 
@@ -151,10 +145,10 @@ Das Gesuch muss enthalten:
 
 Vorbehalten bleiben:
 
-- a. die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 1992[^50];
-- b. die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai 1997[^51].
+- a. die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 1992[^44];
+- b. die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai 1997[^45].
 
-###### Art. 6a[^52] Produktinformation für in der Schweiz nach ausländischen technischen Vorschriften hergestellte und in Verkehr gebrachte Lebensmittel
+###### Art. 6a[^46] Produktinformation für in der Schweiz nach ausländischen technischen Vorschriften hergestellte und in Verkehr gebrachte Lebensmittel
 
 Wird ein Lebensmittel in der Schweiz nach ausländischen technischen Vorschriften hergestellt und in Verkehr gebracht, so muss die Angabe nach Artikel 16*e* Absatz 1 Buchstabe b THG mit folgender Information ergänzt werden:
 
@@ -171,7 +165,7 @@ Wird ein Lebensmittel in der Schweiz nach ausländischen technischen Vorschrifte
 
 <sup>4</sup> Die Abweisung eines Gesuchs erfolgt als Einzelverfügung; sie wird dem SECO mitgeteilt.
 
-<sup>5</sup> Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom 20. Dezember 1968[^53] über das Verwaltungsverfahren.
+<sup>5</sup> Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom 20. Dezember 1968[^47] über das Verwaltungsverfahren.
 
 ###### Art. 8 Inhalt von Allgemeinverfügungen
 
@@ -207,13 +201,13 @@ Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
 
 <sup>2</sup> Werden die einer Allgemeinverfügungen über Lebensmittel zugrunde liegenden technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BLV die Allgemeinverfügung.
 
-###### Art. 10a[^54] Ausschluss von Bewilligungen für bestimmte landwirtschaftliche Erzeugnisse
+###### Art. 10a[^48] Ausschluss von Bewilligungen für bestimmte landwirtschaftliche Erzeugnisse
 
 Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugnisse keine Bewilligung nach Artikel 16*c* THG erteilt:
 
-- a. landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die nach der Berg- und Alp-Verordnung vom 25. Mai 2011[^55] gekennzeichnet werden;
-- b.[^56] Wein, der unter die Verordnung des EDI vom 16. Dezember 2016[^57] über Getränke fällt;
-- c. Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 1997[^58] gekennzeichnet werden.
+- a. landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die nach der Berg- und Alp-Verordnung vom 25. Mai 2011[^49] gekennzeichnet werden;
+- b.[^50] Wein, der unter die Verordnung des EDI vom 16. Dezember 2016[^51] über Getränke fällt;
+- c. Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 1997[^52] gekennzeichnet werden.
 
 ###### Art. 11 Gebühren
 
@@ -291,19 +285,19 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>1</sup> Gesundheitsbezogene Angaben für nach Artikel 16*a* Absatz 1 THG in Verkehr gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
 
-<sup>1bis</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.[^59]
+<sup>1bis</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.[^53]
 
-<sup>1ter</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.[^60]
+<sup>1ter</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.[^54]
 
-<sup>1quater</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.[^61]
+<sup>1quater</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.[^55]
 
-<sup>1quinquies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlängert.[^62]
+<sup>1quinquies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlängert.[^56]
 
-<sup>1sexies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.[^63]
+<sup>1sexies</sup> Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.[^57]
 
-<sup>2</sup> Energieeffizienzvorschriften für netzbetriebene, elektrische Normmotoren im Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember 1998[^64].
+<sup>2</sup> Energieeffizienzvorschriften für netzbetriebene, elektrische Normmotoren im Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember 1998[^58].
 
-<sup>3</sup> Nach dem Inkrafttreten von Artikel 6*a* dürfen Lebensmittel, die nach bisherigem Recht gekennzeichnet sind, noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^65]
+<sup>3</sup> Nach dem Inkrafttreten von Artikel 6*a* dürfen Lebensmittel, die nach bisherigem Recht gekennzeichnet sind, noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.[^59]
 
 ###### Art. 20 Inkrafttreten
 
@@ -319,7 +313,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^66]
+...[^60]
 
 [^1]: SR 946.51
 [^2]: SR 814.81
@@ -349,41 +343,35 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^26]: SR 742.141.11
 [^27]: SR 734.0
 [^28]: [AS 1995 1024, 1997 1008 Anhang Ziff. 5 1016 Anhang 5, 1998 54 Anhang Ziff. 6, 2000 741 Art. 10 Ziff. 1 762 Ziff. II 5, 2009 6243 Anhang 3 Ziff. 6. AS 2011 6233 Anhang 2 Ziff. II]
-[^29]: Fassung gemäss Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015 (AS 2015 4171).
-[^30]: SR 814.318.142.1
-[^31]: SR 933.0
-[^32]: Aufgehoben durch Ziff. III der V vom 11. April 2018, in Kraft seit 26. Sept. 2018 (AS 2018 1687).
-[^33]: Aufgehoben durch Ziff. III der V vom 11. April 2018, in Kraft seit 26. Sept. 2018 (AS 2018 1687).
-[^34]: Aufgehoben durch Ziff. III der V vom 11. April 2018, in Kraft seit 26. Sept. 2018 (AS 2018 1687).
-[^35]: Aufgehoben durch Ziff. III der V vom 11. April 2018, in Kraft seit 26. Sept. 2018 (AS 2018 1687).
-[^36]: Verordnung (EU) Nr. 2015/1185 der Kommission vom 24. April 2015 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Festbrennstoff-Einzelraumheizgeräten, Fassung gemäss ABl. L 193 vom 21.7.2015, S. 1.
-[^37]: SR 941.31
-[^38]: Fassung gemäss Ziff. III der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
-[^39]: SR 730.02
-[^40]: Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
-[^41]: SR 944.021
-[^42]: Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
-[^43]: Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012 (AS 2013 579). Fassung gemäss Ziff. II der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^44]: SR 944.022
-[^45]: Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015 (AS 2014 3121).
-[^46]: SR 941.210
-[^47]: Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015 (AS 2015 4171).
-[^48]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^49]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^50]: SR 232.11
-[^51]: SR 910.12
-[^52]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2701).
-[^53]: SR 172.021
+[^29]: Aufgehoben durch Ziff. III der V vom 11. April 2018, mit Wirkung seit 1. Jan. 2022 (AS 2018 1687).
+[^30]: SR 941.31
+[^31]: Fassung gemäss Ziff. III der V vom 22. April 2020, in Kraft seit 15. Mai 2020 (AS 2020 1415).
+[^32]: SR 730.02
+[^33]: Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
+[^34]: SR 944.021
+[^35]: Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
+[^36]: SR 814.318.142.1
+[^37]: Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012 (AS 2013 579). Fassung gemäss Ziff. II der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^38]: SR 944.022
+[^39]: Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015 (AS 2014 3121).
+[^40]: SR 941.210
+[^41]: Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015 (AS 2015 4171).
+[^42]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^43]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^44]: SR 232.11
+[^45]: SR 910.12
+[^46]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2701).
+[^47]: SR 172.021
+[^48]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
+[^49]: SR 910.19
+[^50]: Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2631).
+[^51]: SR 817.022.12
+[^52]: SR 910.18
+[^53]: Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010 (AS 2010 4611).
 [^54]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
-[^55]: SR 910.19
-[^56]: Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2631).
-[^57]: SR 817.022.12
-[^58]: SR 910.18
-[^59]: Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010 (AS 2010 4611).
-[^60]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5821).
-[^61]: Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6809).
-[^62]: Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3669).
-[^63]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2016 (AS 2016 2701).
-[^64]: SR 730.01
-[^65]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4421).
-[^66]: Die Änd. können unter AS 2010 2631 konsultiert werden.
+[^55]: Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6809).
+[^56]: Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3669).
+[^57]: Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2016 (AS 2016 2701).
+[^58]: SR 730.01
+[^59]: Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4421).
+[^60]: Die Änd. können unter AS 2010 2631 konsultiert werden.
