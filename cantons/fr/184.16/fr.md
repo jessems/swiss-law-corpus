@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200089/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance concernant la mise en œuvre du Référentiel
 cantonal de données de personnes, organisations et
 nomenclatures (projet pilote)
-du 24.06.2019 (version entrée en vigueur le 01.03.2021)
+du 24.06.2019 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 novembre 2016 sur le guichet de cyberadministration (LGCyb)
@@ -170,9 +170,10 @@ Les données personnelles sont protégées contre toute atteinte à leur confide
 de chaque phase du traitement des données; elle est appliquée à l'égard de
 toute personne, à l'intérieur comme à l'extérieur de l'administration.
 2
-Durant la phase pilote, l'Autorité cantonale de la transparence et de la protection des données (ci-après: l'ATPrD) est régulièrement consultée au sujet
-de l'évolution de la mise en œuvre et de l'exploitation du Référentiel cantonal.
-Elle peut en outre intervenir à tout moment pour exiger le respect des dispositions légales en matière de protection des données.
+Durant la phase pilote, l'Autorité cantonale de la transparence, de la protection des données et de la médiation (ci-après: l'ATPrDM) est régulièrement
+consultée au sujet de l'évolution de la mise en œuvre et de l'exploitation du
+Référentiel cantonal. Elle peut en outre intervenir à tout moment pour exiger
+le respect des dispositions légales en matière de protection des données.
 
 4
 
@@ -181,7 +182,7 @@ Elle peut en outre intervenir à tout moment pour exiger le respect des disposit
 Référentiel cantonal de données – O
 
 Les règles concernant la sécurité et la protection des données, ainsi que la
-surveillance par l'ATPrD, sont précisées dans l'Annexe 5 à la présente ordonnance.
+surveillance par l'ATPrDM, sont précisées dans l'Annexe 5 à la présente ordonnance.
 3
 
 Art. 11
@@ -200,7 +201,7 @@ Les annexes à la présente ordonnance sont mises à jour aussi souvent que
 nécessaire en fonction de l'avancement et de l'évolution de la mise en œuvre
 du Référentiel cantonal ainsi que des besoins et des priorités identifiés.
 2
-L'ATPrD doit être consultée lors de nouvelles mises à jour.
+L'ATPrDM doit être consultée lors de nouvelles mises à jour.
 Art. 13
 Evaluation périodique
 1
@@ -406,7 +407,6 @@ données référentielles à l'intérieur de leur métier. Les délégué-e-s à
 a) veiller à la conformité des traitements avec les exigences légales en matière de protection des données et les conventions établies à l'intérieur
 de leur métier;
 b) collaborer à l'établissement des conventions d'accès aux données référentielles;
-
 9
 
 184.16
@@ -421,8 +421,9 @@ cantonal;
 d) collaborer à l'élaboration des dispositions légales définitives sur le fonctionnement et l'exploitation du Référentiel cantonal;
 e) rapporter des problèmes spécifiques concernant le traitement des données à l'intérieur de leur métier auprès du comité de conformité;
 f)
-annoncer à la Commission ainsi qu'à l'ATPrD les constats d'incidents et
-de violation des obligations liés à la sécurité et à la protection des données à l'intérieur de leur métier.
+annoncer à la Commission ainsi qu'à l'ATPrDM les constats d'incidents
+et de violation des obligations liés à la sécurité et à la protection des
+données à l'intérieur de leur métier.
 2
 Le comité de conformité organise la formation de base afin que les délégué-e-s à la protection des données puissent remplir leurs attributions.
 Art. A2-6 Représentation des métiers et résolution des conflits
@@ -468,7 +469,7 @@ l'administration n'entretient pas, faiblement ou plus de contact justifiant l'at
 2
 L'identifiant unique cantonal est utilisé pour assurer l'interopérabilité et l'interfaçage autorisé entre les systèmes.
 3
-Dans la mesure où ils ont déclaré leurs fichiers auprès de l'ATPrD, les organes contributeurs de données au sens de l'article A2-1 al. 1 sont autorisés à:
+Dans la mesure où ils ont déclaré leurs fichiers auprès de l'ATPrDM, les organes contributeurs de données au sens de l'article A2-1 al. 1 sont autorisés à:
 a) intégrer l'identifiant unique cantonal dans leurs propres bases de données et à en faire usage dans le cadre de la tenue et de la gestion de
 leurs bases de données et de leurs échanges avec le Référentiel cantonal;
 b) transmettre au Référentiel cantonal les identifiants sectoriels des personnes et organisations issus de leurs bases de données métier ainsi que
@@ -638,16 +639,16 @@ Les opérations de traitement sur les données du Référentiel cantonal font
 l'objet d'une procédure de journalisation permettant d'analyser les accès aux
 données, de mettre en évidence la survenance de dysfonctionnements et de
 répondre aux besoins de surveillance.
-Art. A5-3 Intervention et préavis de l'Autorité cantonale de la transparence
-et de la protection des données
+Art. A5-3 Intervention et préavis de l'Autorité cantonale de la transparence,
+de la protection des données et de la médiation
 1
-L'ATPrD a accès en tout temps à toutes les informations qu'elle réclame
+L'ATPrDM a accès en tout temps à toutes les informations qu'elle réclame
 concernant la mise en œuvre, l'exploitation et la maintenance du Référentiel
 cantonal. Elle peut procéder ou faire procéder à des audits pour vérifier que
 les exigences en matière de protection des données soient respectées.
 2
-L'ATPrD est en outre invitée à donner son préavis à chaque étape clé de la
-phase pilote. Constituent notamment une étape clé:
+L'ATPrDM est en outre invitée à donner son préavis à chaque étape clé de
+la phase pilote. Constituent notamment une étape clé:
 a)
 b)
 c)
@@ -670,14 +671,38 @@ Elément touché
 24.06.2019
 09.02.2021
 09.02.2021
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 
 Acte
 Préambule
 Art. 6 al. 1, a)
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 12 al. 2
+Art. A2-5 al. 1, f)
+Art. A3-1 al. 3
+Art. A5-3
+Art. A5-3 al. 1
+Art. A5-3 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 
@@ -686,6 +711,14 @@ vigueur
 01.08.2019
 01.03.2021
 01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -694,22 +727,54 @@ vigueur
 01.08.2019
 01.03.2021
 01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2019_053
 2021_017
 2021_017
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Préambule
 Art. 6 al. 1, a)
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 12 al. 2
+Art. A2-5 al. 1, f)
+Art. A3-1 al. 3
+Art. A5-3
+Art. A5-3 al. 1
+Art. A5-3 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 
@@ -717,9 +782,25 @@ Adoption
 24.06.2019
 09.02.2021
 09.02.2021
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 
 16
 
 2019_053
 2021_017
 2021_017
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200089/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über das kantonale Bezugssystem von Daten
 von Personen, von Organisationen und von Verzeichnissen
 (Pilotprojekt)
-vom 24.06.2019 (Fassung in Kraft getreten am 01.03.2021)
+vom 24.06.2019 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG), umgewandelt in das E-GovernmentGesetz vom 18. Dezember 2020 (E-GovG), insbesondere auf die Artikel 17–
@@ -178,13 +178,11 @@ Die Personendaten sind vor jeglichen Angriffen auf ihre Vertraulichkeit und
 vor unerlaubten Bearbeitungen zu schützen. Der Schutz ist in jeder Phase der
 Datenbearbeitung gewährleistet; er gilt gegenüber jeder Person, sowohl innerhalb als auch ausserhalb der Verwaltung.
 2
-Während der Pilotphase wird die Kantonale Behörde für Öffentlichkeit und
-Datenschutz (ÖDSB) regelmässig angehört, um zu sehen, wie sich die Umsetzung und der Betrieb des kantonalen Bezugssystems entwickelt. Sie kann
-zudem jederzeit eingreifen, um die Einhaltung der Datenschutzbestimmungen
-zu fordern.
+Während der Pilotphase wird die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation (ÖDSMB) regelmässig angehört, um zu sehen, wie
+sich die Umsetzung und der Betrieb des kantonalen Bezugssystems entwickelt. Sie kann zudem jederzeit eingreifen, um die Einhaltung der Datenschutzbestimmungen zu fordern.
 3
 Die Regeln zur Sicherheit und zum Schutz der Daten und zur Aufsicht
-durch die ÖDSB werden in Anhang 5 dieser Verordnung erläutert.
+durch die ÖDSMB werden in Anhang 5 dieser Verordnung erläutert.
 Art. 11
 Gebühren
 1
@@ -198,7 +196,7 @@ Die Anhänge dieser Verordnung werden, sooft es aufgrund der Fortschritte
 und Entwicklungen bei der Umsetzung des kantonalen Bezugssystems und
 aufgrund der neuen Bedürfnisse und Prioritäten nötig ist, aktualisiert.
 2
-Die ÖDSB muss bei neuen Aktualisierungen angehört werden.
+Die ÖDSMB muss bei neuen Aktualisierungen angehört werden.
 Art. 13
 Regelmässige Auswertung
 1
@@ -425,8 +423,9 @@ e)
 dem Ausschuss für die bestimmungsgemässe Verwendung der Daten
 spezifische Schwierigkeiten, welche die Datenbearbeitung innerhalb ihres Fachbereichs betreffen, zu melden;
 f)
-der Kommission sowie der ÖDSB die Protokolle zu Vorfällen und Verletzungen der Verpflichtungen in Verbindung mit der Sicherheit und
-dem Schutz der Daten innerhalb ihres Fachbereichs zu übermitteln.
+der Kommission sowie der ÖDSMB die Protokolle zu Vorfällen und
+Verletzungen der Verpflichtungen in Verbindung mit der Sicherheit
+und dem Schutz der Daten innerhalb ihres Fachbereichs zu übermitteln.
 2
 Der Ausschuss für die bestimmungsgemässe Verwendung der Daten organisiert die Grundausbildung, damit die Referenzdatenschutzdelegierten ihre
 Aufgaben erfüllen können.
@@ -470,7 +469,7 @@ Die eindeutige kantonale User-ID wird verwendet, um die Interoperabilität
 und die bewilligte Kopplung zwischen den Systemen sicherzustellen.
 3
 Die datenliefernden Organe nach Artikel A2-1 Abs. 1 haben, je nachdem,
-ob sie ihre Datensammlungen bei der ÖDSB deklariert haben, die Berechtigung:
+ob sie ihre Datensammlungen bei der ÖDSMB deklariert haben, die Berechtigung:
 a) die eindeutige kantonale User-ID in ihre eigenen Datenbanken zu integrieren und diese bei der Führung und Verwaltung ihrer Datenbanken
 und ihrem Austausch mit dem kantonalen Bezugssystem zu verwenden;
 b) sektorielle User-IDs von Personen und Organisationen aus ihren Fachdatenbaken und die Metadaten zur Herkunft auf das kantonale Bezugssystem zu laden. Das System kann sie einzig dazu nutzen, um zur Identifizierung und automatischen Nachführung der Daten und zur Lösung
@@ -638,12 +637,13 @@ Art. A5-2 Protokollierung und Nachprüfbarkeit der Verarbeitungsvorgänge
 Die Verarbeitungsvorgänge der Daten des kantonalen Bezugssystems sind
 Teil eines Protokollierungsverfahrens, das erlaubt, die Datenzugänge zu analysieren, Funktionsstörungen aufzuzeigen und auf Überwachungsbedürfnisse
 einzugehen.
-Art. A5-3 Eingreifen und Stellungnahme der Kantonalen Behörde für Öffentlichkeit und Datenschutz
+Art. A5-3 Eingreifen und Stellungnahme der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation
 1
-Die ÖDSB hat jederzeit Zugang zu sämtlichen Informationen über die Umsetzung, den Betrieb und die Wartung des kantonalen Bezugssystems, die sie
-verlangt. Sie kann Prüfungen durchführen oder durchführen lassen, um sicherzustellen, dass die Anforderungen des Datenschutzes eingehalten werden.
+Die ÖDSMB hat jederzeit Zugang zu sämtlichen Informationen über die
+Umsetzung, den Betrieb und die Wartung des kantonalen Bezugssystems, die
+sie verlangt. Sie kann Prüfungen durchführen oder durchführen lassen, um sicherzustellen, dass die Anforderungen des Datenschutzes eingehalten werden.
 2
-Die ÖDSB wird zudem eingeladen, ihre Stellungnahme bei jeder Schlüsseletappe der Pilotphase abzugeben. Schlüsseletappen sind namentlich:
+Die ÖDSMB wird zudem eingeladen, ihre Stellungnahme bei jeder Schlüsseletappe der Pilotphase abzugeben. Schlüsseletappen sind namentlich:
 a) das Verfassen von Nutzungsreglementen;
 b) die Ausarbeitung von Vereinbarungsprojekten zwischen der Kommission und einem datenliefernden oder datennutzenden Organ;
 c) jede Entscheidung mit gewisser Bedeutung, die den Verlauf und die Organisation der Pilotphase entscheidend beeinflusst.
@@ -658,45 +658,117 @@ Beschluss
 24.06.2019
 09.02.2021
 09.02.2021
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 
 Berührtes Element
 Erlass
 Ingress
 Art. 6 Abs. 1, a)
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 12 Abs. 2
+Art. A2-5 Abs. 1, f)
+Art. A3-1 Abs. 3
+Art. A5-3
+Art. A5-3 Abs. 1
+Art. A5-3 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 
 Inkrafttreten
 01.08.2019
 01.03.2021
 01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2019_053
 2021_017
 2021_017
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
 
 Inkrafttreten
 01.08.2019
 01.03.2021
 01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2019_053
 2021_017
 2021_017
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
+2022_010
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Ingress
 Art. 6 Abs. 1, a)
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 12 Abs. 2
+Art. A2-5 Abs. 1, f)
+Art. A3-1 Abs. 3
+Art. A5-3
+Art. A5-3 Abs. 1
+Art. A5-3 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 
@@ -704,5 +776,13 @@ Beschluss
 24.06.2019
 09.02.2021
 09.02.2021
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 
 17
