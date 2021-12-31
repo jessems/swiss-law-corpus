@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/611.2-111.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/611.2-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -348,9 +348,9 @@ Die Verzinsung von Kontokorrenten für Dritte, Fonds im Fremdkapital sowie der l
 
 <sup>1</sup> Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
 
-<sup>2</sup> Bei Bauten des Kantons bis 3 Mio. Franken ist die Baudirektion zuständig.
+<sup>2</sup> Bei Bauten des Kantons bis 4 Mio. Franken ist die Baudirektion zuständig.
 
-<sup>3</sup> Bei fondsfinanzierten Bauten bis 3 Mio. Franken ist die fondsverantwortliche Direktion zuständig.
+<sup>3</sup> Bei fondsfinanzierten Bauten bis 4 Mio. Franken ist die fondsverantwortliche Direktion zuständig.
 
 ###### § 35 Kreditkontrolle (§ 43 Abs. 2 CRG)
 
@@ -420,7 +420,7 @@ Die Direktionen und die Staatskanzlei können ihre Kompetenzen gemäss §§ 34, 
 
 ###### § 43 Besondere Stellungnahme
 
-<sup>1</sup> Die Direktionen und die Staatskanzlei holen zu ihren Anträgen an den Regierungsrat mit einmaligen Ausgaben von mehr als 6 Mio. Franken oder mit wiederkehrenden Ausgaben von jährlich mehr als Fr. 600 000 vorgängig eine besondere Stellungnahme der Finanzdirektion ein, sofern die Ausgaben nicht im Budget oder im KEF eingestellt sind.
+<sup>1</sup> Die Direktionen und die Staatskanzlei holen zu ihren Anträgen an den Regierungsrat mit einmaligen Ausgaben von mehr als 4 Mio. Franken oder mit wiederkehrenden Ausgaben von jährlich mehr als Fr. 400 000 vorgängig eine besondere Stellungnahme der Finanzdirektion ein, sofern die Ausgaben nicht im Budget oder im KEF eingestellt sind.[^10]
 
 <sup>2</sup> Die Finanzdirektion nimmt innerhalb von höchstens drei Wochen schriftlich Stellung. Sie kann die Stellungnahme im Einzelfall an die Finanzverwaltung delegieren.
 
@@ -446,7 +446,7 @@ Die Direktionen und die Staatskanzlei können ihre Kompetenzen gemäss §§ 34, 
 
 <sup>2</sup> Die Baudirektion führt ein Mitberichtsverfahren durch.
 
-<sup>3</sup> Für den Erwerb und die Veräusserung von Grundstücken bis 1 Mio. Franken ist die Baudirektion zuständig.[^10]
+<sup>3</sup> Für den Erwerb und die Veräusserung von Grundstücken bis 1 Mio. Franken ist die Baudirektion zuständig.[^15]
 
 ###### § 47 Prozesse und Vergleiche
 
@@ -530,7 +530,7 @@ Bestimmungen gemäss § 39 lit. d
 
 | Nr. | Erlass | Bestimmungen |
 |---|---|---|
-| LS 131.1<sup>[^15]</sup> | Gemeindegesetz – Beitrag an die Projektkosten (i.V. m. §§ 41f. Gemeindeverordnung) | § 156 |
+| LS 131.1<sup>[^16]</sup> | Gemeindegesetz – Beitrag an die Projektkosten (i.V. m. §§ 41f. Gemeindeverordnung) | § 156 |
 | – Zusammenschlussbeitrag (i.V. m. § 43 Gemeindeverordnung) | § 157 |  |
 | – Entschuldungsbeitrag (i.V. m. § 44 Gemeindeverordnung) | § 158 |  |
 | – Beitrag zum Ausgleich von Einbussen beim Finanzausgleich (i.V. m. § 46 Gemeindeverordnung) | § 159 |  |
@@ -550,11 +550,11 @@ Bestimmungen gemäss § 39 lit. d
 | SR 613.2 | Bundesgesetz über den Finanz- und Lastenausgleich – Ressourcenausgleich (i.V. m. Anhang 8 der Verordnung über den Finanz- und Lastenausgleich [FiLaV]) – Härteausgleich (i.V. m. Anhang 18 FiLaV) | Art. 4 Art. 19 |
 | LS 722.1 | Strassengesetz – Beitrag an den geografisch-topografischen Sonderlastenausgleich (i.V. m. § 43 Finanzausgleichsverordnung) – Staatsbeiträge an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | § 29 §§ 46 und 47 |
 | SR 742.101 | Eisenbahngesetz – Einlage in den Bahninfrastruktur-Fonds Art. (i.V. m. Art. 23 Verordnung über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur) | 57 |
-| LS 832.01<sup>[^16]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für Prämienübernahme für Personen unter dem Existenzminimum – Entschädigung für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | § 14 Abs. 1 § 15 Abs. 1 § 27 Abs. 1 |
+| LS 832.01<sup>[^17]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für Prämienübernahme für Personen unter dem Existenzminimum – Entschädigung für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | § 14 Abs. 1 § 15 Abs. 1 § 27 Abs. 1 |
 | SR 836.1 | Bundesgesetz über die Familienzulagen in der Landwirtschaft – Beitrag an den Bund für Familienzulagen in der Landwirtschaft | Art. 21 |
 | SR 837.0 | Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung – Kantonsbeitrag an den Bund für Leistungen an Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind – Kantonsbeitrag an den Bund für den Vollzug | Art. 59d Art. 92 Abs. 7<sup>bis</sup> |
 | LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe (i.V. m. § 17 Sozial-hilfeverordnung) | § 44 |
-| LS 852.2 | Gesetz über die Jugendheime und die Pflegekinderfürsorge – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) | §9b |
+| LS 852.2<sup>[^18]</sup> | Gesetz über die Jugendheime und die Pflegekinderfürsorge – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) |  |
 | LS 855.2 | Gesetz über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen – Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) | § 16 Abs. 1 lit. b |
 
 [^1]: OS 63, 115; Begründung siehe ABl 2008, 432.
@@ -566,17 +566,19 @@ Bestimmungen gemäss § 39 lit. d
 [^7]: Aufgehoben durch RRB vom 22. April 2020 (OS 75, 307; ABl 2020-04-24). In Kraft seit 1. Januar 2021.
 [^8]: Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05). In Kraft seit 1. Januar 2013.
 [^9]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In Kraft seit 1. Januar 2012.
-[^10]: Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
+[^10]: Fassung gemäss RRB vom 30. Juni 2021 (OS 76, 375; ABl 2021-07-09). In Kraft seit 1. Januar 2022.
 [^11]: Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
 [^12]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
 [^13]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
 [^14]: LS 101.
-[^15]: Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In Kraft seit 1. April 2018.
-[^16]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft seit 1. April 2020.
-[^17]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^18]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
-[^19]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
-[^20]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^21]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^22]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
-[^23]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^15]: Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft seit 1. Januar 2019 (ABl 2019-02-01).
+[^16]: Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In Kraft seit 1. April 2018.
+[^17]: Fassung gemäss RRB vom 25. März 2020 (OS 75, 224; ABl 2020-04-03). In Kraft seit 1. April 2020.
+[^18]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 654; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^19]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^20]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
+[^21]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
+[^22]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^23]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^24]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^25]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
