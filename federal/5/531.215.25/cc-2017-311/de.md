@@ -4,8 +4,8 @@ sr: "531.215.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/311"
 title: "Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Dünger (Düngerpflichtlagerverordnung)"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20170601/de/xml/fedlex-data-admin-ch-eli-cc-2017-311-20170601-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-311-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Pflichtlagerhaltung von Dünger
 
 (Düngerpflichtlagerverordnung)
 
-vom 10. Mai 2017 (Stand am 1. Juni 2017)
+vom 10. Mai 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -67,7 +67,7 @@ Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) bes
 
 ###### Art. 5 Zusammenarbeit der Behörden
 
-Die Eidgenössische Zollverwaltung und das Bundesamt für Landwirtschaft informieren das BWL in geeigneter Weise über das erste Inverkehrbringen von Dünger nach dem Anhang.
+Das Bundesamt für Zoll und Grenzsicherheit[^2] und das Bundesamt für Landwirtschaft informieren das BWL in geeigneter Weise über das erste Inverkehrbringen von Dünger nach dem Anhang.
 
 ###### Art. 6 Kontrolle
 
@@ -91,7 +91,7 @@ Das BWL stellt in strittigen Fällen, gestützt auf die Meldungen der Agricura, 
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Die Düngerpflichtlagerverordnung vom 4. April 2007[^2] wird aufgehoben.
+Die Düngerpflichtlagerverordnung vom 4. April 2007[^3] wird aufgehoben.
 
 ###### Art. 10 Inkrafttreten
 
@@ -105,7 +105,7 @@ Anhang
 
 ## 1 Düngerarten, die der Pflichtlagerhaltung unterstellt sind
 
-| Zolltarifnummer<sup>[^3]</sup> | Warenbezeichnung |
+| Zolltarifnummer<sup>[^4]</sup> | Warenbezeichnung |
 |---|---|
 | ex 2814.1000/2000 | Ammoniak verflüssigt oder in Lösung zu Düngzwecken |
 | ex 2827.1000 | Ammoniumchlorid zu Düngzwecken |
@@ -121,5 +121,6 @@ Anhang
 | Düngerarten nach Ziffer 1, welche die folgende Menge Reinstickstoff (Rein-N) enthalten | 30 Tonnen |
 
 [^1]: SR 531
-[^2]: [AS 2007 2257]
-[^3]: SR 632.10 Anhang
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^3]: [AS 2007 2257]
+[^4]: SR 632.10 Anhang
