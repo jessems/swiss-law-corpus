@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt"
 lang: "de"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.1/versions/5418/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.1/versions/7208/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4954"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt
 
 (AGBSG)
 
-vom 07.02.1991 (Fassung in Kraft getreten am 01.05.2016)
+vom 07.02.1991 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -157,7 +157,7 @@ beschliesst:
 
 ###### Art. 15 Verfolgung und Beurteilung
 
-<sup>1</sup> Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 ###### Art. 16 Beweismassnahmen
 
@@ -197,6 +197,7 @@ BL/AGS 1991 f 57 / d 57
 | 31.05.2010 | Art. 15 | geändert | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 16 | geändert | 01.01.2011 | 2010_066 |
 | 12.09.2016 | Art. 4 | geändert | 01.05.2016 | 2016_111 |
+| 06.10.2021 | Art. 15 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -211,8 +212,9 @@ BL/AGS 1991 f 57 / d 57
 | Art. 14 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 15 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 15 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 15 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 16 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 16 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Datum des Inkrafttretens: 1. Januar 1992 (StRB 28.05.1991).
