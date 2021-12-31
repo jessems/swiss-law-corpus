@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "176.1"
 title: "Anwaltsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/176.1/versions/857/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/176.1/versions/2415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17423"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Anwaltsgesetz
 
-vom 19.12.2001 (Stand 01.01.2013)
+(AnwG)
+
+vom 19.12.2001 (Stand 01.01.2022)
 
 # 1. Allgemeine Bestimmungen
 
@@ -37,7 +39,7 @@ vom 19.12.2001 (Stand 01.01.2013)
 
 ###### § 4a \* Öffentliche Beurkundung
 
-<sup>1</sup> Bei öffentlichen Beurkundungen und Beglaubigungen im Sinne von § 8a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)[^2] haben die Anwältinnen und Anwälte die §§ 24 bis 34 EG ZGB sowie die zugehörigen Ausführungsbestimmungen zu beachten.
+<sup>1</sup> Bei öffentlichen Beurkundungen und Beglaubigungen im Sinne von § 8a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)[^2] haben die Anwältinnen und Anwälte § 24 bis § 34 EG ZGB sowie die zugehörigen Ausführungsbestimmungen zu beachten.
 
 ###### § 4b \* Haftung
 
@@ -53,7 +55,7 @@ vom 19.12.2001 (Stand 01.01.2013)
 
 ###### § 4d \* Beurkundungsregister, Aktenaufbewahrung und -übergabe
 
-<sup>1</sup> Die Anwältinnen und Anwälte haben über ihre Beurkundungs- und Beglaubigungstätigkeit ein Register zu führen und die Beurkundungsakten separat und geordnet aufzubewahren. Eine Originalurkunde der Verfügung von Todes wegen ist der amtlichen Depotstelle gemäss Artikel 504 und 505 des Schweizerischen Zivilgesetzbuches (ZGB)[^4] am Wohnsitz der verfügenden Person zur Aufbewahrung zu übergeben.
+<sup>1</sup> Die Anwältinnen und Anwälte haben über ihre Beurkundungs- und Beglaubigungstätigkeit ein Register zu führen und die Beurkundungsakten separat und geordnet aufzubewahren. Eine Originalurkunde der Verfügung von Todes wegen ist der amtlichen Depotstelle gemäss Art. 504 und Art. 505 des Schweizerischen Zivilgesetzbuches (ZGB)[^4] am Wohnsitz der verfügenden Person zur Aufbewahrung zu übergeben.
 
 <sup>2</sup> Bei Aufgabe der anwaltlichen Tätigkeit sind das Register und die Beurkundungsakten der Nachfolgerin oder dem Nachfolger zu übergeben.
 
@@ -63,7 +65,7 @@ vom 19.12.2001 (Stand 01.01.2013)
 
 ###### § 5 Zusammensetzung, Wahl
 
-<sup>1</sup> Die Anwaltskommission besteht aus einer Präsidentin oder einem Präsidenten, vier Mitgliedern und drei Ersatzmitgliedern.
+<sup>1</sup> Die Anwaltskommission besteht aus einer Präsidentin oder einem Präsidenten, vier Mitgliedern und drei bis sechs Ersatzmitgliedern. \*
 
 <sup>2</sup> Diese werden durch den Regierungsrat aus Vorschlägen des Obergerichts, des Verwaltungsgerichts und des Thurgauischen Anwaltsverbandes für eine Amtsdauer von vier Jahren gewählt. Auf ausgewogene Anteile von Gerichtsmitgliedern sowie Anwältinnen oder Anwälten ist zu achten.
 
@@ -91,9 +93,9 @@ vom 19.12.2001 (Stand 01.01.2013)
 - 5a. \* den Entscheid über ein Ausstandsbegehren;
 - 6. die Führung des kantonalen Anwaltsregisters;
 - 7. die Führung der Liste der Staatsangehörigen von Mitgliedstaaten der EU, die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen;
-- 8. die Durchführung der Eignungsprüfung und des Gesprächs zur Prüfung der beruflichen Fähigkeiten gemäss Artikel 31 und Artikel 32 BGFA[^5].
+- 8. die Durchführung der Eignungsprüfung und des Gesprächs zur Prüfung der beruflichen Fähigkeiten gemäss Art. 31 und Art. 32 BGFA.
 
-<sup>2</sup> Über die Aufnahme in das Anwaltsregister und die Liste gemäss Ziffer 7 entscheidet das Präsidium.
+<sup>2</sup> Über die Aufnahme in das Anwaltsregister und die Liste gemäss Ziff. 7 entscheidet das Präsidium.
 
 # 3. Rekurskommission in Anwaltssachen
 
@@ -121,21 +123,21 @@ vom 19.12.2001 (Stand 01.01.2013)
 
 ###### § 11 Thurgauisches Anwaltspatent
 
-<sup>1</sup> Das thurgauische Anwaltspatent erhält, wer die persönlichen Voraussetzungen gemäss Artikel 8 Absatz 1 BGFA erfüllt und die Anwaltsprüfung bestanden hat.
+<sup>1</sup> Das thurgauische Anwaltspatent erhält, wer die persönlichen Voraussetzungen gemäss Art. 8 Abs. 1 BGFA erfüllt und die Anwaltsprüfung bestanden hat.
 
 ###### § 12 Anwaltsprüfung
 
-<sup>1</sup> Zur Anwaltsprüfung wird zugelassen, wer über ein abgeschlossenes Hochschulstudium im Sinne von Artikel 7 Absatz 1 Buchstabe a BGFA[^6] verfügt und sich über eine ausreichende praktische Tätigkeit von mindestens 18 Monaten Dauer ausweist.
+<sup>1</sup> Zur Anwaltsprüfung wird zugelassen, wer über ein abgeschlossenes Hochschulstudium im Sinne von Art. 7 Abs. 1 lit. a BGFA verfügt und sich über eine ausreichende praktische Tätigkeit von mindestens 18 Monaten Dauer ausweist.
 
 <sup>2</sup> Die Anwaltsprüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie ist praxisbezogen zu gestalten; Privatrecht und öffentliches Recht sind gebührend zu berücksichtigen.
 
 <sup>3</sup> Wer dreimal wegen mangelnder Kenntnisse zurückgewiesen worden ist, wird zu keiner weiteren Prüfung zugelassen.
 
-<sup>4</sup> Entscheide betreffend die Bewertung der Prüfungsergebnisse sind endgültig.
+<sup>4</sup> … \*
 
 ###### § 13 Praktikum
 
-<sup>1</sup> Das Präsidium der Anwaltskommission erteilt Personen mit abgeschlossenem rechtswissenschaftlichem Hochschulstudium, welche das für die Zulassung zur Anwaltsprüfung erforderliche Praktikum absolvieren, die Bewilligung, unter Verantwortung einer im Kanton Thurgau oder in einem Kanton, mit dem eine Gegenrechtsvereinbarung besteht, im Anwaltsregister eingetragenen Anwältin oder einem Anwalt vor den thurgauischen Gerichten aufzutreten. Die Bewilligung ist in der Regel auf drei Jahre befristet.
+<sup>1</sup> Das Präsidium der Anwaltskommission erteilt Personen mit abgeschlossenem Hochschulstudium im Sinne von Art. 7 Abs. 1 lit. a BGFA, die das für die Zulassung zur Anwaltsprüfung erforderliche Praktikum absolvieren, die Bewilligung, unter Verantwortung einer im Kanton Thurgau oder in einem Kanton, mit dem eine Gegenrechtsvereinbarung besteht, im Anwaltsregister eingetragenen Anwältin oder eines Anwaltes vor den thurgauischen Gerichten aufzutreten. Die Bewilligung ist in der Regel auf drei Jahre befristet. \*
 
 <sup>2</sup> Praxisgemeinschaften haben für jedes Mandat das verantwortliche Kanzleimitglied zu bezeichnen.
 
@@ -149,23 +151,23 @@ vom 19.12.2001 (Stand 01.01.2013)
 
 ###### § 15 Eignungsprüfung
 
-<sup>1</sup> Für die Eignungsprüfung und das Gespräch zur Prüfung der beruflichen Fähigkeiten gelten Artikel 31 und Artikel 32 BGFA[^7].
+<sup>1</sup> Für die Eignungsprüfung und das Gespräch zur Prüfung der beruflichen Fähigkeiten gelten Art. 31 und Art. 32 BGFA.
 
 <sup>2</sup> Diese Eignungsprüfungen und diese Gespräche zur Prüfung der beruflichen Fähigkeiten sind nicht anfechtbar.
 
 ###### § 16 Öffentlichkeit
 
-<sup>1</sup> Die mündlichen Anwaltsprüfungen und Eignungsprüfungen nach Artikel 31 BGFA sowie die Gespräche zur Prüfung der beruflichen Fähigkeiten nach Artikel 32 BGFA sind öffentlich.
+<sup>1</sup> Die mündlichen Anwaltsprüfungen und Eignungsprüfungen nach Art. 31 BGFA sowie die Gespräche zur Prüfung der beruflichen Fähigkeiten nach Art. 32 BGFA sind öffentlich.
 
 # 5. Berufsregeln und Disziplinaraufsicht
 
 ###### § 17 Berufsregeln
 
-<sup>1</sup> Für Anwältinnen und Anwälte gelten die Bestimmungen der Artikel 12 und 13 BGFA über die Berufsregeln.
+<sup>1</sup> Für Anwältinnen und Anwälte gelten die Bestimmungen der Art. 12 und Art. 13 BGFA über die Berufsregeln.
 
 ###### § 18 Disziplinaraufsicht
 
-<sup>1</sup> Anwältinnen und Anwälte unterstehen der Disziplinaraufsicht gemäss den Artikeln 14 bis 20 BGFA.
+<sup>1</sup> Anwältinnen und Anwälte unterstehen der Disziplinaraufsicht gemäss Art. 14 bis Art. 20 BGFA.
 
 ###### § 18a \* Haftpflichtversicherung
 
@@ -191,33 +193,33 @@ vom 19.12.2001 (Stand 01.01.2013)
 
 <sup>4</sup> In Disziplinarverfahren tritt das instruierende Mitglied der Anwaltskommission bei der Beratung und beim Entscheid in den Ausstand.
 
-<sup>5</sup> Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^8] sinngemäss.
+<sup>5</sup> Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRG)[^5] sinngemäss.
 
 # 7. Gebühren, Tarife und Honorare
 
 ###### § 21 Gebühren
 
-<sup>1</sup> Die Anwaltskommission und die Rekurskommission in Anwaltssachen erheben für ihre Entscheide Gebühren nach Massgabe der Verordnung des Grossen Rates über die Gebühren der Strafuntersuchungs- und Gerichtsbehörden[^9].
+<sup>1</sup> Die Anwaltskommission und die Rekurskommission in Anwaltssachen erheben für ihre Entscheide Gebühren nach Massgabe der Verordnung des Grossen Rates über die Gebühren der Strafuntersuchungs- und Gerichtsbehörden (VGG)[^6].
 
 ###### § 22 \* Anwaltstarife
 
-<sup>1</sup> Das Obergericht erlässt den Anwaltstarif für Zivil- und Strafverfahren[^10], das Verwaltungsgericht jenen für das Verwaltungsgerichtsverfahren[^11]. Das Obergericht legt ausserdem den Tarif für öffentliche Beurkundungen und Beglaubigungen fest. Das Departement und der Anwaltsverband sind vorgängig anzuhören.
+<sup>1</sup> Das Obergericht erlässt den Anwaltstarif für Zivil- und Strafverfahren[^7], das Verwaltungsgericht jenen für das Verwaltungsgerichtsverfahren[^8]. Das Obergericht legt ausserdem den Tarif für öffentliche Beurkundungen und Beglaubigungen fest. Das Departement und der Anwaltsverband sind vorgängig anzuhören.
 
 ###### § 23 Honorarvereinbarungen
 
-<sup>1</sup> Honorarvereinbarungen zwischen Anwältinnen oder Anwälten und ihrer Klientschaft sind unter Vorbehalt von Artikel 12 Buchstabe e BGFA[^12] zulässig.
+<sup>1</sup> Honorarvereinbarungen zwischen Anwältinnen oder Anwälten und ihrer Klientschaft sind unter Vorbehalt von Art. 12 lit. e BGFA zulässig.
 
 # 8. Strafbestimmungen
 
 ###### § 24 Unerlaubte Titelverwendung
 
-<sup>1</sup> Wer ohne Anwaltspatent in irgendeiner Weise den Titel einer Rechtsanwältin oder eines Rechtsanwaltes oder eine entsprechende Berufsbezeichnung verwendet, die bestimmt oder geeignet ist, einen täuschenden Eindruck zu erwecken, wird mit Busse bis 20 000 Franken bestraft. \*
+<sup>1</sup> Wer ohne Anwaltspatent in irgendeiner Weise den Titel einer Rechtsanwältin oder eines Rechtsanwaltes oder eine entsprechende Berufsbezeichnung verwendet, die bestimmt oder geeignet ist, einen täuschenden Eindruck zu erwecken, wird mit Busse bis Fr. 20'000 bestraft. \*
 
 <sup>2</sup> Vorbehalten ist die Bezeichnung als Patentanwältin oder Patentanwalt.
 
 ###### § 25 \* Unerlaubte Berufsausübung
 
-<sup>1</sup> Wer ohne die gesetzlichen Voraussetzungen zu erfüllen im Kanton eine einer Anwältin oder einem Anwalt vorbehaltene Tätigkeit ausübt, wird mit Busse bis 20 000 Franken bestraft.
+<sup>1</sup> Wer ohne die gesetzlichen Voraussetzungen zu erfüllen im Kanton eine einer Anwältin oder einem Anwalt vorbehaltene Tätigkeit ausübt, wird mit Busse bis Fr. 20'000 bestraft.
 
 # 9. Rechtsmittel
 
@@ -227,7 +229,7 @@ vom 19.12.2001 (Stand 01.01.2013)
 
 ###### § 27 Mitteilung von Entscheiden
 
-<sup>1</sup> Die Anwaltskommission eröffnet dem Anwaltsverband Entscheide, gegen welche er gemäss Artikel 6 Absatz 4 BGFA[^13] ein Beschwerderecht hat.
+<sup>1</sup> Die Anwaltskommission eröffnet dem Anwaltsverband Entscheide, gegen welche er gemäss Art. 6 Abs. 4 BGFA ein Beschwerderecht hat.
 
 # 10. Schlussbestimmungen
 
@@ -235,13 +237,11 @@ vom 19.12.2001 (Stand 01.01.2013)
 
 <sup>1</sup> Anwältinnen und Anwälte, die beim Inkrafttreten dieses Gesetzes über die kantonale Berufsausübungsbewilligung verfügen und im Kanton eine Kanzlei führen oder bei einer solchen angestellt sind, werden von Amtes wegen und ohne Erhebung von Gebühren im kantonalen Anwaltsregister eingetragen.
 
-###### § 29 ...[^14]
-
-###### § 30 ...[^15]
+###### § 29–30 …
 
 ###### § 31 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft.[^16]
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft.[^9]
 
 ABl. 26/2002
 
@@ -255,25 +255,21 @@ ABl. 26/2002
 | § 4b | 29.02.2012 | 01.01.2013 | eingefügt | 10/2012 |
 | § 4c | 29.02.2012 | 01.01.2013 | eingefügt | 10/2012 |
 | § 4d | 29.02.2012 | 01.01.2013 | eingefügt | 10/2012 |
+| § 5 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | 13/2021 |
 | § 7 Abs. 1, 5a. | 29.02.2012 | 01.01.2013 | eingefügt | 10/2012 |
+| § 12 Abs. 4 | 24.03.2021 | 01.01.2022 | aufgehoben | 13/2021 |
+| § 13 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | 13/2021 |
 | § 18a | 29.02.2012 | 01.01.2013 | eingefügt | 10/2012 |
 | § 22 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
 | § 24 Abs. 1 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
 | § 25 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
 
 [^1]: SR 935.61
-[^2]: 210.1
-[^3]: 170.1
+[^2]: RB 210.1
+[^3]: RB 170.1
 [^4]: SR 210
-[^5]: SR 935.61
-[^6]: SR 935.61
-[^7]: SR 935.61
-[^8]: 170.1
-[^9]: 638.1
-[^10]: 176.31
-[^11]: 176.61
-[^12]: SR 935.61
-[^13]: SR 935.61
-[^14]: Aufhebung und Änderung bisherigen Rechtes, ABl. 2002, Seite 12 f.
-[^15]: Aufhebung und Änderung bisherigen Rechtes, ABl. 2002, Seite 12 f.
-[^16]: In Kraft gesetzt auf den 1. August 2002.
+[^5]: RB 170.1
+[^6]: RB 638.1
+[^7]: RB 176.31
+[^8]: RB 176.61
+[^9]: In Kraft gesetzt auf den 1. August 2002.
