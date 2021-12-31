@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Loi fédérale du 21 juin 2019 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-126-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-126-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale <br>sur les marchés publics
 
 (LMP)
 
-du 21 juin 2019 (Etat le 1<sup>er</sup> janvier 2021)
+du 21 juin 2019 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 173, al. 2, de la Constitution[^1], <br>en exécution du Protocole du 30 mars 2012 portant amendement de l’Accord <br>sur les marchés publics[^2], <br>en exécution des art. 3 et 8 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur certains aspects relatifs aux marchés publics[^3], <br>en exécution de l’art. 3 de l’annexe R à la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^4],<br>en exécution d’autres accords internationaux contenant des engagements en matière d’accès aux marchés publics,<br>vu le message du Conseil fédéral du 15 février 2017[^5],
+vu l’art. 173, al. 2, de la Constitution[^1], <br>en exécution du Protocole du 30 mars 2012 portant amendement de l’Accord <br>sur les marchés publics[^2], <br>en exécution des art. 3 et 8 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur certains aspects relatifs aux marchés publics[^3], <br>en exécution de l’art. 3 de l’annexe R à la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^4], <br>en exécution d’autres accords internationaux contenant des engagements en matière d’accès aux marchés publics, <br>vu le message du Conseil fédéral du 15 février 2017[^5],
 
 arrête:
 
@@ -316,7 +316,8 @@ Pour chaque marché adjugé de gré à gré en vertu de l’al. 2 ou 3, l’adju
 - a. les noms de l’adjudicateur et du soumissionnaire retenu;
 - b. la nature et la valeur de la prestation achetée;
 - c. les circonstances et conditions justifiant le recours à la procédure de gré à gré.
-- [tab] <sup>5</sup> Il est interdit de définir un marché public de sorte que, d’entrée, un seul soumissionnaire entre en considération pour l’adjudication, en particulier en raison des particularités techniques ou artistiques du marché (al. 2, let. c) ou en cas de prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies (al. 2, let. e).
+
+<sup>5</sup> Il est interdit de définir un marché public de sorte que, d’entrée, un seul soumissionnaire entre en considération pour l’adjudication, en particulier en raison des particularités techniques ou artistiques du marché (al. 2, let. c) ou en cas de prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies (al. 2, let. e).
 
 ###### Art. 22 Concours et mandats d’étude parallèles
 
@@ -1177,7 +1178,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^19]: ACF du 12 fév. 2020
 [^20]: Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (RS 0.632.11)
 [^21]: À l’exclusion des services d’arbitrage et de conciliation.
-[^22]: Les valeurs seuils en francs suisses sont valables pour les années 2016 et 2017.
+[^22]: Les valeurs seuils en francs suisses sont valables pour les années 2022 et 2023.
 [^23]: RS 0.822.713.9
 [^24]: RS 0.822.719.7
 [^25]: RS 0.822.719.9
