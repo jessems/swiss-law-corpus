@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/645"
 title: "Bundesgesetz vom 16. Juni 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAG)"
 short: "ALBAG"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/645/20171201/de/xml/fedlex-data-admin-ch-eli-cc-2017-645-20171201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/645/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-645-20220101-de-xml-9.xml"
 format: "akn"
 ---
 
 654.1
 
-Bundesgesetz*<br>*über den internationalen automatischen Austausch <br>länderbezogener Berichte multinationaler Konzerne
+Bundesgesetz *<br>*über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne
 
 (ALBAG)
 
-vom 16. Juni 2017 (Stand am 1. Dezember 2017)
+vom 16. Juni 2017 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -91,7 +91,10 @@ Der berichtende Rechtsträger ist verpflichtet, den länderbezogenen Bericht bei
 
 ###### Art. 8 Einreichungspflicht eines anderen in der Schweiz ansässigen konstitutiven Rechtsträgers
 
-- [tab] <sup>1</sup> Die ESTV kann jeden anderen in der Schweiz ansässigen konstitutiven Rechtsträger eines multinationalen Konzerns, dessen jährlicher konsolidierter Umsatz den nach Artikel 6 festgelegten Schwellenwert überschreitet, zur Einreichung des länderbezogenen Berichts verpflichten, wenn:
+<sup>1</sup>
+
+Die ESTV kann jeden anderen in der Schweiz ansässigen konstitutiven Rechtsträger eines multinationalen Konzerns, dessen jährlicher konsolidierter Umsatz den nach Artikel 6 festgelegten Schwellenwert überschreitet, zur Einreichung des länderbezogenen Berichts verpflichten, wenn:
+
 - a. der Staat oder das Hoheitsgebiet, in dem die Konzernobergesellschaft steuerlich ansässig ist, kein Partnerstaat ist; oder
 - b. beim Partnerstaat, in dem die Konzernobergesellschaft steuerlich ansässig ist, ein systemisches Scheitern eingetreten ist.
 
@@ -265,6 +268,14 @@ Auf Antrag erlässt sie eine Feststellungsverfügung über:
 - a. die Eigenschaft des Rechtsträgers als berichtender Rechtsträger nach dem anwendbaren Abkommen und diesem Gesetz;
 - b. den Inhalt des länderbezogenen Berichts nach dem anwendbaren Abkommen und diesem Gesetz.
 
+###### Art. 22a[^9] Elektronische Verfahren
+
+<sup>1</sup> Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung.
+
+<sup>2</sup> Die ESTV stellt bei der elektronischen Durchführung von Verfahren die Authentizität und Integrität der übermittelten Daten sicher.
+
+<sup>3</sup> Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die eingebende Person anerkennen.
+
 # 7. Abschnitt: Aussetzung und Kündigung
 
 ###### Art. 23 Zuständigkeit
@@ -288,7 +299,7 @@ Das Eidgenössische Finanzdepartement (EFD) darf nur mit Ermächtigung durch den
 
 <sup>1</sup> Wer im länderbezogenen Bericht vorsätzlich unwahre oder unvollständige Angaben macht, welche die gewünschten Informationen wesentlich verfälschen und ein falsches Bild der tatsächlichen Verhältnisse wiedergeben, wird mit Busse bis zu 100 000 Franken bestraft.
 
-<sup>2</sup> Fällt eine Busse von höchstens 25 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^9] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die angedrohte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an ihrer Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
+<sup>2</sup> Fällt eine Busse von höchstens 25 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^10] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die angedrohte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an ihrer Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
 
 ###### Art. 26 Widerhandlungen gegen amtliche Verfügungen
 
@@ -296,7 +307,7 @@ Wer im Rahmen einer Überprüfung nach Artikel 22 einer amtlichen Verfügung, di
 
 ###### Art. 27 Verfahren
 
-<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das VStrR[^10] anwendbar.
+<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das VStrR[^11] anwendbar.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist die ESTV.
 
@@ -304,7 +315,7 @@ Wer im Rahmen einer Überprüfung nach Artikel 22 einer amtlichen Verfügung, di
 
 ###### Art. 28 Genehmigungskompetenz
 
-Der Bundesrat ist für die Aufnahme eines Staates oder Hoheitsgebiets in die Liste nach Abschnitt 8 Absatz 1 Buchstabe e der ALBA-Vereinbarung[^11] zuständig.
+Der Bundesrat ist für die Aufnahme eines Staates oder Hoheitsgebiets in die Liste nach Abschnitt 8 Absatz 1 Buchstabe e der ALBA-Vereinbarung[^12] zuständig.
 
 ###### Art. 29 Änderung des anwendbaren Abkommens
 
@@ -312,7 +323,7 @@ Die Bundesversammlung genehmigt alle Änderungen des anwendbaren Abkommens mit e
 
 ###### Art. 30 Übermittlung länderbezogener Berichte über vor dem Inkrafttreten dieses Gesetzes liegende Steuerperioden
 
-<sup>1</sup> Die ESTV übermittelt nach der ALBA-Vereinbarung[^12] die bei ihr seit dem Inkrafttreten dieses Gesetzes von einer in der Schweiz ansässigen Konzernobergesellschaft freiwillig eingereichten länderbezogenen Berichte über vor dem Inkrafttreten dieses Gesetzes liegende Steuerperioden an die zuständigen Behörden der Partnerstaaten, in denen konstitutive Rechtsträger desselben multinationalen Konzerns ansässig sind.
+<sup>1</sup> Die ESTV übermittelt nach der ALBA-Vereinbarung[^13] die bei ihr seit dem Inkrafttreten dieses Gesetzes von einer in der Schweiz ansässigen Konzernobergesellschaft freiwillig eingereichten länderbezogenen Berichte über vor dem Inkrafttreten dieses Gesetzes liegende Steuerperioden an die zuständigen Behörden der Partnerstaaten, in denen konstitutive Rechtsträger desselben multinationalen Konzerns ansässig sind.
 
 <sup>2</sup> Sie weist die zuständigen Behörden der Partnerstaaten auf die Einschränkungen bei der Verwendung der übermittelten länderbezogenen Berichte sowie auf die Geheimhaltungspflichten nach der ALBA-Vereinbarung hin.
 
@@ -330,7 +341,7 @@ Die Pflicht zur Erstellung eines länderbezogenen Berichts entsteht mit den Beri
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Dezember 2017[^13]
+Datum des Inkrafttretens: 1. Dezember 2017[^14]
 
 [^1]: SR 101
 [^2]: BBl 2017 33
@@ -340,8 +351,9 @@ Datum des Inkrafttretens: 1. Dezember 2017[^13]
 [^6]: SR 642.14
 [^7]: SR 431.03
 [^8]: SR 0.654.1; BBl 2017 103
-[^9]: SR 313.0
+[^9]: Eingefügt durch Ziff. I 8 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
 [^10]: SR 313.0
-[^11]: SR 0.654.1; BBl 2017 103
+[^11]: SR 313.0
 [^12]: SR 0.654.1; BBl 2017 103
-[^13]: BRB vom 18. Okt. 2017
+[^13]: SR 0.654.1; BBl 2017 103
+[^14]: BRB vom 18. Okt. 2017
