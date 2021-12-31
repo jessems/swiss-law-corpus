@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "118.430"
 title: "Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz"
 lang: "de"
-version: "1978-12-07"
-source: "https://www.lexfind.ch/tolv/185928/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/222807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4015"
 format: "pdf"
 ---
@@ -15,22 +15,28 @@ Interparlamentarische Konferenz der Nordwestschweiz: Vereinbarung
 
 Vereinbarung über die Interparlamentarische Konferenz der
 Nordwestschweiz
-Vom 7. Dezember 1978 (Stand 7. Dezember 1978)
+1)
+
+Vom 5. März 2021 (Stand 1. Januar 2022)
 Der Grosse Rat des Kantons Bern, der Kantonsrat des Kantons Solothurn, der Grosse Rat des
-Kantons Basel-Stadt, der Landrat des Kantons Basel-Landschaft und der Grosse Rat des Kantons
-Aargau vereinbaren:
+Kantons Basel-Stadt, der Landrat des Kantons Basel-Landschaft und der Grosse Rat des Kantons Aargau vereinbaren:
 § 1
 
 Zweck
 
-Die Interparlamentarische Konferenz der Nordwestschweiz (IPK) bezweckt, die gegenseitige Information der nordwestschweizerischen Kantonsparlamente zu fördern, um insbesondere die parlamentarische Beratung von regionalen Fragen und Projekten rechtzeitig vorzubereiten.
+Die Interparlamentarische Konferenz der Nordwestschweiz (IPK) bezweckt, die gegenseitige Information der nordwestschweizerischen Kantonsparlamente zu fördern und regionale Fragen zu begleiten und zu beraten. Hierfür werden thematische Tagungen organisiert.
+2
+Sie kann sich öffentlich zu aktuellen Themen äussern und Erklärungen, im Besonderen zuhanden der
+Nordwestschweizer Kantonsparlamente, der Nordwestschweizer Kantonsregierungen und der Nordwestschweizer Regierungskonferenz (NWRK), abgeben.
 1
 
 § 2
 
 Zusammensetzung
 
-Die IPK setzt sich aus den Präsidenten, den Vizepräsidenten, den auf Ende des vergangenen Amtsjahres abgetretenen Präsidenten sowie je drei ständigen Mitgliedern der fünf Kantonsparlamente zusammen.
+Die IPK setzt sich aus den Präsidentinnen oder Präsidenten, den Vizepräsidentinnen oder Vizepräsidenten, den auf Ende des vergangenen Amtsjahres abgetretenen Präsidentinnen oder Präsidenten sowie je 3 ständigen Mitgliedern der 5 Kantonsparlamente zusammen.
+2
+Die ständigen Mitglieder werden von den einzelnen Kantonsparlamenten gewählt.
 1
 
 § 3
@@ -40,7 +46,7 @@ Die IPK setzt sich aus den Präsidenten, den Vizepräsidenten, den auf Ende des 
 Arbeitsausschuss
 
 Die ständigen Mitglieder der IPK bilden den Arbeitsausschuss.
-Sie werden von den einzelnen Kantonsparlamenten oder deren Büros gewählt.
+Der Arbeitsausschuss bereitet namentlich die Jahrestagung und die Erklärungen vor.
 
 § 4
 
@@ -48,72 +54,78 @@ Vorsitz
 
 Der Vorsitz der IPK wechselt alle zwei Jahre per 1. Januar in folgendem Turnus: Solothurn, BaselLandschaft, Aargau, Basel-Stadt, Bern.
 2
-Der Vorsitzende der IPK ist gleichzeitig Präsident des Arbeitsausschusses. Er wird von der IPK
-gewählt.
+Der oder die Vorsitzende der IPK präsidiert gleichzeitig den Arbeitsausschuss. Die Wahl erfolgt
+durch die IPK.
 1
 
 § 5
 1
+2
 
-Sitzungen
+Tagungen
 
-In der Regel findet jährlich, jeweils am 4. Freitag im Oktober, eine Sitzung der IPK statt.
+Es findet jährlich eine Tagung der IPK statt, in der Regel jeweils am letzten Freitag im Oktober.
+Sie steht allen Mitgliedern der angeschlossenen Kantonsparlamente offen.
 
 § 6
 
-Sekretariat
+Erklärungen
 
-Die Landeskanzlei des Kantons Basel-Landschaft, die auch das Sekretariat der Regionalkonferenz
-der Regierungen der Nordwestschweiz (Regionalkonferenz) betreut, führt das Sekretariat der IPK.
-2
-Das Sekretariat hat zudem für einen reibungslosen Informationsaustausch zwischen der Regionalkon ferenz und der IPK zu sorgen.
+Der Arbeitsausschuss legt die Erklärungen der IPK zur Beschlussfassung vor.
+Die IPK beschliesst die Erklärungen mit einer 2/3-Mehrheit, wobei aus jedem Kanton mindestens 2
+befürwortende Stimmen nötig sind.
 1
+2
 
 § 7
 
-Kosten
+Sekretariat
 
-Zur Deckung der Sekretariatskosten für die IPK und die Regionalkonferenz entrichten die Konferenzkantone jährliche Pauschalbeiträge an den Kanton Basel-Landschaft.
+Die Landeskanzlei des Kantons Basel-Landschaft, die auch das Sekretariat der NWRK betreut, führt
+das Sekretariat der IPK.
 2
-Die Regionalkonferenz legt die Beträge, die für jeden Kanton gleich hoch sind, jährlich fest.
-1
-
-§ 8
+Das Sekretariat hat für einen reibungslosen Informationsaustausch zwischen der NWRK und der IPK
+zu sorgen.
 1
 
 1)
 
-Inkrafttreten
-
-Diese Vereinbarung tritt mit der Unterzeichnung durch alle beteiligten Kantonsparlamente in Kraft. 1)
-
-In Kraft seit 7. 12. 1978.
+Vom Grossen Rat genehmigt am 23. 6. 2021.
 
 1
 
 Interparlamentarische Konferenz der Nordwestschweiz: Vereinbarung
 
+§ 8
+
 118.430
 
-Bern, 6. November 1978
-Im Namen des Grossen Rates des Kantons Bern
-Der Präsident: Hügi
-Der Staatsschreiber: Josi
-Solothurn, 30. Mai 1978
-Im Namen des Kantonsrates des Kantons Solothurn
-Der Präsident: Tscharland
-Der Staatsschreiber: Egger
-Basel, 7. Dezember 1978
-Im Namen des Grossen Rates des Kantons Basel-Stadt
-Der Präsident: Burri
-Der Erste Sekretär: Heini
-Liestal, 5. Juni 1978
-Im Namen des Landrates des Kantons Basel-Landschaft
-Der Präsident: Buess
-Der Landschreiber: Guggisberg
-Aarau, 13. Juni 1978
-Im Namen des Grossen Rates des Kantons Aargau
-Der Präsident: Locher
-Der Staatsschreiber: Sieber
+Kosten
+
+Zur Deckung der Sekretariatskosten für die IPK und die NWRK entrichten die Konferenzkantone
+jährliche Pauschalbeiträge an den Kanton Basel-Landschaft.
+2
+Die NWRK legt die Beträge, die für jeden Kanton gleich hoch sind, jährlich fest.
+1
+
+§ 9
+
+Inkrafttreten
+
+Diese Vereinbarung wird nach der Genehmigung durch alle beteiligten Kantonsparlamente wirksam. 2)
+2
+Sie ersetzt die Vereinbarung vom 7. Dezember 1978.
+1
+
+Liestal, den 5. März 2021
+Im Namen des Arbeitsausschusses der Interparlamentarischen Konferenz der Nordwestschweiz
+Die Präsidentin: Dr. Michelle Lachenmeier
+Der Sekretär: Georg Schmidt
+
+2)
+
+BE: genehmigt durch den Grossen Rat am 6. September 2021 ; SO: genehmigt durch den Kantonsrat am 7. Juli 2021; BS: genehmigt durch den
+Grossen Rat am 23. Juni 2021; BL: genehmigt durch den Landrat am 24. Juni 2021; AG: genehmigt durch den Grossen Rat am 31. August 2021.
+Gemäss Schreiben der IPK NWCH vom 21. September 2021 auf den 1. Januar 2022 in Kraft gesetzt.
 
 2
