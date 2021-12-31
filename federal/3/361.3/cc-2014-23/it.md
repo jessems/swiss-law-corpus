@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20210701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul trattamento dei dati segnaletici <br>di natura biometrica
 
-del 6 dicembre 2013 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 6 dicembre 2013 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -70,7 +70,7 @@ Le autorità seguenti possono far confrontare dal servizio incaricato della gest
 - a. i servizi di fedpol competenti per la Polizia giudiziaria federale e per la cooperazione internazionale di polizia;
 - b.[^9] i servizi della SEM competenti per l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione, per l’esame delle condizioni d’entrata e per le procedure in materia di diritto degli stranieri;
 - c. il servizio dell’Ufficio federale di giustizia competente per l’assistenza giudiziaria internazionale;
-- d. i servizi dell’Amministrazione federale delle dogane competenti per l’identificazione delle persone;
+- d. i servizi dell’Ufficio federale della dogana e della sicurezza dei confini[^10] competenti per l’identificazione delle persone;
 - e. le rappresentanze svizzere all’estero competenti per il rilascio di visti;
 - f. il Servizio delle attività informative della Confederazione (SIC);
 - g. i servizi di polizia incaricati in virtù del diritto cantonale del rilevamento segnaletico e dell’identificazione delle persone nei Cantoni;
@@ -80,13 +80,13 @@ Le autorità seguenti possono far confrontare dal servizio incaricato della gest
 
 ###### Art. 5 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone interessante, in particolare il diritto alla rettifica e alla distruzione di dati, sono retti dalle disposizioni della LPD[^10].[^11]
+<sup>1</sup> I diritti delle persone interessante, in particolare il diritto alla rettifica e alla distruzione di dati, sono retti dalle disposizioni della LPD[^11].[^12]
 
 <sup>2</sup> La persona interessata che intende far valere i propri diritti deve comprovare la propria identità e presentare una domanda scritta a fedpol.
 
 ###### Art. 6 Archiviazione dei dati
 
-La consegna all’Archivio federale di dati contenuti nei sistemi d’informazione è retta dall’articolo 21 LPD[^12] e dalla legge federale del 26 giugno 1998[^13] sull’archiviazione.
+La consegna all’Archivio federale di dati contenuti nei sistemi d’informazione è retta dall’articolo 21 LPD[^13] e dalla legge federale del 26 giugno 1998[^14] sull’archiviazione.
 
 # Sezione 2: AFIS
 
@@ -108,7 +108,7 @@ Dopo il confronto sono registrati in AFIS:
 
 - a.
   i dati segnaletici di natura biometrica rilevati:
-  - 1. per accertare l’identità delle persone nel corso di una procedura preliminare ai sensi del Codice di procedura penale[^14],
+  - 1. per accertare l’identità delle persone nel corso di una procedura preliminare ai sensi del Codice di procedura penale[^15],
   - 2. nel quadro di indagini volte a chiarire un reato,
   - 3. da un’autorità svizzera o estera di polizia nel quadro dell’assistenza amministrativa internazionale;
 - b.
@@ -155,14 +155,14 @@ Per la pianificazione nonché per test, ottimizzazioni del sistema e formazioni 
 
 La sicurezza dei dati è retta da:
 
-- a. l’ordinanza del 14 giugno 1993[^15] relativa alla legge federale sulla protezione dei dati;
-- b.[^16] l’ordinanza del 27 maggio 2020[^17] sui ciber-rischi.
+- a. l’ordinanza del 14 giugno 1993[^16] relativa alla legge federale sulla protezione dei dati;
+- b.[^17] l’ordinanza del 27 maggio 2020[^18] sui ciber-rischi.
 
 # Sezione 3: Trattamento dei dati in altri sistemi d’informazione
 
 ###### Art. 15
 
-<sup>1</sup> Il numero di controllo del processo e i corrispondenti dati personali o inerenti al caso sono trattati in IPAS oppure in SIMIC.[^18]
+<sup>1</sup> Il numero di controllo del processo e i corrispondenti dati personali o inerenti al caso sono trattati in IPAS oppure in SIMIC.[^19]
 
 <sup>2</sup> Il numero di controllo del processo è collegato dal servizio competente della gestione di AFIS agli altri dati personali o inerenti alle tracce contenuti in IPAS o SIMIC.
 
@@ -226,13 +226,13 @@ Il servizio competente della gestione di AFIS cancella i dati segnaletici di nat
 - d. un anno dopo l’abbandono definitivo del procedimento;
 - e. cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
 - f. cinque anni dopo il pagamento di una multa o di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
-- g. cinque anni dopo un’ammonizione, dopo la fine di una prestazione personale o dopo il pagamento di una multa ai sensi degli articoli 22–24 del diritto penale minorile del 20 giugno 2003[^19] (DPMin);
+- g. cinque anni dopo un’ammonizione, dopo la fine di una prestazione personale o dopo il pagamento di una multa ai sensi degli articoli 22–24 del diritto penale minorile del 20 giugno 2003[^20] (DPMin);
 - h. cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
 - i. cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
 - j. dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
 - k. dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
-- l.[^20] dieci anni dopo la fine dell’interdizione di esercitare un’attività ai sensi degli articoli 67 del Codice penale, 50 del Codice penale militare del 13 giugno 1927[^21] (CPM) o 16*a* capoverso 1 DPMin;
-- m.[^22] dieci anni dopo la fine del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67*b* del Codice penale, 50*b*CPM o 16*a* capoverso 2 DPMin.
+- l.[^21] dieci anni dopo la fine dell’interdizione di esercitare un’attività ai sensi degli articoli 67 del Codice penale, 50 del Codice penale militare del 13 giugno 1927[^22] (CPM) o 16*a* capoverso 1 DPMin;
+- m.[^23] dieci anni dopo la fine del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67*b* del Codice penale, 50*b*CPM o 16*a* capoverso 2 DPMin.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, i dati non sono cancellati se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.
 
@@ -243,7 +243,7 @@ Tutti i dati che non sono stati cancellati in virtù del capoverso 1 sono cancel
 - a. 30 anni dopo il rilevamento segnaletico;
 - b. in caso di materiale segnaletico estero, 30 anni dopo la registrazione in IPAS.
 
-<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a o*66*a*<sup>bis</sup> del Codice penale[^23] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^24], fedpol cancella i dati 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura terapeutica o la fine dell’espulsione.[^25]
+<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a o*66*a*<sup>bis</sup> del Codice penale[^24] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^25], fedpol cancella i dati 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura terapeutica o la fine dell’espulsione.[^26]
 
 ###### Art. 18 Dettagli sulla cancellazione
 
@@ -291,13 +291,13 @@ Le seguenti autorità comunicano al servizio competente per la gestione di AFIS 
 
 ###### Art. 23 Trattamento delle comunicazioni di cancellazione
 
-Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^26]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
+Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^27]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza del 21 novembre 2001[^27] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
+L’ordinanza del 21 novembre 2001[^28] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
 
 ###### Art. 25 Modifica di altri atti normativi
 
@@ -321,7 +321,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^28]
+…[^29]
 
 [^1]: RS 311.0
 [^2]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
@@ -332,22 +332,23 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^7]: Introdotto dal n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS (RU 2019 1257). Nuovo testo giusta il n. III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
 [^8]: RS 235.1
 [^9]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
-[^10]: RS 235.1
-[^11]: Nuovo testo giusta il n. III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
-[^12]: RS 235.1
-[^13]: RS 152.1
-[^14]: RS 312.0
-[^15]: RS 235.11
-[^16]: Nuovo testo giusta l’all. n. 20 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^17]: RS 120.73
-[^18]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
-[^19]: RS 311.1
-[^20]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
-[^21]: RS 321.0
-[^22]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
-[^23]: RS 311.0
-[^24]: RS 321.0
-[^25]: Nuovo testo giusta il n. I 12 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^26]: RS 361.2
-[^27]: [RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
-[^28]: Le mod. possono essere consultate alla RU 2014 163.
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^11]: RS 235.1
+[^12]: Nuovo testo giusta il n. III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
+[^13]: RS 235.1
+[^14]: RS 152.1
+[^15]: RS 312.0
+[^16]: RS 235.11
+[^17]: Nuovo testo giusta l’all. n. 20 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^18]: RS 120.73
+[^19]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^20]: RS 311.1
+[^21]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+[^22]: RS 321.0
+[^23]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+[^24]: RS 311.0
+[^25]: RS 321.0
+[^26]: Nuovo testo giusta il n. I 12 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^27]: RS 361.2
+[^28]: [RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
+[^29]: Le mod. possono essere consultate alla RU 2014 163.
