@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Verordnung vom 22. November 2006 über die kollektiven Kapitalanlagen (Kollektivanlagenverordnung, KKV)"
 short: "KKV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2006-859-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-859-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die kollektiven Kapitalanlagen
 
 (Kollektivanlagenverordnung, KKV)
 
-vom 22. November 2006 (Stand am 1. Januar 2020)
+vom 22. November 2006 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Bundesgesetz vom 23. Juni 2006[^1] über die kollektiven <br>Kapitalanlagen (KAG; im Folgenden Gesetz genannt),
+gestützt auf das Bundesgesetz vom 23. Juni 2006[^1] über die kollektiven Kapitalanlagen (KAG; im Folgenden Gesetz genannt),
 
 beschliesst:
 
@@ -45,7 +45,7 @@ Unabhängig von seiner Rechtsform muss ein Investmentclub die folgenden Vorausse
 
 Als operative Gesellschaften, die eine unternehmerische Tätigkeit ausüben, gelten für die Zwecke der Anwendung des Gesetzes und unabhängig von ihrer Rechtsform Unternehmen:
 
-- a. die ihren satzungsmässigen oder tatsächlichen Sitz in der Schweiz haben <br> oder in der Schweiz niedergelassen sind, soweit sich ihr satzungsmässiger Sitz in einem anderen Staat befindet;
+- a. die ihren satzungsmässigen oder tatsächlichen Sitz in der Schweiz haben oder in der Schweiz niedergelassen sind, soweit sich ihr satzungsmässiger Sitz in einem anderen Staat befindet;
 - b. die eine Tätigkeit gewerbsmässig oder in einem Umfang betreiben, der einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert; und
 - c. deren Hauptzweck die Führung eines Dienstleistungs-, Fabrikations- oder Handelsgewerbes ist.
 
@@ -400,7 +400,7 @@ Personen, die kollektive Kapitalanlagen verwalten, aufbewahren oder vertreten, s
 
 <sup>4</sup> Die Leistungen der Immobiliengesellschaften an die Mitglieder ihrer Verwaltung, die Geschäftsführung und das Personal sind auf die Vergütungen anzurechnen, auf welche die Fondsleitung und die SICAV nach dem Fondsreglement Anspruch haben.
 
-###### Art. 32a[^63] Ausnahmen vom Verbot von Geschäften mit nahestehenden<br>Personen (Art. 63 Abs. 3 und 4 KAG)
+###### Art. 32a[^63] Ausnahmen vom Verbot von Geschäften mit nahestehenden Personen (Art. 63 Abs. 3 und 4 KAG)
 
 <sup>1</sup>
 
@@ -416,7 +416,7 @@ Nach Abschluss der Transaktion erstellt die Fondsleitung oder die SICAV einen Be
 
 - a. Angaben zu den einzelnen übernommenen oder übertragenen Immobilienwerten und deren Wert am Stichtag der Übernahme oder Abtretung;
 - b. die Schätzberichte der ständigen Schätzungsexperten;
-- c. den Bericht über die Marktkonformität des Kaufs- oder Verkaufspreises der Schätzungsexperten nach Absatz 1 Buchstabe c .
+- c. den Bericht über die Marktkonformität des Kaufs- oder Verkaufspreises der Schätzungsexperten nach Absatz 1 Buchstabe c.
 
 <sup>3</sup> Die Prüfgesellschaft bestätigt im Rahmen ihrer Prüfung der Fondsleitung oder der SICAV die Einhaltung der besonderen Treuepflicht bei Immobilienanlagen;
 
@@ -594,7 +594,7 @@ Den Anlegerinnen und Anlegern können belastet werden:
 
 <sup>5</sup> Die Anteile oder Anteilsklassen eines inländischen «Exchange Traded Fund» (ETF) müssen dauernd an einer bewilligten schweizerischen Börse kotiert sein. Handelt es sich bei einer ausländischen kollektiven Kapitalanlage, die zum Angebot an nicht qualifizierte Anlegerinnen und Anleger in der Schweiz genehmigt ist, um einen ETF, so müssen mindestens die in der Schweiz für nicht qualifizierte Anlegerinnen und Anleger angebotenen Anteile oder Anteilsklassen dauernd an einer bewilligten schweizerischen Börse kotiert sein.[^83]
 
-###### Art. 41 Änderung des Fondsvertrages; Publikationspflicht, <br>Einwendungsfrist, Inkrafttreten und Barauszahlung (Art. 27 Abs. 2 und 3 KAG)
+###### Art. 41 Änderung des Fondsvertrages; Publikationspflicht, Einwendungsfrist, Inkrafttreten und Barauszahlung (Art. 27 Abs. 2 und 3 KAG)
 
 <sup>1</sup> Die Fondsleitung hat jede Änderung des Fondsvertrags in den Publikationsorganen des jeweiligen Anlagefonds in der vom Gesetz vorgesehenen Form zu publizieren. In der Publikation informiert die Fondsleitung die Anlegerinnen und Anleger in klarer und verständlicher Weise darüber, auf welche Fondsvertragsänderungen sich die Prüfung und die Feststellung der Gesetzeskonformität durch die FINMA erstrecken.[^84]
 
@@ -933,7 +933,7 @@ Als flüssige Mittel gelten Bankguthaben sowie Forderungen aus Pensionsgeschäft
 
 <sup>3</sup> Die Effektenleihe und das Pensionsgeschäft sind in einem standardisierten Rahmenvertrag zu regeln.
 
-###### Art. 77 Aufnahme und Gewährung von Krediten; Belastung <br>des Fondsvermögens (Art. 55 Abs. 1 Bst. c und d sowie Abs. 2 KAG)
+###### Art. 77 Aufnahme und Gewährung von Krediten; Belastung des Fondsvermögens (Art. 55 Abs. 1 Bst. c und d sowie Abs. 2 KAG)
 
 <sup>1</sup>
 
@@ -1066,7 +1066,7 @@ Als weitere Anlagen sind zulässig:
 
 - a. Schuldbriefe oder andere vertragliche Grundpfandrechte;
 - b. Beteiligungen an und Forderungen gegen Immobiliengesellschaften nach Artikel 59 Absatz 1 Buchstabe b des Gesetzes;
-- c. Anteile an anderen Immobilienfonds (einschliesslich *Real Estate Inves**t**ment Trusts*) sowie Immobilieninvestmentgesellschaften und -zertifikate, die an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden, gemäss Artikel 59 Absatz 1 Buchstabe c des Gesetzes;
+- c. Anteile an anderen Immobilienfonds (einschliesslich *Real Estate Investment Trusts*) sowie Immobilieninvestmentgesellschaften und -zertifikate, die an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden, gemäss Artikel 59 Absatz 1 Buchstabe c des Gesetzes;
 - d. ausländische Immobilienwerte gemäss Artikel 59 Absatz 1 Buchstabe d des Gesetzes.
 
 <sup>4</sup> Unbebaute Grundstücke eines Immobilienfonds müssen erschlossen und für eine umgehende Überbauung geeignet sein sowie über eine rechtskräftige Baubewilligung für deren Überbauung verfügen. Mit der Ausführung der Bauarbeiten muss vor Ablauf der Gültigkeitsdauer der jeweiligen Baubewilligung begonnen werden können.[^127]
@@ -1090,7 +1090,7 @@ Es gelten folgende Anlagebeschränkungen bezogen auf das Fondsvermögen:
 
 <sup>5</sup> Die FINMA kann in begründeten Einzelfällen Abweichungen zulassen.
 
-###### Art. 88 Beherrschender Einfluss der Fondsleitung und der SICAV <br>bei gewöhnlichem Miteigentum (Art. 59 Abs. 2 KAG)
+###### Art. 88 Beherrschender Einfluss der Fondsleitung und der SICAV bei gewöhnlichem Miteigentum (Art. 59 Abs. 2 KAG)
 
 <sup>1</sup> Die Fondsleitung und die SICAV üben einen beherrschenden Einfluss aus, wenn sie über die Mehrheit der Miteigentumsanteile und Stimmen verfügen.
 
@@ -1100,7 +1100,7 @@ Es gelten folgende Anlagebeschränkungen bezogen auf das Fondsvermögen:
 
 <sup>4</sup> Miteigentumsanteile an Gemeinschaftsanlagen im Zusammenhang mit Grundstücken der kollektiven Kapitalanlage, die zu einer Gesamtüberbauung gehören, müssen keinen beherrschenden Einfluss ermöglichen. In diesen Fällen darf das Vorkaufsrecht nach Absatz 3 vertraglich aufgehoben werden.
 
-###### Art. 89 Verbindlichkeiten; kurzfristige festverzinsliche Effekten <br>und kurzfristig verfügbare Mittel (Art. 60 KAG)
+###### Art. 89 Verbindlichkeiten; kurzfristige festverzinsliche Effekten und kurzfristig verfügbare Mittel (Art. 60 KAG)
 
 <sup>1</sup> Als Verbindlichkeiten gelten aufgenommene Kredite, Verpflichtungen aus dem Geschäftsgang sowie sämtliche Verpflichtungen aus gekündigten Anteilen.
 
@@ -1148,7 +1148,7 @@ Bei einer Veräusserung kann auf eine neue Schätzung verzichtet werden, wenn:
 
 <sup>4</sup> Die Fondsleitung und die SICAV müssen eine Veräusserung unter oder den Erwerb über dem Schätzungswert gegenüber der Prüfgesellschaft begründen.
 
-###### Art. 93 Bewertung der zur kollektiven Kapitalanlage <br>gehörenden Grundstücke (Art. 64 KAG)[^136]
+###### Art. 93 Bewertung der zur kollektiven Kapitalanlage gehörenden Grundstücke (Art. 64 KAG)[^136]
 
 <sup>1</sup> Der Verkehrswert der Grundstücke, die zum Immobilienfonds gehören, ist auf den Abschluss jedes Rechnungsjahres durch die Schätzungsexperten überprüfen zu lassen.
 
@@ -1176,7 +1176,7 @@ Bei einer Veräusserung kann auf eine neue Schätzung verzichtet werden, wenn:
 
 <sup>1bis</sup>
 
-Zur Wahrung der Liquidität kann die Belastung vorübergehend und ausnahmsweie auf die Hälfte des Verkehrswertes erhöht werden, sofern:
+Zur Wahrung der Liquidität kann die Belastung vorübergehend und ausnahmsweise auf die Hälfte des Verkehrswertes erhöht werden, sofern:
 
 - a. das Fondsreglement dies vorsieht; und
 - b. die Interessen der Anlegerinnen und Anleger gewahrt bleiben.[^141]
@@ -1295,7 +1295,7 @@ Die Depotbank hat folgende Aufgaben:
 
 <sup>3</sup> Bei kollektiven Kapitalanlagen mit Teilvermögen ist für sämtliche Aufgaben dieselbe Depotbank verantwortlich.
 
-###### Art. 105 Wechsel der Depotbank; Einwendungsfrist, Inkrafttreten <br>und Barauszahlung (Art. 74 KAG)
+###### Art. 105 Wechsel der Depotbank; Einwendungsfrist, Inkrafttreten und Barauszahlung (Art. 74 KAG)
 
 <sup>1</sup> Artikel 41 ist für den Wechsel der Depotbank eines vertraglichen Anlagefonds sinngemäss anwendbar.
 
@@ -1743,21 +1743,21 @@ Die FINMA kann insbesondere für die folgenden Dokumente regeln, in welcher Form
 
 ###### Art. 144[^215] Übergangsbestimmung zur Änderung vom 6. November 2019 (Art. 95 Abs. 4 Bst. b FIDLEG)
 
-<sup>1</sup> Für kollektive Kapitalanlagen, die vor dem Inkrafttreten der Änderung vom 6. November 2019 Privatkundinnen und Privatkunden angeboten wurden, können vereinfachte Prospekte sowie wesentliche Informationen für die Anlegerinnen und Anleger während zwei Jahren weiterhin nach den Vorgaben der Anhänge 2 in der Fassung vom 1. März 2013[^216] und 3 in der Fassung vom 15. Juli 2011[^217] verwendet werden.
+<sup>1</sup> Für kollektive Kapitalanlagen, die vor dem Inkrafttreten der Änderung vom 6. November 2019 Privatkundinnen und Privatkunden angeboten wurden, können vereinfachte Prospekte sowie wesentliche Informationen für die Anlegerinnen und Anleger bis zum 31. Dezember 2022 weiterhin nach den Vorgaben der Anhänge 2 in der Fassung vom 1. März 2013[^216] und 3 in der Fassung vom 15. Juli 2011[^217] verwendet werden.[^218]
 
 <sup>2</sup> Werden wesentliche Informationen für die Anlegerinnen und Anleger nach Anhang 3 in der Fassung vom 15. Juli 2011 verwendet, so sind sie einschliesslich der angemessen überarbeiteten Darstellung der bisherigen Wertentwicklung der kollektiven Kapitalanlage bis zum 31. Dezember von der Fondsleitung und der SICAV innert der ersten 35 Werktage des folgenden Jahres zu veröffentlichen.
 
-<sup>3</sup> Fondsleitungen, SICAV und KmGK müssen der FINMA die angepassten Fondsverträge, Anlagereglemente und Gesellschaftsverträge innert zwei Jahren ab Inkrafttreten der Änderung vom 6. November 2019 zur Genehmigung einreichen. In besonderen Fällen kann die FINMA diese Frist erstrecken.
+<sup>3</sup> Fondsleitungen und SICAV müssen der FINMA die angepassten Fondsverträge und Anlagereglemente innert zwei Jahren ab Inkrafttreten der Änderung vom 6. November 2019 zur Genehmigung einreichen. In besonderen Fällen kann die FINMA diese Frist erstrecken.[^219]
 
 <sup>4</sup> Ausnahmen, welche die FINMA von Fall zu Fall Fondsleitungen von Anlagefonds für institutionelle Anleger mit professioneller Tresorerie nach Artikel 2 Absatz 2 der Verordnung über die Anlagefonds (Art. 10 Abs. 5 KAG) gewährt hat, gelten unverändert weiter.
 
-<sup>5</sup> Für strukturierte Produkte, die vor dem Inkrafttreten der Änderung vom 6. November 2019 Privatkundinnen und Privatkunden angeboten wurden, können vereinfachte Prospekte während zwei Jahren weiterhin nach den Vorgaben von Artikel 4 in der Fassung vom 1. März 2013[^218] verwendet werden.
+<sup>5</sup> Für strukturierte Produkte, die vor dem Inkrafttreten der Änderung vom 6. November 2019 Privatkundinnen und Privatkunden angeboten wurden, können vereinfachte Prospekte bis zum 31. Dezember 2022 weiterhin nach den Vorgaben von Artikel 4 in der Fassung vom 1. März 2013[^220] verwendet werden.[^221]
 
 <sup>6</sup> Die Pflicht zur Information der Anlegerinnen und Anleger nach Artikel 6*a* ist beim ersten Kundenkontakt, auf jeden Fall aber innert zwei Jahren nach Inkrafttreten dieser Verordnung zu erfüllen.
 
-###### Art. 144a und 144b[^219]
+###### Art. 144a und 144b[^222]
 
-###### Art. 144c[^220]
+###### Art. 144c[^223]
 
 ###### Art. 145 Inkrafttreten
 
@@ -1777,7 +1777,7 @@ Anhang 3
 
 [^1]: SR 951.31
 [^2]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^3]: Ursprünglich Art. 1
+[^3]: Ursprünglich Art. 1.
 [^4]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 [^5]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
 [^6]: Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
@@ -1992,6 +1992,9 @@ Anhang 3
 [^215]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
 [^216]: AS 2013 607
 [^217]: AS 2011 3177
-[^218]: AS 2013 607
-[^219]: Eingefügt durch Ziff. I der V vom 29. Juni 2011 (AS 2011 3177). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^220]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^218]: Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
+[^219]: Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
+[^220]: AS 2013 607
+[^221]: Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
+[^222]: Eingefügt durch Ziff. I der V vom 29. Juni 2011 (AS 2011 3177). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^223]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).

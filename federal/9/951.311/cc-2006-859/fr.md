@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordonnance du 22 novembre 2006 sur les placements collectifs de capitaux (Ordonnance sur les placements collectifs, OPCC)"
 short: "OPCC"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-859-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-859-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur les placements collectifs de capitaux
 
 (Ordonnance sur les placements collectifs, OPCC)
 
-du 22 novembre 2006 (Etat le 1<sup>er</sup> janvier 2020)
+du 22 novembre 2006 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux<br>(LPCC, dénommée ci-après «loi»)[^1],
+vu la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (LPCC, dénommée ci-après «loi»)[^1],
 
 arrête:
 
@@ -135,7 +135,7 @@ Le titulaire d’une autorisation en tant que direction de fonds est dispensé d
 
 <sup>6</sup> Si les circonstances le justifient, elle peut prévoir des dérogations à ces exigences.
 
-###### Art. 12a[^22] Gestion des risques, système de contrôle interne et mise <br>en conformité (compliance) (art. 14, al. 1<sup>ter</sup>, LPCC)
+###### Art. 12a[^22] Gestion des risques, système de contrôle interne et mise en conformité (compliance) (art. 14, al. 1<sup>ter</sup>, LPCC)
 
 <sup>1</sup> Le titulaire doit garantir une gestion des risques appropriée et adéquate, un système de contrôle interne (SCI), ainsi qu’une mise en conformité qui couvrent l’ensemble de ses activités.
 
@@ -400,7 +400,7 @@ Les personnes qui administrent, gardent ou représentent des placements collecti
 
 <sup>4</sup> Les prestations fournies par les sociétés immobilières aux membres de leur administration, à la direction des affaires et au personnel sont imputées sur la rémunération à laquelle la direction et la SICAV ont droit en vertu du règlement.
 
-###### Art. 32a[^65] Exceptions à l’interdiction d’effectuer des transactions<br>avec des personnes proches (art. 63, al. 3 et 4 LPCC)
+###### Art. 32a[^65] Exceptions à l’interdiction d’effectuer des transactions avec des personnes proches (art. 63, al. 3 et 4 LPCC)
 
 <sup>1</sup>
 
@@ -592,7 +592,7 @@ Peuvent être mis à la charge des investisseurs:
 
 <sup>5</sup> Les parts ou classes de parts d’un *Exchange Traded Fund* (ETF) suisse doivent être cotées en permanence à une bourse suisse autorisée. Si un placement collectif étranger dont l’offre à des investisseurs non qualifiés en Suisse a été approuvée est un ETF, il faut qu’au moins les parts ou classes de parts offertes à des investisseurs non qualifiés en Suisse soient cotées en permanence à une bourse suisse autorisée.[^85]
 
-###### Art. 41 Modification du contrat de fonds de placement; obligation <br>de publier, délai d’opposition, entrée en vigueur et paiement <br>en espèces (art. 27, al. 2 et 3, LPCC)
+###### Art. 41 Modification du contrat de fonds de placement; obligation de publier, délai d’opposition, entrée en vigueur et paiement en espèces (art. 27, al. 2 et 3, LPCC)
 
 <sup>1</sup> La direction est tenue de publier toute modification du contrat de fonds de placement dans les organes de publication du fonds concerné sous la forme prévue par la loi. Par le biais de la publication, la direction indique aux investisseurs de manière claire et compréhensible les modifications du contrat de fonds de placement qui sont examinées et contrôlées sous l’angle de la conformité à la loi par la FINMA.[^86]
 
@@ -932,7 +932,7 @@ On entend par liquidités, les avoirs en banque et les créances découlant d’
 
 <sup>3</sup> Le prêt de valeurs mobilières et les opérations de mise ou de prise en pension sont réglés par un contrat-type.
 
-###### Art. 77 Emprunts et octroi de crédits; droits de gage grevant la fortune<br>du fonds (art. 55, al. 1, let. c et d, et al. 2, LPCC)
+###### Art. 77 Emprunts et octroi de crédits; droits de gage grevant la fortune du fonds (art. 55, al. 1, let. c et d, et al. 2, LPCC)
 
 <sup>1</sup>
 
@@ -957,7 +957,7 @@ Les fonds en valeurs mobilières ne peuvent être grevés:
 
 La direction et la SICAV peuvent investir au maximum 20 % de la fortune du fonds dans des avoirs à vue et à terme auprès d’une même banque. Dans cette limite, aussi bien les avoirs en banque (art. 70, al. 1, let. e) que les liquidités (art. 75) doivent être pris en considération.
 
-###### Art. 80 Répartition des risques liés aux opérations OTC et<br>aux instruments dérivés (art. 57 LPCC)
+###### Art. 80 Répartition des risques liés aux opérations OTC et aux instruments dérivés (art. 57 LPCC)
 
 <sup>1</sup> La direction et la SICAV peuvent investir au maximum 5 % de la fortune du fonds dans des opérations OTC auprès d’une même contrepartie.
 
@@ -1015,7 +1015,7 @@ Elles peuvent investir, avec l’autorisation de la FINMA, jusqu’à 100 % de l
 
 <sup>4</sup> La limite de 40 % prescrite à l’art. 78, al. 2, ne s’applique pas aux investissements autorisés par le présent article.
 
-###### Art. 84 Limitation de la participation détenue dans le capital<br>d’un seul émetteur (art. 57, al. 2, LPCC)
+###### Art. 84 Limitation de la participation détenue dans le capital d’un seul émetteur (art. 57, al. 2, LPCC)
 
 <sup>1</sup> Ni la direction ni la SICAV ne peuvent acquérir des droits de participation représentant plus de 10 % au total des droits de vote ou leur permettant d’exercer une influence notable sur la gestion d’un émetteur.
 
@@ -1048,7 +1048,7 @@ La direction et la SICAV peuvent acquérir pour la fortune du fonds:
 
 <sup>2</sup>
 
-Par immeubles au sens de l’art. 59, al. 1, let. a, de la loi, on entend les immeubles ci-après enregistrés conformément à l’al. 2<sup>bis</sup> au registre foncier selon l’annonce de la direction de fonds, de la SICAV ou de la direction de fonds mandatée par la SICAV:[^126]
+Par immeubles au sens de l’art. 59, al. 1, let. a, de la loi, on entend les immeubles ci‑après enregistrés conformément à l’al. 2<sup>bis</sup> au registre foncier selon l’annonce de la direction de fonds, de la SICAV ou de la direction de fonds mandatée par la SICAV:[^126]
 
 - a. les maisons d’habitation;
 - b. les immeubles à usage commercial exclusif ou prépondérant; la partie de l’immeuble servant à des fins commerciales est réputée prépondérante lorsque son rendement correspond au moins à 60 % de celui de l’immeuble (immeubles à caractère commercial);
@@ -1057,7 +1057,7 @@ Par immeubles au sens de l’art. 59, al. 1, let. a, de la loi, on entend les im
 - e. les terrains à bâtir (y compris les bâtiments à démolir) et les immeubles en construction;
 - f. les immeubles en droit de superficie.
 
-<sup>2bis</sup> Les immeubles sont enregistrés au registre foncier au nom de la direction ou de la SICAV , avec une mention indiquant qu’ils font partie du fonds immobilier. Si le fonds immobilier ou la SICAV, au nom duquel ou de laquelle l’immeuble a été enregistré, comporte des compartiments, une mention doit indiquer le compartiment auquel appartient l’immeuble.[^127]
+<sup>2bis</sup> Les immeubles sont enregistrés au registre foncier au nom de la direction ou de la SICAV, avec une mention indiquant qu’ils font partie du fonds immobilier. Si le fonds immobilier ou la SICAV, au nom duquel ou de laquelle l’immeuble a été enregistré, comporte des compartiments, une mention doit indiquer le compartiment auquel appartient l’immeuble.[^127]
 
 <sup>3</sup>
 
@@ -1089,7 +1089,7 @@ Les restrictions suivantes, exprimées en pour-cent de la fortune du fonds, s’
 
 <sup>5</sup> La FINMA peut accorder des dérogations dans des cas dûment fondés.
 
-###### Art. 88 Influence prépondérante de la direction et de la SICAV<br>en cas de copropriété usuelle (art. 59, al. 2, LPCC)
+###### Art. 88 Influence prépondérante de la direction et de la SICAV en cas de copropriété usuelle (art. 59, al. 2, LPCC)
 
 <sup>1</sup> La direction et la SICAV exercent une influence prépondérante lorsqu’elles disposent de la majorité des parts de copropriété et des voix.
 
@@ -1294,7 +1294,7 @@ La banque dépositaire assume les tâches suivantes:
 
 <sup>3</sup> La même banque dépositaire est responsable de toutes les tâches relevant d’un placement collectif à compartiments.
 
-###### Art. 105 Changement de banque dépositaire; délai d’opposition,<br>entrée en vigueur et paiement en espèces (art. 74 LPCC)
+###### Art. 105 Changement de banque dépositaire; délai d’opposition, entrée en vigueur et paiement en espèces (art. 74 LPCC)
 
 <sup>1</sup> L’art. 41 s’applique par analogie au changement de la banque dépositaire d’un fonds de placement contractuel.
 
@@ -1742,21 +1742,21 @@ La FINMA peut, notamment pour les documents suivants, déterminer sous quelle fo
 
 ###### Art. 144[^216] Dispositions transitoires relatives à la modification du 6 novembre 2019 (art. 95, al. 4, let. b, LSFin)
 
-<sup>1</sup> Pour les placements collectifs proposés aux clients privés avant l’entrée en vigueur de la modification du 6 novembre 2019, les prospectus simplifiés et les informations clés pour l’investisseur visés aux art. 107 à 107*d* peuvent continuer à être utilisés conformément aux prescriptions des annexes 2, dans la version du 1<sup>er</sup> mars 2013[^217], et 3, dans la version du 15 juillet 2011[^218], pendant deux ans.
+<sup>1</sup> Pour les placements collectifs proposés aux clients privés avant l’entrée en vigueur de la modification du 6 novembre 2019, les prospectus simplifiés et les informations clés pour l’investisseur visés aux art. 107 à 107*d* peuvent continuer à être utilisés conformément aux prescriptions des annexes 2, dans la version du 1<sup>er</sup> mars 2013[^217], et 3, dans la version du 15 juillet 2011[^218], jusqu’au 31 décembre 2022.[^219]
 
 <sup>2</sup> Si les informations clés pour l’investisseur, incluant une présentation dûment révisée des performances précédentes du placement collectif jusqu’au 31 décembre, sont utilisées conformément à l’annexe 3, dans la version du 15 juillet 2011, la direction et la SICAV les publient au plus tard dans les 35 premiers jours ouvrables de l’année suivante.
 
-<sup>3</sup> Les directions, les SICAV et les sociétés en commandite de placements collectifs doivent soumettre les modifications des contrats de fonds de placement, des règlements de placement et des contrats de société à l’approbation de la FINMA dans les deux ans à compter de l’entrée en vigueur de la modification du 6 novembre 2019. Dans certains cas, la FINMA peut prolonger ce délai.
+<sup>3</sup> Les directions de fonds et les SICAV doivent soumettre les modifications des contrats de fonds et des règlements de placement à l’approbation de la FINMA dans les deux ans à compter de l’entrée en vigueur de la modification du 6 novembre 2019. Dans certains cas, la FINMA peut prolonger ce délai.[^220]
 
 <sup>4</sup> Les dérogations que la FINMA a accordées dans des cas particuliers aux directions de fonds de placement d’investisseurs institutionnels dont la trésorerie est gérée à titre professionnel, en vertu de l’art. 2, al. 2, de l’ordonnance sur les fonds de placement (art. 10, al. 5, LPCC), restent en vigueur.
 
-<sup>5</sup> Pour les produits structurés proposés aux clients privés avant l’entrée en vigueur de la modification du 6 novembre 2019, les prospectus simplifiés peuvent continuer à être utilisés conformément aux prescriptions de l’art. 4, dans la version du 1<sup>er</sup> mars 2013[^219] pendant deux ans.
+<sup>5</sup> Pour les produits structurés proposés aux clients privés avant l’entrée en vigueur de la modification du 6 novembre 2019, les prospectus simplifiés peuvent continuer à être utilisés conformément aux prescriptions de l’art. 4, dans la version du 1<sup>er</sup> mars 2013[^221] jusqu’au 31 décembre 2022.[^222]
 
 <sup>6</sup> L’obligation d’informer les investisseurs visée à l’art. 6*a* doit être remplie lors du premier contact avec le client, mais en tout cas dans le délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 144a et 144b[^220]
+###### Art. 144a et 144b[^223]
 
-###### Art. 144c[^221]
+###### Art. 144c[^224]
 
 ###### Art. 145 Entrée en vigueur
 
@@ -1986,6 +1986,9 @@ Annexe 3
 [^216]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
 [^217]: RO 2013 607
 [^218]: RO 2011 3177
-[^219]: RO 2013 607
-[^220]: Introduits par le ch. I de l’O du 29 juin 2011 (RO 2011 3177). Abrogés par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
-[^221]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Abrogé par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
+[^219]: Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
+[^220]: Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
+[^221]: RO 2013 607
+[^222]: Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
+[^223]: Introduits par le ch. I de l’O du 29 juin 2011 (RO 2011 3177). Abrogés par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
+[^224]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Abrogé par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).

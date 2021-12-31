@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinance of 22 November 2006 on Collective Investment Schemes (Collective Investment Schemes Ordinance, CISO)"
 short: "CISO"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2006-859-20200101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2006-859-20220101-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Collective Investment Schemes
 
 (Collective Investment Schemes Ordinance, CISO)
 
-of 22 November 2006 (Status as of 1 January 2020)
+of 22 November 2006 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -125,7 +125,7 @@ Any party authorised as a fund management company is exempted from the duty to o
 
 ###### Art. 12 Organisational structure (Art. 14 para. 1 let. c CISA)
 
-<sup>1</sup> The executive board must comprise at least two persons. These persons must have their place of residence at a location which is suitable for the proper management of the business operations.
+1 The executive board must comprise at least two persons. These persons must be resident in a place where they can in fact carry out their management duties properly.
 
 <sup>2</sup> The authorised signatories of the licensee must sign jointly.
 
@@ -1745,21 +1745,21 @@ FINMA may determine the form for submission, specifically for the following docu
 
 ###### Art. 144[^215] Transitional provisions to the Amendment of 6 November 2019
 
-<sup>1</sup> For collective investment schemes offered to retail clients prior to the entry into force of the amendment of 6 November 2019, simplified prospectuses and key investor information may be used for a further two years in accordance with the requirements of Annexes 2 in the version of 1 March 2013[^216] and 3 in the version of 15 July 2011[^217].
+<sup>1</sup> For collective investment schemes offered to retail clients prior to the entry into force of the amendment of 6 November 2019, simplified prospectuses and key investor information may continue to be used until 31 December 2022 in accordance with the requirements of Annexes 2 in the version of 1 March 2013[^216] and 3 in the version of 15 July 2011[^217].[^218]
 
 <sup>2</sup> If key investor information pursuant to Annex 3 in the version of 15 July 2011 is used, including the appropriately revised presentation of the collective investment scheme’s past performance in the period to 31 December, it must be published by the fund management company and SICAV within the first 35 working days of the following year.
 
-<sup>3</sup> Within two years of the entry into force of the amendment of 6 November 2019, fund management companies, SICAVs and limited partnerships for collective investment must submit the revised fund contracts, investment regulations and partnership agreements to FINMA for approval. In special cases, FINMA may extend this time limit.
+<sup>3</sup> Within two years of the entry into force of the amendment of 6 November 2019, fund management companies and SICAVs must submit the revised fund contracts and investment regulations to FINMA for approval. In special cases, FINMA may extend this time limit.[^219]
 
 <sup>4</sup> Exceptions which FINMA has granted on a case-by-case basis to fund management companies of investment funds for institutional investors with professional treasury operations in accordance with Article 2 paragraph 2 of the Investment Fund Ordinance (Art. 10 para. 5 CISA) continue to apply.
 
-<sup>5</sup> For structured products offered to retail clients prior to entry into force of the amendment of 6 November 2019, simplified prospectuses may be used for a further two years in accordance with the requirements of Annex 4 in the version of 1 March 2013[^218].
+<sup>5</sup> For structured products offered to retail clients prior to entry into force of the amendment of 6 November 2019, simplified prospectuses may continue to be used until 31 December 2022 in accordance with the requirements of Annex 4 in the version of 1 March 2013[^220].[^221]
 
 <sup>6</sup> The duty to inform investors pursuant to Article 6*a* must be satisfied at the time of the first client contact, but in any event within two years of this Ordinance coming into force.
 
-###### Art. 144a and 144b[^219]
+###### Art. 144a and 144b[^222]
 
-###### Art. 144c[^220]
+###### Art. 144c[^223]
 
 ###### Art. 145 Commencement
 
@@ -1791,7 +1791,7 @@ Annex 3
 [^14]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
 [^15]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
 [^16]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^17]: Repealed by No I of the Ordinance of 13. Febr. 2013, with effect from 1 March 2013 (AS 2013 607).
+[^17]: Repealed by No I of the Ordinance of 13. Feb. 2013, with effect from 1 March 2013 (AS 2013 607).
 [^18]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
 [^19]: Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
 [^20]: Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
@@ -1992,6 +1992,9 @@ Annex 3
 [^215]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
 [^216]: AS 2013 607
 [^217]: AS 2011 3177
-[^218]: AS 2013 607
-[^219]: Inserted by No I of the Ordinance of 29 June 2011 (AS 2011 3177). Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633)
-[^220]: Inserted by No I of the Ordinance of 13 Feb. 2013 (AS 2013 607). Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
+[^218]: Amended by No II of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
+[^219]: Amended by No II of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
+[^220]: AS 2013 607
+[^221]: Amended by No II of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
+[^222]: Inserted by No I of the Ordinance of 29 June 2011 (AS 2011 3177). Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633)
+[^223]: Inserted by No I of the Ordinance of 13 Feb. 2013 (AS 2013 607). Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
