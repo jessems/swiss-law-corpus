@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "631.21"
-title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2020 und 2021"
+title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2022 und 2023"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182992/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22321"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 631.21
 Beschluss des Kantonsrates
 über die Festsetzung des Steuerfusses
-für die Jahre 2020 und 2021
-(vom 17. Dezember 2019)1
+für die Jahre 2022 und 2023
+(vom 14. Dezember 2021)1
 Der Kantonsrat,
-nach Einsichtnahme in die Anträge des Regierungsrates vom 28. August
-20192 und der Finanzkommission vom 21. November 20193,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 25. August
+20212 und der Finanzkommission vom 25. November 20213,
 beschliesst:
-Der Steuerfuss für die Jahre 2020 und 2021 wird auf 100% der einfachen Staatssteuer festgesetzt.
+Der Steuerfuss für die Jahre 2022 und 2023 wird auf 99% der einfachen Staatssteuer festgesetzt.
 
 Frühere Steuerfüsse:
+2020 und 2021 100%
 2018 und 2019 100%
 2016 und 2017 100%
 2014 und 2015 100%
@@ -34,6 +35,7 @@ Frühere Steuerfüsse:
 1994 bis 1996 108%
 1991 bis 1993 108%
 
+(OS 75, 67)
 (OS 73, 7)
 (OS 71, 1)
 (OS 69, 1)
@@ -49,11 +51,11 @@ Frühere Steuerfüsse:
 
 1
 
-OS 75, 67.
-ABl 2019-09-06.
-3 ABl 2019-11-29.
+OS 77, 52.
+ABl 2021-09-03.
+3 ABl 2021-12-03.
 2
 
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 1
