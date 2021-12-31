@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.511"
 title: "Vollzugsverordnung zum Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.511/versions/484/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.511/versions/3325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14905"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
 
-vom 15.10.1979 (Stand 22.05.2001)
+vom 15.10.1979 (Stand 01.01.2022)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -40,16 +40,21 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die mit der Durchführung der Inkassohilfe und der Prüfung der Gesuche um Bevorschussung beauftragten Stellen sind berechtigt, Strafantrag wegen Vernachlässigung von Unterhaltspflichten zu stellen und die Rechte des Klägers auszuüben.[^7]
 
+# (1<sup>bis</sup>.) I<sup>bis</sup>. Inkassohilfe\*
+
+###### Art. 2<sup>bis</sup>\* Organisation für unterstützende Massnahmen
+
+<sup>1</sup> Als Organisation für unterstützende Massnahmen im Sinne von Art. 1<sup>quater</sup> Abs. 1 des Gesetzes über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge vom 28. Juni 1979[^8] wird die St.Gallische Konferenz der Sozialhilfe beauftragt.
+
+<sup>2</sup> Die Regierung schliesst mit der St.Gallischen Konferenz der Sozialhilfe eine auf zwei Jahre befristete Leistungsvereinbarung bezüglich der zu erbringenden unterstützenden Massnahmen ab.
+
+<sup>3</sup> Einzelfallberatungen nach Art. 1<sup>quater</sup> Abs. 1 Bst. c des Gesetzes über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge vom 28. Juni 1979[^9] können von der St.Gallischen Konferenz der Sozialhilfe derjenigen Gemeinde in Rechnung gestellt werden, welche die Dienste in Anspruch genommen hat.
+
+<sup>4</sup> Die Leistungen der St.Gallischen Konferenz der Sozialhilfe werden jährlich durch das Amt für Soziales evaluiert.
+
 # (2.) II. Vorschüsse
 
-###### Art. 3 Anspruchsvoraussetzungen a) Inkassoversuche
-
-<sup>1</sup> Angemessene Inkassoversuche im Sinn von Art. 2 Abs. 1 des Gesetzes[^8] sind namentlich:
-
-- a) die Inanspruchnahme der gesetzlichen Inkassohilfe,[^9]
-- b) die schriftliche Zahlungsaufforderung,
-- c) die Anhebung der Betreibung,[^10]
-- d) die Eingabe der Forderung im Konkurs des Schuldners.[^11]
+###### Art. 3\* …
 
 ###### Art. 4\* …
 
@@ -60,25 +65,25 @@ als Verordnung:[^2]
 - a) der Elternteil, der für das Kind sorgt;
 - b) der gesetzliche Vertreter des Kindes;
 - c) das mündige Kind;
-- d) das Gemeinwesen.[^12]
+- d) das Gemeinwesen.[^10]
 
-###### Art. 6\* b) Auskunftspflicht6.[^13];
+###### Art. 6\* b) Auskunftspflicht[^11]\*
 
 <sup>1</sup> Der Gesuchsteller hat die notwendigen Auskünfte zu erteilen und auf Verlangen die erforderlichen Unterlagen beizubringen, namentlich:
 
 - a) den Niederlassungsausweis des Elternteils, in dessen Obhut das Kind ist;
 - b) Ausweise über die finanziellen Verhältnisse wie Lohnausweis, Berechnung zur Steuerveranlagung, Rentenbescheinigung des anspruchsberechtigten Kindes, des Elternteils, der für das Kind sorgt, des Konkubinatspartners oder des Stiefelternteils;
-- c) eine Aufstellung der vom anrechenbaren Einkommen abzugsfähigen Kosten[^14] samt Belegen;
+- c) eine Aufstellung der vom anrechenbaren Einkommen abzugsfähigen Kosten[^12] samt Belegen;
 - d) den die Unterhaltsbeiträge begründenden Rechtstitel, wie richterliche Verfügung, Gerichtsurteil, Vereinbarung;
 - e) eine Aufstellung über die ausstehenden Unterhaltsbeiträge;
-- f) den Nachweis, dass Inkassoversuche erfolgt sind;[^15]
-- g) eine Inkasso- und Prozessvollmacht oder eine Abtretungserklärung.[^16]
+- f)\* …
+- g)\* eine Inkasso- und Prozessvollmacht.[^13]
 
 ###### Art. 7\* …
 
 ###### Art. 8 Periodische Überprüfung
 
-<sup>1</sup> Die zuständige Stelle prüft mindestens einmal jährlich, ob die Anspruchsvoraussetzungen[^17] noch erfüllt sind.
+<sup>1</sup> Die zuständige Stelle prüft mindestens einmal jährlich, ob die Anspruchsvoraussetzungen[^14] noch erfüllt sind.
 
 ###### Art. 8<sup>bis</sup>\* Meldepflicht
 
@@ -86,9 +91,9 @@ als Verordnung:[^2]
 
 ###### Art. 9 Wohnsitzwechsel
 
-<sup>1</sup> Wird der zivilrechtliche Wohnsitz[^18] des anspruchsberechtigten Kindes verlegt, so enden Vorschusspflicht und Inkassovollmacht der bisherigen Wohnsitzgemeinde.[^19]
+<sup>1</sup> Wird der zivilrechtliche Wohnsitz[^15] des anspruchsberechtigten Kindes verlegt, so enden Vorschusspflicht und Inkassovollmacht der bisherigen Wohnsitzgemeinde.[^16]
 
-<sup>2</sup> Die Gemeinde kann spätere Zahlungen des Schuldners, die infolge vorher angehobener Inkassoversuche bei ihr eingehen, zur Deckung geleisteter Vorschüsse verwenden. Darüber hinausgehende Zahlungen werden der neuen Wohnsitzgemeinde überwiesen, wenn sie Vorschüsse leistet. In den anderen Fällen erhalten der für das Kind sorgende Elternteil oder der gesetzliche Vertreter des Kindes die Zahlungen.
+<sup>2</sup> Die Gemeinde kann spätere Zahlungen der verpflichteten Person, die infolge vorher angehobener Inkassoversuche bei ihr eingehen, zur Deckung geleisteter Vorschüsse verwenden. Darüber hinausgehende Zahlungen werden der neuen Wohnsitzgemeinde überwiesen, wenn sie Vorschüsse leistet. In den anderen Fällen erhalten der für das Kind sorgende Elternteil oder der gesetzliche Vertreter des Kindes die Zahlungen.\*
 
 ###### Art. 10\* Unrechtmässig bezogene Vorschüsse
 
@@ -101,7 +106,7 @@ als Verordnung:[^2]
 
 ###### Art. 11 Rückforderung
 
-<sup>1</sup> Vorschüsse, die gemäss Art. 10 dieser Verordnung und Art. 7 des Gesetzes[^20] zurückzuerstatten sind, werden beim Bezüger erhoben.
+<sup>1</sup> Vorschüsse, die gemäss Art. 10 dieser Verordnung und Art. 7 des Gesetzes[^17] zurückzuerstatten sind, werden beim Bezüger erhoben.
 
 # (3.) III. Schlussbestimmung
 
@@ -117,11 +122,18 @@ nGS 14-88
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14-88 | 15.10.1979 | 01.01.1980 |
 | Art. 2 | geändert | 36–60 | 22.05.2001 | *keine Angabe* |
+| Gliederungstitel 1<sup>bis</sup>. | eingefügt | 2022-010 | 25.01.2022 | 01.01.2022 |
+| Art. 2<sup>bis</sup> | eingefügt | 2022-010 | 25.01.2022 | 01.01.2022 |
+| Art. 3 | aufgehoben | 2022-010 | 25.01.2022 | 01.01.2022 |
 | Art. 4 | aufgehoben | 36–60 | 22.05.2001 | *keine Angabe* |
 | Art. 5 | geändert | 36–60 | 22.05.2001 | *keine Angabe* |
 | Art. 6 | geändert | 36–60 | 22.05.2001 | *keine Angabe* |
+| Art. 6 | Artikeltitel geändert | 2022-010 | 25.01.2022 | 01.01.2022 |
+| Art. 6, Abs. 1, f) | aufgehoben | 2022-010 | 25.01.2022 | 01.01.2022 |
+| Art. 6, Abs. 1, g) | geändert | 2022-010 | 25.01.2022 | 01.01.2022 |
 | Art. 7 | aufgehoben | 26–27 | 18.12.1990 | *keine Angabe* |
 | Art. 8<sup>bis</sup> | eingefügt | 36–60 | 22.05.2001 | *keine Angabe* |
+| Art. 9, Abs. 2 | geändert | 2022-010 | 25.01.2022 | 01.01.2022 |
 | Art. 10 | geändert | 36–60 | 22.05.2001 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -136,6 +148,13 @@ nGS 14-88
 | 22.05.2001 | *keine Angabe* | Art. 6 | geändert | 36–60 |
 | 22.05.2001 | *keine Angabe* | Art. 8<sup>bis</sup> | eingefügt | 36–60 |
 | 22.05.2001 | *keine Angabe* | Art. 10 | geändert | 36–60 |
+| 25.01.2022 | 01.01.2022 | Gliederungstitel 1<sup>bis</sup>. | eingefügt | 2022-010 |
+| 25.01.2022 | 01.01.2022 | Art. 2<sup>bis</sup> | eingefügt | 2022-010 |
+| 25.01.2022 | 01.01.2022 | Art. 3 | aufgehoben | 2022-010 |
+| 25.01.2022 | 01.01.2022 | Art. 6 | Artikeltitel geändert | 2022-010 |
+| 25.01.2022 | 01.01.2022 | Art. 6, Abs. 1, f) | aufgehoben | 2022-010 |
+| 25.01.2022 | 01.01.2022 | Art. 6, Abs. 1, g) | geändert | 2022-010 |
+| 25.01.2022 | 01.01.2022 | Art. 9, Abs. 2 | geändert | 2022-010 |
 
 [^1]: sGS 911.51.
 [^2]: In Vollzug ab 1. Januar 1980.
@@ -145,15 +164,12 @@ nGS 14-88
 [^6]: Art. 5 GIVU, sGS 911.51.
 [^7]: Art. 217 des eidg Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 [^8]: sGS 911.51.
-[^9]: Art. 1GIVU, sGS 911.51.
-[^10]: Art. 67 des BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-[^11]: Art. 231 f. des BG über Schuldbetreibung und Konkurs vom 11. april 1889, SR 281.1.
-[^12]: Art. 289 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^13]: Art. 3 lit. g GIVU, sGS 911.51.
-[^14]: Art. 4<sup>bis</sup> Abs. 3 GIVU, sGS 911.51.
-[^15]: Art. 2GIVU, sGS 911.51; Art. 3 VV zum GIVU, sGS 911.511.
-[^16]: Art. 6GIVU, sGS 911.51.
-[^17]: Art. 2 ff. GIVU, sGS 911.51.
-[^18]: Art. 23 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^19]: Art. 5 Abs. 1 GIVU, sGS 911.51.
-[^20]: sGS 911.51.
+[^9]: sGS 911.51.
+[^10]: Art. 289 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^11]: Art. 3 Bst. g GIVU, sGS 911.51.
+[^12]: Art. 4<sup>bis</sup> Abs. 3 GIVU, sGS 911.51.
+[^13]: Art. 6 GIVU, sGS 911.51.
+[^14]: Art. 2 ff. GIVU, sGS 911.51.
+[^15]: Art. 23 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^16]: Art. 5 Abs. 1 GIVU, sGS 911.51.
+[^17]: sGS 911.51.
