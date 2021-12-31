@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2002-703-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-703-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’estensione delle misure di solidarietà<br>delle or
 
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni<br>di produttori, OOCOP)
 
-del 30 ottobre 2002 (Stato 1° gennaio 2020)
+del 30 ottobre 2002 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -219,7 +219,7 @@ Il servizio d’amministrazione ai sensi dell’articolo 12 dell’ordinanza del
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 # B. Organizzazione di produttori Unione svizzera dei contadini
 
@@ -242,7 +242,7 @@ L’Ufficio federale trasmette su richiesta all’USC gli indirizzi dei detentor
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 # C. Organizzazione di produttori GalloSuisse
 
@@ -268,7 +268,7 @@ L’Ufficio federale trasmette a GalloSuisse, su richiesta, i seguenti dati:
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 # D. Organizzazione di categoria Emmentaler Switzerland
 
@@ -300,7 +300,7 @@ Il servizio d’amministrazione ai sensi dell’articolo 12 OSL trasmette all’
 
 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 # E. Organizzazione di categoria Interprofession du Vacherin Fribourgeois
 
@@ -330,7 +330,7 @@ Il servizio d’amministrazione ai sensi dell’articolo 12 OSL trasmette all’
 
 ## 4. Validità
 
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2025.
 
 # F. Organizzazione di categoria Interprofessione della vite e del vino svizzeri
 
