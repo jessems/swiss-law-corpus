@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/5986/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/7039/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gewässerreglement
 
 (GewR)
 
-vom 21.06.2011 (Fassung in Kraft getreten am 01.04.2019)
+vom 21.06.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -244,13 +244,13 @@ beschliesst:
 
 ###### Art. 25 Bodenbewirtschaftung
 
-<sup>1</sup> Das Amt für Landwirtschaft (LwA) wird mit dem Vollzug der Bestimmungen über die Bodenbewirtschaftung (Art. 27 GSchG) beauftragt.
+<sup>1</sup> Grangeneuve wird mit dem Vollzug der Bestimmungen über die Bodenbewirtschaftung (Art. 27 GSchG) beauftragt.
 
 ###### Art. 26 Lagerung von Hofdünger in Betrieben mit Nutztierhaltung – Richtlinien
 
-<sup>1</sup> Die Lagerkapazität für Hofdünger und Abwasser wird gemäss den Richtlinien berechnet, die das AfU auf der Grundlage der Vorgaben des Bundes und in Abstimmung mit dem LwA und dem Landwirtschaftlichen Institut des Kantons Freiburg (LIG) aufstellt.
+<sup>1</sup> Die Lagerkapazität für Hofdünger und Abwasser wird gemäss den Richtlinien berechnet, die das AfU auf der Grundlage der Vorgaben des Bundes und in Abstimmung mit Grangeneuve aufstellt.
 
-<sup>2</sup> Das LIG wird mit der Düngerberatung (Art. 51 GSchG) beauftragt.
+<sup>2</sup> Grangeneuve wird mit der Düngerberatung (Art. 51 GSchG) beauftragt.
 
 ###### Art. 27 Lagerung von Hofdünger in Betrieben mit Nutztierhaltung – Lagerkapazität
 
@@ -295,7 +295,7 @@ beschliesst:
 
 <sup>1</sup> Die Inhaberinnen und Inhaber von Lagereinrichtungen für Hofdünger, für die eine Bewilligung erforderlich ist (Art. 19 Abs. 2 GSchG), müssen diese Einrichtungen gemäss Artikel 28 GSchV kontrollieren lassen. Das AfU sorgt mit Inspektionen für eine angemessene Kontrolle.
 
-<sup>2</sup> Die Inspektionen erfolgen gemäss der Verordnung des Bundes über die Koordination der Inspektionen auf Landwirtschaftsbetrieben (VKIL). Das AfU ist in der Koordinationsgruppe vertreten.
+<sup>2</sup> Die Inspektionen erfolgen gemäss der Verordnung des Bundes über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL). Das AfU ist in der Koordinationsgruppe vertreten.
 
 ## 2.4 Planerischer Schutz
 
@@ -309,7 +309,7 @@ beschliesst:
 
 ###### Art. 33 Massnahmen der Landwirtschaft – Abschwemmung und Auswaschung von Stoffen
 
-<sup>1</sup> Die Massnahmen, die nötig sind, um die Abschwemmung und Auswaschung von Stoffen zu verhindern, werden in einer Vereinbarung zwischen der Landwirtin oder dem Landwirt, der Inhaberin oder dem Inhaber der Wasserfassung und dem Staat, der durch das AfU und das LwA vertreten ist, festgelegt.
+<sup>1</sup> Die Massnahmen, die nötig sind, um die Abschwemmung und Auswaschung von Stoffen zu verhindern, werden in einer Vereinbarung zwischen der Landwirtin oder dem Landwirt, der Inhaberin oder dem Inhaber der Wasserfassung und dem Staat, der durch das AfU und Grangeneuve vertreten ist, festgelegt.
 
 <sup>2</sup> In der Vereinbarung werden namentlich die Abgeltung, die die Landwirtin oder der Landwirt für die Schutzmassnahmen erhält, die Dauer und die Folgen einer Nichteinhaltung der vereinbarten Massnahmen definiert.
 
@@ -319,9 +319,9 @@ beschliesst:
 
 ###### Art. 34 Massnahmen der Landwirtschaft – Studien, Abgeltungen und Kontrollen
 
-<sup>1</sup> Das LIG führt vor Abschluss der Vereinbarung die agronomischen Studien durch und informiert das AfU sowie das LwA.
+<sup>1</sup> Grangeneuve führt vor Abschluss der Vereinbarung die agronomischen Studien durch und informiert das AfU.
 
-<sup>2</sup> Das LwA überweist die geschuldete Abgeltung und wacht darüber, dass die vereinbarten Massnahmen ausgeführt werden. Gegebenenfalls verhängt es die in der Vereinbarung vorgesehenen Strafen.
+<sup>2</sup> Es überweist die geschuldete Abgeltung und wacht darüber, dass die vereinbarten Massnahmen ausgeführt werden. Gegebenenfalls verhängt es die in der Vereinbarung vorgesehenen Strafen.
 
 ## 2.5 Wassergefährdende Stoffe (Art. 13 GewG)
 
@@ -657,7 +657,7 @@ beschliesst:
 
 - a) Die KGV übermittelt zum einen die Daten, die sie über die zum Lagern von wassergefährdenden Flüssigkeiten dienenden Anlagen besitzt und die für die Erstellung des in Artikel 35 vorgesehenen Katasters der Lageranlagen nötig sind (Brandversicherungsnummer, Name, Vorname und Adresse der Eigentümerin oder des Eigentümers), und zum anderen den Brandversicherungswert der Gebäude.
 - b) Das Amt für Strassenverkehr und Schifffahrt übermittelt die Daten zu den Berufsschildern, damit die Gefahren für die Umwelt beurteilt werden können (Art. 23 Abs. 2 der Verkehrsversicherungsverordnung des Bundes vom 20. November 1959, VVV).
-- c) Das LwA übermittelt die im GELAN-System (Gesamtlösung EDV Landwirtschaft) gespeicherten Daten, die für die Umsetzung der Gesetzgebung über die Gewässer nötig sind.
+- c) Grangeneuve übermittelt die im GELAN-System (Gesamtlösung EDV Landwirtschaft) gespeicherten Daten, die für die Umsetzung der Gesetzgebung über die Gewässer nötig sind.
 
 # 6 Schlussbestimmungen
 
@@ -750,6 +750,14 @@ beschliesst:
 | 12.09.2016 | Art. 57 | geändert | 01.05.2016 | 2016_111 |
 | 12.09.2016 | Art. 60 | geändert | 01.05.2016 | 2016_111 |
 | 02.04.2019 | Art. 42 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 25 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 26 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 26 Abs. 2 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 30 Abs. 2 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 33 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 34 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 34 Abs. 2 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 68 Abs. 1, c) | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -759,12 +767,20 @@ beschliesst:
 | Art. 4 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 5 | aufgehoben | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 11a | eingefügt | 15.12.2014 | 01.01.2015 | 2014_110 |
+| Art. 25 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 26 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 26 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 30 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 33 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 34 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 34 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 42 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 48 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 52 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 55 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 57 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 60 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 68 Abs. 1, c) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 69a | eingefügt | 15.12.2014 | 01.01.2015 | 2014_110 |
 | Abschnitt A1 | eingefügt | 15.12.2014 | 01.01.2015 | 2014_110 |
 | Art. A1-1 | eingefügt | 15.12.2014 | 01.01.2015 | 2014_110 |
