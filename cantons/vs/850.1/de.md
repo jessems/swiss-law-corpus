@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "de"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.1/versions/2879/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.1/versions/2997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Eingliederung und die Sozialhilfe
 
 (GES)
 
-vom 10.09.2020 (Stand 01.07.2021)
+vom 10.09.2020 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -349,7 +349,7 @@ verordnet:[^1]
 - b) weiteren vom Staatsrat zu beschliessenden Zuweisungen;
 - c) Schenkungen oder Vermächtnissen.
 
-<sup>3</sup> Die Fondsmittel werden zur Finanzierung von Projekten oder Sachen, die im ordentlichen Haushaltsplan nicht enthalten sind und im Zusammenhang mit der sozialen und beruflichen Integration von Sozialhilfempfängern stehen, verwendet.
+<sup>3</sup> Die Fondsmittel werden zur Finanzierung von Projekten oder Sachen, die im ordentlichen Haushaltsplan nicht enthalten sind und im Zusammenhang mit der sozialen und beruflichen Integration von Sozialhilfeempfängern und/oder Menschen mit Behinderungen stehen, verwendet. \*
 
 <sup>4</sup> Der Staatsrat bestimmt das Leitungsorgan des Fonds und genehmigt das Reglement des Fonds.
 
@@ -1126,11 +1126,13 @@ CSW RO/AGS 2021-045, 2021-046
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 10.09.2020 | 01.07.2021 | Erlass | Erstfassung | RO/AGS 2021-045, 2021-046 |
+| 10.09.2020 | 01.01.2022 | Art. 27 Abs. 3 | geändert | RO/AGS 2021-157, 2021-158 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.09.2020 | 01.07.2021 | Erstfassung | RO/AGS 2021-045, 2021-046 |
+| Art. 27 Abs. 3 | 10.09.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Frau und Mann.
