@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1)"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20180701/de/xml/fedlex-data-admin-ch-eli-cc-2008-455-20180701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-455-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Zollansätze für Waren im Verkehr <br>mit EU- und EFTA-
 
 (Freihandelsverordnung 1)
 
-vom 18. Juni 2008 (Stand am 1. Juli 2018)
+vom 18. Juni 2008 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -33,17 +33,17 @@ verordnet:
 
 <sup>1</sup> Waren, für die beschränkte präferenzielle Einfuhrmengen (Zollkontingente) gelten, sind mit den betreffenden Mengen in Anhang 3 festgelegt.
 
-<sup>2</sup> Die Zollanmeldung von Waren im Rahmen der Zollkontingente hat mittels elektronischer Datenverarbeitung zu erfolgen. Die Eidgenössische Zollverwaltung kann im Einvernehmen mit dem Bundesamt für Landwirtschaft Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Zollanmeldung gestatten.
+<sup>2</sup> Die Zollanmeldung von Waren im Rahmen der Zollkontingente hat mittels elektronischer Datenverarbeitung zu erfolgen. Das Bundesamt für Zoll und Grenzsicherheit[^7] kann im Einvernehmen mit dem Bundesamt für Landwirtschaft Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Zollanmeldung gestatten.
 
-<sup>3</sup> Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach Anhang 2 in der Reihenfolge der Annahme der Einfuhrzollanmeldungen gewährt, bis das entsprechende Kontingent ausgeschöpft ist. Vorbehalten bleiben besondere Bestimmungen nach der Agrareinfuhrverordnung vom 26. Oktober 2011[^7] (AEV) und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.[^8]
+<sup>3</sup> Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach Anhang 2 in der Reihenfolge der Annahme der Einfuhrzollanmeldungen gewährt, bis das entsprechende Kontingent ausgeschöpft ist. Vorbehalten bleiben besondere Bestimmungen nach der Agrareinfuhrverordnung vom 26. Oktober 2011[^8] (AEV) und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.[^9]
 
 <sup>4</sup> Sind besondere Bestimmungen nach Absatz 3 anwendbar, so werden Zollkontingentsanteile im Rahmen der Zollkontingente nur zugeteilt, wenn ein Zollkontingentsanteil nach der AEV und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung zugeteilt worden ist.
 
 <sup>5</sup> Bei Ausschöpfung eines Zollkontingents nach der AEV kann das Bundesamt für Landwirtschaft die Einfuhr zum Präferenz-Zollansatz nach Anhang 2 gestatten, bis das entsprechende Zollkontingent ebenfalls ausgeschöpft ist.
 
-<sup>6</sup> Die Eidgenössische Zollverwaltung veröffentlicht den Stand der Ausschöpfung der Zollkontingente periodisch auf elektronischem Weg.
+<sup>6</sup> Das Bundesamt für Zoll und Grenzsicherheit veröffentlicht den Stand der Ausschöpfung der Zollkontingente periodisch auf elektronischem Weg.
 
-###### Art. 3 und 4[^9]
+###### Art. 3 und 4[^10]
 
 ###### Art. 5 Ursprungsbestimmungen
 
@@ -58,15 +58,15 @@ Waren der Tarifnummern 2309.1021 und 2309.1029 werden zum «Präferenz-Zollansat
 
 ###### Art. 6 Zollpräferenzen für Waren je nach Verwendungszweck
 
-Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 2006[^10] anwendbar.
+Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 2006[^11] anwendbar.
 
 ###### Art. 7 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 8. März 2002[^11] über die Zollansätze für Waren im Verkehr mit der EFTA und der EG wird aufgehoben.
+Die Verordnung vom 8. März 2002[^12] über die Zollansätze für Waren im Verkehr mit der EFTA und der EG wird aufgehoben.
 
 ###### Art. 8 Änderung bisherigen Rechts
 
-…[^12]
+...[^13]
 
 ###### Art. 9 Inkrafttreten
 
@@ -80,11 +80,11 @@ Anhang 1
 
 - 1.
   Abkommen und Vereinbarungen in Form von Briefwechseln mit der Europäischen Union (EU):
-  - a. Abkommen vom 22. Juli 1972[^13] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit Anhängen und Briefwechseln);
-  - b. Briefwechsel vom 14. Juli 1986[^14] zwischen der Schweiz und der EG-Kommission über die Anpassung der bestehenden Agrarvereinbarungen und die gegenseitigen Zugeständnisse für bestimmte Landwirtschaftserzeugnisse (mit Anhang);
-  - c. Briefwechsel vom 30. Juni 1996[^15] zwischen der Schweiz und der EG‑Kommission über Konsultationen, welche im Rahmen der WTO zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft stattgefunden haben;
-  - d. Abkommen vom 21. Juni 1999[^16] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte).
-- 2. Übereinkommen vom 4. Januar 1960[^17] zur Errichtung der Europäischen Freihandelsassoziation (mit Anhängen, Schlussakte und Erklärung) einschliesslich der Änderungen vom 21. Juni 2001.
+  - a. Abkommen vom 22. Juli 1972[^14] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit Anhängen und Briefwechseln);
+  - b. Briefwechsel vom 14. Juli 1986[^15] zwischen der Schweiz und der EG-Kommission über die Anpassung der bestehenden Agrarvereinbarungen und die gegenseitigen Zugeständnisse für bestimmte Landwirtschaftserzeugnisse (mit Anhang);
+  - c. Briefwechsel vom 30. Juni 1996[^16] zwischen der Schweiz und der EG‑Kommission über Konsultationen, welche im Rahmen der WTO zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft stattgefunden haben;
+  - d. Abkommen vom 21. Juni 1999[^17] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte).
+- 2. Übereinkommen vom 4. Januar 1960[^18] zur Errichtung der Europäischen Freihandelsassoziation (mit Anhängen, Schlussakte und Erklärung) einschliesslich der Änderungen vom 21. Juni 2001.
 
 Anhang 2
 
@@ -215,9 +215,9 @@ Anhang 2
 |  |  |  | frei |  |  |
 | 9911 |  |  | 50.— |  |  |
 | 0301. 1100/ |  |  |  |  |  |
-| 0308.9000 |  |  | frei |  |  |
-| 0403. 1010 | bT |  | bT |  |  |
-| 1020 | bT |  | bT |  |  |
+| 0309.9000 |  |  | frei |  |  |
+| 0403. 2091 | bT |  | bT |  |  |
+| 2099 | bT |  | bT |  |  |
 | 9031 | bT |  | bT |  |  |
 | 9041 | bT |  | bT |  |  |
 | 9049 | bT |  | bT |  |  |
@@ -244,7 +244,7 @@ Anhang 2
 | 0409. 0000 | 8.— |  |  |  | Akazienhonig; Zollkontingent Nr. 130 |
 |  | 26.— |  |  |  | anderer als Akazienhonig; Zollkontingent Nr. 131 |
 |  |  |  | frei |  |  |
-| 0410. 0000 |  |  | frei |  |  |
+| 0410. 1000/9000 |  |  | frei |  |  |
 | 0501. 0000/ |  |  |  |  |  |
 | 0502.9000 | frei |  | frei |  |  |
 | 0504. 0010 |  |  | frei |  |  |
@@ -312,13 +312,13 @@ Anhang 2
 | 9090 |  |  | frei |  |  |
 | 0704. 1010/1011 |  |  | frei |  |  |
 | 1020/1021 |  |  | frei |  |  |
+| 1030/1031 |  |  | frei |  |  |
 | 1090/1091 |  |  | frei |  |  |
 | 2010/2011 |  |  | frei |  |  |
 | 9011/9018 |  |  | frei |  |  |
 | 9020/9021 |  |  | frei |  |  |
 | 9030/9031 |  |  | frei |  |  |
 | 9040/9041 |  |  | frei |  |  |
-| 9050/9051 |  |  | frei |  |  |
 | 9060/9061 |  |  | frei |  |  |
 | 9063/9064 |  |  | frei |  |  |
 | 9070/9071 |  |  | frei |  |  |
@@ -382,11 +382,12 @@ Anhang 2
 | 6090/7011 |  |  | frei |  |  |
 | 7090 |  |  | frei |  |  |
 | 9110/9120 |  |  | frei |  |  |
-| 9200/9300 |  |  | frei |  |  |
-| 9940/9941 |  |  | frei |  |  |
-| 9950 | frei |  |  |  | Zollkontingent Nr. 110 |
+| 9200 |  |  | frei |  |  |
+| 9310 | frei |  |  |  | Zollkontingent Nr. 110 |
 |  |  |  | frei |  |  |
-| 9951 |  |  | frei |  |  |
+| 9320 |  |  | frei |  |  |
+| 9390 |  |  | frei |  |  |
+| 9940/9941 |  |  | frei |  |  |
 | 9980 |  |  | frei |  |  |
 | 9999 |  |  | frei |  |  |
 | 0710. 4000 | frei |  | frei |  |  |
@@ -440,9 +441,10 @@ Anhang 2
 | 3190 |  |  | frei |  |  |
 | 3290 | frei |  |  |  | Zollkontingent Nr. 153 |
 |  |  |  | frei |  |  |
-| 4100/9030 |  |  | frei |  |  |
-| 9090 | frei |  |  |  | Pinienkerne |
+| 4100/8000 |  |  | frei |  |  |
+| 9100/9200 | frei |  |  |  |  |
 |  |  |  | frei |  |  |
+| 9900 |  |  | frei |  |  |
 | 0804. 1000/5000 |  |  | frei |  |  |
 | 0805. 1000/2900 | frei |  | frei |  |  |
 | 4000/9000 |  |  | frei |  |  |
@@ -613,8 +615,12 @@ Anhang 2
 | 0099 | frei |  | frei |  |  |
 | 1506. 0091/0099 |  |  | frei |  | zu technischen Zwecken |
 | 1507. 1090 |  |  |  | 67.— |  |
-| 1509. 1091 | 49.70 |  |  |  |  |
-| 1099 | 70.35 |  |  |  |  |
+| 1509. 2091 | 49.70 |  |  |  |  |
+| 2099 | 70.35 |  |  |  |  |
+| 3091 | 49.70 |  |  |  |  |
+| 3099 | 70.35 |  |  |  |  |
+| 4091 | 49.70 |  |  |  |  |
+| 4099 | 70.35 |  |  |  |  |
 | 9091 | 49.70 |  |  |  |  |
 | 9099 | 70.35 |  |  |  |  |
 | 1515. 9021 |  |  |  | 12. — |  |
@@ -626,6 +632,7 @@ Anhang 2
 | 2093 |  |  | frei |  | zu technischen Zwecken |
 | 2097 | frei |  | frei |  |  |
 | 2098 |  |  | frei |  | zu technischen Zwecken |
+| 3093/3099 |  |  | frei |  | zu technischen Zwecken |
 | 1517. 1062 | bT |  | bT |  |  |
 | 1067 | bT |  | bT |  |  |
 | 1072 | bT |  | bT |  |  |
@@ -650,7 +657,7 @@ Anhang 2
 | 0021 | frei |  |  |  | Zollkontingent Nr. 301 |
 |  |  |  | frei |  |  |
 | 0031 |  |  | 60.— |  |  |
-| 0049 |  |  | 110.— |  |  |
+| 0048 |  |  | 110.— |  |  |
 | 1602. 1010 |  |  |  | 42.50 |  |
 | 2010 |  |  | frei |  |  |
 | 3110 |  |  |  | 25.— |  |
@@ -876,6 +883,9 @@ Anhang 2
 | 3010 |  |  | frei |  |  |
 | 2402. 1000/9000 |  |  | frei |  |  |
 | 2403. 9100/9940 |  |  | frei |  |  |
+| 2404. 1290 | frei |  | frei |  |  |
+| 1990 | frei |  | frei |  |  |
+| 9190/9900 | frei |  | frei |  |  |
 | 2501. 0010/ |  |  |  |  |  |
 | 2905.4200 | frei |  | frei |  |  |
 | 2905.4300 | bT |  | bT |  |  |
@@ -895,7 +905,7 @@ Anhang 2
 | 3808.9900 | frei |  | frei |  |  |
 | 3809. 1010 |  | 4.50 |  |  |  |
 | 3809. 1090/ |  |  |  |  |  |
-| 3822.0000 | frei |  | frei |  |  |
+| 3822.9000 | frei |  | frei |  |  |
 | 3823. 1190 |  |  | frei |  |  |
 | 1290 |  |  | frei |  |  |
 | 1300 | frei |  | frei |  |  |
@@ -905,7 +915,7 @@ Anhang 2
 | 5301. 1000/ |  |  |  |  |  |
 | 5302.9000 |  |  | frei |  |  |
 | 5303. 1000/ |  |  |  |  |  |
-| 9706.0000 | frei |  | frei |  |  |
+| 9706.9000 | frei |  | frei |  |  |
 
 Anhang 3
 
@@ -951,8 +961,8 @@ Anhang 3
 | 107 | 0705.1111 | Eisbergsalat ohne Umblatt: vom 1. Januar bis Ende Februar | 2 000 t netto |
 | 108 | 0705.2110 | Witloof-Zichorie, frisch oder gekühlt: <br>vom 21. Mai bis 30. September | 2 000 t netto |
 | 109 | 0709.3010 | Auberginen, frisch oder gekühlt: <br>vom 16. Oktober bis 31. Mai | 1 000 t netto |
-| 110 | 0709.9950 | Zucchetti (einschliesslich Zucchettiblüten), frisch oder gekühlt: <br>vom 31. Oktober bis 19. April | 2 000 t netto |
-| 111 |  | Aprikosen, frisch: | 2100 t netto |
+| 110 | 0709. 9310 | Zucchetti (einschliesslich Zucchettiblüten), frisch oder gekühlt: <br>vom 31. Oktober bis 19. April | 2 000 t netto |
+| 111 |  | Aprikosen, frisch: | 2 100 t netto |
 |  | 0809.1011 | – in offener Packung: <br>vom 1. September bis 30. Juni |  |
 |  | 0809.1091 | – in anderer Verpackung: <br>vom 1. September bis 30. Juni |  |
 | 112 | 0810.1010 | Erdbeeren, frisch, <br>vom 1. September bis 14. Mai | 10 000 t netto |
@@ -966,7 +976,7 @@ Anhang 3
 |  | ex 2204.2923 | – – von mehr als 13 % vol |  |
 |  | ex 2204.2924 | – – von nicht mehr als 13 % vol |  |
 | 119 | 0101.2991 | Pferde, lebend (ausser reinrassigen Zuchttieren und zum Schlachten) | 100 Tiere |
-| 120 | 0207.1481 | Brüste von Hühnern, gefroren | 2100 t netto |
+| 120 | 0207.1481 | Brüste von Hühnern, gefroren | 2 100 t netto |
 | 121 | 0207.1491 | Stücke und Schlachtnebenprodukte von <br>Hühnern, auch Leber, ohne Brüste, gefroren | 1 200 t netto |
 | 122 | 0207.2781 | Brüste von Truthühnern, gefroren | 800 t netto |
 | 123 | 0207.2791 | Stücke und Schlachtnebenprodukte von <br>Truthühnern, auch Leber, ohne Brüste, gefroren | 600 t netto |
@@ -988,7 +998,7 @@ Anhang 3
 | 130 | ex 0409.0000 | Akazienhonig | 200 t netto |
 | 131 | ex 0409.0000 | Natürlicher Honig, ausser Akazienhonig | 50 t netto |
 | 132 | 0707.0030 | Einmachgurken mit einer Länge von mehr als<br>6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom 21. Oktober bis 14. April | 100 t netto |
-| 133 | 0707.0031 | Einmachgurken mit einer Länge von mehr als <br>6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom 15. April bis 20. Oktober | 2100 t netto |
+| 133 | 0707.0031 | Einmachgurken mit einer Länge von mehr als <br>6 cm, jedoch nicht mehr als 12 cm, frisch oder gekühlt, vom 15. April bis 20. Oktober | 2 100 t netto |
 | 134 | 0707.0050 | Cornichons, frisch oder gekühlt | 800 t netto |
 | 135 | 0709.6012 | Peperoni, frisch oder gekühlt, vom 1. April bis <br>31. Oktober | 1 300 t netto |
 | 136 | 0711.9090 | Gemüse und Gemüsemischungen, vorläufig haltbar gemacht (z.B. durch Schwefeldioxid oder in Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen), jedoch in diesem Zustand zum <br>unmittelbaren Genuss nicht geeignet | 150 t netto |
@@ -999,7 +1009,7 @@ Anhang 3
 | 141 | 0810.1011 | Erdbeeren, frisch, vom 15. Mai bis 31. August | 200 t netto |
 | 142 | 0810.2011 | Himbeeren, frisch, vom 1. Juni bis 14. September | 250 t netto |
 | 143 | ex 0811.1000 | Erdbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung | 1 000 t netto |
-| 144 | ex 0811.2090 | Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, Johannisbeeren und Stachelbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung | 1200 t netto |
+| 144 | ex 0811.2090 | Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, Johannisbeeren und Stachelbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung | 1 200 t netto |
 | 145 | 0811.9010 | Heidelbeeren, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, auch mit Zusatz von Zucker oder anderen Süssstoffen | 200 t netto |
 | 146 | 0811.9090 | Früchte (ausser Erdbeeren, Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, Johannisbeeren und Stachelbeeren, Heidelbeeren und tropische Früchte), nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, auch mit Zusatz von Zucker oder anderen Süssstoffen | 1 000 t netto |
 | 147 | 0904.2200 | Früchte der Gattung *Capsicum* oder *Pimenta*, zerrieben oder in Pulverform | 150 t netto |
@@ -1009,7 +1019,7 @@ Anhang 3
 | 151 | 0204.5010 | Fleisch von Tieren der Ziegengattung; frisch, gekühlt oder gefroren | 100 t netto |
 | 152 | 0707.0010 | Salatgurken; frisch oder gekühlt, vom <br>21. Oktober bis 14. April | 200 t netto |
 | 153 | 0802.3290 | Walnüsse, frisch oder getrocknet, ohne Schalen, auch enthäutet, nicht zu Futterzwecken oder zur Ölgewinnung | 100 t netto |
-| 301 | ex 0210.1991 | Coppa, Blasenschinken und Lachsschinken | 3715 t netto |
+| 301 | ex 0210.1991 | Coppa, Blasenschinken und Lachsschinken | 3 715 t netto |
 |  | 1601.0011 | Cotechini, Mortadelle, Salami, Salamini, <br>Zamponi |  |
 |  | 1601.0021 | Andere Würste von Tieren der Pferde-, Rindvieh-, Schweine-, Schaf- und Ziegengattung, ausgenommen von Wildschweinen |  |
 |  | ex 1602.4910 | Coppa |  |
@@ -1022,14 +1032,15 @@ Anhang 4
 [^4]: Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 607).
 [^5]: SR 632.111.722
 [^6]: Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 607).
-[^7]: SR 916.01
-[^8]: Fassung gemäss Anhang 7 Ziff. 5 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
-[^9]: Aufgehoben durch Ziff. I der V vom 7. März 2014, mit Wirkung seit 1. April 2014 (AS 2014 607).
-[^10]: SR 631.01
-[^11]: [AS 2002 1158,2004 45994971,2005 569,2006 867Anhang Ziff. 3 29012995 Ahang 4 Ziff. II 84659, 2007 1469Anhang 4 Ziff. 22 22733417].
-[^12]: Die Änderungen können unter AS 2008 3519 konsultiert werden.
-[^13]: SR 0.632.401
-[^14]: SR 0.632.401.813
-[^15]: BBl 1997 II 714
-[^16]: SR 0.916.026.81
-[^17]: SR 0.632.31
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^8]: SR 916.01
+[^9]: Fassung gemäss Anhang 7 Ziff. 5 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
+[^10]: Aufgehoben durch Ziff. I der V vom 7. März 2014, mit Wirkung seit 1. April 2014 (AS 2014 607).
+[^11]: SR 631.01
+[^12]: [AS 2002 1158,2004 45994971,2005 569,2006 867Anhang Ziff. 3 29012995 Ahang 4 Ziff. II 84659, 2007 1469Anhang 4 Ziff. 22 22733417].
+[^13]: Die Änderungen können unter AS 2008 3519 konsultiert werden.
+[^14]: SR 0.632.401
+[^15]: SR 0.632.401.813
+[^16]: BBl 1997 II 714
+[^17]: SR 0.916.026.81
+[^18]: SR 0.632.31
