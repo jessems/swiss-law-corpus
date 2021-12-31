@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.16"
 title: "Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.16/versions/6453/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.16/versions/6757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6477"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant la part cantonale à la rémunération des prestations hospitalières
 
-du 03.02.2020 (version entrée en vigueur le 01.01.2021)
+du 26.01.2021 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,18 +29,18 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> La part cantonale à la rémunération des prestations hospitalières est de 55 % en 2021.
+<sup>1</sup> La part cantonale à la rémunération des prestations hospitalières est de 55 % en 2022.
 
-2020_013
+2021_011
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 03.02.2020 | Acte | acte de base | 01.01.2021 | 2020_013 |
+| 26.01.2021 | Acte | acte de base | 01.01.2022 | 2021_011 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 03.02.2020 | 01.01.2021 | 2020_013 |
+| Acte | acte de base | 26.01.2021 | 01.01.2022 | 2021_011 |
