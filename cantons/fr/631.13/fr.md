@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "631.13"
-title: "Beschluss über die Fälligkeit und den Bezug der Steuerforderungen"
+title: "Verordnung über die Fälligkeit und den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.13/versions/6714/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.13/versions/6910/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5015"
 format: "lexwork"
 ---
 
 631.13
 
-Arrêté concernant l'échéance et la perception des créances fiscales
+Ordonnance concernant l'échéance et la perception des créances fiscales
 
-du 13.02.2001 (version entrée en vigueur le 01.01.2016)
+du 13.02.2001 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -93,17 +93,17 @@ Arrête:
 
 ###### Art. 8 Imputation de l'impôt anticipé
 
-<sup>1</sup> L'impôt anticipé de l'année fiscale en cours, dont la demande de remboursement a été déposée dans les délais prescrits, est imputé à la date du terme général d'échéance de l'année fiscale suivante. Toutefois, lors de la fixation des acomptes, il est tenu compte, à titre provisoire, du dernier montant de l'impôt anticipé comptabilisé ou connu.
+<sup>1</sup> L'impôt anticipé de l'année fiscale en cours, dont la demande de remboursement a été déposée dans les délais prescrits, est imputé à la date du décompte final des impôts cantonaux de l'année fiscale en cours. Toutefois, lors de la fixation des acomptes, il est tenu compte, à titre provisoire, du dernier montant de l'impôt anticipé comptabilisé ou connu.
 
-<sup>2</sup> Si la demande de remboursement n'a pas été déposée dans les délais, l'impôt anticipé peut être imputé au plus tôt à la date du terme général d'échéance de l'impôt de l'année qui suit le dépôt de la demande.
+<sup>2</sup> Si la demande de remboursement n'a pas été déposée dans les délais, l'impôt anticipé peut être imputé au plus tôt à la date du décompte final des impôts cantonaux de l'année durant laquelle la demande de remboursement a été déposée.
 
-<sup>3</sup> L'impôt anticipé remboursable ne porte pas intérêt rémunératoire avant le terme général d'échéance retenu aux alinéas 1 ou 2.
+<sup>3</sup> L'impôt anticipé remboursable ne porte pas intérêt rémunératoire.
 
-<sup>4</sup> Dans des cas exceptionnels, en particulier lorsque l'on est en présence d'importants gains de loterie ou de distribution de dividendes extraordinaires, le montant de l'impôt anticipé retenu couvre en premier lieu l'impôt ordinaire de l'année fiscale suivante. A la demande du contribuable, le solde présumé peut servir à couvrir l'impôt de l'année d'imposition du revenu exceptionnel; dans ce cas, la date-valeur du transfert est fixée à la fin du mois qui suit la date du dépôt de la déclaration, mais au plus tôt à la date du terme général d'échéance.
+<sup>4</sup> …
 
-###### Art. 9 Imputation forfaitaire d'impôt
+###### Art. 9 Imputation d'impôts étrangers à la source
 
-<sup>1</sup> Le traitement de l'imputation forfaitaire d'impôt est assimilé au traitement de l'imputation de l'impôt anticipé.
+<sup>1</sup> Le traitement de l'imputation d'impôts étranger à la source est assimilé au traitement de l'imputation de l'impôt anticipé.
 
 ###### Art. 10 Intérêt compensatoire
 
@@ -111,7 +111,7 @@ Arrête:
 
 ###### Art. 11 Echéance du décompte final
 
-<sup>1</sup> Le solde des créances fiscales dues après une taxation est notifié dans un décompte final échu au terme général d'échéance.
+<sup>1</sup> Le solde des créances fiscales dues après une taxation est notifié dans un décompte final.
 
 <sup>2</sup> Les intérêts et les frais sont échus à la date de notification du décompte final.
 
@@ -122,6 +122,10 @@ Arrête:
 <sup>1</sup> La perception des créances fiscales impayées dans les délais a lieu conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP) et à ses dispositions d'exécution.
 
 <sup>2</sup> ...
+
+###### Art. 12a Disposition transitoire
+
+<sup>1</sup> Le décompte de la période fiscale 2021 comportera le remboursement de l'impôt anticipé de deux périodes fiscales, à savoir celui qui est échu en 2020 et celui qui est échu en 2021. Il sera imputé à la date du décompte final des impôts de l'année fiscale 2021.
 
 ###### Art. 13 Abrogation
 
@@ -142,11 +146,29 @@ BL/AGS 2001 f 22 / d 22
 | 13.02.2001 | Acte | acte de base | 01.01.2001 | BL/AGS 2001 f 22 / d 22 |
 | 30.11.2010 | Art. 12 | modifié | 01.01.2011 | 2010_153 |
 | 16.06.2015 | Préambule | modifié | 01.01.2016 | 2015_054 |
+| 06.09.2021 | Titre de l'acte | modifié | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 8 al. 1 | modifié | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 8 al. 2 | modifié | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 8 al. 3 | modifié | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 8 al. 4 | abrogé | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 9 | titre modifié | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 9 al. 1 | modifié | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 11 al. 1 | modifié | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 12a | introduit | 01.01.2022 | 2021_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 13.02.2001 | 01.01.2001 | BL/AGS 2001 f 22 / d 22 |
+| Titre de l'acte | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Préambule | modifié | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Art. 8 al. 1 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 8 al. 2 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 8 al. 3 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 8 al. 4 | abrogé | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 9 | titre modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 9 al. 1 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 11 al. 1 | modifié | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 12 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 12a | introduit | 06.09.2021 | 01.01.2022 | 2021_105 |
