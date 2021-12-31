@@ -3,17 +3,19 @@ jurisdiction: "AI"
 number: "172.112"
 title: "Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons"
 lang: "de"
-version: "2019-01-22"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.112/versions/1634/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.112/versions/1950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1354"
 format: "lexwork"
 ---
 
 172.112
 
-Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons
+Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons \*
 
-vom 21.11.2000 (Stand 22.01.2019)
+(StKB Immobilien)
+
+vom 21.11.2000 (Stand 01.01.2022)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -58,7 +60,7 @@ beschliesst:
 
 ###### Art. 6
 
-<sup>1</sup> Den Reinigungsdienst der Objekte, mit Ausnahme des Gymnasiums, des Gesundheitszentrums, des Altersheims Torfnest, des Asylzentrums Mettlen sowie der Schutzräume, regelt unter Vorbehalt bestehender Verträge das Bau- und Umweltdepartement. \*
+<sup>1</sup> Den Reinigungsdienst der Objekte, mit Ausnahme des Gymnasiums, des Gesundheitszentrums, des Asylzentrums Mettlen sowie der Schutzräume, regelt unter Vorbehalt bestehender Verträge das Bau- und Umweltdepartement. \*
 
 ###### Art. 7
 
@@ -75,13 +77,17 @@ cGS -
 | 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
 | 18.12.2018 | 01.01.2019 | Art. 6 Abs. 1 | geändert | -- |
 | 22.01.2019 | 22.01.2019 | Art. 5 Abs. 1, d) | geändert | 2019-2 |
+| 28.09.2021 | 01.01.2022 | Erlasstitel | geändert | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 6 Abs. 1 | geändert | 2021-29 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.2000 | 01.01.2001 | Erstfassung | - |
+| Erlasstitel | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Ingress | 01.07.2003 | 01.07.2003 | geändert | - |
 | Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 5 Abs. 1, d) | 22.01.2019 | 22.01.2019 | geändert | 2019-2 |
 | Art. 6 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | -- |
+| Art. 6 Abs. 1 | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
