@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "371.100"
 title: "Sportgesetz"
 lang: "de"
-version: "2016-11-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/371.100/versions/3951/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/371.100/versions/5331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4782"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Sportgesetz
 
-Vom 18. Mai 2011 (Stand 6. November 2016)
+Vom 18. Mai 2011 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -42,6 +42,8 @@ beschliesst:
 <sup>2</sup> Der Kanton fördert die von privaten Verbänden und Vereinen organisierten sportlichen Aktivitäten und den Individualsport nach dem Prinzip der Subsidiarität.
 
 <sup>3</sup> Der Kanton koordiniert und unterstützt die von Schulen, Verbänden, Vereinen und weiteren Organisationen durchgeführten sportlichen Tätigkeiten. Er stellt Anlagen und Material zur Verfügung und kann Beiträge gewähren.
+
+<sup>3<sup>bis</sup></sup> Der Kanton gewährt zur Förderung des Vereinssports Sportvereinen mit Sitz im Kanton jährliche Beiträge. Diese richten sich nach der Anzahl der aktiven Mitglieder mit Wohnsitz im Kanton. Die Vereinskosten für die Benützung von Sportanlagen können berücksichtigt werden. \*
 
 <sup>4</sup> Das Schulgesetz regelt den obligatorischen Schulsport. Der Kanton fördert darüber hinaus den freiwilligen Sport in der Schule.
 
@@ -135,12 +137,14 @@ KB 21.05.2011
 |---|---|---|---|---|
 | 18.05.2011 | 03.07.2011 | Erlass | Erstfassung | KB 21.05.2011 |
 | 21.09.2016 | 06.11.2016 | § 6 Abs. 1 | geändert | KB 24.09.2016 |
+| 24.06.2021 | 01.01.2022 | § 3 Abs. 3<sup>bis</sup> | eingefügt | KB 26.06.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.05.2011 | 03.07.2011 | Erstfassung | KB 21.05.2011 |
+| § 3 Abs. 3<sup>bis</sup> | 24.06.2021 | 01.01.2022 | eingefügt | KB 26.06.2021 |
 | § 6 Abs. 1 | 21.09.2016 | 06.11.2016 | geändert | KB 24.09.2016 |
 
 [^1]: SG 111.100.
