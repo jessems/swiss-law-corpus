@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "835.120"
 title: "Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/52314/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211703/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9848"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla legge sull'indennizzo dei danni
 causati dalla natura non assicurabili (OIDN)
-del 26 ottobre 2010 (stato 1 gennaio 2018)
+del 26 ottobre 2010 (stato 1 gennaio 2022)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 della Costituzione cantonale1)
@@ -123,21 +123,15 @@ Tasse alla Cassa
 1
 I proprietari di fondi e gli aventi diritto di superficie devono versare ogni anno le
 seguenti tasse alla Cassa:
-a)
-per fondi sopraedificati: un centesimo per ogni 1000 franchi della somma di
-assicurazione fabbricati degli edifici e degli oggetti simili ad essi assicurati, al
-minimo comunque cinque franchi per ciascun proprietario di fondi e comune
-d'ubicazione del fondo;
-b)
-per fondi non sopraedificati: l'1 per mille del valore fiscale della sostanza, al
-minimo comunque cinque franchi per ciascun proprietario di fondi e comune
-d'ubicazione del fondo.
+a) * per fondi sopraedificati: 0,5 centesimi per ogni 1000 franchi della somma di
+assicurazione fabbricati degli edifici assicurati;
+b) * per fondi non sopraedificati: lo 0,25 per mille del valore fiscale della sostanza.
 
 6. Disposizioni finali
 Art. 14
 Entrata in vigore
 1
-La presente ordinanza entra in vigore 1) insieme alla revisione parziale della legge
+La presente ordinanza entra in vigore1) insieme alla revisione parziale della legge
 sull'indennizzo dei danni causati dalla natura non assicurabili del 15 giugno 2010 2).
 
 1)
@@ -167,6 +161,8 @@ Decisione
 25.11.2014
 25.11.2014
 26.09.2017
+22.06.2021
+22.06.2021
 
 4
 
@@ -186,6 +182,8 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2018
+01.01.2022
+01.01.2022
 
 Elemento
 atto normativo
@@ -203,6 +201,8 @@ Art. 9 cpv. 1
 Art. 10
 Art. 11 cpv. 3
 Art. 4 cpv. 2
+Art. 13 cpv. 1, a)
+Art. 13 cpv. 1, b)
 
 Cambiamento
 prima versione
@@ -220,6 +220,8 @@ modifica
 abrogazione
 introduzione
 modifica
+modifica
+modifica
 
 Rimando AGS
 2014-033
@@ -236,6 +238,8 @@ Rimando AGS
 2014-033
 2014-033
 2017-035
+2021-023
+2021-023
 
 835.120
 
@@ -256,6 +260,8 @@ Art. 8 cpv. 2
 Art. 9 cpv. 1
 Art. 10
 Art. 11 cpv. 3
+Art. 13 cpv. 1, a)
+Art. 13 cpv. 1, b)
 
 Decisione
 26.10.2010
@@ -273,6 +279,8 @@ Decisione
 25.11.2014
 25.11.2014
 25.11.2014
+22.06.2021
+22.06.2021
 
 Entrata in vigore
 01.01.2011
@@ -290,6 +298,8 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2022
+01.01.2022
 
 Cambiamento
 prima versione
@@ -307,6 +317,8 @@ modifica
 modifica
 abrogazione
 introduzione
+modifica
+modifica
 
 Rimando AGS
 2014-033
@@ -323,5 +335,7 @@ Rimando AGS
 2014-033
 2014-033
 2014-033
+2021-023
+2021-023
 
 5
