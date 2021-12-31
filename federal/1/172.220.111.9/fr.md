@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH)"
 short: "OPers-PDHH"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2005-764-20211001-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-764-20220101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>sur le personnel affecté à la promotion de la paix, au renforce
 
 (OPers-PDHH)
 
-du 2 décembre 2005 (Etat le 1<sup>er</sup> octobre 2021)
+du 2 décembre 2005 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 37, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^1],<br>vu l’art. 48*a* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2] (LOGA),<br>vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^3],<br>vu l’art. 15 de la loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales[^4],<br>vu l’art. 18 de l’arrêté fédéral du 24 mars 1995 concernant la coopération avec les États d’Europe de l’Est[^5],<br>vu la loi fédérale du 19 décembre 2003 sur des mesures de promotion civile de la paix et de renforcement des droits de l’homme[^6],
+vu l’art. 37, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^1], <br>vu l’art. 48*a* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2] (LOGA), <br>vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^3], <br>vu l’art. 15 de la loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales[^4], <br>vu l’art. 18 de l’arrêté fédéral du 24 mars 1995 concernant la coopération avec les États d’Europe de l’Est[^5], <br>vu la loi fédérale du 19 décembre 2003 sur des mesures de promotion civile de la paix et de renforcement des droits de l’homme[^6],
 
 arrête:
 
@@ -57,7 +57,7 @@ Les départements suivants désignent les autorités compétentes pour prendre l
 - a.[^12] le Département fédéral des affaires étrangères (DFAE): pour les engagements civils, y inclus les engagements de personnel policier, et la partie civile des engagements civilo-militaires;
 - b. le Département fédéral de la défense, de la protection de la population et des sports (DDPS): pour les engagements militaires et la partie militaire des engagements civilo-militaires, à l’exception des membres de l’armée engagés dans le service de promotion de la paix au sens de l’art. 65*a*, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire;
 - c.[^13] ...
-- d.[^14] le Département fédéral des finances (DFF), en accord avec le DFAE: pour les engagements du personnel de l’Administration fédérale des douanes.
+- d.[^14] le Département fédéral des finances (DFF), en accord avec le DFAE: pour les engagements du personnel de l’Office fédéral de la douane et de la sécurité des frontières[^15].
 
 <sup>2</sup> Le DFAE coordonne, pour chaque engagement, les aspects relevant de la politique extérieure et aide à traiter les questions relatives au droit international et au contexte international.
 
@@ -67,29 +67,29 @@ Le DFAE peut déléguer à des personnes morales de droit privé ou de droit pub
 
 ###### Art. 6 Conclusion de traités internationaux
 
-<sup>1</sup> Le DFAE est habilité à conclure avec des États ou des organisations internationales des traités internationaux relatifs à la participation de la Suisse à des missions civiles de promotion de la paix, à l’envoi d’experts et à l’utilisation des fonds prélevés sur les crédits-cadres.
+<sup>1</sup> Le DFAE est habilité à conclure avec des États ou des organisations internationales des traités internationaux relatifs à la participation de la Suisse à des missions civiles de promotion de la paix, à l’envoi d’experts et à l’utilisation des fonds prélevés sur les crédits d’engagement.[^16]
 
 <sup>2</sup>
 
 Les offices suivants peuvent, chacun dans son domaine, conclure des traités internationaux portant sur des détails techniques et administratifs:
 
-- a.[^15] la Direction politique du DFAE: dans les domaines de la promotion civile de la paix et du renforcement des droits de l’homme, y inclus l’envoi de spécialistes dans le cadre d’engagements internationaux de police;
-- b. la Direction du développement et de la coopération (DDC): en vertu de l’art. 21 de l’ordonnance du 12 décembre 1977 concernant la coopération au développement et l’aide humanitaire internationales[^16] et de l’art. 11 de l’arrêté fédéral du 24 décembre 1995 concernant la coopération avec les États d’Europe de l’Est;
-- c.[^17] le Groupement Défense et le domaine Politique de sécurité du DDPS: dans leurs domaines respectifs;
-- d.[^18] l’Administration fédérale des douanes du DFF: pour les engagements de son personnel;
-- e.[^19] ...
+- a.[^17] le Secrétariat d’État du DFAE[^18]: dans les domaines de la promotion civile de la paix et du renforcement des droits de l’homme, y inclus l’envoi de spécialistes dans le cadre d’engagements internationaux de police;
+- b. la Direction du développement et de la coopération (DDC): en vertu de l’art. 21 de l’ordonnance du 12 décembre 1977 concernant la coopération au développement et l’aide humanitaire internationales[^19] et de l’art. 11 de l’arrêté fédéral du 24 décembre 1995 concernant la coopération avec les États d’Europe de l’Est;
+- c.[^20] le Groupement Défense et le domaine Politique de sécurité du DDPS: dans leurs domaines respectifs;
+- d.[^21] l’Office fédéral de la douane et de la sécurité des frontières du DFF: pour les engagements de son personnel;
+- e.[^22] ...
 
 # Chapitre 2 Politique du personnel
 
-###### Art. 6a[^20] Recrutement et examen d’aptitude
+###### Art. 6a[^23] Recrutement et examen d’aptitude
 
 <sup>1</sup> L’autorité compétente est chargée du recrutement du personnel. Elle détermine le déroulement du recrutement et définit les critères d’aptitude et d’exigences.
 
 <sup>2</sup> Elle peut faire passer des examens d’aptitude.
 
-###### Art. 7 Préparation aux engagements[^21]
+###### Art. 7 Préparation aux engagements[^24]
 
-<sup>1</sup> L’autorité compétente prépare le personnel aux engagements. Selon la teneur de l’engagement, sa nature et son urgence, cette préparation peut consister en une mise au courant ou en une formation. Les aspects de la préparation aux engagements relevant de la sécurité peuvent s’appliquer également à la personne accompagnante (conjoint, partenaire enregistré ou partenaire) et aux enfants, pour autant que le regroupement familial soit expressément mentionné dans le contrat de travail.[^22]
+<sup>1</sup> L’autorité compétente prépare le personnel aux engagements. Selon la teneur de l’engagement, sa nature et son urgence, cette préparation peut consister en une mise au courant ou en une formation. Les aspects de la préparation aux engagements relevant de la sécurité peuvent s’appliquer également à la personne accompagnante (conjoint, partenaire enregistré ou partenaire) et aux enfants, pour autant que le regroupement familial soit expressément mentionné dans le contrat de travail.[^25]
 
 <sup>2</sup> La formation permet d’acquérir les connaissances nécessaires sur l’engagement, la mission à accomplir et l’organisation partenaire. Les candidats sont tenus de la suivre dans la mesure où ils ne possèdent pas les connaissances requises. Pour être engagés définitivement, les candidats doivent avoir achevé avec succès la formation.
 
@@ -103,15 +103,15 @@ Les offices suivants peuvent, chacun dans son domaine, conclure des traités int
 
 L’autorité compétente se charge, en collaboration avec le DFAE, de fournir les documents de voyage et de légitimation nécessaires à l’engagement.
 
-###### Art. 9[^23] Remise d’un grade à titre temporaire
+###### Art. 9[^26] Remise d’un grade à titre temporaire
 
-L’attribution d’un grade pour une durée limitée à celle de l’engagement est régie par l’art. 75 de l’ordonnance du 22 novembre 2017 sur les obligations militaires<sup>[^24]</sup>.
+L’attribution d’un grade pour une durée limitée à celle de l’engagement est régie par l’art. 75 de l’ordonnance du 22 novembre 2017 sur les obligations militaires<sup>[^27]</sup>.
 
-###### Art. 10[^25]
+###### Art. 10[^28]
 
-###### Art. 11[^26] Examens médicaux
+###### Art. 11[^29] Examens médicaux
 
-La personne à engager doit remplir un questionnaire médical. Elle doit se faire examiner par un médecin et prendre des mesures de prévention et de traitement si le service médical de l’administration fédérale[^27] ou l’autorité compétente pour l’engagement le juge nécessaire.
+La personne à engager doit remplir un questionnaire médical. Elle doit se faire examiner par un médecin et prendre des mesures de prévention et de traitement si le service médical de l’administration fédérale[^30] ou l’autorité compétente pour l’engagement le juge nécessaire.
 
 # Chapitre 3 Rapports de travail
 
@@ -123,7 +123,7 @@ La personne à engager doit remplir un questionnaire médical. Elle doit se fair
 
 ###### Art. 13 Conditions particulières
 
-<sup>1</sup> L’autorité compétente peut lier le contrat de travail à la condition que la personne engagée ne soit pas suivie par la personne accompagnante ni par les enfants lorsqu’elle est en mission. Elle tient compte à cet effet de la durée de la mission, de la sécurité dans le secteur d’engagement ainsi que des conditions de vie et de travail sur le lieu d’affectation et des possibilités de formation pour les enfants. La possibilité d’un regroupement familial doit être expressément mentionnée dans le contrat de travail.[^28]
+<sup>1</sup> L’autorité compétente peut lier le contrat de travail à la condition que la personne engagée ne soit pas suivie par la personne accompagnante ni par les enfants lorsqu’elle est en mission. Elle tient compte à cet effet de la durée de la mission, de la sécurité dans le secteur d’engagement ainsi que des conditions de vie et de travail sur le lieu d’affectation et des possibilités de formation pour les enfants. La possibilité d’un regroupement familial doit être expressément mentionnée dans le contrat de travail.[^31]
 
 <sup>2</sup> L’autorité compétente peut limiter le recrutement aux personnes de nationalité suisse si l’accomplissement de tâches impliquant l’exercice de la puissance publique l’exige.
 
@@ -135,9 +135,9 @@ La personne à engager doit remplir un questionnaire médical. Elle doit se fair
 
 <sup>1</sup> Les critères déterminants pour l’évaluation d’une fonction sont la formation requise, l’étendue des tâches ainsi que le niveau des exigences, des responsabilités et des risques inhérents à la fonction.
 
-<sup>2</sup> Le département compétent affecte chaque fonction à une classe de salaire. L’évaluation des fonctions de la classe de salaire 32 ou d’une classe supérieure est soumise à l’approbation du DFF.[^29]
+<sup>2</sup> Le département compétent affecte chaque fonction à une classe de salaire. L’évaluation des fonctions de la classe de salaire 32 ou d’une classe supérieure est soumise à l’approbation du DFF.[^32]
 
-<sup>3</sup> ...[^30]
+<sup>3</sup> ...[^33]
 
 <sup>4</sup> Les dispositions d’exécution sur les stagiaires du DFF sont applicables aux personnes qui sont engagées pour une durée déterminée et à des fins de formation.
 
@@ -151,9 +151,9 @@ La personne à engager doit remplir un questionnaire médical. Elle doit se fair
 
 ###### Art. 16 Augmentations de salaire
 
-<sup>1</sup> L’autorité compétente peut accorder à la personne engagée des augmentations de salaire si la durée d’engagement est d’au moins un an ou dès lors que la personne prend une fonction affectée à une classe de salaire supérieure.[^31]
+<sup>1</sup> L’autorité compétente peut accorder à la personne engagée des augmentations de salaire si la durée d’engagement est d’au moins un an ou dès lors que la personne prend une fonction affectée à une classe de salaire supérieure.[^34]
 
-<sup>2</sup> Les augmentations de salaire ne doivent pas dépasser la progression du salaire correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers[^32]. L’autorité compétente peut déroger à cette règle si la personne engagée assume une fonction affectée à une classe de salaire supérieure et que son salaire soit trop bas, compte tenu de la valeur de la fonction.[^33]
+<sup>2</sup> Les augmentations de salaire ne doivent pas dépasser la progression du salaire correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers[^35]. L’autorité compétente peut déroger à cette règle si la personne engagée assume une fonction affectée à une classe de salaire supérieure et que son salaire soit trop bas, compte tenu de la valeur de la fonction.[^36]
 
 <sup>3</sup> Pour les employés de la Confédération visés à l’art. 12, al. 2, une augmentation de salaire selon l’al. 2 n’est accordée que si l’engagement se prolonge au-delà de la nouvelle année. Elle prend effet au 1<sup>er</sup> janvier. L’accord du département auquel la personne est rattachée est réservé.
 
@@ -171,29 +171,29 @@ La personne à engager doit remplir un questionnaire médical. Elle doit se fair
 
 <sup>2</sup> Elle sert à dédommager la personne engagée des conditions d’engagement particulières telles que la disponibilité permanente, l’isolement, le climat et les privations et à compenser les coûts supplémentaires liés au séjour à l’étranger.
 
-<sup>3</sup> Le département compétent fixe, en coordination avec les autres départements, le montant de l’indemnité d’engagement. Celle-ci ne peut être supérieure à 900 francs par mois.[^34]
+<sup>3</sup> Le département compétent fixe, en coordination avec les autres départements, le montant de l’indemnité d’engagement. Celle-ci ne peut être supérieure à 900 francs par mois.[^37]
 
-<sup>4</sup> ...[^35]
+<sup>4</sup> ...[^38]
 
 ###### Art. 19 Indemnité de risques
 
 <sup>1</sup> Une indemnité de risques peut être allouée à titre de compensation des risques accrus pour la vie ou l’intégrité corporelle.
 
-<sup>2</sup> Le département compétent fixe, en coordination avec les autres départements, le montant de l’indemnité de risques. Celle-ci ne peut être supérieure à 900 francs par mois.[^36]
+<sup>2</sup> Le département compétent fixe, en coordination avec les autres départements, le montant de l’indemnité de risques. Celle-ci ne peut être supérieure à 900 francs par mois.[^39]
 
-<sup>3</sup> ...[^37]
+<sup>3</sup> ...[^40]
 
-###### Art. 20[^38] Indemnités versées par des tiers
+###### Art. 20[^41] Indemnités versées par des tiers
 
-Si un État, une organisation internationale ou des tiers versent des indemnités, l’autorité compétente doit en être immédiatement avisée. Ces indemnités sont imputées sur les primes et allocations versées en vertu de la présente ordonnance et des art. 44, 51 et 51*a* de l’OPers[^39].
+Si un État, une organisation internationale ou des tiers versent des indemnités, l’autorité compétente doit en être immédiatement avisée. Ces indemnités sont imputées sur les primes et allocations versées en vertu de la présente ordonnance et des art. 44, 51 et 51*a* de l’OPers[^42].
 
 ## Section 3 Prestations sociales
 
-###### Art. 21[^40] Caisse de pensions
+###### Art. 21[^43] Caisse de pensions
 
-<sup>1</sup> Pendant la durée des rapports de travail, la personne engagée est assurée auprès de la Caisse fédérale de pensions PUBLICA selon les dispositions du règlement de prévoyance du 15 juin 2007 pour les employés et les bénéficiaires de rente de la Caisse de prévoyance de la Confédération[^41].
+<sup>1</sup> Pendant la durée des rapports de travail, la personne engagée est assurée auprès de la Caisse fédérale de pensions PUBLICA selon les dispositions du règlement de prévoyance du 15 juin 2007 pour les employés et les bénéficiaires de rente de la Caisse de prévoyance de la Confédération[^44].
 
-<sup>2</sup> Si le salaire annuel déterminant d’une personne employée par la Confédération change, en raison de son engagement, le montant assuré est nouvellement fixé, indépendamment de la durée des rapports de travail.[^42]
+<sup>2</sup> Si le salaire annuel déterminant d’une personne employée par la Confédération change, en raison de son engagement, le montant assuré est nouvellement fixé, indépendamment de la durée des rapports de travail.[^45]
 
 <sup>3</sup> Si les rapports de travail sont limités à trois mois au maximum et que la personne engagée soit assurée auprès d’une autre institution de prévoyance, l’autorité compétente transfère les contributions de l’employeur à l’autre institution de prévoyance, pour autant que le règlement de celle-ci le permette, mais au maximum le montant qu’elle devrait verser à PUBLICA pour cette personne.
 
@@ -201,9 +201,9 @@ Si un État, une organisation internationale ou des tiers versent des indemnité
 
 ###### Art. 22 Assurances
 
-<sup>1</sup> La personne engagée est assurée contre la maladie, les accidents et l’invalidité conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire[^43].
+<sup>1</sup> La personne engagée est assurée contre la maladie, les accidents et l’invalidité conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire[^46].
 
-<sup>2</sup> Le DFAE coordonne, en accord avec l’AFF, les prestations complémentaires apropriées couvrant les frais médicaux, l’invalidité et le décès qui vont au-delà des prestations de l’assurance militaire.[^44]
+<sup>2</sup> Le DFAE coordonne, en accord avec l’AFF, les prestations complémentaires apropriées couvrant les frais médicaux, l’invalidité et le décès qui vont au-delà des prestations de l’assurance militaire.[^47]
 
 ## Section 4 Temps de travail, vacances, congés
 
@@ -218,7 +218,7 @@ Le temps de travail et le tableau de service sont fixés en fonction des besoins
 Le personnel a droit à:
 
 - a. six semaines de vacances par année civile jusqu’à l’année au cours de laquelle il atteint l’âge de 49 ans;
-- b. sept semaines de vacances par année civile à partir de l’année au cours de laquelle il atteint l’âge de 50 ans.[^45]
+- b. sept semaines de vacances par année civile à partir de l’année au cours de laquelle il atteint l’âge de 50 ans.[^48]
 
 <sup>2</sup> Les jours fériés locaux sont compensés par les 6 semaines de vacances par année. Les jours fériés officiels suisses qui tombent sur un jour ouvrable peuvent être compensés par du temps libre pour autant que les besoins du service le permettent.
 
@@ -239,35 +239,35 @@ Le personnel a droit à:
 L’autorité compétente prend en charge les frais du voyage de vacances direct suivants:
 
 - a. en principe: les frais de voyage entre le lieu d’affectation et le pays de domicile ou d’origine;
-- b. si le voyage n’a pas lieu vers le pays de domicile ou d’origine: au maximum les frais d’un vol direct jusqu’en Suisse.[^46]
+- b. si le voyage n’a pas lieu vers le pays de domicile ou d’origine: au maximum les frais d’un vol direct jusqu’en Suisse.[^49]
 
-<sup>4bis</sup> Dans tous les cas, les justificatifs pour les voyages de vacances visés à l’al. 4 doivent être présentés. Les prix de référence de la Centrale des voyages de la Confédération pour l’arrangement le plus avantageux en classe économique s’appliquent. L’art. 29, al. 3, est réservé.[^47]
+<sup>4bis</sup> Dans tous les cas, les justificatifs pour les voyages de vacances visés à l’al. 4 doivent être présentés. Les prix de référence de la Centrale des voyages de la Confédération pour l’arrangement le plus avantageux en classe économique s’appliquent. L’art. 29, al. 3, est réservé.[^50]
 
-<sup>5</sup> Les personnes accompagnantes et les enfants ont droit à un voyage de vacances payé par période de 12 mois d’engagement de la personne engagée à l’étranger, pour autant que le contrat de travail de cette dernière mentionne expressément le regroupement familial au lieu d’affectation. Les frais de voyage sont assumés dans les limites fixées aux al. 4 et 4<sup>bis</sup>.[^48]
+<sup>5</sup> Les personnes accompagnantes et les enfants ont droit à un voyage de vacances payé par période de 12 mois d’engagement de la personne engagée à l’étranger, pour autant que le contrat de travail de cette dernière mentionne expressément le regroupement familial au lieu d’affectation. Les frais de voyage sont assumés dans les limites fixées aux al. 4 et 4<sup>bis</sup>.[^51]
 
 <sup>6</sup> Si un autre État, une organisation internationale ou des tiers accordent un ou plusieurs voyages de vacances payés, le droit aux voyages de vacances payés est réduit en conséquence.
 
-<sup>7</sup> En lieu et place d’un voyage de vacances payé auquel a droit la personne engagée, l’autorité compétente peut prendre en charge les frais du voyage de visite d’une personne accompagnante ou d’un enfant au lieu d’affectation, pour autant que le contrat de travail mentionne expressément le regroupement familial au lieu d’affectation. Les frais de voyage sont assumés dans les limites fixées aux al. 4 et 4<sup>bis</sup>.[^49]
+<sup>7</sup> En lieu et place d’un voyage de vacances payé auquel a droit la personne engagée, l’autorité compétente peut prendre en charge les frais du voyage de visite d’une personne accompagnante ou d’un enfant au lieu d’affectation, pour autant que le contrat de travail mentionne expressément le regroupement familial au lieu d’affectation. Les frais de voyage sont assumés dans les limites fixées aux al. 4 et 4<sup>bis</sup>.[^52]
 
-###### Art. 26 Congés payés[^50]
+###### Art. 26 Congés payés[^53]
 
 La personne engagée a droit au maximum:
 
 - a. à 2 jours de travail à chaque fois pour faire et défaire ses bagages avant le début et à la fin de l’engagement;
-- b.[^51] à 1 jour de travail pour son mariage, mariage civil y compris, ou pour l’enregistrement de son partenariat;
-- c.[^52] à 10 jours de travail pour la naissance de son enfant (congé paternité) ou de l’enfant du partenaire enregistré; ce congé est à prendre en bloc ou séparément, durant les douze mois après la naissance d’un ou de plusieurs enfants;
-- d.[^53] à 3 jours de travail pour l’organisation des soins à donner à un membre de la famille tombé subitement gravement malade ou victime d’un accident (conjoint, partenaire enregistré, partenaire, enfant, père ou mère);
-- e.[^54] à 3 jours de travail en cas de décès d’un membre de la famille au sens de la let. d;
+- b.[^54] à 1 jour de travail pour son mariage, mariage civil y compris, ou pour l’enregistrement de son partenariat;
+- c.[^55] à 10 jours de travail pour la naissance de son enfant (congé paternité) ou de l’enfant du partenaire enregistré; ce congé est à prendre en bloc ou séparément, durant les douze mois après la naissance d’un ou de plusieurs enfants;
+- d.[^56] à 3 jours de travail pour l’organisation des soins à donner à un membre de la famille tombé subitement gravement malade ou victime d’un accident (conjoint, partenaire enregistré, partenaire, enfant, père ou mère);
+- e.[^57] à 3 jours de travail en cas de décès d’un membre de la famille au sens de la let. d;
 - f. à jusqu’à 1 jour de travail pour assister aux obsèques d’un autre parent ou d’un tiers;
 - g. au temps nécessaire pour se rendre à une convocation par les autorités, pour autant qu’il ne s’agisse pas d’une affaire privée;
-- h.[^55] au même nombre de jours de congé que celui qui est accordé par les organisations internationales et qui doit permettre au personnel de se reposer lorsque les conditions de travail sont particulièrement difficiles et astreignantes au lieu d’affectation;
-- i.[^56] au même nombre de jours de congé que celui qui est accordé par l’autorité compétente pour l’engagement dans les missions bilatérales et qui doit permettre au personnel de se reposer lorsque les conditions de travail sont particulièrement difficiles et astreignantes au lieu d’affectation.
+- h.[^58] au même nombre de jours de congé que celui qui est accordé par les organisations internationales et qui doit permettre au personnel de se reposer lorsque les conditions de travail sont particulièrement difficiles et astreignantes au lieu d’affectation;
+- i.[^59] au même nombre de jours de congé que celui qui est accordé par l’autorité compétente pour l’engagement dans les missions bilatérales et qui doit permettre au personnel de se reposer lorsque les conditions de travail sont particulièrement difficiles et astreignantes au lieu d’affectation.
 
-###### Art. 27 Voyages en rapport avec les congés payés[^57]
+###### Art. 27 Voyages en rapport avec les congés payés[^60]
 
 <sup>1</sup> L’autorité compétente peut prendre en charge les frais de voyage de la personne engagée dans les cas prévus à l’art. 26, let. c à e et g. Dans la mesure où le contrat de travail mentionne expressément le regroupement familial au lieu d’affectation, les frais de voyage dûment attestés de la personne accompagnante et des enfants peuvent être remboursés.
 
-<sup>2</sup> L’autorité compétente peut, en cas de congé de la personne engagée visé à l’art. 26, let. h et i, lui rembourser les frais de voyage vers un lieu de repos qu’elle, l’autorité, a choisi.[^58]
+<sup>2</sup> L’autorité compétente peut, en cas de congé de la personne engagée visé à l’art. 26, let. h et i, lui rembourser les frais de voyage vers un lieu de repos qu’elle, l’autorité, a choisi.[^61]
 
 <sup>3</sup> Pour le calcul des frais de voyage, l’art. 25, al. 4, est applicable par analogie.
 
@@ -277,17 +277,17 @@ La personne engagée a droit au maximum:
 
 <sup>1</sup> L’autorité compétente désigne l’équipement que la Confédération met à la disposition de la personne engagée.
 
-<sup>2</sup> Elle en organise le transport et prend en charge les frais effectifs selon l’annexe.[^59]
+<sup>2</sup> Elle en organise le transport et prend en charge les frais effectifs selon l’annexe.[^62]
 
 ###### Art. 29 Frais de voyage
 
-<sup>1</sup> L’autorité compétente assume les frais des trajets d’aller et de retour directs. Pour autant que le contrat de travail mentionne expressément le regroupement familial au lieu d’affectation, elle assume également les frais de voyage dûment attestés de la personne accompagnante et des enfants. Ces frais sont calculés conformément aux art. 45, 46 et 47, al. 1 et 2, de l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)[^60].[^61]
+<sup>1</sup> L’autorité compétente assume les frais des trajets d’aller et de retour directs. Pour autant que le contrat de travail mentionne expressément le regroupement familial au lieu d’affectation, elle assume également les frais de voyage dûment attestés de la personne accompagnante et des enfants. Ces frais sont calculés conformément aux art. 45, 46 et 47, al. 1 et 2, de l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)[^63].[^64]
 
 <sup>2</sup> Si les frais effectifs, y compris les nuitées et les repas, d’un voyage effectué, avec autorisation, en véhicule privé sont supérieurs à ceux d’un vol direct, l’autorité compétente rembourse au maximum le prix du billet d’avion conformément à l’al. 1.
 
 <sup>3</sup> L’autorité compétente n’assume pas les frais de voyage s’il existe une possibilité de transport gratuit.
 
-###### Art. 30[^62] Frais de transport des effets personnels
+###### Art. 30[^65] Frais de transport des effets personnels
 
 <sup>1</sup> Les effets personnels peuvent, selon la durée de l’engagement et les conditions locales, être transportés comme bagages accompagnés, excédent de bagages ou fret. Ils englobent tant le matériel personnel réservé à la formation et à l’engagement, remis par l’autorité compétente, que les biens privés.
 
@@ -303,19 +303,19 @@ La personne engagée a droit au maximum:
 
 <sup>2</sup> Les frais d’hébergement dans un hôtel ne sont payés que durant les 60 premiers jours de l’engagement. Il peut être dérogé à ce principe pour des raisons de sécurité ou lorsque les circonstances l’exigent.
 
-<sup>3</sup> L’autorité compétente peut verser une indemnité journalière pour les repas qui corresponde aux prix locaux en usage. Celle-ci est réduite à partir du 61<sup>e</sup> jour d’engagement.[^63]
+<sup>3</sup> L’autorité compétente peut verser une indemnité journalière pour les repas qui corresponde aux prix locaux en usage. Celle-ci est réduite à partir du 61<sup>e</sup> jour d’engagement.[^66]
 
 <sup>4</sup> Elle rembourse partiellement ou ne rembourse pas du tout les frais d’hébergement et de repas lorsque la personne engagée transfère son domicile au lieu d’affectation.
 
-###### Art. 32[^64] Frais des voyages de service
+###### Art. 32[^67] Frais des voyages de service
 
 Le remboursement des frais des voyages de service du personnel qui ont été ordonnés est régi par les art. 29 et 30, al. 1 et 2.
 
 ###### Art. 33 Frais de formation des enfants
 
-- [tab] <sup>1</sup> L’autorité compétente assume les frais effectifs de la formation des enfants jusqu’à un montant maximal de 24 000 francs par année et par enfant à condition que le contrat de travail mentionne expressément le regroupement familial et qu’une allocation familiale selon l’art. 51 OPers[^65] soit versée.[^66]
+<sup>1</sup> L’autorité compétente assume les frais effectifs de la formation des enfants jusqu’à un montant maximal de 24 000 francs par année et par enfant à condition que le contrat de travail mentionne expressément le regroupement familial et qu’une allocation familiale selon l’art. 51 OPers[^68] soit versée.[^69]
 
-<sup>2</sup> Les art. 128 et 129 de l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération (OPers-DFAE)[^67] sont applicables par analogie.
+<sup>2</sup> Les art. 128 et 129 de l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération (OPers-DFAE)[^70] sont applicables par analogie.
 
 ###### Art. 34 Frais accessoires
 
@@ -325,9 +325,9 @@ L’autorité compétente peut rembourser les frais accessoires jusqu’à un mo
 
 <sup>1</sup> Si, lors d’un engagement, des effets personnels sont endommagés, volés ou perdus sans qu’il y ait faute de la personne engagée, une indemnité de 5000 francs au maximum peut lui être accordée dans la mesure où le dommage n’est pas couvert par l’assurance militaire, une assurance privée, ni une tiers personne responsable.
 
-<sup>2</sup> ...[^68]
+<sup>2</sup> ...[^71]
 
-<sup>3</sup> L’autorité compétente peut, sur demande, verser aux indépendants une indemnité pour les frais de bureaux ou de cabinet qui continuent à courir pendant leur engagement s’ils sont dûment attestés. Elle en fixe, dans le cas d’espèce, le montant mensuel. Celui-ci ne peut être supérieur à 6000 francs et n’est versé que pendant une année.[^69]
+<sup>3</sup> L’autorité compétente peut, sur demande, verser aux indépendants une indemnité pour les frais de bureaux ou de cabinet qui continuent à courir pendant leur engagement s’ils sont dûment attestés. Elle en fixe, dans le cas d’espèce, le montant mensuel. Celui-ci ne peut être supérieur à 6000 francs et n’est versé que pendant une année.[^72]
 
 ###### Art. 36 Dédommagements de tiers
 
@@ -337,7 +337,7 @@ Si un autre État, une organisation internationale ou des tiers prennent en char
 
 ###### Art. 37 Responsabilité
 
-La responsabilité découlant d’un dommage et la responsabilité pénale sont régies, pour le personnel engagé dans des actions militaires, par la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire et par le code pénal militaire du 13 juin 1927[^70]; pour tous les autres engagements, elles sont régies par la loi du 14 mars 1958 sur la responsabilité[^71].
+La responsabilité découlant d’un dommage et la responsabilité pénale sont régies, pour le personnel engagé dans des actions militaires, par la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire et par le code pénal militaire du 13 juin 1927[^73]; pour tous les autres engagements, elles sont régies par la loi du 14 mars 1958 sur la responsabilité[^74].
 
 ###### Art. 38 Secret de fonction
 
@@ -345,7 +345,7 @@ La responsabilité découlant d’un dommage et la responsabilité pénale sont 
 
 <sup>2</sup> Le contrat de travail doit attirer l’attention des personnes engagées sur les conséquences pénales et disciplinaires d’une violation du secret de fonction.
 
-###### Art. 39[^72]
+###### Art. 39[^75]
 
 # Chapitre 6 Dispositions finales
 
@@ -355,13 +355,13 @@ Les départements compétents édictent les dispositions d’exécution dans leu
 
 ###### Art. 41 Abrogation du droit en vigueur
 
-L’ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions de maintien de la paix et de bons offices[^73] est abrogée.
+L’ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions de maintien de la paix et de bons offices[^76] est abrogée.
 
 ###### Art. 42 Modification du droit en vigueur
 
-...[^74]
+...[^77]
 
-###### Art. 43[^75]
+###### Art. 43[^78]
 
 ###### Art. 44 Entrée en vigueur
 
@@ -397,8 +397,7 @@ Annexe 1
 - ** Il est possible de faire valoir le droit au transport pour le pays d’origine ou le pays de domicile; une répartition n’est pas envisageable.
 - *** C’est la durée effective de l’engagement à l’étranger et non la durée des rapports de travail qui est prise en compte pour le calcul du droit au fret.
 - **** Un conteneur de 20 pieds maximum par famille.
-
-***** Transportés dans le conteneur de 20 pieds de la famille.
+- ***** Transportés dans le conteneur de 20 pieds de la famille.
 
 Annexe 2
 
@@ -416,64 +415,67 @@ Annexe 2
 [^12]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 15 juil. 2010 (RO 2010 2945).
 [^13]: Abrogée par le ch. I de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 2010 2945).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 15 juil. 2010 (RO 2010 2945).
-[^16]: RS 974.01
-[^17]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^19]: Abrogée par le ch. I de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 2010 2945).
-[^20]: Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 15 juil. 2010 (RO 2010 2945).
+[^18]: La désignation de l’unité administrative a été adaptée au 1er janv. 2021 en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^19]: RS 974.01
+[^20]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^23]: Nouvelle teneur selon le ch. II 1 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^24]: RS 512.21
-[^25]: Abrogé par le ch. II 3 de l’annexe 8 à l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, avec effet au 1er janv. 2018 (RO 2017 7271).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^27]: Health & Medical Service (HMS)
-[^28]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2021 (RO 2020 3717).
-[^30]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
+[^22]: Abrogée par le ch. I de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 2010 2945).
+[^23]: Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^26]: Nouvelle teneur selon le ch. II 1 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^27]: RS 512.21
+[^28]: Abrogé par le ch. II 3 de l’annexe 8 à l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, avec effet au 1er janv. 2018 (RO 2017 7271).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^30]: Health & Medical Service (HMS)
 [^31]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^32]: RS 172.220.111.3
-[^33]: Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2021 (RO 2020 3717).
+[^33]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^35]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^37]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^39]: RS 172.220.111.3
-[^40]: Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le 1er juil. 2008 (RO 2008 2181).
-[^41]: RS 172.220.141.1.
-[^42]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^43]: RS 833.1
-[^44]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^35]: RS 172.220.111.3
+[^36]: Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^38]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^40]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^42]: RS 172.220.111.3
+[^43]: Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le 1er juil. 2008 (RO 2008 2181).
+[^44]: RS 172.220.141.1.
 [^45]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^47]: Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^46]: RS 833.1
+[^47]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^50]: Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^54]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^55]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^56]: Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^57]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^58]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^60]: RS 172.220.111.31
+[^59]: Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
 [^62]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^63]: RS 172.220.111.31
 [^64]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^65]: RS 172.220.111.3
-[^66]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1631).
-[^67]: RS 172.220.111.343.3
-[^68]: Abrogé par le ch. III 2 de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4507).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
-[^70]: RS 321.0
-[^71]: RS 170.32
-[^72]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
-[^73]: [RO 1996 1343, 1999 2449, 2001 121]
-[^74]: Les mod. peuvent être consultées au RO 2005 5607.
+[^65]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^68]: RS 172.220.111.3
+[^69]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1631).
+[^70]: RS 172.220.111.343.3
+[^71]: Abrogé par le ch. III 2 de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4507).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3717).
+[^73]: RS 321.0
+[^74]: RS 170.32
 [^75]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
+[^76]: [RO 1996 1343, 1999 2449, 2001 121]
+[^77]: Les mod. peuvent être consultées au RO 2005 5607.
+[^78]: Abrogé par le ch. I de l’O du 26 août 2020, avec effet au 1er oct. 2020 (RO 2020 3717).
