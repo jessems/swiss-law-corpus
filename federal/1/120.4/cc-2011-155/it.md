@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-155-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-155-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui controlli di sicurezza relativi alle persone
 
 (OCSP)
 
-del 4 marzo 2011 (Stato 1° gennaio 2021)
+del 4 marzo 2011 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -515,7 +515,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 | Ufficio federale di giustizia |  |
 | In generale | Vicedirettori Capo dell’informazione Aggiunti di direzione Traduttori |
 | Ambito direzionale Assistenza giudiziaria internazionale | Responsabile dell’ambito direzionale e vice Capisettore e vice Collaboratori scientifici (giuristi) Impiegati specialisti |
-| Segreteria di Stato della migrazione**[^35]** |  |
+| Segreteria di Stato della migrazione[^35] |  |
 | In generale | Capi degli ambiti direzionali e sostCapo dello Stato maggiore della direzione e sost Capo Informazione e comunicazione e sost Capidivisione e sost |
 |  | Collaboratori che hanno accesso a informazioni e materiale a partire dal livello di classificazione CONFIDENZIALE oppure alle zone protette 2 o alle zone protette di livello superiore di impianti militari Aggiunti dei capi degli ambiti direzionali Assistenti dei membri della direzione Aggiunti dei capidivisione Assistenti dei capidivisione Addetti per la migrazione |
 | Servizi linguistici | Tutte |
@@ -583,7 +583,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 | Ufficio federale del personale | Capo Basi e sistemi Capo e sost. Gestione delle indennità Esperto Gestione delle indennità Capo e collaboratori Servizio giuridico Sost. capo Gestione del personale e controlling Capo e sost. Stato maggiore e comunicazione Assistente della direzione Capo Centro servizi Capo Posta e registrazione |
 | Amministrazione federale delle finanze | Tutte, eccettuati i collaboratori dell’Ufficio centrale di compensazione |
 | Amministrazione federale delle contribuzioni | Capodivisione principale e sost. Capodivisione Capo e sost. Politica fiscale Capo e collaboratori Stato maggiore di direzione che hanno accesso ad affari confidenziali del Consiglio federale Collaboratori Divisione degli affari internazionali (esclusa la segreteria) Capo e sost. Stato maggiore Legislazione Capo Personale e organizzazione Capo Finanze e uscite Capo e collaboratori Ispettorato delle finanze Capo e collaboratori Acquisto di prestazioni informatica Capo e sost. Tassa d’esenzione dall’obbligo militare |
-| Amministrazione federale delle dogane | Personale civile per impieghi internazionali Coordinatori Learning Management System Personale addetto al rilascio di certificati elettronici Capo Acquisti I e Acquisti IV Collaboratori Ufficio centrale antifrode doganale Collaboratori sezione Veicoli e tasse sul traffico stradale Collaboratori Sezione antifrode doganale Collaboratori team MOBE con accesso a RIPOL Collaboratori uffici doganali aeroportuali con accesso a RIPOL Collaboratori con accesso a sistemi classificati |
+| Ufficio federale della dogana e della sicurezza dei confini[^36] | Personale civile per impieghi internazionali Coordinatori Learning Management System Personale addetto al rilascio di certificati elettronici Capo Acquisti I e Acquisti IV Collaboratori Ufficio centrale antifrode doganale Collaboratori sezione Veicoli e tasse sul traffico stradale Collaboratori Sezione antifrode doganale Collaboratori team MOBE con accesso a RIPOL Collaboratori uffici doganali aeroportuali con accesso a RIPOL Collaboratori con accesso a sistemi classificati |
 | Corpo delle guardie di confine | Tutte |
 | Ufficio federale dell’informatica e della telecomunicazione | Tutte |
 | Ufficio federale delle costruzioni e della logistica | Tutte |
@@ -594,7 +594,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 
 | Unità amministrative | Funzioni |
 |---|---|
-| SG-DEFR | Capo del servizio diritto e sicurezza …[^36] Responsabile dossier affari del Consiglio federale Capo della cancelleria Amministratore di sistema Information Service Center ISCeco |
+| SG-DEFR | Capo del servizio diritto e sicurezza …[^37] Responsabile dossier affari del Consiglio federale Capo della cancelleria Amministratore di sistema Information Service Center ISCeco |
 | Segreteria di Stato dell’economia | Capo Direzione del lavoro Capo Direzione economia esterna Capo Relazioni economiche bilaterali |
 |  | Capo Strategia e coordinazione – Relazioni economiche bilaterali |
 |  | Caposettore Politica dei controlli all’esportazione Caposettore Sanzioni |
@@ -626,7 +626,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 | Ispettorato federale degli oleo- e gasdotti | Tutte |
 | Ispettorato federale della sicurezza nucleare | Tutte |
 
-## 3. Funzioni in seno ai Servizi del Parlamento<sup>[^37]</sup>
+## 3. Funzioni in seno ai Servizi del Parlamento<sup>[^38]</sup>
 
 | Unità amministrative | Funzioni |
 |---|---|
@@ -648,15 +648,15 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 | Integrazione informatica e progetti | Tutte |
 | Apprendisti | Tutte |
 
-## 4. Funzioni in seno al Tribunale penale federale<sup>[^38]</sup>
+## 4. Funzioni in seno al Tribunale penale federale<sup>[^39]</sup>
 
 Tutte, eccettuati i giudici
 
 ## 4a. Funzioni in seno al Tribunale amministrativo federale
 
-Collaboratori che concorrono alla procedura di autorizzazione secondo l’articolo 36*b* della legge del 17 giugno 2005<sup>[^39]</sup> sul Tribunale amministrativo federale o assicurano il funzionamento e la manutenzione di mezzi informatici classificati<sup>[^40]</sup>.
+Collaboratori che concorrono alla procedura di autorizzazione secondo l’articolo 36*b* della legge del 17 giugno 2005<sup>[^40]</sup> sul Tribunale amministrativo federale o assicurano il funzionamento e la manutenzione di mezzi informatici classificati<sup>[^41]</sup>.
 
-## 5. Funzioni in seno al Ministero pubblico della Confederazione[^41]
+## 5. Funzioni in seno al Ministero pubblico della Confederazione[^42]
 
 Tutte, eccettuato il procuratore generale della Confederazione e il sostituto procuratore generale della Confederazione
 
@@ -745,7 +745,7 @@ Allegato 2
 
 ## 11. Giustizia militare (GM)
 
-| Formazioni | Funzioni<sup>[^42]</sup> |
+| Formazioni | Funzioni<sup>[^43]</sup> |
 |---|---|
 | SM UUC | Tutte |
 | TMC | Tutte |
@@ -782,11 +782,11 @@ Allegato 3
 
 # Modifica del diritto vigente
 
-...[^43]
+...[^44]
 
 [^1]: RS 120
 [^2]: RS 510.10
-[^3]: L’art. 113 cpv. 1 lett. d LM è stato modificato dalla LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° luglio 2016 (RU 2016 1831; FF 2014 277). Vedi ora: art. 113 cpv. 4 lett. d LM.
+[^3]: L’art. 113 cpv. 1 lett. d LM è stato modificato dalla LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277). Vedi ora: art. 113 cpv. 4 lett. d LM.
 [^4]: RS 510.411
 [^5]: [RU 2007 6801, 2008 547, 2009 3547, 2010 6099, 2018 1391 art. 22]. Vedi ora l’O del DDPS del 26 mar. 2018 sugli acquisti, l’utilizzazione e la messa fuori servizio di materiale (RS 514.20).
 [^6]: RS 510.518.1
@@ -819,11 +819,12 @@ Allegato 3
 [^33]: Nuovo testo giusta l’all. 4 n. II 1 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
 [^34]: [RU 2002 377, 2005 4571, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all. n. 2, 2009 6937 all. 4 n. II 2]
 [^35]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^36]: L’Organo d’esecuzione del servizio civile è stato soppresso in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
-[^37]: Elenco secondo comunicazione dei Servizi del Parlamento.
-[^38]: Elenco secondo comunicazione del Tribunale penale federale.
-[^39]: RS 173.32
-[^40]: Elenco secondo comunicazione del Tribunale amministrativo federale.
-[^41]: Elenco secondo comunicazione del Ministero pubblico della Confederazione.
-[^42]: «Giudice della truppa» non è una funzione della giustizia militare.
-[^43]: Le mod. possono essere consultate alla RU 2011 1031.
+[^36]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 598).
+[^37]: L’Organo d’esecuzione del servizio civile è stato soppresso in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
+[^38]: Elenco secondo comunicazione dei Servizi del Parlamento.
+[^39]: Elenco secondo comunicazione del Tribunale penale federale.
+[^40]: RS 173.32
+[^41]: Elenco secondo comunicazione del Tribunale amministrativo federale.
+[^42]: Elenco secondo comunicazione del Ministero pubblico della Confederazione.
+[^43]: «Giudice della truppa» non è una funzione della giustizia militare.
+[^44]: Le mod. possono essere consultate alla RU 2011 1031.

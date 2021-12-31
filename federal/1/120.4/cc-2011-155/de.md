@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2011-155-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-155-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Personensicherheitsprüfungen
 
 (PSPV)
 
-vom 4. März 2011 (Stand am 1. Januar 2021)
+vom 4. März 2011 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -48,7 +48,7 @@ In dieser Verordnung bedeuten:
 
 <sup>3</sup> Die Fachstelle PSP VBS erhebt für die Fachstelle PSP BK die Daten nach Artikel 20 Absatz 2 Buchstaben a–d BWIS. Zur Verifizierung der für die Personensicherheitsprüfung notwendigen Daten hat die Fachstelle PSP BK über ein Abrufverfahren direkt Zugriff auf die Register und Datenbanken nach Artikel 19 Absatz 1. Sie kann diesbezüglich auch direkt an die Sicherheitsbehörden des Bundes und der Kantone gelangen.
 
-<sup>4</sup> ...[^7]
+<sup>4</sup> …[^7]
 
 # 2. Kapitel: Durchführung der Personensicherheitsprüfung
 
@@ -516,7 +516,7 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 | Bundesamt für Justiz |  |
 | Generell | Vizedirektorinnen/Vizedirektoren Informationschef/in Adjunktinnen/Adjunkte Direktion Übersetzer/innen |
 | Direktionsbereich Internationale Rechtshilfe | Chef/in Direktionsbereich und Stv. Chef/in Fachbereiche und Stv. Wissenschaftliche Mitarbeiter/innen (Juristinnen/Juristen) Fachangestellte |
-| Staatssekretariat für Migration**[^34]** |  |
+| Staatssekretariat für Migration[^34] |  |
 | Generell | Leiter/innen der Direktionsbereiche und Stv. Chef/in Stab der Amtsleitung und Stv. Chef/in Information und Kommunikation und Stv. Abteilungschefinnen/Abteilungschefs und Stv. Mitarbeiter/innen mit Zugang zu Informationen und Material ab Klassifizierungsstufe VERTRAULICH oder zu militärischen Anlagen ab Schutzzone 2 Adjunktinnen/Adjunkte der Direktionsbereichsleiter/innen Assistentinnen/Assistenten der Direktionsmitglieder Adjunktinnen/Adjunkte der Abteilungschefinnen/Abteilungschefs Assistentinnen/Assistenten der Abteilungschefinnen/Abteilungschefs Migrationsattachés |
 | Sprachdienste | sämtliche |
 | Dienst Personal | sämtliche |
@@ -583,7 +583,7 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 | Eidgenössisches Personalamt | Leiter/in Grundlagen und Systeme Leiter/in Vergütungsmanagement und Stv. Experte/Expertin Vergütungsmanagement Leiter/in und Mitarbeiter/innen Rechtsdienst Stv. Leiter Personalwirtschaft und Controlling Leiter/in Stab und Kommunikation und Stv. Direktionsassistent/in Leiter/in Servicecenter Leiter/in Post und Registratur |
 | Eidgenössische Finanzverwaltung | sämtliche, ausgenommen Mitarbeiter/innen der Zentralen Ausgleichstelle |
 | Eidgenössische Steuerverwaltung | Hauptabteilungschef/in und Stv. Abteilungschef/in Leiter/in Steuerpolitik und Stv. Leiter/in und Mitarbeiter/innen Direktionsstab mit Zugang zu vertraulichen Bundesratsgeschäften Mitarbeiter/innen Abteilung für Internationales (ausgenommen Sekretariat) Leiter/in Stabstelle Gesetzgebung und Stv. Leiter/in Personal und Organisation Leiter/in Finanzen und Ausgaben Leiter/in und Mitarbeiter/innen Finanzinspektorat Leiter/in und Mitarbeiter/innen Leistungsbezug Informatik Leiter/in Wehrpflichtersatzabgabe und Stv. |
-| Eidgenössische Zollverwaltung | ziviles Personal für internationale Einsätze Koordinatoren Learning Management System Aussteller/innen von elektronischen Zertifikaten Leiter/in Beschaffung, Einkauf I und Einkauf IV Mitarbeiter/innen Sektion Zentralstelle Zollfahndung Mitarbeiter/innen Sektion Fahrzeuge und Strassenverkehrsabgaben Mitarbeiter/innen Zollfahndung Mitarbeiter/innen MOBE-Teams mit Zugriff auf Ripol Mitarbeiter/innen Flughafenzollämter mit Zugriff auf Ripol Mitarbeiter/innen mit Zugriff auf klassifizierte Systeme |
+| Bundesamt für Zoll und <br>Grenzsicherheit[^35] | ziviles Personal für internationale Einsätze Koordinatoren Learning Management System Aussteller/innen von elektronischen Zertifikaten Leiter/in Beschaffung, Einkauf I und Einkauf IV Mitarbeiter/innen Sektion Zentralstelle Zollfahndung Mitarbeiter/innen Sektion Fahrzeuge und Strassenverkehrsabgaben Mitarbeiter/innen Zollfahndung Mitarbeiter/innen MOBE-Teams mit Zugriff auf Ripol Mitarbeiter/innen Flughafenzollämter mit Zugriff auf Ripol Mitarbeiter/innen mit Zugriff auf klassifizierte Systeme |
 | Grenzwachtkorps | sämtliche |
 | Bundesamt für Informatik<br>und Telekommunikation | sämtliche |
 | Bundesamt für Bauten und Logistik | sämtliche |
@@ -595,7 +595,7 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 
 | Verwaltungseinheiten | Funktionen |
 |---|---|
-| GS-WBF | Leiter/in Dienst Recht und Sicherheit ...[^35] Verantwortliche/r für Dossier Bundesratsgeschäfte Leiter/in Kanzlei Systemadministrator/in Information Service Center ISCeco |
+| GS-WBF | Leiter/in Dienst Recht und Sicherheit …[^36] Verantwortliche/r für Dossier Bundesratsgeschäfte Leiter/in Kanzlei Systemadministrator/in Information Service Center ISCeco |
 | Staatssekretariat <br>für Wirtschaft | Leiter/in Direktion Arbeit Leiter/in Direktion für Aussenwirtschaft Leiter/in Bilaterale Wirtschaftsbeziehungen Leiter/in Strategie und Koordination Bilaterale Wirtschaftsbeziehungen Leiter/in Ressort Exportkontrollpolitik Leiter/in Ressort Sanktionen Leiter/in Ressort Exportkontrollen/Industrieprodukte Leiter/in Ressort Exportkontrollen/Kriegsmaterial Leiter/in Ressort Amerika Leiter/in Ressort Mittlerer Osten und Afrika Leiter/in Ressort Asien/Ozeanien Leiter/in Ressort Europa/Zentralasien |
 | Bundesamt für wirtschaftliche Landesversorgung | sämtliche |
 | ETH-Bereich | Präsident/in des ETH-Rates |
@@ -618,11 +618,11 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 | Sektion Nichtionisierende Strahlung | Sektionschef/in und wissenschaftliche Mitarbeiter/innen |
 | **Bundesamt für Zivilluftfahrt** | Mitarbeiter/innen für Security-Fragen Leiter/in Luftfahrtentwicklung Leiter/in Sicherheit Infrastruktur Mitarbeiter/innen, die im Rahmen ihrer Aufsichtstätigkeit militärische Anlagen betreten müssen |
 | **Bundesamt für Strassen** | Mitarbeiter/innen mit Zugang zu Informationen und Material ab Klassifizierungsstufe VERTRAULICH oder zu militärischen Anlagen ab Schutzzone 2 |
-| **Bundesamt für<br>Kommunikation** | Leiter/in Frequenzmanagement (FM) Mitarbeiter/innen Frequenzplanung (FP) Mitarbeiter/innen Frequenzzuteilung (FZ) Mitarbeiter/innen Grundlagen Funk (GF) Mitarbeiter/innen Radiomonitoring (RM) Leiter/in Telecomdienste (TC) Mitarbeiter/innen Festnetzdienste und Grundversorgung (FG) Leiter/in Radio und Fernsehen (RTV) Rechtsberater/in des Direktors |
-| **Eidgenössisches** **Rohrleitun****g****s****inspektorat** | sämtliche |
+| **Bundesamt für****<br>Kommunikation** | Leiter/in Frequenzmanagement (FM) Mitarbeiter/innen Frequenzplanung (FP) Mitarbeiter/innen Frequenzzuteilung (FZ) Mitarbeiter/innen Grundlagen Funk (GF) Mitarbeiter/innen Radiomonitoring (RM) Leiter/in Telecomdienste (TC) Mitarbeiter/innen Festnetzdienste und Grundversorgung (FG) Leiter/in Radio und Fernsehen (RTV) Rechtsberater/in des Direktors |
+| **Eidgenössisches** **Rohrleitungs****inspektorat** | sämtliche |
 | **Eidgenössisches** **Nuklear****sicherheitsinspektorat** | sämtliche |
 
-## 3. Funktionen innerhalb der Parlamentsdienste[^36]
+## 3. Funktionen innerhalb der Parlamentsdienste[^37]
 
 | Verwaltungseinheiten | Funktionen |
 |---|---|
@@ -644,15 +644,15 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 | Projekt und Integrationsmanagement | sämtliche |
 | Lernende | sämtliche |
 
-## 4. Funktionen innerhalb des Bundesstrafgerichts[^37]
+## 4. Funktionen innerhalb des Bundesstrafgerichts[^38]
 
 Sämtliche, ausgenommen Richter/innen
 
 ## 4a. Funktionen innerhalb des Bundesverwaltungsgerichts
 
-Mitarbeiter/innen, die am Genehmigungsverfahren nach Artikel 36*b* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005<sup>[^38]</sup> mitwirken oder die den Betrieb und die Wartung der klassifizierten Informatikmittel sicherstellen.<sup>[^39]</sup>
+Mitarbeiter/innen, die am Genehmigungsverfahren nach Artikel 36*b* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005<sup>[^39]</sup> mitwirken oder die den Betrieb und die Wartung der klassifizierten Informatikmittel sicherstellen.<sup>[^40]</sup>
 
-## 5. Funktionen innerhalb der Bundesanwaltschaft[^40]
+## 5. Funktionen innerhalb der Bundesanwaltschaft[^41]
 
 Sämtliche, ausgenommen Bundesanwältin/Bundesanwalt und stellvertretende Bundesanwältin/stellvertretender Bundesanwalt
 
@@ -741,7 +741,7 @@ Anhang 2
 
 ## 11. Militärjustiz (MJ)
 
-| Formationen | Funktionen<sup>[^41]</sup> |
+| Formationen | Funktionen<sup>[^42]</sup> |
 |---|---|
 | [tab]Stab OA | sämtliche |
 | [tab]MKG | sämtliche |
@@ -778,7 +778,7 @@ Anhang 3
 
 # Änderung bisherigen Rechts
 
-...[^42]
+…[^43]
 
 [^1]: SR 120
 [^2]: SR 510.10
@@ -814,11 +814,12 @@ Anhang 3
 [^32]: Fassung gemäss Anhang 4 Ziff. II 1 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 [^33]: [AS 2002 377, 2005 4571, 2006 4177 Art. 13 4705 Ziff. II 1, 2008 4943 Ziff. I 3 5747 Anhang Ziff. 2, 2009 6937 Anhang 4 Ziff. II 2]
 [^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikatonsverordnung vom 17. Nov. 2014 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
-[^35]: Die Vollzugsstelle für den Zivildienst existiert nicht mehr. Die Streichung wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 vorgenommen.
-[^36]: Liste gemäss Meldung der Parlamentsdienste.
-[^37]: Liste gemäss Meldung des Bundesstrafgerichts.
-[^38]: SR 173.32
-[^39]: Liste gemäss Meldung des Bundesverwaltungsgerichts.
-[^40]: Liste gemäss Meldung der Bundesanwaltschaft.
-[^41]: Truppenrichter/in ist keine Funktion der Militärjustiz.
-[^42]: Die Änderungen können unter AS 2011 1031 konsultiert werden.
+[^35]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^36]: Die Vollzugsstelle für den Zivildienst existiert nicht mehr. Die Streichung wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 vorgenommen.
+[^37]: Liste gemäss Meldung der Parlamentsdienste.
+[^38]: Liste gemäss Meldung des Bundesstrafgerichts.
+[^39]: SR 173.32
+[^40]: Liste gemäss Meldung des Bundesverwaltungsgerichts.
+[^41]: Liste gemäss Meldung der Bundesanwaltschaft.
+[^42]: Truppenrichter/in ist keine Funktion der Militärjustiz.
+[^43]: Die Änderungen können unter AS 2011 1031 konsultiert werden.

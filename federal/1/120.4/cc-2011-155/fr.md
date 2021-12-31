@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-155-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-155-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les contrôles de sécurité relatifs aux personnes
 
 (OCSP)
 
-du 4 mars 2011 (Etat le 1<sup>er</sup> janvier 2021)
+du 4 mars 2011 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -525,7 +525,7 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 | Office fédéral de la justice |  |
 | En général | Vice-directeurs Chef de l’information Adjoints à la direction Traducteurs |
 | Division de l’entraide judiciaire internationale | Chef de division et suppl. Chef des domaines spécialisés et suppl. Collaborateurs scientifiques (juristes) Spécialistes |
-| Secrétariat d’État aux migrations**[^35]** |  |
+| Secrétariat d’État aux migrations[^35] |  |
 | En général | Responsables des domaines de direction et suppl. Chef État-major Conduite de l’office et suppl. Chef Information et communication et suppl. Chefs de division et suppl. Collaborateurs ayant accès à des informations et du matériel à partir de l’échelon de classification CONFIDENTIEL ou à des installations militaires des zones protégées 2 ou plus Adjoints des responsables des domaines de direction Assistants des membres de la direction Adjoints des chefs de division Assistants des chefs de division Attachés de migration |
 | Services linguistiques | toutes |
 | Service du personnel | toutes |
@@ -572,7 +572,7 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 | Office fédéral du personnel | Responsable Bases et systèmes Responsable de la gestion des indemnités et suppl. Experts en gestion des indemnités Responsable et collaborateurs Service juridique Responsable suppl. Gestion du personnel et controlling Chef État-major et communication et suppl. Assistant de direction Responsable Servicecenter Responsable du courrier et de l’enregistrement |
 | Administration fédérale des finances | toutes, à l’exception des fonctions assumées par les collaborateurs de la Centrale de compensation |
 | Administration fédérale des contributions | Chef de division principale et suppl. Chef de division Responsable Politique fiscale et suppl. Responsable et collaborateurs État-major de direction ayant accès à des affaires confidentielles du Conseil fédéral Collaborateurs Division des affaires internationales (sauf secrétariat) Responsable Service d’état-major Législation et suppl. Responsable Personnel et organisation Responsable des finances et des dépenses Responsable et collaborateurs de l’inspectorat des finances Responsable et collaborateurs Coordination informatique Responsable Taxe d’exemption de l’obligation de servir et suppl. |
-| Administration fédérale des douanes | Personnel civil pour les engagements internationaux Coordonnateurs Learning Management System Émetteurs de certificats électroniques Responsable Acquisitions, achats I et achats IV Collaborateurs Office central antifraude douanière Collaborateurs Section Véhicules et redevances sur le trafic routier Collaborateurs Sections antifraude Collaborateurs équipes MOBE ayant accès à RIPOL Collaborateurs des offices de douane aéroportuaires ayant accès à RIPOL Collaborateurs ayant accès aux systèmes classifiés |
+| Office fédéral de la douane <br>et de la sécurité des frontières[^36] | Personnel civil pour les engagements internationaux Coordonnateurs Learning Management System Émetteurs de certificats électroniques Responsable Acquisitions, achats I et achats IV Collaborateurs Office central antifraude douanière Collaborateurs Section Véhicules et redevances sur le trafic routier Collaborateurs Sections antifraude Collaborateurs équipes MOBE ayant accès à RIPOL Collaborateurs des offices de douane aéroportuaires ayant accès à RIPOL Collaborateurs ayant accès aux systèmes classifiés |
 | Corps des gardes-frontière | toutes |
 | Office fédéral de l’informatique et de la télécommunication | toutes |
 | Office fédéral des constructions et de la logistique | toutes |
@@ -583,7 +583,7 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 
 | Unité administrative | Fonctions |
 |---|---|
-| SG DEFR | Responsable du service Droit et sécurité ...[^36] Responsable du dossier des affaires du Conseil fédéral Responsable de la Chancellerie Administrateur de système de l’Information Service Center ISCeco |
+| SG DEFR | Responsable du service Droit et sécurité ...[^37] Responsable du dossier des affaires du Conseil fédéral Responsable de la Chancellerie Administrateur de système de l’Information Service Center ISCeco |
 | Secrétariat d’État à l’économie | Responsable de la Direction du travail Responsable de la Direction des affaires économiques extérieures Responsable des Relations économiques bilatérales Responsable de la Stratégie et coordination des relations économiques bilatérales Responsable du ressort Politique de contrôle à l’exportation Responsable du ressort Sanctions Responsable du ressort Contrôles à l’exportation/Produits industriels Responsable du ressort Contrôles à l’exportation/Matériel de guerre Responsable du ressort Amériques Responsable du ressort Moyen-Orient et Afrique Responsable du ressort Asie/Océanie Responsable du ressort Europe/Asie centrale |
 | Office fédéral pour l’approvisionnement économique du pays | Toutes |
 | Domaine des EPF | Président du Conseil des EPF |
@@ -610,7 +610,7 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 | Inspection fédérale des pipelines | toutes |
 | Inspection fédérale de la sécurité nucléaire | toutes |
 
-## 3. Fonctions au sein des Services du Parlement[^37]
+## 3. Fonctions au sein des Services du Parlement[^38]
 
 | Unité administrative | Fonctions |
 |---|---|
@@ -632,15 +632,15 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 | Projet et gestion de l’intégration | toutes |
 | Apprentis | toutes |
 
-## 4. Fonctions au sein du Tribunal pénal fédéral[^38]
+## 4. Fonctions au sein du Tribunal pénal fédéral[^39]
 
 Toutes, à l’exception des juges
 
 ## 4a. Fonctions au sein du Tribunal administratif fédéral
 
-Collaborateurs qui participent à la procédure d’autorisation prévue à l’art. 36*b* de la loi du 17 juin 2005 sur le Tribunal administratif fédéral<sup>[^39]</sup> ou qui assurent l’exploitation et la maintenance des moyens informatiques classifiés<sup>[^40]</sup>.
+Collaborateurs qui participent à la procédure d’autorisation prévue à l’art. 36*b* de la loi du 17 juin 2005 sur le Tribunal administratif fédéral<sup>[^40]</sup> ou qui assurent l’exploitation et la maintenance des moyens informatiques classifiés<sup>[^41]</sup>.
 
-## 5. Fonctions au sein du Ministère public de la Confédération[^41]
+## 5. Fonctions au sein du Ministère public de la Confédération[^42]
 
 Toutes, à l’exception du procureur général de la Confédération et du procureur général suppléant de la Confédération
 
@@ -729,7 +729,7 @@ Annexe 2
 
 ## 11. Justice militaire (JM)
 
-| Formations | Fonctions<sup>[^42]</sup> |
+| Formations | Fonctions<sup>[^43]</sup> |
 |---|---|
 | EM OAC | toutes |
 | TMC | toutes |
@@ -766,7 +766,7 @@ Annexe 3
 
 # Modification du droit en vigueur
 
-...[^43]
+...[^44]
 
 [^1]: RS 120
 [^2]: RS 510.10
@@ -803,11 +803,12 @@ Annexe 3
 [^33]: Nouvelle teneur selon le ch. II 1 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
 [^34]: [RO 2002 377, 2005 4571, 2006 4177 art. 13 4705 ch. II 1, 2008 4943 ch. I 3 5747 annexe ch. 2, 2009 6937 annexe 4 ch. II 2]
 [^35]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^36]: La désignation de l’unité administrative a été supprimée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^37]: Liste conforme aux renseignements communiqués par les Services du Parlement.
-[^38]: Liste conforme aux renseignements communiqués par le Tribunal pénal fédéral
-[^39]: RS 173.32
-[^40]: Liste fournie par le Tribunal administratif fédéral
-[^41]: Liste conforme aux renseignements communiqués par le Ministère public de la Confédération
-[^42]: La fonction de juge pour la troupe ne relève pas de la justice militaire.
-[^43]: Les mod. peuvent être consultées au RO 2011 1031.
+[^36]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^37]: La désignation de l’unité administrative a été supprimée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^38]: Liste conforme aux renseignements communiqués par les Services du Parlement.
+[^39]: Liste conforme aux renseignements communiqués par le Tribunal pénal fédéral
+[^40]: RS 173.32
+[^41]: Liste fournie par le Tribunal administratif fédéral
+[^42]: Liste conforme aux renseignements communiqués par le Ministère public de la Confédération
+[^43]: La fonction de juge pour la troupe ne relève pas de la justice militaire.
+[^44]: Les mod. peuvent être consultées au RO 2011 1031.
