@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordinanza del 12 dicembre 1977 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>su la cooperazione allo sviluppo<br>e l’aiuto umanitario internazionali
 
-del 12 dicembre 1977 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 12 dicembre 1977 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -40,13 +40,13 @@ Gli uffici federali seguenti sono incaricati dell’esecuzione della legge:
 
 Rientrano nella competenza degli uffici federali:
 
-- a. La preparazione degli affari del Consiglio federale e del Parlamento;
-- b. La gestione dei crediti-quadro;
-- c. La preparazione e la discussione di singoli provvedimenti, svolti autonomamente o con i compartecipanti e gli intermediari;
-- d. La cura dei rapporti con compartecipanti o intermediari;
-- e. L’esecuzione e la valutazione di singoli provvedimenti.
+- a. la preparazione degli affari del Consiglio federale e del Parlamento;
+- b.[^5] la gestione dei crediti d’impegno;
+- c. la preparazione e la discussione di singoli provvedimenti, svolti autonomamente o con i compartecipanti e gli intermediari;
+- d. la cura dei rapporti con compartecipanti o intermediari;
+- e. l’esecuzione e la valutazione di singoli provvedimenti.
 
-<sup>2</sup> Nel caso in cui un ufficio abbia il diritto di concorrere con il proprio parere, l’ufficio federale competente non è vincolato al parere espresso.[^5]
+<sup>2</sup> Nel caso in cui un ufficio abbia il diritto di concorrere con il proprio parere, l’ufficio federale competente non è vincolato al parere espresso.[^6]
 
 <sup>3</sup> L’ufficio federale competente, se opera d’intesa con un altro, può prendere decisioni soltanto con l’assenso di questo.
 
@@ -56,10 +56,10 @@ Rientrano nella competenza degli uffici federali:
 
 Sono provvedimenti bilaterali segnatamente:
 
-- a. I progetti della Confederazione, eseguiti direttamente o in regìa;
-- b. I progetti eseguiti in favore di Paesi compartecipanti dalla Confederazione, in collaborazione con altri Stati;
-- c. I contributi e altre prestazioni a intermediari, come istituzioni private o pubbliche, Cantoni e Comuni;
-- d. I contributi e le altre prestazioni a organizzazioni internazionali per progetti eseguiti in Paesi o regioni determinate.
+- a. i progetti della Confederazione, eseguiti direttamente o in regìa;
+- b. i progetti eseguiti in favore di Paesi compartecipanti dalla Confederazione, in collaborazione con altri Stati;
+- c. i contributi e altre prestazioni a intermediari, come istituzioni private o pubbliche, Cantoni e Comuni;
+- d. i contributi e le altre prestazioni a organizzazioni internazionali per progetti eseguiti in Paesi o regioni determinate.
 
 <sup>2</sup> Sono provvedimenti multilaterali i contributi e le altre prestazioni a organizzazioni internazionali, in particolare per l’attuazione dei loro programmi generali.
 
@@ -69,7 +69,7 @@ Sono provvedimenti bilaterali segnatamente:
 
 ###### Art. 4 Concezione globale
 
-La DSC[^6] e la SECO, come anche l’Amministrazione federale delle finanze, elaborano in comune la concezione globale della contribuzione svizzera alla cooperazione internazionale allo sviluppo. La coordinazione incombe alla DSC.
+La DSC[^7] e la SECO, come anche l’Amministrazione federale delle finanze, elaborano in comune la concezione globale della contribuzione svizzera alla cooperazione internazionale allo sviluppo. La coordinazione incombe alla DSC.
 
 ###### Art. 5 Concorso all’elaborazione della politica internazionale di sviluppo
 
@@ -101,7 +101,7 @@ La DSC[^6] e la SECO, come anche l’Amministrazione federale delle finanze, ela
 
 <sup>2</sup> La DSC e la SECO determinano in comune, per tutti i provvedimenti d’aiuto finanziario multilaterale, le istituzioni beneficiarie, gli importi loro assegnati e le condizioni alle quali è attuato il provvedimento. Essi stabiliscono in comune la posizione del nostro Paese negli organi direttivi delle istituzioni internazionali e regionali di finanziamento dello sviluppo.
 
-<sup>3</sup> La DSC coordina il complesso dell’aiuto finanziario multilaterale, in particolare la preparazione degli affari del Consiglio federale e del Parlamento. Amministra i crediti quadro.
+<sup>3</sup> La DSC coordina il complesso dell’aiuto finanziario multilaterale, in particolare la preparazione degli affari del Consiglio federale e del Parlamento. Amministra i crediti d’impegno.[^8]
 
 <sup>4</sup> Il Consiglio federale stabilisce quale dei due uffici federali assicura la coordinazione per ciascuna delle istituzioni internazionali o regionali di finanziamento dello sviluppo e agisce, rispetto ad essa, come ufficio federale competente.
 
@@ -119,7 +119,7 @@ Le nuove forme e le forme miste sono di competenza, secondo le loro caratteristi
 
 # Sezione 3: Aiuto umanitario
 
-###### Art. 12[^7] Concezione globale
+###### Art. 12[^9] Concezione globale
 
 La DSC e l’Amministrazione federale delle finanze elaborano in comune la concezione globale della contribuzione svizzera all’aiuto umanitario internazionale. La coordinazione incombe alla DSC.
 
@@ -131,33 +131,33 @@ La DSC e l’Amministrazione federale delle finanze elaborano in comune la conce
 
 ###### Art. 14 Provvedimenti
 
-<sup>1</sup> La DSC è competente per i provvedimenti d’aiuto umanitario.[^8]
+<sup>1</sup> La DSC è competente per i provvedimenti d’aiuto umanitario.[^10]
 
-<sup>2</sup> Per l’aiuto umanitario operativo la DSC dispone del Corpo svizzero per l’aiuto in caso di catastrofe all’estero (ASC). Questo Corpo è diretto dal Delegato per l’aiuto in caso di catastrofe all’estero.[^9]
+<sup>2</sup> Per l’aiuto umanitario operativo la DSC dispone del Corpo svizzero per l’aiuto in caso di catastrofe all’estero (ASC). Questo Corpo è diretto dal Delegato per l’aiuto in caso di catastrofe all’estero.[^11]
 
-<sup>3</sup> Sono riservate le competenze secondo il decreto del Consiglio federale del 26 gennaio 1972[^10] per l’esecuzione dell’accordo internazionale sui cereali del 1971 (Convenzione concernente l’aiuto alimentare).
+<sup>3</sup> Sono riservate le competenze secondo il decreto del Consiglio federale del 26 gennaio 1972[^12] per l’esecuzione dell’accordo internazionale sui cereali del 1971 (Convenzione concernente l’aiuto alimentare).
 
-<sup>4</sup> La DSC e l’Ufficio dell’agricoltura[^11] del DEFR attuano i provvedimenti secondo il decreto federale concernente le forniture di latticini nel quadro dell’aiuto alimentare.
+<sup>4</sup> La DSC e l’Ufficio dell’agricoltura[^13] del DEFR attuano i provvedimenti secondo il decreto federale concernente le forniture di latticini nel quadro dell’aiuto alimentare.
 
 # Sezione 4: Competenze finanziarie, controllo dell’impiego dei fondi
 
 ###### Art. 15 Competenze finanziarie nel quadro della cooperazione allo sviluppo
 
-<sup>1</sup> Il Consiglio federale decide circa i provvedimenti il cui costo prevedibile supera 20 milioni di franchi.[^12]
+<sup>1</sup> Il Consiglio federale decide circa i provvedimenti il cui costo prevedibile supera 20 milioni di franchi.[^14]
 
 <sup>2</sup> Le competenze finanziarie dei singoli dipartimenti e uffici federali sono stabilite nell’allegato 1.
 
 ###### Art. 16 Competenze finanziarie nel quadro dell’aiuto umanitario
 
-<sup>1</sup> Il Consiglio federale decide circa i provvedimenti il cui costo prevedibile supera 20 milioni di franchi.[^13]
+<sup>1</sup> Il Consiglio federale decide circa i provvedimenti il cui costo prevedibile supera 20 milioni di franchi.[^15]
 
-<sup>2</sup> Le competenze finanziarie dei singoli dipartimenti e della OSA sono stabilite nell’allegato 2.[^14]
+<sup>2</sup> Le competenze finanziarie dei singoli dipartimenti e della OSA sono stabilite nell’allegato 2.[^16]
 
-###### Art. 17[^15] Superamento dei costi
+###### Art. 17[^17] Superamento dei costi
 
 Se le spese d’attuazione di provvedimenti previsti non superano il credito concesso di più di un quarto, i costi suppletivi possono essere decretati dai dipartimenti o dagli uffici federali competenti, nell’ambito delle loro competenze finanziarie.
 
-###### Art. 18[^16] Modificazioni
+###### Art. 18[^18] Modificazioni
 
 Gli uffici federali competenti possono ove occorra decidere di mutare un provvedimento, se non risultano costi suppletivi.
 
@@ -173,7 +173,7 @@ I provvedimenti, i costi suppletivi e i mutamenti sono motivati e decisi per scr
 
 # Sezione 5: Esecuzione
 
-###### Art. 21[^17] Conclusione d’accordi
+###### Art. 21[^19] Conclusione d’accordi
 
 <sup>1</sup> Se la natura dei provvedimenti lo consente, sono conclusi, con i compartecipanti e gli intermediari, accordi d’attuazione.
 
@@ -185,13 +185,13 @@ I servizi federali competenti possono assumere, in virtù di contratti di diritt
 
 ###### Art. 23 Acquisto di materiale
 
-All’acquisto di materiale è applicabile l’ordinanza dell’8 dicembre 1975[^18] sugli acquisti. Occorre tener conto delle condizioni esistenti nello Stato compartecipante e dell’effetto generale sullo sviluppo.
+All’acquisto di materiale è applicabile l’ordinanza dell’8 dicembre 1975[^20] sugli acquisti. Occorre tener conto delle condizioni esistenti nello Stato compartecipante e dell’effetto generale sullo sviluppo.
 
 # Sezione 6: Organi particolari
 
-###### Art. 24 Comitato interdipartimentale per lo sviluppo e la cooperazione internazionali[^19]
+###### Art. 24 Comitato interdipartimentale per lo sviluppo e la cooperazione internazionali[^21]
 
-<sup>1</sup> Il Comitato interdipartimentale per lo sviluppo e la cooperazione internazionali (CISCI) è composto di rappresentanti della DSC, della SECO e dell’Amministrazione federale delle finanze. Possono partecipare alle sedute del CISCI rappresentanti di altri servizi federali, in particolare della Direzione politica del DFAE, dell’Ufficio federale della cultura e dell’Ufficio federale della sanità pubblica del Dipartimento federale dell’interno, della Segreteria di Stato per la formazione, la ricerca e l’innovazione[^20] e dell’Ufficio federale dell’agricoltura del DEFR, dell’Ufficio federale dell’ambiente, delle foreste e del paesaggio, del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni e della Segreteria generale del Dipartimento federale di giustizia e polizia, se sono trattati temi di loro competenza.[^21]
+<sup>1</sup> Il Comitato interdipartimentale per lo sviluppo e la cooperazione internazionali (CISCI) è composto di rappresentanti della DSC, della SECO e dell’Amministrazione federale delle finanze. Possono partecipare alle sedute del CISCI rappresentanti di altri servizi federali, in particolare della Direzione politica del DFAE, dell’Ufficio federale della cultura e dell’Ufficio federale della sanità pubblica del Dipartimento federale dell’interno, della Segreteria di Stato per la formazione, la ricerca e l’innovazione[^22] e dell’Ufficio federale dell’agricoltura del DEFR, dell’Ufficio federale dell’ambiente, delle foreste e del paesaggio, del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni e della Segreteria generale del Dipartimento federale di giustizia e polizia, se sono trattati temi di loro competenza.[^23]
 
 <sup>2</sup>
 
@@ -204,9 +204,9 @@ Al CISCI incombe segnatamente di:
 
 <sup>3</sup> La DSC assume la presidenza, coordina i lavori e assicura la segreteria. Ciascuno dei servizi rappresentati nel CISCI può chiedere la convocazione d’una seduta.
 
-###### Art. 25 Commissione consultiva per la cooperazione internazionale[^22]
+###### Art. 25 Commissione consultiva per la cooperazione internazionale[^24]
 
-<sup>1</sup> La Commissione consultiva per la cooperazione internazionale (Commissione consultiva) è composta al massimo di 15 membri. Questi ultimi non devono fare parte dell’Amministrazione federale.[^23]
+<sup>1</sup> La Commissione consultiva per la cooperazione internazionale (Commissione consultiva) è composta al massimo di 15 membri. Questi ultimi non devono fare parte dell’Amministrazione federale.[^25]
 
 <sup>2</sup>
 
@@ -214,19 +214,19 @@ La Commissione consultiva:
 
 - a. assiste il Consiglio federale in materia di cooperazione internazionale allo sviluppo, di aiuto umanitario e di cooperazione con gli Stati dell’Europa dell’Est;
 - b. esamina in particolare gli obiettivi, le priorità e la concezione generale alla base dei provvedimenti in materia di cooperazione;
-- c. può sottoporre proposte.[^24]
+- c. può sottoporre proposte.[^26]
 
 <sup>3</sup> Le sedute comuni con la Commissione consultiva di politica commerciale sono dirette dai presidenti delle due commissioni. Le sedute sono convocate secondo il bisogno, su iniziativa dei due presidenti oppure a domanda di una delle due commissioni.
 
 <sup>4</sup> La DSC cura la segreteria della Commissione consultiva e delle sedute comuni.
 
-###### Art. 26[^25]
+###### Art. 26[^27]
 
 # Sezione 7: Compiti particolari
 
 ###### Art. 27 Informazione e relazioni in Svizzera
 
-<sup>1</sup> Gli uffici federali competenti informano l’opinione pubblica circa la cooperazione internazionale allo sviluppo e l’aiuto umanitario internazionali in generale e la contribuzione svizzera.[^26]
+<sup>1</sup> Gli uffici federali competenti informano l’opinione pubblica circa la cooperazione internazionale allo sviluppo e l’aiuto umanitario internazionali in generale e la contribuzione svizzera.[^28]
 
 <sup>2</sup> Essi curano le relazioni con i Cantoni, i Comuni e le università, come pure con le organizzazioni svizzere e le cerchie private, nella misura in cui dette relazioni servono a promuovere la cooperazione allo sviluppo e l’aiuto umanitario.
 
@@ -248,9 +248,9 @@ La Commissione consultiva:
 
 # Sezione 8: …
 
-###### Art. 30[^27]
+###### Art. 30[^29]
 
-# Sezione 8a:[^28] Società per il sostegno alla Confederazione nella cooperazione economica nei Paesi in sviluppo e in transizione
+# Sezione 8a:[^30] Società per il sostegno alla Confederazione nella cooperazione economica nei Paesi in sviluppo e in transizione
 
 ###### Art. 30a Scopo e compiti
 
@@ -268,7 +268,7 @@ La Commissione consultiva:
 
 <sup>1</sup> Il Consiglio federale definisce gli obiettivi strategici della società di volta in volta per quattro anni. A tal fine si basa sui principi riconosciuti in materia di cooperazione allo sviluppo nonché sui principi di sussidiarietà e sostenibilità.
 
-<sup>2</sup> Il consiglio di amministrazione della società presenta ogni anno al Consiglio federale un rapporto sul raggiungimento degli obiettivi, per la verifica del quale mette a disposizione le informazioni necessarie.[^29]
+<sup>2</sup> Il consiglio di amministrazione della società presenta ogni anno al Consiglio federale un rapporto sul raggiungimento degli obiettivi, per la verifica del quale mette a disposizione le informazioni necessarie.[^31]
 
 ###### Art. 30d Finanziamento
 
@@ -278,13 +278,13 @@ La società si finanzia con le proprie attività.
 
 ###### Art. 31 Abrogazione
 
-È segnatamente abrogata l’ordinanza del 13 settembre 1972[^30] concernente la cooperazione tecnica con i Paesi in via di sviluppo.
+È segnatamente abrogata l’ordinanza del 13 settembre 1972[^32] concernente la cooperazione tecnica con i Paesi in via di sviluppo.
 
 ###### Art. 32 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1978.
 
-# Disposizioni transitorie della modifica del 5 marzo 2010[^31]
+# Disposizioni transitorie della modifica del 5 marzo 2010[^33]
 
 <sup>1</sup> Il DEFR:
 
@@ -313,42 +313,42 @@ Allegato 2
 
 # Competenze finanziarie nel settore dell’aiuto umanitario
 
-Importo degli impegni Competenza finanziaria per provvedimenti d’aiuto umanitario (compresi i provvedimenti d’aiuto in caso di catastrofe all’estero)
-
-oltre 20 milioni di franchi Consiglio federale
-
-oltre 10 milioni fino a 20 milioni di franchi Dipartimento federale degli affari esteri, con l’accordo del Dipartimento federale delle finanze
-
-fino a 10 milioni di franchi DSC
+| Importo degli <br>impegni | Competenza finanziaria per provvedimenti d’aiuto umanitario <br>(compresi i provvedimenti d’aiuto in caso di catastrofe all’estero) |
+|---|---|
+| oltre 20 milioni <br>di franchi | Consiglio federale |
+| oltre 10 milioni fino a<br> 20 milioni di franchi | Dipartimento federale degli affari esteri, con l’accordo del <br>Dipartimento federale delle finanze |
+| fino a 10 milioni <br>di franchi | DSC |
 
 [^1]: RS 974.0
 [^2]: Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
 [^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^5]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^6]: Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
-[^7]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^8]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^5]: Nuovo testo giusta l’all. n. 8 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^6]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^7]: Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta l’all. n. 8 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
 [^9]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^10]: [RU 1972 243, 1973 2056, RU 1983 1055 art. 14. RU 1989 72 art. 6 cpv. 1]. Ora: secondo l’O del 21 dic. 1988 per l’applicazione della Conv. concernente l’aiuto alimentare dell’Acc. internazionale sul grano del 1986 (RS 916.111.311.2).
-[^11]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^13]: Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^14]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^15]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^10]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^11]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^12]: [RU 1972 243, 1973 2056, RU 1983 1055 art. 14. RU 1989 72 art. 6 cpv. 1]. Ora: secondo l’O del 21 dic. 1988 per l’applicazione della Conv. concernente l’aiuto alimentare dell’Acc. internazionale sul grano del 1986 (RS 916.111.311.2).
+[^13]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di detta mod. è tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^15]: Nuovo testo giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
 [^16]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^17]: Nuovo testo giusta il n. I dell’O del 27 mag. 2015, in vigore dal 15 giu. 2015 (RU 2015 1683).
-[^18]: [RU 1975 2373, 1976 504, 1988 1206, 1993 2525. RU 1996 518 art. 71. let. b]. Vedi ora l’O dell’11 dic. 1995 sugli acquisti pubblici (RS 172.056.11).
-[^19]: Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
-[^20]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^21]: Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
-[^22]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^23]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4723).
-[^24]: Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
-[^25]: Abrogato dal n. II 14 dell’O del 12 set. 2007 (riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2008 (RU 2007 4525).
-[^26]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
-[^27]: Abrogato dal n. II 111 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^28]: Introdotta dal n. II dell’O del 5 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 933).
-[^29]: Vedi anche la disp. fin. della mod. del 5 mar. 2010 qui appresso.
-[^30]: [RU 1972 2257]
-[^31]: RU 2010 933
+[^17]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^18]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^19]: Nuovo testo giusta il n. I dell’O del 27 mag. 2015, in vigore dal 15 giu. 2015 (RU 2015 1683).
+[^20]: [RU 1975 2373, 1976 504, 1988 1206, 1993 2525. RU 1996 518 art. 71. let. b]. Vedi ora l’O dell’11 dic. 1995 sugli acquisti pubblici (RS 172.056.11).
+[^21]: Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
+[^22]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^23]: Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
+[^24]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^25]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4723).
+[^26]: Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 873).
+[^27]: Abrogato dal n. II 14 dell’O del 12 set. 2007 (riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2008 (RU 2007 4525).
+[^28]: Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988 (RU 1988 959).
+[^29]: Abrogato dal n. II 111 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^30]: Introdotta dal n. II dell’O del 5 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 933).
+[^31]: Vedi anche la disp. fin. della mod. del 5 mar. 2010 qui appresso.
+[^32]: [RU 1972 2257]
+[^33]: RU 2010 933
