@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "650.11"
 title: "LOI sur les impôts communaux"
 lang: "fr"
-version: "2019-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a10e784f-2894-4459-a4ef-788deab4a8ce/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/650.11?id=66dcd6f6-b573-4422-a30f-b0d0845151cf"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20541"
 format: "portal-html"
 ---
@@ -161,9 +161,11 @@ décrète
 
 <sup>2</sup> L'impôt foncier sans défalcation des dettes n'intervient pas dans le calcul des maxima fixés au premier alinéa.
 
-<sup>3</sup> L'impôt cantonal et communal sur le revenu et sur la fortune ne peut dépasser au total le 60% du revenu net au sens de l'article 29 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI), augmenté des déductions prévues à l'article 37, lettres h, hbis, i et j LI. Toutefois, pour ce calcul, le revenu net de la fortune ne peut être inférieur au taux fixé dans la loi annuelle d'impôt.
+<sup>3</sup> L'impôt cantonal et communal sur le revenu et sur la fortune ne peut dépasser au total le 60% du revenu net au sens de l'article 29 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI), augmenté des déductions prévues aux articles 37, alinéa 1, lettres h, hbis, i et j LI et de la réduction accordée à l'article 21b LI. Toutefois, est pris en considération pour ce calcul, le revenu net de la fortune tel que défini à l'alinéa 3<sup>bis</sup> qui ne peut être inférieur au taux fixé dans la loi annuelle d'impôt.
 
-<sup>3bis</sup> L'impôt cantonal et communal sur la fortune ne doit pas être inférieur à 3‰ après l'application de l'alinéa 3.
+<sup>3bis</sup> Le revenu net de la fortune comprend les revenus provenant de la fortune mobilière, au sens des articles 23 et 23a LI, augmentés de la réduction prévue à l'article 23, alinéa 1bis LI, et les revenus provenant de la fortune immobilière, au sens de l'article 24 LI dont sont déduits les frais mentionnés aux articles 36 et 37, alinéa 1, lettre a LI.
+
+<sup>3ter</sup> L'impôt cantonal et communal sur la fortune ne doit pas être inférieur à 3‰ après l'application de l'alinéa 3.
 
 <sup>4</sup> Si l'application des alinéas 1, 3 et 3bis donne lieu à une réduction d'impôt, l'Etat et les communes la supportent proportionnellement à leurs droits.
 
