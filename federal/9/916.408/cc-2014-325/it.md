@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Ordinanza del 6 giugno 2014 concernente i sistemi d&#700;informazione per il servizio veterinario pubblico (O-SISVet)"
 short: "O-SISVet"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2014-325-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-325-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i sistemi dʼinformazione<br>per il servizio veterinari
 
 (O-SISVet)
 
-del 6 giugno 2014 (Stato 1° aprile 2021)
+del 6 giugno 2014 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -62,7 +62,7 @@ Si intendono per:
 - f *terzi incaricati:* persone od organizzazioni cui lʼautorità competente affida per contratto lo svolgimento di compiti dʼesecuzione previsti per legge nei settori della salute e della protezione degli animali nonché dellʼigiene delle derrate alimentari;
 - g. *produzione primaria:* produzione di derrate alimentari e alimenti per animali non trasformati.
 
-###### Art. 3[^7] Compiti dell’USAV e dell’UFAG
+###### Art. 3[^7] Compiti dell’USAV[^8]
 
 <sup>1</sup>
 
@@ -73,23 +73,23 @@ L’USAV:
 - c. emana le direttive tecniche di cui all’articolo 30;
 - d. conclude accordi di utilizzazione con i Cantoni;
 - e. allestisce il preventivo annuo e il conto annuale per ASAN e ALIS;
-- f. conclude per ASAN e ALIS accordi con i fornitori di prestazioni che mettono a disposizione l’infrastruttura e i servizi informatici;
+- f.[^9] conclude per ASAN, ALIS e Fleko accordi con i fornitori di prestazioni che mettono a disposizione l’infrastruttura e i servizi informatici.
 
-<sup>2</sup> L’UFAG conclude per Fleko l’accordo con i fornitori di prestazioni che mettono a disposizione l’infrastruttura e i servizi informatici.
+<sup>2</sup> ...[^10]
 
 ###### Art. 4 Servizi con diritto di accesso
 
-Nellʼambito dei compiti legali, i servizi e le persone seguenti possono trattare online i dati di ASAN, ALIS e Fleko:[^8]
+Nellʼambito dei compiti legali, i servizi e le persone seguenti possono trattare online i dati di ASAN, ALIS e Fleko:[^11]
 
 - a. lʼUSAV: per garantire la sicurezza e lʼigiene delle derrate alimentari, la sicurezza degli alimenti per animali, la salute e la protezione degli animali nonché una produzione primaria ineccepibile;
 - b. lʼUFAG: per garantire la sicurezza e lʼigiene delle derrate alimentari, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali nonché una produzione primaria ineccepibile;
 - c. lʼAmministrazione federale delle dogane (AFD): per garantire, in relazione al trasferimento di merci nel o dal territorio doganale, la sicurezza e lʼigiene delle derrate alimentari, la protezione dagli inganni, la sicurezza degli alimenti per animali, la salute e la protezione degli animali nonché una produzione primaria ineccepibile;
 - d. lʼUfficio federale dellʼambiente (UFAM): per garantire la salute e la protezione degli animali selvatici;
 - e. lʼUnità federale per la filiera alimentare (UFAL): per garantire la vigilanza sullʼesecuzione della legislazione in materia di salute dei vegetali, alimenti per animali, epizoozie, protezione degli animali e derrate alimentari;
-- f.[^9] le autorità cantonali dʼesecuzione: per adempiere i compiti esecutivi nei settori della sicurezza e dellʼigiene delle derrate alimentari, della protezione dagli inganni, della sicurezza degli alimenti per animali, della salute e della protezione degli animali, di una produzione primaria ineccepibile, per adempiere i compiti cantonali in questi settori, nonché per rettificare i dati;
+- f.[^12] le autorità cantonali dʼesecuzione: per adempiere i compiti esecutivi nei settori della sicurezza e dellʼigiene delle derrate alimentari, della protezione dagli inganni, della sicurezza degli alimenti per animali, della salute e della protezione degli animali, di una produzione primaria ineccepibile, per adempiere i compiti cantonali in questi settori, nonché per rettificare i dati;
 - g. i terzi incaricati: per adempiere i compiti conformemente al loro incarico, a condizione che siano date le condizioni di cui allʼarticolo 11;
-- h.[^10] i laboratori riconosciuti: per adempiere ai loro obblighi di notifica, per rettificare dati inesatti e per informare sui campioni prelevati dalle autorità di esecuzione;
-- i.[^11] i collaboratori del servizio specializzato e gli amministratori di ASAN, di ALIS e di Fleko: per garantire la funzionalità dei sistemi, eliminare i guasti, concedere i diritti di accesso e fornire supporto agli utenti.
+- h.[^13] i laboratori riconosciuti: per adempiere ai loro obblighi di notifica, per rettificare dati inesatti e per informare sui campioni prelevati dalle autorità di esecuzione;
+- i.[^14] i collaboratori del servizio specializzato e gli amministratori di ASAN, di ALIS e di Fleko: per garantire la funzionalità dei sistemi, eliminare i guasti, concedere i diritti di accesso e fornire supporto agli utenti.
 
 # Sezione 2: Sistema dʼinformazione per i dati del servizio veterinario pubblico raccolti nell’ambito dellʼesecuzione
 
@@ -124,7 +124,7 @@ ASAN contiene i seguenti tipi di dati:
 
 <sup>2</sup> In casi di urgenza secondo lʼarticolo 57 capoverso 2 LFE, lʼUSAV può disporre che vengano inseriti ulteriori dati in ASAN.
 
-<sup>3</sup> Le autorità cantonali dʼesecuzione e i terzi incaricati registrano i dati relativi ai controlli direttamente nel sistema d’informazione per i dati sui controlli (Acontrol) secondo agli articoli 6–9 dell’ordinanza del 23 ottobre 2013[^12] sui sistemi d’informazione nel campo dell’agricoltura (OSIAgr) oppure caricandoli dai sistemi dʼinformazione del Cantone.
+<sup>3</sup> Le autorità cantonali dʼesecuzione e i terzi incaricati registrano i dati relativi ai controlli direttamente nel sistema d’informazione per i dati sui controlli (Acontrol) secondo agli articoli 6–9 dell’ordinanza del 23 ottobre 2013[^15] sui sistemi d’informazione nel campo dell’agricoltura (OSIAgr) oppure caricandoli dai sistemi dʼinformazione del Cantone.
 
 ###### Art. 8 Accesso ai dati di base
 
@@ -158,16 +158,16 @@ Terzi incaricati possono accedere online ai dati di base e ai dati raccolti nell
 
 I dati di ASAN sono accessibili per il tramite dei sistemi dʼinformazione seguenti:
 
-- a. sistema dʼinformazione per i dati su aziende, strutture e contributi (AGIS/SIPA) secondo gli articoli 2–5 OSIAgr[^13];
+- a. sistema dʼinformazione per i dati su aziende, strutture e contributi (AGIS/SIPA) secondo gli articoli 2–5 OSIAgr[^16];
 - b. Acontrol;
-- c. banca dati sul traffico di animali (BDTA) secondo lʼordinanza del 26 ottobre 2011[^14] sulla BDTA;
+- c.[^17] banca dati sul traffico di animali (BDTA) secondo lʼordinanza del 3 novembre 2021[^18] concernente Identitas AG e la banca dati sul traffico di animali (OIBDTA);
 - d. portale Internet Agate secondo gli articoli 20–22 OSIAgr;
-- e. Registro delle imprese e degli stabilimenti (RIS) secondo lʼordinanza del 30 giugno 1993[^15] sul Registro delle imprese e degli stabilimenti;
+- e. Registro delle imprese e degli stabilimenti (RIS) secondo lʼordinanza del 30 giugno 1993[^19] sul Registro delle imprese e degli stabilimenti;
 - f. sistema dʼinformazione geografica (SIG) secondo gli articoli 10–13 OSIAgr;
 - g. banca dati centrale secondo lʼarticolo 30 capoverso 2 LFE (banca dati sui cani);
 - h. ALIS;
-- i.[^16] sistema d’informazione sugli antibiotici nella medicina veterinaria (SI AMV) secondo l’ordinanza del 31 ottobre 2018[^17] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria;
-- j.[^18] Fleko.
+- i.[^20] sistema d’informazione sugli antibiotici nella medicina veterinaria (SI AMV) secondo l’ordinanza del 31 ottobre 2018[^21] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria;
+- j.[^22] Fleko.
 
 ###### Art. 13 Servizio specializzato
 
@@ -203,7 +203,7 @@ Il comitato misto:
 
 <sup>5</sup> Può ricorrere a esperti esterni per il trattamento di questioni specifiche.
 
-###### Art. 15[^19]
+###### Art. 15[^23]
 
 # Sezione 3: Sistema dʼinformazione per i dati di laboratorio
 
@@ -224,7 +224,7 @@ ALIS contiene i seguenti tipi di dati:
 
 ###### Art. 18 Inserimento dei dati
 
-I laboratori riconosciuti registrano regolarmente in ALIS i dati di cui allʼarticolo 312 capoverso 4 dellʼordinanza del 27 giugno 1995[^20] sulle epizoozie e di cui allʼarticolo 6 capoverso 3 dellʼordinanza del 20 ottobre 2010[^21] sul controllo del latte.
+I laboratori riconosciuti registrano regolarmente in ALIS i dati di cui allʼarticolo 312 capoverso 4 dellʼordinanza del 27 giugno 1995[^24] sulle epizoozie e di cui allʼarticolo 6 capoverso 3 dellʼordinanza del 20 ottobre 2010[^25] sul controllo del latte.
 
 ###### Art. 19 Accesso ai dati delle analisi e ai dati standard
 
@@ -239,15 +239,15 @@ Se i compiti di cui allʼarticolo 4 lo esigono, le seguenti persone hanno access
 
 I dati di ALIS sono accessibili per il tramite dei sistemi dʼinformazione seguenti:
 
-- a. banca dati sul traffico di animali (BDTA) secondo lʼordinanza del 26 ottobre 2011[^22] BDTA;
-- b. portale Internet Agate secondo gli articoli 20–22 OSIAgr [^23];
+- a.[^26] BDTA secondo lʼOIBDTA[^27];
+- b. portale Internet Agate secondo gli articoli 20–22 OSIAgr [^28];
 - c. ASAN.
 
-# Sezione 3a:[^24] Sistema d’informazione sui risultati del controllo degli animali da macello e del controllo delle carni
+# Sezione 3a:[^29] Sistema d’informazione sui risultati del controllo degli animali da macello e del controllo delle carni
 
 ###### Art. 20a Scopo
 
-Fleko serve alla registrazione e alla valutazione dei risultati del controllo degli animali da macello e del controllo delle carni di cui all’articolo 57 capoverso 2 dell’ordinanza del 16 dicembre 2016[^25] concernente la macellazione e il controllo delle carni.
+Fleko serve alla registrazione e alla valutazione dei risultati del controllo degli animali da macello e del controllo delle carni di cui all’articolo 57 capoverso 2 dell’ordinanza del 16 dicembre 2016[^30] concernente la macellazione e il controllo delle carni.
 
 ###### Art. 20b Contenuto
 
@@ -290,9 +290,9 @@ Se i compiti di cui allʼarticolo 4 lo esigono, gli amministratori dell’USAV d
 
 Se i compiti di cui allʼarticolo 4 lo esigono, gli amministratori di Fleko possono accedere online ai dati utenti.
 
-###### Art. 20f<sup>bis</sup>[^26] Accesso da parte di macelli, altri detentori di animali e altri soggetti autorizzati
+###### Art. 20f<sup>bis</sup>[^31] Accesso da parte di macelli, altri detentori di animali e altri soggetti autorizzati
 
-I macelli, altri detentori di animali e altri soggetti autorizzati possono consultare i dati sui risultati dei controlli degli animali da macello e del controllo delle carni in riferimento alla loro commestibilità nella banca dati sul traffico di animali (BDTA) di cui all’ordinanza BDTA del 26 ottobre 2011[^27]. I diritti di accesso sono retti dall’articolo 16 dell’ordinanza BDTA.
+L’accesso dei macelli, di altri detentori di animali e di altri soggetti autorizzati è retto dall’OIBDTA[^32].
 
 ###### Art. 20g Collegamento con altri sistemi d’informazione
 
@@ -338,9 +338,9 @@ Al servizio specializzato competono:
 
 <sup>1</sup> Qualora sia tenuto, in conformità al diritto svizzero o internazionale, a redigere rapporti, lʼUSAV divulga in forma anonima i dati necessari a tal fine.
 
-<sup>2</sup> LʼUSAV tiene conto dei requisiti stabiliti nella legge del 9 ottobre 1992[^28] sulla statistica federale.
+<sup>2</sup> LʼUSAV tiene conto dei requisiti stabiliti nella legge del 9 ottobre 1992[^33] sulla statistica federale.
 
-###### Art. 24[^29] Comunicazione di dati ad altre persone e organizzazioni
+###### Art. 24[^34] Comunicazione di dati ad altre persone e organizzazioni
 
 Altre persone e organizzazioni possono chiedere all’USAV, all’UCAL o alle autorità cantonali di esecuzione di consultare i dati di ASAN, ALIS e Fleko. La consultazione è concessa se essi hanno ottenuto l’autorizzazione da parte delle persone interessate..
 
@@ -348,33 +348,33 @@ Altre persone e organizzazioni possono chiedere all’USAV, all’UCAL o alle au
 
 <sup>1</sup> LʼUSAV e le autorità cantonali dʼesecuzione provvedono affinché le disposizioni in materia di protezione dei dati siano rispettate. In un regolamento sul trattamento dei dati, lʼUSAV definisce le misure organizzative e tecniche necessarie a tal fine.
 
-<sup>2</sup> I Cantoni e i laboratori riconosciuti sono responsabili, per il loro settore, delle misure necessarie a garantire la protezione e la sicurezza dei dati. Garantiscono lʼaccesso sicuro ad ASAN, ad ALIS e a Fleko, in particolare attraverso misure tecniche e organizzative.[^30]
+<sup>2</sup> I Cantoni e i laboratori riconosciuti sono responsabili, per il loro settore, delle misure necessarie a garantire la protezione e la sicurezza dei dati. Garantiscono lʼaccesso sicuro ad ASAN, ad ALIS e a Fleko, in particolare attraverso misure tecniche e organizzative.[^35]
 
 ###### Art. 26 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone i cui dati sono trattati in ASAN, in ALIS o in Fleko, in particolare i diritti in materia di comunicazione, rettifica e distruzione di dati, si fondano sulla legge federale del 19 giugno 1992[^31] sulla protezione dei dati.[^32]
+<sup>1</sup> I diritti delle persone i cui dati sono trattati in ASAN, in ALIS o in Fleko, in particolare i diritti in materia di comunicazione, rettifica e distruzione di dati, si fondano sulla legge federale del 19 giugno 1992[^36] sulla protezione dei dati.[^37]
 
 <sup>2</sup> La persona che intende far valere i propri diritti deve comprovare la propria identità e presentare istanza scritta allʼautorità dʼesecuzione del Cantone di domicilio o allʼUSAV.
 
-###### Art. 27[^33] Rettifica di dati
+###### Art. 27[^38] Rettifica di dati
 
 Le autorità o i laboratori riconosciuti che hanno inserito o trasmesso i dati ad ASAN, ad ALIS o a Fleko provvedono alla rettifica dei dati inesatti.
 
 ###### Art. 28 Sicurezza informatica
 
-<sup>1</sup> Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 27 maggio 2020[^34] sui ciber-rischi.[^35]
+<sup>1</sup> Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 27 maggio 2020[^39] sui ciber-rischi.[^40]
 
-<sup>2</sup> Le disposizioni concernenti la sicurezza dei sistemi devono costituire parte integrante degli accordi di prestazione conclusi con terzi volti a garantire la manutenzione tecnica di ASAN, ALIS e Fleko nonché degli accordi di utilizzazione conclusi con i Cantoni.[^36]
+<sup>2</sup> Le disposizioni concernenti la sicurezza dei sistemi devono costituire parte integrante degli accordi di prestazione conclusi con terzi volti a garantire la manutenzione tecnica di ASAN, ALIS e Fleko nonché degli accordi di utilizzazione conclusi con i Cantoni.[^41]
 
 <sup>3</sup> I Cantoni e i laboratori riconosciuti provvedono alla sicurezza informatica nel proprio settore.
 
 ###### Art. 29 Archiviazione e cancellazione dei dati
 
-<sup>1</sup> Lʼarchiviazione dei dati è retta dalla legge del 26 giugno 1998[^37] sullʼarchiviazione.
+<sup>1</sup> Lʼarchiviazione dei dati è retta dalla legge del 26 giugno 1998[^42] sullʼarchiviazione.
 
 <sup>2</sup> La cancellazione dei dati avviene al massimo dopo 30 anni.
 
-###### Art. 29a[^38] Finanziamento di ASAN e di ALIS
+###### Art. 29a[^43] Finanziamento di ASAN e di ALIS
 
 <sup>1</sup> I costi di gestione di ASAN e di ALIS sono sostenuti in ragione di un terzo dalla Confederazione e di due terzi dai Cantoni. I Cantoni partecipano ai costi per il servizio specializzato con un importo annuo pari a 250 000 franchi.
 
@@ -395,10 +395,10 @@ LʼUSAV emana in particolare istruzioni tecniche su:
 - a. la specificazione di interfacce e meccanismi di trasmissione dei dati ad altri sottosistemi, ai sistemi dʼinformazione dei Cantoni e a terzi incaricati;
 - b. le frequenze di trasmissione dei dati;
 - c. la standardizzazione dei contenuti dei dati e degli elenchi di riferimento;
-- d.[^39] requisiti tecnici e organizzativi per lʼutilizzo di ASAN, di ALIS e di Fleko;
+- d.[^44] requisiti tecnici e organizzativi per lʼutilizzo di ASAN, di ALIS e di Fleko;
 - e. la forma e lʼutilizzo del catalogo dei dati di ASAN;
 - f. la forma e la struttura dei dati delle analisi e dei dati standard di ALIS;
-- g.[^40] forma e utilizzo del catalogo dati di Fleko.
+- g.[^45] forma e utilizzo del catalogo dati di Fleko.
 
 ###### Art. 31 Abrogazione e modifica di altri atti normativi
 
@@ -544,13 +544,13 @@ Allegato 3
 
 # Abrogazione e modifica di altri atti normativi
 
-Lʼordinanza del 29 ottobre 2008[^41] concernente il Sistema dʼinformazione per il Servizio veterinario pubblico è abrogata.
+Lʼordinanza del 29 ottobre 2008[^46] concernente il Sistema dʼinformazione per il Servizio veterinario pubblico è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^42]
+…[^47]
 
 [^1]: RS 916.40
 [^2]: RS 817.0
@@ -559,38 +559,43 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^5]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
 [^6]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
 [^7]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^8]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^9]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^10]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^8]: Nuovo testo giusta l’all. 3 n. II 11 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2021 (RU 2021 751).
+[^9]: Nuovo testo giusta l’all. 3 n. II 11 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2021 (RU 2021 751).
+[^10]: Abrogato dall’all. 3 n. II 11 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, con effetto dal 1° gen. 2021 (RU 2021 751).
 [^11]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^12]: RS 919.117.71
-[^13]: RS 919.117.71
-[^14]: RS 916.404.1
-[^15]: RS 431.903
-[^16]: Introdotta dal n. 3 dell’art. 20 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
-[^17]: RS 812.214.4
-[^18]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^19]: Abrogato dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4543).
-[^20]: RS 916.401
-[^21]: RS 916.351.0
-[^22]: RS 916.404.1
-[^23]: RS 919.117.71
-[^24]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^25]: RS 817.190
-[^26]: Introdotto dal n. II 2 dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^12]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^13]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^14]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^15]: RS 919.117.71
+[^16]: RS 919.117.71
+[^17]: Nuovo testo giusta l’all. 3 n. II 11 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2021 (RU 2021 751).
+[^18]: RS 916.404.1
+[^19]: RS 431.903
+[^20]: Introdotta dal n. 3 dell’art. 20 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
+[^21]: RS 812.214.4
+[^22]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^23]: Abrogato dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4543).
+[^24]: RS 916.401
+[^25]: RS 916.351.0
+[^26]: Nuovo testo giusta l’all. 3 n. II 11 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2021 (RU 2021 751).
 [^27]: RS 916.404.1
-[^28]: RS 431.01
-[^29]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^30]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^31]: RS 235.1
-[^32]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^33]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^34]: RS 120.73
-[^35]: Nuovo testo giusta l’all. n. 34 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^36]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^37]: RS 152.1
-[^38]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^39]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^40]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^41]: [RU 2008 5589, 2013 3041 n. I 14]
-[^42]: Le mod. possono essere consultate alla RU2014 1691.
+[^28]: RS 919.117.71
+[^29]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^30]: RS 817.190
+[^31]: Introdotto dal n. II 2 dell’O del 27 mag. 2020 (RU 2020 2521). Nuovo testo giusta l’all. 3 n. II 11 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2021 (RU 2021 751).
+[^32]: RS 916.404.1
+[^33]: RS 431.01
+[^34]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^35]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^36]: RS 235.1
+[^37]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^38]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^39]: RS 120.73
+[^40]: Nuovo testo giusta l’all. n. 34 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^41]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^42]: RS 152.1
+[^43]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^44]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^45]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^46]: [RU 2008 5589, 2013 3041 n. I 14]
+[^47]: Le mod. possono essere consultate alla RU2014 1691.
