@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/271"
 title: "Ordinance of 9 April 2008 on the Certification of the Non-Preferential Origin of Goods (OCG)"
 short: "OCG"
 lang: "en"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20140901/en/xml/fedlex-data-admin-ch-eli-cc-2008-271-20140901-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2008-271-20220101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,19 +14,19 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance<br>on the Certification of the Non-Preferential <br>Origin of Goods
+Ordinance<br>on the Certification of the Non-Preferential Origin of Goods
 
 (OCG)
 
-of 9 April 2008 (Status as of 1 September 2014)
+of 9 April 2008 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
-based on Articles 3 paragraph 2, 4 paragraph 1, 5 and 7 paragraph 5 of the Federal Act of 25 June 1982[^1] on International Trade Measures,<br>in implementation of the Agreement of 15 April 1994[^2] on Rules of Origin (Annex 1A.11 of the Agreement Establishing the World Trade Organisation),<br>Article 11 of the International Convention of 3 November 1923[^3]<br>Relating to the Simplification of Customs Formalities and Article 2 of the International Convention of 18 May 1973[^4] on the Simplification and Harmonisation<br>of Customs Procedures,
+based on Articles 3 paragraph 2, 4 paragraph 1, 5 and 7 paragraph 5 <br>of the Federal Act of 25 June 1982[^1] on International Trade Measures,<br>in implementation of the Agreement of 15 April 1994[^2] on Rules of Origin <br>(Annex 1A.11 of the Agreement Establishing the World Trade Organisation),<br>Article 11 of the International Convention of 3 November 1923[^3]<br>Relating to the Simplification of Customs Formalities and Article 2 of the International Convention of 18 May 1973[^4] on the Simplification and Harmonisation<br>of Customs Procedures,
 
 ordains:
 
-# Section 1: General Provisions
+# Section 1 General Provisions
 
 ###### Art. 1 Subject matter and scope of application
 
@@ -90,13 +90,13 @@ The certification offices may issue certifications of origin to individuals and 
 - a. the good concerned was produced in their respective geographical area of competence, and
 - b. the competent certification office consents to doing so.
 
-<sup>4</sup> The Federal Customs Administration (the Customs Administration) may allow further exceptions.
+<sup>4</sup> The Federal Office for Customs and Border Security (FOCBS)[^8] may allow further exceptions.
 
 ###### Art. 7 Information on origin
 
-<sup>1</sup> On written request, the Customs Administration shall provide written information on the non-preferential origin of goods; Article 20 paragraphs 2–5 of the Customs Act of 18 March 2005[^8] applies.
+<sup>1</sup> On written request, the FOCBS shall provide written information on the non-preferential origin of goods; Article 20 paragraphs 2–5 of the Customs Act of 18 March 2005 (Customs Act )[^9] applies.
 
-<sup>2</sup> It shall provide the information no later than 40 days after receiving the documents required to answer the request.[^9]
+<sup>2</sup> It shall provide the information no later than 40 days after receiving the documents required to answer the request.[^10]
 
 ###### Art. 8 Charges
 
@@ -104,11 +104,11 @@ The certification offices may issue certifications of origin to individuals and 
 
 <sup>2</sup> The scale of charges adopted by the certification offices shall require approval by the EAER.
 
-<sup>3</sup> The Customs Administration shall levy charges under the Ordinance of 4 April 2007[^10] on Federal Customs Administration Charges.
+<sup>3</sup> The FOCBS shall levy charges under the Ordinance of 4 April 2007[^11] on FOCBS Charges.
 
-<sup>4</sup> In all other respects, the provisions contained in the General Fees Ordinance of 8 September 2004[^11] applies.
+<sup>4</sup> In all other respects, the provisions contained in the General Fees Ordinance of 8 September 2004[^12] applies.
 
-# Section 2: Origin Criteria
+# Section 2 Origin Criteria
 
 ###### Art. 9 Swiss origin
 
@@ -126,7 +126,7 @@ The following shall be considered to be wholly obtained or produced within the t
 - f. products of sea-fishing and other products taken from the sea and caught by Swiss vessels;
 - g. goods produced on board Swiss factory ships solely from the products referred to in subparagraph (f);
 - h. used articles collected there for the purpose of recovering raw materials;
-- i. waste and scrap resulting from manufacturing operations conducted there ;
+- i. waste and scrap resulting from manufacturing operations conducted there;
 - j. produced exclusively from the products specified products produced there exclusively from products referred to in subparagraphs (a) to (i).
 
 ###### Art. 11 Sufficiently worked or processed
@@ -135,7 +135,7 @@ The following shall be considered to be wholly obtained or produced within the t
 
 A product shall be considered to be sufficiently worked or processed if:
 
-- a. the value of all materials of foreign origin used in its production does not exceed 50% of its ex-works price;
+- a. the value of all materials of foreign origin used in its production does not exceed 50 % of its ex-works price;
 - b. on account of working or processing, it has to be classified under a heading in the Harmonised System different from the one applicable to the products of foreign origin used in its production; or
 - c. possible specific origin-conferring processing or working has been undertaken in accordance with paragraph 2.
 
@@ -184,9 +184,9 @@ The following products used in production may not be taken into account when det
 
 ###### Art. 16 Outward processing
 
-A domestic product that is temporarily exported for working, processing or repair shall retain its Swiss origin if the value added abroad does not exceed 50% of the ex-works price of the product for which originating status is claimed.
+A domestic product that is temporarily exported for working, processing or repair shall retain its Swiss origin if the value added abroad does not exceed 50 % of the ex-works price of the product for which originating status is claimed.
 
-**Art. 17** Foreign origin
+###### Art. 17 Foreign origin
 
 <sup>1</sup> In order to certify the foreign origin of goods, the certification office must be presented with a certification of origin (basic or replacement certificate) that has been issued by a competent authority of the country of origin or transit.
 
@@ -197,7 +197,7 @@ Proof of the foreign origin of goods shall be established within the territory:
 - a. by means of the basic or replacement certificate made out to the domestic supplier; or
 - b. by means of an internal certificate.
 
-# Section 3: Issue of Certifications of Origin and Addition of Declarations of Origin
+# Section 3 Issue of Certifications of Origin and Addition of Declarations of Origin
 
 ###### Art. 18 Issue of certifications of origin
 
@@ -209,9 +209,9 @@ Proof of the foreign origin of goods shall be established within the territory:
 
 ###### Art. 19 Submission of applications
 
-<sup>1</sup> Applications for the issue of certifications of origin shall be submitted to the competent certification office in paper form or electronically .
+<sup>1</sup> Applications for the issue of certifications of origin shall be submitted to the competent certification office in paper form or electronically.
 
-<sup>2</sup> The applicant shall provide the certification office and, where appropriate, the Customs Administration with the information necessary to allow them to review all the documentation and shall grant them access to the business premises.
+<sup>2</sup> The applicant shall provide the certification office and, where appropriate, the FOCBS with the information necessary to allow them to review all the documentation and shall grant them access to the business premises.
 
 <sup>3</sup>
 
@@ -224,7 +224,7 @@ The EAER shall regulate:
 
 <sup>1</sup> The certification offices may agree with individuals and businesses on simplified procedures for the issue of certifications of origin. The EAER shall regulate the details.
 
-<sup>2</sup> Agreements on simplified procedures shall require approval by the Customs Administration.
+<sup>2</sup> Agreements on simplified procedures shall require approval by the FOCBS.
 
 ###### Art. 21 Electronic certification procedure
 
@@ -238,15 +238,15 @@ The EAER shall regulate:
 
 <sup>1</sup> The certification office shall examine whether the applicant’s data as set forth in the certificate of origin is correct.
 
-<sup>2</sup> If there is reason to suspect or if it is determined that provisions of this Ordinance have been infringed, the certification office shall notify the Customs Administration, providing it with evidence of this.
+<sup>2</sup> If there is reason to suspect or if it is determined that provisions of this Ordinance have been infringed, the certification office shall notify the FOCBS, providing it with evidence of this.
 
-<sup>3</sup> The agencies, employees and representatives of the certification office shall be subject to the Government Liability Act of 14 March 1958[^12] and the duty of confidentiality under Article 320 of the Swiss Criminal Code[^13].
+<sup>3</sup> The agencies, employees and representatives of the certification office shall be subject to the Government Liability Act of 14 March 1958[^13] and the duty of confidentiality under Article 320 of the Swiss Criminal Code[^14].
 
-###### Art. 23 Verification by the certification office and the Customs Administration
+###### Art. 23 Verification by the certification office and the FOCBS
 
 <sup>1</sup> The certification office may at any time verify the information contained in a certification application or certification of origin and request information on the location and dispatch of goods, as well as samples.
 
-<sup>2</sup> The Customs Administration may at any time order a verification by the certification office or undertake this itself.
+<sup>2</sup> The FOCBS may at any time order a verification by the certification office or undertake this itself.
 
 <sup>3</sup> The applicant shall bear the cost of the verification.
 
@@ -268,29 +268,31 @@ The EAER shall regulate:
 
 <sup>2</sup> The certification offices shall retain certification applications for a minimum of five years.
 
-<sup>3</sup> Articles 97 and 98 of the Customs Ordinance of 1 November 2006[^14] govern the form in which records are kept and also the organisational and security measures.
+<sup>3</sup> Articles 97 and 98 of the Customs Ordinance of 1 November 2006[^15] govern the form in which records are kept and also the organisational and security measures.
 
-# Section 4: Supervision and Controls
+# Section 4 Supervision and Controls
 
-###### Art. 27 Competence of the Customs Administration
+###### Art. 27 Competence of the FOCBS
 
-The Customs Administration supervises the certification offices.
+The FOCBS supervises the certification offices.
 
 ###### Art. 28 Recall and revocation of certifications of origin
 
 <sup>1</sup> If a certification office has wrongly issued a certification of origin, it shall order it to be recalled.
 
-<sup>2</sup> If the recall is unsuccessful or the wrongly issued certification of origin is no longer in the territory, the Customs Administration shall order its revocation.
+<sup>2</sup> If the recall is unsuccessful or the wrongly issued certification of origin is no longer in the territory, the FOCBS shall order its revocation.
 
-<sup>3</sup> If the revocation is legally valid, the Customs Administration may also communicate this to the consignee of the goods and the competent offices in the consignee's territory.
+<sup>3</sup> If the revocation is legally valid, the FOCBS may also communicate this to the consignee of the goods and the competent offices in the consignee’s territory.
 
 ###### Art. 29 Administrative measures in relation to declarations of origin
 
-Aside from having recourse to criminal proceedings, the Customs Administration may by decree temporarily or permanently prohibit individuals or businesses that unlawfully issued declarations of origin from doing so.
+Aside from having recourse to criminal proceedings, the FOCBS may by decree temporarily or permanently prohibit individuals or businesses that unlawfully issued declarations of origin from doing so.
 
 ###### Art. 30 Supervisory measures in relation to certification offices
 
-<sup>1</sup> The certification office shall remove an individual from his appointed position if he
+<sup>1</sup>
+
+The certification office shall remove an individual from his appointed position if he:
 
 - a. continues to act in violation of his duties despite having been warned;
 - b. has been convicted of a wilful violation of this Ordinance.
@@ -299,7 +301,7 @@ Aside from having recourse to criminal proceedings, the Customs Administration m
 
 <sup>3</sup> If a certification office has repeatedly issued improper certifications of origin or has violated this Ordinance in any other way, the EAER is authorised to remove its powers of certification.
 
-# Section 5: Data Protection and Administrative Assistance
+# Section 5 Data Protection and Administrative Assistance
 
 ###### Art. 31 Information systems maintained by certification offices
 
@@ -320,51 +322,51 @@ The information system maintained by a certification office may contain the foll
 
 Authorised staff within each certification office shall have access to the data maintained in their respective information system and may process this as part of their duties.
 
-###### Art. 33 Release of data from information systems maintained by the <br>certification offices
+###### Art. 33 Release of data from information systems maintained by the certification offices
 
 <sup>1</sup> The certification offices may release data from their information systems to other certification offices for verifications conducted within the territory.
 
 <sup>2</sup> The certification offices shall, on request, release data from their information systems to the Origin and Textiles Section of the General Directorate for Customs and the Criminal Matters Division of the General Directorate for Customs, as well as to the Investigation Section of the Regional Directorates for Customs.
 
-<sup>3</sup> The release of data to domestic and foreign authorities by the Customs Administration shall be governed by Articles 112 and 113 of the Customs Act[^15].
+<sup>3</sup> The release of data to domestic and foreign authorities by the FOCBS shall be governed by Articles 112 and 113 of the Customs Act[^16].
 
 ###### Art. 34 Retention and deletion of data from information systems maintained by the certification offices
 
 Data held in information systems maintained by the certification offices shall be retained for a minimum of five years and shall be deleted or destroyed after ten years at the latest.
 
-###### Art. 35 Data protection by the Customs Administration and release of data to the certification offices
+###### Art. 35 Data protection by the FOCBS and release of data to the certification offices
 
-<sup>1</sup> Articles 110–113 of the Customs Act[^16] dealing with data protection apply *mutatis mutandis*.
+<sup>1</sup> Articles 110–113 of the Customs Act[^17] dealing with data protection apply *mutatis mutandis*.
 
-<sup>2</sup> In order to perform its duties, the Customs Administration may process data from information systems maintained by the certification offices. It may release data to these in accordance with the provisions of Article 112 of the Customs Act.
+<sup>2</sup> In order to perform its duties, the FOCBS may process data from information systems maintained by the certification offices. It may release data to these in accordance with the provisions of Article 112 of the Customs Act.
 
 ###### Art. 36 International administrative assistance
 
-<sup>1</sup> The Customs Administration may provide foreign authorities on request with administrative assistance in performing their duties with respect to certification of origin, particularly in guaranteeing the proper application of international trade and customs legislation, as well as in preventing, detecting and prosecuting violations, insofar as this is provided for by international treaty.
+<sup>1</sup> The FOCBS may provide foreign authorities on request with administrative assistance in performing their duties with respect to certification of origin, particularly in guaranteeing the proper application of international trade and customs legislation, as well as in preventing, detecting and prosecuting violations, insofar as this is provided for by international treaty.
 
-<sup>2</sup> In the absence of an international treaty, the Customs Administration may provide the relevant foreign authority on request with confirmation whether domestic certifications of origin are true and genuine.
+<sup>2</sup> In the absence of an international treaty, the FOCBS may provide the relevant foreign authority on request with confirmation whether domestic certifications of origin are true and genuine.
 
 <sup>3</sup> It may seek administrative assistance from foreign authorities in relation to certification of origin.
 
-<sup>4</sup> Article 115 paragraphs 2-4 of the Customs Act[^17] apply *mutatis muta**n**dis*.
+<sup>4</sup> Article 115 paragraphs 2–4 of the Customs Act[^18] apply *mutatis mutandis*.
 
-<sup>5</sup> The certification office concerned may be called upon by the Customs Administration for the purposes of verification. It shall provide it with proof.
+<sup>5</sup> The certification office concerned may be called upon by the FOCBS for the purposes of verification. It shall provide it with proof.
 
 ###### Art. 37 Verification of declarations of origin
 
-<sup>1</sup> The certification offices may arrange for declarations of origin that have been issued by individuals or businesses with a place of residence or registered office outside their geographical area of competence and that are being used as a preliminary document for the issue of a certificate of origin or an attestation of origin to be verified by the competent certification office or the Customs Administration.
+<sup>1</sup> The certification offices may arrange for declarations of origin that have been issued by individuals or businesses with a place of residence or registered office outside their geographical area of competence and that are being used as a preliminary document for the issue of a certificate of origin or an attestation of origin to be verified by the competent certification office or the FOCBS.
 
-<sup>2</sup> Article 115 paragraphs 2–4 of the Customs Act[^18] apply *mutatis muta**n**dis*.
+<sup>2</sup> Article 115 paragraphs 2–4 of the Customs Act[^19] apply *mutatis mutandis*.
 
-# Section 6: Rights of Appeal
+# Section 6 Rights of Appeal
 
 ###### Art. 38
 
-<sup>1</sup> Orders falling within the scope of application of this Ordinance shall be issued by the Customs Administration.
+<sup>1</sup> Orders falling within the scope of application of this Ordinance shall be issued by the FOCBS.
 
-<sup>2</sup> Rights of appeal are governed by Article 116 of the Customs Act[^19].
+<sup>2</sup> Rights of appeal are governed by Article 116 of the Customs Act[^20].
 
-# Section 7: Criminal Provisions
+# Section 7 Criminal Provisions
 
 ###### Art. 39 Offences committed by employees or representatives of the certification offices
 
@@ -444,13 +446,13 @@ shall be liable to a fine of up to 10,000 francs.
 
 <sup>2</sup> If the offender acts through negligence, the punishment shall be a fine of up to 5,000 francs.
 
-<sup>3</sup> Referral to a criminal court under Article 285 or 286 of the Swiss Criminal Code is reserved[^20].
+<sup>3</sup> Referral to a criminal court under Article 285 or 286 of the Swiss Criminal Code is reserved[^21].
 
 ###### Art. 46 Prosecution
 
-<sup>1</sup> Offences shall be prosecuted and judged in accordance with this Ordinance and with the Federal Act of 22 March 1974[^21] on Administrative Criminal Law.
+<sup>1</sup> Offences shall be prosecuted and judged in accordance with this Ordinance and with the Federal Act of 22 March 1974[^22] on Administrative Criminal Law.
 
-<sup>2</sup> The prosecuting and judging authority shall be the Customs Administration.
+<sup>2</sup> The prosecuting and judging authority shall be the FOCBS.
 
 <sup>3</sup> It may call on the certification offices for assistance with the investigation.
 
@@ -458,15 +460,15 @@ shall be liable to a fine of up to 10,000 francs.
 
 The time limits for prosecution shall be governed by Article 7 paragraph 3 of the Federal Act of 25 June 1982 on International Trade Measures.
 
-## Section 8: Final Provisions
+# Section 8 Final Provisions
 
 ###### Art. 48 Implementation
 
-The Customs Administration and the certification offices shall be responsible for implementation.
+The FOCBS and the certification offices shall be responsible for implementation.
 
 ###### Art. 49 Repeal of current legislation
 
-The Ordinance of 4 July 1984[^22] on the Certification of Origin is repealed
+The Ordinance of 4 July 1984[^23] on the Certification of Origin is repealed.
 
 ###### Art. 50 Amendment of current legislation
 
@@ -474,7 +476,7 @@ The amendment of current legislation is set out in the Annex.
 
 ###### Art. 51 Transitional provision
 
-Agreements falling under Article 20 that have been concluded on the basis of Article 12*a* of the Ordinance of 4 July 1984[^23] on the Certification of Origin shall remain valid.
+Agreements falling under Article 20 that have been concluded on the basis of Article 12*a* of the Ordinance of 4 July 1984[^24] on the Certification of Origin shall remain valid.
 
 ###### Art. 52 Commencement
 
@@ -486,29 +488,30 @@ Annex
 
 # Amendment of current legislation
 
-…[^24]
+…[^25]
 
 [^1]: SR 946.201
-[^2]: SR 0.632.20 Annex 1A.11
+[^2]: SR 0.632.20, Annex 1A.11
 [^3]: SR 0.631.121.1
 [^4]: Wording according to the Protocol of Amendment of 26 June 1999 to the Convention; SR 0.631.21
-[^5]: SR 0.632.20 Annex 1A.9
+[^5]: SR 0.632.20, Annex 1A.9
 [^6]: SR 0.632.11
-[^7]: The name of this administrative unit was amended on 1 Jan. 2013 in application of the Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1). This amendment has been made throughout the text.
-[^8]: SR 631.0
-[^9]: Inserted by No I 7 of the Ordinance of 6 June 2014 on Official Processing Times for Matters within the Jurisdiction of the Federal Customs Administration, in force since 1 Sept. 2014 (AS 2014 2051).
-[^10]: SR 631.035
-[^11]: SR 172.041.1
-[^12]: SR 170.32
-[^13]: SR 311.0
-[^14]: SR 631.01
-[^15]: SR 631.0
+[^7]: The name of this administrative unit was amended on 1 Jan. 2013 in application of the Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). This amendment has been made throughout the text.
+[^8]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^9]: SR 631.0
+[^10]: Inserted by No I 7 of the Ordinance of 6 June 2014 on Official Processing Times for Matters within the Jurisdiction of the Federal Customs Administration, in force since 1 Sept. 2014 (AS 2014 2051).
+[^11]: SR 631.035
+[^12]: SR 172.041.1
+[^13]: SR 170.32
+[^14]: SR 311.0
+[^15]: SR 631.01
 [^16]: SR 631.0
 [^17]: SR 631.0
 [^18]: SR 631.0
 [^19]: SR 631.0
-[^20]: SR 311.0
-[^21]: SR 313.0
-[^22]: [AS 1984 913, 1987 2675, 1993 2429, 2000 187 Art. 21 No. 20, 2006 2995 Annex 4 No. II 16 4705 No. II 110]
-[^23]: [AS 1984 913, 1987 2675, 1993 2429, 2000 187 Art. 21 No. 20, 2006 2995 Annex 4 No. II 16 4705 No. II 110]
-[^24]: The amendments may be consulted under AS 2008 1833.
+[^20]: SR 631.0
+[^21]: SR 311.0
+[^22]: SR 313.0
+[^23]: [AS 1984 913; 1987 2675; 1993 2429; 2000 187 Art. 21 No 20; 2006 2995 Annex 4 No II 16, 4705 No II 110]
+[^24]: [AS 1984 913; 1987 2675; 1993 2429; 2000 187 Art. 21 No 20; 2006 2995 Annex 4 No II 16, 4705 No II 110]
+[^25]: The amendments may be consulted under AS 2008 1833.
