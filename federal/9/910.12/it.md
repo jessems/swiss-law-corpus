@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20210101-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla protezione delle denominazioni di origine e delle indicazioni
 
 (Ordinanza DOP/IGP)
 
-del 28 maggio 1997 (Stato 1° gennaio 2021)
+del 28 maggio 1997 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -337,7 +337,7 @@ Sono parimenti vietati:
 
 <sup>1</sup> Chiunque utilizzi una denominazione di origine registrata o un’indicazione geografica deve affidare a un organismo di certificazione definito nell’elenco degli obblighi il controllo della produzione, della trasformazione o dell’elaborazione del prodotto.
 
-<sup>1bis</sup> Il nome o il numero di codice dell’organismo di certificazione deve essere indicato sull’etichetta o sull’imballaggio del prodotto che beneficia di una DOP o di un’IGP. [^54]
+<sup>1bis</sup> ... [^54]
 
 <sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^55] stabilisce le esigenze minime relative al controllo.[^56]
 
@@ -465,13 +465,17 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 
 <sup>3</sup> Gli organismi di certificazione svizzeri che, prima dell’entrata in vigore della modifica dell’11 novembre 2020, esercitavano già attività nel quadro della presente ordinanza e che sono accreditati conformemente all’articolo 19 capoverso 2 lettera a, sono considerati organismi di certificazione autorizzati conformemente all’articolo 19 capoverso 1.
 
+###### Art. 23b[^73] Disposizione transitoria della modifica del 3 novembre 2021
+
+I prodotti che recano una denominazione registrata possono essere etichettati secondo il diritto anteriore (art. 18 cpv. 1<sup>bis</sup>) fino all’esaurimento delle scorte delle etichette o degli imballaggi.
+
 ###### Art. 24 Modifica del diritto previgente
 
-...[^73]
+...[^74]
 
-###### Art. 25[^74]
+###### Art. 25[^75]
 
-###### Art. 26[^75] Entrata in vigore
+###### Art. 26[^76] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
@@ -530,7 +534,7 @@ Allegato
 [^51]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
 [^52]: Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
 [^53]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^54]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
+[^54]: Introdotto dal n. I dell’O dell’11 nov. 2020 (RU 2020 5445). Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 681).
 [^55]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^56]: Introdotto dal n. I 10 dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 303).
 [^57]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
@@ -549,6 +553,7 @@ Allegato
 [^70]: Abrogato dall’all. n. 5 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
 [^71]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
 [^72]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
-[^73]: La mod. può essere consultata alla RU 1997 1198.
-[^74]: Abrogato dal n. I dell’O del 12 gen. 2000, con effetto dal 1° gen. 2000 (RU 2000 379).
-[^75]: Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+[^73]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 681).
+[^74]: La mod. può essere consultata alla RU 1997 1198.
+[^75]: Abrogato dal n. I dell’O del 12 gen. 2000, con effetto dal 1° gen. 2000 (RU 2000 379).
+[^76]: Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).

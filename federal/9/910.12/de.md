@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20210101-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über den Schutz von Ursprungsbezeichnungen <br>und geografischen 
 
 (GUB/GGA-Verordnung)
 
-vom 28. Mai 1997 (Stand am 1. Januar 2021)
+vom 28. Mai 1997 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -158,7 +158,7 @@ Das Pflichtenheft enthält folgende Angaben:
 - c.[^25] die Beschreibung des Erzeugnisses, insbesondere seine Rohstoffe und seine physischen, chemischen, mikrobiologischen und organoleptischen Haupteigenschaften; für waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse enthält es die Beschreibung der Holzart und der physischen oder anderer charakteristischer Eigenschaften;
 - d. die Beschreibung der Herstellungsmethode;
 - e.[^26] die Bezeichnung einer oder mehrerer Zertifizierungsstellen und die Mindestanforderungen an die Kontrolle;
-- f.[^27] ...
+- f.[^27] …
 
 <sup>2</sup>
 
@@ -306,7 +306,7 @@ Absatz 1 gilt insbesondere:
 - b. wenn sie übersetzt wird;
 - c. wenn sie zusammen mit Ausdrücken wie «Art», «Typ», «Verfahren», «Fasson», «Nachahmung», «nach Rezept» oder dergleichen verwendet wird;
 - d. wenn die Herkunft des Erzeugnisses angegeben wird;
-- e.[^48] ...
+- e.[^48] …
 
 <sup>3</sup>
 
@@ -337,7 +337,7 @@ In der Sachbezeichnung eines verarbeiteten Erzeugnisses oder in deren Nähe darf
 
 <sup>1</sup> Wer eine eingetragene Ursprungsbezeichnung oder geografische Angabe verwendet, muss die im Pflichtenheft aufgeführten Zertifizierungsstellen mit der Kontrolle der Erzeugung, Verarbeitung oder Veredelung des entsprechenden Erzeugnisses betrauen.[^54]
 
-<sup>1bis</sup> Auf der Etikette oder der Verpackung des Erzeugnisses mit GUB oder GGA muss der Name oder die Codenummer der Zertifizierungsstelle angegeben werden.[^55]
+<sup>1bis</sup> …[^55]
 
 <sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^56] legt die Mindestanforderungen an die Kontrolle fest.[^57]
 
@@ -422,7 +422,7 @@ Die Überwachungstätigkeit des BLW umfasst insbesondere:
 
 <sup>3</sup> Das BLW stellt im Rahmen seiner Überwachungstätigkeit sicher, dass die Anforderungen nach den Artikeln 19 und 19*a* Absatz 2 erfüllt sind.
 
-<sup>4</sup> ...[^67]
+<sup>4</sup> …[^67]
 
 <sup>5</sup> Es kann Weisungen an die Zertifizierungsstellen erlassen. Die Weisungen umfassen auch einen Katalog zur Harmonisierung des Vorgehens der Zertifizierungsstellen bei Unregelmässigkeiten.
 
@@ -465,13 +465,17 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 
 <sup>3</sup> Schweizerische Zertifizierungsstellen, die nach Artikel 19 Absatz 2 Buchstabe a akkreditiert sind und bereits vor Inkrafttreten der Änderung vom 11. November 2020 Tätigkeiten nach dieser Verordnung ausgeübt haben, gelten als zugelassene Zertifizierungsstellen nach Artikel 19 Absatz 1.
 
+###### Art. 23b[^74] Übergangsbestimmung zur Änderung vom 3. November 2021
+
+Erzeugnisse mit einer eingetragenen Bezeichnung können nach bisherigem Recht (Art. 18 Abs. 1<sup>bis</sup>) etikettiert werden, bis die Etiketten- oder Verpackungsbestände aufgebraucht sind.
+
 ###### Art. 24 Änderung bisherigen Rechts
 
-...[^74]
+…[^75]
 
-###### Art. 25[^75]
+###### Art. 25[^76]
 
-###### Art. 26[^76] Inkrafttreten
+###### Art. 26[^77] Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
@@ -531,7 +535,7 @@ Anhang
 [^52]: Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379). Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
 [^53]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
 [^54]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^55]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
+[^55]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020 (AS 2020 5445). Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 681).
 [^56]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^57]: Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 303).
 [^58]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
@@ -550,6 +554,7 @@ Anhang
 [^71]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
 [^72]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
 [^73]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
-[^74]: Die Änderung kann unter AS 1997 1198 konsultiert werden.
-[^75]: Aufgehoben durch Ziff. I der V vom 12. Jan. 2000, mit Wirkung seit 1. Jan. 2000 (AS 2000 379).
-[^76]: Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573).
+[^74]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 681).
+[^75]: Die Änderung kann unter AS 1997 1198 konsultiert werden.
+[^76]: Aufgehoben durch Ziff. I der V vom 12. Jan. 2000, mit Wirkung seit 1. Jan. 2000 (AS 2000 379).
+[^77]: Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573).

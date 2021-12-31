@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinance of 28 May 1997 on the Protection of Designations of Origin and Geographical Indications for Agricultural Products and Processed Agricultural Products (PDO/PGI Ordinance)"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20210101/en/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20210101-en-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20220101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on the Protection of Designations of Origin and Geographical Indica
 
 (PDO/PGI Ordinance)
 
-of 28 May 1997 (Status as of 1 January 2021)
+of 28 May 1997 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -342,7 +342,7 @@ No reference may be made to the use of a product with a protected name as an ing
 
 <sup>1</sup> Any person who uses a designation of origin or geographical indication must entrust the certification bodies listed in the product specification with control of the production, processing or refining of the product in question.[^54]
 
-<sup>1bis</sup> The name or the code number of the certification body must be indicated on the label or the packaging of the product with a PDO or PGI.[^55]
+<sup>1bis</sup> …[^55]
 
 <sup>2</sup> The Federal Department of Economic Affairs, Education and Research[^56] shall lay down the minimum requirements for control procedures.[^57]
 
@@ -470,13 +470,17 @@ In doing so, FOAG shall verify in particular whether the certification body has 
 
 <sup>3</sup> Swiss certification bodies that are accredited under Article 19 paragraph 2 letter a and were already carrying out activities pursuant to this Ordinance before the Amendment of 11 November 2020 came into force are deemed to be authorised certification bodies under Article 19 paragraph 1.
 
+###### Art. 23b[^74] Transitional provision to the Amendment of 3 November 2021
+
+Products with a registered name may be labelled according to the previous law (Art. 18 para. 1<sup>bis</sup>) until the stocks of labels or packaging are used up.
+
 ###### Art. 24 Amendment of current legislation
 
-...[^74]
+...[^75]
 
-###### Art. 25[^75]
+###### Art. 25[^76]
 
-###### Art. 26[^76] Commencement
+###### Art. 26[^77] Commencement
 
 This Ordinance comes into force on 1 July 1997.
 
@@ -536,7 +540,7 @@ Annex
 [^52]: Inserted by No I of the O of 12 Jan. 2000 (AS 2000 379). Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
 [^53]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
 [^54]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^55]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^55]: Inserted by No I of the O of 11 Nov. 2020 (AS 2020 5445). Repealed by No I of the O of 3 Nov. 2021, with effect from 1 Jan. 2022 (AS 2021 681).
 [^56]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
 [^57]: Inserted by No I 10 of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 303).
 [^58]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
@@ -555,6 +559,7 @@ Annex
 [^71]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
 [^72]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
 [^73]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
-[^74]: The amendment may be consulted under AS 1997 1198.
-[^75]: Repealed by No I of the O of 12 Jan. 2000, with effect from 1 Jan. 2000 (AS 2000 379).
-[^76]: Amended by No III para. 2 No 2 of the O of 27 March 2002, in force since 1 May 2002 (AS 2002 573).
+[^74]: Inserted by No I of the O of 3 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 681).
+[^75]: The amendment may be consulted under AS 1997 1198.
+[^76]: Repealed by No I of the O of 12 Jan. 2000, with effect from 1 Jan. 2000 (AS 2000 379).
+[^77]: Amended by No III para. 2 No 2 of the O of 27 March 2002, in force since 1 May 2002 (AS 2002 573).
