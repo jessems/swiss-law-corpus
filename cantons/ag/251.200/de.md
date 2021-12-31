@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207337/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EG StPO)
-Vom 16. März 2010 (Stand 1. Juli 2021)
+Vom 16. März 2010 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung,
@@ -313,6 +313,8 @@ Person zustellen, die im Rahmen des Verfahrens ein Gutachten gemäss den Art. 18
 4 Die Staatsanwaltschaften können medizinischen Hilfskräften, Ärzten und Spitälern
 Einsicht in Obduktionsgutachten gewähren, wenn sie die das Gutachten betreffende
 Person vor dem Tod medizinisch betreut haben. *
+4bis Die Kantonspolizei ist die für Fälle häuslicher Gewalt zuständige Stelle gemäss
+Art. 55a Abs. 2 StGB. *
 
 1)
 
@@ -321,6 +323,10 @@ Person vor dem Tod medizinisch betreut haben. *
 SAR 531.200
 
 251.200
+5 Die Staatsanwaltschaften und die Gerichte informieren die Fachstellen gemäss § 41a
+
+Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 1) über Sistierungen und Einstellungen von Verfahren gemäss Art. 55a StGB.
+*
 § 25
 Bekanntmachung von Entscheiden
 1 Die öffentliche Bekanntmachung von Gerichtsentscheiden erfolgt im Amtsblatt.
@@ -352,6 +358,9 @@ Personen und Leichen, die Legalinspektion oder die Legalobduktion vorzunehmen
 haben.
 2 Er regelt die Durchführung der ärztlichen Untersuchung, der Legalinspektion und
 der Legalobduktion durch Verordnung.
+1)
+
+SAR 851.200
 
 9
 
@@ -878,6 +887,8 @@ Beschluss
 08.12.2020
 08.12.2020
 08.12.2020
+23.03.2021
+23.03.2021
 
 22
 
@@ -920,6 +931,8 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2022
+01.01.2022
 
 Element
 § 6 Abs. 3
@@ -960,6 +973,8 @@ Titel 12.4
 § 38c
 § 38d
 § 55d
+§ 24 Abs. 4bis
+§ 24 Abs. 5
 
 Änderung
 geändert
@@ -995,6 +1010,8 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1040,6 +1057,8 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 2021/07-03
+2021/12-12
+2021/12-12
 
 251.200
 Änderungstabelle - Nach Paragraph
@@ -1060,6 +1079,8 @@ Element
 § 24
 § 24 Abs. 2bis
 § 24 Abs. 4
+§ 24 Abs. 4bis
+§ 24 Abs. 5
 § 30 Abs. 1, lit. e)
 § 30 Abs. 1, lit. f)
 § 38
@@ -1100,6 +1121,8 @@ Beschluss
 08.12.2020
 08.12.2020
 08.12.2020
+23.03.2021
+23.03.2021
 08.12.2020
 08.12.2020
 08.12.2020
@@ -1140,6 +1163,8 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2022
+01.01.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1178,6 +1203,8 @@ eingefügt
 eingefügt
 eingefügt
 Titel geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -1220,6 +1247,8 @@ AGS Fundstelle
 2021/07-03
 2021/07-03
 2021/07-03
+2021/12-12
+2021/12-12
 2021/07-03
 2021/07-03
 2021/07-03
