@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation et l’exportation de légumes, de fruits et d
 
 (OIELFP)
 
-du 7 décembre 1998 (Etat le 1<sup>er</sup> janvier 2021)
+du 7 décembre 1998 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -244,8 +244,8 @@ Les normes de commercialisation communautaires pour les marchandises énumérée
 | 0706 | Carottes, navets, betteraves à salade, salsifis, céleris-raves, radis et racines comestibles similaires, à l’état frais ou réfrigéré |
 | 0707 | Concombres et cornichons, à l’état frais ou réfrigéré |
 | 0708 | Légumes à cosse, écossés ou non, à l’état frais ou réfrigéré |
-| ex 0709 | Autres légumes, à l’état frais ou réfrigéré, à l’exclusion des champignons non cultivés de la position 0709.5900, des piments du genre *Capsicum* ou du genre *Pimenta* de la position 0709.6090, des olives de la position 0709.9200, du maïs doux et des câpres de la position 0709.9999 ainsi que des germes comestibles issus de la germination de semences de la position 0709 |
-| ex 0802 | Autres fruits à coques, frais ou secs, même sans leurs coques ou décortiqués, à l’exclusion des amandes amères de la position 0802.1100, des amandes sans coques de la position 0802.1200, des noisettes sans coques de la position 0802.22, des noix communes sans coques de la position 0802.32, des pistaches des positions 0802.51 et 0802.52, des noix macadamia des positions 0802.61 et 0802.62, des noix de cola (Cola spp.) de la position 0802.7000, des noix d’arec de la position 0802.8000 et des autres fruits à coques de la position 0802.90 |
+| ex 0709 | Autres légumes, à l’état frais ou réfrigéré, à l’exclusion des champignons non cultivés des positions 0709.5200/5900, des piments du genre *Capsicum* ou du genre *Pimenta* de la position 0709.6090, des olives de la position 0709.9200, du maïs doux et des câpres de la position 0709.9999 ainsi que des germes comestibles issus de la germination de semences de la position 0709 |
+| ex 0802 | Autres fruits à coques, frais ou secs, même sans leurs coques ou décortiqués, à l’exclusion des amandes amères de la position 0802.1100, des amandes sans coques de la position 0802.1200, des noisettes sans coques de la position 0802.22, des noix communes sans coques de la position 0802.32, des pistaches des positions 0802.51 et 0802.52, des noix macadamia des positions 0802.61 et 0802.62, des noix de cola (Cola spp.) de la position 0802.7000, des noix d’arec de la position 0802.8000, des pignons des positions 0802.9100 à 0802.9200 et des autres fruits à coques de la position 0802.9900 |
 | ex 0803.1000 | Plantains, frais |
 | 0804.2010 | Figues, fraîches |
 | 0804.3000 | Ananas |
@@ -299,7 +299,7 @@ Annexe 2
 [^24]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
 [^26]: Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^27]: RS 916.121.100
+[^27]: [RO 2000 394; 2001 452; 2004 4393; 2006 3313; 2010 4593; 2011 5403. RO 2016 3331 art. 5]. Voir actuellement l’O de l’OFAG du 16 sept. 2016 (RS 916.121.100).
 [^28]: RS 631.01
 [^29]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6265).
 [^30]: Introduit par le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).

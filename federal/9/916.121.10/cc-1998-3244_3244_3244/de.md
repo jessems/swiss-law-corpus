@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ein- und Ausfuhr von Gemüse, <br>Obst und Gartenbauerz
 
 (VEAGOG)
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2021)
+vom 7. Dezember 1998 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -244,8 +244,8 @@ Die Vermarktungsnormen der Europäischen Union für die unten aufgeführten Ware
 | 0706 | Karotten und Speisemöhren, Speiserüben, rote Rüben, Schwarzwurzeln, Knollensellerie, Rettiche und ähnliche geniessbare Wurzeln, frisch oder gekühlt |
 | 0707 | Gurken und Cornichons, frisch oder gekühlt |
 | 0708 | Hülsenfrüchte, auch ausgelöst, frisch oder gekühlt |
-| ex 0709 | Anderes Gemüse, frisch oder gekühlt, ausgenommen nicht gezüchtete Pilze der Position 0709.5900, Früchte der Gattungen *Capsicum* oder *Pimenta* der Position 0709.6090, Oliven der Position 0709.9200, Zuckermais und Kapern der Position 0709.9999 sowie essbare Sprossen aus gekeimten Samen der Position 0709 |
-| ex 0802 | Andere Schalenfrüchte, frisch oder getrocknet, auch ohne Schalen oder enthäutet, ausgenommen bittere Mandeln der Position 0802.1100, Mandeln ohne Schale der Position 0802.1200, Haselnüsse ohne Schale der Position 0802.22, Walnüsse ohne Schale der Position 0802.32, Pistazien der Positionen 0802.51 und 0802.52, Macadamia-Nüsse der Positionen 0802.61 und 0802.62, Kolanüsse (Cola spp.) der Position 0802.7000, Arekanüsse der Position 0802.8000 sowie andere Schalenfrüchte der Position 0802.90 |
+| ex 0709 | Anderes Gemüse, frisch oder gekühlt, ausgenommen nicht gezüchtete Pilze der Positionen 0709.5200/5900, Früchte der Gattungen *Capsicum* oder *Pimenta* der Position 0709.6090, Oliven der Position 0709.9200, Zuckermais und Kapern der Position 0709.9999 sowie essbare Sprossen aus gekeimten Samen der Position 0709 |
+| ex 0802 | Andere Schalenfrüchte, frisch oder getrocknet, auch ohne Schalen oder enthäutet, ausgenommen bittere Mandeln der Position 0802.1100, Mandeln ohne Schale der Position 0802.1200, Haselnüsse ohne Schale der Position 0802.22, Walnüsse ohne Schale der Position 0802.32, Pistazien der Positionen 0802.51 und 0802.52, Macadamia-Nüsse der Positionen 0802.61 und 0802.62, Kolanüsse (Cola spp.) der Position 0802.7000, Arekanüsse der Position 0802.8000, Pinienkerne der Positionen 0802.9100/0802.9200 sowie <br>andere Schalenfrüchte der Position 0802.9900 |
 | ex 0803.1000 | Mehlbananen, frisch |
 | 0804.2010 | Feigen, frisch |
 | 0804.3000 | Ananas |
@@ -297,7 +297,7 @@ Anhang 2
 [^22]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
 [^23]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 936).
 [^24]: Fassung gemäss Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^25]: SR 916.121.100
+[^25]: [AS 2000 394; 2001 452; 2004 4393; 2006 3313; 2010 4593; 2011 5403. AS 2016 3331 Art. 5]. Siehe heute: die V des BLW vom 16. Sept. 2016 (SR 916.121.100).
 [^26]: SR 631.01
 [^27]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6265).
 [^28]: Eingefügt durch Anhang 4 Ziff. 51 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
