@@ -4,24 +4,24 @@ sr: "916.111.311.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/72_72_72"
 title: "Ordinanza del 21 dicembre 1988 per l'applicazione della Convenzione concernente l'aiuto alimentare dell'Accordo internazionale sul grano del 1986"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/72_72_72/20130101/it/xml/fedlex-data-admin-ch-eli-cc-1989-72_72_72-20130101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/72_72_72/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1989-72_72_72-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 916.111.311.2
 
-Ordinanza <br>per l’applicazione della Convenzione <br>concernente l’aiuto alimentare dell’Accordo <br>internazionale sul grano del 1986**[^1]**
+Ordinanza <br>per l’applicazione della Convenzione concernente l’aiuto alimentare dell’Accordo internazionale sul grano del 1986<sup>[^1]</sup>
 
-del 21 dicembre 1988 (Stato 1° gennaio 2013)
+del 21 dicembre 1988 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-in esecuzione della Convenzione del 13 marzo 1986[^2]<br>concernente l’aiuto alimentare dell’accordo internazionale sul grano del 1986,
+in esecuzione della Convenzione del 13 marzo 1986[^2] concernente l’aiuto alimentare dell’accordo internazionale sul grano del 1986,
 
 ordina:
 
-###### Art. 1 Uffici federali competenti per l’applicazione e l’esecuzione <br>della Convenzione
+###### Art. 1 Uffici federali competenti per l’applicazione e l’esecuzione della Convenzione
 
 <sup>1</sup> Le questioni di principio relative all’applicazione della Convenzione del 13 marzo 1986[^3] concernente l’aiuto alimentare dell’accordo internazionale sul grano del 1986 (Convenzione) sono trattate dal Comitato interdipartimentale di cooperazione allo sviluppo e d’aiuto umanitario internazionali (CICSA) giusta l’articolo 24 dell’ordinanza del 12 dicembre 1977[^4] su la cooperazione allo sviluppo e l’aiuto umanitario internazionali. L’Ufficio federale dell’agricoltura[^5] e altri uffici federali interessati partecipano alle sedute.
 
@@ -32,15 +32,15 @@ Per il resto sono incaricati dell’applicazione e dell’esecuzione della Conve
 - a. la Direzione della cooperazione allo sviluppo e dell’aiuto umanitario del Dipartimento federale degli affari esteri;
 - b. Ufficio federale dell’agricoltura del Dipartimento federale dell’economia, della formazione e della ricerca.[^6]
 
-###### Art. 2 Mezzi finanziari
+###### Art. 2[^7] Mezzi finanziari
 
-I mezzi necessari per l’applicazione della Convenzione sono iscritti nel preventivo del Dipartimento federale degli affari esteri e addebitati al credito quadro per la prosecuzione dell’aiuto internazionale umanitario della Confederazione.
+I mezzi necessari per l’applicazione della Convenzione sono iscritti nel preventivo del Dipartimento federale degli affari esteri e addebitati al credito d’impegno per la prosecuzione dell’aiuto internazionale umanitario della Confederazione
 
 ###### Art. 3 Assegnazione delle forniture di soccorso
 
 <sup>1</sup> Le forniture di soccorso, sotto forma di cereali o di loro prodotti trasformati, sono assegnate ai beneficiari, direttamente o per il tramite di organizzazioni internazionali e opere assistenziali private, dalla Direzione della cooperazione allo sviluppo e dell’aiuto umanitario d’intesa con l’Ufficio federale dell’agricoltura.
 
-<sup>2</sup> Le competenze finanziarie sono regolate dall’articolo 16 capoverso 2 e dall’allegato 2 dell’ordinanza del 12 dicembre 1977[^7] su la cooperazione allo sviluppo e l’aiuto umanitario internazionali.
+<sup>2</sup> Le competenze finanziarie sono regolate dall’articolo 16 capoverso 2 e dall’allegato 2 dell’ordinanza del 12 dicembre 1977[^8] su la cooperazione allo sviluppo e l’aiuto umanitario internazionali.
 
 ###### Art. 4 Conclusione di accordi
 
@@ -52,7 +52,7 @@ L’Ufficio federale dell’agricoltura, d’intesa con la Direzione della coope
 
 ###### Art. 6 Disposizioni finali
 
-<sup>1</sup> Il decreto del Consiglio federale del 26 gennaio 1972[^8] per l’esecuzione dell’accordo internazionale sui cereali del 1971 (convenzione concernente l’aiuto alimentare) è abrogato.
+<sup>1</sup> Il decreto del Consiglio federale del 26 gennaio 1972[^9] per l’esecuzione dell’accordo internazionale sui cereali del 1971 (convenzione concernente l’aiuto alimentare) è abrogato.
 
 <sup>2</sup> La presente ordinanza entra in vigore il 1° gennaio 1989.
 
@@ -62,5 +62,6 @@ L’Ufficio federale dell’agricoltura, d’intesa con la Direzione della coope
 [^4]: RS 974.01
 [^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° giu. 1993. Di detta mod. è tenuto conto in tutto il presente testo.
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^7]: RS 974.01
-[^8]: [RU 1972 218, 1983 1055 art. 14]
+[^7]: Nuovo testo giusta l’all. n. 6 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^8]: RS 974.01
+[^9]: [RU 1972 218, 1983 1055 art. 14]
