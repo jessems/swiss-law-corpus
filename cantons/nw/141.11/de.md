@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "141.11"
 title: "Vollzugsverordnung zum Publikationsgesetz"
 lang: "de"
-version: "2017-05-15"
-source: "https://www.lexfind.ch/tolv/210698/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/229214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13294"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 Vollzugsverordnung
 zum Publikationsgesetz
 (Publikationsverordnung)
-vom 19. Dezember 2001 (Stand 15. Mai 2017)
+vom 19. Dezember 2001 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 19
 des Gesetzes vom 19. April 2000 über die amtlichen Veröffentlichungen
 (Publikationsgesetz)1),
 beschliesst:
-
 1 Amtsblatt
 § 1
 
@@ -308,21 +307,16 @@ A1 Anhang: Preise und Tarife
 Preise der amtlichen Publikationsorgane
 
 Amtsblatt: *
-1.
-Jahresabonnement:
-2.
-Halbjahresabonnement:
-3.
-Einzelnummer:
-4.
-Jahresabonnement für Auswärtige:
+1. * Jahresabonnement:
+2. * Halbjahresabonnement:
+3. * Einzelnummer:
+4. * Jahresabonnement für Auswärtige:
 5.
 Online-Ausgabe:
 
-Fr. 49.–
-Fr. 32.–
-Fr. 1.–
 Fr. 55.–
+Fr. 36.–
+Fr. 1.Fr. 62.–
 kostenlos
 
 Gesetzessammlung:
@@ -380,7 +374,6 @@ Fr. 252.–
 Fr. 324.–
 
 141.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -442,10 +435,49 @@ geändert
 
 A 2017, 837
 
+02.11.2021
+
+01.01.2022
+
+§ A1-1 Abs. 1, 1.
+
+geändert
+
+A 2021, 2054
+
+02.11.2021
+
+01.01.2022
+
+§ A1-1 Abs. 1, 2.
+
+geändert
+
+A 2021, 2054
+
+02.11.2021
+
+01.01.2022
+
+§ A1-1 Abs. 1, 3.
+
+geändert
+
+A 2021, 2054
+
+02.11.2021
+
+01.01.2022
+
+§ A1-1 Abs. 1, 4.
+
+geändert
+
+A 2021, 2054
+
 7
 
 141.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -496,6 +528,46 @@ A 2008, 2321
 geändert
 
 A 2017, 837
+
+§ A1-1 Abs. 1, 1.
+
+02.11.2021
+
+01.01.2022
+
+geändert
+
+A 2021, 2054
+
+§ A1-1 Abs. 1, 2.
+
+02.11.2021
+
+01.01.2022
+
+geändert
+
+A 2021, 2054
+
+§ A1-1 Abs. 1, 3.
+
+02.11.2021
+
+01.01.2022
+
+geändert
+
+A 2021, 2054
+
+§ A1-1 Abs. 1, 4.
+
+02.11.2021
+
+01.01.2022
+
+geändert
+
+A 2021, 2054
 
 § A1-2
 
