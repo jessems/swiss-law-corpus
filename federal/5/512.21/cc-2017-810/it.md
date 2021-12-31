@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordinanza del 22 novembre 2017 concernente l'obbligo di prestare servizio militare (OOPSM)"
 short: "OOPSM"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-810-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-810-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’obbligo di prestare servizio militare
 
 (OOPSM)
 
-del 22 novembre 2017 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 22 novembre 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1439,7 +1439,7 @@ I comandanti di circondario sono competenti per:
   - 5. lingua materna,
   - 6. professione,
   - 7. indirizzo di domicilio,
-  - 8. numero d’assicurato AVS;
+  - 8. numero AVS[^70];
 - b. la tenuta dei dati di controllo secondo la lettera a delle persone soggette all’obbligo di leva;
 - c. la tenuta dei dati di controllo secondo la lettera a relativi alle persone soggette all’obbligo di prestare servizio militare, sempre che secondo il diritto federale non sia competente al riguardo un altro organo;
 - d. il rilascio e la consegna prima del reclutamento del libretto di servizio alle persone soggette all’obbligo di prestare servizio militare;
@@ -1523,17 +1523,17 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Dopo il 1° gennaio 2018, su domanda del militare e del comando competente, gli ufficiali subalterni e i capitani, nonché gli ufficiali specialisti incorporati in una funzione d’ufficiale prevista per ufficiali subalterni o capitani, possono essere autorizzati a prorogare l’obbligo di prestare servizio militare sino al 31 dicembre 2022 al più tardi, se sono adempiute le condizioni per la proroga di tale obbligo secondo l’articolo 21 capoverso 1.
 
-###### Art. 109 Totale obbligatorio di giorni di servizio d’istruzione in caso di promozione o assunzione della funzione prima del 1° gennaio 2018 (art. 42 LM)[^70]
+###### Art. 109 Totale obbligatorio di giorni di servizio d’istruzione in caso di promozione o assunzione della funzione prima del 1° gennaio 2018 (art. 42 LM)[^71]
 
 <sup>1</sup>
 
-I seguenti militari promossi al loro grado attuale prima del 1° gennaio 2018 devono prestare il seguente numero complessivo di giorni computabili di servizio d’istruzione:[^71]
+I seguenti militari promossi al loro grado attuale prima del 1° gennaio 2018 devono prestare il seguente numero complessivo di giorni computabili di servizio d’istruzione:[^72]
 
 - a. gli appuntati capi: 245 giorni;
-- a<sup>bis</sup>.[^72] gli appuntati capi granatieri: 280 giorni;
+- a<sup>bis</sup>.[^73] gli appuntati capi granatieri: 280 giorni;
 - b. i caporali: 260 giorni;
 - c. i sergenti: 400 giorni;
-- d.[^73] i sergenti granatieri e gli esploratori paracadutisti: 425 giorni;
+- d.[^74] i sergenti granatieri e gli esploratori paracadutisti: 425 giorni;
 - e. i sergenti capi: 430 giorni;
 - f. i sergenti maggiori: 450 giorni;
 - g. i sergenti maggiori capi e i furieri: 500 giorni;
@@ -1548,11 +1548,11 @@ I seguenti militari che hanno assolto la scuola ufficiali prima del 31 dicembre 
 
 - a. medici militari e farmacisti: 456 giorni;
 - b. dentisti: 538 giorni;
-- c. veterinari: 536 giorni.[^74]
+- c. veterinari: 536 giorni.[^75]
 
-<sup>3</sup> I capitani e gli ufficiali superiori promossi al loro grado attuale o attribuiti alla loro funzione attuale prima del 1° gennaio 2018 e per i quali non è previsto alcun avanzamento, prestano servizi d’istruzione durante un periodo da quattro a otto anni.[^75]
+<sup>3</sup> I capitani e gli ufficiali superiori promossi al loro grado attuale o attribuiti alla loro funzione attuale prima del 1° gennaio 2018 e per i quali non è previsto alcun avanzamento, prestano servizi d’istruzione durante un periodo da quattro a otto anni.[^76]
 
-###### Art. 109a[^76] Totale obbligatorio di giorni di servizio d’istruzione per i militari non incorporati nell’esercito attivo per motivi d’effettivo (art. 60 LM)
+###### Art. 109a[^77] Totale obbligatorio di giorni di servizio d’istruzione per i militari non incorporati nell’esercito attivo per motivi d’effettivo (art. 60 LM)
 
 Ai militari che prima del 31 dicembre 2017 non avevano ancora adempiuto il totale obbligatorio di giorni di servizio d’istruzione e che per motivi d’effettivo non erano incorporati nell’esercito attivo sono computati per ogni anno civile della mancata incorporazione 19 giorni sul totale obbligatorio di giorni di servizio d’istruzione, dedotti i giorni di servizio d’istruzione effettivamente prestati o differiti per motivi personali nel corrispondente anno.
 
@@ -1576,7 +1576,7 @@ Per i sottufficiali, i sottufficiali superiori e gli ufficiali subalterni in fer
 - b. per sergenti maggiori, sergenti maggiori capi e furieri: 500 giorni;
 - c. per ufficiali subalterni: 600 giorni.
 
-<sup>3</sup> I militari in ferma continuata di cui ai capoversi 1 e 2 non sono più chiamati a prestare servizi d’istruzione e il loro totale obbligatorio di giorni di servizio d’istruzione è considerato adempiuto ai sensi dell’articolo 54*a* LM se devono prestare ancora al massimo la percentuale indicata all’articolo 63 capoverso 2<sup>bis</sup> del numero complessivo di giorni di servizio d’istruzione da prestare computabili.[^77]
+<sup>3</sup> I militari in ferma continuata di cui ai capoversi 1 e 2 non sono più chiamati a prestare servizi d’istruzione e il loro totale obbligatorio di giorni di servizio d’istruzione è considerato adempiuto ai sensi dell’articolo 54*a* LM se devono prestare ancora al massimo la percentuale indicata all’articolo 63 capoverso 2<sup>bis</sup> del numero complessivo di giorni di servizio d’istruzione da prestare computabili.[^78]
 
 ###### Art. 112 Scuola sottufficiali nella prima settimana di gennaio 2018
 
@@ -1968,21 +1968,21 @@ I
 
 I seguenti atti normativi sono abrogati:
 
-- 1. ordinanza del 10 aprile 2002[^78] sul reclutamento;
-- 2. ordinanza del DDPS del 16 aprile 2002[^79] sul reclutamento;
-- 3. ordinanza del 24 settembre 2004[^80] sull’obbligo di prestare servizio militare degli Svizzeri all’estero e delle persone con doppia cittadinanza;
-- 4. ordinanza del 10 dicembre 2004[^81] sui controlli militari;
-- 5. ordinanza del 19 novembre 2003[^82] concernente l’obbligo di prestare servizio militare;
-- 6. ordinanza del DDPS del 5 settembre 2013[^83] sui servizi volontari.
+- 1. ordinanza del 10 aprile 2002[^79] sul reclutamento;
+- 2. ordinanza del DDPS del 16 aprile 2002[^80] sul reclutamento;
+- 3. ordinanza del 24 settembre 2004[^81] sull’obbligo di prestare servizio militare degli Svizzeri all’estero e delle persone con doppia cittadinanza;
+- 4. ordinanza del 10 dicembre 2004[^82] sui controlli militari;
+- 5. ordinanza del 19 novembre 2003[^83] concernente l’obbligo di prestare servizio militare;
+- 6. ordinanza del DDPS del 5 settembre 2013[^84] sui servizi volontari.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^84]
+...[^85]
 
 [^1]: RS 510.10
-[^2]: RS 520.1
+[^2]: [RU 2003 4187 4327,2005 2881, 2006 2197 all. n. 47, 2009 6617 all. n. 3, 2010 6015 all. n. 4, 2011 5891, 2014 3545 art. 23, 2015 187, 2016 4277 all. n. 7, 2018 5343 all. n. 7. RU 2020 4995 all. n. I]. Vedi ora la LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
 [^3]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^4]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^5]: RS 811.11
@@ -2050,18 +2050,19 @@ I seguenti atti normativi sono modificati come segue:
 [^67]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^68]: RS 321.0
 [^69]: RS 172.220.1
-[^70]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^70]: Nuova espr. giusta l’all. n. II 19 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^71]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^72]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^73]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^72]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^73]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^74]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^75]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^76]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^76]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^77]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^78]: [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art. 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 II, 2009 6667 all. 36 n. 3, 2010 5971 n. I 6, 2011 5227 n. I 4.5, 2017 487 n. I 2]
-[^79]: [RU 2002 892, 2010 6099 n. I 2]
-[^80]: [RU 2004 4357,2009 4291 appendice n. 3, 2010 5971 n. I 8]
-[^81]: [RU 2004 5299, 2007 6751 appendice 2 n. 2, 2008 4943 n. I 15, 2009 4291 appendice n. 4 6667 all. 36 n. 5, 2010 5971 n. I 9]
-[^82]: [RU 2003 4609, 2004 5319, 2005 5099, 2007 6751, 2008 5747 all. n. 9, 2009 5887, 2010 5971 n. I 10, 2011 6183, 2012 3415 6493 all. 2 n. 2, 2013 2735 2761 n. II 3037, 2014 2849, 2017 487 n. I 3]
-[^83]: [RU 2013 3023]
-[^84]: Le mod. possono essere consultate alla RU 2017 7405.
+[^78]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^79]: [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art. 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 II, 2009 6667 all. 36 n. 3, 2010 5971 n. I 6, 2011 5227 n. I 4.5, 2017 487 n. I 2]
+[^80]: [RU 2002 892, 2010 6099 n. I 2]
+[^81]: [RU 2004 4357,2009 4291 appendice n. 3, 2010 5971 n. I 8]
+[^82]: [RU 2004 5299, 2007 6751 appendice 2 n. 2, 2008 4943 n. I 15, 2009 4291 appendice n. 4 6667 all. 36 n. 5, 2010 5971 n. I 9]
+[^83]: [RU 2003 4609, 2004 5319, 2005 5099, 2007 6751, 2008 5747 all. n. 9, 2009 5887, 2010 5971 n. I 10, 2011 6183, 2012 3415 6493 all. 2 n. 2, 2013 2735 2761 n. II 3037, 2014 2849, 2017 487 n. I 3]
+[^84]: [RU 2013 3023]
+[^85]: Le mod. possono essere consultate alla RU 2017 7405.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP)"
 short: "VMDP"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-810-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-810-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärdienstpflicht
 
 (VMDP)
 
-vom 22. November 2017 (Stand am 1. Januar 2021)
+vom 22. November 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -672,7 +672,7 @@ Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst beträ
   - 5. als Zahnarzt, Zahnärztin: 538 Tage,
   - 6.[^42] als Veterinärarzt, Veterinärärztin: 536 Tage.
 
-<sup>2</sup> ...[^43]
+<sup>2</sup> …[^43]
 
 <sup>3</sup>
 
@@ -772,7 +772,7 @@ Berufsmilitärs, deren Arbeitsverhältnis vor Erreichen der Altersgrenzen für d
 
 Auf Gesuch von Angehörigen der Armee an das Kdo Ausb können diese zur Leistung von freiwilligen Kaderausbildungsdiensten zum Erreichen eines Unteroffiziersgrades, höheren Unteroffiziersgrades, Subalternoffiziersgrades oder Hauptmanngrades aufgeboten werden, wenn:[^45]
 
-- a. und b.[^46] ...
+- a. und b.[^46] …
 - c. sie aufgrund der bereits geleisteten Tage Ausbildungsdienst in der neu zu erwerbenden Funktion keine vier Wiederholungskurse mehr leisten könnten; und
 - d. ihr Arbeitgeber oder das zuständige Regionale Arbeitsvermittlungszentrum schriftlich dazu eingewilligt hat.
 
@@ -1440,7 +1440,7 @@ Die Kreiskommandanten und Kreiskommandantinnen sind zuständig für:
   - 5. Muttersprache,
   - 6. Beruf,
   - 7. Wohnadresse,
-  - 8. AHV-Versichertennummer;
+  - 8. AHV-Nummer[^71];
 - b. die Führung der Kontrolldaten nach Buchstabe a der stellungspflichtigen Personen;
 - c. die Führung der Kontrolldaten nach Buchstabe a der militärdienstpflichtigen Personen, soweit nach Bundesrecht keine andere Stelle dafür zuständig ist;
 - d. die Ausstellung und die Abgabe des Dienstbüchleins an die militärdienstpflichtigen Personen vor der Rekrutierung;
@@ -1524,17 +1524,17 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 7 geregelt.
 
 <sup>2</sup> Nach dem 1. Januar 2018 können auf Gesuch des oder der Angehörigen der Armee und des zuständigen Kommandos Subalternoffiziere und Hauptleute sowie Fachoffiziere und Fachoffizierinnen, die in eine für Subalternoffiziere oder Hauptleute vorgesehene Offiziersfunktion eingeteilt sind, bis längstens am 31. Dezember 2022 zur Verlängerung der Militärdienstpflicht zugelassen werden, wenn die Voraussetzungen für die Verlängerung der Militärdienstpflicht nach Artikel 21 Absatz 1 vorliegen.
 
-###### Art. 109 Ausbildungsdienstpflicht bei Beförderung oder Funktionsübernahme vor dem 1. Januar 2018 (Art. 42 MG)[^71]
+###### Art. 109 Ausbildungsdienstpflicht bei Beförderung oder Funktionsübernahme vor dem 1. Januar 2018 (Art. 42 MG)[^72]
 
 <sup>1</sup>
 
-Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für die folgenden Angehörigen der Armee, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert wurden, beträgt für:[^72]
+Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für die folgenden Angehörigen der Armee, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert wurden, beträgt für:[^73]
 
 - a. Obergefreite: 245 Tage;
-- a<sup>bis</sup>.[^73] Obergefreite als Grenadier, Grenadierin: 280 Tage;
+- a<sup>bis</sup>.[^74] Obergefreite als Grenadier, Grenadierin: 280 Tage;
 - b. Korporale: 260 Tage;
 - c. Wachtmeister: 400 Tage;
-- d.[^74] Wachtmeister als Grenadier, Grenadierin oder Fallschirmaufklärer, Fallschirmaufklärerin: 425 Tage;
+- d.[^75] Wachtmeister als Grenadier, Grenadierin oder Fallschirmaufklärer, Fallschirmaufklärerin: 425 Tage;
 - e. Oberwachtmeister: 430 Tage;
 - f. Feldweibel: 450 Tage;
 - g. Hauptfeldweibel oder Fouriere: 500 Tage;
@@ -1549,11 +1549,11 @@ Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für d
 
 - a. Militärärzte, Militärärztinnen und Apotheker, Apothekerinnen: 456 Tage;
 - b. Zahnärzte und Zahnärztinnen: 538 Tage;
-- c. Veterinärärzte und Veterinärärztinnen: 536 Tage.[^75]
+- c. Veterinärärzte und Veterinärärztinnen: 536 Tage.[^76]
 
-<sup>3</sup> Hauptleute und Stabsoffiziere, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert oder in ihre aktuelle Funktion eingeteilt wurden und für die keine Weiterausbildung vorgesehen ist, leisten Ausbildungsdienste während vier bis acht Jahren.[^76]
+<sup>3</sup> Hauptleute und Stabsoffiziere, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert oder in ihre aktuelle Funktion eingeteilt wurden und für die keine Weiterausbildung vorgesehen ist, leisten Ausbildungsdienste während vier bis acht Jahren.[^77]
 
-###### Art. 109a[^77] Ausbildungsdienstpflicht für aus Bestandesgründen nicht in die aktive Armee eingeteilte Angehörige der Armee (Art. 60 MG)
+###### Art. 109a[^78] Ausbildungsdienstpflicht für aus Bestandesgründen nicht in die aktive Armee eingeteilte Angehörige der Armee (Art. 60 MG)
 
 Angehörigen der Armee, die vor dem 31. Dezember 2017 ihre Ausbildungsdienstpflicht noch nicht erfüllt hatten und aus Bestandesgründen nicht in der aktiven Armee eingeteilt waren, werden pro Kalenderjahr dieser Nichteinteilung 19 Tage an die Ausbildungsdienstpflicht angerechnet, abzüglich im entsprechenden Jahr effektiv geleisteter oder aus persönlichen Gründen verschobener Tage Ausbildungsdienst.
 
@@ -1577,7 +1577,7 @@ Für durchdienende Unteroffiziere, höhere Unteroffiziere und Subalternoffiziere
 - b. für Feldweibel, Hauptfeldweibel und Fourier: 500 Tage;
 - c. für Subalternoffiziere: 600 Tage.
 
-<sup>3</sup> Durchdienende nach den Absätzen 1 und 2 werden nicht mehr zu Ausbildungsdiensten aufgeboten und ihre Ausbildungsdienstpflicht gilt im Sinne von Artikel 54*a* MG als erfüllt, wenn sie von den insgesamt zu leistenden anrechenbaren Tagen Ausbildungsdienst höchstens noch den Anteil nach Artikel 63 Absatz 2<sup>bis</sup> leisten müssten.[^78]
+<sup>3</sup> Durchdienende nach den Absätzen 1 und 2 werden nicht mehr zu Ausbildungsdiensten aufgeboten und ihre Ausbildungsdienstpflicht gilt im Sinne von Artikel 54*a* MG als erfüllt, wenn sie von den insgesamt zu leistenden anrechenbaren Tagen Ausbildungsdienst höchstens noch den Anteil nach Artikel 63 Absatz 2<sup>bis</sup> leisten müssten.[^79]
 
 ###### Art. 112 Unteroffiziersschule in der ersten Januarwoche 2018
 
@@ -1969,21 +1969,21 @@ I
 
 Die nachstehenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 10. April 2002[^79] über die Rekrutierung;
-- 2. Verordnung des VBS vom 16. April 2002[^80] über die Rekrutierung;
-- 3. Verordnung vom 24. September 2004[^81] über die Militärdienstpflicht der Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und Doppelbürgerinnen;
-- 4. Verordnung vom 10. Dezember 2004[^82] über das militärische Kontrollwesen;
-- 5. Verordnung vom 19. November 2003[^83] über die Militärdienstpflicht;
-- 6. Verordnung des VBS vom 5. September 2013[^84] über die freiwilligen Dienstleistungen.
+- 1. Verordnung vom 10. April 2002[^80] über die Rekrutierung;
+- 2. Verordnung des VBS vom 16. April 2002[^81] über die Rekrutierung;
+- 3. Verordnung vom 24. September 2004[^82] über die Militärdienstpflicht der Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und Doppelbürgerinnen;
+- 4. Verordnung vom 10. Dezember 2004[^83] über das militärische Kontrollwesen;
+- 5. Verordnung vom 19. November 2003[^84] über die Militärdienstpflicht;
+- 6. Verordnung des VBS vom 5. September 2013[^85] über die freiwilligen Dienstleistungen.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^85]
+…[^86]
 
 [^1]: SR 510.10
-[^2]: SR 520.1
+[^2]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7. AS 2020 4995 Anhang Ziff. I]. Siehe heute: das BG vom 20. Dez. 2019 (SR 520.1).
 [^3]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^4]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^5]: SR 811.11
@@ -2052,18 +2052,19 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^68]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^69]: SR 321.0
 [^70]: SR 172.220.1
-[^71]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^71]: Ausdruck gemäss Anhang Ziff. II 19 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^72]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^73]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^74]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^73]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^74]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^75]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^76]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^77]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^77]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^78]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^79]: [AS 2002 723, 2003 4599 Art. 9 Ziff. 1 5179 Art. 24, 2004 4357 Art. 7 4955 Anhang 3 5299 Art. 44, 2005 5099 Ziff. III 2, 2006 4705 Ziff. II 35, 2007 389 Ziff. II, 2009 6667 Anhang 36 Ziff. 3, 2010 5971 Ziff. I 6, 2011 5227 Ziff. I 4.5, 2017 487 Ziff. I 2]
-[^80]: [AS 2002 892, 2010 6099 Ziff. I 2]
-[^81]: [AS 2004 4357,2009 4291 Beilage Ziff. 3, 2010 5971 Ziff. I 8]
-[^82]: [AS 2004 5299, 2007 6751 Beilage 2 Ziff. 2, 2008 4943 Ziff. I 15, 2009 4291 Beilage Ziff. 4 6667 Anhang 36 Ziff. 5, 2010 5971 Ziff. I 9]
-[^83]: [AS 2003 4609, 2004 5319, 2005 5099, 2007 6751 , 2008 5747 Anhang Ziff. 9, 2009 5887, 2010 5971 Ziff. I 10, 2011 6183, 2012 3415 6493 Anhang 2 Ziff. 2, 2013 2735 2761 Ziff. II 3037, 2014 2849, 2017 487 Ziff. I 3]
-[^84]: [AS 2013 3023]
-[^85]: Die Änderungen können unter AS 2017 7405 konsultiert werden.
+[^79]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^80]: [AS 2002 723, 2003 4599 Art. 9 Ziff. 1 5179 Art. 24, 2004 4357 Art. 7 4955 Anhang 3 5299 Art. 44, 2005 5099 Ziff. III 2, 2006 4705 Ziff. II 35, 2007 389 Ziff. II, 2009 6667 Anhang 36 Ziff. 3, 2010 5971 Ziff. I 6, 2011 5227 Ziff. I 4.5, 2017 487 Ziff. I 2]
+[^81]: [AS 2002 892, 2010 6099 Ziff. I 2]
+[^82]: [AS 2004 4357,2009 4291 Beilage Ziff. 3, 2010 5971 Ziff. I 8]
+[^83]: [AS 2004 5299, 2007 6751 Beilage 2 Ziff. 2, 2008 4943 Ziff. I 15, 2009 4291 Beilage Ziff. 4 6667 Anhang 36 Ziff. 5, 2010 5971 Ziff. I 9]
+[^84]: [AS 2003 4609, 2004 5319, 2005 5099, 2007 6751 , 2008 5747 Anhang Ziff. 9, 2009 5887, 2010 5971 Ziff. I 10, 2011 6183, 2012 3415 6493 Anhang 2 Ziff. 2, 2013 2735 2761 Ziff. II 3037, 2014 2849, 2017 487 Ziff. I 3]
+[^85]: [AS 2013 3023]
+[^86]: Die Änderungen können unter AS 2017 7405 konsultiert werden.
