@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "220.3"
 title: "Gesetz über das Handelsregisteramt"
 lang: "de"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/220.3/versions/6247/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/220.3/versions/7154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6149"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Handelsregisteramt
 
 (HRAG)
 
-vom 07.03.2001 (Fassung in Kraft getreten am 01.01.2009)
+vom 07.03.2001 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Die Registerführerin oder der Registerführer erfüllt alle Aufgaben, die mit der Führung des Handelsregisters zusammenhängen und die nicht durch die Bundes- oder die kantonale Gesetzgebung einer anderen Behörde übertragen werden.
 
-<sup>2</sup> Sie oder er spricht die Ordnungsbussen im Sinne der Artikel 943 OR und 2 HRegV aus. Die Beschwerde an die Aufsichtsbehörde bleibt vorbehalten.
+<sup>2</sup> Sie oder er spricht die Bussen im Sinne der Artikel 943 OR und 2 HRegV aus. Die Beschwerde an die Aufsichtsbehörde bleibt vorbehalten.
 
 ###### Art. 5 Sprache der Anmeldungen und Eintragungen
 
@@ -118,6 +118,7 @@ BL/AGS 2001 f 63 / d 63
 | 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 |
 | 09.10.2008 | Art. 9 | geändert | 01.01.2009 | 2008_118 |
+| 06.10.2021 | Art. 4 Abs. 2 | geändert | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -128,8 +129,9 @@ BL/AGS 2001 f 63 / d 63
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 Abs. 2 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 9 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 
-[^1]: Heute: Volkswirtschaftsdirektion.
+[^1]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^2]: Datum des Inkrafttretens: 1. Januar 2003 (StRB 18.06.2001).

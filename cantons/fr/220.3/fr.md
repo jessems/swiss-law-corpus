@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "220.3"
 title: "Gesetz über das Handelsregisteramt"
 lang: "fr"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/220.3/versions/6247/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/220.3/versions/7154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6149"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le Service du registre du commerce
 
 (LSRC)
 
-du 07.03.2001 (version entrée en vigueur le 01.01.2009)
+du 07.03.2001 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -49,7 +49,7 @@ Décrète:
 
 <sup>1</sup> Le ou la préposé-e exerce toutes les attributions relevant de la tenue du registre du commerce qui, aux termes de la législation fédérale ou cantonale, ne sont pas du ressort d'une autre autorité.
 
-<sup>2</sup> Il ou elle inflige les amendes d'ordre conformément aux articles 943 CO et 2 ORC. Le recours à l'autorité de surveillance est réservé.
+<sup>2</sup> Il ou elle inflige les amendes conformément aux articles 943 CO et 2 ORC. Le recours à l'autorité de surveillance est réservé.
 
 ###### Art. 5 Langue des réquisitions et inscriptions
 
@@ -118,6 +118,7 @@ BL/AGS 2001 f 63 / d 63
 | 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 |
 | 09.10.2008 | Art. 9 | modifié | 01.01.2009 | 2008_118 |
+| 06.10.2021 | Art. 4 al. 2 | modifié | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -128,8 +129,9 @@ BL/AGS 2001 f 63 / d 63
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 al. 2 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 9 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 
-[^1]: Actuellement: Direction de l'économie et de l'emploi.
+[^1]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 [^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2003 (ACE 18.06.2001).
