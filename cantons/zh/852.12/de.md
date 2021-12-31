@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.12"
 title: "Verordnung über die sonderpädagogischen Massnahmen im Vor- und Nachschulbereich"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/190886/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23847"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Früherziehung
 lienergänzenden Umfeld.
 § 6.12 Audiopädagogik ist die Behandlung und Förderung von Kin- b. Audiodern und Jugendlichen mit Schwerhörigkeit, Resthörigkeit, Gehörlosig- pädagogik
 keit sowie auditiver Verarbeitungsproblematik.
-1. 10. 20 - 110
+1. 1. 22 - 115
 
 1
 
@@ -138,7 +138,7 @@ Leistungsanbieter und melden dies der Abklärungsstelle. Aufträge an a. Allgeme
 ausserkantonale Leistungsanbieterinnen und -anbieter sind vom Amt
 im Voraus zu bewilligen.
 
-1. 10. 20 - 110
+1. 1. 22 - 115
 
 3
 
@@ -148,6 +148,9 @@ Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
 
 2 Die Leistungsanbieterinnen und -anbieter führen die sonderpädagogischen Massnahmen gemäss Entscheid durch.
 3 Abklärungsstellen können nicht mit der Durchführung von sonderpädagogischen Massnahmen beauftragt werden.
+4 Die Leistungsanbieterinnen und -anbieter können die Durchführung der heilpädagogischen Früherziehung mit Schwerpunkt Hörbehinderung im Umfang von höchstens 15 Stunden pro Massnahme mit dem
+Einverständnis der Eltern an eine in Gebärdensprache ausgebildete Person delegieren, wenn die Anleitung der Eltern in Gebärdensprache im
+Rahmen der Massnahme zweckmässig ist. Als ausgebildet gelten Personen mit einem Abschluss als Gebärdensprachausbildnerin oder Gebärdensprachausbildner, als Fachperson Gebärdensprache oder als Gebärdensprachlehrerin oder Gebärdensprachlehrer. Die Leistungsanbieterinnen und -anbieter entschädigen die in Gebärdensprache ausgebildete Person gemäss § 22 Abs. 1.14
 
 b. Standortbestimmung
 
@@ -178,13 +181,6 @@ Entschädigung
 § 22.6 1 Das Amt entschädigt die Leistungsanbieterinnen und -anbieter mit
 a. einem Tarif pro Stunde gemäss Anhang für die Durchführung der
 Massnahme,
-b.12 einer Wegpauschale gemäss Anhang für die Reisezeit und die Reisekosten bis zum Aufenthaltsort des Kindes bei Terminen im familiären oder familienergänzenden bzw. schulischen oder beruflichen
-Umfeld.
-2 Eine erhöhte Wegpauschale wird bei spezialisierten Angeboten,
-insbesondere bei Angeboten im Bereich der Hör-, Seh- und Hörsehbehinderung sowie der Ess-, Schluck- und Trinkstörung, ausgerichtet,
-wenn
-a. die Reisezeit im Privatfahrzeug vom Praxisstandort der Leistungsanbieterin oder des Leistungsanbieters länger als 45 Minuten dauert
-und
 
 4
 
@@ -192,6 +188,13 @@ Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
 
 852.12
 
+b.12 einer Wegpauschale gemäss Anhang für die Reisezeit und die Reisekosten bis zum Aufenthaltsort des Kindes bei Terminen im familiären oder familienergänzenden bzw. schulischen oder beruflichen
+Umfeld.
+2 Eine erhöhte Wegpauschale wird bei spezialisierten Angeboten,
+insbesondere bei Angeboten im Bereich der Hör-, Seh- und Hörsehbehinderung sowie der Ess-, Schluck- und Trinkstörung, ausgerichtet,
+wenn
+a. die Reisezeit im Privatfahrzeug vom Praxisstandort der Leistungsanbieterin oder des Leistungsanbieters länger als 45 Minuten dauert
+und
 b. die Versorgung nicht durch eine Leistungsanbieterin oder einen
 Leistungsanbieter mit Reisezeit unter 45 Minuten erbracht werden
 kann.
@@ -212,22 +215,23 @@ b befinden.
 19. Dezember 2018 / 7. Januar 20193 entschädigt:12
 a. eine Stunde pro Erstberatung gemäss § 13 zuzüglich Wegpauschale,
 b. höchstens drei Stunden pro Massnahme gemäss § 17 zuzüglich Wegpauschale.
-§ 23. Auf Antrag der Eltern erstattet das Amt diesen die notwen- Transportkosten
-digen Transportkosten zwischen Aufenthalts- und Massnahmeort für
-Kinder und Jugendliche und die erforderliche Begleitperson.
-
-D. Bewilligung
-§ 24. Das Amt erteilt die Bewilligungen gemäss § 32 KJHG.
-
-1. 10. 20 - 110
-
-Zuständigkeit
+3 Das Amt entschädigt Dolmetscherinnen und Dolmetscher in Gebärdensprache nach Vereinbarung.14
+1. 1. 22 - 115
 
 5
 
 852.12
+Transportkosten
 
 Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
+
+§ 23. Auf Antrag der Eltern erstattet das Amt diesen die notwendigen Transportkosten zwischen Aufenthalts- und Massnahmeort für
+Kinder und Jugendliche und die erforderliche Begleitperson.
+
+D. Bewilligung
+Zuständigkeit
+
+§ 24. Das Amt erteilt die Bewilligungen gemäss § 32 KJHG.
 
 Voraussetzungen
 a. Ausbildung
@@ -266,35 +270,25 @@ Berufsausübung
 § 30. Im bewilligungspflichtigen Bereich dürfen nur Personen beschäftigt werden, die über einen Abschluss gemäss § 25 verfügen. Die
 fachlich verantwortliche Person stellt die Aufsicht sicher.
 
-Personen in
-Ausbildung
+6
 
-§ 31. Wer sich in der Ausbildung zu einem bewilligungspflichtigen Beruf befindet, darf unter der Aufsicht der fachlich verantwortlichen Person beschäftigt werden.
+Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
 
-Meldepflicht
+852.12
 
-§ 32. Die Leistungsanbieterinnen und -anbieter melden dem Amt
+§ 31. Wer sich in der Ausbildung zu einem bewilligungspflichti- Personen in
+gen Beruf befindet, darf unter der Aufsicht der fachlich verantwort- Ausbildung
+lichen Person beschäftigt werden.
+§ 32. Die Leistungsanbieterinnen und -anbieter melden dem Amt Meldepflicht
 umgehend schriftlich:
 a. die Aufnahme der Tätigkeit unter Angabe des Standortes,
 b. die Verlegung des Standortes der Tätigkeit,
 c. die Ausübung der Tätigkeit an mehr als einem Standort,
 d. die Aufgabe der Tätigkeit,
-
-6
-
-Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
-
-e.
-f.
-g.
-h.
-
-852.12
-
-den Unterbruch und die Wiederaufnahme der Tätigkeit,
-Änderungen im Konzept,
-den Wechsel der fachlich verantwortlichen Person,
-den Abschluss einer sonderpädagogischen Massnahme.
+e. den Unterbruch und die Wiederaufnahme der Tätigkeit,
+f. Änderungen im Konzept,
+g. den Wechsel der fachlich verantwortlichen Person,
+h. den Abschluss einer sonderpädagogischen Massnahme.
 
 E. Übergangsbestimmung
 § 33. Die Abklärung und Durchführung von sonderpädagogischen
@@ -310,11 +304,7 @@ b. ab dem 1. Juli 2012 für die übrigen Leistungsanbieterinnen und
 2 Die Anpassung der Entschädigungen an den Landesindex der Konsumentenpreise gemäss § 22 Abs. 4 erfolgt erstmals auf den 1. Januar
 2018.
 
-Übergangsbestimmung zur Änderung vom 27. Mai 2020 (OS 75, 384)
-Empfehlungen und Entscheide gemäss § 15 bzw. § 17, die vor Inkrafttreten dieser Änderung ausgestellt bzw. getroffen wurden, behalten ihre
-Gültigkeit.
-
-1. 10. 20 - 110
+1. 1. 22 - 115
 
 7
 
@@ -322,18 +312,11 @@ Gültigkeit.
 
 Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
 
-Anhang5
-Entschädigung (§ 22)
-1. Tarif pro Stunde (§ 22 Abs. 1 lit. a)
-2. Wegpauschale (§ 22 Abs. 1 lit. b und Abs. 2)
-2.1 Standardpauschale
-2.2 Erhöhte Pauschale
+Übergangsbestimmung zur Änderung vom 27. Mai 2020 (OS 75, 384)
+Empfehlungen und Entscheide gemäss § 15 bzw. § 17, die vor Inkrafttreten dieser Änderung ausgestellt bzw. getroffen wurden, behalten ihre
+Gültigkeit.
 
 1
-
-Fr. 176.50
-Fr. 82.30
-Fr. 174.90
 
 OS 66, 1008; Begründung siehe ABl 2011, 3592.
 Inkrafttreten: 1. Januar 2012.
@@ -357,6 +340,27 @@ seit 1. August 2020.
 seit 1. August 2020.
 13 Aufgehoben durch RRB vom 27. Mai 2020 (OS 75, 384; ABl 2020-06-05). In
 Kraft seit 1. August 2020.
+14 Eingefügt durch RRB vom 6. Oktober 2021 (OS 76, 656; ABl 2021-10-29). In
+Kraft seit 1. Januar 2022.
 2
 
 8
+
+Sonderpädagogische Massnahmen im Vor- und Nachschulbereich
+
+852.12
+
+Anhang5
+Entschädigung (§ 22)
+1. Tarif pro Stunde (§ 22 Abs. 1 lit. a)
+2. Wegpauschale (§ 22 Abs. 1 lit. b und Abs. 2)
+2.1 Standardpauschale
+2.2 Erhöhte Pauschale
+
+1. 1. 22 - 115
+
+Fr. 176.50
+Fr. 82.30
+Fr. 174.90
+
+9
