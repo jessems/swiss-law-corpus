@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6926/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdverordnung
 
 (JaV)
 
-vom 06.06.2016 (Fassung in Kraft getreten am 01.07.2021)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -969,28 +969,13 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 <sup>1</sup> Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG gelten Widerhandlungen gegen die Bestimmungen folgender Artikel dieser Verordnung: Artikel 22–25, 27–29, 32–34, 36, 37, 41, 42, 45–47, 64 Abs. 5, 65 Abs. 3, 70 und 75–79 (mit Ausnahme von Art. 76 Abs. 5).
 
+<sup>2</sup> Widerhandlungen gegen diese Verordnung, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
+
 ###### Art. 86 Ordnungsbussen
 
-<sup>1</sup> Widerhandlungen gegen die Bestimmungen der Artikel 26, 31, 33–35, 38–40, 43 und 70–74 werden mit einer Ordnungsbusse im Sinne von Artikel 54a JaG bestraft.
+<sup>1</sup> …
 
-###### Art. 87 Pauschalbetrag der Ordnungsbussen
-
-<sup>1</sup> Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
-
-| Nr. | Widerhandlungen | Pauschalbetrag |
-|---|---|---|
-| FR 201 | Schussdistanzen (Art. 29 Abs. 2 JaG / Art. 39 JaV) | Fr. 250 |
-| FR 202 | Waffenproben (Art. 10 Abs. 1 JaG / Art. 40 JaV) | Fr. 300 |
-| FR 203 | Transportmittel (Art. 24 JaG / Art. 26 JaV) | Fr. 150 |
-| FR 204 | Verbotene Jagdarten und Hilfsmittel (Art. 24 JaG / Art. 31 JaV) | Fr. 300 |
-| FR 205 | Patronen und Abschuss (Art. 24 und 29 JaG / Art. 35 JaV) | Fr. 250 |
-| FR 206 | Sicherheit (Art. 24 und 29 JaG / Art. 38 JaV) | Fr. 300 |
-| FR 207 | Einsatz und Verbot des Einsatzes von Hunden (Art. 27 JaG / Art. 43 JaV) | Fr. 100 |
-| FR 208 | Nachsuche verletzter Tiere (Art. 29 JaG / Art. 70 JaV) | Fr. 200 |
-| FR 209 | Erlegte Tiere, Eingeweide, Verstümmelung (Art. 29 JaG / Art. 71 JaV) | Fr. 200 |
-| FR 210 | Kontrollmarken (Art. 30 JaG / Art. 72 JaV) | Fr. 100 |
-| FR 211 | Kontrollformulare (Art. 30 JaG / Art. 73 JaV) | Fr. 50 |
-| FR 212 | Kontroll- und Statistikheft (Art. 30 JaG / Art. 74 JaV) | Fr. 100 |
+###### Art. 87 …
 
 ###### Art. 88 Schadenersatz
 
@@ -1167,6 +1152,9 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | 26.05.2021 | Art. 84 Abs. 1 | geändert | 01.07.2021 | 2021_059 |
 | 26.05.2021 | Art. 85 Abs. 1 | geändert | 01.07.2021 | 2021_059 |
 | 25.06.2021 | Art. 57 Abs. 2 | geändert | 01.07.2021 | 2021_076 |
+| 23.11.2021 | Art. 85 Abs. 2 | eingefügt | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 86 Abs. 1 | aufgehoben | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 87 | aufgehoben | 01.01.2022 | 2021_148 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1307,3 +1295,6 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 82 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 84 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 85 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 85 Abs. 2 | eingefügt | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 86 Abs. 1 | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 87 | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |

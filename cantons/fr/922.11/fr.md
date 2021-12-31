@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2021-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6926/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la chasse
 
 (OCha)
 
-du 06.06.2016 (version entrée en vigueur le 01.07.2021)
+du 06.06.2016 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -969,28 +969,13 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 
 <sup>1</sup> Constituent des contraventions, au sens de l'article 54 al. 1 let. b et al. 3 LCha, les infractions aux dispositions suivantes de la présente ordonnance: articles 22 à 25, 27 à 29, 32 à 34, 36, 37, 41, 42, 45 à 47, 64 al. 5, 65 al. 3, 70 et 75 à 79 (à l'exception de l'art. 76 al. 5).
 
+<sup>2</sup> Les infractions à la présente ordonnance que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
+
 ###### Art. 86 Amendes d'ordre
 
-<sup>1</sup> Les infractions aux dispositions des articles 26, 31, 33 à 35, 38 à 40, 43 et 70 à 74 sont passibles d'une amende d'ordre au sens de l'article 54a LCha.
+<sup>1</sup> …
 
-###### Art. 87 Montant forfaitaire des amendes d'ordre
-
-<sup>1</sup> Le montant forfaitaire des amendes d'ordre est le suivant:
-
-| No | Infractions | Montant forfaitaire |
-|---|---|---|
-| FR 201 | Distances de tirs (art. 29 al. 2 LCha / art. 39 OCha) | Fr. 250 |
-| FR 202 | Essai d'armes (art. 10 al. 1 LCha / art. 40 OCha) | Fr. 300 |
-| FR 203 | Moyens de transport (art. 24 LCha / art. 26 OCha) | Fr. 150 |
-| FR 204 | Modes et moyens de chasse interdits (art. 24 LCha / art. 31 OCha) | Fr. 300 |
-| FR 205 | Cartouches et tirs (art. 24 et 29 LCha / art. 35 OCha) | Fr. 250 |
-| FR 206 | Sécurité (art. 24 et 29 LCha / art. 38 OCha) | Fr. 300 |
-| FR 207 | Utilisation et interdiction d'utiliser des chiens (art. 27 LCha / art. 43 OCha) | Fr. 100 |
-| FR 208 | Recherche des animaux blessés (art. 29 LCha / art. 70 OCha) | Fr. 200 |
-| FR 209 | Animaux abattus, viscères, mutilation (art. 29 LCha / art. 71 OCha) | Fr. 200 |
-| FR 210 | Marques de contrôle (art. 30 LCha / art. 72 OCha) | Fr. 100 |
-| FR 211 | Formules de contrôle (art. 30 LCha / art. 73 OCha) | Fr. 50 |
-| FR 212 | Carnet de contrôle et de statistique (art. 30 LCha / art. 74 OCha) | Fr. 100 |
+###### Art. 87 …
 
 ###### Art. 88 Dommages-intérêts
 
@@ -1167,6 +1152,9 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | 26.05.2021 | Art. 84 al. 1 | modifié | 01.07.2021 | 2021_059 |
 | 26.05.2021 | Art. 85 al. 1 | modifié | 01.07.2021 | 2021_059 |
 | 25.06.2021 | Art. 57 al. 2 | modifié | 01.07.2021 | 2021_076 |
+| 23.11.2021 | Art. 85 al. 2 | introduit | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 86 al. 1 | abrogé | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 87 | abrogé | 01.01.2022 | 2021_148 |
 
 # Tableau des modifications – Par article
 
@@ -1307,3 +1295,6 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | Art. 82 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 84 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 85 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 85 al. 2 | introduit | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 86 al. 1 | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 87 | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
