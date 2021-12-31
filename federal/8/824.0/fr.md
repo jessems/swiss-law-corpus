@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Loi fédérale du 6 octobre 1995 sur le service civil (LSC)"
 short: "LSC"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le service civil
 
 (LSC)
 
-du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2020)
+du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -923,22 +923,22 @@ Il peut traiter des données sensibles concernant:
 - d. l’état de santé de la personne astreinte;
 - e. les procédures disciplinaires ou pénales ouvertes en vertu de la présente loi.[^137]
 
-<sup>1ter</sup> Il est habilité à utiliser systématiquement le numéro d’assuré AVS visé à l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^138] pour accomplir les tâches qui lui incombent en vertu de la présente loi*.*[^139]
+<sup>1ter</sup> …[^138]
 
-<sup>1quater</sup> Il peut enregistrer des données concernant des condamnations, des enquêtes pénales en cours et des mesures entraînant une privation de liberté si elles sont nécessaires pour motiver une décision relative à l’exclusion du service civil ou à l’interdiction d’accomplir des périodes de service ou pour vérifier la réputation d’une personne astreinte en vue de certaines affectations.[^140]
+<sup>1quater</sup> Il peut enregistrer des données concernant des condamnations, des enquêtes pénales en cours et des mesures entraînant une privation de liberté si elles sont nécessaires pour motiver une décision relative à l’exclusion du service civil ou à l’interdiction d’accomplir des périodes de service ou pour vérifier la réputation d’une personne astreinte en vue de certaines affectations.[^139]
 
 <sup>2</sup>
 
-Peuvent être raccordés en ligne au système d’information:[^141]
+Peuvent être raccordés en ligne au système d’information:[^140]
 
-- a.[^142] les services compétents du DDPS, pour la transmission de données dans le cadre du traitement des demandes d’admission et de l’extinction de l’obligation de servir dans l’armée;
-- b.[^143] …
-- c. l’assurance militaire[^144], pour le traitement des événements assurés;
-- d.[^145] les organes visés à l’art. 21 de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^146], pour la détermination des ayants droit;
+- a.[^141] les services compétents du DDPS, pour la transmission de données dans le cadre du traitement des demandes d’admission et de l’extinction de l’obligation de servir dans l’armée;
+- b.[^142] …
+- c. l’assurance militaire[^143], pour le traitement des événements assurés;
+- d.[^144] les organes visés à l’art. 21 de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^145], pour la détermination des ayants droit;
 - e. les autorités chargées des questions concernant la taxe d’exemption;
 - f. les tiers auxquels ont été confiées des tâches d’exécution incombant à l’organe d’exécution, pour l’accomplissement de ces tâches.
 
-<sup>3</sup> …[^147]
+<sup>3</sup> …[^146]
 
 <sup>4</sup>
 
@@ -950,9 +950,9 @@ Le Conseil fédéral règle notamment:
 - d. l’accès aux données et les autorisations de traitement;
 - e. la collaboration avec les organes concernés;
 - f. la sécurité des données;
-- g. la durée de conservation des données.[^148]
+- g. la durée de conservation des données.[^147]
 
-###### Art. 80a[^149] Gestion des dossiers
+###### Art. 80a[^148] Gestion des dossiers
 
 <sup>1</sup>
 
@@ -965,18 +965,18 @@ Pour accomplir les tâches qui lui incombent en vertu de la présente loi, l’o
 
 <sup>2</sup> L’organe d’exécution peut traiter les données sensibles visées à l’art. 80, al. 1<sup>bis</sup>, qui sont contenues dans les dossiers.
 
-###### Art. 80b[^150] Communication de données personnelles
+###### Art. 80b[^149] Communication de données personnelles
 
 <sup>1</sup>
 
 L’organe d’exécution communique aux services ci-après les données personnelles nécessaires à l’exécution des tâches suivantes:
 
 - a. les établissements d’affectation, pour déterminer l’aptitude et pour convoquer les personnes astreintes au service civil ou les personnes astreintes à un travail d’intérêt public (personnes astreintes au travail);
-- b.[^151] les établissements de formation, pour donner des cours de formation;
+- b.[^150] les établissements de formation, pour donner des cours de formation;
 - c. les médecins-conseil et le Service médico-militaire, pour déterminer la capacité de travail et l’aptitude au service militaire;
-- d. les autorités militaires concernées, pour contrôler l’accomplissement du service militaire conformément aux art. 7 à 27 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^152] et l’accomplissement de l’astreinte au travail pour refus de servir dans l’armée conformément à l’art. 81 du code pénal militaire du 13 juin 1927[^153];
+- d. les autorités militaires concernées, pour contrôler l’accomplissement du service militaire conformément aux art. 7 à 27 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^151] et l’accomplissement de l’astreinte au travail pour refus de servir dans l’armée conformément à l’art. 81 du code pénal militaire du 13 juin 1927[^152];
 - e. les autorités de la justice militaire, pour apprécier les infractions à l’obligation d’accomplir un service militaire;
-- f.[^154] les autorités pénales, pour juger les infractions à la présente loi;
+- f.[^153] les autorités pénales, pour juger les infractions à la présente loi;
 - g. l’Office fédéral de la police, pour introduire dans le système de recherches informatisées de police le signalement des personnes astreintes au service civil et des personnes astreintes au travail afin d’en déterminer le lieu de séjour ou d’en annuler le signalement lorsque la recherche a abouti;
 - h. le Département fédéral des finances, La Poste Suisse, les CFF et le Conseil des EPF, pour traiter les demandes de dommages-intérêts;
 - i. les autorités cantonales dont relève le marché du travail, pour se prononcer sur les demandes de reconnaissance en qualité d’établissement d’affectation et sur les décisions de reconnaissance;
@@ -991,23 +991,23 @@ L’organe d’exécution communique aux services ci-après les données personn
 
 ## Section 2 …
 
-###### Art. 81 et 82[^155]
+###### Art. 81 et 82[^154]
 
-###### Art. 83[^156]
+###### Art. 83[^155]
 
-###### Art. 83a[^157]
+###### Art. 83a[^156]
 
 ## Section 2a …
 
-###### Art. 83b[^158]
+###### Art. 83b[^157]
 
-## Section 2b[^159] Disposition transitoire relative à la modification du 25 septembre 2015
+## Section 2b[^158] Disposition transitoire relative à la modification du 25 septembre 2015
 
 ###### Art. 83c
 
 Les personnes astreintes au service civil qui ont déposé une demande d’admission avant l’entrée en vigueur de la modification du 25 septembre 2015 suivent le cours d’introduction prévu par l’ancien droit.
 
-## Section 2c[^160] Dispositions transitoires relatives à la modification du 18 mars 2016
+## Section 2c[^159] Dispositions transitoires relatives à la modification du 18 mars 2016
 
 ###### Art. 83d Adaptation de la durée du service civil ordinaire
 
@@ -1031,15 +1031,15 @@ Les personnes astreintes au service civil qui ont déposé une demande d’admis
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1996[^161]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1996[^160]
 
-Art. 18, 42, 43, 79 et 80: 1<sup>er</sup> juin 1996[^162] <br>Annexe, ch. 9: 1<sup>er</sup> janvier 1997[^163]
+Art. 18, 42, 43, 79 et 80: 1<sup>er</sup> juin 1996[^161] <br>Annexe, ch. 9: 1<sup>er</sup> janvier 1997[^162]
 
 Annexe
 
 # Modification du droit en vigueur
 
-…[^164]
+…[^163]
 
 [^1]: [RS 1 3, RO 1992 1578]. À la disp. mentionnée correspond actuellement l’art. 59 al. 1 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
@@ -1178,30 +1178,29 @@ Annexe
 [^135]: Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 [^136]: Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
 [^137]: Introduit par le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
-[^138]: RS 831.10
+[^138]: Introduit par le ch. I de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par l’annexe ch. 26 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^139]: Introduit par le ch. I de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^140]: Introduit par le ch. I de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^140]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 [^141]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-[^142]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-[^143]: Abrogée par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-[^144]: Nouvelle expression selon le ch. II al. 1 let. e de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005 (RO 2005 2881; FF 2004 2659).
-[^145]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^146]: RS 834.1
-[^147]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
-[^148]: Nouvelle teneur selon le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
-[^149]: Introduit par le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles (RO 2000 1891; FF 1999 8381). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
-[^150]: Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
-[^151]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^152]: RS 510.10
-[^153]: RS 321.0
-[^154]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^155]: Abrogés par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^156]: Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^157]: Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^158]: Introduit par le ch. I de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^159]: Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^160]: Introduite par l’annexe ch. 8 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^142]: Abrogée par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+[^143]: Nouvelle expression selon le ch. II al. 1 let. e de la LF du 18 mars 2005 sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005 (RO 2005 2881; FF 2004 2659).
+[^144]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^145]: RS 834.1
+[^146]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
+[^147]: Nouvelle teneur selon le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+[^148]: Introduit par le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles (RO 2000 1891; FF 1999 8381). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
+[^149]: Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
+[^150]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^151]: RS 510.10
+[^152]: RS 321.0
+[^153]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^154]: Abrogés par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^155]: Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^156]: Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^157]: Introduit par le ch. I de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^158]: Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+[^159]: Introduite par l’annexe ch. 8 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^160]: ACF du 8 mai 1996
 [^161]: ACF du 8 mai 1996
 [^162]: ACF du 8 mai 1996
-[^163]: ACF du 8 mai 1996
-[^164]: Les mod. peuvent être consultées au RO 1996 1445.
+[^163]: Les mod. peuvent être consultées au RO 1996 1445.

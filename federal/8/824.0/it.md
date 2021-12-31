@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC)"
 short: "LSC"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul servizio civile sostitutivo
 
 (Legge sul servizio civile, LSC)
 
-del 6 ottobre 1995 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 6 ottobre 1995 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -933,22 +933,22 @@ Può trattare dati personali degni di particolare protezione concernenti:
 - d. lo stato di salute delle persone che devono prestare servizio civile;
 - e. i procedimenti disciplinari o penali secondo la presente legge.[^139]
 
-<sup>1ter</sup> Per adempiere i compiti previsti dalla presente legge, l’organo d’esecuzione è autorizzato a utilizzare sistematicamente il numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^140] sull’assicurazione per la vecchiaia e per i superstiti.[^141]
+<sup>1ter</sup> ...[^140]
 
-<sup>1quater</sup> L’organo d’esecuzione può registrare dati concernenti condanne, procedimenti penali pendenti e misure privative della libertà in quanto tali dati siano necessari per motivare una decisione relativa all’esclusione dal servizio civile o da prestazioni di servizio civile o per verificare la reputazione in vista di determinati impieghi.[^142]
+<sup>1quater</sup> L’organo d’esecuzione può registrare dati concernenti condanne, procedimenti penali pendenti e misure privative della libertà in quanto tali dati siano necessari per motivare una decisione relativa all’esclusione dal servizio civile o da prestazioni di servizio civile o per verificare la reputazione in vista di determinati impieghi.[^141]
 
 <sup>2</sup>
 
-Possono essere collegati in linea al sistema d’informazione:[^143]
+Possono essere collegati in linea al sistema d’informazione:[^142]
 
-- a.[^144] i competenti servizi del DDPS, per la trasmissione di dati relativi alla trattazione delle domande e al proscioglimento dall’obbligo di prestare servizio militare;
-- b.[^145] …
-- c. l’assicurazione militare[^146], per il disbrigo di casi assicurati;
-- d.[^147] gli organi di cui all’articolo 21 della legge del 25 settembre 1952[^148] sulle indennità di perdita di guadagno, per i chiarimenti necessari per determinare gli aventi diritto;
+- a.[^143] i competenti servizi del DDPS, per la trasmissione di dati relativi alla trattazione delle domande e al proscioglimento dall’obbligo di prestare servizio militare;
+- b.[^144] …
+- c. l’assicurazione militare[^145], per il disbrigo di casi assicurati;
+- d.[^146] gli organi di cui all’articolo 21 della legge del 25 settembre 1952[^147] sulle indennità di perdita di guadagno, per i chiarimenti necessari per determinare gli aventi diritto;
 - e. le autorità della tassa d’esenzione, per le questioni connesse alla tassa d’esenzione;
 - f. terzi ai quali sono stati delegati compiti dell’organo d’esecuzione, per l’adempimento di questi compiti.
 
-<sup>3</sup> …[^149]
+<sup>3</sup> …[^148]
 
 <sup>4</sup>
 
@@ -960,9 +960,9 @@ Il Consiglio federale disciplina in particolare:
 - d. il diritto di accesso e di trattamento;
 - e. la collaborazione con gli organi interessati;
 - f. la sicurezza dei dati;
-- g. la durata di conservazione dei dati.[^150]
+- g. la durata di conservazione dei dati.[^149]
 
-###### Art. 80a[^151] Gestione di atti
+###### Art. 80a[^150] Gestione di atti
 
 <sup>1</sup>
 
@@ -975,18 +975,18 @@ Per adempiere i compiti previsti dalla presente legge, l’organo d’esecuzione
 
 <sup>2</sup> Negli atti, l’organo d’esecuzione può trattare dati personali degni di particolare protezione secondo l’articolo 80 capoverso 1<sup>bis</sup>.
 
-###### Art. 80b[^152] Comunicazione di dati personali
+###### Art. 80b[^151] Comunicazione di dati personali
 
 <sup>1</sup>
 
 L’organo d’esecuzione comunica dati personali agli organi qui appresso in quanto necessario per l’adempimento dei compiti seguenti:
 
 - a. agli istituti d’impiego, per la valutazione dell’idoneità e per la convocazione delle persone che devono prestare servizio civile e delle persone obbligate a prestare un lavoro di pubblico interesse (persone astrette al lavoro);
-- b.[^153] agli istituti d’istruzione, per lo svolgimento di corsi di formazione;
+- b.[^152] agli istituti d’istruzione, per lo svolgimento di corsi di formazione;
 - c. ai medici di fiducia e al Servizio medico militare, per l’accertamento della capacità al lavoro e dell’idoneità al servizio militare;
-- d. alle competenti autorità militari, per il controllo dell’adempimento dell’obbligo di prestare servizio militare secondo gli articoli 7–27 della legge militare del 3 febbraio 1995[^154] e della prestazione di lavoro per rifiuto del servizio militare secondo l’articolo 81 del Codice penale militare del 13 giugno 1927[^155];
+- d. alle competenti autorità militari, per il controllo dell’adempimento dell’obbligo di prestare servizio militare secondo gli articoli 7–27 della legge militare del 3 febbraio 1995[^153] e della prestazione di lavoro per rifiuto del servizio militare secondo l’articolo 81 del Codice penale militare del 13 giugno 1927[^154];
 - e. alle autorità della giustizia militare, per la valutazione delle violazioni dell’obbligo di prestare servizio militare;
-- f.[^156] alle autorità penali, per il giudizio delle infrazioni alla presente legge;
+- f.[^155] alle autorità penali, per il giudizio delle infrazioni alla presente legge;
 - g. all’Ufficio federale di polizia, per l’inserimento nel sistema di ricerca informatizzato di segnalazioni concernenti persone che devono prestare servizio civile e persone astrette al lavoro al fine di individuarne la dimora, nonché per la revoca delle segnalazioni a ricerche avvenute;
 - h. al Dipartimento federale delle finanze, alla Posta Svizzera, alle FFS e al Consiglio dei PF, per la trattazione delle domande di risarcimento dei danni;
 - i. alle autorità cantonali responsabili del mercato del lavoro, per il parere sulle domande di riconoscimento quale istituto d’impiego e sulle decisioni di riconoscimento;
@@ -1001,23 +1001,23 @@ L’organo d’esecuzione comunica dati personali agli organi qui appresso in qu
 
 ## Sezione 2: ...
 
-###### Art. 81 e 82[^157]
+###### Art. 81 e 82[^156]
 
-###### Art. 83[^158]
+###### Art. 83[^157]
 
-###### Art. 83a[^159]
+###### Art. 83a[^158]
 
 ## Sezione 2a: ...
 
-###### Art. 83b[^160]
+###### Art. 83b[^159]
 
-## Sezione 2b:[^161] Disposizione transitoria della modifica del 25 settembre 2015
+## Sezione 2b:[^160] Disposizione transitoria della modifica del 25 settembre 2015
 
 ###### Art. 83c
 
 Le persone che devono prestare servizio civile e che hanno presentato una domanda d’ammissione al servizio civile prima dell’entrata in vigore della modifica del 25 settembre 2015 seguono il corso d’introduzione secondo il diritto anteriore.
 
-## Sezione 2c:[^162] Disposizioni transitorie della modifica del 18 marzo 2016
+## Sezione 2c:[^161] Disposizioni transitorie della modifica del 18 marzo 2016
 
 ###### Art. 83d Adeguamento della durata del servizio civile ordinario
 
@@ -1041,15 +1041,15 @@ Le persone che devono prestare servizio civile e che hanno presentato una domand
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1996[^163]
+Data dell’entrata in vigore: 1° ottobre 1996[^162]
 
-Articoli 18, 42, 43, 79 e 80: 1° giugno 1996[^164] <br>Numero 9 dell’all.: 1° gennaio 1997[^165]
+Articoli 18, 42, 43, 79 e 80: 1° giugno 1996[^163] <br>Numero 9 dell’all.: 1° gennaio 1997[^164]
 
 Allegato
 
 # Modificazione del diritto vigente
 
-…[^166]
+…[^165]
 
 [^1]: [CS 1 3; RU 1992 1578]. A questa disp. corrisponde ora l’art. 59 cpv. 1 della Cost. federale del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
@@ -1190,30 +1190,29 @@ Allegato
 [^137]: Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
 [^138]: Abrogata dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
 [^139]: Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
-[^140]: RS 831.10
-[^141]: Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
-[^142]: Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+[^140]: Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Abrogato dall’all. n. 26 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^141]: Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+[^142]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843; FF 2001 5451).
 [^143]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843; FF 2001 5451).
-[^144]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843; FF 2001 5451).
-[^145]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4843; FF 2001 5451).
-[^146]: ¶Nuova espr. giusta in n. II cpv. 1 lett. e della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881; FF 2004 2493).
-[^147]: Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
-[^148]: RS 834.1
-[^149]: Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
-[^150]: Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
-[^151]: Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali (RU 2000 1891; FF 1999 7979). Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
-[^152]: Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
-[^153]: Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
-[^154]: RS 510.10
-[^155]: RS 321.0
-[^156]: Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
-[^157]: Abrogati dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^158]: Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
-[^159]: Abrogato dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^160]: Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
-[^161]: Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
-[^162]: Introdotta dal n. 8 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
+[^144]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4843; FF 2001 5451).
+[^145]: ¶Nuova espr. giusta in n. II cpv. 1 lett. e della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881; FF 2004 2493).
+[^146]: Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+[^147]: RS 834.1
+[^148]: Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
+[^149]: Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
+[^150]: Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali (RU 2000 1891; FF 1999 7979). Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
+[^151]: Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
+[^152]: Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+[^153]: RS 510.10
+[^154]: RS 321.0
+[^155]: Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+[^156]: Abrogati dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^157]: Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+[^158]: Abrogato dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^159]: Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+[^160]: Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+[^161]: Introdotta dal n. 8 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
+[^162]: DCF dell’8 mag. 1996.
 [^163]: DCF dell’8 mag. 1996.
 [^164]: DCF dell’8 mag. 1996.
-[^165]: DCF dell’8 mag. 1996.
-[^166]: Le mod. possono essere consultate alla RU 1996 1445.
+[^165]: Le mod. possono essere consultate alla RU 1996 1445.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Bundesgesetz vom 6. Oktober 1995 über den zivilen Ersatzdienst (Zivildienstgesetz, ZDG)"
 short: "ZDG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den zivilen Ersatzdienst
 
 (Zivildienstgesetz, ZDG)
 
-vom 6. Oktober 1995 (Stand am 1. Januar 2020)
+vom 6. Oktober 1995 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -67,7 +67,7 @@ Der Zivildienst setzt seine Ziele in folgenden Tätigkeitsbereichen um:[^9]
 - b<sup>bis</sup>.[^10] Schulwesen: Vorschulstufe bis Sekundarstufe II;
 - c.[^11] Kulturgütererhaltung;
 - d.[^12] Umwelt- und Naturschutz, Landschaftspflege und Wald;
-- e.[^13] …
+- e.[^13] ...
 - f. Landwirtschaft;
 - g. Entwicklungszusammenarbeit und humanitäre Hilfe;
 - h.[^14] Vorbeugung und Bewältigung von Katastrophen und Notlagen sowie Regeneration nach solchen Ereignissen.
@@ -201,7 +201,7 @@ Die Vollzugsstelle verfügt die vorzeitige Entlassung aus dem Zivildienst, wenn 
 - c. im Zusammenhang mit ihrer Zivildienstpflicht gegenüber einer Person in einem solchen Ausmass gedroht hat, Gewalt anzuwenden, oder Gewalt angewendet hat, dass sie für den Zivildienst untragbar ist;
 - d. auf ihr Gesuch hin zur Militärdienstleistung zugelassen worden ist; ein Gesuch um Zulassung zum Militärdienst kann nur stellen, wer seinen ersten Zivildiensteinsatz ordentlich beendet hat.[^38]
 
-<sup>4</sup> …[^39]
+<sup>4</sup> ...[^39]
 
 ###### Art. 12[^40] Ausschluss aus dem Zivildienst oder von der Zivildienstleistung
 
@@ -250,7 +250,7 @@ Die Vollzugsstelle:
 - a. legt die Dauer der ausserordentlichen Zivildienstleistungen der betroffenen Personen fest;
 - b. kann Entlassungen aus der Zivildienstpflicht später verfügen als in Artikel 11 vorgesehen;
 - c. kann Pikettdienst anordnen;
-- d.[^44] …
+- d.[^44] ...
 - e. kann selbst die Rechte und Pflichten eines Einsatzbetriebes übernehmen.
 
 <sup>6</sup> Einsatzbetriebe können ihr Weisungsrecht nach Artikel 49 zeitlich befristet unterstützungsbedürftigen Dritten übertragen.
@@ -301,7 +301,7 @@ Die zuständige Amtsstelle des Eidgenössischen Departementes für Verteidigung,
 
 <sup>1</sup> Die gesuchstellende Person, welche ihr Gesuch spätestens drei Monate vor der nächsten Militärdienstleistung einreicht, ist nicht einrückungspflichtig, solange über ihr Gesuch nicht rechtskräftig entschieden ist. Später eingereichte Gesuche entbinden bis zur Zustellung des Zulassungsentscheides nicht von der Pflicht, die Militärdienstleistung zu erbringen.[^53]
 
-<sup>1bis</sup> …[^54]
+<sup>1bis</sup> ...[^54]
 
 <sup>2</sup> Der Bundesrat regelt, in welchen Fällen von den Grundsätzen nach Absatz 1 abgewichen werden kann.
 
@@ -412,11 +412,11 @@ Der zivildienstleistenden Person stehen die verfassungsmässigen und gesetzliche
 
 <sup>1</sup> Die zivildienstpflichtige Person erhält im Zusammenhang mit dem Zivildienst soweit notwendig soziale und rechtliche Beratung.[^68]
 
-<sup>2</sup> …[^69]
+<sup>2</sup> ...[^69]
 
 <sup>3</sup> Für die soziale Beratung und Unterstützung zivildienstleistender Personen gilt das Zuständigkeitsgesetz vom 24. Juni 1977[^70] sinngemäss.
 
-<sup>4</sup> und <sup>5</sup> …[^71]
+<sup>4</sup> und <sup>5</sup> ...[^71]
 
 ###### Art. 27 Grundpflichten
 
@@ -599,7 +599,7 @@ Sie kann das Gesuch ablehnen, wenn:
 
 <sup>2</sup> Das Verfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^94] über das Verwaltungsverfahren.
 
-<sup>3</sup> …[^95]
+<sup>3</sup> ...[^95]
 
 # Sechstes Kapitel: Stellung des Einsatzbetriebes
 
@@ -700,7 +700,7 @@ Der Bund haftet für den Schaden, den die zivildienstleistende Person in Erfüll
 Der Bund ist nach den Haftungsbestimmungen ersatzpflichtig, die auf Arbeitnehmerinnen und Arbeitnehmer des Einsatzbetriebes anwendbar sind:
 
 - a. wenn der Einsatzbetrieb eine öffentlich-rechtliche juristische Person ist und deren Haftungsbestimmungen keinen direkten Anspruch gegen sie vorsehen;
-- b.[^102] …
+- b.[^102] ...
 
 <sup>3</sup> Hat der Einsatzbetrieb Ersatz geleistet, so kann er auf den Bund Rückgriff nehmen, soweit er in sinngemässer Anwendung von Artikel 321*e*des Obligationenrechts[^103] von der zivildienstleistenden Person Schadenersatz beanspruchen könnte.
 
@@ -745,7 +745,7 @@ Der Bund richtet ihr eine angemessene Entschädigung aus. Er berücksichtigt dab
 
 <sup>2</sup> Zuständig für den Erlass von Verfügungen im Sinne von Absatz 1 sind die Generaldirektionen und die Kreisdirektionen der PTT-Betriebe[^106] und der Schweizerischen Bundesbahnen sowie der ETH-Rat, soweit sie Einsatzbetriebe sind, in den übrigen Fällen das Eidgenössische Finanzdepartement.
 
-<sup>3</sup> …[^107]
+<sup>3</sup> ...[^107]
 
 ###### Art. 59[^108] Verjährung, Allgemeines
 
@@ -845,7 +845,7 @@ Die Vollzugsstelle bestimmt die Disziplinarmassnahme nach dem Verschulden; sie b
 
 <sup>2</sup> Wer eine ausserordentliche Zivildienstleistung verweigert, wird mit Freiheitsstrafe oder Geldstrafe bestraft.[^121]
 
-<sup>3</sup> …[^122]
+<sup>3</sup> ...[^122]
 
 <sup>4</sup> Die fehlbare Person bleibt unter Vorbehalt von Artikel 75 straflos, wenn sie wegen Arbeitsunfähigkeit vorzeitig aus dem Zivildienst entlassen wird und die Arbeitsunfähigkeit bereits im Zeitpunkt der Tat bestanden hat.
 
@@ -919,28 +919,28 @@ Strafbar nach den Artikeln 72–76 ist auch, wer das Delikt im Ausland begeht.
 
 Sie kann besonders schützenswerte Personendaten bearbeiten über:
 
-- a.[^134] …
+- a.[^134] ...
 - b. die Militärdiensttauglichkeit der gesuchstellenden Personen;
 - c. Ausbildung sowie Eignungen und Neigungen der zivildienstpflichtigen Personen, soweit dies für die Vermittlung von Zivildiensteinsätzen massgeblich ist;
 - d. den Gesundheitszustand der zivildienstpflichtigen Personen;
 - e. Disziplinar- und Strafverfahren nach diesem Gesetz.[^135]
 
-<sup>1ter</sup> Sie ist berechtigt, die Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^136] über die Alters- und Hinterlassenenversicherung für die Erfüllung der Aufgaben nach diesem Gesetz systematisch zu verwenden.[^137]
+<sup>1ter</sup> ...[^136]
 
-<sup>1quater</sup> Sie kann Daten über Strafurteile, hängige Strafverfahren und freiheitsentziehende Massnahmen speichern, soweit dies zur Begründung eines Entscheids betreffend den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung oder zur Prüfung des Leumunds für bestimmte Einsätze notwendig ist.[^138]
+<sup>1quater</sup> Sie kann Daten über Strafurteile, hängige Strafverfahren und freiheitsentziehende Massnahmen speichern, soweit dies zur Begründung eines Entscheids betreffend den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung oder zur Prüfung des Leumunds für bestimmte Einsätze notwendig ist.[^137]
 
 <sup>2</sup>
 
-An das Informationssystem können direkt (online) angeschlossen werden:[^139]
+An das Informationssystem können direkt (online) angeschlossen werden:[^138]
 
-- a.[^140] die zuständigen Stellen des VBS für die Übermittlung von Daten im Zusammenhang mit der Gesuchsbehandlung und dem Erlöschen der Militärdienstpflicht;
-- b.[^141] …
-- c. die Militärversicherung[^142] für die Bearbeitung von Versicherungsfällen;
-- d.[^143] die Organe nach Artikel 21 des Erwerbsersatzgesetzes vom 25. September 1952[^144] für Abklärungen im Zusammenhang mit der Bezugsberechtigung;
+- a.[^139] die zuständigen Stellen des VBS für die Übermittlung von Daten im Zusammenhang mit der Gesuchsbehandlung und dem Erlöschen der Militärdienstpflicht;
+- b.[^140] ...
+- c. die Militärversicherung[^141] für die Bearbeitung von Versicherungsfällen;
+- d.[^142] die Organe nach Artikel 21 des Erwerbsersatzgesetzes vom 25. September 1952[^143] für Abklärungen im Zusammenhang mit der Bezugsberechtigung;
 - e. die Behörden des Wehrpflichtersatzes für ersatzrechtliche Handlungen;
 - f. Dritte, denen Vollzugsaufgaben der Vollzugsstelle übertragen wurden, für die Wahrnehmung dieser Aufgaben.
 
-<sup>3</sup> …[^145]
+<sup>3</sup> ...[^144]
 
 <sup>4</sup>
 
@@ -952,9 +952,9 @@ Der Bundesrat regelt insbesondere:
 - d. die Zugriffs- und Bearbeitungsberechtigungen;
 - e. die Zusammenarbeit mit den beteiligten Organen;
 - f. die Datensicherheit;
-- g. die Aufbewahrungsdauer der Daten.[^146]
+- g. die Aufbewahrungsdauer der Daten.[^145]
 
-###### Art. 80a[^147] Verwaltung von Akten
+###### Art. 80a[^146] Verwaltung von Akten
 
 <sup>1</sup>
 
@@ -967,18 +967,18 @@ Für die Erfüllung der Aufgaben nach diesem Gesetz bearbeitet die Vollzugsstell
 
 <sup>2</sup> Sie kann in den Akten besonders schützenswerte Personendaten nach Artikel 80 Absatz 1<sup>bis</sup> bearbeiten.
 
-###### Art. 80b[^148] Bekanntgabe von Personendaten
+###### Art. 80b[^147] Bekanntgabe von Personendaten
 
 <sup>1</sup>
 
 Die Vollzugsstelle gibt nachstehenden Stellen Personendaten bekannt, soweit dies zur Erfüllung folgender Aufgaben notwendig ist:
 
 - a. den Einsatzbetrieben zur Beurteilung der Eignung und zum Vollzug des Aufgebots von zivildienstpflichtigen Personen sowie von Personen, die zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet sind (arbeitspflichtige Personen);
-- b.[^149] den Ausbildungsinstitutionen zur Durchführung von Ausbildungskursen;
+- b.[^148] den Ausbildungsinstitutionen zur Durchführung von Ausbildungskursen;
 - c. den Vertrauensärzten und -ärztinnen sowie dem Militärärztlichen Dienst zur Abklärung der Arbeitsfähigkeit und der Militärdiensttauglichkeit;
-- d. den zuständigen Militärbehörden zur Kontrolle über die Erfüllung der Militärdienstpflicht nach den Artikeln 7–27 des Militärgesetzes vom 3. Februar 1995[^150] und der Arbeitsleistung infolge Militärdienstverweigerung nach Artikel 81 des Militärstrafgesetzes vom 13. Juni 1927[^151];
+- d. den zuständigen Militärbehörden zur Kontrolle über die Erfüllung der Militärdienstpflicht nach den Artikeln 7–27 des Militärgesetzes vom 3. Februar 1995[^149] und der Arbeitsleistung infolge Militärdienstverweigerung nach Artikel 81 des Militärstrafgesetzes vom 13. Juni 1927[^150];
 - e. den Militärjustizbehörden zur Beurteilung von Verletzungen der Pflicht zur Militärdienstleistung;
-- f.[^152] den Strafbehörden zur Beurteilung von Widerhandlungen gegen dieses Gesetz;
+- f.[^151] den Strafbehörden zur Beurteilung von Widerhandlungen gegen dieses Gesetz;
 - g. dem Bundesamt für Polizei zur Ausschreibung von zivildienst- und von arbeitspflichtigen Personen im automatisierten Fahndungssystem zwecks Ermittlung ihres Aufenthalts und zur Revokation der Ausschreibung nach erfolgter Ermittlung;
 - h. dem Eidgenössischen Finanzdepartement, der Schweizerischen Post, den SBB und dem ETH-Rat zur Behandlung von Schadenersatzbegehren;
 - i. den kantonalen Arbeitsmarktbehörden zur Stellungnahme zu Gesuchen um Anerkennung als Einsatzbetrieb und zu Anerkennungsentscheiden;
@@ -991,25 +991,25 @@ Die Vollzugsstelle gibt nachstehenden Stellen Personendaten bekannt, soweit dies
 
 <sup>3</sup> Die beauftragten Dritten geben im Rahmen ihrer Vollzugsaufgaben den Stellen nach Absatz 1 die erforderlichen Personendaten bekannt.
 
-## 2. Abschnitt: …
+## 2. Abschnitt: ...
 
-###### Art. 81–82[^153]
+###### Art. 81–82[^152]
 
-###### Art. 83[^154]
+###### Art. 83[^153]
 
-###### Art. 83a[^155]
+###### Art. 83a[^154]
 
-## 2a. Abschnitt: …
+## 2a. Abschnitt: ...
 
-###### Art. 83b[^156]
+###### Art. 83b[^155]
 
-## 2b. Abschnitt:[^157] Übergangsbestimmung zur Änderung vom 25. September 2015
+## 2b. Abschnitt:[^156] Übergangsbestimmung zur Änderung vom 25. September 2015
 
 ###### Art. 83c
 
 Zivildienstpflichtige Personen, die vor Inkrafttreten der Änderung vom 25. September 2015 ein Gesuch um Zulassung zum Zivildienst eingereicht haben, besuchen den Einführungskurs nach bisherigem Recht.
 
-## 2c. Abschnitt:[^158] Übergangsbestimmungen zur Änderung vom 18. März 2016
+## 2c. Abschnitt:[^157] Übergangsbestimmungen zur Änderung vom 18. März 2016
 
 ###### Art. 83d Anpassung der Dauer der ordentlichen Zivildienstleistungen
 
@@ -1033,13 +1033,13 @@ Zivildienstpflichtige Personen, die vor Inkrafttreten der Änderung vom 25. Sept
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^159] <br>Art. 18, 42, 43, 79 und 80: 1. Juni 1996 <br>Anhang Ziff. 9: 1. Januar 1997 <br>alle übrigen Bestimmungen: 1. Oktober 1996
+Datum des Inkrafttretens:[^158] <br>Art. 18, 42, 43, 79 und 80: 1. Juni 1996 <br>Anhang Ziff. 9: 1. Januar 1997 <br>alle übrigen Bestimmungen: 1. Oktober 1996
 
 Anhang
 
 # Änderung anderer Erlasse
 
-…[^160]
+...[^159]
 
 [^1]: [BS 1 3; AS 1958 362, 1992 1578]. Der genannten Bestimmung entspricht heute Art. 59 Abs. 1 der BV vom 18. April 1999 (SR 101).
 [^2]: Fassung gemäss Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
@@ -1176,28 +1176,27 @@ Anhang
 [^133]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
 [^134]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
 [^135]: Eingefügt durch Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^136]: SR 831.10
-[^137]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
-[^138]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707). Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^136]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707). Aufgehoben durch Anhang Ziff. 26 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^137]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707). Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^138]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
 [^139]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
-[^140]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
-[^141]: Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
-[^142]: Ausdruck gemäss Ziff. II Abs. 1 Bst. e des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881; BBl 2004 2851).
-[^143]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^144]: SR 834.1
-[^145]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
-[^146]: Fassung gemäss Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^147]: Eingefügt durch Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten (AS 2000 1891; BBl 1999 9005). Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
-[^148]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
-[^149]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^150]: SR 510.10
-[^151]: SR 321.0
-[^152]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^153]: Aufgehoben durch Ziff. II 37 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^154]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^155]: Aufgehoben durch Ziff. II 37 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^156]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707). Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^157]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
-[^158]: Eingefügt durch Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^159]: BRB vom 8. Mai 1996
-[^160]: Die Änderungen können unter AS 1996 1445 konsultiert werden.
+[^140]: Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4843; BBl 2001 6127).
+[^141]: Ausdruck gemäss Ziff. II Abs. 1 Bst. e des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881; BBl 2004 2851).
+[^142]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^143]: SR 834.1
+[^144]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^145]: Fassung gemäss Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^146]: Eingefügt durch Ziff. VII 1 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten (AS 2000 1891; BBl 1999 9005). Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^147]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
+[^148]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^149]: SR 510.10
+[^150]: SR 321.0
+[^151]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^152]: Aufgehoben durch Ziff. II 37 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^153]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^154]: Aufgehoben durch Ziff. II 37 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^155]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (AS 2009 1093; BBl 2008 2707). Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^156]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1883; BBl 2014 6741).
+[^157]: Eingefügt durch Anhang Ziff. 8 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^158]: BRB vom 8. Mai 1996
+[^159]: Die Änderungen können unter AS 1996 1445 konsultiert werden.
