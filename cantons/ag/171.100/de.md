@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207294/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Einwohnergemeinden * (Gemeindegesetz, GG)
-Vom 19. Dezember 1978 (Stand 1. Juli 2021)
+Vom 19. Dezember 1978 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung, *
@@ -110,8 +110,7 @@ Bildung einer neuen Gemeinde.
 2. Zusammenschluss
 a) Verfahren
 1 Der Zusammenschluss von Gemeinden kann erfolgen, wenn er in jeder der betroffenen Gemeinden von der Mehrheit der Stimmenden beschlossen wird.
-2
-Der Zusammenschluss und damit in Zusammenhang stehende öffentlich-rechtliche
+2 Der Zusammenschluss und damit in Zusammenhang stehende öffentlich-rechtliche
 Vereinbarungen bedürfen der Genehmigung durch den Grossen Rat.
 § 7
 b) Ortsbürgergemeinden
@@ -164,8 +163,7 @@ Gebiete abgetrennt werden, sofern die in den abzutrennenden Gebieten wohnhaften
 Stimmberechtigten und jene in den verbleibenden Gemeindegebieten in getrennten
 Urnenabstimmungen zustimmen.
 2 Die Bildung neuer Gemeinden bedarf der Genehmigung durch den Grossen Rat.
-3
-Die Bildung neuer Ortsbürgergemeinden als Folge der Bildung neuer Einwohnergemeinden ist nicht zulässig.
+3 Die Bildung neuer Ortsbürgergemeinden als Folge der Bildung neuer Einwohnergemeinden ist nicht zulässig.
 § 11
 5. Wirkungen bei Umgemeindung und Bildung neuer Gemeinden
 1 Bei der Neuzuteilung von Gemeindegebieten und der Bildung neuer Gemeinden erfolgt eine Verteilung des Vermögens und der Schulden unter besonderer Berücksichtigung der Bedürfnisse und der Steuerkraft der einzelnen Gebiete. Können sich die
@@ -189,7 +187,7 @@ VII. Gemeinden mit besondern Zwecken
 1 Für Ortsbürgergemeinden gelten besondere gesetzliche Bestimmungen. Das vorliegende Gesetz findet auf sie nur Anwendung, soweit dies ausdrücklich bestimmt ist.
 2 Die zur Erfüllung einzelner Aufgaben noch bestehenden Ortsgemeinden sind durch
 Beschluss des Regierungsrates mit den entsprechenden Einwohner- oder Ortsbürgergemeinden zu vereinigen.
-3 Vorbehalten bleiben die Bestimmungen des Schulgesetzes 1) über die Schulgemeinden.
+3…*
 § 14
 VIII. Waldkorporationen usw.
 1 Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnliche Körperschaften
@@ -199,7 +197,8 @@ unterstehen dem Privatrecht. *
 2.1. Allgemeines
 § 15
 I. Organisationsformen
-1 Die Gemeinden unterstehen entweder der Organisation mit Gemeindeversammlung
+1
+Die Gemeinden unterstehen entweder der Organisation mit Gemeindeversammlung
 oder derjenigen mit Einwohnerrat.
 § 16
 II. Organe
@@ -214,27 +213,23 @@ d)
 der Gemeindeammann,
 e) * die Kommissionen und das Gemeindepersonal mit eigenen Entscheidungsbefugnissen.
 2 Bei Gemeinden mit Einwohnerrat tritt dieser als Organ an die Stelle der Gemeindeversammlung.
-
-1)
-
-SAR 401.100
-
-5
-
-171.100
 § 16a * Inpflichtnahmen
 1 Mit Ausnahme des Gemeinderates sind die kommunalen Behörden und Kommissionen mit eigenen Entscheidungsbefugnissen vor Amtsantritt vom Gemeindeammann
 beziehungsweise von der Präsidentin oder vom Präsidenten des Einwohnerrates in
 schriftlicher oder mündlicher Form in Pflicht zu nehmen. *
+
+5
+
+171.100
 2 Das Gemeindepersonal ist in schriftlicher oder mündlicher Form vom Gemeinderat
+
 in Pflicht zu nehmen.
 3 Bei Wiederwahl und Beförderung entfällt eine Inpflichtnahme.
 § 17
 
 III. Gemeindeordnung
 1. Allgemeines
-1
-Die Gemeinden bestimmen ihre Organisation im Rahmen der gesetzlichen Vorschriften durch die Gemeindeordnung. Diese bedarf zu ihrer Gültigkeit der Genehmigung durch den Regierungsrat. Ihm obliegt die Rechtskontrolle.
+1 Die Gemeinden bestimmen ihre Organisation im Rahmen der gesetzlichen Vorschriften durch die Gemeindeordnung. Diese bedarf zu ihrer Gültigkeit der Genehmigung durch den Regierungsrat. Ihm obliegt die Rechtskontrolle.
 § 18
 2. Inhalt
 1 Die Gemeindeordnung hat Vorschriften zu enthalten über:
@@ -321,8 +316,7 @@ Abs. 1 lit. d–f, übertragen werden.
 1 In der Gemeindeversammlung oder an der Urne werden gewählt:
 a)
 die Mitglieder des Gemeinderates, der Gemeindeammann sowie der Vizeammann;
-b)
-die Mitglieder der Schulpflege, der Finanzkommission und allenfalls der Geschäftsprüfungskommission;
+b) * die Mitglieder der Finanzkommission und allenfalls der Geschäftsprüfungskommission;
 c)
 die Stimmenzähler und ihre Ersatzmitglieder;
 d)
@@ -528,8 +522,7 @@ a) Grundsätze
 des Rates.
 2 Für die Gültigkeit eines Beschlusses ist die Mehrheit der Stimmen der anwesenden
 Mitglieder erforderlich.
-3
-Die Sitzungen des Gemeinderates sind nicht öffentlich.
+3 Die Sitzungen des Gemeinderates sind nicht öffentlich.
 § 43
 b) Vorsitz
 1 Der Gemeindeammann leitet die Sitzungen und gibt bei Wahlen und Abstimmungen
@@ -651,8 +644,7 @@ a)
 die Mitglieder des Einwohnerrates;
 b)
 die Mitglieder des Gemeinderates, der Gemeindeammann sowie der Vizeammann;
-c)
-die Mitglieder der Schulpflege;
+c) * …
 d)
 die Mitglieder und Ersatzmitglieder der Steuerkommission.
 § 57
@@ -711,7 +703,8 @@ bb) Fakultatives Referendum
 1 Unterliegt der Gegenstand der Initiative dem fakultativen Referendum, so kann der
 Einwohnerrat dem Initiativbegehren zustimmen. Gegen diesen Beschluss kann das
 Referendum ergriffen werden.
-2 Lehnt der Einwohnerrat das Initiativbegehren ab, so hat er dasselbe innert 6 Monaten
+2
+Lehnt der Einwohnerrat das Initiativbegehren ab, so hat er dasselbe innert 6 Monaten
 seit der Einreichung mit dem Antrag auf Verwerfung zur Abstimmung zu bringen.
 
 1)
@@ -733,8 +726,7 @@ Referendum.
 
 III. Der Einwohnerrat
 1. Zusammensetzung, Wahl
-1
-Der Einwohnerrat besteht aus mindestens 30 und höchstens 80 Mitgliedern. Die Gemeindeordnung bestimmt die Mitgliederzahl. Diese darf während der Amtsdauer
+1 Der Einwohnerrat besteht aus mindestens 30 und höchstens 80 Mitgliedern. Die Gemeindeordnung bestimmt die Mitgliederzahl. Diese darf während der Amtsdauer
 nicht verändert werden.
 2 Wählbar sind alle Stimmberechtigten mit Ausnahme der Mitglieder des Gemeinderates und der Gemeindeschreiberin oder des Gemeindeschreibers. *
 3 Die Gemeindeordnung kann für das Gemeindepersonal die Unvereinbarkeit mit der
@@ -784,9 +776,7 @@ IV. Der Gemeinderat
 1 Der Gemeinderat bereitet die Geschäfte zuhanden des Einwohnerrates vor und lässt
 demselben Bericht und Antrag zukommen.
 2 Die Mitglieder des Gemeinderates nehmen an den Sitzungen des Einwohnerrates mit
-beratender Stimme teil. Sie sind befugt, Anträge zu stellen. Bei der Behandlung von
-Schulangelegenheiten wohnt ausserdem der Präsident oder ein anderes Mitglied der
-Schulpflege der Sitzung mit beratender Stimme bei.
+beratender Stimme teil. Sie sind befugt, Anträge zu stellen. *
 
 2.4. Verwaltungsorganisation *
 § 71a * I. Reorganisation der Verwaltung; Versuche
@@ -800,6 +790,7 @@ Gemeinderat informiert das Departement des Innern 1) über die Versuche.
 den Grundsätzen der wirkungsorientierten Verwaltungsführung (WOV) ausrichten.
 2 Wird WOV zum allgemeinen Grundsatz der Verwaltungsführung erhoben, ist dies
 in der Gemeindeordnung festzulegen.
+
 1)
 
 18
@@ -834,8 +825,7 @@ d)
 die Beschlussfassung über die Saldovorgaben je Produktegruppe;
 e)
 die Entgegennahme des Rechenschaftsberichts über die Erreichung der Wirkungs- und Leistungsziele je Produktegruppe.
-2
-Der Gemeinderat ist zuständig für
+2 Der Gemeinderat ist zuständig für
 a)
 die Definition der Produkte sowie die Festlegung der zugehörigen Saldovorgaben, Leistungs- und allfälligen Wirkungsziele, Standards und Indikatoren;
 b)
@@ -990,8 +980,7 @@ sind in den ortsüblichen Publikationsorganen unter Angabe der Verhandlungsgegen
 Verbandsgemeinden öffentlich zugänglich zu machen. *
 § 80
 2. Vorstand
-1
-Der Vorstand ist die Verwaltungs- und Vollzugsbehörde des Gemeindeverbandes
+1 Der Vorstand ist die Verwaltungs- und Vollzugsbehörde des Gemeindeverbandes
 mit gleicher Amtsdauer wie die Gemeinderäte. In der Regel soll ihm nicht mehr als
 ein Vertreter pro Gemeinde angehören.
 2 Die Mitglieder des Vorstandes werden von der Abgeordnetenversammlung, bei Gemeindeverbänden ohne Abgeordnetenversammlung von den Gemeinderäten der Verbandsgemeinden gewählt.
@@ -1023,7 +1012,8 @@ lösung und die dabei einzuhaltenden Fristen, regeln die Satzungen. Streitsachen
 Gemeindeanstalt *
 § 82a * Interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalt
 1 Die Gemeinden können zur gemeinsamen Erfüllung ihrer Aufgaben interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalten errichten.
-2 Sie regeln in der Anstaltsordnung zusätzlich die internen Haftungsquoten der Gemeinden.
+2
+Sie regeln in der Anstaltsordnung zusätzlich die internen Haftungsquoten der Gemeinden.
 3 Eine nachträgliche Beteiligung weiterer Gemeinden ist möglich. Sie ist dem Regierungsrat zur Kenntnis zu bringen.
 4 Im Übrigen gelten die Bestimmungen der §§ 3a–3c auch für interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalten.
 
@@ -1054,8 +1044,7 @@ Einführung selbsttragender Zusammenarbeitsvorhaben;
 d)
 finanzielle Beteiligung an juristischen Personen des öffentlichen oder privaten
 Rechts, sofern diese die kommunale Zusammenarbeit zum Zweck haben.
-2
-Über die Unterstützung solcher Vorhaben entscheidet der Regierungsrat im Rahmen
+2 Über die Unterstützung solcher Vorhaben entscheidet der Regierungsrat im Rahmen
 seiner finanzhaushaltsrechtlichen Zuständigkeiten; in den übrigen Fällen entscheidet
 der Grosse Rat.
 
@@ -1075,7 +1064,8 @@ der Grosse Rat.
 Tausch von Aktiven bezwecken.
 2 Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher
 Zwecke.
-3 Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht
+3
+Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht
 und der bloss zur Umschichtung innerhalb des Finanzvermögens führt.
 § 84c * 3. Neue und gebundene Ausgaben
 1 Eine Ausgabe gilt als neu, wenn hinsichtlich ihrer Höhe, des Zeitpunkts ihrer Vornahme oder anderer wesentlicher Umstände Handlungsfreiheit besteht.
@@ -1177,8 +1167,7 @@ d)
 Geldflussrechnung,
 e)
 Anhang.
-2
-Die Bilanz ist gemäss dem vom zuständigen Departement festgelegten Kontenrahmen zu gliedern.
+2 Die Bilanz ist gemäss dem vom zuständigen Departement festgelegten Kontenrahmen zu gliedern.
 3 Dem zuständigen Organ sind zum Vergleich auch die Zahlen der Bilanz, der Erfolgsrechnung und der Investitionsrechnung des Vorjahres sowie das Budget des
 Rechnungsjahres aufzuzeigen. Wesentliche Abweichungen sind zu begründen.
 § 88d * 4. Rechnungsabnahme
@@ -1302,7 +1291,8 @@ Finanzkommission darüber.
 § 91b * II. Bilanzierung
 1 Vermögenswerte im Finanzvermögen werden bilanziert, wenn sie einen künftigen
 wirtschaftlichen Nutzen erbringen.
-2 Vermögenswerte im Verwaltungsvermögen werden bilanziert, wenn sie einen mehrjährigen öffentlichen Nutzen aufweisen.
+2
+Vermögenswerte im Verwaltungsvermögen werden bilanziert, wenn sie einen mehrjährigen öffentlichen Nutzen aufweisen.
 3 Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu einem
 Mittelabfluss führen wird.
 4 Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten
@@ -1536,7 +1526,8 @@ neuen Vorschlag der ablehnenden Gemeinde, gegebenenfalls allen Verbandsgemeinden
 4 Wird auch beim zweiten Mal der Verpflichtungskredit nicht von allen Verbandsgemeinden bewilligt, entscheidet auf Begehren des Vorstandes der Regierungsrat, wenn
 die Voraussetzungen für den zwangsweisen Beitritt gegeben sind.
 § 95d * 3. Erfolgsrechnung
-1 Die Ausgaben für die Verwaltung und den Betrieb können insbesondere gedeckt
+1
+Die Ausgaben für die Verwaltung und den Betrieb können insbesondere gedeckt
 werden durch
 a)
 Beiträge der Verbandsgemeinden,
@@ -1762,7 +1753,8 @@ Text im betreffenden Erlass eingefügt.
 Übergangsrecht zu HRM2
 1 Das Verwaltungs- und Finanzvermögen ist auf das Inkrafttreten der Teilrevision
 vom 8. Mai 2012 nach den Regeln der revidierten Bestimmungen zu bewerten.
-2 Das Verwaltungsvermögen wird zu jenem Wert bilanziert, den es hätte, wenn es seit
+2
+Das Verwaltungsvermögen wird zu jenem Wert bilanziert, den es hätte, wenn es seit
 der Erstellung gemäss Vorschriften dieses Gesetzes planmässig abgeschrieben worden wäre.
 3 Bewertungsdifferenzen des Finanzvermögens und des Verwaltungsvermögens werden als Neubewertungsreserve beziehungsweise als Aufwertungsreserve im Eigenkapital bilanziert. Die Neubewertungsreserve ist per Ende des ersten Rechnungsjahres
 aufzulösen.
@@ -2235,8 +2227,8 @@ Inkrafttreten
 01.07.2011
 01.01.2013
 01.01.2013
-01.01.2013
 01.07.2011
+01.01.2013
 01.05.2012
 01.01.2012
 01.01.2012
@@ -2373,8 +2365,8 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -2884,6 +2876,10 @@ Beschluss
 06.03.2018
 06.03.2018
 06.03.2018
+10.12.2019
+10.12.2019
+10.12.2019
+10.12.2019
 08.12.2020
 
 Inkrafttreten
@@ -2931,6 +2927,10 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.07.2021
 
 Element
@@ -2978,6 +2978,10 @@ Titel 4.4.
 § 95a Abs. 2
 § 95e
 § 105 Abs. 1
+§ 13 Abs. 3
+§ 21 Abs. 1, lit. b)
+§ 56 Abs. 2, lit. c)
+§ 71 Abs. 2
 § 45 Abs. 2, lit. c)
 
 Änderung
@@ -3023,6 +3027,10 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -3072,6 +3080,10 @@ AGS Fundstelle
 2018/7-03
 2018/7-03
 2018/7-03
+2021/12-03
+2021/12-03
+2021/12-03
+2021/12-03
 2021/07-03
 
 47
@@ -3098,6 +3110,7 @@ Ingress
 § 8a Abs. 1, lit. d)
 § 8a Abs. 2
 § 8b
+§ 13 Abs. 3
 § 14 Abs. 1
 § 16 Abs. 1, lit. e)
 § 16a
@@ -3112,6 +3125,7 @@ Ingress
 § 20 Abs. 2, lit. k)
 § 20 Abs. 2, lit. k)
 § 20 Abs. 3
+§ 21 Abs. 1, lit. b)
 § 21 Abs. 1, lit. e)
 § 24 Abs. 1
 § 24 Abs. 2
@@ -3141,8 +3155,6 @@ Ingress
 § 41
 § 44
 § 45 Abs. 1
-§ 45 Abs. 2
-§ 45 Abs. 2, lit. a)
 
 48
 
@@ -3166,6 +3178,7 @@ Beschluss
 08.11.2011
 08.11.2011
 08.11.2011
+10.12.2019
 21.09.2010
 21.09.2010
 02.07.2002
@@ -3180,6 +3193,7 @@ Beschluss
 22.12.1992
 12.03.2013
 06.03.2018
+10.12.2019
 06.12.2011
 21.09.2010
 21.09.2010
@@ -3209,8 +3223,6 @@ Beschluss
 29.11.1983
 02.07.2002
 21.09.2010
-21.09.2010
-21.09.2010
 
 Inkrafttreten
 01.01.2019
@@ -3232,6 +3244,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2022
 01.01.2013
 01.07.2011
 01.01.2003
@@ -3246,6 +3259,7 @@ Inkrafttreten
 01.01.1994
 01.01.2014
 01.01.2019
+01.01.2022
 01.01.2013
 01.07.2011
 01.07.2011
@@ -3275,8 +3289,6 @@ Inkrafttreten
 01.07.1984
 01.01.2003
 01.07.2011
-01.07.2011
-01.07.2011
 
 Änderung
 geändert
@@ -3298,6 +3310,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -3306,6 +3319,7 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3341,8 +3355,6 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-geändert
-eingefügt
 
 AGS Fundstelle
 2018/7-03
@@ -3364,6 +3376,7 @@ AGS Fundstelle
 2012/3-01
 2012/3-02
 2012/3-03
+2021/12-03
 2011/3-05
 2011/3-08
 2002 S. 384
@@ -3378,6 +3391,7 @@ AGS Fundstelle
 Bd. 14 S. 508
 2013/7-04
 2018/7-03
+2021/12-03
 2012/6-03
 2011/3-08
 2011/3-08
@@ -3407,11 +3421,11 @@ Bd. 14 S. 508
 Bd. 11 S. 216
 2002 S. 384
 2011/3-08
-2011/3-08
-2011/3-08
 
 171.100
 Element
+§ 45 Abs. 2
+§ 45 Abs. 2, lit. a)
 § 45 Abs. 2, lit. b)
 § 45 Abs. 2, lit. c)
 § 45 Abs. 2, lit. c)
@@ -3429,6 +3443,7 @@ Element
 § 47 Abs. 3
 § 49
 § 50
+§ 56 Abs. 2, lit. c)
 § 57 Abs. 1, lit. c)
 § 65 Abs. 2
 § 65 Abs. 3
@@ -3436,6 +3451,7 @@ Element
 § 65 Abs. 4
 § 66 Abs. 4
 § 69 Abs. 1, lit. a)
+§ 71 Abs. 2
 Titel 2.4.
 § 71a
 § 71b
@@ -3475,12 +3491,10 @@ Titel 4.2.
 § 87a
 § 87b
 § 87b Abs. 2
-§ 87c
-§ 87c Abs. 2
-§ 87d
-§ 88
 
 Beschluss
+21.09.2010
+21.09.2010
 21.09.2010
 21.09.2010
 08.12.2020
@@ -3498,6 +3512,7 @@ Beschluss
 06.03.2018
 16.05.2000
 16.05.2000
+10.12.2019
 18.12.2001
 21.09.2010
 21.09.2010
@@ -3505,6 +3520,7 @@ Beschluss
 07.06.2011
 10.03.1992
 08.05.2012
+10.12.2019
 18.01.2005
 18.01.2005
 18.01.2005
@@ -3544,12 +3560,10 @@ Beschluss
 08.05.2012
 08.05.2012
 06.03.2018
-08.05.2012
-06.03.2018
-08.05.2012
-08.05.2012
 
 Inkrafttreten
+01.07.2011
+01.07.2011
 01.07.2011
 01.07.2011
 01.07.2021
@@ -3567,6 +3581,7 @@ Inkrafttreten
 01.01.2019
 01.04.2001
 01.04.2001
+01.01.2022
 01.01.2003
 01.07.2011
 01.07.2011
@@ -3574,6 +3589,7 @@ Inkrafttreten
 01.05.2012
 01.01.1993
 01.01.2014
+01.01.2022
 01.01.2006
 01.01.2006
 01.01.2006
@@ -3613,12 +3629,10 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2019
-01.01.2014
-01.01.2019
-01.01.2014
-01.01.2014
 
 Änderung
+geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -3637,11 +3651,13 @@ eingefügt
 totalrevidiert
 totalrevidiert
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -3682,12 +3698,10 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
 
 AGS Fundstelle
+2011/3-08
+2011/3-08
 2011/3-08
 2011/3-08
 2021/07-03
@@ -3705,6 +3719,7 @@ Bd. 11 S. 216
 2018/7-03
 2000 S. 245
 2000 S. 245
+2021/12-03
 2002 S. 344
 2011/3-08
 2011/3-08
@@ -3712,6 +3727,7 @@ Bd. 11 S. 216
 2012/2-02
 Bd. 14 S. 189
 2013/7-01
+2021/12-03
 2005 S. 690
 2005 S. 690
 2005 S. 690
@@ -3751,15 +3767,15 @@ Bd. 14 S. 189
 2013/7-01
 2013/7-01
 2018/7-03
-2013/7-01
-2018/7-03
-2013/7-01
-2013/7-01
 
 49
 
 171.100
 Element
+§ 87c
+§ 87c Abs. 2
+§ 87d
+§ 88
 § 88a
 § 88b
 § 88c
@@ -3823,14 +3839,14 @@ Titel 4.4bis.
 § 94b
 § 94c
 § 94d
-§ 94d Abs. 1, lit. c)
-§ 94e
-§ 94e Abs. 1, lit. b)
-§ 94e Abs. 1, lit. g)
 
 50
 
 Beschluss
+08.05.2012
+06.03.2018
+08.05.2012
+08.05.2012
 08.05.2012
 08.05.2012
 08.05.2012
@@ -3894,12 +3910,12 @@ Beschluss
 08.05.2012
 08.05.2012
 08.05.2012
-06.03.2018
-08.05.2012
-06.03.2018
-06.03.2018
 
 Inkrafttreten
+01.01.2014
+01.01.2019
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -3963,12 +3979,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2019
-01.01.2014
-01.01.2019
-01.01.2019
 
 Änderung
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -4032,12 +4048,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
 
 AGS Fundstelle
+2013/7-01
+2018/7-03
+2013/7-01
+2013/7-01
 2013/7-01
 2013/7-01
 2013/7-01
@@ -4101,13 +4117,13 @@ AGS Fundstelle
 2013/7-01
 2013/7-01
 2013/7-01
-2018/7-03
-2013/7-01
-2018/7-03
-2018/7-03
 
 171.100
 Element
+§ 94d Abs. 1, lit. c)
+§ 94e
+§ 94e Abs. 1, lit. b)
+§ 94e Abs. 1, lit. g)
 Titel 4.5.
 § 95
 Titel 4.5bis.
@@ -4155,6 +4171,10 @@ Titel 4.5bis.
 § 120 Abs. 2
 
 Beschluss
+06.03.2018
+08.05.2012
+06.03.2018
+06.03.2018
 08.05.2012
 08.05.2012
 08.05.2012
@@ -4202,6 +4222,10 @@ Beschluss
 08.11.2011
 
 Inkrafttreten
+01.01.2019
+01.01.2014
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2014
 01.01.2014
@@ -4249,6 +4273,10 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -4296,6 +4324,10 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2018/7-03
+2013/7-01
+2018/7-03
+2018/7-03
 2013/7-01
 2013/7-01
 2013/7-01
