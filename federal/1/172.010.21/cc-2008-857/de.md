@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB)"
 short: "VILB"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Immobilienmanagement und <br>die Logistik des Bundes
 
 (VILB)
 
-vom 5. Dezember 2008 (Stand am 1. April 2021)
+vom 5. Dezember 2008 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -460,12 +460,12 @@ Das EFD erlässt auf Antrag der KBOB im Bereich des Immobilienmanagements Weisun
 
 <sup>1</sup>
 
-Das Departement, dem das BLO angehört, beantragt für alle Investitionsvorhaben seines BLO im Bereich des Immobilienmanagements jährlich einen Gesamtkredit mit folgenden Spezifikationsbereichen:
+Das Departement, dem das BLO angehört, beantragt für alle Investitionsvorhaben seines BLO im Bereich des Immobilienmanagements jährlich einen Verpflichtungskredit mit folgenden Spezifikationsbereichen:[^35]
 
 - a. je einen Verpflichtungskredit für alle Vorhaben, die Ausgaben von mehr als 10 Millionen Franken im Einzelfall erfordern, mit Erläuterungen für jedes einzelne Vorhaben;
-- b. einen zweckmässig gegliederten Rahmenkredit für alle übrigen Bauvorhaben.
+- b.[^36] einen zweckmässig gegliederten Verpflichtungskredit für alle übrigen Bauvorhaben.
 
-<sup>2</sup> Der Gesamtkredit wird in einer separaten Immobilienbotschaft beantragt. Für den ETH-Bereich wird er als Bestandteil der Botschaft zum Voranschlag beantragt.
+<sup>2</sup> Der Verpflichtungskredit wird in einer separaten Immobilienbotschaft beantragt. Für den ETH-Bereich wird er als Bestandteil der Botschaft zum Voranschlag beantragt.[^37]
 
 <sup>3</sup> Das Departement, dem das BLO angehört, beantragt die zur Realisierung geplanter Vorhaben sowie zum Betrieb von Immobilien erforderlichen Voranschlagskredite im jeweiligen Voranschlag.
 
@@ -485,28 +485,28 @@ Die BLO erstellen für ihren jeweiligen Zuständigkeitsbereich jährlich rollend
 
 # 3. Kapitel: Logistik
 
-###### Art. 30[^35] Geltungsbereich
+###### Art. 30[^38] Geltungsbereich
 
-<sup>1</sup> Dieses Kapitel gilt für die Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^36].
+<sup>1</sup> Dieses Kapitel gilt für die Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^39].
 
 <sup>2</sup>
 
 Die folgenden Leistungsbezüger und Bedarfsstellen, die nicht von Absatz 1 erfasst sind, können vom BBL aufgrund vertraglicher Vereinbarungen zu kostendeckenden Preisen Lieferungen aus dessen Sortimenten sowie Verlagsleistungen beziehen:
 
 - a. die Einheiten der Bundesverwaltung nach Artikel 7*a* Absatz 1 Buchstaben c und d RVOV;
-- b.[^37] die eidgenössischen Gerichte und die Bundesanwaltschaft;
+- b.[^40] die eidgenössischen Gerichte und die Bundesanwaltschaft;
 - c. die externen Träger von Verwaltungsaufgaben im Sinne von Artikel 6 Absatz 3 erster Satz RVOV;
 - d. weitere öffentliche Verwaltungen.
 
 ###### Art. 31 Aufgaben und Befugnisse des BBL
 
-<sup>1</sup> Das BBL ist für die Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^38] ausschliesslicher Leistungserbringer in allen Phasen des Logistikprozesses.[^39]
+<sup>1</sup> Das BBL ist für die Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^41] ausschliesslicher Leistungserbringer in allen Phasen des Logistikprozesses.[^42]
 
 <sup>2</sup> Es entscheidet über Eigenproduktion oder Beschaffung einschliesslich Beschaffungskooperationen.
 
-<sup>3</sup> Es ist eine zentrale Beschaffungsstelle des Bundes gemäss Artikel 3 der Verordnung vom 22. November 2006[^40] über die Organisation des öffentlichen Beschaffungswesens des Bundes.
+<sup>3</sup> Es ist eine zentrale Beschaffungsstelle des Bundes gemäss Artikel 3 der Verordnung vom 22. November 2006[^43] über die Organisation des öffentlichen Beschaffungswesens des Bundes.
 
-<sup>4</sup> Es stellt die für das Beschaffungscontrolling notwendigen Instrumente zur Verfügung.[^41]
+<sup>4</sup> Es stellt die für das Beschaffungscontrolling notwendigen Instrumente zur Verfügung.[^44]
 
 <sup>5</sup> Es ist Fachstelle und Standardisierungsorgan für die Bereiche Büroausrüstung und Raumausstattung sowie für die Publikationen des Bundes.
 
@@ -564,7 +564,7 @@ Meinungsverschiedenheiten im Bereich des BBL-Immobilienportfolios sind in gegens
 
 ###### Art. 35 In der kaufmännischen Gebäudebewirtschaftung <br>(Leistungsverrechnung)
 
-Bei Meinungsverschiedenheiten in der kaufmännischen Gebäudebewirtschaftung (Leistungsverrechnung) kommt das Eskalationsverfahren gemäss den Richtlinien und Weisungen zur Haushalt- und Rechnungsführung Bund der Eidgenössischen Finanzverwaltung[^42] zur Anwendung.
+Bei Meinungsverschiedenheiten in der kaufmännischen Gebäudebewirtschaftung (Leistungsverrechnung) kommt das Eskalationsverfahren gemäss den Richtlinien und Weisungen zur Haushalt- und Rechnungsführung Bund der Eidgenössischen Finanzverwaltung[^45] zur Anwendung.
 
 ###### Art. 36 Im Immobilienbetrieb
 
@@ -584,7 +584,7 @@ Für die Bereinigung von Meinungsverschiedenheiten im Bereich der Logistik sind 
 
 - a. für die Geschäftsprozesse Büroausrüstung und Publikationen: die Abteilungsleiterin oder der Abteilungsleiter Vertrieb;
 - b. für den Geschäftsprozess Auftragsbeschaffung: die Abteilungsleiterin oder der Abteilungsleiter Beschaffung;
-- c.[^43] für den Geschäftsprozess Auftragsproduktion: die Abteilungsleiterin oder der Abteilungsleiter Produktion.
+- c.[^46] für den Geschäftsprozess Auftragsproduktion: die Abteilungsleiterin oder der Abteilungsleiter Produktion.
 
 <sup>2</sup> Auf zweiter Stufe ist in allen Fällen die Leiterin oder der Leiter des Bereichs Logistik zuständig.
 
@@ -612,12 +612,12 @@ Vorbehalten bleiben abweichende Vermittlungs- und Schiedsverfahren bei Streitigk
 
 Das BBL erlässt Weisungen für den Bereich Logistik. Vorbehalten bleiben:
 
-- a. die Verordnung vom 25. November 2020[^44] über die digitale Transformation und die Informatik;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^45].[^46]
+- a. die Verordnung vom 25. November 2020[^47] über die digitale Transformation und die Informatik;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^48].[^49]
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 1998[^47] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
+Die Verordnung vom 14. Dezember 1998[^50] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
 
 ###### Art. 43 Inkrafttreten
 
@@ -661,7 +661,7 @@ Legende:
 | 4.1 Baurechte an Dritte für Nutzungen ohne Bezug zum Leistungsauftrag ETH | bedarfsweise |  |  |  | G |  | D/E/A |
 | 4.2 Investorenmodelle für Nutzungen in Ergänzung des Leistungsauftrags, z.B. studentisches Wohnen, Hotel etc. (kein Eigenbedarf ETH, Betrieb und Unterhalt durch Dritte) | bedarfsweise |  |  |  | G |  | D/E/A |
 | 4.3 Leasing- und PPP-Geschäfte (Deckung des Eigenbedarfs zur Erfüllung des Leistungsauftrags der ETH, jeweils mit Rückmiete und/oder Amortisation); auch ohne Abgabe von Baurechten |  |  |  |  |  |  |  |
-| 4.3.1 Rückmiete / Operatives Leasing <br>(gemäss Finanzhaushaltgesetz vom 7. Okt. 2005[^48]) | bedarfsweise |  |  | E2 | E2 | i | D/E1/A |
+| 4.3.1 Rückmiete / Operatives Leasing <br>(gemäss Finanzhaushaltgesetz vom 7. Okt. 2005[^51]) | bedarfsweise |  |  | E2 | E2 | i | D/E1/A |
 | 4.3.2 Finanzierungsleasing (Bestandteil Bauprogramm) | bedarfsweise | G | E4 | K | E2 | E3 | D/E1/A |
 | 4.4 Abgeltung des damit verbundenen Aufwands <br>und Vereinnahmung des Ertrags | laufend |  |  |  |  |  | D |
 | 5. Mit-/Gesamteigentum | bedarfsweise |  |  | i | E2 | E2 | D/E1/A |
@@ -684,7 +684,7 @@ Legende:
 | 7. Weiterbelastung Unterbringung | quartalsweise |  |  |  | D | M | i |
 | E. Berichterstattung |  |  |  |  |  |  |  |
 | 1. Berichterstattung Stufe Gesamtportfolio <br>inkl. Kennzahlen | jährlich |  |  | i | K2 | i | D/K/E |
-| 2. Nachweis der Wert- und Funktionserhaltung <br>Art. 35*b* ETH-Gesetz vom 4. Okt. 1991[^49] | jährlich |  |  | i | K2 | i | D/K/E |
+| 2. Nachweis der Wert- und Funktionserhaltung <br>Art. 35*b* ETH-Gesetz vom 4. Okt. 1991[^52] | jährlich |  |  | i | K2 | i | D/K/E |
 | 3. Quartalsreporting Wertveränderung Investitionsrechnung/Bilanz inkl. Eventualverbindlichkeiten/<br>Rückstellungen | quartalsweise |  |  | i | K2 |  | D/K/E |
 | 4. Stand der Verpflichtungs- und der Investitionskredite (Rechnung) | halbjährlich | i |  | i | K2 | i | D/K/E |
 | 5. Jahresabschluss: Angaben für Staatsrechnung/Bilanz | jährlich |  |  | i | K2 | i | D/K/E |
@@ -805,18 +805,21 @@ Aufgaben der Vertreterin oder des Vertreters der BO in Bauprojekten (bei grösse
 [^32]: SR 172.220.111.3
 [^33]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
 [^34]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^35]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^36]: SR 172.010.1
-[^37]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5049).
-[^38]: SR 172.010.1
-[^39]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^40]: [AS 2006 5613, 2009 6149 Ziff, III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093 Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012 (SR 172.056.15).
-[^41]: Fassung gemäss Ziff. III 1 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4873).
-[^42]: http://intranet.accounting.admin.ch (Intranet Bundesverwaltung)
-[^43]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^44]: SR 172.010.58
-[^45]: SR 120.73
-[^46]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^47]: [AS 1999 1167, 2000 1227 Anhang Ziff. II 3, 2002 2047, 2003 4501 Anhang 2 Ziff. 1 5047 Anhang Ziff. II 1, 2004 305 Anhang Ziff. II 2, 2005 481, 2006 5613 Art. 30 Abs. 2 Ziff. 2, 2007 2819 5957 Anhang 4 Ziff. II 1]
-[^48]: SR 611.0
-[^49]: SR 414.110
+[^35]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^36]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^37]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^38]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^39]: SR 172.010.1
+[^40]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5049).
+[^41]: SR 172.010.1
+[^42]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^43]: [AS 2006 5613, 2009 6149 Ziff, III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093 Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012 (SR 172.056.15).
+[^44]: Fassung gemäss Ziff. III 1 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4873).
+[^45]: http://intranet.accounting.admin.ch (Intranet Bundesverwaltung)
+[^46]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^47]: SR 172.010.58
+[^48]: SR 120.73
+[^49]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^50]: [AS 1999 1167; 2000 1227 Anhang Ziff. II 3; 2002 2047; 2003 4501 Anhang 2 Ziff. 1, 5047 Anhang Ziff. II 1; 2004 305 Anhang Ziff. II 2; 2005 481; 2006 5613 Art. 30 Abs. 2 Ziff. 2; 2007 2819, 5957 Anhang 4 Ziff. II 1]
+[^51]: SR 611.0
+[^52]: SR 414.110
