@@ -3,181 +3,126 @@ jurisdiction: "ZH"
 number: "551.112"
 title: "Verordnung über die erkennungsdienstliche Behandlung von Personen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/128689/de"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/551.112-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22927"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Erkennungsdienstliche Behandlung von Personen – Verordnung
+Verordnung über die erkennungsdienstliche Behandlung von Personen
 
-551.112
+(vom 9. November 2005)[^1]
 
-Verordnung
-über die erkennungsdienstliche Behandlung
-von Personen
-(vom 9. November 2005)1
 Der Regierungsrat beschliesst:
-§ 1. 1 Die erkennungsdienstliche Behandlung von Personen ist Grundsatz
-Sache der Kantonspolizei.
-2 Sie bestimmt die anzuwendenden Massnahmen nach pflichtgemässem Ermessen und unter Berücksichtigung des Verhältnismässigkeitsprinzips, soweit ihr nicht ein Gericht, eine Verwaltungs- oder eine
-Untersuchungsbehörde Weisungen erteilt.
-§ 2. 1 Es sind insbesondere folgende Massnahmen zulässig:
-Massnahmen
-a. Bildaufnahmen (Ganzkörperaufnahmen oder Aufnahmen von Körperteilen),
-b. objektive Beschreibung des Signalements,
-c. Abnahme von Finger-, Hand-, Ohren-, Fuss- und Gebissabdrücken
-sowie Abdrücken weiterer für die Personenidentifizierung geeigneter Körpermerkmale,
-d. Abnahme von Schriftproben,
-e. Entnahme von Blut und Abnahme von Urin,
-f. Entnahme von Wangenschleimhautabstrichen oder anderen für
-die DNA-Analyse geeigneten biologischen Materials,
-g. Feststellung und Sicherung von Spuren am Körper oder auf Materialien.
-2 Die Feststellung und Sicherung von Spuren im Intimbereich sowie die Abnahme von Urin haben durch medizinisches Fachpersonal
-zu erfolgen.
-§ 3. Die Erstellung von DNA-Analysen und deren Verwendung DNA-Analyse
-im Rahmen von erkennungsdienstlichen Massnahmen richten sich nach
-dem DNA-Profil-Gesetz vom 20. Juni 20033 und seinen Ausführungsbestimmungen des Bundes und des Kantons2.
 
-1. 1. 06 - 51
+###### § 1 Grundsatz
 
-1
+<sup>1</sup> Die erkennungsdienstliche Behandlung von Personen ist Sache der Kantonspolizei.
 
-551.112
+<sup>2</sup> Sie bestimmt die anzuwendenden Massnahmen nach pflichtgemässem Ermessen und unter Berücksichtigung des Verhältnismässigkeitsprinzips, soweit ihr nicht ein Gericht, eine Verwaltungs- oder eine Untersuchungsbehörde Weisungen erteilt.
 
-Erkennungsdienstliche Behandlung von Personen – Verordnung
+<sup>3</sup> Es können andere Polizeibehörden zur Anordnung und Durchführung erkennungsdienstlicher Behandlungen ermächtigt werden.[^2]
 
-Erfasster
-Personenkreis
+###### § 2 Massnahmen
 
-§ 4. Die Kantonspolizei kann erkennungsdienstlich behandeln:
-a. Verdächtigte, Angeschuldigte und Angeklagte,
-b. vorläufig Festgenommene, soweit dies zur Abklärung strafbarer
-Handlungen oder zur Feststellung der Identität notwendig ist,
-c. von Straftaten Geschädigte und Dritte zur Abklärung strafbarer
-Handlungen,
-d. aufgrund von Verwaltungsverfügungen Festgenommene,
-e. Hilflose, Verstorbene und sonstige Personen zur Abklärung der
-Identität,
-f. in Anstalten, Heime und Kliniken eingewiesene Personen zur Abklärung der Identität,
-g. Freiwillige, namentlich Funktionäre der Strafverfolgungsbehörden
-zur Ausscheidung der Spuren am Tatort,
-h. alle gerichtlich oder administrativ aus der Schweiz ausgewiesenen
-sowie die mit einer Einreisesperre belegten Personen, namentlich
-aufgrund von Zwangsmassnahmen im Ausländerrecht.
+<sup>1</sup> Es sind insbesondere folgende Massnahmen zulässig:
 
-Zulässigkeit bei
-Übertretungen
+- a. Bildaufnahmen (Ganzkörperaufnahmen oder Aufnahmen von Körperteilen),
+- b. objektive Beschreibung des Signalements,
+- c. Abnahme von Finger-, Hand-, Ohren-, Fuss- und Gebissabdrücken sowie Abdrücken weiterer für die Personenidentifizierung geeigneter Körpermerkmale,
+- d. Abnahme von Schriftproben,
+- e. Entnahme von Blut und Abnahme von Urin,
+- f. Entnahme von Wangenschleimhautabstrichen oder anderen für die DNA-Analyse geeigneten biologischen Materials,
+- g. Feststellung und Sicherung von Spuren am Körper oder auf Materialien.
 
-§ 5. Bei der Strafverfolgung von Übertretungen ist die erkennungsdienstliche Behandlung von Personen im Sinne von § 4 lit. a–c
-nur dann zulässig, wenn Wiederholungsgefahr besteht.
+<sup>2</sup> Die Feststellung und Sicherung von Spuren im Intimbereich sowie die Abnahme von Urin haben durch medizinisches Fachpersonal zu erfolgen.
 
-Zwangsweise
-Durchführung
+###### § 3 DNA-Analyse
 
-§ 6. Die Kantonspolizei kann Personen, die sich weigern, zwangsweise erkennungsdienstlich behandeln.
+Die Erstellung von DNA-Analysen und deren Verwendung im Rahmen von erkennungsdienstlichen Massnahmen richten sich nach dem DNA-Profil-Gesetz vom 20. Juni 2003[^3] und seinen Ausführungsbestimmungen des Bundes und des Kantons[^4].
 
-Erkennungsdienstliche
-Behandlung
-zu privaten
-Zwecken
+###### § 4 Erfasster Personenkreis
 
-§ 7. 1 Die Kantonspolizei kann Private auf deren Antrag erkennungsdienstlich behandeln.
-2 Die antragstellende Person trägt die Kosten der erkennungsdienstlichen Behandlung.
+Die Kantonspolizei kann erkennungsdienstlich behandeln:
 
-Bereits erfasste
-Personen
+- a. Verdächtigte, Angeschuldigte und Angeklagte,
+- b. vorläufig Festgenommene, soweit dies zur Abklärung strafbarer Handlungen oder zur Feststellung der Identität notwendig ist,
+- c. von Straftaten Geschädigte und Dritte zur Abklärung strafbarer Handlungen,
+- d. aufgrund von Verwaltungsverfügungen Festgenommene,
+- e. Hilflose, Verstorbene und sonstige Personen zur Abklärung der Identität,
+- f. in Anstalten, Heime und Kliniken eingewiesene Personen zur Abklärung der Identität,
+- g. Freiwillige, namentlich Funktionäre der Strafverfolgungsbehörden zur Ausscheidung der Spuren am Tatort,
+- h. alle gerichtlich oder administrativ aus der Schweiz ausgewiesenen sowie die mit einer Einreisesperre belegten Personen, namentlich aufgrund von Zwangsmassnahmen im Ausländerrecht.
 
-§ 8. Ist eine Person bereits erkennungsdienstlich behandelt und
-steht ihre Identität fest, führt die Kantonspolizei nur bei wesentlichen
-Veränderungen eine neue Behandlung durch.
+###### § 5 Zulässigkeit bei Übertretungen
 
-Weitergabe von
-erkennungsdienstlichem
-Material
+Bei der Strafverfolgung von Übertretungen ist die erkennungsdienstliche Behandlung von Personen im Sinne von § 4 lit. a–c nur dann zulässig, wenn Wiederholungsgefahr besteht.
 
-§ 9. 1 Die Kantonspolizei kann erkennungsdienstliches Material
-einer Person Dritten vorlegen oder veröffentlichen, wenn der angestrebte Zweck dies rechtfertigt.
-2 Sie kann erkennungsdienstliches Material anderen Behörden auf
-Verlangen zur Verfügung stellen, wenn diese es zur Erfüllung ihrer
-Aufgabe benötigen.
+###### § 6 Zwangsweise Durchführung
 
-Vernichtung
+Die Kantonspolizei kann Personen, die sich weigern, zwangsweise erkennungsdienstlich behandeln.
 
-§ 10. 1 In Strafverfahren vernichtet die Kantonspolizei erhobenes
-erkennungsdienstliches Material bei Kenntnis eines Vernichtungsgrundes von Amtes wegen.
+###### § 7 Erkennungsdienstliche Behandlung zu privaten Zwecken
 
-2
+<sup>1</sup> Die Kantonspolizei kann Private auf deren Antrag erkennungsdienstlich behandeln.
 
-Erkennungsdienstliche Behandlung von Personen – Verordnung
+<sup>2</sup> Die antragstellende Person trägt die Kosten der erkennungsdienstlichen Behandlung.
 
-551.112
+###### § 8 Bereits erfasste Personen
 
-2
+Ist eine Person bereits erkennungsdienstlich behandelt und steht ihre Identität fest, führt die Kantonspolizei nur bei wesentlichen Veränderungen eine neue Behandlung durch.
 
-Als Vernichtungsgründe gelten:
-a. der rechtskräftige Freispruch einer erkennungsdienstlich behandelten Person,
-b. der Ablauf von 5 Jahren nach der definitiven und rechtskräftigen
-Einstellung einer Strafuntersuchung gegen eine erkennungsdienstlich behandelte Person,
-c. bei Verbrechen und Vergehen der Ablauf von 20 Jahren
-1. nach Vollzug einer unbedingten Strafe,
-2. nach Ablauf der Probezeit einer bedingten Strafe oder
-3. nach der einstweiligen Einstellung des Strafverfahrens,
-d. bei Übertretungen der Ablauf von 5 Jahren
-1. nach Vollzug der Haftstrafe,
-2. nach Ablauf der Probezeit bei einer bedingten Strafe oder
-3. nach Bezahlung oder Abverdienen einer Busse,
-e. der Ablauf von 10 Jahren nach Vollzug einer Erziehungsmassnahme,
-f. der Ausschluss der betreffenden Person als Täterin oder Täter im
-Verlaufe des Verfahrens,
-g. die rechtskräftige Erledigung des Verfahrens, in welchem die Daten erhoben wurden, oder der Wegfall eines hinlänglichen Grundes
-für eine weitere Aufbewahrung bei Daten von Geschädigten und
-Dritten,
-h. das Ausscheiden aus dem Amt bei Funktionären der Strafverfolgungsbehörden.
-3 Liegt kein Vernichtungsgrund nach Abs. 2 vor, wird das erkennungsdienstliche Material nach Ablauf folgender Fristen vernichtet:
-30 Jahre bei Verbrechen und Vergehen,
-10 Jahre bei Übertretungen.
-4 Der Fristenlauf beginnt mit dem letzten Ereignis, das Anlass zu
-einer erkennungsdienstlichen Behandlung oder zu einem Vorgehen
-nach § 8 geboten hat.
-§ 11. 1 Die Kantonspolizei vernichtet ausserhalb von Strafverfah- Vernichtung
-ren erhobenes erkennungsdienstliches Material sofort nach erfolgter ausserhalb von
-Identifizierung. Bei Hilflosen, Verstorbenen oder Personen mit unbe- Strafverfahren
-kannter Identität vernichtet sie das erhobene erkennungsdienstliche
-Material nach Ablauf von 10 Jahren.
-2 Freiwillig erkennungsdienstlich Behandelte können die Vernichtung ihrer Daten jederzeit verlangen. Ohne Antrag vernichtet die Kantonspolizei solche Daten 10 Jahre nach Erhebung des erkennungsdienstlichen Materials.
+###### § 9 Weitergabe von erkennungsdienstlichem Material
 
-1. 1. 06 - 51
+<sup>1</sup> Die Kantonspolizei kann erkennungsdienstliches Material einer Person Dritten vorlegen oder veröffentlichen, wenn der angestrebte Zweck dies rechtfertigt.
 
-3
+<sup>2</sup> Sie kann erkennungsdienstliches Material anderen Behörden auf Verlangen zur Verfügung stellen, wenn diese es zur Erfüllung ihrer Aufgabe benötigen.
 
-551.112
+###### § 10 Vernichtung
 
-Erkennungsdienstliche Behandlung von Personen – Verordnung
+<sup>1</sup> In Strafverfahren vernichtet die Kantonspolizei erhobenes erkennungsdienstliches Material bei Kenntnis eines Vernichtungsgrundes von Amtes wegen.
 
-Mitteilungspflicht
+<sup>2</sup> Als Vernichtungsgründe gelten:
 
-§ 12. Die Strafverfolgungs- und Strafvollzugsbehörden teilen der
-Kantonspolizei die für die Vernichtung bedeutsamen Vorgänge mit.
+- a. der rechtskräftige Freispruch einer erkennungsdienstlich behandelten Person,
+- b. der Ablauf von 5 Jahren nach der definitiven und rechtskräftigen Einstellung einer Strafuntersuchung gegen eine erkennungsdienstlich behandelte Person,
+- c. bei Verbrechen und Vergehen der Ablauf von 20 Jahren
+  - 1. nach Vollzug einer unbedingten Strafe,
+  - 2. nach Ablauf der Probezeit einer bedingten Strafe oder
+  - 3. nach der einstweiligen Einstellung des Strafverfahrens,
+- d. bei Übertretungen der Ablauf von 5 Jahren
+  - 1. nach Vollzug der Haftstrafe,
+  - 2. nach Ablauf der Probezeit bei einer bedingten Strafe oder
+  - 3. nach Bezahlung oder Abverdienen einer Busse,
+- e. der Ablauf von 10 Jahren nach Vollzug einer Erziehungsmassnahme,
+- f. der Ausschluss der betreffenden Person als Täterin oder Täter im Verlaufe des Verfahrens,
+- g. die rechtskräftige Erledigung des Verfahrens, in welchem die Daten erhoben wurden, oder der Wegfall eines hinlänglichen Grundes für eine weitere Aufbewahrung bei Daten von Geschädigten und Dritten,
+- h. das Ausscheiden aus dem Amt bei Funktionären der Strafverfolgungsbehörden.
 
-Übergangsbestimmung
+<sup>3</sup> Liegt kein Vernichtungsgrund nach Abs. 2 vor, wird das erkennungsdienstliche Material nach Ablauf folgender Fristen vernichtet: 30 Jahre bei Verbrechen und Vergehen,<sup>10</sup> Jahre bei Übertretungen.
 
-§ 13. Vor Inkrafttreten dieser Verordnung erhobenes erkennungsdienstliches Material vernichtet die Kantonspolizei bei Kenntnis eines
-Vernichtungsgrundes nach §§ 10 und 11. Im Übrigen erfolgt die Vernichtung nach bisherigem Recht.
+<sup>4</sup> Der Fristenlauf beginnt mit dem letzten Ereignis, das Anlass zu einer erkennungsdienstlichen Behandlung oder zu einem Vorgehen nach § 8 geboten hat.
 
-Inkrafttreten
-und Aufhebung
-bisherigen
-Rechts
+###### § 11 Vernichtung ausserhalb von Strafverfahren
 
-§ 14. Diese Verordnung tritt auf den 1. Januar 2006 in Kraft. Auf
-den gleichen Zeitpunkt wird die Verordnung über die erkennungsdienstliche Behandlung von Personen vom 22. Dezember 1960 aufgehoben.
+<sup>1</sup> Die Kantonspolizei vernichtet ausserhalb von Strafverfahren erhobenes erkennungsdienstliches Material sofort nach erfolgter Identifizierung. Bei Hilflosen, Verstorbenen oder Personen mit unbekannter Identität vernichtet sie das erhobene erkennungsdienstliche Material nach Ablauf von 10 Jahren.
 
-1
+<sup>2</sup> Freiwillig erkennungsdienstlich Behandelte können die Vernichtung ihrer Daten jederzeit verlangen. Ohne Antrag vernichtet die Kantonspolizei solche Daten 10 Jahre nach Erhebung des erkennungsdienstlichen Materials.
 
-OS 60, 353; ABl 2005, 1582.
-LS 321.5.
-3 SR 363.
-2
+###### § 12 Mitteilungspflicht
 
-4
+Die Strafverfolgungs- und Strafvollzugsbehörden teilen der Kantonspolizei die für die Vernichtung bedeutsamen Vorgänge mit.
+
+###### § 13 Übergangsbestimmung
+
+Vor Inkrafttreten dieser Verordnung erhobenes erkennungsdienstliches Material vernichtet die Kantonspolizei bei Kenntnis eines Vernichtungsgrundes nach §§ 10 und 11. Im Übrigen erfolgt die Vernichtung nach bisherigem Recht.
+
+###### § 14 Inkrafttreten und Aufhebung bisherigen Rechts
+
+Diese Verordnung tritt auf den 1. Januar 2006 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über die erkennungsdienstliche Behandlung von Personen vom 22. Dezember 1960 aufgehoben.
+
+[^1]: OS 60, 353; Begründung ABl 2005, 1582.
+[^2]: Eingefügt durch RRB vom 7. Juli 2021 (OS 76, 396; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^3]: SR 363.
+[^4]: LS 321.5.
