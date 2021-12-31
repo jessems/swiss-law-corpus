@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/21662/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Règlement d'exécution de la loi sur les finances de l'Etat
 (RFE)
-du 12.03.1996 (version entrée en vigueur le 01.01.2015)
+du 12.03.1996 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 25 novembre 1994 sur les finances de l'Etat (LFE);
@@ -37,7 +37,7 @@ Les établissements étatiques, érigés en personnes morales, soumis à la lég
 a) l'Université;
 b) l'hôpital fribourgeois;
 c) le Réseau fribourgeois de soins en santé mentale;
-d) l'Institut agricole de l'Etat de Fribourg;
+d) Grangeneuve;
 e) les Etablissements de Bellechasse.
 4
 Le Secrétariat du Grand Conseil et la Chancellerie d'Etat exercent, en matière financière, les attributions d'une Direction.
@@ -939,7 +939,7 @@ ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 Annexe 2:
 
-Liste des charges liées au sens de l’article 18 al. 2bis
+Liste des charges liées au sens de l'article 18 al. 2bis
 Compétences financières (section 6)
 
 18
@@ -1239,6 +1239,7 @@ Elément touché
 21.12.2010
 21.12.2010
 04.11.2014
+14.12.2021
 
 Art. 13a
 Art. 14
@@ -1263,6 +1264,7 @@ Art. 54
 Annexe 1
 Annexe 2
 Art. 1
+Art. 1 al. 3, d)
 
 Type de
 modification
@@ -1289,6 +1291,7 @@ abrogé
 introduit
 contenu modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -1315,6 +1318,7 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2015
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1325,6 +1329,7 @@ vigueur
 01.01.2003
 01.06.2005
 01.01.2015
+01.01.2022
 01.01.2003
 01.01.2011
 01.01.2007
@@ -1338,8 +1343,6 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2003
-01.01.2011
-01.01.2011
 
 Source (ROF depuis 2002)
 
@@ -1366,6 +1369,7 @@ Source (ROF depuis 2002)
 2010_161
 2010_161
 2014_080
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
@@ -1374,6 +1378,7 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 al. 3, d)
 Art. 2a
 Art. 3
 Art. 4
@@ -1387,8 +1392,6 @@ Art. 9
 Art. 9a
 Art. 10
 Art. 11
-Art. 12
-Art. 13
 
 Type de
 modification
@@ -1397,19 +1400,18 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
 modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
 modifié
 modifié
 
@@ -1419,6 +1421,7 @@ Adoption
 04.02.2003
 18.05.2005
 04.11.2014
+14.12.2021
 04.02.2003
 21.12.2010
 14.11.2006
@@ -1432,8 +1435,6 @@ Adoption
 21.12.2010
 21.12.2010
 14.11.2002
-21.12.2010
-21.12.2010
 
 20
 
@@ -1442,6 +1443,7 @@ BL/AGS 1996 f 149 / d 151
 2003_029
 2005_049
 2014_080
+2021_186
 2003_029
 2010_161
 2006_143
@@ -1455,13 +1457,13 @@ BL/AGS 1996 f 149 / d 151
 2010_161
 2010_161
 2002_120
-2010_161
-2010_161
 
 610.11
 
 Finances de l'Etat – R
 Elément touché
+Art. 12
+Art. 13
 Art. 13a
 Art. 14
 Art. 17
@@ -1511,10 +1513,11 @@ Art. 51
 Art. 53
 Art. 54
 Annexe 1
-Annexe 2
 
 Type de
 modification
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1564,9 +1567,10 @@ modifié
 abrogé
 abrogé
 introduit
-titre et contenu modifiés
 
 Adoption
+21.12.2010
+21.12.2010
 21.12.2010
 21.12.2010
 21.12.2010
@@ -1616,12 +1620,13 @@ Adoption
 21.12.2010
 21.12.2010
 21.12.2010
-14.11.2002
 
 21
 
 Entrée en
 vigueur
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1671,9 +1676,10 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2003
 
 Source (ROF depuis 2002)
+2010_161
+2010_161
 2010_161
 2010_161
 2010_161
@@ -1723,29 +1729,38 @@ Source (ROF depuis 2002)
 2010_161
 2010_161
 2010_161
-2002_120
 
 610.11
 
 Finances de l'Etat – R
 Elément touché
 Annexe 2
+Annexe 2
 
 Type de
 modification
+titre et contenu modifiés
 contenu modifié
 
 Adoption
-21.12.2010
 
-22
+Source (ROF depuis 2002)
+
+14.11.2002
 
 Entrée en
 vigueur
+01.01.2003
+
+21.12.2010
+
 01.01.2011
 
-Source (ROF depuis 2002)
 2010_161
+
+22
+
+2002_120
 
 610.11
 

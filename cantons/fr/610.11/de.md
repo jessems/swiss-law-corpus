@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/21662/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 610.11
 Ausführungsreglement zum Gesetz über den Finanzhaushalt
 des Staates (FHR)
-vom 12.03.1996 (Fassung in Kraft getreten am 01.01.2015)
+vom 12.03.1996 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 25. November 1994 über den Finanzhaushalt des
@@ -40,7 +40,7 @@ namentlich:
 a) die Universität;
 b) das freiburger spital;
 c) das Freiburger Netzwerk für psychische Gesundheit;
-d) das Landwirtschaftliche Institut des Kantons Freiburg;
+d) Grangeneuve;
 e) die Anstalten von Bellechasse.
 4
 Das Sekretariat des Grossen Rates und die Staatskanzlei üben in finanzieller
@@ -693,7 +693,6 @@ und 29 ganz oder teilweise entziehen.
 2
 Eine Direktion kann die Finanzkompetenzen, die sie einer Dienststelle oder
 einer Anstalt übertragen hat, jederzeit ganz oder teilweise entziehen.
-
 14
 
 610.11
@@ -1225,6 +1224,7 @@ Beschluss
 21.12.2010
 21.12.2010
 04.11.2014
+14.12.2021
 
 Berührtes Element
 Art. 14
@@ -1249,6 +1249,7 @@ Art. 54
 Anhang 1
 Anhang 2
 Art. 1
+Art. 1 Abs. 3, d)
 
 Änderungstyp
 geändert
@@ -1273,6 +1274,7 @@ aufgehoben
 eingefügt
 Inhalt geändert
 geändert
+geändert
 
 Inkrafttreten
 01.01.2011
@@ -1297,6 +1299,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2015
+01.01.2022
 
 Quelle (ASF seit 2002)
 2010_161
@@ -1321,6 +1324,7 @@ Quelle (ASF seit 2002)
 2010_161
 2010_161
 2014_080
+2021_186
 
 Inkrafttreten
 01.07.1996
@@ -1328,6 +1332,7 @@ Inkrafttreten
 01.01.2003
 01.06.2005
 01.01.2015
+01.01.2022
 01.01.2003
 01.01.2011
 01.01.2007
@@ -1344,8 +1349,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 149 / d 151
@@ -1353,6 +1356,7 @@ BL/AGS 1996 f 149 / d 151
 2003_029
 2005_049
 2014_080
+2021_186
 2003_029
 2010_161
 2006_143
@@ -1369,8 +1373,6 @@ BL/AGS 1996 f 149 / d 151
 2010_161
 2010_161
 2010_161
-2010_161
-2010_161
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1379,6 +1381,7 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 3, d)
 Art. 2a
 Art. 3
 Art. 4
@@ -1395,8 +1398,6 @@ Art. 11
 Art. 12
 Art. 13
 Art. 13a
-Art. 14
-Art. 17
 
 Änderungstyp
 Grunderlass
@@ -1404,24 +1405,23 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Beschluss
 12.03.1996
@@ -1429,6 +1429,7 @@ Beschluss
 04.02.2003
 18.05.2005
 04.11.2014
+14.12.2021
 04.02.2003
 21.12.2010
 14.11.2006
@@ -1445,8 +1446,6 @@ Beschluss
 21.12.2010
 21.12.2010
 21.12.2010
-21.12.2010
-21.12.2010
 
 21
 
@@ -1454,6 +1453,8 @@ Beschluss
 
 Finanzhaushalt des Staates – R
 Berührtes Element
+Art. 14
+Art. 17
 Abschnitt 5
 Art. 18
 Art. 18
@@ -1511,6 +1512,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1554,6 +1557,8 @@ Titel und Inhalt geändert
 Inhalt geändert
 
 Beschluss
+21.12.2010
+21.12.2010
 21.12.2010
 14.11.2002
 08.11.2005
@@ -1604,6 +1609,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2011
+01.01.2011
+01.01.2011
 01.01.2003
 01.01.2006
 01.01.2011
@@ -1652,6 +1659,8 @@ Inkrafttreten
 01.01.2003
 
 Quelle (ASF seit 2002)
+2010_161
+2010_161
 2010_161
 2002_120
 2005_112
