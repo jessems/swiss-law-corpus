@@ -1,199 +1,344 @@
 ---
 jurisdiction: "ZH"
 number: "852.2"
-title: "Gesetz über die Jugendheime und die Pflegekinderfürsorge"
+title: "Kinder- und Jugendheimgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/852.2-102.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/852.2-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22793"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Jugendheime und die Pflegekinderfürsorge
+Kinder- und Jugendheimgesetz (KJG)
 
-(vom 1. April 1962)[^1]
+(vom 27. November 2017)[^1][^2]
 
-# I. Jugendheime
+Der Kantonsrat,
 
-## A. Allgemeines
+nach Einsichtnahme in die Anträge des Regierungsrates vom 19. August 2015[^3] und der Kommission für Bildung und Kultur vom 11. Juli 2017,
 
-###### § 1
+beschliesst:
 
-<sup>1</sup> Jugendheime im Sinne des Gesetzes sind Heime, die dazu bestimmt sind, mehr als fünf Kinder, Jugendliche und junge Erwachsene bis zum vollendeten 22. Altersjahr zur Erziehung und Betreuung aufzunehmen.[^2]
+# A. Allgemeine Bestimmungen
 
-<sup>2</sup> Dieses Gesetz ist nicht anwendbar auf Heime und Anstalten, die der staatlichen Aufsicht nach der Gesetzgebung über das Gesundheitswesen und die Sozialhilfe unterstehen.
+###### § 1 Zweck und Gegenstand
 
-###### § 2
+<sup>1</sup> Dieses Gesetz bezweckt die Sicherstellung eines bedarfsgerechten Angebots an ergänzenden Hilfen zur Erziehung.
 
-<sup>1</sup> Schulen und Kindergärten von Jugendheimen unterstehen der Schulgesetzgebung.
+<sup>2</sup> Es regelt
 
-<sup>2</sup> Einrichtungen für die Erlernung gewerblicher und kaufmännischer Berufe unterstehen den Vorschriften über die berufliche Ausbildung.
+- a. die Planung und Finanzierung des Angebots,
+- b. die melde- und bewilligungspflichtigen Tätigkeiten.
 
-###### § 3
+###### § 2 Begriffe
 
-Der Staat kann, wenn ein Bedürfnis besteht, Jugendheime besonderer Art selber errichten oder bestehende Heime übernehmen.
+In diesem Gesetz bedeuten:
 
-###### § 3a[^3]
+- a. ergänzende Hilfen zur Erziehung: sozialpädagogische Familienhilfe, Familienpflege, Dienstleistungsangebote in der Familienpflege, Heimpflege,
+- b. Direktion: die für das Bildungswesen zuständige Direktion des Regierungsrates.
 
-<sup>1</sup> Das Disziplinarrecht und die Sicherheitsmassnahmen gegenüber Jugendlichen und jungen Erwachsenen in Jugendheimen richten sich nach §§ 23–23 d und 35 b–35 d des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006[^4] einschliesslich Ausführungsrecht zu diesen Bestimmungen.
+###### § 3 Anspruch und Angebot
+
+<sup>1</sup> Anspruch auf ergänzende Hilfen zur Erziehung haben Kinder und Jugendliche mit Wohnsitz im Kanton Zürich.
+
+<sup>2</sup> Er besteht grundsätzlich bis zur Volljährigkeit. Über die Volljährigkeit hinaus besteht er insbesondere bis zum Abschluss einer ergänzenden Hilfe zur Erziehung.
+
+<sup>3</sup> Die Verordnung legt die Angebote fest.
+
+<sup>4</sup> Die Gestaltung des Angebots erfolgt auf der Grundlage einer kantonalen Gesamtplanung und trägt den Grundsätzen der Wirksamkeit, Qualität und Wirtschaftlichkeit Rechnung.
+
+###### § 4 Kindeswohl und Einbezug
+
+<sup>1</sup> Die Leistungserbringung orientiert sich am Wohl der Kinder und Jugendlichen.
+
+<sup>2</sup> Diese werden in sie betreffenden Angelegenheiten entsprechend ihrem Alter und ihrer Reife angehört und in die Entscheidfindung einbezogen.
+
+###### § 5 Aufgaben der Direktion
+
+Die Direktion
+
+- a. gewährleistet ein bedarfsgerechtes Angebot an ergänzenden Hilfen zur Erziehung für Kinder und Jugendliche mit Wohnsitz im Kanton Zürich,
+- b. erstellt eine kantonale Gesamtplanung,
+- c. berät Leistungserbringende und Behörden im Bereich der ergänzenden Hilfen zur Erziehung,
+- d. regelt die Abrechnung des Leistungsbezugs von Kindern und Jugendlichen mit Wohnsitz im Kanton Zürich, die Angebote von Leistungserbringenden ohne Leistungsvereinbarung mit der Direktion in Anspruch nehmen,
+- e. regelt die Abrechnung der Straf- und Massnahmenvollzugskosten nach der Jugendstrafgesetzgebung,
+- f. regelt die Abrechnung des Leistungsbezugs von Kindern und Jugendlichen mit ausserkantonalem Wohnsitz, die Angebote von Leistungserbringenden im Kanton Zürich ohne Leistungsvereinbarung mit der Direktion in Anspruch nehmen.
+
+###### § 6 Gesamtplanung
+
+<sup>1</sup> Die Gesamtplanung berücksichtigt die gesellschaftlichen Entwicklungen und enthält insbesondere Aussagen
+
+- a. zum Leistungsbedarf,
+- b. zur Versorgungsstruktur,
+- c. zur Qualität,
+- d. zu den Kosten.
+
+<sup>2</sup> Die Direktion bezieht die Gemeinden, die zuweisenden Stellen, die Leistungserbringenden und die Leistungsbeziehenden in die Erarbeitung der Gesamtplanung ein.
+
+# B. Melde- und Bewilligungspflichten
+
+###### § 7 Meldepflichtige Tätigkeiten
+
+<sup>1</sup> Wer folgende Leistungen anbietet, ist gegenüber der Direktion meldepflichtig und steht unter deren Aufsicht:
+
+- a. Dienstleistungen in der Familienpflege gemäss Art. 20 a der Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (PAVO)[^4],
+- b. sozialpädagogische Familienhilfe.
+
+<sup>2</sup> Für die sozialpädagogische Familienhilfe gelten Art. 20 b–20 f PAVO sinngemäss.
+
+###### § 8 Bewilligungspflichtige Tätigkeiten – a. Familienpflege
+
+<sup>1</sup> Wer Familienpflege gemäss Art. 4 PAVO anbietet, benötigt eine Bewilligung der Direktion und steht unter deren Aufsicht.
+
+<sup>2</sup> Eine Bewilligung im Sinne von Art. 4 Abs. 2 PAVO benötigt auch, wer Kinder und Jugendliche ohne behördliche Anordnung regelmässig im Rahmen von Kriseninterventionen im eigenen Haushalt aufnehmen will.
+
+<sup>3</sup> Die Verordnung regelt
+
+- a. die Zahl der Kinder und Jugendlichen, die eine Familie betreuen darf,
+- b. ab welchem zeitlichen Umfang der Betreuung eine Bewilligung erforderlich ist,
+- c. die Kriterien für die Belegung der Betreuungsplätze.
+
+###### § 9 b. Heimpflege
+
+<sup>1</sup> Wer Heimpflege gemäss Art. 13 Abs. 1 Bst. a PAVO anbietet, benötigt eine Bewilligung der Direktion und steht unter deren Aufsicht.
+
+<sup>2</sup> Die Verordnung regelt
+
+- a. die Zahl betreuter Kinder und Jugendlicher, ab der eine Bewilligung erforderlich ist,
+- b. ab welchem zeitlichen Umfang der Betreuung eine Bewilligung erforderlich ist,
+- c. die Kriterien für die Belegung der Betreuungsplätze.
+
+###### § 10 Erteilung der Bewilligung – a. Familienpflege
+
+<sup>1</sup> Die Direktion erteilt die Bewilligung für die Familienpflege ausschliesslich natürlichen Personen.
+
+<sup>2</sup> Die Verordnung regelt die Einzelheiten für die Erteilung der Bewilligung insbesondere mit Bezug auf
+
+- a. persönliche Eignung,
+- b. Räumlichkeiten und deren Ausstattung.
+
+###### § 11 b. Heimpflege
+
+<sup>1</sup> Die Direktion erteilt die Bewilligung zum Betrieb eines Kinder- und Jugendheimes der Trägerschaft.
+
+<sup>2</sup> Die Verordnung regelt die Einzelheiten für die Erteilung der Bewilligung insbesondere mit Bezug auf
+
+- a. Konzeption und Organisation der Leistungserbringung,
+- b. persönliche Eignung, Berufsausbildung und Berufserfahrung der leistungserbringenden Mitarbeitenden und Leitenden,
+- c. Personalbestand und Betreuungsschlüssel,
+- d. Räumlichkeiten und deren Ausstattung.
+
+###### § 12 Gebühren
+
+<sup>1</sup> Die Direktion erhebt eine kostendeckende Gebühr für
+
+- a. die Erteilung der Bewilligungen gemäss §§ 8 und 9,
+- b. die erstmalige Ausübung der Aufsicht über meldepflichtige Leistungen.
+
+<sup>2</sup> Wer die Leistung ohne Entschädigung erbringt, schuldet keine Gebühr.
+
+<sup>3</sup> Die Verordnung legt die Höhe der Gebühren fest.
+
+###### § 13 Sanktionen
+
+<sup>1</sup> Art. 26 PAVO ist sinngemäss anwendbar bei der Verletzung von Pflichten, die sich aus diesem Gesetz oder einer gestützt darauf erlassenen Verordnung oder Verfügung ergeben.
+
+<sup>2</sup> Bei Pflichtverletzungen durch eine juristische Person auferlegt ihr die Direktion die Sanktionen.
+
+# C. Leistungsvereinbarungen und Finanzierung
+
+###### § 14 Leistungsvereinbarungen – a. im Allgemeinen
+
+<sup>1</sup> Die Direktion entscheidet über die befristete Beitragsberechtigung der Leistungserbringenden und erteilt die Aufträge zur Bereitstellung von Angeboten für ergänzende Hilfen zur Erziehung mittels Leistungsvereinbarungen.
+
+<sup>2</sup> Die Leistungsvereinbarungen werden in der Regel befristet abgeschlossen. Sie können als mehrjährige Rahmenvereinbarungen abgeschlossen und durch Jahreskontrakte konkretisiert werden.
+
+###### § 15 b. Inhalt der Leistungsvereinbarung
+
+Die Leistungsvereinbarung regelt insbesondere
+
+- a. Art und Umfang der Leistungen,
+- b. die Anforderungen an die Anstellungsbedingungen und die Ausbildung des Personals,
+- c. die Höhe der Leistungsabgeltung und die Bemessung der Pauschale,
+- d. die Abrechnung des Leistungsbezugs von Kindern und Jugendlichen mit ausserkantonalem Wohnsitz,
+- e. die Qualitätssicherung und -entwicklung,
+- f. die Berichterstattung.
+
+###### § 16 Leistungsabgeltung
+
+<sup>1</sup> Die Abgeltung der auftragsgemäss erbrachten Leistungen erfolgt
+
+- a. kostendeckend nach anrechenbarem Aufwand oder
+- b. mittels einer kostendeckend bemessenen Pauschale.
+
+<sup>2</sup> Die Leistungsabgeltung gilt als Kostenanteil und wird durch die Direktion ausgerichtet.
+
+<sup>3</sup> Die Verordnung regelt
+
+- a. die Anrechnung von Kosten und Erlösen,
+- b. die Anforderungen an die Auslastung der Leistungsangebote,
+- c. die Abrechnungs- und Berichterstattungspflicht der Leistungserbringenden.
+
+###### § 17 Anteile des Kantons und der Gemeinden
+
+<sup>1</sup> Von den Kosten der nach diesem Gesetz bezogenen ergänzenden Hilfen zur Erziehung tragen:
+
+- a. der Kanton 40%,
+- b. die Gemeinden 60%.
+
+<sup>2</sup> Massgebend sind die Kosten, die nach Abzug der Beiträge der Unterhaltspflichtigen und weiterer gesetzlicher Beiträge verbleiben.
+
+###### § 18 Umlage auf die Gemeinden
+
+<sup>1</sup> Der Anteil der Gemeinden wird nach der Einwohnerzahl auf die einzelnen Gemeinden umgelegt.
+
+<sup>2</sup> Die Verordnung regelt die Einzelheiten der Ermittlung der Gemeindeanteile und das Verfahren.
+
+###### § 19 Beiträge der Unterhaltspflichtigen
+
+<sup>1</sup> Die Leistungserbringenden erheben von den Unterhaltspflichtigen pauschale Beiträge an die Verpflegungskosten.
+
+<sup>2</sup> Die Verordnung regelt die Höhe der Beiträge und das Verfahren.
+
+###### § 20 Bauvorhaben und Anschaffungen
+
+<sup>1</sup> Die Direktion kann Leistungserbringenden Kostenanteile an Bauvorhaben und Anschaffungen bis zur Höhe der anerkannten Ausgaben ausrichten, wenn und soweit sie
+
+- a. für die Versorgung erforderlich sind und
+- b. die Aufnahme von Fremdkapital nicht möglich ist.
+
+<sup>2</sup> Kanton und Gemeinden tragen die Kostenanteile gemäss den in § 17 festgelegten Anteilen.
+
+<sup>3</sup> Die Verordnung regelt insbesondere die anrechenbaren Kosten und die Bemessung der Höhe des Kostenanteils.
+
+###### § 21 Subventionen
+
+<sup>1</sup> Die Direktion kann Leistungserbringenden im Bereich der ergänzenden Hilfen zur Erziehung Subventionen für Projekte gewähren, die insbesondere
+
+- a. die Qualitätsentwicklung und -sicherung der Angebote fördern,
+- b. der Angebotsentwicklung und -erprobung dienen,
+- c. die Weiterentwicklung von Fach- und Methodenkompetenz unterstützen.
+
+<sup>2</sup> Die Subventionen können bis zur vollen Höhe der ungedeckten Kosten der Projekte ausgerichtet werden.
+
+###### § 22 Voraussetzungen für die Leistungspflicht von Kanton und Gemeinden
+
+<sup>1</sup> Eine ergänzende Hilfe zur Erziehung wird finanziert, wenn eine Anordnung einer Kindes- und Erwachsenenschutzbehörde (KESB), eines Gerichts oder eine Kostenübernahmegarantie der Direktion vorliegt.
+
+<sup>2</sup> Die Finanzierung bei Leistungserbringenden ohne Leistungsvereinbarung mit der Direktion setzt eine Kostenübernahmegarantie der Direktion voraus.
+
+###### § 23 Kostenübernahmegarantie
+
+<sup>1</sup> Die Direktion garantiert eine Kostenübernahme gemäss § 22 Abs. 1, wenn die beantragte ergänzende Hilfe zur Erziehung zum Schutz des Kindeswohls geeignet und erforderlich ist.
+
+<sup>2</sup> Ordnet die KESB oder ein Gericht einen Leistungsbezug bei Leistungserbringenden ohne Leistungsvereinbarung mit der Direktion an, garantiert die Direktion eine Kostenübernahme, wenn kein gleichwertiges Angebot bei Leistungserbringenden mit Leistungsvereinbarung mit der Direktion zur Verfügung steht.
+
+###### § 24 Antrag um Kostenübernahmegarantie
+
+Den Antrag um Kostenübernahmegarantie stellen:
+
+- a. in den Fällen gemäss § 22 Abs. 1 die Eltern oder in ihrem Einverständnis die Gemeinden,
+- b. in den Fällen gemäss § 22 Abs. 2 ein Gericht oder die KESB bzw. in deren Auftrag die Beiständin oder der Beistand.
+
+# D. Disziplinarrecht und Sicherheitsmassnahmen
+
+###### § 25
+
+<sup>1</sup> Das Disziplinarrecht und die Sicherheits- und Schutzmassnahmen gegenüber Jugendlichen und jungen Erwachsenen in Einrichtungen der Heimpflege richten sich nach dem Straf- und Justizvollzugsgesetz vom 19. Juni 2006[^5].
 
 <sup>2</sup> Für Kinder gelten die Bestimmungen über die Jugendlichen.
 
-###### § 3b[^5]
+# E. Datenschutz
 
-<sup>1</sup> Der Staat und die Eltern tragen die Kosten für die inner- oder ausserkantonale Unterbringung von Kindern und Jugendlichen mit Wohnsitz im Kanton Zürich in Jugendheimen.
+###### § 26 Bearbeitung von Personendaten
 
-<sup>2</sup> Sind Kinder und Jugendliche mit Wohnsitz im Kanton Zürich in Jugendheimen innerhalb oder ausserhalb des Kantons Zürich untergebracht, beteiligen sich die Eltern an den Kosten im Umfang des von der für das Bildungswesen zuständigen Direktion verfügten angebotsspezifischen Beitrages (Versorgertaxe). Sind die Eltern wirtschaftlich dazu nicht in der Lage, trägt die gemäss Sozialhilfegesetzgebung zuständige Gemeinde die Kosten.
-
-<sup>3</sup> Der Staat beteiligt sich an den Kosten
-
-- a. bei Unterbringung in Jugendheimen innerhalb des Kantons Zürich mit einem Kostenanteil gemäss § 7 im Umfang der die Versorgertaxe übersteigenden beitragsberechtigten Ausgaben,
-- b. bei Unterbringung in Jugendheimen ausserhalb des Kantons Zürich, die gemäss der Interkantonalen Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002[^6] anerkannt sind, im Umfang der die Versorgertaxe übersteigenden Ausgaben.
-
-###### § 3c[^7][^8]
-
-<sup>1</sup> Die zuständigen öffentlichen Organe bearbeiten für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten, einschliesslich Personendaten und besonderer Personendaten von Kindern, Jugendlichen und ihren Familien.
+<sup>1</sup> Die zuständigen öffentlichen Organe bearbeiten für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten, einschliesslich Personendaten und besonderer Personendaten, von Kindern, Jugendlichen und ihren Familien.
 
 <sup>2</sup> Daten gemäss Abs. 1 sind insbesondere Informationen über die persönlichen, familiären, gesundheitlichen und finanziellen Verhältnisse.
 
-<sup>3</sup> Die zuständigen öffentlichen Organe können die für ihre Aufgabenerfüllung notwendigen Personendaten bei anderen öffentlichen Organen oder bei Dritten beschaffen, wenn die ausserfamiliäre Platzierung im Rahmen einer behördlichen Massnahme angeordnet oder begleitet wird.
+<sup>3</sup> Die zuständigen öffentlichen Organe können die für ihre Aufgabenerfüllung notwendigen Personendaten bei anderen öffentlichen Organen oder bei Dritten beschaffen, wenn die ergänzende Hilfe zur Erziehung im Rahmen einer behördlichen Massnahme angeordnet oder begleitet wird.
 
-<sup>4</sup> Die Verwaltungsbehörden des Kantons und der Gemeinden stellen den zuständigen öffentlichen Organen die zur Erfüllung der Vollzugsaufgaben erforderlichen Daten kostenlos zur Verfügung.
+<sup>4</sup> Die Behörden und Verwaltungseinheiten des Kantons und der Gemeinden stellen den zuständigen öffentlichen Organen die zur Erfüllung der Vollzugsaufgaben erforderlichen Daten kostenlos zur Verfügung.
 
-###### § 3d[^7][^8]
+###### § 27 Datenaustausch
 
-<sup>1</sup> Die mit der Aufgabenerfüllung nach diesem Gesetz betrauten öffentlichen Organe können in Fällen gemäss § 3 c Abs. 3 mit den in Abs. 2 genannten, im Einzelfall beteiligten Stellen Daten austauschen.[^9]
+<sup>1</sup> Die mit der Aufgabenerfüllung nach diesem Gesetz betrauten öffentlichen Organe können in Fällen gemäss § 26 Abs. 3 mit den in Abs. 2 genannten, im Einzelfall beteiligten Stellen Daten, einschliesslich Personendaten und besonderer Personendaten, austauschen.
 
 <sup>2</sup> Beteiligte Stellen gemäss Abs. 1 können sein:
 
-- a. Verwaltungsbehörden des Bundes, des Kantons und der Gemeinden sowie anderer Kantone,
+- a. Behörden und Verwaltungseinheiten des Bundes, des Kantons und der Gemeinden sowie anderer Kantone,
 - b. Kinder- und Jugendpsychiatrische Dienste, Spitäler und andere Einrichtungen des Gesundheitswesens,
-- c. Schulpsychologische Dienste, Schulen und die für den Vollzug der sonderpädagogischen Massnahmen zuständigen Stellen,
-- d. Stellen der ausserfamiliären Betreuung von Kindern und Jugendlichen,
-- e. Adoptions- und Pflegeplatz-Vermittlungsstellen,
-- f. Strafverfolgungsbehörden.
+- c. schulpsychologische Dienste, Schulen und für den Vollzug der sonderpädagogischen Massnahmen zuständige Stellen,
+- d. Anbietende von familienergänzender Betreuung,
+- e. Anbietende von ergänzenden Hilfen zur Erziehung,
+- f. Adoptionsvermittlungsstellen,
+- g. Strafverfolgungsbehörden.
 
 <sup>3</sup> Daten gemäss Abs. 1 sind insbesondere die Personalien sowie Informationen über die persönlichen, familiären, gesundheitlichen und finanziellen Verhältnisse der Betroffenen.
 
-###### § 3e[^7][^8]
+###### § 28 Verzeichnis
 
-<sup>1</sup> Die für das Bildungswesen zuständige Direktion kann für die Aufbewahrung von Akten im Bereich der ausserfamiliären Betreuung von § 5 Abs. 2 des Gesetzes über die Information und den Datenschutz[^10] abweichende Aufbewahrungsfristen festlegen.
+<sup>1</sup> Die Direktion führt ein öffentlich einsehbares Verzeichnis der gemeldeten und bewilligten Anbietenden von ergänzenden Hilfen zur Erziehung.
 
-<sup>2</sup> Für Akten aus Adoptionsverfahren gilt die Aufbewahrungsfrist gemäss § 61 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012[^11].
+<sup>2</sup> Das Verzeichnis enthält:
 
-## B. Aufsicht
+- a. Name, Adresse und Tätigkeit dieser Anbietenden,
+- b. Angaben über das Bestehen einer Leistungsvereinbarung mit der Direktion.
 
-###### § 4
+###### § 29 Statistik
 
-Wer ein Jugendheim eröffnen will, hat der zuständigen Direktion des Regierungsrates vor der Eröffnung Zweck, bauliche Einrichtungen, Organisation und die Person des Leiters zu melden; ebenso sind später wesentliche Änderungen in dieser Hinsicht zu melden.
+<sup>1</sup> Die Direktion kann sämtliche leistungs- und betriebsbezogenen Daten, einschliesslich Personendaten und besonderer Personendaten, bei Anbietenden melde- und bewilligungspflichtiger Tätigkeiten erheben und bearbeiten, die für den Vollzug des Gesetzes benötigt werden, insbesondere für die Überprüfung
 
-###### § 5
+- a. der Leistungserbringung,
+- b. der Kostenentwicklung,
+- c. der Wirtschaftlichkeit,
+- d. der Qualität.
 
-<sup>1</sup> Die Jugendheime haben Gewähr für zweckmässige Unterkunft, Pflege und Erziehung der ihnen anvertrauten Klienten zu bieten.[^2]
+<sup>2</sup> Die Direktion kann die Daten, einschliesslich Personendaten und besonderer Personendaten, von den zuweisenden Behörden und den Gemeinden erheben und bearbeiten, die sie für die Gesamtplanung gemäss § 5 lit. b benötigt.
 
-<sup>2</sup> Die Organe des Staates wachen über die Erfüllung dieser Voraussetzungen.
+<sup>3</sup> Die Direktion kann Vorschriften zu Inhalt, Form und Zeitpunkt der Datenerhebung erlassen. Die Daten sind kostenlos zur Verfügung zu stellen.
 
-###### § 6
+###### § 30 Aufbewahrungsfristen
 
-<sup>1</sup> Gibt die vorgesehene Eröffnung oder die Führung eines Jugendheimes in erzieherischer, sittlicher oder hygienischer Hinsicht Anlass zu Beanstandungen und kann durch Beratung und Ermahnung nicht Abhilfe geschaffen werden, so trifft die zuständige Direktion des Regierungsrates die erforderlichen Anordnungen.
+Die Direktion kann für die Aufbewahrung von Daten, einschliesslich Personendaten und besonderer Personendaten, im Bereich der ergänzenden Hilfen zur Erziehung von § 5 Abs. 2 des Gesetzes über die Information und den Datenschutz[^6] abweichende Aufbewahrungsfristen festlegen.
 
-<sup>2</sup> Bei Vorliegen schwerer Missstände, die nicht anders behoben werden können, verfügt die zuständige Direktion des Regierungsrates die Schliessung des Jugendheimes.
+# F. Schlussbestimmungen
 
-## C. Staatsbeiträge
+###### § 31 Änderung bisherigen Rechts
 
-###### § 7
+Das bisherige Recht wird gemäss Anhang geändert.
 
-<sup>1</sup> Der Staat leistet den Gemeinden nach ihrer finanziellen Leistungsfähigkeit für die anerkannten, von ihnen geführten Jugendheime Kostenanteile bis zur Hälfte der beitragsberechtigten Ausgaben.[^12]
+###### § 32 Aufhebung bisherigen Rechts
 
-<sup>2</sup> Der Staat leistet anerkannten privaten Trägern für ihre geführten Jugendheime Kostenanteile bis zur vollen Höhe der beitragsberechtigten Ausgaben.[^13]
+Das Gesetz über die Jugendheime und die Pflegekinderfürsorge vom 1. April 1962 wird aufgehoben.
 
-<sup>3</sup> Die für das Bildungswesen zuständige Direktion kann Pauschalen und Höchstansätze festsetzen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht ausgerichtet werden.[^14]
+###### § 33 Übergangsbestimmungen
 
-<sup>4</sup> Mit der Gewährung von Beiträgen können Auflagen verbunden werden, insbesondere über bauliche Gestaltung, Betriebsführung, Zahl und Art des Personals, Höhe des Kostgeldes und Aufnahme von Vertretern des Staates in die Aufsichtsorgane der Jugendheime.
+<sup>1</sup> Bewilligungen, die gestützt auf bisheriges Recht erteilt wurden, bleiben bis zu ihrem Ablauf gültig.
 
-###### § 8
+<sup>2</sup> Bewilligungsanpassungen richten sich nach neuem Recht.
 
-<sup>1</sup> Beiträge werden gewährt an die Ausgaben für
+<sup>3</sup> Kostenanteile an die beitragsberechtigten Investitionskosten gemäss § 8 Abs. 1 lit. a des Gesetzes über die Jugendheime und die Pflegekinderfürsorge vom 1. April 1962, die öffentliche und private Trägerschaften vor Inkrafttreten des vorliegenden Gesetzes vom Staat für die von ihnen geführten, beitragsberechtigten Jugendheime erhalten haben, werden bei der Abgeltung von Leistungen gemäss § 16 angemessen berücksichtigt.
 
-- a. die Errichtung, Erweiterung oder Erneuerung von Gebäuden und die Anschaffung beweglicher Einrichtungen,
-- b. die Besoldungen der Leiter der Jugendheime und ihrer Mitarbeiter in Erziehung und Berufsbildung sowie die Arbeitgeberleistungen an Einrichtungen der Alters-, Invaliditäts- und Hinterlassenenfürsorge,
-- c. die Ausbildung und Weiterbildung von Leitern und Erziehern.
+# Anhang
 
-<sup>2</sup> Der Staat kann an andere Ausgaben von Jugendheimen besonderer Art oder an das Kostgeld zürcherischer Minderjähriger in solchen Heimen ausnahmsweise Subventionen bis zur vollen Höhe der beitragsberechtigten Ausgaben gewähren.[^12]
+Die nachstehenden Gesetze werden wie folgt geändert:
 
-<sup>3</sup> Die Gewährung von Beiträgen an Schulen und Kindergärten von Jugendheimen richtet sich nach den gesetzlichen Bestimmungen über die Leistungen des Staates für das Volksschulwesen[^15].
+- 1. Das Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012[^7]: . . .[^8]
+- 2. [^9][^10] Das Volksschulgesetz vom 7. Februar 2005[^11]: . . .[^8]
+- 3. [^12] Das Kinder- und Jugendhilfegesetz vom 14. März 2011[^13]: . . .[^8]
 
-###### § 9[^16]
-
-###### § 9a
-
-<sup>1</sup> Der Regierungsrat kann mit andern Kantonen Vereinbarungen treffen über die Beteiligung an den Kosten von Kinder- und Jugendheimen.[^17]
-
-<sup>2</sup> Die Vereinbarungen beziehen sich auf die von Kantonen geführten oder unterstützten Kinder- und Jugendheime sowie auf die durch Behörden und Institutionen des Staates, der Bezirke und der Gemeinden aufgrund eidgenössischer und kantonaler Gesetze über Jugendhilfe, Sozialversicherung und Strafrecht in ausserkantonalen Heimen untergebrachten Kinder und Jugendlichen.
-
-###### § 9b[^18]
-
-# II. Pflegekinderfürsorge
-
-###### § 10
-
-<sup>1</sup> Pflegekinder im Sinne dieses Gesetzes sind Kinder und Jugendliche bis zum vollendeten 18. Altersjahr, deren Pflege und Erziehung für länger als zwei Monate anderen Personen als den Eltern anvertraut und die nicht in einem Jugendheim untergebracht sind.[^19]
-
-<sup>2</sup> Zur Aufnahme eines Pflegekindes ist eine Bewilligung der zuständigen Gemeindebehörde erforderlich. Die Bewilligung wird erteilt, wenn für zweckmässige Unterkunft, Pflege und Erziehung des Kindes Gewähr geboten ist. Sie wird entzogen, wenn diese Voraussetzungen nicht mehr gegeben sind.
-
-<sup>3</sup> Der Staat beaufsichtigt mit Hilfe der Gemeinden die Unterbringung der Pflegekinder.
-
-###### § 10a[^20]
-
-<sup>1</sup> Private Organisationen oder Einzelpersonen mit Sitz bzw. Wohnsitz im Kanton, die Pflegekinder gemäss § 10 Abs. 1 an Pflege- oder Heimplätze vermitteln, benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates.
-
-<sup>2</sup> Die Direktion erteilt die Bewilligung, wenn die gesuchstellende Organisation oder Person
-
-- a. über ein von der Direktion anerkanntes Konzept für die Vermittlungstätigkeit verfügt und
-- b. in fachlicher und personeller Hinsicht Gewähr bietet, dass sie Kinder und Jugendliche nur an Pflege- oder Heimplätze vermittelt, an denen deren Schutz und Entwicklung sichergestellt sind.
-
-<sup>3</sup> Die Direktion erteilt die Bewilligung für längstens fünf Jahre. Sie erneuert sie auf Gesuch hin.
-
-# III. Schlussbestimmungen
-
-- A. Abänderung anderer Gesetze
-
-###### § 11
-
-Die nachstehenden Gesetze werden wie folgt abgeändert:
-
-. . .[^21]
-
-## B. Vollzugsbestimmungen
-
-###### § 12
-
-Der Regierungsrat erlässt die Ausführungsbestimmungen[^22].
-
-###### § 13
-
-Dieses Gesetz tritt nach Annahme durch die Stimmberechtigten am Tag nach der amtlichen Veröffentlichung des kantonsrätlichen Erwahrungsbeschlusses mit Wirkung vom 1. Januar 1962 an in Kraft.
-
-[^1]: OS 41, 186 und GS VI, 541.
-[^2]: Fassung gemäss G vom 1. Dezember 1996 (OS 54, 36). In Kraft seit 1. Januar 1996 (OS 54, 91).
-[^3]: Eingefügt durch G vom 27. August 2012 (OS 68, 109; ABl 2011, 3739). In Kraft seit 1. April 2013.
-[^4]: LS 331.
-[^5]: Eingefügt durch G vom 23. Januar 2017 (OS 72, 564; ABl 2016-06-03). In Kraft seit 1. Januar 2018.
-[^6]: LS 851.5.
-[^7]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
-[^8]: Nummerierung gemäss G vom 23. Januar 2017 (OS 72, 564; ABl 2016-06-03). In Kraft seit 1. Januar 2018. Berichtigung vom 26. Januar 2018 (OS 73, 62).
-[^9]: Fassung gemäss G vom 23. Januar 2017 (OS 72, 564; ABl 2016-06-03). In Kraft seit 1. Januar 2018. Berichtigung vom 26. Juli 2018 (OS 73, 326).
-[^10]: LS 170.4.
-[^11]: LS 232.3.
-[^12]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^13]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^14]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^15]: Aufgehoben seit 31. Dezember 2007 (OS 61, 220).
-[^16]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^17]: Fassung gemäss G vom 15. März 2004 (OS 59, 501). In Kraft seit 1. Januar 2005 (OS 59, 503).
-[^18]: Aufgehoben durch G vom 23. Januar 2017 (OS 72, 564; ABl 2016-06-03). In Kraft seit 1. Januar 2018.
-[^19]: Fassung gemäss G vom 7. Dezember 2009 (OS 67, 107; ABl 2009, 616). In Kraft seit 1. April 2012.
-[^20]: Eingefügt durch G vom 7. Dezember 2009 (OS 67, 107; ABl 2009, 616). In Kraft seit 1. April 2012.
-[^21]: Text siehe OS 41, 189 ff.
-[^22]: LS 852.21.
+[^1]: OS 74, 322.
+[^2]: Inkrafttreten: 1. Januar 2022 (OS 76, 622).
+[^3]: ABl 2015-08-28.
+[^4]: SR 211.222.338.
+[^5]: LS 331.
+[^6]: LS 170.4.
+[^7]: LS 232.3.
+[^8]: Text siehe OS 74, 322.
+[^9]: Berichtigungen siehe OS 74, 342 und 76, 623.
+[^10]: Inkrafttreten: 1. August 2019 (OS 74, 330): § 1 der Übergangsbestimmungen zur Änderung vom 27. November 2017 des Volksschulgesetzes vom 7. Februar 2005 (Anhang Ziff. 2).
+[^11]: LS 412.100.
+[^12]: Inkrafttreten: 1. August 2020 (OS 75, 370): Änderung vom 27. November 2017 des Kinder- und Jugendhilfegesetzes vom 14. März 2011 (Anhang Ziff. 3).
+[^13]: LS 852.1.
