@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20200825/fr/xml/fedlex-data-admin-ch-eli-cc-2002-154-20200825-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-154-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Zimbabwe
 
-du 19 mars 2002 (Etat le 25 août 2020)
+du 19 mars 2002 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -62,9 +62,9 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>1</sup> Le SECO procède aux contrôles.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^8].
 
-###### Art. 6[^8] Dispositions pénales
+###### Art. 6[^9] Dispositions pénales
 
 <sup>1</sup> Quiconque aura violé les dispositions des art. 1, 2 et 4 sera puni conformément à l’art. 9 de la loi sur les embargos.
 
@@ -74,13 +74,13 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>4</sup> Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-###### Art. 7[^9] Publication
+###### Art. 7[^10] Publication
 
 Le texte de l’annexe 2 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au Recueil systématique du droit fédéral (RS).
 
-###### Art. 8 à 10[^10]
+###### Art. 8 à 10[^11]
 
-###### Art. 11[^11] Entrée en vigueur
+###### Art. 11[^12] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 mars 2002.
 
@@ -90,7 +90,7 @@ Annexe 1
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^12] et dans l’annexe 3 de l’ordonnance du 3 juin 2016[^13] sur le contrôle des biens (OCB)[^14].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^13] et dans l’annexe 3 de l’ordonnance du 3 juin 2016[^14] sur le contrôle des biens (OCB)[^15].
 - 2
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
   - 2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
@@ -117,7 +117,7 @@ Annexe 1
   - 4.2 casques offrant une protection balistique et/ou une protection contre les éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers balistiques.
 - 5 Autres simulateurs que ceux cités dans la rubrique ML14 de l’annexe 3 de l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels spécialement conçus.
 - 6 Autres appareils de vision nocturne et d’image thermique et autres tubes intensificateurs d’image que ceux cités dans les annexes 3 et 5 de l’OCB.
-- 7 Barbelé rasoir
+- 7 Barbelé rasoir.
 - 8 Couteaux militaires, couteaux de combat et baïonnettes munis d’une lame d’une longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de l’annexe 5 de l’OCB.
 - 9
   Biens conçus pour exécuter des êtres humains, comme suit:
@@ -131,11 +131,11 @@ Annexe 1
   - 11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas visées les chaises conçues pour les personnes handicapées;
   - 11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à manille individuels; ne sont pas visées les menottes dont la dimension totale, chaîne comprise, mesurée depuis le bord extérieur d’une menotte jusqu’au bord extérieur de l’autre menotte est comprise entre 150 et 280 mm en position verrouillée et qui n’ont pas été modifiées de façon à provoquer une douleur physique ou dessouffrances;
   - 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
-- 12 Dispositifs portatifs à décharge électrique, notamment les matraques à décharge électrique, les boucliers à décharges électriques, les armes d’étourdissement et les armes à fléchettes à décharge électrique et ayant une tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de l’annexe 5 de l’OCB;
-- ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils accompagnent leur utilisateur aux fins de la protection personnelle de celui-ci.
+- 12 Dispositifs portatifs à décharge électrique, notamment les matraques à décharge électrique, les boucliers à décharges électriques, les armes d’étourdissement et les armes à fléchettes à décharge électrique et ayant une tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de l’annexe 5 de l’OCB.
+- Ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils accompagnent leur utilisateur aux fins de la protection personnelle de celui-ci.
 - 13
   Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et équipement portatif de projection associé, comme suit:
-  - 13.1 dispositifs portatifs conçus à des fins de lutte contre les émeutes ou d’autoprotection par l’administration ou la projection d’un agent chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5 de l’OCB;
+  - 13.1 dispositifs portatifs conçus à des fins de lutte contre les émeutes ou d’autoprotection par l’administration ou la projection d’un agent chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5 de l’OCB.
   - Ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils accompagnent leur utilisateur à des fins de protection de celui-ci, même s’ils renferment un agent chimique;
   - 13.2 vanillylamide de l’acide pélargonique (PAVA) (CAS 2444-46-4);
   - 13.3 capsicum oléorésine (OC) (CAS 8023-77-6).
@@ -155,10 +155,11 @@ Annexe 2
 [^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^6]: Erratum du 25 août 2020 (RO 2020 3607).
 [^7]: Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3976).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3976).
-[^9]: Nouvelle teneur selon le ch. I 4 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^10]: Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3976).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3976).
-[^12]: RS 514.511
-[^13]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^14]: RS 946.202.1.L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^8]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3976).
+[^10]: Nouvelle teneur selon le ch. I 4 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^11]: Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3976).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3976).
+[^13]: RS 514.511
+[^14]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^15]: RS 946.202.1.L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.

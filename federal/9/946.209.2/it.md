@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2002-154-20200825-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-154-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti dello Zimbabwe
 
-del 19 marzo 2002 (Stato 25 agosto 2020) (Stato 25 agosto 2020)
+del 19 marzo 2002 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -62,9 +62,9 @@ Nella presente ordinanza s’intende per:
 
 <sup>1</sup> La SECO effettua i controlli.
 
-<sup>2</sup> Il controllo al confine compete all’Amministrazione federale delle dogane.
+<sup>2</sup> Il controllo al confine compete all’Ufficio federale della dogana e della sicurezza dei confini[^9].
 
-###### Art. 6[^9] Disposizioni penali
+###### Art. 6[^10] Disposizioni penali
 
 <sup>1</sup> Chiunque viola gli articoli 1, 2 e 4 della presente ordinanza è punito conformemente all’articolo 9 della legge sugli embarghi.
 
@@ -74,13 +74,13 @@ Nella presente ordinanza s’intende per:
 
 <sup>4</sup> Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-###### Art. 7[^10] Pubblicazione
+###### Art. 7[^11] Pubblicazione
 
 Il contenuto dell’allegato 2 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 8 a 10[^11]
+###### Art. 8 a 10[^12]
 
-###### Art. 11[^12] Entrata in vigore
+###### Art. 11[^13] Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 marzo 2002.
 
@@ -90,7 +90,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^13] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^14] sul controllo dei beni a duplice impiego (OBDI)[^15].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^14] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^15] sul controllo dei beni a duplice impiego (OBDI)[^16].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -160,10 +160,11 @@ Allegato
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
 [^7]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^8]: Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
-[^9]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
-[^10]: Nuovo testo giusta il n. I 4 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^11]: Abrogati dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3976).
-[^12]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
-[^13]: RS 514.511
-[^14]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^15]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^9]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^10]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^11]: Nuovo testo giusta il n. I 4 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^12]: Abrogati dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3976).
+[^13]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
+[^14]: RS 514.511
+[^15]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^16]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
