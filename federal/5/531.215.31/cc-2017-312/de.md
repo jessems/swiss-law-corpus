@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Arzneimitteln"
 lang: "de"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20200115/de/xml/fedlex-data-admin-ch-eli-cc-2017-312-20200115-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-312-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Pflichtlagerhaltung von Arzneimitteln
 
-vom 10. Mai 2017 (Stand am 15. Januar 2020)
+vom 10. Mai 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -58,7 +58,7 @@ Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) bes
 
 ###### Art. 5 Zusammenarbeit der Behörden
 
-Die Eidgenössische Zollverwaltung und das Schweizerische Heilmittelinstitut übermitteln dem BWL auf Anfrage hin die ihnen vorliegenden Informationen über Einfuhren von Waren nach Artikel 1.
+Das Bundesamt für Zoll und Grenzsicherheit[^2] und das Schweizerische Heilmittelinstitut übermitteln dem BWL auf Anfrage hin die ihnen vorliegenden Informationen über Einfuhren von Waren nach Artikel 1.
 
 ###### Art. 6 Kontrolle
 
@@ -82,7 +82,7 @@ Das BWL stellt in strittigen Fällen, gestützt auf die Meldungen der Helvecura,
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 6. Juli 1983[^2] über die Pflichtlagerhaltung von Arzneimitteln wird aufgehoben.
+Die Verordnung vom 6. Juli 1983[^3] über die Pflichtlagerhaltung von Arzneimitteln wird aufgehoben.
 
 ###### Art. 10 Inkrafttreten
 
@@ -96,7 +96,7 @@ Anhang
 
 ## 1 Antiinfektiva
 
-| ATC-Code<sup>[^3]</sup> | Warenbezeichnung |
+| ATC-Code<sup>[^4]</sup> | Warenbezeichnung |
 |---|---|
 | A07A | Intestinale Antiinfektiva |
 | J01 | Antibiotika zur systemischen Anwendung |
@@ -108,7 +108,7 @@ Anhang
 | J06BB04 | Hepatitis-Immunglobulin |
 | J06BB05 | Tollwut-Immunglobulin |
 
-| ATCvet-Code<sup>[^4]</sup> | Warenbezeichnung |
+| ATCvet-Code<sup>[^5]</sup> | Warenbezeichnung |
 |---|---|
 | QA07A | Intestinale Antiinfektiva |
 | QG51 | Antiinfektiva und Antiseptika zum intrauterinen <br>Gebrauch |
@@ -171,6 +171,7 @@ Anhang
 | V08DA | Ultraschallkontrastmittel |  |
 
 [^1]: SR 531
-[^2]: [AS 1983 1004, 2004 1361, 2013 1633, 2014 2305, 2016 1671]
-[^3]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
-[^4]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^3]: [AS 1983 1004; 2004 1361; 2013 1633; 2014 2305; 2016 1671]
+[^4]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
+[^5]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
