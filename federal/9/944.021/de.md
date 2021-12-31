@@ -4,8 +4,8 @@ sr: "944.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/379"
 title: "Verordnung vom 4. Juni 2010 über die Deklaration von Holz und Holzprodukten"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-379-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-379-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung <br>über die Deklaration von Holz und Holzprodukten
 
-vom 4. Juni 2010 (Stand am 1. Januar 2013)
+vom 4. Juni 2010 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 4 und 11 des Konsumenteninformationsgesetzes <br>vom 5. Oktober 1990[^1] (KIG) und <br>auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes <br>vom 21. März 1997[^2] (RVOG),
+gestützt auf die Artikel 4 und 11 des Konsumenteninformationsgesetzes <br>vom 5. Oktober 1990[^1] (KIG), Artikel 35*g* Absatz 2 des Umweltschutzgesetzes <br>vom 7. Oktober 1983[^2] (USG) und auf Artikel 46*a* des Regierungs- <br>und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3] (RVOG),[^4]
 
 verordnet:
 
@@ -27,7 +27,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung regelt für Holz und Holzprodukte, die an Konsumentinnen und Konsumenten abgegeben werden, die Deklarationspflichten und die Kontrolle der Deklaration.
 
-<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^3] bestimmt nach Anhörung des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK) das Holz und die Holzprodukte, für die diese Verordnung gilt.
+<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^5] bestimmt nach Anhörung des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK) das Holz und die Holzprodukte, für die diese Verordnung gilt.
 
 <sup>3</sup>
 
@@ -94,7 +94,7 @@ Jede Person, die Holz oder Holzprodukte an Konsumentinnen und Konsumenten abgibt
 
 <sup>2</sup> Es kann private und öffentliche Stellen für den Vollzug der Kontrolle beiziehen.
 
-<sup>3</sup> Es kann von der Eidgenössischen Zollverwaltung für eine festgesetzte Zeitdauer Meldungen von Einfuhrzollanmeldungsdaten genau bezeichneter Hölzer und Holzprodukte verlangen.
+<sup>3</sup> Es kann von dem Bundesamt für Zoll und Grenzsicherheit[^6] für eine festgesetzte Zeitdauer Meldungen von Einfuhrzollanmeldungsdaten genau bezeichneter Hölzer und Holzprodukte verlangen.
 
 ###### Art. 7 Durchführung der Kontrolle
 
@@ -102,7 +102,7 @@ Jede Person, die Holz oder Holzprodukte an Konsumentinnen und Konsumenten abgibt
 
 Die Kontrollen des BFK erfolgen:
 
-- a. in Form von Stichproben an den Verkaufsstellen; oder
+- a.[^7] in Form von Stichproben an den Abgabestellen; oder
 - b. in Form gezielter Prüfungen aufgrund begründeter Hinweise, dass eine Deklaration den Vorschriften nicht entspricht.
 
 <sup>2</sup> Das BFK kann Lieferscheine, Verträge, Rechnungen und andere erforderliche Dokumente einsehen und wenn nötig Proben zur Identifikation entnehmen und deren Prüfung veranlassen. Es darf zu diesem Zweck während der üblichen Arbeitszeit die Geschäftsräumlichkeiten der Person betreten, die das Holz oder das Holzprodukt an Konsumentinnen und Konsumenten abgibt.
@@ -119,7 +119,7 @@ Die Kontrollen des BFK erfolgen:
 
 <sup>3</sup> Der Stundenansatz beträgt 200 Franken.
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^4].
+<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^8].
 
 # 4. Abschnitt: Strafandrohungen
 
@@ -131,7 +131,7 @@ Wer gegen die Vorschriften zur Deklaration nach den Artikeln 2–4 verstösst, w
 
 ###### Art. 10 Änderung bisherigen Rechts
 
-…[^5]
+…[^9]
 
 ###### Art. 11 Übergangsbestimmung
 
@@ -142,7 +142,11 @@ Holz und Holzprodukte, die den Bestimmungen dieser Verordnung nicht entsprechen,
 Diese Verordnung tritt am 1. Oktober 2010 in Kraft.
 
 [^1]: SR 944.0
-[^2]: SR 172.010
-[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^4]: SR 172.041.1
-[^5]: Die Änd. kann unter AS 2010 2873 konsultiert werden.
+[^2]: SR 814.01
+[^3]: SR 172.010
+[^4]: Fassung gemäss Anhang 3 Ziff. 2 der Holzhandelsverordnung vom 12. Mai 2021, in Kraft seit 1. Jan. 2022 (AS 2021 306).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst.
+[^7]: Fassung gemäss Anhang 3 Ziff. 2 der Holzhandelsverordnung vom 12. Mai 2021, in Kraft seit 1. Jan. 2022 (AS 2021 306).
+[^8]: SR 172.041.1
+[^9]: Die Änd. kann unter AS 2010 2873 konsultiert werden.
