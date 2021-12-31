@@ -4,8 +4,8 @@ sr: "0.946.292.492.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/500"
 title: "Accordo del 16 gennaio 2017 tra il Consiglio federale svizzero e il Governo della Repubblica popolare Cinese sul reciproco riconoscimento del programma per operatori economici autorizzati in Svizzera e del programma «Enterprise Credit Management» in Cina"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/500/20170901/it/xml/fedlex-data-admin-ch-eli-cc-2017-500-20170901-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/500/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-500-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,19 +17,11 @@ format: "akn"
 
 Accordo<br>tra il Consiglio federale svizzero e il Governo della Repubblica popolare Cinese sul reciproco riconoscimento del programma per operatori economici autorizzati in Svizzera e del programma «Enterprise Credit Management» in Cina
 
-Concluso a Berna il 16 gennaio 2017
+Concluso a Berna il 16 gennaio 2017<br>Entrato in vigore mediante scambio di note il 1° settembre 2017
 
-Entrato in vigore mediante scambio di note il 1° settembre 2017
+(Stato 1° gennaio 2022)
 
-(Stato 1° settembre 2017)
-
-Il Consiglio federale svizzero,
-
-da una parte,
-
-e il Governo della Repubblica popolare Cinese,
-
-dall’altra,
+Il Consiglio federale svizzero,<br>da una parte,<br>e il Governo della Repubblica popolare Cinese,<br>dall’altra,
 
 di seguito denominati rispettivamente «Svizzera» e «Cina» e, insieme, «Parti contraenti»,
 
@@ -68,7 +60,7 @@ Il presente Accordo si applica ai seguenti programmi ed entità:
 # 3. Reciproco riconoscimento
 
 - 3.1 I programmi della Svizzera e della Cina sono reciprocamente riconosciuti compatibili ed equivalenti. Le qualifiche corrispondenti concesse ai partecipanti al programma sono reciprocamente accettate.
-- 3.2 L’applicazione del presente Accordo compete all’Amministrazione federale delle dogane della Svizzera e all’Amministrazione generale delle dogane della Cina (di seguito «autorità doganali»).
+- 3.2 L’applicazione del presente Accordo compete all’Amministrazione federale delle dogane[^2] della Svizzera e all’Amministrazione generale delle dogane della Cina (di seguito «autorità doganali»).
 
 # 4. Compatibilità
 
@@ -85,7 +77,8 @@ Per garantire la coerenza tra i programmi, le autorità doganali si assicurano c
 # 5. Vantaggi
 
 - 5.1 Ciascuna autorità doganale concede gli stessi vantaggi ai partecipanti al programma dell’altra autorità doganale.
-  - [tab] I vantaggi comprendono in particolare:
+-
+  I vantaggi comprendono in particolare:
   - a) la presa in considerazione positiva della qualifica di partecipante al programma autorizzato dall’altra autorità doganale nella valutazione dei rischi al fine di ridurre ispezioni o controlli e altre misure connesse alla sicurezza per le merci importate;
   - b) la presa in considerazione della qualifica di partecipante al programma autorizzato dall’altra autorità doganale in modo tale che i partecipanti al programma siano trattati come partner sicuri al momento di valutare i requisiti applicabili ai partner commerciali che chiedono di aderire al proprio programma;
   - c) la presa in considerazione della qualifica di partecipante al programma autorizzato dall’altra autorità doganale in modo tale da garantire un trattamento prioritario, una procedura più rapida e una liberazione più veloce degli invii all’importazione in cui è coinvolto il partecipante al programma;
@@ -171,7 +164,8 @@ Il presente Accordo è approvato dalle Parti contraenti secondo le rispettive pr
 
 Firmato in duplice copia a Berna il 16 gennaio 2017.
 
-| Per il<br>Consiglio federale svizzero:<br> Doris Leuthard | Per il<br>Governo della Repubblica popolare Cinese: XI Jingping |
+| Per il<br>Consiglio federale svizzero: Doris Leuthard | Per il Governo <br>della Repubblica popolare Cinese: XI Jingping |
 |---|---|
 
 [^1]: RS 0.946.292.492
+[^2]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
