@@ -5,12 +5,10 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/385"
 title: "Bundesgesetz vom 6. Oktober 2006 über die Biersteuer (Biersteuergesetz, BStG)"
 short: "BStG"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20070701/de/xml/fedlex-data-admin-ch-eli-cc-2007-385-20070701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-385-20220101-de-xml-2.xml"
 format: "akn"
 ---
-
-641.411 (Stand am 1. Juli 2007)
 
 641.411
 
@@ -18,7 +16,7 @@ Bundesgesetz<br>über die Biersteuer
 
 (Biersteuergesetz, BStG)
 
-vom 6. Oktober 2006 (Stand am 1. Juli 2007)
+vom 6. Oktober 2006 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -53,9 +51,9 @@ Die Steuerforderung entsteht mit der Überführung des Biers in den steuerrechtl
 - a. für im Zollgebiet hergestelltes Bier: der Zeitpunkt, in dem das Bier den Herstellungsbetrieb verlässt oder zum Konsum im Herstellungsbetrieb verwendet wird;
 - b. für eingeführtes Bier: der Zeitpunkt der Überführung in den zollrechtlich freien Verkehr (Art. 48 des Zollgesetzes vom 18. März 2005[^4]).
 
-###### Art. 5 Steuerbehörde
+###### Art. 5[^5] Steuerbehörde
 
-Steuerbehörde ist die Eidgenössische Zollverwaltung (Zollverwaltung).
+Steuerbehörde ist das Bundesamt für Zoll und Grenzsicherheit (BAZG).
 
 ###### Art. 6 Anwendbarkeit der Zollgesetzgebung
 
@@ -109,10 +107,10 @@ Mit der steuerpflichtigen Person beziehungsweise mit der Steuernachfolgerin oder
 
 <sup>1</sup> Der Steuersatz beträgt:
 
-|  | a. | bis 10,0 Grad Plato (Leichtbier) | Fr. 16.88 je Hektoliter; |
-|---|---|---|---|
-|  | b. | von 10,1 bis 14,0 Grad Plato <br>(Normal- und Spezialbier) | Fr. 25.32 je Hektoliter; |
-|  | c. | ab 14,1 Grad Plato (Starkbier) | Fr. 33.76 je Hektoliter. |
+| a. | bis 10,0 Grad Plato (Leichtbier) | Fr. 16.88 je Hektoliter; |
+|---|---|---|
+| b. | von 10,1 bis 14,0 Grad Plato <br>(Normal- und Spezialbier) | Fr. 25.32 je Hektoliter; |
+| c. | ab 14,1 Grad Plato (Starkbier) | Fr. 33.76 je Hektoliter. |
 
 <sup>2</sup> Auf Bier mit einem Alkoholgehalt von höchstens 0,5 Volumenprozent (alkoholfreies Bier) wird keine Steuer erhoben.
 
@@ -141,7 +139,7 @@ Ebenfalls von der Steuer befreit ist Bier, das:
 
 - a. von Privatpersonen mit eigenen Einrichtungen im eigenen Haushalt hergestellt und ausschliesslich für den Eigenkonsum verwendet wird;
 - b. zur Herstellung von gebrannten Wassern verwendet wird;
-- c. nach Artikel 14 des Zollgesetzes vom 1. Oktober 1925[^5] zollfrei ist.
+- c. nach Artikel 14 des Zollgesetzes vom 1. Oktober 1925[^6] zollfrei ist.
 
 ###### Art. 14 Steuerermässigung
 
@@ -178,11 +176,11 @@ Die Steuerermässigung wird Herstellungsbetrieben gewährt, die rechtlich und wi
 
 ###### Art. 15 Meldepflicht und Registrierung
 
-<sup>1</sup> Wer im Zollgebiet gewerbsmässig Bier herstellen will, muss sich 30 Tage vor der Produktionsaufnahme bei der Zollverwaltung zur Eintragung in das Register der Bierhersteller anmelden.
+<sup>1</sup> Wer im Zollgebiet gewerbsmässig Bier herstellen will, muss sich 30 Tage vor der Produktionsaufnahme beim BAZG[^7] zur Eintragung in das Register der Bierhersteller anmelden.
 
 <sup>2</sup> Die Eintragung setzt voraus, dass die Herstellerin oder der Hersteller Wohnsitz im Zollgebiet hat oder im Handelsregister eingetragen ist.
 
-<sup>3</sup> Jede Änderung des Namens, des Wohnsitzes oder der Eintragung im Handelsregister ist der Zollverwaltung unverzüglich zu melden.
+<sup>3</sup> Jede Änderung des Namens, des Wohnsitzes oder der Eintragung im Handelsregister ist dem BAZG unverzüglich zu melden.
 
 <sup>4</sup> Wer die gewerbsmässige Herstellung von Bier aufgibt, wird im Register gelöscht.
 
@@ -194,15 +192,15 @@ Die Steuer für im Zollgebiet hergestelltes Bier ist für jedes Quartal (Abrechn
 
 ###### Art. 17 Selbstveranlagung
 
-<sup>1</sup> Die Herstellerin oder der Hersteller muss der Zollverwaltung die Steueranmeldung innerhalb von 20 Tagen nach Ablauf der Abrechnungsperiode unaufgefordert in der vorgeschriebenen Form einreichen. Endet die Steuerpflicht vor Ablauf der Abrechnungsperiode, so läuft die Frist ab dem Ende der Steuerpflicht.
+<sup>1</sup> Die Herstellerin oder der Hersteller muss dem BAZG die Steueranmeldung innerhalb von 20 Tagen nach Ablauf der Abrechnungsperiode unaufgefordert in der vorgeschriebenen Form einreichen. Endet die Steuerpflicht vor Ablauf der Abrechnungsperiode, so läuft die Frist ab dem Ende der Steuerpflicht.
 
 <sup>2</sup> Die Steueranmeldung ist für die Herstellerin oder den Hersteller verbindlich und dient als Grundlage für die Festsetzung des Steuerbetrags. Das Ergebnis einer amtlichen Überprüfung bleibt vorbehalten.
 
-<sup>3</sup> Falls die Zollverwaltung die Steueranmeldung beanstandet, setzt sie den Steuerbetrag durch Verfügung fest.
+<sup>3</sup> Falls das BAZG die Steueranmeldung beanstandet, setzt es den Steuerbetrag durch Verfügung fest.
 
 ###### Art. 18 Entrichtung der Steuer
 
-Die Herstellerin oder der Hersteller muss die Steuer für im Zollgebiet hergestelltes Bier innerhalb von 30 Tagen nach Ablauf der Abrechnungsperiode der Zollverwaltung entrichten. Endet die Steuerpflicht vor Ablauf der Abrechnungsperiode, so läuft die Zahlungsfrist ab dem Ende der Steuerpflicht.
+Die Herstellerin oder der Hersteller muss die Steuer für im Zollgebiet hergestelltes Bier innerhalb von 30 Tagen nach Ablauf der Abrechnungsperiode dem BAZG entrichten. Endet die Steuerpflicht vor Ablauf der Abrechnungsperiode, so läuft die Zahlungsfrist ab dem Ende der Steuerpflicht.
 
 ###### Art. 19 Rückvergütung der Steuer
 
@@ -223,7 +221,7 @@ Die Herstellerin oder der Hersteller hat Anspruch auf Rückerstattung der Steuer
 
 <sup>1</sup> Der Anspruch auf Rückvergütung oder auf Rückerstattung verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem er entstanden ist.
 
-<sup>2</sup> Die Verjährung wird unterbrochen durch die Geltendmachung des Anspruchs gegenüber der Zollverwaltung.
+<sup>2</sup> Die Verjährung wird unterbrochen durch die Geltendmachung des Anspruchs gegenüber dem BAZG.
 
 <sup>3</sup> Sie steht still, solange über den geltend gemachten Anspruch ein Entscheid-, Einsprache- oder Rechtsmittelverfahren hängig ist.
 
@@ -231,9 +229,9 @@ Die Herstellerin oder der Hersteller hat Anspruch auf Rückerstattung der Steuer
 
 ###### Art. 22 Steuernachforderung
 
-<sup>1</sup> Hat die Zollverwaltung eine für im Zollgebiet hergestelltes Bier geschuldete Steuer nicht oder zu niedrig festgesetzt, so fordert sie den Betrag innerhalb der Verjährungsfrist nach.
+<sup>1</sup> Hat das BAZG eine für im Zollgebiet hergestelltes Bier geschuldete Steuer nicht oder zu niedrig festgesetzt, so fordert es den Betrag innerhalb der Verjährungsfrist nach.
 
-<sup>2</sup> Nötigenfalls nimmt sie die Veranlagung auf der Grundlage der ihr bekannten Tatsachen durch Schätzung vor.
+<sup>2</sup> Nötigenfalls nimmt es die Veranlagung auf der Grundlage der ihr bekannten Tatsachen durch Schätzung vor.
 
 ###### Art. 23 Verjährung der Steuerforderung
 
@@ -254,9 +252,9 @@ Die Verjährung wird unterbrochen:
 
 ###### Art. 24 Nachforderung von zu Unrecht rückvergüteten Beträgen
 
-<sup>1</sup> Ist ein geschuldeter Betrag zu Unrecht rückvergütet worden, so fordert ihn die Zollverwaltung nach.
+<sup>1</sup> Ist ein geschuldeter Betrag zu Unrecht rückvergütet worden, so fordert ihn das BAZG nach.
 
-<sup>2</sup> Der Nachforderungsanspruch verjährt fünf Jahre nach dem Zeitpunkt, in dem die Zollverwaltung Kenntnis vom Anspruch erhielt, spätestens jedoch zehn Jahre nach dem Zeitpunkt, in dem der Anspruch entstanden ist.
+<sup>2</sup> Der Nachforderungsanspruch verjährt fünf Jahre nach dem Zeitpunkt, in dem das BAZG Kenntnis vom Anspruch erhielt, spätestens jedoch zehn Jahre nach dem Zeitpunkt, in dem der Anspruch entstanden ist.
 
 <sup>3</sup> Die Verjährung wird durch jede Amtshandlung unterbrochen, mit der die Nachforderung geltend gemacht wird; sie steht still, solange die zahlungspflichtige Person in der Schweiz nicht betrieben werden kann.
 
@@ -266,7 +264,7 @@ Die Verjährung wird unterbrochen:
 
 <sup>2</sup> Ab dem Zeitpunkt, in dem eine Rückvergütung oder Rückerstattung zu Unrecht erfolgte, ist ein Verzugszins geschuldet.
 
-<sup>3</sup> Ab dem Zeitpunkt, in dem die Zollverwaltung einen Betrag zu Unrecht erhoben oder nicht zurückerstattet hat, schuldet sie einen Vergütungszins.
+<sup>3</sup> Ab dem Zeitpunkt, in dem das BAZG einen Betrag zu Unrecht erhoben oder nicht zurückerstattet hat, schuldet es einen Vergütungszins.
 
 <sup>4</sup> Der Bundesrat kann für die Erhebung des Verzugszinses Ausnahmen vorsehen.
 
@@ -289,7 +287,7 @@ Der Bund hat ein gesetzliches Pfandrecht an Bier, das im Zollgebiet hergestellt 
 
 <sup>1</sup>
 
-Die Zollverwaltung kann eine Steuerforderung, auch wenn diese noch nicht fällig ist, sicherstellen lassen, wenn diese nicht durch ein ausreichendes und verwertbares Steuerpfand gesichert ist und wenn:
+Das BAZG kann eine Steuerforderung, auch wenn diese noch nicht fällig ist, sicherstellen lassen, wenn diese nicht durch ein ausreichendes und verwertbares Steuerpfand gesichert ist und wenn:
 
 - a. die Zahlung als gefährdet erscheint; oder
 - b. die steuerpflichtige Person mit der Zahlung in Verzug ist.
@@ -300,13 +298,13 @@ Die Zollverwaltung kann eine Steuerforderung, auch wenn diese noch nicht fällig
 
 ###### Art. 28 Kontrollmassnahmen
 
-<sup>1</sup> Wer Bier im Zollgebiet herstellt, muss eine vollständige Kontrolle über seine Tätigkeiten führen. Der Bundesrat regelt die Einzelheiten. Die Zollverwaltung kann die Verwendung bestimmter Formulare vorschreiben.
+<sup>1</sup> Wer Bier im Zollgebiet herstellt, muss eine vollständige Kontrolle über seine Tätigkeiten führen. Der Bundesrat regelt die Einzelheiten. Das BAZG kann die Verwendung bestimmter Formulare vorschreiben.
 
-<sup>2</sup> Die Herstellerin oder der Hersteller muss der Zollverwaltung auf Verlangen alle Auskünfte erteilen und alle Bücher, Geschäftspapiere und Urkunden vorlegen, die für den Vollzug dieses Gesetzes von Bedeutung sein könnten.
+<sup>2</sup> Die Herstellerin oder der Hersteller muss dem BAZG auf Verlangen alle Auskünfte erteilen und alle Bücher, Geschäftspapiere und Urkunden vorlegen, die für den Vollzug dieses Gesetzes von Bedeutung sein könnten.
 
 <sup>3</sup> Die Unterlagen sind während zehn Jahren aufzubewahren.
 
-<sup>4</sup> Die Zollverwaltung ist befugt, Produktionsanlagen, Warenlager und andere Betriebsräume sowie, soweit erforderlich, Geschäftsbücher jederzeit und ohne Vorankündigung zu kontrollieren.
+<sup>4</sup> Das BAZG ist befugt, Produktionsanlagen, Warenlager und andere Betriebsräume sowie, soweit erforderlich, Geschäftsbücher jederzeit und ohne Vorankündigung zu kontrollieren.
 
 # 5. Abschnitt: Erhebung und Rückerstattung der Steuer für ins Zollgebiet eingeführtes Bier
 
@@ -338,7 +336,7 @@ Artikel 25 ist sinngemäss anwendbar.
 
 <sup>1</sup> Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von 30 Tagen nach der Eröffnung bei der Oberzolldirektion Einsprache erhoben werden. Ausgenommen sind Verfügungen über die Sicherstellung.
 
-<sup>2</sup> Für das Einspracheverfahren gilt das Bundesgesetz vom 20. Dezember 1968[^6] über das Verwaltungsverfahren.
+<sup>2</sup> Für das Einspracheverfahren gilt das Bundesgesetz vom 20. Dezember 1968[^8] über das Verwaltungsverfahren.
 
 ###### Art. 33 Beschwerden
 
@@ -346,7 +344,7 @@ Artikel 25 ist sinngemäss anwendbar.
 
 <sup>2</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann bei der Oberzolldirektion Beschwerde geführt werden.
 
-<sup>3</sup> Die Zollverwaltung wird im Verfahren vor dem Bundesverwaltungsgericht und dem Bundesgericht durch die Oberzolldirektion vertreten.
+<sup>3</sup> Das BAZG wird im Verfahren vor dem Bundesverwaltungsgericht und dem Bundesgericht durch die Oberzolldirektion vertreten.
 
 <sup>4</sup> Die Frist für die erste Beschwerde gegen die Veranlagung der Zollstelle beträgt 60 Tage ab dem Ausstellen der Veranlagungsverfügung.
 
@@ -371,14 +369,14 @@ Als Steuerwiderhandlungen gelten:
 
 <sup>2</sup>
 
-Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf eine Freiheitsstrafe[^7] von bis zu einem Jahr erkannt werden. Als erschwerende Umstände gelten:
+Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf eine Freiheitsstrafe[^9] von bis zu einem Jahr erkannt werden. Als erschwerende Umstände gelten:
 
 - a. die Anwerbung einer oder mehrerer Personen für eine Widerhandlung;
 - b. die gewerbs- oder gewohnheitsmässige Verübung von Widerhandlungen.
 
-<sup>3</sup> Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden, so wird er von der Zollverwaltung geschätzt.
+<sup>3</sup> Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden, so wird er vom BAZG geschätzt.
 
-<sup>4</sup> Vorbehalten bleiben die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^8] über das Verwaltungsstrafrecht (VStrR).
+<sup>4</sup> Vorbehalten bleiben die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^10] über das Verwaltungsstrafrecht (VStrR).
 
 ###### Art. 36 Steuerhehlerei
 
@@ -386,7 +384,7 @@ Wer Bier, von dem er weiss oder annehmen muss, dass die darauf geschuldete Steue
 
 ###### Art. 37 Steuerpfandunterschlagung
 
-Mit Busse bis zum Fünffachen des Inlandwertes des Bieres wird bestraft, wer vorsätzlich von der Zollverwaltung als Steuerpfand beschlagnahmtes Bier, das in seinem Besitz belassen worden ist, vernichtet oder ohne Zustimmung der Zollverwaltung darüber verfügt.
+Mit Busse bis zum Fünffachen des Inlandwertes des Bieres wird bestraft, wer vorsätzlich vom BAZG als Steuerpfand beschlagnahmtes Bier, das in seinem Besitz belassen worden ist, vernichtet oder ohne Zustimmung des BAZG darüber verfügt.
 
 ###### Art. 38 Versuch
 
@@ -396,11 +394,11 @@ Mit Busse bis zum Fünffachen des Inlandwertes des Bieres wird bestraft, wer vor
 
 ###### Art. 39 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^9] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^11] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 
 ###### Art. 40 Konkurrenz
 
-Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinterziehung der Steuer oder der Steuerhehlerei und einer von der Zollverwaltung zu verfolgenden Widerhandlung gegen andere Erlasse des Bundes, so wird die für die schwerere Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
+Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinterziehung der Steuer oder der Steuerhehlerei und einer vom BAZG zu verfolgenden Widerhandlung gegen andere Erlasse des Bundes, so wird die für die schwerere Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
 
 ###### Art. 41 Ordnungswidrigkeiten
 
@@ -408,9 +406,9 @@ Wer vorsätzlich oder grobfahrlässig gegen eine Vorschrift dieses Gesetzes, ein
 
 ###### Art. 42 Strafverfolgung und Verfolgungsverjährung
 
-<sup>1</sup> Widerhandlungen werden nach dem VStrR[^10] verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach dem VStrR[^12] verfolgt und beurteilt.
 
-<sup>2</sup> Verfolgende und urteilende Behörde ist die Zollverwaltung.
+<sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.
 
 <sup>3</sup> Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR gilt für sämtliche Steuerwiderhandlungen.
 
@@ -420,15 +418,11 @@ Wer vorsätzlich oder grobfahrlässig gegen eine Vorschrift dieses Gesetzes, ein
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-<sup>2</sup> Die Zollverwaltung vollzieht dieses Gesetz.
+<sup>2</sup> Das BAZG vollzieht dieses Gesetz.
 
 ###### Art. 44 Änderung bisherigen Rechts
 
-Das Zollgesetz vom 18. März 2005[^11] wird wie folgt geändert:
-
-### Art. 126 Sachüberschrift
-
-...
+...[^13]
 
 ###### Art. 45 Übergangsbestimmungen
 
@@ -446,17 +440,19 @@ Das Zollgesetz vom 18. März 2005[^11] wird wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2007[^12]
+Datum des Inkrafttretens: 1. Juli 2007[^14]
 
 [^1]: SR 101
 [^2]: BBl 2005 5649
 [^3]: SR 632.10 Anhang. Der Generaltarif und seine Änd. werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann im Internet unter http://www.ezv.admin.ch eingesehen werden. Die Änd. werden ebenfalls in den Zolltarif übernommen, der im Internet unter www.tares.ch konsultiert werden kann.
 [^4]: SR 631.0
-[^5]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: Art. 8 des Zollgesetzes vom 18. März 2005 (SR 631.0).
-[^6]: SR 172.021
-[^7]: Ausdruck gemäss Änderung vom 13. Dez. 2002 des Schweizerischen Strafgesetzbuches (SR 311.0; AS 2006 3459).
-[^8]: SR 313.0
-[^9]: SR 313.0
+[^5]: Fassung gemäss Ziff. I 20 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^6]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: Art. 8 des Zollgesetzes vom 18. März 2005 (SR 631.0).
+[^7]: Ausdruck gemäss Ziff. I 20 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: SR 172.021
+[^9]: Ausdruck gemäss Änderung vom 13. Dez. 2002 des Schweizerischen Strafgesetzbuches (SR 311.0; AS 2006 3459).
 [^10]: SR 313.0
-[^11]: SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-[^12]: BRB vom 15. Juni 2007 (AS 2007 2907)
+[^11]: SR 313.0
+[^12]: SR 313.0
+[^13]: Die Änderung kann unter AS 2007 2895 konsultiert werden.
+[^14]: BRB vom 15. Juni 2007 (AS 2007 2907)

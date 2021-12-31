@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/385"
 title: "Loi fédérale du 6 octobre 2006 sur l'imposition de la bière (LIB)"
 short: "LIB"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20070701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-385-20070701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-385-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’imposition de la bière**<sup>[^1]∗</sup>**
 
 (LIB)
 
-du 6 octobre 2006 (Etat le 1<sup>er</sup> juillet 2007)
+du 6 octobre 2006 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -51,9 +51,9 @@ La créance fiscale naît par la mise à la consommation de la bière. On entend
 - a. pour la bière fabriquée sur le territoire douanier: le moment où la bière quitte l’unité de fabrication ou est utilisée pour la consommation dans l’unité de fabrication;
 - b. pour la bière importée: le moment de sa mise en libre pratique (art. 48 de la loi du 18 mars 2005 sur les douanes[^5]).
 
-###### Art. 5 Autorité fiscale
+###### Art. 5[^6] Autorité fiscale
 
-L’autorité fiscale est l’Administration fédérale des douanes (administration des douanes).
+L’autorité fiscale est l’Office fédéral de la douane et de la sécurité des frontières (OFDF).
 
 ###### Art. 6 Application de la législation douanière
 
@@ -139,7 +139,7 @@ La bière est également exonérée lorsqu’elle est:
 
 - a. fabriquée par un particulier disposant de ses propres installations, dans son propre ménage et utilisée exclusivement pour sa consommation personnelle;
 - b. utilisée pour la fabrication d’eau-de-vie;
-- c. exempte de droits de douane en vertu de l’art. 14 de la loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^6].
+- c. exempte de droits de douane en vertu de l’art. 14 de la loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes[^7].
 
 ###### Art. 14 Réduction
 
@@ -176,11 +176,11 @@ La réduction est accordée aux unités de fabrication juridiquement et économi
 
 ###### Art. 15 Obligation d’annoncer et enregistrement
 
-<sup>1</sup> Quiconque entend fabriquer de la bière à titre professionnel sur le territoire douanier doit l’annoncer à l’administration des douanes au moins 30 jours avant le début de la fabrication pour être inscrit dans le registre des fabricants de bière.
+<sup>1</sup> Quiconque entend fabriquer de la bière à titre professionnel sur le territoire douanier doit l’annoncer à l’OFDF[^8] au moins 30 jours avant le début de la fabrication pour être inscrit dans le registre des fabricants de bière.
 
 <sup>2</sup> Pour être enregistré, le fabricant doit être domicilié sur le territoire douanier ou être inscrit au registre du commerce.
 
-<sup>3</sup> Toute modification du nom, du domicile ou de l’inscription au registre du commerce doit être immédiatement annoncée à l’administration des douanes.
+<sup>3</sup> Toute modification du nom, du domicile ou de l’inscription au registre du commerce doit être immédiatement annoncée à l’OFDF.
 
 <sup>4</sup> Quiconque cesse de fabriquer de la bière à titre professionnel est radié du registre.
 
@@ -192,15 +192,15 @@ L’impôt grevant la bière fabriquée sur le territoire douanier est dû pour 
 
 ###### Art. 17 Auto-taxation
 
-<sup>1</sup> Le fabricant déclare spontanément l’impôt dû, en la forme prescrite, à l’administration des douanes, dans les 20 jours qui suivent l’expiration de la période de décompte. Si l’assujettissement prend fin avant l’expiration de la période de décompte, le délai de remise de la déclaration commence à courir à partir de la fin de l’assujettissement.
+<sup>1</sup> Le fabricant déclare spontanément l’impôt dû, en la forme prescrite, à l’OFDF, dans les 20 jours qui suivent l’expiration de la période de décompte. Si l’assujettissement prend fin avant l’expiration de la période de décompte, le délai de remise de la déclaration commence à courir à partir de la fin de l’assujettissement.
 
 <sup>2</sup> La déclaration lie le fabricant et sert à fixer le montant de l’impôt. Le résultat d’un contrôle officiel est réservé.
 
-<sup>3</sup> Si l’administration des douanes conteste la déclaration, elle fixe le montant de l’impôt par décision.
+<sup>3</sup> Si l’OFDF conteste la déclaration, il fixe le montant de l’impôt par décision.
 
 ###### Art. 18 Paiement de l’impôt
 
-Le fabricant paie l’impôt dû à l’administration des douanes pour la bière fabriquée sur le territoire douanier dans les 30 jours qui suivent l’expiration de la période de décompte. Si l’assujettissement prend fin avant l’expiration de la période de décompte, le délai de paiement commence à courir à partir de la fin de l’assujettissement.
+Le fabricant paie l’impôt dû à l’OFDF pour la bière fabriquée sur le territoire douanier dans les 30 jours qui suivent l’expiration de la période de décompte. Si l’assujettissement prend fin avant l’expiration de la période de décompte, le délai de paiement commence à courir à partir de la fin de l’assujettissement.
 
 ###### Art. 19 Restitution de l’impôt
 
@@ -221,7 +221,7 @@ Le fabricant a droit au remboursement de l’impôt perçu sur la bière fabriqu
 
 <sup>1</sup> Le droit à la restitution ou au remboursement se prescrit par cinq ans à compter de la fin de l’année civile pendant laquelle il a pris naissance.
 
-<sup>2</sup> La prescription est interrompue par tout exercice de ce droit envers l’administration des douanes.
+<sup>2</sup> La prescription est interrompue par tout exercice de ce droit envers l’OFDF.
 
 <sup>3</sup> Elle est suspendue tant qu’une procédure de décision, de réclamation ou de recours relative au droit que le requérant fait valoir est pendante.
 
@@ -229,9 +229,9 @@ Le fabricant a droit au remboursement de l’impôt perçu sur la bière fabriqu
 
 ###### Art. 22 Perception subséquente de l’impôt
 
-<sup>1</sup> Si l’impôt dû pour la bière fabriquée sur le territoire douanier n’a pas été fixé ou a été fixé trop bas, l’administration des douanes perçoit le montant dû avant l’expiration du délai de prescription.
+<sup>1</sup> Si l’impôt dû pour la bière fabriquée sur le territoire douanier n’a pas été fixé ou a été fixé trop bas, l’OFDF perçoit le montant dû avant l’expiration du délai de prescription.
 
-<sup>2</sup> S’il y a lieu, elle procède à une taxation par voie d’estimation sur la base des faits qui lui sont connus.
+<sup>2</sup> S’il y a lieu, il procède à une taxation par voie d’estimation sur la base des faits qui lui sont connus.
 
 ###### Art. 23 Prescription de la créance fiscale
 
@@ -252,9 +252,9 @@ La prescription est interrompue:
 
 ###### Art. 24 Restitution d’un montant remboursé à tort
 
-<sup>1</sup> Si un montant dû a été remboursé à tort, l’administration des douanes en réclame la restitution.
+<sup>1</sup> Si un montant dû a été remboursé à tort, l’OFDF en réclame la restitution.
 
-<sup>2</sup> Le droit à la restitution se prescrit par cinq ans à compter du moment où l’administration des douanes a eu connaissance de ce droit, mais au plus tard par dix ans à compter de la naissance du droit.
+<sup>2</sup> Le droit à la restitution se prescrit par cinq ans à compter du moment où l’OFDF a eu connaissance de ce droit, mais au plus tard par dix ans à compter de la naissance du droit.
 
 <sup>3</sup> La prescription est interrompue par tout acte officiel faisant valoir la restitution; elle est suspendue tant que la personne tenue au paiement ne peut être poursuivie en Suisse.
 
@@ -264,7 +264,7 @@ La prescription est interrompue:
 
 <sup>2</sup> Un intérêt moratoire est dû à partir du moment où l’impôt a été restitué ou remboursé à tort.
 
-<sup>3</sup> L’administration des douanes doit un intérêt rémunératoire à partir du moment où elle a perçu un montant à tort ou n’a pas remboursé un montant à tort.
+<sup>3</sup> L’OFDF doit un intérêt rémunératoire à partir du moment où il a perçu un montant à tort ou n’a pas remboursé un montant à tort.
 
 <sup>4</sup> Le Conseil fédéral peut prévoir des exceptions à la perception de l’intérêt moratoire.
 
@@ -274,7 +274,7 @@ La prescription est interrompue:
 
 <sup>1</sup>
 
-La Confédération a, dans les cas suivants, un droit de gage légal sur la bière fabriquée sur le territoire douanier et soumise à l’impôt:[^7]
+La Confédération a, dans les cas suivants, un droit de gage légal sur la bière fabriquée sur le territoire douanier et soumise à l’impôt:[^9]
 
 - a. si le recouvrement de l’impôt paraît compromis;
 - b. si la personne assujettie est en retard dans le paiement de l’impôt.
@@ -287,7 +287,7 @@ La Confédération a, dans les cas suivants, un droit de gage légal sur la biè
 
 <sup>1</sup>
 
-Lorsque la créance fiscale n’est pas garantie par un gage fiscal suffisant et réalisable, l’administration des douanes peut exiger des sûretés dans les cas suivants, alors même que cette créance n’est pas encore exigible:
+Lorsque la créance fiscale n’est pas garantie par un gage fiscal suffisant et réalisable, l’OFDF peut exiger des sûretés dans les cas suivants, alors même que cette créance n’est pas encore exigible:
 
 - a. si le recouvrement de l’impôt paraît compromis;
 - b. si la personne assujettie est en retard dans le paiement de l’impôt.
@@ -298,13 +298,13 @@ Lorsque la créance fiscale n’est pas garantie par un gage fiscal suffisant et
 
 ###### Art. 28 Contrôle
 
-<sup>1</sup> Quiconque fabrique de la bière sur le territoire douanier doit tenir un registre complet de ses activités. Le Conseil fédéral règle les modalités. L’administration des douanes peut prescrire l’utilisation de formulaires déterminés.
+<sup>1</sup> Quiconque fabrique de la bière sur le territoire douanier doit tenir un registre complet de ses activités. Le Conseil fédéral règle les modalités. L’OFDF peut prescrire l’utilisation de formulaires déterminés.
 
-<sup>2</sup> L’administration des douanes peut exiger du fabricant les renseignements qu’elle juge nécessaires et se faire présenter les livres, papiers d’affaires et documents qui pourraient être importants pour l’exécution de la présente loi.
+<sup>2</sup> L’OFDF peut exiger du fabricant les renseignements qu’ile juge nécessaires et se faire présenter les livres, papiers d’affaires et documents qui pourraient être importants pour l’exécution de la présente loi.
 
 <sup>3</sup> Les documents doivent être conservés pendant dix ans.
 
-<sup>4</sup> L’administration des douanes peut procéder en tout temps sans préavis à des contrôles des unités de fabrication, des entrepôts et d’autres locaux commerciaux, ainsi que de la comptabilité si nécessaire.
+<sup>4</sup> L’OFDF peut procéder en tout temps sans préavis à des contrôles des unités de fabrication, des entrepôts et d’autres locaux commerciaux, ainsi que de la comptabilité si nécessaire.
 
 # Section 5 Perception et remboursement de l’impôt pour la bière importée sur le territoire douanier
 
@@ -336,7 +336,7 @@ L’art. 25 est applicable par analogie.
 
 <sup>1</sup> Les décisions rendues en première instance par la Direction générale des douanes peuvent faire l’objet d’une réclamation à la Direction générale des douanes dans les 30 jours à compter de leur notification. Les décisions de réquisition de sûretés font exception.
 
-<sup>2</sup> La procédure de réclamation est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^8].
+<sup>2</sup> La procédure de réclamation est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^10].
 
 ###### Art. 33 Recours
 
@@ -344,7 +344,7 @@ L’art. 25 est applicable par analogie.
 
 <sup>2</sup> Les décisions de première instance des directions d’arrondissement peuvent faire l’objet d’un recours auprès de la Direction générale des douanes.
 
-<sup>3</sup> L’administration des douanes est représentée par la Direction générale des douanes dans les procédures devant le Tribunal administratif fédéral et le Tribunal fédéral.
+<sup>3</sup> L’OFDF est représentée par la Direction générale des douanes dans les procédures devant le Tribunal administratif fédéral et le Tribunal fédéral.
 
 <sup>4</sup> Le délai de recours en première instance contre la taxation par les bureaux de douane est de 60 jours à compter de l’établissement de la décision de taxation.
 
@@ -369,14 +369,14 @@ Sont des infractions fiscales:
 
 <sup>2</sup>
 
-En cas de circonstances aggravantes, le montant maximal de l’amende est augmenté de moitié. Une peine privative de liberté d’un an au plus peut également être prononcée[^9]. Sont réputés circonstances aggravantes:
+En cas de circonstances aggravantes, le montant maximal de l’amende est augmenté de moitié. Une peine privative de liberté d’un an au plus peut également être prononcée[^11]. Sont réputés circonstances aggravantes:
 
 - a. le fait d’embaucher une ou plusieurs personnes pour commettre une infraction;
 - b. le fait de commettre des infractions par métier ou par habitude.
 
-<sup>3</sup> Si le montant d’impôt soustrait ou mis en péril ne peut être déterminé exactement, il est évalué par l’administration des douanes.
+<sup>3</sup> Si le montant d’impôt soustrait ou mis en péril ne peut être déterminé exactement, il est évalué par l’OFDF.
 
-<sup>4</sup> Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^10] sont réservés.
+<sup>4</sup> Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^12] sont réservés.
 
 ###### Art. 36 Recel de l’impôt
 
@@ -384,7 +384,7 @@ Quiconque acquiert, reçoit en don, prend en gage ou sous sa garde d’une quelc
 
 ###### Art. 37 Détournement du gage fiscal
 
-Quiconque, laissé en possession de bière saisie à titre de gage fiscal par l’administration des douanes, la détruit ou en dispose intentionnellement sans l’assentiment de l’administration des douanes, est puni d’une amende pouvant atteindre le quintuple de la valeur de la bière calculée au cours du marché intérieur.
+Quiconque, laissé en possession de bière saisie à titre de gage fiscal par l’OFDF, la détruit ou en dispose intentionnellement sans l’assentiment de l’OFDF, est puni d’une amende pouvant atteindre le quintuple de la valeur de la bière calculée au cours du marché intérieur.
 
 ###### Art. 38 Tentative
 
@@ -394,11 +394,11 @@ Quiconque, laissé en possession de bière saisie à titre de gage fiscal par l�
 
 ###### Art. 39 Infractions commises dans une entreprise
 
-Si l’amende prévisible n’excède pas 100 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA[^11] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
+Si l’amende prévisible n’excède pas 100 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA[^13] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
 
 ###### Art. 40 Concours
 
-Si une infraction constitue à la fois une soustraction, une mise en péril ou un recel de l’impôt et une infraction à d’autres actes législatifs de la Confédération poursuivie par l’administration des douanes, la peine encourue est celle qui est prévue pour l’infraction la plus grave; elle peut être augmentée de façon appropriée.
+Si une infraction constitue à la fois une soustraction, une mise en péril ou un recel de l’impôt et une infraction à d’autres actes législatifs de la Confédération poursuivie par l’OFDF, la peine encourue est celle qui est prévue pour l’infraction la plus grave; elle peut être augmentée de façon appropriée.
 
 ###### Art. 41 Inobservation de prescriptions d’ordre
 
@@ -406,9 +406,9 @@ Quiconque contrevient, intentionnellement ou par négligence grave, à une dispo
 
 ###### Art. 42 Poursuite pénale et prescription
 
-<sup>1</sup> Les infractions sont poursuivies et jugées conformément au DPA[^12].
+<sup>1</sup> Les infractions sont poursuivies et jugées conformément au DPA[^14].
 
-<sup>2</sup> La poursuite et le jugement incombent à l’administration des douanes.
+<sup>2</sup> La poursuite et le jugement incombent à l’OFDF.
 
 <sup>3</sup> La prescription de l’action pénale au sens de l’art. 11, al. 2, DPA s’applique à toutes les infractions fiscales.
 
@@ -418,11 +418,11 @@ Quiconque contrevient, intentionnellement ou par négligence grave, à une dispo
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
-<sup>2</sup> L’administration des douanes exécute la présente loi.
+<sup>2</sup> L’OFDF exécute la présente loi.
 
 ###### Art. 44 Modification du droit en vigueur
 
-…[^13]
+...[^15]
 
 ###### Art. 45 Dispositions transitoires
 
@@ -440,19 +440,21 @@ Quiconque contrevient, intentionnellement ou par négligence grave, à une dispo
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2007[^14]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2007[^16]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2005 5321
 [^4]: RS 632.10 annexe. Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses modifications ne sont pas publiés au RO. Le tarif général est disponible sous le lien Internet http://www.ezv.admin.ch. Les mod. sont également insérées dans le tarif des douanes, qui peut être consulté à l’adresse Internet: www.tares.ch.
 [^5]: RS 631.0
-[^6]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement l’art. 8 de la loi du 18 mars 2005 sur les douanes (RS 631.0).
-[^7]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^8]: RS 172.021
-[^9]: Terminologie adaptée à celle de la modification du 13 déc. 2002 du Code pénal (RS 311.0; RO 2006 3459).
-[^10]: RS 313.0
-[^11]: RS 313.0
+[^6]: Nouvelle teneur selon le ch. I 20 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^7]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement l’art. 8 de la loi du 18 mars 2005 sur les douanes (RS 631.0).
+[^8]: Nouvelle expression selon le ch. I 20 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^10]: RS 172.021
+[^11]: Terminologie adaptée à celle de la modification du 13 déc. 2002 du Code pénal (RS 311.0; RO 2006 3459).
 [^12]: RS 313.0
-[^13]: La mod. peut être consultée au RO 2007 2895.
-[^14]: ACF du 15 juin 2007 (RO 2007 2907).
+[^13]: RS 313.0
+[^14]: RS 313.0
+[^15]: La mod. peut être consultée au RO 2007 2895.
+[^16]: ACF du 15 juin 2007 (RO 2007 2907).
