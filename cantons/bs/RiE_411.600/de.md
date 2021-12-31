@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/4991/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/5424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulordnung)
 
-Vom 25. März 2009 (Stand 1. August 2020)
+Vom 25. März 2009 (Stand 1. Januar 2022)
 
 Der Einwohnerrat Riehen
 
@@ -113,25 +113,31 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 11 Mitglieder der Schulräte
 
-<sup>1</sup> Jeder Schulrat besteht aus fünf bis sieben Mitgliedern und einer Präsidentin oder einem Präsidenten.
+<sup>1</sup> Jeder Schulrat besteht aus einer externen Präsidentin oder einem externen Präsidenten, fünf bis sieben externen Mitgliedern und zwei internen Mitgliedern. \*
 
 <sup>2</sup> Der Gemeinderat regelt die Zusammensetzung in einem Reglement.
 
-<sup>3</sup> Er achtet auf eine angemessene Berücksichtigung der im Einwohnerrat vertretenen Parteien und sorgt für eine Vertretung beider Geschlechter.
+<sup>2<sup>bis</sup></sup> Die Präsidentin oder der Präsident sowie die vom Gemeinderat gewählten schulexternen Mitglieder dürfen weder eigene Kinder in der Schule noch verwandtschaftliche oder partnerschaftliche Beziehungen zu Schulleitungsmitgliedern der Schule haben. \*
+
+<sup>3</sup> Der Gemeinderat achtet bei der Wahl der von ihm gewählten externen Schulratsmitglieder auf eine angemessene Berücksichtigung der im Einwohnerrat vertretenen Parteien, des Alters der Kandidierenden sowie der freien Sitze und sorgt für eine Vertretung beider Geschlechter. \*
+
+<sup>4</sup> Der Gemeinderat weist den von der zuständigen Sachkommission des Einwohnerrats delegierten Mitgliedern einen Schulstandort unter Berücksichtigung der Kriterien gemäss Abs. 3 zu. \*
+
+<sup>5</sup> Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach dem kantonalen Recht. \*
 
 ###### § 12 Aufgaben und Befugnisse der Schulräte
 
 <sup>1</sup> Die Schulräte begleiten und beraten als externe Gremien die Schule.
 
-<sup>2</sup> Sie pflegen den Dialog zwischen den internen und externen Anspruchsgruppen.
+<sup>2</sup> Sie pflegen den Dialog zwischen den internen und externen Anspruchsgruppen bzw. zwischen der Schule und der Gesellschaft. Sie haben keine Aufsichtsfunktion. \*
 
-<sup>3</sup> Sie vermitteln in Konfliktfällen aus dem Schulbetrieb zwischen den Betroffenen, wenn im direkten Schulumfeld keine Klärung gefunden werden konnte. Sie geben eine Empfehlung zur Lösung ab.
+<sup>3</sup> Die Schulratspräsidien vermitteln in Konfliktfällen aus dem Schulbetrieb zwischen den Betroffenen, wenn im direkten Schulumfeld zuvor keine Klärung gefunden werden konnte und alle Betroffenen und die Schulleitung einverstanden sind. Sie geben eine Empfehlung zur Lösung ab. \*
 
-<sup>4</sup> Sie stellen die Vernetzung zwischen den Schulräten sicher und verfassen jährlich einen gemeinsamen Bericht zu Handen der Gemeinden Bettingen und Riehen.
+<sup>4</sup> Die Schulratspräsidien stellen die Vernetzung zwischen den Schulräten sicher und verfassen jährlich einen gemeinsamen Bericht zu Handen der Gemeinden Bettingen und Riehen. \*
 
 <sup>5</sup> Die schulexternen Mitglieder haben zusätzlich folgende Aufgaben und Befugnisse:
 
-- a) Sie besuchen regelmässig die Schule, insbesondere den Unterricht, die Elternabende, die Schulsitzungen und die Schulanlässe, und verschaffen sich dadurch einen Einblick in die Arbeit der Schule. Rückmeldungen zu ihren Eindrücken richten sie an die Lehrpersonen und an die Schulleitung.
+- a) \* Sie besuchen regelmässig die Schule, insbesondere den Unterricht und die Betreuungsangebote, die Elternabende, die Schulsitzungen und die Schulanlässe, und verschaffen sich dadurch einen Einblick in die Arbeit der Schule. Davon ausgenommen sind Therapiestunden. Sie geben Rückmeldungen zu ihren Eindrücken und[^3] richten sie an die Lehrpersonen und an die Schulleitung.
 - b) Sie genehmigen das Schulleitbild.
 - c) \* Sie können Anfragen und Anträge an die Schulleitung oder an die zuständige Abteilungsleitung richten.
 - d) Sie können eine Schulsitzung beantragen und die Behandlung eines Geschäfts verlangen.
@@ -141,6 +147,22 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 <sup>6</sup> Die schulinternen Mitglieder haben bei Aufgaben gemäss Abs. 5 beratende Stimme.
 
 <sup>7</sup> Der Gemeinderat regelt das Weitere in einem Reglement.
+
+###### § 12a \* Berichterstattung und Verschwiegenheit
+
+<sup>1</sup> Die Delegierten im Schulrat informieren ihre eigenen Gruppierungen in angemessener Weise. Der Schulrat beschliesst die Art und Weise der Information.
+
+<sup>2</sup> Die Weitergabe von Informationen oder Personendaten über Schülerinnen und Schüler, Mitarbeitende der Gemeindeschulen sowie Erziehungsberechtigte ist nur zulässig, wenn dies für die Aufgabenerfüllung des Schulrats notwendig ist und kein Gesetz oder überwiegende öffentliche bzw. private Interessen entgegenstehen.
+
+<sup>3</sup> Die Protokolle des Schulrats sind nicht öffentlich zugänglich.
+
+<sup>4</sup> Bei Konflikten in der Schule sind die Präsidien und die Schulratsmitglieder zur Verschwiegenheit verpflichtet.
+
+<sup>5</sup> Nach Beendigung des Amts übergeben alle Mitglieder und Delegierten Dokumente, die sie im Zusammenhang mit ihrem Amt erhalten haben, der zuständigen Abteilungsleitung. Sie sind weiterhin zur Verschwiegenheit verpflichtet.
+
+###### § 12b \* Ausstand
+
+<sup>1</sup> Bei persönlicher Betroffenheit oder bei Befangenheit aus anderen Gründen treten die Schulratsmitglieder in den Ausstand und nehmen an der Beratung nicht teil.
 
 # III. Betrieb der Gemeindeschulen
 
@@ -172,7 +194,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 # IV. Besondere Bestimmungen für die Arbeitsverhältnisse im Schulbereich
 
-## (IV.)1. Anstellungsinstanzen im Schulbereich[^3]
+## (IV.)1. Anstellungsinstanzen im Schulbereich[^4]
 
 ###### § 18
 
@@ -383,7 +405,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 44 Besitzstand Dienstaltersjahre
 
-<sup>1</sup> Lehrpersonen und Mitarbeiterinnen und Mitarbeitern, welche bis zum Zeitpunkt der Übernahme der Primarschulen beim Kanton Basel-Stadt oder der Gemeinde Bettingen angestellt waren, werden die Dienstaltersjahre gemäss kantonalem Lohngesetz vom 18. Januar 1985[^4] oder der Personalordnung der Gemeinde Bettingen vom 19. November 1985[^5] für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
+<sup>1</sup> Lehrpersonen und Mitarbeiterinnen und Mitarbeitern, welche bis zum Zeitpunkt der Übernahme der Primarschulen beim Kanton Basel-Stadt oder der Gemeinde Bettingen angestellt waren, werden die Dienstaltersjahre gemäss kantonalem Lohngesetz vom 18. Januar 1985[^5] oder der Personalordnung der Gemeinde Bettingen vom 19. November 1985[^6] für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
 
 <sup>2</sup> Diese Regelung gilt rückwirkend auch für die Kindergartenlehrpersonen, welche die Gemeinde Riehen im Zusammenhang mit der Übernahme der Kindergärten im Jahr 1996 vom Kanton übernommen hat und welche im Zeitpunkt der Wirksamkeit dieser Ordnung bei der Gemeinde angestellt sind.
 
@@ -408,7 +430,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 45b \* Besitzstand Entlöhnung
 
-<sup>1</sup> Wird Lehrpersonen gemäss § 45a Besitzstand gewährt, so werden sie für die Schuljahre 2011/2012 bis 2020/2021 gemäss § 4a der Verordnung betreffend Mischpensen[^6] bzw. gemäss der Lohnklasse und Stufe des Kantons entlöhnt, in welcher sie im Zeitpunkt der Übernahme durch die Gemeindeschulen eingereiht waren.
+<sup>1</sup> Wird Lehrpersonen gemäss § 45a Besitzstand gewährt, so werden sie für die Schuljahre 2011/2012 bis 2020/2021 gemäss § 4a der Verordnung betreffend Mischpensen[^7] bzw. gemäss der Lohnklasse und Stufe des Kantons entlöhnt, in welcher sie im Zeitpunkt der Übernahme durch die Gemeindeschulen eingereiht waren.
 
 <sup>2</sup> Der individuelle Lohn entwickelt sich für die Schuljahre 2011/2012 bis 2020/2021 gemäss dem im kantonalen Lohnrecht festgelegten Lohnsystem weiter.
 
@@ -494,9 +516,9 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 47 Änderungen bisherigen Rechts
 
-<sup>1</sup> Die Ordnung des Kindergartenwesens der Gemeinde Riehen (Kindergartenordnung) vom 24. April 2002[^7] wird wie folgt geändert:[^8]
+<sup>1</sup> Die Ordnung des Kindergartenwesens der Gemeinde Riehen (Kindergartenordnung) vom 24. April 2002[^8] wird wie folgt geändert:[^9]
 
-<sup>2</sup> Die Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen (Lohnordnung) vom 24. September 2008[^9] wird wie folgt geändert:
+<sup>2</sup> Die Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen (Lohnordnung) vom 24. September 2008[^10] wird wie folgt geändert:
 
 ###### § 48 Wirksamkeit
 
@@ -563,6 +585,18 @@ KB 01.04.2009
 | 19.06.2019 | 01.08.2019 | § 9 Abs. 3 | geändert | KB 22.06.2019 |
 | 19.06.2019 | 01.08.2019 | § 12 Abs. 5, lit. c) | geändert | KB 22.06.2019 |
 | 17.06.2020 | 01.08.2020 | § 28a Abs. 1 | geändert | KB 20.06.2020 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 1 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 2<sup>bis</sup> | eingefügt | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 3 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 4 | eingefügt | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 11 Abs. 5 | eingefügt | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 2 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 3 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 4 | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 5, lit. a) | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12 Abs. 5, lit. a) | geändert | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12a | eingefügt | KB 27.11.2021 |
+| 24.11.2021 | 01.01.2022 | § 12b | eingefügt | KB 27.11.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -583,7 +617,19 @@ KB 01.04.2009
 | § 8 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 9 Abs. 3 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
 | § 10 Abs. 1 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 11 Abs. 1 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 11 Abs. 2<sup>bis</sup> | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 11 Abs. 3 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 11 Abs. 4 | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 11 Abs. 5 | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 12 Abs. 2 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 3 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 4 | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 5, lit. a) | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
+| § 12 Abs. 5, lit. a) | 24.11.2021 | 01.01.2022 | geändert | KB 27.11.2021 |
 | § 12 Abs. 5, lit. c) | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
+| § 12a | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
+| § 12b | 24.11.2021 | 01.01.2022 | eingefügt | KB 27.11.2021 |
 | § 21 Abs. 1 | 25.09.2013 | 01.01.2014 | geändert | - |
 | § 22 | 25.09.2013 | 01.01.2014 | totalrevidiert | - |
 | § 23 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | KB 02.11.2016 |
@@ -622,10 +668,11 @@ KB 01.04.2009
 
 [^1]: SG 410.100; massgeblich sind namentlich die Änderungen des Schulgesetzes vom 6. 6. 2007 und 20. 2. 2008, mit Wirksamkeit per 1. 8. 2009.
 [^2]: RiE 411.500 / BeE 411.500.
-[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^4]: SG 164.100.
-[^5]: BeE 162.100.
-[^6]: Verordnung betreffend die Mischpensen vom 27. 5. 1997 (Mischpensenverordnung, SG 164.540).
-[^7]: RiE 412.200.
-[^8]: § 47 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-[^9]: RiE 164.100.
+[^3]: Die Konjunktion «und» wurde auf Anweisung der Gemeinde Riehen redaktionell ergänzt.
+[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^5]: SG 164.100.
+[^6]: BeE 162.100.
+[^7]: Verordnung betreffend die Mischpensen vom 27. 5. 1997 (Mischpensenverordnung, SG 164.540).
+[^8]: RiE 412.200.
+[^9]: § 47 Abs. 1: Die Änderung wird hier nicht abgedruckt.
+[^10]: RiE 164.100.
