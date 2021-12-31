@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20171115/it/xml/fedlex-data-admin-ch-eli-cc-2007-280-20171115-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-280-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente il trapianto di organi, tessuti e cellule umani
 
 (Ordinanza sui trapianti)
 
-del 16 marzo 2007 (Stato 15 novembre 2017) (Stato 15 novembre 2017)
+del 16 marzo 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -585,6 +585,13 @@ Per il trapianto di organi, tessuti o cellule geneticamente modificati nell’am
 
 <sup>4</sup> ...[^53]
 
+<sup>5</sup>
+
+Per il trapianto di tessuti o cellule di embrioni o feti nell’ambito di un trattamento standard devono essere presentati:
+
+- a. una documentazione scientifica contenente i risultati delle sperimentazioni cliniche e precliniche;
+- b. i documenti e i moduli concernenti l’informazione e il consenso della donna donatrice o della coppia interessata.
+
 ###### Art. 38 Valutazione scientifica di domande d’autorizzazione
 
 <sup>1</sup> L’UFSP può, per la valutazione scientifica di domande di autorizzazione, ricorrere a periti o a organismi autonomi.
@@ -946,7 +953,7 @@ All’istituzione comune devono essere notificati i seguenti dati concernenti gl
 
 - a. se la competenza è dell’assicurazione malattie: il nome dell’assicuratore-malattie, il numero della tessera europea di assicurazione malattia o il numero della tessera d’assicurato del ricevente per l’assicurazione obbligatoria delle cure medico-sanitarie;
 - b. se la competenza è dell’assicurazione contro gli infortuni: il nome dell’assicuratore-infortuni, il numero del danno e il datore di lavoro;
-- c. se la competenza è dell’assicurazione per l’invalidità: il numero d’assicurato di cui all’articolo 50*c*della legge federale del 20 dicembre 1946[^70] sull’assicurazione per la vecchiaia e per i superstiti.
+- c. se la competenza è dell’assicurazione per l’invalidità: il numero AVS sull’assicurazione per la vecchiaia e per i superstiti.
 
 Allegato 3
 
@@ -1105,16 +1112,16 @@ Allegato 7
 
 # Modifica del diritto vigente
 
-…[^71]
+…[^70]
 
 [^1]: RS 810.21
 [^2]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^3]: Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^3]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
 [^4]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
 [^5]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
 [^6]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
 [^7]: Nuovo testo giusta il n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
-[^8]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^8]: Nuovo testo giusta l’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
 [^9]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
 [^10]: Introdotta dal n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
 [^11]: Introdotta dal n. I 1 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
@@ -1153,14 +1160,14 @@ Allegato 7
 [^44]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
 [^45]: Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
 [^46]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^47]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^47]: Nuovo testo giusta l’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
 [^48]: RS 810.305
 [^49]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^50]: Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^50]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
 [^51]: RS 814.912
-[^52]: Nuovo testo giusta il n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
-[^53]: Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
-[^54]: Abrogato dal n. 1 dell’all. 6 all’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^52]: Nuovo testo giusta l’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, in vigore dal 1° gen. 2014 (RU 2013 3407).
+[^53]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
+[^54]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
 [^55]: RS 235.1
 [^56]: RS 235.11
 [^57]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
@@ -1176,5 +1183,4 @@ Allegato 7
 [^67]: Le tavole di mortalità trasversali per la Svizzera (1900–2150) suddivise per anno, sesso ed età sono consultabili in tedesco e francese all’indirizzo www.ust.admin.ch ˃ Trovare statistiche > Cataloghi e banche dati > Dati > Tema: Nascite e decessi 01.04.
 [^68]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
 [^69]: Il testo delle Direttive può essere consultato gratuitamente presso l’UFSP, Divisione biomedicina, 3003 Berna. Può inoltre essere ottenuto presso l’Accademia svizzera delle scienze mediche, Laupenstrasse 7, 3001 Berna o all’indirizzo www.samw.ch > Pubblicazioni > Direttive.
-[^70]: RS 831.10
-[^71]: Le mod. possono essere consultate alla RU 2007 1961.
+[^70]: Le mod. possono essere consultate alla RU 2007 1961.

@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung)"
 lang: "de"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20171115/de/xml/fedlex-data-admin-ch-eli-cc-2007-280-20171115-de-xml.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-280-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Transplantation von menschlichen <br>Organen, Geweben u
 
 (Transplantationsverordnung)
 
-vom 16. März 2007 (Stand am 15. November 2017)
+vom 16. März 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -951,7 +951,7 @@ Der gemeinsamen Einrichtung müssen folgende Angaben zur Versicherung gemeldet w
 
 - a. bei Zuständigkeit der Krankenversicherung: Name des Krankenversicherers, Nummer der europäischen Krankenversicherungskarte oder Nummer der Versichertenkarte der Empfängerin oder des Empfängers für die obligatorische Krankenpflegeversicherung;
 - b. bei Zuständigkeit der Unfallversicherung: Name des Unfallversicherers, Schadennummer und Arbeitgeber;
-- c. bei Zuständigkeit der Invalidenversicherung: Versichertennummer nach Artikel 50*c*des Bundesgesetzes vom 20. Dezember 1946[^71] über die Alters- und Hinterlassenenversicherung.
+- c. bei Zuständigkeit der Invalidenversicherung: AHV-Nummer.
 
 Anhang 3
 
@@ -1112,7 +1112,7 @@ Anhang 7
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^72]
+…[^71]
 
 [^1]: SR 810.21
 [^2]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5631).
@@ -1184,5 +1184,4 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^68]: Die Periodensterbetafeln für die Schweiz (1900–2150) nach Jahr, Geschlecht und Alter können abgerufen werden unter www.bfs.admin.ch ˃ Statistiken finden > Kataloge und Datenbanken > Daten > Thema: Geburten und Todesfälle 01.04.
 [^69]: Eingefügt durch Ziff. I der V vom 10. Sept. 2008 (AS 2008 4461). Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 15. Nov. 2017 (AS 2017 5631).
 [^70]: Der Text der Richtlinien kann beim BAG, Abteilung Biomedizin, 3003 Bern, kostenlos eingesehen werden. Er kann zudem bezogen werden bei der Schweizerischen Akademie der Medizinischen Wissenschaften, Laupenstrasse 7, 3001 Bern, oder unter www.samw.ch > Publikationen > Richtlinien.
-[^71]: SR 831.10
-[^72]: Die Änderungen können unter AS 2007 1961 konsultiert werden.
+[^71]: Die Änderungen können unter AS 2007 1961 konsultiert werden.
