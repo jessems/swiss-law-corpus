@@ -4,16 +4,16 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Ordonnance du 23 novembre 2011 concernant les éléments de protection industrielle et les éléments mobiles applicables à l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-821-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-821-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
 632.111.722
 
-Ordonnance<br>concernant les éléments de protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles transformés
+Ordonnance<br>concernant les éléments de protection industrielle <br>et les éléments mobiles applicables à l’importation <br>de produits agricoles transformés
 
-du 23 novembre 2011 (Etat le 1<sup>er</sup> janvier 2021)
+du 23 novembre 2011 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -62,11 +62,11 @@ Pour les importations autres que celles provenant d’États membres de l’UE e
 
 ###### Art. 6 Publication
 
-L’Administration fédérale des douanes publie les sources du relevé des prix représentatifs des produits de base et les prix suisses et étrangers des produits de base servant au calcul des éléments mobiles.
+L’Office fédéral de la douane et de la sécurité des frontières[^6] publie les sources du relevé des prix représentatifs des produits de base et les prix suisses et étrangers des produits de base servant au calcul des éléments mobiles.
 
 ###### Art. 7 Abrogation du droit en vigueur
 
-L’ordonnance du 22 décembre 2004 concernant les éléments de protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles transformés[^6] est abrogée.
+L’ordonnance du 22 décembre 2004 concernant les éléments de protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles transformés[^7] est abrogée.
 
 ###### Art. 8 Entrée en vigueur
 
@@ -81,8 +81,8 @@ Annexe
 | N<sup>o</sup> du tarif des douanes suisses | Élément de protection industrielle | Blé tendre | Blé dur | Seigle | Orge | Maïs | Farine de blé tendre | Lait entier en poudre | Lait écrémé en poudre | Beurre | Sucre cristallisé | Œufs | Pommes de terre à l’état frais | Graisse végétale |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Fr. par 100 kg brut | Quantité de produits de base en kilos par 100 kg de poids du produit fini |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0403.1010 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 20 |  |  |  |
-| 0403.1020 | 10.— |  |  |  |  |  |  | 10 | 8 |  | 15 |  |  |  |
+| 0403.2091 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 20 |  |  |  |
+| 0403.2099 | 10.— |  |  |  |  |  |  | 10 | 8 |  | 15 |  |  |  |
 | 0403.9031 | 10.— |  |  |  |  |  |  | 20 |  | 18 |  |  |  |  |
 | 0403.9041 | 10.— |  |  |  |  |  |  | 10 | 8 |  |  |  |  |  |
 | 0403.9049 | 10.— |  |  |  |  |  |  | 10 | 8 |  |  |  |  |  |
@@ -319,4 +319,5 @@ Annexe
 [^3]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^4]: RS 0.632.401.2
 [^5]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6431).
-[^6]: [RO 2005 523, 2006 2861, 2010 3543]
+[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
+[^7]: [RO 2005 523, 2006 2861, 2010 3543]
