@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Verordnung vom 25. Mai 2011 über Betäubungsmittelsucht und andere suchtbedingte Störungen (Betäubungsmittelsuchtverordnung, BetmSV)"
 short: "BetmSV"
 lang: "de"
-version: "2020-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20200928/de/xml/fedlex-data-admin-ch-eli-cc-2011-364-20200928-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-364-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Betäubungsmittelsucht und andere <br>suchtbedingte Störun
 
 (Betäubungsmittelsuchtverordnung, BetmSV)
 
-vom 25. Mai 2011 (Stand am 28. September 2020)
+vom 25. Mai 2011 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -477,11 +477,11 @@ Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 [^2]: Fassung gemäss Anhang Ziff. 4 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
 [^3]: Der Text dieser Klassifikation kann beim Bundesamt für Gesundheit, Abteilung Nationale Präventionsprogramme, 3003 Bern kostenlos bezogen und unter der Internetadresse http://apps.who.int/classifications/apps/icd/icd10online/ eingesehen werden.
 [^4]: Die Definition der WHO kann beim Bundesamt für Gesundheit, Abteilung Nationale Präventionsprogramme, 3003 Bern kostenlos bezogen und unter der Internetadresse http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf/ eingesehen werden.
-[^5]: Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3829).
-[^6]: Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3829).
-[^7]: Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3829).
-[^8]: Eingefügt durch Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3829).
-[^9]: Eingefügt durch Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3829).
+[^5]: Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. März 2023 (AS 2020 3829; 2021 808).
+[^6]: Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. März 2023 (AS 2020 3829; 2021 808).
+[^7]: Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. März 2023 (AS 2020 3829; 2021 808).
+[^8]: Eingefügt durch Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. März 2023 (AS 2020 3829; 2021 808).
+[^9]: Eingefügt durch Ziff. I der V vom 25. Sept. 2020, in Kraft vom 28. Sept. 2020 bis zum 31. März 2023 (AS 2020 3829; 2021 808).
 [^10]: Fassung gemäss Anhang 8 Ziff. II 2 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
 [^11]: SR 812.212.1
 [^12]: SR 812.21
@@ -491,5 +491,5 @@ Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 [^16]: Fassung gemäss Anhang Ziff. 4 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 155).
 [^17]: Aufgehoben durch Anhang Ziff. 4 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
 [^18]: SR 172.041.1
-[^19]: [AS 1999 1313, 2009 2641]
+[^19]: [AS 1999 1313; 2009 2641]
 [^20]: [AS 1978 1622]
