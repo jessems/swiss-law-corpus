@@ -4,20 +4,20 @@ sr: "672.936.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/137"
 title: "Ordinanza del 15 ottobre 2008 concernente la Convenzione svizzero-britannica di doppia imposizione"
 lang: "it"
-version: "2008-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/137/20081222/it/xml/fedlex-data-admin-ch-eli-cc-2009-137-20081222-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/137/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-137-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 672.936.71
 
-Ordinanza <br>concernente la Convenzione svizzero-britannica <br>di doppia imposizione
+Ordinanza <br>concernente la Convenzione svizzero-britannica di doppia imposizione
 
-del 15 ottobre 2008 (Stato 22 dicembre 2008)
+del 15 ottobre 2008 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto il decreto federale del 22 giugno 1951[^1] concernente l’esecuzione delle <br>convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di <br>doppia imposizione; <br>in esecuzione della Convenzione dell’8 dicembre 1977[^2] tra la Confederazione <br>Svizzera e il Regno Unito di Gran Bretagna ed Irlanda del Nord intesa a evitare <br>la doppia imposizione in materia di imposte sul reddito (Convenzione),
+visto l’articolo 35 capoverso 1 della legge federale del 18 giugno 2021[^1] concernente l’esecuzione delle convenzioni internazionali in ambito fiscale; <br>in esecuzione della Convenzione dell’8 dicembre 1977[^2] tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell’Irlanda del Nord per evitare le doppie imposizioni in materia di imposte sul reddito (Convenzione),[^3]
 
 ordina:
 
@@ -73,7 +73,7 @@ ordina:
 
 <sup>1</sup> Si può procedere alla perquisizione di locali soltanto se è probabile che in essi si trovino gli oggetti, i documenti e gli atti che sono in relazione con la richiesta di scambio di informazioni.
 
-<sup>2</sup> L’esecuzione della perquisizione è disciplinata nell’articolo 49 della legge federale del 22 marzo 1974[^3] sul diritto penale amministrativo.
+<sup>2</sup> L’esecuzione della perquisizione è disciplinata nell’articolo 49 della legge federale del 22 marzo 1974[^4] sul diritto penale amministrativo.
 
 ###### Art. 7 Sequestro di oggetti, documenti e atti
 
@@ -113,7 +113,7 @@ ordina:
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-L’ordinanza del 23 aprile 1975[^4] concernente la Convenzione svizzero-britannica di doppia imposizione è abrogata.
+L’ordinanza del 23 aprile 1975[^5] concernente la Convenzione svizzero-britannica di doppia imposizione è abrogata.
 
 ###### Art. 12 Entrata in vigore
 
@@ -121,5 +121,6 @@ La presente ordinanza entra in vigore il 22 dicembre 2008.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.936.712
-[^3]: RS 313.0
-[^4]: [RU 1975 851, 1978 1554, 2006 4705 n. II 54]
+[^3]: Nuovo testo giusta il n. II 11 dell’O del 10 novembre 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gennaio 2022 (RU 2021 704).
+[^4]: RS 313.0
+[^5]: [RU 1975 851, 1978 1554, 2006 4705 n. II 54]

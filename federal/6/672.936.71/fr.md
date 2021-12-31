@@ -4,24 +4,24 @@ sr: "672.936.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/137"
 title: "Ordonnance du 15 octobre 2008 relative à la convention de double imposition conclue entre la Suisse et la Grande-Bretagne"
 lang: "fr"
-version: "2008-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/137/20081222/fr/xml/fedlex-data-admin-ch-eli-cc-2009-137-20081222-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/137/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-137-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
 672.936.71
 
-Ordonnance <br>relative à la convention de double imposition conclue entre la Suisse et la Grande-Bretagne
+Ordonnance <br>relative à la convention de double imposition conclue entre la Suisse et la Grande‑Bretagne
 
-du 15 octobre 2008 (Etat le 22 décembre 2008)
+du 15 octobre 2008 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^1] <br>et en application de la Convention du 8 décembre 1977 conclue entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord en vue d’éviter les doubles impositions en matière d’impôts sur le revenu[^2]<br>(ci-après désigné par «la Convention»),
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^1], <br>et en application de la Convention du 8 décembre 1977 conclue entre la Confédération suisse et le Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (Convention)[^2]<sup>,</sup>[^3]
 
 arrête:
 
-# Section 1 Echange de renseignements en général
+# Section 1 Échange de renseignements en général
 
 ###### Art. 1
 
@@ -31,7 +31,7 @@ arrête:
 
 <sup>3</sup> Le recours contre la décision de l’AFC est régi par les dispositions générales de la procédure fédérale.
 
-# Section 2 Echange de renseignements en cas de fraude fiscale ou d’infraction équivalente
+# Section 2 Échange de renseignements en cas de fraude fiscale ou d’infraction équivalente
 
 ###### Art. 2 Examen préliminaire des demandes britanniques
 
@@ -61,7 +61,7 @@ arrête:
 
 ###### Art. 5 Mesures de contrainte
 
-<sup>1</sup> Si les renseignements requis par l’AFC ne sont pas fournis dans le délai fixé, celle-ci peut ordonner des mesures de contrainte. Elle peut faire saisir des objets, des documents ou des pièces présentés sous forme écrite ou sur des supports de données ou d’images ou faire procéder à des perquisitions.
+<sup>1</sup> Si les renseignements requis par l’AFC ne sont pas fournis dans le délai fixé, celle‑ci peut ordonner des mesures de contrainte. Elle peut faire saisir des objets, des documents ou des pièces présentés sous forme écrite ou sur des supports de données ou d’images ou faire procéder à des perquisitions.
 
 <sup>2</sup> Les mesures de contrainte sont ordonnées par le directeur de l’AFC ou par son suppléant. Elles doivent être exécutées par des fonctionnaires formés à cet effet, et seuls peuvent être saisis les objets, les documents et les pièces qui pourraient être en relation avec la demande d’échange de renseignements.
 
@@ -73,7 +73,7 @@ arrête:
 
 <sup>1</sup> Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les objets, documents ou pièces en relation avec la demande d’échange de renseignements s’y trouvent.
 
-<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^3].
+<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^4].
 
 ###### Art. 7 Saisie d’objets, de documents et de pièces
 
@@ -113,7 +113,7 @@ arrête:
 
 ###### Art. 11 Abrogation du droit en vigueur
 
-L’ordonnance du 23 avril 1975 relative à la convention de double imposition conclue entre la Suisse et la Grande-Bretagne[^4] est abrogée.
+L’ordonnance du 23 avril 1975 relative à la convention de double imposition conclue entre la Suisse et la Grande-Bretagne[^5] est abrogée.
 
 ###### Art. 12 Entrée en vigueur
 
@@ -121,5 +121,6 @@ La présente ordonnance entre en vigueur le 22 décembre 2008.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.936.712
-[^3]: RS 313.0
-[^4]: [RO 1975 851, 1978 1554, 2006 4705 ch. II 54]
+[^3]: Nouvelle teneur selon le ch. II 11 de l’O du 10 novembre 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janvier 2022 (RO 2021 704).
+[^4]: RS 313.0
+[^5]: [RO 1975 851, 1978 1554, 2006 4705 ch. II 54]
