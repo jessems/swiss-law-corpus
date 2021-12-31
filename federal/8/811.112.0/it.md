@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Ordinanza del 27 giugno 2007 sui diplomi, la formazione, il perfezionamento e l'esercizio della professione nelle professioni mediche universitarie (Ordinanza sulle professioni mediche, OPMed)"
 short: "OPMed"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2007-538-20211101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-538-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 811.112.0
 
-Ordinanza<br>sui diplomi, la formazione, il perfezionamento e <br>l’esercizio della professione nelle professioni mediche <br>universitarie
+Ordinanza <br>sui diplomi, la formazione, il perfezionamento e l’esercizio della professione nelle professioni mediche universitarie
 
-(Ordinanza sulle professioni mediche, OPMed)**[^1]**
+(Ordinanza sulle professioni mediche, OPMed)[^1]
 
-del 27 giugno 2007 (Stato 1° novembre 2021)
+del 27 giugno 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 5 capoversi 2 e 3, 18 capoverso 3, 25 capoverso 2, 33 capoverso 3, 33*a* capoverso 4, 35 capoverso 1, 36 capoverso 3, 39, 47 capoverso 1, <br>48 capoverso 2, 50 capoverso 2, 60 e 65 capoverso 2 della legge <br>del 23 giugno 2006[^2] sulle professioni mediche (LPMed); <br>visto l’articolo 46*a* capoverso 1 della legge del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione,[^4]
+visti gli articoli 5 capoversi 2 e 3, 18 capoverso 3, 25 capoverso 2, 33 capoverso 3, 33*a* capoverso 4, 35 capoverso 1, 36 capoverso 3, 39, 47 capoverso 1, 48 capoverso 2, 50 capoverso 2, 60 e 65 capoverso 2 della legge del 23 giugno 2006[^2] sulle professioni mediche (LPMed); <br>visto l’articolo 46*a* capoverso 1 della legge del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione,[^4]
 
 ordina:
 
@@ -65,7 +65,7 @@ I diplomi e i titoli di perfezionamento esteri riconosciuti, rilasciati da Stati
 
 <sup>2</sup> I diplomi e i titoli di perfezionamento sono riconosciuti rispettivamente dalla MEBEKO, sezione «Formazione», e dalla MEBEKO, sezione «Perfezionamento».[^11]
 
-<sup>3</sup> e <sup>4</sup> ...[^12]
+<sup>3</sup> e <sup>4</sup> …[^12]
 
 ###### Art. 5[^13] Banca dati della MEBEKO
 
@@ -81,7 +81,7 @@ La MEBEKO iscrive in una banca dati i dati rilevanti che riguardano:
 - f. i titoli di perfezionamento esteri riconosciuti di cui all’articolo 21 capoverso 1 LPMed;
 - g. i titoli di perfezionamento verificati di cui all’articolo 35 capoverso 1 LPMed;
 - h. i titoli di perfezionamento equivalenti di cui all’articolo 36 capoverso 3 LPMed;
-- i.[^14] ...
+- i.[^14] …
 
 <sup>2</sup>
 
@@ -91,12 +91,12 @@ Il segretariato della sezione «Formazione» della MEBEKO rileva i seguenti dati
 - b. la data di nascita e il sesso;
 - c. la lingua di corrispondenza;
 - d. i luoghi di attinenza e le cittadinanze;
-- e. il numero d’assicurato di cui all’articolo 50*e* capoverso 1 della legge federale del 20 dicembre 1946[^15] sull’assicurazione per la vecchiaia e per i superstiti;
+- e. il numero AVS[^15] sull’assicurazione per la vecchiaia e per i superstiti;
 - f. un numero di identificazione univoco per le persone appartenenti alle professioni mediche (GLN[^16]);
 - g. l’indirizzo, il numero di telefono e l’indirizzo di posta elettronica;
 - h. le conoscenze linguistiche del titolare del diploma.
 
-<sup>2bis</sup> ...[^17]
+<sup>2bis</sup> …[^17]
 
 <sup>3</sup>
 
@@ -158,7 +158,7 @@ La durata della formazione per ogni singolo titolo di perfezionamento è discipl
 
 <sup>2</sup> L’organizzazione responsabile del perfezionamento deve presentare la domanda di accreditamento al più tardi due anni prima della scadenza del periodo di validità dell’accreditamento.[^27]
 
-<sup>3</sup> ...[^28]
+<sup>3</sup> …[^28]
 
 <sup>4</sup> L’organo di accreditamento avvia la valutazione esterna non appena riceve la domanda di accreditamento.
 
@@ -268,21 +268,21 @@ L’ordinanza del 17 ottobre 2001[^41] sul perfezionamento e sul riconoscimento 
 
 ###### Art. 17 Modifica del diritto vigente
 
-...[^42]
+…[^42]
 
 ###### Art. 18 Disposizioni transitorie
 
-<sup>1</sup> a <sup>8</sup> ...[^43]
+<sup>1</sup> a <sup>8</sup> …[^43]
 
 <sup>9</sup> Per l’ammissione al perfezionamento conformemente all’articolo 19 capoverso 1 LPMed, il superamento del primo esame intercantonale in chiropratica equivale al conseguimento di un diploma federale corrispondente.
 
 ###### Art. 18a[^44] Disposizioni transitorie della modifica del 17 novembre 2010
 
-<sup>1</sup> ...[^45]
+<sup>1</sup> …[^45]
 
 <sup>2</sup> Le persone che hanno conseguito un titolo federale di perfezionamento in medicina generale o interna prima dell’entrata in vigore della modifica del 17 novembre 2010 possono continuare a usare il titolo federale di perfezionamento precedente oppure conseguire, su domanda, il nuovo titolo federale di perfezionamento in medicina interna generale, senza alcuna condizione.
 
-<sup>3</sup> ...[^46]
+<sup>3</sup> …[^46]
 
 <sup>4</sup> Le persone che hanno conseguito un titolo di perfezionamento di diritto privato in farmacia d’officina o d’ospedale prima dell’istituzione dei titoli federali di perfezionamento corrispondenti possono utilizzare la designazione di farmacista specialista in farmacia d’officina o d’ospedale.
 
@@ -318,101 +318,61 @@ Allegato 1
 
 ## 1. Specializzazioni e relativa durata secondo l’articolo 25 della direttiva 2005/36/CE[^48]
 
-anestesiologia 5 anni
-
-chirurgia 6 anni
-
-ginecologia e ostetricia 5 anni
-
-medicina interna generale 5 anni
-
-pediatria 5 anni
-
-neurochirurgia 6 anni
-
-neurologia 6 anni
-
-oftalmologia 5 anni
-
-chirurgia ortopedica e traumatologia dell’apparato locomotore 6 anni
-
-otorinolaringoiatria 5 anni
-
-patologia 5 anni
-
-pneumologia 6 anni
-
-psichiatria e psicoterapia 6 anni
-
-urologia 6 anni
-
-allergologia e immunologia clinica 6 anni
-
-medicina del lavoro 5 anni
-
-dermatologia e venereologia 5 anni
-
-endocrinologia e diabetologia 6 anni
-
-gastroenterologia 6 anni
-
-ematologia 6 anni
-
-chirurgia del cuore e dei vasi toracici 6 anni
-
-cardiologia 6 anni
-
-chirurgia oro-maxillo-facciale 6 anni
-
-psichiatria e psicoterapia infantile e dell’adolescenza 6 anni
-
-chirurgia pediatrica 6 anni
-
-farmacologia e tossicologia clinica 6 anni
-
-radiologia 5 anni
-
-medicina nucleare 5 anni
-
-radio oncologia / radioterapia 5 anni
-
-nefrologia 6 anni
-
-medicina fisica e riabilitazione 5 anni
-
-chirurgia plastica, ricostruttiva ed estetica 6 anni
-
-prevenzione e salute pubblica 5 anni
-
-reumatologia 6 anni
-
-medicina tropicale e medicina di viaggio 5 anni
-
-malattie infettive 6 anni
-
-genetica medica 5 anni
-
-oncologia medica 6 anni
+| anestesiologia | 5 anni |
+|---|---|
+| chirurgia | 6 anni |
+| ginecologia e ostetricia | 5 anni |
+| medicina interna generale | 5 anni |
+| pediatria | 5 anni |
+| neurochirurgia | 6 anni |
+| neurologia | 6 anni |
+| oftalmologia | 5 anni |
+| chirurgia ortopedica e traumatologia dell’apparato locomotore | 6 anni |
+| otorinolaringoiatria | 5 anni |
+| patologia | 5 anni |
+| pneumologia | 6 anni |
+| psichiatria e psicoterapia | 6 anni |
+| urologia | 6 anni |
+| allergologia e immunologia clinica | 6 anni |
+| medicina del lavoro | 5 anni |
+| dermatologia e venereologia | 5 anni |
+| endocrinologia e diabetologia | 6 anni |
+| gastroenterologia | 6 anni |
+| ematologia | 6 anni |
+| chirurgia del cuore e dei vasi toracici | 6 anni |
+| cardiologia | 6 anni |
+| chirurgia oro-maxillo-facciale | 6 anni |
+| psichiatria e psicoterapia infantile e dell’adolescenza | 6 anni |
+| chirurgia pediatrica | 6 anni |
+| farmacologia e tossicologia clinica | 6 anni |
+| radiologia | 5 anni |
+| medicina nucleare | 5 anni |
+| radio oncologia / radioterapia | 5 anni |
+| nefrologia | 6 anni |
+| medicina fisica e riabilitazione | 5 anni |
+| chirurgia plastica, ricostruttiva ed estetica | 6 anni |
+| prevenzione e salute pubblica | 5 anni |
+| reumatologia | 6 anni |
+| medicina tropicale e medicina di viaggio | 5 anni |
+| malattie infettive | 6 anni |
+| genetica medica | 5 anni |
+| oncologia medica | 6 anni |
 
 ## 2. Specializzazione e relativa durata secondo l’articolo 28 della direttiva 2005/36/CE
 
-medico generico 3 anni
+| medico generico | 3 anni |
+|---|---|
 
 ## 3. Altre specializzazioni e relativa durata
 
-angiologia 6 anni
-
-chirurgia vascolare 6 anni
-
-chirurgia della mano 6 anni
-
-medicina intensiva 6 anni
-
-medicina farmacologica 5 anni
-
-medicina legale 5 anni
-
-chirurgia toracica 6 anni
+| angiologia | 6 anni |
+|---|---|
+| chirurgia vascolare | 6 anni |
+| chirurgia della mano | 6 anni |
+| medicina intensiva | 6 anni |
+| medicina farmacologica | 5 anni |
+| medicina legale | 5 anni |
+| chirurgia toracica | 6 anni |
 
 Allegato 2
 
@@ -422,15 +382,15 @@ Allegato 2
 
 ## 1. Specializzazioni e relativa durata secondo l’articolo 35 della direttiva 2005/36/CE[^49]
 
-ortodonzia 4 anni
-
-chirurgia orale 3 anni
+| ortodonzia | 4 anni |
+|---|---|
+| chirurgia orale | 3 anni |
 
 ## 2. Ulteriori specializzazioni e relativa durata
 
-parodontologia 3 anni
-
-medicina dentaria ricostruttiva 3 anni
+| parodontologia | 3 anni |
+|---|---|
+| medicina dentaria ricostruttiva | 3 anni |
 
 Allegato 3
 
@@ -440,7 +400,8 @@ Allegato 3
 
 ## Specializzazione e relativa durata in chiropratica secondo gli articoli 10–15 della direttiva 2005/36/CE[^50]
 
-chiropratica specialistica 2½ anni
+| chiropratica specialistica | 2½ anni |
+|---|---|
 
 Allegato 3a
 
@@ -450,9 +411,9 @@ Allegato 3a
 
 ## Specializzazioni e relativa durata in farmacia secondo gli articoli 10–15 della direttiva 2005/36/CE[^51]
 
-farmacia d’officina 2 anni
-
-farmacia d’ospedale 3 anni
+| farmacia d’officina | 2 anni |
+|---|---|
+| farmacia d’ospedale | 3 anni |
 
 Allegato 4
 
@@ -466,31 +427,31 @@ Sono fissati gli emolumenti seguenti:
 
 |  | franchi |
 |---|---|
-| 1. Per il diploma federale e l’iscrizione nella banca dati della MEBEKO: | [tab] |
-| [tab]a. rilascio, incluso quello della tessera | 500 |
-| [tab]b. duplicato | 150 |
-| [tab]c. facsimile | 500 |
-| [tab]d. attestato di diploma | 50 |
-| [tab]e. rilascio separato della tessera | 50 |
+| 1. Per il diploma federale e l’iscrizione nella banca dati della MEBEKO: |  |
+| a. rilascio, incluso quello della tessera | 500 |
+| b. duplicato | 150 |
+| c. facsimile | 500 |
+| d. attestato di diploma | 50 |
+| e. rilascio separato della tessera | 50 |
 | 2. Per il riconoscimento di diplomi esteri e l’iscrizione nella banca dati della MEBEKO: |  |
 | a. procedura secondo l’articolo 15 capoverso 1 LPMed, incluso il rilascio della tessera | 800–1000 |
 | b. procedura secondo l’articolo 15 capoverso 4 LPMed | 800–1000 |
-| [tab]c. duplicato | 150 |
-| [tab]d. facsimile | 500 |
-| [tab]e. rilascio separato della tessera | 50 |
-| [tab]2*a*. Per la verifica di diplomi e l’iscrizione nella banca dati della MEBEKO secondo l’articolo 33*a* capoverso 2 LPMed | [tab]800–1200 |
-| 3. Per il riconoscimento di titoli di perfezionamento esteri e l’iscrizione nella banca dati della MEBEKO:: |  |
+| c. duplicato | 150 |
+| d. facsimile | 500 |
+| e. rilascio separato della tessera | 50 |
+| 2*a*. Per la verifica di diplomi e l’iscrizione nella banca dati della MEBEKO secondo l’articolo 33*a* capoverso 2 LPMed | 800–1200 |
+| 3. Per il riconoscimento di titoli di perfezionamento esteri e l’iscrizione nella banca dati della MEBEKO: |  |
 | a. procedura secondo l’articolo 21 capoverso 1 LPMed | 800–1000 |
-| b. ... |  |
-| [tab]c. duplicato | 150 |
-| [tab]d. facsimile | 500 |
+| b. … |  |
+| c. duplicato | 150 |
+| d. facsimile | 500 |
 | 3*a*. Per la verifica delle qualifiche professionali dei prestatori di servizi secondo l’articolo 35 capoverso 1 LPMed |  |
 | a. primo annuncio | 800–1000 |
 | b. rinnovo dell’annuncio | 150 |
-| [tab]3*b*. Per la verifica delle conoscenze linguistiche del titolare del diploma e la loro iscrizione nel registro delle professioni mediche secondo l’articolo 11*c* | [tab]50–100 |
+| 3*b*. Per la verifica delle conoscenze linguistiche del titolare del diploma e la loro iscrizione nel registro delle professioni mediche secondo l’articolo 11*c* | 50–100 |
 | 4. Per l’emissione di certificati di conformità alle direttive per i diplomi e i titoli di perfezionamento federali | 150 |
 | 5. Per l’emissione di certificati di equivalenza secondo l’articolo 36 capoverso 3 LPMed e l’iscrizione nella banca dati della MEBEKO | 680–790 |
-| 6. Per le decisioni conformemente al combinato disposto degli articoli 28 e 47 capoverso 2 LPMed | 10 000 – 50 000 |
+| 6. Per le decisioni conformemente al combinato disposto degli articoli 28 e 47 capoverso 2 LPMed | 10 000–50 000 |
 
 [^1]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
 [^2]: RS 811.11
@@ -506,7 +467,7 @@ Sono fissati gli emolumenti seguenti:
 [^12]: Abrogati dall’all. 2 n. 2 dell’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, con effetto dal 1° set. 2013 (RU 2013 2421).
 [^13]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2705).
 [^14]: Introdotta dal n. I 1 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^15]: RS 831.10
+[^15]: Nuova espr. giusta l’all. n. II 28 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^16]: GLN è l’acronimo di Global Location Number.
 [^17]: Introdotto dal n. I 1 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
 [^18]: RS 811.117.3

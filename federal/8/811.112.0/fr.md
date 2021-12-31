@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Ordonnance du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l'exercice des professions médicales universitaires (Ordonnance sur les professions médicales, OPMéd)"
 short: "OPMéd"
 lang: "fr"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-538-20211101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-538-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Ordonnance <br>concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires
 
-(Ordonnance sur les professions médicales, OPMéd)**[^1]**
+(Ordonnance sur les professions médicales, OPMéd)[^1]
 
-du 27 juin 2007 (Etat le 1<sup>er</sup> novembre 2021)
+du 27 juin 2007 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 5, al. 2 et 3, 18, al. 3, 25, al. 2, 33, al. 3, 33*a,*al. 4, 35, al. 1, 36, al. 3, 39, 47, al. 1, 48, al. 2, 50, al. 2, 60 et 65, al. 2 de la loi fédérale du 23 juin 2006 sur les professions médicales (LPMéd)[^2], <br>vu l’art. 46*a*, al. 1, de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^3],[^4]
+vu les art. 5, al. 2 et 3, 18, al. 3, 25, al. 2, 33, al. 3, 33*a,*al. 4, 35, al. 1, 36, al. 3, 39, 47, al. 1, 48, al. 2, 50, al. 2, 60 et 65, al. 2 de la loi fédérale du 23 juin 2006 sur les professions médicales (LPMéd)[^2],<br>vu l’art. 46*a*, al. 1, de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^3],[^4]
 
 arrête:
 
@@ -65,7 +65,7 @@ Les diplômes et les titres postgrades étrangers reconnus, délivrés par des �
 
 <sup>2</sup> Les diplômes sont reconnus par la section «formation universitaire» de la MEBEKO, et les titres postgrades par la section «formation postgrade» de la MEBEKO.[^10]
 
-<sup>3</sup> et <sup>4</sup> ...[^11]
+<sup>3</sup> et <sup>4</sup> …[^11]
 
 ###### Art. 5[^12] Banque de données de la MEBEKO
 
@@ -91,12 +91,12 @@ Le secrétariat de la section «formation universitaire» de la MEBEKO enregistr
 - b. date de naissance et sexe;
 - c. langue de correspondance;
 - d. lieux d’origine et nationalités;
-- e. numéro d’assuré visé à l’art. 50*e*, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^14];
+- e. numéro AVS[^14];
 - f. numéro d’identification unique pour les personnes relevant des professions médicales (GLN[^15]);
 - g. adresse, numéro de téléphone et adresse électronique;
 - h. connaissances linguistiques.
 
-<sup>2bis</sup> ...[^16]
+<sup>2bis</sup> …[^16]
 
 <sup>3</sup>
 
@@ -158,7 +158,7 @@ La durée de la formation pour chaque titre postgrade est mentionnée aux annexe
 
 <sup>2</sup> L’organisation responsable de la formation postgrade doit déposer la demande d’accréditation au plus tard deux ans avant la fin de la durée de validité de l’accréditation.[^26]
 
-<sup>3</sup> ...[^27]
+<sup>3</sup> …[^27]
 
 <sup>4</sup> Dès que la demande d’accréditation a été faite, l’organe d’accréditation procède à l’évaluation externe.
 
@@ -176,7 +176,7 @@ Toute personne exerçant une profession médicale universitaire doit au moins ê
 
 <sup>1</sup>
 
-Les membres des professions médicales universitaires peuvent exercer leur profession temporairement sous surveillance professionnelle, sans prouver qu’ils disposent des connaissances linguistiques visées à l’art. 11*a*si les conditions suivantes sont réunies:[^29]
+Les membres des professions médicales universitaires peuvent exercer leur profession temporairement sous surveillance professionnelle, sans prouver qu’ils disposent des connaissances linguistiques visées à l’art. 11*a* si les conditions suivantes sont réunies:[^29]
 
 - a. la garantie des soins prodigués aux patients l’exige;
 - b. aucun membre des professions médicales universitaires pouvant prouver qu’il dispose des connaissances linguistiques requises n’est disponible;
@@ -271,17 +271,17 @@ L’ordonnance du 17 octobre 2001 sur la formation postgrade et la reconnaissanc
 
 ###### Art. 18 Dispositions transitoires
 
-<sup>1</sup> à <sup>8</sup> ...[^42]
+<sup>1</sup> à <sup>8</sup> …[^42]
 
 <sup>9</sup> Le premier examen intercantonal réussi en chiropratique équivaut, pour l’admission à la formation postgrade au sens de l’art. 19, al, 1, LPMéd, à un diplôme fédéral correspondant.
 
 ###### Art. 18a[^43] Dispositions transitoires concernant la modification du 17 novembre 2010
 
-<sup>1</sup> ...[^44]
+<sup>1</sup> …[^44]
 
 <sup>2</sup> Les personnes ayant obtenu un titre postgrade fédéral en médecine générale ou en médecine interne avant l’entrée en vigueur de la modification du 17 novembre 2010 de la présente ordonnance peuvent soit continuer à l’utiliser, soit obtenir le nouveau titre postgrade fédéral en médecine interne générale sur demande et sans conditions.
 
-<sup>3</sup> ...[^45]
+<sup>3</sup> …[^45]
 
 <sup>4</sup> Les personnes ayant obtenu, avant la création des titres postgrades fédéraux en pharmacie d’officine ou hospitalière, un titre postgrade de droit privé correspondant, peuvent utiliser la dénomination de pharmacien spécialiste en pharmacie d’officine ou hospitalière.
 
@@ -335,7 +335,7 @@ Annexe 1
 | allergologie et immunologie clinique | 6 ans |
 | médecine du travail | 5 ans |
 | dermatologie et vénéréologie | 5 ans |
-| endocrinologie / diabétologie | 6 ans |
+| endocrinologie/diabétologie | 6 ans |
 | gastroentérologie | 6 ans |
 | hématologie | 6 ans |
 | chirurgie cardiaque et vasculaire thoracique | 6 ans |
@@ -346,7 +346,7 @@ Annexe 1
 | pharmacologie et toxicologie cliniques | 6 ans |
 | radiologie | 5 ans |
 | médecine nucléaire | 5 ans |
-| radio-oncologie / radiothérapie | 5 ans |
+| radio-oncologie/radiothérapie | 5 ans |
 | néphrologie | 6 ans |
 | médecine physique et réadaptation | 5 ans |
 | chirurgie plastique, reconstructive et esthétique | 6 ans |
@@ -432,18 +432,18 @@ Des émoluments sont fixés pour:
 | c. fac-similé | 500 |
 | d. attestation de diplôme | 50 |
 | e. délivrance séparée de la carte | 50 |
-| 2. la reconnaissance des diplômes étrangers et l’inscription dans la banque de données de la MEBEKO: | [tab] |
+| 2. la reconnaissance des diplômes étrangers et l’inscription dans la banque de données de la MEBEKO: |  |
 | a. procédure selon l’art. 15, al. 1, LPMéd (y compris la carte) | 800 à 1000 |
 | b. procédure selon l’art. 15, al. 4, LPMéd | 800 à 1000 |
-| c. duplicata | [tab]150 |
-| d. fac-similé | [tab]500 |
-| e. délivrance séparée de la carte | [tab]50 |
+| c. duplicata | 150 |
+| d. fac-similé | 500 |
+| e. délivrance séparée de la carte | 50 |
 | 2*a*. le contrôle des diplômes et leur inscription dans la banque de données de la MEBEKO selon l’art. 33*a*, al. 2, LPMéd | 800 à 1200 |
 | 3. la reconnaissance des titres postgrades étrangers et l’inscription dans la banque de données de la MEBEKO: |  |
 | a. procédure selon l’art. 21, al. 1, LPMéd | 800 à 1000 |
-| b. ... |  |
-| c. duplicata | [tab]150 |
-| d. fac-similé | [tab]500 |
+| b. … |  |
+| c. duplicata | 150 |
+| d. fac-similé | 500 |
 | 3*a*. la vérification de la qualification professionnelle des prestataires de services selon l’ art. 35, al. 1, LPMéd |  |
 | a. première déclaration | 800 à 1000 |
 | b. renouvellement de la déclaration | 150 |
@@ -465,7 +465,7 @@ Des émoluments sont fixés pour:
 [^11]: Abrogés par l’annexe 2 ch. 2 de l’O du 26 juin 2013 sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013 (RO 2013 2421).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
 [^13]: Introduite par le ch. I 1 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
-[^14]: RS 831.10
+[^14]: Nouvelle expression selon l’annexe ch. II 28 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^15]: L’abréviation «GLN» signifie «Global Location Number»
 [^16]: Introduit par le ch. I 1 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
 [^17]: RS 811.117.3
