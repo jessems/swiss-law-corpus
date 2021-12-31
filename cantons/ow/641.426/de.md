@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.426"
 title: "Ausführungsbestimmungen über die elektronische Einreichung der Steuererklärung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.426/versions/1254/show_as_json"
+version: "2022-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.426/versions/1543/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13966"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die elektronische Einreichung der Steuererklärung
 
-vom 05.12.2017 (Stand 01.01.2018)
+vom 05.12.2017 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Obwalden
 
@@ -44,6 +44,8 @@ beschliesst:
 
 <sup>3</sup> Die Bestimmungen über die verspätete Einreichung und die Fristerstreckung für die per Post eingereichte Steuererklärung gelten auch für die elektronisch abgegebene Steuererklärung.
 
+<sup>4</sup> Sofern von der Möglichkeit einer Freigabequittung Gebrauch gemacht wird, so gilt der Empfang der unterzeichneten Freigabequittung durch die Steuerverwaltung als Einreichedatum. Die Steuerverwaltung hat auf die Steuererklärung erst dann Zugriff, wenn die entsprechende Freigabequittung bei ihr eingetroffen ist. \*
+
 ###### Art. 4 Übermittlung und Übermittlungsquittung
 
 <sup>1</sup> Nach Übermittlung der Steuererklärung erhalten die Steuerpflichtigen umgehend eine Meldung, ob die Übermittlung erfolgreich war, und eine Übermittlungsquittung. Die Meldung und die Quittung sind zu kontrollieren.
@@ -60,6 +62,16 @@ beschliesst:
 
 <sup>2</sup> Nach Ablauf dieser Frist werden die Daten entschlüsselt und an die Steuerverwaltung weitergeleitet.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2017, 60
+
+Ursprüngliches Inkrafttreten: 1. Januar 2018
+
+Geändert durch:
+
+- Nachtrag vom 30. November 2021, in Kraft seit 1. Januar 2022 (OGS 2021, 49)
+
 OGS 2017, 60
 
 # Änderungstabelle - Nach Beschluss
@@ -67,11 +79,13 @@ OGS 2017, 60
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 05.12.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 60 |
+| 30.11.2021 | 01.01.2022 | Art. 3 Abs. 4 | eingefügt | OGS 2021, 49 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2017 | 01.01.2018 | Erstfassung | OGS 2017, 60 |
+| Art. 3 Abs. 4 | 30.11.2021 | 01.01.2022 | eingefügt | OGS 2021, 49 |
 
 [^1]: GDB 641.4
