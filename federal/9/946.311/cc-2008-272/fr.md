@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/272"
 title: "Ordonnance du DEFR du 9 avril 2008 sur l'attestation de l'origine non préférentielle des marchandises (OOr-DEFR)"
 short: "OOr-DEFR"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/272/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-272-20130101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/272/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-272-20220101-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordonnance du DEFR<br>sur l’attestation de l’origine non préférentielle de
 
 (OOr-DEFR)
 
-du 9 avril 2008 (Etat le 1<sup>er</sup> janvier 2013)
+du 9 avril 2008 (État le 1<sup>er</sup> janvier 2022)
 
-Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)*[^1]*,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^1],
 
 vu les art. 6, al. 1, 11, al. 2 et 3, 19, al. 3, 20, al. 1, 24, al. 2, et 25, al. 1, de l’ordonnance du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises (OOr)[^2],
 
@@ -156,18 +156,18 @@ Annexe 1
 |---|---|
 | Aargauische Industrie- und Handelskammer, Aarau | Canton d’Argovie |
 | Handelskammer beider Basel, Bâle | Cantons de Bâle-Ville et de Bâle‑Campagne |
-| Union du Commerce et de l’Industrie du Canton de Berne – Chambre de Commerce bernoise, Handels- und Industrieverein des Kantons Bern – Berner Handelskammer, Berne | Canton de Berne |
-| Handelskammer und Arbeitgeberverband Graubünden, Camera di commercio e Associazione degli imprenditori dei Grigioni, Chambra da commerzi et associaziun dals patruns dal Grischun, Coire | Canton des Grisons |
+| Union du Commerce et de l’Industrie du Canton de Berne – Chambre de Commerce bernoise,<br>Handels- und Industrieverein des Kantons Bern – Berner Handelskammer, Berne | Canton de Berne |
+| Handelskammer und Arbeitgeberverband Graubünden,<br>Camera di commercio e Associazione degli imprenditori dei Grigioni,<br>Chambra da commerzi et associaziun dals patruns dal Grischun, Coire | Canton des Grisons |
 | Chambre de commerce Fribourg, Handelskammer Freiburg, Fribourg | Canton de Fribourg |
 | Chambre de commerce, d’industrie et des services de Genève, Genève | Canton de Genève |
 | Glarner Handelskammer, Glaris | Canton de Glaris |
 | Chambre vaudoise du commerce et de l’industrie, Lausanne | Canton de Vaud |
 | Camera di commercio, dell’industria e dell’artigianato del Cantone Ticino, Lugano | Canton du Tessin |
-| Zentralschweizerische Handelskammer, Lucerne | Cantons de Lucerne, d’Uri, de Schwyz, d’Obwald et de Nidwald |
+| Zentralschweizerische Handelskammer, <br>Lucerne | Cantons de Lucerne, d’Uri, de Schwyz, d’Obwald et de Nidwald |
 | Chambre neuchâteloise du commerce et de l’industrie, Neuchâtel | Canton de Neuchâtel |
 | Chambre de commerce et d’industrie du Jura, Delémont | Canton du Jura |
-| Industrie- und Handelskammer St. Gallen–Appenzell, Saint-Gall | Cantons de Saint-Gall, d’Appenzell Rhodes-Extérieures et d’Appenzell Rhodes-Intérieures |
-| Chambre Valaisanne de Commerce et d’Industrie, Walliser Industrie- und Handelskammer, Sion | Canton du Valais |
+| Industrie- und Handelskammer <br>St. Gallen–Appenzell, <br>Saint-Gall | Cantons de Saint-Gall, d’Appenzell Rhodes-Extérieures et d’Appenzell Rhodes-Intérieures |
+| Chambre Valaisanne de Commerce et d’Industrie,<br>Walliser Industrie- und Handelskammer, Sion | Canton du Valais |
 | Solothurner Handelskammer, Soleure | Canton de Soleure |
 | Industrie- und Handelskammer Thurgau, Weinfelden | Canton de Thurgovie |
 | Handelskammer und Arbeitgebervereinigung Winterthur, Winterthour | Canton de Zurich: district de Winterthour |
@@ -180,11 +180,11 @@ Annexe 2
 
 Tableau 1
 
-Liste des ouvraisons ou des transformations à effectuer sur les matières non originaires de Suisse pour que les produits qui en sont issus obtiennent l’origine suisse
+**Liste des ouvraisons ou des transformations à effectuer sur les matières non originaires de Suisse pour que les produits qui en sont issus obtiennent l’origine suisse**
 
-| Produit fini |  | Matières d’origine étrangère utilisées |
+| **Produit fini** |  | **Matières d’origine étrangère utilisées** |
 |---|---|---|
-| N<sup>o</sup> du tarif<sup>[^8]</sup> | Désignation de la marchandise | Ouvraison ou transformation, effectuée sur des matières non originaires, conférant le caractère originaire |
+| N<sup>o</sup> du tarif<sup>[^8]</sup> | Désignation de la marchandise | Ouvraison ou transformation, effectuée sur des matières non originaires, <br>conférant le caractère originaire |
 | Chap. <br>28–39 | Produits des industries chimiques et des industries connexes | Transformations chimiques; autres ouvraisons ou transformations permettant d’obtenir un produit qualitativement nouveau (v. remarques, let. a) |
 | 3105 | Engrais minéraux ou chimiques contenant deux ou trois des éléments fertilisants: azote, phosphore et potassium; autres engrais; produits du présent chapitre présentés soit en tablettes ou formes similaires, soit en emballages d’un poids brut n’excédant pas 10 kg | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 50 % du prix départ usine du produit fini |
 | 3808 | Insecticides, antirongeurs, fongicides, herbicides, inhibiteurs de germination et régulateurs de croissance pour plantes, désinfectants et produits similaires, présentés dans des formes ou emballages de vente au détail ou à l’état de préparations ou sous forme d’articles tels que rubans, mèches et bougies soufrés et papier tue-mouches | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 60 % du prix départ usine du produit fini |
@@ -213,12 +213,35 @@ Liste des ouvraisons ou des transformations à effectuer sur les matières non o
 | 8445 | Machines pour la préparation des matières textiles; machines pour la filature, le doublage ou le retordage des matières textiles et autres machines et appareils pour la fabrication des fils textiles; machines à bobiner (y compris les canetières) ou à dévider les matières textiles et machines pour la préparation des fils textiles en vue de leur utilisation sur les machines des nos 8446 ou 8447 | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 60 % du prix départ usine du produit fini |
 | 8446 | Métiers tisser | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 60 % du prix départ usine du produit fini |
 | 8447 | Machines et métiers à bonneterie, de couture-tricotage, à guipure, à tulle, à dentelle, à broderie, à passementerie, à tresses, à filet ou à touffeter | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 60 % du prix départ usine du produit fini |
-| 8448 | Machines et appareils auxiliaires pour les machines des nos 8444, 8445, 8446 ou 8447 (ratières, mécaniques Jacquard, casse-chaînes et casse-trames, mécanismes de changement de navettes, p. ex.); parties et accessoires reconnaissables comme étant exclusivement ou principalement destinés aux machines de la présente position ou des | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 60 % du prix départ usine du produit fini |
-|  | n<sup>os</sup> 8444, 8445, 8446 ou 8447 (broches, ailettes, garnitures de cardes, peignes, barrettes, filières, navettes, lisses et cadres de lisses, aiguilles, platines, crochets, p. ex.) |  |
+| 8448 | Machines et appareils auxiliaires pour les machines des nos 8444, 8445, 8446 ou 8447 (ratières, mécaniques Jacquard, casse-chaînes et casse-trames, mécanismes de changement de navettes, p. ex.); parties et accessoires reconnaissables comme étant exclusivement ou principalement destinés aux machines de la présente position ou des n<sup>os</sup> 8444, 8445, 8446 ou 8447 (broches, ailettes, garnitures de cardes, peignes, barrettes, filières, navettes, lisses et cadres de lisses, aiguilles, platines, crochets, p. ex.) | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 60 % du prix départ usine du produit fini |
 | ex 8482 | Roulements à billes, à galets, à rouleaux ou à aiguilles, montés | Traitement thermique (trempage) et meulage intérieur et extérieur des bagues, ainsi que montage des roulements |
 | ex 8545 | Electrodes en graphite pour fours électriques, appareils de soudage ou installations d’électrolyse | Transformation du charbon amorphe en graphite par procédé électrothermique |
 
-Remarquesa) Les produits des industries chimiques et des industries connexes sont réputés suffisamment ouvrés ou transformés:– lorsque le procédé de fabrication provoque une transformation chimique, ou– lorsque le produit obtenu présente d’autres caractéristiques que celles des matières entrant dans sa composition.Pour prouver la transformation chimique, il suffit que, dans la structure chimique du produit obtenu par transformation des molécules de la substance de base importée ou d’une substance équivalente à cette dernière puissent être prouvées ou représentées dans la formule de structure.Les critères suivants sont applicables pour l’interprétation de la notion «qualitativement nouveau»:– le produit obtenu possède des caractéristiques ou propriétés nouvelles, ou permet de nouvelles applications eu égard à sa structure spécifique;– un processus spécial de mise en œuvre peut aussi servir de norme pour la modification qualitative (genre, ampleur et complexité des processus de fabrication, charge de travail requise, prestation intellectuelle en propre et habileté, ainsi qu’installations techniques indispensables à la fabrication).Dans les cas particuliers dont l’application des critères ci-dessus cause des difficultés, la décision incombe à l’administration des douanes.b) Ne confèrent pas le caractère de produit originaire les ouvraisons de surface comme le blanchissage chimique, le lavage, la pré-teinture, etc.Annexe 2 (art. 2, al. 2)Tableau 2Liste des ouvraisons ou des transformations de marchandises données du chap. 91 à effectuer sur les matières non originaires de Suisse pour que les produits qui en sont issus obtiennent l’origine suisseProduit finiMatières d’origine étrangère utiliséesN<sup>o</sup> du tarif[^9]Désignation de la marchandiseOuvraison ou transformation, effectuée sur des matières non originaires, conférant le caractère originaireex chap. 91Horlogerie, à l’exception des produits des n<sup>os</sup> 9101, 9102, 9106, 9107 et 9108Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 50 % du prix départ usine du produit fini9101Montres-bracelets, montres de poche et montres similaires (y compris les compteurs de temps des mêmes types), avec boîte en métaux précieux ou en plaqués ou doublés de métaux précieuxFabrication à partir de mouvements du n<sup>o</sup> 9108 assemblés en Suisse dans lesquels la valeur de toutes les matières utilisées ne doit pas excéder 50 % de la valeur des pièces du mouvement9102Montres-bracelets, montres de poche et montres similaires (y compris les compteurs de temps des mêmes types), autres que celles du n<sup>o</sup> 9101Fabrication à partir de mouvements du n<sup>o</sup> 9108 assemblés en Suisse dans lesquels la valeur de toutes les matières utilisées ne doit pas excéder 50 % de la valeur des pièces du mouvement9108Mouvements de montres, complets et assemblésFabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 50 % de la valeur des pièces du mouvement[^10]
+Remarques
+
+- a)
+  Les produits des industries chimiques et des industries connexes sont réputés suffisamment ouvrés ou transformés:
+  - – lorsque le procédé de fabrication provoque une transformation chimique, ou
+  - – lorsque le produit obtenu présente d’autres caractéristiques que celles des matières entrant dans sa composition.
+- Pour prouver la transformation chimique, il suffit que, dans la structure chimique du produit obtenu par transformation des molécules de la substance de base importée ou d’une substance équivalente à cette dernière puissent être prouvées ou représentées dans la formule de structure.
+-
+  Les critères suivants sont applicables pour l’interprétation de la notion «qualitativement nouveau»:
+  - – le produit obtenu possède des caractéristiques ou propriétés nouvelles, ou permet de nouvelles applications eu égard à sa structure spécifique;
+  - – un processus spécial de mise en œuvre peut aussi servir de norme pour la modification qualitative (genre, ampleur et complexité des processus de fabrication, charge de travail requise, prestation intellectuelle en propre et habileté, ainsi qu’installations techniques indispensables à la fabrication).
+- Dans les cas particuliers dont l’application des critères ci-dessus cause des difficultés, la décision incombe à l’Office fédéral de la douane et de la sécurité des frontières[^9].
+- b) Ne confèrent pas le caractère de produit originaire les ouvraisons de surface comme le blanchissage chimique, le lavage, la pré-teinture, etc.
+
+Tableau 2
+
+**Liste des ouvraisons ou des transformations de marchandises données du chap. 91 à effectuer sur les matières non originaires de Suisse pour que les produits qui en sont issus obtiennent l’origine suisse**
+
+| **Produit fini** |  | **Matières d’origine étrangère utilisées** |
+|---|---|---|
+| N<sup>o</sup> du tarif[^10] | Désignation de la marchandise | Ouvraison ou transformation, effectuée sur des matières non originaires, <br>conférant le caractère originaire |
+| ex chap. 91 | Horlogerie, à l’exception des produits des n<sup>os</sup> 9101, 9102, 9106, 9107 et 9108 | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 50 % du prix départ usine du produit fini |
+| 9101 | Montres-bracelets, montres de poche et montres similaires (y compris les compteurs de temps des mêmes types), avec boîte en métaux précieux ou en plaqués ou doublés de métaux précieux | Fabrication à partir de mouvements du n<sup>o</sup> 9108 assemblés en Suisse dans lesquels la valeur de toutes les matières utilisées ne doit pas excéder 50 % de la valeur des pièces du mouvement |
+| 9102 | Montres-bracelets, montres de poche et montres similaires (y compris les compteurs de temps des mêmes types), autres que celles du n<sup>o</sup> 9101 | Fabrication à partir de mouvements du n<sup>o</sup> 9108 assemblés en Suisse dans lesquels la valeur de toutes les matières utilisées ne doit pas excéder 50 % de la valeur des pièces du mouvement |
+| 9108 | Mouvements de montres, complets et assemblés | Fabrication dans laquelle la valeur de toutes les matières utilisées ne doit pas excéder 50 % de la valeur des pièces du mouvement[^11] |
 
 Annexe 3
 
@@ -229,10 +252,10 @@ Annexe 3
 |  | **DEMANDE D’ATTESTATION** |  |  |  |
 | **Destinataire** | Pour les marchandises mentionnées ci-dessous, une preuve documentaire de l’origine au sens de l’ordonnance sur l’attestation de l’origine non préférentielle des marchandises (OOr) est demandée auprès de |  |  |  |
 |  | **Pays d’origine:** |  |  |  |
-| **Indications concernant le transport <br>(mention facultative)** | **Observations** |  |  |  |
-| **Marques, numéros, nombre et nature des colis; désign****a****tion de la marchandise** | N<sup>o</sup> du tarif d’usage <br>des <br>douanes suisses | ***** | Poids net (kg, l, m<sup>3</sup>, etc.) | Valeur en fr. s. |
+| **Indications concernant le transport****<br>(mention facultative)** | **Observations** |  |  |  |
+| **Marques, numéros, nombre et nature des colis; désignation de la marchandise** | N<sup>o</sup> du tarif d’usage <br>des <br>douanes suisses | ***** | Poids net (kg, l, m<sup>3</sup>, etc.) | Valeur en fr. s. |
 |  |  |  | Poids brut | Montant total facture fr. s. |
-| *** Critères****d’origine** (inscrire la lettre qui convient) <br>(bases légales: voir au verso) **1. Marchandises produites par le requérant** **A** Marchandises entièrement obtenues (art. 10 OOr) **B** Critère des 50 % de la valeur ajoutée (art. 11, al. 1, let. a OOr) **C** Saut tarifaire (changement de position tarifaire) dans le SH <br> (art. 11, al. 1, let. b OOr) **D** Règles de liste (art. 11, al. 1, let. c et 2 OOr; art. 2 et annexe 2 <br> OOr-DEFR) **E** Autres faits dûment pouvés en matière d’origine (art. 4 OOr) <br> (indications sous «Observations») **F** Trafic de perfectionnement (art. 16 OOr) **2. Marchandises non produites par le requérant** **G** Marchandises commerciales (art. 5 et 17 OOr) (indications supplé-<br> mentaires du requérant sous chiffre 2 au verso) **3. Accessoires, pièces de rechange et outils concernant les mar****-<br> chandises des ch. 84 à 92 du tarif d’usage des douanes suisses** **H** Livraison conjointe avec des marchandises des ch. 84 à 92 (art. 4, <br> al. 1 OOr-DEFR) **I** Livraison complémentaire concernant des marchandises déjà livrées<br> des ch. 84 à 92 (art. 4, al. 2 OOr-DEFR) (indications supplémentaires<br> et déclaration du requérant sous chiffre 3 au verso) | Le requérant atteste avoir pris pleinement connaissance des déclarations mentionnées au verso. Il déclare également avoir complété ces indications le cas échéant. Lieu et date: _______________________ Réf.: _______________________ |  |  |  |
+| *** Critères****d’origine** (inscrire la lettre qui convient) <br>(bases légales: voir au verso) **1.****Marchandises produites par le requérant** **A** Marchandises entièrement obtenues (art. 10 OOr) **B** Critère des 50 % de la valeur ajoutée (art. 11, al. 1, let. a OOr) **C** Saut tarifaire (changement de position tarifaire) dans le SH <br> (art. 11, al. 1, let. b OOr) **D** Règles de liste (art. 11, al. 1, let. c et 2 OOr; art. 2 et annexe 2 <br> OOr-DEFR) **E** Autres faits dûment pouvés en matière d’origine (art. 4 OOr) <br> (indications sous «Observations») **F** Trafic de perfectionnement (art. 16 OOr) **2.****Marchandises non produites par le requérant** **G** Marchandises commerciales (art. 5 et 17 OOr) (indications supplé-<br> mentaires du requérant sous chiffre 2 au verso) **3.****Accessoires, pièces de rechange et outils concernant les mar****-****<br> chandises des ch. 84 à 92 du tarif d’usage des douanes suisses** **H** Livraison conjointe avec des marchandises des ch. 84 à 92 (art. 4, <br> al. 1 OOr-DEFR) **I** Livraison complémentaire concernant des marchandises déjà livrées<br> des ch. 84 à 92 (art. 4, al. 2 OOr-DEFR) (indications supplémentaires<br> et déclaration du requérant sous chiffre 3 au verso) | Le requérant atteste avoir pris pleinement connaissance des déclarations mentionnées au verso. Il déclare également avoir complété ces indications le cas échéant. Lieu et date: _______________________ Réf.: _______________________ |  |  |  |
 |  | Sceau et signature du requérant: |  |  |  |
 
 Annexe 3
@@ -241,8 +264,8 @@ Annexe 3
 
 **Déclaration du requérant**
 
-- **1.** Marchandises produites par le requérant: <br> Le requérant atteste par la présente déclaration que les marchandises ont été entièrement obtenues par lui-même ou qu’elles ont fait l’objet d’une ouvraison ou d’une transformation suffisantes. Les prescriptions de l’ordonnance du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises (OOr) et celles de l’ordonnance du DEFR du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises (OOr-DEFR) sont respectées conformément aux critères fixés dans la colonne «critères d’origine» (*).
-- **2.** **Marchandises non produites par le requérant:** Le requérant atteste par la présente déclaration que les marchandises sont les mêmes que celles énumérées dans les factures, certificats d’origine ou déclarations d’origine ci-après:
+- **1.** **Marchandises produites par le requérant:** <br> Le requérant atteste par la présente déclaration que les marchandises ont été entièrement obtenues par lui-même ou qu’elles ont fait l’objet d’une ouvraison ou d’une transformation suffisantes. Les prescriptions de l’ordonnance du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises (OOr) et celles de l’ordonnance du DEFR du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises (OOr-DEFR) sont respectées conformément aux critères fixés dans la colonne «critères d’origine» (*).
+- **2.** **Marchandises non produites par le requérant:** **<br>** Le requérant atteste par la présente déclaration que les marchandises sont les mêmes que celles énumérées dans les factures, certificats d’origine ou déclarations d’origine ci-après:
 
 | Fabricant ou fournisseur: | Date des factures<br>certificats d’origine <br>ou déclarations d’origine: | Délivré ou établi par: |
 |---|---|---|
@@ -256,8 +279,8 @@ Annexe 3
 | _________________________ | _________________________ | _________________________ |
 
 - [tab] Lorsque la demande d’attestation ne porte que sur une partie de la quantité de la marchandise mentionnée dans une preuve d’origine, le requérant est tenu de le préciser dans cette dernière.
-- **3.** **Déclarations et indications particulières pour des marchandises déjà livrées des chapitres 84 à 92****(art. 4, al. 2, OOr-DEFR):** «Les marchandises susmentionnées sont des pièces de rechange essentielles, destinées à la remise en l’état de _________________________________________________________________________ (description aussi détaillée que possible des instruments livrés antérieurement) selon la facture <br> n<sup>o</sup> ________________________ et le certificat d’origine n<sup>o</sup> ________________________ établi par __________________________________________________ le ____________________________».
-- **4.** Le requérant soussigné atteste sous sa propre responsabilité, en connaissance des prescriptions fédérales et notamment des dispositions pénales, la véracité des indications susmentionnées. Il **s’engage**, à la demande de l’Administration fédérale des douanes ou de la chambre de commerce concernée, à fournir tous les documents supplémentaires qui lui sont demandés en rapport avec la preuve documentaire de l’origine, ainsi que, le cas échéant, à permettre l’examen des documents commerciaux et des documents de fabrication concernant la marchandise certifiée
+- **3.** **Déclarations et indications particulières pour des marchandises déjà livrées des chapitres 84 à 92****(art. 4, al. 2, OOr-DEFR):** **<br>** «Les marchandises susmentionnées sont des pièces de rechange essentielles, destinées à la remise en l’état de _________________________________________________________________________ (description aussi détaillée que possible des instruments livrés antérieurement) selon la facture <br> n<sup>o</sup> ________________________ et le certificat d’origine n<sup>o</sup> ________________________ établi par __________________________________________________ le ____________________________».
+- **4.** Le requérant soussigné atteste sous sa propre responsabilité, en connaissance des prescriptions fédérales et notamment des dispositions pénales, la véracité des indications susmentionnées. Il **s’engage**, à la demande de l’Office fédéral de la douane et de la sécurité des frontières ou de la chambre de commerce concernée, à fournir tous les documents supplémentaires qui lui sont demandés en rapport avec la preuve documentaire de l’origine, ainsi que, le cas échéant, à permettre l’examen des documents commerciaux et des documents de fabrication concernant la marchandise certifiée
 - Il déclare en outre ne pas avoir déjà sollicité un même document pour ces marchandises et il s’engage à rendre les documents certifiés, au cas où ceux-ci ne seraient pas nécessaires pour une quelconque raison.
 
 Annexe 4
@@ -269,9 +292,9 @@ Annexe 4
 |  | **URSPRUNGSZEUGNIS** **CERTIFICAT D’ORIGINE** **CERTIFICATO D’ORIGINE** **CERTIFICATE OF ORIGIN** **[Bild]** |  |
 | **Empfänger** Destinataire Destinatario Consignee |  |  |
 |  | **Ursprungsland** Pays d’origine Paese d’origine Country of origin |  |
-| **Angaben über die B****e****förderung <br>(Ausfüllung freigestellt)**<br>Informations relatives au transport <br>(mention facultative)<br>Informazioni riguardanti il trasporto <br>(indicazione facoltativa)<br>Particulars of transport (optional declaration) | **Bemerkungen** Observations Osservazioni Observations |  |
-| **Zeichen, Nummern, Anzahl und Art der Packstücke; Warenb****e****zeichnung** Marques, numéros, nombre et nature des colis; désignation des marchandises Marche, numeri, numero e natura dei colli; designazione delle merci Marks, numbers, number and kind of packages; description of the goods | **Nettogewicht** Poids net Peso netto Net weight kg, l, m<sup>3</sup> usw./etc./ecc. <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>**Bruttogewicht** Poids brut Peso lordo Gross weight |  |
-| **Die unterzeichnete Handelskammer bescheinigt den Ursprung oben b****e****zeichneter Waren** La chambre de commerce soussignée certifie l’origine des marchandises désignées ci-dessus La sottoscritta Camera di commercio certifica l’origine delle merci summenzionate The undersigned Chamber of commerce certifies the origin of the above mentioned goods |  |  |
+| **Angaben über die Beförderung****<br>(Ausfüllung freigestellt)**<br>Informations relatives au transport <br>(mention facultative)<br>Informazioni riguardanti il trasporto <br>(indicazione facoltativa)<br>Particulars of transport (optional declaration) | **Bemerkungen** Observations Osservazioni Observations |  |
+| **Zeichen, Nummern, Anzahl und Art der Packstücke; Warenbezeichnung** Marques, numéros, nombre et nature des colis; désignation des marchandises Marche, numeri, numero e natura dei colli; designazione delle merci Marks, numbers, number and kind of packages; description of the goods | **Nettogewicht** Poids net Peso netto Net weight kg, l, m<sup>3</sup> usw./etc./ecc. <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>**Bruttogewicht** Poids brut Peso lordo Gross weight |  |
+| **Die unterzeichnete Handelskammer bescheinigt den Ursprung oben bezeichneter Waren** La chambre de commerce soussignée certifie l’origine des marchandises désignées ci-dessus La sottoscritta Camera di commercio certifica l’origine delle merci summenzionate The undersigned Chamber of commerce certifies the origin of the above mentioned goods |  |  |
 
 Annexe 5
 
@@ -289,7 +312,7 @@ Version allemande
 |---|---|---|
 |  |  | Die Ware wurde hergestellt bei (Firma, Adresse, Ort): |
 
-Die Ausstellerin/Der Aussteller dieser Ursprungsdeklaration hat davon Kenntnis genommen, dass eine unrichtige Ursprungsangabe im Sinne der Artikel 9 ff. VUB und der Artikel 2 ff. VUB-WBF verwaltungsrechtliche Massnahmen zur Folge hat und strafrechtlich geahndet wird.
+Die Ausstellerin / Der Aussteller dieser Ursprungsdeklaration hat davon Kenntnis genommen, dass eine unrichtige Ursprungsangabe im Sinne der Artikel 9 ff. VUB und der Artikel 2 ff. VUB-WBF verwaltungsrechtliche Massnahmen zur Folge hat und strafrechtlich geahndet wird.
 
 Ort, Datum, Firma, Unterschrift
 
@@ -351,23 +374,23 @@ La demande d’attestation et le certificat d’origine ou le document commercia
 
 Version allemande
 
-«Dieses Ursprungszeugnis/Diese Ursprungsbescheinigung dient ausschliesslich zur Eingabe eines Angebots im öffentlichen Beschaffungswesen und bezieht sich nicht auf eine tatsächliche Warenlieferung.»
+«Dieses Ursprungszeugnis / Diese Ursprungsbescheinigung dient ausschliesslich zur Eingabe eines Angebots im öffentlichen Beschaffungswesen und bezieht sich nicht auf eine tatsächliche Warenlieferung.»
 
 Version française
 
-«Le présent certificat d’origine/La présente attestation d’origine est exclusivement destiné(e) à la soumission d’une offre de marchés publics et ne se rapporte pas à une livraison de marchandises effective.»
+«Le présent certificat d’origine / La présente attestation d’origine est exclusivement destiné(e) à la soumission d’une offre de marchés publics et ne se rapporte pas à une livraison de marchandises effective.»
 
 Version italienne
 
-«Il presente certificato d’origine/La presente attestazione d’origine vale unicamente per la formulazione di un’offerta nell’ambito di una gara d’appalto pubblico e non è stato/a emesso/a per un’effettiva consegna di merci.»
+«Il presente certificato d’origine / La presente attestazione d’origine vale unicamente per la formulazione di un’offerta nell’ambito di una gara d’appalto pubblico e non è stato/a emesso/a per un’effettiva consegna di merci.»
 
 Version romanche
 
-«Quest certificat d’origin/Questa attestaziun d’origin serva unicamain ad inoltrar in’offerta en il rom da las acquisiziuns publicas e na sa referescha betg ad ina furniziun effectiva da rauba.»
+«Quest certificat d’origin / Questa attestaziun d’origin serva unicamain ad inoltrar in’offerta en il rom da las acquisiziuns publicas e na sa referescha betg ad ina furniziun effectiva da rauba.»
 
 La mention peut figurer en plus dans une autre langue.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: RS 946.31
 [^3]: RS 632.10 annexe
 [^4]: [RO 2002 1158,2004 45994971,2005 569,2006 867 annexe ch. 32901 2995 annexe 4 ch. II 84659,2007 1469 annexe 4 ch. 2222733417. RO 2008 3519 art. 7]. Voir actuellement l’O du 18 juin 2008 sur le libre-échange 1 (RS 632.421.0).
@@ -375,5 +398,6 @@ La mention peut figurer en plus dans une autre langue.
 [^6]: [RO 1996 1540, 1998 2035, 2004 1451, 2008 1833 annexe ch. 4. RO 2011 1415 art. 48]. Voir actuellement l’O du 30 mars 2011 (RS 946.39).
 [^7]: [RO 1984 936, 1988 159]
 [^8]: RS 632.10 annexe
-[^9]: RS 632.10 annexe
-[^10]: RO 2008 2959
+[^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: RS 632.10 annexe
+[^11]: RO 2008 2959
