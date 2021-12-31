@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.0.11"
 title: "Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.0.11/versions/6928/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.0.11/versions/7112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5830"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut des corporations ecclésiastiques catholiques du canton de Fribourg
 
 (Statut ecclésiastique catholique)
 
-du 14.12.1996 (version entrée en vigueur le 01.01.2018)
+du 14.12.1996 (version entrée en vigueur le 01.01.2022)
 
 Les Catholiques[^1] du canton de Fribourg, communauté de fidèles rassemblés en Jésus-Christ, en communion avec l'Evêque diocésain et le Successeur de Pierre,
 
@@ -739,7 +739,7 @@ Se donnent le présent Statut ecclésiastique:
 
 <sup>1</sup> Un règlement régit la protection des droits des personnes lors du traitement de données qui les concernent.
 
-<sup>2</sup> L'Autorité cantonale de la transparence et de la protection des données est consultée lors de l'élaboration du règlement.
+<sup>2</sup> L'Autorité cantonale de la transparence, de la protection des données et de la médiation est consultée lors de l'élaboration du règlement.
 
 ###### Art. 80 Publication des actes officiels
 
@@ -1055,6 +1055,7 @@ BL/AGS 1997 f 158 / d 160
 | 31.08.2017 | Art. 54 | modifié | 01.01.2018 | 2018_015 |
 | 31.08.2017 | Art. 55 | modifié | 01.01.2018 | 2018_015 |
 | 13.12.2017 | Art. 42 | modifié | 01.01.1998 | 2018_015 |
+| 31.01.2022 | Art. 79 al. 2 | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
@@ -1110,6 +1111,7 @@ BL/AGS 1997 f 158 / d 160
 | Art. 74a | introduit | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 75 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 79 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 79 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 82 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 90 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
 
