@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "552.5"
 title: "Kantonale Sprengstoffverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/122828/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22126"
 format: "pdf"
 ---
@@ -30,10 +30,7 @@ Gegenstände für
 stände für Vergnügungszwecke obliegt der Feuerpolizei.
 Vergnügungszwecke
 
-§ 4. Soweit die Prüfungen zur Erlangung des Ausweises für die Prüfungen
-Verwendung von Sprengmitteln und pyrotechnischen Gegenständen (Art. 14 Abs. 4
-nicht durch Organisationen der Wirtschaft erfolgen, obliegen sie dem SprstG)
-Wissenschaftlichen Dienst der Stadtpolizei Zürich.
+§ 4.6
 § 5. Fabrikationsbetriebe für Sprengmittel und pyrotechnische FabrikationsGegenstände, einschliesslich Herstellerlager, die sich auf dem Betriebs- betriebe und
 Herstellerlager
 areal befinden, werden wie folgt überwacht:
@@ -43,16 +40,19 @@ b. in den übrigen Bereichen durch das Amt für Wirtschaft und Arbeit.
 § 6. Im Bereich des Arbeitnehmerschutzes werden die Betriebe Arbeitnehmerund Unternehmen vom Amt für Wirtschaft und Arbeit überwacht. schutz
 Dieses arbeitet dabei mit der Schweizerischen Unfallversicherungs- (Art. 23 SprstG)
 anstalt zusammen.
-§ 7. Die für Ausbildungskurse und Prüfungen erforderlichen Zu- Zuverlässigkeitsverlässigkeitsbescheinigungen werden von der Kantonspolizei oder bescheinigungen
+§ 7. Die für Ausbildungskurse und Prüfungen erforderlichen Zu- Zuverlässigkeitsverlässigkeitsbescheinigungen werden von der Kantonspolizei oder den bescheinigungen
 (Art. 55 Abs. 1
-den Stadtpolizeien von Zürich und Winterthur ausgestellt.
+Stadtpolizeien von Zürich und Winterthur ausgestellt.
 SprstV)
 § 8. 1 Die Verwendung von Schiesspulver für die Feier historischer Historische
-Anlässe und für ähnliche Bräuche bedarf einer Bewilligung der Polizei- Anlässe (Art. 15
-behörde der Gemeinde. Die Bewilligung darf nur erteilt werden, wenn Abs. 5 SprstG)
+Anlässe und für ähnliche Bräuche bedarf einer Bewilligung der Polizei- Anlässe
+15 Abs. 5
+behörde der Gemeinde. Die Bewilligung darf nur erteilt werden, wenn (Art.
+SprstG)
 Gewähr für fachgemässe Verwendung besteht.
 2 Die Gemeinden können die Verwendung in ihren Polizeiverordnungen allgemein verbieten.
-1. 4. 11 - 72
+
+1. 1. 22 - 115
 
 1
 
@@ -61,9 +61,9 @@ Gewähr für fachgemässe Verwendung besteht.
 Kantonale Sprengstoffverordnung (KSprstV)
 
 Rückgabe und
-Vernichtung von
-Sprengmitteln
-(Art. 26 SprstG)
+Vernichtung
+von Sprengmitteln (Art. 26
+SprstG)
 
 § 9. Sprengmittel, die in ihrer Wirkungsweise, Brauchbarkeit oder
 Beständigkeit mangelhaft sind, sind dem Verkäufer zurückzugeben oder
@@ -71,7 +71,8 @@ dem nächsten Polizeiposten abzuliefern.
 
 Strafverfolgung
 
-§ 10. Die Strafverfolgung von Übertretungen des Sprengstoffrechts des Bundes obliegt den Statthalterämtern.
+§ 10. Die Strafverfolgung von Übertretungen des Sprengstoffrechts
+des Bundes obliegt den Statthalterämtern.
 
 1
 
@@ -80,6 +81,8 @@ Inkrafttreten: 1. März 2011.
 3 LS 861.1 ff.
 4 SR 941.41.
 5 SR 941.411.
+6 Aufgehoben durch RRB vom 7. Juli 2021 (OS 76, 397; ABl 2021-07-16). In
+Kraft seit 1. Januar 2022.
 2
 
 2
