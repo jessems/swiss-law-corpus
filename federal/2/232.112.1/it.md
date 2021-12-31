@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordinanza del 2 settembre 2015 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA)"
 short: "OIPSDA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-611-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-611-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’utilizzo di indicazioni di provenienza svizzere<br>per le de
 
 (OIPSDA)
 
-del 2 settembre 2015 (Stato 1° gennaio 2021)
+del 2 settembre 2015 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -163,23 +163,23 @@ I prodotti naturali di cui all’articolo 6 che non possono essere ottenuti in S
 |  |  | Granoturco, senza granoturco verdura |  | < 5 |
 |  |  | Orzo |  | < 5 |
 |  |  | Riso |  | < 5 |
-|  |  | Segale |  | 81,9 |
-|  |  | Spelta |  | 61,0 |
-|  |  | Cereali, altri (come wild rice) |  | 34,9 |
-| Patate, altre radici e tuberi |  | Patate |  | 79,5 |
+|  |  | Segale |  | 84,1 |
+|  |  | Spelta |  | 62,3 |
+|  |  | Cereali, altri <br>(come wild rice) |  | 35,0 |
+| Patate, altre radici e tuberi |  | Patate |  | 78,7 |
 |  |  | Radici di cicoria |  | < 5 |
 |  |  | Radici e tuberi, altri |  | < 5 |
-| Zucchero e miele |  | Barbabietole da zucchero |  | 56,4 |
+| Zucchero e miele |  | Barbabietole da zucchero |  | 54,1 |
 |  |  | Canna da zucchero | x |  |
 |  |  | Glucosio |  | < 5 |
-|  |  | Miele |  | 30,1 |
-|  |  | Saccarosio |  | 54,3 |
+|  |  | Miele |  | 31,5 |
+|  |  | Saccarosio |  | 51,8 |
 | Leguminose, essiccate |  | Carrube |  | < 5 |
 |  |  | Ceci | x |  |
 |  |  | Lenticchie |  | < 5 |
 |  |  | Leguminose, essiccate, altre |  | < 5 |
 | Frutta a guscio | Frutta a guscio, <br>non tropicale | Castagne |  | < 5 |
-|  |  | Noci |  | 13,6 |
+|  |  | Noci |  | 12,4 |
 |  |  | Nocciole |  | < 5 |
 |  | Frutta a guscio, tropicale | Anacardi | x |  |
 |  |  | Mandorle | x |  |
@@ -193,98 +193,97 @@ I prodotti naturali di cui all’articolo 6 che non possono essere ottenuti in S
 |  |  | Noci di cocco | x |  |
 |  |  | Olive |  | < 5 |
 |  |  | Semi di cartamo |  | < 5 |
-|  |  | Semi di colza |  | 70,4 |
+|  |  | Semi di colza |  | 61,9 |
 |  |  | Semi di cotone | x |  |
-|  |  | Semi di girasole |  | 10,0 |
+|  |  | Semi di girasole |  | 9,5 |
 |  |  | Semi di karité | x |  |
-|  |  | Semi di lino |  | 13,2 |
-|  |  | Semi di papavero |  | 8,9 |
+|  |  | Semi di lino |  | 11,8 |
+|  |  | Semi di papavero |  | 8,4 |
 |  |  | Semi di ricino | x |  |
 |  |  | Semi di senape |  | < 5 |
 |  |  | Semi di sesamo | x |  |
-|  |  | Soia |  | 12,3 |
+|  |  | Soia |  | 6,8 |
 |  |  | Semi oleosi, altri |  | < 5 |
-| Ortaggi, funghi incl. | Ortaggi a radice <br>e a tubero | Barbabietole |  | 100 |
-|  |  | Carote |  | 99,3 |
-|  |  | Finocchi |  | 42,8 |
-|  |  | Ramolacci |  | 66,2 |
-|  |  | Rape |  | 94,9 |
-|  |  | Ravanelli |  | 85,3 |
-|  |  | Scorzonera |  | 65,0 |
-|  |  | Sedano rapa |  | 100 |
-|  |  | Ortaggi a radice, altri (come prezzemolo <br>tuberoso) |  | 66,4 |
+| Ortaggi, funghi incl. | Ortaggi a radice <br>e a tubero | Barbabietole |  | 93,7 |
+|  |  | Carote |  | 93,6 |
+|  |  | Finocchi |  | 41,5 |
+|  |  | Ramolacci |  | 67,1 |
+|  |  | Rape |  | 94,4 |
+|  |  | Ravanelli |  | 84,3 |
+|  |  | Scorzonera |  | 72,7 |
+|  |  | Sedano rapa |  | 98,3 |
+|  |  | Ortaggi a radice, altri (come prezzemolo <br>tuberoso) |  | 68,5 |
 |  | Agliacee | Aglio |  | < 5 |
-|  |  | Cipolle |  | 69,3 |
-|  |  | Porro |  | 80,0 |
-|  |  | Agliacee, altre |  | 31,1 |
-|  | Cavoli | Broccoli |  | 31,9 |
-|  |  | Cavolfiore |  | 47,8 |
-|  |  | Cavolini di Bruxelles |  | 28,4 |
-|  |  | Cavolo bianco |  | 92,5 |
-|  |  | Cavolo cinese |  | 88,5 |
-|  |  | Cavolo pak-choi |  | 34,7 |
-|  |  | Cavolo rapa |  | 52,8 |
-|  |  | Cavolo riccio |  | 71,8 |
-|  |  | Cavolo rosso |  | 97,7 |
-|  |  | Verza |  | 96,3 |
+|  |  | Cipolle |  | 71,0 |
+|  |  | Porro |  | 80,3 |
+|  |  | Agliacee, altre |  | 30,6 |
+|  | Cavoli | Broccoli |  | 31,3 |
+|  |  | Cavolfiore |  | 47,3 |
+|  |  | Cavolini di Bruxelles |  | 26,3 |
+|  |  | Cavolo bianco |  | 90,4 |
+|  |  | Cavolo cinese |  | 84,9 |
+|  |  | Cavolo pak-choi |  | 34,4 |
+|  |  | Cavolo rapa |  | 52,5 |
+|  |  | Cavolo riccio |  | 70,0 |
+|  |  | Cavolo rosso |  | 94,7 |
+|  |  | Verza |  | 96,6 |
 |  |  | Cavoli, altri |  | < 5 |
 |  | Insalate | Atreplici (bietoloni rossi <br>o dei giardini) |  | < 5 |
 |  |  | Cicoria |  | 59,3 |
-|  |  | Cicoria bianca |  | 73,7 |
+|  |  | Cicoria bianca |  | 68,4 |
 |  |  | Indivia |  | 45,3 |
-|  |  | Lattuga cappuccio |  | 72,1 |
-|  |  | Lattuga iceberg |  | 55,6 |
-|  |  | Radicchio |  | 83,6 |
-|  |  | Trevisana |  | 38,8 |
-|  |  | Valerianella |  | 92,0 |
+|  |  | Lattuga cappuccio |  | 70,8 |
+|  |  | Lattuga iceberg |  | 55,3 |
+|  |  | Radicchio |  | 84,6 |
+|  |  | Trevisana |  | 37,2 |
+|  |  | Valerianella |  | 90,4 |
 |  |  | Insalate, altre |  | 100 |
-|  | Altri ortaggi a foglia e a coste | Asparagi |  | 6,3 |
-|  |  | Bietole |  | 67,7 |
-|  |  | Rabarbaro |  | 75,7 |
-|  |  | Sedano coste |  | 53,4 |
-|  |  | Spinaci |  | 91,1 |
-|  |  | Ortaggi a foglia e a coste, altri (come crescione, prezzemolo, carciofi, tarassaco, erbe aromatiche) |  | 45,0 |
+|  | Altri ortaggi a foglia e a coste | Asparagi |  | 6,5 |
+|  |  | Bietole |  | 66,6 |
+|  |  | Rabarbaro |  | 75,9 |
+|  |  | Sedano coste |  | 49,1 |
+|  |  | Spinaci |  | 88,9 |
+|  |  | Ortaggi a foglia e a coste, altri (come crescione, prezzemolo, carciofi, tarassaco, erbe aromatiche) |  | 44,0 |
 |  | Ortaggi a frutto | Angurie | x |  |
-|  |  | Cetrioli |  | 33,8 |
-|  |  | Melanzane |  | 34,1 |
+|  |  | Cetrioli |  | 33,0 |
+|  |  | Melanzane |  | 32,8 |
 |  |  | Meloni |  | < 5 |
 |  |  | Peperoni |  | < 5 |
-|  |  | Pomodori |  | 29,0 |
-|  |  | Zucca |  | 71,0 |
-|  |  | Zucchine |  | 33,0 |
-|  | Leguminose | Fagioli |  | 57,3 |
-|  |  | Piselli |  | 57,4 |
+|  |  | Pomodori |  | 27,7 |
+|  |  | Zucca |  | 65,7 |
+|  |  | Zucchine |  | 31,1 |
+|  | Leguminose | Fagioli |  | 54,6 |
+|  |  | Piselli |  | 58,7 |
 |  |  | Taccole |  | <5 |
-|  | Granoturco verdura |  |  |  |
-|  |  | Granoturco dolce |  | < 5 |
-|  | Funghi | Prataioli |  | 48,7 |
-|  |  | Funghi, altri |  | 5,0 |
+|  | Granoturco verdura | Granoturco dolce |  | < 5 |
+|  | Funghi | Prataioli |  | 48,5 |
+|  |  | Funghi, altri |  | < 5 |
 |  | Altri ortaggi | Ortaggi, altri |  | < 5 |
-| Frutta | Frutta a granelli | Cotogne |  | 56,9 |
-|  |  | Mele da sidro |  | 100 |
-|  |  | Mele per la distillazione |  | 85,3 |
-|  |  | Mele, altre |  | 85,1 |
-|  |  | Pere da sidro |  | 100 |
-|  |  | Pere per la distillazione |  | 76,7 |
-|  |  | Pere, altre |  | 60,5 |
-|  | Frutta a nocciolo | Albicocche |  | 30,5 |
-|  |  | Ciliegie da tavola |  | 48,3 |
-|  |  | Ciliegie per la distillazione |  | 52,6 |
-|  |  | Ciliegie, altre (come conserve di ciliegie) |  | 46,5 |
+| Frutta | Frutta a granelli | Cotogne |  | 62,7 |
+|  |  | Mele da sidro |  | 140,6 |
+|  |  | Mele per la distillazione |  | 82,9 |
+|  |  | Mele, altre |  | 90,9 |
+|  |  | Pere da sidro |  | 109,8 |
+|  |  | Pere per la distillazione |  | 75,9 |
+|  |  | Pere, altre |  | 69,2 |
+|  | Frutta a nocciolo | Albicocche |  | 35,7 |
+|  |  | Ciliegie da tavola |  | 53,7 |
+|  |  | Ciliegie per la distillazione |  | 59,1 |
+|  |  | Ciliegie, altre <br>(come conserve di ciliegie) |  | 50,1 |
 |  |  | Pesche |  | < 5 |
-|  |  | Prugne e susine da tavola |  | 26,2 |
-|  |  | Prugne e susine per la distillazione |  | 61,4 |
-|  | Bacche e kiwi | Fragole |  | 31,0 |
-|  |  | Lamponi |  | 45,7 |
-|  |  | Mirtilli |  | <5 |
-|  |  | More |  | 78,2 |
-|  |  | Ribes a grappoli |  | 90,6 |
-|  |  | Ribes nero |  | 91,9 |
-|  |  | Uva spina |  | 90,5 |
+|  |  | Prugne e susine da tavola |  | 31,7 |
+|  |  | Prugne e susine <br>per la distillazione |  | 64,5 |
+|  | Bacche e kiwi | Fragole |  | 32,6 |
+|  |  | Lamponi |  | 45,1 |
+|  |  | Mirtilli |  | 5,6 |
+|  |  | More |  | 82,0 |
+|  |  | Ribes a grappoli |  | 91,5 |
+|  |  | Ribes nero |  | 91,6 |
+|  |  | Uva spina |  | 92,8 |
 |  |  | Altre bacche (come bacche di sambuco, cinorrodonte, more-lamponi, more di gelso) nonché kiwi |  | < 5 |
 |  | Uva | Uva da tavola |  | < 5 |
-|  |  | Uva per vino bianco |  | 70,5 |
-|  |  | Uva per vino rosso |  | 48,5 |
+|  |  | Uva per vino bianco |  | 71,9 |
+|  |  | Uva per vino rosso |  | 50,5 |
 |  |  | Uva, altra |  | < 5 |
 |  | Banane | Banane | x |  |
 |  |  | Banane da cuocere | x |  |
@@ -298,29 +297,28 @@ I prodotti naturali di cui all’articolo 6 che non possono essere ottenuti in S
 |  |  | Erbe da tisana |  | < 5 |
 |  | Stimolanti, altri | Stimolanti, altri |  | < 5 |
 | Spezie | Spezie | Spezie |  | < 5 |
-| Animali |  | Bovini |  | 72,2 |
-|  |  | Caprini |  | 70,7 |
-|  |  | Equini |  | 9,3 |
-|  |  | Ovini |  | 41,3 |
-|  |  | Suini |  | 76,8 |
-|  |  | Vitelli |  | 97,0 |
-|  | Pollame | Galline da ingrasso e ovaiole |  | 58,2 |
-|  |  | Tacchini |  | 15,8 |
+| Animali |  | Bovini |  | 72,7 |
+|  |  | Caprini |  | 74,4 |
+|  |  | Equini |  | 9,2 |
+|  |  | Ovini |  | 42,0 |
+|  |  | Suini |  | 75,7 |
+|  |  | Vitelli |  | 97,2 |
+|  | Pollame | Galline da ingrasso e ovaiole |  | 59,4 |
+|  |  | Tacchini |  | 16,8 |
 |  |  | Pollame, altro <br>(come anatre, oche, <br>galline faraone) |  | < 5 |
-|  | Conigli | Conigli |  | 44,1 |
-|  | Selvaggina | Selvaggina |  | 31,2 |
+|  | Conigli | Conigli |  | 44,6 |
+|  | Selvaggina | Selvaggina |  | 33,7 |
 |  | Animali, pesci escl., altri | Animali, pesci escl., altri |  | < 5 |
-| Uova |  | Uova di gallina (uova di *Gallus domesticus*) |  | 58,1 |
-|  |  | Uova, altre (come di struzzo, di quaglia, d’anatra) |  | 84,0 |
-| Pesci e animali acquatici |  |  |  |  |
-|  |  | Pesci d’acqua dolce |  | 18,6 |
+| Uova |  | Uova di gallina <br>(uova di Gallus domesticus) |  | 59,0 |
+|  |  | Uova, altre <br>(come di struzzo, <br>di quaglia, d’anatra) |  | 83,5 |
+| Pesci e animali acquatici |  | Pesci d’acqua dolce |  | 20,7 |
 |  |  | Pesci e animali acquatici, altri | x |  |
-| Latte |  | Latte di vacca, di capra, di pecora, di bufala |  | 87,9 |
+| Latte |  | Latte di vacca, di capra, di pecora, di bufala |  | 86,6 |
 | Altro |  | Etanolo |  | < 5 |
 |  |  | Maltodestrina |  | < 5 |
 |  |  | Sale (escl. sale marino) |  | 100 |
 
 [^1]: RS 232.11
 [^2]: RS 631.0
-[^3]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
-[^4]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
+[^3]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
+[^4]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).

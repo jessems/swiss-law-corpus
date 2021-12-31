@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Verordnung vom 2. September 2015 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV)"
 short: "HasLV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-611-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-611-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verwendung von schweizerischen<br>Herkunftsangaben für 
 
 (HasLV)
 
-vom 2. September 2015 (Stand am 1. Januar 2021)
+vom 2. September 2015 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -157,28 +157,28 @@ Naturprodukte nach Artikel 6, die wegen natürlicher Gegebenheiten nicht in der 
 
 | Gruppe | Untergruppe | Naturprodukt | Nicht verfügbar (Art. 6) | Selbstversorgungsgrad in % (Art. 7) |
 |---|---|---|---|---|
-| Getreide |  | Dinkel |  | 61,0 |
+| Getreide |  | Dinkel |  | 62,3 |
 |  |  | Gerste |  | < 5 |
 |  |  | Hafer |  | < 5 |
 |  |  | Hartweizen |  | < 5 |
 |  |  | Mais, ohne Gemüsemais |  | < 5 |
 |  |  | Reis |  | < 5 |
-|  |  | Roggen |  | 81,9 |
+|  |  | Roggen |  | 84,1 |
 |  |  | Weichweizen |  | 63,6 |
-|  |  | Getreide, andere wie Wildreis |  | 34,9 |
-| Kartoffeln und sonstige Wurzeln und Knollen |  | Kartoffeln |  | 79,5 |
+|  |  | Getreide, andere wie Wildreis |  | 35,0 |
+| Kartoffeln und sonstige Wurzeln und Knollen |  | Kartoffeln |  | 78,7 |
 |  |  | Zichorienwurzel |  | < 5 |
 |  |  | Wurzeln und Knollen, andere |  | < 5 |
-| Zucker und Honig |  | Honig |  | 30,1 |
-|  |  | Saccharose |  | 54,3 |
+| Zucker und Honig |  | Honig |  | 31,5 |
+|  |  | Saccharose |  | 51,8 |
 |  |  | Zuckerrohr | x |  |
-|  |  | Zuckerrüben |  | 56,4 |
+|  |  | Zuckerrüben |  | 54,1 |
 |  |  | Glucose |  | < 5 |
 | Hülsenfrüchte, getrocknet |  | Johannisbrot |  | < 5 |
 |  |  | Kichererbsen | x |  |
 |  |  | Linsen |  | < 5 |
 |  |  | Hülsenfrüchte getrocknet, andere |  | < 5 |
-| Nüsse | Nüsse, nicht tropisch | Baumnüsse |  | 13,6 |
+| Nüsse | Nüsse, nicht tropisch | Baumnüsse |  | 12,4 |
 |  |  | Haselnüsse |  | < 5 |
 |  |  | Kastanien |  | < 5 |
 |  | Nüsse, tropisch | Cashewnüsse | x |  |
@@ -191,99 +191,99 @@ Naturprodukte nach Artikel 6, die wegen natürlicher Gegebenheiten nicht in der 
 | Ölfrüchte |  | Baumwollsamen | x |  |
 |  |  | Erdnüsse | x |  |
 |  |  | Kokosnüsse | x |  |
-|  |  | Leinsamen |  | 13,2 |
-|  |  | Mohnsamen |  | 8,9 |
+|  |  | Leinsamen |  | 11,8 |
+|  |  | Mohnsamen |  | 8,4 |
 |  |  | Oliven |  | < 5 |
 |  |  | Palmkerne | x |  |
-|  |  | Rapssamen |  | 70,4 |
+|  |  | Rapssamen |  | 61,9 |
 |  |  | Rizinussamen | x |  |
 |  |  | Saflorsamen |  | < 5 |
 |  |  | Senfsamen |  | < 5 |
 |  |  | Sesamsamen | x |  |
 |  |  | Shea-Nüsse | x |  |
-|  |  | Soja |  | 12,3 |
-|  |  | Sonnenblumenkerne |  | 10,0 |
+|  |  | Soja |  | 6,8 |
+|  |  | Sonnenblumenkerne |  | 9,5 |
 |  |  | Ölfrüchte, andere |  | < 5 |
-| Gemüse, inkl. Pilze | Wurzel- und <br>Knollengemüse | Fenchel |  | 42,8 |
-|  |  | Karotten |  | 99,3 |
-|  |  | Knollensellerie |  | 100 |
-|  |  | Radieschen |  | 85,3 |
-|  |  | Randen |  | 100 |
-|  |  | Rettich |  | 66,2 |
-|  |  | Schwarzwurzeln |  | 65,0 |
-|  |  | Weisse Rüben |  | 94,9 |
-|  |  | Wurzelgemüse, andere wie Wurzelpetersilie |  | 66,4 |
+| Gemüse, inkl. Pilze | Wurzel- und <br>Knollengemüse | Fenchel |  | 41,5 |
+|  |  | Karotten |  | 93,6 |
+|  |  | Knollensellerie |  | 98,3 |
+|  |  | Radieschen |  | 84,3 |
+|  |  | Randen |  | 93,7 |
+|  |  | Rettich |  | 67,1 |
+|  |  | Schwarzwurzeln |  | 72,7 |
+|  |  | Weisse Rüben |  | 94,4 |
+|  |  | Wurzelgemüse, andere wie Wurzelpetersilie |  | 68,5 |
 |  | Alliumartiges Gemüse | Knoblauch |  | < 5 |
-|  |  | Lauch |  | 80,0 |
-|  |  | Zwiebeln |  | 69,3 |
-|  |  | Alliumarten, andere |  | 31,1 |
-|  | Kohlgemüse | Blumenkohl |  | 47,8 |
-|  |  | Broccoli |  | 31,9 |
-|  |  | Chinakohl |  | 88,5 |
-|  |  | Grünkohl |  | 71,8 |
-|  |  | Kohlrabi |  | 52,8 |
-|  |  | Pak-Choi-Kohl |  | 34,7 |
-|  |  | Rosenkohl |  | 28,4 |
-|  |  | Rotkohl |  | 97,4 |
-|  |  | Weisskohl |  | 92,5 |
-|  |  | Wirsing |  | 96,3 |
+|  |  | Lauch |  | 80,3 |
+|  |  | Zwiebeln |  | 71,0 |
+|  |  | Alliumarten, andere |  | 30,6 |
+|  | Kohlgemüse | Blumenkohl |  | 47,3 |
+|  |  | Broccoli |  | 31,3 |
+|  |  | Chinakohl |  | 84,9 |
+|  |  | Grünkohl |  | 70,0 |
+|  |  | Kohlrabi |  | 52,5 |
+|  |  | Pak-Choi-Kohl |  | 34,4 |
+|  |  | Rosenkohl |  | 26,3 |
+|  |  | Rotkohl |  | 94,7 |
+|  |  | Weisskohl |  | 90,4 |
+|  |  | Wirsing |  | 96,6 |
 |  |  | Kohlarten, andere |  | < 5 |
 |  | Salatartiges Blattgemüse | Chicorée |  | 59,3 |
-|  |  | Eisbergsalat |  | 55,6 |
+|  |  | Eisbergsalat |  | 55,3 |
 |  |  | Endiviensalat |  | 45,3 |
-|  |  | Feldsalat |  | 92,0 |
+|  |  | Feldsalat |  | 90,4 |
 |  |  | Gartenmelde |  | < 5 |
-|  |  | Kopfsalat |  | 72,1 |
-|  |  | Radicchio |  | 83,6 |
-|  |  | Trevisana |  | 38,8 |
-|  |  | Zuckerhut |  | 73,7 |
+|  |  | Kopfsalat |  | 70,8 |
+|  |  | Radicchio |  | 84,6 |
+|  |  | Trevisana |  | 37,2 |
+|  |  | Zuckerhut |  | 68,4 |
 |  |  | Blattsalate, andere |  | 100 |
-|  | Anderes Blattgemüse sowie Stängelgemüse | Mangold |  | 67,7 |
-|  |  | Rhabarber |  | 75,7 |
-|  |  | Spargeln |  | 6,3 |
-|  |  | Spinat |  | 91,1 |
-|  |  | Stangensellerie |  | 53,4 |
-|  |  | Blatt- und Stängelgemüse, andere wie Kresse, Petersilie, Artischocken, Löwenzahn, Küchenkräuter |  | 45,0 |
-|  | Fruchtgemüse | Auberginen |  | 34,1 |
-|  |  | Gurken |  | 33,8 |
-|  |  | Kürbis |  | 71,1 |
+|  | Anderes Blattgemüse sowie Stängelgemüse | Mangold |  | 66,6 |
+|  |  | Rhabarber |  | 75,9 |
+|  |  | Spargeln |  | 6,5 |
+|  |  | Spinat |  | 88,9 |
+|  |  | Stangensellerie |  | 49,1 |
+|  |  | Blatt- und Stängelgemüse, andere wie Kresse, Petersilie, Artischocken, Löwenzahn, Küchenkräuter |  | 44,0 |
+|  | Fruchtgemüse | Auberginen |  | 32,8 |
+|  |  | Gurken |  | 33,0 |
+|  |  | Kürbis |  | 65,7 |
 |  |  | Melonen |  | < 5 |
 |  |  | Peperoni |  | < 5 |
-|  |  | Tomaten |  | 29,0 |
+|  |  | Tomaten |  | 27,7 |
 |  |  | Wassermelonen | x |  |
-|  |  | Zucchetti |  | 33,0 |
-|  | Leguminosen | Bohnen |  | 57,3 |
-|  |  | Erbsen |  | 57,4 |
+|  |  | Zucchetti |  | 31,1 |
+|  | Leguminosen | Bohnen |  | 54,6 |
+|  |  | Erbsen |  | 58,7 |
 |  |  | Kefen |  | < 5 |
 |  | Gemüsemais | Zuckermais |  | < 5 |
-|  | Pilze | Champignons |  | 48,7 |
-|  |  | Pilze, andere |  | 5,0 |
+|  | Pilze | Champignons |  | 48,5 |
+|  |  | Pilze, andere |  | < 5 |
 |  | Andersartiges Gemüse | Gemüse, andere |  | < 5 |
-| Früchte | Kernobst | Äpfel zu Brennzwecken |  | 85,3 |
-|  |  | Äpfel zum Mosten |  | 100 |
-|  |  | Äpfel, andere |  | 85,1 |
-|  |  | Birnen zu Brennzwecken |  | 76,7 |
-|  |  | Birnen zum Mosten |  | 100 |
-|  |  | Birnen, andere |  | 60,5 |
-|  |  | Quitten |  | 56,9 |
-|  | Steinobst | Aprikosen |  | 30,5 |
-|  |  | Tafelkirschen |  | 48,3 |
-|  |  | Kirschen zu Brennzwecken |  | 52,6 |
-|  |  | Kirschen, andere wie Kirschen in Konserven |  | 46,5 |
+| Früchte | Kernobst | Äpfel zu Brennzwecken |  | 82,9 |
+|  |  | Äpfel zum Mosten |  | 140,6 |
+|  |  | Äpfel, andere |  | 90,9 |
+|  |  | Birnen zu Brennzwecken |  | 75,9 |
+|  |  | Birnen zum Mosten |  | 109,8 |
+|  |  | Birnen, andere |  | 69,2 |
+|  |  | Quitten |  | 62,7 |
+|  | Steinobst | Aprikosen |  | 35,7 |
+|  |  | Tafelkirschen |  | 53,7 |
+|  |  | Kirschen zu Brennzwecken |  | 59,1 |
+|  |  | Kirschen, andere wie Kirschen in Konserven |  | 50,1 |
 |  |  | Pfirsiche |  | < 5 |
-|  |  | Tafelpflaumen und Tafelzwetschgen |  | 26,2 |
-|  |  | Pflaumen und Zwetschgen zu Brennzwecken |  | 61,4 |
-|  | Beeren und Kiwis | Brombeeren |  | 78,2 |
-|  |  | Cassis |  | 91,9 |
-|  |  | Erdbeeren |  | 31,0 |
-|  |  | Heidelbeeren |  | < 5 |
-|  |  | Himbeeren |  | 45,7 |
-|  |  | Johannisbeeren |  | 90,6 |
-|  |  | Stachelbeeren |  | 90.5 |
+|  |  | Tafelpflaumen und Tafelzwetschgen |  | 31,7 |
+|  |  | Pflaumen und Zwetschgen zu Brennzwecken |  | 64,5 |
+|  | Beeren und Kiwis | Brombeeren |  | 82,0 |
+|  |  | Cassis |  | 91,6 |
+|  |  | Erdbeeren |  | 32,6 |
+|  |  | Heidelbeeren |  | 5,6 |
+|  |  | Himbeeren |  | 45,1 |
+|  |  | Johannisbeeren |  | 91,5 |
+|  |  | Stachelbeeren |  | 92,8 |
 |  |  | Beeren, andere wie Holunderbeeren, Hagebutten, Loganbeeren, Maulbeeren, sowie Kiwi |  | < 5 |
 |  | Trauben | Tafeltrauben |  | < 5 |
-|  |  | Trauben für Rotwein |  | 48,5 |
-|  |  | Trauben für Weisswein |  | 70,5 |
+|  |  | Trauben für Rotwein |  | 50,5 |
+|  |  | Trauben für Weisswein |  | 71,9 |
 |  |  | Trauben, andere |  | < 5 |
 |  | Bananen | Bananen | x |  |
 |  |  | Kochbananen | x |  |
@@ -297,28 +297,28 @@ Naturprodukte nach Artikel 6, die wegen natürlicher Gegebenheiten nicht in der 
 |  |  | Teekräuter |  | < 5 |
 |  | Stimulantien, andere | Stimulantien, andere |  | < 5 |
 | Gewürze | Gewürze | Gewürze |  | < 5 |
-| Tiere |  | Kalb |  | 97,0 |
-|  |  | Pferd |  | 9,3 |
-|  |  | Rind |  | 72,2 |
-|  |  | Schaf |  | 41,3 |
-|  |  | Schwein |  | 76,8 |
-|  |  | Ziege |  | 70,7 |
-|  | Geflügel | Mast- und Legehuhn |  | 58,2 |
-|  |  | Truthuhn |  | 15,8 |
+| Tiere |  | Kalb |  | 97,2 |
+|  |  | Pferd |  | 9,2 |
+|  |  | Rind |  | 72,7 |
+|  |  | Schaf |  | 42,0 |
+|  |  | Schwein |  | 75,7 |
+|  |  | Ziege |  | 74,4 |
+|  | Geflügel | Mast- und Legehuhn |  | 59,4 |
+|  |  | Truthuhn |  | 16,8 |
 |  |  | Geflügel, andere wie Ente, Gans, Perlhuhn |  | < 5 |
-|  | Kaninchen | Kaninchen |  | 44,1 |
-|  | Wild | Wild |  | 31,2 |
+|  | Kaninchen | Kaninchen |  | 44,6 |
+|  | Wild | Wild |  | 33,7 |
 |  | Tiere ohne Fisch, andere | Tiere ohne Fisch, andere |  | < 5 |
-| Eier |  | Hühnereier (Eier von *Gallus Domesticus*) |  | 58,1 |
-|  |  | Eier, andere wie von Strauss, Wachtel, Ente |  | 84,0 |
-| Fische und Wassertiere |  | Süsswasserfische |  | 18,6 |
+| Eier |  | Hühnereier (Eier von Gallus Domesticus) |  | 59,0 |
+|  |  | Eier, andere wie von Strauss, Wachtel, Ente |  | 83,5 |
+| Fische und Wassertiere |  | Süsswasserfische |  | 20,7 |
 |  |  | Fische und Wassertiere, andere | x |  |
-| Milch |  | Kuh-, Ziegen-, Schaf- und Büffelmilch |  | 87,9 |
+| Milch |  | Kuh-, Ziegen-, Schaf- und Büffelmilch |  | 86,6 |
 | Sonstige |  | Ethanol |  | < 5 |
 |  |  | Maltodextrin |  | < 5 |
 |  |  | Speisesalz (ohne Meersalz) |  | 100 |
 
 [^1]: SR 232.11
 [^2]: SR 631.0
-[^3]: [AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3, 2012 4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11 Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
-[^4]: [AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3, 2012 4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11 Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
+[^3]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
+[^4]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
