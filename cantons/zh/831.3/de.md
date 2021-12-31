@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.3"
 title: "Zusatzleistungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193154/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/218116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22527"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b. das Abkommen vom 21. Juni 2001 zur Änderung des Übereinkommens zur Errichtu
 sein Anhang O und Anlage 2 zu Anhang O sowie die Verordnungen
 Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
 
-1. 1. 21 - 111
+1. 7. 22 - 117
 
 1
 
@@ -129,7 +129,7 @@ A. Ergänzungsleistungen
 nach Art. 14 ELG ist beschränkt auf eine wirtschaftliche und zweckmäs- Behinderungskosten
 sige Leistungserbringung.
 
-1. 1. 21 - 111
+1. 7. 22 - 117
 
 3
 
@@ -218,7 +218,7 @@ Spital leben, wird ein Fehlbetrag in der Bedarfsrechnung, welcher durch
 die jährliche Ergänzungsleistung nicht gedeckt wird, bis zum Höchstbetrag der Beihilfe gedeckt.
 § 17 a.33
 
-1. 1. 21 - 111
+1. 7. 22 - 117
 
 5
 
@@ -302,7 +302,7 @@ b. mindestens jährlich der gesamte Bestand der berechtigten Personen.
 einheitlichen Form verlangen. Die zuständige Direktion des Regierungsrates regelt die Einzelheiten. Sie hört vorgängig die Gemeinden, den
 Fachverband für Zusatzleistungen und die SVA an.
 
-1. 1. 21 - 111
+1. 7. 22 - 117
 
 7
 
@@ -388,7 +388,7 @@ Verwaltungskosten nach Art. 24 ELG aus.25
 Bundesbeitrages an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG.
 Der Regierungsrat regelt die Einzelheiten.35
 
-1. 1. 21 - 111
+1. 7. 22 - 117
 
 9
 
@@ -398,12 +398,13 @@ Kantons
 
 Zusatzleistungsgesetz (ZLG)
 
-§ 34.36 1 Der Kanton leistet den Gemeinden einen Kostenanteil
-von 50% an die von ihnen ausbezahlten Zusatzleistungen.
-2 Der Kanton kürzt oder verweigert den Kostenanteil für Zusatzleistungen, die vorschriftswidrig ausbezahlt oder gegenüber dem Kanton nicht richtig abgerechnet wurden.
+§ 34.37 1 Der Kanton leistet den Gemeinden einen Kostenanteil von
+70% an den anrechenbaren Teil der von ihnen ausbezahlten Zusatzleistungen. Anrechenbar sind höchstens 125% der durchschnittlichen
+Bruttokosten pro Kopf der Gesamtbevölkerung.
+2 Der Kanton kürzt oder verweigert den Kostenanteil für Zusatzleistungen, die vorschriftswidrig ausbezahlt oder gegenüber dem Kanton nicht richtig abgerechnet wurden.38
 3 Erfolgt der Vollzug oder die Abrechnung gegenüber dem Kanton
 nicht fristgerecht, kann der Kanton den Kostenanteil bis zur Behebung
-der Mängel zurückbehalten und nach erfolgloser Mahnung verweigern.
+der Mängel zurückbehalten und nach erfolgloser Mahnung verweigern.38
 § 35.27
 § 36.12
 
@@ -432,19 +433,17 @@ Strafanzeige
 Direktion des Regierungsrates.
 2 Diese entscheidet über die Erstattung einer Strafanzeige, nötigenfalls nach Durchführung einer Untersuchung.
 
-Zuständigkeit
-und Verfolgungsverjährung bei
-Übertretungen
-
-§ 40. 1 Zur Verfolgung und Beurteilung der Übertretungen nach
-den Vorschriften des Bundes und dieses Gesetzes sind die Statthalterämter zuständig.28
-2 Die Verfolgung von Übertretungen im Sinne von § 38 Abs. 1 und 2
-verjährt in einem Jahr.
 10
 
 Zusatzleistungsgesetz (ZLG)
 
 831.3
+
+§ 40. 1 Zur Verfolgung und Beurteilung der Übertretungen nach Zuständigkeit
+den Vorschriften des Bundes und dieses Gesetzes sind die Statthalter- und Verfolgungsämter zuständig.28
+verjährung bei
+2 Die Verfolgung von Übertretungen im Sinne von § 38 Abs. 1 und 2 Übertretungen
+verjährt in einem Jahr.
 
 Neunter Abschnitt: Übergangs- und Schlussbestimmungen
 § 41. Die zuständige Direktion des Regierungsrates erlässt die er- Kantonale
@@ -472,18 +471,18 @@ solange ihre persönlichen oder wirtschaftlichen Verhältnisse zu keiner
 § 44. Durch dieses Gesetz werden das Gesetz über die Zusatzleis- Aufhebung
 tungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenver- früherer Erlasse
 sicherung vom 1. Juni 1969 sowie die darauf beruhenden Vollziehungsvorschriften aufgehoben.
-§ 45. Dieses Gesetz tritt, sofern die Stimmberechtigten es anneh- Inkrafttreten
-men, nach dem Kantonsratsbeschluss über die Erwahrung am Tage nach
-der amtlichen Veröffentlichung der Genehmigung der die Ergänzungsleistungen betreffenden Vorschriften durch den Bund11 mit Wirkung ab
-1. Januar 1971 in Kraft.
-
-1. 1. 21 - 111
+1. 7. 22 - 117
 
 11
 
 831.3
+Inkrafttreten
 
 Zusatzleistungsgesetz (ZLG)
+
+§ 45. Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach dem Kantonsratsbeschluss über die Erwahrung am Tage nach
+der amtlichen Veröffentlichung der Genehmigung der die Ergänzungsleistungen betreffenden Vorschriften durch den Bund11 mit Wirkung ab
+1. Januar 1971 in Kraft.
 
 Übergangsbestimmungen zur Änderung vom 8. Januar 2007
 (OS 62, 350)
@@ -507,13 +506,6 @@ LS 832.01.
 6 SR 830.11.
 7 SR 831.3.
 8 SR 831.30.
-9 SR 0.142.112.681.
-10 SR 0.632.31.
-11 Vom Eidgenössischen Departement des Innern genehmigt.
-12 Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
-seit 1. Januar 1991 (OS 51, 350).
-13 Aufgehoben durch G über das Sozialversicherungsgericht vom 7. März 1993
-(OS 52, 420). In Kraft seit 1. Januar 1995 (OS 53, 34).
 2
 
 12
@@ -522,9 +514,16 @@ Zusatzleistungsgesetz (ZLG)
 
 831.3
 
-14
+9
 
-Eingefügt durch G vom 7. Juli 2003 (OS 58, 239). In Kraft seit 1. Januar 2004
+SR 0.142.112.681.
+SR 0.632.31.
+11 Vom Eidgenössischen Departement des Innern genehmigt.
+12 Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
+seit 1. Januar 1991 (OS 51, 350).
+13 Aufgehoben durch G über das Sozialversicherungsgericht vom 7. März 1993
+(OS 52, 420). In Kraft seit 1. Januar 1995 (OS 53, 34).
+14 Eingefügt durch G vom 7. Juli 2003 (OS 58, 239). In Kraft seit 1. Januar 2004
 (OS 58, 267).
 15 Fassung gemäss G vom 7. Juli 2003 (OS 58, 239). In Kraft seit 1. Januar 2004
 (OS 58, 267).
@@ -556,7 +555,18 @@ und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessg
 seit 1. Januar 2011.
 29 Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
 918). In Kraft seit 1. Januar 2011.
-30 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+10
+
+1. 7. 22 - 117
+
+13
+
+831.3
+30
+
+Zusatzleistungsgesetz (ZLG)
+
+Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 31 Eingefügt durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In Kraft
 seit 1. Januar 2014.
@@ -564,20 +574,15 @@ seit 1. Januar 2014.
 seit 1. Januar 2014.
 33 Aufgehoben durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In
 Kraft seit 1. Januar 2014.
-1. 1. 21 - 111
-
-13
-
-831.3
-34
-
-Zusatzleistungsgesetz (ZLG)
-
-Eingefügt durch G vom 3. April 2017 (OS 72, 433; ABl 2016-07-08). In Kraft
+34 Eingefügt durch G vom 3. April 2017 (OS 72, 433; ABl 2016-07-08). In Kraft
 seit 1. Januar 2018.
 35 Eingefügt durch G vom 14. September 2020 (OS 75, 536; ABl 2020-04-09). In
 Kraft seit 1. Januar 2021.
 36 Fassung gemäss G vom 14. September 2020 (OS 75, 536; ABl 2020-04-09). In
 Kraft seit 1. Januar 2021.
+37 Fassung gemäss G vom 28. Oktober 2019 (OS 76, 226; ABl 2019-05-03). In
+Kraft seit 1. Januar 2022.
+38 Fassung gemäss Berichtigung vom 25. Mai 2022 (OS 77, 246). In Kraft seit
+1. Januar 2022.
 
 14
