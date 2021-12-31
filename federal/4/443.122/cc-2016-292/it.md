@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Ordinanza del DFI del 21 aprile 2016 sulla promozione della presenza internazionale della cinematografia svizzera e sulle misure compensative MEDIA (OPICin)"
 short: "OPICin"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-292-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-292-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulla promozione della presenza internazionale <br>della ci
 
 (OPICin)
 
-del 21 aprile 2016 (Stato 1° gennaio 2021)
+del 21 aprile 2016 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -437,20 +437,21 @@ Sono computabili le spese previste per lo sviluppo del progetto, dalla presentaz
 
 Alla promozione di progetti singoli nel quadro della misura compensativa MEDIA «Sviluppo di opere audiovisive con un potenziale europeo» si applicano i seguenti importi massimi:
 
-- a. per i film d’animazione: 66 000 franchi;
-- b.[^40] per i documentari: 28 000 franchi;
+- a. per i film d’animazione: 60 000 franchi;
+- b. per i documentari: 33 000 franchi;
 - c.
   per i film di fiction:
   - 1. con un preventivo di produzione fino a 1,65 milioni di franchi: 33 000 franchi,
-  - 2. con un preventivo di produzione superiore a 1,65 milioni di franchi: 55 000 franchi.
+  - 2. con un preventivo di produzione superiore a 1,65 milioni di franchi: 55 000 franchi;
+- d. per le serie: 60 000 franchi.[^40]
 
 ###### Art. 35 Modalità di versamento
 
-<sup>1</sup> La prima rata è versata quando è garantita la realizzazione dell’opera ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento.
+<sup>1</sup> La prima rata è versata quando è garantita la realizzazione dell’opera ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 70 per cento.[^41]
 
 <sup>2</sup> La seconda rata è versata dopo che sono stati presentati il conteggio e un breve rapporto sullo stato dei lavori del progetto e sul loro seguito.
 
-<sup>3</sup> Se il conteggio del progetto non è allestito entro 18 mesi dal versamento della prima rata, deve essere presentato spontaneamente un rapporto intermedio corredato di un conteggio intermedio. Una proroga di sei mesi è possibile in casi motivati.[^41]
+<sup>3</sup> Se il conteggio del progetto non è allestito entro 18 mesi dal versamento della prima rata, deve essere presentato spontaneamente un rapporto intermedio corredato di un conteggio intermedio. Una proroga di sei mesi è possibile in casi motivati.[^42]
 
 ## Sezione 3: Sviluppo di opere audiovisive con un potenziale europeo: promozione di pacchetti di progetti
 
@@ -473,13 +474,13 @@ Può presentare una domanda di aiuto finanziario della promozione cinematografic
 
 <sup>2</sup> I progetti devono poter essere riconosciuti presumibilmente come film svizzeri o coproduzioni svizzere con l’estero.
 
-<sup>3</sup> La maggioranza dei progetti deve essere ideata e sviluppata con una o più società di produzione di Paesi che hanno ratificato la Convenzione europea del 2 ottobre 1992[^42] sulla coproduzione cinematografica o la Convenzione del Consiglio d’Europa del 30 gennaio 2017[^43] sulla coproduzione cinematografica.[^44]
+<sup>3</sup> La maggioranza dei progetti deve essere ideata e sviluppata con una o più società di produzione di Paesi che hanno ratificato la Convenzione europea del 2 ottobre 1992[^43] sulla coproduzione cinematografica o la Convenzione del Consiglio d’Europa del 30 gennaio 2017[^44] sulla coproduzione cinematografica.[^45]
 
 ###### Art. 38 Progetti che possono beneficiare di un sostegno
 
 I progetti che compongono il pacchetto devono soddisfare i criteri per beneficiare di un sostegno di cui all’articolo 30.
 
-###### Art. 39[^45] Spese computabili
+###### Art. 39[^46] Spese computabili
 
 Sono computabili le spese presumibili per lo sviluppo del progetto, dalla presentazione della domanda fino all’inizio delle riprese, per le voci di preventivo di cui all’articolo 32.
 
@@ -494,7 +495,7 @@ Sono computabili le spese presumibili per lo sviluppo del progetto, dalla presen
 | Qualità dell’approccio seguito nello sviluppo del pacchetto di progetti a livello europeo e internazionale e capacità innovativa della società di produzione | 30 |
 | Qualità del contenuto del pacchetto di progetti, coerenza della strategia di sviluppo | 15 |
 | Potenziale di commercializzazione a livello europeo e internazionale e qualità della strategia di diffusione e di marketing | 35 |
-| Fattibilità del pacchetto nonché qualità e dimensione europea della strategia di finanziamento | 20. [^46] |
+| Fattibilità del pacchetto nonché qualità e dimensione europea della strategia di finanziamento | 20. [^47] |
 
 <sup>3</sup> Possono beneficiare di un sostegno i progetti che raggiungono almeno 70 punti.
 
@@ -512,15 +513,15 @@ Gli aiuti finanziari previsti per il pacchetto o i progetti che lo compongono no
 
 ###### Art. 43 Modalità di versamento
 
-<sup>1</sup> La prima rata è versata quando è garantita la realizzazione di tutti i progetti ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento.
+<sup>1</sup> La prima rata è versata quando è garantita la realizzazione di tutti i progetti ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 65 per cento.[^48]
 
-<sup>2</sup> Una seconda rata pari al massimo al 30 per cento del contributo può essere versata al più presto dopo 12 mesi se in base a un rapporto intermedio corredato di conteggio intermedio è dimostrata l’imminenza delle spese corrispondenti.
+<sup>2</sup> Una seconda rata può essere versata al più presto dopo 12 mesi se in base a un rapporto intermedio corredato di conteggio intermedio è dimostrata l’imminenza delle spese corrispondenti. Essa ammonta al massimo al 25 per cento.[^49]
 
-<sup>3</sup> Se per il pacchetto non è allestito il conteggio entro 30 mesi dal versamento della prima rata, deve essere presentato spontaneamente un rapporto intermedio corredato di conteggio intermedio. Una proroga di sei mesi è possibile in casi motivati.[^47]
+<sup>3</sup> Se per il pacchetto non è allestito il conteggio entro 30 mesi dal versamento della prima rata, deve essere presentato spontaneamente un rapporto intermedio corredato di conteggio intermedio. Una proroga di sei mesi è possibile in casi motivati.[^50]
 
 <sup>4</sup> Se non tutti i progetti del pacchetto possono essere sviluppati come indicato nella domanda di versamento, è necessario informarne senza indugio l’UFC.
 
-<sup>5</sup> L’ultima rata è versata una volta presentato il conteggio dell’intero pacchetto. Il conteggio deve essere esaminato da una persona o una società fiduciaria abilitata secondo la legge del 16 dicembre 2005[^48] sui revisori.
+<sup>5</sup> L’ultima rata è versata una volta presentato il conteggio dell’intero pacchetto. Il conteggio deve essere esaminato da una persona o una società fiduciaria abilitata secondo la legge del 16 dicembre 2005[^51] sui revisori.
 
 ## Sezione 4: Aiuti finanziari della promozione cinematografica selettiva per la distribuzione in Svizzera di film europei
 
@@ -537,7 +538,7 @@ Possono essere concessi aiuti finanziari per lungometraggi di fiction, lungometr
 - a. realizzati in misura preponderante da una società di produzione di un Paese partecipante a MEDIA;
 - b. alla cui realizzazione ha partecipato in misura significativa personale artistico e tecnico proveniente da Paesi partecipanti a MEDIA;
 - c. ultimati nei tre anni civili precedenti la presentazione della domanda;
-- d.[^49] dei quali è possibile dimostrare che sono stati venduti per essere proiettati nelle sale cinematografiche di almeno sei Paesi partecipanti a MEDIA, tra cui almeno due Paesi a media o alta capacità di produzione come la Francia, la Germania, la Gran Bretagna, l’Italia, la Spagna, l’Austria, il Belgio, la Polonia o i Paesi Bassi, e almeno due Paesi a bassa capacità di produzione; e
+- d.[^52] dei quali è possibile dimostrare che sono stati venduti per essere proiettati nelle sale cinematografiche di almeno sei Paesi partecipanti a MEDIA, tra cui almeno due Paesi a media o alta capacità di produzione come la Francia, la Germania, la Gran Bretagna, l’Italia, la Spagna, l’Austria, il Belgio, la Polonia o i Paesi Bassi, e almeno due Paesi a bassa capacità di produzione; e
 - e. per i quali un sostegno alla distribuzione secondo la presente ordinanza è stato respinto non più di una volta.
 
 <sup>2</sup> La quota di personale di cui al capoverso 1 lettera b è considerata significativa se è raggiunta oltre la metà dei punti possibili in base alla tabella seguente:
@@ -561,14 +562,14 @@ Possono essere concessi aiuti finanziari per lungometraggi di fiction, lungometr
 
 Non sono concessi aiuti finanziari per:
 
-- a.[^50] film svizzeri e film riconosciuti come coproduzioni svizzere con l’estero con regia svizzera;
-- b.[^51] film di Paesi partecipanti a MEDIA le cui spese di realizzazione sono superiori a 16 milioni di franchi;
+- a.[^53] film svizzeri e film riconosciuti come coproduzioni svizzere con l’estero con regia svizzera;
+- b.[^54] film di Paesi partecipanti a MEDIA le cui spese di realizzazione sono superiori a 16 milioni di franchi;
 - c. film la cui uscita nei cinema in Svizzera risale a oltre due mesi prima della presentazione della domanda o è prevista soltanto dopo il termine di presentazione successivo;
 - d. riprese dal vivo o registrazioni di eventi culturali, quali opere liriche o concerti;
 - e. film realizzati su ordinazione o a scopo pubblicitario, film con una finalità essenzialmente didattica, film che ledono la dignità umana, sono discriminanti, esaltano o minimizzano la violenza o hanno un carattere pornografico (art. 16 LCin);
-- f.[^52] film per i quali gli accrediti della promozione alla distribuzione legata al successo secondo la presente ordinanza sono stati reinvestiti nell’attività di promozione o nell’acquisto di copie, tranne nel caso in cui si tratti di reinvestimenti sotto forma di garanzie minime o di contributi alla coproduzione;
-- g.[^53] *...*
-- h.[^54] film la cui distribuzione è stata sostenuta tramite il fondo di sostegno al cinema del Consiglio d’Europa «EURIMAGES»[^55] se la quota di finanziamento della Confederazione e la quota di finanziamento del fondo di sostegno al cinema «EURIMAGES» sono superiori al 50 per cento delle spese di distribuzione;
+- f.[^55] film per i quali gli accrediti della promozione alla distribuzione legata al successo secondo la presente ordinanza sono stati reinvestiti nell’attività di promozione o nell’acquisto di copie, tranne nel caso in cui si tratti di reinvestimenti sotto forma di garanzie minime o di contributi alla coproduzione;
+- g.[^56] *...*
+- h.[^57] film la cui distribuzione è stata sostenuta tramite il fondo di sostegno al cinema del Consiglio d’Europa «EURIMAGES»[^58] se la quota di finanziamento della Confederazione e la quota di finanziamento del fondo di sostegno al cinema «EURIMAGES» sono superiori al 50 per cento delle spese di distribuzione;
 - i. film ai quali è stata negata due volte una promozione della distribuzione ai sensi della presente ordinanza.
 
 ###### Art. 46 Spese computabili
@@ -578,10 +579,10 @@ Sono computabili le spese delle seguenti voci di preventivo:
 - a. materiale promozionale;
 - b. acquisto di superfici pubblicitarie;
 - c. altre spese promozionali;
-- d.[^56] costi per il materiale come copie, Digital Cinema Package (DCP) e codifica;
-- e.[^57] doppiaggio, sottotitolazione e audiodescrizione.
+- d.[^59] costi per il materiale come copie, Digital Cinema Package (DCP) e codifica;
+- e.[^60] doppiaggio, sottotitolazione e audiodescrizione.
 
-###### Art. 47[^58] Criteri di promozione e loro ponderazione
+###### Art. 47[^61] Criteri di promozione e loro ponderazione
 
 <sup>1</sup>
 
@@ -615,17 +616,17 @@ I film sono suddivisi nelle categorie seguenti in base alle loro spese di realiz
 | 15–24 | 25 000 |
 | 25–39 | 30 000 |
 | 40–60 | 40 000 |
-| 60–99 | 60 000. [^59] |
+| 60–99 | 60 000. [^62] |
 
 <sup>3</sup> Per ogni cinema è conteggiato un solo schermo.
 
-<sup>4</sup> Il film deve vantare almeno quattro proiezioni per settimana e schermo. Sono considerate unicamente le proiezioni a tariffa ordinaria nei cinema registrati.[^60]
+<sup>4</sup> Il film deve vantare almeno quattro proiezioni per settimana e schermo. Sono considerate unicamente le proiezioni a tariffa ordinaria nei cinema registrati.[^63]
 
 <sup>5</sup> Determinante per il calcolo del contributo è il numero di schermi nella settimana in cui il film è proiettato sul maggior numero di schermi. In caso di uscita in diverse regioni linguistiche della Svizzera nell’arco di 12 mesi, sono prese in considerazione separatamente per regione le settimane in cui il film è stato proiettato sul maggior numero di schermi e in seguito addizionate.
 
 ###### Art. 49 Modalità di versamento
 
-<sup>1</sup> La prima rata è versata una volta confermata l’uscita del film nei cinema, a condizione che sia stata fornita la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento.[^61]
+<sup>1</sup> La prima rata è versata una volta confermata l’uscita del film nei cinema, a condizione che sia stata fornita la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento.[^64]
 
 <sup>2</sup> Se l’uscita nei cinema è rimandata a una data posteriore al successivo termine di presentazione, l’aiuto finanziario previsto decade. È possibile presentare una nuova domanda entro il termine di presentazione successivo.
 
@@ -633,7 +634,7 @@ I film sono suddivisi nelle categorie seguenti in base alle loro spese di realiz
 
 ## Sezione 5: Aiuti finanziari della promozione legata al successo per la distribuzione in Svizzera di film europei
 
-###### Art. 50[^62] Requisiti posti alla società richiedente
+###### Art. 50[^65] Requisiti posti alla società richiedente
 
 Può presentare una domanda di aiuto finanziario della promozione della distribuzione legata al successo di film europei in Svizzera qualsiasi società di distribuzione svizzera iscritta nel registro dei distributori che può provare di detenere i diritti cinematografici per la Svizzera per il corrispondente periodo di commercializzazione.
 
@@ -651,11 +652,11 @@ Sono ammessi alla promozione della distribuzione legata al successo i lungometra
 
 <sup>3</sup>
 
-Non sono ammessi alla promozione della distribuzione legata al successo:[^63]
+Non sono ammessi alla promozione della distribuzione legata al successo:[^66]
 
 - a. riprese dal vivo e registrazioni di eventi culturali, quali opere liriche o concerti;
 - b. film realizzati su ordinazione o a scopo pubblicitario, film con una finalità essenzialmente didattica, film che ledono la dignità umana, sono discriminanti, esaltano o minimizzano la violenza o hanno un carattere pornografico (art. 16 LCin);
-- c.[^64] film svizzeri e film riconosciuti come coproduzioni svizzere con l’estero con regia svizzera.
+- c.[^67] film svizzeri e film riconosciuti come coproduzioni svizzere con l’estero con regia svizzera.
 
 ###### Art. 52 Calcolo degli accrediti
 
@@ -669,9 +670,9 @@ Non sono ammessi alla promozione della distribuzione legata al successo:[^63]
 
 | Paese di provenienza | Importo di base per entrata (in franchi) | 1–25 000 entrate (150 % dell’importo di base, in franchi) | 25 001–100 000 entrate (100 % dell’importo di base, in franchi) | 100 001–200 000 entrate (35 % dell’importo di base, in franchi) |
 |---|---|---|---|---|
-| Francia, Gran Bretagna | 0,40 | 0,60 | 0,40 | 0,14 |
-| Germania, Italia, Spagna | 0,55 | 0,82 | 0,55 | 0,20 |
-| Altri Paesi partecipanti a MEDIA | 0,80 | 1,20 | 0,80 | 0,28. [^65] |
+| Francia, Gran Bretagna | 0,50 | 0,75 | 0,50 | 0,17 |
+| Germania, Italia, Spagna | 0,65 | 0,98 | 0,65 | 0,22 |
+| Altri Paesi partecipanti a MEDIA | 0,90 | 1,35 | 0,90 | 0,31. [^68] |
 
 <sup>5</sup> Se l’importo complessivo di tutti gli accrediti di un anno civile eccede i mezzi a disposizione, gli accrediti sono ridotti proporzionalmente.
 
@@ -689,7 +690,7 @@ Gli accrediti della promozione della distribuzione legata al successo secondo la
 - b. in opzioni sui diritti cinematografici o nell’acquisto dei diritti cinematografici di film esteri di Paesi partecipanti a MEDIA (garanzie minime);
 - c. nelle spese di promozione di film esteri di Paesi partecipanti a MEDIA.
 
-<sup>2</sup> È escluso il reinvestimento nella promozione di film la cui distribuzione è sostenuta dall’UFC mediante la promozione selettiva della distribuzione secondo la presente ordinanza o secondo gli articoli 7 capoverso 2 lettera e o 14*a* lettere a e b OPCin[^66].[^67]
+<sup>2</sup> È escluso il reinvestimento nella promozione di film la cui distribuzione è sostenuta dall’UFC mediante la promozione selettiva della distribuzione secondo la presente ordinanza o secondo gli articoli 7 capoverso 2 lettera e o 14*a* lettere a e b OPCin[^69].[^70]
 
 <sup>3</sup>
 
@@ -698,13 +699,13 @@ Sono computabili per il reinvestimento:
 - a. le spese superiori a 5000 franchi pagate dopo che è decorso l’anno civile determinante per il calcolo dell’accredito; e
 - b. gli impegni superiori a 5000 franchi assunti dopo che è decorso l’anno civile determinante per il calcolo dell’accredito.
 
-<sup>4</sup> L’accredito deve essere reinvestito entro il termine di 12 mesi indicato nella comunicazione dell’importo dell’accredito.[^68]
+<sup>4</sup> L’accredito deve essere reinvestito entro il termine di 12 mesi indicato nella comunicazione dell’importo dell’accredito.[^71]
 
-###### Art. 54[^69] Quota ammessa del reinvestimento alle spese computabili
+###### Art. 54[^72] Quota ammessa del reinvestimento alle spese computabili
 
 Il reinvestimento degli accrediti non può superare il 60 per cento delle spese computabili.
 
-###### Art. 55[^70] Modalità di versamento e decadenza dell’accredito
+###### Art. 55[^73] Modalità di versamento e decadenza dell’accredito
 
 <sup>1</sup> Se la domanda di reinvestimento non perviene all’UFC entro il termine di reinvestimento, l’accredito decade.
 
@@ -726,8 +727,8 @@ Può presentare una domanda di aiuto finanziario per progetti di formazione cont
 
 Possono essere concessi aiuti finanziari per:
 
-- a.[^71] progetti di formazione continua che contribuiscono a far sì che i cineasti partecipanti perseguano nel loro lavoro un approccio europeo o internazionale;
-- b.[^72]
+- a.[^74] progetti di formazione continua che contribuiscono a far sì che i cineasti partecipanti perseguano nel loro lavoro un approccio europeo o internazionale;
+- b.[^75]
   progetti di formazione continua nei settori seguenti:
   - 1. sviluppo del pubblico, stesura di sceneggiature, forme narrative innovative, marketing, distribuzione, diffusione e commercializzazione,
   - 2. gestione finanziaria ed economica con un accento particolare sull’«agevolazione dell’accesso ai finanziamenti»,
@@ -750,7 +751,7 @@ Possono essere concessi aiuti finanziari per:
 
 ###### Art. 58 Requisiti particolari in caso di cumulo di strumenti di promozione
 
-Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti finanziari dell’UFC secondo l’OPCin[^73], oltre al preventivo e al piano finanziario per il progetto oggetto di una domanda secondo la presente ordinanza devono essere presentati un preventivo e un piano finanziario globali.
+Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti finanziari dell’UFC secondo l’OPCin[^76], oltre al preventivo e al piano finanziario per il progetto oggetto di una domanda secondo la presente ordinanza devono essere presentati un preventivo e un piano finanziario globali.
 
 ###### Art. 59 Spese computabili
 
@@ -765,7 +766,7 @@ Sono computabili le spese seguenti:
 
 <sup>2</sup> Per ogni progetto oggetto di una domanda di aiuto finanziario deve essere presentato un preventivo separato.
 
-###### Art. 60[^74] Criteri di promozione e loro ponderazione
+###### Art. 60[^77] Criteri di promozione e loro ponderazione
 
 <sup>1</sup> Nella domanda devono essere menzionati i singoli criteri di promozione e fornite indicazioni in merito.
 
@@ -788,9 +789,9 @@ Sono computabili le spese seguenti:
 
 <sup>2</sup> Complessivamente la quota della Confederazione non può superare l’80 per cento delle spese computabili.
 
-###### Art. 62[^75] Modalità di versamento
+###### Art. 62[^78] Modalità di versamento
 
-<sup>1</sup> La prima rata è versata quando è garantita l’esecuzione del progetto ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento; per i progetti che durano più di un anno, il 60 per cento deve essere ripartito in diverse rate in base alle necessità di finanziamento.
+<sup>1</sup> La prima rata è versata quando è garantita la realizzazione del progetto ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 70 per cento; per i progetti che durano più di un anno, il 70 per cento deve essere ripartito in diverse rate in base alle necessità di finanziamento.[^79]
 
 <sup>2</sup> L’ultima rata è versata dopo che sono stati presentati il conteggio e il rapporto finale.
 
@@ -803,7 +804,7 @@ Può presentare una domanda di aiuto finanziario per un accesso agevolato al mer
 - a. detenuta in maggioranza da persone domiciliate in Svizzera; e
 - b. i cui quadri dirigenti sono domiciliati in Svizzera.
 
-###### Art. 64[^76] Progetti e misure che possono beneficiare di un sostegno
+###### Art. 64[^80] Progetti e misure che possono beneficiare di un sostegno
 
 <sup>1</sup>
 
@@ -823,13 +824,13 @@ Non possono essere concessi aiuti finanziari per:
 
 ###### Art. 65 Requisiti particolari in caso di cumulo di strumenti di promozione
 
-Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti finanziari dell’UFC secondo l’OPCin[^77], oltre al preventivo e al piano finanziario per il progetto oggetto di una domanda secondo la presente ordinanza devono essere presentati un preventivo e un piano finanziario globali.
+Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti finanziari dell’UFC secondo l’OPCin[^81], oltre al preventivo e al piano finanziario per il progetto oggetto di una domanda secondo la presente ordinanza devono essere presentati un preventivo e un piano finanziario globali.
 
 ###### Art. 66 Spese computabili
 
 <sup>1</sup>
 
-Sono computabili le spese seguenti:[^78]
+Sono computabili le spese seguenti:[^82]
 
 - a. fino al 40 per cento delle spese complessive per il personale del progetto;
 - b. spese per il conferimento di mandati a terzi;
@@ -837,7 +838,7 @@ Sono computabili le spese seguenti:[^78]
 
 <sup>2</sup> Per ogni progetto oggetto di una domanda di aiuto finanziario deve essere presentato un preventivo separato.
 
-###### Art. 67[^79] Criteri di promozione e loro ponderazione
+###### Art. 67[^83] Criteri di promozione e loro ponderazione
 
 <sup>1</sup> Nella domanda devono essere menzionati i singoli criteri di promozione e fornite indicazioni in merito.
 
@@ -872,9 +873,9 @@ Sono computabili le spese seguenti:[^78]
 
 L’aiuto finanziario non può superare il 60 per cento delle spese computabili.
 
-###### Art. 69[^80] Modalità di versamento
+###### Art. 69[^84] Modalità di versamento
 
-<sup>1</sup> La prima rata è versata quando è garantita l’esecuzione del progetto ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento; per i progetti che durano più di un anno, il 60 per cento deve essere ripartito in diverse rate in base alle necessità di finanziamento.
+<sup>1</sup> La prima rata è versata quando è garantita la realizzazione del progetto ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 70 per cento; per i progetti che durano più di un anno, il 70 per cento deve essere ripartito in diverse rate in base alle necessità di finanziamento.[^85]
 
 <sup>2</sup> L’ultima rata è versata dopo che sono stati presentati il conteggio e un rapporto finale.
 
@@ -887,13 +888,13 @@ Può presentare una domanda di aiuto finanziario per il sostegno della programma
 - a. detenuta in maggioranza da persone domiciliate in Svizzera; e
 - b. i cui quadri dirigenti sono domiciliati in Svizzera.
 
-###### Art. 71[^81] Misure e progetti che possono beneficiare di un sostegno
+###### Art. 71[^86] Misure e progetti che possono beneficiare di un sostegno
 
 <sup>1</sup>
 
 Possono essere concessi aiuti finanziari per festival cinematografici la cui programmazione soddisfa i requisiti seguenti:
 
-- a. almeno il 70 per cento dei film menzionati nel catalogo del programma o almeno 100 lungometraggi o 400 cortometraggi provengono da Paesi partecipanti a MEDIA o dalla Svizzera;
+- a.[^87] almeno il 50 per cento dei film menzionati nel catalogo del programma o almeno 100 lungometraggi o 400 cortometraggi provengono da Paesi partecipanti a MEDIA o dalla Svizzera;
 - b. al massimo il 50 per cento dei film di cui alla lettera a è stato realizzato in misura preponderante da una società di produzione svizzera;
 - c. i film presentati al pubblico provengono da almeno 14 Paesi partecipanti a MEDIA e dalla Svizzera.
 
@@ -906,7 +907,7 @@ Non possono essere concessi aiuti finanziari per festival:
 
 ###### Art. 72 Requisiti particolari in caso di cumulo di strumenti di promozione
 
-Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti finanziari dell’UFC secondo l’OPCin[^82], oltre al preventivo e al piano finanziario per il progetto oggetto di una domanda secondo la presente ordinanza devono essere presentati un preventivo e un piano finanziario globali.
+Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti finanziari dell’UFC secondo l’OPCin[^88], oltre al preventivo e al piano finanziario per il progetto oggetto di una domanda secondo la presente ordinanza devono essere presentati un preventivo e un piano finanziario globali.
 
 ###### Art. 73 Spese computabili
 
@@ -941,7 +942,7 @@ Non sono computabili:
 
 <sup>4</sup> Per ogni progetto oggetto di una domanda di aiuto finanziario deve essere presentato un preventivo separato.
 
-###### Art. 74[^83] Criteri di promozione e loro ponderazione
+###### Art. 74[^89] Criteri di promozione e loro ponderazione
 
 <sup>1</sup> Nella domanda devono essere menzionati i singoli criteri di promozione e fornite indicazioni in merito.
 
@@ -958,7 +959,7 @@ Non sono computabili:
 
 <sup>4</sup> Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili alla scadenza del termine di presentazione, sono sostenuti i progetti con il punteggio più elevato.
 
-###### Art. 75[^84] Calcolo dell’aiuto finanziario
+###### Art. 75[^90] Calcolo dell’aiuto finanziario
 
 <sup>1</sup> L’aiuto finanziario non può superare il 60 per cento delle spese computabili. Per singola edizione di un festival si applicano gli importi massimi seguenti:
 
@@ -984,11 +985,11 @@ Non sono computabili:
 
 ###### Art. 76 Modalità di versamento
 
-<sup>1</sup> La prima rata è versata quando è garantita la realizzazione del progetto ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento.
+<sup>1</sup> La prima rata è versata quando è garantita la realizzazione del progetto ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 70 per cento.[^91]
 
 <sup>2</sup> La seconda rata è versata dopo che sono stati presentati il conteggio e il rapporto finale.
 
-## Sezione 9:[^85] Promozione della collaborazione europea nell’ambito della mediazione cinematografica
+## Sezione 9:[^92] Promozione della collaborazione europea nell’ambito della mediazione cinematografica
 
 ###### Art. 76a Requisiti posti all’organizzazione richiedente
 
@@ -1031,7 +1032,7 @@ Non sono concessi aiuti finanziari per:
 
 ###### Art. 76c Requisiti particolari in caso di cumulo di strumenti di promozione
 
-Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti finanziari dell’UFC secondo la presente ordinanza o secondo l’OPCin[^86], oltre al preventivo e al piano finanziario per il progetto oggetto di una domanda secondo la presente ordinanza devono essere presentati un preventivo e un piano finanziario globali.
+Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti finanziari dell’UFC secondo la presente ordinanza o secondo l’OPCin[^93], oltre al preventivo e al piano finanziario per il progetto oggetto di una domanda secondo la presente ordinanza devono essere presentati un preventivo e un piano finanziario globali.
 
 ###### Art. 76d Spese computabili
 
@@ -1070,19 +1071,19 @@ Sono computabili le spese seguenti:
 
 ###### Art. 76g Modalità di versamento
 
-<sup>1</sup> La prima rata è versata quando è garantita l’esecuzione del progetto, segnatamente quando è confermato un eventuale finanziamento da parte del programma di sostegno al cinema MEDIA dell’Unione europea ed è fornita la prova del finanziamento residuo. La prima rata ammonta al massimo al 60 per cento; per i progetti che durano più di due anni, il 60 per cento deve essere ripartito in diverse rate in base alle necessità di finanziamento.
+<sup>1</sup> La prima rata è versata quando è garantita la realizzazione del progetto, segnatamente quando è confermato un eventuale finanziamento da parte del programma di sostegno al cinema MEDIA dell’Unione europea ed è fornita la prova del finanziamento residuo. Essa ammonta al massimo al 70 per cento; per i progetti che durano più di due anni, il 70 per cento deve essere ripartito in diverse rate in base alle necessità di finanziamento.[^94]
 
 <sup>2</sup> L’ultima rata è versata dopo che sono stati presentati il conteggio e il rapporto finale.
 
 # Capitolo 4: Disposizioni finali
 
-###### Art. 77[^87] Disposizione transitoria
+###### Art. 77[^95] Disposizione transitoria
 
 Il calcolo degli accrediti della promozione della distribuzione legata al successo (art. 52 cpv. 4) per l’anno civile 2018 è svolto secondo le aliquote di cui alla legge anteriore.
 
-###### Art. 77a[^88] Disposizioni transitorie della modifica del 18 novembre 2020<br>(Sostegno alla distribuzione in relazione alla COVID-19)
+###### Art. 77a[^96] Disposizioni transitorie della modifica del 18 novembre 2020<br>(Sostegno alla distribuzione in relazione alla COVID-19)
 
-<sup>1</sup> Se una domanda di promozione cinematografica selettiva per la distribuzione di film europei secondo gli articoli 44–49 è presentata nel 2021, l’aiuto finanziario può ammontare al massimo al 70 per cento delle spese computabili (art. 48 cpv. 1).
+<sup>1</sup> Se una domanda di promozione cinematografica selettiva per la distribuzione di film europei secondo gli articoli 44–49 è presentata nel 2021 o nel 2022, in deroga all’articolo 48 capoverso 1 l’aiuto finanziario può ammontare al massimo al 70 per cento delle spese computabili.[^97]
 
 <sup>2</sup> Per gli anni civili 2020 e 2021 gli accrediti della promozione cinematografica legata al successo per la distribuzione di film europei sono calcolati sulla base delle entrate effettive registrate (art. 52).
 
@@ -1090,15 +1091,19 @@ Il calcolo degli accrediti della promozione della distribuzione legata al succes
 
 <sup>4</sup> Se gli accrediti di cui ai capoversi 2 e 3 eccedono i mezzi disponibili, sono ridotti proporzionalmente prima gli accrediti di cui al capoverso 3.
 
-5 Al reinvestimento degli accrediti secondo gli articoli 53–55 si applica il diritto vigente al momento della presentazione della domanda. Alle domande di reinvestimento presentate nel 2021 si applica una quota pari al 70 per cento delle spese computabili (art. 54).
+<sup>5</sup> Al reinvestimento degli accrediti secondo gli articoli 53–55 si applica il diritto vigente al momento della presentazione della domanda. Alle domande di reinvestimento presentate nel 2021 o nel 2022, in deroga all’articolo 54 si applica una quota pari al 70 per cento delle spese computabili.[^98]
+
+###### Art. 77b[^99] Disposizione transitoria della modifica del 18 febbraio 2022
+
+Il calcolo degli accrediti della promozione della distribuzione legata al successo (art. 52 cpv. 4) per l’anno civile 2021 avviene in base alle nuove aliquote.
 
 ###### Art. 78 Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° luglio 2016.
 
-<sup>2</sup> *...*[^89]
+<sup>2</sup> *...*[^100]
 
-<sup>3</sup> Gli allegati hanno effetto sino al 31 dicembre 2024.[^90]
+<sup>3</sup> Gli allegati hanno effetto sino al 31 dicembre 2024.[^101]
 
 Allegato 1
 
@@ -1271,54 +1276,65 @@ Allegato 3
 [^37]: RS 0.443.2
 [^38]: RS 0.443.3
 [^39]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^40]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^41]: Introdotto dal n. I dell’O del DFI dell’8 giu. 2018 (RU 2018 2353). Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^42]: RS 0.443.2
-[^43]: RS 0.443.3
-[^44]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^40]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^41]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^42]: Introdotto dal n. I dell’O del DFI dell’8 giu. 2018 (RU 2018 2353). Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^43]: RS 0.443.2
+[^44]: RS 0.443.3
 [^45]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^46]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^47]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^48]: RS 221.302
-[^49]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^48]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^49]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
 [^50]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^51]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^51]: RS 221.302
 [^52]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^53]: Abrogata dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5985).
-[^54]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^55]: Règles 2017–2018 – Programme de soutien à la distribution del 13 marzo 2017, disponibile gratuitamente su Internet all’indirizzo: www.coe.int/ > FR > Democratie > Eurimages > Programmes > Distribution > Réglementation en vigueur.
-[^56]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^57]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^58]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^53]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^54]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^55]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^56]: Abrogata dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5985).
+[^57]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^58]: Règles 2017–2018 – Programme de soutien à la distribution del 13 marzo 2017, disponibile gratuitamente su Internet all’indirizzo: www.coe.int/ > FR > Democratie > Eurimages > Programmes > Distribution > Réglementation en vigueur.
 [^59]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^60]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^61]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^62]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^62]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^63]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^64]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^65]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^66]: RS 443.113
+[^66]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^67]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^68]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^69]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^68]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^69]: RS 443.113
 [^70]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^71]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^71]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^72]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^73]: RS 443.113
+[^73]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^74]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^75]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^76]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^77]: RS 443.113
+[^76]: RS 443.113
+[^77]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^78]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^79]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^79]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
 [^80]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^81]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^82]: RS 443.113
+[^81]: RS 443.113
+[^82]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^83]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^84]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^85]: Introdotta dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^86]: RS 443.113
-[^87]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^88]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^89]: Abrogato dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5985).
-[^90]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^85]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^86]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^87]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^88]: RS 443.113
+[^89]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^90]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^91]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^92]: Introdotta dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^93]: RS 443.113
+[^94]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^95]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^96]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^97]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^98]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^99]: Introdotto dal n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^100]: Abrogato dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5985).
+[^101]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
