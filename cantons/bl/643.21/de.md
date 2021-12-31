@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.21"
 title: "Verordnung über die Maturitätsprüfungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.21/versions/3120/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.21/versions/3741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2019"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die Maturitätsprüfungen
 
-Vom 05.07.2005 (Stand 01.01.2017)
+Vom 05.07.2005 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Zulassung zu den Maturitätsprüfungen (Prüfungen), deren Organisation und Durchführung sowie die Erteilung des Maturitätszeugnisses an den Gymnasien des Kantons Basel-Landschaft und am Regionalen Gymnasium Laufental-Thierstein.
+<sup>1</sup> Diese Verordnung regelt die Organisation und Durchführung der Maturitätsprüfungen (Prüfungen) sowie die Erteilung des Maturitätszeugnisses an den Gymnasien des Kantons Basel-Landschaft und am Regionalen Gymnasium Laufental-Thierstein. \*
 
 ###### § 2 Zweck der Prüfungen
 
@@ -35,15 +35,15 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 4 Zulassung zu den Prüfungen
 
-<sup>1</sup> Zugelassen werden Schülerinnen und Schüler, welche die beiden letzten Jahre regelmässig an einer Maturitätsschule und das letzte Jahr am prüfenden Gymnasium absolviert haben sowie die Maturaarbeit fristgerecht eingereicht haben. \*
+<sup>1</sup> Zugelassen werden Schülerinnen und Schüler, welche die beiden letzten Jahre regelmässig an einer Maturitätsschule und das letzte Jahr am prüfenden Gymnasium absolviert haben. \*
 
 <sup>2</sup> Die Schulleitungskonferenz der Gymnasien (Schulleitungskonferenz) kann in besonderen Fällen Ausnahmen bewilligen.
 
 <sup>3</sup> ... \*
 
-<sup>4</sup> Für Schüler und Schülerinnen mit einer Behinderung kann die Schulleitung in Absprache mit der Schulleitungskonferenz und der Schweizerischen Maturitätskommission besondere Regelungen bewilligen. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Schülerinnen und Schüler, die aus gesundheitlichen Gründen nicht zu allen Prüfungen erscheinen können, haben dies umgehend mit einem Arztzeugnis zu belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
+<sup>5</sup> … \*
 
 ###### § 5 Koordination der Prüfungen
 
@@ -59,9 +59,9 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>2</sup> Die Ressortgruppe setzt sich aus einer Ressortleitung und aus je einer bzw. einem Fachschaftsdelegierten pro basellandschaftlichem Gymnasium zusammen.
 
-<sup>3</sup> Die Fachschaftsdelegierten werden auf Vorschlag der Fachschaften von der Schulleitung in der Regel auf zwei Jahre ernannt.
+<sup>3</sup> Die Fachschaftsdelegierten werden auf Vorschlag der Fachschaften von der Schulleitung in der Regel auf 2 Jahre ernannt.
 
-<sup>4</sup> Die Ressortleitung obliegt einer Fachperson des entsprechenden Schulfachs, welche über einen Hochschulabschluss sowie über Unterrichts- und Maturitätserfahrung im entsprechenden Fach verfügt und nicht an einem basellandschaftlichen Gymnasium tätig ist. Sie wird von der Schulleitungskonferenz für eine Amtsperiode von vier Jahren ernannt.
+<sup>4</sup> Die Ressortleitung obliegt einer Fachperson des entsprechenden Schulfachs, welche über einen Hochschulabschluss sowie über Unterrichts- und Maturitätserfahrung im entsprechenden Fach verfügt und nicht an einem basellandschaftlichen Gymnasium tätig ist. Sie wird von der Schulleitungskonferenz für eine Amtsperiode von 4 Jahren ernannt.
 
 <sup>5</sup> Die Ressortleitung beruft die Sitzungen der Ressortgruppe ein, leitet sie und organisiert die Arbeit der Ressortgruppe und erstattet nach Abschluss der Prüfungen der Schulleitungskonferenz Bericht.
 
@@ -85,9 +85,11 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>2</sup> Ziel der Maturaarbeit ist es, die Schülerinnen und Schüler zu befähigen, sich den Zugang zu neuem Wissen zu erschliessen, Einblick in die Methodik wissenschaftlichen oder künstlerischen Arbeitens zu gewinnen und allein oder im Team ein grösseres Projekt erfolgreich durchzuführen.
 
-<sup>2<sup>bis</sup></sup> Eine verspätete oder nicht abgegebene Maturaarbeit wird als nicht erbrachte Leistung qualifiziert. \*
+<sup>2<sup>bis</sup></sup> Die verspätete Abgabe der Maturaarbeit kann zu einer Reduktion der erreichten Note der schriftlichen Arbeit von bis zu 3 Notenpunkten führen. \*
 
 <sup>2<sup>ter</sup></sup> Schülerinnen und Schüler, die ihre Maturaarbeit wegen Krankheit, Unfall oder aus anderen zwingenden Gründen nicht fristgerecht einreichen können, melden dies unverzüglich der Prüfungsleitung. Die Prüfungsleitung entscheidet über begründete Ausnahmen und legt den Termin einer späteren Abgabe fest. \*
+
+<sup>2<sup>quater</sup></sup> Die Nichtabgabe der Maturaarbeit oder das Nichterscheinen an der mündlichen Präsentation führen zum Ausschluss von den Maturitätsprüfungen. \*
 
 <sup>3</sup> Die Note für die Maturaarbeit wird gesetzt aufgrund des Arbeitsprozesses, der schriftlichen Arbeit und ihrer mündlichen Präsentation.
 
@@ -256,11 +258,23 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Die Benutzung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit bei den Maturitätsprüfungen führen zum sofortigen Ausschluss von der ganzen Prüfung und zur Verweigerung des Maturitätszeugnisses.
 
-<sup>2</sup> Bei der Maturaarbeit kann die Benutzung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit, insbesondere ein Plagiat, zu einer Reduktion der erreichten Note bis zur niedrigsten möglichen Bewertung oder zur Qualifikation als nichterbrachte Leistung führen.
+<sup>2</sup> Bei der Maturaarbeit kann die Benutzung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit, insbesondere ein Plagiat, zu einer Reduktion der erreichten Note bis zur niedrigsten möglichen Bewertung oder zum Ausschluss von den Maturitätsprüfungen führen. \*
 
 <sup>3</sup> Die Prüfungsleitung entscheidet in den Fällen von Benutzung unerlaubter Hilfsmittel und Unredlichkeiten.
 
-<sup>4</sup> Die Kandidatinnen und Kandidaten sind unmittelbar vor der ersten Prüfung, bzw. vor Beginn der Maturaarbeit ausdrücklich auf die vorstehenden Bestimmungen aufmerksam zu machen.
+<sup>4</sup> Die Kandidatinnen und Kandidaten sind unmittelbar vor der 1. Prüfung, bzw. vor Beginn der Maturaarbeit ausdrücklich auf die vorstehenden Bestimmungen aufmerksam zu machen.
+
+###### § 16c \* Nichtteilnahme an Prüfungen
+
+<sup>1</sup> Schülerinnen und Schüler, die aus gesundheitlichen Gründen zu 1 oder mehreren Prüfungen nicht erscheinen können, haben dies umgehend mit einem Arztzeugnis zu belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
+
+<sup>2</sup> Schülerinnen und Schüler, die vorbehältlich Abs. 1 zu einer Prüfung nicht antreten, werden von den Maturitätsprüfungen ausgeschlossen.
+
+###### § 16d \* Durchführung der Prüfungen für Schülerinnen und Schüler mit Lernstörung, Sprachstörung oder Behinderung
+
+<sup>1</sup> Für Schülerinnen und Schüler, die aufgrund einer Lernstörung, Sprachstörung oder Behinderung bei Leistungserhebungen benachteiligt sind, kann die Schulleitung in Absprache mit der Schulleitungskonferenz und der Schweizerischen Maturitätskommission besondere Regelungen bewilligen.
+
+<sup>2</sup> Bei der Festlegung von Massnahmen zum Nachteilsausgleich sind die weiteren Bestimmungen der Bildungsgesetzgebung zu beachten.
 
 ###### § 17 Zweisprachige Maturität
 
@@ -334,13 +348,13 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 25 Nichterteilung des Maturitätszeugnisses
 
-<sup>1</sup> Die Prüfungsleitung teilt den Kandidaten und Kandidatinnen, welche die Prüfung nicht bestanden haben, das Ergebnis schriftlich mit. \*
+<sup>1</sup> Die Prüfungsleitung teilt den Kandidatinnen und Kandidaten, welche die Maturitätsprüfung nicht bestanden haben, das Ergebnis schriftlich mit. \*
 
 <sup>2</sup> Diese Mitteilung ist mit einer Rechtsmittelbelehrung gemäss § 29 zu versehen.
 
-###### § 26 Wiederholung der Prüfung
+###### § 26 Wiederholung der Maturitätsprüfungen \*
 
-<sup>1</sup> Wer die Prüfung nicht bestanden hat oder ausgeschlossen worden ist, kann sie einmal wiederholen.
+<sup>1</sup> Wer die Maturitätsprüfungen nicht bestanden hat oder ausgeschlossen worden ist, kann sie einmal wiederholen. \*
 
 <sup>2</sup> In diesem Fall ist das letzte Schuljahr zu wiederholen.
 
@@ -348,13 +362,15 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>4</sup> Auf die Wiederholung der Maturaarbeit kann auf Antrag der Schülerin oder des Schülers verzichtet werden. In diesem Fall wird die erreichte Note übernommen. \*
 
+<sup>5</sup> Wird das 4. Schuljahr nach den Herbstferien freiwillig wiederholt, gilt dies als Nichtbestehen der Maturitätsprüfungen. Eine erneute Wiederholung der Prüfungen ist ausgeschlossen. \*
+
 ###### § 27 Nicht massgebende Fächer, Freifächer
 
 <sup>1</sup> In Wahlkursen, die nicht zu einem Maturitätsfach gehören, und in den Freifächern wird die Erfahrungsnote oder der Vermerk «besucht» ins Maturitätszeugnis eingetragen. \*
 
 <sup>2</sup> Im nicht massgebenden Fach Sport wird die Erfahrungsnote ins Maturitätszeugnis eingetragen. \*
 
-<sup>3</sup> Liegt die Erfahrungsnote genau in der Mitte zwischen zwei halben Noten, wird aufgerundet.
+<sup>3</sup> Liegt die Erfahrungsnote genau in der Mitte zwischen 2 halben Noten, wird aufgerundet.
 
 <sup>4</sup> Auf die Erteilung des Maturitätszeugnisses haben diese Noten keinen Einfluss.
 
@@ -363,7 +379,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 <sup>1</sup> Der Maturitätsausweis enthält:
 
 - a. die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Kantonsbezeichnung;
-- b. den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
+- b. den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 15. Februar 1995»;
 - c. \* den Namen der Schule, die ihn ausstellt;
 - d. den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
 - e. die Angaben der Zeit, während der die Inhaberin oder der Inhaber das Gymnasium besucht hat;
@@ -397,7 +413,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 32 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 15. Juli 2003[^2] über die Maturitätsprüfungen wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Maturitätsprüfungen vom 15. Juli 2003[^2] wird aufgehoben.
 
 ###### § 33 Inkrafttreten
 
@@ -480,17 +496,34 @@ GS 35.0602
 | 14.03.2017 | 01.01.2017 | § 31 | aufgehoben | GS 2017.017 |
 | 14.03.2017 | 01.01.2017 | § 31a | aufgehoben | GS 2017.017 |
 | 14.03.2017 | 01.01.2017 | § 31c | eingefügt | GS 2017.017 |
+| 23.11.2021 | 01.01.2022 | § 1 Abs. 1 | geändert | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 4 Abs. 1 | geändert | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 4 Abs. 4 | aufgehoben | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 4 Abs. 5 | aufgehoben | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 8 Abs. 2<sup>bis</sup> | geändert | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 8 Abs. 2<sup>quater</sup> | eingefügt | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 16b Abs. 2 | geändert | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 16c | eingefügt | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 16d | eingefügt | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 25 Abs. 1 | geändert | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 26 | Titel geändert | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 26 Abs. 1 | geändert | GS 2021.102 |
+| 23.11.2021 | 01.01.2022 | § 26 Abs. 5 | eingefügt | GS 2021.102 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 05.07.2005 | 01.08.2005 | Erstfassung | GS 35.0602 |
+| § 1 Abs. 1 | 23.11.2021 | 01.01.2022 | geändert | GS 2021.102 |
 | § 3 Abs. 2 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
 | § 3a | 24.06.2014 | 01.08.2014 | aufgehoben | GS 2014.063 |
 | § 4 Abs. 1 | 24.06.2014 | 01.08.2014 | geändert | GS 2014.063 |
+| § 4 Abs. 1 | 23.11.2021 | 01.01.2022 | geändert | GS 2021.102 |
 | § 4 Abs. 3 | 01.04.2008 | 01.08.2008 | aufgehoben | GS 36.556 |
 | § 4 Abs. 4 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
+| § 4 Abs. 4 | 23.11.2021 | 01.01.2022 | aufgehoben | GS 2021.102 |
+| § 4 Abs. 5 | 23.11.2021 | 01.01.2022 | aufgehoben | GS 2021.102 |
 | § 6a | 18.12.2012 | 01.08.2013 | eingefügt | GS 37.1240 |
 | § 7 Abs. 1 <sup>bis</sup> | 18.12.2012 | 01.08.2013 | eingefügt | GS 37.1240 |
 | § 7 Abs. 3 | 18.12.2012 | 01.08.2013 | geändert | GS 37.1240 |
@@ -499,7 +532,9 @@ GS 35.0602
 | § 8 | 01.04.2008 | 01.08.2008 | totalrevidiert | GS 36.556 |
 | § 8 Abs. 1 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
 | § 8 Abs. 2<sup>bis</sup> | 24.06.2014 | 01.08.2014 | eingefügt | GS 2014.063 |
+| § 8 Abs. 2<sup>bis</sup> | 23.11.2021 | 01.01.2022 | geändert | GS 2021.102 |
 | § 8 Abs. 2<sup>ter</sup> | 24.06.2014 | 01.08.2014 | eingefügt | GS 2014.063 |
+| § 8 Abs. 2<sup>quater</sup> | 23.11.2021 | 01.01.2022 | eingefügt | GS 2021.102 |
 | § 9 | 01.04.2008 | 01.08.2008 | totalrevidiert | GS 36.556 |
 | § 9 Abs. 4, Bst. 12. | 24.06.2014 | 01.08.2014 | geändert | GS 2014.063 |
 | § 9 Abs. 4, Bst. 13. | 24.06.2014 | 01.08.2014 | geändert | GS 2014.063 |
@@ -527,6 +562,9 @@ GS 35.0602
 | § 16 Abs. 5 | 18.12.2012 | 01.08.2013 | eingefügt | GS 37.1240 |
 | § 16a | 24.06.2014 | 01.08.2014 | eingefügt | GS 2014.063 |
 | § 16b | 24.06.2014 | 01.08.2014 | eingefügt | GS 2014.063 |
+| § 16b Abs. 2 | 23.11.2021 | 01.01.2022 | geändert | GS 2021.102 |
+| § 16c | 23.11.2021 | 01.01.2022 | eingefügt | GS 2021.102 |
+| § 16d | 23.11.2021 | 01.01.2022 | eingefügt | GS 2021.102 |
 | § 19 | 01.04.2008 | 01.08.2008 | totalrevidiert | GS 36.556 |
 | § 19 Abs. 1, Bst. a. | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
 | § 19 Abs. 1, Bst. b. | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
@@ -543,7 +581,11 @@ GS 35.0602
 | § 24 | 24.06.2014 | 01.08.2014 | totalrevidiert | GS 2014.063 |
 | § 25 Abs. 1 | 18.12.2012 | 01.08.2013 | geändert | GS 37.1240 |
 | § 25 Abs. 1 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
+| § 25 Abs. 1 | 23.11.2021 | 01.01.2022 | geändert | GS 2021.102 |
+| § 26 | 23.11.2021 | 01.01.2022 | Titel geändert | GS 2021.102 |
+| § 26 Abs. 1 | 23.11.2021 | 01.01.2022 | geändert | GS 2021.102 |
 | § 26 Abs. 4 | 01.04.2008 | 01.08.2008 | geändert | GS 36.556 |
+| § 26 Abs. 5 | 23.11.2021 | 01.01.2022 | eingefügt | GS 2021.102 |
 | § 27 Abs. 1 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
 | § 27 Abs. 2 | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
 | § 28 Abs. 1, Bst. c. | 14.03.2017 | 01.01.2017 | geändert | GS 2017.017 |
