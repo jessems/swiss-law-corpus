@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://zh.odat.ch/cc/550.1-113.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/550.1-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -529,17 +529,17 @@ Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes
 
 <sup>2</sup> Informiert sie die Bevölkerung, gibt sie das Alter, das Geschlecht und die Staatsangehörigkeit der Täterinnen und Täter, Tatverdächtigen und Opfer bekannt, sofern keine Gründe des Persönlichkeitsschutzes dagegen sprechen oder die Gefahr besteht, dass die Personen identifiziert werden können.[^22]
 
-###### § 52[^6] Datenbearbeitung
+###### § 52[^23] Datenverarbeitung
 
-<sup>1</sup> Die Polizei ist befugt, zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu geeignete Datenbearbeitungssysteme zu betreiben.
+<sup>1</sup> Die Polizei und das Forensische Institut Zürich sind befugt, zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu geeignete Datenbearbeitungssysteme zu betreiben.
 
-<sup>2</sup> Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, und Persönlichkeitsprofile bearbeiten sowie Profiling vornehmen, soweit es zur Erfüllung der ihr gesetzlich übertragenen Aufgaben unentbehrlich ist.[^23]
+<sup>2</sup> Die Polizei und das Forensische Institut Zürich können Personendaten, einschliesslich besonderer Personendaten, und Persönlichkeitsprofile bearbeiten sowie Profiling vornehmen, soweit es zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben unentbehrlich ist.
 
-<sup>3</sup> Die Kantonspolizei und die kommunalen Polizeien gewähren einander Zugriff auf ihre Datenbestände, soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist.
+<sup>3</sup> Die Kantonspolizei, die kommunalen Polizeien und das Forensische Institut Zürich gewähren einander Zugriff auf ihre Datenbestände, soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist.
 
-<sup>4</sup> Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, anderen öffentlichen Organen sowie den Organen anderer Kantone oder des Bundes und Dritten von Amtes wegen oder auf Ersuchen im Einzelfall unter den Voraussetzungen von §§ 16 und 17 IDG[^21] bekannt geben.[^23]
+<sup>4</sup> Die Polizei und das Forensische Institut Zürich können Personendaten, einschliesslich besonderer Personendaten, anderen öffentlichen Organen sowie den Organen anderer Kantone oder des Bundes und Dritten von Amtes wegen oder auf Ersuchen im Einzelfall unter den Voraussetzungen von §§ 16 und 17 IDG[^21] bekannt geben.
 
-<sup>5</sup> Öffentliche Organe geben der Polizei Personendaten, einschliesslich besonderer Personendaten, im Rahmen ihrer Verpflichtungen zur Leistung von Amts- und Rechtshilfe sowie überdies unter den Voraussetzungen von §§ 16 und 17 IDG bekannt.
+<sup>5</sup> Öffentliche Organe geben der Polizei und dem Forensischen Institut Zürich Personendaten, einschliesslich besonderer Personendaten, im Rahmen ihrer Verpflichtungen zur Leistung von Amts- und Rechtshilfe sowie überdies unter den Voraussetzungen von §§ 16 und 17 IDG[^21] bekannt.
 
 ###### § 52a[^8] Schutz von Audio- und Bildmaterial
 
@@ -769,10 +769,11 @@ vom 4. Mai 1919[^29]: . . .[^28]
 [^20]: Aufgehoben durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
 [^21]: LS 170.4.
 [^22]: Eingefügt durch G vom 9. März 2020 (OS 76, 231; ABl 2020-02-28). In Kraft seit 1. Juli 2021.
-[^23]: Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
+[^23]: Fassung gemäss G vom 12. April 2021 (OS 76, 387; ABl 2020-05-15). In Kraft seit 1. Januar 2022.
 [^24]: LS 551.104.
 [^25]: Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
 [^26]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
 [^27]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2019.
 [^28]: Text siehe OS 64, 324.
 [^29]: Aufgehoben.
+[^30]: Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
