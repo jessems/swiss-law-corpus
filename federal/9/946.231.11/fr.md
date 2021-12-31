@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2021-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20210118/fr/xml/fedlex-data-admin-ch-eli-cc-2002-710-20210118-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le commerce international des diamants bruts
 
 (Ordonnance sur les diamants)
 
-du 29 novembre 2002 (Etat le 18 janvier 2021)
+du 29 novembre 2002 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -96,7 +96,7 @@ Tous les documents importants relatifs au commerce des diamants bruts doivent ê
 
 <sup>1</sup> Le SECO effectue les contrôles. Il peut ordonner des séquestres et des confiscations.
 
-<sup>2</sup> Les contrôles à la frontière incombent à l’Administration fédérale des douanes.
+<sup>2</sup> Les contrôles à la frontière incombent à l’Office fédéral de la douane et de la sécurité des frontières[^9].
 
 ###### Art. 11 Dispositions pénales
 
@@ -112,7 +112,7 @@ Tous les documents importants relatifs au commerce des diamants bruts doivent ê
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^9]
+...[^10]
 
 ###### Art. 13 Disposition transitoire
 
@@ -128,35 +128,35 @@ Annexe
 
 # Liste des participants
 
-| Afrique du Sud | Liban |
+| Afrique du Sud | Lesotho |
 |---|---|
-| Angola | Libéria |
-| Arménie | Malaisie |
-| Australie | Mali |
-| Bangladesh | Maurice |
-| Bélarus | Mexique |
-| Botswana | Namibie |
-| Brésil | Norvège |
-| Canada | Nouvelle-Zélande |
-| Cambodge | Panama |
-| Cameroun | République centrafricaine |
-| Chine | République démocratique du Congo |
-| Congo | Royaume-Uni |
-| Corée du Sud | Russie |
-| Côte d<br>’Yvoire | Sierra Leone |
-| Emirats arabes unis | Singapour |
+| Angola | Liban |
+| Arménie | Libéria |
+| Australie | Malaisie |
+| Bangladesh | Mali |
+| Bélarus | Maurice |
+| Botswana | Mexique |
+| Brésil | Namibie |
+| Canada | Norvège |
+| Cambodge | Nouvelle-Zélande |
+| Cameroun | Panama |
+| Chine | République centrafricaine |
+| Congo | République démocratique du Congo |
+| Corée du Sud | Royaume-Uni |
+| Côte d<br>’Yvoire | Russie |
+| Émirats arabes unis | Sierra Leone |
+| Eswatini | Singapour |
 | États-Unis d’Amérique | Sri Lanka |
 | Gabon | Suisse |
-| Ghana | Swaziland |
-| Guinée | Tanzanie |
-| Guyana | Thaïlande |
-| Inde | Togo |
-| Indonésie | Turquie |
-| Israël | Ukraine |
-| Japon | Union européenne |
-| Kazakhstan | Venezuela |
-| Laos | Vietnam |
-| Lesotho | Zimbabwe |
+| Ghana | Tanzanie |
+| Guinée | Thaïlande |
+| Guyana | Togo |
+| Inde | Turquie |
+| Indonésie | Ukraine |
+| Israël | Union européenne |
+| Japon | Venezuela |
+| Kazakhstan | Vietnam |
+| Laos | Zimbabwe |
 
 Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
@@ -168,4 +168,5 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 [^6]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^7]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^8]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^9]: Les mod. peuvent être consultées au RO 2002 4357.
+[^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^10]: Les mod. peuvent être consultées au RO 2002 4357.

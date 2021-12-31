@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2021-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20210118/de/xml/fedlex-data-admin-ch-eli-cc-2002-710-20210118-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den internationalen Handel <br>mit Rohdiamanten
 
 (Diamantenverordnung)
 
-vom 29. November 2002 (Stand am 18. Januar 2021)
+vom 29. November 2002 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -96,7 +96,7 @@ Alle für den Handel mit Rohdiamanten wesentlichen Unterlagen sind während fün
 
 <sup>1</sup> Das SECO führt die Kontrollen durch. Es kann Beschlagnahmungen oder Einziehungen anordnen.
 
-<sup>2</sup> Die Kontrollen an der Grenze obliegen der Eidgenössischen Zollverwaltung.
+<sup>2</sup> Die Kontrollen an der Grenze obliegen dem Bundesamt für Zoll und Grenzsicherheit[^9].
 
 ###### Art. 11 Strafbestimmungen
 
@@ -112,7 +112,7 @@ Alle für den Handel mit Rohdiamanten wesentlichen Unterlagen sind während fün
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^9]
+…[^10]
 
 ###### Art. 13 übergangsbestimmung
 
@@ -139,24 +139,25 @@ Anhang
 | China | Republik Kongo |
 | Côte d’Ivoire | Republik Korea |
 | Demokratische Republik Kongo | Russland |
-| Europäische Union | Schweiz |
-| Gabun | Sierra Leone |
-| Ghana | Simbabwe |
-| Guinea | Singapur |
-| Guyana | Sri Lanka |
-| Indien | Südafrika |
-| Indonesien | Swasiland |
-| Israel | Tansania |
-| Japan | Thailand |
-| Kambodscha | Togo |
-| Kamerun | Türkei |
-| Kanada | Ukraine |
-| Kasachstan | Venezuela |
-| Laos | Vereinigte Arabische Emirate |
-| Lesotho | Vereinigtes Königreich |
-| Libanon | Vereinigte Staaten von Amerika |
-| Liberia | Vietnam |
-| Malaysia | Zentralafrikanische Republik |
+| Eswatini | Schweiz |
+| Europäische Union | Sierra Leone |
+| Gabun | Simbabwe |
+| Ghana | Singapur |
+| Guinea | Sri Lanka |
+| Guyana | Südafrika |
+| Indien | Tansania |
+| Indonesien | Thailand |
+| Israel | Togo |
+| Japan | Türkei |
+| Kambodscha | Ukraine |
+| Kamerun | Venezuela |
+| Kanada | Vereinigte Arabische Emirate |
+| Kasachstan | Vereinigtes Königreich |
+| Laos | Vereinigte Staaten von Amerika |
+| Lesotho | Vietnam |
+| Libanon | Zentralafrikanische Republik |
+| Liberia |  |
+| Malaysia |  |
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 
@@ -168,4 +169,5 @@ Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 [^6]: Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^7]: Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^8]: Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^9]: Die Änderungen können unter AS 2002 4357 konsultiert werden.
+[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^10]: Die Änderungen können unter AS 2002 4357 konsultiert werden.
