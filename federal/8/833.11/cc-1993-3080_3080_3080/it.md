@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione militare
 
 (OAM)
 
-del 10 novembre 1993 (Stato 1° gennaio 2021)
+del 10 novembre 1993 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -336,7 +336,7 @@ Il valore attuale della rendita viene calcolato fondandosi sull’importo annuo 
 
 ###### Art. 28a Premio per prestazioni in caso di malattia
 
-<sup>1</sup> Il premio mensile per le prestazioni in caso di malattia ammonta a 355 franchi.[^74]
+<sup>1</sup> Il premio mensile per le prestazioni in caso di malattia ammonta a 365 franchi.[^74]
 
 <sup>2</sup>
 
@@ -352,7 +352,7 @@ Per gli assicurati a titolo professionale, il cui stipendio rientra in una delle
 
 ###### Art. 28b[^76] Premio per prestazioni in caso di infortunio per gli assicurati dell’assicurazione di base facoltativa
 
-Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le prestazioni in caso di infortunio ammonta a 40 franchi al mese.
+Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le prestazioni in caso di infortunio ammonta a 46 franchi al mese.
 
 ###### Art. 28c Riscossione dei premi per gli assicurati a titolo professionale
 
@@ -572,9 +572,9 @@ La presente ordinanza entra in vigore il 1° gennaio 1994.
 [^71]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 [^72]: Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
 [^73]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
-[^74]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5303).
+[^74]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 655).
 [^75]: RS 172.220.111.3
-[^76]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5303).
+[^76]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 655).
 [^77]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
 [^78]: Nuovo testo giusta l’all. n. 3 dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4393).
 [^79]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3937).
