@@ -1,579 +1,321 @@
 ---
 jurisdiction: "VS"
 number: "850.301"
-title: "Ausführungsreglement zum Gesetz über die Eintreibung von Unterhaltsbeiträgen und die Entrichtung von Vorschüssen"
+title: "Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2012-12-12"
-source: "https://www.lexfind.ch/tolv/182683/de"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.301/versions/2989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18901"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.301
 
-Ausführungsreglement zum Gesetz über die
-Eintreibung von Unterhaltsbeiträgen und die
-Entrichtung von Vorschüssen
-vom 15.04.1981 (Stand 12.12.2012)
+Verordnung<br>über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen
+
+(VIBU)
+
+vom 01.12.2021 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 7 und 12 des Gesetzes über die Eintreibung von Unterhaltsbeiträgen und die Entrichtung von Vorschüssen;
-auf Antrag des Justiz- und Polizeidepartementes,
-beschliesst:
-Art. 1 *
 
-Amt für die Eintreibung und Vorschüsse von Unterhaltsbeiträgen
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
 
-Das Amt für Eintreibung und Vorschüsse von Unterhaltsbeiträgen (nachfolgen: Amt) steht den Personen zur Verfügung, die im Kanton Wallis ständig wohnhaft oder niedergelassen sind und welche die Unterhaltsbeiträge
-nicht regelmässig erhalten können, auf die sie Anrecht haben.
-1
+eingesehen das Gesetz über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen vom 11. Februar 2021 (GIBU);
 
-Der Gläubiger von Unterhaltsbeiträgen kann dem Amt ausserdem ausdrücklich den Auftrag erteilen, die Unterhaltsbeiträge, die in den zwölf Monaten, bevor er das Gesuch gestellt hat, fällig geworden sind, einzukassieren.
-2
+eingesehen die Bundesverordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen vom 6. Dezember 2019 (InkHV);
 
-Art. 2
-1
+auf Vorschlag des mit dem Sozialwesen beauftragten Departements,
 
-Befugnisse und Aufgaben
+verordnet:[^1]
 
-Das Amt hat die folgenden Befugnisse:
+# 1 Allgemeine Bestimmungen
 
-a)
-b)
+###### Art. 1 Zweck
 
-c)
+<sup>1</sup> Zweck dieser Verordnung ist die Umsetzung und Ergänzung der Bestimmungen des Gesetzes über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen (GIBU) sowie der Bestimmungen der Bundesverordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (InkHV).
 
-es berät die Gesuchsteller über ihre Rechte und über die Mittel, um
-diese geltend zu machen;
-auf Wunsch hin verfasst es Briefe, Aufforderungen, Betreibungsbegehren, Begehren an die Schuldner, Gesuche um Anwendung der
-New-Yorker Konvention oder notwendige Strafklagen;
-durch Bevollmächtigung und als Mandatar kann es alle nützlichen,
-gerichtliche oder andere Vorkehrungen treffen;
+<sup>2</sup> Diese Verordnung regelt auch die Verfahren zum Inkasso und zur Eintreibung von Forderungen der Inkasso- und Bevorschussungsstelle (nachfolgend: IBU) abweichend von der Verordnung zum Inkasso- und Eintreibungsverfahren.
 
-* Änderungstabellen am Schluss des Erlasses
+# 2 Inkasso
 
-1
+###### Art. 2 Zur Eröffnung des Dossiers erforderliche Unterlagen (Art. 8 Abs. 4 GIBU und 9 InkHV)
 
-850.301
-d)
+<sup>1</sup> Die IBU erstellt eine Liste der zur Eröffnung eines Dossiers erforderlichen Unterlagen. Das Gesuch um Inkassohilfe muss die in Artikel 9 InkHV aufgeführten Informationen und Unterlagen enthalten. Die IBU benötigt zur Erfüllung ihrer Aufgabe insbesondere folgende weitere Unterlagen:
 
-wenn die Umstände es rechtfertigen und die im Gesetz und im vorliegenden Reglement vorgesehenen Bedingungen erfüllt sind, gewährt
-es Vorschüsse.
+- a) Wohnsitzbescheinigung des Gläubigers;
+- b) Identitätsausweis bei Gläubigern Schweizer Nationalität bzw. Aufenthaltstitel bei Personen ausländischer Nationalität;
+- c) Bekanntgabe, ob bereits ein Verfahren in Zusammenhang mit den Unterhaltsbeiträgen gegen den Schuldner anhängig ist;
+- d) Schul-/Studienbescheinigung, Ausbildungsverlauf und Ausbildungsplan, wenn der Gläubiger ein Kind über 16 Jahren ist.
 
-Art. 3
+<sup>2</sup> Wenn der Schuldner im Ausland wohnhaft ist und ein Gesuch um Inkasso der Beiträge im Ausland gerechtfertigt ist, kann die IBU darüber hinaus die zusätzlichen erforderlichen Unterlagen anfordern.
 
-Gesuche um Vorschüsse
+###### Art. 3 Dossiereröffnungsgespräch
 
-Will eine Person einen Vorschuss erhalten, unterbreitet sie dem Amt ein
-Gesuch, indem sie namentlich den Entscheid des Richters oder die Vereinbarung vorlegt, die den Unterhaltsbeitrag bestimmt.
-1
+<sup>1</sup> Wenn der IBU alle erforderlichen Unterlagen vorliegen, können der Gläubiger oder sein gesetzlicher Vertreter zu einem Gespräch zwecks Dossiereröffnung eingeladen werden.
 
-Die Vorschussgesuche, die sich auf die Artikel 276 und folgende des
-Schweizerischen Zivilgesetzbuches stützen, sind vom gesetzlichen Vertreter vorzulegen.
-2
+###### Art. 4 Informationspflicht des Gläubigers in Sachen Inkasso (Art. 10 InkHV)
 
-Das Amt gewährt Vorschüsse nur insofern, als der Gesuchsteller und die
-begünstigten Kinder tatsächlich in der Schweiz wohnen. *
-3
+<sup>1</sup> Der Gläubiger hat die IBU unverzüglich zu informieren, insbesondere:
 
-Art. 4 *
+- a) wenn Unterhaltsbeiträge vollständig oder teilweise direkt an ihn bezahlt werden, ohne dass der Betrag zunächst über die IBU geht;
+- b) über die bestehende oder künftige Zahlung einer Kinderrente der AHV/IV in Zusammenhang mit der Rente des Schuldners;
+- c) über jegliche Veränderungen der Einnahmen und des Vermögens des volljährigen Kindes;
+- d) über jegliche Wohnsitzänderungen einer der Personen, denen der Unterhaltsbeitrag zusteht;
+- e) über jegliche Abänderungen des Unterhaltstitels oder des Sorgerechts sowie über jegliche laufenden Gerichtsverfahren, die die Unterhaltspflicht betreffen;
+- f) über jegliche Umstände, durch die sich der Anspruch auf den Unterhaltsbeitrag ändern kann, insbesondere bei Beendigung der Ausbildung, Änderung des Ausbildungsplans oder Wiederverheiratung;
+- g) über jegliche die finanzielle, wirtschaftliche und persönliche Lage des Schuldners betreffende Umstände, die zur Erleichterung des Inkassos oder Änderung des Anspruchs auf den Unterhaltsbeitrag geeignet sind.
 
-Einkommens- und Vermögensgrenze und Betrag der Vorschüsse
+###### Art. 5 Beizug von Inkassounternehmen (Art. 9 Abs. 2 GIBU)
 
-Vorschüsse können zum Zeitpunkt der Gesuchstellung nur gewährt werden, wenn das jährliche steuerpflichtige Einkommen und prinzipiell das
-steuerpflichtige Vermögen des Gesuchstellers folgende Grenzen nicht
-übersteigt:
-1
+<sup>1</sup> Die IBU kann Inkassounternehmen beiziehen:
 
-Grenzen des Fr. 550 (I)
-jährlichen
-steuerpflichtigen Einkommens
-und des Vermögens Betrag des
-Vorschusses pro Kind
+- a) wenn der Schuldner im Ausland wohnhaft ist, oder
+- b) um Informationen zur finanziellen Situation oder zum Wohnsitz des Schuldners zu erhalten, oder
+- c) um durch Verlustscheine, Schuldanerkennungen oder ähnliche Titel gesicherte Forderungen einzutreiben, wenn der laufende Unterhaltsbeitrag nicht mehr geschuldet wird oder das Mandat der IBU beendet ist.
 
-Fr. 450 (II)
+###### Art. 6 Von den Inkassounternehmen zu erfüllende Voraussetzungen (Art. 9 Abs. 2 GIBU)
 
-Fr. 350 (III)
+<sup>1</sup> Die beigezogenen Inkassounternehmen:
 
-Fr. 250 (IV)
+- a) dürfen keine Massnahmen zur Einschüchterung des Schuldners durchführen;
+- b) müssen vermeiden, dem Schuldner übermässige und ungerechtfertigte Kosten in Rechnung zu stellen;
+- c) müssen der Löschung der Betreibung zustimmen vorbehaltlich der Begleichung der Kosten für Zeitaufwand und aufgewandte Ausgaben;
+- d) müssen die Datensicherheit garantieren;
+- e) dürfen die personenbezogenen Daten ausschliesslich zum Inkasso der Forderung verwenden.
 
-alleinstehende Person
+###### Art. 7 Inkassounternehmen und Honorare (Art 10 Abs. 2 GIBU)
 
-Fr. 32'000
+<sup>1</sup> Bei einem Beizug von Inkassounternehmen werden die Honorare im Verhältnis zur Höhe ihrer Forderung auf den Staat und den Gläubiger verteilt.
 
-Fr. 40'000
+###### Art. 8 Kosten (Art. 17 ff. InkHV)
 
-Fr. 50'000
+<sup>1</sup> Wenn Dritte zur Vollstreckung von Unterhaltsbeiträgen intervenieren oder Leistungen erbringen, sind die Kosten vom Schuldner zu tragen.
 
-Fr. 60'000
+<sup>2</sup> Ist es nicht möglich, die Erstattung der Kosten vom Schuldner zu erwirken, kann die IBU die Kosten Dritter in Zusammenhang mit einem Verfahren im Ausland und die Übersetzungskosten dem Gläubiger in Rechnung stellen, wenn dieser über ausreichende Mittel verfügt.
 
-in gemeinsamem Haushalt lebende
-Person
+<sup>3</sup> Die Mittel des Gläubigers gelten als ausreichend, wenn er über ein anrechenbares Einkommen verfügt, mit dem er keinen Anspruch auf eine Bevorschussung von Unterhaltsbeiträgen auf Grundlage von Artikel 16 hat.
 
-Fr. 40'000
+<sup>4</sup> Wenn der IBU aufgrund einer Verletzung der Informationspflicht des Gläubigers Kosten entstehen, können diese dem Gläubiger unabhängig von seinen finanziellen Mitteln in Rechnung gestellt werden.
 
-Fr. 48'000
+<sup>5</sup> Bei der Durchsetzung eines Gesuchs einer ausländischen Behörde zur Feststellung des Kindesverhältnisses oder einer Unterhaltspflicht gegenüber einem Ehepartner oder einem Kind gemäss den internationalen Abkommen werden die Kosten, insoweit gemäss den internationalen Abkommen zulässig, dem Gläubiger in Rechnung gestellt.
 
-Fr. 58'000
+###### Art. 9 Anrechnung eingehender Zahlungen (Art. 10 GIBU)
 
-Fr. 66'000
+<sup>1</sup> Die für den laufenden Unterhaltsbeitrag eingehenden Beträge werden vorrangig zur Deckung des gewährten Vorschusses für den laufenden Monat verwendet.
 
-2
+# 3 Vorschüsse
 
-850.301
-Grenzen des Fr. 550 (I)
-jährlichen
-steuerpflichtigen Einkommens
-und des Vermögens Betrag des
-Vorschusses pro Kind
+###### Art. 10 Anspruch auf Bevorschussung (Art. 11 GIBU)
 
-Fr. 450 (II)
+<sup>1</sup> In einer wirtschaftlich schwierigen Situation befindet sich der Gläubiger, wenn sein anrechenbares Einkommen und sein Vermögen unter den in Artikel 16 dieser Verordnung vorgesehenen Grenzen liegen.
 
-Fr. 350 (III)
+<sup>2</sup> Das anrechenbare Einkommen wird unter Berücksichtigung der wirtschaftlichen Situation der Personen, die der wirtschaftlichen Bezugseinheit (nachfolgend: WBE) im Sinne von Artikel 11 dieser Verordnung angehören, ermittelt.
 
-Fr. 250 (IV)
+###### Art. 11 Wirtschaftliche Bezugseinheit
 
-unterstütFr. 6'500
-zungspflichtiges Kind
+<sup>1</sup> Die WBE der volljährigen Kinder mit eigenem Haushalt, d.h. diejenigen, die selbst ein Kind haben oder verheiratet oder in einer eingetragenen Partnerschaft sind oder waren, und der Ex-Ehepartner besteht aus folgenden Personen:
 
-Fr. 6'500
+- a) dem Inhaber des Unterhaltsanspruchs, für den das Bevorschussungsgesuch gestellt wird;
+- b) seinem Ehepartner oder eingetragenen Partner. Getrennte Personen fallen nicht darunter;
+- c) seinem Konkubinatspartner, mit dem er zusammenwohnt, sofern das Konkubinat stabil ist. Das Konkubinat gilt als stabil im Sinne dieser Verordnung, wenn alternativ:
+  -  die Konkubinatspartner ein gemeinsames Kind haben oder erwarten,
+  -  sie seit mehr als 2 Jahren zusammenleben,
+  -  andere Elemente auf die Stabilität der Beziehung schliessen lassen;
+- d) ihren minderjährigen Kindern und ihren volljährigen Kindern in Ausbildung, die noch keine geeignete Ausbildung haben, und die mit ihnen in einer Wohnung leben oder
+- e) ihren minderjährigen Kindern und ihren volljährigen Kindern in Ausbildung, die noch keine geeignete Ausbildung haben, aus Ausbildungsgründen in einer anderen Wohnung wohnen, aber ihren zivilrechtlichen Wohnsitz noch unter der Anschrift des Anspruchsinhabers haben.
 
-Fr. 6'500
+<sup>2</sup> Die WBE der minderjährigen Kinder und der volljährigen Kinder in Ausbildung ohne eigenen Haushalt ist das Elternteil, das das Sorgerecht hat, bzw. das Elternteil, bei dem sie leben.
 
-Fr. 6'500
+<sup>3</sup> Bei der Bestimmung des anrechenbaren Einkommens wird das Einkommen der minderjährigen Kinder nicht berücksichtigt.
 
-Vermögen
+###### Art. 12 Vorschüsse für Ex-Ehepartner (Art. 11 Abs. 2 GIBU)
 
-Fr. 65'000
+<sup>1</sup> Ex-Ehepartner, die eine Altersrente der Alters- und Hinterlassenenversicherung (AHV) beziehen, haben keinen Anspruch auf Vorschüsse mehr.
 
-Fr. 65'000
+###### Art. 13 Bevorschussungsentscheid (Art. 11 Abs. 6 GIBU)
 
-Fr. 65'000
+<sup>1</sup> Die IBU lässt den betroffenen Personen und Organen, namentlich der Wohnsitzgemeinde des Empfängers, eine Kopie ihres Bevorschussungsentscheids zukommen.
 
-Fr. 65'000
+###### Art. 14 Aufenthaltstitel (Art. 13 GIBU)
 
-Grenzen des Fr. 480 (I)
-jährlichen
-steuerpflichtigen Einkommens
-und des Vermögens Betrag des
-Vorschusses pro berechtigten
-Erwachsenen
+<sup>1</sup> Wenn der Vorschussempfänger über einen Aufenthaltstitel verfügt, dessen Verlängerung noch hängig ist, setzt die IBU die Ausrichtung der Vorschüsse aus, es sei denn, der Empfänger hat eine Niederlassungsbewilligung.
 
-Fr. 400 (II)
+<sup>2</sup> Wenn eine Kopie des verlängerten Aufenthaltstitels der IBU innerhalb von 3 Monaten nach dessen Ablauf eingereicht wird, werden die Vorschüsse rückwirkend ausgerichtet.
 
-Fr. 320 (III)
+###### Art. 15 Verpflichtungen des Vorschussempfängers (Art. 14 GIBU)
 
-Fr. 240 (IV)
+<sup>1</sup> Der Empfänger oder sein gesetzlicher Vertreter müssen die IBU über sämtliche Umstände aus Artikel 4 informieren. Er ist ausserdem gehalten, jegliche sonstigen eines der Mitglieder der WBE betreffenden neuen Tatsachen, die sich möglicherweise auf seinen Anspruch auf Vorschüsse auswirken, unverzüglich zu melden, namentlich:
 
-alleinstehende Person
+- a) eine Änderung der Zusammensetzung der WBE (insbesondere Konkubinat mit einem Dritten, Wiederaufnahme des Zusammenlebens mit dem Schuldner des Unterhaltsbeitrags, Hinzukommen oder Wegfallen eines Kindes);
+- b) eine Änderung des Zivilstands.
 
-Fr. 32'000
+###### Art. 16 Höhe der Vorschüsse (Art. 15 GIBU)
 
-Fr. 40'000
+<sup>1</sup> Die maximale monatliche Höhe des Vorschusses wird anhand des anrechenbaren Einkommens der WBE gemäss der folgenden Tabelle festgelegt:
 
-Fr. 50'000
+| Jahreseinkommen alleinstehende Person | Jahreseinkommen Paar | Vorschuss für Ex-Ehepartner | Vorschuss für 1 Kind | Vorschuss für 2 Kinder | Vorschuss für 3 Kinder | Vorschuss ab 4 Kindern / pro zusätzlichem Kind |
+|---|---|---|---|---|---|---|
+| <27'000 | <36'000 | 480 | 950 | 1663 | 2138 | 238 |
+| <30'000 | <40'000 | 430 | 850 | 1488 | 1913 | 213 |
+| <33'000 | <44'000 | 380 | 750 | 1313 | 1688 | 188 |
+| <36'000 | <48'000 | 330 | 650 | 1138 | 1463 | 163 |
+| <39'000 | <52'000 | 280 | 550 | 963 | 1238 | 138 |
+| <42'000 | <56'000 | 230 | 450 | 788 | 1013 | 113 |
+| <45'000 | <60'000 | 180 | 350 | 613 | 788 | 88 |
+| <48'000 | <64'000 | 130 | 250 | 438 | 563 | 63 |
+| <51'000 | <68'000 | 80 | 150 | 263 | 338 | 38 |
+| <54'000 | <72'000 | 30 | 50 | 88 | 113 | 13 |
 
-Fr. 60'000
+<sup>2</sup> Der gewährte Betrag kann jedoch die Höhe der im Unterhaltstitel festgelegten Unterhaltsbeiträge nicht übersteigen.
 
-in gemeinsamem Haushalt lebende
-Person
+<sup>3</sup> Es wird keinerlei Vorschuss gewährt, wenn das Nettovermögen der WBE mehr als 65'000 Franken beträgt. Die pauschalen Abzüge der Steuerveranlagungen sind für die gesamte WBE auf 60'000 begrenzt.
 
-Fr. 40'000
+<sup>4</sup> Vorschüsse von insgesamt weniger als 100 Franken werden nicht gewährt.
 
-Fr. 48'000
+###### Art. 17 Anrechenbares Einkommen
 
-Fr. 58'000
+<sup>1</sup> Das anrechenbare Einkommen, das den Anspruch auf Vorschüsse begründet, basiert auf dem Nettoeinkommen vor den persönlichen Abzügen (Ziffer 2400) gemäss der zum Zeitpunkt des Bevorschussungsentscheids neusten verfügbaren endgültigen Veranlagungsverfügung:
 
-Fr. 66'000
+- a) zuzüglich der Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a) bis zur Höhe des für Angestellte zulässigen Maximalbetrags, der negativen Einkünfte aus Immobilienvermögen sowie der nicht verrechneten Verluste aus selbständiger Tätigkeit;
+- b) abzüglich der gezahlten Unterhaltsbeiträge, der gemäss der Steuerveranlagung erhaltenen Unterhaltsbeiträge sowie der erhaltenen Kapitalleistungen und der Abzüge für zu unterstützende Kinder gemäss der Steuerveranlagung.
 
-unterstütFr. 6'500
-zungspflichtiges Kind
+<sup>2</sup> Wenn keine endgültige Veranlagung für die 2 Jahre vor dem Bevorschussungsgesuch vorhanden ist, wird das anrechenbare Einkommen anhand der Einkommen so wie bei quellenbesteuerten Personen berechnet.
 
-Fr. 6'500
+<sup>3</sup> Wenn ein Bevorschussungsgesuch gestellt wurde und der Gesuchsteller Einsprache oder Beschwerde gegen die Veranlagungsverfügung eingereicht hat, kann die IBU die Differenz der Vorschüsse rückwirkend ausrichten, wenn der Einsprache bzw. Beschwerde stattgegeben wird.
 
-Fr. 6'500
+###### Art. 18 Ermessensveranlagung
 
-Fr. 6'500
+<sup>1</sup> Das auf einer Ermessensveranlagung basierende anrechenbare Einkommen begründet keinen Anspruch auf Vorschüsse.
 
-Vermögen
+<sup>2</sup> Jedoch kann die IBU im 1. Jahr Vorschüsse entsprechend der Tabelle aus Artikel 16 auf Basis einer Ermessensveranlagung ausrichten, wenn die Einnahmen und das Vermögen der berechtigten Person nicht höher sind als in der Ermessensveranlagung festgesetzt. Die berechtigte Person muss sämtliche Einkommensbelege, insbesondere ihren Lohnausweis, einreichen.
 
-Fr. 65'000
+###### Art. 19 Quellenbesteuerte Personen
 
-Fr. 65'000
+<sup>1</sup> Bei quellenbesteuerten Personen entspricht das anrechenbare Einkommen 80 Prozent des zu versteuernden Bruttoeinkommens, von dem die gezahlten Unterhaltsbeiträge sowie 6'500 Franken pro zu unterstützendem Kind abgezogen werden.
 
-Fr. 65'000
+<sup>2</sup> Das anrechenbare Einkommen basiert auf der neusten verfügbaren Quellensteuerbescheinigung.
 
-1.1
+###### Art. 20 Einkommensrückgang
 
-Fr. 65'000
+<sup>1</sup> Wenn das anrechenbare Einkommen der WBE dauerhaft um 30 Prozent oder mehr gesunken ist, kann sich die IBU auf begründetes Gesuch hin auf diese neue Situation stützen. Wenn noch keine neue endgültige Veranlagung erstellt wurde, kann sich die IBU vorläufig auf die Steuererklärung des Mitglieds der WBE stützen, dessen Situation sich wesentlich verändert hat.
 
-3
+<sup>2</sup> Die Änderung tritt in dem Monat in Kraft, der auf die Einreichung aller zur Berechnung des neuen Anspruchs auf die Vorschüsse erforderlichen Unterlagen folgt.
 
-850.301
-Das berücksichtigte Einkommen und das berücksichtigte Vermögen entspricht dem jährlichen Nettoeinkommen und dem steuerbaren Vermögen,
-d.h.:
-2
+###### Art. 21 Modalitäten der Ausrichtung der Vorschüsse (Art. 16 GIBU)
 
-a)
+<sup>1</sup> Übernimmt ein Gemeinwesen den Unterhalt des Kindes in Höhe des Vorschusses oder darüber hinaus, insbesondere im Falle von platzierten Kindern, erhält es die Vorschüsse in voller Höhe.
 
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>2</sup> Schulden sich die Eltern gegenseitig Unterhaltsbeiträge, namentlich für Kinder, die jeweils bei einem der beiden Elternteile sind, wird bis zur Höhe des niedrigsten Unterhaltsbeitrags kein Vorschuss bezahlt.
 
-alle Bar- und Naturaleinkünfte aus einer unselbständigen oder/und
-selbständigen Erwerbstätigkeit, von denen die Beiträge an AHV, IV,
-EO, ALV und die Beiträge an die berufliche Vorsorge abgezogen werden;
-Familienzulagen;
-der steuerbare Ertrag aus mobilem und Immobilienvermögen;
-die Leibrenten und andere ähnliche periodische Einkünfte;
-alle Einkünfte aus Sozialversicherungen oder beruflicher Vorsorge,
-einschliesslich der Ergänzungsleistungen zu AHV/IV;
-andere Einkünfte mit Ausnahme der Alimente und Unterhaltsbeiträge,
-für die der Gläubiger Vorschüsse beantragt, und von Stipendien;
-die Grundstückgewinne.
+###### Art. 22 Beginn der Vorschüsse (Art. 17 GIBU)
 
-Das Gehalt von minderjährigen oder volljährigen Kindern, die mit dem
-Empfänger zusammenleben und für die er noch unterstützungspflichtig ist,
-wird bei der Berechnung des Familieneinkommens nur gezählt, wenn es
-500 Franken monatlich übersteigt.
-3
+<sup>1</sup> Die Bevorschussung der Unterhaltsbeiträge kann ab dem Monat, der auf die Einreichung aller zur Festsetzung des Anspruchs erforderlichen Dokumente folgt, gewährt werden.
 
-Art. 5
+<sup>2</sup> Ist der Empfänger ein volljährig gewordenes Kind, können die Vorschüsse ab dem auf das Erreichen der Volljährigkeit folgenden Monat rückwirkend gewährt werden, sofern der IBU alle geforderten Unterlagen bis zum Ende des auf das Erreichen der Volljährigkeit folgenden Monats eingereicht wurden.
 
-Auskunftspflicht
+<sup>3</sup> Wenn der Empfänger ins Wallis umzieht, können die Vorschüsse rückwirkend gewährt werden, sofern der IBU alle geforderten Unterlagen bis zum Ende des auf die Anmeldung in der Wohnsitzgemeinde folgenden Monats eingereicht wurden.
 
-Der Gesuchsteller ist verpflichtet, alle notwendigen Unterlagen abzugeben, vor allem eine Kopie seiner letzten Steuererklärung und seines letzten
-Bordereaus der direkten Steuer.
-1
+<sup>4</sup> Werden die Vorschüsse nicht oder nicht mehr ausgerichtet, weil der Schuldner den laufenden Unterhaltsbeitrag jeden Monat entrichtet, und stellt er die Zahlungen anschliessend ein oder bezahlt er diese unregelmässig, können die Vorschüsse ab dem Zahlungsunterbruch wiederaufgenommen werden, sofern der IBU alle geforderten Unterlagen bis zum Ende des Folgemonats eingereicht wurden.
 
-Er muss ebenfalls alle Angaben machen, die dazu geeignet sind, das Vorgehen gegen den Schuldner zu erleichtern.
-2
+###### Art. 23 Aussetzung der Ausrichtung der Vorschüsse (Art. 18 Abs. 2 GIBU)
 
-Die Vorschüsse können verweigert oder annulliert werden, wenn der Gesuchsteller wichtige Tatbestände verschweigt, notwendige Unterlagen verheimlicht oder die Arbeit des Amtes verhindert oder seine Einkommensmöglichkeiten auf ungerechtfertigte Weise herabsetzt. Das Amt kann jederzeit von den in Artikel 3 des Gesetzes vorgesehenen Sozialämtern einen
-Bericht verlangen.
-3
+<sup>1</sup> Wenn es die Situation nicht oder nicht mehr ermöglicht, den Anspruch auf die Vorschüsse zu bestimmen, setzt die IBU dem Gesuchsteller eine Frist zur Einreichung der erforderlichen Informationen und Unterlagen. Bis zu ihrem Erhalt kann sie die Ausrichtung von Vorschüssen aussetzen.
 
-4
+<sup>2</sup> Gehen die Unterlagen und Informationen innerhalb der festgelegten Frist ein, kann die Ausrichtung der Vorschüsse ab dem Unterbruch wiederaufgenommen werden. Andernfalls wird die Ausrichtung für die Zukunft ab dem auf den Eingang aller geforderten Unterlagen folgenden Monat wiederaufgenommen.
 
-850.301
-Art. 6 *
+<sup>3</sup> Wenn der Gesuchsteller wichtige Tatsachen verschweigt oder zweckmässige Unterlagen verschleiert, können die Vorschüsse verweigert oder gestrichen werden und die Rückerstattung der unberechtigten Beträge verlangt werden.
 
-Beginn und Ende der Vorschüsse
+###### Art. 24 Veränderung der familiären Situation (Art. 19 GIBU)
 
-Vorschüsse können nur auf Unterhaltsbeiträge zugesprochen werden, die
-vom Monat an geschuldet werden, der auf die Einreichung des Gesuchs
-folgt. Sie werden grundsätzlich erstmalig für einen Zeitraum von zwölf Mo naten gewährt. Anschliessend können sie jährlich erneuert werden. Das
-Recht auf Vorschüsse erlischt, wenn:
-1
+<sup>1</sup> Im Falle einer Veränderung der familiären Situation wird diese unverzüglich berücksichtigt. Wenn durch diese neue Situation jedoch ein Anspruch auf höhere Vorschüsse für den Empfänger entsteht, wird sie erst ab dem Monat berücksichtigt, der auf die Meldung der Veränderung durch den Empfänger zusammen mit den zur Neuberechnung des Anspruchs auf die Vorschüsse erforderlichen Unterlagen folgt.
 
-a)
-b)
-c)
-d)
+# 4 Ermittlung
 
-das Recht auf Unterhaltsbeiträge erlischt;
-der Gläubiger die Einkommens- und Vermögensgrenzen übersteigt;
-das volljährige Kind das erfüllte zwanzigste Lebensjahr erreicht hat;
-der berechtigte Ehegatte das Alter erreicht hat, von dem an er Anrecht auf Leistungen der AHV hat.
+###### Art. 25 Ermittlungsauftrag (Art. 32 Abs. 4 GIBU)
 
-Art. 7 *
+<sup>1</sup> Der Inspektionsauftrag wird von der IBU der Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse (DAA), durch deren für die Beschäftigungs- und Sozialhilfeinspektion zuständige Abteilung erteilt.
 
-…
+<sup>2</sup> Der Auftrag muss den Verdacht begründenden Sachverhalt und die zur Durchführung der Ermittlung erforderlichen Daten enthalten.
 
-Art. 8 *
+<sup>3</sup> Die Fachinspektoren werden vereidigt und müssen über die zur Ausübung des Auftrags erforderlichen Rechts- und Ermittlungskenntnisse verfügen.
 
-Rückerstattung
+<sup>4</sup> Artikel 74 der Verordnung über die Eingliederung und die Sozialhilfe gelangt bei den Observationen analog zur Anwendung.
 
-Der Gläubiger ist gehalten, unberechtigterweise eingezogene Vorschüsse
-zurückzuerstatten.
-1
+###### Art. 26 Aufbewahrung, Konsultation und Vernichtung des gesammelten Materials (Art. 35 Abs. 5 GIBU)
 
-Wenn der Berechtigte die Tätigkeit des Amtes behindert, indem er insbesondere willentlich ungenaue Auskünfte gibt, kann er gezwungen werden,
-die gewährten Vorschüsse ganz oder teilweise zurückzuzahlen.
-2
+<sup>1</sup> Das gesammelte Material wird auf sichere und geeignete Weise aufbewahrt, so dass es nicht beschädigt werden kann.
 
-Ausser in offensichtlichen Härtefällen kann das Amt in vernünftigem Mass
-die unberechtigterweise erhaltenen Beträge auf die künftigen Leistungen
-anrechnen.
-3
+<sup>2</sup> Abweichend von Artikel 35 Absatz 2 GIBU obliegt es, wenn die Ermittlung zu einer Strafanzeige führt, der Strafbehörde, über das Recht der betroffenen Person auf Zugang zu den gesammelten Daten zu entscheiden.
 
-Art. 9 *
+<sup>3</sup> Die zusammengetragenen Daten, die nicht als Beweis verwendet werden oder nicht verwendbar sind, müssen unverzüglich vernichtet werden.
 
-Verwendung der rückvergüteten Beträge
+<sup>4</sup> Die von der DAA aufbewahrten Daten sind spätestens 5 Jahre nach ihrer Übermittlung an die IBU zu vernichten. In anderen Gesetzen vorgesehene längere Aufbewahrungsfristen bleiben vorbehalten.
 
-Die nachträglich durch das Amt eingezogenen Unterhaltsbeiträge werden
-in erster Linie zur Deckung der gewährten Vorschüsse und gegebenenfalls
-für die entstandenen Kosten verwendet.
-1
+<sup>5</sup> Die von der IBU aufbewahrten Daten werden ebenso behandelt wie das Dossier der Person.
 
-Art. 10
+# 5 Inkasso- und Eintreibungsverfahren
 
-Vorgehen des Amtes
+###### Art. 27 Rechnungsstellung
 
-Das Amt benachrichtigt sofort den Schuldner des Unterhaltsbeitrages,
-dass es einen Vorschuss zugesprochen hat, und dass es in die Rechte des
-Gläubigers tritt.
-1
+<sup>1</sup> Die Rechnungsstellung erfolgt durch die IBU mit Sorgfalt.
 
-Es trifft alle nützlichen Massnahmen, die dazu dienen, von den Schuldnern die Zahlung des Unterhaltsbeitrages, sowie die Rückerstattung der
-Vorschüsse, der Zinse und der Unkosten zu erwirken.
-2
+<sup>2</sup> Grundsätzlich muss sich die Rechnung auf einen Unterhaltstitel, einen Entscheid oder ein als Schuldanerkennung geltendes Dokument stützen.
 
-5
+###### Art. 28 Schulderlass
 
-850.301
-Wenn die Verhältnisse des Interessierten es erfordern und sein Einverständnis oder jenes seines gesetzlichen Vertreters vorliegt, kann das Amt
-bei Organisationen oder hilfsbereiten Personen alle Vorkehren treffen und
-die im Artikel 3 des Gesetzes vorgesehenen sozialen Einrichtungen beanspruchen.
-3
+<sup>1</sup> Für Forderungen, die nicht dem Staat, sondern dem Gläubiger, der die IBU beauftragt hat, gehören, liegt die Zuständigkeit für den vollständigen oder teilweisen Verzicht auf die Forderung und/oder der Zinsen beim Gläubiger.
 
-Art. 11
+<sup>2</sup> Schuldnern, die in Not geraten oder aus anderen Gründen in eine Lage versetzt worden sind, in der die Bezahlung der Forderung und/oder der Zinsen zu einer grossen Härte würde, können die gegenüber dem Staat geschuldeten Beträge ganz oder teilweise erlassen werden, sofern grundsätzlich keine Aussicht auf Verbesserung ihrer finanziellen Situation besteht und kein laufender Unterhaltsbeitrag mehr geschuldet wird.
 
-Entscheid
+<sup>3</sup> Bei der Behandlung der Erlassgesuche wird nicht nur der finanziellen Situation des Schuldners Rechnung getragen, sondern auch seinem Verhalten.
 
-Das Amt entscheidet gemäss den Verfahrensbestimmungen der kantonalen Gesetzgebung. Die Entscheide über Vorschüsse sind grundsätzlich ein
-Jahr gültig. Alle neu eintretenden Tatbestände, welche die Lage des
-Schuldners oder des Berechtigten beeinflussen, berechtigen jedoch das
-Amt zu einem neuen Entscheid.
-1
+<sup>4</sup> Wenn die IBU mit dem Dossier befasst wird, liegt die Zuständigkeit für die Entscheidung über Erlassgesuche für dem Staat gehörende Forderungen:
 
-Jede Veränderung der Situation (Heirat, Volljährigkeit, Tod, neuer Arbeitgeber usw.), sowohl des Gläubigers als auch des Schuldners, ist dem Amt
-durch die Personen, die daraus irgendeinen Nutzen ziehen könnten, unverzüglich zu melden.
-2
+- a) bis 5'000 Franken beim Verantwortlichen der IBU;
+- b) bis 10'000 Franken beim Vorsteher der Koordinationsstelle für soziale Leistungen (KSSL);
+- c) bis 50'000 Franken beim Vorsteher der Dienststelle für Sozialwesen (DSW);
+- d) bis 200'000 Franken beim Vorsteher des Departements für Sozialwesen;
+- e) darüber hinaus beim Staatsrat.
 
-Das Amt übermittelt ein Doppel seines Entscheides an die interessierten
-Personen und Organe, insbesondere an die Gemeinde.
-3
+###### Art. 29 Verrechnung
 
-Art. 12
+<sup>1</sup> Der Staat kann Forderungen Dritter ihm gegenüber mit seinen Forderungen gegenüber denselben Dritten gemäss den Bestimmungen, die sich aus einer analogen Anwendung der Artikel 120 fortfolgende des Obligationenrechts (OR) ergeben, verrechnen.
 
-Indexierung
+###### Art. 30 Annullierung der Rechnung
 
-Die in Artikel 4 dieses Reglements festgelegten Beträge werden jährlich
-dem Landesindex der schweizerischen Konsumentenpreise angepasst. *
-1
+<sup>1</sup> Eine Rechnung kann nur im Falle eines Fehlers oder aufgrund der Tatsache, dass der Betrag nicht geschuldet wird, insbesondere bei einer rückwirkenden Änderung des Unterhaltstitels, ganz oder teilweise annulliert werden.
 
-Art. 13
+###### Art. 31 Abschreibung der Forderung
 
-Gegenseitigkeit
+<sup>1</sup> Eine gänzliche oder teilweise Abschreibung der Forderung wird vorgenommen bei:
 
-Das Amt interveniert auch, im Sinne von Artikel 2 auf Ersuchen der zuständigen Behörde eines andern Kantons, der Gegenrecht gewährt, gegen
-einen im Kanton wohnhaften Schuldner.
-1
+- a) Ausstellung eines Verlustscheins nach Pfändung;
+- b) Ausstellung eines Verlustscheins nach Konkurs;
+- c) Erlöschen der Forderung aufgrund eines Nachlassvertrages;
+- d) starker Vermutung der Uneinbringlichkeit der Forderung;
+- e) ausländischem Wohnsitz oder unbekanntem Aufenthalt des Schuldners, wenn kein Unterhaltsbeitrag mehr geschuldet wird;
+- f) Kosten, die dem Schuldner nicht auferlegt werden können;
+- g) Schulderlass;
+- h) Unmöglichkeit der Geltendmachung der Forderung infolge eines Todesfalls;
+- i) unverhältnismässig hohen Aufwendungen im Verhältnis zum erhofften Eintreibungsergebnis.
 
-Art. 14 *
+<sup>2</sup> Bei Forderungen, die nicht dem Staat, sondern dem Gläubiger gehören, der die IBU beauftragt hat, liegt die Entscheidungskompetenz hinsichtlich der Abschreibung von Forderungen bei der IBU.
 
-…
+<sup>3</sup> Bei dem Staat gehörenden Forderungen sind die Entscheidungskompetenzen hinsichtlich der Abschreibung von Forderungen gemäss Artikel 26 Absatz 4 dieser Verordnung geregelt. In den Fällen aus den vorstehenden Buchstaben a, b und h verfügt die IBU über uneingeschränkte Kompetenz.
 
-Art. 15
+CSW RO/AGS 2021-162
 
-Schlussbestimmungen
+# Änderungstabelle - Nach Beschluss
 
-Das Departement für Gesundheit, Sozialwesen und Energie ist mit der
-Ausführung dieses Reglements beauftragt. Der Staatsrat setzt das Inkrafttreten dieses Reglements fest. *
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 01.12.2021 | 01.01.2022 | Erlass | Erstfassung | RO/AGS 2021-162 |
 
-6
+# Änderungstabelle - Nach Artikel
 
-850.301
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 01.12.2021 | 01.01.2022 | Erstfassung | RO/AGS 2021-162 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-15.04.1981
-
-Inkrafttreten
-28.08.1982
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-11.03.1998
-
-03.04.1998
-
-Art. 6
-
-totalrevidiert
-
-08.02.2006
-08.02.2006
-08.02.2006
-08.02.2006
-08.02.2006
-08.02.2006
-08.02.2006
-08.02.2006
-08.02.2006
-08.02.2006
-16.05.2012
-16.05.2012
-16.05.2012
-
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-12.12.2012
-12.12.2012
-12.12.2012
-
-Art. 1
-Art. 3 Abs. 3
-Art. 4
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 12 Abs. 1
-Art. 14
-Art. 15 Abs. 1
-Art. 4
-Art. 7
-Art. 12 Abs. 1
-
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-aufgehoben
-geändert
-
-Quelle Publikation
-RO/AGS 1982 f 181 | d
-193
-RO/AGS 1998 f 284 | d
-312
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 5/2013
-BO/Abl. 5/2013
-BO/Abl. 5/2013
-
-7
-
-850.301
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-15.04.1981
-
-Inkrafttreten
-28.08.1982
-
-Änderung
-Erstfassung
-
-Art. 1
-Art. 3 Abs. 3
-Art. 4
-Art. 4
-Art. 6
-
-08.02.2006
-08.02.2006
-08.02.2006
-16.05.2012
-11.03.1998
-
-01.01.2006
-01.01.2006
-01.01.2006
-12.12.2012
-03.04.1998
-
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-
-Art. 6
-Art. 7
-Art. 7
-Art. 8
-Art. 9
-Art. 12 Abs. 1
-Art. 12 Abs. 1
-Art. 14
-Art. 15 Abs. 1
-
-08.02.2006
-08.02.2006
-16.05.2012
-08.02.2006
-08.02.2006
-08.02.2006
-16.05.2012
-08.02.2006
-08.02.2006
-
-01.01.2006
-01.01.2006
-12.12.2012
-01.01.2006
-01.01.2006
-01.01.2006
-12.12.2012
-01.01.2006
-01.01.2006
-
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-geändert
-
-8
-
-Quelle Publikation
-RO/AGS 1982 f 181 | d
-193
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 5/2013
-RO/AGS 1998 f 284 | d
-312
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 5/2013
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 13/2006
-BO/Abl. 5/2013
-BO/Abl. 13/2006
-BO/Abl. 13/2006
+[^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Frau oder Mann
