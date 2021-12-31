@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales (OPGA)"
 short: "OPGA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-569-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-569-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la partie générale du droit des assurances sociales
 
 (OPGA)
 
-du 11 septembre 2002 (Etat le 1<sup>er</sup> janvier 2021)
+du 11 septembre 2002 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -87,7 +87,7 @@ Sont pris en considération pour effectuer le calcul des dépenses reconnues pre
 
 - a. pour les personnes vivant à domicile: comme loyer, le montant maximal respectif au sens de l’art. 10, al. 1, let. b, LPC;
 - b. pour les personnes vivant dans un home ou dans un hôpital: un montant de 4800 francs par an pour les dépenses personnelles;
-- c. pour toutes les personnes, comme montant forfaitaire pour l’assurance obligatoire des soins: la prime la plus élevée pour la catégorie de personnes en cause, conformément à la version en vigueur de l’ordonnance du DFI relative aux primes moyennes cantonales et régionales de l’assurance obligatoire des soins pour le calcul des prestations complémentaires[^9].
+- c.[^9] pour toutes les personnes, comme montant forfaitaire pour l’assurance obligatoire des soins: la prime la plus élevée pour la catégorie de personnes en cause, conformément à la version en vigueur de l’ordonnance du Département fédéral de l’intérieur (DFI) relative aux primes moyennes cantonales et régionales de l’assurance obligatoire des soins pour le calcul des prestations complémentaires.
 
 <sup>3</sup> L’imputation de la fortune des personnes vivant dans un home ou dans un hôpital s’élève à un quinzième; pour les bénéficiaires de rente de vieillesse vivant dans un home ou dans un hôpital, elle équivaut à un dixième. Pour un invalide partiel, seul le revenu effectivement réalisé est pris en considération. Une éventuelle limite cantonale pour les frais de home n’est pas prise en considération.
 
@@ -202,46 +202,157 @@ N’est pas considéré comme librement visible depuis un lieu accessible au pub
 
 <sup>3</sup> Pour déterminer la localisation, seuls peuvent être utilisés les instruments qui servent à cette fin conformément à leur usage, comme les appareils de localisation par satellite. L’utilisation d’aéronefs est interdite.
 
-## Section 3 Gestion, conservation, consultation et destruction des dossiers; notification des jugements et arrêts (art. 43a, al. 9, let. a, 46 et 47 LPGA)[^17]
+## Section 2a[^17] Expertise
 
-###### Art. 8[^18] Gestion des documents
+###### Art. 7j Recherche de consensus
+
+<sup>1</sup> Si une partie récuse un expert en vertu de l’art. 44, al. 2, LPGA, l’assureur doit examiner les motifs de récusation. En l’absence de motif de récusation, les parties tentent de trouver un consensus.
+
+<sup>2</sup> La recherche de consensus peut être effectuée par oral ou par écrit et doit être consignée dans les dossiers.
+
+<sup>3</sup> Si un mandat d’expertise est attribué de manière aléatoire, il n’y a pas lieu de rechercher un consensus.
+
+###### Art. 7k Enregistrement sonore de l’entretien
+
+<sup>1</sup> L’entretien au sens de l’art. 44, al. 6, LPGA comprend l’ensemble de l’entrevue de bilan. Celle-ci inclut l’anamnèse et la description, par l’assuré, de l’atteinte à sa santé.
+
+<sup>2</sup> Lorsqu’il annonce une expertise, l’assureur doit informer l’assuré que l’entretien fera l’objet d’un enregistrement sonore au sens de l’art. 44, al. 6, LPGA, du but de l’enregistrement, ainsi que de la possibilité d’y renoncer.
+
+<sup>3</sup>
+
+Au moyen d’une déclaration écrite adressée à l’organe d’exécution, l’assuré peut:
+
+- a. annoncer avant l’expertise qu’il renonce à l’enregistrement sonore;
+- b. demander la destruction de l’enregistrement jusqu’à dix jours après l’entretien.
+
+<sup>4</sup> Avant l’entretien, il peut révoquer sa renonciation au sens de l’al. 3, let. a, auprès de l’organe d’exécution.
+
+<sup>5</sup> L’enregistrement sonore doit être réalisé par l’expert conformément à des prescriptions techniques simples. Les assureurs garantissent l’uniformité de ces prescriptions dans les mandats d’expertise. L’expert veille à ce que l’enregistrement sonore de l’entretien se déroule correctement sur le plan technique.
+
+<sup>6</sup> L’assuré et l’expert doivent tous deux confirmer oralement le début et la fin de l’entretien au début et à la fin de l’enregistrement sonore, en précisant l’heure. Ils confirment de la même manière toute interruption de l’enregistrement.
+
+<sup>7</sup> Les experts et les centres d’expertise transmettent l’enregistrement sonore à l’assureur sous forme électronique sécurisée en même temps que l’expertise.
+
+<sup>8</sup> Si l’assuré, après avoir écouté l’enregistrement sonore et constaté des manquements techniques, conteste le caractère vérifiable de l’expertise, l’assuré et l’organe d’exécution tentent de s’accorder sur la suite de la procédure.
+
+###### Art. 7l Utilisation et destruction de l’enregistrement sonore de l’entretien
+
+<sup>1</sup> L’enregistrement sonore ne peut être écouté que par l’assuré, l’assureur ayant mandaté l’expertise et les autorités décisionnaires dans le cadre de la procédure administrative, de la procédure d’opposition (art. 52 LPGA), de la révision et de la reconsidération (art. 53 LPGA) ainsi qu’en cas de contentieux (art. 56 et 62 LPGA); cela vaut également pour la procédure de préavis au sens de l’art. 57*a* de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^18].
+
+<sup>2</sup> La Commission fédérale d’assurance qualité des expertises médicales est également habilitée à écouter les enregistrements sonores dans le cadre des tâches énoncées à l’art. 7*p*, al. 4 et 5.
+
+<sup>3</sup> Dès que la procédure pour laquelle l’expertise a été mandatée est terminée et que la décision qui en découle est entrée en force, l’assureur peut détruire l’enregistrement sonore en accord avec l’assuré.
+
+###### Art. 7m Exigences concernant les experts
+
+<sup>1</sup>
+
+Les experts médicaux peuvent réaliser des expertises au sens de l’art. 44, al. 1, LPGA s’ils:
+
+- a. disposent d’un titre postgrade au sens de l’art. 2, al. 1, let. b et c, de l’ordonnance du 27 juin 2007 sur les professions médicales[^19];
+- b. sont inscrits dans le registre visé à l’art. 51, al. 1, de la loi fédérale du 23 juin 2006 sur les professions médicales (LPMéd)[^20];
+- c. possèdent une autorisation de pratiquer valable ou ont rempli leur obligation de s’annoncer, pour autant que l’art. 34 ou 35 LPMéd l’exige, et
+- d. disposent d’au moins cinq ans d’expérience clinique.
+
+<sup>2</sup> Les spécialistes en médecine interne générale, en psychiatrie et en psychothérapie, en neurologie, en rhumatologie, en orthopédie ou en chirurgie orthopédique et en traumatologie de l’appareil locomoteur doivent être titulaires d’une certification de l’association Médecine d’assurance suisse (Swiss Insurance Medicine, SIM). Font exception les médecins-chefs et les chefs de service des hôpitaux universitaires.[^21]
+
+<sup>3</sup> Les experts en neuropsychologie doivent satisfaire aux exigences de l’art. 50*b* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^22].
+
+<sup>4</sup> Avec le consentement de l’assuré, il peut être renoncé à certaines des exigences visées aux al. 1 à 3, pour autant que des raisons objectives le nécessitent.
+
+<sup>5</sup> Des personnes ne remplissant pas encore toutes les exigences visées aux al. 1 à 3 peuvent établir des expertises dans le cadre de leur formation universitaire, postgrade et continue. L’expertise est effectuée sous la supervision directe et personnelle des médecins spécialistes ou des neuropsychologues remplissant les conditions énoncées aux al. 1 à 3.
+
+###### Art. 7n Fourniture de documents
+
+Les experts et les centres d’expertises doivent fournir sur demande aux assureurs, aux organes d’exécution des différentes assurances sociales et aux tribunaux compétents les documents nécessaires à la vérification de leurs qualifications professionnelles et du respect des exigences qualitatives.
+
+###### Art. 7o Commission fédérale d’assurance qualité des expertises médicales: composition
+
+La Commission fédérale d’assurance qualité des expertises médicales se compose du président et de douze membres, dont:
+
+- a. deux représentants des assurances sociales;
+- b. un représentant des centres d’expertises;
+- c. trois représentants du corps médical;
+- d. un représentant des neuropsychologues;
+- e. deux représentants des milieux scientifiques;
+- f. un représentant des institutions de formation de la médecine des assurances;
+- g. deux représentants des organisations de patients et de personnes en situation de handicap.
+
+###### Art. 7p Commission fédérale d’assurance qualité des expertises médicales: tâches
+
+<sup>1</sup>
+
+La commission formule des recommandations concernant:
+
+- a. les exigences et les normes de qualité pour le processus d’expertise;
+- b. les critères pour l’activité et la formation universitaire, postgrade et continue des experts;
+- c. les critères pour l’accréditation des centres d’expertises et leur activité;
+- d. les critères et les outils pour l’évaluation qualitative des expertises.
+
+<sup>2</sup> La commission surveille le respect des critères définis aux let. a à d par les experts et les centres d’expertises et peut formuler des recommandations sur la base de cette surveillance.
+
+<sup>3</sup> Elle publie les recommandations.
+
+<sup>4</sup> Elle peut exiger des assureurs et des organes d’exécution des différentes assurances sociales qu’ils lui fournissent les documents et les expertises nécessaires au contrôle du respect des critères définis à l’al. 1.
+
+<sup>5</sup> Si les assureurs ou les organes d’exécution des différentes assurances sociales constatent un manquement systématique, par les centres d’expertises, au respect des critères énoncés à l’al. 1, ils peuvent fournir à la commission les documents et expertises nécessaires au contrôle de la qualité.
+
+###### Art. 7q Commission fédérale d’assurance qualité des expertises médicales: organisation
+
+<sup>1</sup>
+
+La commission établit un règlement d’organisation. Celui-ci règle notamment les aspects suivants:
+
+- a. le mode de travail de la commission;
+- b. le recours à des experts pour les travaux de recherche scientifique ou pour la mise en œuvre d’évaluations;
+- c. la rédaction de rapports sur les activités et les recommandations de la commission.
+
+<sup>2</sup> Le DFI approuve le règlement d’organisation.
+
+<sup>3</sup> Le secrétariat de la commission est subordonné au président pour les questions de fond et à l’OFAS pour les questions administratives.
+
+<sup>4</sup> Le président, les membres de la commission et les collaborateurs du secrétariat sont soumis à l’obligation de garder le secret au sens de l’art. 33 LPGA.
+
+## Section 3 Gestion, conservation, consultation et destruction des dossiers; notification des jugements et arrêts (art. 43a, al. 9, let. a, 46 et 47 LPGA)[^23]
+
+###### Art. 8[^24] Gestion des documents
 
 <sup>1</sup> Les dossiers sont gérés systématiquement et dans l’ordre chronologique.
 
 <sup>2</sup> Un bordereau complet fournissant des informations claires et sans équivoque sur le contenu des différents documents est tenu pour chaque dossier.
 
-###### Art. 8a[^19] Conservation des dossiers
+###### Art. 8a[^25] Conservation des dossiers
 
 <sup>1</sup> Les dossiers sont conservés de manière sûre et appropriée, et de sorte qu’ils ne puissent subir aucun dommage.
 
 <sup>2</sup> Ils sont protégés par des mesures architecturales, techniques et organisationnelles appropriées contre les accès non autorisés, les modifications non enregistrées et le risque de perte.
 
-###### Art. 8b[^20] Forme de la consultation du dossier[^21]
+###### Art. 8b[^26] Forme de la consultation du dossier[^27]
 
 <sup>1</sup> L’assureur peut subordonner la consultation du dossier à une demande écrite.
 
-<sup>2</sup> La consultation du dossier a lieu en principe au siège de l’assureur ou de ses organes d’exécution. Sur demande du requérant, l’assureur peut lui fournir les copies des pièces du dossier. Sont réservés les art. 47, al. 2, LPGA et 8, al. 5, de la loi fédérale du 19 juin 1992 sur la protection des données[^22].
+<sup>2</sup> La consultation du dossier a lieu en principe au siège de l’assureur ou de ses organes d’exécution. Sur demande du requérant, l’assureur peut lui fournir les copies des pièces du dossier. Sont réservés les art. 47, al. 2, LPGA et 8, al. 5, de la loi fédérale du 19 juin 1992 sur la protection des données[^28].
 
 <sup>3</sup>
 
 L’assureur doit remettre pour consultation les pièces du dossier ou des copies de celles-ci:
 
 - a. aux autorités;
-- b. aux autres assureurs, ainsi qu’aux personnes habilitées à représenter les parties devant les tribunaux au sens de l’art. 2 de la loi du 23 juin 2000 sur la libre circulation des avocats[^23].
+- b. aux autres assureurs, ainsi qu’aux personnes habilitées à représenter les parties devant les tribunaux au sens de l’art. 2 de la loi du 23 juin 2000 sur la libre circulation des avocats[^29].
 
-###### Art. 8c[^24] Consultation du matériel recueilli lors d’une observation
+###### Art. 8c[^30] Consultation du matériel recueilli lors d’une observation
 
 <sup>1</sup> Si l’assureur informe l’assuré de vive voix dans ses locaux de l’observation qui a été réalisée, il présente à celui-ci l’intégralité du matériel recueilli et lui indique qu’il peut en demander la copie.
 
 <sup>2</sup> Si l’assureur informe l’assuré de l’observation par écrit, il lui offre la possibilité de consulter l’intégralité du matériel recueilli dans ses locaux. Il lui indique qu’il peut en demander la copie.
 
-###### Art. 9 Frais de consultation du dossier[^25]
+###### Art. 9 Frais de consultation du dossier[^31]
 
 <sup>1</sup> La consultation du dossier est en principe gratuite.
 
-<sup>2</sup> Un émolument calculé conformément à l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^26] peut être perçu si la consultation du dossier occasionne un volume de travail particulièrement important. Est réservé l’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^27].
+<sup>2</sup> Un émolument calculé conformément à l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^32] peut être perçu si la consultation du dossier occasionne un volume de travail particulièrement important. Est réservé l’art. 2 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^33].
 
-###### Art. 9a[^28] Destruction des dossiers
+###### Art. 9a[^34] Destruction des dossiers
 
 <sup>1</sup> Les dossiers sans intérêt archivistique sont détruits passé le délai de conservation, à moins que la loi n’en dispose autrement.
 
@@ -251,11 +362,11 @@ L’assureur doit remettre pour consultation les pièces du dossier ou des copie
 
 <sup>4</sup> Les dossiers qui, immédiatement après l’observation, n’ont pas pu servir de preuve justifiant une modification des prestations sont détruits dans les trois mois qui suivent l’entrée en force de la décision (art. 43*a*, al. 8, LPGA). La destruction est confirmée par écrit à la personne ayant fait l’objet de l’observation.
 
-###### Art. 9b[^29] Notification des jugements et arrêts
+###### Art. 9b[^35] Notification des jugements et arrêts
 
 Les organes d’exécution remettent à l’expert au sens de l’art. 44 LPGA qui a établi une expertise médicale une copie des jugements et arrêts des tribunaux cantonaux des assurances, du Tribunal administratif fédéral et du Tribunal fédéral pour lesquels son expertise a servi de moyen de preuve.
 
-## Section 4 Procédure d’opposition (art. 52 LPGA)[^30]
+## Section 4 Procédure d’opposition (art. 52 LPGA)[^36]
 
 ###### Art. 10 Principe
 
@@ -265,8 +376,8 @@ Les organes d’exécution remettent à l’expert au sens de l’art. 44 LPGA q
 
 Doit être formée par écrit l’opposition contre une décision:
 
-- a. sujette à opposition, conformément à l’art. 52 LPGA, et qui a pour objet une prestation ou la restitution d’une prestation fondées sur la loi fédérale du 25 juin 1982 sur l’assurance-chômage[^31];
-- b. prise par un organe d’exécution en matière de sécurité au travail au sens des art. 47 à 51 de l’ordonnance du 19 décembre 1983 sur la prévention des accidents[^32].
+- a. sujette à opposition, conformément à l’art. 52 LPGA, et qui a pour objet une prestation ou la restitution d’une prestation fondées sur la loi fédérale du 25 juin 1982 sur l’assurance-chômage[^37];
+- b. prise par un organe d’exécution en matière de sécurité au travail au sens des art. 47 à 51 de l’ordonnance du 19 décembre 1983 sur la prévention des accidents[^38].
 
 <sup>3</sup> Dans les autres cas, l’opposition peut être formée au choix par écrit ou par oral, lors d’un entretien personnel.
 
@@ -292,11 +403,11 @@ L’opposition a un effet suspensif, sauf:
 
 <sup>2</sup> Si l’assureur envisage de modifier la décision au détriment de l’opposant, il donne à ce dernier l’occasion de retirer son opposition.
 
-## Section 5[^33] Frais d’assistance gratuite d’un conseil juridique (art. 37, al. 4, LPGA)[^34]
+## Section 5[^39] Frais d’assistance gratuite d’un conseil juridique (art. 37, al. 4, LPGA)[^40]
 
 ###### Art. 12a
 
-Les art. 8 à 13 du règlement du 11 décembre 2006 concernant les frais, dépens et indemnités fixés par le Tribunal administratif fédéral[^35] sont applicables par analogie aux frais d’avocat d’une partie au bénéfice de l’assistance gratuite d’un conseil juridique.
+Les art. 8 à 13 du règlement du 11 décembre 2006 concernant les frais, dépens et indemnités fixés par le Tribunal administratif fédéral[^41] sont applicables par analogie aux frais d’avocat d’une partie au bénéfice de l’assistance gratuite d’un conseil juridique.
 
 # Chapitre 3 Subrogation (art. 72 LPGA)
 
@@ -306,15 +417,15 @@ Les assureurs qui disposent du droit de recours au sens des art. 72 à 75 LPGA p
 
 ###### Art. 14 Exercice du recours de l’AVS/AI
 
-<sup>1</sup> L’OFAS fait valoir les droits de recours de l’assurance-vieillesse et survivants et de l’assurance-invalidité, en collaboration avec les caisses de compensation et les offices AI. Il passe à cet effet les conventions nécessaires avec les caisses de compensation et les offices AI.[^36]
+<sup>1</sup> L’OFAS fait valoir les droits de recours de l’assurance-vieillesse et survivants et de l’assurance-invalidité, en collaboration avec les caisses de compensation et les offices AI. Il passe à cet effet les conventions nécessaires avec les caisses de compensation et les offices AI.[^42]
 
 <sup>2</sup> Lorsqu’elles exercent leur propre droit de recours, la Caisse nationale suisse d’assurance en cas d’accidents ou l’assurance militaire font également valoir le recours de l’assurance-vieillesse et survivants et celui de l’assurance-invalidité. L’OFAS passe à cet effet des conventions avec elles.
 
 ###### Art. 15 Exercice du recours de l’assurance-chômage
 
-Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage[^37] exercent les prétentions récursoires de l’assurance-chômage. Celles-ci peuvent également être exercées par le Secrétariat d’État à l’économie.
+Les organes d’exécution de l’assurance-chômage compétents en vertu de la loi fédérale du 25 juin 1982 sur l’assurance-chômage[^43] exercent les prétentions récursoires de l’assurance-chômage. Celles-ci peuvent également être exercées par le Secrétariat d’État à l’économie.
 
-###### Art. 16[^38] Rapports entre plusieurs assureurs sociaux
+###### Art. 16[^44] Rapports entre plusieurs assureurs sociaux
 
 Lorsque plusieurs assureurs sociaux participent au recours, ils doivent procéder entre eux à la répartition des montants récupérés proportionnellement aux prestations concordantes déjà versées ou dues par chacun d’eux.
 
@@ -327,7 +438,7 @@ Les assureurs participant au recours désignent parmi eux celui qui les représe
 - c. par l’assurance-maladie;
 - d. par l’AVS/AI.
 
-# Chapitre 3a[^39] Exécution de conventions internationales en matière de sécurité sociale
+# Chapitre 3a[^45] Exécution de conventions internationales en matière de sécurité sociale
 
 ## Section 1 Désignation des compétences
 
@@ -338,9 +449,9 @@ Les assureurs participant au recours désignent parmi eux celui qui les représe
 Les autorités compétentes au sens de l’art. 75*a* LPGA sont:
 
 - a. pour toutes les prestations de sécurité sociale, à l’exception des prestations de chômage: l’OFAS;
-- b. pour les prestations de chômage: l’organe de compensation de l’assurance-chômage visé à l’art. 83 de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^40].
+- b. pour les prestations de chômage: l’organe de compensation de l’assurance-chômage visé à l’art. 83 de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^46].
 
-<sup>2</sup> Elles peuvent conclure des accords lorsque le règlement (CE) n<sup>o</sup> 883/2004[^41] le prévoit, notamment en vertu des art. 16, par. 1, 35, par. 3, 41, par. 2, 65, par. 8, et 84, par. 4.
+<sup>2</sup> Elles peuvent conclure des accords lorsque le règlement (CE) n<sup>o</sup> 883/2004[^47] le prévoit, notamment en vertu des art. 16, par. 1, 35, par. 3, 41, par. 2, 65, par. 8, et 84, par. 4.
 
 <sup>3</sup> Elles représentent la Suisse auprès de la commission administrative pour la coordination des systèmes de sécurité sociale au sens de l’art. 72, auprès de la commission technique pour le traitement de l’information au sens de l’art. 73 et auprès de la commission des comptes au sens de l’art. 74 du règlement (CE) n<sup>o</sup> 883/2004.
 
@@ -348,17 +459,17 @@ Les autorités compétentes au sens de l’art. 75*a* LPGA sont:
 
 Les organismes de liaison au sens de l’art. 75*a* LPGA sont:
 
-- a. pour les prestations de maladie et de maternité: l’institution commune au sens l’art. 18 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^42], dans la mesure où elle n’est pas déjà l’organisme de liaison en vertu de l’art. 19 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^43];
+- a. pour les prestations de maladie et de maternité: l’institution commune au sens l’art. 18 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^48], dans la mesure où elle n’est pas déjà l’organisme de liaison en vertu de l’art. 19 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^49];
 - b.
   pour les prestations d’invalidité:
-  - 1. dans le domaine de l’assurance-invalidité: l’office AI pour les assurés résidant à l’étranger au sens de l’art. 56 de la loi du 19 juin 1959 sur l’assurance-invalidité (LAI)[^44],
-  - 2. dans le domaine de la prévoyance professionnelle: le fonds de garantie au sens de l’art. 54, al. 2, let. a, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (LPP)[^45];
+  - 1. dans le domaine de l’assurance-invalidité: l’office AI pour les assurés résidant à l’étranger au sens de l’art. 56 de la loi du 19 juin 1959 sur l’assurance-invalidité (LAI)[^50],
+  - 2. dans le domaine de la prévoyance professionnelle: le fonds de garantie au sens de l’art. 54, al. 2, let. a, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (LPP)[^51];
 - c.
   pour les prestations de vieillesse et de décès:
-  - 1. dans le domaine de l’assurance-vieillesse et survivants: la Caisse suisse de compensation au sens de l’art. 113 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^46],
+  - 1. dans le domaine de l’assurance-vieillesse et survivants: la Caisse suisse de compensation au sens de l’art. 113 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^52],
   - 2. dans le domaine de la prévoyance professionnelle: le fonds de garantie;
-- d. pour les prestations d’accidents professionnels et de maladie professionnelle: la Caisse nationale suisse d’assurance en cas d’accidents (CNA) au sens de l’art. 61 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^47];
-- e. pour les prestations de chômage: l’organe de compensation de l’assurance-chômage au sens de l’art. 83 LACI[^48];
+- d. pour les prestations d’accidents professionnels et de maladie professionnelle: la Caisse nationale suisse d’assurance en cas d’accidents (CNA) au sens de l’art. 61 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^53];
+- e. pour les prestations de chômage: l’organe de compensation de l’assurance-chômage au sens de l’art. 83 LACI[^54];
 - f. pour les prestations familiales: l’OFAS;
 - g. pour la détermination de la législation applicable: l’OFAS.
 
@@ -366,7 +477,7 @@ Les organismes de liaison au sens de l’art. 75*a* LPGA sont:
 
 Les institutions compétentes au sens de l’art. 75*a* LPGA sont:
 
-- a. pour les prestations de maladie et de maternité, excepté l’allocation de maternité: l’assureur au sens de la LAMal[^49];
+- a. pour les prestations de maladie et de maternité, excepté l’allocation de maternité: l’assureur au sens de la LAMal[^55];
 - b.
   pour les prestations d’invalidité:
   - 1.
@@ -389,21 +500,21 @@ Les institutions compétentes au sens de l’art. 75*a* LPGA sont:
   pour les prestations d’accidents professionnels et de maladie professionnelle:
   - 1. s’agissant des salariés: l’assureur-accidents auquel l’employeur est affilié,
   - 2. s’agissant des indépendants: l’assureur-accidents auprès duquel la personne concernée est assurée;
-- f. pour les prestations de chômage: la caisse de chômage choisie par le chômeur ainsi que l’office régional de placement compétent au sens de l’art. 85*b* LACI[^50];
+- f. pour les prestations de chômage: la caisse de chômage choisie par le chômeur ainsi que l’office régional de placement compétent au sens de l’art. 85*b* LACI[^56];
 - g.
   pour les allocations familiales:
-  - 1. au sens de la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^51]: les caisses de compensation pour allocations familiales visées à l’art. 14 LAFam,
-  - 2. au sens de la loi du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)[^52]: la caisse de compensation AVS;
-- h. pour le recouvrement de créances étrangères en Suisse: la Centrale de compensation (CdC) au sens de l’art. 71 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^53];
+  - 1. au sens de la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^57]: les caisses de compensation pour allocations familiales visées à l’art. 14 LAFam,
+  - 2. au sens de la loi du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)[^58]: la caisse de compensation AVS;
+- h. pour le recouvrement de créances étrangères en Suisse: la Centrale de compensation (CdC) au sens de l’art. 71 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^59];
 - i. pour la détermination de la législation applicable: la caisse de compensation AVS.
 
 ###### Art. 17d Institutions d’entraide
 
 <sup>1</sup>
 
-Les institutions d’entraide au sens des actes juridiques de l’UE, dans la version qui lie la Suisse en vertu de l’annexe II, section A, ch. 1 à 4, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^54], sont:
+Les institutions d’entraide au sens des actes juridiques de l’UE, dans la version qui lie la Suisse en vertu de l’annexe II, section A, ch. 1 à 4, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^60], sont:
 
-- a. pour les prestations de maladie et de maternité: l’institution commune au sens de l’art. 18 LAMal[^55], dans la mesure où elle n’est pas déjà institution d’entraide en vertu de l’art. 19 OAMal[^56];
+- a. pour les prestations de maladie et de maternité: l’institution commune au sens de l’art. 18 LAMal[^61], dans la mesure où elle n’est pas déjà institution d’entraide en vertu de l’art. 19 OAMal[^62];
 - b. pour les prestations d’accidents professionnels et de maladie professionnelle; la CNA.
 
 <sup>2</sup> Elles assument également les tâches visées à l’al. 1 dans le cadre d’autres conventions internationales en matière de sécurité sociale.
@@ -493,7 +604,7 @@ Pour les institutions qui sont raccordées au point d’accès électronique par
 
 # Chapitre 4 Autres dispositions
 
-###### Art. 18[^57] Volume de travail particulier requis dans le cadre de l’assistance administrative (art. 32 LPGA)
+###### Art. 18[^63] Volume de travail particulier requis dans le cadre de l’assistance administrative (art. 32 LPGA)
 
 <sup>1</sup>
 
@@ -504,11 +615,11 @@ L’assistance administrative fait l’objet d’une indemnisation si:
 
 <sup>2</sup> Dans les cas visés à l’art. 32, al. 3, LPGA, l’organisme auquel il est demandé de communiquer des données peut prélever un émolument si la communication des données entraîne un volume de travail particulier ou que les demandes revêtent un caractère systématique.
 
-###### Art. 18a[^58] Applicabilité de l’ordonnance générale sur les émoluments
+###### Art. 18a[^64] Applicabilité de l’ordonnance générale sur les émoluments
 
-Sauf règles particulières de la présente ordonnance, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments [^59] s’appliquent.
+Sauf règles particulières de la présente ordonnance, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments [^65] s’appliquent.
 
-###### Art. 18b[^60] Dispositions transitoires relatives à la modification du 7 juin 2019
+###### Art. 18b[^66] Dispositions transitoires relatives à la modification du 7 juin 2019
 
 <sup>1</sup> Lorsque les conditions en matière de formation initiale ou continue visées à l’art. 7*b*, al. 1, let. e, ne sont pas remplies, une autorisation peut être accordée pendant les six mois qui suivent l’entrée en vigueur de la modification du 7 juin 2019 pour une période de deux ans, à condition que le requérant remplisse toutes les autres conditions d’autorisation et qu’il ait effectué au moins 20 surveillances pour des assureurs sociaux pendant les sept ans précédant l’entrée en vigueur de la modification du 7 juin 2019.
 
@@ -518,6 +629,10 @@ Sauf règles particulières de la présente ordonnance, les dispositions de l’
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 
+# Disposition transitoire de la modification du 3 novembre 2021[^67]
+
+Si une certification SIM au sens de l’art. 7*m*, al. 2, est requise, elle doit être obtenue dans les cinq ans qui suivent l’entrée en vigueur de la modification du 3 novembre 2021.
+
 [^1]: RS 830.1
 [^2]: RS 210
 [^3]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
@@ -526,7 +641,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 [^6]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
 [^7]: Nouvelle teneur selon le ch. I 15 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 [^8]: RS 831.30
-[^9]: RS 831.309.1
+[^9]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^10]: Abrogé par le ch. II 1 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5155).
 [^11]: Introduite par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
 [^12]: RS 311.0
@@ -534,47 +649,54 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 [^14]: RS 210
 [^15]: RS 172.041.1
 [^16]: Introduite par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^18]: Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^19]: Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^20]: Anciennement art. 8.
-[^21]: Nouvelle teneur selon le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^22]: RS 235.1
-[^23]: RS 935.61
+[^17]: Introduite par l’annexe ch. 1 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^18]: RS 831.20
+[^19]: RS 811.112.0
+[^20]: RS 811.11
+[^21]: Voir aussi la disp. trans. de la mod. du 3 nov. 2021 à la fin du texte.
+[^22]: RS 832.102
+[^23]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
 [^24]: Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^26]: RS 172.041.0
-[^27]: RS 235.11
-[^28]: Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^29]: Anciennement art. 9a. Introduit par le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^31]: RS 837.0
-[^32]: RS 832.30
-[^33]: Introduite par le ch. II de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007 (RO 2007 1075).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
-[^35]: [RO 2006 5305. RO 2008 2209 art. 22]. Voir actuellement le R du 21 fév. 2008 (RS 173.320.2).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
+[^25]: Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
+[^26]: Anciennement art. 8.
+[^27]: Nouvelle teneur selon le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^28]: RS 235.1
+[^29]: RS 935.61
+[^30]: Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
+[^32]: RS 172.041.0
+[^33]: RS 235.11
+[^34]: Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
+[^35]: Anciennement art. 9a. Introduit par le ch. II du R du 19 sept. 2014 sur l’assurance-invalidité, en vigueur depuis le 1er janv. 2015 (RO 2014 3177).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
 [^37]: RS 837.0
-[^38]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
-[^39]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
-[^40]: RS 837.0
-[^41]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale, dans la version qui lie la Suisse en vertu de l’annexe II de l’Accord du 21 juin 1999 sur la libre circulation des personnes entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part (RS 0.142.112.681) (une version consolidée, non contraignante, de ce règlement figure sous RS 0.831.109.268.1) ainsi que dans la version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE) (RS 0.632.31)
-[^42]: RS 832.10
-[^43]: RS 832.102
-[^44]: RS 831.20
-[^45]: RS 831.40
-[^46]: RS 831.101
-[^47]: RS 832.20
-[^48]: RS 837.0
-[^49]: RS 832.10
-[^50]: RS 837.0
-[^51]: RS 836.2
-[^52]: RS 836.1
-[^53]: RS 831.10
-[^54]: RS 0.142.112.681
+[^38]: RS 832.30
+[^39]: Introduite par le ch. II de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007 (RO 2007 1075).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
+[^41]: [RO 2006 5305. RO 2008 2209 art. 22]. Voir actuellement le R du 21 fév. 2008 (RS 173.320.2).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
+[^43]: RS 837.0
+[^44]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
+[^45]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
+[^46]: RS 837.0
+[^47]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale, dans la version qui lie la Suisse en vertu de l’annexe II de l’Accord du 21 juin 1999 sur la libre circulation des personnes entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part (RS 0.142.112.681) (une version consolidée, non contraignante, de ce règlement figure sous RS 0.831.109.268.1) ainsi que dans la version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE) (RS 0.632.31)
+[^48]: RS 832.10
+[^49]: RS 832.102
+[^50]: RS 831.20
+[^51]: RS 831.40
+[^52]: RS 831.101
+[^53]: RS 832.20
+[^54]: RS 837.0
 [^55]: RS 832.10
-[^56]: RS 832.102
-[^57]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
-[^58]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
-[^59]: RS 172.041.1
-[^60]: Anciennement art. 18a. Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
+[^56]: RS 837.0
+[^57]: RS 836.2
+[^58]: RS 836.1
+[^59]: RS 831.10
+[^60]: RS 0.142.112.681
+[^61]: RS 832.10
+[^62]: RS 832.102
+[^63]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
+[^64]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5149).
+[^65]: RS 172.041.1
+[^66]: Anciennement art. 18a. Introduit par le ch. I de l’O du 7 juin 2019, en vigueur depuis le 1er oct. 2019 (RO 2019 2833).
+[^67]: RO 2021 706
