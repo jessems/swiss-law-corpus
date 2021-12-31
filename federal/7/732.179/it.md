@@ -4,20 +4,20 @@ sr: "732.179"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/81"
 title: "Regolamento del DATEC del 27 gennaio 2016 sull'organizzazione, i principi e gli obiettivi degli investimenti patrimoniali, nonché le relative condizioni, del Fondo di disattivazione e del Fondo di smaltimento per gli impianti nucleari"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/81/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2016-81-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/81/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-81-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 732.179
 
-Regolamento del DATEC<br>sull’organizzazione, i principi e gli obiettivi degli investimenti patrimoniali, nonché le relative condizioni, del Fondo di disattivazione e del Fondo di smaltimento per gli impianti nucleari**[^1]**
+Regolamento del DATEC<br>sull’organizzazione, i principi e gli obiettivi degli investimenti patrimoniali, nonché le relative condizioni, del Fondo di disattivazione e del Fondo di smaltimento per gli impianti nucleari[^1]
 
-del 27 gennaio 2016 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 27 gennaio 2016 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
-visto l’articolo 29*a* capoverso 2 lettera a dell’ordinanza del 7 dicembre 2007[^2] <br>sul Fondo di disattivazione e sul Fondo di smaltimento (OFDS),
+visto l’articolo 29*a* capoverso 2 lettera a dell’ordinanza del 7 dicembre 2007[^2] sul Fondo di disattivazione e sul Fondo di smaltimento (OFDS),
 
 ordina:
 
@@ -47,9 +47,9 @@ Il presente regolamento stabilisce, a complemento di quanto previsto dalla legge
 
 ###### Art. 4 Diritto di proposta per la composizione della Commissione
 
-<sup>1</sup> I membri indipendenti propongono, all’attenzione della Commissione, uno di loro per la carica di vicepresidente. L’Ufficio federale dell’energia (UFE), d’accordo con la presidenza, propone all’attenzione della Commissione gli altri membri indipendenti.
+<sup>1</sup> I membri indipendenti propongono, all’attenzione della Commissione, uno di loro per la carica di presidente e uno di loro per la carica di vicepresidente. L’Ufficio federale dell’energia (UFE), d’accordo con la presidenza, propone all’attenzione della Commissione gli altri membri indipendenti.[^5]
 
-<sup>2</sup> I rappresentanti dei proprietari propongono, all’attenzione della Commissione, uno di loro per la carica di presidente. I proprietari propongono, all’attenzione della Commissione, i loro ulteriori rappresentanti.
+<sup>2</sup> I rappresentanti dei proprietari propongono, all’attenzione della Commissione, uno di loro quale membro del comitato della Commissione secondo l’articolo 21 capoverso 2 lettera b OFDS. I proprietari propongono, all’attenzione della Commissione, i loro ulteriori rappresentanti.[^6]
 
 <sup>3</sup> La Commissione propone al DATEC, all’attenzione del Consiglio federale, i candidati alla presidenza, alla vicepresidenza e gli altri membri. Il Dipartimento federale delle finanze propone al Consiglio federale un collaboratore dell’Amministrazione federale delle finanze (AFF) come membro.
 
@@ -72,36 +72,31 @@ Oltre a quelli elencati nell’articolo 23 OFDS, la Commissione svolge in partic
   - 2. la direttiva concernente il rimborso delle spese;
 - e. approva la strategia d’investimento su proposta del comitato per gli investimenti;
 - f. verifica il rispetto delle direttive, dei principi e delle restrizioni concernenti gli investimenti;
-- g.[^5] ...
+- g.[^7] ...
 - h. riferisce annualmente all’UFE in merito alla gestione dei rischi;
 - i. propone al DATEC, all’attenzione del Consiglio federale, per la nomina, una società di revisione esperta registrata presso l’Autorità federale di sorveglianza dei revisori;
 - j. designa l’organo responsabile dell’investment controlling e stabilisce il piano di sorveglianza e di elaborazione dei rapporti per l’investment controlling stesso;
 - k. approva il preventivo annuale per i costi amministrativi dei Fondi;
 - l. fissa i termini di pagamento per le rate dei contributi da versare annualmente;
-- m.[^6] ...
+- m.[^8] ...
 - n. stipula i contratti per entrambi i Fondi; sono fatte salve le competenze di spesa di cui all’articolo 19 capoverso 1;
 - o. fissa i principi per l’informazione dell’opinione pubblica.
 
-<sup>2</sup> Può delegare altri compiti, non elencati nell’articolo 23 OFDS o nel capoverso 1, al comitato della Commissione.[^7]
+<sup>2</sup> Può delegare altri compiti, non elencati nell’articolo 23 OFDS o nel capoverso 1, al comitato della Commissione.[^9]
 
-###### Art. 6 Comitato della Commissione
+###### Art. 5a[^10] Presidenza
 
-<sup>1</sup>
+<sup>1</sup> Il presidente rappresenta il Fondo di disattivazione e il Fondo di smaltimento verso l’esterno.
 
-Il comitato della Commissione è formato:
+<sup>2</sup> In caso di impedimento, è sostituito dal vicepresidente.
 
-- a. dal presidente della Commissione;
-- b. dal vicepresidente della Commissione; e
-- c. dai presidenti del comitato per gli investimenti e del comitato per il controllo dei costi;
-- d.[^8] ...
+###### Art. 6[^11] Comitato della Commissione
 
-<sup>2</sup> Il presidente della Commissione dirige il comitato.
+<sup>1</sup> Il comitato della Commissione può invitare a partecipare alle sue sedute altri membri della Commissione per la trattazione di questioni specifiche.
 
-<sup>3</sup> Per la trattazione di questioni specifiche, possono essere chiamati a partecipare alle sedute del comitato altri membri della Commissione.
+<sup>2</sup> Si riunisce almeno trimestralmente.
 
-<sup>4</sup> Il comitato della Commissione si riunisce almeno trimestralmente.
-
-<sup>5</sup> Il comitato della Commissione può deliberare se è presente la maggioranza dei suoi membri. Le decisioni sono prese a maggioranza semplice dei membri presenti. Il presidente vota e, in caso di parità, il suo voto prevale.
+<sup>3</sup> Può deliberare se è presente la maggioranza dei suoi membri. Le decisioni sono prese a maggioranza semplice dei membri presenti. Il presidente della Commissione vota e, in caso di parità, il suo voto prevale.
 
 ###### Art. 7 Compiti del comitato della Commissione
 
@@ -113,26 +108,21 @@ Il comitato della Commissione svolge in particolare i seguenti compiti:
   - 1. le proposte per la nomina dei membri della Commissione, del comitato per gli investimenti e del comitato per il controllo dei costi,
   - 2. la proposta concernente la fissazione del tasso di occupazione dei membri della Commissione e dei comitati, all’attenzione del DATEC,
   - 3. la proposta concernente la fissazione delle indennità per i membri indipendenti della Commissione e dei comitati, all’attenzione del DATEC;
+- b<sup>bis</sup>.[^12] decide in merito ad affari urgenti non affidati espressamente a un altro organo;
 - c. riferisce trimestralmente all’UFE, in particolare in merito agli affari correnti nonché all’evoluzione e allo stato del patrimonio;
 - d. è responsabile della comunicazione interna ed esterna;
 - e. informa la Commissione sulle proprie attività;
-- f.[^9] assume altri compiti affidatigli dalla Commissione.
+- f.[^13] assume altri compiti affidatigli dalla Commissione.
 
-###### Art. 8 Comitato per gli investimenti
+###### Art. 8[^14] Comitato per gli investimenti
 
-<sup>1</sup> Il comitato per gli investimenti comprende 8–12 membri. Un membro è inviato dall’AFF.
+<sup>1</sup> I membri del comitato per gli investimenti dispongono delle competenze specialistiche necessarie per lo svolgimento dei compiti del comitato stesso. Essi soddisfano il profilo dei requisiti stabilito dal DATEC.
 
-<sup>2</sup> Per la rappresentanza dei sessi e delle comunità linguistiche si applicano per analogia gli articoli 8*c* capoverso 1 e 8*c*<sup>bis</sup> capoverso 1 dell’ordinanza del 25 novembre 1998[^10] sull’organizzazione del Governo e dell’Amministrazione (OLOGA). È possibile derogare eccezionalmente a queste disposizioni per ragioni concernenti le qualifiche professionali.
+<sup>2</sup> Un membro del comitato per gli investimenti è inviato dall’AFF.
 
-<sup>3</sup> La presidenza del comitato per gli investimenti è esercitata da un membro indipendente della Commissione.
+<sup>3</sup> Il comitato per gli investimenti si riunisce almeno quattro volte l’anno.
 
-<sup>4</sup> I membri del comitato per gli investimenti dispongono delle competenze specialistiche necessarie per lo svolgimento dei compiti del comitato stesso. Essi soddisfano il profilo dei requisiti stabilito dal DATEC.
-
-<sup>5</sup> Per le indennità versate agli specialisti consultati dal comitato per gli investimenti si applicano per analogia le disposizioni dell’articolo 21*c* capoversi 1 e 3 OFDS.
-
-<sup>6</sup> Il comitato per gli investimenti si riunisce almeno quattro volte l’anno.
-
-<sup>7</sup> Per il quorum e le votazioni si applicano per analogia le disposizioni dell’articolo 25 OFDS.
+<sup>4</sup> Per il quorum e le votazioni si applicano per analogia le disposizioni dell’articolo 25 OFDS.
 
 ###### Art. 9 Compiti del comitato per gli investimenti
 
@@ -146,42 +136,33 @@ Il comitato per gli investimenti svolge in particolare i seguenti compiti:
 - f. sorveglia gli specialisti da esso convocati e i lavori commissionati all’Ufficio;
 - g. informa la Commissione sulle proprie attività e sull’attuazione delle direttive concernenti gli investimenti.
 
-###### Art. 10 Comitato per il controllo dei costi
+###### Art. 10[^15] Comitato per il controllo dei costi
 
-<sup>1</sup> Il comitato per il controllo dei costi comprende 8–12 membri.
+<sup>1</sup> I membri del comitato per il controllo dei costi dispongono delle competenze specialistiche necessarie per lo svolgimento dei compiti del comitato stesso. Essi soddisfano il profilo dei requisiti stabilito dal DATEC.
 
-<sup>2</sup> Per la rappresentanza dei sessi e delle comunità linguistiche si applicano per analogia gli articoli 8*c* capoverso 1 e 8*c*<sup>bis</sup> capoverso 1 OLOGA[^11]. È possibile derogare eccezionalmente a queste disposizioni per ragioni concernenti le qualifiche professionali.
+<sup>2</sup> Il comitato per il controllo dei costi si riunisce quando necessario.
 
-<sup>3</sup> La presidenza del comitato per il controllo dei costi è esercitata da un membro indipendente della Commissione.
+<sup>3</sup> Per il quorum e le votazioni si applicano per analogia le disposizioni dell’articolo 25 OFDS.
 
-<sup>4</sup> I membri del comitato per il controllo dei costi dispongono delle competenze specialistiche necessarie per lo svolgimento dei compiti del comitato stesso. Essi soddisfano il profilo dei requisiti stabilito dal DATEC.
-
-<sup>5</sup> Per le indennità versate agli specialisti consultati dal comitato per il controllo dei costi si applicano per analogia le disposizioni dell’articolo 21*c* capoversi 1 e 3 OFDS.
-
-<sup>6</sup> Il comitato per il controllo dei costi si riunisce quando necessario.
-
-<sup>7</sup> Per il quorum e le votazioni si applicano per analogia le disposizioni dell’articolo 25 OFDS.
-
-###### Art. 11 Compiti del comitato per il controllo dei costi
+###### Art. 11[^16] Compiti del comitato per il controllo dei costi
 
 Il comitato per il controllo dei costi svolge in particolare i seguenti compiti:
 
-- a. elabora, all’attenzione della Commissione, la proposta da presentare al DATEC in merito alle disposizioni per l’elaborazione dello studio sul prevedibile ammontare dei costi di disattivazione e di smaltimento (studio sui costi);
-- b. sorveglia l’elaborazione dello studio sui costi e ne coordina la verifica, su mandato della Commissione. A tale riguardo stila un rapporto d’esame;
-- c. prepara, all’attenzione della Commissione, la proposta da presentare al DATEC in merito alla fissazione del prevedibile ammontare dei costi di disattivazione e di smaltimento per ogni impianto nucleare;
-- d. sulla base del modello attuariale e conformemente agli articoli 8 e 8*a* OFDS, calcola, all’attenzione della Commissione, l’importo dei contributi annui che i proprietari sono tenuti a versare;
-- e. sulla base del modello attuariale, verifica il piano di accantonamento dei proprietari per i costi di smaltimento risultanti prima della messa fuori servizio definitiva di cui all’articolo 19 OFDS;
-- f. calcola, all’attenzione della Commissione, eventuali rimborsi;
-- g. assicura il controlling dei costi di disattivazione e di smaltimento risultanti e sorveglia il versamento delle risorse dei Fondi ai proprietari da parte dell’Ufficio;
-- h. informa la Commissione sulle proprie attività.
+- a. sorveglia l’elaborazione dello studio sul prevedibile ammontare dei costi di disattivazione e di smaltimento (studio sui costi) e ne coordina la verifica, su mandato della Commissione;
+- b. elabora, all’attenzione della Commissione, un rapporto di verifica sintetico in relazione allo studio sui costi e chiede la fissazione del prevedibile ammontare dei costi di disattivazione e di smaltimento per ogni impianto nucleare;
+- c. sulla base del modello attuariale e conformemente agli articoli 8 e 8*a* OFDS, calcola, all’attenzione della Commissione, l’importo dei contributi annui che i proprietari sono tenuti a versare;
+- d. sulla base del modello attuariale, verifica il piano di accantonamento dei proprietari per i costi di smaltimento risultanti dalla prima messa fuori servizio definitiva di cui all’articolo 19 OFDS;
+- e. calcola, all’attenzione della Commissione, eventuali rimborsi;
+- f. assicura il controlling dei costi di disattivazione e di smaltimento risultanti e sorveglia il versamento delle risorse dei Fondi ai proprietari da parte dell’Ufficio;
+- g. informa la Commissione sulle proprie attività.
 
-###### Art. 12 Gruppi specializzati e gruppi di lavoro
+###### Art. 12[^17] Gruppi di specialisti e gruppi di lavoro
 
-La presidenza dei gruppi specializzati e dei gruppi di lavoro è esercitata da un membro indipendente della Commissione.
+La presidenza dei gruppi di specialisti e dei gruppi di lavoro è esercitata da un membro indipendente della Commissione o di un comitato.
 
 ###### Art. 13 Ufficio
 
-<sup>1</sup> Almeno un rappresentante dell’Ufficio partecipa alle sedute della Commissione e dei suoi comitati con voto consultivo.
+<sup>1</sup> Almeno un rappresentante dell’Ufficio partecipa alle sedute della Commissione, del comitato della Commissione e dei comitati con funzione consultiva.[^18]
 
 <sup>2</sup>
 
@@ -190,7 +171,7 @@ La direzione dell’Ufficio può essere affidata unicamente a un organo che:
 - a. dispone di esperienza pluriennale in questo ambito o in ambiti analoghi;
 - b. con i proprietari, l’industria elettrica e gli organi incaricati dell’amministrazione e della conservazione del patrimonio dei Fondi non intrattiene relazioni tali da poter far sorgere il sospetto di parzialità.
 
-<sup>3</sup> L’Ufficio dispone delle risorse di personale e delle conoscenze specialistiche necessarie per gestire in maniera efficiente gli affari dei due Fondi. In particolare, soddisfa i requisiti della legge del 10 ottobre 1997[^12] sul riciclaggio di denaro.
+<sup>3</sup> L’Ufficio dispone delle risorse di personale e delle conoscenze specialistiche necessarie per gestire in maniera efficiente gli affari dei due Fondi. In particolare, soddisfa i requisiti della legge del 10 ottobre 1997[^19] sul riciclaggio di denaro.
 
 <sup>4</sup> Per lo svolgimento dei compiti dell’Ufficio deve essere assicurata di volta in volta una supplenza.
 
@@ -200,31 +181,33 @@ L’ufficio svolge in particolare i seguenti compiti:
 
 - a. sbriga gli affari correnti secondo le istruzioni del comitato della Commissione;
 - b. elabora annualmente il preventivo relativo ai costi amministrativi all’attenzione della Commissione;
-- c. verifica i calcoli del comitato per il controllo dei costi di cui all’articolo 11 lettera d.
+- c.[^20] verifica i calcoli del comitato per il controllo dei costi di cui all’articolo 11 lettera c.
 
 ###### Art. 15 Servizio di revisione
 
 <sup>1</sup> Se un medesimo Servizio di revisione è attivo sia per un proprietario sia per il Fondo di disattivazione e il Fondo di smaltimento, è necessario assicurare che i capi revisori responsabili siano distinti. Il Servizio di revisione attesta per scritto che fra le persone partecipanti alle verifiche non si svolge nessuno scambio scritto o orale di dati in relazione alla revisione dei conti dei Fondi e alla revisione dei conti del proprietario.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> ...[^21]
 
 ###### Art. 16 Gestione dei rischi e sistema di controllo interno
 
-La Commissione assicura una gestione dei rischi e un sistema di controllo interno adeguati. Per la gestione dei rischi, si applicano per analogia le istruzioni del 24 settembre 2010[^14] sulla politica della Confederazione in materia di gestione dei rischi.
+La Commissione assicura una gestione dei rischi e un sistema di controllo interno adeguati. Per la gestione dei rischi, si applicano per analogia le istruzioni del 24 settembre 2010[^22] sulla politica della Confederazione in materia di gestione dei rischi.
 
 ###### Art. 17 Comunicazione
 
 La comunicazione deve avvenire in modo oggettivo, politicamente neutro e comprensibile. Deve essere indipendente e autonoma e tenere conto delle disposizioni sulla pubblicità ad hoc dei proprietari quotati in borsa.
 
-###### Art. 18 Riservatezza, conflitti d’interesse e ricusazione
+###### Art. 18 Riservatezza e conflitti d’interesse[^23]
 
 <sup>1</sup> Tutte le persone coinvolte nella gestione patrimoniale sono soggette all’obbligo di riservatezza in relazione a tutte le informazioni di cui vengono a conoscenza nell’esercizio della propria attività.
 
 <sup>2</sup> Non devono accettare o conseguire vantaggi personali in relazione all’esercizio della propria attività per i Fondi. Sono esclusi vantaggi esigui conformi agli usi sociali. Sono da considerarsi esigui gli omaggi in natura con un valore di mercato massimo di 200 franchi.
 
-<sup>3</sup> In caso di conflitti d’interesse in relazione alla propria persona o ai propri datori di lavoro o mandanti, i membri indipendenti della Commissione, dei comitati e dei gruppi specializzati devono ricusarsi.
+<sup>3 e <sup>4</sup></sup> ...[^24]
 
-<sup>4</sup> In caso di conflitti d’interesse in occasione di controversie legali in cui sono coinvolti i proprietari rappresentati e il Fondo di disattivazione o il Fondo di smaltimento o in caso di conflitti d’interesse in relazione alla propria persona, i membri della Commissione, dei comitati e dei gruppi specializzati che rappresentano gli interessi dei proprietari devono ricusarsi.[^15]
+###### Art. 18a[^25] Motivi di ricusazione per specialisti consultati
+
+Per gli specialisti consultati si applicano per analogia i motivi di ricusazione di cui all’art. 21*d* OFDS.
 
 ###### Art. 19 Competenze finanziarie
 
@@ -233,7 +216,7 @@ La comunicazione deve avvenire in modo oggettivo, politicamente neutro e compren
 Nel quadro del preventivo approvato, le persone e gli organi elencati qui di seguito possono assumere impegni fino agli importi indicati:
 
 - a. l’Ufficio: fino a 20 000 franchi per affare;
-- b. il presidente del comitato per gli investimenti o del comitato per il controllo dei costi: fino a 50 000 franchi per affare;
+- b.[^26] il presidente del comitato per gli investimenti e del comitato per il controllo dei costi: fino a 50 000 franchi per affare;
 - c. il presidente: fino a 50 000 franchi per affare;
 - d. il comitato della Commissione: fino a 250 000 franchi per affare;
 - e. la Commissione: oltre 250 000 franchi.
@@ -253,7 +236,7 @@ A complemento delle disposizioni di cui all’articolo 24 capoverso 1 OFDS, sono
 
 # Sezione 3: Amministrazione del patrimonio
 
-###### Art. 21[^16]
+###### Art. 21[^27]
 
 ###### Art. 22 Obiettivi degli investimenti patrimoniali
 
@@ -282,7 +265,7 @@ Oltre alle restrizioni di cui all’articolo 16 OFDS devono essere rispettate le
   - 3. si tiene conto della liquidità degli strumenti finanziari e della solvibilità della controparte;
 - c. nel settore degli investimenti alternativi, nel caso degli investimenti collettivi di capitale a responsabilità limitata, in particolare i fondi o le limited partnership senza obbligo di versamenti suppletivi, gli strumenti finanziari derivati sono ammessi senza restrizioni;
 - d.
-  per il prestito di titoli (securities lending) si applicano per analogia le disposizioni dell’articolo 76 dell’ordinanza del 22 novembre 2006[^17] sugli investimenti collettivi e dell’ordinanza FINMA del 27 agosto 2014[^18] sugli investimenti collettivi. Inoltre il prestito di titoli è ammesso solamente se:
+  per il prestito di titoli (securities lending) si applicano per analogia le disposizioni dell’articolo 76 dell’ordinanza del 22 novembre 2006[^28] sugli investimenti collettivi e dell’ordinanza FINMA del 27 agosto 2014[^29] sugli investimenti collettivi. Inoltre il prestito di titoli è ammesso solamente se:
   - 1. avviene esclusivamente su base assicurata e, nel caso degli investimenti diretti, attraverso la banca depositaria in base a un contratto scritto,
   - 2. nel caso di azioni di società anonime svizzere quotate in borsa, non compromette l’esercizio dei diritti degli azionisti.
 
@@ -315,17 +298,28 @@ Il presente regolamento entra in vigore il 15 febbraio 2016.
 [^2]: RS 732.17
 [^3]: RS 732.1
 [^4]: Abrogato dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
-[^5]: Abrogata dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
-[^6]: Abrogata dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
-[^7]: Introdotto dal n. I dell’O del DATEC del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4221).
+[^5]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^6]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^7]: Abrogata dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
 [^8]: Abrogata dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
-[^9]: Introdotta dal n. I dell’O del DATEC del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4221).
-[^10]: RS 172.010.1
-[^11]: RS 172.010.1
-[^12]: RS 955.0
-[^13]: Abrogato dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
-[^14]: FF 2010 5759
-[^15]: Nuovo testo giusta il n. I dell’O del DATEC del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4221).
-[^16]: Abrogato dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
-[^17]: RS 951.311
-[^18]: RS 951.312
+[^9]: Introdotto dal n. I dell’O del DATEC del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4221).
+[^10]: Introdotto dal n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^11]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^12]: Introdotta dal n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^13]: Introdotta dal n. I dell’O del DATEC del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4221).
+[^14]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^15]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^16]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^17]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^18]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^19]: RS 955.0
+[^20]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^21]: Abrogato dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
+[^22]: FF 2010 5759
+[^23]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^24]: Abrogati dal n. I dell’O del DATEC del 24 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 830).
+[^25]: Introdotto dal n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^26]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 830).
+[^27]: Abrogato dal n. I dell’O del DATEC del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4221).
+[^28]: RS 951.311
+[^29]: RS 951.312
