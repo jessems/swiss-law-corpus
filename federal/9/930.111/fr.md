@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/348"
 title: "Ordonnance du 19 mai 2010 sur la sécurité des produits (OSPro)"
 short: "OSPro"
 lang: "fr"
-version: "2018-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20180421/fr/xml/fedlex-data-admin-ch-eli-cc-2010-348-20180421-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-348-20220101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur la sécurité des produits
 
 (OSPro)
 
-du 19 mai 2010 (Etat le 21 avril 2018)
+du 19 mai 2010 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 4, al. 1, les art. 7, 9 et 14, al. 1, de la loi du 12 juin 2009 sur la sécurité des produits (LSPro)[^1],<br>en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^2],
+vu l’art. 4, al. 1, les art. 7, 9 et 14, al. 1, de la loi du 12 juin 2009 <br>sur la sécurité des produits (LSPro)[^1],<br>en application de la loi fédérale du 6 octobre 1995 <br>sur les entraves techniques au commerce (LETC)[^2],
 
 arrête:
 
@@ -50,7 +50,7 @@ Si un organe d’exécution est chargé de l’exécution d’un autre acte lég
 
 ###### Art. 3 Coordination de l’exécution
 
-<sup>1</sup> Le Secrétariat d’Etat à l’économie (SECO) coordonne l’exécution de la LSPro en concertation avec les organes d’exécution. Il prend en compte pour cela les prescriptions nationales et les accords internationaux dans le domaine de la sécurité des produits et de la libre circulation des marchandises.
+<sup>1</sup> Le Secrétariat d’État à l’économie (SECO) coordonne l’exécution de la LSPro en concertation avec les organes d’exécution. Il prend en compte pour cela les prescriptions nationales et les accords internationaux dans le domaine de la sécurité des produits et de la libre circulation des marchandises.
 
 <sup>2</sup> Il peut prendre part à des systèmes d’information et d’exécution nationaux et internationaux. Il peut imposer aux organes d’exécution ainsi qu’ à d’autres autorités fédérales de collaborer.
 
@@ -78,7 +78,7 @@ Les prescriptions de cette section s’appliquent à tous les produits pour auta
 
 Les produits qui ne remplissent pas les conditions pour la mise sur le marché peuvent être exposés ou présentés:
 
-- a. si un panneau indique clairement que la preuve de leur conformité aux exigences légales n’a pas été apportée et que pour cette raison ils ne peuvent pas encore être mis sur le marché; et
+- a. si un panneau indique clairement que la preuve de leur conformité aux exigences légales n’a pas été apportée et que pour cette raison ils ne peuvent pas encore être mis sur le marché, et
 - b. si les mesures nécessaires sont prises pour garantir la sécurité et la santé des personnes.
 
 ###### Art. 8 Langue des instructions
@@ -95,7 +95,7 @@ Les produits qui ne remplissent pas les conditions pour la mise sur le marché p
 
 La déclaration de conformité atteste:
 
-- a. qu’un produit remplit les exigences essentielles de sécurité et de santé; et
+- a. qu’un produit remplit les exigences essentielles de sécurité et de santé, et
 - b. que l’évaluation de la conformité a été effectuée correctement.
 
 <sup>2</sup> La déclaration de conformité est établie par le producteur ou son représentant établi en Suisse.
@@ -150,7 +150,7 @@ Sont chargés de contrôler l’application des prescriptions sur la mise sur le
 
 <sup>3</sup> Le DEFR peut demander le concours d’autres autorités et organisations et conclure à cet effet des accords avec elles.
 
-<sup>4</sup> Les organes de contrôle peuvent demander à l’Administration fédérale des douanes de leur fournir, pendant un temps déterminé, des renseignements sur les importations de produits bien définis.
+<sup>4</sup> Les organes de contrôle peuvent demander à l’Office fédéral de la douane et de la sécurité des frontières[^13] de leur fournir, pendant un temps déterminé, des renseignements sur les importations de produits bien définis.
 
 ###### Art. 22 Tâches et compétences des organes de contrôle
 
@@ -180,21 +180,21 @@ Les organes de contrôle sont notamment habilités, dans le cadre du contrôle:
 
 Les organes de contrôle peuvent demander une vérification technique du produit s’ils doutent qu’un produit:
 
-- a. corresponde à la documentation remise; ou
+- a. corresponde à la documentation remise, ou
 - b. corresponde aux prescriptions en vigueur bien qu’une documentation correcte ait été remise.
 
 <sup>5</sup>
 
 Ils ordonnent les mesures nécessaires selon l’art. 10, al. 3 et 4, LSPro si:
 
-- a. le responsable de la mise sur le marché ne fournit pas ou pas de manière complète les documents demandés conformément à l’al. 3 dans le délai imparti par les organes de contrôle; ou que
+- a. le responsable de la mise sur le marché ne fournit pas ou pas de manière complète les documents demandés conformément à l’al. 3 dans le délai imparti par les organes de contrôle, ou que
 - b. le produit ne correspond pas aux prescriptions de la LSPro et de l’ordonnance qui lui est afférente.
 
 <sup>6</sup> Avant d’ordonner des mesures, ils donnent au responsable de la mise sur le marché l’occasion de donner son avis.
 
 ###### Art. 23 Procédure des organes de contrôle
 
-La loi fédérale du 20 décembre 1968 sur la procédure administrative[^13] s’applique aussi aux organes de contrôle qui ne sont pas soumis au droit public.
+La loi fédérale du 20 décembre 1968 sur la procédure administrative[^14] s’applique aussi aux organes de contrôle qui ne sont pas soumis au droit public.
 
 ###### Art. 24 Coordination et information des organes de contrôle
 
@@ -231,7 +231,7 @@ Les autorités lèvent des émoluments pour:
 Les émoluments suivants sont calculés en fonction du temps consacré:
 
 - a. les émoluments selon art. 27;
-- b. les émoluments pour la désignation et les contrôles d’organismes d’évaluation de la conformité selon les art. 24 à 33 OAccD[^14], qui se rapportent à des produits conformément à cette section.
+- b. les émoluments pour la désignation et les contrôles d’organismes d’évaluation de la conformité selon les art. 24 à 33 OAccD[^15], qui se rapportent à des produits conformément à cette section.
 
 <sup>2</sup> Le taux horaire est de 200 francs.
 
@@ -239,7 +239,7 @@ Les émoluments suivants sont calculés en fonction du temps consacré:
 
 ###### Art. 29 Applicabilité de l’ordonnance générale sur les émoluments
 
-<sup>1</sup> Sauf disposition particulière de la présente ordonnance, les dispositions de l’ordonnance générale du 8 septembre 2004[^15] sur les émoluments (OGEmol) s’appliquent.
+<sup>1</sup> Sauf disposition particulière de la présente ordonnance, les dispositions de l’ordonnance générale du 8 septembre 2004[^16] sur les émoluments (OGEmol) s’appliquent.
 
 <sup>2</sup> Les art. 2 et 6 à 14 de l’OGEmol s’appliquent par analogie aux contrôles et aux décisions des organes de contrôle en vertu de l’art. 20.
 
@@ -269,32 +269,33 @@ I
 
 Les actes suivants sont abrogés:
 
-- 1. l’ordonnance du 12 juin 1995 sur la sécurité d’installations et d’appareils techniques[^16];
-- 2. l’ordonnance du DFE du 12 juin 1995 sur les procédures d’évaluation de la conformité des appareils à gaz et des équipements de protection individuelle[^17];
-- 3. l’ordonnance du DFE du 16 juin 2006 relative aux émoluments perçus en matière d’installations et d’appareils techniques[^18].
+- 1. l’ordonnance du 12 juin 1995 sur la sécurité d’installations et d’appareils techniques[^17];
+- 2. l’ordonnance du DFE du 12 juin 1995 sur les procédures d’évaluation de la conformité des appareils à gaz et des équipements de protection individuelle[^18];
+- 3. l’ordonnance du DFE du 16 juin 2006 relative aux émoluments perçus en matière d’installations et d’appareils techniques[^19].
 
 II
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-...[^19]
+…[^20]
 
 [^1]: RS 930.11
 [^2]: RS 946.51
 [^3]: Abrogée par l’art. 7 de l’O du 25 oct. 2017 sur les appareils à gaz, avec effet au 21 avr. 2018 (RO 2017 5865).
 [^4]: Abrogés par l’art. 7 de l’O du 25 oct. 2017 sur les appareils à gaz, avec effet au 21 avr. 2018 (RO 2017 5865).
 [^5]: RS 819.14
-[^6]: [RO 1999 1875, 2000 187 art. 22 al. 1 ch. 6, 2005 4265, 2008 1785 annexe 2 ch. 2, 2010 2583 annexe 4 ch. II 7, 2011 1755 ch. III. RO 2016 219 art. 9]. Voir actuellement l’O du 25 nov. 2015 (RS 930.112).
+[^6]: [RO 1999 1875; 2000 187 art. 22 al. 1 ch. 6; 2005 4265; 2008 1785 annexe 2 ch. 2; 2010 2583 annexe 4 ch. II 7; 2011 1755 ch. III. RO 2016 219 art. 9]. Voir actuellement l’O du 25 nov. 2015 (RS 930.112).
 [^7]: RS 930.116.Le renvoi a été adapté au 21 avril 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^8]: [RO 2003 38, 2010 2583 annexe 4 ch. II 5, 2015 1903 annexe 6 ch. 6. RO 2016 233 art. 7 al. 1]. Voir actuellement l’O du 25 nov. 2016 (RS 930.114).
-[^9]: [RO 2003 107, 2010 2583 annexe 4 ch. II 6. RO 2016 227 art. 7]. Voir actuellement l’O du 25 nov. 2015 sur les récipients à pression (RS 930.113).
+[^8]: [RO 2003 38; 2010 2583 annexe 4 ch. II 5; 2015 1903 annexe 6 ch. 6. RO 2016 233 art. 7 al. 1]. Voir actuellement l’O du 25 nov. 2016 (RS 930.114).
+[^9]: [RO 2003 107; 2010 2583 annexe 4 ch. II 6. RO 2016 227 art. 7]. Voir actuellement l’O du 25 nov. 2015 sur les récipients à pression (RS 930.113).
 [^10]: RS 930.115. Le renvoi a été adapté au 21 avril 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^11]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^12]: RS 822.11
-[^13]: RS 172.021
-[^14]: RS 946.512
-[^15]: RS 172.041.1
-[^16]: [RO 1995 2770, 1996 1867, 2000 187 art. 21 ch. 8 et 22 al. 1 ch. 5, 2002 853, 2008 1785 annexe 2 ch. 1].
-[^17]: [RO 1995 2783, 2009 2571].
-[^18]: [RO 2006 2681]
-[^19]: Les mod. peuvent être consultées au RO 2010 2583.
+[^13]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^14]: RS 172.021
+[^15]: RS 946.512
+[^16]: RS 172.041.1
+[^17]: [RO 1995 2770; 1996 1867; 2000 187 art. 21 ch. 8 et 22 al. 1 ch. 5; 2002 853; 2008 1785 annexe 2 ch. 1].
+[^18]: [RO 1995 2783; 2009 2571].
+[^19]: [RO 2006 2681]
+[^20]: Les mod. peuvent être consultées au RO 2010 2583.
