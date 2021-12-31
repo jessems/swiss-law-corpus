@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.5"
 title: "DNA-Verordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/321.5-071.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/321.5-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23248"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,7 +40,8 @@ Als tatortberechtigte Mitarbeiterinnen und Mitarbeiter im Sinne von Art. 11 Abs.
 
 - a. die von der Leitung des Instituts für Rechtsmedizin der Universität Zürich bezeichneten Personen,
 - b. die von den jeweiligen Kommandos bezeichneten Angehörigen der Kantonspolizei sowie der Stadtpolizeien Zürich und Winterthur,
-- c. die von der Oberstaatsanwaltschaft und der Oberjugendanwaltschaft[^5] bezeichneten Angehörigen der Strafuntersuchungsbehörden.
+- c. die von der Oberstaatsanwaltschaft und der Oberjugendanwaltschaft[^5] bezeichneten Angehörigen der Strafuntersuchungsbehörden,
+- d. [^6] die von der Leitung des Forensischen Instituts Zürich bezeichneten Mitarbeitenden.
 
 ###### § 6 Löschung von Daten ausserhalb des DNA-Profil-Informationssystems
 
@@ -86,4 +87,5 @@ Diese Verordnung tritt mit Ausnahme von § 3 am 1. Juli 2005 in Kraft. Die Veror
 [^3]: SR 363.1.
 [^4]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 779; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 779; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^6]: In Kraft seit 1. November 2005 (OS 60, 329).
+[^6]: Eingefügt durch RRB vom 7. Juli 2021 (OS 76, 391; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^7]: In Kraft seit 1. November 2005 (OS 60, 329).
