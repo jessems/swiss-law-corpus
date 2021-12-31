@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Ordonnance du 31 octobre 2012 sur l'élevage (OE)"
 short: "OE"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-763-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-763-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’élevage
 
 (OE)
 
-du 31 octobre 2012 (Etat le 1<sup>er</sup> janvier 2020)
+du 31 octobre 2012 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -34,6 +34,7 @@ La présente ordonnance régit:
 - b. l’octroi de contributions à l’élevage;
 - c. l’octroi de contributions pour la préservation des races suisses;
 - d. l’octroi de contributions pour des projets de recherche;
+- d<sup>bis</sup>.[^3] les tâches du Haras national suisse;
 - e. la mise sur le marché d’animaux reproducteurs, de leur semence, d’ovules non fécondés et d’embryons;
 - f. l’importation d’animaux reproducteurs et d’animaux de rente, ainsi que de semence de taureaux dans le cadre des contingents tarifaires.
 
@@ -60,19 +61,21 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>2</sup> Les éleveurs doivent participer à hauteur de 20 % au minimum au coût total des mesures zootechniques de leur organisation d’élevage reconnue.
 
-###### Art. 4 Délais, jours de référence et périodes de référence
+###### Art. 4[^4] Octroi de contributions
 
-<sup>1</sup> Les délais relatifs à la soumission des demandes de contributions, les jours de référence et les périodes de référence sont fixés dans l’annexe 1.
+<sup>1</sup> Les contributions visées par la présente ordonnance sont octroyées sur demande.
 
-<sup>2</sup> L’Office fédéral de l’agriculture (OFAG) peut modifier l’annexe 1.
+<sup>2</sup> Les délais relatifs à la soumission des demandes, les jours de référence et les périodes de référence figurent dans l’annexe 1.
 
-# Section 2 Reconnaissance d’organisations et d’entreprises d’élevage[^3]
+<sup>3</sup> L’Office fédéral de l’agriculture (OFAG) peut modifier l’annexe 1.
+
+# Section 2 Reconnaissance d’organisations et d’entreprises d’élevage[^5]
 
 ###### Art. 5 Conditions
 
 <sup>1</sup>
 
-Une organisation est reconnue comme organisation d’élevage pour chaque race ou population de bovins, de porcins, d’ovins, de chèvres, d’équidés, de buffles d’Asie, de lapins, de volaille, de camélidés du Nouveau-monde ou d’abeilles mellifères lorsqu’elle:
+Une organisation est reconnue sur demande comme organisation d’élevage pour chaque race ou population de bovins, de porcins, d’ovins, de chèvres, d’équidés, de buffles d’Asie, de lapins, de volaille, de camélidés du Nouveau-monde ou d’abeilles mellifères lorsqu’elle:[^6]
 
 - a. est conçue comme une organisation d’entraide et se compose d’éleveurs actifs;
 - b. est dotée d’une personnalité juridique et a son siège en Suisse;
@@ -97,13 +100,13 @@ Une organisation est reconnue comme organisation d’élevage pour chaque race o
 Une organisation pour la réalisation de projets de préservation de races suisses est reconnue lorsqu’elle:
 
 - a. remplit les conditions fixées à l’al. 1, let. b, c et j, ou
-- b. remplit les conditions fixées à l’al. 1, let. b et j, et mentionne dans ses statuts ou son acte de fondation la préservation des races suisses menacées.[^4]
+- b. remplit les conditions fixées à l’al. 1, let. b et j, et mentionne dans ses statuts ou son acte de fondation la préservation des races suisses menacées.[^7]
 
 ###### Art. 6 Conditions relatives aux organisations d’élevage et aux entreprises privées d’élevage tenant des registres pour des reproducteurs porcins hybrides
 
 <sup>1</sup>
 
-Une organisation d’élevage ou une entreprise privée d’élevage tenant des registres pour des reproducteurs porcins hybrides est reconnue lorsqu’elle:
+Une organisation d’élevage ou une entreprise privée d’élevage tenant des registres pour des reproducteurs porcins hybrides est reconnue sur demande lorsqu’elle:[^8]
 
 - a. est dotée d’une personnalité juridique propre et a son siège en Suisse;
 - b. dispose de statuts juridiquement valables;
@@ -128,11 +131,13 @@ Les statuts d’une organisation d’élevage doivent permettre, pour autant que
 
 <sup>1</sup> Le *herd-book* recueille les données relatives à l’ascendance, à l’identification, aux performances quantitatives et qualitatives et à la morphologie des animaux reproducteurs.
 
+<sup>1bis</sup> Le numéro d’identification est le numéro de marque auriculaire pour les animaux à onglons et l’Universal Equine Life Number (UELN) pour les équidés.[^9]
+
 <sup>2</sup> Outre les sujets de race pure, le *herd-book* peut admettre, dans des sections ou chapitres distincts, les animaux hybrides ou d’ascendance inconnue qui possèdent des signes distinctifs de la race concernée.
 
 <sup>3</sup> À l’intérieur d’une section ou d’un chapitre, les animaux peuvent être inscrits séparément selon des classes de qualité, compte tenu de leur ascendance, de leur identification et de leurs performances.
 
-<sup>4</sup> Les porteurs reconnus de tares héréditaires doivent être désignés comme tels.
+<sup>4</sup> Les porteurs reconnus de tares héréditaires doivent être désignés comme tels dans le *herd-book* et être signalés aux éleveurs.[^10]
 
 <sup>5</sup>
 
@@ -140,8 +145,8 @@ Les organisations d’élevage doivent fixer dans un règlement comment le *herd
 
 - a. définition des caractéristiques des races;
 - b. définition des buts de l’élevage;
-- c. identification par un marquage uniforme des animaux;
-- d. enregistrement des données sur l’ascendance;
+- c.[^11] marquage uniforme des animaux, pour autant que celui-ci ne soit pas déjà prescrit en vertu des art. 10 ou 15*a* de l’ordonnance du 27 juin 1995 sur les épizooties[^12];
+- d.[^13] enregistrement des données sur l’ascendance des animaux;
 - e. évaluation des données du *herd-book*, de l’appréciation des animaux, des résultats des épreuves de performance et de l’estimation de la valeur d’élevage ou de l’appréciation génétique;
 - f. exigences minimales pour l’inscription des animaux dans une section ou un chapitre défini du *herd-book*;
 - g. exigences relatives à l’admission au *herd-book* ainsi qu’au droit à la reproduction.
@@ -198,17 +203,19 @@ Les organisations d’élevage, les organisations d’élevage de reproducteurs 
 - e. mesures d’assurance de la qualité;
 - f. conditions de publication et de communication des résultats de l’appréciation génétique aux membres de l’organisation.
 
-###### Art. 11 Procédure
+###### Art. 11[^14] Procédure
 
-<sup>1</sup> Les demandes de reconnaissance, accompagnées des documents nécessaires, doivent être adressées à l’OFAG.
+<sup>1</sup> La demande de reconnaissance en tant qu’organisation d’élevage, accompagnée des documents nécessaires, doit être adressée à l’OFAG à l’aide du formulaire prévu à cet effet.
 
-<sup>2</sup> La reconnaissance est limitée à dix ans au maximum.
+<sup>2</sup> La reconnaissance est limitée à dix ans au maximum. Si une nouvelle demande est déposée au plus tard six mois avant l’expiration de la reconnaissance, l’OFAG rend une décision avant l’expiration de la reconnaissance.
 
-<sup>3</sup> Tout changement relatif aux conditions ayant justifié la reconnaissance doit être communiqué à l’OFAG dans un délai de trois mois.
+<sup>3</sup> Les organisations d’élevage d’équidés qui établissent des passeports équins doivent, en même temps que la nouvelle demande visée à l’al. 2, adresser une nouvelle demande de reconnaissance en tant que service d’établissement de passeports au sens de l’art. 15*d*<sup>bis</sup>, al. 4, de l’ordonnance du 27 juin 1995 sur les épizooties[^15].
 
-###### Art. 12 Extension de l’activité d’une organisation d’élevage reconnue
+<sup>4</sup> Tout changement relatif aux conditions ayant justifié la reconnaissance doit être communiqué à l’OFAG dans un délai de trois mois.
 
-Une organisation d’élevage suisse qui souhaite étendre son activité à un État membre de l’Union européenne (UE), doit déposer une demande dans ce sens auprès de l’OFAG. Celui-ci invite l’autorité étrangère compétente à prendre position dans un délai de deux mois.
+###### Art. 12[^16] Extension de l’activité d’une organisation d’élevage reconnue
+
+Une organisation d’élevage suisse reconnue qui souhaite étendre son activité à un État membre de l’Union européenne (UE) doit déposer une demande dans ce sens auprès de l’OFAG. Celui-ci invite l’autorité étrangère compétente à prendre position dans un délai de trois mois.
 
 ###### Art. 13 Reconnaissance et activité d’organisations d’élevage ayant leur siège dans l’UE
 
@@ -225,29 +232,40 @@ La demande est rejetée si:
 
 <sup>4</sup> L’OFAG publie la liste des organisations d’élevage étrangères qui sont actives en Suisse.
 
-# Section 3 Encouragement de l’élevage
+# Section 3 …
 
-###### Art. 14
+###### Art. 14[^17]
+
+# Section 4 Contributions pour les mesures zootechniques[^18]
+
+###### Art. 14a[^19] Principe
 
 <sup>1</sup>
 
-Dans le cadre des moyens disponibles, les organisations d’élevage reconnues sont soutenues au moyen des contributions suivantes, en faveur des éleveurs, pour les mesures zootechniques concernant les bovins, les porcins, les ovins et les chèvres, ainsi que les équidés, les buffles d’Asie, les lapins, la volaille, les camélidés du Nouveau-monde et les abeilles mellifères:
+Dans le cadre des moyens disponibles pour la présente section, les organisations d’élevage reconnues sont soutenues par des contributions pour les mesures zootechniques concernant les animaux suivants:
 
-- a.
-  contributions pour l’élevage (section 4) pour:
-  - 1. la gestion du *herd-book*,
-  - 2. les épreuves de performance;
-- b. contributions pour la préservation des races suisses et contributions aux projets de recherche (sections 5 et 6).[^5]
+- a. bovins, y compris les buffles d’Asie;
+- b. équidés;
+- c. porcins;
+- d. ovins;
+- e. chèvres;
+- f. camélidés du Nouveau-monde;
+- g. abeilles mellifères.
 
-<sup>2</sup> Aucune contribution n’est versée ni aux entreprises privées d’élevage qui gèrent ou établissent un registre pour des reproducteurs porcins hybrides ni aux organisations d’élevage étrangères.
+<sup>2</sup>
 
-<sup>3</sup> L’OFAG publie les contributions versées par organisation d’élevage ainsi que par mesure.
+Le soutien est assuré par:
 
-# Section 4 Contributions pour l’élevage
+- a. des contributions pour la tenue du *herd-book*;
+- b. des contributions pour les épreuves de performance.
+
+<sup>3</sup> Aucune contribution n’est versée aux entreprises privées d’élevage qui tiennent ou établissent un registre pour des reproducteurs porcins hybrides ni aux organisations d’élevage étrangères.
+
+<sup>4</sup> L’OFAG publie les contributions versées par organisation d’élevage ainsi que par mesure.
 
 ###### Art. 15 Contributions pour l’élevage bovin
 
-<sup>1</sup> ...[^6]
+<sup>1</sup> ...[^20]
 
 <sup>2</sup> La contribution pour l’élevage bovin, y compris les buffles d’Asie, s’élève à:
 
@@ -256,7 +274,7 @@ Dans le cadre des moyens disponibles, les organisations d’élevage reconnues s
 | b. pour les épreuves de performance:1. par appréciation de la morphologie avec description linéaire et classification | <br>9 francs |
 | 2. échantillons laitiers:– par échantillon laitier examiné selon la méthode ICAR A4– par échantillon laitier examiné selon la méthode ICAR AT4 ou ATM4– par échantillon laitier examiné selon la méthode ICAR B ou C | <br>5 francs 3.50 francs 2.20 francs |
 | 3. par contrôle de la performance carnée selon la méthode ICAR | <br>26 francs |
-| 4. par diagnostic initial lors du contrôle sanitaire selon la méthode ICAR | <br>1 franc.[^7] |
+| 4. par diagnostic initial lors du contrôle sanitaire selon la méthode ICAR | <br>1 franc.[^21] |
 
 <sup>3</sup> Les contributions pour l’appréciation de la morphologie sont octroyées pour une méthode appliquée selon une norme internationale de description linéaire et de classification.
 
@@ -271,19 +289,19 @@ La moitié de la contribution par échantillon laitier est octroyée pour les va
 
 <sup>6</sup> La contribution par échantillon laitier prélevé dans le cadre du contrôle laitier est octroyée, après la clôture de la lactation, pour chaque vache élevée dans une exploitation affiliée au *herd-book*.
 
-<sup>7</sup> ...[^8]
+<sup>7</sup> ...[^22]
 
-<sup>8</sup> Les contributions sont versées au maximum pour trois diagnostics initiaux lors du contrôle sanitaire par période de référence et par animal.[^9]
+<sup>8</sup> Les contributions sont versées au maximum pour trois diagnostics initiaux lors du contrôle sanitaire par période de référence et par animal.[^23]
 
 ###### Art. 16 Contributions pour l’élevage d’équidés
 
-<sup>1</sup> ...[^10]
+<sup>1</sup> ...[^24]
 
 <sup>2</sup> La contribution pour l’élevage d’équidés s’élève à:
 
 | a. pour la gestion du *herd-book*: par poulain identifié et enregistré au *herd-book* | <br>400 francs |
 |---|---|
-| b. pour les épreuves de performance:1. par épreuve de performance d’étalons en station2. par épreuve de performance d’étalons sur le terrain | 650 francs 50 francs.<sup>[^11]</sup> |
+| b. pour les épreuves de performance:1. par épreuve de performance d’étalons en station2. par épreuve de performance d’étalons sur le terrain | 650 francs 50 francs.<sup>[^25]</sup> |
 
 <sup>3</sup>
 
@@ -317,7 +335,7 @@ La contribution pour l’épreuve de performance d’étalons en station est oct
 
 ###### Art. 17 Contributions pour l’élevage porcin
 
-<sup>1</sup> ...[^12]
+<sup>1</sup> ...[^26]
 
 <sup>2</sup> La contribution pour l’élevage porcin s’élève à:
 
@@ -327,7 +345,7 @@ La contribution pour l’épreuve de performance d’étalons en station est oct
 | 2. par épreuve sur le terrain comprenant une description linéaire et la détermination du poids | 4 francs |
 | 3. par épreuve sur le terrain comprenant une mesure par ultrasons, une description linéaire et la détermination du poids | 6 francs |
 | 4. par épreuve en station | 450 francs |
-| 5. par épreuve sur le terrain portant sur l’odeur de verrat | 70 francs.[^13] |
+| 5. par épreuve sur le terrain portant sur l’odeur de verrat | 70 francs.[^27] |
 
 <sup>3</sup> Un montant maximum de 500 000 francs par an est versé pour l’infrastructure nécessaire aux épreuves en station, pour le recensement et l’évaluation des données de fertilité et d’abattage, pour le typage de marqueurs génétiques, et pour la publication et la diffusion des résultats zootechniques.
 
@@ -346,7 +364,7 @@ La contribution pour l’épreuve en station est versée lorsque celle-ci compre
 
 <sup>7</sup> L’épreuve sur le terrain portant sur l’odeur de verrat comprend au minimum la détermination de l’androsténone et du scatol.
 
-###### Art. 18[^14] Contributions pour l’élevage ovin sans les brebis laitières
+###### Art. 18[^28] Contributions pour l’élevage ovin sans les brebis laitières
 
 <sup>1</sup> La contribution pour l’élevage ovin sans les brebis laitières s’élève à:
 
@@ -358,13 +376,13 @@ La contribution pour l’épreuve en station est versée lorsque celle-ci compre
 
 ###### Art. 19 Contributions pour l’élevage caprin et l’élevage de brebis laitières
 
-<sup>1</sup> ...[^15]
+<sup>1</sup> ...[^29]
 
 <sup>2</sup> La contribution pour l’élevage caprin et l’élevage de brebis laitières s’élève à:
 
 | a. pour la gestion du *herd-book*: par animal inscrit au *herd-book* | <br>35 francs |
 |---|---|
-| b. pour les épreuves de performance:1. échantillons laitiers:– par échantillon laitier examiné selon la méthode ICAR A4– par échantillon laitier examiné selon la méthode ICAR AT4 ou ATM4– par échantillon laitier examiné selon la méthode ICAR B ou C2. par épreuve du pouvoir nourricier | 6 francs 4.50 francs 3.20 francs 26 francs.[^16] |
+| b. pour les épreuves de performance:1. échantillons laitiers:– par échantillon laitier examiné selon la méthode ICAR A4– par échantillon laitier examiné selon la méthode ICAR AT4 ou ATM4– par échantillon laitier examiné selon la méthode ICAR B ou C2. par épreuve du pouvoir nourricier | 6 francs 4.50 francs 3.20 francs 26 francs.[^30] |
 
 <sup>3</sup>
 
@@ -379,19 +397,19 @@ La moitié de la contribution par échantillon laitier est octroyée pour les ch
 
 <sup>6</sup> La contribution pour les épreuves du pouvoir nourricier est octroyée pour autant que le poids à la naissance soit relevé conformément à la pratique et qu’au moins une pesée de contrôle ait été effectuée entre le 35<sup>e</sup> et le 45<sup>e</sup> jour après la naissance.
 
-###### Art. 20[^17] Contributions pour l’élevage de camélidés du Nouveau-monde
+###### Art. 20[^31] Contributions pour l’élevage de camélidés du Nouveau-monde
 
 La contribution pour l’élevage de camélidés du Nouveau-monde s’élève, pour la gestion du *herd-book*, à 18 francs par animal inscrit au *herd-book*.
 
 ###### Art. 21 Contributions pour l’élevage d’abeilles mellifères
 
-<sup>1</sup> ...[^18]
+<sup>1</sup> ...[^32]
 
 <sup>2</sup> La contribution pour l’élevage d’abeilles mellifères s’élève à:
 
 | a. pour la gestion du *herd-book*:1. par reine2. pour la détermination de la pureté de la race au moyen d’une analyse ADN3. pour la détermination de la pureté de la race au moyen de l’examen des ailes (indice cubital)4. par station de fécondation A5. par station de fécondation B | 50 francs 90 francs 8 francs 3000 francs 500 francs |
 |---|---|
-| b. pour les épreuves de performance:1. par épreuve de performance dans les ruchers de testage selon le système de l’échange circulaire à l’aveugle et estimation de la valeur d’élevage2. par épreuve de performance dans les ruchers de testage ouvert et estimation de la valeur d’élevage | 440 francs 180 francs.[^19] |
+| b. pour les épreuves de performance:1. par épreuve de performance dans les ruchers de testage selon le système de l’échange circulaire à l’aveugle et estimation de la valeur d’élevage2. par épreuve de performance dans les ruchers de testage ouvert et estimation de la valeur d’élevage | 440 francs 180 francs.[^33] |
 
 <sup>3</sup> La contribution par reine est versée lorsque celle-ci a terminé un testage ouvert ou un testage selon le système de l’échange circulaire à l’aveugle et qu’elle est inscrite au *herd-book*.
 
@@ -399,17 +417,17 @@ La contribution pour l’élevage de camélidés du Nouveau-monde s’élève, p
 
 <sup>5</sup> Une même reine et une colonie à mâles ne donnent droit qu’à une seule contribution pour la détermination de la pureté de la race.
 
-<sup>6</sup> La contribution pour une station de fécondation est versée si au minimum 100 jeunes reines ont été placées dans la station de fécondation pendant l’année de contribution.[^20]
+<sup>6</sup> La contribution pour une station de fécondation est versée si au minimum 100 jeunes reines ont été placées dans la station de fécondation pendant l’année de contribution.[^34]
 
 ###### Art. 22 Dispositions communes
 
 <sup>1</sup> Les contributions visées aux art. 15 à 21 qui sont inférieures à 50 000 francs par an pour une organisation d’élevage reconnue ne sont pas allouées. Font exception les contributions aux organisations d’élevage de races suisses. Lorsque des organisations ou des entreprises exécutent des mesures zootechniques sur mandat d’une ou de plusieurs organisations d’élevage reconnues, le seuil de 50 000 francs s’applique individuellement à chaque organisation d’élevage reconnue.
 
-<sup>2</sup> ...[^21]
+<sup>2</sup> ...[^35]
 
 <sup>3</sup> Pour ce qui est des contributions visées aux art. 15 à 21, les organisations d’élevage reconnues communiquent à l’OFAG, au plus tard le 31 octobre précédant l’année de contribution, le nombre estimé d’animaux inscrits au *herd-book*, d’épreuves de performances et de poulains identifiés et inscrits au *herd-book*. L’OFAG publie les chiffres communiqués.
 
-<sup>4</sup> Les mesures zootechniques ne donnent droit à une contribution que pour les animaux dont le propriétaire est membre actif (membre individuel ou collectif) d’une organisation d’élevage reconnue pendant l’année de contribution et domicilié en Suisse ou dans la Principauté de Liechtenstein.[^22]
+<sup>4</sup> Les mesures zootechniques ne donnent droit à une contribution que pour les animaux dont le propriétaire est membre actif (membre individuel ou collectif) d’une organisation d’élevage reconnue pendant l’année de contribution et domicilié en Suisse ou dans la Principauté de Liechtenstein.[^36]
 
 <sup>5</sup> Une mesure zootechnique ne donne droit qu’à une seule contribution par animal et par an.
 
@@ -439,7 +457,7 @@ La moitié de la contribution est versée pour les animaux inscrits au *herd-boo
 
 <sup>9</sup> Aucune contribution n’est octroyée pour un animal inscrit au *herd-book* si aucune activité zootechnique, aucune naissance, aucune saillie ni aucune insémination n’est mentionnée à son sujet pendant les deux ans précédant le jour de référence.
 
-###### Art. 22a[^23] Versement des contributions
+###### Art. 22a[^37] Versement des contributions
 
 <sup>1</sup>
 
@@ -461,11 +479,17 @@ Les moyens disponibles pour la présente section sont répartis comme suit:
 
 # Section 5 Contributions pour la préservation des races suisses
 
-###### Art. 23 Contributions pour la préservation des races suisses
+###### Art. 23[^38] Contributions pour la préservation des races suisses
 
-<sup>1</sup> Le montant maximum alloué pour la préservation des races suisses s’élève à 900 000 francs par an. En complément, les moyens visés à l’art. 25 qui n’ont pas été épuisés peuvent être affectés à cette fin.
+<sup>1</sup>
 
-<sup>1bis</sup> Le montant maximum alloué à des organisations reconnues selon l’art. 5, al. 3, let. b, s’élève à 150 000 francs par année.[^24]
+Des contributions sont versées pour:
+
+- a.
+  des projets limités dans le temps visant la préservation:
+  - 1. de races suisses,
+  - 2. de races, éteintes en Suisse, qui ont été réintroduites, pour autant que leur origine suisse puisse être prouvée;
+- b. le stockage à long terme d’échantillons congelés d’origine animale (matériel cryogéné).
 
 <sup>2</sup>
 
@@ -476,32 +500,52 @@ Par race suisse, on entend une race:
 
 <sup>3</sup>
 
-Les organisations d’élevage reconnues et les organisations reconnues peuvent recevoir sur demande des contributions pour des projets limités dans le temps visant à la préservation de:
+Les contributions sont versées:
 
-- a. races suisses;
-- b. races, éteintes en Suisse, qui ont été réintroduites, pour autant que leur origine suisse puisse être prouvée.
+- a. pour les projets visés à l’al. 1, let. a: aux organisations d’élevage reconnues et aux organisations reconnues;
+- b. pour les mesures visées à l’al. 1, let. b: aux organisations d’élevage reconnues, aux organisations reconnues et aux entreprises privées dans le domaine de l’élevage.
 
-<sup>4</sup> Les organisations d’élevage reconnues et les organisations reconnues peuvent recevoir des contributions pour le stockage à long terme d’échantillons congelés d’origine animale (matériel cryogéné). L’OFAG conclut des conventions avec les organisations concernées.
+<sup>4</sup> Au total, le montant maximum versé s’élève à 900 000 francs par an. En complément, les moyens visés à l’art. 25 qui n’ont pas été épuisés peuvent être utilisés. Le montant maximum versé aux organisations reconnues visées à l’art. 5, al. 3, let. b, s’élève à 150 000 francs par année pour les projets visés à l’al. 1, let. a.
 
-###### Art. 24 Contributions pour la préservation de la race<br>des Franches-Montagnes
+<sup>5</sup> L’OFAG publie les contributions versées par organisation et par entreprise ainsi que par mesure.
+
+###### Art. 24 Contributions supplémentaires pour la préservation<br>de la race des Franches-Montagnes[^39]
 
 <sup>1</sup> Le montant maximum alloué, en complément à l’art. 23, pour la préservation de la race des Franches-Montagnes s’élève à 1 160 000 francs par an.
 
-<sup>2</sup> La contribution s’élève à 500 francs par jument suitée. Si le montant maximum de 1 160 000 francs par an ne suffit pas, la Fédération suisse du franches-montagnes[^25] réduit proportionnellement la contribution par jument suitée.
+<sup>2</sup> La contribution s’élève à 500 francs par jument suitée. Si le montant maximum de 1 160 000 francs par an ne suffit pas, la Fédération suisse du franches-montagnes[^40] réduit proportionnellement la contribution par jument suitée.
 
-<sup>3</sup> Toute jument inscrite au herd-book et gardée de manière conforme à la protection des animaux ayant un poulain qui est identifié et inscrit au *herd-book* durant l’année de contribution et qui est enregistré dans la banque de données sur le trafic des animaux donne droit à la contribution si le poulain descend d’un étalon inscrit au *herd-book* de la race des Franches-Montagnes.[^26]
+<sup>3</sup> Toute jument inscrite au herd-book et gardée de manière conforme à la protection des animaux ayant un poulain qui est identifié et inscrit au *herd-book* durant l’année de contribution et qui est enregistré dans la banque de données sur le trafic des animaux donne droit à la contribution si le poulain descend d’un étalon inscrit au *herd-book* de la race des Franches-Montagnes.[^41]
 
 <sup>4</sup> Les éleveurs doivent adresser leur demande à la Fédération suisse du franches-montagnes.
 
-<sup>5</sup> La Fédération suisse du franches-montagnes décide du droit aux contributions et verse celles-ci directement à l’éleveur ou au syndicat d’élevage chevalin auquel celui-ci est affilié. Le syndicat d’élevage chevalin doit transférer les contributions aux éleveurs dans un délai de 30 jours ouvrables. À l’aide d’une liste des juments suitées donnant droit aux contributions, la fédération facture les montants à l’OFAG. La fédération d’élevage associe les cantons ou les organisations désignées par les cantons au contrôle de la conformité des conditions de garde à la protection des animaux; le contrôle est effectué conformément à l’ordonnance du 31 octobre 2018 sur la coordination des contrôles dans les exploitations agricoles[^27].[^28]
+<sup>5</sup> La Fédération suisse du franches-montagnes décide du droit aux contributions et verse celles-ci directement à l’éleveur ou au syndicat d’élevage chevalin auquel celui-ci est affilié. Le syndicat d’élevage chevalin doit transférer les contributions aux éleveurs dans un délai de 30 jours ouvrables. À l’aide d’une liste des juments suitées donnant droit aux contributions, la fédération facture les montants à l’OFAG. La fédération d’élevage associe les cantons ou les organisations désignées par les cantons au contrôle de la conformité des conditions de garde à la protection des animaux; le contrôle est effectué conformément à l’ordonnance du 31 octobre 2018 sur la coordination des contrôles dans les exploitations agricoles[^42].[^43]
 
 <sup>6</sup> La Fédération suisse du franches-montagnes communique à l’OFAG, au plus tard le 31 octobre précédant l’année de contribution, le nombre estimé de juments donnant droit à des contributions.
 
+<sup>7</sup> L’OFAG publie les contributions versées à la Fédération suisse du Franches-montagnes.[^44]
+
 # Section 6 Contributions aux projets de recherche
 
-###### Art. 25
+###### Art. 25[^45]
 
-Le montant maximum alloué pour les projets de recherche sur les ressources zoogénétiques est de 100 000 francs par an.
+<sup>1</sup> Des contributions sont versées aux organisations d’élevage reconnues et aux instituts des hautes écoles fédérales et cantonales pour les projets de recherche sur les ressources zoogénétiques. Au total, le montant maximum versé est de 100 000 francs par an.
+
+<sup>2</sup> L’OFAG publie les contributions versées par organisation et par institut ainsi que par mesure.
+
+# Section 6a[^46] Tâches du Haras national suisse
+
+**Art. 25**a
+
+<sup>1</sup> Le Haras national suisse visé à l’art. 147 de la loi du 29 avril 1998 sur l’agriculture a les tâches suivantes:
+
+- a. il encourage la diversité génétique de la race des Franches-Montagnes, la met à la disposition des éleveurs in vivo et in vitro et soutient sur le plan technique les autres mesures de préservation de la Fédération suisse du franches-montagnes;
+- b. il mène des recherches appliquées dans les domaines de l’élevage, de la détention et de l’utilisation d’équidés, principalement en collaboration avec les hautes écoles;
+- c. il soutient les éleveurs d’équidés dans leur travail de sélection;
+- d. il encourage l’échange de connaissances dans le domaine de la détention et de l’utilisation des équidés et fournit des conseils;
+- e. il détient des équidés et fournit des infrastructures et des installations permettant d’accomplir les tâches définies aux let. a à d.
+
+<sup>2</sup> Pour ses services et ses débours, le haras prélève des émoluments; ceux-ci sont régis par l’ordonnance du 16 juin 2006 relative aux émoluments perçus par l’Office fédéral de l’agriculture[^47].
 
 # Section 7 Certificat d’ascendance pour la mise sur le marché d’animaux reproducteurs, de semence, d’ovules non fécondés et d’embryons
 
@@ -510,6 +554,8 @@ Le montant maximum alloué pour les projets de recherche sur les ressources zoog
 <sup>1</sup> Les reproducteurs bovins, porcins, ovins et caprins ainsi que les équidés reproducteurs, de même que la semence, les ovules non fécondés et les embryons, doivent être accompagnés d’un certificat d’ascendance lorsqu’ils sont mis sur le marché.
 
 <sup>2</sup> Lors d’un changement de propriétaire dans le pays, les animaux reproducteurs femelles, ainsi que les ovules non fécondés et les embryons, ne doivent être accompagnés d’un certificat d’ascendance que sur demande de l’acquéreur.
+
+<sup>3</sup> Les certificats d’ascendance doivent être délivrés par une organisation d’élevage reconnue.[^48]
 
 ###### Art. 27 Certificat d’ascendance pour les reproducteurs bovins, porcins, ovins et caprins
 
@@ -534,7 +580,7 @@ Le certificat d’ascendance pour les reproducteurs bovins, porcins, ovins et ca
 
 ###### Art. 28 Certificat d’ascendance pour les équidés reproducteurs
 
-Le certificat d’ascendance pour les équidés reproducteurs est compris dans le passeport équin. En plus des indications contenues dans le passeport équin selon l’art. 15*d* de l’ordonnance du 27 juin 1995 sur les épizooties[^29], il doit contenir les données suivantes:
+Le certificat d’ascendance pour les équidés reproducteurs est compris dans le passeport équin. En plus des indications contenues dans le passeport équin selon l’art. 15*d* de l’ordonnance du 27 juin 1995 sur les épizooties[^49], il doit contenir les données suivantes:
 
 - a. nom et adresse du service chargé de gérer le *herd-book* au moment de l’établissement du passeport;
 - b. nom et adresse de l’éleveur;
@@ -543,7 +589,7 @@ Le certificat d’ascendance pour les équidés reproducteurs est compris dans l
 - e. catégorie de *herd-book*;
 - f. ascendance; numéro du *herd-book* et/ou l’*UELN* des parents et des grands-parents;
 - g. contrôle du certificat d’origine, s’il est disponible;
-- g<sup>bis</sup>.[^30] signalement graphique et verbal;
+- g<sup>bis</sup>.[^50] signalement graphique et verbal;
 - h. méthode d’identification de remplacement;
 - i. résultats des épreuves de performance, s’ils sont disponibles.
 
@@ -569,15 +615,15 @@ Le certificat d’ascendance pour les embryons de reproducteurs bovins, porcins,
 
 ###### Art. 31 Exceptions au permis général d’importation
 
-Les animaux considérés comme effets de déménagement, dot ou patrimoine héréditaire en vertu des art. 14 à 16 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^31] peuvent être importés sans permis général d’importation.
+Les animaux considérés comme effets de déménagement, dot ou patrimoine héréditaire en vertu des art. 14 à 16 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^51] peuvent être importés sans permis général d’importation.
 
 ###### Art. 32 Attribution des parts de contingent
 
-<sup>1</sup> Les parts de contingent pour les porcins, ovins et chèvres sont attribuées d’après l’ordre d’arrivée des demandes à l’OFAG.[^32]
+<sup>1</sup> Les parts de contingent pour les porcins, ovins et chèvres sont attribuées d’après l’ordre d’arrivée des demandes à l’OFAG.[^52]
 
 <sup>2</sup> Le contingent tarifaire pour les bovins est attribué par adjudication. 70 % des parts de contingent sont attribués par adjudication avant le début de la période contingentaire et 30 % au cours du premier semestre de ladite période.
 
-###### Art. 33[^33] Importation de semence de taureaux
+###### Art. 33[^53] Importation de semence de taureaux
 
 Le contingent douanier n<sup>o</sup> 12 (semence de taureaux) n’est plus soumis à une régulation.
 
@@ -613,7 +659,7 @@ Les documents suivants doivent être fournis à l’OFAG en même temps que la d
 
 <sup>4</sup> L’OFAG se prononce sur l’exactitude des certificats et des attestations et remet à l’ayant droit à une part de contingent une attestation pour l’importation de bovins dans le cadre du contingent.
 
-<sup>5</sup> Les animaux reproducteurs et les animaux de rente ne peuvent être importés dans le cadre du contingent que si la personne assujettie à l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les douanes[^34] présente au bureau de douane, lors de la procédure douanière, une attestation de l’OFAG au sens de l’al. 4.
+<sup>5</sup> Les animaux reproducteurs et les animaux de rente ne peuvent être importés dans le cadre du contingent que si la personne assujettie à l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les douanes[^54] présente au bureau de douane, lors de la procédure douanière, une attestation de l’OFAG au sens de l’al. 4.
 
 <sup>6</sup> Le bureau de douane contrôle l’attestation.
 
@@ -631,11 +677,11 @@ L’OFAG exécute la présente ordonnance, dans la mesure où d’autres autorit
 
 ###### Art. 38 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’ordonnance du 14 novembre 2007 sur l’élevage[^35] est abrogée.
+<sup>1</sup> L’ordonnance du 14 novembre 2007 sur l’élevage[^55] est abrogée.
 
 <sup>2</sup> La modification du droit en vigueur est réglée à l’annexe 2.
 
-###### Art. 39[^36]
+###### Art. 39[^56]
 
 ###### Art. 40 Entrée en vigueur
 
@@ -730,42 +776,62 @@ Annexe 2
 
 # Modification du droit en vigueur
 
-...[^37]
+...[^57]
 
 [^1]: RS 910.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^6]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^8]: Introduit par le ch. I de l’O du 21 mai 2014 (RO 2014 1687). Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
-[^9]: Introduit par le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
-[^10]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^12]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^15]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^18]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^21]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
-[^23]: Introduit par le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
-[^24]: Introduit par le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
-[^25]: Nouvelle expression selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3975). Il a été tenu compte de cette mod. dans tout le texte.
-[^26]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3975).
-[^27]: RS 910.15
-[^28]: Nouvelle teneur selon l’annexe 2 ch. 5 de l’O du 31 oct. 2018 sur la coordination des contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2020 (RO 2018 4171).
-[^29]: RS 916.401
-[^30]: Introduite par l’annexe ch. 1 de l’O du 20 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2243).
-[^31]: RS 631.01
-[^32]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3975).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3975).
-[^34]: RS 631.0
-[^35]: [RO 2007 6411, 2008 2275 ch. II 25871, 2009 6365, 2010 2525 ch. II, 2011 5297 annexe 2 ch. 7]
-[^36]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
-[^37]: Les mod. peuvent être consultées au RO 2012 6407.
+[^3]: Introduite par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^9]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^12]: RS 916.401
+[^13]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^15]: RS 916.401
+[^16]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^17]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 697).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^19]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^20]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^22]: Introduit par le ch. I de l’O du 21 mai 2014 (RO 2014 1687). Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
+[^23]: Introduit par le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
+[^24]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^26]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^29]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^32]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^35]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1687).
+[^37]: Introduit par le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1821).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^40]: Nouvelle expression selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3975). Il a été tenu compte de cette mod. dans tout le texte.
+[^41]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3975).
+[^42]: RS 910.15
+[^43]: Nouvelle teneur selon l’annexe 2 ch. 5 de l’O du 31 oct. 2018 sur la coordination des contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2020 (RO 2018 4171).
+[^44]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^46]: Introduite par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^47]: RS 910.11
+[^48]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 697).
+[^49]: RS 916.401
+[^50]: Introduite par l’annexe ch. 1 de l’O du 20 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2243).
+[^51]: RS 631.01
+[^52]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3975).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3975).
+[^54]: RS 631.0
+[^55]: [RO 2007 6411, 2008 2275 ch. II 25871, 2009 6365, 2010 2525 ch. II, 2011 5297 annexe 2 ch. 7]
+[^56]: Abrogé par le ch. I de l’O du 20 mai 2015, avec effet au 1er janv. 2016 (RO 2015 1821).
+[^57]: Les mod. peuvent être consultées au RO 2012 6407.

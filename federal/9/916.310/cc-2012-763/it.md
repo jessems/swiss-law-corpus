@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Ordinanza del 31 ottobre 2012 sull'allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2012-763-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-763-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’allevamento di animali
 
 (OAlle)
 
-del 31 ottobre 2012 (Stato 1° gennaio 2020)
+del 31 ottobre 2012 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -34,6 +34,7 @@ La presente ordinanza disciplina:
 - b. l’assegnazione di contributi per l’allevamento;
 - c. l’assegnazione di contributi per la conservazione delle razze svizzere;
 - d. l’assegnazione di contributi per progetti di ricerca;
+- d.<sup>bis</sup>[^3] i compiti dell’Istituto nazionale svizzero di allevamento equino;
 - e. l’immissione in commercio di animali da allevamento, del loro sperma e dei loro ovuli non fecondati ed embrioni;
 - f. l’importazione di animali da allevamento e da reddito e di sperma di toro nell’ambito dei contingenti doganali.
 
@@ -60,19 +61,21 @@ Ai sensi della presente ordinanza si intende per:
 
 <sup>2</sup> Gli allevatori devono partecipare finanziariamente alle misure zootecniche delle loro organizzazioni di allevamento riconosciute almeno nella misura del 20 per cento del costo totale.
 
-###### Art. 4 Termini, giorni di riferimento e periodi di riferimento
+###### Art. 4[^4] Versamento di contributi
 
-<sup>1</sup> I termini per la presentazione delle richieste per i contributi, i giorni di riferimento, e i periodi di riferimento sono stabiliti nell’allegato 1.
+<sup>1</sup> I contributi ai sensi della presente ordinanza sono assegnati su richiesta.
 
-<sup>2</sup> L’Ufficio federale dell’agricoltura (UFAG) può modificare l’allegato 1.
+<sup>2</sup> I termini per la presentazione delle richieste per i contributi, i giorni di riferimento, e i periodi di riferimento sono stabiliti nell’allegato 1.
 
-# Sezione 2: Riconoscimento di organizzazioni e imprese di allevamento[^3]
+<sup>3</sup> L’Ufficio federale dell’agricoltura (UFAG) può modificare l’allegato 1.
+
+# Sezione 2: Riconoscimento di organizzazioni e imprese di allevamento[^5]
 
 ###### Art. 5 Condizioni
 
 <sup>1</sup>
 
-Un’organizzazione di allevamento per ogni razza o popolazione di animali delle specie bovina, suina, ovina, caprina ed equina, nonché di conigli, volatili, api mellifere e camelidi del Nuovo Mondo è riconosciuta se:
+Un’organizzazione di allevamento per ogni razza o popolazione di animali delle specie bovina, suina, ovina e caprina, nonché di equidi, bufali, conigli, volatili, camelidi del Nuovo Mondo e api mellifere è riconosciuta, su richiesta, se:[^6]
 
 - a. è concepita quale organizzazione di mutua assistenza e si compone di allevatori attivi;
 - b. ha personalità giuridica propria e sede in Svizzera;
@@ -97,13 +100,13 @@ Un’organizzazione di allevamento per ogni razza o popolazione di animali delle
 Un’organizzazione per la realizzazione di progetti per la conservazione delle razze svizzere è riconosciuta se:
 
 - a. soddisfa i requisiti di cui al capoverso 1 lettere b, c e j; o
-- b. soddisfa i requisiti di cui al capoverso 1 lettere b e j e nei suoi statuti o nell’atto costitutivo è esplicitamente sancita la conservazione delle razze svizzere minacciate.[^4]
+- b. soddisfa i requisiti di cui al capoverso 1 lettere b e j e nei suoi statuti o nell’atto costitutivo è esplicitamente sancita la conservazione delle razze svizzere minacciate.[^7]
 
 ###### Art. 6 Condizioni relative alle organizzazioni di allevamento e alle imprese di allevamento private con registri per suini da allevamento ibridi
 
 <sup>1</sup>
 
-Un’organizzazione di allevamento o un’impresa di allevamento privata con registri per suini da allevamento ibridi è riconosciuta se:
+Un’organizzazione di allevamento o un’impresa di allevamento privata con registri per suini da allevamento ibridi è riconosciuta, su richiesta, se:[^8]
 
 - a. ha personalità giuridica propria e sede in Svizzera;
 - b. dispone di statuti giuridicamente validi;
@@ -128,11 +131,13 @@ Gli statuti di un’organizzazione di allevamento devono consentire, se le condi
 
 <sup>1</sup> Nel libro genealogico sono registrate rilevazioni e annotazioni sull’ascendenza, sull’identificazione, sulle prestazioni, sulla qualità e sulla morfologia degli animali da allevamento.
 
+<sup>1bis</sup> Come numero d’identificazione va utilizzato il numero di marca auricolare per gli animali a unghia fessa e l’Universal Equine Life Number (UELN) per gli equidi.[^9]
+
 <sup>2</sup> Oltre agli animali di razza pura, in rubriche o sezioni separate del libro genealogico possono essere iscritti anche incroci e animali di ascendenza sconosciuta, purché presentino le caratteristiche tipiche della razza.
 
 <sup>3</sup> All’interno di una rubrica o di una sezione del libro genealogico gli animali possono essere iscritti separatamente in base a classi qualitative, determinate dalla loro ascendenza, dall’identificazione e dalle prestazioni.
 
-<sup>4</sup> Gli animali riconosciuti come portatori di tare ereditarie devono essere designati in quanto tali.
+<sup>4</sup> Gli animali riconosciuti come portatori di tare ereditarie devono essere designati in quanto tali nel libro genealogico e occorre darne comunicazione agli allevatori.[^10]
 
 <sup>5</sup>
 
@@ -140,8 +145,8 @@ Le organizzazioni di allevamento devono stabilire in un regolamento in quale mod
 
 - a. la definizione delle caratteristiche tipiche della razza;
 - b. la definizione degli obiettivi zootecnici;
-- c. l’identificazione per mezzo della marchiatura uniforme degli animali;
-- d. la registrazione dei dati relativi all’ascendenza;
+- c.[^11] l’identificazione uniforme degli animali se non già prescritta dall’articolo 10 o 15*a* dell’ordinanza del 27 giugno 1995[^12] sulle epizoozie;
+- d.[^13] la registrazione dei dati relativi all’ascendenza degli animali;
 - e. l’analisi delle annotazioni nel libro genealogico, degli apprezzamenti, dei risultati degli esami funzionali, nonché la stima dei valori genetici o le valutazioni genetiche;
 - f. la determinazione delle esigenze minime per l’iscrizione degli animali in una determinata rubrica o sezione del libro genealogico;
 - g. le esigenze relative all’iscrizione nel libro genealogico e per il diritto di riproduzione.
@@ -198,17 +203,19 @@ Le organizzazioni di allevamento, le organizzazioni di allevamento per suini da 
 - e. i provvedimenti di assicurazione della qualità;
 - f. le condizioni di pubblicazione e la comunicazione della valutazione genetica ai membri.
 
-###### Art. 11 Procedura
+###### Art. 11[^14] Procedura
 
-<sup>1</sup> Le domande di riconoscimento vanno presentate all’UFAG con la documentazione necessaria.
+<sup>1</sup> La domanda di riconoscimento come organizzazione di allevamento, corredata di tutta la documentazione necessaria, va presentata all’UFAG utilizzando l’apposito modulo.
 
-<sup>2</sup> Il riconoscimento ha una durata massima di dieci anni.
+<sup>2</sup> Il riconoscimento ha una durata massima di dieci anni. Se al più tardi sei mesi prima della scadenza del riconoscimento viene presentata una nuova domanda, l’UFAG decide prima della scadenza del riconoscimento.
 
-<sup>3</sup> Qualsiasi cambiamento che abbia un’incidenza sull’adempimento dei requisiti per il riconoscimento va notificato all’UFAG nell’arco di tre mesi.
+<sup>3</sup> Le organizzazioni di allevamento di equidi che rilasciano passaporti per equidi devono presentare contemporaneamente alla nuova domanda conformemente al capoverso 2 una nuova domanda di riconoscimento come servizio preposto al rilascio del passaporto in virtù dell’articolo 15*d*<sup>bis</sup> capoverso 4 dell’ordinanza del 27 giugno 1995[^15] sulle epizoozie.
 
-###### Art. 12 Estensione del raggio d’attività territoriale di un’organizzazione di allevamento riconosciuta
+<sup>4</sup> Qualsiasi cambiamento che abbia un’incidenza sull’adempimento dei requisiti per il riconoscimento va notificato all’UFAG nell’arco di tre mesi.
 
-Un’organizzazione di allevamento svizzera che intende estendere il suo raggio d’attività territoriale a uno Stato membro dell’Unione europea (UE) deve presentare all’UFAG una relativa domanda. L’UFAG invita l’autorità competente dello Stato membro a esprimersi entro due mesi.
+###### Art. 12[^16] Estensione del raggio d’attività territoriale di un’organizzazione di allevamento riconosciuta
+
+Un’organizzazione di allevamento svizzera riconosciuta che intende estendere il suo raggio d’attività territoriale a uno Stato membro dell’Unione europea (UE) deve presentare all’UFAG una domanda in tal senso. L’UFAG invita l’autorità competente dello Stato membro a esprimersi entro tre mesi.
 
 ###### Art. 13 Riconoscimento e attività di organizzazioni di allevamento con sede nell’Unione europea
 
@@ -225,29 +232,40 @@ La domanda è respinta se:
 
 <sup>4</sup> L’UFAG pubblica l’elenco delle organizzazioni di allevamento estere che operano in Svizzera.
 
-# Sezione 3: Promozione dell’allevamento di animali
+# Sezione 3: ...
 
-###### Art. 14
+###### Art. 14[^17]
+
+# Sezione 4: Contributi per misure zootecniche[^18]
+
+###### Art. 14a[^19]
 
 <sup>1</sup>
 
-Nel quadro dei fondi disponibili, le organizzazioni di allevamento riconosciute vengono sostenute per le misure zootecniche concernenti gli animali delle specie bovina, suina, ovina, caprina ed equina, nonché i conigli, i volatili, i camelidi del Nuovo Mondo e le api mellifere, mediante i seguenti contributi a favore degli allevatori:
+Nel quadro dei fondi disponibili per la presente sezione, le organizzazioni di allevamento riconosciute vengono sostenute mediante contributi per misure zootecniche concernenti gli animali seguenti:
 
-- a.
-  contributi per l’allevamento (sezione 4) per:
-  - 1. tenuta del libro genealogico,
-  - 2. esami funzionali;
-- b. contributi per la conservazione delle razze svizzere e per progetti di ricerca (sezioni 5 e 6).[^5]
+- a. animali della specie bovina, inclusi bufali;
+- b. equidi;
+- c. animali della specie suina;
+- d. animali della specie ovina;
+- e. animali della specie caprina;
+- f. camelidi del Nuovo Mondo;
+- g. api mellifere.
 
-<sup>2</sup> Non sono assegnati contributi alle imprese di allevamento private che tengono o istituiscono registri per suini da allevamento ibridi e alle organizzazioni di allevamento estere.
+<sup>2</sup>
 
-<sup>3</sup> L’UFAG pubblica i contributi assegnati a ciascuna organizzazione di allevamento e per ciascuna misura.
+Il sostegno avviene mediante:
 
-# Sezione 4: Contributi per l’allevamento
+- a. contributi per la tenuta del libro genealogico;
+- b. contributi per gli esami funzionali.
+
+<sup>3</sup> Non sono assegnati contributi alle imprese di allevamento private che tengono o istituiscono registri per suini da allevamento ibridi e alle organizzazioni di allevamento estere.
+
+<sup>4</sup> L’UFAG pubblica i contributi versati a ciascuna organizzazione di allevamento e per ciascuna misura.
 
 ###### Art. 15 Contributi per l’allevamento di bovini
 
-<sup>1</sup> ...[^6]
+<sup>1</sup> ...[^20]
 
 <sup>2</sup> Il contributo per l’allevamento di bovini è il seguente:
 
@@ -256,7 +274,7 @@ Nel quadro dei fondi disponibili, le organizzazioni di allevamento riconosciute 
 | b. esami funzionali:1. per ogni apprezzamento della conformazione con descrizione lineare e classificazione | <br>9 franchi |
 | 2. campioni di latte:– per ogni analisi di un campione di latte con il metodo ICAR A4– per ogni analisi di un campione di latte con il metodo ICAR AT4 o ATM4– per ogni analisi di un campione di latte con il metodo ICAR B o C | <br>5 franchi 3.50 franchi 2.20 franchi |
 | 3. per ogni esame della produzione di carne con il metodo ICAR | <br>26 franchi |
-| 4. per ogni prima diagnosi nel quadro dell’esame dello stato di salute con il metodo ICAR | <br>1 franco.[^7] |
+| 4. per ogni prima diagnosi nel quadro dell’esame dello stato di salute con il metodo ICAR | <br>1 franco.[^21] |
 
 <sup>3</sup> I contributi per l’apprezzamento della conformazione sono assegnati per un metodo conforme alla norma internazionale della descrizione lineare e classificazione.
 
@@ -271,19 +289,19 @@ Nei seguenti casi è assegnata la metà del contributo per campione di latte per
 
 <sup>6</sup> Il contributo per campione di latte nel quadro dell’esame dell’attitudine lattifera è assegnato per ogni vacca appartenente a un’azienda che tiene il libro genealogico al termine del periodo di lattazione.
 
-<sup>7</sup> ...[^8]
+<sup>7</sup> ...[^22]
 
-<sup>8</sup> Per animale e periodo di riferimento sono assegnati contributi per un massimo di tre prime diagnosi nel quadro dell’esame dello stato di salute.[^9]
+<sup>8</sup> Per animale e periodo di riferimento sono assegnati contributi per un massimo di tre prime diagnosi nel quadro dell’esame dello stato di salute.[^23]
 
 ###### Art. 16 Contributi per l’allevamento di equini
 
-<sup>1</sup> ...[^10]
+<sup>1</sup> ...[^24]
 
 <sup>2</sup> I contributi sono i seguenti:
 
 | a. tenuta del libro genealogico: per ogni puledro identificato e iscritto nel libro genealogico | <br>400 franchi |
 |---|---|
-| b. esami funzionali:1. per ogni esame dello stallone nella stazione2. per ogni esame dello stallone nell’azienda | 650 franchi 50 franchi.[^11] |
+| b. esami funzionali:1. per ogni esame dello stallone nella stazione2. per ogni esame dello stallone nell’azienda | 650 franchi 50 franchi.[^25] |
 
 <sup>3</sup>
 
@@ -317,7 +335,7 @@ Il contributo per l’esame della prestazione dello stallone nella stazione è a
 
 ###### Art. 17 Contributi per l’allevamento di suini
 
-<sup>1</sup> ...[^12]
+<sup>1</sup> ...[^26]
 
 <sup>2</sup> Il contributo per l’allevamento di suini è il seguente:
 
@@ -327,7 +345,7 @@ Il contributo per l’esame della prestazione dello stallone nella stazione è a
 | 2. per ogni esame nell’azienda con descrizione lineare e determinazione del peso | <br>4 franchi |
 | 3. per ogni esame nell’azienda con misurazione mediante ultrasuoni, descrizione lineare e determinazione del peso | <br><br>6 franchi |
 | 4. per ogni esame nella stazione | 450 franchi |
-| 5. per ogni esame nell’azienda concernente l’odore del verro | <br>70 franchi.[^13] |
+| 5. per ogni esame nell’azienda concernente l’odore del verro | <br>70 franchi.[^27] |
 
 <sup>3</sup> L’importo annuo destinato all’infrastruttura necessaria alla realizzazione degli esami in una stazione, al rilevamento e alla valutazione dei dati relativi alla fecondità e alla macellazione, alla determinazione dei caratteri-traccia genotipici e alla pubblicazione e divulgazione dei risultati zootecnici ammonta a 500 000 franchi.
 
@@ -346,7 +364,7 @@ Il contributo per l’esame nella stazione è assegnato se questo comprende il r
 
 <sup>7</sup> L’esame nell’azienda concernente l’odore del verro prevede almeno la determinazione dell’androsterone e dello scatolo.
 
-###### Art. 18[^14] Contributi per l’allevamento di ovini, escluse le pecore da latte
+###### Art. 18[^28] Contributi per l’allevamento di ovini, escluse le pecore da latte
 
 <sup>1</sup> Il contributo per l’allevamento di ovini, escluse le pecore da latte, è il seguente:
 
@@ -358,13 +376,13 @@ Il contributo per l’esame nella stazione è assegnato se questo comprende il r
 
 ###### Art. 19 Contributi per l’allevamento di caprini e di pecore da latte
 
-<sup>1</sup> ...[^15]
+<sup>1</sup> ...[^29]
 
 <sup>2</sup> Il contributo per l’allevamento di caprini e di pecore da latte è il seguente:
 
 | a. tenuta del libro genealogico: per ogni animale iscritto nel libro genealogico | <br>35 franchi |
 |---|---|
-| b. esami funzionali:1. campioni di latte:– per ogni analisi di un campione di latte con il metodo ICAR A4– per ogni analisi di un campione di latte con il metodo ICAR AT4 o ATM4– per ogni analisi di un campione di latte con il metodo ICAR B o C2. per ogni esame della capacità di sviluppo | 6 franchi 4.50 franchi 3.20 franchi 26 franchi.[^16] |
+| b. esami funzionali:1. campioni di latte:– per ogni analisi di un campione di latte con il metodo ICAR A4– per ogni analisi di un campione di latte con il metodo ICAR AT4 o ATM4– per ogni analisi di un campione di latte con il metodo ICAR B o C2. per ogni esame della capacità di sviluppo | 6 franchi 4.50 franchi 3.20 franchi 26 franchi.[^30] |
 
 <sup>3</sup>
 
@@ -379,19 +397,19 @@ Nei seguenti casi è assegnata la metà del contributo per campione di latte per
 
 <sup>6</sup> Il contributo per gli esami della capacità di sviluppo è assegnato se il peso alla nascita è stato rilevato conformemente alla prassi e almeno una pesatura di controllo è effettuata tra il 35° e il 45° giorno dalla nascita.
 
-###### Art. 20[^17] Contributi per l’allevamento di camelidi del Nuovo Mondo
+###### Art. 20[^31] Contributi per l’allevamento di camelidi del Nuovo Mondo
 
 Il contributo per l’allevamento di camelidi del Nuovo Mondo per la tenuta del libro genealogico ammonta a 18 franchi per ogni animale iscritto nel libro genealogico.
 
 ###### Art. 21 Contributi per l’allevamento di api mellifere
 
-<sup>1</sup> ...[^18]
+<sup>1</sup> ...[^32]
 
 <sup>2</sup> Il contributo per l’allevamento di api mellifere è il seguente:
 
 | a. tenuta del libro genealogico:1. per ogni regina2. per ogni determinazione della purezza della razza mediante analisi del DNA3. per ogni determinazione della purezza della razza mediante esame delle ali (indice cubitale)4. per ogni stazione di fecondazione A5. per ogni stazione di fecondazione B | 50 franchi 90 franchi 8 franchi 3000 franchi 500 franchi |
 |---|---|
-| b. esami funzionali:1. per ogni esame funzionale nell’apiario sperimentale con campione reso anonimo e stima dei valori genetici2. per ogni esame funzionale nell’apiario sperimentale con campione conosciuto e stima dei valori genetici | <br>440 franchi 180 franchi.[^19] |
+| b. esami funzionali:1. per ogni esame funzionale nell’apiario sperimentale con campione reso anonimo e stima dei valori genetici2. per ogni esame funzionale nell’apiario sperimentale con campione conosciuto e stima dei valori genetici | <br>440 franchi 180 franchi.[^33] |
 
 <sup>3</sup> Il contributo per regina è assegnato al termine dell’esame funzionale nell’apiario sperimentale con campione reso anonimo o conosciuto e dopo l’iscrizione nel libro genealogico.
 
@@ -399,17 +417,17 @@ Il contributo per l’allevamento di camelidi del Nuovo Mondo per la tenuta del 
 
 <sup>5</sup> Una stessa regina e una colonia di maschi danno diritto a un unico contributo per la determinazione della purezza della razza.
 
-<sup>6</sup> Il contributo per una stazione di fecondazione è assegnato se nell’anno di contribuzione vi sono collocate almeno 100 giovani regine.[^20]
+<sup>6</sup> Il contributo per una stazione di fecondazione è assegnato se nell’anno di contribuzione vi sono collocate almeno 100 giovani regine.[^34]
 
 ###### Art. 22 Disposizioni comuni
 
 <sup>1</sup> I contributi di cui agli articoli 15–21 inferiori ai 50 000 franchi all’anno per organizzazione di allevamento riconosciuta non sono assegnati. Fanno eccezione i contributi alle organizzazioni di allevamento di razze svizzere. Se un’organizzazione o un’impresa fornisce prestazioni di natura zootecnica su incarico di una o più organizzazioni di allevamento riconosciute, la soglia dei 50 000 franchi si applica a ogni singola organizzazione di allevamento riconosciuta.
 
-<sup>2</sup> ...[^21]
+<sup>2</sup> ...[^35]
 
 <sup>3</sup> Al fine di ottenere i contributi di cui agli articoli 15–21, le organizzazioni di allevamento riconosciute comunicano all’UFAG, entro il 31 ottobre dell’anno che precede quello di contribuzione, il numero stimato di animali iscritti nel libro genealogico e di esami funzionali come anche di puledri identificati e iscritti. L’UFAG pubblica le cifre comunicate.
 
-<sup>4</sup> Le misure zootecniche possono essere computate soltanto per gli animali il cui proprietario durante l’anno di contribuzione è membro attivo (membro individuale o collettivo) dell’organizzazione di allevamento riconosciuta ed è domiciliato in Svizzera o nel Principato del Liechtenstein.[^22]
+<sup>4</sup> Le misure zootecniche possono essere computate soltanto per gli animali il cui proprietario durante l’anno di contribuzione è membro attivo (membro individuale o collettivo) dell’organizzazione di allevamento riconosciuta ed è domiciliato in Svizzera o nel Principato del Liechtenstein.[^36]
 
 <sup>5</sup> Una misura zootecnica dà diritto a un unico contributo per animale e per anno.
 
@@ -439,7 +457,7 @@ La metà del contributo è assegnata per gli animali iscritti nel libro genealog
 
 <sup>9</sup> Non è assegnato alcun contributo per animale iscritto nel libro genealogico se nei due anni precedenti il giorno di riferimento non è documentata alcuna attività zootecnica, nascita, monta né inseminazione.
 
-###### Art. 22a[^23] Assegnazione dei contributi
+###### Art. 22a[^37] Assegnazione dei contributi
 
 <sup>1</sup>
 
@@ -461,47 +479,67 @@ I fondi disponibili per la presente sezione sono ripartiti come segue:
 
 # Sezione 5: Contribuiti per la conservazione delle razze svizzere
 
-###### Art. 23 Contributi per la conservazione di razze svizzere
+**Art. 23***[^38]* Contributi per la conservazione di razze svizzere
 
-<sup>1</sup> L’importo annuo massimo destinato alla conservazione delle razze svizzere ammonta a 900 000 franchi. A tale importo possono aggiungersi i fondi non utilizzati di cui all’articolo 25.
+<sup>1</sup> Sono versati contributi per:
 
-<sup>1bis</sup> Alle organizzazioni riconosciute ai sensi dell’articolo 5 capoverso 3 lettera b sono assegnati al massimo 150 000 franchi l’anno.[^24]
+- a.
+  progetti limitati nel tempo volti alla conservazione di:
+  - 1. razze svizzere,
+  - 2. razze che si erano estinte in Svizzera e che sono state nuovamente introdotte, sempre che la loro origine svizzera sia dimostrata;
+- b. il deposito a lungo termine di campioni congelati di origine animale (materiale criogenico).
 
-<sup>2</sup>
-
-Per razza svizzera si intende una razza:
+<sup>2</sup> Per razza svizzera si intende una razza:
 
 - a. che ha la sua origine in Svizzera prima del 1949; o
 - b. per la quale è tenuto un libro genealogico in Svizzera almeno dal 1949.
 
-<sup>3</sup>
+<sup>3</sup> I contributi vengono versati:
 
-Su domanda, le organizzazioni di allevamento riconosciute e le organizzazioni riconosciute possono ricevere contributi limitati nel tempo per realizzare progetti volti alla conservazione di:
+- a. per progetti di cui al capoverso 1 lettera a: a organizzazioni di allevamento riconosciute e a organizzazioni riconosciute;
+- b. per misure di cui al capoverso 1 lettera b: a organizzazioni di allevamento riconosciute, a organizzazioni riconosciute e a imprese private nel settore dell’allevamento.
 
-- a. razze svizzere;
-- b. razze che si erano estinte in Svizzera e che vi sono state di nuovo importate, sempre che la loro origine svizzera sia dimostrata.
+<sup>4</sup> Vengono versati complessivamente al massimo 900 000 franchi all’anno. In via suppletiva possono essere impiegati i fondi non utilizzati di cui all’articolo 25. Alle organizzazioni riconosciute ai sensi dell’articolo 5 capoverso 3 lettera b sono versati al massimo 150 000 franchi all’anno per progetti di cui al capoverso 1 lettera a.
 
-<sup>4</sup> Per il deposito a lungo termine di campioni congelati di origine animale (materiale criogenico) possono essere assegnati contributi alle organizzazioni di allevamento riconosciute e alle organizzazioni riconosciute. L’UFAG conclude con le organizzazioni i pertinenti accordi.
+<sup>5</sup> L’UFAG pubblica i contributi versati a ciascuna organizzazione o a ciascuna impresa nonché per ciascuna misura.
 
-###### Art. 24 Contributi per la conservazione della razza delle Franches Montagnes
+###### Art. 24 Contributi supplementari per la conservazione della razza delle Franches Montagnes[^39]
 
 <sup>1</sup> L’importo annuo massimo destinato alla conservazione della razza delle Franches Montagnes, a complemento dell’articolo 23, ammonta a 1 160 000 franchi.
 
-<sup>2</sup> Il contributo ammonta a 500 franchi per giumenta accompagnata dal puledro. Se l’importo annuo massimo di 1 160 000 franchi non è sufficiente, la Federazione svizzera della razza delle Franches Montagnes[^25] riduce proporzionalmente il contributo per ogni giumenta accompagnata dal puledro.
+<sup>2</sup> Il contributo ammonta a 500 franchi per giumenta accompagnata dal puledro. Se l’importo annuo massimo di 1 160 000 franchi non è sufficiente, la Federazione svizzera della razza delle Franches Montagnes[^40] riduce proporzionalmente il contributo per ogni giumenta accompagnata dal puledro.
 
-<sup>3</sup> Danno diritto ai contributi le giumente iscritte nel libro genealogico, detenute conformemente alla protezione degli animali, accompagnate da un puledro identificato e iscritto nel libro genealogico, nonché registrato nella banca dati sul traffico di animali nell’anno di contribuzione che discende da uno stallone iscritto nel libro genealogico della razza delle Franches Montagnes.[^26]
+<sup>3</sup> Danno diritto ai contributi le giumente iscritte nel libro genealogico, detenute conformemente alla protezione degli animali, accompagnate da un puledro identificato e iscritto nel libro genealogico, nonché registrato nella banca dati sul traffico di animali nell’anno di contribuzione che discende da uno stallone iscritto nel libro genealogico della razza delle Franches Montagnes.[^41]
 
 <sup>4</sup> Gli allevatori devono depositare le loro domande presso la Federazione svizzera della razza delle Franches Montagnes.
 
-<sup>5</sup> <sup>5</sup> La Federazione svizzera della razza delle Franches Montagnes decide in merito al diritto ai contributi e versa il relativo importo all’allevatore, direttamente o per il tramite della rispettiva cooperativa di allevamento equino. La cooperativa di allevamento equino trasmette i contributi entro 30 giorni lavorativi. In base a un elenco delle giumente accompagnate dal puledro che danno diritto a contributi, la Federazione fattura i contributi all’UFAG. Per i controlli concernenti la detenzione conforme alla protezione degli animali, la Federazione fa capo ai Cantoni o alle organizzazioni cui ricorrono i Cantoni; il controllo è retto dall’ordinanza del 31 ottobre 2018[^27] sul coordinamento dei controlli.[^28]
+<sup>5</sup> La Federazione svizzera della razza delle Franches Montagnes decide in merito al diritto ai contributi e versa il relativo importo all’allevatore, direttamente o per il tramite della rispettiva cooperativa di allevamento equino. La cooperativa di allevamento equino trasmette i contributi entro 30 giorni lavorativi. In base a un elenco delle giumente accompagnate dal puledro che danno diritto a contributi, la Federazione fattura i contributi all’UFAG. Per i controlli concernenti la detenzione conforme alla protezione degli animali, la Federazione fa capo ai Cantoni o alle organizzazioni cui ricorrono i Cantoni; il controllo è retto dall’ordinanza del 31 ottobre 2018[^42] sul coordinamento dei controlli.[^43]
 
 <sup>6</sup> La Federazione svizzera della razza delle Franches Montagnes comunica all’UFAG, entro il 31 ottobre dell’anno che precede quello di contribuzione, il numero stimato di giumente che danno diritto ai contributi.
 
+<sup>7</sup> L’UFAG pubblica i contributi versati alla Federazione svizzera della razza delle Franches Montagnes.[^44]
+
 # Sezione 6: Contribuiti per progetti di ricerca
 
-###### Art. 25
+###### Art. 25[^45]
 
-L’importo annuo massimo destinato ai progetti riguardanti risorse zoogenetiche ammonta a 100 000 franchi.
+<sup>1</sup> Per progetti di ricerca sulle risorse zoogenetiche le organizzazioni di allevamento riconosciute e gli istituti di scuole universitarie federali e cantonali sono sostenuti mediante contributi. I contributi ammontano complessivamente al massimo a 100 000 franchi all’anno.
+
+<sup>2</sup> L’UFAG pubblica i contributi versati a ciascuna organizzazione o a ciascun istituto nonché per ciascuna misura.
+
+# Sezione 6a:[^46] Compiti dell’Istituto nazionale svizzero di allevamento equino
+
+**Art. 25**a
+
+<sup>1</sup> L’Istituto nazionale svizzero di allevamento equino in virtù dell’articolo 147 della legge del 29 aprile 1998 sull’agricoltura ha i seguenti compiti:
+
+- a. promuove la varietà genetica della razza delle Franches Montagnes, la mette a disposizione degli allevatori in vivo e in vitro nonché sostiene dal profilo tecnico altre misure di conservazione della Federazione svizzera della razza delle Franches Montagnes;
+- b. svolge ricerca applicata nei settori dell’allevamento, della detenzione e dell’uso di equidi collaborando principalmente con le scuole universitarie;
+- c. supporta gli allevatori di equidi nella loro attività zootecnica;
+- d. promuove, nel settore della detenzione e dell’uso di equidi, lo scambio di conoscenze e offre consulenza;
+- e. detiene equidi e mette a disposizione infrastrutture e impianti per poter adempiere i compiti di cui alle lettere a–d.
+
+<sup>2</sup> Per le sue prestazioni e spese l’Istituto nazionale svizzero di allevamento equino riscuote delle tasse; queste si basano sull’ordinanza del 16 giugno 2006[^47] concernente le tasse dell’Ufficio federale dell’agricoltura.
 
 # Sezione 7: Certificato di ascendenza per l’immissione in commercio di animali da allevamento, sperma, ovuli non fecondati ed embrioni
 
@@ -510,6 +548,8 @@ L’importo annuo massimo destinato ai progetti riguardanti risorse zoogenetiche
 <sup>1</sup> Gli animali da allevamento delle specie bovina, suina, ovina, caprina ed equina, come anche il loro sperma, gli ovuli non fecondati e gli embrioni, devono essere accompagnati al momento dell’immissione in commercio da un certificato di ascendenza.
 
 <sup>2</sup> In caso di cambiamento di proprietario in Svizzera gli animali d’allevamento femmine, nonché gli ovuli non fecondati e gli embrioni, devono essere accompagnati da un certificato di ascendenza soltanto su richiesta dell’acquirente.
+
+<sup>3</sup> I certificati di ascendenza devono essere rilasciati da un’organizzazione di allevamento riconosciuta.[^48]
 
 ###### Art. 27 Certificato di ascendenza per gli animali da allevamento delle specie bovina, suina, ovina e caprina
 
@@ -534,7 +574,7 @@ Il certificato di ascendenza degli animali delle specie bovina, suina, ovina e c
 
 ###### Art. 28 Certificato di ascendenza per gli animali da allevamento della specie equina
 
-Il certificato di ascendenza per animali da allevamento della specie equina fa parte del passaporto per equide. A titolo complementare ai dati contenuti nel passaporto per equide di cui all’articolo 15*d* dell’ordinanza del 27 giugno 1995[^29] sulle epizoozie, esso deve contenere i seguenti dati:
+Il certificato di ascendenza per animali da allevamento della specie equina fa parte del passaporto per equide. A titolo complementare ai dati contenuti nel passaporto per equide di cui all’articolo 15*d* dell’ordinanza del 27 giugno 1995[^49] sulle epizoozie, esso deve contenere i seguenti dati:
 
 - a. nome e indirizzo dell’organo competente per la tenuta del libro genealogico al momento del rilascio del passaporto;
 - b. nome e indirizzo dell’allevatore;
@@ -543,7 +583,7 @@ Il certificato di ascendenza per animali da allevamento della specie equina fa p
 - e. categoria del registro d’allevamento;
 - f. ascendenza: numeri del libro genealogico e/o UELN dei genitori e dei nonni;
 - g. verifica dell’attestato d’origine, se disponibile;
-- g<sup>bis</sup>.[^30] segnalazione grafica e verbale;
+- g<sup>bis</sup>.[^50] segnalazione grafica e verbale;
 - h. metodo alternativo d’identificazione;
 - i. risultati degli esami funzionali, se disponibili.
 
@@ -569,15 +609,15 @@ Il certificato di ascendenza per gli embrioni degli animali da allevamento delle
 
 ###### Art. 31 Eccezioni al permesso generale d’importazione
 
-Per l’importazione di animali considerati masserizie in trasloco, corredi nuziali o oggetto ereditario secondo gli articoli 14–16 dell’ordinanza del 1° novembre 2006[^31] sulle dogane non è necessario un permesso generale d’importazione.
+Per l’importazione di animali considerati masserizie in trasloco, corredi nuziali o oggetto ereditario secondo gli articoli 14–16 dell’ordinanza del 1° novembre 2006[^51] sulle dogane non è necessario un permesso generale d’importazione.
 
 ###### Art. 32 Attribuzione di quote del contingente doganale
 
-<sup>1</sup> Le quote del contingente doganale di animali delle specie suina, ovina e caprina sono attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.[^32]
+<sup>1</sup> Le quote del contingente doganale di animali delle specie suina, ovina e caprina sono attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.[^52]
 
 <sup>2</sup> Il contingente doganale per animali della specie bovina è messo all’asta. Il 70 per cento del contingente doganale è messo all’asta prima del periodo di contingentamento, il rimanente 30 per cento durante il primo semestre di tale periodo.
 
-###### Art. 33[^33] Importazione di sperma di toro
+###### Art. 33[^53] Importazione di sperma di toro
 
 La ripartizione del contingente doganale n. 12 (Sperma di toro) non è disciplinata.
 
@@ -613,7 +653,7 @@ Assieme alla domanda di una quota del contingente doganale devono essere present
 
 <sup>4</sup> L’UFAG decide in merito all’esattezza dei certificati e delle attestazioni e trasmette all’avente diritto a una quota del contingente doganale un attestato per l’importazione di animali della specie bovina nel quadro del contingente doganale.
 
-<sup>5</sup> Gli animali da allevamento e gli animali da reddito possono essere importati nel quadro del contingente doganale soltanto se la persona soggetta all’obbligo di dichiarazione secondo l’articolo 26 della legge del 18 marzo 2005[^34] sulle dogane esibisce all’ufficio doganale un certificato dell’UFAG nell’ambito della procedura d’imposizione doganale.
+<sup>5</sup> Gli animali da allevamento e gli animali da reddito possono essere importati nel quadro del contingente doganale soltanto se la persona soggetta all’obbligo di dichiarazione secondo l’articolo 26 della legge del 18 marzo 2005[^54] sulle dogane esibisce all’ufficio doganale un certificato dell’UFAG nell’ambito della procedura d’imposizione doganale.
 
 <sup>6</sup> L’ufficio doganale controlla il certificato.
 
@@ -631,11 +671,11 @@ L’UFAG è incaricato dell’esecuzione, sempre che non ne siano investite altr
 
 ###### Art. 38 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> L’ordinanza del 14 novembre 2007[^35] sull’allevamento di animali è abrogata.
+<sup>1</sup> L’ordinanza del 14 novembre 2007[^55] sull’allevamento di animali è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato 2.
 
-###### Art. 39[^36]
+###### Art. 39[^56]
 
 ###### Art. 40 Entrata in vigore
 
@@ -730,42 +770,62 @@ Allegato 2
 
 # Modifica del diritto vigente
 
-…[^37]
+…[^57]
 
 [^1]: RS 910.1
 [^2]: Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
-[^3]: Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
-[^4]: Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
-[^5]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^6]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
-[^7]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^8]: Introdotto dal n. I dell’O del 21 mag. 2014 (RU 2014 1687). Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
-[^9]: Introdotto dal n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
-[^10]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
-[^11]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^12]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
-[^13]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^14]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^15]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
-[^16]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^17]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^18]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
-[^19]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^20]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^21]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
-[^22]: Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
-[^23]: Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
-[^24]: Introdotto dal n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
-[^25]: Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3975). Di detta mod. é tenuto conto in tutto il presente testo.
-[^26]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3975).
-[^27]: RS 910.15
-[^28]: Nuovo testo giusta il n. 5 dell’all. 2 all’O del 31 ott. 2018 sul coordinamento dei controlli delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
-[^29]: RS 916.401
-[^30]: Introdotta dal n. 1 dell’all. all’O del 20 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2243).
-[^31]: RS 631.01
-[^32]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3975).
-[^33]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3975).
-[^34]: RS 631.0
-[^35]: [RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7]
-[^36]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
-[^37]: Le mod. possono essere consultate alla RU 2012 6407.
+[^3]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^4]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^5]: Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
+[^6]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^7]: Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
+[^8]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^9]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^10]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^11]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^12]: RS 916.401
+[^13]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^14]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^15]: RS 916.401
+[^16]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^17]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 697).
+[^18]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^19]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^20]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
+[^21]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^22]: Introdotto dal n. I dell’O del 21 mag. 2014 (RU 2014 1687). Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
+[^23]: Introdotto dal n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
+[^24]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
+[^25]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^26]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
+[^27]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^28]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^29]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
+[^30]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^31]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^32]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
+[^33]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^34]: Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^35]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
+[^36]: Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
+[^37]: Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016 (RU 2015 1821).
+[^38]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^39]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^40]: Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3975). Di detta mod. é tenuto conto in tutto il presente testo.
+[^41]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3975).
+[^42]: RS 910.15
+[^43]: Nuovo testo giusta il n. 5 dell’all. 2 all’O del 31 ott. 2018 sul coordinamento dei controlli delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
+[^44]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^45]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^46]: Introdotta dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^47]: RS 910.11
+[^48]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 697).
+[^49]: RS 916.401
+[^50]: Introdotta dal n. 1 dell’all. all’O del 20 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2243).
+[^51]: RS 631.01
+[^52]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3975).
+[^53]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3975).
+[^54]: RS 631.0
+[^55]: [RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7]
+[^56]: Abrogato dal n. I dell’O del 20 mag. 2015, con effetto dal 1° gen. 2016 (RU 2015 1821).
+[^57]: Le mod. possono essere consultate alla RU 2012 6407.
