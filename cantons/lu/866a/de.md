@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/866a/versions/3678/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/866a/versions/3837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Verbilligung von Prämien der Krankenversiche
 
 (Prämienverbilligungsverordnung)
 
-vom 12.12.1995 (Stand 01.01.2021)
+vom 12.12.1995 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 # 2 Anspruch auf Prämienverbilligung \*
 
-###### § 2 \* Genereller Anspruch für das Jahr 2021 \*
+###### § 2 \* Genereller Anspruch für das Jahr 2022 \*
 
-<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2021, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2021 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00011 Prozentpunkte an. \*
+<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2022, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2022 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00009 Prozentpunkte an. \*
 
 - a. \* …
 - b. \* …
@@ -44,14 +44,14 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-###### § 2a \* Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2021 \*
+###### § 2a \* Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2022 \*
 
-<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2021 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2021 \*
+<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2022 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2022 \*
 
 - a. \* bei Eltern
 - b. \* bei einem Elternteil
 
-<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2021 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^2] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige Verbilligung der anrechenbaren Prämien für das Jahr 2021 zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2021 \*
+<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2022 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^2] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige Verbilligung der anrechenbaren Prämien für das Jahr 2022 zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2022 \*
 
 - a. \* bei Eltern
 - b. \* bei einem Elternteil
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### § 3 \* Anrechenbare Prämien
 
-<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2021 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: \*
+<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2022 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: \*
 
 - a. Prämienregion 1:
   -  Erwachsene
@@ -187,6 +187,7 @@ K 1995 3554 | G 1995 502
 | § 2 | 20.11.2018 | 01.01.2019 | Titel geändert | G 2018-074 |
 | § 2 | 19.11.2019 | 01.01.2020 | Titel geändert | G 2019-055 |
 | § 2 | 17.11.2020 | 01.01.2021 | Titel geändert | G 2020-090 |
+| § 2 | 09.11.2021 | 01.01.2022 | Titel geändert | G 2021-077 |
 | § 2 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 2 Abs. 1 | 07.02.2017 | 01.01.2017 | geändert | K 2017 393 \| G 2017-016 |
 | § 2 Abs. 1 | 12.09.2017 | 01.01.2017 | geändert | K 2017 2559 \| G 2017-093 |
@@ -194,6 +195,7 @@ K 1995 3554 | G 1995 502
 | § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 2 Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 2 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 2 Abs. 1 | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 2 Abs. 1, a. | 07.02.2017 | 01.01.2017 | eingefügt | K 2017 393 \| G 2017-016 |
 | § 2 Abs. 1, a. | 19.12.2017 | 01.01.2018 | aufgehoben | G 2017-118 |
 | § 2 Abs. 1, b. | 07.02.2017 | 01.01.2017 | eingefügt | K 2017 393 \| G 2017-016 |
@@ -210,6 +212,7 @@ K 1995 3554 | G 1995 502
 | § 2a | 20.11.2018 | 01.01.2019 | Titel geändert | G 2018-074 |
 | § 2a | 19.11.2019 | 01.01.2020 | Titel geändert | G 2019-055 |
 | § 2a | 17.11.2020 | 01.01.2021 | Titel geändert | G 2020-090 |
+| § 2a | 09.11.2021 | 01.01.2022 | Titel geändert | G 2021-077 |
 | § 2a Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 2a Abs. 1 | 07.02.2017 | 01.01.2017 | geändert | K 2017 393 \| G 2017-016 |
 | § 2a Abs. 1 | 12.09.2017 | 01.01.2017 | geändert | K 2017 2559 \| G 2017-093 |
@@ -218,6 +221,7 @@ K 1995 3554 | G 1995 502
 | § 2a Abs. 1 | 05.02.2019 | 01.01.2019 | geändert | G 2019-007 |
 | § 2a Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 2a Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 2a Abs. 1 | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 2a Abs. 1, a. | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-055 |
 | § 2a Abs. 1, a. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
 | § 2a Abs. 1, b. | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-055 |
@@ -230,6 +234,7 @@ K 1995 3554 | G 1995 502
 | § 2a Abs. 2 | 05.02.2019 | 01.01.2019 | geändert | G 2019-007 |
 | § 2a Abs. 2 | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 2a Abs. 2 | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 2a Abs. 2 | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 2a Abs. 2, a. | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-055 |
 | § 2a Abs. 2, a. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
 | § 2a Abs. 2, b. | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-055 |
@@ -252,57 +257,67 @@ K 1995 3554 | G 1995 502
 | § 3 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 3 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1 | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, a., 1. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, a., 1. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, a., 1. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, a., 1. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, a., 1. | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 3 Abs. 1, a., 1. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, a., 1. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, a., 2. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, a., 2. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, a., 2. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, a., 2. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, a., 2. | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 3 Abs. 1, a., 2. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, a., 2. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, a., 3. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, a., 3. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, a., 3. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, a., 3. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, a., 3. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, a., 3. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, b., 1. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, b., 1. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, b., 1. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, b., 1. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, b., 1. | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 3 Abs. 1, b., 1. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, b., 1. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, b., 2. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, b., 2. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, b., 2. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, b., 2. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, b., 2. | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 3 Abs. 1, b., 2. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, b., 2. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, b., 3. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, b., 3. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, b., 3. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, b., 3. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, b., 3. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, b., 3. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, c., 1. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, c., 1. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, c., 1. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, c., 1. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, c., 1. | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 3 Abs. 1, c., 1. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, c., 1. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, c., 2. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, c., 2. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, c., 2. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, c., 2. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, c., 2. | 19.11.2019 | 01.01.2020 | geändert | G 2019-055 |
 | § 3 Abs. 1, c., 2. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, c., 2. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3 Abs. 1, c., 3. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3 Abs. 1, c., 3. | 15.11.2016 | 01.01.2017 | geändert | G 2016-52 |
 | § 3 Abs. 1, c., 3. | 07.11.2017 | 01.01.2018 | geändert | G 2017-099 |
 | § 3 Abs. 1, c., 3. | 20.11.2018 | 01.01.2019 | geändert | G 2018-074 |
 | § 3 Abs. 1, c., 3. | 17.11.2020 | 01.01.2021 | geändert | G 2020-090 |
+| § 3 Abs. 1, c., 3. | 09.11.2021 | 01.01.2022 | geändert | G 2021-077 |
 | § 3a | 11.06.2013 | 01.07.2013 | eingefügt | G 2013 276 |
 | § 3b | 11.06.2013 | 01.07.2013 | eingefügt | G 2013 276 |
 | § 4 | 12.12.2000 | 01.01.2001 | Titel geändert | G 2000 430 |
@@ -495,6 +510,21 @@ K 1995 3554 | G 1995 502
 | 17.11.2020 | 01.01.2021 | § 3 Abs. 1, c., 1. | geändert | G 2020-090 |
 | 17.11.2020 | 01.01.2021 | § 3 Abs. 1, c., 2. | geändert | G 2020-090 |
 | 17.11.2020 | 01.01.2021 | § 3 Abs. 1, c., 3. | geändert | G 2020-090 |
+| 09.11.2021 | 01.01.2022 | § 2 | Titel geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 2 Abs. 1 | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 2a | Titel geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 2a Abs. 1 | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 2a Abs. 2 | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1 | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, a., 1. | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, a., 2. | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, a., 3. | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, b., 1. | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, b., 2. | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, b., 3. | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, c., 1. | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, c., 2. | geändert | G 2021-077 |
+| 09.11.2021 | 01.01.2022 | § 3 Abs. 1, c., 3. | geändert | G 2021-077 |
 
 [^1]: SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 836.2
