@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordonnance du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés (Ordonnance sur les AOP et les IGP)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20210101-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant la protection des appellations d’origine et des indic
 
 (Ordonnance sur les AOP et les IGP)
 
-du 28 mai 1997 (Etat le 1<sup>er</sup> janvier 2021)
+du 28 mai 1997 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -337,7 +337,7 @@ Toute référence à l’utilisation d’un produit bénéficiant d’une dénom
 
 <sup>1</sup> Celui qui utilise une appellation d’origine ou une indication géographique doit confier à un organisme de certification défini dans le cahier des charges le contrôle de la production, de la transformation ou de l’élaboration du produit.
 
-<sup>1bis</sup> Le nom ou le numéro de code de l’organisme de certification doit être indiqué sur l’étiquette ou l’emballage du produit bénéficiant d’une AOP ou d’une IGP.[^53]
+<sup>1bis</sup> …[^53]
 
 <sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche[^54] fixe les exigences minimales relatives au contrôle.[^55]
 
@@ -465,13 +465,17 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 <sup>3</sup> Les organismes suisses de certification qui sont accrédités conformément à l’art. 19, al. 2, let. a, et qui exerçaient déjà, avant l’entrée en vigueur de la modification du 11 novembre 2020, des activités dans le cadre de la présente ordonnance sont considérés comme des organismes de certification autorisés conformément à l’art. 19, al. 1.
 
+###### Art. 23b[^72] Disposition transitoire relative à la modification du 3 novembre 2021
+
+Les produits des dénominations enregistrées peuvent être étiquetés selon l’ancien droit (art. 18, al. 1<sup>bis</sup>) jusqu’à épuisement des stocks d’étiquettes ou d’emballages.
+
 ###### Art. 24 Modification du droit en vigueur
 
-…[^72]
+…[^73]
 
-###### Art. 25[^73]
+###### Art. 25[^74]
 
-###### Art. 26[^74] Entrée en vigueur
+###### Art. 26[^75] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1997
 
@@ -529,7 +533,7 @@ Annexe
 [^50]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
 [^51]: Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 379). Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^53]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
+[^53]: Introduit par le ch. I de l’O du 11 nov. 2020 (RO 2020 5445). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 681).
 [^54]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^55]: Introduit par le ch. I 10 de l’O du 10 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 303).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
@@ -548,6 +552,7 @@ Annexe
 [^69]: Abrogé par l’annexe ch. 5 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
 [^70]: Abrogé par le ch. III al. 2 ch. 2 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
 [^71]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
-[^72]: La mod. peut être consultée au RO 1997 1198.
-[^73]: Abrogé par le ch. I de l’O du 12 janv. 2000, avec effet au 1er janv. 2000 (RO 2000 379).
-[^74]: Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
+[^72]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 681).
+[^73]: La mod. peut être consultée au RO 1997 1198.
+[^74]: Abrogé par le ch. I de l’O du 12 janv. 2000, avec effet au 1er janv. 2000 (RO 2000 379).
+[^75]: Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
