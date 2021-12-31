@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.2"
 title: "Gesetz zum Schutz der Persönlichkeit"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/210730/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/229252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13428"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 Gesetz
 zum Schutz der Persönlichkeit *
 (Persönlichkeitsschutzgesetz, PSchG)
-vom 25. Juni 2008 (Stand 1. Januar 2016)
+vom 25. Juni 2008 (Stand 1. Januar 2022)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 28 ff.
 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907
 (ZGB)1),
 beschliesst:
-
 1 Allgemeine Bestimmung
 Art. 1
 
@@ -73,6 +72,14 @@ Kantonspolizei
 
 Die Kantonspolizei ist zuständig für die sofortige Ausweisung gemäss
 Art. 28b Abs. 4 ZGB4).
+1
+
+Art. 4a *
+
+Amt
+
+Das Amt ist zuständig für den Vollzug einer gerichtlich angeordneten
+elektronischen Überwachung. Es kann mit Dritten zusammenarbeiten.
 1
 
 3 Verfahren
@@ -251,6 +258,57 @@ je die betroffenen Personen. Lehnen die kontaktierten Personen eine
 Beratung ab, werden die übermittelten Unterlagen vernichtet.
 3
 
+3.4 Elektronische Überwachung *
+Art. 15a *
+
+Anordnung
+
+Das Gericht prüft vor Anordnung einer elektronischen Überwachung
+gemäss Art. 28c ZGB8) zusammen mit dem Amt deren Vollziehbarkeit.
+1
+
+Die angeordneten Überwachungsmassnahmen ergehen unter der
+Strafandrohung gemäss Art. 292 StGB9).
+2
+
+Das Gericht stellt dem Amt und der Polizei den rechtskräftigen Anordnungsentscheid zu.
+3
+
+Art. 15b *
+
+Meldepflichten bei Verstössen
+
+Das Amt teilt dem die elektronische Überwachung anordnenden Gericht die Verstösse gegen die angeordneten Verbote gemäss Art. 28b
+ZGBB10). beziehungsweise gegen angeordnete Überwachungsmassnahmen gemäss Art. 28c ZGB spätestens am ersten Werktag nach
+Kenntnisnahme mit.
+1
+
+Das Gericht bringt diese Verstösse bei der Strafverfolgungsbehörde
+zur Anzeige. Es informiert die Parteien und die Polizei darüber.
+2
+
+SR 210
+SR 311.0
+10)
+SR 210
+8)
+9)
+
+5
+
+211.2
+Art. 15c *
+
+Datenschutz
+
+Die aufgezeichneten Daten über die beteiligten Personen dürfen nur
+zur Durchsetzung der angeordneten Verbote verwendet werden.
+1
+
+Das Amt sorgt dafür, dass die Daten spätestens zwölf Monate nach
+Abschluss der angeordneten Überwachungsmassnahme gelöscht werden.
+2
+
 4 Beratungsstellen
 Art. 16
 
@@ -285,23 +343,23 @@ Das kantonale Sozialamt koordiniert die Zusammenarbeit der mit
 Gewalt, Drohung und Nachstellungen befassten Instanzen und Beratungsstellen.
 1
 
-5
-
-211.2
 5 Kosten
 Art. 19
 1
+
+6
 
 Sofortige Ausweisung
 
 Die sofortige Ausweisung nach Art. 28b Abs. 4 ZGB ist kostenlos.
 
+211.2
 Art. 20
 
 Gerichtsverfahren
 
 Die Verlegung und Bemessung der Prozesskosten richten sich nach
-Massgabe der ZPO8) und dem Prozesskostengesetz9). *
+Massgabe der ZPO11) und dem Prozesskostengesetz12). *
 1
 
 Das Verfahren nach Art. 10 ist kostenpflichtig. Es besteht keine
@@ -325,7 +383,7 @@ Art. 22
 Aufhebung bisherigen Rechts
 
 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind
-aufgehoben, insbesondere die Einführungsverordnung vom 29. November 1985 zur Bundesgesetzgebung über den Persönlichkeitsschutz 10).
+aufgehoben, insbesondere die Einführungsverordnung vom 29. November 1985 zur Bundesgesetzgebung über den Persönlichkeitsschutz 13).
 1
 
 Art. 23
@@ -340,22 +398,21 @@ Es bedarf im Rahmen von Art. 52 Abs. 4 des Schlusstitels zum Zivilgesetzbuch der
 
 3
 
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens11) fest.
+Der Regierungsrat legt den Zeitpunkt des Inkrafttretens14) fest.
 
 SR 272
 NG 261.2
-10)
+13)
 A 1985, 1291
-11)
+14)
 Datum des Inkrafttretens: 1. Oktober 2008; vom Bund genehmigt am 23. September
 2008
-8)
-9)
+11)
+12)
 
-6
+7
 
 211.2
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -517,10 +574,59 @@ geändert
 
 A 2015, 881, 1338
 
-7
+29.09.2021
+
+01.01.2022
+
+Art. 4a
+
+eingefügt
+
+A 2021, 1786, 2311
+
+29.09.2021
+
+01.01.2022
+
+Titel 3.4
+
+eingefügt
+
+A 2021, 1786, 2311
+
+29.09.2021
+
+01.01.2022
+
+Art. 15a
+
+eingefügt
+
+A 2021, 1786, 2311
+
+29.09.2021
+
+01.01.2022
+
+Art. 15b
+
+eingefügt
+
+A 2021, 1786, 2311
+
+29.09.2021
+
+01.01.2022
+
+Art. 15c
+
+eingefügt
+
+A 2021, 1786, 2311
+
+8
 
 211.2
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -571,6 +677,16 @@ Art. 3
 totalrevidiert
 
 A 2010, 1031, 1575
+
+Art. 4a
+
+29.09.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 1786, 2311
 
 Art. 5
 
@@ -672,6 +788,46 @@ geändert
 
 A 2010, 1031, 1575
 
+Titel 3.4
+
+29.09.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 1786, 2311
+
+Art. 15a
+
+29.09.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 1786, 2311
+
+Art. 15b
+
+29.09.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 1786, 2311
+
+Art. 15c
+
+29.09.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 1786, 2311
+
 Art. 20 Abs. 1
 
 09.06.2010
@@ -682,4 +838,4 @@ geändert
 
 A 2010, 1031, 1575
 
-8
+9
