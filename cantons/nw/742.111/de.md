@@ -1,18 +1,18 @@
 ---
 jurisdiction: "NW"
 number: "742.111"
-title: "Verordnung zur Prämienverbilligung für das Jahr 2021"
+title: "Verordnung zur Prämienverbilligung für das Jahr 2022"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/210927/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32110"
 format: "pdf"
 ---
 
 742.111
 Verordnung
-zur Prämienverbilligung für das Jahr 2021
-vom 15. Dezember 2020 (Stand 1. Januar 2021)
+zur Prämienverbilligung für das Jahr 2022
+vom 7. Dezember 2021 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 5,
@@ -24,7 +24,7 @@ beschliesst:
 
 Selbstbehalt, Anteil Reinvermögen
 
-Der Selbstbehalt für das Jahr 2021 beträgt 11 Prozent.
+Der Selbstbehalt für das Jahr 2022 beträgt 11 Prozent.
 
 Der für die Berechnung des Selbstbehalts massgebende Anteil des
 anrechenbaren Reinvermögens beträgt 20 Prozent.
@@ -34,21 +34,21 @@ anrechenbaren Reinvermögens beträgt 20 Prozent.
 
 Richtprämien
 
-Die Richtprämien für das Jahr 2021 betragen für Bezügerinnen und
-Bezüger von Ergänzungsleistungen bei Erwachsenen Fr. 4'716.–, für
-junge Erwachsene Fr. 3'540.– und für Kinder Fr. 1'140.–.
+Die Richtprämien für das Jahr 2022 betragen für Bezügerinnen und
+Bezüger von Ergänzungsleistungen bei Erwachsenen Fr. 4'788.–, für
+junge Erwachsene Fr. 3'564.– und für Kinder Fr. 1'140.–.
 1
 
 Die Richtprämien für die übrigen Personen betragen für Erwachsene
-Fr. 4'428.–, für junge Erwachsene Fr. 3'408.– und für Kinder Fr. 1'056.–.
+Fr. 4'560.–, für junge Erwachsene Fr. 3'516.– und für Kinder Fr. 1'092.–.
 2
 
 § 3
 
 Steuerperiode
 
-Für die Prämienverbilligung im Jahre 2021 ist die Steuerperiode 2019
-massgebend; ist diese nicht rechtskräftig veranlagt, ist die Steuerperiode 2018 massgebend.
+Für die Prämienverbilligung im Jahre 2022 ist die Steuerperiode 2020
+massgebend; ist diese nicht rechtskräftig veranlagt, ist die Steuerperiode 2019 massgebend.
 1
 
 1)
@@ -64,9 +64,9 @@ NG 742.1
 
 Prämienverbilligung bei Quellensteuer
 
-Für das Jahr 2021 gelten bei Personen, die an der Quelle besteuert
+Für das Jahr 2022 gelten bei Personen, die an der Quelle besteuert
 werden, 80 Prozent des der Quellensteuer zugrunde liegenden Einkommens als massgebender Steuerwert. Massgebende Steuerperiode ist
-das Jahr 2020.
+das Jahr 2021.
 1
 
 § 5
@@ -80,8 +80,8 @@ Beträge unter Fr. 100.– sind von der Auszahlung ausgeschlossen.
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Dezember 2019 zur Prämienverbilligung für
-das Jahr 20202) wird aufgehoben.
+Die Verordnung vom 15. Dezember 2020 zur Prämienverbilligung für
+das Jahr 20212) wird aufgehoben.
 1
 
 § 7
@@ -111,15 +111,15 @@ Element
 
 Fundstelle
 
-15.12.2020
+07.12.2021
 
-01.01.2021
+01.01.2022
 
 Erlass
 
 Erstfassung
 
-A 2020, 2517
+A 2021, 2261
 
 3
 
@@ -138,12 +138,12 @@ Fundstelle
 
 Erlass
 
-15.12.2020
+07.12.2021
 
-01.01.2021
+01.01.2022
 
 Erstfassung
 
-A 2020, 2517
+A 2021, 2261
 
 4
