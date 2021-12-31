@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Ordonnance du 19 octobre 1977 relative aux brevets d'invention (Ordonnance sur les brevets, OBI)"
 short: "OBI"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20190101-fr-xml-4.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>relative aux brevets d’invention
 
 (Ordonnance sur les brevets, OBI[^1])
 
-du 19 octobre 1977 (État le 1<sup>er</sup> janvier 2019)
+du 19 octobre 1977 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 35*b*, 40*d*, al. 5, 40*e*, al. 5, 50*a*, al. 4, 56, al. 3, 59*c*, al. 4, 65, 140*l* et 141 <br>de la loi du 25 juin 1954 sur les brevets (LBI)[^2],<br>vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut Fédéral de la Propriété Intellectuelle (LIPI)[^3],[^4]
+vu les art. 35*b*, 40*d*, al. 5, 40*e*, al. 5, 50*a*, al. 4, 56, al. 3, 59*c*, al. 4, 65, 140*l* et 141 <br>de la loi du 25 juin 1954 sur les brevets (LBI)[^2], <br>vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut Fédéral de la Propriété Intellectuelle (LIPI)[^3],[^4]
 
 arrête:
 
@@ -32,85 +32,85 @@ arrête:
 
 <sup>1</sup> L’Institut Fédéral de la Propriété Intellectuelle (IPI)[^7] exécute les tâches administratives découlant de la LBI[^8].
 
-<sup>2</sup> L’Administration fédérale des douanes est chargée de l’exécution des art. 86*a* à 86*k* de la LBI et des art. 112 à 112*f* de la présente ordonnance.[^9]
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^9] est chargé de l’exécution des art. 86*a* à 86*k* de la LBI et des art. 112 à 112*f* de la présente ordonnance.[^10]
 
-###### Art. 2[^10] Date de remise des envois postaux
+###### Art. 2[^11] Date de remise des envois postaux
 
 Pour les envois postaux, est réputé date de la remise le jour auquel l’envoi a été remis à La Poste Suisse à l’attention de l’IPI.
 
-###### Art. 3[^11] Signature
+###### Art. 3[^12] Signature
 
 <sup>1</sup> Les documents doivent être signés.
 
 <sup>2</sup> Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été présenté est reconnue à condition qu’un document au contenu identique et signé soit fourni dans le délai d’un mois suivant l’injonction de l’IPI.
 
-<sup>3</sup> Il n’est pas obligatoire de signer la requête en délivrance du brevet (art. 24), en délivrance du certificat (art. 127*c*, al. 1), en prolongation de la durée de protection du certificat (art. 127*c,*al. 2) ou en délivrance du certificat pédiatrique (art. 127*w*). L’IPI peut désigner d’autres documents qui ne doivent pas obligatoirement être signés.[^12]
+<sup>3</sup> Il n’est pas obligatoire de signer la requête en délivrance du brevet (art. 24), en délivrance du certificat (art. 127*c*, al. 1), en prolongation de la durée de protection du certificat (art. 127*c,*al. 2) ou en délivrance du certificat pédiatrique (art. 127*w*). L’IPI peut désigner d’autres documents qui ne doivent pas obligatoirement être signés.[^13]
 
 ###### Art. 4 Langue
 
-<sup>1</sup> Les écrits adressés à l’IPI doivent être rédigés dans une langue officielle suisse.[^13]
+<sup>1</sup> Les écrits adressés à l’IPI doivent être rédigés dans une langue officielle suisse.[^14]
 
-<sup>2</sup> La langue officielle choisie par le demandeur[^14] au moment du dépôt constitue la langue dans laquelle se déroulera la procédure.
+<sup>2</sup> La langue officielle choisie par le demandeur[^15] au moment du dépôt constitue la langue dans laquelle se déroulera la procédure.
 
 <sup>3</sup> La langue choisie initialement pour la rédaction des pièces techniques sera maintenue. Des modifications apportées à ces pièces dans une autre langue ne sont pas admises. Cette règle s’applique également à la renonciation partielle (art. 24 de la LBI).
 
 <sup>4</sup> Lorsque d’autres écrits ne sont pas présentés dans la langue adoptée pour la procédure, une traduction dans cette langue peut être exigée.
 
-<sup>5</sup> Les documents remis à titre de preuve, qui ne sont pas rédigés dans une langue officielle, ne seront pris en considération que s’ils sont accompagnés d’une traduction dans une langue officielle. Les art. 40, al. 2, 45, al. 3, 75, al. 4, et 127*p,*al. 3, sont réservés.[^15]
+<sup>5</sup> Les documents remis à titre de preuve, qui ne sont pas rédigés dans une langue officielle, ne seront pris en considération que s’ils sont accompagnés d’une traduction dans une langue officielle. Les art. 40, al. 2, 45, al. 3, 75, al. 4, et 127*p,*al. 3, sont réservés.[^16]
 
-<sup>6</sup> Lorsque la traduction d’un document doit être produite et qu’il existe des doutes quant à son exactitude, l’IPI peut exiger que son exactitude soit attestée dans le délai imparti à cet effet. Il communique le motif de ses doutes. Si l’attestation n’est pas présentée, le document est réputé n’avoir pas été produit.[^16]
+<sup>6</sup> Lorsque la traduction d’un document doit être produite et qu’il existe des doutes quant à son exactitude, l’IPI peut exiger que son exactitude soit attestée dans le délai imparti à cet effet. Il communique le motif de ses doutes. Si l’attestation n’est pas présentée, le document est réputé n’avoir pas été produit.[^17]
 
-<sup>7</sup> Lorsque les pièces d’une demande scindée (art. 57 de la LBI), d’une requête en constitution d’un nouveau brevet (art. 25, 27 et 30 de la LBI) ou d’une demande de brevet revendiquant un droit de priorité fondé sur un premier dépôt suisse (priorité interne, art. 17, al. 1<sup>ter</sup>, de la LBI) ne sont pas rédigées dans la même langue officielle que la demande antérieure ou le brevet initial, l’IPI impartit au demandeur ou au titulaire du brevet un délai jusqu’à l’expiration duquel il peut produire une traduction dans cette langue.[^17]
+<sup>7</sup> Lorsque les pièces d’une demande scindée (art. 57 de la LBI), d’une requête en constitution d’un nouveau brevet (art. 25, 27 et 30 de la LBI) ou d’une demande de brevet revendiquant un droit de priorité fondé sur un premier dépôt suisse (priorité interne, art. 17, al. 1<sup>ter</sup>, de la LBI) ne sont pas rédigées dans la même langue officielle que la demande antérieure ou le brevet initial, l’IPI impartit au demandeur ou au titulaire du brevet un délai jusqu’à l’expiration duquel il peut produire une traduction dans cette langue.[^18]
 
-###### Art. 4a[^18] Communication électronique
+###### Art. 4a[^19] Communication électronique
 
 <sup>1</sup> L’IPI peut autoriser la communication électronique.
 
 <sup>2</sup> Il détermine les modalités techniques et les publie de façon appropriée.
 
-###### Art. 4b[^19] Preuves
+###### Art. 4b[^20] Preuves
 
-<sup>1</sup> En cas de doutes fondés quant à l’exactitude d’un écrit, l’IPI peut exiger que des preuves soient produites.[^20]
+<sup>1</sup> En cas de doutes fondés quant à l’exactitude d’un écrit, l’IPI peut exiger que des preuves soient produites.[^21]
 
-<sup>2</sup> Il communique le motif de ses doutes au demandeur, lui donne l’occasion d’y répondre et lui impartit un délai pour produire les preuves exigées.[^21]
+<sup>2</sup> Il communique le motif de ses doutes au demandeur, lui donne l’occasion d’y répondre et lui impartit un délai pour produire les preuves exigées.[^22]
 
-###### Art. 5[^22] Pluralité de demandeurs
+###### Art. 5[^23] Pluralité de demandeurs
 
 <sup>1</sup> Lorsque plusieurs personnes sont cotitulaires d’une demande de brevet, elles doivent soit désigner celle d’entre elles à qui l’IPI peut envoyer toutes les communications, qui ont effet pour chacune des personnes, soit désigner un mandataire commun.
 
 <sup>2</sup> Tant que l’une ou l’autre de ces options n’a pas été choisie, l’IPI désigne une personne comme destinataire des communications au sens de l’al. 1. Si l’une des autres personnes s’y oppose, l’IPI invite tous les intéressés à agir conformément à l’al. 1.
 
-###### Art. 6 et 7[^23]
+###### Art. 6 et 7[^24]
 
 ## Chapitre 2 Représentation
 
-###### Art. 8[^24]
+###### Art. 8[^25]
 
-###### Art. 8a[^25]
+###### Art. 8a[^26]
 
 <sup>1</sup> Si le demandeur ou le titulaire du brevet se fait représenter devant l’IPI, ce dernier peut exiger une procuration écrite.
 
 <sup>2</sup> Est inscrite en tant que mandataire au registre visé à l’art. 93 la personne qui a été autorisée par le demandeur ou par le titulaire du brevet à présenter en son nom toutes les déclarations à l’IPI et à recevoir toutes les communications de l’IPI, déclarations et communications prévues dans la LBI ou la présente ordonnance. Si aucune restriction n’est expressément communiquée à l’IPI, l’autorisation est réputée de portée générale.
 
-###### Art. 9[^26]
+###### Art. 9[^27]
 
 ## Chapitre 3 Délais
 
-###### Art. 10[^27] Calcul
+###### Art. 10[^28] Calcul
 
-<sup>1</sup> …[^28]
+<sup>1</sup> …[^29]
 
-<sup>2</sup> Lorsqu’un délai est exprimé en mois ou en années, il expire le jour du dernier mois qui correspond à la date à laquelle il a commencé à courir. En l’absence d’une telle date, il expire le dernier jour du dernier mois.[^29]
+<sup>2</sup> Lorsqu’un délai est exprimé en mois ou en années, il expire le jour du dernier mois qui correspond à la date à laquelle il a commencé à courir. En l’absence d’une telle date, il expire le dernier jour du dernier mois.[^30]
 
 <sup>3</sup> Lorsqu’un délai court à partir de la date de priorité et que plusieurs priorités sont revendiquées, la date de priorité antérieure est déterminante.
 
-###### Art. 11 à 13[^30]
+###### Art. 11 à 13[^31]
 
-###### Art. 14[^31] Poursuite de la procédure
+###### Art. 14[^32] Poursuite de la procédure
 
 <sup>1</sup>
 
-La poursuite de la procédure (art. 46*a* LBI) est exclue lorsque les délais suivants n’ont pas été observés:[^32]
+La poursuite de la procédure (art. 46*a* LBI) est exclue lorsque les délais suivants n’ont pas été observés:[^33]
 
 - a. le délai pour remédier au défaut de signature (art. 3);
 - b. les délais pour remettre et corriger les déclarations de priorité (art. 39, al. 2 et 3, et 39*a,*al. 2 et 3);
@@ -121,33 +121,33 @@ La poursuite de la procédure (art. 46*a* LBI) est exclue lorsque les délais su
 - g. le délai pour demander la suspension de l’examen (art. 62, al. 1 et 3, et 62*a*, al. 1);
 - h. les délais pour payer la taxe de transmission, la taxe de recherche et la taxe internationale (art. 121 et 122);
 - i. les délais pour requérir une recherche de type international (art. 126, al. 2);
-- j.[^33] le délai pour demander la restitution des annuités (art. 127*m*, al. 6);
-- k.[^34] le délai pour communiquer le motif du paiement (art. 6, al. 2, de l’O de l’IPI du 14 juin 2016 sur les taxes, OTa-IPI[^35]);
-- l.[^36] …
+- j.[^34] le délai pour demander la restitution des annuités (art. 127*m*, al. 6);
+- k.[^35] le délai pour communiquer le motif du paiement (art. 6, al. 2, de l’O de l’IPI du 14 juin 2016 sur les taxes, OTa-IPI[^36]);
+- l.[^37] …
 
-<sup>2</sup> Si une des conditions de poursuite de la procédure n’est pas remplie, la demande de poursuite de la procédure est rejetée.[^37]
+<sup>2</sup> Si une des conditions de poursuite de la procédure n’est pas remplie, la demande de poursuite de la procédure est rejetée.[^38]
 
 ###### Art. 15 Réintégration en l’état antérieur <br>a. Forme et contenu de la demande
 
-<sup>1</sup> La demande de réintégration en l’état antérieur (art. 47 LBI) contient un exposé des faits sur lesquels elle repose. L’acte omis doit être intégralement exécuté dans le délai requis pour présenter la demande. Si l’une de ces conditions n’est pas remplie, la demande de réintégration est déclarée irrecevable.[^38]
+<sup>1</sup> La demande de réintégration en l’état antérieur (art. 47 LBI) contient un exposé des faits sur lesquels elle repose. L’acte omis doit être intégralement exécuté dans le délai requis pour présenter la demande. Si l’une de ces conditions n’est pas remplie, la demande de réintégration est déclarée irrecevable.[^39]
 
 <sup>2</sup> La taxe de réintégration doit être payée.
 
 ###### Art. 16 b. Examen de la demande
 
-<sup>1</sup> Si la taxe de réintégration n’a pas été payée au moment où la demande a été introduite, l’IPI impartit au demandeur un délai supplémentaire pour effectuer le paiement.[^39]
+<sup>1</sup> Si la taxe de réintégration n’a pas été payée au moment où la demande a été introduite, l’IPI impartit au demandeur un délai supplémentaire pour effectuer le paiement.[^40]
 
-<sup>2</sup> Si les faits exposés à l’appui de la demande ne sont pas rendus vraisemblables, l’IPI impartit un délai au demandeur pour remédier au défaut. Si les motifs invoqués sont insuffisants, il rejette définitivement la demande. Avant de rejeter la demande, il doit donner l’occasion au demandeur de se prononcer, dans un délai raisonnable, sur le rejet envisagé.[^40]
+<sup>2</sup> Si les faits exposés à l’appui de la demande ne sont pas rendus vraisemblables, l’IPI impartit un délai au demandeur pour remédier au défaut. Si les motifs invoqués sont insuffisants, il rejette définitivement la demande. Avant de rejeter la demande, il doit donner l’occasion au demandeur de se prononcer, dans un délai raisonnable, sur le rejet envisagé.[^41]
 
 <sup>3</sup> Si la demande est acceptée, la taxe de réintégration peut être restituée au demandeur en tout ou en partie.
 
 ## Chapitre 4 Taxes
 
-###### Art. 17[^41] Ordonnance sur les taxes
+###### Art. 17[^42] Ordonnance sur les taxes
 
-Le montant des taxes prévues par la LBI et par la présente ordonnance ainsi que les modalités de paiement sont définis dans l’OTa-IPI[^42].
+Le montant des taxes prévues par la LBI et par la présente ordonnance ainsi que les modalités de paiement sont définis dans l’OTa-IPI[^43].
 
-###### Art. 17a[^43] Genres de taxes
+###### Art. 17a[^44] Genres de taxes
 
 <sup>1</sup>
 
@@ -156,20 +156,20 @@ Pour obtenir ou maintenir un brevet, les taxes suivantes doivent être payées:
 - a. la taxe de dépôt;
 - b. la taxe de revendication;
 - c. la taxe d’examen;
-- d.[^44] …
+- d.[^45] …
 - e. les annuités.
 
-<sup>2</sup> …[^45]
+<sup>2</sup> …[^46]
 
-###### Art. 18[^46] Annuités<br>a. Echéance en général
+###### Art. 18[^47] Annuités<br>a. Échéance en général
 
-<sup>1</sup> Pour toute demande de brevet et pour tout brevet, les annuités sont payables d’avance chaque année dès le début de la quatrième année qui suit le dépôt de la demande.[^47]
+<sup>1</sup> Pour toute demande de brevet et pour tout brevet, les annuités sont payables d’avance chaque année dès le début de la quatrième année qui suit le dépôt de la demande.[^48]
 
-<sup>2</sup> Les annuités échoient le dernier jour du mois au cours duquel la date de dépôt a été attribuée à la demande de brevet.[^48]
+<sup>2</sup> Les annuités échoient le dernier jour du mois au cours duquel la date de dépôt a été attribuée à la demande de brevet.[^49]
 
-<sup>3</sup> Elles sont payables au plus tard le dernier jour des six mois qui suivent l’échéance; une surtaxe est perçue si le paiement intervient après le dernier jour du troisième mois suivant l’échéance.[^49]
+<sup>3</sup> Elles sont payables au plus tard le dernier jour des six mois qui suivent l’échéance; une surtaxe est perçue si le paiement intervient après le dernier jour du troisième mois suivant l’échéance.[^50]
 
-###### Art. 18a[^50] b. Echéance pour les demandes scindées et la constitution de nouveaux brevets
+###### Art. 18a[^51] b. Échéance pour les demandes scindées et la constitution de nouveaux brevets
 
 <sup>1</sup> Pour une demande issue de la scission d’une demande de brevet antérieure, le montant et l’échéance des annuités sont établis d’après la date de dépôt visée à l’art. 57 de la LBI.
 
@@ -177,46 +177,46 @@ Pour obtenir ou maintenir un brevet, les taxes suivantes doivent être payées:
 
 <sup>3</sup> Les annuités échues à la date de dépôt de la demande scindée ou de la requête sollicitant la constitution du nouveau brevet seront payées dans les six mois à compter de cette date; une surtaxe sera perçue lorsque le paiement a lieu durant les trois derniers mois.
 
-###### Art. 18b[^51] c. Délai de paiement non respecté
+###### Art. 18b[^52] c. Délai de paiement non respecté
 
-<sup>1</sup> L’IPI déclare irrecevable une demande de brevet pour laquelle une annuité échue n’a pas été payée à temps; un brevet pour lequel une annuité échue n’a pas été payée à temps est radié du registre.[^52]
+<sup>1</sup> L’IPI déclare irrecevable une demande de brevet pour laquelle une annuité échue n’a pas été payée à temps; un brevet pour lequel une annuité échue n’a pas été payée à temps est radié du registre.[^53]
 
 <sup>2</sup> L’IPI radie le brevet avec effet à la date d’échéance de l’annuité non payée; lorsque le brevet n’est délivré qu’après cette date, il est radié avec effet à la date de sa délivrance. Le titulaire est avisé de la radiation.
 
-###### Art. 18c[^53] d. Paiement anticipé
+###### Art. 18c[^54] d. Paiement anticipé
 
 <sup>1</sup> Les annuités ne peuvent être payées plus de deux mois avant leur échéance.
 
 <sup>2</sup> Si l’IPI radie un brevet, il restitue l’annuité non encore échue.
 
-###### Art. 18d[^54] Rappel de paiement
+###### Art. 18d[^55] Rappel de paiement
 
-L’IPI attire l’attention du demandeur ou du titulaire du brevet sur l’échéance d’une annuité et lui indique le terme du délai de paiement ainsi que les conséquences de l’inobservation de ce délai. A la demande du demandeur ou du titulaire du brevet, il peut, en lieu et place, adresser des avis à tout tiers qui effectue régulièrement des paiements pour le compte du demandeur ou du titulaire du brevet. Aucun avis n’est expédié à l’étranger.
+L’IPI attire l’attention du demandeur ou du titulaire du brevet sur l’échéance d’une annuité et lui indique le terme du délai de paiement ainsi que les conséquences de l’inobservation de ce délai. À la demande du demandeur ou du titulaire du brevet, il peut, en lieu et place, adresser des avis à tout tiers qui effectue régulièrement des paiements pour le compte du demandeur ou du titulaire du brevet. Aucun avis n’est expédié à l’étranger.
 
-###### Art. 19[^55] Radiation du brevet
+###### Art. 19[^56] Radiation du brevet
 
 La radiation d’un brevet est gratuite.
 
-###### Art. 19a[^56]
+###### Art. 19a[^57]
 
 ###### Art. 20 Restitution
 
 <sup>1</sup>
 
-Lorsqu’une demande de brevet est retirée ou rejetée dans sa totalité ou déclarée irrecevable, l’IPI restitue les taxes suivantes:[^57]
+Lorsqu’une demande de brevet est retirée ou rejetée dans sa totalité ou déclarée irrecevable, l’IPI restitue les taxes suivantes:[^58]
 
 - a. toute annuité payée d’avance, non encore échue;
-- b.[^58] …
-- c.[^59] la taxe de recherche aux conditions énoncées à l’art. 54, al. 4;
-- d.[^60] la taxe d’examen, pour autant que l’IPI n’ait pas encore commencé l’examen quant au fond.
+- b.[^59] …
+- c.[^60] la taxe de recherche aux conditions énoncées à l’art. 54, al. 4;
+- d.[^61] la taxe d’examen, pour autant que l’IPI n’ait pas encore commencé l’examen quant au fond.
 
-<sup>2</sup> Lorsqu’un brevet est radié du registre parce que les annuités échues n’ont pas été payées à temps, l’IPI les restitue.[^61]
+<sup>2</sup> Lorsqu’un brevet est radié du registre parce que les annuités échues n’ont pas été payées à temps, l’IPI les restitue.[^62]
 
-# Titre 2 La demande[^62]
+# Titre 2 La demande[^63]
 
 ## Chapitre 1 Généralités
 
-###### Art. 21[^63] Pièces requises
+###### Art. 21[^64] Pièces requises
 
 Toute personne qui veut obtenir un brevet doit déposer les pièces suivantes:
 
@@ -230,17 +230,17 @@ Toute personne qui veut obtenir un brevet doit déposer les pièces suivantes:
 
 ###### Art. 22 Correction d’erreurs
 
-<sup>1</sup> Les fautes d’expression ou de transcription et les erreurs contenues dans les pièces de la demande peuvent être corrigées sur requête ou d’office; les art. 37 et 52 sont réservés.[^64]
+<sup>1</sup> Les fautes d’expression ou de transcription et les erreurs contenues dans les pièces de la demande peuvent être corrigées sur requête ou d’office; les art. 37 et 52 sont réservés.[^65]
 
 <sup>2</sup> La correction de la description, des revendications ou des dessins n’est autorisée que s’il est manifeste que la partie erronée ne signifiait point autre chose.
 
 ## Chapitre 2 Requête en délivrance du brevet
 
-###### Art. 23[^65] Forme
+###### Art. 23[^66] Forme
 
 <sup>1</sup> La requête doit être présentée au moyen d’un formulaire agréé par l’IPI.
 
-<sup>2</sup> Si une requête valable quant à sa forme contient toutes les indications requises, l’IPI peut renoncer à exiger la présentation du formulaire.[^66]
+<sup>2</sup> Si une requête valable quant à sa forme contient toutes les indications requises, l’IPI peut renoncer à exiger la présentation du formulaire.[^67]
 
 ###### Art. 24 Contenu
 
@@ -251,17 +251,17 @@ La requête doit contenir les indications suivantes:
 - a. la pétition en délivrance d’un brevet;
 - b. le titre de l’invention (art. 26, al. 1);
 - c. les nom et prénom ou la raison sociale ou de commerce, le domicile ou le siège et l’adresse du demandeur;
-- d.[^67] un bordereau des pièces présentées;
-- e.[^68] …
+- d.[^68] un bordereau des pièces présentées;
+- e.[^69] …
 
 <sup>2</sup>
 
 La requête doit en outre contenir:
 
-- a.[^69] lorsque le demandeur n’a ni domicile ni siège en Suisse, son domicile de notification en Suisse;
-- a<sup>bis</sup>.[^70] lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi que, le cas échéant, son domicile de notification en Suisse;
+- a.[^70] lorsque le demandeur n’a ni domicile ni siège en Suisse, son domicile de notification en Suisse;
+- a<sup>bis</sup>.[^71] lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi que, le cas échéant, son domicile de notification en Suisse;
 - b. lorsqu’il y a pluralité de demandeurs, la désignation du destinataire;
-- c.[^71] lorsqu’il s’agit d’une demande scindée, sa désignation comme telle ainsi que le numéro de la demande antérieure et la date de dépôt revendiquée;
+- c.[^72] lorsqu’il s’agit d’une demande scindée, sa désignation comme telle ainsi que le numéro de la demande antérieure et la date de dépôt revendiquée;
 - d. lorsqu’une priorité est revendiquée, la déclaration de priorité (art. 39);
 - e. lorsqu’une immunité dérivée d’une exposition est alléguée, la déclaration y relative (art. 44).
 
@@ -271,9 +271,9 @@ La requête doit en outre contenir:
 
 <sup>1</sup> La description de l’invention, les revendications, les dessins et l’abrégé constituent les pièces techniques. Le début de chacune de ces parties doit figurer sur une nouvelle feuille.
 
-<sup>2</sup> …[^72]
+<sup>2</sup> …[^73]
 
-<sup>3</sup> Elles doivent se prêter à une reproduction directe ainsi qu’électronique, en particulier par scannage.[^73] Les feuilles ne doivent pas être pliées et ne doivent être utilisées que d’un seul côté.
+<sup>3</sup> Elles doivent se prêter à une reproduction directe ainsi qu’électronique, en particulier par scannage.[^74] Les feuilles ne doivent pas être pliées et ne doivent être utilisées que d’un seul côté.
 
 <sup>4</sup> Elles doivent être remises sur papier souple, blanc, lisse, mat et durable, de format A4 (21 x 29,7 cm).
 
@@ -285,19 +285,19 @@ La requête doit en outre contenir:
 
 <sup>8</sup> La description, les revendications et l’abrégé ne doivent pas comporter de dessins.
 
-<sup>9</sup> Les unités de mesure doivent être exprimées selon les prescriptions de l’ordonnance du 23 novembre 1994 sur les unités[^74]; d’autres unités de mesure peuvent être utilisées pour des indications supplémentaires. Pour les formules mathématiques et chimiques, il y a lieu d’utiliser les symboles en usage dans le domaine considéré.[^75]
+<sup>9</sup> Les unités de mesure doivent être exprimées selon les prescriptions de l’ordonnance du 23 novembre 1994 sur les unités[^75]; d’autres unités de mesure peuvent être utilisées pour des indications supplémentaires. Pour les formules mathématiques et chimiques, il y a lieu d’utiliser les symboles en usage dans le domaine considéré.[^76]
 
 <sup>10</sup> En règle générale, seuls doivent être utilisés les termes, signes et symboles techniques communément admis dans le domaine considéré. La terminologie et les signes utilisés dans la demande de brevet doivent être uniformes.
 
-<sup>11</sup> Dans la mesure où l’IPI accepte que les pièces techniques lui soient remises par voie électronique (art. 4*a*), il peut définir des exigences qui s’écartent de celles énoncées dans le présent chapitre; il publie celles-ci de façon appropriée.[^76]
+<sup>11</sup> Dans la mesure où l’IPI accepte que les pièces techniques lui soient remises par voie électronique (art. 4*a*), il peut définir des exigences qui s’écartent de celles énoncées dans le présent chapitre; il publie celles-ci de façon appropriée.[^77]
 
 ###### Art. 26 Description
 
-<sup>1</sup> La description commence par un titre qui consiste en une désignation technique claire et concise de l’invention. Le titre ne contient aucune dénomination fantaisiste. Le titre définitif est fixé d’office.[^77]
+<sup>1</sup> La description commence par un titre qui consiste en une désignation technique claire et concise de l’invention. Le titre ne contient aucune dénomination fantaisiste. Le titre définitif est fixé d’office.[^78]
 
-<sup>2</sup> …[^78]
+<sup>2</sup> …[^79]
 
-<sup>3</sup> L’introduction décrit l’invention en des termes permettant de comprendre le problème technique et sa solution.[^79]
+<sup>3</sup> L’introduction décrit l’invention en des termes permettant de comprendre le problème technique et sa solution.[^80]
 
 <sup>4</sup> La description comprendra une énumération des figures représentées dans les dessins et indiquera brièvement le contenu de chaque figure.
 
@@ -305,11 +305,11 @@ La requête doit en outre contenir:
 
 <sup>6</sup> Dans la mesure où cela n’est pas évident, la description doit expliquer comment l’objet de l’invention peut être utilisé industriellement.
 
-<sup>7 et <sup>8</sup></sup> …[^80]
+<sup>7 et <sup>8</sup></sup> …[^81]
 
-###### Art. 27[^81] Liste de séquences
+###### Art. 27[^82] Liste de séquences
 
-<sup>1</sup> Lorsque des séquences de nucléotides ou d’acides aminés sont exposées dans la demande de brevet, la description doit contenir une liste de séquences établie selon la norme prescrite à l’annexe C des instructions administratives du Traité de coopération du 19 juin 1970 en matière de brevets (PCT)[^82].
+<sup>1</sup> Lorsque des séquences de nucléotides ou d’acides aminés sont exposées dans la demande de brevet, la description doit contenir une liste de séquences établie selon la norme prescrite à l’annexe C des instructions administratives du Traité de coopération du 19 juin 1970 en matière de brevets (PCT)[^83].
 
 <sup>2</sup> Une liste de séquences déposée après la date de dépôt ne fait pas partie de la description.
 
@@ -317,13 +317,13 @@ La requête doit en outre contenir:
 
 <sup>1</sup> La surface utile des feuilles contenant les dessins ne doit pas excéder 17×26,2 cm, ni être encadrée.
 
-<sup>2</sup> Les dessins doivent être exécutés en lignes et traits indélébiles, uniformément épais et bien délimités, sans couleurs ni lavis; ils doivent se prêter immédiatement à la publication ou à la reproduction électronique.[^83]
+<sup>2</sup> Les dessins doivent être exécutés en lignes et traits indélébiles, uniformément épais et bien délimités, sans couleurs ni lavis; ils doivent se prêter immédiatement à la publication ou à la reproduction électronique.[^84]
 
 <sup>3</sup> Les coupes sont indiquées par des hachures qui ne doivent pas entraver la lecture des signes de référence et des lignes directrices.
 
-<sup>4</sup> L’échelle des dessins et leur exécution graphique doivent être telles que la reproduction photographique ou électronique permette d’en distinguer sans peine tous les détails.[^84] Si l’échelle figure sur un dessin, elle doit être représentée graphiquement; d’autres indications de grandeur ne sont généralement pas admises.
+<sup>4</sup> L’échelle des dessins et leur exécution graphique doivent être telles que la reproduction photographique ou électronique permette d’en distinguer sans peine tous les détails.[^85] Si l’échelle figure sur un dessin, elle doit être représentée graphiquement; d’autres indications de grandeur ne sont généralement pas admises.
 
-<sup>5</sup> Les chiffres, lettres et signes de référence figurant dans les dessins doivent être simples et clairs.[^85]
+<sup>5</sup> Les chiffres, lettres et signes de référence figurant dans les dessins doivent être simples et clairs.[^86]
 
 <sup>6</sup> Les signes de référence utilisés dans les dessins doivent correspondre à ceux qui sont utilisés dans la description ou les revendications.
 
@@ -331,13 +331,13 @@ La requête doit en outre contenir:
 
 <sup>8</sup> Les diverses figures doivent être nettement séparées les unes des autres, mais disposées sans perte de place. Elles doivent être numérotées consécutivement en chiffres arabes, indépendamment de la numérotation des feuilles.
 
-<sup>9</sup> Les dessins ne doivent pas contenir de texte; sont seulement admis de courtes indications ou des mots-clés qui rendent le dessin plus compréhensible et sont exprimés dans la même langue que la demande.[^86]
+<sup>9</sup> Les dessins ne doivent pas contenir de texte; sont seulement admis de courtes indications ou des mots-clés qui rendent le dessin plus compréhensible et sont exprimés dans la même langue que la demande.[^87]
 
 ###### Art. 29 Revendications
 
 <sup>1</sup> Les revendications doivent indiquer les caractéristiques techniques de l’invention.
 
-<sup>2</sup> Les revendications doivent être rédigées de manière claire et aussi concise que possible.[^87]
+<sup>2</sup> Les revendications doivent être rédigées de manière claire et aussi concise que possible.[^88]
 
 <sup>3</sup> Elles doivent être ordonnées de manière systématique, claire et logique.
 
@@ -347,7 +347,7 @@ La requête doit en outre contenir:
 
 <sup>6</sup> Les revendications doivent être numérotées consécutivement en chiffres arabes.
 
-###### Art. 30[^88] Revendications indépendantes
+###### Art. 30[^89] Revendications indépendantes
 
 <sup>1</sup> Lorsque la demande de brevet contient plusieurs revendications indépendantes, de même catégorie ou de catégories différentes (art. 52 de la LBI), le lien technique qui exprime le concept inventif général doit ressortir de ces revendications mêmes.
 
@@ -356,10 +356,10 @@ La requête doit en outre contenir:
 Cette condition est en particulier réputée remplie lorsque la demande de brevet contient l’une des combinaisons suivantes de revendications indépendantes:
 
 - a. outre une première revendication pour un procédé: une revendication pour un moyen de mise en œuvre de ce procédé, une revendication pour le produit en résultant, et une revendication, soit pour une application de ce procédé, soit une utilisation de ce produit;
-- b.[^89] outre une première revendication pour un produit ou un dispositif: une revendication pour un procédé de fabrication de ce produit ou de ce dispositif, une revendication pour un moyen de mise en œuvre de ce procédé et une revendication pour une utilisation de ce produit ou de ce dispositif.
-- c.[^90] …
+- b.[^90] outre une première revendication pour un produit ou un dispositif: une revendication pour un procédé de fabrication de ce produit ou de ce dispositif, une revendication pour un moyen de mise en œuvre de ce procédé et une revendication pour une utilisation de ce produit ou de ce dispositif.
+- c.[^91] …
 
-###### Art. 31[^91] Revendications dépendantes
+###### Art. 31[^92] Revendications dépendantes
 
 <sup>1</sup> Toute revendication dépendante doit se référer pour le moins à une revendication précédente et contenir les caractéristiques marquant la forme spéciale d’exécution qu’elle a pour objet.
 
@@ -367,21 +367,21 @@ Cette condition est en particulier réputée remplie lorsque la demande de breve
 
 <sup>3</sup> Toutes les revendications dépendantes doivent être groupées de façon claire.
 
-###### Art. 31a[^92] Taxe de revendication
+###### Art. 31a[^93] Taxe de revendication
 
 Les dix premières revendications formulées dans une demande de brevet sont exemptes de taxes; une taxe de revendication est due pour chaque revendication supplémentaire.
 
 ###### Art. 32 Forme et contenu de l’abrégé
 
-<sup>1</sup> L’abrégé contient l’information technique permettant d’apprécier s’il y a lieu de consulter le fascicule de la demande ou le fascicule de brevet.[^93]
+<sup>1</sup> L’abrégé contient l’information technique permettant d’apprécier s’il y a lieu de consulter le fascicule de la demande ou le fascicule de brevet.[^94]
 
-<sup>2</sup> L’abrégé doit comprendre un résumé de ce qui est exposé et indiquer les principaux usages de l’invention.[^94]
+<sup>2</sup> L’abrégé doit comprendre un résumé de ce qui est exposé et indiquer les principaux usages de l’invention.[^95]
 
-<sup>3</sup> Lorsque les pièces techniques contiennent des formules chimiques propres à caractériser l’invention, l’une de ces dernières au moins doit figurer dans l’abrégé; ses symboles seront expliqués.[^95]
+<sup>3</sup> Lorsque les pièces techniques contiennent des formules chimiques propres à caractériser l’invention, l’une de ces dernières au moins doit figurer dans l’abrégé; ses symboles seront expliqués.[^96]
 
-<sup>4</sup> Lorsque les pièces techniques comportent des dessins propres à caractériser l’invention, l’un de ceux-ci au moins est désigné pour être repris dans l’abrégé; les signes de référence les plus importants de ce dessin figurent dans l’abrégé.[^96]
+<sup>4</sup> Lorsque les pièces techniques comportent des dessins propres à caractériser l’invention, l’un de ceux-ci au moins est désigné pour être repris dans l’abrégé; les signes de référence les plus importants de ce dessin figurent dans l’abrégé.[^97]
 
-<sup>5</sup> Toute figure choisie doit se prêter à la reproduction photographique ou électronique permettant d’en distinguer tous les détails même en cas de réduction.[^97]
+<sup>5</sup> Toute figure choisie doit se prêter à la reproduction photographique ou électronique permettant d’en distinguer tous les détails même en cas de réduction.[^98]
 
 <sup>6</sup> L’abrégé ne comportera pas plus de cent cinquante mots.
 
@@ -389,13 +389,13 @@ Les dix premières revendications formulées dans une demande de brevet sont exe
 
 <sup>1</sup> La teneur définitive de l’abrégé est arrêtée d’office.
 
-<sup>2</sup> …[^98]
+<sup>2</sup> …[^99]
 
 ## Chapitre 4 La mention de l’inventeur
 
-###### Art. 34[^99] Forme
+###### Art. 34[^100] Forme
 
-<sup>1</sup> La mention de l’inventeur est effectuée dans un document séparé indiquant ses nom et prénom ainsi que son domicile.[^100]
+<sup>1</sup> La mention de l’inventeur est effectuée dans un document séparé indiquant ses nom et prénom ainsi que son domicile.[^101]
 
 <sup>2</sup> Elle n’est pas nécessaire lorsque les informations mentionnées à l’al. 1 figurent déjà dans la requête.
 
@@ -405,33 +405,33 @@ Les dix premières revendications formulées dans une demande de brevet sont exe
 
 <sup>2</sup> L’IPI impartit au demandeur qui présente une demande scindée (art. 57 de la LBI) un délai de deux mois pour produire la mention de l’inventeur, lorsque le délai prévu à l’al. 1 n’expire pas plus tard.
 
-<sup>3</sup> Si la mention de l’inventeur n’est pas produite en temps utile, l’IPI déclare la demande de brevet irrecevable.[^101]
+<sup>3</sup> Si la mention de l’inventeur n’est pas produite en temps utile, l’IPI déclare la demande de brevet irrecevable.[^102]
 
-###### Art. 36[^102]
+###### Art. 36[^103]
 
 ###### Art. 37 Rectification
 
-<sup>1</sup> Le demandeur ou le titulaire du brevet peut demander la rectification de la mention de l’inventeur. A cette demande sera jointe la déclaration de consentement de la personne mentionnée à tort comme inventeur.[^103]
+<sup>1</sup> Le demandeur ou le titulaire du brevet peut demander la rectification de la mention de l’inventeur. À cette demande sera jointe la déclaration de consentement de la personne mentionnée à tort comme inventeur.[^104]
 
-<sup>2</sup> Si la personne mentionnée à tort comme inventeur figure déjà dans les publications de l’IPI ou est déjà inscrite au registre des brevets, la rectification est également inscrite au registre et publiée.[^104]
+<sup>2</sup> Si la personne mentionnée à tort comme inventeur figure déjà dans les publications de l’IPI ou est déjà inscrite au registre des brevets, la rectification est également inscrite au registre et publiée.[^105]
 
 <sup>3</sup> Une fois produite, la mention de l’inventeur n’est pas restituée.
 
 ###### Art. 38 Renonciation à être mentionné
 
-<sup>1</sup> La renonciation de l’inventeur à être mentionné dans le registre des brevets et dans les publications de l’IPI n’est prise en considération que si le demandeur présente à l’IPI une déclaration de renonciation de l’inventeur au plus tard dans les seize mois à compter de la date de dépôt ou de priorité.[^105]
+<sup>1</sup> La renonciation de l’inventeur à être mentionné dans le registre des brevets et dans les publications de l’IPI n’est prise en considération que si le demandeur présente à l’IPI une déclaration de renonciation de l’inventeur au plus tard dans les seize mois à compter de la date de dépôt ou de priorité.[^106]
 
-<sup>2</sup> La déclaration de renonciation doit contenir le numéro de référence de la demande de brevet, être datée et munie de la signature de l’inventeur.[^106]
+<sup>2</sup> La déclaration de renonciation doit contenir le numéro de référence de la demande de brevet, être datée et munie de la signature de l’inventeur.[^107]
 
-<sup>3</sup> Lorsque la déclaration de renonciation n’est rédigée ni dans une langue officielle ni en anglais, une traduction dans l’une de ces langues doit être jointe.[^107]
+<sup>3</sup> Lorsque la déclaration de renonciation n’est rédigée ni dans une langue officielle ni en anglais, une traduction dans l’une de ces langues doit être jointe.[^108]
 
-<sup>4</sup> La déclaration de renonciation qui satisfait aux prescriptions ainsi que la mention de l’inventeur sont classées à part; l’existence de ces titres est mentionnée dans le dossier.[^108]
+<sup>4</sup> La déclaration de renonciation qui satisfait aux prescriptions ainsi que la mention de l’inventeur sont classées à part; l’existence de ces titres est mentionnée dans le dossier.[^109]
 
 ## Chapitre 5 Priorité et immunité dérivée d’une exposition
 
 ### Section 1 Priorité
 
-###### Art. 39[^109] Déclaration de priorité
+###### Art. 39[^110] Déclaration de priorité
 
 <sup>1</sup>
 
@@ -445,7 +445,7 @@ La déclaration de priorité contient les indications suivantes:
 
 <sup>3</sup> Le demandeur peut corriger la déclaration de priorité dans les seize mois à compter de la date de priorité la plus ancienne qui a été revendiquée ou, dans le cas où la correction entraîne une modification de cette date, dans les seize mois à compter de la date de priorité la plus ancienne corrigée si ce délai expire avant; la correction peut être déposée au plus tard à l’expiration du quatrième mois à compter de la date de dépôt.
 
-###### Art. 39a[^110] Déclaration de priorité en cas de priorité interne
+###### Art. 39a[^111] Déclaration de priorité en cas de priorité interne
 
 <sup>1</sup> Pour la déclaration de priorité, il suffit d’indiquer le numéro de référence du premier dépôt dans la requête en délivrance du brevet.
 
@@ -462,39 +462,39 @@ Le document de priorité comprend:
 - a. une copie des pièces techniques du premier dépôt, dont la conformité avec les pièces originales est attestée par l’autorité auprès de laquelle a eu lieu ce premier dépôt;
 - b. l’attestation de cette autorité relative à la date du premier dépôt.
 
-<sup>2</sup> …[^111]
+<sup>2</sup> …[^112]
 
 <sup>3</sup> Si le document de priorité doit servir à plusieurs demandes de brevet, il suffit de le présenter pour une demande de brevet et de s’y référer à temps pour les autres. La référence au document de priorité a les mêmes effets que la production de celui-ci.
 
-<sup>4</sup> Le document de priorité doit être produit dans le délai de seize mois à compter de la date de priorité. Si le délai n’est pas observé, le droit de priorité s’éteint.[^112]
+<sup>4</sup> Le document de priorité doit être produit dans le délai de seize mois à compter de la date de priorité. Si le délai n’est pas observé, le droit de priorité s’éteint.[^113]
 
 <sup>5</sup> L’attestation mentionnée à l’al. 1, let. a, n’est pas nécessaire lorsque le premier dépôt a eu lieu ou a produit ses effets dans l’un des pays qui accorde la réciprocité à la Suisse; le droit de l’IPI d’exiger l’attestation aux fins de l’examen quant au fond est réservé.
 
-<sup>5bis</sup> Il n’est pas nécessaire de produire un document de priorité et, le cas échéant, une traduction dans une langue officielle au sens des al. 1 et 2 si l’IPI a accès à ces documents dans une base de données électronique qu’il accepte à cet effet.[^113]
+<sup>5bis</sup> Il n’est pas nécessaire de produire un document de priorité et, le cas échéant, une traduction dans une langue officielle au sens des al. 1 et 2 si l’IPI a accès à ces documents dans une base de données électronique qu’il accepte à cet effet.[^114]
 
-<sup>6</sup> Lorsque la demande de brevet revendique une priorité interne, l’indication du numéro de la première demande de brevet a les mêmes effets que la production du document de priorité.[^114]
+<sup>6</sup> Lorsque la demande de brevet revendique une priorité interne, l’indication du numéro de la première demande de brevet a les mêmes effets que la production du document de priorité.[^115]
 
 ###### Art. 41 Pièces de priorité complémentaires
 
-S’il ressort du document de priorité que le dépôt sur lequel se fonde la priorité revendiquée ne constitue que partiellement un premier dépôt au sens de la Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle[^115], l’IPI peut exiger la remise de pièces de dépôts antérieurs, nécessaires pour élucider les faits.
+S’il ressort du document de priorité que le dépôt sur lequel se fonde la priorité revendiquée ne constitue que partiellement un premier dépôt au sens de la Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle[^116], l’IPI peut exiger la remise de pièces de dépôts antérieurs, nécessaires pour élucider les faits.
 
 ###### Art. 42 Priorité multiple
 
 <sup>1</sup> Lorsque plusieurs inventions ont fait séparément l’objet de demandes de protection et qu’elles sont groupées en Suisse dans une seule demande de brevet, il peut être remis, aux conditions prévues à l’art. 17 de la LBI, autant de déclarations de priorité qu’il y a eu de dépôts.
 
-<sup>2</sup> L’al. 1 s’applique également lorsqu’une priorité interne est revendiquée.[^116]
+<sup>2</sup> L’al. 1 s’applique également lorsqu’une priorité interne est revendiquée.[^117]
 
 ###### Art. 43 Priorité en cas de demandes scindées
 
-<sup>1</sup> En cas de scission de la demande (art. 57 de la LBI), la priorité revendiquée valablement pour la demande antérieure vaut également pour une demande scindée, pour autant que le demandeur ne renonce pas au droit de priorité.[^117]
+<sup>1</sup> En cas de scission de la demande (art. 57 de la LBI), la priorité revendiquée valablement pour la demande antérieure vaut également pour une demande scindée, pour autant que le demandeur ne renonce pas au droit de priorité.[^118]
 
 <sup>2</sup> Lorsque plusieurs priorités ont été revendiquées (art. 42), le demandeur doit spécifier celles qui ont trait à la demande scindée.
 
 <sup>3</sup> L’IPI impartit au demandeur un délai de deux mois pour produire le document de priorité (art. 40), lorsque le délai prévu à l’art. 40, al. 4, n’expire pas plus tard.
 
-<sup>4</sup> Les al. 1 et 2 s’appliquent également lorsqu’une priorité interne est revendiquée.[^118]
+<sup>4</sup> Les al. 1 et 2 s’appliquent également lorsqu’une priorité interne est revendiquée.[^119]
 
-###### Art. 43a[^119] Document de priorité pour le premier dépôt en Suisse
+###### Art. 43a[^120] Document de priorité pour le premier dépôt en Suisse
 
 <sup>1</sup> L’IPI établit sur requête un document de priorité pour le premier dépôt suisse. Sont déterminantes les pièces techniques déposées initialement (art. 46*d*).
 
@@ -532,7 +532,7 @@ Ces pièces doivent avoir été délivrées durant l’exposition par l’autori
 
 <sup>4</sup> L’art. 43, al. 3, s’applique par analogie aux demandes scindées.
 
-## Chapitre 6[^120] Indications de la source des ressources génétiques et des savoirs traditionnels
+## Chapitre 6[^121] Indications de la source des ressources génétiques et des savoirs traditionnels
 
 ###### Art. 45a
 
@@ -542,26 +542,26 @@ Ces pièces doivent avoir été délivrées durant l’exposition par l’autori
 
 Par source au sens de l’al. 1 on entend notamment:
 
-- a. le pays fournisseur des ressources génétiques au sens des art. 2 et 15 de la Convention du 5 juin 1992 sur la diversité biologique[^121];
-- b. le système multilatéral au sens de l’art. 10, al. 2, du Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l’alimentation et l’agriculture[^122];
+- a. le pays fournisseur des ressources génétiques au sens des art. 2 et 15 de la Convention du 5 juin 1992 sur la diversité biologique[^122];
+- b. le système multilatéral au sens de l’art. 10, al. 2, du Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l’alimentation et l’agriculture[^123];
 - c. les communautés autochtones et locales au sens de l’art. 8, let. j, de la Convention du 5 juin 1992 sur la diversité biologique;
 - d. le pays d’origine des ressources génétiques au sens de l’art. 2 de la Convention du 5 juin 1992 sur la diversité biologique;
 - e. les sources*ex situ*telles que les jardins botaniques ou les banques de gènes;
 - d. la littérature scientifique.
 
-## Chapitre 7[^123] Dépôt de matière biologique
+## Chapitre 7[^124] Dépôt de matière biologique
 
 ###### Art. 45b Obligation de dépôt
 
 Lorsqu’une invention porte sur de la matière biologique ou qu’elle comporte la fabrication ou l’utilisation de matière biologique non accessible au public et lorsqu’elle ne peut pas être décrite pour permettre à un homme du métier de l’exécuter, elle n’est réputée exposée conformément aux dispositions des art. 50 et 50*a* de la LBI que:
 
 - a. si un échantillon de la matière biologique a été déposé auprès d’une institution de dépôt reconnue à la date de dépôt ou, si une priorité est revendiquée, à la date de priorité;
-- b. si la description contient, à la date de dépôt, les informations dont dispose le demandeur sur les caractéristiques essentielles de la matière biologique; et
+- b. si la description contient, à la date de dépôt, les informations dont dispose le demandeur sur les caractéristiques essentielles de la matière biologique, et
 - c. si la demande de brevet comporte, à la date de dépôt, l’indication de l’institution de dépôt et le numéro de référence de la matière biologique déposée.
 
 ###### Art. 45c Institutions de dépôt reconnues
 
-<sup>1</sup> Sont reconnues comme institutions de dépôt les institutions de dépôt internationales qui ont acquis ce statut conformément à l’art. 7 du Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets (Traité de Budapest)[^124].
+<sup>1</sup> Sont reconnues comme institutions de dépôt les institutions de dépôt internationales qui ont acquis ce statut conformément à l’art. 7 du Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets (Traité de Budapest)[^125].
 
 <sup>2</sup> L’IPI peut reconnaître d’autres établissements comme institutions de dépôt à condition qu’ils garantissent une conservation et une remise des échantillons conformes à la présente ordonnance, qu’ils jouissent d’une reconnaissance scientifique et qu’ils soient indépendants du demandeur et du déposant sur les plans juridique, économique et organisationnel.
 
@@ -575,7 +575,7 @@ Lorsqu’une invention porte sur de la matière biologique ou qu’elle comporte
 
 ###### Art. 45e Mise à disposition de la matière biologique déposée
 
-<sup>1</sup> A compter de la date de dépôt et pendant toute la durée de la conservation visée à l’art. 45*h*, le demandeur met, de manière inconditionnelle et irrévocable, la matière biologique déposée à la disposition de l’institution de dépôt à des fins de remise d’échantillons (art. 45*f*).
+<sup>1</sup> À compter de la date de dépôt et pendant toute la durée de la conservation visée à l’art. 45*h*, le demandeur met, de manière inconditionnelle et irrévocable, la matière biologique déposée à la disposition de l’institution de dépôt à des fins de remise d’échantillons (art. 45*f*).
 
 <sup>2</sup> Le demandeur s’engage à procéder à un nouveau dépôt ou à mandater un tiers à cet effet si cela s’avère nécessaire en vertu de l’art. 45*i*.
 
@@ -624,7 +624,7 @@ La matière biologique déposée est conservée pendant cinq ans à compter de l
 
 ###### Art. 45i Nouveau dépôt de matière biologique
 
-<sup>1</sup> Si de la matière biologique déposée cesse d’être accessible auprès de l’institution de dépôt, il est licite de procéder, à la demande de cette dernière, à un nouveau dépôt selon des conditions identiques à celles prévues par le Traité de Budapest[^125].
+<sup>1</sup> Si de la matière biologique déposée cesse d’être accessible auprès de l’institution de dépôt, il est licite de procéder, à la demande de cette dernière, à un nouveau dépôt selon des conditions identiques à celles prévues par le Traité de Budapest[^126].
 
 <sup>2</sup> La matière biologique doit être déposée dans les trois mois à compter de la demande de l’institution de dépôt.
 
@@ -634,11 +634,11 @@ La matière biologique déposée est conservée pendant cinq ans à compter de l
 
 ###### Art. 45j Dépôt selon le Traité de Budapest
 
-En cas de dépôt selon le Traité de Budapest[^126], la déclaration de mise à disposition, la déclaration d’engagement et la durée de conservation sont régies exclusivement par ce traité et par le règlement d’exécution du 28 avril 1977 du Traité de Budapest sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets[^127].
+En cas de dépôt selon le Traité de Budapest[^127], la déclaration de mise à disposition, la déclaration d’engagement et la durée de conservation sont régies exclusivement par ce traité et par le règlement d’exécution du 28 avril 1977 du Traité de Budapest sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets[^128].
 
 # Titre 3 Examen de la demande de brevet
 
-## Chapitre 1[^128] Examen lors du dépôt et examen quant à la forme
+## Chapitre 1[^129] Examen lors du dépôt et examen quant à la forme
 
 ###### Art. 46 Date de dépôt
 
@@ -664,11 +664,11 @@ Le renvoi à une demande antérieure mentionnée à l’al. 1, let. c, doit:
 
 ###### Art. 46a Examen lors du dépôt
 
-<sup>1</sup> S’il ressort de l’examen des pièces déposées qu’elles ne remplissent pas les conditions minimales énoncées à l’art. 46, al. 1, let. a et c, le cas échéant en relation avec l’art. 46, al. 3, l’IPI n’entre pas en matière sur la demande.[^129]
+<sup>1</sup> S’il ressort de l’examen des pièces déposées qu’elles ne remplissent pas les conditions minimales énoncées à l’art. 46, al. 1, let. a et c, le cas échéant en relation avec l’art. 46, al. 3, l’IPI n’entre pas en matière sur la demande.[^130]
 
 <sup>2</sup> Si les pièces déposées ne remplissent pas les autres conditions énoncées à l’art. 46, l’IPI notifie les défauts constatés au demandeur à condition de disposer des informations pour le joindre. Le demandeur peut remédier aux défauts dans les trois mois à compter du dépôt des pièces. Si les pièces ont été déposées en plusieurs parties, le délai court à partir du moment où la première partie a été déposée.
 
-<sup>3</sup> Lorsque les conditions énoncées à l’art. 46 ne sont pas remplies après l’expiration du délai prévu à l’al. 2, l’IPI n’entre pas en matière sur la demande.[^130] Il le notifie au demandeur en lui indiquant les raisons et lui renvoie les pièces déposées à condition de disposer des informations pour le joindre.
+<sup>3</sup> Lorsque les conditions énoncées à l’art. 46 ne sont pas remplies après l’expiration du délai prévu à l’al. 2, l’IPI n’entre pas en matière sur la demande.[^131] Il le notifie au demandeur en lui indiquant les raisons et lui renvoie les pièces déposées à condition de disposer des informations pour le joindre.
 
 ###### Art. 46b Certificat de dépôt
 
@@ -687,7 +687,7 @@ Le renvoi à une demande antérieure mentionnée à l’al. 1, let. c, doit:
 Le demandeur peut, en dérogation à l’al. 2, requérir que la date de dépôt attribuée à la demande de brevet soit la date visée à l’art. 46, al. 1:
 
 - a. si la partie manquante de la description ou les dessins manquants ont figuré en totalité dans la demande antérieure dont la priorité est revendiquée;
-- b. si les pièces déposées contiennent un renvoi à la demande antérieure; et
+- b. si les pièces déposées contiennent un renvoi à la demande antérieure, et
 - c. si le renvoi est rédigé dans une langue officielle ou en anglais et indique que le contenu de la demande antérieure fait partie intégrante de la demande.
 
 <sup>4</sup> Le demandeur doit présenter la requête visée à l’al. 3 dans le délai prévu à l’al. 1 et y préciser à quel endroit dans la demande antérieure se trouvent les parties manquantes de la description ou les dessins manquants. Il doit également produire, dans le délai prévu à l’al. 1, une copie de la demande antérieure et une traduction dans une langue officielle si elle n’est pas rédigée dans une langue officielle. Il n’est pas nécessaire de produire une copie de la demande antérieure et, le cas échéant, une traduction dans une langue officielle si l’IPI peut les consulter dans une base de données électronique qu’il accepte à cet effet ou si la demande antérieure a été déposée auprès de l’IPI dans une langue officielle.
@@ -706,13 +706,13 @@ Lorsqu’une demande scindée est conforme à l’art. 57, al. 1, let. a et b, d
 
 Parallèlement à l’examen des conditions pour l’attribution de la date de dépôt, l’IPI vérifie:
 
-- a.[^131] si un domicile de notification en Suisse doit être indiqué (art. 48);
+- a.[^132] si un domicile de notification en Suisse doit être indiqué (art. 48);
 - b. si une requête en délivrance d’un brevet, si au moins une revendication et un abrégé ont été déposés et s’ils satisfont aux prescriptions (art. 48*a à 48c)*;
 - c. si la mention de l’inventeur a été déposée (art. 48*d*);
 - d. si la taxe de dépôt a été payée (art. 49);
 - e. si les pièces techniques satisfont aux prescriptions qui ne concernent pas leur contenu (art. 50).
 
-###### Art. 48[^132] Domicile de notification en Suisse
+###### Art. 48[^133] Domicile de notification en Suisse
 
 <sup>1</sup> Lorsque le demandeur non domicilié ou sans siège en Suisse n’a pas indiqué de domicile de notification en Suisse (art. 13 de la LBI), l’IPI l’invite à le faire ou à indiquer le nom d’un mandataire ayant un domicile de notification en Suisse (art. 48*a*, al. 2, de la LBI) dans un délai de trois mois à compter du dépôt des pièces.
 
@@ -736,9 +736,9 @@ Parallèlement à l’examen des conditions pour l’attribution de la date de d
 
 <sup>2</sup> Le demandeur peut déposer l’abrégé dans les trois mois à compter du dépôt des pièces. Si les pièces ont été déposées en plusieurs parties, le délai court à partir du moment où la première partie a été déposée.
 
-<sup>3</sup> Si le délai pour le dépôt de l’abrégé n’est pas observé, l’IPI déclare la demande de brevet irrecevable.[^133]
+<sup>3</sup> Si le délai pour le dépôt de l’abrégé n’est pas observé, l’IPI déclare la demande de brevet irrecevable.[^134]
 
-<sup>4</sup> …[^134]
+<sup>4</sup> …[^135]
 
 ###### Art. 48d Mention de l’inventeur
 
@@ -754,11 +754,11 @@ Lorsque le demandeur n’a pas mentionné d’inventeur, l’IPI l’invite à p
 
 <sup>1</sup>
 
-Dans l’examen des pièces techniques, l’IPI vérifie:[^135]
+Dans l’examen des pièces techniques, l’IPI vérifie:[^136]
 
 - a. si les traductions nécessaires ont été produites (art. 4);
-- b. ...[^136]
-- c.[^137] si la présentation requise a été respectée (art. 25, al. 1 et 3 à 11, et art. 28).
+- b. …[^137]
+- c.[^138] si la présentation requise a été respectée (art. 25, al. 1 et 3 à 11, et art. 28).
 
 <sup>2</sup> Lorsque les pièces techniques ne satisfont pas aux prescriptions, l’IPI invite le demandeur à remédier aux défauts constatés dans le délai prévu à l’al. 3, à condition de disposer des informations pour le joindre.
 
@@ -770,25 +770,25 @@ Dans l’examen des pièces techniques, l’IPI vérifie:[^135]
 
 <sup>1</sup> Une fois la date de dépôt attribuée, les seules modifications pouvant encore être apportées aux pièces techniques jusqu’au début de l’examen quant au fond sont celles requises par l’IPI ou celles auxquelles le demandeur est autorisé en vertu de la présente ordonnance.
 
-<sup>2</sup> Le demandeur peut modifier une fois les revendications de sa propre initiative dans les seize mois à compter de la date de dépôt ou de priorité. A cet effet, il doit déposer, dans ledit délai, une version corrigée des revendications modifiées.
+<sup>2</sup> Le demandeur peut modifier une fois les revendications de sa propre initiative dans les seize mois à compter de la date de dépôt ou de priorité. À cet effet, il doit déposer, dans ledit délai, une version corrigée des revendications modifiées.
 
 <sup>3</sup> L’IPI renvoie au demandeur les modifications des pièces techniques présentées par dérogation aux al. 1 et 2.
 
 ###### Art. 52 Examen d’autres pièces
 
-<sup>1</sup> L’IPI invite le demandeur à remédier aux défauts remédiables de déclarations de priorité ou de documents de priorité remis en temps voulu. Si le demandeur ne donne pas suite à l’invitation, le droit de priorité s’éteint.[^138]
+<sup>1</sup> L’IPI invite le demandeur à remédier aux défauts remédiables de déclarations de priorité ou de documents de priorité remis en temps voulu. Si le demandeur ne donne pas suite à l’invitation, le droit de priorité s’éteint.[^139]
 
 <sup>2</sup> L’al. 1 s’applique par analogie à la déclaration et aux pièces concernant l’immunité dérivée d’une exposition (art. 44 et 45).
 
-## Chapitre 2[^139] Rapport sur l’état de la technique
+## Chapitre 2[^140] Rapport sur l’état de la technique
 
-### Section 1 A la requête du demandeur
+### Section 1 À la requête du demandeur
 
 ###### Art. 53 Requête et paiement de la taxe de recherche
 
 <sup>1</sup> Contre paiement de la taxe de recherche, le demandeur peut requérir, dans les quatorze mois à compter de la date de dépôt ou, s’il a revendiqué une priorité, suivant la date de priorité, que l’IPI établisse un rapport sur l’état de la technique. L’inobservation de ce délai entraîne l’extinction de son droit.
 
-<sup>2</sup> Si la taxe de recherche n’a pas été versée au moment où la requête a été présentée, le demandeur doit la payer dans les deux mois suivant l’invitation de l’IPI ou dans les quatorze mois à compter de la date de dépôt ou de priorité si ce délai expire avant. La requête est réputée présentée seulement lorsque la taxe de recherche et la taxe de dépôt ont été payées.[^140]
+<sup>2</sup> Si la taxe de recherche n’a pas été versée au moment où la requête a été présentée, le demandeur doit la payer dans les deux mois suivant l’invitation de l’IPI ou dans les quatorze mois à compter de la date de dépôt ou de priorité si ce délai expire avant. La requête est réputée présentée seulement lorsque la taxe de recherche et la taxe de dépôt ont été payées.[^141]
 
 ###### Art. 53a Paiement des taxes de revendication
 
@@ -804,11 +804,11 @@ Dans l’examen des pièces techniques, l’IPI vérifie:[^135]
 
 <sup>3</sup> Lorsqu’une priorité est revendiquée ou corrigée après la présentation de la requête visée à l’art. 53, elle n’est pas prise en considération pour les recherches sur l’état de la technique.
 
-<sup>4</sup> L’IPI établit le rapport sur l’état de la technique à condition que la demande de brevet soit encore pendante au moment de la présentation de la requête visée à l’art. 53. Si la demande de brevet est retirée ou rejetée ultérieurement et si l’IPI n’a pas encore commencé les recherches, il n’établit pas de rapport et restitue la taxe de recherche.[^141]
+<sup>4</sup> L’IPI établit le rapport sur l’état de la technique à condition que la demande de brevet soit encore pendante au moment de la présentation de la requête visée à l’art. 53. Si la demande de brevet est retirée ou rejetée ultérieurement et si l’IPI n’a pas encore commencé les recherches, il n’établit pas de rapport et restitue la taxe de recherche.[^142]
 
 ###### Art. 54a Liste de séquences
 
-Si l’invention qui doit faire l’objet des recherches concerne des séquences de nucléotides ou d’acides aminés, l’IPI peut exiger du demandeur qu’il lui fournisse sous une forme électronique une liste des séquences établie selon la norme prescrite à l’annexe C des instructions administratives du PCT[^142].
+Si l’invention qui doit faire l’objet des recherches concerne des séquences de nucléotides ou d’acides aminés, l’IPI peut exiger du demandeur qu’il lui fournisse sous une forme électronique une liste des séquences établie selon la norme prescrite à l’annexe C des instructions administratives du PCT[^143].
 
 ###### Art. 55 Contenu du rapport sur l’état de la technique
 
@@ -826,7 +826,7 @@ Le rapport sur l’état de la technique fait la distinction entre:
 
 <sup>4</sup> Le rapport est rédigé dans la langue de la procédure.
 
-<sup>5</sup> Il indique le code de classement de l’invention objet de la demande de brevet selon la Classification internationale des brevets instituée par l’Arrangement de Strasbourg du 24 mars 1971[^143].
+<sup>5</sup> Il indique le code de classement de l’invention objet de la demande de brevet selon la Classification internationale des brevets instituée par l’Arrangement de Strasbourg du 24 mars 1971[^144].
 
 ###### Art. 56 Recherches incomplètes sur l’état de la technique
 
@@ -836,7 +836,7 @@ Lorsqu’il estime qu’il n’est pas en mesure d’effectuer une recherche sig
 
 <sup>1</sup> Lorsqu’il estime que la demande de brevet ne remplit pas les conditions d’unité de l’invention, l’IPI établit un rapport sur l’état de la technique pour les parties de la demande de brevet qui se rapportent à l’invention ou à la pluralité d’inventions au sens de l’art. 52, al. 2, de la loi mentionnées en premier lieu dans les revendications.
 
-<sup>2</sup> Il informe le demandeur qu’il doit payer une taxe de recherche pour chaque invention supplémentaire s’il souhaite que le rapport de recherche porte sur une ou plusieurs inventions supplémentaires. Il lui impartit un délai d’un mois pour payer cette taxe.[^144]
+<sup>2</sup> Il informe le demandeur qu’il doit payer une taxe de recherche pour chaque invention supplémentaire s’il souhaite que le rapport de recherche porte sur une ou plusieurs inventions supplémentaires. Il lui impartit un délai d’un mois pour payer cette taxe.[^145]
 
 <sup>3</sup> Le rapport est établi pour les parties de la demande qui se rapportent aux inventions pour lesquelles le demandeur a payé les taxes de recherche.
 
@@ -844,9 +844,9 @@ Lorsqu’il estime qu’il n’est pas en mesure d’effectuer une recherche sig
 
 <sup>1</sup> Une fois le rapport sur l’état de la technique établi, l’IPI le transmet sans délai au demandeur en y joignant une copie de tous les documents mentionnés dans le rapport.
 
-<sup>2</sup> Sur requête de l’Office européen des brevets (OEB), l’IPI peut lui transmettre une copie du rapport sur l’état de la technique.[^145]
+<sup>2</sup> Sur requête de l’Office européen des brevets (OEB), l’IPI peut lui transmettre une copie du rapport sur l’état de la technique.[^146]
 
-### Section 2 A la requête d’un tiers
+### Section 2 À la requête d’un tiers
 
 ###### Art. 59 Requête et paiement de la taxe de recherche
 
@@ -880,7 +880,7 @@ Le rapport sur l’état de la technique est établi:
 
 <sup>3</sup> Le rapport n’est pas publié.
 
-## Chapitre 3[^146] Publication de la demande de brevet
+## Chapitre 3[^147] Publication de la demande de brevet
 
 ###### Art. 60 Objet et forme
 
@@ -888,7 +888,7 @@ Le rapport sur l’état de la technique est établi:
 
 La demande de brevet est publiée sous la forme d’un fascicule. Celui-ci contient:
 
-- a.[^147] les indications de la requête (art. 24) qui seront inscrites dans le registre des brevets (art. 60, al. 1<sup>bis</sup>, de la LBI), la description, les revendications et les dessins, modifiés le cas échéant en vertu des art. 46 à 50 et 52;
+- a.[^148] les indications de la requête (art. 24) qui seront inscrites dans le registre des brevets (art. 60, al. 1<sup>bis</sup>, de la LBI), la description, les revendications et les dessins, modifiés le cas échéant en vertu des art. 46 à 50 et 52;
 - b. l’abrégé;
 - c. le classement;
 - d. le cas échéant, le rapport sur l’état de la technique (art. 53 à 58) ou la recherche de type international (art. 126 et 127).
@@ -911,21 +911,21 @@ Le demandeur peut requérir la publication anticipée si la date de dépôt a é
 
 ###### Art. 60c Aucune publication
 
-L’IPI ne publie pas le fascicule de la demande:[^148]
+L’IPI ne publie pas le fascicule de la demande:[^149]
 
-- a.[^149] lorsque la demande de brevet est déclarée irrecevable ou qu’elle est retirée ou rejetée au plus tard 17 mois après la date de dépôt ou de priorité;
+- a.[^150] lorsque la demande de brevet est déclarée irrecevable ou qu’elle est retirée ou rejetée au plus tard 17 mois après la date de dépôt ou de priorité;
 - b. lorsque le demandeur a requis l’examen quant au fond selon la procédure accélérée et que le fascicule du brevet est publié avant le fascicule de la demande (art. 58*a* de la LBI);
 - c. lorsqu’il s’agit d’une demande internationale ou d’une demande de brevet qui est issue d’une demande internationale;
-- d.[^150] lorsque la demande de brevet est issue de la transformation d’une demande de brevet européen et que la demande de brevet européen est déjà publiée, ou
-- e.[^151] lorsque la demande de brevet a été divisée en demandes divisionnaires selon l’art. 57 de la LBI.
+- d.[^151] lorsque la demande de brevet est issue de la transformation d’une demande de brevet européen et que la demande de brevet européen est déjà publiée, ou
+- e.[^152] lorsque la demande de brevet a été divisée en demandes divisionnaires selon l’art. 57 de la LBI.
 
-###### Art. 61[^152]
+###### Art. 61[^153]
 
-## Chapitre 4 Examen quant au fond[^153]
+## Chapitre 4 Examen quant au fond[^154]
 
-### Section 1 Dispositions générales[^154]
+### Section 1 Dispositions générales[^155]
 
-###### Art. 61a[^155] Taxe d’examen et taxes de revendication
+###### Art. 61a[^156] Taxe d’examen et taxes de revendication
 
 <sup>1</sup> Avant le début de l’examen quant au fond, le demandeur doit, sur l’invitation de l’IPI, payer la taxe d’examen dans le délai imparti.
 
@@ -933,13 +933,13 @@ L’IPI ne publie pas le fascicule de la demande:[^148]
 
 <sup>3</sup> En cas de non-paiement ou de paiement partiel, les revendications surnuméraires sont biffées à partir de la dernière.
 
-###### Art. 62[^156] Suspension de l’examen quant au fond
+###### Art. 62[^157] Suspension de l’examen quant au fond
 
 <sup>1</sup>
 
 Tant que l’examen quant au fond n’est pas terminé, le demandeur peut requérir qu’il soit suspendu s’il établit:
 
-- a. qu’il a déposé pour la même invention, en plus de sa demande de brevet suisse, une demande de brevet européen désignant la Suisse; et
+- a. qu’il a déposé pour la même invention, en plus de sa demande de brevet suisse, une demande de brevet européen désignant la Suisse, et
 - b. que les demandes ont la même date de dépôt ou de priorité.
 
 <sup>2</sup>
@@ -947,14 +947,14 @@ Tant que l’examen quant au fond n’est pas terminé, le demandeur peut requé
 L’examen quant au fond est suspendu au plus tard jusqu’au moment où:
 
 - a. la demande de brevet européen est soit rejetée ou retirée définitivement, soit réputée retirée pour la Suisse;
-- b. le délai d’opposition contre le brevet européen a expiré sans avoir été utilisé; ou
+- b. le délai d’opposition contre le brevet européen a expiré sans avoir été utilisé, ou
 - c. une décision concernant l’opposition contre le brevet européen est devenue exécutoire.
 
 <sup>3</sup>
 
 Le demandeur peut requérir la suspension aussi longtemps que l’examen quant au fond n’est pas terminé s’il établit:
 
-- a. qu’il a présenté pour la même invention, en plus de la demande de brevet suisse, une demande internationale; et
+- a. qu’il a présenté pour la même invention, en plus de la demande de brevet suisse, une demande internationale, et
 - b. que les demandes ont la même date de dépôt ou de priorité.
 
 <sup>4</sup>
@@ -963,28 +963,28 @@ L’examen quant au fond est suspendu au plus tard jusqu’au moment où:
 
 - a. la demande internationale est retirée ou rejetée définitivement pour la Suisse;
 - b. le délai d’opposition contre le brevet issu de la demande internationale a expiré sans avoir été utilisé;
-- c. une décision concernant l’opposition contre le brevet issu de la demande internationale est devenue exécutoire; ou
-- d. dans le cas d’une demande de brevet européen issue d’une demande internationale, le délai prévu à la règle 159 du règlement d’exécution du 7 décembre 2006 de la Convention sur le brevet européen[^157] a expiré.
+- c. une décision concernant l’opposition contre le brevet issu de la demande internationale est devenue exécutoire, ou
+- d. dans le cas d’une demande de brevet européen issue d’une demande internationale, le délai prévu à la règle 159 du règlement d’exécution du 7 décembre 2006 de la Convention sur le brevet européen[^158] a expiré.
 
 <sup>5</sup> Les requêtes visées aux al. 1 à 4 n’ont pas d’effet suspensif sur les délais déjà fixés.
 
-###### Art. 62a[^158] Suspension de l’examen quant au fond en cas de revendication de la priorité interne
+###### Art. 62a[^159] Suspension de l’examen quant au fond en cas de revendication de la priorité interne
 
 <sup>1</sup> Lorsqu’une demande de brevet sert de base à la revendication d’une priorité interne et que la procédure d’examen quant au fond n’est pas terminée, le demandeur peut requérir que l’examen quant au fond soit suspendu jusqu’à la délivrance du brevet issu de la demande ultérieure.
 
-<sup>2</sup> Si la demande de brevet ultérieure est déclarée irrecevable ou si elle est retirée ou rejetée définitivement, l’examen quant au fond reprend.[^159]
+<sup>2</sup> Si la demande de brevet ultérieure est déclarée irrecevable ou si elle est retirée ou rejetée définitivement, l’examen quant au fond reprend.[^160]
 
 <sup>3</sup> Les requêtes visées à l’al 1 n’ont pas d’effet suspensif sur les délais déjà fixés.
 
-###### Art. 63[^160] Procédure accélérée
+###### Art. 63[^161] Procédure accélérée
 
-<sup>1</sup> Le demandeur peut requérir que l’examen quant au fond soit entrepris selon une procédure accélérée. Jusqu’à l’expiration de 18 mois à compter de la date de dépôt ou de priorité, cette requête ne peut être présentée que si les exigences formelles énoncées aux art. 46 à 52 sont remplies.[^161]
+<sup>1</sup> Le demandeur peut requérir que l’examen quant au fond soit entrepris selon une procédure accélérée. Jusqu’à l’expiration de 18 mois à compter de la date de dépôt ou de priorité, cette requête ne peut être présentée que si les exigences formelles énoncées aux art. 46 à 52 sont remplies.[^162]
 
-<sup>2</sup> La demande n’est réputée présentée que lorsque la taxe facturée à cet effet par l’IPI a été payée.[^162]
+<sup>2</sup> La demande n’est réputée présentée que lorsque la taxe facturée à cet effet par l’IPI a été payée.[^163]
 
-<sup>3</sup> Le fascicule de brevet est publié avant l’expiration du délai de priorité visé à l’art. 17 LBI uniquement sur requête du demandeur.[^163]
+<sup>3</sup> Le fascicule de brevet est publié avant l’expiration du délai de priorité visé à l’art. 17 LBI uniquement sur requête du demandeur.[^164]
 
-###### Art. 64[^164] Modification des pièces techniques
+###### Art. 64[^165] Modification des pièces techniques
 
 <sup>1</sup> Au début de l’examen quant au fond, le demandeur peut modifier les pièces techniques de sa propre initiative.
 
@@ -998,14 +998,14 @@ L’examen quant au fond est suspendu au plus tard jusqu’au moment où:
 
 S’il ressort de l’examen quant au fond que l’objet de la demande de brevet modifiée a été étendu au-delà du contenu des pièces techniques déposées initialement (art. 46*d*), l’IPI impartit un délai au demandeur pour répondre. Ce dernier peut:
 
-- a. renoncer à la modification dans la mesure où l’exposé de l’invention n’est pas mis en cause; ou
+- a. renoncer à la modification dans la mesure où l’exposé de l’invention n’est pas mis en cause, ou
 - b. apporter la preuve que l’invention était déjà exposée dans les pièces techniques déposées initialement.
 
 <sup>6</sup> Si le demandeur ne renonce pas à la modification ou s’il ne parvient pas à infirmer les objections de l’IPI, celui-ci rejette la demande de brevet.
 
 <sup>7</sup> Si le demandeur communique à l’IPI qu’il renonce à la modification avant que la décision de rejet ne devienne exécutoire, l’examen quant au fond reprend sur la base de cette renonciation.
 
-###### Art. 65[^165] Date de dépôt d’une demande scindée
+###### Art. 65[^166] Date de dépôt d’une demande scindée
 
 <sup>1</sup> Sur requête de l’IPI, le demandeur doit indiquer dans quelle partie des pièces techniques déposées initialement (art. 46*d*) l’objet défini dans la demande scindée a été exposé pour la première fois.
 
@@ -1013,45 +1013,45 @@ S’il ressort de l’examen quant au fond que l’objet de la demande de brevet
 
 ###### Art. 66 Classement
 
-<sup>1</sup> Chaque demande de brevet est classée selon la classification internationale des brevets instituée par l’arrangement de Strasbourg du 24 mars 1971[^166]. Le demandeur doit fournir les indications nécessaires à cet effet.
+<sup>1</sup> Chaque demande de brevet est classée selon la classification internationale des brevets instituée par l’arrangement de Strasbourg du 24 mars 1971[^167]. Le demandeur doit fournir les indications nécessaires à cet effet.
 
-<sup>2</sup> L’IPI peut modifier le classement jusqu’à la délivrance du brevet.[^167]
+<sup>2</sup> L’IPI peut modifier le classement jusqu’à la délivrance du brevet.[^168]
 
 ### Section 2 Objet et fin de l’examen
 
-###### Art. 67[^168] Procédure
+###### Art. 67[^169] Procédure
 
 <sup>1</sup> L’IPI examine d’abord si la demande de brevet doit faire l’objet d’une notification en vertu de l’art. 59, al. 1, de la LBI. Si tel est le cas, il rejette la demande de brevet lorsque le demandeur ne parvient pas à infirmer les objections soulevées soit en modifiant les pièces techniques, soit d’une autre manière.
 
 <sup>2</sup> Si la demande de brevet ne satisfait pas aux dispositions des art. 49*a*, 50, 50*a*, 51, 52, 55 et 57 de la LBI, ni à celles de la présente ordonnance, l’IPI impartit un délai au demandeur pour remédier aux défauts. Si les défauts ne sont que partiellement corrigés, il peut, s’il le juge opportun, faire d’autres notifications.
 
-###### Art. 68[^169]
+###### Art. 68[^170]
 
-###### Art. 69[^170] Fin de l’examen
+###### Art. 69[^171] Fin de l’examen
 
 <sup>1</sup> Si les conditions requises pour la délivrance du brevet sont remplies, l’IPI informe le demandeur de la date prévue pour la fin de la procédure d’examen au moins un mois à l’avance. Avec cette annonce, il lui communique également les éventuelles modifications de l’abrégé et du titre ainsi que les corrections au sens de l’art. 22.
 
 <sup>2</sup> Si les pièces techniques initiales ou munies des modifications communiquées conformément à l’al. 1 satisfont aux dispositions de la LBI ainsi qu’à celles de la présente ordonnance, le demandeur est réputé approuver la version dans laquelle le brevet sera délivré.
 
-## Chapitre 5 Préparation de la délivrance du brevet[^171]
+## Chapitre 5 Préparation de la délivrance du brevet[^172]
 
-###### Art. 70[^172]
+###### Art. 70[^173]
 
-###### Art. 71[^173]
+###### Art. 71[^174]
 
-###### Art. 72[^174] Délai suspensif
+###### Art. 72[^175] Délai suspensif
 
 Les demandes sollicitant l’inscription provisoire ou définitive des modifications au registre des brevets, ainsi que le retrait de la demande de brevet, qui parviennent à l’IPI après la date prévue pour la fin de la procédure d’examen sont réputés n’avoir été présentés qu’après la délivrance du brevet.
 
-## Chapitre 6[^175] Procédure d’opposition
+## Chapitre 6[^176] Procédure d’opposition
 
 ###### Art. 73 Forme et contenu
 
 <sup>1</sup>
 
-L’opposition doit être formée par écrit dans les neuf mois qui suivent la publication de l’inscription au registre des brevets; elle doit contenir:[^176]
+L’opposition doit être formée par écrit dans les neuf mois qui suivent la publication de l’inscription au registre des brevets; elle doit contenir:[^177]
 
-- a.[^177] les nom et prénom, ou la raison de commerce, ainsi que l’adresse de l’opposant et, le cas échéant, son domicile de notification en Suisse;
+- a.[^178] les nom et prénom, ou la raison de commerce, ainsi que l’adresse de l’opposant et, le cas échéant, son domicile de notification en Suisse;
 - b. le numéro et le titre du brevet mis en cause;
 - c. une déclaration précisant la mesure dans laquelle le brevet est mis en cause par l’opposition;
 - d. les motifs d’opposition (art. 1*a*, 1*b* et 2 de la LBI);
@@ -1063,7 +1063,7 @@ L’opposition doit être formée par écrit dans les neuf mois qui suivent la p
 
 ###### Art. 74 Examen de l’opposition
 
-<sup>1</sup> Si l’opposition ne satisfait pas aux exigences énoncées à l’art. 73, al. 1et 2, et si les défauts ne sont pas corrigés avant l’expiration du délai d’opposition (art. 59*c* LBI), l’IPI n’entre pas en matière.[^178]
+<sup>1</sup> Si l’opposition ne satisfait pas aux exigences énoncées à l’art. 73, al. 1et 2, et si les défauts ne sont pas corrigés avant l’expiration du délai d’opposition (art. 59*c* LBI), l’IPI n’entre pas en matière.[^179]
 
 <sup>2</sup> Si l’opposition remplit les conditions énoncées à l’al. 1, mais ne satisfait pas à d’autres prescriptions de la LBI ou de la présente ordonnance, l’IPI impartit un délai supplémentaire raisonnable à l’opposant pour qu’il puisse la régulariser. Il l’avise en même temps qu’il déclarera l’opposition irrecevable si ce délai reste inutilisé.
 
@@ -1085,19 +1085,19 @@ L’opposition doit être formée par écrit dans les neuf mois qui suivent la p
 
 <sup>2</sup> En cas de transfert du brevet, l’art. 33, al. 3, de la LBI s’applique par analogie.
 
-###### Art. 77 Domicile de notification des parties[^179]
+###### Art. 77 Domicile de notification des parties[^180]
 
-<sup>1</sup> L’opposant qui doit indiquer un domicile de notification en Suisse (art. 13 de la LBI) est tenu de communiquer celui-ci dans le délai d’opposition ou dans le délai supplémentaire imparti par l’IPI.[^180] L’IPI avise en même temps l’opposant qu’il déclarera l’opposition irrecevable si le délai supplémentaire reste inutilisé.
+<sup>1</sup> L’opposant qui doit indiquer un domicile de notification en Suisse (art. 13 de la LBI) est tenu de communiquer celui-ci dans le délai d’opposition ou dans le délai supplémentaire imparti par l’IPI.[^181] L’IPI avise en même temps l’opposant qu’il déclarera l’opposition irrecevable si le délai supplémentaire reste inutilisé.
 
-<sup>2</sup> Le titulaire du brevet qui doit indiquer un domicile de notification en Suisse est tenu de communiquer celui-ci dans le délai imparti par l’IPI.[^181] S’il ne satisfait pas à cette obligation, il est exclu de la procédure.
+<sup>2</sup> Le titulaire du brevet qui doit indiquer un domicile de notification en Suisse est tenu de communiquer celui-ci dans le délai imparti par l’IPI.[^182] S’il ne satisfait pas à cette obligation, il est exclu de la procédure.
 
-<sup>3</sup> *…*[^182]
+<sup>3</sup> …[^183]
 
 ###### Art. 78 Pluralité d’oppositions
 
 Lorsque plusieurs oppositions sont formées contre le même brevet, l’IPI les réunit dans une seule procédure.
 
-###### Art. 79[^183]
+###### Art. 79[^184]
 
 ###### Art. 80 Réponse à l’opposition
 
@@ -1114,7 +1114,7 @@ Le brevet ne peut pas être modifié au point:
 - a. que son objet s’étende au-delà du contenu des pièces techniques déposées initialement (art. 46*d*), ou
 - b. que son champ d’application matériel soit élargi.
 
-###### Art. 82 Echange de mémoires
+###### Art. 82 Échange de mémoires
 
 <sup>1</sup> L’IPI communique la réponse du titulaire du brevet et, le cas échéant, les modifications des pièces techniques à l’opposant. Lorsque plusieurs oppositions ont été formées, il porte aussi à sa connaissance les autres oppositions.
 
@@ -1132,7 +1132,7 @@ Le brevet ne peut pas être modifié au point:
 
 <sup>1</sup> L’IPI peut, sur requête motivée de l’une des parties ou d’office, inviter les parties à participer à une procédure orale s’il apparaît qu’elle est propre à élucider les faits.
 
-<sup>2</sup> La procédure n’est pas publique. A titre exceptionnel, l’IPI peut, sur requête motivée de l’une des parties ou d’office, prévoir une procédure publique si des intérêts publics majeurs le justifient. Un procès-verbal sommaire de la procédure est dressé.
+<sup>2</sup> La procédure n’est pas publique. À titre exceptionnel, l’IPI peut, sur requête motivée de l’une des parties ou d’office, prévoir une procédure publique si des intérêts publics majeurs le justifient. Un procès-verbal sommaire de la procédure est dressé.
 
 <sup>3</sup> Les délibérations se déroulent à huis clos.
 
@@ -1150,7 +1150,7 @@ Lorsque les pièces sont en état d’être jugées, l’IPI décide:
 
 <sup>3</sup> Si les pièces techniques modifiées pendant la procédure d’opposition répondent d’emblée à la décision de l’IPI, le demandeur est réputé approuver la version dans laquelle le brevet est maintenu.
 
-###### Art. 86[^184] Restitution de la taxe d’opposition
+###### Art. 86[^185] Restitution de la taxe d’opposition
 
 <sup>1</sup> Si l’opposition est admise, la taxe d’opposition est en général restituée à l’opposant; si l’opposition est admise partiellement, la taxe d’opposition est restituée proportionnellement.
 
@@ -1162,9 +1162,9 @@ L’IPI inscrit au registre des brevets et publie la révocation, le maintien du
 
 ###### Art. 88 Droit applicable
 
-La loi fédérale du 20 décembre 1968 sur la procédure administrative[^185] s’applique à la procédure d’opposition dans la mesure où la présente ordonnance n’en dispose pas autrement.
+La loi fédérale du 20 décembre 1968 sur la procédure administrative[^186] s’applique à la procédure d’opposition dans la mesure où la présente ordonnance n’en dispose pas autrement.
 
-# Titre 4 Dossier, registre des brevets et publications de l’IPI[^186]
+# Titre 4 Dossier, registre des brevets et publications de l’IPI[^187]
 
 ## Chapitre 1 Dossier
 
@@ -1174,41 +1174,41 @@ La loi fédérale du 20 décembre 1968 sur la procédure administrative[^185] s�
 
 <sup>2</sup> Celui qui joint aux pièces un titre probant et déclare que celui-ci divulgue des secrets de fabrication ou d’affaires peut demander qu’il soit classé à part. L’existence de tels titres est mentionnée dans le dossier.
 
-<sup>3</sup> …[^187]
+<sup>3</sup> …[^188]
 
 ###### Art. 90 Consultation des pièces
 
 <sup>1</sup>
 
-Avant la publication du fascicule de la demande ou avant la délivrance du brevet, si celle-ci intervient avant, sont autorisés à consulter le dossier:[^188]
+Avant la publication du fascicule de la demande ou avant la délivrance du brevet, si celle-ci intervient avant, sont autorisés à consulter le dossier:[^189]
 
 - a. le demandeur et son mandataire;
 - b. les personnes en mesure de prouver que le demandeur leur fait grief de violer les droits découlant de sa demande de brevet ou qu’il les met en garde contre une telle violation;
 - c. les tiers en mesure de prouver que le demandeur ou son mandataire y consent.
 
-<sup>2</sup> Ces personnes sont aussi autorisées à consulter des demandes de brevet qui ont été déclarées irrecevables ou qui ont été rejetées ou retirées.[^189]
+<sup>2</sup> Ces personnes sont aussi autorisées à consulter des demandes de brevet qui ont été déclarées irrecevables ou qui ont été rejetées ou retirées.[^190]
 
-<sup>2bis</sup> Sur requête de l’OEB, l’IPI peut lui transmettre une copie du rapport sur l’état de la technique avant la date visée à l’al. 1 (art. 58, al. 2).[^190]
+<sup>2bis</sup> Sur requête de l’OEB, l’IPI peut lui transmettre une copie du rapport sur l’état de la technique avant la date visée à l’al. 1 (art. 58, al. 2).[^191]
 
-<sup>3</sup> Après la phase visée à l’al. 1, toute personne peut consulter le dossier.[^191]
+<sup>3</sup> Après la phase visée à l’al. 1, toute personne peut consulter le dossier.[^192]
 
-<sup>4</sup> …[^192]
+<sup>4</sup> …[^193]
 
-<sup>5</sup> Si la consultation de titres probants classés à part (art. 89, al. 2) est requise, l’IPI se prononce après avoir entendu le demandeur ou le titulaire du brevet.[^193]
+<sup>5</sup> Si la consultation de titres probants classés à part (art. 89, al. 2) est requise, l’IPI se prononce après avoir entendu le demandeur ou le titulaire du brevet.[^194]
 
-<sup>6</sup> Lorsque l’intérêt public l’exige, le Département fédéral de justice et police peut autoriser l’IPI à laisser les services de l’administration fédérale consulter le dossier.[^194]
+<sup>6</sup> Lorsque l’intérêt public l’exige, le Département fédéral de justice et police peut autoriser l’IPI à laisser les services de l’administration fédérale consulter le dossier.[^195]
 
-<sup>7</sup> Sur demande, les pièces à consulter seront délivrées sous forme de copies.[^195]
+<sup>7</sup> Sur demande, les pièces à consulter seront délivrées sous forme de copies.[^196]
 
-<sup>8</sup> …[^196]
+<sup>8</sup> …[^197]
 
-###### Art. 91[^197]
+###### Art. 91[^198]
 
-###### Art. 92[^198] Conservation des documents
+###### Art. 92[^199] Conservation des documents
 
 <sup>1</sup> L’IPI conserve l’original ou la copie des documents relatifs à des brevets radiés totalement pendant cinq ans à compter de la radiation.
 
-<sup>2</sup> Il conserve l’original ou la copie des documents relatifs à des demandes de brevet déclarées irrecevables, retirées ou rejetées pendant cinq ans à compter de la déclaration d’irrecevabilité, du retrait ou du rejet, mais pendant dix ans au moins à compter de la date du dépôt.[^199]
+<sup>2</sup> Il conserve l’original ou la copie des documents relatifs à des demandes de brevet déclarées irrecevables, retirées ou rejetées pendant cinq ans à compter de la déclaration d’irrecevabilité, du retrait ou du rejet, mais pendant dix ans au moins à compter de la date du dépôt.[^200]
 
 ## Chapitre 2 Registre des brevets
 
@@ -1218,7 +1218,7 @@ Avant la publication du fascicule de la demande ou avant la délivrance du breve
 
 <sup>2</sup> Les demandes de brevet publiées y sont inscrites provisoirement. Une fois le brevet délivré, les inscriptions provisoires sont tenues pour définitives.
 
-<sup>3</sup> …[^200]
+<sup>3</sup> …[^201]
 
 ###### Art. 94 Contenu du registre
 
@@ -1227,31 +1227,31 @@ Avant la publication du fascicule de la demande ou avant la délivrance du breve
 Les brevets sont inscrits définitivement au registre avec les indications suivantes:
 
 - a. numéro du brevet;
-- b.[^201] le classement;
+- b.[^202] le classement;
 - c. titre de l’invention;
 - d. date de dépôt;
-- e.[^202] le numéro de référence de la demande de brevet;
-- f.[^203] …
+- e.[^203] le numéro de référence de la demande de brevet;
+- f.[^204] …
 - g. date de délivrance du brevet;
 - h. priorités et immunités dérivées d’expositions;
 - i. nom et prénom ou raison sociale ou de commerce, domicile ou siège et adresse du titulaire du brevet;
-- k.[^204] le nom et l’adresse du mandataire, s’il a été constitué;
+- k.[^205] le nom et l’adresse du mandataire, s’il a été constitué;
 - l. nom et domicile de l’inventeur, si celui-ci n’a pas renoncé à être mentionné;
 - m. droits concédés, de même que restrictions au droit de disposer ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée;
 - n. modifications relatives à l’existence du brevet ou au droit au brevet;
 - o. changements de domicile ou de siège social du titulaire du brevet;
-- p.[^205] changements de mandataire ou de son adresse;
-- q.[^206] les procédures d’opposition en cours.
+- p.[^206] changements de mandataire ou de son adresse;
+- q.[^207] les procédures d’opposition en cours.
 
-<sup>2</sup> Les demandes de brevet publiées sont inscrites provisoirement avec les indications correspondantes.[^207]
+<sup>2</sup> Les demandes de brevet publiées sont inscrites provisoirement avec les indications correspondantes.[^208]
 
 <sup>3</sup> L’IPI peut encore inscrire provisoirement ou définitivement d’autres indications jugées utiles.
 
-###### Art. 95[^208] Consultation et extraits du registre
+###### Art. 95[^209] Consultation et extraits du registre
 
 <sup>1</sup> Le registre des brevets peut être consulté librement.
 
-<sup>2</sup> L’IPI établit des extraits du registre des brevets.[^209]
+<sup>2</sup> L’IPI établit des extraits du registre des brevets.[^210]
 
 ## Chapitre 3 Modifications
 
@@ -1259,11 +1259,11 @@ Les brevets sont inscrits définitivement au registre avec les indications suiva
 
 ###### Art. 96 Renonciation partielle <br>a. Forme
 
-<sup>1</sup> …[^210]
+<sup>1</sup> …[^211]
 
-<sup>2</sup> La déclaration de renonciation partielle à un brevet (art. 24 de la LBI) est inconditionnelle.[^211]
+<sup>2</sup> La déclaration de renonciation partielle à un brevet (art. 24 de la LBI) est inconditionnelle.[^212]
 
-<sup>3</sup> Elle est soumise à une taxe.[^212]
+<sup>3</sup> Elle est soumise à une taxe.[^213]
 
 ###### Art. 97 b. Contenu
 
@@ -1275,7 +1275,7 @@ Les parties de la description et des dessins qui seraient incompatibles avec le 
 
 <sup>3</sup> Si la déclaration de renonciation partielle n’est pas conforme aux prescriptions, l’IPI impartit au titulaire du brevet un délai pour remédier au défaut. Lorsque le défaut n’a été que partiellement corrigé, l’IPI peut, s’il le juge utile, faire d’autres notifications.
 
-<sup>4</sup> …[^213]
+<sup>4</sup> …[^214]
 
 ###### Art. 98 c. Enregistrement et publication
 
@@ -1285,7 +1285,7 @@ Les parties de la description et des dessins qui seraient incompatibles avec le 
 
 <sup>3</sup> Simultanément, l’IPI impartit au titulaire du brevet un délai de trois mois pour requérir la constitution de nouveaux brevets (art. 25 de la LBI).
 
-###### Art. 98a[^214] d. Limitation de la renonciation partielle
+###### Art. 98a[^215] d. Limitation de la renonciation partielle
 
 Une requête sollicitant une renonciation partielle est irrecevable aussi longtemps qu’une opposition au brevet peut être formée et qu’une décision exécutoire n’a pas été rendue au sujet de l’opposition.
 
@@ -1301,7 +1301,7 @@ Les dispositions régissant les demandes de brevet s’appliquent à la requête
 
 <sup>1</sup> Pour chaque nouveau brevet à constituer selon l’art. 100, une nouvelle revendication au moins sera formulée dans les limites des revendications éliminées du brevet initial et compte tenu de l’art. 24 de la LBI.
 
-<sup>2</sup> …[^215]
+<sup>2</sup> …[^216]
 
 ###### Art. 102 c. Description
 
@@ -1319,21 +1319,21 @@ Les parties de la description et des dessins figurant dans le fascicule du breve
 
 <sup>2</sup> Si le juge a ordonné la cession d’un brevet en éliminant certaines revendications (art. 30 de la LBI), le titulaire du brevet qui succombe pourra, au moyen des revendications éliminées, requérir la constitution d’un ou de plusieurs nouveaux brevets (art. 100 à 102).
 
-<sup>3</sup> Une fois en possession du jugement définitif de cession, l’IPI impartit au demandeur ou au titulaire du brevet qui a succombé un délai pour présenter de nouvelles demandes de brevet ou une requête en constitution de nouveaux brevets.[^216]
+<sup>3</sup> Une fois en possession du jugement définitif de cession, l’IPI impartit au demandeur ou au titulaire du brevet qui a succombé un délai pour présenter de nouvelles demandes de brevet ou une requête en constitution de nouveaux brevets.[^217]
 
 ###### Art. 104 Mention dans le dossier
 
 <sup>1</sup>
 
-Avant la délivrance d’un brevet, sont mentionnés dans le dossier:[^217]
+Avant la délivrance d’un brevet, sont mentionnés dans le dossier:[^218]
 
 - a. les changements de demandeur;
 - b. les changements de raison sociale ou de commerce;
-- c.[^218] les autres modifications, telles que les changements de domicile de notification en Suisse ou de mandataire, la concession de droits et les restrictions au droit de disposer ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée.
+- c.[^219] les autres modifications, telles que les changements de domicile de notification en Suisse ou de mandataire, la concession de droits et les restrictions au droit de disposer ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée.
 
-<sup>2</sup> L’art. 105, al. 2 à 4, s’applique par analogie.[^219]
+<sup>2</sup> L’art. 105, al. 2 à 4, s’applique par analogie.[^220]
 
-<sup>3</sup> L’acquéreur d’une demande de brevet reprend celle-ci en l’état où elle se trouve au moment où le titre probant parvient à l’IPI.[^220]
+<sup>3</sup> L’acquéreur d’une demande de brevet reprend celle-ci en l’état où elle se trouve au moment où le titre probant parvient à l’IPI.[^221]
 
 ###### Art. 105 Inscription provisoire ou définitive au registre des brevets
 
@@ -1341,24 +1341,24 @@ Avant la délivrance d’un brevet, sont mentionnés dans le dossier:[^217]
 
 Sont inscrits provisoirement ou définitivement dans le registre des brevets:
 
-- a.[^221] …
+- a.[^222] …
 - b. les modifications concernant le droit au brevet;
 - c. les changements de raison sociale ou de commerce;
 - d. les autres modifications, telles que le changement de mandataire, la concession de droits et les restrictions au droit de disposer ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée.
 
-<sup>1bis</sup> Il incombe au titulaire du brevet ou au preneur de licence de présenter la requête d’inscription d’une licence.[^222]
+<sup>1bis</sup> Il incombe au titulaire du brevet ou au preneur de licence de présenter la requête d’inscription d’une licence.[^223]
 
-<sup>2</sup> Toutes les modifications doivent être attestées au moyen d’une déclaration écrite du titulaire ou du demandeur précédent ou au moyen d’un autre titre probant; les art. 106 et 107 sont réservés. Les titres probants font partie du dossier.[^223]
+<sup>2</sup> Toutes les modifications doivent être attestées au moyen d’une déclaration écrite du titulaire ou du demandeur précédent ou au moyen d’un autre titre probant; les art. 106 et 107 sont réservés. Les titres probants font partie du dossier.[^224]
 
-<sup>2bis</sup> …[^224]
+<sup>2bis</sup> …[^225]
 
 <sup>3</sup> Tant qu’une licence exclusive est provisoirement ou définitivement inscrite au registre, aucune autre licence incompatible avec elle ne sera provisoirement ou définitivement inscrite pour le même brevet.
 
-<sup>4</sup> Une sous-licence est inscrite provisoirement ou définitivement lorsqu’elle est attestée par une déclaration écrite du licencié provisoirement ou définitivement inscrit, ou par un autre titre probant suffisant. Au surplus, le droit de licencié de concéder des sous-licences doit être établi.[^225]
+<sup>4</sup> Une sous-licence est inscrite provisoirement ou définitivement lorsqu’elle est attestée par une déclaration écrite du licencié provisoirement ou définitivement inscrit, ou par un autre titre probant suffisant. Au surplus, le droit de licencié de concéder des sous-licences doit être établi.[^226]
 
-<sup>5 et <sup>6</sup></sup> …[^226]
+<sup>5 et <sup>6</sup></sup> …[^227]
 
-###### Art. 106[^227] Radiation de droits de tiers
+###### Art. 106[^228] Radiation de droits de tiers
 
 Sur requête du demandeur ou du titulaire du brevet, l’IPI radie le droit en faveur d’un tiers mentionné dans le dossier ou inscrit provisoirement ou définitivement au registre des brevets si une déclaration expresse de renonciation du tiers ou un autre document jugé équivalent est présenté.
 
@@ -1368,35 +1368,35 @@ Sur requête du demandeur ou du titulaire du brevet, l’IPI radie le droit en f
 
 <sup>2</sup> Pour l’IPI, la désignation d’un nouveau mandataire tient lieu de révocation de la procuration en faveur du précédent.
 
-<sup>3</sup> …[^228]
+<sup>3</sup> …[^229]
 
-###### Art. 107a[^229] Rectifications
+###### Art. 107a[^230] Rectifications
 
-<sup>1</sup> A la demande du titulaire du brevet, les inscriptions erronées sont rectifiées sans délai.
+<sup>1</sup> À la demande du titulaire du brevet, les inscriptions erronées sont rectifiées sans délai.
 
 <sup>2</sup> S’il commet une erreur par inadvertance, l’IPI rectifie l’inscription d’office.
 
-## Chapitre 4 Publications de l’IPI[^230]
+## Chapitre 4 Publications de l’IPI[^231]
 
-###### Art. 108[^231] Organe de publication
+###### Art. 108[^232] Organe de publication
 
 <sup>1</sup> L’IPI détermine l’organe de publication.
 
 <sup>2</sup> Sur demande et contre indemnisation des frais, l’IPI établit des copies sur papier de données publiées exclusivement sous forme électronique.
 
-###### Art. 109[^232] Fascicule du brevet
+###### Art. 109[^233] Fascicule du brevet
 
 Le fascicule du brevet est publié le jour de la délivrance du brevet.
 
-# Titre 5 Restrictions aux droits découlant du brevet[^233]
+# Titre 5 Restrictions aux droits découlant du brevet[^234]
 
-## Chapitre 1 Privilège de l’agriculteur[^234]
+## Chapitre 1 Privilège de l’agriculteur[^235]
 
-###### Art. 110[^235] Liste des espèces végétales
+###### Art. 110[^236] Liste des espèces végétales
 
-Les espèces végétales auxquelles s’applique le privilège de l’agriculteur correspondent à celles de l’annexe 1 de l’ordonnance du 25 juin 2008 sur la protection des variétés[^236].
+Les espèces végétales auxquelles s’applique le privilège de l’agriculteur correspondent à celles de l’annexe 1 de l’ordonnance du 25 juin 2008 sur la protection des variétés[^237].
 
-## Chapitre 2 Licences obligatoires pour l’exportation de produits pharmaceutiques[^237]
+## Chapitre 2 Licences obligatoires pour l’exportation de produits pharmaceutiques[^238]
 
 ###### Art. 111 Teneur de l’action en justice
 
@@ -1405,7 +1405,7 @@ Les espèces végétales auxquelles s’applique le privilège de l’agriculteu
 Lorsque le pays bénéficiaire est membre de l’Organisation mondiale du commerce (OMC), la partie demanderesse doit joindre à l’action en délivrance d’une licence obligatoire pour l’exportation de produits pharmaceutiques la notification au Conseil sur les aspects des droits de propriété intellectuelle qui touchent au commerce (Conseil des ADPIC) dans laquelle le pays bénéficiaire:
 
 - a. définit la quantité du produit pharmaceutique nécessaire pour couvrir ses besoins;
-- b. déclare n’avoir aucune capacité de fabrication ou avoir une capacité insuffisante, à moins qu’il ne s’agisse d’un des pays les moins avancés selon la liste de l’Organisation des Nations Unies (ONU); et
+- b. déclare n’avoir aucune capacité de fabrication ou avoir une capacité insuffisante, à moins qu’il ne s’agisse d’un des pays les moins avancés selon la liste de l’Organisation des Nations Unies (ONU), et
 - c. déclare avoir délivré une licence obligatoire pour l’importation du produit pharmaceutique visé, dans la mesure où ce dernier est breveté sur son territoire.
 
 <sup>2</sup> Si le pays bénéficiaire n’est pas membre de l’OMC, la partie demanderesse doit présenter une déclaration à l’IPI qui a valeur d’une notification au sens de l’al. 1.
@@ -1455,17 +1455,17 @@ Si le pays bénéficiaire est membre de l’OMC, l’IPI communique au Conseil d
 
 <sup>3</sup> Les tribunaux communiquent à l’IPI les renseignements nécessaires pour qu’il puisse s’acquitter de son obligation d’informer et de notifier.
 
-# Titre 6[^238] Intervention de l’Administration des douanes
+# Titre 6[^239] Intervention de l’Office fédéral de la douane et de la sécurité des frontières
 
 ###### Art. 112 Domaine d’application
 
-L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le territoire douanier et de sortie dudit territoire de marchandises portant atteinte à un brevet valable en Suisse.
+L’OFDF est habilité à intervenir en cas d’introduction sur le territoire douanier et de sortie dudit territoire de marchandises portant atteinte à un brevet valable en Suisse.
 
 ###### Art. 112a Demande d’intervention
 
 <sup>1</sup> Le titulaire du brevet ou le preneur de licence ayant qualité pour agir (requérant) doit présenter la demande d’intervention à la Direction générale des douanes.
 
-<sup>1bis</sup> La Direction générale des douanes rend sa décision sur la demande au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^239]
+<sup>1bis</sup> La Direction générale des douanes rend sa décision sur la demande au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^240]
 
 <sup>2</sup> La demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité plus courte. Elle peut être renouvelée.
 
@@ -1477,29 +1477,29 @@ L’Administration des douanes est habilitée à intervenir en cas d’introduct
 
 <sup>3</sup> S’il s’avère, avant l’échéance du délai prévu à l’art. 86*c*, al. 2 ou 3, de la LBI, que le requérant ne pourra pas obtenir des mesures provisionnelles, le bureau de douane restitue les marchandises sans délai.
 
-###### Art. 112c Echantillons
+###### Art. 112c Échantillons
 
-<sup>1</sup> Le requérant peut présenter une demande pour solliciter la remise ou l’envoi d’échantillons à des fins d’examen ou l’inspection des marchandises retenues. Au lieu d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdites marchandises si elles lui permettent d’effectuer cet examen.
+<sup>1</sup> Le requérant peut présenter une demande pour solliciter la remise ou l’envoi d’échantillons à des fins d’examen ou l’inspection des marchandises retenues. Au lieu d’échantillons, l’OFDF peut aussi lui remettre des photographies desdites marchandises si elles lui permettent d’effectuer cet examen.
 
 <sup>2</sup> Le requérant peut présenter cette demande à la Direction générale des douanes en même temps que la demande d’intervention ou, pendant la rétention des marchandises, directement au bureau de douane qui retient les marchandises.
 
 ###### Art. 112d Protection des secrets de fabrication et d’affaires
 
-<sup>1</sup> L’Administration des douanes informe le déclarant, le possesseur ou le propriétaire des marchandises de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Elle lui impartit un délai raisonnable pour présenter cette demande.
+<sup>1</sup> L’OFDF informe le déclarant, le possesseur ou le propriétaire des marchandises de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Il lui impartit un délai raisonnable pour présenter cette demande.
 
-<sup>2</sup> Si l’Administration des douanes autorise le requérant à inspecter les marchandises retenues, elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
+<sup>2</sup> Si l’OFDF autorise le requérant à inspecter les marchandises retenues, il tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
 
 ###### Art. 112e Conservation des moyens de preuve en cas de destruction des marchandises
 
-<sup>1</sup> L’Administration des douanes conserve les échantillons prélevés durant un an à compter de la communication adressée au déclarant, au possesseur ou au propriétaire conformément à l’art. 86*c*, al. 1, de la LBI. Après expiration de ce délai, elle invite le déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’Administration des douanes détruit les échantillons.
+<sup>1</sup> L’OFDF conserve les échantillons prélevés durant un an à compter de la communication adressée au déclarant, au possesseur ou au propriétaire conformément à l’art. 86*c*, al. 1, de la LBI. Après expiration de ce délai, il invite le déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’OFDF détruit les échantillons.
 
-<sup>2</sup> Au lieu de prélever des échantillons, l’Administration des douanes peut faire des photographies des marchandises détruites pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
+<sup>2</sup> Au lieu de prélever des échantillons, l’OFDF peut faire des photographies des marchandises détruites pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
 
-###### Art. 112f Emoluments
+###### Art. 112f Émoluments
 
-Les émoluments perçus pour l’intervention de l’Administration des douanes sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^240].
+Les émoluments perçus pour l’intervention de l’OFDF sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières[^241].
 
-###### Art. 113[^241]
+###### Art. 113[^242]
 
 # Titre 7 Demandes de brevet européen et brevets européens
 
@@ -1515,43 +1515,43 @@ Les émoluments perçus pour l’intervention de l’Administration des douanes 
 
 <sup>2</sup> L’IPI mentionne sur les pièces de la demande le jour où elles lui sont parvenues.
 
-<sup>3</sup> Les taxes perçues en vertu de la convention du 5 octobre 1973 sur le brevet européen[^242] doivent être payées directement à l’Office européen des brevets.
+<sup>3</sup> Les taxes perçues en vertu de la convention du 5 octobre 1973 sur le brevet européen[^243] doivent être payées directement à l’Office européen des brevets.
 
-###### Art. 116[^243]
+###### Art. 116[^244]
 
 ###### Art. 117 Registre et dossier
 
 <sup>1</sup>
 
-Dans le registre suisse des brevets européens (art. 117 de la LBI) sont inscrites:[^244]
+Dans le registre suisse des brevets européens (art. 117 de la LBI) sont inscrites:[^245]
 
 - a. les indications mentionnées dans le registre européen des brevets lors de la délivrance;
-- b.[^245] les indications mentionnées dans le registre européen des brevets au sujet de la procédure d’opposition, de limitation ou de révocation;
+- b.[^246] les indications mentionnées dans le registre européen des brevets au sujet de la procédure d’opposition, de limitation ou de révocation;
 - c. en sus, les indications prévues pour les brevets suisses.
 
-<sup>2</sup> L’IPI inscrit les indications dans la langue de la procédure utilisée par l’Office européen des brevets; si cette langue est l’anglais, l’inscription se fait en allemand, le titulaire du brevet pouvant toutefois demander à tout moment que l’inscription soit faite en français.[^246]
+<sup>2</sup> L’IPI inscrit les indications dans la langue de la procédure utilisée par l’Office européen des brevets; si cette langue est l’anglais, l’inscription se fait en allemand, le titulaire du brevet pouvant toutefois demander à tout moment que l’inscription soit faite en français.[^247]
 
 <sup>3</sup> La langue adoptée selon l’al. 2 devient la langue dans laquelle se déroulera la procédure (art. 4).
 
 <sup>4</sup> L’IPI tient un dossier de chaque brevet européen.
 
-###### Art. 117a[^247] Signe du brevet
+###### Art. 117a[^248] Signe du brevet
 
 Pour les brevets européens produisant effet en Suisse, le signe du brevet (art. 11 de la LBI) se compose de l’indication «EP/CH» suivie du numéro du brevet.
 
-###### Art. 118[^248] Transformation
+###### Art. 118[^249] Transformation
 
 <sup>1</sup>
 
-Lorsqu’une demande de brevet européen est transformée en demande de brevet suisse, l’IPI impartit un délai de deux mois au demandeur pour:[^249]
+Lorsqu’une demande de brevet européen est transformée en demande de brevet suisse, l’IPI impartit un délai de deux mois au demandeur pour:[^250]
 
 - a. payer la taxe de dépôt (art. 17*a*, al. 1, let. a);
 - b. produire la traduction (art. 123 de la LBI);
-- c.[^250] indiquer un domicile de notification en Suisse (art. 13 de la LBI).
+- c.[^251] indiquer un domicile de notification en Suisse (art. 13 de la LBI).
 
 <sup>2</sup> Les annuités déjà échues sont payables dans les six mois qui suivent l’invitation de l’IPI; une surtaxe est perçue lorsque le paiement intervient durant les trois derniers mois.
 
-###### Art. 118a[^251] Annuités
+###### Art. 118a[^252] Annuités
 
 Le brevet européen donne lieu chaque année au paiement par avance d’annuités perçues par l’IPI; le premier paiement est dû pour l’année qui suit celle au cours de laquelle la délivrance du brevet européen a été mentionnée dans le Bulletin européen des brevets, mais au plus tôt dès le début de la quatrième année qui suit le dépôt de la demande.
 
@@ -1561,13 +1561,13 @@ Le brevet européen donne lieu chaque année au paiement par avance d’annuité
 
 ###### Art. 119
 
-<sup>1</sup> Le présent titre s’applique aux demandes internationales de brevet pour lesquelles l’IPI agit en tant qu’office récepteur, office désigné ou office élu.[^252]
+<sup>1</sup> Le présent titre s’applique aux demandes internationales de brevet pour lesquelles l’IPI agit en tant qu’office récepteur, office désigné ou office élu.[^253]
 
 <sup>2</sup> Les autres dispositions de la présente ordonnance sont également applicables, à moins que l’art. 131 de la LBI ou le présent titre n’en disposent autrement.
 
 ## Chapitre 2 L’IPI en tant qu’office récepteur
 
-###### Art. 120[^253] Dépôt de la demande internationale
+###### Art. 120[^254] Dépôt de la demande internationale
 
 <sup>1</sup> La demande internationale déposée auprès de l’IPI doit être rédigée en langue française, allemande ou anglaise.
 
@@ -1575,33 +1575,33 @@ Le brevet européen donne lieu chaque année au paiement par avance d’annuité
 
 ###### Art. 121 Taxe de transmission et taxe de recherche
 
-<sup>1</sup> La taxe de transmission (art. 133, al. 2, de la LBI) doit être payée à l’IPI dans le mois qui suit la réception de la demande internationale.[^254]
+<sup>1</sup> La taxe de transmission (art. 133, al. 2, de la LBI) doit être payée à l’IPI dans le mois qui suit la réception de la demande internationale.[^255]
 
-<sup>2</sup> L’al. 1 s’applique par analogie à la taxe de recherche, dont le montant est fixé d’après l’accord conclu avec l’administration chargée de la recherche internationale, compétente pour la Suisse. L’IPI publie dans l’organe de publication le montant de la taxe de recherche fixé par l’autorité internationale.[^255]
+<sup>2</sup> L’al. 1 s’applique par analogie à la taxe de recherche, dont le montant est fixé d’après l’accord conclu avec l’administration chargée de la recherche internationale, compétente pour la Suisse. L’IPI publie dans l’organe de publication le montant de la taxe de recherche fixé par l’autorité internationale.[^256]
 
-###### Art. 122[^256] Autres taxes
+###### Art. 122[^257] Autres taxes
 
-<sup>1</sup> Le paiement des autres taxes se fonde sur le règlement d’exécution du 19 juin 1970 du Traité de coopération en matière de brevets (règlement d’exécution du Traité de coopération)[^257].
+<sup>1</sup> Le paiement des autres taxes se fonde sur le règlement d’exécution du 19 juin 1970 du Traité de coopération en matière de brevets (règlement d’exécution du Traité de coopération)[^258].
 
 <sup>2</sup> Les montants des taxes figurent au barème des taxes du règlement d’exécution du Traité de coopération.
 
-###### Art. 122a[^258]
+###### Art. 122a[^259]
 
-###### Art. 122b[^259] Restauration du droit de priorité
+###### Art. 122b[^260] Restauration du droit de priorité
 
-<sup>1</sup> Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la règle 26<sup>bis</sup>.3 du règlement d’exécution du traité de coopération[^260], si le demandeur n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
+<sup>1</sup> Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la règle 26<sup>bis</sup>.3 du règlement d’exécution du traité de coopération[^261], si le demandeur n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
 
 <sup>2</sup> La décision de l’IPI est définitive.
 
 ## Chapitre 3 L’IPI en tant qu’office désigné
 
-###### Art. 123[^261] Protection provisoire
+###### Art. 123[^262] Protection provisoire
 
 <sup>1</sup>
 
 Lorsque la demande internationale n’a pas été publiée dans une langue officielle suisse, le lésé peut se prévaloir uniquement du dommage qu’il a subi depuis le jour où le demandeur:
 
-- a. a remis au défendeur une traduction des revendications dans une langue officielle suisse; ou
+- a. a remis au défendeur une traduction des revendications dans une langue officielle suisse, ou
 - b. l’a rendu accessible au public par le biais de l’IPI.
 
 <sup>2</sup> Toute personne qui remet à l’IPI une traduction des revendications d’une demande internationale publiée doit indiquer le numéro de cette demande.
@@ -1612,7 +1612,7 @@ Lorsque la demande internationale n’a pas été publiée dans une langue offic
 
 <sup>5</sup> Si la traduction est rectifiée, les al. 1 à 4 s’appliquent par analogie.
 
-###### Art. 124[^262] Conditions pour l’ouverture de la phase nationale
+###### Art. 124[^263] Conditions pour l’ouverture de la phase nationale
 
 <sup>1</sup>
 
@@ -1625,21 +1625,21 @@ Dans les 30 mois à compter de la date de dépôt ou de priorité, le demandeur 
 
 <sup>2</sup> Si le demandeur n’a pas rempli les conditions énoncées à l’al. 1, la demande internationale est réputée retirée pour la Suisse.
 
-<sup>3</sup> Lorsque le demandeur n’a ni son domicile ni son siège en Suisse, il doit indiquer un domicile de notification en Suisse (art. 13 LBI) dans le délai prévu à l’al. 1. S’il n’a pas indiqué de domicile de notification dans ce délai, l’IPI lui impartit un délai de deux mois pour le faire. En cas d’inobservation de ce délai, il déclare la demande irrecevable.[^263]
+<sup>3</sup> Lorsque le demandeur n’a ni son domicile ni son siège en Suisse, il doit indiquer un domicile de notification en Suisse (art. 13 LBI) dans le délai prévu à l’al. 1. S’il n’a pas indiqué de domicile de notification dans ce délai, l’IPI lui impartit un délai de deux mois pour le faire. En cas d’inobservation de ce délai, il déclare la demande irrecevable.[^264]
 
 <sup>4</sup> Si le document de priorité n’est pas présenté à l’IPI récepteur ou au Bureau international dans les seize mois suivant la date de priorité, le droit de priorité s’éteint.
 
 <sup>5</sup> L’art. 52, al. 1, s’applique par analogie lorsque le document de priorité n’est pas rédigé dans une langue officielle suisse ou en anglais.
 
-###### Art. 125[^264] Restauration du droit de priorité
+###### Art. 125[^265] Restauration du droit de priorité
 
-Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la règle 49<sup>ter</sup>.2 du règlement d’exécution du traité de coopération[^265], si le demandeur n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
+Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la règle 49<sup>ter</sup>.2 du règlement d’exécution du traité de coopération[^266], si le demandeur n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
 
-## Chapitre 4[^266] L’IPI en tant qu’office élu[^267]
+## Chapitre 4[^267] L’IPI en tant qu’office élu[^268]
 
 ###### Art. 125a Traduction des annexes du rapport d’examen préliminaire international
 
-<sup>1</sup> Dans les cas où une traduction doit être produite en vertu de l’art. 138, let. d, de la LBI, les annexes du rapport d’examen préliminaire international doivent être traduites dans la même langue officielle suisse que celle de la demande de brevet internationale dans les 30 mois suivant la date de dépôt ou de priorité.[^268]
+<sup>1</sup> Dans les cas où une traduction doit être produite en vertu de l’art. 138, let. d, de la LBI, les annexes du rapport d’examen préliminaire international doivent être traduites dans la même langue officielle suisse que celle de la demande de brevet internationale dans les 30 mois suivant la date de dépôt ou de priorité.[^269]
 
 <sup>2</sup> Si le délai fixé à l’al. 1 n’est pas observé, l’IPI impartit au demandeur un délai supplémentaire de deux mois. Si ce délai supplémentaire n’est pas observé, l’IPI déclare la demande irrecevable.
 
@@ -1649,35 +1649,35 @@ Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformém
 
 <sup>2</sup> Dès que la demande internationale est entrée en phase nationale, le dossier peut être consulté librement.
 
-###### Art. 125c[^269] Restauration du droit de priorité
+###### Art. 125c[^270] Restauration du droit de priorité
 
-Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la règle 49<sup>ter</sup>.2 du règlement d’exécution du traité de coopération[^270], si le demandeur n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
+Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la règle 49<sup>ter</sup>.2 du règlement d’exécution du traité de coopération[^271], si le demandeur n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
 
 # Titre 9 Recherches de type international
 
 ###### Art. 126 Conditions
 
-<sup>1</sup> Une recherche de type international au sens de l’art. 15, al. 5, PCT[^271] peut être requise pour une première demande de brevet suisse.[^272]
+<sup>1</sup> Une recherche de type international au sens de l’art. 15, al. 5, PCT[^272] peut être requise pour une première demande de brevet suisse.[^273]
 
-<sup>2</sup> La requête doit être présentée à l’IPI dans les six mois qui suivent la date de dépôt. La taxe pour une recherche de type international doit être payée en même temps. Le montant de la taxe est fixé par l’administration chargée de la recherche internationale compétente pour la Suisse, à moins que l’OTa-IPI n’en dispose autrement.[^273]
+<sup>2</sup> La requête doit être présentée à l’IPI dans les six mois qui suivent la date de dépôt. La taxe pour une recherche de type international doit être payée en même temps. Le montant de la taxe est fixé par l’administration chargée de la recherche internationale compétente pour la Suisse, à moins que l’OTa-IPI n’en dispose autrement.[^274]
 
 <sup>3</sup> Si la langue dans laquelle est rédigée la demande de brevet n’est pas une langue de travail de l’administration chargée de la recherche internationale, compétente pour la Suisse, une traduction dans une langue de travail doit être présentée simultanément.
 
 <sup>4</sup> L’IPI n’examine pas si la demande de brevet et la traduction satisfont aux autres conditions fixées dans le traité de coopération, notamment aux prescriptions de forme valables pour les demandes internationales.
 
-<sup>5</sup> La recherche de type international est effectuée sur la base des pièces techniques, modifiées le cas échéant au terme de l’examen lors du dépôt et de l’examen quant à la forme (art. 46 à 50).[^274]
+<sup>5</sup> La recherche de type international est effectuée sur la base des pièces techniques, modifiées le cas échéant au terme de l’examen lors du dépôt et de l’examen quant à la forme (art. 46 à 50).[^275]
 
-<sup>6</sup> La recherche de type international est effectuée sur requête sur la base des pièces techniques produites en anglais, si les pièces techniques remplissent les autres exigences énoncées aux art. 46 à 50.[^275]
+<sup>6</sup> La recherche de type international est effectuée sur requête sur la base des pièces techniques produites en anglais, si les pièces techniques remplissent les autres exigences énoncées aux art. 46 à 50.[^276]
 
-###### Art. 127[^276] Procédure
+###### Art. 127[^277] Procédure
 
 <sup>1</sup> Si les conditions énoncées à l’art. 126 sont remplies, l’IPI transmet les documents requis à l’administration chargée de la recherche internationale.
 
 <sup>2</sup> L’IPI adresse au demandeur le rapport de recherche avec une copie des documents qui y sont mentionnés; une copie est versée au dossier de la demande de brevet.
 
-# Titre 10[^277] Certificats complémentaires de protection pour les médicaments [^278]
+# Titre 10[^278] Certificats complémentaires de protection pour les médicaments [^279]
 
-## Chapitre 1[^279] Champ d’application
+## Chapitre 1[^280] Champ d’application
 
 ###### Art. 127a
 
@@ -1687,9 +1687,9 @@ Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformém
 
 <sup>3</sup> Les autres dispositions de la présente ordonnance sont applicables à moins que le titre septième LBI ou le présent titre n’en disposent autrement.
 
-## Chapitre 2 <br>Demande de délivrance du certificat ou de prolongation de sa durée de protection[^280]
+## Chapitre 2 <br>Demande de délivrance du certificat ou de prolongation de sa durée de protection[^281]
 
-###### Art. 127b[^281] Contenu de la demande et taxe
+###### Art. 127b[^282] Contenu de la demande et taxe
 
 <sup>1</sup>
 
@@ -1706,7 +1706,7 @@ La demande de prolongation de la durée de protection du certificat doit conteni
 - a. la requête correspondante;
 - b. la preuve de la date à laquelle la demande d’autorisation de mise sur le marché en Suisse du médicament contenant le produit, y compris le plan d’investigation pédiatrique relatif à ce dernier (art. 140*n*, al. 1, let. a, LBI), a été déposée pour la Suisse;
 - c. l’attestation de l’Institut suisse des produits thérapeutiques selon l’art. 140*n*, al. 1, let. a, LBI;
-- d.[^282] la preuve de la date à laquelle la demande selon l’art. 140*n,*al. 1, let. b, LBI a été déposée ou une déclaration indiquant qu’aucune demande correspondante antérieure à la demande suisse n’a été déposée.
+- d.[^283] la preuve de la date à laquelle la demande selon l’art. 140*n,*al. 1, let. b, LBI a été déposée ou une déclaration indiquant qu’aucune demande correspondante antérieure à la demande suisse n’a été déposée.
 
 <sup>3</sup> La taxe de dépôt pour le certificat et la taxe pour la prolongation de la durée de protection du certificat doivent être payées dans le délai fixé par l’IPI.
 
@@ -1716,23 +1716,23 @@ La demande de prolongation de la durée de protection du certificat doit conteni
 
 La requête en délivrance du certificat doit contenir les indications suivantes:
 
-- a.[^283] le nom ou la raison sociale du demandeur ainsi que son adresse et, le cas échéant, son domicile de notification en Suisse;
-- b.[^284] lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi que, le cas échéant, son domicile de notification en Suisse;
+- a.[^284] le nom ou la raison sociale du demandeur ainsi que son adresse et, le cas échéant, son domicile de notification en Suisse;
+- b.[^285] lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi que, le cas échéant, son domicile de notification en Suisse;
 - c. le numéro du brevet sur lequel se fonde la demande (brevet de base);
 - d. le titre de l’invention protégée par le brevet de base;
-- e.[^285] la date de l’autorisation selon l’art. 127*b*, al. 1, let. b;
-- f.[^286] la désignation du produit couvert par l’autorisation de mise sur le marché du médicament en Suisse ainsi que son numéro d’autorisation.
-- g.[^287] …
+- e.[^286] la date de l’autorisation selon l’art. 127*b*, al. 1, let. b;
+- f.[^287] la désignation du produit couvert par l’autorisation de mise sur le marché du médicament en Suisse ainsi que son numéro d’autorisation.
+- g.[^288] …
 
 <sup>2</sup>
 
 La requête en prolongation de la durée de protection du certificat doit contenir en outre les indications suivantes:
 
 - a. la date de la demande d’autorisation de mise sur le marché en Suisse du médicament contenant le produit, y compris le plan d’investigation pédiatrique relatif à ce dernier (art. 140*n*, al. 1, let. a, LBI);
-- b.[^288] la date de l’éventuelle demande selon l’art. 140*n*, al. 1, let. b, LBI et l’autorité compétente;
-- c. si la demande de prolongation de la durée de protection du certificat n’est pas déposée en même temps que la demande de certificat: le numéro de la demande de certificat ou du certificat délivré et les indications visées à l’al. 1, let. a et b.[^289]
+- b.[^289] la date de l’éventuelle demande selon l’art. 140*n*, al. 1, let. b, LBI et l’autorité compétente;
+- c. si la demande de prolongation de la durée de protection du certificat n’est pas déposée en même temps que la demande de certificat: le numéro de la demande de certificat ou du certificat délivré et les indications visées à l’al. 1, let. a et b.[^290]
 
-###### Art. 127d[^290] Publication d’indications sur les demandes
+###### Art. 127d[^291] Publication d’indications sur les demandes
 
 <sup>1</sup>
 
@@ -1753,21 +1753,21 @@ Pour les demandes de prolongation de la durée de protection du certificat, les 
 
 - a. la date de dépôt de la demande;
 - b. la date de la demande d’autorisation de mise sur le marché en Suisse du médicament contenant le produit, y compris le plan d’investigation pédiatrique relatif à ce dernier (art. 140*n*, al. 1, let. a, LBI);
-- c.[^291] la date de l’éventuelle demande selon l’art. 140*n*, al. 1, let. b, LBI et l’autorité compétente.
+- c.[^292] la date de l’éventuelle demande selon l’art. 140*n*, al. 1, let. b, LBI et l’autorité compétente.
 
 <sup>3</sup> La publication a lieu après la conclusion de l’examen selon l’art. 127*e*.
 
-## Chapitre 3 <br>Examen de la demande de délivrance du certificat ou de la demande de prolongation de sa durée de protection[^292]
+## Chapitre 3 <br>Examen de la demande de délivrance du certificat ou de la demande de prolongation de sa durée de protection[^293]
 
 ###### Art. 127e Examen lors du dépôt de la demande
 
 <sup>1</sup> Lorsqu’il reçoit la demande, l’IPI examine si elle a été déposée dans le délai requis et si elle remplit les conditions fixées aux art. 127*b* et 127*c*.
 
-<sup>2</sup> Si la demande ne remplit pas les conditions, l’IPI impartit au demandeur un délai de deux mois pour la compléter.[^293]
+<sup>2</sup> Si la demande ne remplit pas les conditions, l’IPI impartit au demandeur un délai de deux mois pour la compléter.[^294]
 
 <sup>3</sup> Si ce délai n’est pas observé, l’IPI déclare la demande irrecevable.
 
-###### Art. 127f[^294] Examen des conditions de délivrance du certificat ou de prolongationde sa durée de protection
+###### Art. 127f[^295] Examen des conditions de délivrance du certificat ou de prolongationde sa durée de protection
 
 <sup>1</sup> L’IPI examine si les conditions requises pour la délivrance du certificat selon les art. 140*b* et 140*c*, al. 2 et 3, LBI sont remplies.
 
@@ -1775,7 +1775,7 @@ Pour les demandes de prolongation de la durée de protection du certificat, les 
 
 <sup>3</sup> Si les conditions visées à l’al. 1 ou 2 ne sont pas remplies, l’IPI rejette la demande.
 
-## Chapitre 4[^295] <br>Délivrance du certificat ou prolongation de sa durée de protection
+## Chapitre 4[^296] <br>Délivrance du certificat ou prolongation de sa durée de protection
 
 ###### Art. 127g
 
@@ -1795,7 +1795,7 @@ Les indications suivantes sont publiées:
 - h. la désignation du produit couvert par l’autorisation de mise sur le marché du médicament en Suisse ainsi que son numéro d’autorisation;
 - i. la date d’expiration de la durée de protection du certificat.
 
-<sup>3</sup> LIPI prolonge la durée de protection du certificat en l’inscrivant au registre des brevets.[^296]
+<sup>3</sup> LIPI prolonge la durée de protection du certificat en l’inscrivant au registre des brevets.[^297]
 
 <sup>4</sup>
 
@@ -1804,9 +1804,9 @@ Les indications suivantes sont publiées en plus des indications selon l’al. 2
 - a. la date de dépôt de la demande de prolongation de la durée de protection;
 - b. la date d’expiration de la prolongation de la durée de la protection du certificat;
 - c. la date de la demande d’autorisation de mise sur le marché en Suisse du médicament contenant le produit, y compris le plan d’investigation pédiatrique relatif à ce dernier (art. 140*n*, al. 1, let. a, LBI);
-- d.[^297] la date de l’éventuelle demande selon l’art. 140*n*, al. 1, let. b, LBI et l’autorité compétente.[^298]
+- d.[^298] la date de l’éventuelle demande selon l’art. 140*n*, al. 1, let. b, LBI et l’autorité compétente.[^299]
 
-## Chapitre 5[^299] Publication
+## Chapitre 5[^300] Publication
 
 ###### Art. 127h
 
@@ -1818,7 +1818,7 @@ Si la demande de délivrance du certificat ou la demande de prolongation de sa d
 
 <sup>1</sup> Le dossier concernant le certificat est annexé au dossier du brevet de base.
 
-<sup>2</sup> Il peut être consulté librement.[^300]
+<sup>2</sup> Il peut être consulté librement.[^301]
 
 <sup>3</sup> Le certificat reçoit le numéro du brevet de base pourvu d’une adjonction.
 
@@ -1836,25 +1836,25 @@ Les indications suivantes doivent y figurer:
 - d. la date de dépôt de la demande;
 - e. le numéro du brevet de base;
 - f. le titre de l’invention protégée par le brevet de base;
-- g.[^301] la date de l’autorisation selon l’art. 127*b*, al. 1, let. b;
-- h.[^302] la désignation du produit couvert par l’autorisation de mise sur le marché en Suisse d’un médicament ainsi que son numéro d’autorisation;
-- i.[^303] la date de délivrance du certificat ou de prolongation de sa durée de protection;
+- g.[^302] la date de l’autorisation selon l’art. 127*b*, al. 1, let. b;
+- h.[^303] la désignation du produit couvert par l’autorisation de mise sur le marché en Suisse d’un médicament ainsi que son numéro d’autorisation;
+- i.[^304] la date de délivrance du certificat ou de prolongation de sa durée de protection;
 - k. la date d’expiration de la durée de protection du certificat;
 - l. les droits concédés, de même que les restrictions au droit de disposer ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée;
 - m. les modifications relatives à l’existence du certificat ou au droit au certificat;
 - n. les changements de domicile ou de siège social du titulaire du certificat;
-- o.[^304] les changements concernant le mandataire, y compris son domicile ou siège;
-- p.[^305] la date de la demande d’autorisation de mise sur le marché en Suisse du médicament contenant le produit, y compris le plan d’investigation pédiatrique relatif à ce dernier (art. 140*n*, al. 1, let. a, LBI);
-- q.[^306] la date de l’éventuelle demande selon l’art. 140*n*, al. 1, let. b, LBI et l’autorité compétente;
-- r.[^307] la date de la révocation.
+- o.[^305] les changements concernant le mandataire, y compris son domicile ou siège;
+- p.[^306] la date de la demande d’autorisation de mise sur le marché en Suisse du médicament contenant le produit, y compris le plan d’investigation pédiatrique relatif à ce dernier (art. 140*n*, al. 1, let. a, LBI);
+- q.[^307] la date de l’éventuelle demande selon l’art. 140*n*, al. 1, let. b, LBI et l’autorité compétente;
+- r.[^308] la date de la révocation.
 
-<sup>3</sup> L’IPI peut inscrire provisoirement ou définitivement d’autres indications qu’il juge utiles.[^308]
+<sup>3</sup> L’IPI peut inscrire provisoirement ou définitivement d’autres indications qu’il juge utiles.[^309]
 
 <sup>4</sup> Les inscriptions concernant des droits concédés sur le brevet de base, de même que les restrictions au droit de disposer du brevet ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée, sont présumées valables pour le certificat dans la même mesure que pour le brevet de base.
 
 ## Chapitre 7 Taxes
 
-###### Art. 127l[^309] Annuités
+###### Art. 127l[^310] Annuités
 
 <sup>1</sup> Lorsque l’annuité à payer ne porte pas sur une année entière, son montant équivaut, pour chaque mois entier ou commencé de la durée du certificat, à un douzième de l’annuité qui serait due pour l’année en question, arrondi au franc supérieur.
 
@@ -1865,13 +1865,13 @@ Les annuités échoient le dernier jour du mois au cours duquel:
 - a. la durée du certificat commence à courir;
 - b. le certificat est délivré, si celui-ci est délivré après l’expiration de la durée maximale de protection du brevet.
 
-<sup>3</sup> Lorsque la demande de prolongation de la durée de protection est déposée jusqu’à deux mois avant que la durée du certificat commence à courir, les annuités pour la prolongation de la durée de protection échoient en même temps que les autres annuités.[^310]
+<sup>3</sup> Lorsque la demande de prolongation de la durée de protection est déposée jusqu’à deux mois avant que la durée du certificat commence à courir, les annuités pour la prolongation de la durée de protection échoient en même temps que les autres annuités.[^311]
 
-<sup>4</sup> Lorsque la demande de prolongation de la durée de protection est déposée moins de deux mois avant que la durée du certificat commence à courir, les annuités pour la prolongation de la durée de protection échoient deux mois après le dépôt de la demande.[^311]
+<sup>4</sup> Lorsque la demande de prolongation de la durée de protection est déposée moins de deux mois avant que la durée du certificat commence à courir, les annuités pour la prolongation de la durée de protection échoient deux mois après le dépôt de la demande.[^312]
 
-<sup>5</sup> Les annuités sont payables au plus tard le dernier jour des six mois qui suivent leur échéance respective; une surtaxe est perçue si le paiement intervient après le dernier jour du troisième mois suivant l’échéance.[^312]
+<sup>5</sup> Les annuités sont payables au plus tard le dernier jour des six mois qui suivent leur échéance respective; une surtaxe est perçue si le paiement intervient après le dernier jour du troisième mois suivant l’échéance.[^313]
 
-###### Art. 127m[^313] Remboursement des annuités
+###### Art. 127m[^314] Remboursement des annuités
 
 <sup>1</sup> En cas de nullité du certificat, les annuités sont remboursées pour la durée qui s’est écoulée entre le moment de l’entrée en force de chose jugée de la constatation de la nullité et la date à laquelle le certificat aurait expiré.
 
@@ -1892,7 +1892,7 @@ Les annuités sont restituées uniquement sur demande; celle-ci doit être prés
 - c. la révocation de l’autorisation selon l’art. 127*b*, al. 1, let. b;
 - d. la fin de la suspension de l’autorisation selon l’art. 127*b*, al. 1, let. b.
 
-## Chapitre 8[^314] Révocation de la prolongation de la durée de protection du certificat
+## Chapitre 8[^315] Révocation de la prolongation de la durée de protection du certificat
 
 ###### Art. 127n Forme et contenu de la demande
 
@@ -1955,7 +1955,7 @@ Lorsque les pièces sont en état d’être jugées, l’IPI décide que la prol
 
 <sup>2</sup> L’IPI peut renoncer à restituer la taxe de révocation si des circonstances particulières le justifient, notamment lorsque le demandeur a retardé délibérément la procédure.
 
-# Titre 11[^315] Certificats complémentaires de protection pédiatriques pour les médicaments
+# Titre 11[^316] Certificats complémentaires de protection pédiatriques pour les médicaments
 
 ## Chapitre 1 Champ d’application
 
@@ -1979,7 +1979,7 @@ La demande de certificat pédiatrique doit contenir:
 - b. une copie de l’autorisation de mise sur le marché en Suisse du médicament contenant le produit pour lequel le certificat doit être délivré, y compris le plan d’investigation pédiatrique relatif à ce dernier selon l’art. 140*t*, al. 1, let. a, LBI;
 - c. la preuve de la date à laquelle la demande d’autorisation selon la let. b a été déposée;
 - d. l’attestation de l’Institut suisse des produits thérapeutiques selon l’art. 140*t*, al. 1, let. a, LBI;
-- e.[^316] la preuve de la date à laquelle une demande selon l’art. 140*t,*al. 1, let. b, LBI a été déposée ou une déclaration indiquant qu’aucune demande correspondante antérieure à la demande suisse n’a été déposée;
+- e.[^317] la preuve de la date à laquelle une demande selon l’art. 140*t,*al. 1, let. b, LBI a été déposée ou une déclaration indiquant qu’aucune demande correspondante antérieure à la demande suisse n’a été déposée;
 - f. le cas échéant, l’accord du destinataire selon l’art. 140*u*, al. 3, LBI.
 
 <sup>2</sup> La taxe pour le certificat pédiatrique doit être payée dans le délai fixé par l’IPI.
@@ -1994,7 +1994,7 @@ La requête en délivrance du certificat pédiatriquedoit contenir les indicatio
 - d. le titre de l’invention protégée par le brevet de base;
 - e. la date de l’autorisation selon l’art. 127*v*, al. 1, let. b;
 - f. la désignation du produit couvert par l’autorisation de mise sur le marché du médicament en Suisse ainsi que son numéro d’autorisation;
-- g.[^317] la date de l’éventuelle demande selon l’art. 140*t*, al. 1, let. b, LBI et l’autorité compétente;
+- g.[^318] la date de l’éventuelle demande selon l’art. 140*t*, al. 1, let. b, LBI et l’autorité compétente;
 - h. la date de la demande d’autorisation selon l’art. 127*v*, al. 1, let. b.
 
 ###### Art. 127x Publication d’indications sur les demandes
@@ -2011,7 +2011,7 @@ Pour les demandes de délivrance du certificat pédiatrique, les indications sui
 - f. le titre de l’invention protégée par le brevet de base;
 - g. la date de l’autorisation selon l’art. 127*v*, al. 1, let. b;
 - h. la désignation du produit couvert par l’autorisation de mise sur le marché du médicament en Suisse ainsi que son numéro d’autorisation;
-- i.[^318] la date de l’éventuelle demande selon l’art. 140*t*, al. 1, let. b, LBI et l’autorité compétente;
+- i.[^319] la date de l’éventuelle demande selon l’art. 140*t*, al. 1, let. b, LBI et l’autorité compétente;
 - j. la date de la demande d’autorisation selon l’art. 127*v*, al. 1, let. b.
 
 <sup>2</sup> La publication a lieu après la conclusion de l’examen selon l’art. 127*y*.
@@ -2050,7 +2050,7 @@ Les indications suivantes sont publiées:
 - f. le titre de l’invention protégée par le brevet de base;
 - g. la date de l’autorisation selon l’art. 127*v*, al. 1, let. b;
 - h. la désignation du produit couvert par l’autorisation de mise sur le marché du médicament en Suisse ainsi que son numéro d’autorisation;
-- i.[^319] la date de l’éventuelle demande selon l’art. 140*t*, al. 1, let. b, LBI et l’autorité compétente;
+- i.[^320] la date de l’éventuelle demande selon l’art. 140*t*, al. 1, let. b, LBI et l’autorité compétente;
 - j. la date de la demande d’autorisation selon l’art. 127*v*, al. 1, let. b;
 - k. la date d’expiration de la durée de protection du certificat pédiatrique.
 
@@ -2092,14 +2092,14 @@ Les indications suivantes doivent y figurer:
 - l. les modifications relatives à l’existence du certificat pédiatrique ou au droit au certificat pédiatrique;
 - m. les changements de domicile ou de siège social du titulaire du certificat pédiatrique;
 - n. les changements concernant le mandataire, y compris son domicile ou siège;
-- o.[^320] la date de l’éventuelle demande selon l’art. 140*t*, al. 1, let. b, LBI et l’autorité compétente;
+- o.[^321] la date de l’éventuelle demande selon l’art. 140*t*, al. 1, let. b, LBI et l’autorité compétente;
 - p. la date de la demande d’autorisation selon l’art. 127*v*, al. 1, let. b.
 
 <sup>3</sup> L’IPI peut inscrire provisoirement ou définitivement d’autres indications qu’il juge utiles.
 
 <sup>4</sup> Les inscriptions concernant des droits concédés sur le brevet de base, de même que les restrictions au droit de disposer du brevet ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée, sont présumées valables pour le certificat pédiatrique dans la même mesure que pour le brevet de base.
 
-# Titre 12[^321] Certificats complémentaires de protection pour les produits phytosanitaires
+# Titre 12[^322] Certificats complémentaires de protection pour les produits phytosanitaires
 
 ###### Art. 127z<sup>sexies</sup> Champ d’application
 
@@ -2123,13 +2123,13 @@ La demande de délivrance du certificat complémentaire de protection pour les p
 
 Les art. 127*a*, al. 2, 127*c,* al. 1, 127*d*, al. 1 et 3, 127*e*, 127*f,*al. 1 et 3, 127*g,*al. 1 et 2, 127*h*, 127*i*, 127*k*, 127*l,*al. 1, 2 et 5, et 127*m* s’appliquent par analogie.
 
-# Titre 13 Dispositions finales [^322]
+# Titre 13 Dispositions finales [^323]
 
 ## Chapitre 1 Abrogation du droit en vigueur
 
 ###### Art. 128
 
-L’ordonnance (1) du 14 décembre 1959[^323] et l’ordonnance (2) du 8 septembre 1959[^324] relatives à la loi fédérale sur les brevets d’invention sont abrogées.
+L’ordonnance (1) du 14 décembre 1959[^324] et l’ordonnance (2) du 8 septembre 1959[^325] relatives à la loi fédérale sur les brevets d’invention sont abrogées.
 
 ## Chapitre 2 Dispositions transitoires
 
@@ -2173,9 +2173,9 @@ Les dossiers des brevets délivrés avant le 1<sup>er</sup> janvier 1978 ne pour
 
 <sup>2</sup> Le titre septième entre en vigueur le 1<sup>er</sup> juin 1978.
 
-<sup>3</sup> Les titres huitième et neuvième entrent en vigueur en même temps que le titre sixième de la LBI [^325] (demandes internationales de brevet).
+<sup>3</sup> Les titres huitième et neuvième entrent en vigueur en même temps que le titre sixième de la LBI [^326] (demandes internationales de brevet).
 
-# Dispositions finales de la modification du 12 août 1986[^326]
+# Dispositions finales de la modification du 12 août 1986[^327]
 
 <sup>1</sup> Les demandes de brevet pendantes le jour de l’entrée en vigueur du nouveau droit sont régies par ce dernier.
 
@@ -2187,7 +2187,7 @@ Les dossiers des brevets délivrés avant le 1<sup>er</sup> janvier 1978 ne pour
 
 <sup>5</sup> Si l’examen de la demande de brevet a pris fin avant le jour de l’entrée en vigueur, la procédure se poursuit selon l’ancien droit jusqu’à la publication de la demande de brevet ou la délivrance du brevet.
 
-# Dispositions transitoires de la modification du 21 mai 2008[^327]
+# Dispositions transitoires de la modification du 21 mai 2008[^328]
 
 <sup>1</sup> Les demandes de brevet déposées le jour de l’entrée en vigueur de la modification du 21 mai 2008 de la présente ordonnance sont régies par le nouveau droit.
 
@@ -2205,7 +2205,7 @@ Les dossiers des brevets délivrés avant le 1<sup>er</sup> janvier 1978 ne pour
 
 <sup>8</sup> Lorsque les pièces ont été déposées tantôt avant, tantôt après l’entrée en vigueur, est réputé jour de dépôt celui où la première partie a été déposée.
 
-# Dispositions transitoires de la modification du 21 septembre 2018[^328]
+# Dispositions transitoires de la modification du 21 septembre 2018[^329]
 
 <sup>1</sup> Lorsque l’autorisation de mise sur le marché en Suisse du médicament contenant le produit pour lequel le certificat doit être prolongé (art. 140*n*, al. 1, let. a, LBI) est demandée dans un délai de six mois à compter de l’entrée en vigueur de la modification du 21 septembre 2018, les art. 127*b*, al. 2, let. d, 127*c*, al. 2, let. b, 127*d*, al. 2, let. c, 127*g*, al. 4, let. d, et 127*k*, al. 2, let. q, ne s’appliquent pas.
 
@@ -2219,323 +2219,324 @@ Les dossiers des brevets délivrés avant le 1<sup>er</sup> janvier 1978 ne pour
 [^6]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
 [^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^8]: Nouvelle expression selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551). Il a été tenu compte de cette mod. dans tout le texte.
-[^9]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^14]: Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585). Il a été tenu compte de cette mod. dans tout le texte.
-[^15]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^15]: Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^18]: Introduit par le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-[^19]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^19]: Introduit par le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+[^20]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^23]: Abrogés par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^24]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^25]: Introduit par le ch. I de l’O du 18 oct. 2006 (RO 2006 4483). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^26]: Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2247).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^28]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^30]: Abrogés par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^24]: Abrogés par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^25]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^26]: Introduit par le ch. I de l’O du 18 oct. 2006 (RO 2006 4483). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^27]: Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2247).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^29]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^31]: Abrogés par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^35]: RS 232.148
-[^36]: Abrogée par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^42]: RS 232.148
-[^43]: Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^44]: Abrogée par le ch. I de l’O du 11 août 1999, avec effet au 1er janv. 2000 (RO 1999 2629).
-[^45]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1305).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^36]: RS 232.148
+[^37]: Abrogée par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^43]: RS 232.148
+[^44]: Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^45]: Abrogée par le ch. I de l’O du 11 août 1999, avec effet au 1er janv. 2000 (RO 1999 2629).
+[^46]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1305).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^50]: Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^51]: Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^53]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
-[^54]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^56]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^58]: Abrogée par le ch. I de l’O du 11 août 1999, avec effet au 1er janv. 2000 (RO 1999 2629).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^60]: Introduite par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^61]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^52]: Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^54]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
+[^55]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^57]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^59]: Abrogée par le ch. I de l’O du 11 août 1999, avec effet au 1er janv. 2000 (RO 1999 2629).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^61]: Introduite par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^62]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
 [^63]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^64]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-[^66]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^68]: Abrogée par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^70]: Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^72]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-[^74]: RS 941.202
-[^75]: Nouvelle teneur selon le ch. II de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7193).
-[^76]: Introduit par le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^78]: Abrogé par le ch. I de l’O du 12 août 1986, avec effet au 1er janv. 1987 (RO 1986 1448).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^80]: Abrogés par le ch. I de l’O du 12 août 1986, avec effet au 1er janv. 1987 (RO 1986 1448).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^82]: RS 0.232.141.1
-[^83]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-[^85]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+[^67]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^69]: Abrogée par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^71]: Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^73]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+[^75]: RS 941.202
+[^76]: Nouvelle teneur selon le ch. II de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7193).
+[^77]: Introduit par le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^79]: Abrogé par le ch. I de l’O du 12 août 1986, avec effet au 1er janv. 1987 (RO 1986 1448).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^81]: Abrogés par le ch. I de l’O du 12 août 1986, avec effet au 1er janv. 1987 (RO 1986 1448).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^83]: RS 0.232.141.1
+[^84]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
 [^86]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
 [^87]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
 [^88]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^90]: Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
-[^92]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^94]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
+[^89]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^91]: Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
+[^93]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^95]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
-[^96]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^97]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-[^98]: Abrogé par le ch. I de l’O du 12 août 1986, avec effet au 1er janv. 1987 (RO 1986 1448).
-[^99]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^102]: Abrogé par le ch. I de l’O du 12 août 1986, avec effet au 1er janv. 1987 (RO 1986 1448).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^98]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+[^99]: Abrogé par le ch. I de l’O du 12 août 1986, avec effet au 1er janv. 1987 (RO 1986 1448).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^103]: Abrogé par le ch. I de l’O du 12 août 1986, avec effet au 1er janv. 1987 (RO 1986 1448).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
 [^105]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^106]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^107]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^108]: Introduit par le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
-[^109]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^110]: Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^111]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^112]: Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^113]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^114]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^115]: RS 0.232.01,0.232.04
-[^116]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^118]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^119]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^120]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^121]: RS 0.451.43
-[^122]: RS 0.910.6
-[^123]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^124]: RS 0.232.145.1
+[^108]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^109]: Introduit par le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^111]: Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^112]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+[^114]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^115]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+[^116]: RS 0.232.01,0.232.04
+[^117]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+[^118]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^119]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+[^120]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^121]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^122]: RS 0.451.43
+[^123]: RS 0.910.6
+[^124]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^125]: RS 0.232.145.1
 [^126]: RS 0.232.145.1
-[^127]: RS 0.232.145.11
-[^128]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^129]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^127]: RS 0.232.145.1
+[^128]: RS 0.232.145.11
+[^129]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 [^130]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^131]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^131]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
 [^132]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^134]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^136]: Abrogée par le ch. I de l’O du 21 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3551).
-[^137]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^133]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^135]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^136]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^137]: Abrogée par le ch. I de l’O du 21 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3551).
 [^138]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^141]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^142]: RS 0.232.141.1
-[^143]: RS 0.232.143.1
-[^144]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^145]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^146]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^147]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^148]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^149]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^150]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^151]: Introduite par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^152]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^153]: Anciennement avant l’art. 62.
+[^139]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^143]: RS 0.232.141.1
+[^144]: RS 0.232.143.1
+[^145]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^146]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^148]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^149]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^150]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^151]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^152]: Introduite par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^153]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 [^154]: Anciennement avant l’art. 62.
-[^155]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^156]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^157]: RS 0.232.142.21
-[^158]: Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^159]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^160]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
-[^161]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^162]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
-[^163]: Intoduit par le ch. I de l’O du 2 déc. 2016 (RO 2016 4837). Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^164]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^155]: Anciennement avant l’art. 62.
+[^156]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^157]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^158]: RS 0.232.142.21
+[^159]: Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^160]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^161]: Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1448).
+[^162]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^163]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
+[^164]: Intoduit par le ch. I de l’O du 2 déc. 2016 (RO 2016 4837). Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^165]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^166]: RS 0.232.143.1
-[^167]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^166]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^167]: RS 0.232.143.1
 [^168]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^169]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^170]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^169]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^170]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 [^171]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^172]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^173]: Abrogé par le ch. I de l’O du 11 août 1999, avec effet au 1er janv. 2000 (RO 1999 2629).
-[^174]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^172]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^173]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^174]: Abrogé par le ch. I de l’O du 11 août 1999, avec effet au 1er janv. 2000 (RO 1999 2629).
 [^175]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^176]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^177]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^179]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^176]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^178]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^179]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^180]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
 [^181]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^182]: Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2247).
-[^183]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^184]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^185]: RS 172.021
-[^186]: Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^187]: Introduit par le le ch. I de l’O du 31 mars 1999 (RO 1999 1443). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
-[^188]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^189]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^190]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^191]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
-[^192]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^193]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^182]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^183]: Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2247).
+[^184]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^185]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^186]: RS 172.021
+[^187]: Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^188]: Introduit par le le ch. I de l’O du 31 mars 1999 (RO 1999 1443). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
+[^189]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^190]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^191]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^192]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
+[^193]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
 [^194]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^195]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
-[^196]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^197]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^198]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
-[^199]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^200]: Introduit par le ch. I de l’O du 31 mars 1999 (RO 1999 1443). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
-[^201]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^195]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^196]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
+[^197]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^198]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^199]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
+[^200]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^201]: Introduit par le ch. I de l’O du 31 mars 1999 (RO 1999 1443). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
 [^202]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^203]: Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^204]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^203]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^204]: Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 [^205]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^206]: Introduite par le ch. I de l’O du 21 mai 2008 (RO 2008 2585). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^207]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^208]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
-[^209]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^210]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
-[^211]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^212]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
-[^213]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^214]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^215]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^216]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^217]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^218]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^219]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^206]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^207]: Introduite par le ch. I de l’O du 21 mai 2008 (RO 2008 2585). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^208]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^209]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
+[^210]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^211]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4837).
+[^212]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^213]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
+[^214]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^215]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^216]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^217]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^218]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^219]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
 [^220]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^221]: Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^222]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^223]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^224]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^225]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
-[^226]: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
-[^227]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^228]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
-[^229]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^230]: Anciennement Tit. 6.
-[^231]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
-[^232]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^233]: Nouvelle teneur selon l’art. 19 de l’O du 25 juin 2008 sur la protection des variétés, en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
-[^234]: Introduit par l’art. 19 de l’O du 25 juin 2008 sur la protection des variétés, en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
-[^235]: Nouvelle teneur selon l’art. 19 de l’O du 25 juin 2008 sur la protection des variétés, en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
-[^236]: RS 232.161
-[^237]: Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^238]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^239]: Introduit par le ch. I 5 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^240]: RS 631.035
-[^241]: Abrogé par le ch. I de l’O du 25 oct. 1995, avec effet au 1er janv. 1996 (RO 1995 5164).
-[^242]: [RO 1977 1711, 1979 621 art. 1, 1995 4187, 1996 793, 1997 1647 art. 1, 2007 3673 art. 1 3674 art. 1]. Voir actuellement la conv. sur le brevet européen revisée à Munich le 29 nov. 2000 (RS 0.232.142.2)
-[^243]: Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er mai 2008 (RO 2008 1659).
-[^244]: Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er mai 2008 (RO 2008 1659).
-[^245]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 13 déc. 2007 (RO 2007 6085).
-[^246]: Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er mai 2008 (RO 2008 1659).
-[^247]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^248]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^249]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^250]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^251]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1305).
-[^252]: Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^253]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-[^254]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juil. 1992 (RO 1991 2565).
-[^255]: Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à l’O du 8 mars 2002 sur les designs, en vigueur depuis le 1er juil. 2002 (RO 2002 1122).
-[^256]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^257]: RS 0.232.141.11
-[^258]: Introduit par le ch. I de l’O du 2 déc. 1991 (RO 1991 2565). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-[^259]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
-[^260]: RS 0.232.141.11
-[^261]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^221]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^222]: Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^223]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^224]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^225]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^226]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5164).
+[^227]: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
+[^228]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^229]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
+[^230]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^231]: Anciennement Tit. 6.
+[^232]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5025).
+[^233]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^234]: Nouvelle teneur selon l’art. 19 de l’O du 25 juin 2008 sur la protection des variétés, en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
+[^235]: Introduit par l’art. 19 de l’O du 25 juin 2008 sur la protection des variétés, en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
+[^236]: Nouvelle teneur selon l’art. 19 de l’O du 25 juin 2008 sur la protection des variétés, en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
+[^237]: RS 232.161
+[^238]: Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^239]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^240]: Introduit par le ch. I 5 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^241]: RS 631.035
+[^242]: Abrogé par le ch. I de l’O du 25 oct. 1995, avec effet au 1er janv. 1996 (RO 1995 5164).
+[^243]: [RO 1977 1711, 1979 621 art. 1, 1995 4187, 1996 793, 1997 1647 art. 1, 2007 3673 art. 1 3674 art. 1]. Voir actuellement la conv. sur le brevet européen revisée à Munich le 29 nov. 2000 (RS 0.232.142.2)
+[^244]: Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er mai 2008 (RO 2008 1659).
+[^245]: Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er mai 2008 (RO 2008 1659).
+[^246]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 13 déc. 2007 (RO 2007 6085).
+[^247]: Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er mai 2008 (RO 2008 1659).
+[^248]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+[^249]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^250]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^251]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^252]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1305).
+[^253]: Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+[^254]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+[^255]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juil. 1992 (RO 1991 2565).
+[^256]: Nouvelle teneur de la phrase selon l’annexe ch. 2 de l’O du 8 mars 2002 sur les designs, en vigueur depuis le 1er juil. 2002 (RO 2002 1122).
+[^257]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^258]: RS 0.232.141.11
+[^259]: Introduit par le ch. I de l’O du 2 déc. 1991 (RO 1991 2565). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+[^260]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
+[^261]: RS 0.232.141.11
 [^262]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^263]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^264]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
-[^265]: RS 0.232.141.11
-[^266]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^267]: Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-[^268]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^269]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
-[^270]: RS 0.232.141.11
-[^271]: RS 0.232.141.1
-[^272]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-[^273]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
-[^274]: Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^263]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^264]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^265]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
+[^266]: RS 0.232.141.11
+[^267]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+[^268]: Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+[^269]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
+[^270]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4483).
+[^271]: RS 0.232.141.11
+[^272]: RS 0.232.141.1
+[^273]: Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+[^274]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4837).
 [^275]: Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^276]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^277]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^278]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^276]: Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^277]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^278]: Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
 [^279]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^280]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^281]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^282]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
-[^283]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
+[^282]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^283]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
 [^284]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
-[^285]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^285]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2247).
 [^286]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^287]: Abrogée par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
-[^288]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
-[^289]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^290]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^291]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
-[^292]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^287]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^288]: Abrogée par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
+[^289]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
+[^290]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^291]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^292]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
 [^293]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^294]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^295]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^296]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^297]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
-[^298]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^299]: Nouvelle teneur du titre selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^300]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^296]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^297]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^298]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
+[^299]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^300]: Nouvelle teneur du titre selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^301]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^302]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^303]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^304]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^305]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^306]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551). Voir aussi les disp. trans. de cette mod. à la fin du présent texte.
-[^307]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^308]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^309]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-[^310]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^311]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^305]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^306]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^307]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551). Voir aussi les disp. trans. de cette mod. à la fin du présent texte.
+[^308]: Introduite par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^309]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^310]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+[^311]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^312]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^313]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^314]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^313]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^314]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^315]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^316]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
+[^316]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
 [^317]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
 [^318]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
 [^319]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
 [^320]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
-[^321]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
-[^322]: Anciennement Titre final. Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-[^323]: [RO 1959 2041 2161, 1972 2503]
-[^324]: [RO 1959 758 1032 2161, 1972 2505]
-[^325]: Le titre sixième de la LF est entré en vigueur le 1er juin 1978 (RO 1978 550).
-[^326]: RO 1986 1448
-[^327]: RO 2008 2585
-[^328]: RO 2018 3551
+[^321]: Voir aussi les disp. trans. de la mod. du 21 sept. 2018 à la fin du texte.
+[^322]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3551).
+[^323]: Anciennement Titre final. Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+[^324]: [RO 1959 2041 2161, 1972 2503]
+[^325]: [RO 1959 758 1032 2161, 1972 2505]
+[^326]: Le titre sixième de la LF est entré en vigueur le 1er juin 1978 (RO 1978 550).
+[^327]: RO 1986 1448
+[^328]: RO 2008 2585
+[^329]: RO 2018 3551
