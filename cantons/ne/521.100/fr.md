@@ -3,57 +3,46 @@ jurisdiction: "NE"
 number: "521.100"
 title: "Arrêté fixant la contribution forfaitaire des communes pour alimenter le fonds de protection civile"
 lang: "fr"
-version: "2008-10-15"
-source: "https://www.lexfind.ch/tolv/61999/fr"
+version: "2022-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/521.100.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11715"
-format: "pdf"
+format: "portal-html"
 ---
 
-521.100
-15
-octobre
-2008
+1er novembre 2021
 
-Arrêté
-fixant la contribution forfaitaire des communes
-pour alimenter le fonds de protection civile
+Arrêté fixant la contribution forfaitaire des communes pour alimenter le fonds de protection civile
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi d'application de la législation fédérale sur la protection de la population
-et sur la protection civile, du 28 septembre 20041);
-considérant la proposition issue de la réunion des Comités directeurs et
-Commissions de gestion des organisations de protection civile, du 8 avril 2008;
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et des finances,
-arrête:
+[^1]
 
-Article premier 1La contribution forfaitaire des communes pour alimenter le
-fonds de protection civile est fixée à 14 francs par habitant.
-2
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Le nombre d'habitants déterminant est celui du recensement publié chaque
-année par l'office de la statistique.
-3
+vu la loi d'application de la législation fédérale sur la protection de la population et sur la protection civile (LA-LPPCi), du 28 septembre 2004[^2];
 
-Le service de la sécurité civile et militaire est chargé de l’encaissement et de
-la répartition du montant prévu au premier alinéa.
-Art. 2 L'arrêté fixant la contribution forfaitaire des communes pour alimenter
-le fonds de protection civile, du 16 février 20052), est abrogé.
-Art. 3
+considérant la proposition issue de la réunion du comité directeur stratégique (CODIR) de la protection civile, du 9 février 2021;
 
-1
+sur la proposition du conseiller d'État, chef du Département de l’économie, de la sécurité et de la culture
 
-Le présent arrêté entre en vigueur immédiatement.
+arrête :
 
-2
+###### Article premier
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>1</sup> La contribution forfaitaire des communes pour alimenter le fonds de protection civile est fixée à 13 fr. 50 par habitant.
 
-FO 2008 No 48
-1)
-RSN 521.1
-2)
-FO 2005 N° 15
+<sup>2</sup> Le nombre d’habitants déterminant est celui du recensement publié chaque année par l’office de la statistique.
 
-1
+<sup>3</sup> Le service de la sécurité civile et militaire est chargé de l’encaissement et de la répartition du montant prévu au premier alinéa.
+
+###### Art. 2
+
+L’arrêté fixant la contribution forfaitaire des communes pour alimenter le fonds de protection civile, du 15 octobre 2008[^3], est abrogé.
+
+###### Art. 3
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2022.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2021 No 44
+[^2]: RSN 520.1
+[^3]: FO 2008 N° 48
