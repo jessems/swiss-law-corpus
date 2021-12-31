@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)"
 short: "LADI"
 lang: "it"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20211218/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20211218-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’assicurazione obbligatoria contro<br>la disoccupazione 
 
 (Legge sull’assicurazione contro la disoccupazione, LADI**[^1]**)
 
-del 25 giugno 1982 (Stato 18 dicembre 2021) (Stato 18 dicembre 2021)
+del 25 giugno 1982 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -455,7 +455,7 @@ L’assicurato ha diritto a:
 
 <sup>4</sup> Le persone esonerate dall’adempimento del periodo di contribuzione hanno diritto a 90 indennità giornaliere al massimo.[^119]
 
-<sup>5</sup> ...[^120]
+<sup>5</sup> Le persone costrette ad assumere o a estendere un’attività dipendente a causa della soppressione di una rendita d’invalidità secondo l’articolo 14 capoverso 2 hanno diritto a 180 indennità giornaliere al massimo.[^120]
 
 <sup>5bis</sup> Le persone minori di 25 anni che non hanno un obbligo di mantenimento nei confronti di figli hanno diritto a 200 indennità giornaliere al massimo.[^121]
 
@@ -1456,7 +1456,7 @@ L’assicurazione contro la disoccupazione è finanziata con:
 
 <sup>2</sup> La partecipazione della Confederazione è aumentata di 69,5 milioni di franchi all’anno per il periodo 2020–2022, al fine di promuovere il reinserimento dei lavoratori indigeni.[^353]
 
-<sup>3</sup> Nel 2020, nel 2021 e nel 2022 la Confederazione eroga un contributo straordinario al fondo di compensazione. Gli importi totali dei contributi straordinari per gli anni 2020, 2021 e 2022 sono calcolati in base alle spese generate dall’indennità per lavoro ridotto nei periodi di conteggio del pertinente anno.[^354]
+<sup>3</sup> ...[^354]
 
 <sup>4</sup> Se è prevedibile che alla fine del 2021 il debito del fondo di compensazione superi il 2,5 per cento della somma dei salari soggetti a contribuzione e se questo superamento è riconducibile all’epidemia di COVID-19, la Confederazione può erogare al fondo di compensazione un contributo straordinario.[^355]
 
@@ -1512,27 +1512,33 @@ Le spese processuali e ripetibili, addossate a una cassa o a un servizio cantona
 
 <sup>3</sup> Gli organismi d’assistenza pubblici o privati che hanno effettuato anticipi a scopo di sostentamento per un periodo in cui vengono versate retroattivamente indennità giornaliere possono esigere l’arretrato di queste indennità fino a concorrenza dei loro anticipi. Fino a tale importo, il diritto all’indennità giornaliera non è soggetto a esecuzione forzata.[^376]
 
-###### Art. 95[^377] Restituzione di prestazioni
+###### Art. 94a[^377] Assunzione delle spese delle indennità giornaliere da parte dell’assicurazione invalidità
 
-<sup>1</sup> La domanda di restituzione è retta dall’articolo 25 LPGA[^378] ad eccezione dei casi di cui agli articoli 55 e 59*c*<sup>bis</sup> capoverso 4.[^379]
+<sup>1</sup> A partire dalla 91<sup>a</sup> indennità giornaliera l’assicurazione invalidità assume le spese per le indennità giornaliere di cui all’articolo 27 capoverso 5, compresi tutti i contributi alle assicurazioni sociali e le spese per i provvedimenti inerenti al mercato del lavoro.
 
-<sup>1bis</sup> L’assicurato che ha ricevuto indennità di disoccupazione e che successivamente riceve per lo stesso periodo rendite o indennità giornaliere dell’assicurazione invalidità, della previdenza professionale, in virtù della legge del 25 settembre 1952[^380] sulle indennità di perdita di guadagno, dell’assicurazione militare, dell’assicurazione obbligatoria contro gli infortuni, dell’assicurazione contro le malattie o assegni familiari legali è tenuto al rimborso delle indennità giornaliere versate per lo stesso periodo dall’assicurazione contro la disoccupazione.[^381] In deroga all’articolo 25 capoverso 1 LPGA, l’importo da restituire è limitato alla somma delle prestazioni versate per lo stesso periodo dalle istituzioni summenzionate.[^382]
+<sup>2</sup> Il Consiglio federale disciplina la procedura di conteggio.
 
-<sup>1ter</sup> La cassa che ha versato prestazioni finanziarie per provvedimenti di riqualificazione, di formazione continua o di reintegrazione che avrebbero dovuto essere versate da un’altra assicurazione sociale chiede la restituzione delle proprie prestazioni a quest’ultima.[^383]
+###### Art. 95[^378] Restituzione di prestazioni
+
+<sup>1</sup> La domanda di restituzione è retta dall’articolo 25 LPGA[^379] ad eccezione dei casi di cui agli articoli 55 e 59*c*<sup>bis</sup> capoverso 4.[^380]
+
+<sup>1bis</sup> L’assicurato che ha ricevuto indennità di disoccupazione e che successivamente riceve per lo stesso periodo rendite o indennità giornaliere dell’assicurazione invalidità, della previdenza professionale, in virtù della legge del 25 settembre 1952[^381] sulle indennità di perdita di guadagno, dell’assicurazione militare, dell’assicurazione obbligatoria contro gli infortuni, dell’assicurazione contro le malattie o assegni familiari legali è tenuto al rimborso delle indennità giornaliere versate per lo stesso periodo dall’assicurazione contro la disoccupazione.[^382] In deroga all’articolo 25 capoverso 1 LPGA, l’importo da restituire è limitato alla somma delle prestazioni versate per lo stesso periodo dalle istituzioni summenzionate.[^383]
+
+<sup>1ter</sup> La cassa che ha versato prestazioni finanziarie per provvedimenti di riqualificazione, di formazione continua o di reintegrazione che avrebbero dovuto essere versate da un’altra assicurazione sociale chiede la restituzione delle proprie prestazioni a quest’ultima.[^384]
 
 <sup>2</sup> La cassa esige dal datore di lavoro la restituzione delle indennità, indebitamente riscosse, per lavoro ridotto o per intemperie. Il datore di lavoro, se è responsabile del pagamento indebito, non può esigerne il rimborso dai lavoratori.
 
 <sup>3</sup> La cassa sottopone una domanda di condono, per decisione, al servizio cantonale.
 
-###### Art. 96[^384] Utilizzazione del numero d’assicurato dell’AVS
+###### Art. 96[^385] Utilizzazione del numero d’assicurato dell’AVS
 
-Per adempiere i loro compiti legali, i servizi incaricati di eseguire la presente legge sono autorizzati a utilizzare sistematicamente il numero d’assicurato dell’AVS conformemente alle disposizioni della LAVS[^385].
+Per adempiere i loro compiti legali, i servizi incaricati di eseguire la presente legge sono autorizzati a utilizzare sistematicamente il numero d’assicurato dell’AVS conformemente alle disposizioni della LAVS[^386].
 
-###### Art. 96a[^386]
+###### Art. 96a[^387]
 
-###### Art. 96b[^387] Trattamento di dati personali
+###### Art. 96b[^388] Trattamento di dati personali
 
-Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono trattare o far trattare dati personali, compresi dati degni di particolare protezione e profili della personalità, di cui necessitano per adempiere i compiti conferiti loro dalla presente legge, segnatamente per:[^388]
+Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono trattare o far trattare dati personali, compresi dati degni di particolare protezione e profili della personalità, di cui necessitano per adempiere i compiti conferiti loro dalla presente legge, segnatamente per:[^389]
 
 - a. registrare, consigliare e collocare gli assicurati che chiedono prestazioni assicurative;
 - b. stabilire il diritto alle prestazioni, nonché calcolarle, versarle e coordinarle con quelle di altre assicurazioni sociali;
@@ -1543,13 +1549,13 @@ Gli organi incaricati di applicare la presente legge o di controllarne o sorvegl
 - g. far valere le pretese dell’assicurazione;
 - h. sorvegliare l’esecuzione della presente legge;
 - i. allestire statistiche;
-- j.[^389] assegnare o verificare il numero d’assicurato dell’AVS.
+- j.[^390] assegnare o verificare il numero d’assicurato dell’AVS.
 
-###### Art. 96c[^390] Accesso ai sistemi d’informazione gestiti dall’ufficio di compensazione[^391]
+###### Art. 96c[^391] Accesso ai sistemi d’informazione gestiti dall’ufficio di compensazione[^392]
 
-<sup>1</sup> Per provvedere al pagamento, al conteggio e alla contabilizzazione delle prestazioni dell’assicurazione contro la disoccupazione, le casse di disoccupazione hanno accesso al sistema d’informazione per il pagamento delle prestazioni dell’assicurazione contro la disoccupazione (art. 83 cpv. 1<sup>bis</sup> lett. a).[^392]
+<sup>1</sup> Per provvedere al pagamento, al conteggio e alla contabilizzazione delle prestazioni dell’assicurazione contro la disoccupazione, le casse di disoccupazione hanno accesso al sistema d’informazione per il pagamento delle prestazioni dell’assicurazione contro la disoccupazione (art. 83 cpv. 1<sup>bis</sup> lett. a).[^393]
 
-<sup>1bis</sup> Gli uffici che hanno accesso al sistema d’informazione del servizio pubblico di collocamento (art. 83 cpv. 1<sup>bis</sup> lett. b) e le persone e gli uffici che hanno un accesso protetto alla piattaforma del servizio pubblico di collocamento (art. 83 cpv. 1<sup>bis</sup> lett. e) sono elencati all’articolo 35 capoversi 3 e 3<sup>ter</sup> LC[^393].[^394]
+<sup>1bis</sup> Gli uffici che hanno accesso al sistema d’informazione del servizio pubblico di collocamento (art. 83 cpv. 1<sup>bis</sup> lett. b) e le persone e gli uffici che hanno un accesso protetto alla piattaforma del servizio pubblico di collocamento (art. 83 cpv. 1<sup>bis</sup> lett. e) sono elencati all’articolo 35 capoversi 3 e 3<sup>ter</sup> LC[^394].[^395]
 
 <sup>1ter</sup>
 
@@ -1558,7 +1564,7 @@ Per ottenere i necessari indicatori di prestazione e di gestione, hanno accesso 
 - a. i servizi cantonali (art. 85);
 - b. gli URC (art. 85*b*);
 - c. i servizi logistici per l’approntamento di provvedimenti inerenti al mercato del lavoro (art. 85*c*);
-- d. le casse di disoccupazione (art. 77 e 78).[^395]
+- d. le casse di disoccupazione (art. 77 e 78).[^396]
 
 <sup>1quater</sup>
 
@@ -1566,58 +1572,58 @@ Possono registrarsi sulla piattaforma di accesso ai servizi online (art. 83 cpv.
 
 - a. gli assicurati, per annunciarsi, richiedere prestazioni e adempiere gli obblighi di cui all’articolo 17;
 - b. le persone in cerca d’impiego, per annunciarsi e far capo alla consulenza dell’URC;
-- c. i datori di lavoro, per richiedere prestazioni secondo gli articoli 31 e 42 e adempiere gli obblighi di cui all’articolo 88 capoverso 1.[^396]
+- c. i datori di lavoro, per richiedere prestazioni secondo gli articoli 31 e 42 e adempiere gli obblighi di cui all’articolo 88 capoverso 1.[^397]
 
-<sup>2</sup> ...[^397]
+<sup>2</sup> ...[^398]
 
-<sup>2bis</sup> Se necessario all’esecuzione della presente legge e della LC, è autorizzato lo scambio di dati personali, compresi quelli degni di particolare protezione e profili della personalità, tra i sistemi d’informazione dell’assicurazione contro la disoccupazione (art. 83 cpv. 1<sup>bis</sup>) e del servizio pubblico di collocamento (art. 35 LC).[^398]
+<sup>2bis</sup> Se necessario all’esecuzione della presente legge e della LC, è autorizzato lo scambio di dati personali, compresi quelli degni di particolare protezione e profili della personalità, tra i sistemi d’informazione dell’assicurazione contro la disoccupazione (art. 83 cpv. 1<sup>bis</sup>) e del servizio pubblico di collocamento (art. 35 LC).[^399]
 
-<sup>2ter</sup> ... [^399]
+<sup>2ter</sup> ... [^400]
 
 <sup>3</sup> Il Consiglio federale disciplina la responsabilità per la protezione dei dati, i dati da rilevare e i termini di conservazione, l’accesso ai dati, l’organizzazione e la gestione di sistemi di informazione, la collaborazione fra le autorità designate nel capoverso 1 e la sicurezza dei dati.
 
-###### Art. 96d[^400] Accesso al registro degli abitanti
+###### Art. 96d[^401] Accesso al registro degli abitanti
 
 Sempre che vi siano autorizzati dal diritto cantonale, gli organi di esecuzione di cui all’articolo 76 capoverso 1 lettere a e c possono accedere mediante procedura di richiamo al registro degli abitanti per verificare il domicilio degli assicurati.
 
-###### Art. 97[^401]
+###### Art. 97[^402]
 
-###### Art. 97a[^402] Comunicazione di dati
+###### Art. 97a[^403] Comunicazione di dati
 
 <sup>1</sup>
 
-Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, in deroga all’articolo 33 LPGA[^403]:[^404]
+Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, in deroga all’articolo 33 LPGA[^404]:[^405]
 
 - a. ad altri organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione, qualora ne necessitino per adempiere i compiti conferiti loro dalla presente legge;
-- a<sup>bis</sup>.[^405] agli organi di esecuzione delle leggi cantonali di aiuto ai disoccupati;
+- a<sup>bis</sup>.[^406] agli organi di esecuzione delle leggi cantonali di aiuto ai disoccupati;
 - b. agli organi di altre assicurazioni sociali, qualora, in deroga all’articolo 32 capoverso 2 LPGA, l’obbligo di comunicazione sia sancito da una legge federale;
-- [tab] b<sup>bis</sup>.[^406] agli organi di un’altra assicurazione sociale per assegnare o verificare il numero d’assicurato dell’AVS;
-- b<sup>ter</sup>.[^407] alle autorità competenti in materia di stranieri, conformemente all’articolo 97 capoverso 3 della legge federale del 16 dicembre 2005[^408] sugli stranieri e la loro integrazione[^409];
-- c. alle autorità competenti per la riscossione dell’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990[^410] sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
-- c<sup>bis</sup>.[^411] alle autorità fiscali cantonali, se il diritto cantonale prevede che il conteggio delle prestazioni sia trasmesso loro direttamente;
-- d. agli organi della statistica federale, conformemente alla legge federale del 9 ottobre 1992[^412] sulla statistica federale;
+- [tab] b<sup>bis</sup>.[^407] agli organi di un’altra assicurazione sociale per assegnare o verificare il numero d’assicurato dell’AVS;
+- b<sup>ter</sup>.[^408] alle autorità competenti in materia di stranieri, conformemente all’articolo 97 capoverso 3 della legge federale del 16 dicembre 2005[^409] sugli stranieri e la loro integrazione[^410];
+- c. alle autorità competenti per la riscossione dell’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990[^411] sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
+- c<sup>bis</sup>.[^412] alle autorità fiscali cantonali, se il diritto cantonale prevede che il conteggio delle prestazioni sia trasmesso loro direttamente;
+- d. agli organi della statistica federale, conformemente alla legge federale del 9 ottobre 1992[^413] sulla statistica federale;
 - e. alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
-- e<sup>bis</sup>.[^413] al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015[^414] sulle attività informative;
+- e<sup>bis</sup>.[^414] al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015[^415] sulle attività informative;
 - f.
   in singoli casi e su richiesta scritta e motivata:
   - 1. alle autorità d’assistenza sociale, qualora ne necessitino per determinare o modificare prestazioni, chiederne la restituzione o prevenire pagamenti indebiti,
   - 2. ai tribunali civili, qualora ne necessitino per giudicare una controversia relativa al diritto di famiglia o successorio,
   - 3. ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un crimine o un delitto,
-  - 4. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 LEF[^415],
+  - 4. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 LEF[^416],
   - 5. alle autorità fiscali, qualora ne necessitino per l’applicazione delle leggi in materia fiscale,
-  - 6.[^416] alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile svizzero[^417];
-  - 7.[^418] alle autorità competenti in materia di stranieri, qualora ne necessitino per l’applicazione della legge federale del 16 dicembre 2005[^419] sugli stranieri e la loro integrazione e dell’accordo del 21 giugno 1999[^420] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con allegati, protocolli e atto finale, nonché la relativa legislazione svizzera d’esecuzione,
-  - 8.[^421] ...[^422]
+  - 6.[^417] alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile svizzero[^418];
+  - 7.[^419] alle autorità competenti in materia di stranieri, qualora ne necessitino per l’applicazione della legge federale del 16 dicembre 2005[^420] sugli stranieri e la loro integrazione e dell’accordo del 21 giugno 1999[^421] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, con allegati, protocolli e atto finale, nonché la relativa legislazione svizzera d’esecuzione,
+  - 8.[^422] ...[^423]
 
-<sup>2</sup> Le autorità federali, cantonali e comunali interessate possono comunicare i dati necessari per la lotta contro il lavoro nero conformemente agli articoli 11 e 12 della legge del 17 giugno 2005[^423] contro il lavoro nero.[^424]
+<sup>2</sup> Le autorità federali, cantonali e comunali interessate possono comunicare i dati necessari per la lotta contro il lavoro nero conformemente agli articoli 11 e 12 della legge del 17 giugno 2005[^424] contro il lavoro nero.[^425]
 
-<sup>2bis</sup> Le casse di disoccupazione pubbliche e private possono comunicare agli organi di cui all’articolo 7 della legge federale dell’8 ottobre 1999[^425] sui lavoratori distaccati in Svizzera i dati necessari per controllare l’osservanza delle condizioni lavorative e salariali minime.[^426]
+<sup>2bis</sup> Le casse di disoccupazione pubbliche e private possono comunicare agli organi di cui all’articolo 7 della legge federale dell’8 ottobre 1999[^426] sui lavoratori distaccati in Svizzera i dati necessari per controllare l’osservanza delle condizioni lavorative e salariali minime.[^427]
 
-<sup>3</sup> In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’applicazione della presente legge possono essere pubblicati. L’anonimato degli assicurati dev’essere garantito.[^427]
+<sup>3</sup> In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’applicazione della presente legge possono essere pubblicati. L’anonimato degli assicurati dev’essere garantito.[^428]
 
 <sup>4</sup>
 
-Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a terzi alle condizioni seguenti:[^428]
+Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a terzi alle condizioni seguenti:[^429]
 
 - a. per i dati non personali: se la comunicazione è giustificata da un interesse preponderante;
 - b. per i dati personali: se, nel caso specifico, la persona interessata ha dato il suo consenso scritto o, qualora non sia possibile ottenerlo, le circostanze permettono di presumere che la comunicazione dei dati sia nell’interesse dell’assicurato.
@@ -1628,35 +1634,35 @@ Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comuni
 
 <sup>7</sup> I dati sono di norma comunicati per scritto e gratuitamente. Il Consiglio federale può prevedere la riscossione di un emolumento qualora sia necessario un particolare dispendio di lavoro.
 
-<sup>8</sup> I dati possono essere comunicati per via elettronica.[^429]
+<sup>8</sup> I dati possono essere comunicati per via elettronica.[^430]
 
-###### Art. 98[^430] Obbligo di comunicare i dati
+###### Art. 98[^431] Obbligo di comunicare i dati
 
 L’ufficio di compensazione dell’assicurazione contro la disoccupazione mette a disposizione dell’INSAI, contro indennità, i dati personali anonimizzati necessari per analizzare il rischio d’infortuni dei disoccupati.
 
-###### Art. 98a[^431] Rapporto con l’assicurazione militare
+###### Art. 98a[^432] Rapporto con l’assicurazione militare
 
-Di regola, le prestazioni giusta la legge federale del 19 giugno 1992[^432] sull’assicurazione militare, che concorrono con quelle secondo la presente legge, sono poziori.
+Di regola, le prestazioni giusta la legge federale del 19 giugno 1992[^433] sull’assicurazione militare, che concorrono con quelle secondo la presente legge, sono poziori.
 
-###### Art. 99[^433]
+###### Art. 99[^434]
 
-# Titolo settimo:[^434] Particolarità della procedura e dei rimedi giuridici
+# Titolo settimo:[^435] Particolarità della procedura e dei rimedi giuridici
 
 ###### Art. 100 Principi
 
-<sup>1</sup> Nei casi di cui agli articoli 36 capoverso 4, 45 capoverso 4, 59*c* nonché nei casi particolari di domande di risarcimento va emanata una formale decisione.[^435] Per il resto si applica, in deroga all’articolo 49 capoverso 1 LPGA[^436], la procedura semplificata di cui all’articolo 51 LPGA, ad esclusione dei casi in cui la domanda dell’interessato non è stata accolta o lo è stata solo parzialmente.
+<sup>1</sup> Nei casi di cui agli articoli 36 capoverso 4, 45 capoverso 4, 59*c* nonché nei casi particolari di domande di risarcimento va emanata una formale decisione.[^436] Per il resto si applica, in deroga all’articolo 49 capoverso 1 LPGA[^437], la procedura semplificata di cui all’articolo 51 LPGA, ad esclusione dei casi in cui la domanda dell’interessato non è stata accolta o lo è stata solo parzialmente.
 
-<sup>2</sup> In deroga all’articolo 52 capoverso 1 LPGA, i Cantoni possono conferire ai servizi cantonali la competenza in materia di opposizioni contro le decisioni emanate dagli uffici regionali di collocamento nell’ambito dell’articolo 85*b*.[^437]
+<sup>2</sup> In deroga all’articolo 52 capoverso 1 LPGA, i Cantoni possono conferire ai servizi cantonali la competenza in materia di opposizioni contro le decisioni emanate dagli uffici regionali di collocamento nell’ambito dell’articolo 85*b*.[^438]
 
-<sup>3</sup> Il Consiglio federale può disciplinare la competenza per territorio del tribunale cantonale delle assicurazioni in deroga all’articolo 58 capoversi 1 e 2 LPGA.[^438]
+<sup>3</sup> Il Consiglio federale può disciplinare la competenza per territorio del tribunale cantonale delle assicurazioni in deroga all’articolo 58 capoversi 1 e 2 LPGA.[^439]
 
-<sup>4</sup> Le opposizioni o i ricorsi contro le decisioni prese conformemente agli articoli 15 e 30 non hanno effetto sospensivo.[^439]
+<sup>4</sup> Le opposizioni o i ricorsi contro le decisioni prese conformemente agli articoli 15 e 30 non hanno effetto sospensivo.[^440]
 
-###### Art. 101[^440] Autorità speciale di ricorso
+###### Art. 101[^441] Autorità speciale di ricorso
 
-In deroga all’articolo 58 capoverso 1 LPGA[^441], le decisioni e le decisioni su ricorso della SECO, nonché le decisioni dell’ufficio di compensazione possono essere impugnate mediante ricorso al Tribunale amministrativo federale.
+In deroga all’articolo 58 capoverso 1 LPGA[^442], le decisioni e le decisioni su ricorso della SECO, nonché le decisioni dell’ufficio di compensazione possono essere impugnate mediante ricorso al Tribunale amministrativo federale.
 
-###### Art. 102[^442] Legittimazione speciale di ricorso
+###### Art. 102[^443] Legittimazione speciale di ricorso
 
 <sup>1</sup> Contro le decisioni dei servizi cantonali, degli uffici di collocamento regionali e delle casse, anche la SECO ha diritto di ricorrere davanti ai tribunali cantonali delle assicurazioni.
 
@@ -1676,9 +1682,9 @@ chiunque, mediante indicazioni inveritiere o incomplete o in altro modo, ottiene
 
 chiunque viola l’obbligo del segreto,
 
-chiunque, nell’esecuzione della presente legge, abusa del suo ufficio come impiegato di una cassa, a suo vantaggio o a vantaggio del titolare oppure a pregiudizio di terze persone,[^443]
+chiunque, nell’esecuzione della presente legge, abusa del suo ufficio come impiegato di una cassa, a suo vantaggio o a vantaggio del titolare oppure a pregiudizio di terze persone,[^444]
 
-è punito, se non si tratta di un crimine o di un delitto per cui il Codice penale[^444] commina una pena più grave, con la detenzione fino a sei mesi o con una pena pecuniaria fino a 180 aliquote giornaliere.[^445]
+è punito, se non si tratta di un crimine o di un delitto per cui il Codice penale[^445] commina una pena più grave, con la detenzione fino a sei mesi o con una pena pecuniaria fino a 180 aliquote giornaliere.[^446]
 
 ###### Art. 106 Contravvenzioni
 
@@ -1690,17 +1696,17 @@ chiunque si oppone a un controllo ordinato dal servizio competente o lo impedisc
 
 chiunque non riempie i moduli prescritti o li riempie in modo non conforme al vero,
 
-chiunque, nella sua qualità di impiegato di una cassa o di un organo di esecuzione cantonale espone intenzionalmente, nei conti o in altri documenti, la situazione della cassa in modo inesatto o incompleto, oppure[^446]
+chiunque, nella sua qualità di impiegato di una cassa o di un organo di esecuzione cantonale espone intenzionalmente, nei conti o in altri documenti, la situazione della cassa in modo inesatto o incompleto, oppure[^447]
 
 chiunque, come titolare della cassa di un’organizzazione, non tiene conti separati per le operazioni di pagamento o li utilizza contrariamente allo scopo,
 
-è punito con la multa, purché non si tratti di una fattispecie di cui all’articolo 105.[^447]
+è punito con la multa, purché non si tratti di una fattispecie di cui all’articolo 105.[^448]
 
 ###### Art. 107 Delitti e contravvenzioni nell’azienda
 
-Ai delitti e alle contravvenzioni, commessi nell’azienda di una persona giuridica, di una società di persone o di una ditta individuale oppure nell’azienda di una corporazione o di un istituto di diritto pubblico, sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^448] sul diritto penale amministrativo.
+Ai delitti e alle contravvenzioni, commessi nell’azienda di una persona giuridica, di una società di persone o di una ditta individuale oppure nell’azienda di una corporazione o di un istituto di diritto pubblico, sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^449] sul diritto penale amministrativo.
 
-###### Art. 108[^449]
+###### Art. 108[^450]
 
 # Titolo nono: Disposizioni finali
 
@@ -1712,19 +1718,19 @@ Ai delitti e alle contravvenzioni, commessi nell’azienda di una persona giurid
 
 Il Consiglio federale emana le disposizioni esecutive. Consulta dapprima i Cantoni e le organizzazioni interessate.
 
-###### Art. 110[^450] Vigilanza
+###### Art. 110[^451] Vigilanza
 
-Le autorità di vigilanza (art. 76 LPGA[^451]) provvedono segnatamente all’applicazione uniforme del diritto. Possono dare istruzioni agli organi di esecuzione.
+Le autorità di vigilanza (art. 76 LPGA[^452]) provvedono segnatamente all’applicazione uniforme del diritto. Possono dare istruzioni agli organi di esecuzione.
 
-###### Art. 110a e 110b[^452]
+###### Art. 110a e 110b[^453]
 
-###### Art. 111 e 112[^453]
+###### Art. 111 e 112[^454]
 
 ### Sezione 2: Cantoni
 
 ###### Art. 113
 
-<sup>1</sup> I Cantoni eseguono i provvedimenti loro affidati dalla presente legge e dal Consiglio federale. Emanano le disposizioni esecutive e le sottopongono all’approvazione della Confederazione[^454].
+<sup>1</sup> I Cantoni eseguono i provvedimenti loro affidati dalla presente legge e dal Consiglio federale. Emanano le disposizioni esecutive e le sottopongono all’approvazione della Confederazione[^455].
 
 <sup>2</sup>
 
@@ -1732,33 +1738,33 @@ I Cantoni:
 
 - a. gestiscono le casse cantonali previste nella presente legge;
 - b. designano i servizi competenti e le autorità di ricorso;
-- c.[^455] istituiscono uffici regionali di collocamento secondo l’articolo 85*b*;
-- d.[^456] istituiscono commissioni tripartite secondo l’articolo 85*c*[^457];
-- e.[^458] emanano le prescrizioni procedurali;
-- f.[^459] provvedono per una collaborazione efficace tra i servizi competenti per l’assicurazione contro la disoccupazione e per il collocamento;
-- g.[^460] designano cinque giorni festivi in cui sussiste il diritto all’indennità di disoccupazione secondo l’articolo 19[^461].
+- c.[^456] istituiscono uffici regionali di collocamento secondo l’articolo 85*b*;
+- d.[^457] istituiscono commissioni tripartite secondo l’articolo 85*c*[^458];
+- e.[^459] emanano le prescrizioni procedurali;
+- f.[^460] provvedono per una collaborazione efficace tra i servizi competenti per l’assicurazione contro la disoccupazione e per il collocamento;
+- g.[^461] designano cinque giorni festivi in cui sussiste il diritto all’indennità di disoccupazione secondo l’articolo 19[^462].
 
-<sup>3</sup> ...[^462]
+<sup>3</sup> ...[^463]
 
 ## Capitolo 2: Modificazioni, abrogazioni e proroga
 
 ### Sezione 1: Modificazioni
 
-###### Art. 114[^463]
+###### Art. 114[^464]
 
 ###### Art. 115 Legge federale sul contratto d’assicurazione
 
-...[^464]
+...[^465]
 
-###### Art. 116[^465]
+###### Art. 116[^466]
 
 ###### Art. 117 Codice delle obbligazioni
 
-...[^466]
+...[^467]
 
-###### Art. 117a[^467] Legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+###### Art. 117a[^468] Legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-...[^468]
+...[^469]
 
 ### Sezione 2: Abrogazioni
 
@@ -1768,48 +1774,48 @@ I Cantoni:
 
 Sono abrogati:
 
-- a. Il decreto federale dell’8 ottobre 1976[^469] sull’istituzione dell’assicurazione obbligatoria contro la disoccupazione (ordinamento transitorio);
-- b. La legge federale del 22 giugno 1951[^470] sull’assicurazione contro la disoccupazione;
-- c. I numeri I a III e VI del decreto federale del 20 giugno 1975[^471] che istituisce nel campo dell’assicurazione contro la disoccupazione e del mercato del lavoro provvedimenti atti a combattere le diminuzioni d’impiego e dei redditi.
-- d.[^472] il decreto federale del 19 marzo 1993[^473] su provvedimenti nell’ambito dell’assicurazione contro la disoccupazione.
+- a. Il decreto federale dell’8 ottobre 1976[^470] sull’istituzione dell’assicurazione obbligatoria contro la disoccupazione (ordinamento transitorio);
+- b. La legge federale del 22 giugno 1951[^471] sull’assicurazione contro la disoccupazione;
+- c. I numeri I a III e VI del decreto federale del 20 giugno 1975[^472] che istituisce nel campo dell’assicurazione contro la disoccupazione e del mercato del lavoro provvedimenti atti a combattere le diminuzioni d’impiego e dei redditi.
+- d.[^473] il decreto federale del 19 marzo 1993[^474] su provvedimenti nell’ambito dell’assicurazione contro la disoccupazione.
 
 <sup>2</sup> Le disposizioni abrogate s’applicano ancora ai fatti avvenuti prima dell’entrata in vigore della presente legge.
 
 ### Sezione 3: ...
 
-###### Art. 119[^474]
+###### Art. 119[^475]
 
-## Capitolo 3: Disposizioni transitorie[^475]
+## Capitolo 3: Disposizioni transitorie[^476]
 
-###### Art. 120 Casse riconosciute[^476]
+###### Art. 120 Casse riconosciute[^477]
 
 Le seguenti casse, fra quelle esistenti all’entrata in vigore della presente legge, sono considerate riconosciute senza una nuova procedura di riconoscimento;
 
 - a. le casse pubbliche il cui titolare è un Cantone e il cui campo d’attività si estende a tutto il Cantone;
 - b. le casse delle organizzazioni eccettuate le casse aziendali.
 
-###### Art. 120a[^477] Partecipazione della Confederazione negli anni 2006–2008
+###### Art. 120a[^478] Partecipazione della Confederazione negli anni 2006–2008
 
 <sup>1</sup> In deroga all’articolo 90*a*, negli anni 2006–2008 la partecipazione della Confederazione prevista nell’articolo 90 lettera b ammonta allo 0,12 per cento della somma dei salari soggetti a contribuzione.
 
 <sup>2</sup> Se il livello dei debiti del fondo di compensazione alla fine del 2006 o del 2007 raggiunge il 2,5 per cento della somma dei salari soggetti a contribuzione, la riduzione della partecipazione della Confederazione è soppressa.
 
-## Capitolo 4:[^478] Relazione con il diritto europeo
+## Capitolo 4:[^479] Relazione con il diritto europeo
 
-###### Art. 121[^479]
+###### Art. 121[^480]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^480] sulla libera circolazione delle persone:
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^481] sulla libera circolazione delle persone:
 
-- a. regolamento (CE) n. 883/2004[^481];
-- b. regolamento (CE) n. 987/2009[^482];
-- c. regolamento (CEE) n. 1408/71[^483];
-- d. regolamento (CEE) n. 574/72[^484].
+- a. regolamento (CE) n. 883/2004[^482];
+- b. regolamento (CE) n. 987/2009[^483];
+- c. regolamento (CEE) n. 1408/71[^484];
+- d. regolamento (CEE) n. 574/72[^485].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^485] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^486] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -1820,25 +1826,25 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 <sup>4</sup> Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione delle persone.
 
-## Capitolo 5:[^486] Referendum ed entrata in vigore
+## Capitolo 5:[^487] Referendum ed entrata in vigore
 
-###### Art. 122[^487]
+###### Art. 122[^488]
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:<br>art. 51 a 58 e 109: 1° gennaio 1983[^488]<sup><br></sup>disposizioni rimanenti: 1° gennaio 1984[^489]
+Data dell’entrata in vigore:<br>art. 51 a 58 e 109: 1° gennaio 1983[^489]<sup><br></sup>disposizioni rimanenti: 1° gennaio 1984[^490]
 
-# Disposizione transitoria della modifica del 22 marzo 2002[^490]
+# Disposizione transitoria della modifica del 22 marzo 2002[^491]
 
-# Disposizione transitoria della modifica del 19 marzo 2010 della legge sull’assicurazione contro la disoccupazione[^491]
+# Disposizione transitoria della modifica del 19 marzo 2010 della legge sull’assicurazione contro la disoccupazione[^492]
 
-# Disposizione transitoria della modifica del 21 giugno 2013[^492]
+# Disposizione transitoria della modifica del 21 giugno 2013[^493]
 
 Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazione, dedotto il capitale di esercizio necessario per la gestione, raggiunge almeno 0,5 miliardi di franchi, è riscosso un contributo dell’1 per cento sulla parte di salario che supera il guadagno massimo assicurato. La competenza del Consiglio federale di riscuotere un contributo massimo dell’1 per cento su tale parte di salario secondo l’articolo 90*c* capoverso 1 è soppressa.
 
-# Disposizione transitoria della modifica del 19 marzo 2021[^493]
+# Disposizione transitoria della modifica del 19 marzo 2021[^494]
 
 [^1]: Nuova abbreviazione giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325). Di questa mod. è tenuto conto in tutto il presente testo.
 [^2]: [CS 1 3; RU 1976 2001]. Alle disp. menzionate corrispondono ora gli art. 110 cpv. 1 lett. a e c nonché 114 della Cost. del 18 apr. 1999 (RS 101).
@@ -1959,7 +1965,7 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^117]: Nuovo testo giusta il n. I della LF del 30 set. 2011, in vigore dal 1° gen. 2012 (RU 2012 495; FF 2011 6469 6477).
 [^118]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^119]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^120]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^120]: Nuovo testo giusta l’all. n. 7 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
 [^121]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^122]: RS 830.1
 [^123]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
@@ -2193,7 +2199,7 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^351]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^352]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^353]: Introdotto dal n. I 3 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco e migliorare la competitività (RU 2011 4497; FF 2011 6005). Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2020 sulle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° lug. 2021 (RU 2021 373; FF 2019 6861).
-[^354]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione) (RU 2020 3847; FF 2020 5879). Nuovo testo giusta il n. III 4 della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
+[^354]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione) (RU 2020 3847; FF 2020 5879). Nuovo testo giusta il n. I della LF del 19 mar. 2021 (Contributo straordinario 2021 al fondo di compensazione), in vigore dal 20 mar. 2021 al 31 dic. 2021 (RU 2021 154; FF 2021 285).
 [^355]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione), in vigore dal 26 set. 2020 al 31 dic. 2022 (RU 2020 3847; FF 2020 5879).
 [^356]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^357]: [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]. Vedi ora: la LF del 7 ott. 2005 (RS 611.0).
@@ -2216,120 +2222,121 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^374]: RS 834.1
 [^375]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^376]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^377]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^378]: RS 830.1
-[^379]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^380]: RS 834.1
-[^381]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^382]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^383]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta l’all. n. 40 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^384]: Nuovo testo giusta l’all. n. 14 della lla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^385]: RS 831.10
-[^386]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^387]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
-[^388]: Nuovo testo giusta l’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^389]: Introdotta dall’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^390]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
-[^391]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^377]: Introdotto dall’all. n. 7 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^378]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^379]: RS 830.1
+[^380]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^381]: RS 834.1
+[^382]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^383]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^384]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta l’all. n. 40 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^385]: Nuovo testo giusta l’all. n. 14 della lla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^386]: RS 831.10
+[^387]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^388]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
+[^389]: Nuovo testo giusta l’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^390]: Introdotta dall’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^391]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
 [^392]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^393]: RS 823.11
-[^394]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^393]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^394]: RS 823.11
 [^395]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
 [^396]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^397]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^398]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2011 1167; FF 2008 6761). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^399]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2011 1167; FF 2008 6761). Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^400]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^401]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^402]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
-[^403]: RS 830.1
-[^404]: Nuovo testo giusta l’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^405]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^406]: Introdotta dall’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^407]: Introdotta dall’all. n. 3 della LF del 14 dic. 2012, in vigore dal 1° gen. 2014 (RU 2013 4375; FF 2010 3889, 2011 6503).
-[^408]: RS 142.20
-[^409]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il testo.
-[^410]: RS 642.11
-[^411]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^412]: RS 431.01
-[^413]: Introdotta dall’all. n. 14 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 20 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^414]: RS 121
-[^415]: RS 281.1
-[^416]: Introdotto dall’all. n. 32 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^417]: RS 210
-[^418]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^419]: RS 142.20
-[^420]: RS 0.142.112.681
-[^421]: Introdotto dall’all. n. 14 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogato dall’all. n. II 20 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^422]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^423]: RS 822.41
-[^424]: Nuovo testo giusta l’all. n. 8 della L del 17 giu. 2005 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
-[^425]: RS 823.20
-[^426]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^427]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^397]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^398]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^399]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2011 1167; FF 2008 6761). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^400]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2011 1167; FF 2008 6761). Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^401]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^402]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^403]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772; FF 2000 205).
+[^404]: RS 830.1
+[^405]: Nuovo testo giusta l’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^406]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^407]: Introdotta dall’all. n. 14 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^408]: Introdotta dall’all. n. 3 della LF del 14 dic. 2012, in vigore dal 1° gen. 2014 (RU 2013 4375; FF 2010 3889, 2011 6503).
+[^409]: RS 142.20
+[^410]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il testo.
+[^411]: RS 642.11
+[^412]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^413]: RS 431.01
+[^414]: Introdotta dall’all. n. 14 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 20 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^415]: RS 121
+[^416]: RS 281.1
+[^417]: Introdotto dall’all. n. 32 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^418]: RS 210
+[^419]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^420]: RS 142.20
+[^421]: RS 0.142.112.681
+[^422]: Introdotto dall’all. n. 14 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogato dall’all. n. II 20 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^423]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^424]: RS 822.41
+[^425]: Nuovo testo giusta l’all. n. 8 della L del 17 giu. 2005 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
+[^426]: RS 823.20
+[^427]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^428]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^429]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
-[^430]: Nuovo testo giusta l’all. n. 4 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
-[^431]: Introdotto dall’all. n. 8 della LF del 19 giu. 1992 sull’assicurazione militare, in vigore dal 1° gen. 1994 (RU 1993 3043; FF 1990 III 185).
-[^432]: RS 833.1
-[^433]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^434]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^435]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^436]: RS 830.1
-[^437]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^438]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
-[^439]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta il n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^440]: Nuovo testo giusta l’all. n. 115 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^441]: RS 830.1
-[^442]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
-[^443]: Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^444]: RS 311.0
-[^445]: Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^446]: Nuovo testo del comma giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^447]: Nuovo testo del per. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^448]: RS 313.0
-[^449]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^450]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^451]: RS 830.1
-[^452]: Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^453]: Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
-[^454]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^455]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^429]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^430]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° lug. 2021 (RU 2021 338; FF 2019 3659).
+[^431]: Nuovo testo giusta l’all. n. 4 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
+[^432]: Introdotto dall’all. n. 8 della LF del 19 giu. 1992 sull’assicurazione militare, in vigore dal 1° gen. 1994 (RU 1993 3043; FF 1990 III 185).
+[^433]: RS 833.1
+[^434]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^435]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^436]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^437]: RS 830.1
+[^438]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^439]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
+[^440]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta il n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^441]: Nuovo testo giusta l’all. n. 115 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^442]: RS 830.1
+[^443]: Nuovo testo giusta il n. I della LF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3475; FF 2002 715).
+[^444]: Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^445]: RS 311.0
+[^446]: Nuovo testo del comma giusta n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^447]: Nuovo testo del comma giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^448]: Nuovo testo del per. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^449]: RS 313.0
+[^450]: Abrogato dall’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^451]: Nuovo testo giusta l’all. n. 16 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^452]: RS 830.1
+[^453]: Introdotti dal n. I della LF del 23 giu. 1995 (RU 1996 273; FF 1994 I 312). Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^454]: Abrogati dal n. I della LF del 22 mar. 2002, con effetto dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
+[^455]: Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 [^456]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^457]: Ora: secondo l’art. 85d.
-[^458]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^459]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^457]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^458]: Ora: secondo l’art. 85d.
+[^459]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
 [^460]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^461]: Questo art. è ora abrogato.
-[^462]: Abrogato dal n. I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^463]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^464]: La mod. può essere consultata alla RU 1982 2184.
-[^465]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^466]: La mod. può essere consultata alla RU 1982 2184.
-[^467]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1997 (RU 1996 273, 1997 60 II 1 806; FF 1994 I 312).
-[^468]: La mod. può essere consultata alla RU 1996 273.
-[^469]: [RU 1977 208, 1982 166 1894]
-[^470]: [RU 1951 1197, 1959 535, 1965 321 art. 61, 1967 26, 1968 93, 1973 1535, 1975 1078 n. I II VI, 1977 208 art. 38 cpv. 1 lett. a, 1981 224, 1982 1209]
-[^471]: [RU 1975 1078, 1977 208 art. 37]
-[^472]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
-[^473]: [RU 1993 1066]
-[^474]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^475]: Nuovo testo giusta il n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
-[^476]: Introdotta dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
-[^477]: Introdotto dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
-[^478]: Introdotto dal n. I 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
-[^479]: Nuovo testo giusta l’all. n. 10 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^480]: RS 0.142.112.681
-[^481]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^482]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^483]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^484]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^485]: RS 0.632.31
-[^486]: Originario cap. 4.
-[^487]: Originario art. 121.
-[^488]: DCF del 6 dic. 1982
-[^489]: O del 31 ago. 1983 (RU 1983 1204).
-[^490]: RU 2003 1728. Abrogata dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^491]: RU 2011 1167. Abrogata dal n. II della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 3519; FF 2013 1645).
-[^492]: RU 2013 3519; FF 2013 1645
-[^493]: RU 2021 153; FF 2021 285. In vigore fino al 30 giu. 2021
+[^461]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^462]: Questo art. è ora abrogato.
+[^463]: Abrogato dal n. I della LF del 23 giu. 1995, con effetto dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^464]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^465]: La mod. può essere consultata alla RU 1982 2184.
+[^466]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^467]: La mod. può essere consultata alla RU 1982 2184.
+[^468]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1997 (RU 1996 273, 1997 60 II 1 806; FF 1994 I 312).
+[^469]: La mod. può essere consultata alla RU 1996 273.
+[^470]: [RU 1977 208, 1982 166 1894]
+[^471]: [RU 1951 1197, 1959 535, 1965 321 art. 61, 1967 26, 1968 93, 1973 1535, 1975 1078 n. I II VI, 1977 208 art. 38 cpv. 1 lett. a, 1981 224, 1982 1209]
+[^472]: [RU 1975 1078, 1977 208 art. 37]
+[^473]: Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996 273; FF 1994 I 312).
+[^474]: [RU 1993 1066]
+[^475]: Abrogato dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^476]: Nuovo testo giusta il n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^477]: Introdotta dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^478]: Introdotto dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^479]: Introdotto dal n. I 12 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
+[^480]: Nuovo testo giusta l’all. n. 10 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^481]: RS 0.142.112.681
+[^482]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^483]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^484]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^485]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^486]: RS 0.632.31
+[^487]: Originario cap. 4.
+[^488]: Originario art. 121.
+[^489]: DCF del 6 dic. 1982
+[^490]: O del 31 ago. 1983 (RU 1983 1204).
+[^491]: RU 2003 1728. Abrogata dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^492]: RU 2011 1167. Abrogata dal n. II della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 3519; FF 2013 1645).
+[^493]: RU 2013 3519; FF 2013 1645
+[^494]: RU 2021 153; FF 2021 285. In vigore fino al 30 giu. 2021
