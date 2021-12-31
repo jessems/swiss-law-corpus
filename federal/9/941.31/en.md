@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Federal Act of 20 June 1933 on the Control of the Trade in Precious Metals and Precious Metal Articles (Precious Metals Control Act, PMCA)"
 short: "PMCA"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20200101/en/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20200101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20220101/en/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act <br>on the Control of the Trade in Precious Metals <br>and Precious Metal Articles <br>(Precious Metals Control Act, PMCA)**[^1]**
 
-of 20 June 1933 (Status as of 1 January 2020)
+of 20 June 1933 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -615,7 +615,9 @@ Articles that were manufactured before the commencement of the Amendment of 17 J
 
 # Final provision to the amendment of 15 June 2018[^87]
 
-Trade assayers who are newly subject to an authorisation requirement at the time of the amendment to this Act coming into force shall report to FINMA within six months of the amendment of 15 June 2018 coming into force. They must satisfy the requirements and submit an authorisation application within two years of the amendment coming into force. They may continue to perform their activity until a decision has been made concerning authorisation.
+<sup>1</sup> Trade assayers and group companies that, at the time of entry into force of the amendment of 15 June 2018, have a licence from FINMA in accordance with Article 14 of the AMLA[^88] in the version of 1 January 2009[^89] must appoint an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* of the Federal Act of 16 December 2005[^90] on the Licensing and Oversight of Auditors to conduct an audit in accordance with Article 24 of the FINMASA[^91].
+
+<sup>2</sup> Trade assayers and group companies that, at the time of entry into force of the amendment of 15 June 2018, are affiliated to a recognised self-regulatory organisation in accordance with Article 24 of the AMLA shall remain subject to its supervision.
 
 Annex 1
 
@@ -748,4 +750,8 @@ Annex 2
 [^84]: [AS 9 266]
 [^85]: FCD of 8 May 1934 (AS 50 345).
 [^86]: AS 1995 3102; BBl 1993 II 1033
-[^87]: AS 2018 5247, 2019 4631; BBl 2015 8901
+[^87]: AS 2018 5247, 2019 4631; BBl 2015 8901. Amended by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^88]: SR 955.0
+[^89]: AS 2008 5207
+[^90]: SR 221.302
+[^91]: SR 956.1

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Legge federale del 20 giugno 1933 sul controllo del commercio in metalli preziosi e in lavori di metalli preziosi (Legge sul controllo dei metalli preziosi, LCMP)"
 short: "LCMP"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20200101/it/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20220101/it/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sul controllo del commercio in metalli preziosi <br>e in lavo
 
 (Legge sul controllo dei metalli preziosi, LCMP)**[^1]**
 
-del 20 giugno 1933 (Stato 1° gennaio 2020)
+del 20 giugno 1933 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -619,7 +619,9 @@ Gli oggetti fabbricati prima dell’entrata in vigore della modificazione del 17
 
 # Disposizione finale della modifica del 15 giugno 2018[^81]
 
-I saggiatori del commercio che non sottostavano all’obbligo di autorizzazione secondo il diritto anteriore ma che sottostanno a tale obbligo in virtù della modifica del 15 giugno 2018 devono annunciarsi alla FINMA entro sei mesi dalla sua entrata in vigore. Entro due anni dalla stessa data devono adempiere i requisiti previsti dalla presente legge e presentare una domanda di autorizzazione. Possono proseguire la loro attività fino alla decisione concernente l’autorizzazione.
+<sup>1</sup> I saggiatori del commercio e le società del gruppo che all’entrata in vigore della modifica del 15 giugno 2018 dispongono di un’autorizzazione della FINMA secondo l’articolo 14 LRD[^82] nella versione del 1° gennaio 2009[^83] devono incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* della legge del 16 dicembre 2005[^84] sui revisori di effettuare una verifica conformemente all’articolo 24 LFINMA[^85].
+
+<sup>2</sup> I saggiatori del commercio e le società del gruppo che all’entrata in vigore della modifica del 15 giugno 2018 sono affiliati a un organismo di autodisciplina riconosciuto conformemente all’articolo 24 LRD rimangono sottoposti alla sua vigilanza.
 
 Allegato 1
 
@@ -742,4 +744,8 @@ Allegato 2
 [^78]: [RU 9 266]
 [^79]: DCF dell’8 mag. 1934 (RU 50 419).
 [^80]: RU 1995 3102
-[^81]: RU 2018 5247, 2019 4631; FF 2015 7293
+[^81]: RU 2018 5247, 2019 4631, ; FF 2015 7293. Nuovo testo giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
+[^82]: RS 955.0
+[^83]: RU 2008 5207
+[^84]: RS 221.302
+[^85]: RS 956.1
