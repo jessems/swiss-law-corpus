@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193049/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211855/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ contributions résiduelles des pouvoirs
 publics pour les organisations de soins à
 domicile et les infirmières et infirmiers
 indépendants
-du 02.12.2020 (état 01.01.2021)
+du 01.12.2021 (état 01.01.2022)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -46,8 +46,8 @@ les coûts facturables pour les prestations de soins au sens de l’article
 soins de longue durée, et
 les contributions résiduelles des pouvoirs publics aux coûts des soins
 pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3
-et 4 de l’ordonnance sur la planification et le financement des soins
-de longue durée.
+et 4 de l’ordonnance sur la planification et le financement des soins de
+longue durée.
 
 * Tableaux des modifications à la fin du document
 
@@ -55,12 +55,11 @@ de longue durée.
 
 805.130
 Art. 2
-
-Coûts facturables 2021
-
-Les coûts facturables pour les prestations de soins s’élèvent, par heure,
-à:
 1
+
+Coûts facturables 2022
+
+Les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
 a)
 b)
@@ -72,7 +71,7 @@ c)
 
 Art. 3
 
-Contributions résiduelles 2021
+Contributions résiduelles 2022
 
 Les contributions résiduelles des pouvoirs publics aux coûts de soins
 s’élèvent, par heure, à:
@@ -113,7 +112,8 @@ Art. 5
 
 Dispositions finales
 
-Le département en charge de la santé est chargé de l’exécution du présent arrêté.
+Le département en charge de la santé est chargé de l’exécution du présent
+arrêté.
 1
 
 2
@@ -122,11 +122,11 @@ Le département en charge de la santé est chargé de l’exécution du présent
 
 Tableau des modifications par date de décision
 Décision
-02.12.2020
+01.12.2021
 
 Entrée en
 vigueur
-01.01.2021
+01.01.2022
 
 Elément
 
@@ -139,7 +139,7 @@ Acte législatif
 première
 version
 
-RO/AGS 2020-123
+RO/AGS 2021-165
 
 3
 
@@ -152,13 +152,13 @@ Décision
 
 Acte législatif
 
-02.12.2020
+01.12.2021
 
 4
 
 Entrée en
 vigueur
-01.01.2021
+01.01.2022
 
 Modification
 
@@ -167,4 +167,4 @@ Source publication
 première
 version
 
-RO/AGS 2020-123
+RO/AGS 2021-165

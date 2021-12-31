@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193049/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "pdf"
 ---
@@ -17,12 +17,12 @@ Kosten und der Restbeiträge der öffentlichen
 Hand für die Organisationen für
 Krankenpflege zu Hause und die
 selbstständigen Pflegefachpersonen
-vom 02.12.2020 (Stand 01.01.2021)
+vom 01.12.2021 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Krankenversicherung vom 18.
-März 1994 (KVG), insbesondere Artikel 25a;
+eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
+1994 (KVG), insbesondere Artikel 25a;
 eingesehen die Verordnung des Eidgenössischen Departements des Innern
 über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29.
 September 1995 (KLV);
@@ -36,7 +36,8 @@ Art. 1
 
 Allgemeine Bestimmungen
 
-Der vorliegende Beschluss regelt für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen:
+Der vorliegende Beschluss regelt für die Organisationen für Krankenpflege
+zu Hause und die selbstständigen Pflegefachpersonen:
 1
 
 a)
@@ -46,9 +47,9 @@ b)
 die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
 Absatz 2 der Verordnung über die Planung und die Finanzierung der
 Langzeitpflege, und
-die Restfinanzierung der öffentlichen Hand an den Pflegekosten der
-im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4
-der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
+die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im
+Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der
+Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -71,9 +72,9 @@ c)
 Art. 3
 1
 
-Fakturierbare Kosten 2021
+Fakturierbare Kosten 2022
 
-Restbeitrag 2021
+Restbeitrag 2022
 
 Die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Stunde:
 
@@ -107,8 +108,7 @@ Art. 4
 Entschädigung für die Grundversorgung für öffentliche-rechtliche Organisationen mit kantonalem Leistungsauftrag
 
 Für die Organisationen mit einem kantonalen Leistungsauftrag wird eine
-Entschädigung von 4 Franken für die Grundversorgung pro fakturierter
-Stunde entrichtet.
+Entschädigung von 4 Franken für die Grundversorgung pro fakturierter Stunde entrichtet.
 1
 
 Art. 5
@@ -125,10 +125,10 @@ dieses Beschlusses beauftragt.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-02.12.2020
+01.12.2021
 
 Inkrafttreten
-01.01.2021
+01.01.2022
 
 Element
 Erlass
@@ -137,7 +137,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-123
+RO/AGS 2021-165
 
 3
 
@@ -150,13 +150,13 @@ Erlass
 4
 
 Beschluss
-02.12.2020
+01.12.2021
 
 Inkrafttreten
-01.01.2021
+01.01.2022
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-123
+RO/AGS 2021-165
