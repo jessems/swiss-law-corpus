@@ -4,8 +4,8 @@ sr: "672.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/6"
 title: "Ordinanza del 22 dicembre 2004 concernente lo sgravio fiscale dei dividendi svizzeri da partecipazioni determinanti di società straniere"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20070101/it/xml/fedlex-data-admin-ch-eli-cc-2005-6-20070101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-6-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza<br>concernente lo sgravio fiscale dei dividendi svizzeri<br>da partecipazioni determinanti di società straniere
 
-del 22 dicembre 2004 (Stato 1° gennaio 2007)
+del 22 dicembre 2004 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 1 e 2 capoverso 1 lettera a del decreto federale del 22 giugno 1951<sup>[^1]</sup> concernente l’esecuzione delle convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di doppia imposizione;<br>in esecuzione delle convenzioni concluse dalla Svizzera per evitare la doppia imposizione (convenzioni di doppia imposizione) e di altri trattati internazionali aventi parimenti per oggetto l’imposizione dei dividendi (altri trattati internazionali),
+visto l’articolo 35 capoverso 1 della legge federale del 18 giugno 2021[^1] concernente l’esecuzione delle convenzioni internazionali in ambito fiscale; <br>in esecuzione delle convenzioni concluse dalla Confederazione per evitare la doppia imposizione (convenzioni per evitare la doppia imposizione) e di altri trattati internazionali aventi parimenti per oggetto l’imposizione dei dividendi (altri trattati internazionali),[^2]
 
 ordina:
 
@@ -25,7 +25,7 @@ ordina:
 
 <sup>1</sup> La presente ordinanza disciplina la procedura di dichiarazione per il tramite della quale è effettuato alla fonte lo sgravio fiscale dei dividendi da partecipazioni determinanti previsto dalle convenzioni di doppia imposizione e da altri trattati internazionali.
 
-<sup>2</sup> Essa si applica alle società svizzere che devono riscuotere l’imposta alla fonte sui dividendi conformemente alla legge federale del 13 ottobre 1965[^2] su l’imposta preventiva e nelle quali detiene una partecipazione determinante una società di capitali residente di uno Stato con il quale la Svizzera ha concluso una convenzione di doppia imposizione o un altro trattato internazionale (società straniera).
+<sup>2</sup> Essa si applica alle società svizzere che devono riscuotere l’imposta alla fonte sui dividendi conformemente alla legge federale del 13 ottobre 1965[^3] su l’imposta preventiva e nelle quali detiene una partecipazione determinante una società di capitali residente di uno Stato con il quale la Svizzera ha concluso una convenzione di doppia imposizione o un altro trattato internazionale (società straniera).
 
 ###### Art. 2 Partecipazione determinante
 
@@ -55,7 +55,7 @@ La società svizzera che versa i dividendi deve informare tempestivamente l’AF
 
 <sup>2</sup> Il capoverso 1 è parimenti applicabile se l’autorizzazione non è ancora stata concessa o se la richiesta non ha potuto essere presentata tempestivamente per motivi importanti. In quest’ultimo caso, il modulo 108 va inoltrato unitamente alla richiesta. L’imposta preventiva e un eventuale interesse di mora sono riscossi posticipatamente se dall’esame ai sensi dell’articolo 3 capoverso 3 risulta che vi è stato abuso della procedura di dichiarazione. L’AFC emana una decisione se la riscossione posticipata dell’imposta preventiva è contestata.
 
-###### Art. 6[^3] Rimedi giuridici
+###### Art. 6[^4] Rimedi giuridici
 
 <sup>1</sup> I ricorsi contro le decisioni dell’AFC sono retti dalle disposizioni generali concernenti l’organizzazione giudiziaria.
 
@@ -76,5 +76,6 @@ L’AFC può trasmettere un duplicato dei moduli 108 alle autorità fiscali stra
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 [^1]: RS 672.2
-[^2]: RS 642.21
-[^3]: Nuovo testo giusta il n. II 50 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^2]: Nuovo testo giusta il n. II 2 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 704).
+[^3]: RS 642.21
+[^4]: Nuovo testo giusta il n. II 50 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).

@@ -4,8 +4,8 @@ sr: "672.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/6"
 title: "Ordonnance du 22 décembre 2004 sur le dégrèvement des dividendes suisses payés dans les cas de participations importantes détenues par des sociétés étrangères"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-6-20070101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-6-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordonnance<br>sur le dégrèvement des dividendes suisses payés dans les cas de participations importantes détenues par des sociétés étrangères
 
-du 22 décembre 2004 (Etat le 1<sup>er</sup> janvier 2007)
+du 22 décembre 2004 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 1 et 2, al. 1, let. a, de l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions (conventions de double imposition)<sup>[^1]</sup>,<br>en exécution de ces conventions de double imposition et d’autres traités internationaux qui portent également sur l’imposition des dividendes (autres traités internationaux),
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^1], <br>en exécution des conventions conclues par la Confédération en vue d’éviter les doubles impositions (conventions contre les doubles impositions) et d’autres traités internationaux qui portent également sur l’imposition des dividendes (autres traités internationaux),[^2]
 
 arrête:
 
@@ -25,7 +25,7 @@ arrête:
 
 <sup>1</sup> La présente ordonnance règle, pour les cas de participations importantes, la procédure de déclaration par laquelle le dégrèvement de l’impôt sur les dividendes, prévu par une convention de double imposition ou par un autre traité international, est opéré à la source.
 
-<sup>2</sup> Elle s’applique aux sociétés suisses qui perçoivent un impôt à la source sur les dividendes conformément à la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^2] et dans lesquelles une société de capitaux, qui est un résident d’un Etat avec lequel la Suisse a conclu une convention de double imposition (société étrangère), détient une participation importante.
+<sup>2</sup> Elle s’applique aux sociétés suisses qui perçoivent un impôt à la source sur les dividendes conformément à la loi fédérale du 13 octobre 1965 sur l’impôt anticipé[^3] et dans lesquelles une société de capitaux, qui est un résident d’un Etat avec lequel la Suisse a conclu une convention de double imposition (société étrangère), détient une participation importante.
 
 ###### Art. 2 Participation importante
 
@@ -55,7 +55,7 @@ La société suisse qui verse les dividendes avise immédiatement l’AFC dès q
 
 <sup>2</sup> L’al. 1 est également applicable si l’autorisation n’a pas encore été accordée ou si la demande d’autorisation n’a pas pu être déposée à temps pour de justes motifs. Dans ce dernier cas, la demande doit être déposée ultérieurement avec la formule 108. Si la vérification selon l’art. 3, al. 3 révèle que la procédure de déclaration a été utilisée abusivement, l’impôt anticipé et, le cas échéant, les intérêts moratoires sont perçus après coup. Si la perception ultérieure de l’impôt est contestée, l’AFC rend une décision.
 
-###### Art. 6[^3] Voies de droit
+###### Art. 6[^4] Voies de droit
 
 <sup>1</sup> Les décisions de l’AFC sont sujettes à recours conformément aux dispositions générales de la procédure fédérale.
 
@@ -76,5 +76,6 @@ L’AFC peut transmettre aux autorités fiscales étrangères compétentes un du
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2005.
 
 [^1]: RS 672.2
-[^2]: RS 642.21
-[^3]: Nouvelle teneur selon le ch. II 50 de l'O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^2]: Nouvelle teneur selon le ch. II 2 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^3]: RS 642.21
+[^4]: Nouvelle teneur selon le ch. II 50 de l'O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).

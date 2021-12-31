@@ -4,8 +4,8 @@ sr: "672.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/6"
 title: "Verordnung vom 22. Dezember 2004 über die Steuerentlastung schweizerischer Dividenden aus wesentlichen Beteiligungen ausländischer Gesellschaften"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2005-6-20070101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-6-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung<br>über die Steuerentlastung schweizerischer Dividenden <br>aus wesentlichen Beteiligungen ausländischer <br>Gesellschaften
 
-vom 22. Dezember 2004 (Stand am 1. Januar 2007)
+vom 22. Dezember 2004 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 1 und 2 Absatz 1 Buchstabe a des Bundesbeschlusses vom 22. Juni 1951[^1] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung,<br>in Ausführung der vom Bund abgeschlossenen Abkommen zur Vermeidung der Doppelbesteuerung (Doppelbesteuerungsabkommen) und anderer Staatsverträge, <br>die ebenfalls die Besteuerung von Dividenden zum Gegenstand haben <br>(anderer Staatsvertrag),
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^1] über die Durchführung von internationalen Abkommen im Steuerbereich, <br>in Ausführung der vom Bund abgeschlossenen Abkommen zur Vermeidung der Doppelbesteuerung (Doppelbesteuerungsabkommen) und anderer Staatsverträge, die ebenfalls die Besteuerung von Dividenden zum Gegenstand haben (anderer Staatsvertrag),[^2]
 
 verordnet:
 
@@ -25,7 +25,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung regelt das Meldeverfahren, mit dem die in einem Doppelbesteuerungsabkommen oder in einem anderen Staatsvertrag für wesentliche Beteiligungen vorgesehene Steuerentlastung von Dividenden an der Quelle erfolgt.
 
-<sup>2</sup> Sie gilt für schweizerische Gesellschaften, die nach dem Bundesgesetz vom 13. Oktober 1965[^2] über die Verrechnungssteuer Steuern auf Dividenden zu erheben haben und an denen eine Kapitalgesellschaft wesentlich beteiligt ist, die in einem Staat ansässig ist, mit dem die Schweiz ein Doppelbesteuerungsabkommen oder einen anderen Staatsvertrag abgeschlossen hat (ausländische Gesellschaft).
+<sup>2</sup> Sie gilt für schweizerische Gesellschaften, die nach dem Bundesgesetz vom 13. Oktober 1965[^3] über die Verrechnungssteuer Steuern auf Dividenden zu erheben haben und an denen eine Kapitalgesellschaft wesentlich beteiligt ist, die in einem Staat ansässig ist, mit dem die Schweiz ein Doppelbesteuerungsabkommen oder einen anderen Staatsvertrag abgeschlossen hat (ausländische Gesellschaft).
 
 ###### Art. 2 Wesentliche Beteiligung
 
@@ -55,7 +55,7 @@ Die die Dividenden zahlende schweizerische Gesellschaft muss der ESTV unverzügl
 
 <sup>2</sup> Absatz 1 gilt auch, wenn die Bewilligung noch nicht erteilt oder das Gesuch aus wichtigen Gründen nicht rechtzeitig eingereicht wurde. Im letzteren Fall ist das Formular 108 zusammen mit dem Gesuch nachzureichen. Ergibt die Prüfung nach Artikel 3 Absatz 3, dass vom Meldeverfahren zu Unrecht Gebrauch gemacht wurde, so werden die Verrechnungssteuer und ein allfälliger Verzugszins nacherhoben. Wird die Nacherhebung bestritten, so trifft die ESTV einen Entscheid.
 
-###### Art. 6[^3] Rechtsmittel
+###### Art. 6[^4] Rechtsmittel
 
 <sup>1</sup> Entscheide der ESTV unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -76,5 +76,6 @@ Die ESTV kann den zuständigen ausländischen Steuerbehörden Doppel der Formula
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 [^1]: SR 672.2
-[^2]: SR 642.21
-[^3]: Fassung gemäss Ziff. II 50 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^2]: Fassung gemäss Ziff. II 2 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^3]: SR 642.21
+[^4]: Fassung gemäss Ziff. II 50 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
