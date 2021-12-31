@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/5099/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/7469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la vidéosurveillance
 
 (LVid)
 
-du 07.12.2010 (version entrée en vigueur le 01.01.2012)
+du 07.12.2010 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -76,7 +76,7 @@ Décrète:
 - a) le respect des exigences de proportionnalité fixées à l'article 4 al. 1 let. a paraît établi;
 - b) les mesures énoncées dans le règlement d'utilisation paraissent suffisantes pour assurer le respect des exigences générales et la protection des données.
 
-<sup>2</sup> Le préfet est l'autorité compétente pour délivrer l'autorisation; il statue après avoir pris le préavis de l'Autorité cantonale de la transparence et de la protection des données et, le cas échéant, de la commune sur le territoire de laquelle l'installation est envisagée. Les organes de préavis reçoivent une copie de la décision.
+<sup>2</sup> Le préfet est l'autorité compétente pour délivrer l'autorisation; il statue après avoir pris le préavis de l'Autorité cantonale de la transparence, de la protection des données et de la médiation et, le cas échéant, de la commune sur le territoire de laquelle l'installation est envisagée. Les organes de préavis reçoivent une copie de la décision.
 
 <sup>3</sup> Lorsque la demande d'autorisation émane d'un organe public, elle doit, le cas échéant, avoir été préalablement approuvée par la Direction du Conseil d'Etat dont dépend ou à laquelle est rattaché cet organe ou dont relève l'activité exercée dans les lieux placés sous vidéosurveillance. La Direction concernée reçoit une copie de la décision.
 
@@ -139,11 +139,13 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 07.12.2010 | Acte | acte de base | 01.01.2012 | 2010_149 |
+| 07.10.2021 | Art. 5 al. 2 | modifié | 01.01.2022 | 2021_121 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.12.2010 | 01.01.2012 | 2010_149 |
+| Art. 5 al. 2 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 
 [^1]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2012 (ACE 08.02.2011).

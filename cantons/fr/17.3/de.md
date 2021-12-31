@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/5099/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.3/versions/7469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Videoüberwachung
 
 (VidG)
 
-vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2012)
+vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -76,7 +76,7 @@ beschliesst:
 - a) der Grundsatz der Verhältnismässigkeit nach Artikel 4 Abs. 1 Bst. a eingehalten erscheint;
 - b) die im Benutzungsreglement aufgeführten Massnahmen ausreichend erscheinen, um die allgemeinen Anforderungen und den Datenschutz einzuhalten.
 
-<sup>2</sup> Die Oberamtsperson ist für die Ausstellung der Bewilligung zuständig; sie entscheidet nach Einholen der Stellungnahme der kantonalen Behörde für Öffentlichkeit und Datenschutz und gegebenenfalls derjenigen Gemeinde, auf deren Gebiet die Einrichtung der Überwachungsanlage vorgesehen ist. Den Organen, die Stellung genommen haben, wird eine Kopie des Entscheides zugestellt.
+<sup>2</sup> Die Oberamtsperson ist für die Ausstellung der Bewilligung zuständig; sie entscheidet nach Einholen der Stellungnahme der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation und gegebenenfalls derjenigen Gemeinde, auf deren Gebiet die Einrichtung der Überwachungsanlage vorgesehen ist. Den Organen, die Stellung genommen haben, wird eine Kopie des Entscheides zugestellt.
 
 <sup>3</sup> Wird das Gesuch von einem Verwaltungsorgan eingereicht, so muss vorgängig die Zustimmung derjenigen Direktion des Staatsrates eingeholt werden, welcher das Organ angehört oder zugeordnet ist oder in deren Zuständigkeitsbereich die Tätigkeit fällt, die im zu überwachenden Raum ausgeübt wird. Die Direktion erhält eine Kopie des Entscheids.
 
@@ -139,11 +139,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 07.12.2010 | Erlass | Grunderlass | 01.01.2012 | 2010_149 |
+| 07.10.2021 | Art. 5 Abs. 2 | geändert | 01.01.2022 | 2021_121 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.12.2010 | 01.01.2012 | 2010_149 |
+| Art. 5 Abs. 2 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 
 [^1]: Datum des Inkrafttretens: 1. Januar 2012 (StRB 08.02.2011).
