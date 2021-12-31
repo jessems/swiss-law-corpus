@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.1"
 title: "Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.1/versions/6344/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.1/versions/6950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und i
 
 (JaG)
 
-vom 14.11.1996 (Fassung in Kraft getreten am 01.04.2019)
+vom 14.11.1996 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -469,44 +469,30 @@ beschliesst:
 
 ###### Art. 54 Übertretungen
 
-<sup>1</sup> Mit Busse bis zu 3000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:
+<sup>1</sup> Mit Busse bis zu 3000 Franken wird bestraft, wer:
 
 - a) gegen die Bestimmungen der Artikel 9, 11, 14 und 18 dieses Gesetzes verstösst;
 - b) gegen die Bestimmungen der Ausführungsgesetzgebung verstösst.
 
 <sup>2</sup> Fällt der fragliche Sachverhalt jedoch unter die Strafbestimmungen des Bundesgesetzes, so sind diese anwendbar.
 
-<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
+<sup>2a</sup> Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 
-<sup>4</sup> Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben vorbehalten.
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar; ausgenommen sind Widerhandlungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden.
 
-###### Art. 54a Ordnungsbussen – Grundsatz
+<sup>4</sup> …
 
-<sup>1</sup> Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
+###### Art. 54a …
 
-<sup>2</sup> Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
+###### Art. 54b …
 
-###### Art. 54b Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
+###### Art. 54c …
 
-<sup>1</sup> Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt, und es wird eine Gesamtbusse auferlegt.
-
-###### Art. 54c Ordnungsbussen – Zuständigkeit und Art der Strafe
-
-<sup>1</sup> Das Aufsichtspersonal des Amts stellt die Übertretungen fest.
-
-<sup>2</sup> Gegebenenfalls verhängt es Ordnungsbussen mit offiziellem Formular.
-
-###### Art. 54d Ordnungsbussen – Bezahlung oder Anzeige
-
-<sup>1</sup> Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse sofort oder innert 30 Tagen bezahlen.
-
-<sup>2</sup> Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
-
-<sup>3</sup> Wird die Busse weder sofort noch während der folgenden 30 Tage bezahlt, so wird die Widerhandlung dem Oberamtmann angezeigt, der gemäss dem Justizgesetz entscheidet.
+###### Art. 54d …
 
 ###### Art. 55 Verfahren
 
-<sup>1</sup> Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 <sup>2</sup> Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes oder der Ausführungsbestimmungen gefällt hat, wird dem Amt mitgeteilt, sobald er vollstreckbar ist.
 
@@ -590,6 +576,15 @@ BL/AGS 1996 f 651 / d 660
 | 19.12.2014 | Art. 55 | geändert | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 57 | geändert | 01.07.2015 | 2014_103 |
 | 02.04.2019 | Art. 5 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 06.10.2021 | Art. 54 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 54 Abs. 2a | eingefügt | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 54 Abs. 3 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 54 Abs. 4 | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 54a | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 54b | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 54c | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 54d | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 55 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -631,13 +626,22 @@ BL/AGS 1996 f 651 / d 660
 | Art. 52 | geändert | 11.12.2002 | 01.01.2003 | 2002_149 |
 | Art. 53 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 54 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 54 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 54 Abs. 2a | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 54 Abs. 3 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 54 Abs. 4 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 54a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 54a | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 54b | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 54b | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 54c | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 54c | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 54d | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 54d | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 55 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 55 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 55 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 55 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 57 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 
 [^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
