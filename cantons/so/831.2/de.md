@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2021-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5114/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.10.2021)
+Vom 29.10.2007 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -71,7 +71,7 @@ beschliesst:
 
 - a) von den stationären Pflegeeinrichtungen und den Spitexorganisationen die Stellenpläne inklusive Ausbildungsstellen bzw. -wochen und die anonymisierten Belege über Praktikumszuteilungen von Lernenden bzw. Studierenden ausserkantonaler Bildungsinstitutionen;
 - b) vom Berufsbildungszentrum pro Betrieb die Anzahl Lernender der Sekundarstufe II und die Anzahl Studierender der Tertiärstufe;
-- c) vom Amt für Soziale Sicherheit die Erhebung der KLV-Stunden und die Daten aus den Qualitätsreportings.
+- c)\* vom Amt die Erhebung der KLV-Stunden und die Daten aus den Qualitätsreportings.
 
 ## 1.3. Organisation
 
@@ -318,7 +318,7 @@ beschliesst:
 
 ###### § 35 Verbindungsstelle IVSE, § 46 SG
 
-<sup>1</sup> Das Departement des Innern ist Verbindungsstelle für die interkantonale Vereinbarung soziale Institutionen (IVSE).
+<sup>1</sup> Das Departement ist Verbindungsstelle für die interkantonale Vereinbarung soziale Institutionen (IVSE).\*
 
 <sup>2</sup> Das Departement für Bildung und Kultur erteilt die Bewilligung und führt die Aufsicht und das Controlling im Bereich der Sonderschulung.
 
@@ -634,7 +634,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 73 Auszahlung, § 91 SG
 
-<sup>1</sup> Das Departement schliesst mit den Versicherern Leistungsaufträge über die direkte Auszahlung, Verbuchung und Rückerstattung von Prämienverbilligungen ab. Das Amt für soziale Sicherheit unterzeichnet die entsprechenden Vereinbarungen namens des Departementes.
+<sup>1</sup> Das Departement schliesst mit den Versicherern Leistungsaufträge über die direkte Auszahlung, Verbuchung und Rückerstattung von Prämienverbilligungen ab. Das Amt unterzeichnet die entsprechenden Vereinbarungen namens des Departementes.\*
 
 <sup>2</sup> Auf Leistungen, die nach dieser Verordnung ausgerichtet werden, sind weder Vergütungs- noch Verzugszinsen geschuldet.
 
@@ -652,11 +652,11 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>4</sup> Mit der Unterzeichnung des Antragsformulars erteilt die antragstellende Person der Ausgleichskasse zugleich die Ermächtigung, in die Daten der Steuerverwaltung Einsicht nehmen zu dürfen.
 
-###### § 76 Departement des Innern
+###### § 76 Departement\*
 
-<sup>1</sup> Das Departement des Innern kann ergänzende Bestimmungen zum Vollzug der Prämienverbilligung erlassen.
+<sup>1</sup> Das Departement kann ergänzende Bestimmungen zum Vollzug der Prämienverbilligung erlassen.\*
 
-<sup>2</sup> Das Amt für soziale Sicherheit namens des Departementes des Innern
+<sup>2</sup> Das Amt namens des Departementes\*
 
 - a) behandelt grundsätzliche Fragen zur Prämienverbilligung (parlamentarische Anfragen, Vernehmlassungen, usw.);
 - b) budgetiert die Prämienverbilligung (Kredit Prämienverbilligung) mit den Verwaltungskosten (Kredit Verwaltungskosten Prämienverbilligung) und verwaltet das Ausgleichskonto;
@@ -665,11 +665,11 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 77 Steueramt
 
-<sup>1</sup> Das Steueramt stellt dem Amt für soziale Sicherheit und der Ausgleichskasse die Steuerdaten für Modellrechnungen der Prämienverbilligung und für die vorläufige Berechnung und Bescheinigung der Prämienverbilligung zur Verfügung.
+<sup>1</sup> Das Steueramt stellt dem Amt und der Ausgleichskasse die Steuerdaten für Modellrechnungen der Prämienverbilligung und für die vorläufige Berechnung und Bescheinigung der Prämienverbilligung zur Verfügung.\*
 
 ###### § 78 Ausgleichskasse
 
-<sup>1</sup> Die Prämienverbilligung erfolgt durch die Ausgleichskasse des Kantons Solothurn. Das Amt für soziale Sicherheit regelt dazu die Einzelheiten im Rahmen des vom Regierungsrat genehmigten Leistungsvertrages.
+<sup>1</sup> Die Prämienverbilligung erfolgt durch die Ausgleichskasse des Kantons Solothurn. Das Amt regelt dazu die Einzelheiten im Rahmen des vom Regierungsrat genehmigten Leistungsvertrages.\*
 
 <sup>2</sup> Die Aktenaufbewahrung der von der Ausgleichskasse verwalteten und erstellten Akten betreffend Prämienverbilligung richtet sich nach den Richtlinien und Weisungen zum AHVG.
 
@@ -677,7 +677,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 79 Bevorschussungs- und Inkassostelle, § 99 SG
 
-<sup>1</sup> Kantonale Bevorschussungs- und Inkassostelle namens des Departementes des Innern ist das Oberamt.
+<sup>1</sup> Kantonale Bevorschussungs- und Inkassostelle namens des Departementes ist das Oberamt.\*
 
 # 4. Unterstützung in Lebens- und Problemlagen
 
@@ -741,7 +741,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>1</sup> Hinterlegungsstelle für künftig fällige Mietzinse (Art. 259 g OR) ist das Oberamt.
 
-<sup>2</sup> Das Departement des Innern
+<sup>2</sup> Das Departement\*
 
 - a) genehmigt die Formulare für Mietzinserhöhungen (Art. 269 d OR) und für die Kündigung des Vermieters (Art. 266 l OR) und sorgt dafür, dass in den Gemeinden Formulare in genügender Zahl zur Verfügung stehen (Art. 9 Abs 2 und Art. 19 Abs. 4 VMWG);
 - b) leitet die Aus- und Weiterbildung der Mitglieder der Schlichtungsstellen;
@@ -817,11 +817,11 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 # 5. Sozialhilfe
 
-###### § 92 Amt für soziale Sicherheit
+###### § 92 Amt\*
 
-<sup>1</sup> Das Amt für soziale Sicherheit nimmt alle Aufgaben namens des Departementes wahr, beaufsichtigt die Sozialkommission in fachlicher und finanzieller Hinsicht, nimmt die Prüfhandlungen vor und erstellt alle für den Vollzug notwendigen Merkblätter und Formulare.
+<sup>1</sup> Das Amt nimmt alle Aufgaben namens des Departementes wahr, beaufsichtigt die Sozialkommission in fachlicher und finanzieller Hinsicht, nimmt die Prüfhandlungen vor und erstellt alle für den Vollzug notwendigen Merkblätter und Formulare.\*
 
-<sup>2</sup> Das Amt für soziale Sicherheit reicht die Forderungen aufgrund des von der Amtschreiberei angezeigten Inventars über den Vermögensnachlass ein.
+<sup>2</sup> Das Amt reicht die Forderungen aufgrund des von der Amtschreiberei angezeigten Inventars über den Vermögensnachlass ein.\*
 
 ###### § 93 Abweichungen von den SKOS-Richtlinien, § 152 SG\*
 
@@ -862,11 +862,11 @@ Für junge Erwachsene, welche mit eigenen Kindern zusammenleben, gelten die gena
 
 ###### § 95 Mitteilung und Abrechnung mit den Sozialregionen
 
-<sup>1</sup> Die Sozialregionen müssen dem Amt für soziale Sicherheit die Ausrichtung wirtschaftlicher Hilfe innert 30 Tagen seit der Beschlussfassung mitteilen. Bei verspäteter Mitteilung besteht kein Anspruch auf Kostenbeteiligung oder Vergütung der Unterstützungskosten.
+<sup>1</sup> Die Sozialregionen müssen dem Amt die Ausrichtung wirtschaftlicher Hilfe innert 30 Tagen seit der Beschlussfassung mitteilen. Bei verspäteter Mitteilung besteht kein Anspruch auf Kostenbeteiligung oder Vergütung der Unterstützungskosten.\*
 
-<sup>2</sup> Die Sozialregionen stellen dem Amt für soziale Sicherheit innert 30 Tagen nach Ablauf des Semesters ihre Semesterabrechnungen zu.
+<sup>2</sup> Die Sozialregionen stellen dem Amt innert 30 Tagen nach Ablauf des Semesters ihre Semesterabrechnungen zu.\*
 
-<sup>3</sup> Das Amt für soziale Sicherheit überprüft die Semesterabrechnungen und nimmt jährlich die Verrechnung des Lastenausgleichs vor. Die Abrechnung hat periodengerecht zu erfolgen.
+<sup>3</sup> Das Amt überprüft die Semesterabrechnungen und nimmt jährlich die Verrechnung des Lastenausgleichs vor. Die Abrechnung hat periodengerecht zu erfolgen.\*
 
 ###### § 96 Doppelbürgerrecht
 
@@ -1031,6 +1031,22 @@ GS 102, 237
 | 02.11.2020 | 01.01.2021 | § 70 Abs. 4 | geändert | GS 2020, 69 |
 | 05.07.2021 | 01.10.2021 | § 9 | Sachüberschrift geändert | GS 2021, 24 |
 | 05.07.2021 | 01.10.2021 | § 9 Abs. 1 | geändert | GS 2021, 24 |
+| 25.10.2021 | 01.01.2022 | § 3<sup>quater</sup> Abs. 3, c) | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 35 Abs. 1 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 73 Abs. 1 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 76 | Sachüberschrift geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 76 Abs. 1 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 76 Abs. 2 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 77 Abs. 1 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 78 Abs. 1 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 79 Abs. 1 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 88 Abs. 2 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 92 | Sachüberschrift geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 92 Abs. 1 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 92 Abs. 2 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 95 Abs. 1 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 95 Abs. 2 | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 95 Abs. 3 | geändert | GS 2021, 47 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1041,6 +1057,7 @@ GS 102, 237
 | § 3<sup>ter</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
 | § 3<sup>ter</sup> Abs. 2 | 24.09.2019 | 01.01.2020 | geändert | GS 2019, 36 |
 | § 3<sup>quater</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 3<sup>quater</sup> Abs. 3, c) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 6 | 17.06.2008 | 01.01.2009 | totalrevidiert | - |
 | § 6 Abs. 1 | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
 | § 6 Abs. 1, a) | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
@@ -1059,6 +1076,7 @@ GS 102, 237
 | § 22 | 25.11.2008 | 01.01.2009 | totalrevidiert | - |
 | § 23 Abs. 2 | 11.12.2012 | 01.01.2013 | geändert | GS 2012, 81 |
 | § 28 Abs. 2 | 25.11.2008 | 01.01.2009 | eingefügt | - |
+| § 35 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 38 | 17.06.2008 | 01.01.2009 | totalrevidiert | - |
 | § 38 Abs. 2 | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
 | § 38 Abs. 2, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
@@ -1103,11 +1121,22 @@ GS 102, 237
 | § 70 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
 | § 70 Abs. 2 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
 | § 70 Abs. 4 | 02.11.2020 | 01.01.2021 | geändert | GS 2020, 69 |
+| § 73 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 76 | 25.10.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 47 |
+| § 76 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 76 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 77 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 78 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 79 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 88 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | Titel 4.5. | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | § 91<sup>bis</sup> | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | Titel 4.6. | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
 | § 91<sup>ter</sup> | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
 | § 91<sup>quater</sup> | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
+| § 92 | 25.10.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 47 |
+| § 92 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 92 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 93 | 16.09.2014 | 01.01.2015 | Sachüberschrift geändert | GS 2014, 41 |
 | § 93 Abs. 1 | 16.09.2014 | 01.01.2015 | geändert | GS 2014, 41 |
 | § 93 Abs. 1, a) | 16.09.2014 | 01.01.2015 | geändert | GS 2014, 41 |
@@ -1127,6 +1156,9 @@ GS 102, 237
 | § 93 Abs. 1<sup>bis</sup> | 16.09.2014 | 01.01.2015 | eingefügt | GS 2014, 41 |
 | § 93 Abs. 1<sup>ter</sup> | 16.09.2014 | 01.01.2015 | eingefügt | GS 2014, 41 |
 | § 93 Abs. 3 | 16.09.2014 | 01.01.2015 | geändert | GS 2014, 41 |
+| § 95 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 95 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 95 Abs. 3 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 99 | 25.11.2008 | 01.01.2009 | totalrevidiert | - |
 | § 99<sup>bis</sup> | 17.06.2008 | 01.01.2009 | eingefügt | - |
 | § 99<sup>bis</sup> | 25.08.2014 | 01.01.2015 | aufgehoben | GS 2014, 32 |
