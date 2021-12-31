@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193723/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Vergütungs-, Ausgleichs- und Verzugszinsen
 (Zinsverordnung)
-Vom 6. November 2013 (Stand 1. Januar 2021)
+Vom 6. November 2013 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom
@@ -28,8 +28,7 @@ Die Verzinsung der Steuerforderungen, Bussen und Guthaben der Steuerpflichtigen
 erfolgt nach Massgabe der in den einzelnen Kalenderjahren geltenden Zinssätze.
 § 2
 1
-Soweit für die Vorauszahlung von Gewinn- und Kapitalsteuern früherer Steuerjahre
-noch ein Skonto vergütet wird, ist dieser gleich hoch wie der Ausgleichszins.
+Soweit für die Vorauszahlung von Gewinn- und Kapitalsteuern früherer Steuerjahre noch ein Skonto vergütet wird, ist dieser gleich hoch wie der Ausgleichszins.
 § 3
 1
 Der Verzugszinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu dessen Abschluss.
@@ -71,6 +70,7 @@ Beschluss
 31.10.2018
 23.10.2019
 21.10.2020
+03.11.2021
 
 Inkrafttreten
 01.01.2015
@@ -80,8 +80,10 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -98,6 +100,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2014/6-15
@@ -107,6 +110,7 @@ AGS Fundstelle
 2018/7-14
 2019/7-11
 2020/15-15
+2021/18-17
 
 3
 
@@ -114,6 +118,7 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -132,6 +137,7 @@ Beschluss
 31.10.2018
 23.10.2019
 21.10.2020
+03.11.2021
 
 Inkrafttreten
 01.01.2015
@@ -141,8 +147,10 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -159,10 +167,11 @@ AGS Fundstelle
 2018/7-14
 2019/7-11
 2020/15-15
+2021/18-17
 
 651.313
 
-Anhang 1) (Stand 1. Januar 2021)
+Anhang 1) (Stand 1. Januar 2022)
 
 1)
 
@@ -231,6 +240,14 @@ Verzugszins
 5,1 %
 
 2021
+
+0,1 %
+
+0,1 %
+
+5,1 %
+
+2022
 
 0,1 %
 
