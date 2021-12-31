@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordinanza del 17 agosto 2016 concernente il sistema d'informazione E-VERA (Ordinanza E-VERA)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione E-VERA
 
 (Ordinanza E-VERA)
 
-del 17 agosto 2016 (Stato 1° aprile 2021)
+del 17 agosto 2016 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -68,7 +68,7 @@ In E-VERA sono trattati i dati delle persone seguenti:
 
 <sup>1</sup> Tutti i dati contenuti in E-VERA sono registrati dalle rappresentanze. Il sistema attribuisce automaticamente un numero a ogni persona registrata.
 
-<sup>2</sup> I numeri d’assicurato di cui all’articolo 50*c* LAVS[^5] (Numero d’assicurato) registrati in E-VERA sono verificati e, se del caso, rettificati secondo gli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^6] sull’assicurazione per la vecchiaia e per i superstiti. L’Ufficio centrale di compensazione (UCC) assegna un numero d’assicurato alle persone che ne sono prive.
+<sup>2</sup> I numeri AVS registrati in E-VERA sono verificati e, se del caso, rettificati secondo gli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^5] sull’assicurazione per la vecchiaia e per i superstiti. L’Ufficio centrale di compensazione (UCC) assegna un numero AVS alle persone che ne sono prive.[^6]
 
 <sup>3</sup> E-VERA verifica mediante una consultazione online se le persone registrate in E‑VERA sono segnalate nel sistema di ricerca informatizzato di polizia (RIPOL) per aver commesso un crimine o un delitto. Il risultato della consultazione non viene memorizzato in E-VERA.
 
@@ -87,7 +87,7 @@ I seguenti servizi possono consultare mediante procedura di richiamo tutti i dat
 - c. il Centro di gestione delle crisi DFAE: per localizzare rapidamente i cittadini svizzeri nelle situazioni di crisi;
 - d. l’Ufficio passaporti DFAE: per rintracciare i titolari di passaporti diplomatici o di servizio all’estero;
 - e. la CSC: per adempiere i compiti previsti dalla legge nell’ambito dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione per l’invalidità;
-- f. l’UCC: per assegnare il numero d’assicurato.
+- f. l’UCC: per assegnare il numero AVS[^7].
 
 <sup>4</sup> L’unità Informatica DFAE dispone dei diritti di accesso necessari per adempiere i propri compiti.
 
@@ -99,9 +99,9 @@ I seguenti servizi possono consultare mediante procedura di richiamo tutti i dat
 
 I dati di cui all’allegato 1 vengono trasmessi automaticamente e in forma cifrata ai seguenti servizi:
 
-- a. all’Ufficio federale di statistica: nell’ambito dell’ordinanza del 30 giugno 1993[^7] sulle rilevazioni statistiche e dell’ordinanza del 21 novembre 2007[^8] sull’armonizzazione dei registri;
+- a. all’Ufficio federale di statistica: nell’ambito dell’ordinanza del 30 giugno 1993[^8] sulle rilevazioni statistiche e dell’ordinanza del 21 novembre 2007[^9] sull’armonizzazione dei registri;
 - b. alla CSC: per l’esecuzione delle mutazioni notificate alle rappresentanze che riguardano dossier gestiti dalla CSC;
-- c. all’UCC: per la verifica e l’assegnazione del numero d’assicurato.
+- c. all’UCC: per la verifica e l’assegnazione del numero AVS.
 
 <sup>3</sup> Se altre autorità hanno bisogno dei dati registrati in E-VERA per l’adempimento dei loro compiti, le rappresentanze e la DC possono comunicarglieli.
 
@@ -153,9 +153,9 @@ E-VERA dispone di un’interfaccia elettronica con il sistema d’informazione E
 
 La sicurezza informatica è retta:
 
-- a. dall’ordinanza del 14 giugno 1993[^9] relativa alla legge federale sulla protezione dei dati;
-- b.[^10] dall’ordinanza del 27 maggio 2020[^11] sui ciber-rischi;
-- c.[^12] ...
+- a. dall’ordinanza del 14 giugno 1993[^10] relativa alla legge federale sulla protezione dei dati;
+- b.[^11] dall’ordinanza del 27 maggio 2020[^12] sui ciber-rischi;
+- c.[^13] ...
 
 <sup>2</sup> La DC emana un regolamento per il trattamento dei dati. Il regolamento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -169,13 +169,13 @@ La sicurezza informatica è retta:
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza VERA del 7 giugno 2004[^13] è abrogata.
+L’ordinanza VERA del 7 giugno 2004[^14] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^14]
+...[^15]
 
 ###### Art. 18 Entrata in vigore
 
@@ -214,15 +214,15 @@ Legenda:
 | Dati sulla naturalizzazione, perdita della cittadinanza: luogo, data, autorità, passaggio in giudicato | A | A | B | B | B | B | B/D | B/D | D | C |
 | Appellativo | A | A | B | B | B | B | D |  |  | C |
 | Titolo | A | A | B | B | B | B | D |  |  | C |
-| Numero d’assicurato | A | A | B | B | B | B | B/D | B/D | D | C |
+| Numero AVS | A | A | B | B | B | B | B/D | B/D | D | C |
 | Livello di formazione | A | A | B | B | B | B |  |  | D | C |
 | Professione: designazione della professione, categoria professionale, formazione più elevata conclusa, data della registrazione | A | A | B | B | B | B |  |  | D | C |
 | Dati sugli eventi di stato civile: matrimonio, divorzio, registrazione dell’unione domestica, scioglimento dell’unione domestica, separazione, inizio della separazione, fine della separazione, motivo dello scioglimento, dichiarazione di nullità, adozione, nascita, cambiamento di nome, attestato ufficiale, data, luogo, sentenza, data del passaggio in giudicato | A | A | B | B | B | B | B/D | B/D | D | C |
 | Dati sul decesso: data, luogo, tipo di notifica | A | A | B | B | B | B | B/D | B/D | D | C |
 | Lingua | A | A | B | B | B | B | B/D | B/D | D | C |
 | Lingua per la corrispondenza | A | A | B | B | B | B |  |  | D | C |
-| Dati su coniuge, partner: cognome, nome, data di nascita, numero d’assicurato | A | A | B | B | B | B | B/D | B |  | C |
-| Dati su figli e autorità parentale: cognome, nome, data di nascita, numero d’assicurato, titolari dell’autorità parentale | A | A | B | B | B | B | B/D | B |  | C |
+| Dati su coniuge, partner: cognome, nome, data di nascita, numero AVS | A | A | B | B | B | B | B/D | B |  | C |
+| Dati su figli e autorità parentale: cognome, nome, data di nascita, numero AVS, titolari dell’autorità parentale | A | A | B | B | B | B | B/D | B |  | C |
 | Dati di contatto: indirizzi, coordinate GPS, indirizzo e-mail, numero di telefono, numero di fax | A | A | B | B | B | B | B/D | B | D | C |
 | Dati sulla circoscrizione consolare | A | A | B | B | B | B | B/D |  | D | C |
 | N. personale, art. 6 cpv. 1 | A | A | B | B | B | B | B/D | B/D |  |  |
@@ -250,19 +250,20 @@ Allegato 2
 
 | Sistema d’informazione | Dati personali | Periodicità |
 |---|---|---|
-| EDAssist+ | a. Cognomeb. Nomec. Indirizzo, mezzi di comunicazione (dati di contatto)d. Data di nascitae. Sessof. Lingueg. Luoghi d’origineh. Cittadinanzei. Numero d’assicuratoj. Numero personale | In base alle esigenze |
+| EDAssist+ | a. Cognomeb. Nomec. Indirizzo, mezzi di comunicazione (dati di contatto)d. Data di nascitae. Sessof. Lingueg. Luoghi d’origineh. Cittadinanzei. Numero AVSj. Numero personale | In base alle esigenze |
 
 [^1]: RS 235.2
 [^2]: RS 195.1
 [^3]: RS 831.10
 [^4]: RS 831.111
-[^5]: RS 831.10
-[^6]: RS 831.101
-[^7]: RS 431.012.1
-[^8]: RS 431.021
-[^9]: RS 235.11
-[^10]: Nuovo testo giusta l’all. n. 12 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^11]: RS 120.73
-[^12]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^13]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
-[^14]: Le mod. possono essere consultate alla RU 2016 2933.
+[^5]: RS 831.101
+[^6]: Nuovo testo giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^7]: Nuova espr. giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^8]: RS 431.012.1
+[^9]: RS 431.021
+[^10]: RS 235.11
+[^11]: Nuovo testo giusta l’all. n. 12 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^12]: RS 120.73
+[^13]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^14]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
+[^15]: Le mod. possono essere consultate alla RU 2016 2933.
