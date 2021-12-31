@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "165.100"
 title: "Legge sulla procedura amministrativa"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192942/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211306/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21104"
 format: "pdf"
 ---
@@ -132,7 +132,7 @@ mese.
 
 Cpv. non ancora in vigore - BU 2013, 453.
 Cpv. non ancora in vigore - BU 2013, 453.
-3 Cpv. non ancora in vigore - BU 2013, 453.
+3 Cpv. in vigore dal 1.1.2022 - BU 2013, 453 e BU 2021, 342.
 1
 2
 
@@ -202,7 +202,7 @@ d) in una causa nella quale le parti non possono essere determinate tutte senza 
 particolarmente eccessivi.
 4
 
-Art. non ancora in vigore - BU 2013, 453.
+Art. in vigore dal 1.1.2022 - BU 2013, 453 e BU 2021, 342.
 3
 
 165.100
@@ -1002,6 +1002,6 @@ Pubblicata nel BU 2013, 453.
 
 7
 
-16
-
 Entrata in vigore: 1° marzo 2014 - BU 2013, 453.
+
+16
