@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200791/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 917.16
 Arrêté concernant les subventions cantonales en faveur
 d'améliorations foncières
-du 19.12.1995 (version entrée en vigueur le 01.04.2021)
+du 19.12.1995 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture;
@@ -56,7 +56,7 @@ animaux ainsi qu'à l'aménagement du territoire.
 Les décisions d'octroi de subventions ne peuvent en principe être prises
 que dans les limites des crédits budgétaires approuvés par le Grand Conseil.
 3
-Lorsque les crédits disponibles ne suffisent pas à couvrir toutes les demandes de subventions, le Service de l'agriculture établit un ordre de priorités, qui s'applique aux demandes pendantes et à celles qui seront déposées ultérieurement.
+Lorsque les crédits disponibles ne suffisent pas à couvrir toutes les demandes de subventions, Grangeneuve établit un ordre de priorités, qui s'applique aux demandes pendantes et à celles qui seront déposées ultérieurement.
 2
 
 Art. 3
@@ -79,9 +79,9 @@ projet et de la description des travaux et qu'il en résulte une diminution du
 coût.
 Art. 4a
 1
-La Direction des institutions, de l'agriculture et des forêts peut déléguer au
-Service de l'agriculture la compétence de statuer sur les subventions lorsque
-leur montant n'excède pas 50'000 francs.
+La Direction des institutions, de l'agriculture et des forêts peut déléguer
+à Grangeneuve la compétence de statuer sur les subventions lorsque leur
+montant n'excède pas 50'000 francs.
 2
 Les demandes de subventions sont soumises pour préavis à la Commission
 pour l'amélioration des structures en agriculture si le montant de la subvention est supérieur à 150'000 francs ou, lorsque plusieurs aides peuvent être
@@ -125,13 +125,11 @@ régions M2 à M4, 26 %;
 3.
 Chemins d'alpage et chemins d'accès à des fermes réalisés dans
 des circonstances exceptionnelles (coûts très élevés et moyens financiers très faibles du maître de l'ouvrage): régions Pl, 30 %; régions Pc + M1, 40 %; régions M2 à M4, 45 %.
-
 3
 
 Améliorations foncières, subventions cantonales – A
 
 d)
-
 e)
 
 917.16
@@ -280,6 +278,8 @@ Elément touché
 11.11.2013
 11.11.2013
 02.03.2021
+14.12.2021
+14.12.2021
 
 Acte
 Préambule
@@ -307,6 +307,8 @@ Art. 8
 Art. 9
 Art. 10a
 Art. 7 al. 3
+Art. 2 al. 3
+Art. 4a al. 1
 
 Type de
 modification
@@ -336,6 +338,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -365,6 +369,8 @@ vigueur
 01.01.2014
 01.01.2014
 01.04.2021
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -376,15 +382,13 @@ vigueur
 01.01.1999
 01.01.2002
 01.03.2007
+01.01.2022
 01.01.1999
 01.03.2007
+01.01.2022
 01.01.1999
 01.01.2002
 01.01.1999
-01.01.2002
-01.03.2007
-01.01.2008
-01.01.2014
 
 Source (ROF depuis 2002)
 
@@ -414,6 +418,8 @@ BL/AGS 1999 f 11 / d 10
 2013_114
 2013_114
 2021_030
+2021_186
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
@@ -423,14 +429,12 @@ Art. 1
 Art. 2
 Art. 2
 Art. 2
+Art. 2 al. 3
 Art. 3
 Art. 4a
+Art. 4a al. 1
 Art. 5
 Art. 5
-Art. 6
-Art. 6
-Art. 6
-Art. 6
 Art. 6
 
 Type de
@@ -442,10 +446,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -458,15 +460,13 @@ Adoption
 26.01.1999
 18.12.2001
 27.03.2007
+14.12.2021
 26.01.1999
 27.03.2007
+14.12.2021
 26.01.1999
 18.12.2001
 26.01.1999
-18.12.2001
-27.03.2007
-15.01.2008
-11.11.2013
 
 7
 
@@ -476,20 +476,22 @@ BL/AGS 1999 f 11 / d 10
 BL/AGS 1999 f 11 / d 10
 2002_004
 2007_044
+2021_186
 BL/AGS 1999 f 11 / d 10
 2007_044
+2021_186
 BL/AGS 1999 f 11 / d 10
 2002_004
 BL/AGS 1999 f 11 / d 10
-2002_004
-2007_044
-2008_003
-2013_114
 
 917.16
 
 Améliorations foncières, subventions cantonales – A
 Elément touché
+Art. 6
+Art. 6
+Art. 6
+Art. 6
 Art. 7
 Art. 7
 Art. 7
@@ -507,6 +509,10 @@ modification
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -517,6 +523,10 @@ modifié
 introduit
 
 Adoption
+18.12.2001
+27.03.2007
+15.01.2008
+11.11.2013
 26.01.1999
 18.12.2001
 11.11.2013
@@ -533,6 +543,10 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2002
+01.03.2007
+01.01.2008
+01.01.2014
 01.01.1999
 01.01.2002
 01.01.2014
@@ -546,6 +560,10 @@ vigueur
 01.01.2014
 
 Source (ROF depuis 2002)
+2002_004
+2007_044
+2008_003
+2013_114
 BL/AGS 1999 f 11 / d 10
 2002_004
 2013_114

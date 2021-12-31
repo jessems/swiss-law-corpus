@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200791/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 917.16
 Beschluss über die Kantonsbeiträge an die
 Bodenverbesserungen
-vom 19.12.1995 (Fassung in Kraft getreten am 01.04.2021)
+vom 19.12.1995 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft;
@@ -55,8 +55,8 @@ Rechnung getragen.
 Die Entscheide über die Gewährung von Beiträgen können grundsätzlich
 nur im Rahmen der vom Grossen Rat genehmigten Voranschlagskredite getroffen werden.
 3
-Reichen die verfügbaren Kredite nicht zur Finanzierung aller Beitragsgesuche aus, so legt das Amt für Landwirtschaft die Prioritäten für die hängigen
-und die später eingereichten Gesuche fest.
+Reichen die verfügbaren Kredite nicht zur Finanzierung aller Beitragsgesuche aus, so legt Grangeneuve die Prioritäten für die hängigen und die später
+eingereichten Gesuche fest.
 2
 
 Art. 3
@@ -79,9 +79,9 @@ Der Pauschalbetrag wird entsprechend gekürzt, wenn die Ausführung wesentlich v
 Kosten niedriger sind.
 Art. 4a
 1
-Die Direktion der Institutionen und der Land- und Forstwirtschaft kann dem
-Amt für Landwirtschaft die Zuständigkeit übertragen, über Gesuche bis
-50'000 Franken zu entscheiden.
+Die Direktion der Institutionen und der Land- und Forstwirtschaft kann
+Grangeneuve die Zuständigkeit übertragen, über Gesuche bis 50'000 Franken
+zu entscheiden.
 2
 Die Beitragsgesuche werden der Kommission für die Strukturverbesserungen in der Landwirtschaft zur Stellungnahme unterbreitet, wenn es sich um
 Beträge von über 150'000 Franken handelt, oder, wenn für das gleiche Objekt
@@ -267,6 +267,8 @@ Beschluss
 11.11.2013
 11.11.2013
 02.03.2021
+14.12.2021
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -295,6 +297,8 @@ Art. 8
 Art. 9
 Art. 10a
 Art. 7 Abs. 3
+Art. 2 Abs. 3
+Art. 4a Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -323,6 +327,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 Inkrafttreten
 01.01.1996
@@ -351,6 +357,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.04.2021
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1995 f 639 / d 637
@@ -379,6 +387,8 @@ BL/AGS 1999 f 11 / d 10
 2013_114
 2013_114
 2021_030
+2021_186
+2021_186
 
 Inkrafttreten
 01.01.1996
@@ -387,17 +397,15 @@ Inkrafttreten
 01.01.1999
 01.01.2002
 01.03.2007
+01.01.2022
 01.01.1999
 01.03.2007
+01.01.2022
 01.01.1999
 01.01.2002
 01.01.1999
 01.01.2002
 01.03.2007
-01.01.2008
-01.01.2014
-01.01.1999
-01.01.2002
 
 Quelle (ASF seit 2002)
 BL/AGS 1995 f 639 / d 637
@@ -406,17 +414,15 @@ BL/AGS 1999 f 11 / d 10
 BL/AGS 1999 f 11 / d 10
 2002_004
 2007_044
+2021_186
 BL/AGS 1999 f 11 / d 10
 2007_044
+2021_186
 BL/AGS 1999 f 11 / d 10
 2002_004
 BL/AGS 1999 f 11 / d 10
 2002_004
 2007_044
-2008_003
-2013_114
-BL/AGS 1999 f 11 / d 10
-2002_004
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -426,17 +432,15 @@ Art. 1
 Art. 2
 Art. 2
 Art. 2
+Art. 2 Abs. 3
 Art. 3
 Art. 4a
+Art. 4a Abs. 1
 Art. 5
 Art. 5
 Art. 6
 Art. 6
 Art. 6
-Art. 6
-Art. 6
-Art. 7
-Art. 7
 
 Änderungstyp
 Grunderlass
@@ -446,10 +450,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -464,17 +466,15 @@ Beschluss
 26.01.1999
 18.12.2001
 27.03.2007
+14.12.2021
 26.01.1999
 27.03.2007
+14.12.2021
 26.01.1999
 18.12.2001
 26.01.1999
 18.12.2001
 27.03.2007
-15.01.2008
-11.11.2013
-26.01.1999
-18.12.2001
 
 7
 
@@ -482,6 +482,10 @@ Beschluss
 
 Bodenverbesserungen, Kantonsbeiträge – B
 Berührtes Element
+Art. 6
+Art. 6
+Art. 7
+Art. 7
 Art. 7
 Art. 7 Abs. 3
 Art. 8
@@ -494,6 +498,10 @@ Art. 10a
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -504,6 +512,10 @@ geändert
 eingefügt
 
 Beschluss
+15.01.2008
+11.11.2013
+26.01.1999
+18.12.2001
 11.11.2013
 02.03.2021
 26.01.1999
@@ -517,6 +529,10 @@ Beschluss
 8
 
 Inkrafttreten
+01.01.2008
+01.01.2014
+01.01.1999
+01.01.2002
 01.01.2014
 01.04.2021
 01.01.1999
@@ -528,6 +544,10 @@ Inkrafttreten
 01.01.2014
 
 Quelle (ASF seit 2002)
+2008_003
+2013_114
+BL/AGS 1999 f 11 / d 10
+2002_004
 2013_114
 2021_030
 BL/AGS 1999 f 11 / d 10
