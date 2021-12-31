@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordinanza dell'UFCOM del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUUS)"
 short: "OUUS"
 lang: "it"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210901-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sull’utilizzazione dello spettro delle radiofrequenz
 
 (OUUS)
 
-del 18 novembre 2020 (Stato 1° settembre 2021)
+del 18 novembre 2020 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -142,7 +142,7 @@ Allegato 1
 
 # Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS[^6]
 
-Versione 3 del 5 luglio 2021
+Versione 4 dell’11 novembre 2021
 
 Allegato 2
 
@@ -271,5 +271,5 @@ Allegato 5
 [^3]: RS 784.10
 [^4]: RS 784.104
 [^5]: [RU 2007 1023 7087, 2009 1089 4231, 2011 5267, 2012 6573, 2015 2775 4979, 2016 1685, 2017 3203 7145, 2018 2689, 2019 989 2573 4247, 2020 1223 3565]
-[^6]: Il testo dell’all. 1 è pubblicato nella RU mediante rimando (art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali [RS 170.512]). Può essere ordinato gratuitamente presso l’Ufficio federale delle comunicazioni (UFCOM), Sezione KF-FK, rue de l’Avenir 44, casella postale 256, 2501 Bienne oppure consultato all’indirizzo www.ufcom.admin.ch > Frequenze & antenne > Utilizzo delle frequenze con o senza concessioni.
+[^6]: Il testo dell’all. 1 è pubblicato nella RU e nella RS mediante rimando (art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali [RS 170.512]). Può essere ordinato gratuitamente presso l’Ufficio federale delle comunicazioni (UFCOM), Sezione KF-FK, rue de l’Avenir 44, casella postale 256, 2501 Bienne oppure consultato all’indirizzo www.ufcom.admin.ch > Frequenze & antenne > Utilizzo delle frequenze con o senza concessioni.
 [^7]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.
