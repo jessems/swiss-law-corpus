@@ -4,16 +4,16 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20200825/it/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20200825-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
 946.206
 
-Ordinanza<br>che istituisce misure economiche nei confronti<br>della Repubblica dell’Iraq**<sup>[^1]</sup>**
+Ordinanza<br>che istituisce misure economiche nei confronti<br>della Repubblica dell’Iraq<sup>[^1]</sup>
 
-del 7 agosto 1990 (Stato 25 agosto 2020)
+del 7 agosto 1990 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -94,25 +94,25 @@ Non possono essere sequestrati o pignorati:
 
 <sup>1</sup> Il SECO effettua i controlli.
 
-<sup>2</sup> Il controllo al confine compete all’Amministrazione federale delle dogane.
+<sup>2</sup> Il controllo al confine compete all’Ufficio federale della dogana e della sicurezza dei confini[^30].
 
-<sup>3</sup> Il controllo delle misure in materia di beni culturali spetta all’Ufficio federale della cultura.[^30]
+<sup>3</sup> Il controllo delle misure in materia di beni culturali spetta all’Ufficio federale della cultura.[^31]
 
-###### Art. 5[^31] Disposizioni penali
+###### Art. 5[^32] Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 2 o 3 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^32]
+<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 2 o 3 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^33]
 
-<sup>1bis</sup> Chiunque viola l’articolo 2*a* della presente ordinanza è punito conformemente all’articolo 10 LEmb.[^33]
+<sup>1bis</sup> Chiunque viola l’articolo 2*a* della presente ordinanza è punito conformemente all’articolo 10 LEmb.[^34]
 
 <sup>2</sup> Le infrazioni punibili conformemente agli articoli 9 e 10 LEmb sono perseguite e giudicate dal SECO; esso può ordinare sequestri o confische.
 
 <sup>3</sup> Sono fatti salvi gli articoli 11 e 14 capoverso 2 LEmb.
 
-###### Art. 5a[^34] Recepimento automatico di liste di persone, imprese o enti soggetti alle sanzioni
+###### Art. 5a[^35] Recepimento automatico di liste di persone, imprese o enti soggetti alle sanzioni
 
 Le liste delle persone fisiche, imprese o enti, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 6[^35]
+###### Art. 6[^36]
 
 ###### Art. 7 Disposizioni transitorie e entrata in vigore
 
@@ -128,9 +128,9 @@ Allegato
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese ed enti indicati dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite*[^36]*.
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese ed enti indicati dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^37].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite*[^37]*.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^38].
 
 [^1]: Nuovo testo giusta il n. I dell’O dell’11 mar. 1991, in vigore dal 12 mar. 2091 (RU 1991 784).
 [^2]: RS 946.231
@@ -161,11 +161,12 @@ Allegato
 [^27]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
 [^28]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Abrogato dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3959).
 [^29]: Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
-[^30]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^31]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
-[^32]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^33]: Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
-[^34]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^35]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 25 giu. 2003 (RU 2003 1887).
-[^36]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1518 Sanctions Committee (Iraq) > Sanctions List Materials.
-[^37]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^30]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^31]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^32]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
+[^33]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^34]: Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
+[^35]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^36]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 25 giu. 2003 (RU 2003 1887).
+[^37]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1518 Sanctions Committee (Iraq) > Sanctions List Materials.
+[^38]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.

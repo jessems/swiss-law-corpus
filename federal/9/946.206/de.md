@@ -4,16 +4,16 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Verordnung vom 7. August 1990 über Wirtschaftsmassnahmen gegenüber der Republik Irak"
 lang: "de"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20200825/de/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20200825-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
 946.206
 
-Verordnung<br>über Wirtschaftsmassnahmen gegenüber <br>der Republik Irak**<sup>[^1]</sup>**
+Verordnung<br>über Wirtschaftsmassnahmen gegenüber <br>der Republik Irak<sup>[^1]</sup>
 
-vom 7. August 1990 (Stand am 25. August 2020)
+vom 7. August 1990 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -93,25 +93,25 @@ Nicht mit Arrest belegt oder gepfändet werden können:
 
 <sup>1</sup> Das SECO führt die Kontrollen durch.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^30].
 
-<sup>3</sup> Die Kontrolle der Massnahmen im Bereich der Kulturgüter obliegt dem Bundesamt für Kultur.[^30]
+<sup>3</sup> Die Kontrolle der Massnahmen im Bereich der Kulturgüter obliegt dem Bundesamt für Kultur.[^31]
 
-###### Art. 5[^31] Strafbestimmungen
+###### Art. 5[^32] Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 1, 1a, 2 oder 3 dieser Verordnung verstösst, wird nach <br>Artikel 9 des Embargogesetzes bestraft.[^32]
+<sup>1</sup> Wer gegen Artikel 1, 1a, 2 oder 3 dieser Verordnung verstösst, wird nach <br>Artikel 9 des Embargogesetzes bestraft.[^33]
 
-<sup>1bis</sup> Wer gegen Artikel 2*a* dieser Verordnung verstösst, wird nach Artikel 10 des Embargogesetzes bestraft.[^33]
+<sup>1bis</sup> Wer gegen Artikel 2*a* dieser Verordnung verstösst, wird nach Artikel 10 des Embargogesetzes bestraft.[^34]
 
 <sup>2</sup> Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 <sup>3</sup> Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-###### Art. 5a[^34] Automatische Übernahme von Listen der Personen, Unternehmen und Körperschaften, die Gegenstand von Sanktionen sind
+###### Art. 5a[^35] Automatische Übernahme von Listen der Personen, Unternehmen und Körperschaften, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Körperschaften erlassen oder aktualisiert hat (Anhang), werden automatisch übernommen. Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
-###### Art. 6[^35]
+###### Art. 6[^36]
 
 ###### Art. 7 Übergangsbestimmungen, Inkrafttreten
 
@@ -127,9 +127,9 @@ Anhang
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Körperschaften.*[^36]*
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Körperschaften.[^37]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.*[^37]*
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^38]
 
 [^1]: Fassung gemäss Ziff. I der V vom 11. März 1991, in Kraft seit 12. März 1991 (AS 1991 784).
 [^2]: SR 946.231
@@ -160,11 +160,12 @@ Anhang
 [^27]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
 [^28]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3959).
 [^29]: Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3959).
-[^30]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^31]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3959).
-[^32]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^33]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003 (AS 2003 864).
-[^34]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I 2 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^35]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 25. Juni 2003 (AS 2003 1887).
-[^36]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1518 Sanctions Committee (Iraq) > Sanctions List Materials.
-[^37]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^30]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^31]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^32]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3959).
+[^33]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^34]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003 (AS 2003 864).
+[^35]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I 2 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^36]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 25. Juni 2003 (AS 2003 1887).
+[^37]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1518 Sanctions Committee (Iraq) > Sanctions List Materials.
+[^38]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
