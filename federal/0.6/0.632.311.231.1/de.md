@@ -4,8 +4,8 @@ sr: "0.632.311.231.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/686"
 title: "Landwirtschaftsabkommen vom 17. Dezember 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Albanien (mit Anhängen)"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/686/20170601/de/xml/fedlex-data-admin-ch-eli-cc-2010-686-20170601-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/686/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-686-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 15. März 2010[^1]
 
 In Kraft getreten am 1. November 2010
 
-(Stand am 1. Juni 2017)
+(Stand am 1. Januar 2022)
 
 ###### Art. 1 Geltungsbereich
 
@@ -35,11 +35,11 @@ In Kraft getreten am 1. November 2010
 
 Albanien gewährt Zollkonzessionen auf landwirtschaftliche Erzeugnisse schweizerischen Ursprungs nach Anhang 1. Die Schweiz gewährt Zollkonzessionen auf landwirtschaftliche Erzeugnisse albanischen Ursprungs nach Anhang 2.
 
-###### Art. 3 Ursprungsregeln und Zollverfahren
+###### Art. 3[^4] Ursprungsregeln und administrative Zusammenarbeit
 
-<sup>1.</sup> Die Ursprungsregeln und die Bestimmungen zur Zusammenarbeit in Zollangelegenheiten in Protokoll B des Freihandelsabkommens gelten für dieses Abkommen unter Vorbehalt der Ausnahme nach Absatz 2. Jeder Verweis auf «EFTA-Staaten» in diesem Protokoll ist als Verweis auf die Schweiz zu verstehen.
+<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf die Ursprungsregeln und die administrative Zusammenarbeit zwischen den Zollbehörden der Vertragsparteien richten sich nach Protokoll B des Freihandelsabkommens.
 
-<sup>2.</sup> Für den Zweck dieses Abkommens gelten Artikel 3 und 4 von Protokoll B des Freihandelsabkommens nicht für unter dieses Abkommen fallende Erzeugnisse, die von einem EFTA-Staat in einen anderen ausgeführt werden.
+<sup>2.</sup> Jeder Verweis auf «EFTA-Staaten» im Protokoll B ist als Verweis auf die Schweiz zu verstehen.
 
 ###### Art. 4 Dialog
 
@@ -51,11 +51,11 @@ Die Vertragsparteien verpflichten sich, ihre Bemühungen zur Erreichung einer we
 
 ###### Art. 6 WTO-Übereinkommen über die Landwirtschaft
 
-Die Vertragsparteien bekräftigen ihre Rechte und Pflichten aus dem WTO-Übereinkommen[^4] über die Landwirtschaft.
+Die Vertragsparteien bekräftigen ihre Rechte und Pflichten aus dem WTO-Übereinkommen[^5] über die Landwirtschaft.
 
 ###### Art. 7 Bestimmungen des Freihandelsabkommens
 
-Die Bestimmungen zum territorialen Anwendungsbereich (Art. 3), zu zentralen, regionalen und lokalen Regierungen (Art. 4), Ein- und Ausfuhrbeschränkungen (Art. 9), gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen (Art. 11), technischen Vorschriften (Art. 12) und bilateralen Schutzmassnahmen (Art. 20) des Freihandelsabkommens gelten ebenso wie dessen Kapitel 8[^5] über die Streitbeilegung *mutatis mutandis* zwischen den Vertragsparteien dieses Abkommens.
+Die Bestimmungen zum territorialen Anwendungsbereich (Art. 3), zu zentralen, regionalen und lokalen Regierungen (Art. 4), Ein- und Ausfuhrbeschränkungen (Art. 9), gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen (Art. 11), technischen Vorschriften (Art. 12) und bilateralen Schutzmassnahmen (Art. 20) des Freihandelsabkommens gelten ebenso wie dessen Kapitel 8[^6] über die Streitbeilegung *mutatis mutandis* zwischen den Vertragsparteien dieses Abkommens.
 
 ###### Art. 8 Inkrafttreten und Verhältnis zwischen diesem Abkommen und <br>dem Freihandelsabkommen
 
@@ -2565,5 +2565,6 @@ Anhang 2
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 15. März 2010 (AS 2010 4803)
 [^2]: SR 0.632.311.231
 [^3]: SR 0.631.112.514
-[^4]: SR 0.632.20 Anhang 1A.3
-[^5]: Verweis gemäss Ziff. 5 des Prot. vom 18. Sept. 2015, von der BVers genehmigt am 17. März 2016, in Kraft getreten für die Schweiz am 1. Juni 2017 (AS 2018 1163, 2017 453; BBl 2016 817 915).
+[^4]: Fassung gemäss der Änd. vom 24. Juni 2021, in Kraft getreten für die Schweiz am 1. Jan. 2022 (AS 2021 872).
+[^5]: SR 0.632.20 Anhang 1A.3
+[^6]: Verweis gemäss Ziff. 5 des Prot. vom 18. Sept. 2015, von der BVers genehmigt am 17. März 2016, in Kraft getreten für die Schweiz am 1. Juni 2017 (AS 2018 1163; 2017 453; BBl 2016 817 915).

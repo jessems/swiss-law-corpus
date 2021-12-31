@@ -4,8 +4,8 @@ sr: "0.632.311.231.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/686"
 title: "Accord agricole du 17 décembre 2009 entre la Confédération suisse et la République d'Albanie (avec annexes)"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/686/20170601/fr/xml/fedlex-data-admin-ch-eli-cc-2010-686-20170601-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/686/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-686-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 15 mars 2010[^1]
 
 Entré en vigueur le 1<sup>er</sup> novembre 2010
 
-(Etat le 1<sup>er</sup> juin 2017)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 ###### Art. 1 Champ d’application
 
@@ -35,11 +35,11 @@ Entré en vigueur le 1<sup>er</sup> novembre 2010
 
 L’Albanie octroie des concessions tarifaires aux produits agricoles originaires de Suisse aux termes de l’Annexe 1. La Suisse octroie des concessions tarifaires aux produits agricoles originaires d’Albanie aux termes de l’Annexe 2.
 
-###### Art. 3 Règles d’origine et procédures douanières
+###### Art. 3[^4] Règles d’origine et coopération administrative
 
-<sup>1.</sup> Les règles d’origine et les dispositions relatives à la coopération en matière douanière fixées dans le Protocole B de l’Accord de libre-échange s’appliquent au présent Accord, sous réserve des dispositions de l’al. 2. Toute référence aux «États de l’AELE» dans ce Protocole est réputée désigner la Suisse.
+<sup>1.</sup> Les droits et obligations des Parties relatifs aux règles d’origine et à la coopération administrative entre les autorités douanières des Parties sont régis par le protocole B de l’accord de libre-échange.
 
-<sup>2.</sup> Aux fins du présent Accord, les art. 3 et 4 du Protocole B de l’Accord de libre-échange ne s’appliquent pas aux produits couverts par le présent Accord qui sont exportés d’un État de l’AELE dans un autre État de l’AELE.
+<sup>2.</sup> Toute référence aux «États de l’AELE» dans le Protocle B est réputée désigner la Suisse.
 
 ###### Art. 4 Dialogue
 
@@ -51,11 +51,11 @@ Les Parties s’engagent à poursuivre leurs efforts en vue d’une libéralisat
 
 ###### Art. 6 Accord sur l’agriculture de l’OMCOMC
 
-Les Parties confirment les droits et les devoirs qui leur incombent en vertu de l’Accord sur l’agriculture de l’OMC[^4].
+Les Parties confirment les droits et les devoirs qui leur incombent en vertu de l’Accord sur l’agriculture de l’OMC[^5].
 
 ###### Art. 7 Dispositions de l’Accord de libre-échange
 
-Les dispositions suivantes de l’Accord de libre-échange s’appliquent *mutatis muta**n**dis* entre les Parties au présent Accord: Application territoriale (art. 3), Gouvernements centraux, régionaux et locaux (art. 4), Restrictions à l’importation et à l’exportation (art. 9), Mesures sanitaires et phytosanitaires (art. 11), Réglementations techniques (art. 12) et Mesures de sauvegarde bilatérales (art. 20), de même que le chap. 8[^5], Règlement des différends.
+Les dispositions suivantes de l’Accord de libre-échange s’appliquent *mutatis muta**n**dis* entre les Parties au présent Accord: Application territoriale (art. 3), Gouvernements centraux, régionaux et locaux (art. 4), Restrictions à l’importation et à l’exportation (art. 9), Mesures sanitaires et phytosanitaires (art. 11), Réglementations techniques (art. 12) et Mesures de sauvegarde bilatérales (art. 20), de même que le chap. 8[^6], Règlement des différends.
 
 ###### Art. 8 Entrée en vigueur et relation entre le présent Accord et l’Accord de libre-échange
 
@@ -2564,5 +2564,6 @@ Annexe 2
 [^1]: Art. 1, al. 1, let. b, de l’AF du 15 mars 2010 (RO 2010 4803).
 [^2]: RS 0.632.311.231
 [^3]: RS 0.631.112.514
-[^4]: RS 0.632.20, Annexe 1A.3
-[^5]: Nouvelle teneur selon le ch. 5 du Prot. du 18 sept. 2015, approuvé par l’Ass. féd. le 17 mars 2016, en vigueur pour la Suisse depuis le 1er juin 2017 (RO 2018 1163, 2017 453; FF 2016 727 861).
+[^4]: Nouvelle teneur selon l’Am. du 24 juin 2021, en vigueur pour la Suisse depuis le 1er janv. 2022 (RO 2021 872).
+[^5]: RS 0.632.20, Annexe 1A.3
+[^6]: Nouvelle teneur selon le ch. 5 du Prot. du 18 sept. 2015, approuvé par l’Ass. féd. le 17 mars 2016, en vigueur pour la Suisse depuis le 1er juin 2017 (RO 2018 1163, 2017 453; FF 2016 727 861).
