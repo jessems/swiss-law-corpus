@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/6590/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/7162/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 10.02.2012 (Fassung in Kraft getreten am 01.07.2020)
+vom 10.02.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -96,6 +96,14 @@ beschliesst:
 
 <sup>6</sup> Bei einer Ausweisung aus der gemeinsamen Wohnung gemäss Artikel 6 Abs. 1 Bst. a wird die Gewalt ausübende Person verpflichtet, bei einer Organisation, die auf die Begleitung von Urheberinnen und Urhebern häuslicher Gewalt spezialisiert ist, an Sensibilisierungsgesprächen teilzunehmen. Der Staatsrat legt die Einzelheiten der Begleitung in einer Verordnung fest.
 
+###### Art. 6a Umsetzung von Massnahmen der elektronischen Überwachung (ZGB 28c)
+
+<sup>1</sup> Das Amt, das für den Vollzug der strafrechtlichen Sanktionen und die Bewährungshilfe zuständig ist[^1], sorgt bei Gewalt, Drohungen oder Nachstellungen für den Vollzug der elektronischen Überwachung, die von der Gerichtspräsidentin oder vom Gerichtspräsidenten angeordnet wurde.
+
+<sup>2</sup> Die Gerichtspräsidentin oder der Gerichtspräsident entscheidet über die Beteiligung an den Kosten für den Vollzug der elektronischen Überwachung und wendet dafür sinngemäss die Regeln und den Tarif für die elektronische Überwachung an, welche die Lateinische Konferenz der in Straf- und Massnahmenvollzugsfragen zuständigen Behörden erlassen hat.
+
+<sup>3</sup> Im Übrigen regelt der Staatsrat das Verfahren auf dem Verordnungsweg.
+
 ###### Art. 6b Meldung von Massnahmen (ZGB 28b Abs. 3<sup>bis</sup>)
 
 <sup>1</sup> Die Massnahmen, die in Anwendung der zivilrechtlichen Bestimmungen zum Schutz der Opfer von Gewalt, Drohungen oder Nachstellungen ergriffen werden, müssen der Kantonspolizei, welche die zuständige kantonale Stelle für Fälle häuslicher Gewalt im Sinne von Artikel 8a Abs. 1 EGStGB ist, gemeldet werden.
@@ -142,7 +150,7 @@ beschliesst:
 
 ###### Art. 12 Pflegekinderaufsicht (ZGB 316)
 
-<sup>1</sup> Die für den Jugendschutz und für die Einrichtungen zur Betreuung von Kindern im Vorschulalter zuständige Direktion[^1] erteilt die Aufnahmebewilligungen und übernimmt die Aufsicht über die Aufnahme von Kindern bei Pflegefamilien.
+<sup>1</sup> Die für den Jugendschutz und für die Einrichtungen zur Betreuung von Kindern im Vorschulalter zuständige Direktion[^2] erteilt die Aufnahmebewilligungen und übernimmt die Aufsicht über die Aufnahme von Kindern bei Pflegefamilien.
 
 <sup>2</sup> Bestimmte Aufsichtsfunktionen können an öffentliche Ämter und Institutionen oder an private Institutionen delegiert werden, die auf dem Gebiet der Kindererziehung oder der Obhut über Kinder sachdienliche Kenntnisse haben und entsprechend organisiert sind.
 
@@ -202,7 +210,7 @@ beschliesst:
 
 ###### Art. 22 Erben ohne Rechtspersönlichkeit (ZGB 539)
 
-<sup>1</sup> Die Friedensrichterin oder der Friedensrichter sorgt dafür, dass Zuwendungen an eine Gruppe von Personen, der das Recht der Persönlichkeit nicht zukommt, der für die Stiftungsaufsicht zuständigen Direktion[^2] zur Kenntnis gebracht werden.
+<sup>1</sup> Die Friedensrichterin oder der Friedensrichter sorgt dafür, dass Zuwendungen an eine Gruppe von Personen, der das Recht der Persönlichkeit nicht zukommt, der für die Stiftungsaufsicht zuständigen Direktion[^3] zur Kenntnis gebracht werden.
 
 ###### Art. 23 Massnahmen bei Verschollenheit (ZGB 546–550)
 
@@ -264,7 +272,7 @@ beschliesst:
 
 ###### Art. 31 Bodenverschiebungen – Bestimmung (ZGB 660a)
 
-<sup>1</sup> Wer glaubhaft macht, dass sein Land dauernden Bodenverschiebungen unterliegt, kann bei der Direktion, die für die amtliche Vermessung zuständig ist[^3], beantragen, dass der Perimeter der betroffenen Grundstücke bestimmt wird.
+<sup>1</sup> Wer glaubhaft macht, dass sein Land dauernden Bodenverschiebungen unterliegt, kann bei der Direktion, die für die amtliche Vermessung zuständig ist[^4], beantragen, dass der Perimeter der betroffenen Grundstücke bestimmt wird.
 
 <sup>2</sup> Die Direktion ordnet die Bestimmung des Perimeters nur an, wenn sich dieses Verfahren, insbesondere wegen der Beschaffenheit der betroffenen Grundstücke, rechtfertigt.
 
@@ -526,7 +534,7 @@ beschliesst:
 
 <sup>2</sup> Der Staatsrat erlässt die nötigen Ausführungsbestimmungen. Diese bezeichnen insbesondere die kantonale Behörde, die zuständig ist, den Verkauf einer Fundsache zu bewilligen, und die Organe, die die nicht zurückverlangten Sachen verkaufen. Die Bestimmungen können vorsehen, dass nicht zurückverlangte Sachen ohne oder mit geringem Handelswert Dritten kostenlos überlassen oder vernichtet werden.
 
-<sup>3</sup> Zuständige Behörde für die Meldung gefundener Tiere ist das für das Veterinärwesen zuständige Amt[^4].
+<sup>3</sup> Zuständige Behörde für die Meldung gefundener Tiere ist das für das Veterinärwesen zuständige Amt[^5].
 
 ## 5.2 Beschränkte dingliche Rechte
 
@@ -564,7 +572,7 @@ beschliesst:
 
 ###### Art. 74 Viehverpfändung (ZGB 885)
 
-<sup>1</sup> Die für Landwirtschaftsfragen zuständige Direktion[^5] ist die kantonale Aufsichtsbehörde für Kredite, die durch Pfandrechte an Vieh gesichert werden. Sie ist zuständig für die Erteilung der Ermächtigung, solche Kredite zu gewähren.
+<sup>1</sup> Die für Landwirtschaftsfragen zuständige Direktion[^6] ist die kantonale Aufsichtsbehörde für Kredite, die durch Pfandrechte an Vieh gesichert werden. Sie ist zuständig für die Erteilung der Ermächtigung, solche Kredite zu gewähren.
 
 <sup>2</sup> Sie bezeichnet die Personen, die in diesem Bereich die Aufgaben ausüben, die das Bundesrecht der Viehinspektorin oder dem Viehinspektor überträgt.
 
@@ -576,7 +584,7 @@ beschliesst:
 
 <sup>2</sup> Die Pfandleihanstalten sind verpflichtet, eine Gebühr zu entrichten, ihre Geschäftsbücher ordnungsmässig zu führen und jährlich Bericht zu erstatten. Die übrigen Vorschriften über Organisation, Buchführung und Beaufsichtigung dieser Anstalten sowie über die Form der Empfangsscheine und die Höhe der Gebühren werden in einer Verordnung des Staatsrats geregelt.
 
-<sup>3</sup> Die für die Gewerbepolizei zuständige Direktion[^6] übt die Aufsicht in diesem Bereich aus.
+<sup>3</sup> Die für die Gewerbepolizei zuständige Direktion[^7] übt die Aufsicht in diesem Bereich aus.
 
 # 6 Obligationenrecht
 
@@ -638,7 +646,7 @@ beschliesst:
 
 ###### Art. 85 Auftrag zur Ehe- oder Partnerschaftsvermittlung (OR 406c)
 
-<sup>1</sup> Die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland bedarf der Bewilligung des für die Gewerbepolizei zuständigen Amtes[^7] und untersteht dessen Aufsicht.
+<sup>1</sup> Die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland bedarf der Bewilligung des für die Gewerbepolizei zuständigen Amtes[^8] und untersteht dessen Aufsicht.
 
 # 7 Schlussbestimmungen
 
@@ -799,7 +807,7 @@ beschliesst:
 
 ###### Art. 112 Inkrafttreten und Referendum
 
-<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^8]
+<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^9]
 
 <sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
 
@@ -817,6 +825,7 @@ beschliesst:
 | 24.06.2020 | Art. 6 Abs. 1, a) | geändert | 01.07.2020 | 2020_085 |
 | 24.06.2020 | Art. 6 Abs. 5 | geändert | 01.07.2020 | 2020_085 |
 | 24.06.2020 | Art. 6 Abs. 6 | eingefügt | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 6a | eingefügt | 01.01.2022 | 2020_085 |
 | 24.06.2020 | Art. 6b | eingefügt | 01.07.2020 | 2020_085 |
 
 # Änderungstabelle – Nach Artikel
@@ -827,17 +836,19 @@ beschliesst:
 | Art. 6 Abs. 1, a) | geändert | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 6 Abs. 5 | geändert | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 6 Abs. 6 | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 6a | eingefügt | 24.06.2020 | 01.01.2022 | 2020_085 |
 | Art. 6b | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 9 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 9a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 14 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 28 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 
-[^1]: Heute: Direktion für Gesundheit und Soziales.
-[^2]: Heute: Sicherheits- und Justizdirektion.
-[^3]: Heute: Finanzdirektion.
-[^4]: Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
-[^5]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^6]: Heute: Sicherheits- und Justizdirektion.
-[^7]: Heute: Amt für Gewerbepolizei.
-[^8]: Datum des Inkrafttretens: 1. Januar 2013 (StRB 03.04.2012).
+[^1]: Heute: Amt für Justizvollzug und Bewährungshilfe.
+[^2]: Heute: Direktion für Gesundheit und Soziales.
+[^3]: Heute: Sicherheits-, Justiz- und Sportdirektion.
+[^4]: Heute: Finanzdirektion.
+[^5]: Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
+[^6]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^7]: Heute: Sicherheits-, Justiz- und Sportdirektion.
+[^8]: Heute: Amt für Gewerbepolizei.
+[^9]: Datum des Inkrafttretens: 1. Januar 2013 (StRB 03.04.2012).

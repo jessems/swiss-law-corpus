@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/6590/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/7162/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application du code civil suisse
 
 (LACC)
 
-du 10.02.2012 (version entrée en vigueur le 01.07.2020)
+du 10.02.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -96,6 +96,14 @@ Décrète:
 
 <sup>6</sup> En cas d'expulsion du logement commun prononcée conformément à l'article 6 al. 1 let. a, l'auteur‑e de violence est astreint‑e à des entretiens de sensibilisation auprès d'un organisme reconnu de prise en charge des auteur‑e‑s de violence domestique. Les modalités de ce suivi sont réglées par le Conseil d'Etat, par voie d'ordonnance.
 
+###### Art. 6a Exécution des mesures de surveillance électronique (CCS 28c)
+
+<sup>1</sup> Le service chargé de l'application des sanctions pénales et de la probation[^1] s'occupe de l'exécution de la surveillance électronique ordonnée par le président ou la présidente de tribunal dans les cas de violence, de menaces ou de harcèlement.
+
+<sup>2</sup> Le président ou la présidente de tribunal statue sur la participation aux frais d'exécution de la surveillance électronique en appliquant, par analogie, les règles et le tarif pour la surveillance électronique fixés par la Conférence latine des autorités cantonales compétentes en matière d'exécution des peines et des mesures.
+
+<sup>3</sup> Pour le surplus, le Conseil d'Etat règle la procédure par voie d'ordonnance.
+
 ###### Art. 6b Communication des mesures (CCS 28b al. 3<sup>bis</sup>)
 
 <sup>1</sup> Les mesures prises en application des dispositions civiles de protection des victimes de violence, menaces et harcèlement doivent être communiquées à la Police cantonale, service cantonal chargé des problèmes de violence domestique au sens de l'article 8a al. 1 LACP.
@@ -142,7 +150,7 @@ Décrète:
 
 ###### Art. 12 Surveillance des enfants placés chez des parents nourriciers (CCS 316)
 
-<sup>1</sup> La Direction chargée de la protection de la jeunesse et des structures d'accueil de la petite enfance[^1] est compétente pour délivrer l'autorisation d'accueil et pour surveiller le placement d'enfants chez des parents nourriciers.
+<sup>1</sup> La Direction chargée de la protection de la jeunesse et des structures d'accueil de la petite enfance[^2] est compétente pour délivrer l'autorisation d'accueil et pour surveiller le placement d'enfants chez des parents nourriciers.
 
 <sup>2</sup> Certaines tâches de surveillance peuvent être déléguées à des services et institutions publics ou privés qui ont des connaissances appropriées dans le domaine de l'éducation ou de la garde d'enfants et qui sont organisés à cet effet.
 
@@ -202,7 +210,7 @@ Décrète:
 
 ###### Art. 22 Héritiers ou héritières sans personnalité civile (CCS 539)
 
-<sup>1</sup> Le ou la juge de paix veille à ce que les libéralités faites à un groupe de personnes qui n'a pas la personnalité civile soient portées à la connaissance de la Direction chargée de la surveillance des fondations[^2].
+<sup>1</sup> Le ou la juge de paix veille à ce que les libéralités faites à un groupe de personnes qui n'a pas la personnalité civile soient portées à la connaissance de la Direction chargée de la surveillance des fondations[^3].
 
 ###### Art. 23 Mesures en cas d'absence (CCS 546 à 550)
 
@@ -264,7 +272,7 @@ Décrète:
 
 ###### Art. 31 Terrains en mouvement – Définition (CCS 660a)
 
-<sup>1</sup> Le ou la propriétaire qui rend vraisemblable que son terrain est en mouvement permanent peut demander à la Direction dont relève la mensuration officielle[^3] que soit défini le périmètre des fonds concernés par ce mouvement.
+<sup>1</sup> Le ou la propriétaire qui rend vraisemblable que son terrain est en mouvement permanent peut demander à la Direction dont relève la mensuration officielle[^4] que soit défini le périmètre des fonds concernés par ce mouvement.
 
 <sup>2</sup> La Direction ne prend la décision de procéder à cette définition que si cette procédure est justifiée, en particulier vu la nature des immeubles concernés.
 
@@ -526,7 +534,7 @@ Décrète:
 
 <sup>2</sup> Le Conseil d'Etat adopte les dispositions réglementaires nécessaires. Celles-ci désignent notamment l'autorité cantonale compétente pour autoriser la vente d'une chose trouvée et les organes chargés de procéder à la vente des choses non réclamées. Elles peuvent autoriser la remise gratuite à des tiers ou la destruction de choses non réclamées, lorsqu'elles n'ont pas ou peu de valeur marchande.
 
-<sup>3</sup> L'autorité compétente pour recevoir les annonces d'animaux trouvés est le service chargé des affaires vétérinaires[^4].
+<sup>3</sup> L'autorité compétente pour recevoir les annonces d'animaux trouvés est le service chargé des affaires vétérinaires[^5].
 
 ## 5.2 Autres droits réels
 
@@ -564,7 +572,7 @@ Décrète:
 
 ###### Art. 74 Gages sur le bétail (CCS 885)
 
-<sup>1</sup> La Direction chargée des affaires agricoles[^5] est l'autorité cantonale de surveillance en matière de crédits garantis par des gages sur le bétail. Elle est compétente pour octroyer l'autorisation d'accorder de tels crédits.
+<sup>1</sup> La Direction chargée des affaires agricoles[^6] est l'autorité cantonale de surveillance en matière de crédits garantis par des gages sur le bétail. Elle est compétente pour octroyer l'autorisation d'accorder de tels crédits.
 
 <sup>2</sup> Elle désigne les personnes chargées d'exercer en ce domaine les tâches attribuées par le droit fédéral à l'inspecteur ou l'inspectrice du bétail.
 
@@ -576,7 +584,7 @@ Décrète:
 
 <sup>2</sup> Les établissements autorisés sont astreints à payer une taxe, à tenir une comptabilité régulière et à présenter un rapport annuel. Les autres règles concernant l'organisation, la comptabilité et le contrôle de ces établissements, la forme des reçus et le tarif des émoluments sont fixées par une ordonnance du Conseil d'Etat.
 
-<sup>3</sup> La Direction chargée de la police du commerce[^6] exerce la surveillance en ce domaine.
+<sup>3</sup> La Direction chargée de la police du commerce[^7] exerce la surveillance en ce domaine.
 
 # 6 Droit des obligations
 
@@ -638,7 +646,7 @@ Décrète:
 
 ###### Art. 85 Mandat visant à la conclusion d'un mariage ou à l'établissement d'un partenariat (CO 406c)
 
-<sup>1</sup> L'activité à titre professionnel de mandataire chargé-e de la conclusion d'un mariage ou de l'établissement d'un partenariat est soumise à l'autorisation et à la surveillance du service chargé de la police du commerce[^7] lorsque cette activité concerne des personnes venant de l'étranger.
+<sup>1</sup> L'activité à titre professionnel de mandataire chargé-e de la conclusion d'un mariage ou de l'établissement d'un partenariat est soumise à l'autorisation et à la surveillance du service chargé de la police du commerce[^8] lorsque cette activité concerne des personnes venant de l'étranger.
 
 # 7 Dispositions finales
 
@@ -799,7 +807,7 @@ Décrète:
 
 ###### Art. 112 Entrée en vigueur et referendum
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^8]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^9]
 
 <sup>2</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
 
@@ -817,6 +825,7 @@ Décrète:
 | 24.06.2020 | Art. 6 al. 1, a) | modifié | 01.07.2020 | 2020_085 |
 | 24.06.2020 | Art. 6 al. 5 | modifié | 01.07.2020 | 2020_085 |
 | 24.06.2020 | Art. 6 al. 6 | introduit | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 6a | introduit | 01.01.2022 | 2020_085 |
 | 24.06.2020 | Art. 6b | introduit | 01.07.2020 | 2020_085 |
 
 # Tableau des modifications – Par article
@@ -827,17 +836,19 @@ Décrète:
 | Art. 6 al. 1, a) | modifié | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 6 al. 5 | modifié | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 6 al. 6 | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 6a | introduit | 24.06.2020 | 01.01.2022 | 2020_085 |
 | Art. 6b | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 9 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 9a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 14 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 28 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 
-[^1]: Actuellement: Direction de la santé et des affaires sociales.
-[^2]: Actuellement: Direction de la sécurité et de la justice.
-[^3]: Actuellement: Direction des finances.
-[^4]: Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
-[^5]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^6]: Actuellement: Direction de la sécurité et de la justice.
-[^7]: Actuellement: Service de la police du commerce.
-[^8]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2013 (ACE 03.04.2012).
+[^1]: Actuellement: Service de l'exécution des sanctions pénales et de la probation.
+[^2]: Actuellement: Direction de la santé et des affaires sociales.
+[^3]: Actuellement: Direction de la sécurité, de la justice et du sport.
+[^4]: Actuellement: Direction des finances.
+[^5]: Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
+[^6]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^7]: Actuellement: Direction de la sécurité, de la justice et du sport.
+[^8]: Actuellement: Service de la police du commerce.
+[^9]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2013 (ACE 03.04.2012).
