@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "921.12"
 title: "Allgemeine Landwirtschaftsverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/921.12/versions/3325/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/921.12/versions/5144/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15218"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Allgemeine Landwirtschaftsverordnung
 
 (ALV)
 
-Vom 23.01.1996 (Stand 01.01.2006)
+Vom 23.01.1996 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -359,9 +359,17 @@ beschliesst:
 
 <sup>1</sup> Gesuche um Beiträge, Bewilligungen und Anerkennungen sind dem Amt einzureichen und haben alle notwendigen Angaben zu enthalten.
 
+###### § 48<sup>bis</sup>\* Agrarinformationssystem
+
+<sup>1</sup> Der Kanton betreibt ein Agrarinformationssystem, namentlich für den Vollzug der agrarpolitischen Massnahmen und für die Aufgaben des Veterinärdienstes.
+
+<sup>2</sup> Das Agrarinformationssystem enthält die für die Aufgabenerfüllung notwendigen Betriebs-, Struktur-, Beitrags- und Kontrolldaten.
+
+<sup>3</sup> Der Geschäftsverkehr erfolgt grundsätzlich über das Agrarinformationssystem, sofern das Amt keine handschriftlich unterzeichneten Unterlagen verlangt.
+
 ###### § 49\* Beitragsberechtigung, Beitragsermittlung und Auszahlung
 
-<sup>1</sup> Die Beitragsberechtigung und die ermittelten Beiträge werden den Gesuchstellern und Gesuchstellerinnen durch das Amt mitgeteilt.
+<sup>1</sup> Die Beitragsberechtigung und die ermittelten Beiträge werden den Gesuchstellern und Gesuchstellerinnen durch das Amt im Agrarinformationssystem mitgeteilt.\*
 
 <sup>2</sup> Bei Differenzen kann vom Departement eine Verfügung verlangt werden. Diese ist kostenpflichtig.
 
@@ -371,9 +379,13 @@ beschliesst:
 
 <sup>1</sup> Bewilligungen und Anerkennungen werden vom Departement erteilt.
 
-###### § 51\* Koordination
+###### § 51\* Datenweitergabe\*
 
-<sup>1</sup> Zwecks Koordination dürfen Betriebsdaten innerhalb der kantonalen Verwaltung auch für andere Massnahmen in der Landwirtschaft und verwandten Gebieten weiterverwendet werden.
+<sup>1</sup> Das Amt kann die im Agrarinformationssystem enthaltenen Betriebs-, Struktur-, Beitrags- und Kontrolldaten für folgende Behörden und Personen elektronisch abrufbar machen oder an sie weitergeben:\*
+
+- a)\* kantonale Vollzugsbehörden, soweit sie die Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen;
+- b)\* Dritte, die mit Vollzugsaufgaben betraut sind, soweit sie die Daten zur Erfüllung der ihnen übertragenen Aufgaben benötigen;
+- c)\* Dritte, die über eine Ermächtigung derjenigen Person verfügen, deren Daten betroffen sind, im Umfang, in dem die Ermächtigung erteilt wurde.
 
 ###### § 52\* Kosten
 
@@ -596,6 +608,13 @@ GS 93, 815
 | 15.11.2005 | 01.01.2006 | § 6 | totalrevidiert | - |
 | 15.11.2005 | 01.01.2006 | § 7 | aufgehoben | - |
 | 15.11.2005 | 01.01.2006 | § 17 | totalrevidiert | - |
+| 21.09.2021 | 01.01.2022 | § 48<sup>bis</sup> | eingefügt | GS 2021, 43 |
+| 21.09.2021 | 01.01.2022 | § 49 Abs. 1 | geändert | GS 2021, 43 |
+| 21.09.2021 | 01.01.2022 | § 51 | Sachüberschrift geändert | GS 2021, 43 |
+| 21.09.2021 | 01.01.2022 | § 51 Abs. 1 | geändert | GS 2021, 43 |
+| 21.09.2021 | 01.01.2022 | § 51 Abs. 1, a) | eingefügt | GS 2021, 43 |
+| 21.09.2021 | 01.01.2022 | § 51 Abs. 1, b) | eingefügt | GS 2021, 43 |
+| 21.09.2021 | 01.01.2022 | § 51 Abs. 1, c) | eingefügt | GS 2021, 43 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -637,9 +656,16 @@ GS 93, 815
 | § 46 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
 | § 47 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
 | § 48 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
+| § 48<sup>bis</sup> | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 43 |
 | § 49 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
+| § 49 Abs. 1 | 21.09.2021 | 01.01.2022 | geändert | GS 2021, 43 |
 | § 50 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
 | § 51 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
+| § 51 | 21.09.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 43 |
+| § 51 Abs. 1 | 21.09.2021 | 01.01.2022 | geändert | GS 2021, 43 |
+| § 51 Abs. 1, a) | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 43 |
+| § 51 Abs. 1, b) | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 43 |
+| § 51 Abs. 1, c) | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 43 |
 | § 52 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
 | § 53 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
 | § 54 | 24.08.2004 | 01.01.2005 | totalrevidiert | - |
