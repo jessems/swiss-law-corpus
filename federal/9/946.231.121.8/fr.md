@@ -4,8 +4,8 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordonnance du 4 décembre 2015 instituant des mesures à l'encontre du Burundi"
 lang: "fr"
-version: "2020-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20201112/fr/xml/fedlex-data-admin-ch-eli-cc-2015-849-20201112-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-849-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Burundi
 
-du 4 décembre 2015 (Etat le 12 novembre 2020)
+du 4 décembre 2015 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -61,7 +61,7 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>1</sup> Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 1.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^3].
 
 <sup>3</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, par exemple la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
@@ -93,7 +93,9 @@ Annexe
 
 (art. 1, al. 1)
 
-# Personnes physiques, entreprises et entités visées par les sanctions financières
+# Personnes physiques, entreprises et entités visées par les sanctions financières[^4]
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
+[^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^4]: Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
