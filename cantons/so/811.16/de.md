@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.16"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193524/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16507"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über den Vollzug der
 eidgenössischen
 Epidemiengesetzgebung (kantonale
 Epidemienverordnung, V EpG)
-Vom 30. April 2019 (Stand 1. Januar 2021)
+Vom 30. April 2019 (Stand 1. Januar 2022)
 
 Der Regierungsrat
 gestützt auf § 52 des Gesundheitsgesetzes (GesG) vom 19. Dezember 20181)
@@ -35,33 +35,40 @@ bestimmten Personengruppen gemäss Artikel 40 des Bundesgesetzes über
 die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 20122) von erheblicher Tragweite an.
 § 2
 Gesundheitsamt
-1
 Das Gesundheitsamt nimmt insbesondere die folgenden Aufgaben wahr:
 a)*
 Umsetzung der nationalen Programme zur Erkennung, Überwachung, Verhütung und Bekämpfung von übertragbaren Krankheiten
 gemäss Artikel 5 Absatz 2 EpG3);
-b)
-Vorbereitungsmassnahmen gemäss Artikel 8 EpG 4), namentlich die
-Erarbeitung eines Notfallplans zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit gemäss gemäss Artikel 2 Absatz
-1 der Verordnung über die Bekämpfung übertragbarer Krankheiten
-des Menschen (Epidemienverordnung, EpV) vom 29. April 2015 5) sowie dessen Erlass und Publikation in geeigneter Form.
+
+1
+
 1)
 2)
 3)
-4)
-5)
 
 BGS 811.11.
 SR 818.101.
 SR 818.101.
-SR 818.101.
-SR 818.101.1.
 
 GS 2019, 12
 
 1
 
 811.16
+b)*
+
+c)*
+
+Vorbereitungsmassnahmen gemäss Artikel 8 EpG1), namentlich die
+Erarbeitung eines Notfallplans zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit gemäss Artikel 2 Absatz 1 der
+Verordnung über die Bekämpfung übertragbarer Krankheiten des
+Menschen (Epidemienverordnung, EpV) vom 29. April 20152) sowie
+dessen Erlass und Publikation in geeigneter Form;
+Bezeichnung der kantonalen Anlieferstellen für die Verteilung von
+Heilmitteln des Bundes gemäss Artikel 63 Absätze 1 und 2 EpV3),
+Meldung der betreffenden Anlieferstellen an den Bund und Gewährleistung der rechtzeitigen Weiterverteilung der angelieferten
+Heilmittel.
+
 § 3
 Kantonsarzt oder Kantonsärztin
 1
@@ -71,33 +78,24 @@ ausdrücklich anderen Behörden oder Organen übertragen sind.
 Er oder sie nimmt insbesondere die folgenden Aufgaben wahr:
 a)
 Entgegennahme von Meldungen von Ärzten und Ärztinnen, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens über Beobachtungen und Meldungen der Laboratorien über laboranalytische Befunde zu übertragbaren Krankheiten
-gemäss Artikel 12 Absätze 1 und 2 EpG1);
+gemäss Artikel 12 Absätze 1 und 2 EpG4);
 b)
-Weiterleitung der Meldungen gemäss Buchstabe a an das Bundesamt für Gesundheit (BAG) gemäss Artikel 11 Absatz 1 EpV2);
+Weiterleitung der Meldungen gemäss Buchstabe a an das Bundesamt für Gesundheit (BAG) gemäss Artikel 11 Absatz 1 EpV5);
 c)
 Meldungen von Beobachtungen an das BAG, die auf eine Gefahr für
 die öffentliche Gesundheit hinweisen, gemäss Artikel 12 Absatz 4
-EpG3);
+EpG6);
 d)
-Veranlassung der notwendigen epidemiologischen Abklärungen gemäss Artikel 15 Absatz 1 EpG4);
+Veranlassung der notwendigen epidemiologischen Abklärungen
+gemäss Artikel 15 Absatz 1 EpG7);
 e)
 Information der von den Impfempfehlungen betroffenen Personen
-über den nationalen Impfplan gemäss Artikel 21 Absatz 1 Buchstabe a EpG5);
+über den nationalen Impfplan gemäss Artikel 21 Absatz 1 Buchstabe a EpG8);
 f)
-Förderung der regelmässigen Überprüfung des Impfstatus von Kindern und Jugendlichen während der obligatorischen Schulzeit gemäss Artikel 21 Absatz 1 Buchstabe b EpG6);
+Förderung der regelmässigen Überprüfung des Impfstatus von Kindern und Jugendlichen während der obligatorischen Schulzeit gemäss Artikel 21 Absatz 1 Buchstabe b EpG9);
 g)*
-Anordnung der erforderlichen Massnahmen gegenüber Einzelpersonen gemäss den Artikeln 33-38 EpG7) namens des Departements des
-Innern;
-gbis)* Mitunterzeichnung von Anordnungen gemäss § 1 bis und Anordnung
-der übrigen Massnahmen gegenüber der Bevölkerung und bestimmten Personengruppen gemäss Artikel 40 EpG8) namens des Departements des Innern;
-h)
-Anordnungen namens des Departements des Innern für den Umgang mit Leichen bei einer besonderen Gefährdung der öffentlichen
-Gesundheit gemäss Artikel 69 Absatz 1 EpV9);
-i)
-Gewährleistung der Desinfektion und Entwesung, insbesondere von
-Transportmitteln und Waren, gemäss Artikel 48 Absatz 1 EpG 10);
-j)
-Überwachung der Einhaltung der Massnahmen gemäss Artikel 102 Absatz 1 EpV11).
+Anordnung der erforderlichen Massnahmen gegenüber Einzelpersonen gemäss den Artikeln 33-38 EpG10) namens des Departements
+des Innern;
 
 1)
 2)
@@ -109,29 +107,35 @@ j)
 8)
 9)
 10)
-11)
 
 2
 
 SR 818.101.
 SR 818.101.1.
-SR 818.101.
-SR 818.101.
-SR 818.101.
-SR 818.101.
-SR 818.101.
-SR 818.101.
 SR 818.101.1.
 SR 818.101.
 SR 818.101.1.
+SR 818.101.
+SR 818.101.
+SR 818.101.
+SR 818.101.
+SR 818.101.
 
 811.16
-§ 4
-Kantonsapotheker oder Kantonsapothekerin
-1
-Der Kantonsapotheker oder die Kantonsapothekerin bezeichnet gemäss
-Artikel 63 Absätze 1 und 2 EpV1) die kantonalen Anlieferstellen für die Verteilung von Heilmitteln des Bundes, meldet diese dem Bund und sorgt für
-die rechtzeitige Weiterverteilung der angelieferten Heilmitteln.
+gbis)* Mitunterzeichnung von Anordnungen gemäss § 1bis und Anordnung
+der übrigen Massnahmen gegenüber der Bevölkerung und bestimmten Personengruppen gemäss Artikel 40 EpG1) namens des Departements des Innern;
+h)
+Anordnungen namens des Departements des Innern für den Umgang mit Leichen bei einer besonderen Gefährdung der öffentlichen
+Gesundheit gemäss Artikel 69 Absatz 1 EpV2);
+i)
+Gewährleistung der Desinfektion und Entwesung, insbesondere von
+Transportmitteln und Waren, gemäss Artikel 48 Absatz 1 EpG3);
+j)
+Überwachung der Einhaltung der Massnahmen gemäss Artikel 102 Absatz 1 EpV4).
+§ 4*
+
+…
+
 § 5
 Infektionsärzte und Infektionsärztinnen*
 1
@@ -140,19 +144,22 @@ besonderen und ausserordentlichen Lagen einzelne Aufgaben übertragen
 werden. *
 § 6
 Schulärztlicher Dienst
-1
 Die Impfungen in den Schulen mitsamt der Überprüfung des Impfstatus
-von Kindern und Jugendlichen gemäss Artikel 36 EpV 2) werden im Rahmen
+von Kindern und Jugendlichen gemäss Artikel 36 EpV5) werden im Rahmen
 des schulärztlichen Dienstes durchgeführt.
+1
+
 § 7
 Gemeinden
 1
-Die Gemeinden sind auf Anordnung des Kantonsarztes oder der Kantonsärztin hin für die Durchführung der Desinfektion und Entwesung gemäss
-Artikel 48 Absatz 1 EpG3) zuständig.
+Die Gemeinden sind auf Anordnung des Kantonsarztes oder der Kantonsärztin hin für die Durchführung der Desinfektion und Entwesung gemäss Artikel 48 Absatz 1 EpG6) zuständig.
 § 8
 Oberämter
+Die Oberämter sind für die Ausstellung von Leichenpässen für den Transport ins Ausland gemäss Artikel 70 EpV7) namens des Departements des
+Innern zuständig.
+
 1
-Die Oberämter sind für die Ausstellung von Leichenpässen für den Transport ins Ausland gemäss Artikel 70 EpV4) namens des Departements des Innern zuständig.
+
 RRB Nr. 2019/722 vom 30. April 2019.
 Die Einspruchsfrist ist am 1. Juli 2019 unbenutzt abgelaufen.
 Inkrafttreten am 1. September 2019.
@@ -162,7 +169,13 @@ Publiziert im Amtsblatt vom 5. Juli 2019.
 2)
 3)
 4)
+5)
+6)
+7)
 
+SR 818.101.
+SR 818.101.1.
+SR 818.101.
 SR 818.101.1.
 SR 818.101.1.
 SR 818.101.
@@ -194,10 +207,19 @@ Element
 §5
 
 27.10.2020
+25.10.2021
+25.10.2021
+25.10.2021
 
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 § 5 Abs. 1
+§ 2 Abs. 1, b)
+§ 2 Abs. 1, c)
+§4
 
 4
 
@@ -209,6 +231,9 @@ eingefügt
 Sachüberschrift
 geändert
 geändert
+geändert
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2020, 59
@@ -217,28 +242,40 @@ GS 2020, 59
 GS 2020, 59
 GS 2010, 62
 GS 2010, 62
+GS 2021, 47
+GS 2021, 47
+GS 2021, 47
 
 811.16
 * Änderungstabelle - Nach Artikel
 Element
 § 1bis
 § 2 Abs. 1, a)
+§ 2 Abs. 1, b)
+§ 2 Abs. 1, c)
 § 3 Abs. 2, g)
 § 3 Abs. 2, gbis)
+§4
 §5
 
 Beschluss
 19.10.2020
 19.10.2020
+25.10.2021
+25.10.2021
 19.10.2020
 19.10.2020
+25.10.2021
 27.10.2020
 
 Inkrafttreten
 19.10.2020
 19.10.2020
+01.01.2022
+01.01.2022
 19.10.2020
 19.10.2020
+01.01.2022
 01.01.2021
 
 § 5 Abs. 1
@@ -252,6 +289,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+aufgehoben
 Sachüberschrift
 geändert
 geändert
@@ -259,8 +299,11 @@ geändert
 GS Fundstelle
 GS 2020, 59
 GS 2020, 59
+GS 2021, 47
+GS 2021, 47
 GS 2020, 59
 GS 2020, 59
+GS 2021, 47
 GS 2010, 62
 GS 2010, 62
 
