@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système de recherches informatisées de police
 
 (Ordonnance RIPOL)
 
-du 26 octobre 2016 (Etat le 1<sup>er</sup> avril 2021)
+du 26 octobre 2016 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -78,16 +78,16 @@ Les autorités suivantes peuvent annoncer à fedpol des signalements en vue de l
 - a. le Ministère public de la Confédération, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
 - b. le Domaine de direction Entraide judiciaire internationale de l’Office fédéral de la justice, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP;
 - c. le Secrétariat d’État aux migrations, aux fins énoncées à l’art. 15, al. 1, let. a, d<sup>bis</sup> et g, LSIP;
-- d. la Direction générale des douanes, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP;
+- d. l’Office fédéral de la douane et de la sécurité des frontières[^3], aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP;
 - e. les autorités de la justice militaire, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
 - f. les autorités cantonales de police, aux fins énoncées à l’art. 15, al. 1, LSIP;
 - g. la Commission fédérale des maisons de jeu, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP;
-- h. l’autorité centrale chargée de la lutte contre les enlèvements internationaux d’enfants selon la Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^3] de l’Office fédéral de la justice, pour accomplir les tâches prévues à l’art. 15, al. 1, let. a, c et i, LSIP;
+- h. l’autorité centrale chargée de la lutte contre les enlèvements internationaux d’enfants selon la Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^4] de l’Office fédéral de la justice, pour accomplir les tâches prévues à l’art. 15, al. 1, let. a, c et i, LSIP;
 - i les offices de la circulation routière, aux fins énoncées à l’art. 15, al. 1, let. e et f, LSIP;
 - j. les autorités chargées de l’exécution des peines et mesures, aux fins énoncées à l’art. 15, al. 1, let. b, c et k, LSIP;
 - k. le Service de renseignement de la Confédération (SRC), aux fins énoncées à l’art. 15, al. 1, let. j, LSIP;
-- l. l’organe fédéral chargé de l’exécution du service civil[^4], en ce qui concerne les signalements de personnes, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
-- m.[^5] les autorités chargées de l’exécution des expulsions pénales aux fins énoncées à l’art. 15, al. 1, let. d, LSIP.
+- l. l’organe fédéral chargé de l’exécution du service civil[^5], en ce qui concerne les signalements de personnes, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
+- m.[^6] les autorités chargées de l’exécution des expulsions pénales aux fins énoncées à l’art. 15, al. 1, let. d, LSIP.
 
 <sup>2</sup>
 
@@ -96,7 +96,7 @@ Dans le cadre de leurs tâches légales, les autorités suivantes qui participen
 - a. fedpol, à des fins de lutte contre le crime organisé, dans le cadre des mesures d’éloignement concernant les étrangers qui menacent la sécurité intérieure ou extérieure de la Suisse et, sur demande d’une autorité étrangère, fédérale ou cantonale, aux fins énoncées à l’art. 15, al. 1, LSIP;
 - b. les autorités cantonales de police conformément à l’art. 15, al. 1, LSIP;
 - c. les offices de la circulation routière pour les plaques d’immatriculation;
-- d.[^6] les autorités chargées de l’exécution des expulsions pénales, aux fins énoncées à l’art. 15, al. 1, let. d, LSIP.
+- d.[^7] les autorités chargées de l’exécution des expulsions pénales, aux fins énoncées à l’art. 15, al. 1, let. d, LSIP.
 
 ###### Art. 5 Obligation de renseigner incombant aux offices de l’état civil
 
@@ -108,28 +108,28 @@ Les offices de l’état civil sont tenus de fournir à fedpol et aux autorités
 
 <sup>1</sup>
 
-Dans l’accomplissement de leurs tâches légales, les autorités suivantes peuvent consulter des données directement en ligne:[^7]
+Dans l’accomplissement de leurs tâches légales, les autorités suivantes peuvent consulter des données directement en ligne:[^8]
 
-- a. fedpol, le Ministère public de la Confédération, l’Administration fédérale des douanes, de même que les autorités cantonales de police, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
+- a. fedpol, le Ministère public de la Confédération, l’Office fédéral de la douane et de la sécurité des frontières, de même que les autorités cantonales de police, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
 - b. les représentations suisses à l’étranger assumant des tâches consulaires, en ce qui concerne les signalements de personnes et de documents d’identité;
 - c. l’Office fédéral de la justice, le Service des recours du Département fédéral de justice et police (DFJP) et les autorités de la justice militaire, en ce qui concerne les signalements de personnes et de documents d’identité;
 - d. le Secrétariat d’État aux migrations, en ce qui concerne les signalements de personnes et de documents d’identité;
 - e. le Secrétariat d’État à l’économie (SECO), les autorités cantonales et communales compétentes en matière d’emploi ainsi que les autorités cantonales et communales qui assument des tâches relevant du droit des étrangers, en ce qui concerne les signalements de documents d’identité et d’étrangers;
 - f. les offices de la circulation routière, en ce qui concerne les véhicules et les documents d’identité;
 - g. le Secrétariat général d’Interpol et les bureaux nationaux d’Interpol, en ce qui concerne les signalements de véhicules, d’objets et de documents d’identité, à l’exclusion des données se rapportant à des personnes;
-- h. les autorités fédérales qui effectuent les contrôles de sécurité relatifs aux personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^8], en ce qui concerne les signalements de personnes et de documents d’identité;
-- i. les autorités d’établissement selon la loi du 22 juin 2001 sur les documents d’identité[^9], en ce qui concerne les signalements de personnes et de documents d’identité afin de déterminer d’éventuels motifs de refus;
-- j.[^10] le SRC, en ce qui concerne les signalements de personnes et d’infractions non élucidées pour la recherche du lieu de séjour de personnes et la recherche de véhicules, ainsi qu’à des fins de surveillance discrète ou de contrôle ciblé de personnes et de véhicules pour éviter les menaces envers la sécurité publique, en vertu de la loi fédérale du 25 septembre 2015 sur le renseignement[^11];
+- h. les autorités fédérales qui effectuent les contrôles de sécurité relatifs aux personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^9], en ce qui concerne les signalements de personnes et de documents d’identité;
+- i. les autorités d’établissement selon la loi du 22 juin 2001 sur les documents d’identité[^10], en ce qui concerne les signalements de personnes et de documents d’identité afin de déterminer d’éventuels motifs de refus;
+- j.[^11] le SRC, en ce qui concerne les signalements de personnes et d’infractions non élucidées pour la recherche du lieu de séjour de personnes et la recherche de véhicules, ainsi qu’à des fins de surveillance discrète ou de contrôle ciblé de personnes et de véhicules pour éviter les menaces envers la sécurité publique, en vertu de la loi fédérale du 25 septembre 2015 sur le renseignement[^12];
 - k. les autorités chargées de l’exécution des peines et mesures, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
-- l. l’organe fédéral chargé de l’exécution du service civil[^12], en ce qui concerne les signalements de personnes;
+- l. l’organe fédéral chargé de l’exécution du service civil[^13], en ce qui concerne les signalements de personnes;
 - m. la Commission fédérale des maisons de jeu, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
 - n. l’Office central d’encaissement de l’Administration des finances, en ce qui concerne les signalements de personnes et de documents d’identité afin d’évaluer l’impossibilité de recouvrer les créances et les actes de défaut de biens;
 - o. la sécurité militaire (Séc mil), en ce qui concerne des infractions non élucidées lors de l’exécution d’activités de police criminelle et de contrôles routiers.
 - p. la Direction consulaire, en ce qui concerne les signalements de personnes;
 - q. Swissmedic, Division pénale, en ce qui concerne les signalements de personnes et de documents d’identité;
-- r.[^13] les autorités chargées de l’exécution des expulsions pénales: en ce qui concerne les signalements de personnes;
-- s.[^14] le Protocole du DFAE, en ce qui concerne les signalements de personnes;
-- t.[^15] la Mission permanente de la Suisse auprès de l’Office des Nations Unies et des autres organisations internationales à Genève, en ce qui concerne les signalements de personnes.
+- r.[^14] les autorités chargées de l’exécution des expulsions pénales: en ce qui concerne les signalements de personnes;
+- s.[^15] le Protocole du DFAE, en ce qui concerne les signalements de personnes;
+- t.[^16] la Mission permanente de la Suisse auprès de l’Office des Nations Unies et des autres organisations internationales à Genève, en ce qui concerne les signalements de personnes.
 
 <sup>2</sup> Si l’autorité procédant à une interrogation obtient un résultat positif, elle obtient toutes les informations qui sont en rapport avec la personne ou les infractions non élucidées.
 
@@ -191,11 +191,11 @@ Ces données peuvent être remises aux autorités suivantes en vue de l’accomp
 - d. les autorités assumant des tâches relevant du droit des étrangers;
 - e. les bureaux nationaux d’Interpol.
 
-<sup>3</sup> Fedpol, la Direction générale des douanes et les autorités cantonales de police peuvent, dans les cas d’espèce, communiquer par écrit ou oralement des données figurant dans le RIPOL aux autorités mentionnées à l’art. 6, dans la mesure où celles-ci en ont besoin pour accomplir leurs tâches légales.
+<sup>3</sup> Fedpol, l’Office fédéral de la douane et de la sécurité des frontières et les autorités cantonales de police peuvent, dans les cas d’espèce, communiquer par écrit ou oralement des données figurant dans le RIPOL aux autorités mentionnées à l’art. 6, dans la mesure où celles-ci en ont besoin pour accomplir leurs tâches légales.
 
-<sup>4</sup> Fedpol peut, sur demande, communiquer par écrit ou oralement des données figurant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la coopération en matière de lutte contre la criminalité internationale dans les domaines de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^16].
+<sup>4</sup> Fedpol peut, sur demande, communiquer par écrit ou oralement des données figurant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la coopération en matière de lutte contre la criminalité internationale dans les domaines de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^17].
 
-<sup>5</sup> La communication de données doit être assortie d’une remarque précisant que les renseignements doivent être traités de manière interne conformément à l’ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération[^17] et qu’ils ne peuvent être transmis à d’autres intéressés.
+<sup>5</sup> La communication de données doit être assortie d’une remarque précisant que les renseignements doivent être traités de manière interne conformément à l’ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération[^18] et qu’ils ne peuvent être transmis à d’autres intéressés.
 
 ###### Art. 10 RIPOL-Offline
 
@@ -210,8 +210,8 @@ Ces données peuvent être remises aux autorités suivantes en vue de l’accomp
 Le RIPOL permet de consulter des données des systèmes d’information suivants:
 
 - a. le système d’information central sur la migration (SYMIC);
-- b.[^18] le sous-système SIAC-Véhicules du système d’information relatif à l’admission à la circulation (SIAC-Véhicules);
-- c.[^19] le sous-système SIAC-Personnes du système d’information relatif à l’admission à la circulation (SIAC-Personnes);
+- b.[^19] le sous-système SIAC-Véhicules du système d’information relatif à l’admission à la circulation (SIAC-Véhicules);
+- c.[^20] le sous-système SIAC-Personnes du système d’information relatif à l’admission à la circulation (SIAC-Personnes);
 - d. la banque de données Automated Search Facility d’Interpol (ASF);
 - e. la partie nationale du Système d’information Schengen (N-SIS);
 - f. le système d’information relatif aux documents d’identité (ISA);
@@ -224,8 +224,8 @@ Le RIPOL permet de consulter des données des systèmes d’information suivants
 Le RIPOL peut au surplus échanger électroniquement des données avec les systèmes d’information suivants:
 
 - a. SYMIC;
-- b.[^20] SIAC-Véhicules;
-- c.[^21] SIAC-Personnes;
+- b.[^21] SIAC-Véhicules;
+- c.[^22] SIAC-Personnes;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
@@ -233,7 +233,7 @@ Le RIPOL peut au surplus échanger électroniquement des données avec les syst�
 - h. Infostar;
 - i. le système d’informations eVERA du Département fédéral des affaires étrangères;
 - j. les systèmes d’information de police ainsi que des offices de la circulation et de la navigation;
-- k.[^22] le système d’information Ordipro du DFAE.
+- k.[^23] le système d’information Ordipro du DFAE.
 
 ###### Art. 12 Signalements
 
@@ -243,7 +243,7 @@ Fedpol règle dans son règlement de traitement les sortes de signalements ainsi
 
 ###### Art. 13 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées, notamment le droit à la consultation, à la rectification et à la suppression de données, sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^23].
+<sup>1</sup> Les droits des personnes concernées, notamment le droit à la consultation, à la rectification et à la suppression de données, sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^24].
 
 <sup>2</sup> Pour faire valoir ses droits, la personne concernée doit justifier de son identité et présenter une demande écrite à fedpol ou à une autorité cantonale de police. Si la requête concerne également des renseignements sur des inscriptions émanant d’une autorité étrangère, elle doit contenir un accord de consultation de l’autorité étrangère concernée.
 
@@ -257,8 +257,8 @@ Fedpol règle dans son règlement de traitement les sortes de signalements ainsi
 
 La sécurité des données est régie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^24];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^25].[^26]
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^25];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^26].[^27]
 
 <sup>3</sup> Les autorités concernées adoptent, dans leur domaine, les mesures organisationnelles et techniques qui s’imposent conformément aux dispositions légales sur la protection des données.
 
@@ -347,16 +347,16 @@ Abréviations:
 | OFJ Office fédéral de la justice | MIGRA autorités cantonales, régionales et communales compétentes en matière d’étrangers et Autorités liechtensteinoises compétentes en matière d’étrangers |
 | SEM Secrétariat d’État aux migrations | OCR offices de la circulation routière |
 | SR Service des recours du DFJP | SECO/OCT Secrétariat d’État aux migrations, offices cantonaux et communaux du travail |
-| AFD Cgfr Administration fédérale des douanes: Office central antifraude douanière et Cgfr | PMCR polices communales, municipales et régionales |
-| AFD civ Administration fédérale des douanes à l’exception de l’Office central antifraude douanière et Cgfr | AEE Autorités chargées de l’exécution des expulsions pénales |
+| OFDF Cgfr Office fédéral de la douane et de la sécurité des frontières: Office central antifraude douanière et Cgfr | PMCR polices communales, municipales et régionales |
+| OFDF civ Office fédéral de la douane et de la sécurité des frontières à l’exception de l’Office central antifraude douanière et Cgfr | AEE Autorités chargées de l’exécution des expulsions pénales |
 | OCE Office central d’encaissement de l’Administration des finances | EPM autorités chargées de l’exécution des peines et mesures |
 | CFMJ Commission fédérale des maisons de jeu | DFAE Département fédéral des affaires étrangères |
 | JM Autorités de la justice militaire | IP Service d’Interpol et Secrétariat général |
 | SRC Département fédéral de la défense, de la protection de la population et des sports, Service de renseignement de la Confédération | SéMi Sécurité militaire |
 | SCSP Service contrôles de sécurité relatifs aux personnes | AEDI Autorités d’établissement des documents d’identités |
-| OESC Organe d’exécution du service civil[^27] | [tab] |
+| OESC Organe d’exécution du service civil[^28] | [tab] |
 
-|  | OFP | MPC | OFJ | SEM | SR | AFD Cgfr | AFD civ | OCE | CFMJ | JM | SRC | SCSP | OESC | SM | POCA | MIGRA | OCR | SECO/OCT | PMCR | AEE | EPM | DFAE | IP | SéMi | AEDI |
+|  | OFP | MPC | OFJ | SEM | SR | OFDF Cgfr | OFDF civ | OCE | CFMJ | JM | SRC | SCSP | OESC | SM | POCA | MIGRA | OCR | SECO/OCT | PMCR | AEE | EPM | DFAE | IP | SéMi | AEDI |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1. Banque de données concernant des personnes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | a. Schéma de données de personnes: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -550,38 +550,39 @@ Annexe 2
 
 I
 
-L’ordonnance RIPOL du 15 octobre 2008[^28] est abrogée.
+L’ordonnance RIPOL du 15 octobre 2008[^29] est abrogée.
 
 II
 
-… [^29]
+… [^30]
 
 [^1]: RS 361
 [^2]: RS 235.11
-[^3]: RS 0.211.230.02
-[^4]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
-[^5]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: RS 0.211.230.02
+[^5]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
 [^6]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^7]: Nouvelle teneur selon le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^8]: RS 120
-[^9]: RS 143.1
-[^10]: Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 16 août 2017 sur le service de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^11]: RS 121
-[^12]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
-[^13]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^14]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^7]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^8]: Nouvelle teneur selon le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^9]: RS 120
+[^10]: RS 143.1
+[^11]: Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 16 août 2017 sur le service de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^12]: RS 121
+[^13]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
+[^14]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 [^15]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
-[^16]: RS 0.362.2
-[^17]: RS 510.411
-[^18]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^16]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^17]: RS 0.362.2
+[^18]: RS 510.411
 [^19]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
 [^20]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
 [^21]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^22]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
-[^23]: RS 235.1
-[^24]: RS 235.11
-[^25]: RS 120.73
-[^26]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^27]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
-[^28]: [RO 2008 5013, 2009 6937 annexe 4 ch. II 15, 2014 3789 ch. I 4]
-[^29]: La mod. peut être consultée au RO 2016 3931.
+[^22]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^23]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^24]: RS 235.1
+[^25]: RS 235.11
+[^26]: RS 120.73
+[^27]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^28]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
+[^29]: [RO 2008 5013, 2009 6937 annexe 4 ch. II 15, 2014 3789 ch. I 4]
+[^30]: La mod. peut être consultée au RO 2016 3931.
