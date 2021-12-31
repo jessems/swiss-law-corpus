@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Legge federale del 28 agosto 1992 sulla protezione dei marchi e delle indicazioni di provenienza (Legge sulla protezione dei marchi, LPM)"
 short: "LPM"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20211201/it/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20211201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione dei marchi e delle indicazioni <br>di proveni
 
 (Legge sulla protezione dei marchi, LPM)
 
-del 28 agosto 1992 (Stato 1° dicembre 2021)
+del 28 agosto 1992 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -888,31 +888,31 @@ L’articolo 69 del Codice penale[^99] è applicabile; il giudice può ordinare 
 
 Il perseguimento penale spetta ai Cantoni.
 
-## Capitolo 3: Intervento dell’Amministrazione delle dogane
+## Capitolo 3: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^100]
 
-###### Art. 70[^100] Denuncia di merci sospette
+###### Art. 70[^101] Denuncia di merci sospette
 
-<sup>1</sup> L’Amministrazione delle dogane è autorizzata ad avvisare il titolare di un marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza.[^101]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare di un marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza.[^102]
 
-<sup>2</sup> In tali casi, l’Amministrazione delle dogane è autorizzata a trattenere la merce per tre giorni feriali, affinché il titolare del marchio, l’avente diritto a un’indicazione di provenienza oppure un’associazione professionale o economica legittimata ad agire in virtù dell’articolo 56 possa presentare una domanda secondo l’articolo 71
+<sup>2</sup> In tali casi, l’UDSC[^103] è autorizzata a trattenere la merce per tre giorni feriali, affinché il titolare del marchio, l’avente diritto a un’indicazione di provenienza oppure un’associazione professionale o economica legittimata ad agire in virtù dell’articolo 56 possa presentare una domanda secondo l’articolo 71
 
 ###### Art. 71 Domanda d’intervento
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza, il titolare di un marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo di tali merci.[^102]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza, il titolare di un marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo di tali merci.[^104]
 
-<sup>2</sup> Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimette in particolare una descrizione esatta delle merci.[^103]
+<sup>2</sup> Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimette in particolare una descrizione esatta delle merci.[^105]
 
 <sup>3</sup> L’Amministrazione delle dogane decide definitivamente. Può riscuotere una tassa per coprire le spese amministrative.
 
-###### Art. 72[^104] Ritenzione della merce
+###### Art. 72[^106] Ritenzione della merce
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 71 capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero sia munita illecitamente di un marchio o di un’indicazione di provenienza, l’Amministrazione delle dogane lo comunica al richiedente, nonché al dichiarante, al detentore o al proprietario della merce.[^105]
+<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 71 capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero sia munita illecitamente di un marchio o di un’indicazione di provenienza, l’Amministrazione delle dogane lo comunica al richiedente, nonché al dichiarante, al detentore o al proprietario della merce.[^107]
 
 <sup>2</sup> L’Amministrazione delle dogane trattiene la merce al massimo per dieci giorni feriali a decorrere dal momento della comunicazione secondo il capoverso 1, per consentire al richiedente di chiedere provvedimenti cautelari.
 
 <sup>3</sup> In casi motivati, l’Amministrazione delle dogane può trattenere la merce per altri dieci giorni feriali al massimo.
 
-###### Art. 72a[^106] Campioni
+###### Art. 72a[^108] Campioni
 
 <sup>1</sup> Durante la ritenzione della merce, l’Amministrazione delle dogane è abilitata, su domanda, a consegnare o inviare, per esame, campioni della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
 
@@ -920,7 +920,7 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> Dopo l’esame, i campioni, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della legislazione doganale.
 
-###### Art. 72b[^107] Tutela dei segreti di fabbricazione e d’affari
+###### Art. 72b[^109] Tutela dei segreti di fabbricazione e d’affari
 
 <sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 72 capoverso 1, l’Amministrazione delle dogane informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 72*a* capoverso 1.
 
@@ -928,7 +928,7 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
 
-###### Art. 72c[^108] Domanda di distruzione della merce
+###### Art. 72c[^110] Domanda di distruzione della merce
 
 <sup>1</sup> Insieme con la domanda secondo l’articolo 71 capoverso 1, il richiedente può chiedere per scritto all’Amministrazione delle dogane di distruggere la merce.
 
@@ -936,29 +936,29 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> La domanda di distruzione della merce non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 72 capoversi 2 e 3.
 
-###### Art. 72d[^109] Consenso
+###### Art. 72d[^111] Consenso
 
 <sup>1</sup> Per la distruzione della merce è necessario il consenso del dichiarante, detentore o proprietario.
 
 <sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone espressamente alla distruzione della merce entro i termini di cui all’articolo 72 capoversi 2 e 3.
 
-###### Art. 72e[^110] Mezzi probatori
+###### Art. 72e[^112] Mezzi probatori
 
 Prima della distruzione della merce, l’Amministrazione delle dogane preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
-###### Art. 72f[^111] Risarcimento
+###### Art. 72f[^113] Risarcimento
 
 <sup>1</sup> Se la distruzione della merce si rivela ingiustificata, soltanto il richiedente risponde del danno.
 
 <sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
 
-###### Art. 72g[^112] Spese
+###### Art. 72g[^114] Spese
 
 <sup>1</sup> Le spese per la distruzione della merce sono a carico del richiedente.
 
 <sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni ai sensi dell’articolo 72*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 72*f* capoverso 1.
 
-###### Art. 72h[^113] Dichiarazione di responsabilità e risarcimento
+###### Art. 72h[^115] Dichiarazione di responsabilità e risarcimento
 
 <sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’Amministrazione delle dogane può subordinare la ritenzione a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’Amministrazione delle dogane può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 
@@ -976,13 +976,13 @@ Il Consiglio federale emana le disposizioni esecutive.
 
 ###### Art. 74 Diritto previgente: abrogazione
 
-La legge federale del 26 settembre 1890[^114] concernente la protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali è abrogata. L’articolo 16<sup>bis</sup> capoverso 2 rimane tuttavia applicabile sino all’entrata in vigore dell’articolo 36 della presente legge.
+La legge federale del 26 settembre 1890[^116] concernente la protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali è abrogata. L’articolo 16<sup>bis</sup> capoverso 2 rimane tuttavia applicabile sino all’entrata in vigore dell’articolo 36 della presente legge.
 
 ###### Art. 75 Modificazione del diritto in vigore
 
-<sup>1.</sup> e 2. …[^115]
+<sup>1.</sup> e 2. …[^117]
 
-<sup>3.</sup> In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale del 5 giugno 1931[^116] per la protezione degli stemmi pubblici e di altri segni pubblici. Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
+<sup>3.</sup> In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale del 5 giugno 1931[^118] per la protezione degli stemmi pubblici e di altri segni pubblici. Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
 
 ## Capitolo 3: Disposizioni transitorie
 
@@ -1008,9 +1008,9 @@ Se le domande di registrazione concernenti marchi esclusi dalla registrazione da
 
 <sup>1</sup> Chi, prima dell’entrata in vigore della presente legge, ha usato per primo un marchio su prodotti o sul loro imballaggio o per designare servizi, gode di un diritto prioritario rispetto a quello del primo depositante, a condizione di depositare il marchio entro due anni a partire dall’entrata in vigore della presente legge e di indicare il momento a partire dal quale il marchio è stato usato.
 
-<sup>2</sup> …[^117]
+<sup>2</sup> …[^119]
 
-###### Art. 78a[^118] Legittimazione all’azione dei titolari di licenza
+###### Art. 78a[^120] Legittimazione all’azione dei titolari di licenza
 
 Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai contratti di licenza conclusi o confermati dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente legge.
 
@@ -1022,9 +1022,9 @@ Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai cont
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 1993[^119]
+Data dell’entrata in vigore: 1° aprile 1993[^121]
 
-Art. 36: 1° gennaio 1994[^120]
+Art. 36: 1° gennaio 1994[^122]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
@@ -1046,7 +1046,7 @@ Art. 36: 1° gennaio 1994[^120]
 [^18]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^19]: Nuova espr giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
 [^20]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^21]: Nuovo testo giusta l’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
+[^21]: Nuovo testo giusta l’all. del DF del 19 mar. 2021 approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
 [^22]: RS 910.1
 [^23]: Nuovo testo giusta l’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^24]: Abrogato dall’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° ott. 1996 (RU 1995 5050; FF 1994 III 873).
@@ -1125,24 +1125,26 @@ Art. 36: 1° gennaio 1994[^120]
 [^97]: RS 313.0
 [^98]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^99]: RS 311.0
-[^100]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^101]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^102]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^103]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^104]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^100]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
+[^101]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^102]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
+[^103]: Nuova espr. giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
+[^104]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^105]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^106]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^107]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^106]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^107]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^108]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^109]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^110]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^111]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^112]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^113]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^114]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
-[^115]: Queste modifiche possono essere consultate alla RU 1993 274.
-[^116]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13. RU 2015 3679 all. 3 n. I 1] . Vedi ora la LF del 21 giu. 2013 (RS 232.21).
-[^117]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^118]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^119]: DCF del 23 dic. 1992.
-[^120]: O del 26 apr. 1993 (RU 1993 1839).
+[^114]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^115]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^116]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
+[^117]: Queste modifiche possono essere consultate alla RU 1993 274.
+[^118]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13. RU 2015 3679 all. 3 n. I 1] . Vedi ora la LF del 21 giu. 2013 (RS 232.21).
+[^119]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^120]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^121]: DCF del 23 dic. 1992.
+[^122]: O del 26 apr. 1993 (RU 1993 1839).
