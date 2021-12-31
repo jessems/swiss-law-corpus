@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Loi fédérale du 5 octobre 1990 sur les aides financières et les indemnités (Loi sur les subventions, LSu)"
 short: "LSu"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les aides financières et les indemnités
 
 (Loi sur les subventions, LSu)
 
-du 5 octobre 1990 (Etat le 1<sup>er</sup> janvier 2021)
+du 5 octobre 1990 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -231,7 +231,9 @@ Les aides ne sont allouées que sur demande.
 
 <sup>2</sup> Les obligations définies à l’al. 1 subsistent même après l’octroi de l’aide ou la délégation d’une tâche de la Confédération, de manière à ce que l’autorité compétente puisse opérer les contrôles nécessaires et élucider les cas de restitution.
 
-###### Art. 16[^23] Forme juridique
+<sup>3</sup> Elles subsistent aussi, après l’octroi de l’aide ou de l’indemnité, envers les tiers dans la mesure où le bénéficiaire fait appel à eux pour accomplir la tâche.[^23]
+
+###### Art. 16[^24] Forme juridique
 
 <sup>1</sup> Les aides financières et les indemnités sont en règle générale allouées par voie de décision.
 
@@ -267,7 +269,7 @@ Lorsque l’autorité prend une décision avant que l’allocataire n’ait acco
 - b. le délai imparti pour l’accomplissement de la tâche (début et fin);
 - c. toutes les charges requises en vue d’assurer le meilleur usage possible de la prestation et l’accomplissement adéquat de la tâche dans les délais et au moindre coût.
 
-<sup>4</sup> Si des indices conduisent à penser que le bénéficiaire d’une aide financière acquiert des marchandises, des services ou des travaux de construction dont le coût total est financé à plus de 50 % par des fonds publics, l’autorité peut le contraindre à garantir une concurrence équitable. Le bénéficiaire est généralement tenu de demander trois offres.[^24]
+<sup>4</sup> Si des indices conduisent à penser que le bénéficiaire d’une aide financière acquiert des marchandises, des services ou des travaux de construction dont le coût total est financé à plus de 50 % par des fonds publics, l’autorité peut le contraindre à garantir une concurrence équitable. Le bénéficiaire est généralement tenu de demander trois offres.[^25]
 
 ###### Art. 18 b. Fixation ultérieure du montant définitif
 
@@ -277,19 +279,19 @@ Lorsque l’autorité prend une décision avant que l’allocataire n’ait acco
 
 ###### Art. 19 Contrats: a. Principe
 
-<sup>1</sup> La validité du contrat est subordonnée au respect de la forme écrite. L’art. 16, al. 3,[^25] est réservé.
+<sup>1</sup> La validité du contrat est subordonnée au respect de la forme écrite. L’art. 16, al. 3,[^26] est réservé.
 
-<sup>2</sup> À la fin des pourparlers, l’autorité adresse au requérant une proposition sur la base de l’art. 17 ou de l’art. 20*a* et lui impartit un délai pour accepter le contrat. Si la proposition se réfère à une convention-programme et si elle touche les intérêts de communes, le canton la soumet pour avis aux communes concernées.[^26]
+<sup>2</sup> À la fin des pourparlers, l’autorité adresse au requérant une proposition sur la base de l’art. 17 ou de l’art. 20*a* et lui impartit un délai pour accepter le contrat. Si la proposition se réfère à une convention-programme et si elle touche les intérêts de communes, le canton la soumet pour avis aux communes concernées.[^27]
 
 <sup>3</sup> La proposition est notifiée au requérant et aux tiers habilités à recourir. Ceux-ci comme celui-là peuvent requérir dans les 30 jours une décision sujette à recours.
 
 ###### Art. 20 b. Teneur de la proposition et fixation ultérieure du montant définitif
 
-<sup>1</sup> L’art. 17 s’applique à la teneur de la proposition et du contrat.[^27]
+<sup>1</sup> L’art. 17 s’applique à la teneur de la proposition et du contrat.[^28]
 
 <sup>2</sup> L’art. 18 s’applique à la fixation ultérieure du montant définitif. En lieu et place de la décision prévue à l’art. 18, al. 2, l’autorité apportera au contrat une modification ou un complément selon la procédure fixée à l’art. 19.
 
-###### Art. 20a[^28] Conventions-programmes
+###### Art. 20a[^29] Conventions-programmes
 
 <sup>1</sup> Les conventions-programmes fixent les objectifs stratégiques à atteindre en commun et régissent la contribution de la Confédération et, en accord avec le Contrôle fédéral des finances, les modalités de la surveillance financière.
 
@@ -321,16 +323,22 @@ L’autorité compétente édicte les directives applicables à l’établisseme
 
 À l’expiration d’un délai de 60 jours à compter du terme du paiement, les aides ou indemnités non versées sont majorées d’un intérêt moratoire annuel de 5 %.
 
-###### Art. 25 Contrôle de l’accomplissement de la tâche
+###### Art. 25[^30] Contrôle de l’accomplissement de la tâche
 
-<sup>1</sup> L’autorité compétente s’assure que le bénéficiaire exécute la tâche conformément aux dispositions en la matière et que les conditions légales sont bien respectées.
+<sup>1</sup> L’autorité compétente s’assure que les bénéficiaires accomplissent leurs tâches conformément aux dispositions applicables et aux conditions qui leur ont été imposées.
 
-<sup>2</sup>
+<sup>2</sup> Elle établit à cet effet des plans de contrôle ajustés aux risques.
 
-Elle peut se borner à des contrôles sommaires ou par sondages:
+<sup>3</sup>
 
-- a. lorsque d’autres autorités, en particulier cantonales, contrôlent des éléments déterminants du dossier ou
-- b. lorsque les prestations allouées sont périodiques, globales ou d’un montant modeste.
+Ces plans précisent notamment:
+
+- a. dans quelle mesure il y a lieu de procéder à des contrôles par sondage ou à des contrôles approfondis;
+- b. qui doit procéder au contrôle, et selon quelles méthodes;
+- c. comment doit se faire la coordination entre le contrôle et les activités de contrôle effectuées par d’autres autorités, notamment cantonales;
+- d. comment doit être documenté le résultat du contrôle.
+
+<sup>4</sup> Il est possible de déroger à l’obligation d’établir un plan de contrôle lorsque sont en jeu des prestations ayant des incidences financières minimes, des contributions obligatoires à des organisations internationales ou des prestations accordées à des bénéficiaires faisant l’objet d’une surveillance étendue de la part des autorités fédérales.
 
 ###### Art. 26 Mise en chantier et acquisitions
 
@@ -374,11 +382,11 @@ Elle renonce à la révocation:
 - b. s’il apparaît qu’il lui était difficile de déceler la violation du droit;
 - c. si la présentation inexacte ou incomplète des faits n’est pas imputable à l’allocataire.
 
-<sup>2bis</sup> Les aides financières peuvent être supprimées en tout ou en partie ou faire l’objet d’une demande de restitution partielle ou totale lorsque l’allocataire les utilise en violant des dispositions du droit des marchés publics.[^29]
+<sup>2bis</sup> Les aides financières peuvent être supprimées en tout ou en partie ou faire l’objet d’une demande de restitution partielle ou totale lorsque l’allocataire les utilise en violant des dispositions du droit des marchés publics.[^31]
 
 <sup>3</sup> Lorsqu’elle révoque la décision, l’autorité exige la restitution des prestations déjà versées. Si l’allocataire a agi intentionnellement ou par négligence, elle perçoit en outre un intérêt annuel de 5 % à compter du jour du paiement.
 
-<sup>4</sup> Les restitutions au sens de l’art. 12 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^30] sont réservées.
+<sup>4</sup> Les restitutions au sens de l’art. 12 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^32] sont réservées.
 
 ###### Art. 31 Résiliation de contrats portant sur une aide ou une indemnité
 
@@ -390,17 +398,17 @@ L’art. 30 s’applique par analogie aux contrats portant sur une aide ou une i
 
 <sup>1</sup> Les créances afférentes à des aides ou des indemnités se prescrivent par cinq ans.
 
-<sup>2</sup> Le droit au remboursement d’aides ou d’indemnités se prescrit par trois ans à compter du jour où l’autorité de décision ou l’autorité partie au contrat a eu connaissance de ce droit, mais au plus tard par dix ans à compter du jour où il a pris naissance.[^31]
+<sup>2</sup> Le droit au remboursement d’aides ou d’indemnités se prescrit par trois ans à compter du jour où l’autorité de décision ou l’autorité partie au contrat a eu connaissance de ce droit, mais au plus tard par dix ans à compter du jour où il a pris naissance.[^33]
 
 <sup>3</sup> Si l’allocataire a omis d’informer l’autorité conformément à l’art. 29, al. 3, et que la durée d’utilisation d’un bien a été fixée à plus de dix ans, le délai de prescription équivaut à la durée d’utilisation, mais il est de dix ans au moins à compter de la naissance du droit.
 
-<sup>4</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable de l’allocataire, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^32]
+<sup>4</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable de l’allocataire, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^34]
 
-###### Art. 33[^33]
+###### Art. 33[^35]
 
-###### Art. 34[^34]
+###### Art. 34[^36]
 
-###### Art. 35[^35] Voies de droit
+###### Art. 35[^37] Voies de droit
 
 <sup>1</sup> Les voies de droit sont régies par les dispositions générales de la procédure fédérale.
 
@@ -419,7 +427,7 @@ Les demandes d’aides ou d’indemnités sont appréciées:
 
 ###### Art. 37 Délits
 
-Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^36] s’appliquent à l’escroquerie en matière de prestations et de contributions, aux faux dans les titres, à l’obtention frauduleuse d’une constatation fausse, à la suppression de titres et à l’entrave à l’action pénale.
+Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^38] s’appliquent à l’escroquerie en matière de prestations et de contributions, aux faux dans les titres, à l’obtention frauduleuse d’une constatation fausse, à la suppression de titres et à l’entrave à l’action pénale.
 
 ###### Art. 38 Obtention frauduleuse d’un avantage
 
@@ -427,15 +435,15 @@ Celui qui, dans une procédure relative à une aide ou à une indemnité, aura i
 
 ###### Art. 39 Poursuite pénale
 
-<sup>1</sup> Les infractions prévues aux art. 37 et 38 seront poursuivies et jugées en vertu de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^37] par l’office fédéral compétent sur le fond. Le Conseil fédéral peut déclarer compétente une autre unité administrative de la Confédération.
+<sup>1</sup> Les infractions prévues aux art. 37 et 38 seront poursuivies et jugées en vertu de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^39] par l’office fédéral compétent sur le fond. Le Conseil fédéral peut déclarer compétente une autre unité administrative de la Confédération.
 
 <sup>2</sup> Les organismes et les services cantonaux qui assurent l’exécution des actes normatifs fédéraux relatifs aux aides et aux indemnités sont tenus d’informer l’autorité compétente dès qu’ils ont connaissance d’infractions prévues à l’art. 37 ou à l’art. 38.
 
 ###### Art. 40 Sanctions de droit administratif en matière d’aides
 
-<sup>1</sup> Si le requérant ou l’allocataire ne se conforme pas à l’obligation de renseigner définie à l’art. 11, al. 2 et 3[^38], l’autorité compétente peut lui refuser l’octroi ou le versement d’aides ou lui demander la restitution des prestations déjà allouées, grevées d’un intérêt annuel de 5 % à compter du jour du paiement.
+<sup>1</sup> Si le requérant ou l’allocataire ne se conforme pas à l’obligation de renseigner définie à l’art. 11, al. 2 et 3[^40], l’autorité compétente peut lui refuser l’octroi ou le versement d’aides ou lui demander la restitution des prestations déjà allouées, grevées d’un intérêt annuel de 5 % à compter du jour du paiement.
 
-<sup>2</sup> Si les éléments constitutifs de l’une ou l’autre des infractions évoquées dans la présente section sont réunis ou si l’obligation de renseigner définie à l’art. 11, al. 3[^39], n’est pas respectée, l’autorité compétente peut temporairement priver d’aides les personnes physiques contrevenantes ou les personnes morales qu’elles représentent.
+<sup>2</sup> Si les éléments constitutifs de l’une ou l’autre des infractions évoquées dans la présente section sont réunis ou si l’obligation de renseigner définie à l’art. 11, al. 3[^41], n’est pas respectée, l’autorité compétente peut temporairement priver d’aides les personnes physiques contrevenantes ou les personnes morales qu’elles représentent.
 
 # Chapitre 4 Dispositions finales
 
@@ -455,13 +463,13 @@ Les modifications du droit fédéral figurent dans l’annexe qui fait partie in
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1991[^40]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1991[^42]
 
 Annexe
 
 # Modifications du droit fédéral
 
-...[^41]
+...[^43]
 
 [^1]: RS 101
 [^2]: [RS 1 3]
@@ -476,31 +484,33 @@ Annexe
 [^11]: Introduite par le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^12]: Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^13]: Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^14]: Nouvelle teneur selon l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^14]: Nouvelle teneur selon l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
 [^15]: Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^16]: Abrogé par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, avec effet au 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^17]: Nouvelle teneur selon l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^18]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^19]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^16]: Abrogé par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, avec effet au 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^17]: Nouvelle teneur selon l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^18]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^19]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
 [^20]: RS 172.056.1
 [^21]: RS 170.512
-[^22]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^23]: Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2007 sur la mise en œuvre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
-[^24]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^25]: Actuellement «L’art. 16, al. 4»
-[^26]: Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^27]: Nouvelle teneur selon l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^28]: Introduit par le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^29]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
-[^30]: RS 313.0
-[^31]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^32]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^33]: Abrogé par l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la prescription), avec effet au 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^34]: Abrogé par l’annexe ch. 49 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
-[^35]: Nouvelle teneur selon l’annexe ch. 49 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
-[^36]: RS 313.0
-[^37]: RS 313.0
-[^38]: Cet article est abrogé. Voir actuellement l’art. 15c (RO 2020 641; FF 2017 1695).
-[^39]: Cet article est abrogé. Voir actuellement l’art. 15c, al. 2 (RO 2020 641; FF 2017 1695).
-[^40]: ACF du 28 mars 1991
-[^41]: Les mod. peuvent être consultées au RO 1991 857.
+[^22]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^23]: Introduit par le ch. I 4 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^24]: Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2007 sur la mise en œuvre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
+[^25]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^26]: Actuellement «L’art. 16, al. 4»
+[^27]: Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^28]: Nouvelle teneur selon l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^29]: Introduit par le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^30]: Nouvelle teneur selon le ch. I 4 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^31]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^32]: RS 313.0
+[^33]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^34]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^35]: Abrogé par l’annexe ch. 9 de la LF du 15 juin 2018 (Révision du droit de la prescription), avec effet au 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^36]: Abrogé par l’annexe ch. 49 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
+[^37]: Nouvelle teneur selon l’annexe ch. 49 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
+[^38]: RS 313.0
+[^39]: RS 313.0
+[^40]: Cet article est abrogé. Voir actuellement l’art. 15c (RO 2020 641; FF 2017 1695).
+[^41]: Cet article est abrogé. Voir actuellement l’art. 15c, al. 2 (RO 2020 641; FF 2017 1695).
+[^42]: ACF du 28 mars 1991
+[^43]: Les mod. peuvent être consultées au RO 1991 857.

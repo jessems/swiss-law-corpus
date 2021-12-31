@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Legge federale del 5 ottobre 1990 sugli aiuti finanziari e le indennità (Legge sui sussidi, LSu)"
 short: "LSu"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli aiuti finanziari e le indennità
 
 (Legge sui sussidi, LSu)
 
-del 5 ottobre 1990 (Stato 1° gennaio 2021)
+del 5 ottobre 1990 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -231,7 +231,9 @@ Gli aiuti finanziari sono concessi soltanto su domanda.
 
 <sup>2</sup> Gli obblighi di cui al capoverso 1 sussistono anche dopo la concessione dell’aiuto finanziario e la delega di compiti federali, affinché l’autorità competente possa svolgere i controlli necessari e chiarire i diritti alla restituzione.
 
-###### Art. 16[^23] Forma giuridica
+<sup>3</sup> Dopo la concessione dell’aiuto finanziario o dell’indennità, essi sussistono anche per i terzi dei quali il beneficiario si avvale per adempiere il compito.[^23]
+
+###### Art. 16[^24] Forma giuridica
 
 <sup>1</sup> Gli aiuti finanziari e le indennità sono di regola concessi mediante decisione formale.
 
@@ -267,7 +269,7 @@ Se prende una decisione prima che il beneficiario abbia adempiuto il suo compito
 - b. il periodo di tempo entro cui il compito dev’essere eseguito;
 - c. tutti gli oneri per assicurare un impiego appropriato della prestazione e un adempimento adeguato e parsimonioso del compito, nel rispetto dei termini e conformemente allo scopo.
 
-<sup>4</sup> Se vi è motivo di ritenere che il beneficiario di un aiuto finanziario acquista beni, prestazioni di servizi o prestazioni edili il cui costo totale è finanziato per più del 50 per cento con aiuti finanziari della Confederazione, l’autorità può obbligarlo a garantire una concorrenza adeguata. Il beneficiario è di regola tenuto a chiedere almeno tre offerte.[^24]
+<sup>4</sup> Se vi è motivo di ritenere che il beneficiario di un aiuto finanziario acquista beni, prestazioni di servizi o prestazioni edili il cui costo totale è finanziato per più del 50 per cento con aiuti finanziari della Confederazione, l’autorità può obbligarlo a garantire una concorrenza adeguata. Il beneficiario è di regola tenuto a chiedere almeno tre offerte.[^25]
 
 ###### Art. 18 b. Determinazione ulteriore dell’importo definitivo
 
@@ -277,19 +279,19 @@ Se prende una decisione prima che il beneficiario abbia adempiuto il suo compito
 
 ###### Art. 19 Contratti: a. Principio
 
-<sup>1</sup> Per essere valido, il contratto richiede la forma scritta; è fatto salvo l’articolo 16 capoverso 3[^25].
+<sup>1</sup> Per essere valido, il contratto richiede la forma scritta; è fatto salvo l’articolo 16 capoverso 3[^26].
 
-<sup>2</sup> Dopo le trattative, l’autorità trasmette al richiedente una proposta con un termine per accettarla, il cui contenuto è retto dall’articolo 17 o dall’articolo 20*a*. Se la proposta si riferisce a un accordo di programma e concerne interessi comunali, il Cantone la sottopone per parere ai Comuni interessati.[^26]
+<sup>2</sup> Dopo le trattative, l’autorità trasmette al richiedente una proposta con un termine per accettarla, il cui contenuto è retto dall’articolo 17 o dall’articolo 20*a*. Se la proposta si riferisce a un accordo di programma e concerne interessi comunali, il Cantone la sottopone per parere ai Comuni interessati.[^27]
 
 <sup>3</sup> La proposta è notificata anche ai terzi legittimati a ricorrere. Questi nonché il richiedente possono chiedere entro trenta giorni una decisione impugnabile.
 
 ###### Art. 20 b. Contenuto della proposta e determinazione ulteriore dell’importo definitivo
 
-<sup>1</sup> Al contenuto della proposta e del contratto è applicabile l’articolo 17.[^27]
+<sup>1</sup> Al contenuto della proposta e del contratto è applicabile l’articolo 17.[^28]
 
 <sup>2</sup> Alla determinazione ulteriore dell’importo definitivo è applicabile l’articolo 18. Invece della decisione prevista nell’articolo 18 capoverso 2, l’autorità modifica o completa il contratto secondo la procedura stabilita nell’articolo 19.
 
-###### Art. 20a[^28] Accordi di programma
+###### Art. 20a[^29] Accordi di programma
 
 <sup>1</sup> Gli accordi di programma fissano gli obiettivi strategici da realizzare congiuntamente e disciplinano la prestazione della Confederazione, nonché, d’intesa con il Controllo federale delle finanze, i dettagli della vigilanza finanziaria.
 
@@ -321,16 +323,22 @@ L’autorità competente emana le direttive per i conteggi. Al riguardo, tiene c
 
 L’autorità competente, se non ha pagato l’aiuto finanziario o l’indennità al beneficiario entro sessanta giorni dalla scadenza, gli deve un interesse annuo del 5 per cento a contare da tale momento.
 
-###### Art. 25 Controllo dell’esecuzione del compito
+###### Art. 25[^30] Controllo dell’esecuzione del compito
 
-<sup>1</sup> L’autorità competente controlla se il beneficiario adempie il compito secondo le disposizioni in materia e se sono soddisfatte le condizioni.
+<sup>1</sup> L’autorità competente controlla se i beneficiari adempiono i loro compiti secondo le disposizioni legali in materia e se sono soddisfatte le condizioni loro imposte.
 
-<sup>2</sup>
+<sup>2</sup> A tal fine elabora piani di controllo in funzione dei rischi.
 
-Essa può limitarsi a controlli sommari o a prove a caso se:
+<sup>3</sup>
 
-- a. altre istanze, in particolare autorità cantonali, verificano elementi determinanti oppure
-- b. si tratta di prestazioni periodiche, globali o di importo modesto.
+In questi piani determina in particolare:
+
+- a. in che misura occorre effettuare controlli a campione o controlli approfonditi;
+- b. chi effettua il controllo e in base a quali metodi;
+- c. come coordinare il controllo con le attività di controllo di altre autorità, in particolare cantonali;
+- d. come documentare i risultati del controllo.
+
+<sup>4</sup> L’autorità competente può rinunciare a elaborare un piano di controllo per prestazioni di importo modesto, per contributi obbligatori a organizzazioni internazionali e per prestazioni fornite a beneficiari assoggettati a una vigilanza completa da parte di autorità federali.
 
 ###### Art. 26 Inizio dei lavori e acquisti
 
@@ -374,11 +382,11 @@ Essa rinuncia alla revoca se:
 - b. la violazione del diritto non era facilmente riconoscibile per il beneficiario;
 - c. un eventuale accertamento inesatto o incompleto dei fatti non è dovuto a colpa del beneficiario.
 
-<sup>2bis</sup> Gli aiuti finanziari possono essere revocati integralmente o parzialmente o può esserne chiesta la restituzione integrale o parziale se nell’utilizzare questi mezzi il beneficiario viola le prescrizioni del diritto in materia di appalti pubblici.[^29]
+<sup>2bis</sup> Gli aiuti finanziari possono essere revocati integralmente o parzialmente o può esserne chiesta la restituzione integrale o parziale se nell’utilizzare questi mezzi il beneficiario viola le prescrizioni del diritto in materia di appalti pubblici.[^31]
 
 <sup>3</sup> Con la revoca, l’autorità esige la restituzione delle prestazioni già versate. Se il beneficiario ha agito colpevolmente, essa riscuote inoltre un interesse annuo del 5 per cento dal giorno del versamento.
 
-<sup>4</sup> Sono salve le restituzioni secondo l’articolo 12 della legge federale del 22 marzo 1974[^30] sul diritto penale amministrativo.
+<sup>4</sup> Sono salve le restituzioni secondo l’articolo 12 della legge federale del 22 marzo 1974[^32] sul diritto penale amministrativo.
 
 ###### Art. 31 Recesso da un contratto di aiuto finanziario o di indennità
 
@@ -390,17 +398,17 @@ L’articolo 30 si applica per analogia ai contratti di aiuto finanziario o di i
 
 <sup>1</sup> I crediti concernenti aiuti finanziari o indennità si prescrivono in cinque anni.
 
-<sup>2</sup> Il diritto alla restituzione di aiuti finanziari o indennità si prescrive in tre anni dal giorno in cui l’autorità di decisione o l’autorità partecipe del contratto ne ha avuto conoscenza, ma in ogni caso in dieci anni dalla sua nascita.[^31]
+<sup>2</sup> Il diritto alla restituzione di aiuti finanziari o indennità si prescrive in tre anni dal giorno in cui l’autorità di decisione o l’autorità partecipe del contratto ne ha avuto conoscenza, ma in ogni caso in dieci anni dalla sua nascita.[^33]
 
 <sup>3</sup> Se il beneficiario ha omesso la comunicazione prescritta dall’articolo 29 capoverso 3 e se la durata di utilizzazione di un bene è stata fissata a più di dieci anni, il termine assoluto di prescrizione scade alla fine della durata d’utilizzazione, ma al più presto dieci anni dopo la nascita del diritto.
 
-<sup>4</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^32]
+<sup>4</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^34]
 
-###### Art. 33[^33]
+###### Art. 33[^35]
 
-###### Art. 34[^34]
+###### Art. 34[^36]
 
-###### Art. 35[^35] Protezione giuridica
+###### Art. 35[^37] Protezione giuridica
 
 <sup>1</sup> La protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -419,7 +427,7 @@ Le domande d’aiuti finanziari o di indennità sono giudicate:
 
 ###### Art. 37 Delitti
 
-Gli articoli da 14 a 18 della legge del 22 marzo 1974[^36] sul diritto penale amministrativo sono applicabili alla truffa in materia di prestazioni e di tasse, alla falsità in documenti, al conseguimento fraudolento di una falsa attestazione, alla soppressione di documenti e al favoreggiamento.
+Gli articoli da 14 a 18 della legge del 22 marzo 1974[^38] sul diritto penale amministrativo sono applicabili alla truffa in materia di prestazioni e di tasse, alla falsità in documenti, al conseguimento fraudolento di una falsa attestazione, alla soppressione di documenti e al favoreggiamento.
 
 ###### Art. 38 Conseguimento fraudolento di un profitto
 
@@ -427,15 +435,15 @@ Chiunque, in una procedura inerente a un aiuto finanziario o a un’indennità, 
 
 ###### Art. 39 Procedimento penale
 
-<sup>1</sup> Le infrazioni di cui agli articoli 37 e 38 sono perseguite e giudicate, in virtù della legge del 22 marzo 1974[^37] sul diritto penale amministrativo, dall’ufficio federale competente per materia. Il Consiglio federale può dichiarare competente un’altra unità amministrativa della Confederazione.
+<sup>1</sup> Le infrazioni di cui agli articoli 37 e 38 sono perseguite e giudicate, in virtù della legge del 22 marzo 1974[^39] sul diritto penale amministrativo, dall’ufficio federale competente per materia. Il Consiglio federale può dichiarare competente un’altra unità amministrativa della Confederazione.
 
 <sup>2</sup> Gli organismi e i servizi cantonali che eseguono atti normativi federali in materia d’aiuti finanziari e di indennità devono informare immediatamente l’autorità federale competente se vengono a conoscenza di infrazioni giusta gli articoli 37 o 38.
 
 ###### Art. 40 Sanzioni di diritto amministrativo applicabili in caso d’aiuti finanziari
 
-<sup>1</sup> Se il richiedente o il beneficiario viola l’obbligo di informare di cui all’articolo 11 capoversi 2 e 3[^38], l’autorità competente può negargli l’assegnazione o il versamento di aiuti finanziari oppure esigere la restituzione delle prestazioni già fornite, incluso un interesse annuo del 5 per cento dal giorno del versamento.
+<sup>1</sup> Se il richiedente o il beneficiario viola l’obbligo di informare di cui all’articolo 11 capoversi 2 e 3[^40], l’autorità competente può negargli l’assegnazione o il versamento di aiuti finanziari oppure esigere la restituzione delle prestazioni già fornite, incluso un interesse annuo del 5 per cento dal giorno del versamento.
 
-<sup>2</sup> Se una fattispecie penale della presente sezione risulta adempiuta, oppure se è violato l’obbligo di informare secondo l’articolo 11 capoverso 3[^39], l’autorità competente può escludere temporaneamente dall’aiuto finanziario le persone fisiche colpevoli o le persone giuridiche da esse rappresentate.
+<sup>2</sup> Se una fattispecie penale della presente sezione risulta adempiuta, oppure se è violato l’obbligo di informare secondo l’articolo 11 capoverso 3[^41], l’autorità competente può escludere temporaneamente dall’aiuto finanziario le persone fisiche colpevoli o le persone giuridiche da esse rappresentate.
 
 # Capitolo 4: Disposizioni finali
 
@@ -455,13 +463,13 @@ Le modificazioni del diritto federale vigente sono riprodotte nell’allegato, p
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 1991[^40]
+Data dell’entrata in vigore: 1° aprile 1991[^42]
 
 Allegato
 
 # Modificazioni del diritto federale
 
-... [^41]
+... [^43]
 
 [^1]: [CS 1 3]
 [^2]: FF 1987 I 297
@@ -485,22 +493,24 @@ Allegato
 [^20]: RS 172.056.1
 [^21]: RS 170.512
 [^22]: Introdotto dall’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^23]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2007 sulla nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
-[^24]: Introdotto dall’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^25]: Ora: l’art. 16 cpv. 4.
-[^26]: Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^27]: Nuovo testo giusta l’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^28]: Introdotto dal n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^29]: Introdotto dall’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^30]: RS 313.0
-[^31]: Nuovo testo giusta l’all. n. 9 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^32]: Nuovo testo giusta l’all. n. 9 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^33]: Abrogato dall’all. n. 9 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), con effetto dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^34]: Abrogato dall’all. n. 49 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RO 2006 2197 1069 art. 1 lett. b; FF 2001 3764).
-[^35]: Nuovo testo giusta l’all. n. 49 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RO 2006 2197 1069 art. 1 lett. b; FF 2001 3764).
-[^36]: RS 313.0
-[^37]: RS 313.0
-[^38]: Quest’art. è abrogato. Vedi ora: l’art. 15c (RU 2020 641; FF 2017 1587).
-[^39]: Quest’art. è abrogato. Vedi ora: l’art. 15c cpv. 2 (RU 2020 641; FF 2017 1587).
-[^40]: DCF del 28 mar. 1991.
-[^41]: Le mod. possono essere consultate alla RU 1991 857.
+[^23]: Introdotto dal n. I 4 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^24]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2007 sulla nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
+[^25]: Introdotto dall’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^26]: Ora: l’art. 16 cpv. 4.
+[^27]: Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^28]: Nuovo testo giusta l’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^29]: Introdotto dal n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^30]: Nuovo testo giusta il n. I 4 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^31]: Introdotto dall’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^32]: RS 313.0
+[^33]: Nuovo testo giusta l’all. n. 9 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^34]: Nuovo testo giusta l’all. n. 9 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^35]: Abrogato dall’all. n. 9 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), con effetto dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^36]: Abrogato dall’all. n. 49 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RO 2006 2197 1069 art. 1 lett. b; FF 2001 3764).
+[^37]: Nuovo testo giusta l’all. n. 49 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RO 2006 2197 1069 art. 1 lett. b; FF 2001 3764).
+[^38]: RS 313.0
+[^39]: RS 313.0
+[^40]: Quest’art. è abrogato. Vedi ora: l’art. 15c (RU 2020 641; FF 2017 1587).
+[^41]: Questo art. è abrogato. Vedi ora: l’art. 15c cpv. 2 (RU 2020 641; FF 2017 1587).
+[^42]: DCF del 28 mar. 1991.
+[^43]: Le mod. possono essere consultate alla RU 1991 857.
