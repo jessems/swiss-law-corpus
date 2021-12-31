@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.300"
 title: "Gesetz über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge"
 lang: "de"
-version: "2017-12-31"
-source: "https://www.lexfind.ch/tolv/6637/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1810"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über den Ausgleich der Aufgabenverschiebungsbilanz
 sowie über die Übergangsbeiträge (AVBiG)
-Vom 1. März 2016 (Stand 31. Dezember 2017)
+Vom 1. März 2016 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 117 der Kantonsverfassung,
@@ -29,24 +29,25 @@ nachfolgend aufgeführten Lastenverschiebungen zwischen dem Kanton und den
 Gemeinden (Litera a–g) sowie der damit verbundenen Ausgleichszahlungen (Litera h und i) zusammen:
 a)
 vollständige Kantonalisierung der Busseneinnahmen aus Strafbefehlen 1),
-b)
-Verschiebung des Personalaufwands für den Sprachheilunterricht aus dem
-Bereich Sonderschulung, Heime und Werkstätten in den Bereich Volksschule 2),
+b) * Verschiebung des Personalaufwands für den Sprachheilunterricht aus dem Bereich Sonderschulung, Heime und Werkstätten in den Bereich Volksschule 2),
 c)
 Aufhebung des Zuschlags auf den Gemeindebeiträgen an den Personalaufwand der Volksschule 3),
 
 1)
+
 2)
+
 3)
 
 Änderung von § 45 Abs. 1 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010 (SAR 251.200)
 Aufhebung von § 24 Abs. 1 lit. d) des Gesetzes über die Einrichtungen für Menschen mit
-besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006 (SAR 428.500)
+besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BeG) vom 2. Mai 2006
+(SAR 428.500)
 Aufhebung des Gesetzes über den finanziellen Ausgleich der wegfallenden Gemeindebeiträge an die Spitalfinanzierung (Ausgleichsgesetz Spitalfinanzierung) vom 12. November
 2013 (SAR 615.500)
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2017/9-2
+2017/9-02
 
 1
 
@@ -59,7 +60,7 @@ h)
 i)
 
 vollständige Kommunalisierung der Finanzierung des durch die öffentliche
-Hand zu tragenden Anteils am Gesamtbetrag der Forderungen aus der obligatorischen Krankenpflegeversicherung 1),
+Hand zu tragenden Anteils am Gesamtbetrag der Forderungen aus der obligatorischen Krankenpflegeversicherung 4),
 vollständige Kommunalisierung der Finanzierung der materiellen Sozialhilfe 2),
 vollständige Kantonalisierung der Finanzierung der Massnahmen gegen häusliche Gewalt 3),
 vollständige Kantonalisierung der Finanzierung der Beiträge an den öffentlichen Verkehr 4),
@@ -79,19 +80,21 @@ Als Berechnungsgrundlagen gelten die massgebenden Beträge gemäss Anhang 1.
 Der Grosse Rat passt die massgebenden Beträge gemäss Anhang 1 durch einfachen
 Beschluss an, wenn dieses Gesetz später als im Jahr 2017 finanzwirksam wird.
 
-1)
+4)
+
 2)
 
 3)
 
 4)
+
 5)
+
 6)
 
 2
 
-§ 28 des Gesetzes zum Bundesgesetz über die Krankenversicherung (KVGG) vom
-15. Dezember 2015 (SAR 837.200)
+§ 28 des Gesetzes zum Bundesgesetz über die Krankenversicherung (KVGG) vom 15. Dezember 2015 (SAR 837.200)
 Änderung der §§ 47 Abs. 3–6 und 48–50 des Gesetzes über die öffentliche Sozialhilfe und
 die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001
 (SAR 851.200)
@@ -107,8 +110,10 @@ die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 
 2. Ausgleich der Aufgabenverschiebungsbilanz
 § 3
 Grundsätze
+1
 Der Ausgleich der Aufgabenverschiebungsbilanz erfolgt primär über einen Steuerfussabtausch bei den Einkommens- und Vermögenssteuern der natürlichen Personen
-und sekundär, soweit nötig, über direkte Ausgleichszahlungen zwischen dem Kanton und den Gemeinden gemäss § 5 Abs. 4 lit. c des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1).
+und sekundär, soweit nötig, über direkte Ausgleichszahlungen zwischen dem Kanton
+und den Gemeinden gemäss § 5 Abs. 4 lit. c des Gesetzes über die wirkungsorien tierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 7).
 2
 Der Ausgleich gemäss Absatz 1 erfolgt im Umfang, der sicherstellt, dass die Aufgabenverschiebungsbilanz in den ersten drei Jahren, in denen die Lastenverschiebungen finanzwirksam sind, weder für den Kanton noch für die Gemeinden insgesamt eine finanzielle Mehrbelastung ausweist.
 3
@@ -118,10 +123,9 @@ die sich aufgrund der zeitverzögerten Berechnung der Steuernachträge aus Vorja
 4
 Nach Ablauf der ersten drei Jahre, in denen die Lastenverschiebungen finanzwirksam sind, überprüft der Regierungsrat die Saldoneutralität des Ausgleichs gemäss
 Absatz 2 aufgrund der Jahresrechnungen der abgelaufenen Jahre. Bei Bedarf beantragt er beim Grossen Rat eine Anpassung des Ausgleichs gemäss Absatz 1.
-1
-
 § 4
 Anpassung bei den kommunalen Steuern der natürlichen Personen
+1
 Auf das Jahr hin, in dem die Lastenverschiebungen finanzwirksam werden, senken
 die Gemeinden ihren Steuerfuss bei den Einkommens- und Vermögenssteuern der
 natürlichen Personen gegenüber dem Vorjahr, vorbehältlich abweichender Beschlüsse der zuständigen Gemeindeorgane gemäss den Absätzen 3 und 4, um drei Prozentpunkte.
@@ -136,9 +140,8 @@ Senkt eine Gemeinde ihren Steuerfuss um mehr als drei Prozentpunkte, darf der
 Gemeinderat der Gemeindeversammlung beziehungsweise dem Einwohnerrat nur
 die Differenz gegenüber einer Senkung um drei Prozentpunkte als Steuersenkung
 ausweisen.
-1
 
-1)
+7)
 
 SAR 612.300
 
@@ -154,8 +157,7 @@ aus der Neuordnung des Finanzausgleichs gemäss dem Gesetz über den Finanzausgl
 2016 1) ergeben.
 2
 Der Saldo der Gesamtbilanz pro Gemeinde ergibt sich aus der Summe des Saldos
-der Aufgabenverschiebungsbilanz pro Gemeinde gemäss § 6 und des Saldos der
-Finanzausgleichsbilanz pro Gemeinde gemäss § 7.
+der Aufgabenverschiebungsbilanz pro Gemeinde gemäss § 6 und des Saldos der Finanzausgleichsbilanz pro Gemeinde gemäss § 7.
 § 6
 Aufgabenverschiebungsbilanz pro Gemeinde
 1
@@ -175,30 +177,31 @@ und liegen die Daten für die Ermittlung der Anteile gemäss Absatz 3 nicht bere
 vollständig vor, kann die finanzielle Gesamtauswirkung dieser Position im Verhältnis zur Einwohnerzahl auf die einzelnen Gemeinden verteilt werden.
 § 7
 Finanzausgleichsbilanz pro Gemeinde
+1
 Die Finanzausgleichsbilanz pro Gemeinde weist für jede Gemeinde die Veränderungen aus, die sich mit dem Inkrafttreten des FiAG gegenüber dem altrechtlichen
 Zustand des Finanzausgleichs ergeben.
-
-1
-
-1)
-
-4
-
-SAR 615.200
-
-615.300
 2
-
 Der altrechtliche Zustand des Finanzausgleichs umfasst
 a)
 die Finanzausgleichsbeiträge und -abgaben gemäss den §§ 7 sowie 9–11 des
 Gesetzes über den Finanz- und Lastenausgleich (Finanzausgleichsgesetz,
-FLAG) vom 29. Juni 1983 1),
+FLAG) vom 29. Juni 1983 2),
+
+1)
+2)
+
+4
+
+SAR 615.200
+SAR 615.100
+
+615.300
 b)
+
 die Ausgleichsabgaben und -beiträge gemäss den §§ 5 und 6 des Gesetzes
 über den finanziellen Ausgleich der wegfallenden Gemeindebeiträge an die
 Spitalfinanzierung (Ausgleichsgesetz Spitalfinanzierung) vom 12. November
-2013 2),
+2013 3),
 c)
 die Sonderbeiträge gemäss den §§ 7–9 des Ausgleichsgesetzes Spitalfinanzierung.
 3
@@ -222,35 +225,33 @@ Zahlungen aus jenen Jahren berücksichtigt, in denen die neu zusammengeschlossen
 Übergangsbeiträge
 1
 Weist der Saldo der Gesamtbilanz pro Gemeinde (ausgedrückt in Steuerfussprozenten bei den Einkommens- und Vermögenssteuern der natürlichen Personen) bei
-einer Gemeinde eine Mehrbelastung von mehr als zwei Steuerfussprozenten aus,
-erhält diese Gemeinde einen Übergangsbeitrag.
+einer Gemeinde eine Mehrbelastung von mehr als zwei Steuerfussprozenten aus, erhält diese Gemeinde einen Übergangsbeitrag.
 2
 Der Übergangsbeitrag ergibt sich aus der Multiplikation der Differenz zwischen
 der Gesamtbilanz pro Gemeinde (ausgedrückt in auf ganze Zahlen gerundeten Steuerfussprozenten bei den Einkommens- und Vermögenssteuern der natürlichen Personen) und zwei Steuerfussprozenten mit dem Ertrag eines Steuerfussprozentes bei
 den Einkommens- und Vermögenssteuern der natürlichen Personen.
-1)
-2)
-
-SAR 615.100
-SAR 615.500
-
-5
-
-615.300
-
 3
 
 Der Übergangsbeitrag wird im ersten Jahr, in dem die Lastenverschiebungen und
 das FiAG finanzwirksam sind, zu 100 %, im zweiten Jahr zu 75 %, im dritten Jahr
 zu 50 % und im vierten Jahr zu 25 % ausbezahlt. Ab dem fünften Jahr entfällt er.
+
+3)
+
+SAR 615.500
+
+5
+
+615.300
 4
+
 Schliessen sich Gemeinden zusammen, die vor ihrem Zusammenschluss Übergangsbeiträge erhalten haben, werden diese den am Zusammenschluss beteiligten
 Gemeinden bis zum Ablauf der Frist gemäss Absatz 3 in der für sie einzeln berechneten Höhe ausbezahlt.
 5
 Erhalten Gemeinden Übergangsbeiträge, die vor Inkrafttreten des FiAG Anspruch
 auf einen Ausgleichsbeitrag gemäss § 13a Abs. 4 FLAG hatten, wird der gemäss
 Absatz 2 errechnete Übergangsbeitrag so lange nicht reduziert, wie der Anspruch
-gemäss § 13a Abs. 4 FLAG noch bestehen würde. Nach Ablauf dieser Anspruchsdauer erfolgt die Reduktion gemäss Absatz 3. Ab dem fünften Jahr nach Inkrafttreten des FiAG entfällt der Übergangsbeitrag in jedem Fall.
+gemäss § 13a Abs. 4 FLAG noch bestehen würde. Nach Ablauf dieser Anspruchsdauer erfolgt die Reduktion gemäss Absatz 3. Ab dem fünften Jahr nach Inkrafttre ten des FiAG entfällt der Übergangsbeitrag in jedem Fall.
 6
 Die Übergangsbeiträge werden zu Lasten der Spezialfinanzierung Finanzausgleich
 gemäss § 23 FiAG ausgerichtet.
@@ -258,15 +259,13 @@ gemäss § 23 FiAG ausgerichtet.
 5. Übergangs- und Schlussbestimmungen
 § 9
 Übergangsrecht
+1
 Ist im Zeitpunkt des Inkrafttretens dieses Gesetzes die Lastenverschiebung gemäss
 § 1 Abs. 1 lit. d nicht in Kraft getreten, erfolgt die Anpassung bei den kommunalen
 Steuern der natürlichen Personen gemäss § 4 im Umfang von vier Prozentpunkten.
 2
-Tritt die Lastenverschiebung gemäss § 1 Abs. 1 lit. d nach Inkrafttreten dieses
-Gesetzes in Kraft, wird die Anpassung bei den kommunalen Steuern der natürlichen
+Tritt die Lastenverschiebung gemäss § 1 Abs. 1 lit. d nach Inkrafttreten dieses Gesetzes in Kraft, wird die Anpassung bei den kommunalen Steuern der natürlichen
 Personen auf den nächstmöglichen Jahresbeginn gemäss § 4 korrigiert.
-1
-
 § 10
 Inkrafttreten
 1
@@ -282,13 +281,50 @@ HARDMEIER
 Protokollführerin
 OMMERLI
 
-6
-
-615.300
 Angenommen in der Volksabstimmung vom 12. Februar 2017
 Inkrafttreten: 31. Dezember 2017
 
+6
+
+615.300
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.12.2020
+
+Inkrafttreten
+01.01.2022
+
+Element
+§ 1 Abs. 1, lit. b)
+
+Änderung
+geändert
+
+AGS Fundstelle
+2021/12-07
+
 7
+
+615.300
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 1, lit. b)
+
+8
+
+Beschluss
+15.12.2020
+
+Inkrafttreten
+01.01.2022
+
+Änderung
+geändert
+
+AGS Fundstelle
+2021/12-07
 
 615.300
 Anhang 1 1 (Stand 31.12.2017)
