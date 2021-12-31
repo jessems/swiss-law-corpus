@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.31"
 title: "Verordnung über die Wildruhezone La Berra"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/6005/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/6983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6539"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la zone de tranquillité de La Berra
 
-du 11.11.2013 (version entrée en vigueur le 01.04.2019)
+du 11.11.2013 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -89,22 +89,15 @@ Arrête:
 
 ###### Art. 12 Infractions
 
-<sup>1</sup> La personne qui contrevient à l'obligation énoncée à l'article 5 est passible d'une amende, conformément aux articles 54 et suivants LCha.
+<sup>1</sup> La personne qui contrevient aux obligations énoncées à l'article 5 est passible d'une amende, conformément aux articles 54ss LCha.
 
 <sup>2</sup> L'application des dispositions pénales prévues par la législation sur la protection de la nature et du paysage, par la législation sur la circulation routière ainsi que par la législation sur les forêts demeure réservée.
 
-###### Art. 12a Amendes d'ordre
+<sup>3</sup> Les infractions à la présente ordonnance que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
 
-<sup>1</sup> La personne qui contrevient à l'une des obligations énoncées aux articles 3 et 4 est passible d'une amende d'ordre, conformément aux articles 54a et suivants LCha.
+###### Art. 12a …
 
-###### Art. 12b Montant forfaitaire des amendes d'ordre
-
-<sup>1</sup> Le montant forfaitaire des amendes d'ordre est le suivant:
-
-| No | Infractions | Montant forfaitaire |
-|---|---|---|
-| FR 401 | Obligation de rester sur les itinéraires autorisés (art. 3) | Fr. 100 |
-| FR 402 | Obligation de tenir les chiens en laisse (art. 4 al. 1) | Fr. 150 |
+###### Art. 12b …
 
 ###### Art. 13 Entrée en vigueur
 
@@ -114,7 +107,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Périmètre de la zone de tranquillité de la Berra et réseau d’itinéraires autorisés pour les activités de loisirs (art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/651)
+- [Annexe 1: Périmètre de la zone de tranquillité de la Berra et réseau d&amp;#39;itinéraires autorisés pour les activités de loisirs (art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/3457)
 - [Annexe 2: ...](#)
 - [Annexe 3: ...](#)
 
@@ -135,6 +128,10 @@ Arrête:
 | 28.11.2017 | Annexe 2 | abrogé | 01.12.2017 | 2017_105 |
 | 28.11.2017 | Annexe 3 | abrogé | 01.12.2017 | 2017_105 |
 | 02.04.2019 | Art. 5 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 23.11.2021 | Art. 12 al. 1 | modifié | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 12 al. 3 | introduit | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 12a | abrogé | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 12b | abrogé | 01.01.2022 | 2021_148 |
 
 # Tableau des modifications – Par article
 
@@ -147,8 +144,12 @@ Arrête:
 | Art. 5 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 10 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 12 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12 al. 1 | modifié | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 12 al. 3 | introduit | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 12a | introduit | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12a | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 12b | introduit | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12b | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Annexe 1 | contenu modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Annexe 2 | titre et contenu modifiés | 18.03.2014 | 01.04.2014 | 2014_027 |
 | Annexe 2 | abrogé | 28.11.2017 | 01.12.2017 | 2017_105 |

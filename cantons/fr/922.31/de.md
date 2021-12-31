@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.31"
 title: "Verordnung über die Wildruhezone La Berra"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/6005/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/6983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6539"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Wildruhezone La Berra
 
-vom 11.11.2013 (Fassung in Kraft getreten am 01.04.2019)
+vom 11.11.2013 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -89,22 +89,15 @@ beschliesst:
 
 ###### Art. 12 Widerhandlungen
 
-<sup>1</sup> Wer gegen die Pflicht nach Artikel 5 verstösst, wird mit einer Busse gemäss Artikel 54 ff. JaG bestraft.
+<sup>1</sup> Wer gegen die Bedingungen von Artikel 5 verstösst, wird mit einer Busse gemäss Artikel 54 ff. JaG bestraft.
 
 <sup>2</sup> Die Anwendung der Strafbestimmungen, die in der Gesetzgebung über den Natur- und Landschaftsschutz, in der Gesetzgebung über den Strassenverkehr und in der Waldgesetzgebung vorgesehen sind, bleibt vorbehalten.
 
-###### Art. 12a Ordnungsbussen
+<sup>3</sup> Widerhandlungen gegen diese Verordnung, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 
-<sup>1</sup> Wer gegen eine der Pflichten nach den Artikeln 3 und 4 verstösst, wird mit einer Ordnungsbusse gemäss Artikel 54a ff. JaG bestraft.
+###### Art. 12a …
 
-###### Art. 12b Pauschalbetrag der Ordnungsbussen
-
-<sup>1</sup> Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
-
-| Nr. | Verstoss gegen | Pauschalbetrag |
-|---|---|---|
-| FR 401 | Pflicht, auf den erlaubten Routen zu bleiben (Art. 3) | Fr. 100 |
-| FR 402 | Pflicht, Hunde an der Leine zu führen (Art. 4 Abs. 1) | Fr. 150 |
+###### Art. 12b …
 
 ###### Art. 13 Inkrafttreten
 
@@ -114,7 +107,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Perimeter der Wildruhezone La Berra und erlaubtes Routennetz für Freizeitaktivitäten (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/652)
+- [Anhang 1: Perimeter der Wildruhezone La Berra und erlaubtes Routennetz für Freizeitaktivitäten (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/3458)
 - [Anhang 2: ...](#)
 - [Anhang 3: ...](#)
 
@@ -135,6 +128,10 @@ beschliesst:
 | 28.11.2017 | Anhang 2 | aufgehoben | 01.12.2017 | 2017_105 |
 | 28.11.2017 | Anhang 3 | aufgehoben | 01.12.2017 | 2017_105 |
 | 02.04.2019 | Art. 5 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 23.11.2021 | Art. 12 Abs. 1 | geändert | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 12 Abs. 3 | eingefügt | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 12a | aufgehoben | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 12b | aufgehoben | 01.01.2022 | 2021_148 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -147,8 +144,12 @@ beschliesst:
 | Art. 5 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 10 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 12 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12 Abs. 1 | geändert | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 12 Abs. 3 | eingefügt | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 12a | eingefügt | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12a | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 12b | eingefügt | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 12b | aufgehoben | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Anhang 1 | Inhalt geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Anhang 2 | Titel und Inhalt geändert | 18.03.2014 | 01.04.2014 | 2014_027 |
 | Anhang 2 | aufgehoben | 28.11.2017 | 01.12.2017 | 2017_105 |
