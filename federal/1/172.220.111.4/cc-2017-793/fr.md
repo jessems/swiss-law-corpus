@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération (OPDC)"
 short: "OPDC"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-793-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-793-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la protection des données personnelles du personnel de
 
 (OPDC)
 
-du 22 novembre 2017 (Etat le 1<sup>er</sup> janvier 2018)
+du 22 novembre 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -358,7 +358,7 @@ Les données relatives à la gestion du temps dans le système d’information p
 - b. système d’information pour la gestion intégrée des ressources, visé aux art. 179*a* à 179*f* de la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée[^13];
 - c. système d’information sur le personnel de la Pharmacie de l’armée, visé aux art. 72*g*<sup>septies</sup> à 72*g*<sup>undecies</sup> de l’ordonnance du 16 décembre 2009 sur le système d’information de l’armée (OSIAr)[^14];
 - d. système d’information sur le personnel des unités administratives du DDPS hors du Groupement Défense, visé aux art. 72*j* à 72*j*<sup>sexies</sup> OSIAr;
-- e. système d’information « Perizoll », visé à l’annexe 7 de l’ordonnance du 23 août 2017 sur le traitement des données dans l’AFD[^15].
+- e. système d’information « Perizoll », visé à l’annexe 7 de l’ordonnance du 23 août 2017 sur le traitement des données dans l’Office fédéral de la douane et de la sécurité des frontières[^15] [^16].
 
 <sup>4</sup> Les données contenues dans le système d’information pour le contrôle de gestion du personnel sont énumérées à l’annexe 4.
 
@@ -428,7 +428,7 @@ Les participants aux cours, les responsables de la formation et de l’encadreme
 Les services responsables collectent les données pour le LMS de la Confédération:
 
 - a. auprès des participants aux cours;
-- b. dans la base centralisée des identités visée à l’art. 13 OIAM[^16].
+- b. dans la base centralisée des identités visée à l’art. 13 OIAM[^17].
 
 ###### Art. 50 Conservation, archivage et destruction
 
@@ -472,7 +472,7 @@ La durée de conservation est de cinq ans dans les cas suivants:
 Elle est de dix ans dans les cas suivants:
 
 - a. conseils et soutien dans les domaines de la gestion des revenus et du règlement des dettes;
-- b. décisions concernant les demandes de prestations au sens de l’ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération[^17];
+- b. décisions concernant les demandes de prestations au sens de l’ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération[^18];
 - c. affectations des moyens financiers destinés à l’intégration professionnelle de personnes handicapées dans l’administration fédérale.
 
 <sup>4</sup> Les demandes d’affectation des moyens financiers au sens de l’al. 3, let. c, sont conservées par l’OFPER pendant les dix ans qui suivent l’affectation des moyens financiers.
@@ -1174,13 +1174,13 @@ Annexe 8
 
 I
 
-L’ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération[^18] est abrogée.
+L’ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération[^19] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^19]
+…[^20]
 
 [^1]: RS 172.220.1
 [^2]: RS 235.2
@@ -1196,8 +1196,9 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^12]: RS 611.01
 [^13]: RS 510.91
 [^14]: RS 510.911
-[^15]: RS 631.061
-[^16]: RS 172.010.59
-[^17]: RS 172.222.023
-[^18]: [RO 2011 5589, 2013 1617 2209 ch. III, 2015 4095]
-[^19]: Les mod. peuvent être consultées au RO 2017 7271.
+[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^16]: RS 631.061
+[^17]: RS 172.010.59
+[^18]: RS 172.222.023
+[^19]: [RO 2011 5589, 2013 1617 2209 ch. III, 2015 4095]
+[^20]: Les mod. peuvent être consultées au RO 2017 7271.

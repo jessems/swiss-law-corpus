@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Verordnung vom 22. November 2017 über den Schutz von Personendaten des Bundespersonals (BPDV)"
 short: "BPDV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-793-20180101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-793-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz von Personendaten des Bundespersonals
 
 (BPDV)
 
-vom 22. November 2017 (Stand am 1. Januar 2018)
+vom 22. November 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -358,7 +358,7 @@ Die Daten für die Personalzeitwirtschaft im Informationssystem Personalcontroll
 - b. dem Informationssystem integrierte Ressourcenbewirtschaftung nach den Artikeln 179*a*–179*f* des Bundesgesetzes vom 3. Oktober 2008[^13] über die militärischen Informationssysteme;
 - c. dem Informationssystem über das Personal der Armeeapotheke nach den Artikeln 72*g*<sup>septies</sup>–72*g*<sup>undecies</sup> der Verordnung vom 16. Dezember 2009[^14] über die militärischen Informationssysteme (MIV);
 - d. dem Informationssystem über das Personal der Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung nach den Artikeln 72*j*–72*j*<sup>sexies</sup> MIV;
-- e. dem Informationssystem Perizoll nach Anhang 7 der Verordnung vom 23. August 2017[^15] über die Bearbeitung von Personendaten in der Eidgenössischen Zollverwaltung.
+- e. dem Informationssystem Perizoll nach Anhang 7 der Verordnung vom 23. August 2017[^15] über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit[^16].
 
 <sup>4</sup> Die im Informationssystem Personalcontrolling enthaltenen Daten sind in Anhang 4 aufgeführt.
 
@@ -428,7 +428,7 @@ Die Kursteilnehmerinnen und Kursteilnehmer, die für die Ausbildung und die Füh
 Die zuständigen Stellen beschaffen die Daten für das LMS Bund:
 
 - a. bei den Kursteilnehmerinnen und Kursteilnehmern;
-- b. aus dem zentralen Identitätsspeicher nach Artikel 13 IAMV[^16].
+- b. aus dem zentralen Identitätsspeicher nach Artikel 13 IAMV[^17].
 
 ###### Art. 50 Aufbewahrung, Archivierung und Vernichtung
 
@@ -472,7 +472,7 @@ Die Aufbewahrungsfrist beträgt fünf Jahre:
 Sie beträgt zehn Jahre:
 
 - a. bei Beratungen und bei der Unterstützung im Bereich Einkommensverwaltung sowie bei Schuldenregulierungen;
-- b. bei Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 2002[^17] über den Unterstützungsfonds für das Bundespersonal;
+- b. bei Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 2002[^18] über den Unterstützungsfonds für das Bundespersonal;
 - c. bei Mittelzuteilungen für die berufliche Integration von Menschen mit Behinderungen in die Bundesverwaltung.
 
 <sup>4</sup> Die Anträge um Mittelzuteilung nach Absatz 3 Buchstabe c werden beim EPA nach Abschluss der Mittelzuteilung während zehn Jahren aufbewahrt.
@@ -1174,13 +1174,13 @@ Anhang 8
 
 I
 
-Die Verordnung vom 26. Oktober 2011[^18] über den Schutz von Personendaten des Bundespersonals wird aufgehoben.
+Die Verordnung vom 26. Oktober 2011[^19] über den Schutz von Personendaten des Bundespersonals wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^19]
+...[^20]
 
 [^1]: SR 172.220.1
 [^2]: SR 235.2
@@ -1197,7 +1197,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^13]: SR 510.91
 [^14]: SR 510.911
 [^15]: SR 631.061
-[^16]: SR 172.010.59
-[^17]: SR 172.222.023
-[^18]: [AS 2011 5589, 2013 1617 2209 Ziff. III, 2015 4095]
-[^19]: Die Änderungen können unter AS 2017 7271 konsultiert werden.
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^17]: SR 172.010.59
+[^18]: SR 172.222.023
+[^19]: [AS 2011 5589; 2013 1617, 2209 Ziff. III; 2015 4095]
+[^20]: Die Änderungen können unter AS 2017 7271 konsultiert werden.
