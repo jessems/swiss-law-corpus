@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.13/versions/6870/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.13/versions/6934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Verbilligung der Krankenkassenprämien
 
 (VKP)
 
-vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2021)
+vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -45,7 +45,7 @@ beschliesst:
 
 - a) 36'000 Franken für alleinstehende Personen;
 - b) 43'400 Franken für alleinstehende Personen mit einem oder mehreren unterhaltsberechtigten Kindern;
-- c) 59'000 Franken für Ehepaare und eingetragene Partnerschaften.
+- c) 63'000 Franken für Ehepaare und eingetragene Partnerschaften.
 
 <sup>2</sup> Diese Einkommensgrenzen werden um 14'000 Franken je unterhaltsberechtigtes Kind erhöht.
 
@@ -142,6 +142,16 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 
 <sup>3</sup> Die AHV-Kasse ist zuständig, die Einzelheiten der Rückzahlungen zu regeln und entsprechend dem Bundesrecht vom Versicherer die persönlichen Angaben der versicherten Personen zu verlangen.
 
+###### Art. 8a Übergangsbestimmung
+
+<sup>1</sup> Versicherte, die in der ehemaligen Gemeinde Clavaleyres Wohnsitz haben, können für die Jahre 2022 und 2023 bei der AHV-Ausgleichskasse des Kantons Freiburg ein Gesuch zur Verbilligung der Krankenkassenprämien einreichen.
+
+<sup>2</sup> Sind die Steuerdaten (Steuerveranlagung oder Quellensteuer) der Kantonalen Steuerverwaltung des Staates Freiburg zum Zeitpunkt der Berechnung des Anspruchs noch nicht verfügbar, so erfolgt die Berechnung auf den Besteuerungsgrundlagen des Kantons Bern.
+
+<sup>3</sup> Für die Berechnung des anrechenbaren Einkommens gelten die Bestimmungen von Artikel 5 Abs. 1, jedoch mit den Zahlen der verfügbaren Veranlagung des Kantons Bern oder des Kantons Freiburg.
+
+<sup>4</sup> Für quellensteuerpflichtige Personen gelten die Bestimmungen von Artikel 5 Abs. 2 unter Berücksichtigung des im Kanton Bern oder im Kanton Freiburg steuerbaren Bruttoeinkommens.
+
 ###### Art. 9 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
@@ -164,7 +174,7 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Höhe der Prämienverbilligung ( Art. 6 Abs. 1) (Art. 15 KVGG)](https://bdlf.fr.ch/api/annex_document_dictionaries/2480)
+- [Anhang 1: Höhe der Prämienverbilligung ( Art. 6 Abs. 1) (Art. 15 KVGG)](https://bdlf.fr.ch/api/annex_document_dictionaries/2996)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -196,6 +206,8 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 | 28.06.2021 | Art. 5 Abs. 5 | geändert | 01.01.2017 | 2021_077 |
 | 28.06.2021 | Art. 5 Abs. 6, a) | geändert | 01.01.2017 | 2021_077 |
 | 28.06.2021 | Art. 5 Abs. 6, b) | geändert | 01.01.2017 | 2021_077 |
+| 14.09.2021 | Art. 8a | eingefügt | 01.01.2022 | 2021_113 |
+| 12.10.2021 | Art. 3 Abs. 1, c) | geändert | 01.01.2022 | 2021_129 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -206,6 +218,7 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 | Art. 3 | geändert | 04.11.2014 | 01.01.2015 | 2014_083 |
 | Art. 3 | geändert | 11.10.2016 | 01.01.2017 | 2016_129 |
 | Art. 3 Abs. 1, c) | geändert | 14.10.2019 | 01.01.2020 | 2019_081 |
+| Art. 3 Abs. 1, c) | geändert | 12.10.2021 | 01.01.2022 | 2021_129 |
 | Art. 3 Abs. 4 | geändert | 28.06.2021 | 01.01.2017 | 2021_077 |
 | Art. 4 | geändert | 27.08.2013 | 01.01.2014 | 2013_067 |
 | Art. 4 | geändert | 04.11.2014 | 01.01.2015 | 2014_083 |
@@ -226,4 +239,5 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 | Art. 7a | eingefügt | 20.11.2012 | 01.01.2013 | 2012_109 |
 | Art. 7a | geändert | 27.08.2013 | 01.01.2014 | 2013_067 |
 | Art. 7a | geändert | 04.11.2014 | 01.01.2015 | 2014_083 |
+| Art. 8a | eingefügt | 14.09.2021 | 01.01.2022 | 2021_113 |
 | Anhang 1 | eingefügt | 11.10.2016 | 01.01.2017 | 2016_129 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/207440/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 842.1.13
 Ordonnance concernant la réduction des primes
 d'assurance-maladie (ORP)
-du 08.11.2011 (version entrée en vigueur le 01.01.2021)
+du 08.11.2011 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 24 novembre 1995 d'application de la loi fédérale sur l'assurance-maladie (LALAMal);
@@ -41,8 +41,7 @@ revenu déterminant annuel inférieur à:
 a) 36'000 francs pour les personnes seules sans enfant;
 b) 43'400 francs pour les personnes seules avec un ou plusieurs enfants à
 charge;
-c) 59'000 francs pour les couples mariés et les partenaires enregistrés.
-
+c) 63'000 francs pour les couples mariés et les partenaires enregistrés.
 1
 
 842.1.13
@@ -252,26 +251,30 @@ due par l'assuré-e pour l'assurance obligatoire des soins, la différence doit
 3
 La Caisse AVS est compétente pour fixer les modalités de remboursement
 et demander à l'assureur les données personnelles des assuré-e-s conformément au droit fédéral.
+Art. 8a
+Disposition transitoire
+1
+Les assuré-e-s domiciliés dans l'ancienne commune de Clavaleyres peuvent
+déposer une demande de réduction des primes auprès de la Caisse AVS du
+canton de Fribourg pour les années 2022 et 2023.
+2
+Le calcul s'établit sur les bases fiscales du canton de Berne, si aucun élément fiscal (taxation fiscale ou impôt à la source) du Service cantonal des
+contributions du canton de Fribourg n'est encore disponible au moment du
+calcul du droit.
+3
+Le calcul du revenu déterminant s'effectue selon les mêmes règles fixées à
+l'article 5 al. 1, mais avec les chiffres de la taxation disponible du canton de
+Berne ou Fribourg.
+4
+Pour les personnes imposées à la source, les dispositions de l'article 5 al. 2
+s'appliquent en prenant en compte le revenu brut soumis à l'impôt du canton
+de Berne ou de Fribourg.
 Art. 9
 Abrogations
 1
 Sont abrogés:
 a) l'arrêté du 17 février 1997 relatif au contrôle de l'assurance-maladie et
 au paiement des primes (RSF 842.1.11);
-b) l'ordonnance du 5 juillet 2006 fixant les modalités de remboursement
-aux communes des primes arriérées dans l'assurance-maladie (RSF
-842.1.112);
-c) la convention du 4 novembre 1983 d'application de la loi du 11 mai
-1982 sur l'assurance-maladie (RSF 842.1.12);
-d) l'avenant I du 18 octobre 1985 à la convention sur l'assurance-maladie
-(affiliés d'office) (RSF 842.1.121);
-e) l'ordonnance du 16 décembre 2008 fixant le cercle des ayants droit à la
-réduction des primes d'assurance-maladie (RSF 842.1.13);
-f)
-l'arrêté du 27 avril 1993 concernant la participation des communes à
-l'aide financière pour le paiement des cotisations à l'assurance-maladie
-(RSF 842.1.14);
-g) l'arrêté du 25 septembre 1995 concernant l'enregistrement des déclarations de récusation en matière d'assurance-maladie (RSF 842.1.33);
 
 6
 
@@ -279,10 +282,29 @@ g) l'arrêté du 25 septembre 1995 concernant l'enregistrement des déclarations
 
 Assurance-maladie, réduction des primes – O
 
+b)
+c)
+d)
+e)
+f)
+g)
 h)
 
 i)
 
+l'ordonnance du 5 juillet 2006 fixant les modalités de remboursement
+aux communes des primes arriérées dans l'assurance-maladie (RSF
+842.1.112);
+la convention du 4 novembre 1983 d'application de la loi du 11 mai
+1982 sur l'assurance-maladie (RSF 842.1.12);
+l'avenant I du 18 octobre 1985 à la convention sur l'assurance-maladie
+(affiliés d'office) (RSF 842.1.121);
+l'ordonnance du 16 décembre 2008 fixant le cercle des ayants droit à la
+réduction des primes d'assurance-maladie (RSF 842.1.13);
+l'arrêté du 27 avril 1993 concernant la participation des communes à
+l'aide financière pour le paiement des cotisations à l'assurance-maladie
+(RSF 842.1.14);
+l'arrêté du 25 septembre 1995 concernant l'enregistrement des déclarations de récusation en matière d'assurance-maladie (RSF 842.1.33);
 l'arrêté du 29 juin 1999 déléguant à la Direction de la santé et des affaires sociales la compétence de fixer la procédure sur la participation
 financière de l'Etat de Fribourg aux coûts de traitement de ses résidants
 en cas d'hospitalisation hors canton (RSF 842.1.61);
@@ -336,6 +358,8 @@ Elément touché
 28.06.2021
 28.06.2021
 28.06.2021
+14.09.2021
+12.10.2021
 
 Acte
 Art. 5
@@ -363,6 +387,8 @@ Art. 3 al. 4
 Art. 5 al. 5
 Art. 5 al. 6, a)
 Art. 5 al. 6, b)
+Art. 8a
+Art. 3 al. 1, c)
 
 Type de
 modification
@@ -391,6 +417,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
 modifié
 
 Entrée en
@@ -421,6 +449,8 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -431,6 +461,7 @@ vigueur
 01.01.2015
 01.01.2017
 01.01.2020
+01.01.2022
 01.01.2017
 01.01.2014
 01.01.2015
@@ -438,9 +469,6 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2015
-01.01.2017
-01.01.2017
-01.01.2017
 
 Source (ROF depuis 2002)
 
@@ -470,6 +498,8 @@ Source (ROF depuis 2002)
 2021_077
 2021_077
 2021_077
+2021_113
+2021_129
 
 Tableau des modifications – Par article
 Elément touché
@@ -478,6 +508,7 @@ Art. 2
 Art. 3
 Art. 3
 Art. 3 al. 1, c)
+Art. 3 al. 1, c)
 Art. 3 al. 4
 Art. 4
 Art. 4
@@ -485,15 +516,10 @@ Art. 4
 Art. 5
 Art. 5
 Art. 5
-Art. 5
-Art. 5 al. 5
-Art. 5 al. 6, a)
 
 Type de
 modification
 acte de base
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -513,6 +539,7 @@ Adoption
 04.11.2014
 11.10.2016
 14.10.2019
+12.10.2021
 28.06.2021
 27.08.2013
 04.11.2014
@@ -520,9 +547,6 @@ Adoption
 20.11.2012
 27.08.2013
 04.11.2014
-11.10.2016
-28.06.2021
-28.06.2021
 
 8
 
@@ -531,6 +555,7 @@ Adoption
 2014_083
 2016_129
 2019_081
+2021_129
 2021_077
 2013_067
 2014_083
@@ -538,14 +563,14 @@ Adoption
 2012_109
 2013_067
 2014_083
-2016_129
-2021_077
-2021_077
 
 842.1.13
 
 Assurance-maladie, réduction des primes – O
 Elément touché
+Art. 5
+Art. 5 al. 5
+Art. 5 al. 6, a)
 Art. 5 al. 6, b)
 Art. 6
 Art. 6
@@ -556,6 +581,7 @@ Art. 6 al. 2
 Art. 7a
 Art. 7a
 Art. 7a
+Art. 8a
 Annexe 1
 
 Type de
@@ -567,12 +593,19 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
+introduit
 introduit
 
 Adoption
+11.10.2016
+28.06.2021
+28.06.2021
 28.06.2021
 20.11.2012
 27.08.2013
@@ -583,12 +616,16 @@ Adoption
 20.11.2012
 27.08.2013
 04.11.2014
+14.09.2021
 11.10.2016
 
 9
 
 Entrée en
 vigueur
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2013
 01.01.2014
@@ -599,9 +636,13 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2022
 01.01.2017
 
 Source (ROF depuis 2002)
+2016_129
+2021_077
+2021_077
 2021_077
 2012_109
 2013_067
@@ -612,6 +653,7 @@ Source (ROF depuis 2002)
 2012_109
 2013_067
 2014_083
+2021_113
 2016_129
 
 842.1.13
