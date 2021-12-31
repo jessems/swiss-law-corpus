@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2018-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.1/versions/5664/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.1/versions/7064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz
 
 (LandwG)
 
-vom 03.10.2006 (Fassung in Kraft getreten am 01.04.2018)
+vom 03.10.2006 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -80,7 +80,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat hat folgende Befugnisse:
 
-- a) Er legt für einen Zeitraum von jeweils 4 Jahren die allgemeinen agrarpolitischen Ziele, insbesondere diejenigen zur Förderung der Agrarprodukte fest, setzt die Prioritäten, beschafft die voraussichtlichen Mittel und Ressourcen für die Umsetzung der gesetzlichen Massnahmen und legt für jeden Zeitraum einen Lagebericht vor.
+- a) Er legt für einen Zeitraum von jeweils 5 Jahren die allgemeinen agrarpolitischen Ziele, insbesondere diejenigen zur Förderung der Agrarprodukte fest, setzt die Prioritäten, beschafft die voraussichtlichen Mittel und Ressourcen für die Umsetzung der gesetzlichen Massnahmen und legt für jeden Zeitraum einen Lagebericht vor.
 - b) Er entscheidet über die Finanzhilfen, für die er zuständig ist.
 - c) Er nimmt namentlich im Rahmen von Vernehmlassungen des Bundes Stellung zu agrarpolitischen Fragen von allgemeiner Tragweite.
 - d) Er fördert die interkantonale Zusammenarbeit, genehmigt die im Hinblick auf die Anwendung dieses Gesetzes geschlossenen Abkommen mit Dritten und schliesst die interkantonalen Verträge ab; die Rechte des Grossen Rates bleiben vorbehalten.
@@ -93,25 +93,19 @@ beschliesst:
 
 <sup>2</sup> Sie entscheidet über sämtliche Finanzhilfen, für die sie zuständig ist und die keine Direktzahlungen sind. Für weniger umfangreiche Hilfen kann sie diese Aufgabe delegieren.
 
-###### Art. 7 Amt für Landwirtschaft
+###### Art. 7 Grangeneuve
 
-<sup>1</sup> Das für die Landwirtschaft zuständige Amt[^2] (das Amt) ist die Verwaltungseinheit, die für Fragen der Landwirtschaft, einschliesslich der Fragen im Zusammenhang mit Strukturhilfen und sozialen Begleitmassnahmen, zuständig ist.
+<sup>1</sup> Grangeneuve ist für Fragen der Landwirtschaft, einschliesslich der Fragen im Zusammenhang mit Strukturhilfen und sozialen Begleitmassnahmen, zuständig.
 
-<sup>2</sup> Es nimmt die Aufgaben wahr, die ihm übertragen werden oder für die es gemäss der Spezialgesetzgebung zuständig ist; es entscheidet insbesondere über die Ausrichtung der in der Bundesgesetzgebung vorgesehenen Direktbeiträge (Direktzahlungen im Sinne von Artikel 70–77 LwG) sowie der Beiträge nach kantonaler Gesetzgebung, die denselben Kriterien entsprechen.
+<sup>2</sup> Es nimmt die Aufgaben wahr, die ihm übertragen werden oder für die es gemäss der Spezialgesetzgebung zuständig ist; es entscheidet insbesondere über die Ausrichtung der in der Bundesgesetzgebung vorgesehenen Direktbeiträge (Direktzahlungen) sowie der Beiträge nach kantonaler Gesetzgebung, die denselben Kriterien entsprechen.
 
-###### Art. 8 Landwirtschaftliches Institut des Kantons Freiburg
+<sup>3</sup> Es gewährleistet das Angebot und das Management der beruflichen Grundbildung und der höheren Berufs- und Weiterbildung sowie der Erwachsenenbildung, namentlich im Landwirtschaftsbereich.
 
-<sup>1</sup> Das Landwirtschaftliche Institut des Kantons Freiburg gewährleistet die berufliche Grundbildung, höhere Berufsbildung und Weiterbildung, namentlich in folgenden Bereichen:
+<sup>4</sup> Es gewährleistet die Beratung, die angewandte Forschung und die Versuche in den landwirtschaftlichen und paralandwirtschaftlichen Bereichen wie Milch- und Lebensmitteltechnologie und der Vermarktung landwirtschaftlicher Produkte.
 
-- a) in der Landwirtschaft;
-- b) in der Hauswirtschaft;
-- c) in der Forstwirtschaft;
-- d) in der Milch- une Lebensmitteltechnologie;
-- e) im agro-kaufmännischen Bereich.
+<sup>5</sup> Es ist ausserdem für Aufgaben und Dienstleistungen technischer Natur in diesen Bereichen zuständig.
 
-<sup>2</sup> Es gewährleistet die Beratung, die angewandte Forschung und die Versuche in den landwirtschaftlichen und paralandwirtschaftlichen Bereichen wie Milch- und Lebensmitteltechnologie und dem agro-kaufmännischen Bereich.
-
-<sup>3</sup> Es ist ausserdem für Aufgaben und Dienstleistungen technischer Natur in diesen Bereichen und für diejenigen, die ihm durch die Spezialgesetzgebung übertragen werden zuständig.
+###### Art. 8 …
 
 ###### Art. 9 Örtliche Landwirtschaftsverantwortliche
 
@@ -163,7 +157,7 @@ beschliesst:
 
 ###### Art. 15
 
-<sup>1</sup> Die Tätigkeiten und Massnahmen zugunsten der Berufsbildung, der Beratung, der angewandten Forschung, von Versuchen oder Dienstleistungen werden im Gesetz über das Landwirtschaftliche Institut des Kantons Freiburg geregelt.
+<sup>1</sup> Die Tätigkeiten und Massnahmen zugunsten der Berufsbildung, der Beratung, der angewandten Forschung, von Versuchen oder Dienstleistungen werden im Gesetz über Grangeneuve geregelt.
 
 <sup>2</sup> Die Gesetzgebung über die berufliche Grundbildung und die berufsorientierte Weiterbildung bleibt vorbehalten.
 
@@ -309,23 +303,26 @@ beschliesst:
 
 <sup>4</sup> Der Entscheid der Jury ist endgültig.
 
-###### Art. 35 Anbaumethoden und -techniken – Grundsätze
+###### Art. 35 Beiträge an die effiziente Nutzung natürlicher Ressourcen und an die Biodiversität – Grundsätze
 
-<sup>1</sup> Der Staat fördert die Anwendung von Anbaumethoden und -techniken zum Schutz landwirtschaftlicher Böden, indem er Finanzhilfen in Form von nicht rückzahlbaren Beiträgen gewährt.
+<sup>1</sup> Der Staat fördert die Anwendung von Techniken und betrieblichen Verfahren sowie die Verwendung und den Erwerb von Einrichtungen und Anlagen zum Schutz landwirtschaftlicher Böden, des Wassers, der Luft und der Biodiversität, indem er Finanzhilfen in Form von nicht rückzahlbaren Beiträgen gewährt.
 
 <sup>2</sup> Der Staatsrat legt die entsprechenden Massnahmen, die gefördert werden können, fest.
 
-###### Art. 36 Anbaumethoden und -techniken – Empfänger
+###### Art. 36 Beiträge an die effiziente Nutzung natürlicher Ressourcen und an die Biodiversität – Empfänger
 
-<sup>1</sup> Die Beiträge können Betrieben gewährt werden, die sich verpflichten, die betreffenden Methoden während mindestens fünf Jahren anzuwenden.
+<sup>1</sup> Die Beiträge können Bewirtschafterinnen und Bewirtschaftern gewährt werden, die Direktzahlungen erhalten und:
 
-###### Art. 37 Anbaumethoden und -techniken – Höhe der Beiträge
+- a) die sich verpflichten, die betreffenden Techniken oder betrieblichen Verfahren anzuwenden;
+- b) oder welche die betreffenden Einrichtungen und Anlagen im Rahmen der Bewirtschaftung ihres Betriebs erwerben.
 
-<sup>1</sup> Die Beiträge belaufen sich je Hektare und Jahr auf höchstens 600 Franken.
+<sup>2</sup> Unternehmen, die landwirtschaftliche Arbeiten ausführen, können für den Erwerb von Maschinen ebenfalls Beiträge erhalten.
 
-###### Art. 38 Anbaumethoden und -techniken – Weitere Bedingungen und Verfahren
+###### Art. 37 …
 
-<sup>1</sup> Der Staatsrat legt die Einzelheiten und das Verfahren für die Gewährung dieser Beiträge fest.
+###### Art. 38 Beiträge an die effiziente Nutzung natürlicher Ressourcen und an die Biodiversität – Bedingungen und Verfahren
+
+<sup>1</sup> Der Staatsrat legt die Bedingungen, die Berechnungsmodalitäten und das Verfahren für die Gewährung dieser Beiträge fest.
 
 ###### Art. 39 Betriebshilfen für Betriebe in Schwierigkeiten
 
@@ -355,11 +352,13 @@ beschliesst:
 
 ###### Art. 41 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide, die in Anwendung dieses Gesetzes gefällt werden, kann gemäss dem Gesetz über die Verwaltungsrechtspflege Beschwerde erhoben werden.
+<sup>1</sup> Gegen Entscheide, die in Anwendung dieses Gesetzes gefällt werden, kann bei der Direktion Beschwerde erhoben werden. Die Bestimmungen der Spezialgesetzgebung, namentlich des Gesetzes über Grangeneuve, bleiben vorbehalten.
 
-<sup>2</sup> Gegen die vom Amt gefällten Entscheide über Gesuche um Finanzhilfen kann innert 10 Tagen seit der Mitteilung beim Amt Einsprache erhoben werden.
+<sup>2</sup> Gegen die Entscheide von Grangeneuve über Finanzhilfen im Bereich der Direktzahlungen und der kantonalen Hilfen, die denselben Kriterien entsprechen, kann innert 10 Tagen seit der Mitteilung bei der entscheidenden Behörde Einsprache erhoben werden.
 
 <sup>3</sup> Die Einsprache muss schriftlich eingereicht werden und eine kurze Begründung sowie Rechtsbegehren enthalten.
+
+<sup>4</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 
 # 8 Schlussbestimmungen
 
@@ -412,7 +411,7 @@ beschliesst:
 
 ###### Art. 46 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^3]
+<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^2]
 
 2006_111
 
@@ -429,6 +428,28 @@ beschliesst:
 | 07.02.2018 | Art. 3 | geändert | 01.04.2018 | 2018_011 |
 | 07.02.2018 | Abschnitt 5 | geändert | 01.04.2018 | 2018_011 |
 | 07.02.2018 | Art. 23 | geändert | 01.04.2018 | 2018_011 |
+| 05.11.2021 | Art. 5 Abs. 1, a) | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 | Titel geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 Abs. 1 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 Abs. 2 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 Abs. 3 | eingefügt | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 Abs. 4 | eingefügt | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 Abs. 5 | eingefügt | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 8 | aufgehoben | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 15 Abs. 1 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 35 | Titel geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 35 Abs. 1 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 | Titel geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 Abs. 1 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 Abs. 1, a) | eingefügt | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 Abs. 1, b) | eingefügt | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 Abs. 2 | eingefügt | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 37 | aufgehoben | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 38 | Titel geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 38 Abs. 1 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 41 Abs. 1 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 41 Abs. 2 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 41 Abs. 4 | eingefügt | 01.01.2022 | 2021_144 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -439,11 +460,32 @@ beschliesst:
 | Art. 3 | geändert | 18.03.2015 | 01.07.2015 | 2015_030 |
 | Art. 3 | geändert | 07.02.2018 | 01.04.2018 | 2018_011 |
 | Art. 5 | geändert | 11.09.2009 | 01.01.2010 | 2009_099 |
+| Art. 5 Abs. 1, a) | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 | Titel geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 Abs. 1 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 Abs. 2 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 Abs. 3 | eingefügt | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 Abs. 4 | eingefügt | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 Abs. 5 | eingefügt | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 8 | aufgehoben | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 15 Abs. 1 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Abschnitt 5 | geändert | 07.02.2018 | 01.04.2018 | 2018_011 |
 | Art. 23 | geändert | 07.02.2018 | 01.04.2018 | 2018_011 |
+| Art. 35 | Titel geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 35 Abs. 1 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 | Titel geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 Abs. 1 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 Abs. 1, a) | eingefügt | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 Abs. 1, b) | eingefügt | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 Abs. 2 | eingefügt | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 37 | aufgehoben | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 38 | Titel geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 38 Abs. 1 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 39a | eingefügt | 20.03.2012 | 01.07.2012 | 2012_026 |
 | Art. 39b | eingefügt | 20.03.2012 | 01.07.2012 | 2012_026 |
+| Art. 41 Abs. 1 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 41 Abs. 2 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 41 Abs. 4 | eingefügt | 05.11.2021 | 01.01.2022 | 2021_144 |
 
 [^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^2]: Heute: Amt für Landwirtschaft.
-[^3]: Datum des Inkrafttretens: 1. März 2007 (StRB 28.11.2006).
+[^2]: Datum des Inkrafttretens: 1. März 2007 (StRB 28.11.2006).

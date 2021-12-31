@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "fr"
-version: "2018-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.1/versions/5664/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.1/versions/7064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'agriculture
 
 (LAgri)
 
-du 03.10.2006 (version entrée en vigueur le 01.04.2018)
+du 03.10.2006 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -80,7 +80,7 @@ Décrète:
 
 <sup>1</sup> Le Conseil d'Etat a les attributions suivantes:
 
-- a) il fixe, pour chaque période de quatre ans, les objectifs généraux de politique agricole, en particulier de promotion de produits agricoles, détermine les priorités, assure les moyens et les ressources prévisibles pour la mise en œuvre des mesures légales et livre pour chaque période un rapport de situation;
+- a) il fixe, pour chaque période de cinq ans, les objectifs généraux de politique agricole, en particulier de promotion de produits agricoles, détermine les priorités, assure les moyens et les ressources prévisibles pour la mise en œuvre des mesures légales et livre pour chaque période un rapport de situation;
 - b) il statue sur les aides financières qui relèvent de sa compétence;
 - c) il se détermine sur les questions de la politique agricole qui ont une portée générale, notamment lors des procédures de consultation de la Confédération;
 - d) il favorise la collaboration intercantonale, approuve les accords conclus avec les tiers en vue de l'application de la présente loi et conclut les conventions intercantonales, sous réserve des droits du Grand Conseil;
@@ -93,25 +93,19 @@ Décrète:
 
 <sup>2</sup> Elle statue sur toutes les aides financières de sa compétence et qui ne constituent pas des paiements directs. Elle peut déléguer cette tâche pour les aides de moindre importance.
 
-###### Art. 7 Service de l'agriculture
+###### Art. 7 Grangeneuve
 
-<sup>1</sup> Le service responsable de l'agriculture[^2] (ci-après: le Service) est l'unité administrative chargée des questions agricoles, y compris celles qui se rapportent aux aides structurelles et aux mesures d'accompagnement social.
+<sup>1</sup> Grangeneuve est chargé des questions agricoles, y compris celles qui se rapportent aux aides structurelles et aux mesures d'accompagnement social.
 
-<sup>2</sup> Il exécute les tâches qui lui sont confiées par la législation spéciale ou qui lui sont déléguées; il décide en particulier de l'octroi de toutes les contributions directes prévues par la législation fédérale (paiements directs au sens des articles 70 à 77 LAgr) et par la législation cantonale qui répondent aux mêmes critères.
+<sup>2</sup> Il exécute les tâches qui lui sont confiées par la législation spéciale ou qui lui sont déléguées; il décide en particulier de l'octroi de toutes les contributions directes prévues par la législation fédérale (paiements directs) et par la législation cantonale qui répondent aux mêmes critères.
 
-###### Art. 8 Institut agricole de l'Etat de Fribourg
+<sup>3</sup> Il assure l'offre et la gestion de ​la formation professionnelle initiale et ​des formations supérieures et continues à des fins professionnelles ainsi que de la formation des ​adultes, notamment dans le domaine agricole.
 
-<sup>1</sup> L'Institut agricole de l'Etat de Fribourg assure la formation professionnelle initiale, supérieure et continue dans les domaines qui sont notamment:
+<sup>4</sup> Il assure la vulgarisation, le conseil, la recherche appliquée et les essais dans les domaines agricole et para-agricole, tels que la technologie laitière et alimentaire ainsi que l'agro-commerce.
 
-- a) l'agriculture;
-- b) l'économie familiale;
-- c) l'économie forestière;
-- d) la technologie laitière et en denrées alimentaires;
-- e) l'agro-commerce.
+<sup>5</sup> Il est chargé en outre de l'exécution de tâches et des activités de service de nature technique relevant de ces mêmes domaines.
 
-<sup>2</sup> Il assure la vulgarisation, le conseil, la recherche appliquée et les essais dans les domaines agricole et para-agricole tels que la technologie laitière et alimentaire ainsi que l'agro-commerce.
-
-<sup>3</sup> Il est chargé en outre de l'exécution de tâches et des activités de service de nature technique relevant de ces mêmes domaines et de celles qui lui sont confiées par la législation spéciale.
+###### Art. 8 …
 
 ###### Art. 9 Préposés locaux à l'agriculture
 
@@ -163,7 +157,7 @@ Décrète:
 
 ###### Art. 15
 
-<sup>1</sup> Les activités et les mesures en faveur de la formation professionnelle, de la vulgarisation, du conseil, de la recherche appliquée, d'essais ou de services sont régies par la loi sur l'Institut agricole de l'Etat de Fribourg.
+<sup>1</sup> Les activités et les mesures en faveur de la formation professionnelle, de la vulgarisation, du conseil, de la recherche appliquée, d'essais ou de services sont régies par la loi sur Grangeneuve.
 
 <sup>2</sup> La législation sur la formation professionnelle initiale et continue est réservée.
 
@@ -309,23 +303,26 @@ Décrète:
 
 <sup>4</sup> La décision du jury est définitive.
 
-###### Art. 35 Méthodes et techniques culturales – Principes
+###### Art. 35 Contributions à l'utilisation efficiente des ressources naturelles et à la biodiversité – Principes
 
-<sup>1</sup> Par des aides financières, sous forme de contributions non remboursables, l'Etat encourage l'application de méthodes et techniques culturales préservant le sol agricole.
+<sup>1</sup> Par des aides financières, sous forme de contributions non remboursables, l'Etat encourage l'application de techniques et de processus d'exploitation, ainsi que l'utilisation et l'acquisition d'équipements et d'installations qui préservent le sol agricole, l'eau, l'air et la biodiversité.
 
 <sup>2</sup> Le Conseil d'Etat fixe les mesures y relatives qui peuvent être encouragées.
 
-###### Art. 36 Méthodes et techniques culturales – Bénéficiaires
+###### Art. 36 Contributions à l'utilisation efficiente des ressources naturelles et à la biodiversité – Bénéficiaires
 
-<sup>1</sup> Les contributions peuvent être octroyées aux exploitations qui s'engagent à pratiquer les méthodes concernées pour une durée minimale de cinq ans.
+<sup>1</sup> Les contributions peuvent être octroyées aux exploitants et exploitantes, qui sont éligibles aux paiements directs et:
 
-###### Art. 37 Méthodes et techniques culturales – Montants des contributions
+- a) qui s'engagent à pratiquer les techniques ou processus d'exploitation concernés; ou
+- b) qui acquièrent, dans le cadre de l'exploitation de leur domaine, les équipements et installations concernés.
 
-<sup>1</sup> Les contributions s'élèvent annuellement au plus à 600 francs par hectare.
+<sup>2</sup> Les entreprises qui effectuent des travaux agricoles peuvent aussi bénéficier des contributions pour l'acquisition de machines.
 
-###### Art. 38 Méthodes et techniques culturales – Autres conditions et procédure
+###### Art. 37 …
 
-<sup>1</sup> Le Conseil d'Etat fixe les modalités et la procédure d'octroi de ces contributions.
+###### Art. 38 Contributions à l'utilisation efficiente des ressources naturelles et à la biodiversité – Conditions et procédure
+
+<sup>1</sup> Le Conseil d'Etat fixe les conditions, les modalités de calcul et la procédure d'octroi de ces contributions.
 
 ###### Art. 39 Aides aux exploitations paysannes en difficulté
 
@@ -355,11 +352,13 @@ Décrète:
 
 ###### Art. 41 Voies de droit
 
-<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours conformément au code de procédure et de juridiction administrative.
+<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours auprès de la Direction. Demeurent réservées les dispositions prévues par la législation spéciale, notamment la loi sur Grangeneuve.
 
-<sup>2</sup> Toutefois, les décisions relatives aux demandes d'aides financières rendues par le Service sont sujettes à réclamation auprès de celui-ci, dans les dix jours dès leur communication.
+<sup>2</sup> Toutefois, les décisions prises par Grangeneuve en matière d'aides financières dans le domaine des paiements directs et des aides cantonales répondant aux mêmes critères sont sujettes à réclamation auprès de l'autorité qui a statué, dans les dix jours dès leur communication.
 
 <sup>3</sup> La réclamation est écrite; elle contient une brève indication des motifs et des conclusions.
+
+<sup>4</sup> Pour le surplus, le code de procédure et de juridiction administrative est applicable.
 
 # 8 Dispositions finales
 
@@ -412,7 +411,7 @@ Décrète:
 
 ###### Art. 46 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^3]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^2]
 
 2006_111
 
@@ -429,6 +428,28 @@ Décrète:
 | 07.02.2018 | Art. 3 | modifié | 01.04.2018 | 2018_011 |
 | 07.02.2018 | Section 5 | modifié | 01.04.2018 | 2018_011 |
 | 07.02.2018 | Art. 23 | modifié | 01.04.2018 | 2018_011 |
+| 05.11.2021 | Art. 5 al. 1, a) | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 | titre modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 al. 2 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 al. 3 | introduit | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 al. 4 | introduit | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 7 al. 5 | introduit | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 8 | abrogé | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 15 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 35 | titre modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 35 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 | titre modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 al. 1, a) | introduit | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 al. 1, b) | introduit | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 36 al. 2 | introduit | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 37 | abrogé | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 38 | titre modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 38 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 41 al. 1 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 41 al. 2 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 41 al. 4 | introduit | 01.01.2022 | 2021_144 |
 
 # Tableau des modifications – Par article
 
@@ -439,11 +460,32 @@ Décrète:
 | Art. 3 | modifié | 18.03.2015 | 01.07.2015 | 2015_030 |
 | Art. 3 | modifié | 07.02.2018 | 01.04.2018 | 2018_011 |
 | Art. 5 | modifié | 11.09.2009 | 01.01.2010 | 2009_099 |
+| Art. 5 al. 1, a) | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 | titre modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 al. 2 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 al. 3 | introduit | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 al. 4 | introduit | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 7 al. 5 | introduit | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 8 | abrogé | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 15 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Section 5 | modifié | 07.02.2018 | 01.04.2018 | 2018_011 |
 | Art. 23 | modifié | 07.02.2018 | 01.04.2018 | 2018_011 |
+| Art. 35 | titre modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 35 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 | titre modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 al. 1, a) | introduit | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 al. 1, b) | introduit | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 36 al. 2 | introduit | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 37 | abrogé | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 38 | titre modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 38 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 39a | introduit | 20.03.2012 | 01.07.2012 | 2012_026 |
 | Art. 39b | introduit | 20.03.2012 | 01.07.2012 | 2012_026 |
+| Art. 41 al. 1 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 41 al. 2 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 41 al. 4 | introduit | 05.11.2021 | 01.01.2022 | 2021_144 |
 
 [^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^2]: Actuellement: Service de l'agriculture.
-[^3]: Date d'entrée en vigueur: 1<sup>er</sup> mars 2007 (ACE 28.11.2006).
+[^2]: Date d'entrée en vigueur: 1<sup>er</sup> mars 2007 (ACE 28.11.2006).
