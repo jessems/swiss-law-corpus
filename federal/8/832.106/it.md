@@ -4,8 +4,8 @@ sr: "832.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/836"
 title: "Ordinanza del DFI del 25 novembre 2015 sulle regioni di premio"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-836-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-836-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI <br>sulle regioni di premio
 
-del 25 novembre 2015 (Stato 1° gennaio 2021)
+del 25 novembre 2015 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -38,7 +38,7 @@ Dopo un’aggregazione di Comuni, il territorio della regione di premio comprend
 
 ###### Art. 4
 
-La presente ordinanza entra in vigore il 1° gennaio 2016.
+# La presente ordinanza entra in vigore il 1° gennaio 2016.
 
 Allegato
 
@@ -52,9 +52,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ## B. Cantoni con due regioni di premio
 
-### Basilea Campagna
+## Basilea Campagna
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Aesch (BL) | 1 |
 | Allschwil | 1 |
@@ -143,12 +143,10 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Zunzgen | 2 |
 | Zwingen | 2 |
 
-### Friburgo
+## Friburgo
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
-| Alterswil | 2 |
-| Arconciel | 1 |
 | Attalens | 2 |
 | Auboranges | 2 |
 | Autigny | 1 |
@@ -158,6 +156,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Belmont-Broye | 2 |
 | Billens-Hennens | 2 |
 | Bösingen | 2 |
+| Bois-d’Amont | 1 |
 | Bossonnens | 2 |
 | Botterens | 2 |
 | Broc | 2 |
@@ -168,7 +167,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Châtel-sur-Montsalvens | 2 |
 | Châtillon (FR) | 2 |
 | Châtonnaye | 2 |
-| Cheiry | 2 |
 | Chénens | 1 |
 | Cheyres-Châbles | 2 |
 | Corbières | 2 |
@@ -183,7 +181,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Düdingen | 2 |
 | Écharlens | 2 |
 | Écublens (FR) | 2 |
-| Épendes (FR) | 1 |
 | Estavayer | 2 |
 | Ferpicloz | 1 |
 | Fétigny | 2 |
@@ -255,11 +252,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Sâles | 2 |
 | Schmitten (FR) | 2 |
 | Semsales | 2 |
-| Senèdes | 1 |
 | Sévaz | 2 |
 | Siviriez | 2 |
 | Sorens | 2 |
-| St. Antoni | 2 |
 | St. Silvester | 2 |
 | St. Ursen | 2 |
 | Surpierre | 2 |
@@ -281,9 +276,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Vuisternens-devant-Romont | 2 |
 | Wünnewil-Flamatt | 2 |
 
-### Sciaffusa
+## Sciaffusa
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Bargen (SH) | 2 |
 | Beggingen | 2 |
@@ -312,9 +307,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Trasadingen | 2 |
 | Wilchingen | 2 |
 
-### Ticino
+## Ticino
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Acquarossa | 2 |
 | Agno | 1 |
@@ -428,15 +423,14 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Vezia | 1 |
 | Vico Morcote | 1 |
 
-### Vaud
+## Vaud
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Aclens | 1 |
 | Agiez | 2 |
 | Aigle | 2 |
 | Allaman | 1 |
-| Apples | 1 |
 | Arnex-sur-Nyon | 1 |
 | Arnex-sur-Orbe | 2 |
 | Arzier-Le Muids | 1 |
@@ -457,7 +451,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Bex | 2 |
 | Bière | 1 |
 | Bioley-Magnoux | 2 |
-| Bioley-Orjulaz | 2 |
 | Blonay | 1 |
 | Bofflens | 2 |
 | Bogis-Bossey | 1 |
@@ -478,7 +471,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Bursins | 1 |
 | Burtigny | 1 |
 | Bussigny | 1 |
-| Bussy-Chardonney | 1 |
 | Bussy-sur-Moudon | 2 |
 | Chamblon | 2 |
 | Champagne | 2 |
@@ -514,8 +506,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Corseaux | 1 |
 | Corsier-sur-Vevey | 1 |
 | Cossonay | 2 |
-| Cottens (VD) | 2 |
-| Crans-près-Céligny | 1 |
+| Crans (VD) | 1 |
 | Crassier | 1 |
 | Crissier | 1 |
 | Cronay | 2 |
@@ -539,7 +530,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Échichens | 1 |
 | Éclépens | 2 |
 | Écublens (VD) | 1 |
-| ÉEpalinges | 1 |
+| Épalinges | 1 |
 | Épendes (VD) | 2 |
 | Essertes | 2 |
 | Essertines-sur-Rolle | 1 |
@@ -571,6 +562,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Grandson | 2 |
 | Grens | 1 |
 | Gryon | 2 |
+| Hautemorges | 2 |
 | Henniez | 2 |
 | Hermenches | 2 |
 | Jongny | 1 |
@@ -619,7 +611,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Montagny-près-Yverdon | 2 |
 | Montanaire | 2 |
 | Montcherand | 2 |
-| Montherod | 1 |
 | Montilliez | 2 |
 | Mont-la-Ville | 2 |
 | Montpreveyres | 2 |
@@ -646,7 +637,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Orzens | 2 |
 | Oulens-sous-Echallens | 2 |
 | Pailly | 2 |
-| Pampigny | 2 |
 | Paudex | 1 |
 | Payerne | 2 |
 | Penthalaz | 2 |
@@ -667,7 +657,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Rances | 2 |
 | Renens (VD) | 1 |
 | Rennaz | 2 |
-| Reverolle | 1 |
 | Rivaz | 1 |
 | Roche (VD) | 2 |
 | Rolle | 1 |
@@ -695,7 +684,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Senarclens | 2 |
 | Sergey | 2 |
 | Servion | 2 |
-| Sévery | 2 |
 | Signy-Avenex | 1 |
 | Suchy | 2 |
 | Sullens | 2 |
@@ -742,9 +730,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Yvonand | 2 |
 | Yvorne | 2 |
 
-### Vallese
+## Vallese
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Agarn | 2 |
 | Albinen | 2 |
@@ -871,9 +859,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ## C. Cantoni con tre regioni di premio
 
-### Berna
+## Berna
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Aarberg | 2 |
 | Aarwangen | 3 |
@@ -1055,7 +1043,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Mont-Tramelan | 2 |
 | Moosseedorf | 2 |
 | Mörigen | 2 |
-| Mötschwil | 2 |
 | Moutier | 2 |
 | Mühleberg | 2 |
 | Münchenbuchsee | 2 |
@@ -1079,7 +1066,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Oberhünigen | 2 |
 | Oberlangenegg | 2 |
 | Oberried am Brienzersee | 3 |
-| Obersteckholz | 3 |
 | Oberthal | 2 |
 | Oberwil bei Büren | 2 |
 | Oberwil im Simmental | 3 |
@@ -1119,7 +1105,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Rüegsau | 3 |
 | Rumendingen | 2 |
 | Rumisberg | 3 |
-| Rümligen | 2 |
 | Rüschegg | 2 |
 | Rüti bei Büren | 2 |
 | Rüti bei Lyssach | 2 |
@@ -1218,9 +1203,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Zweisimmen | 3 |
 | Zwieselberg | 2 |
 
-### Grigioni
+## Grigioni
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Albula/Alvra | 3 |
 | Andeer | 3 |
@@ -1236,7 +1221,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Calanca | 1 |
 | Cama | 1 |
 | Castaneda | 1 |
-| Casti-Wergenstein | 3 |
 | Cazis | 3 |
 | Celerina/Schlarigna | 2 |
 | Chur | 1 |
@@ -1246,7 +1230,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Disentis/Mustér | 3 |
 | Domat/Ems | 2 |
 | Domleschg | 3 |
-| Donat | 3 |
 | Falera | 3 |
 | Felsberg | 2 |
 | Ferrera | 3 |
@@ -1261,13 +1244,12 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Ilanz/Glion | 3 |
 | Jenaz | 2 |
 | Jenins | 2 |
-| Klosters-Serneus | 2 |
+| Klosters | 2 |
 | Küblis | 2 |
-| La Punt-Chamues-ch | 2 |
+| La Punt Chamues-ch | 2 |
 | Laax | 3 |
 | Landquart | 2 |
 | Lantsch/Lenz | 3 |
-| Lohn (GR) | 3 |
 | Lostallo | 1 |
 | Lumnezia | 3 |
 | Luzein | 2 |
@@ -1275,9 +1257,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Maienfeld | 2 |
 | Malans | 2 |
 | Masein | 3 |
-| Mathon | 3 |
 | Medel (Lucmagn) | 3 |
 | Mesocco | 1 |
+| Muntogna da Schons | 3 |
 | Obersaxen Mundaun | 3 |
 | Pontresina | 2 |
 | Poschiavo | 2 |
@@ -1327,16 +1309,15 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Zizers | 2 |
 | Zuoz | 2 |
 
-### Lucerna
+## Lucerna
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Adligenswil | 2 |
 | Aesch (LU) | 3 |
 | Alberswil | 3 |
 | Altbüron | 3 |
 | Altishofen | 3 |
-| Altwis | 3 |
 | Ballwil | 3 |
 | Beromünster | 3 |
 | Buchrain | 2 |
@@ -1356,7 +1337,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Ettiswil | 3 |
 | Fischbach | 3 |
 | Flühli | 3 |
-| Gettnau | 3 |
 | Geuensee | 3 |
 | Gisikon | 3 |
 | Greppen | 3 |
@@ -1414,9 +1394,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Wolhusen | 2 |
 | Zell (LU) | 3 |
 
-### San Gallo
+## San Gallo
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Altstätten | 3 |
 | Amden | 2 |
@@ -1496,9 +1476,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | Wittenbach | 2 |
 | Zuzwil (SG) | 1 |
 
-### Zurigo
+## Zurigo
 
-| Comuni | Regione di premio |
+| Comuni | Regione <br>di premio |
 |---|---|
 | Adlikon | 3 |
 | Adliswil | 2 |
