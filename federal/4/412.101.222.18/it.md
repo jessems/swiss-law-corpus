@@ -4,8 +4,8 @@ sr: "412.101.222.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/84"
 title: "Ordinanza della SEFRI del 19 dicembre 2014 sulla formazione professionale di base Orologiaia/Orologiaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2015-84-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-84-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Orologiaia/Orologiaio <br>con attestato federale di capacità (AFC)
 
-del 19 dicembre 2014 (Stato 1° gennaio 2018)
+del 19 dicembre 2014 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 | 49005 | Orologiaia AFC/Orologiaio AFC |
 |---|---|
@@ -24,7 +24,7 @@ La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
 visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^4]
 
 # Sezione 1: Oggetto, orientamenti e durata
 
@@ -94,12 +94,12 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 - c.
   esecuzione di operazioni di rifinitura e regolazione:
   - 1. eseguire operazioni di rifinitura,
-  - 2. eseguire regolazioni;
+  - 2.[^5] eseguire operazioni di regolazione;
 - d.
   applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente:
   - 1. garantire la protezione della salute,
   - 2. garantire la sicurezza sul lavoro,
-  - 3. garantire il rispetto dell’ambiente;
+  - 3.[^6] garantire la protezione dell’ambiente.
 - e.
   esecuzione di operazioni post-vendita:
   - 1. eseguire operazioni post-vendita relative al movimento,
@@ -122,7 +122,7 @@ In base all’orientamento scelto, devono essere acquisite anche le seguenti com
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5[^5]
+###### Art. 5[^7]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -146,20 +146,20 @@ La formazione professionale pratica in azienda comprende in media da 3 a 4 giorn
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | 4° anno | Totale |
 |---|---|---|---|---|---|
-| a. Conoscenze professionali |  |  |  |  |  |
-| – realizzazione di strumenti e attrezzi per lavori di orologeria;applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente | 100 | 100 | 80 | – | 280<br>(20) |
-| – assemblaggio di componenti | 220 | 150 |  | 45 | 415 |
-| – esecuzione di operazioni di rifinitura e regolazione | – | 60 | 30 | – | 90 |
-| – esecuzione di operazioni post-vendita | 40 | – | 140 | 165 | 345 |
-| – esecuzione di analisi | – | 50 | 110 | 150 | 310 |
-| Totale | 360 | 360 | 360 | 360 | 1440 |
+| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] | [tab] |
+| – Realizzazione di strumenti e attrezzi per lavori di orologeria<br>*(compresa l’applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente)* | 100 | 100 | 80 | – | 280 <br>*(20)* |
+| – Assemblaggio di componenti | 200 | 160 | 40 | 40 | 440 |
+| – Esecuzione di operazioni di rifinitura e regolazione | – | 40 | 40 | – | 80 |
+| – Esecuzione di operazioni post-vendita | 60 | 60 | 120 | 160 | 400 |
+| – Esecuzione di analisi | – |  | 80 | 160 | 240 |
+| Totale conoscenze professionali | 360 | 360 | 360 | 360 | 1440 |
 | b. Cultura generale | 120 | 120 | 120 | 120 | 480 |
-| c. Sport | [tab]40 | [tab]40 | [tab]40 | [tab]40 | [tab]160 |
-| Totale delle lezioni | 520 | 520 | 520 | 520 | 2080 |
+| c. Educazione fisica | 40 | 40 | 40 | 40 | 160 |
+| Totale delle lezioni | 520 | 520 | 520 | 520 | **2080**. [^8] |
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -199,17 +199,18 @@ Il piano di formazione:
   - 3. il livello richiesto per la formazione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^7]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^10]
 
 # Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
-###### Art. 10 Requisiti professionali minimi richiesti ai formatori
+###### Art. 10 Requisiti professionali richiesti ai formatori[^11]
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^12]
 
 - a. attestato federale di capacità di orologiaio AFC e almeno 3 anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di orologiaio qualificato indirizzo professionale riparazione e orologiaio qualificato indirizzo professionale industriale con almeno 3 anni di esperienza professionale nel campo d’insegnamento;
-- c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’orologiaio AFC e almeno 3 anni di esperienza professionale nel campo d’insegnamento.
+- c.[^13] titolo equivalente con le necessarie conoscenze professionali nel campo di attività dell’orologiaio AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- d.[^14] titolo della formazione professionale superiore in ambito pertinente.
 
 ###### Art. 11 Numero massimo di persone in formazione in azienda
 
@@ -274,26 +275,22 @@ Nelle procedure di qualificazione occorre dimostrare di aver acquisito le compet
 
 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo indicato, le competenze operative dei seguenti campi di qualificazione:
 
-- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 16 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione comprende i campi di competenze operative sottoelencati con le seguenti ponderazioni:
+- a.[^15]
+  «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 16 ore; vale quanto segue:
+  - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base;
+  - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione;
+  - 3. è ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
+  - 4. il campo di qualificazione comprende i campi di competenze operative sottoelencati con le ponderazioni seguenti:
 
 | Voce | Campi di competenze operative | Ponderazione |
 |---|---|---|
-| 1. | Assemblaggio di componenti | 10 % |
+| 1. | Assemblaggio di componenti | 20 % |
 | 2. | Esecuzione di operazioni di rifinitura e regolazione | 20 % |
 | 3. | Esecuzione di operazioni post-vendita | 40 % |
 | 4. | Competenze specifiche in base all’orientamento (art. 4 cpv. 3 lett. a o b) | 20 % |
 
-- b. «conoscenze professionali», della durata di otto ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. Il campo di qualificazione «conoscenze professionali» comprende i campi di competenze operative e i tipi di esame sottoelencati con le seguenti ponderazioni:
-
-| Voce | Campi di competenze operative | Tipo di esame/Durata | Ponderazione |  |
-|---|---|---|---|---|
-|  |  | scritto | orale |  |
-| 1. | Realizzazione di strumenti e attrezzi per lavori di orologeria | 240 min. |  | 40 % |
-| 2. | Assemblaggio di componenti, esecuzione di operazioni di rifinitura e regolazione | 180 min. |  | 40 % |
-| 3. | Esecuzione di operazioni post-vendita |  | 30 min. | 10 % |
-| 4. | Esecuzione di controlli, applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente | 30 min. |  | 10 % |
-
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b.[^16] «conoscenze professionali», della durata di quattro ore; il campo di qualificazione è valutato con un esame scritto verso la fine della formazione professionale di base e comprende tutti i campi di competenze operative;
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^17] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -408,8 +405,8 @@ Essa svolge in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 23 febbraio 2001[^9] concernente il tirocinio e l’esame finale di tirocinio – orologiaio/orologiaia indirizzo professionale riparazione e orologiaio/orologiaia indirizzo professionale industriale;
-- b. il programma d’insegnamento professionale del 23 febbraio 2001[^10] – orologiaio/orologiaia indirizzo professionale riparazione e orologiaio/orologiaia indirizzo professionale industriale.
+- a. il regolamento del 23 febbraio 2001[^18] concernente il tirocinio e l’esame finale di tirocinio – orologiaio/orologiaia indirizzo professionale riparazione e orologiaio/orologiaia indirizzo professionale industriale;
+- b. il programma d’insegnamento professionale del 23 febbraio 2001[^19] – orologiaio/orologiaia indirizzo professionale riparazione e orologiaio/orologiaia indirizzo professionale industriale.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 6 aprile 2001 concernente i corsi d’introduzione per orologiai indirizzo professionale riparazione e orologiai indirizzo professionale industriale.
 
@@ -421,6 +418,12 @@ Sono abrogati:
 
 <sup>3</sup> Chi ripete la procedura di qualificazione con esame finale per orologiaio indirizzo professionale riparazione oppure orologiaio indirizzo professionale industriale entro il 31 dicembre 2020 viene valutato, su richiesta, in base al diritto anteriore.
 
+###### Art. 26a[^20] Disposizioni transitorie della modifica del 22 dicembre 2020
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di orologiaio AFC prima della modifica del 22 dicembre 2020 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2027.
+
+<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per orologiaio AFC entro il 31 dicembre 2027 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+
 ###### Art. 27 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° marzo 2015.
@@ -431,9 +434,19 @@ Sono abrogati:
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: Nuovo testo giusta il n. I 162 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. II 162 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: RS 412.101.241
-[^7]: Nuovo testo giusta il n. III 33 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^8]: RS 412.101.241
-[^9]: FF 2001 1321
-[^10]: FF 2001 1321
+[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^7]: Nuovo testo giusta il n. II 162 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^9]: RS 412.101.241
+[^10]: Nuovo testo giusta il n. III 33 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^14]: Introdotta dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
+[^17]: RS 412.101.241
+[^18]: FF 2001 1321
+[^19]: FF 2001 1321
+[^20]: Introdotto dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° gen. 2022 (RU 2021 36).
