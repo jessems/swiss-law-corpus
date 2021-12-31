@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.1/versions/2879/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.1/versions/2997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'intégration et l'aide sociale
 
 (LIAS)
 
-du 10.09.2020 (état 01.07.2021)
+du 10.09.2020 (état 01.01.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -349,7 +349,7 @@ ordonne:[^1]
 - b) toute autre attribution décidée par le Conseil d’Etat;
 - c) des dons ou legs.
 
-<sup>3</sup> Les ressources du fonds servent au financement de tout projet ou objet non couvert par le budget ordinaire du service et lié à l’intégration socio-professionnelle des bénéficiaires de l’aide sociale.
+<sup>3</sup> Les ressources du fonds servent au financement de tout projet ou objet non couvert par le budget ordinaire du service et lié à l’intégration socio-professionnelle des bénéficiaires de l’aide sociale et/ou des personnes en situation de handicap. \*
 
 <sup>4</sup> Le Conseil d’Etat désigne l’organe de gestion du fonds et approuve le règlement du fonds.
 
@@ -1126,11 +1126,13 @@ RCV RO/AGS 2021-045, 2021-046
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 10.09.2020 | 01.07.2021 | Acte législatif | première version | RO/AGS 2021-045, 2021-046 |
+| 10.09.2020 | 01.01.2022 | Art. 27 al. 3 | modifié | RO/AGS 2021-157, 2021-158 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.09.2020 | 01.07.2021 | première version | RO/AGS 2021-045, 2021-046 |
+| Art. 27 al. 3 | 10.09.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment la femme ou l’homme.
