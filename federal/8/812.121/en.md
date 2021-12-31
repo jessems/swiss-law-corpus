@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Federal Act of 3 October 1951 on Narcotics and Psychotropic Substances (Narcotics Act, NarcA)"
 short: "NarcA"
 lang: "en"
-version: "2021-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20210515/en/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20210515-en-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20220101-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act<br>on Narcotics and Psychotropic Substances
 
-(Narcotics Act, NarcA)**[^1]**
+(Narcotics Act, NarcA)[^1]
 
-of 3 October 1951 (Status as of 15 May 2021)
+of 3 October 1951 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -216,15 +216,15 @@ In consultation with the cantons, the Confederation shall develop recommendation
 
 <sup>1bis</sup> The Federal Council may issue special provisions on the import or export of narcotics by travellers suffering from medical conditions. The Agency may process sensitive personal data connected with the import or export of narcotics by travellers suffering from medical conditions, provided this is required by international agreements.[^30]
 
-<sup>2</sup> The supervision of the transit of narcotics shall be carried out by the Customs Administration in consultation with the Agency.
+<sup>2</sup> The supervision of the transit of narcotics shall be carried out by the Federal Office for Customs and Border Security[^31] in consultation with the Agency.
 
-###### Art. 6 Restrictions under international agreements[^31]
+###### Art. 6 Restrictions under international agreements[^32]
 
-<sup>1</sup> The Federal Council may prohibit licence holders from cultivating, manufacturing, importing or exporting, or stockpiling on the basis of international agreements.[^32]
+<sup>1</sup> The Federal Council may prohibit licence holders from cultivating, manufacturing, importing or exporting, or stockpiling on the basis of international agreements.[^33]
 
 <sup>2</sup> It may delegate the power to issue such rulings to the Federal Department of Home Affairs while retaining its oversight.
 
-###### Art. 7[^33] Raw materials and products with narcotic-type effects
+###### Art. 7[^34] Raw materials and products with narcotic-type effects
 
 <sup>1</sup> Raw materials and products suspected of having similar effects to the substances and preparations in accordance with Article 2 may only be cultivated, produced, imported or exported, stored, used or placed on the market with a licence issued by the Federal Department of Home Affairs and in accordance with its conditions.
 
@@ -232,32 +232,32 @@ In consultation with the cantons, the Confederation shall develop recommendation
 
 <sup>3</sup> The Federal Department of Home Affairs shall maintain a list of these substances and preparations.
 
-###### Art. 8 Prohibited narcotics[^34]
+###### Art. 8 Prohibited narcotics[^35]
 
 <sup>1</sup>
 
-The following narcotics may not be cultivated, imported, produced or placed on the market:[^35]
+The following narcotics may not be cultivated, imported, produced or placed on the market:[^36]
 
 - a. opium for smoking and the residues created in its production or use;
 - b. diacetylmorphine and its salts;
 - c. hallucinogens such as lysergide (LSD 25);
-- d.[^36] narcotics containing an effective concentration of cannabinoids.[^37]
+- d.[^37] narcotics containing an effective concentration of cannabinoids.[^38]
 
-<sup>2</sup> ...[^38]
+<sup>2</sup> ...[^39]
 
-<sup>3</sup> The Federal Council may prohibit the import, production and placing on the market of further narcotics if international agreements prohibit their production or the most important producer countries cease their production.[^39]
+<sup>3</sup> The Federal Council may prohibit the import, production and placing on the market of further narcotics if international agreements prohibit their production or the most important producer countries cease their production.[^40]
 
 <sup>4</sup> Any stocks of prohibited narcotics must be transformed under the supervision of the relevant cantonal authority in to a legally-permitted substance or, if this is not possible, destroyed.
 
-<sup>5</sup> The Federal Office of Public Health may issue exceptional licences for cultivating, importing, producing and placing on the market the narcotics mentioned in paragraphs 1 and 3, where this is not prohibited by an international agreement and these narcotics are needed for scientific research, the development of medicinal products or for restricted medical use.[^40]
+<sup>5</sup> The Federal Office of Public Health may issue exceptional licences for cultivating, importing, producing and placing on the market the narcotics mentioned in paragraphs 1 and 3, where this is not prohibited by an international agreement and these narcotics are needed for scientific research, the development of medicinal products or for restricted medical use.[^41]
 
-<sup>6</sup> For the cultivation of a narcotic mentioned in paragraphs 1 and 3 that is an active ingredient in an authorised medicinal product, an exceptional licence is required from the Federal Office of Public Health.[^41]
+<sup>6</sup> For the cultivation of a narcotic mentioned in paragraphs 1 and 3 that is an active ingredient in an authorised medicinal product, an exceptional licence is required from the Federal Office of Public Health.[^42]
 
-<sup>7</sup> For the import, production and placing on the market of a narcotic mentioned in paragraphs 1 and 3 that is an active ingredient in an authorised medicinal product, a licence is required from the Agency in accordance with Article 4.[^42]
+<sup>7</sup> For the import, production and placing on the market of a narcotic mentioned in paragraphs 1 and 3 that is an active ingredient in an authorised medicinal product, a licence is required from the Agency in accordance with Article 4.[^43]
 
-<sup>8</sup> The Federal Office of Public Health may grant exceptional licences, provided the substances mentioned in the paragraphs 1 and 3 are used in control measures.[^43]
+<sup>8</sup> The Federal Office of Public Health may grant exceptional licences, provided the substances mentioned in the paragraphs 1 and 3 are used in control measures.[^44]
 
-###### Art. 8a[^44] Pilot trials
+###### Art. 8a[^45] Pilot trials
 
 <sup>1</sup>
 
@@ -270,19 +270,19 @@ After consulting the cantons and communes concerned, the Federal Office of Publi
 
 <sup>2</sup> The Federal Council shall regulate the requirements for conducting the pilot trials. In doing so, it may derogate from Articles 8 paragraphs 1 letter d and 5, 11, 13, 19 paragraph 1 letter f and 20 paragraph 1 letters d and e.
 
-<sup>3</sup> Narcotics containing an effective concentration of cannabinoids that are supplied in the course of the pilot trials are exempt from tobacco tax under Article 4 of the Tobacco Tax Act of 21 March 1969[^45].
+<sup>3</sup> Narcotics containing an effective concentration of cannabinoids that are supplied in the course of the pilot trials are exempt from tobacco tax under Article 4 of the Tobacco Tax Act of 21 March 1969[^46].
 
 ## Section 2 Medical Professionals
 
 ###### Art. 9
 
-<sup>1</sup> Medical professionals as defined in the therapeutic products legislation[^46], who carry out their professional activities independently in accordance with the Medical Professions Act of 23 June 2006[^47] either as a private business or in the service of the cantons or communes and who have the relevant cantonal authorisation, and managers of public or hospital pharmacies may acquire, store, use and dispense narcotics without licences; the foregoing does not apply to exceptional licences under Article 8. Cantonal provisions on direct dispensing by physicians, dentists and veterinary surgeons are reserved.[^48]
+<sup>1</sup> Medical professionals as defined in the therapeutic products legislation[^47], who carry out their professional activities independently in accordance with the Medical Professions Act of 23 June 2006[^48] either as a private business or in the service of the cantons or communes and who have the relevant cantonal authorisation, and managers of public or hospital pharmacies may acquire, store, use and dispense narcotics without licences; the foregoing does not apply to exceptional licences under Article 8. Cantonal provisions on direct dispensing by physicians, dentists and veterinary surgeons are reserved.[^49]
 
-<sup>2</sup> Authorisation under paragraph 1 is also granted to medical professionals and students of medical professions at university level who are authorised by the relevant cantonal authority to represent a medical professional in a medical profession at university level.[^49]
+<sup>2</sup> Authorisation under paragraph 1 is also granted to medical professionals and students of medical professions at university level who are authorised by the relevant cantonal authority to represent a medical professional in a medical profession at university level.[^50]
 
-<sup>2</sup> *<sup>a</sup>* ...[^50]
+<sup>2</sup> *<sup>a</sup>* ...[^51]
 
-<sup>3</sup> ...[^51]
+<sup>3</sup> ...[^52]
 
 <sup>4</sup> The cantons may limit the authorisation granted to dentists to specific narcotics.
 
@@ -290,7 +290,7 @@ After consulting the cantons and communes concerned, the Federal Office of Publi
 
 ###### Art. 10
 
-<sup>1</sup> Physicians and veterinary surgeons who carry out their professional activities independently in accordance with the Medical Professions Act of 23 June 2006[^52] are authorised to prescribe narcotics.[^53]
+<sup>1</sup> Physicians and veterinary surgeons who carry out their professional activities independently in accordance with the Medical Professions Act of 23 June 2006[^53] are authorised to prescribe narcotics.[^54]
 
 <sup>2</sup> Foreign physicians and veterinary surgeons entitled to practise their professions in the Swiss border areas under international agreements may use and prescribe the narcotics required for doing so; the related prescriptions must be executed by a pharmacy in the relevant border area.
 
@@ -300,17 +300,17 @@ After consulting the cantons and communes concerned, the Federal Office of Publi
 
 <sup>1</sup> Physicians and veterinary surgeons are obliged to use, dispense and prescribe narcotics only in the quantities necessary according to the recognised rules of medical science.
 
-<sup>1bis</sup> Physicians and veterinary surgeons who dispense narcotics authorised as medicinal products for indications other than those for which they were authorised must report this within 30 days to the relevant cantonal authorities. They must provide all the information requested by the relevant cantonal authorities on the nature and purpose of the treatment.[^54]
+<sup>1bis</sup> Physicians and veterinary surgeons who dispense narcotics authorised as medicinal products for indications other than those for which they were authorised must report this within 30 days to the relevant cantonal authorities. They must provide all the information requested by the relevant cantonal authorities on the nature and purpose of the treatment.[^55]
 
-<sup>2</sup> Paragraphs 1 and 1<sup>bis</sup> also apply to the use and dispensing of narcotics by dentists.[^55]
+<sup>2</sup> Paragraphs 1 and 1<sup>bis</sup> also apply to the use and dispensing of narcotics by dentists.[^56]
 
 ###### Art. 12
 
-<sup>1</sup> The cantons may revoke authorisation in accordance with Article 9 for a limited period or permanently if the authorised medical professional[^56] is narcotics dependent or has committed an offence under Articles 19–22.[^57]
+<sup>1</sup> The cantons may revoke authorisation in accordance with Article 9 for a limited period or permanently if the authorised medical professional[^57] is narcotics dependent or has committed an offence under Articles 19–22.[^58]
 
 <sup>2</sup> The order applies throughout the Confederation.
 
-<sup>3</sup> Article 54 of the Criminal Code[^58] remains reserved.
+<sup>3</sup> Article 54 of the Criminal Code[^59] remains reserved.
 
 ###### Art. 13
 
@@ -322,11 +322,11 @@ In pharmacies, narcotics may only be dispensed to the public on the basis of a p
 
 <sup>1</sup> Hospitals may be granted a licence by the relevant cantonal authority to acquire, store and use narcotics according to their operational requirements, provided a person specified in Article 9 is responsible for their storage and use.
 
-<sup>2</sup> Institutions involved in scientific research may be granted a licence by the relevant cantonal authority to cultivate, acquire, store and use narcotics to the extent required for their own needs.[^59]
+<sup>2</sup> Institutions involved in scientific research may be granted a licence by the relevant cantonal authority to cultivate, acquire, store and use narcotics to the extent required for their own needs.[^60]
 
-<sup>3</sup> Article 8 is reserved.[^60]
+<sup>3</sup> Article 8 is reserved.[^61]
 
-## Section 3a[^61] Organisations and Authorities
+## Section 3a[^62] Organisations and Authorities
 
 ###### Art. 14a
 
@@ -336,55 +336,55 @@ In pharmacies, narcotics may only be dispensed to the public on the basis of a p
 
 <sup>2</sup> The Federal Council and the cantons may revoke the licence they have granted for a limited period or permanently where special circumstances so require.
 
-## Section 4 ...[^62]
+## Section 4 ...[^63]
 
-###### Art. 15[^63]
+###### Art. 15[^64]
 
-###### Art. 15a–15c[^64]
+###### Art. 15a–15c[^65]
 
 # Chapter 3 Control
 
-###### Art. 16[^65]
+###### Art. 16[^66]
 
-For each supply of narcotics, a delivery note must be issued and handed to the recipient with the product. The supply must be reported to the Agency separately. Exempted from the foregoing is dispensing by authorised medical professionals[^66] for the treatment of persons and animals and to physicians in the same cantonal territory who do not dispense directly.
+For each supply of narcotics, a delivery note must be issued and handed to the recipient with the product. The supply must be reported to the Agency separately. Exempted from the foregoing is dispensing by authorised medical professionals[^67] for the treatment of persons and animals and to physicians in the same cantonal territory who do not dispense directly.
 
 ###### Art. 17
 
-<sup>1</sup> Businesses, persons and institutions who hold a licence under Articles 4 and 14 paragraph 2 are obliged to keep constant records of all dealing with narcotics.[^67]
+<sup>1</sup> Businesses, persons and institutions who hold a licence under Articles 4 and 14 paragraph 2 are obliged to keep constant records of all dealing with narcotics.[^68]
 
-<sup>2</sup> The businesses and persons mentioned in Article 4 must report to the Agency[^68] at the end of each year on their dealing with narcotics and the stocks that they hold.[^69]
+<sup>2</sup> The businesses and persons mentioned in Article 4 must report to the Agency[^69] at the end of each year on their dealing with narcotics and the stocks that they hold.[^70]
 
-<sup>3</sup> Businesses and persons licensed to cultivate, produce and process narcotics must also report to the Agency annually on the extent the area under cultivation and the type and quantity of narcotics obtained, produced and processed.[^70]
+<sup>3</sup> Businesses and persons licensed to cultivate, produce and process narcotics must also report to the Agency annually on the extent the area under cultivation and the type and quantity of narcotics obtained, produced and processed.[^71]
 
 <sup>4</sup> The persons authorised under Article 9 to acquire, use or dispense narcotics or the persons responsible for them under Article 14 paragraph 1 must justify the use of the narcotics.
 
-<sup>5</sup> The Federal Council shall issue provisions on safeguarding, labelling and promoting narcotics, as well as the information given on package inserts.[^71]
+<sup>5</sup> The Federal Council shall issue provisions on safeguarding, labelling and promoting narcotics, as well as the information given on package inserts.[^72]
 
 ###### Art. 18
 
-<sup>1</sup> The businesses, persons, facilities and institutions subject to official control must make their areas under cultivation, production, sales and storerooms accessible to the control agencies, together with their stocks of narcotics and all related receipts. They must provide information whenever requested to do so by the authorities.[^72]
+<sup>1</sup> The businesses, persons, facilities and institutions subject to official control must make their areas under cultivation, production, sales and storerooms accessible to the control agencies, together with their stocks of narcotics and all related receipts. They must provide information whenever requested to do so by the authorities.[^73]
 
-<sup>2</sup> The public officials of the Confederation and the cantons who are delegated the task of controlling dealings in narcotics must treat the information obtained in doing so as confidential. The duty of confidentiality as defined in Article 320 of the Criminal Code[^73] is unlimited in time.
+<sup>2</sup> The public officials of the Confederation and the cantons who are delegated the task of controlling dealings in narcotics must treat the information obtained in doing so as confidential. The duty of confidentiality as defined in Article 320 of the Criminal Code[^74] is unlimited in time.
 
-# Chapter 3a[^74] Data Protection under the Schengen Association Agreements
+# Chapter 3a[^75] Data Protection under the Schengen Association Agreements
 
 ###### Art. 18a Disclosure of personal data to a state bound by one of the Schengen Association Agreements
 
-The disclosure of personal data to the relevant authorities of states bound by one of the Schengen Association Agreements[^75] is equivalent to the disclosure of personal data between federal bodies.
+The disclosure of personal data to the relevant authorities of states bound by one of the Schengen Association Agreements[^76] is equivalent to the disclosure of personal data between federal bodies.
 
-###### Art. 18b[^76]
+###### Art. 18b[^77]
 
 ###### Art. 18c Right to information
 
-The right to information is governed by the federal or cantonal data protection provisions.[^77] The proprietor of the data collection shall also provide information on the details available on the origin of the data.
+The right to information is governed by the federal or cantonal data protection provisions.[^78] The proprietor of the data collection shall also provide information on the details available on the origin of the data.
 
-###### Art. 18d and 18e[^78]
+###### Art. 18d and 18e[^79]
 
 # Chapter 4 Criminal Provisions
 
-## Section 1 Offences[^79]
+## Section 1 Offences[^80]
 
-###### Art. 19[^80]
+###### Art. 19[^81]
 
 <sup>1</sup>
 
@@ -416,33 +416,33 @@ The court may at its discretion mitigate the penalty in the following cases:
 - a. an offence under paragraph 1 letter g;
 - b. an offence under paragraph 2, where the offender is dependent on narcotic substances and the offence was intended to finance his or her own consumption of narcotic substances.
 
-<sup>4</sup> The offender also commits an offence under the provisions of paragraphs 1 and 2 if he or she committed the offence abroad but is apprehended in Switzerland and is not extradited, provided the act is also an offence at the place of commission. If the law at the place of commission is more lenient, it shall be applied. Article 6 of the Criminal Code[^81] applies.
+<sup>4</sup> The offender also commits an offence under the provisions of paragraphs 1 and 2 if he or she committed the offence abroad but is apprehended in Switzerland and is not extradited, provided the act is also an offence at the place of commission. If the law at the place of commission is more lenient, it shall be applied. Article 6 of the Criminal Code[^82] applies.
 
-###### Art. 19<sup>bis</sup>[^82]
+###### Art. 19<sup>bis</sup>[^83]
 
 Any person who offers, supplies or in any other way makes accessible narcotics to a person under 18 without medical grounds for doing so is liable to a custodial sentence not exceeding three years or a monetary penalty.
 
-###### Art. 19a[^83]
+###### Art. 19a[^84]
 
-<sup>1.</sup> Any person who wilfully consumes without authorisation narcotics or any person who commits an offence in terms of Article 19 for his or her own consumption is liable to a fine[^84].
+<sup>1.</sup> Any person who wilfully consumes without authorisation narcotics or any person who commits an offence in terms of Article 19 for his or her own consumption is liable to a fine[^85].
 
 <sup>2.</sup> In minor cases, no proceedings may be taken or the penalty may be waived. An official caution may be issued.
 
 <sup>3.</sup> If the offender is or makes himself or herself subject to medically supervised care due to consumption of narcotics, prosecution may be waived. Criminal proceedings shall be conducted if the offender withdraws from care or treatment.
 
-<sup>4.</sup> If the offender is dependent on narcotics, the court may order him or her to be admitted to a hospital. Article 44 of the Criminal Code[^85] applies *mutatis mutandis*.
+<sup>4.</sup> If the offender is dependent on narcotics, the court may order him or her to be admitted to a hospital. Article 44 of the Criminal Code[^86] applies *mutatis mutandis*.
 
-###### Art. 19b[^86]
+###### Art. 19b[^87]
 
 <sup>1</sup> Any person who prepares a negligible quantity of a narcotic for his or her own consumption or supplies a person over the age of 18 free of charge for the purpose of consuming the narcotic together at the same time does not commit an offence.
 
-<sup>2</sup> 10 grams of a narcotic containing an effective concentration of cannabinoids constitutes a negligible quantity.[^87]
+<sup>2</sup> 10 grams of a narcotic containing an effective concentration of cannabinoids constitutes a negligible quantity.[^88]
 
-###### Art. 19c[^88]
+###### Art. 19c[^89]
 
 Any person who wilfully incites or attempts to incite another to consume narcotics without authorisation is liable to a fine.
 
-###### Art. 20[^89]
+###### Art. 20[^90]
 
 <sup>1</sup>
 
@@ -451,14 +451,14 @@ Any person who:
 - a. makes an application containing false information in order to obtain an import, transit or export licence for him or herself or for another;
 - b. without a licence diverts narcotics or substances in accordance with Article 3 paragraph 1 for which he or she holds a Swiss export licence to a different destination in Switzerland or abroad;
 - c. without a licence cultivates, produces, imports or exports, stores or places on the market substances and preparations in accordance with Article 7;
-- d. as a medical professional[^90] uses or dispenses narcotics other than in accordance with Articles 11 or 13;
+- d. as a medical professional[^91] uses or dispenses narcotics other than in accordance with Articles 11 or 13;
 - e. as a physician or veterinary surgeon prescribes narcotics other than in accordance with Article 11;
 
 is liable to a custodial sentence not exceeding three years or to monetary penalty.
 
 <sup>2</sup> The offender is liable to a custodial sentence of no less than one year if he or she achieves a large turnover or substantial profit through commercial trading. The custodial sentence may be combined with a monetary penalty.
 
-###### Art. 21[^91]
+###### Art. 21[^92]
 
 <sup>1</sup>
 
@@ -471,7 +471,7 @@ is liable to a custodial sentence not exceeding three years or monetary penalty.
 
 <sup>2</sup> The offender is liable to a fine if he or she acts through negligence.
 
-###### Art. 22[^92]
+###### Art. 22[^93]
 
 Any person who wilfully or negligently:
 
@@ -482,47 +482,47 @@ Any person who wilfully or negligently:
 
 is liable to a fine.
 
-###### Art. 23[^93]
+###### Art. 23[^94]
 
 <sup>1</sup> If a public official responsible for implementing this Act wilfully commits an offence under Articles 19–22, the penalty shall be increased appropriately.
 
-<sup>2</sup> A public official responsible for combating unauthorised dealings in narcotics who accepts an offer of narcotics in order to assist with investigations does not commit an offence, even if he or she does not disclose his or her identity and function.[^94]
+<sup>2</sup> A public official responsible for combating unauthorised dealings in narcotics who accepts an offer of narcotics in order to assist with investigations does not commit an offence, even if he or she does not disclose his or her identity and function.[^95]
 
-###### Art. 24[^95]
+###### Art. 24[^96]
 
-<sup>1</sup> Unlawful assets located in Switzerland shall be forfeited to the State even if the offence is committed abroad. Where there is no place of jurisdiction under Article 32 of the Criminal Procedure Code of 5 October 2007[^96] (CPC), the canton in which the assets are located is responsible for arranging their forfeiture.[^97]
+<sup>1</sup> Unlawful assets located in Switzerland shall be forfeited to the State even if the offence is committed abroad. Where there is no place of jurisdiction under Article 32 of the Criminal Procedure Code of 5 October 2007[^97] (CPC), the canton in which the assets are located is responsible for arranging their forfeiture.[^98]
 
-<sup>2</sup> The relevant authorities shall confiscate the narcotics obtained in implementing this Act and arrange for their disposal or destruction.[^98]
+<sup>2</sup> The relevant authorities shall confiscate the narcotics obtained in implementing this Act and arrange for their disposal or destruction.[^99]
 
-###### Art. 25[^99]
+###### Art. 25[^100]
 
 ###### Art. 26
 
-The general provisions of the Criminal Code[^100] apply unless this Act itself contains provisions.
+The general provisions of the Criminal Code[^101] apply unless this Act itself contains provisions.
 
-###### Art. 27[^101]
+###### Art. 27[^102]
 
-<sup>1</sup> The special provisions of the Criminal Code[^102] and the provisions of the Foodstuffs Act of 20 June 2014[^103] are reserved.[^104]
+<sup>1</sup> The special provisions of the Criminal Code[^103] and the provisions of the Foodstuffs Act of 20 June 2014[^104] are reserved.[^105]
 
-<sup>2</sup> <sub></sub>In the event of the unauthorised import, export or transit of narcotics in accordance with Article 19, the criminal provisions of the Customs Act of 18 March 2005[^105] and the Ordinance of 29 March 2000[^106] to the Federal Act on Value Added Tax do not apply.
+<sup>2</sup> <sub></sub>In the event of the unauthorised import, export or transit of narcotics in accordance with Article 19, the criminal provisions of the Customs Act of 18 March 2005[^106] and the Ordinance of 29 March 2000[^107] to the Federal Act on Value Added Tax do not apply.
 
-## Section 2 Prosecution[^107]
+## Section 2 Prosecution[^108]
 
-###### Art. 28[^108]
+###### Art. 28[^109]
 
 <sup>1</sup> Prosecution is the responsibility of the cantons.
 
-<sup>2</sup> Articles 6 and 7 of the Federal Act of 22 March 1974[^109] on Administrative Criminal Law also apply to prosecution by cantonal authorities.
+<sup>2</sup> Articles 6 and 7 of the Federal Act of 22 March 1974[^110] on Administrative Criminal Law also apply to prosecution by cantonal authorities.
 
 <sup>3</sup> Notice of convictions, penalty orders and decisions not to proceed in cases under Article 19 paragraph 2 must be given in full written form to the Federal Office of Police immediately after they are issued where the indictment demanded an unsuspended custodial sentence.
 
-###### Art. 28a[^110]
+###### Art. 28a[^111]
 
-Offences under Articles 20–22 that are established by the relevant federal authority in the area subject to federal law enforcement shall be prosecuted and judged by that authority. The procedure is governed by the Federal Act of 22 March 1974[^111] on Administrative Criminal Law.
+Offences under Articles 20–22 that are established by the relevant federal authority in the area subject to federal law enforcement shall be prosecuted and judged by that authority. The procedure is governed by the Federal Act of 22 March 1974[^112] on Administrative Criminal Law.
 
-###### Art. 28b–28l[^112]
+###### Art. 28b–28l[^113]
 
-# Chapter 5[^113] Tasks of the Cantons and the Confederation
+# Chapter 5[^114] Tasks of the Cantons and the Confederation
 
 ## Section 1 Tasks of the Confederation
 
@@ -534,7 +534,7 @@ Offences under Articles 20–22 that are established by the relevant federal aut
 
 <sup>3</sup> The Confederation and the cantons work together to fulfil their tasks under this Act and shall coordinate their measures. They may call on the assistance of other organisations concerned.
 
-<sup>4</sup> The Federal Council shall appoint a specialist committee[^114] to advise it on the issue of addiction.
+<sup>4</sup> The Federal Council shall appoint a specialist committee[^115] to advise it on the issue of addiction.
 
 ###### Art. 29a
 
@@ -548,7 +548,7 @@ Offences under Articles 20–22 that are established by the relevant federal aut
 
 ###### Art. 29b
 
-<sup>1</sup> In relation to combating unauthorised dealing in narcotics, the Federal Office of Police acts as a national analysis, coordination and investigation agency in accordance with the Federal Act of 7 October 1994[^115] on the Central Offices of the Federal Criminal Police.
+<sup>1</sup> In relation to combating unauthorised dealing in narcotics, the Federal Office of Police acts as a national analysis, coordination and investigation agency in accordance with the Federal Act of 7 October 1994[^116] on the Central Offices of the Federal Criminal Police.
 
 <sup>2</sup>
 
@@ -559,7 +559,7 @@ It has the following tasks:
 - c.
   It liaises with:
   - 1. corresponding services in the Federal Administration (Federal Office of Public Health, Directorate General of Customs);
-  - 2.[^116] Swiss Post;
+  - 2.[^117] Swiss Post;
   - 3. the Special Tasks Service (FDJP);
   - 4. the cantonal police authorities;
   - 5. the central agencies in other countries;
@@ -567,7 +567,7 @@ It has the following tasks:
 
 <sup>3</sup> Customs and Border Guard authorities shall report offences against this Act to the Federal Office of Police so that the information can be passed on to foreign and international authorities; they shall also inform the cantons.
 
-<sup>4</sup> Taking evidence in connection with international mutual assistance in criminal cases relating to narcotics is governed by the relevant provisions of the Criminal Procedure Code of 5 October 2007[^117].
+<sup>4</sup> Taking evidence in connection with international mutual assistance in criminal cases relating to narcotics is governed by the relevant provisions of the Criminal Procedure Code of 5 October 2007[^118].
 
 ###### Art. 29c
 
@@ -600,11 +600,11 @@ The cantons shall issue the required regulations for implementing the federal la
 
 <sup>1</sup> The cantonal governments shall report to the Federal Council regularly on the implementation of this Act and the observations made in doing so, and shall provide the required data (Art. 29*c* para. 2).
 
-<sup>2</sup> The cantons must notify the Federal Office of Police promptly in accordance with the provisions of the Federal Act of 7 October 1994[^118] on the Central Offices of the Federal Criminal Police of any prosecutions initiated due to offences against this Act. The relevant information shall be transmitted electronically or entered directly in the data processing systems of the Federal Office of Police. The Federal Council shall regulate the details.
+<sup>2</sup> The cantons must notify the Federal Office of Police promptly in accordance with the provisions of the Federal Act of 7 October 1994[^119] on the Central Offices of the Federal Criminal Police of any prosecutions initiated due to offences against this Act. The relevant information shall be transmitted electronically or entered directly in the data processing systems of the Federal Office of Police. The Federal Council shall regulate the details.
 
 # Chapter 6 Final Provisions
 
-###### Art. 30[^119]
+###### Art. 30[^120]
 
 <sup>1</sup> The Federal Council shall issue the required implementing provisions.
 
@@ -612,19 +612,19 @@ The cantons shall issue the required regulations for implementing the federal la
 
 <sup>3</sup> It shall specify in specific cases the powers, the detailed requirements for their exercise and the methods for the required controls when granting licences to organisations, institutions and authorities as defined in Article 14*a*. It may if necessary issue alternative regulations to the Act when regulating the controls.
 
-###### Art. 31–34[^120]
+###### Art. 31–34[^121]
 
-###### Art. 35[^121]
+###### Art. 35[^122]
 
-###### Art. 36[^122]
+###### Art. 36[^123]
 
 ###### Art. 37
 
 <sup>1</sup> The Federal Council shall specify the date on which this Act takes effect.
 
-<sup>2</sup> On this date, the Federal Act of 2 October 1924[^123] concerning Narcotics and provisions of federal and cantonal acts and ordinances that conflict with this Act shall be repealed.
+<sup>2</sup> On this date, the Federal Act of 2 October 1924[^124] concerning Narcotics and provisions of federal and cantonal acts and ordinances that conflict with this Act shall be repealed.
 
-Commencement Date: 1 June 1952[^124]
+Commencement Date: 1 June 1952[^125]
 
 [^1]: Title amended by No I of the FA of 24 March 1995, in force since 1 July 1996 (AS 1996 1677; BBl 1994 III 1273).
 [^2]: SR 101
@@ -656,97 +656,98 @@ Commencement Date: 1 June 1952[^124]
 [^28]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^29]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
 [^30]: Inserted by Art. 3 No 9 of the FD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. f; BBl 2004 5965).
-[^31]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^32]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^31]: The name of this administrative unit was modified on 1 Jan. 2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589).
+[^32]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^33]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^34]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^35]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^34]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^35]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^36]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^37]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^38]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^39]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^37]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^38]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^39]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug 1975 (AS 1975 1220; BBl 1973 I 1348).
 [^40]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^41]: Inserted by No I of the FD on the Medical Prescription of Heroin of 9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^41]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^42]: Inserted by No I of the FD on the Medical Prescription of Heroin of 9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^43]: Inserted by No I of the FD on the Medical Prescription of Heroin of 9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^44]: Inserted by No I of the FD on the Medical Prescription of Heroin of 9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of 25 Sept. 2020, in force from 15 May 2021 to 14 May 2031 (AS 2021 216; BBl 2019 2529).
-[^45]: SR 641.31
-[^46]: Medicinal Products Licensing Ordinance of 14 Nov. 2014 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
-[^47]: SR 811.11
-[^48]: Amended by No II 1 of the FA of 20 March 2015, in force since 1 Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^49]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^50]: Inserted by No I of the FA of 18 Dec. 1968 (AS 1970 9 13; BBl 1968 I 737). Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^51]: Repealed by No II 1 of the FA of 20 March 2015, with effect from 1 Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^52]: SR 811.11
-[^53]: Amended by Annex No 5 of the Healthcare Occupations Act of 30 Sept. 2016, in force since 1 Feb. 2020 (AS 2020 57; BBl 2015 8715).
-[^54]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^55]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^56]: Term: Medicinal Products Licensing Ordinance of 14 Nov. 2018 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
-[^57]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^58]: SR 311.0
-[^59]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^60]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^61]: Inserted by No I of the FA of 18 Dec. 1968 (AS 1970 9; BBl 1968 I 737). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^62]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^44]: Inserted by No I of the FD on the Medical Prescription of Heroin of 9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^45]: Inserted by No I of the FD on the Medical Prescription of Heroin of 9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of 25 Sept. 2020, in force from 15 May 2021 to 14 May 2031 (AS 2021 216; BBl 2019 2529).
+[^46]: SR 641.31
+[^47]: Medicinal Products Licensing Ordinance of 14 Nov. 2014 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
+[^48]: SR 811.11
+[^49]: Amended by No II 1 of the FA of 20 March 2015, in force since 1 Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^50]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^51]: Inserted by No I of the FA of 18 Dec. 1968 (AS 1970 9 13; BBl 1968 I 737). Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^52]: Repealed by No II 1 of the FA of 20 March 2015, with effect from 1 Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^53]: SR 811.11
+[^54]: Amended by Annex No 5 of the Healthcare Occupations Act of 30 Sept. 2016, in force since 1 Feb. 2020 (AS 2020 57; BBl 2015 8715).
+[^55]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^56]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^57]: Term: Medicinal Products Licensing Ordinance of 14 Nov. 2018 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
+[^58]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^59]: SR 311.0
+[^60]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^61]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^62]: Inserted by No I of the FA of 18 Dec. 1968 (AS 1970 9; BBl 1968 I 737). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^63]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^64]: Inserted by No I of the FA of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348). Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^65]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^66]: Term: Medicinal Products Licensing Ordinance of 14 Nov. 2018 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
-[^67]: Amended by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13; BBl 1968 I 737).
-[^68]: Revised by the Federal Assembly Drafting Committee (art. 33 ParlPA; AS 1974 1051).
-[^69]: Amended by Annex No II 3 of the Therapeutic Products Act of 15 Dec. 2000, in force since 1 Jan. 2002 (AS 2001 2790; BBl 1999 3453).
-[^70]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^71]: Inserted by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13; BBl 1968 I 737).
-[^72]: Amended by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13; BBl 1968 I 737).
-[^73]: SR 311.0
-[^74]: Inserted by Art. 3 No 9 of the FD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. f; BBl 2004 5965).
-[^75]: Agreement of 26 Oct. 2004 between the Swiss Confederation, the European Union and the European Community on the Swiss Confederation's association with the implementation, application and development of the Schengen Acquis (SR 0.362.31); Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community (SR 0.362.33); Agreement of 17 Dec. 2004 between the Swiss Confederation, Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32); Protocol of 28 Feb. 2008 between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation that European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis (SR 0.362.311).
-[^76]: Repealed by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
-[^77]: Amended by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
-[^78]: Repealed by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
-[^79]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^80]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^81]: SR 311.0
-[^82]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^83]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^84]: Term in accordance with Annex No 3 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979). This amendment has been made throughout the text.
-[^85]: SR 311.0. Now Art. 60 and 63.
-[^86]: Inserted by No I of the FA of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^87]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^88]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^89]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^90]: Term: Medicinal Products Licensing Ordinance of 14 Nov. 2018 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
-[^91]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^64]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^65]: Inserted by No I of the FA of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348). Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^66]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^67]: Term: Medicinal Products Licensing Ordinance of 14 Nov. 2018 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
+[^68]: Amended by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13; BBl 1968 I 737).
+[^69]: Revised by the Federal Assembly Drafting Committee (art. 33 ParlPA; AS 1974 1051).
+[^70]: Amended by Annex No II 3 of the Therapeutic Products Act of 15 Dec. 2000, in force since 1 Jan. 2002 (AS 2001 2790; BBl 1999 3453).
+[^71]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^72]: Inserted by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13; BBl 1968 I 737).
+[^73]: Amended by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13; BBl 1968 I 737).
+[^74]: SR 311.0
+[^75]: Inserted by Art. 3 No 9 of the FD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. f; BBl 2004 5965).
+[^76]: Agreement of 26 Oct. 2004 between the Swiss Confederation, the European Union and the European Community on the Swiss Confederation's association with the implementation, application and development of the Schengen Acquis (SR 0.362.31); Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community (SR 0.362.33); Agreement of 17 Dec. 2004 between the Swiss Confederation, Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32); Protocol of 28 Feb. 2008 between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation that European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis (SR 0.362.311).
+[^77]: Repealed by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
+[^78]: Amended by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
+[^79]: Repealed by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
+[^80]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
+[^81]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^82]: SR 311.0
+[^83]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^84]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^85]: Term in accordance with Annex No 3 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979). This amendment has been made throughout the text.
+[^86]: SR 311.0. Now Art. 60 and 63.
+[^87]: Inserted by No I of the FA of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^88]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
+[^89]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^90]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^91]: Term: Medicinal Products Licensing Ordinance of 14 Nov. 2018 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
 [^92]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^93]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^94]: Amended by Art. 24 No 2 of the FA of 20 June 2003 on Covert Investigations, in force since 1 Jan. 2005 (AS 2004 1409; BBl 1998 4241).
-[^95]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^96]: SR 312.0
-[^97]: Second sentence amended by Annex 1 No II 27 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^98]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^99]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975 (AS 1975 1220; BBl 1973 1348).
-[^100]: SR 311.0
-[^101]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^102]: SR 311.0
-[^103]: SR 817.0
-[^104]: Amended by Annex No II 4 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 (AS 2017 249; BBl 2011 5571).
-[^105]: SR 631.0
-[^106]: [AS 2000 1347, 2001 3294 No II 4, 2004 5387, 2006 23534705 No II 45, 2007 1469 Annex 4 No 24 6657 Annex No 9. AS 2009 6743 Art. 163]. See now: the Value Added Tax Ordinance of 27 Nov. 2009 (SR 641.201).
-[^107]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 1451; BBl 2011 8195 8221). Amended by Annex No II 3 of the Fixed Penalties Act of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^108]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^109]: SR 313.0
-[^110]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^111]: SR 313.0
-[^112]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 1451; BBl 2011 8195 8221). Repealed by Annex No II 3 of the Fixed Penalties Act of 18 March 2016, with effect from 1 Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^113]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^114]: The name of the committee was amended on 1 Feb. 2019 in application of Art. 20 para. 2 of the Publications Act of 7 Oct. 2015 (SR 170.512.1).
-[^115]: SR 360
-[^116]: Amended by Annex No II 5 of the Postal Services Act of 17 Dec. 2010, in force since 1 Oct. 2012 (AS 2012 4993; BBl 2009 5181).
-[^117]: SR 312.0
-[^118]: SR 360
-[^119]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^120]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^121]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^122]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^123]: [BS 4 434]
-[^124]: FCD of 4 March 1952.
+[^93]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^94]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^95]: Amended by Art. 24 No 2 of the FA of 20 June 2003 on Covert Investigations, in force since 1 Jan. 2005 (AS 2004 1409; BBl 1998 4241).
+[^96]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^97]: SR 312.0
+[^98]: Second sentence amended by Annex 1 No II 27 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^99]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^100]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975 (AS 1975 1220; BBl 1973 1348).
+[^101]: SR 311.0
+[^102]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^103]: SR 311.0
+[^104]: SR 817.0
+[^105]: Amended by Annex No II 4 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 (AS 2017 249; BBl 2011 5571).
+[^106]: SR 631.0
+[^107]: [AS 2000 1347, 2001 3294 No II 4, 2004 5387, 2006 23534705 No II 45, 2007 1469 Annex 4 No 24 6657 Annex No 9. AS 2009 6743 Art. 163]. See now: the Value Added Tax Ordinance of 27 Nov. 2009 (SR 641.201).
+[^108]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 1451; BBl 2011 8195 8221). Amended by Annex No II 3 of the Fixed Penalties Act of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^109]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^110]: SR 313.0
+[^111]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^112]: SR 313.0
+[^113]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 1451; BBl 2011 8195 8221). Repealed by Annex No II 3 of the Fixed Penalties Act of 18 March 2016, with effect from 1 Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^114]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^115]: The name of the committee was amended on 1 Feb. 2019 in application of Art. 20 para. 2 of the Publications Act of 7 Oct. 2015 (SR 170.512.1).
+[^116]: SR 360
+[^117]: Amended by Annex No II 5 of the Postal Services Act of 17 Dec. 2010, in force since 1 Oct. 2012 (AS 2012 4993; BBl 2009 5181).
+[^118]: SR 312.0
+[^119]: SR 360
+[^120]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^121]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^122]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^123]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^124]: [BS 4 434]
+[^125]: FCD of 4 March 1952..
