@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207897/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 310.11
 
 Finanzhaushaltsverordnung (Vo FHG)
-Vom 14. November 2017 (Stand 1. August 2021)
+Vom 14. November 2017 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -525,6 +525,13 @@ Ausgaben für Leasing und vergleichbare Finanzierungsarten
 1
 Ausgaben für Leasing mit Kaufabsicht (Finanzierungsleasing) sowie für vergleichbare Finanzierungsarten gelten als einmalige Ausgaben, jene für Leasing
 ohne Kaufabsicht (operatives Leasing) als wiederkehrende.
+§ 32a * Massgeblicher Ausgabenbetrag (§ 36 Abs. 3 FHG)
+1
+Werden nach der Bewilligung einer Ausgabe Beiträge Dritter rechtskräftig, so
+dürfen diese nicht von der ursprünglich bewilligten Ausgabe abgezogen und für
+den Ausgleich allfälliger Mehrausgaben verwendet werden.
+2
+Von Abs. 1 ausgenommen sind Mehrausgaben, welche in direktem Zusammenhang zu den zusätzlich rechtskräftig gewordenen Beiträgen Dritter stehen.
 § 33
 Folgekosten (§ 36 Abs. 4 FHG)
 1
@@ -541,6 +548,15 @@ e.
 Rückbaukosten, soweit voraussehbar.
 2
 Die Folgekosten sind den zu erwartenden Erträgen gegenüberzustellen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+11
+
+310.11
+
 3.2 Ausgabenbewilligungen
 § 34
 Verfall (§ 37 Abs.1 FHG)
@@ -553,45 +569,34 @@ Antrag auf Ausgabenbewilligung (§ 38 Abs. 1 und 2 FHG)
 Der Antrag auf eine Ausgabenbewilligung an den Landrat oder an den Regierungsrat enthält:
 a.
 die Rechtsgrundlage der Ausgabe;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-11
-
-310.11
-
 b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-
 die rechtliche Qualifikation der Ausgabe (neu oder gebunden);
+c.
 das Profit-Center, das Kontierungsobjekt und die Kontonummer;
+d.
 den massgeblichen Ausgabenbetrag gemäss § 36 FHG;
+e.
 die voraussichtlich jährlich anfallenden Beträge;
+f.
 die Einnahmen, sofern Beiträge Dritter feststehen oder erwartet werden;
+g.
 die Folgekosten;
+h.
 die Schätzung der Eigenleistungen;
+i.
 die Angabe der Übereinstimmung mit dem Stellenplan oder der Abweichung davon;
+j.
 die Angabe der Übereinstimmung mit dem Aufgaben- und Finanzplan
 oder der Abweichung davon;
+k.
 die Wirtschaftlichkeitsrechnung;
+*
+l.
 die Risiken;
-den Strategiebezug;
+m. den Strategiebezug;
+n.
 den vorgesehenen Zeitpunkt der Inbetriebnahme und die voraussichtliche
 Nutzungsdauer.
-
-j.
-k.
-l. *
-m.
-n.
-
 § 36
 Erhöhung der Ausgabenbewilligung (§ 39 Abs. 1 FHG)
 1
@@ -602,7 +607,17 @@ Teuerungsbedingte Mehrausgaben (§ 39 Abs. 3 FHG)
 1
 Für den Zeitraum zwischen der Berechnung der bewilligungspflichtigen Ausgabensumme und dem Eingehen der finanziellen Verpflichtung wird die Teuerung auf der Basis des Landesindexes der Konsumentenpreise, bei Bauvorhaben auf der Basis des Schweizerischen Baupreisindexes oder auf der Basis
 anderer relevanter Indices berechnet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+12
+
+310.11
+
 2
+
 Für den Zeitraum zwischen dem Eingehen der finanziellen Verpflichtung und
 der Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu
 deren Übernahme sich der Kanton vertraglich verpflichtet hat.
@@ -617,16 +632,7 @@ Die Direktionen und die Landeskanzlei sind zuständig für die Bewilligung:
 a.
 von einmaligen, neuen und gebundenen Ausgaben
 bis CHF 300‘000.–;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-12
-
-310.11
-
 b.
-
 von einmaligen, neuen und gebundenen Ausgaben für
 hoch- oder tiefbaubezogene Konzepte, Vorstudien,
 Projektierungen oder Realisierungen
@@ -652,25 +658,16 @@ c.
 für den eidgenössischen Finanzausgleich,
 d.
 für die Beiträge an die Landeskirchen,
-e. * für die Weiterleitung der Kirchensteuern der juristischen Personen an die
-Landeskirchen,
-f. * aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen,
-g. * an die Gemeinden für die Vergütung für die Einschätzung der Unselbständigerwerbenen,
 *
-h.
-an die Gemeinden für ihren Anteil an den Gebühren, die infolge gewährter Fristerstreckung für die Einreichung der Steuererklärung erhoben werden,
-i. * für die von der Konferenz der Kantonalen Finanzdirektoren und Finanzdirektorinnen (FDK) beschlossenen Kostenbeiträge zur Finanzierung der
-Projekte der Schweizerischen Steuerkonferenz (SSK),
-j. * für den Anteil der Einwohnergemeinden an der direkten Bundessteuer,
-k. * für den Anteil der Landeskirchen an der direkten Bundessteuer.
-2
-Die Volkswirtschafts- und Gesundheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für die Bewilligung der gebundenen Ausgaben für:
-a.
-die Investitionsbeiträge für Alters- und Pflegeheime,
-b.
-die stationären Aufenthalte in Spitälern und Kliniken,
-c. * den Kantonsbeitrag an das SECO für Arbeitsvermittlung und arbeitsmarktliche Massnahmen,
-d. * die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
+e.
+für die Weiterleitung der Kirchensteuern der juristischen Personen an die
+Landeskirchen,
+*
+f.
+aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen,
+g. * an die Gemeinden für die Vergütung für die Einschätzung der Unselbständigerwerbenen,
+h. * an die Gemeinden für ihren Anteil an den Gebühren, die infolge gewährter Fristerstreckung für die Einreichung der Steuererklärung erhoben werden,
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -679,8 +676,28 @@ GS 2017.064
 
 310.11
 
-e. *
+i. *
 
+für die von der Konferenz der Kantonalen Finanzdirektoren und Finanzdirektorinnen (FDK) beschlossenen Kostenbeiträge zur Finanzierung der
+Projekte der Schweizerischen Steuerkonferenz (SSK),
+*
+j.
+für den Anteil der Einwohnergemeinden an der direkten Bundessteuer,
+k. * für den Anteil der Landeskirchen an der direkten Bundessteuer.
+2
+Die Volkswirtschafts- und Gesundheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für die Bewilligung der gebundenen Ausgaben für:
+a.
+die Investitionsbeiträge für Alters- und Pflegeheime,
+b.
+die stationären Aufenthalte in Spitälern und Kliniken,
+*
+c.
+den Kantonsbeitrag an das SECO für Arbeitsvermittlung und arbeitsmarktliche Massnahmen,
+*
+d.
+die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
+*
+e.
 die Förderbeiträge an Organisationen des gemeinnützigen Wohnungsbaus (SGS 842.15).
 3
 Die Bau- und Umweltschutzdirektion ist unabhängig von der Ausgabenhöhe
@@ -691,9 +708,7 @@ b.
 die Beiträge für die Verbundabonnemente,
 c.
 die FABI-Pauschale,
-*
-d.
-die Abgeltung der grenzüberschreitenden öV-Kosten,
+d. * die Abgeltung der grenzüberschreitenden öV-Kosten,
 e. * die Rückerstattungen an Gemeinden aufgrund von Entschädigungen von
 Planungsnachteilen gemäss Gesetz über die Abgeltung von Planungsmehrwerten.
 4
@@ -709,31 +724,13 @@ a.
 die interkantonalen Schulabkommen,
 b.
 die Lehrmittel,
-*
-c.
-das Schul- und Büromaterial, das durch den Stab Rechnungswesen,
+c. * das Schul- und Büromaterial, das durch den Stab Rechnungswesen,
 Einkauf und Logistik des Generalsekretariats der Bildungs-, Kultur- und
 Sportdirektion eingekauft wird;
 d.
 die schulischen Aufgaben- und Leistungschecks;
-*
-e.
-die Kulturvertragspauschale,
+e. * die Kulturvertragspauschale,
 f. * die bedarfsabhängigen Leistungen der Behinderten- und Jugendhilfe,
-g. * die bedarfsabhängigen Leistungen der Speziellen Förderung an einer Privatschule, der integrativen oder separativen Sonderschulung und der
-heilpädagogischen Früherziehung gemäss der Verordnung über die
-Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung vom xx.yy.zzzz1).
-§ 40
-Verwaltungsinterne Ausgabenbewilligungen (§ 38 Abs. 3 FHG)
-1
-Die verwaltungsinternen Ausgabenbewilligungen bedürfen der Schriftlichkeit.
-Vorbehalten bleibt § 41.
-2
-Verträge, die von derjenigen Person unterzeichnet oder mitunterzeichnet
-sind, die für die Ausgabenbewilligung zuständig ist, gelten als Ausgabenbewilligungen. *
-
-1) SGS 640.71
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -742,6 +739,20 @@ GS 2017.064
 
 310.11
 
+g. *
+
+die bedarfsabhängigen Leistungen der Speziellen Förderung an einer Privatschule, der integrativen oder separativen Sonderschulung und der
+heilpädagogischen Früherziehung gemäss der Verordnung über die
+Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung vom 22. Juni 20211).
+
+§ 40
+Verwaltungsinterne Ausgabenbewilligungen (§ 38 Abs. 3 FHG)
+1
+Die verwaltungsinternen Ausgabenbewilligungen bedürfen der Schriftlichkeit.
+Vorbehalten bleibt § 41.
+2
+Verträge, die von derjenigen Person unterzeichnet oder mitunterzeichnet
+sind, die für die Ausgabenbewilligung zuständig ist, gelten als Ausgabenbewilligungen. *
 § 41
 Zahlungsanweisung (§ 37 Abs. 1 FHG)
 1
@@ -770,6 +781,17 @@ l. * Ausgaben für die Bewältigung von akut drohenden oder eingetretenen Ereign
 oder die Schäden an der Umwelt bewirken.
 2
 Sie erfolgt bei Gebühren und Zinsen für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten in den zugrundeliegenden Verträgen inklusive deren allgemeiner Geschäftsbedingungen.
+
+1) SGS 640.71
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+15
+
+310.11
+
 § 42
 Hoch- und Tiefbauten (§ 37 Abs. 1 FHG)
 1
@@ -786,16 +808,7 @@ FHG) *
 1
 Die Bau- und Umweltschutzdirektion entscheidet bei erteilten Rahmenausgabenbewilligungen für den Unterhalt von Bauwerken über die Aufteilung der
 Ausgabenbewilligung in einzelne Teile.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-15
-
-310.11
-
 2
-
 Die Landeskanzlei entscheidet bei erteilten Rahmenausgabenbewilligungen
 für die Beteiligung des Kantons an der Neuen Regionalpolitik des Bundes und
 an der Europäischen territorialen Zusammenarbeit (Interreg) über die Aufteilung der Ausgabenbewilligung in einzelne Teile bis maximal CHF 300'000.–. *
@@ -812,7 +825,9 @@ Die Abrechnungen über die vom Regierungsrat bewilligten einmaligen Ausgaben sin
 Keiner Abrechnung bedürfen:
 a.
 bewilligte wiederkehrende Ausgaben,
-b. * bewilligte gebundene Ausgaben,
+*
+b.
+bewilligte gebundene Ausgaben,
 c. * Umwandlungen von Finanz- in Verwaltungsvermögen.
 § 45
 Abrechnungen, Inhalt (§ 41 Abs. 2-4 FHG)
@@ -826,26 +841,6 @@ c.
 Abweichungen gegenüber der Ausgabenbewilligung und dem Vorhaben,
 d.
 teuerungsbedingte Mehrausgaben,
-e.
-Beurteilung der Wirtschaftlichkeit im Vergleich zur Wirtschaftlichkeitsrechnung bei der Ausgabenbewilligung,
-f.
-Angabe der eingegangenen Beiträge Dritter,
-g.
-Realisierungsdauer des Vorhabens und Zeitpunkt der Fertigstellung desselben,
-h.
-Schlussrechnung des Vorhabens (finanzieller Erfüllungsgrad),
-i.
-Realisierungserfolg des Vorhabens (materieller Erfüllungsgrad),
-j.
-Kontaktperson.
-§ 46
-
-Abrechnungen, Sammelvorlage und Sammelabrechnungen
-(§ 41 Abs. 3 und 4 FHG)
-1
-Die Bau- und Umweltschutzdirektion unterbreitet dem Regierungsrat einmal
-jährlich eine Sammelvorlage zuhanden des Landrats über die Abrechnung von
-Ausgaben, die vom Landrat oder vom Volk bewilligt worden sind.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -855,8 +850,29 @@ GS 2017.064
 
 310.11
 
-2
+e.
 
+Beurteilung der Wirtschaftlichkeit im Vergleich zur Wirtschaftlichkeitsrechnung bei der Ausgabenbewilligung,
+Angabe der eingegangenen Beiträge Dritter,
+Realisierungsdauer des Vorhabens und Zeitpunkt der Fertigstellung desselben,
+Schlussrechnung des Vorhabens (finanzieller Erfüllungsgrad),
+Realisierungserfolg des Vorhabens (materieller Erfüllungsgrad),
+Kontaktperson.
+
+f.
+g.
+h.
+i.
+j.
+§ 46
+
+Abrechnungen, Sammelvorlage und Sammelabrechnungen
+(§ 41 Abs. 3 und 4 FHG)
+1
+Die Bau- und Umweltschutzdirektion unterbreitet dem Regierungsrat einmal
+jährlich eine Sammelvorlage zuhanden des Landrats über die Abrechnung von
+Ausgaben, die vom Landrat oder vom Volk bewilligt worden sind.
+2
 Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. c–h FHG stellen der Bauund Umweltschutzdirektion die Angaben für die Sammelvorlage innert der von
 ihr gesetzten Frist zu.
 3
@@ -888,6 +904,14 @@ Vorschriften über die Abrechnung ihrer internen Ausgabenbewilligungen
 vorsehen.
 3
 Das Reglement ist in den Gesetzessammlungen zu publizieren.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+17
+
+310.11
+
 3.3 Wirtschaftlichkeitsrechnung
 § 49
 Definition und Inhalt (§ 8 Abs. 2 FHG)
@@ -903,16 +927,7 @@ anhand einer Gegenüberstellung von Kosten und Nutzen, letzterer, sofern möglic
 b.
 bei Investitionsvorhaben über CHF 5 Mio. anhand des Ergebnisses einer
 Nutzwertanalyse;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-17
-
-310.11
-
 c.
-
 bei Bauinvestitionen anhand einer zweckdienlichen Investitionsrechnung
 unter Einbezug der Lebenszykluskosten;
 d.
@@ -945,6 +960,14 @@ der entsprechenden Vorlage die Auswirkungen auf die Wirtschaftlichkeit aufzuzeig
 Nach Abschluss eines Vorhabens erfolgt eine Erfolgskontrolle. Das Ergebnis
 ist Bestandteil der Abrechnung der Ausgabenbewilligung.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+18
+
+310.11
+
 4 Rechnungslegung
 § 52
 Abweichungen (§ 44 FHG)
@@ -958,16 +981,7 @@ FHG)
 1
 Die Ausgaben für Studien und Konzepte für Hoch- und Tiefbauvorhaben, welche einem konkreten Projekt zugerechnet werden können, sowie für deren
 Projektierung und Realisierung werden in der Investitionsrechnung verbucht.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-18
-
-310.11
-
 2
-
 Ausgaben für Hoch- und Tiefbauvorhaben, die nicht realisiert werden, sind innerhalb eines Jahres über die Erfolgsrechnung abzuschreiben.
 § 54
 Finanzvermögen (§ 47 Abs. 2 FHG)
@@ -1000,6 +1014,15 @@ Die Stiftungen werden in der Regel mit deren Verwaltungskosten belastet. Sie
 werden in der Regel verzinst.
 4
 Die Verwaltungskosten umfassen den Personal- und Sachaufwand.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+19
+
+310.11
+
 § 57
 Bilanzierungsgrundsätze (§ 56 FHG)
 1
@@ -1014,15 +1037,6 @@ Wert CHF 300'000.– übersteigt.
 3
 Nicht aktiviert werden Mobilien, Fahrzeuge, Maschinen, Informatikhardware
 und -software sowie immaterielle Anlagen, auch wenn sie durch Finanzierungsleasing angeschafft worden sind. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-19
-
-310.11
-
 § 58
 Zahlungsverkehr (§ 64 Abs. 1 Bst. h FHG)
 1
@@ -1053,6 +1067,17 @@ Basellandschaftlichen Kantonalbank («Kantonalbank») für die Abwicklung des
 allgemeinen Zahlungsverkehrs zwischen ihr und dem Kanton («Zahlungsverkehrskonto»).
 2
 Der Kanton hat das Recht, das Zahlungsverkehrskonto zu belasten.
+
+1) SGS 310.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+20
+
+310.11
+
 § 62
 Zahlungen
 1
@@ -1067,19 +1092,7 @@ Der Kanton zeigt den Einwohnergemeinden einmalige sowie jährlich einmalige Bela
 2
 Er zeigt die übrigen wiederkehrenden Belastungen den betroffenen
 Einwohnergemeinden nachvollziehbar dargestellt an.
-
-1) SGS 310.12
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-20
-
-310.11
-
 3
-
 Er übermittelt den Einwohnergemeinden sowie der Kantonalbank zu Beginn
 des Jahres einen Überblick über die geplanten Zeitpunkte und die ungefähren
 Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
@@ -1112,6 +1125,15 @@ Führung eines Mahnwesens.
 2
 Die Verwaltungseinheit, die die Verfügungen vorbereitet, ist für die Einhaltung
 der Grundsätze gemäss Abs. 1 verantwortlich.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+21
+
 § 66
 Grundsätze für die Abgabe von Baurechten
 1
@@ -1130,16 +1152,7 @@ Wohnungsbau)
 Der Baurechtszinsbetrag ist auf der Basis von 80 % des marktüblichen Verkehrswertes des unbebauten Landes festzulegen.
 3
 Der Baurechtszins richtet sich nach den marktüblichen Bedingungen, er entspricht jedoch mindestens dem Satz für die 1. Hypothek der Basellandschaftlichen Kantonalbank für die entsprechende Nutzung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-21
-
-310.11
-
 4
-
 Die Bedingungen für das Baurecht sind alle 5 Jahre zu überprüfen und allenfalls anzupassen.
 5
 Für den Heimfall gilt:
@@ -1170,19 +1183,39 @@ Tierseuchenkasse gemäss Landwirtschaftsgesetz Basel-Landschaft (LG
 BL) vom 8. Januar 19988);
 h.
 Schutzplatzfonds gemäss Verordnung vom 24. August 2004 9) zum Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton BaselLandschaft;
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+LRB Nr. 1049
+LRB Nr. 1300
+LRB Nr. 1981
+LRB Nr. 2541
+SGS 842
+SGS 501; heute: Gesetz zur Förderung der Standortqualität (Standortförderungsgesetz).
+SGS 530
+SGS 510
+SGS 731.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+22
+
+310.11
+
 i.
+
 Gasttaxe gemäss Gesetz vom 29. November 2012 10) über die Erhebung
 einer Gasttaxe (Gasttaxengesetz).
 
-1) LRB Nr. 1049
-2) LRB Nr. 1300
-3) LRB Nr. 1981
-4) LRB Nr. 2541
-5) SGS 842
-6) SGS 501; heute: Gesetz zur Förderung der Standortqualität (Standortförderungsgesetz).
-7) SGS 530
-8) SGS 510
-9) SGS 731.11
 10) SGS 548
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1191,7 +1224,7 @@ GS 2017.064
 
 310.11
 
-22
+23
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1590,7 +1623,7 @@ GS 2017.064
 
 310.11
 
-23
+24
 Beschluss
 
 Inkraft seit
@@ -1931,13 +1964,33 @@ geändert
 
 GS 2021.058
 
+23.11.2021
+
+01.01.2022
+
+§ 32a
+
+eingefügt
+
+GS 2021.101
+
+23.11.2021
+
+01.01.2022
+
+Anhang I
+
+Inhalt geändert
+
+GS 2021.101
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
 310.11
 
-24
+25
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2140,6 +2193,16 @@ geändert
 
 GS 2018.084
 
+§ 32a
+
+23.11.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.101
+
 § 35 Abs. 1, lit. l.
 
 18.12.2018
@@ -2320,23 +2383,13 @@ geändert
 
 GS 2018.084
 
-§ 39 Abs. 4, lit. c.
-
-18.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.084
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
 310.11
 
-25
+26
 Element
 
 Beschluss
@@ -2346,6 +2399,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 39 Abs. 4, lit. c.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.084
 
 § 39 Abs. 5, lit. c.
 
@@ -2607,6 +2670,16 @@ Inhalt geändert
 
 GS 2020.103
 
+Anhang I
+
+23.11.2021
+
+01.01.2022
+
+Inhalt geändert
+
+GS 2021.101
+
 Anhang II
 
 03.12.2019
@@ -2681,113 +2754,77 @@ GS 2020.103
 
 GS 2017.064
 
-Anhang I:
+SGS 310.11 – Anhang 1
 
-Kleinere Organisationseinheiten und Spezialfinanzierungen (§ 14)
-
-Finanz- und Kirchendirektion:
-a.
-Generalsekretariat:
-1.
-Gleichstellung für Frauen und Männer Kanton Basel-Landschaft
-b.
-Finanzverwaltung
-1.
-Fonds für regionale Infrastrukturvorhaben (neurechtlich: Spezialfinanzierung)
-c.
-Steuerverwaltung:
-1.
-Kantonale Steuern
+Anhang I: Kleinere Organisationseinheiten und Spezialfinanzierungen (§ 14)
 1
 
-Volkswirtschafts- und Gesundheitsdirektion:
-a.
-Amt für Industrie, Gewerbe und Arbeit:
-1.
-Fonds zur Förderung des Wohnungsbaues (neurechtlich: Spezialfinanzierung)
-2.
-Abteilung öffentliche Arbeitslosenkasse
-3.
-Arbeitsvermittlung, Logistik arbeitsmarktliche Massnahmen, Amtsstelle AVIG
-4.
-Gasttaxe (neurechtlich: Spezialfinanzierung)
-b.
-Amt für Wald beider Basel:
-1.
-Fischhegefonds (neurechtlich: Spezialfinanzierung)
-c.
-Amt für Lebensmittelsicherheit und Veterinärwesen:
-1.
-Tierseuchenkasse (neurechtlich: Spezialfinanzierung)
+Finanz- und Kirchendirektion:
+a. Generalsekretariat:
+1. Gleichstellung für Frauen und Männer Kanton Basel-Landschaft
+b. Finanzverwaltung
+1. Fonds für regionale Infrastrukturvorhaben (neurechtlich: Spezialfinanzierung)
+c. Steuerverwaltung:
+1. Kantonale Steuern
+
 2
 
-Bau- und Umweltschutzdirektion:
-a.
-Generalsekretariat
-b.
-Tiefbauamt:
-1.
-Strassen, Wasserbau, Öffentlicher Verkehr
-2.
-Fahrzeugwesen
-c.
-Hochbauamt:
-1.
-Schulhausfonds (neurechtlich: Spezialfinanzierung)
-2.
-Fonds Campus FHNW (neurechtlich: Spezialfinanzierung)
-d.
-Amt für Raumplanung:
-1.
-Kantonale Denkmalpflege
-2.
-Spezialfinanzierung Planungsmehrwertabgabe
-3.
-Abteilung öffentlicher Verkehr
-e.
-Amt für Umweltschutz und Energie:
-1.
-Spezialfinanzierung Wasser
+Volkswirtschafts- und Gesundheitsdirektion:
+a. Amt für Industrie, Gewerbe und Arbeit:
+1. Fonds zur Förderung des Wohnungsbaues (neurechtlich: Spezialfinanzierung)
+2. Abteilung öffentliche Arbeitslosenkasse
+3. Arbeitsvermittlung, Logistik arbeitsmarktliche Massnahmen, Amtsstelle AVIG
+4. Gasttaxe (neurechtlich: Spezialfinanzierung)
+b. Amt für Wald beider Basel:
+1. Fischhegefonds (neurechtlich: Spezialfinanzierung)
+c. Amt für Lebensmittelsicherheit und Veterinärwesen:
+1. Tierseuchenkasse (neurechtlich: Spezialfinanzierung)
+
 3
 
-Sicherheitsdirektion:
-a.
-Amt für Militär und Bevölkerungsschutz
-1.
-Schutzplatzfonds (neurechtlich: Spezialfinanzierung)
+Bau- und Umweltschutzdirektion:
+a. Generalsekretariat
+b. Tiefbauamt:
+1. Strassen, Wasserbau, Öffentlicher Verkehr
+2. Fahrzeugwesen
+c. Hochbauamt:
+1. Schulhausfonds (neurechtlich: Spezialfinanzierung)
+2. Fonds Campus FHNW (neurechtlich: Spezialfinanzierung)
+
+1/2
+
+SGS 310.11 – Anhang 1
+
+d. Amt für Raumplanung:
+1. Kantonale Denkmalpflege
+2. Spezialfinanzierung Planungsmehrwertabgabe
+3. Abteilung öffentlicher Verkehr
+e. Amt für Umweltschutz und Energie:
+1. Spezialfinanzierung Wasser
 4
 
-Bildungs-, Kultur- und Sportdirektion:
-a.
-Generalsekretariat:
-1.
-Schulabkommen
-2.
-Projekte im Schulsektor
-3.
-Lehrmittel und Büromaterial
-b.
-BMH Berufsbildung, Mittelschulen und Hochschulen
-1.
-Berufsbildung, Mittelschulen und Hochschulen
-2.
-Hochschulen
-3.
-Gymnasien
-4.
-Berufsfachschulen
+Sicherheitsdirektion:
+a. Amt für Militär und Bevölkerungsschutz
+1. Schutzplatzfonds (neurechtlich: Spezialfinanzierung)
+
 5
 
-2
-c.
+Bildungs-, Kultur- und Sportdirektion:
+a. Generalsekretariat:
+1. Schulabkommen
+2. Projekte im Schulsektor
+3. Einkauf und Logistik
+b. BMH Berufsbildung, Mittelschulen und Hochschulen
+1. Berufsbildung, Mittelschulen und Hochschulen
+2. Hochschulen
+3. Gymnasien
+4. Berufsfachschulen
+c. Amt für Volksschulen:
+1. Kindergärten, Primar- und Musikschulen
+2. Sekundarschulen
+3. Sonderschulung
 
-Amt für Volksschulen:
-1.
-Kindergärten, Primar- und Musikschulen
-2.
-Sekundarschulen
-3.
-Sonderschulung
+2/2
 
 Anhang II: Fonds (§ 8 Abs. 1, § 29 Abs. 1)
 Finanz- und Kirchendirektion:
