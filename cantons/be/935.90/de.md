@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.90"
 title: "Gesetz über das Prostitutionsgewerbe"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200879/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23793"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über das Prostitutionsgewerbe (PGG)
-vom 07.06.2012 (Stand 01.04.2021)
+vom 07.06.2012 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 37 der Kantonsverfassung1),
@@ -23,8 +23,7 @@ auf Antrag des Regierungsrates
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Dieses Gesetz soll
 a
@@ -37,12 +36,10 @@ Prostitutionsgewerbe der Gesetzgebung entsprechen,
 sicherstellen, dass präventive, soziale und gesundheitsfördernde Massnahmen umgesetzt werden,
 die Bevölkerung vor mit der Prostitution einhergehenden stören- den Begleiterscheinungen schützen.
 
-Art. 2
-Prostitution
+Art. 2 Prostitution
 1
 Unter Prostitution ist die Tätigkeit einer Person zu verstehen, die Handlungen
-sexueller Art für eine bestimmte oder unbestimmte Anzahl von Personen gegen
-Entgelt erbringt.
+sexueller Art für eine bestimmte oder unbestimmte Anzahl von Personen gegen Entgelt erbringt.
 2
 
 Die Vornahme von sexuellen Handlungen gegen Entgelt ist zulässig. Die Forderung auf Leistung der Handlung kann nicht abgetreten werden, wohl aber die
@@ -62,13 +59,11 @@ BSG 101.1
 2
 
 2 Strassenprostitution
-Art. 3
-Begriff
+Art. 3 Begriff
 1
 Als Strassenprostitution gilt die Form der Prostitution, bei der sich eine Person auf öffentlichem Grund oder an Orten, die der Öffentlichkeit zugänglich
 sind oder die von dieser eingesehen werden können, mit der Absicht der Ausübung der Prostitution aufhält.
-Art. 4
-Einschränkungen
+Art. 4 Einschränkungen
 1
 Die Ausübung der Strassenprostitution ist verboten
 a
@@ -80,8 +75,8 @@ c
 in der unmittelbaren Umgebung von religiösen Stätten, Friedhöfen, Kindertagesstätten, Schulen, Spitälern und Heimen.
 2
 Die Gemeinden können die Ausübung der Strassenprostitution an weiteren
-Orten und zu Zeiten verbieten, wo sie die öffentliche Ruhe und Ordnung stören,
-den Verkehr behindern, andere Störungen verursachen oder den Anstand verletzen kann.
+Orten und zu Zeiten verbieten, wo sie die öffentliche Ruhe und Ordnung stören, den Verkehr behindern, andere Störungen verursachen oder den Anstand
+verletzen kann.
 3
 
 Sie können an einzelnen, genau bezeichneten Orten Ausnahmen vom Verbot
@@ -89,8 +84,7 @@ gemäss Absatz 1 vorsehen.
 
 3 Zurverfügungstellen von Räumlichkeiten und Vermitteln von
 Kontakten
-Art. 5
-Bewilligungspflichtige Tätigkeiten
+Art. 5 Bewilligungspflichtige Tätigkeiten
 1
 Eine Bewilligung braucht, wer
 a
@@ -101,9 +95,9 @@ b
 zwischen der die Prostitution ausübenden Person und potentiellen Kunden Kontakte vermittelt.
 2
 Die Bestimmungen des Gastgewerbegesetzes vom 11. November 1993
-(GGG)1) bleiben vorbehalten.
+(GGG)2) bleiben vorbehalten.
 
-1)
+2)
 
 BSG 935.11
 
@@ -111,8 +105,7 @@ BSG 935.11
 
 935.90
 
-Art. 6
-Ausnahmen von der Bewilligungspflicht
+Art. 6 Ausnahmen von der Bewilligungspflicht
 1
 Im Fall von Artikel 5 Absatz 1 Buchstabe a ist keine Bewilligung erforderlich,
 wenn die Vermieterin oder der Vermieter nicht mehr als eine für die Ausübung
@@ -122,12 +115,10 @@ Mietvertrag lautet.
 
 Der Regierungsrat kann durch Verordnung weitere Ausnahmen vorsehen.
 
-Art. 7
-Bewilligung
+Art. 7 Bewilligung
 1
 Die Bewilligung wird für eine bestimmte Tätigkeit, einen bestimmten Ort und
-bestimmte Räumlichkeiten ausgestellt. Sie kann mit Auflagen und Bedingungen
-verbunden werden.
+bestimmte Räumlichkeiten ausgestellt. Sie kann mit Auflagen und Bedingungen verbunden werden.
 2
 
 Sie ist persönlich und nicht übertragbar.
@@ -135,8 +126,7 @@ Sie ist persönlich und nicht übertragbar.
 3
 
 Juristische Personen, die eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausüben wollen, haben eine natürliche Person als verantwortlich zu bezeichnen.
-Art. 8
-Voraussetzungen für die Bewilligungserteilung
+Art. 8 Voraussetzungen für die Bewilligungserteilung
 1
 Die Bewilligung wird einer Person erteilt, wenn
 a
@@ -153,15 +143,14 @@ Ausübung der Tätigkeit bieten.
 2
 Die Voraussetzung nach Absatz 1 Buchstabe d erfüllt insbesondere nicht, wer
 wegen eines Verbrechens gegen die Freiheit oder die sexuelle Integrität
-(Schweizerisches Strafgesetzbuch [StGB1)] 2. Buch, 4. und 5. Titel) verurteilt
+(Schweizerisches Strafgesetzbuch [StGB3)] 2. Buch, 4. und 5. Titel) verurteilt
 wurde oder sonst in schwerwiegender Weise gegen die öffentliche Sicherheit
 und Ordnung in der Schweiz oder im Ausland verstossen hat oder diese gefährdet.
-Art. 9
-Dauer
+Art. 9 Dauer
 1
 Die Bewilligung wird für eine Dauer von fünf Jahren erteilt. Sie kann auf Gesuch hin erneuert werden.
 
-1)
+3)
 
 SR 311.0
 
@@ -176,9 +165,7 @@ Die Gültigkeitsdauer der Bewilligung kann beschränkt werden, wenn besondere Um
 
 Die Bewilligung erlischt vorzeitig mit der Aufgabe der Tätigkeit gemäss Artikel
 5 Absatz 1 oder mit dem Entzug der Bewilligung.
-Art. 10
-
-Pflichten der Bewilligungsinhaberin oder des Bewilligungsinhabers
+Art. 10 Pflichten der Bewilligungsinhaberin oder des Bewilligungsinhabers
 1. Registerführung
 1
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber führt und aktualisiert
@@ -191,8 +178,7 @@ Prostitution ausübt, Auskunft zu geben.
 
 Die im Register aufgeführten Daten müssen nach Beendigung der Tätigkeit
 zwei Jahre lang aufbewahrt werden. Anschliessend sind sie zu vernichten.
-Art. 11
-2. Weitere Pflichten
+Art. 11 2. Weitere Pflichten
 1
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber hat im Rahmen ihrer
 oder seiner Tätigkeit gemäss Artikel 5 Absatz 1
@@ -202,10 +188,10 @@ b
 c
 d
 e
-f
+f*
 
 g
-1)
+4)
 
 sicherzustellen, dass die Bedingungen für die Ausübung der Prostitution
 nicht den Vorschriften des Schweizerischen Strafgesetzbuchs widersprechen, insbesondere, dass alle Personen, welche die Prostitution ausüben,
@@ -215,11 +201,12 @@ sicherzustellen, dass die Räumlichkeiten den in der Gesetzgebung vorgesehenen A
 sicherzustellen, dass Personen, die die Prostitution ausüben, ausländerrechtlich dazu berechtigt sind,
 jeder übermässigen Beeinträchtigung der öffentlichen Ruhe und Ordnung
 vorzubeugen,
-sicherzustellen, dass die Leistungserbringer gemäss Artikel 58 Absatz 2
-des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1), die Aufgaben nach Artikel 71 Buchstabe e SHG ausführen, jederzeit Zutritt zu den Räumlichkeiten haben, die für die Ausübung
-der Prostitution bestimmt sind oder damit im Zusammenhang stehen,
+sicherzustellen, dass die Leistungserbringer gemäss dem Gesetz vom 9.
+März 2021 über die sozialen Leistungsangebote (SLG)4), die Aufgaben
+nach Artikel 72 Absatz 1 Buchstabe c SLG ausführen, jederzeit Zutritt zu
+den Räumlichkeiten haben, die für die Ausübung der Prostitution bestimmt sind oder damit im Zusammenhang stehen,
 sicherzustellen, dass die zuständigen Behörden gemäss Artikel 18 jederzeit Kontrollen gemäss Artikel 12 Absatz 1 durchführen können,
-BSG 860.1
+BSG 860.2
 
 5
 
@@ -240,8 +227,7 @@ i
 
 k
 
-Art. 12
-Kontrollen
+Art. 12 Kontrollen
 1
 Die zuständigen Behörden gemäss Artikel 18 können, soweit es zur Erfüllung
 ihrer jeweiligen Aufgaben notwendig ist, jederzeit
@@ -256,8 +242,7 @@ die Register nach Artikel 10 Absatz 1 einsehen.
 2
 Die Kontrollen sind unter den zuständigen Behörden soweit wie möglich zu
 koordinieren.
-Art. 13
-Entzug
+Art. 13 Entzug
 1
 Die Bewilligung wird entzogen, wenn
 a
@@ -279,8 +264,7 @@ Die Frist beginnt an dem Tag zu laufen, an dem der Entzug vollstreckbar ist.
 
 6
 
-Art. 14
-Vorsorgliche Massnahme
+Art. 14 Vorsorgliche Massnahme
 1
 Die zuständigen Stellen der Gemeinden und die Kantonspolizei können die
 Ausübung der Tätigkeiten nach Artikel 5 Absatz 1 Buchstaben a und b vorsorglich unterbinden, wenn Gefahr in Verzug ist oder Ruhe und Ordnung schwerwiegend gestört sind.
@@ -291,9 +275,9 @@ Die Bewilligungsbehörde ist umgehend zu benachrichtigen.
 3
 
 Sie hebt die Anordnung auf oder erlässt eine Verfügung gemäss Artikel 13.
-Die Aufhebung der Anordnung kann mit Auflagen und Bedingungen gemäss Artikel 7 Absatz 1 verbunden werden.
-Art. 15
-Gebühren
+Die Aufhebung der Anordnung kann mit Auflagen und Bedingungen gemäss
+Artikel 7 Absatz 1 verbunden werden.
+Art. 15 Gebühren
 1
 Die Bewilligungsbehörde erhebt eine Gebühr für die Erteilung, die Verweigerung oder den Entzug der Bewilligung sowie für die Verwarnung.
 2
@@ -304,24 +288,22 @@ nach diesem Gesetz erheben. Für Kontrollen gemäss Artikel 12 Absatz 1 sind
 nur jährliche Pauschalgebühren zulässig.
 
 4 Prävention und Information
-Art. 16
-Bereitstellung von Angeboten
+Art. 16 Bereitstellung von Angeboten
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion stellt Angebote zur Prävention und zur gesundheitlichen und sozialen Betreuung für Personen bereit,
 die im Kanton die Prostitution ausüben. *
 2
 
-Im Übrigen gelten die Bestimmungen des SHG.
+Im Übrigen gelten die Bestimmungen des SLG. *
 
-Art. 17
-Information der Personen, welche die Prostitution ausüben
+Art. 17 Information der Personen, welche die Prostitution ausüben
 1
-Die zuständigen Behörden und Leistungserbringer gemäss Artikel 58 Absatz
-2 SHG sorgen dafür, dass die Personen, welche die Prostitution ausüben, ausreichend über ihre Rechte und Pflichten informiert werden.
+Die zuständigen Behörden und Leistungserbringer gemäss SLG sorgen dafür,
+dass die Personen, welche die Prostitution ausüben, ausreichend über ihre
+Rechte und Pflichten informiert werden. *
 
 5 Zuständigkeiten, Zusammenarbeit und Datenschutz
-Art. 18
-Zuständigkeiten
+Art. 18 Zuständigkeiten
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist Bewilligungsbehörde gemäss diesem Gesetz.
 
@@ -335,18 +317,15 @@ Bewilligungsgesuche sind bei der zuständigen Stelle der Standortgemeinde
 einzureichen; diese prüft und leitet sie mit ihrer Stellungnahme an die Bewilligungsbehörde weiter.
 3
 
-Die Gemeinden überwachen die Einhaltung dieses Gesetzes. Sie be-zeichnen eine für die Erfüllung der Aufgaben nach diesem Gesetz zustän-dige Stelle. Vorbehalten bleibt die Zuständigkeit der Kantonspolizei nach den Bestimmungen des Polizeigesetzes vom 8. Juni 1997 (PolG) 1).
+Die Gemeinden überwachen die Einhaltung dieses Gesetzes. Sie be-zeichnen eine für die Erfüllung der Aufgaben nach diesem Gesetz zustän-dige Stelle. Vorbehalten bleibt die Zuständigkeit der Kantonspolizei nach den Bestimmungen des Polizeigesetzes vom 8. Juni 1997 (PolG)5).
 4
 
 Die Migrationsbehörden können für bestimmte Aufgaben beigezogen werden.
 Sie und die Kantonspolizei können eigenständig Kontrollen gemäss Artikel 12
 durchführen.
-Art. 19
-Zusammenarbeit
+Art. 19 Zusammenarbeit
 1
-Die zuständigen Behörden und Leistungserbringer gemäss Artikel 58 Absatz
-2 SHG arbeiten zusammen, um eine einheitliche Umsetzung dieses Gesetzes
-zu gewährleisten.
+Die zuständigen Behörden und Leistungserbringer gemäss SLG arbeiten zusammen, um eine einheitliche Umsetzung dieses Gesetzes zu gewährleisten. *
 2
 
 Der Regierungsrat kann zu diesem Zweck eine Kommission als beratendes
@@ -354,24 +333,22 @@ Fachorgan des Kantons und der Gemeinden einsetzen, der Aufgaben im Bereich der E
 3
 
 Er regelt die Zusammensetzung und Arbeitsweise der Kommission durch Verordnung.
-Art. 20
-
-Weitergabe von Informationen
+Art. 20 Weitergabe von Informationen
 1. Durch Leistungserbringer
 1
-Leistungserbringer gemäss Artikel 58 Absatz 2 SHG, die Aufgaben nach Artikel 71 Buchstabe e SHG ausführen, dürfen Daten bekannt geben, soweit das
-SHG dies vorsieht.
+Leistungserbringer gemäss SLG, die Aufgaben nach Artikel 72 Absatz 1
+Buchstabe c SLG ausführen, dürfen Daten bekannt geben, soweit das SLG
+dies vorsieht. *
 2
 
 Die Befreiung der Leistungserbringer von der Anzeigepflicht an die Staatsanwaltschaft gemäss Artikel 48 Absatz 1 des Einführungsgesetzes vom 11. Juni
-2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)2) richtet sich sinngemäss nach dem SHG.
+2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)6) richtet sich sinngemäss nach dem SLG. *
 3
 
-Die Leistungserbringer sind zur Anzeige berechtigt, wenn sie im Zusammenhang mit ihrer Tätigkeit Wahrnehmungen machen, die den Verdacht auf
-eine Widerhandlung gegen Artikel 27 Absatz 2 begründen.
+Die Leistungserbringer sind zur Anzeige berechtigt, wenn sie im Zusammenhang mit ihrer Tätigkeit Wahrnehmungen machen, die den Verdacht auf eine Widerhandlung gegen Artikel 27 Absatz 2 begründen.
 
-1)
-2)
+5)
+6)
 
 BSG 551.1
 BSG 271.1
@@ -380,8 +357,7 @@ BSG 271.1
 
 8
 
-Art. 21
-2. Durch übrige Behörden
+Art. 21 2. Durch übrige Behörden
 1
 Die Bekanntgabe von Personendaten durch die übrigen für den Vollzug dieses Gesetzes zuständigen Behörden richten sich nach der Gesetzgebung über
 den Datenschutz.
@@ -394,12 +370,9 @@ untereinander im Einzelfall zum Vollzug dieses Gesetzes bearbeitete Personendate
 Sie dürfen zudem von sich aus im Einzelfall Personendaten einschliesslich
 besonders schützenswerter Personendaten über Bewilligungsinhaberinnen und
 Bewilligungsinhaber sowie über Personen, welche die Prostitution ausüben, an
-Leistungserbringer gemäss Artikel 58 Absatz 2 SHG, die Aufgaben nach Artikel
-71 Buchstabe e SHG ausführen, bekannt geben, wenn die Daten für die Empfängerin oder den Empfänger zur Erfüllung ihrer oder seiner gesetzlichen Aufgabe zwingend erforderlich sind.
-Art. 22
-
-3. Betreffend Widerhandlungen gegen die Bestimmungen dieses
-Gesetzes
+Leistungserbringer gemäss SLG, die Aufgaben nach Artikel 72 Absatz 1 Buchstabe c SLG ausführen, bekannt geben, wenn die Daten für die Empfängerin
+oder den Empfänger zur Erfüllung ihrer oder seiner gesetzlichen Aufgabe zwingend erforderlich sind. *
+Art. 22 3. Betreffend Widerhandlungen gegen die Bestimmungen dieses Gesetzes
 1
 Die Behörden von Kanton und Gemeinden können der Bewilligungsbehörde
 unaufgefordert Informationen betreffend Widerhandlungen gegen die Bestimmungen dieses Gesetzes zukommen lassen.
@@ -411,21 +384,16 @@ Die Behörden gemäss Artikel 18 sind zur Datenbekanntgabe verpflichtet.
 
 Vorbehalten bleiben besondere gesetzliche Geheimhaltungspflichten.
 
-Art. 23
-Elektronisches Abrufverfahren
+Art. 23 Elektronisches Abrufverfahren
 1
 Die Bewilligungsbehörde kann die von ihr nach diesem Gesetz bearbeiteten
 Daten durch ein elektronisches Abrufverfahren den folgenden Stellen zugänglich machen:
 a
-b*
-c
-d
-
 der Kantonspolizei,
-der für den Bereich der Migration zuständigen Stelle der Sicherheitsdirektion,
+b * der für den Bereich der Migration zuständigen Stelle der Sicherheitsdirektion,
+c
 den zum Vollzug dieses Gesetzes zuständigen Stellen der Gemeinden,
-den Leistungserbringern gemäss Artikel 58 Absatz 2 SHG, die Aufgaben
-nach Artikel 71 Buchstabe e SHG ausführen.
+d * den Leistungserbringern gemäss SLG, die Aufgaben nach Artikel 72 Absatz 1 Buchstabe c SLG ausführen.
 
 9
 
@@ -445,8 +413,7 @@ Abrufverfahren zugänglich machen, wenn die Daten für die kantonale Steuerverwa
 4
 
 Besonders schützenswerte Personendaten dürfen im elektronischen Abrufverfahren nicht zugänglich gemacht werden.
-Art. 24
-Datenaufbewahrung und -vernichtung
+Art. 24 Datenaufbewahrung und -vernichtung
 1
 Nicht mehr benötigte Daten sind spätestens nach zehn Jahren zu vernichten.
 2
@@ -454,8 +421,7 @@ Nicht mehr benötigte Daten sind spätestens nach zehn Jahren zu vernichten.
 Besondere gesetzliche Aufbewahrungspflichten bleiben vorbehalten.
 
 6 Vollzug, Rechtspflege und Strafbestimmungen
-Art. 25
-Ausführungsbestimmungen
+Art. 25 Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 Ausführungsbestimmungen.
@@ -478,8 +444,7 @@ das elektronische Abrufverfahren,
 die Berechtigungen der einzelnen Stellen,
 die Informationssicherheit.
 
-Art. 26
-Rechtspflege
+Art. 26 Rechtspflege
 1
 Gegen Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter, die gestützt auf dieses Gesetz erlassen werden, kann bei der Sicherheitsdirektion Beschwerde geführt werden. *
 
@@ -494,10 +459,8 @@ aufschiebende Wirkung zu, sofern in der Verfügung nichts anderes angeordnet
 wird.
 3
 
-Für das Verfahren und den Rechtsschutz gelten im Übrigen die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG)1).
-Art. 27
-Strafbestimmungen
+Für das Verfahren und den Rechtsschutz gelten im Übrigen die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)7).
+Art. 27 Strafbestimmungen
 1
 Wer gegen die kantonalen oder kommunalen Bestimmungen zur Einschränkung der Ausübung der Strassenprostitution verstösst, wird nach Massgabe
 von Artikel 199 StGB mit Busse bestraft.
@@ -505,14 +468,14 @@ von Artikel 199 StGB mit Busse bestraft.
 
 Wer eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
 Besitz der erforderlichen Bewilligung zu sein, oder gegen die Pflichten nach
-den Artikeln 10 und 11 verstösst, wird mit einer Busse bis 50'000 Franken bestraft, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen nach Bundesrecht vorliegt. Versuch und Gehilfenschaft sind strafbar.
+den Artikeln 10 und 11 verstösst, wird mit einer Busse bis 50'000 Franken bestraft, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder
+Vergehen nach Bundesrecht vorliegt. Versuch und Gehilfenschaft sind strafbar.
 3
 
 Die gestützt auf das vorliegende Gesetz ausgefällten Strafurteile sind der Bewilligungsbehörde mitzuteilen.
 
 7 Übergangs- und Schlussbestimmungen
-Art. 28
-Übergangsbestimmung
+Art. 28 Übergangsbestimmung
 1
 Für Tätigkeiten nach Artikel 5 Absatz 1, die bei Inkrafttreten dieses Gesetzes
 bereits ausgeübt werden, ist der Bewilligungsbehörde innert drei Monaten ein
@@ -521,8 +484,7 @@ Gesuch um Bewilligung zu unterbreiten.
 
 Während der Dauer des Bewilligungsverfahrens können die bisher bereits
 ausgeübten Tätigkeiten vorläufig weitergeführt werden.
-Art. 29
-Änderung von Erlassen
+Art. 29 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -531,11 +493,10 @@ Folgende Erlasse werden geändert:
 Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG):
 Gastgewerbegesetz vom 11. November 1993 (GGG):
 
-Art. 30
-Inkrafttreten
+Art. 30 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-1)
+7)
 
 BSG 155.21
 
@@ -560,21 +521,53 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
 
 Inkrafttreten
 01.04.2013
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
 Art. 16 Abs. 1
 Art. 23 Abs. 1, b
 Art. 26 Abs. 1
+Art. 11 Abs. 1, f
+Art. 16 Abs. 2
+Art. 17 Abs. 1
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 3
+Art. 23 Abs. 1, d
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -584,6 +577,14 @@ BAG-Fundstelle
 21-021
 21-021
 21-021
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
 
 13
 
@@ -592,20 +593,44 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 11 Abs. 1, f
 Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 3
 Art. 23 Abs. 1, b
+Art. 23 Abs. 1, d
 Art. 26 Abs. 1
 
 Beschluss
 07.06.2012
+09.03.2021
 24.02.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
 24.02.2021
+09.03.2021
 24.02.2021
 
 Inkrafttreten
 01.04.2013
+01.01.2022
 01.04.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2021
+01.01.2022
 01.04.2021
 
 Änderung
@@ -613,9 +638,25 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 13-1
+21-121
 21-021
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
 21-021
+21-121
 21-021
