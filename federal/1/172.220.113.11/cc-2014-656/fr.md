@@ -4,18 +4,18 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/656"
 title: "Ordonnance du 16 septembre 2014 sur le personnel scientifique de l'Ecole polytechnique fédérale de Zurich"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-656-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-656-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
 172.220.113.11
 
-Ordonnance<br>sur le personnel scientifique de l’Ecole polytechnique fédérale de Zurich
+Ordonnance<br>sur le personnel scientifique de l’École polytechnique fédérale de Zurich
 
-du 16 septembre 2014 (Etat le 1<sup>er</sup> janvier 2018)
+du 16 septembre 2014 (État le 1<sup>er</sup> janvier 2022)
 
-La Direction de l’Ecole polytechnique fédérale de Zurich,
+La Direction de l’École polytechnique fédérale de Zurich,
 
 vu l’art. 3, al. 1, de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF (OPers-EPF)[^1],
 
@@ -27,7 +27,7 @@ arrête:
 
 <sup>1</sup>
 
-La présente ordonnance régit les rapports de service du personnel scientifique de l’Ecole polytechnique fédérale de Zurich (EPF de Zurich). Celui-ci comprend:
+La présente ordonnance régit les rapports de service du personnel scientifique de l’École polytechnique fédérale de Zurich (EPF de Zurich). Celui-ci comprend:
 
 - a. les assistants et premiers assistants;
 - b. les collaborateurs scientifiques engagés pour une durée déterminée;
@@ -211,7 +211,7 @@ Les art. 26 à 28 OPers-EPF s’appliquent à la détermination et à la progres
 
 ###### Art. 20 Abrogation d’un autre acte
 
-L’ordonnance du 12 décembre 2005 sur le personnel scientifique de l’Ecole polytechnique fédérale de Zurich[^6] est abrogée.
+L’ordonnance du 12 décembre 2005 sur le personnel scientifique de l’École polytechnique fédérale de Zurich[^6] est abrogée.
 
 ###### Art. 21 Entrée en vigueur
 
@@ -225,7 +225,7 @@ Annexe 1
 
 ## 1 Engagement à durée déterminée
 
-| Fonction académique | Fonction dans un projet | Code | Echelon de fonction |
+| Fonction académique | Fonction dans un projet | Code | Échelon de fonction |
 |---|---|---|---|
 | Candidat au doctorat | Assistant scientifique I | 1011 | 06 |
 | Postdoctorant | Assistant scientifique II | 1022 | 08 |
@@ -234,7 +234,7 @@ Annexe 1
 
 ## 2 Engagement à durée indéterminée
 
-| Fonction | Code | Echelon de fonction |
+| Fonction | Code | Échelon de fonction |
 |---|---|---|
 | Collaborateur scientifique supérieur I | 1031 | 10 |
 | Collaborateur scientifique supérieur II | 1032 | 11 |
@@ -273,17 +273,17 @@ Annexe 3
 
 # Salaires des assistants scientifiques I et II et des postdoctorants
 
-**Salaires**
+## Salaires
 
-|  | 1<sup>re</sup> année<br>(en francs) | 2<sup>e</sup> année<br>(en francs) | 3<sup>e</sup> année<br>(en francs) |
+|  | 1<sup>re</sup> année <br>(en francs) | 2<sup>e</sup> année <br>(en francs) | 3<sup>e</sup> année <br>(en francs) |
 |---|---|---|---|
 | Assistant scientifique I | 70 300 | 75 300 | 80 320 |
-| Assistant scientifique II | 86 800 | 91 150 | 95 600 |
-| Postdoctorant | 86 800 | 91 150 | 95 600 |
+| Assistant scientifique II | 89 050 | 93 520 | 98 100 |
+| Postdoctorant | 89 050 | 93 520 | 98 100 |
 
 [^1]: RS 172.220.113
 [^2]: RSETHZ 245
-[^3]: RS 414.133.1
+[^3]: [RO 2008 6437; 2013 3369. RO 2021 805 art. 58]. Voir actuellement l’O du 23 nov. 2021 sur le doctorat de l’EPF de Zurich (RS 414.133.1).
 [^4]: RS 414.110
 [^5]: RS 414.110
 [^6]: [RO 2006 3375, 2008 4297, 2014 161]
