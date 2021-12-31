@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/309"
 title: "Ordonnance du 10 mai 2017 sur l'approvisionnement économique du pays (OAEP)"
 short: "OAEP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-309-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-309-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’approvisionnement économique du pays
 
 (OAEP)
 
-du 10 mai 2017 (Etat le 1<sup>er</sup> janvier 2021)
+du 10 mai 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -133,14 +133,14 @@ Le délégué peut confier des tâches d’approvisionnement économique du pays
 - d. Institut suisse des produits thérapeutiques;
 - e. Office fédéral de la sécurité alimentaire et des affaires vétérinaires;
 - f. Pharmacie de l’armée;
-- g. Administration fédérale des douanes;
+- g. Office fédéral de la douane et de la sécurité des frontières[^2];
 - h. Office fédéral de l’environnement;
 - i. Office fédéral des transports;
 - j. Office fédéral des routes;
 - k. Office fédéral de l’aviation civile*;*
 - l. Office fédéral de la communication;
 - m. Office fédéral de l’énergie;
-- n.[^2] Chancellerie fédérale;
+- n.[^3] Chancellerie fédérale;
 - o. Surveillant des prix.
 
 <sup>2</sup> Les entités fédérales visées à l’al. 1 sont assimilées aux domaines et subordonnées au délégué pour autant qu’elles assument des tâches d’approvisionnement économique du pays.
@@ -211,7 +211,7 @@ L’OFAE conclut avec les branches économiques concernées des contrats de stoc
 Les propriétaires de réserves obligatoires doivent:
 
 - a. être établis sur le territoire national ou sur le territoire douanier suisse, et
-- b. être inscrits au registre du commerce, sous réserve des dispositions de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^3].
+- b. être inscrits au registre du commerce, sous réserve des dispositions de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^4].
 
 <sup>2</sup> Ils doivent exercer durablement une activité dans la branche concernée. Seules font exception les entreprises chargées de constituer et de gérer des réserves obligatoires.
 
@@ -252,7 +252,7 @@ L’OFAE peut résilier le contrat de stockage obligatoire:
 
 ###### Art. 20 Obligation de fournir des renseignements
 
-L’Administration fédérale des douanes et l’Institut suisse des produits thérapeutiques mettent, sous une forme adaptée, les données nécessaires concernant les permis ou les importations, notamment les déclarations de douane ou d’impôts, à la disposition de l’OFAE et des organisations chargées d’accorder les permis d’importation ou de recenser les personnes astreintes au stockage obligatoire.
+L’Office fédéral de la douane et de la sécurité des frontières et l’Institut suisse des produits thérapeutiques mettent, sous une forme adaptée, les données nécessaires concernant les permis ou les importations, notamment les déclarations de douane ou d’impôts, à la disposition de l’OFAE et des organisations chargées d’accorder les permis d’importation ou de recenser les personnes astreintes au stockage obligatoire.
 
 ## Section 2 Libération de réserves obligatoires
 
@@ -386,7 +386,7 @@ Le droit de propriété de la Confédération ou du tiers sur la réserve obliga
 
 Les créances sont présentées, selon leur rang, de la manière suivante:
 
-- a. créances des entrepositaires garanties par un droit de rétention, selon l’art. 485 du code des obligations[^4];
+- a. créances des entrepositaires garanties par un droit de rétention, selon l’art. 485 du code des obligations[^5];
 - b. créances annoncées par l’OFAE ou le tiers, compte tenu de leur montant admis;
 - c. créances des fonds de garantie et des institutions analogues, titulaires d’un droit préférentiel faisant immédiatement suite au droit de l’OFAE ou du tiers;
 - d. créances d’autres créanciers garanties par un droit de gage ou de rétention faisant suite aux droits énumérés ci-dessus.
@@ -462,28 +462,29 @@ Le DEFR, l’OFAE et les domaines exécutent la présente ordonnance.
 
 Sont abrogés:
 
-- 1. l’ordonnance du 6 juillet 1983 d’organisation de l’approvisionnement du pays[^5];
-- 2. l’ordonnance du 2 juillet 2003 sur les préparatifs en matière d’approvi-sionnement économique du pays[^6];
-- 3. l’ordonnance du 6 juillet 1983 sur la constitution de réserves[^7];
-- 4. l’ordonnance du 6 juillet 1983 sur le droit de disjonction et le droit de gage de la Confédération sur les réserves obligatoires[^8];
-- 5. l’arrêté du Conseil fédéral du 12 avril 1957 protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles[^9];
-- 6. l’ordonnance d’exécution du 12 avril 1957 de l’arrêté du Conseil fédéral concernant la protection par des mesures conservatoires des personnes morales, sociétés de personnes et raisons individuelles[^10];
-- 7. le tarif des émoluments du 30 avril 1957 relatif à l’arrêté du Conseil fédéral protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles[^11];
-- 8. l’arrêté du Conseil fédéral du 12 avril 1957 concernant la protection des papiers-valeurs et titres analogues par des mesures conservatoires[^12].
+- 1. l’ordonnance du 6 juillet 1983 d’organisation de l’approvisionnement du pays[^6];
+- 2. l’ordonnance du 2 juillet 2003 sur les préparatifs en matière d’approvi-sionnement économique du pays[^7];
+- 3. l’ordonnance du 6 juillet 1983 sur la constitution de réserves[^8];
+- 4. l’ordonnance du 6 juillet 1983 sur le droit de disjonction et le droit de gage de la Confédération sur les réserves obligatoires[^9];
+- 5. l’arrêté du Conseil fédéral du 12 avril 1957 protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles[^10];
+- 6. l’ordonnance d’exécution du 12 avril 1957 de l’arrêté du Conseil fédéral concernant la protection par des mesures conservatoires des personnes morales, sociétés de personnes et raisons individuelles[^11];
+- 7. le tarif des émoluments du 30 avril 1957 relatif à l’arrêté du Conseil fédéral protégeant par des mesures conservatoires les personnes morales, sociétés de personnes et raisons individuelles[^12];
+- 8. l’arrêté du Conseil fédéral du 12 avril 1957 concernant la protection des papiers-valeurs et titres analogues par des mesures conservatoires[^13].
 
 ###### Art. 47 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2017.
 
 [^1]: RS 531
-[^2]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^3]: RS 221.411
-[^4]: RS 220
-[^5]: [RO 1983 950, 2000 2041, 2001 1443, 2002 1514, 2003 2167 annexe ch. 1]
-[^6]: [RO 2003 2167]
-[^7]: [RO 1983 956, 1995 1796, 1996 3279, 2001 1448, 2006 5341, 2012 2579]
-[^8]: [RO 1983 963]
-[^9]: [RO 1957 337, 1958 424, 1982 1108, 2006 4705 ch. II 43, 2015 5413 annexe 1 ch. 6]
-[^10]: [RO 1957 350]
-[^11]: [RO 1957 379, 1983 476]
-[^12]: [RO 1957 355]
+[^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^3]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^4]: RS 221.411
+[^5]: RS 220
+[^6]: [RO 1983 950, 2000 2041, 2001 1443, 2002 1514, 2003 2167 annexe ch. 1]
+[^7]: [RO 2003 2167]
+[^8]: [RO 1983 956, 1995 1796, 1996 3279, 2001 1448, 2006 5341, 2012 2579]
+[^9]: [RO 1983 963]
+[^10]: [RO 1957 337, 1958 424, 1982 1108, 2006 4705 ch. II 43, 2015 5413 annexe 1 ch. 6]
+[^11]: [RO 1957 350]
+[^12]: [RO 1957 379, 1983 476]
+[^13]: [RO 1957 355]
