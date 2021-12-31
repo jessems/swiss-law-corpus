@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Verordnung vom 19. Oktober 2016 über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV)"
 short: "IAMV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-610-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bu
 
 (IAMV)
 
-vom 19. Oktober 2016 (Stand am 1. Januar 2021)
+vom 19. Oktober 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -379,7 +379,7 @@ Vorbemerkung: Zur Bedeutung der Sterne (*) siehe Artikel 11 Absatz 4.
 | 1. Prüfstufe |  | x |  |
 | 2. Zeitpunkt der nächsten Wiederholung der Personensicherheitsprüfung |  | x |  |
 | [tab] g. Daten, die nur in dem von der Führungsunterstützungsbasis der Schweizer Armee betriebenen IAM-System (Art. 5 Abs. 1 Bst. c) bearbeitet werden dürfen |  |  |  |
-| 1. AHV-Versichertennummer (Art. 2 Abs. 1 Bst. b MIG) |  | x | x |
+| 1. AHV-Nummer (Art. 2 Abs. 1 Bst. b MIG) |  | x | x |
 | 2. besondere biometrische Personenmerkmale: Irisbild, Venenscan, Fingerabdruck, Handabdruck, Gesichtsformmerkmale und Stimmprofil (Art. 2*a* MIG) |  | x |  |
 
 [^1]: SR 172.010

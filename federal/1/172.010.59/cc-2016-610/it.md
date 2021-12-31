@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordinanza del 19 ottobre 2016 sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM)"
 short: "OIAM"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-610-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui sistemi di gestione delle identità e sui servizi di elenchi d
 
 (OIAM)
 
-del 19 ottobre 2016 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 19 ottobre 2016 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -378,7 +378,7 @@ Osservazione preliminare: per il significato degli asterischi (*) si veda l’ar
 | 1. Livello di controllo |  | x |  |
 | 2. Data della prossima ripetizione del controllo di sicurezza |  | x |  |
 | [tab] g. Dati che possono essere trattati soltanto nel sistema IAM gestito dalla Base d’aiuto alla condotta (BAC) dell’Esercito svizzero (art. 5 cpv. 1 lett. c) |  |  |  |
-| 1. Numero d’assicurato AVS (art. 2 cpv. 1 lett. b LSIM) |  | x | x |
+| 1. Numero AVS (art. 2 cpv. 1 lett. b LSIM) |  | x | x |
 | 2. Particolari caratteristiche biometriche personali: scansione dell’iride, scansione delle vene, impronte digitali, impronta della mano, caratteristiche della forma del viso e profilo vocale (art. 2*a* LSIM) |  | x |  |
 
 [^1]: RS 172.010
