@@ -4,38 +4,36 @@ sr: "672.931.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/2133_2133_2133"
 title: "Verordnung vom 18. Dezember 1974 zum schweizerisch-dänischen Doppelbesteuerungsabkommen (Einkommens- und Vermögenssteuern)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2133_2133_2133/20070101/de/xml/fedlex-data-admin-ch-eli-cc-1974-2133_2133_2133-20070101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2133_2133_2133/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1974-2133_2133_2133-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
 672.931.41
 
-Verordnung<br>zum schweizerisch-dänischen<br>Doppelbesteuerungsabkommen
+Verordnung <br>zum schweizerisch-dänischen Doppelbesteuerungsabkommen<br>(Einkommens- und Vermögenssteuern)
 
-(Einkommens- und Vermögenssteuern)
-
-vom 18. Dezember 1974 (Stand am 1. Januar 2007)
+vom 18. Dezember 1974 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf den Bundesbeschluss vom 22. Juni 1951[^1] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung<br>der Doppelbesteuerung,
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^1] über die Durchführung von internationalen Abkommen im Steuerbereich,[^2]
 
 verordnet:
 
-# 1 Schweizerische Verrechnungssteuer von Dividenden <br>und Zinsen
+# 1. Schweizerische Verrechnungssteuer von Dividenden und Zinsen
 
 ###### Art. 1 Entlastung durch Erstattung
 
-<sup>1</sup> Die in den Artikeln 10 und 11 des Abkommens vom 23. November 1973[^2] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Abkommen) vorgesehene Entlastung von Steuern von Dividenden und Zinsen wird von schweizerischer Seite durch die volle Erstattung der Verrechnungssteuer gewährt.
+<sup>1</sup> Die in den Artikeln 10 und 11 des Abkommens vom 23. November 1973[^3] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Abkommen) vorgesehene Entlastung von Steuern von Dividenden und Zinsen wird von schweizerischer Seite durch Erstattung der Verrechnungssteuer gewährt.[^4]
 
 <sup>2</sup> Diese Verordnung findet keine Anwendung auf die Erstattung der Verrechnungssteuer, die die in Dänemark ansässigen Personen schon nach der schweizerischen Bundesgesetzgebung beanspruchen können.
 
 ###### Art. 2 Antragstellung
 
-<sup>1</sup> Der in Dänemark ansässige Anspruchsberechtigte hat die Erstattung der Verrechnungssteuer auf Formular R 89 zu beantragen.
+<sup>1</sup> Der in Dänemark ansässige Anspruchsberechtigte hat die Erstattung der Verrechnungssteuer unter Verwendung des dafür vorgesehenen Formulars zu beantragen. Der Anspruch auf Rückerstattung der Verrechnungssteuer erlischt, wenn der Antrag nicht innert drei Jahren nach Ablauf des Kalenderjahres, in dem die steuerbare Leistung fällig geworden ist, bei der Eidgenössischen Steuerverwaltung gestellt wird.[^5]
 
-<sup>2</sup> Der Antragsteller hat den Antrag im Doppel innert drei Jahren nach Ablauf des Kalenderjahres, in dem die Dividenden oder Zinsen fällig geworden sind, dem dänischen Finanzministerium (Skattedepartementet) oder der von ihm bezeichneten Behörde einzureichen.
+<sup>2</sup> Der Antragsteller hat den Antrag im Doppel dem dänischen Finanzministerium (Skattedepartementet) oder der von diesem bezeichneten Behörde einzureichen.[^6]
 
 <sup>3</sup> Entstehen im Laufe eines Kalenderjahres mehrere Erstattungsansprüche, so sind sie zusammen in einem Antrag geltend zu machen. Ansprüche aus drei Jahren können in einem Antrag zusammengefasst werden.
 
@@ -45,21 +43,21 @@ verordnet:
 
 <sup>1</sup> Die Eidgenössische Steuerverwaltung prüft den Antrag auf seine Berechtigung und seine Richtigkeit. Notwendige ergänzende Auskünfte und Beweismittel holt sie direkt beim Antragsteller ein.
 
-<sup>2</sup> Die Eidgenössische Steuerverwaltung eröffnet dem Antragsteller ihren Entscheid schriftlich und überweist den Erstattungsbetrag an die im Antrag angegebene Adresse.
+<sup>2</sup> Weist die Eidgenössische Steuerverwaltung den Antrag ab oder entspricht sie ihm nur teilweise, so teilt sie dies dem Antragsteller mit.[^7]
 
-<sup>3</sup> Wird ein Antrag ganz oder teilweise abgewiesen, so wird der Entscheid mit einer Begründung und einer Rechtsmittelbelehrung durch eingeschriebenen Brief eröffnet.
+<sup>3</sup> Ist der Antragsteller mit der Mitteilung der Eidgenössischen Steuerverwaltung nicht einverstanden und lässt sich der Anstand nicht auf andere Weise erledigen, so kann er einen Entscheid der Eidgenössischen Steuerverwaltung verlangen.[^8]
 
-<sup>4</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^3]
+<sup>4</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^9]
 
-###### Art. 4[^4] Formvorschriften
+###### Art. 4[^10] Formvorschriften
 
 Die Eidgenössische Steuerverwaltung nimmt Korrespondenzen von in Dänemark ansässigen Antragstellern in einer der schweizerischen Landessprachen (Deutsch, Französisch, Italienisch, Rätoromanisch) und auch in englischer Sprache entgegen.
 
-# 2 Dänische Quellensteuer von Dividenden
+# 2. Dänische Quellensteuer von Dividenden
 
 ###### Art. 5 Antragstellung und Prüfung
 
-<sup>1</sup> In der Schweiz ansässige Personen können die dänische Dividendensteuer unter Verwendung des Formulars R-DK/U 31 CH voll zurückverlangen.
+<sup>1</sup> In der Schweiz ansässige Personen können die dänische Dividendensteuer unter Verwendung des dafür vorgesehenen Formulars zurückverlangen.[^11]
 
 <sup>2</sup> Der Antragsteller hat den Antrag in dreifacher Ausfertigung innert drei Jahren nach Ablauf des Kalenderjahres, in dem die Dividenden fällig geworden sind, der für ihn zuständigen kantonalen Steuerbehörde einzureichen. Für jeden Schuldner ist ein gesondertes Formular zu verwenden.
 
@@ -67,13 +65,15 @@ Die Eidgenössische Steuerverwaltung nimmt Korrespondenzen von in Dänemark ans�
 
 <sup>4</sup> Die Eidgenössische Steuerverwaltung versieht die zweite Ausfertigung des Antrages mit ihrem Visum und stellt sie dem dänischen Finanzministerium (Kildeskattedirektoratet) zu.
 
-# 3 Schlussbestimmungen
+# 3. Schlussbestimmungen
 
 ###### Art. 6 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Bundesratsbeschluss vom 20. September 1957[^5] über die Ausführung des Abkommens zwischen der Schweiz und Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen wird aufgehoben.
+<sup>1</sup> Der Bundesratsbeschluss vom 20. September 1957[^12] über die Ausführung des Abkommens zwischen der Schweiz und Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen wird aufgehoben.
 
-<sup>2</sup> Die Bestimmungen des Beschlusses gelten letztmals
+<sup>2</sup>
+
+Die Bestimmungen des Beschlusses gelten letztmals:
 
 - a. für die Erstattung der schweizerischen Verrechnungssteuer von Dividenden und Zinsen, die vor dem 1. Januar 1974 fällig geworden sind.
 - b. für die Anträge auf Entlastung von der dänischen Dividendensteuer von Dividenden, die vor dem 1. Januar 1974 fällig geworden sind.
@@ -85,7 +85,14 @@ Die Eidgenössische Steuerverwaltung nimmt Korrespondenzen von in Dänemark ans�
 <sup>2</sup> Sie ist auf die im Abzugswege an der Quelle erhobenen schweizerischen und dänischen Steuern von Dividenden und Zinsen anwendbar, die nach dem 31. Dezember 1973 fällig geworden sind.
 
 [^1]: SR 672.2
-[^2]: SR 0.672.931.41
-[^3]: Fassung gemäss Ziff. II 52 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^4]: Fassung gemäss Ziff. II 52 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^5]: [AS 1957 776, 1970 250]
+[^2]: Fassung gemäss Ziff. II 7 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^3]: SR 0.672.931.41
+[^4]: Fassung gemäss Ziff. II 7 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^5]: Fassung gemäss Ziff. II 7 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^6]: Fassung gemäss Ziff. II 7 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^7]: Fassung gemäss Ziff. II 7 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^8]: Fassung gemäss Ziff. II 7 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^9]: Fassung gemäss Ziff. II 52 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^10]: Fassung gemäss Ziff. II 52 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^11]: Fassung gemäss Ziff. II 7 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^12]: [AS 1957 776; 1970 250]
