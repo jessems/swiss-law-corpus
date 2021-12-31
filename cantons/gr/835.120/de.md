@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "835.120"
 title: "Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/52314/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9848"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über die Vergütung nicht
 versicherbarer Elementarschäden (VVE)
-Vom 26. Oktober 2010 (Stand 1. Januar 2018)
+Vom 26. Oktober 2010 (Stand 1. Januar 2022)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -124,12 +124,8 @@ Abgaben an Kasse
 1
 Grundeigentümer und Baurechtberechtigte haben jährlich folgende Abgaben an die
 Kasse zu entrichten:
-a)
-für überbaute Grundstücke ein Rappen je 1000 Franken der Gebäudeversicherungssumme der versicherten Gebäude und gebäudeähnlichen Objekte, mindestens jedoch fünf Franken je Grundeigentümer und Standortgemeinde des
-Grundstückes;
-b)
-für nicht überbaute Grundstücke 1 Promille des Vermögenssteuerwertes, mindestens jedoch fünf Franken je Grundeigentümer und Standortgemeinde des
-Grundstückes.
+a) * für überbaute Grundstücke 0,5 Rappen je 1000 Franken der Gebäudeversicherungssumme der versicherten Gebäude;
+b) * für nicht überbaute Grundstücke 0,25 Promille des Vermögenssteuerwertes.
 
 6. Schlussbestimmungen
 Art. 14
@@ -165,6 +161,8 @@ Beschluss
 25.11.2014
 25.11.2014
 26.09.2017
+22.06.2021
+22.06.2021
 
 4
 
@@ -184,6 +182,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2018
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -201,6 +201,8 @@ Art. 9 Abs. 1
 Art. 10
 Art. 11 Abs. 3
 Art. 4 Abs. 2
+Art. 13 Abs. 1, a)
+Art. 13 Abs. 1, b)
 
 Änderung
 Erstfassung
@@ -218,6 +220,8 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 2014-033
@@ -234,6 +238,8 @@ AGS Fundstelle
 2014-033
 2014-033
 2017-035
+2021-023
+2021-023
 
 835.120
 
@@ -254,6 +260,8 @@ Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 10
 Art. 11 Abs. 3
+Art. 13 Abs. 1, a)
+Art. 13 Abs. 1, b)
 
 Beschluss
 26.10.2010
@@ -271,6 +279,8 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
+22.06.2021
+22.06.2021
 
 Inkrafttreten
 01.01.2011
@@ -288,6 +298,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
@@ -305,6 +317,8 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2014-033
@@ -321,5 +335,7 @@ AGS Fundstelle
 2014-033
 2014-033
 2014-033
+2021-023
+2021-023
 
 5
