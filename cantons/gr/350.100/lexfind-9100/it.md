@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/48329/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242157/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge d'applicazione del Codice di diritto processuale
 penale svizzero (LACPP)
-del 16 giugno 2010 (stato 1 gennaio 2020)
+del 16 giugno 2010 (stato 1 gennaio 2022)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2),
@@ -58,7 +58,7 @@ Art. 2
 Fattispecie penali cantonali:
 1. In generale
 1
-Ai reati punibili secondo il diritto cantonale si applicano per analogia le disposizioni generali del Codice penale svizzero1).
+Ai reati punibili secondo il diritto cantonale si applicano per analogia le disposizioni generali del Codice penale svizzero7).
 2
 Qualora, esplicitamente o secondo il senso della prescrizione, la comminatoria di
 pena non valga unicamente per l'atto intenzionale, è punibile anche l'atto commesso
@@ -67,47 +67,47 @@ Art. 3
 2. Procedura
 1
 Il perseguimento e il giudizio di reati secondo il diritto cantonale si conformano al
-Codice di procedura penale2) o al diritto processuale penale minorile3).
+Codice di procedura penale8) o al diritto processuale penale minorile9).
 2
 Sono fatte salve le norme procedurali speciali.
 Art. 4
 Fattispecie penali comunali
 1
 La competenza dei comuni per l'emanazione di disposizioni penali si conforma alla
-legge cantonale sui comuni4).
+legge cantonale sui comuni10).
 2
 La procedura per il perseguimento e il giudizio di reati secondo il diritto comunale
-si conforma alla legge sulla giustizia amministrativa 5), per quanto non siano stati
-commessi da minori ai sensi del Diritto penale minorile 6) o non esistano prescrizioni
+si conforma alla legge sulla giustizia amministrativa 11), per quanto non siano stati
+commessi da minori ai sensi del Diritto penale minorile 12) o non esistano prescrizioni
 procedurali particolari. La procedura contro minori si conforma alla legge di diritto
-processuale penale minorile7).
+processuale penale minorile13).
 3
 I Comuni possono prevedere una procedura di multa disciplinare. Le relative disposizioni della presente legge valgono per analogia.
 Art. 5
 Lingua processuale
 1
 Le lingue processuali delle autorità penali nel Cantone dei Grigioni si conformano
-alla legge sulle lingue del Cantone dei Grigioni8).
+alla legge sulle lingue del Cantone dei Grigioni14).
 
-1)
-2)
-3)
-4)
-5)
-6)
 7)
-8)
-
-2
 
 RS 311.0
 RS 312.0
+9)
 RS 312.1
+10)
 CSC 175.050
+11)
 CSC 370.100
+12)
 RS 311.1
+13)
 RS 312.1
+14)
 CSC 492.100
+8)
+
+2
 
 350.100
 2. Organizzazione e competenze delle autorità d'azione penale
@@ -130,10 +130,10 @@ La Procura pubblica è diretta dal primo procuratore pubblico.
 2
 La Procura dei minorenni rappresenta una sezione della Procura pubblica ed è diretta dal capo magistrato dei minorenni.
 3
-La Procura pubblica ha la propria sede a Coira e gestisce degli uffici esterni decen tralizzati.
+La Procura pubblica ha la propria sede a Coira e gestisce degli uffici esterni decentralizzati.
 4
 Il Governo disciplina i dettagli organizzativi e le ubicazioni degli uffici esterni in
-un'ordinanza1). Esso può strutturare la Procura pubblica in sezioni, gestite di regola
+un'ordinanza15). Esso può strutturare la Procura pubblica in sezioni, gestite di regola
 da capi procuratori pubblici.
 Art. 8
 Effettivo
@@ -153,7 +153,7 @@ Requisiti per l'assunzione
 I procuratori pubblici e i magistrati dei minorenni devono disporre delle attitudini
 personali e professionali necessarie, di una formazione conclusa in giurisprudenza,
 nonché di regola della patente di avvocato.
-1)
+15)
 
 CSC 350.110
 
@@ -169,7 +169,7 @@ Assunzione e previdenza professionale
 Le condizioni di assunzione e la previdenza professionale di tutti i collaboratori
 della Procura pubblica si conformano al diritto cantonale sul personale, rispettivamente al diritto cantonale sulla Cassa pensioni.
 2
-La competenza per l'assunzione e il licenziamento si conforma alla legge sul personale1).
+La competenza per l'assunzione e il licenziamento si conforma alla legge sul personale16).
 3
 Prima di assumere il mandato, i procuratori pubblici giurano o promettono solennemente davanti all'autorità di assunzione di adempiere in modo coscienzioso gli obblighi assunti. Il testo del giuramento e della promessa solenne corrisponde in sostanza a quello dei giudici.
 Art. 11
@@ -185,7 +185,7 @@ emanare direttive scritte e orali;
 d)
 rappresentare la Procura pubblica verso l'esterno.
 2
-Il Governo disciplina la supplenza e ulteriori dettagli in un'ordinanza 2).
+Il Governo disciplina la supplenza e ulteriori dettagli in un'ordinanza17).
 
 2.1.2. Competenze relative ai casi
 Art. 12
@@ -207,8 +207,8 @@ le questioni relative alla competenza davanti ai Tribunali federali;
 g)
 l'emanazione di direttive interne.
 
-1)
-2)
+16)
+17)
 
 4
 
@@ -255,6 +255,8 @@ h)
 l'evasione di domande di assistenza giudiziaria intercantonali e internazionali;
 i)
 l'emanazione di decisioni successive e indipendenti.
+2
+Essi possono anche condurre procedure contro minori. *
 Art. 15
 Funzionari incaricati
 1
@@ -268,24 +270,60 @@ Procura dei minorenni
 1
 La Procura dei minorenni è competente per il perseguimento penale di minorenni
 in tutto il Cantone.
-2
-Essa è l'autorità istruttoria ai sensi del diritto processuale penale minorile 1), decide
-in merito alla procedura del decreto d'accusa, promuove l'accusa davanti al tribunale
-dei minorenni ed è responsabile per l'esecuzione delle sanzioni.
-
-1)
-
-RS 312.1
 
 5
 
 350.100
-3
+2
 
+Essa è l'autorità istruttoria ai sensi del diritto processuale penale minorile 18), decide
+in merito alla procedura del decreto d'accusa, promuove l'accusa davanti al tribunale
+dei minorenni ed è responsabile per l'esecuzione delle pene e delle misure pronunciate nei confronti di minori. *
+3
 Le disposizioni relative ai capi procuratori pubblici e ai procuratori pubblici valgono per analogia anche per la Procura dei minorenni.
 4
 I magistrati dei minorenni possono condurre processi anche contro adulti.
+Art. 16a *
 
+Mediazione nella procedura penale minorile
+1. Principio
+1
+La Procura dei minorenni chiede il consenso delle parti e del rispettivo rappresentante legale per avviare una procedura di mediazione se:
+a)
+sussiste una prospettiva fondata di risoluzione del conflitto;
+b)
+lo stato dell'istruttoria lo permette.
+2
+Se è dato il consenso delle parti e del rispettivo rappresentante legale, la Procura
+dei minorenni incarica un'organizzazione o una persona adeguata dello svolgimento
+della procedura di mediazione. Si può ricorrere a persone che, in considerazione della loro formazione, delle loro competenze giuridiche e della loro imparzialità possono garantire una procedura corretta.
+Art. 16b *
+2. Procedura
+1
+Il mediatore informa le parti in merito agli obiettivi da perseguire, alle condizioni
+quadro, alla procedura prevista e alla portata della procedura di mediazione, nonché
+in merito ai loro diritti, in particolare al carattere volontario della partecipazione. In
+altre procedure le parti non possono appellarsi alle dichiarazioni rilasciate e ai documenti prodotti durante la procedura di mediazione.
+2
+Il mediatore tiene colloqui congiunti con le parti. In via eccezionale sono possibili
+colloqui individuali. I colloqui vengono svolti escludendo il pubblico. Su richiesta
+alle parti può essere consentito di farsi accompagnare dal rispettivo rappresentante
+legale o da una persona di fiducia.
+3
+Di norma la procedura di mediazione deve concludersi entro tre mesi. Se la mediazione porta a un'intesa, questa viene definita in un accordo scritto. Le parti e il mediatore sottoscrivono l'accordo. Se la mediazione non porta a un'intesa, il mediatore
+dichiara il fallimento del tentativo.
+4
+Il mediatore informa la Procura dei minorenni in merito alla conclusione della procedura. Su richiesta la Procura dei minorenni viene informata in ogni momento in
+merito allo stato della mediazione. La Procura dei minorenni mantiene la direzione
+del procedimento anche durante la procedura di mediazione. Essa garantisce l'esecuzione dell'accordo di mediazione.
+
+18)
+
+6
+
+RS 312.1
+
+350.100
 2.2. POLIZIA GIUDIZIARIA
 Art. 17
 Polizia cantonale
@@ -330,21 +368,21 @@ chiede una privazione della libertà superiore ai cinque anni, in caso di
 contemporanea revoca di sanzioni condizionali.
 3
 Negli altri casi il tribunale regionale decide nella composizione di tre giudici. *
-
-6
-
-350.100
 Art. 20
 Tribunale dei minorenni
 1
 Il tribunale regionale funge da tribunale dei minorenni. *
+
+7
+
+350.100
 Art. 21
 Giudice delle misure coercitive
 1
 Il giudice unico che funge da giudice cantonale dei provvedimenti coercitivi riveste
 la carica di giudice dei provvedimenti coercitivi in cause penali e penali minorili.
 2
-Egli è competente per la tutela del segreto professionale nell'ambito della sorve glianza della corrispondenza postale e del traffico delle telecomunicazioni.
+Egli è competente per la tutela del segreto professionale nell'ambito della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni.
 Art. 22
 Tribunale d'appello e autorità di impugnazione
 1
@@ -371,16 +409,22 @@ La Procura pubblica decide in merito alla domanda di assunzione dell'azione pena
 2
 Essa cede l'azione penale a uno Stato estero oppure presenta una relativa domanda.
 
-7
-
-350.100
 4.2. DIRITTI E DOVERI DI COOPERAZIONE DELLE
 AUTORITÀ
 Art. 26
 Obbligo e diritto di denuncia
 1
-L'obbligo di denuncia delle autorità penali si conforma al Codice di procedura penale1).
+L'obbligo di denuncia delle autorità penali si conforma al Codice di procedura penale19).
+
+19)
+
+8
+
+RS 312.0
+
+350.100
 2
+
 I membri e i collaboratori di altre autorità e di altri tribunali sono autorizzati alla
 denuncia se nell'ambito della loro attività ufficiale sono venuti a conoscenza di un
 reato punibile da perseguire d'ufficio. Sono fatte salve le disposizioni sul segreto
@@ -397,38 +441,42 @@ Diritti e doveri di cooperazione delle autorità
 1
 Le autorità e i tribunali sono tenuti a garantire alle autorità penali, indipendentemente da eventuali obblighi di segretezza, la presa in visione degli atti e a consegnare loro gli atti, qualora ciò sia necessario per una procedura penale.
 2
-Se un'autorità amministrativa sporge denuncia o presenta una querela, nella sua sfera di competenza deve raccogliere e assicurare le prove, se esiste un pericolo imminente. L'autorità può essere consultata da parte della Procura pubblica per chiarire la
-fattispecie.
+Se un'autorità amministrativa sporge denuncia o presenta una querela, nella sua
+sfera di competenza deve raccogliere e assicurare le prove, se esiste un pericolo imminente. L'autorità può essere consultata da parte della Procura pubblica per chiarire
+la fattispecie.
 3
 L'ufficio competente per l'esecuzione di pene e misure può rappresentare autonomamente dinanzi al tribunale le proprie richieste di decisioni successive.
 Art. 28a *
-Comunicazione di decisioni penali ad altre autorità
+
+Comunicazione di procedimenti penali e di decisioni penali ad altre
+autorità *
 1
 Le autorità penali informano altre autorità riguardo a procedimenti penali e a decisioni finali, per quanto queste necessitino dell'informazione per adempiere ai propri
 compiti previsti dalla legge e l'interesse pubblico all'informazione prevalga rispetto
 ai diritti della personalità delle persone interessate.
+1bis
+Privati possono essere informati in merito a procedimenti penali e decisioni finali, per quanto questi necessitino dell'informazione per adempiere ai compiti pubblici
+loro delegati e l'interesse all'informazione prevalga rispetto ai diritti della personalità
+delle persone interessate. *
 2
 Sono fatti salvi diritti e obblighi di comunicazione secondo disposizioni particolari.
-
-1)
-
-8
-
-RS 312.0
-
-350.100
 Art. 29
 Notifica di procedure penali e di sentenze alle autorità
 1
-Le autorità penali devono informare le autorità competenti e inoltrare loro la docu mentazione opportuna se durante una procedura penale si rende necessaria la verifica di misure estranee al diritto penale.
+Le autorità penali devono informare le autorità competenti e inoltrare loro la documentazione opportuna se durante una procedura penale si rende necessaria la verifica di misure estranee al diritto penale.
+
+9
+
+350.100
 2
+
 La notifica circa una procedura penale in corso è ammissibile unicamente se:
 a)
 l'autorità necessita di questa indicazione per l'adempimento di un compito giuridico o se
 b)
 si deve presumere un pericolo imminente.
 3
-Il Governo disciplina i dettagli in un'ordinanza1).
+Il Governo disciplina i dettagli in un'ordinanza20).
 
 4.3. DISPOSIZIONI PARTICOLARI
 Art. 30
@@ -438,13 +486,13 @@ I membri del Gran Consiglio e del Governo, nonché del Tribunale cantonale e del
 Tribunale amministrativo non sono perseguibili penalmente per le loro esternazioni
 in Gran Consiglio o nelle sue commissioni.
 2
-Se i membri del Governo, i giudici e gli attuari del Tribunale cantonale e del Tribu nale amministrativo commettono crimini e delitti durante l'esercizio delle loro funzioni, essi possono essere perseguiti penalmente solo con l'autorizzazione della
+Se i membri del Governo, i giudici e gli attuari del Tribunale cantonale e del Tribunale amministrativo commettono crimini e delitti durante l'esercizio delle loro funzioni, essi possono essere perseguiti penalmente solo con l'autorizzazione della
 Commissione del Gran Consiglio competente per la giustizia.
 Art. 31
 Eccezioni al patrocinio obbligatorio
 1
 In singoli casi, su domanda motivata e con l'approvazione della persona che determina il corso della procedura, il patrocinio da parte di una persona avente l'esercizio
-dei diritti civili che non è iscritta nel registro degli avvocati o che non gode della libera circolazione secondo la LLCA2) è possibile:
+dei diritti civili che non è iscritta nel registro degli avvocati o che non gode della libera circolazione secondo la LLCA21) è possibile:
 a)
 per difendere l'imputato nella procedura penale in seguito a contravvenzione;
 b)
@@ -461,28 +509,27 @@ Accertamenti dell'inabilità alla guida
 1
 L'accertamento dell'inabilità alla guida nel traffico stradale si conforma al diritto
 federale.
-1)
-2)
-
-CSC 350.110
-RS 935.61
-
-9
-
-350.100
 2
-
 La polizia è competente per lo svolgimento di analisi preliminari, analisi dell'alito e
 per ordinare esami del sangue e delle urine.
 3
 Se la persona interessata rifiuta lo svolgimento dell'analisi preliminare o dell'alito,
 dell'esame del sangue o delle urine oppure della visita medica, la Procura pubblica
 decide in merito all'attuazione coatta.
+20)
+21)
+
+10
+
+CSC 350.110
+RS 935.61
+
+350.100
 Art. 34
 Esperti ufficiali
 1
 Sono considerati in modo particolare esperti ufficiali o incaricati permanentemente
-ai sensi del Codice di procedura penale1).
+ai sensi del Codice di procedura penale22).
 a) * i medici delegati;
 b)
 il Servizio medico-legale dei Servizi psichiatrici dei Grigioni;
@@ -493,7 +540,7 @@ l'istituzione di psichiatria dei bambini e degli adolescenti e di protezione
 dell'infanzia designata dal Governo.
 2
 Il Governo può designare ulteriori esperti ufficiali o incaricati permanentemente e
-disciplina i rispettivi settori specifici in un'ordinanza 2).
+disciplina i rispettivi settori specifici in un'ordinanza23).
 3
 Laddove il diritto federale prevede lo svolgimento di una perquisizione o di una visita di persone da parte di un medico, le autorità penali possono ricorrere a tutti i medici attivi nel Cantone.
 Art. 35
@@ -501,7 +548,7 @@ Comunicazione ufficiale
 1
 L'autorità competente nella causa ordina la comunicazione ufficiale.
 2
-La pubblicazione si conforma alle disposizioni concernenti il Foglio ufficiale cantonale3).
+La pubblicazione si conforma alle disposizioni concernenti il Foglio ufficiale cantonale24).
 Art. 36
 Conservazione e consultazione degli atti
 1
@@ -517,24 +564,30 @@ degno di tutela.
 Decisioni concernenti la consultazione degli atti possono essere impugnate entro
 30 giorni per iscritto con ricorso all'autorità di vigilanza.
 
-1)
-2)
-3)
-
-10
-
-RS 312.0
-CSC 350.110
-CSC 180.500
-
-350.100
 4.4. SPESE DI PROCEDURA E CONTABILITÀ
 Art. 37
 Spese di procedura
 1
-L'assunzione delle spese di procedura si conforma al Codice di procedura penale 1) e
-alla legge di diritto processuale penale minorile 2).
+L'assunzione delle spese di procedura si conforma al Codice di procedura penale 25)
+e alla legge di diritto processuale penale minorile26).
+
+22)
+
+RS 312.0
+CSC 350.110
+24)
+CSC 180.500
+25)
+RS 312.0
+26)
+RS 312.1
+23)
+
+11
+
+350.100
 2
+
 Le tariffe si calcolano in base alle spese generate e alle condizioni economiche della persona tenuta a pagare le spese.
 3
 La tariffa ammonta al massimo a 20 000 franchi. In procedure che causano spese
@@ -542,9 +595,9 @@ particolarmente elevate il limite delle tariffe sale a 100 000 franchi. In caso 
 4
 L'ammontare della tariffa viene disciplinato con ordinanza dal:
 a)
-Governo per procedure davanti ad autorità amministrative e alla Procura pubblica3);
+Governo per procedure davanti ad autorità amministrative e alla Procura pubblica27);
 b)
-Tribunale cantonale per procedure giudiziarie4).
+Tribunale cantonale per procedure giudiziarie28).
 Art. 38
 Regolamentazioni particolari delle spese
 1
@@ -569,29 +622,30 @@ Utilizzazione del denaro proveniente da pene pecuniarie e da multe
 1
 L'utilizzazione del denaro proveniente da pene pecuniarie e da multe si conforma
 alle disposizioni sull'organizzazione e sull'esecuzione giudiziaria.
-
-1)
-2)
-3)
-4)
-
-RS 312.0
-RS 312.1
-CSC 350.110
-CSC 350.210
-
-11
-
-350.100
 Art. 41
 Indennità
 1
 L'indennità della difesa d'ufficio e del gratuito patrocinio si conforma al Codice di
-procedura penale1) e alla legislazione sugli avvocati2).
+procedura penale29) e alla legislazione sugli avvocati30).
 2
 L'indennità per perdita di guadagno di testimoni ammonta al massimo a 500 franchi al giorno. Le spese vengono indennizzate al massimo con gli importi validi per
-gli impiegati cantonali. Il Governo disciplina i dettagli in un'ordinanza 3).
+gli impiegati cantonali. Il Governo disciplina i dettagli in un'ordinanza31).
 
+27)
+
+CSC 350.110
+CSC 350.210
+29)
+RS 312.0
+30)
+CSC 310.100 e CSC 310.250
+31)
+CSC 350.110
+28)
+
+12
+
+350.100
 5. Procedure penali davanti ad autorità amministrative
 5.1. DISPOSIZIONI GENERALI
 Art. 42
@@ -599,7 +653,7 @@ Autorità amministrative cantonali
 1
 Se una legge affida il perseguimento e il giudizio di contravvenzioni secondo il diritto cantonale o federale a un'autorità amministrativa cantonale, la competenza spetta all'ufficio competente in materia, senza un'attribuzione particolare.
 2
-La procedura si conforma al Codice di procedura penale 4) e alla presente legge.
+La procedura si conforma al Codice di procedura penale 32) e alla presente legge.
 Sono fatte salve particolari prescrizioni procedurali.
 Art. 43
 Polizia cantonale
@@ -607,7 +661,7 @@ Polizia cantonale
 Alla Polizia cantonale competono:
 a)
 la cooperazione nelle perquisizioni domiciliari quale funzionario pubblico
-cantonale secondo il diritto penale amministrativo federale 5);
+cantonale secondo il diritto penale amministrativo federale33);
 b)
 l'adozione di misure immediate in caso di incidenti aerei.
 2
@@ -615,30 +669,14 @@ l'adozione di misure immediate in caso di incidenti aerei.
 Art. 44
 Comuni
 1
-Il perseguimento e il giudizio di contravvenzioni secondo il diritto cantonale o fe derale spetta ai comuni, se ciò è espressamente previsto da una legge.
+Il perseguimento e il giudizio di contravvenzioni secondo il diritto cantonale o federale spetta ai comuni, se ciò è espressamente previsto da una legge.
 2
-Qualora la competenza per il perseguimento e il giudizio di contravvenzioni al di ritto cantonale spetti al comune, la procedura si conforma alla legge sulla giustizia
-amministrativa6). Sono fatte salve particolari prescrizioni procedurali.
+Qualora la competenza per il perseguimento e il giudizio di contravvenzioni al diritto cantonale spetti al comune, la procedura si conforma alla legge sulla giustizia
+amministrativa34). Sono fatte salve particolari prescrizioni procedurali.
 3
 Nel perseguimento e nel giudizio di contravvenzioni al diritto federale, il comune è
 competente unicamente per la procedura di multa disciplinare.
-1)
-2)
-3)
-4)
-5)
-6)
 
-12
-
-RS 312.0
-CSC 310.100 e CSC 310.250
-CSC 350.110
-RS 312.0
-RS 313.0
-CSC 370.100
-
-350.100
 5.1.A PROCEDURA DI MULTA DISCIPLINARE SECONDO IL
 DIRITTO FEDERALE *
 Art. 44a *
@@ -646,8 +684,23 @@ Competenze
 1
 Il Governo designa i servizi amministrativi cantonali autorizzati a riscuotere multe
 disciplinari secondo quanto previsto dalla legislazione federale in materia di multe
-disciplinari7).
+disciplinari35).
+
+32)
+
+RS 312.0
+RS 313.0
+34)
+CSC 370.100
+35)
+RS 741.03; 741.031
+33)
+
+13
+
+350.100
 2
+
 Per quanto non sussista un'altra competenza di diritto speciale, la Polizia cantonale
 è competente per la riscossione di multe disciplinari secondo quanto previsto dalla
 legislazione federale in materia di multe disciplinari.
@@ -681,33 +734,28 @@ un organo di polizia autorizzato o dall'autorità amministrativa competente;
 c)
 in caso di infrazioni da parte di minori che non hanno ancora compiuto il
 quindicesimo anno di età;
-7)
-
-RS 741.03; 741.031
-
-13
-
-350.100
 d)
-
 se all'autore è contestata anche un'altra infrazione che non è contemplata
 nell'elenco delle multe;
 e)
 se l'autore si oppone alla procedura di multa disciplinare.
 2
-Se una persona, con una o più contravvenzioni, commette più infrazioni per cui
-sono comminate multe disciplinari, le multe sono cumulate ed è inflitta una multa
+Se una persona, con una o più contravvenzioni, commette più infrazioni per cui sono comminate multe disciplinari, le multe sono cumulate ed è inflitta una multa
 complessiva.
 3
 Se la persona rifiuta una delle numerose contravvenzioni contestatele, oppure se la
 multa complessiva supera l'importo di 1000 franchi, allora tutte le contravvenzioni
 vengono giudicate in una procedura ordinaria.
+
+14
+
+350.100
 Art. 47
 Elenco delle multe e organi competenti
 1
 Il Governo disciplina i dettagli in un'ordinanza. In particolare allestisce l'elenco
 delle contravvenzioni che possono essere punite con multe disciplinari, determina
-l'importo delle multe e definisce gli organi di Polizia o di vigilanza oppure le autori tà amministrative autorizzate a riscuotere multe disciplinari.
+l'importo delle multe e definisce gli organi di Polizia o di vigilanza oppure le autorità amministrative autorizzate a riscuotere multe disciplinari.
 Art. 48
 Pagamento e passaggio in giudicato
 1
@@ -736,10 +784,6 @@ a)
 il Gran Consiglio in caso di pene detentive superiori ai due anni;
 b)
 il Governo negli altri casi.
-
-14
-
-350.100
 Art. 51
 Procedura
 1
@@ -751,6 +795,10 @@ procede ai necessari rilevamenti. Richiede la presa di posizione del tribunale g
 3
 La decisione del Gran Consiglio o del Governo viene comunicata al richiedente, al
 tribunale giudicante e all'autorità esecutiva con una breve motivazione scritta.
+
+15
+
+350.100
 Art. 52
 Spese
 1
@@ -762,59 +810,59 @@ Abrogazioni
 1
 Con l'entrata in vigore della presente legge sono abrogati i seguenti atti normativi:
 a)
-Legge sulla giustizia penale dell'8 giugno 19581);
+Legge sulla giustizia penale dell'8 giugno 195836);
 b)
-Adesione del 9 giugno 1996 al Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale del 5 novembre 19922).
+Adesione del 9 giugno 1996 al Concordato sull'assistenza giudiziaria e la cooperazione intercantonale in materia penale del 5 novembre 199237).
 2
-Se atti normativi vigenti rinviano a disposizioni che vengono abrogate dalla presente legge, vengono applicate le disposizioni corrispondenti del Codice di diritto processuale penale svizzero3), rispettivamente della legge federale di diritto processuale
-penale minorile4), nonché della presente legge.
+Se atti normativi vigenti rinviano a disposizioni che vengono abrogate dalla presente legge, vengono applicate le disposizioni corrispondenti del Codice di diritto processuale penale svizzero38), rispettivamente della legge federale di diritto processuale
+penale minorile39), nonché della presente legge.
 Art. 54
 Modifica del diritto previgente
 1
-La modifica di leggi è disciplinata nell'appendice 5).
+La modifica di leggi è disciplinata nell'appendice40).
 2
 Se ordinanze emanate dal Gran Consiglio che non corrispondono alle disposizioni
-dell'articolo 32 capoverso 1 della Costituzione cantonale6) sono in contraddizione
-con disposizioni del Codice di diritto processuale penale svizzero 7) o con la sua applicazione nella presente legge, il Gran Consiglio può adeguarle a questi atti normativi tramite ordinanza.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-AGS 1958, 141; CSC 350.000
-AGS 1996, 3627, CSC 350.035
-RS 312.0
-RS 312.1
-L'appendice non è pubblicata nella CSC; vedi FUC 2010, 2461 e segg.
-CSC 110.100
-RS 312.0
-
-15
-
-350.100
+dell'articolo 32 capoverso 1 della Costituzione cantonale41) sono in contraddizione
+con disposizioni del Codice di diritto processuale penale svizzero 42) o con la sua applicazione nella presente legge, il Gran Consiglio può adeguarle a questi atti normativi tramite ordinanza.
 Art. 55
 Diritto transitorio
 1
-Le infrazioni contro disposizioni penali della legge sulla giustizia penale dell'8 giu gno 1958 commesse prima dell'entrata in vigore della presente legge e non ancora
-giudicate da un giudice vengono giudicate secondo le disposizioni dell'appendice
-alla presente legge.
+Le infrazioni contro disposizioni penali della legge sulla giustizia penale dell'8 giugno 1958 commesse prima dell'entrata in vigore della presente legge e non ancora
+giudicate da un giudice vengono giudicate secondo le disposizioni dell'appendice alla presente legge.
 Art. 56
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
-2
-Il Governo stabilisce la data dell'entrata in vigore 2).
+La presente legge è soggetta a referendum facoltativo43).
+36)
 
-1)
-2)
+AGS 1958, 141; CSC 350.000
+AGS 1996, 3627, CSC 350.035
+38)
+RS 312.0
+39)
+RS 312.1
+40)
+L'appendice non è pubblicata nella CSC; vedi FUC 2010, 2461 e segg.
+41)
+CSC 110.100
+42)
+RS 312.0
+43)
+Il termine di referendum è scaduto inutilizzato il 29 settembre 2009
+37)
 
 16
 
-Il termine di referendum è scaduto inutilizzato il 29 settembre 2009
+350.100
+2
+
+Il Governo stabilisce la data dell'entrata in vigore44).
+
+44)
+
 Posta in vigore il 1° gennaio 2011 con DG del 21 dicembre 2010
+
+17
 
 350.100
 
@@ -831,6 +879,14 @@ Decisione
 31.08.2018
 31.08.2018
 31.08.2018
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
+
+18
 
 Entrata in vigore
 01.01.2011
@@ -844,6 +900,12 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elemento
 atto normativo
@@ -857,6 +919,12 @@ Art. 43 cpv. 2
 Titolo 5.1.a
 Art. 44a
 Art. 44b
+Art. 14 cpv. 2
+Art. 16 cpv. 2
+Art. 16a
+Art. 16b
+Art. 28a
+Art. 28a cpv. 1bis
 
 Cambiamento
 prima versione
@@ -870,6 +938,12 @@ abrogazione
 introduzione
 introduzione
 introduzione
+introduzione
+modifica
+introduzione
+introduzione
+modifica titolo
+introduzione
 
 Rimando AGS
 2015-005
@@ -881,34 +955,48 @@ Rimando AGS
 2019-029
 2019-029
 2019-029
-
-17
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
 
 350.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 14 cpv. 2
+Art. 16 cpv. 2
+Art. 16a
+Art. 16b
 Art. 19 cpv. 1
 Art. 19 cpv. 3
 Art. 20 cpv. 1
 Art. 27
 Art. 28a
+Art. 28a
+Art. 28a cpv. 1bis
 Art. 34 cpv. 1, a)
 Art. 43 cpv. 2
 Titolo 5.1.a
 Art. 44a
 Art. 44b
 
-18
-
 Decisione
 16.06.2010
+27.08.2021
+27.08.2021
+27.08.2021
+27.08.2021
 02.02.2016
 02.02.2016
 02.02.2016
 07.12.2011
 31.08.2018
+27.08.2021
+27.08.2021
 13.01.2015
 31.08.2018
 31.08.2018
@@ -917,11 +1005,17 @@ Decisione
 
 Entrata in vigore
 01.01.2011
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2013
 01.01.2019
+01.01.2022
+01.01.2022
 01.01.2016
 01.01.2020
 01.01.2020
@@ -930,10 +1024,16 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+introduzione
+modifica
+introduzione
+introduzione
 modifica
 modifica
 modifica
 revisione totale
+introduzione
+modifica titolo
 introduzione
 modifica
 abrogazione
@@ -942,12 +1042,20 @@ introduzione
 introduzione
 
 Rimando AGS
+2021-049
+2021-049
+2021-049
+2021-049
 2016-001
 2016-001
 2016-001
 2018-023
+2021-049
+2021-049
 2015-005
 2019-029
 2019-029
 2019-029
 2019-029
+
+19
