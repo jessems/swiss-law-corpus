@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/201982/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -14,13 +14,12 @@ format: "pdf"
 836.111
 
 Arbeitsmarktverordnung (AMV)
-vom 29.10.2003 (Stand 01.04.2021)
+vom 29.10.2003 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 41 Absatz 2 des Bundesgesetzes vom 6. Oktober 1989 über
-die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz,
-AVG)1) sowie Artikel 31 und 35 Absatz 1 des Arbeitsmarktgesetzes vom 23.
-Juni 2003 (AMG)2),
+gestützt auf Artikel 41 Absatz 2 des Bundesgesetzes vom 6. Oktober 1989
+über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)1) sowie Artikel 31 und 35 Absatz 1 des Arbeitsmarktgesetzes vom
+23. Juni 2003 (AMG)2),
 auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
@@ -130,7 +129,7 @@ Die Mitglieder der KAMKO werden gemäss der Verordnung vom 2. Juli 1980
 
 Expertinnen und Experten, beauftragte Personen sowie Vertreterinnen und
 Vertreter der Arbeitgeber- und Arbeitnehmerorganisationen in der KAMKO, die
-in gleicher Funktion tätig sind, erhalten eine mit der Auftragserteilung festgeleg te Entschädigung.
+in gleicher Funktion tätig sind, erhalten eine mit der Auftragserteilung festgelegte Entschädigung.
 3
 
 Diese Entschädigung wird auf Grund bundesrechtlich festgelegter oder für
@@ -255,6 +254,35 @@ eine Einwilligungserklärung bei der zu beurteilenden Person ein.
 Die Institutionen gemäss Artikel 14 AMG übermitteln der fallführenden Stelle
 nur die Personendaten, die zur Beurteilung notwendig sind.
 
+2.1b Öffentliche Arbeitsvermittlung *
+Art. 17e * Aufzeichnung von Kundengesprächen
+1
+Das AVA kann zur Qualitätssicherung und zur Weiterbildung von Mitarbeiterinnen und Mitarbeitern Video- und Audioaufzeichnungen von Gesprächen mit
+Kundinnen und Kunden erstellen.
+2
+
+Die Aufzeichnung der Gespräche ist nur mit ausdrücklicher Einwilligung aller
+Beteiligten erlaubt.
+Art. 17f * Einwilligung
+1
+Das AVA holt vor der Aufzeichnung der Gespräche die schriftliche Einwilligung aller beteiligten Personen ein.
+2
+
+Vor jedem aufzuzeichnenden Gespräch sind die betroffenen Kundinnen und
+Kunden darauf hinzuweisen, dass die Einwilligung freiwillig ist und jederzeit
+ohne Begründung widerrufen werden kann.
+3
+
+Den beteiligten Personen darf kein Nachteil erwachsen, wenn sie nicht einwilligen oder die Einwilligung widerrufen.
+Art. 17g * Vernichtung der Aufzeichnungen
+1
+Die Aufzeichnungen sind
+a
+b
+
+innerhalb von sechs Monaten seit der Aufzeichnung zu vernichten,
+umgehend zu vernichten, sobald die Beteiligten ihre Einwilligung widerrufen.
+
 2.2 Private Arbeitsvermittlung und Personalverleih
 Art. 18
 Abklärungen
@@ -263,30 +291,29 @@ Das AWI ist insbesondere berechtigt, *
 a
 b
 c*
-d*
 
 sich die Bücher vorlegen zu lassen,
 Inspektionen vorzunehmen,
 …
-für Untersuchungen und Abklärungen die Kantonspolizei und die Ortspolizeibehörden beizuziehen.
 
+836.111
+
+6
+
+d * für Untersuchungen und Abklärungen die Kantonspolizei und die Ortspolizeibehörden beizuziehen.
 Art. 19
 Kaution
 1
 Die nach bundesrechtlichen Vorschriften zu leistende Kaution ist bei folgenden Stellen zu hinterlegen:
-a*
-b*
-
-in Form einer Bürgschaft, Garantieversicherung oder Kautionsversicherung beim AWI,
-in Form von Kassenobligationen oder Bareinlagen bei einer in der
+a * in Form einer Bürgschaft, Garantieversicherung oder Kautionsversicherung beim AWI,
+b * in Form von Kassenobligationen oder Bareinlagen bei einer in der
 Schweiz tätigen Bank unter Vorlage einer entsprechenden Bankbescheinigung beim AWI.
 
 3 Kantonale arbeitsmarktliche Massnahmen
 Art. 20
 Beiträge an Einzelpersonen
 1
-Mit Ausnahme der Taggelder sind zugunsten von Einzelpersonen die gleichen
-Massnahmen möglich, wie sie das Bundesrecht vorsieht.
+Mit Ausnahme der Taggelder sind zugunsten von Einzelpersonen die gleichen Massnahmen möglich, wie sie das Bundesrecht vorsieht.
 2
 
 Die bundesrechtlichen Bestimmungen über Kosten und Dauer arbeitsmarktlicher Massnahmen gelten grundsätzlich auch für kantonale Beiträge.
@@ -294,11 +321,6 @@ Die bundesrechtlichen Bestimmungen über Kosten und Dauer arbeitsmarktlicher Mas
 
 Ausnahmen sind zulässig, sofern sie für die berufliche Eingliederung nötig
 sind.
-
-836.111
-
-6
-
 Art. 21
 Beiträge an Organisationen und Firmen
 1
@@ -314,12 +336,15 @@ Firmen für innerbetriebliche Umschulungen zur Vermeidung von Entlassungen.
 2
 Es besteht kein Rechtsanspruch auf einen Beitrag.
 3
+4
 
 Beiträge können mit Auflagen und Bedingungen verbunden werden.
 
-4
-
 Wiederkehrende Beiträge werden in der Regel gestützt auf einen Leistungsvertrag ausgerichtet.
+
+7
+
+836.111
 
 4 Einsprachen, Zusammenarbeitsverträge und Kontierung
 Art. 22 *
@@ -349,17 +374,6 @@ Recht zu beurteilen.
 Die Aufgabendelegation gemäss Artikel 5 der Verordnung vom 3. März 1982
 über die Zulassung ausländischer Erwerbstätiger 2) an die Gemeinden Bern,
 Biel und Thun kann längstens bis zum 31.Dezember 2004 weitergeführt werden.
-
-1)
-2)
-
-BSG 836.11
-Aufgehoben, siehe Art. 26
-
-7
-
-836.111
-
 Art. 26
 Aufhebung von Erlassen
 1
@@ -377,6 +391,16 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
+1)
+2)
+
+BSG 836.11
+Aufgehoben, siehe Art. 26
+
+836.111
+
+8
+
 A1 Anhang 1 *
 Bern, 29. Oktober 2003
 
@@ -386,9 +410,9 @@ Der Staatsschreiber: Nuspliger
 
 Vom eidgenössischen Volkswirtschaftsdepartement genehmigt am 4. Dezember 2003
 
-836.111
+9
 
-8
+836.111
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -611,7 +635,7 @@ BAG-Fundstelle
 21-016
 21-016
 
-9
+836.111
 Beschluss
 17.02.2021
 17.02.2021
@@ -624,8 +648,12 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
 
-836.111
+10
 Inkrafttreten
 01.04.2021
 01.04.2021
@@ -638,6 +666,10 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. 14 Abs. 1
@@ -651,6 +683,10 @@ Art. 18 Abs. 1
 Art. 19 Abs. 1, a
 Art. 19 Abs. 1, b
 Art. 23 Abs. 1
+Titel 2.1b
+Art. 17e
+Art. 17f
+Art. 17g
 
 Änderung
 geändert
@@ -664,6 +700,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-016
@@ -677,10 +717,14 @@ BAG-Fundstelle
 21-016
 21-016
 21-016
+21-105
+21-105
+21-105
+21-105
+
+11
 
 836.111
-
-10
 
 Änderungstabelle - nach Artikel
 Element
@@ -725,7 +769,7 @@ Art. 17b Abs. 3
 Art. 17c
 Art. 17c
 Art. 17d
-Art. 18 Abs. 1
+Titel 2.1b
 
 Beschluss
 29.10.2003
@@ -769,7 +813,7 @@ Beschluss
 19.09.2007
 26.10.2016
 26.10.2016
-17.02.2021
+17.11.2021
 
 Inkrafttreten
 01.01.2004
@@ -813,7 +857,7 @@ Inkrafttreten
 01.01.2008
 01.01.2017
 01.01.2017
-01.04.2021
+01.01.2022
 
 Änderung
 Erstfassung
@@ -857,7 +901,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
-geändert
+eingefügt
 
 BAG-Fundstelle
 03-99
@@ -901,10 +945,14 @@ BAG-Fundstelle
 07-100
 16-069
 16-069
-21-016
+21-105
 
-11
+836.111
 Element
+Art. 17e
+Art. 17f
+Art. 17g
+Art. 18 Abs. 1
 Art. 18 Abs. 1, c
 Art. 18 Abs. 1, d
 Art. 19 Abs. 1, a
@@ -917,8 +965,12 @@ Art. 24
 Art. 25 Abs. 2
 Titel A1
 
-836.111
+12
 Beschluss
+17.11.2021
+17.11.2021
+17.11.2021
+17.02.2021
 14.10.2009
 26.10.2016
 26.10.2016
@@ -932,6 +984,10 @@ Beschluss
 12.09.2012
 
 Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2021
 01.01.2010
 01.01.2017
 01.01.2017
@@ -945,6 +1001,10 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -958,6 +1018,10 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+21-105
+21-105
+21-105
+21-016
 09-119
 16-069
 16-069
