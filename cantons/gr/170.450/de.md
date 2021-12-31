@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "de"
-version: "2021-12-31"
-source: "https://www.lexfind.ch/tolv/211245/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.450
 
 Gesetz über die Pensionskasse Graubünden (PKG)
-Vom 23. April 2013 (Stand 31. Dezember 2021)
+Vom 23. April 2013 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -73,75 +73,75 @@ Grundsätze
 Für die Pensionskasse gilt der Grundsatz der Vollkapitalisierung.
 2
 Die Altersleistungen werden nach dem Beitragsprimat berechnet. Die temporären
-Invaliden- und die temporären Hinterlassenenleistungen werden in Prozenten des
-versicherten Lohnes bestimmt.
+Invalidenleistungen und die Hinterlassenenleistungen werden in Prozenten des versicherten Lohnes bestimmt. *
 Art. 6
 Angeschlossene Arbeitgebende
 1
 Der Kanton Graubünden und seine selbständigen öffentlich-rechtlichen Anstalten
 versichern ihre Mitarbeitenden obligatorisch bei der Pensionskasse.
 2
-Die Graubündner Kantonalbank, die Gemeinden, die Gemeindeverbände und andere öffentlich-rechtliche Körperschaften gelten als freiwillig angeschlossen.
+Die Graubündner Kantonalbank, die Gemeinden, die Gemeindeverbände und andere Institutionen mit vorwiegend öffentlichen Aufgaben können vertraglich angeschlossen werden. *
 3
-Die Verwaltungskommission kann privatrechtliche Institutionen, die vorwiegend
-öffentliche Aufgaben erfüllen, als freiwillige Anschlüsse aufnehmen.
+…*
 4
-Die Verwaltungskommission bestimmt, welche Arbeitnehmenden nicht zu versichern sind.
+Die Verwaltungskommission bestimmt, welche Arbeitnehmenden versichert werden. *
 Art. 7
 Versicherter Lohn
 1
-Versichert wird der Jahreslohn vermindert um einen Koordinationsabzug von 25
-Prozent dieses Jahreslohnes. Der Koordinationsabzug beträgt jedoch mindestens 125
-Prozent der jährlichen minimalen einfachen AHV-Altersrente.
+Versichert wird der AHV-Jahreslohn vermindert um einen Koordinationsabzug.
+Der Koordinationsabzug beträgt 25 Prozent des AHV-Jahreslohnes, jedoch höchstens sieben Achtel der maximalen jährlichen AHV-Altersrente. Der maximale
+Abzug wird entsprechend dem Beschäftigungsgrad herabgesetzt. Die Eintrittsschwelle liegt beim BVG-Mindestlohn. *
 2
-Der Jahreslohn entspricht dem voraussichtlichen Jahresgrundlohn einschliesslich
-des 13. Monatslohns. Gelegentlich anfallende Lohnbestandteile, Sozialzulagen, variable oder vorübergehende Zulagen werden nicht versichert.
-3
-Der höchstversicherbare Lohn entspricht 75 Prozent des maximalen Jahreslohnes
-gemäss kantonaler Besoldungsskala.
+Der für die Bestimmung des versicherten Lohns massgebende Jahreslohn entspricht dem voraussichtlichen Jahresgrundlohn einschliesslich des 13. Monatslohns.
+Gelegentlich anfallende Lohnbestandteile, Sozialzulagen, variable oder vorübergehende Zulagen werden nicht versichert. *
 
 2
 
 170.450
+3
+
+Der höchstversicherbare Lohn entspricht dem maximalen Jahreslohn gemäss
+kantonaler Gehaltsskala abzüglich des Koordinationsabzugs. Für teilzeitbeschäftigte
+Versicherte wird das Maximum des versicherten Lohns entsprechend dem Beschäftigungsgrad herabgesetzt. *
 Art. 8
 Beiträge
 1
-Die Sparbeiträge sind altersabhängig gestaffelt und betragen in Prozenten des versicherten Lohnes: *
-BVG-Alter
+Die Sparbeiträge sind altersabhängig gestaffelt und betragen im Standardbeitragsplan in Prozenten des versicherten Lohnes: *
+Alter
 
 Sparbeiträge
 
 20–24
 
-7,0
+14,0 *
 
 25–29
 
-9,0
+15,0 *
 
 30–34
 
-11,0
+17,0 *
 
 35–39
 
-13,0
+19,0 *
 
 40–44
 
-15,0
+22,0 *
 
 45–49
 
-18,0
+25,0 *
 
-50–54
+50 und älter *
 
-20,0
+27,5 *
 
-55 und höher
+... *
 
-22,0
+…
 
 2
 
@@ -153,11 +153,10 @@ Art. 9
 Leistungen
 1
 Die Versicherungsleistungen werden von der Verwaltungskommission festgelegt.
-Art. 10
-Besitzstand
-1
-Die anlässlich der Totalrevision der Pensionskassenverordnung per 1. Januar 2001
-zur Besitzstandswahrung eingeführten Zusatzgutschriften werden weitergeführt.
+Art. 10 *
+
+…
+
 Art. 11
 Weitere Pläne
 1
@@ -168,14 +167,14 @@ Massnahmen bei Unterdeckung
 Die Verwaltungskommission beschliesst über Massnahmen bei Unterdeckung. Die
 Massnahmen müssen dem Grad der Unterdeckung angemessen und Teil eines ausgewogenen Gesamtkonzeptes sein. Sie müssen innert nützlicher Frist umsetzbar sein
 und innert angemessener Frist zu Behebung der Unterdeckung führen.
-2
-Insbesondere können von den angeschlossenen Arbeitgebenden und den versicherten Personen Sanierungsbeiträge erhoben werden und kann der BVG-Mindestzinssatz für die Verzinsung der Sparguthaben unterschritten werden.
 
 3
 
 170.450
-3
+2
 
+Insbesondere können von den angeschlossenen Arbeitgebenden und den versicherten Personen Sanierungsbeiträge erhoben werden und kann der BVG-Mindestzinssatz für die Verzinsung der Sparguthaben unterschritten werden.
+3
 Die Arbeitgebenden haben mindestens die Hälfte der Sanierungsbeiträge zu übernehmen. Die Sanierungsbeiträge zählen nicht zum Sparguthaben.
 Art. 12a *
 Garantie für laufende Renten
@@ -223,23 +222,158 @@ Beschluss
 23.04.2013
 12.06.2014
 26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
 
 Inkrafttreten
 01.01.2014
 01.01.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+26.08.2021
+
+01.01.2022
 31.12.2021
 
 Element
 Erlass
 Art. 8 Abs. 1
+Art. 5 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 8 Abs. 1
+Art. 8 Abs. 1, Tabelle,
+"20–24" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"25–29" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"30–34" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"35–39" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"40–44" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"45–49" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"50 und älter"
+Art. 8 Abs. 1, Tabelle,
+"50 und älter" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"..."
+Art. 10
 Art. 12a
 
 Änderung
 Erstfassung
 geändert
-eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+
+geändert
+
+2021-045
+
+geändert
+
+2021-045
+
+geändert
+
+2021-045
+
+geändert
+
+2021-045
+
+geändert
+
+2021-045
+
+umbenannt
+
+2021-045
+
+geändert
+
+2021-045
+
+aufgehoben
+
+2021-045
+
+aufgehoben
+eingefügt
+
+2021-045
 2021-045
 
 5
@@ -249,25 +383,160 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 5 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
 Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1, Tabelle,
+"20–24" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"25–29" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"30–34" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"35–39" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"40–44" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"45–49" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"50 und älter"
+Art. 8 Abs. 1, Tabelle,
+"50 und älter" / "Sparbeiträge"
+Art. 8 Abs. 1, Tabelle,
+"..."
+Art. 10
 Art. 12a
 
 6
 
 Beschluss
 23.04.2013
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
 12.06.2014
+26.08.2021
 26.08.2021
 
 Inkrafttreten
 01.01.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2015
-31.12.2021
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
 geändert
-eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+umbenannt
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+aufgehoben
+
+2021-045
+
+26.08.2021
+26.08.2021
+
+01.01.2022
+31.12.2021
+
+aufgehoben
+eingefügt
+
+2021-045
 2021-045
