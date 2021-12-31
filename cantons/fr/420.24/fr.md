@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.24"
 title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/6555/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/6994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif au personnel enseignant dépendant de la Direction de l'écon
 
 (RPEns DEE)
 
-du 11.10.2011 (version entrée en vigueur le 01.07.2020)
+du 11.10.2011 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -142,12 +142,12 @@ Arrête:
 - a) un mois pour un engagement inférieur à quatre mois;
 - b) deux mois pour un engagement inférieur à six mois;
 - c) quatre mois pour un engagement inférieur à douze mois;
-- d) six mois pour un engagement d'un an;
-- e) un an pour un engagement de plus d'un an ou de durée indéterminée.
+- d) …
+- e) six mois pour un engagement d'un an ou plus ainsi que pour un engagement de durée indéterminée.
 
 <sup>2</sup> Durant la période probatoire, les rapports de service peuvent être résiliés librement de part et d'autre, par lettre recommandée.
 
-<sup>3</sup> Durant les trois premiers mois de la période probatoire, les rapports de service peuvent être résiliés de part et d'autre une semaine d'avance pour la fin d'une semaine. Dès le quatrième mois, le délai de résiliation est d'un mois d'avance pour la fin d'un mois.
+<sup>3</sup> Durant les deux premiers mois de la période probatoire, les rapports de service peuvent être résiliés de part et d'autre une semaine d'avance pour la fin d'une semaine. Dès le troisième mois, le délai de résiliation est d'un mois d'avance pour la fin d'un mois.
 
 <sup>4</sup> L'autorité d'engagement peut renoncer, dès l'engagement, à tout ou partie de la période probatoire, lorsque l'enseignant ou l'enseignante a déjà exercé antérieurement la fonction concernée. De même, l'autorité d'engagement peut imposer une période probatoire à l'enseignant ou à l'enseignante qui, en cours d'emploi, augmente son taux d'activité de manière significative.
 
@@ -549,6 +549,9 @@ Arrête:
 | 29.06.2020 | Art. 16 al. 3 | abrogé | 01.07.2020 | 2020_083 |
 | 29.06.2020 | Art. 28 al. 4 | modifié | 01.07.2020 | 2020_083 |
 | 29.06.2020 | Art. 54a | introduit | 01.07.2020 | 2020_083 |
+| 30.11.2021 | Art. 14 al. 1, d) | abrogé | 01.01.2022 | 2021_159 |
+| 30.11.2021 | Art. 14 al. 1, e) | modifié | 01.01.2022 | 2021_159 |
+| 30.11.2021 | Art. 14 al. 3 | modifié | 01.01.2022 | 2021_159 |
 
 # Tableau des modifications – Par article
 
@@ -566,6 +569,9 @@ Arrête:
 | Art. 9 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 11 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 14 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 14 al. 1, d) | abrogé | 30.11.2021 | 01.01.2022 | 2021_159 |
+| Art. 14 al. 1, e) | modifié | 30.11.2021 | 01.01.2022 | 2021_159 |
+| Art. 14 al. 3 | modifié | 30.11.2021 | 01.01.2022 | 2021_159 |
 | Art. 15 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 16 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 16 al. 2 | abrogé | 29.06.2020 | 01.07.2020 | 2020_083 |
