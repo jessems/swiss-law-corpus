@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/211142/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "pdf"
 ---
 
 17.3
 Gesetz über die Videoüberwachung (VidG)
-vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2012)
+vom 07.12.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 12, 24 und 38 der Verfassung des Kantons Freiburg
@@ -45,7 +45,6 @@ Dieses Gesetz gilt nicht für die Videoüberwachung:
 a) die von einem Gericht oder der Polizei angeordnet wird;
 b) die von den Wildhütern-Fischereiaufsehern für die Beobachtung der
 Wildtiere und der Pflanzenwelt eingerichtet wird.
-
 1
 
 17.3
@@ -133,7 +132,6 @@ Oberamtsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten b
 Direktion des Staatsrates, welcher sie angehören oder zugeordnet sind oder in
 deren Zuständigkeitsbereich die Tätigkeit fällt, die im zu überwachenden
 Raum ausgeübt wird.
-
 3
 
 17.3
@@ -194,29 +192,39 @@ Videoüberwachung – G
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 07.12.2010
+07.10.2021
 
 Berührtes Element
 Erlass
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2012
 2010_149
+01.01.2022
+2021_121
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 07.12.2010
+07.10.2021
 
 5
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2012
 2010_149
+01.01.2022
+2021_121

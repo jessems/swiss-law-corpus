@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "17.3"
 title: "Gesetz über die Videoüberwachung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/211142/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6480"
 format: "pdf"
 ---
 
 17.3
 Loi sur la vidéosurveillance (LVid)
-du 07.12.2010 (version entrée en vigueur le 01.01.2012)
+du 07.12.2010 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 12, 24 et 38 de la Constitution du canton de Fribourg du 16
@@ -205,38 +205,48 @@ Adoption
 Elément touché
 
 07.12.2010
+07.10.2021
 
 Acte
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.01.2012
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2012
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2010_149
+2021_121
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 07.12.2010
+07.10.2021
 
 5
 
 2010_149
+2021_121
