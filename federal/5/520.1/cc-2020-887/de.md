@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Bundesgesetz vom 20. Dezember 2019 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-887-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-887-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
 520.1
 
-Bundesgesetzüber den Bevölkerungsschutz und den Zivilschutz
+Bundesgesetz <br>über den Bevölkerungsschutz und den Zivilschutz
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
 
-vom 20. Dezember 2019 (Stand am 1. Januar 2021)
+vom 20. Dezember 2019 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1092,7 +1092,7 @@ Es bearbeitet die Personendaten der Kursteilnehmenden zur Durchführung der Ausb
 
 <sup>4</sup> Die Daten nach Absatz 3 werden nach der Entlassung aus der Schutzdienstpflicht während fünf Jahren aufbewahrt und dann vernichtet.
 
-<sup>5</sup> Das BABS und die Kantone sind berechtigt, zur Wahrnehmung ihrer Kontrollaufgaben die Versichertennummer nach Artikel 50*c*des Bundesgesetzes vom 20. Dezember 1946[^13] über die Alters- und Hinterlassenenversicherung der Personen, über die sie Daten bearbeiten, systematisch zu verwenden.
+<sup>5</sup> …[^13]
 
 ###### Art. 94 Bekanntgabe von Daten
 
@@ -1162,7 +1162,7 @@ II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^18]
+…[^18]
 
 [^1]: SR 101
 [^2]: BBl 2019 521
@@ -1176,7 +1176,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^10]: SR 0.518.521
 [^11]: SR 220
 [^12]: SR 220
-[^13]: SR 831.10
+[^13]: Aufgehoben durch Anhang Ziff. 17 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^14]: SR 833.1
 [^15]: AS 2003 4187
 [^16]: BRB vom 11. Nov. 2020
