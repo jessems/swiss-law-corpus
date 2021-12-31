@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/3/1"
 title: "Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2021-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/3/1/versions/2230/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/3/1/versions/2265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7542"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung \*
 
 (Gesundheitsberufeverordnung, GesBV)
 
-Vom 12.08.2008 (Stand 01.04.2021)
+Vom 12.08.2008 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^1], Artikel 23, 24, 26, 30a und 36 des Gesundheitsgesetzes[^2], Artikel 35 des Kantonalen Tierschutz- und Tierseuchengesetzes[^3], die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Interkantonale Vereinbarung)[^4], das Medizinalberufegesetz[^5], das Psychologieberufegesetz[^6] sowie das Gesundheitsberufegesetz[^7], \*
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^1], Artikel 23, 24, 26, 30a und 36 des Gesundheitsgesetzes[^2], Artikel 35 des Kantonalen Tierschutz- und Tierseuchengesetzes[^3], die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Interkantonale Vereinbarung)[^4], das Medizinalberufegesetz[^5], das Psychologieberufegesetz[^6], das Gesundheitsberufegesetz[^7] sowie das Bundesgesetz über die Krankenversicherung[^8], \*
 
 erlässt:
 
@@ -33,25 +33,26 @@ erlässt:
 - b. \* die berufsspezifischen Bewilligungsvoraussetzungen;
 - c. \* …
 - d. \* die Rechte und Pflichten des Bewilligungsinhabers oder der Bewilligungsinhaberin;
-- e. die bewilligungspflichtigen Einrichtungen.
+- e. \* die bewilligungspflichtigen Einrichtungen;
+- f. \* das Verfahren zur Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (Zulassung).
 
 <sup>2</sup> Das Verzeichnis der bewilligungspflichtigen Gesundheitsberufe samt den zugehörigen Regelungen im Anhang ist integrierender Bestandteil dieser Verordnung.
 
 ###### Art. 1a \* Vollzugsbehörden
 
-<sup>1</sup> Zuständiges Departement ist das Departement Finanzen und Gesundheit (Departement). Es ist die kantonale Aufsichtsbehörde im Sinne von Artikel 41 des Medizinalberufegesetzes, Artikel 28 des Psychologieberufegesetzes, Artikel 17 des Gesundheitsberufegesetzes sowie Artikel 12b der Interkantonalen Vereinbarung. \*
+<sup>1</sup> Zuständiges Departement ist das Departement Finanzen und Gesundheit (Departement). Es ist die kantonale Aufsichtsbehörde im Sinne von Artikel 41 des Medizinalberufegesetzes, Artikel 28 des Psychologieberufegesetzes, Artikel 17 des Gesundheitsberufegesetzes, Artikel 12b der Interkantonalen Vereinbarung sowie Artikel 38 des Bundesgesetzes über die Krankenversicherung. \*
 
 <sup>2</sup> Zuständige kantonale Verwaltungsbehörde ist die Hauptabteilung Gesundheit (Hauptabteilung). Sie ist insbesondere zuständig für:
 
-- a. die Überwachung des Bewilligungswesens;
-- b. \* die Erteilung von Bewilligungen sowie die Führung des diesbezüglichen Schriftenverkehrs;
+- a. \* die Überwachung des Bewilligungs- und Zulassungswesens;
+- b. \* die Erteilung von Bewilligungen und Zulassungen sowie die Führung des diesbezüglichen Schriftenverkehrs;
 - c. das Ausstellen von Bescheinigungen;
 - d. die Aktualisierung der bundes- und kantonalen Beruferegister;
 - e. die Entgegennahme von Meldungen.
 
 ###### Art. 2 Meldepflicht
 
-<sup>1</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin meldet der Hauptabteilung jede Tatsache, die für die Bewilligung von Belang ist. Dazu gehören namentlich: \*
+<sup>1</sup> Der Inhaber oder die Inhaberin einer Bewilligung oder einer Zulassung meldet der Hauptabteilung jede Tatsache, die für die Bewilligung und die Zulassung von Belang ist. Dazu gehören namentlich: \*
 
 - a. \* die Aufnahme und Verlegung der Tätigkeit unter Angabe des Standortes;
 - b. \* die Ausübung der Tätigkeit an mehr als einem Standort;
@@ -118,7 +119,7 @@ erlässt:
 
 ###### Art. 6 Bewilligung eines anderen Kantons
 
-<sup>1</sup> Bei Personen, die im Besitze der Berufsausübungsbewilligung eines anderen Kantons sind, entscheidet die Hauptabteilung nach Massgabe des Binnenmarktgesetzes[^8] über die Anerkennung der Bewilligung oder den anderweitigen Erwerb der erforderlichen Kenntnisse. \*
+<sup>1</sup> Bei Personen, die im Besitze der Berufsausübungsbewilligung eines anderen Kantons sind, entscheidet die Hauptabteilung nach Massgabe des Binnenmarktgesetzes[^9] über die Anerkennung der Bewilligung oder den anderweitigen Erwerb der erforderlichen Kenntnisse. \*
 
 <sup>2</sup> Personen gemäss Absatz 1 haben für die Erteilung der Berufsausübungsbewilligung im Kanton Glarus folgende Unterlagen einzureichen: \*
 
@@ -184,6 +185,8 @@ erlässt:
 - c. \* …
 - d. für die erstmalige Betriebsbewilligung:
 - e. für die Erneuerung der Betriebsbewilligung:
+- e1. \* für die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung:
+- e2. \* für die Bestätigung, dass die persönlichen Anforderungen für die Tätigkeit in einer Organisation zulasten der obligatorischen Krankenpflegeversicherung erfüllt sind:
 - f. für die Ausstellung von Bescheinigungen:
 - g. für das Vornehmen von Mutationen (je nach Aufwand):
 
@@ -245,7 +248,7 @@ erlässt:
 - d. \* Chiropraktorin oder Chiropraktor: 1. eidg. Diplom oder ein von der MEBEKO als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
 - e. \* Dentalhygienikerin oder Dentalhygieniker: eidg. anerkanntes Diplom einer höheren Fachschule (dipl. Dentalhygienikerin HF oder dipl. Dentalhygieniker HF) oder ein vom Schweizerischen Roten Kreuz (SRK) als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die Fachperson betreibt dentalhygienische Diagnostik, berät Patientinnen und Patienten bezüglich Mundhygiene und Prophylaxe und weiterem Behandlungsbedarf. – Dentalhygienische Leistungen, welche über den vorliegenden Tätigkeitsbereich hinausgehen, insbesondere parodontaltherapeutische Leistungen, dürfen von der Fachperson nur auf Verordnung einer Zahnärztin oder eines Zahnarztes beziehungsweise einer Ärztin oder eines Arztes erbracht werden und nur soweit, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen. – Die Behandlung von medizinischen Risikopatientinnen oder -patienten sowie die Durchführung von Leitungs-, Lokal- oder Oberflächenanästhesie sind der Fachperson grundsätzlich untersagt. Ausnahmebewilligungen für Lokal- und Oberflächenanästhesieanwendungen sind bei der Hauptabteilung einzuholen;
 - f. \* Drogistin oder Drogist: eidg. anerkanntes Diplom einer höheren Fachschule (dipl. Drogistin HF oder dipl. Drogist HF) oder ein vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) als gleichwertig anerkannter ausländischer Ausbildungsabschluss. Die Fachperson führt als verantwortliche Leitung eine Drogerie;
-- g. \* Ergotherapeutin oder Ergotherapeut: Bachelor of Science in Ergotherapie FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung[^9] anerkannter ausländischer Bildungsabschluss oder ein gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung[^10];
+- g. \* Ergotherapeutin oder Ergotherapeut: Bachelor of Science in Ergotherapie FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung[^10] anerkannter ausländischer Bildungsabschluss oder ein gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung[^11];
 - h. \* Ernährungsberaterin oder Ernährungsberater: Bachelor of Science in Ernährung und Diätetik FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung anerkannter ausländischer Bildungsabschluss oder ein gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung;
 - i. \* …
 - k. \* Hebamme oder Entbindungspfleger: Bachelor of Science in Hebamme FH oder ein gemäss der Gesundheitsberufeanerkennungsverordnung anerkannter ausländischer Bildungsabschluss oder ein gleichgestellter inländischer Bildungsabschluss. Die berufsspezifischen Kompetenzen richten sich nach der Gesundheitsberufekompetenzverordnung;
@@ -396,6 +399,15 @@ SBE XI/1 9
 | 21.01.2020 | 01.02.2020 | Art. A1-1 Abs. 1, r. | geändert | SBE 2020 02 |
 | 21.01.2020 | 01.02.2020 | Art. A1-1 Abs. 1, s. | geändert | SBE 2020 02 |
 | 16.03.2021 | 01.04.2021 | Art. A1-1 Abs. 1, a. | geändert | SBE 2021 08 |
+| 21.12.2021 | 01.01.2022 | Ingress | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1 Abs. 1, e. | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1 Abs. 1, f. | eingefügt | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1a Abs. 1 | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1a Abs. 2, a. | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1a Abs. 2, b. | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 2 Abs. 1 | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 13a Abs. 1, e1. | eingefügt | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 13a Abs. 1, e2. | eingefügt | SBE 2021 42 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -405,16 +417,23 @@ SBE XI/1 9
 | Erlasstitel | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Ingress | 21.01.2020 | 01.02.2020 | geändert | SBE 2020 02 |
+| Ingress | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 42 |
 | Art. 1 | 19.12.2017 | 01.01.2018 | Sachüberschrift geänd. | SBE 2017 34 |
 | Art. 1 Abs. 1, a. | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Art. 1 Abs. 1, b. | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Art. 1 Abs. 1, c. | 19.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 34 |
 | Art. 1 Abs. 1, d. | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
+| Art. 1 Abs. 1, e. | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 42 |
+| Art. 1 Abs. 1, f. | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 42 |
 | Art. 1a | 19.12.2017 | 01.01.2018 | eingefügt | SBE 2017 34 |
 | Art. 1a Abs. 1 | 21.01.2020 | 01.02.2020 | geändert | SBE 2020 02 |
+| Art. 1a Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 42 |
+| Art. 1a Abs. 2, a. | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 42 |
 | Art. 1a Abs. 2, b. | 21.01.2020 | 01.02.2020 | geändert | SBE 2020 02 |
+| Art. 1a Abs. 2, b. | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 42 |
 | Art. 2 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Art. 2 Abs. 1 | 21.01.2020 | 01.02.2020 | geändert | SBE 2020 02 |
+| Art. 2 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | SBE 2021 42 |
 | Art. 2 Abs. 1, a. | 19.12.2017 | 01.01.2018 | eingefügt | SBE 2017 34 |
 | Art. 2 Abs. 1, b. | 19.12.2017 | 01.01.2018 | eingefügt | SBE 2017 34 |
 | Art. 2 Abs. 1, c. | 19.12.2017 | 01.01.2018 | eingefügt | SBE 2017 34 |
@@ -479,6 +498,8 @@ SBE XI/1 9
 | Art. 13 Abs. 2 | 19.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 34 |
 | Art. 13a | 19.12.2017 | 01.01.2018 | eingefügt | SBE 2017 34 |
 | Art. 13a Abs. 1, c. | 21.01.2020 | 01.02.2020 | aufgehoben | SBE 2020 02 |
+| Art. 13a Abs. 1, e1. | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 42 |
+| Art. 13a Abs. 1, e2. | 21.12.2021 | 01.01.2022 | eingefügt | SBE 2021 42 |
 | Art. 13a Abs. 1a | 21.01.2020 | 01.02.2020 | eingefügt | SBE 2020 02 |
 | Art. 15a | 19.12.2017 | 01.01.2018 | eingefügt | SBE 2017 34 |
 | Art. 15b | 21.01.2020 | 01.02.2020 | eingefügt | SBE 2020 02 |
@@ -535,6 +556,7 @@ SBE XI/1 9
 [^5]: SR 811.11
 [^6]: SR 935.81
 [^7]: SR 811.21
-[^8]: SR 943.02
-[^9]: SR 811.214
-[^10]: SR 811.212
+[^8]: SR 832.10
+[^9]: SR 943.02
+[^10]: SR 811.214
+[^11]: SR 811.212
