@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/17"
 title: "Verordnung vom 25. November 2015 über elektrische Niederspannungserzeugnisse (NEV)"
 short: "NEV"
 lang: "de"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/17/20160420/de/xml/fedlex-data-admin-ch-eli-cc-2016-17-20160420-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/17/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-17-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über elektrische Niederspannungserzeugnisse
 
 (NEV)
 
-vom 25. November 2015 (Stand am 20. April 2016)
+vom 25. November 2015 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -47,16 +47,22 @@ In dieser Verordnung gelten als:
 
 - a. *Bereitstellung auf dem Markt:* jede entgeltliche oder unentgeltliche Abgabe eines Niederspannungserzeugnisses zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Schweizer Markt im Rahmen einer Geschäftstätigkeit;
 - b. *Inverkehrbringen:* die erstmalige Bereitstellung eines Niederspannungserzeugnisses auf dem Schweizer Markt.
-- c. *Wirtschaftsakteurin:*die Herstellerin, die Bevollmächtigte, die Importeurin und die Händlerin.
+- b<sup>bis</sup>.[^6] *Herstellerin:* jede natürliche oder juristische Person, die ein Niederspannungserzeugnis herstellt oder entwickeln oder herstellen lässt und dieses Erzeugnis unter ihrem eigenen Namen oder ihrer eigenen Handelsmarke in Verkehr bringt;
+- b<sup>ter</sup>.[^7] *bevollmächtigte Person:* jede in der Schweiz niedergelassene natürliche oder juristische Person, die von einer Herstellerin schriftlich beauftragt wurde, in ihrem Namen bestimmte Aufgaben wahrzunehmen;
+- b<sup>quater</sup>.[^8] Importeurin*:* jede in der Schweiz niedergelassene natürliche oder juristische Person, die ein Niederspannungserzeugnis aus dem Ausland in Verkehr bringt;
+- b<sup>quinquies</sup>.[^9] *Händlerin:* jede natürliche oder juristische Person in der Lieferkette, die ein Niederspannungserzeugnis auf dem Markt bereitstellt, mit Ausnahme der Herstellerin oder der Importeurin;
+- b<sup>sexies</sup>.[^10] *Fulfilment-Dienstleisterin:* jede natürliche oder juristische Person, die im Rahmen einer Geschäftstätigkeit mindestens zwei der folgenden Dienstleistungen anbietet: Lagerhaltung, Verpackung, Adressierung und Versand von Niederspannungserzeugnissen, ohne deren Eigentümerin zu sein; ausgenommen sind Postdienste nach Artikel 2 Buchstabe a des Postgesetzes vom 17. Dezember 2010[^11] und alle sonstigen Warenverkehrsdienstleistungen;
+- b<sup>septies</sup>.[^12] *Anbieterin von Dienstleistungen der Informationsgesellschaft:* jede natürliche oder juristische Person, die, in der Regel gegen Entgelt, über das Internet und auf individuelle Anforderung einer Empfängerin eine Dienstleistung erbringt;
+- c.[^13] *Wirtschaftsakteurin:*die Herstellerin, die bevollmächtigte Person, die Importeurin, die Händlerin und die Fulfilment-Dienstleisterin;
 - d. *Harmonisierte Normen:*die harmonisierten Normen nach der Gesetzgebung über die Produktesicherheit.
 
-<sup>2</sup> Der Bereitstellung auf dem Schweizer Markt gleichgestellt ist die Inbetriebnahme von Produkten zu gewerblichen Zwecken im eigenen Betrieb, falls zuvor keine Bereitstellung auf dem Markt stattgefunden hat.
+<sup>2</sup> Der Bereitstellung auf dem Schweizer Markt gleichgestellt ist die Inbetriebnahme von Niederspannungserzeugnissen zu gewerblichen Zwecken im eigenen Betrieb, falls zuvor keine Bereitstellung auf dem Markt stattgefunden hat.[^14]
 
-<sup>3</sup> Im Übrigen gelten die Begriffsbestimmungen nach Artikel 2 der EU-Niederspannungsrichtlinie[^6] mit Ausnahme von Artikel 2 Ziffer 9. Zudem gelten die Ausdrucksentsprechungen nach dem Anhang dieser Verordnung.
+<sup>3</sup> Im Übrigen gelten die Begriffsbestimmungen nach Artikel 2 der EU-Niederspannungsrichtlinie[^15] mit Ausnahme von Artikel 2 Ziffer 9. Zudem gelten die Ausdrucksentsprechungen nach dem Anhang dieser Verordnung.
 
-###### Art. 3 Sicherheit
+###### Art. 3[^16] Sicherheit
 
-Niederspannungserzeugnisse dürfen nur auf dem Markt bereitgestellt werden, wenn sie den anerkannten Regeln der Technik entsprechen und bei bestimmungsgemässem Aufbau, Unterhalt und Gebrauch Gesundheit und Sicherheit von Personen Haustieren und Sachen nicht gefährden.
+Niederspannungserzeugnisse dürfen nur auf dem Markt bereitgestellt werden, wenn sie den anerkannten Regeln der Technik entsprechen und bei bestimmungsgemässem Aufbau, Unterhalt und Gebrauch die Sicherheit von Personen, Haustieren und Sachen nicht gefährden.
 
 # 2. Kapitel: Bereitstellung von neuen Niederspannungserzeugnissen auf dem Markt
 
@@ -64,24 +70,26 @@ Niederspannungserzeugnisse dürfen nur auf dem Markt bereitgestellt werden, wenn
 
 ###### Art. 4 Pflichten
 
-<sup>1</sup> Die Pflichten der Wirtschaftsakteurinnen richten sich nach den Artikeln 6–9 und den darin genannten Anhängen I und III der EU-Niederspannungsrichtlinie[^7], soweit sich diese nicht aus dieser Verordnung ergeben. Das Eidgenössische Starkstrominspektorat (ESTI) ist die nach diesen Artikeln zuständige Behörde.
+<sup>1</sup> Die Pflichten der Wirtschaftsakteurinnen richten sich nach den Artikeln 6–9 und den darin genannten Anhängen I und III der EU-Niederspannungsrichtlinie[^17], soweit sich diese nicht aus dieser Verordnung ergeben. Das Eidgenössische Starkstrominspektorat (ESTI) ist die nach diesen Artikeln zuständige Behörde.
 
 <sup>2</sup> Die Pflicht, die CE-Kennzeichnung anzubringen, gilt nicht. Soweit die CE-Kennzeichnung in Übereinstimmung mit den Vorschriften der EU bereits angebracht ist, kann sie auf Erzeugnissen gemäss Artikel 1 Absatz 1 belassen werden.
 
 <sup>3</sup>
 
-Eine Importeurin oder eine Händlerin gilt als Herstellerin im Sinne dieser Verordnung und unterliegt deren Pflichten, wenn sie:
+Eine Importeurin oder eine Händlerin gilt als Herstellerin im Sinne dieser Verordnung und unterliegt den entsprechenden Pflichten, wenn sie:[^18]
 
 - a. ein Niederspannungserzeugnis unter ihrem eigenen Namen oder ihrer eigenen Handelsmarke in Verkehr bringt; oder
 - b. ein bereits auf dem Markt befindliches Niederspannungserzeugnis so verändert, dass dessen Konformität mit dieser Verordnung beeinträchtigt werden kann.
 
 ###### Art. 5 Grundlegende Anforderungen
 
-<sup>1</sup> Niederspannungserzeugnisse nach Artikel 1 Absatz 1 dürfen nur auf dem Markt bereitgestellt werden, wenn sie den Sicherheitszielen nach Anhang I der EU-Niederspannungsrichtlinie[^8] entsprechen.
+<sup>1</sup> Niederspannungserzeugnisse nach Artikel 1 Absatz 1 dürfen nur auf dem Markt bereitgestellt werden, wenn sie den Sicherheitszielen nach Anhang I der EU-Niederspannungsrichtlinie[^19] entsprechen.
 
 <sup>2</sup> Für Niederspannungserzeugnisse gemäss Artikel 1 Absatz 2 oder Erzeugnisse und Bereiche, die in Anhang II der EU-Niederspannungsrichtlinie aufgeführt sind, gelten die grundlegenden Anforderungen nach Artikel 13.
 
 ###### Art. 6 Identifizierung der Erzeugnisse
+
+<sup>1</sup>
 
 Auf dem Niederspannungserzeugnis oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in den beigefügten Unterlagen müssen folgende Angaben angebracht werden:
 
@@ -89,9 +97,11 @@ Auf dem Niederspannungserzeugnis oder, wenn dies nicht möglich ist, auf seiner 
 - b. Name, Handelsname oder die eingetragene Handelsmarke der Herstellerin und gegebenenfalls der Importeurin;
 - c. die Kontaktadresse der Person nach Buchstabe b.
 
+<sup>2</sup> Hat die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet und gibt es keine Importeurin, so müssen auf dem Niederspannungserzeugnis oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in den beigefügten Unterlagen zusätzlich der Name, der Handelsname oder die eingetragene Handelsmarke sowie die Kontaktadresse der Fulfilment-Dienstleisterin angebracht werden.[^20]
+
 ###### Art. 7 Technische Normen
 
-<sup>1</sup> Die Bezeichnung der technischen Normen[^9], die geeignet sind, die grundlegenden Anforderungen zu konkretisieren, richtet sich nach Artikel 6 PrSG.
+<sup>1</sup> Die Bezeichnung der technischen Normen[^21], die geeignet sind, die grundlegenden Anforderungen zu konkretisieren, richtet sich nach Artikel 6 PrSG.
 
 <sup>2</sup> Das Bundesamt für Energie (BFE) und, soweit Niederspannungserzeugnisse für den militärischen Einsatzbereich betroffen sind, die zuständigen Stellen des Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport sind im Einvernehmen mit dem Staatssekretariat für Wirtschaft zuständig für die Bezeichnung der Normen.
 
@@ -99,7 +109,14 @@ Auf dem Niederspannungserzeugnis oder, wenn dies nicht möglich ist, auf seiner 
 
 <sup>1</sup> Wer als Wirtschaftsakteurin ein Niederspannungserzeugnis auf dem Markt bereitstellt, muss eine Konformitätserklärung vorlegen können, aus der hervorgeht, dass das Niederspannungserzeugnis den grundlegenden Anforderungen entspricht.
 
-<sup>2</sup> Für Erzeugnisse gemäss Artikel 1 Absatz 1 muss das Konformitätsbewertungsverfahren nach Anhang III der EU-Niederspannungsrichtlinie[^10] durchgeführt werden.
+<sup>1bis</sup>
+
+Die Fulfilment-Dienstleisterin unterliegt der Pflicht nach Absatz 1, wenn:
+
+- a. die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet hat; und
+- b. es keine Importeurin gibt.[^22]
+
+<sup>2</sup> Für Erzeugnisse gemäss Artikel 1 Absatz 1 muss das Konformitätsbewertungsverfahren nach Anhang III der EU-Niederspannungsrichtlinie[^23] durchgeführt werden.
 
 <sup>3</sup> Fällt das Niederspannungserzeugnis unter mehrere Regelungen, die eine Konformitätserklärung verlangen, so ist eine einzige Erklärung auszustellen. Diese muss alle massgebenden Informationen zu den betroffenen Regelungen enthalten.
 
@@ -139,6 +156,13 @@ Die Konformitätserklärung muss während zehn Jahren ab dem Inverkehrbringen de
 
 <sup>1</sup> Die Wirtschaftsakteurin muss technische Unterlagen zur Verfügung halten, die es der Kontrollstelle (Art. 21 EleG) erlauben, die Einhaltung der grundlegenden Anforderungen zu überprüfen.
 
+<sup>1bis</sup>
+
+Die Fulfilment-Dienstleisterin unterliegt der Pflicht nach Absatz 1, wenn:
+
+- a. die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet hat; und
+- b. es keine Importeurin gibt.[^24]
+
 <sup>2</sup>
 
 Die technischen Unterlagen müssen in einer schweizerischen Amtssprache oder in Englisch abgefasst sein und folgende Angaben enthalten:
@@ -158,9 +182,9 @@ Die technischen Unterlagen müssen in einer schweizerischen Amtssprache oder in 
 
 ###### Art. 13 Anerkannte Regeln der Technik
 
-<sup>1</sup> Niederspannungserzeugnisse, die nicht unter den Geltungsbereich der EU-Niederspannungsrichtlinie[^11] fallen oder die in Anhang II der EU-Niederspannungsrichtlinie aufgelistet sind, dürfen nur auf dem Markt bereitgestellt werden, wenn sie den anerkannten Regeln der Technik entsprechen.
+<sup>1</sup> Niederspannungserzeugnisse, die nicht unter den Geltungsbereich der EU-Niederspannungsrichtlinie[^25] fallen oder die in Anhang II der EU-Niederspannungsrichtlinie aufgelistet sind, dürfen nur auf dem Markt bereitgestellt werden, wenn sie den anerkannten Regeln der Technik entsprechen.
 
-<sup>2</sup> Als anerkannte Regeln der Technik gelten insbesondere die international harmonisierten Normen der Internationalen Elektrotechnischen Kommission (IEC) und des Europäischen Komitees für elektrotechnische Normung (CENELEC) und, wo solche fehlen, schweizerische Normen[^12].
+<sup>2</sup> Als anerkannte Regeln der Technik gelten insbesondere die international harmonisierten Normen der Internationalen Elektrotechnischen Kommission (IEC) und des Europäischen Komitees für elektrotechnische Normung (CENELEC) und, wo solche fehlen, schweizerische Normen[^26].
 
 <sup>3</sup> Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare Normen oder allfällige technische Weisungen zu berücksichtigen.
 
@@ -188,7 +212,7 @@ Der Antrag auf Bewilligung muss enthalten:
 
 - a. eine kurze Beschreibung des Erzeugnisses;
 - b. die Handelsmarke, die Typenbezeichnung und die wesentlichen technischen Daten;
-- c. den Nachweis der elektromagnetischen Verträglichkeit nach den Bestimmungen der Verordnung vom 25. November 2015[^13] über die elektromagnetische Verträglichkeit;
+- c. den Nachweis der elektromagnetischen Verträglichkeit nach den Bestimmungen der Verordnung vom 25. November 2015[^27] über die elektromagnetische Verträglichkeit;
 - d. den Prüfbericht einer Prüfstelle oder die Konformitätsbescheinigung einer Konformitätsbewertungsstelle.
 
 <sup>3</sup> Die Kontrollstelle kann zudem die technischen Unterlagen und ein Muster des Erzeugnisses verlangen.
@@ -199,7 +223,7 @@ Der Antrag auf Bewilligung muss enthalten:
 
 Prüf- und Konformitätsbewertungsstellen, die Berichte oder Bescheinigungen ausstellen, müssen:
 
-- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^14] akkreditiert sein;
+- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^28] akkreditiert sein;
 - b. von der Schweiz im Rahmen von internationalen Übereinkommen anerkannt sein; oder
 - c. durch das Bundesrecht anderweitig ermächtigt sein.
 
@@ -250,9 +274,13 @@ Niederspannungserzeugnisse, welche die Voraussetzungen für die Bereitstellung a
 
 <sup>2</sup> Sie führt zu diesem Zweck Stichproben durch und verfolgt begründete Hinweise, wonach ein Niederspannungserzeugnis den Vorschriften nicht entspricht.
 
-<sup>3</sup> Sie kann von der Zollverwaltung für eine festgesetzte Dauer Meldungen über die Einfuhr genau bezeichneter Niederspannungserzeugnisse verlangen.
+<sup>3</sup> Sie kann vom Bundesamt für Zoll und Grenzsicherheit[^29] für eine festgesetzte Dauer Meldungen über die Einfuhr genau bezeichneter Niederspannungserzeugnisse verlangen.
 
-<sup>4</sup> Die Wirtschaftsakteurinnen sind verpflichtet, der Kontrollstelle alle für den Vollzug der Marktüberwachung notwendigen Informationen zur Verfügung zu stellen und insbesondere auf Verlangen die Wirtschaftsakteurinnen zu nennen, von denen sie ein Niederspannungserzeugnis bezogen oder an die sie ein Niederspannungserzeugnis abgegeben haben. Die Kontrollstelle setzt dazu eine angemessene Frist
+<sup>4</sup> Die Wirtschaftsakteurinnen sind verpflichtet, der Kontrollstelle alle für den Vollzug der Marktüberwachung notwendigen Informationen zur Verfügung zu stellen und insbesondere auf Verlangen die Wirtschaftsakteurinnen zu nennen, von denen sie ein Niederspannungserzeugnis bezogen oder an die sie ein Niederspannungserzeugnis abgegeben haben. Die Kontrollstelle setzt dazu eine angemessene Frist.
+
+<sup>5</sup> Die Wirtschaftsakteurinnen sind verpflichtet, bei der Umsetzung von Massnahmen zur Vermeidung oder Minderung von Risiken im Zusammenhang mit Niederspannungserzeugnissen, die von ihnen auf dem Markt bereitgestellt wurden, mit der Kontrollstelle zusammenzuarbeiten. Diese Pflicht gilt auch für die bevollmächtigte Person für die Niederspannungserzeugnisse, die von ihrem Auftrag erfasst werden.[^30]
+
+<sup>6</sup> Die Anbieterinnen von Dienstleistungen der Informationsgesellschaft sind auf Verlangen der Kontrollstelle verpflichtet, bei der Umsetzung von Massnahmen zur Vermeidung oder Minderung von Risiken im Zusammenhang mit Niederspannungserzeugnissen, die über ihre Dienste online zum Verkauf angeboten wurden oder werden, mit der Kontrollstelle zusammenzuarbeiten.[^31]
 
 ###### Art. 24 Marktbeobachtung durch die Wirtschaftsakteurinnen
 
@@ -261,6 +289,8 @@ Niederspannungserzeugnisse, welche die Voraussetzungen für die Bereitstellung a
 <sup>2</sup> Sie erheben gegebenenfalls zu diesem Zweck Stichproben, verfolgen begründete Hinweise, wonach ein Niederspannungserzeugnis den Vorschriften nicht entspricht, und dokumentieren diese zuhanden der Kontrollstelle und der übrigen Wirtschaftsakteurinnen.
 
 <sup>3</sup> Stellen sie fest, dass ein Erzeugnis den Vorschriften nicht entspricht, so treffen sie die notwendigen Massnahmen und informieren, soweit aufgrund der Risiken notwendig, unverzüglich die Kontrollstelle über die festgestellten Mängel und die getroffenen Massnahmen.
+
+<sup>4</sup> Hat die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet und gibt es keine Importeurin, so informiert die Fulfilment-Dienstleisterin, sofern dies aufgrund der Risiken notwendig ist, unverzüglich die Kontrollstelle über die festgestellten Mängel und die getroffenen Massnahmen.[^32]
 
 ###### Art. 25 Befugnisse der Kontrollstelle
 
@@ -285,11 +315,25 @@ Im Rahmen der Marktüberwachung ist die Kontrollstelle befugt:
 
 <sup>4</sup> Die Wirtschaftsakteurin trägt zudem die Kosten der Prüfung nach Absatz 1 Buchstabe c, wenn die Unterlagen nicht fristgerecht oder unvollständig eingereicht wurden oder die Prüfung ergibt, dass das Niederspannungserzeugnis den Anforderungen nicht entspricht.
 
+<sup>5</sup> Sofern es keine anderen Möglichkeiten zur Beseitigung eines ernsten Risikos gibt, ist die Kontrollstelle zudem befugt, gegenüber der Wirtschaftsakteurin oder der Anbieterin von Dienstleistungen der Informationsgesellschaft die Entfernung von Inhalten zu einem Niederspannungserzeugnis von einer Online-Schnittstelle anzuordnen.[^33]
+
 ###### Art. 26 Massnahmen
 
 <sup>1</sup> Ergibt die Kontrolle oder die Prüfung, dass Vorschriften dieser Verordnung verletzt sind, so verfügt die Kontrollstelle Massnahmen nach Artikel 10 Absätze 2–5 PrSG.
 
+<sup>1bis</sup>
+
+Die Kontrollstelle kann die Bevölkerung über die technische Nichtkonformität eines Niederspannungserzeugnisses informieren, insbesondere wenn es nicht möglich ist, alle Wirtschaftsakteurinnen zu identifizieren oder wenn diese zu zahlreich sind. Sie kann insbesondere folgende Informationen veröffentlichen:
+
+- a. die Informationen, die dessen Identifizierung erlauben, insbesondere Herstellerin, Marke und Typ;
+- b. den bestimmungsgemässen Gebrauch des Niederspannungserzeugnisses;
+- c. Fotografien des Niederspannungserzeugnisses und von dessen Verpackung;
+- d. das Datum der Verfügung betreffend Nichtkonformität;
+- e. die getroffenen Massnahmen.[^34]
+
 <sup>2</sup> Die Kontrollstelle ist zuständig für die Gewährung der internationalen Amtshilfe im Rahmen von Artikel 22 THG.
+
+<sup>3</sup> Sie kann sich an internationalen Datenbanken für den Austausch von Informationen zwischen Marktüberwachungsbehörden beteiligen und darin Informationen gemäss Absatz 1<sup>bis</sup> erfassen.[^35]
 
 # 7. Kapitel: Gebühren und Strafbestimmungen
 
@@ -312,7 +356,7 @@ Wer vorsätzlich oder fahrlässig das freiwillige Sicherheitszeichen ohne Bewill
 
 ###### Art. 29 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 9. April 1997[^15] über elektrische Niederspannungserzeugnisse wird aufgehoben.
+Die Verordnung vom 9. April 1997[^36] über elektrische Niederspannungserzeugnisse wird aufgehoben.
 
 ###### Art. 30 Übergangsbestimmung
 
@@ -328,7 +372,7 @@ Anhang
 
 # Entsprechung von Ausdrücken
 
-Für die korrekte Auslegung der EU-Niederspannungsrichtlinie[^16], auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
+Für die korrekte Auslegung der EU-Niederspannungsrichtlinie[^37], auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
 
 - a. Deutsche Ausdrücke
 
@@ -369,14 +413,35 @@ Für die korrekte Auslegung der EU-Niederspannungsrichtlinie[^16], auf die in di
 [^3]: SR 946.51
 [^4]: Richtlinie 2014/35/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung elektrischer Betriebsmittel zur Verwendung innerhalb bestimmter Spannungsgrenzen auf dem Markt (Neufassung), Fassung gemäss ABl. L 96 vom 29.3.2014, S. 357.
 [^5]: SR 734.5
-[^6]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^7]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^8]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^9]: Die Listen der Titel der bezeichneten Normen und deren Texte können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^10]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^11]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^12]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^13]: SR 734.5
-[^14]: SR 946.512
-[^15]: [AS 1997 1016, 2000 734 Art. 19 Ziff. 2 762 Ziff. I 3, 2007 4477 Ziff. IV 23, 2009 6243 Anhang 3 Ziff. II 4, 2010 2583 Anhang 4 Ziff. II 1 2749 Ziff. I 1, 2013 3509 Anhang Ziff. 2]
-[^16]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^6]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^7]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^8]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^9]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^10]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^11]: SR 783.0
+[^12]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^13]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^14]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^15]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^16]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^17]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^18]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^19]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^20]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^21]: Die Listen der Titel der bezeichneten Normen und deren Texte können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^22]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^23]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^24]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^25]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^26]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^27]: SR 734.5
+[^28]: SR 946.512
+[^29]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^30]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^31]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^32]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^33]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^34]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^35]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 822).
+[^36]: [AS 1997 1016, 2000 734 Art. 19 Ziff. 2 762 Ziff. I 3, 2007 4477 Ziff. IV 23, 2009 6243 Anhang 3 Ziff. II 4, 2010 2583 Anhang 4 Ziff. II 1 2749 Ziff. I 1, 2013 3509 Anhang Ziff. 2]
+[^37]: Siehe Fussnote zu Art. 1 Abs. 1.
