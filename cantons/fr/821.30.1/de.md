@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.1"
 title: "Gesetz über die Lebensmittelsicherheit"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.1/versions/5590/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.1/versions/7062/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Lebensmittelsicherheit
 
 (LMSG)
 
-vom 13.06.2007 (Fassung in Kraft getreten am 01.01.2011)
+vom 13.06.2007 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -68,7 +68,7 @@ beschliesst:
 <sup>1</sup> Es wird eine Kommission für Lebensmittelsicherheit eingesetzt. Dieser gehören an:
 
 - a) Mitglieder des Staatsrats, die den für die Lebensmittel, die Landwirtschaft, das Veterinärwesen und die Gesundheit zuständigen Direktionen vorstehen;
-- b) Personen, die die folgenden Funktionen ausüben: Kantonsärztin oder Kantonsarzt, Kantonsapothekerin oder Kantonsapotheker, Kantonschemikerin oder Kantonschemiker, Kantonstierärztin oder Kantonstierarzt, Vorsteherin oder Vorsteher des Amts für Landwirtschaft und Direktorin oder Direktor des Landwirtschaftlichen Instituts des Kantons Freiburg.
+- b) Personen, die die folgenden Funktionen ausüben: Kantonsärztin oder Kantonsarzt, Kantonsapothekerin oder Kantonsapotheker, Kantonschemikerin oder Kantonschemiker, Kantonstierärztin oder Kantonstierarzt, Direktorin oder Direktor von Grangeneuve und Leiterin oder Leiter der für die Landwirtschaft zuständigen Sektion von Grangeneuve.
 
 <sup>2</sup> Die Kommission hat hauptsächlich zur Aufgabe, die verschiedenen staatlichen Instanzen, die mit der Kontrolle der Lebensmittelsicherheit und -produktion beauftragt sind, zu koordinieren und dafür zu sorgen, dass besondere, die jeweiligen Gebiete berührende Aspekte berücksichtigt werden.
 
@@ -155,6 +155,7 @@ beschliesst:
 | 13.06.2007 | Art. 9 | geändert | 01.07.2008 | 2007_067 |
 | 06.07.2007 | Art. 6 | geändert | 01.07.2008 | 2007_067a |
 | 31.05.2010 | Art. 10 | geändert | 01.01.2011 | 2010_066 |
+| 05.11.2021 | Art. 5 Abs. 1, b) | geändert | 01.01.2022 | 2021_144 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -162,6 +163,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 13.06.2007 | 01.01.2008 | 2007_067 |
 | Art. 4 | geändert | 13.06.2007 | 01.07.2008 | 2007_067 |
+| Art. 5 Abs. 1, b) | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 6 | geändert | 13.06.2007 | 01.07.2008 | 2007_067 |
 | Art. 6 | geändert | 06.07.2007 | 01.07.2008 | 2007_067a |
 | Art. 7 | geändert | 13.06.2007 | 01.07.2008 | 2007_067 |

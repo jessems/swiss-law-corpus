@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.1"
 title: "Gesetz über die Lebensmittelsicherheit"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.1/versions/5590/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.1/versions/7062/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la sécurité alimentaire
 
 (LSAl)
 
-du 13.06.2007 (version entrée en vigueur le 01.01.2011)
+du 13.06.2007 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -68,7 +68,7 @@ Décrète:
 <sup>1</sup> Il est institué une Commission de la sécurité alimentaire composée:
 
 - a) des membres du Conseil d'Etat responsables des Directions chargées respectivement des denrées alimentaires, de l'agriculture, des affaires vétérinaires et de la santé;
-- b) des personnes exerçant les fonctions suivantes: médecin cantonal, pharmacien cantonal, chimiste cantonal, vétérinaire cantonal, chef du Service de l'agriculture et directeur de l'Institut agricole de l'Etat de Fribourg.
+- b) des personnes exerçant les fonctions suivantes: médecin cantonal, pharmacien-ne cantonal-e, chimiste cantonal-e, vétérinaire cantonal-e, directeur ou directrice de Grangeneuve et chef-fe de la section en charge de l'agriculture de Grangeneuve.
 
 <sup>2</sup> La Commission a principalement pour tâches de coordonner les instances étatiques chargées du contrôle de la sécurité et de la production alimentaires et de veiller à la prise en compte des aspects particuliers touchant aux domaines respectifs.
 
@@ -155,6 +155,7 @@ Décrète:
 | 13.06.2007 | Art. 9 | modifié | 01.07.2008 | 2007_067 |
 | 06.07.2007 | Art. 6 | modifié | 01.07.2008 | 2007_067a |
 | 31.05.2010 | Art. 10 | modifié | 01.01.2011 | 2010_066 |
+| 05.11.2021 | Art. 5 al. 1, b) | modifié | 01.01.2022 | 2021_144 |
 
 # Tableau des modifications – Par article
 
@@ -162,6 +163,7 @@ Décrète:
 |---|---|---|---|---|
 | Acte | acte de base | 13.06.2007 | 01.01.2008 | 2007_067 |
 | Art. 4 | modifié | 13.06.2007 | 01.07.2008 | 2007_067 |
+| Art. 5 al. 1, b) | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 6 | modifié | 13.06.2007 | 01.07.2008 | 2007_067 |
 | Art. 6 | modifié | 06.07.2007 | 01.07.2008 | 2007_067a |
 | Art. 7 | modifié | 13.06.2007 | 01.07.2008 | 2007_067 |
