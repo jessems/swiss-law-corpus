@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/528.1-108.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/528.1-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,9 +51,7 @@ In dieser Verordnung bedeuten:
 
 ###### § 3[^11] Massnahmen zum Schutz der Bevölkerung in den Gemeinden
 
-Die Gemeinden treffen im Sinne von § 3 Abs. 2 des Polizeiorganisationsgesetzes vom 29. November 2004[^13]
-
-Massnahmen zum Schutz der Bevölkerung bei A-, B- und C-Ereignissen. Dazu gehört insbesondere die Planung der Aufnahme, des Schutzes und der Betreuung von Personen aus betroffenen oder gefährdeten Gebieten.
+<sup>1</sup> Die Gemeinden treffen im Sinne von § 3 Abs. 2 des Polizeiorganisationsgesetzes vom 29. November 2004[^13] Massnahmen zum Schutz der Bevölkerung bei A-, B- und C-Ereignissen. Dazu gehört insbesondere die Planung der Aufnahme, des Schutzes und der Betreuung von Personen aus betroffenen oder gefährdeten Gebieten.
 
 ###### § 4 Zusammenarbeit
 
@@ -325,7 +323,7 @@ Die Vorbereitung von Einsätzen bei C-Ereignissen und die Bewältigung von C-Ere
 
 ###### § 37 Chemiefachberatende
 
-<sup>1</sup> Der Wissenschaftliche Dienst der Stadtpolizei Zürich stellt einen Bereitschaftsdienst mit Chemiefachberatenden sicher (Primärpikett).
+<sup>1</sup> Das Forensische Institut Zürich stellt einen Bereitschaftsdienst mit Chemiefachberatenden sicher (Primärpikett).[^22]
 
 <sup>2</sup> Die GVZ stellt einen ergänzenden Bereitschaftsdienst mit Chemiefachberatenden sicher (Sekundärpikett), der zum Einsatz kommt, wenn das Primärpikett nicht ausreicht.
 
@@ -339,11 +337,11 @@ Die Vorbereitung von Einsätzen bei C-Ereignissen und die Bewältigung von C-Ere
 
 ###### § 39 Messung und Untersuchung von Schadstoffen
 
-<sup>1</sup> Das Gewässerschutzlabor des AWEL stellt in den ihm gemäss § 6 der Verordnung über den Gewässerschutz[^22] zugewiesenen Bereichen die Analyse von umweltrelevanten Schadstoffen sicher.
+<sup>1</sup> Das Gewässerschutzlabor des AWEL stellt in den ihm gemäss § 6 der Verordnung über den Gewässerschutz[^23] zugewiesenen Bereichen die Analyse von umweltrelevanten Schadstoffen sicher.
 
 <sup>2</sup> Das Kantonale Labor Zürich, das Veterinäramt und das Amt für Landschaft und Natur stellen in den ihnen gemäss §§ 3 und 4 der Verordnung zum eidgenössischen Lebensmittelgesetz vom 28. Juni 1995[^16] zugewiesenen Bereichen die Messung und Beurteilung von schadstoffbelasteten Lebens- und Futtermitteln und von schadstoffbelastetem Trinkwasser sicher und ordnen die notwendigen Massnahmen an.
 
-<sup>3</sup> Der Wissenschaftliche Dienst der Stadtpolizei Zürich stellt die Untersuchung anderer Schadstoffe sicher.
+<sup>3</sup> Das Forensische Institut Zürich stellt die Untersuchung anderer Schadstoffe sicher.[^22]
 
 ###### § 40 Aufgaben der Gemeinden
 
@@ -388,4 +386,5 @@ Diese Verordnung tritt am 1. April 2007 in Kraft.
 [^19]: SR 814.912.
 [^20]: Fassung gemäss Berichtigung vom 28. März 2007 (OS 62, 95).
 [^21]: SR 814.012.
-[^22]: LS 711.11.
+[^22]: Fassung gemäss RRB vom 7. Juli 2021 (OS 76, 393; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^23]: LS 711.11.
