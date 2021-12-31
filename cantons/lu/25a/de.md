@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208375/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. September 2021)
+vom 27. November 2009 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -211,9 +211,12 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -233,12 +236,15 @@ Beschlussdatum
 11.12.2018
 10.12.2019
 21.07.2020
+30.11.2021
 11.11.2014
 11.12.2018
 10.12.2019
+30.11.2021
 11.11.2014
 11.12.2018
 10.12.2019
+30.11.2021
 
 Inkrafttreten
 01.01.2010
@@ -255,12 +261,15 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 27.07.2020
+01.01.2022
 01.01.2015
 01.01.2019
 01.01.2020
+01.01.2022
 01.01.2015
 01.01.2019
 01.01.2020
+01.01.2022
 
 Änderung
 Erstfassung
@@ -279,7 +288,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -299,12 +311,15 @@ G 2017-106
 G 2018-101
 G 2019-074
 G 2020-067
+G 2021-086
 G 2014 374
 G 2018-101
 G 2019-074
+G 2021-086
 G 2014 374
 G 2018-101
 G 2019-074
+G 2021-086
 
 6
 
@@ -332,6 +347,9 @@ Beschlussdatum
 10.12.2019
 21.07.2020
 23.08.2021
+30.11.2021
+30.11.2021
+30.11.2021
 
 Inkrafttreten
 01.01.2010
@@ -354,6 +372,9 @@ Inkrafttreten
 01.01.2020
 27.07.2020
 01.09.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -376,6 +397,9 @@ Anhang 2
 Anhang 3
 Anhang 1
 § 4 Abs. 6
+Anhang 1
+Anhang 2
+Anhang 3
 
 Änderung
 Erstfassung
@@ -398,6 +422,9 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2009 431
@@ -420,9 +447,12 @@ G 2019-074
 G 2019-074
 G 2020-067
 G 2021-055
+G 2021-086
+G 2021-086
+G 2021-086
 
 Anhang 1
-(Stand 27.07.2020)
+(Stand 01.01.2022)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -1558,7 +1588,7 @@ X
 
 X
 
-B, E
+A bis F
 
 KT
 
@@ -1972,13 +2002,12 @@ X = Berechtigung
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
 Anhang 2
-(Stand 01.01.2020)
+(Stand 01.01.2022)
 
 Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister
 (§ 10 Registergesetz, § 4 Registerverordnung)
 A2-1 Merkmalsgruppen
 Merkmale (ohne Identifikatoren)
-Politische Gemeinde
 
 Merkmalsgruppen
 M1
@@ -2005,43 +2034,6 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Gebäude
 Gebäudenummer des Kantons oder der Gemeinde
 Adressierungsangaben nach Artikel 26a und 26b der Verordnung
 über die geografischen Namen (GeoNV)
@@ -2049,6 +2041,42 @@ Referenz zu den Grundstücken
 Zugehörigkeit zu statistischen Zonen, Quartieren und weiteren
 infrakommunalen Einheiten
 Gebäudestatus
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -2210,7 +2238,12 @@ X
 
 –
 
+Politische Gemeinde
+
+Gebäude
+
 Wohnungen
+
 Wohnungsnummer des Kantons oder der Gemeinde
 Referenz zu den Grundstücken bei Wohnungen im
 Stockwerkeigentum
@@ -2325,6 +2358,11 @@ X
 
 –
 
+–
+
+Bauprojekte
+Bauprojektidentifikator des BFS (EPROID)
+
 X
 
 –
@@ -2335,10 +2373,6 @@ X
 
 –
 
-–
-
-Bauprojekte
-Bauprojektidentifikator des BFS (EPROID)
 Politische Gemeinde
 
 X
@@ -2490,16 +2524,15 @@ A
 Gebäude
 
 Ereignisse
-Änderung Identifikatoren, kantonale und kommunale Gebäudenummer
-Änderung Grundbuchkreis, Parzellennummer
+Neues Gebäude projektiert
+Neues Gebäude bewilligt
+Neues Gebäude baubegonnen
 Neues Gebäude fertig erstellt
 Gebäude nacherfasst
 Gebäude abgebrochen
 Löschen eines fehlerfassten Gebäudes
-Nutzungsänderung eines Gebäudes
-Renovation eines Gebäudes
+Umnutzung eines Gebäudes
 Änderung Anzahl Wohnungen
-Änderung Anzahl Gebäudeeingang
 Änderung Adresse Gebäudeeingänge
 Änderung Kontaktadresse
 
@@ -2507,6 +2540,9 @@ B
 
 Wohnungen
 
+Neue Wohnung projektiert
+Neue Wohnung bewilligt
+Neue Wohnung baubegonnen
 Neue Wohnung fertig erstellt
 Wohnung nacherfasst
 Wohnung aufgehoben
@@ -2688,7 +2724,7 @@ DS Verkehr und Infrastruktur (vif): Planung Strassen,
 Lärmschutz
 DS vif: Naturgefahren
 
-M2
+M1
 
 X
 
@@ -2878,17 +2914,17 @@ KT
 
 DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
 
-M4
+M2
 
 X
 
 X
 
-A
+A, C
 
 KT
 
-–
+X
 
 X
 
@@ -3008,13 +3044,12 @@ X = Berechtigung
 (8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
 Anhang 3
-(Stand 01.01.2020)
+(Stand 01.01.2022)
 
 Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister
 (§ 11 Registergesetz, § 4 Registerverordnung)
 A3-1 Merkmalsgruppen
 Merkmale (ohne Identifikatoren)
-Gemeindenummer und -name des Bundesamts für Statistik
 
 Merkmalsgruppen
 M1
@@ -3037,7 +3072,6 @@ X
 
 X
 
-Unternehmen
 Name des Unternehmens
 
 X
@@ -3145,6 +3179,10 @@ X
 X
 
 X
+
+Gemeindenummer und -name des Bundesamts für Statistik
+
+Unternehmen
 
 Anzahl aktive örtliche Einheiten (Arbeitsstätten)
 
@@ -3387,8 +3425,6 @@ X
 
 X
 
-Anzahl Beschäftigte
-
 X
 
 –
@@ -3411,6 +3447,20 @@ X
 
 –
 
+Angaben zu den Landwirtschafts- und Forstbetrieben
+
+X
+
+X
+
+–
+
+–
+
+–
+
+X
+
 –
 
 –
@@ -3420,23 +3470,9 @@ X
 –
 
 Statistische Informationen
-
-Angaben zu den Landwirtschafts- und Forstbetrieben
-
-X
-
-X
-
-–
+Anzahl Beschäftigte
 
 Andere
-
-X
-
-–
-
-–
-
 – = keine Berechtigung
 
 X = Berechtigung
@@ -3808,11 +3844,11 @@ X
 
 –
 
-–
+A, B
 
 KT
 
-–
+X
 
 X
 
