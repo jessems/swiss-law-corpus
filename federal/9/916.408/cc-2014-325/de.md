@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Verordnung vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V)"
 short: "ISVet-V"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-325-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-325-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Informationssysteme für den öffentlichen<br>Veterinä
 
 (ISVet-V)
 
-vom 6. Juni 2014 (Stand am 1. April 2021)
+vom 6. Juni 2014 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -62,7 +62,7 @@ Die folgenden Ausdrücke bedeuten:
 - f. *beauftragte Dritte:* Personen oder Organisationen, die von der zuständigen Behörde für die Durchführung von gesetzlichen Vollzugsaufgaben in den Bereichen Tiergesundheit, Tierschutz und Lebensmittelhygiene vertraglich beigezogen werden;
 - g. *Primärproduktion:* Produktion unverarbeiteter Lebens- und Futtermittel.
 
-###### Art. 3[^7] Aufgaben des BLV und des BLW
+###### Art. 3[^7] Aufgaben des BLV[^8]
 
 <sup>1</sup>
 
@@ -73,23 +73,23 @@ Das BLV:
 - c. erlässt technische Weisungen nach Artikel 30;
 - d. schliesst Nutzungsvereinbarungen mit den Kantonen ab;
 - e. erstellt das Jahresbudget und die Jahresrechnung für ASAN und ALIS;
-- f. schliesst für ASAN und ALIS Vereinbarungen mit den Leistungserbringern ab, welche die Infrastruktur und die Informatikdienstleistungen bereitstellen.
+- f.[^9] schliesst für ASAN, ALIS und Fleko Vereinbarungen mit den Leistungserbringern ab, welche die Infrastruktur und die Informatikdienstleistungen bereitstellen.
 
-<sup>2</sup> Das BLW schliesst für Fleko die Vereinbarung mit dem Leistungserbringer ab, der die Infrastruktur und die Informatikdienstleistungen bereitstellt.
+<sup>2</sup> …[^10]
 
 ###### Art. 4 Zugriffsberechtigte Stellen
 
-Im Rahmen ihrer gesetzlichen Aufgaben können die folgenden Stellen und Personen Daten von ASAN, von ALIS und von Fleko online bearbeiten:[^8]
+Im Rahmen ihrer gesetzlichen Aufgaben können die folgenden Stellen und Personen Daten von ASAN, von ALIS und von Fleko online bearbeiten:[^11]
 
 - a. das BLV: zur Gewährleistung der Sicherheit und Hygiene von Lebensmitteln, der Futtermittelsicherheit, der Tiergesundheit, des Tierschutzes und einer einwandfreien Primärproduktion;
 - b. das BLW: zur Gewährleistung der Sicherheit und Hygiene von Lebensmitteln, des Täuschungsschutzes, der Futtermittelsicherheit, der Tiergesundheit, des Tierschutzes und einer einwandfreien Primärproduktion;
 - c. die Eidgenössische Zollverwaltung (EZV): zur Gewährleistung der Sicherheit und Hygiene von Lebensmitteln, des Täuschungsschutzes, der Futtermittelsicherheit, der Tiergesundheit, des Tierschutzes und einer einwandfreien Primärproduktion im Zusammenhang mit dem Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet;
 - d. das Bundesamt für Umwelt (BAFU): zur Gewährleistung der Tiergesundheit und des Tierschutzes bei Wildtieren;
 - e. die Bundeseinheit für die Lebensmittelkette (BLK): zur Gewährleistung der Aufsicht über den Vollzug der Pflanzengesundheits-, Futtermittel-, Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung;
-- f.[^9] die kantonalen Vollzugsbehörden: zur Erfüllung der Vollzugsaufgaben in den Bereichen Sicherheit und Hygiene von Lebensmitteln, Täuschungsschutz, Futtermittelsicherheit, Tiergesundheit, Tierschutz und einwandfreie Primärproduktion, zur Erfüllung von kantonalen Aufgaben in diesen Bereichen sowie zur Bereinigung von Daten;
+- f.[^12] die kantonalen Vollzugsbehörden: zur Erfüllung der Vollzugsaufgaben in den Bereichen Sicherheit und Hygiene von Lebensmitteln, Täuschungsschutz, Futtermittelsicherheit, Tiergesundheit, Tierschutz und einwandfreie Primärproduktion, zur Erfüllung von kantonalen Aufgaben in diesen Bereichen sowie zur Bereinigung von Daten;
 - g. die beauftragten Dritten: zur Erfüllung der Aufgaben gemäss ihrem Auftrag, sofern die Voraussetzungen von Artikel 11 erfüllt sind;
-- h.[^10] die anerkannten Laboratorien: zur Erfüllung ihrer Meldepflichten, zur Berichtigung unrichtiger Daten sowie zur Information über von den Vollzugsbehörden durchgeführte Probenahmen;
-- i.[^11] die Mitarbeiterinnen und Mitarbeiter der Fachstelle sowie die Administratorinnen und Administratoren von ASAN, von ALIS und von Fleko: zur Sicherstellung der Funktionalität, zur Behebung von Störungen, zur Erteilung von Zugriffsrechten und zur Unterstützung der Anwenderinnen und Anwender.
+- h.[^13] die anerkannten Laboratorien: zur Erfüllung ihrer Meldepflichten, zur Berichtigung unrichtiger Daten sowie zur Information über von den Vollzugsbehörden durchgeführte Probenahmen;
+- i.[^14] die Mitarbeiterinnen und Mitarbeiter der Fachstelle sowie die Administratorinnen und Administratoren von ASAN, von ALIS und von Fleko: zur Sicherstellung der Funktionalität, zur Behebung von Störungen, zur Erteilung von Zugriffsrechten und zur Unterstützung der Anwenderinnen und Anwender.
 
 # 2. Abschnitt: Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes
 
@@ -125,7 +125,7 @@ ASAN enthält folgende Arten von Daten:
 
 <sup>2</sup> In dringlichen Fällen nach Artikel 57 Absatz 2 TSG kann das BLV anordnen, dass weitere Daten in ASAN eingegeben werden müssen.
 
-<sup>3</sup> Die kantonalen Vollzugsbehörden sowie die beauftragten Dritten erfassen die Kontrolldaten im Informationssystem für Kontrolldaten (Acontrol) nach den Artikeln 6–9 der der Verordnung vom 23. Oktober 2013[^12] über Informationssysteme im Bereich der Landwirtschaft (ISLV) entweder direkt oder durch Hochladen aus Informationssystemen des Kantons.
+<sup>3</sup> Die kantonalen Vollzugsbehörden sowie die beauftragten Dritten erfassen die Kontrolldaten im Informationssystem für Kontrolldaten (Acontrol) nach den Artikeln 6–9 der der Verordnung vom 23. Oktober 2013[^15] über Informationssysteme im Bereich der Landwirtschaft (ISLV) entweder direkt oder durch Hochladen aus Informationssystemen des Kantons.
 
 ###### Art. 8 Zugriff auf die Stammdaten
 
@@ -159,16 +159,16 @@ Beauftragten Dritten kann online Zugriff auf Stamm- und Vollzugsdaten gewährt w
 
 Die Daten von ASAN können aus folgenden Informationssystemen bezogen werden:
 
-- a. Informationssystem für Betriebs-, Struktur- und Beitragsdaten (AGIS) nach den Artikeln 2–5 ISLV[^13];
+- a. Informationssystem für Betriebs-, Struktur- und Beitragsdaten (AGIS) nach den Artikeln 2–5 ISLV[^16];
 - b. Acontrol;
-- c. Tierverkehrsdatenbank (TVD) nach der TVD-Verordnung vom 26. Oktober 2011[^14];
+- c.[^17] Tierverkehrsdatenbank (TVD) nach der Verordnung vom 3. November 2021[^18] über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V);
 - d. Internetportal Agate nach den Artikeln 20–22 ISLV;
-- e. Betriebs- und Unternehmensregister (BUR) nach der Verordnung vom 30. Juni 1993[^15] über das Betriebs- und Unternehmensregister;
+- e. Betriebs- und Unternehmensregister (BUR) nach der Verordnung vom 30. Juni 1993[^19] über das Betriebs- und Unternehmensregister;
 - f. Geografisches Informationssystem (GIS) nach den Artikeln 10–13 ISLV;
 - g. Zentrale Datenbank nach Artikel 30 Absatz 2 TSG (Hundedatenbank);
 - h. ALIS;
-- i.[^16] Informationssystem Antibiotika in der Veterinärmedizin (IS ABV) nach der Verordnung vom 31. Oktober 2018[^17] über das Informationssystem Antibiotika in der Veterinärmedizin;
-- j.[^18] Fleko.
+- i.[^20] Informationssystem Antibiotika in der Veterinärmedizin (IS ABV) nach der Verordnung vom 31. Oktober 2018[^21] über das Informationssystem Antibiotika in der Veterinärmedizin;
+- j.[^22] Fleko.
 
 ###### Art. 13 Fachstelle
 
@@ -204,7 +204,7 @@ Er:
 
 <sup>5</sup> Für die Behandlung spezifischer Fragestellungen kann er externe Expertinnen und Experten beiziehen.
 
-###### Art. 15[^19]
+###### Art. 15[^23]
 
 # 3. Abschnitt: Informationssystem für Labordaten
 
@@ -225,7 +225,7 @@ ALIS enthält folgende Arten von Daten:
 
 ###### Art. 18 Eingabe der Daten
 
-Die anerkannten Laboratorien geben regelmässig die Daten nach Artikel 312 Absatz 4 der Tierseuchenverordnung vom 27. Juni 1995[^20] und nach Artikel 6 Absatz 3 der Milchprüfungsverordnung vom 20. Oktober 2010[^21] in ALIS ein.
+Die anerkannten Laboratorien geben regelmässig die Daten nach Artikel 312 Absatz 4 der Tierseuchenverordnung vom 27. Juni 1995[^24] und nach Artikel 6 Absatz 3 der Milchprüfungsverordnung vom 20. Oktober 2010[^25] in ALIS ein.
 
 ###### Art. 19 Zugriff auf Untersuchungs- und Standarddaten
 
@@ -240,15 +240,15 @@ Soweit es die Aufgaben nach Artikel 4 erfordern, haben die folgenden Personen on
 
 Die Daten von ALIS können aus folgenden Informationssystemen bezogen werden:
 
-- a. Tierverkehrsdatenbank (TVD) nach der TVD-Verordnung vom 26. Oktober 2011[^22];
-- b. Internetportal Agate nach den Artikeln 20–22 ISLV[^23];
+- a.[^26] TVD nach der IdTVD-V[^27];
+- b. Internetportal Agate nach den Artikeln 20–22 ISLV[^28];
 - c. ASAN.
 
-# 3a. Abschnitt:[^24] Informationssystem über die Ergebnisse der Schlachttier- und Fleischuntersuchungen
+# 3a. Abschnitt:[^29] Informationssystem über die Ergebnisse der Schlachttier- und Fleischuntersuchungen
 
 ###### Art. 20a Zweck
 
-Fleko dient der Erfassung und Auswertung der Ergebnisse der Schlachttier- und Fleischuntersuchung nach Artikel 57 Absatz 2 der Verordnung vom 16. Dezember 2016[^25] (VSFK) über das Schlachten und die Fleischkontrolle.
+Fleko dient der Erfassung und Auswertung der Ergebnisse der Schlachttier- und Fleischuntersuchung nach Artikel 57 Absatz 2 der Verordnung vom 16. Dezember 2016[^30] (VSFK) über das Schlachten und die Fleischkontrolle.
 
 ###### Art. 20b Inhalt
 
@@ -291,9 +291,9 @@ Soweit es die Aufgaben nach Artikel 4 erfordern, haben die für Fleko zuständig
 
 Soweit es die Aufgaben nach Artikel 4 erfordern, haben die Administratorinnen und Administratoren von Fleko online Zugriff auf die Anwenderdaten.
 
-###### Art. 20f<sup>bis</sup>[^26] Zugriff durch die Schlachtbetriebe, andere Tierhalterinnen und Tierhalter und weitere Berechtigte
+###### Art. 20f<sup>bis</sup>[^31] Zugriff durch die Schlachtbetriebe, andere Tierhalterinnen und Tierhalter und weitere Berechtigte
 
-Die Schlachtbetriebe, andere Tierhalterinnen und Tierhalter und weitere Berechtigte können die Daten zu den Ergebnissen der Schlachttieruntersuchung und der Fleischuntersuchung, die die Genusstauglichkeit betreffen, in der Tierverkehrsdatenbank (TVD) nach der TVD-Verordnung vom 26. Oktober 2011[^27] abrufen. Die Zugriffsrechte richten sich nach Artikel 16 der TVD-Verordnung.
+Der Zugriff der Schlachtbetriebe, anderer Tierhalterinnen und Tierhalter und weiterer Berechtigter richtet sich nach der IdTVD-V[^32].
 
 ###### Art. 20g Verknüpfung mit anderen Informationssystemen
 
@@ -339,9 +339,9 @@ Die Fachstelle ist zuständig für:
 
 <sup>1</sup> Ist das BLV aufgrund von schweizerischem oder internationalem Recht zur Erstellung von Berichten verpflichtet, so gibt es die dafür benötigten Daten in anonymisierter Form bekannt.
 
-<sup>2</sup> Es berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^28].
+<sup>2</sup> Es berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^33].
 
-###### Art. 24[^29] Bekanntgabe von Daten an weitere Personen und Organisationen
+###### Art. 24[^34] Bekanntgabe von Daten an weitere Personen und Organisationen
 
 Weitere Personen und Organisationen können beim BLV, bei der BLK oder bei den kantonalen Vollzugsbehörden Einsicht in die Daten von ASAN, ALIS und Fleko beantragen. Sie erhalten Einsicht, wenn sie vorab das Einverständnis der betroffenen Personen eingeholt haben.
 
@@ -349,33 +349,33 @@ Weitere Personen und Organisationen können beim BLV, bei der BLK oder bei den k
 
 <sup>1</sup> Das BLV und die kantonalen Vollzugsbehörden sorgen dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. Für die dafür notwendigen organisatorischen und technischen Massnahmen erlässt das BLV ein Bearbeitungsreglement.
 
-<sup>2</sup> Die Kantone und die anerkannten Laboratorien sind in ihrem Bereich für die zur Gewährleistung des Datenschutzes und der Datensicherheit erforderlichen Massnahmen verantwortlich. Sie stellen insbesondere durch technische und organisatorische Massnahmen den sicheren Zugang zu ASAN, zu ALIS und zu Fleko sicher.[^30]
+<sup>2</sup> Die Kantone und die anerkannten Laboratorien sind in ihrem Bereich für die zur Gewährleistung des Datenschutzes und der Datensicherheit erforderlichen Massnahmen verantwortlich. Sie stellen insbesondere durch technische und organisatorische Massnahmen den sicheren Zugang zu ASAN, zu ALIS und zu Fleko sicher.[^35]
 
 ###### Art. 26 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die in ASAN, ALIS oder Fleko Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^31] über den Datenschutz.[^32]
+<sup>1</sup> Die Rechte der Personen, über die in ASAN, ALIS oder Fleko Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^36] über den Datenschutz.[^37]
 
 <sup>2</sup> Will eine Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei der Vollzugsbehörde des Kantons, in dem sie ihren Wohnsitz hat, oder beim BLV einzureichen.
 
-###### Art. 27[^33] Berichtigung von Daten
+###### Art. 27[^38] Berichtigung von Daten
 
 Die Behörden oder die anerkannten Laboratorien, welche die Daten in ASAN, ALIS oder Fleko eingegeben oder an diese übermittelt haben, sorgen für die Berichtigung unrichtiger Daten.
 
 ###### Art. 28 Informatiksicherheit
 
-<sup>1</sup> Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^34].[^35]
+<sup>1</sup> Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^39].[^40]
 
-<sup>2</sup> Die Bestimmungen über die Systemsicherheit müssen Teil der für die technische Wartung von ASAN, von ALIS und von Fleko mit Dritten abgeschlossenen Leistungsvereinbarungen sowie der Nutzungsvereinbarungen mit den Kantonen sein.[^36]
+<sup>2</sup> Die Bestimmungen über die Systemsicherheit müssen Teil der für die technische Wartung von ASAN, von ALIS und von Fleko mit Dritten abgeschlossenen Leistungsvereinbarungen sowie der Nutzungsvereinbarungen mit den Kantonen sein.[^41]
 
 <sup>3</sup> Die Kantone und die anerkannten Laboratorien sorgen für die Informatiksicherheit in ihrem Bereich.
 
 ###### Art. 29 Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^37].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^42].
 
 <sup>2</sup> Die Löschung der Daten erfolgt nach spätestens 30 Jahren.
 
-###### Art. 29a[^38] Finanzierung von ASAN und ALIS
+###### Art. 29a[^43] Finanzierung von ASAN und ALIS
 
 <sup>1</sup> Die Kosten für den Betrieb von ASAN und von ALIS gehen zu einem Drittel zulasten des Bundes und zu zwei Dritteln zulasten der Kantone. An den Kosten für die Fachstelle beteiligen sich die Kantone mit 250 000 Franken jährlich.
 
@@ -396,10 +396,10 @@ Das BLV erlässt namentlich technische Weisungen betreffend:
 - a. die Spezifizierung von Schnittstellen und Datenübertragungsmechanismen zu anderen Subsystemen, zu Informationssystemen der Kantone und zu beauftragten Dritten;
 - b. die Datenübertragungsfrequenzen;
 - c. die Standardisierung von Dateninhalten und Referenzlisten;
-- d.[^39] die technischen und organisatorischen Anforderungen für die Benützung von ASAN, von ALIS und von Fleko;
+- d.[^44] die technischen und organisatorischen Anforderungen für die Benützung von ASAN, von ALIS und von Fleko;
 - e. die Form und die Anwendung des Datenkataloges von ASAN;
 - f. die Form und Struktur der Untersuchungs- und Standarddaten von ALIS;
-- g.[^40] die Form und die Anwendung des Datenkatalogs von Fleko.
+- g.[^45] die Form und die Anwendung des Datenkatalogs von Fleko.
 
 ###### Art. 31 Aufhebung und Änderung anderer Erlasse
 
@@ -546,13 +546,13 @@ Anhang 3
 
 I
 
-Die Verordnung vom 29. Oktober 2008[^41] über das Informationssystem für den öffentlichen Veterinärdienst wird aufgehoben.
+Die Verordnung vom 29. Oktober 2008[^46] über das Informationssystem für den öffentlichen Veterinärdienst wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^42]
+...[^47]
 
 [^1]: SR 916.40
 [^2]: SR 817.0
@@ -561,38 +561,43 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^5]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
 [^6]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
 [^7]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^8]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^9]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^10]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^8]: Fassung gemäss Anhang 3 Ziff. II 11 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^9]: Fassung gemäss Anhang 3 Ziff. II 11 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^10]: Aufgehoben durch Anhang 3 Ziff. II 11 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, mit Wirkung seit 1. Jan. 2022 (AS 2021 751).
 [^11]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^12]: SR 919.117.71
-[^13]: SR 919.117.71
-[^14]: SR 916.404.1
-[^15]: SR 431.903
-[^16]: Eingefügt durch Art. 20 Ziff. 3 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
-[^17]: SR 812.214.4
-[^18]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^19]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4543).
-[^20]: SR 916.401
-[^21]: SR 916.351.0
-[^22]: SR 916.404.1
-[^23]: SR 919.117.71
-[^24]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^25]: SR 817.190
-[^26]: Eingefügt durch Ziff. II 2 der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^12]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^13]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^14]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^15]: SR 919.117.71
+[^16]: SR 919.117.71
+[^17]: Fassung gemäss Anhang 3 Ziff. II 11 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^18]: SR 916.404.1
+[^19]: SR 431.903
+[^20]: Eingefügt durch Art. 20 Ziff. 3 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
+[^21]: SR 812.214.4
+[^22]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^23]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4543).
+[^24]: SR 916.401
+[^25]: SR 916.351.0
+[^26]: Fassung gemäss Anhang 3 Ziff. II 11 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
 [^27]: SR 916.404.1
-[^28]: SR 431.01
-[^29]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^30]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^31]: SR 235.1
-[^32]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^33]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^34]: SR 120.73
-[^35]: Fassung gemäss Anhang Ziff. 34 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^36]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^37]: SR 152.1
-[^38]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^39]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^40]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^41]: [AS 2008 5589, 2013 3041 Ziff. I 14]
-[^42]: Die Änderungen können unter AS 2014 1691 konsultiert werden.
+[^28]: SR 919.117.71
+[^29]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^30]: SR 817.190
+[^31]: Eingefügt durch Ziff. II 2 der V vom 27. Mai 2020 (AS 2020 2521). Fassung gemäss Anhang 3 Ziff. II 11 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^32]: SR 916.404.1
+[^33]: SR 431.01
+[^34]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^35]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^36]: SR 235.1
+[^37]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^38]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^39]: SR 120.73
+[^40]: Fassung gemäss Anhang Ziff. 34 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^41]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^42]: SR 152.1
+[^43]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^44]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^45]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^46]: [AS 2008 5589; 2013 3041 Ziff. I 14]
+[^47]: Die Änderungen können unter AS 2014 1691 konsultiert werden.
