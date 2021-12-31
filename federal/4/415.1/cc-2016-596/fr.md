@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/596"
 title: "Loi fédérale du 19 juin 2015 sur les systèmes d'information de la Confédération dans le domaine du sport (LSIS)"
 short: "LSIS"
 lang: "fr"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20161101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-596-20161101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-596-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur les systèmes d’information de la Confédération dans
 
 (LSIS)
 
-du 19 juin 2015 (Etat le 1<sup>er</sup> novembre 2016)
+du 19 juin 2015 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -47,7 +47,7 @@ La présente loi règle le traitement des données personnelles (données), y co
 Les services et personnes visés à l’art. 1, al. 1, peuvent, pour accomplir les tâches servant à l’exécution de la LESp[^5]:
 
 - a. traiter des données et les rendre accessibles en ligne, dans la mesure où la présente loi ou une autre loi fédérale le prévoit expressément;
-- b. utiliser le numéro d’assuré de l’assurance vieillesse et survivants (numéro AVS) prévu dans la loi fédérale du 20 décembre 1946 sur l’assurance vieillesse et survivants[^6];
+- b.[^6] …
 - c. communiquer des données sous forme électronique, pour autant qu’un niveau de protection adéquat soit assuré contre tout accès ou traitement non autorisés.
 
 <sup>2</sup> Les services et personnes auprès desquels les données peuvent être collectées sont tenus de les communiquer gratuitement.
@@ -417,7 +417,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> novembre 2016[^16]
 [^3]: FF 2014 9365
 [^4]: RS 415.0
 [^5]: RS 415.0
-[^6]: RS 831.10
+[^6]: Abrogée par l’annexe ch. 10 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^7]: RS 415.0
 [^8]: RS 415.0
 [^9]: RS 415.0
