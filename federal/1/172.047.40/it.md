@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordinanza del 7 novembre 2007 concernente gli emolumenti dell'Ufficio federale delle strade (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)"
 short: "OEmo-USTRA"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2007-786-20190101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-786-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente gli emolumenti dell’Ufficio federale <br>delle strade
 
 (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)
 
-del 7 novembre 2007 (Stato 1° gennaio 2019) (Stato 1° gennaio 2019)
+del 7 novembre 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -124,9 +124,13 @@ Allegato
 | 2.2 | Permesso duraturo | 400 |
 | 3 | Comunicazione di dati contenuti nei sistemi d’informazione dell’USTRA |  |
 | 3.1 | Sistema d’informazione sull’ammissione alla circolazione |  |
-| 3.1.1 | Dati sui detentori nelle procedure per multe disciplinari, per indirizzo | 2 |
+| 3.1.1 | Fornitura di dati sui detentori nelle procedure per multe disciplinari: |  |
+| 3.1.1.1 | Emolumento forfettario per massimo 800 indirizzi all’anno <br>e per destinatario | 200 |
+| 3.1.1.2 | Per ogni indirizzo supplementare | 0.25 |
 | 3.1.2 | Fornitura di dati per richiamo di veicoli | 280 |
-| 3.1.3 | Stesura di una convenzione sulle prestazioni e la protezione dei dati | 280 |
+| 3.1.3 | Stesura di una convenzione sulle prestazioni e la protezione dei dati: |  |
+| 3.1.3.1 | Per la fornitura di dati sui detentori nelle procedure per multe disciplinari | gratuita |
+| 3.1.3.2 | In tutti gli altri casi | 280 |
 | 3.1.4 | Consegna di una raccolta dati esistente, per ciascuna fornitura | 110 |
 | 3.1.5 | Creazione di raccolte dati personalizzate, valutazioni e analisi in base al tempo impiegato, per ora di lavoro | 140 |
 | 3.1.6 | Rilascio di un diritto di accesso ai dati nazionali trasferiti nel sottosistema SIAC Valutazione dal sottosistema SIAC Persone, per la durata di un anno, per ciascun diritto | 2000 |
@@ -136,7 +140,6 @@ Allegato
 | 3.2.2 | Consegna di una raccolta dati esistente, per ciascuna fornitura | 110 |
 | 3.2.3 | Creazione di raccolte dati personalizzate, valutazioni e analisi in base al tempo impiegato, per ora di lavoro | 140 |
 | 3.2.4 | Rilascio di un diritto di accesso ai dati nazionali contenuti nel sistema di valutazione, per la durata di un anno, per ciascun diritto | 2000 |
-| 3.2.5 | Rilascio di un diritto di accesso ai dati nazionali contenuti nel sistema di valutazione e collegati con altri dati, per la durata di un anno, per ciascun diritto | 10000 |
 | 3.3 | Monitoraggio del traffico |  |
 |  | Rilascio di un diritto di accesso ai dati nazionali sul monitoraggio del traffico, per la durata di un anno, per ciascun diritto | 2000 |
 | 4 | Rilascio di carte per tachigrafo |  |

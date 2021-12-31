@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordonnance du 7 novembre 2007 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU, OEmol-OFROU)"
 short: "OEmol-OFRO"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-786-20190101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-786-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>régissant les émoluments de l’Office fédéral des routes
 
 (Ordonnance sur les émoluments de l’OFROU, OEmol-OFROU)
 
-du 7 novembre 2007 (Etat le 1<sup>er</sup> janvier 2019)
+du 7 novembre 2007 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -28,7 +28,7 @@ arrête:
 
 La présente ordonnance régit les émoluments perçus pour les prestations et les décisions de l’Office fédéral des routes (OFROU).
 
-###### Art. 2 Emoluments liés à la réception par type
+###### Art. 2 Émoluments liés à la réception par type
 
 Les émoluments liés à la procédure de réception par type des véhicules sont régis par l’art. 32 et l’annexe 3 de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers[^2].
 
@@ -108,7 +108,7 @@ Annexe
 
 (art. 4)
 
-# Emoluments pour prestations et autorisations spéciales
+# Émoluments pour prestations et autorisations spéciales
 
 |  |  | francs |
 |---|---|---|
@@ -124,22 +124,25 @@ Annexe
 | 2.2 | Autorisation durable | 400 |
 | 3 | Communication de données extraites des systèmes d’information de l’OFROU |  |
 | 3.1 | Système d’information relatif à l’admission à la circulation |  |
-| 3.1.1 | Données sur les détenteurs dans le cadre d’une procédure relative aux amendes d’ordre, par adresse | 2 |
+| 3.1.1 | Livraison de données sur les détenteurs dans le cadre de la procédure de l’amende d’ordre: |  |
+| 3.1.1.1 | Forfait pour 800 adresses au maximum par an et par destinataire | 200 |
+| 3.1.1.2 | Toute adresse supplémentaire | 0,25 |
 | 3.1.2 | Livraison de données destinées à un rappel de véhicules | 280 |
-| 3.1.3 | Elaboration d’un contrat de prestations et de protection des données | 280 |
+| 3.1.3 | Élaboration d’un contrat de prestations et de protection des données: |  |
+| 3.1.3.1 | pour la livraison de données sur les détenteurs dans le cadre de la procédure relative aux amendes d’ordre | gratuit |
+| 3.1.3.2 | dans tous les autres cas | 280 |
 | 3.1.4 | Remise d’un jeu de données existant, par livraison de données | 110 |
-| 3.1.5 | Elaboration de jeux de données spécifiques au client, d’évaluations et d’analyses, en fonction du temps consacré, tarif horaire | 140 |
+| 3.1.5 | Élaboration de jeux de données spécifiques au client, d’évaluations et d’analyses, en fonction du temps consacré, tarif horaire | 140 |
 | 3.1.6 | Accès aux données suisses du sous-système SIAC-Personnes reprises dans le sous-système SIAC-Analyse, pour une durée d’un an, par accès | 2000 |
 | 3.1.7 | Accès aux données suisses du sous-système SIAC-Véhicules reprises dans le sous-système SIAC-Analyse, pour une durée d’un an, par accès | 2000 |
 | 3.2 | Système d’information relatif aux accidents de la route |  |
-| 3.2.1 | Elaboration d’un contrat de prestations et de protection des données | 280 |
+| 3.2.1 | Élaboration d’un contrat de prestations et de protection des données | 280 |
 | 3.2.2 | Remise d’un jeu de données existant,<br>par livraison de données | 110 |
-| 3.2.3 | Elaboration de jeux de données spécifiques au client, d’évaluations et d’analyses, en fonction du temps consacré, tarif horaire | 140 |
+| 3.2.3 | Élaboration de jeux de données spécifiques au client, d’évaluations et d’analyses, en fonction du temps consacré, tarif horaire | 140 |
 | 3.2.4 | Accès aux données suisses du système d’analyse, pour une durée d’un an, par accès | 2000 |
-| 3.2.5 | Accès aux données suisses du système d’analyse liées à d’autres données, pour une durée d’un an par accès | 10 000 |
 | 3.3 | Monitorage du trafic |  |
 |  | Accès aux données suisses concernant le monitorage du trafic, pour une durée d’un an, par accès | 2000 |
-| 4 | Emission de cartes pour tachygraphe |  |
+| 4 | Émission de cartes pour tachygraphe |  |
 | 4.1 | Carte de conducteur |  |
 | 4.1.1 | Commande en ligne | 70 |
 | 4.1.2 | Demande sur papier | 85 |
