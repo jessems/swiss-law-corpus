@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordinanza del DATEC del 9 ottobre 1997 concernente la pesca nel Lago Superiore di Costanza"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DATEC<br>concernente la pesca<br>nel Lago Superiore di Costanza**<sup>[^1]</sup>**
 
-del 9 ottobre 1997 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 9 ottobre 1997 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle <br>comunicazioni (DATEC)*[^2]*,
 
@@ -237,13 +237,13 @@ Per la rete flottante ancorata valgono le seguenti misure massime e minime:
 
 <sup>3</sup> I complessi di reti flottanti ancorate possono essere posati dalle ore 12.00 del 10 gennaio alle ore 12.00 del 30 aprile.[^30]
 
-<sup>4</sup> La loro levata di domenica e nei giorni festivi è vietata.
+<sup>4</sup> La loro levata di domenica è vietata.[^31]
 
 <sup>5</sup> Essi devono essere ancorati ad ambo le estremità; la distanza dagli altri complessi di reti flottanti ancorate e dai complessi di reti tese e dai complessi di reti per le trote deve essere di almeno 200 m.
 
-<sup>6</sup> Per ogni patente si possono impiegare simultaneamente cinque reti al massimo, che devono essere riunite al massimo in due complessi. Ogni singolo complesso di reti flottanti deve includere almeno due reti.[^31]
+<sup>6</sup> Per ogni patente si possono impiegare simultaneamente cinque reti al massimo, che devono essere riunite al massimo in due complessi. Ogni singolo complesso di reti flottanti deve includere almeno due reti.[^32]
 
-<sup>7</sup> In deroga all’articolo 11 capoverso 1 lettera a in un complesso di reti si possono impiegare due reti con una magliatura di almeno 38 mm e tre reti con una magliatura di almeno 40 mm dal 10 gennaio al 31 marzo e cinque reti con una magliatura di almeno 38 mm dal 1° aprile al 30 aprile.[^32]
+<sup>7</sup> In deroga all’articolo 11 capoverso 1 lettera a in un complesso di reti si possono impiegare due reti con una magliatura di almeno 38 mm e tre reti con una magliatura di almeno 40 mm dal 10 gennaio al 31 marzo e cinque reti con una magliatura di almeno 38 mm dal 1° aprile al 30 aprile.[^33]
 
 ###### Art. 12 Complessi di reti tese (complessi ancorati)
 
@@ -251,7 +251,7 @@ Per la rete flottante ancorata valgono le seguenti misure massime e minime:
 
 Per le reti utilizzate valgono le seguenti misure massime e minime:
 
-- a.[^33] magliatura di almeno 40 mm;
+- a.[^34] magliatura di almeno 40 mm;
 - b. spessore del filo di almeno 0,12 mm;
 - c. lunghezza della rete di 100 m al massimo;
 - d. altezza della rete di 2 m al massimo.
@@ -269,7 +269,7 @@ I complessi di reti tese:
 
 <sup>5</sup> Il complesso di reti tese deve essere ancorato ad ambo le estremità. Deve essere posato in modo che queste ultime si trovino sul declivio. La distanza dai complessi di reti per le trote e dai complessi di reti flottanti ancorate deve essere di almeno 200 m.
 
-<sup>6</sup> Per ogni patente si possono impiegare simultaneamente tre reti al massimo, che devono essere riunite in un complesso.[^34]
+<sup>6</sup> Per ogni patente si possono impiegare simultaneamente tre reti al massimo, che devono essere riunite in un complesso.[^35]
 
 ###### Art. 13 Complessi di reti per le trote
 
@@ -282,7 +282,7 @@ Per le reti utilizzate valgono le seguenti misure massime e minime:
 - c. lunghezza della rete di 100 m al massimo;
 - d. altezza della rete di 5 m al massimo.
 
-<sup>2</sup> Non sono ammesse ralinghe superiori natanti.[^35]
+<sup>2</sup> Non sono ammesse ralinghe superiori natanti.[^36]
 
 <sup>3</sup> L’impiego di complessi di reti per le trote è autorizzato dalle ore 12.00 del 10 gennaio alle ore 12.00 del 15 luglio. Non possono essere levati di domenica e nei giorni festivi.
 
@@ -299,17 +299,17 @@ Per le reti alzate sul fondo (reti di fondo) valgono le seguenti misure massime 
 - a. magliatura
   - 1. per la cattura del pesce persico (reti per il pesce persico): 28–32 mm,
   - 2. per la cattura dei coregoni (reti per i coregoni): 38–44 mm,
-  - 3.[^36] per la cattura dei lucci e luccioperca e altri pesci grandi (reti per pesci grandi): almeno 50 mm;
+  - 3.[^37] per la cattura dei lucci e luccioperca e altri pesci grandi (reti per pesci grandi): almeno 50 mm;
 - b. spessore del filo di almeno 0,12 mm;
 - c. lunghezza della rete di 100 m al massimo;
-- d.[^37] altezza della rete: 2 m al massimo; per le reti per pesci grandi: 4 m al massimo.
+- d.[^38] altezza della rete: 2 m al massimo; per le reti per pesci grandi: 4 m al massimo.
 
 <sup>2</sup> Le reti di fondo possono essere impiegate come segue:
 
-| a.[^38] reti per il pesce persico: | dal 10 febbraio alle ore 12.00 al 20 aprile alle ore 12.00 e dal 10 maggio alle ore 12.00 al 14 novembre alle ore 12.00; dal 10 maggio alle ore 12.00 al 30 settembre alle ore 12.00 le reti per <br>il pesce persico possono essere posate fino a una profondità di al massimo 20 m; |
+| a.[^39] reti per il pesce persico: | dal 10 febbraio alle ore 12.00 al 20 aprile alle ore 12.00 e dal 10 maggio alle ore 12.00 al 14 novembre alle ore 12.00; dal 10 maggio alle ore 12.00 al 30 settembre alle ore 12.00 le reti per <br>il pesce persico possono essere posate fino a una profondità di al massimo 20 m; |
 |---|---|
 | b. reti per i coregoni: | dal 10 gennaio alle ore 12.00 al 20 aprile alle ore 12.00 e dal 10 maggio alle ore 12.00 al 15 ottobre alle ore 12.00; |
-| c.[^39] reti per pesci grandi: | dal 10 gennaio alle ore 12.00 al 14 novembre alle <br>ore 12.00.[^40] |
+| c.[^40] reti per pesci grandi: | dal 10 gennaio alle ore 12.00 al 14 novembre alle <br>ore 12.00.[^41] |
 
 <sup>3</sup>
 
@@ -318,18 +318,18 @@ Nell’impiego delle reti di fondo conformemente ai capoversi 1 e 2 valgono le s
 - a. dall’11 maggio al 30 settembre devono essere levate ogni giorno;
 - b. dall’11 maggio al 30 settembre devono essere levate di sabato non più tardi delle ore 12.00 e nei giorni feriali precedenti i giorni festivi non più tardi delle ore 18.00;
 - c. dal 1° ottobre al 20 aprile non possono essere levate di domenica e nei giorni festivi; è esclusa la cattura di riproduttori dei coregoni;
-- d. dall’11 maggio al 30 settembre possono essere posate di domenica e nei giorni festivi soltanto a partire dalle ore 17.00. [^41]
+- d. dall’11 maggio al 30 settembre possono essere posate di domenica e nei giorni festivi soltanto a partire dalle ore 17.00. [^42]
 
 <sup>4</sup>
 
 Per ogni patente possono essere impiegate simultaneamente al massimo:
 
 - a. sei reti per il pesce persico e sei reti per i coregoni;
-- b. otto reti per pesci grandi.[^42]
+- b. otto reti per pesci grandi.[^43]
 
-<sup>4bis</sup> In deroga al capoverso 2 lettera c, dal 1° aprile alle ore 12.00 al 31 maggio alle ore 12.00 le otto reti per pesci grandi possono essere posate solo senza mettere in pericolo i luoghi di riproduzione dei luccioperca noti e dal 15 novembre alle ore 12.00 al 10 gennaio alle ore 12.00 solo in alto lago.[^43]
+<sup>4bis</sup> In deroga al capoverso 2 lettera c, dal 1° aprile alle ore 12.00 al 31 maggio alle ore 12.00 le otto reti per pesci grandi possono essere posate solo senza mettere in pericolo i luoghi di riproduzione dei luccioperca noti e dal 15 novembre alle ore 12.00 al 10 gennaio alle ore 12.00 solo in alto lago.[^44]
 
-<sup>5</sup> I pescatori di professione che hanno precedentemente partecipato alla cattura di riproduttori del coregone possono, in deroga al capoverso 2, posare due reti per i coregoni con una magliatura di almeno 38 mm e due reti per i coregoni con una magliatura di almeno 42 mm durante le ultime quattro notti di cattura precedenti Natale (ultimo giorno di levata delle reti: al più tardi il 23 dicembre) nell’alto lago e sul declivio. Si applica il capoverso 3 lettera c. I pesci catturati durante la pesca nel periodo natalizio devono essere spremuti: il materiale di riproduzione come pure le trote di lago catturate pronte per la riproduzione devono essere consegnate ai rispettivi stabilimenti d’incubazione.[^44]
+<sup>5</sup> I pescatori di professione che hanno precedentemente partecipato alla cattura di riproduttori del coregone possono, in deroga al capoverso 2, posare due reti per i coregoni con una magliatura di almeno 38 mm e due reti per i coregoni con una magliatura di almeno 42 mm durante le ultime quattro notti di cattura precedenti Natale (ultimo giorno di levata delle reti: al più tardi il 23 dicembre) nell’alto lago e sul declivio. Si applica il capoverso 3 lettera c. I pesci catturati durante la pesca nel periodo natalizio devono essere spremuti: il materiale di riproduzione come pure le trote di lago catturate pronte per la riproduzione devono essere consegnate ai rispettivi stabilimenti d’incubazione.[^45]
 
 <sup>6</sup>
 
@@ -340,9 +340,9 @@ In deroga ai capoversi 1, 2 e 4, dal 10 gennaio al 31 marzo per la cattura mirat
 - c. lunghezza dei tre elementi di 50 m al massimo;
 - d. altezza dei tre elementi di 2 m al massimo (stato di tensione).
 
-<sup>7</sup> ...[^45]
+<sup>7</sup> ...[^46]
 
-<sup>7bis</sup> ...[^46]
+<sup>7bis</sup> ...[^47]
 
 ###### Art. 15 Grandi bertovelli con ali
 
@@ -352,7 +352,7 @@ In deroga ai capoversi 1, 2 e 4, dal 10 gennaio al 31 marzo per la cattura mirat
 
 <sup>3</sup> I grandi bertovelli con ali possono essere impiegati soltanto dove la profondità non è superiore all’altezza della rete.
 
-<sup>4</sup> Per ogni patente si possono impiegare solo due grandi bertovelli con ali.[^47]
+<sup>4</sup> Per ogni patente si possono impiegare solo due grandi bertovelli con ali.[^48]
 
 ###### Art. 16 Bertovelli
 
@@ -372,13 +372,13 @@ In deroga ai capoversi 1, 2 e 4, dal 10 gennaio al 31 marzo per la cattura mirat
 
 <sup>2</sup> Il pescatore può gettare simultaneamente due lenze al massimo. Contemporaneamente alla moschetta non si possono impiegare altre lenze.
 
-<sup>3</sup> Per la pesca con la tirlindana sono autorizzati al massimo otto ami per patente e per imbarcazione.[^48] Sono ammessi o gli ami semplici con o senza ardiglione o gli ami a due o tre punte (ancorette) senza ardiglione. Dalle ore 12.00 del 1° novembre alle ore 12.00 del 10 gennaio nonché da un’imbarcazione a vela in movimento la pesca con la tirlindana è vietata.
+<sup>3</sup> Per la pesca con la tirlindana sono autorizzati al massimo otto ami per patente e per imbarcazione.[^49] Sono ammessi o gli ami semplici con o senza ardiglione o gli ami a due o tre punte (ancorette) senza ardiglione. Dalle ore 12.00 del 1° novembre alle ore 12.00 del 10 gennaio nonché da un’imbarcazione a vela in movimento la pesca con la tirlindana è vietata.
 
 <sup>4</sup> Il pescatore deve sorvegliare costantemente le lenze.
 
 <sup>5</sup> Lo strappo («Reissen», «Schlenzen» o «Schränzen»), come pure il lancio con la moschetta sono vietati.
 
-<sup>6</sup> Nell’esercizio della pesca con lenze, deve essere rispettata una distanza minima di 25 metri dalle reti, dai bertovelli e dai palamiti.[^49]
+<sup>6</sup> Nell’esercizio della pesca con lenze, deve essere rispettata una distanza minima di 25 metri dalle reti, dai bertovelli e dai palamiti.[^50]
 
 ###### Art. 19 Bilancini («Hamen»)
 
@@ -402,13 +402,13 @@ I guadini (guadino a mano, guadino circolare o semicircolare, con manico) posson
 
 <sup>1</sup> Per la cattura di riproduttori del *Coregonus lavaretus* (Blaufelchen) possono essere impiegate soltanto le reti flottanti libere (art. 10). La corda delle reti flottanti può avere una lunghezza massima di 5 m. Ogni rete deve essere munita di almeno 4 galleggianti a distanza uguale l’uno dall’altro. I Cantoni di San Gallo e di Turgovia possono ordinare deroghe relative alla lunghezza della corda e al numero delle reti, qualora la cattura regolamentare dei riproduttori lo esiga.
 
-<sup>2</sup> ...[^50]
+<sup>2</sup> ...[^51]
 
 ###### Art. 23 Cattura di riproduttori di altri coregoni
 
 <sup>1</sup> Per la cattura di riproduttori del *Coregonus oxyrhynchus* (Gangfisch) possono essere impiegate reti di fondo per i coregoni (art. 14 cpv. 1 lett. a). I Cantoni di San Gallo e di Turgovia possono ordinare deroghe relative alla magliatura e al numero delle reti, qualora la cattura regolamentare dei riproduttori lo esiga.
 
-<sup>2</sup> e <sup>3</sup> ...[^51]
+<sup>2</sup> e <sup>3</sup> ...[^52]
 
 ###### Art. 24 Cattura di riproduttori della trota di lago
 
@@ -429,9 +429,9 @@ Le misure ordinate dal comitato speciale singolarmente o in combinazione tra lor
 - a. a una riduzione del numero delle reti;
 - b. a ulteriori giorni di divieto per settimana;
 - c. a una definizione della lunghezza delle corde;
-- d.[^52] alla sostituzione delle reti flottanti con una magliatura di almeno 38 mm secondo gli articoli 10 capoverso 1 e 11 capoverso 1 con reti con una magliatura di almeno 40 mm o con una magliatura di almeno 44 mm.
+- d.[^53] alla sostituzione delle reti flottanti con una magliatura di almeno 38 mm secondo gli articoli 10 capoverso 1 e 11 capoverso 1 con reti con una magliatura di almeno 40 mm o con una magliatura di almeno 44 mm.
 
-<sup>4</sup> Le misure devono avere una durata di validità; vanno abrogate non appena il peso delle catture è sceso a 20 kg per complesso di reti flottanti e per giorno.[^53]
+<sup>4</sup> Le misure devono avere una durata di validità; vanno abrogate non appena il peso delle catture è sceso a 20 kg per complesso di reti flottanti e per giorno.[^54]
 
 <sup>5</sup> Il membro svizzero del comitato speciale comunica immediatamente le misure decise ai Cantoni di San Gallo e di Turgovia, i quali informano mediante una decisione individuale i detentori delle patenti di pesca professionale da essi rilasciate. Restano salve ulteriori restrizioni per i Cantoni di San Gallo e di Turgovia.
 
@@ -439,7 +439,7 @@ Le misure ordinate dal comitato speciale singolarmente o in combinazione tra lor
 
 ###### Art. 26 Catture accessorie
 
-<sup>1</sup> Per catture accessorie s’intendono le catture di pesci sottomisura, le catture di pesci effettuate durante i periodi di divieto nonché i coregoni catturati in reti per il pesce persico. Se il loro numero supera quello dei pesci per i quali la rete è destinata in primo luogo, le catture accessorie sono designate come rilevanti.[^54]
+<sup>1</sup> Per catture accessorie s’intendono le catture di pesci sottomisura, le catture di pesci effettuate durante i periodi di divieto nonché i coregoni catturati in reti per il pesce persico. Se il loro numero supera quello dei pesci per i quali la rete è destinata in primo luogo, le catture accessorie sono designate come rilevanti.[^55]
 
 <sup>2</sup>
 
@@ -449,7 +449,7 @@ Per evitare catture accessorie rilevanti, i Cantoni di San Gallo e di Turgovia p
 - b. la limitazione delle reti con determinate magliature;
 - c. altre misure opportune.
 
-<sup>3</sup> Nel caso di siti di riproduzione la cui area è definita in modo chiaro, la misura di cui al capoverso 2 lettera a si applica anche a fini preventivi (bandita).[^55]
+<sup>3</sup> Nel caso di siti di riproduzione la cui area è definita in modo chiaro, la misura di cui al capoverso 2 lettera a si applica anche a fini preventivi (bandita).[^56]
 
 # Capitolo 3: Disposizioni di protezione
 
@@ -459,46 +459,46 @@ Per evitare catture accessorie rilevanti, i Cantoni di San Gallo e di Turgovia p
 
 | Specie | Periodo di divieto | Lunghezza minima |
 |---|---|---|
-| a.[^56] coregone | 15 ottobre–10 gennaio | – |
-| b.[^57] temolo | 1° febbraio–30 aprile | 35 cm |
+| a.[^57] coregone | 15 ottobre–10 gennaio | – |
+| b.[^58] temolo | 1° febbraio–30 aprile | 35 cm |
 | c. trota | 1° novembre–10 gennaio | 50 cm |
 | d. trota iridea | – | – |
-| e.[^58] salmerino alpino (Rötel) | 1° novembre–31 dicembre | – |
+| e.[^59] salmerino alpino (Rötel) | 1° novembre–31 dicembre | – |
 | f. luccioperca | 1° aprile–31 maggio | 40 cm |
-| g.[^59] pesce persico | 20 aprile–10 maggio | – |
+| g.[^60] pesce persico | 20 aprile–10 maggio | – |
 | h. carpa | – | 25 cm |
 | i. tinca | – | 20 cm |
-| j. anguilla | – | 50 cm.[^60] |
+| j. anguilla | – | 50 cm.[^61] |
 
 <sup>2</sup> I periodi di divieto iniziano e finiscono sempre alle ore 12.00 dei giorni indicati.
 
 <sup>3</sup> Per lunghezza minima si intende la distanza tra l’estremità anteriore della testa e l’estremità posteriore della pinna caudale raccolta a fascio.
 
-<sup>4</sup> I pesci sottomisura catturati con lenze, bertovelli e grandi bertovelli con ali o quelli catturati durante il periodo di divieto devono essere rimessi immediatamente in acqua con la dovuta cura.[^61]
+<sup>4</sup> I pesci sottomisura catturati con lenze, bertovelli e grandi bertovelli con ali o quelli catturati durante il periodo di divieto devono essere rimessi immediatamente in acqua con la dovuta cura.[^62]
 
-<sup>5</sup> Le acerine *(Gymnocephali cernui)* catturate devono essere tirate fuori dall’acqua.[^62]
+<sup>5</sup> Le acerine *(Gymnocephali cernui)* catturate devono essere tirate fuori dall’acqua.[^63]
 
-<sup>6</sup> Le trote pronte a deporre le uova catturate nonché il materiale riproduttivo del *Coregonus lavaretus* (Blaufelchen) e del *Coregonus oxyrhynchus* (Gangfisch) catturati nel periodo di divieto devono essere messi a disposizione dei servizi competenti. Detti pesci vengono restituiti dopo averne prelevato il materiale riproduttivo.[^63]
+<sup>6</sup> Le trote pronte a deporre le uova catturate nonché il materiale riproduttivo del *Coregonus lavaretus* (Blaufelchen) e del *Coregonus oxyrhynchus* (Gangfisch) catturati nel periodo di divieto devono essere messi a disposizione dei servizi competenti. Detti pesci vengono restituiti dopo averne prelevato il materiale riproduttivo.[^64]
 
 <sup>7</sup> Durante la pesca, il pescatore deve portare seco i mezzi ausiliari appropriati per determinare la lunghezza minima.
 
-<sup>8</sup> Dal 10 maggio alle ore 12.00 al 20 aprile alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo 30 pesci persici al giorno. Dal 10 maggio al 15 settembre tutti i pesci persici catturati di lunghezza superiore a 13 cm, e negli altri periodi tutti i pesci persici catturati, devono essere tirati fuori dall’acqua.[^64]
+<sup>8</sup> Dal 10 maggio alle ore 12.00 al 20 aprile alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo 30 pesci persici al giorno. Dal 10 maggio al 15 settembre tutti i pesci persici catturati di lunghezza superiore a 13 cm, e negli altri periodi tutti i pesci persici catturati, devono essere tirati fuori dall’acqua.[^65]
 
-<sup>9</sup> Dal 10 gennaio alle ore 12.00 al 15 ottobre alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo 12 coregoni al giorno. Tutti i coregoni catturati devono essere tirati fuori dall’acqua.[^65]
+<sup>9</sup> Dal 10 gennaio alle ore 12.00 al 15 ottobre alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo 12 coregoni al giorno. Tutti i coregoni catturati devono essere tirati fuori dall’acqua.[^66]
 
-<sup>10</sup> Dal 31 dicembre alle ore 12.00 al 1° novembre alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo cinque salmerini alpini al giorno. Tutti i salmerini alpini catturati devono essere tirati fuori dall’acqua.[^66]
+<sup>10</sup> Dal 31 dicembre alle ore 12.00 al 1° novembre alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo cinque salmerini alpini al giorno. Tutti i salmerini alpini catturati devono essere tirati fuori dall’acqua.[^67]
 
 ###### Art. 28 Zone di protezione
 
 <sup>1</sup> Sul declivio nel loro territorio, i Cantoni di San Gallo e di Turgovia hanno facoltà di delimitare zone in cui gli effettivi dei pesci devono essere protetti per motivi ittiobiologici. A tale scopo la pesca in dette zone può essere limitata o vietata del tutto per un certo periodo o per tutto l’anno.
 
-<sup>2</sup> I Cantoni di San Gallo e di Turgovia, con il consenso della conferenza internazionale dei plenipotenziari, possono delimitare zone di protezione anche in alto lago.[^67]
+<sup>2</sup> I Cantoni di San Gallo e di Turgovia, con il consenso della conferenza internazionale dei plenipotenziari, possono delimitare zone di protezione anche in alto lago.[^68]
 
 ###### Art. 29 Impiego di pesci da esca
 
 <sup>1</sup> Come esca si possono impiegare soltanto *Gymnocephali cernui*(Kaulbarsche) e pesci bianchi che provengono dal Lago di Costanza e per i quali non sono stabiliti né periodi di divieto né lunghezze minime.
 
-<sup>2</sup> È vietato utilizzare pesci da esca vivi.[^68]
+<sup>2</sup> È vietato utilizzare pesci da esca vivi.[^69]
 
 # Capitolo 4: Esecuzione
 
@@ -520,9 +520,9 @@ Su richiesta dei competenti organi di vigilanza sulla pesca, le persone intente 
 
 ###### Art. 31 Statistica dei ripopolamenti e delle catture
 
-<sup>1</sup> Le autorità cantonali competenti comunicano le immissioni di pesci, effettuate nel corso di un anno e ripartite secondo le specie e le classi di età, all’ Ufficio federale dell’ambiente (UFAM)[^69], entro il 31 gennaio dell’anno successivo.
+<sup>1</sup> Le autorità cantonali competenti comunicano le immissioni di pesci, effettuate nel corso di un anno e ripartite secondo le specie e le classi di età, all’ Ufficio federale dell’ambiente (UFAM)[^70], entro il 31 gennaio dell’anno successivo.
 
-<sup>2</sup> I pescatori di professione sono tenuti a registrare sull’apposito formulario, in giornata, le catture (peso totale dei pesci non eviscerati e non squamati) ripartite secondo la specie e a consegnare il formulario al competente organo di vigilanza sulla pesca entro il giorno 5 del mese successivo. I competenti organi di vigilanza sulla pesca raccolgono i risultati mensili dei pescatori di professione assoggettati al loro circondario e ogni trimestre, entro il giorno 10 del mese che segue, li trasmettono, servendosi dell’apposito formulario, all’autorità cantonale competente. Quest’ultima, a sua volta, invia la statistica trimestrale delle catture all’UFAM, entro il giorno 15 del mese successivo.[^70]
+<sup>2</sup> I pescatori di professione sono tenuti a registrare sull’apposito formulario, in giornata, le catture (peso totale dei pesci non eviscerati e non squamati) ripartite secondo la specie e a consegnare il formulario al competente organo di vigilanza sulla pesca entro il giorno 5 del mese successivo. I competenti organi di vigilanza sulla pesca raccolgono i risultati mensili dei pescatori di professione assoggettati al loro circondario e ogni trimestre, entro il giorno 10 del mese che segue, li trasmettono, servendosi dell’apposito formulario, all’autorità cantonale competente. Quest’ultima, a sua volta, invia la statistica trimestrale delle catture all’UFAM, entro il giorno 15 del mese successivo.[^71]
 
 <sup>3</sup> I pescatori sportivi compilano una statistica delle catture secondo le disposizioni dell’autorità cantonale competente in materia. Questa ne trasmette una ricapitolazione all’UFAM, entro il 31 gennaio.
 
@@ -540,7 +540,7 @@ Su richiesta dei competenti organi di vigilanza sulla pesca, le persone intente 
 
 Le reti di fondo con un’altezza massima della rete di 2 m, una magliatura di 42 mm e un numero delle maglie di 28 (cfr. allegato) possono essere ancora impiegate se sono state piombate prima del 26 giugno 1996.
 
-###### Art. 33a[^71]
+###### Art. 33a[^72]
 
 ###### Art. 34 Entrata in vigore
 
@@ -619,44 +619,45 @@ Allegato
 [^28]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
 [^29]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
 [^30]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^31]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
-[^32]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^33]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
+[^31]: Nuovo testo giusta il n. I dell’O del DATEC del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 741).
+[^32]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
+[^33]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
 [^34]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
-[^35]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^36]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^35]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
+[^36]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
 [^37]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
 [^38]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
 [^39]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^40]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^41]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1217).
-[^42]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^43]: Introdotto dal n. I dell’O del DATEC del 1° dic. 2009 (RU 2009 6859). Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^44]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015, e fino al 31 dic. 2015 se la disp. riguarda la posa di reti sul declivio (RU 2015 1217).
-[^45]: Abrogato dal n. I dell’O del DATEC del 30 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6343).
-[^46]: Introdotto dal n. I dell’O del DATEC del 1° dic. 2009 (RU 2009 6859). Abrogato dal n. I dell’O del DATEC del 30 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6343).
-[^47]: Nuovo testo giusta il n. I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
-[^48]: Nuovo testo del per. giusta il n. I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221).
-[^49]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
-[^50]: Abrogato dal n. I dell’O del DATEC del 14 dic. 2012, con effetto dal 1° feb. 2013 (RU 2013 53).
-[^51]: Abrogati dal n. I dell’O del DATEC del 28 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5507).
-[^52]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6403).
-[^53]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
-[^54]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^55]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 53).
-[^56]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^40]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^41]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^42]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1217).
+[^43]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^44]: Introdotto dal n. I dell’O del DATEC del 1° dic. 2009 (RU 2009 6859). Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^45]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015, e fino al 31 dic. 2015 se la disp. riguarda la posa di reti sul declivio (RU 2015 1217).
+[^46]: Abrogato dal n. I dell’O del DATEC del 30 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6343).
+[^47]: Introdotto dal n. I dell’O del DATEC del 1° dic. 2009 (RU 2009 6859). Abrogato dal n. I dell’O del DATEC del 30 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6343).
+[^48]: Nuovo testo giusta il n. I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
+[^49]: Nuovo testo del per. giusta il n. I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221).
+[^50]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
+[^51]: Abrogato dal n. I dell’O del DATEC del 14 dic. 2012, con effetto dal 1° feb. 2013 (RU 2013 53).
+[^52]: Abrogati dal n. I dell’O del DATEC del 28 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5507).
+[^53]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6403).
+[^54]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
+[^55]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^56]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 53).
 [^57]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^58]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
-[^59]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1217).
-[^60]: Nuovo testo giusta il n. I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6859).
-[^61]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^58]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^59]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
+[^60]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1217).
+[^61]: Nuovo testo giusta il n. I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6859).
 [^62]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^63]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6403).
-[^64]: Nuovo testo giusta il n. I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
-[^65]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015 (RU 2015 1217). Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^66]: Introdotto dal n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
-[^67]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221).
-[^68]: Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2003 (RU 2001 3581).
-[^69]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^70]: Nuovo testo giusta il n. I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6859).
-[^71]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dal n. I dell’O del DATEC del 21 feb. 2017, con effetto dal 15 mar. 2017 (RU 2017 693).
+[^63]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^64]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6403).
+[^65]: Nuovo testo giusta il n. I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
+[^66]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015 (RU 2015 1217). Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^67]: Introdotto dal n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
+[^68]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221).
+[^69]: Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2003 (RU 2001 3581).
+[^70]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^71]: Nuovo testo giusta il n. I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6859).
+[^72]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dal n. I dell’O del DATEC del 21 feb. 2017, con effetto dal 15 mar. 2017 (RU 2017 693).
