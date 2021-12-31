@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Vertrag vom 11. April 2000 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die leistungsabhängige Schwerverkehrsabgabe im Fürstentum Liechtenstein (mit Vereinb.)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2001-112-20210101-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Bereinigt durch Notenaustausch vom 28. September 2006
 
 Rückwirkend in Kraft getreten am 1. Januar 2006
 
-(Stand am 1. Januar 2021)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
 
@@ -84,7 +84,7 @@ die nach Bekanntgabe ihrer in guter und gehöriger Form befundenen Vollmachten f
 
 <sup>1</sup> Das Fürstentum Liechtenstein übernimmt, im Sinne der nachstehenden Bestimmungen, die materiellen Vorschriften der schweizerischen Gesetzgebung über die Schwerverkehrsabgabe in sein Landesrecht.
 
-<sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieser Vereinbarung im Fürstentum Liechtenstein massgebende Gesetzgebung über die Schwerverkehrsabgabe ist in den Anlagen I bis III aufgeführt. Änderungen der Anlagen I bis III teilt die Eidgenössische Zollverwaltung nach Artikel 1 Absatz 3 des Vertrages den liechtensteinischen Behörden mit.
+<sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieser Vereinbarung im Fürstentum Liechtenstein massgebende Gesetzgebung über die Schwerverkehrsabgabe ist in den Anlagen I bis III aufgeführt. Änderungen der Anlagen I bis III teilt die Eidgenössische Zollverwaltung[^2] nach Artikel 1 Absatz 3 des Vertrages den liechtensteinischen Behörden mit.
 
 <sup>3</sup> Zur Gewährleistung der einheitlichen Anwendung der Gesetzgebung über die Schwerverkehrsabgabe sieht das Fürstentum Liechtenstein für strafbare Handlungen gegen deren Bestimmungen zumindest ein dem schweizerischen Recht vergleichbares Strafmass vor.
 
@@ -94,7 +94,9 @@ Für die Erhebung der Schwerverkehrsabgabe gelten beide Vertragsstaaten als geme
 
 ###### Art. 3 Zuständigkeit
 
-<sup>1</sup> Die Eidgenössische Zollverwaltung vollzieht namens des Fürstentums Liechtenstein die Gesetzgebung über die Schwerverkehrsabgabe auf dem Gebiet des Fürstentums Liechtenstein für
+<sup>1</sup>
+
+Die Eidgenössische Zollverwaltung[^3] vollzieht namens des Fürstentums Liechtenstein die Gesetzgebung über die Schwerverkehrsabgabe auf dem Gebiet des Fürstentums Liechtenstein für:
 
 - a) die der leistungsabhängigen Veranlagung unterstellten liechtensteinischen Fahrzeuge;
 - b) die ausländischen Fahrzeuge, die in Liechtenstein in das gemeinsame Anwendungsgebiet einfahren.
@@ -105,18 +107,20 @@ Sie wendet liechtensteinisches Recht, jedoch schweizerisches Verfahrensrecht an.
 
 <sup>3</sup> Soweit liechtensteinische Fahrzeuge betroffen sind, werden die Widerhandlungen gegen die Gesetzgebung über die Schwerverkehrsabgabe von den liechtensteinischen Behörden verfolgt und beurteilt.
 
-<sup>4</sup> Soweit ausländische Fahrzeuge betroffen sind, werden die Widerhandlungen gegen die Gesetzgebung über die Schwerverkehrsabgabe von den schweizerischen Behörden verfolgt und
+<sup>4</sup>
+
+Soweit ausländische Fahrzeuge betroffen sind, werden die Widerhandlungen gegen die Gesetzgebung über die Schwerverkehrsabgabe von den schweizerischen Behörden verfolgt und:
 
 - a) nach schweizerischem Recht beurteilt, wenn die Einfahrt in das gemeinsame Anwendungsgebiet in der Schweiz erfolgt;
 - b) nach liechtensteinischem Recht beurteilt, wenn die Einfahrt in das gemeinsame Anwendungsgebiet in Liechtenstein erfolgt. Die schweizerischen Behörden wenden dabei schweizerisches Verfahrensrecht an. Die Rechtsmittel richten sich nach schweizerischem Recht.
 
 ###### Art. 4 Liechtensteinische Fahrzeuge
 
-Im Fürstentum Liechtenstein immatrikulierte Motorfahrzeuge, die der Schwerverkehrsabgabe unterliegen, sowie leichte Sattelschlepper, die zum Ziehen von der Schwerverkehrsabgabe unterliegenden Transportanhängern zugelassen sind, sind nach den Bestimmungen der Anlage II mit einem von der Eidgenössischen Zollverwaltung zugelassenen elektronischen Gerät zur Erfassung der Fahrleistung auszurüsten.
+Im Fürstentum Liechtenstein immatrikulierte Motorfahrzeuge, die der Schwerverkehrsabgabe unterliegen, sowie leichte Sattelschlepper, die zum Ziehen von der Schwerverkehrsabgabe unterliegenden Transportanhängern zugelassen sind, sind nach den Bestimmungen der Anlage II mit einem von der Eidgenössischen Zollverwaltung[^4] zugelassenen elektronischen Gerät zur Erfassung der Fahrleistung auszurüsten.
 
 ###### Art. 5 Bauliche Massnahmen
 
-Die Eidgenössische Zollverwaltung kann im Einvernehmen mit der zuständigen liechtensteinischen Behörde die auf dem Gebiet des Fürstentums Liechtenstein liegenden Grenzübergänge zur Republik Österreich mit der für den Vollzug der Gesetzgebung über die Schwerverkehrsabgabe notwendigen Infrastruktur ausrüsten.
+Die Eidgenössische Zollverwaltung[^5] kann im Einvernehmen mit der zuständigen liechtensteinischen Behörde die auf dem Gebiet des Fürstentums Liechtenstein liegenden Grenzübergänge zur Republik Österreich mit der für den Vollzug der Gesetzgebung über die Schwerverkehrsabgabe notwendigen Infrastruktur ausrüsten.
 
 ###### Art. 6 Verteilung der Erträge aus der Abgabe
 
@@ -124,11 +128,11 @@ Die Eidgenössische Zollverwaltung kann im Einvernehmen mit der zuständigen lie
 
 <sup>2</sup> Jeder der beiden Vertragsstaaten erhält aus dem Pool jährlich den Anteil am Nettoertrag aus der Schwerverkehrsabgabe, der sich nach dem in der Anlage IV festgelegten Verteilungsmodus ergibt.
 
-<sup>3</sup> Als Nettoertrag gilt der Ertrag nach Abzug der Rückerstattungen und der jährlichen Betriebskosten der Eidgenössischen Zollverwaltung und der anderen Vollzugsbehörden unter Berücksichtigung der Investitionskosten. Als Betriebskosten gelten sämtliche Aufwendungen, die für die Erhebung der Schwerverkehrsabgabe anfallen.
+<sup>3</sup> Als Nettoertrag gilt der Ertrag nach Abzug der Rückerstattungen und der jährlichen Betriebskosten der Eidgenössischen Zollverwaltung[^6] und der anderen Vollzugsbehörden unter Berücksichtigung der Investitionskosten. Als Betriebskosten gelten sämtliche Aufwendungen, die für die Erhebung der Schwerverkehrsabgabe anfallen.
 
 ###### Art. 7 Entschädigung des Vollzugsaufwands
 
-Das Amt für Strassenverkehr[^2] des Fürstentums Liechtenstein wird für ihren Aufwand beim Vollzug der Gesetzgebung über die Schwerverkehrsabgabe analog den Schweizer Kantonen nach Anlage III entschädigt.
+Das Amt für Strassenverkehr[^7] des Fürstentums Liechtenstein wird für ihren Aufwand beim Vollzug der Gesetzgebung über die Schwerverkehrsabgabe analog den Schweizer Kantonen nach Anlage III entschädigt.
 
 ###### Art. 8 Gegenseitige Unterstützung
 
@@ -164,7 +168,7 @@ Das Amt für Strassenverkehr[^2] des Fürstentums Liechtenstein wird für ihren 
 
 ###### Art. 12 Aufhebung bisherigen Rechts
 
-Der Notenaustausch vom 22. Dezember 1995/19. Februar 1996[^3] zwischen der Schweiz und dem Fürstentum Liechtenstein über die Erhebung einer Schwerverkehrsabgabe und die Abgabe für die Benützung der Nationalstrassen wird aufgehoben, soweit er die Erhebung der Schwerverkehrsabgabe auf dem Gebiet des Fürstentums Liechtenstein betrifft.
+Der Notenaustausch vom 22. Dezember 1995/19. Februar 1996[^8] zwischen der Schweiz und dem Fürstentum Liechtenstein über die Erhebung einer Schwerverkehrsabgabe und die Abgabe für die Benützung der Nationalstrassen wird aufgehoben, soweit er die Erhebung der Schwerverkehrsabgabe auf dem Gebiet des Fürstentums Liechtenstein betrifft.
 
 ###### Art. 13 Inkrafttreten und Geltungsdauer
 
@@ -205,7 +209,7 @@ Anlage III
 
 Folgende auf der Schwerverkehrsabgabeverordnung basierende Departementsverordnungen:
 
-Verordnung des EFD vom 1. September 2000 über Rückerstattungen der Schwerverkehrsabgabe für Transporte im Vor- und Nachlauf des unbegleiteten kombinierten Verkehrs[^4]a
+Verordnung des EFD vom 1. September 2000 über Rückerstattungen der Schwerverkehrsabgabe für Transporte im Vor- und Nachlauf des unbegleiteten kombinierten Verkehrs[^9]a
 
 Þ SR **641.811.22**; AS **2000** 2621
 
@@ -234,7 +238,7 @@ Anlage IV
 
 | Schweiz *(gemäss statistischem Lexikon)* | 71 555 |  |
 |---|---|---|
-| Liechtenstein *(gemäss Amt für Bau und**Infrastruktur**)* | 401 |  |
+| Liechtenstein *(gemäss Amt für Bau und Infrastruktur)* | 401 |  |
 | Total beider Länder | 71 956 |  |
 | Anteil FL | 401 : 71 956 × 100 | 0,558 % |
 
@@ -256,7 +260,7 @@ Anlage IV
 
 3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel) (2018)
 
-(Quelle: Statistik der Eidgenössischen Zollverwaltung)
+(Quelle: Statistik der Eidgenössischen Zollverwaltung*[^10]*)
 
 | Anteil CH total in t |  |  |
 |---|---|---|
@@ -271,6 +275,12 @@ Anlage IV
 | Anteil FL | 800 289 : 71 017 507 × 100 | 1,127 % |
 
 [^1]: AS 2001 825
-[^2]: Ausdruck gemäss Mitteilung der Regierung des Fürstentums Liechtenstein (Umbenennung der «Motorfahrzeugkontrolle» in «Amt für Strassenverkehr») vom 13. Dez. 2019, in Kraft seit 1. Okt. 2019 (AS 2020 143).
-[^3]: SR 0.741.751.4
-[^4]: a Das Datum des Inkrafttretens der Verordnungen wird den liechtensteinischen Behörden auf diplomatischem Weg bekannt gegeben.
+[^2]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^3]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^4]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^5]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^6]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^7]: Ausdruck gemäss Mitteilung der Regierung des Fürstentums Liechtenstein (Umbenennung der «Motorfahrzeugkontrolle» in «Amt für Strassenverkehr») vom 13. Dez. 2019, in Kraft seit 1. Okt. 2019 (AS 2020 143).
+[^8]: SR 0.741.751.4
+[^9]: a Das Datum des Inkrafttretens der Verordnungen wird den liechtensteinischen Behörden auf diplomatischem Weg bekannt gegeben.
+[^10]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
