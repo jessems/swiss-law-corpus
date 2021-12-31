@@ -4,8 +4,8 @@ sr: "672.933.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807"
 title: "Ordonnance du 15 juin 1998 concernant la convention de double imposition américano-suisse du 2 octobre 1996"
 lang: "fr"
-version: "2011-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807/20111130/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1807_1807_1807-20111130-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1807_1807_1807-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordonnance<br>concernant la convention de double imposition américano‑suisse du 2 octobre 1996
 
-du 15 juin 1998 (Etat le 30 novembre 2011)
+du 15 juin 1998 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^1],<br>vu l’art. 25, par. 5, de la convention du 2 octobre 1996 entre la Confédération suisse et les Etats-Unis d’Amérique en vue d’éviter les doubles impositions en matière d’impôts sur le revenu[^2] (dénommée ci-après «convention»),
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^1], <br>vu l’art. 25, par. 5, de la Convention du 2 octobre 1996 entre la Confédération suisse et les États-Unis d’Amérique en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (convention)[^2],[^3]
 
 arrête:
 
@@ -25,7 +25,7 @@ arrête:
 
 ###### Art. 1 Perception de l’impôt
 
-Les impôts sur les dividendes et intérêts qui, d’après la loi fédérale du 13 octobre 1965 sur l’impôt anticipé (LIA)[^3], doivent être perçus à la source seront retenus au taux légal entier même si le bénéficiaire des rendements de capitaux a son siège ou son domicile aux Etats-Unis. L’art. 4 est réservé.
+Les impôts sur les dividendes et intérêts qui, d’après la loi fédérale du 13 octobre 1965 sur l’impôt anticipé (LIA)[^4], doivent être perçus à la source seront retenus au taux légal entier même si le bénéficiaire des rendements de capitaux a son siège ou son domicile aux États-Unis. L’art. 4 est réservé.
 
 ###### Art. 2 Remboursement de l’impôt
 
@@ -34,15 +34,15 @@ Les impôts sur les dividendes et intérêts qui, d’après la loi fédérale d
 A droit au remboursement prévu aux art. 10 et 11 de la convention, le bénéficiaire des rendements de capitaux qui:
 
 - a. possédait, au moment de l’échéance du rendement imposé, le droit de jouissance sur le placement qui a produit le rendement imposé;
-- b. avait son siège ou son domicile aux Etats-Unis selon l’art. 4 de la convention;
+- b. avait son siège ou son domicile aux États-Unis selon l’art. 4 de la convention;
 - c. prouve qu’il a droit aux avantages de la convention selon l’art. 22 de cette dernière.
 
 <sup>2</sup>
 
 N’ont droit à aucun remboursement au sens de la convention et de la présente ordonnance:
 
-- a. les organisations internationales qui ont un siège aux Etats-Unis;
-- b. les fonctionnaires des organisations internationales et les membres des représentations diplomatiques et consulaires d’Etats tiers qui résident aux Etats-Unis, mais qui, d’après la législation de ce pays, n’y sont pas domiciliés.
+- a. les organisations internationales qui ont un siège aux États-Unis;
+- b. les fonctionnaires des organisations internationales et les membres des représentations diplomatiques et consulaires d’États tiers qui résident aux États-Unis, mais qui, d’après la législation de ce pays, n’y sont pas domiciliés.
 
 <sup>3</sup>
 
@@ -63,11 +63,13 @@ Le droit au remboursement de l’impôt anticipé suisse retenu à la source s�
 
 <sup>2</sup> Ce délai est réputé observé si, avant son expiration, la formule de requête dûment remplie et accompagnée des moyens de preuve nécessaires parvient à l’Administration fédérale des contributions ou est remise à son adresse à la poste suisse ou à une représentation diplomatique ou consulaire suisse à l’étranger.
 
-<sup>3</sup> L’Administration fédérale des contributions examine la demande. Elle demande les renseignements complémentaires et moyens de preuve nécessaires directement à la personne requérante ou par l’intermédiaire de l’autorité compétente des Etats-Unis prévue à l’art. 3, par. 1, let. f, (ii), de la convention.
+<sup>3</sup> L’Administration fédérale des contributions examine la demande. Elle demande les renseignements complémentaires et moyens de preuve nécessaires directement à la personne requérante ou par l’intermédiaire de l’autorité compétente des États-Unis prévue à l’art. 3, par. 1, let. f, (ii), de la convention.
 
-<sup>4</sup> Si la demande est rejetée en tout ou en partie, la décision est notifiée, par lettre recommandée, avec indication des motifs et des voies de droit.
+<sup>4</sup> Si l’Administration fédérale des contributions rejette la demande en tout ou en partie, elle le communique au requérant.[^5]
 
-###### Art. 4[^4] Procédure de déclaration de dividendes payés dans les cas de participations importantes
+<sup>5</sup> Si le requérant n’est pas d’accord avec la communication de l’Administration fédérale des contributions et si le différend ne peut pas être levé d’une autre manière, il peut demander à l’Administration fédérale des contributions de rendre une décision.[^6]
+
+###### Art. 4[^7] Procédure de déclaration de dividendes payés dans les cas de participations importantes
 
 <sup>1</sup> Une société suisse peut être autorisée, sur demande, à réduire à seulement 5 % les dividendes versés à une société de capitaux américaine s’il est établi, de la manière prévue aux al. 2 à 4, que les conditions prévues aux art. 10, par. 2, let. a, et 22 de la Convention sont remplies
 
@@ -84,25 +86,25 @@ La société suisse qui paie les dividendes doit adresser sa demande à l’aide
 
 <sup>5</sup> La société suisse qui verse les dividendes doit avertir immédiatement l’Administration fédérale des contributions dès que les conditions à remplir pour avoir droit à la procédure de déclaration ne sont plus réunies.
 
-###### Art. 4a[^5] Déclaration à l’Administration fédérale des contributions
+###### Art. 4a[^8] Déclaration à l’Administration fédérale des contributions
 
 <sup>1</sup> Si elle dispose d’une autorisation, la société suisse qui paie les dividendes déclare spontanément le paiement des dividendes à l’Administration fédérale des contributions, dans les 30 jours qui suivent l’échéance, à l’aide de la formule 108 qu’elle joint à la déclaration officielle.
 
 <sup>2</sup> Les dispositions de l’al. 1 sont également applicables si une demande n’a pas été déposée ou si la décision n’a pas encore été prise. En l’absence d’e demande, la demande doit être faite ultérieurement, à l’aide de la formule 108. Si l’examen de l’Administration fédérale des contributions révèle que la procédure de déclaration a été utilisée abusivement, l’impôt anticipé et, le cas échéant les intérêts moratoires, seront perçus après coup. Si la perception ultérieure est contestée, l’Administration fédérale des contributions rend une décision.
 
-###### Art. 5[^6] Voies de droit
+###### Art. 5[^9] Voies de droit
 
 Les décisions de l’Administration fédérale des contributions visées aux art. 3, al. 4, et 4, al. 4, sont sujettes à recours conformément aux dispositions générales de la procédure fédérale.
 
-###### Art. 6 Recouvrement de l’impôt par les Etats-Unis
+###### Art. 6 Recouvrement de l’impôt par les États-Unis
 
-S’il se révèle après coup qu’un remboursement de l’impôt anticipé suisse retenu à la source a été accordé à tort à une personne requérante domiciliée aux Etats-Unis ou que le montant de l’impôt remboursé a excédé celui auquel cette personne aurait eu droit selon les dispositions de la convention, l’autorité compétente des Etats-Unis désignée à l’art. 3, par. 1, let. f, (ii), de la convention réclamera au requérant, de son chef ou à la demande de l’Administration fédérale des contributions, le montant qui doit être restitué selon l’art. 26, par. 2, de la convention, et le transmettra à l’Administration fédérale des contributions.
+S’il se révèle après coup qu’un remboursement de l’impôt anticipé suisse retenu à la source a été accordé à tort à une personne requérante domiciliée aux États-Unis ou que le montant de l’impôt remboursé a excédé celui auquel cette personne aurait eu droit selon les dispositions de la convention, l’autorité compétente des États-Unis désignée à l’art. 3, par. 1, let. f, (ii), de la convention réclamera au requérant, de son chef ou à la demande de l’Administration fédérale des contributions, le montant qui doit être restitué selon l’art. 26, par. 2, de la convention, et le transmettra à l’Administration fédérale des contributions.
 
 # Section 2 Impôts à la source sur d’autres revenus de source suisse
 
 ###### Art. 7 Retenue de l’impôt
 
-Les impôts qui doivent être retenus à la source sur les revenus du travail et les prestations de prévoyance selon les art. 91 à 93 et 95 à 97 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)[^7] sont également prélevés lorsque le bénéficiaire a son domicile aux Etats-Unis. Sont exclues:
+Les impôts qui doivent être retenus à la source sur les revenus du travail et les prestations de prévoyance selon les art. 91 à 93 et 95 à 97 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)[^10] sont également prélevés lorsque le bénéficiaire a son domicile aux États-Unis. Sont exclues:
 
 - a. les indemnités reçues par des conférenciers qui ne disposent habituellement pas en Suisse d’une base fixe pour exercer leur activité;
 - b. les rémunérations d’un emploi salarié exercé en tant que membre de l’équipage régulier à bord d’un navire ou d’un aéronef exploité en trafic international;
@@ -113,30 +115,30 @@ Les impôts qui doivent être retenus à la source sur les revenus du travail et
 
 <sup>1</sup>
 
-Le bénéficiaire résident des Etats-Unis au sens de l’art. 4 de la convention, peut demander le remboursement des impôts retenus à la source:[^8]
+Le bénéficiaire résident des États-Unis au sens de l’art. 4 de la convention, peut demander le remboursement des impôts retenus à la source:[^11]
 
-- a. eu égard aux impôts retenus sur des revenus provenant de l’activité d’artiste ou de sportif, conformément à l’art. 92 LIFD[^9], s’il prouve que ses revenus bruts n’ont pas excédéau total, pour l’année fiscale concernée, 10 000 dollars américains ou l’équivalent en francs suisses;
-- b.[^10] eu égard aux impôts retenus sur des prestations en capital provenant d’institutions de droit privé de prévoyance professionnelle ou d’une forme reconnue de prévoyance individuelle liée (art. 96 LIFD) s’il prouve que les autorités fiscales compétentes des Etats-Unis ont connaissance de la prestation en capital;
-- c.[^11] eu égard aux impôts retenus sur des prestations en capital provenant d’institutions de droit public de prévoyance professionnelle (art. 95 LIFD) s’il possède la citoyenneté américaine et prouve que les autorités fiscales compétentes des Etats-Unis ont connaissance de la prestation en capital.
+- a. eu égard aux impôts retenus sur des revenus provenant de l’activité d’artiste ou de sportif, conformément à l’art. 92 LIFD[^12], s’il prouve que ses revenus bruts n’ont pas excédéau total, pour l’année fiscale concernée, 10 000 dollars américains ou l’équivalent en francs suisses;
+- b.[^13] eu égard aux impôts retenus sur des prestations en capital provenant d’institutions de droit privé de prévoyance professionnelle ou d’une forme reconnue de prévoyance individuelle liée (art. 96 LIFD) s’il prouve que les autorités fiscales compétentes des États-Unis ont connaissance de la prestation en capital;
+- c.[^14] eu égard aux impôts retenus sur des prestations en capital provenant d’institutions de droit public de prévoyance professionnelle (art. 95 LIFD) s’il possède la citoyenneté américaine et prouve que les autorités fiscales compétentes des États-Unis ont connaissance de la prestation en capital.
 
 <sup>2</sup> Le remboursement selon l’al. 1, let. a, des impôts retenus à la source sur des revenus peut être demandé au plus tôt après l’expiration de l’année civile au cours de laquelle les revenus ont été obtenus. La demande de remboursement doit être présentée auprès de l’administration fiscale du canton qui a retenu l’impôt à la source avant l’expiration de la cinquième année civile qui suit celle au cours de laquelle les revenus sont échus. Si ce délai n’est pas respecté, le droit au remboursement s’éteint.
 
-<sup>3</sup> Le remboursement des impôts retenus à la source sur des revenus en vertu de l’al. 1, let. b et c, doit être demandé dans le délai de trois ans à compter de l’échéance des revenus à l’administration fiscale du canton qui a retenu l’impôt à la source. Si ce délai n’est pas respecté, le droit au remboursement s’éteint.[^12]
+<sup>3</sup> Le remboursement des impôts retenus à la source sur des revenus en vertu de l’al. 1, let. b et c, doit être demandé dans le délai de trois ans à compter de l’échéance des revenus à l’administration fiscale du canton qui a retenu l’impôt à la source. Si ce délai n’est pas respecté, le droit au remboursement s’éteint.[^15]
 
 <sup>4</sup> L’al. 2 de l’art. 3 s’applique par analogie pour le calcul des délais mentionnés aux al. 2 et 3 du présent article.
 
 <sup>5</sup> La procédure est réglée par la législation du canton qui a retenu l’impôt à la source.
 
-# Section 3 Impôts des Etats-Unis perçus à la source
+# Section 3 Impôts des États-Unis perçus à la source
 
-###### Art. 9[^13] Dégrèvement conventionnel lors de l’encaissement direct de revenus
+###### Art. 9[^16] Dégrèvement conventionnel lors de l’encaissement direct de revenus
 
 <sup>1</sup>
 
-Une personne résidente de Suisse au sens de l’art. 4 de la convention et qui a droit aux avantages de la convention selon l’art. 22 de cette dernière peut demander, lors de l’encaissement direct de revenus provenant des Etats-Unis, les dégrèvements suivants en ce qui concerne les impôts à la source prélevés aux Etats-Unis:
+Une personne résidente de Suisse au sens de l’art. 4 de la convention et qui a droit aux avantages de la convention selon l’art. 22 de cette dernière peut demander, lors de l’encaissement direct de revenus provenant des États-Unis, les dégrèvements suivants en ce qui concerne les impôts à la source prélevés aux États-Unis:
 
 - a. 30 % du montant brut des dividendes si le bénéficiaire est un fonds de pension reconnu qui ne contrôle pas la société américaine qui paie les dividendes;
-- b. 25 % du montant brut des dividendes versés par une société américaine qui prouve aux autorités compétentes des Etats-Unis, selon l’art. 3, par. 1, let. f, (ii), de la convention, que les conditions décrites à l’art. 10, par. 2, let. a, de la convention sont réalisées;
+- b. 25 % du montant brut des dividendes versés par une société américaine qui prouve aux autorités compétentes des États-Unis, selon l’art. 3, par. 1, let. f, (ii), de la convention, que les conditions décrites à l’art. 10, par. 2, let. a, de la convention sont réalisées;
 - c. 15 % du montant brut des dividendes payés par un «Real Estate Investment Trust» américain lorsque le bénéficiaire est une personne physique qui détient une participation de moins de 10 % dans ce «Real Estate Investment Trust»;
 - d. 15 % du montant brut des dividendes dans les autres cas;
 - e. 30 % du montant brut des intérêts d’obligations payables contre coupon;
@@ -151,31 +153,31 @@ Une personne physique résidente de Suisse au sens de l’art. 4 de la conventio
 - b. au dégrèvement total de l’impôt américain retenu à la source sur des pensions de droit public, si la personne possède la nationalité suisse;
 - c. à une réduction de l’impôt américain retenu à la source à 15 % du montant brut des prestations de la sécurité sociale américaine visées à l’art. 19, par. 4, de la convention.
 
-<sup>3</sup> Les personnes qui veulent faire valoir leur droit au dégrèvement de l’impôt à la source américain conformément à l’al. 1 ou à l’al. 2, let. a ou b doivent remettre au débiteur américain ou à son établissement payeur («withholding agent») l’attestation sur formule W-8BEN requise par les autorités fiscales des Etats-Unis. En sont dispensées les personnes qui ont conclu avec les autorités fiscales des Etats-Unis un «Qualified Intermediary Withholding Agreement».
+<sup>3</sup> Les personnes qui veulent faire valoir leur droit au dégrèvement de l’impôt à la source américain conformément à l’al. 1 ou à l’al. 2, let. a ou b doivent remettre au débiteur américain ou à son établissement payeur («withholding agent») l’attestation sur formule W-8BEN requise par les autorités fiscales des États-Unis. En sont dispensées les personnes qui ont conclu avec les autorités fiscales des États-Unis un «Qualified Intermediary Withholding Agreement».
 
 ###### Art. 10 Recouvrement de l’impôt par la Suisse
 
-<sup>1</sup> S’il se révèle que le dégrèvement total ou partiel de l’impôt américain a été obtenu abusivement au moyen de la convention, l’Administration fédérale des contributions recouvre après coup le montant d’impôt éludé pour le compte des autorités fiscales des Etats-Unis.
+<sup>1</sup> S’il se révèle que le dégrèvement total ou partiel de l’impôt américain a été obtenu abusivement au moyen de la convention, l’Administration fédérale des contributions recouvre après coup le montant d’impôt éludé pour le compte des autorités fiscales des États-Unis.
 
 <sup>2</sup> L’Administration fédérale des contributions peut demander des renseignements, exiger des pièces justificatives, donner des instructions et prendre les décisions nécessaires à cet effet.
 
 <sup>3</sup> L’art. 5 est applicable par analogie aux réclamations et recours déposés contre ces décisions.
 
-###### Art. 11[^14] Retenue supplémentaire d’impôt concernant l’encaissement de dividendes et d’intérêts américains par l’intermédiaire d’établissements payeurs suisses
+###### Art. 11[^17] Retenue supplémentaire d’impôt concernant l’encaissement de dividendes et d’intérêts américains par l’intermédiaire d’établissements payeurs suisses
 
-<sup>1</sup> La personne qui, en sa qualité de «Qualified Intermediary», reçoit en Suisse pour le compte de tiers, de la part de sociétés américaines ou de leurs établissements payeurs, des dividendes américains réduits à 85 ou 95 % de leur montant brut destinés à être payés immédiatement ou crédités à des bénéficiaires effectifs résidents de Suisse ou à être remis à une personne résidente d’un Etat étranger à la demande de ces derniers, doit retenir sur le montant reçu 15 % (en cas de versement de 85 % du montant brut) ou 25 % (en cas de versement de 95 % du montant brut) du dividende brut; elle doit transmettre cette retenue en francs suisses à l’Administration fédérale des contributions (compte 30-4120-3), en même temps qu’un avis sur formule 182, au plus tard 30 jours après l’expiration du trimestre au cours duquel le paiement a été effectué.
+<sup>1</sup> La personne qui, en sa qualité de «Qualified Intermediary», reçoit en Suisse pour le compte de tiers, de la part de sociétés américaines ou de leurs établissements payeurs, des dividendes américains réduits à 85 ou 95 % de leur montant brut destinés à être payés immédiatement ou crédités à des bénéficiaires effectifs résidents de Suisse ou à être remis à une personne résidente d’un État étranger à la demande de ces derniers, doit retenir sur le montant reçu 15 % (en cas de versement de 85 % du montant brut) ou 25 % (en cas de versement de 95 % du montant brut) du dividende brut; elle doit transmettre cette retenue en francs suisses à l’Administration fédérale des contributions (compte 30-4120-3), en même temps qu’un avis sur formule 182, au plus tard 30 jours après l’expiration du trimestre au cours duquel le paiement a été effectué.
 
-<sup>2</sup> La personne qui, en sa qualité de «Qualified Intermediary», reçoit en Suisse pour le compte de tiers, de la part de débiteurs américains ou de leurs établissements payeurs, la totalité du montant brut des intérêts américains dégrevés de l’impôt à la source américain en vertu de la convention, et destinés à être payés immédiatement ou crédités à des bénéficiaires effectifs résidents de Suisse, ou à être remis à une personne résidente d’un Etat étranger à la demande de ces derniers, doit retenir 30 % de l’intérêt brut sur le montant reçu; elle doit transmettre cette retenue en francs suisses à l’Administration fédérale des contributions (compte 30-4120-3), en même temps qu’un avis sur formule 182, au plus tard 30 jours après l’expiration du trimestre au cours duquel le paiement a été effectué.
+<sup>2</sup> La personne qui, en sa qualité de «Qualified Intermediary», reçoit en Suisse pour le compte de tiers, de la part de débiteurs américains ou de leurs établissements payeurs, la totalité du montant brut des intérêts américains dégrevés de l’impôt à la source américain en vertu de la convention, et destinés à être payés immédiatement ou crédités à des bénéficiaires effectifs résidents de Suisse, ou à être remis à une personne résidente d’un État étranger à la demande de ces derniers, doit retenir 30 % de l’intérêt brut sur le montant reçu; elle doit transmettre cette retenue en francs suisses à l’Administration fédérale des contributions (compte 30-4120-3), en même temps qu’un avis sur formule 182, au plus tard 30 jours après l’expiration du trimestre au cours duquel le paiement a été effectué.
 
 <sup>3</sup> Un «Qualified Intermediary», qui doit opérer une retenue d’impôt en vertu des al. 1 et 2, peut déléguer ce devoir à un autre «Qualified Intermediary» suisse. L’art. 12 s’applique toutefois au «Qualified Intermediary» qui a procédé à une telle délégation. Ce dernier est également responsable de l’exactitude des informations qu’il transmet au «Qualified Intermediary» délégataire en vue de l’opération de retenue de l’impôt.
 
-<sup>4</sup> La retenue supplémentaire d’impôt n’est pas prélevée sur les dividendes et intérêts américains reçus pour le compte de personnes qui sont exonérées de l’impôt en vertu de l’art. 56 LIFD[^15] ou qui sont rattachées directement au SIS SegaIntersettle ou à un autre établissement de clearing reconnu par l’Administration fédérale des contributions.
+<sup>4</sup> La retenue supplémentaire d’impôt n’est pas prélevée sur les dividendes et intérêts américains reçus pour le compte de personnes qui sont exonérées de l’impôt en vertu de l’art. 56 LIFD[^18] ou qui sont rattachées directement au SIS SegaIntersettle ou à un autre établissement de clearing reconnu par l’Administration fédérale des contributions.
 
 <sup>5</sup> La conversion en francs suisses de la retenue supplémentaire d’impôt se fait au cours pratiqué le jour de la réception en Suisse du dividende ou de l’intérêt américains. Si la personne tenue d’opérer la retenue supplémentaire d’impôt crédite le dividende ou l’intérêt américains au bénéficiaire effectif avant cette date, la conversion doit se faire sur la base du cours moyen de l’offre et de la demande au dernier jour ouvrable avant la réception du dividende ou de l’intérêt américains.
 
 <sup>6</sup> Un intérêt moratoire est dû, sans sommation, sur les montants d’impôt dès que les délais fixés aux al. 1 et 2 sont échus. Le taux d’intérêt est identique à celui applicable pour l’impôt anticipé.
 
-###### Art. 12[^16] Relevé de la retenue supplémentaire d’impôt
+###### Art. 12[^19] Relevé de la retenue supplémentaire d’impôt
 
 <sup>1</sup>
 
@@ -198,7 +200,7 @@ La personne tenue d’opérer la retenue supplémentaire d’impôt doit remettr
 
 <sup>3</sup> L’art. 5 est applicable par analogie aux réclamations et recours déposés contre ces décisions.
 
-<sup>4</sup> Toute personne qui est tenue de procéder à la retenue supplémentaire d’impôt ou qui a délégué ce devoir à une autre personne selon l’art. 11, al. 3, doit veiller à ce que son contrôleur externe rende compte annuellement à l’Administration fédérale des contributions du respect des prescriptions de la présente ordonnance qui régissent le décompte et le versement de la retenue supplémentaire d’impôt.[^17]
+<sup>4</sup> Toute personne qui est tenue de procéder à la retenue supplémentaire d’impôt ou qui a délégué ce devoir à une autre personne selon l’art. 11, al. 3, doit veiller à ce que son contrôleur externe rende compte annuellement à l’Administration fédérale des contributions du respect des prescriptions de la présente ordonnance qui régissent le décompte et le versement de la retenue supplémentaire d’impôt.[^20]
 
 ###### Art. 14 Remboursement ou imputation de la retenue supplémentaire d’impôt
 
@@ -208,27 +210,27 @@ Toute personne dont les revenus provenant de dividendes ou d’intérêts améri
 
 - a. au moment de l’échéance du rendement imposé elle possédait le droit de jouissance sur les capitaux américains qui ont produit le rendement imposé;
 - b. au moment de l’échéance du rendement imposé elle était considérée comme résidente de Suisse au sens de l’art. 4 de la convention;
-- c. elle prouve qu’elle a droit aux avantages de la convention en vertu de l’art. 22 de la convention.[^18]
+- c. elle prouve qu’elle a droit aux avantages de la convention en vertu de l’art. 22 de la convention.[^21]
 
-<sup>1bis</sup> Peuvent également demander le remboursement de la retenue supplémentaire d’impôt en francs suisses (art. 12, al. 1, let. e) les personnes résidentes d’un Etat étranger, lorsque cette retenue a été opérée à tort sur leurs revenus.[^19]
+<sup>1bis</sup> Peuvent également demander le remboursement de la retenue supplémentaire d’impôt en francs suisses (art. 12, al. 1, let. e) les personnes résidentes d’un État étranger, lorsque cette retenue a été opérée à tort sur leurs revenus.[^22]
 
 <sup>2</sup>
 
 N’ont pas droit au remboursement ou à l’imputation au sens de la convention et de la présente ordonnance:
 
 - a. les organisations internationales qui ont un siège en Suisse;
-- b. les fonctionnaires des organisations internationales et les membres des représentations diplomatiques et consulaires d’Etats tiers qui résident en Suisse, mais qui n’y sont pas tenus de payer des impôts sur la fortune ou sur le revenu pour leurs actions ou obligations américaines ou leur rendement.
+- b. les fonctionnaires des organisations internationales et les membres des représentations diplomatiques et consulaires d’États tiers qui résident en Suisse, mais qui n’y sont pas tenus de payer des impôts sur la fortune ou sur le revenu pour leurs actions ou obligations américaines ou leur rendement.
 
 <sup>2bis</sup>
 
 Perd son droit au remboursement ou à l’imputation, la personne qui:
 
 - a. contrairement aux prescriptions légales, ne déclare pas aux autorités fiscales compétentes les dividendes ou intérêts américains sujets à la retenue supplémentaire d’impôt en vertu de l’art. 11, ou la fortune américaine produisant de tels rendements de capitaux (personnes physiques);
-- b. ne comptabilise pas de façon conforme comme recettes les dividendes ou intérêts américains sujets à la retenue supplémentaire d’impôt en vertu de l’art. 11 (personnes morales, sociétés commerciales sans personnalité juridique et entreprises étrangères avec établissement stable à l’intérieur du pays).[^20]
+- b. ne comptabilise pas de façon conforme comme recettes les dividendes ou intérêts américains sujets à la retenue supplémentaire d’impôt en vertu de l’art. 11 (personnes morales, sociétés commerciales sans personnalité juridique et entreprises étrangères avec établissement stable à l’intérieur du pays).[^23]
 
 <sup>3</sup> Les montants remboursés ou imputés ne portent pas intérêt.
 
-###### Art. 15[^21] Exercice du droit à la retenue supplémentaire d’impôt
+###### Art. 15[^24] Exercice du droit à la retenue supplémentaire d’impôt
 
 <sup>1</sup>
 
@@ -243,29 +245,29 @@ Toute personne qui a droit, en vertu de l’art. 14, au remboursement ou à l’
 
 ###### Art. 16 Remboursement ou imputation de la retenue supplémentaire d’impôt demandés à tort
 
-<sup>1</sup> S’il se révèle qu’une retenue supplémentaire d’impôt déduite en vertu de l’art. 11 a été remboursée ou imputée à tort, son montant doit être restitué à l’Administration fédérale des contributions (compte 30-4120-3).[^22]
+<sup>1</sup> S’il se révèle qu’une retenue supplémentaire d’impôt déduite en vertu de l’art. 11 a été remboursée ou imputée à tort, son montant doit être restitué à l’Administration fédérale des contributions (compte 30-4120-3).[^25]
 
 <sup>2</sup> Le recouvrement incombe à l’office qui a décidé à tort le remboursement ou l’imputation.
 
 ###### Art. 17 Droit applicable
 
-Les chapitres deuxième et troisième de la LIA[^23] sont applicables par analogie, à l’exception des art. 23, 24, al. 3 et 4, 25, 27 et 28.
+Les chapitres deuxième et troisième de la LIA[^26] sont applicables par analogie, à l’exception des art. 23, 24, al. 3 et 4, 25, 27 et 28.
 
-###### Art. 18[^24] Règlement des comptes entre la Confédération et les cantons
+###### Art. 18[^27] Règlement des comptes entre la Confédération et les cantons
 
 <sup>1</sup> La quote-part des cantons au produit net annuel de la retenue supplémentaire d’impôt s’élève à 10 %.
 
-<sup>2</sup> La répartition de la quote-part des cantons entre ces derniers s’opère conformément à l’art. 2, al. 2, de la LIA[^25].
+<sup>2</sup> La répartition de la quote-part des cantons entre ces derniers s’opère conformément à l’art. 2, al. 2, de la LIA[^28].
 
 <sup>3</sup> La répartition entre le canton et les communes relève du canton concerné.
 
-# Section 4[^26] Echange général d’informations
+# Section 4[^29] Échange général d’informations
 
-###### Art. 19 Informations provenant des Etats-Unis
+###### Art. 19 Informations provenant des États-Unis
 
-L’Administration fédérale des contributions évalue à l’attention des autorités fiscales des cantons les informations qui lui sont transmises par l’autorité américaine compétente au sujet des dividendes, intérêts, redevances de licences, ainsi que des pensions et rentes viagères privées qui ont été versés en provenance des Etats-Unis à des bénéficiaires suisses.
+L’Administration fédérale des contributions évalue à l’attention des autorités fiscales des cantons les informations qui lui sont transmises par l’autorité américaine compétente au sujet des dividendes, intérêts, redevances de licences, ainsi que des pensions et rentes viagères privées qui ont été versés en provenance des États-Unis à des bénéficiaires suisses.
 
-###### Art. 20[^27] Demandes de remboursement et déclarations de dividendes
+###### Art. 20[^30] Demandes de remboursement et déclarations de dividendes
 
 L’Administration fédérale des contributions peut transmettre à l’autorité américaine compétente les duplicatas des formulaires 108 et des demandes de remboursement de l’impôt anticipé que lui font parvenir les bénéficiaires américains de dividendes et d’intérêts suisses.
 
@@ -285,7 +287,7 @@ L’Administration fédérale des contributions peut transmettre à l’autorit�
 
 <sup>3</sup> Les voies de droit contre les décisions et prononcés de l’Administration fédérale des contributions sont réglées par l’art. 5.
 
-# Section 4a[^28] Echange de renseignements en cas de soupçon de fraude fiscale
+# Section 4a[^31] Échange de renseignements en cas de soupçon de fraude fiscale
 
 ###### Art. 20c Examen préliminaire des demandes américaines
 
@@ -315,7 +317,7 @@ L’Administration fédérale des contributions peut transmettre à l’autorit�
 
 La personne concernée peut prendre part à la procédure et consulter le dossier. La consultation du dossier et la participation à la procédure ne peuvent être refusées que:
 
-- a. pour les pièces et les actes de procédure qu’il y a lieu de garder secrets; ou
+- a. pour les pièces et les actes de procédure qu’il y a lieu de garder secrets, ou
 - b. lorsque l’art. 26 de la convention l’exige.
 
 <sup>4</sup> Les objets, documents et pièces qui ont été remis à l’Administration fédérale des contributions ou que cette dernière a obtenus ne doivent pas être utilisés à des fins d’application du droit fiscal suisse. L’art. 20*j*, al. 4, est réservé.
@@ -334,7 +336,7 @@ La personne concernée peut prendre part à la procédure et consulter le dossie
 
 <sup>1</sup> Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les objets, documents et pièces en relation avec la demande d’échange de renseignements s’y trouvent.
 
-<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^29].
+<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^32].
 
 ###### Art. 20h Saisie d’objets, de documents et de pièces
 
@@ -364,15 +366,15 @@ La personne concernée peut prendre part à la procédure et consulter le dossie
 
 ###### Art. 20k Voies de droit
 
-<sup>1</sup> La décision finale de l’Administration fédérale des contributions relative à la transmission de renseignements est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^30]
+<sup>1</sup> La décision finale de l’Administration fédérale des contributions relative à la transmission de renseignements est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^33]
 
 <sup>2</sup> Le détenteur de renseignements a également qualité pour recourir dans la mesure où il fait valoir des intérêts propres.
 
-<sup>3</sup> ...[^31]
+<sup>3</sup> ...[^34]
 
 <sup>4</sup> Toute décision antérieure à la décision finale, y compris une décision relative à des mesures de contrainte, est immédiatement exécutoire et ne peut être attaquée que conjointement à la décision finale.
 
-###### Art. 20l[^32] Demande sans indications personnelles
+###### Art. 20l[^35] Demande sans indications personnelles
 
 <sup>1</sup> Si les personnes concernées ne sont pas identifiées par des indications personnelles dans la demande mais par un modèle de comportement déterminé, l’Administration fédérale des contributions invite le détenteur de renseignements à identifier ces personnes et à faire désigner par celles-ci une personne en Suisse habilitée à recevoir des notifications.
 
@@ -390,7 +392,7 @@ La personne concernée peut prendre part à la procédure et consulter le dossie
 
 <sup>1</sup>
 
-Conformément à l’art. 61 de la LIA[^33], est punie toute personne qui, intentionnellement ou par négligence, à son propre avantage ou à celui d’une tierce personne:
+Conformément à l’art. 61 de la LIA[^36], est punie toute personne qui, intentionnellement ou par négligence, à son propre avantage ou à celui d’une tierce personne:
 
 - a. ne se conforme pas à l’obligation de déduire une retenue supplémentaire d’impôt;
 - b. ne verse pas à l’Administration fédérale des contributions une retenue supplémentaire d’impôt opérée à tort ou à raison;
@@ -415,7 +417,7 @@ Conformément à l’art. 62 de la LIA, est punie toute personne qui, intentionn
 
 ###### Art. 22 Abrogation du droit en vigueur
 
-L’ordonnance du 2 novembre 1951[^34] concernant la convention américano-suisse de double imposition est abrogée.
+L’ordonnance du 2 novembre 1951[^37] concernant la convention américano-suisse de double imposition est abrogée.
 
 ###### Art. 23 Dispositions transitoires
 
@@ -429,35 +431,38 @@ La présente ordonnance entre en vigueur avec effet rétroactif le 1<sup>er</sup
 
 [^1]: RS 672.2
 [^2]: RS 0.672.933.61
-[^3]: RS 642.21
-[^4]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 23).
-[^5]: Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 23).
-[^6]: Nouvelle teneur selon le ch. II 53 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^7]: RS 642.11
-[^8]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^9]: RS 642.11
-[^10]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^11]: Introduite par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^3]: Nouvelle teneur selon le ch. II 9 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^4]: RS 642.21
+[^5]: Nouvelle teneur selon le ch. II 9 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^6]: Introduit par le ch. II 9 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 23).
+[^8]: Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 23).
+[^9]: Nouvelle teneur selon le ch. II 53 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^10]: RS 642.11
+[^11]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^12]: RS 642.11
 [^13]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^15]: RS 642.11
+[^14]: Introduite par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^17]: Introduit par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^19]: Introduit par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^18]: RS 642.11
+[^19]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
 [^20]: Introduit par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^23]: RS 642.21
+[^22]: Introduit par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^23]: Introduit par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^25]: RS 642.21
-[^26]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 23).
-[^28]: Introduite par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
-[^29]: RS 313.0
-[^30]: Nouvelle teneur selon le ch. II 53 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^31]: Abrogé par le ch. II 53 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^32]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 30 nov. 2011 (RO 2011 5259).
-[^33]: RS 642.21
-[^34]: [RO 1951 1032, 1962 1680 art. 8, 1967 91, 1974 1962, 1975 2266]
+[^25]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^26]: RS 642.21
+[^27]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^28]: RS 642.21
+[^29]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 23).
+[^31]: Introduite par le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2998).
+[^32]: RS 313.0
+[^33]: Nouvelle teneur selon le ch. II 53 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^34]: Abrogé par le ch. II 53 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^35]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 30 nov. 2011 (RO 2011 5259).
+[^36]: RS 642.21
+[^37]: [RO 1951 1032, 1962 1680 art. 8, 1967 91, 1974 1962, 1975 2266]
