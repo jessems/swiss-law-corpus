@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/299"
 title: "Ordinanza del 5 luglio 2000 sugli imballaggi per bevande (OIB)"
 short: "OIB"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/299/20080101/it/xml/fedlex-data-admin-ch-eli-cc-2000-299-20080101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/299/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2000-299-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 814.621
 
-Ordinanza<br>sugli imballaggi per bevande
+Ordinanza <br>sugli imballaggi per bevande
 
 (OIB)
 
-del 5 luglio 2000 (Stato 1° gennaio 2008)
+del 5 luglio 2000 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 30*a* lettera b, 30*b* capoverso 2, 30*d*, 32*a*<sup>bis</sup>, 39 capoverso 1 e 46<br>capoverso 2 della legge federale del 7 ottobre 1983[^1] sulla protezione dell’ambiente;<br>in applicazione della legge federale del 6 ottobre 1995[^2] sugli ostacoli tecnici<br>al commercio,
+visti gli articoli 30*a* lettera b, 30*b* capoverso 2, 30*d*, 32*a*<sup>bis</sup>, 39 capoverso 1 e 46<br>capoverso 2 della legge federale del 7 ottobre 1983[^1] sulla protezione dell’ambiente; in applicazione della legge federale del 6 ottobre 1995[^2] sugli ostacoli tecnici<br>al commercio,
 
 ordina:
 
@@ -82,7 +82,7 @@ Non sottostanno a tali obblighi:
 
 <sup>3</sup> Per tutti gli imballaggi non riutilizzabili in PVC il deposito ammonta ad almeno 30 centesimi.
 
-###### Art. 7 Obbligo sussidiario di riprendere gli imballaggi non riutilizzabili<br>in PET e in metallo
+###### Art. 7 Obbligo sussidiario di riprendere gli imballaggi non riutilizzabili in PET e in metallo
 
 <sup>1</sup>
 
@@ -139,7 +139,7 @@ Non devono versare alcuna tassa:
 
 <sup>2</sup> La tassa sugli imballaggi consegnati o importati durante un semestre civile è esigibile 60 giorni dopo la scadenza del semestre. In caso di pagamento ritardato viene addebitato un interesse di mora; sui pagamenti anticipati l’organizzazione può accordare un interesse remunerativo.
 
-<sup>3</sup> Se l’organizzazione affida all’Amministrazione federale delle dogane il prelievo della tassa, per il prelievo, la scadenza e gli interessi si applica per analogia la legislazione sulle dogane.
+<sup>3</sup> Se l’organizzazione affida all’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^4] il prelievo della tassa, per il prelievo, la scadenza e gli interessi si applica per analogia la legislazione sulle dogane.
 
 ###### Art. 12 Impiego della tassa
 
@@ -150,7 +150,8 @@ L’organizzazione deve impiegare la tassa per le seguenti attività:
 - c. la pulizia e il condizionamento delle schegge di vetro per la fabbricazione di imballaggi e altri prodotti;
 - d. l’informazione, in particolare mirata a promuovere la riutilizzazione e il riciclaggio degli imballaggi per bevande in vetro; per le attività d’informazione può essere impiegato al massimo il 10 per cento dei proventi totali annui della tassa;
 - e. il rimborso delle tasse (art. 14);
-- f. le attività proprie svolte nell’ambito del mandato dell’UFAM.
+- f. le attività proprie svolte nell’ambito del mandato dell’UFAM;
+- g.[^5] il finanziamento degli oneri dell’UFAM derivanti dall’adempimento dei suoi compiti secondo la presente ordinanza.
 
 ###### Art. 13 Finanziamenti a terzi
 
@@ -174,9 +175,9 @@ L’organizzazione deve impiegare la tassa per le seguenti attività:
 
 <sup>2</sup> L’UFAM stipula di volta in volta per un periodo massimo di cinque anni un contratto con l’organizzazione. Il contratto stabilisce in particolare la parte della tassa che l’organizzazione può utilizzare per lo svolgimento delle proprie attività, nonché le condizioni e le conseguenze di uno scioglimento anticipato del contratto.
 
-<sup>3</sup> L’organizzazione deve affidare la revisione a terzi indipendenti. Deve fornire loro tutte le informazioni necessarie e garantire loro la consultazione degli atti.
+<sup>3</sup> L’organizzazione deve eseguire controlli interni dell’organo di gestione direzione e affidare la verifica dei risultati dei controlli interni e la revisione a terzi indipendenti e autorizzati dall’UFAM. Deve fornire loro tutte le informazioni necessarie e garantire loro la consultazione degli atti.[^6]
 
-<sup>4</sup> L’organizzazione può concordare con l’Amministrazione federale delle dogane il prelievo della tassa all’importazione. A tale riguardo, l’Amministrazione federale delle dogane può impegnarsi a comunicare all’organizzazione i dati figuranti nelle dichiarazioni doganali e altre constatazioni in relazione all’importazione o all’esportazione d’imballaggi per bevande.
+<sup>4</sup> L’organizzazione può concordare con l’UDSC il prelievo della tassa all’impor-tazione. A tale riguardo, l’UDSC può impegnarsi a comunicare all’organizzazione i dati figuranti nelle dichiarazioni doganali e altre constatazioni in relazione all’importazione o all’esportazione d’imballaggi per bevande.
 
 <sup>5</sup> L’organizzazione tutela contro terzi il segreto d’affari degli assoggettati alla tassa.
 
@@ -197,11 +198,11 @@ Essa deve inoltrare all’UFAM, al più tardi il 31 maggio di ogni anno, un rapp
 
 <sup>4</sup> L’UFAM pubblica il rapporto; sono fatte salve le informazioni che sottostanno al segreto d’affari o di fabbricazione oppure che consentono di trarre conclusioni al riguardo.
 
-###### Art. 17 Procedura[^4]
+###### Art. 17 Procedura[^7]
 
 <sup>1</sup> Sulle domande di rimborso della tassa (art. 14) e sui finanziamenti a terzi (art. 13), l’organizzazione statuisce mediante decisione formale.
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> ...[^8]
 
 # Sezione 5: Obblighi d’informare
 
@@ -232,21 +233,24 @@ L’esecuzione della presente ordinanza spetta ai Cantoni, nella misura in cui e
 
 ###### Art. 22 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> L’ordinanza del 22 agosto 1990[^6] sugli imballaggi per bibite è abrogata.
+<sup>1</sup> L’ordinanza del 22 agosto 1990[^9] sugli imballaggi per bibite è abrogata.
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> ...[^10]
 
 ###### Art. 23 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2001.
 
-<sup>2</sup> Il DATEC fissa l’entrata in vigore degli articoli 9–14, 16 e 17[^8] contemporaneamente all’emanazione dell’ordinanza sull’ammontare della tassa di smaltimento anticipata per gli imballaggi per bevande in vetro (art. 10 cpv. 2).
+<sup>2</sup> Il DATEC fissa l’entrata in vigore degli articoli 9–14, 16 e 17[^11] contemporaneamente all’emanazione dell’ordinanza sull’ammontare della tassa di smaltimento anticipata per gli imballaggi per bevande in vetro (art. 10 cpv. 2).
 
 [^1]: RS 814.01
 [^2]: RS 946.51
 [^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^4]: Nuovo testo giusta il n. II 80 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^5]: Abrogato dal n. II 80 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^6]: [RU 1990 1480, 1995 5505, 1998 832]
-[^7]: Abrogato dal n. IV 33 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^8]: Questi art. sono entrati in vigore il 1° gen. 2002 (art. 2 dell’O del 7 set. 2001 relativa all’ammontare della tassa di smaltimento anticipata sugli imballaggi per bevande in vetro – RS 814.621.4).
+[^4]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: Introdotto dall’all. n. II 1 dell’O del 20 ott. 2021 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici, in vigore dal 1° gen. 2022 (RU 2021 633).
+[^6]: Nuovo testo giusta l’all. n. II 1 dell’O del 20 ott. 2021 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici, in vigore dal 1° gen. 2022 (RU 2021 633).
+[^7]: Nuovo testo giusta il n. II 80 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^8]: Abrogato dal n. II 80 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^9]: [RU 1990 1480; 1995 5505; 1998 832]
+[^10]: Abrogato dal n. IV 33 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^11]: Questi art. sono entrati in vigore il 1° gen. 2002 (art. 2 dell’O del 7 set. 2001 relativa all’ammontare della tassa di smaltimento anticipata sugli imballaggi per bevande in vetro – RS 814.621.4).
