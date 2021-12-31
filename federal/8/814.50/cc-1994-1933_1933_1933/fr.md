@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Loi du 22 mars 1991 sur la radioprotection (LRaP)"
 short: "LRaP"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20170501/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20170501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur la radioprotection
 
 (LRaP)
 
-du 22 mars 1991 (Etat le 1<sup>er</sup> mai 2017)
+du 22 mars 1991 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -403,17 +403,17 @@ Lorsqu’une autorisation a été retirée ou qu’elle est caduque, son détent
 
 <sup>2</sup> S’il y a plusieurs responsables, ils répondent solidairement.
 
-<sup>3</sup> Pour les dommages nucléaires provoqués par des centrales nucléaires ou lors du transport de matériaux nucléaires, la loi du 18 mars 1983[^25] sur la responsabilité civile en matière nucléaire est réservée.
+<sup>3</sup> Pour les dommages nucléaires provoqués par des centrales nucléaires ou lors du transport de matériaux nucléaires, la Convention du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire, amendée par le protocole additionnel du 28 janvier 1964, par le protocole du 16 novembre 1982 et par le protocole du 12 février 2004 (Convention de Paris)[^25] et la loi fédérale du 13 juin 2008 sur la responsabilité civile en matière nucléaire (LRCN)[^26] sont réservées.[^27]
 
-###### Art. 40 Prescription des prétentions en matière de responsabilité civile
+###### Art. 40[^28] Prescription des prétentions en matière de responsabilité civile
 
-Les prétentions en matière de dommages-intérêts et de réparation du tort moral pour des dégâts[^26] occasionnés par des rayonnements ionisants et ne relevant pas de la loi du 18 mars 1983[^27] sur la responsabilité civile en matière nucléaire, se prescrivent par trois ans à compter de la date à laquelle le lésé a eu connaissance du dommage et de la personne civilement responsable et au plus par 30 ans à compter du moment où l’événement a cessé.
+Les prétentions en dommages-intérêts et en réparation du tort moral pour des dommages causés par des rayonnements ionisants et ne relevant pas de la Convention de Paris[^29] ni de la loi fédérale du 13 juin 2008 sur la responsabilité civile en matière nucléaire[^30] se prescrivent par trois ans à compter de la date à laquelle le lésé a eu connaissance du dommage et de l’identité de la personne responsable mais au plus tard 30 ans après la cessation des effets de l’événement dommageable.
 
 # Chapitre 5 Procédure, voies de recours et émoluments
 
 ###### Art. 41 Procédure et voies de recours
 
-La procédure et les voies de recours sont régies par les lois fédérales du 20 décembre 1968 sur la procédure administrative[^28] et du 16 décembre 1943 sur l’organisation judiciaire[^29].
+La procédure et les voies de recours sont régies par les lois fédérales du 20 décembre 1968 sur la procédure administrative[^31] et du 16 décembre 1943 sur l’organisation judiciaire[^32].
 
 ###### Art. 42 Émoluments
 
@@ -425,7 +425,7 @@ Le Conseil fédéral fixe les émoluments pour:
 
 # Chapitre 6 Dispositions pénales
 
-###### Art. 43[^30] Exposition injustifiée de tiers à l’irradiation
+###### Art. 43[^33] Exposition injustifiée de tiers à l’irradiation
 
 <sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, expose un tiers à des irradiations manifestement injustifiées.
 
@@ -433,7 +433,7 @@ Le Conseil fédéral fixe les émoluments pour:
 
 <sup>3</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, par négligence, expose un tiers à des irradiations manifestement injustifiées.
 
-###### Art. 43a[^31] Manipulation illicite de substances radioactives; <br>exposition injustifiée de biens à l’irradiation
+###### Art. 43a[^34] Manipulation illicite de substances radioactives; <br>exposition injustifiée de biens à l’irradiation
 
 <sup>1</sup>
 
@@ -444,7 +444,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>2</sup> La peine est une peine pécuniaire de 180 jours-amende au plus si l’auteur agit par négligence.
 
-###### Art. 44[^32] Contraventions
+###### Art. 44[^35] Contraventions
 
 <sup>1</sup>
 
@@ -461,15 +461,15 @@ Est puni de l’amende quiconque, intentionnellement ou par négligence:
 
 ###### Art. 45 Application du droit pénal administratif
 
-<sup>1</sup> Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^33] (art. 14 à 18) sont applicables.
+<sup>1</sup> Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^36] (art. 14 à 18) sont applicables.
 
 <sup>2</sup> Les art. 6 et 7 de la loi fédérale sur le droit pénal administratif s’appliquent aux délits visés à l’art. 43.
 
 ###### Art. 46 Procédure et compétence
 
-<sup>1</sup> Les délits visés aux art. 43 et 43*a* relèvent de la juridiction pénale fédérale.[^34]
+<sup>1</sup> Les délits visés aux art. 43 et 43*a* relèvent de la juridiction pénale fédérale.[^37]
 
-<sup>2</sup> Les infractions visées aux art. 44 et 45, al. 1, sont poursuivies et jugées par l’autorité qui a délivré l’autorisation ou l’autorité de surveillance. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^35] s’applique à la procédure.
+<sup>2</sup> Les infractions visées aux art. 44 et 45, al. 1, sont poursuivies et jugées par l’autorité qui a délivré l’autorisation ou l’autorité de surveillance. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^38] s’applique à la procédure.
 
 # Chapitre 7 Dispositions finales
 
@@ -477,13 +477,13 @@ Est puni de l’amende quiconque, intentionnellement ou par négligence:
 
 <sup>1</sup> Le Conseil fédéral veille à l’exécution de la présente loi et édicte les dispositions d’application.
 
-<sup>2</sup> Il peut déléguer au département compétent ou à des services subordonnés la compétence d’édicter des prescriptions relatives à la radioprotection pour des activités pour lesquelles la loi du 21 mars 2003 sur l’énergie nucléaire[^36] exige une autorisation. Il tiendra compte de la portée de ces prescriptions.[^37]
+<sup>2</sup> Il peut déléguer au département compétent ou à des services subordonnés la compétence d’édicter des prescriptions relatives à la radioprotection pour des activités pour lesquelles la loi du 21 mars 2003 sur l’énergie nucléaire[^39] exige une autorisation. Il tiendra compte de la portée de ces prescriptions.[^40]
 
-<sup>3</sup> Il peut associer les cantons à l’exécution.[^38]
+<sup>3</sup> Il peut associer les cantons à l’exécution.[^41]
 
 ###### Art. 48 Modification du droit en vigueur
 
-...[^39]
+...[^42]
 
 ###### Art. 49 Disposition transitoire
 
@@ -495,7 +495,7 @@ Les délais de prescription prévus à l’art. 40 s’appliquent aux prétentio
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1994[^40]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1994[^43]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. II 5 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
@@ -521,19 +521,22 @@ Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1994[^40]
 [^22]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
 [^23]: RS 170.32
 [^24]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 al. 1 LREC; RO 1974 1051).
-[^25]: RS 732.44
-[^26]: Rectifié par la CdR de l’Ass. féd. (art. 33 al. 1 LREC; RO 1974 1051).
-[^27]: RS 732.44
-[^28]: RS 172.021
-[^29]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la L du 17 juin 2005 sur le TF (RS 173.110).
-[^30]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^31]: Introduit par l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire (RO 2004 4719; FF 2001 2529). Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^32]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^33]: RS 313.0
-[^34]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
-[^35]: RS 313.0
-[^36]: RS 732.1
-[^37]: Introduit par l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
-[^38]: Anciennement al. 2
-[^39]: Les mod. peuvent être consultées au RO 1994 1933.
-[^40]: ACF du 22 juin 1994
+[^25]: RS 0.732.44
+[^26]: RS 732.44
+[^27]: Nouvelle teneur selon l’annexe ch. II 4 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1er janv. 2022, publiée le 27 janv. 2022 (RO 2022 43; FF 2007 5125).
+[^28]: Nouvelle teneur selon l’annexe ch. II 4 de la LF du 13 juin 2008 sur la responsa-bilité civile en matière nucléaire, en vigueur depuis le 1er janv. 2022, publiée le 27 janv. 2022 (RO 2022 43; FF 2007 5125).
+[^29]: RS 0.732.44
+[^30]: RS 732.44
+[^31]: RS 172.021
+[^32]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la L du 17 juin 2005 sur le TF (RS 173.110).
+[^33]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^34]: Introduit par l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire (RO 2004 4719; FF 2001 2529). Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^35]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^36]: RS 313.0
+[^37]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
+[^38]: RS 313.0
+[^39]: RS 732.1
+[^40]: Introduit par l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
+[^41]: Anciennement al. 2
+[^42]: Les mod. peuvent être consultées au RO 1994 1933.
+[^43]: ACF du 22 juin 1994

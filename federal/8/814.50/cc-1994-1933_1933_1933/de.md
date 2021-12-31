@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Strahlenschutzgesetz vom 22. März 1991 (StSG)"
 short: "StSG"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20170501/de/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20170501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Strahlenschutzgesetz
 
 (StSG)
 
-vom 22. März 1991 (Stand am 1. Mai 2017)
+vom 22. März 1991 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -403,17 +403,17 @@ Ist eine Bewilligung entzogen worden oder erloschen, so muss der bisherige Inhab
 
 <sup>2</sup> Mehrere Haftpflichtige gemäss Absatz 1 haften solidarisch.
 
-<sup>3</sup> Für Nuklearschäden, die durch Kernanlagen oder durch den Transport von Kernmaterialien verursacht werden, bleibt das Kernenergiehaftpflichtgesetz vom 18. März 1983[^25] vorbehalten.
+<sup>3</sup> Für Nuklearschäden, die durch Kernanlagen oder durch den Transport von Kernmaterialien verursacht werden, bleiben das Übereinkommen vom 29. Juli 1960[^25] über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie in der Fassung des Zusatzprotokolls vom 28. Januar 1964, des Protokolls vom 16. November 1982 und des Protokolls vom 12. Februar 2004 (Pariser Übereinkommen) und das Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^26] vorbehalten.[^27]
 
-###### Art. 40 Verjährung von Haftpflichtansprüchen
+###### Art. 40[^28] Verjährung von Haftpflichtansprüchen
 
-Die Ansprüche auf Schadenersatz oder Genugtuung aus Schäden, die durch ionisierende Strahlen verursacht worden sind und nicht unter das Kernenergiehaftpflichtgesetz vom 18. März 1983[^26] fallen, verjähren drei Jahre nachdem der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, in jedem Fall aber 30 Jahre nach dem Aufhören der schädigenden Einwirkung.
+Die Ansprüche auf Schadenersatz oder Genugtuung aus Schäden, die durch ionisierende Strahlen verursacht worden sind und nicht unter das Pariser Übereinkommen[^29] und das Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^30] fallen, verjähren drei Jahre nachdem der Geschädigte Kenntnis vom Schaden und von der Person des Ersatzpflichtigen erlangt hat, in jedem Fall aber 30 Jahre nach dem Aufhören der schädigenden Einwirkung.
 
 # 5. Kapitel: Verfahren, Rechtsschutz und Gebühren
 
 ###### Art. 41 Verfahren und Rechtsschutz
 
-Das Verfahren und der Rechtsschutz richten sich nach den Bundesgesetzen über das Verwaltungsverfahren vom 20. Dezember 1968[^27] und über die Organisation der Bundesrechtspflege vom 16. Dezember 1943[^28].
+Das Verfahren und der Rechtsschutz richten sich nach den Bundesgesetzen über das Verwaltungsverfahren vom 20. Dezember 1968[^31] und über die Organisation der Bundesrechtspflege vom 16. Dezember 1943[^32].
 
 ###### Art. 42 Gebühren
 
@@ -425,51 +425,51 @@ Der Bundesrat setzt die Gebühren fest für:
 
 # 6. Kapitel: Strafbestimmungen
 
-###### Art. 43[^29] Ungerechtfertigte Bestrahlung von Personen
+###### Art. 43[^33] Ungerechtfertigte Bestrahlung von Personen
 
-<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt.[^30]
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt.[^34]
 
-<sup>2</sup> Mit Freiheitsstrafe oder Geldstrafe wird bestraft, wer vorsätzlich jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt, in der Absicht, dessen Gesundheit zu schädigen.[^31]
+<sup>2</sup> Mit Freiheitsstrafe oder Geldstrafe wird bestraft, wer vorsätzlich jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt, in der Absicht, dessen Gesundheit zu schädigen.[^35]
 
-<sup>3</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fahrlässig jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt.[^32]
+<sup>3</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fahrlässig jemanden einer offensichtlich ungerechtfertigten Strahlung aussetzt.[^36]
 
-###### Art. 43a[^33] Vorschriftswidriger Umgang mit radioaktiven Stoffen, <br>ungerechtfertigte Bestrahlung von Sachen
+###### Art. 43a[^37] Vorschriftswidriger Umgang mit radioaktiven Stoffen, <br>ungerechtfertigte Bestrahlung von Sachen
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^34]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^38]
 
 - a. radioaktive Stoffe in vorschriftswidriger Weise lagert, entsorgt oder an die Umwelt abgibt;
 - b. fremde Sachen von erheblichem Wert einer offensichtlich ungerechtfertigten Strahlung aussetzt, in der Absicht, ihre Brauchbarkeit zu beeinträchtigen.
 
-<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.[^35]
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.[^39]
 
 ###### Art. 44 Übertretungen
 
 <sup>1</sup>
 
-Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:[^36]
+Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:[^40]
 
-- a.[^37] bewilligungspflichtige Handlungen ohne Bewilligung vornimmt, eine Bewilligung unrechtmässig erwirkt oder die in einer Bewilligung festgesetzten Bedingungen oder Auflagen nicht einhält;
+- a.[^41] bewilligungspflichtige Handlungen ohne Bewilligung vornimmt, eine Bewilligung unrechtmässig erwirkt oder die in einer Bewilligung festgesetzten Bedingungen oder Auflagen nicht einhält;
 - b. die notwendigen Massnahmen zur Einhaltung der Dosisgrenzwerte nicht trifft;
 - c. sich einer angeordneten Dosimetrie nicht unterzieht;
 - d. seine Pflicht als Bewilligungsinhaber oder Sachverständiger nicht erfüllt;
 - e. seiner Pflicht, radioaktive Abfälle abzuliefern oder Gefahrenquellen zu beseitigen, nicht nachkommt;
 - f. gegen eine Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder eine unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichtete Verfügung verstösst.
 
-<sup>2</sup> Der Bundesrat kann für Widerhandlungen gegen Vorschriften, die er für den Fall einer Gefährdung durch Radioaktivität erlässt, Busse bis zu 20 000 Franken vorsehen.[^38]
+<sup>2</sup> Der Bundesrat kann für Widerhandlungen gegen Vorschriften, die er für den Fall einer Gefährdung durch Radioaktivität erlässt, Busse bis zu 20 000 Franken vorsehen.[^42]
 
 ###### Art. 45 Anwendbarkeit des Verwaltungsstrafrechts
 
-<sup>1</sup> Die besonderen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^39] (Art. 14–18) sind anwendbar.
+<sup>1</sup> Die besonderen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^43] (Art. 14–18) sind anwendbar.
 
 <sup>2</sup> Auf Widerhandlungen nach Artikel 43 sind die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht anwendbar.
 
 ###### Art. 46 Verfahren und Zuständigkeit
 
-<sup>1</sup> Verbrechen und Vergehen nach den Artikeln 43 und 43*a* unterstehen der Bundesstrafgerichtsbarkeit.[^40]
+<sup>1</sup> Verbrechen und Vergehen nach den Artikeln 43 und 43*a* unterstehen der Bundesstrafgerichtsbarkeit.[^44]
 
-<sup>2</sup> Verstösse nach den Artikeln 44 und 45 Absatz 1 werden von der zuständigen Bewilligungs- oder Aufsichtsbehörde verfolgt und beurteilt. Für das Verfahren gilt das Verwaltungsstrafrechtsgesetz vom 22. März 1974[^41].
+<sup>2</sup> Verstösse nach den Artikeln 44 und 45 Absatz 1 werden von der zuständigen Bewilligungs- oder Aufsichtsbehörde verfolgt und beurteilt. Für das Verfahren gilt das Verwaltungsstrafrechtsgesetz vom 22. März 1974[^45].
 
 # 7. Kapitel: Schlussbestimmungen
 
@@ -477,13 +477,13 @@ Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:[^36]
 
 <sup>1</sup> Der Bundesrat sorgt für den Vollzug und erlässt die Ausführungsbestimmungen.
 
-<sup>2</sup> Er kann den Erlass von Vorschriften über den Strahlenschutz für Tätigkeiten, für die nach dem Kernenergiegesetz vom 21. März 2003[^42] eine Bewilligung nötig ist, an das zuständige Departement oder an nachgeordnete Stellen übertragen. Er berücksichtigt dabei die Tragweite der Vorschriften.[^43]
+<sup>2</sup> Er kann den Erlass von Vorschriften über den Strahlenschutz für Tätigkeiten, für die nach dem Kernenergiegesetz vom 21. März 2003[^46] eine Bewilligung nötig ist, an das zuständige Departement oder an nachgeordnete Stellen übertragen. Er berücksichtigt dabei die Tragweite der Vorschriften.[^47]
 
-<sup>3</sup> Er kann die Kantone zum Vollzug beiziehen.[^44]
+<sup>3</sup> Er kann die Kantone zum Vollzug beiziehen.[^48]
 
 ###### Art. 48 Änderung bisherigen Rechts
 
-…[^45]
+…[^49]
 
 ###### Art. 49 Übergangsbestimmung
 
@@ -495,7 +495,7 @@ Für Haftpflichtansprüche, die unter bisherigem Recht entstanden, beim Inkraftt
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 1994[^46]
+Datum des Inkrafttretens: 1. Oktober 1994[^50]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. II 5 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
@@ -521,25 +521,29 @@ Datum des Inkrafttretens: 1. Oktober 1994[^46]
 [^22]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
 [^23]: SR 170.32
 [^24]: Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-[^25]: SR 732.44
+[^25]: SR 0.732.44
 [^26]: SR 732.44
-[^27]: SR 172.021
-[^28]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
-[^29]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
-[^30]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^31]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^32]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^33]: Eingefügt durch Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
+[^27]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^28]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^29]: SR 0.732.44
+[^30]: SR 732.44
+[^31]: SR 172.021
+[^32]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288;1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+[^33]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
 [^34]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^35]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^36]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^37]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
+[^37]: Eingefügt durch Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
 [^38]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^39]: SR 313.0
-[^40]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
-[^41]: SR 313.0
-[^42]: SR 732.1
-[^43]: Eingefügt durch Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
-[^44]: Ursprünglich Abs. 2
-[^45]: Die Änderungen können unter AS 1994 1933 konsultiert werden.
-[^46]: BRB vom 22. Juni 1994
+[^39]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^40]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^41]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
+[^42]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^43]: SR 313.0
+[^44]: Fassung gemäss Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
+[^45]: SR 313.0
+[^46]: SR 732.1
+[^47]: Eingefügt durch Anhang Ziff. II 4 des Kernenergiegesetzes vom 21. März 2003, in Kraft seit 1. Dez. 2005 (AS 2004 4719; BBl 2001 2665).
+[^48]: Ursprünglich Abs. 2
+[^49]: Die Änderungen können unter AS 1994 1933 konsultiert werden.
+[^50]: BRB vom 22. Juni 1994

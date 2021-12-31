@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Legge del 22 marzo 1991 sulla radioprotezione (LRaP)"
 short: "LRaP"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20170501/it/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20170501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulla radioprotezione
 
 (LRaP)
 
-del 22 marzo 1991 (Stato 1° maggio 2017)
+del 22 marzo 1991 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -403,17 +403,17 @@ Se una licenza è stata revocata o è estinta, il titolare della licenza o il de
 
 <sup>2</sup> Se vi sono più responsabili, essi rispondono solidalmente.
 
-<sup>3</sup> Per i danni nucleari provocati da centrali nucleari o da trasporti di materiali nucleari è fatta salva la legge del 18 marzo 1983[^25] sulla responsabilità civile in materia nucleare.
+<sup>3</sup> Per i danni nucleari provocati da impianti nucleari o da trasporti di sostanze nucleari sono fatte salve la Convenzione del 29 luglio 1960[^25] sulla responsabilità civile nel campo dell’energia nucleare, emendata dal Protocollo addizionale del 28 gennaio 1964, dal protocollo del 16 novembre 1982 e dal Protocollo del 12 febbraio 2004 (Convenzione di Parigi) e la legge federale del 13 giugno 2008[^26] sulla responsabilità civile in materia nucleare.[^27]
 
-###### Art. 40 Prescrizione delle pretese di responsabilità civile
+###### Art. 40[^28] Prescrizione delle pretese di responsabilità civile
 
-Le pretese di responsabilità civile o di risarcimento di danni causati da radiazioni ionizzanti e non rientranti nell’ambito della legge del 18 marzo 1983[^26] sulla responsabilità civile in materia nucleare si prescrivono in tre anni dal giorno in cui la persona lesa ha avuto conoscenza del danno e della persona civilmente responsabile, al più tardi però in 30 anni dalla fine dell’evento dannoso.
+Le pretese di responsabilità civile o di risarcimento di danni causati da radiazioni ionizzanti e non rientranti nell’ambito della Convenzione di Parigi[^29] né della legge federale del 13 giugno 2008[^30] sulla responsabilità civile in materia nucleare si prescrivono in tre anni dal giorno in cui la persona lesa ha avuto conoscenza del danno e della persona civilmente responsabile, al più tardi però in 30 anni dalla fine dell’evento dannoso.
 
 # Capitolo 5: Procedura, protezione giuridica ed emolumenti
 
 ###### Art. 41 Procedura e protezione giuridica
 
-La procedura e la protezione giuridica sono rette dalle leggi federali sulla procedura amministrativa del 20 dicembre 1968[^27] e sull’organizzazione giudiziaria del 16 dicembre 1943[^28].
+La procedura e la protezione giuridica sono rette dalle leggi federali sulla procedura amministrativa del 20 dicembre 1968[^31] e sull’organizzazione giudiziaria del 16 dicembre 1943[^32].
 
 ###### Art. 42 Emolumenti
 
@@ -425,15 +425,15 @@ Il Consiglio federale stabilisce emolumenti per:
 
 # Capitolo 6: Disposizioni penali
 
-###### Art. 43[^29] Irradiazione ingiustificata di persone
+###### Art. 43[^33] Irradiazione ingiustificata di persone
 
-<sup>1</sup> Chiunque intenzionalmente espone una persona a una radiazione manifestamente ingiustificata, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^30]
+<sup>1</sup> Chiunque intenzionalmente espone una persona a una radiazione manifestamente ingiustificata, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^34]
 
-<sup>2</sup> Chiunque intenzionalmente espone una persona a una radiazione manifestamente ingiustificata, con l’intenzione di nuocere alla sua salute, è punito con una pena detentiva o con una pena pecuniaria.[^31]
+<sup>2</sup> Chiunque intenzionalmente espone una persona a una radiazione manifestamente ingiustificata, con l’intenzione di nuocere alla sua salute, è punito con una pena detentiva o con una pena pecuniaria.[^35]
 
-<sup>3</sup> Chiunque, per negligenza, espone una persona a una radiazione manifestamente ingiustificata , è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^32]
+<sup>3</sup> Chiunque, per negligenza, espone una persona a una radiazione manifestamente ingiustificata , è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^36]
 
-###### Art. 43a[^33] Manipolazione di sostanze radioattive contraria alle prescrizioni, irradiazione ingiustificata di cose
+###### Art. 43a[^37] Manipolazione di sostanze radioattive contraria alle prescrizioni, irradiazione ingiustificata di cose
 
 <sup>1</sup>
 
@@ -442,9 +442,9 @@ Chiunque intenzionalmente:
 - a. immagazzina, smaltisce o scarica nell’ambiente sostanze radioattive in modo contrario alle prescrizioni;
 - b. espone a una radiazione manifestamente ingiustificata cose altrui di considerevole valore nell’intenzione di comprometterne l’utilizzabilità,
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^34]
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^38]
 
-<sup>2</sup> Se il colpevole ha agito per negligenza, la pena è una pena pecuniaria sino a 180 aliquote giornaliere.[^35]
+<sup>2</sup> Se il colpevole ha agito per negligenza, la pena è una pena pecuniaria sino a 180 aliquote giornaliere.[^39]
 
 ###### Art. 44 Contravvenzioni
 
@@ -452,28 +452,28 @@ Chiunque intenzionalmente:
 
 Chiunque, intenzionalmente o per negligenza:
 
-- a.[^36] esercita, senza licenza, attività sottoposte all’obbligo della licenza, ottiene indebitamente una licenza o non soddisfa le condizioni o gli oneri connessi alla licenza;
+- a.[^40] esercita, senza licenza, attività sottoposte all’obbligo della licenza, ottiene indebitamente una licenza o non soddisfa le condizioni o gli oneri connessi alla licenza;
 - b. non prende i provvedimenti necessari per osservare i limiti di dose;
 - c. si sottrae a una dosimetria prescritta;
 - d. non adempie i suoi doveri di titolare di licenza o di perito;
 - e. non adempie il suo dovere di fornire scorie radioattive o di eliminare le fonti di pericolo;
 - f. contravviene a una prescrizione esecutiva la cui violazione è stata dichiarata punibile, oppure a una decisione notificatagli con la comminatoria della pena prevista nel presente articolo,
 
-è punito con la multa.[^37]
+è punito con la multa.[^41]
 
-<sup>2</sup> Il Consiglio federale può prevedere una multa sino a 20 000 franchi per le infrazioni alle prescrizioni che esso emana per il caso di messa in pericolo attraverso radioattività.[^38]
+<sup>2</sup> Il Consiglio federale può prevedere una multa sino a 20 000 franchi per le infrazioni alle prescrizioni che esso emana per il caso di messa in pericolo attraverso radioattività.[^42]
 
 ###### Art. 45 Applicazione del diritto penale amministrativo
 
-<sup>1</sup> Sono applicabili le disposizioni speciali della legge federale del 22 marzo 1974[^39] sul diritto penale amministrativo (art. 14–18).
+<sup>1</sup> Sono applicabili le disposizioni speciali della legge federale del 22 marzo 1974[^43] sul diritto penale amministrativo (art. 14–18).
 
 <sup>2</sup> Alle infrazioni secondo l’articolo 43 sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974 sul diritto penale amministrativo.
 
 ###### Art. 46 Procedura e competenza
 
-<sup>1</sup> I crimini e i delitti di cui agli articoli 43 e 43*a* sottostanno alla giurisdizione penale federale.[^40]
+<sup>1</sup> I crimini e i delitti di cui agli articoli 43 e 43*a* sottostanno alla giurisdizione penale federale.[^44]
 
-<sup>2</sup> Le infrazioni di cui agli articoli 44 e 45 capoverso 1 sono perseguite e giudicate dall’autorità che ha rilasciato la licenza o dall’autorità di sorveglianza. Alla procedura è applicabile la legge federale del 22 marzo 1974[^41] sul diritto penale amministrativo.
+<sup>2</sup> Le infrazioni di cui agli articoli 44 e 45 capoverso 1 sono perseguite e giudicate dall’autorità che ha rilasciato la licenza o dall’autorità di sorveglianza. Alla procedura è applicabile la legge federale del 22 marzo 1974[^45] sul diritto penale amministrativo.
 
 # Capitolo 7: Disposizioni finali
 
@@ -481,13 +481,13 @@ Chiunque, intenzionalmente o per negligenza:
 
 <sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione ed emana le disposizioni d’applicazione.
 
-<sup>2</sup> Può delegare al Dipartimento oppure ai servizi a esso subordinati la competenza di emanare prescrizioni in materia di radioprotezione per attività per cui la legge federale del 21 marzo 2003[^42] sull’energia nucleare prevede un’autorizzazione o una licenza. Esso tiene conto della portata di queste prescrizioni.[^43]
+<sup>2</sup> Può delegare al Dipartimento oppure ai servizi a esso subordinati la competenza di emanare prescrizioni in materia di radioprotezione per attività per cui la legge federale del 21 marzo 2003[^46] sull’energia nucleare prevede un’autorizzazione o una licenza. Esso tiene conto della portata di queste prescrizioni.[^47]
 
-<sup>3</sup> All’esecuzione può associare i Cantoni.[^44]
+<sup>3</sup> All’esecuzione può associare i Cantoni.[^48]
 
 ###### Art. 48 Modificazione del diritto vigente
 
-…[^45]
+…[^49]
 
 ###### Art. 49 Disposizione transitoria
 
@@ -499,7 +499,7 @@ I termini di prescrizione secondo l’articolo 40 sono applicabili alle pretese 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1994[^46]
+Data dell’entrata in vigore: 1° ottobre 1994[^50]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. II 5 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
@@ -525,25 +525,29 @@ Data dell’entrata in vigore: 1° ottobre 1994[^46]
 [^22]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^23]: RS 170.32
 [^24]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-[^25]: RS 732.44
+[^25]: RS 0.732.44
 [^26]: RS 732.44
-[^27]: RS 172.021
-[^28]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
-[^29]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^30]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
-[^31]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
-[^32]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
-[^33]: Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^27]: Nuovo testo giusta l’all. n. II 4 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
+[^28]: Nuovo testo giusta l’all. n. II 4 della LF del 13 giu. 2008 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022, pubblicato il 27 gen. 2022 (RU 2022 43; FF 2007 4957).
+[^29]: RS 0.732.44
+[^30]: RS 732.44
+[^31]: RS 172.021
+[^32]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV; 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1, 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 lett. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1; 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1, 4719 all. n. II 1;2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
+[^33]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^34]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
 [^35]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
-[^36]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^37]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
+[^36]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
+[^37]: Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^38]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
-[^39]: RS 313.0
+[^39]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
 [^40]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^41]: RS 313.0
-[^42]: RS 732.1
-[^43]: Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^44]: Originario cpv. 2.
-[^45]: Le mod. possono essere consultate alla RU 1994 1933.
-[^46]: DCF del 22 giu. 1994.
+[^41]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
+[^42]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
+[^43]: RS 313.0
+[^44]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^45]: RS 313.0
+[^46]: RS 732.1
+[^47]: Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^48]: Originario cpv. 2.
+[^49]: Le mod. possono essere consultate alla RU 1994 1933.
+[^50]: DCF del 22 giu. 1994.
