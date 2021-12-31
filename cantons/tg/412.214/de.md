@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TG"
 number: "412.214"
-title: "Verordnung des Regierungsrates über die Brückenangebote, das niederschwellige Ausbildungsangebot und die kantonalen Integrationskurse"
+title: "Verordnung des Regierungsrates über die Brückenange-bote, das niederschwellige Ausbildungsangebot und die kantonalen Integrationskurse"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/184634/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18566"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Brückenangebote, das niederschwellige Ausbildungsangebot und die
 kantonalen Integrationskurse * (BbB)
-vom 25. November 2014 (Stand 1. Januar 2018)
+vom 25. November 2014 (Stand 1. Januar 2022)
 
 1. Brückenangebote *
 § 1
@@ -46,23 +46,23 @@ Ausserkantonale Angebote
 412.214
 § 6
 
-RRV Brückenangebote (BbB)
+BbB
 
 Aufnahmevoraussetzungen
 
 Aufnahmevoraussetzungen sind namentlich:
 1.
-abgeschlossene obligatorische Schule;
+abgeschlossene obligatorische Schule
 2.
-Alter zwischen 15 und 17 Jahre, ausnahmsweise bis höchstens 20 Jahre;
+Alter zwischen 15 und 17 Jahre, ausnahmsweise bis höchstens 20 Jahre
 3.
-Nachweis genügender Berufswahlbemühungen;
+Nachweis genügender Berufswahlbemühungen
 4.
-ausgewiesener individueller Unterstützungsbedarf;
+ausgewiesener individueller Unterstützungsbedarf
 5.
-genügender Lern- und Leistungswille;
+genügender Lern- und Leistungswille
 6.
-fristgerechter Eingang von Anmeldegebühr und vollständiger Bewerbung.
+fristgerechter Eingang von Anmeldegebühr und vollständiger Bewerbung
 2 … *
 1
 
@@ -77,32 +77,38 @@ der Erziehungsberechtigten für Praxisplätze. *
 Vermittlung und Ausschluss
 1 Ergeben sich in der Berufsfachschule oder am Praxisplatz Streitfälle, kann das Amt
 um Vermittlung angerufen werden.
-2 Bei disziplinwidrigem Verhalten in der Schule oder am Praxisplatz, bei ungenügender Leistungsbereitschaft oder wenn keine Aussicht mehr auf Erreichen der Ziele
-besteht, kann die Schule einen vorzeitigen Austritt aus dem Brückenangebot anordnen.
+2 Das Amt kann auf Antrag der Schule den vorzeitigen Austritt aus der Schule anordnen: *
+1. * bei disziplinwidrigem Verhalten in der Schule oder am Praxisplatz
+2. * bei ungenügender Leistungsbereitschaft
+3. * bei Aussichtslosigkeit, die Ziele zu erreichen
+3 Der Antrag auf Schulausschluss setzt ein Ultimatum voraus, ausser wenn die Beschulung nicht mehr zumutbar oder möglich ist. *
 § 9
 Gebühren
 1 Es wird eine Anmeldegebühr und ein Materialgeld erhoben.
 2 Das Departement legt die Tarife fest. *
 3 In Härtefällen kann teilweise oder ganz auf die Erhebung verzichtet werden. Zuständig für den Verzicht ist beim Materialgeld die Schulleitung, bei den Anmeldegebühren das Amt.
-§ 10
-Abschluss und Beurteilung
-1 Der Abschluss wird mit einer fachlichen und persönlichen Beurteilung festgehalten.
 
 2
 
-RRV Brückenangebote (BbB)
-
-§ 11
-
 412.214
 
-Fachkonferenz
+BbB
 
-Die Leiter und Leiterinnen der Brückenangebote, der Präsident oder die Präsidentin der Aufnahmekommission Brückenangebote und eine Vertretung des Amtes bilden die Fachkonferenz.
+§ 10
+
+Abschluss und Beurteilung
+
+Der Abschluss wird mit einer fachlichen und persönlichen Beurteilung festgehalten.
+1
+
+§ 11
+Fachkonferenz
+1 Die Leiter und Leiterinnen der Brückenangebote, der Präsident oder die Präsidentin
+der Aufnahmekommission Brückenangebote und eine Vertretung des Amtes bilden
+die Fachkonferenz.
 2 Die Fachkonferenz stellt die einheitliche Umsetzung des gesetzlichen Auftrags sicher. Sie bespricht Fragen der Zusammenarbeit und der Koordination. Sie kann Anträge in Bezug auf Änderungen oder Präzisierungen des Auftrages zuhanden des
 Amtes stellen.
 3 Die Leitung obliegt dem Vertreter oder der Vertreterin des Amtes.
-1
 
 2. Niederschwelliges Ausbildungsangebot *
 § 12
@@ -124,23 +130,22 @@ Ausbildungsangebot bedingt eine Empfehlung der kantonalen Berufs- und Studienber
 Ausbildungsvertrag
 1 Grundlage für das Ausbildungsangebot bildet ein Ausbildungsvertrag mit einem
 Betrieb im Kanton Thurgau, welcher durch das Amt zu bewilligen ist. Die Überprüfung erfasst insbesondere die Aufnahmevoraussetzungen gemäss § 14.
-2 Die Auflösung des Ausbildungsvertrages erfolgt analog der Auflösung eines Lehrvertrages.
 
 3
 
 412.214
+
+BbB
+
+Die Auflösung des Ausbildungsvertrages erfolgt analog der Auflösung eines Lehrvertrages.
+2
+
 § 16 *
-
-RRV Brückenangebote (BbB)
-
 Unterricht an der Berufsfachschule
-
-Die Schwerpunkte der Ausbildung an der Berufsfachschule liegen in der Allgemeinbildung, der Förderung der sozialen Kompetenzen sowie der am beruflichen
+1 Die Schwerpunkte der Ausbildung an der Berufsfachschule liegen in der Allgemeinbildung, der Förderung der sozialen Kompetenzen sowie der am beruflichen
 Alltag orientierten Bildung. Das Departement legt den Rahmenlehrplan fest.
 2 Der wöchentliche Unterricht umfasst sieben Lektionen und schliesst eine bis zwei
 Lektionen begleitetes, individuelles Arbeiten mit ein.
-1
-
 § 17 *
 Gebühren
 1 Es werden Gebühren analog der beruflichen Grundbildung erhoben.
@@ -170,11 +175,11 @@ Praktikum statt.
 
 4
 
-RRV Brückenangebote (BbB)
+412.214
+
+BbB
 
 § 22 *
-
-412.214
 
 Integrationskurs 2
 
@@ -217,7 +222,7 @@ für den Ausschluss gilt § 8 analog.
 § 27 *
 1
 
-RRV Brückenangebote (BbB)
+BbB
 
 Gebühren
 
@@ -239,29 +244,34 @@ Anträge zur Anpassung der Integrationskurse stellen.
 4. Ergänzendes Recht *
 § 30 *
 Verordnung über die berufliche Grundbildung
-1 Die §§ 1 bis 10 der Verordnung des Regierungsrates über die berufliche Grundbildung1) gelten sinngemäss, soweit diese Verordnung keine anderslautende Regelung
+1 § 1 bis § 10 der Verordnung des Regierungsrates über die berufliche Grundbildung
+(BbG)1) gelten sinngemäss, soweit diese Verordnung keine anderslautende Regelung
 trifft.
-
-Diese Verordnung tritt auf den 1. Januar 2015 in Kraft.
 
 1)
 
 6
 
-412.212
+RB 412.212
 
 412.214
 
-RRV Brückenangebote (BbB)
+BbB
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 Erlasstitel
+Erlasstitel
 Titel 1.
 § 4 Abs. 2
 § 6 Abs. 2
 § 7 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 2, 1.
+§ 8 Abs. 2, 2.
+§ 8 Abs. 2, 3.
+§ 8 Abs. 3
 § 9 Abs. 2
 Titel 2.
 § 12
@@ -290,10 +300,16 @@ Titel 4.
 Beschluss
 25.11.2014
 05.12.2017
+21.12.2021
 05.12.2017
 05.12.2017
 05.12.2017
 05.12.2017
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
 05.12.2017
 05.12.2017
 05.12.2017
@@ -322,10 +338,16 @@ Beschluss
 Inkrafttreten
 01.01.2015
 01.01.2018
+01.01.2022
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2018
 01.01.2018
 01.01.2018
@@ -354,10 +376,16 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 Titel geändert
@@ -386,10 +414,16 @@ eingefügt
 Amtsblatt
 48/2014
 49/2017
+51/2021
 49/2017
 49/2017
 49/2017
 49/2017
+51/2021
+51/2021
+51/2021
+51/2021
+51/2021
 49/2017
 49/2017
 49/2017
