@@ -4,8 +4,8 @@ sr: "173.320.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/323"
 title: "Regolamento del 21 febbraio 2008 del Tribunale amministrativo federale concernente l'informazione"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20170901/it/xml/fedlex-data-admin-ch-eli-cc-2008-323-20170901-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Regolamento<br>del Tribunale amministrativo federale<br>concernente l’informazione
 
-del 21 febbraio 2008 (Stato 1° settembre 2017)
+del 21 febbraio 2008 (Stato 1° gennaio 2022)
 
 Il Tribunale amministrativo federale,
 
@@ -41,15 +41,15 @@ Il Tribunale dispone di un ufficio stampa in seno al segretariato generale.
 
 ###### Art. 4 Divulgazione delle sentenze
 
-<sup>1</sup> Il Tribunale mette a disposizione del pubblico la pagina d’intestazione e il dispositivo di tutte le sue sentenze per 30 giorni dopo la loro notificazione e la scadenza del periodo di attesa (art. 42 LTAF). Le decisioni pronunciate in applicazione dell’articolo 36*b* LTAF non sono messe a disposizione.[^2]
+<sup>1</sup> Il Tribunale mette a disposizione del pubblico la pagina d’intestazione e il dispositivo di tutte le sue sentenze per 30 giorni dopo la loro notificazione e la scadenza del periodo di attesa (art. 42 LTAF). Le decisioni pronunciate in applicazione dell’articolo 36*b* LTAF e dell’articolo 43*b* della legge federale del 6 ottobre 2000[^2] sulla parte generale del diritto delle assicurazioni sociali (LPGA) non sono messe a disposizione.[^3]
 
 <sup>2</sup> Il Tribunale rende pubbliche le proprie decisioni in forma non anonimizzata, a meno che un’anonimizzazione non s’imponga per la protezione della personalità o per altri interessi privati o pubblici.
 
 <sup>3</sup> Le sentenze sono messe a disposizione del pubblico su carta stampata oppure in formato elettronico.
 
-###### Art. 5[^3] Pubblicazione delle decisioni
+###### Art. 5[^4] Pubblicazione delle decisioni
 
-<sup>1</sup> Il Tribunale pubblica le proprie decisioni sia in una banca dati elettronica delle decisioni sia in una raccolta ufficiale. Le decisioni pronunciate in applicazione dell’articolo 36*b* LTAF non vengono pubblicate.
+<sup>1</sup> Il Tribunale pubblica le proprie decisioni sia in una banca dati elettronica delle decisioni sia in una raccolta ufficiale. Le decisioni pronunciate in applicazione dell’articolo 36*b* LTAF e dell’articolo 43*b* LPGA[^5] non vengono pubblicate.[^6]
 
 <sup>2</sup> La raccolta ufficiale delle decisioni del Tribunale «Decisioni del Tribunale amministrativo federale (DTAF)» è messa a disposizione su carta stampata e in formato elettronico.
 
@@ -101,15 +101,15 @@ Chi desidera un’informazione può rivolgere una richiesta all’ufficio stampa
 
 ###### Art. 11 Accesso a documenti ufficiali
 
-<sup>1</sup> L’organo competente riguardo a un documento ufficiale può permetterne la consultazione ai sensi della legge del 17 dicembre 2004[^4] sulla trasparenza. Di regola, la risposta è data oralmente alle richieste orali e per scritto alle richieste scritte.
+<sup>1</sup> L’organo competente riguardo a un documento ufficiale può permetterne la consultazione ai sensi della legge del 17 dicembre 2004[^7] sulla trasparenza. Di regola, la risposta è data oralmente alle richieste orali e per scritto alle richieste scritte.
 
 <sup>2</sup> Se il diritto di accesso è limitato, differito o negato, la richiesta viene trasmessa alla Commissione amministrativa. Non si compie alcun tentativo di conciliazione.
 
-<sup>3</sup> La Commissione amministrativa evade le richieste scritte mediante una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^5] sulla procedura amministrativa.
+<sup>3</sup> La Commissione amministrativa evade le richieste scritte mediante una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^8] sulla procedura amministrativa.
 
-<sup>4</sup> L’incaricato della protezione dei dati del Tribunale funge da consulente e da interlocutore ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 2006[^6] sulla trasparenza. Egli è anche responsabile della redazione del rapporto previsto dall’articolo 19 della legge del 17 dicembre 2004 sulla trasparenza.
+<sup>4</sup> L’incaricato della protezione dei dati del Tribunale funge da consulente e da interlocutore ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 2006[^9] sulla trasparenza. Egli è anche responsabile della redazione del rapporto previsto dall’articolo 19 della legge del 17 dicembre 2004 sulla trasparenza.
 
-<sup>5</sup> La riscossione delle tasse di giustizia è retta dalle disposizioni del Regolamento del 21 febbraio 2008[^7] sulle tasse amministrative del Tribunale amministrativo federale. Laddove il regolamento è silente, le tasse di giustizia si basano sulla Tariffa degli emolumenti in allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
+<sup>5</sup> La riscossione delle tasse di giustizia è retta dalle disposizioni del Regolamento del 21 febbraio 2008[^10] sulle tasse amministrative del Tribunale amministrativo federale. Laddove il regolamento è silente, le tasse di giustizia si basano sulla Tariffa degli emolumenti in allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
 
 <sup>6</sup> Per il resto, l’ordinanza del 24 maggio 2006 sulla trasparenza si applica per analogia.
 
@@ -181,17 +181,20 @@ I giornalisti accreditati ricevono dal Tribunale le seguenti prestazioni:
 
 ###### Art. 19 Diritto previgente: abrogazione
 
-Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^8] concernente l’informazione è abrogato.
+Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^11] concernente l’informazione è abrogato.
 
 ###### Art. 20 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
 [^1]: RS 173.32
-[^2]: Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 3809).
-[^3]: Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 3809).
-[^4]: RS 152.3
-[^5]: RS 172.021
-[^6]: RS 152.31
-[^7]: RS 173.320.3
-[^8]: [RU 2006 5315]
+[^2]: RS 830.1
+[^3]: Nuovo testo giusta il n. I della D del TAF del 2 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 677).
+[^4]: Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 3809).
+[^5]: RS 830.1
+[^6]: Nuovo testo giusta il n. I della D del TAF del 2 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 677).
+[^7]: RS 152.3
+[^8]: RS 172.021
+[^9]: RS 152.31
+[^10]: RS 173.320.3
+[^11]: [RU 2006 5315]
