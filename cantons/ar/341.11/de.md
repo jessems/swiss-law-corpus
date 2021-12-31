@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug und die Bewährungshilfe"
 lang: "de"
-version: "2018-02-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/341.11/versions/1217/show_as_json"
+version: "2022-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/341.11/versions/1380/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2690"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Straf- und Massnahmenvollzug und die Bewährungshilfe
 
-vom 16.12.2014 (Stand 01.02.2018)
+vom 16.12.2014 (Stand 01.01.2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -31,31 +31,23 @@ verordnet:
 
 <sup>1</sup> Der Vollzug richtet sich nach den von der Ostschweizer Strafvollzugskommission[^2] erlassenen Richtlinien, soweit das Gesetz oder diese Verordnung keine andere Regelung vorsehen.
 
-###### Art. 3 Zuständigkeit a) Departement
+###### Art. 3 a) Zuständiges Departement \*
 
-<sup>1</sup> Das zuständige Departement entscheidet über:
+<sup>1</sup> Das Departement Inneres und Sicherheit ist im Sinne von Art. 3 JVG für den Vollzug strafrechtlicher Sanktionen zuständig. \*
 
-- a) Gesuche um Verschiebung oder Unterbrechung des Vollzuges von freiheitsentziehenden Strafen und Massnahmen;
-- b) die bedingte Entlassung;
-- c) Vollzugsöffnungen betreffend gemeingefährliche Personen;
-- d) den Erlass oder Teilerlass von Vollzugskosten und Gebühren;
-- e) Rekurse gegen Verfügungen des Justizsekretariats.
+<sup>2</sup> Es führt zu diesem Zweck ein Amt für Justizvollzug. \*
 
-###### Art. 4 b) Justizsekretariat
+<sup>3</sup> Die Gerichtskasse ist dem Departement Finanzen unterstellt. \*
 
-<sup>1</sup> Soweit keine anderen Zuständigkeiten vorgesehen sind, ist das Justizsekretariat Vollzugsbehörde im Sinne des Gesetzes[^3]. Das Justizsekretariat ist zudem zuständige Behörde für die Bewährungshilfe[^4] sowie für den Vollzug von Tätigkeits-, Kontakt- und Rayonverboten[^5].
+###### Art. 4 b) Amt für Justizvollzug \*
 
-<sup>2</sup> Die Vollzugsbehörde ist zuständig für die Durchführung der im Kanton ausgefällten strafrechtlichen Sanktionen und für die Vollzugsplanung unter Einbezug der zuständigen Vollzugseinrichtung bzw. der Fachkommission.
+<sup>1</sup> Das Amt für Justizvollzug nimmt unter Vorbehalt besonderer Zuständigkeiten alle Aufgaben wahr, die der Vollzugsbehörde im Sinne von Art. 439 der Strafprozessordnung[^3] obliegen. \*
 
-<sup>3</sup> Die Vollzugsbehörde entscheidet namentlich über:
+<sup>2</sup> Es ist zuständig für die im Kanton ausgefällten strafrechtlichen Sanktionen und für die Vollzugsplanung unter Einbezug der zuständigen Vollzugseinrichtung bzw. der Fachkommission. \*
 
-- a) den Vollzugszeitpunkt strafrechtlicher Sanktionen;
-- b) die Vollzugseinrichtung oder die Massnahmeinstitution;
-- c) Vollzugsöffnungen betreffend nicht gemeingefährliche Personen;
-- d) \* die Rahmenbedingungen zur Durchführung der gemeinnützigen Arbeit, der Halbgefangenschaft, des Arbeits- und Wohnexternats sowie der elektronischen Überwachung;
-- e) die Anordnung der Bewährungshilfe und die Erteilung von Weisungen während der Probezeit.
+<sup>3</sup> Es ist zuständig für die Bewährungshilfe im Sinne von Art. 93 des Schweizerischen Strafgesetzbuches[^4]. \*
 
-<sup>4</sup> Die Vollzugsbehörde überwacht die ambulanten Massnahmen sowie die richterlichen Weisungen. Die Vollzugsbehörde kann die Überwachung der Weisungen an die mit der Bewährungshilfe betraute Stelle delegieren, wenn neben der Weisung auch eine Bewährungshilfe angeordnet worden ist.
+<sup>4</sup> … \*
 
 ###### Art. 4a \* b<sup>bis</sup>) Amt für Inneres
 
@@ -65,11 +57,11 @@ verordnet:
 
 ###### Art. 5 c) Jugendanwaltschaft
 
-<sup>1</sup> Für den Vollzug von Strafen und Schutzmassnahmen gegenüber Jugendlichen ist die Jugendanwaltschaft zuständig[^6].
+<sup>1</sup> Für den Vollzug von Strafen und Schutzmassnahmen gegenüber Jugendlichen ist die Jugendanwaltschaft zuständig[^5].
 
-<sup>2</sup> Im Auftrag der Jugendanwaltschaft vollzieht das Justizsekretariat persönliche Leistungen nach Art. 23 des Jugendstrafgesetzes[^7]. Die Jugendanwaltschaft kann dem Justizsekretariat zudem Freiheitsentzüge nach Art. 25 des Jugendstrafgesetzes[^8] an volljährig gewordenen Verurteilten zum Vollzug zuweisen.
+<sup>2</sup> Im Auftrag der Jugendanwaltschaft vollzieht das Amt für Justizvollzug persönliche Leistungen nach Art. 23 des Jugendstrafgesetzes[^6]. Die Jugendanwaltschaft kann dem Amt für Justizvollzug zudem Freiheitsentzüge nach Art. 25 des Jugendstrafgesetzes[^7] an volljährig gewordenen Verurteilten zum Vollzug zuweisen. \*
 
-<sup>3</sup> Kommt eine Kostenbeteiligung nach Art. 45 Abs. 5 und 6 der Jugendstrafprozessordnung[^9] in Betracht, klärt die Jugendanwaltschaft die finanziellen Verhältnisse der Unterhaltspflichtigen und der oder des Jugendlichen ab. Die Unterhaltspflichtigen und die oder der Jugendliche haben ihre finanziellen Verhältnisse offenzulegen.
+<sup>3</sup> Kommt eine Kostenbeteiligung nach Art. 45 Abs. 5 und 6 der Jugendstrafprozessordnung[^8] in Betracht, klärt die Jugendanwaltschaft die finanziellen Verhältnisse der Unterhaltspflichtigen und der oder des Jugendlichen ab. Die Unterhaltspflichtigen und die oder der Jugendliche haben ihre finanziellen Verhältnisse offenzulegen.
 
 <sup>4</sup> Die Jugendanwaltschaft verfügt die Kostenbeteiligung der Unterhaltspflichtigen und des oder der Jugendlichen.
 
@@ -77,13 +69,13 @@ verordnet:
 
 <sup>1</sup> Die Gerichtskasse ist zuständig für:
 
-- a) die Einziehung von Geldstrafen nach Art. 35 StGB[^10] und von Bussen nach Art. 106 StGB;
+- a) die Einziehung von Geldstrafen nach Art. 35 StGB[^9] und von Bussen nach Art. 106 StGB;
 - b) die Mahnung und Einleitung des Betreibungsverfahrens bei Nichtbezahlung der Geldstrafe oder Busse, falls Aussicht auf Erfolg besteht;
 - c) die Mitteilung der Uneinbringlichkeit der Geldstrafe oder der Busse an die Vollzugsbehörde.
 
 ###### Art. 7 Vorzeitiger Sanktionenvollzug a) Erwachsene
 
-<sup>1</sup> Bewilligt die Verfahrensleitung den vorzeitigen Vollzugsantritt nach Art. 236 der Strafprozessordnung[^11], trifft die Vollzugsbehörde die erforderlichen Massnahmen.
+<sup>1</sup> Bewilligt die Verfahrensleitung den vorzeitigen Vollzugsantritt nach Art. 236 der Strafprozessordnung[^10], trifft die Vollzugsbehörde die erforderlichen Massnahmen.
 
 <sup>2</sup> Befindet sich eine Person im vorzeitigen Straf- oder Massnahmenvollzug, so können Vollzugsöffnungen durch die Vollzugsbehörde nur ausnahmsweise und mit Zustimmung der Verfahrensleitung angeordnet werden.
 
@@ -91,7 +83,7 @@ verordnet:
 
 <sup>4</sup> Die Verfahrensleitung entscheidet über Gesuche um Entlassung sowie um Straf- oder Massnahmenunterbruch.
 
-<sup>5</sup> Über die bedingte Entlassung entscheidet das zuständige Departement nach Eintritt der Rechtskraft des Urteils.
+<sup>5</sup> Über die bedingte Entlassung entscheidet die Vollzugsbehörde nach Eintritt der Rechtskraft des Urteils. \*
 
 ###### Art. 8 b) Jugendliche
 
@@ -117,7 +109,7 @@ verordnet:
 
 ###### Art. 11 Arbeits- und Wohnexternat
 
-<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 77a StGB[^12] das Arbeitsexternat oder das Arbeits- und Wohnexternat bewilligen. \*
+<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 77a StGB[^11] das Arbeitsexternat oder das Arbeits- und Wohnexternat bewilligen. \*
 
 <sup>2</sup> Das Arbeitsexternat und das Arbeits- und Wohnexternat sind die Vorstufen der Entlassung aus einer Freiheitsstrafe, freiheitsentziehenden Massnahme oder Verwahrung. Sie dienen der schrittweisen Eingliederung der verurteilten Person durch Zulassung zu auswärtiger Arbeit oder Ausbildung sowie durch auswärtiges Wohnen. \*
 
@@ -140,7 +132,7 @@ verordnet:
 
 ###### Art. 13 Halbgefangenschaft
 
-<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 77b Abs. 1 StGB[^13] die Vollzugsform der Halbgefangenschaft bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
+<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 77b Abs. 1 StGB[^12] die Vollzugsform der Halbgefangenschaft bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
 
 <sup>2</sup> Erfüllt die verurteilte Person die Voraussetzungen bei Strafantritt oder während des Strafvollzugs nicht mehr, insbesondere, wenn sie die Zeit ausserhalb der Vollzugseinrichtung missbraucht, nicht oder trotz Ermahnung verspätet einrückt, in alkoholisiertem Zustand oder unter Drogeneinfluss einrückt oder in der Vollzugseinrichtung Alkohol oder Drogen besitzt, konsumiert oder weitergibt, wird die Halbgefangenschaft abgebrochen und die Strafe im Normalvollzug verbüsst. \*
 
@@ -148,7 +140,7 @@ verordnet:
 
 ###### Art. 14 Elektronische Überwachung a) Bewilligung \*
 
-<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 79b Abs. 1 und 2 StGB[^14] die Vollzugsform der elektronischen Überwachung bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
+<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 79b Abs. 1 und 2 StGB[^13] die Vollzugsform der elektronischen Überwachung bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
 
 <sup>2</sup> Die Bewilligung setzt zusätzlich voraus: \*
 
@@ -209,7 +201,7 @@ verordnet:
 
 ###### Art. 19 Gemeinnützige Arbeit a) Bewilligung \*
 
-<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 79a Abs. 1 und 2 StGB[^15] die Vollzugsform der gemeinnützigen Arbeit bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
+<sup>1</sup> Die Vollzugsbehörde kann Personen nach den Voraussetzungen gemäss Art. 79a Abs. 1 und 2 StGB[^14] die Vollzugsform der gemeinnützigen Arbeit bewilligen. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. \*
 
 <sup>2–3</sup> … \*
 
@@ -274,7 +266,7 @@ verordnet:
 
 ###### Art. 26 Meldepflicht
 
-<sup>1</sup> Die Staatsanwaltschaft, die Gerichtsinstanzen und die Vollzugsbehörden melden der zuständigen Stelle für Bewährungshilfe die Personen, bei denen eine Bewährungshilfe, eine soziale Betreuung oder ein Tätigkeits-, Kontakt- und Rayonverbot nach Art. 67 ff. StGB[^16] angeordnet wurde.
+<sup>1</sup> Die Staatsanwaltschaft, die Gerichtsinstanzen und die Vollzugsbehörden melden der zuständigen Stelle für Bewährungshilfe die Personen, bei denen eine Bewährungshilfe, eine soziale Betreuung oder ein Tätigkeits-, Kontakt- und Rayonverbot nach Art. 67 ff. StGB[^15] angeordnet wurde.
 
 <sup>2</sup> Die zuständige Stelle für Bewährungshilfe macht der anordnenden Behörde Mitteilung, wenn:
 
@@ -289,7 +281,7 @@ verordnet:
 
 ###### Art. 28 Aufenthaltsnachforschung und Zuführung
 
-<sup>1</sup> Die zuständige Stelle für Bewährungshilfe kann verurteilte Personen, die sich einer angeordneten Bewährungshilfe entziehen oder ein Tätigkeits-, Kontakt- oder Rayonverbot nach Art. 67 ff. StGB[^17] missachten, polizeilich zur Aufenthaltsnachforschung ausschreiben lassen oder deren Zuführung verlangen.
+<sup>1</sup> Die zuständige Stelle für Bewährungshilfe kann verurteilte Personen, die sich einer angeordneten Bewährungshilfe entziehen oder ein Tätigkeits-, Kontakt- oder Rayonverbot nach Art. 67 ff. StGB[^16] missachten, polizeilich zur Aufenthaltsnachforschung ausschreiben lassen oder deren Zuführung verlangen.
 
 Lf. Nr. / Abl. 1279 / 2014, S. 1413
 
@@ -366,14 +358,56 @@ Lf. Nr. / Abl. 1279 / 2014, S. 1413
 | 23.01.2018 | 01.02.2018 | Art. 25 Abs. 3, c) | geändert | 1352 / 2018, S. 109 |
 | 23.01.2018 | 01.02.2018 | Art. 25 Abs. 3, d) | geändert | 1352 / 2018, S. 109 |
 | 23.01.2018 | 01.02.2018 | Art. 25 Abs. 4 | eingefügt | 1352 / 2018, S. 109 |
+| 01.06.2021 | 01.01.2022 | Art. 3 | Titel geändert | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 3 Abs. 1 | geändert | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 3 Abs. 1, a) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 3 Abs. 1, b) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 3 Abs. 1, c) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 3 Abs. 1, d) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 3 Abs. 1, e) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 3 Abs. 2 | eingefügt | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 3 Abs. 3 | eingefügt | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 | Titel geändert | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 1 | geändert | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 2 | geändert | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 3 | geändert | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 3, a) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 3, b) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 3, c) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 3, d) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 3, e) | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 4 Abs. 4 | aufgehoben | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 5 Abs. 2 | geändert | 1431 / 04.06.2021 |
+| 01.06.2021 | 01.01.2022 | Art. 7 Abs. 5 | geändert | 1431 / 04.06.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | 1279 / 2014, S. 1413 |
+| Art. 3 | 01.06.2021 | 01.01.2022 | Titel geändert | 1431 / 04.06.2021 |
+| Art. 3 Abs. 1 | 01.06.2021 | 01.01.2022 | geändert | 1431 / 04.06.2021 |
+| Art. 3 Abs. 1, a) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 3 Abs. 1, b) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 3 Abs. 1, c) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 3 Abs. 1, d) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 3 Abs. 1, e) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 3 Abs. 2 | 01.06.2021 | 01.01.2022 | eingefügt | 1431 / 04.06.2021 |
+| Art. 3 Abs. 3 | 01.06.2021 | 01.01.2022 | eingefügt | 1431 / 04.06.2021 |
+| Art. 4 | 01.06.2021 | 01.01.2022 | Titel geändert | 1431 / 04.06.2021 |
+| Art. 4 Abs. 1 | 01.06.2021 | 01.01.2022 | geändert | 1431 / 04.06.2021 |
+| Art. 4 Abs. 2 | 01.06.2021 | 01.01.2022 | geändert | 1431 / 04.06.2021 |
+| Art. 4 Abs. 3 | 01.06.2021 | 01.01.2022 | geändert | 1431 / 04.06.2021 |
+| Art. 4 Abs. 3, a) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 4 Abs. 3, b) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 4 Abs. 3, c) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
 | Art. 4 Abs. 3, d) | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
+| Art. 4 Abs. 3, d) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 4 Abs. 3, e) | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
+| Art. 4 Abs. 4 | 01.06.2021 | 01.01.2022 | aufgehoben | 1431 / 04.06.2021 |
 | Art. 4a | 13.09.2016 | 01.10.2016 | eingefügt | 1313 / 2016, S. 1204 |
+| Art. 5 Abs. 2 | 01.06.2021 | 01.01.2022 | geändert | 1431 / 04.06.2021 |
+| Art. 7 Abs. 5 | 01.06.2021 | 01.01.2022 | geändert | 1431 / 04.06.2021 |
 | Art. 11 Abs. 1 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
 | Art. 11 Abs. 2 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
 | Art. 11 Abs. 3 | 23.01.2018 | 01.02.2018 | geändert | 1352 / 2018, S. 109 |
@@ -443,18 +477,17 @@ Lf. Nr. / Abl. 1279 / 2014, S. 1413
 
 [^1]: JVG (bGS 341.1)
 [^2]: Ostschweizer Strafvollzugskonkordat (bGS 341.2)
-[^3]: Art. 439 der Strafprozessordnung (StPO; SR 312.0)
-[^4]: Art. 93 StGB (SR 311.0)
-[^5]: Art. 67 ff. StGB
-[^6]: Art. 42 der Jugendstrafprozessordnung (JStPO; SR 312.1)
-[^7]: JStG (SR 311.1)
-[^8]: JStG
-[^9]: JStPO
-[^10]: SR 311.0
-[^11]: StPO (SR 312.0)
+[^3]: StPO (SR 312.0)
+[^4]: StGB (SR 311.0)
+[^5]: Art. 42 der Jugendstrafprozessordnung (JStPO; SR 312.1)
+[^6]: JStG (SR 311.1)
+[^7]: JStG
+[^8]: JStPO
+[^9]: SR 311.0
+[^10]: StPO (SR 312.0)
+[^11]: SR 311.0
 [^12]: SR 311.0
 [^13]: SR 311.0
 [^14]: SR 311.0
 [^15]: SR 311.0
 [^16]: SR 311.0
-[^17]: SR 311.0
