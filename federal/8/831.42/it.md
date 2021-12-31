@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Legge sul libero passaggio, LFLP)"
 short: "LFLP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20220101-it-xml-8.xml"
 format: "akn"
 ---
 
 831.42
 
-Legge federale<br>sul libero passaggio nella previdenza professionale<br>per la vecchiaia, i superstiti e l’invalidità
+Legge federale<br>sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 (Legge sul libero passaggio, LFLP)
 
-del 17 dicembre 1993 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 17 dicembre 1993 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -83,7 +83,7 @@ L’assicurato può esigere il pagamento in contanti della prestazione d’uscit
 - b. comincia un’attività lucrativa indipendente e non è più soggetto alla previdenza professionale obbligatoria o
 - c. l’importo della prestazione d’uscita è inferiore all’importo annuo dei suoi contributi.
 
-<sup>2</sup> <sup></sup>Se l’avente diritto è coniugato o vincolato da un’unione domestica registrata, il pagamento in contanti può avvenire soltanto con il consenso scritto del coniuge o del partner registrato.[^13]
+<sup>2</sup> Se l’avente diritto è coniugato o vincolato da un’unione domestica registrata, il pagamento in contanti può avvenire soltanto con il consenso scritto del coniuge o del partner registrato.[^13]
 
 <sup>3</sup> Se il consenso non può essere ottenuto o è negato senza motivo fondato, può essere adito il giudice civile.[^14]
 
@@ -167,9 +167,7 @@ L’assicurato può esigere il pagamento in contanti della prestazione d’uscit
 
 <sup>2</sup> Le prestazioni acquisite sono calcolate come segue:
 
-| prestazioni assicurate × | periodo d’assicurazione computabile _________________________________________________________________ |
-|---|---|
-|  | periodo d’assicurazione possibile |
+[Bild]
 
 <sup>3</sup> Le prestazioni assicurate sono fissate dal regolamento. Sono determinate per il periodo d’assicurazione possibile. Le prestazioni temporanee giusta l’articolo 17 capoverso 2 possono essere trascurate nel calcolo del valore attuale, se non sono finanziate secondo il sistema di capitalizzazione.
 
@@ -324,20 +322,20 @@ In caso di divorzio o di scioglimento giudiziale dell’unione domestica registr
 
 <sup>4</sup> Il Consiglio federale disciplina gli ulteriori obblighi d’informazione.[^62]
 
-# Sezione 6a:[^63] Obblighi d’annuncio, Ufficio centrale del 2° pilastro
+# Sezione 6a:[^63] Obblighi d’annuncio, Ufficio centrale del 2° pilastro e misure in caso d’inosservanza dell’obbligo di mantenimento[^64]
 
-###### Art. 24a[^64] Obbligo d’annuncio degli istituti
+###### Art. 24a[^65] Obbligo d’annuncio degli istituti
 
 Gli istituti di previdenza e gli istituti che gestiscono conti o polizze di libero passaggio annunciano entro la fine di gennaio di ogni anno all’Ufficio centrale del 2° pilastro tutte le persone di cui gestivano l’avere nel dicembre dell’anno precedente.
 
-###### Art. 24b[^65]
+###### Art. 24b[^66]
 
 ###### Art. 24c Contenuto dell’obbligo d’annuncio
 
 L’annuncio comprende:
 
 - a. il cognome e il nome dell’assicurato;
-- b. il suo numero d’assicurato dell’AVS;
+- b. il suo numero AVS[^67];
 - c. la sua data di nascita;
 - d. il nome dell’istituto di previdenza o dell’istituto che gestisce i conti o le polizze di libero passaggio.
 
@@ -371,42 +369,64 @@ L’Ufficio federale competente emana le istruzioni tecniche. Le stesse sono vin
 
 ###### Art. 24f Conservazione dei dati
 
-L’Ufficio centrale del 2° pilastro conserva gli annunci. L’obbligo di conservazione si estingue scaduti dieci anni da quando l’assicurato ha raggiunto l’età conferente il diritto alla rendita conformemente all’articolo 13 capoverso 1 LPP[^66].
+L’Ufficio centrale del 2° pilastro conserva gli annunci. L’obbligo di conservazione si estingue scaduti dieci anni da quando l’assicurato ha raggiunto l’età conferente il diritto alla rendita conformemente all’articolo 13 capoverso 1 LPP[^68].
 
-# Sezione 6b:[^67] Prescrizione dei diritti e conservazione di documenti
+###### Art. 24f<sup>bis</sup>[^69] Misure in caso d’inosservanza dell’obbligo di mantenimento
+
+<sup>1</sup> Se un assicurato è in ritardo di almeno quattro mensilità nel pagamento periodico di alimenti, l’ufficio specializzato designato dal diritto cantonale di cui agli articoli 131 capoverso 1 e 290 CC[^70] lo può notificare all’istituto di libero passaggio.
+
+<sup>2</sup> In caso di libero passaggio l’istituto di previdenza o di libero passaggio trasmette la notificazione dell’ufficio specializzato al nuovo istituto di previdenza o di libero passaggio. Se perviene dopo il versamento della prestazione d’uscita, la notificazione dev’essere trasmessa entro dieci giorni lavorativi al nuovo istituto di previdenza o di libero passaggio.
+
+<sup>3</sup> Le notificazioni di cui ai capoversi 1 e 2 hanno effetto a contare dalla loro trattazione, ma al più tardi cinque giorni lavorativi dopo la loro trasmissione.
+
+<sup>4</sup>
+
+L’istituto di libero passaggio annuncia senza indugio all’ufficio specializzato l’esigibilità delle seguenti pretese degli assicurati che gli sono stati notificati:
+
+- a. il versamento di una liquidazione in capitale unica di importo pari ad almeno 1000 franchi;
+- b. il pagamento in contanti secondo l’articolo 5 di un importo pari ad almeno 1000 franchi;
+- c. il prelievo anticipato nell’ambito della promozione della proprietà d’abitazioni secondo l’articolo 30*c* LPP[^71].
+
+<sup>5</sup> L’istituto di libero passaggio annuncia all’ufficio specializzato anche la costituzione in pegno secondo l’articolo 30*b* LPP delle prestazioni di previdenza di questi assicurati nonché la realizzazione del pegno.
+
+<sup>6</sup> Gli annunci e le notificazioni di cui ai capoversi 1, 4 e 5 devono essere effettuati, per scritto, mediante invio postale raccomandato o in altro modo contro ricevuta.
+
+<sup>7</sup> L’istituto di libero passaggio può effettuare uno dei versamenti di cui al capoverso 4 al più presto 30 giorni dopo la notificazione all’ufficio specializzato.
+
+# Sezione 6b:[^72] Prescrizione dei diritti e conservazione di documenti
 
 ###### Art. 24g
 
-L’articolo 41 LPP[^68] è applicabile per analogia alla prescrizione dei diritti e alla conservazione di documenti.
+L’articolo 41 LPP[^73] è applicabile per analogia alla prescrizione dei diritti e alla conservazione di documenti.
 
-# Sezione 7: Applicabilità della LPP[^69]
+# Sezione 7: Applicabilità della LPP[^74]
 
-###### Art. 25[^70] Principio
+###### Art. 25[^75] Principio
 
-Le disposizioni della LPP[^71] concernenti l’utilizzazione sistematica del numero d’assicurato dell’AVS, il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché l’assistenza amministrativa si applicano per analogia.
+Le disposizioni della LPP[^76] concernenti l’utilizzazione sistematica del numero AVS, il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché l’assistenza amministrativa si applicano per analogia.
 
-###### Art. 25a[^72] Procedura in caso di divorzio
+###### Art. 25a[^77] Procedura in caso di divorzio
 
-<sup>1</sup> Se nella procedura di divorzio è impossibile prendere una decisione sul conguaglio della previdenza professionale conformemente agli articoli 280 o 281 CPC[^73], il giudice del luogo del divorzio competente secondo l’articolo 73 capoverso 1 LPP[^74], dopo che gli è stata rimessa la causa (art. 281 cpv. 3 CPC), procede d’ufficio alla divisione fondandosi sulla chiave di ripartizione determinata dal giudice del divorzio. Nelle procedure di completamento di una sentenza straniera di divorzio, è considerato luogo del divorzio il luogo della procedura di completamento (art. 64 della legge federale del 18 dicembre 1987[^75] sul diritto internazionale privato).[^76]
+<sup>1</sup> Se nella procedura di divorzio è impossibile prendere una decisione sul conguaglio della previdenza professionale conformemente agli articoli 280 o 281 CPC[^78], il giudice del luogo del divorzio competente secondo l’articolo 73 capoverso 1 LPP[^79], dopo che gli è stata rimessa la causa (art. 281 cpv. 3 CPC), procede d’ufficio alla divisione fondandosi sulla chiave di ripartizione determinata dal giudice del divorzio. Nelle procedure di completamento di una sentenza straniera di divorzio, è considerato luogo del divorzio il luogo della procedura di completamento (art. 64 della legge federale del 18 dicembre 1987[^80] sul diritto internazionale privato).[^81]
 
 <sup>2</sup> I coniugi e gli istituti di previdenza professionale hanno qualità di parte in questa procedura. Il giudice impartisce loro un termine adeguato per inoltrare le rispettive conclusioni.
 
-# Sezione 8:[^77] Coordinamento internazionale[^78]
+# Sezione 8:[^82] Coordinamento internazionale[^83]
 
-###### Art. 25b[^79] Campo d’applicazione
+###### Art. 25b[^84] Campo d’applicazione
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^80] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^85] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^81];
-- b. regolamento (CE) n. 987/2009[^82];
-- c. regolamento (CEE) n. 1408/71[^83];
-- d. regolamento (CEE) n. 574/72[^84].
+- a. regolamento (CE) n. 883/2004[^86];
+- b. regolamento (CE) n. 987/2009[^87];
+- c. regolamento (CEE) n. 1408/71[^88];
+- d. regolamento (CEE) n. 574/72[^89].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^85] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^90] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -419,16 +439,16 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 ###### Art. 25c Parità di trattamento
 
-<sup>1</sup> Le persone alle quali si applica l’articolo 25*b* capoverso 1, residenti in Svizzera o nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione[^86] non disponga altrimenti.
+<sup>1</sup> Le persone alle quali si applica l’articolo 25*b* capoverso 1, residenti in Svizzera o nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione[^91] non disponga altrimenti.
 
-<sup>2</sup> Le persone alle quali si applica l’articolo 25*b* capoverso 2, residenti in Svizzera o nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché la Convenzione AELS emendata[^87] non disponga altrimenti.
+<sup>2</sup> Le persone alle quali si applica l’articolo 25*b* capoverso 2, residenti in Svizzera o nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché la Convenzione AELS emendata[^92] non disponga altrimenti.
 
 ###### Art. 25d Divieto di clausole di residenza
 
 Il diritto alle prestazioni in danaro pretese sul fondamento della presente legge non può essere ridotto, modificato, sospeso, ritirato o requisito per il fatto che l’avente diritto risiede:
 
-- a. nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione[^88] non disponga altrimenti;
-- b. nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché la Convenzione AELS emendata [^89] non disponga altrimenti.
+- a. nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione[^93] non disponga altrimenti;
+- b. nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché la Convenzione AELS emendata [^94] non disponga altrimenti.
 
 ###### Art. 25e Calcolo delle prestazioni
 
@@ -438,21 +458,21 @@ Le prestazioni comprese nel campo d’applicazione della presente legge sono cal
 
 <sup>1</sup>
 
-L’assicurato non può esigere il pagamento in contanti, secondo l’articolo 5 capoverso 1 lettera a, dell’avere di vecchiaia accumulato sino al momento dell’uscita dall’istituto di previdenza secondo l’articolo 15 LPP[^90] fintanto che:
+L’assicurato non può esigere il pagamento in contanti, secondo l’articolo 5 capoverso 1 lettera a, dell’avere di vecchiaia accumulato sino al momento dell’uscita dall’istituto di previdenza secondo l’articolo 15 LPP[^95] fintanto che:
 
 - a. è affiliato obbligatoriamente a un’assicurazione contro i rischi di vecchiaia, morte e invalidità secondo le disposizioni legali di uno Stato membro della CE;
 - b. è affiliato obbligatoriamente a un’assicurazione contro i rischi di vecchiaia, morte e invalidità secondo le disposizioni legali islandesi o norvegesi;
 - c. risiede nel Liechtenstein.
 
-<sup>2</sup> Il capoverso 1 lettera a entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo sulla libera circolazione[^91].
+<sup>2</sup> Il capoverso 1 lettera a entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo sulla libera circolazione[^96].
 
-<sup>3</sup> Il capoverso 1 lettera b entra in vigore cinque anni dopo l’entrata in vigore della Convenzione AELS emendata [^92].
+<sup>3</sup> Il capoverso 1 lettera b entra in vigore cinque anni dopo l’entrata in vigore della Convenzione AELS emendata[^97].
 
-###### Art. 25g[^93] Applicabilità della LPGA
+###### Art. 25g[^98] Applicabilità della LPGA
 
-Gli articoli 32 capoverso 3 e 75*a*–75*c* della legge federale del 6 ottobre 2000[^94] sulla parte generale del diritto delle assicurazioni sociali (LPGA) sono applicabili al libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+Gli articoli 32 capoverso 3 e 75*a*–75*c* della legge federale del 6 ottobre 2000[^99] sulla parte generale del diritto delle assicurazioni sociali (LPGA) sono applicabili al libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
-# Sezione 9:[^95] Disposizioni finali
+# Sezione 9:[^100] Disposizioni finali
 
 ###### Art. 26 Esecuzione
 
@@ -460,13 +480,13 @@ Gli articoli 32 capoverso 3 e 75*a*–75*c* della legge federale del 6 ottobre 2
 
 <sup>2</sup> Fissa il tasso d’interesse moratorio e determina un margine pari almeno all’uno per cento nei limiti del quale dev’essere fissato il tasso d’interesse tecnico. Il margine dev’essere determinato sulla scorta dei tassi d’interesse tecnico realmente applicati.
 
-<sup>3</sup> Per il calcolo delle prestazioni d’uscita da dividere conformemente all’articolo 22*a*, il Consiglio federale fissa il tasso d’interesse applicabile alle prestazioni d’uscita e di libero passaggio acquisite al momento della celebrazione del matrimonio e ai versamenti unici.[^96]
+<sup>3</sup> Per il calcolo delle prestazioni d’uscita da dividere conformemente all’articolo 22*a*, il Consiglio federale fissa il tasso d’interesse applicabile alle prestazioni d’uscita e di libero passaggio acquisite al momento della celebrazione del matrimonio e ai versamenti unici.[^101]
 
 ###### Art. 27 Disposizioni transitorie
 
 <sup>1</sup> Le prestazioni d’entrata e d’uscita sono fissate in base al diritto vigente al momento dell’affiliazione ad un istituto di previdenza o dell’uscita da un istituto.
 
-<sup>2</sup> e <sup>3</sup> ...[^97]
+<sup>2</sup> e <sup>3</sup> ...[^102]
 
 ###### Art. 28 Referendum ed entrata in vigore
 
@@ -474,31 +494,29 @@ Gli articoli 32 capoverso 3 e 75*a*–75*c* della legge federale del 6 ottobre 2
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1995[^98]
+Data dell’entrata in vigore: 1° gennaio 1995[^103]
 
-# Disposizione finale della modifica del 18 dicembre 1998[^99]
+# Disposizione finale della modifica del 18 dicembre 1998[^104]
 
-Gli articoli 24*a* e 24*b* della legge del 17 dicembre 1993[^100] sul libero passaggio si applicano per analogia agli istituti di previdenza che gestiscono averi di previdenza o di libero passaggio costituiti prima dell’entrata in vigore della presente modifica.
+Gli articoli 24*a* e 24*b* della legge del 17 dicembre 1993[^105] sul libero passaggio si applicano per analogia agli istituti di previdenza che gestiscono averi di previdenza o di libero passaggio costituiti prima dell’entrata in vigore della presente modifica.
 
-# Disposizioni finali della modifica del 14 dicembre 2001[^101]
+# Disposizioni finali della modifica del 14 dicembre 2001[^106]
 
-<sup>1</sup> L’articolo 5*a* lettere a e b numero 1 entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo del 21 giugno 1999[^102] tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone.
+<sup>1</sup> L’articolo 5*a* lettere a e b numero 1 entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo del 21 giugno 1999[^107] tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone.
 
-<sup>2</sup> L’articolo 5*a* lettere a e b numero 2 entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo del 21 giugno 2001[^103] di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio.
+<sup>2</sup> L’articolo 5*a* lettere a e b numero 2 entra in vigore cinque anni dopo l’entrata in vigore dell’Accordo del 21 giugno 2001[^108] di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio.
 
 Allegato
 
 # Modifica del diritto vigente
 
-Le seguenti altre leggi sono modificate come segue:
-
-...[^104]
+...[^109]
 
 [^1]: [CS 1 3; RU 1973 429]. A queste disp. corrispondono ora gli art. 111 a 113 e 122 della Cost. del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2693; FF 2000 205).
 [^3]: FF 1992 III 477
 [^4]: RS 831.40
-[^5]: Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 5187; FF 2009 879 887).
+[^5]: Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 5187; FF 2009 879, 887).
 [^6]: Introdotto dall’all. n. 7 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 [^7]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 5187; FF 2009 879 887).
 [^8]: Introdotto dall’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2431).
@@ -557,44 +575,49 @@ Le seguenti altre leggi sono modificate come segue:
 [^61]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^62]: Introdotto dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 [^63]: Introdotta dal n. I della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409).
-[^64]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^65]: Abrogato dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), con effetto dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^66]: RS 831.40
-[^67]: Introdotta dall’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^64]: Nuovo testo giusta l’all. n. 4 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 (RU 2015 4299; 2020 5; FF 2014 489).
+[^65]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^66]: Abrogato dall’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), con effetto dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^67]: Nuova espr. giusta l’all. n. 30 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^68]: RS 831.40
-[^69]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2693; FF 2000 205).
-[^70]: Nuovo testo giusta l’all. n. 10 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^69]: Introdotto dall’all. n. 4 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 (RU 2015 4299, 5017, 2020 5; FF 2014 489).
+[^70]: RS 210
 [^71]: RS 831.40
-[^72]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
-[^73]: RS 272
-[^74]: RS 831.40
-[^75]: RS 291
-[^76]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^77]: Introdotta dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo giusta l’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^78]: Nuovo testo giusta l’all. n. 5 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^79]: Nuovo testo giusta l’all. n. 5 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^80]: RS 0.142.112.681
-[^81]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^82]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^83]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^84]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^85]: RS 0.632.31
-[^86]: RS 0.142.112.681
-[^87]: RS 0.632.31
-[^88]: RS 0.142.112.681
-[^89]: RS 0.632.31
-[^90]: RS 831.40
+[^72]: Introdotta dall’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^73]: RS 831.40
+[^74]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2693; FF 2000 205).
+[^75]: Nuovo testo giusta l’all. n. 10 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^76]: RS 831.40
+[^77]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118; FF 1996 I 1).
+[^78]: RS 272
+[^79]: RS 831.40
+[^80]: RS 291
+[^81]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^82]: Introdotta dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo giusta l’all. n. 3 della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^83]: Nuovo testo giusta l’all. n. 5 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^84]: Nuovo testo giusta l’all. n. 5 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^85]: RS 0.142.112.681
+[^86]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^87]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^88]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219, 4273; 2009 4831) e della Convenzione AELS riveduta.
+[^89]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909; 2008 4273; 2009 621, 4845) e della Convenzione AELS riveduta.
+[^90]: RS 0.632.31
 [^91]: RS 0.142.112.681
 [^92]: RS 0.632.31
-[^93]: Introdotto dall’all. n. 5 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^94]: RS 830.1
-[^95]: Originaria sezione 8.
-[^96]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^97]: Abrogati dal n. II 42 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^98]: DCF del 3 ott. 1994.
-[^99]: RU 1999 1384
-[^100]: RS 831.42
-[^101]: RU 2002 685
-[^102]: RS 0.142.112.681
-[^103]: RS 0.632.31
-[^104]: Le mod. possono essere consultate alla RU 1994 2386.
+[^93]: RS 0.142.112.681
+[^94]: RS 0.632.31
+[^95]: RS 831.40
+[^96]: RS 0.142.112.681
+[^97]: RS 0.632.31
+[^98]: Introdotto dall’all. n. 5 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^99]: RS 830.1
+[^100]: Originaria sezione 8.
+[^101]: Introdotto dall’all. n. 7 della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1). Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^102]: Abrogati dal n. II 42 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^103]: DCF del 3 ott. 1994.
+[^104]: RU 1999 1384
+[^105]: RS 831.42
+[^106]: RU 2002 685
+[^107]: RS 0.142.112.681
+[^108]: RS 0.632.31
+[^109]: Le mod. possono essere consultate alla RU 1994 2386.

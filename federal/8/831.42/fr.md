@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Loi fédérale du 17 décembre 1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Loi sur le libre passage, LFLP)"
 short: "LFLP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20220101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le libre passage dans la prévoyance professionnelle vieil
 
 (Loi sur le libre passage, LFLP)
 
-du 17 décembre 1993 (Etat le 1<sup>er</sup> janvier 2021)
+du 17 décembre 1993 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -62,7 +62,7 @@ arrête:
 
 <sup>1</sup> Si l’assuré n’entre pas dans une autre institution de prévoyance, il doit notifier à son institution de prévoyance sous quelle forme admise il entend maintenir sa prévoyance.
 
-<sup>2</sup> À défaut de notification, l’institution de prévoyance verse, au plus tôt six mois, mais au plus tard deux ans après la survenance du cas de libre passage, la prestation de sortie, y compris les intérêts, à l’institution supplétive (art. 60 LPP<sup>[^9]</sup>).[^10]
+<sup>2</sup> À défaut de notification, l’institution de prévoyance verse, au plus tôt six mois, mais au plus tard deux ans après la survenance du cas de libre passage, la prestation de sortie, y compris les intérêts, à l’institution supplétive (art. 60 LPP[^9]).[^10]
 
 <sup>2bis</sup>
 
@@ -192,7 +192,7 @@ Les cotisations destinées à financer les prestations et la couverture des coû
 - e. cotisation destinée à la couverture des coûts du fonds de garantie;
 - f. cotisation destinée à la résorption d’un découvert.[^22]
 
-<sup>3</sup> Si le règlement établit cette déduction en pour-cent des cotisations, les sommes prévues par le règlement pour financer l’adaptation des rentes en cours à l’évolution des prix selon l’art. 36 LPP<sup>[^23]</sup> et des prestations minimales pour les cas d’assurance survenant pendant la période transitoire selon l’art. 33 LPP peuvent également être déduites des cotisations de l’assuré.[^24]
+<sup>3</sup> Si le règlement établit cette déduction en pour-cent des cotisations, les sommes prévues par le règlement pour financer l’adaptation des rentes en cours à l’évolution des prix selon l’art. 36 LPP[^23] et des prestations minimales pour les cas d’assurance survenant pendant la période transitoire selon l’art. 33 LPP peuvent également être déduites des cotisations de l’assuré.[^24]
 
 <sup>4</sup> Les cotisations destinées à financer les prestations au sens de l’al. 2, let. a à c, ne peuvent être déduites des cotisations de l’assuré que si la part qui n’est pas affectée au financement des prestations et à la couverture des coûts au sens des al. 2 et 3 porte intérêts.[^25]
 
@@ -303,7 +303,7 @@ Pour le calcul, à l’aide du tableau, de la prestation de sortie existant au m
 
 ###### Art. 23[^56] Partenariat enregistré
 
-Les dispositions applicables en cas de divorce s'appliquent par analogie à la dissolution judiciaire d'un partenariat enregistré.
+Les dispositions applicables en cas de divorce s’appliquent par analogie à la dissolution judiciaire d’un partenariat enregistré.
 
 # Section 6 Information de l’assuré et documentation en vue d’un divorce[^57]
 
@@ -322,13 +322,13 @@ En cas de divorce ou de dissolution judiciaire du partenariat enregistré, l’i
 
 <sup>4</sup> Le Conseil fédéral règle les autres obligations d’informer.[^63]
 
-# Section 6a[^64] Obligation d’annoncer, Centrale du 2<sup>e</sup> pilier
+# Section 6a[^64] Obligation d’annoncer, Centrale du 2<sup>e</sup> pilier, mesures en cas de négligence de l’obligation d’entretien[^65]
 
-###### Art. 24a[^65] Obligation d’annoncer
+###### Art. 24a[^66] Obligation d’annoncer
 
 Chaque année avant la fin du mois de janvier, les institutions de prévoyance et les institutions qui gèrent des comptes ou polices de libre passage déclarent à la Centrale du 2<sup>e</sup> pilier toutes les personnes pour lesquelles elles ont géré un avoir au cours du mois de décembre de l’année précédente.
 
-###### Art. 24b[^66]
+###### Art. 24b[^67]
 
 ###### Art. 24c Contenu de l’annonce
 
@@ -369,42 +369,64 @@ L’office compétent peut édicter des directives techniques. Celles-ci sont co
 
 ###### Art. 24f Conservation des données
 
-La Centrale du 2<sup>e</sup> pilier conserve les données. Cette obligation s’éteint dix ans après que l’assuré a atteint l’âge de la retraite au sens de l’art. 13, al. 1, LPP[^67].
+La Centrale du 2<sup>e</sup> pilier conserve les données. Cette obligation s’éteint dix ans après que l’assuré a atteint l’âge de la retraite au sens de l’art. 13, al. 1, LPP[^68].
 
-# Section 6b[^68] Prescription des droits et conservation des pièces
+###### Art. 24f<sup>bis</sup>[^69] Mesures en cas de négligence de l’obligation d’entretien
+
+<sup>1</sup> L’office spécialisé désigné par le droit cantonal en vertu des art. 131, al. 1, et 290 CC[^70] peut annoncer à l’institution de libre passage l’assuré qui est en retard d’au moins quatre mensualités dans le paiement des contributions d’entretien qu’il doit verser régulièrement.
+
+<sup>2</sup> En cas de libre passage, l’institution de prévoyance ou de libre passage transmet l’annonce de l’office spécialisé à la nouvelle institution. Si l’annonce est notifiée après le transfert de la prestation de libre passage, elle doit être transmise à la nouvelle institution de prévoyance ou de libre passage dans les dix jours ouvrables.
+
+<sup>3</sup> Les annonces au sens des al. 1 et 2 déploient leur effet dès qu’elles ont été traitées, mais au plus tard cinq jours ouvrables après leur notification.
+
+<sup>4</sup>
+
+L’institution de libre passage communique sans délai à l’office spécialisé l’arrivée à échéance des prétentions suivantes des assurés qui lui ont été annoncés:
+
+- a. le versement de la prestation en capital, lorsque le montant atteint 1000 francs au moins;
+- b. le paiement en espèces au sens de l’art. 5, lorsque le montant atteint 1000 francs au moins;
+- c. le versement anticipé dans le cadre de l’encouragement à la propriété du logement au sens de l’art. 30*c* LPP[^71].
+
+<sup>5</sup> Elle communique également à l’office spécialisé la mise en gage des avoirs de prévoyance de ces assurés en vertu de l’art. 30*b* LPP ainsi que la réalisation du gage grevant ces avoirs.
+
+<sup>6</sup> Les annonces et communications au sens des al. 1, 4 et 5 sont notifiées par envoi recommandé ou d’une autre manière contre accusé de réception.
+
+<sup>7</sup> L’institution de libre passage peut effectuer un versement au sens de l’al. 4 au plus tôt 30 jours après notification à l’office spécialisé.
+
+# Section 6b[^72] Prescription des droits et conservation des pièces
 
 ###### Art. 24g
 
-L’art. 41 LPP<sup>[^69]</sup> s’applique par analogie à la prescription des droits et à la conservation des pièces.
+L’art. 41 LPP[^73] s’applique par analogie à la prescription des droits et à la conservation des pièces.
 
-# Section 7 Applicabilité de la LPP[^70]
+# Section 7 Applicabilité de la LPP[^74]
 
-###### Art. 25[^71] Principe
+###### Art. 25[^75] Principe
 
-Les dispositions de la LPP[^72] sur l’utilisation systématique du numéro d’assuré AVS, le contentieux, le traitement et la communication de données personnelles, la consultation du dossier, l’obligation de garder le secret et l’entraide administrative sont applicables par analogie.
+Les dispositions de la LPP[^76] sur l’utilisation systématique du numéro AVS[^77], le contentieux, le traitement et la communication de données personnelles, la consultation du dossier, l’obligation de garder le secret et l’entraide administrative sont applicables par analogie.
 
-###### Art. 25a[^73] Procédure en cas de divorce
+###### Art. 25a[^78] Procédure en cas de divorce
 
-<sup>1</sup> Si une décision concernant le partage de la prévoyance professionnelle en application de l’art. 280 ou 281 CPC[^74] s’avère impossible à prendre durant la procédure de divorce, le juge du lieu du divorce compétent au sens de l’art. 73, al. 1, LPP[^75] exécute d’office, après que l’affaire lui a été transmise (art. 281, al. 3, CPC), le partage sur la base de la clé de répartition déterminée par le juge du divorce. S’il s’agit d’une action en complément d’un jugement de divorce étranger, le lieu de l’action en complément est considéré comme lieu du divorce (art. 64 de la LF du 18 déc. 1987 sur le droit international privé[^76]).[^77]
+<sup>1</sup> Si une décision concernant le partage de la prévoyance professionnelle en application de l’art. 280 ou 281 CPC[^79] s’avère impossible à prendre durant la procédure de divorce, le juge du lieu du divorce compétent au sens de l’art. 73, al. 1, LPP[^80] exécute d’office, après que l’affaire lui a été transmise (art. 281, al. 3, CPC), le partage sur la base de la clé de répartition déterminée par le juge du divorce. S’il s’agit d’une action en complément d’un jugement de divorce étranger, le lieu de l’action en complément est considéré comme lieu du divorce (art. 64 de la LF du 18 déc. 1987 sur le droit international privé[^81]).[^82]
 
 <sup>2</sup> Les conjoints et les institutions de prévoyance professionnelle ont qualité de partie dans cette procédure. Le juge leur impartit un délai raisonnable pour déposer leurs conclusions.
 
-# Section 8[^78] Coordination internationale[^79]
+# Section 8[^83] Coordination internationale[^84]
 
-###### Art. 25b[^80] Champ d’application
+###### Art. 25b[^85] Champ d’application
 
 <sup>1</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^81] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^86] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^82];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^83];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^84];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^85].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^87];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^88];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^89];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^90].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^86] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^91] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -417,16 +439,16 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 ###### Art. 25c Égalité de traitement
 
-<sup>1</sup> Les personnes qui résident en Suisse ou dans l’un des États membres de la Communauté européenne et qui sont visées par l’art. 25*b*, al. 1, ont, pour autant que l’accord sur la libre circulation des personnes[^87] n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+<sup>1</sup> Les personnes qui résident en Suisse ou dans l’un des États membres de la Communauté européenne et qui sont visées par l’art. 25*b*, al. 1, ont, pour autant que l’accord sur la libre circulation des personnes[^92] n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
 
-<sup>2</sup> Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et qui sont visées par l’art. 25*b*, al. 2, ont, pour autant que la convention AELE révisée[^88] n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
+<sup>2</sup> Les personnes qui résident en Suisse, en Islande, en Norvège ou au Liechtenstein et qui sont visées par l’art. 25*b*, al. 2, ont, pour autant que la convention AELE révisée[^93] n’en dispose pas autrement, les mêmes droits et obligations prévus par la présente loi que les ressortissants suisses.
 
 ###### Art. 25d Interdiction des clauses de résidence
 
 Le droit aux prestations en espèces fondé sur la présente loi ne peut:
 
-- a. dans la mesure où l’accord sur la libre circulation des personnes[^89] n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit réside dans un État membre de la Communauté européenne;
-- b. dans la mesure où la convention AELE révisée[^90] n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit réside sur le territoire de l’Islande, de la Norvège ou du Liechtenstein.
+- a. dans la mesure où l’accord sur la libre circulation des personnes[^94] n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit réside dans un État membre de la Communauté européenne;
+- b. dans la mesure où la convention AELE révisée[^95] n’en dispose pas autrement, être réduit, modifié, suspendu, supprimé ou retiré au motif que l’ayant droit réside sur le territoire de l’Islande, de la Norvège ou du Liechtenstein.
 
 ###### Art. 25e Calcul des prestations
 
@@ -436,21 +458,21 @@ Les prestations dues en application de la présente loi sont calculées exclusiv
 
 <sup>1</sup>
 
-L’assuré ne peut exiger le paiement en espèces de l’avoir de vieillesse visé à l’art. 5, al. 1, let a, qu’il a acquis selon l’art. 15 LPP[^91], au moment de sa sortie de l’institution de prévoyance:
+L’assuré ne peut exiger le paiement en espèces de l’avoir de vieillesse visé à l’art. 5, al. 1, let a, qu’il a acquis selon l’art. 15 LPP[^96], au moment de sa sortie de l’institution de prévoyance:
 
 - a. s’il continue à être obligatoirement assuré contre les risques vieillesse, décès et invalidité selon les dispositions légales d’un État membre de la CE;
 - b. s’il continue à être obligatoirement assuré contre les risques vieillesse, décès et invalidité selon les dispositions légales de l’Islande et de la Norvège;
 - c. s’il réside au Liechtenstein.
 
-<sup>2</sup> L’al. 1, let. a, entre en vigueur cinq ans après la date de l’entrée en vigueur de l’accord sur la libre circulation des personnes[^92].
+<sup>2</sup> L’al. 1, let. a, entre en vigueur cinq ans après la date de l’entrée en vigueur de l’accord sur la libre circulation des personnes[^97].
 
-<sup>3</sup> L’al. 1, let. b, entre en vigueur cinq ans après la date de l’entrée en vigueur de la convention AELE révisée[^93].
+<sup>3</sup> L’al. 1, let. b, entre en vigueur cinq ans après la date de l’entrée en vigueur de la convention AELE révisée[^98].
 
-###### Art. 25g[^94] Applicabilité de la LPGA
+###### Art. 25g[^99] Applicabilité de la LPGA
 
-Les art. 32, al. 3, et 75*a*à 75*c* de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^95] s’appliquent au libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité.
+Les art. 32, al. 3, et 75*a*à 75*c* de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^100] s’appliquent au libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité.
 
-# Section 9[^96] Dispositions finales
+# Section 9[^101] Dispositions finales
 
 ###### Art. 26 Exécution
 
@@ -458,13 +480,13 @@ Les art. 32, al. 3, et 75*a*à 75*c* de la loi fédérale du 6 octobre 2000 sur 
 
 <sup>2</sup> Il fixe le taux d’intérêt moratoire ainsi qu’une marge d’un pour cent au moins, à l’intérieur de laquelle doit être fixé le taux d’intérêt technique. La marge doit être déterminée en fonction des taux d’intérêt technique réellement appliqués.
 
-<sup>3</sup> Le Conseil fédéral fixe le taux d’intérêt applicable aux prestations de sortie et de libre passage acquises au moment de la conclusion du mariage et aux versements uniques qui doivent porter intérêt pour le calcul des prestations de sortie à partager conformément à l’art. 22*a*.[^97]
+<sup>3</sup> Le Conseil fédéral fixe le taux d’intérêt applicable aux prestations de sortie et de libre passage acquises au moment de la conclusion du mariage et aux versements uniques qui doivent porter intérêt pour le calcul des prestations de sortie à partager conformément à l’art. 22*a*.[^102]
 
 ###### Art. 27 Dispositions transitoires
 
 <sup>1</sup> Les prestations d’entrée et de sortie sont déterminées selon le droit en vigueur au moment de l’entrée dans une institution de prévoyance ou de la sortie d’une institution.
 
-<sup>2</sup> et<sup>3</sup> ...[^98]
+<sup>2</sup> et<sup>3</sup> ...[^103]
 
 ###### Art. 28 Référendum et entrée en vigueur
 
@@ -472,23 +494,23 @@ Les art. 32, al. 3, et 75*a*à 75*c* de la loi fédérale du 6 octobre 2000 sur 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1995[^99]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1995[^104]
 
-# Dispositions finales de la modification du 18 décembre 1998[^100]
+# Dispositions finales de la modification du 18 décembre 1998[^105]
 
 Les art. 24*a* et 24*b* s’appliquent également aux institutions qui gèrent des avoirs de prévoyance ou de libre passage générés avant l’entrée en vigueur de la présente modification de la loi du 17 décembre 1993 sur le libre passage.
 
-# Dispositions finales de la modification du 14 décembre 2001[^101]
+# Dispositions finales de la modification du 14 décembre 2001[^106]
 
-<sup>1</sup> L’art. 5*a*, let. a et b, ch. 1, entre en vigueur cinq ans après l’entrée en vigueur de l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses États membres sur la libre circulation des personnes[^102].
+<sup>1</sup> L’art. 5*a*, let. a et b, ch. 1, entre en vigueur cinq ans après l’entrée en vigueur de l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses États membres sur la libre circulation des personnes[^107].
 
-<sup>2</sup> L’art. 5*a*, let. a et b, ch. 2, entre en vigueur cinq ans après l’entrée en vigueur de l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange[^103].
+<sup>2</sup> L’art. 5*a*, let. a et b, ch. 2, entre en vigueur cinq ans après l’entrée en vigueur de l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange[^108].
 
 Annexe
 
 # Modifications du droit en vigueur
 
-...[^104]
+...[^109]
 
 [^1]: [RS 1 3; RO 1973 429]. Aux disp. mentionnées correspondent actuellement les art. 111 à 113 et 122 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2693; FF 2000 219).
@@ -496,7 +518,7 @@ Annexe
 [^4]: RS 831.40
 [^5]: Introduit par le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5187; FF 2009 929 937).
 [^6]: Introduit par le ch. 7 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI, 1er volet, en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5187; FF 2009 929 937).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 12 juin 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5187; FF 2009 929, 937).
 [^8]: Introduit par le ch. 3 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
 [^9]: RS 831.40
 [^10]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
@@ -554,43 +576,48 @@ Annexe
 [^62]: Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1). Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^63]: Introduit par le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
 [^64]: Introduite par le ch. I de la LF du 18 déc. 1998, en vigueur depuis le 1er mai 1999 (RO 1999 1384; FF 1998 4873).
-[^65]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^66]: Abrogé par le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), avec effet au 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^67]: RS 831.40
-[^68]: Introduite par le ch. 3 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^69]: RS 831.40
-[^70]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2693; FF 2000 219).
-[^71]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^72]: RS 831.40
-[^73]: Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^74]: RS 272
-[^75]: RS 831.40
-[^76]: RS 291
-[^77]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^78]: Introduite par le ch. I 8 de la LF du 8 oct. 1999 sur l’Ac. entre la Suisse et la CE et ses Etats membres sur la libre circulation des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
-[^79]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^80]: Nouvelle teneur selon le ch. 5 de l’annexe à l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
-[^81]: RS 0.142.112.681
-[^82]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
-[^83]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
-[^84]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
-[^85]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
-[^86]: RS 0.632.31
-[^87]: RS 0.142.112.681
-[^88]: RS 0.632.31
-[^89]: RS 0.142.112.681
-[^90]: RS 0.632.31
-[^91]: RS 831.40
+[^65]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2022 (RO 2015 4299; 2020 5; FF 2014 511).
+[^66]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^67]: Abrogé par le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), avec effet au 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^68]: RS 831.40
+[^69]: Introduit par l’annexe ch. 4 de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2022 (RO 2015 4299, 5017; 2020 5; FF 2014 511).
+[^70]: RS 210
+[^71]: RS 831.40
+[^72]: Introduite par le ch. 3 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^73]: RS 831.40
+[^74]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2693; FF 2000 219).
+[^75]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^76]: RS 831.40
+[^77]: Nouvelle expression selon l’annexe ch. 30 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^78]: Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^79]: RS 272
+[^80]: RS 831.40
+[^81]: RS 291
+[^82]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^83]: Introduite par le ch. I 8 de la LF du 8 oct. 1999 sur l’Ac. entre la Suisse et la CE et ses Etats membres sur la libre circulation des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le 1er janv. 2005 (RO 2004 1677; FF 2000 2495).
+[^84]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^85]: Nouvelle teneur selon le ch. 5 de l’annexe à l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
+[^86]: RS 0.142.112.681
+[^87]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+[^88]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
+[^89]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121; 2008 4219, 4273; 2009 4831) et la convention AELE révisée.
+[^90]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909; 2008 4273; 2009 621, 4845) et la convention AELE révisée.
+[^91]: RS 0.632.31
 [^92]: RS 0.142.112.681
 [^93]: RS 0.632.31
-[^94]: Introduit par l’annexe ch. 5 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^95]: RS 830.1
-[^96]: Anciennement Section 8.
-[^97]: Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1). Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^98]: Abrogés par le ch. II 42 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^99]: ACF du 3 oct. 1994
-[^100]: RO 1999 1384; FF 1998 4873
-[^101]: RO 2002 685; FF 2001 4729
-[^102]: RS 0.142.112.681
-[^103]: RS 0.632.31
-[^104]: Les mod. peuvent être consultées au RO 1994 2386.
+[^94]: RS 0.142.112.681
+[^95]: RS 0.632.31
+[^96]: RS 831.40
+[^97]: RS 0.142.112.681
+[^98]: RS 0.632.31
+[^99]: Introduit par l’annexe ch. 5 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^100]: RS 830.1
+[^101]: Anciennement Section 8.
+[^102]: Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1). Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^103]: Abrogés par le ch. II 42 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^104]: ACF du 3 oct. 1994
+[^105]: RO 1999 1384; FF 1998 4873
+[^106]: RO 2002 685; FF 2001 4729
+[^107]: RS 0.142.112.681
+[^108]: RS 0.632.31
+[^109]: Les mod. peuvent être consultées au RO 1994 2386.
