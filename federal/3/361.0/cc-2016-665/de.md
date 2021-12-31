@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das automatisierte Polizeifahndungssystem
 
 (RIPOL-Verordnung)
 
-vom 26. Oktober 2016 (Stand am 1. April 2021)
+vom 26. Oktober 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -78,16 +78,16 @@ Folgende Behörden können fedpol Ausschreibungen für die Eingabe in das RIPOL 
 - a. die Bundesanwaltschaft für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
 - b. der Direktionsbereich Internationale Rechtshilfe im Bundesamt für Justiz für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und g BPI;
 - c. das Staatssekretariat für Migration für Zwecke nach Artikel 15 Absatz 1 Buchstaben a, d<sup>bis</sup> und g BPI;
-- d. die Oberzolldirektion für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und g BPI;
+- d. das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^3] für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und g BPI;
 - e. die Militärjustizbehörden für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
 - f. die Polizeibehörden der Kantone für Zwecke nach Artikel 15 Absatz 1 BPI;
 - g. die Eidgenössische Spielbankenkommission für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und g BPI;
-- h. die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach dem Übereinkommen vom 25. Oktober 1980[^3] über die zivilrechtlichen Aspekte internationaler Kindesentführung im Bundesamt für Justiz, zur Erfüllung der Aufgaben nach Artikel 15 Absatz 1 Buchstaben a, c und i BPI;
+- h. die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach dem Übereinkommen vom 25. Oktober 1980[^4] über die zivilrechtlichen Aspekte internationaler Kindesentführung im Bundesamt für Justiz, zur Erfüllung der Aufgaben nach Artikel 15 Absatz 1 Buchstaben a, c und i BPI;
 - i. die Strassenverkehrsämter für Zwecke nach Artikel 15 Absatz 1 Buchstaben e und f BPI;
 - j. die Straf- und Massnahmenvollzugsbehörden für Zwecke nach Artikel 15 Absatz 1 Buchstaben b, c und k BPI;
 - k. der Nachrichtendienst des Bundes (NDB) für Zwecke nach Artikel 15 Absatz 1 Buchstabe j BPI;
-- l. die Vollzugsstelle des Bundes für den Zivildienst[^4] für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
-- m.[^5] die für den Vollzug von Landesverweisungen zuständigen Behörden für Zwecke nach Artikel 15 Absatz 1 Buchstabe d BPI.
+- l. die Vollzugsstelle des Bundes für den Zivildienst[^5] für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
+- m.[^6] die für den Vollzug von Landesverweisungen zuständigen Behörden für Zwecke nach Artikel 15 Absatz 1 Buchstabe d BPI.
 
 <sup>2</sup>
 
@@ -96,7 +96,7 @@ Folgende am RIPOL beteiligte Behörden können Ausschreibungen im Rahmen der ges
 - a. fedpol zur Bekämpfung des organisierten Verbrechens, für Fernhaltemassnahmen gegenüber Ausländern, welche die innere oder äussere Sicherheit gefährden, sowie auf Ersuchen einer Behörde des Auslandes, des Bundes oder der Kantone für Zwecke nach Artikel 15 Absatz 1 BPI;
 - b. die Polizeibehörden der Kantone nach Artikel 15 Absatz 1 BPI;
 - c. die Strassenverkehrsämter für Kennzeichen;
-- d.[^6] die für den Vollzug von Landesverweisungen zuständigen Behörden für Zwecke nach Artikel 15 Absatz 1 Buchstabe d BPI.
+- d.[^7] die für den Vollzug von Landesverweisungen zuständigen Behörden für Zwecke nach Artikel 15 Absatz 1 Buchstabe d BPI.
 
 ###### Art. 5 Auskunftspflicht der Zivilstandsämter
 
@@ -110,26 +110,26 @@ Die Zivilstandsämter sind verpflichtet, fedpol und den ausschreibenden Behörde
 
 Folgende Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten mittels Abrufverfahren direkt abfragen:
 
-- a. fedpol, die Bundesanwaltschaft, die Eidgenössische Zollverwaltung sowie die Polizeibehörden der Kantone: nach Ausschreibungen von Personen und ungeklärten Straftaten;
+- a. fedpol, die Bundesanwaltschaft, das BAZG sowie die Polizeibehörden der Kantone: nach Ausschreibungen von Personen und ungeklärten Straftaten;
 - b. die Schweizerischen Vertretungen im Ausland mit konsularischen Aufgaben: nach Ausschreibungen von Personen und Ausweisen;
 - c. das Bundesamt für Justiz, der Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements (EJPD) und die Militärjustizbehörden: nach Ausschreibungen von Personen und Ausweisen;
 - d. das Staatssekretariat für Migration: nach Ausschreibungen von Personen und Ausweisen;
 - e. das Staatssekretariat für Wirtschaft (SECO), die kantonalen und kommunalen Arbeitsmarktbehörden sowie diejenigen kantonalen oder kommunalen Behörden, die ausländerrechtliche Aufgaben wahrnehmen, nach Ausschreibungen von Ausweisen und ausländischen Personen;
 - f. die Strassenverkehrsämter: nach Ausschreibungen von Fahrzeugen und Ausweisen;
 - g. das Interpol-Generalsekretariat und die ausländischen Interpol-Stellen: nach Ausschreibungen von Fahrzeugen, Sachen und Ausweisen, mit Ausnahme der personenbezogenen Daten;
-- h. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^7] über Massnahmen zur Wahrung der inneren Sicherheit: nach Ausschreibungen von Personen und Ausweisen;
-- i. die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 2001[^8]: nach Ausschreibungen von Personen und Ausweisen zur Abklärung allfälliger Verweigerungsgründe;
-- j.[^9] der NDB nach Ausschreibungen von Personen sowie ungeklärten Straftaten zur Feststellung des Aufenthaltsorts von Personen und des Standorts von Fahrzeugen sowie zur verdeckten Registrierung oder zur gezielten Kontrolle von Personen und Fahrzeugen zur Abwehr von Bedrohungen für die öffentliche Sicherheit: nach dem Nachrichtendienstgesetz vom 25. September 2015[^10];
+- h. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^8] über Massnahmen zur Wahrung der inneren Sicherheit: nach Ausschreibungen von Personen und Ausweisen;
+- i. die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 2001[^9]: nach Ausschreibungen von Personen und Ausweisen zur Abklärung allfälliger Verweigerungsgründe;
+- j.[^10] der NDB nach Ausschreibungen von Personen sowie ungeklärten Straftaten zur Feststellung des Aufenthaltsorts von Personen und des Standorts von Fahrzeugen sowie zur verdeckten Registrierung oder zur gezielten Kontrolle von Personen und Fahrzeugen zur Abwehr von Bedrohungen für die öffentliche Sicherheit: nach dem Nachrichtendienstgesetz vom 25. September 2015[^11];
 - k. die Straf- und Massnahmenvollzugsbehörden: nach Ausschreibungen von Personen sowie ungeklärten Straftaten;
-- l. die Vollzugsstelle des Bundes für den Zivildienst[^11]: nach Ausschreibungen von Personen;
+- l. die Vollzugsstelle des Bundes für den Zivildienst[^12]: nach Ausschreibungen von Personen;
 - m. die Eidgenössische Spielbankenkommission: nach Ausschreibungen von Personen sowie ungeklärten Straftaten;
 - n die zentrale Inkassostelle der Finanzverwaltung: nach Ausschreibungen von Personen und Ausweisen zur Beurteilung der Uneinbringlichkeit von Forderungen und Verlustscheinen;
 - o. die Militärische Sicherheit (Mil Sich) bei Erfüllung kriminalpolizeilicher Tätigkeiten und Strassenverkehrskontrollen: nach Ausschreibungen von ungeklärten Straftaten;
 - p. die Konsularische Direktion nach Ausschreibungen von Personen;
 - q. Swissmedic, Abteilung Strafrecht: nach Ausschreibungen von Personen und Ausweisen;
-- r.[^12] die für den Vollzug von Landesverweisungen zuständigen Behörden: nach Ausschreibungen von Personen;
-- s.[^13] das Protokoll EDA nach Ausschreibungen von Personen;
-- t.[^14] die ständige Mission der Schweiz beim Büro der Vereinten Nationen und den anderen internationalen Organisationen in Genf nach Ausschreibungen von Personen.
+- r.[^13] die für den Vollzug von Landesverweisungen zuständigen Behörden: nach Ausschreibungen von Personen;
+- s.[^14] das Protokoll EDA nach Ausschreibungen von Personen;
+- t.[^15] die ständige Mission der Schweiz beim Büro der Vereinten Nationen und den anderen internationalen Organisationen in Genf nach Ausschreibungen von Personen.
 
 <sup>2</sup> Führt die Anfrage zu einem Treffer, so sind der abfragenden Behörde alle Informationen, die mit der Person oder mit der ungeklärten Straftat zusammenhängen, zu übermitteln.
 
@@ -190,11 +190,11 @@ Diese Daten können zwecks Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 1
 - d. Behörden, die ausländerrechtliche Aufgaben wahrnehmen;
 - e. ausländischen Interpol-Stellen.
 
-<sup>3</sup> Fedpol, die Oberzolldirektion und die Polizeibehörden der Kantone können im Einzelfall Daten aus dem RIPOL schriftlich oder mündlich den Behörden nach Artikel 6 bekanntgeben, soweit diese sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+<sup>3</sup> Fedpol, das BAZG und die Polizeibehörden der Kantone können im Einzelfall Daten aus dem RIPOL schriftlich oder mündlich den Behörden nach Artikel 6 bekanntgeben, soweit diese sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
-<sup>4</sup> Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach Artikel 3 des Abkommens vom 24. September 2004[^15] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
+<sup>4</sup> Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach Artikel 3 des Abkommens vom 24. September 2004[^16] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
 
-<sup>5</sup> Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Auskunft intern gemäss der Informationsschutzverordnung vom 4. Juli 2007[^16] zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
+<sup>5</sup> Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Auskunft intern gemäss der Informationsschutzverordnung vom 4. Juli 2007[^17] zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
 
 ###### Art. 10 RIPOL-Offline
 
@@ -209,8 +209,8 @@ Diese Daten können zwecks Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 1
 Aus dem RIPOL können Daten der folgenden Informationssysteme abgefragt werden:
 
 - a. Zentrales Migrationsinformationssystem (ZEMIS);
-- b.[^17] Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung (IVZ-Fahrzeuge);
-- c.[^18] Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZ-Personen);
+- b.[^18] Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung (IVZ-Fahrzeuge);
+- c.[^19] Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZ-Personen);
 - d. Datenbank Automated Search Facility von Interpol (ASF);
 - e. nationaler Teil des Schengener Informationssystems (N-SIS);
 - f. Informationssystem für Ausweisschriften (ISA);
@@ -223,8 +223,8 @@ Aus dem RIPOL können Daten der folgenden Informationssysteme abgefragt werden:
 Das RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch Daten austauschen:
 
 - a. ZEMIS;
-- b.[^19] IVZ-Fahrzeuge;
-- c.[^20] IVZ-Personen;
+- b.[^20] IVZ-Fahrzeuge;
+- c.[^21] IVZ-Personen;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
@@ -232,7 +232,7 @@ Das RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch Daten
 - h. Infostar;
 - i. Informationssystem eVERA des Eidgenössischen Departements für auswärtige Angelegenheiten;
 - j. kantonale Informationssysteme der Polizei sowie der Strassen- und Schifffahrtsämter;
-- k.[^21] Informationssystem Ordipro des EDA.
+- k.[^22] Informationssystem Ordipro des EDA.
 
 ###### Art. 12 Ausschreibungen
 
@@ -242,7 +242,7 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 ###### Art. 13 Rechte der Betroffenen
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^22] über den Datenschutz.
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^23] über den Datenschutz.
 
 <sup>2</sup> Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei fedpol oder einer Polizeibehörde des Kantons einzureichen. Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
 
@@ -256,8 +256,8 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^23] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^24].[^25]
+- a. der Verordnung vom 14. Juni 1993[^24] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^25].[^26]
 
 <sup>3</sup> Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutzrechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 
@@ -346,16 +346,16 @@ Abkürzungen:
 | BJ Bundesamt für Justiz | MIGRA Kantonale, regionale und kommunale Ausländerbehörden, Ausländerbehörden des Fürstentums Liechtenstein |
 | SEM Staatssekretariat für Migration | SVA Strassenverkehrsämter |
 | BD Beschwerdedienst des EJPD | SECO/KAA Staatssekretariat für Wirtschaft, Kantonale und kommunale Arbeitsämter |
-| EZV GWK Eidgenössische Zollverwaltung; Zollfahndung und GWK | GSR Gemeinde-, Stadt- und Regionalpolizei |
-| EZV ZIV Eidgenössische Zollverwaltung ausser Zollfahndung und GWK | LV Vollzugbehörden von Landesverweisungen |
+| BAZG GWK Bundesamt für Zoll und Grenzsicherheit; Zollfahndung und GWK | GSR Gemeinde-, Stadt- und Regionalpolizei |
+| BAZG ZIV Bundesamt für Zoll und Grenzsicherheit ausser Zollfahndung und GWK | LV Vollzugbehörden von Landesverweisungen |
 | ZISt Zentrale Inkassostelle der Finanzverwaltung | StraMa Straf- und Massnahmenvollzugsbehörden |
 | ESBK Eidgenössische Spielbankenkommission | EDA Eidgenössisches Departement für auswärtige Angelegenheiten |
 | MJ Militärjustizbehörden | IP Interpolstellen und Generalsekretariat |
 | NDB Nachrichtendienst des Bundes des Eidgenössisches Departements für Verteidigung, Bevölkerungsschutz und Sport | Mil Sich Militärische Sicherheit |
 | PPSP für Personensicherheitsprüfungen zuständige Behörden des Bundes | AwGB Ausstellende Behörden gem. Ausweisgesetz |
-| VBZ Vollzugsstelle des Bundes für den Zivildienst[^26] |  |
+| VBZ Vollzugsstelle des Bundes für den Zivildienst[^27] |  |
 
-|  | BAP | BA | BJ | SEM | BD | EZV GWK | EZV ZIV | ZISt | ESBK | MJ | NDB | PPSP | VBZ | SM | KAPO | MIGRA | SVA | SECO/KAA | GSR | LV | StraMa | EDA | IP | Mil Sich | AwGB |
+|  | BAP | BA | BJ | SEM | BD | BAZG GWK | BAZG ZIV | ZISt | ESBK | MJ | NDB | PPSP | VBZ | SM | KAPO | MIGRA | SVA | SECO/KAA | GSR | LV | StraMa | EDA | IP | Mil Sich | AwGB |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1. Personen-Datenbank |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | a. Personendatensatz: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -549,37 +549,38 @@ Anhang 2
 
 I
 
-Die RIPOL-Verordnung vom 15. Oktober 2008[^27] wird aufgehoben.
+Die RIPOL-Verordnung vom 15. Oktober 2008[^28] wird aufgehoben.
 
 II
 
-...[^28]
+...[^29]
 
 [^1]: SR 361
 [^2]: SR 235.11
-[^3]: SR 0.211.230.02
-[^4]: Seit 1.1.2019: Bundesamt für Zivildienst.
-[^5]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^4]: SR 0.211.230.02
+[^5]: Seit 1.1.2019: Bundesamt für Zivildienst.
 [^6]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^7]: SR 120
-[^8]: SR 143.1
-[^9]: Fassung gemäss Anhang 4 Ziff. II 7 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^10]: SR 121
-[^11]: Seit 1.1.2019: Bundesamt für Zivildienst.
-[^12]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^13]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
+[^7]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^8]: SR 120
+[^9]: SR 143.1
+[^10]: Fassung gemäss Anhang 4 Ziff. II 7 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^11]: SR 121
+[^12]: Seit 1.1.2019: Bundesamt für Zivildienst.
+[^13]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 [^14]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
-[^15]: SR 0.362.2
-[^16]: SR 510.411
-[^17]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^15]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
+[^16]: SR 0.362.2
+[^17]: SR 510.411
 [^18]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 [^19]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 [^20]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^21]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
-[^22]: SR 235.1
-[^23]: SR 235.11
-[^24]: SR 120.73
-[^25]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^26]: Seit 1.1.2019: Bundesamt für Zivildienst.
-[^27]: [AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789 Ziff. I 4]
-[^28]: Die Änderung kann unter AS 2016 3931 konsultiert werden.
+[^21]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^22]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
+[^23]: SR 235.1
+[^24]: SR 235.11
+[^25]: SR 120.73
+[^26]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^27]: Seit 1.1.2019: Bundesamt für Zivildienst.
+[^28]: [AS 2008 5013; 2009 6937 Anhang 4 Ziff. II 15; 2011 1031 Anhang 3 Ziff. 4; 2014 3789 Ziff. I 4]
+[^29]: Die Änderung kann unter AS 2016 3931 konsultiert werden.
