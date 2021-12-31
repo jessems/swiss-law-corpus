@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393"
 title: "Mineralölsteuerverordnung vom 20. November 1996 (MinöStV)"
 short: "MinöStV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mineralölsteuerverordnung
 
 (MinöStV)
 
-vom 20. November 1996 (Stand am 1. Januar 2021)
+vom 20. November 1996 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -157,7 +157,7 @@ In den Steueranmeldungen und den periodischen Meldungen müssen:
 
 <sup>3</sup> Sie kann Spezialstatistiken und Sondererhebungen erstellen und veröffentlichen.
 
-<sup>4</sup> Für Spezialstatistiken und Sondererhebungen werden Gebühren nach dem Anhang der Verordnung vom 4. April 2007[^13] über die Gebühren der Zollverwaltung erhoben.[^14]
+<sup>4</sup> Für Spezialstatistiken und Sondererhebungen werden Gebühren nach dem Anhang der Verordnung vom 4. April 2007[^13] über die Gebühren des Bundesamts für Zoll und Grenzsicherheit[^14] erhoben.[^15]
 
 # 2. Kapitel: Tarife
 
@@ -167,13 +167,13 @@ In den Steueranmeldungen und den periodischen Meldungen müssen:
 
 <sup>1</sup> Für eine bestimmte Ware ist der Steuersatz massgebend, welcher der Zolltarifnummer der Ware entspricht.
 
-<sup>2</sup> Der Steuersatz für Gasöl der Zolltarifnummer 2710.1999[^15] von 11.90 Franken je 1000 kg entspricht 9.90 Franken je 1000 l bei 15 °C.
+<sup>2</sup> Der Steuersatz für Gasöl der Zolltarifnummer 2710.1999[^16] von 11.90 Franken je 1000 kg entspricht 9.90 Franken je 1000 l bei 15 °C.
 
 ###### Art. 19 Mineralölsteuerzuschlag
 
 Der Mineralölsteuerzuschlag für Erdgas und andere gasförmige Kohlenwasserstoffe der Zolltarifnummern 2711.2110 und 2910 von 300 Franken je 1000 l bei 15 °C entspricht 399.30 Franken je 1000 kg.
 
-## 1a. Abschnitt:[^16] Biogene Treibstoffe
+## 1a. Abschnitt:[^17] Biogene Treibstoffe
 
 ###### Art. 19a Biogene Treibstoffe
 
@@ -227,14 +227,14 @@ Die Anforderungen nach Artikel 12*b* Absatz 1 Buchstaben d und e MinöStG (sozia
 
 Als Kernübereinkommen der ILO gelten:
 
-- a. Übereinkommen Nr. 29 vom 28. Juni 1930[^17] über Zwangs- oder Pflichtarbeit;
-- b Übereinkommen Nr. 87 vom 9. Juli 1948[^18] über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes;
-- c. Übereinkommen Nr. 98 vom 1. Juli 1949[^19] über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen;
-- d. Übereinkommen Nr. 100 vom 29. Juni 1951[^20] über die Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit;
-- e. Übereinkommen Nr. 105 vom 25. Juni 1957[^21] über die Abschaffung der Zwangsarbeit;
-- f. Übereinkommen Nr. 111 vom 25. Juni 1958[^22] über die Diskriminierung in Beschäftigung und Beruf;
-- g. Übereinkommen Nr. 138 vom 26. Juni 1973[^23] über das Mindestalter für die Zulassung zur Beschäftigung;
-- h. Übereinkommen Nr. 182 vom 17. Juni 1999[^24] über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit.
+- a. Übereinkommen Nr. 29 vom 28. Juni 1930[^18] über Zwangs- oder Pflichtarbeit;
+- b Übereinkommen Nr. 87 vom 9. Juli 1948[^19] über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes;
+- c. Übereinkommen Nr. 98 vom 1. Juli 1949[^20] über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen;
+- d. Übereinkommen Nr. 100 vom 29. Juni 1951[^21] über die Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit;
+- e. Übereinkommen Nr. 105 vom 25. Juni 1957[^22] über die Abschaffung der Zwangsarbeit;
+- f. Übereinkommen Nr. 111 vom 25. Juni 1958[^23] über die Diskriminierung in Beschäftigung und Beruf;
+- g. Übereinkommen Nr. 138 vom 26. Juni 1973[^24] über das Mindestalter für die Zulassung zur Beschäftigung;
+- h. Übereinkommen Nr. 182 vom 17. Juni 1999[^25] über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit.
 
 ###### Art. 19e Anforderungen an die Herstellung anderer erneuerbarer Energieträger als Biomasse
 
@@ -295,17 +295,17 @@ Importeure und Herstellungsbetriebe müssen der Steuerbehörde folgende Änderun
 
 <sup>2</sup> Personen, die eine besondere Verpflichtung hinterlegt haben, dürfen die zum tieferen Satz versteuerten Waren nur weiterliefern, sofern sie eine Kopie der Bescheinigung nach Artikel 20 Absatz 3 besitzen, die auf den Warenempfänger oder die Warenempfängerin lautet.
 
-###### Art. 22 Verfahren[^25]
+###### Art. 22 Verfahren[^26]
 
 <sup>1</sup> Sofern die Steuersicherheit gewährleistet ist, kann die Steuerbehörde für bestimmte Waren und Verwendungen vorsehen, dass die Steuerbegünstigung ohne das Verfahren nach den Artikeln 20 und 21 gewährt wird.
 
-<sup>2</sup> Das EFD[^26] kann die Versteuerung zum höheren Satz verlangen und bei Nachweis der steuerbegünstigten Verwendung die Steuerrückerstattung gewähren.[^27]
+<sup>2</sup> Das EFD[^27] kann die Versteuerung zum höheren Satz verlangen und bei Nachweis der steuerbegünstigten Verwendung die Steuerrückerstattung gewähren.[^28]
 
-###### Art. 23 Aufzeichnungs- und Nachweispflicht[^28]
+###### Art. 23 Aufzeichnungs- und Nachweispflicht[^29]
 
 <sup>1</sup> Wer Heizöl extraleicht oder andere Waren, die zum tieferen Satz versteuert werden, liefert, muss über die Eingänge, die Ausgänge, den Eigenverbrauch und die Lagerbestände Aufzeichnungen führen. Diese müssen für jeden Vorgang das Datum, die Menge und die Warenart sowie für die Ausgänge den Warenempfänger oder die Warenempfängerin enthalten.
 
-<sup>1bis</sup> Soweit die Verwendung oder die Lieferung nicht mit Rechnungen, Lieferscheinen, einer Warenbuchhaltung oder Aufzeichnungen über den Verbrauch (Verbrauchskontrollen) nachgewiesen wird, ist der höhere Satz anwendbar.[^29]
+<sup>1bis</sup> Soweit die Verwendung oder die Lieferung nicht mit Rechnungen, Lieferscheinen, einer Warenbuchhaltung oder Aufzeichnungen über den Verbrauch (Verbrauchskontrollen) nachgewiesen wird, ist der höhere Satz anwendbar.[^30]
 
 <sup>2</sup> Einmal jährlich sind die Lagerbestände festzustellen und ist die Warenbuchhaltung mit den festgestellten Beständen zu eröffnen.
 
@@ -320,7 +320,7 @@ Der Verwendungsvorbehalt lautet:
 - a. für Heizöl: «Dieses Heizöl wurde zu einem begünstigten Satz versteuert; es darf daher nur zu Feuerungszwecken verwendet werden. Eine andere Verwendung (z. B. als Treibstoff oder zu Reinigungszwecken) ist verboten. Widerhandlungen werden nach dem Mineralölsteuergesetz geahndet.»;
 - b. für andere Waren: «Diese Ware wurde zu einem begünstigten Satz versteuert; sie darf daher nur zu dem in Ihrer Verwendungsverpflichtung aufgeführten Zweck bzw. gemäss Verwendungsbezeichnung in der Rechnung verwendet werden.»
 
-<sup>3</sup> Die Steuerbehörde kann für andere Waren nach Absatz 2 Buchstabe b andere Formulierungen des Verwendungsvorbehalts akzeptieren, sofern diese der Formulierung nach Absatz 2 Buchstabe b inhaltlich entsprechen.[^30]
+<sup>3</sup> Die Steuerbehörde kann für andere Waren nach Absatz 2 Buchstabe b andere Formulierungen des Verwendungsvorbehalts akzeptieren, sofern diese der Formulierung nach Absatz 2 Buchstabe b inhaltlich entsprechen.[^31]
 
 ###### Art. 25 Heizöl extraleicht
 
@@ -332,13 +332,13 @@ Der Verwendungsvorbehalt lautet:
 
 ## 1. Abschnitt: Lieferungen im Rahmen der diplomatischen und konsularischen<br>Beziehungen
 
-###### Art. 26[^31] Begünstigte
+###### Art. 26[^32] Begünstigte
 
 <sup>1</sup>
 
 Anspruch auf steuerfreien Treibstoff haben die folgenden Begünstigten:
 
-- a. institutionelle Begünstigte nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^32], die gestützt auf das Völkerrecht, auf abgeschlossene Vereinbarungen oder auf nach dem Gaststaatgesetz getroffene Entscheide Zollvorrechte geniessen;
+- a. institutionelle Begünstigte nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^33], die gestützt auf das Völkerrecht, auf abgeschlossene Vereinbarungen oder auf nach dem Gaststaatgesetz getroffene Entscheide Zollvorrechte geniessen;
 - b. begünstigte Personen nach Artikel 2 Absatz 2 des Gaststaatgesetzes, die gestützt auf das Völkerrecht, auf abgeschlossene Vereinbarungen oder auf nach dem Gaststaatgesetz getroffene Entscheide Zollvorrechte geniessen;
 - c. Staatsoberhäupter, Regierungschefs und Regierungschefinnen und andere Regierungsmitglieder während der tatsächlichen Wahrnehmung dienstlicher Aufgaben in der Schweiz.
 
@@ -347,9 +347,9 @@ Anspruch auf steuerfreien Treibstoff haben die folgenden Begünstigten:
 Keinen Anspruch auf steuerfreien Treibstoff haben:
 
 - a. Schweizer Bürgerinnen und Bürger;
-- b. begünstigte Personen ausländischer Nationalität mit einer Aufenthaltsbewilligung nach dem Ausländer- und Integrationsgesetz[^33] vom 16. Dezember 2005[^34], die bei einer diplomatischen Mission, bei einer ständigen Mission oder einer anderen Vertretung bei zwischenstaatlichen Organisationen oder bei einem konsularischen Posten arbeiten.
+- b. begünstigte Personen ausländischer Nationalität mit einer Aufenthaltsbewilligung nach dem Ausländer- und Integrationsgesetz[^34] vom 16. Dezember 2005[^35], die bei einer diplomatischen Mission, bei einer ständigen Mission oder einer anderen Vertretung bei zwischenstaatlichen Organisationen oder bei einem konsularischen Posten arbeiten.
 
-###### Art. 27[^35] Verwendung von steuerfreiem Treibstoff in Strassenfahrzeugen
+###### Art. 27[^36] Verwendung von steuerfreiem Treibstoff in Strassenfahrzeugen
 
 <sup>1</sup> Eine Begünstigte oder ein Begünstigter nach Artikel 26 kann steuerfreien Treibstoff für die Verwendung in Strassenfahrzeugen nur beziehen, wenn sie oder er einen Treibstoffausweis besitzt.
 
@@ -364,7 +364,7 @@ Er darf ausschliesslich für Fahrten verwendet werden, die:
 - a. ein institutioneller Begünstigter nach Artikel 26 Absatz 1 Buchstabe a für die Erfüllung der dienstlichen Aufgaben benötigt;
 - b. eine begünstigte Person nach Artikel 26 Absatz 1 Buchstabe b oder eine Person nach Artikel 26 Absatz 1 Buchstabe c für den persönlichen Gebrauch benötigt.
 
-###### Art. 28[^36] Treibstoffausweis
+###### Art. 28[^37] Treibstoffausweis
 
 <sup>1</sup> Treibstoffausweise sind bei den zuständigen Ausgabestellen zu beantragen; die Steuerbehörde bezeichnet diese.
 
@@ -377,7 +377,7 @@ Der Treibstoffausweis ist unverzüglich der Ausgabestelle zurückzugeben, wenn:
 - a. das darin genannte Fahrzeug veräussert wird;
 - b. die oder der Begünstigte den Anspruch auf steuerfreien Treibstoff verliert.
 
-###### Art. 28a[^37] Verwendung von steuerfreiem Treibstoff in anderen Fahrzeugen und in Maschinen
+###### Art. 28a[^38] Verwendung von steuerfreiem Treibstoff in anderen Fahrzeugen und in Maschinen
 
 <sup>1</sup>
 
@@ -386,11 +386,11 @@ Steuerfreier Treibstoff darf in anderen als die in Artikel 27 genannten Fahrzeug
 - a. von einem institutionellen Begünstigten nach Artikel 26 Absatz 1 Buchstabe a: für die Erfüllung der dienstlichen Aufgaben;
 - b. von einer begünstigten Person nach Artikel 26 Absatz 1 Buchstabe b oder einer Person nach Artikel 26 Absatz 1 Buchstabe c: für den persönlichen Gebrauch.
 
-<sup>2</sup> Für Luftfahrzeuge von Begünstigten nach Artikel 26 ist der Treibstoff steuerfrei, der nach Absatz 1 verwendet wird und auf einem Zollflugplatz nach Artikel 22 des Zollgesetzes vom 18. März 2005[^38] getankt wird. Die Steuerbehörde kann in Absprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten in Ausnahmefällen die Betankung auf anderen Flugplätzen bewilligen.
+<sup>2</sup> Für Luftfahrzeuge von Begünstigten nach Artikel 26 ist der Treibstoff steuerfrei, der nach Absatz 1 verwendet wird und auf einem Zollflugplatz nach Artikel 22 des Zollgesetzes vom 18. März 2005[^39] getankt wird. Die Steuerbehörde kann in Absprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten in Ausnahmefällen die Betankung auf anderen Flugplätzen bewilligen.
 
 <sup>3</sup> Die Steuerbehörde bestimmt das Verfahren für die Abgabe des steuerfreien Treibstoffs.
 
-###### Art. 28b[^39] Steuerfreie Brennstoffe
+###### Art. 28b[^40] Steuerfreie Brennstoffe
 
 <sup>1</sup>
 
@@ -427,10 +427,10 @@ Als Fabrikationsverlust wird höchstens 1 Prozent der in den Erdölraffinerien v
 
 <sup>1</sup>
 
-Treibstoffe, die auf Zollflugplätzen nach Artikel 22 des Zollgesetzes vom 18. März 2005[^40] zur Versorgung von Luftfahrzeugen im Linienverkehr getankt werden, sind steuerfrei, sofern sie verwendet werden:[^41]
+Treibstoffe, die auf Zollflugplätzen nach Artikel 22 des Zollgesetzes vom 18. März 2005[^41] zur Versorgung von Luftfahrzeugen im Linienverkehr getankt werden, sind steuerfrei, sofern sie verwendet werden:[^42]
 
 - a. zu flugplanmässigen Flügen nach dem Ausland;
-- b.[^42] zu Flügen, die zwischen schweizerischen Flugplätzen durchgeführt werden und die den Anschluss an einen flugplanmässigen Flug aus oder nach dem Ausland ermöglichen;
+- b.[^43] zu Flügen, die zwischen schweizerischen Flugplätzen durchgeführt werden und die den Anschluss an einen flugplanmässigen Flug aus oder nach dem Ausland ermöglichen;
 - c. zu Flügen zwischen schweizerischen Flugplätzen, die zur Revision oder Instandstellung des Luftfahrzeugs oder im Hinblick auf dessen Einsatz für einen flugplanmässigen Flug nach dem Ausland nötig sind (Werkflüge);
 - d. zu Schulungs- und Probeflügen;
 - e. zu Standläufen der Motoren.
@@ -441,15 +441,15 @@ Treibstoffe, die auf Zollflugplätzen zur Versorgung anderer Luftfahrzeuge getan
 
 - a. sie direkt vor dem Abflug ins Ausland getankt werden;
 - b. mit dem Flug gegen Entgelt Personen oder Waren transportiert oder Dienstleistungen erbracht werden; und
-- c. für den Flug eine Betriebsbewilligung oder eine Bewilligung für Flugschulen vorliegt.[^43]
+- c. für den Flug eine Betriebsbewilligung oder eine Bewilligung für Flugschulen vorliegt.[^44]
 
 <sup>3</sup> Für ausländische Luftfahrzeuge gelten die Absätze 1 und 2 nur, wenn der ausländische Staat Gegenrecht hält.
 
-<sup>3bis</sup> Flugpetrol zum Betanken von ausländischen Luftfahrzeugen im Zusammenhang mit deren Wartung, Reparatur und Umbau in schweizerischen Werkstätten sowie mit dem anschliessenden Abflug ins Ausland ist steuerfrei. Flugpetrol, das zum Testen von Flugtriebwerken auf dem Prüfstand verwendet wird, wird steuerlich begünstigt; das EFD legt den Steuersatz fest.[^44]
+<sup>3bis</sup> Flugpetrol zum Betanken von ausländischen Luftfahrzeugen im Zusammenhang mit deren Wartung, Reparatur und Umbau in schweizerischen Werkstätten sowie mit dem anschliessenden Abflug ins Ausland ist steuerfrei. Flugpetrol, das zum Testen von Flugtriebwerken auf dem Prüfstand verwendet wird, wird steuerlich begünstigt; das EFD legt den Steuersatz fest.[^45]
 
 <sup>4</sup> Als Flüge nach dem Ausland gelten nur solche, bei denen das Luftfahrzeug auf der Abstellfläche des ausländischen Flugplatzes anhält.
 
-<sup>5</sup> Die Steuerbefreiung wird über eine Steueranmeldung im Sinne von Artikel 42 Absatz 2 oder im Verfahren der Rückerstattung gewährt.[^45]
+<sup>5</sup> Die Steuerbefreiung wird über eine Steueranmeldung im Sinne von Artikel 42 Absatz 2 oder im Verfahren der Rückerstattung gewährt.[^46]
 
 ###### Art. 34 Betriebsmittel
 
@@ -458,26 +458,26 @@ Treibstoffe, die auf Zollflugplätzen zur Versorgung anderer Luftfahrzeuge getan
 Treibstoffe, die als Betriebsmittel im Fahrzeugtank eingeführt werden, sind steuerfrei:
 
 - a. bei Luftfahrzeugen, sofern sie an Bord verbleiben;
-- b.[^46] bei anderen Fahrzeugen, sofern sie sich in fest eingebauten, mit dem Antriebsmotor in Verbindung stehenden Tanks befinden und unmittelbar mit demselben Fahrzeug verbraucht werden, bei inländischen schweren Motorwagen jedoch höchstens bis 400 l und sofern das Fahrzeug im Zusammenhang mit einem grenzüberschreitenden Transport im Ausland betankt worden ist.
+- b.[^47] bei anderen Fahrzeugen, sofern sie sich in fest eingebauten, mit dem Antriebsmotor in Verbindung stehenden Tanks befinden und unmittelbar mit demselben Fahrzeug verbraucht werden, bei inländischen schweren Motorwagen jedoch höchstens bis 400 l und sofern das Fahrzeug im Zusammenhang mit einem grenzüberschreitenden Transport im Ausland betankt worden ist.
 
 <sup>2</sup> Treibstoffe, die im Reservekanister (Bidon, Kanne) eines Fahrzeugs eingeführt werden, sind bis zu einer Höchstmenge von 25 l steuerfrei.
 
 ###### Art. 35 Pilot- und Demonstrationsanlagen
 
-<sup>1</sup> Treibstoffe, die aus Biomasse oder anderen erneuerbaren Energieträgern in Pilot- und Demonstrationsanlagen hergestellt werden, jedoch nicht unter Artikel 19*a* fallen, sind steuerfrei; sie dürfen einen sehr geringen Anteil an nicht erneuerbaren Energieträgern enthalten, sofern dies für die Herstellung des Treibstoffs unabdingbar ist.[^47]
+<sup>1</sup> Treibstoffe, die aus Biomasse oder anderen erneuerbaren Energieträgern in Pilot- und Demonstrationsanlagen hergestellt werden, jedoch nicht unter Artikel 19*a* fallen, sind steuerfrei; sie dürfen einen sehr geringen Anteil an nicht erneuerbaren Energieträgern enthalten, sofern dies für die Herstellung des Treibstoffs unabdingbar ist.[^48]
 
-<sup>2</sup> ...[^48]
+<sup>2</sup> ...[^49]
 
 <sup>3</sup>
 
-Als Pilot- und Demonstrationsanlagen gelten Anlagen, deren Betrieb der Energie- und Umweltpolitik des Bundes entspricht, in denen jährlich höchstens 5 Millionen Liter Dieselöläquivalent gewonnen werden und die:[^49]
+Als Pilot- und Demonstrationsanlagen gelten Anlagen, deren Betrieb der Energie- und Umweltpolitik des Bundes entspricht, in denen jährlich höchstens 5 Millionen Liter Dieselöläquivalent gewonnen werden und die:[^50]
 
 - a. der technischen Erprobung von Systemen dienen und die Erfassung neuer wissenschaftlicher oder technischer Daten ermöglichen; oder
 - b. der Markterprobung dienen und vor allem die wirtschaftliche Beurteilung einer allfälligen Markteinführung ermöglichen.
 
 <sup>4</sup> Das EFD entscheidet auf Gesuch hin über die Steuerbefreiung. Es widerruft sie, wenn die Voraussetzungen dafür nicht mehr bestehen.
 
-<sup>5</sup> Dienen mehrere Anlagen dem gleichen Zweck nach Absatz 3 Buchstabe a oder b und übersteigt die gesamte Produktionsmenge 20 Millionen Liter Dieselöläquivalent, so befreit das EFD die einzelnen Gesuchsteller anteilmässig von der Steuer.[^50]
+<sup>5</sup> Dienen mehrere Anlagen dem gleichen Zweck nach Absatz 3 Buchstabe a oder b und übersteigt die gesamte Produktionsmenge 20 Millionen Liter Dieselöläquivalent, so befreit das EFD die einzelnen Gesuchsteller anteilmässig von der Steuer.[^51]
 
 # 4. Kapitel: Steuererhebung
 
@@ -502,7 +502,7 @@ Die Steueranmeldung erfolgt:
 
 ###### Art. 38 Steueranmeldung bei der Wareneinfuhr
 
-<sup>1</sup> Bei der Wareneinfuhr erfolgt die Steueranmeldung auf der Zollanmeldung nach den Weisungen der Steuerbehörde.[^51]
+<sup>1</sup> Bei der Wareneinfuhr erfolgt die Steueranmeldung auf der Zollanmeldung nach den Weisungen der Steuerbehörde.[^52]
 
 <sup>2</sup> Dabei ist insbesondere anzugeben, ob die Ware provisorisch oder definitiv angemeldet wird.
 
@@ -527,7 +527,7 @@ Die Bewilligung zur periodischen Steueranmeldung erlischt:
 
 ###### Art. 41 Verfahren bei periodischer Steueranmeldung
 
-<sup>1</sup> Die steuerpflichtige Person muss die periodische Steueranmeldung bis zum 10. Tag des Monats abgeben, der auf den Tag folgt, an dem die Steuerforderung entsteht.[^52]
+<sup>1</sup> Die steuerpflichtige Person muss die periodische Steueranmeldung bis zum 10. Tag des Monats abgeben, der auf den Tag folgt, an dem die Steuerforderung entsteht.[^53]
 
 <sup>2</sup>
 
@@ -535,7 +535,7 @@ Die periodische Steueranmeldung ist in der vorgeschriebenen Form abzugeben und u
 
 - a. die provisorischen Steueranmeldungen;
 - b. jedes zugelassene Lager; und
-- c.[^53] die Pflichtlager ausserhalb von zugelassenen Lagern.
+- c.[^54] die Pflichtlager ausserhalb von zugelassenen Lagern.
 
 <sup>3</sup> Ändern die Steuersätze, so müssen vor und nach der Änderung getrennte Steueranmeldungen abgegeben werden.
 
@@ -551,11 +551,11 @@ Die periodische Steueranmeldung ist in der vorgeschriebenen Form abzugeben und u
 
 <sup>1</sup> Für die Steuerbemessung sind Art, Menge und Beschaffenheit der Ware im Zeitpunkt massgebend, in dem die Steuerforderung entsteht.
 
-<sup>2</sup> Für Waren in einem zugelassenen Lager ist dies der Zeitpunkt, in dem sie beim Durchlauf durch die Messeinrichtung erfasst werden.[^54]
+<sup>2</sup> Für Waren in einem zugelassenen Lager ist dies der Zeitpunkt, in dem sie beim Durchlauf durch die Messeinrichtung erfasst werden.[^55]
 
 ###### Art. 44 Steuerveranlagung
 
-<sup>1</sup> Wird die Steuer bei der Wareneinfuhr definitiv von der Zollstelle veranlagt, so erfolgen die Veranlagung und die Zahlung nach der Zollgesetzgebung.[^55]
+<sup>1</sup> Wird die Steuer bei der Wareneinfuhr definitiv von der Zollstelle veranlagt, so erfolgen die Veranlagung und die Zahlung nach der Zollgesetzgebung.[^56]
 
 <sup>2</sup> Bei periodischer Steueranmeldung muss die steuerpflichtige Person die Steuer unaufgefordert veranlagen und nach Artikel 22 Absatz 2 des Gesetzes zahlen.
 
@@ -573,11 +573,11 @@ Die periodische Steueranmeldung ist in der vorgeschriebenen Form abzugeben und u
 
 <sup>4</sup> Die Steuerbehörde entscheidet über den Steuererlass.
 
-## 3. Abschnitt:[^56] Treibstoffgemische
+## 3. Abschnitt:[^57] Treibstoffgemische
 
 ###### Art. 45a Vorschuss für Treibstoffgemische
 
-<sup>1</sup> Die Steuererleichterung auf dem biogenen Anteil an Gemischen aus Treibstoffen mit Steuererleichterung und anderen Treibstoffen wird anteilsmässig gewährt, sofern die ökologischen und sozialen Anforderungen erfüllt sind.[^57]
+<sup>1</sup> Die Steuererleichterung auf dem biogenen Anteil an Gemischen aus Treibstoffen mit Steuererleichterung und anderen Treibstoffen wird anteilsmässig gewährt, sofern die ökologischen und sozialen Anforderungen erfüllt sind.[^58]
 
 <sup>2</sup>
 
@@ -593,7 +593,7 @@ Sie wird in Form eines Vorschusses gewährt für Waren, die:
 Für Waren nach Artikel 45*a* Absatz 2 Buchstabe a muss der Importeur, der auf der Einfuhrzollanmeldung aufgeführt ist, den Vorschuss beantragen:
 
 - a. mit der periodischen Steueranmeldung;
-- b.[^58] ...
+- b.[^59] ...
 - c. auf eine andere von der Steuerbehörde zugelassene Weise.
 
 <sup>2</sup> Für Waren nach Artikel 45*a* Absatz 2 Buchstabe b muss der zugelassene Lagerinhaber den Vorschuss mit der periodischen Steueranmeldung beantragen.
@@ -610,13 +610,13 @@ Die Steuerbehörde fordert den gewährten Vorschuss zurück:
   - 1. die aus einem zugelassenen Lager oder einem Pflichtlager ausserhalb zugelassener Lager in den steuerrechtlich freien Verkehr übergeführt wurden, oder
   - 2. für die die Steuerbefreiung in Form einer Rückerstattung gewährt wurde.
 
-<sup>2</sup> Der Vorschuss wird für den effektiven Gehalt an biogenen Treibstoffen zurückgefordert. Kann die steuerpflichtige Person den effektiven Gehalt an biogenen Treibstoffen nicht nachweisen, so wird der Vorschuss für die Menge an biogenem Treibstoff zurückgefordert, die je Ware maximal beigemischt werden darf.[^59]
+<sup>2</sup> Der Vorschuss wird für den effektiven Gehalt an biogenen Treibstoffen zurückgefordert. Kann die steuerpflichtige Person den effektiven Gehalt an biogenen Treibstoffen nicht nachweisen, so wird der Vorschuss für die Menge an biogenem Treibstoff zurückgefordert, die je Ware maximal beigemischt werden darf.[^60]
 
-###### Art. 45d[^60] Toleranzwert
+###### Art. 45d[^61] Toleranzwert
 
 Treibstoffanteile nach Artikel 20*a* Absatz 2 MinöStG müssen nicht separat angemeldet werden, wenn sie bei der Manipulation nicht vermeidbar sind und 0,5 Volumenprozente des Gemischs nicht übersteigen.
 
-## 4. Abschnitt:[^61] Besondere Bestimmungen für Biogas, Biowasserstoff und <br>synthetisches Gas als Treibstoff bei Einspeisung ins Erdgasnetz oder bei Direktabgabe an einer Tankstelle
+## 4. Abschnitt:[^62] Besondere Bestimmungen für Biogas, Biowasserstoff und <br>synthetisches Gas als Treibstoff bei Einspeisung ins Erdgasnetz oder bei Direktabgabe an einer Tankstelle
 
 ###### Art. 45e
 
@@ -624,7 +624,7 @@ Treibstoffanteile nach Artikel 20*a* Absatz 2 MinöStG müssen nicht separat ang
 
 Biogas, Biowasserstoff und synthetisches Gas müssen bei der von der Gasbranche eingesetzten Clearingstelle angemeldet werden, wenn sie:
 
-- a. den Bestimmungen der Richtlinie des Schweizerischen Vereins des Gas- und Wasserfaches vom März 2016[^62] für die Einspeisung von erneuerbaren Gasen (Richtlinie G13) entsprechen und über eine feste Verbindung ins Erdgasnetz eingespeist und gemessen werden; oder
+- a. den Bestimmungen der Richtlinie des Schweizerischen Vereins des Gas- und Wasserfaches vom März 2016[^63] für die Einspeisung von erneuerbaren Gasen (Richtlinie G13) entsprechen und über eine feste Verbindung ins Erdgasnetz eingespeist und gemessen werden; oder
 - b. zu Treibstoffqualität aufbereitet und direkt an einer Tankstelle abgegeben werden.
 
 <sup>2</sup>
@@ -649,17 +649,17 @@ Herstellungsbetriebe, die Biogas, Biowasserstoff oder synthetisches Gas herstell
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 46 Aufbewahrungs- und Nachweispflicht[^63]
+###### Art. 46 Aufbewahrungs- und Nachweispflicht[^64]
 
 <sup>1</sup> Die begünstigte Person muss alle für die Steuerbegünstigung wesentlichen Unterlagen während fünf Jahren aufbewahren und der Steuerbehörde auf Verlangen vorlegen.
 
-<sup>2</sup> Kann die begünstigte Person nicht in der vorgeschriebenen Art nachweisen, welche Treibstoffmengen sie für steuerbegünstigte Zwecke verwendet hat, so hat sie keinen Anspruch auf Rückerstattung.[^64]
+<sup>2</sup> Kann die begünstigte Person nicht in der vorgeschriebenen Art nachweisen, welche Treibstoffmengen sie für steuerbegünstigte Zwecke verwendet hat, so hat sie keinen Anspruch auf Rückerstattung.[^65]
 
 ###### Art. 47 Geringfügige Beträge
 
 Rückerstattungsbeträge von weniger als 100 Franken werden nicht ausbezahlt.
 
-###### Art. 48[^65] Verwirkung von Rückerstattungsansprüchen
+###### Art. 48[^66] Verwirkung von Rückerstattungsansprüchen
 
 <sup>1</sup> Steuerrückerstattungen nach Artikel 18 Absätze 1<sup>bis</sup>, 1<sup>ter</sup>, 2 und 3 MinöStG werden auf Gesuch hin gewährt.
 
@@ -667,7 +667,7 @@ Rückerstattungsbeträge von weniger als 100 Franken werden nicht ausbezahlt.
 
 <sup>3</sup> Im Einzelfall kann die Steuerbehörde die Steuerrückerstattung auch für früher verbrauchte Waren vorsehen, wenn der Gesuchsteller oder die Gesuchstellerin die Frist unverschuldet nicht eingehalten hat oder wenn die Bezahlung der Steuer für den Gesuchsteller oder die Gesuchstellerin eine unzumutbare Härte bedeuten würde.
 
-###### Art. 48a[^66]
+###### Art. 48a[^67]
 
 ## 2. Abschnitt: Steuerrückerstattung an die konzessionierten <br>Transportunternehmungen
 
@@ -675,9 +675,9 @@ Rückerstattungsbeträge von weniger als 100 Franken werden nicht ausbezahlt.
 
 <sup>1</sup> Die Steuer wird den konzessionierten Transportunternehmungen rückerstattet; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem normalen und dem ermässigten Steuersatz sowie aufgrund der verbrauchten Mengen berechnet.
 
-<sup>2</sup> Das EFD bestimmt, für welche Fahrten die Rückerstattung gewährt wird, und legt die ermässigten Steuersätze fest. Es bestimmt auch die Fahrzeuge, für die aus ökologischen Gründen nur eine reduzierte Rückerstattung ausgerichtet wird.[^67]
+<sup>2</sup> Das EFD bestimmt, für welche Fahrten die Rückerstattung gewährt wird, und legt die ermässigten Steuersätze fest. Es bestimmt auch die Fahrzeuge, für die aus ökologischen Gründen nur eine reduzierte Rückerstattung ausgerichtet wird.[^68]
 
-###### Art. 50[^68] Materielle Voraussetzungen
+###### Art. 50[^69] Materielle Voraussetzungen
 
 <sup>1</sup> Die begünstigte Person muss nachweisen, welche Treibstoffmengen sie für steuerbegünstigte Zwecke verwendet hat; sie muss zu diesem Zweck Verbrauchskontrollen führen.
 
@@ -691,7 +691,7 @@ Die Verbrauchskontrollen müssen die pro Fahrzeug verbrauchte Treibstoffart und 
 
 ###### Art. 51 Formelle Voraussetzungen
 
-<sup>1</sup> Die Gesuche um Rückerstattung sind der Steuerbehörde in der von ihr zugelassenen Form einzureichen.[^69]
+<sup>1</sup> Die Gesuche um Rückerstattung sind der Steuerbehörde in der von ihr zugelassenen Form einzureichen.[^70]
 
 <sup>2</sup> Sie können den Verbrauch von einem Monat bis zu zwölf Monaten umfassen.
 
@@ -699,7 +699,7 @@ Die Verbrauchskontrollen müssen die pro Fahrzeug verbrauchte Treibstoffart und 
 
 ###### Art. 52 Anlagen
 
-Die Bestimmungen dieses Abschnitts sind nur anwendbar, wenn die Anlagen für den Treibstoffumschlag und für die Wiedergewinnung von flüssigen Treibstoffen aus gasförmigen Kohlenwasserstoffen aus dem Treibstoffumschlag der Luftreinhalte-Verordnung vom 16. Dezember 1985[^70] entsprechen.
+Die Bestimmungen dieses Abschnitts sind nur anwendbar, wenn die Anlagen für den Treibstoffumschlag und für die Wiedergewinnung von flüssigen Treibstoffen aus gasförmigen Kohlenwasserstoffen aus dem Treibstoffumschlag der Luftreinhalte-Verordnung vom 16. Dezember 1985[^71] entsprechen.
 
 ###### Art. 53 Voraussetzungen für die Rückerstattung
 
@@ -732,7 +732,7 @@ Der zugelassene Lagerinhaber muss über die Betriebszeiten der Rückgewinnungsan
 
 Der zugelassene Lagerinhaber muss die Rückerstattung nach Artikel 18 Absatz 1 Buchstabe b des Gesetzes schriftlich bei der Steuerbehörde beantragen. Dem Antrag sind die Beweismittel beizulegen, insbesondere über die Auslagerung, die Versteuerung und die Wiedereinlagerung der Ware im zugelassenen Lager.
 
-## 4a. Abschnitt:[^71] Steuerrückerstattung für Pistenfahrzeuge
+## 4a. Abschnitt:[^72] Steuerrückerstattung für Pistenfahrzeuge
 
 ###### Art. 57a Art und Umfang
 
@@ -742,7 +742,7 @@ Der Steueranteil nach Artikel 18 Absatz 1<sup>ter</sup> MinöStG wird den Betrei
 
 Als Pistenfahrzeuge gelten mit Schneeraupen ausgestattete Fahrzeuge, die für die Präparierung und die Sicherung von Ski- und Snowboardpisten, Snowparks, Langlaufloipen, Schlittelbahnen und Winterwanderwegen geeignet sind; als Pistenfahrzeuge gelten auch Motorschlitten und mit Schneeraupen ausgestattete Quads.
 
-###### Art. 57c[^72] Materielle Voraussetzungen
+###### Art. 57c[^73] Materielle Voraussetzungen
 
 <sup>1</sup> Die begünstigte Person muss nachweisen, welche Treibstoffmengen sie für den Betrieb der für einen Verwendungszweck nach Artikel 57*b* eingesetzten Pistenfahrzeuge verwendet hat; sie muss zu diesem Zweck Verbrauchskontrollen führen.
 
@@ -756,7 +756,7 @@ Die Verbrauchskontrollen müssen die pro Pistenfahrzeug verbrauchte Treibstoffar
 
 ###### Art. 57d Formelle Voraussetzungen
 
-<sup>1</sup> Die Gesuche um Rückerstattung sind der Steuerbehörde in der von ihr zugelassenen Form einzureichen.[^73]
+<sup>1</sup> Die Gesuche um Rückerstattung sind der Steuerbehörde in der von ihr zugelassenen Form einzureichen.[^74]
 
 <sup>2</sup> Sie können den Verbrauch von einem Monat bis zu zwölf Monaten umfassen.
 
@@ -764,9 +764,9 @@ Die Verbrauchskontrollen müssen die pro Pistenfahrzeug verbrauchte Treibstoffar
 
 ###### Art. 58 Art und Umfang
 
-<sup>1</sup> Rückerstattet wird die Steuer auf der Treibstoffmenge, die unter durchschnittlichen Bedingungen je Flächeneinheit und Kulturart normalerweise verbraucht wird (Normverbrauch).[^74]
+<sup>1</sup> Rückerstattet wird die Steuer auf der Treibstoffmenge, die unter durchschnittlichen Bedingungen je Flächeneinheit und Kulturart normalerweise verbraucht wird (Normverbrauch).[^75]
 
-<sup>2</sup> Die Steuer wird den Bewirtschaftern landwirtschaftlicher Betriebe mit Ausnahme von Alpkorporationen und Sömmerungsbetrieben rückerstattet; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem normalen und dem ermässigten Steuersatz sowie aufgrund des Normverbrauchs berechnet.[^75]
+<sup>2</sup> Die Steuer wird den Bewirtschaftern landwirtschaftlicher Betriebe mit Ausnahme von Alpkorporationen und Sömmerungsbetrieben rückerstattet; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem normalen und dem ermässigten Steuersatz sowie aufgrund des Normverbrauchs berechnet.[^76]
 
 <sup>3</sup>
 
@@ -778,15 +778,15 @@ Das EFD legt die Normen fest; es berücksichtigt dabei folgende Bewirtschaftungs
 - d. Fuhren zwischen Hof und Feld;
 - e. Holztransporte aus dem Wald bis zu einer Strasse, die mit Lastwagen für den Abtransport befahrbar ist.
 
-<sup>4</sup> Das EFD legt die ermässigten Steuersätze fest.[^76]
+<sup>4</sup> Das EFD legt die ermässigten Steuersätze fest.[^77]
 
 ###### Art. 59 Rückerstattungsverfahren
 
-<sup>1</sup> Die Rückerstattungsanträge sind der Steuerbehörde auf amtlichem Formular einzureichen.[^77]
+<sup>1</sup> Die Rückerstattungsanträge sind der Steuerbehörde auf amtlichem Formular einzureichen.[^78]
 
 <sup>2</sup> Sie umfassen das vorangegangene Kalenderjahr.
 
-###### Art. 60[^78]
+###### Art. 60[^79]
 
 ## 6. Abschnitt: Steuerrückerstattung an die Forstwirtschaft
 
@@ -809,11 +809,11 @@ Das EFD legt die Normen fest; es berücksichtigt dabei folgende Bewirtschaftungs
 
 ###### Art. 62 Rückerstattungsverfahren
 
-<sup>1</sup> Die Gesuche um Rückerstattung[^79] sind der Steuerbehörde auf amtlichem Formular einzureichen.
+<sup>1</sup> Die Gesuche um Rückerstattung[^80] sind der Steuerbehörde auf amtlichem Formular einzureichen.
 
 <sup>2</sup> Sie umfassen das vorangegangene Kalender- oder Forstjahr; massgebend sind die Betriebsverhältnisse am letzten Tag des sechsten Monats.
 
-## 6a. Abschnitt:[^80] Steuerrückerstattung an den Naturwerkstein-Abbau
+## 6a. Abschnitt:[^81] Steuerrückerstattung an den Naturwerkstein-Abbau
 
 ###### Art. 62a Art und Umfang
 
@@ -821,7 +821,7 @@ Das EFD legt die Normen fest; es berücksichtigt dabei folgende Bewirtschaftungs
 
 <sup>2</sup> Das EFD bestimmt, für welche Arbeiten und für welche Fahrzeuge und Maschinen die Rückerstattung gewährt wird, und legt die ermässigten Steuersätze fest.
 
-###### Art. 62b[^81] Materielle Voraussetzungen
+###### Art. 62b[^82] Materielle Voraussetzungen
 
 <sup>1</sup> Die begünstigte Person muss nachweisen, welche Treibstoffmengen sie für steuerbegünstigte Zwecke verwendet hat; sie muss zu diesem Zweck Verbrauchskontrollen führen.
 
@@ -835,7 +835,7 @@ Die Verbrauchskontrollen müssen die pro Fahrzeug und pro Maschine verbrauchte T
 
 ###### Art. 62c Formelle Voraussetzungen
 
-<sup><sup>1</sup></sup> <sup></sup>Die Gesuche um Rückerstattung sind der Steuerbehörde in der von ihr zugelassenen Form einzureichen.[^82]
+<sup><sup>1</sup></sup> <sup></sup>Die Gesuche um Rückerstattung sind der Steuerbehörde in der von ihr zugelassenen Form einzureichen.[^83]
 
 <sup>2</sup> Sie können den Verbrauch von einem Monat bis zwölf Monaten umfassen.
 
@@ -843,19 +843,19 @@ Die Verbrauchskontrollen müssen die pro Fahrzeug und pro Maschine verbrauchte T
 
 ###### Art. 63 Art und Umfang
 
-<sup>1</sup> Die Steuer wird den Inhaberinnen und Inhabern eines kantonalen Gewerbefischerpatentes rückerstattet; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem normalen und dem ermässigten Steuersatz sowie der verbrauchten Menge berechnet.[^83]
+<sup>1</sup> Die Steuer wird den Inhaberinnen und Inhabern eines kantonalen Gewerbefischerpatentes rückerstattet; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem normalen und dem ermässigten Steuersatz sowie der verbrauchten Menge berechnet.[^84]
 
-<sup>1bis</sup> Rückerstattet wird die Steuer auf der Treibstoffmenge, die für den Betrieb von Fischerbooten verbraucht wird.[^84]
+<sup>1bis</sup> Rückerstattet wird die Steuer auf der Treibstoffmenge, die für den Betrieb von Fischerbooten verbraucht wird.[^85]
 
 <sup>2</sup> Das EFD legt die ermässigten Steuersätze fest.
 
-###### Art. 64[^85] Materielle Voraussetzungen
+###### Art. 64[^86] Materielle Voraussetzungen
 
 <sup>1</sup> Die begünstigte Person muss nachweisen, welche Treibstoffmengen sie für den Betrieb des Fischerbootes verwendet hat; sie muss zu diesem Zweck Verbrauchskontrollen führen.
 
 <sup>2</sup> Die Verbrauchskontrollen müssen die pro Fischerboot verbrauchte Treibstoffart und Treibstoffmenge ausweisen. Sie müssen mindestens die für die Identifikation des Bootes erforderlichen Angaben, namentlich die Schalennummer oder die Seriennummer, enthalten.
 
-###### Art. 65[^86] Formelle Voraussetzungen
+###### Art. 65[^87] Formelle Voraussetzungen
 
 <sup>1</sup> Die Gesuche um Rückerstattung sind der Steuerbehörde in der von ihr zugelassenen Form einzureichen.
 
@@ -863,13 +863,13 @@ Die Verbrauchskontrollen müssen die pro Fahrzeug und pro Maschine verbrauchte T
 
 ## 8. Abschnitt: Andere Steuerrückerstattungen
 
-###### Art. 66[^87] Art und Umfang
+###### Art. 66[^88] Art und Umfang
 
 <sup>1</sup> Die Steuer wird der Person rückerstattet, die Treibstoff verbraucht, für den das EFD nach Artikel 18 Absatz 3 des Gesetzes oder nach Artikel 22 Absatz 2 dieser Verordnung die Rückerstattung zu anderen Zwecken als jenen nach dem 5. Kapitel 5.–7. Abschnitt vorsieht; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem normalen und dem ermässigten Steuersatz sowie der verbrauchten Menge berechnet.
 
 <sup>2</sup> Das EFD bestimmt, für welche Zwecke und für welche Maschinen und Anlagen die Rückerstattung gewährt wird, und legt die ermässigten Steuersätze fest.
 
-###### Art. 66a[^88] Materielle Voraussetzungen
+###### Art. 66a[^89] Materielle Voraussetzungen
 
 <sup>1</sup> Die begünstigte Person muss nachweisen, welche Treibstoffmengen sie für steuerbegünstigte Zwecke verwendet hat; sie muss zu diesem Zweck Verbrauchskontrollen führen.
 
@@ -881,7 +881,7 @@ Die Verbrauchskontrollen müssen die pro Maschine oder Anlage verbrauchte Treibs
 - b. die Anzahl der aufgewendeten Betriebsstunden, getrennt nach steuerbegünstigten und nicht steuerbegünstigten Zwecken;
 - c. die für die Identifikation der Maschine oder Anlage erforderlichen Angaben, namentlich die Seriennummer.
 
-###### Art. 66b[^89] Formelle Voraussetzungen
+###### Art. 66b[^90] Formelle Voraussetzungen
 
 <sup>1</sup> Die Gesuche um Rückerstattung sind der Steuerbehörde in der von ihr zugelassenen Form einzureichen.
 
@@ -1063,7 +1063,7 @@ Die zugelassenen Lagerinhaber müssen für alle Waren Aufzeichnungen führen üb
 Die Aufzeichnungen müssen folgende Angaben enthalten:
 
 - a. für jeden Vorgang das Datum, die Menge und die Warenart;
-- b.[^90] für die Beförderung unversteuerter Waren: die Nummer des Begleitscheins, die Herkunft bzw. die Bestimmung, bei direkter Einfuhr unter Zollüberwachung (Art. 104) die Nummer der Zollveranlagung;
+- b.[^91] für die Beförderung unversteuerter Waren: die Nummer des Begleitscheins, die Herkunft bzw. die Bestimmung, bei direkter Einfuhr unter Zollüberwachung (Art. 104) die Nummer der Zollveranlagung;
 - c. die Abschlussbuchung.
 
 <sup>3</sup>
@@ -1091,14 +1091,14 @@ Die Warenbuchhaltung muss:
 
 ###### Art. 82 Meldungen
 
-<sup>1</sup> Die zugelassenen Lagerinhaber müssen die monatlichen Ergebnisse der Warenbuchhaltung bis zum 10. Tag des Folgemonats, nach den Weisungen der Steuerbehörde, melden.[^91]
+<sup>1</sup> Die zugelassenen Lagerinhaber müssen die monatlichen Ergebnisse der Warenbuchhaltung bis zum 10. Tag des Folgemonats, nach den Weisungen der Steuerbehörde, melden.[^92]
 
 <sup>2</sup>
 
 Die Meldungen müssen:
 
 - a. mit EDV erstellt und übermittelt werden;
-- b. alle Angaben enthalten, die für die Überprüfung der Steuerveranlagung und für die Steueraufsicht benötigt werden, insbesondere für die Überwachung des Verkehrs mit unversteuerten Waren und für den Vollzug von Massnahmen der wirtschaftlichen Landesversorgung (Art. 7 der V vom 6. Juli 1983[^92] über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen), sowie zur Erstellung der Statistiken dienen;
+- b. alle Angaben enthalten, die für die Überprüfung der Steuerveranlagung und für die Steueraufsicht benötigt werden, insbesondere für die Überwachung des Verkehrs mit unversteuerten Waren und für den Vollzug von Massnahmen der wirtschaftlichen Landesversorgung (Art. 7 der V vom 6. Juli 1983[^93] über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen), sowie zur Erstellung der Statistiken dienen;
 - c. die Angaben über den vorangegangenen Kalendermonat umfassen.
 
 <sup>3</sup> Die Steuerbehörde kann in begründeten Fällen gestatten, dass die Meldungen ohne EDV erstellt und übermittelt werden.
@@ -1107,9 +1107,9 @@ Die Meldungen müssen:
 
 Lagerfirmen, die im Auftrag und unter der Verantwortung von zugelassenen Lagerinhabern die Aufgaben nach diesem Abschnitt wahrnehmen, müssen die Warenbuchhaltungen und Meldungen für jeden zugelassenen Lagerinhaber getrennt erstellen.
 
-## 6. Abschnitt: Pflichtlager ausserhalb von zugelassenen Lagern[^93]
+## 6. Abschnitt: Pflichtlager ausserhalb von zugelassenen Lagern[^94]
 
-###### Art. 84[^94] Grundsatz
+###### Art. 84[^95] Grundsatz
 
 Unversteuerte Pflichtlagerbestände von Treibstoffen, von gefärbtem und gekennzeichnetem Heizöl extraleicht sowie von anderen Brennstoffen können unter Aufsicht der Carbura ausserhalb von zugelassenen Lagern gelagert werden.
 
@@ -1123,9 +1123,9 @@ Unversteuerte Pflichtlagerbestände von Treibstoffen, von gefärbtem und gekennz
 
 Die Steuerbehörde erlässt, nach Anhören der Carbura, Weisungen über den Vollzug der Mineralölsteuergesetzgebung in Pflichtlagern. Sie regelt insbesondere die administrativen Verfahren und die technischen Anforderungen an die Lagereinrichtungen.
 
-###### Art. 87[^95]
+###### Art. 87[^96]
 
-###### Art. 88[^96] Ausfuhrverbot
+###### Art. 88[^97] Ausfuhrverbot
 
 Unversteuerte Waren, die ausserhalb von zugelassenen Lagern auf Pflichtlager eingelagert worden sind, dürfen nicht ausgeführt werden.
 
@@ -1146,9 +1146,9 @@ Unversteuerte Waren, die ausserhalb von zugelassenen Lagern auf Pflichtlager ein
 Heizöl extraleicht muss je 1000 Liter bei 15 °C, gleichmässig verteilt, mindestens enthalten:
 
 - a. 4,2 g N-Ethyl-1-4(4-phenylazophenylazo)naphtyl-2-amin, oder 5,5 g N-(2-Ethylhexyl)-1-[[2-methyl-4-[(2- methylphenyl)azo]phenyl]azo]naphthyl-2-amin, oder 6,3 gN-(Tridecyl)-1-[[2-methyl-4-[(2-methylphenyl)azo]phenyl]azo]naphthyl-2-amin, oder ein in der Farbwirkung äquivalentes Gemisch aus diesen Farbstoffen; und
-- b.[^97] 6,0 g N-Ethyl-N-[2-(1-isobutoxyethoxy)ethyl]-4-(phenylazo)anilin.
+- b.[^98] 6,0 g N-Ethyl-N-[2-(1-isobutoxyethoxy)ethyl]-4-(phenylazo)anilin.
 
-<sup>2</sup> Die Mengen nach Absatz 1 dürfen um höchstens 50 Prozent überschritten werden.[^98]
+<sup>2</sup> Die Mengen nach Absatz 1 dürfen um höchstens 50 Prozent überschritten werden.[^99]
 
 ###### Art. 91 Vermischungen bei der Abgabe aus Transportmitteln
 
@@ -1156,9 +1156,9 @@ Heizöl extraleicht muss je 1000 Liter bei 15 °C, gleichmässig verteilt, minde
 
 <sup>2</sup> Vermischungen mit Mengen, die in Rohrleitungen, Armaturen und im Abgabeschlauch oder in einzelnen dieser Teile verblieben sind, werden bei der Abgabe toleriert, sofern daraus kein Steuervorteil entsteht.
 
-<sup>3</sup> Befindet sich in Rohrleitungen und Armaturen sowie im Abgabeschlauch oder in einzelnen dieser Teile Heizöl extraleicht, so sind die betreffenden Teile zu spülen.[^99]
+<sup>3</sup> Befindet sich in Rohrleitungen und Armaturen sowie im Abgabeschlauch oder in einzelnen dieser Teile Heizöl extraleicht, so sind die betreffenden Teile zu spülen.[^100]
 
-<sup>4</sup> Erfolgt die Spülung mit versteuertem Treibstoff, so kann die Steuer rückerstattet werden; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem Steuersatz für Treibstoffe und demjenigen für andere Zwecke sowie aufgrund der nachweislich verbrauchten Menge berechnet. Das Verfahren richtet sich nach Artikel 66*b*.[^100]
+<sup>4</sup> Erfolgt die Spülung mit versteuertem Treibstoff, so kann die Steuer rückerstattet werden; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem Steuersatz für Treibstoffe und demjenigen für andere Zwecke sowie aufgrund der nachweislich verbrauchten Menge berechnet. Das Verfahren richtet sich nach Artikel 66*b*.[^101]
 
 ###### Art. 92 Vermischungen in zugelassenen Lagern
 
@@ -1297,10 +1297,10 @@ Bei Störungen nach Absatz 1 Buchstabe e kann die Steuerbehörde:
 
 Als Begleitschein ist das amtliche Formular der Steuerbehörde zu verwenden. Darauf sind anzugeben:
 
-- a.[^101] Versender, Empfänger, Bestimmungslager oder -zollstelle, Versanddatum, fortlaufende Nummer;
+- a.[^102] Versender, Empfänger, Bestimmungslager oder -zollstelle, Versanddatum, fortlaufende Nummer;
 - b. Transportmittel, Warenart nach Mineralölsteuertarif, Menge (in Liter bei 15 °C für Waren mit volumenbezogener, in Kilogramm für Waren mit massebezogener Bemessungsgrundlage);
 - c. Ort, Datum und Unterschrift;
-- d.[^102] ...
+- d.[^103] ...
 
 <sup>4</sup> Die Steuerbehörde kann anstelle des amtlichen Formulars Handelsdokumente zulassen, sofern sie die notwendigen Angaben enthalten, und Zolldokumente vorschreiben.
 
@@ -1310,17 +1310,17 @@ Als Begleitschein ist das amtliche Formular der Steuerbehörde zu verwenden. Dar
 
 Das Verfahren für die Beförderung unversteuerter Waren beginnt:
 
-- a.[^103] für eingeführte Waren im Zeitpunkt, in dem die Zollstelle den Begleitschein annimmt;
+- a.[^104] für eingeführte Waren im Zeitpunkt, in dem die Zollstelle den Begleitschein annimmt;
 - b. für andere Waren im Zeitpunkt, in dem die Ware das zugelassene Lager verlässt und der Begleitschein vollständig ausgefüllt und unterzeichnet ist.
 
 <sup>2</sup>
 
 Das Verfahren endet:
 
-- a.[^104] für Waren, die ausgeführt werden, im Zeitpunkt, in dem die Zollstelle die Ausfuhr auf dem Begleitschein bestätigt;
+- a.[^105] für Waren, die ausgeführt werden, im Zeitpunkt, in dem die Zollstelle die Ausfuhr auf dem Begleitschein bestätigt;
 - b. für andere Waren im Zeitpunkt, in dem die Ware im zugelassenen Lager eintrifft, deren Eingang auf dem Begleitschein bestätigt und die ganze Menge in der Warenbuchhaltung ordnungsgemäss verbucht wird.
 
-<sup>3</sup> Die Einlagerung von Treibstoffen, Heizöl extraleicht und anderen Brennstoffen in einem Pflichtlager ausserhalb von zugelassenen Lagern muss von der Carbura auf dem Begleitschein bestätigt werden.[^105]
+<sup>3</sup> Die Einlagerung von Treibstoffen, Heizöl extraleicht und anderen Brennstoffen in einem Pflichtlager ausserhalb von zugelassenen Lagern muss von der Carbura auf dem Begleitschein bestätigt werden.[^106]
 
 ###### Art. 103 Fristen
 
@@ -1328,7 +1328,7 @@ Das Verfahren endet:
 
 <sup>2</sup> Die Steuerbehörde kann für besondere Fälle andere Fristen festlegen.
 
-###### Art. 104[^106] Direkte Einfuhr in zugelassene Lager
+###### Art. 104[^107] Direkte Einfuhr in zugelassene Lager
 
 Eingeführte Waren, die unter Zollüberwachung in ein zugelassenes Lager befördert werden, sind bei der Einlagerung nach den Angaben in der Zollanmeldung in der Warenbuchhaltung zu verbuchen.
 
@@ -1353,11 +1353,11 @@ Das Verfahren nach Absatz 1:
 
 <sup>3</sup> Das Verfahren für die Beförderung muss spätestens nach drei Monaten abgeschlossen sein.
 
-# 8a. Kapitel:[^107] Vergütungszins
+# 8a. Kapitel:[^108] Vergütungszins
 
 ###### Art. 106a
 
-<sup>1</sup> Zu Unrecht erhobene oder zu Unrecht nicht zurückerstattete Beträge werden von der Zollverwaltung vom Zeitpunkt der Zahlung an verzinst.
+<sup>1</sup> Zu Unrecht erhobene oder zu Unrecht nicht zurückerstattete Beträge werden vom Bundesamt für Zoll und Grenzsicherheit vom Zeitpunkt der Zahlung an verzinst.
 
 <sup>2</sup> Das EFD legt die Zinssätze fest und regelt, bis zu welchem Betrag kein Vergütungszins ausgerichtet wird.
 
@@ -1365,7 +1365,7 @@ Das Verfahren nach Absatz 1:
 
 ## 1. Abschnitt: ...
 
-###### Art. 107–111[^108]
+###### Art. 107–111[^109]
 
 ## 2. Abschnitt: Inkrafttreten
 
@@ -1373,17 +1373,17 @@ Das Verfahren nach Absatz 1:
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 3. Juli 2002[^109]
+# Übergangsbestimmung zur Änderung vom 3. Juli 2002[^110]
 
 <sup>1</sup> Für Heizöl extraleicht, das sich am 1. August 2002 bereits in zugelassenen Lagern befindet, gilt die Änderung von Artikel 90 Absatz 1 Buchstabe b nicht.
 
 <sup>2</sup> Farb- und Kennzeichnungsstoffe, die am 1. August 2002 bereits in zugelassenen Lagern vorhanden sind, können weiterhin für die Färbung und Kennzeichnung verwendet werden.
 
-# Übergangsbestimmung zur Änderung vom 4. Mai 2016[^110]
+# Übergangsbestimmung zur Änderung vom 4. Mai 2016[^111]
 
 Steuererleichterungen, die vor Inkrafttreten der Änderung vom 4. Mai 2016 für Treibstoffe aus erneuerbaren Rohstoffen gewährt wurden, gelten bis zum Ablauf ihrer Geltungsdauer.
 
-# Übergangsbestimmung zur Änderung vom 1. Juli 2020[^111]
+# Übergangsbestimmung zur Änderung vom 1. Juli 2020[^112]
 
 Steuererleichterungen für biogene Treibstoffe, deren Geltungsdauer am 30. Juni 2020 noch nicht abgelaufen ist, gelten bis zum 31. Dezember 2023.
 
@@ -1393,10 +1393,10 @@ Anhang 1
 
 1. Es werden aufgehoben:
 
-- a. die Verordnung vom 20. Dezember 1972[^112] über die Zollbehandlung von verarbeitetem Erdöl (Raffineriezollordnung);
-- b. die Verordnung vom 9. August 1972[^113] über die Gewichtsansätze und die Rückerstattung des Zollzuschlages auf Treibstoffen.
+- a. die Verordnung vom 20. Dezember 1972[^113] über die Zollbehandlung von verarbeitetem Erdöl (Raffineriezollordnung);
+- b. die Verordnung vom 9. August 1972[^114] über die Gewichtsansätze und die Rückerstattung des Zollzuschlages auf Treibstoffen.
 
-2.–6. ...[^114]
+2.–6. ...[^115]
 
 Anhang 2
 
@@ -1445,104 +1445,105 @@ Anhang 2
 [^11]: Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4565).
 [^12]: SR 220
 [^13]: SR 631.035
-[^14]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^15]: Fassung der Nummer gemäss Anhang Ziff. 13 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
-[^16]: Eingefügt durch Ziff. I der V vom 30. Jan. 2008 (AS 2008 583). Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
-[^17]: SR 0.822.713.9
-[^18]: SR 0.822.719.7
-[^19]: SR 0.822.719.9
-[^20]: SR 0.822.720.0
-[^21]: SR 0.822.720.5
-[^22]: SR 0.822.721.1
-[^23]: SR 0.822.723.8
-[^24]: SR 0.822.728.2
-[^25]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
-[^26]: Ausdruck gemäss Ziff. I der V vom 30. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 583). Die Anpassung wurde im ganzen Text vorgenommen.
-[^27]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
-[^28]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
-[^29]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
-[^30]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^31]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^32]: SR 192.12
-[^33]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^34]: SR 142.20
-[^35]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^15]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^16]: Fassung der Nummer gemäss Anhang Ziff. 13 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
+[^17]: Eingefügt durch Ziff. I der V vom 30. Jan. 2008 (AS 2008 583). Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
+[^18]: SR 0.822.713.9
+[^19]: SR 0.822.719.7
+[^20]: SR 0.822.719.9
+[^21]: SR 0.822.720.0
+[^22]: SR 0.822.720.5
+[^23]: SR 0.822.721.1
+[^24]: SR 0.822.723.8
+[^25]: SR 0.822.728.2
+[^26]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
+[^27]: Ausdruck gemäss Ziff. I der V vom 30. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 583). Die Anpassung wurde im ganzen Text vorgenommen.
+[^28]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
+[^29]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
+[^30]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
+[^31]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^32]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^33]: SR 192.12
+[^34]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^35]: SR 142.20
 [^36]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^37]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^38]: SR 631.0
-[^39]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^40]: SR 631.0
-[^41]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^42]: Fassung gemäss Ziff. I der V vom 27. Aug. 2003, in Kraft seit 1. Juli 2003 (AS 2003 3521).
-[^43]: Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4565).
-[^44]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 3135).
-[^45]: Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^46]: Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4565).
-[^47]: Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
-[^48]: Aufgehoben durch Ziff. I der V vom 4. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2667).
-[^49]: Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4565).
+[^37]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^38]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^39]: SR 631.0
+[^40]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^41]: SR 631.0
+[^42]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^43]: Fassung gemäss Ziff. I der V vom 27. Aug. 2003, in Kraft seit 1. Juli 2003 (AS 2003 3521).
+[^44]: Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4565).
+[^45]: Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 3135).
+[^46]: Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^47]: Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4565).
+[^48]: Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
+[^49]: Aufgehoben durch Ziff. I der V vom 4. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2667).
 [^50]: Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4565).
-[^51]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^52]: Fassung gemäss Ziff. I der V vom 12. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3133).
-[^53]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^51]: Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4565).
+[^52]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^53]: Fassung gemäss Ziff. I der V vom 12. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3133).
 [^54]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^55]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^56]: Eingefügt durch Ziff. I der V vom 30. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 583).
-[^57]: Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
-[^58]: Aufgehoben durch Ziff. I der V vom 4. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2667).
-[^59]: Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
+[^55]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^56]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^57]: Eingefügt durch Ziff. I der V vom 30. Jan. 2008, in Kraft seit 1. Juli 2008 (AS 2008 583).
+[^58]: Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
+[^59]: Aufgehoben durch Ziff. I der V vom 4. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2667).
 [^60]: Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
-[^61]: Ursprünglich vor Art. 45d. Eingefügt durch Ziff. I der V vom 30. Jan. 2008 (AS 2008 583). Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
-[^62]: Die Richtlinie G13 kann im Internet beim Schweizerischen Verein des Gas- und Wasserfachs unter www.svgw.ch > Regelwerk/Shop > Regelwerk > Gas > Richtlinie für die Einspeisung von Biogas bezogen werden.
-[^63]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
-[^64]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
-[^65]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^66]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^67]: Fassung gemäss Ziff. I der V vom 13. Sept. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3925). Aufgehoben durch Ziff. I der V vom 4. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2667).
-[^68]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^61]: Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
+[^62]: Ursprünglich vor Art. 45d. Eingefügt durch Ziff. I der V vom 30. Jan. 2008 (AS 2008 583). Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2667).
+[^63]: Die Richtlinie G13 kann im Internet beim Schweizerischen Verein des Gas- und Wasserfachs unter www.svgw.ch > Regelwerk/Shop > Regelwerk > Gas > Richtlinie für die Einspeisung von Biogas bezogen werden.
+[^64]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
+[^65]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
+[^66]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^67]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^68]: Fassung gemäss Ziff. I der V vom 13. Sept. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3925). Aufgehoben durch Ziff. I der V vom 4. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2667).
 [^69]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^70]: SR 814.318.142.1
-[^71]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2995).
-[^72]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^70]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^71]: SR 814.318.142.1
+[^72]: Eingefügt durch Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2995).
 [^73]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^74]: Fassung gemäss Ziff. I der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3927).
-[^75]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^76]: Fassung gemäss Ziff. I der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3927).
+[^74]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^75]: Fassung gemäss Ziff. I der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3927).
+[^76]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
 [^77]: Fassung gemäss Ziff. I der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3927).
-[^78]: Aufgehoben durch Ziff. I der V vom 5. Juli 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 3927).
-[^79]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^80]: Eingefügt durch Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007 (AS 2007 2695).
-[^81]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^78]: Fassung gemäss Ziff. I der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3927).
+[^79]: Aufgehoben durch Ziff. I der V vom 5. Juli 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 3927).
+[^80]: Ausdruck gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^81]: Eingefügt durch Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007 (AS 2007 2695).
 [^82]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
 [^83]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^84]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^85]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^84]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^85]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
 [^86]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
 [^87]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^88]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^88]: Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
 [^89]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^90]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^91]: Fassung gemäss Ziff. I der V vom 12. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3133).
-[^92]: [AS 1983 1007 1180, 1987 2321, 1995 4932 Art. 3 Ziff. 5, 1996 3393 Anhang Ziff. 3, 2001 2091 Anhang Ziff. 6, 2006 2995 Anhang 4 Ziff. II 4, 2011 3331 Anhang 3 Ziff. 5, 2016 2445 Anhang 3 Ziff. 3. AS 2017 3183 Art. 12]. Siehe heute: die Mineralölpflichtlagerverordnung vom 10. Mai 2017 (SR 531.215.41).
-[^93]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^90]: Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^91]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^92]: Fassung gemäss Ziff. I der V vom 12. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3133).
+[^93]: [AS 1983 1007, 1180; 1987 2321; 1995 4932 Art. 3 Ziff. 5; 1996 3393 Anhang Ziff. 3; 2001 2091 Anhang Ziff. 6; 2006 2995 Anhang 4 Ziff. II 4; 2011 3331 Anhang 3 Ziff. 5; 2016 2445 Anhang 3 Ziff. 3. AS 2017 3183 Art. 12]. Siehe heute: die Mineralölpflichtlagerverordnung vom 10. Mai 2017 (SR 531.215.41).
 [^94]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^95]: Aufgehoben durch Ziff. I der V vom 27. Okt. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4565).
-[^96]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^97]: Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2084). Siehe jedoch die SchlB dieser Änd. am Ende dieses Textes.
-[^98]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^99]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
-[^100]: Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084). Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
-[^101]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^102]: Eingefügt durch Ziff. I der V vom 30. Jan. 2008 (AS 2008 583). Aufgehoben durch Ziff. I der V vom 4. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2667).
-[^103]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^95]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^96]: Aufgehoben durch Ziff. I der V vom 27. Okt. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4565).
+[^97]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^98]: Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2084). Siehe jedoch die SchlB dieser Änd. am Ende dieses Textes.
+[^99]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^100]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2084).
+[^101]: Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084). Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3355).
+[^102]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^103]: Eingefügt durch Ziff. I der V vom 30. Jan. 2008 (AS 2008 583). Aufgehoben durch Ziff. I der V vom 4. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2667).
 [^104]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^105]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^106]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^107]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^108]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4479).
-[^109]: AS 2002 2084
-[^110]: AS 2016 2667
-[^111]: AS 2020 3355
-[^112]: [AS 1972 2982, 1987 2347]
-[^113]: [AS 1972 1684, 1975 1711, 1985 826,1986 350,1987 2364]
-[^114]: Die Änderungen können unter AS 1996 3393 konsultiert werden.
+[^105]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^106]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^107]: Fassung gemäss Anhang 4 Ziff. 29 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^108]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^109]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4479).
+[^110]: AS 2002 2084
+[^111]: AS 2016 2667
+[^112]: AS 2020 3355
+[^113]: [AS 1972 2982; 1987 2347]
+[^114]: [AS 1972 1684; 1975 1711; 1985 826;1986 350;1987 2364]
+[^115]: Die Änderungen können unter AS 1996 3393 konsultiert werden.
