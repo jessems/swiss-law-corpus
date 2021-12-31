@@ -4,8 +4,8 @@ sr: "631.052"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/118"
 title: "Ordonnance du 11 février 2009 sur le contrôle du trafic transfrontière de l'argent liquide"
 lang: "fr"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/118/20090301/fr/xml/fedlex-data-admin-ch-eli-cc-2009-118-20090301-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/118/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-118-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le contrôle du trafic transfrontière de l’argent liquide
 
-du 11 février 2009 (Etat le 1<sup>er</sup> mars 2009)
+du 11 février 2009 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -23,7 +23,7 @@ arrête:
 
 ###### Art. 1 Objet
 
-La présente ordonnance règle le contrôle du trafic transfrontière de l’argent liquide effectué par l’Administration fédérale des douanes (AFD) pour lutter contre le blanchiment d’argent et le financement du terrorisme (art. 95, al. 1<sup>bis</sup>, LD).
+La présente ordonnance règle le contrôle du trafic transfrontière de l’argent liquide effectué par l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^2] pour lutter contre le blanchiment d’argent et le financement du terrorisme (art. 95, al. 1<sup>bis</sup>, LD).
 
 ###### Art. 2 Définitions
 
@@ -76,11 +76,11 @@ Les bureaux de douane communiquent à la Direction générale des douanes:
 
 ###### Art. 7 Système d’information
 
-Les communications faites en vertu de l’art. 6 sont saisies dans un domaine spécial du système d’information du Corps des gardes-frontière (annexe A 8 de l’O du 4 avril 2007 sur le traitement des données dans l’AFD[^2]).
+Les communications faites en vertu de l’art. 6 sont saisies dans un domaine spécial du système d’information du Corps des gardes-frontière (annexe A 8 de l’O du 4 avril 2007 sur le traitement des données dans l’AFD[^3]).
 
 ###### Art. 8 Assistance administrative
 
-Dans certains cas, la Direction générale des douanes transmet des données provenant du système d’information ’au Bureau de communication en matière de blanchiment d’argent (art. 23 de la loi du 10 oct. 1997 sur le blanchiment d’argent[^3]) et aux autorités de police compétentes.
+Dans certains cas, la Direction générale des douanes transmet des données provenant du système d’information au Bureau de communication en matière de blanchiment d’argent (art. 23 de la loi du 10 oct. 1997 sur le blanchiment d’argent[^4]) et aux autorités de police compétentes.
 
 ###### Art. 9 Analyse
 
@@ -88,13 +88,14 @@ La Direction générale des douanes analyse régulièrement le contenu du systè
 
 ###### Art. 10 Modification du droit en vigueur
 
-L’annexe A 8 de l’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^4] est remplacée par la version ci-jointe.
+...[^5]
 
 ###### Art. 11 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2009.
 
 [^1]: RS 631.0
-[^2]: RS 631.061
-[^3]: RS 955.0
-[^4]: RS 631.061. La mod. a été insérée dans ladite ordonnance.
+[^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^3]: [RO 2007 1715; 2008 583 ch. III 2; 2009 709 art. 10 5577 art. 44 ch. 1 6233 ch. III; 2012 3477 annexe ch. 3; 2013 3111 annexe ch. II 2 3835; 2015 4917 annexe ch. 1; 2016 2667 annexe ch. 2 4525 ch. I 4. RO 2017 4891 art. 17]. Voir maintenat l’O du 23 août 2017 sur le traitement des données dans l’OFDF (RS 631.061).
+[^4]: RS 955.0
+[^5]: RS 631.061. La mod. a été insérée dans ladite ordonnance.
