@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189522/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/215400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste (V Schuldienste)
-Vom 3. Mai 2017 (Stand 1. August 2020)
+Vom 3. Mai 2017 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60 Abs. 3, 60a Abs. 4, 5 und 8, 61 Abs. 5 und 6, 61a Abs. 2, 62
@@ -28,19 +28,22 @@ Zuständiges Departement
 2. Kinder- und jugendpsychiatrische Dienstleistungen
 § 2
 Bezug
-1 Die vom Kanton bereitgestellten kinder- und jugendpsychiatrischen Beratungsund Beurteilungsleistungen können nur in Absprache mit dem Schulpsychologischen Dienst bezogen werden.
-2 Schulen, die ohne Zustimmung des Schulpsychologischen Dienstes Leistungen
-beziehen, sind für diese Leistungen kostenpflichtig.
+1 Die vom Kanton bereitgestellten kinder- und jugendpsychiatrischen Beratungs- und
+Beurteilungsleistungen können nur in Absprache mit dem Schulpsychologischen
+Dienst bezogen werden.
+2 Schulen, die ohne Zustimmung des Schulpsychologischen Dienstes Leistungen beziehen, sind für diese Leistungen kostenpflichtig.
 § 3
 Leistungsverträge
-1 Das BKS ist ermächtigt, Leistungsverträge mit den Anbietenden von kinder- und
+1
+Das BKS ist ermächtigt, Leistungsverträge mit den Anbietenden von kinder- und
 jugendpsychiatrischen Dienstleistungen abzuschliessen.
+
 1)
 
 SAR 401.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2017/8-3
+2017/8-03
 
 1
 
@@ -57,16 +60,18 @@ c)
 Supervision für Lehrpersonen und Schulleitungen.
 § 5
 Obligatorische Abklärung
-1 Vor folgenden Laufbahnentscheiden findet eine obligatorische Abklärung durch
-den Schulpsychologischen Dienst statt:
+1 Vor folgenden Laufbahnentscheiden findet eine obligatorische Abklärung durch den
+Schulpsychologischen Dienst statt:
 a) * …
 b)
 Zuweisungen in Sonderkindergärten und Sonderschulen.
 § 6
 Hauptzielgruppen
-1 Der Schulpsychologische Dienst ist tätig für Kinder und Jugendliche, die im Kanton Aargau zur Schule gehen oder Aufenthalt haben.
-2 Die Anmeldung beim Schulpsychologischen Dienst erfolgt durch die Eltern oder
-mit ihrem schriftlichen Einverständnis durch Dritte. Jugendliche nach vollendetem 12. Altersjahr können sich auch ohne Einverständnis der Eltern anmelden.
+1 Der Schulpsychologische Dienst ist tätig für Kinder und Jugendliche, die im Kanton
+Aargau zur Schule gehen oder Aufenthalt haben.
+2 Die Anmeldung beim Schulpsychologischen Dienst erfolgt durch die Eltern oder mit
+ihrem schriftlichen Einverständnis durch Dritte. Jugendliche nach vollendetem
+12. Altersjahr können sich auch ohne Einverständnis der Eltern anmelden.
 3 Bei obligatorischen Abklärungen gemäss § 5 kann die Anmeldung auch durch
 die Schulleitung erfolgen.
 4 Bei gruppenbezogenen Anliegen von Schulen wie Beratung in Konfliktsituationen,
@@ -74,12 +79,12 @@ Krisenintervention und notfallpsychologischer Unterstützung erfolgt die Anmeldu
 in der Regel durch die Schulleitung.
 § 7
 Dokumentation, Aufbewahrung, Einsicht und Auskunft
-1 Der Schulpsychologische Dienst ist verpflichtet, den Verlauf und die Ergebnisse
-der Beratungen und Abklärungen schriftlich zu dokumentieren.
-2 Bezüglich Aufbewahrungspflicht, Aufbewahrungsfrist, Vernichtung von Dokumenten sowie Einsichts- und Auskunftsrechte der Betroffenen gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und
-das Archivwesen (IDAG) vom 24. Oktober 2006 1) und der Verordnung zum Gesetz
-über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen
-(VIDAG) vom 26. September 2007 2).
+1 Der Schulpsychologische Dienst ist verpflichtet, den Verlauf und die Ergebnisse der
+Beratungen und Abklärungen schriftlich zu dokumentieren.
+2 Bezüglich Aufbewahrungspflicht, Aufbewahrungsfrist, Vernichtung von Dokumenten sowie Einsichts- und Auskunftsrechte der Betroffenen gelten die Bestimmungen
+des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 1) und der Verordnung zum Gesetz über
+die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG)
+vom 26. September 2007 2).
 
 1)
 2)
@@ -92,7 +97,8 @@ SAR 150.711
 405.112
 § 8
 Standorte
-1 Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden, Bad Zurzach, Rheinfelden, Wohlen und Zofingen.
+1 Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden,
+Bad Zurzach 1), Rheinfelden, Wohlen und Zofingen.
 2 Das BKS legt das Einzugsgebiet der Regionalstellen fest. Dabei berücksichtigt es
 die Erreichbarkeit mit öffentlichen Verkehrsmitteln.
 3 Die Regionalstellen sorgen mit Aussenstellen für die Sicherstellung eines gleichwertigen und schulnahen Angebots.
@@ -113,17 +119,32 @@ a)
 Bereitstellen von Informationen und Auskunftserteilung zum Bildungs- und
 Berufsangebot,
 b)
-Einzelberatungen für Personen bis zum vollendeten 25. Altersjahr und für
-Personen ohne abgeschlossene Ausbildung auf Sekundarstufe II,
+Einzelberatungen für Personen bis zum vollendeten 25. Altersjahr und für Personen ohne abgeschlossene Ausbildung auf Sekundarstufe II,
+bbis) * Standortbestimmungen und Potentialabklärungen für Personen ab dem vollendeten 40. Altersjahr im Rahmen des Programms viamia zur Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit, 2)
 c)
 Gruppenberatungen,
 d)
 Informationsveranstaltungen.
-2 Das unentgeltliche Grundangebot der schul- und jugendpsychologischen Beratung umfasst:
+
+1)
+
+2)
+
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
+Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
+Diese Bestimmung gilt vom 1. Januar 2022 bis 31. Dezember 2022.
+
+3
+
+405.112
+2 Das
+
+unentgeltliche Grundangebot der schul- und jugendpsychologischen Beratung umfasst:
 a)
 Auskunftserteilung und Informationsvermittlung,
 b)
-Beurteilung von Leistungs- und Verhaltensbesonderheiten sowie von psychischen und psychosozialen Schwierigkeiten, die sich auf den Ausbildungserfolg auswirken,
+Beurteilung von Leistungs- und Verhaltensbesonderheiten sowie von psychischen und psychosozialen Schwierigkeiten, die sich auf den Ausbildungserfolg
+auswirken,
 c)
 Beratung und Begleitung zur Förderung der Ausbildungs- und Arbeitsmarktfähigkeit, zur Stärkung der psychosozialen Entwicklung und zur Verbesserung
 der schulischen, beruflichen und sozialen Integration,
@@ -131,16 +152,10 @@ d)
 Beratung in Konfliktsituationen und in Fällen häuslicher Gewalt,
 e)
 Krisenintervention und notfallpsychologische Unterstützung der Schulen.
-
-3
-
-405.112
 3 Das unentgeltliche Grundangebot der Lehrpersonenberatung umfasst:
-
 a)
-b)
-
 Auskunftserteilung und Informationsvermittlung,
+b)
 fachliche, fachdidaktische und pädagogische Beratung zur Schul- und Unterrichtsentwicklung,
 c)
 Beratung zur Arbeitsorganisation, Stressbewältigung und Gesundheitsförderung,
@@ -154,8 +169,7 @@ f) * Beratung bei sexueller Belästigung und Mobbing am Arbeitsplatz.
 lit. c–e ist pro Person auf höchstens 270 Minuten innert drei Jahren begrenzt. *
 § 11
 Kostenpflichtige Leistungen und Preise
-1 Folgende Angebote und Leistungen sind für die Leistungsbezügerinnen und
--bezüger kostenpflichtig:
+1 Folgende Angebote und Leistungen sind für die Leistungsbezügerinnen und -bezüger kostenpflichtig:
 a)
 Berufs-, Studien- und Laufbahnberatung für Personen mit abgeschlossener
 Ausbildung auf Sekundarstufe II, die das 25. Altersjahr vollendet haben,
@@ -170,20 +184,20 @@ anzubieten.
 § 12
 Dokumentation, Aufbewahrung, Einsicht und Auskunft
 1 Bezüglich Dokumentation, Aufbewahrung, Einsicht und Auskunft gilt § 7.
-§ 13
-
-Auslagerung
-a) Leistungsverträge
-1 Überträgt der Regierungsrat die Führung von Beratungsangeboten öffentlichen
-oder privaten Anbietenden, schliesst das BKS mit diesen Rahmen- und Jahresverträge ab.
-2 Der Rahmenvertrag wird in der Regel auf vier Jahre abgeschlossen.
-3 Der Jahresvertrag konkretisiert den Rahmenvertrag insbesondere in Bezug auf
-Menge und finanzielle Abgeltung der zu erbringenden Leistungen. Kennzahlen und
-Steuerungsgrössen werden jährlich festgelegt.
 
 4
 
 405.112
+§ 13
+
+Auslagerung
+a) Leistungsverträge
+1 Überträgt der Regierungsrat die Führung von Beratungsangeboten öffentlichen oder
+privaten Anbietenden, schliesst das BKS mit diesen Rahmen- und Jahresverträge ab.
+2 Der Rahmenvertrag wird in der Regel auf vier Jahre abgeschlossen.
+3 Der Jahresvertrag konkretisiert den Rahmenvertrag insbesondere in Bezug auf
+Menge und finanzielle Abgeltung der zu erbringenden Leistungen. Kennzahlen und
+Steuerungsgrössen werden jährlich festgelegt.
 § 14
 b) Betriebs- und Finanzrechnung
 1 Die Leistungserbringenden führen als Bestandteil der Betriebsrechnung eine Kosten- und Leistungsrechnung nach den Vorgaben des BKS.
@@ -195,15 +209,14 @@ c) Rücklagefonds
 1 Die Leistungserbringenden sind verpflichtet, die mit Mitteln des Kantons erzielten
 Überschüsse und Fehlbeträge einem Rücklagefonds zuzuweisen.
 2 Der Rücklagefonds bezweckt, Schwankungen im Betriebsergebnis der Leistungserbringung für den Kanton auszugleichen.
-3 Der Rücklagefonds darf 20 % der Leistungsabgeltung des Kantons nicht überschreiten. Ein darüber hinausgehender Betrag ist im folgenden Geschäftsjahr
-der Leistungsabgeltung anzurechnen.
+3 Der Rücklagefonds darf 20 % der Leistungsabgeltung des Kantons nicht überschreiten. Ein darüber hinausgehender Betrag ist im folgenden Geschäftsjahr der Leistungsabgeltung anzurechnen.
 4 Bei einem Positivsaldo des Rücklagefonds können diesem pro Geschäftsjahr bis
 30 % des im Vorjahr zugewiesenen Überschusses entnommen und für Vorhaben im
 Rahmen des Vertragszwecks verwendet werden. Für darüber hinausgehende Entnahmen ist die Zustimmung des BKS erforderlich.
 § 16
 d) Berichterstattung und Controlling
-1 Die Art, die Periodizität und der Inhalt der Berichterstattung an den Kanton und
-das Controlling durch diesen sind im Rahmenvertrag festzulegen.
+1 Die Art, die Periodizität und der Inhalt der Berichterstattung an den Kanton und das
+Controlling durch diesen sind im Rahmenvertrag festzulegen.
 2 Die Leistungserbringenden müssen über eine unabhängige externe Kontrollstelle
 verfügen.
 § 17
@@ -211,6 +224,9 @@ e) Besondere Befugnisse
 1 Die Leistungserbringenden legen die Preise gemäss § 11 Abs. 2 fest.
 2 Sie haben im Rahmen der übertragenen Aufgaben Verfügungskompetenz.
 
+5
+
+405.112
 5. Schulsozialarbeit
 § 18
 Fachliche Unterstützung, Beiträge
@@ -219,9 +235,6 @@ Fachliche Unterstützung, Beiträge
 -arbeiter, welche die Zusammenarbeit der Schulsozialarbeit mit der öffentlichen
 Schule betreffen, können vom Kanton mit Beiträgen unterstützt werden.
 
-5
-
-405.112
 6. Schulärztlicher Dienst und Vorsorgeuntersuchungen
 6.1 Schulärztlicher Dienst
 § 19
@@ -231,11 +244,12 @@ a)
 berät auf Anfrage Schulbehörden, Schulleitungen, Lehrpersonen und Eltern zu
 schulrelevanten Gesundheitsthemen,
 b)
-steht den Schülerinnen und Schülern in besonderen Situationen als Anlaufstelle zur Verfügung,
+steht den Schülerinnen und Schülern in besonderen Situationen als Anlaufstelle
+zur Verfügung,
 c)
 nimmt auf Anfrage von Schulleitungen und Anstellungsbehörden Stellung zu
-ärztlichen Zeugnissen von Schülerinnen und Schülern beziehungsweise von
-an der Schule beschäftigten Personen,
+ärztlichen Zeugnissen von Schülerinnen und Schülern beziehungsweise von an
+der Schule beschäftigten Personen,
 d)
 arbeitet mit anderen Ärztinnen und Ärzten, den zuständigen Beratungs- und
 Fachstellen sowie den übrigen Schuldiensten zusammen.
@@ -247,8 +261,9 @@ ist Anlaufstelle für sämtliche Fragen der Schulgesundheit,
 b)
 unterstützt die Schulen bei der lehrplanmässigen Gesundheitsförderung,
 c)
-kann von den Schulen bei Veranstaltungen zu aktuellen Gesundheitsthemen
-als Referentin beziehungsweise Referent oder als Auskunftsperson beigezogen werden.
+kann von den Schulen bei Veranstaltungen zu aktuellen Gesundheitsthemen als
+Referentin beziehungsweise Referent oder als Auskunftsperson beigezogen
+werden.
 § 21
 Epidemiologische Abklärungen und Massnahmen
 1 Die Schulärztin oder der Schularzt wirkt bei epidemiologischen Abklärungen und
@@ -257,25 +272,24 @@ dessen Auftrag durch.
 § 22
 Impfungen
 1 Die an den Schulen angebotenen Impfungen sind freiwillig.
+6
+
+405.112
 2 Die Impfungen stehen unter direkter schulärztlicher oder anderweitiger ärztlicher
+
 Verantwortung und Aufsicht.
 § 23
 Pflichtenheft
 1 Das Departement Gesundheit und Soziales (DGS) legt in Absprache mit dem BKS
 das Pflichtenheft für die Schulärztinnen und -ärzte fest.
-
-6
-
-405.112
 § 24
 Einsetzung
 1 Als Schulärztin oder Schularzt können fachlich selbständig tätige Ärztinnen und
 Ärzte mit aargauischer Berufsausübungsbewilligung eingesetzt werden. Das DGS
 kann in begründeten Fällen Ausnahmen bewilligen.
-2 Zuständig für die Einsetzung der Schulärztinnen und -ärzte sind
-a)
-die Schulpflegen und Kreisschulpflegen bei den Volksschulen einschliesslich
-der von Gemeinden geführten Sonderschulen,
+2
+Zuständig für die Einsetzung der Schulärztinnen und -ärzte sind
+a) * die Gemeinderäte bei den Volksschulen einschliesslich der von Gemeinden geführten Sonderschulen,
 b)
 das zuständige Organ der Trägerschaft bei den Privat- und Sonderschulen mit
 privatrechtlicher Trägerschaft,
@@ -286,28 +300,30 @@ Entschädigung
 1 Die Schulärztin oder der Schularzt wird mit pauschal Fr. 250.– pro Stunde entschädigt.
 § 26
 Berichterstattung
-1 Jede Schulärztin und jeder Schularzt erstattet der Behörde beziehungsweise der
-Trägerschaft gemäss § 24 Abs. 2 zuhanden des DGS Bericht über die Tätigkeit im
-vergangenen Schuljahr.
+1
+Jede Schulärztin und jeder Schularzt erstattet der Behörde beziehungsweise der Trägerschaft gemäss § 24 Abs. 2 zuhanden des DGS Bericht über die Tätigkeit im vergangenen Schuljahr.
 2 Das DGS legt Vorgaben für die Berichterstattung fest. Es kann die schulärztliche
 Tätigkeit auswerten.
 § 27
 Beratung und Aufsicht
-1 Die fachliche Beratung und die Aufsicht über die Schulärztinnen und -ärzte obliegen dem DGS.
+1 Die fachliche Beratung und die Aufsicht über die Schulärztinnen und -ärzte obliegen
+dem DGS.
 2 Für schulorganisatorische Belange ist das BKS zuständig.
 
 6.2 Vorsorgeuntersuchungen
 § 28
 Zweck und Durchführung
-1 Die Vorsorgeuntersuchungen bezwecken, den Gesundheitszustand der Schülerinnen und Schüler zu Beginn und am Ende der Volksschule zu überprüfen sowie Gesundheits- und Entwicklungsstörungen rechtzeitig zu erkennen.
-2 Die Vorsorgeuntersuchungen dürfen nur von in der Schweiz zur Berufsausübung
-zugelassenen Ärztinnen und Ärzten durchgeführt werden.
-3 Einzelne Teile der Untersuchung können unter ärztlicher Verantwortung an andere
-Gesundheitsfachpersonen delegiert werden.
+1 Die Vorsorgeuntersuchungen bezwecken, den Gesundheitszustand der Schülerinnen
+und Schüler zu Beginn und am Ende der Volksschule zu überprüfen sowie Gesundheits- und Entwicklungsstörungen rechtzeitig zu erkennen.
 
 7
 
 405.112
+2 Die Vorsorgeuntersuchungen dürfen nur von in der Schweiz zur Berufsausübung
+
+zugelassenen Ärztinnen und Ärzten durchgeführt werden.
+3 Einzelne Teile der Untersuchung können unter ärztlicher Verantwortung an andere
+Gesundheitsfachpersonen delegiert werden.
 § 29
 Einschulungsuntersuchung
 1 Die Einschulungsuntersuchung findet bis Ende des ersten Semesters des zweiten Kindergartenjahres statt.
@@ -326,9 +342,8 @@ f)
 Beurteilung der Entwicklung,
 g)
 Überprüfung des Impfstatus und Abgabe von Empfehlungen.
-3 Ist bis Ende des ersten Semesters des zweiten Kindergartenjahres keine Einschulungsuntersuchung bei einer zugelassenen Ärztin oder einem zugelassenen Arzt
-erfolgt oder nachweislich vereinbart, führt die Schulärztin oder der Schularzt diese
-im zweiten Semester durch.
+3 Ist bis Ende des ersten Semesters des zweiten Kindergartenjahres keine Einschulungsuntersuchung bei einer zugelassenen Ärztin oder einem zugelassenen Arzt erfolgt oder nachweislich vereinbart, führt die Schulärztin oder der Schularzt diese im
+zweiten Semester durch.
 § 30
 Austrittsuntersuchung
 1 Die Austrittsuntersuchung findet in der zweiten Klasse oder im ersten Semester der
@@ -348,8 +363,13 @@ f)
 Besprechung von Fragen zu Gesundheit und Prävention,
 g)
 Überprüfung des Impfstatus und Abgabe von Empfehlungen.
-3 Ist bis Ende des ersten Semesters der dritten Klasse keine Austrittsuntersuchung
-bei einer zugelassenen Ärztin oder einem zugelassenen Arzt erfolgt, führt die Schulärztin oder der Schularzt diese im zweiten Semester durch.
+3 Ist bis Ende des ersten Semesters der dritten Klasse keine Austrittsuntersuchung bei
+einer zugelassenen Ärztin oder einem zugelassenen Arzt erfolgt, führt die Schulärztin
+oder der Schularzt diese im zweiten Semester durch.
+
+8
+
+405.112
 § 31
 Organisation
 1 Die Schulen
@@ -358,21 +378,19 @@ informieren die Schülerinnen und Schüler sowie die Eltern rechtzeitig über di
 Vorsorgeuntersuchungen und geben die notwendigen Unterlagen ab,
 b)
 kontrollieren die Vornahme der Untersuchungen und melden der Schulärztin
-oder dem Schularzt diejenigen Schülerinnen und Schüler, bei denen innert
-Frist keine Untersuchung erfolgt ist.
+oder dem Schularzt diejenigen Schülerinnen und Schüler, bei denen innert Frist
+keine Untersuchung erfolgt ist.
 2 Die Eltern
 a)
 melden ihr Kind rechtzeitig für die Vorsorgeuntersuchungen an und informieren die Schule über die Durchführung,
 b)
 tragen den Selbstbehalt der kassenpflichtigen Einschulungsuntersuchung.
-8
-
-405.112
-3 Die Ärztinnen und Ärzte stellen die kassenpflichtigen Einschulungsuntersuchun-
-
-gen den Krankenkassen beziehungsweise den Eltern und die Austrittsuntersuchungen den Gemeinden in Rechnung.
-4 Die Schulärztin oder der Schularzt legt in Absprache mit der Schule die Termine
-für die subsidiären Untersuchungen gemäss den §§ 29 Abs. 3 und 30 Abs. 3 fest.
+3
+Die Ärztinnen und Ärzte stellen die kassenpflichtigen Einschulungsuntersuchungen
+den Krankenkassen beziehungsweise den Eltern und die Austrittsuntersuchungen den
+Gemeinden in Rechnung.
+4 Die Schulärztin oder der Schularzt legt in Absprache mit der Schule die Termine für
+die subsidiären Untersuchungen gemäss den §§ 29 Abs. 3 und 30 Abs. 3 fest.
 
 7. Schulzahnpflege
 § 32
@@ -380,20 +398,23 @@ Zweck
 1 Die Schulzahnpflege bezweckt die Bekämpfung der Zahnkrankheiten durch vorbeugende Massnahmen und jährliche zahnärztliche Kontrolluntersuchungen.
 § 33
 Kontrolluntersuchungen
-1 Die Kontrolluntersuchungen dürfen nur von in der Schweiz zur Berufsausübung
-zugelassenen Zahnärztinnen und -ärzten durchgeführt werden.
+1 Die Kontrolluntersuchungen dürfen nur von in der Schweiz zur Berufsausübung zugelassenen Zahnärztinnen und -ärzten durchgeführt werden.
 2 Die Eltern erhalten beim Eintritt ihres Kindes in die Volksschule von der Schule
 ein Gutscheinheft für die Kontrolluntersuchungen. Für jedes Schuljahr gibt es einen
 Gutschein.
-3 Die Kontrolluntersuchungen werden von der Zahnärztin oder dem Zahnarzt im
-Gutscheinheft eingetragen.
-4 Die Zahnärztinnen und -ärzte reichen die während des Schuljahres eingelösten
-Gutscheine den Gemeinden innert Monatsfrist nach Schuljahresende zur Abrechnung ein.
+3 Die Kontrolluntersuchungen werden von der Zahnärztin oder dem Zahnarzt im Gutscheinheft eingetragen.
+4 Die Zahnärztinnen und -ärzte reichen die während des Schuljahres eingelösten Gutscheine den Gemeinden innert Monatsfrist nach Schuljahresende zur Abrechnung
+ein.
 § 34
 Schulzahnprophylaxe
 1 Die Schulzahnprophylaxe umfasst insbesondere die Instruktion der Zahnpflege und
 Informationen über gesunde Ernährung.
+
+9
+
+405.112
 2 Im Kindergarten sowie in der ersten und zweiten Klasse der Primarschule stehen
+
 Instruktion und vorbeugende Massnahmen im Vordergrund. Ab der dritten Klasse
 wird vor allem über karies- und parodontal-prophylaktische Massnahmen informiert.
 3 Die Schulzahnprophylaxe findet in der Regel mindestens vier Mal pro Schuljahr
@@ -403,19 +424,14 @@ Fachkräfte für Schulzahnprophylaxe
 1 Die Fachkräfte für Schulzahnprophylaxe führen die Schulzahnprophylaxe gemäss
 Pflichtenheft durch, sprechen ihre Einsätze rechtzeitig mit der Schulleitung ab und
 bilden sich regelmässig weiter.
-2 Anstellbar ist, wer die von der Sektion Aargau der Schweizerischen ZahnärzteGesellschaft SSO empfohlenen Ausbildungskurse erfolgreich abgeschlossen hat.
-
-9
-
-405.112
+2 Anstellbar ist, wer die von der Sektion Aargau der Schweizerischen Zahnärzte-Gesellschaft SSO empfohlenen Ausbildungskurse erfolgreich abgeschlossen hat.
 § 36
 Kantonszahnärztin oder Kantonszahnarzt
 1 Die Kantonszahnärztin oder der Kantonszahnarzt
 a)
 steht den in der Schulzahnpflege tätigen Personen beratend zur Verfügung,
 b)
-ist verantwortlich für die Erstellung des Pflichtenhefts der Fachkräfte für
-Schulzahnprophylaxe.
+ist verantwortlich für die Erstellung des Pflichtenhefts der Fachkräfte für Schulzahnprophylaxe.
 
 8. Schlussbestimmung
 § 37
@@ -433,7 +449,6 @@ TRIVIGNO
 10
 
 405.112
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 25.10.2017
@@ -442,6 +457,8 @@ Beschluss
 27.02.2019
 27.02.2019
 29.04.2020
+07.04.2021
+15.09.2021
 
 Inkrafttreten
 01.08.2018
@@ -450,6 +467,8 @@ Inkrafttreten
 01.05.2019
 01.05.2019
 01.08.2020
+01.01.2022
+01.01.2022
 
 Element
 § 5 Abs. 1, lit. a)
@@ -458,6 +477,8 @@ Element
 § 10 Abs. 3, lit. f)
 § 10 Abs. 5
 § 5 Abs. 1, lit. a)
+§ 24 Abs. 2, lit. a)
+§ 10 Abs. 1, lit. bbis)
 
 Änderung
 geändert
@@ -466,27 +487,32 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2018/4-3
-AGS 2019/2-03
-AGS 2019/2-03
-AGS 2019/2-03
-AGS 2019/2-03
-AGS 2020/9-07
+2018/4-03
+2019/2-03
+2019/2-03
+2019/2-03
+2019/2-03
+2020/9-07
+2021/12-18
+2021/18-11
 
 11
 
 405.112
-
 Änderungstabelle - Nach Paragraph
 Element
 § 4 Abs. 1
 § 5 Abs. 1, lit. a)
 § 5 Abs. 1, lit. a)
+§ 10 Abs. 1, lit. bbis)
 § 10 Abs. 3, lit. e)
 § 10 Abs. 3, lit. f)
 § 10 Abs. 5
+§ 24 Abs. 2, lit. a)
 
 12
 
@@ -494,30 +520,38 @@ Beschluss
 27.02.2019
 25.10.2017
 29.04.2020
+15.09.2021
 27.02.2019
 27.02.2019
 27.02.2019
+07.04.2021
 
 Inkrafttreten
 01.05.2019
 01.08.2018
 01.08.2020
+01.01.2022
 01.05.2019
 01.05.2019
 01.05.2019
+01.01.2022
 
 Änderung
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
 eingefügt
 geändert
+geändert
 
 AGS Fundstelle
-AGS 2019/2-03
-AGS 2018/4-3
-AGS 2020/9-07
-AGS 2019/2-03
-AGS 2019/2-03
-AGS 2019/2-03
+2019/2-03
+2018/4-03
+2020/9-07
+2021/18-11
+2019/2-03
+2019/2-03
+2019/2-03
+2021/12-18
