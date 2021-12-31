@@ -2,26 +2,22 @@
 jurisdiction: "CH"
 sr: "631.145.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819"
-title: "Ordonnance du 13 novembre 1985 concernant les privilèges douaniers des organisations internationales des Etats dans leurs relations avec ces organisations et des Missions spéciales d'Etats étrangers"
+title: "Ordonnance du 13 novembre 1985 concernant les privilèges douaniers des organisations internationales des États dans leurs relations avec ces organisations et des Missions spéciales d'États étrangers"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819/20080101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1819_1819_1819-20080101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1819_1819_1819-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
-(Etat le 1<sup>er</sup> janvier 2008)[^1]RO
-
-631.145.0<br>
-
 631.145.0
 
-Ordonnance<br>concernant les privilèges douaniers des organisations<br>internationales, des Etats dans leurs relations avec ces<br>organisations et des Missions spéciales d’Etats étrangers
+Ordonnance<br>concernant les privilèges douaniers des organisations <br>internationales, des États dans leurs relations <br>avec ces organisations et des Missions spéciales d’États étrangers
 
-du 13 novembre 1985 (Etat le 1 (Etat le 1
+du 13 novembre 1985 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 2, al. 2, 8, al. 1, let. a, et 2, let. a, et 130 de la loi du 18 mars 2005 sur les douanes[^2],[^3]
+vu les art. 2, al. 2, 8, al. 1, let. a, et 2, let. a, et 130 de la loi du 18 mars 2005 <br>sur les douanes[^1],[^2]
 
 arrête:
 
@@ -29,13 +25,13 @@ arrête:
 
 ## Section 1 Privilèges des organisations
 
-###### Art. 1 Etendue de la franchise
+###### Art. 1 Étendue de la franchise
 
 <sup>1</sup> Sont admis en franchise de redevances d’importation tous les objets destinés à l’usage officiel des organisations internationales.
 
-<sup>1bis</sup> Le terme «organisation internationale» au sens de la présente ordonnance s’entend des bénéficiaires institutionnels visés à l’art. 2, al. 1, let. a, b, c, i, j, k, l et m de la loi du 22 juin 2007 sur l’Etat hôte[^4], dans la mesure où ils bénéficient de privilèges douaniers en vertu de traités internationaux, d’accords conclus ou de décisions prises conformément à ladite loi sur l’Etat hôte.[^5]
+<sup>1bis</sup> Le terme «organisation internationale» au sens de la présente ordonnance s’entend des bénéficiaires institutionnels visés à l’art. 2, al. 1, let. a, b, c, i, j, k, l et m de la loi du 22 juin 2007 sur l’État hôte[^3], dans la mesure où ils bénéficient de privilèges douaniers en vertu de traités internationaux, d’accords conclus ou de décisions prises conformément à ladite loi sur l’État hôte.[^4]
 
-<sup>2</sup> Les objets admis en franchise ne peuvent pas être aliénés dans le délai de trois ans à compter de la taxation en franchise sans que les redevances d’importation soient acquittées au préalable; la direction d’arrondissement des douanes compétente peut, en cas de circonstances justifiant l’aliénation, accorder des allégements.[^6]
+<sup>2</sup> Les objets admis en franchise ne peuvent pas être aliénés dans le délai de trois ans à compter de la taxation en franchise sans que les redevances d’importation soient acquittées au préalable; la direction d’arrondissement des douanes compétente peut, en cas de circonstances justifiant l’aliénation, accorder des allégements.[^5]
 
 <sup>3</sup> L’importation de véhicules à moteur et l’obtention de carburant exonéré de droits sont régies par les art. 21, 24 et 27 à 29.
 
@@ -43,27 +39,27 @@ arrête:
 
 Les envois doivent être adressés et destinés à l’une des organisations internationales ou à l’un de leurs services spéciaux (secrétariat, bibliothèque, économat, etc.).
 
-###### Art. 3[^7] Envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation <br>ou d’un dépôt franc sous douane suisse
+###### Art. 3[^6] Envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation ou d’un dépôt franc sous douane suisse
 
 <sup>1</sup> Sous réserve de l’al. 4, les envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation ou d’un dépôt franc sous douane suisse sont acheminés vers le bureau de douane le plus proche du siège de l’organisation destinataire. La demande de taxation en franchise doit être présentée à ce bureau de douane au moyen d’un formulaire de déclaration spécial.
 
 <sup>2</sup> Dans ce formulaire de déclaration spécial, l’organisation indique la nature de l’envoi et atteste la destination officielle par la signature du chef de l’organisation ou de son représentant autorisé et par apposition du sceau de l’organisation.
 
-<sup>3</sup> A titre de justificatifs, on joindra au formulaire de déclaration spécial les documents de transport et les documents douaniers accompagnant l’envoi ainsi que les factures ou le bulletin de livraison établis par l’expéditeur.
+<sup>3</sup> À titre de justificatifs, on joindra au formulaire de déclaration spécial les documents de transport et les documents douaniers accompagnant l’envoi ainsi que les factures ou le bulletin de livraison établis par l’expéditeur.
 
 <sup>4</sup> Pour les envois ayant une autre destination que le siège de l’organisation, celle-ci peut, après avoir mentionné le bureau de douane d’entrée dans le formulaire de déclaration spécial, envoyer ce dernier pour approbation à la direction d’arrondissement des douanes compétente, qui le transmet au bureau de douane concerné, en vue de l’admission en franchise.
 
 <sup>5</sup> Si le placement sous régime douanier d’un envoi ne souffre pas d’être différé quand bien même le formulaire de déclaration spécial fait défaut, l’envoi peut être taxé provisoirement. Il appartient à l’organisation destinataire de demander ultérieurement l’admission en franchise dans le délai de 60 jours, conformément aux al. 1 à 4.
 
-###### Art. 4[^8]
+###### Art. 4[^7]
 
-###### Art. 5[^9] Procédure simplifiée pour les envois d’imprimés
+###### Art. 5[^8] Procédure simplifiée pour les envois d’imprimés
 
 Les envois d’imprimés, de livres et de publications, expédiés en trafic postal et de courrier ou par fret aérien, adressés aux organisations internationales et destinés à leur usage exclusif, sont remis aux destinataires sans le formulaire de déclaration spécial mentionné à l’art. 3, al. 2.
 
 ## Section 2 Privilèges des fonctionnaires membres de la haute direction <br>et des hauts fonctionnaires
 
-###### Art. 6 Etendue de la franchise
+###### Art. 6 Étendue de la franchise
 
 <sup>1</sup> Les fonctionnaires membres de la haute direction ainsi que les membres de leur famille qui font partie de leur ménage ont droit à l’importation en franchise de tous les objets destinés à leur usage personnel (sauf les matériaux de construction).
 
@@ -80,7 +76,7 @@ Les hauts fonctionnaires ainsi que les membres de leur famille qui font partie d
 
 <sup>5</sup> L’importation de véhicules à moteur et l’obtention de carburant exonéré de droits sont régies par les art. 21, 24 et 27 à 29.
 
-###### Art. 7[^10] Procédure applicable aux envois
+###### Art. 7[^9] Procédure applicable aux envois
 
 <sup>1</sup> L’art. 3 est applicable aux envois adressés aux personnes mentionnées à l’art. 6, sous réserve des prescriptions qui suivent.
 
@@ -99,16 +95,16 @@ Les hauts fonctionnaires qui revendiquent le droit à l’importation en franchi
 
 <sup>6</sup> Le droit à la vérification au sens de l’art. 36 de la loi du 18 mars 2005 sur les douanes est réservé.
 
-###### Art. 8 Procédure dans le trafic touristique[^11]
+###### Art. 8 Procédure dans le trafic touristique[^10]
 
 <sup>1</sup>
 
 En cas d’importation d’objets par les personnes suivantes dans le cadre du trafic touristique, les procédures ci-après sont applicables:
 
 - a. fonctionnaires membres de la haute direction des organisations internationales ainsi que membres de leur famille qui font partie de leur ménage: la franchise de droits est accordée pour tous les objets sur simple déclaration verbale;
-- b. hauts fonctionnaires des organisations internationales ainsi que membres de leur famille qui font partie de leur ménage: les objets qui ne peuvent être admis en franchise selon les dispositions générales de la législation douanière sont taxés provisoirement ou acheminés en transit vers un bureau de douane compétent. Les redevances d’entrée doivent être déposées. La franchise est accordée dès que l’ayant droit a remis au bureau de douane compétent le formulaire de déclaration spécial portant sa signature, le visa du chef ou de son représentant autorisé et le sceau de l’organisation.[^12]
+- b. hauts fonctionnaires des organisations internationales ainsi que membres de leur famille qui font partie de leur ménage: les objets qui ne peuvent être admis en franchise selon les dispositions générales de la législation douanière sont taxés provisoirement ou acheminés en transit vers un bureau de douane compétent. Les redevances d’entrée doivent être déposées. La franchise est accordée dès que l’ayant droit a remis au bureau de douane compétent le formulaire de déclaration spécial portant sa signature, le visa du chef ou de son représentant autorisé et le sceau de l’organisation.[^11]
 
-<sup>2</sup> Lorsque des ayants droit au sens de l’al. 1, let. b, savent par avance qu’ils achèteront certains objets déterminés en cours de voyage, le formulaire de déclaration spécial rempli, signé et visé peut être présenté pour approbation à la direction d’arrondissement des douanes compétente avant le début du voyage. L’ayant droit remet alors ce formulaire de déclaration spécial au bureau de douane lors de l’importation des objets.[^13]
+<sup>2</sup> Lorsque des ayants droit au sens de l’al. 1, let. b, savent par avance qu’ils achèteront certains objets déterminés en cours de voyage, le formulaire de déclaration spécial rempli, signé et visé peut être présenté pour approbation à la direction d’arrondissement des douanes compétente avant le début du voyage. L’ayant droit remet alors ce formulaire de déclaration spécial au bureau de douane lors de l’importation des objets.[^12]
 
 <sup>3</sup> Pour les produits de l’alimentation journalière importés via un bureau de douane de la région frontalière franco-genevoise, la franchise peut être revendiquée en une procédure simplifiée.
 
@@ -120,7 +116,7 @@ En cas d’importation d’objets par les personnes suivantes dans le cadre du t
 
 ## Section 3 Privilèges des autres fonctionnaires
 
-###### Art. 9 Etendue de la franchise
+###### Art. 9 Étendue de la franchise
 
 <sup>1</sup> Sous réserve de l’art. 11, les fonctionnaires de nationalité étrangère qui transfèrent leur domicile en Suisse ont droit, lors de leur première installation, à l’importation en franchise des effets de déménagement neufs ou usagés ainsi que des denrées alimentaires, boissons alcooliques et tabacs destinés à leur usage personnel. Ils ne peuvent revendiquer cette facilité qu’une seule fois, à moins qu’ils ne retournent en Suisse après une absence de trois ans au moins.
 
@@ -138,17 +134,17 @@ En cas d’importation d’objets par les personnes suivantes dans le cadre du t
 
 <sup>2</sup> La demande d’exonération des redevances doit être présentée à la direction des douanes compétente. La procédure est régie par l’art. 7, al. 4.
 
-<sup>3</sup> Les envois ultérieurs doivent être annoncés au moment de l’importation du premier envoi ou dans les deux mois qui suivent, sur une liste séparée et détaillée, appelée «liste de réserve». Les envois ultérieurs doivent être importés dans le délai d’une année à compter du placement sous régime douanier du premier envoi. Les denrées alimentaires, boissons alcooliques et tabacs manufacturés sont exclus de la liste de réserve.[^14]
+<sup>3</sup> Les envois ultérieurs doivent être annoncés au moment de l’importation du premier envoi ou dans les deux mois qui suivent, sur une liste séparée et détaillée, appelée «liste de réserve». Les envois ultérieurs doivent être importés dans le délai d’une année à compter du placement sous régime douanier du premier envoi. Les denrées alimentaires, boissons alcooliques et tabacs manufacturés sont exclus de la liste de réserve.[^13]
 
-<sup>4</sup> Le droit à la vérification au sens de l’art. 36 de la loi du 18 mars 2005 sur les douanes est réservé. Si le bureau de douane entend vérifier l’envoi et que le destinataire souhaite que cela ait lieu à son domicile, il doit acquitter l’émolument prévu à cet effet.[^15]
+<sup>4</sup> Le droit à la vérification au sens de l’art. 36 de la loi du 18 mars 2005 sur les douanes est réservé. Si le bureau de douane entend vérifier l’envoi et que le destinataire souhaite que cela ait lieu à son domicile, il doit acquitter l’émolument prévu à cet effet.[^14]
 
 ## Section 4 Privilèges du personnel engagé à titre temporaire auprès <br>d’organisations internationales
 
 ###### Art. 11 Traitement des effets de déménagement
 
-<sup>1</sup> Les personnes engagées à titre temporaire peuvent importer, sous le régime douanier de l’admission temporaire et avec garantie des redevances d’entrée, les effets de déménagement destinés à leur usage ou à celui des membres de leur famille qui font partie de leur ménage.[^16]
+<sup>1</sup> Les personnes engagées à titre temporaire peuvent importer, sous le régime douanier de l’admission temporaire et avec garantie des redevances d’entrée, les effets de déménagement destinés à leur usage ou à celui des membres de leur famille qui font partie de leur ménage.[^15]
 
-<sup>2</sup> Elles doivent présenter au bureau de douane, en double exemplaire, la liste des effets à importer, établie en français, en allemand, en italien ou en anglais.[^17]
+<sup>2</sup> Elles doivent présenter au bureau de douane, en double exemplaire, la liste des effets à importer, établie en français, en allemand, en italien ou en anglais.[^16]
 
 <sup>3</sup> Cette facilité est accordée sous réserve de réexportation au terme du séjour en Suisse.
 
@@ -156,7 +152,7 @@ En cas d’importation d’objets par les personnes suivantes dans le cadre du t
 
 <sup>5</sup> L’importation de véhicules à moteur est régie par l’art. 26.
 
-## Section 5 Privilèges des missions permanentes ou autres représentations auprès des organisations intergouvernementales[^18] établies en Suisse
+## Section 5 Privilèges des missions permanentes ou autres représentations auprès des organisations intergouvernementales[^17] établies en Suisse
 
 ###### Art. 12 Privilèges des missions permanentes ou autres représentations auprès des organisations intergouvernementales
 
@@ -180,9 +176,9 @@ En cas d’importation d’objets par les personnes suivantes dans le cadre du t
 
 ###### Art. 14 Matériel officiel de bureau
 
-<sup>1</sup> Le matériel de bureau, les formulaires et les publications destinés à un usage officiel sont admis en franchise de redevances d’importation si une déclaration d’emploi signée par le chef de la délégation est présentée au bureau de douane d’entrée et si le matériel non utilisé est réexporté ou taxé.[^19]
+<sup>1</sup> Le matériel de bureau, les formulaires et les publications destinés à un usage officiel sont admis en franchise de redevances d’importation si une déclaration d’emploi signée par le chef de la délégation est présentée au bureau de douane d’entrée et si le matériel non utilisé est réexporté ou taxé.[^18]
 
-<sup>2</sup> Les meubles, machines de bureau et autres objets, tels que films, clichés de projection et appareils de radio et de télévision, destinés à un usage officiel, sont placés sous le régime douanier de l’admission temporaire avec garantie des redevances d’importation si une déclaration d’emploi signée par le chef de la délégation est présentée au bureau de douane d’entrée.[^20]
+<sup>2</sup> Les meubles, machines de bureau et autres objets, tels que films, clichés de projection et appareils de radio et de télévision, destinés à un usage officiel, sont placés sous le régime douanier de l’admission temporaire avec garantie des redevances d’importation si une déclaration d’emploi signée par le chef de la délégation est présentée au bureau de douane d’entrée.[^19]
 
 ###### Art. 15 Privilèges personnels
 
@@ -190,7 +186,7 @@ En cas d’importation d’objets par les personnes suivantes dans le cadre du t
 
 <sup>2</sup> Les chefs de délégations bénéficient, pendant la durée de la conférence ou de la réunion à laquelle ils participent, des mêmes privilèges.
 
-<sup>3</sup> Les délégués d’Etats membres et les délégués observateurs dont le rang est équivalent à celui d’un agent diplomatique ont droit, lorsqu’ils participent à une conférence ou à une réunion en Suisse, à la franchise douanière pour les objets importés dans leurs bagages personnels, ainsi que pour les boissons alcooliques et les tabacs destinés à leurs besoins personnels ou à des réceptions officielles. Ils sont exemptés de l’inspection de leurs bagages personnels. Ces personnes bénéficient également de l’exonération des droits sur le carburant (art. 28 et 29).
+<sup>3</sup> Les délégués d’États membres et les délégués observateurs dont le rang est équivalent à celui d’un agent diplomatique ont droit, lorsqu’ils participent à une conférence ou à une réunion en Suisse, à la franchise douanière pour les objets importés dans leurs bagages personnels, ainsi que pour les boissons alcooliques et les tabacs destinés à leurs besoins personnels ou à des réceptions officielles. Ils sont exemptés de l’inspection de leurs bagages personnels. Ces personnes bénéficient également de l’exonération des droits sur le carburant (art. 28 et 29).
 
 <sup>4</sup> Les membres du personnel administratif et technique ne jouissent pas de privilèges; cependant, l’inspection de leurs bagages personnels est réduite au strict minimum.
 
@@ -218,7 +214,7 @@ L’art. 14 est applicable.
 
 <sup>4</sup> Les autres fonctionnaires ne jouissent pas de privilèges; cependant, l’inspection de leurs bagages personnels est réduite au strict minimum.
 
-<sup>5</sup> Les délégués d’Etats membres et les délégués observateurs dont le rang est équivalent à celui d’un agent diplomatique ont droit, lorsqu’ils participent à une conférence ou à une réunion en Suisse, à la franchise douanière pour les objets importés dans leurs bagages personnels, ainsi que pour les boissons alcooliques et les tabacs destinés à leurs besoins personnels ou à des réceptions officielles. Ils sont exemptés de l’inspection de leurs bagages personnels. Ces personnes bénéficient également de l’exonération des droits sur le carburant (art. 28 et 29).
+<sup>5</sup> Les délégués d’États membres et les délégués observateurs dont le rang est équivalent à celui d’un agent diplomatique ont droit, lorsqu’ils participent à une conférence ou à une réunion en Suisse, à la franchise douanière pour les objets importés dans leurs bagages personnels, ainsi que pour les boissons alcooliques et les tabacs destinés à leurs besoins personnels ou à des réceptions officielles. Ils sont exemptés de l’inspection de leurs bagages personnels. Ces personnes bénéficient également de l’exonération des droits sur le carburant (art. 28 et 29).
 
 <sup>6</sup> Les membres du personnel administratif et technique ne jouissent pas de privilèges; l’inspection de leurs bagages personnels est réduite au strict minimum.
 
@@ -226,13 +222,13 @@ L’art. 14 est applicable.
 
 <sup>8</sup> Les experts de rang diplomatique en mission pour des organisations internationales bénéficient en outre de l’exonération des droits sur le carburant (art. 28 et 29).
 
-###### Art. 18a[^21] Conférences internationales
+###### Art. 18a[^20] Conférences internationales
 
-Sous réserve de dispositions particulières découlant de traités internationaux auxquels la Suisse est partie, les art. 17 et 18 s’appliquent par analogie aux conférences internationales visées à l’art. 2, al. 1, let. h, de la loi du 22 juin 2007 sur l’Etat hôte[^22]
+Sous réserve de dispositions particulières découlant de traités internationaux auxquels la Suisse est partie, les art. 17 et 18 s’appliquent par analogie aux conférences internationales visées à l’art. 2, al. 1, let. h, de la loi du 22 juin 2007 sur l’État hôte[^21]
 
-# Chapitre 3 Missions spéciales d’Etats étrangers
+# Chapitre 3 Missions spéciales d’États étrangers
 
-###### Art. 19[^23] Matériel officiel de bureau
+###### Art. 19[^22] Matériel officiel de bureau
 
 <sup>1</sup> Le matériel de bureau, les formulaires et les publications destinés à un usage officiel sont admis en franchise de redevances d’importation si une déclaration d’emploi signée par le chef de la mission spéciale est présentée au bureau de douane d’entrée et si le matériel non utilisé est réexporté ou taxé.
 
@@ -250,7 +246,7 @@ Sous réserve de dispositions particulières découlant de traités internationa
 
 ## Section 1 Véhicules à moteur
 
-###### Art. 21 Véhicules à moteur destinés aux organisations internationales<br>établies en Suisse et aux missions permanentes ou autres représentations auprès des organisations intergouvernementales
+###### Art. 21 Véhicules à moteur destinés aux organisations internationales établies en Suisse et aux missions permanentes ou autres représentations auprès des organisations intergouvernementales
 
 <sup>1</sup> Les organisations internationales établies en Suisse et les missions permanente ou autres représentations auprès des organisations intergouvernementales bénéficient du droit d’importer ou d’acheter en franchise de droits les véhicules à moteur destinés à leur usage officiel.
 
@@ -258,19 +254,19 @@ Sous réserve de dispositions particulières découlant de traités internationa
 
 <sup>3</sup> L’art. 1, al. 1 et 2, s’applique aux motocyclettes, motocycles légers et cyclomoteurs.
 
-###### Art. 22 Véhicules à moteur destinés aux fonctionnaires membres de la haute <br>direction, aux hauts fonctionnaires, ainsi qu’aux chefs de missions <br>et aux membres du personnel diplomatique, domiciliés en Suisse
+###### Art. 22 Véhicules à moteur destinés aux fonctionnaires membres de la haute direction, aux hauts fonctionnaires, ainsi qu’aux chefs de missions et aux membres du personnel diplomatique, domiciliés en Suisse
 
 <sup>1</sup> Les personnes citées aux art. 6 et 13, al. 1 et 2, bénéficient du droit d’importer ou d’acheter en franchise, tous les trois ans, une voiture de tourisme et un bateau à moteur destinés à leur usage personnel. Elles ont également le droit d’importer en franchise un avion destiné à leur usage personnel.
 
 <sup>2</sup> Les voitures de tourisme et les bateaux à moteur ne peuvent pas être aliénés durant une période de trois ans; les avions, durant une période illimitée.
 
-<sup>3</sup> La taxation à l’importation, la cession au sens de l’art. 24, al. 3, ou la réexportation définitive d’un véhicule à moteur admis en franchise en vertu des art. 21 et 22 donnent immédiatement droit à l’importation ou à l’achat d’un nouveau véhicule exonéré de redevances.[^24]
+<sup>3</sup> La taxation à l’importation, la cession au sens de l’art. 24, al. 3, ou la réexportation définitive d’un véhicule à moteur admis en franchise en vertu des art. 21 et 22 donnent immédiatement droit à l’importation ou à l’achat d’un nouveau véhicule exonéré de redevances.[^23]
 
-<sup>4</sup> Les voitures de tourisme, bateaux à moteur et avions que le requérant a utilisés à l’étranger pendant au moins six mois avant son entrée en fonction en Suisse sont admis en franchise conformément à l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^25].[^26]
+<sup>4</sup> Les voitures de tourisme, bateaux à moteur et avions que le requérant a utilisés à l’étranger pendant au moins six mois avant son entrée en fonction en Suisse sont admis en franchise conformément à l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^24].[^25]
 
 <sup>5</sup> L’art. 6, al. 1 et 2, s’applique aux motocyclettes, motocycles légers et cyclomoteurs.
 
-###### Art. 23 Véhicules à moteur destinés aux autres fonctionnaires, aux membres <br>du personnel administratif et technique et aux membres du personnel <br>de service des missions permanentes ou autres représentations auprès des organisations intergouvernementales
+###### Art. 23 Véhicules à moteur destinés aux autres fonctionnaires, aux membres du personnel administratif et technique et aux membres du personnel de service des missions permanentes ou autres représentations auprès des organisations intergouvernementales
 
 <sup>1</sup> Les personnes mentionnées aux art. 9 et 13, al. 3, domiciliées en Suisse, ont droit à l’occasion de leur première installation en Suisse ou de leur retour en Suisse après une absence minimale de trois ans, à l’importation ou à l’achat en franchise d’une voiture de tourisme et d’un bateau à moteur destinés à leur usage personnel.
 
@@ -278,7 +274,7 @@ Sous réserve de dispositions particulières découlant de traités internationa
 
 <sup>3</sup> Les véhicules ne peuvent pas être aliénés durant une période de trois ans.
 
-<sup>4</sup> Les voitures de tourisme, bateaux à moteur et avions que le requérant a utilisés à l’étranger pendant au moins six mois avant son entrée en fonction en Suisse sont admis en franchise conformément à l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^27].[^28]
+<sup>4</sup> Les voitures de tourisme, bateaux à moteur et avions que le requérant a utilisés à l’étranger pendant au moins six mois avant son entrée en fonction en Suisse sont admis en franchise conformément à l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^26].[^27]
 
 <sup>5</sup> L’art. 9, al. 1 et 2, s’applique aux motocyclettes, motocycles légers et cyclomoteurs.
 
@@ -300,7 +296,7 @@ Si le bénéficiaire est transféré officiellement à l’étranger dans le cad
 
 <sup>5</sup> Une attestation officielle de départ doit être adressée à la direction des douanes compétente.
 
-<sup>6</sup> ...[^29]
+<sup>6</sup> ...[^28]
 
 ###### Art. 25 Cessation des fonctions avec maintien du domicile en Suisse
 
@@ -310,7 +306,7 @@ Si le bénéficiaire est transféré officiellement à l’étranger dans le cad
 
 ###### Art. 26 Importation de véhicules à moteur par des organisations internationales, des missions permanentes ou autres représentations auprès des organisations intergouvernementales, ou des personnes n’ayant pas leur siège ou domicile en Suisse
 
-<sup>1</sup> Les véhicules à moteur importés par des organisations internationales, des missions permanentes ou autres représentations auprès des organisations intergouvernementales, ou des personnes désignées aux art. 17 et 18 sont admis en franchise si le détenteur s’engage sur formulaire spécial à ne pas les aliéner en Suisse à titre gratuit ou onéreux durant une période illimitée. Au terme du séjour temporaire de l’ayant droit, le véhicule doit être réexporté ou placé dans un entrepôt douanier ouvert ou dans un dépôt franc sous douane. Dans le cas contraire, les redevances d’importation sont dues, à moins qu’à la suite d’un changement de statut (p. ex. engagement définitif), une nouvelle exonération puisse être accordée.[^30]
+<sup>1</sup> Les véhicules à moteur importés par des organisations internationales, des missions permanentes ou autres représentations auprès des organisations intergouvernementales, ou des personnes désignées aux art. 17 et 18 sont admis en franchise si le détenteur s’engage sur formulaire spécial à ne pas les aliéner en Suisse à titre gratuit ou onéreux durant une période illimitée. Au terme du séjour temporaire de l’ayant droit, le véhicule doit être réexporté ou placé dans un entrepôt douanier ouvert ou dans un dépôt franc sous douane. Dans le cas contraire, les redevances d’importation sont dues, à moins qu’à la suite d’un changement de statut (p. ex. engagement définitif), une nouvelle exonération puisse être accordée.[^29]
 
 <sup>2</sup> L’art. 24, al. 4, ne s’applique pas à ces véhicules.
 
@@ -330,7 +326,7 @@ Bénéficient de l’exonération des droits sur le carburant pour les véhicule
 - d. les chefs de missions permanentes ou autres représentations auprès des organisations intergouvernementales et les membres du personnel diplomatique de ces missions;
 - e. les fonctionnaires d’organisations internationales mentionnés à l’art. 18, al. 1 et 3, lorsqu’ils se rendent en Suisse dans l’exercice de leurs fonctions;
 - f. les présidents de conférences et de réunions mentionnés à l’art. 15, al. 1, et à l’art. 18, al. 2;
-- g. les chefs de délégations mentionnés à l’art. 15, al. 2, ainsi que les délégués d’Etats membres et les délégués observateurs mentionnés à l’art. 15, al. 3, et à l’art. 18, al. 5, lorsqu’ils participent à une conférence ou à une réunion en Suisse;
+- g. les chefs de délégations mentionnés à l’art. 15, al. 2, ainsi que les délégués d’États membres et les délégués observateurs mentionnés à l’art. 15, al. 3, et à l’art. 18, al. 5, lorsqu’ils participent à une conférence ou à une réunion en Suisse;
 - h. les experts en mission pour les organisations internationales (art. 16, al. 2, et 18, al. 8);
 - i. les chefs et les membres de missions spéciales selon l’art. 20, al. 1 et 2, lorsqu’ils participent à une conférence ou à une réunion en Suisse.
 
@@ -338,22 +334,22 @@ Bénéficient de l’exonération des droits sur le carburant pour les véhicule
 
 <sup>1</sup>
 
-Tout ayant droit désirant s’approvisionner en carburant en franchise doit être porteur d’une carte de carburant, délivrée sur demande:[^31]
+Tout ayant droit désirant s’approvisionner en carburant en franchise doit être porteur d’une carte de carburant, délivrée sur demande:[^30]
 
 - a. par l’Office des Nations Unies à Genève
   - 1. pour l’organisation des Nations Unies et ses institutions spécialisées,
   - 2. pour les missions permanentes ou autres représentations auprès de l’Organisation des Nations Unies,
   - 3. pour les bénéficiaires cités à l’art. 28, let. e à h, dont la venue en Suisse est en relation avec l’organisation des Nations Unies;
-- b.[^32]
+- b.[^31]
   par la direction d’arrondissement des douanes de Genève:
   - 1. pour les autres organisations internationales établies à Genève,
   - 2. pour les missions permanentes ou autres représentations auprès de ces organisations,
   - 3. pour les bénéficiaires cités à l’art. 28, let. e à h, dont la venue en Suisse est en relation avec une organisation internationale autre que l’Organisation des Nations Unies,
   - 4. pour les bénéficiaires visés à l’art. 28, let. i;
-- c.[^33] par la direction d’arrondissement des douanes de Bâle pour la Banque des règlements internationaux;
-- d.[^34] par le bureau de douane de Berne pour les organisations internationales et les bureaux internationaux ayant leur siège ailleurs qu’à Genève.
+- c.[^32] par la direction d’arrondissement des douanes de Bâle pour la Banque des règlements internationaux;
+- d.[^33] par le bureau de douane de Berne pour les organisations internationales et les bureaux internationaux ayant leur siège ailleurs qu’à Genève.
 
-<sup>2</sup> Cette carte de carburant ne peut être délivrée qu’aux ayants droit qui s’engagent envers l’administration fédérale des douanes, sur une formule spéciale, à n’utiliser le carburant obtenu en franchise de droits que pour le véhicule à moteur spécifié dans l’engagement et servant
+<sup>2</sup> Cette carte de carburant ne peut être délivrée qu’aux ayants droit qui s’engagent envers l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^34], sur une formule spéciale, à n’utiliser le carburant obtenu en franchise de droits que pour le véhicule à moteur spécifié dans l’engagement et servant
 
 - a. soit à l’usage officiel de l’organisation internationale et de la mission permanente ou autre représentation auprès des organisations intergouvernementales;
 - b. soit à l’usage exclusif de l’ayant droit ou à celui des membres de sa famille qui font partie de son ménage.
@@ -368,7 +364,7 @@ Tout ayant droit désirant s’approvisionner en carburant en franchise doit êt
 
 ###### Art. 30
 
-<sup>1</sup> Les organisations internationales, les missions permanentes ou autres représentations auprès des organisations intergouvernementales ainsi que les délégués des Etats membres et les délégués observateurs sont habilités à expédier et à recevoir, dans des valises scellées, de la correspondance officielle ainsi que des objets destinés à un usage officiel.
+<sup>1</sup> Les organisations internationales, les missions permanentes ou autres représentations auprès des organisations intergouvernementales ainsi que les délégués des États membres et les délégués observateurs sont habilités à expédier et à recevoir, dans des valises scellées, de la correspondance officielle ainsi que des objets destinés à un usage officiel.
 
 <sup>2</sup> Les experts en mission sont habilités à recevoir des valises scellées.
 
@@ -410,7 +406,7 @@ Les redevances payées en cas de taxation définitive à l’importation ne sont
 
 ###### Art. 35[^39] Garantie des redevances d’entrée
 
-Pour les cas où la présente ordonnance prévoit l’admission en franchise temporaire dans le régime de l’admission temporaire, l’administration des douanes peut, si l’organisation ou la mission concernée souscrit un engagement correspondant, considérer les redevances d’entrée comme garanties.
+Pour les cas où la présente ordonnance prévoit l’admission en franchise temporaire dans le régime de l’admission temporaire, l’OFDF peut, si l’organisation ou la mission concernée souscrit un engagement correspondant, considérer les redevances d’entrée comme garanties.
 
 ###### Art. 36 Représentation
 
@@ -418,7 +414,7 @@ Dans les cas où la présente ordonnance autorise le chef de l’organisation ou
 
 ###### Art. 37 Collaboration
 
-Conformément aux accords conclus avec la Suisse, les organisations internationales concernées et l’administration des douanes coopèrent en vue de faciliter l’application de la présente ordonnance et de prévenir les abus.
+Conformément aux accords conclus avec la Suisse, les organisations internationales concernées et l’OFDF coopèrent en vue de faciliter l’application de la présente ordonnance et de prévenir les abus.
 
 ###### Art. 38 Ayants droit
 
@@ -467,7 +463,7 @@ En tant que la présente ordonnance n’en dispose pas autrement, les dispositio
 
 ###### Art. 45[^45] Exécution
 
-L’Administration fédérale des douanes exécute la présente ordonnance.
+L’OFDF exécute la présente ordonnance.
 
 ###### Art. 46 Abrogation du droit en vigueur
 
@@ -555,49 +551,49 @@ Organisation internationale pour l’alimentation et l’agriculture (FAO)
 
 Organisation mondiale du tourisme (OMT)
 
-[^1]: RO 1985 1819
-[^2]: RS 631.0
-[^3]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^4]: RS 192.12
-[^5]: Introduit par le ch. 8 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte (RS 192.121).
-[^6]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^7]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^8]: Abrogé par le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RS 631.01).
-[^9]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^10]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^11]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^12]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^13]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^14]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^15]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^16]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^17]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^18]: Nouvelle expression selon le ch. 8 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte (RS 192.121). Il a été tenu de cette modification dans tout le présent texte.
-[^19]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^20]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^21]: Introduit par le ch. 8 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte (RS 192.121).
-[^22]: RS 192.12
-[^23]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^24]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^25]: RS 631.01
-[^26]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^27]: RS 631.01
-[^28]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^29]: Abrogé par le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RS 631.01).
-[^30]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^31]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^32]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^33]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^34]: Introduite par le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^35]: Abrogé par le ch. I de l’O du 23 août 1989 (RO 1989 1768).
-[^36]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^37]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^38]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^39]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
+[^1]: RS 631.0
+[^2]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^3]: RS 192.12
+[^4]: Introduit par l’annexe ch. 8 de l’O du 7 déc. 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637).
+[^5]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^6]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^7]: Abrogé par l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1469).
+[^8]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^9]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^10]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^11]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^12]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^13]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^14]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^15]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^16]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^17]: Nouvelle expression selon l’annexe ch. 8 de l’O du 7 déc. 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637). Il a été tenu de cette modification dans tout le présent texte.
+[^18]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^19]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^20]: Introduit par l’annexe ch. 8 de l’O du 7 déc. 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637).
+[^21]: RS 192.12
+[^22]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^23]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^24]: RS 631.01
+[^25]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^26]: RS 631.01
+[^27]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^28]: Abrogé par l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1469).
+[^29]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^30]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^31]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^32]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^33]: Introduite par l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^34]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^35]: Abrogé par le ch. I de l’O du 23 août 1989, avec effet au 1er janv. 1990 (RO 1989 1768).
+[^36]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^37]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^38]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^39]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^40]: RS 210
-[^41]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^42]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^43]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^44]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^45]: Nouvelle teneur selon le ch. 14 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
+[^41]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^42]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^43]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^44]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^45]: Nouvelle teneur selon l’annexe 4 ch. 14 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^46]: Non publié au RO.

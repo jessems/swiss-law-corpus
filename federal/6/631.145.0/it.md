@@ -4,18 +4,16 @@ sr: "631.145.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819"
 title: "Ordinanza del 13 novembre 1985 concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819/20080101/it/xml/fedlex-data-admin-ch-eli-cc-1985-1819_1819_1819-20080101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1985-1819_1819_1819-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
 631.145.0
 
-Ordinanza
+Ordinanza<br>concernente i privilegi doganali delle organizzazioni <br>internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri
 
-concernente i privilegi doganali delle organizzazioni <br>internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri
-
-del 13 novembre 1985 (Stato 1° gennaio 2008)
+del 13 novembre 1985 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -41,7 +39,7 @@ ordina:
 
 Gli invii devono essere indirizzati e destinati a un’organizzazione internazionale o a un suo servizio speciale (segretariato, biblioteca, economato, ecc.).
 
-###### Art. 3[^6] Invii giungenti in Svizzera per ferrovia, su strada, per via aerea,<br>per posta e per corriere o da un deposito doganale aperto, <br>da un deposito di merci di gran consumo o da un deposito<br>franco doganale svizzeri
+###### Art. 3[^6] Invii giungenti in Svizzera per ferrovia, su strada, per via aerea, per posta e per corriere o da un deposito doganale aperto, da un deposito di merci di gran consumo o da un deposito franco doganale svizzeri
 
 <sup>1</sup> Fatto salvo il capoverso 4, gli invii giungenti per ferrovia, su strada, per via aerea, per posta e per corriere o da un deposito doganale aperto, da un deposito di merci di gran consumo o da un deposito franco doganale svizzeri sono avviati all’ufficio doganale più vicino alla sede dell’organizzazione destinataria. La domanda di imposizione in franchigia dev’essere presentata a tale ufficio doganale mediante un modulo di dichiarazione speciale.
 
@@ -59,7 +57,7 @@ Gli invii devono essere indirizzati e destinati a un’organizzazione internazio
 
 Gli invii di stampati, libri e pubblicazioni spediti per posta e per corriere o per posta aerea, indirizzati alle organizzazioni internazionali e destinati esclusivamente al loro uso, sono consegnati ai destinatari senza il modulo di dichiarazione speciale menzionato all’articolo 3 capoverso 2.
 
-## Sezione 2: Privilegi dei funzionari membri dell’alta direzione e dei funzionari<br>superiori
+## Sezione 2: Privilegi dei funzionari membri dell’alta direzione e dei funzionari superiori
 
 ###### Art. 6 Estensione della franchigia
 
@@ -155,9 +153,9 @@ In caso d’importazione di oggetti nel traffico turistico, da parte delle perso
 
 <sup>5</sup> Per l’importazione di veicoli a motore fanno stato le disposizioni dell’articolo 26.
 
-## Sezione 5: Privilegi delle missioni permanenti o altre rappresentanze<br>presso le organizzazioni intergovernative presso le organizzazioni<br>internazionali con sede in Svizzera
+## Sezione 5: Privilegi delle missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative presso le organizzazioni internazionali con sede in Svizzera
 
-###### Art. 12 Privilegi delle missioni permanenti o altre rappresentanze<br>presso le organizzazioni intergovernative
+###### Art. 12 Privilegi delle missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative
 
 <sup>1</sup> Le missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative presso le organizzazioni internazionali hanno diritto all’importazione in franchigia degli oggetti destinati al loro uso ufficiale.
 
@@ -257,7 +255,7 @@ Fatte salve le disposizioni particolari derivanti da trattati internazionali di 
 
 <sup>3</sup> Per le motociclette, i motocicli leggeri e i ciclomotori fanno stato le disposizioni dell’articolo 1 capoversi 1 e 2.
 
-###### Art. 22 Veicoli a motore destinati ai funzionari membri dell’alta direzione, <br>ai funzionari superiori, nonché ai capi di missioni e ai membri del personale diplomatico, domiciliati in Svizzera
+###### Art. 22 Veicoli a motore destinati ai funzionari membri dell’alta direzione, ai funzionari superiori, nonché ai capi di missioni e ai membri del personale diplomatico, domiciliati in Svizzera
 
 <sup>1</sup> Le persone designate agli articoli 6 e 13 capoversi 1 e 2, fruiscono del diritto d’importare o di acquistare in franchigia, ogni tre anni, una vettura da turismo e un motoscafo destinati al loro uso personale. Esse sono parimenti abilitate ad importare in franchigia un aeromobile destinato al loro uso personale.
 
@@ -269,7 +267,7 @@ Fatte salve le disposizioni particolari derivanti da trattati internazionali di 
 
 <sup>5</sup> Per le motociclette, i motocicli leggeri e i ciclomotori fanno stato le disposizioni dell’articolo 6 capoversi 1 e 2.
 
-###### Art. 23 Veicoli a motore destinati agli altri funzionari, ai membri del personale amministrativo e tecnico e ai membri del personale di servizio <br>delle missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative
+###### Art. 23 Veicoli a motore destinati agli altri funzionari, ai membri del personale amministrativo e tecnico e ai membri del personale di servizio delle missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative
 
 <sup>1</sup> Le persone menzionate agli articoli 9 e 13 capoverso 3 domiciliate in Svizzera hanno diritto, in occasione del loro primo insediamento in Svizzera o all’atto del loro ritorno in Svizzera dopo un’assenza di almeno tre anni, all’importazione o all’acquisto in franchigia di un’autovettura e di un motoscafo destinati al loro uso personale.
 
@@ -301,13 +299,13 @@ Se il beneficiario è trasferito ufficialmente all’estero nell’ambito della 
 
 <sup>6</sup> …[^29]
 
-###### Art. 25 Cessazione delle funzioni con mantenimento del domicilio<br>in Svizzera
+###### Art. 25 Cessazione delle funzioni con mantenimento del domicilio in Svizzera
 
 <sup>1</sup> Allorché il detentore di un veicolo a motore ammesso in franchigia giusta gli articoli 22 o 23 non ha più diritto alle agevolezze concesse e mantiene il suo domicilio legale in Svizzera, il veicolo in parola è soggetto al pagamento dei tributi d’entrata.
 
 <sup>2</sup> Per tener conto del periodo di tempo trascorso dopo l’ammissione in franchigia, possono essere accordate le riduzioni previste all’articolo 24 capoverso 4.
 
-###### Art. 26 Importazione di veicoli a motore da parte di organizzazioni internazionali, di missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative, o di persone non aventi la loro sede<br>o il loro domicilio in Svizzera
+###### Art. 26 Importazione di veicoli a motore da parte di organizzazioni internazionali, di missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative, o di persone non aventi la loro sede o il loro domicilio in Svizzera
 
 <sup>1</sup> I veicoli a motore importati da organizzazioni internazionali, da missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative o dalle persone designate agli articoli 17 e 18 sono ammessi in franchigia allorché il detentore s’impegna, su modulo speciale, a non cedere il veicolo in Svizzera, né gratuitamente né verso compenso, per una durata illimitata. Alla fine del soggiorno temporaneo dell’avente diritto il veicolo dev’essere riesportato o immesso in un deposito doganale aperto o in un deposito franco doganale. Diversamente, i tributi d’entrata sono dovuti, tranne se per effetto del cambiamento delle condizioni (ad es. assunzione definitiva, ecc.) si possa concedere una nuova esenzione.[^30]
 
@@ -350,14 +348,16 @@ Beneficiano dell’esenzione dai tributi sul carburante per i veicoli ufficiali 
 - c.[^32] dalla Direzione di circondario delle dogane di Basilea per la Banca dei regolamenti internazionali;
 - d.[^33] dall’ufficio doganale di Berna per le organizzazioni internazionali e gli uffici internazionali aventi la loro sede in una località diversa da Ginevra.
 
-<sup>2</sup> Tale carta di carburante può essere rilasciata solo agli aventi diritto che s’impegnano verso l’amministrazione federale delle dogane, su modulo speciale, ad utilizzare il carburante ottenuto in franchigia di tributi solo per il veicolo a motore designato nell’impegno ed adibito
+<sup>2</sup>
+
+Tale carta di carburante può essere rilasciata solo agli aventi diritto che s’impegnano verso l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^34], su modulo speciale, ad utilizzare il carburante ottenuto in franchigia di tributi solo per il veicolo a motore designato nell’impegno ed adibito:
 
 - a. sia all’uso ufficiale dell’organizzazione internazionale o della missione permanente o altra rappresentanza presso le organizzazioni intergovernative;
 - b. sia all’uso esclusivo dell’avente diritto o dei membri della sua famiglia appartenenti alla sua economia domestica.
 
 <sup>3</sup> Il carburante è fornito, su presentazione della carta di carburante, dai detentori di colonne distributrici designati dalla Direzione generale delle dogane.
 
-<sup>4</sup> …[^34]
+<sup>4</sup> …[^35]
 
 <sup>5</sup> La carta di carburante dev’essere restituita senza indugio all’ufficio emittente allorché il veicolo in parola è alienato o se il titolare della carta di carburante non ha più diritto alla franchigia.
 
@@ -387,7 +387,7 @@ Beneficiano dell’esenzione dai tributi sul carburante per i veicoli ufficiali 
 
 <sup>1</sup> Conformemente agli accordi internazionali conclusi con la Svizzera, gli oggetti importati in franchigia in base alla presente ordinanza, nonché gli oggetti esportati non soggiacciono a divieti o a restrizioni d’importazione o d’esportazione d’indole economica o finanziaria.
 
-<sup>2</sup> Sono fatte salve le altre disposizioni della legislazione federale, segnatamente i provvedimenti relativi alla sanità pubblica, alle epizoozie, al trasferimento di beni culturali, alla conservazione delle specie e alla protezione dei vegetali.[^35]
+<sup>2</sup> Sono fatte salve le altre disposizioni della legislazione federale, segnatamente i provvedimenti relativi alla sanità pubblica, alle epizoozie, al trasferimento di beni culturali, alla conservazione delle specie e alla protezione dei vegetali.[^36]
 
 ###### Art. 32 Alienazione di oggetti ammessi in franchigia
 
@@ -397,17 +397,17 @@ Beneficiano dell’esenzione dai tributi sul carburante per i veicoli ufficiali 
 
 <sup>3</sup> I tributi non sono riscossi sugli oggetti giusta il capoverso 1 (ad eccezione delle bevande alcoliche e dei manufatti di tabacco) ceduti alla scadenza di un anno a contare dalla loro importazione.
 
-###### Art. 33[^36] Imposizione posticipata all’importazione
+###### Art. 33[^37] Imposizione posticipata all’importazione
 
 Fatte salve le disposizioni che prevedono agevolazioni, tutte le prescrizioni relative all’importazione sono applicabili all’atto dell’imposizione posticipata degli oggetti precedentemente ammessi in franchigia in virtù della presente ordinanza.
 
-###### Art. 34[^37] Rimborso dei tributi d’entrata
+###### Art. 34[^38] Rimborso dei tributi d’entrata
 
 I tributi pagati nell’ambito dell’imposizione definitiva all’importazione non sono rimborsati, nemmeno se in base alla presente ordinanza fosse stato possibile concedere l’ammissione in franchigia.
 
-###### Art. 35[^38] Garanzia dei tributi d’entrata
+###### Art. 35[^39] Garanzia dei tributi d’entrata
 
-Qualora la presente ordinanza preveda l’ammissione in franchigia temporanea nel regime dell’ammissione temporanea, l’amministrazione delle dogane può considerare garantiti i tributi d’entrata, se l’organizzazione o la missione interessata assume un adeguato impegno.
+Qualora la presente ordinanza preveda l’ammissione in franchigia temporanea nel regime dell’ammissione temporanea, l’UDSC può considerare garantiti i tributi d’entrata, se l’organizzazione o la missione interessata assume un adeguato impegno.
 
 ###### Art. 36 Rappresentanza
 
@@ -415,7 +415,7 @@ Ove la presente ordinanza autorizzi il capo dell’organizzazione o la missione 
 
 ###### Art. 37 Collaborazione
 
-Conformemente agli accordi conclusi con la Svizzera, le organizzazioni internazionali interessate e l’amministrazione delle dogane cooperano al fine di facilitare l’applicazione della presente ordinanza e di prevenire gli abusi.
+Conformemente agli accordi conclusi con la Svizzera, le organizzazioni internazionali interessate e l’UDSC cooperano al fine di facilitare l’applicazione della presente ordinanza e di prevenire gli abusi.
 
 ###### Art. 38 Aventi diritto
 
@@ -439,7 +439,7 @@ La presente ordinanza non è applicabile alle persone di nazionalità svizzera.
 
 ###### Art. 42 Nozione di domicilio
 
-Allorché entra in linea di conto il domicilio in Svizzera, esso è definito secondo gli articoli 23 e seguenti del Codice civile svizzero[^39].
+Allorché entra in linea di conto il domicilio in Svizzera, esso è definito secondo gli articoli 23 e seguenti del Codice civile svizzero[^40].
 
 ###### Art. 43 Delegazione di competenze
 
@@ -448,9 +448,9 @@ Allorché entra in linea di conto il domicilio in Svizzera, esso è definito sec
 Le competenze in materia d’applicazione della presente ordinanza sono fissate come segue:
 
 - a. la Direzione delle dogane di Ginevra è competente per il trattamento delle questioni relative alle organizzazioni e conferenze internazionali con sede, risp. indette definitivamente o temporaneamente a Ginevra, nonché alle missioni permanenti o altre rappresentanze presso le organizzazioni intergovernative o d’osservazione presso quest’ultime;
-- b.[^40] gli uffici doganali di Bardonnex (Genève–Routes), Ginevra–La Praille e Ginevra–aeroporto sono competenti, secondo il genere di traffico, per il trattamento doganale degli invii giungenti per ferrovia, per posta, per corriere, per via aerea, su strada o da un deposito doganale aperto, da un deposito di merci di gran consumo o da un deposito franco doganale e indirizzati alle organizzazioni e missioni menzionate nella succitata lettera a. La Direzione di circondario delle dogane di Ginevra può limitare talune imposizioni a un determinato ufficio doganale;
+- b.[^41] gli uffici doganali di Bardonnex (Genève–Routes), Ginevra–La Praille e Ginevra–aeroporto sono competenti, secondo il genere di traffico, per il trattamento doganale degli invii giungenti per ferrovia, per posta, per corriere, per via aerea, su strada o da un deposito doganale aperto, da un deposito di merci di gran consumo o da un deposito franco doganale e indirizzati alle organizzazioni e missioni menzionate nella succitata lettera a. La Direzione di circondario delle dogane di Ginevra può limitare talune imposizioni a un determinato ufficio doganale;
 - c. l’ufficio doganale di Berna è competente al trattamento delle questioni concernenti le organizzazioni e conferenze internazionali con sede, risp. indette definitivamente o temporaneamente a Berna;
-- d.[^41] la direzione di circondario delle dogane nella cui giurisdizione si trova la sede di un’organizzazione internazionale o nella quale è tenuta una conferenza prevista nella presente ordinanza è incaricata della sua corretta applicazione, segnatamente, in modo generale, per quanto concerne il trattamento di persone nel traffico turistico.
+- d.[^42] la direzione di circondario delle dogane nella cui giurisdizione si trova la sede di un’organizzazione internazionale o nella quale è tenuta una conferenza prevista nella presente ordinanza è incaricata della sua corretta applicazione, segnatamente, in modo generale, per quanto concerne il trattamento di persone nel traffico turistico.
 
 <sup>2</sup> In tutti i casi rientranti nelle loro competenze detti uffici trattano direttamente con le organizzazioni aventi la loro sede in Svizzera e con i richiedenti.
 
@@ -462,13 +462,13 @@ Per quanto la presente ordinanza non prevede diversamente, sono applicabili le d
 
 # Capitolo settimo: Disposizioni finali
 
-###### Art. 45[^42] Esecuzione
+###### Art. 45[^43] Esecuzione
 
-L’Amministrazione federale delle dogane esegue la presente ordinanza.
+L’UDSC esegue la presente ordinanza.
 
 ###### Art. 46 Abrogazione del precedente regolamento
 
-Il Regolamento doganale del 23 aprile 1952[^43] concernente l’Organizzazione delle Nazioni Unite e le istituzioni specializzate connesse è abrogato.
+Il Regolamento doganale del 23 aprile 1952[^44] concernente l’Organizzazione delle Nazioni Unite e le istituzioni specializzate connesse è abrogato.
 
 ###### Art. 47 Entrata in vigore
 
@@ -494,7 +494,7 @@ Banca dei regolamenti internazionali (BRI)
 
 Comitato intergovernativo per le migrazioni (CIM)
 
-Commissione del diritto internazionale (= organo dell’Assemblea generale <br>dell’Organizzazione delle Nazioni Unite)
+Commissione del diritto internazionale (= organo dell’Assemblea generale dell’Organizzazione delle Nazioni Unite)
 
 ICITO, vedi Accordo generale su le tariffe doganali e il commercio (GATT)
 
@@ -514,7 +514,7 @@ Organizzazione mondiale della sanità (OMS)
 
 Ufficio centrale dei trasporti internazionali per ferrovia (OCTI)
 
-Ufficio dell’Organizzazione delle Nazioni Unite per lo sviluppo industriale <br>(ONUDI) di Zurigo
+Ufficio dell’Organizzazione delle Nazioni Unite per lo sviluppo industriale (ONUDI) di Zurigo
 
 Ufficio internazionale di educazione (BIE)
 
@@ -553,45 +553,46 @@ Organizzazione per l’alimentazione e l’agricoltura (FAO)
 Organizzazione per l’educazione, le scienze e la cultura (UNESCO)
 
 [^1]: RS 631.0
-[^2]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
+[^2]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^3]: RS 192.12
-[^4]: Introdotto dal n. 8 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
-[^5]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^6]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^7]: Abrogato dal n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, con effetto dal 1° mag. 2007 (RS 631.01).
-[^8]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^9]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^10]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^11]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^12]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^13]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^14]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^15]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^16]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^17]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^18]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^19]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^20]: Introdotto n. 8 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+[^4]: Introdotto dall’all. n. 8 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637).
+[^5]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^6]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^7]: Abrogato dall’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1469).
+[^8]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^9]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^10]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^11]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^12]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^13]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^14]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^15]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^16]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^17]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^18]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^19]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^20]: Introdotto dall’all. n. 8 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637).
 [^21]: RS 192.12
-[^22]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^23]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
+[^22]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^23]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^24]: RS 631.01
-[^25]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
+[^25]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^26]: RS 631.01
-[^27]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^28]: Nuova espr. giusta il n. 8 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121). Di detta modifica é stato tenuto conto in tutto il presente testo.
-[^29]: Abrogato dal n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, con effetto dal 1° mag. 2007 (RS 631.01).
-[^30]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^31]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^32]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^33]: Introdotta dal n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^34]: Abrogato dal n. I dell’O del 23 ago. 1989 (RU 1989 1768).
-[^35]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^36]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^37]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^38]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^39]: RS 210
-[^40]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^41]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^42]: Nuovo testo giusta il n. 14 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^43]: Non pubblicato nella RU.
+[^27]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^28]: Nuova espr. giusta l’all. n. 8 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637). Di detta mod. é stato tenuto conto in tutto il presente testo.
+[^29]: Abrogato dall’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1469).
+[^30]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^31]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^32]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^33]: Introdotta dall’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^34]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^35]: Abrogato dal n. I dell’O del 23 ago. 1989, con effetto dal 1° gen. 1990 (RU 1989 1768).
+[^36]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^37]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^38]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^39]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^40]: RS 210
+[^41]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^42]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^43]: Nuovo testo giusta l’all. 4 n. 14 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^44]: Non pubblicato nella RU.
