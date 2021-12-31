@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/114"
 title: "Verordnung vom 7. Dezember 2012 über die Deklaration von Pelzen und Pelzprodukten (Pelzdeklarationsverordnung)"
 short: "PelzV"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2013-114-20200401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/114/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-114-20220101-de-xml-8.xml"
 format: "akn"
 ---
 
 944.022
 
-Verordnung<br>über die Deklaration von Pelzen und Pelzprodukten
+Verordnung <br>über die Deklaration von Pelzen und Pelzprodukten
 
 (Pelzdeklarationsverordnung)
 
-vom 7. Dezember 2012 (Stand am 1. April 2020)
+vom 7. Dezember 2012 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -97,7 +97,7 @@ Bei Produkten, die aus mehr als drei Fellen verschiedener Tierarten, Herkunftsor
 
 <sup>2</sup> Es kann private und öffentliche Stellen für den Vollzug der Kontrolle beiziehen.
 
-<sup>3</sup> Es kann von der Eidgenössischen Zollverwaltung für eine festgesetzte Zeitdauer Meldungen von Einfuhrzollanmeldungsdaten genau bezeichneter Pelze und Pelzprodukte verlangen.
+<sup>3</sup> Es kann vom Bundesamt für Zoll und Grenzsicherheit[^11] für eine festgesetzte Zeitdauer Meldungen von Einfuhrzollanmeldungsdaten genau bezeichneter Pelze und Pelzprodukte verlangen.
 
 ###### Art. 10 Durchführung der Kontrolle
 
@@ -112,7 +112,7 @@ Die Kontrollen des BLV erfolgen:
 
 <sup>3</sup> Ergibt die Kontrolle, dass die Deklaration den Vorschriften dieser Verordnung nicht entspricht, so informiert das BLV die Person, die den Pelz oder das Pelzprodukt an Konsumentinnen und Konsumenten abgibt, über das Ergebnis der Kontrolle und gibt ihr Gelegenheit zur Stellungnahme.
 
-<sup>4</sup> Wird die Deklaration nicht innerhalb der vom BLV gesetzten Frist berichtigt, so verfügt das BLV die Berichtigung der Deklaration.[^11]
+<sup>4</sup> Wird die Deklaration nicht innerhalb der vom BLV gesetzten Frist berichtigt, so verfügt das BLV die Berichtigung der Deklaration.[^12]
 
 ###### Art. 11 Gebühren
 
@@ -122,11 +122,11 @@ Die Kontrollen des BLV erfolgen:
 
 <sup>3</sup> Der Stundenansatz beträgt 200 Franken.
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^12].
+<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^13].
 
 # 4. Abschnitt: Strafandrohungen
 
-###### Art. 12[^13]
+###### Art. 12[^14]
 
 Wer gegen die Vorschriften zur Deklaration nach den Artikeln 2*a*–7 verstösst, wird nach Artikel 11 des Konsumenteninformationsgesetzes vom 5. Oktober 1990 bestraft.
 
@@ -134,13 +134,13 @@ Wer gegen die Vorschriften zur Deklaration nach den Artikeln 2*a*–7 verstösst
 
 ###### Art. 13 Änderung bisherigen Rechts
 
-…[^14]
+…[^15]
 
 ###### Art. 14 Übergangsbestimmung
 
 Pelze und Pelzprodukte, die den Bestimmungen dieser Verordnung nicht entsprechen, dürfen noch bis zum 28. Februar 2014 an Konsumentinnen und Konsumenten abgeben werden.
 
-###### Art. 14a[^15] Übergangsbestimmung zur Änderung vom 19. Februar 2020
+###### Art. 14a[^16] Übergangsbestimmung zur Änderung vom 19. Februar 2020
 
 Pelze und Pelzprodukte, die den Bestimmungen der Änderung vom 19. Februar 2020 nicht entsprechen, dürfen noch bis zum 31. August 2020 nach bisherigem Recht deklariert werden und danach noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -150,16 +150,17 @@ Diese Verordnung tritt am 1. März 2013 in Kraft
 
 [^1]: SR 944.0
 [^2]: SR 172.010
-[^3]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^4]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^5]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^6]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^7]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^8]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^9]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^11]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^12]: SR 172.041.1
-[^13]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
-[^14]: Die Änderung kann unter AS 2013 579 konsultiert werden.
-[^15]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^3]: Eingefügt durch Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^4]: Fassung gemäss Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^5]: Eingefügt durch Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^6]: Fassung gemäss Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^7]: Fassung gemäss Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^8]: Fassung gemäss Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^9]: Fassung gemäss Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (AS 2004 4937) auf den 1. Januar 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Oktober 2015 (SR 170.512.1) auf den 1. Januar 2022 angepasst (AS 2021 589).
+[^12]: Fassung gemäss Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^13]: SR 172.041.1
+[^14]: Fassung gemäss Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
+[^15]: Die Änderung kann unter AS 2013 579 konsultiert werden.
+[^16]: Eingefügt durch Ziff. I der V vom 19. Februar 2020, in Kraft seit 1. April 2020 (AS 2020 611).
