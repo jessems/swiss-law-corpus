@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192886/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "pdf"
 ---
@@ -52,9 +52,9 @@ Schaffhauser Rechtsbuch 1997
 813.501
 
 V zum Altersbetreuungs- und Pflegegesetz
-
 c) Genehmigung von Leistungsaufträgen und Verträgen der Gemeinden mit Heimen und Diensten im Sinne von Art. 6 des Gesetzes.
 §3
+
 Aufgaben des
 Gesundheitsamtes
 
@@ -153,7 +153,6 @@ Schaffhauser Rechtsbuch 1997
 813.501
 
 V zum Altersbetreuungs- und Pflegegesetz
-
 c) Massnahmen zur Qualitätssicherung nach einer standardisierten
 Methode getroffen werden,
 d) die Rechnungsführung und -prüfung nach anerkannten Regeln
@@ -164,6 +163,7 @@ g) die Aufgaben des Aufsichtsorgans, das die Geschäftsführung
 überwacht und allfällige Beschwerden gegen die Heimleitung
 entgegennimmt, geklärt sind.
 §9
+
 Ärztlicher Dienst
 
 Die Trägerschaft des Heimes bezeichnet eine Ärztin bzw. einen Arzt,
@@ -176,8 +176,8 @@ d) Überwachung einer korrekten Deklaration der Pflegebedürftigkeit von Heimbew
 Sozialversicherungen in Absprache mit der Heimleitung und dem
 Pflegedienst sowie allfälligen weiteren involvierten Ärztinnen und
 Ärzten.
-
 § 10
+
 Informationsund
 Auskunftspflicht
 
@@ -526,7 +526,6 @@ Schaffhauser Rechtsbuch 1997
 813.501
 
 V zum Altersbetreuungs- und Pflegegesetz
-
 heitsamt jährlich bis Ende Juni nach dessen Weisungen folgende
 Unterlagen zu: 8)
 a) Betriebsrechnung;
@@ -574,8 +573,8 @@ Schaffhauser Rechtsbuch 1997
 813.501
 
 V zum Altersbetreuungs- und Pflegegesetz
-
 § 29a 10)
+
 Pflegeleistungen in Heimen sind mit dem Pflegebedarfserhebungs- Stationäre
 system BESA zu erfassen (LK Version 2020). Mit Zustimmung des Heimpflege
 Gesundheitsamtes können in begründeten Ausnahmefällen auch
@@ -709,7 +708,6 @@ Spitäler
 Schaffhausen 8)
 
 V zum Altersbetreuungs- und Pflegegesetz
-
 § 29b 10)
 Die Gemeindebeiträge zur Restfinanzierung ambulanter Pflegeleistungen gemäss Art. 7 Abs. 2 KLV durch zugelassene Anbieter ohne
 öffentlichen Leistungsauftrag werden auf deren begründeten Antrag
@@ -806,7 +804,6 @@ Schaffhauser Rechtsbuch 1997
 813.501
 
 V zum Altersbetreuungs- und Pflegegesetz
-
 Die Voraussetzungen gemäss § 7 und § 8 dieser Verordnung, soweit sie die bisherigen Anforderungen übersteigen, sind spätestens
 Ende 2010 zu erfüllen. Das Departement des Innern kann in begründeten Fällen und auf Antrag Ausnahmen genehmigen.
 
@@ -881,7 +878,7 @@ Rahmen ihrer Zuständigkeiten.
 Für die Restfinanzierung der Spitalexternen Onkologiepflege Pflege zu
 (SEOP) der Krebsliga Schaffhausen gelten Pflegerestkosten in der Hause durch
 ohne
-Höhe von Fr. 42.00 je KLV-Stunde (Fr. 3.50 je 5-Minuten-Einheit). Anbieter
+Höhe von Fr. 54.00 je KLV-Stunde (Fr. 4.50 je 5-Minuten-Einheit). 19) Anbieter
 Leistungs2
 Für die Restfinanzierung ambulanter Pflegeleistungen, die durch auftrag
 Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden (§
@@ -908,20 +905,18 @@ Rechts
 Inkrafttreten
 Diese Verordnung tritt auf den 1. April 2009 in Kraft.
 Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
-
 1
 2
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 17
 
 813.501
 
 V zum Altersbetreuungs- und Pflegegesetz
-
 Fussnoten:
 1)
 2)
@@ -939,6 +934,7 @@ Fussnoten:
 16)
 17)
 18)
+19)
 
 18
 
@@ -967,5 +963,7 @@ Fassung gemäss RRB vom 3. Dezember 2019, in Kraft getreten am
 1. Januar 2020 (Amtsblatt 2019, S. 2051).
 Fassung gemäss RRB vom 15. Dezember 2020, in Kraft getreten am
 1. Januar 2021 (Amtsblatt 2020, S. 2256).
+Fassung gemäss RRB vom 21. Dezember 2021, in Kraft getreten am
+1. Januar 2022 (Amtsblatt 2021, S. 2356).
 
 Schaffhauser Rechtsbuch 1997
