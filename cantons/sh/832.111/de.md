@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192889/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -145,10 +145,10 @@ Schaffhauser Rechtsbuch 1997
 832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
 versicherer melden der AHV-Ausgleichskasse die zur Überprüfung
 der Versicherungspflicht erforderlichen Daten. 31)
 § 6 17)
+
 Zuweisung zu
 einem
 Versicherer
@@ -336,7 +336,6 @@ Schaffhauser Rechtsbuch 1997
 832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
 ge, so werden auch Einkommen und Vermögen der Familie einbezogen.
 3
 Massgebend sind die vom Bund festgelegten Richtprämien des jeweiligen Mitgliedstaates.
@@ -344,6 +343,7 @@ Massgebend sind die vom Bund festgelegten Richtprämien des jeweiligen Mitglieds
 5
 Anspruchsberechtigte Personen werden durch die AHVAusgleichskasse über das Verfahren zur Geltendmachung der Prämienverbilligung orientiert. 20)
 § 22
+
 Quellensteuer,
 Verfahren
 
@@ -440,7 +440,6 @@ Schaffhauser Rechtsbuch 1997
 832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
 Gemeinden.
 Die Zugriffsberechtigten sind betreffend die aus der Liste bezogenen Daten verantwortlich für die Einhaltung des Berufs- beziehungsweise Amtsgeheimnisses und der Vorschriften des Datenschutzgesetzes. Bei Missbrauch kann die AHV-Ausgleichskasse die Zugriffsberechtigung sperren. Vorbehalten bleibt die strafrechtliche Verfolgung nach Art. 320 StGB 2).
 2
@@ -509,12 +508,13 @@ ben.
 § 27
 Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft. Inkrafttreten
 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
+
 1
 2
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 11
 
@@ -522,57 +522,57 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
+Durchführung der Prämienverbilligung
+im Jahre 2022 38)
+
 Anhang
 
-Durchführung der Prämienverbilligung
-im Jahre 2021 38)
 1. Berechnungsgrundlagen, ordentliches Verfahren
-1
-Die anrechenbaren Prämien gemäss § 11 des Dekretes (Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und
-Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1995 und älter
-Fr. 4'855
-b) Personen der Jahrgänge 1996 - 2002
-Fr. 3'231
-c) Kinder (Jahrgänge 2003 und jünger)
+1 Die anrechenbaren Prämien gemäss § 11 des Dekretes (Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und
+Neuhausen am Rheinfall) wie folgt festgelegt:
+a) Personen der Jahrgänge 1996 und älter
+Fr. 4'906
+b) Personen der Jahrgänge 1997 - 2003
+Fr. 3'240
+c) Kinder (Jahrgänge 2004 und jünger)
 Fr. 1'132
-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1995 und älter
-Fr. 4'529
-b) Personen der Jahrgänge 1996 - 2002
-Fr. 2'979
-c) Kinder (Jahrgänge 2003 und jünger)
+2
+Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1996 und älter
+Fr. 4'539
+b) Personen der Jahrgänge 1997 - 2003
+Fr. 2'970
+c) Kinder (Jahrgänge 2004 und jünger)
 Fr. 1'040
-3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
+3
+Zur Bestimmung des anrechenbaren Einkommens im Sinne von
 § 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen
-des Vollzugs festzulegenden Datum im Januar 2021 verfügbar sind.
+des Vollzugs festzulegenden Datum im Januar 2022 verfügbar sind.
 
 2. Versand Antragsformulare
-1 Antragsformulare sind durch die AHV-Ausgleichskasse in der Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des
+1
+Antragsformulare sind durch die AHV-Ausgleichskasse in der Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des
 Dekrets über den Vollzug des Krankenversicherungsgesetzes die
 folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1995 und älter
-Fr. 31’700
-b) Alleinstehende Jahrgang 1996 bis 2000
-Fr. 20'870
+a) Alleinstehende Jahrgang 1996 und älter
+Fr. 32'040
+b) Alleinstehende Jahrgang 1997 bis 2001
+Fr. 20'930
 c) Verheiratete (gemeinsam besteuert)
-Fr. 64'060
-d) Zuschlag pro Kind Jahrgang 2003 und jünger
-Fr. 7’540
-e) Zuschlag pro Kind Jahrgang 2001 / 2002
-Fr. 21’540
-2
-Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1995 und älter
-Fr. 29’520
-b) Alleinstehende Jahrgang 1996 bis 2000
-Fr. 19’190
+Fr. 64'740
+d) Zuschlag pro Kind Jahrgang 2004 und jünger Fr. 7’540
+e) Zuschlag pro Kind Jahrgang 2002 / 2003
+Fr. 21’600
+2 Für die Prämienregion 2 gelten folgende Grenzwerte:
+a) Alleinstehende Jahrgang 1996 und älter
+Fr. 29’590
+b) Alleinstehende Jahrgang 1997 bis 2001
+Fr. 19’130
 c) Verheiratete (gemeinsam besteuert)
-Fr. 59’710
-d) Zuschlag pro Kind Jahrgang 2003 und jünger
-Fr. 6’930
-e) Zuschlag pro Kind Jahrgang 2001 / 2002
-Fr. 19'860
+Fr. 59’850
+d) Zuschlag pro Kind Jahrgang 2004 und jünger Fr. 6’930
+e) Zuschlag pro Kind Jahrgang 2002 / 2003
+Fr. 19'800
 
 12
 
@@ -584,12 +584,13 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 3. Fristen
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2021;
-b) ordentliche Frist zur Einreichung der Anträge: 30. April 2021;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2022;
+b) ordentliche Frist zur Einreichung der Anträge: 30. April 2022;
 c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. Juni 2021.
+15. Juni 2022.
 
 Fussnoten:
+
 1) SHR 832.110.
 3) SR 832.10.
 5) Fassung gemäss RRB vom 16. Dezember 1997, in Kraft getreten am
@@ -626,14 +627,13 @@ Januar 2005 (Amtsblatt 2005, S. 117).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2021
+1/2022
 
 13
 
 832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
 31) Fassung von Satz 2 gemäss RRB vom 2. September 2009, in Kraft
 getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 32) Fassung gemäss RRB vom 13. Dezember 2011, in Kraft getreten am
@@ -648,8 +648,8 @@ getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 1. Januar 2014 (Amtsblatt 2013, S. 1866).
 37) Aufgehoben durch RRB vom 10. Dezember 2013, in Kraft getreten am
 1. Januar 2014 (Amtsblatt 2013, S. 1866).
-38) Fassung gemäss RRB vom 3. November 2020, in Kraft getreten am
-1. Januar 2021 (Amtsblatt 2020, S. 1927).
+38) Fassung gemäss RRB vom 16. November 2021, in Kraft getreten am
+1. Januar 2022 (Amtsblatt 2021, S. 2085).
 
 14
 
