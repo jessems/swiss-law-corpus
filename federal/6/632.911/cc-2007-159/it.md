@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20211101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le aliquote di dazio preferenziali<br>a favore dei Paes
 
 (Ordinanza sulle preferenze tariffali)
 
-del 16 marzo 2007 (Stato 1° novembre 2021)
+del 16 marzo 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -53,13 +53,13 @@ Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e t
 
 <sup>6</sup> Il giorno in cui il rispettivo contingente doganale è esaurito, il quantitativo rimanente viene attribuito proporzionalmente ai richiedenti le cui domande sono pervenute quello stesso giorno.
 
-<sup>7</sup> L’Amministrazione federale delle dogane pubblica periodicamente, per via elettronica, lo stato d’utilizzazione dei contingenti doganali.
+<sup>7</sup> L’Ufficio federale della dogana e della sicurezza dei confini[^10] pubblica periodicamente, per via elettronica, lo stato d’utilizzazione dei contingenti doganali.
 
 ###### Art. 5 Deroga per le merci competitive a livello internazionale
 
 <sup>1</sup> Per le merci dei Paesi in sviluppo più progrediti le preferenze tariffali possono essere sospese, se una concessione di preferenze tariffali per le merci provenienti da questi Paesi comporta, o rischia di comportare, che dette merci soppiantino le merci provenienti da altri Paesi in sviluppo.
 
-<sup>2</sup> Condizione per la sospensione di preferenze tariffali è la competitività sul mercato internazionale del Paese in questione in una sezione della nomenclatura dell’allegato alla convenzione internazionale del 14 giugno 1983[^10] sul Sistema armonizzato di designazione e di codificazione delle merci (SA) (nomenclatura). Un Paese è considerato competitivo sul mercato internazionale quando la sua quota delle esportazioni mondiali nella sezione corrispondente supera il 3,25 per cento; è determinante il valore medio delle esportazioni negli ultimi tre anni.
+<sup>2</sup> Condizione per la sospensione di preferenze tariffali è la competitività sul mercato internazionale del Paese in questione in una sezione della nomenclatura dell’allegato alla convenzione internazionale del 14 giugno 1983[^11] sul Sistema armonizzato di designazione e di codificazione delle merci (SA) (nomenclatura). Un Paese è considerato competitivo sul mercato internazionale quando la sua quota delle esportazioni mondiali nella sezione corrispondente supera il 3,25 per cento; è determinante il valore medio delle esportazioni negli ultimi tre anni.
 
 <sup>3</sup> Nei confronti del medesimo Paese, le preferenze tariffali possono essere sospese per merci di diverse sezioni del SA.
 
@@ -73,7 +73,7 @@ Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e t
 
 ###### Art. 7 Cooperazione amministrativa
 
-<sup>1</sup> L’assistenza amministrativa e la cooperazione amministrativa sono rette dagli articoli 38–45 dell’ordinanza del 30 marzo 2011[^11] sulle regole d’origine.
+<sup>1</sup> L’assistenza amministrativa e la cooperazione amministrativa sono rette dagli articoli 38–45 dell’ordinanza del 30 marzo 2011[^12] sulle regole d’origine.
 
 <sup>2</sup> Il DEFR può sospendere tutte le preferenze tariffali concesse a un Paese beneficiario se tale Paese non fornisce la collaborazione amministrativa in materia di controllo delle prove dell’origine o di lotta contro le pratiche fraudolente.
 
@@ -85,13 +85,13 @@ Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e t
 
 <sup>3</sup> Se le preferenze tariffali sono sospese in virtù del capoverso 1, le aliquote di dazio di cui all’allegato 2 sono applicabili per la durata della sospensione, per quanto concerne le linee tariffali interessate, a tutti i Paesi beneficiari di preferenze speciali ai sensi dell’articolo 6.
 
-<sup>4</sup> Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno 1982[^12] sulle misure economiche esterne, il Consiglio federale presenta un rapporto all’Assemblea federale sulle misure adottate secondo il capoverso 1.
+<sup>4</sup> Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno 1982[^13] sulle misure economiche esterne, il Consiglio federale presenta un rapporto all’Assemblea federale sulle misure adottate secondo il capoverso 1.
 
 ###### Art. 9 Diritto previgente: abrogazione
 
-L’ordinanza del 29 gennaio 1997[^13] concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo è abrogata.
+L’ordinanza del 29 gennaio 1997[^14] concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo è abrogata.
 
-###### Art. 10[^14]
+###### Art. 10[^15]
 
 ###### Art. 11 Entrata in vigore
 
@@ -164,7 +164,7 @@ Allegato 1
 | KI | Kiribati | X |  |  |
 | KM | Comore | X | X |  |
 | KN | Saint Kitts e Nevis |  |  |  |
-| KP | Repubblica popolare democratica di Corea |  |  | Le aliquote di dazio preferenziali dei capitoli 50–64 della tariffa doganale svizzera (materie tessili, articoli di dette materie e calzature), della voce di tariffa 9405.9912 (paralumi) e della voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini piccoli e articoli simili di materie tessili) non sono applicabili alle merci originarie di questo Paese, eccettuate le merci delle voci di tariffa ex 5007.2010 (pongée, habutai, honan, shantung, corah e tessuti simili dell’Estremo Oriente, di seta pura non mista con borra di seta, con cascami di borra di seta o con altre materie tessili), 5101.1100/1900, 5307.2000, 5310.1000/9000, 5607.9020, ex 5608.9000 (manufatti di iuta e di cocco), 5701.1000/5703.9000, 5705.0000, 5805.0000, 6305.1000, ex 6305.9000 (manufatti di cocco). |
+| KP | Repubblica popolare democratica di Corea |  |  | Le aliquote di dazio preferenziali dei capitoli 50–64 della tariffa doganale svizzera (materie tessili, articoli di dette materie e calzature), della voce di tariffa 9405.9912 (paralumi) e della voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini, pannoloni e articoli simili di materie tessili) non sono applicabili alle merci originarie di questo Paese, eccettuate le merci delle voci di tariffa ex 5007.2010 (pongée, habutai, honan, shantung, corah e tessuti simili dell’Estremo Oriente, di seta pura non mista con borra di seta, con cascami di borra di seta o con altre materie tessili), 5101.1100/1900, 5307.2000, 5310.1000/9000, 5607.9020, ex 5608.9000 (manufatti di iuta e di cocco), 5701.1000/5703.9000, 5705.0000, 5805.0000, 6305.1000, ex 6305.9000 (manufatti di cocco). |
 | KZ | Kazakistan |  |  |  |
 | LA | Laos | X |  |  |
 | LC | Saint Lucia |  |  |  |
@@ -237,7 +237,7 @@ Allegato 2
 
 # Elenco delle preferenze
 
-| Voce di tariffa<sup>[^15]</sup> | Aliquota di dazio preferenziale |  | Contingenti doganali; disposizioni particolari |  |  |
+| Voce di tariffa<sup>[^16]</sup> | Aliquota di dazio preferenziale |  | Contingenti doganali; disposizioni particolari |  |  |
 |---|---|---|---|---|---|
 |  | applicabile | Aliquota normale meno |  |  |  |
 |  |  | Fr./pezzo | Fr./pezzo |  |  |
@@ -271,13 +271,14 @@ Allegato 2
 |  | 21 10 | esente |  |  |  |
 |  | 21 91 |  | 13.— |  |  |
 |  | 22 10 | esente |  |  |  |
-|  | 22 91 |  | 10.— |  |  |
-|  | 29 10 | esente |  |  |  |
-|  | 29 81 |  | 10.— |  |  |
 
 | Voce di tariffa | Aliquota di dazio preferenziale |  | Contingenti doganali; disposizioni particolari |  |  |
 |---|---|---|---|---|---|
 |  | applicabile | Aliquota normale meno |  |  |  |
+|  | 22 10 | esente |  |  |  |
+|  | 22 91 |  | 10.— |  |  |
+|  | 29 10 | esente |  |  |  |
+|  | 29 81 |  | 10.— |  |  |
 | 0204. | 10 10, 21 10 |  | 10.— |  |  |
 |  | 22 10, 23 10 |  | 10.— |  |  |
 |  | 30 10, 41 10 |  | 10.— |  |  |
@@ -343,7 +344,7 @@ Allegato 2
 | 69 20 | esente |  |  |  |  |
 | 0402. | 21 11 |  | 25.— |  |  |
 |  | 91 10 |  | 5.— |  |  |
-| 0403. | 10 10/10 20 | em[^16] |  |  |  |
+| 0403. | 20 91/20 99 | em[^17] |  |  |  |
 |  | 90 31, 90 41 | em |  |  |  |
 |  | 90 49, 90 61 | em |  |  |  |
 |  | 90 72/90 79 | em |  |  |  |
@@ -397,13 +398,13 @@ Allegato 2
 |  | 90 90 |  | 5.— |  |  |
 | 0704. | 10 10/10 11 | esente |  |  |  |
 |  | 10 20/10 21 | esente |  |  |  |
+|  | 10 30/10 31 | esente |  |  |  |
 |  | 10 90/10 91 | esente |  |  |  |
 |  | 20 10/20 11 | 5.— |  |  |  |
 |  | 90 11/90 18 | esente |  |  |  |
 |  | 90 20/90 21 | esente |  |  |  |
 |  | 90 30/90 31 | esente |  |  |  |
 |  | 90 40/90 41 | esente |  |  |  |
-|  | 90 50/90 51 | esente |  |  |  |
 |  | 90 60/90 61 | 5.— |  |  |  |
 |  | 90 63/90 64 | 5.— |  |  |  |
 |  | 90 70/90 71 | 5.— |  |  |  |
@@ -453,9 +454,10 @@ Allegato 2
 |  | 70 90 |  | 5.— |  |  |
 |  | 91 10 | esente |  |  |  |
 |  | 91 20 | 5.— |  |  |  |
-|  | 92 00/93 00 |  | 5.— |  |  |
+|  | 92 00 |  | 5.— |  |  |
+|  | 93 10/93 20 | 5.— |  |  |  |
+|  | 93 90 |  | 5.— |  |  |
 |  | 99 40/99 41 | 5.— |  |  |  |
-|  | 99 50/99 51 | 5.— |  |  |  |
 |  | 99 80 |  | 5.— |  |  |
 |  | 99 99 |  | 5.— |  |  |
 | 0710. | 40 00 | esente |  |  |  |
@@ -479,7 +481,7 @@ Allegato 2
 | 0801. | 11 00/19 00 | esente |  |  |  |
 | 0802. | 21 90, 22 90 | esente |  |  |  |
 |  | 31 90, 32 90 | esente |  |  |  |
-|  | 61 00/90 90 | esente |  |  |  |
+|  | 61 00/99 00 | esente |  |  |  |
 | 0804. | 10 00 | esente |  |  |  |
 |  | 20 20/50 00 | esente |  |  |  |
 | 0805. | 10 00/29 00 |  | 5.— |  |  |
@@ -579,9 +581,12 @@ Allegato 2
 | 1508. | 10 90 | esente |  |  | per usi tecnici |
 |  | 90 18/90 19 | esente |  |  | per usi tecnici |
 |  | 90 98/90 99 | esente |  |  | per usi tecnici |
-| 1509. | 10 91/10 99 | esente |  |  | per usi tecnici |
+| 1509. | 20 91/20 99 | esente |  |  | per usi tecnici |
+|  | 30 91/30 99 | esente |  |  | per usi tecnici |
+|  | 40 91/40 99 | esente |  |  | per usi tecnici |
 |  | 90 91/90 99 | esente |  |  | per usi tecnici |
-| 1510. | 00 91/00 99 | esente |  |  | per usi tecnici |
+| 1510. | 10 90 | esente |  |  | per usi tecnici |
+|  | 90 91/90 99 | esente |  |  | per usi tecnici |
 | 1511. | 10 90 | esente |  |  | per usi tecnici |
 |  | 90 18/90 19 | esente |  |  | per usi tecnici |
 |  | 90 98/90 99 | esente |  |  | per usi tecnici |
@@ -604,12 +609,14 @@ Allegato 2
 |  | 30 91/30 99 | esente |  |  | per usi tecnici |
 |  | 50 19 | esente |  |  | per usi tecnici |
 |  | 50 91/50 99 | esente |  |  | per usi tecnici |
+|  | 60 91/60 99 | esente |  |  | per usi tecnici |
 |  | 90 13/90 19 | esente |  |  | per usi tecnici |
 |  | 90 28/90 29 | esente |  |  | per usi tecnici |
 |  | 90 38/90 39 | esente |  |  | per usi tecnici |
 |  | 90 98/90 99 | esente |  |  | per usi tecnici |
 | 1516. | 10 91/10 99 | esente |  |  | per usi tecnici |
 |  | 20 92/20 98 | esente |  |  | per usi tecnici |
+|  | 30 93/30 99 | esente |  |  | per usi tecnici |
 | 1517. | 10 62, 10 67 | em |  |  |  |
 |  | 10 72, 10 77 | em |  |  |  |
 |  | 10 82, 10 87 | em |  |  |  |
@@ -622,7 +629,7 @@ Allegato 2
 | 1520. | 00 00 | esente |  |  |  |
 | 1521. | 90 20 | esente |  |  |  |
 | 1601. | 00 21, 00 31 |  | 15.— |  |  |
-|  | 00 49 |  | 15.— |  |  |
+|  | 00 48 |  | 15.— |  |  |
 | 1602. | 10 10 |  | 42.50 |  |  |
 |  | 20 10 | esente |  |  |  |
 |  | 31 10, 32 10 |  | 25.— |  |  |
@@ -744,11 +751,15 @@ Allegato 2
 |  | 10 29 |  | 5.50 |  |  |
 | 2402. | 20 10/20 20 | esente |  |  | Beedies |
 | 2403. | 91 00/99 20 | esente |  |  |  |
+| 2404. | 12 90 | esente |  |  |  |
+|  | 19 90 | esente |  |  |  |
+|  | 91 90 | 7.30 |  |  |  |
+|  | 92 00/99 00 | esente |  |  |  |
 | 2501. | 00 10/ |  |  |  |  |
 |  | 2706. 0000 | esente |  |  |  |
 | 2708. | 1000 | esente |  |  |  |
 | 2712. | 1000/ |  |  |  |  |
-|  | 2853. 0000 | esente |  |  |  |
+| 2853. | 9000 | esente |  |  |  |
 | 2903. | 1100/ |  |  |  |  |
 |  | 2904.9090 | esente |  |  |  |
 | 2905. | 11 90, 12 90 | esente |  |  |  |
@@ -776,7 +787,7 @@ Allegato 2
 |  | 99 10 |  | 6.— |  |  |
 |  | 99 90 | esente |  |  |  |
 | 3507 | 1010/ |  |  |  |  |
-|  | 3603. 00 00 | esente |  |  |  |
+| 3603. | 10 00/60 00 | esente |  |  |  |
 | 3604. | 10 00/90 00 | esente |  |  |  |
 | 3605. | 00 00/ |  |  |  |  |
 |  | 3808. 99 00 | esente |  |  |  |
@@ -787,7 +798,7 @@ Allegato 2
 | 3814. | 00 90/ |  |  |  |  |
 |  | 3816. 00 00 | esente |  |  |  |
 | 3817. | 00 90/ |  |  |  |  |
-|  | 3822. 00 00 | esente |  |  |  |
+|  | 3822.90 00 | esente |  |  |  |
 | 3823. | 11 90 |  | 1.— |  |  |
 |  | 12 90/13 00 | esente |  |  |  |
 |  | 19 90/70 00 | esente |  |  |  |
@@ -797,7 +808,8 @@ Allegato 2
 |  | 99 99 | esente |  |  |  |
 | 3825. | 10 00/69 00 | esente |  |  |  |
 |  | 90 90 | esente |  |  |  |
-| 3826. | 00 90 | esente |  |  |  |
+| 3826. | 00 90/ | esente |  |  |  |
+|  | 3827.90 00 |  |  |  |  |
 | 3901. | 10 00/ |  |  |  |  |
 |  | 4911.99 90 | esente |  |  |  |
 | 5004. | 00 10/ |  |  |  |  |
@@ -834,7 +846,7 @@ Allegato 2
 | 6401. | 10 00/ |  |  |  |  |
 | 6601. | 10 00/99 00 | esente |  |  |  |
 | 6602. | 00 00/ |  |  |  |  |
-|  | 9706. 00 00 | esente |  |  |  |
+|  | 9706. 90 00 | esente |  |  |  |
 
 Allegato 2a
 
@@ -871,10 +883,11 @@ Voci di tariffa 1701.1100/9999 (zuccheri di canna o di barbabietola e saccarosio
 [^7]: Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1149).
 [^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^9]: Nuove voci di tariffa giusta l’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-[^10]: RS 0.632.11
-[^11]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^12]: RS 946.201
-[^13]: [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
-[^14]: Abrogato dall’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
-[^15]: RS 632.10, allegato
-[^16]: elemento mobile
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^11]: RS 0.632.11
+[^12]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^13]: RS 946.201
+[^14]: [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
+[^15]: Abrogato dall’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
+[^16]: RS 632.10, allegato
+[^17]: elemento mobile
