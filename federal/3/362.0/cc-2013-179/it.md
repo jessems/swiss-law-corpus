@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Ordinanza dell' 8 marzo 2013 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS)"
 lang: "it"
-version: "2021-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20210915/it/xml/fedlex-data-admin-ch-eli-cc-2013-179-20210915-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-179-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla parte nazionale del Sistema d’informazione <br>di Schengen
 
 (Ordinanza N-SIS)
 
-dell’8 marzo 2013 (Stato 15 settembre 2021)
+dell’8 marzo 2013 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -146,21 +146,21 @@ Per svolgere i propri compiti di cui all’articolo 16 capoverso 2 LSIP, le auto
   - 2. l’Autorità centrale in materia di rapimento internazionale dei minori: in relazione ai suoi compiti ai sensi della Convenzione del 25 ottobre 1980[^27] sugli aspetti civili del rapimento internazionale dei minori;
 - d.[^28] le autorità cantonali di giustizia e polizia, nonché le autorità competenti per l’esecuzione dell’espulsione giudiziaria;
 - e.
-  nell’Amministrazione federale delle dogane:
+  nell’Ufficio federale della dogana e della sicurezza dei confini[^29]:
   - 1. il Corpo delle guardie di confine,
-  - 2.[^29] la divisione principale Antifrode doganale: per eseguire i suoi compiti nell’ambito degli accertamenti preliminari, delle indagini, del perseguimento e dell’esecuzione penali, nonché dell’assistenza amministrativa e giudiziaria internazionale,
+  - 2.[^30] la divisione principale Antifrode doganale: per eseguire i suoi compiti nell’ambito degli accertamenti preliminari, delle indagini, del perseguimento e dell’esecuzione penali, nonché dell’assistenza amministrativa e giudiziaria internazionale,
   - 3.
     gli uffici doganali:
     - – l’Ispettorato doganale: per sorvegliare e controllare il traffico delle persone e delle merci,
     - – tutti gli altri uffici doganali: per sorvegliare e controllare il traffico delle merci;
-- f.[^30]
+- f.[^31]
   l’ambito direzionale Immigrazione e integrazione della SEM:
-  - 1.[^31] per controllare le domande di visto, per rilasciare titoli di soggiorno, per ordinare e verificare le non ammissioni e i divieti di soggiorno nei confronti di cittadini di Stati terzi nonché per controllare e diffondere nel SIS tali segnalazioni,
+  - 1.[^32] per controllare le domande di visto, per rilasciare titoli di soggiorno, per ordinare e verificare le non ammissioni e i divieti di soggiorno nei confronti di cittadini di Stati terzi nonché per controllare e diffondere nel SIS tali segnalazioni,
   - 2. per confrontare sistematicamente i dati del sistema API con quelli del SIS allo scopo di migliorare il controllo alla frontiera e di lottare efficacemente contro l’entrata illegale nello spazio Schengen e l’attraversamento illegale delle zone di transito internazionali degli aeroporti,
-  - 3.[^32] nell’ambito delle misure di identificazione e dei controlli di sicurezza;
+  - 3.[^33] nell’ambito delle misure di identificazione e dei controlli di sicurezza;
 - g. le rappresentanze svizzere all’estero: per controllare le domande di visto;
-- h.[^33] le unità del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 25 settembre 2015<sup>[^34]</sup> sulle attività informative (LAIn): per individuare il luogo di dimora delle persone e localizzare i veicoli nonché per procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli in virtù dei compiti conferiti loro dalla LAIn;
-- i.[^35]
+- h.[^34] le unità del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 25 settembre 2015<sup>[^35]</sup> sulle attività informative (LAIn): per individuare il luogo di dimora delle persone e localizzare i veicoli nonché per procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli in virtù dei compiti conferiti loro dalla LAIn;
+- i.[^36]
   le autorità cantonali della migrazione:
   - 1. per controllare le domande di visto, per rilasciare titoli di soggiorno nonché per verificare le segnalazioni ai fini della non ammissione e del divieto di soggiorno nei confronti di cittadini di Stati terzi nel SIS,
   - 2. nell’ambito delle misure di identificazione e dei controlli di sicurezza;
@@ -168,13 +168,13 @@ Per svolgere i propri compiti di cui all’articolo 16 capoverso 2 LSIP, le auto
 
 <sup>2</sup> L’estensione dei diritti d’accesso e di trattamento delle autorità per quanto riguarda le categorie di segnalazione nel SIS è disciplinata in modo esaustivo nell’allegato 3 capitolo 1.
 
-# Capitolo 3a:[^36] Autorità competente per la conclusione di trattati internazionali
+# Capitolo 3a:[^37] Autorità competente per la conclusione di trattati internazionali
 
 ###### Art. 7a Conclusione di trattati internazionali concernenti il Sistema d’informazione di Schengen
 
 <sup>1</sup>
 
-Fedpol è competente per la conclusione di trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^37] sull’organizzazione del Governo e dell’Amministrazione (LOGA) e sempre che gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti dei regolamenti (UE) 2018/1861[^38] e (UE) 2018/1862[^39] e disciplinino:
+Fedpol è competente per la conclusione di trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^38] sull’organizzazione del Governo e dell’Amministrazione (LOGA) e sempre che gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti dei regolamenti (UE) 2018/1861[^39] e (UE) 2018/1862[^40] e disciplinino:
 
 - a. i compiti dell’ufficio SIRENE e lo scambio di informazioni supplementari sotto forma di un manuale intitolato «manuale SIRENE» (art. 8 par. 4 dei regolamenti [UE] 2018/1861 e [UE] 2018/1862);
 - b. le norme, i protocolli e le procedure tecniche comuni per N-SIS (art. 9 par. 5 dei regolamenti [UE] 2018/1861 e [UE] 2018/1862);
@@ -196,20 +196,20 @@ Fedpol è competente per la conclusione di trattati internazionali in vista del 
 
 <sup>1</sup>
 
-Fedpol è competente per la conclusione di trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^40] e sempre che gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti dei regolamenti (UE) 2019/817[^41] e (UE) 2019/818[^42] e disciplinino:
+Fedpol è competente per la conclusione di trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^41] e sempre che gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti dei regolamenti (UE) 2019/817[^42] e (UE) 2019/818[^43] e disciplinino:
 
-- a.[^43] le modalità tecniche dei profili degli utenti del portale di ricerca europeo (ESP; art. 8 par. 2 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
+- a.[^44] le modalità tecniche dei profili degli utenti del portale di ricerca europeo (ESP; art. 8 par. 2 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
 - b. le norme per creare collegamenti tra i dati di diversi sistemi d’informazione Schengen/Dublino (art. 28 par. 7 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
 - c. le modalità di cooperazione tra gli Stati Schengen interessati, l’unità centrale ETIAS, Europol ed eu-LISA in caso di incidente di sicurezza (art. 43 par. 5 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
-- d.[^44] la procedura tecnica di consultazione da parte dell’ESP dei sistemi d’informazione Schengen/Dublino e delle loro componenti, dei dati Europol e delle banche dati Interpol e il formato delle risposte dell’ESP (art. 9 par. 7 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
-- e.[^45] i requisiti di prestazione e le modalità pratiche per il monitoraggio delle prestazioni del servizio comune di confronto biometrico (sBMS; art. 13 par. 5 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
-- f.[^46] le specifiche della soluzione tecnica per gestire le richieste di accesso dell’utente e agevolare la raccolta delle informazioni ai fini dell’elaborazione delle relazioni e delle statistiche (art. 74 par. 10 del regolamento [UE] 2019/818 e art. 78 par. 10 del regolamento [UE] 2019/817).
+- d.[^45] la procedura tecnica di consultazione da parte dell’ESP dei sistemi d’informazione Schengen/Dublino e delle loro componenti, dei dati Europol e delle banche dati Interpol e il formato delle risposte dell’ESP (art. 9 par. 7 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
+- e.[^46] i requisiti di prestazione e le modalità pratiche per il monitoraggio delle prestazioni del servizio comune di confronto biometrico (sBMS; art. 13 par. 5 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
+- f.[^47] le specifiche della soluzione tecnica per gestire le richieste di accesso dell’utente e agevolare la raccolta delle informazioni ai fini dell’elaborazione delle relazioni e delle statistiche (art. 74 par. 10 del regolamento [UE] 2019/818 e art. 78 par. 10 del regolamento [UE] 2019/817).
 
-<sup>2</sup> È competente per la conclusione di trattati internazionali in vista del recepimento di atti delegati della Commissione europea relativi ai regolamenti (UE) 2019/817 e (UE) 2019/818, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e sempre che gli atti delegati siano stati emanati sulla base dell’articolo 39 paragrafo 5 dei regolamenti (UE) 2019/817 e (UE) 2019/818 e disciplinino le modalità di funzionamento dell’archivio centrale di relazioni e statistiche (CRRS), comprese le garanzie specifiche per il trattamento dei dati personali e le norme di sicurezza applicabili all’archivio.[^47]
+<sup>2</sup> È competente per la conclusione di trattati internazionali in vista del recepimento di atti delegati della Commissione europea relativi ai regolamenti (UE) 2019/817 e (UE) 2019/818, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e sempre che gli atti delegati siano stati emanati sulla base dell’articolo 39 paragrafo 5 dei regolamenti (UE) 2019/817 e (UE) 2019/818 e disciplinino le modalità di funzionamento dell’archivio centrale di relazioni e statistiche (CRRS), comprese le garanzie specifiche per il trattamento dei dati personali e le norme di sicurezza applicabili all’archivio.[^48]
 
 ###### Art. 7c Conclusione di trattati internazionali concernenti il sistema relativo ai documenti falsi e autentici online (FADO)
 
-Fedpol è competente per la conclusione di trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^48] e sempre che gli atti di esecuzione siano emanati sulla base dell’articolo 6 paragrafo 1 del regolamento (UE) 2020/493[^49] e disciplinino:
+Fedpol è competente per la conclusione di trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^49] e sempre che gli atti di esecuzione siano emanati sulla base dell’articolo 6 paragrafo 1 del regolamento (UE) 2020/493[^50] e disciplinino:
 
 - a. l’architettura del sistema;
 - b. le specifiche tecniche relative alla registrazione e alla memorizzazione delle informazioni;
@@ -219,7 +219,7 @@ Fedpol è competente per la conclusione di trattati internazionali in vista del 
 
 ###### Art. 8 Organizzazione
 
-<sup>1</sup> Fedpol dirige l’ufficio SIRENE svizzero. È autorizzato a emanare istruzioni organizzative e tecniche che precisano i compiti dell’ufficio SIRENE.[^50]
+<sup>1</sup> Fedpol dirige l’ufficio SIRENE svizzero. È autorizzato a emanare istruzioni organizzative e tecniche che precisano i compiti dell’ufficio SIRENE.[^51]
 
 <sup>2</sup>
 
@@ -270,11 +270,11 @@ Nelle segnalazioni di persone si registrano tutti i dati di cui all’allegato 3
 - c. sesso;
 - d. motivo della segnalazione;
 - e. misura da adottare;
-- f.[^51] impronte digitali e fotografie della persona, sempreché disponibili.
+- f.[^52] impronte digitali e fotografie della persona, sempreché disponibili.
 
-<sup>3</sup> Nelle segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno occorre inoltre registrare la decisione o la sentenza alla base della segnalazione e un riferimento alla decisione di iscrivere la segnalazione.[^52]
+<sup>3</sup> Nelle segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno occorre inoltre registrare la decisione o la sentenza alla base della segnalazione e un riferimento alla decisione di iscrivere la segnalazione.[^53]
 
-###### Art. 11a[^53] Consultazione di dati dattiloscopici
+###### Art. 11a[^54] Consultazione di dati dattiloscopici
 
 Una consultazione basata esclusivamente sui dati dattiloscopici è consentita:
 
@@ -297,7 +297,7 @@ L’ufficio SIRENE chiede all’ufficio SIRENE dello Stato Schengen autore della
 
 <sup>2</sup> L’ufficio SIRENE chiede di aggiungere un indicatore di validità alla segnalazione di una persona per l’arresto ai fini dell’estradizione se, in virtù dei trattati internazionali applicabili, sussiste un motivo per rifiutare l’estradizione e se il diritto svizzero non consente l’estradizione.
 
-<sup>3</sup> Nelle segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno occorre inoltre registrare la decisione o la sentenza alla base della segnalazione e un riferimento alla decisione di iscrivere la segnalazione.[^54]
+<sup>3</sup> Nelle segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno occorre inoltre registrare la decisione o la sentenza alla base della segnalazione e un riferimento alla decisione di iscrivere la segnalazione.[^55]
 
 <sup>4</sup> Se, in casi particolarmente gravi e urgenti, lo Stato Schengen autore della segnalazione chiede di eseguire la misura, l’ufficio SIRENE trasmette senza indugio la richiesta all’autorità svizzera responsabile della segnalazione. Quest’ultima verifica la propria richiesta iniziale di aggiungere un indicatore di validità alla segnalazione.
 
@@ -317,7 +317,7 @@ L’ufficio SIRENE chiede all’ufficio SIRENE dello Stato Schengen autore della
 
 <sup>1</sup>
 
-Conformemente alle disposizioni del manuale SIRENE[^55], l’ufficio SIRENE scambia con altri uffici SIRENE e con le autorità svizzere competenti le informazioni supplementari, necessarie nell’ambito della segnalazione:
+Conformemente alle disposizioni del manuale SIRENE[^56], l’ufficio SIRENE scambia con altri uffici SIRENE e con le autorità svizzere competenti le informazioni supplementari, necessarie nell’ambito della segnalazione:
 
 - a. quando diffonde una segnalazione;
 - b. in seguito a un riscontro positivo, affinché si possano adottare le misure necessarie;
@@ -335,9 +335,9 @@ Conformemente alle disposizioni del manuale SIRENE[^55], l’ufficio SIRENE scam
 
 ###### Art. 16 Segnalazioni di persone
 
-<sup>1</sup> Le autorità registrano le segnalazioni di persone in RIPOL o in SIMIC e trasmettono all’ufficio SIRENE tutte le informazioni supplementari rilevanti.[^56]
+<sup>1</sup> Le autorità registrano le segnalazioni di persone in RIPOL o in SIMIC e trasmettono all’ufficio SIRENE tutte le informazioni supplementari rilevanti.[^57]
 
-<sup>2</sup> *...*[^57]
+<sup>2</sup> *...*[^58]
 
 <sup>3</sup> In casi urgenti le autorità di cui al capoverso 1 si rivolgono direttamente all’ufficio SIRENE.
 
@@ -353,9 +353,9 @@ Conformemente alle disposizioni del manuale SIRENE[^55], l’ufficio SIRENE scam
 
 RIPOL diffonde automaticamente nel SIS le segnalazioni di oggetti che sono state registrate tramite uno dei seguenti sistemi d’informazione:
 
-- a.[^58] il sistema d’informazione sull’ammissione alla circolazione (SIAC) di cui agli articoli 89*a*-89*h* della legge federale del 19 dicembre 1958[^59] sulla circolazione stradale;
-- b. il sistema d’informazione sui documenti d’identità (ISA) di cui all’articolo 11 della legge del 22 giugno 2001[^60] sui documenti d’identità;
-- c. il sistema d’informazione per documenti di viaggio (ISR) di cui all’articolo 111 LStrI[^61].
+- a.[^59] il sistema d’informazione sull’ammissione alla circolazione (SIAC) di cui agli articoli 89*a*-89*h* della legge federale del 19 dicembre 1958[^60] sulla circolazione stradale;
+- b. il sistema d’informazione sui documenti d’identità (ISA) di cui all’articolo 11 della legge del 22 giugno 2001[^61] sui documenti d’identità;
+- c. il sistema d’informazione per documenti di viaggio (ISR) di cui all’articolo 111 LStrI[^62].
 
 ###### Art. 18 Procedura in caso di riscontro positivo in Svizzera
 
@@ -371,9 +371,9 @@ In caso di riscontro positivo relativo a una persona o un oggetto, l’autorità
 
 <sup>3</sup> Esso informa senza indugio l’UFG quando viene fermata una persona segnalata per l’arresto ai fini dell’estradizione.
 
-<sup>4</sup> Esso informa senza indugio il Servizio giuridico di fedpol quando viene fermata una persona segnalata ai fini della non ammissione e del divieto di soggiorno in virtù degli articoli 67 capoverso 4 o 68 capoverso 3 LStrI[^62].[^63]
+<sup>4</sup> Esso informa senza indugio il Servizio giuridico di fedpol quando viene fermata una persona segnalata ai fini della non ammissione e del divieto di soggiorno in virtù degli articoli 67 capoverso 4 o 68 capoverso 3 LStrI[^63].[^64]
 
-<sup>5</sup> Esso informa senza indugio la competente autorità d’esecuzione quando viene fermata una persona segnalata ai fini dell’espulsione giudiziaria.[^64]
+<sup>5</sup> Esso informa senza indugio la competente autorità d’esecuzione quando viene fermata una persona segnalata ai fini dell’espulsione giudiziaria.[^65]
 
 ###### Art. 19 Procedura in caso di riscontro positivo all’estero
 
@@ -387,29 +387,29 @@ In caso di riscontro positivo relativo a una persona o un oggetto, l’autorità
 
 ## Sezione 1: Segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno
 
-###### Art. 20[^65] Condizione
+###### Art. 20[^66] Condizione
 
 I cittadini di Stati terzi possono essere segnalati ai fini della non ammissione e del divieto di soggiorno soltanto se esiste una corrispondente decisione pronunciata da un’autorità amministrativa o giudiziaria. La segnalazione dell’espulsione giudiziaria nel SIS è ordinata dal giudice che ha pronunciato la sentenza.
 
 ###### Art. 21 Procedura di segnalazione
 
-<sup>1</sup> La SEM registra in SIMIC le segnalazioni dei cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno. Può fornire in maniera automatizzata a N-SIS i dati segnaletici di natura biometrica contenuti in AFIS.[^66]
+<sup>1</sup> La SEM registra in SIMIC le segnalazioni dei cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno. Può fornire in maniera automatizzata a N-SIS i dati segnaletici di natura biometrica contenuti in AFIS.[^67]
 
-<sup>1bis</sup> Le autorità competenti per l’esecuzione dell’espulsione giudiziaria garantiscono la segnalazione dell’interessato in RIPOL.[^67]
+<sup>1bis</sup> Le autorità competenti per l’esecuzione dell’espulsione giudiziaria garantiscono la segnalazione dell’interessato in RIPOL.[^68]
 
-<sup>2</sup> Ai divieti d’entrata pronunciati dal Servizio giuridico di fedpol secondo gli articoli 67 capoverso 4 e 68 capoverso 3 LStrI[^68], si applica la procedura di segnalazione di cui all’articolo 16 capoverso 1.
+<sup>2</sup> Ai divieti d’entrata pronunciati dal Servizio giuridico di fedpol secondo gli articoli 67 capoverso 4 e 68 capoverso 3 LStrI[^69], si applica la procedura di segnalazione di cui all’articolo 16 capoverso 1.
 
-<sup>3</sup> La SEM, il Servizio giuridico di fedpol e le autorità competenti per l’esecuzione dell’espulsione giudiziaria garantiscono che l’ufficio SIRENE, al fine di scambiare le informazioni supplementari, riceva senza indugio, al massimo entro le 12 ore successive alla ricezione della domanda, le informazioni necessarie relative alle loro decisioni.[^69]
+<sup>3</sup> La SEM, il Servizio giuridico di fedpol e le autorità competenti per l’esecuzione dell’espulsione giudiziaria garantiscono che l’ufficio SIRENE, al fine di scambiare le informazioni supplementari, riceva senza indugio, al massimo entro le 12 ore successive alla ricezione della domanda, le informazioni necessarie relative alle loro decisioni.[^70]
 
 ###### Art. 22 Misure
 
 <sup>1</sup> In caso di riscontro positivo alla frontiera, l’entrata è negata sempre che non sia applicata la procedura di cui al capoverso 3.
 
-<sup>2</sup> In caso di riscontro positivo sul territorio nazionale, le autorità competenti per l’esecuzione della LStrI[^70] o dell’espulsione giudiziaria stabiliscono la misura da adottare nel caso concreto conformemente alle basi giuridiche, sempre che non sia applicata la procedura di cui al capoverso 3.[^71]
+<sup>2</sup> In caso di riscontro positivo sul territorio nazionale, le autorità competenti per l’esecuzione della LStrI[^71] o dell’espulsione giudiziaria stabiliscono la misura da adottare nel caso concreto conformemente alle basi giuridiche, sempre che non sia applicata la procedura di cui al capoverso 3.[^72]
 
-<sup>3</sup> Se sono segnalati cittadini di Stati terzi autorizzati a circolare liberamente in virtù dell’Accordo del 21 giugno 1999[^72] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone oppure in virtù della Convenzione del 4 gennaio 1960[^73] istitutiva dell’Associazione europea di libero scambio, l’ufficio SIRENE consulta lo Stato Schengen autore della segnalazione al fine di comunicare senza indugio alle autorità svizzere i motivi alla base della segnalazione.
+<sup>3</sup> Se sono segnalati cittadini di Stati terzi autorizzati a circolare liberamente in virtù dell’Accordo del 21 giugno 1999[^73] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone oppure in virtù della Convenzione del 4 gennaio 1960[^74] istitutiva dell’Associazione europea di libero scambio, l’ufficio SIRENE consulta lo Stato Schengen autore della segnalazione al fine di comunicare senza indugio alle autorità svizzere i motivi alla base della segnalazione.
 
-###### Art. 22a[^74] Compiti delle autorità competenti per l’esecuzione delle segnalazioni
+###### Art. 22a[^75] Compiti delle autorità competenti per l’esecuzione delle segnalazioni
 
 <sup>1</sup> Le autorità competenti per l’esecuzione delle segnalazioni ai fini della non ammissione verificano se le condizioni di una segnalazione nel SIS sono adempite.
 
@@ -544,7 +544,7 @@ La segnalazione di persone ai fini di una sorveglianza discreta o di un controll
 
 <sup>4</sup> La segnalazione di veicoli, natanti, aeromobili e container ai fini di una sorveglianza discreta o di un controllo mirato è consentita soltanto se il diritto federale o cantonale lo prevede e se sussistono indizi concreti di un collegamento con reati gravi o con gravi minacce di cui al capoverso 2.
 
-<sup>5</sup> Per reati gravi ai sensi dei capoversi 2 e 4 s’intendono i reati di cui all’articolo 286 capoverso 2 del Codice di procedura penale[^75].
+<sup>5</sup> Per reati gravi ai sensi dei capoversi 2 e 4 s’intendono i reati di cui all’articolo 286 capoverso 2 del Codice di procedura penale[^76].
 
 ###### Art. 34 Misure
 
@@ -604,7 +604,7 @@ Il trattamento è consentito soltanto:
 - b. per motivi gravi di sicurezza interna; o
 - c. per prevenire un reato grave.
 
-<sup>3</sup> Per reati gravi ai sensi del capoverso 2 lettera c s’intendono i reati di cui all’articolo 286 capoverso 2 del Codice di procedura penale[^76].
+<sup>3</sup> Per reati gravi ai sensi del capoverso 2 lettera c s’intendono i reati di cui all’articolo 286 capoverso 2 del Codice di procedura penale[^77].
 
 ###### Art. 39 Qualità dei dati
 
@@ -612,7 +612,7 @@ Il trattamento è consentito soltanto:
 
 <sup>2</sup> Se esistono indizi su dati inesatti o trattati illecitamente, occorre informarne senza indugio l’ufficio SIRENE; i documenti pertinenti gli sono trasmessi per scritto.
 
-<sup>3</sup> Se apprende che i dati di una segnalazione in uscita sono inesatti o sono stati trattati in modo illecito, l’ufficio SIRENE informa senza indugio l’autorità competente per la segnalazione. Tale autorità effettua le modifiche necessarie in SIMIC o in RIPOL. Se si tratta di segnalazioni in entrata, l’ufficio SIRENE trasmette entro dieci giorni l’informazione allo Stato Schengen che ha effettuato la segnalazione.[^77]
+<sup>3</sup> Se apprende che i dati di una segnalazione in uscita sono inesatti o sono stati trattati in modo illecito, l’ufficio SIRENE informa senza indugio l’autorità competente per la segnalazione. Tale autorità effettua le modifiche necessarie in SIMIC o in RIPOL. Se si tratta di segnalazioni in entrata, l’ufficio SIRENE trasmette entro dieci giorni l’informazione allo Stato Schengen che ha effettuato la segnalazione.[^78]
 
 ###### Art. 40 Distinzione tra persone con caratteristiche simili
 
@@ -626,7 +626,7 @@ Il trattamento è consentito soltanto:
 
 <sup>1</sup> Una persona o un oggetto non può essere oggetto di più di una segnalazione in uscita.
 
-<sup>2</sup> Se in occasione della segnalazione di una persona o di un oggetto risulta che è già oggetto di una segnalazione in uscita, l’ufficio SIRENE stabilisce, in base al manuale SIRENE[^78] e dopo aver consultato le autorità segnalanti, quale segnalazione ha la priorità.
+<sup>2</sup> Se in occasione della segnalazione di una persona o di un oggetto risulta che è già oggetto di una segnalazione in uscita, l’ufficio SIRENE stabilisce, in base al manuale SIRENE[^79] e dopo aver consultato le autorità segnalanti, quale segnalazione ha la priorità.
 
 <sup>3</sup> Se in occasione della segnalazione di una persona risulta che essa è già oggetto di una segnalazione in entrata, l’ufficio SIRENE si accorda sull’inserimento della nuova segnalazione con l’ufficio SIRENE dello Stato Schengen che ha segnalato per primo la persona.
 
@@ -666,7 +666,7 @@ Nel caso di persone la cui identità è stata usurpata, possono essere registrat
 
 <sup>2</sup> Esse sono cancellate automaticamente dopo tre anni. Le segnalazioni di persone ai fini di una sorveglianza discreta o di un controllo mirato sono cancellate automaticamente dopo un anno.
 
-<sup>3</sup> L’ufficio SIRENE, le autorità competenti per l’esecuzione dell’espulsione giudiziaria e, per le segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno, la SEM sono informati automaticamente, con quattro mesi di anticipo, sulla cancellazione programmata dal sistema.[^79]
+<sup>3</sup> L’ufficio SIRENE, le autorità competenti per l’esecuzione dell’espulsione giudiziaria e, per le segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno, la SEM sono informati automaticamente, con quattro mesi di anticipo, sulla cancellazione programmata dal sistema.[^80]
 
 <sup>4</sup> Prima della cancellazione automatica della segnalazione, l’ufficio SIRENE controlla, d’intesa con l’autorità segnalante in RIPOL, se è necessaria una proroga.
 
@@ -707,7 +707,7 @@ Non è consentito comunicare i dati trattati nel SIS a uno Stato terzo o a un’
 
 ###### Art. 47 Scambio di dati con Europol ed Eurojust
 
-<sup>1</sup> Nell’ambito dei suoi compiti, Europol può accedere per mezzo di una procedura di richiamo ai dati registrati nel SIS in virtù degli articoli 23, 32 e 34. Il trattamento delle informazioni ottenute tramite la consultazione del SIS è soggetto all’approvazione dell’autorità segnalante. Il trattamento deve rispettare le disposizioni dell’Accordo del 24 settembre 2004[^80] tra la Confederazione Svizzera e l’Ufficio europeo di polizia. Europol può chiedere ulteriori informazioni alla Svizzera, purché sia essa ad aver effettuato la segnalazione.
+<sup>1</sup> Nell’ambito dei suoi compiti, Europol può accedere per mezzo di una procedura di richiamo ai dati registrati nel SIS in virtù degli articoli 23, 32 e 34. Il trattamento delle informazioni ottenute tramite la consultazione del SIS è soggetto all’approvazione dell’autorità segnalante. Il trattamento deve rispettare le disposizioni dell’Accordo del 24 settembre 2004[^81] tra la Confederazione Svizzera e l’Ufficio europeo di polizia. Europol può chiedere ulteriori informazioni alla Svizzera, purché sia essa ad aver effettuato la segnalazione.
 
 <sup>2</sup> Nell’ambito dei loro compiti, i membri nazionali di Eurojust e i loro assistenti possono accedere per mezzo di una procedura di richiamo ai dati registrati nel SIS in virtù degli articoli 23, 27, 30 e 34. Qualora da una consultazione effettuata da un membro nazionale di Eurojust risulti la presenza di una segnalazione svizzera nel SIS, tale membro ne informa la Svizzera. Le informazioni ottenute tramite tale consultazione possono essere comunicate a Stati od organismi terzi soltanto con l’approvazione dell’autorità segnalante.
 
@@ -735,11 +735,11 @@ L’ufficio SIRENE allestisce annualmente statistiche anonimizzate contenenti le
 - c. degli accessi al SIS;
 - d. delle segnalazioni la cui durata di conservazione è stata prorogata.
 
-<sup>1bis</sup> Allestisce statistiche separate sullo scambio d’informazioni con Europol.[^81]
+<sup>1bis</sup> Allestisce statistiche separate sullo scambio d’informazioni con Europol.[^82]
 
 <sup>2</sup> La SEM e la sezione N-SIS e sistemi internazionali forniscono all’ufficio SIRENE i dati necessari per allestire le statistiche.
 
-<sup>3</sup> Nell’ambito degli obblighi di comunicazione sanciti dagli Accordi di associazione alla normativa di Schengen[^82], è consentito comunicare le statistiche agli organi dell’UE.
+<sup>3</sup> Nell’ambito degli obblighi di comunicazione sanciti dagli Accordi di associazione alla normativa di Schengen[^83], è consentito comunicare le statistiche agli organi dell’UE.
 
 ## Sezione 2: Diritti degli interessati
 
@@ -755,9 +755,9 @@ L’ufficio SIRENE allestisce annualmente statistiche anonimizzate contenenti le
 
 <sup>5</sup> Se una persona presenta una richiesta di rettifica o di cancellazione, dev’essere informata sulle misure adottate al più tardi tre mesi dopo la ricezione della sua richiesta.
 
-###### Art. 51 Diritto di informazione in caso d’ingiunzione di non ammissione o di divieto di soggiorno[^83]
+###### Art. 51 Diritto di informazione in caso d’ingiunzione di non ammissione o di divieto di soggiorno[^84]
 
-<sup>1</sup> I cittadini di Stati terzi oggetto di una segnalazione ai fini della non ammissione e del divieto di soggiorno ricevono d’ufficio le informazioni di cui all’articolo 8 della legge federale del 19 giugno 1992[^84] sulla protezione dei dati (LPD).
+<sup>1</sup> I cittadini di Stati terzi oggetto di una segnalazione ai fini della non ammissione e del divieto di soggiorno ricevono d’ufficio le informazioni di cui all’articolo 8 della legge federale del 19 giugno 1992[^85] sulla protezione dei dati (LPD).
 
 <sup>2</sup>
 
@@ -769,7 +769,7 @@ L’ufficio SIRENE allestisce annualmente statistiche anonimizzate contenenti le
 
 ###### Art. 52 Risarcimento dei danni
 
-La responsabilità per danni correlati alla gestione del SIS è retta dagli articoli 19*a*‑19*c* della legge del 14 marzo 1958[^85] sulla responsabilità.
+La responsabilità per danni correlati alla gestione del SIS è retta dagli articoli 19*a*‑19*c* della legge del 14 marzo 1958[^86] sulla responsabilità.
 
 ## Sezione 3: Sicurezza dei dati, consulenza in materia di protezione dei dati e vigilanza sul trattamento dei dati
 
@@ -779,9 +779,9 @@ La responsabilità per danni correlati alla gestione del SIS è retta dagli arti
 
 La sicurezza dei dati è retta da:
 
-- a. l’ordinanza del 14 giugno 1993[^86] relativa alla legge federale sulla protezione dei dati;
-- b.[^87] l’ordinanza del 27 maggio 2020[^88] sui ciber-rischi;
-- c.[^89] ...
+- a. l’ordinanza del 14 giugno 1993[^87] relativa alla legge federale sulla protezione dei dati;
+- b.[^88] l’ordinanza del 27 maggio 2020[^89] sui ciber-rischi;
+- c.[^90] ...
 
 <sup>2</sup> Fedpol statuisce nel regolamento sul trattamento dei dati di cui all’articolo 3 capoverso 2 le misure organizzative e tecniche da adottare per evitare il trattamento non autorizzato dei dati e disciplina la verbalizzazione automatica del trattamento e della consultazione dei dati.
 
@@ -815,7 +815,7 @@ Il DFGP può modificare gli allegati d’intesa con i dipartimenti interessati.
 
 ###### Art. 57 Diritto previgente: abrogazione
 
-L’ordinanza del 7 maggio 2008[^90] sulla parte nazionale del Sistema d’informazione di Schengen (N-SIS) e sull’ufficio SIRENE è abrogata.
+L’ordinanza del 7 maggio 2008[^91] sulla parte nazionale del Sistema d’informazione di Schengen (N-SIS) e sull’ufficio SIRENE è abrogata.
 
 ###### Art. 58 Entrata in vigore
 
@@ -829,20 +829,20 @@ Allegato 1
 
 Gli accordi di associazione della Svizzera alla normativa di Schengen sono:
 
-- a. l’Accordo del 26 ottobre 2004[^91] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. l’Accordo del 26 ottobre 2004[^92] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. la Convenzione del 22 settembre 2011[^93] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. l’Accordo del 17 dicembre 2004[^94] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. l’Accordo del 28 aprile 2005[^95] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. il Protocollo del 28 febbraio 2008[^96] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. l’Accordo del 26 ottobre 2004[^92] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. l’Accordo del 26 ottobre 2004[^93] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. la Convenzione del 22 settembre 2011[^94] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. l’Accordo del 17 dicembre 2004[^95] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. l’Accordo del 28 aprile 2005[^96] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. il Protocollo del 28 febbraio 2008[^97] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 1a
 
 (art. 2 lett. i)
 
-# Reati considerati dalla legislazione svizzera che corrispondono <br>o equivalgono a quelli della direttiva (UE) 2017/541[^97] (reati di terrorismo)
+# Reati considerati dalla legislazione svizzera che corrispondono <br>o equivalgono a quelli della direttiva (UE) 2017/541[^98] (reati di terrorismo)
 
-- 1. Pubblica intimazione (art. 258 CP[^98]);
+- 1. Pubblica intimazione (art. 258 CP[^99]);
 - 2. Pubblica istigazione a un crimine o alla violenza (art. 259 CP);
 - 3. Sommossa (art. 260 CP);
 - 4. Atti preparatori punibili (art. 260<sup>bis</sup> CP);
@@ -851,34 +851,34 @@ Allegato 1a
 - 7. Finanziamento del terrorismo (art. 260<sup>quinquies</sup> CP);
 - 8. Reclutamento, addestramento e viaggi finalizzati alla commissione di un reato di terrorismo (art. 260<sup>sexies</sup> CP);
 - 9. Associazioni illecite (art. 275<sup>ter</sup> CP);
-- 10. Divieto di organizzazioni (art. 74 LAIn[^99]);
-- 11. Disposizioni penali di cui all’articolo 2 della legge federale del 12 dicembre 2014[^100] che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate;
+- 10. Divieto di organizzazioni (art. 74 LAIn[^100]);
+- 11. Disposizioni penali di cui all’articolo 2 della legge federale del 12 dicembre 2014[^101] che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate;
 - 12. Atti di violenza criminali volti a intimidire la popolazione o a costringere uno Stato o un’organizzazione internazionale a fare o ad omettere un atto.
 
 Allegato 1b
 
 (art. 2 lett. j)
 
-# Reati considerati dalla legislazione svizzera che corrispondono <br>o sono equivalenti a quelli dalla decisione quadro 2002/584/GAI[^101]
+# Reati considerati dalla legislazione svizzera che corrispondono <br>o sono equivalenti a quelli dalla decisione quadro 2002/584/GAI[^102]
 
 | Decisione quadro 2002/584/GAI | Reati considerati dalla legislazione svizzera |
 |---|---|
-| 1. Omicidio volontario, lesioni personali gravi | Omicidio (omicidio intenzionale, assassinio, omicidio passionale, omicidio su richiesta della vittima, infanticidio), lesioni gravi, mutilazione di organi genitali femminili (art. 111–114, 116, 122 e 124 CP[^102]) |
+| 1. Omicidio volontario, lesioni personali gravi | Omicidio (omicidio intenzionale, assassinio, omicidio passionale, omicidio su richiesta della vittima, infanticidio), lesioni gravi, mutilazione di organi genitali femminili (art. 111–114, 116, 122 e 124 CP[^103]) |
 | 2. Furti organizzati o con l’uso di armi | Furto e rapina (art. 139 n. 3 e 140 CP) |
 | 3. Criminalità informatica | Acquisizione illecita di dati, accesso indebito a un sistema per l’elaborazione di dati, danneggiamento di dati, abuso di un impianto per l’elaborazione di dati, conseguimento fraudolento di una prestazione (art. 143, 143<sup>bis</sup>, 144<sup>bis</sup>, 147 cpv. 1 e 2, 150 CP) |
 | 4. Sabotaggio | Danneggiamento, incendio intenzionale, esplosione, uso delittuoso di materie esplosive o gas velenosi, fabbricazione, occultamento e trasporto di materie esplosive o gas velenosi, inondazione o franamento, danneggiamento d’impianti elettrici, di opere idrauliche e di opere di premunizione (art. 144, 221, 223, 224, 226, 227 e 228 CP) |
 | 5. Truffa | Truffa (art. 146 cpv. 1 e 2 CP) |
-| 6. Frode, compresa la frode che lede gli interessi finanziari delle Comunità <br>europee ai sensi della convenzione <br>del 26 luglio 1995[^103] elaborata in base all’articolo K3 del trattato sull’Unione europea relativa alla tutela degli <br>interessi finanziari delle Comunità <br>europee | Abuso di un impianto per l’elaborazione di dati, abuso di carte-chèques o di credito, frode dello scotto, conseguimento fraudolento di una prestazione, danno patrimoniale procurato con astuzia, false indicazioni su attività commerciali, false comunicazioni alle autorità del registro di commercio, contraffazione di merci, bancarotta fraudolenta e frode nel pignoramento, conseguimento fraudolento di un concordato giudiziale (art. 147–150, 151–155, 163 e 170 CP). |
-| [tab] | Truffa in materia di prestazioni e di tasse, falsità in documenti; conseguimento fraudolento di una falsa attestazione, soppressione di documenti (art. 14 cpv. 1 e 4, 15, 16 cpv. 1 e 3 della legge federale del 22 marzo 1974[^104] sul diritto penale amministrativo) |
-| [tab] | Frode fiscale, appropriazione indebita d’imposte alla fonte (art. 186 cpv. 1, 187 cpv. 1 della legge federale del 14 dicembre 1990[^105] sull’imposta federale diretta) |
-| [tab] | Frode fiscale (art. 59 cpv. 1 della la legge federale del 14 dicembre 1990[^106] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni) |
-| [tab] | Crimini e delitti (art. 148 cpv. 1 della legge federale del 23 giugno 2006[^107] sugli investimenti collettivi di capitale) |
-| [tab] | Falsificazioni, false attestazioni, conseguimento fraudolento di una falsa attestazione, uso di certificati falsi o inesatti, documenti esteri, rilascio illegittimo di dichiarazioni di conformità, apposizione e uso non autorizzato di marchi di conformità (art. 23–28 della legge federale del 6 ottobre 1995[^108] sugli ostacoli tecnici al commercio) |
+| 6. Frode, compresa la frode che lede gli interessi finanziari delle Comunità <br>europee ai sensi della convenzione <br>del 26 luglio 1995[^104] elaborata in base all’articolo K3 del trattato sull’Unione europea relativa alla tutela degli <br>interessi finanziari delle Comunità <br>europee | Abuso di un impianto per l’elaborazione di dati, abuso di carte-chèques o di credito, frode dello scotto, conseguimento fraudolento di una prestazione, danno patrimoniale procurato con astuzia, false indicazioni su attività commerciali, false comunicazioni alle autorità del registro di commercio, contraffazione di merci, bancarotta fraudolenta e frode nel pignoramento, conseguimento fraudolento di un concordato giudiziale (art. 147–150, 151–155, 163 e 170 CP). |
+| [tab] | Truffa in materia di prestazioni e di tasse, falsità in documenti; conseguimento fraudolento di una falsa attestazione, soppressione di documenti (art. 14 cpv. 1 e 4, 15, 16 cpv. 1 e 3 della legge federale del 22 marzo 1974[^105] sul diritto penale amministrativo) |
+| [tab] | Frode fiscale, appropriazione indebita d’imposte alla fonte (art. 186 cpv. 1, 187 cpv. 1 della legge federale del 14 dicembre 1990[^106] sull’imposta federale diretta) |
+| [tab] | Frode fiscale (art. 59 cpv. 1 della la legge federale del 14 dicembre 1990[^107] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni) |
+| [tab] | Crimini e delitti (art. 148 cpv. 1 della legge federale del 23 giugno 2006[^108] sugli investimenti collettivi di capitale) |
+| [tab] | Falsificazioni, false attestazioni, conseguimento fraudolento di una falsa attestazione, uso di certificati falsi o inesatti, documenti esteri, rilascio illegittimo di dichiarazioni di conformità, apposizione e uso non autorizzato di marchi di conformità (art. 23–28 della legge federale del 6 ottobre 1995[^109] sugli ostacoli tecnici al commercio) |
 | 7. Contraffazione e pirateria in materia <br>di prodotti | Contraffazione di merci (art. 155 CP) |
-| [tab] | Violazione del diritto al marchio, uso fraudolento del marchio, uso, contrario al regolamento, di un marchio di garanzia o di un marchio collettivo, uso di indicazioni di provenienza non pertinenti (art. 61 cpv. 3, 62 cpv. 2, 63 cpv. 4 e 64 cpv. 2 della legge federale del 28 agosto 1992[^109] sulla protezione dei marchi) |
-| [tab] | Violazione del diritto di design (art. 41 cpv. 2 della legge federale del 5 ottobre 2001[^110] sul design) |
-| [tab] | Violazione del diritto d’autore, lesione di diritti di protezione affini (art. 67 cpv. 2 <br>e 69 cpv. 2 della legge federale del <br>9 ottobre 1992[^111] sul diritto d’autore) |
-| [tab] | Violazione del brevetto (art. 81 cpv. 3 della legge federale del 25 giugno 1954[^112] sui brevetti) |
+| [tab] | Violazione del diritto al marchio, uso fraudolento del marchio, uso, contrario al regolamento, di un marchio di garanzia o di un marchio collettivo, uso di indicazioni di provenienza non pertinenti (art. 61 cpv. 3, 62 cpv. 2, 63 cpv. 4 e 64 cpv. 2 della legge federale del 28 agosto 1992[^110] sulla protezione dei marchi) |
+| [tab] | Violazione del diritto di design (art. 41 cpv. 2 della legge federale del 5 ottobre 2001[^111] sul design) |
+| [tab] | Violazione del diritto d’autore, lesione di diritti di protezione affini (art. 67 cpv. 2 <br>e 69 cpv. 2 della legge federale del <br>9 ottobre 1992[^112] sul diritto d’autore) |
+| [tab] | Violazione del brevetto (art. 81 cpv. 3 della legge federale del 25 giugno 1954[^113] sui brevetti) |
 | 8. Racket ed estorsioni | Estorsione (art. 156 CP) |
 | 9. Dirottamento di aereo/nave | Estorsione, coazione, sequestro di persona e rapimento, presa d’ostaggio (art. 156, 181 e 183–185 CP) |
 | 10. Traffico di veicoli rubati | Ricettazione (art. 160 CP) |
@@ -889,33 +889,33 @@ Allegato 1b
 | 14. Stupro | Violenza carnale (art. 190 CP) |
 | 15. Incendio volontario | Incendio intenzionale (art. 221 CP) |
 | 16. Traffico illecito di materie nucleari <br>e radioattive | Pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti, atti preparatori punibili (art. 226<sup>bis</sup> e 226<sup>ter</sup> CP) |
-| [tab] | Inosservanza di provvedimenti di sicurezza interna ed esterna (art. 88–91 della legge federale del 21 marzo 2003[^113] sull’energia nucleare) |
+| [tab] | Inosservanza di provvedimenti di sicurezza interna ed esterna (art. 88–91 della legge federale del 21 marzo 2003[^114] sull’energia nucleare) |
 | 17. Falsificazione di monete, compresa <br>la contraffazione dell’euro | Contraffazione di monete, alterazione di monete (art. 240 e 241 CP) |
 | 18. Falsificazione di mezzi di pagamento | Contraffazione di monete, alterazione di monete, messa in circolazione di monete false, imitazione di biglietti di banca, monete o valori di bollo ufficiali senza fine di falsificazione, importazione, acquisto e deposito di monete false <br>(art. 240–244 CP) |
 | 19. Falsificazione di atti amministrativi <br>e traffico di documenti falsi | Falsificazione di valori di bollo ufficiali, falsificazione di marche ufficiali, falsificazione dei pesi e delle misure, falsità in documenti, falsità in certificati, conseguimento fraudolento di una falsa attestazione, falsità in atti formati da pubblici ufficiali o funzionari (art. 245, 246, 248, 251–253 e 317 n. 1 CP) |
 | 20. Partecipazione a un’organizzazione criminale | Organizzazione criminale, associazioni illecite (art. 260<sup>ter</sup> e 275<sup>ter</sup> CP) |
 | 21. Traffico illecito di armi, munizioni <br>ed esplosivi | Messa in pericolo della sicurezza pubblica con armi (art. 260<sup>quater</sup> CP) |
-| [tab] | Delitti (art. 33 cpv. 1 e 3 della legge del 20 giugno 1997[^114] sulle armi) |
+| [tab] | Delitti (art. 33 cpv. 1 e 3 della legge del 20 giugno 1997[^115] sulle armi) |
 | 22. Terrorismo | Pubblica intimidazione, pubblica istigazione a un crimine o alla violenza, sommossa, atti preparatori punibili, organizzazioni criminali e terroristiche, messa in pericolo della sicurezza pubblica con armi, finanziamento del terrorismo, reclutamento, addestramento e viaggi finalizzati alla commissione di un reato di terrorismo, associazioni illecite <br>(art. 258–260<sup>bis</sup>, 260<sup>ter</sup>, 260<sup>quater</sup>, <br>260<sup>quinquies</sup>, 260<sup>sexies</sup>, 275<sup>ter</sup> CP) |
-| [tab] | Divieto di organizzazioni (art. 74 LAIn[^115]) |
-| [tab] | Disposizioni penali (art. 2 della legge <br>federale del 12 dicembre 2014[^116] che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate) |
+| [tab] | Divieto di organizzazioni (art. 74 LAIn[^116]) |
+| [tab] | Disposizioni penali (art. 2 della legge <br>federale del 12 dicembre 2014[^117] che vieta i gruppi «Al-Qaïda» e «Stato islamico» nonché le organizzazioni associate) |
 | 23. Razzismo e xenofobia | Discriminazione e incitamento all’odio (art. 261<sup>bis</sup> CP) |
 | 24. Reati che rientrano nella competenza giurisdizionale della Corte penale <br>internazionale | Genocidio, crimini contro l’umanità, gravi violazioni delle Convenzioni di <br>Ginevra, altri crimini di guerra, attacchi contro persone e beni di carattere civile, trattamento medico ingiustificato, lesione dell’autodeterminazione sessuale e della dignità umana, reclutamento e impiego di bambini-soldato, metodi di guerra vietati, impiego di armi vietate, rottura di un armistizio o della pace, reati contro un parlamentario, ritardo nel rimpatrio di prigionieri di guerra, altre violazioni del diritto internazionale umanitario (art. 264, 264*a*, 264*c*-264*j* CP) |
 | 25. Riciclaggio di proventi di reato | Riciclaggio di denaro (art. 305<sup>bis</sup> CP) |
 | 26. Corruzione | Corruzione di pubblici ufficiali svizzeri (corruzione attiva, corruzione passiva, concessione di vantaggi, accettazione di vantaggi), corruzione di pubblici ufficiali stranieri (art. 322<sup>ter</sup>–322<sup>septies</sup>CP) |
-| 27. Favoreggiamento dell’ingresso e del soggiorno illegali | Incitazione all’entrata, alla partenza o al soggiorno illegali (art. 116 cpv. 1 lett. a, a<sup>bis</sup> e c in combinato disposto con il cpv. 3 della legge federale del 16 dicembre 2005[^117] sugli stranieri e la loro integrazione) |
-| 28. Traffico illecito di sostanze ormonali ed altri fattori di crescita | Disposizioni penali (art. 22 della legge federale del 17 giugno 2011[^118] sulla promozione dello sport) |
-| [tab] | Delitti e crimini (art. 63 della legge federale del 20 giugno 2014[^119] sulle derrate alimentari) |
-| [tab] | Delitti e crimini (art. 86 cpv. 1, 2 e 3 della legge federale del 15 dicembre 2000[^120] sugli agenti terapeutici) |
-| 29. Traffico illecito di beni culturali, <br>compresi gli oggetti d’antiquariato <br>e le opere d’arte | Disposizioni penali (art. 24–29 della legge federale del 20 giugno 2003[^121] sul trasferimento dei beni culturali) |
-| 30. Traffico illecito di organi e tessuti umani | Delitti (art. 24 cpv. 1–3 della legge federale del 19 dicembre 2003[^122] sulle cellule staminali) |
-| [tab] | Abuso di patrimonio germinale e applicazione senza consenso o autorizzazione (art. 32 e 34 della legge federale del 18 dicembre 1998[^123] sulla medicina della procreazione) |
-| [tab] | Delitti (art. 69 cpv. 1 e 2 della legge federale dell’8 ottobre 2004[^124] sui trapianti) |
-| 31. Traffico illecito di stupefacenti <br>e sostanze psicotrope | Disposizioni penali (art. 19 cpv. 1 e 2, 19<sup>bis</sup>, 20 e 21 della legge federale del 3 ottobre 1951[^125] sugli stupefacenti) |
-| 32. Criminalità ambientale, compreso <br>il traffico illecito di specie animali <br>protette e il traffico illecito di specie <br>e di essenze vegetali protette | Delitti (art. 60 cpv. 1 della legge federale del 7 ottobre 1983[^126] sulla protezione dell’ambiente) |
-| [tab] | Delitti (art. 70 cpv. 1 della legge federale del 24 gennaio 1991[^127] sulla protezione delle acque) |
-| [tab] | Disposizioni penali (art. 43 e 43*a* cpv. 1 della legge federale del 22 marzo 1991[^128] sulla radioprotezione) |
-| [tab] | Disposizioni penali (art. 35 cpv. 1 della legge federale del 21 marzo 2003[^129] sull’ingegneria genetica) |
+| 27. Favoreggiamento dell’ingresso e del soggiorno illegali | Incitazione all’entrata, alla partenza o al soggiorno illegali (art. 116 cpv. 1 lett. a, a<sup>bis</sup> e c in combinato disposto con il cpv. 3 della legge federale del 16 dicembre 2005[^118] sugli stranieri e la loro integrazione) |
+| 28. Traffico illecito di sostanze ormonali ed altri fattori di crescita | Disposizioni penali (art. 22 della legge federale del 17 giugno 2011[^119] sulla promozione dello sport) |
+| [tab] | Delitti e crimini (art. 63 della legge federale del 20 giugno 2014[^120] sulle derrate alimentari) |
+| [tab] | Delitti e crimini (art. 86 cpv. 1, 2 e 3 della legge federale del 15 dicembre 2000[^121] sugli agenti terapeutici) |
+| 29. Traffico illecito di beni culturali, <br>compresi gli oggetti d’antiquariato <br>e le opere d’arte | Disposizioni penali (art. 24–29 della legge federale del 20 giugno 2003[^122] sul trasferimento dei beni culturali) |
+| 30. Traffico illecito di organi e tessuti umani | Delitti (art. 24 cpv. 1–3 della legge federale del 19 dicembre 2003[^123] sulle cellule staminali) |
+| [tab] | Abuso di patrimonio germinale e applicazione senza consenso o autorizzazione (art. 32 e 34 della legge federale del 18 dicembre 1998[^124] sulla medicina della procreazione) |
+| [tab] | Delitti (art. 69 cpv. 1 e 2 della legge federale dell’8 ottobre 2004[^125] sui trapianti) |
+| 31. Traffico illecito di stupefacenti <br>e sostanze psicotrope | Disposizioni penali (art. 19 cpv. 1 e 2, 19<sup>bis</sup>, 20 e 21 della legge federale del 3 ottobre 1951[^126] sugli stupefacenti) |
+| 32. Criminalità ambientale, compreso <br>il traffico illecito di specie animali <br>protette e il traffico illecito di specie <br>e di essenze vegetali protette | Delitti (art. 60 cpv. 1 della legge federale del 7 ottobre 1983[^127] sulla protezione dell’ambiente) |
+| [tab] | Delitti (art. 70 cpv. 1 della legge federale del 24 gennaio 1991[^128] sulla protezione delle acque) |
+| [tab] | Disposizioni penali (art. 43 e 43*a* cpv. 1 della legge federale del 22 marzo 1991[^129] sulla radioprotezione) |
+| [tab] | Disposizioni penali (art. 35 cpv. 1 della legge federale del 21 marzo 2003[^130] sull’ingegneria genetica) |
 
 Allegato 2
 
@@ -975,9 +975,9 @@ Abbreviazioni delle autorità
 - SEM II Segreteria di Stato della migrazione: ambito direzionale Immigrazione e integrazione per i compiti di cui all’articolo 7 capoverso 1 lettera f numero 2
 - SEM III Segreteria di Stato della migrazione: ambito direzionale Immigrazione e integrazione per i compiti di cui all’articolo 7 capoverso 1 lettera f numero 3
 - Cgcf Corpo delle guardie di confine
-- AFD I Amministrazione federale delle dogane: divisione principale Antifrode doganale
-- AFD II Amministrazione federale delle dogane: uffici doganali
-- AFD III Uffici doganali: Ispettorato doganale aeroporti svizzeri (BE, BS, ZH)
+- UDSC I Ufficio federale della dogana e della sicurezza dei confini: divisione principale Antifrode doganale
+- UDSC II Ufficio federale della dogana e della sicurezza dei confini: uffici doganali
+- UDSC III Uffici doganali: Ispettorato doganale aeroporti svizzeri (BE, BS, ZH)
 - PoCa Autorità cantonali di perseguimento penale, di giustizia e di esecuzione penale
 - PolStr I Polizia degli stranieri, uffici della migrazione, autorità regionali e comunali degli stranieri per i compiti di cui all’articolo 7 capoverso 1 lettera i numero 1
 - PolStr II Polizia degli stranieri, uffici della migrazione, autorità regionali e comunali degli stranieri per i compiti di cui all’articolo 7 capoverso 1 lettera i numero 2
@@ -986,7 +986,7 @@ Abbreviazioni delle autorità
 
 | Denominazione per campo di dati | Confederazione |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Cantoni |  |  | Estero |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | fedpol I | fedpol II* | fedpol III | fedpol IV | fedpol V | fedpol VI | fedpol VII* | SIC | MPC | UFG I | UFG II | SEM I | SEM II | SEM III | Cgcf | AFD I | AFD II | AFD III | PoCa | PolStr I | PolStr II | UCS | RSE |
+|  | fedpol I | fedpol II* | fedpol III | fedpol IV | fedpol V | fedpol VI | fedpol VII* | SIC | MPC | UFG I | UFG II | SEM I | SEM II | SEM III | Cgcf | UDSC I | UDSC II | UDSC III | PoCa | PolStr I | PolStr II | UCS | RSE |
 | **1.****Segnalazioni di persone** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | a. Cittadini di Stati terzi ai fini della non ammissione e del divieto di soggiorno | A | A | A | A | A | B | A | A |  |  |  | B | A | A | A | A |  | A | A | A | A |  | A |
 | b. Persone per l’arresto ai fini dell’estradizione | A | B (A) | A | A | A | B | A | A | A | A | A |  |  | A | A | A |  | A | B |  | A |  | A |
@@ -1153,7 +1153,7 @@ Modello
 
 Calibro
 
-RFID set ID[^130]
+RFID set ID[^131]
 
 Numero del tag RFID
 
@@ -1627,105 +1627,106 @@ Avvisi di pericolo (persona armata, violenta, in fuga)
 [^26]: RS 351.1
 [^27]: RS 0.211.230.02
 [^28]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^29]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4615).
-[^30]: Nuovo testo giusta l’all. n. 2 dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3035).
-[^31]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^32]: Introdotto dal n. I 3 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
-[^33]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^34]: RS 121
-[^35]: Nuovo testo giusta il n. I 3 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
-[^36]: Introdotto dal n. I dell’O del 1° lug. 2020, in vigore dal 1° ago. 2020 (RU 2020 2841).
-[^37]: RS 172.010
-[^38]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 1
-[^39]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 2
-[^40]: RS 172.010
-[^41]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 3
-[^42]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 4
-[^43]: Nuovo testo giusta il n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 504).
-[^44]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 504).
+[^29]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^30]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4615).
+[^31]: Nuovo testo giusta l’all. n. 2 dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3035).
+[^32]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^33]: Introdotto dal n. I 3 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^34]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^35]: RS 121
+[^36]: Nuovo testo giusta il n. I 3 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^37]: Introdotto dal n. I dell’O del 1° lug. 2020, in vigore dal 1° ago. 2020 (RU 2020 2841).
+[^38]: RS 172.010
+[^39]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 1
+[^40]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 2
+[^41]: RS 172.010
+[^42]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 3
+[^43]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 4
+[^44]: Nuovo testo giusta il n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 504).
 [^45]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 504).
 [^46]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 504).
-[^47]: Introdotto dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 504).
-[^48]: RS 172.010
-[^49]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 5
-[^50]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2945).
-[^51]: Introdotta dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^52]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^53]: Introdotto dal n. I dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
-[^54]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^55]: Cfr. nota relativa all’art. 8 cpv. 1.
-[^56]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^57]: Abrogato dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, con effetto dal 1° mar. 2017 (RU 2017 563).
-[^58]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^59]: RS 741.01
-[^60]: RS 143.1
-[^61]: RS 142.20
+[^47]: Introdotta dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 504).
+[^48]: Introdotto dal n. I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 504).
+[^49]: RS 172.010
+[^50]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. bbis n. 5
+[^51]: Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2945).
+[^52]: Introdotta dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^53]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^54]: Introdotto dal n. I dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
+[^55]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^56]: Cfr. nota relativa all’art. 8 cpv. 1.
+[^57]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^58]: Abrogato dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, con effetto dal 1° mar. 2017 (RU 2017 563).
+[^59]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^60]: RS 741.01
+[^61]: RS 143.1
 [^62]: RS 142.20
-[^63]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^64]: Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^65]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^66]: Nuovo testo giusta il n. I 3 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
-[^67]: Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^68]: RS 142.20
-[^69]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^70]: RS 142.20
-[^71]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^72]: RS 0.142.112.681
-[^73]: RS 0.632.31
-[^74]: Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^75]: RS 312.0
+[^63]: RS 142.20
+[^64]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^65]: Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^66]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^67]: Nuovo testo giusta il n. I 3 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^68]: Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^69]: RS 142.20
+[^70]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^71]: RS 142.20
+[^72]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^73]: RS 0.142.112.681
+[^74]: RS 0.632.31
+[^75]: Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^76]: RS 312.0
-[^77]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^78]: Cfr. nota relativa all’art. 8 cpv. 1.
-[^79]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^80]: RS 0.362.2
-[^81]: Introdotto dal n. I dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
-[^82]: Tali Acc. sono elencati nell’all. 1.
-[^83]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^84]: RS 235.1
-[^85]: RS 170.32
-[^86]: RS 235.11
-[^87]: Nuovo testo giusta l’all. n. 12 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^88]: RS 120.73
-[^89]: Abrogata dall’all. n. 22 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^90]: [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18]
-[^91]: RS 0.362.31
-[^92]: RS 0.362.1
-[^93]: RS 0.362.11
-[^94]: RS 0.362.32
-[^95]: RS 0.362.33
-[^96]: RS 0.362.311
-[^97]: Direttiva (UE) 2017/541 del Parlamento europeo e del Consiglio, del 15 marzo 2017, sulla lotta contro il terrorismo e che sostituisce la decisione quadro 2002/475/GAI del Consiglio e che modifica la decisione 2005/671/GAI del Consiglio, GU L 88 del 31.3.2017, pag. 6.
-[^98]: RS 311.0
-[^99]: RS 121
-[^100]: RS 122
-[^101]: Decisione quadro del Consiglio, del 13 giugno 2002, relativa al mandato d’arresto europeo e alle procedure di consegna tra Stati membri, GU L 190 del 18 luglio 2002, pag. 1.
-[^102]: RS 311.0
-[^103]: GU C 316 del 27.11.1995, pag. 49
-[^104]: RS 313.0
-[^105]: RS 642.11
-[^106]: RS 642.14
-[^107]: RS 951.31
-[^108]: RS 946.51
-[^109]: RS 232.11
-[^110]: RS 232.12
-[^111]: RS 231.1
-[^112]: RS 232.14
-[^113]: RS 732.1
-[^114]: RS 514.54
-[^115]: RS 121
-[^116]: RS 122
-[^117]: RS 142.20
-[^118]: RS 415.0
-[^119]: RS 817.0
-[^120]: RS 812.21
-[^121]: RS 444.1
-[^122]: RS 810.31
-[^123]: RS 810.11
-[^124]: RS 810.21
-[^125]: RS 812.121
-[^126]: RS 814.01
-[^127]: RS 814.20
-[^128]: RS 814.50
-[^129]: RS 814.91
-[^130]: RFID: Radio frequency identification (tecnologia d’identificazione tramite radiofrequenza)
+[^77]: RS 312.0
+[^78]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^79]: Cfr. nota relativa all’art. 8 cpv. 1.
+[^80]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^81]: RS 0.362.2
+[^82]: Introdotto dal n. I dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
+[^83]: Tali Acc. sono elencati nell’all. 1.
+[^84]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^85]: RS 235.1
+[^86]: RS 170.32
+[^87]: RS 235.11
+[^88]: Nuovo testo giusta l’all. n. 12 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^89]: RS 120.73
+[^90]: Abrogata dall’all. n. 22 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^91]: [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18]
+[^92]: RS 0.362.31
+[^93]: RS 0.362.1
+[^94]: RS 0.362.11
+[^95]: RS 0.362.32
+[^96]: RS 0.362.33
+[^97]: RS 0.362.311
+[^98]: Direttiva (UE) 2017/541 del Parlamento europeo e del Consiglio, del 15 marzo 2017, sulla lotta contro il terrorismo e che sostituisce la decisione quadro 2002/475/GAI del Consiglio e che modifica la decisione 2005/671/GAI del Consiglio, GU L 88 del 31.3.2017, pag. 6.
+[^99]: RS 311.0
+[^100]: RS 121
+[^101]: RS 122
+[^102]: Decisione quadro del Consiglio, del 13 giugno 2002, relativa al mandato d’arresto europeo e alle procedure di consegna tra Stati membri, GU L 190 del 18 luglio 2002, pag. 1.
+[^103]: RS 311.0
+[^104]: GU C 316 del 27.11.1995, pag. 49
+[^105]: RS 313.0
+[^106]: RS 642.11
+[^107]: RS 642.14
+[^108]: RS 951.31
+[^109]: RS 946.51
+[^110]: RS 232.11
+[^111]: RS 232.12
+[^112]: RS 231.1
+[^113]: RS 232.14
+[^114]: RS 732.1
+[^115]: RS 514.54
+[^116]: RS 121
+[^117]: RS 122
+[^118]: RS 142.20
+[^119]: RS 415.0
+[^120]: RS 817.0
+[^121]: RS 812.21
+[^122]: RS 444.1
+[^123]: RS 810.31
+[^124]: RS 810.11
+[^125]: RS 810.21
+[^126]: RS 812.121
+[^127]: RS 814.01
+[^128]: RS 814.20
+[^129]: RS 814.50
+[^130]: RS 814.91
+[^131]: RFID: Radio frequency identification (tecnologia d’identificazione tramite radiofrequenza)
