@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "631.13"
-title: "Beschluss über die Fälligkeit und den Bezug der Steuerforderungen"
+title: "Verordnung über die Fälligkeit und den Bezug der Steuerforderungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/192456/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5015"
 format: "pdf"
 ---
 
 631.13
-Beschluss über die Fälligkeit und den Bezug der
+Verordnung über die Fälligkeit und den Bezug der
 Steuerforderungen
-vom 13.02.2001 (Fassung in Kraft getreten am 01.01.2016)
+vom 13.02.2001 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG);
@@ -126,36 +126,28 @@ Art. 8
 Anrechnung der Verrechnungssteuer
 1
 Die Verrechnungssteuer des laufenden Steuerjahres, für die der Rückerstattungsantrag in den vorgeschriebenen Fristen eingereicht wurde, wird auf das
-Datum des allgemeinen Fälligkeitstermins des folgenden Steuerjahres angerechnet. Bei der Festlegung der Akontozahlungen wird jedoch provisorisch
-der letzte Betrag der Verrechnungssteuer berücksichtigt, der verbucht wurde
-oder bekannt ist.
+Datum der Schlussabrechnung der Kantonssteuern des laufenden Steuerjahres angerechnet. Bei der Festlegung der Akontozahlungen wird jedoch provisorisch der letzte Betrag der Verrechnungssteuer berücksichtigt, der verbucht
+wurde oder bekannt ist.
 2
 Wird der Rückerstattungsantrag nicht fristgerecht eingereicht, so kann die
-Verrechnungssteuer frühestens auf das Datum des allgemeinen Fälligkeitstermins der Steuer des Jahres, das dem Rückerstattungsantrag folgt, angerechnet
-werden.
-
+Verrechnungssteuer frühestens auf das Datum der Schlussabrechnung der
+Kantonssteuern des Jahres, in dem der Rückerstattungsantrag eingereicht
+worden ist, angerechnet werden.
+3
+Die zurückzuerstattende Verrechnungssteuer trägt keinen Vergütungszins.
 3
 
 Fälligkeit und Bezug der Steuerforderungen – B
+4
 
 631.13
 
-Die zurückzuerstattende Verrechnungssteuer trägt keinen Vergütungszins
-vor dem in den Absätzen 1 oder 2 festgelegten allgemeinen Fälligkeitstermin.
-4
-In Ausnahmefällen, insbesondere bei bedeutenden Einkünften aus Lotterien
-oder ausserordentlichen Dividendenauszahlungen deckt der zurückbehaltene
-Verrechnungssteuerbetrag in erster Linie die ordentliche Steuer des folgenden Steuerjahres ab. Auf Verlangen der steuerpflichtigen Person kann der
-voraussichtliche Saldo die Steuer des Jahres, in dem das ausserordentliche
-Einkommen besteuert wird, abdecken; in diesem Fall ist das Valutadatum der
-Übertragung das Monatsende, das dem Datum der Einreichung der Steuererklärung folgt, frühestens aber das Datum des allgemeinen Fälligkeitstermins.
-3
+…
 
 Art. 9
-Pauschale Steueranrechnung
+Anrechnung ausländischer Quellensteuern
 1
-Das Verfahren der pauschalen Steueranrechnung ist dem Verfahren für die
-Anrechnung der Verrechnungssteuer gleichgestellt.
+Das Verfahren der Anrechnung ausländischer Quellensteuern ist dem Verfahren für die Anrechnung der Verrechnungssteuer gleichgestellt.
 Art. 10
 Ausgleichszins
 1
@@ -167,7 +159,7 @@ Art. 11
 Fälligkeit der Schlussabrechnung
 1
 Der Saldo der nach einer Veranlagung geschuldeten Steuerforderung wird
-in der Schlussabrechnung eröffnet, die am allgemeinen Fälligkeitstermin fällig wird.
+in der Schlussabrechnung eröffnet.
 2
 Die Zinsen und die Kosten sind am Eröffnungsdatum der Schlussabrechnung fällig.
 3
@@ -180,11 +172,18 @@ Bundesgesetz vom 11.April 1889 über Schuldbetreibung und Konkurs
 (SchKG) und dessen Vollzugsbestimmungen.
 2
 ...
+Art. 12a Übergangsbestimmung
+1
+Die Abrechnung für die Steuerperiode 2021 wird die Rückerstattung der
+Verrechnungssteuer für zwei Steuerperioden, nämlich die für 2020 und die
+für 2021 fällige, enthalten. Die Anrechnung erfolgt auf das Datum der
+Schlussabrechnung der Kantonssteuern für das Steuerjahr 2021.
 Art. 13
 Aufhebung
 1
 Der Beschluss vom 17. Dezember 1996 über die Fälligkeit und den Bezug
 der Steuerforderungen (SGF 631.13) wird aufgehoben.
+
 4
 
 Fälligkeit und Bezug der Steuerforderungen – B
@@ -210,51 +209,141 @@ Beschluss
 13.02.2001
 30.11.2010
 16.06.2015
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
 
 Berührtes Element
 Erlass
 Art. 12
 Ingress
+Erlasstitel
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 9
+Art. 9 Abs. 1
+Art. 11 Abs. 1
+Art. 12a
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.01.2001
 01.01.2011
 01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 22 / d 22
 2010_153
 2015_054
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
 
 Inkrafttreten
 01.01.2001
+01.01.2022
 01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2011
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 22 / d 22
+2021_105
 2015_054
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
 2010_153
+2021_105
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Erlasstitel
 Ingress
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 9
+Art. 9 Abs. 1
+Art. 11 Abs. 1
 Art. 12
+Art. 12a
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Beschluss
 13.02.2001
+06.09.2021
 16.06.2015
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
 30.11.2010
+06.09.2021
 
 6

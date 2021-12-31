@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "631.13"
-title: "Beschluss über die Fälligkeit und den Bezug der Steuerforderungen"
+title: "Verordnung über die Fälligkeit und den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/192456/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5015"
 format: "pdf"
 ---
 
 631.13
-Arrêté concernant l'échéance et la perception des créances
-fiscales
-du 13.02.2001 (version entrée en vigueur le 01.01.2016)
+Ordonnance concernant l'échéance et la perception des
+créances fiscales
+du 13.02.2001 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 201 et suivants de la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD);
@@ -131,16 +131,17 @@ Lorsqu'un contribuable effectue un versement non exigé et abusif, le montant ex
 Art. 8
 Imputation de l'impôt anticipé
 1
-L'impôt anticipé de l'année fiscale en cours, dont la demande de remboursement a été déposée dans les délais prescrits, est imputé à la date du terme général d'échéance de l'année fiscale suivante. Toutefois, lors de la fixation des
-acomptes, il est tenu compte, à titre provisoire, du dernier montant de l'impôt
-anticipé comptabilisé ou connu.
+L'impôt anticipé de l'année fiscale en cours, dont la demande de remboursement a été déposée dans les délais prescrits, est imputé à la date du décompte
+final des impôts cantonaux de l'année fiscale en cours. Toutefois, lors de la
+fixation des acomptes, il est tenu compte, à titre provisoire, du dernier montant de l'impôt anticipé comptabilisé ou connu.
 2
 Si la demande de remboursement n'a pas été déposée dans les délais, l'impôt
-anticipé peut être imputé au plus tôt à la date du terme général d'échéance de
-l'impôt de l'année qui suit le dépôt de la demande.
+anticipé peut être imputé au plus tôt à la date du décompte final des impôts
+cantonaux de l'année durant laquelle la demande de remboursement a été déposée.
 3
-L'impôt anticipé remboursable ne porte pas intérêt rémunératoire avant le
-terme général d'échéance retenu aux alinéas 1 ou 2.
+L'impôt anticipé remboursable ne porte pas intérêt rémunératoire.
+4
+…
 
 3
 
@@ -148,20 +149,11 @@ Echéance et perception des créances fiscales – A
 
 631.13
 
-Dans des cas exceptionnels, en particulier lorsque l'on est en présence d'importants gains de loterie ou de distribution de dividendes extraordinaires, le
-montant de l'impôt anticipé retenu couvre en premier lieu l'impôt ordinaire de
-l'année fiscale suivante. A la demande du contribuable, le solde présumé peut
-servir à couvrir l'impôt de l'année d'imposition du revenu exceptionnel; dans
-ce cas, la date-valeur du transfert est fixée à la fin du mois qui suit la date du
-dépôt de la déclaration, mais au plus tôt à la date du terme général
-d'échéance.
-4
-
 Art. 9
-Imputation forfaitaire d'impôt
+Imputation d'impôts étrangers à la source
 1
-Le traitement de l'imputation forfaitaire d'impôt est assimilé au traitement
-de l'imputation de l'impôt anticipé.
+Le traitement de l'imputation d'impôts étranger à la source est assimilé au
+traitement de l'imputation de l'impôt anticipé.
 Art. 10
 Intérêt compensatoire
 1
@@ -171,7 +163,7 @@ les versements et les transferts de crédits sont pris en compte.
 Art. 11
 Echéance du décompte final
 1
-Le solde des créances fiscales dues après une taxation est notifié dans un décompte final échu au terme général d'échéance.
+Le solde des créances fiscales dues après une taxation est notifié dans un décompte final.
 2
 Les intérêts et les frais sont échus à la date de notification du décompte final.
 3
@@ -183,11 +175,23 @@ La perception des créances fiscales impayées dans les délais a lieu conformé
 faillite (LP) et à ses dispositions d'exécution.
 2
 ...
+Art. 12a Disposition transitoire
+1
+Le décompte de la période fiscale 2021 comportera le remboursement de
+l'impôt anticipé de deux périodes fiscales, à savoir celui qui est échu en 2020
+et celui qui est échu en 2021. Il sera imputé à la date du décompte final des
+impôts de l'année fiscale 2021.
 Art. 13
 Abrogation
 1
 L'arrêté du 17 décembre 1996 concernant l'échéance et la perception des
 créances fiscales (RSF 631.13) est abrogé.
+Art. 14
+Dispositions finales
+1
+La Direction des finances est chargée de l'exécution du présent arrêté qui
+entre en vigueur avec effet rétroactif au 1er janvier 2001 et qui s'applique pour
+la première fois à la perception des créances fiscales de l'année 2001.
 
 4
 
@@ -195,15 +199,9 @@ Echéance et perception des créances fiscales – A
 
 631.13
 
-Art. 14
-Dispositions finales
-1
-La Direction des finances est chargée de l'exécution du présent arrêté qui
-entre en vigueur avec effet rétroactif au 1er janvier 2001 et qui s'applique pour
-la première fois à la perception des créances fiscales de l'année 2001.
-2
 Cet arrêté est publié dans la Feuille officielle et inséré dans le Bulletin des
 lois.
+2
 
 5
 
@@ -218,56 +216,146 @@ Elément touché
 13.02.2001
 30.11.2010
 16.06.2015
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
 
 Acte
 Art. 12
 Préambule
+Titre de l'acte
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 9
+Art. 9 al. 1
+Art. 11 al. 1
+Art. 12a
 
 Type de
 modification
 acte de base
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
 01.01.2001
 01.01.2011
 01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2001
+01.01.2022
 01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2011
+01.01.2022
 
 Source (ROF depuis 2002)
 
 BL/AGS 2001 f 22 / d 22
 2010_153
 2015_054
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Titre de l'acte
 Préambule
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 9
+Art. 9 al. 1
+Art. 11 al. 1
 Art. 12
+Art. 12a
 
 Type de
 modification
 acte de base
 modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+introduit
 
 Adoption
 13.02.2001
+06.09.2021
 16.06.2015
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
+06.09.2021
 30.11.2010
+06.09.2021
 
 6
 
 BL/AGS 2001 f 22 / d 22
+2021_105
 2015_054
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
+2021_105
 2010_153
+2021_105
