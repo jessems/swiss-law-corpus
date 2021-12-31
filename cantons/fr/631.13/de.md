@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "631.13"
-title: "Beschluss über die Fälligkeit und den Bezug der Steuerforderungen"
+title: "Verordnung über die Fälligkeit und den Bezug der Steuerforderungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.13/versions/6714/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.13/versions/6910/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5015"
 format: "lexwork"
 ---
 
 631.13
 
-Beschluss über die Fälligkeit und den Bezug der Steuerforderungen
+Verordnung über die Fälligkeit und den Bezug der Steuerforderungen
 
-vom 13.02.2001 (Fassung in Kraft getreten am 01.01.2016)
+vom 13.02.2001 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -93,17 +93,17 @@ beschliesst:
 
 ###### Art. 8 Anrechnung der Verrechnungssteuer
 
-<sup>1</sup> Die Verrechnungssteuer des laufenden Steuerjahres, für die der Rückerstattungsantrag in den vorgeschriebenen Fristen eingereicht wurde, wird auf das Datum des allgemeinen Fälligkeitstermins des folgenden Steuerjahres angerechnet. Bei der Festlegung der Akontozahlungen wird jedoch provisorisch der letzte Betrag der Verrechnungssteuer berücksichtigt, der verbucht wurde oder bekannt ist.
+<sup>1</sup> Die Verrechnungssteuer des laufenden Steuerjahres, für die der Rückerstattungsantrag in den vorgeschriebenen Fristen eingereicht wurde, wird auf das Datum der Schlussabrechnung der Kantonssteuern des laufenden Steuerjahres angerechnet. Bei der Festlegung der Akontozahlungen wird jedoch provisorisch der letzte Betrag der Verrechnungssteuer berücksichtigt, der verbucht wurde oder bekannt ist.
 
-<sup>2</sup> Wird der Rückerstattungsantrag nicht fristgerecht eingereicht, so kann die Verrechnungssteuer frühestens auf das Datum des allgemeinen Fälligkeitstermins der Steuer des Jahres, das dem Rückerstattungsantrag folgt, angerechnet werden.
+<sup>2</sup> Wird der Rückerstattungsantrag nicht fristgerecht eingereicht, so kann die Verrechnungssteuer frühestens auf das Datum der Schlussabrechnung der Kantonssteuern des Jahres, in dem der Rückerstattungsantrag eingereicht worden ist, angerechnet werden.
 
-<sup>3</sup> Die zurückzuerstattende Verrechnungssteuer trägt keinen Vergütungszins vor dem in den Absätzen 1 oder 2 festgelegten allgemeinen Fälligkeitstermin.
+<sup>3</sup> Die zurückzuerstattende Verrechnungssteuer trägt keinen Vergütungszins.
 
-<sup>4</sup> In Ausnahmefällen, insbesondere bei bedeutenden Einkünften aus Lotterien oder ausserordentlichen Dividendenauszahlungen deckt der zurückbehaltene Verrechnungssteuerbetrag in erster Linie die ordentliche Steuer des folgenden Steuerjahres ab. Auf Verlangen der steuerpflichtigen Person kann der voraussichtliche Saldo die Steuer des Jahres, in dem das ausserordentliche Einkommen besteuert wird, abdecken; in diesem Fall ist das Valutadatum der Übertragung das Monatsende, das dem Datum der Einreichung der Steuererklärung folgt, frühestens aber das Datum des allgemeinen Fälligkeitstermins.
+<sup>4</sup> …
 
-###### Art. 9 Pauschale Steueranrechnung
+###### Art. 9 Anrechnung ausländischer Quellensteuern
 
-<sup>1</sup> Das Verfahren der pauschalen Steueranrechnung ist dem Verfahren für die Anrechnung der Verrechnungssteuer gleichgestellt.
+<sup>1</sup> Das Verfahren der Anrechnung ausländischer Quellensteuern ist dem Verfahren für die Anrechnung der Verrechnungssteuer gleichgestellt.
 
 ###### Art. 10 Ausgleichszins
 
@@ -111,7 +111,7 @@ beschliesst:
 
 ###### Art. 11 Fälligkeit der Schlussabrechnung
 
-<sup>1</sup> Der Saldo der nach einer Veranlagung geschuldeten Steuerforderung wird in der Schlussabrechnung eröffnet, die am allgemeinen Fälligkeitstermin fällig wird.
+<sup>1</sup> Der Saldo der nach einer Veranlagung geschuldeten Steuerforderung wird in der Schlussabrechnung eröffnet.
 
 <sup>2</sup> Die Zinsen und die Kosten sind am Eröffnungsdatum der Schlussabrechnung fällig.
 
@@ -122,6 +122,10 @@ beschliesst:
 <sup>1</sup> Der Bezug der nicht fristgerecht entrichteten Steuern erfolgt gemäss dem Bundesgesetz vom 11.April 1889 über Schuldbetreibung und Konkurs (SchKG) und dessen Vollzugsbestimmungen.
 
 <sup>2</sup> ...
+
+###### Art. 12a Übergangsbestimmung
+
+<sup>1</sup> Die Abrechnung für die Steuerperiode 2021 wird die Rückerstattung der Verrechnungssteuer für zwei Steuerperioden, nämlich die für 2020 und die für 2021 fällige, enthalten. Die Anrechnung erfolgt auf das Datum der Schlussabrechnung der Kantonssteuern für das Steuerjahr 2021.
 
 ###### Art. 13 Aufhebung
 
@@ -142,11 +146,29 @@ BL/AGS 2001 f 22 / d 22
 | 13.02.2001 | Erlass | Grunderlass | 01.01.2001 | BL/AGS 2001 f 22 / d 22 |
 | 30.11.2010 | Art. 12 | geändert | 01.01.2011 | 2010_153 |
 | 16.06.2015 | Ingress | geändert | 01.01.2016 | 2015_054 |
+| 06.09.2021 | Erlasstitel | geändert | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 8 Abs. 1 | geändert | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 8 Abs. 2 | geändert | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 8 Abs. 3 | geändert | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 8 Abs. 4 | aufgehoben | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 9 | Titel geändert | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 9 Abs. 1 | geändert | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 11 Abs. 1 | geändert | 01.01.2022 | 2021_105 |
+| 06.09.2021 | Art. 12a | eingefügt | 01.01.2022 | 2021_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 13.02.2001 | 01.01.2001 | BL/AGS 2001 f 22 / d 22 |
+| Erlasstitel | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Ingress | geändert | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Art. 8 Abs. 1 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 8 Abs. 2 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 8 Abs. 3 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 8 Abs. 4 | aufgehoben | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 9 | Titel geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 9 Abs. 1 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
+| Art. 11 Abs. 1 | geändert | 06.09.2021 | 01.01.2022 | 2021_105 |
 | Art. 12 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 12a | eingefügt | 06.09.2021 | 01.01.2022 | 2021_105 |
