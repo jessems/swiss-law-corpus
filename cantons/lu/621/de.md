@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/184763/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "pdf"
 ---
@@ -12,14 +12,12 @@ format: "pdf"
 Nr. 621
 Steuerverordnung
 (StV)
-vom 12. Dezember 2000 (Stand 1. Januar 2019)
+vom 12. Dezember 2000 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz
-2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201
-Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999 1,
-§ 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983 2 und § 31a
-Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961 3,
+gestützt auf die §§ 6 Absatz 1e, 28 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2,
+145 Absatz 4, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 19991, § 21 Absatz 3 des
+Gesetzes über die Handänderungssteuer vom 28. Juni 19832 und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 19613,
 auf Antrag des Finanzdepartementes, *
 beschliesst:
 
@@ -29,13 +27,13 @@ beschliesst:
 
 Handänderung
 Massgebend für die Zurechnung eines Grundstücks bei einer Handänderung ist der
-Zeitpunkt des tatsächlichen Übergangs von Nutzen und Schaden, sofern der Kaufvertrag
-vor diesem Datum abgeschlossen worden ist.
+Zeitpunkt des tatsächlichen Übergangs von Nutzen und Schaden, sofern der Eintrag ins
+Grundbuch (Tagebuch) vor diesem Datum liegt. *
 1
 
 2
 
-Ist der Übergang von Nutzen und Schaden auf einen vor dem Vertragsabschluss liegenden Zeitpunkt vereinbart, ist für die Zurechnung der Zeitpunkt des Kaufvertragsabschlusses massgebend.
+Ist der Übergang von Nutzen und Schaden auf einen vor dem Grundbucheintrag (Tagebuch) liegenden Zeitpunkt vereinbart, ist für die Zurechnung der Zeitpunkt des Grundbucheintrags (Tagebuch) massgebend. *
 
 1
 2
@@ -79,8 +77,9 @@ Die Dienststelle Steuern des Kantons erlässt Richtlinien über die Bemessung de
 § 3
 
 Bewertung des Warenlagers
-Waren, Halbfabrikate und Rohmaterialien werden nach den Anschaffungs- und Herstellungskosten oder, wenn der Marktwert geringer ist, nach dem Marktwert bewertet. Bauten und Erzeugnisse, die im festen Auftrag Dritter hergestellt werden, gelten nicht als
-Ware.
+Waren, Halbfabrikate und Rohmaterialien werden nach den Anschaffungs- und Herstellungskosten oder, wenn der Marktwert geringer ist, nach dem Marktwert bewertet.
+Bauten und Erzeugnisse, die im festen Auftrag Dritter hergestellt werden, gelten nicht
+als Ware.
 1
 
 2
@@ -125,8 +124,8 @@ Die Steuer je Einheit beträgt in diesen Fällen mindestens 5 Prozent für das E
 § 6
 
 Erbengemeinschaften
-Erbengemeinschaften, die ein selbständiges Steuersubjekt bilden, haben keinen Anspruch auf die Abzüge und steuerfreien Beträge der §§ 33, 40 Absatz 1c–k und Absatz 2,
-42 und 52 StG sowie den Tarif gemäss § 57 Absatz 2 StG.
+Erbengemeinschaften, die ein selbständiges Steuersubjekt bilden, haben keinen Anspruch auf die Abzüge und steuerfreien Beträge der §§ 33, 40 Absatz 1c–k und Absatz
+2, 42 und 52 StG sowie den Tarif gemäss § 57 Absatz 2 StG.
 1
 
 2
@@ -156,26 +155,35 @@ Leistungen erhält, als steuerpflichtiges Einkommen zu erfassen.
 
 4
 
-Nr. 621
-
 § 8a *
 
-Geldspielgewinne
-Steuerfrei sind nur
-a.
-die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach
-dem Geldspielgesetz vom 29. September 20175 (BGS) zugelassen sind, sofern
-diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen,
-b.
-die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme
-an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
-c.
-die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
-d.
-die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird.
-2
-Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Absatz 1b–d steuerfrei sind, werden fünf Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Absatz 1b werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25 000 Franken, abgezogen.
+Nr. 621
+…
+
+§ 8b *
+
+Herabsetzung des Mietwertes
+Der steuerbare Mietwert einer Liegenschaft, die eine steuerpflichtige Person an ihrem
+Wohnsitz dauernd selbst bewohnt, wird auf Antrag herabgesetzt, soweit er 25 Prozent
+der Bruttoeinkünfte (Einkünfte vor Abzügen gemäss Steuerveranlagung) ohne den Mietwert übersteigt und bei Alleinstehenden unter 19 400 Franken (27 700 Fr. Marktmiete)
+sowie bei Personen, denen der Tarif gemäss § 57 Absatz 2 StG zusteht, unter 27 200
+Franken (38 900 Fr. Marktmiete) liegt. Der steuerbare Mietwert beträgt mindestens 60
+Prozent der mittleren Marktmiete.
 1
+
+2
+
+Die Herabsetzung des Mietwertes entfällt, sofern das steuerbare Vermögen bei Alleinstehenden 55 000 Franken und bei Personen, denen der Tarif gemäss § 57 Absatz 2 StG
+zusteht, 110 000 Franken übersteigt
+3
+
+Die Herabsetzung des Mietwertes wird jedoch auch gewährt, wenn das steuerbare Vermögen die in Absatz 2 genannten Beträge übersteigt, sofern der Steuerwert des am
+Wohnsitz dauernd selbstgenutzten Wohneigentums 75 Prozent des Steuerwertes aller
+Vermögenswerte (Aktiven vor Abzug der Schulden) gemäss Steuerveranlagung übersteigt.
+4
+
+Die Pauschale der Liegenschaftsunterhaltskosten wird vom herabgesetzten steuerbaren
+Mietwert berechnet.
 
 § 9
 
@@ -208,10 +216,6 @@ Gebäudeunterhalt angemessen zu kürzen.
 Die steuerpflichtige Person kann in jeder Steuerperiode für jede Liegenschaft zwischen
 dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen. *
 
-5
-
-SR 935.51; BBl 2017 6245
-
 Nr. 621
 
 5
@@ -220,7 +224,7 @@ Nr. 621
 
 Berufskosten
 Für den Abzug der Berufskosten gelten die Bestimmungen der Verordnung über den
-Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer und der Expatriates-Verordnung6 sinngemäss.
+Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer und der Expatriates-Verordnung5 sinngemäss.
 1
 
 2
@@ -261,7 +265,7 @@ wird aufgrund der für die Bewertung der Naturalbezüge geltenden Normen festges
 
 Behinderungsbedingte Kosten
 Als behinderungsbedingte Kosten gelten Auslagen für Mehraufwendungen, die steuerpflichtigen Personen oder von ihnen unterhaltenen Personen durch Behinderungen im
-Sinne des Behindertengleichstellungsgesetzes7 entstehen, soweit sie nicht durch Dritte
+Sinne des Behindertengleichstellungsgesetzes6 entstehen, soweit sie nicht durch Dritte
 getragen werden.
 1
 
@@ -270,14 +274,12 @@ getragen werden.
 Das Finanzdepartement erlässt Richtlinien zu den behinderungsbedingten Kosten unter
 Berücksichtigung der entsprechenden Vollzugsbestimmungen des Bundesrechts.
 
-§ 12b *
+§ 12b * …
+5
 6
-7
 
 SR 642.118.3
 SR 151.3
-
-…
 
 6
 
@@ -287,10 +289,7 @@ Nr. 621
 
 …
 
-§ 12d *
-
-…
-
+§ 12d * …
 § 13
 
 Berechnung des Zweitverdienerabzugs
@@ -320,16 +319,15 @@ der Steuerperiode oder der Steuerpflicht festgesetzt.
 
 …
 
-§ 14b *
+§ 14b * Kosten für die Drittbetreuung von Kindern *
+1
 
-Kosten für die Drittbetreuung von Kindern *
 Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den
 Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene
 Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 2850 Franken
 für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile
 zusammen mehr als 4700 Franken, werden die Abzüge der Elternteile im Verhältnis der
 nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. *
-1
 
 § 15
 1
@@ -350,7 +348,8 @@ Der Geschäftsabschluss kann ausnahmsweise aus sachlichen, wirtschaftlich vertre
 
 Steuerfreies Vermögen
 Zum Hausrat gehören die Gegenstände, die zur üblichen Einrichtung einer Wohnung
-gehören und tatsächlich Wohnzwecken dienen, namentlich Möbel, Teppiche, Bilder, Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der Unterhaltungselektronik.
+gehören und tatsächlich Wohnzwecken dienen, namentlich Möbel, Teppiche, Bilder,
+Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der Unterhaltungselektronik.
 1
 
 2
@@ -399,9 +398,7 @@ bemisst sich das bewegliche Geschäftsvermögen für die Steuerperiode, in der d
 
 Nr. 621
 
-§ 20b *
-
-…
+§ 20b * …
 
 1.3 Juristische Personen
 § 21
@@ -414,9 +411,8 @@ auch tatsächlich bereitgestellt und bestimmungsgemäss verwendet wird.
 
 § 22
 
-Beteiligungs- und Holdinggesellschaften
-Für die Bewertung der Beteiligungen nach § 82 Absatz 1 und § 85 Absatz 1 StG gilt
-§ 47 StG sinngemäss.
+Beteiligungsgesellschaften *
+Für die Bewertung der Beteiligungen nach § 82 Absatz 1 StG gilt § 47 StG sinngemäss. *
 1
 
 2
@@ -507,7 +503,9 @@ Nr. 621
 § 27
 
 Fristen
-Beweiserhebungen, bei denen Steuer- und Auskunftspflichtige mitzuwirken haben (Bücheruntersuch, Augenschein), sind ihnen mindestens 10 Tage vorher anzuzeigen. Vorbehalten bleiben Beweiserhebungen nach § 220 Absatz 3 StG.
+Beweiserhebungen, bei denen Steuer- und Auskunftspflichtige mitzuwirken haben
+(Bücheruntersuch, Augenschein), sind ihnen mindestens 10 Tage vorher anzuzeigen.
+Vorbehalten bleiben Beweiserhebungen nach § 220 Absatz 3 StG.
 1
 
 2
@@ -568,8 +566,8 @@ Nr. 621
 § 32
 1
 
-Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die
-Errichtung des Nachlassinventars für die direkte Bundessteuer 8 sinngemäss.
+Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über
+die Errichtung des Nachlassinventars für die direkte Bundessteuer 7 sinngemäss.
 
 1.6 Bezug
 § 33
@@ -612,7 +610,7 @@ Die provisorische oder definitive Verrechnungssteuergutschrift für die laufende
 
 Die Schlussabrechnung der Verrechnungssteuergutschrift für die laufende Steuerperiode erfolgt mit der Schlussrechnung der folgenden Steuerperiode.
 
-8
+7
 
 SR 642.113
 
@@ -632,8 +630,8 @@ Steuereinheiten des letzten Steuerjahres. *
 
 Rückerstattung bezahlter Beträge
 Die Bezugsbehörde kann Vorauszahlungen, soweit sie die aufgrund der Steuererklärung, der letzten Veranlagung oder des mutmasslich geschuldeten Betrags berechneten
-Abgabebeträge übersteigen, sowie zu viel bezahlte Beträge ohne Antrag der steuerpflichtigen Person zurückerstatten. Vorauszahlungen werden auf Antrag der steuerpflichtigen Person so weit zurückerstattet, als eine Steuerrechnung vorliegt, die tiefer ist als
-die geleisteten Vorauszahlungen.
+Abgabebeträge übersteigen, sowie zu viel bezahlte Beträge ohne Antrag der steuerpflichtigen Person zurückerstatten. Vorauszahlungen werden auf Antrag der steuerpflichtigen Person so weit zurückerstattet, als eine Steuerrechnung vorliegt, die tiefer ist
+als die geleisteten Vorauszahlungen.
 1
 
 2
@@ -705,7 +703,7 @@ Steuern des Kantons endgültig über die Zuständigkeit.
 § 42
 
 Erlassentscheid
-Bei Behandlung von Erlassgesuchen sind das Bundesgesetz über die direkte Bundessteuer (DBG)9 und die Verordnung des EFD über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung)10 sinngemäss anzuwenden. *
+Bei Behandlung von Erlassgesuchen sind das Bundesgesetz über die direkte Bundessteuer (DBG)8 und die Verordnung des EFD über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung)9 sinngemäss anzuwenden. *
 1
 
 2
@@ -716,8 +714,8 @@ Ein Erlass ist für alle beteiligten Gemeinwesen im gleichen Verhältnis auszusp
 
 Der Entscheid über den Erlass kann an Bedingungen (Abschlagszahlungen, Sicherheitsleistungen usw.) geknüpft werden.
 
+8
 9
-10
 
 SR 642.11
 SR 642.121
@@ -747,7 +745,8 @@ Besteuerung zuzuteilen.
 
 4
 
-Im Übrigen richtet sich die Ausscheidung der Gemeindesteueranteile, soweit diese Verordnung nichts anderes bestimmt, nach dem interkantonalen Doppelbesteuerungsrecht.
+Im Übrigen richtet sich die Ausscheidung der Gemeindesteueranteile, soweit diese
+Verordnung nichts anderes bestimmt, nach dem interkantonalen Doppelbesteuerungsrecht.
 
 § 44
 
@@ -774,14 +773,14 @@ Einzelfirmen
 Führt eine natürliche Person ausserhalb ihrer Wohnsitzgemeinde einen Geschäftsbetrieb, sind vom Einkommen aus dem Geschäftsbetrieb 25 Prozent der Wohnsitzgemeinde zuzuteilen.
 1
 
+Nr. 621
+
+15
+
 2
 
 Übersteigt der nach den Grundsätzen des interkantonalen Doppelbesteuerungsrechts ermittelte Anteil einer Betriebsstätte, die sich am Wohnsitz der steuerpflichtigen Person
 befindet, 25 Prozent am Gesamteinkommen des Geschäftsbetriebes, ist der Wohnsitzgemeinde anstelle des pauschalen Anteils von 25 Prozent der höhere Anteil zuzuweisen.
-
-Nr. 621
-
-15
 
 § 47
 
@@ -834,14 +833,14 @@ Der Entscheid über die Steuerausscheidung ist der steuerpflichtigen Person unte
 auf elektronischem Weg zu eröffnen. *
 1
 
+16
+
+Nr. 621
+
 2
 
 Eine Einsprache ist den übrigen Einspracheberechtigten unter Ansetzung einer Frist
 von 30 Tagen zur Vernehmlassung zuzustellen.
-
-16
-
-Nr. 621
 
 2.2 … *
 § 51 *
@@ -856,44 +855,41 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Beschluss über die Milderung der kalten Progression im Steuergesetz vom
-23. September 198611,
+23. September 198610,
 b.
 Beschluss über die Milderung der kalten Progression im Steuergesetz vom
-28. August 199012,
+28. August 199011,
 c.
 Beschluss über die Milderung der kalten Progression im Steuergesetz vom
-22. September 199213,
+22. September 199212,
 d.
-Vollzugsverordnung zum Steuergesetz vom 7. April 197514,
+Vollzugsverordnung zum Steuergesetz vom 7. April 197513,
 e.
 Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95
-des Steuergesetzes vom 13. Februar 196115,
+des Steuergesetzes vom 13. Februar 196114,
 f.
 Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet
-vom 9. September 198616,
+vom 9. September 198615,
 g.
-Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953 17.
+Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953 16.
 1
 
 § 53
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang18 geändert:
+Folgende Erlasse werden gemäss Anhang17 geändert:
 a.
-Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965 19,
+Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965 18,
 1
 
+10
 11
 12
 13
 14
 15
 16
-17
-18
-
-19
 
 G 1986 161 (SRL Nr. 620a)
 G 1990 508 (SRL Nr. 620b)
@@ -902,25 +898,21 @@ G 1975 58 (SRL Nr. 621)
 V XVI 140 (SRL Nr. 623)
 G 1986 154 (SRL Nr. 647a)
 V XIV 900 (SRL Nr. 661)
-Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht
-wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit
-den Erlassänderungen verzichtet.
-SRL Nr. 210
 
 Nr. 621
 
 17
 
-Verordnung zum Stipendiengesetz vom 4. September 199220,
-Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 196721,
+Verordnung zum Stipendiengesetz vom 4. September 199219,
+Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 196720,
 Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die
-Erbschaftssteuern vom 22. Juli 190822,
+Erbschaftssteuern vom 22. Juli 190821,
 Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember
-199423,
-Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 24,
-Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 199525,
-Verordnung über die berufliche Vorsorge vom 11. Juni 199626,
-Sozialhilfeverordnung vom 13. Juli 199027.
+199422,
+Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 23,
+Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 199524,
+Verordnung über die berufliche Vorsorge vom 11. Juni 199625,
+Sozialhilfeverordnung vom 13. Juli 199026.
 
 b.
 c.
@@ -940,6 +932,10 @@ i.
 § 55
 1
 
+17
+
+18
+19
 20
 21
 22
@@ -947,10 +943,13 @@ i.
 24
 25
 26
-27
 
 Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
 
+Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht
+wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit
+den Erlassänderungen verzichtet.
+SRL Nr. 210
 SRL Nr. 575a
 SRL Nr. 627
 SRL Nr. 631
@@ -968,11 +967,16 @@ Nr. 621
 Element
 Erlass
 Ingress
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 2
 § 1 Abs. 3
 § 4 Abs. 2
 §5
 § 7 Abs. 2
 § 8a
+§ 8a
+§ 8b
 § 10 Abs. 2
 § 10 Abs. 4
 § 12
@@ -996,6 +1000,8 @@ Titel 1.2.4
 § 20b
 § 20b
 § 20b Abs. 2
+§ 22
+§ 22 Abs. 1
 § 22 Abs. 2
 § 24
 § 24 Abs. 2
@@ -1023,11 +1029,16 @@ Titel 3.2
 Beschlussdatum
 12.12.2000
 18.11.2008
+28.09.2021
+28.09.2021
+28.09.2021
 07.12.2004
 18.11.2008
 18.11.2008
 18.12.2018
 18.12.2018
+28.09.2021
+28.09.2021
 27.11.2012
 27.11.2012
 07.12.2004
@@ -1051,6 +1062,8 @@ Beschlussdatum
 07.12.2004
 03.03.2015
 27.10.2009
+28.09.2021
+28.09.2021
 27.10.2009
 07.12.2004
 18.11.2008
@@ -1078,11 +1091,16 @@ Beschlussdatum
 Inkrafttreten
 01.01.2001
 01.01.2009
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2005
 01.01.2009
 01.01.2009
 01.01.2019
 01.01.2019
+01.01.2022
+01.01.2022
 01.01.2013
 01.01.2013
 01.01.2005
@@ -1106,6 +1124,8 @@ Inkrafttreten
 01.01.2005
 01.01.2016
 01.01.2009
+01.01.2022
+01.01.2022
 01.01.2011
 01.01.2005
 01.01.2009
@@ -1135,8 +1155,13 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
+eingefügt
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -1160,6 +1185,8 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+Titel geändert
 geändert
 aufgehoben
 geändert
@@ -1188,11 +1215,16 @@ aufgehoben
 Fundstelle G
 G 2000 430
 G 2008 409
+G 2021-065
+G 2021-065
+G 2021-065
 G 2004 580
 G 2008 409
 G 2008 409
 G 2018-103
 G 2018-103
+G 2021-065
+G 2021-065
 G 2012 321
 G 2012 321
 G 2004 580
@@ -1216,6 +1248,8 @@ G 2009 339
 G 2004 580
 G 2015 89
 G 2009 339
+G 2021-065
+G 2021-065
 G 2009 339
 G 2004 580
 G 2008 409
@@ -1299,6 +1333,13 @@ Beschlussdatum
 18.12.2018
 18.12.2018
 18.12.2018
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
 
 Inkrafttreten
 01.01.2001
@@ -1354,6 +1395,13 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -1409,6 +1457,13 @@ Titel 2.2
 § 14a
 § 36a Abs. 1
 § 42 Abs. 1
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 8a
+§ 8b
+§ 22
+§ 22 Abs. 1
 
 Änderung
 Erstfassung
@@ -1463,6 +1518,13 @@ geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
 geändert
 
 Fundstelle G
@@ -1519,3 +1581,14 @@ G 2018-103
 G 2018-103
 G 2018-103
 G 2018-103
+G 2021-065
+G 2021-065
+G 2021-065
+G 2021-065
+G 2021-065
+G 2021-065
+G 2021-065
+
+20
+
+Nr. 621
