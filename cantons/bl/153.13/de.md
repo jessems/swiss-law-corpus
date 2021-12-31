@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.13"
 title: "Verordnung über den Elternurlaub"
 lang: "de"
-version: "2021-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.13/versions/3131/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.13/versions/3132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3039"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Elternurlaub
 
-Vom 11.01.2011 (Stand 01.07.2021)
+Vom 11.01.2011 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>3</sup> Wird das Arbeitsverhältnis auf Wunsch der Mitarbeiterin nach Beendigung des bezahlten bzw. unbezahlten Mutterschaftsurlaubs nicht für mindestens 3 Monate fortgesetzt, hat sie einen Anspruch auf 80 % des nach § 7 berechneten Lohnes.
 
-<sup>4</sup> Wird der Beschäftigungsgrad auf Wunsch der Mitarbeiterin auf einen Zeitpunkt innerhalb von 3 Monaten nach Beendigung des bezahlten bzw. unbezahlten Mutterschaftsurlaubs reduziert, besteht ein Lohnanspruch von 80 % des nach § 7 berechneten Lohnes, mindestens aber in Höhe des Lohnes nach Reduktion des Beschäftigungsgrades.
+<sup>4</sup> … \*
 
 ###### § 7 Berechnung und Ausrichtung des Lohnes
 
@@ -101,6 +101,18 @@ beschliesst:
 <sup>2</sup> Nach Ablauf des unbezahlten Mutterschaftsurlaubs erhält die Mitarbeiterin im Rahmen der betrieblichen Möglichkeiten die gleiche oder eine ähnliche Funktion zugewiesen.
 
 <sup>3</sup> Es besteht kein Anspruch auf Weiterbeschäftigung nach Reduktion des Beschäftigungsgrades; eine Weiterbeschäftigung erfolgt im Rahmen der betrieblichen Möglichkeiten.
+
+###### § 10a \* Bezahlte Stillzeit
+
+<sup>1</sup> Stillenden Müttern ist während des 1. Lebensjahres des Kindes die erforderliche Zeit für das Stillen freizugeben. Davon wird als Arbeitszeit angerechnet:
+
+- a. bei einer täglichen Arbeitszeit von bis zu 4,2 Stunden maximal 30 Minuten pro Tag;
+- b. bei einer täglichen Arbeitszeit von mehr als 4,2 Stunden maximal 60 Minuten pro Tag;
+- c. bei einer täglichen Arbeitszeit von mehr als 7 Stunden maximal 90 Minuten pro Tag.
+
+<sup>2</sup> Die Anrechnung der Arbeitszeit erfolgt unabhängig davon, ob die Mitarbeiterin am Arbeitsplatz stillt oder diesen zum Stillen verlässt.
+
+<sup>3</sup> Das Abpumpen der Muttermilch wird dem Stillen gleichgestellt.
 
 ###### § 11 Bezahlter Vaterschaftsurlaub
 
@@ -166,6 +178,8 @@ GS 37.0370
 | 15.12.2020 | 01.01.2021 | § 11 Abs. 3 | geändert | GS 2020.116 |
 | 15.12.2020 | 01.01.2021 | § 11 Abs. 5 | eingefügt | GS 2020.116 |
 | 16.11.2021 | 01.07.2021 | § 5a | eingefügt | GS 2021.093 |
+| 16.11.2021 | 01.01.2022 | § 6 Abs. 4 | aufgehoben | GS 2021.093 |
+| 16.11.2021 | 01.01.2022 | § 10a | eingefügt | GS 2021.093 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -173,6 +187,8 @@ GS 37.0370
 |---|---|---|---|---|
 | Erlass | 11.01.2011 | 01.05.2011 | Erstfassung | GS 37.0370 |
 | § 5a | 16.11.2021 | 01.07.2021 | eingefügt | GS 2021.093 |
+| § 6 Abs. 4 | 16.11.2021 | 01.01.2022 | aufgehoben | GS 2021.093 |
+| § 10a | 16.11.2021 | 01.01.2022 | eingefügt | GS 2021.093 |
 | § 11 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
 | § 11 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
 | § 11 Abs. 3 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
