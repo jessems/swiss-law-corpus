@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2682/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Notariatsgesetz
 
 (RNG)
 
-vom 07.09.2005 (Stand 01.07.2020)
+vom 07.09.2005 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,7 +38,7 @@ beschliesst:
 <sup>2</sup> Es erfolgt:
 
 - a) während mindestens sechs Monaten in einer Kanzlei eines oder nacheinander mehrerer Notare des Kantons;
-- b) ohne Entlöhnung während höchstens einem Monat in einem Handelsregisteramt, oder während höchstens zwei Monaten in einem Grundbuchamt.
+- b) \* ohne Entlöhnung, während mindestens 2 Wochen und höchstens 1 Monat in einem Handelsregisteramt, und während mindestens 2 Wochen und höchstens 2 Monaten in einem Grundbuchamt.
 
 <sup>3</sup> Das Praktikum hat in der Regel vollzeitlich zu erfolgen. Das Departement, dem die Notare unterstellt sind (Departement), kann aus wichtigen Gründen eine Verkürzung der Arbeitszeit bewilligen. Die Verkürzung darf jedoch 20 Prozent nicht überschreiten. Bei Verkürzung der Arbeitszeit verlängert sich die Mindestdauer des Praktikums verhältnismässig.
 
@@ -49,6 +49,8 @@ beschliesst:
 ###### Art. 2 Ausbildung während des Praktikums a) Im Allgemeinen
 
 <sup>1</sup> Damit die Anstellung und die Ausbildung der Praktikanten möglichst gut aufeinander abgestimmt werden können, verständigen sich die Praktikumsmeister des öffentlichen Dienstes sowie des Notariats untereinander.
+
+<sup>1<sup>bis</sup></sup> Notare, die seit 2 Jahren ununterbrochen zur Ausübung ihres Berufes zugelassen sind, sind berechtigt, Praktikanten auszubilden. \*
 
 <sup>2</sup> Ein Praktikumsmeister darf gleichzeitig höchstens zwei Praktikanten ausbilden.
 
@@ -104,12 +106,17 @@ beschliesst:
 
 <sup>3</sup> Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 4 erfüllt sind und die folgende Gebühr gezahlt wurde: \*
 
-- a) \* 900 Franken für die schriftlichen Prüfungen;
-- b) \* 900 Franken für die mündlichen Prüfungen.
+- a) \* 800 Franken für die schriftlichen Prüfungen;
+- b) \* 800 Franken für die mündlichen Prüfungen.
 
 ###### Art. 9 Notariatsprüfungskommission a) Zusammensetzung
 
-<sup>1</sup> Die Prüfungskommission wird vom Staatsrat für die Dauer von vier Jahren ernannt, die Berufsvertreter auf Vorschlag des Verbandes. Sie besteht aus einem Präsidenten und 14 Mitgliedern. \*
+<sup>1</sup> Die Prüfungskommission wird vom Staatsrat für die Dauer von 4 Jahren ernannt, auf Vorschlag: \*
+
+- a) \* des Verbandes, für die Berufsvertreter;
+- b) \* der kantonalen Verwaltung, für die Vertreter der Dienststellen, die Tätigkeiten ausüben, die direkt mit der amtlichen Tätigkeit des Notars zusammenhängen.
+
+<sup>1<sup>bis</sup></sup> Sie besteht aus einem Präsidenten und 14 Mitgliedern. \*
 
 <sup>2</sup> Beide Landessprachen sind darin vertreten. Die Kommissionsmitglieder, welche die Prüfungen abnehmen und korrigieren, müssen die gleiche Landessprache wie der Kandidat sprechen. \*
 
@@ -216,7 +223,7 @@ beschliesst:
 
 ###### Art. 21 Erteilung des Diploms
 
-<sup>1</sup> Die Erteilung des Diploms berechtigt zur Erhebung einer Gebühr von 160 Franken. \*
+<sup>1</sup> Für die Erteilung des Diploms wird keine zusätzliche Gebühr erhoben, diese ist in der Prüfungsgebühr gemäss Artikel 8 Absatz 3 enthalten. \*
 
 # 2 Aufsichtskammer
 
@@ -468,6 +475,12 @@ Der Notar sagt dem Erklärenden: "Schwören Sie (Versprechen Sie), dass die von 
 
 <sup>1</sup> Der vorliegende Rechtserlass gilt erstmals für alle Kandidaten, die für die Prüfungssession im Frühling 2020 eingeschrieben sind.
 
+# T2 Übergangsbestimmung der Änderung vom 1. Dezember 2021 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Notare, die am 1. Januar 2022 Praktikanten ausbilden, können dies bis zu deren Abschluss des Praktikums tun, auch wenn sie die in Artikel 2 Absatz 1<sup>bis</sup> genannte Voraussetzung der Berufserfahrung nicht erfüllen.
+
 CSW BO/Abl. 46/2005
 
 # Änderungstabelle - Nach Beschluss
@@ -492,26 +505,48 @@ CSW BO/Abl. 46/2005
 | 16.10.2019 | 01.12.2019 | Titel T1 | eingefügt | RO/AGS 2019-088 |
 | 16.10.2019 | 01.12.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-088 |
 | 06.07.2020 | 01.07.2020 | Art. 43 Abs. 4 | aufgehoben | RO/AGS 2020-052 |
+| 13.10.2021 | 01.01.2022 | Art. 8 Abs. 3, a) | geändert | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 8 Abs. 3, b) | geändert | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 9 Abs. 1 | geändert | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 9 Abs. 1, a) | eingefügt | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 9 Abs. 1, b) | eingefügt | RO/AGS 2021-131 |
+| 13.10.2021 | 01.01.2022 | Art. 9 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2021-131 |
+| 01.12.2021 | 01.01.2022 | Art. 1 Abs. 2, b) | geändert | RO/AGS 2021-164 |
+| 01.12.2021 | 01.01.2022 | Art. 2 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2021-164 |
+| 01.12.2021 | 01.01.2022 | Art. 21 Abs. 1 | geändert | RO/AGS 2021-164 |
+| 01.12.2021 | 01.01.2022 | Titel T2 | eingefügt | RO/AGS 2021-164 |
+| 01.12.2021 | 01.01.2022 | Art. T2-1 | eingefügt | RO/AGS 2021-164 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 07.09.2005 | 01.01.2006 | Erstfassung | BO/Abl. 46/2005 |
+| Art. 1 Abs. 2, b) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-164 |
 | Art. 1 Abs. 5 | 01.06.2011 | 17.06.2011 | eingefügt | BO/Abl. 24/2011 |
+| Art. 2 Abs. 1<sup>bis</sup> | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-164 |
 | Art. 7 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
 | Art. 8 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
 | Art. 8 Abs. 3 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 8 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
 | Art. 8 Abs. 3, a) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
+| Art. 8 Abs. 3, a) | 13.10.2021 | 01.01.2022 | geändert | RO/AGS 2021-131 |
 | Art. 8 Abs. 3, b) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
+| Art. 8 Abs. 3, b) | 13.10.2021 | 01.01.2022 | geändert | RO/AGS 2021-131 |
 | Art. 9 Abs. 1 | 22.06.2016 | 01.01.2017 | geändert | BO/Abl. 27/2016 |
+| Art. 9 Abs. 1 | 13.10.2021 | 01.01.2022 | geändert | RO/AGS 2021-131 |
+| Art. 9 Abs. 1, a) | 13.10.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-131 |
+| Art. 9 Abs. 1, b) | 13.10.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-131 |
+| Art. 9 Abs. 1<sup>bis</sup> | 13.10.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-131 |
 | Art. 9 Abs. 2 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 14 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-088 |
 | Art. 14 Abs. 4 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
 | Art. 20 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 20 Abs. 2 | 10.12.2007 | 01.01.2008 | aufgehoben | BO/Abl. 50/2007 |
 | Art. 21 Abs. 1 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 21 Abs. 1 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-164 |
 | Art. 43 Abs. 4 | 06.07.2020 | 01.07.2020 | aufgehoben | RO/AGS 2020-052 |
 | Titel T1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
 | Art. T1-1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
+| Titel T2 | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-164 |
+| Art. T2-1 | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-164 |
