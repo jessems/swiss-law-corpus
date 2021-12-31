@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.4"
 title: "Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.4/versions/605/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.4/versions/2287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18483"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten
 
-vom 07.03.2007 (Stand 01.01.2013)
+(AliG)
+
+vom 07.03.2007 (Stand 01.01.2022)
 
 # 1. Allgemeines
 
@@ -45,14 +47,14 @@ vom 07.03.2007 (Stand 01.01.2013)
 
 ###### § 6 Voraussetzungen
 
-<sup>1</sup> Gehen elterliche Unterhaltsbeiträge für minderjährige Kinder nicht rechtzeitig ein, kann bei der zuständigen Gemeinde ein Vorschuss verlangt werden. Der Unterhaltsbeitrag muss in einem rechtskräftigen Urteil oder in einem von der Kindes- und Erwachsenenschutzbehörde genehmigten Vertrag festgesetzt sein. \*
+<sup>1</sup> Gehen elterliche Unterhaltsbeiträge für Kinder, die bis zum 25. Altersjahr keine angemessene Ausbildung abgeschlossen haben, nicht rechtzeitig ein, kann bei der zuständigen Gemeinde ein Vorschuss verlangt werden. Der Unterhaltsbeitrag muss in einem rechtskräftigen Urteil oder in einem von der Kindes- und Erwachsenenschutzbehörde genehmigten Vertrag festgesetzt sein. \*
 
 <sup>2</sup> Der Vorschuss wird ausgerichtet, soweit die anrechenbaren Einnahmen
 
 - 1. des nicht zu Unterhaltszahlungen verpflichteten Elternteils, bei dem das Kind wohnt, und
 - 2. des Kindes, sowie
 - 3. des Stiefelternteils, oder
-- 4. des Lebenspartners oder der Lebenspartnerin die anerkannten Ausgaben nicht decken oder nicht gute Vermögensverhältnisse vorliegen. Die anrechenbaren Einnahmen sowie die anerkannten Ausgaben bestimmen sich nach der Gesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^1], wobei die Erwerbseinkünfte zu 100 Prozent abzüglich eines monatlichen Freibetrags von Fr. 400.– pro Haushalt angerechnet werden.
+- 4. des Lebenspartners oder der Lebenspartnerin die anerkannten Ausgaben nicht decken oder nicht gute Vermögensverhältnisse vorliegen. Die anrechenbaren Einnahmen sowie die anerkannten Ausgaben bestimmen sich nach der Gesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^1], wobei die Erwerbseinkünfte zu 100 Prozent abzüglich eines monatlichen Freibetrags von Fr. 400 pro Haushalt angerechnet werden.
 
 <sup>3</sup> Lebt der nicht zu Unterhaltszahlungen verpflichtete Elternteil länger als ein Jahr mit einem Partner oder einer Partnerin in Wohngemeinschaft, gelten diese als dessen Lebenspartner oder Lebenspartnerin.
 
@@ -69,7 +71,7 @@ vom 07.03.2007 (Stand 01.01.2013)
 - 1. das Kind seinen gewöhnlichen Aufenthalt im Ausland hat;
 - 2. das Kind seinen Unterhalt selbst bestreiten kann;
 - 3. der Unterhalt des Kindes rechtsverbindlich anderweitig gesichert ist;
-- 4. das Kind dauernd bei keinem der beiden Elternteile wohnt;
+- 4. \* das minderjährige Kind dauernd bei keinem der beiden Elternteile wohnt;
 - 5. die Eltern des Kindes zusammen wohnen.
 
 ###### § 9 Rückerstattung
@@ -88,17 +90,13 @@ vom 07.03.2007 (Stand 01.01.2013)
 
 # 5. Übergangs- und Schlussbestimmungen
 
-###### § 11 Änderung bisherigen Rechtes
-
-<sup>1</sup> Die §§ 13 bis 16 des Gesetzes über die öffentliche Sozialhilfe vom 29. März 1984 werden aufgehoben.
+###### § 11 \* …
 
 ###### § 12 Laufende Bevorschussungen
 
 <sup>1</sup> Laufende Bevorschussungen werden nach neuem Recht beurteilt.
 
-###### § 13 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^2].
+###### § 13 \* …
 
 ABl. 11/2007
 
@@ -108,6 +106,9 @@ ABl. 11/2007
 |---|---|---|---|---|
 | Erlass | 07.03.2007 | 01.01.2008 | Erstfassung | ABl. 11/2007 |
 | § 6 Abs. 1 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
+| § 6 Abs. 1 | 05.05.2021 | 01.01.2022 | geändert | 19/2021 |
+| § 8 Abs. 1, 4. | 05.05.2021 | 01.01.2022 | geändert | 19/2021 |
+| § 11 | 05.05.2021 | 01.01.2022 | aufgehoben | 19/2021 |
+| § 13 | 05.05.2021 | 01.01.2022 | aufgehoben | 19/2021 |
 
-[^1]: 831.3; SR 831.30; SR 831.301
-[^2]: In Kraft gesetzt auf den 1. Januar 2008.
+[^1]: RB 831.3; SR 831.30; SR 831.301
