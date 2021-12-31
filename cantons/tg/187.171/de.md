@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.171"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.171/versions/1802/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.171/versions/1972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18488"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden
 
-vom 29.06.2009 (Stand 01.01.2016)
+vom 29.06.2009 (Stand 01.01.2022)
 
 # 1. Zweck und Gegenstand
 
@@ -60,7 +60,7 @@ vom 29.06.2009 (Stand 01.01.2016)
 
 ###### § 6 Gesamtvolumen
 
-<sup>1</sup> Das Gesamtvolumen, das für Baubeiträge eingesetzt wird, darf im Verhältnis zum Gesamtvolumen, das für die Mindestausstattung benötigt wird, einen bestimmten Prozentsatz nicht übersteigen. Bei Inkrafttreten der Verordnung liegt dieser Prozentsatz bei 50 %. Die Synode kann diesen Prozentsatz durch Beschluss geänderten Verhältnissen anpassen.
+<sup>1</sup> Das Gesamtvolumen, das für Baubeiträge eingesetzt wird, darf im Verhältnis zum Gesamtvolumen, das für die Mindestausstattung benötigt wird, einen bestimmten Prozentsatz nicht übersteigen. Dieser Prozentsatz liegt bei 75 %. Die Synode kann diesen Prozentsatz durch Beschluss geänderten Verhältnissen anpassen. \*
 
 ###### § 7 Höhe
 
@@ -153,13 +153,7 @@ vom 29.06.2009 (Stand 01.01.2016)
 
 <sup>1</sup> Bauten und Renovationen, die vor Inkraftsetzung dieser Verordnung unter Einhaltung der Bestimmungen des im Zeitpunkt des Beschlusses geltenden Rechts beschlossen und ausgeführt worden sind, gelten als genehmigt im Sinn von § 8 dieser Verordnung.
 
-###### § 22 Aufhebung bisherigen Rechtes
-
-<sup>1</sup> Die Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden vom 25. Nov. 2002 wird aufgehoben.
-
-###### § 23 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf einen durch den Kirchenrat festzulegenden Zeitpunkt in Kraft[^1].
+###### § 22–23 \* …
 
 09/2010
 
@@ -169,7 +163,8 @@ vom 29.06.2009 (Stand 01.01.2016)
 |---|---|---|---|---|
 | Erlass | 29.06.2009 | 29.06.2009 | Erstfassung | 09/2010 |
 | § 3 | 28.06.2010 | 01.01.2011 | geändert | 34/2010 |
+| § 6 Abs. 1 | 06.12.2021 | 01.01.2022 | geändert | 51/2021 |
 | § 12 Abs. 1 | 24.11.2014 | 01.01.2016 | geändert | 16/2015 |
 | § 12 Abs. 2 | 24.11.2014 | 01.01.2016 | eingefügt | 16/2015 |
-
-[^1]: In Kraft gesetzt auf den 1. Januar 2011.
+| § 22 | 06.12.2021 | 01.01.2022 | aufgehoben | 51/2021 |
+| § 23 | 06.12.2021 | 01.01.2022 | aufgehoben | 51/2021 |
