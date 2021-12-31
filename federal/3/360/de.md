@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG)"
 short: "ZentG"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20211001/de/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20211001-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die kriminalpolizeilichen Zentralstellen<br>des Bundes und
 
 (ZentG)**[^2]**
 
-vom 7. Oktober 1994 (Stand am 1. Oktober 2021)
+vom 7. Oktober 1994 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -116,7 +116,7 @@ Der Bundesrat regelt für jede Zentralstelle durch Verordnung, unter welchen Vor
 
 <sup>1</sup> Polizeiverbindungsleute in ausgewählten schweizerischen Vertretungen im Ausland oder bei internationalen Organisationen unterstützen die Strafverfolgungsbehörden bei der Verfolgung von Straftaten im Zuständigkeitsbereich der Zentralstellen. Sie arbeiten im Rahmen der nachfolgenden Bestimmungen als Angehörige der Zentralstelle direkt mit den zuständigen Behörden des Empfangsstaates und bestimmter Drittländer zusammen.
 
-<sup>1bis</sup> Das Bundesamt für Polizei (fedpol) kann im Einvernehmen mit der Eidgenössischen Zollverwaltung (EZV) Aufgaben der Polizeiverbindungsleute an die Verbindungsleute der EZV delegieren. Soweit dies für die Aufgabenerfüllung erforderlich ist, sind die Verbindungleute der EZV im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt.[^13]
+<sup>1bis</sup> Das Bundesamt für Polizei (fedpol) kann im Einvernehmen mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG) Aufgaben der Polizeiverbindungsleute an die Verbindungsleute des BAZG delegieren. Soweit dies für die Aufgabenerfüllung erforderlich ist, sind die Verbindungleute des BAZG im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt.[^13]
 
 <sup>2</sup> Die Polizeiverbindungsleute können auch bei Fahndungen und Ermittlungen zur Verfolgung von Verbrechen und Vergehen, bei denen die Schweiz Rechtshilfe gewähren kann, eingesetzt werden.
 
@@ -210,7 +210,7 @@ Datum des Inkrafttretens: 15. März 1995[^31]
 [^10]: SR 173.71
 [^11]: SR 312.0
 [^12]: Fassung gemäss Anhang Ziff. 16 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133; BBl 2001 4202).
-[^13]: Eingefügt durch Anhang Ziff. 2 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^13]: Eingefügt durch Anhang Ziff. 2 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache) (AS 2018 3161; BBl 2017 4155). Fassung gemäss Ziff. I 8 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^14]: Eingefügt durch Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 755).
 [^15]: SR 311.0
 [^16]: SR 312.0
