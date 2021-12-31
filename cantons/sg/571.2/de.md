@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "571.2"
 title: "Gesetz über die Umsetzung der eidgenössischen Covid-19-Gesetzgebung im Kulturbereich"
 lang: "de"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/206267/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33451"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Gesetz
 über die Umsetzung der eidgenössischen Covid-19-Gesetzgebung
 im Kulturbereich
-vom 20. April 2021 (Stand 21. April 2021)
+vom 20. April 2021 (Stand 1. Januar 2022)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 23. Februar 2021 1 Kenntnis genommen
@@ -74,8 +74,11 @@ a) Ausfallentschädigungen
 
 Die Ausfallentschädigung nach Art. 4 bis 6 der Covid-19-Kulturverordnung:
 a) deckt höchstens 80 Prozent des finanziellen Schadens des Kulturunternehmens;
-b) beträgt bei gewinnorientierten Kulturunternehmen höchstens Fr. 750'000.– je
-Unternehmen;
+b)* beträgt bei gewinnorientierten Kulturunternehmen höchstens:
+1.* Fr. 750'000.– je Unternehmen für Schäden zwischen dem 1. November
+2020 und dem 31. Dezember 2021;
+2.* Fr. 750'000.– je Unternehmen für Schäden zwischen dem 1. Januar 2022
+und dem 31. Dezember 2022;
 c) deckt bei Kulturschaffenden 100 Prozent des finanziellen Schadens bis zu
 Fr. 3'470.– im Monat und höchstens 80 Prozent des darüber hinausgehenden
 Schadens.
@@ -103,23 +106,32 @@ Art. 6
 
 Umfang der zur Verfügung stehenden Mittel
 
-Das Gesamtvolumen der zur Verfügung stehenden Mittel bestimmt sich wie
-folgt:
-a) Ein erster Teil der Mittel umfasst Fr. 12'994'400.–. Bund und Kanton stellen je
-die Hälfte der Mittel bereit.
-b) Ein zweiter Teil der Mittel umfasst höchstens Fr. 6'705'600.–. Der Kanton
-stellt dabei Mittel im selben Umfang wie der Bund zur Verfügung, höchstens
-Fr. 3'352'800.–.
-c) Ein dritter Teil der Mittel umfasst höchstens Fr. 500'000.–, die der Kanton bereitstellt. Sie dienen zur Finanzierung desjenigen Teils von Ausfallentschädigungen für Kulturschaffende, die über 80 Prozent des finanziellen Schadens
-hinausgehen. Sollte sich der Bund auch an diesem Teil der Ausfallentschädigungen beteiligen, reduziert sich der Beitrag des Kantons entsprechend.
+Das Gesamtvolumen der zur Verfügung stehenden Mittel umfasst die Mittel:*
+a)* des Bundes, die er für Unterstützungsmassnahmen im Kanton St.Gallen nach
+Art. 4 bis 6 und Art. 7 bis 10 der Covid-19-Kulturverordnung bereitstellt;
+b)* des Kantons, die nach Bundesrecht für die Inanspruchnahme der Bundesmittel nach Bst. a dieser Bestimmung erforderlich sind, höchstens jedoch
+Fr. 13'890'000.–;
 1
 
 2
 
 571.2
+c)* des Kantons von höchstens Fr. 500'000.– zur Finanzierung desjenigen Teils
+von Ausfallentschädigungen für Kulturschaffende, die über 80 Prozent des finanziellen Schadens hinausgehen. Sollte sich der Bund auch an diesem Teil
+der Ausfallentschädigungen beteiligen, reduziert sich der Beitrag des Kantons
+entsprechend.
 Höchstens 10 Prozent oder höchstens Fr. 2'000'000.– der nach Abs. 1 Bst. a und b
-dieser Bestimmung zur Verfügung gestellten Mittel werden für Transformationsprojekte verwendet.
+dieser Bestimmung für den Zeitraum vom 1. November 2020 bis zum 31. Dezember 2021 zur Verfügung stehenden Mittel werden für Transformationsprojekte mit
+Gesuchseinreichung zwischen dem 1. November 2020 und dem 30. November
+2021 verwendet.*
 2
+
+Höchstens 10 Prozent oder höchstens Fr. 1'500'000.– der nach Abs. 1 Bst. a und b
+dieser Bestimmung für den Zeitraum vom 1. Januar 2022 bis zum 31. Dezember
+2022 zur Verfügung stehenden Mittel werden für Transformationsprojekte mit
+Gesuchseinreichung zwischen dem 1. Januar 2022 und dem 30. November 2022
+verwendet.*
+3
 
 Art. 7
 
@@ -155,48 +167,149 @@ des neuen Rechts für die Gesuchstellerin oder den Gesuchsteller mit wesentliche
 Nachteilen verbunden ist.
 2
 
+4
+
+sGS 571.201.
+
+3
+
+571.2
 Gesuche von Kulturschaffenden für Unterstützungsmassnahmen nach der Verordnung zur eidgenössischen Covid-19-Gesetzgebung im Kulturbereich vom
 20. Oktober 20205, über die bei Vollzugsbeginn dieses Erlasses bereits rechtskräftig
 entschieden wurde, werden unter Anwendung von Art. 4 Abs. 1 Bst. c dieses Erlasses von Amtes wegen neu beurteilt.
 3
 
-4
 5
 
-sGS 571.201.
-sGS 571.201.
+4
 
-3
+sGS 571.201.
 
 571.2
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, b), 1.
+Art. 4, Abs. 1, b), 2.
+Art. 6, Abs. 1
+Art. 6, Abs. 1, a)
+Art. 6, Abs. 1, b)
+Art. 6, Abs. 1, c)
+Art. 6, Abs. 2
+Art. 6, Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 2021-036
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 20.04.2021
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+
+Vollzugsbeginn
 21.04.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2021-036
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
+2022-015
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 20.04.2021
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+15.02.2022
+
+Vollzugsbeginn
 21.04.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Bestimmung
 Erlass
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, b), 1.
+Art. 4, Abs. 1, b), 2.
+Art. 6, Abs. 1
+Art. 6, Abs. 1, a)
+Art. 6, Abs. 1, b)
+Art. 6, Abs. 1, c)
+Art. 6, Abs. 2
+Art. 6, Abs. 3
 
-4
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2021-036
+5
 
 571.2
 Anhang
