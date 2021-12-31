@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.1/versions/2326/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.1/versions/3365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Baugesetz
 
 (BauG)
 
-vom 15.12.2016 (Stand 01.01.2018)
+vom 15.12.2016 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -59,6 +59,22 @@ verordnet:[^1]
 - i) übrigen Nutzungszonen.
 
 <sup>3</sup> Die KBK ist ebenfalls für Bauvorhaben zuständig, bei denen sich die Gemeinde in einem Interessenkonflikt befindet, insbesondere, weil sie Eigentümerin des Grundstücks ist oder durch ein anderes dingliches Recht am Bauvorhaben beteiligt ist.
+
+###### Art. 2a \* Informatikplattform
+
+<sup>1</sup> Der Kanton stellt eine Informatikplattform (nachstehend: Plattform) zur Verfügung, welche die Eingabe und die Verwaltung von Baudossiers erlaubt.
+
+<sup>2</sup> Die KBK und die Gemeinden benützen die Plattform für die Verwaltung von Baudossiers. Für Dossiers in ihrer Zuständigkeit können die Gemeinden auf die zwingende Benutzung der Plattform verzichten.
+
+<sup>3</sup> Über den Zugang zu den Dossiers bestimmen die gemäss Artikel 2 BauG zuständigen Behörden.
+
+<sup>4</sup> Die Validierung der auf der Plattform eingegebenen Unterlagen ersetzt die persönliche Unterschrift. Die Plattform gewährleistet die Integrität und den Zeitstempel der einzelnen Dokumente und bescheinigt die Identität der Person, die es eingereicht oder validiert hat.
+
+<sup>5</sup> Der Staatsrat erlässt ein Reglement betreffend Zugang zur Plattform und deren Benutzung.
+
+<sup>6</sup> Die Systeme, die von den Gemeinden, den Verwaltungseinheiten oder Dritten verwendet werden und eine Dokumenteneingabe auf der Plattform ermöglichen, haben den im Reglement hinsichtlich Technik und Sicherheit festgesetzten Anforderungen zu entsprechen.
+
+<sup>7</sup> Die Datenschutzbestimmungen bleiben ausdrücklich vorbehalten.
 
 # 2 Bauvorschriften
 
@@ -337,7 +353,7 @@ verordnet:[^1]
 
 ###### Art. 34 Baubewilligungspflicht
 
-<sup>1</sup> Baubewilligungspflichtig sind die Errichtung, Umgestaltung, Erweiterung, Erneuerung, Zweckänderung und der Abbruch sämtlicher künstlich geschaffenen und auf Dauer angelegten Einrichtungen, die eine Auswirkung auf die Raumplanung, den Umweltschutz oder das Baupolizeiwesen haben. Die Baubewilligungspflicht für Solaranlagen wird, unter Vorbehalt des Bundesrechts, in der BauV geregelt.
+<sup>1</sup> Baubewilligungspflichtig sind die Errichtung, Umgestaltung, Erweiterung, Erneuerung, Zweckänderung und der Abbruch sämtlicher künstlich geschaffener und auf Dauer angelegter Einrichtungen, die eine Auswirkung auf die Raumplanung, den Umweltschutz oder das Baupolizeiwesen haben. Die Baubewilligungspflicht für Anlagen zur Nutzung von Energie aus erneuerbaren Quellen wie Solaranlagen oder Wärmepumpen wird, unter Vorbehalt des Bundesrechts, in der BauV geregelt, in der insbesondere der betroffene Anlagentyp sowie die zu erfüllenden Bedingungen definiert werden.
 
 ###### Art. 35 Ausnahme von der Bewilligungspflicht nach dem vorliegenden Gesetz
 
@@ -373,13 +389,27 @@ verordnet:[^1]
 
 ###### Art. 39 Baugesuch
 
-<sup>1</sup> Der Gesuchsteller leitet das Verfahren mit der Einreichung des Baugesuchs bei der zuständigen Behörde ein. Das Baugesuch gilt zugleich als Gesuch für die weiteren Bewilligungen, die für das Bauvorhaben erforderlich sind.
+<sup>1</sup> Der Gesuchsteller leitet das Verfahren mit der Einreichung des Baugesuchs auf der Plattform ein. In Papierform eingereichte Dossiers werden von der zuständigen Behörde digitalisiert. \*
+
+<sup>1<sup>bis</sup></sup> Baugesuche in Zuständigkeit des Gemeinderats einer Gemeinde, die auf die Benutzung der Plattform verzichtet, sind dieser in Papierform einzureichen. \*
 
 <sup>2</sup> Das Baugesuch muss alle Angaben und Unterlagen enthalten, die für die Prüfung des Baugesuchs und der weiteren Bewilligungsgesuche notwendig sind.
 
 <sup>3</sup> Erfordert das Bauvorhaben Ausnahmen, so ist dem Baugesuch das begründete Ausnahmegesuch beizufügen.
 
-<sup>4</sup> Das Baugesuch ist vom Gesuchsteller, vom Grundeigentümer und vom Projektverfasser zu unterzeichnen. Bei Vorhandensein mehrerer Eigentümer gelten für die Zustimmung die Regeln des Zivilrechts.
+<sup>4</sup> Das Baugesuch ist vom Gesuchsteller, vom Grundeigentümer und vom Projektverfasser zu unterzeichnen oder zu validieren. Bei Vorhandensein mehrerer Eigentümer gelten für die Zustimmung insbesondere die Regeln des Zivilrechts. \*
+
+<sup>5</sup> Das Baugesuch gilt zugleich als Gesuch für die weiteren Bewilligungen, die für das Bauvorhaben erforderlich sind. \*
+
+###### Art. 39a \* Anhörung der kantonalen Organe durch die Gemeinden
+
+<sup>1</sup> Entspricht das Bauvorhaben den Bauvorschriften, deren Anwendung der Gemeinde obliegt, so kann diese das Gesuch dem KBS übermitteln, welches das Bauvorhaben den zuständigen kantonalen Dienststellen zur Vormeinung unterbreitet. Die Übermittlung des Dossiers erfolgt über die Plattform.
+
+<sup>2</sup> Baugesuche für Projekte, die aufgrund gesetzlicher Vorschriften zwingend der Anhörung einer kantonalen Fachdienststelle bedürfen, sind dem KBS über die Plattform zu überweisen. Daraufhin konsultiert das KBS ausschliesslich die zwingend anzuhörenden kantonalen Organe. Der Gemeinde steht es frei, weitere Vormeinungen der kantonalen Dienststellen einzuverlangen.
+
+<sup>3</sup> Die begründeten Vormeinungen der kantonalen Dienststellen, die sich auf die Anwendung von zwingenden spezialgesetzlichen Vorschriften beziehen, müssen die gesetzlichen Bestimmungen, auf die sie sich stützen, enthalten.
+
+<sup>4</sup> Im Vernehmlassungsfall teilt das KBS dem Gemeinderat innert 30 Tagen nach Erhalt der vollständigen Bauakten das Ergebnis der Stellungnahmen der kantonalen Dienststellen mit. Muss diese Frist aus zwingenden Gründen verlängert werden, sind die Beteiligten unter Angabe der Gründe über diese Fristverlängerung zu benachrichtigen.
 
 ###### Art. 40 Planverfasser - Qualität
 
@@ -408,7 +438,7 @@ verordnet:[^1]
 
 <sup>2</sup> Die Publikation hat im kantonalen Amtsblatt zu erfolgen.
 
-<sup>3</sup> Für unbedeutende Arbeiten und Projektänderungen, die keine Interessen Dritter betreffen, kann von einer öffentlichen Auflage abgesehen werden. Der Gesuchsteller wird über den Verzicht auf die öffentliche Auflage schriftlich benachrichtigt.
+<sup>3</sup> Für unbedeutende Arbeiten und Projektänderungen, die keine Interessen Dritter betreffen, kann von einer öffentlichen Auflage abgesehen werden. Der Gesuchsteller wird über den Verzicht auf die öffentliche Auflage benachrichtigt. \*
 
 ###### Art. 43 Inhalt der Publikation
 
@@ -441,7 +471,7 @@ verordnet:[^1]
 
 <sup>1</sup> Die Einsprachefrist beträgt 30 Tage und beginnt mit der Publikation im Amtsblatt.
 
-<sup>2</sup> Die Einsprachen sind schriftlich bei der in der Publikation als zuständig bezeichneten Behörde einzureichen. Sie sind insbesondere in Bezug auf die Einsprachebefugnis zu begründen.
+<sup>2</sup> Die Einsprachen sind schriftlich bei der in der Publikation als zuständig bezeichneten Behörde einzureichen. Einsprachen gegen ein Bauvorhaben in Zuständigkeit einer Behörde, welche die Plattform benutzt, können schriftlich oder auf der Plattform eingereicht werden. Sie sind insbesondere in Bezug auf die Einsprachebefugnis zu begründen. \*
 
 <sup>3</sup> Bei gemeinsamen Einsprachen ist ein Vertreter zu bezeichnen. Fehlt diese Bezeichnung, so gilt der Erstunterzeichnete als Vertreter.
 
@@ -664,6 +694,14 @@ In leichten Fällen kann die Busse reduziert werden.
 
 <sup>4</sup> Personen, welche die Mindestqualifikationen für die Erarbeitung von Plänen nicht erfüllen, erhalten eine Frist von fünf Jahren ab Inkrafttreten des vorliegenden Gesetzes, um die erforderlichen Kompetenzen oder Anerkennungen zu erwerben.
 
+# T2 Übergangsbestimmung der Änderung vom 11. Februar 2021 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> Der Zeitplan für die Initialisierung der Plattform wird vom Staatsrat festgelegt. Der Staatsrat stellt ebenfalls für jede Gemeinde und das KBS einzeln fest, dass die Plattform funktionstüchtig ist.
+
+<sup>2</sup> In den 6 Monaten nach der Feststellung der Funktionstüchtigkeit der Plattform in einer Gemeinde oder beim KBS durch den Staatsrat werden in Papierform eingereichte Dossier von der zuständigen Behörde kostenlos digitalisiert und auf der Plattform eingegeben.
+
 CSW BO/Abl. 1/2017, 31/2017
 
 # Änderungstabelle - Nach Beschluss
@@ -671,11 +709,31 @@ CSW BO/Abl. 1/2017, 31/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 15.12.2016 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2022 | Art. 2a | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39 Abs. 1 | geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39 Abs. 4 | geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39 Abs. 5 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39a | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 42 Abs. 3 | geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 47 Abs. 2 | geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Titel T2 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. T2-1 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.12.2016 | 01.01.2018 | Erstfassung | BO/Abl. 1/2017, 31/2017 |
+| Art. 2a | 15.12.2016 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 Abs. 1 | 15.12.2016 | 01.01.2022 | geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 Abs. 1<sup>bis</sup> | 15.12.2016 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 Abs. 4 | 15.12.2016 | 01.01.2022 | geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 Abs. 5 | 15.12.2016 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39a | 15.12.2016 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 42 Abs. 3 | 15.12.2016 | 01.01.2022 | geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 47 Abs. 2 | 15.12.2016 | 01.01.2022 | geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Titel T2 | 15.12.2016 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. T2-1 | 15.12.2016 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
