@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/31/2"
 title: "Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/31/2/versions/619/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/31/2/versions/2342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7593"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IX B/31/2
 
 Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank
 
-Vom 05.10.2010 (Stand 01.01.2013)
+Vom 05.10.2010 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
@@ -44,7 +44,7 @@ verordnet:
 
 ###### Art. 3 Durchschnittlicher Schweizer Franken Swap Zinssatz über zwei Jahre
 
-<sup>1</sup> Der durchschnittliche Schweizer Franken Swap Zinssatz über zwei Jahre entspricht dem Durchschnitt aller jeweils am letzten Handelstag jeden Monats des letzten Geschäftsjahres von der ISDA (International Swaps and Derivatives Association) fixierten Zinssätze für einen Schweizer Franken Swap über zwei Jahre.
+<sup>1</sup> Der durchschnittliche Schweizer Franken Swap Zinssatz über zwei Jahre entspricht dem Durchschnitt aller jeweils am letzten Handelstag jeden Monats des letzten Geschäftsjahres berechneten Schweizer Franken Swap über zwei Jahre. \*
 
 ###### Art. 4 Durchschnittliche Rendite für Schweizer Franken Bundesanleihen über zwei Jahre
 
@@ -104,6 +104,7 @@ SBE XI/7 476
 | 18.09.2012 | 01.01.2013 | Art. 7 Abs. 3 | geändert | SBE XII/5 |
 | 18.09.2012 | 01.01.2013 | Art. 7 Abs. 4 | geändert | SBE XII/5 |
 | 18.09.2012 | 01.01.2013 | Art. 7 Abs. 5 | eingefügt | SBE XII/5 |
+| 04.10.2022 | 01.01.2022 | Art. 3 Abs. 1 | geändert | SBE 2022 44 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -111,6 +112,7 @@ SBE XI/7 476
 |---|---|---|---|---|
 | Erlass | 05.10.2010 | 01.01.2010 | Erstfassung | SBE XI/7 476 |
 | Art. 2 Abs. 1 | 18.09.2012 | 01.01.2013 | geändert | SBE XII/5 |
+| Art. 3 Abs. 1 | 04.10.2022 | 01.01.2022 | geändert | SBE 2022 44 |
 | Art. 5 | 18.09.2012 | 01.01.2013 | totalrevidiert | SBE XII/5 |
 | Art. 7 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | SBE XII/5 |
 | Art. 7 Abs. 4 | 18.09.2012 | 01.01.2013 | geändert | SBE XII/5 |
