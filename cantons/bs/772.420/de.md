@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.420"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend den Anschluss und die Nutzung des Netzes für elektrische Energie"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189172/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/223002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gebührentarif der IWB Industrielle Werke Basel betreffend den Anschluss
 und die Nutzung des Netzes für elektrische Energie
 1)
 
-Vom 4. Juli 2011 (Stand 1. Juli 2020)
+Vom 4. Juli 2011 (Stand 1. Januar 2022)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -141,14 +141,16 @@ Die Kosten für Leistungen an den Kanton Basel-Stadt in den Bereichen öffentlic
 den Netznutzungsentgelten gemäss den folgenden Abs. 2 und 3 erhoben: 7)
 2
 Kosten für öffentliche Beleuchtung und Uhren und Finanzierung der ungedeckten Kosten der Vergü tung von Solarstrom: 8)
-a) 9) Netzebene 3
-0.42 Rp./kWh
-b) 10) Netzebene 5
-0.60 Rp./kWh
+a) 9)
+Netzebene 3
+0.37 Rp./kWh
+b) 10)
+Netzebene 5
+0.55 Rp./kWh
 11)
 c)
 Netzebene 7 (mit Leistungsmessung Zone 2)
-0.60 Rp./kWh
+0.55 Rp./kWh
 1
 
 5)
@@ -163,26 +165,30 @@ Eingefügt am 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Überg
 Eingefügt am 9. Februar 2018, in Kraft seit 1. März 2018 (KB 03.03.2018, Übergangsbestimmung siehe Anhang)
 Fassung vom 9. Februar 2018, in Kraft seit 1. März 2018 (KB 03.03.2018, Übergangsbestimmung siehe Anhang)
 Fassung vom 9. Februar 2018, in Kraft seit 1. März 2018 (KB 03.03.2018, Übergangsbestimmung siehe Anhang)
-Fassung vom 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
-Fassung vom 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
-Fassung vom 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
 
 2
 
 Netznutzung elektrische Energie: Gebührentarif
 
-d) 12) Netzebene 7 (mit Leistungsmessung Zone 1)
-e) 13) Netzebene 7 (ohne Leistungsmessung)
+d) 12)
+e) 13)
 f)
-…
 3
 
+Netzebene 7 (mit Leistungsmessung Zone 1)
+Netzebene 7 (ohne Leistungsmessung)
+…
+
 Kosten für Systemdienstleistungen an die Swissgrid:
-- 14) Systemdienstleistung
+- 14)
+Systemdienstleistung
 
 772.420
-1.00 Rp./kWh
-1.00 Rp./kWh
+0.95 Rp./kWh
+0.95 Rp./kWh
 
 0.16 Rp./kWh
 
@@ -200,20 +206,21 @@ Diese Netzebene entspricht dem Verteilnetz kleiner 1000 Volt AC mit direktem Ans
 
 Einfachtarif
 
-Der Einfachtarif beträgt 13.50 Rp./kWh. 15)
+Der Einfachtarif beträgt 13.20 Rp./kWh. 15)
 
 § 10a
 
 Tarif für unterbrechbare Verbraucher
 
-Für unterbrechbare Stromlieferungen gemäss § 2 Abs. 8 und Abs. 9 beträgt der Tarif 5.20 Rp./kWh.
+Für unterbrechbare Stromlieferungen gemäss § 2 Abs. 8 und Abs. 9 beträgt der Tarif 7.90 Rp./kWh.
 Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem Zeitraum ein erhöhtes Entgelt in
-Höhe des sechsfachen des vorgenannten Tarifs. Dies entspricht 31.20 Rp./kWh. 16)
+Höhe von 33.50 Rp./kWh. Dies entspricht dem Zweieinhalbfachen des Normaltarifs gemäss
+§ 11 Abs. 1 lit. a. 16)
 1
 
 § 10b 17)
 
-Wahltarif für die Zwischenspeicherung von eigenproduziertem Strom
+…
 
 § 11
 
@@ -222,18 +229,47 @@ Doppeltarif
 1
 
 Der Doppeltarif beträgt
-a) 18) als Normaltarif
-b) 19) als Spartarif
+a) 18)
+als Normaltarif
+19)
+b)
+als Spartarif
 
 § 12
 1
 
-14.80 Rp./kWh
-5.20 Rp./kWh
+13.40 Rp./kWh
+7.90 Rp./kWh
 
 Minimalentgelt
 
 Für jede Bezugsstelle werden mindestens CHF 10 pro Monat in Rechnung gestellt. 20)
+
+12)
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Aufgehoben am 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+
+3
+
+Netznutzung elektrische Energie: Gebührentarif
+
+772.420
 
 B. Netzebene 7 mit Leistungsmessung
 1. … 21)
@@ -246,64 +282,42 @@ Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugsstelle mit einer
 grösser oder gleich 100A zur Anwendung. Die Tarife richten sich nach den folgenden §§ 14 bis 16.
 1
 
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-20)
-21)
-22)
-
-Fassung vom 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
-Fassung vom 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
-Fassung vom 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Aufgehoben am 27. Juni 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Abschnittstitel 1 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013).
-§ 13 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
-
-3
-
-Netznutzung elektrische Energie: Gebührentarif
-
 § 14
 1
-
-772.420
 
 Doppeltarif
 
 Der Doppeltarif beträgt
-a) 23) als Normaltarif bis und mit 50'000 kWh
-b) 24) als Normaltarif ab 50'000 kWh
-c) 25) als Spartarif bis und mit 50'000 kWh
-d) 26) als Spartarif ab 50'000 kWh
+a) 23)
+als Normaltarif bis und mit 50'000 kWh
+24)
+b)
+als Normaltarif ab 50'000 kWh
+c) 25)
+als Spartarif bis und mit 50'000 kWh
+26)
+d)
+als Spartarif ab 50'000 kWh
 
-8.30 Rp./kWh
-5.10 Rp./kWh
-4.00 Rp./kWh
-2.70 Rp./kWh
+7.50 Rp./kWh
+4.80 Rp./kWh
+5.30 Rp./kWh
+3.40 Rp./kWh
 
 § 15
 1
 
 Die viertelstündige monatliche Höchstleistung beträgt:
-a) 27) bis und mit 27 MW
-b) 28) ab 27 MW
+a) 27)
+bis und mit 27 kW
+b) 28)
+ab 27 kW
 
 § 16
 1
 
-11.20 CHF/kW
-7.90 CHF/kW
+11.70 CHF/kW
+8.40 CHF/kW
 
 Minimalentgelt
 
@@ -312,19 +326,53 @@ Für jede Bezugsstelle werden mindestens CHF 50 pro Monat in Rechnung gestellt.
 2. … 29)
 § 17 30)
 
-Definition
+…
 
 § 18 31)
 
-Doppeltarif
+…
 
 § 19 32)
 
-Leistungstarif
+…
 
 § 20 33)
 
-Minimalentgelt
+…
+
+21)
+22)
+23)
+24)
+25)
+26)
+27)
+28)
+29)
+30)
+31)
+32)
+33)
+
+Abschnittstitel 1 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013).
+§ 13 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Abschnitt 2 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013).
+§ 17 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
+§ 18 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
+§ 19 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
+§ 20 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
+
+4
+
+Netznutzung elektrische Energie: Gebührentarif
+
+772.420
 
 C. Baustellen und temporäre Netznutzerinnen und Netznutzer auf Netzebene 7
 § 21
@@ -339,7 +387,7 @@ Energie versorgt.
 
 Einfachtarif
 
-Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit einer Bezugstelle mit einer Bezü gersicherung bis und mit 100A wird ein Einfachtarif festgelegt. Er beträgt 13.50 Rp./kWh. 34)
+Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit einer Bezugstelle mit einer Bezü gersicherung bis und mit 100A wird ein Einfachtarif festgelegt. Er beträgt 13.20 Rp./kWh. 34)
 1
 
 § 23
@@ -349,41 +397,7 @@ Minimalentgelt
 
 Für jede Bezugsstelle werden mindestens CHF 10 pro Monat in Rechnung gestellt. 35)
 
-23)
-24)
-25)
-26)
-27)
-28)
-29)
-30)
-31)
-32)
-33)
-34)
-35)
-
-Fassung vom 20. Juni 2018, in Kraft seit 1. Januar 2019 (KB 25.08.2018, Übergangsbestimmung siehe Anhang)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Januar 2019 (KB 25.08.2018, Übergangsbestimmung siehe Anhang)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Januar 2019 (KB 25.08.2018, Übergangsbestimmung siehe Anhang)
-Fassung vom 20. Juni 2018, in Kraft seit 1. Januar 2019 (KB 25.08.2018, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Abschnitt 2 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013).
-§ 17 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
-§ 18 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
-§ 19 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
-§ 20 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-
-4
-
-Netznutzung elektrische Energie: Gebührentarif
-
 § 24
-
-772.420
 
 Besondere Bestimmungen
 
@@ -415,24 +429,46 @@ Die Bestimmungen der Netzebene 5 kommen zur Anwendung, wenn die Netznutzerinnen 
 Doppeltarif
 
 Der Doppeltarif beträgt:
-a) 36) als Normaltarif
-b) 37) als Spartarif
+a) 36)
+als Normaltarif
+37)
+b)
+als Spartarif
 
 § 28
 
-4.80 Rp./kWh
-2.50 Rp./kWh
+4.50 Rp./kWh
+3.00 Rp./kWh
 
 Leistungstarif
 
-Die viertelstündige monatliche Höchstleistung wird mit 7.90 CHF/kW verrechnet. 38)
-2
-Beim Tarif für unterbrechbare Stromlieferungen gemäss § 2 Abs. 8 und 9 kommt der Leistungstarif
-nur bei Notbetrieb zur Anwendung. Andernfalls wird kein Leistungsentgelt erhoben. 39)
+Die viertelstündige monatliche Höchstleistung wird mit 8.40 CHF/kW verrechnet. 38)
+Beim Tarif für unterbrechbare Stromlieferungen gemäss § 2 Abs. 8 und Abs. 9 kommt der Leistungstarif nur bei Notbetrieb zur Anwendung. Andernfalls wird kein Leistungsentgelt erhoben. 39)
 1
+2
+
+34)
+35)
+36)
+37)
+38)
+39)
+
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+
+5
+
+Netznutzung elektrische Energie: Gebührentarif
 
 § 29
 1
+
+772.420
 
 Minimalentgelt
 
@@ -449,48 +485,30 @@ Die Bestimmungen der Netzebene 3 kommen zur Anwendung, wenn die Netznutzerinnen 
 § 31
 1
 
-Doppeltarif
-
 Der Doppeltarif beträgt:
-a) 40) als Normaltarif
-b) 41) als Spartarif
-
-36)
-37)
-38)
-39)
-40)
-41)
-
-3.10 Rp./kWh
-1.80 Rp./kWh
-
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-Fassung vom 24. Juni 2016, wirksam seit 1. Januar 2017 (KB 27.08.2016; Übergangsbestimmung siehe Anhang.)
-
-5
-
-Netznutzung elektrische Energie: Gebührentarif
+a) 40)
+als Normaltarif
+b) 41)
+als Spartarif
 
 § 32
 1
 
+3.20 Rp./kWh
+1.90 Rp./kWh
+
 Leistungstarif
 
-Die viertelstündige monatliche Höchstleistung wird mit 4.80 CHF/kW verrechnet. 42)
+Die viertelstündige monatliche Höchstleistung wird mit 5.30 CHF/kW verrechnet. 42)
 
 § 33
 1
 
-772.420
+Doppeltarif
 
 Minimalentgelt
 
-Für jede Bezugsstelle werden mindestens CHF 1'000 pro Monat in Rechnung gestellt.
+Für jede Bezugsstelle werden mindestens CHF 400 pro Monat in Rechnung gestellt. 43)
 
 V. Netznutzungsentgelt Netzebene «öffentlicher Verkehr» (Gleichspannungsebene)
 § 34
@@ -498,15 +516,15 @@ Die IWB schliessen mit Netznutzerinnen und Netznutzern auf der Netzebene «öffe
 individuelle Netznutzungsverträge ab.
 1
 
-Vbis. Anschlussgebühren und Netzkostenbeiträge 43)
-§ 34a 44)
+Vbis. Anschlussgebühren und Netzkostenbeiträge 44)
+§ 34a 45)
 1
 
 Anschlussgebühren der Netzebene 7 mit und ohne Grabarbeiten
 
 Für die Netzebene 7 gelten die Anschlussgebühren gemäss Anhang 2.
 
-§ 34b 45)
+§ 34b 46)
 
 Anschlussgebühren der Netzebene 3 oder 5
 
@@ -514,7 +532,7 @@ Hochspannungskabel der Netzebene 3 oder 5 werden auf Kundenwunsch hin offeriert 
 Aufwand verrechnet.
 1
 
-§ 34c 46)
+§ 34c 47)
 
 Netzkostenbeiträge bei Ausspeisung ab Netzebenen 3, 5 oder 7
 
@@ -525,11 +543,36 @@ CHF 50 pro kVA.
 Ab Netzebene 5 für öffentlichen Verkehr (Ausspeisung ab 12 kV-Netz, Stichleitung) gilt ein Netzkostenbeitrag von CHF 50 pro kVA.
 4
 Ab Netzebene 7 (Ausspeisung ab 400 V / 500 V-Netz), Anschluss ab IWB-Trafostation auf der glei chen Parzelle, gilt ein Netzkostenbeitrag von CHF 60 pro kVA.
-5
-Ab Netzebene 7 (Ausspeisung ab 400 V / 500 V-Netz), Anschluss ab öffentlichem Raum, gilt ein
-Netzkostenbeitrag von CHF 100 pro kVA.
 1
 2
+
+40)
+41)
+42)
+43)
+44)
+45)
+46)
+47)
+
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Fassung vom 25. Juni 2021, in Kraft seit 1. Januar 2022 (KB 28.08.2021)
+Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+
+6
+
+Netznutzung elektrische Energie: Gebührentarif
+
+772.420
+
+Ab Netzebene 7 (Ausspeisung ab 400 V / 500 V-Netz), Anschluss ab öffentlichem Raum, gilt ein
+Netzkostenbeitrag von CHF 100 pro kVA.
+5
 
 VI. Übergangs und Schlussbestimmungen
 § 35
@@ -543,25 +586,6 @@ Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2012, welcher mit
 1
 
 Schlussbestimmung
-
-42)
-43)
-44)
-45)
-46)
-
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
-Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
-
-6
-
-Netznutzung elektrische Energie: Gebührentarif
-
-772.420
-
 Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt
 werden die Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend Netznutzungsentgelte vom 10. Dezember 2010 aufgehoben.
 
@@ -979,31 +1003,31 @@ Anhang
 betreffend § 8 Abs. 2 und 3, §§ 10, 11, 14, 15, 22, 27, 28, 31 und 32:
 Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser Änderung getätigt wurden,
 beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
-Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2014, der zu den damals gültigen Tarifen in
-Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2014, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2014, der zu den damals gültigen Tarifen in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2014, welcher mit den in dieser Änderung
+festgelegten Tarifen in Rechnung gestellt wird.
 Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1. 2015)
 betreffend § 2, § 8 Abs. 3, §§ 10, 10a, 11, 14, 15, 22, 27, 28, 31 und 32:
 Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser Änderung getätigt wurden,
 beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
-Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2015, der zu den damals gültigen Tarifen in
-Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2015, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2015, der zu den damals gültigen Tarifen in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2015, welcher mit den in dieser Änderung
+festgelegten Tarifen in Rechnung gestellt wird.
 Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1. 2016)
 betreffend § 8 Abs. 2 und 3, §§ 10, 10a, 11, 14, 15, 22, 27, 28, 31 und 32:
 Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser Änderung getätigt wurden,
 beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
-Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2016, der zu den damals gültigen Tarifen in
-Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2016, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2016, der zu den damals gültigen Tarifen in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2016, welcher mit den in dieser Änderung
+festgelegten Tarifen in Rechnung gestellt wird.
 Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 24. 6. 2016 (wirksam seit 1. 1. 2017)
 betreffend §§ 8 Abs. 3, 10, 10a, 11, 14, 15, 22, 27, 28, 31 und 32:
 Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser Änderung getätigt wurden,
 beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
-Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2017, der zu den damals gültigen Tarifen in
-Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2017, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2017, der zu den damals gültigen Tarifen in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2017, welcher mit den in dieser Änderung
+festgelegten Tarifen in Rechnung gestellt wird.
 Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 21. 6. 2017 (in Kraft seit 1. 1. 2018)
 betreffend § 2 Abs. 8 und 9, § 8 Abs. 2 und 3, §§ 10, 10a, 10b, 11, 12, 15, 22, 23, 28 und 32:
-Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
-Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2018, der zu den damals gültigen Tarifen in
-Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2018, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht
+auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2018, der zu den damals gültigen Tarifen in Rechnung
+gestellt wird, und in einen Anteil nach dem 1. Januar 2018, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
 Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 9. 2. 2018 (in Kraft seit 1. 3. 2018)
 betreffend § 7 Abs. 5:
 Die Bestimmung gemäss § 7 Abs. 5 ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat Februar 2018 folgt, anzuwenden.
@@ -1016,13 +1040,18 @@ Anhang 772.420
 
 Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 20. 6. 2018 (in Kraft seit 1. 1. 2019)
 betreffend § 14 Abs. 1:
-Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
-Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2019, der zu den damals gültigen Tarifen in
-Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2019, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht
+auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2019, der zu den damals gültigen Tarifen in Rechnung
+gestellt wird, und in einen Anteil nach dem 1. Januar 2019, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
 Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 27. 6. 2019 (in Kraft seit 1. 1. 2020)
 betreffend § 8 Abs. 2 und 3 sowie § 10b:
-Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die
-Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2020, der zu den damals gültigen Tarifen in
-Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2020, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht
+auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2020, der zu den damals gültigen Tarifen in Rechnung
+gestellt wird, und in einen Anteil nach dem 1. Januar 2020, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+Übergangsbestimmung aus Abschn. IV des VR-Beschlusses vom 25. 6. 2021 (in Kraft seit 1. 1. 2022)
+betreffend §§ 8 Abs. 2, 10 - 11, 14, 15, 22, 27, 28, 31 - 33:
+Die Verrechnung von Bezügen, die vor und nach Inkrafttreten dieser Änderung getätigt wurden, beruht
+auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2022, der zu den damals gültigen Tarifen in Rechnung
+gestellt wird, und in einen Anteil nach dem 1. Januar 2022, welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
 
 2
