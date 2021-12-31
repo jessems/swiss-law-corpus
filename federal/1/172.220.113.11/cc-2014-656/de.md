@@ -4,8 +4,8 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/656"
 title: "Verordnung vom 16. September 2014 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2014-656-20180101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-656-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich
 
-vom 16. September 2014 (Stand am 1. Januar 2018)
+vom 16. September 2014 (Stand am 1. Januar 2022)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Zürich,
 
@@ -267,11 +267,7 @@ Anhang 2
 |  | 4 | 72 750 |
 |  | 5 | 80 320 |
 
-A
-
-n
-
-hang 3
+Anhang 3
 
 (Art. 8 Abs. 1 Bst. b und 13 Bst. a)
 
@@ -282,12 +278,12 @@ hang 3
 |  | 1. Jahr (Fr.) | 2. Jahr (Fr.) | 3. Jahr (Fr.) |
 |---|---|---|---|
 | Wiss. Assistenz I | 70 300 | 75 300 | 80 320 |
-| Wiss. Assistenz II | 86 800 | 91 150 | 95 600 |
-| Postdoktorand/in | 86 800 | 91 150 | 95 600 |
+| Wiss. Assistenz II | 89 050 | 93 520 | 98 100 |
+| Postdoktorand/in | 89 050 | 93 520 | 98 100 |
 
 [^1]: SR 172.220.113
 [^2]: RSETHZ 245
-[^3]: SR 414.133.1
+[^3]: [AS 2008 6437; 2013 3369. AS 2021 805 Art. 58]. Siehe heute: die V vom 23. Nov. 2021 (SR 414.133.1).
 [^4]: SR 414.110
 [^5]: SR 414.110
-[^6]: [AS 2006 3375, 2008 4297, 2014 161]
+[^6]: [AS 2006 3375; 2008 4297; 2014 161]

@@ -4,8 +4,8 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/656"
 title: "Ordinanza del 16 settembre 2014 sul personale scientifico del Politecnico federale di Zurigo"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2014-656-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-656-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul personale scientifico del Politecnico federale di Zurigo
 
-del 16 settembre 2014 (Stato 1° gennaio 2018)
+del 16 settembre 2014 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 La direzione del Politecnico federale di Zurigo,
 
@@ -278,12 +278,12 @@ Allegato 3
 |  | 1° anno (fr.) | 2° anno (fr.) | 3° anno (fr.) |
 |---|---|---|---|
 | Assistente scientifico I | 70 300 | 75 300 | 80 320 |
-| Assistente scientifico II | 86 800 | 91 150 | 95 600 |
-| Postdottorando | 86 800 | 91 150 | 95 600 |
+| Assistente scientifico II | 89 050 | 93 520 | 98 100 |
+| Postdottorando | 89 050 | 93 520 | 98'100 |
 
 [^1]: RS 172.220.113
 [^2]: RSETHZ 245
-[^3]: RS 414.133.1
+[^3]: [RU 2008 6437; 2013 3369. RU 2021 805 art. 58]. Vedi ora l’O del 23 nov. 2021 (RS 414.133.1)
 [^4]: RS 414.110
 [^5]: RS 414.110
 [^6]: [RU 2006 3375, 2008 4297, 2014 161]
