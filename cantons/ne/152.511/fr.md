@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/208758/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 (RSt)
 
 Etat au
-1er janvier 2021
+1er janvier 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -155,7 +155,7 @@ Abrogé par A du 21 décembre 2005 (FO 2005 N° 100)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39), A du 10 février 2016 (FO 2016 N° 6)
-avec effet au 1er mars 2016 et A du 5 novembre 2018 (FO 2018 N° 45) avec effet au 1er janvier
+avec effet au 1er mars 2016 et A du 5 novembre 2018 (FO 2018 N° 45) avec effet au 1 er janvier
 2019
 
 152.511
@@ -396,7 +396,7 @@ Si un ou une titulaire de fonction publique a obtenu un congé pour se consacrer
 14)
 15)
 
-Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 er août 2018
+Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1er août 2018
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
 5
@@ -519,7 +519,9 @@ du premier degré: 3 jours;
 c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
 d) abrogée;
 e) en cas de déménagement: 1 jour;
-f) en cas de garde d’un enfant malade: 1 à 3 jours.
+f) en cas de garde d’un enfant malade: 1 à 3 jours;
+g) en cas de prise en charge d’un membre de sa famille ou du partenaire atteint
+dans sa santé: jusqu’à 10 jours par an.
 b) accordés par le
 ou la chef-fe du
 département
@@ -559,13 +561,11 @@ jours dès l'accouchement. Cette dernière ne peut pas être partagée avec le p
 
 Le solde du congé, soit 24 jours, peut être pris avant ou après l'accouchement,
 le cas échéant partagé avec le père ou échelonné pour autant que les exigences
-du service ne s'y opposent pas. L'ensemble du congé doit en tous les cas se
-répartir sur une période ininterrompue de 146 jours maximum.
-
 17)
 
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 30 mai 2012 (FO 2012 N° 22)
-avec effet au 1er juin 2012 et A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon A du 30 mai 2012 (FO 2012 N° 22) avec effet au 1er juin 2012, A du 10 avril 2019
+(FO 2019 N° 15) avec effet au 1er mai 2019 et A du 15 décembre 2021 (FO 2021 N° 50) avec
+effet au 1er janvier 2022
 18) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 19) Teneur selon A du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
 20) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
@@ -573,6 +573,8 @@ avec effet au 1er juin 2012 et A du 10 avril 2019 (FO 2019 N° 15) avec effet au
 7
 
 152.511
+du service ne s'y opposent pas. L'ensemble du congé doit en tous les cas se
+répartir sur une période ininterrompue de 146 jours maximum.
 4
 
 Sous réserve de celles qui sont dues à de graves complications médicales
@@ -624,10 +626,54 @@ mais de 4 mois au maximum.
 
 Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra être
 partagé avec le père pour autant que la mère y consente et que la part de son
-propre congé soit d'au moins 8 semaines
+propre congé soit d'au moins 8 semaines.
+Congé pour la
+prise en charge
+d’un enfant
+gravement atteint
+dans sa santé en
+raison d’une
+maladie ou d’un
+accident
+
+Art. 32d25) 1Si la ou le titulaire de fonction publique a droit à une allocation de
+prise en charge au sens des articles 16n à 16s LAPG, elle ou il a droit à un
+congé de prise en charge de 14 semaines au plus.
+
+21)
+
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
+décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2022
+22) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+23) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+24) RS 834.1
+25) Introduit par A du 21 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
+
+8
+
+152.511
+2
+
+Le congé de prise en charge doit être pris dans un délai-cadre de 18 mois. Le
+délai-cadre commence à courir le jour pour lequel la première indemnité
+journalière est versée.
+Lorsque les deux parents travaillent, ils ne peuvent prétendre qu’à un seul
+congé de prise en charge de 14 semaines qu’ils peuvent, cas échéant, se
+partager à leur convenance.
+3
+
+4
+
+Le congé peut être pris en une fois ou sous forme de journées.
+
+5
+
+La cheffe ou le chef de service est informé-e sans délai des modalités selon
+lesquelles le congé est pris et de tout changement. Le service des ressources
+humaines reçoit communication des données y relatives.
 Congé d'adoption
 
-Art. 3325) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+Art. 3326) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 jours fériés qui y sont liés, débute dès la prise en charge effective de l'enfant.
 2
 
@@ -638,24 +684,12 @@ Communication
 Art. 34 Le service des ressources humaines reçoit communication des congés
 accordés.
 
-21)
-
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
-décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2021
-22) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-23) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-24) RS 834.1
-25) Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-
-8
-
-152.511
 CHAPITRE 8
 Autres dispositions
 Logement de
 fonction
 
-Art. 3526) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
+Art. 3527) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
 lors de la nomination ou de l'engagement, par le Département de l’économie, de
 la sécurité et de la culture.
@@ -675,7 +709,7 @@ Assistance
 juridique et
 psychologique
 
-Art. 35a27) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
+Art. 35a28) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
 infraction ou qu'il est lui-même ou qu’elle est elle-même l'objet d'une plainte, en
 raison d’un acte grave et significatif survenu dans l’exercice de ses fonctions, ilelle peut se voir octroyer, sur requête et au vu des circonstances, la prise en
 charge d’une assistance psychologique et juridique.
@@ -685,6 +719,20 @@ directives y relatives et de statuer sur la prise en charge de l'assistance.
 
 Réglementation
 
+26)
+
+Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
+28) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
+27)
+
+9
+
+152.511
 Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
 ressources humaines tout renseignement sur les dispositions légales ou
 réglementaires applicables à leur statut.
@@ -694,7 +742,7 @@ Dispositions finales
 Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 199628), est abrogé.
+publique, du 15 janvier 199629), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -706,14 +754,8 @@ Art. 38 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-26)
+29)
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
-27) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
-28) FO 1996 N° 5
+10
 
-9
+FO 1996 N° 5
