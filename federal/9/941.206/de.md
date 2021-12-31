@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/876"
 title: "Verordnung vom 7. Dezember 2012 über die Zuständigkeiten im Messwesen (ZMessV)"
 short: "ZMessV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/876/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2012-876-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/876/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-876-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Zuständigkeiten im Messwesen
 
 (ZMessV)
 
-vom 7. Dezember 2012 (Stand am 1. Januar 2013)
+vom 7. Dezember 2012 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 16 Absatz 2 und 18 Absatz 2 des Messgesetzes<br>vom 17. Juni 2011[^1] (Messgesetz, MessG),
+gestützt auf die Artikel 16 Absatz 2 und 18 Absatz 2 des Messgesetzes <br>vom 17. Juni 2011[^1] (Messgesetz, MessG),
 
 verordnet:
 
@@ -123,7 +123,7 @@ Jede kantonale Aufsichtsbehörde erstattet dem METAS jährlich Bericht über die
 
 <sup>2</sup> Das METAS erfüllt die Aufgaben nach Artikel 34 Absätze 2–5 MeAV[^9].
 
-###### Art. 12 Inverkehrbringen und Erhaltung der Messbeständigkeit<br>von Messmitteln
+###### Art. 12 Inverkehrbringen und Erhaltung der Messbeständigkeit von Messmitteln
 
 <sup>1</sup>
 
@@ -167,7 +167,7 @@ Es übt die Aufsicht insbesondere aus, indem es:
 - e. die Richtigkeit der Eichungen der Eichstellen überwacht, indem es stichprobenweise Messmittel kontrolliert;
 - f. die Berichterstattung der Kantone und der Eichstellen prüft.
 
-###### Art. 15 Programm mit Schwerpunkten der nachträglichen Kontrolle<br>und der Aufsicht
+###### Art. 15 Programm mit Schwerpunkten der nachträglichen Kontrolle und der Aufsicht
 
 <sup>1</sup> Das EJPD stellt jährlich ein Programm auf, in dem es Schwerpunkte der nachträglichen Kontrolle und der Aufsicht des METAS festlegt.
 
@@ -181,17 +181,17 @@ Es übt die Aufsicht insbesondere aus, indem es:
 
 ###### Art. 17 Amtshilfe
 
-Das METAS kann von der Zollverwaltung verlangen, dass diese ihm für eine befristete Zeit die Einfuhr bestimmter Messmittel meldet.
+Das METAS kann vom Bundesamt für Zoll und Grenzsicherheit[^12] verlangen, dass dieses ihm für eine befristete Zeit die Einfuhr bestimmter Messmittel meldet.
 
 ###### Art. 18 Internationale Amtshilfe
 
-Das METAS ist in Belangen des Messgesetzes zuständig für die internationale Amtshilfe im Rahmen von Artikel 22 des Bundesgesetzes vom 6. Oktober 1995[^12] über die technischen Handelshemmnisse.
+Das METAS ist in Belangen des Messgesetzes zuständig für die internationale Amtshilfe im Rahmen von Artikel 22 des Bundesgesetzes vom 6. Oktober 1995[^13] über die technischen Handelshemmnisse.
 
 # 4. Abschnitt: Eichstellen
 
 ###### Art. 19 Ermächtigung
 
-<sup>1</sup> Das METAS kann Eichstellen für die Ersteichung, für die Verfahren zur Erhaltung der Messbeständigkeit, für Prüfungen bei beanstandeten Messergebnissen (Art. 17, 24 und 29 MessMV[^13]) und für die Durchführung der nachträglichen Kontrolle (Art. 12 MessG) gewisser Messmittel in seinem Zuständigkeitsbereich ermächtigen.
+<sup>1</sup> Das METAS kann Eichstellen für die Ersteichung, für die Verfahren zur Erhaltung der Messbeständigkeit, für Prüfungen bei beanstandeten Messergebnissen (Art. 17, 24 und 29 MessMV[^14]) und für die Durchführung der nachträglichen Kontrolle (Art. 12 MessG) gewisser Messmittel in seinem Zuständigkeitsbereich ermächtigen.
 
 <sup>2</sup>
 
@@ -241,7 +241,7 @@ Die Ermächtigung legt insbesondere Folgendes fest:
 - i. Anforderungen an die Aufzeichnungen im Zusammenhang mit Eichungen;
 - j. Anforderungen an die Eichzertifikate;
 - k. Erhebung der Eichgebühren und Weiterleitung von Gebührenanteilen an das METAS;
-- l. Identifikation nach Anhang 6 Ziffer 2.3 MessMV[^14];
+- l. Identifikation nach Anhang 6 Ziffer 2.3 MessMV[^15];
 - m. Anforderungen an den Erlass von Verfügungen.
 
 <sup>3</sup> Die Ermächtigung gilt für höchstens fünf Jahre.
@@ -270,7 +270,7 @@ Die Ermächtigung legt insbesondere Folgendes fest:
 
 <sup>2</sup> Sie oder er muss sich schriftlich verpflichten, die Leitung vorschriftsgemäss wahrzunehmen und die Normale und Prüfmittel nicht missbräuchlich zu verwenden.
 
-###### Art. 25 FachlicheAnforderungen an die Leiterin oder den Leiter<br>und an das Personal der Eichstelle
+###### Art. 25 FachlicheAnforderungen an die Leiterin oder den Leiter und an das Personal der Eichstelle
 
 <sup>1</sup> Die Leiterin oder der Leiter und das Personal der Eichstelle müssen entsprechend ihrer Tätigkeit über ausreichende Fachkenntnisse verfügen und die gesetzlichen Grundlagen und technischen Normen kennen.
 
@@ -284,7 +284,7 @@ Die Inhaberin oder der Inhaber, die Leiterin oder der Leiter und das Personal de
 
 ###### Art. 27 Verfahren und Rechtsmittel
 
-<sup>1</sup> Das Verfahren für den Erlass von Verfügungen durch die Eichstellen richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^15].
+<sup>1</sup> Das Verfahren für den Erlass von Verfügungen durch die Eichstellen richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^16].
 
 <sup>2</sup> Das Beschwerdeverfahren gegen Verfügungen richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -296,7 +296,7 @@ Die Leiterin oder der Leiter jeder Eichstelle erstattet dem METAS jährlich Beri
 
 ###### Art. 29
 
-Das METAS trägt die Kosten für die ordentliche Betreuung der Eichämter, soweit sie nicht im Rahmen der Gebühren nach der EichGebV[^16] den Kunden der Eichämter weiterverrechnet werden.
+Das METAS trägt die Kosten für die ordentliche Betreuung der Eichämter, soweit sie nicht im Rahmen der Gebühren nach der EichGebV[^17] den Kunden der Eichämter weiterverrechnet werden.
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -304,8 +304,8 @@ Das METAS trägt die Kosten für die ordentliche Betreuung der Eichämter, sowei
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 15. Februar 2006[^17] über die Aufgaben und Befugnisse der Kantone im Messwesen;
-- 2. Eichstellenverordnung vom 15. Februar 2006[^18].
+- 1. Verordnung vom 15. Februar 2006[^18] über die Aufgaben und Befugnisse der Kantone im Messwesen;
+- 2. Eichstellenverordnung vom 15. Februar 2006[^19].
 
 ###### Art. 31 Übergangsbestimmungen
 
@@ -318,7 +318,7 @@ Nach bisherigem Recht erteilte Ermächtigungen von Eichstellen gelten:
 
 <sup>2</sup> Die Verlängerung von Ermächtigungen über die Gültigkeitsdauer nach Absatz 1 hinaus richtet sich nach Artikel 22 Absatz 4.
 
-<sup>3</sup> Für Eichstellen, die vom Bundesamt für Metrologie befristet bis zum 31. Dezember 2012 im Rahmen von Artikel 14 Absatz 1 der Eichstellenverordnung vom 15. Februar 2006[^19] ermächtigt wurden, verlängert sich die Ermächtigung nicht nach Absatz 1 Buchstabe b.
+<sup>3</sup> Für Eichstellen, die vom Bundesamt für Metrologie befristet bis zum 31. Dezember 2012 im Rahmen von Artikel 14 Absatz 1 der Eichstellenverordnung vom 15. Februar 2006[^20] ermächtigt wurden, verlängert sich die Ermächtigung nicht nach Absatz 1 Buchstabe b.
 
 ###### Art. 32 Inkrafttreten
 
@@ -335,11 +335,12 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 [^9]: SR 941.204
 [^10]: SR 941.210
 [^11]: SR 941.210
-[^12]: SR 946.51
-[^13]: SR 941.210
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^13]: SR 946.51
 [^14]: SR 941.210
-[^15]: SR 172.021
-[^16]: SR 941.298.1
-[^17]: [AS 2006 1637]
-[^18]: [AS 2006 1643 4705 Ziff. II 107]
-[^19]: [AS 2006 1643 4705 Ziff. II 107]
+[^15]: SR 941.210
+[^16]: SR 172.021
+[^17]: SR 941.298.1
+[^18]: [AS 2006 1637]
+[^19]: [AS 2006 1643, 4705 Ziff. II 107]
+[^20]: [AS 2006 1643, 4705 Ziff. II 107]
