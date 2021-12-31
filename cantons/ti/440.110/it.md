@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "440.110"
 title: "Regolamento della legge sul sostegno alla cultura"
 lang: "it"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190984/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211305/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23404"
 format: "pdf"
 ---
@@ -320,14 +320,16 @@ b) al capodivisione/caposezione e al capoufficio per importi superiori a fr. 10�
 c) al direttore del Dipartimento e al capoufficio per importi superiori a fr. 30’000.– e fino a fr.
 100’000.–;
 d) al Consiglio di Stato per importi superiori a fr. 100’000.–.
-2La decisione non è impugnabile. Su istanza motivata ed in presenza di elementi nuovi può venire
-fatta richiesta di riesame all’autorità che l’ha emanata.
+
 1
 
 Lett. introdotta dal R 26.4.2017; in vigore dal 28.4.2017 - BU 2017, 124.
 5
 
 440.110
+2Contro le decisioni in materia di contributo è data facoltà di reclamo all’autorità che ha emanato la
+decisione entro 15 giorni dall’intimazione. Contro la decisione su reclamo delle autorità subordinate
+è dato ricorso al Consiglio di Stato.2
 
 Obbligo di informare e di collaborare
 1I beneficiari di decisioni di accreditamento e di contributo sono tenuti ad esplicitare
@@ -356,7 +358,7 @@ individuali, oltre ad attività di musica d’insieme e lezioni collettive di te
 il volume minimo di attività annuale deve corrispondere almeno a 51 ore effettive di lezioni
 corali;
 e) erogano salari per i docenti non inferiori alla retribuzione oraria prevista per i docenti supplenti
-di scuola elementare, tenuto conto di un impegno settimanale pari a 28 ore-lezione;2
+di scuola elementare, tenuto conto di un impegno settimanale pari a 28 ore-lezione;3
 f) prevedono per un’ora di lezione (60 minuti) una tariffa a carico degli utenti non superiore al
 150% della retribuzione lorda oraria dei docenti;
 g) hanno un dispositivo di conduzione didattica e amministrativa professionale.
@@ -381,25 +383,24 @@ Contributo per gli allievi delle scuole riconosciute
 1Il contributo per gli allievi delle scuole riconosciute è erogato dal Fondo Swisslos.
 Art. 27
 2Esso è erogato a favore dei Comuni ed è pari a un terzo del contributo comunale agli allievi di età
-inferiore a 20 anni.3
-3I Comuni forniscono annualmente alla DCSU tutti i dati richiesti necessari al calcolo dei contributi.
-Sostegno all’insegnamento impartito dalle bande musicali
-
+inferiore a 20 anni.4
+Cpv. modificato dal R 7.12.2021; in vigore dal 1.1.2022 - BU 2021, 365.
+Lett. modificata dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 279.
+4 Cpv. modificato dal R 9.11.2016; in vigore dal 1.12.2016 - BU 2016, 468.
 2
 3
 
 6
 
-Lett. modificata dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 279.
-Cpv. modificato dal R 9.11.2016; in vigore dal 1.12.2016 - BU 2016, 468.
-
 440.110
+3I Comuni forniscono annualmente alla DCSU tutti i dati richiesti necessari al calcolo dei contributi.
+
+Sostegno all’insegnamento impartito dalle bande musicali
 1Il Fondo Swisslos eroga a favore della Federazione bandistica ticinese un contributo
 Art. 28
 forfetario annuale per la promozione dell’insegnamento musicale.
 2Il contributo deve essere utilizzato a favore dell’insegnamento musicale presso tutte le bande
 affiliate alla federazione secondo un regolamento interno approvato dal Dipartimento.
-
 Obbligo di informare e di collaborare
 Art. 29
 Le scuole di musica, i Comuni e la Federazione bandistica ticinese sono tenuti a
