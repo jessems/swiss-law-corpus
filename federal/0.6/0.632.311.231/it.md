@@ -4,8 +4,8 @@ sr: "0.632.311.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/685"
 title: "Accordo di libero scambio del 17 dicembre 2009 tra gli Stati dell'AELS e la Repubblica di Albania (con all. e prot.)"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20170601/it/xml/fedlex-data-admin-ch-eli-cc-2010-685-20170601-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-685-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo di libero scambio <br>tra gli Stati dell’AELS e la Repubblica di Albania
 
-Concluso a Ginevra il 17 dicembre 2009
+Concluso a Ginevra il 17 dicembre 2009<br>Approvato dall’Assemblea federale il 15 marzo 2010[^1]<br>Strumento di ratifica depositato dalla Svizzera il 15 aprile 2010<br>Entrato in vigore per la Svizzera il 1° novembre 2010
 
-Approvato dall’Assemblea federale il 15 marzo 2010[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 15 aprile 2010
-
-Entrato in vigore per la Svizzera il 1° novembre 2010
-
-(Stato 1° giugno 2017)
+(Stato 1° gennaio 2022)
 
 *Preambolo*[^2]
 
@@ -670,6 +664,12 @@ Lista degli allegati
 |  | Appendix 4A to Protocol B – Text of the invoice declaration |
 |  | Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED |
 |  | Appendix 5 to Protocol B – List of countries or territories participating in the Euro-Mediterranean Partnership based on the Barcelona Declaration |
+
+***Joint Committee Decisions***
+
+Decision No 1/2013 Rules of Procedure
+
+Decision No 1/2021 Amending Protocol B
 
 Campo d’applicazione il 4 ottobre 2011
 

@@ -4,8 +4,8 @@ sr: "0.632.311.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/685"
 title: "Freihandelsabkommen vom 17. Dezember 2009 zwischen den EFTA-Staaten und der Republik Albanien (mit Anhängen und Prot.)"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20170601/de/xml/fedlex-data-admin-ch-eli-cc-2010-685-20170601-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-685-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. April 2010
 
 In Kraft getreten für die Schweiz am 1. November 2010
 
-(Stand am 1. Juni 2017)
+(Stand am 1. Januar 2022)
 
 *Präambel*<sup>[^2]</sup>
 
@@ -680,6 +680,10 @@ Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED
 
 Appendix 5 to Protocol B – List of countries or territories participating in the Euro-Mediterranean Partnership based on the Barcelona Declaration
 
+- **Joint Committee Decisions**
+- *No 1-13* Rules of Procedure
+- *No 1-21* Amending Protocol B (Concept of «originating products» and methods of administrative cooperation)
+
 Geltungsbereich am 4. Oktober 2011
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
@@ -728,4 +732,4 @@ Geltungsbereich am 4. Oktober 2011
 [^36]: Für den Zweck dieses Kapitels werden die Begriffe «Vertragspartei» und «Streitpartei» unabhängig davon verwendet, ob zwei oder mehr Vertragsparteien an einer Streitigkeit beteiligt sind.
 [^37]: SR 0.193.212
 [^38]: Ursprünglich 8. Kapitel mit Art. 35-43
-[^39]: Diese Dokumente werden weder in der AS noch der SR veröffentlicht. Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter: www.efta.int/free-trade/free-trade-agreements/albania/
+[^39]: Diese Dokumente werden weder in der AS noch der SR veröffentlicht (AS 2021 873). Sie sind nur in englischer Originalsprache beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden und ist auf der Internetseite des EFTA-Sekretariates verfügbar: www.efta.int > Global Trade relations > Free Trade Agreements > Albania
