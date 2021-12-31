@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.11"
 title: "Tierschutzreglement"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.11/versions/5978/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.11/versions/7035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6520"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la protection des animaux
 
 (RCPA)
 
-du 03.12.2012 (version entrée en vigueur le 01.04.2019)
+du 03.12.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -93,7 +93,7 @@ Arrête:
 
 - a) les communes;
 - b) les préfets;
-- c) le Service de l'agriculture;
+- c) Grangeneuve;
 - d) le Service des forêts et de la nature pour l'intervention des gardes-faune;
 - e) le pharmacien ou la pharmacienne cantonal-e;
 - f) le Musée d'histoire naturelle.
@@ -311,12 +311,14 @@ Arrête:
 | 02.04.2019 | Art. 7 al. 1, d) | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 15 al. 4 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 16 al. 1, c) | modifié | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 7 al. 1, c) | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 7 al. 1, c) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 7 al. 1, d) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 15 al. 4 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 16 al. 1, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |

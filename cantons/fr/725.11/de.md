@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.11"
 title: "Tierschutzreglement"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.11/versions/5978/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.11/versions/7035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6520"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Tierschutzreglement
 
 (kTSchR)
 
-vom 03.12.2012 (Fassung in Kraft getreten am 01.04.2019)
+vom 03.12.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -93,7 +93,7 @@ beschliesst:
 
 - a) die Gemeinden;
 - b) die Oberamtspersonen;
-- c) das Amt für Landwirtschaft;
+- c) Grangeneuve;
 - d) das Amt für Wald und Natur, für Einsätze der Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher;
 - e) die Kantonsapothekerin oder den Kantonsapotheker;
 - f) das Naturhistorische Museum.
@@ -311,12 +311,14 @@ beschliesst:
 | 02.04.2019 | Art. 7 Abs. 1, d) | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 15 Abs. 4 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 16 Abs. 1, c) | geändert | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 7 Abs. 1, c) | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 7 Abs. 1, c) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 7 Abs. 1, d) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 15 Abs. 4 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 16 Abs. 1, c) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
