@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Abkommen vom 30. Oktober 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die gegenseitige Anerkennung von Fähigkeitszeugnissen und Berufsattesten der beruflichen Grundbildung (mit Anhang)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 30. Oktober 2014
 
 In Kraft getreten durch Notenaustausch am 1. Januar 2015
 
-(Stand am 1. Januar 2021)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein
 
@@ -275,8 +275,12 @@ Anhang
 | 94303 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ |  |
 | 94304 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Behindertenbetreuung |
 | 94305 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Betagtenbetreuung |
-| 94307 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Generalistische Ausbildung |
 | 94306 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Kinderbetreuung |
+| 94307 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Generalistische Ausbildung |
+| 94308 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ |  |
+| 94309 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Kinder |
+| 94310 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Menschen mit Behinderung |
+| 94311 | Fachmann Betreuung EFZ / <br>Fachmann Betreuung FZ | Fachfrau Betreuung EFZ / <br>Fachfrau Betreuung FZ | Menschen <br>im Alter |
 | 95004 | Fachmann Betriebsunterhalt EFZ / <br>Fachmann Betriebsunterhalt FZ | Fachfrau Betriebsunterhalt EFZ / <br>Fachfrau Betriebsunterhalt FZ |  |
 | 80200 | Fachmann Betriebsunterhalt EFZ / Fachmann Betriebsunterhalt FZ | Fachfrau Betriebsunterhalt EFZ / Fachfrau Betriebsunterhalt FZ |  |
 | 85701 | Fachmann Bewegungs- und Gesundheitsförderung EFZ / <br>Fachmann Bewegungs- und Gesundheitsförderung FZ | Fachfrau Bewegungs- und <br>Gesundheitsförderung EFZ / <br>Fachfrau Bewegungs- und <br>Gesundheitsförderung FZ |  |
@@ -313,6 +317,10 @@ Anhang
 | 17014 | Gärtner EFZ / Gärtner FZ | Gärtnerin EFZ / Gärtnerin FZ | Stauden |
 | 17015 | Gärtner EFZ / Gärtner FZ | Gärtnerin EFZ / Gärtnerin FZ | Zierpflanzen |
 | 17000 | Gärtner EFZ / Gärtner FZ | Gärtnerin EFZ / Gärtnerin FZ |  |
+| 88607 | Gebäudeinformatiker EFZ / <br>Gebäudeinformatiker FZ | Gebäudeinformatikerin EFZ / <br>Gebäudeinformatikerin FZ |  |
+| 88608 | Gebäudeinformatiker EFZ / <br>Gebäudeinformatiker FZ | Gebäudeinformatikerin EFZ / <br>Gebäudeinformatikerin FZ | Planung |
+| 88609 | Gebäudeinformatiker EFZ / <br>Gebäudeinformatiker FZ | Gebäudeinformatikerin EFZ / <br>Gebäudeinformatikerin FZ | Gebäudeautomation |
+| 88610 | Gebäudeinformatiker EFZ / <br>Gebäudeinformatiker FZ | Gebäudeinformatikerin EFZ / <br>Gebäudeinformatikerin FZ | Kommunikation und Multimedia |
 | 80103 | Gebäudereiniger EBA / <br>Gebäudereiniger BA | Gebäudereinigerin EBA / <br>Gebäudereinigerin BA |  |
 | 80102 | Gebäudereiniger EFZ / <br>Gebäudereiniger FZ | Gebäudereinigerin EFZ / <br>Gebäudereinigerin FZ |  |
 | 64616 | Gebäudetechnikplaner <br>Heizung EFZ / Gebäudetechnikplaner Heizung FZ | Gebäudetechnikplanerin <br>Heizung EFZ / Gebäudetechnikplanerin Heizung FZ |  |
@@ -361,6 +369,9 @@ Anhang
 | 88602 | Informatiker EFZ / <br>Informatiker FZ | Informatikerin EFZ / <br>Informatikerin FZ | Betriebsinformatik |
 | 47115 | Informatiker EFZ / <br>Informatiker FZ | Informatikerin EFZ / <br>Informatikerin FZ | Systemtechnik |
 | 88603 | Informatiker EFZ / <br>Informatiker FZ | Informatikerin EFZ / <br>Informatikerin FZ | Systemtechnik |
+| 88611 | Informatiker EFZ / <br>Informatiker FZ | Informatikerin EFZ / <br>Informatikerin FZ |  |
+| 88612 | Informatiker EFZ / <br>Informatiker FZ | Informatikerin EFZ / <br>Informatikerin FZ | Plattformentwicklung |
+| 88613 | Informatiker EFZ / <br>Informatiker FZ | Informatikerin EFZ / <br>Informatikerin FZ | Applikationsentwicklung |
 | 47116 | Informatikpraktiker EBA / <br>Informatikpraktiker BA | Informatikpraktikerin EBA / <br>Informatikpraktikerin BA |  |
 | 47117 | Interactive Media Designer EFZ / Interactive Media Designer FZ | Interactive Media Designer EFZ / Interactive Media Designer FZ |  |
 | 80003 | Kaminfeger EFZ / <br>Kaminfeger FZ | Kaminfegerin EFZ / <br>Kaminfegerin FZ |  |
@@ -484,6 +495,7 @@ Anhang
 | 51104 | Plattenlegerpraktiker EBA / <br>Plattenlegerpraktiker BA | Plattenlegerpraktikerin EBA / <br>Plattenlegerpraktikerin BA |  |
 | 82116 | Podologe EFZ / Podologe FZ | Podologin EFZ / Podologin FZ |  |
 | 82117 | Podologe EFZ / Podologe FZ | Podologin EFZ / Podologin FZ |  |
+| 82118 | Podologe EFZ / Podologe FZ | Podologin EFZ / Podologin FZ |  |
 | 51908 | Polybauer EFZ / Polybauer FZ | Polybauerin EFZ / Polybauerin FZ | Abdichten |
 | 51909 | Polybauer EFZ / Polybauer FZ | Polybauerin EFZ / Polybauerin FZ | Dachdecken |
 | 51910 | Polybauer EFZ / Polybauer FZ | Polybauerin EFZ / Polybauerin FZ | Fassadenbau |
