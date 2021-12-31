@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.16"
 title: "Verordnung über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209010/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/252600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1879"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Verordnung
 über die Organisation und Durchführung der
 Qualifikationsverfahren der beruflichen Grundbildung
 (Prüfungsverordnung)
-Vom 17. März 2009 (Stand 1. Oktober 2021)
-
+Vom 17. März 2009 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni
@@ -48,9 +47,9 @@ vom 19. November 20033) über die Berufsbildung (BBV).
 § 3
 Zuständigkeit
 1
-Dem Amt für Berufsbildung und Berufsberatung (AfBB) obliegt die Prüfungsleitung.
+Der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) obliegt die Prüfungsleitung. *
 2
-Es ist verantwortlich für die Durchführung der Qualifikationsverfahren.
+Sie ist verantwortlich für die Durchführung der Qualifikationsverfahren. *
 1) SGS 100
 2) SGS 640
 3) SR 412.101
@@ -63,35 +62,31 @@ GS 36.1015
 
 681.16
 
-3
-
-Das AfBB hat insbesondere folgende Aufgaben:
-a.
-Es erstellt das Prüfungsprogramm und bringt dieses der Kommission für
+Die Hauptabteilung Berufsbildung der Dienststelle BMH hat insbesondere folgende Aufgaben: *
+a. * Sie erstellt das Prüfungsprogramm und bringt dieses der Kommission für
 Qualifikationsverfahren der beruflichen Grundbildung (Prüfungskommission) zur Kenntnis.
-b. * Es bietet die Kandidatinnen und Kandidaten auf und ist besorgt für die
+*
+b.
+Sie bietet die Kandidatinnen und Kandidaten auf und ist besorgt für die
 Durchführung korrekter Qualifikationsverfahren gemäss den Vorschriften
-des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) und
-den Beschlüssen der kantonalen Prüfungskommission.
-c.
-Es delegiert Qualifikationsverfahren in zahlenmässig schwach vertretenen Berufen an andere Kantone oder führt nach Absprache mit anderen
+des Bundesamts für Berufsbildung und Technologie (BBT) und den Beschlüssen der kantonalen Prüfungskommission.
+c. * Sie delegiert Qualifikationsverfahren in zahlenmässig schwach vertretenen Berufen an andere Kantone oder führt nach Absprache mit anderen
 Kantonen regionale Qualifikationsverfahren durch.
+*
 d.
-Es entscheidet über die Zulassung zu Qualifikationsverfahren.
-e.
-Es stellt nach den Bestimmungen der betreffenden Verordnung über die
-berufliche Grundbildung oder des entsprechenden eidg. Qualifikationsoder Kompetenzenprofils fest, ob das Qualifikationsverfahren als bestanden oder als nicht bestanden gilt und stellt eidg. Fähigkeitszeugnisse,
-eidg. Berufsatteste und Notenausweise aus.
-f.
-Es stellt auf Begehren und gegen Gebühr Duplikate von Fähigkeitszeugnissen, Berufsattesten und Notenausweisen aus.
-g.
-Es berät diejenigen, welche das Qualifikationsverfahren nicht bestanden
+Sie entscheidet über die Zulassung zu Qualifikationsverfahren.
+e. * Sie stellt nach den Bestimmungen der betreffenden Verordnung über die
+berufliche Grundbildung oder des entsprechenden eidgenössischen Qualifikations- oder Kompetenzenprofils fest, ob das Qualifikationsverfahren
+als bestanden oder als nicht bestanden gilt, und stellt eidgenössische Fähigkeitszeugnisse, eidgenössische Berufsatteste und Notenausweise
+aus.
+f. * Sie stellt auf Begehren und gegen Gebühr Duplikate von Fähigkeitszeugnissen, Berufsattesten und Notenausweisen aus.
+g. * Sie berät diejenigen, welche das Qualifikationsverfahren nicht bestanden
 haben, und trifft im Sinne der Lehraufsicht die geeigneten Massnahmen.
-h.
-Es stellt die Koordination mit den Berufsmaturitätsprüfungen, die von
-Ende Mai bis Anfang Juni stattfinden, sicher.
+h. * Sie stellt die Koordination mit den Berufsmaturitätsprüfungen, die von Ende Mai bis Anfang Juni stattfinden, sicher.
 4
 Für die Organisation und Durchführung der Abschlussprüfungen in der allgemeinen schulischen Bildung (Allgemeinbildung) sind die Rektorate der Berufsfachschulen in Absprache mit der zuständigen Chefexpertin oder dem Chefexperten verantwortlich.
+3
+
 § 4
 Termine für die Qualifikationsverfahren
 1
@@ -114,8 +109,8 @@ GS 36.1015
 Expertinnen und Experten
 1
 Die Prüfungskommission wählt die Expertinnen und Experten auf Vorschlag
-der Organisationen der Arbeitswelt, des AfBB oder der Chefexpertinnen und
-Chefexperten.
+der Organisationen der Arbeitswelt, der Hauptabteilung Berufsbildung der
+Dienststelle BMH oder der Chefexpertinnen und Chefexperten. *
 2
 Als Expertinnen und Experten für die Fachprüfungen sind wählbar:
 a.
@@ -130,8 +125,8 @@ BBV wählbar, die an einer anerkannten Berufsfachschule unterrichten.
 Bei Vorliegen gleichwertiger Qualifikationen kann die Prüfungskommission in
 Ausnahmefällen von den Voraussetzungen gemäss den Abs. 2 und 3 absehen.
 5
-Expertinnen oder Experten können vom AfBB zum Besuch von Kursen des
-Bundes verpflichtet werden.
+Expertinnen oder Experten können von der Hauptabteilung Berufsbildung der
+Dienststelle BMH zum Besuch von Kursen des Bundes verpflichtet werden. *
 § 6
 Amtsdauer
 1
@@ -171,14 +166,17 @@ Die Berufsbildungsverantwortlichen haben ihre Lernenden bis spätestens
 2
 Gesuche um Verschiebung des Qualifikationsverfahrens, um Ablegung in einem andern Kanton oder um Nachteilsausgleich wegen einer Behinderung
 sind mit der Anmeldung schriftlich und begründet bis spätestens 31. August
-des Prüfungsvorjahres an das AfBB zu richten. *
+des Prüfungsvorjahres an die Hauptabteilung Berufsbildung der Dienststelle
+BMH zu richten. *
 3
-Kandidatinnen oder Kandidaten nach Art. 31 und Art. 32 BBV und Repetierende ohne Lehrvertrag melden sich selber bis spätestens 31. August des Prüfungsvorjahres beim AfBB zum Qualifikationsverfahren an. *
+Kandidatinnen oder Kandidaten nach Art. 31 und Art. 32 BBV und Repetierende ohne Lehrvertrag melden sich selber bis spätestens 31. August des Prüfungsvorjahres bei der Hauptabteilung Berufsbildung der Dienststelle BMH
+an. *
 § 10
 Aufgebot zum Qualifikationsverfahren
 1
-Das AfBB stellt den Kandidatinnen und Kandidaten, den Berufsbildungsverantwortlichen, den Mitgliedern der Prüfungskommission, den Berufsfachschulen und den Expertinnen und Experten bis Ende März das Prüfungsprogramm
-zu. Dieses gilt als Aufgebot für die Fachprüfungen.
+Die Hauptabteilung Berufsbildung der Dienststelle BMH stellt den Kandidatinnen und Kandidaten, den Berufsbildungsverantwortlichen, den Mitgliedern der
+Prüfungskommission, den Berufsfachschulen und den Expertinnen und Experten bis Ende März das Prüfungsprogramm zu. Dieses gilt als Aufgebot für die
+Fachprüfungen. *
 2
 Die Kandidatin oder der Kandidat hat den Zeitpunkt des Qualifikationsverfahrens und alle im Programm enthaltenen Weisungen, insbesondere über Material und Werkzeuge, zu befolgen.
 3
@@ -194,13 +192,7 @@ Prüfungsorte
 1
 Das Qualifikationsverfahren findet im Betrieb der Berufsbildungsverantwortlichen, in einer anderen geeigneten Lokalität oder an einer Berufsfachschule
 statt.
-§ 12
-Kosten für Prüfungsmaterial und Infrastruktur *
-1
-Die Berufsbildungsverantwortlichen stellen ihren Lernenden für innerbetriebliche Qualifikationsverfahren (IPA) das für die Herstellung der Prüfungsarbeiten
-notwendige Material sowie die erforderlichen Werkzeuge unentgeltlich zur Verfügung. *
-2
-…*
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1015
@@ -209,15 +201,20 @@ GS 36.1015
 
 681.16
 
+§ 12
+Kosten für Prüfungsmaterial und Infrastruktur *
+1
+Die Berufsbildungsverantwortlichen stellen ihren Lernenden für innerbetriebliche Qualifikationsverfahren (IPA) das für die Herstellung der Prüfungsarbeiten
+notwendige Material sowie die erforderlichen Werkzeuge unentgeltlich zur Verfügung. *
+2
+…*
 2bis
-
 Der Kanton verzichtet auf die Weiterverrechnung der Kosten für Infrastruktur und Material von zentral durchgeführten Qualifikationsverfahren an Baselbieter Berufsbildungsverantwortliche und Repetierende ohne Lehrvertrag. *
 2ter
 Kostensteigerungen für zentral durchgeführte Qualifikationsverfahren von
 mehr als 5 % im Vergleich zum Durchschnitt der 3 Vorjahre sowie alle nicht
 jährlich anfallenden Kosten für Anschaffungen sind von der Chefexpertin oder
-dem Chefexperten des jeweiligen Berufs vorab dem AfBB zur Genehmigung zu
-unterbreiten. *
+dem Chefexperten des jeweiligen Berufs vorab der Hauptabteilung Berufsbildung der Dienststelle BMH zur Genehmigung zu unterbreiten. *
 2quater
 Nur die gemäss Abs. 2ter genehmigten Kostensteigerungen unterliegen
 dem Weiterverrechnungsverzicht gemäss Abs. 2bis. *
@@ -228,8 +225,7 @@ Zutritt zu den Qualifikationsverfahren
 1
 Die Qualifikationsverfahren sind nicht öffentlich.
 2
-Zutritt haben die Expertinnen und Experten, die Mitglieder der Prüfungskommission, die zuständigen Bundesbehörden, die Lehraufsicht des AfBB und die
-Schulleitungen der Berufsfachschulen. *
+Zutritt haben die Expertinnen und Experten, die Mitglieder der Prüfungskommission, die zuständigen Bundesbehörden, die Lehraufsicht der Hauptabteilung Berufsbildung der Dienststelle BMH und die Schulleitungen der Berufsfachschulen. *
 3
 Die Prüfungsleitung kann weiteren interessierten Personen auf Gesuch hin
 den Zutritt zu den Qualifikationsverfahren bewilligen. *
@@ -242,20 +238,13 @@ haben dies unverzüglich der Prüfungsleitung zu melden und zu belegen.
 Tritt eine Kandidatin oder ein Kandidat ohne entschuldbare Gründe zum Qualifikationsverfahren nicht an, gilt das ganze Qualifikationsverfahren als absolviert und nicht bestanden.
 3
 Kandidatinnen und Kandidaten, die unentschuldigt dem Qualifikationsverfahren fernbleiben, haben gemäss Art. 41 Abs. 2 des Bundesgesetzes über die
-Berufsbildung vom 13. Dezember 20021) (BBG) für die verursachten Kosten
-aufzukommen.
+Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 20024) für die
+verursachten Kosten aufzukommen. *
 4
 Repetentinnen und Repetenten sowie Kandidatinnen und Kandidaten nach
 Art. 31 und Art. 32 BBV, die sich nach Erhalt des Prüfungsprogramms wieder
 abmelden, haben für die verursachten Kosten aufzukommen.
-§ 15
-
-Abbruch des Qualifikationsverfahrens oder Unregelmässigkeiten während des Qualifikationsverfahrens
-1
-Tritt eine Kandidatin oder ein Kandidat ohne entschuldbare Gründe während
-des Qualifikationsverfahrens zurück, gilt das ganze Qualifikationsverfahren als
-absolviert und nicht bestanden.
-1) SR 412.10
+4) SR 412.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -265,8 +254,14 @@ GS 36.1015
 
 681.16
 
-2
+§ 15
 
+Abbruch des Qualifikationsverfahrens oder Unregelmässigkeiten während des Qualifikationsverfahrens
+1
+Tritt eine Kandidatin oder ein Kandidat ohne entschuldbare Gründe während
+des Qualifikationsverfahrens zurück, gilt das ganze Qualifikationsverfahren als
+absolviert und nicht bestanden.
+2
 Bei Unregelmässigkeiten während des Qualifikationsverfahrens oder bei Verwendung von unerlaubten Hilfsmitteln entscheidet die Prüfungsleitung über
 den Abbruch des Verfahrens.
 3
@@ -278,8 +273,8 @@ Die entstandenen Kosten gehen zulasten der Kandidatin oder des Kandidaten gemäs
 § 16
 Eröffnung des Prüfungsergebnisses
 1
-Das AfBB stellt den Kandidatinnen oder Kandidaten das Fähigkeitszeugnis
-oder das Berufsattest sowie die Notenausweise nach Auswertung der Prüfungsergebnisse spätestens auf Lehrende zu.
+Die Hauptabteilung Berufsbildung der Dienststelle BMH stellt den Kandidatinnen oder Kandidaten das Fähigkeitszeugnis oder das Berufsattest sowie die
+Notenausweise nach Auswertung der Prüfungsergebnisse spätestens auf Lehrende zu. *
 2
 Den betrieblichen Berufsbildungsverantwortlichen wird eine Kopie des Notenausweises zugestellt.
 3
@@ -296,11 +291,11 @@ Beschwerdeverfahrens aufzubewahren.
 § 17
 Aushändigung der Prüfungsarbeiten
 1
-Das AfBB entscheidet über die Freigabe und Aushändigung der Prüfungsarbeiten in Absprache mit den Chefexpertinnen oder Chefexperten. *
+Die Hauptabteilung Berufsbildung der Dienststelle BMH entscheidet über die
+Freigabe und Aushändigung der Prüfungsarbeiten in Absprache mit den Chefexpertinnen oder Chefexperten. *
 2
 Prüfungsstücke, bei welchen Infrastruktur und Material vom Kanton BaselLandschaft finanziert wurden, bleiben in dessen Eigentum. Prüfungsstücke und
 Produkte, die im Rahmen der individuellen Prüfungsarbeit (IPA) erstellt wurden, sind Eigentum des Ausbildungsbetriebs. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1015
@@ -330,14 +325,14 @@ Der Entscheid der Prüfungskommission ist mit eingeschriebenem Brief zu eröffne
 § 19
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 30. Januar 2001 1) über die Organisation und Durchführung der gewerblich industriellen Lehrabschluss- und Zwischenprüfungen und
+Die Verordnung vom 30. Januar 20015) über die Organisation und Durchführung der gewerblich industriellen Lehrabschluss- und Zwischenprüfungen und
 über den Abschluss der Anlehren (Prüfungsverordnung) wird aufgehoben.
 § 20
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2009 in Kraft.
 
-1) GS 34.30
+5) GS 34.30
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -347,8 +342,8 @@ GS 36.1015
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -462,7 +457,7 @@ GS 2021.085
 
 01.10.2021
 
-§ 3 Abs. 3, lit. b.
+§ 3 Abs. 3, Bst. b.
 
 geändert
 
@@ -482,7 +477,7 @@ GS 2021.085
 
 01.10.2021
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -492,7 +487,7 @@ GS 2021.085
 
 01.10.2021
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -568,6 +563,176 @@ geändert
 
 GS 2021.085
 
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3, Bst. a.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3, Bst. b.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3, Bst. c.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3, Bst. d.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3, Bst. e.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3, Bst. f.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3, Bst. g.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 3, Bst. h.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 5 Abs. 5
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 9 Abs. 3
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 12 Abs. 2ter
+
+geändert
+
+GS 2021.118
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1015
@@ -575,11 +740,68 @@ GS 36.1015
 681.16
 
 9
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+14.12.2021
+
+01.01.2022
+
+§ 13 Abs. 2
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 14 Abs. 3
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2021.118
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1015
+
+681.16
+
+10
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -607,7 +829,47 @@ geändert
 
 GS 2021.085
 
-§ 3 Abs. 3, lit. b.
+§ 3 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 2
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3, Bst. a.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3, Bst. b.
 
 28.09.2021
 
@@ -616,6 +878,96 @@ GS 2021.085
 geändert
 
 GS 2021.085
+
+§ 3 Abs. 3, Bst. b.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3, Bst. c.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3, Bst. d.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3, Bst. e.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3, Bst. f.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3, Bst. g.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 3, Bst. h.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 5 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 5 Abs. 5
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 7 Abs. 1
 
@@ -627,7 +979,7 @@ geändert
 
 GS 2021.085
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 28.09.2021
 
@@ -637,7 +989,7 @@ eingefügt
 
 GS 2021.085
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 28.09.2021
 
@@ -677,6 +1029,16 @@ geändert
 
 GS 2021.085
 
+§ 9 Abs. 2
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 9 Abs. 3
 
 28.09.2021
@@ -686,6 +1048,26 @@ GS 2021.085
 geändert
 
 GS 2021.085
+
+§ 9 Abs. 3
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 10 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 12
 
@@ -737,6 +1119,16 @@ eingefügt
 
 GS 2015.042
 
+§ 12 Abs. 2ter
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 12 Abs. 2quater
 
 30.06.2015
@@ -767,7 +1159,64 @@ geändert
 
 GS 2021.085
 
+§ 13 Abs. 2
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 13 Abs. 3
+
+28.09.2021
+
+01.10.2021
+
+geändert
+
+GS 2021.085
+
+§ 14 Abs. 3
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1015
+
+681.16
+
+11
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 16 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 17 Abs. 1
 
 28.09.2021
 
@@ -779,13 +1228,13 @@ GS 2021.085
 
 § 17 Abs. 1
 
-28.09.2021
+14.12.2021
 
-01.10.2021
+01.01.2022
 
 geändert
 
-GS 2021.085
+GS 2021.118
 
 § 17 Abs. 2
 
