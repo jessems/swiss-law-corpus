@@ -4,8 +4,8 @@ sr: "672.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163"
 title: "Verordnung vom 22. August 1967 über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung <br>über die Anrechnung ausländischer Quellensteuern**<sup>[^1]</sup>**
 
-vom 22. August 1967 (Stand am 1. Januar 2020)
+vom 22. August 1967 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 1 und 2 Absatz 1 Buchstaben e, f und g des Bundesgesetzes vom 22. Juni 1951[^2] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung,[^3]
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^2] über die Durchführung von internationalen Abkommen im Steuerbereich,[^3]
 
 verordnet:
 
@@ -256,22 +256,9 @@ Aufgehoben
 
 Die Revision und Berichtigung von Entscheiden über die Anrechnung ausländischer Quellensteuern richten sich nach den Artikeln 59 und 60 des Verrechnungssteuergesetzes[^46].
 
-# V. Strafbestimmungen
+# V. …
 
 ###### Art. 23[^47]
-
-<sup>1</sup> Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines anderen, eine ungerechtfertigte Anrechnung ausländischer Quellensteuern erwirkt, unterliegt den Strafdrohungen des Artikels 61 des Verrechnungssteuergesetzes[^48].
-
-<sup>2</sup> Wer, ohne dass der Tatbestand von Absatz 1 erfüllt ist,
-
-- a. in einem Antrag auf Anrechnung ausländischer Quellensteuern unwahre Angaben macht, erhebliche Tatsachen verschweigt oder unwahre Belege über erhebliche Tatsachen vorlegt,
-- b.[^49] als Antragstellerin oder Antragsteller unrichtige Auskünfte erteilt,
-- c. Ansprüche geltend macht, die ihm nicht zustehen oder für die er bereits befriedigt worden ist,
-- d. die ordnungsgemässe Durchführung einer Buchführung oder anderen amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
-
-unterliegt den Strafdrohungen des Artikels 62 des Verrechnungssteuergesetzes.
-
-<sup>3</sup> Im Übrigen finden auf die Widerhandlungen die Vorschriften der Artikel 64 und 67 des Verrechnungssteuergesetzes sinngemäss Anwendung.
 
 # VI. Schlussbestimmungen
 
@@ -279,9 +266,9 @@ unterliegt den Strafdrohungen des Artikels 62 des Verrechnungssteuergesetzes.
 
 ###### Art. 24
 
-<sup>1</sup> Das EFD[^50] erlässt die für die Anrechnung ausländischer Quellensteuern erforderlichen Verfahrensvorschriften.
+<sup>1</sup> Das EFD[^48] erlässt die für die Anrechnung ausländischer Quellensteuern erforderlichen Verfahrensvorschriften.
 
-<sup>2</sup> Es genehmigt insbesondere die für natürliche Personen anwendbaren kantonalen Tarife (Art. 9 Abs. 2) und veröffentlicht die Liste der in den Vertragsstaaten erhobenen abkommensmässigen Steuersätze, für welche die Anrechnung ausländischer Quellensteuern beansprucht werden kann.[^51]
+<sup>2</sup> Es genehmigt insbesondere die für natürliche Personen anwendbaren kantonalen Tarife (Art. 9 Abs. 2) und veröffentlicht die Liste der in den Vertragsstaaten erhobenen abkommensmässigen Steuersätze, für welche die Anrechnung ausländischer Quellensteuern beansprucht werden kann.[^49]
 
 ## 2. Inkrafttreten
 
@@ -291,11 +278,11 @@ unterliegt den Strafdrohungen des Artikels 62 des Verrechnungssteuergesetzes.
 
 <sup>2</sup> Sie findet auf Erträge Anwendung, die nach dem 31. Dezember 1966 fällig geworden sind, sofern nicht ein Doppelbesteuerungsabkommen die Entlastung (Art. 1) ausdrücklich für später fällig werdende Erträge vorsieht.
 
-<sup>3</sup> …[^52]
+<sup>3</sup> …[^50]
 
-# Schlussbestimmungen der Änderung vom 7. Dezember 1981[^53]
+# Schlussbestimmungen der Änderung vom 7. Dezember 1981[^51]
 
-# Schlussbestimmungen der Änderung vom 9. März 2001[^54]
+# Schlussbestimmungen der Änderung vom 9. März 2001[^52]
 
 II
 
@@ -307,17 +294,17 @@ III
 
 <sup>2</sup> Sie tritt rückwirkend auf den 1. Januar 2001 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^55]
+# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^53]
 
 Diese Änderung gilt für Erträge, die nach dem 31. Dezember 2008 fällig werden.
 
-# Übergangsbestimmung zur Änderung vom 13. November 2019[^56]
+# Übergangsbestimmung zur Änderung vom 13. November 2019[^54]
 
 Diese Änderung gilt für Erträge, die nach dem 31. Dezember 2019 fällig werden.
 
 [^1]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
 [^2]: SR 672.2
-[^3]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^3]: Fassung gemäss Ziff. II 1 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
 [^4]: Ausdruck gemäss Ziff. I Abs. 2 der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^5]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
 [^6]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
@@ -361,13 +348,11 @@ Diese Änderung gilt für Erträge, die nach dem 31. Dezember 2019 fällig werde
 [^44]: SR 642.11
 [^45]: SR 642.21
 [^46]: SR 642.21
-[^47]: Fassung gemäss Ziff. I des BRB vom 25. Nov. 1974, in Kraft seit 1. Jan. 1975 (AS 1974 1958).
-[^48]: SR 642.21
-[^49]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
-[^50]: Ausdruck gemäss Ziff. I Abs. 4 der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
-[^51]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001 (AS 2001 1060).
-[^52]: Aufgehoben durch Art. 12 der V vom 7. Febr. 1973 zum schweizerisch-deutschen Doppelbesteuerungsabkommen, mit Wirkung seit 1. März 1973 (AS 1973 296).
-[^53]: AS 1981 1996. Aufgehoben durch Ziff. IV 16 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^54]: AS 2001 1060
-[^55]: AS 2008 5073
-[^56]: AS 2019 3873
+[^47]: Aufgehoben durch Ziff. II 1 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, mit Wirkung seit 1. Jan. 2022 (AS 2021 704).
+[^48]: Ausdruck gemäss Ziff. I Abs. 4 der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3873).
+[^49]: Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Jan. 2001 (AS 2001 1060).
+[^50]: Aufgehoben durch Art. 12 der V vom 7. Febr. 1973 zum schweizerisch-deutschen Doppelbesteuerungsabkommen, mit Wirkung seit 1. März 1973 (AS 1973 296).
+[^51]: AS 1981 1996. Aufgehoben durch Ziff. IV 16 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^52]: AS 2001 1060
+[^53]: AS 2008 5073
+[^54]: AS 2019 3873
