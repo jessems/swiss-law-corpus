@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/279"
 title: "Ordonnance du 5 avril 2017 concernant le registre des professions médicales universitaires (Ordonnance concernant le registre LPMéd)"
 lang: "fr"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-279-20211101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-279-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant le registre des professions médicales universitaires
 
 (Ordonnance concernant le registre LPMéd)
 
-du 5 avril 2017 (Etat le 1<sup>er</sup> novembre 2021)
+du 5 avril 2017 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -60,7 +60,7 @@ La Commission des professions médicales (MEBEKO) inscrit dans le registre des p
 - c. langue de correspondance;
 - d. connaissances linguistiques;
 - e.[^2] nationalité(s);
-- f. numéro d’assuré visé à l’art. 50*e*, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^3];
+- f. numéro AVS[^3];
 - g. diplôme fédéral, date et lieu d’établissement du diplôme;
 - h. diplôme étranger reconnu visé à l’art. 15, al. 1, LPMéd et titre postgrade étranger reconnu visé à l’art. 21, al. 1, LPMéd, date, lieu et pays d’établissement, date de la reconnaissance par la MEBEKO;
 - i. certificat d’équivalence pour le diplôme et le titre postgrade visés à l’art. 36, al. 3, LPMéd, date, lieu et pays d’établissement, date à laquelle la MEBEKO a délivré le certificat d’équivalence;
@@ -68,7 +68,7 @@ La Commission des professions médicales (MEBEKO) inscrit dans le registre des p
 - k. diplôme visé à l’art. 33*a*, al. 2, let. a, LPMéd, date d’établissement, lieu et pays où le diplôme a été délivré, date d’inscription au registre;
 - l. numéro d’identification de la personne (GLN[^4]).
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> …[^5]
 
 ###### Art. 4 OFSP
 
@@ -137,7 +137,7 @@ Elles peuvent également inscrire les données suivantes dans le registre:
 - d. le droit ou non pour une personne exerçant la profession de médecin, médecin-dentiste, pharmacien ou chiropraticien de facturer des prestations à la charge de l’assurance obligatoire des soins;
 - e. les observations concernant la propharmacie au sens de l’al. 1, let. g.
 
-<sup>3</sup> ...[^13]
+<sup>3</sup> …[^13]
 
 <sup>4</sup>
 
@@ -254,7 +254,7 @@ L’OFSP communique aux services suivants les données publiques inscrites dans 
 
 <sup>1</sup>
 
-Les utilisateurs de l’interface standard visés à l’art. 11, al. 1, let. b, s’acquittent des émoluments suivants, calculés en fonction du temps et des moyens consacrés au traitement de leur demande :
+Les utilisateurs de l’interface standard visés à l’art. 11, al. 1, let. b, s’acquittent des émoluments suivants, calculés en fonction du temps et des moyens consacrés au traitement de leur demande:
 
 - a.[^20] un émolument unique de 2000 francs au plus pour le conseil, la programmation de l’interface standard, le certificat et la formation des utilisateurs;
 - b. un émolument annuel de 5000 francs au plus pour l’assistance technique, le renouvellement du certificat, l’extension de la capacité du serveur et le contrôle de la qualité des données.
@@ -291,7 +291,7 @@ Annexe 1
 
 # Fourniture, traitement et utilisation des données: droits et obligations
 
-## 1 Contenu et accès:
+## 1 Contenu et accès
 
 A Inscription, modification, radiation, lecture (pour des raisons techniques, les champs marqués d’un astérisque (*) sont aussi complétés par l’OFSP)
 
@@ -311,7 +311,7 @@ X Contenu obligatoire
 
 Y Contenu facultatif
 
-## 2 Fournisseurs de données:
+## 2 Fournisseurs de données
 
 MEBEKO Commission des professions médicales
 
@@ -346,9 +346,9 @@ Cantons Autorités responsables de l’octroi des autorisations de pratiquer et 
 | 1.6 | Sexe | X | I |  | A | A* | B | B | B | B | B | B | B | B |
 | 1.7 | Langue de correspondance | X |  | O | A | A* | B | B | B | B | B | B | B | B |
 | 1.8 | Connaissances linguistiques | X | I |  | A | A* | B | B | B | B | B | B | B | B |
-| 1.9 | ... |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1.9 | … |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1.10 | Nationalité(s) | X | I |  | A | A* | B | B | B | B | B | B | B | B |
-| 1.11 | Numéro d’assuré AVS | X |  |  | A | A* |  |  |  |  |  | B |  |  |
+| 1.11 | Numéro AVS | X |  |  | A | A* |  |  |  |  |  | B |  |  |
 | 1.12 | Date de décès | X |  |  | C | A | B | B | B | B | B | B | B | B |
 | 2 | Données concernant les diplômes: |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2.1 | Diplôme fédéral, avec date d’établissement | X | I |  | A | A* | C | C | C | C | C | B | C | C |
@@ -410,7 +410,7 @@ Cantons Autorités responsables de l’octroi des autorisations de pratiquer et 
 | 5.13 | Observations concernant l’étendue de l’autorisation d’utiliser des stupéfiants | X |  | O | C | B | B | B | B | B | B | A | C | B |
 | 6 | Données sensibles: |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 6.1 | Existence de données sensibles visées à l’art. 7, al. 6 (oui/non) | X |  |  |  | A |  |  |  |  |  | B |  |  |
-| 6.2 | Mention « radié » visée à l’art. 54, al. 3, LPMéd, avec date de cette mention | X |  |  |  | A |  |  |  |  |  | B |  |  |
+| 6.2 | Mention «radié» visée à l’art. 54, al. 3, LPMéd, avec date de cette mention | X |  |  |  | A |  |  |  |  |  | B |  |  |
 | 6.3 | Restrictions levées, avec date d’annulation | X |  |  |  | C |  |  |  |  |  | S |  |  |
 | 6.4 | Motifs du refus de l’autorisation de pratiquer ou de son retrait | X |  |  |  | C |  |  |  |  |  | S |  |  |
 | 6.5 | Avertissement, avec motif et date de la décision | X |  |  |  | C |  |  |  |  |  | S |  |  |
@@ -437,30 +437,30 @@ Les certificats de formation complémentaire de droit privé de l’ISFM en méd
 - – Ultrasonographie prénatale (SSUM)
 
 [^1]: RS 811.11
-[^2]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^3]: RS 831.10
+[^2]: Nouvelle teneur selon le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
+[^3]: Nouvelle expression selon l’annexe ch. II 29 de l’O du 17 novembre 2021, en vigueur depuis le 1er janvier 2022 (RO 2021 800). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 [^4]: L’abréviation GLN signifie Global Location Number.
-[^5]: Introduit par le ch. I 3 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
+[^5]: Introduit par le ch. I 3 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 octobre 2021 (RO 2020 1811).
 [^6]: RS 811.112.0
 [^7]: RS 832.10
 [^8]: RS 916.402
 [^9]: RS 812.212.27
-[^10]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
 [^11]: RS 812.121.1
-[^12]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^13]: Abrogé par le ch. I de l’O du 13. déc. 2019, avec effet au 1er fév. 2020 (RO 2020 51).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^18]: Le renvoi a été adapté au 1er fév. 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^19]: Le renvoi a été adapté au 1er fév. 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^21]: Introduit par le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^22]: Introduit par le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
+[^13]: Abrogé par le ch. I de l’O du 13 décembre 2019, avec effet au 1er février 2020 (RO 2020 51).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
+[^18]: Le renvoi a été adapté au 1er février 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^19]: Le renvoi a été adapté au 1er février 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
+[^21]: Introduit par le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
+[^22]: Introduit par le ch. I de l’O du 13 décembre 2019, en vigueur depuis le 1er février 2020 (RO 2020 51).
 [^23]: RS 172.041.1
 [^24]: [RO 2008 4743, 2014 4657]
-[^25]: Abrogé par le ch. I de l’O du 13. déc. 2019, avec effet au 1er fév. 2020 (RO 2020 51).
+[^25]: Abrogé par le ch. I de l’O du 13 décembre 2019, avec effet au 1er février 2020 (RO 2020 51).
 [^26]: Cette information concerne toutes les personnes relevant des professions médicales universitaires visées à la LPMéd, à l’exception des vétérinaires.
 [^27]: RS 832.112.31
 [^28]: RS 832.112.31

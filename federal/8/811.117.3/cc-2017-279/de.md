@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/279"
 title: "Verordnung vom 5. April 2017 über das Register der universitären Medizinalberufe (Registerverordnung MedBG)"
 lang: "de"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2017-279-20211101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-279-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Register der universitären Medizinalberufe
 
 (Registerverordnung MedBG)
 
-vom 5. April 2017 (Stand am 1. November 2021)
+vom 5. April 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -60,15 +60,15 @@ Die Medizinalberufekommission (MEBEKO) trägt folgende Daten zu den Medizinalper
 - c. Korrespondenzsprache;
 - d. vorhandene Sprachkenntnisse;
 - e.[^2] Nationalitäten;
-- f. Versichertennummer nach Artikel 50*e*Absatz 1 des Bundesgesetzes vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung;
+- f. AHV-Nummer[^3];
 - g. eidgenössische Diplome mit Ausstellungsdatum und Ort der Diplomerteilung;
 - h. anerkannte ausländische Diplome nach Artikel 15 Absatz 1 MedBG und anerkannte ausländische Weiterbildungstitel nach Artikel 21 Absatz 1 MedBG mit Ausstellungsdatum, Ort und Land der Erteilung sowie Datum der Anerkennung durch die MEBEKO;
 - i. Gleichwertigkeitsbescheinigungen für Diplome und Weiterbildungstitel nach Artikel 36 Absatz 3 MedBG mit Ausstellungsdatum, Ort und Land der Erteilung sowie Datum der Gleichwertigkeitsbescheinigung durch die MEBEKO;
 - j. nachgeprüfte ausländische Diplome und Weiterbildungstitel nach Artikel 35 Absatz 1 MedBG mit Ausstellungsdatum, Ort und Land der Erteilung sowie Datum der Nachprüfung;
 - k. Diplome nach Artikel 33*a* Absatz 2 Buchstabe a MedBG mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum des Register-eintrags;
-- l. Personen-Identifikationsnummer (GLN[^4]).
+- l. Personen-Identifikationsnummer (GLN)[^4].
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> …[^5]
 
 ###### Art. 4 BAG
 
@@ -137,7 +137,7 @@ Sie können zudem folgende Angaben eintragen:
 - d. die Angabe, ob eine Medizinalperson der Humanmedizin, der Zahnmedizin, der Pharmazie oder der Chiropraktik zur Abrechnung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung berechtigt ist oder nicht;
 - e. Bemerkungen zur Selbstdispensation nach Absatz 1 Buchstabe g.
 
-<sup>3</sup> ..[^13]
+<sup>3</sup> …[^13]
 
 <sup>4</sup>
 
@@ -292,7 +292,7 @@ Anhang 1
 
 # Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
 
-## 1 Inhalt und Zugriff:
+## 1 Inhalt und Zugriff
 
 A Eintragen, ändern, löschen, lesen (die mit * gekennzeichneten Datenfelder werden aus techn. Gründen auch vom BAG eingetragen)
 
@@ -312,7 +312,7 @@ X Obligatorischer Inhalt
 
 Y Fakultativer Inhalt
 
-## 2 Datenlieferantinnen und -lieferanten:
+## 2 Datenlieferantinnen und -lieferanten
 
 MEBEKO Medizinalberufekommission
 
@@ -334,7 +334,7 @@ BLV Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 
 Kantone Die für die Erteilung der Berufsausübungsbewilligung und die Aufsicht zuständigen Behörden
 
-|  | Datenfelder Medizinalberuferegister | Inhalt und Zugriff |  |  | Verantwortlicher Datenlieferant |  |  |  |  |  |  |  |  |  |
+|  | Datenfelder Medizinalberuferegister | Inhalt und Zugriff | Verantwortlicher Datenlieferant |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  | Inhalt | Öffentlich zugänglich via Abrufverfahren (Internet) | Öffentlich zugängliche Daten (auf Anfrage) | MEBEKO | BAG | FMH/SIWF | pharmaSuisse | SSO | ChiroSuisse | GST | Kantone | BFS | BLV |
 | 1 | Personenstammdaten: |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -347,9 +347,9 @@ Kantone Die für die Erteilung der Berufsausübungsbewilligung und die Aufsicht 
 | 1.6 | Geschlecht | X | I |  | A | A* | B | B | B | B | B | B | B | B |
 | 1.7 | Korrespondenzsprache | X |  | O | A | A* | B | B | B | B | B | B | B | B |
 | 1.8 | Sprachkenntnisse | X | I |  | A | A* | B | B | B | B | B | B | B | B |
-| 1.9 | ... |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1.9 | … |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1.10 | Nationalitäten | X | I |  | A | A* | B | B | B | B | B | B | B | B |
-| 1.11 | Versichertennummer der AHV | X |  |  | A | A* |  |  |  |  |  | B |  |  |
+| 1.11 | AHV-Nummer | X |  |  | A | A* |  |  |  |  |  | B |  |  |
 | 1.12 | Todesdatum | X |  |  | C | A | B | B | B | B | B | B | B | B |
 | 2 | Daten zu den Diplomen: |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2.1 | Eidgenössische Diplome mit Ausstellungsdatum des Diploms | X | I |  | A | A* | C | C | C | C | C | B | C | C |
@@ -435,33 +435,33 @@ Folgende privatrechtlichen Fähigkeitsausweise des SIWF in Humanmedizin berechti
 - – Homöopathie (SVHA)
 - – Phytotherapie
 - – Hüftsonographie nach Graf beim Neugeborenen und Säugling (SGUM)
-- – Schwangerschaftsultraschall (SGUM)
+- – Schwangerschaftsultraschall ()
 
 [^1]: SR 811.11
-[^2]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^3]: SR 831.10
+[^2]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
+[^3]: Ausdruck gemäss Anhang Ziff. II 29 der V vom 17. Nov. 2021, in Kraft seit 1. Januar 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^4]: GLN steht für Global Location Number
-[^5]: Eingefügt durch Ziff. I 3 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
+[^5]: Eingefügt durch Ziff. I 3 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Oktober 2021 (AS 2020 1811).
 [^6]: SR 811.112.0
 [^7]: SR 832.10
 [^8]: SR 916.402
 [^9]: SR 812.212.27
-[^10]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
+[^10]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
 [^11]: SR 812.121.1
-[^12]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^13]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020 (AS 2020 51).
-[^14]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^15]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^16]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^17]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
+[^12]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
+[^13]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Februar 2020 (AS 2020 51).
+[^14]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
+[^15]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
+[^16]: Fassung gemäss Ziff. I der V vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
+[^17]: Fassung gemäss Ziff. I der V vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
 [^18]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Febr. 2020 angepasst.
 [^19]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Febr. 2020 angepasst.
-[^20]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^21]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^22]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
+[^20]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
+[^21]: Eingefügt durch Ziff. I der V vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
+[^22]: Eingefügt durch Ziff. I der V vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (AS 2020 51).
 [^23]: SR 172.041.1
-[^24]: [AS 2008 4743, 2014 4657]
-[^25]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020 (AS 2020 51).
+[^24]: [AS 2008 4743; 2014 4657]
+[^25]: Aufgehoben durch Ziff. I der V vom 13. Dezember 2019, mit Wirkung seit 1. Februar 2020 (AS 2020 51).
 [^26]: Diese Information betrifft alle Medizinalpersonen nach MedBG ausser die Tierärztinnen und Tierärzte.
 [^27]: SR 832.112.31
 [^28]: SR 832.112.31
