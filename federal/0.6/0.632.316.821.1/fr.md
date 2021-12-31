@@ -4,8 +4,8 @@ sr: "0.632.316.821.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/606"
 title: "Accord agricole du 17 décembre 2009 entre la Confédération suisse et la République de Serbie (avec annexes)"
 lang: "fr"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/606/20170201/fr/xml/fedlex-data-admin-ch-eli-cc-2010-606-20170201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/606/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-606-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,33 +13,33 @@ format: "akn"
 
 RO **2010** 4159; FF **2010** 415
 
-Traduction*[^1]*
+Traduction
 
 Accord agricole<br>entre la Confédération suisse et la République de Serbie
 
 Conclu le 17 décembre 2009
 
-Adopté par l’Assemblée fédérale le 15 mars 2010[^2]
+Adopté par l’Assemblée fédérale le 15 mars 2010[^1]
 
 Entré en vigueur le 1<sup>er</sup> octobre 2010
 
-(Etat le 1<sup>er</sup> février 2017)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 ###### Art. 1 Portée et champ d’application
 
-<sup>1.</sup> Le présent Accord concernant le commerce de produits agricoles entre la Confédération suisse (ci-après dénommée «la Suisse») et la République de Serbie (ci‑après dénommée «la Serbie») est conclu en complément à l’Accord de libre-échange entre les Etats de l’AELE et la Serbie[^3] (ci-après dénommé «l’Accord de libre-échange»), qui a été signé le 17 décembre 2009, en particulier en vertu de l’art. 6, al. 2 dudit Accord.
+<sup>1.</sup> Le présent Accord concernant le commerce de produits agricoles entre la Confédération suisse (ci-après dénommée «la Suisse») et la République de Serbie (ci‑après dénommée «la Serbie») est conclu en complément à l’Accord de libre-échange entre les États de l’AELE et la Serbie[^2] (ci-après dénommé «l’Accord de libre-échange»), qui a été signé le 17 décembre 2009, en particulier en vertu de l’art. 6, al. 2 dudit Accord.
 
-<sup>2.</sup> Le présent Accord s’applique également à la Principauté de Liechtenstein aussi longtemps que le traité d’union douanière du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein[^4] est en vigueur.
+<sup>2.</sup> Le présent Accord s’applique également à la Principauté de Liechtenstein aussi longtemps que le traité d’union douanière du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein[^3] est en vigueur.
 
 ###### Art. 2 Concessions tarifaires
 
 La Serbie octroie des concessions tarifaires aux produits agricoles originaires de Suisse aux termes de l’Annexe 1. La Suisse octroie des concessions tarifaires aux produits agricoles originaires de Serbie aux termes de l’Annexe 2.
 
-###### Art. 3 Règles d’origine et procédures douanières
+###### Art. 3[^4] Règles d’origine et coopération administrative
 
-<sup>1.</sup> Les règles d’origine et les dispositions relatives à la coopération en matière douanière fixées dans le Protocole B de l’Accord de libre-échange s’appliquent au présent Accord, sous réserve des dispositions de l’al. 2. Toute référence aux «Etats de l’AELE» dans ce Protocole est réputée désigner la Suisse.
+<sup>1.</sup> Les droits et obligations des Parties relatifs aux règles d’origine et à la coopération administrative entre les autorités douanières des Parties sont régis par le protocole B de l’accord de libre-échange[^5].
 
-<sup>2.</sup> Aux fins du présent Accord, les art. 3 et 4 du Protocole B de l’Accord de libre-échange ne s’appliquent pas aux produits couverts par le présent Accord qui sont exportés d’un Etat de l’AELE dans un autre Etat de l’AELE.
+<sup>2.</sup> Toute référence aux «États de l’AELE» dans le Protocole B est réputée désigner la Suisse.
 
 ###### Art. 4 Dialogue
 
@@ -47,15 +47,15 @@ Les Parties examinent toute difficulté susceptible de surgir dans leurs échang
 
 ###### Art. 5 Libéralisation supplémentaire des échanges
 
-Les Parties s’engagent à poursuivre leurs efforts en vue d’une libéralisation progressive de leurs échanges de produits agricoles, tout en tenant compte de la structure de leurs relations commerciales dans ce domaine, de la sensibilité particulière de ces produits et du développement de leur politique agricole respective. A la demande de l’une des Parties, les Parties se consultent sur la façon d’atteindre cet objectif, y compris en améliorant l’accès au marché par la réduction ou la suppression des droits de douane sur les produits agricoles et en élargissant le champ d’application des produits agricoles couverts par le présent Accord.
+Les Parties s’engagent à poursuivre leurs efforts en vue d’une libéralisation progressive de leurs échanges de produits agricoles, tout en tenant compte de la structure de leurs relations commerciales dans ce domaine, de la sensibilité particulière de ces produits et du développement de leur politique agricole respective. À la demande de l’une des Parties, les Parties se consultent sur la façon d’atteindre cet objectif, y compris en améliorant l’accès au marché par la réduction ou la suppression des droits de douane sur les produits agricoles et en élargissant le champ d’application des produits agricoles couverts par le présent Accord.
 
 ###### Art. 6 Accord sur l’agriculture de l’OMC
 
-Les Parties confirment les droits et les devoirs qui leur incombent en vertu de l’Accord sur l’agriculture de l’OMC[^5].
+Les Parties confirment les droits et les devoirs qui leur incombent en vertu de l’Accord sur l’agriculture de l’OMC[^6].
 
 ###### Art. 7 Dispositions de l’Accord de libre-échange
 
-Les dispositions suivantes de l’Accord de libre-échange s’appliquent *mutatis muta**n**dis* entre les Parties au présent Accord: Application territoriale (art. 3), Gouvernements centraux, régionaux et locaux (art. 4), Restrictions quantitatives (art. 10), Mesures sanitaires et phytosanitaires (art. 12), Réglementations techniques (art. 13), Antidumping (art. 18) et Mesures de sauvegarde bilatérales (art. 21), de même que le chap. 8[^6], Règlement des différends.
+Les dispositions suivantes de l’Accord de libre-échange s’appliquent *mutatis muta**n**dis* entre les Parties au présent Accord: Application territoriale (art. 3), Gouvernements centraux, régionaux et locaux (art. 4), Restrictions quantitatives (art. 10), Mesures sanitaires et phytosanitaires (art. 12), Réglementations techniques (art. 13), Antidumping (art. 18) et Mesures de sauvegarde bilatérales (art. 21), de même que le chap. 8[^7], Règlement des différends.
 
 ###### Art. 8 Entrée en vigueur et relation entre le présent Accord et l’Accord de libre-échange
 
@@ -1554,9 +1554,10 @@ Annexe 2
 |  | – – autres: |  |  |  |
 | 2403.9930 | – – – sauces de tabac (eau de tabac) | 0.00 |  |  |
 
-[^1]: Texte original anglais.
-[^2]: Art. 1 al. 1 let. b de l’AF du 15 mars 2010 (RO 2010 4135).
-[^3]: RS 0.632.316.821
-[^4]: RS 0.631.112.514
-[^5]: RS 0.632.20, annexe 1A.3
-[^6]: Nouvelle teneur selon l’art. 6 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le 17 mars 2016, en vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453; FF 2016 727).
+[^1]: Art. 1 al. 1 let. b de l’AF du 15 mars 2010 (RO 2010 4135).
+[^2]: RS 0.632.316.821
+[^3]: RS 0.631.112.514
+[^4]: Nouvelle teneur selon l’Am. du 28 mai 2021, en vigueur pour la Suisse depuis le 1er janv. 2022 (RO 2022 25).
+[^5]: RS 0.632.316.821
+[^6]: RS 0.632.20, annexe 1A.3
+[^7]: Nouvelle teneur selon l’art. 6 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le 17 mars 2016, en vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453; FF 2016 727).
