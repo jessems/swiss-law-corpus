@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/2/3"
 title: "Landratsverordnung"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208256/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211687/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7042"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/2/3
 Landratsverordnung *
 (LRV)
-Vom 13. April 1994 (Stand 1. September 2021)
+Vom 13. April 1994 (Stand 1. Januar 2022)
 
 Der Landrat des Kantons Glarus,
 gestützt auf Artikel 86 Absatz 1 der Kantonsverfassung (KV)1)
@@ -224,7 +224,8 @@ Die Beratungen des Landrates werden in Bild und Ton aufgezeichnet.
 Die Aufzeichnungen öffentlicher Beratungen werden in Echtzeit über das
 Internet übertragen.
 3
-...1)
+Die Aufzeichnungen öffentlicher Beratungen bleiben in geeigneter Form im
+Internet zugänglich. *
 4
 Das Büro regelt die Einzelheiten.
 1
@@ -240,21 +241,17 @@ Ratsbetrieb nicht stören.
 Ein Medienvertreter, der nicht zugelassen wird oder welchem Ton- und
 Bildaufnahmen verweigert werden, kann beim Büro Beschwerde erheben.
 Das Büro entscheidet endgültig.
-1
-
-1)
-
-4
-
-Tritt zu einem späteren Zeitpunkt in Kraft.
-
-II A/2/3
+3
 Den akkreditierten Medienschaffenden werden im Ratssaal geeignete Plätze zugewiesen. Sie erhalten die Verhandlungsunterlagen, soweit deren Inhalt
 die Bekanntgabe nicht ausschliesst. In Zweifelsfällen entscheidet das Büro.
+1
+
 4
+
+II A/2/3
 Ton- und Bildträgeraufnahmen durch Besucher sind nur mit vorgängiger
 Zustimmung des Präsidenten zulässig.
-3
+4
 
 Art. 16a * Information der Öffentlichkeit
 Die Öffentlichkeit wird sach- und zeitgerecht über laufende Sachgeschäfte,
@@ -309,21 +306,21 @@ b.
 die Erstellung der Traktandenliste;
 c.
 die Vereidigung der Ratsmitglieder;
+d.
+die Leitung der Verhandlungen;
+e.
+die Aufsicht über die Einhaltung der Geschäftsordnung und Wahrung der Rechte des Landrates;
 1
 
 5
 
 II A/2/3
-die Leitung der Verhandlungen;
-die Aufsicht über die Einhaltung der Geschäftsordnung und Wahrung der Rechte des Landrates;
-f.
 die Handhabung von Disziplin und Ordnung im Ratssaal.
-2
 Der Präsident vertritt den Landrat nach aussen und führt den Verkehr mit
 dem Regierungsrat und der Verwaltungskommission der Gerichte. Er führt
 die Unterschrift des Rates.
-d.
-e.
+f.
+2
 
 Art. 20
 
@@ -369,17 +366,16 @@ Als Stimmenzähler amtieren diejenigen vier Fraktionsvertreter, die dem
 Büro am längsten angehören. Ihre Reihenfolge bestimmt sich ebenfalls nach
 der Amtsdauer. Bei gleicher Amtsdauer entscheidet die Reihenfolge der
 Wahl.
+4
+Sind Stimmenzähler an der Mitwirkung verhindert, so nehmen die übrigen
+Fraktionsvertreter diese Funktion wahr. Fehlen weitere Stimmenzähler, kann
+der Präsident andere Ratsmitglieder zur Ermittlung des Ergebnisses von Abstimmungen und Wahlen beiziehen, wobei der Vertretung der Fraktionen
+Rechnung zu tragen ist. *
 1
 
 6
 
 II A/2/3
-Sind Stimmenzähler an der Mitwirkung verhindert, so nehmen die übrigen
-Fraktionsvertreter diese Funktion wahr. Fehlen weitere Stimmenzähler, kann
-der Präsident andere Ratsmitglieder zur Ermittlung des Ergebnisses von Abstimmungen und Wahlen beiziehen, wobei der Vertretung der Fraktionen
-Rechnung zu tragen ist. *
-4
-
 Art. 23
 
 Sitzungen
@@ -436,6 +432,12 @@ die Bedienung der elektronischen Abstimmungsanlage;
 r. *
 die Prüfung und Weiterleitung eines Auskunftsbegehrens nach Artikel 23 Absatz 3 des Kantonalbankgesetzes1) an die Kantonalbank
 oder ihre Revisionsstelle.
+1a
+Es kann Beschlüsse auf dem Zirkularweg fassen. *
+2
+Es kann von Regierungsrat und Kommissionen das Ausarbeiten von Mitberichten, zusätzlichen Berichten und Unterlagen verlangen.
+3
+Es wird in seiner Tätigkeit durch die Finanzkontrolle unterstützt. *
 1
 
 1)
@@ -445,13 +447,6 @@ GS IX B/31/1
 7
 
 II A/2/3
-Es kann Beschlüsse auf dem Zirkularweg fassen. *
-Es kann von Regierungsrat und Kommissionen das Ausarbeiten von Mitberichten, zusätzlichen Berichten und Unterlagen verlangen.
-3
-Es wird in seiner Tätigkeit durch die Finanzkontrolle unterstützt. *
-1a
-2
-
 Art. 25 *
 
 Erweitertes Büro
@@ -497,19 +492,18 @@ Kommissionsmitglieder erforderlich. *
 Sie beraten die ihnen zugewiesenen Ratsgeschäfte, treffen die notwendi gen Abklärungen und erstatten dem Landrat Bericht und Antrag.
 3
 Das zuständige Mitglied des Regierungsrates nimmt in der Regel mit beratender Stimme an den Sitzungen teil.
-1
-
-8
-
-II A/2/3
+4
 Soweit die Kommissionen nichts anderes beschliessen, kann sich der zuständige Regierungsrat von Sachbearbeitern begleiten lassen. Der Beizug
 aussenstehender Sachverständiger durch die Kommissionen hat im Einvernehmen mit dem Landratsbüro zu erfolgen. Dieses benachrichtigt die
 Finanzkontrolle.
 5
 Sachbearbeiter und Sachverständige haben in jedem Fall nur beratende
 Stimme.
-4
+1
 
+8
+
+II A/2/3
 Art. 27 *
 
 Mitgliedschaft, Wahl
@@ -551,9 +545,6 @@ Für die Landesschatzungskommission, die Anwaltskommission, die Steuerrekurskomm
 1
 2
 
-9
-
-II A/2/3
 Art. 29
 
 Zusammensetzung
@@ -568,6 +559,9 @@ Das Büro bestimmt die Grösse und Zusammensetzung der Kommissionen.
 Dabei können auch fraktionslose Ratsmitglieder berücksichtigt werden.
 1
 
+9
+
+II A/2/3
 Art. 30
 
 Organisation
@@ -614,11 +608,7 @@ Berichterstattung
 
 Die Kommissionen erstatten dem Landrat schriftlich Bericht über ihre Anträge, die Beratung sowie die Stellungnahmen wesentlicher Minderheiten
 und teilen den Abschluss der Beratungen dem Ratssekretariat mit. *
-1
-
-10
-
-II A/2/3
+2
 Werden grössere Abweichungen zur regierungsrätlichen Vorlage beschlossen, unterbreitet die Kommission dem Landrat eine bereinigte Fassung der
 gesamten Vorlage; die Abweichungen sind hervorzuheben oder der ursprünglichen Fassung gegenüber zu stellen.
 3
@@ -628,8 +618,11 @@ mündlich ergänzen oder kommentieren.
 Ausnahmsweise, vor allem in dringlichen oder einfachen Fällen, kann der
 Kommissionspräsident anstelle eines schriftlichen Berichtes die Anträge
 und Stellungnahmen der Kommission auch mündlich vortragen.
-2
+1
 
+10
+
+II A/2/3
 Art. 35 *
 
 Vertraulichkeit
@@ -674,26 +667,25 @@ Finanzaufsichtskommission;
 Sachkommissionen (Präsident + je 8 Mitglieder):
 a.
 Gesundheit und Soziales,
+b.
+Finanzen und Steuern,
+c.
+Bildung/Kultur und Volkswirtschaft/Inneres,
+d.
+Recht, Sicherheit und Justiz,
+e.
+Bau, Raumplanung und Verkehr,
+f.
+Energie und Umwelt.
 1
 
-11
-
-II A/2/3
-Finanzen und Steuern,
-Bildung/Kultur und Volkswirtschaft/Inneres,
-Recht, Sicherheit und Justiz,
-Bau, Raumplanung und Verkehr,
-Energie und Umwelt.
-
-b.
-c.
-d.
-e.
-f.
 Art. 38 *
 
 ……
 
+11
+
+II A/2/3
 2.4.3. Aufsichtskommissionen
 Art. 39 *
 
@@ -744,11 +736,7 @@ d.
 der kantonalen Anstalten;
 e.
 der Gerichte.
-1
-
-12
-
-II A/2/3
+2
 Sie achtet dabei insbesondere auf Rechtmässigkeit, Wirksamkeit und
 Wirtschaftlichkeit der betreffenden Amts- bzw. Geschäftsführung.
 3
@@ -761,11 +749,15 @@ Sie nimmt Stellung zum Stand der Umsetzung der Legislaturplanung.
 6
 Sie überwacht in ihrem Zuständigkeitsbereich den Vollzug von Aufträgen,
 welche die Landsgemeinde oder der Landrat erteilt haben. *
-7
+1
+
+12
+
+II A/2/3
 Sie wird in ihrer Tätigkeit durch das Ratssekretariat unterstützt. *
-8
 Sie kann über ihre Tätigkeit jederzeit Bericht und Antrag an den Landrat stellen. Das Geschäft ist beförderlich zu behandeln. *
-2
+7
+8
 
 Art. 44
 
@@ -801,13 +793,6 @@ zu unterbreitenden Vorlagen vor.
 Sie können das Ausarbeiten von Finanzmitberichten bei dem für die Finanzen zuständigen Departement verlangen.
 1
 
-1)
-
-GS VI A/1/2
-
-13
-
-II A/2/3
 Art. 46 *
 
 Gesundheit und Soziales
@@ -823,6 +808,13 @@ Soziales (Sozialhilfe, Kindes- und Erwachsenenschutzwesen) und
 Sozialversicherungen (Ausgleichskasse, BVG, UVG, IV-Stelle, Familienausgleichskasse).
 1
 
+1)
+
+GS VI A/1/2
+
+13
+
+II A/2/3
 Art. 47 *
 
 Finanzen und Steuern
@@ -884,9 +876,6 @@ i. *
 Staatshaftungsbegehren.
 1
 
-14
-
-II A/2/3
 Art. 50 *
 
 Bau, Raumplanung und Verkehr
@@ -905,6 +894,9 @@ e.
 Submissionswesen.
 1
 
+14
+
+II A/2/3
 Art. 50a * Energie und Umwelt
 Die Kommission bearbeitet insbesondere Sachgeschäfte und Vorlagen zu
 folgenden Themen:
@@ -948,17 +940,20 @@ Art. 52
 Verfahren
 
 Die Untersuchungskommission bestimmt die für ihre Ermittlungen erforderlichen verfahrensmässigen und personellen Vorkehrungen.
-1
-
-15
-
-II A/2/3
+2
 Für die Ermittlung des Sachverhaltes und die Beweiserhebung gelten sinngemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
 (VRG)1). Anwendbar ist ebenfalls Artikel 292 des Schweizerischen Strafgesetzbuches.
 3
 Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
-2
+1
 
+1)
+
+GS III G/1
+
+15
+
+II A/2/3
 Art. 53
 
 Rechte
@@ -1001,31 +996,27 @@ Mitglieder des Regierungsrates, der kantonalen Verwaltung und Dritte, die
 durch die Untersuchung unmittelbar in ihren Interessen betroffen sind, können durch Beschluss der Untersuchungskommission der Befragung von
 Personen beiwohnen und Ergänzungsfragen stellen sowie in die herausgegebenen Akten, Berichte, Gutachten und Einvernahmeprotokolle Einsicht
 nehmen.
-1
-
-1)
-
-16
-
-GS III G/1
-
-II A/2/3
+2
 Nach Abschluss der Ermittlungen und vor deren Berichterstattung an den
 Landrat ist den Personen, denen gegenüber Vorwürfe erhoben werden, Gelegenheit zu geben, sich dazu vor der Untersuchungskommission zu äussern; insbesondere soll ihnen auch ermöglicht werden, sich zu Vorwürfen zu
 äussern, die Gegenstand des Berichts an den Landrat bilden.
-2
+1
 
 Art. 56
 
 Abschluss der Untersuchung
 
 Nach Abschluss der Untersuchung unterbreitet die Kommission dem Landrat ihren Bericht und Antrag.
-2
+1
+
+16
+
+II A/2/3
 Nach der Stellungnahme des Regierungsrates und der Beratung des Berichts entscheidet der Rat über die gestellten Anträge.
 3
 Die Einstellung der Untersuchung und Auflösung der Kommission erfolgt
 auf Beschluss des Rates.
-1
+2
 
 2.4.6. Ständige Kommissionen gemäss Gesetzgebung *
 Art. 57 *
@@ -1062,14 +1053,9 @@ Art. 59
 Begriff und Aufgabe
 
 Mindestens fünf Ratsmitglieder können eine Fraktion bilden. Jedes Ratsmitglied kann nur einer Fraktion angehören.
-1
-
-17
-
-II A/2/3
 2
-
 Die Fraktionen erörtern die Sachgeschäfte und bereiten die Wahlen vor.
+1
 
 Art. 60
 
@@ -1081,6 +1067,9 @@ Auskunftsbegehren nach Artikel 23 Absatz 3 des Kantonalbankgesetzes einzureichen
 Sie geben dem Ratssekretariat die Namen des Präsidenten und der Mitglieder bekannt. *
 1
 
+17
+
+II A/2/3
 2.6. Der Parlamentsdienst *
 Art. 60a * Staatskanzlei
 Die Staatskanzlei ist die zentrale Stabsstelle des Landrates.
@@ -1100,6 +1089,7 @@ Art. 62 *
 Ratssekretariat, a. Stellung und Aufgaben *
 
 …… *
+1a
 Das Ratssekretariat ist gegenüber dem Präsidenten und dem Büro verantwortlich. Es arbeitet nach deren Weisungen. *
 2
 Es unterstützt den Landrat, seine Organe sowie die einzelnen Ratsmitglieder in ihrer parlamentarischen Tätigkeit. *
@@ -1124,11 +1114,6 @@ Vertretung des Landrates in Gremien gemäss Auftrag.
 …… *
 1
 
-1a
-
-18
-
-II A/2/3
 Art. 62a * Ratssekretariat, b. Leitung und Aufsicht
 Das Ratssekretariat ist administrativ dem Ratsschreiber, fachlich dem Büro
 und dem Präsidenten unterstellt.
@@ -1143,13 +1128,17 @@ vorgängig anzuhören.
 1
 
 Art. 63 *
+1
 
 Kantonale Verwaltung *
 
 Die zuständigen Departemente führen die Kommissionssekretariate. *
+
+18
+
+II A/2/3
 Das Ratssekretariat kann zur Erfüllung seiner Aufgaben nach Absprache
 mit dem zuständigen Departementsvorsteher weitere Organisationseinheiten der kantonalen Verwaltung beiziehen. *
-1
 2
 
 3. Informationsrechte und Amtsgeheimnis
@@ -1186,9 +1175,6 @@ erteilt. Bestehen diesbezüglich Meinungsverschiedenheiten, entscheidet der
 zuständige Departementsvorsteher bzw. der Präsident der Verwaltungskommission der Gerichte.
 1
 
-19
-
-II A/2/3
 Art. 66 *
 
 Auskunftsrecht
@@ -1202,6 +1188,9 @@ Auskünfte erteilt. Bestehen Meinungsverschiedenheiten, ob eine gewünschte Ausk
 Gerichte.
 1
 
+19
+
+II A/2/3
 3.2. Informationsrechte der Kommissionen
 Art. 67
 
@@ -1244,19 +1233,18 @@ Amtsgeheimnis entbunden werden.
 Die Behörde darf am Amtsgeheimnis nur festhalten, soweit die Geheimhal tung zur Wahrung überwiegender öffentlicher Interessen, zum Schutz der
 Persönlichkeit von Privaten oder aus Rücksicht auf ein hängiges Verfahren
 geboten ist.
-1
-
-20
-
-II A/2/3
+3
 Wenn die Behörde am Amtsgeheimnis festhält, begründet sie ihren Entscheid zuhanden der Kommission. Sie kann, anstelle der Erteilung von Auskünften oder der Herausgabe von Akten, einen besonderen Bericht erstatten.
 4
 Hält eine Kommission nach dem Entscheid der Behörde gemäss Absatz 3
 und nach Anhören des Regierungsrates bzw. der Verwaltungskommission
 der Gerichte am Akteneinsichtsbegehren fest, entscheidet das Büro nach
 Anhörung des Regierungsrates beziehungsweise der Verwaltungskommission der Gerichte über die Überweisung der Akten. *
-3
+1
 
+20
+
+II A/2/3
 Art. 69
 
 Parlamentarische Untersuchungskommissionen
@@ -1297,20 +1285,20 @@ Der Landratspräsident kann sich beim Regierungsrat über den Stand der
 Geschäfte, die den Landrat betreffen, Auskunft geben lassen.
 1
 
-21
-
-II A/2/3
 4. Pflichten und Rechte der Ratsmitglieder
 4.1. Allgemeine Pflichten
 Art. 72
 
 Teilnahmepflicht
 
-Die Ratsmitglieder nehmen an den Sitzungen des Landrates und der Ratsorgane, denen sie angehören, teil.
+Die Ratsmitglieder nehmen an den Sitzungen des Landrates und der Rats organe, denen sie angehören, teil.
 2
 Bei Verhinderung entschuldigen sie sich rechtzeitig beim zuständigen Präsidenten.
 1
 
+21
+
+II A/2/3
 Art. 73
 
 Verhalten
@@ -1351,11 +1339,8 @@ Hat eine Person in den Ausstand zu treten, so kann sie weder in einer vorberaten
 Im Streitfall entscheidet der Landrat bzw. die vorberatende Kommission.
 1
 
-22
-
-II A/2/3
 Art. 74a * Amtsgeheimnis
-Die Ratsmitglieder sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift ge heim zu halten sind.
+Die Ratsmitglieder sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
 2
 Ihrer Natur nach geheim zu halten sind insbesondere Angaben über das
 Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen,
@@ -1364,10 +1349,14 @@ administrative oder strafrechtliche Verfolgungen und Sanktionen.
 3
 Die Pflicht zur Amtsverschwiegenheit bleibt auch nach dem Ausscheiden
 aus dem Landrat bestehen.
-4
+1
+
+22
+
+II A/2/3
 Vorbehalten bleiben die Bestimmungen in den gesetzlichen Verfahrensordnungen über die Entbindung vom Amtsgeheimnis und die Verpflichtung zur
 Offenbarung.
-1
+4
 
 Art. 74b * Zuwendungen und andere Vorteile
 Den Ratsmitgliedern ist es untersagt, im Zusammenhang mit amtlichen Tätigkeiten oder im Hinblick auf solche für sich oder Dritte irgendwelche Zuwendungen wie Geschenke, Barbeträge und dergleichen anzunehmen, sich
@@ -1407,9 +1396,6 @@ g. *
 ein Auskunftsbegehren nach Artikel 23 Absatz 3 des Kantonalbankgesetzes beim Landratsbüro einzureichen.
 1
 
-23
-
-II A/2/3
 5. Beratungsgegenstände
 5.1. Memorialsanträge
 Art. 77
@@ -1418,7 +1404,11 @@ Zulässig- und Erheblicherklärung *
 
 Der Landrat entscheidet vorerst über die rechtliche Zulässigkeit der Memorialsanträge und beschliesst anschliessend über deren Erheblichkeit. Die zulässigen Anträge sind erheblich, wenn sie wenigstens zehn Stimmen auf
 sich vereinigen (Art. 59 Abs. 2 KV).
-2
+1
+
+23
+
+II A/2/3
 Die Memorialsanträge sind nach dem Beschluss über die Erheblichkeit
 spätestens der übernächsten Landsgemeinde vorzulegen (Art. 59 Abs. 3
 KV).
@@ -1426,7 +1416,7 @@ KV).
 Bei Anträgen des Regierungsrates zuhanden der Landsgemeinde erfolgt
 kein Beschluss über deren Erheblichkeit; tritt der Landrat aber auf einen Antrag der Regierung nicht ein oder weist er ihn ab, fällt der Antrag dahin
 (Art. 59 Abs. 4 KV).
-1
+2
 
 5.2. Vorlagen zu Erlassen und Beschlüssen
 Art. 78
@@ -1451,9 +1441,6 @@ Vorlagen zuhanden des Landrates, welche der Landsgemeinde des nächsten Jahres v
 Der Landrat verabschiedet spätestens bis zum 10. März alle Vorlagen, wel che der Landsgemeinde des gleichen Jahres vorzulegen sind. *
 1
 
-24
-
-II A/2/3
 5.3. Parlamentarische Vorstösse
 5.3.1. Begriffe
 Art. 80
@@ -1473,6 +1460,9 @@ Unzulässig ist eine Motion, die auf eine in gesetzlich geordnetem Verfahren
 zu treffende Verwaltungsverfügung einwirken oder deren nachträgliche Änderung verlangen will.
 1
 
+24
+
+II A/2/3
 Art. 81
 
 Postulat
@@ -1509,9 +1499,6 @@ Begründung.
 Die Begründung ist vom Antrag zu trennen und in knapper Form zu halten.
 1
 
-25
-
-II A/2/3
 Art. 84 *
 
 Einreichung
@@ -1527,7 +1514,7 @@ Rückzug
 
 Motionen und Postulate können bis zu ihrer Überweisung an den Regierungsrat zurückgezogen werden.
 2
-Der Rückzug des Vorstosses hat durch den Urheber zu erfolgen. Er benö tigt dazu die Zustimmung der Mitunterzeichner nicht.
+Der Rückzug des Vorstosses hat durch den Urheber zu erfolgen. Er benötigt dazu die Zustimmung der Mitunterzeichner nicht.
 1
 
 Art. 86
@@ -1541,6 +1528,9 @@ Vorstösse zu Angelegenheiten des Rates behandelt und vertritt das Büro.
 Es kann auch eine Kommission damit beauftragen.
 1
 
+25
+
+II A/2/3
 Art. 87
 
 Änderungen
@@ -1574,17 +1564,13 @@ kann.
 2
 Hierauf ist den Antragstellern und danach den übrigen Ratsmitgliedern Gelegenheit zu geben, sich zur Stellungnahme des Regierungsrates bzw. zum
 eingereichten Vorstoss zu äussern.
-1
-
-26
-
-II A/2/3
+3
 Danach entscheidet der Landrat, ob er die Motion oder das Postulat ganz
 oder teilweise an die Regierung überweisen will.
 4
 Eine Motion kann auch, ganz oder teilweise, als Postulat überwiesen, ein
 Postulat als mit der Stellungnahme des Regierungsrates erfüllt abgeschrieben werden. *
-3
+1
 
 Art. 90
 
@@ -1599,6 +1585,9 @@ Eine Erstreckung dieser Frist ist auf begründetes Ersuchen des Regierungsrates 
 Der Regierungsrat beantragt im Rahmen einer Vorlage oder mit dem Tätigkeitsbericht die Abschreibung von erledigten Motionen und Postulaten. *
 1
 
+26
+
+II A/2/3
 5.3.3. Verfahren bei Interpellationen
 Art. 91
 
@@ -1630,9 +1619,6 @@ Eine vom Büro als dringlich erklärte Interpellation ist innerhalb von einem
 Monat nach deren Dringlichkeitserklärung schriftlich zu beantworten.
 1
 
-27
-
-II A/2/3
 5.3.4. Verfahren bei Auskunftsbegehren nach Kantonalbankgesetz *
 Art. 92a * Einreichung
 Ein Auskunftsbegehren nach Artikel 23 Absatz 3 des Kantonalbankgesetzes ist dem Präsidenten und dem Ratssekretariat schriftlich und unterzeichnet oder elektronisch einzureichen. Es kann von mehreren Ratsmitgliedern
@@ -1640,7 +1626,7 @@ unterzeichnet sein. Der Erstunterzeichner gilt als Urheber.
 2
 Das Auskunftsbegehren ist mit einer kurzen Begründung zu versehen.
 3
-Das Büro prüft das Begehren, leitet es an die Kantonalbank oder deren Re visionsstelle zur Beantwortung weiter und bringt es dem Regierungsrat, dem
+Das Büro prüft das Begehren, leitet es an die Kantonalbank oder deren Revisionsstelle zur Beantwortung weiter und bringt es dem Regierungsrat, dem
 Landrat und der Öffentlichkeit zur Kenntnis.
 1
 
@@ -1651,11 +1637,15 @@ Die Begehrensteller und der Regierungsrat können mündliche Erklärungen
 zur Auskunft oder deren Verweigerung abgeben.
 3
 Eine Diskussion findet nur statt, wenn sie der Landrat beschliesst.
-4
+1
+
+27
+
+II A/2/3
 Das Büro kann einen Vertreter des strategischen Führungsgremiums der
 Kantonalbank oder einen Vertreter der Revisionsstelle zur Teilnahme an der
 Verhandlung nach Artikel 126a einladen.
-1
+4
 
 6. Verhandlungsordnung
 6.1. Beratung
@@ -1679,9 +1669,6 @@ Kein Ratsmitglied soll mehr als zweimal zum selben Gegenstand sprechen; davon au
 Die Anrede ist: «Herr Präsident (Frau Präsidentin), meine Damen und Herren.»
 1
 
-28
-
-II A/2/3
 Art. 95
 
 Worterteilung
@@ -1714,6 +1701,9 @@ Wird die parlamentarische Ordnung weiterhin gestört, so entzieht der Präsident
 Erhebt ein Mitglied Einsprache gegen den Entzug des Wortes, so entscheidet der Landrat ohne vorgängige Diskussion.
 1
 
+28
+
+II A/2/3
 Art. 98
 
 Schluss der Beratung
@@ -1739,6 +1729,7 @@ Art. 100
 Eintreten
 
 Der Rat beschliesst zuerst, ob er auf ein Geschäft eintreten will. *
+2
 Eintreten ist obligatorisch: *
 a. *
 bei Memorialsanträgen;
@@ -1754,27 +1745,22 @@ f. *
 bei Gesuchen um Ermächtigung zur strafrechtlichen Verfolgung;
 g. *
 bei Gesuchen um Aufhebung der parlamentarischen Immunität;
-1
-2
-
-29
-
-II A/2/3
 h. *
-
 bei weiteren Geschäften, deren Behandlung die Gesetzgebung
 vorschreibt.
 3
 Besteht eine Vorlage aus wenigen Artikeln, kann unmittelbar mit der Detailberatung begonnen werden.
+1
+
 Art. 101
 
 Detailberatung
 
 Ist Eintreten beschlossen oder obligatorisch, folgt die Detailberatung. *
-2
 Das Geschäft kann artikelweise, abschnittsweise, nach Sachgebieten oder
 in seiner Gesamtheit beraten werden. *
 1
+2
 
 Art. 102
 
@@ -1787,6 +1773,9 @@ Ist ein Ordnungsantrag gestellt, wird die Beratung bis zu seiner Erledigung
 unterbrochen.
 1
 
+29
+
+II A/2/3
 Art. 103
 
 Rückweisung
@@ -1820,11 +1809,7 @@ Die zweite Lesung findet in der Regel frühestens 14 Tage nach der ersten
 Lesung statt. In dringenden Fällen kann der Rat beschliessen, dass die
 zweite Lesung eine Woche nach der ersten Lesung stattfindet. Ausnahmsweise kann er auch beschliessen, die zweite Lesung an demselben Tag wie
 die erste Lesung durchzuführen. *
-1
-
-30
-
-II A/2/3
+3
 Bei der zweiten Lesung entfällt die Eintretensfrage. Die Vorlage wird so gleich artikelweise beraten. Behandelt werden vorab diejenigen Bestimmungen, zu denen Anträge der vorberatenden Kommission, des Büros oder des
 Regierungsrates vorliegen. Anträge können zu allen Bestimmungen unterbreitet werden. In zweiter Lesung Beschlossenes unterliegt keiner weiteren
 Lesung mehr. *
@@ -1832,7 +1817,7 @@ Lesung mehr. *
 Erscheint dem Rat die Vorlage oder ein Antrag nicht entscheidungsreif, so
 setzt er die zweite Lesung für solange aus, bis die vorberatende Kommission, das Büro oder der Regierungsrat zu den noch offenen Fragen Stellung
 genommen haben.
-3
+1
 
 Art. 106
 
@@ -1845,6 +1830,9 @@ Unterliegt die Vorlage einer zweiten Lesung, findet die Schlussabstimmung
 erst danach statt.
 1
 
+30
+
+II A/2/3
 6.2. Abstimmungen
 Art. 107
 
@@ -1874,21 +1862,17 @@ werden.
 1
 
 Art. 109
-1
 
 Stimmabgabe
 
 Die Stimmabgabe erfolgt durch Handaufheben oder Namensaufruf.
-
-31
-
-II A/2/3
+2
 Für die Berechnung des Mehrs ist die Zahl der Stimmenden massgebend.
 Zu einem gültigen Beschluss bedarf es der Mehrheit der Stimmenden. Vorbehalten bleibt die Beschlussfähigkeit des Landrates.
 3
 Sobald die technischen Einrichtungen bestehen, erfolgt die Stimmabgabe
 elektronisch. *
-2
+1
 
 Art. 110
 
@@ -1908,6 +1892,9 @@ Bei offenen Abstimmungen wird das Abstimmungsverhalten der einzelnen
 Mitglieder aufgezeigt. Bei geheimen Abstimmungen wird das Ergebnis lediglich als Summe dargestellt. *
 1
 
+31
+
+II A/2/3
 Art. 111
 
 Namensaufruf
@@ -1940,14 +1927,10 @@ Mitglieder des Regierungsrates, des Landrates und der Gerichte können
 wegen ihrer Äusserungen im Landrat oder in dessen Kommissionen strafrechtlich nur verfolgt werden, wenn der Rat mit einer Mehrheit von zwei Dritteln der anwesenden Mitglieder die Immunität aufhebt.
 2
 Die Eintretensfrage wird nicht gestellt und eine Diskussion entfällt.
-1
-
-32
-
-II A/2/3
+3
 Der Landrat entscheidet in geheimer Abstimmung gestützt auf Bericht und
 Antrag der Kommission Recht, Sicherheit und Justiz.
-3
+1
 
 Art. 112b * Ermächtigung zu strafrechtlicher Verfolgung
 Gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen und gegen vom Landrat gewählte Personen kann wegen im Amt
@@ -1963,16 +1946,19 @@ Justiz durch einstimmigen Entscheid ohne weitere Abklärungen, ohne Beizug von A
 selbstständig abweisen. *
 1
 
+32
+
+II A/2/3
 6.3. Wahlen
 Art. 113
 
 Grundsatz
 
 Der Rat trifft die ihm durch Verfassung und Gesetz übertragenen Wahlen.
+2
 Die Wahlen werden schriftlich und geheim vorgenommen, soweit diese
 Verordnung keine offenen Wahlen vorsieht.
 1
-2
 
 Art. 114
 
@@ -1996,9 +1982,6 @@ Zur Ermittlung der gültigen Stimmen fallen leere und ungültige Stimmzettel
 ausser Betracht.
 1
 
-33
-
-II A/2/3
 Art. 116
 
 Wahlgänge
@@ -2021,6 +2004,9 @@ Angestellten das Geschäft an den Regierungsrat zurück mit dem Auftrag,
 dem Landrat erneut Antrag zu stellen. In den andern Fällen wird das Wahlgeschäft dem Büro mit dem Auftrag überwiesen, dem Landrat über das weitere Vorgehen Antrag zu stellen. *
 1
 
+33
+
+II A/2/3
 Art. 117 * Wahl und Wiederwahl von Angestellten *
 Der Regierungsrat legt dem Landrat in einem schriftlichen Bericht die eingegangenen Bewerbungen und deren Beurteilung hinsichtlich Wählbarkeit
 und Eignung vor. Er kann dem Rat einen oder mehrere Wahlvorschläge unterbreiten. Der Rat wählt ohne über die Eignung der Bewerber zu diskutieren.
@@ -2042,11 +2028,7 @@ Offene Wahlen
 Für offene Wahlen gelten die folgenden Vorschriften:
 a.
 Die Stimmabgabe erfolgt durch Handaufheben.
-1
-
-34
-
-II A/2/3
+b.
 Für die Berechnung des Mehrs ist die Zahl der Stimmenden
 massgebend. Zu einer Wahl bedarf es der Mehrheit der Stimmenden.
 c.
@@ -2066,8 +2048,11 @@ auch, wenn nur ein einziger Bewerber in der Wahl steht. Artikel 116 Absatz 4 fin
 2
 Bisherige Stimmenzähler, Fraktionsvertreter und Kommissionsmitglieder
 werden gesamthaft gewählt, sofern der Rat nicht Einzelwahl beschliesst. *
-b.
+1
 
+34
+
+II A/2/3
 Art. 120
 
 Losziehung
@@ -2098,9 +2083,6 @@ des kantonalen Geschehens abgeben. Er meldet sie zuvor dem Ratspräsidenten an.
 Der Rat kann auf Antrag eine Diskussion über die Erklärung beschliessen.
 1
 
-35
-
-II A/2/3
 Art. 123
 
 Vorlagen
@@ -2121,8 +2103,16 @@ Der Regierungsrat vollzieht die Beschlüsse des Landrates, soweit die Gesetzgebu
 
 7.2. Richterliche Behörden
 Art. 125 * Mitwirkung Verwaltungskommission der Gerichte *
-Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Ge richtsorganisationsgesetz1).
-2
+Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Gerichtsorganisationsgesetz1).
+1
+
+1)
+
+GS III A/2
+
+35
+
+II A/2/3
 Im Übrigen kann eine Vertretung der Verwaltungskommission der Gerichte
 bei der Behandlung von Anträgen und Berichten der Gerichte mit beratender
 Stimme an den Ratssitzungen teilnehmen.
@@ -2134,7 +2124,7 @@ Stimme einladen.
 4
 Über die Einladung einer Vertretung der Verwaltungskommission der Gerichte zur Teilnahme mit beratender Stimme an der Behandlung der vorstehend genannten Geschäfte in landrätlichen Kommissionen entscheiden die
 Kommissionspräsidenten.
-1
+2
 
 7.3. Sachverständige
 Art. 126
@@ -2144,13 +2134,6 @@ Teilnahme an Verhandlungen *
 Das Büro kann Sachverständige zur Teilnahme an den Verhandlungen einladen. Sie haben beratende Stimme. *
 1
 
-1)
-
-36
-
-GS III A/2
-
-II A/2/3
 7.4. Vertreter von Organisationen *
 Art. 126a * Teilnahme an Verhandlungen
 Das Büro kann Vertreter aus strategischen Führungsgremien selbstständiger kantonaler öffentlich-rechtlicher Anstalten und Körperschaften sowie
@@ -2178,36 +2161,38 @@ b.
 den Sitzungsort, das Sitzungsdatum und die Sitzungsdauer;
 c.
 die Namen der abwesenden Rats- und Regierungsmitglieder;
+1
+
+36
+
+II A/2/3
 d.
+e.
+f.
+g. *
+h. *
+
 den wesentlichen Inhalt aller Stellungnahmen, die Anträge mit den
 Namen der Antragsteller, sowie den Entscheid über alle Anträge
 mit Angabe der Stimmenzahl, sofern sie gezählt wurde;
-e.
 bei Abstimmungen mit Namensaufruf die Namen der Stimmenden;
-f.
 die Ergebnisse von Wahlen und die Namen der Gewählten;
-g. *
 die Ordnungsrufe;
-h. *
 bei elektronischen Abstimmungen das Abstimmungsverhalten der
 Stimmenden.
-2
+
 …… *
-3
 Das Protokoll ist innerhalb einer Amtsdauer fortlaufend zu nummerieren.
 4
 Das schriftliche, vom Büro genehmigte Protokoll ist massgebend. *
-1
+2
+3
 
 Art. 127a * Hilfsmittel
 Zur Erstellung des Protokolls können technische Hilfsmittel verwendet werden.
 1
 
 Art. 128 * ……
-
-37
-
-II A/2/3
 Art. 129
 
 Beilagen
@@ -2228,7 +2213,7 @@ Die Genehmigung kann auf dem Zirkularweg erfolgen. *
 2
 Einsprachen von Mitgliedern des Landrates und des Regierungsrates sind
 beim Büro innert 30 Tagen nach der Genehmigung vorzubringen und von
-diesem zu entscheiden. Sie dürfen sich nur auf Irrtümer oder auf inhaltsver fälschende Wiedergaben und Auslassungen beziehen.
+diesem zu entscheiden. Sie dürfen sich nur auf Irrtümer oder auf inhaltsverfälschende Wiedergaben und Auslassungen beziehen.
 1
 
 Art. 131 * Einsichtnahme
@@ -2238,6 +2223,9 @@ zur Einsicht offen. Protokolle geheimer Verhandlungen sind nicht öffentlich.
 Auf Begehren wird jedem Ratsmitglied, jedem Mitglied des Regierungsrates und der Verwaltungskommission der Gerichte ein Auszug aus dem Protokoll zugestellt.
 1
 
+37
+
+II A/2/3
 Art. 132
 
 Veröffentlichung der Landratsbeschlüsse
@@ -2253,15 +2241,8 @@ Die Entschädigung der Ratsmitglieder richtet sich nach der Lohnverordnung.
 
 Art. 134–137 *
 
-1)
-
-38
-
-GS I D/24/3
-
 ……
 
-II A/2/3
 10. Schlussbestimmungen
 Art. 138
 
@@ -2269,7 +2250,7 @@ Notrecht
 
 Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen
 oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die
-Zwecke des Notrechtsgesetzes 1) erfordern, an die Vorschriften der Artikel 7
+Zwecke des Notrechtsgesetzes 2) erfordern, an die Vorschriften der Artikel 7
 (Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1 (Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116 Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht gebunden.
 1
 
@@ -2287,17 +2268,19 @@ Art. 141
 Inkrafttreten
 
 Diese Verordnung tritt auf die konstituierende Sitzung des Landrates nach
-den Gesamterneuerungswahlen 1994 in Kraft. 2)
+den Gesamterneuerungswahlen 1994 in Kraft.3)
 1
 
 1)
 2)
+3)
 
+38
+
+GS I D/24/3
 GS V H/2
 Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29.
 Juni 1994
-
-39
 
 II A/2/3
 
@@ -2682,7 +2665,7 @@ eingefügt
 
 SBE XI/6 423
 
-40
+39
 
 II A/2/3
 Beschluss
@@ -3105,7 +3088,7 @@ totalrevidiert
 
 SBE XI/6 423
 
-41
+40
 
 II A/2/3
 Beschluss
@@ -3528,7 +3511,7 @@ eingefügt
 
 SBE 2018 32
 
-42
+41
 
 II A/2/3
 Beschluss
@@ -3951,7 +3934,7 @@ eingefügt
 
 SBE 2018 32
 
-43
+42
 
 II A/2/3
 Beschluss
@@ -4374,7 +4357,7 @@ geändert
 
 SBE 2018 32
 
-44
+43
 
 II A/2/3
 Beschluss
@@ -4477,7 +4460,17 @@ aufgehoben
 
 SBE 2021 19
 
-45
+04.12.2019
+
+01.01.2022
+
+Art. 15a Abs. 3
+
+geändert
+
+SBE 2021 34
+
+44
 
 II A/2/3
 
@@ -4591,6 +4584,16 @@ Art. 15a
 eingefügt
 
 SBE 2021 19
+
+Art. 15a Abs. 3
+
+04.12.2019
+
+01.01.2022
+
+geändert
+
+SBE 2021 34
 
 Art. 16
 
@@ -4852,17 +4855,7 @@ geändert
 
 SBE XI/6 423
 
-Art. 29 Abs. 1
-
-05.05.2010
-
-30.06.2010
-
-geändert
-
-SBE XI/6 423
-
-46
+45
 
 II A/2/3
 Element
@@ -4874,6 +4867,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 29 Abs. 1
+
+05.05.2010
+
+30.06.2010
+
+geändert
+
+SBE XI/6 423
 
 Art. 30 Abs. 1
 
@@ -5275,17 +5278,7 @@ eingefügt
 
 SBE 2018 32
 
-Art. 49 Abs. 1, i.
-
-29.08.2018
-
-01.07.2018
-
-eingefügt
-
-SBE 2018 32
-
-47
+46
 
 II A/2/3
 Element
@@ -5297,6 +5290,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 49 Abs. 1, i.
+
+29.08.2018
+
+01.07.2018
+
+eingefügt
+
+SBE 2018 32
 
 Art. 50
 
@@ -5698,17 +5701,7 @@ geändert
 
 SBE XI/6 423
 
-Art. 67 Abs. 2
-
-05.05.2010
-
-30.06.2010
-
-geändert
-
-SBE XI/6 423
-
-48
+47
 
 II A/2/3
 Element
@@ -5720,6 +5713,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 67 Abs. 2
+
+05.05.2010
+
+30.06.2010
+
+geändert
+
+SBE XI/6 423
 
 Art. 67 Abs. 3
 
@@ -6121,17 +6124,7 @@ eingefügt
 
 SBE 2018 32
 
-Art. 100 Abs. 2, e.
-
-29.08.2018
-
-01.07.2018
-
-eingefügt
-
-SBE 2018 32
-
-49
+48
 
 II A/2/3
 Element
@@ -6143,6 +6136,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 100 Abs. 2, e.
+
+29.08.2018
+
+01.07.2018
+
+eingefügt
+
+SBE 2018 32
 
 Art. 100 Abs. 2, f.
 
@@ -6544,17 +6547,7 @@ eingefügt
 
 SBE 2018 32
 
-Art. 131
-
-05.05.2010
-
-30.06.2010
-
-totalrevidiert
-
-SBE XI/6 423
-
-50
+49
 
 II A/2/3
 Element
@@ -6566,6 +6559,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 131
+
+05.05.2010
+
+30.06.2010
+
+totalrevidiert
+
+SBE XI/6 423
 
 Art. 133
 
@@ -6657,4 +6660,4 @@ aufgehoben
 
 SBE XI/6 423
 
-51
+50
