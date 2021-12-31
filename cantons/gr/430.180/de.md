@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.180"
 title: "Gebührenverordnung für das Amt für Berufsbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/51575/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9770"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 430.180
 
 Gebührenverordnung für das Amt für Berufsbildung
-Vom 5. Februar 2008 (Stand 1. Januar 2008)
+Vom 5. Februar 2008 (Stand 1. Januar 2022)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 5. Februar 2008
@@ -20,15 +20,17 @@ Art. 1
 Berufs-, Studien- und Laufbahnberatung
 1
 Für Beratungssitzungen im Rahmen der Berufs-, Laufbahn- und Studienberatung
-erhebt das Amt von Personen, welche das 20. Altersjahr vollendet und ihre berufliche Erstausbildung oder eine Mittelschule abgeschlossen haben, eine Pauschale von
-150 Franken als Kostenbeteiligung.
+erhebt das Amt von Personen, welche ausserhalb des Kantons wohnhaft sind, eine
+Kostenbeteiligung von 150 Franken pro Beratungsstunde. *
 2
-Die Kostenbeteiligung umfasst maximal drei Beratungssitzungen während eines
-Jahres. Die Pauschale wird mit der ersten Beratungssitzung fällig. Bei ausgewiesener finanzieller Notlage kann das Amt auf schriftliches und begründetes Gesuch hin
-auf eine Kostenbeteiligung verzichten.
+Bei ausgewiesener finanzieller Notlage kann das Amt auf schriftliches und begründetes Gesuch hin auf eine Kostenbeteiligung verzichten. *
 3
-Für Beratungen von Personen, welche ausserhalb des Kantons wohnhaft sind,
-beträgt die Kostenbeteiligung 150 Franken pro Beratungsstunde.
+Für Beratungen von Personen, welche innerhalb des Kantons wohnhaft sind, wird
+keine Gebühr erhoben. *
+4
+Für Beratungssitzungen im Rahmen der Berufs-, Laufbahn- und Studienberatung
+im Auftrag Dritter schliesst das Amt mit diesen eine Leistungsvereinbarung ab und
+erhebt von denselben eine Kostenbeteiligung von 150 Franken pro Beratungsstunde. *
 Art. 2
 Administrative Dienstleistungen
 1
@@ -46,10 +48,7 @@ d)
 2
 Liegen ausserordentliche Umstände vor, kann das Amt die vorstehenden Gebühren
 erhöhen oder ganz erlassen.
-Art. 3
-Mehrwertsteuer und Versandspesen
-1
-Mehrwertsteuer und Versandspesen werden zum Rechnungsbetrag dazugeschlagen.
+
 1)
 
 BR 110.100
@@ -59,6 +58,10 @@ BR 110.100
 1
 
 430.180
+Art. 3
+Mehrwertsteuer und Versandspesen
+1
+Mehrwertsteuer und Versandspesen werden zum Rechnungsbetrag dazugeschlagen.
 Art. 4
 Aufhebung bisherigen Rechts
 1
@@ -80,18 +83,37 @@ AGS 1993, 2821 und AGS 1998, 4202
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.02.2008
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
 
 Inkrafttreten
 01.01.2008
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 1 Abs. 4
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2022-005
+2022-005
+2022-005
+2022-005
 
 3
 
@@ -100,17 +122,36 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 1 Abs. 4
 
 4
 
 Beschluss
 05.02.2008
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
 
 Inkrafttreten
 01.01.2008
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2022-005
+2022-005
+2022-005
+2022-005
