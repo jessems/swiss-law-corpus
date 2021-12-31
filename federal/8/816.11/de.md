@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Verordnung vom 22. März 2017 über das elektronische Patientendossier (EPDV)"
 short: "EPDV"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2017-204-20190401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-204-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das elektronische Patientendossier
 
 (EPDV)
 
-vom 22. März 2017 (Stand am 1. April 2019)
+vom 22. März 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -84,7 +84,7 @@ Die Stammgemeinschaft stellt der ZAS folgende Daten für die Vergabe der Patient
 - b. die Vornamen;
 - c. das Geschlecht;
 - d. das Geburtsdatum;
-- e. die Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^2] über die Alters- und Hinterlassenenversicherung.
+- e.[^2] die AHV-Nummer.
 
 <sup>3</sup> Reichen die zur Verfügung gestellten Daten für die Vergabe nicht aus, so kann die ZAS bei der Stammgemeinschaft zusätzliche Daten verlangen.
 
@@ -463,7 +463,7 @@ Gemeinschaften und Stammgemeinschaften tragen im Dienst zur Abfrage der Gesundhe
   zu Gesundheitseinrichtungen und Gruppen von Gesundheitsfachpersonen:
   - 1. die Bezeichnung und die Adresse,
   - 2. den OID,
-  - 3.[^12] ...
+  - 3.[^12] …
 - b.
   zu Gesundheitsfachpersonen:
   - 1. die Personalien,
@@ -489,7 +489,7 @@ Der Dienst zur Abfrage der OID verwaltet die OID der Gemeinschaften und Stammgem
 Diese Verordnung tritt am 15. April 2017 in Kraft.
 
 [^1]: SR 816.1
-[^2]: SR 831.10
+[^2]: Fassung gemäss Anhang Ziff. II 32 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^3]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung (SNV, www.snv.ch) gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 [^4]: SR 143.1
 [^5]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.

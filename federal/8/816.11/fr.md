@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Ordonnance du 22 mars 2017 sur le dossier électronique du patient (ODEP)"
 short: "ODEP"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-204-20190401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-204-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le dossier électronique du patient
 
 (ODEP)
 
-du 22 mars 2017 (Etat le 1<sup>er</sup> avril 2019)
+du 22 mars 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -84,7 +84,7 @@ Le patient peut:
 - b. prénoms;
 - c. sexe;
 - d. date de naissance;
-- e. numéro d’assuré au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^2].
+- e.[^2] numéro AVS.
 
 <sup>3</sup> Si les données communiquées ne sont pas suffisantes pour attribuer un numéro d’identification, la CdC peut demander des données complémentaires à la communauté de référence.
 
@@ -491,7 +491,7 @@ Le service de recherche de l’OID gère l’OID des communautés, des communaut
 La présente ordonnance entre en vigueur le 15 avril 2017.
 
 [^1]: RS 816.1
-[^2]: RS 831.10
+[^2]: Nouvelle teneur selon l’annexe ch. II 32 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^3]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (www.snv.ch) ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
 [^4]: RS 143.1
 [^5]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
