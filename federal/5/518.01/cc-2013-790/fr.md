@@ -4,8 +4,8 @@ sr: "518.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/790"
 title: "Ordonnance du DDPS du 29 novembre 2013 sur l'identification militaire"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/790/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-790-20190101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/790/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-790-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DDPS<br>sur l’identification militaire
 
-du 29 novembre 2013 (Etat le 1<sup>er</sup> janvier 2019)
+du 29 novembre 2013 (État le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),<br>en accord avec le Département fédéral des finances,
 
@@ -63,13 +63,13 @@ Le contenu et la forme des cartes et de la plaque d’identité doivent répondr
 
 La carte d’identité grise contient les informations suivantes:
 
-- a. le numéro d’assuré comme numéro matricule;
+- a. le numéro AVS[^10] comme numéro matricule;
 - b. le nom;
 - c. le prénom ou, s’il y a plusieurs prénoms, le prénom usuel;
 - d. la date de naissance avec le jour, le mois, l’année;
 - e. le grade militaire ou, le cas échéant, la fonction d’officier;
 - f. la signature;
-- g. le timbre du commandement de l’Instruction[^10].
+- g. le timbre du commandement de l’Instruction[^11].
 
 <sup>2</sup>
 
@@ -86,7 +86,7 @@ La plaque d’identité contient les informations suivantes:
 
 - a.
   au recto:
-  - 1. le numéro d’assuré comme numéro matricule,
+  - 1. le numéro AVS comme numéro matricule,
   - 2. le nom,
   - 3. le prénom ou, s’il y a plusieurs prénoms, le prénom usuel,
   - 4. la date de naissance avec le jour, le mois, l’année;
@@ -101,7 +101,7 @@ Les données des cartes et de la plaque d’identité doivent être identiques �
 
 ###### Art. 8 Provenance des données
 
-<sup>1</sup> Les données nécessaires à l’établissement des cartes et de la plaque d’identité sont tirées du système d’information sur le personnel de l’armée et de la protection civile (SIPA).[^11]
+<sup>1</sup> Les données nécessaires à l’établissement des cartes et de la plaque d’identité sont tirées du système d’information sur le personnel de l’armée et de la protection civile (SIPA).[^12]
 
 <sup>2</sup> Les données des personnes qui ne sont pas enregistrées dans le SIPA sont collectées auprès des exploitations militaires.
 
@@ -116,7 +116,7 @@ Les données des cartes et de la plaque d’identité doivent être identiques �
 Reçoivent la carte d’identité grise:
 
 - a. les militaires ainsi que toutes les autres personnes engagées dans l’armée;
-- b. le personnel des entreprises privées et des exploitations et établissements militaires pour lesquels le Conseil fédéral a ordonné l’exploitation militaire, conformément à l’art. 81 de la loi du 3 février 1995 sur l’armée (LAAM)[^12];
+- b. le personnel des entreprises privées et des exploitations et établissements militaires pour lesquels le Conseil fédéral a ordonné l’exploitation militaire, conformément à l’art. 81 de la loi du 3 février 1995 sur l’armée (LAAM)[^13];
 - c. les personnes qui sont affectées ou attribuées à l’armée, conformément à l’art. 6 LAAM;
 - d. les membres du Corps des gardes-frontière pour lesquels le Conseil fédéral a réglé la remise de l’équipement personnel, conformément à l’art. 110, al. 4 LAAM.
 
@@ -127,7 +127,7 @@ Reçoivent la carte d’identité bleue:
 - a. le personnel sanitaire de l’armée;
 - b. les autres militaires qui sont incorporés dans des formations sanitaires ou des formations de la Croix-Rouge;
 - c. le personnel religieux de l’armée;
-- d. les aides sanitaires volontaires.[^13]
+- d. les aides sanitaires volontaires.[^14]
 
 <sup>4</sup>
 
@@ -157,24 +157,26 @@ Reçoivent une plaque d’identité:
 
 <sup>2</sup> Les inscriptions dans le livret de service ne sont ni tenues à jour ni remplacées.
 
-###### Art. 11 Emission de nouvelles cartes et d’une nouvelle plaque d’identité en cas de modification des données personnelles
+###### Art. 11 Émission de nouvelles cartes et d’une nouvelle plaque d’identité en cas de modification des données personnelles
 
 <sup>1</sup> En cas de modification des données personnelles, le commandement de l’Instruction émet gratuitement de nouvelles cartes et une nouvelle plaque d’identité.
 
 <sup>2</sup> Le commandant d’arrondissement ou le service administratif compétent qui procède aux modifications des données personnelles dans le livret de service transmet les modifications ainsi que les anciennes cartes et l’ancienne plaque d’identité au commandement de l’Instruction.
 
-<sup>3</sup> Les changements de grade ou de fonction d’officier sur les cartes d’identité sont effectués par l’organe compétent en matière de tâches de contrôle, conformément aux art. 102 à 105 de l’ordonnance du 22 novembre 2017 sur les obligations militaires[^14].[^15]
+<sup>3</sup> Les changements de grade ou de fonction d’officier sur les cartes d’identité sont effectués par l’organe compétent en matière de tâches de contrôle, conformément aux art. 102 à 105 de l’ordonnance du 22 novembre 2017 sur les obligations militaires[^15].[^16]
 
 ###### Art. 12 Perte
 
-Les cartes et plaques d’identité perdues ou détériorées sont remplacées. Le remplacement est demandé au commandement de l’Instruction au moyen de la formule 36.003:[^16]
+Les cartes et plaques d’identité perdues ou détériorées sont remplacées. Le remplacement est demandé au commandement de l’Instruction au moyen de la formule 36.003:[^17]
 
 - a. au service: par le commandant sous l’autorité duquel le service est accompli;
 - b. hors du service: par le commandant d’arrondissement, le chef de section, le centre logistique, le magasin de rétablissement de la BLA ou la personne concernée.
 
 ###### Art. 13 Retrait
 
-<sup>1</sup> En cas de retrait de l’équipement personnel, il y a lieu de procéder comme suit.
+<sup>1</sup>
+
+En cas de retrait de l’équipement personnel, il y a lieu de procéder comme suit:
 
 - a. lors de la libération du service militaire, les cartes d’identité sont détruites;
 - b. après un service actif, les cartes d’identité sont conservées avec l’équipement personnel.
@@ -183,7 +185,7 @@ Les cartes et plaques d’identité perdues ou détériorées sont remplacées. 
 
 <sup>3</sup> La plaque d’identité n’est pas retirée.
 
-# Section 4 Etablissement
+# Section 4 Établissement
 
 ###### Art. 14
 
@@ -206,7 +208,7 @@ Le commandement de l’Instruction est chargé de l’exécution de la présente
 
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance du 28 novembre 1996 sur les cartes et la plaque d’identité militaires[^17] est abrogée.
+L’ordonnance du 28 novembre 1996 sur les cartes et la plaque d’identité militaires[^18] est abrogée.
 
 ###### Art. 17 Entrée en vigueur
 
@@ -221,11 +223,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 [^7]: RS 0.518.522
 [^8]: RS 0.518.523
 [^9]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
-[^10]: Nouvelle expression selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^11]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
-[^12]: RS 510.10
-[^13]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
-[^14]: RS 512.21
-[^15]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^10]: Nouvelle expression selon l’annexe ch. II 22 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^11]: Nouvelle expression selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^12]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^13]: RS 510.10
+[^14]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^15]: RS 512.21
 [^16]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
-[^17]: [RO 1997 177]
+[^17]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^18]: [RO 1997 177]

@@ -4,8 +4,8 @@ sr: "518.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/790"
 title: "Verordnung des VBS vom 29. November 2013 über die militärische Identifikation"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/790/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2013-790-20190101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/790/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-790-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des VBS<br>über die militärische Identifikation
 
-vom 29. November 2013 (Stand am 1. Januar 2019)
+vom 29. November 2013 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz <br>und Sport (VBS), <br>im Einvernehmen mit dem Eidgenössischen Finanzdepartement,
 
@@ -63,13 +63,13 @@ Die Identitätskarten und die Erkennungsmarke haben inhaltlich und in der Form d
 
 Die graue Identitätskarte enthält:
 
-- a. die Versichertennummer als Matrikelnummer;
+- a. die AHV-Nummer[^10] als Matrikelnummer;
 - b. den Namen;
 - c. den Vornamen, bei mehr als einem Vornamen nur den Rufnamen;
 - d. das Geburtsdatum mit Tag, Monat und Jahr;
 - e. den militärischen Grad oder gegebenenfalls die Offiziersfunktion;
 - f. die Unterschrift;
-- g. den Stempel des Kommandos Ausbildung[^10].
+- g. den Stempel des Kommandos Ausbildung[^11].
 
 <sup>2</sup>
 
@@ -86,7 +86,7 @@ Die Erkennungsmarke enthält:
 
 - a.
   auf der Vorderseite:
-  - 1. die Versichertennummer als Matrikelnummer,
+  - 1. die AHV-Nummer als Matrikelnummer,
   - 2. den Namen,
   - 3. den Vornamen, bei mehr als einem Vornamen nur den Rufnamen,
   - 4. das Geburtsdatum mit Tag, Monat und Jahr;
@@ -99,7 +99,7 @@ Die Erkennungsmarke enthält:
 
 Die Angaben auf den Identitätskarten und der Erkennungsmarke müssen mit den Daten im militärischen Ausweis über die Erfüllung der Militärdienstpflicht (Dienstbüchlein) übereinstimmen.
 
-###### Art. 8[^11] Datenbezug
+###### Art. 8[^12] Datenbezug
 
 <sup>1</sup> Die für die Identitätskarten und die Erkennungsmarke nötigen Daten werden aus dem Personalinformationssystem der Armee und des Zivilschutzes (PISA) bezogen.
 
@@ -116,7 +116,7 @@ Die Angaben auf den Identitätskarten und der Erkennungsmarke müssen mit den Da
 Die graue Identitätskarte erhalten:
 
 - a. die Angehörigen der Armee sowie alle anderen Personen, die in der Armee eingesetzt werden;
-- b. das Personal von privaten Unternehmen, von militärischen Anstalten und Betrieben, für die der Bundesrat nach Artikel 81 des Militärgesetzes vom 3. Februar 1995[^12] (MG) den militärischen Betrieb angeordnet hat;
+- b. das Personal von privaten Unternehmen, von militärischen Anstalten und Betrieben, für die der Bundesrat nach Artikel 81 des Militärgesetzes vom 3. Februar 1995[^13] (MG) den militärischen Betrieb angeordnet hat;
 - c. die Personen, die der Armee nach Artikel 6 MG zugeteilt oder zugewiesen werden;
 - d. die Angehörigen des Grenzwachtkorps, für die der Bundesrat nach Artikel 110 Absatz 4 MG die Abgabe der persönlichen Ausrüstung regelt.
 
@@ -127,7 +127,7 @@ Die blaue Identitätskarte erhalten:
 - a. das Sanitätspersonal der Armee;
 - b. die anderen Angehörigen der Armee, die in Sanitäts- oder Rotkreuzformationen eingeteilt werden;
 - c. das Seelsorgepersonal der Armee;
-- d. die freiwilligen Sanitätshilfen.[^13]
+- d. die freiwilligen Sanitätshilfen.[^14]
 
 <sup>4</sup>
 
@@ -163,11 +163,11 @@ Eine Erkennungsmarke erhalten:
 
 <sup>2</sup> Die Kreiskommandantin, der Kreiskommandant oder die zuständige Verwaltungsstelle, die oder der die Änderung der Personendaten im Dienstbüchlein vornimmt, gibt dem Kommando Ausbildung die Änderung unter Beilage der bisherigen Erkennungsmarke sowie der bisherigen Identitätskarten bekannt.
 
-<sup>3</sup> Änderungen im Grad oder in der Offiziersfunktion werden auf den Identitätskarten durch die für die Kontrollaufgaben zuständige Stelle nach den Artikeln 102–105 der Verordnung vom 22. November 2017[^14] über die Militärdienstpflicht vorgenommen.[^15]
+<sup>3</sup> Änderungen im Grad oder in der Offiziersfunktion werden auf den Identitätskarten durch die für die Kontrollaufgaben zuständige Stelle nach den Artikeln 102–105 der Verordnung vom 22. November 2017[^15] über die Militärdienstpflicht vorgenommen.[^16]
 
 ###### Art. 12 Verlust
 
-Verloren gegangene oder beschädigte Identitätskarten und Erkennungsmarken werden ersetzt. Der Ersatz wird mit dem Formular 36.003 beim Kommando Ausbildung veranlasst:[^16]
+Verloren gegangene oder beschädigte Identitätskarten und Erkennungsmarken werden ersetzt. Der Ersatz wird mit dem Formular 36.003 beim Kommando Ausbildung veranlasst:[^17]
 
 - a. im Dienst: durch die Kommandantin oder den Kommandanten, unter der oder dem der Dienst geleistet wird;
 - b. ausserhalb des Dienstes: durch die Kreiskommandantin oder den Kreiskommandanten, die Sektionschefin oder den Sektionschef, das Logistik-Center, die Retablierungsstelle der LBA oder durch die betroffene Person.
@@ -208,7 +208,7 @@ Das Kommando Ausbildung vollzieht diese Verordnung.
 
 ###### Art. 16 Aufhebung anderer Erlasse
 
-Die Verordnung vom 28. November 1996[^17] über die militärischen Identitätskarten und die militärische Erkennungsmarke wird aufgehoben.
+Die Verordnung vom 28. November 1996[^18] über die militärischen Identitätskarten und die militärische Erkennungsmarke wird aufgehoben.
 
 ###### Art. 17 Inkrafttreten
 
@@ -223,11 +223,12 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 [^7]: SR 0.518.522
 [^8]: SR 0.518.523
 [^9]: Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937).
-[^10]: Ausdruck gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^11]: Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937).
-[^12]: SR 510.10
-[^13]: Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937).
-[^14]: SR 512.21
-[^15]: Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937).
+[^10]: Ausdruck gemäss Anhang Ziff. II 22 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^11]: Ausdruck gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^12]: Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937).
+[^13]: SR 510.10
+[^14]: Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937).
+[^15]: SR 512.21
 [^16]: Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937).
-[^17]: [AS 1997 177]
+[^17]: Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4937).
+[^18]: [AS 1997 177]
