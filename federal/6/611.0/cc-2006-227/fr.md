@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Loi du 7 octobre 2005 sur les finances de la Confédération (Loi sur les finances, LFC)"
 short: "LFC"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-227-20160101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-227-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur les finances de la Confédération
 
 (Loi sur les finances, LFC)
 
-du 7 octobre 2005 (Etat le 1<sup>er</sup> janvier 2016)
+du 7 octobre 2005 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -28,7 +28,7 @@ arrête:
 
 ###### Art. 1 Objet et buts
 
-<sup>1</sup> La présente loi règle le compte d’Etat, la gestion des finances de la Confédération, la gestion financière de l’administration et l’établissement des comptes.
+<sup>1</sup> La présente loi règle le compte d’État, la gestion des finances de la Confédération, la gestion financière de l’administration et l’établissement des comptes.
 
 <sup>2</sup>
 
@@ -52,41 +52,41 @@ La présente loi s’applique:
 - e. aux groupements et aux offices;
 - f. aux unités de l’administration fédérale décentralisée qui n’ont pas de comptabilité propre.
 
-###### Art. 3 Définitions
+###### Art. 3[^5] Définitions
 
-<sup>1</sup>
+<sup>1</sup> Le *patrimoine administratif* comprend les actifs affectés directement à l’exécution des tâches publiques, notamment les immobilisations corporelles, les prêts et les participations.
 
-Les *dépenses* sont des paiements à des tiers qui:
+<sup>2</sup> Le *patrimoine financier* comprend tous les autres actifs.
 
-- a. diminuent la fortune (dépenses courantes);
-- b. permettent de créer des actifs affectés directement à des buts administratifs (dépenses d’investissement).
+<sup>3</sup> Sont considérées comme des *charges*la diminution des actifs et l’augmentation des capitaux de tiers entraînant la baisse du capital propre. Les variations d’évaluation en font partie.
 
-<sup>2</sup>
+<sup>4</sup> Sont considérées comme des *revenus*l’augmentation des actifs et la diminution des capitaux de tiers entraînant la hausse du capital propre. Les variations d’évaluation en font partie.
 
-Les *recettes* sont des paiements de tiers qui:
+<sup>5</sup>
 
-- a. augmentent la fortune (recettes courantes);
-- b. sont effectués en contrepartie de la vente d’éléments du patrimoine administratif (recettes d’investissement).
+Sont considérés comme des *dépenses*:
 
-<sup>3</sup> Sont considérées comme des *charges* les diminutions totales de valeur sur une période donnée.
+- a. les charges, à l’exception des variations de l’évaluation du patrimoine administratif de la Confédération et des réévaluations des contributions à des investissements (dépenses courantes);
+- b. les investissements visant la création du patrimoine administratif de la Confédération et les contributions à des investissements (dépenses d’investissement).
 
-<sup>4</sup> Sont considérées comme des *revenus* les augmentations totales de valeur sur une période donnée.
+<sup>6</sup>
 
-<sup>5</sup> Le *patrimoine administratif* comprend les actifs affectés directement à l’exécution des tâches publiques.
+Sont considérés comme des *recettes*:
 
-<sup>6</sup> Le *patrimoine financier* comprend tous les autres actifs.
+- a. les revenus, à l’exception des variations d’évaluation du patrimoine administratif de la Confédération (recettes courantes);
+- b. la contrepartie de la vente d’éléments du patrimoine administratif de la Confédération, les remboursements de contributions à des investissements accordées par la Confédération, les distributions de bénéfices provenant de participations et les contributions à des investissements reçues par la Confédération (recettes d’investissement).
 
-<sup>7</sup> Les prestations d’une unité administrative qui permettent d’atteindre des objectifs de même nature sont rassemblées en *groupes de prestations*.[^5]
+<sup>7</sup> Les prestations d’une unité administrative qui permettent d’atteindre des objectifs de même nature sont rassemblées en *groupes de prestations*.
 
-# Chapitre 2 Compte d’Etat
+# Chapitre 2 Compte d’État
 
 ###### Art. 4 Compétence
 
-Le Conseil fédéral soumet chaque année le compte d’Etat à l’approbation de l’Assemblée fédérale.
+Le Conseil fédéral soumet chaque année le compte d’État à l’approbation de l’Assemblée fédérale.
 
 ###### Art. 5 Contenu
 
-Le compte d’Etat de la Confédération comprend:
+Le compte d’État de la Confédération comprend:
 
 - a.
   les comptes de la Confédération, qui incluent:
@@ -99,33 +99,30 @@ Le compte d’Etat de la Confédération comprend:
 
 Les comptes annuels de la Confédération comprennent:
 
-- a. le compte de financement;
+- a.[^7] …
 - b. le compte de résultats;
 - c. le compte des investissements;
 - d. le compte des flux de fonds;
 - e. le bilan;
 - f. l’état du capital propre;
+- f<sup>bis</sup>.[^8] l’attestation du respect du frein à l’endettement;
 - g. l’annexe.
 
-###### Art. 7[^7] Compte de financement
+###### Art. 7[^9]
 
-<sup>1</sup> Le compte de financement présente le solde de financement sur la base des dépenses et des recettes.
+###### Art. 8[^10] Compte de résultats
 
-<sup>2</sup> Il indique le solde ordinaire et le solde extraordinaire.
+Le compte de résultats présente les charges et les revenus d’une période comptable; il indique notamment le résultat opérationnel et le résultat des participations.
 
-###### Art. 8 Compte de résultats
-
-<sup>1</sup> Le compte de résultats présente les charges et les revenus d’une période comptable; il indique le résultat opérationnel, le résultat financier et le résultat des participations importantes.[^8]
-
-<sup>2</sup> Les charges et les revenus sont classés par catégories.
-
-###### Art. 8a[^9] Compte des investissements
+###### Art. 8a[^11] Compte des investissements
 
 <sup>1</sup> Le compte des investissements présente les dépenses et les recettes d’investissement.
 
-<sup>2</sup> Il indique le solde ordinaire et le solde extraordinaire.
+<sup>2</sup> Les dépenses d’investissement comprennent notamment les dépenses pour des immobilisations corporelles, des prêts, des participations et des contributions à des investissements.
 
-###### Art. 8b[^10] Compte des flux de fonds
+<sup>3</sup> Les recettes d’investissement comprennent notamment la contrepartie de la vente d’immobilisations corporelles, les remboursements de prêts accordés par la Confédération et de contributions à des investissements, les distributions de bénéfices provenant de participations et les contributions à des investissements reçues.
+
+###### Art. 8b[^12] Compte des flux de fonds
 
 <sup>1</sup> Le compte des flux de fonds présente la variation des liquidités et des placements à court terme.
 
@@ -137,13 +134,19 @@ Les comptes annuels de la Confédération comprennent:
 
 <sup>2</sup> L’actif comprend le patrimoine financier et le patrimoine administratif.
 
-<sup>3</sup> Les engagements comprennent les capitaux de tiers à court et à long terme ainsi que les fonds affectés.
+<sup>3</sup> Les engagements comprennent les capitaux de tiers à court et à long terme.[^13]
 
-###### Art. 9a[^11] Etat du capital propre
+###### Art. 9a[^14] État du capital propre
 
 <sup>1</sup> L’état du capital propre présente les conséquences des opérations financières comptabilisées sur les différentes composantes du capital propre.
 
 <sup>2</sup> Les charges et les revenus inscrits directement au crédit ou au débit du capital propre sont présentés séparément.
+
+###### Art. 9b[^15] Attestation du respect du frein à l’endettement
+
+<sup>1</sup> Par la présentation des recettes, du facteur conjoncturel et des dépenses, l’attestation démontre si les exigences du frein à l’endettement fixées aux art. 13 à 18 sont respectées et quel est le montant des recettes et des dépenses ordinaires et extraordinaires.
+
+<sup>2</sup> Le compte de compensation et le compte d’amortissement sont mis à jour dans le cadre du compte d’État.
 
 ###### Art. 10 Annexe
 
@@ -153,9 +156,9 @@ L’annexe des comptes annuels comprend les données suivantes:
 - b. les principes relatifs à l’établissement des comptes, y compris les principes de l’établissement du bilan et de son évaluation;
 - c. le résumé des particularités les plus importantes des autres éléments des comptes annuels;<sub>-</sub>
 - d. des indications supplémentaires permettant d’apprécier l’état de la fortune et des revenus, les engagements et les risques financiers;
-- e.[^12] …
+- e.[^16] …
 - f. les méthodes et les taux d’amortissement;
-- g.[^13] …
+- g.[^17] …
 
 ###### Art. 11 Comptes des institutions et des unités administratives
 
@@ -172,7 +175,7 @@ Les comptes d’une institution ou d’une unité administrative comprennent:
 
 - a. le compte de résultats;
 - b. le compte des investissements;
-- c.[^14] le compte rendu relatif aux groupes de prestations.
+- c.[^18] le compte rendu relatif aux groupes de prestations.
 
 <sup>3</sup>
 
@@ -194,7 +197,7 @@ Le compte rendu relatif aux groupes de prestations comprend:
 
 - a. des objectifs, des paramètres et des informations contextuelles;
 - b. les postes de charges et les postes de revenus;
-- c. les dépenses d’investissement et les recettes d’investissement.[^15]
+- c. les dépenses d’investissement et les recettes d’investissement.[^19]
 
 <sup>6</sup>
 
@@ -202,7 +205,7 @@ Il indique notamment:
 
 - a. le nombre de collaborateurs en équivalent plein temps;
 - b. les charges de biens et services liées à l’informatique;
-- c. les charges liées aux prestations de conseil externes.[^16]
+- c. les charges liées aux prestations de conseil externes.[^20]
 
 # Chapitre 3 Gestion des finances de la Confédération
 
@@ -246,9 +249,9 @@ Lors de l’adoption du budget ou de ses suppléments, l’Assemblée fédérale
 
 ###### Art. 16 Compte de compensation
 
-<sup>1</sup> Après l’adoption du compte d’Etat, le plafond des dépenses totales de l’année précédente est rectifié en fonction des recettes ordinaires effectives.[^17]
+<sup>1</sup> Après l’adoption du compte d’État, le plafond des dépenses totales de l’année précédente est rectifié en fonction des recettes ordinaires effectives.[^21]
 
-<sup>2</sup> Si les dépenses totales figurant au compte d’Etat sont supérieures ou inférieures au plafond des dépenses rectifié, la différence sera débitée d’un compte de compensation tenu hors du compte d’Etat ou sera créditée au compte en question.
+<sup>2</sup> Si les dépenses totales figurant au compte d’État sont supérieures ou inférieures au plafond des dépenses rectifié, la différence sera débitée d’un compte de compensation tenu hors du compte d’État ou sera créditée au compte en question.
 
 ###### Art. 17 Découvert du compte de compensation
 
@@ -256,9 +259,9 @@ Lors de l’adoption du budget ou de ses suppléments, l’Assemblée fédérale
 
 <sup>2</sup> Si le découvert dépasse 6 % des dépenses totales effectuées durant l’exercice comptable précédent, le dépassement est éliminé durant les trois exercices comptables suivants.
 
-###### Art. 17a[^18] Compte d’amortissement
+###### Art. 17a[^22] Compte d’amortissement
 
-<sup>1</sup> Les recettes et les dépenses extraordinaires figurant au compte d’Etat sont inscrites à titre de bonification ou de charge dans un compte d’amortissement tenu hors du compte d’Etat.
+<sup>1</sup> Les recettes et les dépenses extraordinaires figurant au compte d’État sont inscrites à titre de bonification ou de charge dans un compte d’amortissement tenu hors du compte d’État.
 
 <sup>2</sup>
 
@@ -267,7 +270,7 @@ Ne sont pas inscrites dans le compte d’amortissement:
 - a. les recettes extraordinaires affectées en vertu d’une loi;
 - b. les dépenses extraordinaires qui sont couvertes par des recettes au sens de la let. a.
 
-###### Art. 17b[^19] Découvert du compte d’amortissement
+###### Art. 17b[^23] Découvert du compte d’amortissement
 
 <sup>1</sup> Lorsque le compte d’amortissement se solde en fin d’exercice par un découvert, celui-ci est compensé au cours des six exercices suivants, moyennant un abaissement du plafond à fixer conformément aux art. 13 ou 15.
 
@@ -279,13 +282,13 @@ Ne sont pas inscrites dans le compte d’amortissement:
 
 <sup>5</sup> L’Assemblée fédérale fixe chaque année le montant de l’abaissement du plafond lors de l’adoption du budget.
 
-###### Art. 17c[^20] Economies à titre préventif
+###### Art. 17c[^24] Économies à titre préventif
 
 <sup>1</sup> Pour compenser les découverts prévisibles du compte d’amortissement, l’Assemblée fédérale peut abaisser le plafond à fixer conformément aux art. 13 ou 15 lors de l’adoption du budget.
 
 <sup>2</sup> L’abaissement du plafond est possible à condition que le compte de compensation au sens de l’art. 16 soit au moins équilibré.
 
-###### Art. 17d[^21] Bonification versée au compte d’amortissement
+###### Art. 17d[^25] Bonification versée au compte d’amortissement
 
 L’abaissement du plafond au sens des art. 17*b*, al. 1, ou 17*c* est bonifié au compte d’amortissement pour autant que la bonification ne grève pas le compte de compensation.
 
@@ -293,7 +296,7 @@ L’abaissement du plafond au sens des art. 17*b*, al. 1, ou 17*c* est bonifié 
 
 <sup>1</sup>
 
-Le Conseil fédéral procède à l’abaissement du plafond prévu aux art. 17, 17*b*, al. 1, ou 17*c*:[^22]
+Le Conseil fédéral procède à l’abaissement du plafond prévu aux art. 17, 17*b*, al. 1, ou 17*c*:[^26]
 
 - a. en arrêtant, dans son domaine de compétence, des économies supplémentaires;
 - b. en proposant à l’Assemblée fédérale les modifications légales requises par les économies supplémentaires; ce faisant il tient compte du droit de participation des cantons.
@@ -308,22 +311,22 @@ Le Conseil fédéral procède à l’abaissement du plafond prévu aux art. 17, 
 
 <sup>1</sup>
 
-Le Conseil fédéral établit une planification financière pluriannuelle comprenant les trois années suivant l’exercice budgétaire. Elle indique:[^23]
+Le Conseil fédéral établit une planification financière pluriannuelle comprenant les trois années suivant l’exercice budgétaire. Elle indique:[^27]
 
 - a. les besoins financiers pour la période concernée;
 - b. les moyens permettant de couvrir les besoins financiers présumés;
-- c. les charges et les revenus présumés;
-- d.[^24] les groupes de prestations ainsi que les objectifs de prestation et d’efficacité qui s’y rapportent.
+- c.[^28] les charges et revenus présumés ainsi que les dépenses et recettes d’investissement présumées;
+- d.[^29] les groupes de prestations ainsi que les objectifs de prestation et d’efficacité qui s’y rapportent.
 
 <sup>2</sup> Lorsque le Conseil fédéral demande à l’Assemblée fédérale de nouveaux crédits pour financer des objets non prévus dans la planification financière, il indique en même temps comment il compte financer cette nouvelle charge.
 
 <sup>3</sup> Le Conseil fédéral s’emploie à coordonner la planification financière de la Confédération avec celle des cantons.
 
-<sup>4</sup> Le contenu et la structure de la planification financière sont régis par les art. 143, al. 2, et 146, al. 4, de la loi du 13 décembre 2002 sur le Parlement[^25].[^26]
+<sup>4</sup> Le contenu et la structure de la planification financière sont régis par les art. 143, al. 2, et 146, al. 4, de la loi du 13 décembre 2002 sur le Parlement[^30].[^31]
 
 ###### Art. 20 Plafond des dépenses
 
-<sup>1</sup> Le plafond des dépenses est le volume maximum de crédits budgétaires que l’Assemblée fédérale affecte à certaines tâches pour une période pluriannuelle.[^27]
+<sup>1</sup> Le plafond des dépenses est le volume maximum de crédits budgétaires que l’Assemblée fédérale affecte à certaines tâches pour une période pluriannuelle.[^32]
 
 <sup>2</sup> Des plafonds des dépenses peuvent être fixés notamment lorsque les crédits sont alloués et payés la même année, qu’il existe une marge d’appréciation et qu’il est indiqué de gérer les charges et les investissements à long terme.
 
@@ -351,7 +354,7 @@ Des crédits d’engagement sont requis notamment pour:
 
 <sup>5</sup> Les besoins financiers consécutifs à des engagements doivent être inscrits au budget à titre de charge ou de dépense d’investissement.
 
-###### Art. 22 Evaluation
+###### Art. 22 Évaluation
 
 <sup>1</sup> Les crédits d’engagement sont évalués sur la base de comptes établis avec soin et dans les règles.
 
@@ -377,7 +380,7 @@ L’unité administrative tient pour chaque crédit un contrôle indiquant les e
 
 ###### Art. 26 Décompte
 
-<sup>1</sup> Le Conseil fédéral indique l’état des crédits d’engagement lors de la présentation du compte d’Etat.
+<sup>1</sup> Le Conseil fédéral indique l’état des crédits d’engagement lors de la présentation du compte d’État.
 
 <sup>2</sup> Les crédits d’engagement inutilisés sont périmés dès que le projet est réalisé.
 
@@ -389,7 +392,7 @@ L’unité administrative tient pour chaque crédit un contrôle indiquant les e
 
 <sup>3</sup> Les paiements ne sauraient en aucun cas dépasser le crédit d’engagement initial.
 
-###### Art. 28[^28] Urgence
+###### Art. 28[^33] Urgence
 
 <sup>1</sup> Si un projet doit être exécuté sans délai, le Conseil fédéral peut autoriser sa mise en chantier ou sa poursuite avant que le crédit d’engagement nécessaire ne soit ouvert. Il requiert au préalable l’assentiment de la Délégation des finances des Chambres fédérales (Délégation des finances).
 
@@ -408,18 +411,18 @@ L’unité administrative tient pour chaque crédit un contrôle indiquant les e
 L’Assemblée fédérale peut fixer pour chaque groupe de prestations:
 
 - a. des objectifs, des paramètres et des valeurs cibles;
-- b. un cadre financier.[^29]
+- b. un cadre financier.[^34]
 
 <sup>3</sup>
 
 Le cadre financier porte sur:
 
 - a. les charges et les revenus;
-- b. les dépenses et les recettes d’investissement.[^30]
+- b. les dépenses et les recettes d’investissement.[^35]
 
 ###### Art. 30 Contenu
 
-<sup>1</sup> Le budget est établi selon le contenu et la structure du compte d’Etat mais ne présente pas de compte des flux de fonds, de bilan et d’état du capital propre.[^31]
+<sup>1</sup> Le budget est établi selon le contenu et la structure du compte d’État. Il ne présente cependant pas de compte des flux de fonds, de bilan, d’état du capital propre ni d’annexe.[^36]
 
 <sup>2</sup>
 
@@ -434,11 +437,11 @@ Il comprend:
 Les montants mentionnés à l’al. 2, let. a et b, sont ventilés selon:
 
 - a. les unités administratives;
-- b. l’utilisation prévue et l’origine des fonds.[^32]
+- b. l’utilisation prévue et l’origine des fonds.[^37]
 
 <sup>4</sup> Dans le message sur le budget, le Conseil fédéral présente un aperçu des diverses positions budgétaires qu’il a introduites, supprimées, séparées ou réunies depuis l’année précédente.
 
-###### Art. 30a[^33] Enveloppes budgétaires
+###### Art. 30a[^38] Enveloppes budgétaires
 
 <sup>1</sup> Les unités administratives sont gérées par enveloppes budgétaires dans leur domaine propre.
 
@@ -466,7 +469,7 @@ Une unité administrative peut dépasser le montant des charges et des dépenses
 
 <sup>2</sup> Pour le reste, les principes énoncés à l’art. 47 sont applicables par analogie.
 
-###### Art. 32 Evaluation des crédits
+###### Art. 32 Évaluation des crédits
 
 <sup>1</sup> Les crédits sont évalués selon un calcul rigoureux des besoins prévisibles.
 
@@ -474,7 +477,7 @@ Une unité administrative peut dépasser le montant des charges et des dépenses
 
 <sup>3</sup> Lorsqu’une mesure s’étend sur plusieurs années, le total présumé de la charge ou de l’investissement est indiqué dans l’exposé des motifs relatif au crédit demandé.
 
-###### Art. 32a[^34] Réserves
+###### Art. 32a[^39] Réserves
 
 <sup>1</sup>
 
@@ -486,61 +489,55 @@ Les unités administratives peuvent constituer des réserves:
   - 1. qu’elles réalisent des revenus supplémentaires nets provenant de prestations supplémentaires non budgétisées, ou
   - 2. qu’elles enregistrent des charges ou des dépenses d’investissement inférieures à celles prévues au budget en optimisant la fourniture de prestations.
 
-<sup>2</sup> L’Assemblée fédérale se prononce sur la constitution de réserves avec le compte d’Etat.
+<sup>2</sup> L’Assemblée fédérale se prononce sur la constitution de réserves avec le compte d’État.
 
-###### Art. 33 Suppléments ordinaires
+###### Art. 33[^40] Crédits supplémentaires
 
-<sup>1</sup> Un crédit supplémentaire est demandé pour une charge ou une dépense d’investissement pour laquelle le crédit budgétaire fait défaut ou ne suffit pas.
+<sup>1</sup> Le Conseil fédéral demande des crédits supplémentaires à l’Assemblée fédérale pour les charges ou les dépenses d’investissement pour lesquelles les crédits budgétaires font défaut ou ne suffisent pas.
 
-<sup>2</sup> Le Conseil fédéral soumet périodiquement les demandes de crédits supplémentaires à l’Assemblée fédérale.
+<sup>2</sup> Il soumet périodiquement les demandes de crédits supplémentaires à l’Assemblée fédérale.
+
+###### Art. 34[^41] Crédits supplémentaires urgents
+
+<sup>1</sup> Avant l’autorisation de l’Assemblée fédérale, le Conseil fédéral ne peut arrêter des charges ou des dépenses d’investissement au sens de l’art. 33 que s’il lui est impossible de les reporter et qu’il a l’assentiment de la Délégation des finances.
+
+<sup>2</sup> Il soumet à l’approbation ultérieure de l’Assemblée fédérale les charges et dépenses d’investissement urgentes qu’il a arrêtées avec l’assentiment de la Délégation des finances en même temps que la demande de crédits supplémentaires suivante.
+
+<sup>3</sup> Si la charge ou la dépense d’investissement est supérieure à 500 millions de francs et qu’un quart des membres d’un conseil ou le Conseil fédéral demande, dans un délai d’une semaine après l’assentiment de la Délégation des finances, la convocation de l’Assemblée fédérale en session extraordinaire en vue de son approbation ultérieure, cette session a lieu pendant la troisième semaine qui suit le dépôt de la demande de convocation.
+
+###### Art. 35[^42] Limitation des crédits supplémentaires
+
+Le montant total des crédits supplémentaires au budget ne doit si possible pas dépasser le montant total des parts de crédits qui ne seront probablement pas utilisées.
+
+###### Art. 36[^43] Dépassements de crédits
+
+<sup>1</sup> Si les délais ne permettent pas au Conseil fédéral de demander des crédits supplémentaires pour des charges ou des dépenses d’investissement, il peut dépasser les crédits autorisés avec l’assentiment préalable de la Délégation des finances. L’assentiment n’est pas nécessaire lorsque le montant de la charge ou de la dépense d’investissement ne dépasse pas 5 millions de francs.
+
+<sup>2</sup> Dans le domaine propre de l’administration, les crédits budgétaires visés à l’art. 30*a*, al. 1 à 3 et 5, peuvent être dépassés de 1 %, mais au maximum de 10 millions de francs, sans crédits supplémentaires ni assentiment de la Délégation des finances.
 
 <sup>3</sup>
 
-Ne doivent pas faire l’objet d’une demande de crédit supplémentaire:
+Les dépassements de crédit sont autorisés sans que le Conseil fédéral doive préalablement demander des crédits supplémentaires à l’Assemblée fédérale ou solliciter l’assentiment de la Délégation des finances pour les charges et dépenses d’investissement suivantes:
 
-- a. les parts de tiers non budgétisées à des recettes;
-- b.[^35] les apports à des fonds provenant de recettes affectées;
-- c.[^36] les amortissements, les réévaluations et les provisions non budgétisés.
+- a. les parts de tiers à des recettes déterminées, prévues par la Constitution ou une loi;
+- b. les apports aux fonds visés à l’art. 52, s’ils proviennent de recettes affectées ou sont fixés dans la loi;
+- c. l’utilisation de recettes affectées pour l’accomplissement d’une tâche déterminée et leur attribution aux financements spéciaux au sens de l’art. 53, s’il existe une obligation en prestations;
+- d. les contributions aux assurances sociales si elles sont liées à l’évolution des recettes de la taxe sur la valeur ajoutée ou fixées dans la loi;
+- e. le dépassement des enveloppes budgétaires au sens de l’art. 30*a*, al. 4;
+- f. les amortissements et les réévaluations;
+- g. les charges dues à des différences de cours de devises étrangères ou à une réduction de la circulation monétaire.
 
-###### Art. 34[^37] Suppléments urgents
+<sup>4</sup> Le Conseil fédéral peut dépasser d’autres crédits sans demande de crédit supplémentaire ni assentiment de la Délégation des finances si l’arrêté fédéral concernant le budget ou un crédit supplémentaire le prévoit et si le Conseil fédéral ne dispose que d’un faible pouvoir d’appréciation pour les charges et les dépenses d’investissement.
 
-<sup>1</sup> Le Conseil fédéral peut arrêter une charge ou une dépense d’investissement avant l’ouverture du crédit supplémentaire par l’Assemblée fédérale lorsque cette charge ou cette dépense ne peut être ajournée et que le crédit fait défaut ou ne suffit pas. Il requiert au préalable l’assentiment de la Délégation des finances.
+<sup>5</sup> Il soumet tous les dépassements de crédit à l’Assemblée fédérale pour approbation ultérieure dans le cadre du compte d’État.
 
-<sup>2</sup> Il soumet à l’approbation ultérieure de l’Assemblée fédérale les charges et dépenses d’investissement urgentes qu’il a décidées, avec l’assentiment de la Délégation des finances, avec le prochain supplément du budget; lorsque cela n’est plus possible, il les lui soumet à titre de dépassement de crédit avec le compte d’Etat.
+###### Art. 37[^44] Reports de crédits
 
-<sup>3</sup>
+<sup>1</sup> Lorsque la réalisation d’investissements, de projets ou de mesures a pris du retard, le Conseil fédéral peut reporter à l’année suivante des crédits budgétaires et des crédits supplémentaires ouverts par l’Assemblée fédérale qui n’ont pas été entièrement utilisés.
 
-Il peut soumettre à l’approbation ultérieure de l’Assemblée fédérale les charges ou dépenses d’investissement urgentes qui n’ont pas reçu l’assentiment préalable de la Délégation des finances lorsque les conditions suivantes sont réunies:
+<sup>2</sup> Il adresse un rapport sur les reports de crédits à l’Assemblée fédérale dans le cadre du compte d’État.
 
-- a. un dépassement de crédit est nécessaire;
-- b. le montant n’excède pas 5 millions de francs par charge ou dépense d’investissement.
-
-<sup>4</sup> Si la charge ou la dépense d’investissement est supérieure à 500 millions de francs et que, en vue de son approbation ultérieure, la convocation de l’Assemblée fédérale en session extraordinaire est demandée dans un délai d’une semaine après l’assentiment de la Délégation des finances, cette session a lieu pendant la troisième semaine qui suit le dépôt de la demande de convocation.
-
-###### Art. 35[^38] Dépassement de crédits
-
-L’Assemblée fédérale approuve après coup, avec le compte d’Etat:
-
-- a. le dépassement des enveloppes budgétaires selon l’art. 30*a*, al. 4;
-- b.
-  les charges suivantes, pour autant qu’elles n’aient pas été budgétisées:
-  - 1. les passifs de régularisation,
-  - 2. les charges dues à des différences de cours de devises étrangères ou à une réduction de la circulation monétaire,
-  - 3. les contributions aux assurances sociales si elles sont liées par la loi à l’évolution des recettes de la taxe sur la valeur ajoutée,
-  - 4. les apports au fonds d’infrastructure ferroviaire qui proviennent du budget général de la Confédération;
-- c. les suppléments urgents qui ne peuvent lui être soumis avec le prochain supplément du budget (art. 34, al. 2).
-
-###### Art. 36 Reports de crédits
-
-<sup>1</sup> Lorsque la réalisation de projets d’investissement, de mesures ou de projets a pris du retard, le Conseil fédéral peut reporter à l’année suivante des crédits budgétaires et des crédits supplémentaires ouverts par l’Assemblée fédérale qui n’ont pas été entièrement utilisés.
-
-<sup>2</sup> Le Conseil fédéral établit un rapport sur les reports de crédits à l’intention de l’Assemblée fédérale dans les messages sur les crédits supplémentaires ou, lorsque cela n’est pas possible, dans le compte d’Etat.
-
-###### Art. 37 Limitation des crédits supplémentaires
-
-Les suppléments au budget ne doivent pas, dans la mesure du possible, dépasser le montant total des parts de crédits qui ne seront probablement pas utilisées.
-
-## Section 6[^39] Blocage et libération de crédits
+## Section 6[^45] Blocage et libération de crédits
 
 ###### Art. 37a Blocage de crédits
 
@@ -559,9 +556,9 @@ Le Conseil fédéral est autorisé à lever totalement ou partiellement, dans le
 - a. une grave récession l’exige;
 - b. des paiements doivent être effectués en raison d’une obligation légale ou d’une promesse formelle.
 
-<sup>2</sup> La libération des crédits pour cause de grave récession est soumise à l’approbation de l’Assemblée fédérale. Le Conseil fédéral établit un rapport sur les autres libérations dans les messages sur les crédits supplémentaires ou dans le compte d’Etat.
+<sup>2</sup> La libération des crédits pour cause de grave récession est soumise à l’approbation de l’Assemblée fédérale. Le Conseil fédéral établit un rapport sur les autres libérations dans les messages sur les crédits supplémentaires ou dans le compte d’État.
 
-# Chapitre 4 Gestion financière de l’administration[^40]
+# Chapitre 4 Gestion financière de l’administration[^46]
 
 ###### Art. 38 Principes régissant la tenue des comptes
 
@@ -590,11 +587,11 @@ Le Conseil fédéral prend les mesures permettant de:
 
 <sup>4</sup> Des paiements entre unités administratives de la Confédération sont autorisés dans la mesure où ils sont nécessaires pour déterminer les charges et les revenus ou pour exécuter les tâches efficacement.
 
-###### Art. 41 Prestations commerciales; principe[^41]
+###### Art. 41 Prestations commerciales; principe[^47]
 
 Les unités administratives ne peuvent fournir des prestations commerciales à des tiers que si une loi les y autorise.
 
-###### Art. 41a[^42] Prestations commerciales; autorisations
+###### Art. 41a[^48] Prestations commerciales; autorisations
 
 <sup>1</sup>
 
@@ -615,75 +612,41 @@ Une unité administrative bénéficiant d’une autorisation peut fournir des pr
 
 <sup>3</sup> Les prestations commerciales sont fournies à des prix permettant au moins de couvrir les coûts calculés sur la base d’une comptabilité analytique. Le département compétent peut autoriser des dérogations pour certaines prestations à condition qu’elles n’entrent pas en concurrence avec le secteur privé.
 
-###### Art. 42 à 46[^43]
+###### Art. 42 à 46[^49]
 
-# Chapitre 5 Etablissement des comptes
+# Chapitre 5 Établissement des comptes
 
-## Section 1 Principes et normes
+# Section 1[^50] Comptes annuels de la Confédération
 
-###### Art. 47 Principes
+###### Art. 47 But et principes
 
-<sup>1</sup> Les comptes sont établis de manière à présenter un état de la fortune, des finances et des revenus conforme à la réalité.
-
-<sup>2</sup> Ils sont établis selon les principes de l’importance, de la clarté, de la permanence des méthodes comptables et du produit brut.
-
-###### Art. 48 Normes
-
-<sup>1</sup> L’établissement des comptes est régi par des normes généralement reconnues.
-
-<sup>2</sup> Le Conseil fédéral règle les modalités. Il consulte préalablement les commissions des finances.
-
-<sup>3</sup> Toute dérogation à ces normes est expressément motivée dans l’annexe des comptes annuels.
-
-<sup>4</sup> Le Conseil fédéral s’emploie à harmoniser les normes de présentation des comptes de la Confédération, des cantons et des communes. Il peut allouer des contributions afin d’encourager cette harmonisation.[^44]
-
-## Section 2 Etablissement du bilan et évaluation
-
-###### Art. 49 Principes régissant l’établissement du bilan
-
-<sup>1</sup>
-
-Les éléments de fortune sont inscrits à l’actif aux conditions suivantes:
-
-- a. ils ont une utilité économique future ou servent directement à l’exécution de tâches publiques;
-- b. leur valeur peut être déterminée de manière fiable.
-
-<sup>2</sup> Les engagements existants sont inscrits au passif lorsque leur réalisation risque d’entraîner une sortie de fonds.
-
-<sup>3</sup> Des provisions sont constituées en vue de couvrir des engagements existants dont la date d’exécution ou le montant des sorties de fonds qu’ils entraîneront sont indéterminés.
-
-<sup>4</sup> Si des normes généralement reconnues l’exigent, les garanties financières et les cautions sont inscrites au passif du bilan.[^45]
-
-###### Art. 50[^46] Principes d’évaluation
-
-<sup>1</sup> Le patrimoine financier est inscrit au bilan à la valeur vénale ou au coût d’acquisition amorti.
+<sup>1</sup> Les comptes annuels de la Confédération doivent fournir une présentation conforme à la réalité de l’état de la fortune, des finances et des revenus.
 
 <sup>2</sup>
 
-Le patrimoine administratif est inscrit au bilan:
+Leur établissement repose sur les principes suivants garantissant la régularité de la tenue des comptes:
 
-- a. à la valeur d’acquisition, déduction faite des amortissements et des réévaluations, ou à la valeur vénale;
-- b.
-  en cas de participations:
-  - 1. pour les participations importantes: au prorata de la part détenue par la Confédération dans le capital propre de l’entreprise,
-  - 2. pour les autres participations: à la valeur vénale ou, si celle-ci ne peut pas être déterminée, à la valeur d’acquisition.
+- a. la pertinence;
+- b. la fiabilité;
+- c. la clarté;
+- d. le respect des délais;
+- e. le produit brut;
+- f. la vérifiabilité;
+- g. la permanence des méthodes comptables.
 
-<sup>3</sup> Les engagements financiers sont inscrits au bilan à la valeur vénale ou au coût d’acquisition amorti.
+###### Art. 48 Normes
 
-<sup>4</sup> L’inscription au bilan est régie par le principe de l’évaluation individuelle.
+<sup>1</sup> L’établissement des comptes annuels de la Confédération est régi par les normes comptables internationales pour le secteur public (IPSAS) édictées par le Conseil des normes comptables internationales du secteur public.
 
-###### Art. 51 Amortissements et réévaluations
+<sup>2</sup> Le Conseil fédéral règle les dérogations substantielles aux IPSAS dans les dispositions d’exécution. Il consulte préalablement les commissions des finances.
 
-<sup>1</sup>
+<sup>3</sup> Il motive toute dérogation aux IPSAS dans l’annexe des comptes annuels.
 
-Les immobilisations corporelles figurant au bilan sont amorties:
+<sup>4</sup> Il s’emploie à harmoniser les normes de présentation des comptes de la Confédération, des cantons et des communes. Il peut allouer des contributions afin d’encourager cette harmonisation.
 
-- a. selon la planification: pour tenir compte des moins-values dues à leur utilisation ordinaire;
-- b. sans planification: pour tenir compte d’autres moins-values.
+## Section 2 …
 
-<sup>2</sup> Le bilan est corrigé en cas de dépréciation des avoirs et des participations. Les réévaluations à la baisse n’ont aucun effet sur les prétentions de la Confédération envers des tiers.
-
-<sup>3</sup> Les amortissements non planifiés et les réévaluations sont effectués dès que la dépréciation est prévisible.
+###### Art. 49 à 51[^51]
 
 ## Section 3 Modes de financement spéciaux
 
@@ -695,7 +658,7 @@ Les immobilisations corporelles figurant au bilan sont amorties:
 
 <sup>3</sup> Les charges et les revenus sont inscrits au bilan hors du compte de résultats.
 
-<sup>4</sup> La comptabilité des fonds spéciaux, y compris les fonds tenant des comptes spéciaux selon l’art. 5, let. b, est régie selon les dispositions de la présente loi.[^47]
+<sup>4</sup> La comptabilité des fonds spéciaux, y compris les fonds tenant des comptes spéciaux selon l’art. 5, let. b, est régie selon les dispositions de la présente loi.[^52]
 
 ###### Art. 53 Financements spéciaux
 
@@ -703,28 +666,21 @@ Les immobilisations corporelles figurant au bilan sont amorties:
 
 <sup>2</sup> Les dépenses qui ne servent pas à acquérir des éléments de fortune ne peuvent être inscrites à l’actif que si elles doivent être couvertes au moyen de recettes affectées.
 
-###### Art. 54[^48]
+###### Art. 54[^53]
 
 ## Section 4 Compte consolidé
 
-###### Art. 55
+###### Art. 55[^54]
 
-<sup>1</sup>
+<sup>1</sup> Le Conseil fédéral établit chaque année un compte consolidé. Il le soumet à l’Assemblée fédérale en même temps que le compte d’État.
 
-Sont regroupés sur le plan comptable, selon le principe de la consolidation globale, pour l’examen du compte d’Etat:
+<sup>2</sup> Le compte consolidé de la Confédération fournit une présentation conforme à la réalité de l’état de la fortune, des finances et des revenus, abstraction faite des transferts internes. Il est régi par les IPSAS.
 
-- a. les institutions et les unités administratives qui figurent dans les comptes de la Confédération (art. 5, let. a, ch. 3);
-- b. les unités administratives et les fonds de la Confédération qui soumettent un compte spécial à l’Assemblée fédérale dans le cadre du compte d’Etat (art. 5, let. b);
-- c. les unités de l’administration fédérale décentralisée qui tiennent leur propre comptabilité.
+<sup>3</sup> Le périmètre de consolidation est déterminé par le principe de contrôle défini dans les IPSAS. Le Conseil fédéral peut élargir le périmètre de consolidation dans les dispositions d’exécution lorsqu’il existe un rapport étroit avec les finances fédérales.
 
-<sup>2</sup>
+<sup>4</sup> Le Conseil fédéral motive toute dérogation aux IPSAS dans l’annexe du compte consolidé.
 
-Le Conseil fédéral peut, par une ordonnance:
-
-- a. exclure de la consolidation globale des unités de l’administration fédérale décentralisée qui tiennent leur propre comptabilité ou leur prescrire des principes pour l’établissement de leurs comptes;
-- b.[^49] inclure dans la consolidation globale d’autres organisations en rapport étroit avec les finances fédérales.
-
-<sup>3</sup> Le compte consolidé donne une vue d’ensemble de l’état de la fortune, des finances et des revenus, abstraction faite des transferts internes. Les participations importantes peuvent être consolidées selon la méthode de la mise en équivalence.[^50]
+<sup>5</sup> Les principes du compte annuel définis à l’art. 47, al. 2, sont applicables par analogie.
 
 # Chapitre 6 Tâches et compétences de l’administration fédérale
 
@@ -739,7 +695,7 @@ Ils assument notamment les tâches suivantes:
 - a. ils planifient, dirigent et coordonnent la gestion financière dans leur domaine;
 - b. ils veillent à la clarté des finances des unités administratives qui leur sont subordonnées et à la qualité de la comptabilité dans leur domaine de compétence;
 - c. ils émettent, au besoin, des directives complémentaires en vue de mettre en œuvre les objectifs du Conseil fédéral, du Département fédéral des finances (DFF) et de l’Administration fédérale des finances (AFF);
-- d. ils assistent le DFF lors de l’établissement du budget et de ses suppléments ainsi que du compte d’Etat et du plan financier.
+- d. ils assistent le DFF lors de l’établissement du budget et de ses suppléments ainsi que du compte d’État et du plan financier.
 
 ###### Art. 57 Unités administratives
 
@@ -755,7 +711,7 @@ Ils assument notamment les tâches suivantes:
 
 <sup>1</sup> Le DFF gère les finances de la Confédération et veille à ce que la vue d’ensemble en soit assurée.
 
-<sup>2</sup> Il prépare à l’intention du Conseil fédéral le budget et ses suppléments, ainsi que le compte d’Etat et le plan financier; il contrôle les demandes de crédits et l’estimation des recettes.
+<sup>2</sup> Il prépare à l’intention du Conseil fédéral le budget et ses suppléments, ainsi que le compte d’État et le plan financier; il contrôle les demandes de crédits et l’estimation des recettes.
 
 <sup>3</sup> Il examine à l’intention du Conseil fédéral tous les projets ayant des incidences financières sous l’angle de leur rentabilité, de leur efficacité et de leur impact financier.
 
@@ -775,24 +731,26 @@ L’AFF est habilitée:
   - 2. lors du dépôt de conclusions civiles,
   - 3. en matière de droit de la poursuite pour dettes et de la faillite;
 - b. à renoncer au recouvrement de créances contestées si celui-ci paraît voué à l’échec ou si le coût est disproportionné par rapport au montant litigieux;
-- c. à demander des informations sur le revenu et la fortune de débiteurs défaillants aux autorités compétentes, y compris aux autorités fiscales fédérales, cantonales et communales, afin de faire valoir des prétentions de droit public.[^51]
+- c. à demander des informations sur le revenu et la fortune de débiteurs défaillants aux autorités compétentes, y compris aux autorités fiscales fédérales, cantonales et communales, afin de faire valoir des prétentions de droit public.[^55]
 
 <sup>3</sup>
 
 Faute de pouvoir obtenir un meilleur résultat pour la Confédération, l’AFF peut, indépendamment de dispositions spéciales:
 
 - a. approuver des concordats;
-- b. remettre à des débiteurs des actes de défaut de biens et des certificats d’insuffisance de gage au-dessous de leur valeur nominale.[^52]
+- b. remettre à des débiteurs des actes de défaut de biens et des certificats d’insuffisance de gage au-dessous de leur valeur nominale.[^56]
 
 ###### Art. 60 Trésorerie centrale et emprunt de fonds
 
-<sup>1</sup> L’AFF gère la trésorerie centrale des institutions et unités d’administrations assujetties à la présente loi et veille à leur constante solvabilité.[^53]
+<sup>1</sup> L’AFF gère la trésorerie centrale des institutions et unités d’administrations assujetties à la présente loi et veille à leur constante solvabilité.[^57]
 
 <sup>2</sup> L’AFF est autorisée à emprunter des fonds sur le marché monétaire et le marché des capitaux pour assurer les paiements.
 
-<sup>3</sup> Le plan financier et le budget présentent chaque année un rapport prévisionnel sur la situation de la trésorerie et de l’emprunt de fonds; le compte d’Etat en donne un compte-rendu.
+<sup>2bis</sup> Elle émet ses emprunts sous la forme de titres intermédiés sur la base de certificats globaux ou de droits-valeurs au sens des art. 973*b* et 973*c* du code des obligations[^58]. Elle peut convertir les certificats globaux en droits-valeurs et inversement en tout temps et sans l’assentiment des créanciers. Elle dispose également de ce droit de conversion pour les emprunts qui sont déjà en cours avant l’entrée en vigueur de la présente disposition.[^59]
 
-###### Art. 60a[^54] Caisse d’épargne du personnel fédéral
+<sup>3</sup> Le plan financier et le budget présentent chaque année un rapport prévisionnel sur la situation de la trésorerie et de l’emprunt de fonds; le compte d’État en donne un compte-rendu.
+
+###### Art. 60a[^60] Caisse d’épargne du personnel fédéral
 
 <sup>1</sup> L’AFF gère la Caisse d’épargne du personnel fédéral (CEPF) dans le cadre de la trésorerie fédérale, à des fins d’acquisition de fonds par la Confédération et d’encouragement de l’épargne. Elle peut confier la gestion de la CEPF à des tiers.
 
@@ -808,7 +766,7 @@ Des comptes peuvent être gérés pour:
 
 <sup>4</sup> La Confédération répond des engagements de la CEPF et prend en charge les coûts de cette dernière, dans la mesure où ils ne sont pas couverts par les clients.
 
-###### Art. 60b[^55] Relation de compte
+###### Art. 60b[^61] Relation de compte
 
 <sup>1</sup> Sauf dispositions contraires de la présente loi ou du droit d’exécution, les relations de compte de la CEPF sont régies par le droit privé. Les litiges entre la CEPF et ses clients sont du ressort des tribunaux civils.
 
@@ -825,7 +783,7 @@ La CEPF peut résilier la relation de compte en particulier:
 
 <sup>5</sup> Elle peut exiger, pour la fourniture de ses prestations de service, des prix couvrant les coûts.
 
-###### Art. 60c[^56] Traitement des données
+###### Art. 60c[^62] Traitement des données
 
 <sup>1</sup>
 
@@ -839,7 +797,7 @@ La CEPF traite, sur papier et dans un système d’information, les données con
 
 <sup>3</sup> Les employés de la CEPF peuvent, pour l’exécution de leurs tâches, transmettre des données personnelles, y compris des données personnelles sensibles et des profils de la personnalité, à leurs supérieurs directs, même si ces derniers ne sont pas des employés de la CEPF.
 
-<sup>4</sup> La CEPF échange régulièrement avec l’Office fédéral du personnel, d’autres employeurs des clients et PUBLICA des données personnelles afin, d’une part, de déterminer si la personne concernée a le droit de détenir un compte et, d’autre part, de remplir les obligations qui lui incombent en vertu de la loi du 10 octobre 1997 sur le blanchiment d’argent[^57]. L’échange de données est réciproque.
+<sup>4</sup> La CEPF échange régulièrement avec l’Office fédéral du personnel, d’autres employeurs des clients et PUBLICA des données personnelles afin, d’une part, de déterminer si la personne concernée a le droit de détenir un compte et, d’autre part, de remplir les obligations qui lui incombent en vertu de la loi du 10 octobre 1997 sur le blanchiment d’argent[^63]. L’échange de données est réciproque.
 
 <sup>5</sup> La CEPF est responsable de la protection des données et de la sécurité du système d’information.
 
@@ -879,50 +837,56 @@ Il détermine notamment:
 - c. les méthodes et les taux d’amortissement;
 - d. les sous-catégories des crédits budgétaires et des crédits d’engagement.
 
-###### Art. 63a[^58] Evaluation du nouveau modèle de gestion de l’administration fédérale
+###### Art. 63a[^64] Évaluation du nouveau modèle de gestion de l’administration fédérale
 
 Le Conseil fédéral présente à l’Assemblée fédérale, au plus tard six ans après l’entrée en vigueur de la modification du 26 septembre 2014, un rapport d’évaluation relatif à la mise en œuvre et à l’efficacité du nouveau modèle de gestion de l’administration fédérale.
 
 ###### Art. 64 Abrogation du droit en vigueur
 
-La loi fédérale du 6 octobre 1989 sur les finances de la Confédération[^59] est abrogée.
+La loi fédérale du 6 octobre 1989 sur les finances de la Confédération[^65] est abrogée.
 
 ###### Art. 65 Modification du droit en vigueur
 
-…[^60]
+…[^66]
 
-###### Art. 66[^61] Dispositions transitoires de la modification du 20 mars 2009
+###### Art. 66[^67] Dispositions transitoires de la modification du 20 mars 2009
 
-<sup>1</sup> A l’entrée en vigueur de la présente modification, le solde du compte de compensation au sens de l’art. 16, al. 2, diminue de 1 milliard de francs.
+<sup>1</sup> À l’entrée en vigueur de la présente modification, le solde du compte de compensation au sens de l’art. 16, al. 2, diminue de 1 milliard de francs.
 
 <sup>2</sup> L’art. 17*a* s’applique à toutes les recettes et dépenses extraordinaires de l’exercice en cours à l’entrée en vigueur de la présente modification.
 
-###### Art. 66a[^62] Dispositions transitoires de la modification du 26 septembre 2014
+###### Art. 66a[^68] Dispositions transitoires de la modification du 26 septembre 2014
 
 <sup>1</sup>
 
 L’ancien droit reste applicable:
 
 - a. à l’exécution du dernier budget adopté avant l’entrée en vigueur de la présente modification;
-- b. au projet, à la diffusion et à la réception du compte d’Etat correspondant.
+- b. au projet, à la diffusion et à la réception du compte d’État correspondant.
 
 <sup>2</sup>
 
-Pour les unités administratives gérées par mandat de prestations et enveloppe budgétaire selon l’art. 44 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^63], le Conseil fédéral proroge jusqu’à l’entrée en vigueur de la présente modification les mandats de prestations arrivant à échéance à la fin de l’année 2015. Au moment de cette prorogation, il peut:
+Pour les unités administratives gérées par mandat de prestations et enveloppe budgétaire selon l’art. 44 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^69], le Conseil fédéral proroge jusqu’à l’entrée en vigueur de la présente modification les mandats de prestations arrivant à échéance à la fin de l’année 2015. Au moment de cette prorogation, il peut:
 
 - a. adapter les mandats de prestations en fonction des nouvelles conditions;
 - b. renoncer à la consultation des commissions parlementaires compétentes prévue à l’art. 44, al. 3, LOGA.
 
-###### Art. 66b[^64] Disposition transitoire de la modification du 19 juin 2015
+###### Art. 66b[^70] Disposition transitoire de la modification du 19 juin 2015
 
 <sup>1</sup>
 
 Le droit en vigueur reste applicable:
 
 - a. à l’exécution du dernier budget adopté avant l’entrée en vigueur de la présente modification;
-- b. à l’établissement, à la diffusion et à la réception du compte d’Etat correspondant.
+- b. à l’établissement, à la diffusion et à la réception du compte d’État correspondant.
 
-<sup>2</sup> A la clôture du compte d’Etat 2016, l’Assemblée fédérale corrige le solde du compte de compensation au sens de l’art. 16, al. 2, en en déduisant la différence cumulée entre 2007 et 2016 par rapport à une comptabilisation par exercice des agios et disagios réalisés sur les emprunts de la Confédération.
+<sup>2</sup> À la clôture du compte d’État 2016, l’Assemblée fédérale corrige le solde du compte de compensation au sens de l’art. 16, al. 2, en en déduisant la différence cumulée entre 2007 et 2016 par rapport à une comptabilisation par exercice des agios et disagios réalisés sur les emprunts de la Confédération.
+
+###### Art. 66c[^71] Dispositions transitoires de la modification du 19 mars 2021
+
+<sup>1</sup> L’Assemblée fédérale corrige le solde du compte de compensation au sens de l’art. 16, al. 2, à la clôture du premier compte d’État qui suit l’entrée en vigueur de la modification du 19 mars 2021. L’ampleur de la correction correspond à la différence entre le montant des comptabilisations déjà effectuées et le montant qui aurait été atteint si le nouveau droit avait été appliqué à partir de 2007.
+
+<sup>2</sup> L’Assemblée fédérale corrige le solde du compte d’amortissement au sens de l’art. 17*a*, al. 1, à la clôture du premier compte d’État qui suit l’entrée en vigueur de la présente modification. L’ampleur de la correction correspond à la différence entre le montant des comptabilisations déjà effectuées et le montant qui aurait été atteint si le nouveau droit avait été appliqué à partir de 2010.
 
 ###### Art. 67 Référendum et entrée en vigueur
 
@@ -930,76 +894,83 @@ Le droit en vigueur reste applicable:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mai 2006[^65]
+Date de l’entrée en vigueur: 1<sup>er</sup> mai 2006[^72]
 
-Art. 55: 1<sup>er</sup> janvier 2009[^66]
+Art. 55: 1<sup>er</sup> janvier 2009[^73]
 
-Art. 41: 1<sup>er</sup> janvier 2011[^67]
+Art. 41: 1<sup>er</sup> janvier 2011[^74]
 
 [^1]: RS 101
 [^2]: FF 2005 5
 [^3]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
 [^4]: Introduite par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^5]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
 [^6]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^8]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^9]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^10]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^11]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^12]: Abrogée par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), avec effet au 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^13]: Abrogée par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), avec effet au 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^14]: Introduite par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^15]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^16]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
-[^18]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
-[^19]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
-[^20]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
-[^21]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
-[^22]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
-[^23]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^24]: Introduite par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^25]: RS 171.10
-[^26]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^7]: Abrogée par le ch. I de la LF du 19 mars 2021, avec effet au 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^8]: Introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^9]: Abrogé par le ch. I de la LF du 19 mars 2021, avec effet au 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^11]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération) (RO 2015 4009;FF 2014 9127). Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^12]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^14]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^15]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^16]: Abrogée par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), avec effet au 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^17]: Abrogée par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), avec effet au 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^18]: Introduite par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^19]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^20]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
+[^22]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
+[^23]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
+[^24]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
+[^25]: Introduit par le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
 [^27]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^28]: Nouvelle teneur selon le ch. I 3 de la LF du 17 déc. 2010 sur la sauvegarde de la démocratie, de l’Etat de droit et de la capacité d’action dans les situations extraordinaires, en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
-[^29]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^30]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^31]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^28]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^29]: Introduite par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^30]: RS 171.10
+[^31]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
 [^32]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^33]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^33]: Nouvelle teneur selon le ch. I 3 de la LF du 17 déc. 2010 sur la sauvegarde de la démocratie, de l’Etat de droit et de la capacité d’action dans les situations extraordinaires, en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
 [^34]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^35]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^36]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-[^37]: Nouvelle teneur selon le ch. I 3 de la LF du 17 déc. 2010 sur la sauvegarde de la démocratie, de l’Etat de droit et de la capacité d’action dans les situations extraordinaires, en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
-[^38]: Nouvelle teneur selon le ch. III de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^39]: Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2008 321; FF 2007 297).
-[^40]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-[^42]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-[^43]: Abrogés par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), avec effet au 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^44]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^45]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^46]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^47]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^48]: Abrogé par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), avec effet au 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^50]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^51]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-[^52]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-[^53]: Nouvelle teneur selon le ch. II 8 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^54]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^55]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^56]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^57]: RS 955.0
-[^58]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^59]: [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
-[^60]: Les modifications peuvent être consultées au RO 2006 1275.
-[^61]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
-[^62]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^63]: RS 172.010
-[^64]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^65]: ACF du 5 avr. 2006
-[^66]: O du 5 déc. 2008 (RO 2008 6453)
-[^67]: O du 13 oct. 2010 (RO 2010 5011)
+[^35]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^37]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^38]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^39]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^40]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^41]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^43]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^44]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^45]: Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2008 321; FF 2007 297).
+[^46]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^48]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^49]: Abrogés par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), avec effet au 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^51]: Abrogés par le ch. I de la LF du 19 mars 2021, avec effet au 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^52]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^53]: Abrogé par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), avec effet au 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^54]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^55]: Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^56]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^57]: Nouvelle teneur selon le ch. II 8 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^58]: RS 220
+[^59]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^60]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^61]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^62]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^63]: RS 955.0
+[^64]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^65]: [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
+[^66]: Les modifications peuvent être consultées au RO 2006 1275.
+[^67]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
+[^68]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^69]: RS 172.010
+[^70]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^71]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^72]: ACF du 5 avr. 2006
+[^73]: O du 5 déc. 2008 (RO 2008 6453)
+[^74]: O du 13 oct. 2010 (RO 2010 5011)
