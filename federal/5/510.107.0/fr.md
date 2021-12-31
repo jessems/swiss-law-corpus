@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Règlement de service de l'armée du 22 juin 1994 (RSA)"
 short: "RSA"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Règlement<br>de service de l’armée
 
-(RSA)**[^1]**
+(RSA)[^1]
 
-du 22 juin 1994 (Etat le 1<sup>er</sup> janvier 2018)
+du 22 juin 1994 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -117,7 +117,7 @@ Selon la constitution et la loi, l’armée est subordonnée au pouvoir civil. L
 
 L’armée est une institution grande et diverse. Elle ne peut remplir sa mission fondamentale – défendre, protéger, aider – que si toutes ses forces collaborent. Des troupes formées et équipées de manière diversifiée et des spécialistes doivent remplir des missions particulières et travailler ensemble à atteindre un but commun. L’armée a donc besoin d’une organisation de commandement efficace. Elle est articulée en formations et organisée hiérarchiquement.
 
-L’ordre et l’obéissance sont les caractéristiques principales du commandement militaire. Mais le terme commandement a un contenu beaucoup plus vaste qu’une simple donnée d’ordre, même en cas d’engagement réel. Le commandant doit fixer des buts, prendre des décisions et répartir des missions. Conduire signifie aussi traiter les informations reçues et les transmettre judicieusement. Les commandants doivent coordonner et contrôler le travail de leurs subordonnés et collaborer avec les organes de même niveau. Ils doivent motiver leurs subordonnés, veiller à leur bien-être, et empêcher ou arbitrer les conflits internes. A tous les échelons, le droit et le devoir de commander vont de pair avec la responsabilité.
+L’ordre et l’obéissance sont les caractéristiques principales du commandement militaire. Mais le terme commandement a un contenu beaucoup plus vaste qu’une simple donnée d’ordre, même en cas d’engagement réel. Le commandant doit fixer des buts, prendre des décisions et répartir des missions. Conduire signifie aussi traiter les informations reçues et les transmettre judicieusement. Les commandants doivent coordonner et contrôler le travail de leurs subordonnés et collaborer avec les organes de même niveau. Ils doivent motiver leurs subordonnés, veiller à leur bien-être, et empêcher ou arbitrer les conflits internes. À tous les échelons, le droit et le devoir de commander vont de pair avec la responsabilité.
 
 Des subordonnés aussi, il est exigé davantage que la simple obéissance. Dans le cadre de leurs missions, ils doivent agir de manière autonome, disciplinée et responsable. Ils doivent informer leurs supérieurs et leurs camarades tout en collaborant avec eux de manière efficace.
 
@@ -249,7 +249,7 @@ Grande Unité (brigade, commandement de la police militaire, Forces terrestres, 
 
 <sup>1</sup> Selon la formation acquise à l’armée et selon leur fonction, les militaires sont rangés dans un ordre hiérarchique comprenant un certain nombre de grades.
 
-<sup>2</sup> A l’égalité de grade, l’ordre hiérarchique est déterminé d’après l’ancienneté ou, à l’égalité d’ancienneté, d’après la date de naissance.
+<sup>2</sup> À l’égalité de grade, l’ordre hiérarchique est déterminé d’après l’ancienneté ou, à l’égalité d’ancienneté, d’après la date de naissance.
 
 <sup>3</sup> L’organisation du commandement et l’ordre hiérarchique ne doivent pas obligatoirement correspondre. Des supérieurs peuvent être subordonnés à des militaires inférieurs en grade.
 
@@ -495,7 +495,7 @@ L’instruction et l’éducation militaires ont pour but de rendre les militair
 
 <sup>5</sup> Celui qui n’atteint pas les buts de l’instruction dans les limites fixées est encouragé par des mesures spéciales. Le commandant peut ordonner qu’une instruction supplémentaire lui soit donnée en dehors des heures générales de travail.
 
-## 38 Evaluation du succès de l’instruction
+## 38 Évaluation du succès de l’instruction
 
 <sup>1</sup> Les enseignants ont pour tâche de contrôler régulièrement le niveau de l’instruction. Leurs supérieurs évaluent les résultats par des visites à la troupe et des inspections. Si ces contrôles révèlent un niveau insuffisant, des mesures d’instruction complémentaires doivent être ordonnées.
 
@@ -673,11 +673,11 @@ L’appel du soir met un terme à la journée de travail et à la sortie pour le
 
 ### 56 Conseils et assistance
 
-<sup>1</sup> Les militaires peuvent s’adresser directement à leur commandant, au médecin de troupe, à l’aumônier, au Service social de l’armée et au Service psycho-pédagogique de l’armée pour toute question ou affaire personnelle.[^53]
+<sup>1</sup> Les militaires peuvent s’adresser directement à leur commandant, au médecin de troupe, à l’aumônier, au Service social de l’armée, au Service psycho-pédagogique de l’armée et au Service de médiation de l’armée pour toute question ou affaire personnelle.[^53]
 
 <sup>2</sup> Au besoin, les militaires reçoivent une assistance spirituelle, médicale, psychologique et sociale.
 
-<sup>3</sup> Le commandant organise l’assistance, les conseils médicaux, psychologiques ou sociaux ainsi que l’assistance spirituelle en faisant appel à des spécialistes.
+<sup>3</sup> Les personnes et les services mentionnés à l’al. 1 organisent l’assistance et les conseils en faisant appel à des spécialistes.[^54]
 
 <sup>4</sup> Dans les difficultés et la détresse, les militaires s’entraident en toute camaraderie.
 
@@ -689,13 +689,13 @@ Le supérieur s’exprime dans la mesure du possible dans la langue du subordonn
 
 ### 58 Uniforme et présentation
 
-<sup>1</sup> L’uniforme est l’expression de l’appartenance à l’armée. Quiconque porte l’uniforme représente la troupe et il est donc tenu d’observer une présentation et un comportement corrects. Les cheveux notamment doivent être propres et soignés; les cheveux longs ne doivent pas flotter sur les épaules. Les cheveux ainsi que les bijoux et les piercings ne doivent ni gêner les activités du service ni compromettre la sécurité individuelle. Le Département fédéral de la défense, de la protection de la population et des sports[^54] (DDPS) peut régler les détails concernant la présentation lorsque l’uniforme est porté.[^55]
+<sup>1</sup> L’uniforme est l’expression de l’appartenance à l’armée. Quiconque porte l’uniforme représente la troupe et il est donc tenu d’observer une présentation et un comportement corrects. Les cheveux notamment doivent être propres et soignés; les cheveux longs ne doivent pas flotter sur les épaules. Les cheveux ainsi que les bijoux et les piercings ne doivent ni gêner les activités du service ni compromettre la sécurité individuelle. Le Département fédéral de la défense, de la protection de la population et des sports[^55] (DDPS) peut régler les détails concernant la présentation lorsque l’uniforme est porté.[^56]
 
 <sup>2</sup> Armes, services auxiliaires et formations ont des signes distinctifs particuliers.
 
 <sup>3</sup> Il est interdit de porter des effets d’habillement, des insignes ou autres objets qui ne sont pas réglementaires.
 
-<sup>4</sup> Le DDPS règle le port de l’uniforme en dehors du temps de service.[^56]
+<sup>4</sup> Le DDPS règle le port de l’uniforme en dehors du temps de service.[^57]
 
 ### 59 Salut et annonce
 
@@ -730,7 +730,7 @@ La cohésion entre les membres d’une formation est la condition essentielle à
 
 <sup>3</sup> L’emblème est porté par le porte-drapeau aux occasions importantes. Il représente la formation.
 
-<sup>4</sup> L’adjudant d’état-major de l’état-major du bataillon ou du groupe est le porte-drapeau.[^57]
+<sup>4</sup> L’adjudant d’état-major de l’état-major du bataillon ou du groupe est le porte-drapeau.[^58]
 
 ### 62 Cérémonies et manifestations militaires
 
@@ -744,7 +744,7 @@ La cohésion entre les membres d’une formation est la condition essentielle à
 
 Au service, les militaires sont en butte à des contraintes inhabituelles; ils sont aussi confrontés à des obligations hors du commun. L’engagement – en particulier le combat – peut les pousser jusqu’à leurs limites extrêmes. La violence les menace à chaque instant dans leur corps et dans leur vie. De leur côté, ils doivent aussi employer la force; cet emploi de la force, n’est justifié que par la nécessité de parer à la menace. Dans les périodes d’instruction et dans l’engagement, on tiendra compte dès lors, autant que possible, du besoin d’assistance spirituelle et religieuse.
 
-On rappellera ici une exigence de l’Etat de droit et une règle de la camaraderie: en matière de croyance, tout militaire doit observer à l’égard des autres le même respect qu’il attend d’autrui.
+On rappellera ici une exigence de l’État de droit et une règle de la camaraderie: en matière de croyance, tout militaire doit observer à l’égard des autres le même respect qu’il attend d’autrui.
 
 ## 63 Respect dû aux religions
 
@@ -754,9 +754,9 @@ On rappellera ici une exigence de l’Etat de droit et une règle de la camarade
 
 ## 64 Assistance spirituelle
 
-<sup>1</sup> Les militaires ont droit à une assistance spirituelle.[^58]
+<sup>1</sup> Les militaires ont droit à une assistance spirituelle.[^59]
 
-<sup>2</sup> L’assistance spirituelle incombe aux aumôniers. Les militaires de toutes confessions et religions ou sans confession peuvent s’adresser directement à eux.[^59]
+<sup>2</sup> L’assistance spirituelle incombe aux aumôniers. Les militaires de toutes confessions et religions ou sans confession peuvent s’adresser directement à eux.[^60]
 
 <sup>3</sup> Les aumôniers conseillent les commandants pour toutes les questions concernant l’assistance spirituelle. Ils exercent leur activité de conseiller sans aucune immixtion des commandants de troupe.
 
@@ -764,7 +764,7 @@ On rappellera ici une exigence de l’Etat de droit et une règle de la camarade
 
 ## 65 Services religieux
 
-<sup>1</sup> Les dimanches de service et les jours de fête religieuse, ou la veille, la troupe peut célébrer ses propres offices religieux. Ces derniers sont organisés en commun ou par confession, et sont célébrés par les aumôniers.[^60]
+<sup>1</sup> Les dimanches de service et les jours de fête religieuse, ou la veille, la troupe peut célébrer ses propres offices religieux. Ces derniers sont organisés en commun ou par confession, et sont célébrés par les aumôniers.[^61]
 
 <sup>2</sup> Lorsqu’aucun service religieux n’est organisé ces jours-là, la possibilité doit être accordée d’assister à un office religieux civil, pour autant que les exigences du service le permettent.
 
@@ -782,7 +782,7 @@ On rappellera ici une exigence de l’Etat de droit et une règle de la camarade
 
 ## 67 Le testament du soldat
 
-<sup>1</sup> Celui qui est empêché de rédiger un testament normal, en raison de la guerre ou d’autres circonstances extraordinaires, a le droit d’établir un testament d’urgence. Les alinéas qui suivent ne restituent que l’essentiel des dispositions du code civil suisse[^61] (art. 503, 506 à 508).[^62]
+<sup>1</sup> Celui qui est empêché de rédiger un testament normal, en raison de la guerre ou d’autres circonstances extraordinaires, a le droit d’établir un testament d’urgence. Les alinéas qui suivent ne restituent que l’essentiel des dispositions du code civil suisse[^62] (art. 503, 506 à 508).[^63]
 
 <sup>2</sup> Le testament du soldat se fait oralement en présence de deux témoins. Les parents en ligne directe, les frères et sœurs et leurs conjoints, ainsi que le conjoint du testateur ne peuvent pas être témoins. Les témoins, leur parenté en ligne directe, leurs frères et sœurs ainsi que les conjoints de toutes ces personnes ne doivent pas figurer dans les dispositions testamentaires.
 
@@ -804,24 +804,24 @@ Le militaire ne peut souvent compter que sur lui-même quand il remplit des miss
 
 ## Section 1 Pouvoirs de police de la troupe
 
-### 68[^63] Base
+### 68[^64] Base
 
-La troupe dispose des pouvoirs de police nécessaires à l’accomplissement de ses tâches. Ceux-ci sont réglés par l’ordonnance du 26 octobre 1994 concernant les pouvoirs de police de l’armée[^64].
+La troupe dispose des pouvoirs de police nécessaires à l’accomplissement de ses tâches. Ceux-ci sont réglés par l’ordonnance du 26 octobre 1994 concernant les pouvoirs de police de l’armée[^65].
 
-### 69[^65]
+### 69[^66]
 
 ### 70 Principe de la proportionnalité
 
 Les mesures policières de contrainte sont utilisées pour la protection de personnes, de biens et des droits. Elles sont appliquées uniquement dans la mesure exigée par les droits à protéger.
 
-### 71[^66]
+### 71[^67]
 
 ### 72 Usage des armes à feu
 
-Dans le cadre des pouvoirs de police, l’arme à feu peut, si d’autres moyens s’avèrent insuffisants, être utilisée en tout dernier recours par le militaire:[^67]
+Dans le cadre des pouvoirs de police, l’arme à feu peut, si d’autres moyens s’avèrent insuffisants, être utilisée en tout dernier recours par le militaire:[^68]
 
-- a. en état de légitime défense: pour repousser une attaque dangereuse illégale contre son intégrité corporelle ou sa vie ou celle d’une autre personne.[^68] L’emploi de l’arme à feu n’est admissible que pour autant que l’atteinte ait déjà commencé ou qu’elle soit imminente. La défense contre cette attaque doit rester adaptée aux circonstances;
-- b. en état de nécessité: pour sauver sa vie ou son intégrité corporelle ou celle d’une autre personne d’un danger imminent qui ne peut être écarté autrement.[^69] Il n’y a pas état de nécessité lorsque le danger a été provoqué ou lorsque l’on peut attendre de la personne en danger qu’elle abandonne ses droits;
+- a. en état de légitime défense: pour repousser une attaque dangereuse illégale contre son intégrité corporelle ou sa vie ou celle d’une autre personne.[^69] L’emploi de l’arme à feu n’est admissible que pour autant que l’atteinte ait déjà commencé ou qu’elle soit imminente. La défense contre cette attaque doit rester adaptée aux circonstances;
+- b. en état de nécessité: pour sauver sa vie ou son intégrité corporelle ou celle d’une autre personne d’un danger imminent qui ne peut être écarté autrement.[^70] Il n’y a pas état de nécessité lorsque le danger a été provoqué ou lorsque l’on peut attendre de la personne en danger qu’elle abandonne ses droits;
 - c. pour remplir une mission de protection ou de garde pour autant que les droits à protéger le justifient et pour autant que les ordres des supérieurs respectent les bases légales.
 
 ## Section 2 Service de garde
@@ -834,11 +834,11 @@ La garde protège la troupe, son matériel et ses installations contre des attaq
 
 <sup>1</sup> La garde est un organe de police militaire. Elle dispose des pouvoirs de police de la troupe. Chacun est tenu d’obéir à ses injonctions.
 
-<sup>2</sup> La garde est subordonnée directement au commandant qui a émis l’ordre d’engagement pour le service de garde. Sauf directive contraire, le commandant de la garde ne reçoit d’ordre que de ce commandant, l’équipe de garde que du commandant de la garde.[^70]
+<sup>2</sup> La garde est subordonnée directement au commandant qui a émis l’ordre d’engagement pour le service de garde. Sauf directive contraire, le commandant de la garde ne reçoit d’ordre que de ce commandant, l’équipe de garde que du commandant de la garde.[^71]
 
-<sup>3</sup> En principe, le service de garde est effectué avec l’arme chargée. Le DDPS règle les détails.
+<sup>3</sup> En principe, le service de garde est effectué avec l’arme à feu et des munitions de combat.[^72] Le DDPS règle les détails.
 
-### 75[^71] Ordre d’engagement pour le service de garde
+### 75[^73] Ordre d’engagement pour le service de garde
 
 <sup>1</sup> L’ordre d’engagement pour le service de garde règle en détail la mission, les droits et les devoirs de la garde. Sur la base des prescriptions légales, il fixe en particulier l’usage des armes à feu et le recours aux moyens de contrainte en dessous du seuil d’utilisation de l’arme à feu.
 
@@ -854,7 +854,7 @@ La garde protège la troupe, son matériel et ses installations contre des attaq
 
 # Chapitre 8 Droits et devoirs
 
-Etat de droit, la Suisse garantit à ses citoyennes et à ses citoyens des droits fondamentaux et des libertés, contribuant ainsi à leur épanouissement personnel. Une des missions importantes de notre armée de milice est la défense de ces droits et de ces libertés.
+État de droit, la Suisse garantit à ses citoyennes et à ses citoyens des droits fondamentaux et des libertés, contribuant ainsi à leur épanouissement personnel. Une des missions importantes de notre armée de milice est la défense de ces droits et de ces libertés.
 
 La crédibilité et le succès de l’armée dépendent de la volonté de tous les militaires d’accomplir leurs obligations. Mais les habitudes de la vie civile ne coïncident souvent pas avec les exigences militaires. Cela est notamment valable dans les domaines de l’obéissance et de l’obligation, en cas de guerre, de remplir la mission confiée, si nécessaire au prix de sa vie.
 
@@ -872,7 +872,7 @@ L’obligation de servir n’implique pas uniquement une réduction de certains 
 
 <sup>2</sup> En cas de service actif, les militaires affirment leur volonté d’accomplir ces devoirs fondamentaux par le serment ou par la promesse.
 
-<sup>3</sup> Tout militaire est tenu de respecter les droits de l’homme et la dignité humaine dans sa diversité et sans discrimination. Nul ne doit subir de préjudice en particulier en raison du sexe, de l’appartenance ethnique ou nationale, de la langue, de l’âge, de la religion, de l’orientation sexuelle, des opinions politiques ou autres, du milieu social d’origine, du style de vie ou d’un handicap.[^72]
+<sup>3</sup> Tout militaire est tenu de respecter les droits de l’homme et la dignité humaine dans sa diversité et sans discrimination. Nul ne doit subir de préjudice en particulier en raison du sexe, de l’appartenance ethnique ou nationale, de la langue, de l’âge, de la religion, de l’orientation sexuelle, des opinions politiques ou autres, du milieu social d’origine, du style de vie ou d’un handicap.[^74]
 
 ### 78 Devoirs selon le droit des gens en temps de guerre
 
@@ -905,7 +905,7 @@ L’obligation de servir n’implique pas uniquement une réduction de certains 
 
 <sup>2</sup> Les subordonnés n’exécutent pas un ordre lorsqu’ils reconnaissent que celui-ci leur impose un comportement réprimé par la loi ou le droit des gens en temps de guerre. S’ils collaborent néanmoins sciemment à une telle action, ils devront en répondre.
 
-### 80a[^73] Obligation de justifier son identité
+### 80a[^75] Obligation de justifier son identité
 
 Au début de chaque service, les militaires doivent présenter l’ordre de marche, le livret de service, la plaque d’identité et une pièce d’identité officielle valable avec photo (passeport, carte d’identité ou permis de conduire) à des fins de contrôle d’identité.
 
@@ -925,9 +925,9 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 ### 84 Sauvegarde du secret militaire
 
-<sup>1</sup> Les militaires doivent respecter les dispositions relatives à la sauvegarde du secret. Les informations de service classifiées (SECRET, CONFIDENTIEL ou INTERNE) ou dont le contenu, au vu de son importance, n’est pas destiné à des tiers, ne doivent pas être divulguées. Cette obligation de discrétion est valable pendant et hors du temps de service. Elle demeure valable après la fin de l’obligation d’accomplir un service militaire.[^74]
+<sup>1</sup> Les militaires doivent respecter les dispositions relatives à la sauvegarde du secret. Les informations de service classifiées (SECRET, CONFIDENTIEL ou INTERNE) ou dont le contenu, au vu de son importance, n’est pas destiné à des tiers, ne doivent pas être divulguées. Cette obligation de discrétion est valable pendant et hors du temps de service. Elle demeure valable après la fin de l’obligation d’accomplir un service militaire.[^76]
 
-<sup>2</sup> Les informations classifiées ou devant être tenues secrètes ne peuvent être transmises qu’à ceux qui en ont besoin pour remplir une mission reçue et qui ont subi un contrôle de sécurité de leur personne.[^75] Ces militaires ne peuvent utiliser ou transmettre ces informations que dans la mesure où la mission l’exige.
+<sup>2</sup> Les informations classifiées ou devant être tenues secrètes ne peuvent être transmises qu’à ceux qui en ont besoin pour remplir une mission reçue et qui ont subi un contrôle de sécurité de leur personne.[^77] Ces militaires ne peuvent utiliser ou transmettre ces informations que dans la mesure où la mission l’exige.
 
 <sup>3</sup> Celui qui travaille avec des informations ou des objets classifiés ou devant être tenus secrets, de même que celui qui peut en disposer, doit se prémunir contre leur perte et les mettre à l’abri de tout examen ou utilisation non autorisés par des tiers.
 
@@ -935,15 +935,15 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>1</sup> L’armée a besoin d’un nombre suffisant de sous-officiers et d’officiers capables pour remplir sa mission. Les militaires peuvent donc être tenus d’accepter un grade ou une fonction particulière. Ils doivent alors accomplir les services et les tâches hors du service correspondant à ce grade ou à cette fonction.
 
-<sup>2</sup> Les sous-officiers, les appointés-chefs, les appointés et les soldats ayant des connaissances techniques particulières peuvent au besoin se voir confier des fonctions d’officier correspondantes (officiers spécialistes).[^76] Ils accomplissent alors les services correspondant à ces fonctions, à l’exception des services d’avancement. Ils ont, pendant l’exercice de leurs fonctions, les mêmes droits et les mêmes devoirs que les officiers exerçant la même fonction.
+<sup>2</sup> Les sous-officiers, les appointés-chefs, les appointés et les soldats ayant des connaissances techniques particulières peuvent au besoin se voir confier des fonctions d’officier correspondantes (officiers spécialistes).[^78] Ils accomplissent alors les services correspondant à ces fonctions, à l’exception des services d’avancement. Ils ont, pendant l’exercice de leurs fonctions, les mêmes droits et les mêmes devoirs que les officiers exerçant la même fonction.
 
 ### 86 Obligation d’entretenir l’équipement et le matériel
 
 <sup>1</sup> L’équipement personnel et le matériel supplémentaire confiés au militaire demeurent propriété de la Confédération.
 
-<sup>2</sup> Les militaires doivent utiliser avec soin et de manière appropriée leur équipement personnel, à savoir armes, effets d’habillement et bagages, ainsi que tout autre matériel d’armée, les munitions et les installations.[^77]
+<sup>2</sup> Les militaires doivent utiliser avec soin et de manière appropriée leur équipement personnel, à savoir armes, effets d’habillement et bagages, ainsi que tout autre matériel d’armée, les munitions et les installations.[^79]
 
-<sup>3</sup> Les militaires doivent, pendant toute la durée de l’obligation d’accomplir un service militaire, garder en lieu sûr et protéger contre la perte, les dégâts et la destruction, leur équipement personnel et tout autre matériel supplémentaire qui leur est confié. La culasse doit être retirée du fusil d’assaut et conservée à part.[^78]
+<sup>3</sup> Les militaires doivent, pendant toute la durée de l’obligation d’accomplir un service militaire, garder en lieu sûr et protéger contre la perte, les dégâts et la destruction, leur équipement personnel et tout autre matériel supplémentaire qui leur est confié. La culasse doit être retirée du fusil d’assaut et conservée à part.[^80]
 
 <sup>4</sup> L’équipement doit être maintenu en bon état. Il est interdit de modifier du matériel en violation des prescriptions en vigueur. Le matériel inutilisable, endommagé ou manquant, de même que des effets d’uniforme inadaptés, doivent être réparés, remplacés ou échangés avant l’entrée au service.
 
@@ -969,23 +969,23 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 ### 88 Devoirs en rapport avec la santé et la maladie
 
-<sup>1</sup> Les militaires veillent à se maintenir physiquement en forme. Les maladies contagieuses ou les atteintes à la santé qui peuvent avoir, au service, des conséquences dommageables pour la santé du militaire lui-même ou de tiers, doivent être annoncées au médecin de troupe. Lors de l’entrée au service, l’annonce doit être faite à l’occasion de la visite sanitaire d’entrée.[^79]
+<sup>1</sup> Les militaires veillent à se maintenir physiquement en forme. Les maladies contagieuses ou les atteintes à la santé qui peuvent avoir, au service, des conséquences dommageables pour la santé du militaire lui-même ou de tiers, doivent être annoncées au médecin de troupe. Lors de l’entrée au service, l’annonce doit être faite à l’occasion de la visite sanitaire d’entrée.[^81]
 
 <sup>2</sup> Les militaires doivent se soumettre à tous les contrôles médicaux et à toutes les mesures sanitaires que l’on peut raisonnablement exiger d’eux. Ils doivent également se soumettre aux vaccinations et aux autres mesures ordonnées par le Conseil fédéral en vue de lutter contre les maladies contagieuses ou pernicieuses ou de les prévenir.
 
-<sup>3</sup> Tout acte intentionnel visant à provoquer l’inaptitude au service ou l’incapacité de servir est puni selon les dispositions du code pénal militaire du 13 juin 1927[^80].[^81]
+<sup>3</sup> Tout acte intentionnel visant à provoquer l’inaptitude au service ou l’incapacité de servir est puni selon les dispositions du code pénal militaire du 13 juin 1927[^82].[^83]
 
 ### 89 Devoirs hors du service
 
-<sup>1</sup> Les militaires équipés du fusil d’assaut et les officiers subalternes des troupes équipées du fusil d’assaut, doivent accomplir les tirs obligatoires pendant la durée de leur obligation d’accomplir un service militaire. Ceux-ci sont organisés par les sociétés de tir civiles. Celui qui n’obtient pas le résultat minimum fixé est convoqué à un cours pour tireurs restés. Celui qui n’exécute pas ses tirs obligatoires doit participer à un cours de tir pour retardataires.[^82]
+<sup>1</sup> Les militaires équipés du fusil d’assaut et les officiers subalternes des troupes équipées du fusil d’assaut, doivent accomplir les tirs obligatoires pendant la durée de leur obligation d’accomplir un service militaire. Ceux-ci sont organisés par les sociétés de tir civiles. Celui qui n’obtient pas le résultat minimum fixé est convoqué à un cours pour tireurs restés. Celui qui n’exécute pas ses tirs obligatoires doit participer à un cours de tir pour retardataires.[^84]
 
 <sup>2</sup> La convocation aux cours de tir pour retardataires se fait par affiches. Aucun ordre de marche n’est envoyé.
 
-<sup>3</sup> Les militaires sont tenus de respecter l’obligation d’annoncer. Toute modification de données personnelles, d’adresse ou de profession doit être communiquée, dans les quinze jours, au chef de section ou au commandement d’arrondissement.[^83] Il faut aussi annoncer immédiatement la perte du livret de service.
+<sup>3</sup> Les militaires sont tenus de respecter l’obligation d’annoncer. Toute modification de données personnelles, d’adresse ou de profession doit être communiquée, dans les quinze jours, au chef de section ou au commandement d’arrondissement.[^85] Il faut aussi annoncer immédiatement la perte du livret de service.
 
-<sup>4</sup> Les militaires qui désirent séjourner plus de douze mois à l’étranger doivent demander un congé pour l’étranger. Cette demande est à adresser au commandement d’arrondissement concerné.[^84]
+<sup>4</sup> Les militaires qui désirent séjourner plus de douze mois à l’étranger doivent demander un congé pour l’étranger. Cette demande est à adresser au commandement d’arrondissement concerné.[^86]
 
-<sup>5</sup> Les militaires s’informent à temps des date et lieu de leur entrée au service. Les affiches de mise sur pied donnent toutes les informations utiles. Elles ont valeur de convocation. Celui qui, quatorze jours avant d’entrer au service, n’a pas reçu d’ordre de marche est tenu de s’annoncer à son commandant. Celui qui n’est pas sûr de ses obligations s’informera auprès du chef de section ou de son commandant. Celui qui n’est pas sûr d’être obligé d’entrer au service s’informera auprès du chef de section ou du commandement d’arrondissement, ou de son commandant.[^85]
+<sup>5</sup> Les militaires s’informent à temps des date et lieu de leur entrée au service. Les affiches de mise sur pied donnent toutes les informations utiles. Elles ont valeur de convocation. Celui qui, quatorze jours avant d’entrer au service, n’a pas reçu d’ordre de marche est tenu de s’annoncer à son commandant. Celui qui n’est pas sûr de ses obligations s’informera auprès du chef de section ou de son commandant. Celui qui n’est pas sûr d’être obligé d’entrer au service s’informera auprès du chef de section ou du commandement d’arrondissement, ou de son commandant.[^87]
 
 ### 90 Travaux préalables à l’entrée au service et travaux de licenciement
 
@@ -993,7 +993,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>2</sup> Les commandants peuvent ordonner à des militaires de leur troupe d’effectuer des travaux nécessaires à la préparation ou à l’achèvement du service avant l’entrée au service ou après le licenciement. Les militaires doivent aussi aider leur commandant, à sa demande et même hors du service, pour des affaires techniques ou administratives en rapport avec leur formation.
 
-### 91[^86] Préparation hors du service, convocation
+### 91[^88] Préparation hors du service, convocation
 
 <sup>1</sup> Hors du service, les militaires doivent se tenir prêts à pouvoir répondre en tout temps à un ordre de marche.
 
@@ -1043,7 +1043,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>1</sup> Au service aussi, les militaires peuvent s’exprimer librement, y compris sur des questions en rapport avec le service et l’armée. Les déclarations faites ne doivent toutefois pas entraver l’exécution des missions, l’obéissance due aux supérieurs, la discipline et l’esprit de corps de la troupe ni troubler la marche du service.
 
-<sup>2</sup> En service, les militaires exercent, si c’est possible, leurs droits civiques au moyen du vote anticipé ou par correspondance.[^87]
+<sup>2</sup> En service, les militaires exercent, si c’est possible, leurs droits civiques au moyen du vote anticipé ou par correspondance.[^89]
 
 <sup>3</sup> Il est interdit aux militaires d’organiser des assemblées politiques, des manifestations et des campagnes de propagande quelles qu’elles soient ou d’y participer, de même que de collecter des signatures pour des listes de candidats, des initiatives populaires, des référendums et des pétitions:
 
@@ -1051,7 +1051,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 - b. dans la sphère de la communauté;
 - c. lorsqu’ils portent l’uniforme.
 
-<sup>4</sup> …[^88]
+<sup>4</sup> …[^90]
 
 ### 97 Exercice de mandats publics
 
@@ -1059,7 +1059,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>2</sup> Les membres des parlements et gouvernements cantonaux ont en principe, au service d’instruction, droit au congé pour participer aux séances de leurs conseils.
 
-<sup>3</sup> Les membres de l’Assemblée fédérale sont exemptés du service d’instruction et du service d’appui pendant la durée des sessions, des séances des commissions et des groupes des Chambres fédérales.[^89]
+<sup>3</sup> Les membres de l’Assemblée fédérale sont exemptés du service d’instruction et du service d’appui pendant la durée des sessions, des séances des commissions et des groupes des Chambres fédérales.[^91]
 
 ### 98 Droit à l’information
 
@@ -1085,7 +1085,15 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>1</sup> Les militaires peuvent, au besoin, bénéficier de conseils et d’assistance en matière spirituelle, médicale, psychologique et sociale. Le service social de l’armée offre en particulier son soutien dans les domaines personnel et financier.
 
-<sup>2</sup> Les militaires peuvent s’adresser directement à leur commandant, au médecin de troupe, à l’aumônier, au Service social de l’armée et au Service psycho-pédagogique de l’armée pour toute question ou affaire personnelle.[^90]
+<sup>2</sup> Les militaires peuvent s’adresser directement à leur commandant, au médecin de troupe, à l’aumônier, au Service social de l’armée, au Service psycho-pédagogique de l’armée et au Service de médiation de l’armée pour toute question ou affaire personnelle.[^92]
+
+### 100a[^93] Service de médiation de l’armée
+
+<sup>1</sup> Le Service de médiation de l’armée conseille les militaires qui ont des problèmes en lien avec le service militaire. Il coordonne ses activités avec les personnes et les services mentionnés au ch. 100, al. 2.
+
+<sup>2</sup> Il exerce sa fonction de manière indépendante et n’est pas lié par des instructions. Il traite les demandes qui lui sont adressées de manière confidentielle.
+
+<sup>3</sup> Il est habilité à s’entretenir avec les personnes concernées ainsi qu’avec les services compétents de l’armée, de l’administration militaire ou du DDPS et à leur donner des recommandations. Dans le cadre de ses entretiens et de ses recommandations, il ne révèle pas l’identité de la personne qui consulte, à moins que celle-ci n’ait donné son consentement par écrit.
 
 ### 101 Droit à la solde, au logement et à la subsistance ainsi qu’à des prestations spéciales
 
@@ -1097,9 +1105,9 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>4</sup> En cas de maladies ou d’accidents dont les causes sont imputables au service, les militaires ont droit aux prestations de l’assurance militaire.
 
-<sup>5</sup> Pendant le service, l’utilisation des transports publics est à la charge de la Confédération.[^91]
+<sup>5</sup> Pendant le service, l’utilisation des transports publics est à la charge de la Confédération.[^94]
 
-<sup>6</sup> Conformément aux prescriptions de la poste de campagne, les militaires ont droit à l’acheminement gratuit de lettres et de paquets.[^92]
+<sup>6</sup> Conformément aux prescriptions de la poste de campagne, les militaires ont droit à l’acheminement gratuit de lettres et de paquets.[^95]
 
 <sup>7</sup> Dans les cas urgents, les militaires peuvent être atteints par procédure de rappel via le «Bureau Suisse».
 
@@ -1117,7 +1125,7 @@ Si un militaire s’estime victime d’un préjudice, il doit d’abord chercher
 
 <sup>3</sup> Le commandant accorde l’entretien personnel dès que possible. Il donne ensuite son avis au militaire, si nécessaire après enquête ou plus amples informations, et le renseigne sur ses intentions.
 
-### 104[^93] Plainte de service
+### 104[^96] Plainte de service
 
 <sup>1</sup> Les militaires peuvent déposer une plainte de service écrite lorsqu’ils sont convaincus de subir une injustice de la part d’un supérieur militaire, d’un autre militaire ou d’une autorité militaire.
 
@@ -1130,7 +1138,7 @@ Si un militaire s’estime victime d’un préjudice, il doit d’abord chercher
 - e. les qualifications et décisions dans le cadre de la procédure d’avancement;
 - f. la nomination au grade d’officier spécialiste et le retrait de la fonction d’officier;
 - g. les décisions relatives à la prolongation du service militaire obligatoire;
-- h.[^94] …
+- h.[^97] …
 - i. la remise et le retrait du permis de conduire militaire;
 - j. la suspension du service de vol ou de saut en parachute;
 - k. la remise ou le retrait de distinctions militaires;
@@ -1203,17 +1211,17 @@ Les militaires sont soumis au droit pénal militaire lorsqu’ils sont au servic
 
 Une particularité du droit pénal militaire réside dans le fait que les manquements à l’ordre militaire et les infractions mineures peuvent être traités par voie disciplinaire. Celui qui, au service militaire, commet un acte punissable de peu de gravité n’est donc pas immédiatement remis à la justice. Il en répond devant son commandant, qui le connaît et qui prend aussi en considération les circonstances particulières liées au service militaire.
 
-Les sanctions disciplinaires sont: la réprimande, l’interdiction de sortie, l’amende disciplinaire et les arrêts.[^95]
+Les sanctions disciplinaires sont: la réprimande, l’interdiction de sortie, l’amende disciplinaire et les arrêts.[^98]
 
-Une décision disciplinaire peut être contestée auprès du commandant immédiatement supérieur. La décision sur recours rendue par ce commandant peut, dès lors qu’il s’agit d’arrêts ou d’une amende d’un montant de 300 francs ou plus, être soumise à la section du tribunal militaire d’appel.[^96]
+Une décision disciplinaire peut être contestée auprès du commandant immédiatement supérieur. La décision sur recours rendue par ce commandant peut, dès lors qu’il s’agit d’arrêts ou d’une amende d’un montant de 300 francs ou plus, être soumise à la section du tribunal militaire d’appel.[^99]
 
-…[^97]
+…[^100]
 
 # Chapitre 10 Dispositions finales
 
-## 110[^98] Abrogation du droit en vigueur
+## 110[^101] Abrogation du droit en vigueur
 
-Le règlement de service du 27 juin 1979 de l’armée suisse (RS 80)*[^99]* est abrogé.
+Le règlement de service du 27 juin 1979 de l’armée suisse (RS 80)[^102] est abrogé.
 
 ## 111 Entrée en vigueur
 
@@ -1231,9 +1239,9 @@ Annexe 2
 
 L’objectif de la contribution à la promotion militaire de la paix est d’empêcher, de juguler, de mettre fin à des hostilités entre diverses parties à un conflit ou, à tout le moins, de créer des conditions favorables au règlement d’un conflit. Cette contribution n’est apportée qu’avec l’accord de toutes les parties au conflit.
 
-En dépêchant du personnel, la Suisse entend contribuer activement au maintien et à la promotion de la paix. Pour ce faire, elle collabore avec d’autres Etats.
+En dépêchant du personnel, la Suisse entend contribuer activement au maintien et à la promotion de la paix. Pour ce faire, elle collabore avec d’autres États.
 
-L’engagement dans le cadre de la promotion militaire de la paix se fonde sur un mandat émis par une organisation internationale. Cette dernière fixe le statut du personnel engagé avec les parties au conflit. Elle règle les modalités d’intervention dans un accord passé avec les Etats qui engagent du personnel dans les missions.
+L’engagement dans le cadre de la promotion militaire de la paix se fonde sur un mandat émis par une organisation internationale. Cette dernière fixe le statut du personnel engagé avec les parties au conflit. Elle règle les modalités d’intervention dans un accord passé avec les États qui engagent du personnel dans les missions.
 
 L’inscription en vue d’une participation à un engagement de promotion militaire de la paix est volontaire. Le postulant peut passer un examen d’aptitude général ou spécifique à la fonction. Si l’issue de la procédure de recrutement est positive, il est habilité à recevoir l’instruction spécifique à l’engagement. Toute personne accomplissant un service de promotion de la paix est engagée sur la base d’un contrat de droit public.
 
@@ -1265,7 +1273,7 @@ Les prescriptions relatives à la marche du service au service de promotion de l
 
 <sup>2</sup> Le DDPS est responsable des composantes opérationnelles de la mission.
 
-<sup>3</sup> Un commandant de contingent suisse ou un haut représentant national (*Senior N**a**tional Representative*) est nommé pour la conduite des contingents suisses sur le lieu d’intervention. Les observateurs militaires et les personnes envoyées individuellement en mission sont mis directement à la disposition de l’organisation internationale concernée.
+<sup>3</sup> Un commandant de contingent suisse ou un haut représentant national (*Senior National Representative*) est nommé pour la conduite des contingents suisses sur le lieu d’intervention. Les observateurs militaires et les personnes envoyées individuellement en mission sont mis directement à la disposition de l’organisation internationale concernée.
 
 <sup>4</sup> Au sein d’un contingent suisse, seuls les cadres suisses ont le pouvoir de décision et la responsabilité de la conduite.
 
@@ -1301,7 +1309,7 @@ Les prescriptions relatives à la marche du service au service de promotion de l
 
 <sup>3</sup> Le DDPS décide du port de l’uniforme et de l’utilisation des véhicules de service pendant les jours de congé réglementaires et les vacances.
 
-<sup>4</sup> Il n’y a pas de sorties ou de congés durant l’engagement. Le temps libre correspond au temps qui n’est pas considéré comme du temps de travail selon l’ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire[^100].
+<sup>4</sup> Il n’y a pas de sorties ou de congés durant l’engagement. Le temps libre correspond au temps qui n’est pas considéré comme du temps de travail selon l’ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire[^103].
 
 ### 10 Pièces d’identité
 
@@ -1373,51 +1381,54 @@ Les dispositions relatives à l’assistance spirituelle et aux services religie
 [^50]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
 [^51]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
 [^52]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
-[^54]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette mod. dans tout le texte.
-[^55]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^56]: Nouvelle teneur selon le ch. II 2 de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4493).
-[^57]: Introduit par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
+[^55]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette mod. dans tout le texte.
+[^56]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^57]: Nouvelle teneur selon le ch. II 2 de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4493).
+[^58]: Introduit par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^59]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
-[^61]: RS 210
-[^62]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
-[^64]: RS 510.32
-[^65]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7383).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
+[^62]: RS 210
+[^63]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
+[^65]: RS 510.32
 [^66]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7383).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^67]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7383).
 [^68]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^69]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^70]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^71]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
-[^73]: Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4341).
-[^74]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^77]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^78]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
+[^73]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
+[^75]: Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4341).
+[^76]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^79]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^80]: RS 321.0
-[^81]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^82]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^83]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^85]: Phrase introduite par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^80]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^81]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^82]: RS 321.0
+[^83]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^84]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^85]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^86]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^87]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^88]: Abrogé par le ch. II 2 de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4493).
+[^87]: Phrase introduite par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^89]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^90]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
+[^90]: Abrogé par le ch. II 2 de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4493).
 [^91]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^94]: Abrogée par le ch. 1 de l’annexe 2 à l’O du 21 nov. 2007, avec effet au 1er janv. 2007 (RO 2007 6751).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
+[^93]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^95]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^96]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^97]: Abrogé par le ch. I de l’O du 19 déc. 2003, avec effet au 1er mars 2004 (RO 2004 729).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^97]: Abrogée par l’annexe 2 ch. 1 de l’O du 21 nov. 2007, avec effet au 1er janv. 2007 (RO 2007 6751).
 [^98]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^99]: [RO 1980 16, 1995 170 ch. 110 al. 1 let. a, dans la teneur du 22 juin 1994]
-[^100]: RS 172.220.111.9
+[^99]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^100]: Abrogé par le ch. I de l’O du 19 déc. 2003, avec effet au 1er mars 2004 (RO 2004 729).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^102]: [RO 1980 16, 1995 170 ch. 110 al. 1 let. a, dans la teneur du 22 juin 1994]
+[^103]: RS 172.220.111.9

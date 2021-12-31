@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Regolamento di servizio dell'esercito del 22 giugno 1994 (RSE)"
 short: "RSE"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20180101/it/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Regolamento<br>di servizio dell’esercito
 
-(RSE)**[^1]**
+(RSE)[^1]
 
-del 22 giugno 1994 (Stato 1° gennaio 2018)
+del 22 giugno 1994 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -671,11 +671,11 @@ Con l’appello serale terminano il giorno di lavoro e la libera uscita delle re
 
 ### 56 Consulenza e assistenza
 
-<sup>1</sup> Per le questioni di carattere personale i militari possono rivolgersi direttamente al loro comandante, al medico di truppa, al cappellano militare, al Servizio sociale dell’esercito e al Servizio psicopedagogico dell’esercito.[^52]
+<sup>1</sup> Per le questioni di carattere personale i militari possono rivolgersi direttamente al loro comandante, al medico di truppa, al cappellano militare, al Servizio sociale dell’esercito, al Servizio psicopedagogico dell’esercito o all’Organo di mediazione dell’esercito.[^52]
 
 <sup>2</sup> Se necessario, i militari ricevono un’assistenza spirituale, medica, psicologica e sociale.
 
-<sup>3</sup> Il comandante organizza l’assistenza e la consulenza medica, psicologica o sociale e l’assistenza spirituale, facendo capo a specialisti.
+<sup>3</sup> Le persone o gli organi di cui al capoverso 1 organizzano tale consulenza e assistenza, facendo capo a specialisti.[^53]
 
 <sup>4</sup> I militari si assistono mutualmente nel bisogno e nello sconforto, in spirito di camerateria.
 
@@ -687,13 +687,13 @@ I superiori si esprimono, nel limite del possibile, nella lingua materna dei sub
 
 ### 58 Uniforme e presentazione
 
-<sup>1</sup> L’uniforme è l’espressione dell’appartenenza all’esercito. Chi porta l’uniforme rappresenta la truppa e ha perciò l’obbligo di presentarsi e comportarsi correttamente. Segnatamente i capelli devono essere puliti e curati; i capelli lunghi non possono essere portati sciolti. I capelli, i gioielli e i piercing non devono ostacolare l’attività di servizio né compromettere la sicurezza personale. Il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS)[^53] può stabilire i dettagli relativi all’immagine in uniforme.[^54]
+<sup>1</sup> L’uniforme è l’espressione dell’appartenenza all’esercito. Chi porta l’uniforme rappresenta la truppa e ha perciò l’obbligo di presentarsi e comportarsi correttamente. Segnatamente i capelli devono essere puliti e curati; i capelli lunghi non possono essere portati sciolti. I capelli, i gioielli e i piercing non devono ostacolare l’attività di servizio né compromettere la sicurezza personale. Il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS)[^54] può stabilire i dettagli relativi all’immagine in uniforme.[^55]
 
 <sup>2</sup> Le Armi, i servizi ausiliari e le formazioni hanno segni distintivi particolari.
 
 <sup>3</sup> È vietato portare capi di vestiario, accessori e altri oggetti non conformi alle prescrizioni.
 
-<sup>4</sup> Il DDPS disciplina il porto dell’uniforme fuori del servizio.[^55]
+<sup>4</sup> Il DDPS disciplina il porto dell’uniforme fuori del servizio.[^56]
 
 ### 59 Saluto e annuncio
 
@@ -728,7 +728,7 @@ La coesione dei membri di una formazione costituisce una condizione essenziale p
 
 <sup>3</sup> Gli emblemi sono portati dall’alfiere nelle occasioni importanti. Essi rappresentano la formazione.
 
-<sup>4</sup> L’aiutante di stato maggiore dello stato maggiore di battaglione o di gruppo è l’alfiere.[^56]
+<sup>4</sup> L’aiutante di stato maggiore dello stato maggiore di battaglione o di gruppo è l’alfiere.[^57]
 
 ### 62 Cerimonie e manifestazioni militari
 
@@ -752,9 +752,9 @@ Durante il servizio militare, i militari si trovano a far fronte ad esigenze ina
 
 ## 64 Assistenza religiosa
 
-<sup>1</sup> I militari hanno diritto all’assistenza spirituale.[^57]
+<sup>1</sup> I militari hanno diritto all’assistenza spirituale.[^58]
 
-<sup>2</sup> L’assistenza spirituale è di responsabilità del cappellano militare. I militari di tutte le confessioni e religioni nonché quelli senza confessione possono rivolgersi direttamen-te al cappellano militare.[^58]
+<sup>2</sup> L’assistenza spirituale è di responsabilità del cappellano militare. I militari di tutte le confessioni e religioni nonché quelli senza confessione possono rivolgersi direttamen-te al cappellano militare.[^59]
 
 <sup>3</sup> I cappellani militari consigliano i comandanti nelle questioni concernenti l’assistenza spirituale. Svolgono la propria attività di assistenti spirituali senza interferenze da parte dei comandanti di truppa.
 
@@ -762,7 +762,7 @@ Durante il servizio militare, i militari si trovano a far fronte ad esigenze ina
 
 ## 65 Funzioni religiose
 
-<sup>1</sup> Nelle domeniche di servizio o nelle feste religiose, oppure il giorno precedente, la truppa può celebrare funzioni religiose militari. Tali funzioni religiose sono organizzate dai cappellani militari, in comune o separatamente, per confessione.[^59]
+<sup>1</sup> Nelle domeniche di servizio o nelle feste religiose, oppure il giorno precedente, la truppa può celebrare funzioni religiose militari. Tali funzioni religiose sono organizzate dai cappellani militari, in comune o separatamente, per confessione.[^60]
 
 <sup>2</sup> Se in tali giorni non si tengono funzioni religiose militari, dev’essere accordata la possibilità di assistere a una funzione religiosa civile, sempreché le esigenze di servizio lo permettano.
 
@@ -780,7 +780,7 @@ Durante il servizio militare, i militari si trovano a far fronte ad esigenze ina
 
 ## 67 Testamento del soldato
 
-<sup>1</sup> Chi, in seguito a eventi bellici o altre circostanze straordinarie, è impedito di redigere un testamento in forma ordinaria ha diritto di fare un testamento d’urgenza. I capoversi seguenti riproducono soltanto il contenuto essenziale del Codice civile svizzero[^60] (art. 503, 506–508).[^61]
+<sup>1</sup> Chi, in seguito a eventi bellici o altre circostanze straordinarie, è impedito di redigere un testamento in forma ordinaria ha diritto di fare un testamento d’urgenza. I capoversi seguenti riproducono soltanto il contenuto essenziale del Codice civile svizzero[^61] (art. 503, 506–508).[^62]
 
 <sup>2</sup> Il testamento d’urgenza è fatto oralmente, in presenza di due testimoni. Non possono fungere da testimoni i parenti in linea diretta, i fratelli e le sorelle e i rispettivi coniugi, e il coniuge del testatore. I testimoni, i loro parenti in linea diretta, i loro fratelli, le loro sorelle e i coniugi di tutte queste persone non devono figurare nelle disposizioni testamentarie.
 
@@ -802,24 +802,24 @@ Spesso nell’ambito dei compiti relativi ai poteri di polizia e al servizio di 
 
 ## Sezione 1: Poteri di polizia della truppa
 
-### 68[^62] Base legale
+### 68[^63] Base legale
 
-Per l’adempimento dei propri compiti la truppa dispone dei necessari poteri di polizia. Questi sono regolati nell’ordinanza del 26 ottobre 1994[^63] concernente i poteri di polizia dell’esercito.
+Per l’adempimento dei propri compiti la truppa dispone dei necessari poteri di polizia. Questi sono regolati nell’ordinanza del 26 ottobre 1994[^64] concernente i poteri di polizia dell’esercito.
 
-### 69[^64]
+### 69[^65]
 
 ### 70 Proporzionalità
 
 Le misure coercitive di polizia sono destinate a proteggere persone, beni e diritti. Esse possono essere applicate solo nella misura in cui l’importanza dei beni giuridici lo giustifichi.
 
-### 71[^65]
+### 71[^66]
 
 ### 72 Uso delle armi da fuoco
 
-Nel quadro dei poteri di polizia, l’arma da fuoco può essere utilizzata come mezzo estremo, se gli altri mezzi disponibili non sono sufficienti:[^66]
+Nel quadro dei poteri di polizia, l’arma da fuoco può essere utilizzata come mezzo estremo, se gli altri mezzi disponibili non sono sufficienti:[^67]
 
-- a. in stato di legittima difesa: per respingere un’aggressione pericolosa e illecita commessa da una persona contro la propria integrità fisica o vita o contro quelle di un’altra persona.[^67] L’uso dell’arma da fuoco è consentito soltanto se l’aggressione è già iniziata o sia imminente. La difesa contro l’aggressione deve avvenire in modo adeguato alle circostanze;
-- b. in stato di necessità: per preservare la propria integrità fisica e vita o quelle di un’altra persona da un pericolo imminente non altrimenti evitabile.[^68] Non è dato uno stato di necessità se il pericolo è imputabile a chi agisce o se si può ragionevolmente pretendere che la persona interessata rinunci al bene minacciato;
+- a. in stato di legittima difesa: per respingere un’aggressione pericolosa e illecita commessa da una persona contro la propria integrità fisica o vita o contro quelle di un’altra persona.[^68] L’uso dell’arma da fuoco è consentito soltanto se l’aggressione è già iniziata o sia imminente. La difesa contro l’aggressione deve avvenire in modo adeguato alle circostanze;
+- b. in stato di necessità: per preservare la propria integrità fisica e vita o quelle di un’altra persona da un pericolo imminente non altrimenti evitabile.[^69] Non è dato uno stato di necessità se il pericolo è imputabile a chi agisce o se si può ragionevolmente pretendere che la persona interessata rinunci al bene minacciato;
 - c. per adempiere un compito di protezione o di sorveglianza, sempreché i beni giuridici da proteggere lo giustifichino e gli ordini dei superiori lo impongano nel caso particolare in base a disposizioni legali.
 
 ## Sezione 2: Servizio di guardia
@@ -832,11 +832,11 @@ La guardia protegge la truppa, il suo materiale e le sue installazioni da attacc
 
 <sup>1</sup> La guardia è un organo militare di polizia. Essa dispone dei poteri di polizia della truppa. Ognuno deve obbedire alle sue ingiunzioni.
 
-<sup>2</sup> La guardia è subordinata direttamente al comandante che ha emanato l’ordine di guardia. Salvo altre istruzioni, il comandante della guardia riceve ordini solo da tale comandante e i militari della guardia solo dal comandante della guardia.[^69]
+<sup>2</sup> La guardia è subordinata direttamente al comandante che ha emanato l’ordine di guardia. Salvo altre istruzioni, il comandante della guardia riceve ordini solo da tale comandante e i militari della guardia solo dal comandante della guardia.[^70]
 
 <sup>3</sup> Il servizio di guardia è effettuato, di regola, con l’arma da fuoco e con munizione da combattimento. Il DDPS regola i particolari.
 
-### 75[^70] Ordine d’impiego per il servizio di guardia
+### 75[^71] Ordine d’impiego per il servizio di guardia
 
 <sup>1</sup> L’ordine d’impiego per il servizio di guardia disciplina in dettaglio il compito, i diritti e gli obblighi della guardia. Disciplina in particolare l’uso delle armi da fuoco e l’impiego di mezzi coercitivi al di sotto della soglia d’uso delle armi da fuoco in base alle prescrizioni legali.
 
@@ -870,7 +870,7 @@ Obbligo di prestare servizio non significa unicamente che i diritti vengono limi
 
 <sup>2</sup> In caso di servizio attivo, i militari confermano con il giuramento o la promessa solenne la loro volontà di adempiere questi obblighi fondamentali.
 
-<sup>3</sup> Ogni militare ha il dovere di rispettare i diritti umani e la dignità delle persone tenendo conto della loro diversità e senza discriminazioni. Nessuno deve essere trattato in maniera pregiudizievole in particolare a causa del sesso, dell’appartenenza etnica o nazionale, della lingua, dell’età, della religione, dell’orientamento sessuale, delle opinioni politiche o di altro genere, dell’estrazione sociale, dello stile di vita o della propria disabilità.[^71]
+<sup>3</sup> Ogni militare ha il dovere di rispettare i diritti umani e la dignità delle persone tenendo conto della loro diversità e senza discriminazioni. Nessuno deve essere trattato in maniera pregiudizievole in particolare a causa del sesso, dell’appartenenza etnica o nazionale, della lingua, dell’età, della religione, dell’orientamento sessuale, delle opinioni politiche o di altro genere, dell’estrazione sociale, dello stile di vita o della propria disabilità.[^72]
 
 ### 78 Obblighi secondo il diritto internazionale bellico
 
@@ -903,7 +903,7 @@ Obbligo di prestare servizio non significa unicamente che i diritti vengono limi
 
 <sup>2</sup> I subordinati non eseguono un ordine se si rendono conto che esso esige il compimento di un atto punibile secondo la legge o il diritto internazionale bellico. Se collaborano consapevolmente a tale atto, ne dovranno rispondere.
 
-### 80a[^72] Obbligo di esibire un documento di legittimazione
+### 80a[^73] Obbligo di esibire un documento di legittimazione
 
 Ai fini del controllo dell’identità, i militari devono certificare la propria identità all’inizio di ogni servizio mediante l’ordine di marcia, il libretto di servizio, la targhetta di riconoscimento e un documento di legittimazione ufficiale valido corredato di una fotografia (passaporto, carta d’identità o licenza di condurre).
 
@@ -923,9 +923,9 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 ### 84 Tutela del segreto militare
 
-<sup>1</sup> I militari devono rispettare le prescrizioni sulla tutela del segreto. Le informazioni di servizio classificate («SEGRETO», «CONFIDENZIALE» o «AD USO INTERNO») o che per il loro contenuto non sono destinate a terzi non devono essere divulgate. Tale obbligo di mantenere il segreto vale sia durante il servizio che fuori del servizio. Esso continua a valere anche dopo il termine dell’obbligo di prestare servizio militare.[^73]
+<sup>1</sup> I militari devono rispettare le prescrizioni sulla tutela del segreto. Le informazioni di servizio classificate («SEGRETO», «CONFIDENZIALE» o «AD USO INTERNO») o che per il loro contenuto non sono destinate a terzi non devono essere divulgate. Tale obbligo di mantenere il segreto vale sia durante il servizio che fuori del servizio. Esso continua a valere anche dopo il termine dell’obbligo di prestare servizio militare.[^74]
 
-<sup>2</sup> Solo chi ne ha bisogno per l’adempimento del proprio compito e ha superato un controllo di sicurezza relativo alle persone può essere messo a conoscenza di informazioni classificate o che devono rimanere segrete.[^74] Gli è consentito di far uso o di comunicare tali informazioni solo nella misura in cui lo esiga il suo compito.
+<sup>2</sup> Solo chi ne ha bisogno per l’adempimento del proprio compito e ha superato un controllo di sicurezza relativo alle persone può essere messo a conoscenza di informazioni classificate o che devono rimanere segrete.[^75] Gli è consentito di far uso o di comunicare tali informazioni solo nella misura in cui lo esiga il suo compito.
 
 <sup>3</sup> Chi lavora con informazioni o oggetti classificati o che devono rimanere segreti, o può disporne, deve premunirsi contro la loro perdita e preservarle da qualsiasi consultazione o utilizzazione non autorizzate da parte di terzi.
 
@@ -933,15 +933,15 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>1</sup> Per adempiere il suo compito, l’esercito necessita di un numero sufficiente di sottufficiali e ufficiali idonei. Ogni militare può quindi essere obbligato a rivestire un grado o ad assumere una funzione. Egli è tenuto a prestare il servizio corrispondente e ad adempiere i relativi compiti fuori del servizio.
 
-2 A sottufficiali, appuntati capi, appuntati e soldati con conoscenze tecniche particolari possono essere affidate, se necessario, funzioni d’ufficiale (ufficiale specialista).[^75] Essi prestano i servizi corrispondenti a queste funzioni. Non devono invece prestare i servizi d’istruzione normalmente richiesti per conseguire il grado superiore o per la nuova funzione. Fintanto che esercitano la funzione, essi hanno gli stessi diritti e gli stessi obblighi degli ufficiali della stessa funzione.
+2 A sottufficiali, appuntati capi, appuntati e soldati con conoscenze tecniche particolari possono essere affidate, se necessario, funzioni d’ufficiale (ufficiale specialista).[^76] Essi prestano i servizi corrispondenti a queste funzioni. Non devono invece prestare i servizi d’istruzione normalmente richiesti per conseguire il grado superiore o per la nuova funzione. Fintanto che esercitano la funzione, essi hanno gli stessi diritti e gli stessi obblighi degli ufficiali della stessa funzione.
 
 ### 86 Obbligo di aver cura dell’equipaggiamento e del materiale
 
 <sup>1</sup> L’equipaggiamento personale e il materiale supplementare affidati al militare sono di proprietà della Confederazione.
 
-<sup>2</sup> I militari devono trattare con cura e in modo adeguato l’equipaggiamento personale, cioè l’arma, il vestiario e il pacchettaggio, nonché il resto del materiale dell’esercito, la munizione e le installazioni.[^76]
+<sup>2</sup> I militari devono trattare con cura e in modo adeguato l’equipaggiamento personale, cioè l’arma, il vestiario e il pacchettaggio, nonché il resto del materiale dell’esercito, la munizione e le installazioni.[^77]
 
-<sup>3</sup> Per tutta la durata del loro obbligo di prestare servizio militare, i militari devono custodire in luogo sicuro l’equipaggiamento personale e il materiale supplementare loro affidato e proteggerli da perdite, danneggiamenti e distruzione. Il fucile d’assalto e il relativo otturatore devono essere conservati separatamente.[^77]
+<sup>3</sup> Per tutta la durata del loro obbligo di prestare servizio militare, i militari devono custodire in luogo sicuro l’equipaggiamento personale e il materiale supplementare loro affidato e proteggerli da perdite, danneggiamenti e distruzione. Il fucile d’assalto e il relativo otturatore devono essere conservati separatamente.[^78]
 
 <sup>4</sup> L’equipaggiamento deve essere tenuto in buono stato. Sono vietate modificazioni non conformi alle prescrizioni di oggetti d’equipaggiamento. Oggetti d’equipaggiamento inutilizzabili, danneggiati o mancanti, come pure capi di vestiario che non sono più della giusta misura, devono essere riparati, sostituiti o cambiati prima dell’entrata in servizio.
 
@@ -967,23 +967,23 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 ### 88 Obblighi concernenti la salute e le malattie
 
-<sup>1</sup> I militari devono mantenersi in forma. Malattie trasmissibili o pregiudizi alla salute che, durante il servizio, possono arrecare danno alla propria salute o a terzi devono essere annunciati al medico di truppa. All’entrata in servizio, la comunicazione dev’essere fatta in occasione della visita sanitaria.[^78]
+<sup>1</sup> I militari devono mantenersi in forma. Malattie trasmissibili o pregiudizi alla salute che, durante il servizio, possono arrecare danno alla propria salute o a terzi devono essere annunciati al medico di truppa. All’entrata in servizio, la comunicazione dev’essere fatta in occasione della visita sanitaria.[^79]
 
 <sup>2</sup> I militari devono sottoporsi alle visite e misure mediche ragionevolmente esigibili. Devono sottoporsi alle vaccinazioni e alle altre misure ordinate dal Consiglio federale per prevenire o combattere malattie trasmissibili o di natura maligna.
 
-<sup>3</sup> Chi causa intenzionalmente la propria inabilità o la propria inidoneità a prestare servizio è punito secondo le disposizioni del Codice penale militare del 13 giugno 1927[^79].[^80]
+<sup>3</sup> Chi causa intenzionalmente la propria inabilità o la propria inidoneità a prestare servizio è punito secondo le disposizioni del Codice penale militare del 13 giugno 1927[^80].[^81]
 
 ### 89 Obblighi fuori del servizio
 
-<sup>1</sup> I militari equipaggiati con fucile d’assalto e gli ufficiali subalterni delle truppe equipaggiate con fucile d’assalto devono partecipare agli esercizi di tiro obbligatori per tutta la durata del loro obbligo di prestare servizio militare. Tali esercizi sono organizzati da società di tiro civili. Chi non raggiunge il punteggio minimo prescritto è chiamato a un corso di tiro per «rimasti». Chi non effettua il tiro obbligatorio deve assolvere un corso di tiro per ritardatari.[^81]
+<sup>1</sup> I militari equipaggiati con fucile d’assalto e gli ufficiali subalterni delle truppe equipaggiate con fucile d’assalto devono partecipare agli esercizi di tiro obbligatori per tutta la durata del loro obbligo di prestare servizio militare. Tali esercizi sono organizzati da società di tiro civili. Chi non raggiunge il punteggio minimo prescritto è chiamato a un corso di tiro per «rimasti». Chi non effettua il tiro obbligatorio deve assolvere un corso di tiro per ritardatari.[^82]
 
 <sup>2</sup> La convocazione ai corsi per ritardatari ha luogo mediante affissi pubblici di chiamata. Non vengono inviati ordini di marcia.
 
-<sup>3</sup> I militari devono adempiere all’obbligo di notificazione militare. I cambiamenti di dati personali, dell’indirizzo e della professione devono essere annunciati entro due settimane al caposezione militare o al comando di circondario.[^82] Anche l’eventuale perdita del libretto di servizio va annunciata senza indugio.
+<sup>3</sup> I militari devono adempiere all’obbligo di notificazione militare. I cambiamenti di dati personali, dell’indirizzo e della professione devono essere annunciati entro due settimane al caposezione militare o al comando di circondario.[^83] Anche l’eventuale perdita del libretto di servizio va annunciata senza indugio.
 
-<sup>4</sup> I militari che intendono soggiornare più di dodici mesi all’estero devono chiedere un congedo per l’estero. La domanda di congedo dev’essere presentata al comando di circondario competente.[^83]
+<sup>4</sup> I militari che intendono soggiornare più di dodici mesi all’estero devono chiedere un congedo per l’estero. La domanda di congedo dev’essere presentata al comando di circondario competente.[^84]
 
-<sup>5</sup> I militari s’informano per tempo se e quando devono entrare in servizio. Gli affissi pubblici di chiamata danno tutte le indicazioni necessarie. Essi valgono come chiamata. Il luogo e l’ora d’entrata in servizio sono indicati nell’ordine di marcia. Chi, due settimane prima dell’inizio del servizio, non ha ricevuto l’ordine di marcia è tenuto ad annunciarsi al suo comandante. Chi ha dubbi per quanto concerne il suo obbligo di entrare in servizio s’informa presso il caposezione militare, il comando di circondario o il comandante.[^84]
+<sup>5</sup> I militari s’informano per tempo se e quando devono entrare in servizio. Gli affissi pubblici di chiamata danno tutte le indicazioni necessarie. Essi valgono come chiamata. Il luogo e l’ora d’entrata in servizio sono indicati nell’ordine di marcia. Chi, due settimane prima dell’inizio del servizio, non ha ricevuto l’ordine di marcia è tenuto ad annunciarsi al suo comandante. Chi ha dubbi per quanto concerne il suo obbligo di entrare in servizio s’informa presso il caposezione militare, il comando di circondario o il comandante.[^85]
 
 ### 90 Lavori di preparazione al servizio e lavori di licenziamento
 
@@ -991,7 +991,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>2</sup> Prima dell’entrata in servizio o dopo il licenziamento, i comandanti possono chiamare militari della truppa per lavori necessari alla preparazione o alla conclusione del servizio. I militari devono aiutare il loro comandante, su sua richiesta anche fuori del servizio, negli affari tecnici e amministrativi concernenti la propria formazione.
 
-### 91[^85] Preparazione fuori del servizio, chiamata in servizio
+### 91[^86] Preparazione fuori del servizio, chiamata in servizio
 
 <sup>1</sup> Fuori del servizio, i militari devono tenersi pronti in modo da poter sempre rispondere a una eventuale chiamata alle armi.
 
@@ -1041,7 +1041,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>1</sup> I militari possono esprimere liberamente le loro opinioni anche in servizio. Ciò vale anche per le opinioni sul servizio e sull’esercito. Quanto espresso non deve tuttavia pregiudicare l’adempimento del compito, l’obbedienza ai superiori, la disciplina, la coesione della truppa e l’andamento ordinato del servizio.
 
-<sup>2</sup> Per quanto possibile, durante il servizio militare i militari esercitano il diritto di voto e di elezione mediante il voto anticipato o il voto per corrispondenza.[^86]
+<sup>2</sup> Per quanto possibile, durante il servizio militare i militari esercitano il diritto di voto e di elezione mediante il voto anticipato o il voto per corrispondenza.[^87]
 
 <sup>3</sup> Ai militari è vietato organizzare o partecipare ad assemblee politiche, manifestazioni politiche o attività di propaganda politica di qualsiasi tipo, come pure raccogliere firme per candidature elettorali, iniziative popolari, referendum e petizioni:
 
@@ -1049,7 +1049,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 - b. nel settore comunitario;
 - c. quando portano l’uniforme.
 
-<sup>4</sup> ...[^87]
+<sup>4</sup> ...[^88]
 
 ### 97 Esercizio di cariche pubbliche
 
@@ -1057,7 +1057,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>2</sup> Durante il servizio d’istruzione, i membri dei Parlamenti e dei Governi cantonali hanno, in linea di principio, diritto al congedo per partecipare alle sedute dei loro Consigli.
 
-<sup>3</sup> I membri dell’Assemblea federale sono dispensati dal servizio d’istruzione e dal servizio d’appoggio per la durata delle sessioni e delle sedute di commissioni o gruppi delle Camere federali.[^88]
+<sup>3</sup> I membri dell’Assemblea federale sono dispensati dal servizio d’istruzione e dal servizio d’appoggio per la durata delle sessioni e delle sedute di commissioni o gruppi delle Camere federali.[^89]
 
 ### 98 Diritto all’informazione
 
@@ -1083,7 +1083,15 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>1</sup> I militari che hanno bisogno d’aiuto possono beneficiare di una consulenza e assistenza spirituale, medica, psicologica e sociale. Il servizio sociale dell’esercito offre il suo sostegno, in particolare in questioni personali e finanziarie.
 
-<sup>2</sup> Per le questioni di carattere personale i militari possono rivolgersi direttamente al loro comandante, al medico di truppa, al cappellano militare, al Servizio sociale dell’esercito e al Servizio psicopedagogico dell’esercito.[^89]
+<sup>2</sup> Per le questioni di carattere personale i militari possono rivolgersi direttamente al loro comandante, al medico di truppa, al cappellano militare, al Servizio sociale dell’esercito, al Servizio psicopedagogico dell’esercito o all’Organo di mediazione dell’esercito.[^90]
+
+### 100a[^91] Organo di mediazione dell’esercito
+
+<sup>1</sup> L’Organo di mediazione dell’esercito consiglia i militari in caso di problemi relativi al servizio militare. Coordina le sue attività con le persone e gli organi di cui al numero 100 capoverso 2.
+
+<sup>2</sup> Svolge la sua funzione in modo indipendente e non è vincolato a istruzioni. Tratta tutte le richieste in modo confidenziale.
+
+<sup>3</sup> Può consultare le persone coinvolte nonché gli organi competenti dell’esercito, dell’amministrazione militare o del DDPS e indirizzare loro raccomandazioni. Le consultazioni e le raccomandazioni avvengono in modo anonimo, a meno che non si disponga del consenso scritto della persona che ha chiesto la consulenza.
 
 ### 101 Diritto al soldo, all’alloggio e alla sussistenza, nonché a prestazioni <br>particolari
 
@@ -1095,9 +1103,9 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>4</sup> In caso di malattie o di infortuni intervenuti durante il servizio, i militari hanno diritto alle prestazioni dell’assicurazione militare.
 
-<sup>5</sup> Durante il servizio i viaggi effettuati con mezzi di trasporto pubblici sono a carico della Confederazione.[^90]
+<sup>5</sup> Durante il servizio i viaggi effettuati con mezzi di trasporto pubblici sono a carico della Confederazione.[^92]
 
-<sup>6</sup> I militari hanno diritto all’invio gratuito di lettere e pacchi, conformemente alle prescrizioni della posta da campo.[^91]
+<sup>6</sup> I militari hanno diritto all’invio gratuito di lettere e pacchi, conformemente alle prescrizioni della posta da campo.[^93]
 
 <sup>7</sup> In casi urgenti i militari possono essere raggiunti mediante la procedura di richiamo tramite l’«Ufficio Svizzera».
 
@@ -1115,7 +1123,7 @@ Il militare convinto di aver subìto un torto deve in primo luogo cercare di com
 
 <sup>3</sup> Il comandante accorda il colloquio il più presto possibile. Se necessario, raccoglie più ampie informazioni. Egli comunica al militare il suo parere e come intende procedere ulteriormente.
 
-### 104[^92] Reclamo
+### 104[^94] Reclamo
 
 <sup>1</sup> I militari possono presentare reclamo per scritto se sono convinti di avere subìto un torto da parte di un superiore militare, di un altro militare o da un’autorità militare.
 
@@ -1128,7 +1136,7 @@ Il militare convinto di aver subìto un torto deve in primo luogo cercare di com
 - e. qualificazioni e decisioni nell’ambito di procedure di promozione;
 - f. nomina a ufficiale specialista e revoca della funzione d’ufficiale;
 - g. decisioni concernenti la proroga dell’obbligo di prestare servizio militare;
-- h.[^93] ...
+- h.[^95] ...
 - i. consegna e ritiro della licenza di condurre militare;
 - j. sospensione dal servizio di volo o di lancio con il paracadute;
 - k. conferimento e ritiro di distinzioni militari;
@@ -1187,7 +1195,7 @@ Il militare convinto di aver subìto un torto deve in primo luogo cercare di com
 
 <sup>1</sup> La decisione sul reclamo può essere impugnata per scritto tanto dal reclamante quanto dalla controparte presso l’istanza immediatamente superiore. La decisione di quest’ultima può essere impugnata presso il DDPS la cui decisione è definitiva.
 
-<sup>2</sup> Le decisioni delle autorità militari cantonali possono essere impugnate direttamente dinanzi al DDPS, sempreché il diritto cantonale non preveda un ricorso dinanzi al Governo cantonale.[^94]
+<sup>2</sup> Le decisioni delle autorità militari cantonali possono essere impugnate direttamente dinanzi al DDPS, sempreché il diritto cantonale non preveda un ricorso dinanzi al Governo cantonale.[^96]
 
 <sup>3</sup> Al ricorso vanno allegate le decisioni delle istanze che si sono pronunciate in precedenza.
 
@@ -1201,17 +1209,17 @@ I militari sono soggetti al diritto penale militare (Codice penale militare e Pr
 
 Una particolarità del diritto penale militare consiste nel fatto che l’inosservanza di prescrizioni d’ordine e i casi lievi d’infrazione contro disposizioni penali possono essere puniti disciplinarmente. Chi, durante il servizio militare, commette una mancanza di poca importanza non è quindi rinviato senz’altro dinanzi al giudice. Egli deve risponderne al proprio comandante, che lo conosce e che prende in considerazione anche le circostanze particolari inerenti al servizio militare.
 
-Le pene disciplinari sono: la riprensione, il divieto d’uscita, la multa disciplinare e gli arresti.[^95]
+Le pene disciplinari sono: la riprensione, il divieto d’uscita, la multa disciplinare e gli arresti.[^97]
 
-Una decisione penale disciplinare può essere impugnata presso il comandante immediatamente superiore. La decisione di tale comandante può essere impugnata, se infligge arresti o una multa per un importo pari o superiore a 300 franchi, presso la sezione del tribunale militare di appello.[^96]
+Una decisione penale disciplinare può essere impugnata presso il comandante immediatamente superiore. La decisione di tale comandante può essere impugnata, se infligge arresti o una multa per un importo pari o superiore a 300 franchi, presso la sezione del tribunale militare di appello.[^98]
 
-...[^97]
+...[^99]
 
 # Capitolo 10: Disposizioni finali
 
-## 110[^98] Diritto previgente: abrogazione
+## 110[^100] Diritto previgente: abrogazione
 
-Il regolamento di servizio dell’esercito svizzero (RS 80) del 27 giugno 1979[^99] è abrogato.
+Il regolamento di servizio dell’esercito svizzero (RS 80) del 27 giugno 1979[^101] è abrogato.
 
 ## 111 Entrata in vigore
 
@@ -1299,7 +1307,7 @@ In servizio di promovimento della pace le prescrizioni relative all’andamento 
 
 <sup>3</sup> Il DDPS decide in merito al porto dell’uniforme e all’utilizzazione dei veicoli di servizio durante i giorni di libero stabiliti e le vacanze.
 
-<sup>4</sup> Durante l’impiego non sono previsti uscite né congedi. Il tempo libero corrisponde al tempo non lavorativo conformemente all’ordinanza del 2 dicembre 2005[^100] sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario e agli ordini per l’andamento del servizio.
+<sup>4</sup> Durante l’impiego non sono previsti uscite né congedi. Il tempo libero corrisponde al tempo non lavorativo conformemente all’ordinanza del 2 dicembre 2005[^102] sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario e agli ordini per l’andamento del servizio.
 
 ### 10 Documenti d’identità
 
@@ -1370,52 +1378,54 @@ Le disposizioni concernenti l’assistenza spirituale e le funzioni religiose (n
 [^49]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
 [^50]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
 [^51]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^52]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^53]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è tenuto conto in tutto il presente testo.
-[^54]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^55]: Nuovo testo giusta il n. II 2 dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4493).
-[^56]: Introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^57]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^52]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
+[^53]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
+[^54]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è tenuto conto in tutto il presente testo.
+[^55]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^56]: Nuovo testo giusta il n. II 2 dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4493).
+[^57]: Introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
 [^58]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
 [^59]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^60]: RS 210
-[^61]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^62]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^63]: RS 510.32
-[^64]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
+[^60]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^61]: RS 210
+[^62]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^63]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^64]: RS 510.32
 [^65]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
-[^66]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^66]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
 [^67]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
 [^68]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^69]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^70]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010 , in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^71]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^72]: Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4341).
-[^73]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^74]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^69]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^70]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^71]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010 , in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^72]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^73]: Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4341).
+[^74]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
 [^75]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^76]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^76]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
 [^77]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
 [^78]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^79]: RS 321.0
-[^80]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^81]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^82]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^83]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^84]: Per. introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^85]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^79]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^80]: RS 321.0
+[^81]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^82]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^83]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^84]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^85]: Per. introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
 [^86]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^87]: Abrogato dal n. II 2 dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4493).
-[^88]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^89]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^90]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^91]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^87]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^88]: Abrogato dal n. II 2 dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4493).
+[^89]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^90]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
+[^91]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
 [^92]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^93]: Abrogata dal n. 1 dell’appendice 2 all’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6751).
+[^93]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
 [^94]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^95]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^96]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^97]: Abrogato dal n. I dell’O del 19 dic. 2003, con effetto dal 1° mar. 2004 (RU 2004 729).
-[^98]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^99]: [RU 1980 16, 1995 170 n. 110 cpv. 1 lett. a, nel testo del 22 giu. 1994].
-[^100]: RS 172.220.111.9
+[^95]: Abrogata dal n. 1 dell’appendice 2 all’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6751).
+[^96]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^97]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^98]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^99]: Abrogato dal n. I dell’O del 19 dic. 2003, con effetto dal 1° mar. 2004 (RU 2004 729).
+[^100]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^101]: [RU 1980 16, 1995 170 n. 110 cpv. 1 lett. a, nel testo del 22 giu. 1994].
+[^102]: RS 172.220.111.9
