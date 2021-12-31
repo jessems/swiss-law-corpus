@@ -4,20 +4,20 @@ sr: "672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/662"
 title: "Ordinanza del 19 ottobre 2005 concernente la convenzione svizzero-norvegese di doppia imposizione"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20070101/it/xml/fedlex-data-admin-ch-eli-cc-2005-662-20070101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-662-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 672.959.81
 
-Ordinanza<br>concernente la convenzione svizzero-norvegese<br>di doppia imposizione
+Ordinanza <br>concernente la convenzione svizzero-norvegese di doppia imposizione
 
-del 19 ottobre 2005 (Stato 1° gennaio 2007)
+del 19 ottobre 2005 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero
 
-visto il decretofederale 22 giugno 1951[^1] concernente l’esecuzione delle convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di doppia<br>imposizione;<br>in esecuzione della Convenzione del 7 settembre 1987[^2] tra la Confederazione<br>Svizzera e il Regno di Norvegia intesa a evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (Convenzione),
+visto l’articolo 35 capoverso 1 della legge federale del 18 giugno 2021[^1] concernente l’esecuzione delle convenzioni internazionali in ambito fiscale; <br>in esecuzione della Convenzione del 7 settembre 1987[^2] tra la Confederazione Svizzera e il Regno di Norvegia per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (Convenzione),[^3]
 
 ordina:
 
@@ -29,7 +29,7 @@ ordina:
 
 <sup>2</sup> L’Amministrazione federale delle contribuzioni decide sulle contestazioni che dovessero sorgere a causa della trasmissione di tali informazioni.
 
-<sup>3</sup> Il ricorso contro la decisione dell’Amministrazione federale delle contribuzioni è retto dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^3]
+<sup>3</sup> Il ricorso contro la decisione dell’Amministrazione federale delle contribuzioni è retto dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^4]
 
 # Sezione 2: Scambio di informazioni in caso di frode fiscale
 
@@ -73,7 +73,7 @@ ordina:
 
 <sup>1</sup> Si può procedere alla perquisizione di locali soltanto se è probabile che in essi si trovino gli oggetti, i documenti e gli atti che sono in relazione con la richiesta di scambio di informazioni.
 
-<sup>2</sup> L’esecuzione della perquisizione è disciplinata dall’articolo 49 della legge federale del 22 marzo 1974[^4] sul diritto penale amministrativo.
+<sup>2</sup> L’esecuzione della perquisizione è disciplinata dall’articolo 49 della legge federale del 22 marzo 1974[^5] sul diritto penale amministrativo.
 
 ###### Art. 7 Sequestro di oggetti, documenti e atti
 
@@ -115,15 +115,15 @@ ordina:
 
 ###### Art. 11 Coordinazione con la legge sul Tribunale amministrativo federale
 
-A partire dall’entrata in vigore della legge del 17 giugno 2005[^5] sul Tribunale amministrativo federale gli articoli 1 capoverso 3 e 10 capoversi 1, 3 e 4 hanno il tenore seguente:
+A partire dall’entrata in vigore della legge del 17 giugno 2005[^6] sul Tribunale amministrativo federale gli articoli 1 capoverso 3 e 10 capoversi 1, 3 e 4 hanno il tenore seguente:
 
-### Art. 1cpv 3[^6]
+### Art. 1cpv 3[^7]
 
-...
+…
 
 ### Art. 10 cpv. 1, 3 e 4
 
-...[^7]
+…[^8]
 
 <sup>4</sup> *Abrogato*
 
@@ -133,8 +133,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.959.81
-[^3]: Nuovo testo giusta il n. II 55 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^4]: RS 313.0
-[^5]: RS 173.32. In vigore dal 1° gen. 2007.
-[^6]: Questa disposizione ha attualmente un nuovo tenore.
-[^7]: Testo inserito nell’art. menzionato.
+[^3]: Nuovo testo giusta il n. II 13 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 704).
+[^4]: Nuovo testo giusta il n. II 55 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^5]: RS 313.0
+[^6]: RS 173.32. In vigore dal 1° gen. 2007.
+[^7]: Questa disposizione ha attualmente un nuovo tenore.
+[^8]: Testo inserito nell’art. menzionato.
