@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)"
 short: "LEaux"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des eaux
 
 (LEaux)
 
-du 24 janvier 1991 (Etat le 1<sup>er</sup> janvier 2021)
+du 24 janvier 1991 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -820,9 +820,9 @@ La Confédération peut accorder une garantie contre les risques relatifs aux in
 
 ###### Art. 65[^69] Financement
 
-<sup>1</sup> L’Assemblée fédérale vote, par voie d’arrêté fédéral simple, un crédit-cadre de durée limitée pour l’octroi des subventions.[^70]
+<sup>1</sup> L’Assemblée fédérale vote, par voie d’arrêté fédéral simple, un crédit d’engagement[^70] de durée limitée pour l’octroi des subventions.[^71]
 
-<sup>2</sup> Elle accorde par un arrêté fédéral simple, pour une durée de quatre ans, les crédits destinés au paiement des indemnités qui ont été octroyées à titre provisoire en application des dispositions de l’art. 13, al. 6, de la loi du 5 octobre 1990 sur les subventions[^71].
+<sup>2</sup> Elle accorde par un arrêté fédéral simple, pour une durée de quatre ans, les crédits destinés au paiement des indemnités qui ont été octroyées à titre provisoire en application des dispositions de l’art. 13, al. 6, de la loi du 5 octobre 1990 sur les subventions[^72].
 
 <sup>3</sup> Elle vote un crédit d’engagement pluriannuel jusqu’à concurrence duquel la Confédération peut accorder une garantie conformément à l’art. 64*a*.
 
@@ -830,37 +830,37 @@ La Confédération peut accorder une garantie contre les risques relatifs aux in
 
 <sup>1</sup> Les prestations fédérales indûment reçues doivent être restituées. Il en va de même lorsqu’une installation ou un équipement est détourné de son affectation première.
 
-<sup>2</sup> Les prétentions de la Confédération se prescrivent par trois ans à compter du jour où elle a eu connaissance de ces prétentions et, dans tous les cas, par dix ans à compter du jour où elles ont pris naissance.[^72]
+<sup>2</sup> Les prétentions de la Confédération se prescrivent par trois ans à compter du jour où elle a eu connaissance de ces prétentions et, dans tous les cas, par dix ans à compter du jour où elles ont pris naissance.[^73]
 
-<sup>3</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable du bénéficiaire, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^73]
+<sup>3</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable du bénéficiaire, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^74]
 
-## Chapitre 5[^74] Procédure
+## Chapitre 5[^75] Procédure
 
-###### Art. 67[^75] Voies de droit
+###### Art. 67[^76] Voies de droit
 
 La procédure de recours est régie par les dispositions générales de la procédure fédérale.
 
-###### Art. 67a[^76] Droit de recours des autorités
+###### Art. 67a[^77] Droit de recours des autorités
 
 <sup>1</sup> L’office est habilité à user de toutes les voies de recours prévues par le droit fédéral et le droit cantonal contre les décisions rendues par des autorités cantonales en application de la présente loi ou de ses dispositions d’exécution.
 
-<sup>2</sup> …[^77]
+<sup>2</sup> …[^78]
 
-###### Art. 68[^78] Remembrement, expropriation et possession
+###### Art. 68[^79] Remembrement, expropriation et possession
 
 <sup>1</sup> Si l’exécution de la présente loi l’exige et qu’une acquisition de gré à gré n’est pas possible, les cantons peuvent ordonner des remembrements. La Confédération et les cantons peuvent acquérir les droits nécessaires par voie d’expropriation. Ils peuvent transférer le droit d’expropriation à des tiers.
 
 <sup>2</sup> La procédure d’expropriation ne devient applicable que s’il n’a pas été possible d’atteindre l’objectif visé au moyen d’une acquisition de gré à gré ou d’un remembrement.
 
-<sup>3</sup> Les cantons peuvent, dans leurs dispositions d’exécution, déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^79]. Ils prévoient que le gouvernement cantonal statue sur les oppositions non réglées.[^80]
+<sup>3</sup> Les cantons peuvent, dans leurs dispositions d’exécution, déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^80]. Ils prévoient que le gouvernement cantonal statue sur les oppositions non réglées.[^81]
 
 <sup>4</sup> La législation fédérale sur l’expropriation s’applique aux ouvrages qui se situent sur le territoire de plusieurs cantons. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication statue sur les expropriations.
 
-<sup>5</sup> Toute surface exploitée dans l’espace réservé aux eaux reste, dans la mesure du possible, en possession de l’agriculteur. Elle est considérée comme une surface de promotion de la biodiversité.[^81]
+<sup>5</sup> Toute surface exploitée dans l’espace réservé aux eaux reste, dans la mesure du possible, en possession de l’agriculteur. Elle est considérée comme une surface de promotion de la biodiversité.[^82]
 
 # Titre 4 …
 
-###### Art. 69[^82]
+###### Art. 69[^83]
 
 # Titre 5 Dispositions pénales
 
@@ -868,7 +868,7 @@ La procédure de recours est régie par les dispositions générales de la proc�
 
 <sup>1</sup>
 
-Sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:[^83]
+Sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:[^84]
 
 - a. aura de manière illicite introduit dans les eaux, directement ou indirectement, des substances de nature à les polluer, aura laissé s’infiltrer de telles substances ou en aura déposées ou épandues hors des eaux, créant ainsi un risque de pollution pour les eaux (art. 6);
 - b. en sa qualité de détenteur d’une installation contenant des liquides de nature à polluer les eaux, n’aura pas, conformément à la présente loi, installé les appareils et aménagé les constructions nécessaires à la protection des eaux ou ne les aura pas maintenus en état de fonctionner, polluant ainsi l’eau ou créant un risque de pollution (art. 22);
@@ -878,13 +878,13 @@ Sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 - f. aura, sans autorisation de l’autorité cantonale ou en violation des conditions énoncées dans l’autorisation, introduit des substances solides dans un lac (art. 39, al. 2);
 - g. aura, sans autorisation ou en violation des conditions énoncées dans l’autorisation, exploité du gravier, du sable ou d’autres matériaux ou entrepris des fouilles préliminaires à cette fin (art. 44).
 
-<sup>2</sup> Si l’auteur a agi par négligence, la peine sera une peine pécuniaire de 180 jours-amende au plus.[^84]
+<sup>2</sup> Si l’auteur a agi par négligence, la peine sera une peine pécuniaire de 180 jours-amende au plus.[^85]
 
 ###### Art. 71 Contraventions
 
 <sup>1</sup>
 
-Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:[^85]
+Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:[^86]
 
 - a. aura de toute autre manière contrevenu à la présente loi;
 - b. aura contrevenu à une décision d’espèce à lui communiquée sous commination des peines prévues par le présent article.
@@ -893,15 +893,15 @@ Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:
 
 <sup>3</sup> La complicité est punissable.
 
-<sup>4</sup> …[^86]
+<sup>4</sup> …[^87]
 
 ###### Art. 72 Application du code pénal suisse
 
-Lorsqu’une infraction à la présente loi tombe simultanément sous le coup des dispositions pénales de celle-ci et de l’art. 234 du code pénal suisse[^87], seule cette dernière disposition est applicable. Pour le reste, les dispositions pénales de la présente loi s’appliquent concurremment avec celles du code pénal suisse.
+Lorsqu’une infraction à la présente loi tombe simultanément sous le coup des dispositions pénales de celle-ci et de l’art. 234 du code pénal suisse[^88], seule cette dernière disposition est applicable. Pour le reste, les dispositions pénales de la présente loi s’appliquent concurremment avec celles du code pénal suisse.
 
 ###### Art. 73 Application du droit pénal administratif
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^88] s’appliquent par analogie aux actes punissables en vertu de la présente loi.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^89] s’appliquent par analogie aux actes punissables en vertu de la présente loi.
 
 # Titre 6 Dispositions finales
 
@@ -909,17 +909,17 @@ Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal adminis
 
 ###### Art. 74 Abrogation de la loi sur la protection des eaux
 
-La loi fédérale du 8 octobre 1971 sur la protection des eaux contre la pollution[^89] (loi sur la protection des eaux) est abrogée.
+La loi fédérale du 8 octobre 1971 sur la protection des eaux contre la pollution[^90] (loi sur la protection des eaux) est abrogée.
 
 ###### Art. 75 Modification de lois fédérales
 
-…[^90]
+…[^91]
 
 ## Chapitre 2 Dispositions transitoires
 
 ### Section 1 Évacuation des eaux non polluées, installations d’entreposage des engrais de ferme et détritus flottants accumulés près des ouvrages de retenue
 
-###### Art. 76[^91] Évacuation des eaux non polluées
+###### Art. 76[^92] Évacuation des eaux non polluées
 
 Les cantons veillent à ce que, dans un délai de quinze ans au plus à compter de l’entrée en vigueur de la présente loi, les eaux non polluées à écoulement permanent (art. 12, al. 3) qui diminuent l’efficacité d’une station d’épuration n’y soient plus amenées.
 
@@ -927,7 +927,7 @@ Les cantons veillent à ce que, dans un délai de quinze ans au plus à compter 
 
 Les cantons fixent dans chaque cas, selon l’urgence de la situation, les délais à respecter pour l’adaptation de la capacité des installations d’entreposage des engrais de ferme. Ils veillent à ce que toutes les installations d’entreposage soient assainies dans un délai de quinze ans à compter de l’entrée en vigueur de la présente loi.
 
-###### Art. 78 et 79[^92]
+###### Art. 78 et 79[^93]
 
 ### Section 2 Prélèvements d’eau existants
 
@@ -935,15 +935,15 @@ Les cantons fixent dans chaque cas, selon l’urgence de la situation, les déla
 
 <sup>1</sup> Lorsqu’un cours d’eau est sensiblement influencé par un prélèvement, il y a lieu d’assainir son cours aval, conformément aux prescriptions de l’autorité, sans que les droits d’utilisation existants soient atteints d’une manière qui justifierait un dédommagement.
 
-<sup>2</sup> L’autorité ordonne des mesures d’assainissement supplémentaires lorsqu’il s’agit de cours d’eau qui traversent des paysages ou des biotopes répertoriés dans un inventaire national ou cantonal ou que des intérêts publics prépondérants l’exigent. La procédure de constat, et le cas échéant, la détermination du montant de l’indemnité sont régis par la loi fédérale du 20 juin 1930 sur l’expropriation[^93].
+<sup>2</sup> L’autorité ordonne des mesures d’assainissement supplémentaires lorsqu’il s’agit de cours d’eau qui traversent des paysages ou des biotopes répertoriés dans un inventaire national ou cantonal ou que des intérêts publics prépondérants l’exigent. La procédure de constat, et le cas échéant, la détermination du montant de l’indemnité sont régis par la loi fédérale du 20 juin 1930 sur l’expropriation[^94].
 
-<sup>3</sup> Lorsque l’autorité ordonne des mesures d’assainissement supplémentaires dans une zone répertoriée au sens de l’al. 2 et que de petites centrales hydroélectriques ou d’autres installations situées sur des cours d’eau et présentant de la valeur du point de vue de la protection du patrimoine sont concernées, elle met en balance les intérêts de la protection du patrimoine et de la protection des zones répertoriées.[^94]
+<sup>3</sup> Lorsque l’autorité ordonne des mesures d’assainissement supplémentaires dans une zone répertoriée au sens de l’al. 2 et que de petites centrales hydroélectriques ou d’autres installations situées sur des cours d’eau et présentant de la valeur du point de vue de la protection du patrimoine sont concernées, elle met en balance les intérêts de la protection du patrimoine et de la protection des zones répertoriées.[^95]
 
 ###### Art. 81 Délais d’assainissement
 
 <sup>1</sup> L’autorité fixe dans chaque cas et selon l’urgence de la situation les délais à respecter pour les mesures d’assainissement.
 
-<sup>2</sup> Elle veille à ce que l’assainissement soit terminé à fin 2012 au plus tard.[^95]
+<sup>2</sup> Elle veille à ce que l’assainissement soit terminé à fin 2012 au plus tard.[^96]
 
 ###### Art. 82 Critères d’assainissement
 
@@ -964,11 +964,11 @@ Les cantons dressent l’inventaire des prélèvements d’eau existants défini
 
 <sup>1</sup> Lorsque la concession a été accordée avant l’entrée en vigueur de la présente loi et que le prélèvement n’a pas encore été réalisé, la protection du cours d’eau en aval doit être assurée par des mesures conformes à la présente loi, en évitant, dans la mesure du possible, que les droits d’utilisation existants soient atteints d’une manière qui justifierait un dédommagement. Les mesures prévues à l’art. 31 ne donnent pas lieu à une indemnisation lorsque la concession a été octroyée après le 1<sup>er</sup> juin 1987.
 
-<sup>2</sup> Si des intérêts publics prépondérants exigent une protection supplémentaire, l’autorité ordonnera les mesures à prendre en vertu de la présente loi. La procédure de constat et, le cas échéant, la détermination du montant de l’indemnité sont régies par la loi fédérale du 20 juin 1930 sur l’expropriation[^96].
+<sup>2</sup> Si des intérêts publics prépondérants exigent une protection supplémentaire, l’autorité ordonnera les mesures à prendre en vertu de la présente loi. La procédure de constat et, le cas échéant, la détermination du montant de l’indemnité sont régies par la loi fédérale du 20 juin 1930 sur l’expropriation[^97].
 
 <sup>3</sup> Les mesures prévues à l’al. 2 doivent avoir été arrêtées avant le début des travaux de construction des installations destinées au prélèvement.
 
-### Section 2<sup>bis</sup>[^97] Éclusées et régime de charriage
+### Section 2<sup>bis</sup>[^98] Éclusées et régime de charriage
 
 ###### Art. 83a Mesures d’assainissement
 
@@ -976,7 +976,7 @@ Les détenteurs de centrales hydroélectriques existantes et d’autres installa
 
 ###### Art. 83b Planification et rapport
 
-<sup>1</sup> Les cantons planifient les mesures visées à l’art. 83*a* et fixent les délais de leur mise en œuvre. Cette planification comprend également les mesures que doivent prendre les détenteurs de centrales hydroélectriques conformément à l’art. 10 de la loi fédérale du 21 juin 1991 sur la pêche[^98].
+<sup>1</sup> Les cantons planifient les mesures visées à l’art. 83*a* et fixent les délais de leur mise en œuvre. Cette planification comprend également les mesures que doivent prendre les détenteurs de centrales hydroélectriques conformément à l’art. 10 de la loi fédérale du 21 juin 1991 sur la pêche[^99].
 
 <sup>2</sup> Les cantons remettent leur planification à la Confédération le 31 décembre 2014 au plus tard.
 
@@ -984,7 +984,7 @@ Les détenteurs de centrales hydroélectriques existantes et d’autres installa
 
 ### Section 3 …
 
-###### Art. 84[^99]
+###### Art. 84[^100]
 
 ## Chapitre 3 Référendum et entrée en vigueur
 
@@ -994,13 +994,13 @@ Les détenteurs de centrales hydroélectriques existantes et d’autres installa
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> novembre 1992[^100]
+Date de l’entrée en vigueur: 1<sup>er</sup> novembre 1992[^101]
 
-# Dispositions finales de la modification du 20 juin 1997[^101]
+# Dispositions finales de la modification du 20 juin 1997[^102]
 
-<sup>1</sup> Les demandes d’indemnités déposées en vertu de l’art. 61, al. 2, let. a, b, c, e et f, de la loi sur la protection des eaux dans sa version du 24 janvier 1991[^102] sont appréciées en fonction de ces dispositions si elles ont été présentées avant le 1<sup>er</sup> janvier 1995. Toutefois, la condition selon laquelle la réalisation doit avoir commencé dans les cinq ans qui suivent l’entrée en vigueur de la loi est remplacée par la condition selon laquelle la décision de première instance relative à la réalisation de l’installation doit avoir été prise avant le 1<sup>er</sup> novembre 1997.
+<sup>1</sup> Les demandes d’indemnités déposées en vertu de l’art. 61, al. 2, let. a, b, c, e et f, de la loi sur la protection des eaux dans sa version du 24 janvier 1991[^103] sont appréciées en fonction de ces dispositions si elles ont été présentées avant le 1<sup>er</sup> janvier 1995. Toutefois, la condition selon laquelle la réalisation doit avoir commencé dans les cinq ans qui suivent l’entrée en vigueur de la loi est remplacée par la condition selon laquelle la décision de première instance relative à la réalisation de l’installation doit avoir été prise avant le 1<sup>er</sup> novembre 1997.
 
-<sup>2</sup> Les demandes d’indemnités déposées en vertu de l’art. 61, al. 1, let. c, de la loi sur la protection des eaux dans sa version du 18 mars 1994[^103] sont appréciées en fonction de ces dispositions si elles sont présentées avant le 1<sup>er</sup> novembre 2002 et que les mesures sont prises et font l’objet d’un décompte de subventions avant cette date.
+<sup>2</sup> Les demandes d’indemnités déposées en vertu de l’art. 61, al. 1, let. c, de la loi sur la protection des eaux dans sa version du 18 mars 1994[^104] sont appréciées en fonction de ces dispositions si elles sont présentées avant le 1<sup>er</sup> novembre 2002 et que les mesures sont prises et font l’objet d’un décompte de subventions avant cette date.
 
 <sup>3</sup> Les demandes d’indemnités déposées en vertu de l’art. 61, al. 2, de la loi sur la protection des eaux dans sa version du 18 mars 1994 avant l’entrée en vigueur de la présente modification sont appréciées en fonction du nouveau droit.
 
@@ -1073,37 +1073,38 @@ Date de l’entrée en vigueur: 1<sup>er</sup> novembre 1992[^100]
 [^67]: Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
 [^68]: Introduit par le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
 [^69]: Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
-[^70]: Nouvelle teneur selon le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^71]: RS 616.1
-[^72]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^73]: Introduit par l’annexe ch. 18 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^74]: Anciennement chap. 4.
-[^75]: Nouvelle teneur selon l’annexe ch. 92 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^76]: Introduit par le ch. I 15 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^77]: Abrogé par l’annexe ch. 92 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^78]: Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
-[^79]: RS 711
-[^80]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^81]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^82]: Abrogé par l’annexe ch. 2 de la LF du 21 déc. 1995, avec effet au 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^83]: Nouvelle teneur selon le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^70]: Nouvelle expression selon l’annexe ch. 8 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^71]: Nouvelle teneur selon le ch. II 23 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^72]: RS 616.1
+[^73]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^74]: Introduit par l’annexe ch. 18 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^75]: Anciennement chap. 4.
+[^76]: Nouvelle teneur selon l’annexe ch. 92 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^77]: Introduit par le ch. I 15 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^78]: Abrogé par l’annexe ch. 92 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^79]: Nouvelle teneur selon le ch. I de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+[^80]: RS 711
+[^81]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^82]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^83]: Abrogé par l’annexe ch. 2 de la LF du 21 déc. 1995, avec effet au 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^84]: Nouvelle teneur selon le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
 [^85]: Nouvelle teneur selon le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
-[^86]: Abrogé par le ch. II 2 de la LF du 19 mars 2010, avec effet au 1er août 2010 (RO 2010 3233; FF 2009 4887).
-[^87]: RS 311.0
-[^88]: RS 313.0
-[^89]: [RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1984 1122 art. 66 ch. 3, 1985 660 ch. I 51, 1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32].
-[^90]: Les mod. peuvent être consultées au RO 1992 1860.
-[^91]: Erratum de la CdR de l’Ass. féd. du 24 août 2015, publié le 8 sept. 2015 (RO 2015 3021).
-[^92]: Abrogés par le ch. II 33 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^93]: RS 711
-[^94]: Introduit par le ch. I de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
-[^95]: Nouvelle teneur selon le ch. I 11 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633; FF 2003 5091).
-[^96]: RS 711
-[^97]: Introduite par le ch. I de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
-[^98]: RS 923.0
-[^99]: Abrogée par le ch. I de la LF du 21 mars 2014, avec effet au 1er janv. 2016 (RO 2014 3327; FF 2013 4969).
-[^100]: ACF du 5 oct. 1992
-[^101]: RO 1997 2243; FF 1996 IV 1213
-[^102]: RO 1992 1860
-[^103]: RO 1994 1634
+[^86]: Nouvelle teneur selon le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^87]: Abrogé par le ch. II 2 de la LF du 19 mars 2010, avec effet au 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^88]: RS 311.0
+[^89]: RS 313.0
+[^90]: [RO 1972 958, 1979 1573 art. 38, 1980 1796, 1982 1961, 1984 1122 art. 66 ch. 3, 1985 660 ch. I 51, 1991 362 ch. II 402 857 appendice ch. 19, 1992 288 annexe ch. 32].
+[^91]: Les mod. peuvent être consultées au RO 1992 1860.
+[^92]: Erratum de la CdR de l’Ass. féd. du 24 août 2015, publié le 8 sept. 2015 (RO 2015 3021).
+[^93]: Abrogés par le ch. II 33 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^94]: RS 711
+[^95]: Introduit par le ch. I de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+[^96]: Nouvelle teneur selon le ch. I 11 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633; FF 2003 5091).
+[^97]: RS 711
+[^98]: Introduite par le ch. I de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+[^99]: RS 923.0
+[^100]: Abrogée par le ch. I de la LF du 21 mars 2014, avec effet au 1er janv. 2016 (RO 2014 3327; FF 2013 4969).
+[^101]: ACF du 5 oct. 1992
+[^102]: RO 1997 2243; FF 1996 IV 1213
+[^103]: RO 1992 1860
+[^104]: RO 1994 1634

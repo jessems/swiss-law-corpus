@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Federal Act of 24 January 1991 on the Protection of Waters (Waters Protection Act, WPA)"
 short: "WPA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20210101/en/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Protection of Waters
 
 (Waters Protection Act, WPA)
 
-of 24 January 1991 (Status as of 1 January 2021)
+of 24 January 1991 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -813,9 +813,9 @@ The Confederation may provide a risk guarantee in respect of promising new insta
 
 ###### Art. 65[^68] Financing
 
-<sup>1</sup> The Federal Assembly shall approve by a simple federal decree a temporary credit facility to ensure the payment of contributions.[^69]
+<sup>1</sup> The Federal Assembly shall approve by a simple federal decree a temporary guarantee credit[^69] to ensure the payment of contributions.[^70]
 
-<sup>2</sup> It shall approve by simple federal decree for successive four year periods the resources for the payment of compensatory payments that have been guaranteed in principle in application of Article 13 paragraph 6 of the Subsidies Act of 5 October 1990[^70].
+<sup>2</sup> It shall approve by simple federal decree for successive four year periods the resources for the payment of compensatory payments that have been guaranteed in principle in application of Article 13 paragraph 6 of the Subsidies Act of 5 October 1990[^71].
 
 <sup>3</sup> It shall approve by means of a multi-year guarantee credit the maximum amount for risk guarantee provided by the Confederation under Article 64*a*.
 
@@ -823,37 +823,37 @@ The Confederation may provide a risk guarantee in respect of promising new insta
 
 <sup>1</sup> Federal payments made in error shall be reclaimed. This also applies if an installation or piece of equipment is used for a purpose other than that intended.
 
-<sup>2</sup> The Confederation’s right to bring claims prescribes three years after the date on which it learned of its claim and in any event ten years after the date on which the right first arose.[^71]
+<sup>2</sup> The Confederation’s right to bring claims prescribes three years after the date on which it learned of its claim and in any event ten years after the date on which the right first arose.[^72]
 
-<sup>3</sup> If the recipient has committed a criminal offence through his or her conduct, the right to a refund prescribes at the earliest when the right to prosecute the offence prescribes. If the right to prosecute is no longer liable to prescription because a first instance criminal judgment has been issued, the right prescribes at the earliest three years after notice of the judgment is given.[^72]
+<sup>3</sup> If the recipient has committed a criminal offence through his or her conduct, the right to a refund prescribes at the earliest when the right to prosecute the offence prescribes. If the right to prosecute is no longer liable to prescription because a first instance criminal judgment has been issued, the right prescribes at the earliest three years after notice of the judgment is given.[^73]
 
-## Chapter 5[^73] Procedure
+## Chapter 5[^74] Procedure
 
-###### Art. 67[^74] Administration of justice
+###### Art. 67[^75] Administration of justice
 
 The appeal procedure is governed by the general provisions on the administration of federal justice.
 
-###### Art. 67a[^75] Public authority appeal
+###### Art. 67a[^76] Public authority appeal
 
 <sup>1</sup> The Federal Office is entitled to make use of the rights of legal recourse available under federal and cantonal law in respect of decisions of the cantonal authorities in application of this Act and its implementing provisions.
 
-<sup>2</sup> ...[^76]
+<sup>2</sup> ...[^77]
 
-###### Art. 68[^77] Land consolidation, compulsory purchase and possession
+###### Art. 68[^78] Land consolidation, compulsory purchase and possession
 
 <sup>1</sup> Insofar as required for the implementation of this Act, and provided private acquisition is not an option, the cantons shall order land consolidation procedures. The Confederation and the cantons may acquire the required rights by means of the compulsory purchase procedure. They may delegate this power to third parties.
 
 <sup>2</sup> The compulsory purchase procedure shall only be applied if efforts to secure a private acquisition or for land consolidation are unsuccessful.
 
-<sup>3</sup> The cantons may declare the Federal Act of 20 June 1930[^78] on Compulsory Purchase to be applicable in their implementing regulations. They shall specify that the cantonal government decide on objections that remain in dispute.[^79]
+<sup>3</sup> The cantons may declare the Federal Act of 20 June 1930[^79] on Compulsory Purchase to be applicable in their implementing regulations. They shall specify that the cantonal government decide on objections that remain in dispute.[^80]
 
 <sup>4</sup> For works that involve the territory of two or more cantons, the federal law on compulsory purchase applies. The Federal Department of the Environment, Transport, Energy and Communications shall decide on compulsory purchase matters.
 
-<sup>5</sup> The surfaces in the space provided for waters that are exploited shall wherever possible remain in the possession of the farmers. They are deemed to be areas reserved for promoting biodiversity.[^80]
+<sup>5</sup> The surfaces in the space provided for waters that are exploited shall wherever possible remain in the possession of the farmers. They are deemed to be areas reserved for promoting biodiversity.[^81]
 
 # Title 4 ...
 
-###### Art. 69[^81]
+###### Art. 69[^82]
 
 # Title 5 Criminal Provisions
 
@@ -861,7 +861,7 @@ The appeal procedure is governed by the general provisions on the administration
 
 <sup>1</sup>
 
-The penalty shall be a custodial sentence of up to three years or a monetary penalty for any person who wilfully:[^82]
+The penalty shall be a custodial sentence of up to three years or a monetary penalty for any person who wilfully:[^83]
 
 - a. unlawfully discharges into waters substances which may pollute water directly or indirectly, allows them to infiltrate or stores or spreads them outside waters in such a way as to create a water pollution risk (Art. 6);
 - b. in his or her capacity as the person responsible for an installation which contains liquids which may pollute water does not take the steps in terms of structures and equipment required by this Act or does not keep these in working condition and thereby pollutes water or creates a pollution risk (Art. 22);
@@ -871,13 +871,13 @@ The penalty shall be a custodial sentence of up to three years or a monetary pen
 - f. introduces solid substances into a lake without a permit from the cantonal authority or contrary to the conditions of such a permit (Art. 39 para. 2);
 - g. extracts or undertakes preparatory excavations for the extraction of gravel, sand or any other materials without a permit or contrary to the conditions of such a permit (Art. 44).
 
-<sup>2</sup> In cases of negligence, the offender shall be liable to a monetary penalty of up to 180 daily penalty units.[^83]
+<sup>2</sup> In cases of negligence, the offender shall be liable to a monetary penalty of up to 180 daily penalty units.[^84]
 
 ###### Art. 71 Contraventions
 
 <sup>1</sup>
 
-The penalty shall be a fine of up to 20,000 francs for any person who wilfully:[^84]
+The penalty shall be a fine of up to 20,000 francs for any person who wilfully:[^85]
 
 - a. contravenes this Act in any other way;
 - b. contravenes an individual order that is communicated to him and includes a specific reference to the penalties mentioned in this Article.
@@ -886,15 +886,15 @@ The penalty shall be a fine of up to 20,000 francs for any person who wilfully:[
 
 <sup>3</sup> Aiding and abetting is also an offence.
 
-<sup>4</sup> ...[^85]
+<sup>4</sup> ...[^86]
 
 ###### Art. 72 Application of the Criminal Code
 
-Where a violation of this Act also constitutes an offence under Article 234 of the Swiss Criminal Code[^86], only the latter provision applies. In all other cases, the criminal provisions of this Act apply concomitantly with those of the Criminal Code.
+Where a violation of this Act also constitutes an offence under Article 234 of the Swiss Criminal Code[^87], only the latter provision applies. In all other cases, the criminal provisions of this Act apply concomitantly with those of the Criminal Code.
 
 ###### Art. 73 Application of administrative criminal law
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^87] on Administrative Criminal Law shall apply by analogy to offences under this Act.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^88] on Administrative Criminal Law shall apply by analogy to offences under this Act.
 
 # Title 6 Final Provisions
 
@@ -902,17 +902,17 @@ Articles 6 and 7 of the Federal Act of 22 March 1974[^87] on Administrative Crim
 
 ###### Art. 74 Repeal of the Waters Protection Act
 
-The Federal Act of 8 October 1971[^88] on the Protection of Waters against Pollution (the Waters Protection Act) is repealed.
+The Federal Act of 8 October 1971[^89] on the Protection of Waters against Pollution (the Waters Protection Act) is repealed.
 
 ###### Art. 75 Amendments to federal legislation
 
-...[^89]
+...[^90]
 
 ## Chapter 2 Transitional Provisions
 
 ### Section 1 Disposal of Non-polluted Waste Water, Manure Storage Facilities and Flotsam at Dams
 
-###### Art. 76[^90] Disposal of non-polluted waste water
+###### Art. 76[^91] Disposal of non-polluted waste water
 
 The cantons shall ensure that at the latest 15 years after this Act comes into force the operation of any water treatment plant is no longer impaired by permanent flows of non-polluted waste water (Art. 12 para. 3).
 
@@ -920,7 +920,7 @@ The cantons shall ensure that at the latest 15 years after this Act comes into f
 
 The cantonal authorities shall lay down the transitional period for the adjustment of manure storage facility capacities according to the urgency of individual cases. They shall ensure that at the latest 15 years after the entry into force of this Act all such storage facilities are improved.
 
-###### Art. 78 and 79[^91]
+###### Art. 78 and 79[^92]
 
 ### Section 2 Water Withdrawals
 
@@ -928,15 +928,15 @@ The cantonal authorities shall lay down the transitional period for the adjustme
 
 <sup>1</sup> In cases where a watercourse is substantially affected by water withdrawals, it shall be remediated below the point of withdrawal according to the instructions of the authorities in so far as is possible without infringing existing water use rights to the extent of justifying a claim for compensation by the user.
 
-<sup>2</sup> The authorities shall order more extensive remediation measures in cases which concern watercourses situated in landscapes or including habitats which are listed in national or cantonal inventories, or in cases where overriding public interests require it. The procedures for ascertaining whether compensation must be paid and for fixing their amount shall be based on the procedures contained in the Compulsory Purchase Act of 20 June 1930[^92].
+<sup>2</sup> The authorities shall order more extensive remediation measures in cases which concern watercourses situated in landscapes or including habitats which are listed in national or cantonal inventories, or in cases where overriding public interests require it. The procedures for ascertaining whether compensation must be paid and for fixing their amount shall be based on the procedures contained in the Compulsory Purchase Act of 20 June 1930[^93].
 
-<sup>3</sup> If small hydro-electric power plants or other installations on waters of historic value are affected by the order for more extensive remediation measures in areas listed in inventories in terms of paragraph 2, the authority shall weigh up the interests of the protection of cultural heritage versus that of the listed areas.[^93]
+<sup>3</sup> If small hydro-electric power plants or other installations on waters of historic value are affected by the order for more extensive remediation measures in areas listed in inventories in terms of paragraph 2, the authority shall weigh up the interests of the protection of cultural heritage versus that of the listed areas.[^94]
 
 ###### Art. 81 Transitional periods for remediation
 
 <sup>1</sup> The authorities shall lay down the latest date for the completion of remediation measures according to the urgency of individual cases.
 
-<sup>2</sup> They shall ensure that remediation is completed by the end of 2012 at the latest.[^94]
+<sup>2</sup> They shall ensure that remediation is completed by the end of 2012 at the latest.[^95]
 
 ###### Art. 82 Basic principles of remediation
 
@@ -957,11 +957,11 @@ The cantons shall establish an inventory of existing water withdrawals according
 
 <sup>1</sup> In cases of planned water withdrawals for which licences were granted before the entry into force of this Act, the protection of waters below the point of withdrawal shall be guaranteed by the measures required by the law in so far as this is possible without causing infringements of existing water utilisation rights which would require compensation. No right of compensation shall exist in respect of measures taken under Article 31 of this Act in cases where licenses were granted after June 1, 1987.
 
-<sup>2</sup> In cases where overriding public interests require more extensive protection, the authorities shall require all necessary measures to be taken in accordance with this Act. The procedures for ascertaining whether compensation must be paid and fixing their amount shall be based on the procedures contained in the Compulsory Purchase Act of 20 June 1930[^95].
+<sup>2</sup> In cases where overriding public interests require more extensive protection, the authorities shall require all necessary measures to be taken in accordance with this Act. The procedures for ascertaining whether compensation must be paid and fixing their amount shall be based on the procedures contained in the Compulsory Purchase Act of 20 June 1930[^96].
 
 <sup>3</sup> The authorities shall require such measures to be taken at the latest before the commencement of the building work for the water withdrawal installation in question.
 
-### Section 2<sup>bis</sup>[^96] Hydropeaking and Bed Load Budget
+### Section 2<sup>bis</sup>[^97] Hydropeaking and Bed Load Budget
 
 ###### Art. 83a Remediation measures
 
@@ -969,7 +969,7 @@ The persons responsible for existing hydropower plants and of other installation
 
 ###### Art. 83b Planning and reporting
 
-<sup>1</sup> The cantons shall plan the measures in accordance with Article 83*a*and specify the deadlines for their implementation. The planning also includes the measures that must be implemented by persons responsible for hydropower plants in accordance with Article 10 of the Federal Act of 21 June 1991[^97] on Fishing.
+<sup>1</sup> The cantons shall plan the measures in accordance with Article 83*a*and specify the deadlines for their implementation. The planning also includes the measures that must be implemented by persons responsible for hydropower plants in accordance with Article 10 of the Federal Act of 21 June 1991[^98] on Fishing.
 
 <sup>2</sup> The cantons shall submit the plans to the Confederation by 31 December 2014.
 
@@ -977,7 +977,7 @@ The persons responsible for existing hydropower plants and of other installation
 
 ### Section 3 ...
 
-###### Art. 84[^98]
+###### Art. 84[^99]
 
 ## Chapter 3 Referendum and Commencement
 
@@ -987,13 +987,13 @@ The persons responsible for existing hydropower plants and of other installation
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 November 1992[^99]
+Commencement date: 1 November 1992[^100]
 
-# Final Provision of the Amendment of 20 June 1997[^100]
+# Final Provision of the Amendment of 20 June 1997[^101]
 
-<sup>1</sup> Applications for compensatory payments under Article 61 paragraph 2 letters a, b, c, e and f of the Waters Protection Act in its version of 24 January 1991[^101] shall be assessed according to this law if they were submitted before 1 January 1995. The condition contained therein to the effect that construction work must be started within five years of the Act coming into force is replaced by the condition that the decision in the first instance on the construction of the installation must be taken before 1 November 1997.
+<sup>1</sup> Applications for compensatory payments under Article 61 paragraph 2 letters a, b, c, e and f of the Waters Protection Act in its version of 24 January 1991[^102] shall be assessed according to this law if they were submitted before 1 January 1995. The condition contained therein to the effect that construction work must be started within five years of the Act coming into force is replaced by the condition that the decision in the first instance on the construction of the installation must be taken before 1 November 1997.
 
-<sup>2</sup> Applications for compensatory payments under Article 61 paragraph 1 letter c of the Waters Protection Act in its version of 18 March 1994[^102] shall be assessed according to this law if they are submitted before 1 November 2002 and these measures are taken and brought to account before that date.
+<sup>2</sup> Applications for compensatory payments under Article 61 paragraph 1 letter c of the Waters Protection Act in its version of 18 March 1994[^103] shall be assessed according to this law if they are submitted before 1 November 2002 and these measures are taken and brought to account before that date.
 
 <sup>3</sup> Applications for compensatory payments under Article 61 paragraph 2 of the Waters Protection Act in its version of 18 March 1994 that are submitted before this amendment comes into force shall be assessed according to the new law.
 
@@ -1065,37 +1065,38 @@ Commencement date: 1 November 1992[^99]
 [^66]: Amended by No I of the FA of 20 June 1997, in force since 1 Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
 [^67]: Inserted by No I of the FA of 20 June 1997, in force since 1 Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
 [^68]: Amended by No I of the FA of 20 June 1997, in force since 1 Nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
-[^69]: Amended by No II 23 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^70]: SR 616.1
-[^71]: Amended by Annex No 18 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^72]: Inserted by Annex No 18 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^73]: Originally Chap. 4.
-[^74]: Amended by Annex No 92 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^75]: Inserted by No I 15 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591).
-[^76]: Repealed by Annex No 92 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^77]: Amended by No I of the FA of 11 Dec. 2009 (Restoration), in force since 1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^78]: SR 711
-[^79]: Amended by Annex No 18 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^80]: Amended by Annex No 6 of the FA of 22 March 2013, in force since 1 Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^81]: Repealed by Annex No 2 of the FA of 21 Dec. 1995, with effect from 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^82]: Amended by No II 2 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^69]: Term in accordance with Annex No 8 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^70]: Amended by No II 23 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^71]: SR 616.1
+[^72]: Amended by Annex No 18 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^73]: Inserted by Annex No 18 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^74]: Originally Chap. 4.
+[^75]: Amended by Annex No 92 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^76]: Inserted by No I 15 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591).
+[^77]: Repealed by Annex No 92 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^78]: Amended by No I of the FA of 11 Dec. 2009 (Restoration), in force since 1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^79]: SR 711
+[^80]: Amended by Annex No 18 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^81]: Amended by Annex No 6 of the FA of 22 March 2013, in force since 1 Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^82]: Repealed by Annex No 2 of the FA of 21 Dec. 1995, with effect from 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^83]: Amended by No II 2 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^84]: Amended by No II 2 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^85]: Repealed by No II 2 of the FA of 19 March 2010, with effect from 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^86]: SR 311.0
-[^87]: SR 313.0
-[^88]: [AS 1972 950, 1979 1573 Art. 38, 1980 1796, 1982 1961, 1984 1122 Art. 66 No 3,1985 660 No I 51, 1991 362 No II 402 857 Annex No 19, 1992 288 Annex No 32]
-[^89]: The amendments may be consulted under AS 1992 1860.
-[^90]: The correction of 8 Sept. 2015 made by the DrC concerns the French text only (AS 2015 3021).
-[^91]: Repealed by No II 33 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^92]: SR 711
-[^93]: Inserted by No I of the FA of 11 Dec. 2009 (Restoration), in force since 1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^94]: Amended by No I 11 of the FA of 19 Dec. 2003 on the 2003 Budget Relief Programme, in force since 1 Jan. 2005 (AS 2004 1633; BBl 2003 5615).
-[^95]: SR 711
-[^96]: Inserted by No I of the FA of 11 Dec. 2009 (Restoration), in force since 1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-[^97]: SR 923.0
-[^98]: Repealed by No I of the FA of 21 March 2014, with effect from 1 Jan. 2016 (AS 2014 3327; BBl 2013 5549).
-[^99]: FCD of 5 Oct. 1992.
-[^100]: AS 1997 2243; BBl 1996 IV 1217
-[^101]: AS 1992 1860
-[^102]: AS 1994 1634
+[^85]: Amended by No II 2 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^86]: Repealed by No II 2 of the FA of 19 March 2010, with effect from 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^87]: SR 311.0
+[^88]: SR 313.0
+[^89]: [AS 1972 950; 1979 1573 Art. 38; 1980 1796; 1982 1961; 1984 1122 Art. 66 No 3;1985 660 No I 51; 1991 362 No II 402, 857 Annex No 19; 1992 288 Annex No 32]
+[^90]: The amendments may be consulted under AS 1992 1860.
+[^91]: The correction of 8 Sept. 2015 made by the DrC concerns the French text only (AS 2015 3021).
+[^92]: Repealed by No II 33 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^93]: SR 711
+[^94]: Inserted by No I of the FA of 11 Dec. 2009 (Restoration), in force since 1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^95]: Amended by No I 11 of the FA of 19 Dec. 2003 on the 2003 Budget Relief Programme, in force since 1 Jan. 2005 (AS 2004 1633; BBl 2003 5615).
+[^96]: SR 711
+[^97]: Inserted by No I of the FA of 11 Dec. 2009 (Restoration), in force since 1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^98]: SR 923.0
+[^99]: Repealed by No I of the FA of 21 March 2014, with effect from 1 Jan. 2016 (AS 2014 3327; BBl 2013 5549).
+[^100]: FCD of 5 Oct. 1992.
+[^101]: AS 1997 2243; BBl 1996 IV 1217
+[^102]: AS 1992 1860
+[^103]: AS 1994 1634
