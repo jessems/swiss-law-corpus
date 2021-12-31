@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinance of 10 November 2004 on the Rotterdam Convention on the Prior Informed Consent Procedure for Certain Chemicals in International Trade (PIC Ordinance, ChemPICO)"
 short: "ChemPICO"
 lang: "en"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210601/en/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210601-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2004-725-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Rotterdam Convention on the Prior Informed Consent Procedure
 
 (PIC Ordinance, ChemPICO)
 
-of 10 November 2004 (Status as of 1 June 2021)
+of 10 November 2004 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -150,7 +150,7 @@ Within 15 days of receiving an export notification in terms of Article 3, the FO
 - a. for each chemical under Annex 1, provided the notification contains the required information;
 - b. for each chemical under Annex 2, provided the export restrictions are likely to be met.
 
-<sup>2</sup> The FOEN shall inform the Federal Customs Administration of the export notifications under Article 3 and of the identification numbers issued under paragraph 1.
+<sup>2</sup> The FOEN shall inform the Federal Office for Customs and Border Security (FOCBS)[^27] of the export notifications under Article 3 and of the identification numbers issued under paragraph 1.
 
 ###### Art. 9 Cooperation between authorities
 
@@ -158,7 +158,7 @@ Within 15 days of receiving an export notification in terms of Article 3, the FO
 
 <sup>2</sup> The federal agencies shall keep one another informed about facts and knowledge relating to implementation of the PIC Convention.
 
-<sup>3</sup> The FOEN may request from the Swiss Federal Customs Administration the details needed to enforce this Ordinance contained in customs declarations relating to imported and exported substances and preparations.[^27]
+<sup>3</sup> The FOEN may request from the FOCBS the details needed to enforce this Ordinance contained in customs declarations relating to imported and exported substances and preparations.[^28]
 
 ###### Art. 10 Swiss representation in the Chemical Review Committee
 
@@ -166,15 +166,15 @@ The FOEN determines the representation of Switzerland in the Chemical Review Com
 
 ###### Art. 11 Notification of regulatory actions
 
-<sup>1</sup> The FOEN shall notify the PIC Secretariat in writing of any Swiss regulatory action that bans certain substances or puts them under severe restrictions (Annex 1).[^28]
+<sup>1</sup> The FOEN shall notify the PIC Secretariat in writing of any Swiss regulatory action that bans certain substances or puts them under severe restrictions (Annex 1).[^29]
 
 <sup>2</sup> This notification shall be submitted no later than 90 days after the relevant regulatory action has come into force. It shall also contain, if available, the information required by Annex I of the PIC Convention.
 
 ###### Art. 12 Export notification
 
-<sup>1</sup> If a chemical under Annex 1 is exported to an importing PIC Party, the FOEN shall notify the authority designated by this Party of the export. The export notification must contain the information set out in Annex V of the PIC Convention.[^29]
+<sup>1</sup> If a chemical under Annex 1 is exported to an importing PIC Party, the FOEN shall notify the authority designated by this Party of the export. The export notification must contain the information set out in Annex V of the PIC Convention.[^30]
 
-<sup>2</sup> The export notification for a chemical under Annex 1 must be submitted no later than 15 days before the first export in each calendar year.[^30]
+<sup>2</sup> The export notification for a chemical under Annex 1 must be submitted no later than 15 days before the first export in each calendar year.[^31]
 
 <sup>3</sup> If no acknowledgement is received from the designated authority of the importing PIC Party within 30 days of dispatch of the export notification, the FOEN shall repeat the notification.
 
@@ -184,7 +184,7 @@ The FOEN shall send an acknowledgement of receipt of a PIC Party’s export noti
 
 ###### Art. 14 Import decision, interim response
 
-<sup>1</sup> If a substance or a severely hazardous pesticide formulation is included as a new entry in Annex III of the PIC Convention, the FOEN shall send the import decision or the interim response (both referred to hereinafter as response) from Switzerland to the PIC Secretariat no later than nine months after receipt of the decision guidance document in accordance with Article 7 of the PIC Convention.[^31]
+<sup>1</sup> If a substance or a severely hazardous pesticide formulation is included as a new entry in Annex III of the PIC Convention, the FOEN shall send the import decision or the interim response (both referred to hereinafter as response) from Switzerland to the PIC Secretariat no later than nine months after receipt of the decision guidance document in accordance with Article 7 of the PIC Convention.[^32]
 
 <sup>2</sup> The response shall be sent in agreement with the federal agencies whose areas of responsibility are affected.
 
@@ -192,12 +192,12 @@ The FOEN shall send an acknowledgement of receipt of a PIC Party’s export noti
 
 <sup>1</sup>
 
-The FOEN shall publish the following on its website[^32]:
+The FOEN shall publish the following on its website[^33]:
 
 - a. the responses from Switzerland (Art. 14);
-- b. every six months, the responses of the PIC Parties sent to the PIC Secretariat.[^33]
+- b. every six months, the responses of the PIC Parties sent to the PIC Secretariat.[^34]
 
-<sup>2</sup> It shall maintain the list of the PIC Parties[^34] and make them available upon request.
+<sup>2</sup> It shall maintain the list of the PIC Parties[^35] and make them available upon request.
 
 <sup>3</sup> It shall amend Annex 2 according to the changes to Annex III of the PIC Convention and add appropriate notes to Annex 1.
 
@@ -209,7 +209,7 @@ The FOEN shall publish the following on its website[^32]:
 
 <sup>2</sup> It may transfer the duties and powers assigned to it by way of this Ordinance in whole or in part to suitable public bodies or private persons.
 
-###### Art. 17[^35] Enforcement by the customs offices and calling-in of the FOEN
+###### Art. 17[^36] Enforcement by the customs offices and calling-in of the FOEN
 
 <sup>1</sup> By means of random checks or at the request of the FOEN, the customs offices shall monitor whether the obligations under Articles 3, 4, 5 and 7 are being met in respect of the import and export of substances and preparations.
 
@@ -217,7 +217,7 @@ The FOEN shall publish the following on its website[^32]:
 
 ###### Art. 18 Charges
 
-The obligation to pay fees and the calculation of fees for administrative acts by the FOEN in accordance with this Ordinance is governed by the Chemicals Fees Ordinance of 18 May 2005[^36].[^37]
+The obligation to pay fees and the calculation of fees for administrative acts by the FOEN in accordance with this Ordinance is governed by the Chemicals Fees Ordinance of 18 May 2005[^37].[^38]
 
 ###### Art. 19 Commencement
 
@@ -268,7 +268,7 @@ Substances marked with the symbol # in this Annex are also substances or compone
 | Bendiocarb | 22781-23-3 | Pesticide |
 | Bensulide | 741-58-2 | Pesticide |
 | Bensultap | 17606-31-4 | Pesticide |
-| Benzene[^38] | 71-43-2 | Industrial chemical |
+| Benzene[^39] | 71-43-2 | Industrial chemical |
 | Benzidine and its salts | 92-87-5 | Industrial chemical |
 | Binapacryl # | 485-31-4 | Pesticide |
 | Bioallethrin | 584-79-2 | Pesticide |
@@ -532,7 +532,7 @@ Annex 2
 | – Tributyltin chloride | 1461-22-9 |  |
 | – Tributyltin linoleate | 24124-25-2 |  |
 | – Tributyltin naphthenate | 85409-17-2 |  |
-| [tab]* Only the CAS numbers of parent compounds are listed. For a list of other relevant CAS numbers, reference may be made to the relevant decision guidance document.[^39] |  |  |
+| [tab]* Only the CAS numbers of parent compounds are listed. For a list of other relevant CAS numbers, reference may be made to the relevant decision guidance document.[^40] |  |  |
 | ** All tributyltin compounds are listed in Annex III in both the industrial and pesticide categories. These chemicals were initially listed in Annex III in the pesticide category by decision RC-4/5, with the amendment entering into force on 1 February 2009. Decision RC-8/5 subsequently amended Annex III to list all tributyltin compounds in the industrial category, with the amendment entering into force on 15 September 2017. |  |  |
 
 [^1]: SR 813.1
@@ -559,18 +559,19 @@ Annex 2
 [^22]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 [^23]: Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 [^24]: Repealed by No I of the O of 22 March 2017, with effect from 1 May 2017 (AS 2017 2593).
-[^25]: The name of this administrative unit has been modified pursuant to Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). This amendment has been made throughout the text.
+[^25]: The name of this administrative unit has been changed pursuant to Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). This change has been made throughout the text.
 [^26]: Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
-[^27]: Amended by Annex 4 No 46 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^28]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+[^27]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^28]: Amended by Annex 4 No 46 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
 [^29]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 [^30]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 [^31]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
-[^32]: www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
-[^33]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
-[^34]: The list can be obtained against payment from the FOEN, 3003 Bern, or accessed free of charge on the Internet at www.pic.int/Countries/Statusofratifications/tabid/1072/language/en-US/Default.aspx
-[^35]: Amended by Annex 4 No 46 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^36]: SR 813.153.1
-[^37]: Amended by No II 7 of the O of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act, in force since 1 August 2005 (AS 2005 2695).
-[^38]: Exceptions are benzines whose benzene content is not more than 1 %, for use as fuels in vehicles and aircrafts.
-[^39]: The texts of these documents may be obtained against payment or consulted free of charge at FOEN, 3003 Bern. They can be accessed on the Internet at www.pic.int > The Convention > Chemicals.
+[^32]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+[^33]: www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
+[^34]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+[^35]: The list can be obtained against payment from the FOEN, 3003 Bern, or accessed free of charge on the Internet at www.pic.int/Countries/Statusofratifications/tabid/1072/language/en-US/Default.aspx
+[^36]: Amended by Annex 4 No 46 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^37]: SR 813.153.1
+[^38]: Amended by No II 7 of the O of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act, in force since 1 August 2005 (AS 2005 2695).
+[^39]: Exceptions are benzines whose benzene content is not more than 1 %, for use as fuels in vehicles and aircrafts.
+[^40]: The texts of these documents may be obtained against payment or consulted free of charge at FOEN, 3003 Bern. They can be accessed on the Internet at www.pic.int > The Convention > Chemicals.

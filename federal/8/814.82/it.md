@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210601-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla Convenzione di Rotterdam sulla procedura<br>di assens
 
 (Ordinanza PIC, OPICChim)
 
-del 10 novembre 2004 (Stato 1° giugno 2021)
+del 10 novembre 2004 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -147,7 +147,7 @@ Entro 15 giorni dal ricevimento dell’annuncio di esportazione di cui all’art
 - a. per ogni prodotto chimico di cui all’appendice 1, sempre che l’annuncio contenga i dati richiesti;
 - b. per ogni prodotto chimico di cui all’appendice 2, sempre che siano presumibilmente rispettate le limitazioni di esportazione.
 
-<sup>2</sup> L’UFAM informa l’Amministrazione federale delle dogane in merito agli annunci di esportazione di cui all’articolo 3 nonché ai numeri di riferimento identificativi rilasciati conformemente al capoverso 1.
+<sup>2</sup> L’UFAM informa l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^27] in merito agli annunci di esportazione di cui all’articolo 3 nonché ai numeri di riferimento identificativi rilasciati conformemente al capoverso 1.
 
 ###### Art. 9 Collaborazione delle autorità
 
@@ -155,7 +155,7 @@ Entro 15 giorni dal ricevimento dell’annuncio di esportazione di cui all’art
 
 <sup>2</sup> Gli uffici federali si informano costantemente e a vicenda su fatti e informazioni connessi con l’applicazione della Convenzione PIC.
 
-<sup>3</sup> L’UFAM può esigere dall’Amministrazione federale delle dogane i dati necessari all’applicazione della presente ordinanza provenienti dalle dichiarazioni doganali di sostanze e preparati importati ed esportati.
+<sup>3</sup> L’UFAM può esigere dall’UDSC i dati necessari all’applicazione della presente ordinanza provenienti dalle dichiarazioni doganali di sostanze e preparati importati ed esportati.
 
 ###### Art. 10 Rappresentanza della Svizzera nel Comitato di esame dei prodotti chimici
 
@@ -163,15 +163,15 @@ L’UFAM stabilisce la rappresentanza della Svizzera in seno al Comitato di esam
 
 ###### Art. 11 Notifica di norme giuridiche
 
-<sup>1</sup> L’UFAM notifica per scritto al Segretariato PIC le norme giuridiche della Svizzera che vietano determinate sostanze o che le sottopongono a rigorose restrizioni (appendice 1).[^27]
+<sup>1</sup> L’UFAM notifica per scritto al Segretariato PIC le norme giuridiche della Svizzera che vietano determinate sostanze o che le sottopongono a rigorose restrizioni (appendice 1).[^28]
 
 <sup>2</sup> La notifica avviene al più tardi 90 giorni dopo l’entrata in vigore della pertinente norma giuridica. Nella notifica figurano altresì, per quanto disponibili, le informazioni necessarie secondo l’allegato I della Convenzione PIC.
 
 ###### Art. 12 Notifica d’esportazione
 
-<sup>1</sup> Se un prodotto chimico di cui all’appendice 1 è esportato verso una Parte PIC importatrice, l’UFAM notifica l’esportazione all’autorità designata da questa Parte importatrice. La notifica d’esportazione deve recare le informazioni contenute nell’allegato V della Convenzione PIC.[^28]
+<sup>1</sup> Se un prodotto chimico di cui all’appendice 1 è esportato verso una Parte PIC importatrice, l’UFAM notifica l’esportazione all’autorità designata da questa Parte importatrice. La notifica d’esportazione deve recare le informazioni contenute nell’allegato V della Convenzione PIC.[^29]
 
-<sup>2</sup> La notifica d’esportazione di un prodotto chimico di cui all’appendice 1 avviene durante ogni anno civile al più tardi 15 giorni prima della prima esportazione.[^29]
+<sup>2</sup> La notifica d’esportazione di un prodotto chimico di cui all’appendice 1 avviene durante ogni anno civile al più tardi 15 giorni prima della prima esportazione.[^30]
 
 <sup>3</sup> Se entro 30 giorni dall’invio della notifica d’esportazione non perviene una conferma da parte dell’autorità nazionale designata a tal fine dalla Parte PIC importatrice, l’UFAM ritrasmette la notifica.
 
@@ -181,7 +181,7 @@ L’UFAM conferma entro 30 giorni la ricezione di una notifica d’esportazione 
 
 ###### Art. 14 Decisione d’importazione, risposta provvisoria
 
-<sup>1</sup> Al più tardi nove mesi dopo la ricezione del documento relativo all’iscrizione di una nuova sostanza o di un nuovo formulato pesticida altamente pericoloso nell’allegato III della Convenzione PIC, l’UFAM trasmette al Segretariato PIC, a sostegno del processo decisionale di cui all’articolo 7 della Convenzione PIC, la decisione d’importazione o la risposta provvisoria (per entrambe, di seguito: risposta) della Svizzera.[^30]
+<sup>1</sup> Al più tardi nove mesi dopo la ricezione del documento relativo all’iscrizione di una nuova sostanza o di un nuovo formulato pesticida altamente pericoloso nell’allegato III della Convenzione PIC, l’UFAM trasmette al Segretariato PIC, a sostegno del processo decisionale di cui all’articolo 7 della Convenzione PIC, la decisione d’importazione o la risposta provvisoria (per entrambe, di seguito: risposta) della Svizzera.[^31]
 
 <sup>2</sup> La risposta è data d’intesa con gli uffici federali le cui sfere di competenza sono interessate.
 
@@ -189,12 +189,12 @@ L’UFAM conferma entro 30 giorni la ricezione di una notifica d’esportazione 
 
 <sup>1</sup>
 
-L’UFAM pubblica sul suo sito Internet[^31]:
+L’UFAM pubblica sul suo sito Internet[^32]:
 
 - a. le risposte della Svizzera (art. 14);
-- b. semestralmente, le risposte delle Parti alla Convenzione PIC trasmesse al Segretariato PIC.[^32]
+- b. semestralmente, le risposte delle Parti alla Convenzione PIC trasmesse al Segretariato PIC.[^33]
 
-<sup>2</sup> L’UFAM tiene l’elenco delle Parti alla Convenzione PIC[^33] e, su richiesta, lo mette a disposizione.
+<sup>2</sup> L’UFAM tiene l’elenco delle Parti alla Convenzione PIC[^34] e, su richiesta, lo mette a disposizione.
 
 <sup>3</sup> L’UFAM adegua l’appendice 2 alle modifiche dell’allegato III della Convenzione PIC e riporta nell’appendice 1 le pertinenti annotazioni.
 
@@ -212,9 +212,9 @@ L’UFAM pubblica sul suo sito Internet[^31]:
 
 <sup>2</sup> In caso di sospetto di infrazione, gli uffici doganali sono autorizzati a trattenere la merce. In tal caso, consultano l’UFAM. L’UFAM procede a ulteriori chiarimenti e prende i provvedimenti necessari.
 
-###### Art. 18[^34] Emolumenti
+###### Art. 18[^35] Emolumenti
 
-L’obbligo di pagare emolumenti e il calcolo degli stessi per gli atti legislativi dell’UFAM ai sensi della presente ordinanza sono retti dall’ordinanza del 18 maggio 2005[^35] sugli emolumenti in materia di prodotti chimici.
+L’obbligo di pagare emolumenti e il calcolo degli stessi per gli atti legislativi dell’UFAM ai sensi della presente ordinanza sono retti dall’ordinanza del 18 maggio 2005[^36] sugli emolumenti in materia di prodotti chimici.
 
 ###### Art. 19 Entrata in vigore
 
@@ -266,7 +266,7 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Bensulide | 741-58-2 | Pesticida |
 | Bensultap | 17606-31-4 | Pesticida |
 | Benzidina e i suoi sali | 92-87-5 | Prodotto chimico industriale |
-| Benzolo[^36] | 71-43-2 | Prodotto chimico industriale |
+| Benzolo[^37] | 71-43-2 | Prodotto chimico industriale |
 | Binapacril # | 485-31-4 | Pesticida |
 | Bioalletrina | 584-79-2 | Pesticida |
 | Bioresmetrina | 28434-01-7 | Pesticida |
@@ -522,7 +522,7 @@ Appendice 2
 | Piombo tetrametile | 75-74-1 | Prodotto chimico industriale |
 | Fosfato di tris (2,3-dibromopropile) | 126-72-7 | Prodotto chimico industriale |
 | Tutti i composti del tributilstagno, compresi:– ossido di tributilstagno– fluoruro di tributilstagno– metacrilato di tributilstagno– benzoato di tributilstagno– cloruro di tributilstagno– linoleato di tributilstagno– naftenato di tributilstagno | 56-35-9 1983-10-4 2155-70-6 4342-36-3 1461-22-9 24124-25-2 85409-17-2 | Pesticida/<br>prodotto chimico <br>industriale** |
-| * Sono indicati solo i numeri CAS dei composti d’origine. Per ottenere un elenco degli altri numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione pertinente (Decision Guidance Document, DGD)[^37].** Tutti i composti del tributilstagno sono iscritti nell’appendice III della Convenzione PIC sia nella categoria «pesticida» sia nella categoria «prodotto chimico industriale». Dapprima questi prodotti chimici erano stati iscritti nell’appendice III nella categoria «pesticida» in seguito alla decisione RC-4/5 della Conferenza delle parti. L’emendamento all’appendice III è entrato in vigore il 1° febbraio 2009. Successivamente l’appendice III è stata modificata dalla decisione RC-8/5 della Conferenza delle Parti per includere tutti i composti di tributilstagno nella categoria «prodotto chimico industriale». Questa modifica è entrata in vigore il 15 settembre 2017. |  |  |
+| * Sono indicati solo i numeri CAS dei composti d’origine. Per ottenere un elenco degli altri numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione pertinente (Decision Guidance Document, DGD)[^38].** Tutti i composti del tributilstagno sono iscritti nell’appendice III della Convenzione PIC sia nella categoria «pesticida» sia nella categoria «prodotto chimico industriale». Dapprima questi prodotti chimici erano stati iscritti nell’appendice III nella categoria «pesticida» in seguito alla decisione RC-4/5 della Conferenza delle parti. L’emendamento all’appendice III è entrato in vigore il 1° febbraio 2009. Successivamente l’appendice III è stata modificata dalla decisione RC-8/5 della Conferenza delle Parti per includere tutti i composti di tributilstagno nella categoria «prodotto chimico industriale». Questa modifica è entrata in vigore il 15 settembre 2017. |  |  |
 
 [^1]: RS 813.1
 [^2]: RS 814.01
@@ -550,14 +550,15 @@ Appendice 2
 [^24]: Abrogato dal n. I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
 [^25]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^26]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^27]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^27]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo
 [^28]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
 [^29]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
 [^30]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^31]: www.bafu.admin.ch >Temi > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure > PIC
-[^32]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^33]: L’elenco in questione è ottenibile a pagamento presso l’UFAM, 3003 Berna, oppure può essere visionato gratuitamente o letto sul sito Internet: www.pic.int/Countries.
-[^34]: Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
-[^35]: RS 813.153.1
-[^36]: Sono escluse le benzine con un contenuto di benzolo massimo pari all’1 per cento del volume utilizzate come carburanti in veicoli e aeromobili.
-[^37]: I testi di questi documenti sono ottenibili a pagamento presso l’UFAM, 3003 Berna, o possono essere consultati gratuitamente sul sito Internet: www.pic.int > The Convention > Chemicals.
+[^31]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^32]: www.bafu.admin.ch >Temi > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure > PIC
+[^33]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^34]: L’elenco in questione è ottenibile a pagamento presso l’UFAM, 3003 Berna, oppure può essere visionato gratuitamente o letto sul sito Internet: www.pic.int/Countries.
+[^35]: Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^36]: RS 813.153.1
+[^37]: Sono escluse le benzine con un contenuto di benzolo massimo pari all’1 per cento del volume utilizzate come carburanti in veicoli e aeromobili.
+[^38]: I testi di questi documenti sono ottenibili a pagamento presso l’UFAM, 3003 Berna, o possono essere consultati gratuitamente sul sito Internet: www.pic.int > The Convention > Chemicals.

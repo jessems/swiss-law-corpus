@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210601-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la Convention de Rotterdam sur la procédure de consen
 
 (Ordonnance PIC, OPICChim)
 
-du 10 novembre 2004 (Etat le 1<sup>er</sup> juin 2021)
+du 10 novembre 2004 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -148,7 +148,7 @@ L’OFEV attribue un numéro d’identification, valable durant une année civil
 - a. à chaque produit chimique selon l’annexe 1, à condition que l’annonce comprenne les informations requises;
 - b. à chaque produit chimique selon l’annexe 2, à condition que l’on puisse présumer le respect des restrictions d’exportation.
 
-<sup>2</sup> L’OFEV informe l’Administration fédérale des douanes des annonces d’exportation visées à l’art. 3 et des numéros d’identification attribués conformément à l’al. 1.
+<sup>2</sup> L’OFEV informe l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^27] des annonces d’exportation visées à l’art. 3 et des numéros d’identification attribués conformément à l’al. 1.
 
 ###### Art. 9 Collaboration des autorités
 
@@ -156,7 +156,7 @@ L’OFEV attribue un numéro d’identification, valable durant une année civil
 
 <sup>2</sup> Les offices fédéraux s’informent de manière réciproque et suivie sur les faits et les connaissances en rapport avec la mise en œuvre de la Convention PIC.
 
-<sup>3</sup> L’OFEV peut exiger de l’Administration fédérale des douanes les données nécessaires à l’exécution de la présente ordonnance contenues dans les déclarations en douane des substances et préparations importées ou exportées.[^27]
+<sup>3</sup> L’OFEV peut exiger de l’OFDF les données nécessaires à l’exécution de la présente ordonnance contenues dans les déclarations en douane des substances et préparations importées ou exportées.[^28]
 
 ###### Art. 10 Représentation de la Suisse au Comité d’étude des produits chimiques
 
@@ -164,15 +164,15 @@ L’OFEV désigne les représentants de la Suisse au Comité d’étude des prod
 
 ###### Art. 11 Notification du droit applicable
 
-<sup>1</sup> L’OFEV notifie par écrit au Secrétariat PIC les actes législatifs suisses ayant pour objet d’interdire ou de réglementer strictement certaines substances (annexe 1).[^28]
+<sup>1</sup> L’OFEV notifie par écrit au Secrétariat PIC les actes législatifs suisses ayant pour objet d’interdire ou de réglementer strictement certaines substances (annexe 1).[^29]
 
 <sup>2</sup> Cette notification doit être faite au plus tard dans les 90 jours après l’entrée en vigueur de l’acte législatif visé. Elle doit également comporter les renseignements demandés à l’annexe I de la Convention PIC, s’ils sont disponibles.
 
 ###### Art. 12 Notification d’exportation
 
-<sup>1</sup> Si un produit chimique selon l’annexe 1 est exporté à destination d’une Partie à la Convention PIC, l’OFEV notifie l’exportation à l’autorité désignée par cette Partie. La notification d’exportation doit comporter les informations mentionnées à l’annexe V de la Convention PIC.[^29]
+<sup>1</sup> Si un produit chimique selon l’annexe 1 est exporté à destination d’une Partie à la Convention PIC, l’OFEV notifie l’exportation à l’autorité désignée par cette Partie. La notification d’exportation doit comporter les informations mentionnées à l’annexe V de la Convention PIC.[^30]
 
-<sup>2</sup> La notification d’exportation d’un produit chimique selon l’annexe 1 doit être effectuée chaque année civile au plus tard 15 jours avant la première exportation.[^30]
+<sup>2</sup> La notification d’exportation d’un produit chimique selon l’annexe 1 doit être effectuée chaque année civile au plus tard 15 jours avant la première exportation.[^31]
 
 <sup>3</sup> Si l’autorité nationale désignée de la Partie importatrice n’a pas accusé réception de la notification d’exportation dans les 30 jours suivant l’envoi, l’OFEV réitère la notification.
 
@@ -182,7 +182,7 @@ L’OFEV accuse réception d’une notification d’exportation émanant d’une
 
 ###### Art. 14 Décision d’importation, réponse provisoire
 
-<sup>1</sup> Si une substance ou une préparation pesticide extrêmement dangereuse est ajoutée à l’annexe III de la Convention PIC, l’OFEV transmet la décision d’importation ou la réponse provisoire (dans les deux cas: « réponse ») de la Suisse au Secrétariat PIC dans les neuf mois au plus tard après réception du document d’orientation des décisions visé à l’art. 7 de la Convention PIC.[^31]
+<sup>1</sup> Si une substance ou une préparation pesticide extrêmement dangereuse est ajoutée à l’annexe III de la Convention PIC, l’OFEV transmet la décision d’importation ou la réponse provisoire (dans les deux cas: « réponse ») de la Suisse au Secrétariat PIC dans les neuf mois au plus tard après réception du document d’orientation des décisions visé à l’art. 7 de la Convention PIC.[^32]
 
 <sup>2</sup> La réponse est établie d’entente avec les offices fédéraux dont les domaines de compétence sont concernés.
 
@@ -190,12 +190,12 @@ L’OFEV accuse réception d’une notification d’exportation émanant d’une
 
 <sup>1</sup>
 
-L’OFEV publie sur son site Internet[^32]:
+L’OFEV publie sur son site Internet[^33]:
 
 - a. les réponses de la Suisse (art. 14);
-- b. semestriellement, les réponses transmises par les Parties au Secrétariat PIC.[^33]
+- b. semestriellement, les réponses transmises par les Parties au Secrétariat PIC.[^34]
 
-<sup>2</sup> Il tient à jour la liste des Parties liées par la Convention PIC[^34] et la met à disposition sur demande.
+<sup>2</sup> Il tient à jour la liste des Parties liées par la Convention PIC[^35] et la met à disposition sur demande.
 
 <sup>3</sup> Il adapte l’annexe 2 en fonction des modifications de l’annexe III de la Convention PIC et ajoute à l’annexe 1 les annotations correspondantes.
 
@@ -207,15 +207,15 @@ L’OFEV publie sur son site Internet[^32]:
 
 <sup>2</sup> Il peut déléguer à des corporations de droit public ou à des particuliers compétents tout ou partie des tâches et des compétences qui lui sont conférées par la présente ordonnance.
 
-###### Art. 17[^35] Tâches d’exécution des bureaux de douane et collaboration de l’OFEV
+###### Art. 17[^36] Tâches d’exécution des bureaux de douane et collaboration de l’OFEV
 
 <sup>1</sup> Les bureaux de douane contrôlent par sondage ou à la demande de l’OFEV si les obligations au sens des art. 3, 4, 5 et 7 sont respectées dans le cadre des importations et des exportations de substances et de préparations.
 
-<sup>2</sup> S’il y a présomption d’infraction, ils sont habilités à retenir la marchandise. Dans ce cas, ils font appel à l’OFEV. Ce dernier procède aux démarches requises et prend les mesures nécessaires.[^36]
+<sup>2</sup> S’il y a présomption d’infraction, ils sont habilités à retenir la marchandise. Dans ce cas, ils font appel à l’OFEV. Ce dernier procède aux démarches requises et prend les mesures nécessaires.[^37]
 
-###### Art. 18[^37] Émoluments
+###### Art. 18[^38] Émoluments
 
-Le régime et le calcul des émoluments pour les actes administratifs accomplis par l’OFEV en vertu de la présente ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs aux produits chimiques[^38].
+Le régime et le calcul des émoluments pour les actes administratifs accomplis par l’OFEV en vertu de la présente ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs aux produits chimiques[^39].
 
 ###### Art. 19 Entrée en vigueur
 
@@ -267,7 +267,7 @@ Les substances suivies du symbole # sont simultanément des substances ou des co
 | Bensulide | 741-58-2 | Pesticide |
 | Bensultap | 17606-31-4 | Pesticide |
 | Benzidine et ses sels | 92-87-5 | Produit à usage industriel |
-| Benzène[^39] | 71-43-2 | Produit à usage industriel |
+| Benzène[^40] | 71-43-2 | Produit à usage industriel |
 | Binapacryl # | 485-31-4 | Pesticide |
 | Bioalléthrine | 584-79-2 | Pesticide |
 | Bioresméthrine | 28434-01-7 | Pesticide |
@@ -524,7 +524,7 @@ Annexe 2
 | Phosphate de tri-2,3-dibromopropyle | 126-72-7 | Produit à usage industriel |
 | Tous les composés du tributylétain, en particulier: |  | Pesticide/Produit à usage industriel** |
 | – l’oxyde de tributylétain– le fluorure de tributylétain– le méthacrylate de tributylétain– le benzoate de tributylétain– le chlorure de tributylétain– le linoléate de tributylétain– le naphténate de tributylétain | 56-35-9 1983-10-4 2155-70-6 4342-36-3 1461-22-9 24124-25-2 85409-17-2 |  |
-| * Seuls les numéros du service des résumés analytiques de chimie des composés parents sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés analytiques de chimie, on pourra se référer au document d’orientation de décision pertinent[^40].** Tous les composés du tributylétain sont inscrits à l’annexe III de la Convention PIC dans <br>la catégorie «pesticide» ainsi que la catégorie «produit à usage industriel». Ces produits chimiques ont d’abord été inscrit à l’annexe III dans la catégorie «pesticide» par la décision RC-4/5 de la Conférence des Parties. L’amendement à l’annexe III est entré en vigueur <br>le 1<sup>er</sup> février 2009. L’annexe III a ensuite été amendée par la décision RC-8/5 de la Conférence des Parties pour inclure tous les composés du tributylétain dans la catégorie «produit à usage industriel», avec l’entrée en vigueur de cet amendement le 15 septembre 2017. |  |  |
+| * Seuls les numéros du service des résumés analytiques de chimie des composés parents sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés analytiques de chimie, on pourra se référer au document d’orientation de décision pertinent[^41].** Tous les composés du tributylétain sont inscrits à l’annexe III de la Convention PIC dans <br>la catégorie «pesticide» ainsi que la catégorie «produit à usage industriel». Ces produits chimiques ont d’abord été inscrit à l’annexe III dans la catégorie «pesticide» par la décision RC-4/5 de la Conférence des Parties. L’amendement à l’annexe III est entré en vigueur <br>le 1<sup>er</sup> février 2009. L’annexe III a ensuite été amendée par la décision RC-8/5 de la Conférence des Parties pour inclure tous les composés du tributylétain dans la catégorie «produit à usage industriel», avec l’entrée en vigueur de cet amendement le 15 septembre 2017. |  |  |
 
 [^1]: RS 813.1
 [^2]: RS 814.01
@@ -552,17 +552,18 @@ Annexe 2
 [^24]: Abrogé par le ch. I de l’O du 22 mars 2017, avec effet 1er mai 2017 (RO 2017 2593).
 [^25]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^26]: Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
-[^27]: Nouvelle teneur selon l’annexe 4 ch. 46 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
+[^27]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^28]: Nouvelle teneur selon l’annexe 4 ch. 46 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
-[^32]: www.bafu.admin.ch > Thèmes A-Z > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > PIC
-[^33]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
-[^34]: La liste des Parties liées par la Convention PIC peut être commandée contre facture ou consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être consultée à l’adresse suivante: www.pic.int/les pays.
-[^35]: Nouvelle teneur selon l’annexe 4 ch. 46 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
-[^37]: Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005, en vigueur depuis le 1er août 2005 (RO 2005 2695).
-[^38]: RS 813.153.1
-[^39]: Ne s’applique pas à l’essence contenant moins de 1 % vol. de benzène et destinée à être employée comme carburant pour des véhicules ou des aéronefs.
-[^40]: Ces documents peuvent être obtenus contre paiement auprès de l’Office fédéral de l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse Internet www.pic.int > La convention > Produits chimiques.
+[^32]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
+[^33]: www.bafu.admin.ch > Thèmes A-Z > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > PIC
+[^34]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
+[^35]: La liste des Parties liées par la Convention PIC peut être commandée contre facture ou consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être consultée à l’adresse suivante: www.pic.int/les pays.
+[^36]: Nouvelle teneur selon l’annexe 4 ch. 46 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
+[^38]: Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005, en vigueur depuis le 1er août 2005 (RO 2005 2695).
+[^39]: RS 813.153.1
+[^40]: Ne s’applique pas à l’essence contenant moins de 1 % vol. de benzène et destinée à être employée comme carburant pour des véhicules ou des aéronefs.
+[^41]: Ces documents peuvent être obtenus contre paiement auprès de l’Office fédéral de l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse Internet www.pic.int > La convention > Produits chimiques.
