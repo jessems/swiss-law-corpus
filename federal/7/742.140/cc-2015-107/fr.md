@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/107"
 title: "Loi fédérale du 21 juin 2013 sur le fonds de financement de l'infrastructure ferroviaire (Loi sur le fonds d'infrastructure ferroviaire, LFIF)"
 short: "LFIF"
 lang: "fr"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20200926/fr/xml/fedlex-data-admin-ch-eli-cc-2015-107-20200926-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-107-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
 742.140
 
-Loi fédérale<br>sur le fonds de financement de l’infrastructure ferroviaire**[^1]**
+Loi fédérale <br>sur le fonds de financement de l’infrastructure ferroviaire[^1]
 
 (Loi sur le fonds d’infrastructure ferroviaire, LFIF)
 
-du 21 juin 2013 (Etat le 26 septembre 2020)
+du 21 juin 2013 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -41,7 +41,7 @@ Le compte de résultats présente au moins:
 - a.
   au titre des revenus:
   - 1. les versements sous forme de recettes à affectation obligatoire,
-  - 2. les versements provenant des finances fédérales conformément à l’art. 87*a*, al.2, let.d, de la Constitution,
+  - 2. les versements provenant des finances fédérales conformément à l’art. 87*a*, al. 2, let. d, de la Constitution,
   - 3. les intérêts actifs sur les prêts;
 - b.
   au titre des charges:
@@ -59,7 +59,7 @@ Le compte de résultats présente au moins:
 
 <sup>1</sup> Le Conseil fédéral fixe les montants destinés au fonds.
 
-<sup>2</sup> Les montants définis aux art. 87*a*, al. 2, let. d, et 196, ch. 3, al. 2, Cst. sont basés sur les prix de 2014. Ils sont corrigés en fonction de l’évolution du produit intérieur brut réel et suivent l’indice du renchérissement de la construction ferroviaire. Le Département fédéral des finances règle les modalités, en accord avec le Département fédéral de l’environnement, des transports, de l’énergie et de la communication.
+<sup>2</sup> Les montants définis aux art. 87*a*, al. 2, let. d, et 196, ch. 3, al. 2, Cst. sont basés sur les prix de 2014. Ils sont corrigés chaque année en fonction de l’évolution du produit intérieur brut réel et suivent l’indice suisse des prix à la consommation.[^10] Le Département fédéral des finances règle les modalités, en accord avec le Département fédéral de l’environnement, des transports, de l’énergie et de la communication.
 
 ###### Art. 4 Prélèvements du fonds
 
@@ -67,13 +67,13 @@ Le compte de résultats présente au moins:
 
 L’Assemblée fédérale adopte chaque année, en même temps que l’arrêté fédéral concernant le budget annuel, un arrêté fédéral simple fixant les sommes à prélever du fonds. Ces prélèvements sont répartis sur:
 
-- a.[^10] l’exploitation et la maintenance de la qualité des infrastructures;
+- a.[^11] l’exploitation et la maintenance de la qualité des infrastructures;
 - b. l’aménagement;
-- c.[^11] la recherche;
-- d.[^12] les indemnités destinées au service d’attribution des sillons;
-- e.[^13] la rémunération des tâches visées à l’art. 37 LCdF[^14].
+- c.[^12] la recherche;
+- d.[^13] les indemnités destinées au service d’attribution des sillons;
+- e.[^14] la rémunération des tâches visées à l’art. 37 LCdF[^15].
 
-<sup>2</sup> Les prélèvements doivent couvrir en priorité les besoins liés à l’exploitation et à la maintenance de la qualité des infrastructures.[^15]
+<sup>2</sup> Les prélèvements doivent couvrir en priorité les besoins liés à l’exploitation et à la maintenance de la qualité des infrastructures.[^16]
 
 <sup>3</sup> Si les travaux de réalisation sont exécutés plus rapidement que prévu et que les coûts évoluent conformément aux planifications, le Conseil fédéral peut augmenter de 15 % au plus le crédit budgétaire de l’année en cours alloué à l’aménagement conformément à l’al. 1, let. b.
 
@@ -83,15 +83,15 @@ L’Assemblée fédérale adopte chaque année, en même temps que l’arrêté 
 
 <sup>2</sup> Le Conseil fédéral rend compte à l’Assemblée fédérale de l’état des installations et du taux d’utilisation de l’infrastructure dans le cadre du message sur l’approbation du plafond de dépenses.
 
-###### Art. 6[^16] Crédits d’engagement
+###### Art. 6[^17] Crédits d’engagement
 
-Les crédits d’engagement destinés aux étapes d’aménagement sont régis par l’art. 58 LCdF[^17].
+Les crédits d’engagement destinés aux étapes d’aménagement sont régis par l’art. 58 LCdF[^18].
 
 ###### Art. 7 Endettement, réserve et rémunération
 
 <sup>1</sup> Le fonds ne doit pas s’endetter plus que jusqu’à concurrence des avances versées.
 
-<sup>2</sup> Il constitue, à partir du 1<sup>er</sup> janvier 2020, une réserve appropriée.[^18] Cette disposition n’est pas applicable en 2020 ni en 2021.[^19]
+<sup>2</sup> Il constitue, à partir du 1<sup>er</sup> janvier 2020, une réserve appropriée.[^19] …[^20]
 
 <sup>3</sup> Les avoirs ne sont pas rémunérés.
 
@@ -103,27 +103,31 @@ Les crédits d’engagement destinés aux étapes d’aménagement sont régis p
 
 ###### Art. 9 Abrogation du droit en vigueur
 
-L’ordonnance de l’Assemblée fédérale du 9 octobre 1998 portant règlement du fonds pour les grands projets ferroviaires[^20] est abrogée.
+L’ordonnance de l’Assemblée fédérale du 9 octobre 1998 portant règlement du fonds pour les grands projets ferroviaires[^21] est abrogée.
 
-###### Art. 10 Dissolution du fonds pour les grands projets ferroviaires
+###### Art. 10 Reprise des actifs et des passifs du fonds pour les grands projets ferroviaires ainsi que des prêts[^22]
 
-<sup>1</sup> Lors de l’entrée en vigueur de l’arrêté fédéral du 20 juin 2013 portant règlement du financement et de l’aménagement de l’infrastructure ferroviaire[^21], le fonds reprend l’ensemble des actifs et des passifs du fonds pour les grands projets ferroviaires.
+<sup>1</sup> Lors de l’entrée en vigueur de l’arrêté fédéral du 20 juin 2013 portant règlement du financement et de l’aménagement de l’infrastructure ferroviaire[^23], le fonds reprend l’ensemble des actifs et des passifs du fonds pour les grands projets ferroviaires.
 
 <sup>2</sup> Le fonds reprend simultanément les prêts accordés au débit des finances fédérales ordinaires et destinés aux investissements dans l’infrastructure ferroviaire.
 
+<sup>3</sup> Il reprend les prêts accordés aux entreprises indemnisées et destinés à des investissements dans l’infrastructure ferroviaire, sous réserve de la présentation du décompte de projet.[^24]
+
+<sup>4</sup> Les prêts conditionnellement remboursables du fonds peuvent, sur décision du Conseil fédéral, être repris dans le compte de la Confédération.[^25]
+
 ###### Art. 11 Remboursement des avances
 
-<sup>1</sup> À compter du 1<sup>er</sup> janvier 2019 au plus tard, le budget et la planification financière du fonds doivent prévoir qu’au moins 50 % des versements au fonds prévus à l’art. 87*a*, al. 2, let. a, Cst. et l’intégralité des versements au fonds prévus à l’art. 196, ch. 3, al. 2, Cst. servent à rémunérer et à rembourser les avances, jusqu’au remboursement intégral de celles-ci. Cette disposition n’est pas applicable en 2020.[^22]
+<sup>1</sup> À compter du 1<sup>er</sup> janvier 2019 au plus tard, le budget et la planification financière du fonds doivent prévoir qu’au moins 50 % des versements au fonds prévus à l’art. 87*a*, al. 2, let. a, Cst. et l’intégralité des versements au fonds prévus à l’art. 196, ch. 3, al. 2, Cst. servent à rémunérer et à rembourser les avances, jusqu’au remboursement intégral de celles-ci. …[^26]
 
 <sup>2</sup> Les avances sont rémunérées aux taux du marché. L’Administration fédérale des finances règle les modalités.
 
-###### Art. 12[^23] Disposition transitoire relative à la modification du 17 mars 2017
+###### Art. 12[^27] Disposition transitoire relative à la modification du 17 mars 2017
 
 <sup>1</sup> En dérogation à l’art. 7, al. 1, des avances imputées au bilan de la Confédération atteignant au plus 150 millions de francs au total peuvent être accordées au fonds jusqu’à fin 2020.
 
 <sup>2</sup> Les avances sont rémunérées aux taux du marché. L’Administration fédérale des finances règle les modalités.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^24]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^28]
 
 [^1]: Annexe de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire (RO 2015 651).
 [^2]: RS 101
@@ -134,18 +138,22 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^24]
 [^7]: RS 742.101
 [^8]: Introduit selon le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
 [^9]: Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^10]: Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^10]: Nouvelle teneur de la phrase selon le ch. I 7 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
 [^11]: Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^12]: Introduite par le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^12]: Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
 [^13]: Introduite par le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^14]: RS 742.101
-[^15]: Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^14]: Introduite par le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^15]: RS 742.101
 [^16]: Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^17]: RS 742.101
-[^18]: Nouvelle teneur selon le ch. I 7 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^19]: Phrase introduite par le ch. I 2 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
-[^20]: [RO 1999 775, 2005 2517, 2009 1169, 2010 5017]
-[^21]: RO 2015 645
-[^22]: Phrase introduite par le ch. I 2 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
-[^23]: Introduit par le ch. I 7 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^24]: ACF du 2 juin 2014 (FF 2014 3953).
+[^17]: Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^18]: RS 742.101
+[^19]: Nouvelle teneur selon le ch. I 7 de la LF du 17 mars 2017 sur le programme de stabilisation 2017–2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^20]: Phrase introduite par le ch. I 2 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID‑19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^21]: [RO 1999 775, 2005 2517, 2009 1169, 2010 5017]
+[^22]: Nouvelle teneur selon le ch. I 7 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^23]: RO 2015 645
+[^24]: Introduit par le ch. I 7 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^25]: Introduit par le ch. I 7 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^26]: Phrase introduite par le ch. I 2 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID‑19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^27]: Introduit par le ch. I 7 de la LF du 17 mars 2017 sur le programme de stabilisation 2017–2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^28]: ACF du 2 juin 2014 (FF 2014 3953).
