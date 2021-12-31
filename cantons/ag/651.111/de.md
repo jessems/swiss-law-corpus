@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/2790/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.01.2020)
+Vom 11.09.2000 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -134,7 +134,7 @@ beschliesst:
 
 <sup>1</sup> Auf beweglichen Gegenständen des Anlagevermögens kann die Differenz zwischen dem Anlagewert und dem Endwert sofort abgeschrieben werden. Endwert ist der Wert, den der abzuschreibende Gegenstand in dem Zeitpunkt haben wird, in welchem er aus dem Betrieb ausscheidet; er beträgt in der Regel 20 % des Anlagewertes.
 
-<sup>2</sup> Gegenstände, für welche die Sofortabschreibung beansprucht wird, sind auf einem separatem Konto zu verbuchen, das Anlagewert und Endwert jedes einzelnen Postens im Detail ausweist. Den Steuerbehörden ist nebst der Bilanz eine Abschreibungstabelle zur Verfügung zu stellen. Steuerpflichtige, welche diese buchmässigen Anforderungen nicht erfüllen, können die Sofortabschreibung nicht geltend machen.
+<sup>2</sup> Gegenstände, für welche die Sofortabschreibung beansprucht wird, sind auf einem separaten Konto zu verbuchen, das Anlagewert und Endwert jedes einzelnen Postens im Detail ausweist. Den Steuerbehörden ist nebst der Bilanz eine Abschreibungstabelle zur Verfügung zu stellen. Steuerpflichtige, welche diese buchmässigen Anforderungen nicht erfüllen, können die Sofortabschreibung nicht geltend machen.
 
 <sup>3</sup> Die Sofortabschreibung kann ausserdem nicht beansprucht werden, sofern auf den fraglichen Gegenständen bereits nach den Normalsätzen abgeschrieben wurde.
 
@@ -179,7 +179,7 @@ beschliesst:
 
 ###### § 26a \* Kinderbetreuungskosten (§ 40 lit. n StG)
 
-<sup>1</sup> Lebenshaltungskosten gelten nicht als Kinderbetreuungskosten. Sie werden pauschal mit 25 % der nachgewiesenen Kosten berücksichtigt.
+<sup>1</sup> Lebenshaltungskosten gelten nicht als Kinderbetreuungskosten. Sie werden pauschal mit 10 % der nachgewiesenen Kosten berücksichtigt. \*
 
 <sup>2</sup> Kinderbetreuungskosten sind nur abzugsfähig bei einer tatsächlichen Verhinderung, die Kinder selbst zu betreuen. Bei Ehepaaren liegt eine solche vor, wenn beide Elternteile gleichzeitig einer Erwerbstätigkeit nachgehen beziehungsweise in Ausbildung stehen oder erwerbsunfähig sind. Dies gilt sinngemäss auch für unverheiratete Personen, die mit Kindern zusammen in einem Haushalt leben (Konkubinat).
 
@@ -444,6 +444,10 @@ beschliesst:
 <sup>1</sup> Für Mahnungen nicht rechtzeitig eingereichter Steuererklärungen werden Gebühren erhoben. Die Gebühr für die erste Mahnung beträgt Fr. 35.–, für die zweite Fr. 50.–.
 
 <sup>2</sup> Die Anfechtung von Verfügungen über Mahngebühren gemäss Absatz 1 richtet sich nach dem Rechtsschutz für Gebührenverfügungen im Bezugsverfahren (§ 227 Abs. 2 StG).
+
+###### § 65b \* Auferlegung der Kosten einer Bücheruntersuchung (§ 188 Abs. 2 StG)
+
+<sup>1</sup> Für eine durch schuldhaftes Verhalten veranlasste Bücherprüfung durch das Kantonale Steueramt wird eine Gebühr zwischen Fr. 200.– und Fr. 2'000.– erhoben. Innerhalb dieses Rahmens bemisst sich die Gebühr nach dem Zeitaufwand und der Bedeutung der Sache.
 
 ###### § 66 Behördlich angesetzte Fristen (§§ 180 und 186 StG)
 
@@ -813,6 +817,8 @@ Pfirter
 | 06.11.2019 | 01.01.2020 | § 44a | aufgehoben | 2019/7-14 |
 | 06.11.2019 | 01.01.2020 | § 62 | aufgehoben | 2019/7-14 |
 | 06.11.2019 | 01.01.2020 | § 63 Abs. 4 | eingefügt | 2019/7-14 |
+| 25.08.2021 | 01.01.2022 | § 26a Abs. 1 | geändert | 2021/12-24 |
+| 25.08.2021 | 01.01.2022 | § 65b | eingefügt | 2021/12-24 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -838,6 +844,7 @@ Pfirter
 | § 24 Abs. 4 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 24 Abs. 4 | 06.11.2019 | 01.01.2020 | geändert | 2019/7-14 |
 | § 26a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 26a Abs. 1 | 25.08.2021 | 01.01.2022 | geändert | 2021/12-24 |
 | § 27 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
 | § 29 Abs. 2 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 30 | 20.12.2006 | 01.01.2007 | Titel geändert | 2007 S. 5 |
@@ -882,6 +889,7 @@ Pfirter
 | § 63 Abs. 4 | 06.11.2019 | 01.01.2020 | eingefügt | 2019/7-14 |
 | § 65 Abs. 4 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
 | § 65a | 17.10.2018 | 01.01.2019 | eingefügt | 2018/7-10 |
+| § 65b | 25.08.2021 | 01.01.2022 | eingefügt | 2021/12-24 |
 | § 66a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 67 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 68 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
