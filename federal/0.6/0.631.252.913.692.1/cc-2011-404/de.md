@@ -4,8 +4,8 @@ sr: "0.631.252.913.692.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/404"
 title: "Vereinbarung vom 15. Juni 2010 zwischen dem Eidgenössischen Finanzdepartement der Schweizerischen Eidgenossenschaft und dem Bundesministerium der Finanzen der Bundesrepublik Deutschland über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen am Grenzübergang Basel-Hiltalingerstrasse/Weil am Rhein-Friedlingen"
 lang: "de"
-version: "2011-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/404/20110530/de/xml/fedlex-data-admin-ch-eli-cc-2011-404-20110530-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/404/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-404-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 15. Juni 2010
 
 In Kraft getreten am 30. Mai 2011
 
-(Stand am 30. Mai 2011)
+(Stand am 1. Januar 2022)
 
 Das Eidgenössische Finanzdepartement der Schweizerischen Eidgenossenschaft und das Bundesministerium der Finanzen der Bundesrepublik Deutschland, gestützt auf Artikel 1 Absatz 3 des Abkommens vom 1. Juni 1961[^1] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt,
 
@@ -58,7 +58,7 @@ Die Zone umfasst auf dem Hoheitsgebiet der Schweizerischen Eidgenossenschaft:
   - – im Norden durch die gemeinsame Grenze,
   - – im Westen durch eine Linie entlang der Hecke bis zum Haus «Kuster» und von dort durch die Fluchtlinie der strassenseitigen Fassade dieses Hauses, im weiteren Verlauf der Mauer des Tanklagers entlang bis zur Telefonkabine, einschliesslich des Gehweges,
   - – im Süden durch eine senkrechte Linie über die Strasse auf Höhe der Telefonkabine,
-  - – im Osten ab Einfahrt «AVIA»-Tankstelle in einer Linie der Strasse entlang bis zur Garageneinfahrt der schweizerischen Zollverwaltung, von dort der Mauer entlang bis zur Grenze, einschliesslich des Gehweges;
+  - – im Osten ab Einfahrt «AVIA»-Tankstelle in einer Linie der Strasse entlang bis zur Garageneinfahrt der schweizerischen Zollverwaltung[^2], von dort der Mauer entlang bis zur Grenze, einschliesslich des Gehweges;
 - b) den Pausenraum im Haus «Kuster»;
 - c) die Toiletten, den Durchsuchungsraum und den Festhalteraum im Haus «Kuster», einschliesslich des Zugangs;
 - d) die Abfertigungskabine, einschliesslich des den deutschen Bediensteten zur Benutzung überlassenen Teils.
@@ -71,7 +71,7 @@ Die Zone umfasst auf dem Hoheitsgebiet der Schweizerischen Eidgenossenschaft:
 
 ###### Art. 4
 
-Mit Inkrafttreten dieser Vereinbarung tritt die Vereinbarung vom 25. April 1968[^2] über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen am Grenzübergang Basel-Hiltalingerstrasse/Weil-Friedlingen ausser Kraft.
+Mit Inkrafttreten dieser Vereinbarung tritt die Vereinbarung vom 25. April 1968[^3] über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen am Grenzübergang Basel-Hiltalingerstrasse/Weil-Friedlingen ausser Kraft.
 
 ###### Art. 5
 
@@ -81,9 +81,9 @@ Mit Inkrafttreten dieser Vereinbarung tritt die Vereinbarung vom 25. April 1968[
 
 Geschehen zu Bonn am 15. Juni 2010, in zwei Urschriften in deutscher Sprache.
 
-| Für das<br>Eidgenössische Finanzdepartement<br>der Schweizerischen Eidgenossenschaft: | Für das Bundesministerium der Finanzen<br>im Einvernehmen<br>mit dem Bundesministerium des Innern<br>der Bundesrepublik Deutschland: |
+| <br>Für das <br>Eidgenössische Finanzdepartement<br>der Schweizerischen Eidgenossenschaft: Rudolf Dietrich | Für das Bundesministerium der Finanzen<br>im Einvernehmen <br>mit dem Bundesministerium des Innern <br>der Bundesrepublik Deutschland: Hans-Joachim Stähr |
 |---|---|
-| Rudolf Dietrich | Hans-Joachim Stähr |
 
 [^1]: SR 0.631.252.913.690
-[^2]: [AS 1968 1277]
+[^2]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^3]: [AS 1968 1277]

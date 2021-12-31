@@ -4,8 +4,8 @@ sr: "0.631.252.913.692.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/404"
 title: "Arrangement du 15 juin 2010 entre le Département fédéral des finances de la Confédération suisse et le Ministère fédéral des finances de la République fédérale d'Allemagne concernant la création, au passage frontière de Bâle-Hiltalingerstrasse/Weil am Rhein-Friedlingen, de bureaux à contrôles nationaux juxtaposés"
 lang: "fr"
-version: "2011-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/404/20110530/fr/xml/fedlex-data-admin-ch-eli-cc-2011-404-20110530-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/404/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-404-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,15 @@ format: "akn"
 
 RO **2011** 3197
 
-Traduction*[^1]*
+Traduction
 
 Arrangement<br>entre le Département fédéral des finances de la Confédération suisse<br>et le Ministère fédéral des finances de la République fédérale<br>d’Allemagne concernant la création, au passage frontière<br>de Bâle-Hiltalingerstrasse/Weil am Rhein-Friedlingen,<br>de bureaux à contrôles nationaux juxtaposés
 
-Conclu le 15 juin 2010
+Conclu le 15 juin 2010<br>Entré en vigueur le 30 mai 2011
 
-Entré en vigueur le 30 mai 2011
+(Etat le 1<sup>er</sup> janvier 2022)
 
-(Etat le 30 mai 2011)
-
-Le Département fédéral des finances de la Confédération suisse et le Ministère fédéral des finances de la République fédérale d’Allemagne, vu l’art. 1, al. 3, de la Convention du 1<sup>er</sup> juin 1961 entre la Confédération suisse et la République fédérale d’Allemagne relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route[^2],
+Le Département fédéral des finances de la Confédération suisse et le Ministère fédéral des finances de la République fédérale d’Allemagne, vu l’art. 1, al. 3, de la Convention du 1<sup>er</sup> juin 1961 entre la Confédération suisse et la République fédérale d’Allemagne relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route[^1],
 
 sont convenus de ce qui suit:
 
@@ -58,7 +56,7 @@ Sur le territoire de la Confédération suisse, la zone comprend:
   - – au nord, par la frontière commune,
   - – à l’ouest, par une ligne longeant la haie jusqu’au bâtiment «Kuster» et, de là, par l’alignement de la façade de ce bâtiment située côté route, dans le prolongement du mur du réservoir de carburant jusqu’à la cabine téléphonique, y compris le trottoir,
   - – au sud, par une ligne perpendiculaire traversant la route à la hauteur de la cabine téléphonique,
-  - – à l’est, par une ligne commençant à l’entrée de la station-service «Avia», longeant la route jusqu’à l’entrée du garage de l’administration suisse des douanes, et, de là, longeant le mur jusqu’à la frontière, y compris le trottoir;
+  - – à l’est, par une ligne commençant à l’entrée de la station-service «Avia», longeant la route jusqu’à l’entrée du garage de l’administration suisse des douanes[^2], et, de là, longeant le mur jusqu’à la frontière, y compris le trottoir;
 - b) le local de pause situé dans le bâtiment «Kuster»;
 - c) les toilettes, la salle de fouille et la salle de rétention situées dans le bâtiment «Kuster», y compris l’accès;
 - d) la cabine de contrôle, y compris la partie mise à la disposition des agents allemands.
@@ -81,10 +79,9 @@ L’entrée en vigueur du présent arrangement entraîne l’abrogation de l’a
 
 Fait à Bonn, le 15 juin 2010, en deux originaux en langue allemande.
 
-| Pour le<br>Département fédéral des finances<br>de la Confédération suisse: | Pour le<br>Ministère fédéral des finances en accord<br>avec le Ministère fédéral de l’intérieur<br>de la République fédérale d’Allemagne: |
+| Pour le<br>Département fédéral des finances<br>de la Confédération suisse: Rudolf Dietrich | Pour le<br>Ministère fédéral des finances en accord<br>avec le Ministère fédéral de l’intérieur<br>de la République fédérale d’Allemagne: Hans-Joachim Stähr |
 |---|---|
-| Rudolf Dietrich | Hans-Joachim Stähr |
 
-[^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: RS 0.631.252.913.690
+[^1]: RS 0.631.252.913.690
+[^2]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
 [^3]: [RO 1968 1326]
