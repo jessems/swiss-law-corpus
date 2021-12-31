@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.111"
 title: "Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "2019-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/618.111/versions/4849/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/618.111/versions/5192/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16118"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementars
 
 (Gebäudeversicherungsgesetz)
 
-Vom 24.09.1972 (Stand 01.04.2019)
+Vom 24.09.1972 (Stand 01.01.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -727,6 +727,15 @@ Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55.
 
 <sup>1</sup> Zur Förderung des Feuerwehrwesens organisiert die Gebäudeversicherung Kurse. Art und Dauer der Kurse werden in der Vollzugsverordnung geregelt.
 
+###### § 81<sup>bis</sup>\* Beschaffung
+
+<sup>1</sup> Die Gebäudeversicherung kann für die Feuerwehren
+
+- a) die persönliche Ausrüstung der Feuerwehrleute beschaffen und zu diesem Zweck ein zentrales Lager betreiben;
+- b) koordinierte Beschaffungen für Material, Gerätschaften und Fahrzeuge durchführen.
+
+<sup>2</sup> Sie überwälzt ihre Aufwendungen für die Beschaffungen und die Lagerführung auf die Träger der Feuerwehren.
+
 # 4. Elementarschadenhilfe
 
 ###### § 82 Katastrophenhilfe
@@ -942,6 +951,7 @@ GS 85, 945
 | 20.03.2019 | 01.04.2019 | § 39 Abs. 3 | geändert | GS 2019, 7 |
 | 20.03.2019 | 01.04.2019 | § 39 Abs. 4 | geändert | GS 2019, 7 |
 | 20.03.2019 | 01.04.2019 | § 56 Abs. 1 | geändert | GS 2019, 7 |
+| 08.12.2021 | 01.01.2022 | § 81<sup>bis</sup> | eingefügt | GS 2021, 61 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1061,6 +1071,7 @@ GS 85, 945
 | § 78 Abs. 6 | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 79 | 28.11.1993 | 01.01.1994 | aufgehoben | - |
 | § 80 Abs. 4 | 28.11.1993 | 01.01.1994 | eingefügt | - |
+| § 81<sup>bis</sup> | 08.12.2021 | 01.01.2022 | eingefügt | GS 2021, 61 |
 | § 92 Abs. 2 | 07.12.1986 | 01.01.1987 | geändert | - |
 | § 94 | 07.12.1986 | 01.01.1987 | totalrevidiert | - |
 
