@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.311"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.311/versions/2519/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.311/versions/3044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1813"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (V EG ZGB)
 
-Vom 27.09.2017 (Stand 01.01.2018)
+Vom 27.09.2017 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -28,6 +28,16 @@ beschliesst:
 ###### § 1 Namensänderung (§ 5 Abs.1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. Juni 2017[^5])
 
 <sup>1</sup> Das Departement Volkswirtschaft und Inneres (DVI) entscheidet über Namensänderungsgesuche.
+
+###### § 1<sup>bis</sup> \* Elektronische Überwachung (§ 4a EG ZGB)
+
+<sup>1</sup> Der von der überwachten Person zu tragende pauschale Kostenanteil pro Vollzugstag beträgt Fr. 30.–.
+
+<sup>2</sup> Auf begründetes Gesuch hin kann der pauschale Kostenanteil bis auf die Hälfte reduziert werden.
+
+<sup>3</sup> Die überwachte Person trägt die für den Vollzug der elektronischen Überwachung zusätzlich anfallenden Kosten für den Festnetztelefonanschluss oder für den Mobilfunkempfang selber.
+
+<sup>4</sup> Das Amt für Justizvollzug stellt der überwachten Person Rechnung für den pauschalen Kostenanteil gemäss Absatz 1, sobald ihm der als vollstreckbar erklärte Anordnungsentscheid des zuständigen Gerichts zugekommen ist.
 
 ###### § 2 Zivilstandswesen (§ 9 EG ZGB) a) Aufsicht
 
@@ -238,9 +248,7 @@ beschliesst:
 
 <sup>2</sup> Besondere Aufwendungen werden zusätzlich verrechnet.
 
-###### § 36 Handelsregisteramt (§103 EG ZGB)
-
-<sup>1</sup> Das DVI beaufsichtigt das Handelsregisteramt.
+###### § 36 \* …
 
 ###### § 37 Kantonale Depositenstelle
 
@@ -275,12 +283,16 @@ Trivigno
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 27.09.2017 | 01.01.2018 | Erlass | Erstfassung | 2017/9-15 |
+| 16.12.2020 | 01.01.2022 | § 1<sup>bis</sup> | eingefügt | 2021/12-08 |
+| 16.12.2020 | 01.01.2022 | § 36 | aufgehoben | 2021/12-08 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.09.2017 | 01.01.2018 | Erstfassung | 2017/9-15 |
+| § 1<sup>bis</sup> | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-08 |
+| § 36 | 16.12.2020 | 01.01.2022 | aufgehoben | 2021/12-08 |
 
 [^1]: SR 210
 [^2]: SAR 153.100
