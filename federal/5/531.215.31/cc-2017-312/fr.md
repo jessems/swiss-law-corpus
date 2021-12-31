@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire de médicaments"
 lang: "fr"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20200115/fr/xml/fedlex-data-admin-ch-eli-cc-2017-312-20200115-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-312-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le stockage obligatoire de médicaments
 
-du 10 mai 2017 (Etat le 15 janvier 2020)
+du 10 mai 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -58,7 +58,7 @@ Après avoir consulté les milieux économiques concernés, le Département féd
 
 ###### Art. 5 Coopération entre autorités
 
-L’Administration fédérale des douanes et l’Institut suisse des produits thérapeutiques transmettent à l'OFAE, sur demande, les informations dont ils disposent sur l’importation de médicaments visés à l’art. 1.
+L’Office fédéral de la douane et de la sécurité des frontières[^2] et l’Institut suisse des produits thérapeutiques transmettent à l'OFAE, sur demande, les informations dont ils disposent sur l’importation de médicaments visés à l’art. 1.
 
 ###### Art. 6 Contrôle
 
@@ -82,7 +82,7 @@ Dans les cas litigieux, l’OFAE établit par voie de décision, en s’appuyant
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de médicaments[^2] est abrogée.
+L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de médicaments[^3] est abrogée.
 
 ###### Art. 10 Entrée en vigueur
 
@@ -96,7 +96,7 @@ Annexe
 
 ## 1 Anti-infectieux
 
-| Code ATC<sup>[^3]</sup> | Désignation de la marchandise |
+| Code ATC<sup>[^4]</sup> | Désignation de la marchandise |
 |---|---|
 | A07A | anti-infectieux intestinaux |
 | J01 | antibiotiques à usage systémique |
@@ -108,7 +108,7 @@ Annexe
 | J06BB04 | immunoglobuline anti-hépatique |
 | J06BB05 | immunoglobuline antirabique |
 
-| Code ATCvet<sup>[^4]</sup> | Désignation de la marchandise |
+| Code ATCvet<sup>[^5]</sup> | Désignation de la marchandise |
 |---|---|
 | QA07A | anti-infectieux intestinaux |
 | QG51 | anti-infectieux et antiseptiques à usage intra-utérin |
@@ -171,6 +171,7 @@ Annexe
 | V08DA | produits de contraste pour échographie |  |
 
 [^1]: RS 531
-[^2]: [RO 1983 1004, 2004 1361, 2013 1633, 2014 2305, 2016 1671]
-[^3]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
-[^4]: Les codes ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
+[^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^3]: [RO 1983 1004, 2004 1361, 2013 1633, 2014 2305, 2016 1671]
+[^4]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
+[^5]: Les codes ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
