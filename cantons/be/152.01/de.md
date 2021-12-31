@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/211121/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.03.2021)
+vom 20.06.1995 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -1082,11 +1082,10 @@ Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
 Oppligen, Einwohnergemeinde Rubigen, Einwohnergemeinde Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde Worb,
 Einwohnergemeinde Zäziwil.
 13. Deutschsprachiger Amtsbezirk Laupen mit Hauptort Laupen:
-a) * Einwohnergemeinde Clavaleyres, Einwohnergemeinde Ferenbalm,
-Einwohnergemeinde Frauenkappelen, Einwohnergemeinde Gurbrü,
-Einwohnergemeinde Kriechenwil, Einwohnergemeinde Laupen,
-Einwohnergemeinde Mühleberg, Einwohnergemeinde Münchenwiler,
-Einwohnergemeinde Neuenegg, Einwohnergemeinde Wileroltigen.
+a) * Einwohnergemeinde Ferenbalm, Einwohnergemeinde Frauenkappelen, Einwohnergemeinde Gurbrü, Einwohnergemeinde Kriechenwil,
+Einwohnergemeinde Laupen, Einwohnergemeinde Mühleberg,
+Einwohnergemeinde Münchenwiler, Einwohnergemeinde Neuenegg,
+Einwohnergemeinde Wileroltigen.
 14. Französischsprachiger Amtsbezirk Moutier mit Hauptort Moutier:
 a) * Gemischte Gemeinde Belprahon, Gemischte Gemeinde Champoz,
 Gemischte Gemeinde Corcelles (BE), Einwohnergemeinde Court,
@@ -1322,41 +1321,42 @@ Deutschsprachige Verwaltungsregion Bern-Mittelland:
 
 a) * Verwaltungskreis Bern-Mittelland: Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni, Einwohnergemeinde Bäriswil,
 Einwohnergemeinde Belp, Einwohnergemeinde Bern, Einwohnergemeinde Biglen, Einwohnergemeinde Bolligen, Einwohnergemeinde
-Bowil, Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Brenzikofen, Einwohnergemeinde Clavaleyres, Einwohnergemeinde Diemerswil, Einwohnergemeinde Deisswil bei Münchenbuchsee, Einwohnergemeinde Fraubrunnen, Einwohnergemeinde Ferenbalm, Einwohnergemeinde Frauenkappelen, Einwohnergemeinde
-Freimettigen, Einwohnergemeinde Gerzensee, Einwohnergemeinde
-Grosshöchstetten, Einwohnergemeinde Guggisberg, Einwohnergemeinde Gurbrü, Einwohnergemeinde Häutligen, Einwohnergemeinde
-Herbligen, Einwohnergemeinde Iffwil, Einwohnergemeinde Ittigen,
-Einwohnergemeinde Jaberg, Einwohnergemeinde Jegenstorf,
-Einwohnergemeinde Kaufdorf, Einwohnergemeinde Kehrsatz,
-Einwohnergemeinde Kiesen, Einwohnergemeinde Kirchdorf (BE),
-Einwohnergemeinde Kirchlindach, Einwohnergemeinde Konolfingen,
-Einwohnergemeinde Köniz, Einwohnergemeinde Kriechenwil,
-Einwohnergemeinde Landiswil, Einwohnergemeinde Laupen,
-Einwohnergemeinde Linden, Einwohnergemeinde Mattstetten,
+Bowil, Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Brenzikofen, Einwohnergemeinde Diemerswil, Einwohnergemeinde Deisswil bei Münchenbuchsee, Einwohnergemeinde Fraubrunnen, Einwohnergemeinde Ferenbalm, Einwohnergemeinde Frauenkappelen, Einwohnergemeinde Freimettigen, Einwohnergemeinde
+Gerzensee, Einwohnergemeinde Grosshöchstetten, Einwohnergemeinde Guggisberg, Einwohnergemeinde Gurbrü, Einwohnergemeinde Häutligen, Einwohnergemeinde Herbligen, Einwohnergemeinde Iffwil, Einwohnergemeinde Ittigen, Einwohnergemeinde Jaberg, Einwohnergemeinde Jegenstorf, Einwohnergemeinde Kaufdorf,
 Einwohnergemeinde
-Meikirch,
+Kehrsatz,
 Einwohnergemeinde
-Mirchel,
-Einwohnergemeinde Moosseedorf, Einwohnergemeinde Mühleberg,
-Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde Münsingen, Einwohnergemeinde
-Muri bei Bern, Einwohnergemeinde Neuenegg, Einwohnergemeinde
-Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Oberbalm, Einwohnergemeinde Oberdiessbach, Einwohnergemeinde Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
-Oppligen,
+Kiesen,
+Einwohnergemeinde Kirchdorf (BE), Einwohnergemeinde Kirchlindach, Einwohnergemeinde Konolfingen, Einwohnergemeinde Köniz,
+Einwohnergemeinde Kriechenwil, Einwohnergemeinde Landiswil,
 Einwohnergemeinde
-Ostermundigen,
-Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen,
-Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rüschegg,
+Laupen,
 Einwohnergemeinde
-Stettlen,
+Linden,
+Einwohnergemeinde Mattstetten, Einwohnergemeinde Meikirch,
+Einwohnergemeinde Mirchel, Einwohnergemeinde Moosseedorf,
+Einwohnergemeinde Mühleberg, Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde
+Münsingen, Einwohnergemeinde Muri bei Bern, Einwohnergemeinde
+Neuenegg, Einwohnergemeinde Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Oberbalm, Einwohnergemeinde
+Oberdiessbach,
+Einwohnergemeinde
+Oberhünigen,
+Einwohnergemeinde Oberthal, Einwohnergemeinde Oppligen,
+Einwohnergemeinde Ostermundigen, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rüschegg, Einwohnergemeinde Stettlen,
 Einwohnergemeinde
 Thurnen,
-Einwohnergemeinde Toffen, Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde Schwarzenburg, Einwohnergemeinde Wald (BE), Einwohnergemeinde Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Wohlen bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil
+Einwohnergemeinde
+Toffen,
+Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde Schwarzenburg, Einwohnergemeinde
+Wald (BE), Einwohnergemeinde Walkringen, Einwohnergemeinde
+Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Wohlen bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil (BE).
 
 31
-5.
 
 152.01
-(BE).
+
+5.
+
 Deutschsprachige Verwaltungsregion Oberland:
 a) * Verwaltungskreis
 Thun:
@@ -2869,6 +2869,7 @@ Inkrafttreten
 08.06.2021
 08.06.2021
 08.06.2021
+20.10.2021
 
 01.03.2021
 01.03.2021
@@ -2876,6 +2877,11 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
+
+20.10.2021
+
+01.01.2022
 
 Element
 Art. A1-1 Abs. 1,
@@ -2904,6 +2910,10 @@ Art. 5 Abs. 2
 Art. 5 Abs. 4
 Art. 15 Abs. 1
 Art. 15 Abs. 3
+Art. A1-1 Abs. 1,
+13., a)
+Art. A2-1 Abs. 1,
+4., a)
 
 Änderung
 geändert
@@ -2953,6 +2963,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 
 21-103
 21-103
@@ -2960,6 +2971,11 @@ geändert
 21-103
 21-103
 21-103
+21-088
+
+geändert
+
+21-088
 
 152.01
 
@@ -3676,6 +3692,8 @@ Art. A1-1 Abs. 1,
 Art. A1-1 Abs. 1,
 13., a)
 Art. A1-1 Abs. 1,
+13., a)
+Art. A1-1 Abs. 1,
 14., a)
 Art. A1-1 Abs. 1,
 14., a)
@@ -3699,8 +3717,6 @@ Art. A1-1 Abs. 1,
 21., a)
 Art. A1-1 Abs. 1,
 21., a)
-Art. A1-1 Abs. 1,
-22., a)
 Art. A1-1 Abs. 1,
 22., a)
 Art. A1-1 Abs. 1,
@@ -3762,6 +3778,14 @@ geändert
 geändert
 
 18-100
+
+20.10.2021
+
+01.01.2022
+
+geändert
+
+21-088
 
 19.02.1997
 
@@ -3891,16 +3915,10 @@ geändert
 
 12-7
 
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
 152.01
 Element
+Art. A1-1 Abs. 1,
+22., a)
 Art. A1-1 Abs. 1,
 22., a)
 Art. A1-1 Abs. 1,
@@ -3946,20 +3964,26 @@ Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
 3., a)
-Art. A2-1 Abs. 1,
-3., a)
 
 44
 Beschluss
-22.11.2017
+06.11.2013
 
 Inkrafttreten
-01.01.2018
+01.01.2014
 
 Änderung
 geändert
 
 BAG-Fundstelle
+13-97
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
 17-062
 
 06.11.2019
@@ -4134,14 +4158,6 @@ geändert
 
 08-59
 
-05.08.2008
-
-01.01.2009
-
-geändert
-
-08-105
-
 45
 Element
 Art. A2-1 Abs. 1,
@@ -4157,7 +4173,7 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
-3., b)
+3., a)
 Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
@@ -4173,7 +4189,7 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
-4., a)
+3., b)
 Art. A2-1 Abs. 1,
 4., a)
 Art. A2-1 Abs. 1,
@@ -4193,15 +4209,23 @@ Art. A2-1 Abs. 1,
 
 152.01
 Beschluss
-13.10.2009
+05.08.2008
 
 Inkrafttreten
-01.01.2010
+01.01.2009
 
 Änderung
 geändert
 
 BAG-Fundstelle
+08-105
+
+13.10.2009
+
+01.01.2010
+
+geändert
+
 09-107
 
 27.04.2010
@@ -4372,16 +4396,12 @@ geändert
 
 13-100
 
-16.11.2016
-
-01.01.2017
-
-geändert
-
-16-081
-
 152.01
 Element
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
 Art. A2-1 Abs. 1,
 4., a)
 Art. A2-1 Abs. 1,
@@ -4407,15 +4427,23 @@ Art. A2-1 Abs. 1,
 
 46
 Beschluss
-22.11.2017
+16.11.2016
 
 Inkrafttreten
-01.01.2018
+01.01.2017
 
 Änderung
 geändert
 
 BAG-Fundstelle
+16-081
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
 17-062
 
 28.11.2018
@@ -4441,6 +4469,14 @@ geändert
 geändert
 
 20-140
+
+20.10.2021
+
+01.01.2022
+
+geändert
+
+21-088
 
 05.08.2008
 
