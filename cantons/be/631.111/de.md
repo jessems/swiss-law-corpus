@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206387/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Finanz- und Lastenausgleich (FILAV)
-vom 22.08.2001 (Stand 01.05.2021)
+vom 22.08.2001 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Gesetzes vom 27. November 2000 über den Finanzund Lastenausgleich (FILAG1)),
@@ -42,9 +42,9 @@ Kapitalsteuer für Holding- und Domizilgesellschaften,
 d
 Quellensteuer auf dem Einkommen von bestimmten natürlichen und juristischen Personen.
 2
-Die Finanzverwaltung legt gestützt auf die Angaben der Steuerverwaltung und
-nach Anhörung der Gemeinden jährlich die für den Vollzug massgebenden ordentlichen Gemeindesteuern fest. Die Finanzverwaltung kann auf begründetes
-Gesuch der Gemeinde hin den massgebenden ordentlichen Gemeindesteuerertrag korrigieren.
+Die Finanzverwaltung legt gestützt auf die Angaben der Steuerverwaltung
+und nach Anhörung der Gemeinden jährlich die für den Vollzug massgebenden
+ordentlichen Gemeindesteuern fest. Die Finanzverwaltung kann auf begründetes Gesuch der Gemeinde hin den massgebenden ordentlichen Gemeindesteuerertrag korrigieren.
 3
 
 Wertberichtigungen und Rückstellungen werden nicht berücksichtigt, ausgenommen Rückstellungen für Ansprüche anderer Gemeinden aus Steuerteilungen.
@@ -119,12 +119,10 @@ Art. 9
 Festlegung
 1
 Der Regierungsrat legt jährlich bis Ende September fest:
-a*
-b*
-
-den für den Vollzug des Finanzausgleichs nach Abzug der pauschalen Abgeltung massgebenden Anteil der erfassten Zentrumslasten der Gemeinden mit Zentrumsfunktionen und
-den Zuschuss an die Gemeinden Bern, Biel und Thun zur teilweisen Abgeltung der Zentrumslasten.
-
+a * den für den Vollzug des Finanzausgleichs nach Abzug der pauschalen
+Abgeltung massgebenden Anteil der erfassten Zentrumslasten der
+Gemeinden mit Zentrumsfunktionen und
+b * den Zuschuss an die Gemeinden Bern, Biel und Thun zur teilweisen Abgeltung der Zentrumslasten.
 Art. 10
 Berichterstattung
 1
@@ -238,9 +236,7 @@ die für die Ermittlung der Gemeindeanteile erforderlichen Berechnungsgrundlagen
 
 Die Gemeindeanteile werden berechnet *
 
-a*
-
-durch das Amt für zentrale Dienste der Bildungs- und Kulturdirektion für
+a * durch das Amt für zentrale Dienste der Bildungs- und Kulturdirektion für
 den Lastenausgleich Lehrergehälter,
 b * durch das Amt für Integration und Soziales für den Lastenausgleich Sozialhilfe,
 c * durch das Amt für öffentlichen Verkehr und Verkehrskoordination für den
@@ -254,7 +250,8 @@ Verfügende Behörde
 1
 Das Amt für öffentlichen Verkehr und Verkehrskoordination verfügt die
 Gemeindeanteile für den Lastenausgleich öffentlicher Verkehr bis spätestens
-Ende August des Folgejahres. Die Verrechnung der Differenz zwischen den geleisteten Akontozahlungen und dem effektiv geschuldeten Betrag gemäss
+Ende August des Folgejahres. Die Verrechnung der Differenz zwischen den
+geleisteten Akontozahlungen und dem effektiv geschuldeten Betrag gemäss
 Schlussabrechnung erfolgt mit der zweiten Akontozahlung des Folgejahres. *
 2
 
@@ -263,8 +260,7 @@ Gemeindeanteile für den Lastenausgleich Lehrergehälter bis spätestens Ende
 Oktober des Jahres, in dem das abzurechnende Schuljahr zu Ende geht. 1) *
 3
 
-Das Amt für Sozialversicherungen verfügt die Gemeindeanteile für die Lastenausgleiche Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige
-bis spätestens Ende Mai des Folgejahres. *
+Das Amt für Sozialversicherungen verfügt die Gemeindeanteile für die Lastenausgleiche Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige bis spätestens Ende Mai des Folgejahres. *
 1)
 
 In Kraft am 1.8.2012
@@ -293,16 +289,19 @@ der Schülerzahlen auf die Gemeinden verteilt. Kinder, die eine Privatschule bes
 2
 
 Die Verteilung erfolgt für alle Schulstufen gesondert nach den Aufwendungen
-für den Regelunterricht und nach den Aufwendungen für die besonderen Massnahmen.
+für den Regelschulunterricht und nach den Aufwendungen für die einfachen
+sonderpädagogischen und unterstützenden Massnahmen. *
 3
 
-50 Prozent der Aufwendungen für den Regelunterricht werden nach der mit
-dem Schullastenindex gewichteten Schülerzahl, die übrigen Aufwendungen
-nach der ungewichteten Schülerzahl verteilt.
+50 Prozent der Aufwendungen für den Regelschulunterricht werden nach der
+mit dem Schullastenindex gewichteten Schülerzahl, die übrigen Aufwendungen
+nach der ungewichteten Schülerzahl verteilt. *
 4
 
-75 Prozent der Aufwendungen für die besonderen Massnahmen werden nach
-der mit dem Schulsozialindex gewichteten Schülerzahl, die übrigen Aufwendungen nach der ungewichteten Schülerzahl verteilt.
+75 Prozent der Aufwendungen für die einfachen sonderpädagogischen und
+unterstützenden Massnahmen werden nach der mit dem Schulsozialindex
+gewichteten Schülerzahl, die übrigen Aufwendungen nach der ungewichteten
+Schülerzahl verteilt. *
 5
 
 Die Berechnung erfolgt gemäss der im Anhang wiedergegebenen Formel D.
@@ -323,19 +322,14 @@ die Anzahl Schülerinnen und Schüler pro Fläche.
 
 Die Berechnung erfolgt gemäss der im Anhang wiedergegebenen Formel E.
 
-Art. 17c * 3. Schulsozialindex
-1
-Der Schulsozialindex entspricht demjenigen nach Anhang 3 der Verordnung
-vom 19. September 2007 über die besonderen Massnahmen im Kindergarten
-und in der Volksschule (BMV1)).
-1)
-
-BSG 432.271.1
-
 7
 
 631.111
 
+Art. 17c * 3. Schulsozialindex
+1
+Der Schulsozialindex entspricht demjenigen nach Anhang 3 der Verordnung
+vom 19. September 2007 über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot (VMR)1). *
 Art. 17d * Ausnahmeregelung
 1
 Betragen die Aufwendungen einer Gemeinde gemäss Artikel 24 Absatz 6 FILAG unter Einschluss der Gehaltskostenanteile gemäss Artikel 24b und 24e FILAG mehr als 400 Franken pro Einwohner, kann die Bildungs- und Kulturdirektion den Kantonsanteil erhöhen. *
@@ -369,17 +363,24 @@ erfolgt durch das Amt für zentrale Dienste der Bildungs- und Kulturdirektion. *
 Für die sich im laufenden Jahr aus der Abrechnung des Lastenausgleichs
 Fürsorge voraussichtlich ergebenden Guthaben der Gemeinden bzw. Forderungen des Kantons sind bis Ende Juni Akontozahlungen zu leisten. Diese betragen maximal zwei Drittel des letzten Guthabens bzw. der letzten Forderung.
 Die Ermittlung des Guthabens bzw. der Forderung erfolgt durch das Amt für Integration und Soziales. *
-3
 
-Vom voraussichtlichen Gemeindeanteil beim Lastenausgleich öffentlicher Verkehr leisten die Gemeinden per Ende Februar und per Ende August des laufenden Jahres eine Akontozahlung im Umfang von je 50 Prozent. Die Rechnungsstellung erfolgt durch das Amt für öffentlichen Verkehr und Verkehrskoordination. *
-4
+1)
 
-Die Finanzverwaltung teilt den Gemeinden jeweils die für die Berechnung des
-voraussichtlichen Gemeindeanteils des Folgejahres notwendigen Angaben mit.
+BSG 432.271.1
 
 631.111
 
 8
+
+3
+
+Vom voraussichtlichen Gemeindeanteil beim Lastenausgleich öffentlicher
+Verkehr leisten die Gemeinden per Ende Februar und per Ende August des
+laufenden Jahres eine Akontozahlung im Umfang von je 50 Prozent. Die Rechnungsstellung erfolgt durch das Amt für öffentlichen Verkehr und Verkehrskoordination. *
+4
+
+Die Finanzverwaltung teilt den Gemeinden jeweils die für die Berechnung des
+voraussichtlichen Gemeindeanteils des Folgejahres notwendigen Angaben mit.
 
 5 Verweigerung von Zuschüssen
 Art. 19
@@ -412,24 +413,21 @@ Art. 21–23 *
 
 …
 
+9
+
+631.111
+
 6 Verschiedene Bestimmungen
 Art. 24
 Ausgleich bei Zusammenlegung von Gemeinden
 1
 Gemeinden, die durch eine Zusammenlegung bei der Mindestausstattung
 oder bei den Massnahmen für besonders belastete Gemeinden finanzielle Einbussen erleiden, kann die Differenz während einer Übergangszeit ausgeglichen werden. *
-
-9
-
-631.111
-
 2
 
 Der Regierungsrat legt auf Antrag der Direktion für Inneres und Justiz und der
 Finanzdirektion fest: *
-a*
-
-den Ausgleich von finanziellen Einbussen infolge einer Zusammenlegung
+a * den Ausgleich von finanziellen Einbussen infolge einer Zusammenlegung
 bei der Mindestausstattung und beim geografisch-topografischen Zuschuss,
 b
 die projektbezogenen Zuschüsse an zusammenlegungswillige Gemeinden.
@@ -463,14 +461,15 @@ Gemeindefinanzstatistik
 1
 Die Gemeinden liefern der Finanzverwaltung die Daten der Jahresrechnung
 (Laufende Rechnung, Investitionsrechnung, Bestandesrechnung) als elektronische Datei sowie eine Kopie der gedruckten Original-Gemeinderechnung jeweils laufend bis spätestens Ende Juni des darauffolgenden Jahres. *
-2
-
-Ergeben sich durch die Genehmigung der Jahresrechnung Änderungen gegenüber den abgelieferten Daten, sind diese der Finanzverwaltung durch die
-Gemeinden mitzuteilen.
 
 631.111
 
 10
+
+2
+
+Ergeben sich durch die Genehmigung der Jahresrechnung Änderungen gegenüber den abgelieferten Daten, sind diese der Finanzverwaltung durch die
+Gemeinden mitzuteilen.
 
 7 Übergangs- und Schlussbestimmungen
 Art. 27
@@ -483,7 +482,7 @@ auf.
 2
 
 Der Gemeinderat unterbreitet den Voranschlag und die Steueranlage den
-Stimmberechtigten zur Kenntnisnahme, falls er gemäss Artikel 44 Absatz 3 FILAG1) für die Festlegung zuständig ist. Er informiert die Stimmberechtigten im
+Stimmberechtigten zur Kenntnisnahme, falls er gemäss Artikel 44 Absatz 3 FI LAG1) für die Festlegung zuständig ist. Er informiert die Stimmberechtigten im
 Sinne von Absatz 1.
 Art. 28
 Sonderfallregelungen
@@ -506,23 +505,21 @@ Zentrumslasten gemäss Artikel 9 Absatz 1 Buchstabe b .
 3
 Der Wegfall der Investitionsbeiträge der Gemeinden an die Kantonsstrassen
 wird bei der Berechnung der Sonderfallregelungen nicht berücksichtigt. *
-Art. 29
-Jahressteuern infolge Übergang zur jährlichen Veranlagung
-1
-Jahressteuern gemäss Artikel 273 des Steuergesetzes vom 21. Mai 2000
-(StG)2), welche sich aus dem Übergang zur jährlichen Veranlagung ergeben,
-gelten als ordentliche Gemeindesteuern im Sinne von Artikel 2.
 
 1)
-2)
 
 BSG 631.1
-BSG 661.11
 
 11
 
 631.111
 
+Art. 29
+Jahressteuern infolge Übergang zur jährlichen Veranlagung
+1
+Jahressteuern gemäss Artikel 273 des Steuergesetzes vom 21. Mai 2000
+(StG)1), welche sich aus dem Übergang zur jährlichen Veranlagung ergeben,
+gelten als ordentliche Gemeindesteuern im Sinne von Artikel 2.
 Art. 30
 Ermittlung der Wohnbevölkerung für das Jahr 2001
 1
@@ -557,14 +554,16 @@ Die Artikel 5, 27 und 30 dieser Verordnung treten am 1. Oktober 2001, die übrig
 T1 Übergangsbestimmung der Änderung vom 26.10.2011 *
 Art. T1-1 *
 1
-Zur Umstellung der Abrechnungsperiode auf das Schuljahr erstellt das Amt für
-zentrale Dienste der Erziehungsdirektion für den Lastenausgleich Lehrergehälter eine zusätzliche Abrechnung per 31. Juli 2012.
+Zur Umstellung der Abrechnungsperiode auf das Schuljahr erstellt das Amt
+für zentrale Dienste der Erziehungsdirektion für den Lastenausgleich Lehrergehälter eine zusätzliche Abrechnung per 31. Juli 2012.
 
+1)
 2)
 3)
 4)
 5)
 
+BSG 661.11
 BSG 704.111
 BSG 751.111.1
 BSG 762.415
@@ -1096,6 +1095,10 @@ Beschluss
 10.03.2021
 10.03.2021
 10.03.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
 
 631.111
 Inkrafttreten
@@ -1118,6 +1121,10 @@ Inkrafttreten
 01.05.2021
 01.05.2021
 01.05.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. T3-1
@@ -1139,6 +1146,10 @@ Art. 17d Abs. 1
 Art. 18 Abs. 1
 Art. 18 Abs. 2
 Art. 24 Abs. 2
+Art. 17a Abs. 2
+Art. 17a Abs. 3
+Art. 17a Abs. 4
+Art. 17c Abs. 1
 
 Änderung
 eingefügt
@@ -1149,6 +1160,10 @@ geändert
 eingefügt
 aufgehoben
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1181,6 +1196,10 @@ BAG-Fundstelle
 21-026
 21-026
 21-026
+21-114
+21-114
+21-114
+21-114
 
 631.111
 
@@ -1432,9 +1451,13 @@ Art. 17 Abs. 4
 Art. 17 Abs. 5
 Titel 4.2
 Art. 17a
+Art. 17a Abs. 2
+Art. 17a Abs. 3
+Art. 17a Abs. 4
 Art. 17b
 Art. 17b Abs. 2
 Art. 17c
+Art. 17c Abs. 1
 Art. 17d
 Art. 17d Abs. 1
 Art. 18 Abs. 1
@@ -1450,10 +1473,6 @@ Art. 19 Abs. 1, c
 Art. 19 Abs. 1, d
 Art. 19 Abs. 2
 Art. 19 Abs. 3
-Art. 19 Abs. 4
-Art. 20
-Art. 20 Abs. 1
-Art. 20 Abs. 2
 
 631.111
 Beschluss
@@ -1480,9 +1499,13 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
+10.11.2021
+10.11.2021
+10.11.2021
 26.10.2011
 24.10.2018
 26.10.2011
+10.11.2021
 26.10.2011
 10.03.2021
 27.11.2002
@@ -1490,10 +1513,6 @@ Beschluss
 10.03.2021
 10.03.2021
 29.10.2014
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1527,9 +1546,13 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.08.2012
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2012
 01.01.2019
 01.08.2012
+01.01.2022
 01.08.2012
 01.05.2021
 01.01.2003
@@ -1537,10 +1560,6 @@ Inkrafttreten
 01.05.2021
 01.05.2021
 01.01.2015
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1574,9 +1593,13 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1592,10 +1615,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
 14-100
@@ -1621,9 +1640,13 @@ BAG-Fundstelle
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
+21-114
+21-114
+21-114
 11-123 | 12-12
 18-071
 11-123 | 12-12
+21-114
 11-123 | 12-12
 21-026
 03-5
@@ -1639,13 +1662,13 @@ BAG-Fundstelle
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
 
 631.111
 Element
+Art. 19 Abs. 4
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 Art. 21
 Art. 22
 Art. 23
@@ -1672,6 +1695,10 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
 10.03.2021
 26.10.2011
 26.10.2011
@@ -1693,6 +1720,10 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.05.2021
 01.01.2012
 01.01.2012
@@ -1710,6 +1741,10 @@ Inkrafttreten
 01.01.2019
 
 Änderung
+eingefügt
+Titel geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1731,6 +1766,10 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12

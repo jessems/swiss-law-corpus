@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206387/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la péréquation financière et la compensation des charges (OPFC)
-du 22.08.2001 (état au 01.05.2021)
+du 22.08.2001 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi du 27 novembre 2000 sur la péréquation financière et la
@@ -126,14 +126,10 @@ Art. 9
 Fixation
 1
 Le Conseil-exécutif fixe chaque année, au plus tard à la fin du mois de septembre
-a*
-b*
-
-la part des charges de centre urbain enregistrées des communes remplissant des fonctions de centre urbain, qui est déterminante pour l’exécution
+a * la part des charges de centre urbain enregistrées des communes remplissant des fonctions de centre urbain, qui est déterminante pour l’exécution
 de la péréquation financière, après déduction de l’indemnité forfaitaire, et
-la prestation complémentaire versée aux communes de Berne, Bienne et
+b * la prestation complémentaire versée aux communes de Berne, Bienne et
 Thoune à titre d’indemnisation partielle des charges de centre urbain.
-
 Art. 10
 Rapport
 1
@@ -178,9 +174,10 @@ des routes par habitant représente plus de 80 pour cent de la médiane de
 toutes les communes. *
 2
 
-La valeur déterminante est la longueur des routes de 10 mètres de largeur, de
-6 mètres de largeur, de 4 mètres de largeur et de 3 mètres de largeur, selon la
-classification de l'Office fédéral de la topographie, à l'exception des routes nationales et cantonales. *
+La valeur déterminante est la longueur des routes de 10 mètres de largeur,
+de 6 mètres de largeur, de 4 mètres de largeur et de 3 mètres de largeur, selon
+la classification de l'Office fédéral de la topographie, à l'exception des routes
+nationales et cantonales. *
 3
 
 La prestation complémentaire est calculée selon la formule B présentée en
@@ -205,13 +202,9 @@ Fixation des prestations complémentaires
 1
 Les facteurs déterminants pour l’octroi d’une prestation complémentaire sont
 les suivants: *
-a*
-b*
-c*
-
-proportion de personnes au chômage dans la population résidante,
-proportion de personnes étrangères dans la population résidante,
-proportion de bénéficiaires de prestations complémentaires dans la population résidante,
+a * proportion de personnes au chômage dans la population résidante,
+b * proportion de personnes étrangères dans la population résidante,
+c * proportion de bénéficiaires de prestations complémentaires dans la population résidante,
 d * proportion de réfugiés et réfugiées reconnus et de personnes admises à
 titre provisoire dans la population résidante.
 2
@@ -259,18 +252,13 @@ détermination des parts des communes. *
 
 Les parts des communes sont calculées *
 
-a*
-b*
-c*
-d*
-
-par l'Office des services centralisés de la Direction de l'instruction publique et de la culture pour la compensation des charges des traitements
+a * par l'Office des services centralisés de la Direction de l'instruction publique et de la culture pour la compensation des charges des traitements
 du corps enseignant,
-par l'Office de l'intégration et de l'action sociale pour la compensation des
+b * par l'Office de l'intégration et de l'action sociale pour la compensation des
 charges de l'aide sociale,
-par l’Office des transports publics et de la coordination des transports
+c * par l’Office des transports publics et de la coordination des transports
 pour la compensation des charges des transports publics,
-par l’Administration des finances pour les compensations de charges liées
+d * par l’Administration des finances pour les compensations de charges liées
 à la nouvelle répartition des tâches, aux prestations complémentaires et
 aux allocations familiales en faveur des personnes sans activité lucrative.
 
@@ -323,7 +311,7 @@ en fonction du nombre d’élèves. Les enfants fréquentant un établissement p
 2
 
 La répartition s’effectue pour chaque degré scolaire en distinguant les coûts
-de l’enseignement régulier et les coûts des mesures pédagogiques particulières.
+de l’enseignement ordinaire et les coûts des mesures de pédagogie spécialisée ordinaires et des mesures de soutien. *
 1)
 
 En vigueur dès le 1.8.2012
@@ -334,13 +322,14 @@ En vigueur dès le 1.8.2012
 
 3
 
-50 pour cent des coûts afférents à l’enseignement régulier sont répartis en
+50 pour cent des coûts afférents à l’enseignement ordinaire sont répartis en
 fonction du nombre d’élèves pondéré selon l’indice géo-démographique et le
-solde en fonction du nombre d’élèves non pondéré.
+solde en fonction du nombre d’élèves non pondéré. *
 4
 
-75 pour cent des coûts afférents aux mesures pédagogiques particulières
-sont répartis en fonction du nombre d’élèves pondéré selon l’indice social scolaire et le solde en fonction du nombre d’élèves non pondéré.
+75 pour cent des coûts afférents aux mesures de pédagogie spécialisée ordinaires et aux mesures de soutien sont répartis en fonction du nombre d’élèves
+pondéré selon l’indice social scolaire et le solde en fonction du nombre
+d’élèves non pondéré. *
 5
 
 Le calcul est réalisé selon la formule D présentée en annexe.
@@ -364,8 +353,7 @@ Le calcul est réalisé selon la formule E présentée en annexe.
 Art. 17c * c Indice social scolaire
 1
 L’indice social scolaire correspond à celui défini à l’annexe 3 de l’ordonnance
-du 19 septembre 2007 régissant les mesures pédagogiques particulières à
-l’école enfantine et à l’école obligatoire (OMPP)1).
+du 19 septembre 2007 régissant les mesures de pédagogie spécialisée ordinaires et les mesures de soutien relevant de l’offre ordinaire de l’école obligatoire (OMO)1). *
 Art. 17d * d Réglementation dérogatoire
 1
 Si les coûts imputables à une commune au sens de l’article 24, alinéa 6 LPFC
@@ -376,22 +364,22 @@ publique et de la culture peut augmenter la participation cantonale. *
 L’augmentation de la participation cantonale peut être autorisée, en particulier, si
 a
 b
-c
 
 1)
 
 la commune gère sa propre école du fait de sa situation au sein de la région linguistique;
 la commune présente une longueur des routes par habitant au sens de
 l’article 13 et une superficie par habitant au sens de l’article 12 supérieures à celles de 85 pour cent des communes du canton, ou si
-la proportion des élèves rapportée à la population de la commune est supérieure à celle de 85 pour cent des communes du canton.
 RSB 432.271.1
 
 631.111
 
 8
 
-3
+c
 
+la proportion des élèves rapportée à la population de la commune est supérieure à celle de 85 pour cent des communes du canton.
+3
 L’augmentation de la participation cantonale représente au plus 70 pour cent
 des coûts qui dépassent la valeur fixée à l’alinéa 1.
 Art. 18
@@ -429,15 +417,15 @@ c * dette brute par rapport aux revenus, et
 d * fortune nette ou découvert du bilan par habitant.
 2
 Les indicateurs sont standardisés, puis agrégés en une moyenne des indicateurs. *
-3
-
-La dotation minimale est réduite de manière linéaire dès lors que la moyenne
-des indicateurs se situe entre -1,60 et -3,00. *
 
 9
 
 631.111
 
+3
+
+La dotation minimale est réduite de manière linéaire dès lors que la moyenne
+des indicateurs se situe entre -1,60 et -3,00. *
 4
 
 Le calcul des indicateurs, de la moyenne des indicateurs et du facteur de ré duction est réalisé selon la formule F présentée en annexe. *
@@ -466,9 +454,7 @@ de la différence pendant une période transitoire. *
 
 Le Conseil-exécutif fixe, sur proposition de la Direction de l’intérieur et de la
 justice et de la Direction des finances *
-a*
-
-la compensation des pertes financières résultant d’une fusion sur la dotation minimale et sur la prestation complémentaire géo-topographique;
+a * la compensation des pertes financières résultant d’une fusion sur la dotation minimale et sur la prestation complémentaire géo-topographique;
 b
 les prestations complémentaires versées aux communes désireuses de
 fusionner pour la réalisation de leur projet.
@@ -613,8 +599,7 @@ octobre 2001, les autres articles le 1er janvier 2002.
 T1 Disposition transitoire de la modification du 26.10.2011 *
 Art. T1-1 *
 1
-L'Office des services centralisés de la Direction de l'instruction publique établit
-un décompte supplémentaire au 31 juillet 2012 pour la compensation des
+L'Office des services centralisés de la Direction de l'instruction publique établit un décompte supplémentaire au 31 juillet 2012 pour la compensation des
 charges des traitements du corps enseignant, en vue du passage au décompte
 sur l'année scolaire.
 
@@ -1144,6 +1129,10 @@ Décision
 10.03.2021
 10.03.2021
 10.03.2021
+10.11.2021
+10.11.2021
+10.11.2021
+10.11.2021
 
 16
 Entrée en vigueur
@@ -1168,6 +1157,10 @@ Entrée en vigueur
 01.05.2021
 01.05.2021
 01.05.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -1196,6 +1189,10 @@ Art. 17d al. 1
 Art. 18 al. 1
 Art. 18 al. 2
 Art. 24 al. 2
+Art. 17a al. 2
+Art. 17a al. 3
+Art. 17a al. 4
+Art. 17c al. 1
 
 modifié
 introduit
@@ -1207,6 +1204,10 @@ modifié
 introduit
 abrogé
 Contenu modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1240,6 +1241,10 @@ modifié
 21-026
 21-026
 21-026
+21-114
+21-114
+21-114
+21-114
 
 17
 
@@ -1497,9 +1502,13 @@ Art. 17 al. 4
 Art. 17 al. 5
 Titre 4.2
 Art. 17a
+Art. 17a al. 2
+Art. 17a al. 3
+Art. 17a al. 4
 Art. 17b
 Art. 17b al. 2
 Art. 17c
+Art. 17c al. 1
 Art. 17d
 Art. 17d al. 1
 Art. 18 al. 1
@@ -1513,10 +1522,6 @@ Art. 19 al. 1, a
 Art. 19 al. 1, b
 Art. 19 al. 1, c
 Art. 19 al. 1, d
-Art. 19 al. 2
-Art. 19 al. 3
-Art. 19 al. 4
-Art. 20
 
 26.10.2011
 29.10.2014
@@ -1542,9 +1547,13 @@ Art. 20
 26.10.2011
 26.10.2011
 26.10.2011
+10.11.2021
+10.11.2021
+10.11.2021
 26.10.2011
 24.10.2018
 26.10.2011
+10.11.2021
 26.10.2011
 10.03.2021
 27.11.2002
@@ -1552,10 +1561,6 @@ Art. 20
 10.03.2021
 10.03.2021
 29.10.2014
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1588,9 +1593,13 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.08.2012
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2012
 01.01.2019
 01.08.2012
+01.01.2022
 01.08.2012
 01.05.2021
 01.01.2003
@@ -1598,10 +1607,6 @@ Entrée en vigueur
 01.05.2021
 01.05.2021
 01.01.2015
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1637,9 +1642,13 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
 introduit
 abrogé
 introduit
+modifié
 introduit
 modifié
 modifié
@@ -1653,10 +1662,6 @@ modifié
 modifié
 modifié
 introduit
-introduit
-introduit
-introduit
-titre modifié
 
 11-129
 14-100
@@ -1682,9 +1687,13 @@ titre modifié
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
+21-114
+21-114
+21-114
 11-123 | 12-12
 18-071
 11-123 | 12-12
+21-114
 11-123 | 12-12
 21-026
 03-5
@@ -1692,10 +1701,6 @@ titre modifié
 21-026
 21-026
 14-100
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1711,6 +1716,10 @@ Elément
 
 Décision
 
+Art. 19 al. 2
+Art. 19 al. 3
+Art. 19 al. 4
+Art. 20
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 21
@@ -1739,6 +1748,10 @@ Annexe 1
 26.10.2011
 26.10.2011
 26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
 10.03.2021
 26.10.2011
 26.10.2011
@@ -1756,6 +1769,10 @@ Annexe 1
 24.10.2018
 
 Entrée en vigueur
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1782,6 +1799,10 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+titre modifié
 modifié
 modifié
 abrogé
@@ -1804,6 +1825,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
