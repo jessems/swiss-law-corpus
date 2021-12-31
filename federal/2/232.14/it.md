@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Legge federale del 25 giugno 1954 sui brevetti d'invenzione (Legge sui brevetti, LBI)"
 short: "LBI"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20190401/it/xml/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20190401-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20220101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale <br>sui brevetti d’invenzione
 
-(Legge sui brevetti, LBI)**[^1]**
+(Legge sui brevetti, LBI)[^1]
 
-del 25 giugno 1954 (Stato 1° aprile 2019)
+del 25 giugno 1954 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1181,41 +1181,41 @@ Alle infrazioni commesse in un’azienda da un subordinato, da un mandatario o d
 
 <sup>3</sup> …[^190]
 
-## Capo 4:[^191] Intervento dell’Amministrazione delle dogane
+## Capo 4:[^191] Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^192]
 
 ### A. Denuncia di merci sospette
 
 ###### Art. 86a
 
-<sup>1</sup> L’Amministrazione delle dogane è autorizzata ad avvisare il titolare del brevetto qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci che violano un brevetto valido in Svizzera.[^192]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare del brevetto qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci che violano un brevetto valido in Svizzera.[^193]
 
-<sup>2</sup> In tali casi, l’Amministrazione delle dogane è autorizzata a trattenere le merci per tre giorni feriali, affinché la persona legittimata possa presentare una domanda secondo l’articolo 86*b*capoverso 1.
+<sup>2</sup> In tali casi, l’UDSC è autorizzato a trattenere le merci per tre giorni feriali, affinché la persona legittimata possa presentare una domanda secondo l’articolo 86*b*capoverso 1.
 
 ### B. Domanda d’intervento
 
 ###### Art. 86b
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci che violano un brevetto valido in Svizzera, il titolare del brevetto o il titolare di una licenza legittimato ad agire può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo delle merci.[^193]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci che violano un brevetto valido in Svizzera, il titolare del brevetto o il titolare di una licenza legittimato ad agire può chiedere per scritto all’UDSC di negare lo svincolo delle merci.[^194]
 
-<sup>2</sup> Il richiedente deve fornire tutte le informazioni in suo possesso che siano necessarie all’Amministrazione delle dogane per decidere; tali informazioni comprendono anche una descrizione esatta della merce.
+<sup>2</sup> Il richiedente deve fornire tutte le informazioni in suo possesso che siano necessarie all’UDSC per decidere; tali informazioni comprendono anche una descrizione esatta della merce.
 
-<sup>3</sup> L’Amministrazione delle dogane decide definitivamente sulla domanda. Può riscuotere un emolumento per coprire le spese amministrative.
+<sup>3</sup> L’UDSC decide definitivamente sulla domanda. Può riscuotere un emolumento per coprire le spese amministrative.
 
 ### C. Ritenzione della merce
 
 ###### Art. 86c
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 86*b* capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero violi un brevetto valido in Svizzera, l’Amministrazione delle dogane lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario della merce.[^194]
+<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 86*b* capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero violi un brevetto valido in Svizzera, l’UDSC lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario della merce.[^195]
 
-<sup>2</sup> L’Amministrazione delle dogane trattiene la merce al massimo per dieci giorni feriali dal momento della comunicazione secondo il capoverso 1, per consentire al richiedente di chiedere provvedimenti cautelari.
+<sup>2</sup> L’UDSC trattiene la merce al massimo per dieci giorni feriali dal momento della comunicazione secondo il capoverso 1, per consentire al richiedente di chiedere provvedimenti cautelari.
 
-<sup>3</sup> In casi motivati, l’Amministrazione delle dogane può trattenere la merce per altri dieci giorni feriali al massimo.
+<sup>3</sup> In casi motivati, l’UDSC può trattenere la merce per altri dieci giorni feriali al massimo.
 
 ### D. Campioni
 
 ###### Art. 86d
 
-<sup>1</sup> Durante la ritenzione della merce, l’Amministrazione delle dogane è abilitata, su domanda, a consegnare o inviare, per esame, campioni della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
+<sup>1</sup> Durante la ritenzione della merce, l’UDSC è abilitato, su domanda, a consegnare o inviare, per esame, campioni della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
 
 <sup>2</sup> Le spese per il prelievo e l’invio dei campioni sono a carico del richiedente.
 
@@ -1225,11 +1225,11 @@ Alle infrazioni commesse in un’azienda da un subordinato, da un mandatario o d
 
 ###### Art. 86e
 
-<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 86*c* capoverso 1, l’Amministrazione delle dogane informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 86*d* capoverso 1.
+<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 86*c* capoverso 1, l’UDSC e informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 86*d* capoverso 1.
 
 <sup>2</sup> Il dichiarante, detentore o proprietario può chiedere di essere presente durante l’ispezione al fine di tutelare i propri segreti di fabbricazione o d’affari.
 
-<sup>3</sup> L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
+<sup>3</sup> L’UDSC può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
 
 ### F. Domanda <br>di distruzione della merce
 
@@ -1237,9 +1237,9 @@ Alle infrazioni commesse in un’azienda da un subordinato, da un mandatario o d
 
 ###### Art. 86f
 
-<sup>1</sup> Insieme con la domanda secondo l’articolo 86*b* capoverso 1, il richiedente può chiedere per scritto all’Amministrazione delle dogane di distruggere la merce.
+<sup>1</sup> Insieme con la domanda secondo l’articolo 86*b* capoverso 1, il richiedente può chiedere per scritto all’UDSC di distruggere la merce.
 
-<sup>2</sup> Se è presentata una domanda di distruzione della merce, l’Amministrazione delle dogane ne avvisa il dichiarante, detentore o proprietario della merce nella comunicazione di cui all’articolo 86*c* capoverso 1.
+<sup>2</sup> Se è presentata una domanda di distruzione della merce, l’UDSC avvisa il dichiarante, detentore o proprietario della merce nella comunicazione di cui all’articolo 86*c* capoverso 1.
 
 <sup>3</sup> La domanda di distruzione della merce non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 86*c* capoversi 2 e 3.
 
@@ -1255,7 +1255,7 @@ Alle infrazioni commesse in un’azienda da un subordinato, da un mandatario o d
 
 ###### Art. 86h
 
-Prima di distruggere la merce, l’Amministrazione delle dogane preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
+Prima di distruggere la merce, l’UDSC preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
 #### IV. Risarcimento
 
@@ -1277,105 +1277,105 @@ Prima di distruggere la merce, l’Amministrazione delle dogane preleva campioni
 
 ###### Art. 86k
 
-<sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’Amministrazione delle dogane può subordinare la ritenzione della merce a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’Amministrazione delle dogane può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
+<sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’UDSC può subordinare la ritenzione della merce a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’UDSC può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 
 <sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti presi si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione della merce e dal prelievo dei campioni.
 
 # Titolo quarto: …
 
-###### Art. 87 a 90[^195]
+###### Art. 87 a 90[^196]
 
-###### Art. 91 a 94[^196]
+###### Art. 91 a 94[^197]
 
-###### Art. 95[^197]
+###### Art. 95[^198]
 
-###### Art. 96 a 101[^198]
+###### Art. 96 a 101[^199]
 
-###### Art. 102 e 103[^199]
+###### Art. 102 e 103[^200]
 
-###### Art. 104 a 106[^200]
+###### Art. 104 a 106[^201]
 
-###### Art. 106a[^201]
+###### Art. 106a[^202]
 
-###### Art. 107 e 108[^202]
+###### Art. 107 e 108[^203]
 
-# Titolo quinto: Domande di brevetto europeo e del brevetto europeo[^203]
+# Titolo quinto: Domande di brevetto europeo e del brevetto europeo[^204]
 
-## Capo primo: Diritto applicabile[^204]
+## Capo primo: Diritto applicabile[^205]
 
 ### Campo<br>d’applicazione della legge; relazione con <br>la Convenzione sul brevetto europeo
 
-###### Art. 109[^205]
+###### Art. 109[^206]
 
 <sup>1</sup> Il presente titolo è applicabile alle domande di brevetto europeo ed ai brevetti europei che esplicano i loro effetti in Svizzera.
 
-<sup>2</sup> Le altre disposizioni della presente legge sono applicabili sempre che la Convenzione del 5 ottobre 1973[^206] sulla concessione di brevetti europei (Convenzione sul brevetto europeo) e il presente titolo non dispongano altrimenti.
+<sup>2</sup> Le altre disposizioni della presente legge sono applicabili sempre che la Convenzione del 5 ottobre 1973[^207] sulla concessione di brevetti europei (Convenzione sul brevetto europeo) e il presente titolo non dispongano altrimenti.
 
 <sup>3</sup> Il testo della Convenzione sul brevetto europeo che vincola la Svizzera prevale su quello della presente legge.
 
-## Capo 2: Effetti della domanda di brevetto europeo<br>e del brevetto europeo nonché modificazioni nell’esistenza del brevetto europeo [^207]
+## Capo 2: Effetti della domanda di brevetto europeo<br>e del brevetto europeo nonché modificazioni nell’esistenza del brevetto europeo [^208]
 
 ### A. Principio
 
-#### I.[^208] Effetti
+#### I.[^209] Effetti
 
-###### Art. 110[^209]
+###### Art. 110[^210]
 
 La domanda di brevetto europeo alla quale è stata riconosciuta una data di deposito e il brevetto europeo esplicano in Svizzera i medesimi effetti di una domanda di brevetto presentata in debita forma all’IPI e di un brevetto rilasciato da questo Istituto.
 
 #### II. Modificazioni nell’esistenza del brevetto
 
-###### Art. 110a[^210]
+###### Art. 110a[^211]
 
 Una modificazione nell’esistenza del brevetto europeo mediante una decisione passata in giudicato in una procedura davanti all’Ufficio europeo dei brevetti ha gli stessi effetti di una sentenza passata in giudicato in una procedura in Svizzera.
 
 ### B. Protezione provvisoria <br>conferita dalla domanda di brevetto europeo
 
-###### Art. 111[^211]
+###### Art. 111[^212]
 
 <sup>1</sup> La domanda di brevetto europeo pubblicata non conferisce al richiedente la protezione di cui all’articolo 64 della Convenzione sul brevetto europeo.
 
 <sup>2</sup> Tuttavia, il danneggiato può, mediante azione per risarcimento di danni, far valere il danno cagionato dal convenuto a partire dal momento in cui questi ha avuto conoscenza del contenuto della domanda di brevetto europeo, ma al più tardi dal giorno della pubblicazione della domanda da parte dell’Ufficio europeo dei brevetti.
 
-###### Art. 112 a 116[^212]
+###### Art. 112 a 116[^213]
 
-## Capo 3: Amministrazione del brevetto europeo[^213]
+## Capo 3: Amministrazione del brevetto europeo[^214]
 
 ### A. Registro svizzero dei brevetti europei
 
-###### Art. 117[^214]
+###### Art. 117[^215]
 
 Tosto che il rilascio del brevetto europeo è stato menzionato nel *Bol**lettino europeo dei brevetti*, l’IPI lo iscrive nel registro svizzero dei brevetti europei unitamente alle indicazioni riportate nel registro europeo dei brevetti.
 
 ### B. Pubblicazioni
 
-###### Art. 118[^215]
+###### Art. 118[^216]
 
 L’IPI pubblica le iscrizioni riportate nel registro svizzero dei brevetti europei.
 
-###### Art. 119[^216]
+###### Art. 119[^217]
 
-###### Art. 120[^217]
+###### Art. 120[^218]
 
-## Capo 4: Trasformazione della domanda di brevetto europeo[^218]
+## Capo 4: Trasformazione della domanda di brevetto europeo[^219]
 
 ### A. Motivi della <br>trasformazione
 
-###### Art. 121[^219]
+###### Art. 121[^220]
 
 <sup>1</sup>
 
 La domanda di brevetto europeo può essere trasformata in domanda di brevetto svizzero:
 
-- a.[^220] nel caso di cui all’articolo 135 capoverso 1 lettera a della Convenzione sul brevetto europeo;
+- a.[^221] nel caso di cui all’articolo 135 capoverso 1 lettera a della Convenzione sul brevetto europeo;
 - b. in caso di inosservanza del termine di cui all’articolo 14 capoverso 2 della Convenzione sul brevetto europeo, se la domanda iniziale è stata presentata in lingua italiana;
-- c.[^221] …
+- c.[^222] …
 
-<sup>2</sup> …[^222]
+<sup>2</sup> …[^223]
 
 ### B. Effetti <br>giuridici
 
-###### Art. 122[^223]
+###### Art. 122[^224]
 
 <sup>1</sup> Se la richiesta di trasformazione è presentata in debita forma e trasmessa in tempo utile all’IPI, la domanda di brevetto è considerata depositata alla data di deposito della domanda di brevetto europeo.
 
@@ -1385,25 +1385,25 @@ La domanda di brevetto europeo può essere trasformata in domanda di brevetto sv
 
 ### C. Traduzione
 
-###### Art. 123[^224]
+###### Art. 123[^225]
 
 Se la lingua nella quale è redatto il testo iniziale della domanda di brevetto europeo non è una lingua ufficiale svizzera, l’IPI assegna al richiedente un termine per presentarne una traduzione in una lingua ufficiale svizzera.
 
 ### D. Riserva a <br>favore della Convenzione <br>sul brevetto europeo
 
-###### Art. 124[^225]
+###### Art. 124[^226]
 
 <sup>1</sup> Per quanto concerne la domanda di brevetto derivata dalla trasformazione, sono applicabili, fatto salvo l’articolo 137 capoverso 1 della Convenzione sul brevetto europeo, le disposizioni in vigore per le domande di brevetto svizzero.
 
 <sup>2</sup> Le rivendicazioni di una domanda di brevetto derivata dalla trasformazione del brevetto europeo non possono essere redatte in modo da estendere il campo di protezione.
 
-## Capo 5: Disposizioni concernenti la protezione di diritto civile <br>e di diritto penale[^226]
+## Capo 5: Disposizioni concernenti la protezione di diritto civile <br>e di diritto penale[^227]
 
 ### A. Divieto di <br>cumulare <br>la protezione
 
 #### I. Preminenza del brevetto europeo
 
-###### Art. 125[^227]
+###### Art. 125[^228]
 
 <sup>1</sup>
 
@@ -1416,7 +1416,7 @@ Nella misura in cui, per la medesima invenzione, un brevetto svizzero e un breve
 
 #### II. Preminenza del brevetto derivato dalla trasformazione
 
-###### Art. 126[^228]
+###### Art. 126[^229]
 
 <sup>1</sup> Nella misura in cui, per la medesima invenzione, un brevetto derivato da una domanda di brevetto svizzero o internazionale (art. 131 e segg.) e un brevetto derivato da una domanda di brevetto europeo trasformata siano stati rilasciati al medesimo inventore o al suo avente causa con la medesima data di deposito o di priorità, il brevetto citato per primo non produce più effetti dalla data in cui è stato rilasciato il brevetto derivato dalla domanda di brevetto europeo trasformata.
 
@@ -1426,7 +1426,7 @@ Nella misura in cui, per la medesima invenzione, un brevetto svizzero e un breve
 
 #### I. Limitazione della rinuncia parziale
 
-###### Art. 127[^229]
+###### Art. 127[^230]
 
 La richiesta concernente una rinuncia parziale al brevetto europeo non è ricevibile fintanto che un’opposizione a questo brevetto possa essere proposta all’Ufficio europeo dei brevetti o questo non abbia ancora statuito definitivamente sull’opposizione.
 
@@ -1434,7 +1434,7 @@ La richiesta concernente una rinuncia parziale al brevetto europeo non è ricevi
 
 ##### a. Procedura civile
 
-###### Art. 128[^230]
+###### Art. 128[^231]
 
 - [tab] Il giudice può sospendere la procedura, segnatamente la sentenza, se:
 - a. l’Ufficio europeo dei brevetti non ha ancora statuito definitivamente sulla limitazione o sulla revoca del brevetto europeo;
@@ -1443,57 +1443,57 @@ La richiesta concernente una rinuncia parziale al brevetto europeo non è ricevi
 
 ##### b. Procedura penale
 
-###### Art. 129[^231]
+###### Art. 129[^232]
 
 <sup>1</sup> Se, nel caso di cui all’articolo 86, l’incolpato solleva l’eccezione della nullità del brevetto europeo, il giudice, nella misura in cui contro questo brevetto possa ancora essere proposta opposizione all’Ufficio europeo dei brevetti oppure sia ancora possibile un intervento nella procedura di opposizione, può assegnare un congruo termine per proporre opposizione o per intervenire nella procedura d’opposizione.
 
 <sup>2</sup> L’articolo 86 capoverso 2 è applicabile per analogia.
 
-## Capo 6: Rogatorie dell’Ufficio europeo dei brevetti[^232]
+## Capo 6: Rogatorie dell’Ufficio europeo dei brevetti[^233]
 
 ### Ufficio di trasmissione
 
-###### Art. 130[^233]
+###### Art. 130[^234]
 
 L’IPI riceve le rogatorie dell’Ufficio europeo dei brevetti e le trasmette all’autorità competente.
 
-# Titolo sesto: Domande internazionali di brevetto[^234]
+# Titolo sesto: Domande internazionali di brevetto[^235]
 
-## Capo primo: Diritto applicabile[^235]
+## Capo primo: Diritto applicabile[^236]
 
 ### Campo <br>d’applicazione della legge; rapporti con il Trattato di cooperazione
 
-###### Art. 131[^236]
+###### Art. 131[^237]
 
-<sup>1</sup> Il presente titolo si applica alle domande internazionali di brevetto ai sensi del Trattato del 19 giugno 1970[^237] di cooperazione in materia di brevetti (Trattato di cooperazione), per le quali l’IPI funge da ufficio ricevente, ufficio designato o ufficio eletto.[^238]
+<sup>1</sup> Il presente titolo si applica alle domande internazionali di brevetto ai sensi del Trattato del 19 giugno 1970[^238] di cooperazione in materia di brevetti (Trattato di cooperazione), per le quali l’IPI funge da ufficio ricevente, ufficio designato o ufficio eletto.[^239]
 
 <sup>2</sup> Le altre disposizioni della presente legge sono applicabili sempre che il Trattato di cooperazione e il presente titolo non dispongano altrimenti.
 
 <sup>3</sup> Il testo del Trattato di cooperazione che vincola la Svizzera prevale su quello della presente legge.
 
-## Capo 2: Domande depositate in Svizzera[^239]
+## Capo 2: Domande depositate in Svizzera[^240]
 
 ### A. Ufficio <br>ricevente
 
-###### Art. 132[^240]
+###### Art. 132[^241]
 
 L’IPI funge da ufficio ricevente ai sensi dell’articolo 2 del Trattato di cooperazione per le domande internazionali provenienti da attinenti svizzeri o da persone che hanno la loro sede sociale o il loro domicilio in Svizzera.
 
 ### B. Procedura
 
-###### Art. 133[^241]
+###### Art. 133[^242]
 
-<sup>1</sup> Il Trattato di cooperazione e, a titolo complementare, la presente legge sono applicabili alla procedura dinanzi all’IPI, che funge da ufficio ricevente.[^242]
+<sup>1</sup> Il Trattato di cooperazione e, a titolo complementare, la presente legge sono applicabili alla procedura dinanzi all’IPI, che funge da ufficio ricevente.[^243]
 
 <sup>2</sup> Per la domanda internazionale si deve pagare, oltre alle tasse prescritte dal Trattato di cooperazione, una tassa di trasmissione riscossa dall’IPI.
 
 <sup>3</sup> L’articolo 13 non è applicabile.
 
-## Capo 3: Domande che designano la Svizzera; ufficio eletto[^243]
+## Capo 3: Domande che designano la Svizzera; ufficio eletto[^244]
 
 ### A. Ufficio <br>designato e ufficio eletto
 
-###### Art. 134[^244]
+###### Art. 134[^245]
 
 L’IPI funge da ufficio designato e ufficio eletto ai sensi dell’articolo 2 del Trattato di cooperazione per le domande internazionali con le quali la protezione delle invenzioni viene richiesta in Svizzera e che non hanno l’effetto di una domanda di brevetto europeo.
 
@@ -1501,25 +1501,25 @@ L’IPI funge da ufficio designato e ufficio eletto ai sensi dell’articolo 2 d
 
 #### I. Principio
 
-###### Art. 135[^245]
+###### Art. 135[^246]
 
 La domanda internazionale per la quale l’IPI funge da ufficio designato esplica in Svizzera, se una data di deposito le è stata riconosciuta, i medesimi effetti di una domanda di brevetto svizzero presentata nella debita forma presso questo ufficio.
 
 #### II. Diritto <br>di priorità
 
-###### Art. 136 [^246]
+###### Art. 136 [^247]
 
 Il diritto di priorità secondo l’articolo 17 può essere rivendicato per una domanda internazionale anche se la prima domanda è stata depositata in Svizzera o soltanto per la Svizzera.
 
 #### III. Protezione provvisoria
 
-###### Art. 137[^247]
+###### Art. 137[^248]
 
 Gli articoli 111 e 112 della presente legge sono applicabili per analogia alle domande internazionali pubblicate secondo l’articolo 21 del Trattato di cooperazione, per le quali l’IPI funge da ufficio designato.
 
 ### C. Condizioni formali
 
-###### Art. 138[^248]
+###### Art. 138[^249]
 
 Il richiedente, entro 30 mesi a decorrere dalla data di deposito o di priorità, è tenuto nei confronti dell’IPI a:
 
@@ -1530,27 +1530,27 @@ Il richiedente, entro 30 mesi a decorrere dalla data di deposito o di priorità,
 
 ### D. …
 
-###### Art. 139[^249]
+###### Art. 139[^250]
 
 ### E. Divieto di <br>cumulare la protezione
 
-###### Art. 140[^250]
+###### Art. 140[^251]
 
 <sup>1</sup> Nella misura in cui, per la medesima invenzione, due brevetti siano stati rilasciati al medesimo inventore o al suo avente causa con la medesima data di priorità, il brevetto derivato dalla domanda nazionale non produce più effetto dalla data di rilascio del brevetto derivato dalla domanda internazionale, tanto se la priorità della domanda nazionale è rivendicata per il brevetto derivato dalla domanda internazionale, quanto se la priorità della domanda internazionale è rivendicata per il brevetto derivato dalla domanda nazionale.
 
 <sup>2</sup> L’articolo 27 è applicabile per analogia.
 
-# Titolo settimo:[^251] Certificati protettivi complementari[^252]
+# Titolo settimo:[^252] Certificati protettivi complementari[^253]
 
-## Capo primo: Certificati protettivi complementari per medicinali[^253]
+## Capo primo: Certificati protettivi complementari per medicinali[^254]
 
 ### A. Principio
 
-###### Art. 140a[^254]
+###### Art. 140a[^255]
 
-<sup>1</sup> L’IPI rilascia, su richiesta, certificati protettivi complementari (certificati) per ogni principio attivo o composizione di principi attivi di un medicinale. Il certificato è rilasciato soltanto se non sussiste un certificato protettivo complementare pediatrico secondo l’articolo 140*t* capoverso 1.[^255]
+<sup>1</sup> L’IPI rilascia, su richiesta, certificati protettivi complementari (certificati) per ogni principio attivo o composizione di principi attivi di un medicinale. Il certificato è rilasciato soltanto se non sussiste un certificato protettivo complementare pediatrico secondo l’articolo 140*t* capoverso 1.[^256]
 
-<sup>1bis</sup> Un principio attivo è una sostanza di origine chimica o biologica inclusa nella composizione di un medicinale e avente un effetto terapeutico sull’organismo. Una composizione di principi attivi è una combinazione di più sostanze, ognuna delle quali ha un effetto terapeutico sull’organismo.[^256]
+<sup>1bis</sup> Un principio attivo è una sostanza di origine chimica o biologica inclusa nella composizione di un medicinale e avente un effetto terapeutico sull’organismo. Una composizione di principi attivi è una combinazione di più sostanze, ognuna delle quali ha un effetto terapeutico sull’organismo.[^257]
 
 <sup>2</sup> Nel presente capitolo, si intendono per prodotti i principi attivi o le composizioni di principi attivi.
 
@@ -1563,9 +1563,9 @@ Il richiedente, entro 30 mesi a decorrere dalla data di deposito o di priorità,
 Il certificato viene rilasciato se al momento della richiesta:
 
 - a. il prodotto come tale, un procedimento per la sua fabbricazione o un’utilizzazione è protetto da un brevetto;
-- b.[^257] un medicinale contenente il prodotto è omologato in Svizzera secondo l’articolo 9 della legge del 15 dicembre 2000[^258] sugli agenti terapeutici (LATer).
+- b.[^258] un medicinale contenente il prodotto è omologato in Svizzera secondo l’articolo 9 della legge del 15 dicembre 2000[^259] sugli agenti terapeutici (LATer).
 
-<sup>2</sup> Il certificato è rilasciato in base alla prima omologazione.[^259]
+<sup>2</sup> Il certificato è rilasciato in base alla prima omologazione.[^260]
 
 ### C. Diritto
 
@@ -1573,9 +1573,9 @@ Il certificato viene rilasciato se al momento della richiesta:
 
 <sup>1</sup> Il diritto al certificato appartiene al titolare del brevetto.
 
-<sup>2</sup> Il certificato è rilasciato una volta sola per ogni prodotto.[^260]
+<sup>2</sup> Il certificato è rilasciato una volta sola per ogni prodotto.[^261]
 
-<sup>3</sup> Tuttavia, se più titolari di brevetti differenti riguardanti lo stesso prodotto inoltrano una domanda e un certificato non è ancora stato rilasciato, ogni titolare può ottenere il certificato.[^261]
+<sup>3</sup> Tuttavia, se più titolari di brevetti differenti riguardanti lo stesso prodotto inoltrano una domanda e un certificato non è ancora stato rilasciato, ogni titolare può ottenere il certificato.[^262]
 
 ### D. Oggetto della protezione ed effetti
 
@@ -1589,11 +1589,11 @@ Il certificato viene rilasciato se al momento della richiesta:
 
 ###### Art. 140e
 
-<sup>1</sup> Il certificato è valido a decorrere dalla scadenza della durata massima del brevetto e per un periodo corrispondente al tempo intercorso tra la data del deposito secondo l’articolo 56 e la data della prima omologazione in Svizzera del medicinale contenente il prodotto, ridotto di cinque anni.[^262]
+<sup>1</sup> Il certificato è valido a decorrere dalla scadenza della durata massima del brevetto e per un periodo corrispondente al tempo intercorso tra la data del deposito secondo l’articolo 56 e la data della prima omologazione in Svizzera del medicinale contenente il prodotto, ridotto di cinque anni.[^263]
 
 <sup>2</sup> È valido al massimo per cinque anni.
 
-<sup>3</sup> Il Consiglio federale può stabilire che la prima omologazione di un medicinale contenente il prodotto rilasciata nello Spazio economico europeo costituisce la prima omologazione secondo il capoverso 1, se essa è anteriore a quella accordata in Svizzera.[^263]
+<sup>3</sup> Il Consiglio federale può stabilire che la prima omologazione di un medicinale contenente il prodotto rilasciata nello Spazio economico europeo costituisce la prima omologazione secondo il capoverso 1, se essa è anteriore a quella accordata in Svizzera.[^264]
 
 ### F. Termine per il deposito della domanda
 
@@ -1604,7 +1604,7 @@ Il certificato viene rilasciato se al momento della richiesta:
 La richiesta di rilascio del certificato dev’essere depositata:
 
 - a. entro sei mesi a decorrere dal rilascio della prima omologazione in Svizzera del medicinale contenente il prodotto;
-- b. entro sei mesi a decorrere dal rilascio del brevetto, se questo è rilasciato dopo il rilascio della prima omologazione.[^264]
+- b. entro sei mesi a decorrere dal rilascio del brevetto, se questo è rilasciato dopo il rilascio della prima omologazione.[^265]
 
 <sup>2</sup> In caso di inosservanza del termine, l’IPI dichiara la richiesta irricevibile.
 
@@ -1620,9 +1620,9 @@ L’Ufficio rilascia il certificato iscrivendolo nel registro dei brevetti.
 
 <sup>1</sup> Il certificato è soggetto al pagamento di una tassa di deposito e delle tasse annuali.
 
-<sup>2</sup> Le tasse annuali devono essere pagate anticipatamente e in una volta per la durata complessiva del certificato.[^265]
+<sup>2</sup> Le tasse annuali devono essere pagate anticipatamente e in una volta per la durata complessiva del certificato.[^266]
 
-<sup>3</sup> …[^266]
+<sup>3</sup> …[^267]
 
 ### I. Estinzione prematura; sospensione
 
@@ -1634,11 +1634,11 @@ Il certificato si estingue se:
 
 - a. il titolare vi rinuncia mediante dichiarazione comunicata per scritto all’IPI;
 - b. le tasse annuali non sono pagate tempestivamente;
-- c.[^267] tutte le omologazioni di medicinali contenenti il prodotto sono revocate (art. 16*a* LATer[^268]).
+- c.[^268] tutte le omologazioni di medicinali contenenti il prodotto sono revocate (art. 16*a* LATer[^269]).
 
-<sup>2</sup> Se tutte le omologazioni sono sospese anche il certificato è sospeso. La sospensione non interrompe la durata del certificato.[^269]
+<sup>2</sup> Se tutte le omologazioni sono sospese anche il certificato è sospeso. La sospensione non interrompe la durata del certificato.[^270]
 
-<sup>3</sup> L’Istituto svizzero per gli agenti terapeutici comunica all’IPI la revoca o la sospensione delle omologazioni.[^270]
+<sup>3</sup> L’Istituto svizzero per gli agenti terapeutici comunica all’IPI la revoca o la sospensione delle omologazioni.[^271]
 
 ### K. Nullità
 
@@ -1648,7 +1648,7 @@ Il certificato si estingue se:
 
 Il certificato è nullo se:
 
-- a.[^271] è stato rilasciato in violazione delle disposizioni degli articoli 140*b*, 140*c* capoverso 2, 146 capoverso 1 o 147 capoverso 1;
+- a.[^272] è stato rilasciato in violazione delle disposizioni degli articoli 140*b*, 140*c* capoverso 2, 146 capoverso 1 o 147 capoverso 1;
 - b. il brevetto si estingue prima della scadenza della propria durata massima (art. 15);
 - c. la nullità del brevetto è accertata;
 - d. il brevetto è limitato in modo tale che le sue rivendicazioni non coprono più il prodotto per il quale il certificato era stato rilasciato;
@@ -1662,7 +1662,7 @@ Il certificato è nullo se:
 
 <sup>1</sup> Il Consiglio federale disciplina la procedura di rilascio dei certificati, la loro iscrizione nel registro dei brevetti nonché le pubblicazioni dell’IPI.
 
-<sup>2</sup> Tiene conto della normativa nell’Unione europea.[^272]
+<sup>2</sup> Tiene conto della normativa nell’Unione europea.[^273]
 
 ### M. Diritto applicabile
 
@@ -1670,7 +1670,7 @@ Il certificato è nullo se:
 
 Le disposizioni dei titoli primo, secondo, terzo e quinto della presente legge si applicano per analogia, nella misura in cui le disposizioni relative ai certificati non prevedano altrimenti.
 
-## Capo 2:[^273] Proroga della validità dei certificati protettivi<br>complementari per medicinali
+## Capo 2:[^274] Proroga della validità dei certificati protettivi<br>complementari per medicinali
 
 ### A. Condizioni
 
@@ -1678,7 +1678,7 @@ Le disposizioni dei titoli primo, secondo, terzo e quinto della presente legge s
 
 <sup>1</sup>
 
-L’IPI proroga di sei mesi la durata della protezione relativa a un certificato rilasciato (art. 140*e*), se l’omologazione (art. 9 LATer[^274]) di un medicinale contenente il prodotto:
+L’IPI proroga di sei mesi la durata della protezione relativa a un certificato rilasciato (art. 140*e*), se l’omologazione (art. 9 LATer[^275]) di un medicinale contenente il prodotto:
 
 - a. comprende una conferma secondo la quale l’informazione sul medicinale riporta i risultati di tutti gli studi eseguiti in conformità con il piano d’indagine pediatrica considerato per l’omologazione (art. 11 cpv. 2 lett. a n. 6 LATer); e
 - b. è stata richiesta al più tardi sei mesi dopo la richiesta di prima omologazione nello Spazio economico europeo di un medicinale contenente il prodotto la cui informazione riporta i risultati di tutti gli studi eseguiti in conformità con il piano d’indagine pediatrica considerato per l’omologazione.
@@ -1721,7 +1721,7 @@ La proroga della validità del certificato è soggetta al pagamento di una tassa
 
 <sup>2</sup> Tiene conto della normativa nell’Unione europea.
 
-## Capo 2a:[^275] Certificati protettivi complementari pediatrici per medicinali
+## Capo 2a:[^276] Certificati protettivi complementari pediatrici per medicinali
 
 ### A. Condizioni
 
@@ -1729,7 +1729,7 @@ La proroga della validità del certificato è soggetta al pagamento di una tassa
 
 <sup>1</sup>
 
-L’IPI rilascia, su richiesta, per ogni principio attivo o composizione di principi attivi di un medicinale certificati protettivi complementari pediatrici (certificati pediatrici) validi per sei mesi a decorrere dalla scadenza della durata massima del brevetto, se l’omologazione (art. 9 LATer[^276]) di un medicinale contenente il prodotto:
+L’IPI rilascia, su richiesta, per ogni principio attivo o composizione di principi attivi di un medicinale certificati protettivi complementari pediatrici (certificati pediatrici) validi per sei mesi a decorrere dalla scadenza della durata massima del brevetto, se l’omologazione (art. 9 LATer[^277]) di un medicinale contenente il prodotto:
 
 - a. comprende una conferma secondo la quale l’informazione sul medicinale riporta i risultati di tutti gli studi eseguiti in conformità con il piano d’indagine pediatrica considerato per l’omologazione (art. 11 cpv. 2 lett. a n. 6 LATer); e
 - b. è stata richiesta al più tardi sei mesi dopo la richiesta di prima omologazione nello Spazio economico europeo di un medicinale contenente il prodotto la cui informazione riporta i risultati di tutti gli studi eseguiti in conformità con il piano d’indagine pediatrica considerato per l’omologazione.
@@ -1787,7 +1787,7 @@ Il certificato pediatrico è nullo se:
 
 Gli articoli 140*a* capoversi 1<sup>bis</sup> e 2, 140*d*, 140*g*, 140*i*, 140*l* capoverso 1 e 140*m* sono applicabili per analogia.
 
-## Capo 3:[^277] Certificati protettivi complementari per prodotti<br>fitosanitari
+## Capo 3:[^278] Certificati protettivi complementari per prodotti<br>fitosanitari
 
 ###### Art. 140z
 
@@ -1802,27 +1802,27 @@ Un principio attivo è una sostanza o un microorganismo, compresi i virus, con e
 - a. contro organismi nocivi;
 - b. su vegetali, parti di vegetali o prodotti vegetali.
 
-# Titolo finale: Disposizioni finali e transitorie[^278]
+# Titolo finale: Disposizioni finali e transitorie[^279]
 
 ## A. Misure d’esecuzione
 
-###### Art. 141[^279]
+###### Art. 141[^280]
 
 <sup>1</sup> Il Consiglio federale prende le misure necessarie all’esecuzione della presente legge.
 
-<sup>2</sup> In particolare, esso può disciplinare l’istituzione degli esaminatori e delle divisioni di opposizione, la loro sfera d’attività e la procedura, come anche i termini e le tasse.[^280]
+<sup>2</sup> In particolare, esso può disciplinare l’istituzione degli esaminatori e delle divisioni di opposizione, la loro sfera d’attività e la procedura, come anche i termini e le tasse.[^281]
 
 ## B. Passaggio <br>dal vecchio <br>al nuovo diritto
 
 ### I. Brevetti
 
-###### Art. 142[^281]
+###### Art. 142[^282]
 
-I brevetti non ancora estinti alla data dell’entrata in vigore della modifica del 22 giugno 2007 della presente legge sono retti dal nuovo diritto, a decorrere da tale data. Le cause di nullità continuano a essere rette dal diritto previgente.[^282]
+I brevetti non ancora estinti alla data dell’entrata in vigore della modifica del 22 giugno 2007 della presente legge sono retti dal nuovo diritto, a decorrere da tale data. Le cause di nullità continuano a essere rette dal diritto previgente.[^283]
 
 ### II. Domande <br>di brevetto
 
-###### Art. 143[^283]
+###### Art. 143[^284]
 
 <sup>1</sup> Le domande di brevetto pendenti alla data dell’entrata in vigore della modifica del 22 giugno 2007 della presente legge sono rette dal nuovo diritto, a decorrere da tale data.
 
@@ -1831,31 +1831,31 @@ I brevetti non ancora estinti alla data dell’entrata in vigore della modifica 
 - a. l’immunità derivata da un’esposizione;
 - b. la brevettabilità, se le condizioni previste dal diritto previgente sono più favorevoli.
 
-###### Art. 144[^284]
+###### Art. 144[^285]
 
 ### III. Responsabilità civile
 
-###### Art. 145[^285]
+###### Art. 145[^286]
 
 <sup>1</sup> La responsabilità civile è regolata dalle disposizioni in vigore al momento in cui l’atto è stato compiuto.
 
-<sup>2</sup> Gli articoli 75 e 77 capoverso 5 sono applicabili unicamente ai contratti di licenza conclusi o confermati dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente legge.[^286]
+<sup>2</sup> Gli articoli 75 e 77 capoverso 5 sono applicabili unicamente ai contratti di licenza conclusi o confermati dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente legge.[^287]
 
 ## C. Certificati protettivi <br>complementari per prodotti fitosanitari
 
 ### I. Autorizzazione prima dell’entrata in vigore
 
-###### Art. 146[^287]
+###### Art. 146[^288]
 
-<sup>1</sup> Un certificato protettivo complementare può essere rilasciato per ogni prodotto protetto da un brevetto al momento dell’entrata in vigore della modifica della presente legge del 9 ottobre 1998[^288] e per il quale l’autorizzazione di immissione in commercio conformemente all’articolo 140*b* è stata accordata dopo il 1° gennaio 1985.
+<sup>1</sup> Un certificato protettivo complementare può essere rilasciato per ogni prodotto protetto da un brevetto al momento dell’entrata in vigore della modifica della presente legge del 9 ottobre 1998[^289] e per il quale l’autorizzazione di immissione in commercio conformemente all’articolo 140*b* è stata accordata dopo il 1° gennaio 1985.
 
 <sup>2</sup> La richiesta di rilascio del certificato deve essere inoltrata entro sei mesi dall’entrata in vigore della modifica della presente legge del 9 ottobre 1998. In caso d’inosservanza del termine, l’IPI dichiara irricevibile la richiesta.
 
 ### II. Brevetti estinti
 
-###### Art. 147[^289]
+###### Art. 147[^290]
 
-<sup>1</sup> Certificati sono rilasciati anche in base a brevetti che si sono estinti, allo scadere della durata massima, tra l’8 febbraio 1997 e l’entrata in vigore della modifica della presente legge del 9 ottobre 1998[^290].
+<sup>1</sup> Certificati sono rilasciati anche in base a brevetti che si sono estinti, allo scadere della durata massima, tra l’8 febbraio 1997 e l’entrata in vigore della modifica della presente legge del 9 ottobre 1998[^291].
 
 <sup>2</sup> La durata di protezione del certificato è calcolata giusta l’articolo 140*e*; essa è efficace tuttavia soltanto a partire dalla pubblicazione della richiesta di rilascio del certificato.
 
@@ -1865,27 +1865,27 @@ I brevetti non ancora estinti alla data dell’entrata in vigore della modifica 
 
 ## D. Disposizione transitoria <br>relativa alla modifica della presente legge <br>del 16 dicembre 2005
 
-###### Art. 148[^291]
+###### Art. 148[^292]
 
-<sup>1</sup> Per i brevetti europei che non sono pubblicati in una lingua ufficiale svizzera non è necessario presentare una traduzione del fascicolo del brevetto giusta l’articolo 113 capoverso 1[^292], se la pubblicazione della menzione del rilascio del brevetto nel Bollettino europeo dei brevetti o, nel caso di mantenimento del brevetto in forma modificata, la pubblicazione della menzione della decisione su un’opposizione ha luogo prima che siano trascorsi tre mesi dall’entrata in vigore della modifica della presente legge del 16 dicembre 2005.
+<sup>1</sup> Per i brevetti europei che non sono pubblicati in una lingua ufficiale svizzera non è necessario presentare una traduzione del fascicolo del brevetto giusta l’articolo 113 capoverso 1[^293], se la pubblicazione della menzione del rilascio del brevetto nel Bollettino europeo dei brevetti o, nel caso di mantenimento del brevetto in forma modificata, la pubblicazione della menzione della decisione su un’opposizione ha luogo prima che siano trascorsi tre mesi dall’entrata in vigore della modifica della presente legge del 16 dicembre 2005.
 
-<sup>2</sup> Anche dopo l’entrata in vigore della modifica della presente legge del 16 dicembre 2005, gli articoli 114[^293] e 116[^294] sono applicabili alle traduzioni che devono essere consegnate al convenuto conformemente all’articolo 112[^295] o rese accessibili al pubblico per il tramite dell’IPI o presentate all’IPI conformemente all’articolo 113[^296].
+<sup>2</sup> Anche dopo l’entrata in vigore della modifica della presente legge del 16 dicembre 2005, gli articoli 114[^294] e 116[^295] sono applicabili alle traduzioni che devono essere consegnate al convenuto conformemente all’articolo 112[^296] o rese accessibili al pubblico per il tramite dell’IPI o presentate all’IPI conformemente all’articolo 113[^297].
 
 ## E. Disposizione transitoria relativa alla modifica della presente legge del 18 marzo 2016
 
-###### Art. 149[^297]
+###### Art. 149[^298]
 
-<sup>1</sup> Per cinque anni dall’entrata in vigore della modifica del 18 marzo 2016[^298] della presente legge la richiesta di proroga della validità di un certificato può essere depositata al più tardi sei mesi prima della scadenza del certificato.
+<sup>1</sup> Per cinque anni dall’entrata in vigore della modifica del 18 marzo 2016[^299] della presente legge la richiesta di proroga della validità di un certificato può essere depositata al più tardi sei mesi prima della scadenza del certificato.
 
 <sup>2</sup> Per cinque anni dall’entrata in vigore della presente modifica la richiesta di rilascio di un certificato pediatrico può essere depositata al più tardi sei mesi prima della scadenza della durata massima del brevetto.
 
-<sup>3</sup> Se l’omologazione (art. 9 LATer[^299]) di un medicinale contenente un prodotto (art. 140*n* cpv. 1 frase introduttiva e 140*t* cpv. 1 frase introduttiva) è richiesta entro sei mesi dall’entrata in vigore della presente modifica, non si applicano gli articoli 140*n* capoverso 1 lettera b e 140*t* capoverso 1 lettera b.
+<sup>3</sup> Se l’omologazione (art. 9 LATer[^300]) di un medicinale contenente un prodotto (art. 140*n* cpv. 1 frase introduttiva e 140*t* cpv. 1 frase introduttiva) è richiesta entro sei mesi dall’entrata in vigore della presente modifica, non si applicano gli articoli 140*n* capoverso 1 lettera b e 140*t* capoverso 1 lettera b.
 
-Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv. 2 e 3, 91 cpv. 2 e 3, 96 cpv. 1 e 3, 101 cpv. 1, <br>105 cpv. 3: 1° ottobre 1959[^301]
+Data dell’entrata in vigore: 1° gennaio 1956[^301] <br>Art. 89 cpv. 2, 90 cpv. 2 e 3, 91 cpv. 2 e 3, 96 cpv. 1 e 3, 101 cpv. 1, <br>105 cpv. 3: 1° ottobre 1959[^302]
 
 [^1]: Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. 6 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^3]: Nuovo testo giusta l’all. n. 6 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^4]: Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
 [^5]: Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
 [^6]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
@@ -1893,7 +1893,7 @@ Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv
 [^8]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^9]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^10]: Nuova espr. giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^11]: Nuova designazione giusta il n. 6 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
+[^11]: Nuova designazione giusta l’all. n. 6 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
 [^12]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^13]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^14]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
@@ -1914,14 +1914,14 @@ Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv
 [^29]: Nuovo testo del per. giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° lug. 2009 (RU 2009 2645; FF 2008 247).
 [^30]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^31]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^32]: Introdotta dal n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^33]: Introdotta dal n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^32]: Introdotta dall’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^33]: Introdotta dall’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^34]: Introdotto dal n. I della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° lug. 2009 (RU 2009 2645; FF 2008 247).
 [^35]: Abrogato dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^36]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^37]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^38]: Nuovo testo giusta l’all. n. 4 del DF del 28 set. 2018 concernente l’approvazione e l’attuazione della Conv. n. 94 del Consiglio d’Europa sulla notificazione all’estero dei documenti in materia amministrativa, in vigore dal 1° apr. 2019 (RU 2019 975; FF 2017 5061).
-[^39]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 mar. 2009 sui consulenti in brevetti, in vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
+[^39]: Nuovo testo giusta l’all. n. 3 della LF del 20 mar. 2009 sui consulenti in brevetti, in vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
 [^40]: Nuovo testo giusta l’art. 2 del DF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2677; FF 2006 1).
 [^41]: Introdotto dall’all. n. 4 del DF del 28 set. 2018 concernente l’approvazione e l’attuazione della Conv. n. 94 del Consiglio d’Europa sulla notificazione all’estero dei documenti in materia amministrativa, in vigore dal 1° apr. 2019 (RU 2019 975; FF 2017 5061).
 [^42]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
@@ -1952,7 +1952,7 @@ Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv
 [^67]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^68]: Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
 [^69]: Abrogato dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^70]: Nuovo testo giusta il n. II 4 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
+[^70]: Nuovo testo giusta l’all. n. II 4 della L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
 [^71]: Introdotto dal n. I della LF del 16 dic. 1994 (RU 1995 2606; FF 1994 IV 923). Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^72]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^73]: RS 711
@@ -1976,27 +1976,27 @@ Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv
 [^91]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^92]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^93]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^94]: Nuovo testo giusta il n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
-[^95]: Abrogati dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^94]: Nuovo testo giusta l’all. n. 4 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^95]: Abrogati dall’all. n. 4 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^96]: Abrogati dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^97]: Originariamente avanti l’art. 47. Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
 [^98]: Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
-[^99]: Nuovo testo giusta il n. 23 dell’all. della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^99]: Nuovo testo giusta l’all. n. 23 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^100]: Nuovo testo giusta l’art. 2 del DF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2677; FF 2006 1).
 [^101]: Abrogata dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, con effetto dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
 [^102]: Abrogata dall’art. 2 del DF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2677; FF 2006 1).
-[^103]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575 3793; FF 2013 1).
+[^103]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575 3793; FF 2013 1).
 [^104]: Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
 [^105]: Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
-[^106]: Rinvio stralciato dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^106]: Rinvio stralciato dall’all. n. 4 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^107]: Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
-[^108]: Introdotto dal n. 3 dell’all. alla LF del 20 mar. 2009 sui consulenti in brevetti, in vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
+[^108]: Introdotto dall’all. n. 3 della LF del 20 mar. 2009 sui consulenti in brevetti, in vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
 [^109]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^110]: RS 935.62
 [^111]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^112]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^113]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^114]: Abrogato dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^114]: Abrogato dall’all. n. 4 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^115]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^116]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^117]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
@@ -2006,11 +2006,11 @@ Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv
 [^121]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^122]: Abrogati dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^123]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^124]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^124]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dall’all. n. 4 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^125]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^126]: Nuovo testo giusta l’art. 2 del DF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2677; FF 2006 1).
 [^127]: Nuovo testo giusta l’art. 2 del DF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2677; FF 2006 1).
-[^128]: Nuovo testo giusta il n. 6 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
+[^128]: Nuovo testo giusta dall’all. n. 6 della LF del 30 apr. 1997 sull’organizzazione delle poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 [^129]: Introdotto dall’art. 2 del DF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2677; FF 2006 1).
 [^130]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^131]: Abrogato dall’art. 2 del DF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2677; FF 2006 1).
@@ -2024,17 +2024,17 @@ Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv
 [^139]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^140]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^141]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^142]: Abrogato dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^142]: Abrogato dall’all. n. 4 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^143]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^144]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^145]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^146]: Nuovo testo giusta il n. 6 dell’all. alla L del 19 dic. 2003 sulla firma elettronica,in vigore dal 1° gen. 2004(RU 2004 5085; FF 2001 5109).
+[^146]: Nuovo testo giusta l’all. n. 6 della L del 19 dic. 2003 sulla firma elettronica,in vigore dal 1° gen. 2004(RU 2004 5085; FF 2001 5109).
 [^147]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^148]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^149]: Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^150]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^151]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^152]: Introdotto dal n. I della LF del 9 ott. 1998 (RU 1999 1363). Nuovo testo giusta il n. II 4 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
+[^152]: Introdotto dal n. I della LF del 9 ott. 1998 (RU 1999 1363). Nuovo testo giusta l’all. n. II 4 della L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
 [^153]: Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^154]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^155]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
@@ -2043,7 +2043,7 @@ Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv
 [^158]: Nuova denominazione giusta il n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1). Di tale mod. è tenuto conto in tutto il presente testo.
 [^159]: Testo corretto secondo il DCF del 9 gen. 1959 (RU 1959 81).
 [^160]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^161]: Introdotto dal n. 6 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2004(RU 2004 5085; FF 2001 5109).
+[^161]: Introdotto dall’all. n. 6 della L del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2004(RU 2004 5085; FF 2001 5109).
 [^162]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^163]: Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 2606; FF 1994 IV 923).
 [^164]: Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995 (RU 1995 2606; FF 1994 IV 923).
@@ -2053,134 +2053,135 @@ Data dell’entrata in vigore: 1° gennaio 1956[^300] <br>Art. 89 cpv. 2, 90 cpv
 [^168]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^169]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^170]: RS 220
-[^171]: Abrogato dal n. II 12 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^171]: Abrogato dall’all. 1 n. II 12 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^172]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^173]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^174]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^175]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^176]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^177]: Abrogato dal n. II 12 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^178]: Nuovo testo giusta il n. 4 dell’all. alla LF del 20 mar. 2009 sul Tribunale federale dei brevetti, in vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
-[^179]: Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^180]: Abrogati dal n. II 12 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^177]: Abrogato dall’all. 1 n. II 12 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^178]: Nuovo testo giusta l’all. n. 4 della LF del 20 mar. 2009 sul Tribunale federale dei brevetti, in vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
+[^179]: Abrogato dall’all. n. 11 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^180]: Abrogati dall’all. 1 n. II 12 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^181]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^182]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^183]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^184]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^185]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^186]: RS 311.0
-[^187]: Introdotto dal n. 6 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^187]: Introdotto dall’all. n. 6 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^188]: RS 313.0
 [^189]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^190]: Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^190]: Abrogato dall’all. n. 11 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
 [^191]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^192]: Nuovo testo giusta il n. 6 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^193]: Nuovo testo giusta il n. 6 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^194]: Nuovo testo giusta il n. 6 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^195]: Abrogati dal n. I della LF del 22 giu. 2007 sui brevetti, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^196]: Abrogati dal n. 10 dell’all. alla LF del 4 ott. 1991, con effetto dal 15 feb. 1992 (RU 1992 288; FF 1991 II 413).
-[^197]: Abrogato dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^198]: Abrogati dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^199]: Abrogati dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^200]: Abrogati dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^201]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^202]: Abrogati dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^203]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^192]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. é tenuto conto in tutto il presente testo.
+[^193]: Nuovo testo giusta l’all. n. 6 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^194]: Nuovo testo giusta l’all. n. 6 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^195]: Nuovo testo giusta l’all. n. 6 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^196]: Abrogati dal n. I della LF del 22 giu. 2007 sui brevetti, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^197]: Abrogati dall’all. n. 10 della LF del 4 ott. 1991, con effetto dal 15 feb. 1992 (RU 1992 288; FF 1991 II 413).
+[^198]: Abrogato dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
+[^199]: Abrogati dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^200]: Abrogati dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
+[^201]: Abrogati dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^202]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^203]: Abrogati dal n. I della LF del 17 dic. 1976, con effetto dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
 [^204]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^205]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^206]: RS 0.232.142.2
-[^207]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
-[^208]: Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
-[^209]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^210]: Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
-[^211]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^212]: Abrogati dall’art. 2 del DF del 16 dic. 2005 che approva l’Acc. relativo all’applicazione dell’art. 65 della Conv. sul brevetto europeo e modifica la L sui brevetti, con effetto dal 1° mag. 2008 (RU 2008 1739; FF 2005 3397).
-[^213]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^214]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^205]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^206]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^207]: RS 0.232.142.2
+[^208]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
+[^209]: Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
+[^210]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^211]: Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
+[^212]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^213]: Abrogati dall’art. 2 del DF del 16 dic. 2005 che approva l’Acc. relativo all’applicazione dell’art. 65 della Conv. sul brevetto europeo e modifica la L sui brevetti, con effetto dal 1° mag. 2008 (RU 2008 1739; FF 2005 3397).
+[^214]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
 [^215]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^216]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
-[^217]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. 3 dell’all. alla LF del 20 mar. 2009 sui consulenti in brevetti, con effetto dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
-[^218]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^216]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^217]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dall’all. n. 4 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^218]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dall’all. n. 3 della LF del 20 mar. 2009 sui consulenti in brevetti, con effetto dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
 [^219]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^220]: Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
-[^221]: Abrogata dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^222]: Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^223]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^220]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^221]: Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
+[^222]: Abrogata dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^223]: Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^224]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
 [^225]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
 [^226]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
 [^227]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^228]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997 2026; FF 1976 II 1).
-[^229]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
-[^230]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997 2026; FF 1976 II 1). Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
-[^231]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^228]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
+[^229]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997 2026; FF 1976 II 1).
+[^230]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
+[^231]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997 2026; FF 1976 II 1). Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007 6479; FF 2005 3397).
 [^232]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
 [^233]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
-[^234]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
+[^234]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997; FF 1976 II 1).
 [^235]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
 [^236]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
-[^237]: RS 0.232.141.1
-[^238]: Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
-[^239]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
+[^237]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
+[^238]: RS 0.232.141.1
+[^239]: Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
 [^240]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
 [^241]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
-[^242]: Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^243]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
+[^242]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
+[^243]: Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
 [^244]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
-[^245]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
+[^245]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
 [^246]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
 [^247]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
-[^248]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^249]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^250]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
-[^251]: Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
-[^252]: Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^253]: Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^254]: Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^255]: Secondo per. introdotto dal n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575 3793; FF 2013 1).
-[^256]: Introdotto dal n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^257]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^258]: RS 812.21
-[^259]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^260]: Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
+[^248]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
+[^249]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^250]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^251]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978 (RU 1977 1997, 1978 550; FF 1976 II 1).
+[^252]: Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879; FF 1993 III 522).
+[^253]: Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
+[^254]: Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
+[^255]: Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
+[^256]: Secondo per. introdotto dall’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575 3793; FF 2013 1).
+[^257]: Introdotto dall’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^258]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^259]: RS 812.21
+[^260]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^261]: Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^262]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^263]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^264]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^265]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^266]: Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^267]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^268]: RS 812.21
-[^269]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^270]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^271]: Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^272]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^273]: Introdotto dal n. I della LF del 9 ott. 1998 (RU 1999 1363; FF 1998 1187). Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^274]: RS 812.21
-[^275]: Introdotto dal n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575 3793; FF 2013 1).
-[^276]: RS 812.21
-[^277]: Introdotto dal n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^278]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^279]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^280]: Nuovo testo giusta il n. 23 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^281]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^282]: Per. introdotto dal n. 3 dell’all. alla LF del 20 mar. 2009 sui consulenti in brevetti, in vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
-[^283]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^284]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^285]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
-[^286]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^287]: Introdotto dal n. I della LF del 3 feb. 1995 (RU 1995 2879; FF 1993 III 522). Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^288]: RU 1999 1363
-[^289]: Introdotto dal n. I della LF del 3 feb. 1995 (RU 1995 2879; FF 1993 III 522). Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
-[^290]: RU 1999 1363; FF 1998 1187
-[^291]: Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Acc. relativo all’applicazione dell’art. 65 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 1° mag. 2008 (RU 2008 1739; FF 2005 3397).
-[^292]: RU 1977 1997
-[^293]: RU 1977 1997, 1999 1363
-[^294]: RU 1977 1997
-[^295]: RU 1977 1997, 1999 1363
-[^296]: RU 1977 1997, 1995 2879, 2007 6479.
-[^297]: Introdotto dal n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^298]: RU 2017 2745
-[^299]: RS 812.21
-[^300]: DCF del 18 ott. 1955.
-[^301]: DCF dell’8 set. 1959 (RU 1959 879).
+[^262]: Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
+[^263]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^264]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^265]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^266]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^267]: Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^268]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^269]: RS 812.21
+[^270]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^271]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^272]: Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
+[^273]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^274]: Introdotto dal n. I della LF del 9 ott. 1998 (RU 1999 1363; FF 1998 1187). Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^275]: RS 812.21
+[^276]: Introdotto dall’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575 3793; FF 2013 1).
+[^277]: RS 812.21
+[^278]: Introdotto dall’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^279]: Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
+[^280]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
+[^281]: Nuovo testo giusta l’all. n. 23 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^282]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^283]: Per. introdotto dall’all. n. 3 della LF del 20 mar. 2009 sui consulenti in brevetti, in vigore dal 1° lug. 2011 (RU 2011 2259; FF 2008 305).
+[^284]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^285]: Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^286]: Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978 (RU 1977 1997; FF 1976 II 1).
+[^287]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^288]: Introdotto dal n. I della LF del 3 feb. 1995 (RU 1995 2879; FF 1993 III 522). Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
+[^289]: RU 1999 1363
+[^290]: Introdotto dal n. I della LF del 3 feb. 1995 (RU 1995 2879; FF 1993 III 522). Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363; FF 1998 1187).
+[^291]: RU 1999 1363; FF 1998 1187
+[^292]: Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Acc. relativo all’applicazione dell’art. 65 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 1° mag. 2008 (RU 2008 1739; FF 2005 3397).
+[^293]: RU 1977 1997
+[^294]: RU 1977 1997, 1999 1363
+[^295]: RU 1977 1997
+[^296]: RU 1977 1997, 1999 1363
+[^297]: RU 1977 1997, 1995 2879, 2007 6479.
+[^298]: Introdotto dall’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^299]: RU 2017 2745
+[^300]: RS 812.21
+[^301]: DCF del 18 ott. 1955.
+[^302]: DCF dell’8 set. 1959 (RU 1959 879).
