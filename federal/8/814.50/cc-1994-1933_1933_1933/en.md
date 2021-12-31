@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Radiological Protection Act of 22 March 1991 (RPA)"
 short: "RPA"
 lang: "en"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20170501/en/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20170501-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Radiological Protection Act
 
 (RPA)
 
-of 22 March 1991 (Status as of 1 May 2017)
+of 22 March 1991 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -256,7 +256,7 @@ Radioactive waste arising in Switzerland must, as a general rule, be disposed of
 - a. the recipient country has consented to the import of the radioactive waste for disposal in an international agreement;
 - b. an appropriate nuclear facility meeting international standards of science and technology is available in the recipient country;
 - c. transit has been approved by the transit countries;
-- d. the sender has entered into a binding agreement with the recipient of the radioactive waste, with the approval of the authority designated by the Federal Council, to the effect that the sender will take back the waste if necessary [^15]
+- d. the sender has entered into a binding agreement with the recipient of the radioactive waste, with the approval of the authority designated by the Federal Council, to the effect that the sender will take back the waste if necessary.[^15]
 
 <sup>4</sup>
 
@@ -405,17 +405,17 @@ Once a licence is revoked or has expired, the sources of risk must be removed by
 
 <sup>2</sup> Where two or more persons are liable under paragraph 1, they shall be jointly and severally liable.
 
-<sup>3</sup> The above is without prejudice to the Nuclear Energy Liability Act of 18 March 1983[^25] with regard to nuclear damage caused by nuclear facilities or the transport of nuclear materials.
+<sup>3</sup> The above is without prejudice to the Convention of 29 July 1960[^25] on Third Party Liability in the Field of Nuclear Energy as amended by the Additional Protocol of 28 January 1964, the Protocol of 16 November 1982 and the Protocol of 12 February 2004 (the Paris Convention) and the Nuclear Energy Liability Act of 13 June 2008[^26] with regard to nuclear damage caused by nuclear facilities or the transport of nuclear materials.[^27]
 
-###### Art. 40 Limitation of liability claims
+###### Art. 40[^28] Limitation of liability claims
 
-Claims for compensation or redress arising from damage caused by ionizing radiation and not covered by the Nuclear Energy Liability Act of 18 March 1983[^26] shall be time-barred three years after the injured party has become aware of the damage and of the identity of the liable party, and in any event 30 years after the cessation of the detrimental effects.
+Claims for compensation or redress arising from damage caused by ionizing radiation and not covered by the Paris Convention[^29] and the Nuclear Energy Liability Act of 13 June 2008[^30] shall be time-barred three years after the injured party has become aware of the damage and of the identity of the liable party, and in any event 30 years after the cessation of the detrimental effects.
 
 # Chapter 5 Proceedings, Legal Recourse and Fees
 
 ###### Art. 41 Proceedings and legal recourse
 
-Proceedings and legal recourse shall be governed by the Federal Act of 20 December 1968[^27] on Administrative Procedure and the Federal Act of 16 December 1943[^28] on the Organisation of Federal Justice.
+Proceedings and legal recourse shall be governed by the Federal Act of 20 December 1968[^31] on Administrative Procedure and the Federal Act of 16 December 1943[^32] on the Organisation of Federal Justice.
 
 ###### Art. 42 Fees
 
@@ -427,55 +427,55 @@ The Federal Council shall set the fees for:
 
 # Chapter 6 Criminal Provisions
 
-###### Art. 43[^29] Unjustified radiation exposure of persons
+###### Art. 43[^33] Unjustified radiation exposure of persons
 
-<sup>1</sup> Any person who wilfully subjects someone to manifestly unjustified radiation exposure shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^30]
+<sup>1</sup> Any person who wilfully subjects someone to manifestly unjustified radiation exposure shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^34]
 
-<sup>2</sup> Any person who wilfully subjects another to manifestly unjustified radiation exposure with the intention of damaging that person’s health shall be liable to a custodial sentence or to a monetary penalty.[^31]
+<sup>2</sup> Any person who wilfully subjects another to manifestly unjustified radiation exposure with the intention of damaging that person’s health shall be liable to a custodial sentence or to a monetary penalty.[^35]
 
-<sup>3</sup> Any person who negligently subjects another to manifestly unjustified radiation exposure shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^32]
+<sup>3</sup> Any person who negligently subjects another to manifestly unjustified radiation exposure shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^36]
 
-###### Art. 43a[^33] Illegal handling of radioactive substances, unjustified radiation exposure of property
+###### Art. 43a[^37] Illegal handling of radioactive substances, unjustified radiation exposure of property
 
 <sup>1</sup>
 
-Any person who wilfully:[^34]
+Any person who wilfully:[^38]
 
 - a. stores, disposes of or discharges radioactive substances to the environment in contravention of the regulations;
-- b. subjects property of considerable value to manifestly unjustified radiation exposure with the intention of impairing its utility
+- b. subjects property of considerable value to manifestly unjustified radiation exposure with the intention of impairing its utility,
 
 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2</sup> If the offender acted negligently, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.[^35]
+<sup>2</sup> If the offender acted negligently, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.[^39]
 
 ###### Art. 44 Contraventions
 
 <sup>1</sup>
 
-Any person who wilfully or negligently:[^36]
+Any person who wilfully or negligently:[^40]
 
-- a.[^37] carries out acts requiring a licence without having a licence, obtains a licence illegally, or fails to comply with conditions or stipulations included in the licence;
+- a.[^41] carries out acts requiring a licence without having a licence, obtains a licence illegally, or fails to comply with conditions or stipulations included in the licence;
 - b. fails to take the measures required to comply with dose limits;
 - c. fails to undergo prescribed dosimetry;
 - d. fails to fulfil the duties of a licence holder or expert;
 - e. fails to fulfil the duty to surrender radioactive waste or remove sources of risk;
-- f. infringes an implementing regulation, infringement of which is declared to be punishable, or an order addressed to him or her with reference being made to the penalty provided for in this Article.
+- f. infringes an implementing regulation, infringement of which is declared to be punishable, or an order addressed to him or her with reference being made to the penalty provided for in this Article,
 
 shall be liable to a fine.
 
-<sup>2</sup> The Federal Council may provide for fines not exceeding 20,000 Swiss francs for infringements of regulations issued to deal with danger arising from radioactivity.[^38]
+<sup>2</sup> The Federal Council may provide for fines not exceeding 20,000 Swiss francs for infringements of regulations issued to deal with danger arising from radioactivity.[^42]
 
 ###### Art. 45 Applicability of administrative criminal law
 
-<sup>1</sup> The special provisions of the Federal Act of 22 March 1974[^39] (Arts. 14–18) on Administrative Criminal Law are applicable.
+<sup>1</sup> The special provisions of the Federal Act of 22 March 1974[^43] (Arts. 14–18) on Administrative Criminal Law are applicable.
 
 <sup>2</sup> Articles 6 and 7 of the Federal Act on Administrative Criminal Law apply to the contraventions specified in Article 43.
 
 ###### Art. 46 Proceedings and jurisdiction
 
-<sup>1</sup> The felonies and misdemeanours specified in Articles 43 and 43*a* shall be subject to federal criminal jurisdiction.[^40]
+<sup>1</sup> The felonies and misdemeanours specified in Articles 43 and 43*a* shall be subject to federal criminal jurisdiction.[^44]
 
-<sup>2</sup> Infringements under Article 44 and Article 45 paragraph 1 shall be prosecuted and adjudicated by the competent licensing or supervisory authority. Proceedings shall be governed by the Federal Act of 22 March 1974[^41] on Administrative Criminal Law.
+<sup>2</sup> Infringements under Article 44 and Article 45 paragraph 1 shall be prosecuted and adjudicated by the competent licensing or supervisory authority. Proceedings shall be governed by the Federal Act of 22 March 1974[^45] on Administrative Criminal Law.
 
 # Chapter 7 Final Provisions
 
@@ -483,13 +483,13 @@ shall be liable to a fine.
 
 <sup>1</sup> The Federal Council shall be responsible for enforcement and shall issue the implementing provisions.
 
-<sup>2</sup> It may delegate to the competent Department or subordinate bodies the task of issuing radiological protection regulations for activities requiring a licence under the Nuclear Energy Act of 21 March 2003[^42]. It shall take account of the scope of such regulations.[^43]
+<sup>2</sup> It may delegate to the competent Department or subordinate bodies the task of issuing radiological protection regulations for activities requiring a licence under the Nuclear Energy Act of 21 March 2003[^46]. It shall take account of the scope of such regulations.[^47]
 
-<sup>3</sup> It may involve the cantons for purposes of enforcement.[^44]
+<sup>3</sup> It may involve the cantons for purposes of enforcement.[^48]
 
 ###### Art. 48 Amendment of current legislation
 
-…[^45]
+…[^49]
 
 ###### Art. 49 Transitional provision
 
@@ -501,7 +501,7 @@ For liability claims that arose under current legislation but are not yet time-b
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 October 1994[^46]
+Commencement date: 1 October 1994[^50]
 
 [^1]: SR 101
 [^2]: Amended by Annex No II 5 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 (AS 2017 249; BBl 2011 5571).
@@ -526,26 +526,30 @@ Commencement date: 1 October 1994[^46]
 [^21]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
 [^22]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
 [^23]: SR 170.32
-[^24]: Revised by the Drafting Commission of the Federal Assembly (Art. 33 ParlPA; AS 1974 1051).
-[^25]: SR 732.44
+[^24]: Revised by the FA Drafting Commission (Art. 33 ParlPA; AS 1974 1051).
+[^25]: SR 0.732.44
 [^26]: SR 732.44
-[^27]: SR 172.021
-[^28]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Let. b 767, 1977 237 No II 3 862 Art. 52 No 2 1323 No III, 1978 688 Art. 88 No 3 1450, 1979 42, 1980 31 No IV 1718 Art. 52 No 2 1819 Art. 12 Para. 1, 1982 1676 Annex No 13, 1983 1886 Art. 36 No 1, 1986 926 Art. 59 No 1, 1987 226 No II 1 1665 No II, 1988 1776 Annex No II 1, 1989 504 Art. 33 Let. a, 1990 938 No III Para. 5, 1992 288, 1993 274 Art. 75 No 1 1945 Annex No 1, 1995 1227 Annex No 3 4093 Annex No 4, 1996 508 Art. 36 750 Art. 17 1445 Annex No 2 1498 Annex No 2, 1997 1155 Annex No 6 2465 Annex No 5, 1998 2847 Annex No 3 3033 Annex No 2, 1999 1118 Annex No 1 3071 No I 2, 2000 273 Annex No 6 416 No I 2 505 No I 1 2355 Annex No 1 2719, 2001 114 No I 4 894 Art. 40 No 3 1029 Art. 11 Para. 2, 2002 863 Art. 35 1904 Art. 36 No 1 2767 No II 3988 Annex No 1, 2003 2133 Annex No 7 3543 Annex No II 4 Let. a 4557 Annex No II 1, 2004 1985 Annex No II 1 4719 Annex No II 1, 2005 5685 Annex No 7. AS 2006 1205 Art. 131 Para. 1]. See now: the Federal Supreme Court Act of 17 June 2005 (SR 173.110).
-[^29]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
-[^30]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^31]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^32]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^33]: Inserted by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
+[^27]: Amended by Annex No II 4 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^28]: Amended by Annex No II 4 of the Nuclear Energy Liability Act of 13 June 2008, in force since 1 Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^29]: SR 0.732.44
+[^30]: SR 732.44
+[^31]: SR 172.021
+[^32]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 let. b 767; 1977 237 No II 3, 862 Art. 52 No 2, 1323 No III; 1978 688 Art. 88 No 3, 1450; 1979 42; 1980 31 No IV, 1718 Art. 52 No 2, 1819 Art. 12 para. 1; 1982 1676 Annex No 13; 1983 1886 Art. 36 No 1; 1986 926 Art. 59 No 1; 1987 226 No II 1, 1665 No II; 1988 1776 Annex No II 1; 1989 504 Art. 33 let. a; 1990 938 No III para. 5; 1992 288; 1993 274 Art. 75 No 1, 1945 Annex No 1; 1995 1227 Annex No 3, 4093 Annex No 4; 1996 508 Art. 36, 750 Art. 17, 1445 Annex No 2, 1498 Annex No 2; 1997 1155 Annex No 6, 2465 Annex No 5; 1998 2847 Annex No 3, 3033 Annex No 2; 1999 1118 Annex No 1, 3071 No I 2; 2000 273 Annex No 6, 416 No I 2, 505 No I 1, 2355 Annex No 1, 2719; 2001 114 No I 4, 894 Art. 40 No 3, 1029 Art. 11 para. 2; 2002 863 Art. 35, 1904 Art. 36 No 1, 2767 No II, 3988 Annex No 1; 2003 2133 Annex No 7, 3543 Annex No II 4 let. a, 4557 Annex No II 1;2004 1985 Annex No II 1, 4719 Annex No II 1; 2005 5685 Annex No 7. AS 2006 1205 Art. 131 para. 1]. See now: the Federal Supreme Court Act of 17 June 2005 (SR 173.110).
+[^33]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
 [^34]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^35]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^36]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^37]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
+[^37]: Inserted by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
 [^38]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^39]: SR 313.0
-[^40]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
-[^41]: SR 313.0
-[^42]: SR 732.1
-[^43]: Inserted by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
-[^44]: Originally para. 2.
-[^45]: The amendment may be consulted under AS 1994 1933.
-[^46]: Federal Council Decree of 22 June 1994.
+[^39]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^40]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^41]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
+[^42]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^43]: SR 313.0
+[^44]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
+[^45]: SR 313.0
+[^46]: SR 732.1
+[^47]: Inserted by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
+[^48]: Originally para. 2.
+[^49]: The amendment may be consulted under AS 1994 1933.
+[^50]: FCD of 22 June 1994.
