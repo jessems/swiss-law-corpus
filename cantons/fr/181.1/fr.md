@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "181.1"
 title: "Gesetz über die Mediation für Verwaltungsangelegenheiten"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/211145/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33320"
 format: "pdf"
 ---
 
 181.1
 Loi sur la médiation administrative (LMéd)
-du 25.06.2015 (version entrée en vigueur le 01.01.2017)
+du 25.06.2015 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 119 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -47,7 +47,6 @@ Art. 2
 Autorités concernées
 1
 L'activité du médiateur ou de la médiatrice cantonal-e s'applique aux rapports entre les administré-e-s et les autorités cantonales.
-
 1
 
 181.1
@@ -412,38 +411,305 @@ Adoption
 Elément touché
 
 25.06.2015
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
 
 Acte
+Titre de l'acte
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11 al. 2
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 2a
+Art. 12 al. 3
+Art. 13
+Art. 13 al. 3
+Art. 14
+Art. 16 al. 2
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 5
 
 Type de
 modification
 acte de base
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2015_066
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Titre de l'acte
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11 al. 2
+Art. 12 al. 1
+Art. 12 al. 2
 
 Type de
 modification
 acte de base
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
 
 Adoption
 25.06.2015
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
 
 9
 
 2015_066
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+
+181.1
+
+Médiation administrative – L
+Elément touché
+Art. 12 al. 2a
+Art. 12 al. 3
+Art. 13
+Art. 13 al. 3
+Art. 14
+Art. 16 al. 2
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 5
+
+Type de
+modification
+introduit
+modifié
+titre modifié
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+
+Adoption
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+
+10
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "181.1"
 title: "Gesetz über die Mediation für Verwaltungsangelegenheiten"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/211145/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 181.1
 Gesetz über die Mediation für Verwaltungsangelegenheiten
 (MedG)
-vom 25.06.2015 (Fassung in Kraft getreten am 01.01.2017)
+vom 25.06.2015 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 119 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -419,29 +419,298 @@ Ombudsgesetz
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 25.06.2015
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
 
 Berührtes Element
 Erlass
+Erlasstitel
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 2a
+Art. 12 Abs. 3
+Art. 13
+Art. 13 Abs. 3
+Art. 14
+Art. 16 Abs. 2
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 5
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
 2015_066
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+
+Inkrafttreten
+01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2015_066
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Erlasstitel
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 2a
+Art. 12 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Beschluss
 25.06.2015
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
 
 10
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2017
-2015_066
+181.1
+
+Ombudsgesetz
+Berührtes Element
+Art. 13
+Art. 13 Abs. 3
+Art. 14
+Art. 16 Abs. 2
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 5
+
+Änderungstyp
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+
+Beschluss
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+
+11
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
