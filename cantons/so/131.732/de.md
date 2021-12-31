@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2021"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2022"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5015/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "lexwork"
 ---
 
 131.732
 
-Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2021\*
+Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2022\*
 
-Vom 01.09.2015 (Stand 01.01.2021)
+Vom 01.09.2015 (Stand 01.01.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>1</sup> Die Prozentanteile der einzelnen Städte betragen:
 
-- a)\* für Solothurn: 55.08 Prozent;
-- b)\* für Grenchen: 8.99 Prozent;
-- c)\* für Olten: 35.93 Prozent.
+- a)\* für Solothurn: 54.46 Prozent;
+- b)\* für Grenchen: 9.12 Prozent;
+- c)\* für Olten: 36.42 Prozent.
 
 ###### § 5<sup>bis</sup>\* Arbeitsmarktlicher Lastenausgleich
 
@@ -77,13 +77,13 @@ beschliesst:
 
 <sup>1</sup> Die Grundbeiträge für die einzelnen Lastenausgleiche betragen:
 
-- a) für die Strassenlänge pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'000'000 Franken;
-- b) für die Fläche pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'000'000 Franken;
-- c) für die EL-Quote beim soziodemografischen Lastenausgleich: 4'500'000 Franken;
-- d) für die Ausländerquote beim soziodemografischen Lastenausgleich: 4'500'000 Franken;
+- a)\* für die Strassenlänge pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'500'000 Franken;
+- b)\* für die Fläche pro Einwohner beim geografisch-topografischen Lastenausgleich: 5'500'000 Franken;
+- c)\* für die EL-Quote beim soziodemografischen Lastenausgleich: 5'000'000 Franken;
+- d)\* für die Ausländerquote beim soziodemografischen Lastenausgleich: 5'000'000 Franken;
 - e)\* für die Zentrumslastenabgeltung: 1'150'000 Franken;
-- f)\* für eine überdurchschnittliche Anzahl an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 16’965’000 Franken;
-- g)\* für eine überdurchschnittliche Anzahl an Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 1’885’000 Franken.
+- f)\* für eine überdurchschnittliche Anzahl an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 19’080’000 Franken;
+- g)\* für eine überdurchschnittliche Anzahl an Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit Sitz in der betreffenden Gemeinde pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 2’120’000 Franken.
 
 # 2. …\*
 
@@ -151,6 +151,16 @@ GS 2015, 44
 | 08.09.2020 | 01.01.2021 | § 6 Abs. 1, e) | geändert | GS 2020, 51 |
 | 08.09.2020 | 01.01.2021 | § 6 Abs. 1, f) | eingefügt | GS 2020, 51 |
 | 08.09.2020 | 01.01.2021 | § 6 Abs. 1, g) | eingefügt | GS 2020, 51 |
+| 31.08.2021 | 01.01.2022 | Erlasstitel | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 5 Abs. 1, a) | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 5 Abs. 1, b) | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 5 Abs. 1, c) | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 6 Abs. 1, a) | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 6 Abs. 1, b) | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 6 Abs. 1, c) | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 6 Abs. 1, d) | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 6 Abs. 1, f) | geändert | GS 2021, 40 |
+| 31.08.2021 | 01.01.2022 | § 6 Abs. 1, g) | geändert | GS 2021, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -162,6 +172,7 @@ GS 2015, 44
 | Erlasstitel | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | Erlasstitel | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | Erlasstitel | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
+| Erlasstitel | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 1 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 2 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
@@ -174,19 +185,28 @@ GS 2015, 44
 | § 5 Abs. 1, a) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | § 5 Abs. 1, a) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 5 Abs. 1, a) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
+| § 5 Abs. 1, a) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 5 Abs. 1, b) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, b) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | § 5 Abs. 1, b) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 5 Abs. 1, b) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
+| § 5 Abs. 1, b) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 5 Abs. 1, c) | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 5 Abs. 1, c) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, c) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | § 5 Abs. 1, c) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 5 Abs. 1, c) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
+| § 5 Abs. 1, c) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 5<sup>bis</sup> | 08.09.2020 | 01.01.2021 | eingefügt | GS 2020, 51 |
+| § 6 Abs. 1, a) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
+| § 6 Abs. 1, b) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
+| § 6 Abs. 1, c) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
+| § 6 Abs. 1, d) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 6 Abs. 1, e) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
 | § 6 Abs. 1, f) | 08.09.2020 | 01.01.2021 | eingefügt | GS 2020, 51 |
+| § 6 Abs. 1, f) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 6 Abs. 1, g) | 08.09.2020 | 01.01.2021 | eingefügt | GS 2020, 51 |
+| § 6 Abs. 1, g) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | Titel 2. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 29 |
 | § 7 | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 29 |
 | Titel 3. | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
