@@ -4,20 +4,20 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Legge federale del 6 ottobre 2006 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20190701/it/xml/fedlex-data-admin-ch-eli-cc-2007-138-20190701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-138-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 951.25
 
-Legge federale<br>sugli aiuti finanziari alle organizzazioni che <br>concedono fideiussioni alle piccole e medie imprese
+Legge federale<br>sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese
 
-del 6 ottobre 2006 (Stato 1° luglio 2019)
+del 6 ottobre 2006 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 103 della Costituzione federale[^1];<br>visto il rapporto della Commissione dell’economia e dei tributi del Consiglio <br>nazionale del 15 novembre 2005[^2];<br>visto il parere del Consiglio federale del 10 marzo 2006[^3],
+visto l’articolo 103 della Costituzione federale[^1];<br>visto il rapporto della Commissione dell’economia e dei tributi del Consiglio nazionale del 15 novembre 2005[^2];<br>visto il parere del Consiglio federale del 10 marzo 2006[^3],
 
 decreta:
 
@@ -85,7 +85,7 @@ Gli aiuti finanziari sono versati:
 
 ###### Art. 8[^12] Finanziamento
 
-<sup>1</sup> L’Assemblea federale stanzia con decreto federale semplice crediti quadro limitati nel tempo per finanziare mutui di grado posteriore secondo l’articolo 5 capoverso 2.
+<sup>1</sup> L’Assemblea federale stanzia con decreto federale semplice crediti d’impegno[^13] limitati nel tempo per finanziare mutui di grado posteriore secondo l’articolo 5 capoverso 2.
 
 <sup>2</sup> Il volume netto delle fideiussioni che fruiscono della copertura delle perdite secondo l’articolo 6 capoverso 2 non può superare i 600 milioni di franchi.
 
@@ -95,7 +95,7 @@ Gli aiuti finanziari sono versati:
 
 ###### Art. 9 Riconoscimento e sorveglianza
 
-<sup>1</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^13] riconosce su richiesta le organizzazioni che adempiono le condizioni di cui agli articoli 3 e 4. Il riconoscimento può essere vincolato a oneri.
+<sup>1</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^14] riconosce su richiesta le organizzazioni che adempiono le condizioni di cui agli articoli 3 e 4. Il riconoscimento può essere vincolato a oneri.
 
 <sup>2</sup> Il DEFR sorveglia il rispetto delle condizioni e degli oneri. Le organizzazioni beneficiarie gli mettono a disposizione le informazioni necessarie a tal fine.
 
@@ -123,17 +123,17 @@ Il Consiglio federale riferisce periodicamente all’Assemblea federale sull’a
 
 ###### Art. 13 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> Il decreto federale del 22 giugno 1949[^14] inteso a promuovere le cooperative di fideiussione delle arti e mestieri è abrogato.
+<sup>1</sup> Il decreto federale del 22 giugno 1949[^15] inteso a promuovere le cooperative di fideiussione delle arti e mestieri è abrogato.
 
 <sup>2</sup> Le leggi qui appresso sono modificate come segue:
 
-…[^15]
+…[^16]
 
 ###### Art. 14 Disposizione transitoria
 
-Le fideiussioni concesse prima dell’entrata in vigore della presente legge continuano ad essere rette dal decreto federale del 22 giugno 1949[^16] inteso a promuovere le cooperative di fideiussione delle arti e mestieri.
+Le fideiussioni concesse prima dell’entrata in vigore della presente legge continuano ad essere rette dal decreto federale del 22 giugno 1949[^17] inteso a promuovere le cooperative di fideiussione delle arti e mestieri.
 
-###### Art. 14a[^17] Disposizione transitoria della modifica del 14 dicembre 2018
+###### Art. 14a[^18] Disposizione transitoria della modifica del 14 dicembre 2018
 
 I contratti di fideiussione in corso all’entrata in vigore della modifica del 14 dicembre 2018 rimangono in essere conformemente al diritto anteriore fino alla loro scadenza ordinaria.
 
@@ -143,7 +143,7 @@ I contratti di fideiussione in corso all’entrata in vigore della modifica del 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: <br>Art. 1–12: 15 marzo 2007[^18]<br>Art. 13–15: 15 luglio 2007[^19]
+Data dell’entrata in vigore: <br>Art. 1–12: 15 marzo 2007[^19]<br>Art. 13–15: 15 luglio 2007[^20]
 
 [^1]: RS 101
 [^2]: FF 2006 2771
@@ -157,10 +157,11 @@ Data dell’entrata in vigore: <br>Art. 1–12: 15 marzo 2007[^18]<br>Art. 13–
 [^10]: RS 837.0
 [^11]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
 [^12]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
-[^13]: Nuova espr. giusta il n. I 37 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
-[^14]: [RU 1949 II 1691, 1968 105]
-[^15]: Le mod. possono essere consultate alla RU 2007 693.
-[^16]: [RU 1949 II 1691, 1968 105]
-[^17]: Introdotto dal n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
-[^18]: DCF del 28 feb. 2007.
-[^19]: Art. unico cpv. 1 dell’O del 27 giu. 2007 (RU 2007 3363).
+[^13]: Nuova espr. giusta l’all. n. 11 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^14]: Nuova espr. giusta il n. I 37 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^15]: [RU 1949 II 1691, 1968 105]
+[^16]: Le mod. possono essere consultate alla RU 2007 693.
+[^17]: [RU 1949 II 1691, 1968 105]
+[^18]: Introdotto dal n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^19]: DCF del 28 feb. 2007.
+[^20]: Art. unico cpv. 1 dell’O del 27 giu. 2007 (RU 2007 3363).
