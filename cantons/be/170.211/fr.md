@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192533/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211490/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales (OCR)
-du 24.10.2007 (état au 01.01.2021)
+du 24.10.2007 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéa 1 de la loi du 16 mars 1998 sur les communes (LCo 1)),
@@ -75,8 +75,8 @@ Les périmètres des conférences régionales et l’appartenance des communes
 à une conférence régionale sont précisés à l’annexe 1.
 2
 
-Toutes les communes sises dans le périmètre d’une conférence régionale font
-partie de celle-ci.
+Toutes les communes sises dans le périmètre d’une conférence régionale
+font partie de celle-ci.
 Art. 5
 Double affiliation
 1
@@ -254,13 +254,9 @@ de l'arrondissement administratif de Berne-Mittelland (région administrative de
 Berne-Mittelland) qui comprend les communes énumérées ci-dessous.
 2
 
-Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gerzensee,
-Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Mattstetten, Meikirch,
-Mirchel, Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Oberbalm,
-Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg,
-Rubigen, Rüeggisberg, Rüschegg, Schwarzenburg, Stettlen, Thurnen, Toffen,
-Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil,
-Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
+Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg,
+Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Mattstetten, Meikirch, Mirchel, Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen,
+Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Oberbalm, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg, Rubigen, Rüeggisberg, Rüschegg, Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
 Art. A1-5 Conférence régionale de Thoune-Oberland occidental
 1
 Périmètre: La conférence régionale de Thoune-Oberland occidental englobe
@@ -332,6 +328,7 @@ Décision
 14.10.2020
 14.10.2020
 16.12.2020
+20.10.2021
 
 Entrée en vigueur
 01.01.2008
@@ -367,6 +364,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
 
 Elément
 
@@ -407,8 +405,10 @@ Art. 9 al. 2
 Art. A1-2 al. 2
 Art. A1-3 al. 2
 Art. A1-4 al. 2
+Art. A1-4 al. 2
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -475,6 +475,7 @@ modifié
 20-104
 20-104
 20-141
+21-089
 
 9
 
@@ -502,6 +503,7 @@ Art. A1-2 al. 2
 Art. A1-2 al. 2
 Art. A1-3 al. 2
 Art. A1-3 al. 2
+Art. A1-4 al. 2
 Art. A1-4 al. 2
 Art. A1-4 al. 2
 Art. A1-4 al. 2
@@ -549,6 +551,7 @@ Art. A1-6 al. 2
 28.11.2018
 06.11.2019
 16.12.2020
+20.10.2021
 06.11.2013
 06.11.2019
 06.11.2013
@@ -584,6 +587,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2014
 01.01.2020
 01.01.2014
@@ -593,6 +597,7 @@ Modification
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -656,6 +661,7 @@ modifié
 18-101
 19-068
 20-141
+21-089
 13-98
 19-068
 13-98

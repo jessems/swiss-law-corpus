@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192533/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Regionalkonferenzen (RKV)
-vom 24.10.2007 (Stand 01.01.2021)
+vom 24.10.2007 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absatz 1 des Gemeindegesetzes vom 16. März 1998
@@ -70,8 +70,7 @@ Die Gebiete der Regionalkonferenzen und die Zugehörigkeit der Gemeinden
 zu einer Regionalkonferenz ergeben sich aus Anhang 1.
 2
 
-Alle Gemeinden in einem Gebiet gehören der betreffenden Regionalkonferenz
-an.
+Alle Gemeinden in einem Gebiet gehören der betreffenden Regionalkonferenz an.
 Art. 5
 Doppelmitgliedschaften
 1
@@ -253,11 +252,9 @@ Verwaltungskreises Bern-Mittelland (Verwaltungsregion Bern-Mittelland) mit
 den nachfolgend aufgeführten Gemeinden.
 2
 
-Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gerzensee,
-Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Mattstetten, Meikirch,
-Mirchel, Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Oberbalm,
-Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg,
-Rubigen, Rüeggisberg, Rüschegg, Schwarzenburg, Stettlen, Thurnen, Toffen,
+Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg,
+Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Mattstetten, Meikirch, Mirchel, Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen,
+Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Oberbalm, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg, Rubigen, Rüeggisberg, Rüschegg, Schwarzenburg, Stettlen, Thurnen, Toffen,
 Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil,
 Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
 Art. A1-5 Regionalkonferenz Thun Oberland-West
@@ -278,8 +275,7 @@ Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wa
 
 Art. A1-6 Regionalkonferenz Oberland-Ost
 1
-Perimeter: Die Regionalkonferenz Oberland-Ost umfasst das Gebiet des Verwaltungskreises Interlaken-Oberhasli (als Teil der Verwaltungsregion Oberland)
-mit den nachfolgend aufgeführten Gemeinden.
+Perimeter: Die Regionalkonferenz Oberland-Ost umfasst das Gebiet des Verwaltungskreises Interlaken-Oberhasli (als Teil der Verwaltungsregion Oberland) mit den nachfolgend aufgeführten Gemeinden.
 2
 
 Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz,
@@ -331,6 +327,7 @@ Beschluss
 14.10.2020
 14.10.2020
 16.12.2020
+20.10.2021
 
 Inkrafttreten
 01.01.2008
@@ -366,6 +363,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
 
 Element
 Erlass
@@ -401,9 +399,11 @@ Art. 9 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-3 Abs. 2
 Art. A1-4 Abs. 2
+Art. A1-4 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -471,6 +471,7 @@ BAG-Fundstelle
 20-104
 20-104
 20-141
+21-089
 
 9
 
@@ -495,6 +496,7 @@ Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-3 Abs. 2
 Art. A1-3 Abs. 2
+Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
@@ -543,6 +545,7 @@ Beschluss
 28.11.2018
 06.11.2019
 16.12.2020
+20.10.2021
 06.11.2013
 06.11.2019
 06.11.2013
@@ -578,12 +581,14 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2014
 01.01.2020
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -648,6 +653,7 @@ BAG-Fundstelle
 18-101
 19-068
 20-141
+21-089
 13-98
 19-068
 13-98
