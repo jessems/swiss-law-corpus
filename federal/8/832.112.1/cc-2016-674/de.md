@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/674"
 title: "Verordnung vom 19. Oktober 2016 über den Risikoausgleich in der Krankenversicherung (VORA)"
 short: "VORA"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/674/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-674-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/674/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-674-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Risikoausgleich in der Krankenversicherung
 
 (VORA)
 
-vom 19. Oktober 2016 (Stand am 1. Januar 2021)
+vom 19. Oktober 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -108,7 +108,7 @@ Eine versicherte Person erfüllt die Voraussetzungen für die Einteilung in eine
 Für die Gruppierung der Daten und die Berechnung des Risikoausgleichs muss der Versicherer der gemeinsamen Einrichtung nach deren Weisungen pro versicherte Person und für jede Deckungsperiode auf eigene Kosten folgende Daten liefern:
 
 - a. Wohnkanton;
-- b. Versichertennummer der AHV nach Artikel 83 KVG in pseudonymisierter Form;
+- b. AHV-Nummer[^8] in pseudonymisierter Form;
 - c. Geburtsjahr;
 - d. Geschlecht;
 - e. Aufenthalt in einem Spital oder Pflegeheim;
@@ -119,19 +119,19 @@ Für die Gruppierung der Daten und die Berechnung des Risikoausgleichs muss der 
 
 <sup>2</sup> Er gliedert die Daten in zwei Datensätze. Der erste Datensatz enthält die Daten für das Jahr vor der Datenlieferung, der zweite diejenigen für das vorletzte Jahr vor der Datenlieferung.
 
-<sup>3</sup> Die Versicherer müssen die Daten bis zum 31. März liefern.[^8]
+<sup>3</sup> Die Versicherer müssen die Daten bis zum 31. März liefern.[^9]
 
-<sup>4</sup> Für die Datenlieferung zu berücksichtigen sind die bis einen Monat vor Ablauf der Frist nach Absatz 3 abgerechneten Leistungen und erfassten Änderungen des Versichertenbestandes, die das für die Datenerhebung massgebliche Kalenderjahr betreffen.[^9]
+<sup>4</sup> Für die Datenlieferung zu berücksichtigen sind die bis einen Monat vor Ablauf der Frist nach Absatz 3 abgerechneten Leistungen und erfassten Änderungen des Versichertenbestandes, die das für die Datenerhebung massgebliche Kalenderjahr betreffen.[^10]
 
 ###### Art. 7 Daten nicht mehr aktiver Versicherer
 
-<sup>1</sup> Versicherer, deren Vermögen und Versichertenbestand durch Vertrag auf einen anderen Versicherer nach den Artikeln 2 und 3 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^10] (KVAG) übertragen wurden, müssen keine Daten für den Risikoausgleich liefern. An ihrer Stelle müssen die übernehmenden Versicherer die Daten für den Risikoausgleich liefern.
+<sup>1</sup> Versicherer, deren Vermögen und Versichertenbestand durch Vertrag auf einen anderen Versicherer nach den Artikeln 2 und 3 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^11] (KVAG) übertragen wurden, müssen keine Daten für den Risikoausgleich liefern. An ihrer Stelle müssen die übernehmenden Versicherer die Daten für den Risikoausgleich liefern.
 
 <sup>2</sup> Für Versicherer, denen in den letzten beiden Jahren vor dem Ausgleichsjahr die Bewilligung entzogen wurde, deren Vermögen und Versichertenbestand aber nicht durch Vertrag auf einen anderen Versicherer nach den Artikeln 2 und 3 KVAG übertragen wurde, müssen die für die Liquidation des Versicherers zuständigen Dritten die Daten für den Risikoausgleich liefern.
 
 ###### Art. 8 Kontrolle der Daten
 
-<sup>1</sup> Die Revisionsstellen der Versicherer reichen der gemeinsamen Einrichtung bis zum 15. April einen Bericht über die Richtigkeit und Vollständigkeit der nach Artikel 6 gelieferten Daten ein.[^11]
+<sup>1</sup> Die Revisionsstellen der Versicherer reichen der gemeinsamen Einrichtung bis zum 15. April einen Bericht über die Richtigkeit und Vollständigkeit der nach Artikel 6 gelieferten Daten ein.[^12]
 
 <sup>2</sup> Die gemeinsame Einrichtung überprüft mit den von ihr für diese Aufgabe bezeichneten Revisionsstellen die Richtigkeit und Vollständigkeit der gelieferten Daten mittels Stichproben.
 
@@ -149,11 +149,11 @@ Für die Gruppierung der Daten und die Berechnung des Risikoausgleichs muss der 
 
 Bei der Festlegung der Versichertenstände nicht berücksichtigt werden:
 
-- a. im Ausland wohnhafte Personen, die auf vertraglicher Basis nach den Artikeln 7*a* und 132 Absatz 3 der Verordnung vom 27. Juni 1995[^12] über die Krankenversicherung (KVV) versichert sind;
+- a. im Ausland wohnhafte Personen, die auf vertraglicher Basis nach den Artikeln 7*a* und 132 Absatz 3 der Verordnung vom 27. Juni 1995[^13] über die Krankenversicherung (KVV) versichert sind;
 - b. Versicherte nach Artikel 1 Absatz 2 Buchstaben d und e KVV;
 - c. Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige ohne Aufenthaltsbewilligung, die sich in der Schweiz aufhalten und Sozialhilfe beziehen;
 - d. Versicherte nach den Artikeln 4 und 5 KVV, sofern bei ihnen nicht eine Prämie für Versicherte mit Wohnort in der Schweiz erhoben wird;
-- e. Versicherte, die gestützt auf das Übereinkommen vom 30. November 1979[^13] über die Soziale Sicherheit der Rheinschiffer der schweizerischen Krankenversicherung unterstellt sind;
+- e. Versicherte, die gestützt auf das Übereinkommen vom 30. November 1979[^14] über die Soziale Sicherheit der Rheinschiffer der schweizerischen Krankenversicherung unterstellt sind;
 - f. Versicherte, die am 31. Dezember des betreffenden Jahres unter 19 Jahre alt sind.
 
 ###### Art. 10 Zusammenführen der Datensätze und Gruppierung der Daten
@@ -167,7 +167,7 @@ Bei der Festlegung der Versichertenstände nicht berücksichtigt werden:
 Stellt sie aufgrund der Daten fest, dass eine versicherte Person im selben Kalenderjahr 13 oder mehr Versicherungsmonate aufweist, so meldet sie jedem betroffenen Versicherer:
 
 - a. die entsprechende Zeilennummer der Datenlieferung der betroffenen Versicherer;
-- b. Name und Kennnummer des oder der anderen Versicherer.[^14]
+- b. Name und Kennnummer des oder der anderen Versicherer.[^15]
 
 ###### Art. 11 Einteilung der Versicherten in Risikogruppen
 
@@ -177,7 +177,7 @@ Die gemeinsame Einrichtung teilt die Versicherten pro Kanton nach Alter und Gesc
 
 <sup>1</sup> Die gemeinsame Einrichtung teilt aufgrund der Daten zu den abgegebenen Arzneimitteln die Versicherten in die entsprechenden PCG ein, wenn sie die Voraussetzungen nach Artikel 5 Absatz 2 erfüllen.
 
-<sup>2</sup> Sie teilt Versicherte in eine kombinierte PCG ein, wenn sie in beide PCG, aus denen die kombinierte PCG gebildet ist, eingeteilt sind.[^15]
+<sup>2</sup> Sie teilt Versicherte in eine kombinierte PCG ein, wenn sie in beide PCG, aus denen die kombinierte PCG gebildet ist, eingeteilt sind.[^16]
 
 ###### Art. 13 Berechnung der Gruppendurchschnitte
 
@@ -206,13 +206,13 @@ Im Jahr, das dem Ausgleichsjahr folgt, werden die erwarteten Gesamtnettoleistung
 
 ###### Art. 15 Zuschläge für PCG
 
-<sup>1</sup> Die Versicherer erhalten für ihre Versicherten mit einem erhöhten Krankheitsrisiko aufgrund des Indikators PCG Zuschläge für PCG. Für nicht eigenständige PCG erhalten sie keinen Zuschlag.[^16]
+<sup>1</sup> Die Versicherer erhalten für ihre Versicherten mit einem erhöhten Krankheitsrisiko aufgrund des Indikators PCG Zuschläge für PCG. Für nicht eigenständige PCG erhalten sie keinen Zuschlag.[^17]
 
 <sup>2</sup> Ist eine versicherte Person in mehrere PCG eingeteilt, unter denen es eine Hierarchisierung gibt, so erhält der Versicherer den Zuschlag nur für die hierarchisch höchste PCG.
 
 <sup>3</sup> Ist eine versicherte Person in mehrere PCG eingeteilt, unter denen es keine Hierarchisierung gibt, so erhält der Versicherer den Zuschlag für alle PCG, in die die versicherte Person eingeteilt ist.
 
-<sup>4</sup> Ist eine versicherte Person in eine kombinierte PCG eingeteilt, so erhält der Versicherer den Zuschlag nur für die kombinierte PCG, nicht aber für die einzelnen PCG, aus denen die kombinierte PCG gebildet ist.[^17]
+<sup>4</sup> Ist eine versicherte Person in eine kombinierte PCG eingeteilt, so erhält der Versicherer den Zuschlag nur für die kombinierte PCG, nicht aber für die einzelnen PCG, aus denen die kombinierte PCG gebildet ist.[^18]
 
 ###### Art. 16 Festlegung derZuschläge für PCG
 
@@ -239,7 +239,7 @@ Die Zuschläge für PCG werden durch eine Anpassung der Abgabe- und Beitragssät
 
 <sup>3</sup> Sie erhalten für ihre Versicherten einer Risikogruppe, bei welcher der modifizierte Gruppendurchschnitt über dem Gesamtdurchschnitt nach Artikel 14 liegt, einen Beitragssatz, welcher der Differenz zwischen dem modifizierten Gruppendurchschnitt und dem Gesamtdurchschnitt entspricht.
 
-###### Art. 18a[^18] Berechnung der Entlastung für junge Erwachsene
+###### Art. 18a[^19] Berechnung der Entlastung für junge Erwachsene
 
 <sup>1</sup> Die Entlastung nach Artikel 16*a* KVG beträgt pro Kanton 50 Prozent der Differenz zwischen der Summe der Risikoabgaben aller Versicherer für die jungen Erwachsenen und der Summe der Ausgleichsbeiträge und Zuschläge für PCG aller Versicherer für die jungen Erwachsenen.
 
@@ -252,7 +252,7 @@ Die Zuschläge für PCG werden durch eine Anpassung der Abgabe- und Beitragssät
 Die gemeinsame Einrichtung berechnet pro Kanton:
 
 - a. die Entlastung und den Anteil jedes Versicherers an der Entlastung;
-- b. den Anteil jedes Versicherers an der Finanzierung der Entlastung.[^19]
+- b. den Anteil jedes Versicherers an der Finanzierung der Entlastung.[^20]
 
 # 4. Abschnitt: Risikoausgleichszahlungen
 
@@ -263,7 +263,7 @@ Die gemeinsame Einrichtung berechnet pro Kanton:
 Für den Risikoausgleich jedes Ausgleichsjahres leistet beziehungsweise erhält jeder Versicherer:
 
 - a. eine Akontozahlung, die der Hälfte der Risikoabgabe oder des Ausgleichsbeitrags entspricht, die er für den Risikoausgleich des vorletzten Kalenderjahres vor dem Ausgleichsjahr geleistet beziehungsweise erhalten hat;
-- b.[^20] eine Schlusszahlung aufgrund der Berechnung nach den Artikeln 9–18*a*, abzüglich der bereits geleisteten Akontozahlung.
+- b.[^21] eine Schlusszahlung aufgrund der Berechnung nach den Artikeln 9–18*a*, abzüglich der bereits geleisteten Akontozahlung.
 
 <sup>2</sup>
 
@@ -288,13 +288,13 @@ Nicht zulässig sind:
 - a. die Verrechnung von Forderungen und Schulden von Versicherern aus dem Risikoausgleich unterschiedlicher Jahre sowie aus Akonto- und Schlusszahlungen;
 - b. die Verrechnung von Forderungen und Schulden unterschiedlicher Versicherer, mit Ausnahme der Verrechnung von Forderungen und Schulden unterschiedlicher Versicherer bei deren späterer Fusion.
 
-<sup>6</sup> Die im Rahmen der Akontozahlung gegenüber der Berechnung nach den Artikeln 9–18*a* zu viel oder zu wenig bezahlten Beträge sind zu verzinsen. Die Verzinsung erfolgt jeweils bezogen auf die Ein- und Auszahlungstermine für die Akontozahlung und die Schlusszahlung sowie unter Berücksichtigung der effektiv erhaltenen oder bezahlten Beiträge. Der Zins entspricht der Rendite der Bundesobligationen, soweit diese positiv ist. Die gemeinsame Einrichtung vergütet und fordert die Zinsen bis zum 31. Dezember des Jahres, das dem Ausgleichsjahr folgt.[^21]
+<sup>6</sup> Die im Rahmen der Akontozahlung gegenüber der Berechnung nach den Artikeln 9–18*a* zu viel oder zu wenig bezahlten Beträge sind zu verzinsen. Die Verzinsung erfolgt jeweils bezogen auf die Ein- und Auszahlungstermine für die Akontozahlung und die Schlusszahlung sowie unter Berücksichtigung der effektiv erhaltenen oder bezahlten Beiträge. Der Zins entspricht der Rendite der Bundesobligationen, soweit diese positiv ist. Die gemeinsame Einrichtung vergütet und fordert die Zinsen bis zum 31. Dezember des Jahres, das dem Ausgleichsjahr folgt.[^22]
 
 <sup>7</sup> Versicherer, welche die geschuldeten Zahlungen nicht fristgerecht leisten, schulden der gemeinsamen Einrichtung einen Verzugszins von 5 Prozent pro Jahr.
 
 # 5. Abschnitt: Saldoabrechnungen, Information und Korrekturen
 
-###### Art. 20[^22] Saldoabrechnung und Information
+###### Art. 20[^23] Saldoabrechnung und Information
 
 <sup>1</sup>
 
@@ -347,11 +347,11 @@ Sie erstellt nach jeder Berechnung des Risikoausgleichs eine Statistik über:
 - c. die Abgabe- und Beitragssätze für die Risikogruppen: nach Kantonen;
 - d. die Zuschläge für PCG;
 - e. die Entlastung der Versicherer pro junge erwachsene Person: nach Kantonen;
-- f. die Belastung der Versicherer pro versicherte Person, die 26 Jahre und älter ist, aufgrund der Überwälzung der Anteile der Versicherer an der Finanzierung der Entlastung: nach Kantonen.[^23]
+- f. die Belastung der Versicherer pro versicherte Person, die 26 Jahre und älter ist, aufgrund der Überwälzung der Anteile der Versicherer an der Finanzierung der Entlastung: nach Kantonen.[^24]
 
 <sup>3</sup> Sie erstellt jährlich einen Bericht über die Durchführung des Risikoausgleichs.
 
-<sup>4</sup> Die Statistik und der Bericht sind jährlich bis zum 10. Juni zu veröffentlichen.[^24]
+<sup>4</sup> Die Statistik und der Bericht sind jährlich bis zum 10. Juni zu veröffentlichen.[^25]
 
 <sup>5</sup> Die gemeinsame Einrichtung und das BAG legen den Inhalt der Statistik und des Berichts gemeinsam fest.
 
@@ -361,7 +361,7 @@ Die gemeinsame Einrichtung veröffentlicht zum Zweck der Berechnung der Prämien
 
 - a. Versicherungsmonate: nach Kantonen und für die ganze Schweiz;
 - b. Bruttoleistungen: nach Kantonen und für die ganze Schweiz;
-- c. Kostenbeteiligungen: nach Kantonen und für die ganze Schweiz.[^25]
+- c. Kostenbeteiligungen: nach Kantonen und für die ganze Schweiz.[^26]
 
 # 7. Abschnitt: Finanzierung
 
@@ -400,13 +400,13 @@ Die Versicherer sind verpflichtet, jährlich die notwendigen Rechnungsabgrenzung
 
 <sup>1</sup> Die gemeinsame Einrichtung ist, ausser gegenüber dem BAG und ihren eigenen Revisionsstellen, zur Geheimhaltung der Daten verpflichtet, die Rückschlüsse auf den Versicherer zulassen. Dritte, die mit der Bearbeitung der Daten beauftragt werden, sind ebenfalls zur Geheimhaltung der Daten verpflichtet.
 
-<sup>2</sup> Die gemeinsame Einrichtung darf die bei den Versicherern erhobenen Daten nur für die Durchführung des Risikoausgleichs, die Erstellung der Statistik, die Kontrolle der Daten und die Meldung nach Artikel 10 Absatz 3 verwenden.[^26]
+<sup>2</sup> Die gemeinsame Einrichtung darf die bei den Versicherern erhobenen Daten nur für die Durchführung des Risikoausgleichs, die Erstellung der Statistik, die Kontrolle der Daten und die Meldung nach Artikel 10 Absatz 3 verwenden.[^27]
 
 <sup>3</sup> Bei der Verwendung der Daten sind die gemeinsame Einrichtung und das BAG jeweils dafür verantwortlich, dass die Anonymität der Versicherten gewahrt ist.
 
 ###### Art. 27 Verfahren und Rechtspflege
 
-Bei Streitigkeiten zwischen einem Versicherer und der gemeinsamen Einrichtung über die Durchführung des Risikoausgleichs entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^27] über das Verwaltungsverfahren.
+Bei Streitigkeiten zwischen einem Versicherer und der gemeinsamen Einrichtung über die Durchführung des Risikoausgleichs entscheidet die gemeinsame Einrichtung in der Form einer Verfügung im Sinne von Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^28] über das Verwaltungsverfahren.
 
 ###### Art. 28 Fakturierung des Mehraufwands und Ordnungsmassnahmen
 
@@ -432,11 +432,11 @@ Das BAG führt eine begleitende wissenschaftliche Untersuchung durch. Zu untersu
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 12. April 1995[^28] über den Risikoausgleich in der Krankenversicherung wird aufgehoben.
+Die Verordnung vom 12. April 1995[^29] über den Risikoausgleich in der Krankenversicherung wird aufgehoben.
 
 ###### Art. 31 Änderung eines anderen Erlasses
 
-...[^29]
+…[^30]
 
 ###### Art. 32 Übergangsbestimmungen
 
@@ -457,25 +457,26 @@ Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 [^5]: Fassung gemäss Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
 [^6]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
 [^7]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
-[^8]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
+[^8]: Ausdruck gemäss Anhang Ziff. II 39 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^9]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
-[^10]: SR 832.12
-[^11]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
-[^12]: SR 832.102
-[^13]: SR 0.831.107
-[^14]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
-[^15]: Eingefügt durch Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
-[^16]: Fassung gemäss Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
-[^17]: Eingefügt durch Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
+[^10]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
+[^11]: SR 832.12
+[^12]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
+[^13]: SR 832.102
+[^14]: SR 0.831.107
+[^15]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
+[^16]: Eingefügt durch Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
+[^17]: Fassung gemäss Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
 [^18]: Eingefügt durch Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
-[^19]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
-[^20]: Fassung gemäss Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
+[^19]: Eingefügt durch Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
+[^20]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
 [^21]: Fassung gemäss Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
-[^22]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
+[^22]: Fassung gemäss Ziff. I der V vom 11. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 1847).
 [^23]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
 [^24]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
-[^25]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
-[^26]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
-[^27]: SR 172.021
-[^28]: [AS 1995 1371, 1998 1841, 2001 140, 2002 925, 2004 5079, 2005 5643, 2006 4705 Ziff. II 96 4739 Ziff. I 6, 2007 4477 Ziff. IV 52, 2009 4761, 2010 6163, 2011 5291, 2013 789, 2014 3481]
-[^29]: Die Änderung kann unter AS 2016 4059 konsultiert werden.
+[^25]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
+[^26]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
+[^27]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3917).
+[^28]: SR 172.021
+[^29]: [AS 1995 1371; 1998 1841; 2001 140; 2002 925; 2004 5079; 2005 5643; 2006 4705 Ziff. II 96, 4739 Ziff. I 6; 2007 4477 Ziff. IV 52; 2009 4761; 2010 6163; 2011 5291; 2013 789; 2014 3481]
+[^30]: Die Änderung kann unter AS 2016 4059 konsultiert werden.
