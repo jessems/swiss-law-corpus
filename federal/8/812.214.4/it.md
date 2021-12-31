@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Ordinanza del 31 ottobre 2018 concernente il sistema d'informazione sugli antibiotici nella medicina veterinaria (O-SIAMV)"
 short: "O-SIAMV"
 lang: "it"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20191001/it/xml/fedlex-data-admin-ch-eli-cc-2018-702-20191001-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il sistema d’informazione sugli antibiotici <br>nell
 
 (O-SIAMV)
 
-del 31 ottobre 2018 (Stato 1° ottobre 2019)
+del 31 ottobre 2018 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -85,7 +85,7 @@ Nell’ambito dei loro compiti legali, le seguenti autorità e persone possono c
 - c. i veterinari: dati sull’uso che concernono il loro studio veterinario o la loro clinica veterinaria;
 - d. i titolari delle omologazioni: dati sullo smercio che li concernono.
 
-<sup>3</sup> I detentori di animali da reddito possono accedere online ai dati sull’uso di cui all’articolo 2 capoverso 1 lettera b numero 1 che li concernono tramite la banca dati sul traffico di animali (BDTA) di cui all’ordinanza BDTA del 26 ottobre 2011[^5]. I detentori di animali da reddito senza accesso alla BDTA possono ottenere i dati dall’USAV.
+<sup>3</sup> I detentori di animali da reddito possono accedere online ai dati sull’uso di cui all’articolo 2 capoverso 1 lettera b numero 1 che li concernono tramite la banca dati sul traffico di animali (BDTA) ai sensi dell’ordinanza del 3 novembre 2021[^5] concernente Identitas AG e la banca dati sul traffico di animali. I detentori di animali da reddito senza accesso alla BDTA possono ottenere i dati dall’USAV.[^6]
 
 ###### Art. 4 Obblighi di notifica
 
@@ -116,9 +116,9 @@ L’Istituto svizzero per gli agenti terapeutici trasmette all’USAV:
 
 ###### Art. 5 Dati da altri sistemi d’informazione
 
-<sup>1</sup> I dati sui titolari delle omologazioni, sugli studi veterinari e sulle cliniche veterinarie sono accessibili dal registro IDI di cui all’ordinanza del 26 gennaio 2011[^6] sul numero d’identificazione delle imprese.
+<sup>1</sup> I dati sui titolari delle omologazioni, sugli studi veterinari e sulle cliniche veterinarie sono accessibili dal registro IDI di cui all’ordinanza del 26 gennaio 2011[^7] sul numero d’identificazione delle imprese.
 
-<sup>2</sup> I dati sulle aziende di detenzione di animali da reddito a cui sono dispensati gli antibiotici e sugli animali a cui sono somministrati gli antibiotici possono essere acquisiti dalla BDTA. Se questi dati non sono contenuti nella BDTA, è possibile acquisirli dal sistema d’informazione per i dati su aziende, strutture e contributi di cui all’ordinanza del 23 ottobre 2013[^7] sui sistemi d’informazione nel campo dell’agricoltura.
+<sup>2</sup> I dati sulle aziende di detenzione di animali da reddito a cui sono dispensati gli antibiotici e sugli animali a cui sono somministrati gli antibiotici possono essere acquisiti dalla BDTA. Se questi dati non sono contenuti nella BDTA, è possibile acquisirli dal sistema d’informazione per i dati su aziende, strutture e contributi di cui all’ordinanza del 23 ottobre 2013[^8] sui sistemi d’informazione nel campo dell’agricoltura.
 
 <sup>3</sup> I dati sugli antibiotici omologati possono essere acquisiti dall’elenco elettronico di cui all’articolo 67 capoverso 3 LATer.
 
@@ -162,7 +162,7 @@ I dati non degni di particolare protezione possono essere comunicati alle autori
 
 <sup>2</sup> Su richiesta, per scopi di ricerca può mettere a disposizione i dati dal SI AMV in forma anonima.
 
-<sup>3</sup> Tiene conto dei requisiti definiti nella legge del 9 ottobre 1992[^8] sulla statistica federale.
+<sup>3</sup> Tiene conto dei requisiti definiti nella legge del 9 ottobre 1992[^9] sulla statistica federale.
 
 ###### Art. 11 Comunicazione di dati ad altre persone e organizzazioni
 
@@ -174,7 +174,7 @@ L’USAV provvede affinché siano rispettate le disposizioni in materia di prote
 
 ###### Art. 13 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone i cui dati sono trattati nel SI AMV, in particolare il diritto d’accesso e di distruzione, sono disciplinati dalla legge federale del 19 giugno 1992[^9] sulla protezione dei dati.
+<sup>1</sup> I diritti delle persone i cui dati sono trattati nel SI AMV, in particolare il diritto d’accesso e di distruzione, sono disciplinati dalla legge federale del 19 giugno 1992[^10] sulla protezione dei dati.
 
 <sup>2</sup> Se una persona intende far valere determinati diritti, deve comprovare la sua identità e presentare una domanda scritta all’USAV.
 
@@ -188,11 +188,11 @@ L’USAV provvede affinché siano rispettate le disposizioni in materia di prote
 
 ###### Art. 15 Sicurezza informatica
 
-Le misure atte a garantire la sicurezza informatica sono rette dalle direttive emanate dal Consiglio federale in virtù dell’articolo 14 lettera e dell’ordinanza del 9 dicembre 2011[^10] sull’informatica nell’Amministrazione federale.
+Le misure atte a garantire la sicurezza informatica sono rette dalle direttive emanate dal Consiglio federale in virtù dell’articolo 14 lettera e dell’ordinanza del 9 dicembre 2011[^11] sull’informatica nell’Amministrazione federale.
 
 ###### Art. 16 Archiviazione e distruzione dei dati
 
-<sup>1</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^11] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^12] sull’archiviazione.
 
 <sup>2</sup> La distruzione dei dati avviene dopo al massimo 30 anni.
 
@@ -213,7 +213,7 @@ L’USAV emana direttive tecniche in particolare su:
 
 ###### Art. 18 Accesso ai dati del SI AMV
 
-Il sistema d’informazione ASAN di cui all’ordinanza del 6 giugno 2014[^12] concernente i sistemi d’informazione per il servizio veterinario pubblico può accedere ai dati del SI AMV.
+Il sistema d’informazione ASAN di cui all’ordinanza del 6 giugno 2014[^13] concernente i sistemi d’informazione per il servizio veterinario pubblico può accedere ai dati del SI AMV.
 
 ###### Art. 19 Modifica dell’allegato
 
@@ -221,7 +221,7 @@ Il Dipartimento federale dell’interno può apportare modifiche tecniche all’
 
 ###### Art. 20 Modifica di altri atti normativi
 
-…[^13]
+…[^14]
 
 ###### Art. 21 Entrata in vigore
 
@@ -386,7 +386,7 @@ Allegato
 - – Titolare dell’omologazione
 - – Nome commerciale del preparato
 - – Numero di omologazione
-- – Codice ATCvet<sup>[^14]</sup>
+- – Codice ATCvet<sup>[^15]</sup>
 - – Specie animale di destinazione
 - – Forma galenica
 - – Quantità di principio attivo per unità
@@ -409,12 +409,13 @@ Allegato
 [^3]: RS 910.1
 [^4]: RS 916.40
 [^5]: RS 916.404.1
-[^6]: RS 431.031
-[^7]: RS 919.117.71
-[^8]: RS 431.01
-[^9]: RS 235.1
-[^10]: RS 172.010.58
-[^11]: RS 152.1
-[^12]: RS 916.408
-[^13]: Le modifiche possono essere consultate alla RU 2018 4353.
-[^14]: Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) è disponibile in inglese (versione ufficiale) sul sito Internet del WHO Collaborating Centre for Drug Statistics Methodology al seguente indirizzo: www.whocc.no/ATCvet > ATCvet Index.
+[^6]: Nuovo testo giusta l’all. 3 n. II 4 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^7]: RS 431.031
+[^8]: RS 919.117.71
+[^9]: RS 431.01
+[^10]: RS 235.1
+[^11]: [RU 2011 6093; 2015 4873 n. III 2; 2016 1783, 3445; 2018 1093 all. 3 n. II 1; 2020 2107 all. n. 1. RU 2020 5871 art. 35 cpv. 1]. Vedi ora l’O del 25 nov. 2020 sulla trasformazione digitale e l'informatica (RS 172.010.58)
+[^12]: RS 152.1
+[^13]: RS 916.408
+[^14]: Le modifiche possono essere consultate alla RU 2018 4353.
+[^15]: Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) è disponibile in inglese (versione ufficiale) sul sito Internet del WHO Collaborating Centre for Drug Statistics Methodology al seguente indirizzo: www.whocc.no/ATCvet > ATCvet Index.
