@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.21"
 title: "Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/26395/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5769"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.21
 Ordonnance sur la surveillance de la faune et de la flore, de
 la chasse et de la pêche (OSurv)
-du 16.12.2003 (version entrée en vigueur le 01.04.2019)
+du 16.12.2003 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 novembre 1996 sur la chasse et la protection des mammifères,
@@ -146,7 +146,6 @@ b) accessoirement, du personnel auxiliaire.
 2
 La fonction de garde-faune comprend l'ensemble des tâches de surveillance
 en matière de faune, de flore, de chasse et de pêche.
-
 3
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
@@ -251,12 +250,14 @@ assurés par des cours organisés par le Service. Les gardes-faune peuvent être
 astreints à participer à des cours organisés par d'autres services, par la Confédération, par d'autres cantons, par des écoles spécialisées ou par des organisations de droit privé.
 2
 Le Service pourvoit à la formation des autres agents de la police de la faune.
-
 5
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
+3
 
 922.21
+
+La législation cantonale sur les amendes d'ordre est réservée.
 
 Art. 23
 Secret de fonction
@@ -300,16 +301,15 @@ Art. 27
 Tâches du garde-faune – En général
 1
 Le garde-faune assume les tâches suivantes:
-a) il veille au respect de la législation sur la chasse, la protection des mammifères, des oiseaux sauvages et de leurs biotopes, la pêche et la protection de la nature;
+a) il veille au respect de la législation sur la chasse, la protection des mammifères, des oiseaux sauvages et de leurs biotopes, la pêche et la protection de la nature, ainsi que de la législation cantonale sur les amendes
+d'ordre;
 b) il exécute les directives du Service;
-c) il exécute les tâches qui lui sont confiées par la législation mentionnée
-sous la lettre a; il collabore à l'exécution de la législation sur les forêts,
-la protection des eaux, les épizooties, la protection des animaux et la
-circulation;
 
 6
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
+
+c)
 
 d)
 e)
@@ -319,6 +319,10 @@ g)
 
 922.21
 
+il exécute les tâches qui lui sont confiées par la législation mentionnée
+sous la lettre a; il collabore à l'exécution de la législation sur les forêts,
+la protection des eaux, les épizooties, la protection des animaux et la
+circulation;
 il contribue à l'information du public dans ses domaines d'activités;
 il organise et contrôle l'activité des gardes auxiliaires éventuellement
 placés sous son autorité;
@@ -352,22 +356,25 @@ Tâches du garde-faune – En matière piscicole et de pêche
 1
 Le garde-faune est en outre chargé des tâches suivantes:
 a) il observe et surveille la faune piscicole;
-b) il veille à assurer à la faune piscicole les conditions de vie qui lui sont
-nécessaires et à la protéger contre les atteintes extérieures qui pourraient compromettre son existence et sa reproduction;
-c) il collabore au peuplement des cours d'eau et des lacs;
-d) il collabore à la capture de géniteurs en vue de la pisciculture;
+
 7
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
+b)
+c)
+d)
 e)
 f)
-
 g)
 h)
 
 922.21
 
+il veille à assurer à la faune piscicole les conditions de vie qui lui sont
+nécessaires et à la protéger contre les atteintes extérieures qui pourraient compromettre son existence et sa reproduction;
+il collabore au peuplement des cours d'eau et des lacs;
+il collabore à la capture de géniteurs en vue de la pisciculture;
 il effectue des travaux de pisciculture et d'élevage;
 il organise et entreprend des mesures de sauvegarde de la faune piscicole, notamment lors d'interventions techniques dans les cours d'eau et
 les lacs;
@@ -385,7 +392,7 @@ Art. 30a Tâches du surveillant des réserves naturelles – En général
 1
 Le surveillant assume les tâches suivantes:
 a) il veille au respect de la législation sur la protection de la nature et du
-paysage;
+paysage, ainsi que de la législation cantonale sur les amendes d'ordre;
 b) il exécute les directives du Service;
 c) il exécute les tâches qui lui sont confiées par la législation mentionnée
 sous la lettre a; il collabore à l'exécution de la législation sur les forêts,
@@ -400,13 +407,6 @@ il collabore à des travaux scientifiques.
 2
 Le surveillant n'exerce en principe aucune tâche de surveillance de la chasse
 et de la pêche.
-Art. 30b
-
-Tâches du surveillant des réserves naturelles – En matière de
-protection de la nature
-1
-Le surveillant veille au respect de la protection de la nature et du paysage
-dans les réserves naturelles au sens de l'article 12.
 
 8
 
@@ -414,6 +414,14 @@ Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
 922.21
 
+Art. 30b
+
+Tâches du surveillant des réserves naturelles – En matière de
+protection de la nature
+1
+Le surveillant veille au respect de la protection de la nature et du paysage
+dans les réserves naturelles au sens de l'article 12.
+2
 Lorsque l'accomplissement de ses tâches de protection de la nature l'exige,
 le surveillant peut recourir aux mesures de contrainte suivantes (art. 46 al. 2
 LCha et art. 50 al. 2, 2e phr., LPNat):
@@ -436,8 +444,6 @@ tâches particulières d'information et de sensibilisation du public attribuées
 l'Etat par la législation sur la protection de la nature et du paysage, dans le but
 de promouvoir auprès de la population la conservation de la biodiversité et
 l'utilisation durable de ses éléments ainsi qu'une prise de conscience de la valeur et du rôle des paysages et géotopes.
-2
-
 5 Locaux, équipement, chien de service, armement, subsistance
 Art. 31
 Locaux
@@ -446,19 +452,18 @@ En principe, le garde-faune et le surveillant effectuent leurs tâches administr
 le Service.
 2
 Si, à la demande du Service, ils doivent utiliser des locaux privés, ils perçoivent une indemnité fixée par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature.
+9
+
+Surveillance de la faune, de la flore, de la chasse et de la pêche – O
+
+922.21
+
 Art. 32
 Equipement – Uniforme
 1
 Durant leur service, le garde-faune et le surveillant portent une tenue pourvue d'un insigne ainsi qu'une carte de légitimation.
-9
-
-Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 2
-
-922.21
-
 La tenue est définie par le Service.
-
 Art. 33
 Equipement – Outil de travail, matériel de bureau
 1
@@ -499,22 +504,23 @@ Armement
 1
 Le garde-faune en service est armé pour sa défense personnelle. Il dispose
 aussi d'armes de chasse.
-2
-Le Service achète les armes et munitions nécessaires et en informe la Police
-cantonale. Celle-ci reçoit chaque année la liste des porteurs d'armes avec les
-armes attribuées.
-3
-Le Service, en collaboration avec la Police cantonale, assure la formation
-théorique et pratique des porteurs d'armes.
+
 10
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
 922.21
 
+Le Service achète les armes et munitions nécessaires et en informe la Police
+cantonale. Celle-ci reçoit chaque année la liste des porteurs d'armes avec les
+armes attribuées.
+3
+Le Service, en collaboration avec la Police cantonale, assure la formation
+théorique et pratique des porteurs d'armes.
+4
 Il émet des directives sur le port et l'usage de l'arme de défense personnelle.
 Ces directives doivent être approuvées par la Police cantonale.
-4
+2
 
 Art. 38
 Subsistance
@@ -555,23 +561,21 @@ Art. 42
 Autorité de nomination
 1
 Le garde auxiliaire est nommé par la Direction.
+
+11
+
+Surveillance de la faune, de la flore, de la chasse et de la pêche – O
+
+922.21
+
 Art. 43
 Conditions de nomination – En général
 1
 Pour être nommé, le candidat doit:
 a) être âgé de 18 ans révolus et ne pas être âgé de plus de 70 ans;
 b) avoir suivi le cours de base avec succès;
-11
-
-Surveillance de la faune, de la flore, de la chasse et de la pêche – O
-
-c)
-
-922.21
-
-ne pas figurer au casier judiciaire pour une infraction inconciliable avec
+c) ne pas figurer au casier judiciaire pour une infraction inconciliable avec
 le crédit et la fonction de garde auxiliaire.
-
 Art. 44
 Conditions de nomination – En matière de faune
 1
@@ -606,7 +610,14 @@ Le garde auxiliaire peut démissionner de ses fonctions pour la fin d'un mois,
 moyennant un préavis de trois mois adressé par écrit à la Direction.
 2
 Le garde auxiliaire qui a atteint l'âge de 70 ans révolus est réputé démissionnaire pour la fin de l'année civile en cours.
+
+12
+
+Surveillance de la faune, de la flore, de la chasse et de la pêche – O
+
 6.3
+
+922.21
 
 Formation
 
@@ -615,19 +626,11 @@ Formation de base – Formation
 1
 Le candidat à la fonction de garde auxiliaire doit suivre un cours de base de
 deux jours au minimum, ponctué par un examen.
-
-12
-
-Surveillance de la faune, de la flore, de la chasse et de la pêche – O
-
-922.21
-
+2
 Ce cours comprend une partie théorique et une partie pratique. La partie
 pratique consiste en général en une journée passée auprès d'un garde-faune.
 3
 Le cours est organisé par le Service, en étroite collaboration avec les organisations de défense des chasseurs et des pêcheurs.
-2
-
 Art. 50
 Formation de base – Examen en matière de faune
 1
@@ -655,7 +658,14 @@ continue.
 2
 Les organisations de défense des chasseurs et des pêcheurs mettent sur pied
 des cours de formation continue, en étroite collaboration avec le Service.
+
+13
+
+Surveillance de la faune, de la flore, de la chasse et de la pêche – O
+
 6.4
+
+922.21
 
 Devoirs de service
 
@@ -670,16 +680,9 @@ Exceptionnellement, le garde auxiliaire en matière de pêche peut être appelé
 3
 Le garde auxiliaire n'assure pas la surveillance de la cueillette des plantes,
 des champignons, des escargots et des batraciens.
-13
-
-Surveillance de la faune, de la flore, de la chasse et de la pêche – O
-
-922.21
-
+4
 Le garde auxiliaire peut être appelé à collaborer à des études scientifiques, à
 l'interprétation de statistiques ou à la formation.
-4
-
 Art. 54
 En matière de faune
 1
@@ -708,6 +711,13 @@ b) ses observations particulières;
 c) toute constatation ou démarche ayant une portée juridique.
 2
 Il remet son journal au garde-faune attitré sous l'autorité duquel il est placé.
+
+14
+
+Surveillance de la faune, de la flore, de la chasse et de la pêche – O
+
+922.21
+
 Art. 58
 Secret de fonction
 1
@@ -717,14 +727,7 @@ Art. 59
 Information
 1
 Le garde auxiliaire est soumis au même devoir d'information que le gardefaune.
-
-14
-
-Surveillance de la faune, de la flore, de la chasse et de la pêche – O
-
 6.5
-
-922.21
 
 Droits
 
@@ -763,7 +766,13 @@ Protection contre les menaces ou attaques injustifiées et assistance juridique
 L'Etat assure aux gardes auxiliaires la protection contre les menaces ou les
 attaques injustifiées ainsi que l'assistance juridique prévues par la législation
 sur le personnel de l'Etat.
+15
+
+Surveillance de la faune, de la flore, de la chasse et de la pêche – O
+
 7
+
+922.21
 
 Voies de droit
 
@@ -771,14 +780,7 @@ Art. 65
 1
 Les décisions prises en application de la présente ordonnance sont sujettes à
 recours, conformément au code de procédure et de juridiction administrative.
-
-15
-
-Surveillance de la faune, de la flore, de la chasse et de la pêche – O
-
 8
-
-922.21
 
 Dispositions finales
 
@@ -798,10 +800,12 @@ Art. 68
 
 Modifications – Classification des fonctions du personnel de
 l'Etat
-1
+
 L'arrêté du 19 novembre 1990 concernant la classification des fonctions du
 personnel de l'Etat (RSF 122.72.21) est modifié comme il suit:
 ...
+1
+
 Art. 69
 Modifications – Protection de la faune et de la flore fribourgeoise
 1
@@ -814,12 +818,6 @@ Modifications – Protection des escargots
 L'arrêté du 24 mars 1981 relatif à la protection des escargots (RSF 721.1.21)
 est modifié comme il suit:
 ...
-Art. 71
-Modifications – Cueillette des champignons
-1
-L'arrêté du 9 juin 1998 concernant la cueillette des champignons (RSF
-721.1.51) est modifié comme il suit:
-...
 
 16
 
@@ -827,6 +825,12 @@ Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 
 922.21
 
+Art. 71
+Modifications – Cueillette des champignons
+1
+L'arrêté du 9 juin 1998 concernant la cueillette des champignons (RSF
+721.1.51) est modifié comme il suit:
+...
 Art. 72
 Modifications – Réserve mycologique La Chanéaz
 1
@@ -866,7 +870,6 @@ Modifications – Exercice de la chasse
 Le règlement du 20 juin 2000 sur l'exercice de la chasse (RExCha) (RSF
 922.14) est modifié comme il suit:
 ...
-
 17
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
@@ -1209,6 +1212,9 @@ Elément touché
 02.04.2019
 02.04.2019
 02.04.2019
+23.11.2021
+23.11.2021
+23.11.2021
 
 Art. 1 al. 2
 Art. 2 al. 2
@@ -1217,6 +1223,9 @@ Art. 33 al. 3
 Art. 34 al. 2
 Art. 38 al. 1
 Art. 61 al. 2
+Art. 22 al. 3
+Art. 27 al. 1, a)
+Art. 30a al. 1, a)
 
 Type de
 modification
@@ -1225,6 +1234,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 
@@ -1237,6 +1249,9 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1263,6 +1278,7 @@ vigueur
 01.07.2014
 01.07.2014
 01.07.2016
+01.01.2022
 01.07.2014
 01.01.2011
 01.07.2014
@@ -1271,13 +1287,9 @@ vigueur
 01.07.2014
 01.07.2014
 01.07.2014
+01.01.2022
 01.07.2014
 01.07.2016
-01.07.2014
-01.05.2016
-01.07.2014
-01.07.2014
-01.07.2014
 
 Source (ROF depuis 2002)
 
@@ -1288,6 +1300,9 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2021_148
+2021_148
+2021_148
 
 Tableau des modifications – Par article
 Elément touché
@@ -1312,6 +1327,7 @@ Art. 20
 Art. 21
 Art. 22
 Art. 22
+Art. 22 al. 3
 Art. 23
 Art. 24
 Art. 24
@@ -1320,13 +1336,9 @@ Art. 25a
 Section 4
 Art. 26
 Art. 27
+Art. 27 al. 1, a)
 Art. 28
 Art. 28
-Art. 29
-Art. 29
-Art. 30
-Art. 30a
-Art. 30b
 
 Type de
 modification
@@ -1351,6 +1363,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -1362,10 +1375,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
 
 Adoption
 16.12.2003
@@ -1389,6 +1398,7 @@ Adoption
 23.06.2014
 23.06.2014
 21.06.2016
+23.11.2021
 23.06.2014
 30.11.2010
 23.06.2014
@@ -1397,13 +1407,9 @@ Adoption
 23.06.2014
 23.06.2014
 23.06.2014
+23.11.2021
 23.06.2014
 06.06.2016
-23.06.2014
-12.09.2016
-23.06.2014
-23.06.2014
-23.06.2014
 
 21
 
@@ -1428,6 +1434,7 @@ Adoption
 2014_056
 2014_056
 2016_088
+2021_148
 2014_056
 2010_153
 2014_056
@@ -1436,18 +1443,20 @@ Adoption
 2014_056
 2014_056
 2014_056
+2021_148
 2014_056
 2016_085
-2014_056
-2016_111
-2014_056
-2014_056
-2014_056
 
 922.21
 
 Surveillance de la faune, de la flore, de la chasse et de la pêche – O
 Elément touché
+Art. 29
+Art. 29
+Art. 30
+Art. 30a
+Art. 30a al. 1, a)
+Art. 30b
 Art. 31
 Art. 31 al. 2
 Art. 32
@@ -1474,6 +1483,12 @@ modification
 modifié
 modifié
 modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1493,6 +1508,12 @@ modifié
 modifié
 
 Adoption
+23.06.2014
+12.09.2016
+23.06.2014
+23.06.2014
+23.11.2021
+23.06.2014
 23.06.2014
 02.04.2019
 23.06.2014
@@ -1519,6 +1540,12 @@ Adoption
 Entrée en
 vigueur
 01.07.2014
+01.05.2016
+01.07.2014
+01.07.2014
+01.01.2022
+01.07.2014
+01.07.2014
 01.04.2019
 01.07.2014
 01.07.2014
@@ -1540,6 +1567,12 @@ vigueur
 01.04.2019
 
 Source (ROF depuis 2002)
+2014_056
+2016_111
+2014_056
+2014_056
+2021_148
+2014_056
 2014_056
 2019_023
 2014_056

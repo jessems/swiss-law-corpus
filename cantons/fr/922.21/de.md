@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.21"
 title: "Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/26395/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5769"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.21
 Verordnung über die Aufsicht über die Tier- und
 Pflanzenwelt und über die Jagd und die Fischerei (AufsV)
-vom 16.12.2003 (Fassung in Kraft getreten am 01.04.2019)
+vom 16.12.2003 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. November 1996 über die Jagd sowie den
@@ -254,12 +254,14 @@ werden, die von anderen Dienststellen, vom Bund, von anderen Kantonen,
 von Fachschulen oder von Organisationen des Privatrechts organisiert werden.
 2
 Das Amt sorgt für die Ausbildung der übrigen Beamten der Wildhut.
-
 5
 
 Aufsicht über Tier- und Pflanzenwelt, Jagd und Fischerei – V
+3
 
 922.21
+
+Die kantonale Gesetzgebung über die Ordnungsbussen bleibt vorbehalten.
 
 Art. 23
 Amtsgeheimnis
@@ -298,14 +300,13 @@ Aufgaben des Wildhüters-Fischereiaufsehers – Allgemeines
 1
 Der Wildhüter-Fischereiaufseher hat folgende Aufgaben:
 a) Er sorgt für die Einhaltung der Gesetzgebung über die Jagd sowie den
-Schutz wild lebender Säugetiere und Vögel und ihrer Lebensräume und
-der Gesetzgebung über die Fischerei und den Naturschutz.
-b) Er führt die Weisungen des Amtes aus.
-
+Schutz wild lebender Säugetiere und Vögel und ihrer Lebensräume, der
+Gesetzgebung über die Fischerei und den Naturschutz und der kantonalen Gesetzgebung über die Ordnungsbussen.
 6
 
 Aufsicht über Tier- und Pflanzenwelt, Jagd und Fischerei – V
 
+b)
 c)
 
 d)
@@ -316,6 +317,7 @@ g)
 
 922.21
 
+Er führt die Weisungen des Amtes aus.
 Er nimmt die ihm durch die Gesetzgebung nach Buchstabe a übertragenen Aufgaben wahr und wirkt beim Vollzug der Gesetzgebung über den
 Wald, den Gewässerschutz, die Tierseuchen, den Tierschutz und denVerkehr mit.
 Er trägt zur Information der Öffentlichkeit über seine Tätigkeitsbereiche bei.
@@ -354,13 +356,11 @@ Fischfauna und die Fischerei
 1
 Der Wildhüter-Fischereiaufseher hat ferner folgende Aufgaben:
 a) Er beobachtet und überwacht die Fischfauna.
-
 7
 
 Aufsicht über Tier- und Pflanzenwelt, Jagd und Fischerei – V
 
 b)
-
 c)
 d)
 e)
@@ -392,7 +392,7 @@ Aufgaben des Aufsehers in den Naturschutzgebieten – Allgemeines
 1
 Der Aufseher in den Naturschutzgebieten hat folgende Aufgaben:
 a) Er sorgt für die Einhaltung der Gesetzgebung über den Natur- und
-Landschaftsschutz.
+Landschaftsschutz und der kantonalen Gesetzgebung über die Ordnungsbussen.
 b) Er führt die Weisungen des Amtes aus.
 c) Er nimmt die Aufgaben, die ihm durch die Gesetzgebung nach Buchstabe a übertragen werden, wahr; Er wirkt beim Vollzug der Gesetzgebung
 über den Wald, die Jagd und den Schutz wildlebender Säugetiere und
@@ -404,7 +404,6 @@ seine Beobachtungen, seine wichtigen Eingriffe und weitere Informationen auffüh
 zum 10. des Folgemonats zugestellt werden.
 f)
 Er wirkt bei wissenschaftlichen Arbeiten mit.
-
 8
 
 Aufsicht über Tier- und Pflanzenwelt, Jagd und Fischerei – V
@@ -897,7 +896,6 @@ Aufsicht über Tier- und Pflanzenwelt, Jagd und Fischerei – V
 d)
 e)
 f)
-
 g)
 h)
 i)
@@ -1216,6 +1214,9 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+23.11.2021
+23.11.2021
+23.11.2021
 
 Berührtes Element
 Art. 2 Abs. 2
@@ -1224,12 +1225,18 @@ Art. 33 Abs. 3
 Art. 34 Abs. 2
 Art. 38 Abs. 1
 Art. 61 Abs. 2
+Art. 22 Abs. 3
+Art. 27 Abs. 1, a)
+Art. 30a Abs. 1, a)
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 
@@ -1242,6 +1249,9 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2019_023
@@ -1250,6 +1260,9 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2021_148
+2021_148
+2021_148
 
 Inkrafttreten
 01.01.2004
@@ -1273,6 +1286,7 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2016
+01.01.2022
 01.07.2014
 01.01.2011
 01.07.2014
@@ -1281,15 +1295,11 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2014
+01.01.2022
 01.07.2014
 01.07.2016
 01.07.2014
 01.05.2016
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.04.2019
 01.07.2014
 
 Quelle (ASF seit 2002)
@@ -1314,6 +1324,7 @@ Quelle (ASF seit 2002)
 2014_056
 2014_056
 2016_088
+2021_148
 2014_056
 2010_153
 2014_056
@@ -1322,15 +1333,11 @@ Quelle (ASF seit 2002)
 2014_056
 2014_056
 2014_056
+2021_148
 2014_056
 2016_085
 2014_056
 2016_111
-2014_056
-2014_056
-2014_056
-2014_056
-2019_023
 2014_056
 
 Änderungstabelle – Nach Artikel
@@ -1356,6 +1363,7 @@ Art. 20
 Art. 21
 Art. 22
 Art. 22
+Art. 22 Abs. 3
 Art. 23
 Art. 24
 Art. 24
@@ -1364,16 +1372,12 @@ Art. 25a
 Abschnitt 4
 Art. 26
 Art. 27
+Art. 27 Abs. 1, a)
 Art. 28
 Art. 28
 Art. 29
 Art. 29
 Art. 30
-Art. 30a
-Art. 30b
-Art. 31
-Art. 31 Abs. 2
-Art. 32
 
 Änderungstyp
 Grunderlass
@@ -1397,6 +1401,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1408,10 +1413,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -1438,6 +1439,7 @@ Beschluss
 23.06.2014
 23.06.2014
 21.06.2016
+23.11.2021
 23.06.2014
 30.11.2010
 23.06.2014
@@ -1446,21 +1448,23 @@ Beschluss
 23.06.2014
 23.06.2014
 23.06.2014
+23.11.2021
 23.06.2014
 06.06.2016
 23.06.2014
 12.09.2016
-23.06.2014
-23.06.2014
-23.06.2014
-23.06.2014
-02.04.2019
 23.06.2014
 
 21
 
 Aufsicht über Tier- und Pflanzenwelt, Jagd und Fischerei – V
 Berührtes Element
+Art. 30a
+Art. 30a Abs. 1, a)
+Art. 30b
+Art. 31
+Art. 31 Abs. 2
+Art. 32
 Art. 33
 Art. 33 Abs. 3
 Art. 34
@@ -1480,6 +1484,12 @@ Art. 61
 Art. 61 Abs. 2
 
 Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1499,6 +1509,12 @@ geändert
 geändert
 
 Beschluss
+23.06.2014
+23.11.2021
+23.06.2014
+23.06.2014
+02.04.2019
+23.06.2014
 23.06.2014
 02.04.2019
 23.06.2014
@@ -1521,6 +1537,12 @@ Beschluss
 
 Inkrafttreten
 01.07.2014
+01.01.2022
+01.07.2014
+01.07.2014
+01.04.2019
+01.07.2014
+01.07.2014
 01.04.2019
 01.07.2014
 01.04.2019
@@ -1540,6 +1562,12 @@ Inkrafttreten
 
 922.21
 Quelle (ASF seit 2002)
+2014_056
+2021_148
+2014_056
+2014_056
+2019_023
+2014_056
 2014_056
 2019_023
 2014_056
