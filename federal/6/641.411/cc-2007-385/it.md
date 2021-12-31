@@ -5,12 +5,10 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/385"
 title: "Legge federale del 6 ottobre 2006 sull'imposizione della birra (Legge sull'imposizione della birra, LIB)"
 short: "LIB"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20070701/it/xml/fedlex-data-admin-ch-eli-cc-2007-385-20070701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-385-20220101-it-xml-2.xml"
 format: "akn"
 ---
-
-641.411 (Stato 1° luglio 2007)
 
 641.411
 
@@ -18,7 +16,7 @@ Legge federale<br>sull’imposizione della birra
 
 (Legge sull’imposizione della birra, LIB)
 
-del 6 ottobre 2006 (Stato 1° luglio 2007)
+del 6 ottobre 2006 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -53,9 +51,9 @@ Il credito fiscale sorge all’immissione in libero consumo della birra. Per imm
 - a. per la birra fabbricata sul territorio doganale: il momento in cui la birra abbandona lo stabilimento di fabbricazione o è utilizzata per il consumo nello stabilimento di fabbricazione;
 - b. per la birra importata: la data della sua immissione in libera pratica doganale (art. 48 della L del 18 mar. 2005[^4] sulle dogane).
 
-###### Art. 5 Autorità fiscale
+###### Art. 5[^5] Autorità fiscale
 
-L’autorità fiscale è l’Amministrazione federale delle dogane (Amministrazione delle dogane).
+L’autorità fiscale è l’Ufficio federale della dogana e della sicurezza dei confini (UDSC).
 
 ###### Art. 6 Applicabilità della legislazione doganale
 
@@ -109,10 +107,10 @@ Rispondono solidalmente con la persona soggetta all’imposta o con il successor
 
 <sup>1</sup> L’aliquota d’imposta ammonta a:
 
-|  | a. | fino a 10,0 gradi Plato (birra leggera) | fr. 16.88 per ettolitro; |
-|---|---|---|---|
-|  | b. | da 10,1 a 14,0 gradi Plato (birra normale e birra speciale) | fr. 25.32 per ettolitro; |
-|  | c. | da 14,1 gradi Plato (birra forte) | fr. 33.76 per ettolitro. |
+| a. fino a 10,0 gradi Plato (birra leggera) | fr. 16.88 per ettolitro; |
+|---|---|
+| b. da 10,1 a 14,0 gradi Plato (birra normale e birra speciale) | fr. 25.32 per ettolitro; |
+| c. da 14,1 gradi Plato (birra forte) | fr. 33.76 per ettolitro. |
 
 <sup>2</sup> La birra il cui tenore alcolico non supera lo 0,5 per cento del volume (birra senz’alcol) è esente dall’imposta.
 
@@ -141,7 +139,7 @@ La birra è esente dall’imposta qualora non sia utilizzata a scopo voluttuario
 
 - a. fabbricata da privati in impianti ed economie domestiche propri ed esclusivamente per il consumo personale;
 - b. utilizzata nella fabbricazione di bevande distillate;
-- c. esente da dazio secondo l’articolo 14 della legge federale del 1° ottobre 1925[^5] sulle dogane.
+- c. esente da dazio secondo l’articolo 14 della legge federale del 1° ottobre 1925[^6] sulle dogane.
 
 ###### Art. 14 Riduzione dell’imposta
 
@@ -178,11 +176,11 @@ La riduzione dell’imposta è concessa agli stabilimenti di fabbricazione che, 
 
 ###### Art. 15 Obbligo di annuncio e registrazione
 
-<sup>1</sup> Chiunque, a scopi commerciali, intenda fabbricare birra sul territorio doganale deve annunciarsi 30 giorni prima dell’inizio della produzione presso l’Amministrazione delle dogane per l’iscrizione nel registro dei fabbricanti di birra.
+<sup>1</sup> Chiunque, a scopi commerciali, intenda fabbricare birra sul territorio doganale deve annunciarsi 30 giorni prima dell’inizio della produzione presso l’UDSC[^7] per l’iscrizione nel registro dei fabbricanti di birra.
 
 <sup>2</sup> L’iscrizione presuppone che il fabbricante abbia il domicilio nel territorio doganale o sia iscritto nel registro di commercio.
 
-<sup>3</sup> Ogni cambiamento del nome, del domicilio o dell’iscrizione nel registro di commercio dev’essere annunciato senza indugio all’Amministrazione delle dogane.
+<sup>3</sup> Ogni cambiamento del nome, del domicilio o dell’iscrizione nel registro di commercio dev’essere annunciato senza indugio all’UDSC.
 
 <sup>4</sup> Chiunque cessi la fabbricazione di birra è cancellato dal registro.
 
@@ -194,15 +192,15 @@ L’imposta per la birra fabbricata sul territorio doganale è dovuta per ciascu
 
 ###### Art. 17 Autotassazione
 
-<sup>1</sup> Il fabbricante deve presentare spontaneamente la dichiarazione fiscale all’Amministrazione delle dogane, nella forma prescritta, entro 20 giorni dalla scadenza del periodo di conteggio. Se l’assoggettamento termina prima della scadenza del periodo di conteggio, il termine decorre dalla fine dell’assoggettamento.
+<sup>1</sup> Il fabbricante deve presentare spontaneamente la dichiarazione fiscale all’UDSC, nella forma prescritta, entro 20 giorni dalla scadenza del periodo di conteggio. Se l’assoggettamento termina prima della scadenza del periodo di conteggio, il termine decorre dalla fine dell’assoggettamento.
 
 <sup>2</sup> La dichiarazione fiscale è vincolante per il fabbricante e serve da base per stabilire l’ammontare dell’imposta. Rimane salvo il risultato di un controllo ufficiale.
 
-<sup>3</sup> Se contesta la dichiarazione fiscale, l’Amministrazione delle dogane stabilisce l’ammontare dell’imposta mediante decisione formale.
+<sup>3</sup> Se contesta la dichiarazione fiscale, l’UDSC stabilisce l’ammontare dell’imposta mediante decisione formale.
 
 ###### Art. 18 Versamento dell’imposta
 
-Per la birra fabbricata sul territorio doganale il fabbricante versa l’imposta all’Amministrazione delle dogane entro 30 giorni dalla scadenza del periodo di conteggio. Se l’assoggettamento cessa prima della scadenza del periodo di conteggio, il termine di pagamento decorre dalla cessazione dell’assoggettamento.
+Per la birra fabbricata sul territorio doganale il fabbricante versa l’imposta all’UDSC entro 30 giorni dalla scadenza del periodo di conteggio. Se l’assoggettamento cessa prima della scadenza del periodo di conteggio, il termine di pagamento decorre dalla cessazione dell’assoggettamento.
 
 ###### Art. 19 Rimborso dell’imposta
 
@@ -223,7 +221,7 @@ Il fabbricante ha diritto alla restituzione dell’imposta se la birra da lui fa
 
 <sup>1</sup> Il diritto al rimborso o alla restituzione si prescrive in cinque anni dalla fine dell’anno civile in cui è sorto.
 
-<sup>2</sup> La prescrizione è interrotta dall’esercizio del diritto nei confronti dell’Amministrazione delle dogane.
+<sup>2</sup> La prescrizione è interrotta dall’esercizio del diritto nei confronti dell’UDSC.
 
 <sup>3</sup> La prescrizione è sospesa finché è pendente una procedura di decisione, di opposizione o di ricorso relativa all’esercizio del diritto.
 
@@ -231,7 +229,7 @@ Il fabbricante ha diritto alla restituzione dell’imposta se la birra da lui fa
 
 ###### Art. 22 Ricupero d’imposta
 
-<sup>1</sup> Se l’Amministrazione delle dogane non ha stabilito o non ha stabilito sufficientemente l’imposta dovuta sulla birra fabbricata sul territorio doganale, ne ricupera l’importo entro il termine di prescrizione.
+<sup>1</sup> Se l’UDSC non ha stabilito o non ha stabilito sufficientemente l’imposta dovuta sulla birra fabbricata sul territorio doganale, ne ricupera l’importo entro il termine di prescrizione.
 
 <sup>2</sup> Se necessario, procede alla tassazione mediante stima, sulla base dei fatti di cui è a conoscenza.
 
@@ -254,9 +252,9 @@ La prescrizione è interrotta:
 
 ###### Art. 24 Ricupero di importi indebitamente rimborsati
 
-<sup>1</sup> L’Amministrazione delle dogane ricupera gli importi indebitamente rimborsati.
+<sup>1</sup> L’UDSC ricupera gli importi indebitamente rimborsati.
 
-<sup>2</sup> Il diritto di ricupero si prescrive in cinque anni dal giorno in cui l’Amministrazione delle dogane ne è giunta a conoscenza, ma al più tardi in dieci anni dal giorno in cui il diritto è sorto.
+<sup>2</sup> Il diritto di ricupero si prescrive in cinque anni dal giorno in cui l’UDSC ne è giunta a conoscenza, ma al più tardi in dieci anni dal giorno in cui il diritto è sorto.
 
 <sup>3</sup> La prescrizione è interrotta da ogni atto ufficiale inteso a far valere il diritto di ricupero; è sospesa finché la persona tenuta al pagamento non può essere escussa in Svizzera.
 
@@ -266,7 +264,7 @@ La prescrizione è interrotta:
 
 <sup>2</sup> Un interesse moratorio è pure dovuto dal momento in cui un rimborso o una restituzione sono ottenuti indebitamente.
 
-<sup>3</sup> A partire dal momento in cui ha riscosso indebitamente un importo o non lo ha restituito, l’Amministrazione delle dogane deve un interesse rimunerativo.
+<sup>3</sup> A partire dal momento in cui ha riscosso indebitamente un importo o non lo ha restituito, l’UDSC deve un interesse rimunerativo.
 
 <sup>4</sup> Il Consiglio federale può prevedere eccezioni alla riscossione dell’interesse moratorio.
 
@@ -289,7 +287,7 @@ La Confederazione ha un diritto legale di pegno sulla birra fabbricata sul terri
 
 <sup>1</sup>
 
-L’Amministrazione delle dogane può fare garantire un credito fiscale, anche se non è ancora esigibile, quando non è garantito mediante un pegno fiscale sufficiente e realizzabile e:
+L’UDSC può fare garantire un credito fiscale, anche se non è ancora esigibile, quando non è garantito mediante un pegno fiscale sufficiente e realizzabile e:
 
 - a. il pagamento appare compromesso; o
 - b. la persona soggetta all’imposta è in ritardo con il pagamento.
@@ -300,15 +298,15 @@ L’Amministrazione delle dogane può fare garantire un credito fiscale, anche s
 
 ###### Art. 28 Misure di controllo
 
-<sup>1</sup> Chiunque fabbrica birra sul territorio doganale deve tenere un controllo completo delle sue attività. Il Consiglio federale disciplina i dettagli. L’Amministrazione delle dogane può prescrivere l’utilizzazione di determinati formulari.
+<sup>1</sup> Chiunque fabbrica birra sul territorio doganale deve tenere un controllo completo delle sue attività. Il Consiglio federale disciplina i dettagli. L’UDSC può prescrivere l’utilizzazione di determinati formulari.
 
-<sup>2</sup> A richiesta il fabbricante deve fornire all’Amministrazione delle dogane tutte le informazioni necessarie e presentarle tutti i libri, i documenti commerciali e gli atti che possono essere rilevanti ai fini dell’esecuzione della presente legge.
+<sup>2</sup> A richiesta il fabbricante deve fornire all’UDSC tutte le informazioni necessarie e presentarle tutti i libri, i documenti commerciali e gli atti che possono essere rilevanti ai fini dell’esecuzione della presente legge.
 
 <sup>3</sup> La documentazione va conservata durante dieci anni.
 
-<sup>4</sup> L’Amministrazione delle dogane può controllare, in ogni momento e senza preavviso, gli impianti di produzione, i magazzini e gli altri locali aziendali nonché, se necessario, i libri contabili.
+<sup>4</sup> L’UDSC può controllare, in ogni momento e senza preavviso, gli impianti di produzione, i magazzini e gli altri locali aziendali nonché, se necessario, i libri contabili.
 
-# Sezione 5: Riscossione e restituzione dell’imposta per la birra importata<br>nel territorio doganale
+# Sezione 5: Riscossione e restituzione dell’imposta per la birra importata nel territorio doganale
 
 ###### Art. 29 Prescrizioni applicabili alla birra importata
 
@@ -338,7 +336,7 @@ L’articolo 25 è applicabile per analogia.
 
 <sup>1</sup> Contro le decisioni di prima istanza della Direzione generale delle dogane può essere fatta opposizione alla Direzione medesima entro 30 giorni dalla notificazione. Ne sono escluse le decisioni concernenti la prestazione di garanzie.
 
-<sup>2</sup> Alla procedura d’opposizione si applica la legge federale del 20 dicembre 1968[^6] sulla procedura amministrativa.
+<sup>2</sup> Alla procedura d’opposizione si applica la legge federale del 20 dicembre 1968[^8] sulla procedura amministrativa.
 
 ###### Art. 33 Ricorsi
 
@@ -346,7 +344,7 @@ L’articolo 25 è applicabile per analogia.
 
 <sup>2</sup> Le decisioni di prima istanza della direzione di circondario delle dogane possono essere impugnate con ricorso alla Direzione generale delle dogane.
 
-<sup>3</sup> Nelle procedure davanti al Tribunale amministrativo federale e davanti al Tribunale federale, l’Amministrazione delle dogane è rappresentata dalla Direzione generale delle dogane.
+<sup>3</sup> Nelle procedure davanti al Tribunale amministrativo federale e davanti al Tribunale federale, l’UDSC è rappresentata dalla Direzione generale delle dogane.
 
 <sup>4</sup> Il termine di ricorso di prima istanza contro l’imposizione decisa dall’ufficio doganale è di 60 giorni a contare dalla notifica della decisione d’imposizione.
 
@@ -371,14 +369,14 @@ Sono considerate infrazioni fiscali:
 
 <sup>2</sup>
 
-In caso di circostanze aggravanti, il massimo della multa comminata è aumentato della metà. Inoltre può essere inflitta una pena detentiva[^7] fino a un anno. Sono circostanze aggravanti:
+In caso di circostanze aggravanti, il massimo della multa comminata è aumentato della metà. Inoltre può essere inflitta una pena detentiva[^9] fino a un anno. Sono circostanze aggravanti:
 
 - a. il fatto di reclutare una o più persone per commettere un’infrazione;
 - b. il fatto di commettere infrazioni per mestiere o abitualmente.
 
-<sup>3</sup> Se non può essere accertato esattamente, l’ammontare dell’imposta sottratta o messa in pericolo è stimato dall’Amministrazione delle dogane.
+<sup>3</sup> Se non può essere accertato esattamente, l’ammontare dell’imposta sottratta o messa in pericolo è stimato dall’UDSC.
 
-<sup>4</sup> Rimangono salvi gli articoli 14–16 della legge federale del 22 marzo 1974[^8] sul diritto penale amministrativo (DPA).
+<sup>4</sup> Rimangono salvi gli articoli 14–16 della legge federale del 22 marzo 1974[^10] sul diritto penale amministrativo (DPA).
 
 ###### Art. 36 Ricettazione fiscale
 
@@ -386,7 +384,7 @@ Chiunque acquista, accetta in dono, in pegno o altrimenti in custodia, occulta, 
 
 ###### Art. 37 Distrazione del pegno fiscale
 
-Chiunque, lasciato in possesso della birra sequestrata dall’Amministrazione delle dogane a titolo di pegno fiscale, distrugge intenzionalmente tale birra o ne dispone senza il consenso dell’Amministrazione delle dogane è punito con la multa fino al quintuplo del valore della birra sul mercato interno.
+Chiunque, lasciato in possesso della birra sequestrata dall’UDSC a titolo di pegno fiscale, distrugge intenzionalmente tale birra o ne dispone senza il consenso dell’UDSC è punito con la multa fino al quintuplo del valore della birra sul mercato interno.
 
 ###### Art. 38 Tentativo
 
@@ -396,11 +394,11 @@ Chiunque, lasciato in possesso della birra sequestrata dall’Amministrazione de
 
 ###### Art. 39 Infrazioni commesse nell’azienda
 
-Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA[^9] esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere dal procedere contro dette persone e, in loro vece, condannare l’azienda al pagamento della multa (art. 7 DPA).
+Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA[^11] esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere dal procedere contro dette persone e, in loro vece, condannare l’azienda al pagamento della multa (art. 7 DPA).
 
 ###### Art. 40 Concorso di infrazioni
 
-Se un atto costituisce contemporaneamente una messa in pericolo o sottrazione dell’imposta o una ricettazione fiscale e un’infrazione ad altre disposizioni federali perseguibile dall’Amministrazione delle dogane, si applica la pena corrispondente all’infrazione più grave; la pena può essere adeguatamente aumentata.
+Se un atto costituisce contemporaneamente una messa in pericolo o sottrazione dell’imposta o una ricettazione fiscale e un’infrazione ad altre disposizioni federali perseguibile dall’UDSC, si applica la pena corrispondente all’infrazione più grave; la pena può essere adeguatamente aumentata.
 
 ###### Art. 41 Inosservanza di prescrizioni d’ordine
 
@@ -408,9 +406,9 @@ Chiunque, intenzionalmente o per negligenza grave, contravviene a una disposizio
 
 ###### Art. 42 Perseguimento penale e prescrizione dell’azione penale
 
-<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente al DPA[^10].
+<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente al DPA[^12].
 
-<sup>2</sup> L’Amministrazione delle dogane è l’autorità competente per il perseguimento e il giudizio.
+<sup>2</sup> L’UDSC è l’autorità competente per il perseguimento e il giudizio.
 
 <sup>3</sup> La prescrizione dell’azione penale di cui all’articolo 11 capoverso 2 DPA si applica a tutte le infrazioni fiscali.
 
@@ -420,15 +418,11 @@ Chiunque, intenzionalmente o per negligenza grave, contravviene a una disposizio
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni di esecuzione.
 
-<sup>2</sup> L’Amministrazione delle dogane esegue la presente legge.
+<sup>2</sup> L’UDSC esegue la presente legge.
 
 ###### Art. 44 Modifica del diritto vigente
 
-La legge del 18 marzo 2005[^11] sulle dogane è modificata come segue:
-
-### Art. 126, rubrica
-
-...
+...[^13]
 
 ###### Art. 45 Disposizioni transitorie
 
@@ -446,17 +440,19 @@ La legge del 18 marzo 2005[^11] sulle dogane è modificata come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° luglio 2007[^12]
+Data dell’entrata in vigore: 1° luglio 2007[^14]
 
 [^1]: RS 101
 [^2]: FF 2005 5045
-[^3]: RS 632.10, All. La tariffa generale e i suoi all. non sono pubblicati nella RU in virtù dell’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni (RS 170.512). Il testo può essere consultato sul sito Internet http://www.ezv.admin.ch. Le modifiche sono pure inserite nella tariffa doganale che può essere consultata sul sito Internet http://www.tares.ch.
+[^3]: RS 632.10, All. La tariffa generale e i suoi all. non sono pubblicati nella RU in virtù dell’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni (RS 170.512). Il testo può essere consultato sul sito Internet http://www.ezv.admin.ch. Le mod. sono pure inserite nella tariffa doganale che può essere consultata sul sito Internet www.tares.ch.
 [^4]: RS 631.0
-[^5]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7,1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora l'art. 8 della L del 18 mar. 2005 sulle dogane (RS 631.0).
-[^6]: RS 172.021
-[^7]: Nuova denominazione secondo la mod. del Codice penale del 13 dic. 2002 (RS 311.0; RU 20063459).
-[^8]: RS 313.0
-[^9]: RS 313.0
+[^5]: Nuovo testo giusta il n. I 20 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^6]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7,1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora l’art. 8 della L del 18 mar. 2005 sulle dogane (RS 631.0).
+[^7]: Nuova espr. giusta il n. I 20 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
+[^8]: RS 172.021
+[^9]: Nuova denominazione secondo la mod. del Codice penale del 13 dic. 2002 (RS 311.0; RU 2006 3459).
 [^10]: RS 313.0
-[^11]: RS 631.0. La modifica qui appresso é inserita nella L menzionata.
-[^12]: DCF del 15 giu. 2007 (RU 2007 2907).
+[^11]: RS 313.0
+[^12]: RS 313.0
+[^13]: La mod. può essere consultata alla RU 2007 2895.
+[^14]: DCF del 15 giu. 2007.
